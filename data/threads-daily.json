@@ -129,27 +129,28 @@
     "seoul-seoul-light-gwanghwamun",
     "lima-robbie-williams-concert",
     "lake-louise-samson-mall",
-    "bangkok-fujii-kaze-bangkok"
+    "bangkok-fujii-kaze-bangkok",
+    "boulogne-billancourt-k-pop-forever-paris"
   ],
-  "lastSentDay": "2026-11-28",
+  "lastSentDay": "2026-11-29",
   "material": {
-    "day": "2026-11-28",
-    "slug": "bangkok-fujii-kaze-bangkok",
-    "title": "Fujii Kaze Bangkok: Dates, Tickets & Venue (Bangkok)",
+    "day": "2026-11-29",
+    "slug": "boulogne-billancourt-k-pop-forever-paris",
+    "title": "K-Pop Forever (Paris): Dates, Tickets & Venue (Boulogne-Billancourt)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-11-28-bangkok-fujii-kaze-bangkok-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-11-28-bangkok-fujii-kaze-bangkok-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-11-29-boulogne-billancourt-k-pop-forever-paris-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-11-29-boulogne-billancourt-k-pop-forever-paris-2.jpg"
     ],
-    "igCaption": "Fujii Kaze closes out his year with an open-air stadium show at Bangkok's historic Suphachalasai, built in the late 1930s right on Rama I Road near Siam. Cool, dry season, BTS access, and a crowd that knows every word to \"Shinunoga E-Wa.\"\n\n#Bangkok #Thailand #events #travel #wanderatlas #FujiiKaze #BangkokConcert #SuphachalasaiStadium #TravelBangkok #LiveMusicAsia\n📷 Photo: なまけもの人間 / Wikimedia Commons (CC0) (edited)",
-    "thOption": "Fujii Kaze's \"Shinunoga E-Wa\" went viral worldwide even though its title is Okayama dialect most fans can't translate. Do you know all the words anyway?",
-    "link": "https://wanderatlasguides.com/posts/bangkok-fujii-kaze-bangkok/"
+    "igCaption": "BTS, Blackpink and Twice hits, live on stage in Paris — no idols, just the full stadium energy of choreography and fan chants, inside Shigeru Ban's egg-shaped concert hall on Île Seguin. Bring a coat, the riverside wind doesn't play around in December.\n\n#BoulogneBillancourt #France #events #travel #wanderatlas #ParisTravel #KPop #LaSeineMusicale #IleSeguin #TravelGuide\n📷 Photo: Gerda Arendt / Wikimedia Commons (CC0) (edited)",
+    "thOption": "A tribute show with no idols on stage, just the choreography, harmonies and fan chants of a stadium concert. Would you still bring your lightstick?",
+    "link": "https://wanderatlasguides.com/posts/boulogne-billancourt-k-pop-forever-paris/"
   },
   "social": {
-    "thDay": "2026-11-28",
-    "thId": "18108837491635990",
+    "thDay": "2026-11-29",
+    "thId": "18157484026499518",
     "igDay": "2026-11-27",
     "igId": "18202551493385192",
-    "thSlug": "bangkok-fujii-kaze-bangkok",
+    "thSlug": "boulogne-billancourt-k-pop-forever-paris",
     "igSlug": "lake-louise-samson-mall",
     "history": [
       {
@@ -962,7 +963,17 @@
       {
         "day": "2026-11-22",
         "slug": "cairo-cairo-steps-and-basem-darwisch-concert",
-        "thId": "18131525815856800"
+        "thId": "18131525815856800",
+        "insights": {
+          "at": "2026-11-29",
+          "th": {
+            "views": 12,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-11-23",
@@ -996,6 +1007,11 @@
         "day": "2026-11-28",
         "slug": "bangkok-fujii-kaze-bangkok",
         "thId": "18108837491635990"
+      },
+      {
+        "day": "2026-11-29",
+        "slug": "boulogne-billancourt-k-pop-forever-paris",
+        "thId": "18157484026499518"
       }
     ]
   }
