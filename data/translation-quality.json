@@ -36295,11 +36295,11 @@
   "at": "2026-10-19T16:04:02.142Z"
  },
  "ko/dubai-atif-aslam-live": {
-  "hash": "8f9d663a86df",
+  "hash": "5cb2fddbe99a",
   "score": 1,
   "registerBreak": false,
-  "worst": "코크 스튜디오에서 부른 「타즈다르에하람」 역시 그 자체로 엄청난 수의 청중을 모았습니다.",
-  "at": "2026-10-19T16:04:02.842Z"
+  "worst": "그래서 많은 방문객이 콘서트를 두바이에서 보내는 긴 주말 일정에 넣었습니다.",
+  "at": "2026-11-28T16:25:19.563Z"
  },
  "ko/glasgow-the-glasgow-necropolis": {
   "hash": "e2e022d040eb",
@@ -42467,5 +42467,26 @@
   "registerBreak": false,
   "worst": "如果全场举起手机，多半是歌手允许拍摄的某一首歌。",
   "at": "2026-11-28T08:01:09.402Z"
+ },
+ "es/dubai-atif-aslam-live": {
+  "hash": "5c495bdde5a8",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-11-28T16:25:13.055Z"
+ },
+ "ja/dubai-atif-aslam-live": {
+  "hash": "0baae68433a0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この客層ではその後ろの人がおじいさんやおばあさんであることも珍しくありません。",
+  "at": "2026-11-28T16:25:13.992Z"
+ },
+ "zh/dubai-atif-aslam-live": {
+  "hash": "bba756f37853",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "去过以往迪拜演出的歌迷通常会为入口处的安检留足时间。",
+  "at": "2026-11-28T16:25:20.450Z"
  }
 }
