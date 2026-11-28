@@ -5,7 +5,6 @@ country: Taiwan
 region: Tainan
 category: trendy
 pubDate: '2026-10-05'
-gallery: []
 tags:
   - tainan
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: Should I tip at bars in Tainan?
     a: Tipping is not customary in Taiwan. Upscale bars often add a service charge to the bill, so check the receipt instead of leaving extra.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg
+  credit: 'Photo: Foursquare user content (Moonrock)'
+  license: foursquare
+  source: https://foursquare.com/v/5fa01ee2a11f4014ade76a18
+  focus:
+    x: 50
+    'y': 45
 ---
 
 ## A bar hiding behind a café name

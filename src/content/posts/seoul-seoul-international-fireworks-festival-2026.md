@@ -17,14 +17,13 @@ eventOffers:
   currency: KRW
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/0/03/%EC%84%9C%EC%9A%B8%EC%84%B8%EA%B3%84%EB%B6%88%EA%BD%83%EC%B6%95%EC%A0%9C_Seoul_International_Fireworks_Festival.jpg
-  credit: 'Photo: 서울특별시 소방재난본부 / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg/3840px-2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg
+  credit: 'Photo: KOREA.NET - Official page of the Republic of Korea / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%84%B8%EA%B3%84%EB%B6%88%EA%BD%83%EC%B6%95%EC%A0%9C_Seoul_International_Fireworks_Festival.jpg
+  source: https://commons.wikimedia.org/wiki/File:2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park,_Seoul,_Republic_of_Korea_-_6.jpg
   focus:
-    x: 50
+    x: 45
     'y': 30
-gallery: []
 tags:
   - seoul
   - event

@@ -3960,7 +3960,10 @@
   "chennai-marina-beach\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Chennai_-_bird%27s-eye_view.jpg/1920px-Chennai_-_bird%27s-eye_view.jpg": 1920,
   "melbourne-hill-of-content-bookshop\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Interior_of_Hill_of_Content_bookshop_in_Melbourne_November_2026.jpg/3840px-Interior_of_Hill_of_Content_bookshop_in_Melbourne_November_2026.jpg": 3840,
   "mount-bromo-mount-bromo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Crater_of_Mount_Bromo%2C_Java%2C_Indonesia%2C_20220820_0558_9456.jpg/3840px-Crater_of_Mount_Bromo%2C_Java%2C_Indonesia%2C_20220820_0558_9456.jpg": 3840,
-  "wan-chai-kelly-and-walsh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kelly_%26_Walsh_bookshop_January_2026.jpg/3840px-Kelly_%26_Walsh_bookshop_January_2026.jpg": 3840
+  "wan-chai-kelly-and-walsh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kelly_%26_Walsh_bookshop_January_2026.jpg/3840px-Kelly_%26_Walsh_bookshop_January_2026.jpg": 3840,
+  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/1/1a/Mer_de_Glace_grotte_1.JPG": 2048,
+  "ras-al-khaimah-m14-cafe\u0001https://fastly.4sqi.net/img/general/original/97571018_siDr172UwXOD5WB3HOgjoZbwl0PHNKhMnmb1gbCHJ3o.jpg": 1920,
+  "tainan-moonrock-cafe\u0001https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4268,12 +4271,6 @@
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
-  "seoul-seoul-international-fireworks-festival-2026": {
-   "width": 700,
-   "attempts": 0,
-   "nextTry": "2026-10-01",
-   "flaggedAt": "2026-10-01"
-  },
   "singapore-mozmoji": {
    "width": 1080,
    "attempts": 0,
@@ -4497,5 +4494,5 @@
    "flaggedAt": "2026-11-28"
   }
  },
- "updated": "2026-11-28T16:29:08.158Z"
+ "updated": "2026-11-28T19:37:01.960Z"
 }

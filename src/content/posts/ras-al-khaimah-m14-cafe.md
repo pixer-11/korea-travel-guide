@@ -1,32 +1,26 @@
 ---
 title: 'M14 Cafe: Ras Al Khaimah Travel Guide'
-description: >-
-  M14 Cafe is a laid-back specialty coffee shop tucked near New Mall on Sheikh
-  Humaid Al Mohammad Al Qasimi Road in Seih Al Araibi, Ras Al Khaimah — worth a
-  detour if you want a quality flat white or brunch without the mall-food-court
-  crowd.
+description: M14 Cafe is a laid-back specialty coffee shop tucked near New Mall on Sheikh Humaid Al Mohammad Al Qasimi Road in Seih Al Araibi, Ras Al Khaimah — worth a detour if you want a quality flat white or brunch without the mall-food-court crowd.
 country: United Arab Emirates
 region: Ras Al Khaimah
 category: trendy
 pubDate: '2026-07-23T07:56:48.110Z'
 heroImage:
-  url: >-
-    https://fastly.4sqi.net/img/general/original/97571018_ji0pZkdRVRBH6paKNNxE-Io9IhCG_slaU7bZDo2X86A.jpg
+  url: https://fastly.4sqi.net/img/general/original/97571018_siDr172UwXOD5WB3HOgjoZbwl0PHNKhMnmb1gbCHJ3o.jpg
   credit: 'Photo: Foursquare user content (M 14 Cafe)'
   license: foursquare
-  source: 'https://foursquare.com/v/5f68457aceffc60b9e58fb81'
-gallery: []
+  source: https://foursquare.com/v/5f68457aceffc60b9e58fb81
+  focus:
+    x: 45
+    'y': 55
 place:
   id: ChIJAVY-ZYh39j4RfV0bdsnLj3I
   name: M14 Cafe
-  address: >-
-    New Mall - Sheikh Humaid Al Mohammad Al Qasimi Rd - Seih Al Araibi - Ras Al
-    Khaimah - United Arab Emirates
+  address: New Mall - Sheikh Humaid Al Mohammad Al Qasimi Rd - Seih Al Araibi - Ras Al Khaimah - United Arab Emirates
   rating: 4.4
   userRatingsTotal: 730
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8255040708123778429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8255040708123778429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.7883181
   lng: 55.9967918
@@ -76,7 +70,6 @@ faq:
   - q: Is M14 Cafe touristy or a local secret?
     a: It's genuinely under-the-radar for visitors — well-rated (4.4 from 706 reviews) but not yet a major stop on tourist itineraries, so you can usually visit without crowds or needing a reservation.
 aiGenerated: true
-draft: true
 updatedDate: '2026-11-07'
 ---
 ## Why go

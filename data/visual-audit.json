@@ -7760,17 +7760,41 @@
   "reason": "patrol reject: Shows glacier exterior, not ice cave interior attraction",
   "at": "2026-11-22T19:36:53.373Z"
  },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/1/1a/Mer_de_Glace_grotte_1.JPG": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ice cave with glacial formations, Chamonix setting",
+  "at": "2026-11-28T19:36:05.419Z"
+ },
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/Mer_de_Glace_grotte_7.JPG": {
   "slug": "chamonix-grotte-de-glace",
   "verdict": "MATCH",
   "reason": "patrol replace: Ice cave with colored LED lighting installation",
   "at": "2026-11-24T19:36:59.885Z"
  },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/Mer_de_Glace_grotte_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "UNMEASURED",
+  "reason": "patrol retry: width: unknown (<640) — could not measure",
+  "at": "2026-11-28T19:36:02.417Z"
+ },
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/9/9b/Mer_de_Glace_grotte_14.JPG": {
   "slug": "chamonix-grotte-de-glace",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Close-up fragment of ice texture, not representative view",
   "at": "2026-11-14T19:37:50.651Z"
+ },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/9/9b/Mer_de_Glace_grotte_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "UNMEASURED",
+  "reason": "patrol retry: width: unknown (<640) — could not measure",
+  "at": "2026-11-28T19:36:02.311Z"
+ },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/9/9e/Mer_de_Glace_grotte_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "UNMEASURED",
+  "reason": "patrol retry: width: unknown (<640) — could not measure",
+  "at": "2026-11-28T19:36:02.371Z"
  },
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/b/bc/Mer_de_Glace_grotte_4.JPG": {
   "slug": "chamonix-grotte-de-glace",
@@ -31717,6 +31741,12 @@
   "reason": "release check: Photo of a sign/logo, not the venue itself",
   "at": "2026-08-11T04:13:59.429Z"
  },
+ "ras-al-khaimah-m14-cafe\u0001https://fastly.4sqi.net/img/general/original/97571018_siDr172UwXOD5WB3HOgjoZbwl0PHNKhMnmb1gbCHJ3o.jpg": {
+  "slug": "ras-al-khaimah-m14-cafe",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Trendy cafe with upscale plating, modern decor",
+  "at": "2026-11-28T19:36:14.774Z"
+ },
  "ras-al-khaimah-m14-cafe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Wadi_Shahah%2C_Ras_Al_Khaimah%2C_United_Arab_Emirates.png/1920px-Wadi_Shahah%2C_Ras_Al_Khaimah%2C_United_Arab_Emirates.png": {
   "slug": "ras-al-khaimah-m14-cafe",
   "verdict": "MISMATCH",
@@ -34159,6 +34189,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Park deck with picnic tables and pond, plausible Seoul Forest scene",
   "at": "2026-09-01T10:38:00.820Z"
+ },
+ "seoul-seoul-international-fireworks-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg/3840px-2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg": {
+  "slug": "seoul-seoul-international-fireworks-festival-2026",
+  "verdict": "MATCH",
+  "reason": "width upgrade: Fireworks display over city skyline, matches event type",
+  "at": "2026-11-28T19:37:01.936Z"
  },
  "seoul-seoul-lantern-festival-cheonggyecheon\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/The_Seoul_City_Wall.jpg": {
   "slug": "seoul-seoul-lantern-festival-cheonggyecheon",
@@ -37412,6 +37448,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows banyan trees with garden sign, representative of attraction",
   "at": "2026-08-21T08:20:23.139Z"
+ },
+ "tainan-moonrock-cafe\u0001https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg": {
+  "slug": "tainan-moonrock-cafe",
+  "verdict": "WEAK",
+  "reason": "patrol replace: Bar setting, but no specific Moonrock Cafe identifier",
+  "at": "2026-11-28T19:36:17.905Z"
  },
  "tainan-shennong-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/%E7%A5%9E%E8%BE%B2%E8%A1%97_Shennong_Street_Tainan_City02.jpg/1920px-%E7%A5%9E%E8%BE%B2%E8%A1%97_Shennong_Street_Tainan_City02.jpg": {
   "slug": "tainan-shennong-street",
