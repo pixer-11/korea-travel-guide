@@ -27,7 +27,7 @@ place:
   name: Philippine Tarsier Sanctuary
   address: 'Tarsier Sunctuary Rd, Corella, Bohol, Philippines'
   rating: 4.3
-  userRatingsTotal: 3933
+  userRatingsTotal: 4071
   googleMapsUrl: >-
     https://maps.google.com/?cid=13806867898948297271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       way back to Tagbilaran.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why this sanctuary, and not the roadside stalls

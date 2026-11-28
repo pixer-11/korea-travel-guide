@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bordeaux-place-de-la-bourse
-srcHash: 'c00b49be1b8d'
+srcHash: 'a2cf3186b0e4'
 title: 'Place de la Bourse: Guía de viaje de Burdeos (4,7★)'
-description: 'La Place de la Bourse es la gran plaza del siglo XVIII de Burdeos a orillas del Garona, conocida sobre todo por el Miroir d''Eau, el enorme espejo de agua que convierte la fachada en un reflejo. 4,7★ (20.285 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Place de la Bourse es la gran plaza del siglo XVIII de Burdeos a orillas del Garona, conocida sobre todo por el Miroir d''Eau, el enorme espejo de agua que convierte la fachada en un reflejo. 4,7★ (20.563 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Place de la Bourse es la gran plaza del siglo XVIII de Burdeos a orillas del Garona, conocida sobre todo por el Miroir d'Eau, el enorme espejo de agua que convierte la fachada en un reflejo. Está abierta las 24 horas, pero conviene ir entre las 7:00 y las 9:00 en días laborables (de 7:00 a 10:00 los fines de semana) para verla casi vacía, antes de que lleguen las multitudes y los grupos turísticos a media mañana.
 faq:
   - q: ¿Cómo se llega a la Place de la Bourse?

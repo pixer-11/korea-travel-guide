@@ -28,7 +28,7 @@ place:
   name: Tour Pey Berland
   address: 'Pl. Pey Berland, 33000 Bordeaux, France'
   rating: 4.5
-  userRatingsTotal: 3687
+  userRatingsTotal: 3719
   googleMapsUrl: >-
     https://maps.google.com/?cid=5146262536167400561&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       shopping street Rue Sainte-Catherine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why this tower, and why alone

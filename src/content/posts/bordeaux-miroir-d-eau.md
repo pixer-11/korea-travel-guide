@@ -26,7 +26,7 @@ place:
   name: Miroir d'eau
   address: 'Pl. de la Bourse, 33000 Bordeaux, France'
   rating: 4.5
-  userRatingsTotal: 16527
+  userRatingsTotal: 16710
   googleMapsUrl: >-
     https://maps.google.com/?cid=10039930192129457723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -69,7 +69,7 @@ faq:
       Cité du Vin museum and the Jardin Public.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 You smell the river before you see the pool, a faint mineral dampness carried off the Garonne, mixing with waffle batter and coffee from the cafés lining the quay. Then you round the corner from Rue Fernand Philippart and the Place de la Bourse opens up in front of you: honey-colored stone, curved colonnades, and at its feet, a thin sheet of water stretched across 3,450 square meters of black granite, doubling the whole scene like a photograph folded in half.

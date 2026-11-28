@@ -2,7 +2,7 @@
 title: 'Chor Minor Monument: Bukhara Travel Guide (4.6★)'
 description: >-
   Chor Minor is a small, four-turreted gatehouse tucked in a residential lane a
-  few minutes' walk east of Bukhara's Lyabi-Hauz. 4.6★ (2,301 reviews) — what
+  few minutes' walk east of Bukhara's Lyabi-Hauz. 4.6★ (2,556 reviews) — what
   visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
@@ -23,7 +23,7 @@ place:
   name: Chor Minor Monument
   address: 'Mekhtar Anbar Str. 90, 200100, Buxoro, Buxoro Viloyati, Uzbekistan'
   rating: 4.6
-  userRatingsTotal: 2301
+  userRatingsTotal: 2556
   googleMapsUrl: >-
     https://maps.google.com/?cid=14329510777265827235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       confirm the current price locally before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

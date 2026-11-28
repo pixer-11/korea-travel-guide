@@ -20,7 +20,7 @@ place:
   name: Basilica of San Domenico
   address: 'P.za S. Domenico, 13, 40124 Bologna BO, Italy'
   rating: 4.7
-  userRatingsTotal: 4439
+  userRatingsTotal: 4539
   googleMapsUrl: >-
     https://maps.google.com/?cid=4199964775726757975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,11 +57,12 @@ tags:
   - hidden gem
 quickAnswer: >-
   The Basilica of San Domenico sits a 12-minute walk south of Piazza Maggiore,
-  in the university quarter near Bologna's old city walls. It's open 7:30am to 1pm and 3:30pm to 8pm;
-  weekends are calmest 8am–10am and 7pm–8pm, while the forecast flags no standout quiet hour on weekdays —
-  the windows to avoid are 4pm–6pm daily and 9am–1pm on weekdays, when tour groups cluster
-  around the Arca di San Domenico. Budget 45 minutes to an hour, and it costs
-  nothing to step inside.
+  in the university quarter near Bologna's old city walls. It's open 7:30am to
+  1pm and 3:30pm to 8pm; weekends are calmest 8am–10am and 7pm–8pm, while the
+  forecast flags no standout quiet hour on weekdays — the windows to avoid are
+  4pm–6pm daily and 9am–1pm on weekdays, when tour groups cluster around the
+  Arca di San Domenico. Budget 45 minutes to an hour, and it costs nothing to
+  step inside.
 faq:
   - q: How do I get to the Basilica of San Domenico?
     a: >-
@@ -75,9 +76,11 @@ faq:
       customary but optional.
   - q: When is the quietest time to visit?
     a: >-
-      Within its regular hours (7:30am to 1pm and 3:30pm to 8pm), the church is calmest
-      from 8am to 10am and 7pm to 8pm on weekends; on weekdays the forecast flags no standout quiet hour and 9am–1pm is busy. Try to avoid 4pm–6pm on
-      any day, when tour groups tend to gather around the Arca di San Domenico.
+      Within its regular hours (7:30am to 1pm and 3:30pm to 8pm), the church is
+      calmest from 8am to 10am and 7pm to 8pm on weekends; on weekdays the
+      forecast flags no standout quiet hour and 9am–1pm is busy. Try to avoid
+      4pm–6pm on any day, when tour groups tend to gather around the Arca di San
+      Domenico.
   - q: How long should I spend there?
     a: >-
       45 minutes to an hour is enough to see the Arca di San Domenico,
@@ -89,7 +92,7 @@ faq:
       angel on the right side around 1494.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 You come to San Domenico for one man's bones and one genius's chisel-work, and you leave having wandered through eight centuries of Bologna almost by accident. The basilica sits at the southern edge of the historic center, on a piazza that feels several notches quieter than the student bustle around Piazza Maggiore or Via Zamboni, a wide, sunbaked square with a slightly shabby elegance, ringed by porticoed buildings and punctuated by two odd little columns holding statues of the Madonna and San Domenico himself, put up centuries ago as plague markers.
 

@@ -3,7 +3,7 @@ title: 'Ark of Bukhara: Travel Guide (4.6★)'
 description: >-
   The Ark of Bukhara is open daily from 9am to 6pm, and the calmest time to
   explore its dusty ramparts is right at opening, between 9am and 10am. 4.6★
-  (4,888 reviews) — what visitors say, hours, and tips.
+  (5,285 reviews) — what visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction
@@ -26,7 +26,7 @@ place:
   name: Ark of Bukhara
   address: 'QCH5+6W6, Afrosiab St, Bukhara, Bukhara Region, Uzbekistan'
   rating: 4.6
-  userRatingsTotal: 4888
+  userRatingsTotal: 5285
   googleMapsUrl: >-
     https://maps.google.com/?cid=6783889580355279851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -86,7 +86,7 @@ faq:
       easy to combine into one half-day route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

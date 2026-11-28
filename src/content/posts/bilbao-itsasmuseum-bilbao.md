@@ -25,8 +25,8 @@ place:
   id: ChIJD0ZAoyRQTg0Rtlqb5ZG1WSE
   name: Itsasmuseum Bilbao
   address: 'Ramón de la Sota Kaia, Abando, 48009 Bilbao, Bizkaia, Spain'
-  rating: 4.4
-  userRatingsTotal: 2734
+  rating: 4.5
+  userRatingsTotal: 2810
   googleMapsUrl: >-
     https://maps.google.com/?cid=2403151514405919414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       afternoon along the ría.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 You reach it by following the river, not a street sign. Walk south along the Ría de Bilbao past the Guggenheim's titanium curves, past the Deusto footbridge, and the buildings start to change character, glass towers give way to cranes, dry docks, and rusted ironwork left exactly where the shipwrights left it. This is the old Euskalduna shipyard, once one of the busiest builders of steel-hulled ships on Spain's Atlantic coast, and it's where Itsasmuseum makes its home.
 

@@ -21,7 +21,7 @@ place:
   name: Mausoleum at Halicarnassus
   address: 'Tepecik, Turgut Reis Cd. No:93, 48440 Bodrum/Muğla, Türkiye'
   rating: 4.2
-  userRatingsTotal: 4107
+  userRatingsTotal: 4248
   googleMapsUrl: >-
     https://maps.google.com/?cid=6819683052284672465&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       and the old town bazaar and harbor are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

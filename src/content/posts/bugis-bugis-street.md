@@ -3,7 +3,7 @@ title: 'Bugis Street: Travel Guide (4.4★)'
 description: >-
   Bugis Street is Singapore's biggest street-level shopping market — hundreds of
   stalls selling clothes, phone cases, souvenirs and street food packed into a
-  few covered lanes just off Victoria Street. 4.4★ (21,959 reviews) — what
+  few covered lanes just off Victoria Street. 4.4★ (22,034 reviews) — what
   visitors say, hours, and tips.
 country: Singapore
 region: Bugis
@@ -23,7 +23,7 @@ place:
   name: Bugis Street
   address: '261 Victoria St, Singapore 189876'
   rating: 4.4
-  userRatingsTotal: 21959
+  userRatingsTotal: 22034
   googleMapsUrl: >-
     https://maps.google.com/?cid=2594532166765708098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       eat at the food stalls or explore nearby Kampong Glam.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

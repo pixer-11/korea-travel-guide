@@ -27,7 +27,7 @@ place:
   name: Piazza Maggiore
   address: 'Piazza Maggiore, 40124 Bologna BO, Italy'
   rating: 4.7
-  userRatingsTotal: 88716
+  userRatingsTotal: 89684
   googleMapsUrl: >-
     https://maps.google.com/?cid=4523017665130181918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

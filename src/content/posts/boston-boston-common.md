@@ -28,7 +28,7 @@ place:
   name: Boston Common
   address: '139 Tremont St, Boston, MA 02111, USA'
   rating: 4.7
-  userRatingsTotal: 38865
+  userRatingsTotal: 39402
   priceLevel: 0
   googleMapsUrl: >-
     https://maps.google.com/?cid=4577491191698378500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -83,7 +83,7 @@ faq:
       Ground.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 You come up out of the Park Street T stop and the city just opens up, traffic noise falls away behind you, and suddenly there's a wide expanse of lawn, gravel paths, and old trees where a parking lot or office tower would be almost anywhere else in America. That's the first thing that hits you about Boston Common: it's been here since 1634, older than the country itself, and it still functions as the front yard for an entire city rather than a museum piece behind glass.
 

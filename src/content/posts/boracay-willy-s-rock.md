@@ -27,7 +27,7 @@ place:
   name: Willy's Rock
   address: 'XW99+7FW, Malay, Aklan, Philippines'
   rating: 4.6
-  userRatingsTotal: 1392
+  userRatingsTotal: 1440
   googleMapsUrl: >-
     https://maps.google.com/?cid=11756540478453161572&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       bars come alive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

@@ -1,22 +1,27 @@
 ---
 title: 'National Museum of Korea: Seoul Travel Guide (4.7★)'
-description: The National Museum of Korea is in Yongsan District, Seoul — its address is 137 Seobinggo-ro, right by Ichon Station. 4.7★ (29,015 reviews) — what visitors say, hours, and tips.
+description: >-
+  The National Museum of Korea is in Yongsan District, Seoul — its address is
+  137 Seobinggo-ro, right by Ichon Station. 4.7★ (29,631 reviews) — what
+  visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: attraction
 pubDate: '2026-08-24T08:21:07.617Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/National_Museum_of_Korea_%284%29.jpg/1920px-National_Museum_of_Korea_%284%29.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/National_Museum_of_Korea_%284%29.jpg/1920px-National_Museum_of_Korea_%284%29.jpg
   credit: 'Photo: SJ Yang / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea_(4).jpg
+  source: 'https://commons.wikimedia.org/wiki/File:National_Museum_of_Korea_(4).jpg'
 place:
   id: ChIJN2x0fu2ifDUR51BupseGYmE
   name: National Museum of Korea
-  address: 137 Seobinggo-ro, Yongsan District, Seoul, South Korea
+  address: '137 Seobinggo-ro, Yongsan District, Seoul, South Korea'
   rating: 4.7
-  userRatingsTotal: 29015
-  googleMapsUrl: https://maps.google.com/?cid=7017319361445515495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 29631
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7017319361445515495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.523850599999996
   lng: 126.98047020000001
@@ -47,20 +52,37 @@ place:
 tags:
   - seoul
   - museum
-quickAnswer: The National Museum of Korea is in Yongsan District, Seoul — its address is 137 Seobinggo-ro, right by Ichon Station. It's open 9:30am–5:30pm most days, with late nights until 9pm on Wednesdays and Saturdays. Aim for a weekday afternoon (10am–6pm) to dodge the weekend crush, which peaks between noon and 6pm.
+quickAnswer: >-
+  The National Museum of Korea is in Yongsan District, Seoul — its address is
+  137 Seobinggo-ro, right by Ichon Station. It's open 9:30am–5:30pm most days,
+  with late nights until 9pm on Wednesdays and Saturdays. Aim for a weekday
+  afternoon (10am–6pm) to dodge the weekend crush, which peaks between noon and
+  6pm.
 faq:
   - q: Is the National Museum of Korea actually in Boryeong?
-    a: No — it's in Yongsan District, Seoul, near Ichon Station. Boryeong is a separate coastal city over two hours away.
+    a: >-
+      No — it's in Yongsan District, Seoul, near Ichon Station. Boryeong is a
+      separate coastal city over two hours away.
   - q: How do I get to the National Museum of Korea?
-    a: Take Seoul Subway Line 4 or the Gyeongui-Jungang Line to Ichon Station, Exit 2, then walk through Yongsan Family Park to the entrance.
+    a: >-
+      Take Seoul Subway Line 4 or the Gyeongui-Jungang Line to Ichon Station,
+      Exit 2, then walk through Yongsan Family Park to the entrance.
   - q: What are the opening hours?
-    a: 9:30am–5:30pm Monday, Tuesday, Thursday, Friday and Sunday; 9:30am–9:00pm on Wednesday and Saturday for extended evening visits.
+    a: >-
+      9:30am–5:30pm Monday, Tuesday, Thursday, Friday and Sunday; 9:30am–9:00pm
+      on Wednesday and Saturday for extended evening visits.
   - q: When is the quietest time to visit?
-    a: Weekdays between 10am and 6pm are calmest. On weekends, the 8pm–9pm window (Wed/Sat late hours) is the quiet exception; avoid noon–6pm on weekends, the busiest stretch.
+    a: >-
+      Weekdays between 10am and 6pm are calmest. On weekends, the 8pm–9pm window
+      (Wed/Sat late hours) is the quiet exception; avoid noon–6pm on weekends,
+      the busiest stretch.
   - q: How long should I plan to spend there?
-    a: Budget two to three hours for the permanent collection alone; add more time if a special exhibition interests you, since those require separate paid tickets.
+    a: >-
+      Budget two to three hours for the permanent collection alone; add more
+      time if a special exhibition interests you, since those require separate
+      paid tickets.
 aiGenerated: true
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 ## A Seoul landmark
 

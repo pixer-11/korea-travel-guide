@@ -26,7 +26,7 @@ place:
   name: Guggenheim Museum Bilbao
   address: 'Abandoibarra Etorb., 2, Abando, 48009 Bilbao, Bizkaia, Spain'
   rating: 4.5
-  userRatingsTotal: 97113
+  userRatingsTotal: 99345
   googleMapsUrl: >-
     https://maps.google.com/?cid=5803050537506008493&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       when queues at the ticket hall and cloakroom are longest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

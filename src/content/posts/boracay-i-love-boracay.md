@@ -18,8 +18,8 @@ place:
   id: ChIJHae4G7g9pTMR-fEMTDzw9yM
   name: I Love Boracay
   address: 'XW7H+WCC, Malay, Aklan, Philippines'
-  rating: 4.7
-  userRatingsTotal: 72
+  rating: 4.6
+  userRatingsTotal: 76
   googleMapsUrl: >-
     https://maps.google.com/?cid=2591804252339630585&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,7 +59,7 @@ faq:
       White Beach, D'Mall (dining and shopping), and Bulabog Beach
       (kiteboarding, best November-April) are all a short tricycle ride away.
 aiGenerated: true
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

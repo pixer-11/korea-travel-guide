@@ -29,7 +29,7 @@ place:
     Sachivalaya Marg, near Planetorium, Doordarshan Colony, Acharya Vihar,
     Bhubaneswar, Odisha 751013, India
   rating: 4.5
-  userRatingsTotal: 4700
+  userRatingsTotal: 4757
   googleMapsUrl: >-
     https://maps.google.com/?cid=3167076715803149420&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       relying on an old figure.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 ## Why go
 

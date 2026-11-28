@@ -2,7 +2,7 @@
 title: 'Visvesvaraya Industrial & Technological Museum: Bengaluru Travel Guide'
 description: >-
   The Visvesvaraya Industrial & Technological Museum on Kasturba Road is
-  Bengaluru's go-to hands-on science museum, open daily 9:30am–6pm. 4.6★ (17,113
+  Bengaluru's go-to hands-on science museum, open daily 9:30am–6pm. 4.6★ (17,651
   reviews) — what visitors say, hours, and tips.
 country: India
 region: Bengaluru
@@ -27,9 +27,9 @@ place:
   name: Visvesvaraya Industrial & Technological Museum
   address: >-
     5216, Kasturba Rd, near Chinna Swamy Stadium, Ambedkar Veedhi, Bengaluru,
-    Karnataka 5, India
+    Karnataka 560001, India
   rating: 4.6
-  userRatingsTotal: 17113
+  userRatingsTotal: 17651
   googleMapsUrl: >-
     https://maps.google.com/?cid=9211338527529957543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       Road's shops and cafes are also within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 ## Why go
 

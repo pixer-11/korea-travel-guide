@@ -23,7 +23,7 @@ place:
   name: Bordeaux Wine Trails - Wine tours
   address: '21 Rue du Chai des Farines, 33000 Bordeaux, France'
   rating: 5
-  userRatingsTotal: 776
+  userRatingsTotal: 870
   googleMapsUrl: >-
     https://maps.google.com/?cid=18255886071032346164&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       tastings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 ## Why Bordeaux Wine Trails
 

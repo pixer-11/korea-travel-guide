@@ -25,7 +25,7 @@ place:
   name: Boston Tea Party Ships & Museum
   address: '306 Congress St, Boston, MA 02210, USA'
   rating: 4.6
-  userRatingsTotal: 9798
+  userRatingsTotal: 10190
   googleMapsUrl: >-
     https://maps.google.com/?cid=15127163986368509107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       all within a 15–20 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

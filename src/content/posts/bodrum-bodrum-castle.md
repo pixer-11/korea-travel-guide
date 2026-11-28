@@ -26,7 +26,7 @@ place:
   name: Bodrum Castle
   address: 'Çarşı, Kale Cd., 48400 Bodrum/Muğla, Türkiye'
   rating: 4.6
-  userRatingsTotal: 26913
+  userRatingsTotal: 27474
   googleMapsUrl: >-
     https://maps.google.com/?cid=3158415275524889713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go

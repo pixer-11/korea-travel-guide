@@ -3,7 +3,7 @@ title: 'Albert Centre Market & Food Centre: Where to Eat in Bugis'
 description: >-
   Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen
   St, is a two-level hawker complex where wet-market energy downstairs meets a
-  sprawling food court upstairs. 4.1★ (5,936 reviews) — what visitors say,
+  sprawling food court upstairs. 4.1★ (5,998 reviews) — what visitors say,
   hours, and tips.
 country: Singapore
 region: Bugis
@@ -25,7 +25,7 @@ place:
   name: Albert Centre Market & Food Centre
   address: '270 Queen St, #01-53, Singapore 180270'
   rating: 4.1
-  userRatingsTotal: 5936
+  userRatingsTotal: 5998
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=3104415179394287824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -91,7 +91,7 @@ faq:
       browse the ground-floor wet market for produce and dried goods.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 ## Why Albert Centre is worth the detour
 

@@ -3,7 +3,7 @@ title: 'Baclayon Church: Bohol Travel Guide (4.4★)'
 description: >-
   Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone
   churches in the Philippines, built by Jesuits from coral blocks in the
-  1590s-1727 period. 4.4★ (2,739 reviews) — what visitors say, hours, and tips.
+  1590s-1727 period. 4.4★ (2,801 reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Bohol
 category: attraction
@@ -22,9 +22,9 @@ gallery: []
 place:
   id: ChIJw_CRaj9OqjMRSbQIIGXN6uI
   name: Baclayon Church
-  address: 'JWF6+4XW, Baclayon, Bohol, Philippines'
+  address: 'Baclayon, Bohol, Philippines'
   rating: 4.4
-  userRatingsTotal: 2739
+  userRatingsTotal: 2801
   googleMapsUrl: >-
     https://maps.google.com/?cid=16351107231334839369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       to a fuller Bohol countryside itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why Baclayon Church matters

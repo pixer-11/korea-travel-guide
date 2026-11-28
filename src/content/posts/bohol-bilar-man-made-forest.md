@@ -27,7 +27,7 @@ place:
   name: Bilar Man-Made Forest
   address: 'M37H+M9X, Loay Interior Road, Bilar, Bohol, Philippines'
   rating: 4.4
-  userRatingsTotal: 2272
+  userRatingsTotal: 2322
   googleMapsUrl: >-
     https://maps.google.com/?cid=17263380812877518177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       Panglao.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-28'
 ---
 
 ## Why go
