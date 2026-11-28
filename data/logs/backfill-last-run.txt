@@ -1,19 +1,16 @@
 Places 예산: backfill 몫 25회 (오늘 사용 0/100)
-Priority: 364 itinerary stop(s) queued first
-  – lantau-island-scenic-hill-pavilion.md: nothing new (resting 60d)
-  – north-point-north-point-promenade.md: nothing new (resting 60d)
-  – boston-acorn-street.md: nothing new (resting 60d)
-  – chicago-heald-square-monument.md: nothing new (resting 60d)
-  – dubai-al-bastakiya.md: nothing new (resting 60d)
-  – mui-ne-phan-thiet-market.md: nothing new (resting 60d)
-  – seattle-olympic-sculpture-park.md: nothing new (resting 60d)
-  – shanghai-shanghai-old-street.md: nothing new (resting 60d)
-  – taipei-tamsui-old-street.md: nothing new (resting 60d)
-  – xi-an-xi-an-daxuexi-alley-mosque.md: nothing new (resting 60d)
+Priority: 374 itinerary stop(s) queued first
+  – bangkok-chinatown-bangkok-yaowarat.md: nothing new (resting 60d)
+  – abu-dhabi-uae-presidential-palace.md: nothing new (resting 60d)
+  – cairns-crystal-cascades.md: nothing new (resting 60d)
+  – central-stone-slab-street.md: nothing new (resting 60d)
+  – ha-long-bay-dau-go-cave.md: nothing new (resting 60d)
   🚫 chamonix-grotte-de-glace.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
+  – mount-bromo-mount-bromo.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
+  – singapore-asian-civilisations-museum.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1767, no-new-data 918, no-place 1612, closed-quarantined 1, quota-429 0, api-error 1 (last: 404), api-calls 12, remaining-askable 2 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1771, no-new-data 919, no-place 1612, closed-quarantined 1, quota-429 0, api-error 1 (last: 404), api-calls 9, remaining-askable 2 (APPLIED).
