@@ -255,14 +255,21 @@ const isKindWord = (w) => {
 /** A misspelling of a NAME word (never of a kind word). */
 export const typoTwin = (a, b) => oneEditApart(a, b) && !isKindWord(a) && !isKindWord(b);
 
-// typo: a misspelt name word counts. Only for a file whose own coordinates put
-// it beside the place (see TYPO_NEAR_KM) — the spelling alone proves nothing.
-export const namesSubjectNotVantage = (title, subject, { typo = false, everyWord = false } = {}) => {
+// typo: a misspelt word counts — but only a word of the CITY (region), and
+// only for a file whose own coordinates put it beside the place (see
+// TYPO_NEAR_KM): the spelling alone proves nothing. The city is not what tells
+// two places apart, so "Sockcho Lighthouse" beside Sokcho Lighthouse is a
+// slip; the venue's own name is, so "Marta Cafe" 111 m from "Maria Cafe" is the
+// café next door, not a typo (Codex, 11-29).
+const PREPOSITION = new Set(['from', 'by', 'near', 'beside', 'outside', 'toward', 'towards', 'overlooking', 'at', 'in', 'on']);
+export const namesSubjectNotVantage = (title, subject, { typo = false, everyWord = false, region = '' } = {}) => {
   const words = fold(subject).match(/[\p{L}\p{N}]{2,}/gu) || [];
   if (!words.length) return true;
   const hay = fold(title);
   const haystack = (hay.match(/[\p{L}\p{N}]{2,}/gu) || []).map(stem);
-  const has = (w) => haystack.includes(w) || (typo && haystack.some((h) => typoTwin(h, w)));
+  const city = new Set(nameWords(region));
+  const forgive = (w) => typo && city.has(stem(w));
+  const has = (w) => haystack.includes(w) || (forgive(w) && haystack.some((h) => typoTwin(h, w)));
 
   // Short names must match whole: "Cloud Gate" with one word missing is a
   // different place. Long EVENT-style names ("MotoGP Gran Premio de Aragón")
@@ -290,7 +297,7 @@ export const namesSubjectNotVantage = (title, subject, { typo = false, everyWord
     const at = hay.search(new RegExp('\\b' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'));
     // Misspelt, the name is still where the vantage test must look: "View from
     // Sockcho Lighthouse" is a view, not the lighthouse.
-    if (at >= 0 || !typo) return at;
+    if (at >= 0 || !forgive(w)) return at;
     return [...hay.matchAll(/[\p{L}\p{N}]{2,}/gu)].find((m) => typoTwin(stem(m[0]), stem(w)))?.index ?? -1;
   };
   // Only when choosing (everyWord): the hero audit keeps the first-word test,
@@ -301,16 +308,34 @@ export const namesSubjectNotVantage = (title, subject, { typo = false, everyWord
   // the name: "Gardens by the Bay", "The View from The Shard".
   const subj = fold(subject);
   const ownPreposition = (w) => new RegExp(String.raw`\b(?:from|by|near|beside|outside|toward|towards|overlooking|at)\s+(?:the\s+)?` + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + String.raw`\b`).test(subj);
-  const checked = everyWord ? words.filter((w, i) => i === 0 || (!NAME_STOP.has(w) && !ownPreposition(w))) : [words[0]];
+  const everyChecked = words.filter((w, i) => i === 0 || (!NAME_STOP.has(w) && !PREPOSITION.has(w) && !ownPreposition(w)));
+  // When the name has words of its own — not the city, not a kind of place —
+  // those are what say where the subject is mentioned. "Wat Arun seen from the
+  // Temple of Wat Pho" names Wat Arun first and plainly; the "Temple" after
+  // "from" is Wat Pho's (Codex, 11-29). Only a name made of city and kind
+  // ("Sokcho Lighthouse") has every word looked at. Without the city we cannot
+  // tell which word is which, so every word stays checked.
+  const named = region ? everyChecked.filter((w) => !isKindWord(w) && !city.has(stem(w))) : [];
+  const checked = !everyWord ? [words[0]] : named.length ? [...new Set([words[0], ...named])] : everyChecked;
   // The name may be written out whole after the "from": in "Sokcho from the
   // Sokcho Lighthouse" the word before "Lighthouse" is "Sokcho", not "the"
   // (Codex, 11-28). Step back over the subject's own words to where its
   // mention starts, then look at what stands before that.
+  // A preposition is stepped over only where the name itself puts it before
+  // the word that follows: "Sculptures by Merab" is the name, but in "Marina
+  // Bay Sands by Gardens by the Bay" the "by" before Gardens is the vantage,
+  // however often the name says "by" elsewhere (Codex, 11-29).
   const own = new Set(sig);
   const mentionStart = (at) => {
     for (;;) {
       const prev = hay.slice(0, at).match(/([\p{L}\p{N}]+)[^\p{L}\p{N}]*$/u);
-      if (!prev || !(own.has(stem(prev[1])) || (typo && [...own].some((o) => typoTwin(stem(prev[1]), o))))) return at;
+      if (!prev) return at;
+      const p = stem(prev[1]);
+      const next = hay.slice(at).match(/^[\p{L}\p{N}]+/u)?.[0] ?? '';
+      const ours = PREPOSITION.has(prev[1])
+        ? ownPreposition(next)
+        : own.has(p) || [...own].some((o) => forgive(o) && typoTwin(p, o));
+      if (!ours) return at;
       at = prev.index;
     }
   };
@@ -438,7 +463,10 @@ export async function commonsCandidates(query, limit = 10, subject = '', near = 
   // shows. Paris's Cherry wore a cherry tree in blossom and Shanghai's The Dome
   // another hotel's Sky Dome Bar (owner photo review 2026-11-13). Two own
   // words, or coordinates, or no Commons photo.
-  if (subject && !hasCoords && !phraseOnly && ownNameWords(subject, region).length < 2) return [];
+  // A phrase-only name is no exception here: "Hanoi Cafe in Bangkok.jpg" holds
+  // the whole phrase, and without coordinates nothing says which Hanoi Cafe it
+  // shows (Codex, 11-29). Only a city-and-kind name keeps the route it had.
+  if (subject && !hasCoords && !placeKindOnly(subject, region) && ownNameWords(subject, region).length < 2) return [];
   const ringKm = samePlaceKm(subject, region);
   // Ask for far more than we need. The filters below are aggressive on purpose,
   // and a Cloud Gate search that returned 8 rows kept only 1 of them — a
@@ -501,8 +529,8 @@ export async function commonsCandidates(query, limit = 10, subject = '', near = 
       return haversine(near.lat, near.lng, c.lat, c.lng) <= ringKm;
     })
     .filter(usableFile)
-    .filter((c) => namesSubjectNotVantage(c.title, subject, { everyWord: true }) ||
-      (besidePlace(c) && namesSubjectNotVantage(c.title, subject, { typo: true, everyWord: true })))
+    .filter((c) => namesSubjectNotVantage(c.title, subject, { everyWord: true, region }) ||
+      (besidePlace(c) && namesSubjectNotVantage(c.title, subject, { typo: true, everyWord: true, region })))
     .filter((c) => !phraseOnly || namesPhrase(c.title, subject))
     .sort((a, b) => a.index - b.index);
 
@@ -520,13 +548,22 @@ export async function commonsCandidates(query, limit = 10, subject = '', near = 
   // was never asked for. The door rule is what keeps the extra search safe.
   const atTheDoor = (c) => c.lat != null && haversine(near.lat, near.lng, c.lat, c.lng) <= BRACKET_NEAR_KM;
   const have = new Set(found.map((c) => c.url));
-  const extra = keep(await ask(bareQuery)).filter((c) => atTheDoor(c) && !have.has(c.url));
+  // A file found without the bracket must not name ANOTHER branch: "Sakura
+  // Coffee West", 22 m from the East shop, is at the door and still the wrong
+  // shop (Codex, 11-29).
+  const ours = new Set(branchCues(subject || query));
+  const extra = keep(await ask(bareQuery))
+    .filter((c) => atTheDoor(c) && !have.has(c.url) && branchCues(c.title).every((w) => ours.has(w)));
   return [...found, ...extra].slice(0, limit);
 }
 // How close a file found without the bracket must have been taken: at the
 // door, closer than any second branch would stand. Lanzhou Beef Noodles' file
 // is 2 m off; Codex's East/West branches were 111 m apart.
 const BRACKET_NEAR_KM = 0.05;
+// Words that say WHICH branch, wing or floor of a place: two shops that share a
+// name are told apart by these and by nothing else in their names.
+const BRANCH_CUE = /^(?:east|west|north|south|central|centre|center|upper|lower|annex|annexe|wing|branch|terminal|\d+f|b\d+|level|floor)$/;
+export const branchCues = (s) => [...new Set((fold(String(s ?? '')).match(/[\p{L}\p{N}]+/gu) || []).filter((w) => BRANCH_CUE.test(w)))];
 
 // The photos FILED under a performer on Commons. Category membership is the
 // identity: Haddaway's 50 stage shots are named "Sunshine Live - Die 90er Live
@@ -1032,13 +1069,15 @@ export async function commonsRanked(query, { mustInclude = [], used, allowPortra
   // proof of what it shows, and search rank is not (see the sort below). Its
   // misspelt name word still counts towards the cross-check — the same
   // allowance commonsCandidates made to let it in.
+  // Only the city's word is forgiven a letter (see namesSubjectNotVantage).
+  const cityTok = new Set(tokens(region));
   const beside = (c) => (near?.lat && near?.lng && c.lat != null &&
     haversine(near.lat, near.lng, c.lat, c.lng) <= TYPO_NEAR_KM ? 1 : 0);
   const eligible = cands
     .map((c, i) => {
       const ttok = new Set(tokens(c.title));
       const overlap = qtok.filter((t) => ttok.has(t)).length;
-      const inCross = (t) => cross.has(t) || (beside(c) === 1 && [...cross].some((x) => typoTwin(t, x)));
+      const inCross = (t) => cross.has(t) || (beside(c) === 1 && [...cross].some((x) => cityTok.has(x) && typoTwin(t, x)));
       const crossN = cross ? [...ttok].filter(inCross).length : Infinity;
       // A title token that is neither in the event name NOR a pure number is a
       // FOREIGN proper noun ("Michelangelo", "Hedgehog") = mismatch. Zero foreign
@@ -1054,7 +1093,7 @@ export async function commonsRanked(query, { mustInclude = [], used, allowPortra
       const passesMust = must.length === 0 ||
         must.some((m) => titleLc.includes(m) || containsRespaced(titleLc, m) ||
           // The anchor misspelt, by a file taken beside the place ("Sockcho").
-          (beside(c) === 1 && [...ttok].some((t) => typoTwin(t, m))));
+          (beside(c) === 1 && cityTok.has(m) && [...ttok].some((t) => typoTwin(t, m))));
       // Scenery heroes want a wide banner. For events, the RIGHT image is the
       // performer/athlete — usually a PORTRAIT — so allowPortrait relaxes the
       // aspect gate (still rejecting extreme 1:>1.8 slivers) and lets a real

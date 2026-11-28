@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { oneEditApart, namesSubjectNotVantage, commonsCandidates, commonsRanked, tokens, TYPO_NEAR_KM } from './commons.mjs';
+import { oneEditApart, namesSubjectNotVantage, commonsCandidates, commonsRanked, tokens, TYPO_NEAR_KM, branchCues } from './commons.mjs';
 import { rankVenueHits, topHitIsTied, exactNameAtSpot, pickVenueHit, fsqVenuePhotos } from './photo-sources.mjs';
 
 // 2026-11-28, 픽서님: "사진이 들어갈 만한데 안 들어간 곳이 많다." 사진 없는 공개 글을
@@ -21,17 +21,17 @@ test('한 글자 틀린 긴 낱말만 같은 낱말로 본다', () => {
 
 test('오타 허용은 부를 때만 켜진다 — 기본 이름 검사는 그대로다', () => {
   assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 2', 'Sokcho Lighthouse'), false);
-  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 2', 'Sokcho Lighthouse', { typo: true }), true);
+  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 2', 'Sokcho Lighthouse', { typo: true, region: 'Sokcho' }), true);
   // 오타를 허용해도 시점 규칙은 산다: 등대에서 찍은 시내 사진은 등대 사진이 아니다
   assert.equal(namesSubjectNotVantage('Sokcho from the Lighthouse Observatory 1', 'Sokcho Lighthouse', { typo: true }), true,
     '이름 낱말 둘 다 있다 — 시점 판정은 첫 낱말 앞을 본다');
-  assert.equal(namesSubjectNotVantage('View from Sockcho Lighthouse', 'Sokcho Lighthouse', { typo: true }), false);
+  assert.equal(namesSubjectNotVantage('View from Sockcho Lighthouse', 'Sokcho Lighthouse', { typo: true, region: 'Sokcho' }), false);
 });
 
 test('고를 때는 이름의 모든 낱말 앞을 본다 — "속초 시내, 등대 전망대에서"는 등대 사진이 아니다', () => {
   const s = 'Sokcho Lighthouse';
   assert.equal(namesSubjectNotVantage('Sokcho from the Lighthouse Observatory 1', s, { everyWord: true }), false);
-  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 2', s, { everyWord: true, typo: true }), true);
+  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 2', s, { everyWord: true, typo: true, region: 'Sokcho' }), true);
   assert.equal(namesSubjectNotVantage('Sokcho Lighthouse seen from Sokcho beach', s, { everyWord: true }), true);
   // 이름 자체에 든 by·from 은 시점이 아니다
   assert.equal(namesSubjectNotVantage('Supertree Grove, Gardens by the Bay, Singapore1', 'Gardens by the Bay', { everyWord: true }), true);
@@ -164,7 +164,7 @@ test('역방향: 괄호 안이 지점 이름이면 다른 지점 파일을 받�
 
 test('역방향: 업종 낱말은 한 글자 차이를 봐주지 않는다 (Hotel ≠ Hostel)', () => {
   assert.equal(namesSubjectNotVantage('Crystal Hostel', 'Crystal Hotel', { typo: true }), false);
-  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 1', 'Sokcho Lighthouse', { typo: true }), true);
+  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 1', 'Sokcho Lighthouse', { typo: true, region: 'Sokcho' }), true);
 });
 
 test('역방향: 이름을 통째로 다시 써도 "~에서 본" 사진은 시점으로 잡힌다', () => {
@@ -312,4 +312,86 @@ test('좌표가 있는 이름 낱말 없는 장소는 같은 이름이 50m 안�
   await withFsq({ 'MUSEUM 1': withId([{ name: 'Museum 1', distance: 300 }]) }, async () => {
     assert.deepEqual(await fsqVenuePhotos({ name: 'MUSEUM 1', lat: 35.17, lng: 129.12 }), []);
   });
+});
+
+// ── 코덱스 2차 검토(11-29): 11-28 완화가 남의 사진을 들일 수 있던 구멍 6 + 맞는 사진을 막던 2 ──
+
+test('역방향: 한 글자 봐주기는 도시 이름 낱말에만 — 가게 이름 한 글자 차이는 옆 가게다 (Maria ≠ Marta)', async () => {
+  // 고유 이름은 한 글자로 갈린다: 111m 옆 "Marta Cafe" 는 오타가 아니라 다른 카페
+  assert.equal(namesSubjectNotVantage('Marta Cafe', 'Maria Cafe', { typo: true, everyWord: true, region: 'Kyoto' }), false);
+  const near = { lat: 35, lng: 135 };
+  const got = await withCommons([page('Marta Cafe', 35.001, 135, 0)], () =>
+    commonsCandidates('Maria Cafe', 10, 'Maria Cafe', near, { region: 'Kyoto' }));
+  assert.deepEqual(got, []);
+  const ranked = await withCommons([page('Marta Cafe Kyoto', 35.0001, 135, 0)], () =>
+    commonsRanked('Maria Cafe Kyoto', { subject: 'Maria Cafe', near, region: 'Kyoto', crossCheck: tokens('Maria Cafe Kyoto'), minCross: 2, mustInclude: ['maria'] }));
+  assert.deepEqual(ranked, [], '이름 고리(mustInclude)도 가게 이름 오타는 봐주지 않는다');
+  // 도시 이름 오타는 여전히 봐준다(속초등대 그대로)
+  assert.equal(namesSubjectNotVantage('Sockcho Lighthouse 1', 'Sokcho Lighthouse', { typo: true, everyWord: true, region: 'Sokcho' }), true);
+});
+
+test('역방향: 이름에 "by" 가 있어도 그 앞의 "by" 는 시점이다 (Marina Bay Sands by Gardens by the Bay)', () => {
+  assert.equal(namesSubjectNotVantage('Marina Bay Sands by Gardens by the Bay', 'Gardens by the Bay', { everyWord: true, region: 'Singapore' }), false);
+  assert.equal(namesSubjectNotVantage('Supertree Grove, Gardens by the Bay, Singapore1', 'Gardens by the Bay', { everyWord: true, region: 'Singapore' }), true);
+});
+
+test('고유 이름이 앞에 제대로 나오면 뒤쪽 남의 이름 속 업종 낱말은 시점으로 안 본다 (Wat Arun)', () => {
+  assert.equal(namesSubjectNotVantage('Wat Arun seen from the Temple of Wat Pho', 'Wat Arun Temple', { everyWord: true, region: 'Bangkok' }), true);
+  // 도시+업종뿐인 이름은 여전히 모든 낱말을 본다
+  assert.equal(namesSubjectNotVantage('Sokcho from the Sokcho Lighthouse', 'Sokcho Lighthouse', { everyWord: true, region: 'Sokcho' }), false);
+  // 고유 이름이 "~에서" 뒤에 있으면 시점
+  assert.equal(namesSubjectNotVantage('Udo from Seongsan Ilchulbong', 'Seongsan Ilchulbong', { everyWord: true, region: 'Jeju' }), false);
+});
+
+test('역방향: 괄호 없이 다시 찾은 파일이 문 앞이어도 다른 지점 이름을 달았으면 받지 않는다 (22m 옆 West)', async () => {
+  assert.deepEqual(branchCues('Sakura Coffee West'), ['west']);
+  const near = { lat: 35, lng: 135 };
+  const got = await withCommons(everyWordSearch([page('Sakura Coffee West', 35.0002, 135, 0)]), () =>
+    commonsCandidates('Sakura Coffee (East)', 10, 'Sakura Coffee (East)', near, { region: 'Kyoto' }));
+  assert.deepEqual(got, []);
+});
+
+test('역방향: 좌표 없으면 "이름 낱말 없는 이름"도 통째 구절만으로는 받지 않는다 (Hanoi Cafe in Bangkok)', async () => {
+  const got = await withCommons([page('Hanoi Cafe in Bangkok', null, null, 0)], () =>
+    commonsCandidates('Hanoi Cafe', 10, 'Hanoi Cafe', null, { region: 'Hanoi' }));
+  assert.deepEqual(got, []);
+});
+
+test('역방향: 50m 예외에서 층·호수 괄호도 지점이다 (1F ≠ 2F)', () => {
+  assert.equal(exactNameAtSpot('The Coffee House (1F)', [{ name: 'The Coffee House (2F)', distance: 0 }]), null);
+  assert.ok(exactNameAtSpot('Museum 1', [{ name: 'MUSEUM 1', distance: 6 }]));
+});
+
+test('같은 괄호를 띄어 쓴 것뿐이면 같은 지점이다 (Tiantan = Tian Tan)', () => {
+  const ranked = rankVenueHits('Temple of Heaven (Tiantan)', 'Beijing, China', [{ name: 'Temple of Heaven (Tian Tan)', distance: 5 }]);
+  assert.equal(ranked.length, 1);
+});
+
+test('역방향: 첫 낱말로 다시 찾을 때 우리 이름의 지점 표시(East)를 안 단 가게는 받지 않는다', async () => {
+  await withFsq({
+    'Sakura Coffee': [],
+    sakura: withId([{ name: 'Sakura Coffee', distance: 1000 }]),
+  }, async (asked) => {
+    assert.deepEqual(await fsqVenuePhotos({ name: 'Sakura Coffee (East)', near: 'Kyoto, Japan' }), []);
+    assert.ok(!asked.some((a) => a.includes('/photos')));
+  });
+  // 같은 표시를 단 곳은 받는다
+  await withFsq({
+    'Sakura Coffee': [],
+    sakura: withId([{ name: 'Sakura Coffee East', distance: 1000 }]),
+  }, async () => {
+    assert.equal((await fsqVenuePhotos({ name: 'Sakura Coffee (East)', near: 'Kyoto, Japan' })).length, 1);
+  });
+});
+
+test('역방향: 이름 낱말 셋 중 둘만 맞는 옆 가게는 고리·교차 검사에서도 오타로 봐주지 않는다 (Marta Rosa Cafe)', async () => {
+  const near = { lat: 35, lng: 135 };
+  const file = [page('Marta Rosa Cafe', 35.0001, 135, 0)];
+  // 이름 고리(mustInclude) — 가게 이름 낱말은 한 글자도 봐주지 않는다
+  assert.deepEqual(await withCommons(file, () => commonsRanked('Maria Rosa Cafe Kyoto', { subject: 'Maria Rosa Cafe', near, region: 'Kyoto', crossCheck: tokens('Maria Rosa Cafe Kyoto'), minCross: 2, mustInclude: ['maria'] })), []);
+  // 교차 검사 — 틀린 가게 이름 낱말은 공유 낱말로 세지 않는다
+  assert.deepEqual(await withCommons(file, () => commonsRanked('Maria Rosa', { subject: 'Maria Rosa Cafe', near, region: 'Kyoto', crossCheck: tokens('Maria Rosa'), minCross: 2 })), []);
+  // 도시 이름 오타는 교차 검사에서 센다 (속초 그대로)
+  const ok = await withCommons([page('Rosa Cafe Kioto', 35.0001, 135, 0)], () => commonsRanked('Rosa Cafe Kyoto', { subject: 'Rosa Cafe', near, region: 'Kyoto', crossCheck: tokens('Rosa Kyoto'), minCross: 2 }));
+  assert.equal(ok.length, 1);
 });

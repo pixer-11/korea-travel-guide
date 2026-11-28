@@ -10,6 +10,7 @@
 //  must still pass scripts/lib/vision-check.mjs before it is written — the
 //  source only supplies candidates, the AI vision gate decides.
 // ─────────────────────────────────────────────────────────────
+import { branchCues } from './commons.mjs';
 
 // Foursquare has TWO auth generations: new "Service API Keys" (Bearer + the
 // places-api.foursquare.com host + a version header) and legacy v3 keys (raw
@@ -204,7 +205,11 @@ export function rankVenueHits(name, near, results, { event = false } = {}) {
     // the other shop, however much of the name it shares (Codex, 11-28).
     const ourBranch = bracketWords(name);
     const theirBranch = bracketWords(r.name);
-    if (ourBranch.length && theirBranch.length && !theirBranch.some((t) => ourBranch.includes(t))) continue;
+    // "(Tiantan)" and "(Tian Tan)" are one bracket spelt two ways (Codex, 11-29).
+    const ourSq = ourBranch.join('');
+    const theirSq = theirBranch.join('');
+    if (ourBranch.length && theirBranch.length && !theirBranch.some((t) => ourBranch.includes(t)) &&
+        !ourSq.includes(theirSq) && !theirSq.includes(ourSq)) continue;
     const core = coreFlat(r.name);
     ranked.push({ r, score, contained: core.length >= 3 && oursFlat.includes(core) ? core.length : 0 });
   }
@@ -243,13 +248,17 @@ export function exactNameAtSpot(name, results) {
   if (ours.length < 3) return null;
   // Brackets may only differ when they hold the name in another script:
   // "The Coffee House (North Wing)" is not "(South Wing)" (Codex, 11-28).
+  // "(1F)" against "(2F)" holds no word of three letters and is still another
+  // floor (Codex, 11-29): any Latin letter or digit in a bracket counts.
   const same = (r) => flatName(r.name) === flatName(name) ||
-    (coreFlat(r.name) === ours && !bracketWords(r.name).length && !bracketWords(name).length);
+    (coreFlat(r.name) === ours && !latinBracket(r.name) && !latinBracket(name));
   // Nearest first: a namesake 40 m off must not beat the venue at 3 m.
   return (results || [])
     .filter((r) => r.distance != null && r.distance <= EXACT_NAME_NEAR_M && same(r))
     .sort((a, b) => a.distance - b.distance)[0] ?? null;
 }
+
+const latinBracket = (s) => (String(s).match(/\([^)]*\)/g) || []).some((b) => /[a-z0-9]/i.test(b));
 
 // The Latin words inside a name's brackets — a branch or wing ("Seongsu",
 // "South Wing"), as opposed to the same name in Hangul or kana.
@@ -344,8 +353,13 @@ export async function fsqVenuePhotos({ name, lat, lng, near, limit = 4, landmark
     if (!hit && !event && lead && lead !== flatName(short)) {
       const again = await search(lead);
       if (again.ok) {
+        // Our name says which branch ("Sakura Coffee (East)"): a hit that does
+        // not say the same is any branch of the chain, and the lead-word search
+        // is where all of them come back (Codex, 11-29).
+        const cues = branchCues(name);
         const ranked = rankVenueHits(name, near, pool((await again.json()).results || []), { event })
-          .filter((h) => moreThanTheLead(name, near, h, lead));
+          .filter((h) => moreThanTheLead(name, near, h, lead))
+          .filter((h) => { const theirs = branchCues(h.r.name); return cues.every((w) => theirs.includes(w)); });
         if (ranked.length && !topHitIsTied(ranked)) hit = ranked[0].r;
         else if (ranked.length) console.log(`  [fsq] "${name}": ${ranked.length} branches answer to "${lead}" with nothing to tell them apart — refusing`);
       }
