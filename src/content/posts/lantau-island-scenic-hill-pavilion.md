@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 30
     y: 35
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/6890138_VoFzR0BWeNtCa0FfYbM9tqZCb2kyclUyWFZGtEvSu9Q.jpg"
+    credit: "Photo: Foursquare user content (Scenic Hill)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/4f4b137fe4b093da146569f9"
 place:
   id: "ChIJL_mYC7ziAzQRPU87rXsiuL8"
   name: "Scenic Hill Pavilion"
@@ -62,6 +66,7 @@ faq:
     a: "No. There are no shops or water on the trail or at the top, so buy supplies in Tung Chung or at the airport before you start."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## A hill the airport left standing

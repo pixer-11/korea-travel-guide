@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 45
     y: 25
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/84622474_cLucMnVenLr4AiveRTjpWTBCW3nxFCrnusRHZYiFsM0.jpg"
+    credit: "Photo: Foursquare user content (Librería Rayuela)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/4c9c9d2319fb9c748b9d1c5e"
 place:
   id: "ChIJby9lur_3cg0R-ax6pN5cgmg"
   name: "Librería Rayuela"
@@ -51,6 +55,7 @@ faq:
     a: "Yes. Spanish children's picture books and books by Málaga or Andalusian authors make good souvenirs. When you pay, ask \"¿Me lo envuelve para regalo?\" to have it gift-wrapped, which Spanish bookshops often do."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## A bookshop named after a game of hopscotch

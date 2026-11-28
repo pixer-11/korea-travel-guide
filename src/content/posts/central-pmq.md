@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 60
     y: 40
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/84453337_lZoFLV_KWKHpKRg9R36RwJk4u0O-9U0BsTwzG26wR4A.jpg"
+    credit: "Photo: Foursquare user content (PMQ (元創方))"
+    license: "foursquare"
+    source: "https://foursquare.com/v/51f788118bbdc0a9b76d5189"
 place:
   id: "ChIJq6q6jXsABDQRstiV2TVhFpE"
   name: "PMQ"
@@ -63,6 +67,7 @@ faq:
     a: "Tai Kwun is a short walk east. Man Mo Temple and the antique shops are along Hollywood Road, and SoHo's restaurants are right outside."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## Two blocks, one courtyard, dozens of studios

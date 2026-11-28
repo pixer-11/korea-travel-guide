@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 70
     y: 40
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/2573088_U99hYgovuiy0CgtF6vE9g20lZRIeJIeCQRC4TKeGagk.jpg"
+    credit: "Photo: Foursquare user content (Kelly & Walsh)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/4b0588ddf964a52088dd22e3"
 place:
   id: "ChIJgwS5y2cABDQR06T0xvKc0Ls"
   name: "Kelly and Walsh"
@@ -63,6 +67,7 @@ faq:
     a: "Hong Kong Park and Flagstaff House Museum of Tea Ware are a short walk uphill, and the Peak Tram lower terminus is further along Garden Road. Wan Chai's markets are east along Queensway."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## A bookshop above Queensway

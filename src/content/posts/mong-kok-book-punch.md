@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 50
     y: 55
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/2134461_Gm2gut1UlfUOEI_xt_uZbkeUNQ01H5aVZnUp66-JNKQ.jpg"
+    credit: "Photo: Foursquare user content (Book Punch)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/5f66e3bdc58a6f11051a19b8"
 place:
   id: "ChIJ0bO_f9ABBDQR0f8E628_Plk"
   name: "一拳書館 Book Punch"
@@ -42,6 +46,7 @@ faq:
     a: "The leather craft shops and cafés along Tai Nan Street, Yuen Po Street Bird Garden, the Flower Market Road stalls, and the fabric streets and Apliu Street market in Sham Shui Po."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 Look up, not around. On Tai Nan Street the shop signs at street level belong to leather suppliers, hardware sellers and cafés. The bookshop you came for is three storeys above them, behind a building lobby that looks like any other in Kowloon. That's the whole point of Book Punch, and of the Hong Kong habit it belongs to.

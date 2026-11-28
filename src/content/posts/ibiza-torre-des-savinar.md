@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 45
     y: 45
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/85149441_aMMRLf1EfJLuPatutj7m22TEQwaiupRFNlSBdOJyR-0.jpg"
+    credit: "Photo: Foursquare user content (Torre de Savinar (Torre Pirata))"
+    license: "foursquare"
+    source: "https://foursquare.com/v/4d4449bc14aa8cfa38cc643d"
 place:
   id: "ChIJpwwY4n9NmRIRRHoZ6k4aAZg"
   name: "Torre des Savinar"
@@ -50,6 +54,7 @@ faq:
     a: "Sa Pedrera (Atlantis) is directly below and reached by a difficult path. Cala d'Hort beach and its restaurants are just down the road, and Cala Vadella and Cala Carbó are a short drive away."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## A stone drum above Es Vedrà

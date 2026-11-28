@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 50
     y: 50
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/7141761_wLcH3vjua72WBxl9MNMHBlFNdHVcLkEFyJtpe5znz7U.jpg"
+    credit: "Photo: Foursquare user content (King Kong Hill)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/57c370e7498e926bc37ff761"
 place:
   id: "ChIJKQKvo4Y21i0RNK-utUYdcgQ"
   name: "King Kong Hill"
@@ -77,6 +81,7 @@ faq:
     a: "Allow two to three hours for the sunrise at King Kong Hill, including the walk from Cemoro Lawang. Add a few more hours if you plan to cross the Sea of Sand and climb to Bromo's crater afterwards."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## A ledge above the sand sea

@@ -14,7 +14,11 @@ heroImage:
   focus:
     x: 60
     y: 55
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/64259734_-toDHta6SNYQgfNVWLoorJDNJ6cztdOTfhKYS8Al2Is.jpg"
+    credit: "Photo: Foursquare user content (Tegallalang Rice Terraces)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/4d0473019d33a143bb61bb78"
 place:
   id: "ChIJ4wD5Iwsi0i0R7QRsOGmJGo0"
   name: "Tegallalang Rice Terrace"
@@ -69,6 +73,7 @@ faq:
     a: "Allow 1.5–2 hours to walk down to the stream and back up, longer if you plan to use the swing or stop at a ridge café."
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-11-28'
 ---
 
 ## A valley cut into steps
