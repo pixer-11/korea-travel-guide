@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Six skaters per discipline, one weekend
 
 Most of the season is about qualifying for this. The Grand Prix Final closes out the autumn Grand Prix series. Its field is the top six entries in each discipline: men, women, pairs and ice dance, ranked on points from the series events.
@@ -81,7 +80,7 @@ The Beijing Subway is the practical way to cross the city. It is cheap and signe
 - **DiDi** for ride-hailing after evening sessions, when queues at the nearest station are long
 - **Layers and lip balm**, because the heating indoors and the dry air outside crack skin quickly
 
-Visitors often stay near a subway line that connects directly to the venue. Between sessions, the long gap is easy to fill with lunch in a nearby hotpot or roast duck restaurant.
+Visitors often stay near a subway line that connects directly to the venue. Between sessions, the long gap is easy to fill with a local lunch near the arena.
 
 ## Rinkside manners at a skating final
 

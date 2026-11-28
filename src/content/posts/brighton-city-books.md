@@ -52,7 +52,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A bookshop where Brighton turns into Hove
 
 Western Road changes its mind halfway along. At the Clock Tower end it is all chain shops, phone cases and crowds heading for Churchill Square. Keep walking west and the shopfronts narrow and the traffic eases. Somewhere past the city boundary the street turns into Hove.
@@ -104,7 +103,7 @@ Continue west along the coast and you reach Adelaide Crescent and Palmeira Squar
 
 ## A slow afternoon from the shop to the sea
 
-The whole outing fits into a relaxed half day. Here is one way to put it together:
+The whole outing fits into a relaxed half day. A simple route:
 
 1. **Start at City Books.** Allow 30–45 minutes if you like to read first pages before you choose.
 2. **Walk south through Brunswick Square** to the promenade.

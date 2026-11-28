@@ -41,7 +41,7 @@ heroImage:
 ---
 ## A festival of lights on the city's main street
 
-The festival turns Auckland's commercial spine over to Diwali for one weekend. The BNZ Auckland Diwali Festival was set for Saturday, October 31 to Sunday, November 1, 2026. Its site covered Aotea Square and the adjoining stretch of Queen Street.
+The festival turns Auckland's commercial spine over to Diwali for one weekend. The BNZ Auckland Diwali Festival was set for Saturday, October 31, 2026 to Sunday, November 1, 2026. Its site covered Aotea Square and the adjoining stretch of Queen Street.
 
 The announced format was simple and generous. Indian food vendors lined the route, performers had the stage, and fireworks marked the celebration. Entry was free, which tends to draw a real cross-section of the city: families, office workers, students and people who just wander up from the harbour.
 

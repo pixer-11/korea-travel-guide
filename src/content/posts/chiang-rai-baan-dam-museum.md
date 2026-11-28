@@ -65,7 +65,6 @@ aiGenerated: true
 draft: false
 updatedDate: "2026-08-31"
 ---
-
 The road out of Chiang Rai city toward Nang Lae is flat and green, lined with longan orchards, and gives no hint of what's coming. Then you turn into a compound and the first black roofline appears through the trees, steep, temple-like, but wrong somehow, too severe to be a real wat. That's the point. Thawan Duchanee, one of Thailand's most celebrated modern artists, spent decades building this place as his home and studio, and it reads less like a museum than the inside of someone's dream.
 
 ## Why go
@@ -92,6 +91,6 @@ Go on the earlier side of the day. Mornings tend to be calmer, while weekend aft
 
 ## How to visit like a local
 
-There's no need to book ahead (this isn't a timed-entry site, and the grounds are large enough to absorb visitors without ever feeling like a queue. Pay at the entrance gate; card machines aren't always reliable this far from the city center, so carry cash in small bills just in case. Wear something you don't mind removing shoes for, since some of the interiors require it, and dress modestly) this is treated with the same respect as a temple, even though it isn't one.
+There's no need to book ahead (this isn't a timed-entry site, and the grounds are large enough to absorb visitors without ever feeling like a queue). Pay at the entrance gate; card machines aren't always reliable this far from the city center, so carry cash in small bills just in case. Wear something you don't mind removing shoes for, since some of the interiors require it, and dress modestly; this is treated with the same respect as a temple, even though it isn't one.
 
 Thai visitors often refer to it simply as "Baan Dam," meaning Black House, so use that name with a driver rather than "museum." The etiquette mistake tourists make most is rushing through in 20 minutes for photos and missing the smaller back buildings entirely, locals and repeat visitors know the real character of the place is in those quieter side halls, not the main entrance hall everyone photographs first.

@@ -37,7 +37,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Five days of tech in December
 
 GITEX Global 2026 runs from Monday, December 7 to Friday, December 11. For decades the show was an October fixture, so a December edition is a real change for regular visitors. It's one of the largest technology exhibitions anywhere, and exhibitors and delegates fly in from across the world.
@@ -51,7 +50,7 @@ Dubai World Trade Centre organises GITEX. The organiser publishes the venue, hal
 Both of Dubai's big exhibition grounds sit on the Metro Red Line:
 
 - **Dubai World Trade Centre:** World Trade Centre station, with a covered walkway into the complex.
-- **Dubai Exhibition Centre, Expo City Dubai:** Expo 2020 station, the Red Line's southern terminus branch.
+- **Dubai Exhibition Centre, Expo City Dubai:** Expo 2020 station.
 
 Taxis and ride-hailing queue at the main gates, but Sheikh Zayed Road jams at rush hour during big shows. That's why many delegates take the Metro. A Nol card covers Metro, buses and trams.
 

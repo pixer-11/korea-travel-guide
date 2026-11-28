@@ -66,7 +66,7 @@ A Tuesday show meant the trip out overlapped with Bangkok's rush hour. For weekd
 
 Tickets for the Bangkok show were sold through the tour organiser, which also set the ticket tiers, seating plans and entry rules. Resale listings on social media are where Thai fans most often report getting scammed, and the organiser's own outlet was the only reliable place to buy.
 
-Ticket prices were set per zone.
+Ticket prices depended on the seating and standing tiers set by the organiser.
 
 ## How a Bangkok concert night runs
 

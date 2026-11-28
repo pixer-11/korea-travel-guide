@@ -43,7 +43,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Bamboo arches over every street
 
 Denpasar looks different in mid-January 2027. Tall curved bamboo poles called *penjor* stand outside nearly every house gate. Their tips hang over the road, hung with woven palm leaf, rice and small offerings, so whole streets become a row of arches.
@@ -54,7 +53,7 @@ That is the visible sign of Galungan, Bali's most important Hindu festival cycle
 
 This edition runs from January 13 to 23, 2027. The days in between are not all equal, so it helps to know the shape of the cycle:
 
-- **Tuesday 12 January, Penampahan Galungan:** the preparation day. Families slaughter pigs and cook *lawar* and *babi guling* for the feast, and the penjor go up.
+- **The day before Galungan, Penampahan Galungan:** the preparation day. Families slaughter pigs and cook *lawar* and *babi guling* for the feast, and the penjor go up.
 - **Wednesday 13 January, Galungan:** families pray at household shrines, then at village and district temples, dressed in white and in ceremonial *kebaya*.
 - **Thursday 14 January, Umanis Galungan:** a visiting day, when people travel to relatives and home villages.
 - **Saturday 23 January, Kuningan:** the closing day, with offerings of yellow rice and woven *tamiang* discs. Prayers traditionally finish before midday, when the ancestors are believed to depart.

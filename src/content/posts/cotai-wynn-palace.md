@@ -86,7 +86,7 @@ The doors are open 24 hours every day. That makes the fountain your scheduling a
 - **Age limit:** you must be 21 to enter the casino floor. Security checks ID, so carry your passport.
 - **Photos:** keep your camera away from the gaming tables. Photography is fine in the lobby and by the lake.
 - **Dress:** smart casual works everywhere. Beachwear and sleeveless vests for men are likely to be turned away at the casino entrance.
-- **Money:** Hong Kong dollars are used at the tables and widely accepted at outlets. Cards work at the restaurants and shops.
+- **Money:** Macau patacas and Hong Kong dollars are both accepted at the tables and widely accepted at outlets. Cards work at the restaurants and shops.
 - **Tipping:** restaurants usually add a service charge, so look at the bill before you leave extra.
 
 Because the resort is so popular, weekend evenings and Chinese public holidays bring the biggest crowds. On those nights the queues for the SkyCab and the dining reservations fill fastest. Coming midweek, or by the lake during the day, gets you the floral displays with far fewer people in your photos.

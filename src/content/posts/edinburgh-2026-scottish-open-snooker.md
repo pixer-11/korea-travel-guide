@@ -44,7 +44,7 @@ draft: false
 
 The tournament runs for a full week. The BetVictor Scottish Open plays Meadowbank Sports Centre from 14 to 20 December 2026. It is one of the four Home Nations events, alongside the English, Northern Ireland and Welsh Opens, and it counts toward the world rankings.
 
-The early days put several tables in the hall at once, so a single ticket shows you several matches running side by side. As the draw gets smaller, the tables come out until one remains for the final on Sunday 20 December. The winner lifts the Stephen Hendry Trophy, named after Scotland's seven-time world champion.
+The early days put several tables in the hall at once, so a single ticket shows you several matches running side by side. As the draw gets smaller, the tables come out until one remains for the final on Sunday 20 December. The winner lifts the Stephen Hendry Trophy, named after Stephen Hendry, Scotland's seven-time world champion.
 
 ## Tickets and sessions
 

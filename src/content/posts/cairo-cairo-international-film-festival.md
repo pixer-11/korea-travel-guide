@@ -50,7 +50,7 @@ The Opera House itself is a white building with domes, finished in 1988 with Jap
 
 ## The 47th edition: dates and setting
 
-The Cairo International Film Festival was set for **November 11 to November 20, 2026**. This was its 47th edition. The festival began in 1976, which makes it Egypt's oldest film festival and one of the longest-running in the Arab world.
+The Cairo International Film Festival runs for ten days each November. This was its 47th edition. The festival began in 1976, which makes it Egypt's oldest film festival and one of the longest-running in the Arab world.
 
 It is also the region's most prestigious. Cairo holds accreditation from FIAPF, the international federation of film producers, as a competitive feature film festival. That puts it in the same category as Cannes, Berlin and Venice, and for decades it was the only Arab or African festival with that status.
 

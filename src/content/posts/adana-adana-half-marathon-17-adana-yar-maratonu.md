@@ -39,7 +39,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A winter race in a summer city
 
 Adana has a reputation for heat. In July and August the Çukurova plain is one of the hottest places in Turkey, and nobody sensible runs 21 kilometres through it at midday.
@@ -86,7 +85,7 @@ Visiting runners usually stay in the central districts of Seyhan or Çukurova. B
 
 Adana eats meat for breakfast, and race weekend is a good excuse to join in. The local morning tradition is ciğer: skewered lamb liver grilled over charcoal and served with flatbread, raw onion and herbs. Most runners save it for the morning after.
 
-After the finish, the obvious order is Adana kebabı. This is the hand-minced lamb kebab pressed onto a wide flat skewer, and it's named after the city. Here is how ordering usually works:
+After the finish, the obvious order is Adana kebabı. This is the hand-minced lamb kebab pressed onto a wide flat skewer, and it's named after the city. A few things to know before ordering:
 
 - **Ask for it acılı or acısız.** That means spicy or mild. In Adana, spicy is the default.
 - **Expect the side plates first.** Usually that's onion with sumac, parsley, grilled peppers and tomatoes, plus a stack of thin lavaş.

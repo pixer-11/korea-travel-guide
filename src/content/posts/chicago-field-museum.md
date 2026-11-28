@@ -68,12 +68,11 @@ faq:
 aiGenerated: true
 updatedDate: "2026-08-31"
 ---
-
 ## Why go
 
 The moment you step through the north doors into Stanley Field Hall, the scale of the place hits you before you've read a single label. Skylights three stories up throw pale light down onto a cast of a titanosaur skeleton stretched almost the length of a football field, its neck curving up toward a mezzanine lined with totem poles. This is the Field Museum's great trick: it doesn't ease you in, it opens with a room built to make you feel small.
 
-Somewhere off to the side, in her own gallery now, is Sue (the largest, most complete T. rex skeleton ever found, 40 feet of fossil that the museum bought at auction in the 1990s and has anchored its identity around ever since. That single specimen, plus the sheer range of what's under this roof) Egyptian mummies, an underground "Underground Adventure" bug tunnel, taxidermied lions, meteorites, gemstones, is why the museum pulls well over 30,000 visitor reviews online with a rating that hovers near the top of the scale for big-city natural history museums.
+Somewhere off to the side, in her own gallery now, is Sue (the largest, most complete T. rex skeleton ever found, 40 feet of fossil that the museum bought at auction in the 1990s and has anchored its identity around ever since). That single specimen, plus the sheer range of what's under this roof — Egyptian mummies, an underground "Underground Adventure" bug tunnel, taxidermied lions, meteorites, gemstones — is why the museum pulls well over 30,000 visitor reviews online with a rating that hovers near the top of the scale for big-city natural history museums.
 
 ## Getting there
 
@@ -83,7 +82,7 @@ The Roosevelt Road Metra stop and the CTA Red/Orange/Green Line's Roosevelt stat
 
 ## What to see
 
-Give Sue real time (the skeleton has its own second-floor gallery now with context on how she was discovered in South Dakota and prepared for display. From there, the Egypt exhibit on the ground floor recreates a mastaba tomb you actually walk through, dim and low-ceilinged, with two dozen real mummies in the surrounding cases. Upstairs, the Grainger Hall of Gems and the meteorite collection reward a slower pace) cases of raw and cut stones lit like jewelry-store windows.
+Give Sue real time (the skeleton has its own second-floor gallery now with context on how she was discovered in South Dakota and prepared for display). From there, the Egypt exhibit on the ground floor recreates a mastaba tomb you actually walk through, dim and low-ceilinged, with two dozen real mummies in the surrounding cases. Upstairs, the Grainger Hall of Gems and the meteorite collection reward a slower pace — cases of raw and cut stones lit like jewelry-store windows.
 
 Families gravitate to the Crown Family PlayLab and the walk-through "Underground Adventure," where the corridors are scaled up so you feel insect-sized among oversized roots and beetles. Set aside at least three hours for a first visit, four if you want the special ticketed exhibit that rotates through the west galleries. Check what's currently showing before you go, since these change throughout the year.
 

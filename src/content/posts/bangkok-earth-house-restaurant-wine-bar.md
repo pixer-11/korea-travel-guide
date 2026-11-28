@@ -125,7 +125,7 @@ Portions favor quality over quantity, so plan on two or three dishes per person 
 
 Hours shift through the week, so check the day before you plan around it. Weekdays see a later opening, with no morning or lunch service those days. Weekends open earlier, making weekend mornings the window for brunch. It's closed all day Monday.
 
-Weekends are the busiest stretch overall, with steady traffic from noon straight through to closing. If you want the dining room closer to yourself, come on a weekend morning before noon, or on a weekday after the 8 to 9pm peak, since the forecast flags no standout quiet hour.
+Weekends are the busiest stretch overall, with steady traffic from noon straight through to closing. If you want the dining room closer to yourself, come on a weekend morning before noon, or on a weekday after the 8 to 9pm peak.
 
 ## How to visit like a local
 
@@ -139,4 +139,4 @@ Earth House isn't a hidden name exactly, but it still flies well under the radar
 
 The mistake most first-timers make is treating it like a quick coffee stop. Earth House rewards a slower pace, a full meal, a glass or two, and enough time to notice the garden light shifting through the afternoon.
 
-Give yourself 90 minutes to two hours for a proper visit, longer if you're working through the wine list. Pair it with a wander down Thong Lo's side streets afterward, since the neighborhood's small galleries and design shops keep similarly relaxed hours.
+Give yourself 90 minutes to two hours for a proper visit, longer if you're working through the wine list. Pair it with a wander down Thong Lo's side streets afterward, since the neighborhood keeps a similarly relaxed pace.

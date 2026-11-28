@@ -127,7 +127,7 @@ There's a viewing point near the front where the three towers line up almost sym
 
 ## When to go
 
-The park runs 8am to 6:30pm, and that entire window counts as the calmer stretch of the day according to visitor traffic patterns, but within it, weekends between 10am and 5pm are when tour groups and day-trippers from Bangkok stack up hardest. If you're visiting on a Saturday or Sunday, arriving close to 8am or after 5pm gets you the ruins with far fewer people crossing your frame.
+The park runs 8am to 6:30pm, but weekends between 10am and 5pm are when tour groups and day-trippers from Bangkok stack up hardest. If you're visiting on a Saturday or Sunday, arriving close to 8am or after 5pm gets you the ruins with far fewer people crossing your frame.
 
 Early morning also means softer light and cooler temperatures, which matters here since there's almost no shade across the open field. Weekday visits are comparatively easy any time within opening hours.
 

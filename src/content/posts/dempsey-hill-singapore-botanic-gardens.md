@@ -112,7 +112,7 @@ Expect mid-range to pricier options (Italian, Mediterranean, contemporary Asian)
 
 This is one of Singapore's most-visited attractions, so beating the crowds is the real skill here, not finding a secret corner. Come at opening or after the dinner hour. The gardens stay lit and walkable until midnight, and evenings are noticeably cooler and quieter.
 
-Entry to the main gardens is free; only the National Orchid Garden charges admission, payable by card or via the SingPass-linked booking system in recent years, confirm current pricing before you go. Bring a reusable water bottle; refill stations are scattered near the visitor centres.
+Entry to the main gardens is free; only the National Orchid Garden charges admission, so confirm current pricing before you go. Bring a reusable water bottle; refill stations are scattered near the visitor centres.
 
 Wear proper walking shoes, not sandals, paths are paved but the park is genuinely large and shadeless stretches add up. The most common tourist mistake is treating this as a quick 45-minute photo stop; locals treat it as a proper morning or evening outing, often pairing it with brunch or dinner up at Dempsey Hill.
 

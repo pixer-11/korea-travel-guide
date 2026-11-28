@@ -43,12 +43,11 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Edinburgh opens the run
 
 Edinburgh opens the tour. The Britpop Tour starts here, ahead of every other UK date, and it is the first live outing for songs from Britpop. Opening nights usually show the setlist and staging before anyone has seen them, which is part of the appeal for fans who travel up for the first show.
 
-From Scotland the tour plays on across the UK. It then heads abroad and closes in Lima, Peru, on 12 December 2026, so the Edinburgh date opens a run lasting most of the year.
+From Scotland the tour plays on across the UK before heading abroad, so the Edinburgh date opens a run lasting most of the year.
 
 ## What the Britpop album brings to the stage
 

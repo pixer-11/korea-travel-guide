@@ -86,7 +86,7 @@ The address associated with the reserve sits in Scala's municipal territory, tho
 
 The signature sight is a series of waterfalls tumbling through the ravine, framed by ferns, wild fig, and the papery bark of ancient plane trees. Along the way you'll pass roofless stone mill ruins, small footbridges, and stretches where the path narrows to a single stepping-stone line above the stream. The full reserve extends further into a strictly protected core zone with limited access (sometimes requiring a permit or guide), but the lower and middle sections, where most of the ruins and waterfalls are, are open to ordinary walkers on the marked trail.
 
-Give yourself 2.5 to 4 hours for a there-and-back walk at an unhurried pace, more if you continue on to Pontone or Scala and come back by bus. The trail is rocky, sometimes slick with spray, and involves real elevation gain, so this isn't a stroll in sandals, trail runners or hiking shoes make a genuine difference here.
+Give yourself 2.5 to 4 hours for a there-and-back walk at an unhurried pace, more if you continue on to Pontone or Scala and come back by bus. The trail is rocky, sometimes slick with spray, and involves real elevation gain, so this isn't a stroll in sandals; trail runners or hiking shoes make a genuine difference here.
 
 ## When to go
 

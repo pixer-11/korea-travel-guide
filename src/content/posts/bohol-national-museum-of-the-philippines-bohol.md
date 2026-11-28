@@ -102,7 +102,7 @@ Weekday mornings tend to be a safe, unhurried bet if your itinerary allows it.
 
 This is still very much an under-the-radar stop on most Bohol itineraries, which means you can move through it without jostling for space in front of a display case.
 
-- **Pay at the entrance**, follow whatever check-in process the staff have in place, and bring small bills just in case.
+- **Check in at the entrance**, follow whatever check-in process the staff have in place, and bring small bills just in case.
 - **Dress respectfully**. It's a heritage government building, not a beach, so shorts and slippers are fine but swimwear isn't appropriate.
 - **Go slow with the ground-floor architecture**, many visitors rush to the exhibits and miss the building's own restored details.
 - **Ask the staff**, attendants are often happy to point out which galleries are new or being rotated, since not everything is signposted from the entrance.
@@ -112,4 +112,4 @@ The mistake most travelers make is treating this as a rushed pit stop between th
 
 ## Nearby to pair it with
 
-Once you're done, Tagbilaran's Plaza Rizal and the Dagohoy Monument are both walkable, and it's a short tricycle ride to the port if you're heading onward to Panglao Island's beaches. Most visitors treat the museum as a half-day-morning anchor before continuing inland toward the Chocolate Hills or Loboc River in the afternoon.
+Once you're done, Tagbilaran's Plaza Rizal and the Dagohoy Monument are both walkable, and it's a short tricycle ride to the port if you're heading onward to Panglao Island's beaches. Most visitors treat the museum as a quick morning stop before continuing inland toward the Chocolate Hills or Loboc River in the afternoon.

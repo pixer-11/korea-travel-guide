@@ -51,7 +51,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Stand at the railing behind Customs House and Marina Bay opens up in front of you. Marina Bay Sands' three towers and their ship-shaped SkyPark sit on the far shore. The ArtScience Museum's white petals are to the left of them, and the bay's dark water takes up everything in between.
 
 City View is the name on the map for this stretch of Collyer Quay at number 70. It doesn't get many reviews, but the few it has are very good. It's a quieter find than the Merlion's crowded viewing deck a short walk north, and it looks at the same skyline.
@@ -100,7 +99,7 @@ Singapore is hot and humid all year. Short, heavy afternoon showers are common, 
 
 Small habits matter here, because Singapore enforces rules that visitors often don't know about.
 
-- **Drinking outdoors has a curfew.** Under Singapore's liquor laws, drinking alcohol in public places is banned from 10:30pm to 7am. A beer at the railing at 11pm can get you fined, so finish it at a licensed bar.
+- **Drinking outdoors has a curfew.** Singapore's liquor laws restrict drinking alcohol in public places during late-night hours. A beer at the railing late at night can get you fined, so finish it at a licensed bar.
 - **Litter gets fined.** Bins are spread out along the promenade. Hold onto your rubbish until you reach one.
 - **Tripods are fine, but keep them out of the way.** Set up against the railing, not across the walkway, because joggers and commuters use the quay as a through route.
 - **Leave the front edge to others once you're done.** When the light show starts, it's polite to step back after your photos so the people behind you get a turn.

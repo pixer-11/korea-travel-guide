@@ -37,7 +37,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Six nights, one dress code
 
 AmaXon is the name of this year's festival. It marks ten years of White Party Bangkok, a New Year circuit festival that brings an international crowd into the city over the last days of December.
@@ -60,11 +59,11 @@ The riverside opening and NEX Hall are separate venues. Their exact addresses ap
 
 ## How the White Party crowd does it
 
-These are long nights, and the regulars pace themselves across six of them. Here is what attendees usually do:
+These are long nights, and the regulars pace themselves across six of them. A few habits repeat across the run:
 
 - **Wear white.** It is the festival's founding tradition. Most people stick to white or near-white for the main nights and save themed outfits for the Beef Ball.
 - **Carry a passport.** Thai venues routinely ask for photo ID at the door, and many festival-goers carry the physical passport rather than a photo of it.
-- **Plan the ride home around the BTS.** Trains stop around midnight, well before these parties end. Most people leave by Grab or Bolt, and the Rama I Road kerb outside Siam Paragon gets crowded once the doors let out.
+- **Plan the ride home around the BTS.** The trains stop running well before these parties end. Most people leave by Grab or Bolt, and the Rama I Road kerb outside Siam Paragon gets crowded once the doors let out.
 - **Pick their nights.** Some buy a pass covering the whole run, others choose single nights. The festival's ticket options are listed on its official channels.
 
 Thailand's laws on drugs are severe and enforced. Venue security at large Bangkok events is thorough, including bag checks at the door.

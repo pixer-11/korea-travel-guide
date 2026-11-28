@@ -37,7 +37,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A K-pop tribute on Corrientes
 
 On Monday, December 21, 2026, LAS GUARDIANAS brings its K-pop tribute and dance concert to Argentina for the first time. It plays Teatro Gran Rex, a single big hall on Avenida Corrientes. The audience is the city's K-pop following plus regional fans, and the show is built around the choreography and songs of the genre.
@@ -72,7 +71,7 @@ December 21 is the summer solstice in Buenos Aires. Evenings are long and warm, 
 
 Before a theatre night on Corrientes, the classic move is pizza. Güerrín, at Corrientes 1368, serves thick *pizza al molde* and *fugazzeta* by the slice. Many people eat standing at the front counter, which is much faster than waiting for a table in the back. El Cuartito, on Talcahuano a block off the avenue, is the other long-established choice.
 
-- **Ordering by the slice:** at Güerrín you pay at the register first, then hand over the ticket at the counter.
+- **Ordering by the slice:** at Güerrín, eating standing at the counter is the quicker option if you're short on time before the show.
 - **Tipping:** in sit-down restaurants, leaving about 10% in cash is normal. Card machines don't always offer a way to add a tip.
 - **Dinner hours:** porteños eat late. Fans often have a quick slice before the show and a proper dinner afterwards.
 

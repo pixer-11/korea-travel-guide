@@ -71,7 +71,7 @@ How the regulars handle it:
 - **A refillable water bottle and a power bank are standard kit.** Plenary sessions often overrun the published finish, and sockets near seating fill up first.
 - **Cards work almost everywhere.** Turkish shops and restaurants take them widely, though small cafés and dolmuş minibuses still prefer Turkish lira in cash.
 - **Tipping is modest.** Rounding up or leaving around 5–10% is the norm in restaurants. In a çay ocağı tea counter, people simply hand over coins.
-- **Two words go a long way.** *Teşekkürler* (thank you) and *Hesap, lütfen* (the bill, please) cover most evenings.
+- **Two words go a long way.** *Teşekkürler* (thank you) and "the bill, please" cover most evenings.
 
 ## November on the Turkish Riviera
 

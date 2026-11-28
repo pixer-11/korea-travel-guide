@@ -50,7 +50,7 @@ Taiping is a reward for a climb. The village sits on a ridge above Meishan Towns
 
 The old street is short and walkable. Most people come for three things together: the colonial-era shopfronts, the snacks sold along them, and the suspension bridge just outside the village. This is a well-known day trip from Chiayi, not a secret. Plan around the crowds rather than hoping to dodge them.
 
-## Walking 太平老街
+## Walking Taiping Old Street
 
 The street is known locally as Taiping Old Street. Its character comes from buildings put up during the Japanese colonial period. You'll see low facades, timber and plaster details, and ground floors opening straight onto the lane. Today most of them sell food, tea and souvenirs.
 

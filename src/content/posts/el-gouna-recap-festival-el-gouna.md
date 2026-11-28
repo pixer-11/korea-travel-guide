@@ -36,7 +36,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Five nights, one calendar flip, and a town laid out around saltwater lagoons. Recap runs from December 29, 2026 to January 2, 2027, so the countdown to 2027 lands right in the middle of the program. This is the festival's first edition in El Gouna.
 
 The format splits between indoors and sand. More than 30 artists perform across the Gouna Concert Hall and a set of beach venues. Electronic music is the core, with a wider culture side built around it.
@@ -72,7 +71,7 @@ Many nationalities can get an Egyptian visa on arrival or an e-visa beforehand. 
 
 Winter on the Red Sea is mild, but it isn't midsummer. Daytime temperatures in late December usually sit in the low 20s °C, with dry air and steady sun. After dark it drops noticeably, and a beach stage at 2am can feel cold, especially when the wind picks up.
 
-The sea stays swimmable for most people, though it's cooler than it is in summer. Daylight ends early, around 5pm. That leaves long evenings for the program and slow mornings for the lagoon.
+The sea stays swimmable for most people, though it's cooler than it is in summer. Daylight ends early in late December. That leaves long evenings for the program and slow mornings for the lagoon.
 
 ## Moving between stages after midnight
 

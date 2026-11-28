@@ -40,12 +40,11 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A defence fair on the desert edge
 
 EDEX is a trade show, not a public day out. Egypt's biennial international defence and security exhibition fills the halls of the Egypt International Exhibition Centre (EIEC) in New Cairo. Exhibitors and official delegations come from around the world, and the 2026 edition is scheduled for December.
 
-Inside, expect national pavilions, manufacturers' stands and static displays of vehicles and equipment. Most of the business happens in meeting rooms and at stand tables. The first edition was held in 2018, and the show has since grown into one of the main defence gatherings in the Middle East and Africa.
+Inside, expect national pavilions, manufacturers' stands and static displays of vehicles and equipment. Most of the business happens in meeting rooms and at stand tables. The show has grown into one of the main defence gatherings in the Middle East and Africa.
 
 ## Reaching the EIEC in New Cairo
 

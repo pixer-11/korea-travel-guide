@@ -138,7 +138,7 @@ This is one of Bengaluru's most-visited attractions, not a quiet secret, so plan
 - **Wear real walking shoes.** The paths are gravel and uneven in places, and 240 acres adds up fast.
 - **Bring water and a hat.** Shade is generous under the older trees, but the open lawns near the lake get hot by mid-morning.
 
-The mistake first-time visitors make is treating this as a quick 20-minute photo stop. Locals treat it as a proper walk. Budget the time and you'll get far more out of it.
+The mistake first-time visitors make is treating this as a quick photo stop. Locals treat it as a proper walk. Budget the time and you'll get far more out of it.
 
 ## Nearby
 

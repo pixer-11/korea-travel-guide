@@ -40,7 +40,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Five days on the Han River
 
 The festivities take place on the riverfront. The programme runs from December 30, 2026 to January 3, 2027, centred on Bach Dang pedestrian street, the promenade along the Han River's west bank. The other anchor is Dragon Bridge, the steel dragon that carries traffic across to the beach side of the city.
@@ -59,7 +58,7 @@ The facts behind this guide don't include the Da Nang Concert's performers, star
 
 ## Reaching Bach Dang and Dragon Bridge
 
-The venue is close to almost everything in Da Nang. Here is what shapes the trip:
+The venue is close to almost everything in Da Nang. Here is what to plan around:
 
 - **Airport:** Da Nang International Airport is about 3km southwest of the river, so it's a short Grab ride outside road closures.
 - **Where people stay:** On the west bank, hotels near Bach Dang are within walking distance. Across Dragon Bridge, the hotels along My Khe Beach are a short ride away.

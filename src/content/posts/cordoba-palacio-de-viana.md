@@ -69,7 +69,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Twelve Courtyards Behind One Door
 
 From Plaza de Don Gome the palace shows you very little. You see a long whitewashed wall and a stone doorway. Inside, the house opens into a run of courtyards, one after another, each with its own plants, paving and fountain.
@@ -105,7 +104,7 @@ Some practical points:
 
 It's busy here, especially at weekends. The calmest time is 10am–11am on weekdays, right at opening. You'll have the courtyards nearly to yourself before the groups arrive.
 
-At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window is 3pm–4pm. That doesn't work on Sunday, because the palace currently closes at 3pm.
+At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window falls between those two busy periods, roughly 3pm–5pm. That doesn't work on Sunday, because the palace currently closes at 3pm.
 
 At the moment it opens 10am–7pm from Tuesday to Saturday and 10am–3pm on Sunday, and it's closed on Mondays. Like many Andalusian sights, it changes its hours through the year, especially in the hottest summer months. The official site has this month's times.
 

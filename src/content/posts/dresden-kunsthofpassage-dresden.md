@@ -121,7 +121,7 @@ This is the Hof der Elemente, the Courtyard of the Elements. When it rains, wate
 
 ## Five courtyards, five ideas
 
-Each courtyard was given to different artists with its own theme. The complex opened in stages around the turn of the millennium. Expect painted plaster, mosaic and metalwork rather than a museum.
+Each courtyard was given to different artists with its own theme. Expect painted plaster, mosaic and metalwork rather than a museum.
 
 - **Hof der Elemente** (Elements): the singing drainpipe wall, plus a facade of angled metal panels that catch the light.
 - **Hof der Fabelwesen** (Mythical Creatures): a turquoise facade with tiled creatures and mosaic figures climbing the walls.

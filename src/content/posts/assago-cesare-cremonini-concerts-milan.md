@@ -40,7 +40,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Five December nights, one arena, and a Bologna songwriter whose choruses half of Italy can finish for him. Cesare Cremonini brings a multi-night run to the Unipol Forum in Assago between December 15 and 19, 2026. That makes it one of the larger Italian pop events of the Milan winter.
 
 This guide covers who he is, how the arena works, and how the evening usually unfolds from the metro platform to the last encore.
@@ -115,6 +114,6 @@ A mid-December run lands in Milan's Christmas season. The city is at its most fe
 
 - **Piazza del Duomo** has its large Christmas tree, a short walk from the Galleria Vittorio Emanuele II.
 - **The Navigli** canals have riverside bars and are a common pre-show meeting point.
-- **Sant'Ambrogio** sits on the green line, close to the basilica of the same name. Its traditional Christmas market, the Oh Bej! Oh Bej!, is usually held in early December, so it may be over by the time these concerts start.
+- **Sant'Ambrogio** sits on the green line, close to the basilica of the same name. Its traditional Christmas market, Oh Bej! Oh Bej!, usually takes place in early December, before these concerts begin.
 
 Cremonini's official channels and the Unipol Forum's event calendar are where the dates and ticket links for this run live. Everything else, from the M2 branch to the long walk out, works the same on every one of these December nights.

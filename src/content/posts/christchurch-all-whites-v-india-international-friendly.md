@@ -39,7 +39,7 @@ draft: false
 ---
 ## The fixture at a glance
 
-New Zealand against India, under a roof. On 15 November 2026, the All Whites were set to host India's national team, the Blue Tigers, in an international friendly at One New Zealand Stadium in central Christchurch.
+New Zealand against India, under a roof. On 15 November 2026, the All Whites are set to host India's national team, the Blue Tigers, in an international friendly at One New Zealand Stadium in central Christchurch.
 
 The timing gave the fixture some weight. It came a few months after New Zealand's FIFA World Cup 2026 campaign. For home supporters, it was one of the first chances to see the post-World Cup squad up close, in a city that waited more than a decade for a proper central stadium.
 

@@ -87,7 +87,7 @@ Because the program changes, it's worth checking what's currently on before you 
 
 ## When to go
 
-The crowd data here is genuinely useful: on weekdays, things stay calm across the entire 10am–7pm stretch, so there's no real rush hour to dodge. Weekends are a different story. Weekend crowds build steadily through the morning and peak in a distinct crush between noon and 6pm, with quieter windows on either side of that stretch as day-trippers combine a museum visit with Centum City shopping. If a weekend is your only option, aim for right at opening or push your visit into the early evening after 6pm, when the galleries empty out again and you get more room to actually look at the work instead of shuffling past it.
+The crowd data here is genuinely useful: on weekdays, things stay calm across the entire 10am–7pm stretch, so there's no real rush hour to dodge. Weekends are a different story. Weekend crowds build steadily through the morning and peak between noon and 6pm, with quieter windows on either side of that stretch as day-trippers combine a museum visit with Centum City shopping. If a weekend is your only option, aim for right at opening or push your visit into the early evening after 6pm, when the galleries empty out again and you get more room to actually look at the work instead of shuffling past it.
 
 ## Pairing it with the neighborhood
 

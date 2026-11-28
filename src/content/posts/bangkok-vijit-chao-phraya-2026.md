@@ -43,7 +43,7 @@ heroImage:
 
 Bangkok's widest street is water. From November 13 to December 13, 2026, VIJIT CHAO PHRAYA uses the Chao Phraya River as the stage for a light and sound festival. Temple walls, bridges and riverside buildings carry illumination displays after dark.
 
-The Thai name, วิจิตรเจ้าพระยา, roughly means "the splendour of the Chao Phraya." Earlier editions were run by the Tourism Authority of Thailand with city and private partners. They concentrated on the central stretch of river, from Rama VIII Bridge in the north down past Sathorn. The organiser publishes the 2026 map of lit sites on its official channels.
+The Thai name, Vijit Chao Phraya, roughly means "the splendour of the Chao Phraya." Earlier editions were run by the Tourism Authority of Thailand with city and private partners. They concentrated on the central stretch of river, from Rama VIII Bridge in the north down past Sathorn. The organiser publishes the 2026 map of lit sites on its official channels.
 
 ## Where the light lands
 

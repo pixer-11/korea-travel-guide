@@ -42,7 +42,7 @@ heroImage:
 
 Guitar BCN is a concert series, not a field with stages. It has run in Barcelona for many years, and its single organising idea is the guitar. That covers flamenco players, rock bands, singer-songwriters and acoustic soloists, usually spread across several city venues rather than one site.
 
-The 2026 edition was set for November. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest.
+The 2026 edition did not run on a single date. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest.
 
 ## Jorge Drexler at L'Auditori
 

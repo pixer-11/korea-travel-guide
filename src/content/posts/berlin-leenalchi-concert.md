@@ -98,7 +98,7 @@ The band's choreography is part of the fun too. Their deliberately stiff, gestur
 
 Gretchen is on the edge of Kreuzberg 61, one of the city's most walkable pockets. A few nearby options for before or after a show:
 
-- **Curry 36**, right by Mehringdamm station, Berlin's best-known currywurst stand
+- **Curry 36**, Berlin's best-known currywurst stand, right by Mehringdamm station
 - **Bergmannstraße**, a street of cafés, bars and restaurants a few minutes south
 - **Viktoriapark**, with its hill and the Schinkel-designed National Monument for the Wars of Liberation at the top
 - **Deutsches Technikmuseum**, near Möckernbrücke, a good daytime visit

@@ -39,7 +39,7 @@ draft: false
 ---
 ## Four distances, one Sunday in November
 
-The Bangkok Marathon 2026 was set for November 8, 2026, on a course through the city centre. It offered four categories, for nervous first-timers and seasoned marathoners alike:
+The Bangkok Marathon 2026 was set for November 8, on a course through the city centre. It offered four categories, for nervous first-timers and seasoned marathoners alike:
 
 - **5 km**: the fun-run distance, popular with families, office teams and walkers
 - **10 km**: the most common first "proper" race for newer runners

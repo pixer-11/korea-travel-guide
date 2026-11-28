@@ -44,13 +44,13 @@ faq:
 aiGenerated: true
 draft: false
 ---
-Nancy Ajram has spent more than two decades as one of the biggest names in Arabic pop, and a Dubai arena date is the kind of show that tends to become a citywide singalong. Her concert was held at Coca-Cola Arena, the emirate's main indoor venue for arena-scale concerts.
+Nancy Ajram has spent more than two decades as one of the biggest names in Arabic pop, and a Dubai arena date is the kind of show that tends to become a citywide singalong. Her concert was held at Coca-Cola Arena, the emirate's main indoor arena.
 
 ## What to expect from the show
 
 Ajram's catalogue spans early-career hits like "Ah W Noss" and "Yatabtab Wa Dallaa" through to her more recent radio staples. A headline arena date typically draws a set that leans on the songs audiences already know by heart. Shows of this kind usually feature a full band and a stage production scaled for a large indoor arena.
 
-The date was billed as a seated-and-standing arena show rather than a festival, with one stage instead of several. Arabic pop concerts in Dubai tend to draw a mixed crowd of UAE residents and visitors flying in specifically for the date, since Gulf tour stops for top-tier Lebanese and Egyptian pop stars are relatively rare.
+The show was a seated-and-standing arena date, with one stage instead of several. Arabic pop concerts in Dubai tend to draw a mixed crowd of UAE residents and visitors flying in specifically for the date, since Gulf tour stops for top-tier Lebanese and Egyptian pop stars are relatively rare.
 
 ## Coca-Cola Arena and how to reach it
 

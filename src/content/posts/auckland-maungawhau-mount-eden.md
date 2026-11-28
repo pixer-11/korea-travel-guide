@@ -87,7 +87,7 @@ Eden Garden sits on the eastern flank, and Mount Eden Village is at the foot of 
 
 ## Timing your climb around the gates
 
-Hours here run by the clock, and the clock changes. The summit's opening and closing times shift through the year rather than staying fixed, so check the Tūpuna Maunga Authority website for the current month before you plan an early or late visit.
+Hours here aren't fixed. The summit's opening and closing times shift through the year rather than staying fixed, so check the Tūpuna Maunga Authority website for the current month before you plan an early or late visit.
 
 Sunset is the most popular slot, and the view across the Manukau at golden hour makes it clear why. If you want that view, start climbing well before closing so you aren't rushed off the rim. Early mornings are usually calmer because the visitor groups and school trips haven't arrived yet.
 

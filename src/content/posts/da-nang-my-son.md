@@ -83,7 +83,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-09-01'
 ---
-
 ## Why My Son matters
 
 Long before Hoi An's lanterns or Da Nang's beaches drew a single tourist, this valley was the religious heart of the Champa kingdom. My Son served as a spiritual capital for nearly a thousand years, from the 4th century into the 14th. What's left is a cluster of brick towers, sunk into a jungle bowl ringed by mountains, carved with dancers, deities and serpents that have survived monsoons, moss and a war.
@@ -122,7 +121,6 @@ My Son is very popular, and it will feel that way if you arrive mid-morning on a
 - Skip the 9am–1pm weekend rush entirely if your schedule allows
 - Wear closed shoes with real tread, paths are uneven brick, tree roots and gravel, not paved walkway
 - Bring water and a hat; there's little shade once you're among the towers themselves
-- Pay entrance fees in Vietnamese dong cash; card acceptance at rural ticket counters is unreliable
 - Hire a guide at the entrance if you didn't book one. The carvings mean far more with context than without
 
 The single biggest mistake visitors make is treating My Son like a quick photo stop bolted onto a Hoi An day trip. Give it a genuine hour or more inside the site itself, not counting transit, and the towers reward the slower pace.

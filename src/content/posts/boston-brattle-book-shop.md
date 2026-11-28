@@ -63,7 +63,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Paper in every direction
 
 West Street is short. It runs between Washington Street and Tremont Street, with the shopping traffic of Downtown Crossing at one end and Boston Common at the other. Partway along, three floors of used books and magazines fill Brattle Book Shop. Beside it, an open lot is lined with carts of more books, out in the open air.
@@ -96,7 +95,7 @@ Park Street station (Red and Green Lines) is a similar walk from the other side.
 
 ## Beating the Saturday rush
 
-Saturday is when Brattle fills up. Crowds typically build from 10am to 5pm, which covers nearly the whole trading day. The shop currently opens at 9am, so arriving right at opening gives you the first hour before the weekend peak. You also get first look at the outdoor carts.
+Saturday is when Brattle fills up. Crowds typically build through the late morning and stay heavy into the afternoon. The shop currently opens at 9am, so arriving right at opening gives you the first hour before the weekend peak. You also get first look at the outdoor carts.
 
 Remember that Brattle is currently closed on Sundays. Plenty of weekend visitors find that out at a locked door. If you're in Boston on a Monday-to-Friday trip, a weekday visit is the easier choice for the narrow upstairs aisles. Closing time is currently 5:30pm every open day, so don't leave it until late afternoon.
 

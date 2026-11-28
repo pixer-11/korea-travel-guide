@@ -141,4 +141,4 @@ Also worth knowing: the plaza outside functions as an unofficial skate park most
 
 ## Nearby
 
-El Raval rewards a wander after your visit. The Centre de Cultura Contemporània de Barcelona (CCCB) sits right next door, sharing the same plaza, and makes an easy combined-ticket pairing if you want more contemporary culture in one trip. La Rambla and the Boqueria market are a short walk east if you'd rather trade galleries for market stalls and a vermouth.
+El Raval rewards a wander after your visit. The Centre de Cultura Contemporània de Barcelona (CCCB) sits right next door, sharing the same plaza, and is an easy add-on if you want more contemporary culture in one trip. La Rambla and the Boqueria market are a short walk east if you'd rather trade galleries for market stalls and a vermouth.

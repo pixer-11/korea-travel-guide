@@ -41,7 +41,7 @@ draft: false
 
 This race finishes in Racing Club's own stadium. La Carrera de Racing Club takes place on Sunday, December 6, 2026, in Avellaneda. The 10km, 5km and 1km courses all end at Estadio Presidente Perón.
 
-The stadium got its nickname, El Cilindro, from its shape. It is a rounded concrete bowl that opened in 1950, and few stadium designs in South America look like it. Most marathons finish beside a road barrier. Here you finish surrounded by the stands of a club with seven Argentine league titles and a 1967 Intercontinental Cup.
+The stadium is nicknamed El Cilindro. It is a rounded concrete bowl that opened in 1950, and few stadium designs in South America look like it. Most marathons finish beside a road barrier. Here you finish surrounded by the stands of a club with seven Argentine league titles and a 1967 Intercontinental Cup.
 
 ## Picking your distance
 

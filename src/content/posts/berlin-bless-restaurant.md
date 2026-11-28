@@ -138,7 +138,7 @@ A few habits make the ordering easier:
 
 - **Ask what's built for sharing.** Many Asian kitchens send plates to the middle of the table, and staff will tell you how much to order for your group.
 - **Flag spice and allergies early.** German menus often mark allergens, but say it out loud anyway.
-- **Water isn't automatic.** In Germany you order it, and it usually comes as bottled still (*still*) or sparkling (*mit Kohlensäure*).
+- **Water isn't automatic.** In Germany you order it, and it usually comes as bottled still (*ohne Kohlensäure*) or sparkling (*mit Kohlensäure*).
 
 ## Booking, paying and tipping in Mitte
 

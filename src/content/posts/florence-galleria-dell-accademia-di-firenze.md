@@ -69,7 +69,6 @@ aiGenerated: true
 draft: false
 updatedDate: "2026-09-01"
 ---
-
 ## Why go
 
 You come to the Galleria dell'Accademia for one reason, and that reason is five metres tall. But the museum's real trick is how it makes you wait for him. You enter through rooms of gilded Byzantine-style altarpieces and Florentine Gothic panels, and just when you've settled into a slower rhythm, the corridor opens and there he is, David, lit from above by a skylight added specifically to show him the way Michelangelo intended, seen in raking Tuscan daylight rather than torchlight. It's a staged reveal, and it works even when you know it's coming.
@@ -90,13 +89,13 @@ There's no dedicated metro in central Florence, so most visitors arrive on foot 
 
 ## When to go
 
-This is consistently one of the most-visited museums in Italy, and the queue on Via Ricasoli without a reservation can run well over an hour, especially in spring and summer. The crowd forecast backs this up: weekends stay busy from 10am right through to 6pm, so the calm window is early, between 8:15am and 9am at opening. Arriving right when the doors open is the single best move you can make here.
+This is consistently one of the most-visited museums in Italy, and the queue on Via Ricasoli without a reservation can run well over an hour, especially in spring and summer. The crowd forecast backs this up: weekends stay busy from 10am right through to 6pm, so the calm window is right at opening. Arriving right when the doors open is the single best move you can make here.
 
 You'll often have the Prisoners hall nearly to yourself before the tour groups arrive. Outside peak season (roughly November through February, excluding holidays), the whole museum breathes easier all day.
 
 ## How to visit like a local
 
-Book your timed-entry ticket online well ahead (this is standard practice for anyone in Florence who isn't a first-time tourist, since walk-up tickets mean standing in a line that wraps around the block. Entry is ticketed by time slot, so show up at your slot rather than early; security and bag-check take a few minutes. Payment for tickets is almost entirely online or by card at the counter) cash-only queues are increasingly rare here.
+Book your timed-entry ticket online well ahead. This is standard practice for anyone in Florence who isn't a first-time tourist, since walk-up tickets mean standing in a line that wraps around the block. Entry is ticketed by time slot, so show up at your slot rather than early; security and bag-check take a few minutes. Payment for tickets is almost entirely online or by card at the counter; cash-only queues are increasingly rare here.
 
 Once inside, resist the urge to plant yourself directly in front of David for ten minutes with your camera; the polite local rhythm is to circle him slowly from multiple angles, then step back to the benches at the edge of the rotunda to sit and look properly, freeing up the sightline for others. The most common visitor mistake is treating this as a ten-minute photo stop and missing the Prisoners and the painting galleries entirely. Budget 60 to 90 minutes minimum. No flash photography is permitted anywhere near the sculptures, and guards enforce it.
 

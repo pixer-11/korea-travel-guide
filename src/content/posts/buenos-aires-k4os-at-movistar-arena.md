@@ -39,7 +39,6 @@ heroImage:
     x: 50
     'y': 50
 ---
-
 ## A home-grown act on a big indoor stage
 
 K4OS is an Argentine girl group built on the K-pop model. On December 16, 2026, the group plays Movistar Arena in Buenos Aires. That gives a local act a booking at one of the city's main indoor concert venues.
@@ -65,7 +64,7 @@ Villa Crespo and neighbouring Palermo have plenty of parrillas, pizzerías and c
 
 ## Fan rituals on Humboldt
 
-K-pop concerts in Buenos Aires have their own etiquette, and Argentine fans follow it closely. Here is what the crowd at a show like this typically does:
+K-pop concerts in Buenos Aires have their own etiquette, and Argentine fans follow it closely:
 
 - **Fan projects:** fan clubs hand out printed banners or cards, and the whole arena raises them at a set moment in a song
 - **Chants:** fans learn the members' call-and-response names in advance and shout them during intros

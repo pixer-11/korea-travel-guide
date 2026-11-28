@@ -104,7 +104,7 @@ Once you step off, the old street is immediately in front of the station; there'
 
 ## What to eat and see
 
-The signature experience is the *bianzai*, Fenqihu's famous train-station lunchbox, sold in wooden or metal tins since the steam-train era. Vendors line the platform and street selling variations, usually with braised pork, a boiled egg, and pickled vegetables over rice.
+The signature experience is the *bianzai*, Fenqihu's famous train-station lunchbox. Vendors line the platform and street selling variations, usually with braised pork, a boiled egg, and pickled vegetables over rice.
 
 Beyond the lunchbox, wander for:
 
