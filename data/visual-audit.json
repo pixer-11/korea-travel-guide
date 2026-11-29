@@ -1056,6 +1056,30 @@
   "reason": "publish gate: Exterior facade with museum sign, representative building view",
   "at": "2026-11-10T07:46:30.884Z"
  },
+ "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina\u0001https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg": {
+  "slug": "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/illustration, not a photo of venue or performer",
+  "at": "2026-11-29T21:17:19.586Z"
+ },
+ "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina\u0001https://upload.wikimedia.org/wikipedia/commons/a/aa/Beethoven_bust_statue_by_Hagen.jpg": {
+  "slug": "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Sculpture bust, not concert or venue photo",
+  "at": "2026-11-29T21:17:18.105Z"
+ },
+ "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Bonn%2C_Beethoven-Denkmal_--_2024_--_3913.jpg/3840px-Bonn%2C_Beethoven-Denkmal_--_2024_--_3913.jpg": {
+  "slug": "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Beethoven statue in Germany, unrelated to Alexandria venue",
+  "at": "2026-11-29T21:17:16.150Z"
+ },
+ "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bonn%2C_Beethoven-Denkmal_--_2020_--_6513.jpg/3840px-Bonn%2C_Beethoven-Denkmal_--_2020_--_6513.jpg": {
+  "slug": "alexandria-beethoven-works-concert-at-bibliotheca-alexandrina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Beethoven statue in Bonn, Germany, not Alexandria venue",
+  "at": "2026-11-29T21:17:14.705Z"
+ },
  "alexandria-bibliotheca-alexandrina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bibliotheca_Alexandrina_20.jpg/3840px-Bibliotheca_Alexandrina_20.jpg": {
   "slug": "alexandria-bibliotheca-alexandrina",
   "verdict": "MATCH",
@@ -6368,6 +6392,30 @@
   "reason": "event publish gate: Concert stage with lights, matches event/venue type",
   "at": "2026-11-09T01:07:49.907Z"
  },
+ "buenos-aires-san-silvestre-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/San_Silvestre_de_Guzman%2C_Huelva_20.jpg/3840px-San_Silvestre_de_Guzman%2C_Huelva_20.jpg": {
+  "slug": "buenos-aires-san-silvestre-buenos-aires",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic street scene, not the running race event",
+  "at": "2026-11-29T21:17:44.933Z"
+ },
+ "buenos-aires-san-silvestre-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/San_Silvestre_de_Guzman%2C_Huelva_36.jpg/3840px-San_Silvestre_de_Guzman%2C_Huelva_36.jpg": {
+  "slug": "buenos-aires-san-silvestre-buenos-aires",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Spanish village street, unrelated to Buenos Aires race event",
+  "at": "2026-11-29T21:17:29.770Z"
+ },
+ "buenos-aires-san-silvestre-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/San_Silvestre_de_Guzman%2C_Huelva_33.jpg/3840px-San_Silvestre_de_Guzman%2C_Huelva_33.jpg": {
+  "slug": "buenos-aires-san-silvestre-buenos-aires",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Spanish building, unrelated to Buenos Aires running event",
+  "at": "2026-11-29T21:17:34.619Z"
+ },
+ "buenos-aires-san-silvestre-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/San_Silvestre_de_Guzman%2C_Huelva_31.jpg/3840px-San_Silvestre_de_Guzman%2C_Huelva_31.jpg": {
+  "slug": "buenos-aires-san-silvestre-buenos-aires",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Residential street scene, unrelated to running race event",
+  "at": "2026-11-29T21:17:39.855Z"
+ },
  "buenos-aires-san-telmo-fair\u0001https://upload.wikimedia.org/wikipedia/commons/6/6d/Plaza_Dorrego_-_San_Telmo%2C_2005_-_panoramio.jpg": {
   "slug": "buenos-aires-san-telmo-fair",
   "verdict": "MATCH",
@@ -7460,6 +7508,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior of the actual Mandalay Bus venue in Canberra",
   "at": "2026-09-30T14:07:46.200Z"
+ },
+ "cancun-cancun-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "cancun-cancun-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene, unrelated to Cancún Marathon",
+  "at": "2026-11-29T21:17:53.690Z"
  },
  "cancun-interactive-aquarium-cancun\u0001https://upload.wikimedia.org/wikipedia/commons/2/20/Interactive_Aquarium_Canc%C3%BAn_-_panoramio.jpg": {
   "slug": "cancun-interactive-aquarium-cancun",
@@ -15571,6 +15625,12 @@
   "reason": "publish gate: Shows market entrance sign and storefront, representative view",
   "at": "2026-09-23T07:44:56.012Z"
  },
+ "hue-felet-vietnam-international-series-2026-badminton\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/ZI_de_Felet.jpg/3840px-ZI_de_Felet.jpg": {
+  "slug": "hue-felet-vietnam-international-series-2026-badminton",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street scene with cars, unrelated to badminton event",
+  "at": "2026-11-29T21:18:21.406Z"
+ },
  "hue-hong-kong-open-badminton-note-vietnam-international-series\u0001https://upload.wikimedia.org/wikipedia/commons/8/8d/Hong_Kong_skyscrapers_in_a_night_of_typhoon.jpg": {
   "slug": "hue-hong-kong-open-badminton-note-vietnam-international-series",
   "verdict": "MISMATCH",
@@ -20005,9 +20065,9 @@
  },
  "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/3958119_j85trDl1sIR79_6CkAUvQ70QQSAG-7qmSPUt5581diM.jpg": {
   "slug": "kuala-lumpur-kapitan-s-club",
-  "verdict": "WEAK",
-  "reason": "patrol replace: Indian bread/dosa with condiments, plausibly Malaysian resta",
-  "at": "2026-11-29T19:36:36.029Z"
+  "verdict": "MATCH",
+  "reason": "patrol re-check: Dish photographed at venue table, plausible restaurant hero",
+  "at": "2026-11-29T21:18:47.652Z"
  },
  "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/5813125_RjP0tvKbIWkiJCDwCOSPzRTHydeWwrIgkOtzMQxmo9o.jpg": {
   "slug": "kuala-lumpur-kapitan-s-club",
@@ -20183,6 +20243,12 @@
   "reason": "Iconic Merdeka Square colonial buildings and field",
   "reasonKo": "메르데카 광장의 상징적 건물과 잔디",
   "at": "2026-08-03T14:29:37.129Z"
+ },
+ "kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline\u0001https://upload.wikimedia.org/wikipedia/commons/a/af/NCT_127_at_SBS_Power_FM_on_March_19%2C_2020_01.png": {
+  "slug": "kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline",
+  "verdict": "MATCH",
+  "reason": "patrol replace: NCT 127 performance on stage with concert lighting",
+  "at": "2026-11-29T21:19:07.870Z"
  },
  "kuala-lumpur-niji-sushi-izakaya\u0001https://fastly.4sqi.net/img/general/original/2416267_LTEDUS1qtY_QRRb8GUKcOBbeeeew4h6LilLcNYMp4Os.jpg": {
   "slug": "kuala-lumpur-niji-sushi-izakaya",
@@ -21416,6 +21482,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer portrait, correct for his event hero image",
   "at": "2026-11-25T20:59:51.079Z"
+ },
+ "lima-peru-comic-con-2026\u0001https://upload.wikimedia.org/wikipedia/commons/8/86/Concert_Heroes_at_Los_Angeles_Comic_Con_2026.jpg": {
+  "slug": "lima-peru-comic-con-2026",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different event (L.A. Comic Con), not Peru Comic Con",
+  "at": "2026-11-29T21:19:21.685Z"
+ },
+ "lima-peru-comic-con-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Stuttgart_-Comic_Con_Germany_2019-_d90_by-RaBoe_112.jpg/3840px-Stuttgart_-Comic_Con_Germany_2019-_d90_by-RaBoe_112.jpg": {
+  "slug": "lima-peru-comic-con-2026",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Germany, post says Peru",
+  "at": "2026-11-29T21:19:24.702Z"
  },
  "lima-robbie-williams-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Michael_Gracey%2C_Jonno_Davies%2C_and_Robbie_Williams_at_the_2024_Toronto_International_Film_Festival.jpg/3840px-Michael_Gracey%2C_Jonno_Davies%2C_and_Robbie_Williams_at_the_2024_Toronto_International_Film_Festival.jpg": {
   "slug": "lima-robbie-williams-concert",
@@ -25861,6 +25939,30 @@
   "reasonKo": "몬차 왕궁의 외관과 정원과 일치",
   "at": "2026-08-03T14:32:17.730Z"
  },
+ "moroleon-maraton-internacional-moroleon\u0001https://upload.wikimedia.org/wikipedia/commons/f/fe/47_Edici%C3%B3n_de_la_Marat%C3%B3n_Acu%C3%A1tica_Internacional_Santa_Fe_%E2%80%93_Coronda_en_2025_03.jpg": {
+  "slug": "moroleon-maraton-internacional-moroleon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different event (Copa Santa Fe, Argentina), not Moroleón marathon",
+  "at": "2026-11-29T21:19:33.643Z"
+ },
+ "moroleon-maraton-internacional-moroleon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/47_Edici%C3%B3n_de_la_Marat%C3%B3n_Acu%C3%A1tica_Internacional_Santa_Fe_%E2%80%93_Coronda_en_2025_01.jpg/3840px-47_Edici%C3%B3n_de_la_Marat%C3%B3n_Acu%C3%A1tica_Internacional_Santa_Fe_%E2%80%93_Coronda_en_2025_01.jpg": {
+  "slug": "moroleon-maraton-internacional-moroleon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Bridge crowd scene, unrelated to marathon event in Moroleón",
+  "at": "2026-11-29T21:19:32.294Z"
+ },
+ "moroleon-maraton-internacional-moroleon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/46%C2%B0_edici%C3%B3n_de_la_marat%C3%B3n_acu%C3%A1tica_Santa_Fe_-_Coronda_en_2022_02.jpg/3840px-46%C2%B0_edici%C3%B3n_de_la_marat%C3%B3n_acu%C3%A1tica_Santa_Fe_-_Coronda_en_2022_02.jpg": {
+  "slug": "moroleon-maraton-internacional-moroleon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different event/country, Argentina podium not Moroleón marathon",
+  "at": "2026-11-29T21:19:39.530Z"
+ },
+ "moroleon-maraton-internacional-moroleon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/46%C2%B0_edici%C3%B3n_de_la_marat%C3%B3n_acu%C3%A1tica_Santa_Fe_-_Coronda_en_2022_01.jpg/3840px-46%C2%B0_edici%C3%B3n_de_la_marat%C3%B3n_acu%C3%A1tica_Santa_Fe_-_Coronda_en_2022_01.jpg": {
+  "slug": "moroleon-maraton-internacional-moroleon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Swimming event, not marathon. Wrong sport.",
+  "at": "2026-11-29T21:19:37.440Z"
+ },
  "motegi-motogp-japanese-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/e/ee/Vladimir_leonov_motogp.jpg": {
   "slug": "motegi-motogp-japanese-grand-prix",
   "verdict": "MISMATCH",
@@ -28516,6 +28618,48 @@
   "reason": "patrol reject: Jeweled medal/badge, unrelated to figure skating event",
   "at": "2026-11-18T21:51:51.086Z"
  },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/%E6%A5%A0%E9%8A%80%E5%A4%A9%E8%A1%972026%E5%B9%B47%E6%9C%88.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street scene, unrelated to marathon event",
+  "at": "2026-11-29T21:19:45.940Z"
+ },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/c/cf/Shinminatomachi%2C_Beppu%2C_Oita_Prefecture_874-0923%2C_Japan_-_panoramio.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Water reflection, unrelated to marathon event",
+  "at": "2026-11-29T21:20:02.436Z"
+ },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Beppu_Reimen_%28Naengmyeon_of_Beppu%2C_Oita%29.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ramen bowl unrelated to marathon event",
+  "at": "2026-11-29T21:19:52.386Z"
+ },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%E6%A5%A0%E9%8A%80%E5%A4%A9%E8%A1%97%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E4%BB%98%E8%BF%91%EF%BC%88%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E6%92%A4%E5%8E%BB%E5%BE%8C%EF%BC%89.jpg/3840px-%E6%A5%A0%E9%8A%80%E5%A4%A9%E8%A1%97%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E4%BB%98%E8%BF%91%EF%BC%88%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E6%92%A4%E5%8E%BB%E5%BE%8C%EF%BC%89.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Residential street, unrelated to marathon event",
+  "at": "2026-11-29T21:19:50.859Z"
+ },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%E6%A5%A0%E9%8A%80%E5%A4%A9%E8%A1%97%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E4%BB%98%E8%BF%91.jpg/1920px-%E6%A5%A0%E9%8A%80%E5%A4%A9%E8%A1%97%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E4%BB%98%E8%BF%91.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shopping arcade unrelated to marathon event",
+  "at": "2026-11-29T21:19:49.601Z"
+ },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Oita_Expressway_in_Minami-Tateishi%2C_Beppu%2C_Oita.jpg/3840px-Oita_Expressway_in_Minami-Tateishi%2C_Beppu%2C_Oita.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Highway road scene, unrelated to marathon event",
+  "at": "2026-11-29T21:20:00.618Z"
+ },
+ "oita-beppu-oita-mainichi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Oita_Expressway_in_Minamihata%2C_Beppu%2C_Oita.jpg/3840px-Oita_Expressway_in_Minamihata%2C_Beppu%2C_Oita.jpg": {
+  "slug": "oita-beppu-oita-mainichi-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Highway road scene, not a marathon event photo",
+  "at": "2026-11-29T21:19:56.233Z"
+ },
  "okayama-hayashibara-museum-of-art\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Gate_-_Hayashibara_Museum_of_Art_-_DSC01773.JPG/1920px-Gate_-_Hayashibara_Museum_of_Art_-_DSC01773.JPG": {
   "slug": "okayama-hayashibara-museum-of-art",
   "verdict": "MATCH",
@@ -30252,6 +30396,30 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Unrelated building, not the event or venue",
   "at": "2026-10-25T23:26:19.091Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/0/07/Get_Wikified_03.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic auditorium, not SM Mall of Asia Arena",
+  "at": "2026-11-29T21:20:19.499Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/6/6e/Get_Wikified_01.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Stage performance with group, plausibly SexBomb-related even",
+  "at": "2026-11-29T21:20:23.997Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/8/80/Get_Wikified_09.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a screen/slideshow, not event or venue",
+  "at": "2026-11-29T21:20:20.780Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/e/e4/Get_Wikified_11.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic auditorium audience, not the arena venue",
+  "at": "2026-11-29T21:20:17.918Z"
  },
  "pasay-home-credit-takbo-para-sa-life-2027-manila-leg\u0001https://upload.wikimedia.org/wikipedia/commons/6/66/Home_of_John_J._French.jpg": {
   "slug": "pasay-home-credit-takbo-para-sa-life-2027-manila-leg",
@@ -32772,6 +32940,24 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Modern restaurant interior with elegant dining setup",
   "at": "2026-08-28T03:52:33.968Z"
+ },
+ "samarkand-holiday-craft-market-at-registan\u0001https://upload.wikimedia.org/wikipedia/commons/2/2a/Explored_holiday_craft_%284200365323%29.jpg": {
+  "slug": "samarkand-holiday-craft-market-at-registan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of glitter and ornaments, unrelated to venue",
+  "at": "2026-11-29T21:20:35.209Z"
+ },
+ "samarkand-holiday-craft-market-at-registan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Holiday_Concert_Grafenw%C3%B6r_2019_%285980784%29.jpg/3840px-Holiday_Concert_Grafenw%C3%B6r_2019_%285980784%29.jpg": {
+  "slug": "samarkand-holiday-craft-market-at-registan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Indoor military ceremony, unrelated to craft market/Registan",
+  "at": "2026-11-29T21:20:41.096Z"
+ },
+ "samarkand-holiday-craft-market-at-registan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Holiday_Concert_Grafenw%C3%B6r_2019_%285980793%29.jpg/3840px-Holiday_Concert_Grafenw%C3%B6r_2019_%285980793%29.jpg": {
+  "slug": "samarkand-holiday-craft-market-at-registan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Indoor audience, unrelated to Registan craft market venue",
+  "at": "2026-11-29T21:20:46.717Z"
  },
  "samarkand-merci\u0001https://fastly.4sqi.net/img/general/original/12661041_Cd9d2WYvmnSk9h97VfRHNc5ZnJXqGAFeVQdbp6ZwNuQ.jpg": {
   "slug": "samarkand-merci",
@@ -36039,6 +36225,12 @@
   "reason": "Image shows Marina Bay Sands, not a restaurant",
   "at": "2026-07-25T02:49:37.328Z"
  },
+ "singapore-boynextdoor-knock-on-vol-2-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/Entrance_to_the_Singapore_Indoor_Stadium.jpg": {
+  "slug": "singapore-boynextdoor-knock-on-vol-2-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated staircase scene, not event or venue",
+  "at": "2026-11-29T21:21:08.655Z"
+ },
  "singapore-byd-singapore-international-marathon-standard-chartered-singapore-mara\u0001https://upload.wikimedia.org/wikipedia/commons/1/10/SIN_BYD_e6_SNF4771J_2023-10-26.jpg": {
   "slug": "singapore-byd-singapore-international-marathon-standard-chartered-singapore-mara",
   "verdict": "MISMATCH",
@@ -36406,9 +36598,9 @@
  },
  "singapore-mozmoji\u0001https://fastly.4sqi.net/img/general/original/51058052_L8xhlvMyjG7ODFIMf1mhC9hoB4meFYlTJZ0hXIPUR94.jpg": {
   "slug": "singapore-mozmoji",
-  "verdict": "MISMATCH",
-  "reason": "patrol reject: audit: Museum/gallery display, not a restaurant or food venue",
-  "at": "2026-10-01T23:38:54.976Z"
+  "verdict": "MATCH",
+  "reason": "width upgrade: Interior shows cafe/shop space, plausible hidden-gem venue",
+  "at": "2026-11-29T21:22:49.744Z"
  },
  "singapore-mozmoji\u0001https://fastly.4sqi.net/img/general/original/5931716_S3lmY0V3wvZA8MWaIOLv7zMNPwMI3Lj3t1y3sp_1Sc8.jpg": {
   "slug": "singapore-mozmoji",
@@ -37774,6 +37966,18 @@
   "reason": "patrol reject: US small-town street scene, not Taguig Philippines venue",
   "at": "2026-08-20T20:14:03.372Z"
  },
+ "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/5/5d/Rocky_Athas.jpg": {
+  "slug": "taguig-rocky-fake-it-concert-manila",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Musician with red guitar, plausibly the event's performer",
+  "at": "2026-11-29T21:21:25.420Z"
+ },
+ "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/360%C2%B0_aerial_panorama_from_Rocky_Hill.jpg/3840px-360%C2%B0_aerial_panorama_from_Rocky_Hill.jpg": {
+  "slug": "taguig-rocky-fake-it-concert-manila",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Aerial suburb panorama, unrelated to concert venue",
+  "at": "2026-11-29T21:21:22.539Z"
+ },
  "taichung-dakeng-scenic-area\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Dakeng_Scenic_Area_%E5%A4%A7%E5%9D%91%E9%A2%A8%E6%99%AF%E5%8D%80_-_panoramio.jpg/1920px-Dakeng_Scenic_Area_%E5%A4%A7%E5%9D%91%E9%A2%A8%E6%99%AF%E5%8D%80_-_panoramio.jpg": {
   "slug": "taichung-dakeng-scenic-area",
   "verdict": "MATCH",
@@ -38279,6 +38483,24 @@
   "verdict": "MATCH",
   "reason": "event publish gate: MAMAMOO performer on stage, valid concert photo",
   "at": "2026-11-25T20:53:37.767Z"
+ },
+ "taipei-mr-children-taipei-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/%E3%83%9F%E3%82%B9%E3%83%81%E3%83%AB%E6%AD%8C%E8%A9%9E_%2853151827706%29.jpg/3840px-%E3%83%9F%E3%82%B9%E3%83%81%E3%83%AB%E6%AD%8C%E8%A9%9E_%2853151827706%29.jpg": {
+  "slug": "taipei-mr-children-taipei-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Classroom chalkboard, unrelated to concert event",
+  "at": "2026-11-29T21:21:42.115Z"
+ },
+ "taipei-mr-children-taipei-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/%E6%B8%8B%E8%B0%B7_Shibuya_%2855170059234%29.jpg/3840px-%E6%B8%8B%E8%B0%B7_Shibuya_%2855170059234%29.jpg": {
+  "slug": "taipei-mr-children-taipei-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street traffic scene, unrelated to concert or venue",
+  "at": "2026-11-29T21:21:46.294Z"
+ },
+ "taipei-mr-children-taipei-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/%E3%83%9F%E3%82%B9%E3%83%81%E3%83%AB%E6%AD%8C%E8%A9%9E_%2853152324558%29.jpg/3840px-%E3%83%9F%E3%82%B9%E3%83%81%E3%83%AB%E6%AD%8C%E8%A9%9E_%2853152324558%29.jpg": {
+  "slug": "taipei-mr-children-taipei-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Classroom blackboard, unrelated to concert or arena",
+  "at": "2026-11-29T21:21:40.908Z"
  },
  "taipei-national-taiwan-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/National_Taiwan_Museum_front_20070912.jpg/1920px-National_Taiwan_Museum_front_20070912.jpg": {
   "slug": "taipei-national-taiwan-museum",
@@ -39647,6 +39869,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Holy Trinity Cathedral exterior with visitors in Tbilisi",
   "at": "2026-10-19T15:41:58.082Z"
+ },
+ "tbilisi-kasta-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/Ew-elektrowerk.jpg": {
+  "slug": "tbilisi-kasta-tbilisi-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Elektrowerk building unrelated to Tbilisi concert venue",
+  "at": "2026-11-29T21:22:06.588Z"
  },
  "tbilisi-kreator-with-overkill-tbilisi-2026\u0001https://upload.wikimedia.org/wikipedia/commons/f/fe/Atlas_Weekend_Festival_Kyiv_2018_21.jpg": {
   "slug": "tbilisi-kreator-with-overkill-tbilisi-2026",

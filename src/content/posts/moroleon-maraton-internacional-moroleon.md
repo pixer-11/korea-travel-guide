@@ -9,6 +9,14 @@ eventStartDate: '2027-01-10'
 eventEndDate: '2027-01-10'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Panoramica_de_la_Ciudad_De_Moroleon.jpg/1280px-Panoramica_de_la_Ciudad_De_Moroleon.jpg'
+  credit: 'Photo: Darkside981 (CC BY 4.0)'
+  license: wikimedia
+  source: 'File:Panoramica de la Ciudad De Moroleon.jpg'
+  focus:
+    x: 35
+    y: 40
 gallery: []
 tags:
   - moroleón

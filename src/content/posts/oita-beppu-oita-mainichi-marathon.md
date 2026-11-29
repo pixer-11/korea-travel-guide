@@ -9,6 +9,14 @@ eventStartDate: '2027-02-07'
 eventEndDate: '2027-02-07'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Oita_city_seen_from_Ryozen.jpg/3840px-Oita_city_seen_from_Ryozen.jpg'
+  credit: 'Photo: Tabitan / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Oita_city_seen_from_Ryozen.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - oita

@@ -13,7 +13,6 @@ eventPerformer:
   name: SexBomb Girls
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - pasay
   - event
@@ -31,6 +30,14 @@ faq:
     a: SM Mall of Asia is right beside the arena and has food courts and restaurants. Behind the complex there's the Manila Bay seaside promenade, a popular place to watch the sunset, and the MOA Eye Ferris wheel.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Get_Wikified_01.jpg
+  credit: 'Photo: Anshuman.rai.1004 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Get_Wikified_01.jpg
+  focus:
+    x: 50
+    'y': 45
 ---
 
 ## A noontime dance troupe fills an arena

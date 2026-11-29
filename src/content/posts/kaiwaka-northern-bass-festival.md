@@ -10,6 +10,14 @@ eventEndDate: '2026-12-31'
 eventRecurring: true
 eventVenue: Worsfold Farm
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kaiwaka_dove.jpg/3840px-Kaiwaka_dove.jpg'
+  credit: 'Photo: Gadfium / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kaiwaka_dove.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - kaiwaka

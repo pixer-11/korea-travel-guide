@@ -9,6 +9,14 @@ eventStartDate: '2027-01-16'
 eventEndDate: '2027-01-16'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Plaza_Independencia_Tandil.jpg/3840px-Plaza_Independencia_Tandil.jpg'
+  credit: 'Photo: Sergiosantamarina / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Plaza_Independencia_Tandil.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - tandil

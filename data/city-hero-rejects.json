@@ -666,5 +666,45 @@
  "Tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Dream_Park_Tashkent_4.jpg/3840px-Dream_Park_Tashkent_4.jpg": {
   "reason": "This is a logo/sign banner, not a place photo",
   "at": "2026-11-25T21:26:23.353Z"
+ },
+ "cover:Khovd\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Aero_Mongolia_Embraer_ERJ_145_at_Khovd_Airport.jpg/1280px-Aero_Mongolia_Embraer_ERJ_145_at_Khovd_Airport.jpg": {
+  "reason": "Shows an airplane on tarmac, not Khovd cityscape",
+  "at": "2026-11-29T21:23:30.949Z"
+ },
+ "cover:Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/FordFocus-Tandil-ago2016.jpg/1280px-FordFocus-Tandil-ago2016.jpg": {
+  "reason": "Main subject is a parked car, not cityscape",
+  "at": "2026-11-29T21:24:07.623Z"
+ },
+ "cover:Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Peugeot504AR-Tandil-may2016.jpg/1280px-Peugeot504AR-Tandil-may2016.jpg": {
+  "reason": "Close-up of parked car, not a city view",
+  "at": "2026-11-29T21:24:10.510Z"
+ },
+ "cover:Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/CapillaCristoenlasSierras-Tandil-1.jpg/1280px-CapillaCristoenlasSierras-Tandil-1.jpg": {
+  "reason": "Small chapel building, not a representative Tandil cityscape",
+  "at": "2026-11-29T21:24:13.739Z"
+ },
+ "cover:Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/AvBuzon-Tandil-2.jpg/1280px-AvBuzon-Tandil-2.jpg": {
+  "reason": "Main subject is a bus, not a city view",
+  "at": "2026-11-29T21:24:16.816Z"
+ },
+ "cover:Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tobogan-Tandil-jun2018.jpg/1280px-Tobogan-Tandil-jun2018.jpg": {
+  "reason": "Generic playground, not representative view of Tandil",
+  "at": "2026-11-29T21:24:19.853Z"
+ },
+ "Samarkand\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Samarkand_2015_%2812%29.JPG/3840px-Samarkand_2015_%2812%29.JPG": {
+  "reason": "Parked cars dominate foreground, obscuring landmark view",
+  "at": "2026-11-29T21:25:34.712Z"
+ },
+ "Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Tobogan-Tandil-jun2018.jpg/3840px-Tobogan-Tandil-jun2018.jpg": {
+  "reason": "Generic playground, not representative of Tandil city",
+  "at": "2026-11-29T21:25:51.841Z"
+ },
+ "Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/7/72/Placa-ManuelBelgrano-Tandil.jpg": {
+  "reason": "Photo of a plaque/sign, not a place view",
+  "at": "2026-11-29T21:25:53.548Z"
+ },
+ "Tandil\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Subibajas-Tandil.jpg/3840px-Subibajas-Tandil.jpg": {
+  "reason": "Generic playground seesaw, not representative of Tandil",
+  "at": "2026-11-29T21:25:54.900Z"
  }
 }

@@ -13,7 +13,6 @@ eventPerformer:
   name: NCT 127
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - kuala lumpur
   - event
@@ -31,6 +30,16 @@ faq:
     a: Either in Bukit Jalil, within walking distance of the arena, or in Bukit Bintang, which has more food and nightlife and a rail connection via Hang Tuah.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/a/af/NCT_127_at_SBS_Power_FM_on_March_19%2C_2020_01.png
+  credit: 'Photo: SBS Radio 에라오 / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:NCT_127_at_SBS_Power_FM_on_March_19,_2020_01.png
+  focus:
+    x: 50
+    'y': 18
+    top: 10
+    bottom: 25
 ---
 
 ## The night NEO CITY reaches Bukit Jalil

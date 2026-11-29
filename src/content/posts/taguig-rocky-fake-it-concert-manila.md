@@ -16,7 +16,6 @@ eventPerformer:
   name: Rocky
   kind: person
 eventFactsAsked: true
-gallery: []
 tags:
   - taguig
   - event
@@ -34,6 +33,16 @@ faq:
     a: Yes. SM Aura has restaurants on several floors and a supermarket. Market! Market! across the road has quick, cheaper options, and Bonifacio High Street is a short ride away.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Rocky_Athas.jpg
+  credit: 'Photo: Malice1991 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Rocky_Athas.jpg
+  focus:
+    x: 46
+    'y': 35
+    top: 25
+    bottom: 44
 ---
 
 ## A Sunday before Christmas with ROCKY

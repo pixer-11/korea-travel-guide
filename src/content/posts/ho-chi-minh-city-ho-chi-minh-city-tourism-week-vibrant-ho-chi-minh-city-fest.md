@@ -15,6 +15,14 @@ eventOffers:
   free: true
   currency: VND
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ho_Chi_Minh_City_Skyline.jpg/3840px-Ho_Chi_Minh_City_Skyline.jpg'
+  credit: 'Photo: Pimnl / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - ho chi minh city

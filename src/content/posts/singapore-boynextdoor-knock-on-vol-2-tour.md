@@ -13,6 +13,14 @@ eventPerformer:
   name: BoyNextDoor
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/1/19/Singapore_Indoor_Stadium%2C_Aug_07.JPG'
+  credit: 'Photo: Sengkang / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Singapore_Indoor_Stadium,_Aug_07.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - singapore

@@ -13,6 +13,14 @@ eventOrganizer:
   name: Bibliotheca Alexandrina
   url: https://www.bibalex.org/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/06/Alexandria_skyline.jpg'
+  credit: 'Photo: Michael Botros / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Alexandria_skyline.jpg'
+  focus:
+    x: 25
+    y: 35
 gallery: []
 tags:
   - alexandria

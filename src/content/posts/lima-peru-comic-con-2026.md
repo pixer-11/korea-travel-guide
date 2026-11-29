@@ -9,6 +9,14 @@ eventStartDate: '2026-12-05'
 eventEndDate: '2026-12-06'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/b9/Skyline_of_the_city_of_Lima-Peru.jpg'
+  credit: 'Photo: Leoleo89 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_of_the_city_of_Lima-Peru.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - lima

@@ -3997,7 +3997,10 @@
   "tbilisi-vienna-strauss-philharmonic-orchestra-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Vienna_Strauss_Philharmonic_Orchestra.jpg/3840px-Vienna_Strauss_Philharmonic_Orchestra.jpg": 3840,
   "singapore-eoy-j-culture-festival-cosplay-festival\u0001https://upload.wikimedia.org/wikipedia/commons/b/b6/Luce_cosplay.jpg": 1440,
   "verona-verona-carnival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Venziana_mask.JPG/3840px-Venziana_mask.JPG": 3840,
-  "toronto-toronto-maple-leafs-home-games-nhl\u0001https://upload.wikimedia.org/wikipedia/commons/5/5b/Toronto_Maple_Leafs_bild.JPG": 3072
+  "toronto-toronto-maple-leafs-home-games-nhl\u0001https://upload.wikimedia.org/wikipedia/commons/5/5b/Toronto_Maple_Leafs_bild.JPG": 3072,
+  "kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline\u0001https://upload.wikimedia.org/wikipedia/commons/a/af/NCT_127_at_SBS_Power_FM_on_March_19%2C_2020_01.png": 3554,
+  "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/6/6e/Get_Wikified_01.jpg": 1600,
+  "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/5/5d/Rocky_Athas.jpg": 1200
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4305,12 +4308,6 @@
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
-  "singapore-mozmoji": {
-   "width": 1080,
-   "attempts": 0,
-   "nextTry": "2026-10-01",
-   "flaggedAt": "2026-10-01"
-  },
   "tokyo-enhypen-world-tour-blood-saga": {
    "width": 793,
    "attempts": 0,
@@ -4552,5 +4549,5 @@
    "flaggedAt": "2026-11-29"
   }
  },
- "updated": "2026-11-29T21:16:07.241Z"
+ "updated": "2026-11-29T21:22:49.768Z"
 }

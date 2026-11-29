@@ -9,6 +9,14 @@ eventStartDate: '2026-12-31'
 eventEndDate: '2026-12-31'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Buenos_Aires%2C_Argentina_Skyline_-_panoramio_%282%29.jpg/3840px-Buenos_Aires%2C_Argentina_Skyline_-_panoramio_%282%29.jpg'
+  credit: 'Photo: Michelle Maria / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Buenos_Aires,_Argentina_Skyline_-_panoramio_(2).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - buenos aires

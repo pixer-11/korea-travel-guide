@@ -13,6 +13,14 @@ eventOrganizer:
   name: Badminton World Federation / Vietnam Badminton Federation
   url: https://badmintonasia.org/organizer/vietnam-badminton-federation/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-23.jpg/3840px-Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-23.jpg'
+  credit: 'Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-23.jpg'
+  focus:
+    x: 35
+    y: 35
 gallery: []
 tags:
   - hue

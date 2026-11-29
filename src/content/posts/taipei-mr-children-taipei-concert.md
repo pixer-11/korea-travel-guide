@@ -13,6 +13,14 @@ eventPerformer:
   name: Mr.Children
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/d/d3/Taipei_Arena_20090330.jpg'
+  credit: 'Photo: Pedro Angelini / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Taipei_Arena_20090330.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - taipei

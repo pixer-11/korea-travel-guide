@@ -13,6 +13,14 @@ eventOffers:
   free: true
   currency: UZS
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/9/91/View_of_the_eastern_Samarkand_from_the_hill_of_the_Afrasiyab_settlement.jpg'
+  credit: 'Photo: Akhemen / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:View_of_the_eastern_Samarkand_from_the_hill_of_the_Afrasiyab_settlement.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - samarkand

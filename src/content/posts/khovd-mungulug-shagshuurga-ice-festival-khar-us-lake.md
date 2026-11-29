@@ -10,6 +10,14 @@ eventEndDate: '2027-01-21'
 eventRecurring: true
 eventVenue: Khar Us Lake
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/National_University_of_Mongolia_Khovd_Branch.jpg/1280px-National_University_of_Mongolia_Khovd_Branch.jpg'
+  credit: 'Photo: BatboldDorjgurkhem (CC BY 4.0)'
+  license: wikimedia
+  source: 'File:National University of Mongolia Khovd Branch.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - khovd

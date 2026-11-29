@@ -9,6 +9,14 @@ eventStartDate: '2026-12-01'
 eventEndDate: '2026-12-01'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/City_Hall%2C_Cancun%2C_Quintana_Roo%2C_Mexico.jpg/1280px-City_Hall%2C_Cancun%2C_Quintana_Roo%2C_Mexico.jpg'
+  credit: 'Photo: Sharon Hahn Darlin (CC BY 2.0)'
+  license: wikimedia
+  source: 'File:City Hall, Cancun, Quintana Roo, Mexico.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - cancún

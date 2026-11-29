@@ -13,6 +13,14 @@ eventPerformer:
   name: Kasta
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg/3840px-Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg'
+  credit: 'Photo: lumoplank / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg'
+  focus:
+    x: 50
+    y: 35
 gallery: []
 tags:
   - tbilisi

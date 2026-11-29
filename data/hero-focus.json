@@ -8758,5 +8758,133 @@
    "x": 75,
    "y": 40
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/0/06/Alexandria_skyline.jpg": {
+  "w": 2048,
+  "h": 1182,
+  "focus": {
+   "x": 25,
+   "y": 35
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Buenos_Aires%2C_Argentina_Skyline_-_panoramio_%282%29.jpg/3840px-Buenos_Aires%2C_Argentina_Skyline_-_panoramio_%282%29.jpg": {
+  "w": 3840,
+  "h": 2102,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/City_Hall%2C_Cancun%2C_Quintana_Roo%2C_Mexico.jpg/1280px-City_Hall%2C_Cancun%2C_Quintana_Roo%2C_Mexico.jpg": {
+  "w": 1280,
+  "h": 649,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/View_of_Hat_Yai_City_%28I%29.jpg/1280px-View_of_Hat_Yai_City_%28I%29.jpg": {
+  "w": 1280,
+  "h": 720,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ho_Chi_Minh_City_Skyline.jpg/3840px-Ho_Chi_Minh_City_Skyline.jpg": {
+  "w": 3840,
+  "h": 1718,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-23.jpg/3840px-Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-23.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 35,
+   "y": 35
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kaiwaka_dove.jpg/3840px-Kaiwaka_dove.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/National_University_of_Mongolia_Khovd_Branch.jpg/1280px-National_University_of_Mongolia_Khovd_Branch.jpg": {
+  "w": 1280,
+  "h": 721,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/b9/Skyline_of_the_city_of_Lima-Peru.jpg": {
+  "w": 2304,
+  "h": 1296,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Panoramica_de_la_Ciudad_De_Moroleon.jpg/1280px-Panoramica_de_la_Ciudad_De_Moroleon.jpg": {
+  "w": 1280,
+  "h": 960,
+  "focus": {
+   "x": 35,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Oita_city_seen_from_Ryozen.jpg/3840px-Oita_city_seen_from_Ryozen.jpg": {
+  "w": 3840,
+  "h": 1646,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/9/91/View_of_the_eastern_Samarkand_from_the_hill_of_the_Afrasiyab_settlement.jpg": {
+  "w": 3264,
+  "h": 1836,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/1/19/Singapore_Indoor_Stadium%2C_Aug_07.JPG": {
+  "w": 1600,
+  "h": 1200,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/d/d3/Taipei_Arena_20090330.jpg": {
+  "w": 3000,
+  "h": 2000,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Plaza_Independencia_Tandil.jpg/3840px-Plaza_Independencia_Tandil.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg/3840px-Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 35
+  }
  }
 }
