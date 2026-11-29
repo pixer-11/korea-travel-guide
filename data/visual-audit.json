@@ -2952,6 +2952,12 @@
   "reason": "patrol reject: Street view of temple exterior, not a cup/venue",
   "at": "2026-10-01T23:22:27.224Z"
  },
+ "bangkok-city-cup\u0001https://fastly.4sqi.net/img/general/original/1365730110_9EVfvO2sX4poeTRx16_86B3NyP2SHjK2AEjwDBpKFOw.jpg": {
+  "slug": "bangkok-city-cup",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated street traffic scene, not venue photo",
+  "at": "2026-11-29T09:28:08.042Z"
+ },
  "bangkok-city-cup\u0001https://fastly.4sqi.net/img/general/original/1365730110_L__vYrkaSEpvdHXnilI0mO4Kvp7JGp4k8Z0OkeOOkmA.jpg": {
   "slug": "bangkok-city-cup",
   "verdict": "MISMATCH",
@@ -2999,6 +3005,24 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Shows offering basket and sign, not venue itself",
   "at": "2026-10-01T23:22:29.094Z"
+ },
+ "bangkok-city-cup\u0001https://fastly.4sqi.net/img/general/original/3411165_q8NADMulbNZI6ZO_JZfHP6D5H8RLAGkaQEIRrB-bzfc.jpg": {
+  "slug": "bangkok-city-cup",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows Bangkok City Library, unrelated to City Cup venue",
+  "at": "2026-11-29T09:28:02.315Z"
+ },
+ "bangkok-city-cup\u0001https://fastly.4sqi.net/img/general/original/35960272_ZGDt0Mddtg-lYf9oS5AOhFayyUKBomC54NrLoQVDqq0.jpg": {
+  "slug": "bangkok-city-cup",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Library interior, not a cafe called City Cup",
+  "at": "2026-11-29T09:28:03.958Z"
+ },
+ "bangkok-city-cup\u0001https://fastly.4sqi.net/img/general/original/48066657_CZreHuevz6Ye0b4Bv5RNCtQMR581Qxzh3mHxfeSsT_4.jpg": {
+  "slug": "bangkok-city-cup",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Library/mall interior, unrelated to a cup/cafe venue",
+  "at": "2026-11-29T09:28:05.683Z"
  },
  "bangkok-city-cup\u0001https://fastly.4sqi.net/img/general/original/511302_w8xy1tBnS-T-DlaiK-7AOL-RoSKW6q47u7kL7isQ3OY.jpg": {
   "slug": "bangkok-city-cup",
@@ -3108,6 +3132,24 @@
   "reason": "patrol reject: Grand Palace Thai temple, not a rooftop bar",
   "at": "2026-08-28T03:40:18.707Z"
  },
+ "bangkok-dusit-central-park-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/3123845_pzheqbLySx0nRBUK3SbuiN5NwhZ5gVM03QOAyQEUTU8.jpg": {
+  "slug": "bangkok-dusit-central-park-rooftop-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Night street scene, not rooftop bar venue",
+  "at": "2026-11-29T09:28:14.973Z"
+ },
+ "bangkok-dusit-central-park-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/3123845_zdDtiO9Bf3J2hXu7iTn1XPz9EFXx3Pr4otsHAITg8FM.jpg": {
+  "slug": "bangkok-dusit-central-park-rooftop-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Image shows wheatgrass plants, unrelated to rooftop bar",
+  "at": "2026-11-29T09:28:13.746Z"
+ },
+ "bangkok-dusit-central-park-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/3411197_Sl7a0bO0__yiBumT8cJX2j5GMAs_PUYRaj7Mmfy3A5s.jpg": {
+  "slug": "bangkok-dusit-central-park-rooftop-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Thai traditional pavilion, not a rooftop bar",
+  "at": "2026-11-29T09:28:16.437Z"
+ },
  "bangkok-dusit-central-park-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/4814279_orza25xyE9halOtQYfqeIAM2KDc-76DMJp5OdbLVrjo.jpg": {
   "slug": "bangkok-dusit-central-park-rooftop-bar",
   "verdict": "MISMATCH",
@@ -3119,6 +3161,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Grand Palace, Thai temple architecture, not rooftop bar",
   "at": "2026-08-20T19:57:34.686Z"
+ },
+ "bangkok-dusit-central-park-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/61673863_vItXTVAwoSNvVkMWHvx_3X7yLimthyhTof1zdWpQqk0.jpg": {
+  "slug": "bangkok-dusit-central-park-rooftop-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ceremonial gate with portraits, unrelated to rooftop bar",
+  "at": "2026-11-29T09:28:11.532Z"
  },
  "bangkok-dusit-central-park-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/8982531_e66899py83jDQJ-o_4KQhYOfDht2QMA_KRjL2XsFUXo.jpg": {
   "slug": "bangkok-dusit-central-park-rooftop-bar",
@@ -6762,6 +6810,30 @@
   "reason": "Coastal village street with sea view, Busan setting",
   "at": "2026-07-25T02:41:26.327Z"
  },
+ "busan-jeonpo-cafe-street\u0001https://fastly.4sqi.net/img/general/original/1391204890_oj_gP455yI2oILPF7prPR_BLRVx2NXLkcH2FrpyNo6U.jpg": {
+  "slug": "busan-jeonpo-cafe-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a subway station sign, not cafe street",
+  "at": "2026-11-29T09:29:35.202Z"
+ },
+ "busan-jeonpo-cafe-street\u0001https://fastly.4sqi.net/img/general/original/42113721_17lzy70t9PxHR8tBmtqqb_QWfL-4_1X5g2FNiCeNDCE.jpg": {
+  "slug": "busan-jeonpo-cafe-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows subway entrance/bus sign, not cafe street",
+  "at": "2026-11-29T09:29:38.902Z"
+ },
+ "busan-jeonpo-cafe-street\u0001https://fastly.4sqi.net/img/general/original/7051551_zcmSHKX0HovXzd1iIKi6jBWH1fyJTuy_9O51Zi8rafU.jpg": {
+  "slug": "busan-jeonpo-cafe-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Subway stairway, not Jeonpo Cafe Street scene",
+  "at": "2026-11-29T09:29:36.635Z"
+ },
+ "busan-jeonpo-cafe-street\u0001https://fastly.4sqi.net/img/general/original/77978735_scmMkWYgcCgH9VH2YF4vQ8sKSGFuxTb4rgn9h0dWXz4.jpg": {
+  "slug": "busan-jeonpo-cafe-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a station sign, not the street",
+  "at": "2026-11-29T09:29:33.592Z"
+ },
  "busan-museum-1\u0001https://fastly.4sqi.net/img/general/original/150521638_gXi2FADuTLjJQm5J3prbFltNfJzXzt2Un3FJzKT3glk.jpg": {
   "slug": "busan-museum-1",
   "verdict": "MATCH",
@@ -9596,6 +9668,12 @@
   "reason": "hand-picked: the Golden Bridge at Ba Na Hills — Iconic Golden Bridge with giant hands at Ba Na Hills",
   "at": "2026-11-12T17:15:36.373Z"
  },
+ "da-nang-bep-cuon-a-nang-michelin-selected-2025-2026\u0001https://fastly.4sqi.net/img/general/original/3341376_CgEOlk2ls6KgD6NCgWj5RoNOcZc18N2cvG_TVX3F0BU.jpg": {
+  "slug": "da-nang-bep-cuon-a-nang-michelin-selected-2025-2026",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Restaurant storefront with signage matches venue name",
+  "at": "2026-11-29T09:30:01.036Z"
+ },
  "da-nang-con-market\u0001https://upload.wikimedia.org/wikipedia/commons/3/3b/Con_Market_across_intersection.JPG": {
   "slug": "da-nang-con-market",
   "verdict": "MATCH",
@@ -9922,17 +10000,35 @@
   "reasonKo": "델리 고급 레스토랑, 정교한 플레이팅",
   "at": "2026-08-07T09:19:47.541Z"
  },
+ "delhi-top-banana\u0001https://upload.wikimedia.org/wikipedia/commons/5/57/Top_Banana_Ken_Bannister%2C_T.B._at_the_Intl._Banana_Club_Hqt.jpg": {
+  "slug": "delhi-top-banana",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: US-style banana-themed shop, not Delhi venue",
+  "at": "2026-11-29T09:30:20.533Z"
+ },
  "delhi-top-banana\u0001https://upload.wikimedia.org/wikipedia/commons/7/79/Banana_Bunch_Top_Virus-fr.png": {
   "slug": "delhi-top-banana",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Diagram of diseased banana plant, not a venue",
   "at": "2026-10-05T21:32:58.870Z"
  },
+ "delhi-top-banana\u0001https://upload.wikimedia.org/wikipedia/commons/9/9c/Banana_bunchy_top_virus_symptoms.jpg": {
+  "slug": "delhi-top-banana",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows plants/garden, not a venue or dish",
+  "at": "2026-11-29T09:30:15.376Z"
+ },
  "delhi-top-banana\u0001https://upload.wikimedia.org/wikipedia/commons/f/f2/Banana_Bunch_Top_Virus.jpg": {
   "slug": "delhi-top-banana",
   "verdict": "MISMATCH",
   "reason": "patrol reject: width: 445px < 640",
   "at": "2026-10-01T23:25:13.238Z"
+ },
+ "delhi-top-banana\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Top_view%2CYelakki_banana_%28Elakki_Bale%29_Karnataka_2026.jpg/3840px-Top_view%2CYelakki_banana_%28Elakki_Bale%29_Karnataka_2026.jpg": {
+  "slug": "delhi-top-banana",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Isolated product-style banana shot, not a venue",
+  "at": "2026-11-29T09:30:18.716Z"
  },
  "dempsey-hill-pasar-geylang-serai\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Geylang_Serai_Market_aka_Pasar_Geylang_Serai_%282025%29_-_img_02.jpg/3840px-Geylang_Serai_Market_aka_Pasar_Geylang_Serai_%282025%29_-_img_02.jpg": {
   "slug": "dempsey-hill-pasar-geylang-serai",
@@ -10372,6 +10468,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Fine dining meat dishes, upscale plating, Gymkhana branding ",
   "at": "2026-10-05T21:33:10.112Z"
+ },
+ "dubai-joe-s-cafe-dubai\u0001https://fastly.4sqi.net/img/general/original/19893545_eXOh1nTfwZjw7TwRNekEwplfiMW1o2XEB5d-FXqBI3s.jpg": {
+  "slug": "dubai-joe-s-cafe-dubai",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Portrait of boy, not venue; wrong subject for café",
+  "at": "2026-11-29T09:30:27.331Z"
  },
  "dubai-katy-perry-new-year-s-eve-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Katy_Perry_2026_Tribeca_Film_Festival.jpg/3840px-Katy_Perry_2026_Tribeca_Film_Festival.jpg": {
   "slug": "dubai-katy-perry-new-year-s-eve-dubai",
@@ -11746,6 +11848,18 @@
   "reason": "Daily specials menu board from Vietnamese restaurant",
   "at": "2026-07-27T12:47:27.769Z"
  },
+ "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/32568130_0edZSzxP_lQnl3quWvPpWf9JjJ7aruCEkmf4Jega6b0.jpg": {
+  "slug": "gardena-nam-kitchen",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Vietnamese pho bowl with fresh herbs, typical NAM Kitchen",
+  "at": "2026-11-29T09:30:45.658Z"
+ },
+ "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/32568130_84weM_P0aKLS_YG7jI9Fu5d9RF1EfCsZAjDzWgYdj3E.jpg": {
+  "slug": "gardena-nam-kitchen",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of flower in bowl, not venue",
+  "at": "2026-11-29T09:30:43.024Z"
+ },
  "gardena-nam-kitchen\u0001https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kitchen_in_Nam_Long_Congee_Shop.jpg/3840px-Kitchen_in_Nam_Long_Congee_Shop.jpg": {
   "slug": "gardena-nam-kitchen",
   "verdict": "MATCH",
@@ -11904,6 +12018,24 @@
   "reason": "Indoor theme park with neon lights, carnival aesthetic",
   "reasonKo": "네온 조명의 실내 테마파크, 카니발 분위기",
   "at": "2026-08-19T13:28:37.099Z"
+ },
+ "george-town-burger-lobster\u0001https://upload.wikimedia.org/wikipedia/commons/2/22/Lobster_burger.jpg": {
+  "slug": "george-town-burger-lobster",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Isolated studio-style food shot, not venue setting",
+  "at": "2026-11-29T09:30:58.460Z"
+ },
+ "george-town-burger-lobster\u0001https://upload.wikimedia.org/wikipedia/commons/4/44/Burger_and_Lobster_-_Harvey_Nichols_%2815927556928%29.jpg": {
+  "slug": "george-town-burger-lobster",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Watermark visible: '© Ruth Johnston' on image",
+  "at": "2026-11-29T09:31:01.407Z"
+ },
+ "george-town-burger-lobster\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Burger_%26_Lobster_%288340969888%29.jpg/3840px-Burger_%26_Lobster_%288340969888%29.jpg": {
+  "slug": "george-town-burger-lobster",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Canada, post says Malaysia",
+  "at": "2026-11-29T09:30:57.033Z"
  },
  "george-town-burger-lobster\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Burger_%26_Lobster_%2851340424173%29.jpg/1920px-Burger_%26_Lobster_%2851340424173%29.jpg": {
   "slug": "george-town-burger-lobster",
@@ -13361,8 +13493,8 @@
  "hangzhou-zhejiang-art-museum\u0001https://live.staticflickr.com/91/282085595_42fc21b782_k.jpg": {
   "slug": "hangzhou-zhejiang-art-museum",
   "verdict": "MISMATCH",
-  "reason": "patrol reject: Stone lion statue, unrelated to art museum building",
-  "at": "2026-11-15T21:14:19.479Z"
+  "reason": "patrol reject: Lion statue, unrelated to art museum building",
+  "at": "2026-11-29T09:27:10.215Z"
  },
  "hangzhou-zhejiang-art-museum\u0001https://upload.wikimedia.org/wikipedia/commons/1/1d/Bowl%2C_Guan_ware%2C_Hangzhou%2C_Zhejiang_province%2C_China%2C_Southern_Song_dynasty%2C_12th-13th_century_AD%2C_stoneware_with_Guan_glaze_-_Freer_Gallery_of_Art_-_DSC05570.JPG": {
   "slug": "hangzhou-zhejiang-art-museum",
@@ -14509,11 +14641,29 @@
   "reason": "patrol reject: Business card photo, not the venue itself",
   "at": "2026-09-10T21:50:52.005Z"
  },
+ "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/5/56/A_la_maison_Commune_Villeneuve_d%27Ascq.jpg": {
+  "slug": "hong-kong-commune-maison",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: French building, wrong country, not Hong Kong venue",
+  "at": "2026-11-29T09:31:32.103Z"
+ },
+ "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Tulette_-_maison_commune_3.jpg/3840px-Tulette_-_maison_commune_3.jpg": {
+  "slug": "hong-kong-commune-maison",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Stone carving fragment, not representative of venue",
+  "at": "2026-11-29T09:31:37.145Z"
+ },
  "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/%C3%80_la_Maison_Commune_quartier_d%27Annappes_%28Villeneuve_d%27Ascq%29_%284%29.jpg/3840px-%C3%80_la_Maison_Commune_quartier_d%27Annappes_%28Villeneuve_d%27Ascq%29_%284%29.jpg": {
   "slug": "hong-kong-commune-maison",
   "verdict": "MISMATCH",
   "reason": "patrol reject: French building, not Hong Kong; wrong locale/architecture",
   "at": "2026-09-10T21:51:01.391Z"
+ },
+ "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Maison_de_commune_de_Collombey-Muraz.jpg/3840px-Maison_de_commune_de_Collombey-Muraz.jpg": {
+  "slug": "hong-kong-commune-maison",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: European building with Alps, not Hong Kong venue",
+  "at": "2026-11-29T09:31:33.611Z"
  },
  "hong-kong-diana-krall-live-in-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/4/4c/145_Diana_Krall.jpg": {
   "slug": "hong-kong-diana-krall-live-in-hong-kong",
@@ -15068,6 +15218,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Shows artwork/paintings on wall, not the venue itself",
   "at": "2026-09-10T21:51:33.645Z"
+ },
+ "hong-kong-tate\u0001https://live.staticflickr.com/8035/7885473060_e26fa372ae_b.jpg": {
+  "slug": "hong-kong-tate",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Underground gallery-like space, not a restaurant interior",
+  "at": "2026-11-29T09:31:57.898Z"
  },
  "hong-kong-tate\u0001https://live.staticflickr.com/8178/7885481492_90c7c1b7dd_b.jpg": {
   "slug": "hong-kong-tate",
@@ -16554,6 +16710,12 @@
   "reason": "Bridge image unrelated to restaurant venue",
   "at": "2026-07-25T02:44:31.224Z"
  },
+ "istanbul-kinu-cafe\u0001https://fastly.4sqi.net/img/general/original/1411129704_3GUW3N5OJckPOSdE10GjNoe3XtPdzqbmgzK1DinJvfY.jpg": {
+  "slug": "istanbul-kinu-cafe",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Modern café interior with curated display, contemporary desi",
+  "at": "2026-11-29T09:32:22.530Z"
+ },
  "istanbul-kreator-with-overkill-krushers-of-the-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Kreator_-_Reload_Festival_2018_02.jpg/3840px-Kreator_-_Reload_Festival_2018_02.jpg": {
   "slug": "istanbul-kreator-with-overkill-krushers-of-the-world-tour",
   "verdict": "MATCH",
@@ -17153,6 +17315,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: Foursquare venue Fire Tiger (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:38:00.042Z"
+ },
+ "jakarta-de-tiger\u0001https://fastly.4sqi.net/img/general/original/7863706_xgdn3RkTiOHmdjK0PtRxQYZw1NHHxFRmf62ZkLo0CZw.jpg": {
+  "slug": "jakarta-de-tiger",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Tiger Sugar is a Taiwanese boba tea chain, not Jakarta resta",
+  "at": "2026-11-29T09:32:36.101Z"
  },
  "jakarta-dimash-qudaibergen-jakarta-concert\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Kudaibergen_at_New_Wave_in_2019.jpg": {
   "slug": "jakarta-dimash-qudaibergen-jakarta-concert",
@@ -19805,6 +19973,12 @@
   "reason": "release check: Photo of a label sign, not the venue itself",
   "at": "2026-08-11T04:12:43.651Z"
  },
+ "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/6982858_NAlPkGfuZHyQtj3DIKqIIqIuLeEdsZryqTDMXyFIY8c.jpg": {
+  "slug": "kuala-lumpur-kapitan-s-club",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Restaurant interior with 'Kapitan' signage visible",
+  "at": "2026-11-29T09:33:25.783Z"
+ },
  "kuala-lumpur-kapitan-s-club\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Kapitan_Stupino_2012-12-12.jpg": {
   "slug": "kuala-lumpur-kapitan-s-club",
   "verdict": "MISMATCH",
@@ -21541,6 +21715,18 @@
   "reason": "Image shows coastal bay, not waterfall",
   "at": "2026-07-25T02:46:05.832Z"
  },
+ "lombok-vandal-restaurant-elevated-global-street-food\u0001https://fastly.4sqi.net/img/general/original/4997437_1pUXOABQB2sTIjGWlmzfYsLTuZMvcvE8V-79r9hNOg8.jpg": {
+  "slug": "lombok-vandal-restaurant-elevated-global-street-food",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Dark isolated dish photo, not showing venue",
+  "at": "2026-11-29T09:26:23.922Z"
+ },
+ "lombok-vandal-restaurant-elevated-global-street-food\u0001https://fastly.4sqi.net/img/general/original/4997437_1wLTwMZbnrEv4heAvRx2II1oEfQXqJ9d3YpAsO3bXXk.jpg": {
+  "slug": "lombok-vandal-restaurant-elevated-global-street-food",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows a slide, not the restaurant venue",
+  "at": "2026-11-29T09:26:25.171Z"
+ },
  "london-2027-masters-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/c/c3/Masters_Arena_2026.jpg": {
   "slug": "london-2027-masters-snooker",
   "verdict": "MATCH",
@@ -22299,6 +22485,24 @@
   "reason": "patrol reject: Latin American street scene, not LA trendy venue",
   "at": "2026-08-28T03:47:58.367Z"
  },
+ "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/2/29/Saints_Cosmas_and_Damian_church%2C_San_Dami%C3%A1n_Texoloc%2C_Tlaxcala_08.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Church interior, not matching trendy LA venue type",
+  "at": "2026-11-29T09:33:55.264Z"
+ },
+ "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/4/48/Saints_Cosmas_and_Damian_church%2C_San_Dami%C3%A1n_Texoloc%2C_Tlaxcala_09.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ornate church interior, not a trendy LA venue",
+  "at": "2026-11-29T09:33:52.488Z"
+ },
+ "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/5/58/Saints_Cosmas_and_Damian_church%2C_San_Dami%C3%A1n_Texoloc%2C_Tlaxcala_07.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Church interior, wrong venue type for a trendy LA spot",
+  "at": "2026-11-29T09:33:53.980Z"
+ },
  "los-angeles-santa-monica-pier\u0001https://fastly.4sqi.net/img/general/original/40630492_lB67zrXWgODFpBXtMl0Iud3trRGKYfwB8Uux0eSEldA.jpg": {
   "slug": "los-angeles-santa-monica-pier",
   "verdict": "MATCH",
@@ -22658,6 +22862,12 @@
   "reason": "Authentic French cuisine preparation in Lyon restaurant sett",
   "reasonKo": "리옹 레스토랑의 정통 프랑스 요리 준비",
   "at": "2026-08-03T14:30:50.016Z"
+ },
+ "lyon-club-104\u0001https://fastly.4sqi.net/img/general/original/NgTsCM8_CWIy0G9MICFFII8YVHg3kVPW-TWb1bxbJ_8.jpg": {
+  "slug": "lyon-club-104",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: width: 537px < 640",
+  "at": "2026-11-29T09:33:57.222Z"
  },
  "lyon-club-104\u0001https://upload.wikimedia.org/wikipedia/commons/d/d4/Racquet_and_Tennis_Club_%28WTM_by_official-ly_cool_104%29.jpg": {
   "slug": "lyon-club-104",
@@ -23572,6 +23782,12 @@
   "reason": "publish gate: Exterior shows building with Museum & Shop signage visible",
   "at": "2026-10-02T07:53:32.216Z"
  },
+ "manchester-sister-moon\u0001https://upload.wikimedia.org/wikipedia/commons/e/eb/Matthias_Laurenz_Gr%C3%A4ff%2C_Franz_von_Asissi_%28Nach_dem_Film_%22Brother_Sun%2C_Sister_Moon%22%29.jpg": {
+  "slug": "manchester-sister-moon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/illustration, not a photo of venue",
+  "at": "2026-11-29T09:34:07.025Z"
+ },
  "manchester-sister-moon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Sister_Moon_-_September_Moon_in_Rio_de_Janeiro.jpg/3840px-Sister_Moon_-_September_Moon_in_Rio_de_Janeiro.jpg": {
   "slug": "manchester-sister-moon",
   "verdict": "MISMATCH",
@@ -23891,6 +24107,12 @@
   "reason": "publish gate: Shows Marina Bay Sands iconic towers and skyline clearly",
   "at": "2026-09-19T07:37:27.940Z"
  },
+ "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/121484327_YqQ1Oi4CdQ1USnhVlsJ9i4D5cmJIECvB-5X40Blt6Ro.jpg": {
+  "slug": "marina-bay-ps-cafe-marina-bay-sands",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Marina Bay exterior, not PS.Cafe venue interior/food",
+  "at": "2026-11-29T09:34:37.866Z"
+ },
  "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/1709131_MuPw2uljCyo9kCp9Rre_pRxpMITTHfp2EsETLoRBvOk.jpg": {
   "slug": "marina-bay-ps-cafe-marina-bay-sands",
   "verdict": "MISMATCH",
@@ -23927,6 +24149,12 @@
   "reason": "patrol reject: Shows Apple Marina Bay Sands store, not PS.Cafe",
   "at": "2026-09-19T21:39:58.444Z"
  },
+ "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/51470687_r5V6k8yOSrMBOB2cB1SviKrbZW6B4YlIrbseQA8rdik.jpg": {
+  "slug": "marina-bay-ps-cafe-marina-bay-sands",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Marina Bay skyline crowd shot, not PS.Cafe venue",
+  "at": "2026-11-29T09:34:39.095Z"
+ },
  "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/5957387_fMkMM5eHWin0AWBJp5QopJSTMNp9T8vQFPQBwMm-1Pc.jpg": {
   "slug": "marina-bay-ps-cafe-marina-bay-sands",
   "verdict": "MISMATCH",
@@ -23939,11 +24167,23 @@
   "reason": "patrol reject: Shows spherical building, not PS.Cafe venue itself",
   "at": "2026-09-19T21:39:54.394Z"
  },
+ "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/74631657_XrzLigaInvtE0PBWKk47oi78oATBb2cnbV0vDbqVfjI.jpg": {
+  "slug": "marina-bay-ps-cafe-marina-bay-sands",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Skyline view from location, venue itself not shown",
+  "at": "2026-11-29T09:34:40.370Z"
+ },
  "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/8470781_7gLpHPqpyzTp9eYnPRwk4MyzUtPNfQBvxOCw9S16Cdo.jpg": {
   "slug": "marina-bay-ps-cafe-marina-bay-sands",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Apple Store interior, unrelated to the cafe venue",
   "at": "2026-10-30T23:25:00.420Z"
+ },
+ "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/95135266_9VrYrTWMU_xT7nesss6bep8eCcPuTJMFoOvPAox3Q08.jpg": {
+  "slug": "marina-bay-ps-cafe-marina-bay-sands",
+  "verdict": "WEAK",
+  "reason": "patrol replace: Marina Bay skyline, but no café interior or food visible",
+  "at": "2026-11-29T09:34:42.561Z"
  },
  "marina-bay-satay-by-the-bay\u0001https://fastly.4sqi.net/img/general/original/33316225_QOG777IoBjPwytdaPLumkACVIj8qZqpu2zk2srK3hcg.jpg": {
   "slug": "marina-bay-satay-by-the-bay",
@@ -24850,6 +25090,12 @@
   "reason": "event-mode back-audit: Photo of A$AP Rocky performing, valid tour hero image",
   "at": "2026-09-13T16:21:28.617Z"
  },
+ "milan-aalis\u0001https://fastly.4sqi.net/img/general/original/1375335126_JSID7Bt3hWLPwEonaPRDK5m39M91RP81mkZ8JzQr1x0.jpg": {
+  "slug": "milan-aalis",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Trendy café setting with specialty coffee and pastry",
+  "at": "2026-11-29T09:34:47.970Z"
+ },
  "milan-aespa-synk-compl-xity-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_4.jpg/3840px-250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_4.jpg": {
   "slug": "milan-aespa-synk-compl-xity-world-tour",
   "verdict": "MATCH",
@@ -24966,6 +25212,18 @@
   "reason": "Milan storefront with Langosteria signage visible",
   "reasonKo": "랑고스테리아 간판이 있는 밀라노 매장",
   "at": "2026-08-03T14:32:10.468Z"
+ },
+ "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_O4e6f7kBe7KhWzHEJi5h2um5GiRTzZNJzF15hAtk7ig.jpg": {
+  "slug": "milan-lubna-restaurant-bar",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Fine dining plated dish, modern presentation, trendy Milan r",
+  "at": "2026-11-29T09:34:55.007Z"
+ },
+ "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_oYtda0dunnxXgbZ92LevoQCFnVIA1uI_N9huhA9mJyE.jpg": {
+  "slug": "milan-lubna-restaurant-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up cocktail shot, not representative venue view",
+  "at": "2026-11-29T09:34:52.400Z"
  },
  "milan-ludovico-einaudi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/c/c6/Moscow_%2815211048736%29.jpg": {
   "slug": "milan-ludovico-einaudi-concert",
@@ -28478,6 +28736,30 @@
   "reason": "event publish gate: Tennis player at net, suitable for ATP Challenger event",
   "at": "2026-11-12T04:24:16.674Z"
  },
+ "osaka-bible-club-osaka\u0001https://fastly.4sqi.net/img/general/original/1367289672_bHokCVDnNtvw4e4iSMpSHcus1LVlXTaUpk3OsfG_GPk.jpg": {
+  "slug": "osaka-bible-club-osaka",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a sign/notice, not the venue",
+  "at": "2026-11-29T09:35:33.456Z"
+ },
+ "osaka-bible-club-osaka\u0001https://fastly.4sqi.net/img/general/original/18134165_AD-g3dRFwU9FUeSpTvrZUBjGe1Cn4pCve1Q4tc4lab4.jpg": {
+  "slug": "osaka-bible-club-osaka",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a welcome sign/menu card, not the venue",
+  "at": "2026-11-29T09:35:31.967Z"
+ },
+ "osaka-bible-club-osaka\u0001https://fastly.4sqi.net/img/general/original/18716772_H42om-DrVwC_bydgD3YnrZsdo1i0oDUBktMSH7Zn3Zg.jpg": {
+  "slug": "osaka-bible-club-osaka",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Upscale cocktail bar interior, craft drink, elegant setting",
+  "at": "2026-11-29T09:35:35.871Z"
+ },
+ "osaka-bible-club-osaka\u0001https://fastly.4sqi.net/img/general/original/496805_A_uh00yCqgTLufcoTrDlpbMxhuG2FlKvWqXNJwdwkHg.jpg": {
+  "slug": "osaka-bible-club-osaka",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Just a doorway fragment, not representative venue view",
+  "at": "2026-11-29T09:35:30.718Z"
+ },
  "osaka-bible-club-osaka\u0001https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Southeast_Portland%2C_Oregon%2C_March_2022_-_17.jpg/1920px-Southeast_Portland%2C_Oregon%2C_March_2022_-_17.jpg": {
   "slug": "osaka-bible-club-osaka",
   "verdict": "MISMATCH",
@@ -30505,6 +30787,12 @@
   "reason": "event publish gate: Performer singing with guitar on concert stage",
   "at": "2026-11-22T20:51:46.752Z"
  },
+ "phnom-penh-sombok-restaurant\u0001https://fastly.4sqi.net/img/general/original/16132548_in-eAoipMrOKRFmGoSweRul-0MUGKTxEFkkQmeaoPOE.jpg": {
+  "slug": "phnom-penh-sombok-restaurant",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Sombok restaurant storefront, Phnom Penh, Cambodia",
+  "at": "2026-11-29T09:36:27.914Z"
+ },
  "phnom-penh-sora-rooftop-bar-rosewood-phnom-penh\u0001https://fastly.4sqi.net/img/general/original/19062393_OC4o_2SVdbdR5gz8ASuLzmz66qOSXjLI6un3PgLhfg4.jpg": {
   "slug": "phnom-penh-sora-rooftop-bar-rosewood-phnom-penh",
   "verdict": "MISMATCH",
@@ -32475,6 +32763,18 @@
   "reason": "publish gate: Representative view of Shah-i-Zinda's tiled mausoleum portals and dome",
   "at": "2026-08-20T09:14:34.263Z"
  },
+ "samarkand-sirius-restaurant\u0001https://fastly.4sqi.net/img/general/original/20114535_RrVn0AYaW3IZnf41fHP5t79NPzS5iT_vzmZTx7NCov8.jpg": {
+  "slug": "samarkand-sirius-restaurant",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows East Star Hotel, not Sirius Restaurant in Samarkand",
+  "at": "2026-11-29T09:37:01.583Z"
+ },
+ "samarkand-sirius-restaurant\u0001https://fastly.4sqi.net/img/general/original/561854270_S1OnPb9I6jhY3cLD4YO84lAjj5lIMZuZkcYDD8JySOo.jpg": {
+  "slug": "samarkand-sirius-restaurant",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Upscale restaurant interior, Samarkand style decor, trendy s",
+  "at": "2026-11-29T09:37:04.373Z"
+ },
  "samarkand-siyob-bozori\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Siyob_bozori_20230621.jpg/3840px-Siyob_bozori_20230621.jpg": {
   "slug": "samarkand-siyob-bozori",
   "verdict": "MATCH",
@@ -34096,6 +34396,12 @@
   "reason": "patrol reject: Empty bowl on tray, not representative venue shot",
   "at": "2026-10-01T23:37:45.836Z"
  },
+ "seoul-pikt-roastery\u0001https://fastly.4sqi.net/img/general/original/25008514_8kXFCKFO6Eww332FrE6_PEDGMJIdUSyfv4jEpp8udt4.jpg": {
+  "slug": "seoul-pikt-roastery",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up tabletop with hand, not representative venue view",
+  "at": "2026-11-29T09:37:27.424Z"
+ },
  "seoul-plant-cafe-seoul-yeonnam\u0001https://fastly.4sqi.net/img/general/original/1780186_eIf8PL6IGedrmVIrOq7seUtL5pmjTCyy5SXPIT9VOIc.jpg": {
   "slug": "seoul-plant-cafe-seoul-yeonnam",
   "verdict": "MATCH",
@@ -34530,6 +34836,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Desert landscape, not Shanghai venue",
   "at": "2026-10-01T23:37:57.093Z"
+ },
+ "shanghai-alma-luna\u0001https://upload.wikimedia.org/wikipedia/commons/e/e1/Sunset_at_Valle_de_la_Luna_%28rai-alma-4908%29.jpg": {
+  "slug": "shanghai-alma-luna",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Desert landscape, unrelated to Shanghai venue",
+  "at": "2026-11-29T09:37:37.912Z"
  },
  "shanghai-atelier-kau-lou\u0001https://fastly.4sqi.net/img/general/original/5046951_jwka7HI_3ld3Sf13aaD0C1-r8e3hRqplrq1V2g8vGoc.jpg": {
   "slug": "shanghai-atelier-kau-lou",
@@ -36346,6 +36658,30 @@
   "reason": "event publish gate: Concert stage with TXT logo, correct event type",
   "at": "2026-11-22T20:50:09.518Z"
  },
+ "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_TEsTaw7lrdrCOs0lQXbrgJyt0floYTp0fUbIUk3LDD4.jpg": {
+  "slug": "singapore-visitors-cafe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Table-top food/drink shot, not representative venue photo",
+  "at": "2026-11-29T09:38:13.278Z"
+ },
+ "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_ZXcipwLJSF1KvVfuLKm-r1ocAoKOMUBwv2nX55KsQXw.jpg": {
+  "slug": "singapore-visitors-cafe",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Café latte art and pastry, typical hidden gem aesthetic",
+  "at": "2026-11-29T09:38:19.060Z"
+ },
+ "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_bqw2-OzMFuInF4itj6GrrdadBu7rLHQ-C_Yb5EGMoO0.jpg": {
+  "slug": "singapore-visitors-cafe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of coffee cups, not venue itself",
+  "at": "2026-11-29T09:38:16.249Z"
+ },
+ "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/8503441_9IWAoEIOeoeH5Lnb46nCL_2tDB1AU_efRdVDPg1qzoE.jpg": {
+  "slug": "singapore-visitors-cafe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Isolated drink shot, not venue interior/exterior",
+  "at": "2026-11-29T09:38:14.704Z"
+ },
  "singapore-wave-to-earth-the-pisces-tour\u0001https://upload.wikimedia.org/wikipedia/commons/4/48/Wave_form.png": {
   "slug": "singapore-wave-to-earth-the-pisces-tour",
   "verdict": "MISMATCH",
@@ -37548,6 +37884,24 @@
   "reason": "patrol reject: Hotel bedroom, not a restaurant venue",
   "at": "2026-09-14T22:41:23.921Z"
  },
+ "taipa-taipa-food-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Taipa_Ferry_Terminal_food_court_char_siu_rice_02-02-2025.jpg/3840px-Taipa_Ferry_Terminal_food_court_char_siu_rice_02-02-2025.jpg": {
+  "slug": "taipa-taipa-food-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Indoor tray meal, no venue context shown",
+  "at": "2026-11-29T09:38:51.284Z"
+ },
+ "taipa-taipa-food-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Taipa_Tunjiang_food_and_drinks_13-06-2024.jpg/3840px-Taipa_Tunjiang_food_and_drinks_13-06-2024.jpg": {
+  "slug": "taipa-taipa-food-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Interior food table shot, not representative of food street",
+  "at": "2026-11-29T09:38:49.644Z"
+ },
+ "taipa-taipa-food-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Taipa_Ferry_Terminal_food_court_char_siu_rice_13-02-2025.jpg/3840px-Taipa_Ferry_Terminal_food_court_char_siu_rice_13-02-2025.jpg": {
+  "slug": "taipa-taipa-food-street",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Isolated tray food shot, not representative venue photo",
+  "at": "2026-11-29T09:38:52.794Z"
+ },
  "taipa-taipa-food-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Taipa_Ferry_Terminal_food_court_restaurants_13-10-2024%281%29.jpg/3840px-Taipa_Ferry_Terminal_food_court_restaurants_13-10-2024%281%29.jpg": {
   "slug": "taipa-taipa-food-street",
   "verdict": "MISMATCH",
@@ -38736,6 +39090,24 @@
   "reason": "patrol reject: Ukrainian folk costumes, unrelated to Uzbekistan event",
   "at": "2026-08-29T22:08:06.574Z"
  },
+ "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_P3Clqdkue6KQMbU5ZQqzW12NsLhToVqkz7i4lNS29sQ.jpg": {
+  "slug": "tashkent-jumanji-restaurant",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Restaurant dish plausibly from Tashkent venue",
+  "at": "2026-11-29T09:39:20.058Z"
+ },
+ "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_fQH3u_Qzh0NCw3hd3ulnPrhGkdaWtE6SpJgzk5wxuYI.jpg": {
+  "slug": "tashkent-jumanji-restaurant",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of sign/logo, not the venue itself",
+  "at": "2026-11-29T09:39:15.870Z"
+ },
+ "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_yyp3BY7hMjSH6yYLMjhMu_g6CIPWBcP-LtJuDZE2ObI.jpg": {
+  "slug": "tashkent-jumanji-restaurant",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Isolated coffee cup shot, not representative venue view",
+  "at": "2026-11-29T09:39:17.112Z"
+ },
  "tashkent-kaleo-tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/20180603_N%C3%BCrnberg_Rock_im_Park_Kaleo_0005.jpg/3840px-20180603_N%C3%BCrnberg_Rock_im_Park_Kaleo_0005.jpg": {
   "slug": "tashkent-kaleo-tashkent",
   "verdict": "MATCH",
@@ -38802,11 +39174,29 @@
   "reason": "event publish gate: Shows Humo Arena venue exterior clearly",
   "at": "2026-10-21T23:50:41.513Z"
  },
+ "tashkent-one-more-bar\u0001https://upload.wikimedia.org/wikipedia/commons/1/12/All_Bar_One%2C_Moorgate%2C_EC2.jpg": {
+  "slug": "tashkent-one-more-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different venue 'All Bar One', not Tashkent bar",
+  "at": "2026-11-29T09:39:29.169Z"
+ },
  "tashkent-one-more-bar\u0001https://upload.wikimedia.org/wikipedia/commons/2/28/One_More_Bar_%28403461677%29.jpg": {
   "slug": "tashkent-one-more-bar",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Tropical setting, not Tashkent Uzbekistan architecture/landscape",
   "at": "2026-09-10T21:55:54.637Z"
+ },
+ "tashkent-one-more-bar\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/All_Bar_One%2C_Covent_Garden%2C_WC2_-_41365041582.jpg": {
+  "slug": "tashkent-one-more-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: UK street architecture, not Tashkent; also All Bar One branded",
+  "at": "2026-11-29T09:39:30.796Z"
+ },
+ "tashkent-one-more-bar\u0001https://upload.wikimedia.org/wikipedia/commons/d/d8/All_Bar_One%2C_Bermondsey%2C_SE1_-_2009-03-28.jpg": {
+  "slug": "tashkent-one-more-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows 'All Bar One' in UK, not Tashkent venue",
+  "at": "2026-11-29T09:39:32.268Z"
  },
  "tashkent-restaurant-caravan\u0001https://fastly.4sqi.net/img/general/original/6737661_QabOlh3F4V3fQ-9OJUgaFyk3298zAmHiMwbWCScGDxg.jpg": {
   "slug": "tashkent-restaurant-caravan",
@@ -38819,6 +39209,24 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: the Caravan restaurant in Abu Ghosh, Israel (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:37:52.688Z"
+ },
+ "tashkent-sette-restaurant-and-bar\u0001https://fastly.4sqi.net/img/general/original/27227089_7OLE96W2g6-MOKpxw1BgQRkLgMWFLLf6IILRh64qY-w.jpg": {
+  "slug": "tashkent-sette-restaurant-and-bar",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Upscale cocktail with sophisticated plating, trendy bar sett",
+  "at": "2026-11-29T09:39:40.175Z"
+ },
+ "tashkent-sette-restaurant-and-bar\u0001https://fastly.4sqi.net/img/general/original/72698819__vA1cjUdSsDYTZB4gT4xkVzvrtRxlqmkynZiMyVdAuM.jpg": {
+  "slug": "tashkent-sette-restaurant-and-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Distant city skyline view, not the actual restaurant venue",
+  "at": "2026-11-29T09:39:36.210Z"
+ },
+ "tashkent-sette-restaurant-and-bar\u0001https://fastly.4sqi.net/img/general/original/74992663_2RXxJhls-uX04yA_767hRn1d4-LGxumTa_OAR8AKa8w.jpg": {
+  "slug": "tashkent-sette-restaurant-and-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up drink shot, not representative of venue",
+  "at": "2026-11-29T09:39:37.561Z"
  },
  "tashkent-shavi-coffee-roasters\u0001https://fastly.4sqi.net/img/general/original/567567212_UiVOIhQIFG5Ihmi_KSDXgBVw1I76svzgwmalKtioVHA.jpg": {
   "slug": "tashkent-shavi-coffee-roasters",
@@ -39942,20 +40350,20 @@
  "tokyo-the-kura\u0001https://live.staticflickr.com/44/138262874_720f18db21_k.jpg": {
   "slug": "tokyo-the-kura",
   "verdict": "MISMATCH",
-  "reason": "patrol reject: Too dark, only a window fragment visible",
-  "at": "2026-11-24T19:37:27.156Z"
+  "reason": "patrol reject: Too dark, fragment of building facade, not representative",
+  "at": "2026-11-29T09:39:57.674Z"
  },
  "tokyo-the-kura\u0001https://live.staticflickr.com/51/138267530_ab1a874ed4_k.jpg": {
   "slug": "tokyo-the-kura",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Incidental lamp/wall fragment, not representative venue view",
-  "at": "2026-11-24T19:37:29.676Z"
+  "at": "2026-11-29T09:39:59.766Z"
  },
  "tokyo-the-kura\u0001https://live.staticflickr.com/55/138267469_42ed6054f3_k.jpg": {
   "slug": "tokyo-the-kura",
   "verdict": "MISMATCH",
-  "reason": "patrol reject: audit: Traditional Japanese architecture, not trendy Tokyo venue",
-  "at": "2026-11-24T19:37:33.453Z"
+  "reason": "patrol reject: audit: Traditional Japanese architecture, not modern trendy venue",
+  "at": "2026-11-29T09:40:03.537Z"
  },
  "tokyo-the-kura\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kura_River_in_the_central_part_of_Tbilisi%2C_2007-09-28.jpg/3840px-Kura_River_in_the_central_part_of_Tbilisi%2C_2007-09-28.jpg": {
   "slug": "tokyo-the-kura",
@@ -41214,6 +41622,24 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Logo decal on wall, not venue photo",
   "at": "2026-10-07T23:50:55.403Z"
+ },
+ "uluwatu-my-dear-clara\u0001https://fastly.4sqi.net/img/general/original/51232740_0OxowLxofV0iw-xFD3fzGd0n1XCJCVmV4Y9iClzlbx4.jpg": {
+  "slug": "uluwatu-my-dear-clara",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up plated dish, not representative venue hero image",
+  "at": "2026-11-29T09:40:15.459Z"
+ },
+ "uluwatu-my-dear-clara\u0001https://fastly.4sqi.net/img/general/original/51232740_0e7-8c4AjG8SJbzMS9-ABdPhgB1IJNSRje1dpxfARw0.jpg": {
+  "slug": "uluwatu-my-dear-clara",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up dessert shot, not representative venue hero image",
+  "at": "2026-11-29T09:40:12.788Z"
+ },
+ "uluwatu-my-dear-clara\u0001https://fastly.4sqi.net/img/general/original/51232740_pk4k-2xFPT9AiW2ww7hksczK-UZQbqeOVl1NfvE7QHY.jpg": {
+  "slug": "uluwatu-my-dear-clara",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up pizza shot, not representative venue scene",
+  "at": "2026-11-29T09:40:14.141Z"
  },
  "urgench-ulli-hovli\u0001https://upload.wikimedia.org/wikipedia/commons/7/7d/Ulli_hovli_majmuasi_21.jpg": {
   "slug": "urgench-ulli-hovli",

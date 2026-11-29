@@ -5,7 +5,6 @@ country: Uzbekistan
 region: Samarkand
 category: trendy
 pubDate: '2026-09-23'
-gallery: []
 tags:
   - samarkand
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: Is the terrace open year-round?
     a: Not confirmed; check directly with the restaurant whether the rooftop operates in colder months before planning your visit around it.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/561854270_S1OnPb9I6jhY3cLD4YO84lAjj5lIMZuZkcYDD8JySOo.jpg
+  credit: 'Photo: Foursquare user content (Sirius)'
+  license: foursquare
+  source: https://foursquare.com/v/643432b9c849734b1b8d8544
+  focus:
+    x: 50
+    'y': 55
 ---
 
 ## What Sirius is, and why it's suddenly on lists

@@ -1,30 +1,26 @@
 ---
 title: 'PS.Cafe Marina Bay Sands: Travel Guide'
-description: >-
-  PS.Cafe Marina Bay Sands sits at B2-119-120A inside The Shoppes at Marina Bay
-  Sands (10 Bayfront Ave), a short walk from Bayfront MRT (Circle/Downtown
-  lines, exit directly into the mall).
+description: PS.Cafe Marina Bay Sands sits at B2-119-120A inside The Shoppes at Marina Bay Sands (10 Bayfront Ave), a short walk from Bayfront MRT (Circle/Downtown lines, exit directly into the mall).
 country: Singapore
 region: Marina Bay
 category: trendy
 pubDate: '2026-07-23T07:40:04.471Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg/1920px-Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg
-  credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg
-gallery: []
+  url: https://fastly.4sqi.net/img/general/original/95135266_9VrYrTWMU_xT7nesss6bep8eCcPuTJMFoOvPAox3Q08.jpg
+  credit: 'Photo: Foursquare user content (Marina Bay Sands Boardwalk)'
+  license: foursquare
+  source: https://foursquare.com/v/4ce55576ca41236ac9b37b4b
+  focus:
+    x: 50
+    'y': 45
 place:
   id: ChIJkQ3gWyEZ2jERz2KwfC2rA3w
   name: PS.Cafe Marina Bay Sands
-  address: '10 Bayfront Ave, B2-119-120A, Singapore 018956'
+  address: 10 Bayfront Ave, B2-119-120A, Singapore 018956
   rating: 4.4
   userRatingsTotal: 1067
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8936174297487008463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8936174297487008463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2827307
   lng: 103.8579269
@@ -53,7 +49,6 @@ faq:
   - q: What's the best time to visit?
     a: Weekday lunch or weekend morning before 11am tends to be quietest, before the mall's afternoon and evening crowds build up ahead of the bay's light shows.
 aiGenerated: true
-draft: true
 updatedDate: '2026-09-20'
 ---
 

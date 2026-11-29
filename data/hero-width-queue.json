@@ -3966,7 +3966,20 @@
   "aberdeen-stubbs-road-lookout\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Stubbs_Road_Lookout_2023.jpg/3840px-Stubbs_Road_Lookout_2023.jpg": 3840,
   "harbin-taiyangdao-park\u0001https://upload.wikimedia.org/wikipedia/commons/b/bc/Taiyangdao_Park_%E5%A4%AA%E9%99%BD%E5%B3%B6%E5%85%AC%E5%9C%92_-_panoramio.jpg": 3072,
   "seoul-seoul-international-fireworks-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg/3840px-2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg": 3840,
-  "sydney-elizabeth-s-bookshop\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Exterior_of_Elizabeth%27s_Bookshop%2C_Newtown_December_2025.jpg/3840px-Exterior_of_Elizabeth%27s_Bookshop%2C_Newtown_December_2025.jpg": 3840
+  "sydney-elizabeth-s-bookshop\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Exterior_of_Elizabeth%27s_Bookshop%2C_Newtown_December_2025.jpg/3840px-Exterior_of_Elizabeth%27s_Bookshop%2C_Newtown_December_2025.jpg": 3840,
+  "da-nang-bep-cuon-a-nang-michelin-selected-2025-2026\u0001https://fastly.4sqi.net/img/general/original/3341376_CgEOlk2ls6KgD6NCgWj5RoNOcZc18N2cvG_TVX3F0BU.jpg": 1440,
+  "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/32568130_0edZSzxP_lQnl3quWvPpWf9JjJ7aruCEkmf4Jega6b0.jpg": 1440,
+  "istanbul-kinu-cafe\u0001https://fastly.4sqi.net/img/general/original/1411129704_3GUW3N5OJckPOSdE10GjNoe3XtPdzqbmgzK1DinJvfY.jpg": 1440,
+  "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/6982858_NAlPkGfuZHyQtj3DIKqIIqIuLeEdsZryqTDMXyFIY8c.jpg": 1440,
+  "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/95135266_9VrYrTWMU_xT7nesss6bep8eCcPuTJMFoOvPAox3Q08.jpg": 1080,
+  "milan-aalis\u0001https://fastly.4sqi.net/img/general/original/1375335126_JSID7Bt3hWLPwEonaPRDK5m39M91RP81mkZ8JzQr1x0.jpg": 1080,
+  "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_O4e6f7kBe7KhWzHEJi5h2um5GiRTzZNJzF15hAtk7ig.jpg": 1440,
+  "osaka-bible-club-osaka\u0001https://fastly.4sqi.net/img/general/original/18716772_H42om-DrVwC_bydgD3YnrZsdo1i0oDUBktMSH7Zn3Zg.jpg": 1440,
+  "phnom-penh-sombok-restaurant\u0001https://fastly.4sqi.net/img/general/original/16132548_in-eAoipMrOKRFmGoSweRul-0MUGKTxEFkkQmeaoPOE.jpg": 1440,
+  "samarkand-sirius-restaurant\u0001https://fastly.4sqi.net/img/general/original/561854270_S1OnPb9I6jhY3cLD4YO84lAjj5lIMZuZkcYDD8JySOo.jpg": 1035,
+  "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_ZXcipwLJSF1KvVfuLKm-r1ocAoKOMUBwv2nX55KsQXw.jpg": 1080,
+  "tashkent-sette-restaurant-and-bar\u0001https://fastly.4sqi.net/img/general/original/27227089_7OLE96W2g6-MOKpxw1BgQRkLgMWFLLf6IILRh64qY-w.jpg": 1080,
+  "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_P3Clqdkue6KQMbU5ZQqzW12NsLhToVqkz7i4lNS29sQ.jpg": 1440
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4160,8 +4173,8 @@
   },
   "jakarta-esa": {
    "width": 1080,
-   "attempts": 10,
-   "nextTry": "2026-11-29",
+   "attempts": 11,
+   "nextTry": "2026-12-06",
    "flaggedAt": "2026-09-17",
    "lastResult": "no-wider"
   },
@@ -4202,8 +4215,8 @@
   },
   "istanbul-bosphorus-view-point": {
    "width": 1080,
-   "attempts": 9,
-   "nextTry": "2026-11-29",
+   "attempts": 10,
+   "nextTry": "2026-12-06",
    "flaggedAt": "2026-09-21",
    "lastResult": "no-wider"
   },
@@ -4495,7 +4508,37 @@
    "attempts": 0,
    "nextTry": "2026-11-28",
    "flaggedAt": "2026-11-28"
+  },
+  "marina-bay-ps-cafe-marina-bay-sands": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-11-29",
+   "flaggedAt": "2026-11-29"
+  },
+  "milan-aalis": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-11-29",
+   "flaggedAt": "2026-11-29"
+  },
+  "samarkand-sirius-restaurant": {
+   "width": 1035,
+   "attempts": 0,
+   "nextTry": "2026-11-29",
+   "flaggedAt": "2026-11-29"
+  },
+  "singapore-visitors-cafe": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-11-29",
+   "flaggedAt": "2026-11-29"
+  },
+  "tashkent-sette-restaurant-and-bar": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-11-29",
+   "flaggedAt": "2026-11-29"
   }
  },
- "updated": "2026-11-29T08:11:44.303Z"
+ "updated": "2026-11-29T09:41:13.334Z"
 }

@@ -5,7 +5,6 @@ country: Turkey
 region: Istanbul
 category: trendy
 pubDate: '2026-08-19'
-gallery: []
 tags:
   - istanbul
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: Is it easy to combine with other sightseeing?
     a: Yes — Beyoğlu is highly walkable, so you can easily pair a visit with a stroll down İstiklal Avenue or a broader café-hopping route through the neighborhood.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/1411129704_3GUW3N5OJckPOSdE10GjNoe3XtPdzqbmgzK1DinJvfY.jpg
+  credit: 'Photo: Foursquare user content (Kinu Matcha Bar)'
+  license: foursquare
+  source: https://foursquare.com/v/69174a2bb0526a28831c6067
+  focus:
+    x: 50
+    'y': 55
 ---
 
 ## Why kinu café stands out

@@ -5,7 +5,6 @@ country: Uzbekistan
 region: Tashkent
 category: trendy
 pubDate: '2026-09-23'
-gallery: []
 tags:
   - tashkent
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: What else is nearby if I want to combine it with a walk?
     a: Amir Timur Square and the Broadway pedestrian street are both within easy reach, making it simple to pair a walk around the square with drinks at Sette and a stroll down Broadway afterward.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/27227089_7OLE96W2g6-MOKpxw1BgQRkLgMWFLLf6IILRh64qY-w.jpg
+  credit: 'Photo: Foursquare user content (Sette bar)'
+  license: foursquare
+  source: https://foursquare.com/v/5900fb3cda5ede5e41d082ba
+  focus:
+    x: 35
+    'y': 55
 ---
 
 Tashkent doesn't have many buildings tall enough to give you a proper skyline view, so when one does, it gets noticed fast. Sette Restaurant and Bar sits on the seventh floor of the Hyatt Regency Tashkent, and that height alone puts it in a small club of places in the city where you can watch the sun go down over the rooftops instead of past a construction hoarding.

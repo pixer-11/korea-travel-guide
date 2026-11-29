@@ -5,7 +5,6 @@ country: Italy
 region: Milan
 category: trendy
 pubDate: '2026-10-04'
-gallery: []
 tags:
   - milan
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: What can I see nearby?
     a: Santa Maria delle Grazie (book a timed ticket for the Last Supper), the Basilica di Sant'Ambrogio, the Civico Museo Archeologico on Corso Magenta and the Museo Nazionale della Scienza e della Tecnologia on Via San Vittore are all close by.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/1375335126_JSID7Bt3hWLPwEonaPRDK5m39M91RP81mkZ8JzQr1x0.jpg
+  credit: 'Photo: Foursquare user content (Aalis)'
+  license: foursquare
+  source: https://foursquare.com/v/6acf658f5c820e5d90c9a69a
+  focus:
+    x: 50
+    'y': 55
 ---
 
 ## A French bakery on a Milanese side street

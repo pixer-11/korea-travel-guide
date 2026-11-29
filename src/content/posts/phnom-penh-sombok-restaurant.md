@@ -5,7 +5,6 @@ country: Cambodia
 region: Phnom Penh
 category: restaurant
 pubDate: '2026-10-01'
-gallery: []
 tags:
   - phnom penh
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: What kind of food does Sombok serve?
     a: Creative, modern Khmer cuisine that reworks traditional Cambodian flavours. Ask staff which dishes stay closest to tradition and which experiment most.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/16132548_in-eAoipMrOKRFmGoSweRul-0MUGKTxEFkkQmeaoPOE.jpg
+  credit: 'Photo: Foursquare user content (Sombok)'
+  license: foursquare
+  source: https://foursquare.com/v/618bca719973a151063e5e92
+  focus:
+    x: 50
+    'y': 45
 ---
 
 Two chefs share one name, and the restaurant carries it. Sombok is one of the newer openings in Phnom Penh's food scene. The kitchen is run by two acclaimed Cambodian chefs who are both called Sombok, and it cooks Khmer food with a modern hand.

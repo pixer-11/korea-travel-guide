@@ -21,16 +21,15 @@ faq:
   - q: Is NAM Kitchen a hidden gem or well-known now?
     a: 'It''s trending fast: it ranked No. 3 on Yelp''s 2026 Top 100 U.S. Restaurants list and was the most-reviewed business on that list, so expect crowds rather than a quiet, undiscovered scene.'
 aiGenerated: true
-draft: true
 photoless: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Kitchen_in_Nam_Long_Congee_Shop.jpg/3840px-Kitchen_in_Nam_Long_Congee_Shop.jpg
-  credit: 'Photo: Peachyeung316 / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Kitchen_in_Nam_Long_Congee_Shop.jpg
+  url: https://fastly.4sqi.net/img/general/original/32568130_0edZSzxP_lQnl3quWvPpWf9JjJ7aruCEkmf4Jega6b0.jpg
+  credit: 'Photo: Foursquare user content (Nam Vietnamese Kitchen)'
+  license: foursquare
+  source: https://foursquare.com/v/662b0f19adf771199387f248
   focus:
-    x: 55
-    'y': 45
+    x: 45
+    'y': 55
 ---
 
 ## Why NAM Kitchen stands out

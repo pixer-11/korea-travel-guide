@@ -5,7 +5,6 @@ country: Japan
 region: Osaka
 category: trendy
 pubDate: '2026-08-05'
-gallery: []
 tags:
   - osaka
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: Is it within walking distance of other Osaka sights?
     a: Yes — it's in the same Shinsaibashi/Namba pocket as Dotonbori canal, the Glico sign, and the Shinsaibashi-suji shopping arcade, so it pairs easily with an evening of sightseeing and dinner nearby.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/18716772_H42om-DrVwC_bydgD3YnrZsdo1i0oDUBktMSH7Zn3Zg.jpg
+  credit: 'Photo: Foursquare user content (Bible Club Osaka)'
+  license: foursquare
+  source: https://foursquare.com/v/5cb721a1724750002cfdd8d1
+  focus:
+    x: 50
+    'y': 60
 ---
 
 ## Why go

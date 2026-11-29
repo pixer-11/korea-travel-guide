@@ -1,30 +1,26 @@
 ---
 title: 'Bếp Cuốn Đà Nẵng: Where to Eat in Da Nang'
-description: >-
-  Bếp Cuốn Đà Nẵng, a Michelin Selected restaurant for 2025-2026, specializes in
-  Vietnamese "cuốn" (fresh rolls and wrap-your-own dishes) at 31-33 Trần Bạch
-  Đằng in the An Hải area on the east bank of the Han River.
+description: Bếp Cuốn Đà Nẵng, a Michelin Selected restaurant for 2025-2026, specializes in Vietnamese "cuốn" (fresh rolls and wrap-your-own dishes) at 31-33 Trần Bạch Đằng in the An Hải area on the east bank of the Han River.
 country: Vietnam
 region: Da Nang
 category: restaurant
 pubDate: '2026-07-22T09:31:24.934Z'
 heroImage:
-  url: >-
-    https://images.unsplash.com/photo-1776236075313-df5a13934d82?ixid=M3wxMDAyOTkyfDB8MXxzZWFyY2h8MXx8RGElMjBOYW5nJTIwVmlldG5hbSUyMGxvY2FsJTIwcmVzdGF1cmFudHxlbnwwfDB8fHwxNzg0NzEyNjAyfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max
-  credit: Photo by Nick Guenov on Unsplash
-  license: unsplash
-  source: >-
-    https://unsplash.com/@guenovnd?utm_source=korea_travel_guide&utm_medium=referral
-gallery: []
+  url: https://fastly.4sqi.net/img/general/original/3341376_CgEOlk2ls6KgD6NCgWj5RoNOcZc18N2cvG_TVX3F0BU.jpg
+  credit: 'Photo: Foursquare user content (Bếp Cuốn Restaurant)'
+  license: foursquare
+  source: https://foursquare.com/v/695c8ea9ff6fc50f0504cde0
+  focus:
+    x: 50
+    'y': 35
 place:
   id: ChIJ-UgnY_QXQjERJTTHpNvcFNw
   name: Bếp Cuốn Đà Nẵng - Michelin Selected 2025-2026
-  address: '31-33 Trần Bạch Đằng, An Hải, Đà Nẵng 550000, Vietnam'
+  address: 31-33 Trần Bạch Đằng, An Hải, Đà Nẵng 550000, Vietnam
   rating: 4.9
   userRatingsTotal: 17956
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15858543023798826021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15858543023798826021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 16.0579628
   lng: 108.2451505
@@ -66,7 +62,6 @@ faq:
   - q: What's the best time of year to visit?
     a: Da Nang's dry season, roughly February to August, offers the most comfortable weather for dining, while September through December brings the heaviest rain and occasional storms.
 aiGenerated: true
-draft: true
 updatedDate: '2026-09-19'
 ---
 ## Why go
