@@ -78,7 +78,7 @@ faq:
       Compagnie du Mont-Blanc website, and current prices are posted there.
       Walk-up slots on clear summer days can sell out early.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-09-29'
 ---
 Stand on the Place de l'Aiguille du Midi and look straight up. The cables leave the station roof and run towards a granite needle so high it looks painted onto the sky. That needle is where you are going: 3,842 metres up, directly across the glaciers from Mont Blanc. The trip takes about twenty minutes. You start among Chamonix's bakeries and finish in air that makes a flight of stairs feel like work.
