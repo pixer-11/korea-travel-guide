@@ -255,6 +255,41 @@ const isKindWord = (w) => {
 /** A misspelling of a NAME word (never of a kind word). */
 export const typoTwin = (a, b) => oneEditApart(a, b) && !isKindWord(a) && !isKindWord(b);
 
+// A two-character capitals brand a name opens with ("PS.Cafe", "P.S. Cafe",
+// "(PS.Cafe)", "CQ @ Clarke Quay", "28 Restaurant") is too short to count as a
+// name word anywhere, so identity fell to what followed it: "PS.Cafe Marina
+// Bay Sands" took the Marina Bay Sands Boardwalk's skyline on 'sands' alone
+// (live 11-29, and the same before 11-28). Not a brand: an article in
+// capitals ("EL PATIO DE SAN LUIS"), or the start of a longer word ("GRŌN",
+// "ANZAC", "M14") (Codex, 11-29).
+const NOT_A_BRAND = new Set(['el', 'la', 'le', 'lo', 'de', 'da', 'di', 'du', 'al', 'an', 'at', 'by', 'of', 'in', 'on', 'to', 'my']);
+const BRAND_AT = /^[\s(\[【「]*([A-Z0-9])\.?([A-Z0-9])\.?(?![\p{L}\p{N}])/u;
+export const initialismBrand = (name) => {
+  const m = String(name ?? '').match(BRAND_AT);
+  const b = m ? (m[1] + m[2]).toLowerCase() : '';
+  return b && !NOT_A_BRAND.has(b) ? b : '';
+};
+// Whether a text names the brand our NAME opens with: as a word ("PS"), dotted
+// ("P.S."), run into its kind ("PSCafe"), or spelt out — and spelt out only
+// where the next word of our name follows it ("Western Australian Maritime"
+// for WA Maritime Museum, the file that guide carries). Any two words have
+// initials: "… Boardwalk panorama singapore" is not P.S. (Codex, 11-29).
+// A name with no such brand requires nothing.
+export const namesBrand = (text, name) => {
+  const brand = initialismBrand(name);
+  if (!brand) return true;
+  const next = (fold(String(name).replace(BRAND_AT, '')).match(/[\p{L}\p{N}]+/gu) || [])[0] || '';
+  const t = fold(text).match(/[\p{L}\p{N}]+/gu) || [];
+  for (let i = 0; i < t.length; i++) {
+    if (t[i] === brand) return true;
+    if (t[i].startsWith(brand) && t[i].length > brand.length + 2 && isKindWord(t[i].slice(brand.length))) return true;
+    if (i + 1 < t.length && t[i] + t[i + 1] === brand) return true;
+    if (next && i + 2 < t.length && t[i].length > 2 && t[i + 1].length > 2 && t[i][0] + t[i + 1][0] === brand &&
+        stem(t[i + 2]) === stem(next)) return true;
+  }
+  return false;
+};
+
 // typo: a misspelt word counts — but only a word of the CITY (region), and
 // only for a file whose own coordinates put it beside the place (see
 // TYPO_NEAR_KM): the spelling alone proves nothing. The city is not what tells
@@ -532,6 +567,9 @@ export async function commonsCandidates(query, limit = 10, subject = '', near = 
     .filter((c) => namesSubjectNotVantage(c.title, subject, { everyWord: true, region }) ||
       (besidePlace(c) && namesSubjectNotVantage(c.title, subject, { typo: true, everyWord: true, region })))
     .filter((c) => !phraseOnly || namesPhrase(c.title, subject))
+    // Choosing only: the hero audit keeps its own test, so a live hero is not
+    // re-judged by this (Codex, 11-29).
+    .filter((c) => namesBrand(c.title, subject))
     .sort((a, b) => a.index - b.index);
 
   // With coordinates, the geo-limited search is the ONLY search. Falling back to
@@ -912,6 +950,8 @@ export async function wikipediaLeadImage(name, { used, minWidth = 1200, near = n
   // title must share a token with the query (guards "Foo Cafe" → unrelated page).
   const qtok = new Set(tokens(name));
   if (!tokens(page.title || '').some((t) => qtok.has(t))) return null;
+  // "PS.Cafe Marina Bay Sands" is not the Marina Bay Sands article.
+  if (!namesBrand(page.title || '', name)) return null;
   // "Ulaanbaatar Park" redirecting to Ulaanbaatar, or to some other park: a
   // city-and-kind name only counts when the article carries that exact name.
   if (placeKindOnly(name, region) && !namesPhrase(page.title || '', name)) return null;

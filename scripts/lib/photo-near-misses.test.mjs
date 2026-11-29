@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { oneEditApart, namesSubjectNotVantage, commonsCandidates, commonsRanked, tokens, TYPO_NEAR_KM, branchCues } from './commons.mjs';
-import { rankVenueHits, topHitIsTied, exactNameAtSpot, pickVenueHit, fsqVenuePhotos } from './photo-sources.mjs';
+import { oneEditApart, namesSubjectNotVantage, commonsCandidates, commonsRanked, tokens, TYPO_NEAR_KM, branchCues, namesBrand } from './commons.mjs';
+import { rankVenueHits, topHitIsTied, exactNameAtSpot, pickVenueHit, fsqVenuePhotos, initialismBrand } from './photo-sources.mjs';
 
 // 2026-11-28, 픽서님: "사진이 들어갈 만한데 안 들어간 곳이 많다." 사진 없는 공개 글을
 // 재 보니 무료 사진이 실제로 있는데 우리 규칙이 못 본 경우가 네 갈래였다. 각 갈래마다
@@ -394,4 +394,50 @@ test('역방향: 이름 낱말 셋 중 둘만 맞는 옆 가게는 고리·교�
   // 도시 이름 오타는 교차 검사에서 센다 (속초 그대로)
   const ok = await withCommons([page('Rosa Cafe Kioto', 35.0001, 135, 0)], () => commonsRanked('Rosa Cafe Kyoto', { subject: 'Rosa Cafe', near, region: 'Kyoto', crossCheck: tokens('Rosa Kyoto'), minCross: 2 }));
   assert.equal(ok.length, 1);
+});
+
+test('역방향: 두 글자 대문자 브랜드로 시작하는 이름은 그 브랜드가 있는 곳만 받는다 (PS.Cafe ≠ Marina Bay Sands Boardwalk, 11-29 실사례)', () => {
+  const near = 'Marina Bay, Singapore';
+  const hits = [{ name: 'Marina Bay Sands Boardwalk', distance: 120 }, { name: 'Marina Bay Sands', distance: 80 }];
+  assert.equal(pickVenueHit('PS.Cafe Marina Bay Sands', near, hits), null);
+  assert.equal(pickVenueHit('PS.Cafe Marina Bay Sands', near, [...hits, { name: 'PS.Cafe at Marina Bay Sands', distance: 30 }])?.name, 'PS.Cafe at Marina Bay Sands');
+  assert.equal(pickVenueHit('CQ @ Clarke Quay', 'Clarke Quay, Singapore', [{ name: 'Clarke Quay Central', distance: 40 }]), null);
+  assert.equal(initialismBrand('28 Restaurant'), '28');
+  // 대문자 관사는 브랜드가 아니다 — 지금 걸린 "Patio de San Luis" 사진을 떼지 않는다
+  assert.equal(initialismBrand('EL PATIO DE SAN LUIS'), '');
+  assert.equal(pickVenueHit('EL PATIO DE SAN LUIS', 'Puebla, Mexico', [{ name: 'Patio de San Luis', distance: 10 }])?.name, 'Patio de San Luis');
+  // 긴 대문자 낱말의 앞 두 글자는 브랜드가 아니다
+  assert.equal(initialismBrand('ANZAC Hill'), '');
+  assert.equal(initialismBrand('WA Shipwrecks Museum'), 'wa');
+  assert.equal(pickVenueHit('WA Shipwrecks Museum', 'Fremantle, Australia', [{ name: 'WA Shipwrecks Museum', distance: 5 }])?.name, 'WA Shipwrecks Museum');
+});
+
+test('약칭은 점·괄호·붙여쓰기·풀어쓰기를 알아본다 — 긴 낱말 앞 두 글자는 약칭이 아니다 (코덱스 11-29)', async () => {
+  // 우리 이름 쪽
+  assert.equal(initialismBrand('GRŌN Coffee'), '');
+  assert.equal(initialismBrand('M14 Cafe'), '');
+  assert.equal(initialismBrand('P.S.Cafe Marina Bay Sands'), 'ps');
+  assert.equal(initialismBrand('(PS.Cafe) Marina Bay Sands'), 'ps');
+  assert.equal(initialismBrand('[PS.Cafe] Marina Bay Sands'), 'ps');
+  assert.equal(pickVenueHit('GRŌN Coffee', 'Melbourne, Australia', [{ name: 'GRŌN Coffee', distance: 5 }])?.name, 'GRŌN Coffee');
+  // 상대 이름 쪽: 점, 붙여쓰기, 풀어쓰기
+  const near = 'Marina Bay, Singapore';
+  for (const theirs of ['P.S. Cafe at Marina Bay Sands', 'PSCafe Marina Bay Sands', 'PS.Cafe']) {
+    assert.ok(namesBrand(theirs, 'PS.Cafe Marina Bay Sands'), theirs);
+  }
+  assert.equal(pickVenueHit('PS.Cafe Marina Bay Sands', near, [{ name: 'P.S. Cafe at Marina Bay Sands', distance: 5 }])?.name, 'P.S. Cafe at Marina Bay Sands');
+  assert.equal(pickVenueHit('(PS.Cafe) Marina Bay Sands', near, [{ name: 'Marina Bay Sands Boardwalk', distance: 5 }]), null);
+  assert.ok(namesBrand('Western_Australian_Maritime_Museum,_HMAS_Ovens.jpg', 'WA Maritime Museum'), '지금 걸린 WA 해양박물관 사진');
+  assert.ok(!namesBrand('Marina Bay Sands Boardwalk at night.jpg', 'PS.Cafe Marina Bay Sands'));
+  assert.ok(!namesBrand('Marina Bay Sands shops.jpg', 'PS.Cafe Marina Bay Sands'), '낱말 속 글자(shops)는 약칭이 아니다');
+  // 아무 두 낱말의 첫 글자는 약칭이 아니다 — 풀어쓰기는 우리 이름의 다음 낱말이 이어질 때만 (오픈버스 태그, 코덱스 11-29)
+  assert.ok(!namesBrand('Marina Bay Sands Boardwalk panorama singapore', 'PS.Cafe Marina Bay Sands'));
+  assert.ok(!namesBrand('Western Australian coast', 'WA Maritime Museum'));
+  // 위키미디어 고르기도 같은 규칙
+  const got = await withCommons([page('Marina Bay Sands Boardwalk at night', 1.2828, 103.858, 0)], () =>
+    commonsCandidates('PS.Cafe Marina Bay Sands', 10, 'PS.Cafe Marina Bay Sands', { lat: 1.2827, lng: 103.8579 }, { region: 'Marina Bay' }));
+  assert.deepEqual(got, []);
+  const ok = await withCommons([page('CQ @ Clarke Quay April 2024', 1.2906, 103.8465, 0)], () =>
+    commonsCandidates('CQ @ Clarke Quay', 10, 'CQ @ Clarke Quay', { lat: 1.2906, lng: 103.8465 }, { region: 'Clarke Quay' }));
+  assert.equal(ok.length, 1, '지금 걸린 CQ 사진 파일은 계속 받는다');
 });

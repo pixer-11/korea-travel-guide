@@ -5,14 +5,6 @@ country: Singapore
 region: Marina Bay
 category: trendy
 pubDate: '2026-07-23T07:40:04.471Z'
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/95135266_9VrYrTWMU_xT7nesss6bep8eCcPuTJMFoOvPAox3Q08.jpg
-  credit: 'Photo: Foursquare user content (Marina Bay Sands Boardwalk)'
-  license: foursquare
-  source: https://foursquare.com/v/4ce55576ca41236ac9b37b4b
-  focus:
-    x: 50
-    'y': 45
 place:
   id: ChIJkQ3gWyEZ2jERz2KwfC2rA3w
   name: PS.Cafe Marina Bay Sands
@@ -50,6 +42,7 @@ faq:
     a: Weekday lunch or weekend morning before 11am tends to be quietest, before the mall's afternoon and evening crowds build up ahead of the bay's light shows.
 aiGenerated: true
 updatedDate: '2026-09-20'
+draft: true
 ---
 
 ## Why go

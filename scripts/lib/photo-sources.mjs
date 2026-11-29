@@ -10,7 +10,7 @@
 //  must still pass scripts/lib/vision-check.mjs before it is written — the
 //  source only supplies candidates, the AI vision gate decides.
 // ─────────────────────────────────────────────────────────────
-import { branchCues } from './commons.mjs';
+import { branchCues, initialismBrand, namesBrand } from './commons.mjs';
 
 // Foursquare has TWO auth generations: new "Service API Keys" (Bearer + the
 // places-api.foursquare.com host + a version header) and legacy v3 keys (raw
@@ -117,6 +117,11 @@ export function distinctiveTokens(name, near) {
 // results the MOST shared distinctive tokens wins, not FSQ rank: "Nami Island"
 // took "Gamja Island" over the real "Nami Island (남이섬)" when first-match
 // ruled and the impostor sorted first (live repro 2026-08-07).
+// A two-character capitals brand our name opens with must be in their name
+// (initialismBrand/namesBrand in lib/commons): "PS.Cafe Marina Bay Sands" took
+// the Marina Bay Sands Boardwalk's skyline on 'sands' alone (live 11-29).
+export { initialismBrand };
+
 export function pickVenueHit(name, near, results, opts = {}) {
   return rankVenueHits(name, near, results, opts)[0]?.r ?? null;
 }
@@ -149,6 +154,7 @@ export function rankVenueHits(name, near, results, { event = false } = {}) {
     // the flattened blob: "NAM Kitchen" matched "Vietnam Kitchen" because
     // 'nam' sits inside 'vietnam', and "Sen Restaurant" matched "Essence".
     const theirTokens = new Set(splitTokens(r.name));
+    if (!event && !namesBrand(r.name, name)) continue;
     let score = ourTokens.filter((t) => theirTokens.has(t)).length;
     // Whole-name containment used to skip the stopword rules entirely, so
     // "Kin Specialty Coffee" passed for "Tonkin Specialty Coffee". Require the
@@ -507,6 +513,7 @@ export async function openversePhotos({ name, near, limit = 4, venue = false }) 
         // rule as pickVenueHit, owner photo review 2026-11-13).
         const n = ourWords.filter((w) => t.has(w)).length;
         if (!venue) return n >= 1;
+        if (!namesBrand(`${r.title || ''} ${(r.tags || []).map((x) => x?.name || '').join(' ')}`, name)) return false;
         return n >= 2 || (n === 1 && (ourWords.length === 1 || t.has(ourWords[0])));
       })
       // Below Discover's 1200px large-card bar a photo costs a queue slot later.

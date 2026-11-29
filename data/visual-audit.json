@@ -24181,9 +24181,9 @@
  },
  "marina-bay-ps-cafe-marina-bay-sands\u0001https://fastly.4sqi.net/img/general/original/95135266_9VrYrTWMU_xT7nesss6bep8eCcPuTJMFoOvPAox3Q08.jpg": {
   "slug": "marina-bay-ps-cafe-marina-bay-sands",
-  "verdict": "WEAK",
-  "reason": "patrol replace: Marina Bay skyline, but no café interior or food visible",
-  "at": "2026-11-29T09:34:42.561Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: Marina Bay Sands Boardwalk skyline, not PS.Cafe (Foursquare picked another venue on 'sands')",
+  "at": "2026-11-29T09:48:05.607Z"
  },
  "marina-bay-satay-by-the-bay\u0001https://fastly.4sqi.net/img/general/original/33316225_QOG777IoBjPwytdaPLumkACVIj8qZqpu2zk2srK3hcg.jpg": {
   "slug": "marina-bay-satay-by-the-bay",
