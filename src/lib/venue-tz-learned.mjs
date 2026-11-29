@@ -20,6 +20,10 @@ export default {
     "Atlanta": {
       "tz": "America/New_York",
       "province": "Georgia"
+    },
+    "San Antonio": {
+      "tz": "America/Chicago",
+      "province": "Texas"
     }
   },
   "Indonesia": {
@@ -50,6 +54,14 @@ export default {
     "Mazatlán": {
       "tz": "America/Mazatlan",
       "province": "Sinaloa"
+    },
+    "Cancún": {
+      "tz": "America/Cancun",
+      "province": "Quintana Roo"
+    },
+    "Moroleón": {
+      "tz": "America/Mexico_City",
+      "province": "Guanajuato"
     }
   },
   "Canada": {

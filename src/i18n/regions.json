@@ -17356,5 +17356,329 @@
       "getting": "大多数旅行者会选择飞往罗萨里奥本地机场ROS（罗萨里奥马尔维纳斯群岛国际机场），该机场有飞往布宜诺斯艾利斯的国内航班，以及少量地区和国际航线。更常见的陆路方式是从布宜诺斯艾利斯的雷蒂罗（Retiro）汽车站搭乘班次频繁的长途巴士，车程根据运营商和出发时间不同，大约需要4小时左右。",
       "days": "建议安排2到3天时间，从容游览沿河公园、历史中心和国旗纪念碑；如果还想乘船游览巴拉那河上的岛屿，可以多留一天。"
     }
+  },
+  "Anterselva": {
+    "en": {
+      "blurb": "Anterselva (Antholz in German) is a high alpine valley in South Tyrol, cradled by the Rieserferner Mountains and best known as home to the Südtirol Arena, one of the world's premier biathlon venues. Beyond the World Cup crowds, it offers quiet cross-country trails, a glacial lake and the kind of still, pine-scented air that defines the Dolomites' lesser-visited corners.",
+      "getting": "There is no airport or main rail line directly in the valley; travellers take a train along the Val Pusteria line to Valdaora-Anterselva (Olang-Antholz) station, then continue by local bus or shuttle into Anterselva itself. The nearest airports, Bolzano, Innsbruck and Venice, are all roughly ~100 to 210km away, so most visitors combine a flight into one of these with a regional train transfer via Fortezza or Bruneck.",
+      "days": "Plan on ~2 to 3 days to take in the biathlon arena, Lake Anterselva and a short valley hike, or longer if you intend to use it as a base for the wider Pustertal and Plan de Corones area."
+    },
+    "ko": {
+      "blurb": "안테르셀바(독일어로는 안톨츠)는 남티롤의 고산 계곡으로, 리저페르너 산군이 포근히 감싸고 있으며 세계 정상급 바이애슬론 경기장 중 하나인 쥐트티롤 아레나가 자리한 곳으로 가장 잘 알려져 있다. 월드컵 기간의 인파를 벗어나면, 한적한 크로스컨트리 코스와 빙하호, 그리고 돌로미티의 덜 알려진 구석들을 특징짓는 고요하고 솔향 가득한 공기를 만날 수 있다.",
+      "getting": "계곡 안에는 공항이나 주요 철도 노선이 없다. 여행자는 발 푸스테리아 노선을 따라 기차를 타고 발도라-안테르셀바(올랑-안톨츠) 역까지 간 다음, 현지 버스나 셔틀을 이용해 안테르셀바 마을까지 이동한다. 가장 가까운 공항인 볼차노, 인스브루크, 베네치아는 모두 대략 100~210km 떨어져 있어, 대부분의 방문객은 이들 공항 중 한 곳으로 비행기를 타고 들어온 뒤 포르테차나 브루네크를 거쳐 지역 열차로 환승한다.",
+      "days": "바이애슬론 경기장과 안테르셀바 호수, 그리고 짧은 계곡 트레킹을 즐기려면 약 2~3일이 적당하며, 더 넓은 푸스터탈과 플란 데 코로네스 지역을 둘러보기 위한 거점으로 삼을 계획이라면 더 길게 머무는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "アンテルセルヴァ(ドイツ語名アントホルツ)は、南チロルの山深くに位置する高地の谷で、リーザーフェルナー山群に抱かれるようにして広がっています。世界有数のバイアスロン競技場として名高い「ズュートティロール・アレーナ」があることで知られていますが、ワールドカップの熱気を離れれば、静かなクロスカントリーコースや氷河湖、そして松の香りが漂う澄んだ空気に包まれた、ドロミーティの中でもあまり知られていない穏やかな一面に出会えます。",
+      "getting": "谷の中には空港も主要な鉄道路線もないため、まずプステリア線(Val Pusteria線)の列車でヴァルドーラ・アンテルセルヴァ(オーラング・アントホルツ)駅まで行き、そこから路線バスまたはシャトルバスに乗り換えてアンテルセルヴァへ向かうのが一般的です。最寄りの空港はボルツァーノ、インスブルック、ヴェネツィアで、いずれも谷からおよそ100~210kmほど離れています。そのため多くの旅行者は、これらの空港への便を利用したうえで、フォルテッツァまたはブルネックを経由する地域鉄道に乗り継ぐルートを選びます。",
+      "days": "バイアスロン競技場やアンテルセルヴァ湖の散策、谷の短いハイキングを楽しむだけなら2~3日ほどで十分です。一方、プステルタール一帯やプラン・デ・コローネス周辺を巡る拠点として滞在するなら、もう少し長めの日程を組むとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Anterselva (Antholz en alemán) es un valle alpino de altura en el Alto Adigio, arropado por las montañas de Rieserferner y conocido sobre todo por albergar la Südtirol Arena, uno de los escenarios de biatlón más prestigiosos del mundo. Más allá del bullicio de la Copa del Mundo, ofrece tranquilas pistas de esquí de fondo, un lago de origen glaciar y ese aire quieto, perfumado de pinos, que caracteriza los rincones menos frecuentados de las Dolomitas.",
+      "getting": "El valle no cuenta con aeropuerto ni con una línea ferroviaria principal propia; lo habitual es tomar un tren por la línea del Val Pusteria hasta la estación de Valdaora-Anterselva (Olang-Antholz) y continuar después en autobús local o shuttle hasta Anterselva. Los aeropuertos más cercanos, Bolzano, Innsbruck y Venecia, se encuentran todos a una distancia de entre 100 y 210 km aproximadamente, por lo que la mayoría de los viajeros combinan un vuelo a alguno de ellos con un traslado en tren regional vía Fortezza o Brunico.",
+      "days": "Calcula entre 2 y 3 días para disfrutar del estadio de biatlón, el lago de Anterselva y una breve caminata por el valle, o más tiempo si piensas usarlo como base para explorar el Pustertal en su conjunto y la zona de Plan de Corones."
+    },
+    "zh": {
+      "blurb": "安特塞尔瓦(德语称安托尔茨,Antholz)坐落于南蒂罗尔的高山谷地之中,被里瑟弗纳山群温柔环抱,因拥有南蒂罗尔冬季两项中心(Südtirol Arena)而闻名——这里是全球顶级的冬季两项赛事场地之一。然而,抛开世界杯赛事期间的喧嚣人潮,安特塞尔瓦同样拥有静谧的越野滑雪道、一汪冰川湖泊,以及弥漫着松香的清新空气,正是多洛米蒂山区那些鲜为人知的角落所独有的气质。",
+      "getting": "山谷内并没有机场或主干铁路线直达,游客通常需搭乘普斯特里亚谷地(Val Pusteria)铁路线,在瓦尔多拉-安特塞尔瓦站(Olang-Antholz)下车,再转乘当地巴士或接驳车前往安特塞尔瓦。附近的机场——博尔扎诺、因斯布鲁克和威尼斯——距离大约都在100到210公里之间,因此大多数游客会选择先飞抵其中一个机场,再经由福尔泰扎(Fortezza)或布鲁内克(Bruneck)转乘区域火车抵达。",
+      "days": "建议安排约2到3天时间,用来游览冬季两项中心、安特塞尔瓦湖,并进行一段短途的山谷徒步;若打算以此为据点,进一步探索更广阔的普斯特谷地及科罗内斯山(Plan de Corones)一带,则可安排更长的停留时间。"
+    }
+  },
+  "Bahía Blanca": {
+    "en": {
+      "blurb": "Bahía Blanca is a working port city on Argentina's Atlantic coast, where grain silos and naval installations sit alongside a lively university population and pampas hinterland. It makes its living from wheat, petrochemicals and the sea, giving it a gritty, authentic feel rarely found on more touristed stretches of coastline.",
+      "getting": "Most travellers fly into Comandante Espora Airport (BHI), which has domestic connections to Buenos Aires; overland arrivals typically come via long distance coach to the city's main bus terminal, with journeys from Buenos Aires taking roughly 8 to 10 hours. Rail service to the capital has been unreliable in recent years, so check current status before relying on a train connection.",
+      "days": "Plan on 2 to 3 days to cover the city centre, the historic port district of Ingeniero White and a short side trip along the coast."
+    },
+    "ko": {
+      "blurb": "바이아 블랑카는 아르헨티나 대서양 연안에 자리한 항구 산업도시로, 곡물 저장고와 해군 시설이 활기찬 대학가, 그리고 팜파스 배후지와 한데 어우러져 있다. 밀과 석유화학, 그리고 바다를 기반으로 살아가는 이 도시는 관광객으로 붐비는 여느 해안 지역에서는 좀처럼 느낄 수 없는 투박하고 꾸밈없는 매력을 지니고 있다.",
+      "getting": "대부분의 여행자는 코만단테 에스포라 공항(BHI)을 통해 들어오며, 이곳은 부에노스아이레스와 국내선으로 연결된다. 육로로 올 경우 보통 장거리 버스를 이용해 시내 중앙 버스터미널까지 오게 되는데, 부에노스아이레스에서 출발하면 대략 8~10시간이 걸린다. 수도行 열차편은 최근 몇 년간 운행이 불안정했으므로, 기차를 이용할 계획이라면 미리 운행 현황을 확인하는 것이 좋다.",
+      "days": "시내 중심가와 역사적인 항구 지구인 인헤니에로 화이트, 그리고 해안을 따라가는 짧은 당일 여행까지 둘러보려면 2~3일 정도를 잡아두는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "バイア・ブランカは、アルゼンチン大西洋岸に位置する港湾都市で、穀物サイロや海軍施設が立ち並ぶ一方、活気ある大学街やパンパの田園地帯とも隣り合わせになっている。小麦、石油化学産業、そして海の恵みによって成り立つこの街には、観光地化が進んだ他の沿岸都市ではなかなか味わえない、飾り気のない本物の空気が流れている。",
+      "getting": "多くの旅行者はコマンダンテ・エスポラ空港(BHI)を利用して入る。ブエノスアイレスとの国内線が就航している。陸路の場合は長距離バスで市内中心部のバスターミナルに到着するのが一般的で、ブエノスアイレスからはおよそ8~10時間かかる。首都との鉄道便はここ数年運行が不安定なため、利用を予定している場合は事前に最新の運行状況を確認したほうがよい。",
+      "days": "市街中心部、歴史ある港町インヘニエロ・ホワイト地区、そして海岸沿いの小旅行を楽しむには、2~3日ほど見ておくとよい。"
+    },
+    "es": {
+      "blurb": "Bahía Blanca es una ciudad portuaria y trabajadora de la costa atlántica argentina, donde los silos de grano y las instalaciones navales conviven con una animada población universitaria y el interior pampeano. Vive del trigo, la petroquímica y el mar, lo que le da un carácter auténtico y sin pulir, poco habitual en tramos de costa más turísticos.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Comandante Espora (BHI), que cuenta con conexiones domésticas a Buenos Aires. Quienes llegan por tierra suelen hacerlo en ómnibus de larga distancia hasta la terminal de ómnibus principal de la ciudad, con un viaje desde Buenos Aires de entre 8 y 10 horas aproximadamente. El servicio de tren hacia la capital ha sido poco confiable en los últimos años, así que conviene verificar su estado actual antes de planear el viaje en base a esa conexión.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer el centro de la ciudad, el histórico barrio portuario de Ingeniero White y hacer una breve excursión por la costa."
+    },
+    "zh": {
+      "blurb": "巴伊亚布兰卡是阿根廷大西洋沿岸一座以港口为生计的城市，粮仓和海军设施与活跃的大学人群、潘帕斯腹地比邻而居。这里靠小麦、石化产业和海洋维持生计，散发出一种粗犷、真实的气息，这在游客扎堆的海岸地带并不多见。",
+      "getting": "多数旅行者会飞抵科曼丹特·埃斯波拉机场（BHI），该机场有往返布宜诺斯艾利斯的国内航班；陆路抵达通常是乘长途大巴到市内的主要汽车站，从布宜诺斯艾利斯出发大约需要8到10小时。近年来开往首都的铁路服务并不稳定，如打算搭乘火车前往，出发前务必先确认最新运营情况。",
+      "days": "建议安排2到3天时间，游览市中心、历史悠久的港区因赫尼耶罗·怀特（Ingeniero White），再顺道去海边短途一游。"
+    }
+  },
+  "Cancún": {
+    "en": {
+      "blurb": "Cancún is Mexico's Caribbean coast icon, a purpose-built resort strip of white sand and turquoise shallows strung along Boulevard Kukulcán, backed by a separate downtown of everyday Mexican life. It serves as the main gateway to the wider Riviera Maya, with Maya ruins, cenotes and island ferries all within easy reach.",
+      "getting": "Most travellers fly into Cancún International Airport (CUN), Mexico's second-busiest airport, from where the Hotel Zone is reached by pre-booked private transfer, authorized taxi, or the ADO bus; travel time is typically ~25 to 45 minutes depending on the option and your hotel's location along the strip. Budget travellers often ride the ADO coach to the downtown terminal and switch to a local R1 or R2 bus running along Boulevard Kukulcán into the Hotel Zone.",
+      "days": "Plan on ~3 to 5 days to enjoy the beaches and nightlife of the Hotel Zone with time for at least one day trip to nearby ruins, cenotes or Isla Mujeres."
+    },
+    "ko": {
+      "blurb": "칸쿤은 멕시코 카리브해 연안을 대표하는 랜드마크로, 하얀 모래사장과 에메랄드빛 얕은 바다를 끼고 불러바드 쿠쿨칸(Boulevard Kukulcán)을 따라 조성된 계획형 리조트 지대다. 그 뒤편에는 여행객들이 보기 힘든 멕시코인들의 생생한 일상이 펼쳐지는 다운타운이 자리하고 있다. 칸쿤은 마야 유적지, 세노테, 섬으로 향하는 페리 등 리비에라 마야 전역을 여행하기 위한 관문 역할을 톡톡히 해낸다.",
+      "getting": "대부분의 여행객은 멕시코에서 두 번째로 붐비는 칸쿤 국제공항(CUN)을 통해 입국한다. 공항에서 호텔 존까지는 사전 예약한 프라이빗 transfer(전용 차량), 공인 택시, 또는 ADO 버스를 이용해 이동할 수 있으며, 소요 시간은 선택한 교통수단과 호텔이 위치한 지점에 따라 대략 25분에서 45분 정도다. 예산을 아끼려는 여행객이라면 ADO 코치 버스를 타고 다운타운 터미널까지 간 뒤, 불러바드 쿠쿨칸을 따라 호텔 존으로 운행하는 R1 또는 R2 로컬 버스로 갈아타는 방법을 많이 이용한다.",
+      "days": "호텔 존의 해변과 나이트라이프를 제대로 즐기려면 3~5일 정도를 계획하는 것이 좋으며, 여기에 인근 유적지나 세노테, 또는 이슬라 무헤레스(Isla Mujeres)로 떠나는 당일치기 여행을 하루 이상 끼워 넣는 것을 추천한다."
+    },
+    "ja": {
+      "blurb": "カンクンはメキシコ・カリブ海沿岸を代表するリゾート地。ブールバード・ククルカン沿いに白砂のビーチとターコイズブルーの遠浅の海が一直線に広がる、いわば人工的に生み出されたリゾートタウンで、その背後には素顔のメキシコが息づくダウンタウンが控える。マヤ遺跡やセノーテ、島へのフェリーなど、リビエラ・マヤ一帯への玄関口としても機能している。",
+      "getting": "多くの旅行者はメキシコ第2の規模を誇るカンクン国際空港(CUN)に到着し、そこからホテルゾーンへは事前予約の専用送迎車、正規の認可タクシー、またはADOバスを利用する。所要時間は選ぶ交通手段やホテルの立地によって異なるが、おおよそ25分から45分ほどだ。予算を抑えたい旅行者は、ADOバスでダウンタウンのターミナルまで行き、そこからブールバード・ククルカンを走るR1系統またはR2系統の路線バスに乗り換えてホテルゾーンへ向かうことが多い。",
+      "days": "ホテルゾーンのビーチとナイトライフを満喫するなら3〜5日が目安。それに加えて、近郊のマヤ遺跡やセノーテ、イスラ・ムヘーレスへの日帰り旅行に少なくとも1日は充てておきたい。"
+    },
+    "es": {
+      "blurb": "Cancún es el emblema de la costa caribeña de México: una franja hotelera construida a propósito, de arena blanca y aguas turquesas poco profundas, que se extiende a lo largo del Boulevard Kukulcán y que tiene detrás un centro urbano aparte con el ritmo cotidiano de la vida mexicana. Funciona como la puerta principal hacia la Riviera Maya en su conjunto, con ruinas mayas, cenotes y ferris a las islas al alcance de la mano.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Internacional de Cancún (CUN), el segundo más transitado de México, desde donde se llega a la Zona Hotelera mediante traslado privado reservado con antelación, taxi autorizado o el autobús ADO; el trayecto suele durar entre 25 y 45 minutos, según la opción elegida y la ubicación de tu hotel a lo largo de la franja. Los viajeros con presupuesto ajustado suelen tomar el autobús ADO hasta la terminal del centro y luego hacer transbordo a un autobús local R1 o R2 que circula por el Boulevard Kukulcán hacia la Zona Hotelera.",
+      "days": "Calcula entre 3 y 5 días para disfrutar de las playas y la vida nocturna de la Zona Hotelera, dejando tiempo para al menos una excursión de un día a ruinas cercanas, cenotes o Isla Mujeres."
+    },
+    "zh": {
+      "blurb": "坎昆是墨西哥加勒比海岸的标志性目的地,沿库库尔坎大道(Boulevard Kukulcán)延伸的度假酒店区坐拥白沙滩与土耳其蓝浅海,是一片精心打造的度假胜地,其后方则是另一番烟火气十足的墨西哥市井生活区。坎昆同时也是通往整个玛雅海岸(Riviera Maya)的主要门户,从这里出发,玛雅遗址、天然溶井(cenotes)和离岛渡轮都近在咫尺。",
+      "getting": "大多数游客会飞抵坎昆国际机场(CUN),这是墨西哥第二繁忙的机场。从机场前往酒店区,可以选择预订私人接送服务、正规出租车,或搭乘ADO长途巴士;具体耗时约25至45分钟,视交通方式及酒店在度假区内的位置而定。精打细算的旅行者通常会先乘ADO大巴到市区总站,再换乘沿库库尔坎大道行驶的R1或R2市内公交前往酒店区。",
+      "days": "建议安排约3至5天时间,既能尽情享受酒店区的沙滩与夜生活,也能留出至少一天前往附近的玛雅遗址、天然溶井或女人岛(Isla Mujeres)一日游。"
+    }
+  },
+  "Hat Yai": {
+    "en": {
+      "blurb": "Hat Yai is southern Thailand's commercial heavyweight: a buzzing crossroads city built on trade, train lines and border traffic with Malaysia rather than on beaches or temples. Its night markets, seafood stalls and round-the-clock energy draw a mix of Thai weekenders, Malaysian and Singaporean shoppers, and travellers breaking the journey between Bangkok and the deep south.",
+      "getting": "Most travellers fly into Hat Yai International Airport (HDY), located a few kilometres from downtown, with connections onward by taxi or airport transfer; others arrive by train via Hat Yai Junction, the main railway station on the Southern Line linking Bangkok to the Malaysian border, or by long-distance bus into the city's large regional bus terminal.",
+      "days": "Plan on ~1-2 days, enough to cover the markets, food scene and a possible day trip to nearby Songkhla, though many visitors pass through for just a night en route elsewhere."
+    },
+    "ko": {
+      "blurb": "하城이자 상업 도시 핫야이는 태국 남부 경제의 중심지다. 해변이나 사원보다는 무역과 철도, 그리고 말레이시아 국경을 오가는 활발한 교류로 성장한 교차로 도시다. 야시장과 해산물 노점, 밤낮없이 이어지는 활기는 주말을 즐기러 온 태국인들, 쇼핑을 즐기러 온 말레이시아·싱가포르 관광객, 그리고 방콕과 태국 최남단 사이를 오가며 잠시 머무는 여행자들을 한데 불러모은다.",
+      "getting": "대부분의 여행자는 시내에서 몇 킬로미터 떨어진 핫야이 국제공항(HDY)으로 입국한 뒤 택시나 공항 셔틀을 이용해 이동한다. 그 외에는 방콕과 말레이시아 국경을 잇는 남부선의 주요 기차역인 핫야이 분기역(Hat Yai Junction)을 통해 기차로 도착하거나, 시내의 대형 지방 버스터미널을 통해 장거리 버스로 도착하는 경우도 많다.",
+      "days": "1~2일 정도면 충분하다. 시장과 먹거리를 둘러보고, 여유가 되면 인근 송클라(Songkhla)로 당일치기 여행을 다녀올 수 있는 일정이다. 다만 많은 여행자들은 다른 목적지로 가는 길에 하룻밤만 머물다 가기도 한다."
+    },
+    "ja": {
+      "blurb": "ハット・ヤイはタイ南部における商業の中心地だ。ビーチや寺院ではなく、貿易と鉄道、そしてマレーシアとの国境往来によって発展してきた、活気あふれる交通の要衝である。夜市やシーフード屋台が立ち並び、昼夜を問わずエネルギーに満ちたこの街には、週末を過ごすタイ人、買い物目当てのマレーシア人やシンガポール人、そしてバンコクと南部国境地帯を結ぶ旅の途中で立ち寄る旅行者たちが集まってくる。",
+      "getting": "多くの旅行者はハット・ヤイ国際空港(HDY)を利用して入る。空港は市街地から数キロの距離にあり、タクシーや空港送迎サービスで中心部へ移動できる。また、バンコクからマレーシア国境へと続く南線の主要駅であるハット・ヤイ・ジャンクション駅を利用して鉄道で到着する旅行者や、市内の大きな地方バスターミナルへ長距離バスで乗り入れる旅行者も多い。",
+      "days": "滞在の目安は1~2日。市場や食べ歩き、さらに近郊のソンクラーへの日帰り旅行を楽しむには十分な日数だが、多くの旅行者は他の目的地へ向かう途中、一泊だけ立ち寄るにとどめている。"
+    },
+    "es": {
+      "blurb": "Hat Yai es el peso pesado comercial del sur de Tailandia: una ciudad de cruce de caminos bulliciosa, construida sobre el comercio, las líneas de ferrocarril y el tráfico fronterizo con Malasia, más que sobre playas o templos. Sus mercados nocturnos, puestos de mariscos y energía que no se detiene nunca atraen a una mezcla de tailandeses de fin de semana, compradores malasios y singapurenses, y viajeros que hacen una parada en el camino entre Bangkok y el extremo sur.",
+      "getting": "La mayoría de los viajeros llega en avión al Aeropuerto Internacional de Hat Yai (HDY), ubicado a pocos kilómetros del centro, con conexiones posteriores en taxi o traslado de aeropuerto; otros llegan en tren a través de Hat Yai Junction, la principal estación ferroviaria de la Línea Sur que conecta Bangkok con la frontera malasia, o en autobús de larga distancia hasta la gran terminal regional de la ciudad.",
+      "days": "Calcula entre 1 y 2 días, suficiente para recorrer los mercados, disfrutar de la oferta gastronómica y hacer una posible excursión de un día a la cercana Songkhla, aunque muchos visitantes solo pasan una noche de camino hacia otro destino."
+    },
+    "zh": {
+      "blurb": "合艾是泰国南部的商业重镇：这座城市因贸易、铁路和与马来西亚的边境往来而繁荣热闹，并非依靠海滩或寺庙取胜。夜市、海鲜摊和昼夜不息的活力，吸引着来此度周末的泰国人、前来购物的马来西亚及新加坡游客，以及在曼谷与泰南之间途经此地的旅行者。",
+      "getting": "大多数旅行者选择飞抵合艾国际机场（HDY），该机场距市中心仅几公里，可乘出租车或机场接驳车前往市区；也有人乘火车经合艾站抵达，这是南线铁路的主要车站，连接曼谷与马来西亚边境；还有人乘长途汽车抵达，停靠在市内规模较大的区域巴士总站。",
+      "days": "建议安排1-2天行程，足以逛遍市场、品尝当地美食，并可安排前往附近宋卡的一日游；不过许多游客只是途经此地，停留一晚便继续赶路。"
+    }
+  },
+  "Kaiwaka": {
+    "en": {
+      "blurb": "Kaiwaka is a small Northland settlement straddling State Highway 1, long known locally as \"the little town of lights\" for its roadside illuminations. It sits where the Kaiwaka River meets the Otamatea River on the way to the Kaipara Harbour, making it a quiet stopover rather than a destination in its own right.",
+      "getting": "There is no airport in Kaiwaka itself: travellers typically fly into Auckland Airport (AKL) and continue north by car or InterCity coach along State Highway 1, a journey of roughly 1.5 to 2 hours depending on transfers in Auckland. InterCity buses also link Kaiwaka to the regional hub of Whangarei to the north.",
+      "days": "A single day is enough to see Kaiwaka itself, with most visitors treating it as a brief SH1 stop en route to the Mangawhai coast or further north into Northland."
+    },
+    "ko": {
+      "blurb": "카이와카는 노스랜드에 위치한 작은 마을로, 1번 국도(State Highway 1)를 따라 자리 잡고 있습니다. 도로변을 밝히는 조명 덕분에 현지에서는 오랫동안 \"불빛의 작은 마을\"로 불려 왔습니다. 카이와카 강(Kaiwaka River)이 오타마테아 강(Otamatea River)과 만나 카이파라 항구(Kaipara Harbour)로 흘러가는 지점에 위치해 있어, 그 자체로 목적지라기보다는 조용히 잠시 들르기 좋은 경유지에 가깝습니다.",
+      "getting": "카이와카에는 공항이 없습니다. 여행자들은 보통 오클랜드 공항(AKL)으로 입국한 뒤, 자동차나 인터시티(InterCity) 고속버스를 이용해 1번 국도를 따라 북쪽으로 이동합니다. 오클랜드에서의 환승 여부에 따라 다르지만 소요 시간은 대략 1시간 30분에서 2시간 정도입니다. 인터시티 버스는 카이와카와 북쪽의 지역 거점 도시인 왕가레이(Whangarei)를 잇는 노선도 운행하고 있습니다.",
+      "days": "카이와카 자체를 둘러보는 데는 하루면 충분합니다. 대부분의 방문객들은 이곳을 망가와이(Mangawhai) 해안이나 노스랜드 북부 지역으로 가는 길에 1번 국도상에서 잠시 들르는 짧은 경유지로 여깁니다."
+    },
+    "ja": {
+      "blurb": "カイワカは、国道1号線沿いに広がるノースランドの小さな町で、道沿いを彩るイルミネーションから地元では昔から「光の小さな町」として親しまれています。カイパラ・ハーバーへと向かう途中、カイワカ川がオタマテア川と合流する地点に位置しており、目的地というよりは静かな中継地といった趣の町です。",
+      "getting": "カイワカ自体には空港がないため、旅行者は通常オークランド空港(AKL)を利用し、そこから国道1号線を車またはインターシティのコーチで北上します。オークランドでの乗り継ぎ状況にもよりますが、所要時間はおよそ1.5〜2時間です。また、インターシティのバスは、北に位置する地域の拠点都市ワンガレイともカイワカを結んでいます。",
+      "days": "カイワカの町を見て回るだけなら1日もあれば十分で、多くの旅行者はマンガワイ海岸やさらに北のノースランド方面へ向かう途中、国道1号線沿いの短い立ち寄りスポットとしてこの町を訪れています。"
+    },
+    "es": {
+      "blurb": "Kaiwaka es un pequeño asentamiento de Northland que se extiende a ambos lados de la State Highway 1, conocido desde hace tiempo entre los lugareños como \"el pueblito de las luces\" por sus iluminaciones junto a la carretera. Se ubica en el punto donde el río Kaiwaka se une al río Otamatea, camino al puerto de Kaipara, lo que lo convierte en una parada tranquila más que en un destino en sí mismo.",
+      "getting": "Kaiwaka no cuenta con aeropuerto propio: los viajeros suelen volar hasta el Aeropuerto de Auckland (AKL) y continuar hacia el norte en coche o en autocar de InterCity por la State Highway 1, un trayecto de aproximadamente 1,5 a 2 horas, según las conexiones en Auckland. Los autobuses de InterCity también conectan Kaiwaka con Whangarei, el centro regional situado más al norte.",
+      "days": "Un solo día basta para conocer Kaiwaka, ya que la mayoría de los visitantes lo consideran una breve parada en la SH1 de camino a la costa de Mangawhai o hacia zonas más al norte de Northland."
+    },
+    "zh": {
+      "blurb": "凯瓦卡（Kaiwaka）是北地地区一个坐落在1号国道（State Highway 1）两旁的小镇，当地人一直亲切地称它为\"灯光小镇\"，因为路边常年点缀着各式灯饰。小镇位于凯瓦卡河（Kaiwaka River）与奥塔马提亚河（Otamatea River）的交汇处，顺流而下便可通往凯帕拉港（Kaipara Harbour），因此它更像是旅途中的一个安静驿站，而非游客专程前往的目的地。",
+      "getting": "凯瓦卡本地没有机场，游客通常先飞抵奥克兰机场（AKL），再沿1号国道驾车北上，或搭乘InterCity长途巴士前往，全程视在奥克兰的转乘情况而定，大约需要1.5到2小时。此外，InterCity巴士也开通了连接凯瓦卡与北部区域枢纽旺格雷（Whangarei）的线路。",
+      "days": "游览凯瓦卡本身，一天时间便已足够。大多数游客只是把这里当作1号国道沿途的小憩之地，稍作停留后便继续前往芒格哈伊（Mangawhai）海岸，或是更北的北地其他地区。"
+    }
+  },
+  "Khovd": {
+    "en": {
+      "blurb": "Khovd is a remote trading town in western Mongolia, historically known for its unusual mix of Kazakh, Oirat Mongol and other ethnic communities living side by side. Set near the Khovd River on the edge of the Altai range, it serves as the main jumping off point for travellers heading into the high mountains and nomadic herding country of the far west.",
+      "getting": "Most travellers fly into Khovd Airport (HVD) on domestic routes from Ulaanbaatar's Chinggis Khaan International Airport, with the journey taking roughly 2 to 3.5 hours depending on the carrier. There is no rail access to Khovd, so the alternative is a long overland trip by bus or 4x4 from the capital, which can take a full day or more.",
+      "days": "Plan on ~2-3 days to see Khovd city itself and its museums and markets, with extra days needed if you're using it as a base to explore the surrounding Altai mountains or combine it with nearby Bayan-Ölgii province."
+    },
+    "ko": {
+      "blurb": "호브드(Khovd)는 몽골 서부에 위치한 외딴 교역 도시로, 카자흐족과 오이라트 몽골족을 비롯한 여러 민족이 한데 어우러져 살아온 독특한 역사로 잘 알려져 있다. 알타이 산맥 끝자락, 호브드 강 인근에 자리한 이곳은 고산 지대와 유목민들의 터전인 극서 지역으로 떠나는 여행자들에게 핵심 관문 역할을 한다.",
+      "getting": "대부분의 여행자는 울란바토르의 칭기즈 칸 국제공항(Chinggis Khaan International Airport)에서 국내선을 이용해 호브드 공항(HVD)으로 입국하며, 소요 시간은 항공사에 따라 약 2시간에서 3시간 30분 정도이다. 호브드까지 철도는 운행되지 않으므로, 다른 방법으로는 수도에서 버스나 4륜구동 차량으로 긴 육로 이동을 해야 하며 하루 이상 걸릴 수 있다.",
+      "days": "호브드 시내와 박물관, 시장을 둘러보는 데는 약 2~3일이면 충분하지만, 주변 알타이 산맥을 탐험하거나 인근 바잉울기(Bayan-Ölgii) 주와 함께 일정을 짤 계획이라면 며칠 더 여유를 두는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ホブドはモンゴル西部にある辺境の交易の町で、カザフ系、オイラト・モンゴル系をはじめとする多様な民族が隣り合って暮らしてきた珍しい土地柄で知られている。アルタイ山脈の縁、ホブド川のほとりに位置し、西の果てに広がる高山地帯や遊牧民の暮らす草原へと向かう旅人たちの玄関口となっている。",
+      "getting": "多くの旅行者は、ウランバートルのチンギスハーン国際空港からの国内線でホブド空港(HVD)に入る。所要時間は航空会社にもよるがおおよそ2〜3.5時間ほどだ。ホブドへは鉄道が通っていないため、空路を使わない場合は首都からバスや4WD車で陸路を行くことになるが、これには丸一日以上かかることもある。",
+      "days": "ホブドの街そのものと博物館や市場を見て回るだけなら2〜3日ほどを見ておくといいだろう。周辺のアルタイ山脈を巡る拠点として使ったり、近隣のバヤン・ウルギー県と組み合わせて訪れたりする場合は、さらに日数を加える必要がある。"
+    },
+    "es": {
+      "blurb": "Khovd es una remota ciudad comercial en el oeste de Mongolia, conocida históricamente por su inusual mezcla de comunidades kazajas, oirat mongolas y otros grupos étnicos que conviven lado a lado. Ubicada cerca del río Khovd, al borde de la cordillera del Altái, funciona como el principal punto de partida para los viajeros que se adentran en las altas montañas y las tierras de pastoreo nómada del extremo oeste del país.",
+      "getting": "La mayoría de los viajeros llega a Khovd en vuelos domésticos al Aeropuerto de Khovd (HVD) desde el Aeropuerto Internacional Chinggis Khaan de Ulán Bator, en un trayecto que dura entre 2 y 3,5 horas según la aerolínea. Khovd no cuenta con acceso ferroviario, por lo que la alternativa es un largo viaje por tierra en autobús o en 4x4 desde la capital, que puede tomar un día entero o más.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer la propia ciudad de Khovd, sus museos y mercados, y sumar algunos días más si se la usa como base para explorar las montañas del Altái cercanas o combinarla con la vecina provincia de Bayan-Ölgii."
+    },
+    "zh": {
+      "blurb": "科布多（Khovd）是蒙古国西部一座偏远的贸易小城，历史上以哈萨克族、卫拉特蒙古族等多个民族和睦共居、文化交融而闻名。小城坐落在科布多河畔，毗邻阿尔泰山脉边缘，是前往高山地带和蒙古极西部游牧草原的主要门户。",
+      "getting": "大多数旅行者会选择乘坐国内航班抵达科布多机场（HVD），航班从乌兰巴托的成吉思汗国际机场出发，视航空公司不同，飞行时间约为2到3.5小时。科布多没有铁路连接，因此另一种选择是从首都出发，乘坐长途汽车或四驱车穿越陆路，这段行程往往需要一整天甚至更久。",
+      "days": "建议安排约2到3天时间游览科布多市区及其博物馆和集市；如果计划以此为据点，深入探索周边的阿尔泰山脉，或顺道前往邻近的巴彦乌列盖省，则需要预留更多时间。"
+    }
+  },
+  "Moroleón": {
+    "en": {
+      "blurb": "Moroleón is a Guanajuato garment-making city known as part of Mexico's \"Denim Triangle\" alongside neighbouring Uriangato and Yuriria, with street after street of clothing workshops and outlet stores. Its sprawling tianguis (open-air market) draws shoppers from across the country hunting for denim, knitwear and other factory-direct clothing at wholesale prices.",
+      "getting": "The nearest airport is Morelia (MLM), roughly ~1-1.5 hours away by road, though Del Bajío International Airport (BJX) near León and Querétaro (QRO) are also used as gateways; there is no direct rail or bus terminal in Moroleón itself, so travellers typically fly into one of these hubs and continue by bus or taxi via the regional highway network (Federal Highways 37 and 110).",
+      "days": "Plan on ~1 day to explore the textile markets and town centre, or ~2 days if combining Moroleón with nearby Uriangato and a side trip into the wider Bajío region."
+    },
+    "ko": {
+      "blurb": "모롤레온은 과나후아토주에 위치한 의류 제조 도시로, 이웃한 우리앙가토, 유리리아와 더불어 멕시코의 '데님 트라이앵글'의 한 축을 이루는 곳이다. 거리마다 의류 공방과 아웃렛 매장이 줄지어 있으며, 대규모로 펼쳐지는 티앙기스(노천 시장)는 데님, 니트웨어를 비롯한 공장 직송 의류를 도매가로 구하려는 전국 각지의 쇼핑객들을 끌어모은다.",
+      "getting": "가장 가까운 공항은 모렐리아 공항(MLM)으로 도로로 약 1~1.5시간 거리에 있으며, 레온 인근의 델바히오 국제공항(BJX)이나 케레타로 공항(QRO)도 관문으로 많이 이용된다. 모롤레온 시내에는 기차역이나 직통 버스터미널이 없기 때문에, 여행객들은 보통 이들 공항 중 한 곳으로 입국한 뒤 지역 고속도로망(연방도로 37호선과 110호선)을 따라 버스나 택시로 이동한다.",
+      "days": "섬유 시장과 시내 중심가를 둘러보는 데는 하루 정도면 충분하지만, 인근 우리앙가토와 바히오 지역 일대를 함께 둘러볼 계획이라면 이틀 정도를 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "モロレオンはグアナファト州にある衣料製造の町で、隣接するウリアンガトやユリリアとともにメキシコの「デニム・トライアングル」の一角として知られています。通り沿いには縫製工房やアウトレット店が軒を連ね、広大なティアンギス(青空市場)には、デニムやニット製品をはじめとする工場直送の衣類を卸値で求めて、全国各地から買い物客が集まります。",
+      "getting": "最寄り空港はモレリア空港(MLM)で、陸路でおよそ1~1.5時間の距離です。このほか、レオン近郊のデル・バヒオ国際空港(BJX)やケレタロ空港(QRO)も玄関口として利用されています。モロレオン自体には鉄道駅やバスターミナルがないため、通常はこれらの空港のいずれかに到着し、連邦道37号線・110号線などの幹線道路を経由してバスやタクシーで移動することになります。",
+      "days": "繊維市場と町の中心部を巡るなら1日程度が目安ですが、近隣のウリアンガトを合わせて訪れたり、バヒオ地方一帯への小旅行を組み合わせたりする場合は2日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Moroleón es una ciudad guanajuatense dedicada a la confección textil, conocida por formar parte del \"Triángulo del Mezclilla\" de México junto con las vecinas Uriangato y Yuriria, con calle tras calle llenas de talleres de costura y tiendas de outlet. Su extenso tianguis atrae a compradores de todo el país en busca de mezclilla, prendas de punto y otra ropa de fábrica a precios de mayoreo.",
+      "getting": "El aeropuerto más cercano es el de Morelia (MLM), a aproximadamente 1-1.5 horas por carretera, aunque también se suele llegar a través del Aeropuerto Internacional del Bajío (BJX), cerca de León, o del aeropuerto de Querétaro (QRO). Moroleón no cuenta con terminal ferroviaria ni central de autobuses propia, por lo que los viajeros suelen volar a alguno de estos aeropuertos y continuar en autobús o taxi por la red carretera regional (las carreteras federales 37 y 110).",
+      "days": "Se recomienda dedicar un día para recorrer los mercados textiles y el centro de la ciudad, o unos 2 días si se combina la visita a Moroleón con la cercana Uriangato y una escapada por la región del Bajío."
+    },
+    "zh": {
+      "blurb": "莫罗莱昂（Moroleón）是瓜纳华托州（Guanajuato）一座以成衣制造闻名的城市，与相邻的乌里安加托（Uriangato）和尤里里亚（Yuriria）一起并称墨西哥的“牛仔三角”。这里街巷相连，布满了成排的服装作坊和工厂直销店。城中规模庞大的露天集市（tianguis）更是吸引着来自全国各地的购物者，专程前来淘选以批发价出售的牛仔服、针织衫及各类工厂直供服装。",
+      "getting": "距莫罗莱昂最近的机场是莫雷利亚机场（MLM），驱车大约需要1到1.5小时；此外，位于莱昂（León）附近的德尔巴希奥国际机场（BJX）以及克雷塔罗机场（QRO）也常被用作中转门户。莫罗莱昂本地并没有直达的火车站或长途汽车总站，因此游客通常会先飞抵上述机场之一，再经由区域高速公路网（联邦公路37号和110号线）转乘大巴或出租车前往。",
+      "days": "建议安排约1天时间游览当地的纺织品市场和市中心；若想将莫罗莱昂与邻近的乌里安加托一同游览，并顺道探索更广阔的巴希奥（Bajío）地区，则可安排约2天行程。"
+    }
+  },
+  "Oita": {
+    "en": {
+      "blurb": "Oita is Kyushu's hot spring heartland, home to Beppu's steaming geothermal streets and the thatched-roof valleys of Yufuin, all set against a coastline of fishing ports and forested hills. It is a prefecture built around onsen culture, where bathing is less an activity than a way of life.",
+      "getting": "Most travellers arrive via Oita Airport (OIT), on the Kunisaki Peninsula northeast of the city, then take a bus to reach central Oita; regional access otherwise runs through JR Kyushu's Nippo and Kyudai lines, with Limited Express trains such as the Sonic connecting Oita Station to Fukuoka's Hakata Station in around 2 hours, and onward services linking Beppu and Yufuin.",
+      "days": "Plan on ~3 to 5 days to cover the onsen towns of Beppu and Yufuin alongside Oita city itself, longer if you want to venture into the rural Kunisaki Peninsula or southern coast."
+    },
+    "ko": {
+      "blurb": "오이타는 규슈 온천 문화의 중심지로, 자욱한 지열 증기가 피어오르는 벳푸의 거리와 초가지붕이 늘어선 유후인의 골짜기를 품고 있으며, 어촌과 울창한 숲으로 뒤덮인 해안선이 그 배경을 이룬다. 이곳은 온천 문화를 중심으로 발전해 온 지역으로, 목욕이 단순한 행위가 아니라 하나의 생활 방식으로 자리 잡고 있다.",
+      "getting": "대부분의 여행객은 오이타 시 북동쪽 구니사키 반도에 위치한 오이타 공항(OIT)을 통해 도착한 뒤, 버스를 타고 오이타 시내로 이동한다. 그 외 지역 간 이동은 주로 JR규슈의 닛포 선과 규다이 선을 이용하며, 소닉(Sonic)과 같은 특급열차가 오이타 역과 후쿠오카 하카타 역을 약 2시간에 연결하고, 이후 벳푸와 유후인으로 이어지는 열차편도 운행된다.",
+      "days": "벳푸와 유후인의 온천 마을, 그리고 오이타 시내까지 둘러보려면 약 3~5일 정도가 적당하며, 구니사키 반도의 농촌 지역이나 남부 해안까지 여행 범위를 넓히고 싶다면 그보다 더 긴 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "大分は九州屈指の温泉王国。湯けむりが街を覆う別府、茅葺き屋根の点在する由布院の谷あいを抱え、漁港と緑深い山々が織りなす海岸線がその背景に広がる。ここでは温泉は単なるレジャーではなく、暮らしそのものに根づいた文化となっている。",
+      "getting": "多くの旅行者は、大分市街の北東、国東半島に位置する大分空港(OIT)を利用し、そこからバスで市内へ向かう。その他の地域へは、JR九州の日豊本線・久大本線が主な足となり、特急「ソニック」などを使えば大分駅から福岡の博多駅まで約2時間。さらに別府や由布院へも乗り継ぎで行くことができる。",
+      "days": "温泉地として名高い別府・由布院と大分市街を合わせて巡るなら、目安は3~5日程度。国東半島の田園地帯や南部の海岸線まで足を延ばすなら、もう少し日数を見ておきたい。"
+    },
+    "es": {
+      "blurb": "Oita es el corazón de los baños termales de Kyushu, hogar de las humeantes calles geotérmicas de Beppu y los valles de techos de paja de Yufuin, todo ello enmarcado por una costa de puertos pesqueros y colinas boscosas. Es una prefectura construida en torno a la cultura del onsen, donde bañarse no es tanto una actividad como un estilo de vida.",
+      "getting": "La mayoría de los viajeros llega por el aeropuerto de Oita (OIT), situado en la península de Kunisaki, al noreste de la ciudad, desde donde se toma un autobús para llegar al centro de Oita. El acceso regional, por su parte, se realiza a través de las líneas Nippo y Kyudai de JR Kyushu, con trenes de Limited Express como el Sonic, que conectan la estación de Oita con la estación de Hakata en Fukuoka en unas 2 horas, además de servicios que enlazan con Beppu y Yufuin.",
+      "days": "Calcula entre 3 y 5 días para recorrer las localidades termales de Beppu y Yufuin junto con la propia ciudad de Oita, y más tiempo si quieres aventurarte en la rural península de Kunisaki o en la costa sur."
+    },
+    "zh": {
+      "blurb": "大分是九州的温泉心脏地带，别府蒸腾的地热街巷与由布院茅顶山谷皆坐落于此，背后还有渔港点缀、森林覆盖的丘陵海岸线相衬。这里是一个围绕温泉文化而生的县份，泡汤在此不只是一项活动，更是一种生活方式。",
+      "getting": "多数旅客经由位于大分市东北方国东半岛上的大分机场（OIT）抵达，再转乘巴士进入大分市区；此外，区域交通主要依靠JR九州的日丰本线与久大本线，其中\"音速号\"（Sonic）等特急列车可在约2小时内将大分站与福冈的博多站连接起来，并有后续班次通往别府与由布院。",
+      "days": "建议安排约3至5天，游览别府、由布院两大温泉乡以及大分市区；若想深入国东半岛乡间或南部海岸，则需预留更多时间。"
+    }
+  },
+  "Orvieto": {
+    "en": {
+      "blurb": "Orvieto rises straight out of the Umbrian countryside on a sheer volcanic tufa plateau, its striped Gothic cathedral facade visible for miles before you ever reach the town itself. Beneath the streets lies a honeycomb of Etruscan caves and tunnels, a quieter counterpoint to the crowds that pack Italy's bigger hilltop towns.",
+      "getting": "Orvieto has its own station on the main Florence to Rome railway, so most travellers arrive by direct train from Roma Termini, a journey of roughly 1 to 1.5 hours depending on the service. The nearest major airport is Rome Fiumicino (FCO); from there, travellers take a train into Roma Termini and change onto a direct Orvieto service, then ride the funicular up from the station to the hilltop centre.",
+      "days": "A single day, or even a long half-day, comfortably covers the Duomo, the Etruscan underground sites and a walk through the old centre, making Orvieto one of the easiest hilltop towns to see without an overnight stay."
+    },
+    "ko": {
+      "blurb": "오르비에토는 움브리아의 전원 지대에서 깎아지른 화산 응회암 대지 위로 우뚝 솟아 있어, 마을에 발을 들이기도 전에 줄무늬가 선명한 고딕 양식 대성당 정면이 저 멀리서부터 눈에 들어온다. 거리 아래로는 에트루리아인들이 파놓은 동굴과 터널이 벌집처럼 얽혀 있어, 이탈리아의 다른 대형 구릉 도시들을 가득 메운 인파와는 또 다른 고요한 매력을 선사한다.",
+      "getting": "오르비에토에는 피렌체-로마 간 주요 철도 노선에 자체 역이 있어, 대부분의 여행자는 로마 테르미니(Roma Termini)에서 직행 열차를 타고 도착하며, 소요 시간은 운행편에 따라 약 1시간에서 1시간 30분 정도다. 가장 가까운 주요 공항은 로마 피우미치노(FCO)로, 이곳에서 열차를 타고 로마 테르미니로 이동한 뒤 오르비에토행 직행 열차로 갈아타고, 역에서 푸니쿨라를 이용해 언덕 위 중심가까지 올라가면 된다.",
+      "days": "하루, 혹은 넉넉한 반나절만으로도 두오모와 에트루리아 지하 유적, 그리고 구시가지 산책까지 여유롭게 둘러볼 수 있어, 오르비에토는 하룻밤 묵지 않고도 편하게 돌아볼 수 있는 몇 안 되는 구릉 도시 중 하나다."
+    },
+    "ja": {
+      "blurb": "オルヴィエートは、ウンブリアの田園地帯から切り立つ凝灰岩の台地の上に、まるで岩そのものから生えてきたかのように聳え立つ。町に足を踏み入れるずっと手前から、縞模様の美しいゴシック様式の大聖堂ファサードが遠くに見えてくる。地下に広がるのはエトルリア時代の洞窟とトンネルが幾重にも連なる迷宮で、イタリアの有名な丘上都市にありがちな人混みとは無縁の、静かなもうひとつの顔を見せてくれる。",
+      "getting": "オルヴィエートにはフィレンツェ〜ローマ間の幹線鉄道上に独自の駅があり、ほとんどの旅行者はローマ・テルミニ駅から直通列車でアクセスする。所要時間は便によって約1時間から1時間半ほど。最寄りの主要空港はローマ・フィウミチーノ空港（FCO）で、ここから鉄道でローマ・テルミニ駅へ向かい、オルヴィエート行きの直通列車に乗り換える。駅に着いたら、ケーブルカー（フニコラーレ）で丘の上の旧市街まで一気に上がることになる。",
+      "days": "丸一日、あるいは半日をたっぷり使えば、大聖堂（ドゥオーモ）、エトルリア時代の地下遺構、そして旧市街の散策までゆったりと楽しめる。宿泊なしでも十分に満喫できる、数ある丘上都市の中でも特に訪れやすい町のひとつだ。"
+    },
+    "es": {
+      "blurb": "Orvieto se alza directamente desde la campiña umbra sobre una escarpada meseta volcánica de toba, con la fachada gótica a rayas de su catedral visible desde kilómetros de distancia, mucho antes de llegar al propio pueblo. Bajo sus calles se extiende un panal de cuevas y túneles etruscos, un contrapunto mucho más tranquilo frente a las multitudes que abarrotan los pueblos de colina más grandes de Italia.",
+      "getting": "Orvieto cuenta con su propia estación en la línea principal de ferrocarril Florencia-Roma, por lo que la mayoría de los viajeros llegan en tren directo desde Roma Termini, un trayecto de aproximadamente 1 a 1,5 horas según el servicio. El aeropuerto principal más cercano es el de Roma Fiumicino (FCO); desde allí, los viajeros toman un tren hasta Roma Termini y hacen trasbordo a un servicio directo a Orvieto, para luego subir en el funicular desde la estación hasta el centro histórico en lo alto de la colina.",
+      "days": "Con un solo día, o incluso media jornada larga, es suficiente para ver con calma el Duomo, los yacimientos subterráneos etruscos y pasear por el casco antiguo, lo que convierte a Orvieto en uno de los pueblos de colina más fáciles de visitar sin necesidad de pasar la noche."
+    },
+    "zh": {
+      "blurb": "奥尔维耶托拔地而起,矗立在翁布里亚乡间一座陡峭的火山凝灰岩高台之上。远远望去,还未抵达城中,那座条纹相间的哥特式大教堂立面便已映入眼帘。城市街道之下,是一片蜂巢般交错的伊特鲁里亚洞穴与地道,与意大利其他挤满游客的山顶小镇相比,这里显得格外幽静,别有一番韵味。",
+      "getting": "奥尔维耶托在佛罗伦萨至罗马的主干铁路线上设有自己的车站,因此大多数游客都是从罗马特米尼车站(Roma Termini)乘坐直达火车前来,车程大约1到1.5小时,具体视车次而定。距此最近的主要机场是罗马菲乌米奇诺机场(FCO);从机场出发,游客需先乘火车前往罗马特米尼车站,再换乘开往奥尔维耶托的直达列车,抵达后搭乘缆车从山下车站直上山顶的老城中心。",
+      "days": "只需一天,甚至只需大半天时间,就能从容游览主教座堂、伊特鲁里亚地下遗址,再漫步老城中心,一一尽览无遗。这也使得奥尔维耶托成为无需过夜、最易轻松游览的山顶小镇之一。"
+    }
+  },
+  "San Antonio": {
+    "en": {
+      "blurb": "San Antonio blends its Spanish colonial past with modern Texan energy, anchored by the Alamo and the lively River Walk that winds through downtown below street level. It is one of the most historically layered cities in the United States, home to five 18th-century Spanish missions recognised as a UNESCO World Heritage Site.",
+      "getting": "Most travellers arrive via San Antonio International Airport (SAT), located about 8 miles north of downtown. From there, a taxi or rideshare takes roughly 15 to 20 minutes, while the VIA Metropolitan Transit bus (Route 5) offers a budget-friendly link to downtown in around 25 to 30 minutes; there is no rail connection to the airport.",
+      "days": "Plan on 2 to 3 days to cover the Alamo, the River Walk and downtown's historic core, with a day trip option for the outlying mission sites."
+    },
+    "ko": {
+      "blurb": "샌안토니오는 스페인 식민지 시대의 과거와 현대 텍사스의 활기가 공존하는 도시로, 알라모 요새와 도심 지하를 가로지르는 생동감 넘치는 리버워크가 도시의 중심을 이룹니다. 18세기에 세워진 다섯 개의 스페인 선교회가 유네스코 세계문화유산으로 지정되어 있을 만큼, 미국에서도 손꼽히는 유서 깊은 역사의 층위를 지닌 도시입니다.",
+      "getting": "대부분의 여행자는 도심에서 북쪽으로 약 8마일 떨어진 샌안토니오 국제공항(SAT)을 통해 도착합니다. 공항에서 택시나 차량 공유 서비스를 이용하면 약 15~20분이 소요되며, 저렴하게 이동하고 싶다면 VIA 메트로폴리탄 트랜짓 버스(5번 노선)로 약 25~30분 만에 도심까지 갈 수 있습니다. 공항과 연결되는 철도편은 없습니다.",
+      "days": "알라모, 리버워크, 그리고 유서 깊은 도심 지역을 둘러보려면 2~3일 정도를 계획하는 것이 좋으며, 외곽에 위치한 선교회 유적지는 당일치기 여행으로 다녀올 수 있습니다."
+    },
+    "ja": {
+      "blurb": "サンアントニオは、スペイン植民地時代の面影と現代テキサスの活気が溶け合う街。象徴的存在であるアラモ、そして地上階より一段低い場所を縫うように流れるダウンタウンの名所リバーウォークが街の中心を成しています。アメリカ国内でも屈指の歴史的重層都市であり、18世紀に築かれた5つのスペイン伝道院群はユネスコ世界遺産にも登録されています。",
+      "getting": "ほとんどの旅行者は、ダウンタウンから北へ約8マイルの場所に位置するサンアントニオ国際空港（SAT）を利用します。空港からはタクシーまたは配車サービスで約15～20分。リーズナブルに移動したい場合は、VIAメトロポリタン交通局の路線バス（5番系統）でダウンタウンまで約25～30分ほどで到着します。なお、空港への鉄道アクセスはありません。",
+      "days": "アラモ、リバーウォーク、そしてダウンタウンの歴史地区を巡るには2～3日を見ておくとよいでしょう。郊外に点在する伝道院群へは、日帰りで足を延ばすのもおすすめです。"
+    },
+    "es": {
+      "blurb": "San Antonio combina su pasado colonial español con la energía moderna de Texas, con el Álamo y el animado River Walk —que serpentea por el centro de la ciudad a nivel subterráneo— como sus grandes referentes. Es una de las ciudades con mayor riqueza histórica de Estados Unidos, y alberga cinco misiones españolas del siglo XVIII declaradas Patrimonio de la Humanidad por la UNESCO.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Internacional de San Antonio (SAT), ubicado a unas 8 millas al norte del centro. Desde allí, un taxi o un servicio de transporte privado tarda entre 15 y 20 minutos aproximadamente, mientras que el autobús de VIA Metropolitan Transit (Ruta 5) ofrece una opción más económica hasta el centro en unos 25 a 30 minutos; no existe conexión ferroviaria con el aeropuerto.",
+      "days": "Conviene reservar de 2 a 3 días para recorrer el Álamo, el River Walk y el casco histórico del centro, con la posibilidad de hacer una excursión de un día a las misiones situadas en las afueras."
+    },
+    "zh": {
+      "blurb": "圣安东尼奥将其西班牙殖民地时代的历史底蕴与德克萨斯现代活力完美融合，阿拉莫古迹和穿梭于市中心地平面以下的热闹河滨步道（River Walk）是这座城市的两大地标。作为美国历史底蕴最深厚的城市之一，这里坐落着五座建于18世纪的西班牙教会建筑群，已被联合国教科文组织列为世界遗产。",
+      "getting": "大多数游客会经由圣安东尼奥国际机场（SAT）抵达，机场位于市中心以北约8英里处。从机场出发，乘坐出租车或网约车大约需要15到20分钟即可到达市区；若想更省钱，也可搭乘VIA都市交通（VIA Metropolitan Transit）的5路公交车，约25到30分钟可抵达市中心。需要注意的是，机场目前没有轨道交通连接。",
+      "days": "建议预留2到3天时间游览阿拉莫、河滨步道以及市中心的历史核心区，此外还可以安排一天时间前往郊外的教会遗址群进行一日游。"
+    }
+  },
+  "Taguig": {
+    "en": {
+      "blurb": "Taguig is Metro Manila's showcase of reinvention, a former military garrison turned home to Bonifacio Global City (BGC), a planned, pedestrian-friendly district of glass towers, malls and manicured parks. Where much of the capital feels dense and improvised, Taguig's showpiece district trades in wide sidewalks, public art and an orderliness that visitors often liken to a different country entirely.",
+      "getting": "The nearest international gateway is Ninoy Aquino International Airport (NAIA), roughly 7 to 10 kilometres from BGC depending on terminal. There is no direct rail link; most travellers take a taxi or ride-hailing app straight from the airport, or a premium airport bus to a transfer point such as One Ayala in Makati before continuing on to Taguig by taxi or local transport.",
+      "days": "~2 days is enough to cover BGC's malls, parks and dining strip at an easy pace, with a third day worth adding if you want to explore Taguig's quieter historic and residential corners beyond the business district."
+    },
+    "ko": {
+      "blurb": "타기그는 메트로 마닐라에서 변신의 아이콘과도 같은 곳이다. 한때 군사 기지였던 이 지역은 이제 보니파시오 글로벌 시티(BGC)로 탈바꿈했는데, 유리 타워와 쇼핑몰, 잘 가꿔진 공원들이 들어선 계획도시이자 보행자 친화적인 지구다. 수도의 다른 지역들이 대체로 빽빽하고 즉흥적인 느낌을 준다면, 타기그의 이 대표 지구는 널찍한 인도와 공공 예술, 그리고 방문객들이 종종 \"다른 나라에 온 것 같다\"고 말할 정도의 정돈된 분위기를 자랑한다.",
+      "getting": "가장 가까운 국제 관문은 니노이 아키노 국제공항(NAIA)으로, 터미널에 따라 BGC까지 대략 7~10km 거리다. 직통 철도는 없으며, 대부분의 여행자는 공항에서 바로 택시나 차량 호출 앱을 이용하거나, 프리미엄 공항버스를 타고 마카티의 원 아얄라 같은 환승 지점까지 이동한 뒤 택시나 현지 교통수단으로 타기그까지 간다.",
+      "days": "BGC의 쇼핑몰과 공원, 맛집 거리를 여유롭게 둘러보는 데는 약 2일이면 충분하다. 비즈니스 지구를 벗어나 타기그의 한적한 역사 지구와 주거 지역까지 살펴보고 싶다면 3일째 일정을 추가하는 것도 좋다."
+    },
+    "ja": {
+      "blurb": "タギッグは、マニラ首都圏における「再生」の象徴ともいえる街だ。かつて軍の駐屯地だった土地は、今やボニファシオ・グローバル・シティ(BGC)へと生まれ変わり、ガラス張りの高層ビル、ショッピングモール、整然とした公園が並ぶ、歩行者にやさしい計画都市として知られている。首都の多くのエリアが密集し雑然とした印象を与えるのに対し、タギッグの顔ともいえるこの地区は、広々とした歩道やパブリックアートが並び、その秩序だった街並みは「まるで別の国に来たようだ」と訪れる人々をしばしば驚かせる。",
+      "getting": "最寄りの国際空港はニノイ・アキノ国際空港(NAIA)で、BGCまでは利用するターミナルにもよるが、おおよそ7~10キロほどの距離にある。直通の鉄道はないため、多くの旅行者は空港からタクシーや配車アプリを利用して直接向かうか、あるいは高級空港バスでマカティのワン・アヤラなどの乗り継ぎ地点まで行き、そこからタクシーや現地交通機関でタギッグへと向かう。",
+      "days": "BGC内のモール、公園、グルメ街をのんびり巡るなら、2日ほどあれば十分だ。ビジネス街の喧騒を離れ、タギッグに残る静かな歴史的エリアや住宅街まで足を伸ばしたいなら、3日目を加えるのもおすすめだ。"
+    },
+    "es": {
+      "blurb": "Taguig es el gran ejemplo de reinvención de Metro Manila: un antiguo destacamento militar convertido en sede de Bonifacio Global City (BGC), un distrito planificado y pensado para el peatón, con torres de cristal, centros comerciales y parques impecablemente cuidados. Mientras que buena parte de la capital transmite una sensación densa e improvisada, el distrito estrella de Taguig apuesta por aceras amplias, arte público y un orden que muchos visitantes comparan con el de otro país por completo.",
+      "getting": "La puerta de entrada internacional más cercana es el Aeropuerto Internacional Ninoy Aquino (NAIA), ubicado a unos 7-10 kilómetros de BGC, según la terminal. No existe conexión directa en tren; la mayoría de los viajeros toma un taxi o una app de transporte privado directamente desde el aeropuerto, o bien un autobús premium del aeropuerto hasta un punto de trasbordo como One Ayala, en Makati, para continuar luego hacia Taguig en taxi o transporte local.",
+      "days": "Con unos 2 días es suficiente para recorrer con calma los centros comerciales, parques y la zona gastronómica de BGC, aunque vale la pena sumar un tercer día si se quiere explorar los rincones más tranquilos, históricos y residenciales de Taguig, más allá del distrito de negocios."
+    },
+    "zh": {
+      "blurb": "塔吉格是大马尼拉地区城市蜕变的典范。这里曾是一座军事驻地,如今却摇身一变,成为天菜环球城(BGC)的所在地——一个规划有序、步行友好的新兴街区,玻璃幕墙高楼、商场和修剪整齐的公园错落其间。当首都的大部分地区都显得拥挤而随性时,塔吉格这个明星街区却以宽阔的人行道、公共艺术装置和井然有序的城市肌理独树一帜,游客们常常觉得仿佛置身于另一个国度。",
+      "getting": "距离塔吉格最近的国际门户是尼诺伊·阿基诺国际机场(NAIA),根据航站楼不同,距BGC约7至10公里。两地之间没有直达轻轨,大多数旅客选择从机场直接打车或使用叫车软件前往,也可以搭乘机场豪华巴士先到马卡蒂的One Ayala等中转站,再转乘出租车或当地交通工具抵达塔吉格。",
+      "days": "大约2天时间便足以从容逛遍BGC的商场、公园和美食街;如果你还想探索塔吉格商业区之外那些更为宁静的历史街区和居民区,不妨多留出第三天。"
+    }
+  },
+  "Tandil": {
+    "en": {
+      "blurb": "Tandil rises from the pampas as a cluster of granite sierras in the heart of Buenos Aires Province, a landscape so unexpected in Argentina's flat farm country that it became a hill-resort favourite over a century ago. The town is best known for its vanished Piedra Movediza, a 300 ton boulder that teetered on a cliff edge for generations before it fell in 1912, and for the cheeses, salami and craft beers that now draw weekend visitors up from the capital.",
+      "getting": "Tandil has a small local airport (TDL) but it has no regular commercial passenger flights, so almost all travellers arrive by long-distance bus from Buenos Aires' Retiro terminal, a journey of roughly 5 hours into the Terminal de Ómnibus de Tandil; driving via Route 226 is the other common option.",
+      "days": "Plan on 2 to 3 days: enough time to walk the old centre, ride up to the Piedra Movediza and Cerro El Centinela lookout, and get out into the sierras for a hike or a farm-cheese tasting."
+    },
+    "ko": {
+      "blurb": "탄딜은 부에노스아이레스 주 한복판, 팜파스 평원 위로 화강암 시에라가 솟아오른 지역이다. 아르헨티나의 끝없이 평평한 농촌 지대에서는 좀처럼 볼 수 없는 이런 풍경 덕분에, 탄딜은 백 년도 더 전부터 사람들이 즐겨 찾는 산악 휴양지로 자리 잡았다. 이 마을은 무엇보다 사라진 '피에드라 모베디사(Piedra Movediza)'로 유명하다. 300톤에 달하는 이 거대한 바위는 여러 세대에 걸쳐 절벽 끝에서 아슬아슬하게 균형을 잡고 있다가 1912년에 결국 떨어져 버렸다. 오늘날 탄딜은 치즈와 살라미, 그리고 수제 맥주로도 이름이 나 있어 주말마다 수도 부에노스아이레스에서 많은 이들이 발걸음을 한다.",
+      "getting": "탄딜에는 작은 지방 공항(TDL)이 있지만 정기 여객 항공편은 운항하지 않는다. 그래서 대부분의 여행자는 부에노스아이레스 레티로(Retiro) 터미널에서 장거리 버스를 타고 이동하며, 탄딜 버스터미널(Terminal de Ómnibus de Tandil)까지는 대략 5시간이 걸린다. 226번 국도(Route 226)를 이용해 직접 운전해서 가는 것도 흔히 택하는 방법이다.",
+      "days": "2~3일 정도면 충분하다. 구시가지를 거닐고, 피에드라 모베디사와 세로 엘 센티넬라(Cerro El Centinela) 전망대까지 올라갔다 오고, 시에라 지역으로 나가 하이킹을 즐기거나 농장에서 치즈 시식을 해볼 만한 시간이다."
+    },
+    "ja": {
+      "blurb": "タンディルは、ブエノスアイレス州の中心に位置する花崗岩の丘陵地帯で、パンパの大地からそびえ立つように広がっています。アルゼンチンの平坦な農業地帯には珍しいこの風景は、一世紀以上前から山岳リゾートとして人気を集めてきました。この町で特に有名なのが、今はもう存在しない「ピエドラ・モベディサ」です。これは崖の縁で何世代にもわたって絶妙なバランスを保っていた300トンの巨石で、1912年についに落下しました。また近年では、チーズやサラミ、クラフトビールを目当てに首都から訪れる週末旅行者たちで賑わっています。",
+      "getting": "タンディルには小さな地方空港（TDL）がありますが、定期的な旅客便は就航していません。そのため、ほとんどの旅行者はブエノスアイレスのレティーロ・ターミナルから長距離バスを利用し、約5時間かけてタンディル・バスターミナル（Terminal de Ómnibus de Tandil）に到着します。国道226号線を車で走るのも、もう一つの一般的な行き方です。",
+      "days": "滞在日数の目安は2～3日です。旧市街を歩いて散策し、ピエドラ・モベディサやセロ・エル・センティネーラの展望台まで足を延ばし、さらに丘陵地帯でのハイキングや農場でのチーズ試食を楽しむのに十分な時間です。"
+    },
+    "es": {
+      "blurb": "Tandil emerge en plena pampa como un conjunto de sierras de granito en el corazón de la provincia de Buenos Aires, un paisaje tan inesperado en medio de la llanura agrícola argentina que se convirtió, hace más de un siglo, en un destino serrano predilecto. La ciudad es conocida sobre todo por su desaparecida Piedra Movediza, un bloque de 300 toneladas que se mantuvo en equilibrio al borde de un cerro durante generaciones antes de caer en 1912, y por los quesos, salames y cervezas artesanales que hoy atraen a los visitantes de fin de semana que suben desde la Capital.",
+      "getting": "Tandil cuenta con un pequeño aeropuerto local (TDL), pero no recibe vuelos comerciales regulares, por lo que casi todos los viajeros llegan en micro de larga distancia desde la Terminal de Retiro, en Buenos Aires, un viaje de unas 5 horas hasta la Terminal de Ómnibus de Tandil; ir en auto por la Ruta 226 es la otra opción habitual.",
+      "days": "Conviene reservar entre 2 y 3 días: tiempo suficiente para recorrer a pie el casco antiguo, subir hasta la Piedra Movediza y el mirador del Cerro El Centinela, y adentrarse en las sierras para hacer una caminata o disfrutar de una degustación de quesos de campo."
+    },
+    "zh": {
+      "blurb": "坦迪尔坐落于布宜诺斯艾利斯省的腹地，一片花岗岩丘陵从潘帕斯草原上拔地而起——在阿根廷这片一马平川的农牧之地，这样的景致实属罕见，也正因如此，早在一个多世纪前，这里就成了颇受欢迎的山地度假胜地。小镇最为人津津乐道的，是那块如今已不复存在的\"摇摆石\"（Piedra Movediza）：一块重达300吨的巨石，曾在悬崖边摇摇欲坠地矗立了数代人的光阴，直到1912年轰然坠落。而今，吸引着首都游客纷纷前来度周末的，则是这里的奶酪、萨拉米香肠和精酿啤酒。",
+      "getting": "坦迪尔有一座小型本地机场（TDL），但并无定期商业客运航班，因此几乎所有游客都是从布宜诺斯艾利斯的雷蒂罗（Retiro）长途客运站乘坐长途巴士前来，车程约5小时，抵达坦迪尔客运总站（Terminal de Ómnibus de Tandil）；此外，沿226号公路（Route 226）自驾也是常见的选择。",
+      "days": "建议安排2到3天：这样的时间足够漫步小镇老城区，前往\"摇摆石\"遗址和埃尔森蒂内拉山（Cerro El Centinela）观景台游览，还能深入丘陵地带徒步，或品尝一场农庄奶酪之旅。"
+    }
   }
 }
