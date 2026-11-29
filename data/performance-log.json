@@ -3245,5 +3245,200 @@
         "delta": -16
       }
     ]
+  },
+  {
+    "week": "2026-11-29",
+    "pageviews": 7136,
+    "visits": 6961,
+    "top": [
+      {
+        "path": "/",
+        "views": 69
+      },
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 49
+      },
+      {
+        "path": "/zh/posts/rome-raffaella-carra-official-hologram-concert/",
+        "views": 36
+      },
+      {
+        "path": "/zh/posts/jakarta-indonesia-masters-badminton/",
+        "views": 35
+      },
+      {
+        "path": "/zh/posts/lima-eros-ramazzotti-una-historia-importante-world-tour/",
+        "views": 35
+      },
+      {
+        "path": "/zh/posts/sydney-sydney-trail-half-marathon/",
+        "views": 32
+      },
+      {
+        "path": "/zh/posts/edfu-edfu-temple/",
+        "views": 32
+      },
+      {
+        "path": "/zh/posts/kom-ombo-crocodile-museum/",
+        "views": 32
+      },
+      {
+        "path": "/zh/posts/dahab-wadi-gnai/",
+        "views": 31
+      },
+      {
+        "path": "/zh/posts/las-vegas-f1-las-vegas-grand-prix/",
+        "views": 31
+      },
+      {
+        "path": "/zh/posts/surabaya-bca-citraland-marathon/",
+        "views": 29
+      },
+      {
+        "path": "/zh/posts/aswan-old-cataract-aswan/",
+        "views": 28
+      },
+      {
+        "path": "/zh/posts/osaka-treasure-osaka-concert-pulse-on/",
+        "views": 27
+      },
+      {
+        "path": "/zh/posts/pasay-world-bazaar-festival/",
+        "views": 26
+      },
+      {
+        "path": "/es/posts/surabaya-siola-surabaya-museum/",
+        "views": 25
+      },
+      {
+        "path": "/zh/posts/heping-lishan-light-art-festival/",
+        "views": 25
+      },
+      {
+        "path": "/zh/regions/cairo/",
+        "views": 25
+      },
+      {
+        "path": "/zh/posts/aswan-philae-temple/",
+        "views": 24
+      },
+      {
+        "path": "/zh/posts/hong-kong-hong-kong-winterfest/",
+        "views": 23
+      },
+      {
+        "path": "/zh/regions/hsinchu/things-to-do/",
+        "views": 23
+      },
+      {
+        "path": "/zh/posts/bangkok-bts-world-tour-arirang-in-bangkok/",
+        "views": 21
+      },
+      {
+        "path": "/zh/posts/vancouver-big-elf-run/",
+        "views": 19
+      },
+      {
+        "path": "/zh/regions/edfu/",
+        "views": 18
+      },
+      {
+        "path": "/ko/",
+        "views": 17
+      },
+      {
+        "path": "/zh/essentials/south-korea/",
+        "views": 17
+      },
+      {
+        "path": "/zh/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/singapore-pgl-major-singapore-2026-playoffs-counter-strike-2/",
+        "views": 16
+      },
+      {
+        "path": "/zh/regions/ho-chi-minh-city/best-restaurants/",
+        "views": 16
+      },
+      {
+        "path": "/posts/kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/hong-kong-jason-zhang-future-live-since-1982-concert-tour-in-hong-kong/",
+        "views": 14
+      }
+    ],
+    "risers": [
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": 49
+      },
+      {
+        "path": "/zh/posts/rome-raffaella-carra-official-hologram-concert/",
+        "delta": 36
+      },
+      {
+        "path": "/zh/posts/jakarta-indonesia-masters-badminton/",
+        "delta": 35
+      },
+      {
+        "path": "/zh/posts/lima-eros-ramazzotti-una-historia-importante-world-tour/",
+        "delta": 35
+      },
+      {
+        "path": "/zh/posts/sydney-sydney-trail-half-marathon/",
+        "delta": 32
+      },
+      {
+        "path": "/zh/posts/edfu-edfu-temple/",
+        "delta": 32
+      },
+      {
+        "path": "/zh/posts/kom-ombo-crocodile-museum/",
+        "delta": 32
+      },
+      {
+        "path": "/zh/posts/dahab-wadi-gnai/",
+        "delta": 31
+      }
+    ],
+    "fallers": [
+      {
+        "path": "/ko/",
+        "delta": -183
+      },
+      {
+        "path": "/zh/posts/bugis-bugis-street/",
+        "delta": -100
+      },
+      {
+        "path": "/zh/posts/seattle-elliott-bay-book-company/",
+        "delta": -100
+      },
+      {
+        "path": "/zh/posts/pattaya-mini-siam/",
+        "delta": -100
+      },
+      {
+        "path": "/ja/posts/auckland-robbie-williams-britpop-world-tour-auckland/",
+        "delta": -100
+      },
+      {
+        "path": "/ja/posts/lake-tekapo-the-church-of-the-good-shepherd/",
+        "delta": -100
+      },
+      {
+        "path": "/zh/posts/paris-sainte-chapelle/",
+        "delta": -100
+      },
+      {
+        "path": "/zh/posts/paris-jardin-du-luxembourg/",
+        "delta": -100
+      }
+    ]
   }
 ]
