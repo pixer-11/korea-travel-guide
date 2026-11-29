@@ -130,28 +130,29 @@
     "lima-robbie-williams-concert",
     "lake-louise-samson-mall",
     "bangkok-fujii-kaze-bangkok",
-    "boulogne-billancourt-k-pop-forever-paris"
+    "boulogne-billancourt-k-pop-forever-paris",
+    "tbilisi-nazareth-world-tour-tbilisi"
   ],
-  "lastSentDay": "2026-11-29",
+  "lastSentDay": "2026-11-30",
   "material": {
-    "day": "2026-11-29",
-    "slug": "boulogne-billancourt-k-pop-forever-paris",
-    "title": "K-Pop Forever (Paris): Dates, Tickets & Venue (Boulogne-Billancourt)",
+    "day": "2026-11-30",
+    "slug": "tbilisi-nazareth-world-tour-tbilisi",
+    "title": "Nazareth World Tour - Tbilisi: Dates, Tickets & Venue (Tbilisi)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-11-29-boulogne-billancourt-k-pop-forever-paris-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-11-29-boulogne-billancourt-k-pop-forever-paris-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-11-30-tbilisi-nazareth-world-tour-tbilisi-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-11-30-tbilisi-nazareth-world-tour-tbilisi-2.jpg"
     ],
-    "igCaption": "BTS, Blackpink and Twice hits, live on stage in Paris — no idols, just the full stadium energy of choreography and fan chants, inside Shigeru Ban's egg-shaped concert hall on Île Seguin. Bring a coat, the riverside wind doesn't play around in December.\n\n#BoulogneBillancourt #France #events #travel #wanderatlas #ParisTravel #KPop #LaSeineMusicale #IleSeguin #TravelGuide\n📷 Photo: Gerda Arendt / Wikimedia Commons (CC0) (edited)",
-    "thOption": "A tribute show with no idols on stage, just the choreography, harmonies and fan chants of a stadium concert. Would you still bring your lightstick?",
-    "link": "https://wanderatlasguides.com/posts/boulogne-billancourt-k-pop-forever-paris/"
+    "igCaption": "Scottish hard rock legends Nazareth hit Tbilisi's Electroyard 2 on December 16, 2026, with \"Hair of the Dog,\" \"Love Hurts\" and decades of classics. Grab some khachapuri, learn to say \"gaumarjos,\" and get ready to sing along.\n\n#Tbilisi #Georgia #events #travel #wanderatlas #NazarethBand #LiveMusic #TravelGuide #ConcertTravel\n📷 Photo: ©Biha / Wikimedia Commons (CC BY-SA 3.0 de) (edited)",
+    "thOption": "Nazareth turned covers like \"Love Hurts\" and \"This Flight Tonight\" into their own classics. Which cover-turned-anthem gets you every time?",
+    "link": "https://wanderatlasguides.com/posts/tbilisi-nazareth-world-tour-tbilisi/"
   },
   "social": {
-    "thDay": "2026-11-29",
-    "thId": "18157484026499518",
-    "igDay": "2026-11-27",
-    "igId": "18202551493385192",
-    "thSlug": "boulogne-billancourt-k-pop-forever-paris",
-    "igSlug": "lake-louise-samson-mall",
+    "thDay": "2026-11-30",
+    "thId": "18120256121020621",
+    "igDay": "2026-11-30",
+    "igId": "17988598866104798",
+    "thSlug": "tbilisi-nazareth-world-tour-tbilisi",
+    "igSlug": "tbilisi-nazareth-world-tour-tbilisi",
     "history": [
       {
         "day": "2026-10-10",
@@ -979,7 +980,25 @@
         "day": "2026-11-23",
         "slug": "da-lat-11th-da-lat-flower-festival",
         "thId": "18079960034771824",
-        "igId": "17892981606687680"
+        "igId": "17892981606687680",
+        "insights": {
+          "at": "2026-11-30",
+          "th": {
+            "views": 39,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 1,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 4
+          }
+        }
       },
       {
         "day": "2026-11-24",
@@ -1012,6 +1031,12 @@
         "day": "2026-11-29",
         "slug": "boulogne-billancourt-k-pop-forever-paris",
         "thId": "18157484026499518"
+      },
+      {
+        "day": "2026-11-30",
+        "slug": "tbilisi-nazareth-world-tour-tbilisi",
+        "thId": "18120256121020621",
+        "igId": "17988598866104798"
       }
     ]
   }
