@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: denpasar-galungan-and-kuningan
-srcHash: 'a130eb958c0e'
+srcHash: 'efe67be1f690'
 title: 'Galungan y Kuningan: fechas, entradas y lugar (Denpasar)'
 description: 'Las fechas de Galungan y Kuningan en Denpasar son del 13 al 23 de enero de 2027: Galungan corresponde al miércoles 13 de enero y Kuningan cierra el ciclo el sábado 23 de enero.'
 quickAnswer: 'Las fechas de Galungan y Kuningan en Denpasar son del 13 al 23 de enero de 2027: Galungan corresponde al miércoles 13 de enero y Kuningan cierra el ciclo el sábado 23 de enero. No hay entradas ni un recinto único. La fiesta transcurre en los complejos familiares y en los templos de toda la ciudad. Entre los lugares donde más suelen presenciarla los visitantes figuran Pura Jagatnatha, junto a la plaza Puputan Badung, y Pura Sakenan, en la isla de Serangan.'
@@ -28,7 +28,7 @@ Es la señal más visible de Galungan, el ciclo festivo hindú más importante d
 
 Las fechas de esta edición son del 13 al 23 de enero de 2027. No todas las jornadas intermedias tienen el mismo peso, así que conviene conocer cómo se articula el ciclo:
 
-- **Martes 12 de enero, Penampahan Galungan:** es el día de los preparativos. Las familias sacrifican cerdos, cocinan *lawar* y *babi guling* para el banquete y levantan los penjor.
+- **La víspera de Galungan, Penampahan Galungan:** es el día de los preparativos. Las familias sacrifican cerdos, cocinan *lawar* y *babi guling* para el banquete y levantan los penjor.
 - **Miércoles 13 de enero, Galungan:** vestidas de blanco y con *kebaya* ceremonial, las familias rezan primero ante los altares domésticos y después en los templos del pueblo y del distrito.
 - **Jueves 14 de enero, Umanis Galungan:** es la jornada de las visitas, en la que la gente se desplaza a casa de sus parientes y a sus pueblos de origen.
 - **Sábado 23 de enero, Kuningan:** es el día de clausura, con ofrendas de arroz amarillo y discos trenzados llamados *tamiang*. Por tradición, los rezos terminan antes del mediodía, hora en la que se cree que los antepasados se marchan.

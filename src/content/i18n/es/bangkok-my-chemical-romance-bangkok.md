@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-my-chemical-romance-bangkok
-srcHash: '819660b58dca'
+srcHash: 'f3c5311e1a49'
 title: 'My Chemical Romance en Bangkok: fechas, entradas y recinto (Bangkok)'
 description: El martes 17 de noviembre de 2026 era la fecha anunciada para el concierto de My Chemical Romance en el Impact Challenger Hall de Muang Thong Thani, justo al norte del centro de Bangkok.
 quickAnswer: El concierto de My Chemical Romance en Bangkok estaba programado para el martes 17 de noviembre de 2026 en el Impact Challenger Hall de Muang Thong Thani, justo al norte del centro de la ciudad. Al recinto se llega sobre todo en taxi o con la línea rosa del MRT (Pink Line). Tras un gran espectáculo, salir suele llevar más tiempo que llegar, porque todo el público se marcha a la vez.
@@ -44,7 +44,7 @@ Al ser martes, el viaje de ida coincidía con la hora punta de Bangkok. Cuando e
 
 La venta de entradas para el concierto de Bangkok corrió a cargo del promotor de la gira, que también fijó las categorías, los planos de asientos y las normas de acceso. Los seguidores tailandeses denuncian estafas sobre todo en los anuncios de reventa de las redes sociales, y el único canal fiable de compra era el del propio promotor.
 
-Cada zona tenía su propio precio.
+Los precios de las entradas dependían de las categorías de asiento y de pie establecidas por el organizador.
 
 ## Así transcurre una noche de concierto en Bangkok
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-wat-phra-si-sanphet
-srcHash: '09b79a07be0e'
+srcHash: '816b598e1d91'
 title: 'Wat Phra Si Sanphet: Guía de viaje de Ayutthaya (4.7★)'
 description: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. 4.7★ (13.880 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. Dedíquele entre 45 y 60 minutos, y venga justo a la apertura o después de media tarde para evitar los autobuses de turistas; combínelo con el cercano Wihan Phra Mongkhon Bophit, justo al lado. Los fines de semana la afluencia es mayor entre las 10:00 y las 17:00, así que conviene evitar esa franja, aunque el recinto abre en realidad de 8:00 a 18:30 todos los días.'
@@ -46,7 +46,7 @@ Cerca de la entrada hay un punto de observación desde el que las tres torres se
 
 ## Cuándo ir
 
-El parque abre de 8:00 a 18:30, y según los patrones de afluencia, todo ese horario resulta relativamente tranquilo; sin embargo, dentro de esa franja, los fines de semana entre las 10:00 y las 17:00 son cuando más se acumulan los grupos turísticos y los visitantes que llegan de excursión desde Bangkok. Si la visita cae en sábado o domingo, llegar cerca de las 8:00 o después de las 17:00 permite recorrer las ruinas con mucha menos gente cruzándose en el encuadre.
+El parque abre de 8:00 a 18:30, pero los fines de semana entre las 10:00 y las 17:00 son cuando más se acumulan los grupos turísticos y los visitantes que llegan de excursión desde Bangkok. Si la visita cae en sábado o domingo, llegar cerca de las 8:00 o después de las 17:00 permite recorrer las ruinas con mucha menos gente cruzándose en el encuadre.
 
 Ir temprano por la mañana también significa una luz más suave y temperaturas más frescas, algo que aquí importa especialmente, ya que el campo abierto apenas ofrece sombra. Entre semana, en cambio, la visita resulta cómoda en cualquier momento dentro del horario de apertura.
 

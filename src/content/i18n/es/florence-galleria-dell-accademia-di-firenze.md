@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-galleria-dell-accademia-di-firenze
-srcHash: 'b0e604ebb5fb'
+srcHash: '43ce86fe1b84'
 title: 'Galleria dell''Accademia de Florencia: Guía de Viaje'
 description: 'El gran atractivo de la Accademia es el David de Miguel Ángel, situado al final de una larga galería flanqueada por sus inacabados "Prisioneros"; la visita completa dura entre 60 y 90 minutos. 4,6★ (57.520 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El gran atractivo de la Accademia es el David de Miguel Ángel, situado al final de una larga galería flanqueada por sus inacabados "Prisioneros"; la visita completa dura entre 60 y 90 minutos. Conviene reservar con antelación una entrada con horario fijo por internet para evitar la temida cola sin reserva en Via Ricasoli, y si va a visitarla en fin de semana, lo mejor es apuntar a la franja de apertura de 8:15 a 9:00, ya que la afluencia aumenta sin parar desde las 10:00 hasta las 18:00.
@@ -40,7 +40,7 @@ En el centro de Florencia no hay metro, así que la mayoría de los visitantes l
 
 ## Cuándo ir
 
-Este es, de forma constante, uno de los museos más visitados de Italia, y la cola sin reserva en Via Ricasoli puede superar con creces la hora de espera, sobre todo en primavera y verano. Los datos de afluencia lo confirman: los fines de semana se mantiene concurrido desde las 10:00 hasta las 18:00, por lo que la franja tranquila es la más temprana, entre las 8:15 y las 9:00, justo a la apertura.
+Este es, de forma constante, uno de los museos más visitados de Italia, y la cola sin reserva en Via Ricasoli puede superar con creces la hora de espera, sobre todo en primavera y verano. Los datos de afluencia lo confirman: los fines de semana se mantiene concurrido desde las 10:00 hasta las 18:00, por lo que la franja tranquila es justo a la apertura.
 
 Llegar justo cuando abren las puertas es, sin duda, la mejor decisión posible. A menudo se puede disfrutar de la sala de los Prisioneros casi en solitario antes de que lleguen los grupos guiados. Fuera de temporada alta (aproximadamente de noviembre a febrero, salvo festivos), todo el museo respira con más calma durante toda la jornada.
 

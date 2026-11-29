@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dempsey-hill-singapore-botanic-gardens
-srcHash: '04dc5f109ff5'
+srcHash: 'd4e8c13229c3'
 title: 'Jardines Botánicos de Singapur: Guía de viaje de Dempsey Hill (4.7★)'
 description: 'Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, ubicado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. 4.7★ (46.749 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, situado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. Conviene llegar temprano —antes de las 9:00 los fines de semana— para evitar las multitudes, y luego comenzar por el Jardín Nacional de Orquídeas antes de dirigirse hacia el Lago de los Cisnes (Swan Lake). Hay que reservar entre dos y tres horas, o más si después se quiere disfrutar de un brunch con calma en Dempsey.
@@ -56,7 +56,7 @@ Aquí predominan las opciones de precio medio a alto —cocina italiana, mediter
 
 Este es uno de los lugares más visitados de Singapur, así que el verdadero desafío no es descubrir un rincón secreto, sino esquivar a las multitudes. Conviene llegar justo a la apertura o después de la hora de la cena: los jardines permanecen iluminados y transitables hasta la medianoche, y las noches son notablemente más frescas y tranquilas.
 
-La entrada a los jardines principales es gratuita; solo el Jardín Nacional de Orquídeas cobra admisión, que en los últimos años se paga con tarjeta o a través del sistema de reservas vinculado a SingPass —conviene confirmar el precio vigente antes de ir—. Es recomendable llevar una botella de agua reutilizable, ya que hay puntos de recarga cerca de los centros de visitantes.
+La entrada a los jardines principales es gratuita; solo el Jardín Nacional de Orquídeas cobra admisión, así que conviene confirmar el precio vigente antes de ir. Es recomendable llevar una botella de agua reutilizable, ya que hay puntos de recarga cerca de los centros de visitantes.
 
 Usa calzado cómodo para caminar, no sandalias: los senderos están pavimentados, pero el parque es realmente extenso y los tramos sin sombra se acumulan. El error más común entre los turistas es tratarlo como una parada rápida de 45 minutos para fotos; los locales, en cambio, le dedican una mañana o una tarde entera, a menudo combinándola con un brunch o una cena en Dempsey Hill.
 

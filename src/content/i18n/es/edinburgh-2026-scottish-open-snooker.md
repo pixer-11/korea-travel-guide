@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-2026-scottish-open-snooker
-srcHash: '3c53f3bd72e2'
+srcHash: 'e313bdca3af0'
 title: 'Abierto de Escocia de Snooker 2026: fechas, entradas y sede (Edimburgo)'
 description: Del 14 al 20 de diciembre de 2026, el Meadowbank Sports Centre de Edimburgo acoge el Abierto de Escocia de Snooker, que se disputa como BetVictor Scottish Open dentro de la Home Nations Series.
 quickAnswer: 'Del 14 al 20 de diciembre de 2026, el Meadowbank Sports Centre de Edimburgo acoge el Abierto de Escocia de Snooker, que se disputa como BetVictor Scottish Open dentro de la Home Nations Series. En su web oficial, el World Snooker Tour publica tanto el calendario de sesiones como los enlaces para comprar entradas. La sede está en el este de la ciudad: desde Princes Street se llega en un breve trayecto de autobús por London Road.'
@@ -22,7 +22,7 @@ faq:
 
 El torneo ocupa una semana completa. Del 14 al 20 de diciembre de 2026, el BetVictor Scottish Open se juega en el Meadowbank Sports Centre. Junto con los abiertos de Inglaterra, Irlanda del Norte y Gales, forma parte de las cuatro citas de las Home Nations y puntúa para el ranking mundial.
 
-Durante las primeras jornadas hay varias mesas en la sala a la vez, de modo que con una sola entrada se pueden ver varios partidos en paralelo. A medida que avanza el cuadro, se van retirando mesas hasta que solo queda una para la final del domingo 20 de diciembre. El campeón levanta el Trofeo Stephen Hendry, que debe su nombre al escocés siete veces campeón del mundo.
+Durante las primeras jornadas hay varias mesas en la sala a la vez, de modo que con una sola entrada se pueden ver varios partidos en paralelo. A medida que avanza el cuadro, se van retirando mesas hasta que solo queda una para la final del domingo 20 de diciembre. El campeón levanta el Trofeo Stephen Hendry, que debe su nombre a Stephen Hendry, el escocés siete veces campeón del mundo.
 
 ## Entradas y sesiones
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-robbie-williams-britpop-tour-uk
-srcHash: '6b02d948f575'
+srcHash: 'f9dbdc287470'
 title: 'Robbie Williams Britpop Tour - UK: fechas, entradas y recinto (Edimburgo)'
 description: En 2026, Edimburgo es la primera parada de la Robbie Williams Britpop Tour - UK, una gira concebida en torno a su álbum Britpop.
 quickAnswer: En 2026, Edimburgo es la primera parada de la Robbie Williams Britpop Tour - UK, una gira concebida en torno a su álbum Britpop. En la web oficial de Robbie Williams figuran las fechas, los datos de cada recinto y los enlaces de venta de entradas de todos los conciertos. Tras Edimburgo, la gira recorre el resto del Reino Unido y su último concierto es en Lima (Perú), el 12 de diciembre de 2026.
@@ -22,7 +22,7 @@ faq:
 
 La gira arranca en Edimburgo. Antes que en ninguna otra ciudad del Reino Unido, aquí comienza la Britpop Tour y aquí suenan en directo por primera vez las canciones de Britpop. En una noche de estreno el público descubre un repertorio y una puesta en escena que nadie ha visto aún, y ese es parte del atractivo para los seguidores que viajan hasta Escocia para el primer concierto.
 
-Desde Escocia, la gira continúa por todo el Reino Unido. Después sale al extranjero y termina en Lima (Perú) el 12 de diciembre de 2026, de modo que la cita de Edimburgo inaugura un recorrido que ocupa buena parte del año.
+Desde Escocia, la gira continúa por todo el Reino Unido antes de salir al extranjero, de modo que la cita de Edimburgo inaugura un recorrido que ocupa buena parte del año.
 
 ## Lo que el álbum Britpop lleva al escenario
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adana-adana-half-marathon-17-adana-yar-maratonu
-srcHash: '65e763ae0f2f'
+srcHash: '1de91e47bede'
 title: 'Media Maratón de Adana (17. Adana Yarı Maratonu): fechas, inscripciones y sede (Adana)'
 description: La Media Maratón de Adana (17. Adana Yarı Maratonu) es el 10 de enero de 2027 en Adana (Turquía), sobre la distancia oficial de 21.1 km en ruta.
 quickAnswer: La Media Maratón de Adana (17. Adana Yarı Maratonu) es el 10 de enero de 2027 en Adana (Turquía), sobre la distancia oficial de 21.1 km en ruta. Forma parte del circuito invernal de carreras en ruta de Turquía, y su gran atractivo es correr una mañana templada de enero en una ciudad donde el calor del verano impide competir. La zona de salida, el mapa del recorrido y las condiciones de inscripción figuran en la página oficial que publica la organización.
@@ -64,7 +64,7 @@ Los corredores que vienen de fuera suelen alojarse en los distritos céntricos d
 
 En Adana se desayuna carne, y el fin de semana de la carrera es una buena excusa para sumarse a la costumbre. La tradición matinal local es el ciğer: brochetas de hígado de cordero asadas sobre carbón, servidas con pan plano, cebolla cruda y hierbas. La mayoría de los corredores lo reserva para la mañana siguiente a la prueba.
 
-Tras cruzar la meta, lo obligado es pedir un Adana kebabı. Se trata de un kebab de cordero picado a mano y prensado sobre una brocheta ancha y plana, y debe su nombre a la ciudad. Así se suele pedir:
+Tras cruzar la meta, lo obligado es pedir un Adana kebabı. Se trata de un kebab de cordero picado a mano y prensado sobre una brocheta ancha y plana, y debe su nombre a la ciudad. Algunas cosas que conviene saber antes de pedir:
 
 - **Pídalo acılı o acısız.** Es decir, picante o suave. En Adana, si no se dice nada, viene picante.
 - **Primero llegan los platillos de acompañamiento.** Lo normal es cebolla con zumaque, perejil, pimientos y tomates asados, además de un montón de finas láminas de lavaş.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-bnz-auckland-diwali-festival
-srcHash: '59ef751eb69c'
+srcHash: '3e4cec930845'
 title: 'BNZ Auckland Diwali Festival: fechas, entradas y recinto (Auckland)'
 description: Las fechas anunciadas del BNZ Auckland Diwali Festival eran del 31 de octubre al 1 de noviembre de 2026. El recinto abarcaba la plaza Aotea (Aotea Square) y Queen Street, en Auckland, y la entrada era gratuita.
 quickAnswer: Las fechas anunciadas del BNZ Auckland Diwali Festival eran del 31 de octubre al 1 de noviembre de 2026. El festival ocupaba la plaza Aotea (Aotea Square) y Queen Street, en pleno centro de Auckland. Como era gratuito, no hacían falta entradas. El programa anunciaba para ese fin de semana en el centro urbano puestos de comida india, actuaciones en el escenario y fuegos artificiales.

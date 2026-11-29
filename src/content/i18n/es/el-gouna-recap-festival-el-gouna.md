@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: el-gouna-recap-festival-el-gouna
-srcHash: 'db6cc7535f79'
+srcHash: 'fe2bead5c742'
 title: 'Recap Festival El Gouna: fechas, entradas y recintos (El Gouna)'
 description: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027.
 quickAnswer: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027. Más de 30 artistas actúan entre el Gouna Concert Hall y los espacios de playa de la localidad. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Hurghada, a una media hora en coche hacia el sur, y se queda las cinco noches para no perderse la Nochevieja.
@@ -53,7 +53,7 @@ Los ciudadanos de muchos países pueden obtener el visado egipcio a la llegada o
 
 El invierno en el mar Rojo es suave, pero no es pleno verano. A finales de diciembre, las máximas diurnas suelen rondar los 20-23 °C, con aire seco y sol constante. Al anochecer la temperatura baja de forma notable, y a las 2 de la madrugada un escenario de playa puede resultar frío, sobre todo cuando arrecia el viento.
 
-Para la mayoría, el mar sigue invitando al baño, aunque el agua está más fresca que en verano. Oscurece pronto, hacia las 17:00. Quedan así largas veladas para el programa y mañanas tranquilas junto a la laguna.
+Para la mayoría, el mar sigue invitando al baño, aunque el agua está más fresca que en verano. A finales de diciembre oscurece pronto. Quedan así largas veladas para el programa y mañanas tranquilas junto a la laguna.
 
 ## Entre escenarios pasada la medianoche
 

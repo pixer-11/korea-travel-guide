@@ -252,11 +252,11 @@
   "at": "2026-08-15T06:32:55.193Z"
  },
  "es/alishan-fenqihu-old-street": {
-  "hash": "f382ffdb0bca",
+  "hash": "088c28bf5cb0",
   "score": 1,
   "registerBreak": false,
-  "worst": "así que una visita en día laboral elimina casi toda la incertidumbre.",
-  "at": "2026-08-15T06:32:54.656Z"
+  "worst": "La calle funciona todos los días de 8:00 a 18:00, así que no existe ningún resquicio",
+  "at": "2026-11-29T07:55:29.339Z"
  },
  "es/amalfi-coast-amalfi-coast": {
   "hash": "e9d00615af21",
@@ -273,11 +273,11 @@
   "at": "2026-08-15T03:14:05.281Z"
  },
  "es/amalfi-coast-valle-delle-ferriere": {
-  "hash": "3014b660707f",
+  "hash": "2ad81a05222f",
   "score": 1,
   "registerBreak": false,
-  "worst": "Sal tem",
-  "at": "2026-08-15T03:13:54.313Z"
+  "worst": "así que esto no es un paseo en sandalias: las zapatillas de trail running o de senderismo marcan una diferencia real aqu",
+  "at": "2026-11-29T07:55:30.251Z"
  },
  "es/amalfi-coast-villa-rufolo": {
   "hash": "ed4c0867dd67",
@@ -7679,11 +7679,11 @@
   "at": "2026-08-15T02:44:09.235Z"
  },
  "ja/alishan-fenqihu-old-street": {
-  "hash": "b89b67c396cc",
+  "hash": "9b9bc13c1c1b",
   "score": 1,
   "registerBreak": false,
-  "worst": "列車は町が見える前に速度を落とします——杉林を長くカーブしながら進み、やがて霧の中から木造のプラットフォームが現れるのです。",
-  "at": "2026-08-15T02:44:10.278Z"
+  "worst": "もともとこれは、列車の合間に時間の余裕がある鉄道の乗務員たちのために、ゆっくり味わうよう作られた食事なのですから。",
+  "at": "2026-11-29T07:55:32.621Z"
  },
  "ja/amalfi-coast-positano": {
   "hash": "92c4f82277d5",
@@ -7693,11 +7693,11 @@
   "at": "2026-08-15T02:44:27.953Z"
  },
  "ja/amalfi-coast-valle-delle-ferriere": {
-  "hash": "359192c1aa25",
+  "hash": "571454ccec19",
   "score": 1,
   "registerBreak": false,
-  "worst": "最も希少なシダが自生する、立ち入り制限のある上部のコアゾーンまで行きたい場合は、通常...",
-  "at": "2026-08-15T02:44:12.172Z"
+  "worst": "産業遺跡とジャングルが奇妙に、しかし味わい深く同居する光景です。",
+  "at": "2026-11-29T07:55:33.915Z"
  },
  "ja/amalfi-coast-villa-rufolo": {
   "hash": "effcf2f0faba",
@@ -14889,11 +14889,11 @@
   "at": "2026-09-14T08:02:57.060Z"
  },
  "ko/alishan-fenqihu-old-street": {
-  "hash": "037b6632a66d",
+  "hash": "2dccd9122e06",
   "score": 1,
   "registerBreak": false,
-  "worst": "평일에는 전반적으로 훨씬 여유로워, 평일 방문이라면 거의 고민할 필요가 없습니다.",
-  "at": "2026-11-09T08:14:58.556Z"
+  "worst": "상인들은 중국어를 못하는 외국인 손님에게 익숙해서 오히려 줄이 더 빨리 줄어듭니다",
+  "at": "2026-11-29T07:55:38.336Z"
  },
  "ko/amalfi-coast-amalfi-coast": {
   "hash": "d5c81876faef",
@@ -14910,11 +14910,11 @@
   "at": "2026-09-14T08:02:54.630Z"
  },
  "ko/amalfi-coast-valle-delle-ferriere": {
-  "hash": "628bdfcc6e10",
+  "hash": "0eb48e62214a",
   "score": 1,
   "registerBreak": false,
   "worst": "이는 관광객다운 허세가 아니라 이 트레일에서 흔히 지켜지는 예의입니다.",
-  "at": "2026-11-23T07:44:03.157Z"
+  "at": "2026-11-29T07:55:39.518Z"
  },
  "ko/amalfi-coast-villa-rufolo": {
   "hash": "2a8e8f4bc3a3",
@@ -22071,11 +22071,11 @@
   "at": "2026-08-15T03:41:29.240Z"
  },
  "zh/alishan-fenqihu-old-street": {
-  "hash": "8411a3f4b8df",
+  "hash": "38dff91ffb4f",
   "score": 1,
   "registerBreak": false,
-  "worst": "游客最容易犯的错误，就是把这里当成一个十五分钟的拍照打卡点。",
-  "at": "2026-08-15T09:12:10.648Z"
+  "worst": "老街每天早上8点开到晚上6点，天天如此，没有什么早晚的空档可钻。",
+  "at": "2026-11-29T07:55:46.039Z"
  },
  "zh/amalfi-coast-amalfi-coast": {
   "hash": "eb505b6d0c4a",
@@ -22092,11 +22092,11 @@
   "at": "2026-08-15T03:41:35.941Z"
  },
  "zh/amalfi-coast-valle-delle-ferriere": {
-  "hash": "0ddb088d0f7f",
+  "hash": "f1a012b3f907",
   "score": 1,
   "registerBreak": false,
-  "worst": "这是一种奇特而富有氛围感的组合——工业考古遗迹与丛林交织在一起:正是这种微气候带来的湿度...",
-  "at": "2026-08-15T03:41:38.474Z"
+  "worst": "这是一种奇特而富有氛围感的组合——工业考古遗迹与丛林交织在一起：正是这种微气候带来的湿度",
+  "at": "2026-11-29T07:55:47.158Z"
  },
  "zh/amalfi-coast-villa-rufolo": {
   "hash": "93c1fb90706f",
@@ -34467,13 +34467,6 @@
   "worst": "다만 화요일부터 목요일까지는 오후 6시에 문을 닫기 때문에, 이 시간대는 오후 8시까지 문을 여는 금요일에만 해당됩니다.",
   "at": "2026-10-12T10:43:47.558Z"
  },
- "ko/istanbul-ittf-world-youth-championships-table-tennis": {
-  "hash": "7d1594b0f566",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "서브하는 선수의 시선 뒤쪽에서 움직이면 집중을 방해합니다.",
-  "at": "2026-10-12T10:43:48.596Z"
- },
  "ko/istanbul-gulhane-park": {
   "hash": "f4085fdca013",
   "score": 1,
@@ -40348,11 +40341,11 @@
   "at": "2026-11-16T07:46:39.481Z"
  },
  "ko/adana-adana-half-marathon-17-adana-yar-maratonu": {
-  "hash": "7d362561f30a",
+  "hash": "a50e6aeec328",
   "score": 1,
   "registerBreak": false,
-  "worst": "호숫가 산책로를 따라 회복 걷기를 하기 좋습니다.",
-  "at": "2026-11-16T07:46:39.537Z"
+  "worst": "대회 주말은 그 문화에 끼어 볼 좋은 핑계입니다.",
+  "at": "2026-11-29T07:55:37.254Z"
  },
  "ko/abu-dhabi-mubadala-abu-dhabi-open-wta": {
   "hash": "e09349ccebde",
@@ -42488,5 +42481,26 @@
   "registerBreak": false,
   "worst": "去过以往迪拜演出的歌迷通常会为入口处的安检留足时间。",
   "at": "2026-11-28T16:25:20.450Z"
+ },
+ "es/adana-adana-half-marathon-17-adana-yar-maratonu": {
+  "hash": "320ce43ed70d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Con un cortavientos ligero en la bolsa se cubre casi cualquier imprevisto de la mañana.",
+  "at": "2026-11-29T07:55:28.447Z"
+ },
+ "ja/adana-adana-half-marathon-17-adana-yar-maratonu": {
+  "hash": "b105e993fe08",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "こうした地形のせいで夏は熱と湿気がこもるので、ロードレースが成り立つのは涼しい季節に限られます。",
+  "at": "2026-11-29T07:55:31.455Z"
+ },
+ "zh/adana-adana-half-marathon-17-adana-yar-maratonu": {
+  "hash": "0ba6228b7d0b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这样的地形把夏天的热气和湿气都困在了城里，所以想在这里办公路赛，只能放在凉爽的月份。",
+  "at": "2026-11-29T07:55:40.520Z"
  }
 }

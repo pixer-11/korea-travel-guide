@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-isu-grand-prix-of-figure-skating-final
-srcHash: 'fc785dae4fed'
+srcHash: '4f2b1e76822c'
 title: 'Final del Grand Prix de Patinaje Artístico de la ISU: fechas, entradas y sede (Pekín)'
 description: Las fechas de la Final del Grand Prix de Patinaje Artístico de la ISU de 2026 son del 10 al 13 de diciembre, en Pekín (China). Durante esos cuatro días compiten los mejores patinadores del circuito Grand Prix de la temporada.
 quickAnswer: Las fechas de la Final del Grand Prix de Patinaje Artístico de la ISU de 2026 son del 10 al 13 de diciembre, en Pekín (China). Durante esos cuatro días compiten los mejores patinadores del circuito Grand Prix de la temporada. El organizador es la Unión Internacional de Patinaje (ISU), y en su web oficial figura la información sobre la sede y las entradas. Conviene ir preparado para el frío seco de diciembre en Pekín y para pasar bastante tiempo en el metro.
@@ -57,7 +57,7 @@ Para cruzar la ciudad, lo más práctico es el metro de Pekín, que es barato y 
 - **DiDi**, para pedir coche tras las sesiones nocturnas, cuando en la estación más cercana se forman largas colas
 - **Ropa por capas y bálsamo labial**, ya que la calefacción interior y el aire seco de la calle agrietan la piel enseguida
 
-Es frecuente alojarse cerca de una línea de metro con conexión directa a la sede. La larga pausa entre sesiones se aprovecha fácilmente para comer en algún restaurante cercano de olla caliente (hot pot) o de pato laqueado.
+Es frecuente alojarse cerca de una línea de metro con conexión directa a la sede. La larga pausa entre sesiones se aprovecha fácilmente para comer algo típico de la zona cerca del pabellón.
 
 ## Normas de cortesía junto a la pista
 

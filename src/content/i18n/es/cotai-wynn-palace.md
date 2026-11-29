@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-wynn-palace
-srcHash: 'c0d361fd2c28'
+srcHash: '8202c204558e'
 title: 'Wynn Palace: guía de viaje de Cotai (4.6★)'
 description: El Wynn Palace es un complejo hotelero con casino situado en la Avenida da Nave Desportiva, en Cotai (Macao). Cuenta con 4.6★ (9,207 reseñas). Le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: El Wynn Palace es un complejo hotelero con casino situado en la Avenida da Nave Desportiva, en Cotai (Macao). La visita típica incluye el trayecto gratuito en la góndola SkyCab sobre el Performance Lake, el espectáculo de fuentes, los arreglos florales del vestíbulo y una cena en alguno de sus restaurantes. Como abre las 24 horas, conviene organizarse en función de los espectáculos nocturnos de las fuentes y reservar entre dos y tres horas.
@@ -49,7 +49,7 @@ Las puertas permanecen abiertas las 24 horas, todos los días, de modo que las f
 - **Edad mínima:** para acceder a la sala de juego hay que tener 21 años. El personal de seguridad pide la identificación, así que lleve el pasaporte.
 - **Fotografías:** no apunte con la cámara a las mesas de juego. En el vestíbulo y junto al lago sí se pueden hacer fotos.
 - **Vestimenta:** el estilo informal elegante sirve para cualquier espacio. Es probable que en la entrada del casino no dejen pasar a quien lleve ropa de playa, ni a los hombres con camiseta sin mangas.
-- **Dinero:** en las mesas se juega con dólares de Hong Kong, que además se aceptan en la mayoría de los establecimientos. En restaurantes y tiendas se puede pagar con tarjeta.
+- **Dinero:** en las mesas se aceptan tanto patacas de Macao como dólares de Hong Kong, que además se aceptan en la mayoría de los establecimientos. En restaurantes y tiendas se puede pagar con tarjeta.
 - **Propinas:** los restaurantes suelen incluir un cargo por servicio, así que revise la cuenta antes de dejar algo más.
 
 Dada su popularidad, el complejo registra las mayores aglomeraciones las noches de fin de semana y durante los festivos chinos. Esas noches son las primeras en llenarse tanto las colas del SkyCab como las reservas de los restaurantes. Si viene entre semana, o se acerca al lago de día, podrá contemplar los arreglos florales con mucha menos gente en sus fotos.

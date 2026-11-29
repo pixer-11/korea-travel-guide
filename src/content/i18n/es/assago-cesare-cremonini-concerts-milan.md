@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: assago-cesare-cremonini-concerts-milan
-srcHash: 'bea0b6cdf7d4'
+srcHash: '4dfa4906ad48'
 title: 'Conciertos de Cesare Cremonini en Milán: fechas, entradas y recinto (Assago)'
 description: 'Los conciertos de Cesare Cremonini en Milán son en el Unipol Forum de Assago, al suroeste de la ciudad, durante varias noches seguidas: las fechas van del 15 al 19 de diciembre de 2026.'
 quickAnswer: Los conciertos de Cesare Cremonini en Milán son en el Unipol Forum de Assago, una localidad situada justo al suroeste de Milán. Se trata de varias noches seguidas, con fechas del 15 al 19 de diciembre de 2026. El pabellón está a pocos minutos a pie de la estación Assago Milanofiori Forum, en la línea verde M2 del metro, y la mayoría del público va y vuelve por esa vía. Las fechas y los enlaces de venta de entradas figuran en los canales oficiales de Cremonini y en el calendario de eventos del Unipol Forum.
@@ -92,6 +92,6 @@ A mediados de diciembre, Milán está en plena temporada navideña. De día la c
 
 - En la **Piazza del Duomo** se alza un gran árbol de Navidad, a poca distancia a pie de la Galleria Vittorio Emanuele II.
 - Los canales del **Navigli** están flanqueados de bares junto al agua y son un punto de encuentro habitual antes del concierto.
-- **Sant'Ambrogio**, en la línea verde, queda cerca de la basílica del mismo nombre. Su tradicional mercado navideño, el Oh Bej! Oh Bej!, suele celebrarse a principios de diciembre, por lo que es posible que ya haya terminado antes de las fechas de estos conciertos.
+- **Sant'Ambrogio**, en la línea verde, queda cerca de la basílica del mismo nombre. Su tradicional mercado navideño, el Oh Bej! Oh Bej!, suele celebrarse a principios de diciembre, antes de que comiencen estos conciertos.
 
 Las fechas y los enlaces de venta de entradas de esta serie figuran en los canales oficiales de Cremonini y en el calendario de eventos del Unipol Forum. Todo lo demás, desde el ramal de la M2 hasta la larga caminata de salida, funciona igual en cada una de estas noches de diciembre.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-kunsthofpassage-dresden
-srcHash: '5b80e61e2183'
+srcHash: 'bf9f85a8f51d'
 title: 'Kunsthofpassage: guía de viaje de Dresde (4.6★)'
 description: En la Äußere Neustadt de Dresde, entre Görlitzer Straße y Alaunstraße, la Kunsthofpassage encadena cinco patios temáticos diseñados por artistas. Tiene una valoración de 4.6★ (7,781 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la Äußere Neustadt de Dresde, entre Görlitzer Straße y Alaunstraße, se suceden los cinco patios temáticos de la Kunsthofpassage, todos ellos diseñados por artistas. Recorrerlos no cuesta nada y las puertas permanecen abiertas desde primera hora de la mañana hasta bien entrada la noche. Entre semana, el mejor momento para encontrarlos tranquilos va de las 7am a las 10am. El fin de semana conviene evitar la franja de 12pm–11pm y llegar justo cuando abren, a las 8am.
@@ -26,7 +26,7 @@ Es el Hof der Elemente, el Patio de los Elementos. Cuando llueve, el agua recorr
 
 ## Cinco patios, cinco ideas
 
-Cada patio se encargó a artistas distintos, con un tema propio para cada uno. El conjunto se inauguró por fases hacia el cambio de milenio. Lo que aquí le espera no es un museo, sino enlucidos pintados, mosaicos y trabajos en metal.
+Cada patio se encargó a artistas distintos, con un tema propio para cada uno. Lo que aquí le espera no es un museo, sino enlucidos pintados, mosaicos y trabajos en metal.
 
 - **Hof der Elemente** (Elementos): además de la pared de canalones que canta, tiene una fachada de paneles metálicos inclinados en los que se refleja la luz.
 - **Hof der Fabelwesen** (Criaturas fabulosas): por su fachada turquesa trepan seres de azulejo y figuras de mosaico.

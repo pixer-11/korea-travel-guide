@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-guns-n-roses-india-tour
-srcHash: 'dd8858edf089'
+srcHash: '618746b91a2c'
 title: 'Gira de Guns N'' Roses por la India: fechas, entradas y recinto (Bengaluru)'
 description: El concierto de Guns N' Roses en Bengaluru estaba previsto para el sábado 14 de noviembre de 2026 en el NICE Grounds. Era una de las dos ciudades indias de la segunda gira del grupo por el país.
 quickAnswer: Dentro de su gira por la India, Guns N' Roses tenía fecha en Bengaluru el sábado 14 de noviembre de 2026, en el NICE Grounds. Era una de las dos ciudades indias incluidas en la segunda visita del grupo al país. El recinto se encuentra en el noroeste de la ciudad, junto a Tumkur Road, y tanto la ida como la vuelta desde el centro de Bengaluru suponen un trayecto largo.
@@ -22,7 +22,7 @@ faq:
 
 La fecha ya traía su propio guiño. Guns N' Roses tenía programado su concierto de Bengaluru para el sábado 14 de noviembre de 2026, dentro de una gira de dos ciudades. Era la segunda vez que el grupo actuaba en la India. Al caer en noviembre, existía la posibilidad de que una explanada entera cantara «November Rain» precisamente en el mes que da título a la canción.
 
-Desde 2016, la formación en gira gira en torno al núcleo reunido por Axl Rose, Slash y Duff McKagan. En las últimas giras, los conciertos han durado a menudo cerca de tres horas, mucho tiempo para pasarlo de pie en un recinto al aire libre.
+Desde 2016, la formación en gira gira en torno al núcleo reunido por Axl Rose, Slash y Duff McKagan. Sus conciertos suelen alargarse, y eso supone mucho tiempo para pasarlo de pie en un recinto al aire libre.
 
 Para este concierto no se anunció repertorio, telonero ni horario de actuación.
 

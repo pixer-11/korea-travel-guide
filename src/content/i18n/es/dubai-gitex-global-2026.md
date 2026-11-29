@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-gitex-global-2026
-srcHash: '4e3238dac389'
+srcHash: '9b3df218d8a3'
 title: 'GITEX Global 2026: fechas, entradas y sede (Dubái)'
 description: Las fechas de GITEX Global 2026, una de las mayores exposiciones de tecnología e innovación del mundo, son del lunes 7 al viernes 11 de diciembre de 2026, en Dubái.
 quickAnswer: Las fechas de GITEX Global 2026 son del lunes 7 al viernes 11 de diciembre de 2026, en Dubái. Se trata de una de las mayores exposiciones de tecnología e innovación del mundo. La organiza el Dubai World Trade Centre, que publica en el sitio oficial de GITEX Global la sede, el plano de los pabellones y las distintas categorías de entrada. La mayoría de los visitantes llega en la Línea Roja del Metro de Dubái, que da servicio a los dos grandes recintos feriales de la ciudad.
@@ -31,7 +31,7 @@ GITEX está organizada por el Dubai World Trade Centre, que publica en el sitio 
 Los dos grandes recintos feriales de Dubái se encuentran en la Línea Roja del metro:
 
 - **Dubai World Trade Centre:** estación World Trade Centre, desde la que una pasarela cubierta conduce al complejo.
-- **Dubai Exhibition Centre, Expo City Dubai:** estación Expo 2020, final del ramal sur de la Línea Roja.
+- **Dubai Exhibition Centre, Expo City Dubai:** estación Expo 2020.
 
 Ante las puertas principales hay colas de taxis y de vehículos de plataformas de transporte, pero en las horas punta de las grandes ferias Sheikh Zayed Road se colapsa. Por eso muchos delegados optan por el metro. La tarjeta Nol sirve para el metro, los autobuses y el tranvía.
 

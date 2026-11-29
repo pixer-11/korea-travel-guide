@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: da-nang-da-nang-new-year-countdown-da-nang-concert
-srcHash: '968b416417b7'
+srcHash: 'fdf1e09532a5'
 title: 岘港跨年倒数暨岘港演唱会：日期、门票与场地（岘港）
 description: 岘港跨年倒数暨岘港演唱会日程为2026年12月30日至2027年1月3日，地点在岘港市中心的白藤步行街和龙桥一带。
 quickAnswer: 岘港跨年倒数暨岘港演唱会日程为2026年12月30日至2027年1月3日，地点在岘港市中心的白藤步行街（Bach Dang）和龙桥（Dragon Bridge）一带。跨年倒数活动安排在12月31日，岘港演唱会则在2027年1月1日举行。购票规则和演出阵容均由主办方在其官方渠道发布。

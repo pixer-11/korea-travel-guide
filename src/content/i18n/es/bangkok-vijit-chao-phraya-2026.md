@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-vijit-chao-phraya-2026
-srcHash: 'eb0f09253cc1'
+srcHash: '487d640ff24c'
 title: 'VIJIT CHAO PHRAYA 2026: fechas, entradas y ubicación (Bangkok)'
 description: Del 13 de noviembre al 13 de diciembre de 2026, el festival de luz y sonido VIJIT CHAO PHRAYA ilumina los monumentos que bordean el río Chao Phraya, en Bangkok.
 quickAnswer: Del 13 de noviembre al 13 de diciembre de 2026, el festival de luz y sonido VIJIT CHAO PHRAYA llena de iluminaciones los monumentos que se alzan a orillas del río Chao Phraya, en Bangkok. El espectáculo comienza al caer la noche. Puede contemplarse desde parques ribereños, muelles y embarcaciones en el tramo comprendido entre el puente Rama VIII y la zona de Sathorn. Las fechas, el mapa de los puntos iluminados y las posibles travesías en barco de pago se publican en los canales oficiales del festival.
@@ -22,7 +22,7 @@ faq:
 
 La avenida más ancha de Bangkok es de agua. Del 13 de noviembre al 13 de diciembre de 2026, el río Chao Phraya se convierte en el escenario de VIJIT CHAO PHRAYA, un festival de luz y sonido. Al caer la noche, los muros de los templos, los puentes y los edificios ribereños se cubren de iluminaciones.
 
-Su nombre tailandés, วิจิตรเจ้าพระยา, viene a significar «el esplendor del Chao Phraya». Las ediciones anteriores corrieron a cargo de la Autoridad de Turismo de Tailandia, en colaboración con el ayuntamiento y con socios privados. Todas se centraron en el tramo central del río, que va desde el puente Rama VIII, al norte, hasta más allá de Sathorn. El mapa de los puntos iluminados en 2026 se publica en los canales oficiales de la organización.
+Su nombre tailandés, Vijit Chao Phraya, viene a significar «el esplendor del Chao Phraya». Las ediciones anteriores corrieron a cargo de la Autoridad de Turismo de Tailandia, en colaboración con el ayuntamiento y con socios privados. Todas se centraron en el tramo central del río, que va desde el puente Rama VIII, al norte, hasta más allá de Sathorn. El mapa de los puntos iluminados en 2026 se publica en los canales oficiales de la organización.
 
 ## Dónde se posa la luz
 

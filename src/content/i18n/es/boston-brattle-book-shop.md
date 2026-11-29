@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: boston-brattle-book-shop
-srcHash: 'f2bd85b7b2e4'
+srcHash: '17928d752c90'
 title: 'Brattle Book Shop: guía de viaje de Boston (4.7★)'
 description: En el número 9 de West St, en pleno Downtown Crossing de Boston, la Brattle Book Shop reúne en tres plantas libros usados y ejemplares raros, a pocos minutos a pie de las estaciones de metro Downtown Crossing y Park Street. Con una valoración de 4.7★ (1,598 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En el número 9 de West St, en el barrio de Downtown Crossing, la Brattle Book Shop ocupa tres plantas dedicadas al libro usado y raro. Se llega en pocos minutos a pie desde las estaciones de metro (el «T») Downtown Crossing y Park Street. Actualmente abre de lunes a sábado de 9am a 5:30pm y cierra los domingos. Como los sábados suele haber mucha gente entre las 10am y las 5pm, conviene ir entre semana o llegar el sábado a las 9am para recorrer las estanterías con más calma.
+quickAnswer: En el número 9 de West St, en el barrio de Downtown Crossing, la Brattle Book Shop ocupa tres plantas dedicadas al libro usado y raro. Se llega en pocos minutos a pie desde las estaciones de metro (el «T») Downtown Crossing y Park Street. Actualmente abre de lunes a sábado de 9am a 5:30pm y cierra los domingos. Como los sábados suele haber mucha gente desde media mañana hasta bien entrada la tarde, conviene ir entre semana o llegar el sábado a las 9am para recorrer las estanterías con más calma.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Brattle Book Shop?
-    a: Si puede, evite los sábados entre las 10am y las 5pm, que es cuando suele haber más afluencia. Lo mejor es ir entre semana o presentarse el sábado a las 9am, la hora de apertura actual. Los domingos permanece cerrada.
+    a: Si puede, evite los sábados desde media mañana hasta bien entrada la tarde, que es cuando suele haber más afluencia. Lo mejor es ir entre semana o presentarse el sábado a las 9am, la hora de apertura actual. Los domingos permanece cerrada.
   - q: ¿Cómo se llega a la Brattle Book Shop en transporte público?
     a: Tome la línea naranja o la roja hasta Downtown Crossing y camine por Washington Street hasta West Street. También puede bajarse en Park Street (líneas roja y verde), desde donde se llega en un corto paseo por Tremont Street.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -50,7 +50,7 @@ Desde el otro lado, la estación de Park Street (líneas roja y verde) está a u
 
 ## Cómo evitar las aglomeraciones del sábado
 
-El sábado es el día en que la Brattle se llena. La afluencia suele crecer entre las 10am y las 5pm, es decir, casi toda la jornada comercial. Como actualmente abre a las 9am, si llega a la hora de apertura dispondrá de una primera hora antes del momento de mayor afluencia del fin de semana, y además será de los primeros en echar un vistazo a los carros del exterior.
+El sábado es el día en que la Brattle se llena. La afluencia suele ir en aumento a lo largo de la media mañana y se mantiene elevada hasta bien entrada la tarde. Como actualmente abre a las 9am, si llega a la hora de apertura dispondrá de una primera hora antes del momento de mayor afluencia del fin de semana, y además será de los primeros en echar un vistazo a los carros del exterior.
 
 Tenga en cuenta que, por ahora, la Brattle cierra los domingos, algo que muchos visitantes de fin de semana descubren ante la puerta cerrada. Si su estancia en Boston cae de lunes a viernes, una visita entre semana le permitirá moverse con más soltura por los estrechos pasillos de arriba. Actualmente cierra a las 5:30pm todos los días que abre, así que no lo deje para última hora de la tarde.
 

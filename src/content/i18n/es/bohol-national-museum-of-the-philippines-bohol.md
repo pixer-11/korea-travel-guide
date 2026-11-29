@@ -1,70 +1,70 @@
 ---
 lang: es
 slug: bohol-national-museum-of-the-philippines-bohol
-srcHash: 'e5b1ec802765'
-title: 'Museo Nacional de Filipinas: guía de viaje de Bohol'
-description: 'El Museo Nacional de Filipinas – Bohol ocupa el antiguo edificio del Capitolio en Poblacion, ciudad de Tagbilaran, abierto todos los días de 9:00 a 18:00. 4.6★ (432 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Filipinas – Bohol ocupa el antiguo edificio del Capitolio en Poblacion, ciudad de Tagbilaran, y abre todos los días de 9:00 a 18:00. Es una parada compacta y bien curada que recorre la arqueología, la etnografía y el arte de Bohol; calcule una hora aproximadamente. Los fines de semana son más tranquilos entre las 9:00 y las 10:00 o entre las 13:00 y las 15:00, así que si puede, evite la avalancha de 15:00 a 17:00.
+srcHash: 'e3efba2cd71c'
+title: 'Museo Nacional de Filipinas en Bohol: guía de viaje'
+description: El Museo Nacional de Filipinas – Bohol ocupa el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran, y abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (432 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: El Museo Nacional de Filipinas – Bohol (National Museum of the Philippines – Bohol) tiene su sede en el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran, y abre todos los días de 9am a 6pm. Es un museo pequeño y muy bien concebido que recorre la arqueología, la etnografía y el arte de Bohol; con una hora aproximadamente basta para visitarlo. Los fines de semana, las franjas más tranquilas son de 9am a 10am y de 1pm a 3pm, así que, si puede, evite la aglomeración de 3 a 5pm.
 faq:
   - q: ¿Cuánto cuesta la entrada?
-    a: Las tarifas de entrada a los museos nacionales de Filipinas cambian de vez en cuando, así que conviene consultar el sitio web oficial del National Museum o preguntar en la entrada la tarifa vigente antes de ir.
-  - q: ¿Cuánto tiempo debería dedicar a la visita?
-    a: La mayoría de los visitantes termina cómodamente en una hora u hora y media, ya que se trata de un museo compacto y bien enfocado, no de uno inmenso.
+    a: Las tarifas de acceso a los museos nacionales de Filipinas cambian de vez en cuando. Antes de ir, consulte el precio vigente en la web oficial del Museo Nacional o pregunte en la entrada.
+  - q: ¿Cuánto tiempo conviene dedicar al museo?
+    a: La mayoría de los visitantes lo recorre con holgura en una hora o noventa minutos, pues se trata de un museo pequeño y bien enfocado, no de un recinto enorme.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los fines de semana, las franjas de 9:00 a 10:00 y de 13:00 a 15:00 son las más tranquilas según los patrones de afluencia previstos. Conviene evitar el horario de 15:00 a 17:00 los sábados y domingos, cuando la afluencia alcanza su punto máximo.
+    a: Según la afluencia habitual, los fines de semana las franjas más tranquilas son de 9am a 10am y de 1pm a 3pm. Procure evitar el horario de 3pm a 5pm del sábado y el domingo, cuando hay más gente.
   - q: ¿Abre todos los días?
-    a: Sí, abre todos los días de 9:00 a 18:00, incluidos los fines de semana, sin ningún día de cierre que deba tenerse en cuenta.
-  - q: ¿Qué hay cerca para combinar con otros atractivos?
-    a: Se encuentra en el centro de Tagbilaran, cerca de la Plaza Rizal, el Monumento a Dagohoy y el muelle de la ciudad, por lo que funciona bien como parada matutina antes de dirigirse al interior hacia las Chocolate Hills o el río Loboc.
+    a: Sí. Abre a diario de 9am a 6pm, fines de semana incluidos, y no tiene ningún día de cierre que deba tener en cuenta.
+  - q: ¿Qué hay cerca si quiero combinar la visita con otros lugares?
+    a: Está en el centro de Tagbilaran, cerca de la Plaza Rizal, del Monumento a Dagohoy y del muelle de la ciudad. Resulta una buena parada matinal antes de adentrarse en el interior para visitar las Colinas de Chocolate o el río Loboc.
 ---
 
-Antes de ver el cartel, ya se ha visto el edificio: un capitolio bajo de la época colonial, con columnas gruesas y una amplia escalinata, del tipo que antes gobernaba una provincia y que ahora, en cambio, guarda en silencio su historia. Se trata del Museo Nacional de Filipinas – Bohol, situado dentro del Old Capitol Complex, en la avenida Carlos P. Garcia, en el distrito de Poblacion de la ciudad de Tagbilaran.
+Antes que el cartel, lo primero que se distingue es el edificio: un capitolio de la época colonial, macizo, con gruesas columnas y una amplia escalinata. En otro tiempo desde aquí se gobernaba la provincia; hoy, en cambio, guarda en silencio su historia. Se trata del Museo Nacional de Filipinas – Bohol (National Museum of the Philippines – Bohol), situado dentro del Complejo del Antiguo Capitolio (Old Capitol Complex), en la avenida Carlos P. Garcia del distrito de Poblacion, en la ciudad de Tagbilaran.
 
 ## Por qué ir
 
-No es una institución nacional inmensa, sino un museo pequeño y enfocado, y en eso radica su fortaleza. Las salas recorren el pasado profundo de Bohol: hallazgos arqueológicos extraídos de yacimientos locales, exhibiciones antropológicas sobre los grupos étnicos de la isla y salas de arte y objetos que trazan cómo la provincia llegó a ser lo que es hoy.
+No espere una gran institución nacional de salas interminables. Es un museo pequeño y con un enfoque muy claro, y en eso reside precisamente su atractivo. Sus galerías conducen al visitante por el pasado más remoto de Bohol. Hay hallazgos arqueológicos procedentes de yacimientos locales y muestras antropológicas dedicadas a los grupos étnicos de la isla. Otras salas reúnen arte y objetos que explican cómo la provincia llegó a adquirir su aspecto y su carácter actuales.
 
-No hace falta media jornada para recorrerlo. Con una hora, o quizás hora y media si se leen todos los paneles, alcanza de sobra.
+No hace falta reservarle media jornada. Con una hora se ve bien, o con noventa minutos si quiere leer todos los paneles.
 
 ## Cómo llegar
 
-El museo está justo en el centro de Tagbilaran, en la esquina de la avenida CP Garcia y la calle J.S. Torralba, a poca distancia en triciclo o a pie desde la zona portuaria y la mayoría de los hoteles del centro. Si se llega en ferri desde Cebú, el muelle queda a solo unos minutos en triciclo.
+El museo se encuentra en pleno centro de Tagbilaran, en la esquina de la avenida CP Garcia con la calle J.S. Torralba. Desde la zona del puerto y desde la mayoría de los hoteles del centro se llega fácilmente en triciclo o con un breve paseo. Quienes lleguen en ferri desde Cebú tienen el muelle a pocos minutos en triciclo.
 
-La mayoría de los visitantes lo incluye como parada dentro de la ciudad de Tagbilaran, antes o después de dirigirse hacia los atractivos rurales de Bohol: las Chocolate Hills, el río Loboc o el santuario de tarsiers están un poco más adentro, tierra adentro.
+La mayoría de los visitantes lo incluye como parada en la ciudad de Tagbilaran antes o después de salir hacia los atractivos rurales de Bohol. Las Colinas de Chocolate (Chocolate Hills), el río Loboc y el santuario de tarseros quedan todos más hacia el interior, a cierta distancia en coche.
 
-## Qué ver dentro
+## Qué ver en el interior
 
-El propio edificio merece que uno se detenga a observarlo: techos altos, ventanas de concha capiz y pisos de madera restaurados que crujen al caminar. Las exhibiciones están organizadas por temas y no amontonadas en orden cronológico, de modo que se avanza de sala en sala sin necesidad de volver sobre los pasos.
+El propio edificio merece una visita pausada: techos altos, ventanas de concha capiz y suelos de madera restaurados que crujen al pisarlos. Las exposiciones se ordenan por temas y no se amontonan siguiendo una cronología, de modo que se pasa de una sala a otra sin necesidad de volver sobre los propios pasos.
 
-Vale la pena fijarse en:
+No se pierda lo siguiente:
 
-- Cerámica precolonial y objetos funerarios recuperados en yacimientos arqueológicos de Bohol
-- Exhibiciones sobre la comunidad boholana y los grupos étnicos visayas en general
-- Arte religioso y de la época colonial vinculado al periodo español de la provincia
-- Exhibiciones temporales rotativas, que cambian con frecuencia suficiente como para que una segunda visita depare algo nuevo
+- Cerámica precolonial y objetos funerarios recuperados en excavaciones de Bohol
+- Muestras dedicadas a la comunidad boholana y, en general, a los pueblos étnicos de las Bisayas
+- Arte religioso y colonial vinculado al periodo español de la provincia
+- Exposiciones temporales, que se renuevan con tanta frecuencia que en una segunda visita puede descubrir algo nuevo
 
-Los textos están en inglés y en filipino, y el ritmo se asemeja más al de un archivo provincial bien organizado que al de un museo de grandes multitudes: pasillos tranquilos y poco concurridos donde realmente se puede leer la información de las paredes.
+Las cartelas están en inglés y en filipino. Por su ritmo, el museo recuerda más a un archivo provincial bien organizado que a un gran museo de éxito masivo: sus pasillos son tranquilos y poco concurridos, y en ellos se pueden leer de verdad los textos de las paredes.
 
 ## Cuándo ir
 
-El museo abre todos los días de 9:00 a 18:00, así que no hay ningún día de cierre anticipado que deba planificarse, algo poco habitual y que se agradece.
+El museo abre todos los días de 9am a 6pm. Al no haber ningún día de cierre anticipado que tener en cuenta, algo poco habitual, se agradece la comodidad.
 
-Si se visita en fin de semana, conviene apuntar a las franjas de 9:00 a 10:00 o de 13:00 a 15:00, que según la afluencia habitual son las más tranquilas. Es mejor evitar llegar entre las 15:00 y las 17:00 los sábados o domingos, cuando el número de visitantes se acerca al máximo del día.
+Si lo visita en fin de semana, procure ir entre las 9am–10am o entre la 1pm–3pm, que según la previsión de afluencia son los tramos más tranquilos. Conviene evitar la franja de 3pm a 5pm del sábado o el domingo, cuando el número de visitantes sube hasta alcanzar el máximo del día.
 
-Las mañanas entre semana suelen ser una opción segura y sin agobios, si el itinerario lo permite.
+Si su itinerario lo permite, las mañanas de lunes a viernes suelen ser una apuesta segura para recorrerlo sin prisas.
 
 ## Cómo visitarlo como un local
 
-Sigue siendo una parada poco conocida dentro de la mayoría de los itinerarios por Bohol, lo que permite recorrerlo sin tener que disputarse el espacio frente a una vitrina.
+En la mayoría de las rutas por Bohol, esta parada sigue pasando bastante desapercibida, por lo que podrá recorrer el museo sin tener que abrirse paso entre la gente frente a las vitrinas.
 
-- **Pague en la entrada**: siga el procedimiento de registro que tenga establecido el personal y lleve billetes pequeños por si acaso.
-- **Vista con respeto**: es un edificio patrimonial de carácter gubernamental, no una playa, así que los pantalones cortos y las sandalias están bien, pero el traje de baño no es apropiado.
-- **Tómese su tiempo con la arquitectura de la planta baja**: muchos visitantes corren hacia las exhibiciones y pasan por alto los propios detalles restaurados del edificio.
-- **Pregunte al personal**: los encargados suelen indicar con gusto qué salas son nuevas o cuáles están rotando su contenido, ya que no todo está señalizado desde la entrada.
-- **Combínelo con un paseo por Poblacion**: los terrenos del antiguo capitolio y las calles cercanas de Tagbilaran ofrecen un complemento sencillo antes o después de la visita.
+- **Regístrese en la entrada**: siga el procedimiento de registro que indique el personal y lleve billetes pequeños por si acaso.
+- **Vista con respeto**: es un edificio público de valor patrimonial, no una playa. Los pantalones cortos y las chanclas se aceptan, pero el traje de baño no es apropiado.
+- **Tómese su tiempo con la arquitectura de la planta baja**: muchos visitantes van directos a las exposiciones y pasan por alto los detalles restaurados del propio edificio.
+- **Pregunte al personal**: los vigilantes suelen indicar con gusto qué galerías son nuevas o están en proceso de cambio, ya que desde la entrada no todo está señalizado.
+- **Combínelo con un paseo por la Poblacion**: los terrenos del antiguo capitolio que lo rodean y las calles cercanas de Tagbilaran son un complemento sencillo antes o después de la visita.
 
-El error que comete la mayoría de los viajeros es tratarlo como una parada apresurada entre el aeropuerto y las Chocolate Hills. Vale la pena dedicarle la hora que merece: en una provincia conocida sobre todo por sus paisajes de postal, aquí es donde realmente se entiende qué los formó.
+El error más común entre los viajeros es tomarlo como una parada fugaz entre el aeropuerto y las Colinas de Chocolate. Dedíquele la hora que merece: en una provincia famosa sobre todo por sus paisajes de postal, este es el lugar donde de verdad se descubre qué les dio forma.
 
 ## Qué visitar cerca
 
-Al terminar, la Plaza Rizal y el Monumento a Dagohoy de Tagbilaran quedan a poca distancia a pie, y el muelle está a un corto trayecto en triciclo si el siguiente destino son las playas de la isla de Panglao. La mayoría de los visitantes usa el museo como punto de partida de una media jornada matutina, antes de continuar hacia el interior, hacia las Chocolate Hills o el río Loboc, por la tarde.
+Al terminar, puede llegar a pie tanto a la Plaza Rizal de Tagbilaran como al Monumento a Dagohoy. Si su siguiente destino son las playas de la isla de Panglao, el puerto queda a un corto trayecto en triciclo. La mayoría de los visitantes aprovecha el museo como una breve parada matinal y, por la tarde, sigue hacia el interior en dirección a las Colinas de Chocolate o al río Loboc.

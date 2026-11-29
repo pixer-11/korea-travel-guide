@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-all-whites-v-india-international-friendly
-srcHash: '2389227b6d61'
+srcHash: '737fbea45d6b'
 title: 新西兰“全白队”对阵印度（国际友谊赛）：日期、门票与场地（基督城）
 description: 新西兰“全白队”与印度队的国际友谊赛，比赛日期为2026年11月15日，地点是基督城市中心新落成的带顶球场——One New Zealand体育场（Te Kaha）。
 quickAnswer: 新西兰“全白队”对阵印度的国际友谊赛日程为2026年11月15日（星期日），比赛场地是基督城市中心新建的带顶球场One New Zealand体育场（Te Kaha）。门票由新西兰足协和球场的票务合作方发售，开球时间、座位图和票价也由他们确定。

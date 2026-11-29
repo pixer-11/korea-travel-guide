@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-2026-un-climate-change-conference-cop31
-srcHash: '3944316a89c3'
+srcHash: '3ba9db3d7937'
 title: 'Conferencia de la ONU sobre el Cambio Climático de 2026 (COP31): fechas, entradas y sede en Antalya'
 description: Las fechas anunciadas para la COP31, la Conferencia de la ONU sobre el Cambio Climático de 2026, eran del 9 al 20 de noviembre de 2026. La sede era el Antalya Expo Center, en Antalya (Turquía), cerca del aeropuerto de la ciudad.
 quickAnswer: Las fechas anunciadas para la Conferencia de la ONU sobre el Cambio Climático de 2026 (COP31) eran del 9 al 20 de noviembre de 2026. La sede era el Antalya Expo Center, situado al este del centro de Antalya (Turquía) y próximo al aeropuerto. A una COP no se accede con entradas a la venta. La zona de negociación solo admitía a personas acreditadas por la secretaría de la ONU sobre el cambio climático (CMNUCC), como los delegados de las Partes, los observadores admitidos y los medios de comunicación.
@@ -50,7 +50,7 @@ Así se organizan los asistentes veteranos:
 - **Una botella rellenable y una batería externa forman parte del equipo básico.** Las sesiones plenarias se alargan a menudo más allá de la hora prevista, y los enchufes cercanos a los asientos son los primeros en ocuparse.
 - **La tarjeta se acepta casi en todas partes.** Comercios y restaurantes turcos la admiten de forma generalizada, aunque las cafeterías pequeñas y los minibuses *dolmuş* siguen prefiriendo el pago en liras turcas en efectivo.
 - **Las propinas son moderadas.** En los restaurantes lo habitual es redondear o dejar en torno al 5–10 %. En los mostradores de té *çay ocağı* basta con dejar unas monedas.
-- **Dos expresiones resuelven mucho.** *Teşekkürler* (gracias) y *Hesap, lütfen* (la cuenta, por favor) bastan para la mayoría de las veladas.
+- **Dos expresiones resuelven mucho.** *Teşekkürler* (gracias) y «la cuenta, por favor» bastan para la mayoría de las veladas.
 
 ## Noviembre en la Riviera turca
 

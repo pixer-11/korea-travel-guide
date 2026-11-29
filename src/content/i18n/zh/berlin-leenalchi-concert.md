@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-leenalchi-concert
-srcHash: '28172b476e34'
+srcHash: 'b524edeb49b8'
 title: 李捺致乐队（LEENALCHI）柏林演唱会：日期、门票与场地
 description: 李捺致乐队（LEENALCHI）柏林演唱会的日程为2026年11月15日，场地是十字山区（Kreuzberg）的Gretchen俱乐部。这家俱乐部由昔日的龙骑兵马厩改建而成，邻近地铁Mehringdamm站（U6、U7）。
 quickAnswer: 李捺致乐队（LEENALCHI）柏林演唱会的日程为2026年11月15日，场地是十字山区（Kreuzberg）的Gretchen俱乐部。这家俱乐部由昔日的龙骑兵马厩改建而成，邻近地铁Mehringdamm站（U6、U7）。李捺致乐队来自韩国，凭《虎下山》（Tiger is Coming）走红，擅长用贝斯和鼓来伴奏朝鲜王朝时期的盘索里唱腔。当晚的门票通过Gretchen的演出节目单和乐队自己的渠道发售。

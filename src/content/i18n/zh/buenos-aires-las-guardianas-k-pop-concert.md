@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-las-guardianas-k-pop-concert
-srcHash: '6f371604e93b'
+srcHash: '4a577e39a8f5'
 title: LAS GUARDIANAS K-POP演唱会布宜诺斯艾利斯站：日期、门票与场地
 description: LAS GUARDIANAS K-POP演唱会的演出日期为2026年12月21日（星期一），地点是布宜诺斯艾利斯市中心科连特斯大道上的大雷克斯剧院（Teatro Gran Rex）。
 quickAnswer: LAS GUARDIANAS K-POP演唱会的演出日期为2026年12月21日（星期一），地点是布宜诺斯艾利斯市中心科连特斯大道（Avenida Corrientes）上的大雷克斯剧院（Teatro Gran Rex）。这是一场K-pop致敬舞蹈秀，也是该演出首次登陆阿根廷。主办方在官网上发布购票链接。离剧院最近的地铁（Subte）站是B线的Carlos Pellegrini站。
@@ -52,7 +52,7 @@ faq:
 
 在科连特斯大道看戏之前先吃披萨，是这里的传统路数。位于Corrientes 1368的Güerrín按块出售厚实的模具披萨（*pizza al molde*）和洋葱奶酪披萨（*fugazzeta*）。很多人就站在门口柜台前吃，比等后面的座位快得多。另一家老字号是El Cuartito，在离大道一个街区远的Talcahuano街上。
 
-- **按块点单**：在Güerrín要先到收银台付款，再把小票交给柜台。
+- **按块点单**：如果开演前时间紧张，在Güerrín站在柜台前吃会更快。
 - **小费**：在有座位的餐厅，通常会留下约10%的现金小费，因为刷卡机不一定有添加小费的选项。
 - **晚餐时间**：本地人吃饭很晚。粉丝们往往开演前匆匆吃一块披萨，散场后再好好吃一顿晚饭。
 

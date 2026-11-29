@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: edinburgh-2026-scottish-open-snooker
-srcHash: '3c53f3bd72e2'
+srcHash: 'e313bdca3af0'
 title: '2026 스코티시 오픈 스누커: 일정, 티켓, 경기장 안내(에든버러)'
 description: 2026 스코티시 오픈 스누커는 홈 네이션스 시리즈의 하나인 벳빅터 스코티시 오픈이라는 이름으로 2026년 12월 14일부터 20일까지 에든버러 메도뱅크 스포츠 센터에서 열립니다.
 quickAnswer: 2026 스코티시 오픈 스누커는 홈 네이션스 시리즈의 하나인 벳빅터 스코티시 오픈이라는 이름으로 2026년 12월 14일부터 20일까지 에든버러 메도뱅크 스포츠 센터(Meadowbank Sports Centre)에서 열립니다. 세션별 일정과 티켓 구매 링크는 월드 스누커 투어(World Snooker Tour) 공식 사이트에 공개됩니다. 경기장은 에든버러 동쪽에 있으며, 프린세스 스트리트(Princes Street)에서 런던 로드(London Road)를 따라 버스로 잠깐이면 닿습니다.

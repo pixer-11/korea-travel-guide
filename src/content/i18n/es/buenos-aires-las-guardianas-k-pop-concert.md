@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-las-guardianas-k-pop-concert
-srcHash: '6f371604e93b'
+srcHash: '4a577e39a8f5'
 title: 'Concierto LAS GUARDIANAS K-POP en Buenos Aires: fechas, entradas y teatro'
 description: La fecha del concierto LAS GUARDIANAS K-POP es el lunes 21 de diciembre de 2026, en el Teatro Gran Rex de la avenida Corrientes, en pleno centro de Buenos Aires.
 quickAnswer: La fecha del concierto LAS GUARDIANAS K-POP es el lunes 21 de diciembre de 2026, en el Teatro Gran Rex de la avenida Corrientes, en pleno centro de Buenos Aires. Se trata de un espectáculo de homenaje al K-pop y de baile que se presenta por primera vez en Argentina. En su sitio oficial, el organizador publica los enlaces para comprar entradas. La estación de Subte más cercana es Carlos Pellegrini, de la Línea B.
@@ -52,7 +52,7 @@ En Buenos Aires, el 21 de diciembre coincide con el solsticio de verano. Las tar
 
 La tradición manda comer pizza antes de una noche de teatro en Corrientes. En Güerrín, en Corrientes 1368, sirven porciones de *pizza al molde* de masa alta y de *fugazzeta*. Mucha gente come de pie en el mostrador de la entrada, mucho más rápido que esperar mesa en el salón del fondo. La otra opción de larga trayectoria es El Cuartito, en Talcahuano, a una cuadra de la avenida.
 
-- **Pedir por porción:** en Güerrín primero se paga en la caja y después se entrega el ticket en el mostrador.
+- **Pedir por porción:** en Güerrín, comer de pie en el mostrador es la opción más rápida si se dispone de poco tiempo antes del espectáculo.
 - **Propina:** en los restaurantes con servicio de mesa lo habitual es dejar alrededor de un 10 % en efectivo, ya que los posnet no siempre permiten añadirla.
 - **Horario de la cena:** los porteños cenan tarde. Es frecuente que los fans coman una porción rápida antes del espectáculo y cenen con calma al terminar.
 

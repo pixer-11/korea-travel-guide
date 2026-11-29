@@ -14,16 +14,16 @@
    "hits": 80
   },
   "viewpoint": {
-   "attempts": 200,
-   "hits": 51
+   "attempts": 118,
+   "hits": 27
   },
   "art gallery": {
-   "attempts": 147,
+   "attempts": 156,
    "hits": 31
   },
   "night view": {
-   "attempts": 132,
-   "hits": 33
+   "attempts": 138,
+   "hits": 34
   },
   "waterfront": {
    "attempts": 64,
@@ -46,11 +46,11 @@
    "hits": 45
   },
   "bookshop": {
-   "attempts": 188,
-   "hits": 29
+   "attempts": 106,
+   "hits": 16
   },
   "seafood": {
-   "attempts": 99,
+   "attempts": 100,
    "hits": 4
   },
   "hidden gem": {
@@ -58,7 +58,7 @@
    "hits": 61
   },
   "breakfast": {
-   "attempts": 74,
+   "attempts": 75,
    "hits": 5
   },
   "trendy cafe": {
@@ -1408,7 +1408,11 @@
   "Luxor Museum": {
    "attempts": 1,
    "hits": 0
+  },
+  "Blue Hole": {
+   "attempts": 1,
+   "hits": 0
   }
  },
- "updated": "2026-11-28T07:44:49.075Z"
+ "updated": "2026-11-29T07:46:35.259Z"
 }

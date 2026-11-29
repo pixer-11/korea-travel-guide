@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-bless-restaurant
-srcHash: 'a1172fda12aa'
+srcHash: '47920281b16e'
 title: 柏林美食之选：BLESS Restaurant（4.8★）
 description: BLESS Restaurant 是柏林米特区 Hausvogteiplatz 广场上一家口碑很好的亚洲餐厅。出了地铁U2线 Hausvogteiplatz 站就到，步行去御林广场（Gendarmenmarkt）也只要几分钟。
 quickAnswer: BLESS Restaurant 是柏林米特区 Hausvogteiplatz 广场上一家口碑很好的亚洲餐厅。出了地铁U2线 Hausvogteiplatz 站就到，步行去御林广场（Gendarmenmarkt）也只要几分钟。工作日下午3点至5点客人最少。周末晚上7点至10点是最忙的时段，最好避开。想晚上来吃，建议提前订位。
@@ -56,7 +56,7 @@ faq:
 
 - **问问哪些菜适合分享**。不少亚洲餐厅习惯把菜端到桌子中间大家一起吃，服务员会告诉你几个人该点多少。
 - **怕辣或有过敏要早说**。德国的菜单通常会标注过敏原，但还是当面讲清楚为好。
-- **水不会自动送上**。在德国喝水得自己点，一般是瓶装的无气水（*still*）或气泡水（*mit Kohlensäure*）。
+- **水不会自动送上**。在德国喝水得自己点，一般是瓶装的无气水（*ohne Kohlensäure*）或气泡水（*mit Kohlensäure*）。
 
 ## 在米特区订位、付款与给小费
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cordoba-palacio-de-viana
-srcHash: 'fdb7b6208209'
+srcHash: '833b4ff3fa6b'
 title: 'Palacio de Viana: guía de viaje de Córdoba (4.5★)'
 description: En la plaza de Don Gome, dentro del barrio de Santa Marina y al norte de la Mezquita, se alza el Palacio de Viana, un palacio renacentista célebre por sus doce patios y su jardín formal. Con una valoración de 4.5★ (15,203 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la plaza de Don Gome, dentro del barrio cordobés de Santa Marina y al norte de la Mezquita, se encuentra el Palacio de Viana, un palacio renacentista famoso por sus doce patios y su jardín formal. Conviene reservar entre 1.5 y 2 horas para la visita. Los días laborables, el momento más tranquilo es de 10:00 a 11:00; el fin de semana, procure no llegar entre las 11:00 y las 15:00. Cierra los lunes y, por ahora, los domingos cierra a las 15:00.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palacio de Viana?
-    a: Entre semana suele haber menos gente de 10:00 a 11:00, nada más abrir. En fin de semana, la mejor opción es el sábado de 15:00 a 16:00. Las horas de mayor afluencia del fin de semana, que conviene evitar, son de 11:00 a 15:00 y de 17:00 a 18:00. Tenga en cuenta que actualmente el domingo cierra a las 15:00.
+    a: Entre semana suele haber menos gente de 10:00 a 11:00, nada más abrir. En fin de semana, la mejor opción es el sábado, aproximadamente de 15:00 a 17:00. Las horas de mayor afluencia del fin de semana, que conviene evitar, son de 11:00 a 15:00 y de 17:00 a 18:00. Tenga en cuenta que actualmente el domingo cierra a las 15:00.
   - q: ¿Abre el Palacio de Viana los lunes?
     a: 'No: por ahora los lunes permanece cerrado. De martes a sábado abre de 10:00 a 19:00, y el domingo, de 10:00 a 15:00. Como el horario varía a lo largo del año, sobre todo en verano, consulte la web oficial antes de ir.'
   - q: ¿Cuánto tiempo se necesita para visitar el Palacio de Viana?
@@ -53,7 +53,7 @@ Algunos consejos prácticos:
 
 El palacio recibe mucho público, sobre todo en fin de semana. El momento más tranquilo es de 10:00 a 11:00 entre semana, justo a la hora de apertura: antes de que lleguen los grupos, tendrá los patios prácticamente para usted.
 
-En fin de semana, procure no ir entre las 11:00 y las 15:00 ni entre las 17:00 y las 18:00, cuando los patios se llenan y hacer fotos resulta más complicado. El sábado, la franja más tranquila es de 15:00 a 16:00. El domingo no sirve, porque actualmente el palacio cierra a las 15:00.
+En fin de semana, procure no ir entre las 11:00 y las 15:00 ni entre las 17:00 y las 18:00, cuando los patios se llenan y hacer fotos resulta más complicado. El sábado, la franja más tranquila queda entre esos dos periodos de mayor afluencia, aproximadamente de 15:00 a 17:00. El domingo no sirve, porque actualmente el palacio cierra a las 15:00.
 
 Por ahora abre de martes a sábado de 10:00 a 19:00 y el domingo de 10:00 a 15:00; los lunes cierra. Como ocurre con muchos monumentos andaluces, el horario cambia a lo largo del año, sobre todo en los meses más calurosos del verano. En la web oficial encontrará el horario del mes en curso.
 

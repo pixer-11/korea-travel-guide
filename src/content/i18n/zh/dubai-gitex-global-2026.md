@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-gitex-global-2026
-srcHash: '4e3238dac389'
+srcHash: '9b3df218d8a3'
 title: 2026年GITEX Global：日期、门票与场馆（迪拜）
 description: 2026年GITEX Global在迪拜举办，日程为2026年12月7日至11日（周一至周五）。这是全球规模最大的科技与创新展会之一。
 quickAnswer: 2026年GITEX Global在迪拜举办，日程为2026年12月7日至11日（周一至周五），是全球规模最大的科技与创新展会之一。主办方为迪拜世界贸易中心（Dubai World Trade Centre），场馆、展厅地图和各档门票信息均发布在GITEX Global官网上。迪拜两大展览场地都有迪拜地铁红线经过，大多数观众乘地铁前往。
@@ -31,7 +31,7 @@ GITEX由迪拜世界贸易中心主办，场馆、展厅地图和购票链接都
 迪拜两大展览场地都在地铁红线沿线：
 
 - **迪拜世界贸易中心（Dubai World Trade Centre）**：在世界贸易中心站（World Trade Centre）下车，有带顶棚的步道直通场馆。
-- **迪拜世博城迪拜展览中心（Dubai Exhibition Centre, Expo City Dubai）**：在2020世博会站（Expo 2020）下车，该站是红线南端支线的终点站。
+- **迪拜世博城迪拜展览中心（Dubai Exhibition Centre, Expo City Dubai）**：在2020世博会站（Expo 2020）下车。
 
 主入口外有出租车和网约车排队候客，但大型展会期间，谢赫扎耶德路在高峰时段会严重拥堵，所以很多参会代表选择乘地铁。一张Nol卡就能搭乘地铁、公交和有轨电车。
 

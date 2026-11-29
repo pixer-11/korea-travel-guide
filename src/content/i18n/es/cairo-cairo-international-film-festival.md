@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-international-film-festival
-srcHash: '71bd4b3d7a83'
+srcHash: '08f609e51ebc'
 title: 'Festival Internacional de Cine de El Cairo: fechas, entradas y sede (El Cairo)'
 description: La 47.ª edición del Festival Internacional de Cine de El Cairo tenía como fechas anunciadas del 11 al 20 de noviembre de 2026. Su sede era la Ópera de El Cairo, en la isla de Gezira, en pleno centro de la ciudad.
 quickAnswer: Las fechas anunciadas para el Festival Internacional de Cine de El Cairo 2026, que alcanzaba su 47.ª edición, eran del 11 al 20 de noviembre de 2026. La sede era la Ópera de El Cairo (Cairo Opera House), en la isla de Gezira, en el centro de la ciudad. El eje del programa era la Competición Internacional, cuyas películas optaban a la Pirámide de Oro, y la completaban las secciones Horizontes del Cine Árabe y Semana de la Crítica. La estación de Ópera, en la línea 2 del metro, queda junto al recinto de la Ópera.
@@ -26,7 +26,7 @@ La Ópera es un edificio blanco coronado por cúpulas que se terminó en 1988 co
 
 ## La 47.ª edición: fechas y escenario
 
-Las fechas anunciadas del Festival Internacional de Cine de El Cairo eran **del 11 al 20 de noviembre de 2026**. Se trataba de su 47.ª edición. Nacido en 1976, es el festival de cine más antiguo de Egipto y uno de los más veteranos del mundo árabe.
+El Festival Internacional de Cine de El Cairo se celebra cada noviembre durante diez días. Se trataba de su 47.ª edición. Nacido en 1976, es el festival de cine más antiguo de Egipto y uno de los más veteranos del mundo árabe.
 
 Es también el de mayor prestigio de la región. La FIAPF, la federación internacional de productores cinematográficos, lo tiene acreditado como festival competitivo de largometrajes. Esa categoría es la misma de Cannes, Berlín y Venecia, y durante décadas ningún otro festival árabe ni africano la tuvo.
 

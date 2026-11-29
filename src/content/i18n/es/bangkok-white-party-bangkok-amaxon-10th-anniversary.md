@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-white-party-bangkok-amaxon-10th-anniversary
-srcHash: '0753c9b030d4'
+srcHash: '62cf65bde367'
 title: 'White Party Bangkok (10.º aniversario AmaXon): fechas, entradas y recinto en Bangkok'
 description: La White Party Bangkok (10.º aniversario AmaXon) va del 29 de diciembre de 2026 al 3 de enero de 2027 en Bangkok.
 quickAnswer: La White Party Bangkok (10.º aniversario AmaXon) va del 29 de diciembre de 2026 al 3 de enero de 2027 en Bangkok. Durante seis días, este festival de Año Nuevo encadena una fiesta inaugural junto al río, cuatro grandes noches en el Paragon Hall del centro comercial Siam Paragon y la fiesta de clausura Beef Ball en el NEX Hall. El organizador publica las entradas, los datos de cada recinto y los carteles de cada noche en los canales oficiales de la White Party Bangkok.
@@ -40,11 +40,11 @@ La fiesta inaugural junto al río y la del NEX Hall tienen lugar en recintos dis
 
 ## Así lo vive el público de la White Party
 
-Las noches son largas y, a lo largo de seis, los asiduos saben dosificar sus fuerzas. Esto es lo que suelen hacer los asistentes:
+Las noches son largas y, a lo largo de seis, los asiduos saben dosificar sus fuerzas. Durante todo el festival se repiten algunas costumbres:
 
 - **Vestir de blanco.** Es la tradición con la que nació el festival. En las noches principales casi todo el mundo opta por el blanco o por tonos muy cercanos, y reserva los atuendos temáticos para la Beef Ball.
 - **Llevar el pasaporte.** En los locales tailandeses es habitual que pidan un documento de identidad con fotografía en la puerta, por lo que muchos asistentes llevan el pasaporte físico en lugar de una foto del mismo.
-- **Organizar la vuelta teniendo en cuenta el BTS.** Los trenes dejan de circular hacia la medianoche, mucho antes de que terminen las fiestas. La mayoría regresa en Grab o en Bolt, y la acera de la avenida Rama I frente al Siam Paragon se llena de gente en cuanto se abren las puertas a la salida.
+- **Organizar la vuelta teniendo en cuenta el BTS.** Los trenes dejan de circular mucho antes de que terminen las fiestas. La mayoría regresa en Grab o en Bolt, y la acera de la avenida Rama I frente al Siam Paragon se llena de gente en cuanto se abren las puertas a la salida.
 - **Elegir sus noches.** Hay quien compra un abono para todo el festival y quien prefiere noches sueltas. Las distintas modalidades de entrada figuran en los canales oficiales del festival.
 
 Tailandia castiga las drogas con leyes muy severas que se aplican con rigor. En los grandes eventos de Bangkok, los controles de seguridad son exhaustivos e incluyen la revisión de bolsos en la entrada.

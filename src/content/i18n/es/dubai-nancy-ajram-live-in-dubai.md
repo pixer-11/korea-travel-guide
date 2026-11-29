@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-nancy-ajram-live-in-dubai
-srcHash: '1fd390531cb8'
+srcHash: '00b24de6819e'
 title: 'Nancy Ajram en concierto en Dubái: fechas, entradas y recinto (Dubái)'
 description: La estrella libanesa del pop Nancy Ajram encabezaba un concierto en Dubái anunciado para el 24 de octubre de 2026 en el Coca-Cola Arena, en City Walk (Dubái, Emiratos Árabes Unidos).
 quickAnswer: El concierto de Nancy Ajram en Dubái tenía fecha el 24 de octubre de 2026 en el Coca-Cola Arena. Según el cartel, la estrella libanesa del pop iba a dedicar una velada completa a su repertorio de pop árabe. El recinto se encuentra en Za'abeel Road, dentro de City Walk. Desde el centro de la ciudad (Downtown Dubai) se llega en poco tiempo en taxi o en el metro de Dubái.
@@ -18,13 +18,13 @@ faq:
     a: Junto al recinto, City Walk reúne restaurantes al aire libre y tiendas. Downtown Dubai, con el Burj Khalifa y el Dubai Mall, queda a pocos minutos en taxi.
 ---
 
-Desde hace más de dos décadas, Nancy Ajram es uno de los grandes nombres del pop árabe, y un concierto suyo en un pabellón de Dubái es de esos que suelen convertir la ciudad entera en un coro. La actuación estaba anunciada en el Coca-Cola Arena, el principal recinto cubierto del emirato para conciertos de gran formato.
+Desde hace más de dos décadas, Nancy Ajram es uno de los grandes nombres del pop árabe, y un concierto suyo en un pabellón de Dubái es de esos que suelen convertir la ciudad entera en un coro. La actuación estaba anunciada en el Coca-Cola Arena, el principal pabellón cubierto del emirato.
 
 ## Qué ofrecía el concierto
 
 El repertorio de Ajram abarca desde éxitos de sus primeros años, como «Ah W Noss» y «Yatabtab Wa Dallaa», hasta los temas más recientes que no faltan en la radio. Cuando una artista encabeza un concierto en un gran pabellón, el repertorio suele apoyarse en las canciones que el público ya se sabe de memoria. Este tipo de espectáculos acostumbra a contar con banda completa y con una puesta en escena pensada para un gran recinto cubierto.
 
-No se trataba de un festival, sino de un concierto en pabellón con un solo escenario y zonas tanto de asiento como de pie. A los conciertos de pop árabe en Dubái suele acudir un público mixto: residentes en los Emiratos y visitantes que viajan expresamente para la ocasión, ya que las grandes estrellas libanesas y egipcias del pop rara vez incluyen el Golfo en sus giras.
+Se trataba de un concierto en pabellón con un solo escenario en lugar de varios y zonas tanto de asiento como de pie. A los conciertos de pop árabe en Dubái suele acudir un público mixto: residentes en los Emiratos y visitantes que viajan expresamente para la ocasión, ya que las grandes estrellas libanesas y egipcias del pop rara vez incluyen el Golfo en sus giras.
 
 ## El Coca-Cola Arena y cómo llegar
 

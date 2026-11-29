@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cinque-terre-punta-mesco
-srcHash: '2a366fbdf6eb'
+srcHash: '081b8283925e'
 title: 'Punta Mesco: guía de viaje de Cinque Terre (4.7★)'
 description: 'En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. 4.7★ (319 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. Para llegar hay que afrontar una subida empinada de alrededor de una hora por escalones de piedra. El camino parte de la playa de Fegina y sigue el sendero de Monterosso a Levanto. Si quiere disfrutar de las vistas más nítidas y subir con el fresco, vaya por la mañana y con buen tiempo. Lleve también su propia agua, porque en la cima no hay dónde comprar nada.
@@ -53,7 +53,7 @@ Desde aquí se entiende de verdad qué es Cinque Terre: cinco pueblos encajados 
 
 ## Disfrutar de la cresta casi en solitario
 
-Punta Mesco recibe a mucha menos gente que los senderos que unen los cinco pueblos. El motivo principal son las escaleras, que disuaden a buena parte de los excursionistas de un día. Estas son algunas claves para aprovechar la visita al máximo.
+Punta Mesco recibe a mucha menos gente que los senderos que unen los cinco pueblos. El motivo principal son las escaleras, que disuaden a buena parte de los excursionistas de un día. Estas son algunas claves para aprovechar al máximo esa tranquilidad.
 
 - **Salga temprano.** Subir con el fresco de la mañana es mucho mejor que enfrentarse al calor del mediodía en los peldaños expuestos. Además, a esas horas la costa oriental suele estar bien iluminada.
 - **Vuelva por el mismo camino o continúe.** La mayoría regresa a Monterosso por donde ha subido. También puede seguir por la cresta y bajar hasta Levanto, en unas tres horas de punta a punta, y volver en tren. Entre ambas localidades circulan trenes frecuentes de la línea de Cinque Terre.

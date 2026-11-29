@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-all-whites-v-india-international-friendly
-srcHash: '2389227b6d61'
+srcHash: '737fbea45d6b'
 title: 'All Whites vs. India (amistoso internacional): fechas, entradas y estadio (Christchurch)'
 description: El amistoso entre los All Whites e India estaba fijado para el 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio techado del centro de Christchurch.
 quickAnswer: El amistoso internacional entre los All Whites e India estaba fijado para el domingo 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio cubierto del centro de Christchurch. La venta de entradas corría a cargo de la Federación de Fútbol de Nueva Zelanda (New Zealand Football) y de la empresa de venta oficial del estadio, que eran quienes fijaban la hora de inicio, la distribución de las localidades y los precios.
@@ -20,7 +20,7 @@ faq:
 
 ## El partido en resumen
 
-Nueva Zelanda contra India, bajo techo. Los All Whites iban a recibir a la selección india, apodada los Blue Tigers, en un amistoso internacional el 15 de noviembre de 2026 en el One New Zealand Stadium, en el centro de Christchurch.
+Nueva Zelanda contra India, bajo techo. Los All Whites recibirán a la selección india, apodada los Blue Tigers, en un amistoso internacional el 15 de noviembre de 2026 en el One New Zealand Stadium, en el centro de Christchurch.
 
 El momento le daba cierta relevancia al encuentro, que llegaba pocos meses después de la participación de Nueva Zelanda en la Copa Mundial de la FIFA 2026. Para la afición local suponía una de las primeras ocasiones de ver de cerca al equipo tras el Mundial, y además en una ciudad que llevaba más de una década esperando un verdadero estadio céntrico.
 

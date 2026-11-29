@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-bangkok-marathon
-srcHash: '04c6a3858455'
+srcHash: '9aca841611f6'
 title: 'Maratón de Bangkok: fechas, inscripción y sede (Bangkok)'
 description: El Maratón de Bangkok 2026 tenía como fecha el 8 de noviembre de 2026, en el centro de Bangkok, con pruebas de 5 km, 10 km, media maratón de 21,1 km y maratón completa de 42,195 km.
 quickAnswer: 'La fecha anunciada del Maratón de Bangkok 2026 era el 8 de noviembre de 2026, en el centro de la ciudad, con cuatro distancias: 5 km, 10 km, la media maratón de 21,1 km y la maratón completa de 42,195 km. La organización se encargaba de la inscripción, la entrega de dorsales y la zona de salida. En Bangkok las carreras arrancan de noche para esquivar el calor, por lo que los corredores suelen llegar a la salida en taxi o con una aplicación de transporte.'
@@ -20,7 +20,7 @@ faq:
 
 ## Cuatro distancias y un domingo de noviembre
 
-La fecha anunciada del Maratón de Bangkok 2026 era el 8 de noviembre de 2026, con un recorrido por el centro de la ciudad. Sus cuatro categorías servían tanto a quien se estrenaba con nervios como al maratoniano veterano:
+La fecha anunciada del Maratón de Bangkok 2026 era el 8 de noviembre, con un recorrido por el centro de la ciudad. Sus cuatro categorías servían tanto a quien se estrenaba con nervios como al maratoniano veterano:
 
 - **5 km**: la distancia popular, muy concurrida por familias, equipos de empresa y caminantes
 - **10 km**: la primera carrera «de verdad» más habitual entre quienes llevan poco tiempo corriendo

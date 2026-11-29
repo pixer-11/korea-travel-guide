@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-egypt-defence-expo-edex
-srcHash: 'ac857ad98f8b'
+srcHash: '5a62812c64f7'
 title: 'Egypt Defence Expo (EDEX): fechas, entradas y recinto (El Cairo)'
 description: La Egypt Defence Expo (EDEX), la feria internacional bienal de defensa y seguridad de Egipto, tiene su edición de 2026 programada para diciembre en el Centro Internacional de Exposiciones de Egipto, en Nuevo Cairo.
 quickAnswer: La edición de 2026 de la Egypt Defence Expo (EDEX) está programada para diciembre de 2026 en el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Centre), en Nuevo Cairo. Este recinto acoge cada dos años la feria internacional de defensa y seguridad del país. No se venden entradas en taquilla, ya que el acceso exige inscribirse como visitante profesional. Las fechas exactas y los enlaces de inscripción figuran en la web oficial de EDEX, donde los publica el organizador.
@@ -22,7 +22,7 @@ faq:
 
 Lejos de ser una jornada de ocio para el público, EDEX es una feria profesional. Cada dos años, esta exposición internacional de defensa y seguridad ocupa los pabellones del Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Centre, EIEC), en Nuevo Cairo. Acuden expositores y delegaciones oficiales de todo el mundo, y la edición de 2026 está programada para diciembre.
 
-En el interior se encuentran pabellones nacionales, estands de fabricantes y exposiciones estáticas de vehículos y equipos. Buena parte de los negocios se cierra, sin embargo, en las salas de reuniones y en las mesas de los propios estands. Desde su primera edición, en 2018, la feria no ha dejado de crecer hasta convertirse en una de las principales citas del sector de la defensa en Oriente Medio y África.
+En el interior se encuentran pabellones nacionales, estands de fabricantes y exposiciones estáticas de vehículos y equipos. Buena parte de los negocios se cierra, sin embargo, en las salas de reuniones y en las mesas de los propios estands. La feria no ha dejado de crecer hasta convertirse en una de las principales citas del sector de la defensa en Oriente Medio y África.
 
 ## Cómo llegar al EIEC, en Nuevo Cairo
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-my-son
-srcHash: 'eeda996b7f8b'
+srcHash: '5236b77e3648'
 title: 'My Son: guía de viaje desde Da Nang (4.5★)'
 description: 'My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIV, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. 4.5★ (12,888 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIV, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. Abre todos los días de 6am a 5pm; conviene llegar justo a la apertura o después de las 3pm para evitar la avalancha de autobuses turísticos que se concentra entre las 9am y la 1pm los fines de semana. Calcule medio día, contando el traslado, y use calzado adecuado, ya que el terreno es selva irregular y piedra rota.
@@ -56,7 +56,6 @@ My Son es un sitio muy popular, y se nota especialmente si se llega a media mañ
 - Evitar por completo, si el itinerario lo permite, la avalancha del fin de semana entre las 9am y la 1pm
 - Usar calzado cerrado y con buen agarre, ya que los senderos son de ladrillo irregular, raíces y grava, no un camino pavimentado
 - Llevar agua y sombrero, porque la sombra escasea una vez entre las torres
-- Pagar la entrada en efectivo, en dong vietnamitas, ya que la aceptación de tarjetas en las taquillas rurales no es confiable
 - Contratar un guía en la entrada si no se reservó uno antes, ya que las tallas cobran mucho más sentido con contexto que sin él
 
 El error más común entre los visitantes es tratar My Son como una parada rápida para fotos, sumada de paso a una excursión a Hoi An. Conviene dedicarle una hora genuina o más dentro del sitio, sin contar el traslado, ya que las torres recompensan un ritmo más pausado.

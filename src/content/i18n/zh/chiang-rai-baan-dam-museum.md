@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chiang-rai-baan-dam-museum
-srcHash: 'c667f8a51f33'
+srcHash: '26b93ce9721c'
 title: 黑屋博物馆（Baan Dam Museum）：清莱旅行指南（4.1★）
 description: 黑屋博物馆位于清莱市以北约13公里处的南莱（Nang Lae），最好在开门后第一时间前往，而不是选在周末人流高峰的下午1点到4点之间。4.1★（13,854条评价）——游客怎么说、开放时间与实用建议，一应俱全。
 quickAnswer: 黑屋博物馆位于清莱市以北约13公里处的南莱（Nang Lae），最好开门后第一时间前往，避开周末下午1点到4点的人流高峰。馆内约40座深色柚木建筑收藏着已故艺术家探安·杜差诺（Thawan Duchanee）的动物骨骼、皮毛与木雕作品，建议留出1.5到2小时慢慢游览。可以和同一条路上的白庙（Wat Rong Khun）串联起来，安排成半天的行程。

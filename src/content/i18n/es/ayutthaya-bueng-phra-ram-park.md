@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-bueng-phra-ram-park
-srcHash: '79ba10a1c366'
+srcHash: '38934bbe89ef'
 title: 'Parque Bueng Phra Ram: guía de viaje de Ayutthaya (4.5★)'
 description: 'En pleno centro de la isla histórica de Ayutthaya, entre Wat Phra Ram y Wat Mahathat, el parque Bueng Phra Ram reúne un gran lago y amplias zonas verdes de acceso público. La entrada es gratuita y conviene recorrerlo a pie o hacer un pícnic a primera hora de la mañana, con el fresco, o poco antes del atardecer. Valoración de 4.5★ (2,024 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de la isla histórica de Ayutthaya, encajado entre Wat Phra Ram y Wat Mahathat, el parque Bueng Phra Ram (Bueng Phra Ram Park) reúne un gran lago y amplias zonas verdes al aire libre. La entrada es gratuita y los mejores momentos para pasearlo o hacer un pícnic son las primeras horas de la mañana, cuando aún hace fresco, y el rato previo al atardecer. Los fines de semana se llena de 4pm a 11pm, cuando los vecinos acuden a hacer ejercicio y a comer en los puestos callejeros. Si quiere ver las ruinas reflejadas en el agua en calma y sin aglomeraciones, vaya a media mañana o a media tarde.

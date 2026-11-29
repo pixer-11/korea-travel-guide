@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: auckland-bnz-auckland-diwali-festival
-srcHash: '59ef751eb69c'
+srcHash: '3e4cec930845'
 title: 'BNZ 오클랜드 디왈리 페스티벌: 일정, 티켓, 장소 (오클랜드)'
 description: 2026년 10월 31일~11월 1일 일정의 BNZ 오클랜드 디왈리 페스티벌은 오클랜드 아오테아 광장과 퀸 스트리트 일대가 무대였습니다. 입장은 무료였습니다.
 quickAnswer: BNZ 오클랜드 디왈리 페스티벌의 일정은 2026년 10월 31일~11월 1일이었고, 장소는 오클랜드 도심의 아오테아 광장(Aotea Square)과 퀸 스트리트(Queen Street) 일대였습니다. 무료 행사여서 티켓은 따로 필요하지 않았습니다. 발표된 프로그램에 따르면 주말 이틀 동안 도심에서 인도 음식 노점과 무대 공연, 불꽃놀이를 즐길 수 있었습니다.

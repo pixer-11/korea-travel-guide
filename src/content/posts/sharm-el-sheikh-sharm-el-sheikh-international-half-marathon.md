@@ -1,6 +1,6 @@
 ---
 title: 'Sharm El Sheikh International Half Marathon: Dates, Tickets & Venue (Sharm El Sheikh)'
-description: The Sharm El Sheikh International Half Marathon is a half marathon and 10K road race in the Red Sea resort town of Sharm El Sheikh, Egypt, with an event window running 21–28 November 2026.
+description: The Sharm El Sheikh International Half Marathon, a half marathon and 10K in Egypt's Red Sea resort town, was set for 21–28 November 2026.
 country: Egypt
 region: Sharm El Sheikh
 category: event
@@ -14,53 +14,52 @@ eventOrganizer:
   url: https://www.egyptianmarathon.com
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/Sharm_el-Sheikh_12.jpg'
+  url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Sharm_el-Sheikh_12.jpg
   credit: 'Photo: Шухрат Саъдиев / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Sharm_el-Sheikh_12.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Sharm_el-Sheikh_12.jpg
   focus:
     x: 50
-    y: 35
+    'y': 35
 gallery: []
 tags:
   - sharm el sheikh
   - event
-quickAnswer: The Sharm El Sheikh International Half Marathon is a half marathon and 10K road race in the Red Sea resort town of Sharm El Sheikh, Egypt, with an event window running 21–28 November 2026. Entries work like a runner's ticket and go through the organiser's registration. Most visitors fly into Sharm El Sheikh International Airport and stay in Naama Bay or along the coast nearby.
+quickAnswer: The Sharm El Sheikh International Half Marathon is a half marathon and 10K road race in the Red Sea resort town of Sharm El Sheikh, Egypt. The 2026 event window was set for 21–28 November 2026. Entries worked like a runner's ticket and went through the organiser's registration. Most visitors fly into Sharm El Sheikh International Airport and stay in Naama Bay or along the coast nearby.
 faq:
   - q: When is the Sharm El Sheikh International Half Marathon in 2026?
-    a: The event window runs from 21 to 28 November 2026. Runners usually treat it as a holiday week, with the race in the middle and beach or reef days around it.
+    a: The event window was set for 21 to 28 November 2026. Runners usually treat a race week like this as a holiday, with the race in the middle and beach or reef days around it.
   - q: What distances can I run?
-    a: There is a half marathon (21.1 km) and a 10K road race. Entries go through the organiser's registration, which also gives the official start and finish location.
+    a: The programme listed a half marathon (21.1 km) and a 10K road race. Entries went through the organiser's registration, which also gave the official start and finish location.
   - q: How do I get to Sharm El Sheikh for the race?
-    a: Fly into Sharm El Sheikh International Airport (SSH), just north of town near Nabq Bay. Naama Bay is a short drive down Peace Road, and most hotels arrange transfers.
+    a: Sharm El Sheikh International Airport (SSH) sits just north of town near Nabq Bay. Naama Bay is a short drive down Peace Road, and most hotels arrange transfers.
   - q: What is the weather like for running in late November?
-    a: It is dry and sunny with warm days, cool at dawn and hot by late morning, and there is little shade on the roads. Runners usually bring a cap, sunscreen and electrolytes.
+    a: It is dry and sunny with warm days, cool at dawn and hot by late morning, and there is little shade on the roads. Runners usually carry a cap, sunscreen and electrolytes.
   - q: What is there to do nearby after the race?
     a: Boat trips to Ras Mohammed National Park and the Tiran Island reefs, snorkelling off Naama Bay, the Old Market and Al Sahaba Mosque in Sharm El Maya, and desert trips into the mountains.
 aiGenerated: true
 draft: false
 ---
-
 ## A road race at the bottom of Sinai
 
 Picture the start line: the Red Sea on one side, red-brown granite mountains on the other. Sharm El Sheikh sits at the southern tip of the Sinai Peninsula. It is a town built around hotels, dive boats and long coastal roads, so a road race here feels different from a city marathon.
 
-The Sharm El Sheikh International Half Marathon offers two distances:
+The 2026 programme of the Sharm El Sheikh International Half Marathon listed two distances:
 
 - **Half marathon:** 21.1 km
 - **10K:** a shorter road race for newer runners, or for a second family member who wants a medal too
 
-It draws an international field, which suits a town where most of the people on the street on any given morning are visitors anyway.
+The race draws an international field, which suits a town where most of the people on the street on any given morning are visitors anyway.
 
 ## The 21–28 November window
 
-The event runs from 21 to 28 November 2026. Read that as an event week rather than a single race day. Runners usually treat it as a short holiday with the race itself in the middle.
+The 2026 event was set for 21 to 28 November 2026. That made it an event week rather than a single race day. Runners usually treat a week like this as a short holiday with the race itself in the middle.
 
 Late November is a good match for the race. The worst of the summer heat has passed, but the Red Sea is still warm enough for snorkelling without a thick wetsuit. That is the whole pitch: race one morning, then spend the next one floating over coral.
 
 ## Where the race happens in Sharm
 
-Entries and the official start and finish location go through the organiser's registration. This guide does not name a course, because none was given to us. What helps is knowing how the town is laid out.
+Entries, along with the official start and finish location, went through the organiser's registration. The town's layout is the useful part to know.
 
 Sharm stretches along the coast for roughly 20 km, and it has a few distinct zones:
 
@@ -93,15 +92,15 @@ Sharm El Sheikh International Airport (SSH) sits just north of the town, near Na
 
 Most hotels run airport transfers, and many also run shuttles into Naama Bay or the Old Market. Taxis fill the gap. Distances here are too long and too hot to walk between zones, even though Naama Bay itself is easy on foot.
 
-Egypt's entry rules depend on your passport. Sharm also has a Sinai-only entry option that limits travel to South Sinai's coast. Current visa rules are posted on Egypt's official e-visa portal.
+Egypt's entry rules depend on your passport. Sharm also has a Sinai-only entry option that limits travel to South Sinai's coast. Egypt runs an official e-visa portal for visa rules.
 
 ## How Sharm handles money, taxis and tips
 
-A few local habits make the week smoother:
+A few local habits shape the week:
 
-- **Agree taxi fares before you get in.** Meters are often not used, and the conversation happens at the kerb, not at the destination.
-- **Carry Egyptian pounds in small notes.** Hotels and larger restaurants take cards; taxis, market stalls and tips are cash.
-- **Tipping (baksheesh) is expected.** Hotel staff, porters, boat crews and dive guides all count on it.
+- **Taxi fares are agreed before getting in.** Meters are often not used, and the conversation happens at the kerb, not at the destination.
+- **Egyptian pounds in small notes are the norm.** Hotels and larger restaurants take cards; taxis, market stalls and tips are cash.
+- **Tipping (baksheesh) is customary.** Hotel staff, porters, boat crews and dive guides all count on it.
 - **Haggling is normal at the Old Market.** Starting prices for spices, scarves and shisha pipes leave room to negotiate, and walking away politely is part of the routine.
 
 Dress in Naama Bay is resort casual. In the Old Market and around Al Sahaba Mosque, covered shoulders and knees are more respectful, and women visiting the mosque cover their hair.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-city-view
-srcHash: 'ea378a6719ac'
+srcHash: '1b6852c49b4f'
 title: 'City View: guía de viaje de Chinatown'
 description: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el borde de Marina Bay que linda con Chinatown y el distrito financiero (CBD) de Singapur, justo frente a Marina Bay Sands.
 quickAnswer: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el borde de Marina Bay que linda con Chinatown y el distrito financiero (CBD) de Singapur, justo frente a Marina Bay Sands. Figura como abierto las 24 horas. Lo ideal es venir de noche para contemplar el perfil urbano y Spectra, el espectáculo de luz y agua que se celebra al otro lado de la bahía (consulte los horarios en la web oficial de Marina Bay Sands). Después, a 10 minutos a pie tierra adentro, Lau Pa Sat es una buena opción para cenar.
@@ -66,7 +66,7 @@ En Singapur hace calor y humedad durante todo el año. Son frecuentes los chapar
 
 Aquí los pequeños gestos cuentan, porque Singapur hace cumplir normas que los visitantes a menudo desconocen.
 
-- **Beber al aire libre tiene horario.** Según la legislación sobre alcohol de Singapur, está prohibido consumir bebidas alcohólicas en espacios públicos entre las 10:30pm y las 7am. Una cerveza en la barandilla a las 11 de la noche puede costarle una multa, así que es mejor terminarla en un bar con licencia.
+- **Beber al aire libre tiene horario.** La legislación sobre alcohol de Singapur restringe el consumo de bebidas alcohólicas en espacios públicos a altas horas de la noche. Una cerveza en la barandilla de madrugada puede costarle una multa, así que es mejor terminarla en un bar con licencia.
 - **Tirar basura se multa.** Las papeleras están bastante espaciadas a lo largo del paseo, así que guarde sus desperdicios hasta encontrar una.
 - **Los trípodes están permitidos, siempre que no estorben.** Colóquelos junto a la barandilla y no en mitad del paso, ya que corredores y trabajadores utilizan el muelle como vía de tránsito.
 - **Ceda la primera fila cuando haya terminado.** Una vez que empiece el espectáculo de luces, lo cortés es retirarse tras hacer las fotos para que quienes esperan detrás también tengan su turno.

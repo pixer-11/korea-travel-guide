@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-bnz-auckland-diwali-festival
-srcHash: '59ef751eb69c'
+srcHash: '3e4cec930845'
 title: BNZ奥克兰排灯节：日期、门票与场地（奥克兰）
 description: BNZ奥克兰排灯节的活动时间为2026年10月31日至11月1日，地点在奥克兰奥特亚广场（Aotea Square）及皇后街（Queen Street）沿线，免费入场。
 quickAnswer: BNZ奥克兰排灯节的活动时间为2026年10月31日至11月1日，地点在奥克兰市中心的奥特亚广场（Aotea Square）及皇后街（Queen Street）沿线。活动免费入场，不需要门票。按照公布的节目安排，这个周末的市中心有印度美食摊位、舞台演出和烟花。

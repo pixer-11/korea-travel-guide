@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-leenalchi-concert
-srcHash: '28172b476e34'
+srcHash: 'b524edeb49b8'
 title: 'Concierto de LEENALCHI en Berlín: fecha, entradas y sala'
 description: El concierto de LEENALCHI en Berlín estaba programado para el 15 de noviembre de 2026 en Gretchen. Este club de Kreuzberg ocupa las antiguas caballerizas de un regimiento de dragones, cerca de la estación de U-Bahn Mehringdamm (U6, U7).
 quickAnswer: El concierto de LEENALCHI en Berlín estaba programado para el 15 de noviembre de 2026 en Gretchen. Este club de Kreuzberg ocupa las antiguas caballerizas de un regimiento de dragones y está cerca de la estación de U-Bahn Mehringdamm (U6, U7). LEENALCHI es la banda surcoreana de «Tiger is Coming», que traslada el canto pansori de la época Joseon a una base de bajo y batería. Las entradas se vendían a través de la programación de Gretchen y de los canales propios del grupo.

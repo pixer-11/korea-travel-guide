@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-earth-house-restaurant-wine-bar
-srcHash: '2a8a61f94a74'
+srcHash: 'dc89e5ea0c7a'
 title: 'Earth House | Restaurante | Bar de Vinos: Dónde Comer en Bangkok'
 description: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. 4.8★ (459 reseñas) — lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. Ve una mañana de fin de semana para el menú de brunch, antes del tramo concurrido que va del mediodía al cierre, o entre semana después del pico de 8–9pm; la previsión no marca ninguna franja tranquila. Cierra los lunes, y entre semana el servicio no empieza hasta las 1:30pm.
@@ -50,7 +50,7 @@ Las porciones priorizan la calidad sobre la cantidad, así que calcula dos o tre
 
 Los horarios cambian según el día de la semana, así que conviene revisarlos el día anterior a tu visita. Entre semana la apertura es más tardía, sin servicio de mañana ni de almuerzo esos días. Los fines de semana abre más temprano, lo que convierte a las mañanas de fin de semana en el momento ideal para el brunch. Cierra todo el día los lunes.
 
-Los fines de semana son, en general, el tramo más concurrido, con flujo constante desde el mediodía hasta el cierre. Si quieres tener el comedor más para ti, como la previsión no marca ninguna franja tranquila, ve una mañana de fin de semana antes del mediodía o entre semana después del pico de 8 a 9pm.
+Los fines de semana son, en general, el tramo más concurrido, con flujo constante desde el mediodía hasta el cierre. Si quieres tener el comedor más para ti, ve una mañana de fin de semana antes del mediodía o entre semana después del pico de 8 a 9pm.
 
 ## Cómo visitarlo como un local
 
@@ -64,4 +64,4 @@ Earth House no es exactamente un sitio secreto, pero sigue pasando bastante desa
 
 El error más común entre quienes visitan por primera vez es tratarlo como una parada rápida para un café. Earth House recompensa un ritmo más pausado: una comida completa, una copa o dos, y tiempo suficiente para notar cómo cambia la luz del jardín a lo largo de la tarde.
 
-Reserva entre 90 minutos y dos horas para una visita completa, más si piensas explorar la carta de vinos a fondo. Combínalo con un paseo por las calles secundarias de Thong Lo, ya que las pequeñas galerías y tiendas de diseño del barrio mantienen horarios igualmente relajados.
+Reserva entre 90 minutos y dos horas para una visita completa, más si piensas explorar la carta de vinos a fondo. Combínalo con un paseo por las calles secundarias de Thong Lo, ya que el barrio mantiene un ritmo igualmente relajado.
