@@ -1909,7 +1909,6 @@
   "paris-hando-champs-elysees\u0001https://fastly.4sqi.net/img/general/original/137091017_1W6yjCoOGARmUR5BNdgRaNXN9ZNGfBawhIHMfjjsfMI.jpg": 1080,
   "perth-kings-park-and-botanic-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Red_Flower_in_Kings_Park_Botanic_Garden.jpg/3840px-Red_Flower_in_Kings_Park_Botanic_Garden.jpg": 3840,
   "phnom-penh-cambodia-independence-day\u0001https://upload.wikimedia.org/wikipedia/commons/d/df/Cambodia._Independence_Park_in_Sihanoukville.jpg": 3000,
-  "seoul-seoul-international-fireworks-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/0/03/%EC%84%9C%EC%9A%B8%EC%84%B8%EA%B3%84%EB%B6%88%EA%BD%83%EC%B6%95%EC%A0%9C_Seoul_International_Fireworks_Festival.jpg": 700,
   "sepang-malaysia-motogp-petronas-grand-prix-of-malaysia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/MotoGP_2025_Malaysian_Grand_Prix_-_Safety_Cars.jpg/3840px-MotoGP_2025_Malaysian_Grand_Prix_-_Safety_Cars.jpg": 3840,
   "shanghai-blossom\u0001https://fastly.4sqi.net/img/general/original/72068642_KQlsP0uh-WPKGIEAYwMtQQVkUhGEzzTu8GMiaNCyETI.jpg": 1920,
   "shanghai-china-international-import-expo-ciie\u0001https://upload.wikimedia.org/wikipedia/commons/5/5c/Feria_CIIE_Shanghai_%2849033998922%29.jpg": 2048,
@@ -3963,7 +3962,11 @@
   "wan-chai-kelly-and-walsh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kelly_%26_Walsh_bookshop_January_2026.jpg/3840px-Kelly_%26_Walsh_bookshop_January_2026.jpg": 3840,
   "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/1/1a/Mer_de_Glace_grotte_1.JPG": 2048,
   "ras-al-khaimah-m14-cafe\u0001https://fastly.4sqi.net/img/general/original/97571018_siDr172UwXOD5WB3HOgjoZbwl0PHNKhMnmb1gbCHJ3o.jpg": 1920,
-  "tainan-moonrock-cafe\u0001https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg": 1920
+  "tainan-moonrock-cafe\u0001https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg": 1920,
+  "aberdeen-stubbs-road-lookout\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Stubbs_Road_Lookout_2023.jpg/3840px-Stubbs_Road_Lookout_2023.jpg": 3840,
+  "harbin-taiyangdao-park\u0001https://upload.wikimedia.org/wikipedia/commons/b/bc/Taiyangdao_Park_%E5%A4%AA%E9%99%BD%E5%B3%B6%E5%85%AC%E5%9C%92_-_panoramio.jpg": 3072,
+  "seoul-seoul-international-fireworks-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg/3840px-2026_Seoul_International_Fireworks_Festival_on_September_5_at_Ichon_Hangang_Park%2C_Seoul%2C_Republic_of_Korea_-_6.jpg": 3840,
+  "sydney-elizabeth-s-bookshop\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Exterior_of_Elizabeth%27s_Bookshop%2C_Newtown_December_2025.jpg/3840px-Exterior_of_Elizabeth%27s_Bookshop%2C_Newtown_December_2025.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4494,5 +4497,5 @@
    "flaggedAt": "2026-11-28"
   }
  },
- "updated": "2026-11-28T19:37:01.960Z"
+ "updated": "2026-11-29T08:11:44.303Z"
 }
