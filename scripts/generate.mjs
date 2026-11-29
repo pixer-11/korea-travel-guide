@@ -1196,12 +1196,18 @@ async function buildLivePost(target) {
     // pass rate so venue-post output stays high despite the Google block.
     if (!isImageAllowed(h)) {
       const { venuePhotoCandidates } = await import('./lib/photo-sources.mjs');
+      const { isLandmarkPost } = await import('./lib/inbody-candidates.mjs');
       // `near` was missing here, so placeStop was EMPTY on the publishing path —
       // every city/country stopword guard in photo-sources was inert exactly where
       // new posts are created ("Bangkok Bold Kitchen" could take "Bangkok Art Cafe").
+      // `landmark` too: a sight shares its name with the café beside it (El
+      // Micalet), and the in-body path already refused those food namesakes. This
+      // path went live only on 11-29, when the job first got the Foursquare key
+      // (Codex). No hero exists yet, so only the category decides.
       for (const alt of await venuePhotoCandidates({
         name: cand.name, lat: cand.lat, lng: cand.lng,
         near: `${target.region}, ${target.country}`,
+        landmark: isLandmarkPost(target.category, null, cand.name),
       })) {
         if (isUsedImage(USED_IMAGE_URLS, alt.url)) continue;
         h = alt;

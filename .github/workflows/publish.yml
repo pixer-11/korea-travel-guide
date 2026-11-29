@@ -184,6 +184,17 @@ jobs:
           # shipped without it and nothing reported a problem. Verified: 0 of the
           # 16 posts published 2026-07-28 carry busyness data.
           BESTTIME_API_KEY: ${{ secrets.BESTTIME_API_KEY }}
+          # Google's photos are blocked at the billing level, so generate.mjs falls
+          # back to Foursquare for a venue's real photo (and for the second,
+          # in-body one). That fallback shipped on 07-26 "idling until the secret
+          # exists"; the secret came the same day, but this step never passed it,
+          # so for four months every candidate without a Commons photo was skipped
+          # here while the nightly patrol (which had the key) found Foursquare
+          # photos for the same places. 11-29: 3 posts instead of 5 after 55
+          # searches; 28 of 48 of that day's skipped candidates had a Foursquare
+          # photo. scripts/lib/publish-keys.test.mjs keeps every key the
+          # generator reads on both generate steps.
+          FOURSQUARE_API_KEY: ${{ secrets.FOURSQUARE_API_KEY }}
           # `inputs` covers both workflow_dispatch and workflow_call; it is empty
           # on the schedule, which is what the fallback is for.
           POSTS_PER_RUN: ${{ inputs.count || steps.throttle.outputs.posts }}
@@ -690,6 +701,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           BESTTIME_API_KEY: ${{ secrets.BESTTIME_API_KEY }}
+          FOURSQUARE_API_KEY: ${{ secrets.FOURSQUARE_API_KEY }}
           POSTS_PER_RUN: ${{ steps.gate.outputs.held }}
           COUNTRY: ${{ inputs.country }}
           CITY: ${{ inputs.city }}
