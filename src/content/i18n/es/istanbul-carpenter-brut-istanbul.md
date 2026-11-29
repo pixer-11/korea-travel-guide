@@ -1,59 +1,59 @@
 ---
 lang: es
 slug: istanbul-carpenter-brut-istanbul
-srcHash: '675484b1b365'
-title: 'Carpenter Brut en Estambul: fecha, entradas y recinto (Estambul)'
-description: El productor francés de synthwave Carpenter Brut llevará su gira a Estambul (Turquía) el sábado 28 de noviembre de 2026.
-quickAnswer: El sábado 28 de noviembre de 2026, el productor francés de synthwave Carpenter Brut presentará en Estambul (Turquía) el espectáculo de su gira. El recinto y los enlaces de venta dependen del promotor del concierto. En Estambul, las entradas para conciertos suelen venderse en plataformas turcas como Biletix y Passo.
+srcHash: '282d8ceac9a9'
+title: 'Carpenter Brut en Estambul: fechas, entradas y recinto (Estambul)'
+description: El productor francés de synthwave Carpenter Brut tenía prevista una actuación en Estambul el sábado 28 de noviembre de 2026, con la que su gira llegaba a Turquía.
+quickAnswer: El productor francés de synthwave Carpenter Brut tenía prevista una actuación en Estambul el sábado 28 de noviembre de 2026, con la que su gira llegaba a Turquía. Del recinto y de la venta de entradas se encargaba el promotor del concierto. En Estambul, las entradas para conciertos suelen venderse a través de plataformas turcas como Biletix y Passo.
 faq:
-  - q: ¿Cuándo actúa Carpenter Brut en Estambul?
-    a: Carpenter Brut llevará el espectáculo de su gira a Estambul el sábado 28 de noviembre de 2026.
+  - q: ¿Cuándo actuaba Carpenter Brut en Estambul?
+    a: La actuación de la gira de Carpenter Brut en Estambul estaba programada para el sábado 28 de noviembre de 2026.
   - q: ¿Dónde se venden las entradas para conciertos como este en Estambul?
-    a: Los artistas internacionales que pasan de gira por Estambul suelen vender sus entradas en Biletix o Passo. En la página del evento de esas plataformas figuran el recinto, las distintas categorías de entrada y las normas de acceso.
-  - q: ¿Qué tipo de espectáculo es?
-    a: Es un synthwave contundente y ruidoso, con un marcado toque metalero. En sus giras, Carpenter Brut ha actuado en formato de trío, con guitarra, batería y sintetizadores ante grandes pantallas de vídeo, y el público suele formar un pogo cerca del escenario.
-  - q: ¿Cómo se vuelve a casa después de un concierto que termina tarde en Estambul?
-    a: Con la Istanbulkart se puede viajar en el metro M2, en la línea Marmaray y en los ferris del Bósforo. Aun así, muchos asistentes prefieren pedir un taxi con la aplicación BiTaksi al salir de un concierto nocturno.
-  - q: ¿Qué se puede llevar al recinto?
-    a: En la entrada de los recintos de Estambul se registran los bolsos, a menudo con máquinas de rayos X. Es habitual que no se permitan bolsos grandes, cámaras profesionales ni bebidas del exterior, por lo que la mayoría de los aficionados lleva solo el móvil, una tarjeta y una prenda ligera de abrigo.
+    a: Los artistas internacionales que actúan en Estambul suelen vender sus entradas a través de Biletix o Passo. En esas plataformas, la página de cada evento indica el recinto, las categorías de entrada y las normas de acceso.
+  - q: ¿Qué tipo de concierto era?
+    a: Carpenter Brut hace un synthwave contundente y a todo volumen, con un marcado toque metalero. En sus giras ha actuado como trío en directo, con guitarra, batería y sintetizadores ante grandes pantallas de vídeo, y entre su público suele formarse un pogo cerca del escenario.
+  - q: ¿Cómo vuelve la gente a casa después de un concierto que acaba tarde en Estambul?
+    a: El metro M2, la línea Marmaray y los transbordadores del Bósforo funcionan con la Istanbulkart. Aun así, cuando un concierto termina tarde, muchos asistentes prefieren pedir un taxi con la aplicación BiTaksi.
+  - q: ¿Qué se podía llevar al recinto?
+    a: En las salas de Estambul se registran los bolsos en la entrada, a menudo con máquinas de rayos X. Es frecuente que se rechacen bolsos grandes, cámaras profesionales y bebidas traídas de fuera, por lo que la mayoría de los asistentes lleva solo el móvil, una tarjeta y una prenda ligera de abrigo.
 ---
 
-## Un espectáculo de synthwave concebido como un concierto de metal
+## Synthwave con alma de concierto de metal
 
-El sábado 28 de noviembre de 2026, Carpenter Brut actuará en Estambul. Tras este nombre se esconde Franck Hueso, productor originario de Poitiers (Francia). Hueso tomó la vertiente más neón y de terror en VHS de la música de sintetizadores de los años ochenta y la lanzó de lleno contra el heavy metal.
+Carpenter Brut tenía previsto actuar en Estambul el sábado 28 de noviembre de 2026. Tras ese nombre se encuentra Franck Hueso, un productor de Poitiers, en Francia. Su propuesta parte de la vertiente más neón de la música de sintetizadores de los años ochenta, la del terror en VHS, y la lanza de lleno contra el heavy metal.
 
-Quienes van a verlo por primera vez suelen conocerlo por una de estas tres vías:
+Quienes se acercan a él por primera vez suelen conocerlo por una de estas tres vías:
 
-- **«Turbo Killer»**, el tema cuyo estridente videoclip se ha compartido hasta la saciedad
-- **Las bandas sonoras de *Hotline Miami***, gracias a las cuales sus temas llegaron a jugadores de todo el mundo
-- **Los discos**: el recopilatorio *Trilogy*, *Leather Teeth* (2018) y *Leather Terror* (2022)
+- **«Turbo Killer»**: el tema cuyo estridente videoclip se compartió muchísimo
+- **Las bandas sonoras de *Hotline Miami***: gracias a ellas, sus temas llegaron a jugadores de todo el mundo
+- **Los álbumes**: el recopilatorio *Trilogy*, *Leather Teeth* (2018) y *Leather Terror* (2022)
 
-En sus giras ha actuado en formato de trío: la guitarra y la batería acompañan a los sintetizadores frente a una pared de vídeo. Entre el público se mezclan metaleros, aficionados a los videojuegos y seguidores de la música electrónica. Como se comportan igual que en un concierto de rock, cabe esperar un pogo cerca del escenario.
+En sus giras ha actuado como trío en directo: la guitarra y la batería acompañan a los sintetizadores ante una pared de vídeo. A sus conciertos acuden por igual metaleros, aficionados a los videojuegos y seguidores de la electrónica. Ese público se comporta como el de un concierto de rock, y lo habitual es que se forme un pogo junto al escenario.
 
 ## Fecha, recinto y entradas
 
-La fecha ya está confirmada: sábado 28 de noviembre de 2026. Del recinto, la hora de apertura de puertas y la venta de entradas del concierto de Estambul se encarga el promotor.
+La fecha de Estambul era el sábado 28 de noviembre de 2026. Del recinto, del horario de apertura de puertas y de la venta de entradas se encargaba el promotor.
 
-Casi todos los artistas internacionales que pasan de gira por Estambul venden sus entradas en Biletix o Passo. En ambas webs pueden consultarse, tanto en inglés como en turco, la página del evento, las categorías de entrada y las normas de acceso del recinto. Los precios figuran en esas páginas y en la taquilla del recinto; esta guía no recoge ninguno.
+Las giras internacionales que pasan por Estambul venden sus entradas casi siempre a través de Biletix o Passo. En ambas plataformas, la página del evento recoge en inglés y en turco las categorías de entrada y las normas de acceso del recinto. Los precios figuran en esas páginas y en las taquillas de las salas.
 
-Las salas de conciertos de tamaño medio se reparten por toda la ciudad: Maslak y Şişli, al norte del centro; Beşiktaş, a orillas del Bósforo, y Kadıköy, en la orilla asiática. La forma de llegar dependerá de la sala que aparezca en la entrada.
+Las salas de conciertos de tamaño medio están repartidas por toda la ciudad: Maslak y Şişli quedan al norte del centro; Beşiktaş, a orillas del Bósforo, y Kadıköy, en la orilla asiática. El trayecto depende de la sala que figure en la entrada.
 
 ## Ida y vuelta un sábado por la noche
 
-A finales de noviembre, en Estambul hace fresco y llueve con frecuencia. Lo habitual entre los asistentes es llevar una prenda de abrigo que puedan dejar en el guardarropa.
+A finales de noviembre, en Estambul hace fresco y llueve con frecuencia. Quienes van a conciertos suelen llevar una prenda de abrigo que puedan dejar en el guardarropa.
 
-La Istanbulkart, la tarjeta recargable de transporte de la ciudad, sirve para todos los medios que se necesitarán:
+La Istanbulkart, la tarjeta recargable de transporte de la ciudad, sirve en todas las opciones principales:
 
-- **Metro M2**: sale de Taksim en dirección norte y pasa por Şişli y Levent hasta llegar a Maslak
-- **Marmaray**: el túnel ferroviario que cruza bajo el Bósforo y une Europa con Asia
-- **Ferris**: conectan Kadıköy, Karaköy, Eminönü y Beşiktaş
+- **Metro M2**: sale de Taksim hacia el norte y pasa por Şişli y Levent hasta llegar a Maslak
+- **Marmaray**: túnel ferroviario bajo el Bósforo que une Europa y Asia
+- **Transbordadores**: cruzan entre Kadıköy, Karaköy, Eminönü y Beşiktaş
 
-Tras el bis, varios miles de personas abandonan la sala a la vez. Los vecinos de la ciudad suelen pedir un taxi con la aplicación BiTaksi o caminar hasta una avenida principal para pararlo allí. Quienes se alojen cerca de Taksim, Karaköy o Kadıköy normalmente podrán volver a pie o con un trayecto corto desde la mayoría de los recintos céntricos.
+Al terminar el bis de un concierto de este tamaño, unos cuantos miles de personas abandonan la sala a la vez. Los habitantes de la ciudad suelen pedir un taxi con la aplicación BiTaksi o caminar hasta una avenida principal para pararlo allí. Desde la mayoría de las salas céntricas, quienes se alojan cerca de Taksim, Karaköy o Kadıköy normalmente pueden volver a pie o con un trayecto corto.
 
-## Apertura de puertas, registros y pogo
+## Puertas, registros y pogo
 
-En todos los recintos de Estambul hay control de seguridad en la entrada. El personal registra los bolsos y a menudo los pasa por rayos X, de modo que la mayoría de los aficionados lleva lo mínimo. En la puerta se rechazan sistemáticamente los bolsos grandes, las cámaras profesionales y las bebidas traídas de fuera.
+Todas las salas de Estambul controlan al público en la entrada. El personal de seguridad registra los bolsos y a menudo los pasa por rayos X, de modo que la mayoría de los asistentes lleva lo mínimo. En la puerta es habitual que se rechacen bolsos grandes, cámaras profesionales y bebidas traídas de fuera.
 
-Las entradas se escanean desde el móvil, y muchos asistentes llevan una copia impresa o guardada sin conexión por si la cobertura del recinto es deficiente. En las barras de los recintos turcos suele aceptarse el pago con tarjeta. El personal habla inglés suficiente para atender el guardarropa y servir bebidas.
+Las entradas se escanean desde el móvil, y muchos asistentes llevan una copia impresa o descargada por si la cobertura en la sala es débil. En las barras de las salas turcas se suele aceptar el pago con tarjeta, y el personal habla inglés suficiente para atender el guardarropa y servir bebidas.
 
-Los aficionados que quieren estar junto a la valla suelen hacer cola mucho antes de que abran las puertas. Quienes prefieren mantenerse lejos del pogo suelen colocarse hacia la mesa de sonido. Desde allí se aprecian mejor los visuales, y los graves retumban con fuerza en cualquier punto de la sala.
+Quienes aspiran a la primera fila, pegados a la valla, suelen hacer cola mucho antes de la apertura de puertas. Los que prefieren mantenerse lejos del pogo se colocan normalmente hacia la mesa de sonido, desde donde mejor se aprecian las proyecciones. Los graves, en cambio, golpean con fuerza en cualquier punto de la sala.

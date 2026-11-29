@@ -1,86 +1,86 @@
 ---
 lang: es
 slug: kuala-lumpur-evanescence-live-in-kuala-lumpur-2026
-srcHash: '130292b4f76b'
-title: 'Evanescence en Kuala Lumpur 2026: fechas, entradas y recinto'
-description: El 28 de noviembre de 2026, Evanescence actuará en el Estadio Nacional de Hockey de Bukit Jalil, en Kuala Lumpur. Será su único concierto en el Sudeste Asiático.
-quickAnswer: El 28 de noviembre de 2026, Evanescence actuará en el Estadio Nacional de Hockey (National Hockey Stadium) de Bukit Jalil, en Kuala Lumpur. Será el único concierto de la banda en todo el Sudeste Asiático. Para llegar, lo mejor es tomar la línea Sri Petaling del LRT hasta la estación Bukit Jalil. El recinto está al aire libre y el concierto cae en plena temporada de monzones, así que conviene llevar un chubasquero. Consulte los horarios y la venta de entradas en la web oficial.
+srcHash: 'abe7bd687ff5'
+title: 'Evanescence en directo en Kuala Lumpur 2026: fechas, entradas y recinto (Kuala Lumpur)'
+description: Evanescence anunció un concierto en Kuala Lumpur el 28 de noviembre de 2026 en el Estadio Nacional de Hockey de Bukit Jalil, presentado como su única actuación en el Sudeste Asiático.
+quickAnswer: El concierto de Evanescence en Kuala Lumpur estaba previsto para el 28 de noviembre de 2026 en el Estadio Nacional de Hockey (National Hockey Stadium), en Bukit Jalil. Se anunció como la única actuación del grupo en el Sudeste Asiático. Junto al complejo deportivo se encuentra la estación Bukit Jalil, en la línea Sri Petaling del LRT. El recinto es al aire libre y noviembre cae en plena temporada de monzones en Kuala Lumpur.
 faq:
-  - q: ¿Dónde se celebra el concierto de Evanescence en Kuala Lumpur en 2026?
-    a: En el Estadio Nacional de Hockey (Stadium Hoki Nasional), que pertenece al Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur. En el mismo complejo se encuentran también el Estadio Nacional y el Axiata Arena.
-  - q: ¿Cuál es la forma más sencilla de llegar al Estadio Nacional de Hockey?
-    a: Lo más cómodo es tomar la línea Sri Petaling del LRT hasta la estación Bukit Jalil, situada junto al complejo deportivo, y cruzar el recinto a pie. Desde las líneas Kelana Jaya o Ampang se hace transbordo en Masjid Jamek. Desde el KL Monorail, en Hang Tuah.
-  - q: ¿El recinto es cubierto o al aire libre?
-    a: El estadio de hockey no tiene techo. Como noviembre es uno de los meses más lluviosos en Kuala Lumpur, conviene llevar un chubasquero y una funda impermeable para el móvil. Antes de llevar paraguas, consulte las normas del recinto.
-  - q: ¿Es el único concierto de Evanescence en el Sudeste Asiático?
-    a: Sí. La fecha del 28 de noviembre de 2026 en Kuala Lumpur se anuncia como la única de la banda en el Sudeste Asiático. Acudirán muchos seguidores de los países vecinos, así que le recomendamos reservar el alojamiento con antelación.
-  - q: ¿Dónde puedo consultar la hora de apertura de puertas, los teloneros y los detalles de las entradas?
-    a: Encontrará los horarios, los teloneros y la información sobre entradas en la web oficial y en el canal de venta autorizado por el promotor. No compre a revendedores.
+  - q: ¿Dónde era el concierto de Evanescence en Kuala Lumpur en 2026?
+    a: El escenario elegido fue el Estadio Nacional de Hockey (Stadium Hoki Nasional), que forma parte del Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur. En ese mismo complejo se encuentran el Estadio Nacional y el Axiata Arena.
+  - q: ¿Cuál era la forma más sencilla de llegar al Estadio Nacional de Hockey?
+    a: En tren, con la línea Sri Petaling del LRT, que para en la estación Bukit Jalil, situada junto al complejo deportivo. Desde allí se llega a pie atravesando el recinto. Quienes venían de las líneas Kelana Jaya o Ampang hacían transbordo en Masjid Jamek; desde el KL Monorail, en Hang Tuah.
+  - q: ¿El recinto era cubierto o al aire libre?
+    a: El estadio de hockey no tiene techo. Noviembre es uno de los meses más lluviosos en Kuala Lumpur, y en esa época lo habitual en los conciertos al aire libre es llevar un chubasquero y una funda impermeable para el móvil. En muchos recintos de conciertos no se permiten paraguas.
+  - q: ¿Era la única actuación de Evanescence en el Sudeste Asiático?
+    a: Sí. La cita de Kuala Lumpur del 28 de noviembre de 2026 se anunció como el único concierto del grupo en el Sudeste Asiático, lo que la convertía en un acontecimiento regional tanto para el público malasio como para el de los países vecinos.
+  - q: ¿Qué se sabía de la apertura de puertas, los teloneros y las entradas?
+    a: El anuncio se limitó al grupo, la fecha, la ciudad y el recinto; no incluía la hora de apertura de puertas ni los teloneros. La venta oficial correspondía a la plataforma autorizada por el promotor, y las entradas de reventa conllevaban el riesgo habitual de falsificaciones.
 ---
 
-## Una sola noche para un país y para toda una región
+## Una noche, un país, toda una región
 
-Amy Lee y Evanescence actuarán una única noche en Kuala Lumpur, el 28 de noviembre de 2026. Es el único concierto que la banda ha anunciado en el Sudeste Asiático, de modo que al mismo recinto acudirán seguidores de Singapur, Yakarta, Bangkok y Manila.
+Amy Lee iba a llevar a Evanescence a Kuala Lumpur para una sola noche. La fecha anunciada era el 28 de noviembre de 2026. El grupo la presentó como su único concierto en el Sudeste Asiático, de modo que convocaba no solo al público malasio, sino también a seguidores de Singapur, Yakarta, Bangkok y Manila.
 
-Esto influye en la planificación. Ese fin de semana, en los vuelos al Aeropuerto Internacional de Kuala Lumpur no faltarán pasajeros vestidos de negro. Además, los hoteles cercanas a las líneas de tren que llegan a Bukit Jalil se llenarán antes de lo habitual para un fin de semana cualquiera de finales de noviembre.
+Se trataba, por tanto, de un acontecimiento regional. El Aeropuerto Internacional de Kuala Lumpur es la principal puerta de entrada para quienes llegan en avión. Las citas únicas de este tipo suelen agotar antes de lo normal el alojamiento cercano a las líneas de tren que dan servicio a Bukit Jalil, más de lo que ocurriría un fin de semana cualquiera de finales de noviembre.
 
-El atractivo apenas necesita presentación. Con *Fallen*, publicado en 2003, «Bring Me to Life» y «My Immortal» se convirtieron en canciones que toda una generación se sabe de memoria. La banda nació en Little Rock (Arkansas), y la voz de Lee la ha sostenido a lo largo de todos sus cambios de formación.
+El atractivo apenas necesita explicación. Con *Fallen*, publicado en 2003, "Bring Me to Life" y "My Immortal" se convirtieron en canciones que toda una generación se sabe de memoria. El grupo nació en Little Rock (Arkansas), y la voz de Lee lo ha sostenido a lo largo de todos sus cambios de formación.
 
 ## El Estadio Nacional de Hockey de Bukit Jalil
 
-El recinto forma parte del Complejo Deportivo Nacional de Bukit Jalil, en el sur de Kuala Lumpur. Allí lo conocen como Stadium Hoki Nasional. Se construyó para el hockey sobre hierba y su césped artificial está a cielo abierto.
+El recinto se encuentra dentro del Complejo Deportivo Nacional de Bukit Jalil, en el sur de Kuala Lumpur. En la ciudad se le conoce como Stadium Hoki Nasional (National Hockey Stadium). Se construyó para el hockey sobre hierba y su césped artificial está a cielo abierto.
 
-Sus vecinos son mucho más grandes. Justo al lado se alza el Estadio Nacional de Bukit Jalil, el mayor campo de fútbol del país. Dentro del mismo complejo está también el Axiata Arena, un pabellón cubierto que acoge a muchos artistas en gira. Las noches de grandes conciertos hay carteles y personal que orienta al público entre los distintos edificios.
+Sus vecinos son mucho más grandes. Justo al lado se alza el Estadio Nacional de Bukit Jalil, el mayor campo de fútbol del país. Al mismo complejo pertenece el Axiata Arena, el pabellón cubierto que acoge a muchos artistas en gira. En las noches de grandes conciertos, la señalización y el personal de organización suelen encauzar al público entre los distintos edificios.
 
-Antes de bajar del tren, averigüe por qué puerta debe entrar. El complejo es muy extenso y, si se dirige al lado equivocado del estadio principal, puede tardar bastante en llegar.
+El complejo es muy extenso. Equivocarse de lado del estadio principal puede costar una larga caminata, así que el número de puerta tiene su importancia.
 
 ## Cómo llegar a Bukit Jalil en tren
 
-El tren es la opción más sencilla. La línea Sri Petaling del LRT tiene una parada en **Bukit Jalil**, junto al mismo complejo deportivo. Desde allí se llega a pie al estadio de hockey cruzando el recinto.
+El tren es la opción más sencilla. La línea Sri Petaling del LRT para en la estación **Bukit Jalil**, pegada al complejo deportivo. Desde allí se llega a pie al estadio de hockey cruzando el recinto.
 
-Estas son las conexiones más prácticas con la línea Sri Petaling:
+Estas son las conexiones más útiles con la línea Sri Petaling:
 
-- **Masjid Jamek**: correspondencia con las líneas Ampang y Kelana Jaya; muy cómoda si viene de KLCC o de KL Sentral
-- **Plaza Rakyat**: a pocos minutos a pie de la calle Petaling (Petaling Street), en el barrio chino
-- **Hang Tuah**: correspondencia con el KL Monorail; práctica si sale de Bukit Bintang
+- **Masjid Jamek**: correspondencia con las líneas Ampang y Kelana Jaya, práctica desde KLCC o KL Sentral
+- **Plaza Rakyat**: a pocos pasos de Petaling Street, en el barrio chino
+- **Hang Tuah**: correspondencia con el KL Monorail, cómoda desde Bukit Bintang
 
-También puede ir en coche, aunque las noches de evento el tráfico alrededor del complejo avanza a paso de tortuga y el aparcamiento se llena pronto. Si llega desde el aeropuerto, tome el KLIA Ekspres hasta KL Sentral y continúe en tren.
+También se puede ir en coche, pero en las noches de evento el tráfico alrededor del complejo avanza a paso de tortuga y el aparcamiento se llena pronto. Desde el aeropuerto, el KLIA Ekspres llega hasta KL Sentral, donde hay conexiones ferroviarias con Bukit Jalil.
 
-## Temporada de monzones en un recinto al aire libre
+## Temporada de monzones en un campo descubierto
 
-Este es el detalle que muchos pasan por alto. Noviembre es uno de los meses más lluviosos en Kuala Lumpur, y el estadio de hockey está al aire libre. Los chaparrones suelen llegar a última hora de la tarde o por la noche, justo cuando estará haciendo cola.
+Este es el detalle que mucha gente pasa por alto. Noviembre es uno de los meses más lluviosos en Kuala Lumpur, y el estadio de hockey es un recinto al aire libre. Los chaparrones fuertes suelen llegar a última hora de la tarde o por la noche, justo cuando se forman las colas de los conciertos.
 
-Conviene llevar:
+En esta época, para un concierto al aire libre lo habitual es llevar:
 
-- Un chubasquero ligero. Muchos recintos de conciertos prohíben los paraguas, así que consulte las normas del estadio
+- Un chubasquero ligero, ya que en muchos recintos de conciertos no se permiten paraguas
 - Una bolsa con cierre hermético para proteger el móvil y la entrada
-- Calzado que pueda mojarse sin problema, porque tras un aguacero el césped artificial y los pasillos quedan encharcados
+- Calzado que aguante el agua, porque el césped artificial y los pasillos quedan encharcados tras un aguacero
 - Una camiseta de repuesto para el viaje de vuelta en tren
 
-Aunque deje de llover, el calor no se va. Beba agua a lo largo de toda la tarde, no solo cuando llegue a la puerta.
+Cuando deja de llover, el calor sigue ahí. Beber agua a lo largo de la tarde importa tanto como hacerlo en la puerta.
 
 ## Entradas e información oficial
 
-Por ahora solo se han anunciado la banda, la fecha, la ciudad y el recinto. Para conocer las zonas, la hora de apertura de puertas, los teloneros, las restricciones de edad y los objetos permitidos, acuda a la fuente oficial. Los horarios y las entradas pueden consultarse en la web oficial y en el canal de venta autorizado por el promotor.
+El anuncio se limitó al grupo, la fecha, la ciudad y el recinto. No incluía las zonas del aforo, la hora de apertura de puertas, los teloneros, las restricciones de edad ni la lista de objetos permitidos. La venta oficial correspondía a la plataforma autorizada por el promotor.
 
-Compre únicamente a través de esos canales autorizados. Un concierto único que reúne a seguidores de toda la región atrae a los revendedores, y las transferencias falsas son una de las razones más habituales por las que alguien llega a la puerta sin una entrada válida. Si su entrada está en una aplicación, descárguela antes de salir: cuando miles de personas se concentran en un mismo recinto, la cobertura móvil falla.
+Un concierto único que reúne a público de toda la región atrae a los revendedores, y las transferencias falsas son una de las formas más comunes de acabar en la puerta sin una entrada válida. Además, la cobertura móvil cae cuando miles de personas se concentran en un mismo campo; por eso las entradas en aplicación suelen descargarse con antelación.
 
-## Cómo moverse entre el público de Bukit Jalil
+## Moverse con el público de Bukit Jalil
 
-La mayoría del público pagará el tren de la misma manera. Hágase con una tarjeta **Touch 'n Go**, que se vende en muchas taquillas de estación y en tiendas de conveniencia, y recárguela antes del día del concierto. Los tornos de Rapid KL también aceptan tarjetas bancarias sin contacto. Con cualquiera de las dos opciones se ahorrará las colas que se forman en las máquinas expendedoras al terminar el concierto.
+La mayoría de los asistentes a conciertos en Bukit Jalil paga el tren de la misma manera. La tarjeta **Touch 'n Go** se vende en muchas taquillas de estación y tiendas de conveniencia, y admite recargas previas. Los tornos de Rapid KL también aceptan tarjetas bancarias sin contacto. Con cualquiera de las dos se evita la cola que se forma ante las máquinas expendedoras al terminar un concierto.
 
-Los consejos de quienes frecuentan los conciertos del valle del Klang:
+Así se organizan los habituales de los conciertos del valle del Klang:
 
-- **Coma antes.** El centro comercial Pavilion Bukit Jalil queda a poca distancia y cuenta con un gran patio de comidas y varios restaurantes. Así no dependerá de los tentempiés del estadio.
-- **Llegue con tiempo.** Con zonas asignadas y controles de seguridad, presentarse mucho antes de la apertura de puertas es la forma más tranquila de entrar.
-- **Evite la avalancha de Grab.** En cuanto termina el bis, las tarifas de los vehículos con conductor se disparan y las recogidas se colapsan. Vaya andando hasta el LRT o aléjese unas calles del complejo antes de pedir el coche.
-- **Lleve un documento de identidad.** En los recintos de Malasia es frecuente que se compruebe que el nombre de la entrada coincide con el del documento, así que lleve el pasaporte o una fotocopia.
-- **Cuente con registros de bolsos.** Lleve una bolsa pequeña y ligera para que la cola avance con fluidez.
+- **Comen antes.** El centro comercial Pavilion Bukit Jalil queda a un trayecto corto y cuenta con una gran zona de restauración y varios restaurantes, lo que evita depender de los tentempiés del estadio.
+- **Cuentan con los controles.** Las zonas asignadas y los controles de seguridad ralentizan la entrada, y las colas son más largas justo antes de la apertura de puertas.
+- **Esquivan la avalancha de Grab.** En cuanto termina el bis, los precios de los VTC se disparan y las recogidas se colapsan. Los asiduos van andando hasta el LRT o se alejan unas calles del complejo antes de pedir un coche.
+- **Llevan documentación.** En los recintos malasios es frecuente que se compare el documento de identidad con el nombre de la entrada, así que lo normal es llevar el pasaporte o una fotocopia.
+- **Viajan ligeros.** El registro de bolsos es rutinario, y una bolsa pequeña y ligera agiliza la cola.
 
-Hoy en día, en Malasia apenas se usa el efectivo. El pago con DuitNow QR o con tarjeta está muy extendido, pero conviene llevar algo de dinero en metálico por si algún puesto pequeño no los acepta.
+Hoy en día, en Malasia el efectivo se usa poco. Los pagos con DuitNow QR y con tarjeta están muy extendidos, aunque algunos puestos pequeños prefieren algo de dinero en metálico.
 
-## Aproveche el fin de semana
+## Un fin de semana completo
 
-Para buena parte del público, este concierto justifica el viaje, así que merece la pena quedarse un par de días en la ciudad. Lo más práctico es alojarse cerca de una estación de la línea Sri Petaling, ya sea en el barrio chino, en torno a Plaza Rakyat, o en Bukit Bintang, a través de la correspondencia de Hang Tuah. Desde cualquiera de las dos zonas volverá directamente en tren, sin colas de taxi.
+Para buena parte del público, este concierto justificaba el viaje, y la ciudad merece un par de días. Alojarse cerca de una estación de la línea Sri Petaling es lo más práctico: el barrio chino, en torno a Plaza Rakyat, o Bukit Bintang, con correspondencia en Hang Tuah. Desde ambas zonas se vuelve en tren directo, sin hacer cola para un taxi.
 
-La víspera puede visitar fácilmente las Torres Gemelas Petronas y el parque KLCC. La calle Petaling y el Mercado Central (Central Market) dan para una tarde en el barrio chino. A la mañana siguiente, las cuevas de Batu (Batu Caves) quedan al norte de KL Sentral, a un trayecto en KTM Komuter; antes de media mañana hace más fresco para subir la escalinata. Reserve la noche para el concierto. Los últimos trenes circulan con un horario fijo, así que consulte las últimas salidas antes de entrar.
+Las Torres Gemelas Petronas y el parque KLCC quedan a mano. Petaling Street y el Mercado Central (Central Market) dan para una tarde en el barrio chino. Las Cuevas de Batu (Batu Caves) están al norte de KL Sentral, a un trayecto en KTM Komuter, y sus escaleras resultan más llevaderas antes de media mañana. Los últimos trenes circulan con horario fijo, algo que condiciona cualquier plan nocturno en torno a un concierto en Bukit Jalil.

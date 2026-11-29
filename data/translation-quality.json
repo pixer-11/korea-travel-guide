@@ -39375,11 +39375,11 @@
   "at": "2026-11-09T18:01:41.380Z"
  },
  "ko/kuala-lumpur-mandowave-festival": {
-  "hash": "eef874b4c611",
+  "hash": "eb5c0577c9ae",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 조합이라면 보통 두 가지 성격의 무대를 만나게 됩니다.",
-  "at": "2026-11-09T18:01:51.313Z"
+  "worst": "쿠알라룸푸르는 이런 축제와 잘 어울리는 도시입니다.",
+  "at": "2026-11-29T16:39:31.458Z"
  },
  "zh/kuala-lumpur-mandowave-festival": {
   "hash": "116e4986227a",
@@ -40754,11 +40754,11 @@
   "at": "2026-11-16T17:29:17.739Z"
  },
  "ko/christchurch-coca-cola-christmas-in-the-park-christchurch": {
-  "hash": "073abfe15b9e",
+  "hash": "7360f7d7b971",
   "score": 1,
   "registerBreak": false,
-  "worst": "찾아오는 인파가 약 100,000명에 이르러 남섬에서 하룻밤에 모이는 행사로는 손꼽히는 규모입니다.",
-  "at": "2026-11-16T17:29:19.029Z"
+  "worst": "하룻밤 행사로는 남섬에서 손꼽히는 규모입니다.",
+  "at": "2026-11-29T16:39:29.393Z"
  },
  "ko/christchurch-ravenscar-house-museum": {
   "hash": "7791032941b9",
@@ -42502,5 +42502,75 @@
   "registerBreak": false,
   "worst": "这样的地形把夏天的热气和湿气都困在了城里，所以想在这里办公路赛，只能放在凉爽的月份。",
   "at": "2026-11-29T07:55:40.520Z"
+ },
+ "es/christchurch-coca-cola-christmas-in-the-park-christchurch": {
+  "hash": "48c42423619d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Con las sillas de playa bajas, quienes están detrás siguen viendo el escenario; las sillas altas se ganan miradas de rep",
+  "at": "2026-11-29T16:39:12.147Z"
+ },
+ "es/giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza": {
+  "hash": "72ac97500a2d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El lugar guarda un vínculo familiar con la artista, cuyo padre es de ascendencia libanesa.",
+  "at": "2026-11-29T16:39:13.041Z"
+ },
+ "es/istanbul-carpenter-brut-istanbul": {
+  "hash": "dff9b63d9924",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Los que prefieren mantenerse lejos del pogo se colocan normalmente hacia la mesa de sonido",
+  "at": "2026-11-29T16:39:13.926Z"
+ },
+ "ja/christchurch-coca-cola-christmas-in-the-park-christchurch": {
+  "hash": "51afc1f3a6c5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "2026年のコカ・コーラ・クリスマス・イン・ザ・パークでは、2026年11月28日にハグレー・パークが野外コンサート会場に姿を変える予定でした。",
+  "at": "2026-11-29T16:39:21.066Z"
+ },
+ "ja/da-nang-bep-cuon-a-nang-michelin-selected-2025-2026": {
+  "hash": "829f83f2973b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "特に夕食のピークとなる6:30から午後8時30分は混み合います。",
+  "at": "2026-11-29T16:39:27.575Z"
+ },
+ "ja/giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza": {
+  "hash": "c77e777d9edb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "運転手やポーター、荷物を運んでくれた人はみな、それを当然のこととして期待しています。",
+  "at": "2026-11-29T16:39:28.551Z"
+ },
+ "ko/giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza": {
+  "hash": "155e9fb8b469",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "명소에서 한 번만 열리는 공연에서 팬들이 가장 자주 피해를 보는 곳은 비공식 판매처를 통한 재판매입니다.",
+  "at": "2026-11-29T16:39:30.480Z"
+ },
+ "zh/christchurch-coca-cola-christmas-in-the-park-christchurch": {
+  "hash": "fcc417381f2d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "门票：无。音乐会免费，谁走进来都可以看。",
+  "at": "2026-11-29T16:39:37.505Z"
+ },
+ "zh/da-nang-bep-cuon-a-nang-michelin-selected-2025-2026": {
+  "hash": "4dcfec80f170",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这片区域沿江餐厅林立，离岘港的海滨地带也很近。",
+  "at": "2026-11-29T16:39:38.491Z"
+ },
+ "zh/giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza": {
+  "hash": "49f74b245407",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "埃及的票务通常将入场资格与证件或实名电子票绑定，因此观众一般会随身携带购票时所用的护照或身份证件。",
+  "at": "2026-11-29T16:39:44.170Z"
  }
 }

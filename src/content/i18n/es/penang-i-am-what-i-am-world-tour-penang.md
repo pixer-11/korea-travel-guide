@@ -1,53 +1,53 @@
 ---
 lang: es
 slug: penang-i-am-what-i-am-world-tour-penang
-srcHash: '54b07791a115'
+srcHash: '8ba0114147fb'
 title: 'Gira mundial I AM WHAT I AM en Penang: fechas, entradas y recinto (Penang)'
-description: La gira mundial I AM WHAT I AM llega a Penang el 28 de noviembre de 2026, con concierto en el SPICE Arena de Relau, en el sur de la isla de Penang.
-quickAnswer: La gira mundial I AM WHAT I AM llega a Penang el 28 de noviembre de 2026, con concierto en el SPICE Arena de Relau, en el sur de la isla de Penang. Esta parada de la gira de mandopop se aloja en uno de los principales pabellones cubiertos del estado. Desde George Town o Bayan Lepas, la mayoría del público llega en Grab o en coche.
+description: La parada en Penang de la gira mundial I AM WHAT I AM tenía fecha el 28 de noviembre de 2026 en el SPICE Arena de Relau, en el sur de la isla de Penang.
+quickAnswer: La parada en Penang de la gira mundial I AM WHAT I AM tenía fecha el 28 de noviembre de 2026 en el SPICE Arena de Relau, en el sur de la isla de Penang. Se trataba de un concierto de una gira de mandopop en uno de los principales pabellones cubiertos del estado. Al recinto se llega casi siempre en Grab o en coche desde George Town o Bayan Lepas.
 faq:
-  - q: ¿Cuándo y dónde es el concierto de la gira mundial I AM WHAT I AM en Penang?
-    a: El concierto es el sábado 28 de noviembre de 2026 en el SPICE Arena, que forma parte del complejo de congresos Setia SPICE, en Relau, en la isla de Penang.
+  - q: ¿Cuándo y dónde era la gira mundial I AM WHAT I AM en Penang?
+    a: El concierto estaba programado para el sábado 28 de noviembre de 2026 en el SPICE Arena, que forma parte del complejo de congresos Setia SPICE, en Relau, en la isla de Penang.
   - q: ¿Cómo se llega al SPICE Arena desde George Town?
-    a: La mayoría de la gente va en Grab o en coche. El trayecto dura entre 30 y 40 minutos aproximadamente, y algo más con el tráfico del sábado por la tarde. El pabellón está en el sur de la isla, cerca de Bayan Lepas y del aeropuerto.
-  - q: ¿Dónde suele alojarse el público del concierto?
-    a: Las zonas más próximas al pabellón y al aeropuerto son Bayan Lepas y Bayan Baru. George Town resulta más adecuada para quienes desean recorrer el casco histórico y no les importa un trayecto más largo después del concierto.
-  - q: ¿Dónde se publican las entradas y los planos de asientos?
-    a: El organizador de la gira publica los enlaces de venta, los planos de asientos y las normas de acceso en sus canales oficiales. En los conciertos en pabellones de Malasia, las entradas suelen ser digitales y se escanean desde el móvil en la puerta.
-  - q: ¿Qué se puede hacer cerca del recinto?
-    a: A pocos minutos en coche está el Queensbay Mall, un lugar muy concurrido para cenar antes del concierto. Al terminar, muchos seguidores se dirigen a los centros de comida callejera de Penang para cenar tarde.
+    a: Lo habitual es pedir un Grab o ir en coche. El trayecto dura entre 30 y 40 minutos aproximadamente, y algo más con el tráfico del sábado por la tarde. El pabellón se encuentra en el sur de la isla, cerca de Bayan Lepas y del aeropuerto.
+  - q: ¿Dónde suele alojarse el público de los conciertos?
+    a: Bayan Lepas y Bayan Baru son las zonas más cercanas al pabellón y al aeropuerto. George Town conviene a quienes desean recorrer el casco histórico y no les importa un viaje más largo al terminar el concierto.
+  - q: ¿Dónde se publicaban las entradas y los planos de asientos?
+    a: La venta de entradas y el plano de asientos de este concierto dependían del organizador de la gira, no del recinto. En los grandes conciertos de Malasia, las entradas suelen ser digitales y se escanean desde el móvil en el acceso.
+  - q: ¿Qué hay cerca del recinto?
+    a: A pocos minutos en coche está Queensbay Mall, un lugar muy concurrido para cenar antes de los conciertos en el pabellón. Al terminar, muchos aficionados acuden a los mercados de comida callejera de Penang para cenar tarde.
 ---
 
-## Una sola noche en un solo pabellón
+## Una noche, un pabellón
 
-Penang es una de las paradas de esta gira de mandopop. El concierto de la gira mundial I AM WHAT I AM en el SPICE Arena es el sábado 28 de noviembre de 2026. Los enlaces de venta, los planos de asientos y el horario de apertura de puertas los publica el organizador en sus propios canales. En esta guía encontrará información sobre el recinto, sobre cómo llegar y sobre el desarrollo de la noche.
+Esta era la fecha de Penang dentro de una gira de mandopop. La gira mundial I AM WHAT I AM tenía cita en el SPICE Arena el sábado 28 de noviembre de 2026. Los enlaces de venta, los planos de asientos y el horario de apertura de puertas dependían del organizador, no del recinto.
 
-Un concierto de mandopop encaja muy bien en Penang. En la isla se hablan a diario el hokkien y el mandarín, de modo que el público es sobre todo local. A él se suman seguidores llegados de Kedah, de Perak y de Seberang Perai, en la otra orilla del estrecho.
+Penang es un buen escenario para el mandopop. En la isla, el hokkien y el mandarín forman parte de la vida diaria, de modo que el público de estos conciertos es sobre todo local, junto con aficionados llegados de Kedah, de Perak y de Seberang Perai, al otro lado del estrecho.
 
-## Así es el SPICE Arena
+## El SPICE Arena por dentro
 
-El SPICE Arena forma parte del complejo Setia SPICE, el principal centro de congresos y exposiciones de Penang. Al tratarse de un pabellón cerrado y climatizado, la lluvia tropical no afecta al espectáculo. Alrededor del pabellón se distribuyen las salas de congresos y unos jardines que se llenan de seguidores antes y después de cada concierto.
+El SPICE Arena pertenece al complejo Setia SPICE, el principal centro de congresos y exposiciones de Penang. Al tratarse de un pabellón cerrado y climatizado, la lluvia tropical no afecta a los espectáculos. Alrededor se distribuyen las salas de congresos y unos jardines que se llenan de aficionados antes y después de cada concierto.
 
-Los asientos rodean la pista central. Sin embargo, la distribución concreta de esta gira no depende del edificio, sino del plano de asientos del organizador. En el vestíbulo exterior suelen instalarse grandes puestos de merchandising y mesas de los clubes de fans.
+Las localidades rodean la pista central. La distribución concreta de esta gira figuraba en el plano de asientos del organizador, no en el del edificio. Los grandes puestos de artículos oficiales y las mesas de los clubes de fans suelen instalarse en el vestíbulo exterior de la sala.
 
 ## Cómo llegar a Relau
 
-El pabellón se encuentra en Relau, en el sur de la isla. Bayan Lepas y el Aeropuerto Internacional de Penang quedan a pocos minutos en coche hacia el sur, y muy cerca está también el extremo insular del primer puente de Penang (Penang Bridge).
+El pabellón se encuentra en Relau, en el sur de la isla. Bayan Lepas y el Aeropuerto Internacional de Penang quedan a pocos minutos en coche hacia el sur, y muy cerca está también el extremo insular del primer Puente de Penang.
 
-- **Desde George Town:** el trayecto en coche dura entre 30 y 40 minutos aproximadamente, aunque se alarga el sábado por la tarde por el tráfico de la autopista Jelutong (Jelutong Expressway).
-- **Desde el aeropuerto:** es uno de los traslados más cortos a cualquier recinto de Penang, por lo que muchos seguidores que vuelan desde Kuala Lumpur o Singapur se alojan cerca de Bayan Lepas.
-- **En VTC:** la mayor parte del público llega en Grab. A la salida, conseguir coche cuesta, ya que todo el pabellón se vacía a la vez.
-- **Desde la península:** quienes vienen del continente suelen cruzar en coche el puente de Penang, que desemboca en la isla cerca del recinto.
+- **Desde George Town:** unos 30–40 minutos en coche, más con el tráfico del sábado por la tarde en la autopista de Jelutong (Jelutong Expressway).
+- **Desde el aeropuerto:** es uno de los traslados más cortos a cualquier recinto de Penang, por lo que los aficionados que llegan en avión desde Kuala Lumpur o Singapur suelen alojarse cerca de Bayan Lepas.
+- **En vehículo con conductor:** la mayoría del público llega en Grab. A la salida, las recogidas son lentas porque todo el pabellón se vacía a la vez.
+- **Desde la península:** lo habitual es cruzar en coche el Puente de Penang, que desemboca en la isla cerca del recinto.
 
-A pocos minutos en coche está el centro comercial Queensbay Mall, un punto de encuentro habitual para cenar antes del concierto. Los hoteles más cercanos se encuentran en Bayan Lepas y Bayan Baru. Quienes prefieren estar en el casco histórico suelen alojarse en George Town y asumen un trayecto más largo.
+Queensbay Mall, a pocos minutos en coche, es un punto de encuentro habitual para cenar antes del concierto. Los hoteles de Bayan Lepas y Bayan Baru son los más próximos para dormir. Quienes prefieren el casco histórico suelen alojarse en George Town y asumen un trayecto más largo.
 
-## Cómo transcurre una noche de concierto en el SPICE
+## Así funciona una noche de concierto en el SPICE
 
-Los conciertos en pabellones de Malasia siguen una pauta bastante previsible. Como en los puestos se agotan enseguida las tallas más solicitadas, los seguidores suelen llegar con bastante antelación a la apertura de puertas para comprar merchandising. En la entrada se revisan los bolsos. En este tipo de conciertos en Malasia es habitual que no se permita el acceso con cámaras profesionales, trípodes ni comida del exterior; lo que se admite en esta gira figura en las condiciones del organizador.
+Los grandes conciertos en Malasia siguen una pauta bastante previsible. Los aficionados suelen llegar con mucha antelación a la apertura de puertas para comprar artículos oficiales, ya que las tallas más solicitadas se agotan en los puestos. En la entrada se revisan los bolsos. En este tipo de conciertos en Malasia es frecuente que no se permitan cámaras profesionales, trípodes ni comida del exterior; lo autorizado en esta gira lo fijaban las condiciones del organizador.
 
-- **Entradas:** son digitales y se escanean desde el móvil en la puerta. El público suele llevar el teléfono cargado de casa en lugar de depender del wifi del recinto.
-- **Pagos en los puestos:** se aceptan ampliamente las tarjetas y monederos electrónicos como Touch 'n Go eWallet y DuitNow QR, aunque en los puestos pequeños sigue siendo útil llevar efectivo.
-- **Cultura fan:** en los conciertos de mandopop son habituales las barras de luz, las pancartas y los cánticos de los clubes de fans. Corear los grandes éxitos no solo no está mal visto, sino que forma parte de la experiencia.
-- **Salida:** para evitar la aglomeración en la zona principal de recogida, muchos esperan entre 20 y 30 minutos dentro del recinto o caminan hasta una calle más tranquila antes de pedir un Grab.
+- **Entradas:** son digitales y se escanean desde el móvil en el acceso. El público suele llevar el teléfono cargado de antemano en lugar de depender de la wifi del recinto.
+- **Pago en los puestos:** se aceptan ampliamente tarjetas y monederos electrónicos como Touch 'n Go eWallet y DuitNow QR, aunque el efectivo sigue siendo útil en los puestos más pequeños.
+- **Cultura de fans:** en los conciertos de mandopop son habituales las barras de luz, las pancartas y los cánticos de los clubes de fans. Corear los éxitos está bien visto.
+- **La salida:** muchos prefieren esperar entre 20 y 30 minutos dentro del recinto, o caminar hasta una calle más tranquila antes de pedir un Grab, para evitar la aglomeración en la zona principal de recogida.
 
-Tras los bises, la animada oferta nocturna de comida callejera de Penang es un buen broche final. De regreso a George Town, muchos seguidores paran por el camino en algún centro de comida callejera (hawker centre) para tomar un char koay teow o un cuenco de Hokkien mee.
+Tras el bis, la oferta nocturna de comida callejera de Penang es un buen broche final. Quienes regresan a George Town suelen detenerse por el camino en algún mercado de puestos de comida para tomar un char koay teow o un cuenco de Hokkien mee.
