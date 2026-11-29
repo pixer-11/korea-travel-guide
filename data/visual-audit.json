@@ -7823,8 +7823,8 @@
  "chamonix-grotte-de-glace\u0001https://fastly.4sqi.net/img/general/original/58890857_qyQo-u369dfwzjMI11XVnom4SM5xHZx9IpB71USocHs.jpg": {
   "slug": "chamonix-grotte-de-glace",
   "verdict": "MATCH",
-  "reason": "patrol replace: Person in ice cave, Chamonix glacier environment",
-  "at": "2026-11-25T19:36:15.356Z"
+  "reason": "patrol replace: Snorkeler in glacial meltwater, Chamonix ice cave",
+  "at": "2026-11-29T19:36:13.053Z"
  },
  "chamonix-grotte-de-glace\u0001https://live.staticflickr.com/1297/5186220119_5b70b20958_b.jpg": {
   "slug": "chamonix-grotte-de-glace",
@@ -7873,6 +7873,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Mountain wildlife park landscape near Chamonix, plausible representative view",
   "at": "2026-09-20T07:49:50.794Z"
+ },
+ "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": {
+  "slug": "chamonix-telepherique-aiguille-du-midi",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Chamonix cable car station with branded gondola visible",
+  "at": "2026-11-29T19:36:18.939Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://upload.wikimedia.org/wikipedia/commons/7/75/Chamonix_-_Le_Telepherique_de_l_aiguille_du_midi_-_panoramio.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -19948,6 +19954,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: unattractive banner by eye: construction netting, slum rooftops, rail yard, restaurant sign, another event's crowd, grey sky, scrub (owner photo review 2026-11-13)",
   "at": "2026-11-12T15:42:47.266Z"
+ },
+ "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/3958119_j85trDl1sIR79_6CkAUvQ70QQSAG-7qmSPUt5581diM.jpg": {
+  "slug": "kuala-lumpur-kapitan-s-club",
+  "verdict": "WEAK",
+  "reason": "patrol replace: Indian bread/dosa with condiments, plausibly Malaysian resta",
+  "at": "2026-11-29T19:36:36.029Z"
  },
  "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/5813125_RjP0tvKbIWkiJCDwCOSPzRTHydeWwrIgkOtzMQxmo9o.jpg": {
   "slug": "kuala-lumpur-kapitan-s-club",
@@ -37787,9 +37799,9 @@
  },
  "tainan-moonrock-cafe\u0001https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg": {
   "slug": "tainan-moonrock-cafe",
-  "verdict": "WEAK",
-  "reason": "patrol replace: Bar setting, but no specific Moonrock Cafe identifier",
-  "at": "2026-11-28T19:36:17.905Z"
+  "verdict": "MATCH",
+  "reason": "patrol re-check: Bar interior with smoked drink, plausible cafe scene",
+  "at": "2026-11-29T19:36:49.392Z"
  },
  "tainan-shennong-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/%E7%A5%9E%E8%BE%B2%E8%A1%97_Shennong_Street_Tainan_City02.jpg/1920px-%E7%A5%9E%E8%BE%B2%E8%A1%97_Shennong_Street_Tainan_City02.jpg": {
   "slug": "tainan-shennong-street",
