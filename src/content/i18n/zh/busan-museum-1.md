@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: busan-museum-1
-srcHash: '5850a4e47aeb'
+srcHash: 'c4302bd6dbd6'
 title: MUSEUM 1：釜山旅游指南（4.3★）
-description: MUSEUM 1 是位于海云台Centum City内的当代艺术与设计空间，很适合和新世界Centum City店／BEXCO的下午行程搭配游览。4.3★（1,554条评价）——看看游客怎么说，附开放时间与实用建议。
+description: MUSEUM 1 是位于海云台Centum City内的当代艺术与设计空间，很适合和新世界Centum City店／BEXCO的下午行程搭配游览。4.3★（1,612条评价）——看看游客怎么说，附开放时间与实用建议。
 quickAnswer: MUSEUM 1 是位于海云台Centum City内的一处当代艺术与设计空间，很适合搭配新世界Centum City店／BEXCO的下午行程一起逛。想避开人潮，建议工作日上午10点到晚上7点之间前往；如果只能安排在周末，尽量选早上或傍晚，避开中午到下午6点这段高峰时间。参观全部展览大约需要预留一个半到两个小时。
 faq:
   - q: 没有车怎么去MUSEUM 1？

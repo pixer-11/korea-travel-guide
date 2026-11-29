@@ -28,7 +28,7 @@ place:
   name: Namaste Haeundae
   address: '7 Haeundaehaebyeon-ro 265beon-gil, Haeundae, Busan, South Korea'
   rating: 4.8
-  userRatingsTotal: 3366
+  userRatingsTotal: 3501
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=2666199162583714782&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -77,7 +77,7 @@ faq:
       and the Dalmaji-gil coastal road are all within easy walking or short taxi
       distance.
 aiGenerated: true
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 
 ## Why go

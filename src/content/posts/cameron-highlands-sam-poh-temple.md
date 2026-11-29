@@ -2,7 +2,7 @@
 title: 'Sam Poh Temple: Cameron Highlands Travel Guide (4.4★)'
 description: >-
   Sam Poh Temple is a large, brightly painted Buddhist temple complex on the
-  edge of Brinchang, open daily 8am–5pm with free entry. 4.4★ (1,392 reviews) —
+  edge of Brinchang, open daily 8am–5pm with free entry. 4.4★ (1,410 reviews) —
   what visitors say, hours, and tips.
 country: Malaysia
 region: Cameron Highlands
@@ -29,7 +29,7 @@ place:
   name: Sam Poh Temple
   address: 'Jalan Pecah Batu, Brinchang, 39000 Brinchang, Pahang, Malaysia'
   rating: 4.4
-  userRatingsTotal: 1392
+  userRatingsTotal: 1410
   googleMapsUrl: >-
     https://maps.google.com/?cid=13154735097009416827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       upper terrace without rushing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

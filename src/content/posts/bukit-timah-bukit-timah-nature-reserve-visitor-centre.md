@@ -3,7 +3,7 @@ title: 'Bukit Timah Nature Reserve Visitor Centre: Travel Guide'
 description: >-
   Bukit Timah Nature Reserve Visitor Centre, on Hindhede Drive, is the gateway
   to Singapore's largest patch of primary rainforest and the summit trail up
-  Bukit Timah Hill. 4.5★ (1,046 reviews) — what visitors say, hours, and tips.
+  Bukit Timah Hill. 4.5★ (1,052 reviews) — what visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: hidden-gem
@@ -21,7 +21,7 @@ place:
   name: Bukit Timah Nature Reserve Visitor Centre
   address: '177 Hindhede Dr, Singapore 589333'
   rating: 4.5
-  userRatingsTotal: 1046
+  userRatingsTotal: 1052
   googleMapsUrl: >-
     https://maps.google.com/?cid=16434988379638190259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       to book ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

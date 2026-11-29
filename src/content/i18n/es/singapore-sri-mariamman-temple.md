@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: singapore-sri-mariamman-temple
-srcHash: '2cbb8cbec4b2'
+srcHash: 'c4fae66099e7'
 title: 'Templo Sri Mariamman: Guía de viaje de Singapur (4,5★)'
-description: 'El templo Sri Mariamman, en el barrio chino (Chinatown) de Singapur, es el templo hindú más antiguo de la ciudad, construido en 1827. Abre a diario de 6:00 a 12:00 y de 18:00 a 21:00. 4,5★ (5.829 reseñas): lo que opinan los visitantes, horarios y consejos.'
+description: 'El templo Sri Mariamman, en el barrio chino (Chinatown) de Singapur, es el templo hindú más antiguo de la ciudad, construido en 1827. Abre a diario de 6:00 a 12:00 y de 18:00 a 21:00. 4,5★ (5.967 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Mariamman, en el barrio chino (Chinatown) de Singapur, es el templo hindú más antiguo de la ciudad, construido en 1827, y abre a diario de 6:00 a 12:00 y de 18:00 a 21:00. Se encuentra en South Bridge Road, a poca distancia a pie de la estación Chinatown MRT, y lo mejor es visitarlo a primera hora de la mañana, antes de que aprieten el calor y las multitudes. Allí encontrarás la torre gopuram, la entrada descalzo obligatoria y un santuario realmente activo, no una pieza de museo.
 faq:
   - q: ¿Cuál es el horario del templo Sri Mariamman?

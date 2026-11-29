@@ -28,7 +28,7 @@ place:
   name: Huinnyeoul Culture Village
   address: '1043 Yeongseon-dong 4(sa)-ga, Yeongdo-gu, Busan, South Korea'
   rating: 4.4
-  userRatingsTotal: 8990
+  userRatingsTotal: 9235
   googleMapsUrl: >-
     https://maps.google.com/?cid=3504597675723064970&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -103,7 +103,7 @@ faq:
       tends to draw fewer tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 
 ## Why go

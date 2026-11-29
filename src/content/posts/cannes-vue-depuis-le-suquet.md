@@ -21,7 +21,7 @@ place:
   name: vue depuis Le Suquet
   address: 'Musée de La Castre, 06400 Cannes, France'
   rating: 4.8
-  userRatingsTotal: 71
+  userRatingsTotal: 79
   googleMapsUrl: >-
     https://maps.google.com/?cid=15432203260429218514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,12 +62,13 @@ faq:
       within about 15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cannes_from_Suquet_Tower_03.jpg/3840px-Cannes_from_Suquet_Tower_03.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cannes_from_Suquet_Tower_03.jpg/3840px-Cannes_from_Suquet_Tower_03.jpg
   credit: 'Photo: Spike / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Cannes_from_Suquet_Tower_03.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Cannes_from_Suquet_Tower_03.jpg'
   focus:
     x: 50
     'y': 50

@@ -2,7 +2,7 @@
 title: 'Yongdusan Park: Busan Travel Guide (4.3★)'
 description: >-
   Yongdusan Park is Busan's hilltop green space in Jung-gu, best known for Busan
-  Tower and its city-and-harbor views. 4.3★ (6,575 reviews) — what visitors say,
+  Tower and its city-and-harbor views. 4.3★ (6,710 reviews) — what visitors say,
   hours, and tips.
 country: South Korea
 region: Busan
@@ -27,7 +27,7 @@ place:
   name: Yongdusan Park
   address: '37-55 Yongdusan-gil, Jung-gu, Busan, South Korea'
   rating: 4.3
-  userRatingsTotal: 6575
+  userRatingsTotal: 6710
   googleMapsUrl: >-
     https://maps.google.com/?cid=13697469878737283391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,12 @@ place:
 tags:
   - busan
   - park
-quickAnswer: Yongdusan Park is Busan's hilltop green space in Jung-gu, best known for Busan Tower and its city-and-harbor views. It's open 24 hours, so slip in early — weekends are calmest between 7am and 8am, while weekday mornings and evenings (7am–8am and 10pm–11pm) stay manageable too. Avoid the 10am–9pm weekend crush if you want the escalators and viewpoints to yourself.
+quickAnswer: >-
+  Yongdusan Park is Busan's hilltop green space in Jung-gu, best known for Busan
+  Tower and its city-and-harbor views. It's open 24 hours, so slip in early —
+  weekends are calmest between 7am and 8am, while weekday mornings and evenings
+  (7am–8am and 10pm–11pm) stay manageable too. Avoid the 10am–9pm weekend crush
+  if you want the escalators and viewpoints to yourself.
 faq:
   - q: How do I get to Yongdusan Park by subway?
     a: >-
@@ -84,8 +89,9 @@ faq:
       you go since it can change.
   - q: When is the quietest time to visit?
     a: >-
-      On weekdays it's calmest from 7am to 8am and from 10pm to 11pm. On weekends, the only
-      quiet stretch is early, 7am to 8am, before crowds build.
+      On weekdays it's calmest from 7am to 8am and from 10pm to 11pm. On
+      weekends, the only quiet stretch is early, 7am to 8am, before crowds
+      build.
   - q: How long should I plan to spend there?
     a: >-
       Budget 45 minutes to an hour for the park's paths and monuments, plus
@@ -97,7 +103,7 @@ faq:
       central Busan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 ## Why Yongdusan Park anchors a Busan visit
 

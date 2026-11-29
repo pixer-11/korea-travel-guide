@@ -2,7 +2,7 @@
 title: 'Cai Rang Market: Can Tho Travel Guide (4.4★)'
 description: >-
   Cai Rang floating market runs daily from roughly 5am to 8am, before the Mekong
-  sun gets brutal and before the wholesale boats thin out. 4.4★ (813 reviews) —
+  sun gets brutal and before the wholesale boats thin out. 4.4★ (831 reviews) —
   what visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
@@ -28,7 +28,7 @@ place:
   name: Cai Rang Market
   address: '63/2 Trần Hưng Đạo, Cái Răng, Cần Thơ, Vietnam'
   rating: 4.4
-  userRatingsTotal: 813
+  userRatingsTotal: 831
   googleMapsUrl: >-
     https://maps.google.com/?cid=9291489992200834212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       calmer than weekends, when more group tours arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 
 ## Why Cai Rang is worth the early wake-up

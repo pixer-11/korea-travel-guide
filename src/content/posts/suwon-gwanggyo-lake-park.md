@@ -1,55 +1,86 @@
 ---
-title: "Gwanggyo Lake Park: Suwon Travel Guide (4.6★)"
-description: "Gwanggyo Lake Park in Suwon's Yeongtong-gu district is a free, 24-hour urban park built around two connected reservoirs, Woncheon and Sinsan, ringed by forested trails and a long lakeside boardwalk. 4.6★ (6,153 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Suwon"
-category: "attraction"
-pubDate: "2026-08-29T13:15:37.187Z"
+title: 'Gwanggyo Lake Park: Suwon Travel Guide (4.6★)'
+description: >-
+  Gwanggyo Lake Park in Suwon's Yeongtong-gu district is a free, 24-hour urban
+  park built around two connected reservoirs, Woncheon and Sinsan, ringed by
+  forested trails and a long lakeside boardwalk. 4.6★ (6,167 reviews) — what
+  visitors say, hours, and tips.
+country: South Korea
+region: Suwon
+category: attraction
+pubDate: '2026-08-29T13:15:37.187Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%283%29.jpg/1920px-%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%283%29.jpg"
-  credit: "Photo: Jocelyndurrey This photo was taken with LG G3 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_(3).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%283%29.jpg/1920px-%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%283%29.jpg
+  credit: >-
+    Photo: Jocelyndurrey This photo was taken with LG G3 / Wikimedia Commons (CC
+    BY-SA 4.0)
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_(3).jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJAZZYbz5bezURpK5_V17-nRU"
-  name: "Gwanggyo Lake Park"
-  address: "102 Gwanggyohosu-ro, Ha-dong, Yeongtong-gu, Suwon, Gyeonggi-do, South Korea"
+  id: ChIJAZZYbz5bezURpK5_V17-nRU
+  name: Gwanggyo Lake Park
+  address: '102 Gwanggyohosu-ro, Ha-dong, Yeongtong-gu, Suwon, Gyeonggi-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 6153
-  googleMapsUrl: "https://maps.google.com/?cid=1557680727288426148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 6167
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1557680727288426148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.2830911
   lng: 127.0659215
-  phone: "+82 31-228-4198"
+  phone: +82 31-228-4198
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "suwon"
-  - "park"
-quickAnswer: "Gwanggyo Lake Park in Suwon's Yeongtong-gu district is a free, 24-hour urban park built around two connected reservoirs, Woncheon and Sinsan, ringed by forested trails and a long lakeside boardwalk. It's very popular, especially on weekend evenings and during the spring and autumn light festivals, so aim for a weekday morning or right after sunrise if you want the paths to yourself. Budget two to three hours for a full lake loop, longer if you climb into the surrounding hillside trails."
+  - suwon
+  - park
+quickAnswer: >-
+  Gwanggyo Lake Park in Suwon's Yeongtong-gu district is a free, 24-hour urban
+  park built around two connected reservoirs, Woncheon and Sinsan, ringed by
+  forested trails and a long lakeside boardwalk. It's very popular, especially
+  on weekend evenings and during the spring and autumn light festivals, so aim
+  for a weekday morning or right after sunrise if you want the paths to
+  yourself. Budget two to three hours for a full lake loop, longer if you climb
+  into the surrounding hillside trails.
 faq:
-  - q: "How do I get to Gwanggyo Lake Park from central Suwon?"
-    a: "Take the Suin-Bundang Line to Gwanggyo Jungang Station; several exits lead directly to the lake's plaza side. It's also a short taxi ride from Suwon Station."
-  - q: "Is there an entrance fee?"
-    a: "No, the park is free to enter and open 24 hours every day, so there's no ticket to book in advance."
-  - q: "When is the quietest time to visit?"
-    a: "Weekday mornings are calmest. Weekend evenings, especially around fountain-show times, draw the heaviest crowds, so avoid those if you want space on the boardwalk."
-  - q: "How long should I plan to spend here?"
-    a: "Budget 40 minutes for a loop around just the smaller Sinsan-ho lake, or two to three hours for the fuller loop including Woncheon-ho and the surrounding forest paths."
-  - q: "What's the best season to visit?"
-    a: "Early April for cherry blossoms along the western paths, or late October into November for maple and ginkgo colour. Both are peak weekend crowd times, so a weekday visit helps."
+  - q: How do I get to Gwanggyo Lake Park from central Suwon?
+    a: >-
+      Take the Suin-Bundang Line to Gwanggyo Jungang Station; several exits lead
+      directly to the lake's plaza side. It's also a short taxi ride from Suwon
+      Station.
+  - q: Is there an entrance fee?
+    a: >-
+      No, the park is free to enter and open 24 hours every day, so there's no
+      ticket to book in advance.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekday mornings are calmest. Weekend evenings, especially around
+      fountain-show times, draw the heaviest crowds, so avoid those if you want
+      space on the boardwalk.
+  - q: How long should I plan to spend here?
+    a: >-
+      Budget 40 minutes for a loop around just the smaller Sinsan-ho lake, or
+      two to three hours for the fuller loop including Woncheon-ho and the
+      surrounding forest paths.
+  - q: What's the best season to visit?
+    a: >-
+      Early April for cherry blossoms along the western paths, or late October
+      into November for maple and ginkgo colour. Both are peak weekend crowd
+      times, so a weekday visit helps.
 aiGenerated: true
 draft: false
+updatedDate: '2026-11-29'
 ---
 
 Gwanggyo Lake Park sits in the middle of one of Suwon's newest districts, and it shows: glass apartment towers and office blocks rise directly behind the treeline, framing the water like a backdrop nobody quite expects in a Korean park. The park itself is built around two reservoirs, Woncheon-ho and Sinsan-ho, joined by a long pedestrian bridge and wrapped almost entirely in a wooden boardwalk.

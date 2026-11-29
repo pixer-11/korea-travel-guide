@@ -3,7 +3,7 @@ title: 'Tophane Clock Tower: Bursa Travel Guide (4.7★)'
 description: >-
   Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a
   15-meter neoclassical tower rebuilt in 1905 that's free to visit any hour, day
-  or night. 4.7★ (26,731 reviews) — what visitors say, hours, and tips.
+  or night. 4.7★ (27,128 reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Bursa
 category: attraction
@@ -21,7 +21,7 @@ place:
   name: Tophane Clock Tower
   address: 'Tophane Park, Osmangazi, Yiğitler Cd., 16040 Osmangazi̇/Bursa, Türkiye'
   rating: 4.7
-  userRatingsTotal: 26731
+  userRatingsTotal: 27128
   googleMapsUrl: >-
     https://maps.google.com/?cid=11238348889698067608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       Cami plus the Koza Han bazaar are about 15–20 minutes downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

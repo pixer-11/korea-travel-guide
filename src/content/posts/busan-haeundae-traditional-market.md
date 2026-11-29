@@ -2,7 +2,7 @@
 title: 'Haeundae Traditional Market: Busan Travel Guide (4.2★)'
 description: >-
   Haeundae Traditional Market is a covered alley of street food and produce
-  stalls just back from Haeundae Beach, open daily 9am–10pm. 4.2★ (3,486
+  stalls just back from Haeundae Beach, open daily 9am–10pm. 4.2★ (3,580
   reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Busan
@@ -21,7 +21,7 @@ place:
   name: Haeundae Traditional Market
   address: '22-1 Gunam-ro 41beon-gil, Haeundae, Busan, South Korea'
   rating: 4.2
-  userRatingsTotal: 3486
+  userRatingsTotal: 3580
   googleMapsUrl: >-
     https://maps.google.com/?cid=15417742290736329149&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       seaward end. Bring cash — many stalls don't take cards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 
 ## Why go

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-gukje-market
-srcHash: 'ae56e2294d21'
+srcHash: 'a44b7cdab36c'
 title: 'Mercado Gukje: Guía de viaje de Busan'
 description: El mercado Gukje, en el distrito Jung-gu de Busan, es un extenso mercado de la posguerra que se explora mejor a pie durante 1,5–2 horas, idealmente a última hora de la tarde, cuando los puestos de comida se ponen en marcha.
 quickAnswer: El mercado Gukje, en el distrito Jung-gu de Busan, es un extenso mercado de la posguerra que se explora mejor a pie durante 1,5–2 horas, idealmente a última hora de la tarde, cuando los puestos de comida se ponen en marcha. Toma la Línea 1 del metro de Busan hasta la estación Jagalchi (salida 3) o la estación Nampo (salida 3), y luego camina unos 5–10 minutos tierra adentro. Combínalo con el vecino Bupyeong Kkangtong Market (callejón de comida nocturna) y Nampo-dong para un recorrido de medio día.
@@ -22,7 +22,7 @@ faq:
 
 El mercado Gukje no es una atracción turística cuidadosamente diseñada: es un mercado en funcionamiento que abastece a Busan de productos cotidianos desde el caos de la Guerra de Corea, cuando refugiados y comerciantes desplazados montaron puestos para vender lo que pudieran conseguir, incluidos excedentes militares estadounidenses. Ese origen sigue siendo visible en la disposición del mercado: callejones estrechos que se despliegan desde Gukjesijang 2-gil, repletos de tiendas que venden herramientas de segunda mano, telas, utensilios de cocina, aperitivos importados y chaquetas de excedentes militares, junto a puestos de souvenirs más recientes.
 
-Con una calificación de 4.1 en casi 13,000 reseñas, se nota que es una parte activa de la ciudad y no un montaje para fotos, lo cual es precisamente su atractivo para quienes quieren ver la historia comercial de Busan en lugar de una versión reempaquetada de ella.
+Con una calificación de 4.2 en casi 13,000 reseñas, se nota que es una parte activa de la ciudad y no un montaje para fotos, lo cual es precisamente su atractivo para quienes quieren ver la historia comercial de Busan en lugar de una versión reempaquetada de ella.
 
 ## Cómo llegar
 

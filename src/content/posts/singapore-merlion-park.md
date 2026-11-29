@@ -1,44 +1,52 @@
 ---
-title: "Merlion Park: Singapore Travel Guide (4.6★)"
-description: "Merlion Park sits right on Singapore's Marina Bay waterfront, open 24 hours, and the quietest window to see the 70-ton Merlion statue without a crowd is 7am–9am on weekdays or 7am–8am on weekends. 4.6★ (76,522 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Singapore"
-category: "attraction"
-pubDate: "2026-08-29T13:16:24.230Z"
+title: 'Merlion Park: Singapore Travel Guide (4.6★)'
+description: >-
+  Merlion Park sits right on Singapore's Marina Bay waterfront, open 24 hours,
+  and the quietest window to see the 70-ton Merlion statue without a crowd is
+  7am–9am on weekdays or 7am–8am on weekends. 4.6★ (77,484 reviews) — what
+  visitors say, hours, and tips.
+country: Singapore
+region: Singapore
+category: attraction
+pubDate: '2026-08-29T13:16:24.230Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Singapore_Merlion_BCT.jpg/1920px-Singapore_Merlion_BCT.jpg"
-  credit: "Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Singapore_Merlion_BCT.jpg/1920px-Singapore_Merlion_BCT.jpg
+  credit: 'Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Singapore_Merlion_BCT.jpg'
   focus:
     x: 65
-    y: 30
+    'y': 30
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Singapore_%28SG%29%2C_Merlion_--_2019_--_4496.jpg/3840px-Singapore_%28SG%29%2C_Merlion_--_2019_--_4496.jpg"
-    credit: "Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4496.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Singapore_%28SG%29%2C_Merlion_--_2019_--_4496.jpg/3840px-Singapore_%28SG%29%2C_Merlion_--_2019_--_4496.jpg
+    credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Merlion_--_2019_--_4496.jpg
 place:
-  id: "ChIJBTYg1g4Z2jERp_MBbu5erWY"
-  name: "Merlion Park"
-  address: "1 Fullerton Rd, Singapore 049213"
+  id: ChIJBTYg1g4Z2jERp_MBbu5erWY
+  name: Merlion Park
+  address: '1 Fullerton Rd, Singapore 049213'
   rating: 4.6
-  userRatingsTotal: 76522
-  googleMapsUrl: "https://maps.google.com/?cid=7398674140980442023&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 77484
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7398674140980442023&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.2867449
   lng: 103.85438719999999
-  phone: "+65 6736 6622"
+  phone: +65 6736 6622
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-08-29
+    updated: 2026-08-29T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -62,24 +70,41 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_59577265357562424d5f7052456a325a346731675954424a496843"
+    venueId: ven_59577265357562424d5f7052456a325a346731675954424a496843
 tags:
-  - "singapore"
-  - "park"
-quickAnswer: "Merlion Park sits right on Singapore's Marina Bay waterfront, open 24 hours, and the quietest window to see the 70-ton Merlion statue without a crowd is 7am–9am on weekdays or 7am–8am on weekends. Weekend afternoons and evenings (11am–11pm) are the busiest stretch, so if you want clear photo space, come at dawn instead. It takes about 20-30 minutes to see the statue and skyline, longer if you linger for the evening light show."
+  - singapore
+  - park
+quickAnswer: >-
+  Merlion Park sits right on Singapore's Marina Bay waterfront, open 24 hours,
+  and the quietest window to see the 70-ton Merlion statue without a crowd is
+  7am–9am on weekdays or 7am–8am on weekends. Weekend afternoons and evenings
+  (11am–11pm) are the busiest stretch, so if you want clear photo space, come at
+  dawn instead. It takes about 20-30 minutes to see the statue and skyline,
+  longer if you linger for the evening light show.
 faq:
-  - q: "What is the quietest time to visit Merlion Park?"
-    a: "Weekdays it's calmest between 7am and 9am; on weekends the quiet window is narrower, 7am to 8am, before tour groups arrive."
-  - q: "Is there an entrance fee for Merlion Park?"
-    a: "No, the park is free and open 24 hours with no gate or ticket required."
-  - q: "How do I get to Merlion Park by public transport?"
-    a: "Take the MRT to Raffles Place station (North-South or East-West line), exit H, then walk about 10 minutes along the river."
-  - q: "How long should I spend at Merlion Park?"
-    a: "Most visitors need 20 to 30 minutes for the statue and skyline views; allow extra time if you're staying for an evening light show across the bay."
-  - q: "Is Merlion Park crowded?"
-    a: "Yes, it's one of the busiest single attractions in Singapore, especially weekend afternoons and evenings from 11am to 11pm, so mornings are your best bet for space."
+  - q: What is the quietest time to visit Merlion Park?
+    a: >-
+      Weekdays it's calmest between 7am and 9am; on weekends the quiet window is
+      narrower, 7am to 8am, before tour groups arrive.
+  - q: Is there an entrance fee for Merlion Park?
+    a: 'No, the park is free and open 24 hours with no gate or ticket required.'
+  - q: How do I get to Merlion Park by public transport?
+    a: >-
+      Take the MRT to Raffles Place station (North-South or East-West line),
+      exit H, then walk about 10 minutes along the river.
+  - q: How long should I spend at Merlion Park?
+    a: >-
+      Most visitors need 20 to 30 minutes for the statue and skyline views;
+      allow extra time if you're staying for an evening light show across the
+      bay.
+  - q: Is Merlion Park crowded?
+    a: >-
+      Yes, it's one of the busiest single attractions in Singapore, especially
+      weekend afternoons and evenings from 11am to 11pm, so mornings are your
+      best bet for space.
 aiGenerated: true
 draft: false
+updatedDate: '2026-11-29'
 ---
 You round the corner from Fullerton Road and there it is: a lion's head grafted onto a fish's body, spitting a steady arc of water into Marina Bay, with the toothed skyline of the Central Business District rising behind it. This is the image that stands in for the entire country on postcards, and standing in front of the real thing, cast in solid concrete-fibreglass, it's bigger and stranger than photos suggest.
 

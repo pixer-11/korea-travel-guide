@@ -3,7 +3,7 @@ title: 'Cai Rang Floating Market: Can Tho Travel Guide (4.1★)'
 description: >-
   Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action —
   hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of
-  noodle soup — happens between roughly 5am and 8am. 4.1★ (8,104 reviews) — what
+  noodle soup — happens between roughly 5am and 8am. 4.1★ (8,202 reviews) — what
   visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
@@ -28,7 +28,7 @@ place:
   name: Cai Rang Floating Market
   address: 'Cai Rang, Can Tho, Vietnam'
   rating: 4.1
-  userRatingsTotal: 8104
+  userRatingsTotal: 8202
   googleMapsUrl: >-
     https://maps.google.com/?cid=14822108790332143768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,7 +63,7 @@ place:
       - 20
       - 21
     venueId: ven_307373316d5739786a446d5245446f4a2d71743030536a4a496843
-  phone: '+84 774 839 165'
+  phone: +84 774 839 165
 tags:
   - can tho
   - top attraction
@@ -101,7 +101,7 @@ faq:
       large bills.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 
 ## Why Cai Rang exists

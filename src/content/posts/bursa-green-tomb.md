@@ -2,7 +2,7 @@
 title: 'Green Tomb: Bursa Travel Guide (4.8★)'
 description: >-
   The Green Tomb (Yeşil Türbe) sits in Bursa's Yıldırım district, open daily
-  8am–8pm, and it's free to enter. 4.8★ (8,294 reviews) — what visitors say,
+  8am–8pm, and it's free to enter. 4.8★ (8,809 reviews) — what visitors say,
   hours, and tips.
 country: Turkey
 region: Bursa
@@ -27,7 +27,7 @@ place:
   name: Green Tomb
   address: 'Yeşil, 1. Yeşil Cd. 66-1, 16360 Yıldırım/Bursa, Türkiye'
   rating: 4.8
-  userRatingsTotal: 8294
+  userRatingsTotal: 8809
   googleMapsUrl: >-
     https://maps.google.com/?cid=1071421788087808114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       knees, and remove shoes before entering the carpeted interior.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

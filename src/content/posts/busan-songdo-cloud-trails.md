@@ -4,7 +4,7 @@ description: >-
   Songdo Cloud Trails (송도구름산책로) is a winding wooden-and-steel walkway skimming
   the rocks along Songdo Beach in Busan's Seo-gu district, with the Songdo cable
   car gliding overhead and a red-and-white lighthouse at its far end. 4.4★
-  (6,289 reviews) — what visitors say, hours, and tips.
+  (6,307 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -28,7 +28,7 @@ place:
   name: Songdo Cloud Trails
   address: 'South Korea, Busan, Seo-gu, 암남동 129-4'
   rating: 4.4
-  userRatingsTotal: 6289
+  userRatingsTotal: 6307
   googleMapsUrl: >-
     https://maps.google.com/?cid=13587005647522247584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       walkway connects on to Amnam Park's coastal trails.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

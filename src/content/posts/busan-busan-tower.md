@@ -3,7 +3,7 @@ title: 'Busan Tower: Travel Guide (4.2★)'
 description: >-
   Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view
   over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a
-  short elevator ride. 4.2★ (9,777 reviews) — what visitors say, hours, and
+  short elevator ride. 4.2★ (9,998 reviews) — what visitors say, hours, and
   tips.
 country: South Korea
 region: Busan
@@ -14,7 +14,7 @@ place:
   name: Busan Tower
   address: '37-55 Yongdusan-gil, Jung-gu, Busan, South Korea'
   rating: 4.2
-  userRatingsTotal: 9777
+  userRatingsTotal: 9998
   googleMapsUrl: >-
     https://maps.google.com/?cid=15157451260028976974&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,12 +79,13 @@ faq:
       BIFF Square and Gukje Market are both a short walk downhill from the park,
       making it easy to pair the tower with street food and shopping.
 aiGenerated: true
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Busan_Tower_Busan_%2845023977584%29.jpg/3840px-Busan_Tower_Busan_%2845023977584%29.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Busan_Tower_Busan_%2845023977584%29.jpg/3840px-Busan_Tower_Busan_%2845023977584%29.jpg
   credit: 'Photo: bryan... / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Busan_Tower_Busan_(45023977584).jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Busan_Tower_Busan_(45023977584).jpg'
   focus:
     x: 42
     'y': 25

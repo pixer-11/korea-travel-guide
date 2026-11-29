@@ -26,7 +26,7 @@ place:
   name: Gamcheon Culture Village
   address: '203 Gamnae 2-ro, Saha-gu, Busan, South Korea'
   rating: 4.4
-  userRatingsTotal: 33113
+  userRatingsTotal: 34015
   googleMapsUrl: >-
     https://maps.google.com/?cid=10916164570297726627&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       further along the coast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

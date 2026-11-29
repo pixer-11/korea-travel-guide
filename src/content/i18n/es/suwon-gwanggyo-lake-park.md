@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: suwon-gwanggyo-lake-park
-srcHash: '6cbc8a3ea1d6'
+srcHash: '9dbfdf43b11d'
 title: 'Parque del Lago Gwanggyo: Guía de viaje de Suwon (4,6★)'
-description: 'El Parque del Lago Gwanggyo, en el distrito de Yeongtong-gu de Suwon, es un parque urbano gratuito y abierto las 24 horas, construido en torno a dos embalses conectados, Woncheon y Sinsan, rodeados de senderos boscosos y un largo paseo de madera junto al agua. 4,6★ (6.153 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Parque del Lago Gwanggyo, en el distrito de Yeongtong-gu de Suwon, es un parque urbano gratuito y abierto las 24 horas, construido en torno a dos embalses conectados, Woncheon y Sinsan, rodeados de senderos boscosos y un largo paseo de madera junto al agua. 4,6★ (6.167 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Lago Gwanggyo, en el distrito de Yeongtong-gu de Suwon, es un parque urbano gratuito y abierto las 24 horas, construido en torno a dos embalses conectados, Woncheon y Sinsan, rodeados de senderos boscosos y un largo paseo de madera junto al agua. Es un lugar muy popular, sobre todo las noches de fin de semana y durante los festivales de luces de primavera y otoño, así que conviene ir un día laborable por la mañana o justo después del amanecer si se quiere disfrutar de los senderos en soledad. Conviene reservar entre dos y tres horas para completar la vuelta al lago, más si se suben los senderos de la colina circundante.
 faq:
   - q: ¿Cómo se llega al Parque del Lago Gwanggyo desde el centro de Suwon?

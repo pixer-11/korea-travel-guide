@@ -2,7 +2,7 @@
 title: 'Bukit Timah Nature Reserve: Travel Guide (4.6★)'
 description: >-
   Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of
-  primary rainforest reachable in about 20 minutes from the city. 4.6★ (8,428
+  primary rainforest reachable in about 20 minutes from the city. 4.6★ (8,467
   reviews) — what visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
@@ -21,7 +21,7 @@ place:
   name: Bukit Timah Nature Reserve
   address: 'Hindhede Dr, Singapore 589318'
   rating: 4.6
-  userRatingsTotal: 8428
+  userRatingsTotal: 8467
   googleMapsUrl: >-
     https://maps.google.com/?cid=555105883562727614&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       and give long-tailed macaques space rather than trying to shoo them away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-29'
 ---
 
 ## Why go

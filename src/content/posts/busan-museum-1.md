@@ -1,6 +1,9 @@
 ---
 title: 'MUSEUM 1: Busan Travel Guide (4.3★)'
-description: MUSEUM 1 is a contemporary art and design space in Haeundae's Centum City, best paired with a Shinsegae Centum City / BEXCO afternoon. 4.3★ (1,554 reviews) — what visitors say, hours, and tips.
+description: >-
+  MUSEUM 1 is a contemporary art and design space in Haeundae's Centum City,
+  best paired with a Shinsegae Centum City / BEXCO afternoon. 4.3★ (1,612
+  reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -8,10 +11,11 @@ pubDate: '2026-08-05T11:39:35.238Z'
 place:
   id: ChIJMdF91iSTaDURCCK292RIcB8
   name: MUSEUM 1
-  address: 20 Centum seo-ro, Haeundae, Busan, South Korea
+  address: '20 Centum seo-ro, Haeundae, Busan, South Korea'
   rating: 4.3
-  userRatingsTotal: 1554
-  googleMapsUrl: https://maps.google.com/?cid=2265390211057197576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1612
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2265390211057197576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.1713308
   lng: 129.1289792
@@ -42,27 +46,45 @@ place:
 tags:
   - busan
   - museum
-quickAnswer: MUSEUM 1 is a contemporary art and design space in Haeundae's Centum City, best paired with a Shinsegae Centum City / BEXCO afternoon. Go on a weekday between 10am and 7pm for the calmest galleries, and if you can only manage a weekend, aim for the morning or evening rather than the noon-to-6pm rush. Budget about 90 minutes to two hours to see the collection properly.
+quickAnswer: >-
+  MUSEUM 1 is a contemporary art and design space in Haeundae's Centum City,
+  best paired with a Shinsegae Centum City / BEXCO afternoon. Go on a weekday
+  between 10am and 7pm for the calmest galleries, and if you can only manage a
+  weekend, aim for the morning or evening rather than the noon-to-6pm rush.
+  Budget about 90 minutes to two hours to see the collection properly.
 faq:
   - q: How do I get to MUSEUM 1 without a car?
-    a: Take Busan Metro Line 2 to Centum City Station; the underground concourse connects directly to the Centum City complex, so you can walk there indoors from the station.
+    a: >-
+      Take Busan Metro Line 2 to Centum City Station; the underground concourse
+      connects directly to the Centum City complex, so you can walk there
+      indoors from the station.
   - q: When is the quietest time to visit?
-    a: Weekdays are calm across the whole 10am–7pm window. On weekends the museum stays open until 8pm and is quietest in the morning or after 6pm — avoid the noon-to-6pm stretch, when crowds peak.
+    a: >-
+      Weekdays are calm across the whole 10am–7pm window. On weekends the museum
+      stays open until 8pm and is quietest in the morning or after 6pm — avoid
+      the noon-to-6pm stretch, when crowds peak.
   - q: How long should I plan to spend there?
-    a: Around 90 minutes to two hours is enough to see the current exhibitions without rushing.
+    a: >-
+      Around 90 minutes to two hours is enough to see the current exhibitions
+      without rushing.
   - q: What's nearby if I want to make a half-day of it?
-    a: Shinsegae Centum City Mall and BEXCO are both within walking distance, and Haeundae Beach is a short metro or taxi ride away for dinner afterward.
+    a: >-
+      Shinsegae Centum City Mall and BEXCO are both within walking distance, and
+      Haeundae Beach is a short metro or taxi ride away for dinner afterward.
   - q: Is this a good rainy-day option in Busan?
-    a: Yes — since it's accessible via underground metro concourse and connects indoors to the mall, it's a solid choice when the weather turns.
+    a: >-
+      Yes — since it's accessible via underground metro concourse and connects
+      indoors to the mall, it's a solid choice when the weather turns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 photoless: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/150521638_gXi2FADuTLjJQm5J3prbFltNfJzXzt2Un3FJzKT3glk.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/150521638_gXi2FADuTLjJQm5J3prbFltNfJzXzt2Un3FJzKT3glk.jpg
   credit: 'Photo: Foursquare user content (Museum 1)'
   license: foursquare
-  source: https://foursquare.com/v/609118846cc276772677d0fd
+  source: 'https://foursquare.com/v/609118846cc276772677d0fd'
   focus:
     x: 50
     'y': 50

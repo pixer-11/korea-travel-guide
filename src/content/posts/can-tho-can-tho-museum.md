@@ -2,7 +2,7 @@
 title: 'Can Tho Museum: Travel Guide (4.3★)'
 description: >-
   Can Tho Museum, at 1 Đ. Hòa Bình in Ninh Kiều, is an easy free-standing stop
-  for anyone spending a morning or evening in central Can Tho. 4.3★ (737
+  for anyone spending a morning or evening in central Can Tho. 4.3★ (764
   reviews) — what visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
@@ -23,7 +23,7 @@ place:
   name: Can Tho Museum
   address: '1 Đ. Hoà Bình, Ninh Kiều, Cần Thơ, Vietnam'
   rating: 4.3
-  userRatingsTotal: 737
+  userRatingsTotal: 764
   googleMapsUrl: >-
     https://maps.google.com/?cid=1795825934042211227&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       don't expect full translations on every display.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-29'
 ---
 
 ## Why bother with a provincial history museum

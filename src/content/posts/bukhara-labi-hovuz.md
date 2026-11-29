@@ -2,7 +2,7 @@
 title: 'Labi Hovuz: Bukhara Travel Guide (4.6★)'
 description: >-
   Labi Hovuz is Bukhara's old stone pool plaza, ringed by mulberry trees, a
-  16th-century madrasah, and the Nadir Divan-Beghi khanaka. 4.6★ (954 reviews) —
+  16th-century madrasah, and the Nadir Divan-Beghi khanaka. 4.6★ (1,170 reviews) —
   what visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
@@ -30,7 +30,7 @@ place:
     Divan-Beghi, Bukhara, Uzbekistan, QCFC+686, Buxoro, Buxoro Viloyati,
     Uzbekistan
   rating: 4.6
-  userRatingsTotal: 954
+  userRatingsTotal: 1170
   googleMapsUrl: >-
     https://maps.google.com/?cid=8157735638001474080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       green tea.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-29'
 ---
 ## Why go
 

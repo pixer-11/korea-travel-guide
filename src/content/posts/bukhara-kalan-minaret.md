@@ -1,8 +1,8 @@
 ---
-title: 'Kalan Minaret: Bukhara Travel Guide (4.8★)'
+title: 'Kalan Minaret: Bukhara Travel Guide (4.9★)'
 description: >-
   The Kalan Minaret rises 48 meters over Bukhara's old city at Khakikat Str. 9,
-  next to the Kalan Mosque and Mir-i-Arab Madrasa. 4.8★ (2,004 reviews) — what
+  next to the Kalan Mosque and Mir-i-Arab Madrasa. 4.9★ (2,251 reviews) — what
   visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
@@ -27,8 +27,8 @@ place:
   id: ChIJX-bByR0GUD8RhGmnEesoLG8
   name: Kalan Minaret
   address: 'Khakikat Str. 9, Buxoro, Buxoro Viloyati, Uzbekistan'
-  rating: 4.8
-  userRatingsTotal: 2004
+  rating: 4.9
+  userRatingsTotal: 2251
   googleMapsUrl: >-
     https://maps.google.com/?cid=8010822827263879556&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -113,7 +113,7 @@ faq:
       teahouse or plan a loop to the Ark Fortress and Chor Minor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-29'
+updatedDate: '2026-11-29'
 ---
 
 ## Why go
