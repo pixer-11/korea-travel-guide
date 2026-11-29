@@ -19975,9 +19975,9 @@
  },
  "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/6982858_NAlPkGfuZHyQtj3DIKqIIqIuLeEdsZryqTDMXyFIY8c.jpg": {
   "slug": "kuala-lumpur-kapitan-s-club",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Restaurant interior with 'Kapitan' signage visible",
-  "at": "2026-11-29T09:33:25.783Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: Foursquare 'KAPITAN' is at 59100 Bangsar; Kapitan's Club KL branches are Chow Kit 50300, Jalan Ampang, Damansara 50490 - likely another venue",
+  "at": "2026-11-29T10:08:18.567Z"
  },
  "kuala-lumpur-kapitan-s-club\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Kapitan_Stupino_2012-12-12.jpg": {
   "slug": "kuala-lumpur-kapitan-s-club",

@@ -5,14 +5,6 @@ country: Malaysia
 region: Kuala Lumpur
 category: restaurant
 pubDate: '2026-07-24'
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/6982858_NAlPkGfuZHyQtj3DIKqIIqIuLeEdsZryqTDMXyFIY8c.jpg
-  credit: 'Photo: Foursquare user content (KAPITAN)'
-  license: foursquare
-  source: https://foursquare.com/v/65125ddf15d66454d2a45a43
-  focus:
-    x: 60
-    'y': 85
 tags:
   - kuala lumpur
   - new & trending
@@ -29,6 +21,7 @@ faq:
   - q: What else is nearby worth combining with a visit?
     a: Chow Kit's historic wet market and the surrounding Jalan Raja Bot food and retail strip are within walking distance, making the area worth exploring before or after your meal.
 aiGenerated: true
+draft: true
 ---
 
 ## Why Kapitan's Club stands out
