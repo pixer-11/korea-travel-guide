@@ -8886,5 +8886,37 @@
    "x": 50,
    "y": 35
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/8/88/Skyline_de_Monterrey_%28cropped%29.jpg": {
+  "w": 3120,
+  "h": 1316,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/c/c7/EDSA-Pasay_from_air_%28Pasay%3B_01-09-2023%29.jpg": {
+  "w": 3552,
+  "h": 2664,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Mission_San_Juan_Capistrano_San_Antonio%2C_TX%2C_United_States_-_panoramio_%288%29.jpg/1280px-Mission_San_Juan_Capistrano_San_Antonio%2C_TX%2C_United_States_-_panoramio_%288%29.jpg": {
+  "w": 1280,
+  "h": 853,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/171Pateros_Taguig_City_Landmarks_Heritage_39.jpg/1280px-171Pateros_Taguig_City_Landmarks_Heritage_39.jpg": {
+  "w": 1280,
+  "h": 960,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

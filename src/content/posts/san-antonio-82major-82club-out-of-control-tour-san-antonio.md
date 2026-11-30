@@ -13,6 +13,14 @@ eventPerformer:
   name: 82MAJOR
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Mission_San_Juan_Capistrano_San_Antonio%2C_TX%2C_United_States_-_panoramio_%288%29.jpg/1280px-Mission_San_Juan_Capistrano_San_Antonio%2C_TX%2C_United_States_-_panoramio_%288%29.jpg'
+  credit: 'Photo: MARELBU (CC BY 3.0)'
+  license: wikimedia
+  source: 'File:Mission San Juan Capistrano San Antonio, TX, United States - panoramio (8).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - san antonio

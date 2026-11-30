@@ -2313,6 +2313,30 @@
   "reasonKo": "사진이 522px로 너무 작음",
   "at": "2026-08-11T21:07:15.473Z"
  },
+ "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Circuito_de_Albacete_durante_un_entrenamiento.jpg": {
+  "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Motorcycle racer at racing circuit venue.",
+  "at": "2026-11-30T19:36:27.934Z"
+ },
+ "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Tribuna_recta_Circuito_del_Jarama.jpg": {
+  "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Spain, post says Argentina",
+  "at": "2026-11-30T19:36:22.464Z"
+ },
+ "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/c/cb/Torre_de_control_-_Circuito_del_Jarama.jpg": {
+  "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Control tower building, not racing event itself",
+  "at": "2026-11-30T19:36:23.629Z"
+ },
+ "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/20220402_CIRCUITO_DEL_JARAMA_CAMIONES_03-1.jpg/3840px-20220402_CIRCUITO_DEL_JARAMA_CAMIONES_03-1.jpg": {
+  "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows Circuito de Madrid Jarama, Spain, not Bahía Blanca",
+  "at": "2026-11-30T19:36:25.086Z"
+ },
  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Circuito_de_Madrid_Jarama_-_RACE%2C_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a%2C_Spain.jpg/3840px-Circuito_de_Madrid_Jarama_-_RACE%2C_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a%2C_Spain.jpg": {
   "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
   "verdict": "MISMATCH",
@@ -6223,6 +6247,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"ironman\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-30T08:24:31.650Z"
+ },
+ "buenos-aires-ironman-70-3-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg/1920px-IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg": {
+  "slug": "buenos-aires-ironman-70-3-buenos-aires",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ironman 70.3 event setup with timing display, Buenos Aires v",
+  "at": "2026-11-30T19:36:38.324Z"
  },
  "buenos-aires-jardin-botanico-carlos-thays\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays_Buenos_Aires.jpg/3840px-Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays_Buenos_Aires.jpg": {
   "slug": "buenos-aires-jardin-botanico-carlos-thays",
@@ -25815,6 +25845,12 @@
   "reason": "hand-reviewed: filename shares only \"maraton\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-30T08:24:31.803Z"
  },
+ "monterrey-maraton-powerade-monterrey\u0001https://upload.wikimedia.org/wikipedia/commons/4/48/Concierto_fin_maraton_de_los_cuentos_DSC_9170.jpg": {
+  "slug": "monterrey-maraton-powerade-monterrey",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows a concert/orchestra, not a marathon event",
+  "at": "2026-11-30T19:36:55.840Z"
+ },
  "monterrey-mercado-juarez\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Mercado_Ju%C3%A1rez_de_Monterrey_-_2.jpg/3840px-Mercado_Ju%C3%A1rez_de_Monterrey_-_2.jpg": {
   "slug": "monterrey-mercado-juarez",
   "verdict": "MATCH",
@@ -30427,6 +30463,18 @@
   "reason": "patrol reject: Generic auditorium, not SM Mall of Asia Arena",
   "at": "2026-11-29T21:20:19.499Z"
  },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Get_a_Horse%21_Italian_02.png": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Vintage cartoon title card, unrelated to venue/event",
+  "at": "2026-11-30T19:37:09.451Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/6/6d/Get_Outdoors_%287177252285%29.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated family photo, not Pasay arena or event",
+  "at": "2026-11-30T19:37:06.872Z"
+ },
  "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/6/6e/Get_Wikified_01.jpg": {
   "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
   "verdict": "MISMATCH",
@@ -30438,6 +30486,18 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Photo of a screen/slideshow, not event or venue",
   "at": "2026-11-29T21:20:20.780Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/c/c4/Get_Outdoors_%287177252675%29.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random portrait unrelated to Pasay arena event",
+  "at": "2026-11-30T19:37:08.216Z"
+ },
+ "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/c/cd/Get_Outdoors_%287177252121%29.jpg": {
+  "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Tourists at US monument, unrelated to Pasay event",
+  "at": "2026-11-30T19:37:05.601Z"
  },
  "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/e/e4/Get_Wikified_11.jpg": {
   "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
@@ -33063,6 +33123,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows Samarkand venue area, snowy pavilion plaza near landmark",
   "at": "2026-11-29T20:54:34.789Z"
+ },
+ "san-antonio-82major-82club-out-of-control-tour-san-antonio\u0001https://upload.wikimedia.org/wikipedia/commons/c/c9/Post_box%2C_Long_Rock%2C_August_2022.jpg": {
+  "slug": "san-antonio-82major-82club-out-of-control-tour-san-antonio",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows UK postbox and door, unrelated to event/venue",
+  "at": "2026-11-30T19:37:25.420Z"
  },
  "san-antonio-82major-82club-out-of-control-tour-san-antonio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/20260913_82MAJOR.jpg/3840px-20260913_82MAJOR.jpg": {
   "slug": "san-antonio-82major-82club-out-of-control-tour-san-antonio",
@@ -37995,6 +38061,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"rocky\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-30T08:24:32.247Z"
+ },
+ "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/b/ba/2018_%EC%9D%B8%EB%94%94%EC%8A%A4%EB%95%85%EC%8A%A4_%ED%8C%8C%EC%9D%B4%EB%84%90_%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%97%94%ED%94%BC%EC%9C%A0%EB%8B%88%EC%98%A8_Rocky_L.jpg": {
+  "slug": "taguig-rocky-fake-it-concert-manila",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in South Korea, post says Philippines",
+  "at": "2026-11-30T19:37:36.879Z"
  },
  "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/360%C2%B0_aerial_panorama_from_Rocky_Hill.jpg/3840px-360%C2%B0_aerial_panorama_from_Rocky_Hill.jpg": {
   "slug": "taguig-rocky-fake-it-concert-manila",

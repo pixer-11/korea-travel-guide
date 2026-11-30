@@ -9,6 +9,14 @@ eventStartDate: '2026-12-13'
 eventEndDate: '2026-12-13'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/88/Skyline_de_Monterrey_%28cropped%29.jpg'
+  credit: 'Photo: Daniel Escobedo / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_de_Monterrey_(cropped).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - monterrey

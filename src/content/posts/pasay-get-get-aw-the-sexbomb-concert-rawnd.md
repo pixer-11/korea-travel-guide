@@ -13,6 +13,14 @@ eventPerformer:
   name: SexBomb Girls
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/c/c7/EDSA-Pasay_from_air_%28Pasay%3B_01-09-2023%29.jpg'
+  credit: 'Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:EDSA-Pasay_from_air_(Pasay;_01-09-2023).jpg'
+  focus:
+    x: 50
+    y: 50
 tags:
   - pasay
   - event

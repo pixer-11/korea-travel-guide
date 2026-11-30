@@ -4015,48 +4015,50 @@
   "tandil-cruce-tandilia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Plaza_Independencia_Tandil.jpg/3840px-Plaza_Independencia_Tandil.jpg": 3840,
   "tbilisi-kasta-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg/3840px-Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg": 3840,
   "wan-chai-wan-chai-waterfront\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/HK_Wan_Chai_Waterfront_Promenade_evening_April_2021_SS2_23.jpg/3840px-HK_Wan_Chai_Waterfront_Promenade_evening_April_2021_SS2_23.jpg": 3840,
-  "taipei-mr-children-taipei-concert\u0001https://upload.wikimedia.org/wikipedia/commons/d/d3/Taipei_Arena_20090330.jpg": 3000
+  "taipei-mr-children-taipei-concert\u0001https://upload.wikimedia.org/wikipedia/commons/d/d3/Taipei_Arena_20090330.jpg": 3000,
+  "buenos-aires-ironman-70-3-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg/1920px-IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg": 1920,
+  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Circuito_de_Albacete_durante_un_entrenamiento.jpg": 3008
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
    "width": 1080,
-   "attempts": 17,
-   "nextTry": "2026-11-30",
+   "attempts": 18,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "ajman-souryana-restaurant-and-cafe": {
    "width": 1100,
-   "attempts": 17,
-   "nextTry": "2026-11-30",
+   "attempts": 18,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "hue-maison-trang": {
    "width": 1080,
-   "attempts": 17,
-   "nextTry": "2026-11-30",
+   "attempts": 18,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "jeonju-jeonju-hanok-village-cafe-masirange": {
    "width": 1080,
-   "attempts": 17,
-   "nextTry": "2026-11-30",
+   "attempts": 18,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "phuket-day-night-of-phuket": {
    "width": 1080,
-   "attempts": 17,
-   "nextTry": "2026-11-30",
+   "attempts": 18,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "provence-lavender-sunflower-field": {
    "width": 1080,
-   "attempts": 17,
-   "nextTry": "2026-11-30",
+   "attempts": 18,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
@@ -4069,8 +4071,8 @@
   },
   "el-nido-taraw-cliff": {
    "width": 960,
-   "attempts": 16,
-   "nextTry": "2026-11-30",
+   "attempts": 17,
+   "nextTry": "2026-12-07",
    "flaggedAt": "2026-08-10",
    "lastResult": "no-wider"
   },
@@ -4564,5 +4566,5 @@
    "flaggedAt": "2026-11-29"
   }
  },
- "updated": "2026-11-30T08:25:20.570Z"
+ "updated": "2026-11-30T19:38:33.455Z"
 }

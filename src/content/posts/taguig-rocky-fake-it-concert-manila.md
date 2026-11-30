@@ -16,6 +16,14 @@ eventPerformer:
   name: Rocky
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/171Pateros_Taguig_City_Landmarks_Heritage_39.jpg/1280px-171Pateros_Taguig_City_Landmarks_Heritage_39.jpg'
+  credit: 'Photo: Judgefloro (CC0)'
+  license: wikimedia
+  source: 'File:171Pateros Taguig City Landmarks Heritage 39.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - taguig
   - event
