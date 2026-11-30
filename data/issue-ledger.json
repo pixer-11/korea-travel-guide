@@ -1,11 +1,5 @@
 {
-  "validate-content": {
-    "ENDED-EVENT-PRESENT-TENSE buenos-aires-primavera-sound-buenos-aires.md": {
-      "since": "2026-11-30",
-      "last": "2026-11-30",
-      "seen": 1
-    }
-  },
+  "validate-content": {},
   "audit-translations": {},
   "audit-hours-claims": {}
 }
