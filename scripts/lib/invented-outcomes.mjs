@@ -42,11 +42,19 @@ export const OUTCOME_VERB = /\b(?:ran|took place|drew|flew in|rolled into|turned
 // they are not outcomes, and this list gates a rewrite, not a report.
 export const OWN_EDITION_VERB = /\b(?:ran|took place|was held|were held|was staged|were staged|drew|attracted|flew in|rolled into|turned out|sold out|was the option|leaned into|built after dark|offered a mix|was a success|went ahead|went smoothly|kicked off|wrapped up|brought together|played to|played (?:the|a|an|at|in|two|three|\w+ (?:Stadium|Dome|Arena|Hall))\b|attendees (?:found|used|reported))\b/gi;
 
+// A line break ends a sentence too. Headings and list items carry no full
+// stop, so without it "## Dates … - **Dates:** 28 and 29 November 2026 … -
+// **Organiser:** …" and the paragraph under the list, "Earlier Buenos Aires
+// editions were held at large open-air sites", read as ONE sentence: it named
+// 2026 and said "were held", so the guard called a line of history an outcome
+// of this edition and refused a correct rewrite (Primavera Sound Buenos Aires,
+// 2026-11-30). The newline stays inside its piece, so join('') still gives the
+// text back exactly — fix-ended-event-tense measures lengths that way.
 export function splitSentences(text) {
   const out = [];
   let start = 0;
   for (let i = 0; i < text.length; i++) {
-    if (isSentenceEnd(text, i)) { out.push(text.slice(start, i + 1)); start = i + 1; }
+    if (text[i] === '\n' || isSentenceEnd(text, i)) { out.push(text.slice(start, i + 1)); start = i + 1; }
   }
   if (start < text.length) out.push(text.slice(start));
   return out;
@@ -104,6 +112,14 @@ export function inventedOutcomes(original, rewritten) {
 // history ("has hosted", "had previously raced"), habit ("usually", "tend to",
 // "typically"), or an edition other than this one.
 const HISTORY = /\b(?:has|have|had)\s+(?:\w+\s+){0,2}(?:hosted|held|run|played|drawn|sold|been|staged|leaned|attracted|kicked|wrapped|taken)\b|\b(?:historically|in the past|in past editions|past editions|previous editions|earlier editions|traditionally)\b|\b(?:usually|typically|often|generally|tends? to|tended to|routinely|regularly|every year|each year|annually)\b/i;
+// Earlier editions as the SUBJECT of the verb, with words between:
+// "Earlier Buenos Aires editions were held at large open-air sites", "Diljit's
+// earlier Indian tours drew huge demand" are history (2026-11-30). Only when
+// the phrase stands right before the verb with no comma: as an aside it says
+// nothing about who did the verb — "Unlike the past two years, tickets sold
+// out in minutes" and "Like past Seoul editions, it sold out" are claims about
+// this edition (review, 11-30). Tested on the text before the verb.
+const HISTORY_SUBJECT = /\b(?:past|previous|earlier|prior|former)\s+(?:[\p{L}\p{N}'’-]+\s+){0,3}(?:editions|tours|years|instalments|installments)(?:\s+[\p{L}\p{N}'’-]+){0,2}\s*$/iu;
 
 /**
  * Sentences of `text` that claim an outcome of the event's OWN edition.
@@ -129,7 +145,7 @@ export function ownEditionOutcomes(text, eventYear) {
     // making a claim about it whatever else it also says.
     const own = editionMarkers(sentence);
     const namesThisEdition = own.has(year) || [...own].some((k) => /^this (?:year|edition)$/.test(k));
-    if (HISTORY.test(sentence) && !namesThisEdition) continue;
+    if ((HISTORY.test(sentence) || HISTORY_SUBJECT.test(sentence.slice(0, m.index))) && !namesThisEdition) continue;
     // A conditional is advice, not a report ("flexibility if one date sold
     // out"); and a dancer's "feet turned out" is a posture, not a turnout.
     if (/\bif\b/i.test(sentence.slice(0, m.index)) || /\b(?:feet|toes)\s+turned out\b/i.test(sentence)) continue;

@@ -15,7 +15,7 @@
 // 주장만 잡고 지난 판·관례·역사는 놓아주는지 확인한다.
 //
 //   node scripts/fix-ended-event-tense.test.mjs
-import { inventedOutcomes, ownEditionOutcomes, editionMarkers, OUTCOME_VERB } from './lib/invented-outcomes.mjs';
+import { inventedOutcomes, ownEditionOutcomes, editionMarkers, OUTCOME_VERB, splitSentences } from './lib/invented-outcomes.mjs';
 
 const cases = [];
 const t = (name, fn) => cases.push([name, fn]);
@@ -161,6 +161,49 @@ t('own: 이번 판을 대지 않는 역사·관례는 그대로 면제', () => {
   const text = 'The venue has hosted the Commonwealth Games. Past editions drew big crowds. Crowds typically arrive early.';
   const hits = ownEditionOutcomes(text, 2026);
   return hits.length ? `오탐: ${JSON.stringify(hits)}` : null;
+});
+
+// 11-30 프리마베라 사운드 부에노스아이레스: 마침표 없는 목록이 아래 문단과
+// 한 문장으로 붙어, 목록의 "2026"이 역사 문장 "were held"를 이번 판 결과로
+// 만들었다 → 올바른 고쳐쓰기가 거절됐다. 줄바꿈은 문장 경계다.
+const PRIMAVERA = '## Dates, tickets and the venue\r\n\r\nHere are the core facts for this edition:\r\n\r\n- **Dates:** Saturday 28 and Sunday 29 November 2026\r\n- **Organiser:** Primavera Sound, which publishes the lineup on its official site\r\n\r\nEarlier Buenos Aires editions were held at large open-air sites within the city.';
+t('own: 목록의 연도가 아래 문단 역사 문장에 붙지 않는다 (11-30)', () => {
+  const hits = ownEditionOutcomes(PRIMAVERA, 2026);
+  return hits.length ? `오탐: ${JSON.stringify(hits)}` : null;
+});
+t('own: 같은 줄에 이번 판이 결과로 서면 줄을 나눠도 잡는다', () => {
+  const hits = ownEditionOutcomes('- **Dates:** 28 and 29 November 2026\r\n- The 2026 edition sold out in an hour', 2026);
+  return hits.length === 1 ? null : `놓침: ${JSON.stringify(hits)}`;
+});
+t('own: "earlier <도시> editions" 처럼 사이에 낀 말이 있어도 역사로 면제', () => {
+  const hits = [
+    'Earlier Buenos Aires editions were held at large open-air sites.',
+    "Diljit's earlier Indian tours drew huge demand.",
+    'Earlier winter editions here drew crowds in the tens of thousands.',
+  ].flatMap((s) => ownEditionOutcomes(s, 2026));
+  return hits.length ? `오탐: ${JSON.stringify(hits)}` : null;
+});
+t('own: 역사 표현이 있어도 같은 문장이 이번 판을 대면 잡는다', () => {
+  const hits = ownEditionOutcomes('Earlier Buenos Aires editions were held downtown, and the 2026 edition sold out.', 2026);
+  return hits.length === 1 ? null : `놓침: ${JSON.stringify(hits)}`;
+});
+t('own: 과거 회차가 곁말(쉼표 앞)일 뿐이면 이번 판 결과 주장을 잡는다 (검토 11-30)', () => {
+  const missed = [
+    'Unlike the past two years, tickets sold out in minutes.',
+    'After the past few years of postponements, the festival finally went ahead.',
+    'Unlike previous Seoul editions, this one sold out within hours.',
+    'Bigger than his earlier Asian tours, the Seoul show drew 50,000 fans.',
+    '## 2026 at a glance\r\n\r\nLike past Seoul editions, it sold out in an hour.',
+  ].filter((s) => ownEditionOutcomes(s, 2026).length !== 1);
+  return missed.length ? `놓침: ${JSON.stringify(missed)}` : null;
+});
+t('own: "earlier"와 "years"가 멀리 떨어지면 역사가 아니다 (사이 3단어까지)', () => {
+  const hits = ['Earlier this month the festival sold out for two years running.', 'Earlier that week three Seoul tours drew crowds.']
+    .map((s) => ownEditionOutcomes(s, 2026).length);
+  return hits.every((n) => n === 1) ? null : `놓침: ${JSON.stringify(hits)}`;
+});
+t('splitSentences: 이어 붙이면 원문 그대로 (CRLF 포함)', () => {
+  return splitSentences(PRIMAVERA).join('') === PRIMAVERA ? null : '원문이 복원되지 않음';
 });
 
 let fail = 0;
