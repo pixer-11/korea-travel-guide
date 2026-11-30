@@ -9267,6 +9267,12 @@
   "reason": "Clarke Quay at night, but no restaurant interior or food sho",
   "at": "2026-07-25T02:42:15.377Z"
  },
+ "clarke-quay-read-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/6/61/Read_Bridge.JPG": {
+  "slug": "clarke-quay-read-bridge",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Read Bridge over river with Clarke Quay buildings",
+  "at": "2026-11-30T07:43:21.865Z"
+ },
  "clarke-quay-tan-si-chong-su-temple\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tan_Si_Chong_Su_Temple%2C_October_2025.jpg/3840px-Tan_Si_Chong_Su_Temple%2C_October_2025.jpg": {
   "slug": "clarke-quay-tan-si-chong-su-temple",
   "verdict": "MATCH",
@@ -9765,6 +9771,12 @@
   "reason": "event publish gate: Da Nang skyline at night, plausible event venue backdrop",
   "at": "2026-11-15T20:49:01.479Z"
  },
+ "da-nang-danang-fine-arts-museum\u0001https://fastly.4sqi.net/img/general/original/213211_428tLWchdcohqaMa5iHz1NwGVBQ_J03W4Cb1pKwCnBY.jpg": {
+  "slug": "da-nang-danang-fine-arts-museum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior facade with museum signage, representative hero shot",
+  "at": "2026-11-30T07:43:21.770Z"
+ },
  "da-nang-dragon-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Da_Nang_Dragon_Bridge_%28I%29.jpg/3840px-Da_Nang_Dragon_Bridge_%28I%29.jpg": {
   "slug": "da-nang-dragon-bridge",
   "verdict": "MATCH",
@@ -9784,6 +9796,12 @@
   "reason": "owner photo: editor-original — oysters topped with scallion oil and peanuts and whole prawns on a tabletop charcoal grill, flames ris",
   "at": "2026-11-04T11:34:39.484Z"
  },
+ "da-nang-son-tra-viewpoint\u0001https://fastly.4sqi.net/img/general/original/1392731120_sk4ZNiWAApwARy2H8_Fz613YR97eao1OHLuNuRJDRhA.jpg": {
+  "slug": "da-nang-son-tra-viewpoint",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic coastal view from Son Tra viewpoint, Da Nang",
+  "at": "2026-11-30T07:43:21.714Z"
+ },
  "da-nang-the-marble-mountains\u0001https://fastly.4sqi.net/img/general/original/10959495_wI50k7AlmsPKMQp6j054oy2ewRcXXuK_qx4McfZwZ5s.jpg": {
   "slug": "da-nang-the-marble-mountains",
   "verdict": "MATCH",
@@ -9796,6 +9814,12 @@
   "verdict": "MATCH",
   "reason": "Marble Mountains visible in Da Nang panorama",
   "at": "2026-07-25T02:42:20.724Z"
+ },
+ "da-nang-the-roof-da-nang\u0001https://fastly.4sqi.net/img/general/original/137161_0kHZWCVaefpexnfJknv3WxGPp2Ad3IrFwzuMbzlqV6A.jpg": {
+  "slug": "da-nang-the-roof-da-nang",
+  "verdict": "MATCH",
+  "reason": "publish gate: Table setting at The Roof with branded coaster visible",
+  "at": "2026-11-30T07:43:21.801Z"
  },
  "da-nang-vietnam-latin-xperience-2026\u0001https://upload.wikimedia.org/wikipedia/commons/0/0a/Blick_von_der_B%C3%BChne._Latin_Night_2018.jpg": {
   "slug": "da-nang-vietnam-latin-xperience-2026",
@@ -42590,6 +42614,12 @@
   "reason": "Waterfront promenade in Wan Chai with harbor view",
   "reasonKo": "완차이 해변 산책로, 항구 전망",
   "at": "2026-09-18T16:41:58.744Z"
+ },
+ "wan-chai-wan-chai-waterfront\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/HK_Wan_Chai_Waterfront_Promenade_evening_April_2021_SS2_23.jpg/3840px-HK_Wan_Chai_Waterfront_Promenade_evening_April_2021_SS2_23.jpg": {
+  "slug": "wan-chai-wan-chai-waterfront",
+  "verdict": "MATCH",
+  "reason": "publish gate: Hong Kong skyline waterfront view, consistent with Wan Chai",
+  "at": "2026-11-30T07:43:21.833Z"
  },
  "wanaka-national-transport-toy-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Collection_of_classic_British_and_European_cars_and_fire_trucks_at_Wanaka_Transport_and_Toy_Museum.jpg/1920px-Collection_of_classic_British_and_European_cars_and_fire_trucks_at_Wanaka_Transport_and_Toy_Museum.jpg": {
   "slug": "wanaka-national-transport-toy-museum",

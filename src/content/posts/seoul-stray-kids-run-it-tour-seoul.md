@@ -1,6 +1,6 @@
 ---
 title: 'Stray Kids ''RUN IT'' Tour - Seoul: Dates, Tickets & Venue (Seoul)'
-description: The Stray Kids 'RUN IT' Tour - Seoul takes place in late 2026 at KSPO Dome in Olympic Park, Songpa-gu, Seoul.
+description: The Stray Kids 'RUN IT' Tour - Seoul was set for late 2026 at KSPO Dome in Olympic Park, Songpa-gu, Seoul, the hometown stop of the group's world tour.
 country: South Korea
 region: Seoul
 category: event
@@ -30,25 +30,24 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: The Stray Kids 'RUN IT' Tour - Seoul takes place in late 2026 at KSPO Dome in Olympic Park, Songpa-gu, Seoul. It is the hometown stop of the group's 2026 world tour, and the dome is a short walk from Olympic Park Station (Line 5) and Mongchontoseong Station (Line 8).
+quickAnswer: The Stray Kids 'RUN IT' Tour - Seoul was set for late 2026 at KSPO Dome in Olympic Park, Songpa-gu, Seoul. It was the hometown stop of the group's 2026 world tour. The dome is a short walk from Olympic Park Station (Line 5) and Mongchontoseong Station (Line 8).
 faq:
   - q: Where is the Stray Kids 'RUN IT' Tour - Seoul held?
-    a: At KSPO Dome inside Olympic Park, Songpa-gu, in southeast Seoul. The arena was built as the gymnastics hall for the 1988 Olympics.
+    a: The Seoul stop was planned for KSPO Dome inside Olympic Park, Songpa-gu, in southeast Seoul. The arena was built as the gymnastics hall for the 1988 Olympics.
   - q: Which subway station is closest to KSPO Dome?
     a: Olympic Park Station (Lines 5 and 9), via Exit 3. Mongchontoseong Station (Line 8), Exit 1, is a close alternative.
   - q: What ID do overseas fans need at the gate?
     a: Korean concert tickets are name-registered. Staff typically match them against physical photo ID, so overseas fans carry their passport.
   - q: Do fans need the official lightstick?
-    a: It isn't required, but most STAY carry the Nachimbong. Lightsticks are commonly synced over Bluetooth during the show so the whole arena lights up in the same colours.
+    a: It isn't required, but most STAY carry the Nachimbong. At Korean arena shows, lightsticks are commonly synced over Bluetooth so the whole arena lights up in the same colours.
   - q: What else is near KSPO Dome?
     a: Olympic Park itself has the Baekje-era Mongchontoseong fortress walls and the World Peace Gate. Jamsil, with Lotte World Tower and Seokchon Lake, is two stops west on Line 8.
 aiGenerated: true
 draft: false
 ---
-
 ## The RUN IT stop at KSPO Dome
 
-This is the hometown leg. Stray Kids bring the 'RUN IT' world tour to KSPO Dome in late 2026, after a 2026 run that has pulled large crowds across Asia. The eight-member JYP Entertainment group debuted in 2018, and Seoul dates carry the extra weight of playing to the home fandom, STAY.
+This was the hometown leg. Stray Kids were set to bring the 'RUN IT' world tour to KSPO Dome in late 2026, as part of a 2026 tour that also took in stops across Asia. The eight-member JYP Entertainment group debuted in 2018, and Seoul dates carry the extra weight of playing to the home fandom, STAY.
 
 KSPO Dome opened as the gymnastics arena for the 1988 Seoul Olympics. It is a round, enclosed hall with a domed roof, so every seat looks down on a single stage. The scale feels close rather than stadium-sized, and K-pop acts use it for their headline Seoul shows.
 
@@ -60,21 +59,21 @@ The subway gets you closest. Most fans use one of three stations:
 - **Mongchontoseong Station (Line 8):** Exit 1 leads through the park's west side.
 - **Hanseong Baekje Station (Line 9):** useful for anyone coming from Gangnam or the southwest.
 
-Taxis jam on Olympic-ro after the encore, so leaving by subway is usually faster. Line 5 also runs straight back towards Gwanghwamun and Jongno, where many visitors stay.
+Taxis jam on Olympic-ro after concerts, so leaving by subway is usually faster. Line 5 also runs straight back towards Gwanghwamun and Jongno, where many visitors stay.
 
 ## Inside the dome: ID, lightsticks and fanchants
 
-Korean concerts run on rules first-timers rarely expect. Tickets are tied to the buyer's name, and staff at the box office and gates typically match them against photo ID. Overseas fans carry their passport for this, since a phone photo of it is usually refused.
+Korean concerts follow rules that often surprise first-timers. Tickets are tied to the buyer's name, and staff at the box office and gates typically match them against photo ID. Overseas fans carry their passport for this, since a phone photo of it is usually refused.
 
 - **Lightstick:** the official one is the Nachimbong, a compass-shaped stick. Inside Korean arenas, organisers commonly sync lightsticks over Bluetooth so the whole bowl changes colour together.
 - **Fanchants:** STAY chant the members' names in debut order (Bang Chan, Lee Know, Changbin, Hyunjin, Han, Felix, Seungmin, I.N) during the intros of major songs. Fans learn them from fan-made guide videos.
-- **Cameras:** filming and professional cameras are generally banned, and staff hold up warning signs during the show.
-- **Merch:** official merchandise booths stand outside the dome. On concert days, queues there usually form hours before doors.
+- **Cameras:** filming and professional cameras are generally banned, and staff hold up warning signs during shows.
+- **Merch:** official merchandise booths usually stand outside the dome. On concert days, queues there tend to form hours before doors.
 
 Fans also trade freebies on the plaza: photocards, stickers and handmade keyrings. Swapping is friendly and informal, and fans usually carry a few items to give back.
 
 ## Around Songpa after the encore
 
-Olympic Park is worth the walk before the show. Its grass hills hide Mongchontoseong, an earthen fortress wall from the Baekje kingdom. The Peace Gate and the World Peace Gate plaza are where fans usually gather and take photos.
+Olympic Park is worth a walk in its own right. Its grass hills hide Mongchontoseong, an earthen fortress wall from the Baekje kingdom. The Peace Gate and the World Peace Gate plaza are where fans usually gather and take photos.
 
-Two stops west on Line 8 is Jamsil. There you'll find Lotte World Tower, Seokchon Lake and the Lotte World complex. Restaurants around Bangi-dong's food alley, just south of the park, stay busy with fans having late dinners after the encore. Visitors flying in for the show often pick hotels in Jamsil to avoid a long trip after midnight.
+Two stops west on Line 8 is Jamsil, home to Lotte World Tower, Seokchon Lake and the Lotte World complex. Restaurants around Bangi-dong's food alley, just south of the park, stay busy with late diners on concert nights. Visitors coming to the dome for a show often pick hotels in Jamsil to avoid a long trip after midnight.

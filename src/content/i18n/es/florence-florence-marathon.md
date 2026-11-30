@@ -1,59 +1,59 @@
 ---
 lang: es
 slug: florence-florence-marathon
-srcHash: '18062aad9dc9'
-title: 'Maratón de Florencia: fechas, inscripción y recorrido (Florencia)'
-description: El 29 November 2026 se celebra el Maratón de Florencia (Estra Firenze Marathon), que atraviesa el centro de la ciudad por la Piazza del Duomo, la Piazza della Signoria y el Ponte Vecchio y termina en la Piazza Santa Croce.
-quickAnswer: El 29 November 2026 se celebra el Maratón de Florencia (Estra Firenze Marathon). Su recorrido atraviesa el centro de la ciudad, pasa por la Piazza del Duomo, la Piazza della Signoria y el Ponte Vecchio y termina en la Piazza Santa Croce. La inscripción y los dorsales se gestionan en la web oficial de la carrera. Antes de reservar el viaje, consulte allí los horarios, la recogida de dorsales y las condiciones de participación.
+srcHash: 'd5d4f3ee65d4'
+title: 'Maratón de Florencia: fechas, inscripciones y sede (Florencia)'
+description: La edición de 2026 del Maratón de Florencia (Estra Firenze Marathon) estaba prevista para el 29 de noviembre de 2026 en el centro de la ciudad, con meta en Piazza Santa Croce.
+quickAnswer: El Maratón de Florencia (Estra Firenze Marathon) estaba previsto para el 29 de noviembre de 2026 en el centro de Florencia. Según el recorrido anunciado, los corredores pasaban por Piazza del Duomo, Piazza della Signoria y el Ponte Vecchio antes de llegar a la meta, situada en Piazza Santa Croce. Las inscripciones se gestionaban en la web oficial de la carrera, donde también figuraban el cronometraje, la recogida de dorsales y el reglamento de participación.
 faq:
-  - q: ¿Cuándo se celebra el Maratón de Florencia 2026?
-    a: La 42.ª edición del Estra Firenze Marathon se celebra el 29 November 2026. Consulte en la web oficial de la carrera la hora de salida y el calendario de recogida de dorsales.
-  - q: ¿Dónde está la meta del Maratón de Florencia?
-    a: La meta está en la Piazza Santa Croce, frente a la basílica de Santa Croce. Antes, el recorrido pasa por la Piazza del Duomo, la Piazza della Signoria y el Ponte Vecchio.
-  - q: ¿Cómo puedo inscribirme en la carrera?
-    a: La inscripción se gestiona en la web oficial del Firenze Marathon, donde figuran las categorías, la documentación médica que pueda exigirse y las normas de recogida. Consúltela directamente en lugar de recurrir a webs de terceros.
-  - q: ¿Cómo se llega a la carrera desde el aeropuerto?
-    a: Desde el aeropuerto de Peretola, en Florencia, la línea T2 del tranvía lleva al centro y deja cerca de la estación de Santa Maria Novella. Desde el aeropuerto de Pisa, hay que tomar el tren hasta Santa Maria Novella. A partir de ahí, lo mejor es ir a pie, ya que entrar en coche en la ZTL el día de la carrera no resulta práctico.
-  - q: ¿Cuál es el mejor sitio para ver la carrera?
-    a: Los Lungarni, los paseos junto al río, ofrecen más espacio y vistas más amplias que las calles estrechas próximas al Duomo. La Piazza Santa Croce es el punto más concurrido. Lo ideal es ver la carrera en un tramo anterior y después ir a pie hasta la meta para reunirse con su corredor.
+  - q: ¿Cuándo era el Maratón de Florencia 2026?
+    a: La 42.ª edición del Estra Firenze Marathon estaba prevista para el 29 de noviembre de 2026. Se trataba de una carrera de un solo día por el centro histórico de Florencia, y la recogida de dorsales se organizaba con antelación.
+  - q: ¿Dónde estaba la meta del Maratón de Florencia?
+    a: La meta se encontraba en Piazza Santa Croce, delante de la basílica del mismo nombre. Antes de llegar allí, el recorrido pasaba por Piazza del Duomo, Piazza della Signoria y el Ponte Vecchio.
+  - q: ¿Cómo se gestionaba la inscripción en la carrera?
+    a: Las inscripciones para 2026 se tramitaban a través de la web oficial del Firenze Marathon. Ese mismo proceso abarcaba las categorías de participación, la documentación médica que pudiera exigirse y las normas para recoger el dorsal.
+  - q: ¿Cómo se llegaba al recorrido desde el aeropuerto?
+    a: Desde el aeropuerto de Florencia, en Peretola, la línea T2 del tranvía llega al centro y para cerca de la estación de Santa Maria Novella. Desde el aeropuerto de Pisa hay trenes hasta esa misma estación. A partir de allí, el recorrido queda a un paseo. Entrar en coche en la ZTL no resulta práctico, y menos aún con los cortes de tráfico del maratón.
+  - q: ¿Cuál era el mejor lugar para ver la carrera?
+    a: En los paseos del Lungarno había más espacio y la vista alcanzaba más lejos que en las estrechas calles próximas al Duomo. Piazza Santa Croce suele ser el punto más concurrido, por lo que muchos espectadores veían pasar a su corredor en un tramo anterior y luego iban andando hasta la meta para reunirse con él.
 ---
 
 ## 42 kilómetros por una postal del Renacimiento
 
-Esta será la 42.ª edición. El 29 November 2026, el Estra Firenze Marathon llenará las calles de Florencia de corredores llegados de todo el mundo. El recorrido reúne lo mejor de la ciudad: la Piazza del Duomo, a los pies de la cúpula de Brunelleschi; la Piazza della Signoria, junto al Palazzo Vecchio, y el cruce del Arno por el Ponte Vecchio.
+La carrera de 2026 correspondía a la 42.ª edición. El Estra Firenze Marathon estaba programado para el 29 de noviembre de 2026, con corredores llegados de todo el mundo a las calles de Florencia. El recorrido anunciado reunía lo más célebre de la ciudad: Piazza del Duomo, bajo la cúpula de Brunelleschi; Piazza della Signoria, junto al Palazzo Vecchio, y el cruce del Arno por el Ponte Vecchio.
 
-La meta se sitúa en la Piazza Santa Croce. Esta plaza es un amplio rectángulo despejado, presidido por la fachada de mármol blanco, verde y rosa de la basílica de Santa Croce, donde están enterrados Miguel Ángel y Galileo. Son pocos los maratones que terminan ante una iglesia que guarda los restos de ambos.
+La meta está en Piazza Santa Croce, un amplio rectángulo abierto frente a la fachada de mármol blanco, verde y rosa de la basílica de Santa Croce. En su interior reposan Miguel Ángel y Galileo, y pocos maratones terminan ante una iglesia que guarda a ambos.
 
 ## Cómo llegar al recorrido
 
-La mayoría de los visitantes llega a Santa Maria Novella, la principal estación de tren de Florencia. Desde allí, el centro histórico se recorre cómodamente a pie, y Santa Croce, al otro lado del centro, queda a una distancia que puede recorrerse andando.
+La mayoría de los visitantes llega a Santa Maria Novella, la principal estación de tren de Florencia. Desde allí el centro histórico se recorre a pie, y Santa Croce, al otro lado de la ciudad, también queda a una distancia razonable andando.
 
-- **Aeropuerto de Florencia (Peretola):** la línea T2 del tranvía lleva al centro y deja cerca de la estación.
-- **Aeropuerto de Pisa:** hay trenes regulares hasta Santa Maria Novella.
-- **En coche:** mejor no. El centro es una ZTL (zona de tráfico limitado) con acceso vigilado por cámaras, y el día de la carrera hay además calles cortadas.
+- **Aeropuerto de Florencia (Peretola):** la línea T2 del tranvía llega al centro y para cerca de la estación.
+- **Aeropuerto de Pisa:** hay conexión regular en tren hasta Santa Maria Novella.
+- **En coche:** no resulta práctico. El centro es una ZTL (zona de tráfico limitado) cuyo acceso está vigilado por cámaras, y el día de la carrera se suman los cortes de calles.
 
-Conviene reservar alojamiento con antelación. Aunque finales de noviembre es temporada baja, el fin de semana del maratón miles de corredores y acompañantes se concentran en un centro histórico de dimensiones reducidas.
+Finales de noviembre es temporada baja, pero el fin de semana del maratón suele llenar un centro pequeño con miles de corredores y sus acompañantes, de modo que el alojamiento se agota pronto.
 
 ## Correr sobre piedra
 
-Hay que tener en cuenta el firme. En buena parte del casco antiguo, el pavimento no es asfalto liso, sino losas de piedra. Con la humedad, estas losas resbalan, y en Florencia las mañanas de finales de noviembre suelen ser frescas y húmedas.
+El firme forma parte del reto. Buena parte del casco antiguo no está asfaltada, sino pavimentada con grandes losas de piedra que resbalan cuando están mojadas, y en Florencia las mañanas de finales de noviembre suelen ser frescas y húmedas.
 
-- Entrene con unas zapatillas de buen agarre y no con unas voladoras minimalistas.
-- Lleve una prenda desechable para la espera previa a la salida.
+- Para este recorrido, unas zapatillas con buen agarre resultan más adecuadas que unas voladoras minimalistas.
+- Una prenda desechable ayuda a soportar la espera antes de la salida.
 - En las calles medievales que rodean el Duomo hay curvas cerradas donde los grupos tienden a apelotonarse.
 
-Todo lo relativo a la inscripción se gestiona en la web oficial: las categorías, la documentación médica que exija la normativa italiana y la recogida de dorsales. Consulte allí los horarios y la inscripción en lugar de fiarse de mensajes antiguos en foros, ya que los requisitos pueden variar de una edición a otra.
+Las inscripciones para 2026 se tramitaban en la web oficial. Allí figuraban las categorías de participación, la documentación médica que exige el reglamento italiano de carreras y la recogida de dorsales. Estos requisitos pueden variar de una edición a otra.
 
 ## Animar como un florentino
 
-En Florencia, el grito de ánimo es **«Dai!»** o **«Vai!»**, a menudo acompañado de un «forza» para quienes ya muestran signos de flaqueza. Si la organización lo permite, escriba el nombre del corredor en su dorsal y verá cómo los desconocidos lo corean a su paso.
+En Florencia no se anima en inglés: se grita **«Dai!»** o **«Vai!»**, y a menudo se añade un «forza» para quien da muestras evidentes de flaquear. Cuando la organización permite llevar el nombre en el dorsal, hasta los desconocidos lo corean al paso de los corredores.
 
-Consejos para el público:
+Para el público:
 
-- **Elija un punto y no se mueva de él.** Cruzar el recorrido está restringido y los puentes sobre el Arno se convierten en cuellos de botella.
-- **Los Lungarni, los paseos junto al río,** ofrecen más espacio y vistas más amplias que las calles estrechas.
-- **Si quiere ver pasar a su corredor, evite la meta.** La Piazza Santa Croce es el punto más concurrido de todo el recorrido. Lo mejor es verlo en un tramo anterior y después ir caminando a su encuentro.
+- **Lo habitual es quedarse en un solo punto.** Cruzar el recorrido está restringido y los puentes sobre el Arno se convierten en cuellos de botella.
+- **Los paseos del Lungarno** ofrecen vistas largas y más espacio que las calles estrechas.
+- **La meta es el lugar más difícil para ver pasar a un corredor.** Piazza Santa Croce suele ser el punto más concurrido de todo el trazado, así que los acompañantes a menudo lo ven antes y luego caminan hasta allí para reunirse con él.
 
-El café se toma a la manera local. En los bares, el espresso se bebe de pie en la barra, y en muchos locales primero se paga en la cassa (caja) y luego se entrega el tique en el mostrador. Sentarse a una mesa puede salir más caro.
+El café sigue la costumbre local. En los bares el espresso se toma de pie en la barra, y en muchos locales primero se paga en la cassa (caja) y después se entrega el tique en el mostrador. Sentarse a una mesa puede salir más caro.
 
-Para la cena posterior a la carrera, reserve mesa. Esa noche, las trattorie de los alrededores de Santa Croce y las del Oltrarno, al otro lado del río, se llenan de corredores y sirven platos clásicos de la cocina toscana. Reserve también un día para los Uffizi, pero compre la entrada por separado y con antelación.
+Las trattorias de los alrededores de Santa Croce y las del Oltrarno, al otro lado del río, sirven platos clásicos de la cocina toscana y suelen llenarse de corredores la noche del maratón. Los Uffizi quedan muy cerca; sus entradas se venden aparte y por adelantado.

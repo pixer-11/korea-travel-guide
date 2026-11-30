@@ -1,6 +1,6 @@
 ---
 title: 'New Delhi Marathon: Dates, Tickets & Venue (New Delhi)'
-description: The New Delhi Marathon runs in November 2026 and starts and finishes at Jawaharlal Nehru Stadium in New Delhi.
+description: The New Delhi Marathon was set for November 2026, starting and finishing at Jawaharlal Nehru Stadium in New Delhi.
 country: India
 region: New Delhi
 category: event
@@ -16,14 +16,14 @@ eventFactsAsked: true
 tags:
   - new delhi
   - event
-quickAnswer: The New Delhi Marathon runs in November 2026 and starts and finishes at Jawaharlal Nehru Stadium in New Delhi. Registration (the race's version of tickets) goes through the organiser's official site. The Athletics Federation of India recognises it as the national marathon, World Athletics certifies the course, and it counts as an Asian Games qualifying race.
+quickAnswer: The New Delhi Marathon was set for November 2026, starting and finishing at Jawaharlal Nehru Stadium in New Delhi. Registration, the race's version of tickets, went through the organiser. The Athletics Federation of India recognises it as the national marathon, World Athletics certifies the course, and it counts as an Asian Games qualifying race.
 faq:
   - q: When is the New Delhi Marathon 2026?
-    a: The race is scheduled for November 2026. Exact day, start times and categories are on the organiser's official site.
+    a: The race was scheduled for November 2026. The organiser set the exact day, start times and categories.
   - q: Where does the New Delhi Marathon start and finish?
     a: It starts and finishes at Jawaharlal Nehru Stadium, just south of Lodhi Road in New Delhi.
   - q: What is the best way to reach Jawaharlal Nehru Stadium on race day?
-    a: Take the Delhi Metro Violet Line to JLN Stadium station, right beside the venue. From central Delhi, change from the Yellow Line at Central Secretariat.
+    a: The Delhi Metro Violet Line stops at JLN Stadium station, right beside the venue. From central Delhi, the change from the Yellow Line is at Central Secretariat.
   - q: Is the New Delhi Marathon an official qualifying race?
     a: Yes. AFI recognises it as India's national marathon, World Athletics certifies it, and it serves as an Asian Games qualifying event.
   - q: What are conditions like for running in Delhi in November?
@@ -39,10 +39,9 @@ heroImage:
     x: 50
     'y': 50
 ---
-
 ## A national championship inside a stadium bowl
 
-The race begins and ends on a stadium track. Jawaharlal Nehru Stadium is the big concrete bowl south of Lodhi Road. It was built for the 1982 Asian Games and rebuilt for the 2010 Commonwealth Games. The 2026 edition is scheduled for November 2026.
+The race begins and ends on a stadium track. Jawaharlal Nehru Stadium is the big concrete bowl south of Lodhi Road. It was built for the 1982 Asian Games and rebuilt for the 2010 Commonwealth Games. The 2026 edition was scheduled for November 2026.
 
 This is more than a city fun run. The Athletics Federation of India (AFI) recognises it as India's national marathon, and World Athletics certifies the course. It is also an Asian Games qualifying event, so elite runners chasing qualifying times share the start with amateur fields.
 
@@ -50,7 +49,7 @@ This is more than a city fun run. The Athletics Federation of India (AFI) recogn
 
 The Metro stops right at the stadium. JLN Stadium station is on the Violet Line. It links to the Yellow Line at Central Secretariat and runs north to Kashmere Gate.
 
-- **From Connaught Place or the airport side:** take the Yellow Line to Central Secretariat, then change to the Violet Line heading south.
+- **From Connaught Place or the airport side:** the Yellow Line goes to Central Secretariat, where the Violet Line heads south.
 - **From South Delhi:** the Violet Line runs straight through Jangpura and Lajpat Nagar to the stadium.
 - **By car:** Uber and Ola both cover the area. Big Delhi road races usually close the roads around the venue, so drop-offs tend to happen a few blocks out.
 
@@ -69,4 +68,4 @@ Most runners treat the stadium like a base camp. Here is what they typically do:
 - **Name the stadium in full:** auto drivers know it as "JLN Stadium" or "Nehru Stadium". Pragati Vihar, the neighbouring residential area, is a handy landmark.
 - **Recover nearby:** Lodhi Garden is just north across Lodhi Road, with flat paths between Mughal-era tombs that suit a cool-down walk. Humayun's Tomb is a short ride east, and Khan Market has sit-down breakfast cafés.
 
-Registration categories, start times and course maps are all on the organiser's official site. Elite entrants targeting Asian Games qualification work through AFI channels, while amateurs enter through the public registration.
+The race offered several registration categories, each with its own start time and course map. Elite entry for runners targeting Asian Games qualification was planned through AFI channels, with a public registration for amateurs.

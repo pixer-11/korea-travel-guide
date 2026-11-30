@@ -1,85 +1,85 @@
 ---
 lang: es
 slug: tokyo-nhk-trophy-isu-grand-prix-of-figure-skating
-srcHash: '0ae7477061e8'
-title: 'Trofeo NHK (Grand Prix de Patinaje Artístico de la ISU): fechas, entradas y sede (Tokio)'
-description: La Federación Japonesa de Patinaje organiza el Trofeo NHK (Grand Prix de Patinaje Artístico de la ISU) del 27 al 29 de noviembre de 2026 en el Keio Arena de Tokio.
-quickAnswer: La Federación Japonesa de Patinaje organiza el Trofeo NHK (Grand Prix de Patinaje Artístico de la ISU) del 27 al 29 de noviembre de 2026 en el Keio Arena de Tokio. El pabellón está en Chofu, al oeste de la ciudad, a pocos minutos a pie de la estación de Tobitakyu, en la línea Keio. Es la sexta y última prueba del Grand Prix de la temporada, de modo que en ella se reparten las últimas plazas para la Final del Grand Prix.
+srcHash: '4467676740fc'
+title: 'NHK Trophy (Grand Prix de Patinaje Artístico de la ISU): fechas, entradas y sede (Tokio)'
+description: Las fechas anunciadas para el NHK Trophy (Grand Prix de Patinaje Artístico de la ISU) eran del 27 al 29 de noviembre de 2026. La sede era el Keio Arena de Tokio y la organización correspondía a la Federación Japonesa de Patinaje.
+quickAnswer: Las fechas anunciadas para el NHK Trophy (Grand Prix de Patinaje Artístico de la ISU) eran del 27 al 29 de noviembre de 2026. La sede era el Keio Arena de Tokio y la Federación Japonesa de Patinaje actuaba como anfitriona. El pabellón se encuentra en Chofu, al oeste de Tokio, a pocos minutos a pie de la estación de Tobitakyu, en la línea Keio. La edición de 2026 era la sexta y última prueba del Grand Prix de esa temporada, y en esa última cita se reparten las plazas que quedan para la Final del Grand Prix.
 faq:
-  - q: ¿Cuándo y dónde se celebra el Trofeo NHK 2026?
-    a: Se celebra del 27 al 29 de noviembre de 2026 en el Keio Arena de Chofu, al oeste de Tokio. Lo organiza la Federación Japonesa de Patinaje y es la sexta y última prueba del Grand Prix de Patinaje Artístico de la ISU.
+  - q: ¿Qué fechas y qué sede se anunciaron para el NHK Trophy 2026?
+    a: Las fechas eran del 27 al 29 de noviembre de 2026, en el Keio Arena de Chofu, al oeste de Tokio. La Federación Japonesa de Patinaje ejercía de anfitriona, y la competición era la sexta y última prueba del Grand Prix de Patinaje Artístico de la ISU.
   - q: ¿Cómo se llega al Keio Arena?
-    a: En la línea Keio hasta la estación de Tobitakyu, que está a unos cinco minutos a pie del pabellón. Los trenes más rápidos que salen de Shinjuku no suelen parar en Tobitakyu, así que muchos viajeros hacen transbordo a un tren local en la estación de Chofu.
-  - q: ¿Dónde se venden las entradas del Trofeo NHK?
-    a: La información sobre la venta y los enlaces para comprar entradas se publican en la web oficial de la Federación Japonesa de Patinaje. Tradicionalmente, las entradas de las grandes competiciones de patinaje en Japón se han vendido por sorteo en plataformas japonesas que a menudo solo están en japonés.
-  - q: ¿Se pueden lanzar flores o peluches al hielo?
-    a: 'Sí; es una tradición muy arraigada en las competiciones japonesas. Se espera que los regalos vayan envueltos para que nada se desprenda sobre la pista: las flores, en celofán, y los peluches, en bolsas transparentes. Entre actuación y actuación, unos jóvenes patinadores se encargan de recogerlos.'
-  - q: ¿Qué se puede hacer cerca del pabellón entre sesiones?
-    a: Al norte, a poca distancia en autobús o taxi, están el templo de Jindaiji, famoso por los locales de soba de su camino de acceso, y el Jardín Botánico de Jindai. El Estadio Ajinomoto está justo al lado, y las tiendas y restaurantes de la estación de Chofu quedan a una parada.
+    a: Desde la estación de Tobitakyu, en la línea Keio, hay unos cinco minutos a pie hasta el Keio Arena. Como los trenes más rápidos que salen de Shinjuku no suelen parar en Tobitakyu, muchos viajeros hacen transbordo en la estación de Chofu y suben allí a un tren local.
+  - q: ¿Dónde se vendían las entradas del NHK Trophy?
+    a: En Japón, las entradas de los grandes eventos de patinaje se han vendido tradicionalmente por sorteo a través de plataformas japonesas, que con frecuencia solo funcionan en japonés. La anfitriona de la edición de 2026 era la Federación Japonesa de Patinaje.
+  - q: ¿Es costumbre lanzar flores o peluches al hielo?
+    a: 'Sí. En las competiciones japonesas se trata de una tradición muy arraigada. Los regalos suelen ir envueltos para que nada se suelte sobre la pista: las flores, en celofán, y los peluches, en bolsas transparentes. Entre actuación y actuación, unos patinadores jóvenes se encargan de recogerlos.'
+  - q: ¿Qué hay cerca del pabellón para aprovechar las pausas entre sesiones?
+    a: Al norte, a poca distancia en autobús o en taxi, se encuentran el templo Jindaiji, famoso por los locales de soba que flanquean su camino de acceso, y el Jardín Botánico Jindai. El estadio Ajinomoto queda justo al lado, y las tiendas y restaurantes de la estación de Chofu están a una sola parada.
 ---
 
 ## Tres días en Chofu para cerrar el circuito
 
-Aquí termina el circuito del Grand Prix. Del 27 al 29 de noviembre, el Keio Arena de Tokio acoge el Trofeo NHK 2026. Organizado por la Federación Japonesa de Patinaje, es la sexta y última prueba del Grand Prix de Patinaje Artístico de la ISU.
+Aquí termina el circuito del Grand Prix. Para el NHK Trophy de 2026 se anunciaron las fechas del 27 al 29 de noviembre, con el Keio Arena de Tokio como sede. Era la sexta y última prueba del Grand Prix de Patinaje Artístico de la ISU, y la Federación Japonesa de Patinaje ejercía de anfitriona.
 
-Cerrar el calendario le da un peso especial. En las pruebas anteriores se suman puntos, pero es en la última donde se decide quién se clasifica para la Final del Grand Prix. Para quienes llegan a Tokio al borde de la clasificación, lo que está en juego no es solo una medalla, sino también una plaza en la cita de diciembre.
+Cerrar la temporada le da un peso especial. Las pruebas anteriores van repartiendo puntos, pero es en la última donde termina de definirse quién se clasifica para la Final del Grand Prix. Para quienes llegan a esta cita al borde de la clasificación, no solo está en juego una medalla, sino también una plaza para diciembre.
 
-La competición se celebra desde 1979 y forma parte del Grand Prix desde que este echó a andar en 1995. Como cada año cambia de ciudad japonesa, los aficionados no tienen todas las temporadas la suerte de verla en Tokio.
+La competición existe desde 1979 y forma parte del Grand Prix desde que nació el circuito, en 1995. Cada año cambia de ciudad japonesa, de modo que los aficionados no disfrutan de una edición en Tokio todas las temporadas.
 
 ## Un pabellón junto al estadio
 
-El Keio Arena es un gran pabellón deportivo de construcción moderna situado en Chofu, una ciudad residencial del oeste de Tokio. Antes de que se vendieran sus derechos de denominación se llamaba Musashino Forest Sport Plaza, y muchos vecinos siguen llamándolo así, igual que algunos carteles antiguos. Su pista principal está rodeada de gradas con capacidad para unas diez mil personas.
+El Keio Arena es un gran polideportivo moderno situado en Chofu, una ciudad residencial del oeste de Tokio. Antes de un acuerdo de patrocinio del nombre se llamaba Musashino Forest Sport Plaza, y muchos vecinos y algunos carteles antiguos todavía lo llaman así. La pista principal está rodeada de gradas con capacidad para unas diez mil personas.
 
-Se levanta justo al lado del Estadio Ajinomoto, el gran campo de fútbol. Los fines de semana de patinaje, el espacio entre ambos edificios se llena de aficionados con bolsas de tela, pancartas enrolladas bajo el brazo y bolsas repletas de regalos para los patinadores.
+A su lado se alza el estadio Ajinomoto, un gran campo de fútbol. Los fines de semana de patinaje, el espacio entre ambos edificios suele llenarse de aficionados con bolsas de tela, pancartas enrolladas bajo el brazo y bolsas de regalos para los patinadores.
 
-Como ocurre en cualquier recinto con una pista de hielo reglamentaria, en las gradas hace frío. Los habituales acuden con varias capas de ropa, y no es raro ver mantas y calentadores de manos entre el público. A finales de noviembre también hace frío en la calle, así que el paseo desde la estación apenas sirve para entrar en calor.
+Como ocurre en cualquier recinto con una pista de hielo de tamaño completo, en las gradas hace frío. Los habituales acuden con varias capas de ropa, y no es raro ver mantas y calentadores de manos entre el público. A finales de noviembre también hace frío en la calle, así que el paseo desde la estación apenas sirve para entrar en calor.
 
 ## Cómo llegar a Tobitakyu
 
-Lo más cómodo es ir en tren. La estación más cercana es Tobitakyu, en la línea Keio; desde allí se llega al pabellón en unos cinco minutos por un camino corto y llano.
+Lo más sencillo es ir en tren. La estación más cercana es Tobitakyu, en la línea Keio; desde allí hasta el pabellón hay un paseo corto y llano de unos cinco minutos.
 
-- **Desde Shinjuku:** tome la línea Keio en dirección oeste. Los trenes más rápidos no suelen parar en Tobitakyu, por lo que muchos viajeros hacen transbordo en la estación de Chofu a un tren local y recorren una parada más.
-- **Desde la estación de Chofu:** hay un trayecto directo por la línea Keio; si prefiere tomar el aire, también puede ir andando, aunque el paseo es más largo.
-- **A la salida de la última sesión:** el andén de Tobitakyu se abarrota de golpe. Muchos aficionados van caminando hasta Chofu o esperan en alguna cafetería cercana a que se despejen los tornos.
+- **Desde Shinjuku:** la línea Keio circula en dirección oeste. Como los trenes más rápidos no suelen detenerse en Tobitakyu, muchos viajeros cambian en la estación de Chofu a un tren local y recorren una parada más.
+- **Desde la estación de Chofu:** hay un trayecto directo por la línea Keio, aunque quien prefiera tomar el aire puede hacer el camino a pie, algo más largo.
+- **A la salida de la última sesión:** el andén de Tobitakyu suele llenarse de golpe. Muchos aficionados optan por caminar hasta Chofu o por esperar en alguna cafetería cercana a que se despejen los accesos.
 
-Los días de competición hay poco aparcamiento cerca del recinto, de modo que la mayoría del público llega en tren.
+Los días de competición apenas hay aparcamiento cerca del recinto, por lo que la mayoría del público llega en tren.
 
-## Así se desarrolla el fin de semana
+## Así transcurre el fin de semana
 
-El Trofeo NHK suele incluir las cuatro modalidades habituales del Grand Prix:
+El NHK Trophy suele incluir las cuatro modalidades habituales del Grand Prix:
 
 - individual masculino
 - individual femenino
 - parejas
 - danza sobre hielo
 
-En cada modalidad se patina primero un programa corto (en danza sobre hielo, la danza rítmica) y después un programa libre. Las medallas se deciden a lo largo de los días de competición. Por tradición, la última jornada se reserva para una gala de exhibición sin jueces, en la que los medallistas patinan números más relajados y vistosos, con cambios de vestuario y accesorios.
+En cada modalidad se patina primero un programa corto (en danza sobre hielo, la danza rítmica) y después el programa libre. Las medallas se deciden a lo largo de los días de competición. El último día se celebra tradicionalmente una gala de exhibición sin jueces, en la que los medallistas presentan programas más desenfadados y vistosos, con cambios de vestuario y accesorios.
 
-El orden de las sesiones, los horarios y la lista de inscritos se publican en la web oficial de la Federación Japonesa de Patinaje y en las páginas del Grand Prix de la ISU. Los organizadores no han anunciado aquí ninguna lista concreta de patinadores, así que conviene tomar como extraoficial cualquier nombre que aparezca en otras fuentes.
+La edición de 2026 estaba prevista con este formato habitual: las cuatro modalidades y la gala de clausura como eje del fin de semana. Junto con las fechas y la sede no se anunció ninguna lista concreta de patinadores.
 
-## Peluches, flores y los recogedores de la pista
+## Peluches, flores y los pequeños recogedores de la pista
 
-Lo que distingue a un Grand Prix en Japón llega al acabar cada programa. Mientras el patinador saluda, desde todas las gradas caen al hielo flores y peluches, a menudo multiplicando el personaje que identifica a ese patinador.
+Lo que distingue a un Grand Prix japonés ocurre al terminar cada programa. Mientras el patinador saluda, desde todos los sectores caen al hielo flores y peluches, a menudo repetidas veces el mismo personaje que identifica a ese deportista.
 
-Unos jóvenes patinadores con uniformes a juego, a los que se suele llamar «niños de las flores», salen a la pista a recogerlo todo antes del calentamiento del siguiente competidor. En una gran cita japonesa, esta recogida de regalos acaba convirtiéndose en un pequeño espectáculo en sí misma.
+Antes del calentamiento del siguiente competidor, salen a la pista unos patinadores jóvenes vestidos a juego, a quienes suele llamarse «flower kids», para recogerlo todo. En un gran evento en Japón, esta recogida de regalos se convierte en un pequeño espectáculo por sí misma.
 
-Se espera que los regalos lanzados al hielo vayan envueltos para que nada se desprenda sobre la pista. Los aficionados envuelven las flores en celofán y meten los peluches en bolsas transparentes. Por eso lanzan más regalos los espectadores sentados junto a la barrera que quienes ocupan las gradas más altas.
+Los regalos que se lanzan al hielo suelen ir envueltos para que nada se desprenda sobre la superficie. Los aficionados envuelven las flores en celofán y meten los peluches en bolsas transparentes. Por eso, quienes ocupan asientos junto a las vallas suelen lanzar más que quienes están en lo alto de las gradas superiores.
 
-## Vivir la competición como un habitual
+## Ver la competición como un habitual
 
-El público japonés de patinaje tiene fama de entendido y respetuoso, y el ambiente se disfruta más si uno se adapta a su ritmo.
+El público japonés de patinaje tiene fama de entendido y de respetuoso, y el pabellón sigue su propio ritmo.
 
-- **Silencio durante los programas.** En cuanto suena la música, el pabellón enmudece; los aplausos llegan con cada salto aterrizado y con la pose final.
-- **Pancartas en el momento justo.** Las banderas y las pancartas con nombres se alzan durante la presentación del patinador y se bajan después para no tapar la vista a quienes están detrás.
-- **Cambios de asiento entre grupos.** Lo habitual es moverse durante las pausas para el repaso del hielo, y no mientras hay un patinador en la pista.
-- **Primero, la tienda.** Los puestos de productos oficiales acumulan largas colas, así que muchos aficionados se dirigen a ellos nada más abrir las puertas y dejan las gradas para más tarde.
+- **Silencio durante los programas.** En cuanto empieza la música, la sala se queda en calma; los aplausos llegan con cada salto bien aterrizado y con la pose final.
+- **Pancartas en el momento oportuno.** Las banderas y las pancartas con nombres se alzan durante la presentación del patinador y se bajan después para no tapar la vista a quienes están detrás.
+- **Cambios de asiento entre grupos.** Lo habitual es moverse durante las pausas para acondicionar el hielo, y no mientras hay alguien patinando.
+- **Primero, los productos oficiales.** Los puestos de artículos oficiales acumulan largas colas, así que muchos aficionados acuden a ellos nada más abrirse las puertas y dejan las gradas para más tarde.
 
-Tradicionalmente, las entradas de las grandes competiciones de patinaje en Japón se han vendido por sorteo en plataformas japonesas de venta de entradas. Estos sistemas suelen funcionar solo en japonés y a veces piden un número de teléfono del país, por lo que los aficionados extranjeros a menudo participan con ayuda de algún amigo residente en Japón. La información sobre la venta y los enlaces para comprar entradas se publican en la web oficial de la Federación Japonesa de Patinaje.
+En Japón, las entradas de los grandes eventos de patinaje se han vendido tradicionalmente mediante sorteos en plataformas japonesas. Estos sistemas suelen funcionar solo en japonés y a veces exigen un número de teléfono del país, por lo que muchos aficionados extranjeros participan con la ayuda de algún amigo residente en Japón. En 2026, la anfitriona y organizadora era la Federación Japonesa de Patinaje.
 
 ## Entre sesiones: Jindaiji y soba
 
-Entre una sesión y otra suele haber largos ratos libres, y Chofu ofrece una buena forma de aprovecharlos. Al norte del pabellón, a poca distancia en autobús o taxi, se encuentra Jindaiji, uno de los templos más antiguos de Tokio. Es famoso por los locales de soba que flanquean el camino de acceso, una costumbre local con siglos de historia.
+Las pausas largas entre sesiones son lo normal, y Chofu ofrece una buena manera de aprovecharlas. Al norte del pabellón, a poca distancia en autobús o en taxi, se encuentra Jindaiji, uno de los templos más antiguos de Tokio. Es célebre por los locales de soba que bordean su camino de acceso, una costumbre local con siglos de historia.
 
-Junto al templo está el Jardín Botánico de Jindai (Jindai Botanical Gardens). A finales de noviembre, los árboles de la zona empiezan a cambiar de color.
+Junto al templo está el Jardín Botánico Jindai. A finales de noviembre, los árboles de la zona suelen estar cambiando de color.
 
-Si prefiere no alejarse, las tiendas y restaurantes de los alrededores de la estación de Chofu quedan a una sola parada por la línea Keio. Muchos aficionados que vienen de fuera se alojan además en Shinjuku, donde la oferta hotelera es más amplia y cada mañana hay una línea directa hasta la pista.
+Más cerca aún, a una sola parada por la línea Keio, quedan las tiendas y los restaurantes de los alrededores de la estación de Chofu. Muchos aficionados de fuera se alojan además en Shinjuku, que reúne la mayor oferta hotelera y cuenta con una línea directa para volver a la pista cada mañana.

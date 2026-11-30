@@ -1,6 +1,6 @@
 ---
 title: 'Astra Half Marathon: Dates, Tickets & Venue (Tangerang)'
-description: The Astra Half Marathon in Tangerang takes place on November 29, 2026, starting and finishing at Astra Biz Center in BSD City.
+description: The Astra Half Marathon 2026 in Tangerang was set for November 29, 2026, starting and finishing at Astra Biz Center in BSD City.
 country: Indonesia
 region: Tangerang
 category: event
@@ -13,48 +13,47 @@ eventOrganizer:
   name: Astra
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Tangerang%2C_1.jpg/1280px-Tangerang%2C_1.jpg'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Tangerang%2C_1.jpg/1280px-Tangerang%2C_1.jpg
   credit: 'Photo: Ya, saya inBaliTimur (CC BY-SA 2.0)'
   license: wikimedia
-  source: 'File:Tangerang, 1.jpg'
+  source: File:Tangerang, 1.jpg
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 tags:
   - tangerang
   - event
-quickAnswer: The Astra Half Marathon in Tangerang takes place on November 29, 2026, starting and finishing at Astra Biz Center in BSD City. Runners choose between 5K, 10K and the half marathon distance, and registration sits with the race organiser rather than at the venue. BSD City is reached from Jakarta via the Jakarta–Serpong toll road or the KRL Commuter Line.
+quickAnswer: The Astra Half Marathon in Tangerang was set for November 29, 2026, with the start and finish at Astra Biz Center in BSD City. The programme offered 5K, 10K and the half marathon distance, and registration was handled by the race organiser rather than at the venue. BSD City is reached from Jakarta via the Jakarta–Serpong toll road or the KRL Commuter Line.
 faq:
   - q: When and where is the Astra Half Marathon 2026?
-    a: It takes place on November 29, 2026, at Astra Biz Center in BSD City, Tangerang, Indonesia.
+    a: The 2026 race was set for November 29, 2026, at Astra Biz Center in BSD City, Tangerang, Indonesia.
   - q: What distances does the race offer?
-    a: 'Three categories: 5K, 10K and the half marathon (21.1K). Course maps, flag-off times and cut-offs for each category sit with the race organiser.'
+    a: 'The 2026 race offered three categories: 5K, 10K and the half marathon (21.1K). Course maps, flag-off times and cut-offs for each category were set by the race organiser.'
   - q: How do runners get to BSD City from Jakarta?
     a: Most drive or take a Grab or Gojek along the Jakarta–Serpong toll road. The KRL Commuter Line stops at Rawa Buntu, Serpong and Cisauk, but pre-dawn race starts often come before the first trains. Many out-of-town runners stay in BSD or Alam Sutera the night before.
   - q: What is the weather like for a late-November race?
-    a: Late November falls in the wet season around Jakarta. Expect humidity even at dawn and possible overnight rain, which is why Indonesian road races usually start very early.
+    a: Late November falls in the wet season around Jakarta. The air is humid even at dawn and overnight rain is common, which is why Indonesian road races usually start very early.
   - q: What is there to do near Astra Biz Center after the race?
     a: BSD City has AEON Mall BSD City, the lakeside The Breeze BSD and the ICE BSD convention centre. Local stalls selling bubur ayam and nasi uduk are the classic post-run breakfast.
 aiGenerated: true
 draft: false
 ---
-
 ## Before Sunrise in BSD City
 
-Race day here starts in the dark. BSD City is a planned town southwest of Jakarta, all wide boulevards, landscaped medians and office blocks. On a Sunday before dawn those roads belong to runners in bibs, not to commuter traffic.
+Race day here starts in the dark. BSD City is a planned town southwest of Jakarta, all wide boulevards, landscaped medians and office blocks. On a race Sunday before dawn, those roads belong to runners in bibs, not to commuter traffic.
 
-The Astra Half Marathon is an annual road race, and in 2026 it takes place on November 29. Start and finish are at Astra Biz Center, Astra's business complex inside BSD City. Three distances share the morning: 5K, 10K and the half marathon.
+The Astra Half Marathon is an annual road race, and the 2026 edition was set for November 29. Organisers placed the start and finish at Astra Biz Center, Astra's business complex inside BSD City. The programme listed three distances for the morning: 5K, 10K and the half marathon.
 
 ## Picking Your Distance
 
-Each distance suits a different kind of runner. The wide, mostly flat streets of a planned township work for every level, so the real question is how long you want to be out in the tropical heat.
+Each distance suits a different kind of runner. The wide, mostly flat streets of a planned township work for every level, so the real difference is how long a runner spends out in the tropical heat.
 
 - **5K:** suits first-timers, families and anyone who wants the race atmosphere without the training block.
 - **10K:** the usual middle ground for regular weekend runners in Greater Jakarta.
-- **Half marathon (21.1K):** the headline event, and the longest stretch of time you spend in the climbing morning heat.
+- **Half marathon (21.1K):** the headline event, and the longest stretch of time in the climbing morning heat.
 
-Course maps, cut-off times and flag-off times for each category belong to the organiser. This guide gives none of them, because none were supplied to us.
+Course maps, cut-off times and flag-off times for each category were set by the organiser.
 
 ## Getting to Astra Biz Center
 
@@ -68,7 +67,7 @@ Hotels around BSD City and neighbouring Alam Sutera are the usual base for runne
 
 Late November falls in the wet season around Jakarta. Heavy afternoon and overnight downpours are common, and the air stays humid even at dawn. That is why Indonesian road races usually flag off very early: the cooler hour before the sun clears the buildings is what everyone is racing for.
 
-Experienced local runners treat hydration as part of the race plan, not an afterthought. They also carry a light layer or poncho for the wait in the start pen if it has rained overnight.
+Experienced local runners treat hydration as part of the race plan, not an afterthought. Many also carry a light layer or poncho for the wait in the start pen after overnight rain.
 
 ## How Race Morning Works in BSD
 
@@ -81,11 +80,11 @@ On the morning itself:
 - **Paying for things:** QRIS codes, GoPay and OVO are standard at food stalls and cafés across BSD City. Small notes of rupiah cover the rest.
 - **Etiquette:** runners line up in their category pens by bib. Walkers keep left on narrow sections so faster runners can pass on the right.
 
-Crowds of supporters gather near the finish at Astra Biz Center rather than out on the course. Family members usually wait there with towels and cold drinks.
+At races like this, supporters usually gather near the finish rather than out on the course. Family members tend to wait there with towels and cold drinks.
 
 ## After the Finish Line
 
-BSD City wakes up as the race ends. The township is built around malls and food streets, and post-race breakfast is a ritual in itself.
+BSD City wakes up as a race morning winds down. The township is built around malls and food streets, and post-race breakfast is a ritual in itself.
 
 - **AEON Mall BSD City:** a large Japanese-run mall with a big food floor, handy for a sit-down meal.
 - **The Breeze BSD:** an open-air lifestyle centre around a lake, with cafés and plenty of shade.

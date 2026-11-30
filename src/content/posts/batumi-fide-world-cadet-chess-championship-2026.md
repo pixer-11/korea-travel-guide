@@ -1,6 +1,6 @@
 ---
 title: 'FIDE World Cadet Chess Championship 2026: Dates, Tickets & Venue (Batumi)'
-description: The FIDE World Cadet Chess Championship 2026 takes place in Batumi, Georgia, from November 21 to 29, 2026, with Under-8, Under-10 and Under-12 sections.
+description: The FIDE World Cadet Chess Championship 2026 was set for Batumi, Georgia, from November 21 to 29, 2026, with Under-8, Under-10 and Under-12 sections.
 country: Georgia
 region: Batumi
 category: event
@@ -28,16 +28,16 @@ gallery: []
 tags:
   - batumi
   - event
-quickAnswer: The FIDE World Cadet Chess Championship 2026 takes place in Batumi, Georgia, from November 21 to 29, 2026, with Under-8, Under-10 and Under-12 sections. FIDE, the world chess federation, organises it. The venue, spectator access and any ticketing details come from FIDE and the local organisers, and youth events like this usually limit access to the playing hall.
+quickAnswer: The FIDE World Cadet Chess Championship 2026 was set for Batumi, Georgia, from November 21 to 29, 2026, with Under-8, Under-10 and Under-12 sections. FIDE, the world chess federation, organised it. The venue, spectator access and any ticketing details came from FIDE and the local organisers, and youth events like this usually limit access to the playing hall.
 faq:
   - q: When is the FIDE World Cadet Chess Championship 2026?
-    a: It runs from November 21 to 29, 2026, in Batumi, Georgia.
+    a: It was scheduled for November 21 to 29, 2026, in Batumi, Georgia.
   - q: Which age groups play?
-    a: 'There are three sections: Under-8, Under-10 and Under-12. Together they bring 48 of the world''s top young players, including competitors from East Asia.'
+    a: 'Organisers planned three sections: Under-8, Under-10 and Under-12. The announced field numbered 48 of the world''s top young players, including competitors from East Asia.'
   - q: Can parents watch the games?
-    a: At FIDE youth events, parents usually see only the opening minutes of each round. Then the hall is cleared and families follow the games on screens or the live broadcast. The organisers set the exact spectator rules.
+    a: At FIDE youth events, parents usually see only the opening minutes of each round. Then the hall is cleared and families follow the games on screens or the live broadcast. The organisers set the exact spectator rules for this edition.
   - q: How do I get to Batumi?
-    a: Batumi International Airport is just south of the city. You can also take the train from Tbilisi to Batumi Central station, about five to six hours, or come in from Turkey through the Sarpi border crossing.
+    a: Batumi International Airport is just south of the city. There is also a train from Tbilisi to Batumi Central station, taking about five to six hours, and a road route from Turkey through the Sarpi border crossing.
   - q: What is there to do on rest days?
     a: Families usually walk Batumi Boulevard to see Alphabet Tower and the Ali and Nino sculpture, visit the old-town Piazza, or take a trip to Batumi Botanical Garden or Gonio Fortress.
 aiGenerated: true
@@ -45,15 +45,15 @@ draft: false
 ---
 ## Nine days of very small players
 
-Picture rows of tables with boards and clocks. Behind each one sits a child whose feet may not reach the floor. That is the FIDE World Cadet Chess Championship 2026, held in Batumi, Georgia, from November 21 to 29, 2026.
+Picture rows of tables with boards and clocks. Behind each one sits a child whose feet may not reach the floor. That is the FIDE World Cadet Chess Championship, and the 2026 edition was set for Batumi, Georgia, from November 21 to 29, 2026.
 
-There are three sections: Under-8, Under-10 and Under-12. The field brings together 48 of the world's top young players, from Europe to East Asia. Some of the strongest grandmasters of today first appeared at events like this. Their games were watched by a handful of parents pressed against a rope line.
+Organisers planned three sections: Under-8, Under-10 and Under-12. The announced field numbered 48 of the world's top young players, from Europe to East Asia. Some of the strongest grandmasters of today first appeared at events like this. Their games were watched by a handful of parents pressed against a rope line.
 
 ## Where the boards are set up
 
 Batumi is used to chess. The city hosted the 2018 Chess Olympiad and has staged a long run of FIDE youth and rapid events since then. Hotels, transfers and hall logistics for hundreds of travelling families are routine here.
 
-FIDE and the local organising committee set the exact playing venue and publish the official schedule, regulations and accreditation rules. Batumi is compact, so most hotels along the seafront sit within a short taxi ride of wherever the rounds are played.
+The exact playing venue, schedule, regulations and accreditation rules were in the hands of FIDE and the local organising committee. Batumi is compact, so most hotels along the seafront sit within a short taxi ride of any of the city's playing halls.
 
 ## Getting to Batumi in late November
 
@@ -75,10 +75,10 @@ A few habits make the days easier:
 
 - **Silence near the hall entrance.** Doors open and close constantly, and noise carries.
 - **No coaching from the sidelines.** Gestures or signals to a player can lead to sanctions.
-- **Leave electronics behind.** Your child should go in with nothing but a pen, a scoresheet and a water bottle.
+- **Leave electronics behind.** Players go in with nothing but a pen, a scoresheet and a water bottle.
 - **Greet in Georgian.** "Gamarjoba" is hello and "madloba" is thank you. Hotel and venue staff notice the effort.
 
-Accreditation and spectator rules come from the organisers. Families usually pick up badges at the accreditation desk on arrival day.
+Accreditation and spectator rules for this edition came from the organisers. At these events, families usually pick up badges at the accreditation desk on arrival day.
 
 ## Between rounds on the Black Sea
 

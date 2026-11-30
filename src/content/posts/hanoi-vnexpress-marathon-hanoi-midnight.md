@@ -1,6 +1,6 @@
 ---
 title: 'VNExpress Marathon Hanoi Midnight: Dates, Tickets & Venue (Hanoi)'
-description: The VNExpress Marathon Hanoi Midnight takes place in Hanoi on November 29, 2026 (a Sunday), and is VnExpress's annual night race through the Vietnamese capital for local and international runners.
+description: The VNExpress Marathon Hanoi Midnight was set for November 29, 2026 (a Sunday), as VnExpress's annual night race through the Vietnamese capital.
 country: Vietnam
 region: Hanoi
 category: event
@@ -13,23 +13,23 @@ eventOrganizer:
   url: https://vnexpress.net
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Dai_Trung_gate%2C_Temple_of_Literature%2C_Hanoi%2C_Vietnam%2C_20240123_0928_3065.jpg/3840px-Dai_Trung_gate%2C_Temple_of_Literature%2C_Hanoi%2C_Vietnam%2C_20240123_0928_3065.jpg'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Dai_Trung_gate%2C_Temple_of_Literature%2C_Hanoi%2C_Vietnam%2C_20240123_0928_3065.jpg/3840px-Dai_Trung_gate%2C_Temple_of_Literature%2C_Hanoi%2C_Vietnam%2C_20240123_0928_3065.jpg
   credit: 'Photo: Jakub Hałun / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0928_3065.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Dai_Trung_gate,_Temple_of_Literature,_Hanoi,_Vietnam,_20240123_0928_3065.jpg
   focus:
     x: 55
-    y: 50
+    'y': 50
 gallery: []
 tags:
   - hanoi
   - event
-quickAnswer: The VNExpress Marathon Hanoi Midnight takes place in Hanoi on November 29, 2026 (a Sunday), and is VnExpress's annual night race through the Vietnamese capital for local and international runners. The organiser, VnExpress, publishes the race distances, start area, wave times and registration links on its official marathon site. Runners from abroad usually stay around Hoan Kiem Lake and the Old Quarter, which keeps the start area a short Grab ride away.
+quickAnswer: The VNExpress Marathon Hanoi Midnight was set for November 29, 2026 (a Sunday) in Hanoi. It is VnExpress's annual night race through the Vietnamese capital for local and international runners. The organiser, VnExpress, set the race distances, start area, wave times and registration. Runners from abroad usually stay around Hoan Kiem Lake and the Old Quarter, which keeps central start areas a short Grab ride away.
 faq:
   - q: When is the VNExpress Marathon Hanoi Midnight 2026?
-    a: It takes place on November 29, 2026, a Sunday. Because it is a night race, the organiser's schedule shows exactly which evening the start falls on and when each distance begins.
+    a: The 2026 race was set for November 29, 2026, a Sunday. As a night race, its start times for each distance came from the organiser's schedule.
   - q: Where do I find registration and the course map?
-    a: VnExpress, the organiser, publishes registration links, distances, the course map, wave times and bib-collection details on its official VnExpress Marathon site.
+    a: The organiser, VnExpress, handled registration and set the distances, the course map, wave times and bib-collection arrangements.
   - q: What is the weather like for the race?
     a: Late November is the start of Hanoi's dry season. Nights are typically cool and far less humid than summer, which makes for comfortable running. Spectators standing still usually want a light jacket.
   - q: Where should visiting runners stay?
@@ -39,22 +39,21 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A race that starts as Hanoi winds down
 
-Most marathons start at dawn. This one is run in the dark.
+Most marathons start at dawn. This one is a night race.
 
-The VNExpress Marathon Hanoi Midnight is the night edition of the running series organised by VnExpress, one of Vietnam's largest online newspapers. The race takes place on November 29, 2026. Runners line up under streetlights in a city better known for its daytime motorbike traffic, on roads that are closed off for the race.
+The VNExpress Marathon Hanoi Midnight is the night edition of the running series organised by VnExpress, one of Vietnam's largest online newspapers. The 2026 race was set for November 29. The format has runners lining up under streetlights in a city better known for its daytime motorbike traffic, on roads closed off for the race.
 
 It draws runners from all over Vietnam and from abroad. For many international entrants it is a reason to see Hanoi at an hour when its streets are unusually empty.
 
 ## Date, distances and where the details live
 
-The date is fixed: November 29, 2026, which falls on a Sunday. Everything else sits with the organiser.
+The date was fixed: November 29, 2026, which fell on a Sunday. Everything else sat with the organiser.
 
-VnExpress publishes the race distances, start and finish area, wave schedule, cut-off times and registration links on its official VnExpress Marathon site. The race guide for runners is also where the course map and the bib-collection arrangements appear. This guide deliberately names no start time or price, because neither is given in our facts.
+VnExpress set the race distances, start and finish area, wave schedule, cut-off times and registration. Its race guide for runners covered the course map and the bib-collection arrangements.
 
-For a midnight race, read the date and start time together. A late start can mean the race begins one calendar evening and finishes the next morning. The organiser's schedule is the authority on which hour belongs to which day.
+With a midnight race, the date and start time belong together. A late start can mean a race begins one calendar evening and finishes the next morning, so the organiser's schedule tied each hour to its day.
 
 ## Running the capital after midnight
 
@@ -62,18 +61,18 @@ Night running in Hanoi changes how the city feels underfoot.
 
 By day, the streets around the centre are full of scooters, street vendors and pavements used as kitchens and parking. After midnight much of that has been packed away. Shopfronts are shuttered and the big boulevards are wide open. The tree-lined streets of the French-era districts are lit mostly by streetlamps.
 
-There are a few practical results of a night start:
+A night start has a few practical effects:
 
 - **Headlamps are rarely needed** on lit city roads, but a light reflective layer helps on the walk to the start.
 - **Fuelling shifts.** Runners usually eat a normal dinner in the early evening, then something small and familiar a few hours before the gun.
-- **Sleep is the hard part.** Many entrants rest or nap through the afternoon rather than trying to stay awake all day.
-- **Getting home** happens in the small hours, so most runners settle their ride back to the hotel before the race (see below).
+- **Sleep is the hard part.** Many entrants rest or nap through the afternoon rather than staying awake all day.
+- **Getting home** happens in the small hours, so most runners sort out their ride back to the hotel before the race (see below).
 
 ## Late-November weather and what to wear
 
 November is one of Hanoi's most comfortable months for running. The summer heat and humidity are gone and the dry season is setting in. Nights at the end of the month are typically cool rather than cold.
 
-That makes kit simple. Most runners race in shorts and a singlet or tee. They wear a throwaway long-sleeve or a bin bag in the start pen and shed it once they warm up. Humidity can still be noticeable, so race-day hydration matters even when the air feels fresh.
+That keeps kit simple. Most runners race in shorts and a singlet or tee. They wear a throwaway long-sleeve or a bin bag in the start pen and shed it once they warm up. Humidity can still be noticeable, so hydration matters even when the air feels fresh.
 
 Spectators standing still at night tend to feel the chill more than runners. A light jacket is the usual choice for anyone cheering from the kerb.
 
@@ -81,23 +80,23 @@ Spectators standing still at night tend to feel the chill more than runners. A l
 
 A few local habits make race night smoother.
 
-**The cheer.** Vietnamese spectators shout *"Cố lên!"* (roughly "keep going!"). Learning it costs nothing, and runners hear it all along a Vietnamese course.
+**The cheer.** Vietnamese spectators shout *"Cố lên!"* (roughly "keep going!"). Runners hear it all along a Vietnamese course, and it costs nothing to learn.
 
-**Getting to the start.** Grab, the ride-hailing app used across Vietnam, is how most visitors move around Hanoi, by car or motorbike taxi. Road closures for the race can push drop-off points away from the start area. Runners usually allow a walking buffer from the nearest open street.
+**Getting to the start.** Grab, the ride-hailing app used across Vietnam, is how most visitors move around Hanoi, by car or motorbike taxi. Road closures for a race can push drop-off points away from the start area. Runners usually allow a walking buffer from the nearest open street.
 
-**Paying.** Small street stalls and noodle shops mostly run on Vietnamese dong in cash. Hotels, cafés and Grab take cards or app payment. Vietnamese people pay through apps such as MoMo, but most visitors can't easily set those up.
+**Paying.** Small street stalls and noodle shops mostly take Vietnamese dong in cash. Hotels, cafés and Grab take cards or app payment. Vietnamese people pay through apps such as MoMo, but most visitors can't easily set those up.
 
 **Crossing streets after the race.** Once roads reopen, traffic returns fast. Locals cross at a steady, predictable walk so riders can flow around them. Stopping suddenly or dashing is what causes trouble.
 
-**Bib collection.** Large Vietnamese races usually hand out bibs at a collection event in the days before the race. The organiser's race guide gives the venue and the ID required. Overseas runners usually arrive in Hanoi a day or two before the race for this reason.
+**Bib collection.** Large Vietnamese races usually hand out bibs at a collection event in the days before the race. The organiser's race guide covered the venue and the ID required. Overseas runners usually reach Hanoi a day or two before a race for this reason.
 
 ## Where runners stay, and the bowl afterwards
 
 Location decides how easy the night is.
 
-**Hoan Kiem and the Old Quarter** are the usual base for visitors. Hotels and guesthouses are packed into a walkable grid around Hoan Kiem Lake. Grab rides out to most central venues are short. On weekend evenings the streets around the lake become a pedestrian zone. That makes Friday or Saturday a gentle shakeout walk before race night.
+**Hoan Kiem and the Old Quarter** are the usual base for visitors. Hotels and guesthouses are packed into a walkable grid around Hoan Kiem Lake. Grab rides out to most central venues are short. On weekend evenings the streets around the lake become a pedestrian zone, which makes Friday or Saturday a gentle shakeout walk before a Sunday race.
 
-**Ba Dinh**, to the west, is quieter and greener. It holds the Ho Chi Minh Mausoleum complex and the One Pillar Pagoda, a sensible sightseeing loop for tired legs on the following days.
+**Ba Dinh**, to the west, is quieter and greener. It holds the Ho Chi Minh Mausoleum complex and the One Pillar Pagoda, a sensible sightseeing loop for tired legs in the days after.
 
 As for the finish, Hanoi is the home of *phở*, and the city's breakfast culture starts early. A bowl of beef phở or *bún chả* (grilled pork with noodles and herbs) is the classic recovery meal once stalls open in the morning. For something warm and sweet, Hanoi's egg coffee (*cà phê trứng*) is a local speciality worth the walk.
 
@@ -107,4 +106,4 @@ A late-November race leaves good days around it.
 
 Most international runners add two or three days in Hanoi. The Temple of Literature, the Old Quarter's trade streets and West Lake fill the city days easily. Ha Long Bay and Ninh Binh are the classic overnight or day trips for anyone with longer, ideally after the legs have recovered rather than before.
 
-The race itself stays the anchor. Visitors usually build the trip around that one long night on November 29, 2026, then spend the following mornings eating.
+The race is the anchor of such a trip. For 2026 that anchor was the night of November 29, with the following mornings left for eating.

@@ -1,6 +1,6 @@
 ---
 title: 'Davis Cup Finals 2026: Dates, Tickets & Venue (Bologna)'
-description: The Davis Cup Finals 2026 takes place in Bologna, Italy, from November 24 to 29, 2026, at the SuperTennis Arena.
+description: The Davis Cup Finals 2026 was set for November 24 to 29, 2026, at the SuperTennis Arena in Bologna, Italy, with Spain as top seed.
 country: Italy
 region: Bologna
 category: event
@@ -29,14 +29,14 @@ gallery:
 tags:
   - bologna
   - event
-quickAnswer: The Davis Cup Finals 2026 takes place in Bologna, Italy, from November 24 to 29, 2026, at the SuperTennis Arena. Eight nations compete for the title, with Spain as top seed and South Korea among the field. The International Tennis Federation (ITF), which runs the Davis Cup, publishes the schedule and ticket links on its official site.
+quickAnswer: The Davis Cup Finals 2026 was set for November 24 to 29, 2026, at the SuperTennis Arena in Bologna, Italy. The field of eight nations had Spain as top seed and included South Korea. The International Tennis Federation (ITF) organises the Davis Cup.
 faq:
   - q: When are the Davis Cup Finals 2026?
-    a: The Finals run from November 24 to 29, 2026, in Bologna, Italy. The quarterfinals take up the early days, and the semifinals and final are played at the end of the week.
+    a: The Finals were scheduled for November 24 to 29, 2026, in Bologna, Italy. The schedule put the quarterfinals in the early days and the semifinals and final at the end of the week.
   - q: Where is the Davis Cup Finals 2026 held?
-    a: It is held at the SuperTennis Arena in Bologna. Bologna Centrale station is the main rail hub for the city, and the Marconi Express monorail links it with the airport.
+    a: The announced venue was the SuperTennis Arena in Bologna. Bologna Centrale station is the main rail hub for the city, and the Marconi Express monorail links it with the airport.
   - q: Which teams are playing?
-    a: Eight nations take part. Spain is the top seed and South Korea is in the field. The full draw and order of play are on the ITF's official Davis Cup site.
+    a: Eight nations made up the field. Spain was the top seed, and South Korea was among the teams.
   - q: How does a Davis Cup tie work?
     a: 'Each tie is best of three: two singles matches, followed by a doubles if it is level at one-all. The winning nation goes through to the next knockout round.'
   - q: What's the weather like in Bologna in late November?
@@ -46,17 +46,17 @@ draft: false
 ---
 ## Eight nations, six days, one trophy
 
-Spain arrives in Bologna as top seed. Seven other nations join them, South Korea among them, for the last stage of men's tennis's biggest team competition. Play runs from November 24 to 29, 2026, at the SuperTennis Arena.
+Spain was named top seed for Bologna. Seven other nations made up the rest of the field, South Korea among them, for the last stage of men's tennis's biggest team competition. Play was scheduled for November 24 to 29, 2026, at the SuperTennis Arena.
 
-The Finals use a straight knockout of quarterfinals, semifinals and a final. Each tie is a best-of-three: two singles rubbers, then a doubles if the score sits at one-all. That last rubber is often where a tie swings, so crowds tend to stay to the end.
+The Finals were planned as a straight knockout of quarterfinals, semifinals and a final. Each tie is a best-of-three: two singles rubbers, then a doubles if the score sits at one-all. That last rubber is often where a tie swings, so crowds tend to stay to the end.
 
-Italy has a strong Davis Cup tradition, and that gives a Bologna crowd every reason to fill the stands for any home tie.
+Italy has a strong Davis Cup tradition, and home ties in Italy typically draw full, noisy stands.
 
 ## Tickets and the session format
 
-The ITF is the organiser. It publishes the dates, venue details and ticket links on its official Davis Cup site, and that is where current prices sit. This guide prints no figures.
+The ITF is the organiser of the Davis Cup and of the Finals in Bologna.
 
-Tickets are usually sold per session, and one session normally covers one full tie. The quarterfinals spread across the early days. The weekend carries the semifinals and the final, and those seats are the most sought after. Fans following one nation often buy a quarterfinal ticket and add later rounds as their team advances.
+Davis Cup Finals tickets are usually sold per session, and one session normally covers one full tie. The 2026 schedule placed the quarterfinals across the early days and the semifinals and final at the weekend. Those weekend seats are typically the most sought after. Fans following one nation often buy a quarterfinal ticket and add later rounds as their team advances.
 
 ## Reaching Bologna in late November
 
