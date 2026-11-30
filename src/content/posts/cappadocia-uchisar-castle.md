@@ -3,7 +3,7 @@ title: 'Uchisar Castle: Cappadocia Travel Guide (4.6★)'
 description: >-
   Uchisar Castle is the tallest natural point in Cappadocia — a honeycombed rock
   citadel in Uçhisar village, open daily 7am–9pm, with panoramic views over
-  Pigeon Valley and Göreme. 4.6★ (32,336 reviews) — what visitors say, hours,
+  Pigeon Valley and Göreme. 4.6★ (33,333 reviews) — what visitors say, hours,
   and tips.
 country: Turkey
 region: Cappadocia
@@ -19,16 +19,18 @@ heroImage:
     x: 42
     'y': 33
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Castle_U%C3%A7hisar_in_Cappadocia.jpg/3840px-Castle_U%C3%A7hisar_in_Cappadocia.jpg
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Castle_U%C3%A7hisar_in_Cappadocia.jpg/3840px-Castle_U%C3%A7hisar_in_Cappadocia.jpg
     credit: 'Photo: Wolfgang Moroder / Wikimedia Commons (CC BY-SA 3.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Castle_U%C3%A7hisar_in_Cappadocia.jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Castle_U%C3%A7hisar_in_Cappadocia.jpg
 place:
   id: ChIJxb0Tce5oKhURycWROqZOpUg
   name: Uchisar Castle
   address: 'Tekelli, 50240 Uçhisar/Nevşehir Merkez/Nevşehir, Türkiye'
   rating: 4.6
-  userRatingsTotal: 32336
+  userRatingsTotal: 33333
   googleMapsUrl: >-
     https://maps.google.com/?cid=5234676617742239177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +101,7 @@ faq:
       passages with no elevator or paved path.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

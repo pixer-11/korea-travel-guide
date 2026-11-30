@@ -26,7 +26,7 @@ place:
   name: Sirao Garden
   address: 'Cebu City, 6000 Cebu, Philippines'
   rating: 4.3
-  userRatingsTotal: 3730
+  userRatingsTotal: 3855
   googleMapsUrl: >-
     https://maps.google.com/?cid=6526454421455249265&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       up the mountain.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why Sirao Garden is worth the climb

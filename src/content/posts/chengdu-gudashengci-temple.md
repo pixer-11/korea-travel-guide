@@ -24,7 +24,7 @@ place:
   name: Gudashengci Temple
   address: 'China, Si Chuan Sheng, Cheng Du Shi, Jin Jiang Qu, 大慈寺路23号 邮政编码: 610021'
   rating: 4.8
-  userRatingsTotal: 90
+  userRatingsTotal: 103
   googleMapsUrl: >-
     https://maps.google.com/?cid=16099197332696456470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,7 +65,7 @@ faq:
       place of worship, and bring small cash if you'd like to make an offering.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

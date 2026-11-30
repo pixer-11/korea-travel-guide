@@ -3,7 +3,7 @@ title: 'Government Museum: Chennai Travel Guide (4.3★)'
 description: >-
   The Government Museum in Egmore is Chennai's best repository of Chola bronzes,
   stone sculpture and natural history, and it's open daily 10:30am–6:30pm except
-  Fridays. 4.3★ (20,110 reviews) — what visitors say, hours, and tips.
+  Fridays. 4.3★ (20,375 reviews) — what visitors say, hours, and tips.
 country: India
 region: Chennai
 category: attraction
@@ -23,7 +23,7 @@ place:
   name: Government Museum Chennai
   address: 'Pantheon Rd, Egmore, Chennai, Tamil Nadu 600008, India'
   rating: 4.3
-  userRatingsTotal: 20110
+  userRatingsTotal: 20375
   googleMapsUrl: >-
     https://maps.google.com/?cid=10738827242996767798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,7 +57,7 @@ place:
       - 15
       - 16
     venueId: ven_553542367633456377684e526f6a556d3577386271342d4a496843
-  phone: '+91 44 2819 3238'
+  phone: +91 44 2819 3238
 tags:
   - chennai
   - top attraction
@@ -94,7 +94,7 @@ faq:
       Egmore's colonial-era railway station architecture.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

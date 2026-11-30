@@ -3,7 +3,7 @@ title: 'Hong Kong Zoological and Botanical Gardens: Central Travel Guide'
 description: >-
   The Hong Kong Zoological and Botanical Gardens in Central are free and open
   daily from 6am to 7pm, split into an eastern zoo section and a western
-  greenhouse-and-fountain terrace. 4.3★ (569 reviews) — what visitors say,
+  greenhouse-and-fountain terrace. 4.3★ (604 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Central
@@ -20,16 +20,19 @@ heroImage:
     x: 50
     'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/23116034_t_xxK5YI_E2zl3LajBI6Gy0wivt7FR6S0UdGDAOo7IE.jpg"
-    credit: "Photo: Foursquare user content (Hong Kong Zoological and Botanical Gardens (香港動植物公園))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b0588d2f964a5208adb22e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/23116034_t_xxK5YI_E2zl3LajBI6Gy0wivt7FR6S0UdGDAOo7IE.jpg
+    credit: >-
+      Photo: Foursquare user content (Hong Kong Zoological and Botanical Gardens
+      (香港動植物公園))
+    license: foursquare
+    source: 'https://foursquare.com/v/4b0588d2f964a5208adb22e3'
 place:
   id: ChIJEXtKAB0BBDQReQSWfjg2NSI
   name: Hong Kong Zoological and Botanical Gardens
   address: 'Albany Rd, Hong Kong Island, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 569
+  userRatingsTotal: 604
   googleMapsUrl: >-
     https://maps.google.com/?cid=2464935987325043833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +79,7 @@ faq:
       joggers use the grounds before tour groups arrive later in the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 ## Why bother with a zoo you've never heard of
 

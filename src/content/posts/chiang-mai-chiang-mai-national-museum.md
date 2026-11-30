@@ -4,7 +4,7 @@ description: >-
   The Chiang Mai National Museum, on the northern edge of the old city near Wat
   Jet Yot, is the best single stop for understanding Lanna history, Buddhist
   art, and northern Thai culture before or after exploring the temples. 4.2★
-  (951 reviews) — what visitors say, hours, and tips.
+  (989 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Chiang Mai
 category: attraction
@@ -23,13 +23,13 @@ place:
     451, Tambon Chang Phueak, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai
     50300, Thailand
   rating: 4.2
-  userRatingsTotal: 951
+  userRatingsTotal: 989
   googleMapsUrl: >-
     https://maps.google.com/?cid=7935476868340353325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 18.8111618
   lng: 98.9764357
-  phone: '+66 53 221 308'
+  phone: +66 53 221 308
   openingHours:
     - 'Monday: Closed'
     - 'Tuesday: Closed'
@@ -75,7 +75,7 @@ faq:
       can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

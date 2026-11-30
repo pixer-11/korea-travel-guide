@@ -30,7 +30,7 @@ place:
     77 หมู่บ้านท่าหลุก 19 บ้านท่าหลุก ซอย 8 หมู่ที่ 7, Tambon San Phi Suea,
     Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50300, Thailand
   rating: 4.2
-  userRatingsTotal: 2491
+  userRatingsTotal: 2532
   googleMapsUrl: >-
     https://maps.google.com/?cid=10241554743111707193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       rustic photo-op spots and have already covered temples like Wat Phra Singh
       or Doi Suthep.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

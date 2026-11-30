@@ -27,7 +27,7 @@ place:
     1, Tambon Phra Sing, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50200,
     Thailand
   rating: 4.6
-  userRatingsTotal: 256
+  userRatingsTotal: 276
   googleMapsUrl: >-
     https://maps.google.com/?cid=12092644146152370725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       Phra Singh neighborhood, making it easy to combine a temple visit with a
       meal here.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-11-30'
 ---
 ## Why Khao Soi, and Why This Spot
 

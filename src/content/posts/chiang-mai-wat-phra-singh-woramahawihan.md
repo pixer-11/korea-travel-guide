@@ -3,7 +3,7 @@ title: 'Wat Phra Singh Woramahawihan: Chiang Mai Travel Guide (4.7★)'
 description: >-
   Wat Phra Singh, in Chiang Mai's Old City on Samlarn Road, is one of the city's
   most important temples, home to the revered Phra Singh Buddha image and the
-  exquisite Lai Kham chapel murals. 4.7★ (17,577 reviews) — what visitors say,
+  exquisite Lai Kham chapel murals. 4.7★ (17,847 reviews) — what visitors say,
   hours, and tips.
 country: Thailand
 region: Chiang Mai
@@ -24,7 +24,7 @@ place:
     2 Samlarn Rd Old City Tambon Si Phum, Amphoe Mueang Chiang Mai, Chang Wat
     Chiang Mai 50200, Thailand
   rating: 4.7
-  userRatingsTotal: 17577
+  userRatingsTotal: 17847
   googleMapsUrl: >-
     https://maps.google.com/?cid=10833085540246312169&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       loop of Old City sights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-11-30'
 ---
 ## Why go
 

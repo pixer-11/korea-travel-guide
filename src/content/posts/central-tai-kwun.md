@@ -2,7 +2,7 @@
 title: 'Tai Kwun: Central Travel Guide (4.4★)'
 description: >-
   Tai Kwun, the former Central Police Station compound on Hollywood Road, is
-  open daily 8am–11pm and free to wander. 4.4★ (13,811 reviews) — what visitors
+  open daily 8am–11pm and free to wander. 4.4★ (14,045 reviews) — what visitors
   say, hours, and tips.
 country: Hong Kong
 region: Central
@@ -24,7 +24,7 @@ place:
   name: Tai Kwun
   address: 'Tai Kwun, 10 Hollywood Rd, Central, Hong Kong Island, Hong Kong'
   rating: 4.4
-  userRatingsTotal: 13811
+  userRatingsTotal: 14045
   googleMapsUrl: >-
     https://maps.google.com/?cid=5216991637954630797&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       heritage route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

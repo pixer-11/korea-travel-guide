@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chengdu-chengdu-museum
-srcHash: '551ac3bffa8e'
+srcHash: '60ef01f58bee'
 title: 'Museo de Chengdu: Guía de viaje (4,4★)'
-description: 'El Museo de Chengdu se encuentra en la plaza Tianfu (Tianfu Square), en el distrito de Qingyang, justo frente al Museo de Ciencia y Tecnología de Sichuan. La entrada es gratuita (hay que llevar documento de identidad o pasaporte para registrarse) y solo las salas de cultura popular y ópera sichuanesa ya merecen dos o tres horas de visita. 4,4★ (132 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo de Chengdu se encuentra en la plaza Tianfu (Tianfu Square), en el distrito de Qingyang, justo frente al Museo de Ciencia y Tecnología de Sichuan. La entrada es gratuita (hay que llevar documento de identidad o pasaporte para registrarse) y solo las salas de cultura popular y ópera sichuanesa ya merecen dos o tres horas de visita. 4,4★ (143 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Chengdu se encuentra en la plaza Tianfu, en el distrito de Qingyang, justo frente al Museo de Ciencia y Tecnología de Sichuan. La entrada es gratuita (hay que llevar documento de identidad o pasaporte para registrarse) y solo las salas de cultura popular y ópera sichuanesa ya merecen dos o tres horas de visita. Es un lugar poco conocido en comparación con el Museo del Sitio de Jinsha, al otro lado de la ciudad, así que aquí sí se puede contemplar las piezas con calma, sin una multitud empujando por detrás.
 faq:
   - q: ¿Cuánto cuesta entrar al Museo de Chengdu?

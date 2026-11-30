@@ -32,7 +32,7 @@ place:
     QXPP+QCQ, 103 Prapokklao Road Old City Tambon Si Phum, Amphoe Mueang Chiang
     Mai, Chang Wat Chiang Mai 50200, Thailand
   rating: 4.7
-  userRatingsTotal: 18898
+  userRatingsTotal: 19711
   googleMapsUrl: >-
     https://maps.google.com/?cid=6698946777536243898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       temple-hopping route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-11-30'
 ---
 ## Why go
 

@@ -1,59 +1,82 @@
 ---
-title: "Mehtab Bagh: Agra Travel Guide (4.2★)"
-description: "Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic straight-on Taj view at sunrise or sunset. 4.2★ (7,246 reviews) — what visitors say, hours, and tips."
-country: "India"
-region: "Agra"
-category: "attraction"
-pubDate: "2026-08-31T12:33:40.392Z"
+title: 'Mehtab Bagh: Agra Travel Guide (4.2★)'
+description: >-
+  Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from
+  the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic
+  straight-on Taj view at sunrise or sunset. 4.2★ (7,382 reviews) — what
+  visitors say, hours, and tips.
+country: India
+region: Agra
+category: attraction
+pubDate: '2026-08-31T12:33:40.392Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mehtab_Bagh_facing_Taj_Mahal.JPG/1920px-Mehtab_Bagh_facing_Taj_Mahal.JPG"
-  credit: "Photo: g.kaustav / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Mehtab_Bagh_facing_Taj_Mahal.JPG"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mehtab_Bagh_facing_Taj_Mahal.JPG/1920px-Mehtab_Bagh_facing_Taj_Mahal.JPG
+  credit: 'Photo: g.kaustav / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Mehtab_Bagh_facing_Taj_Mahal.JPG'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/7390580_sn0sCDKh0qZ-Ni7jEpr6lEa507BNF42mwqPcFTbCGe8.jpg"
-    credit: "Photo: Foursquare user content (Mehtab Bagh)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4ed522b999119575feed6630"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/7390580_sn0sCDKh0qZ-Ni7jEpr6lEa507BNF42mwqPcFTbCGe8.jpg
+    credit: 'Photo: Foursquare user content (Mehtab Bagh)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4ed522b999119575feed6630'
 place:
-  id: "ChIJLVpWKd5wdDkRfKYlTOV-x5w"
-  name: "Mehtab Bagh"
-  address: "Nagla Devjit, Agra, Uttar Pradesh 282001, India"
+  id: ChIJLVpWKd5wdDkRfKYlTOV-x5w
+  name: Mehtab Bagh
+  address: 'Nagla Devjit, Agra, Uttar Pradesh 282006, India'
   rating: 4.2
-  userRatingsTotal: 7246
-  googleMapsUrl: "https://maps.google.com/?cid=11297137713572324988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 7382
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11297137713572324988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 27.1800118
   lng: 78.040887
-  phone: "+91 89388 55159"
+  phone: +91 89388 55159
   openingHours:
-    - "Monday: 6:00 AM – 6:00 PM"
-    - "Tuesday: 6:00 AM – 6:00 PM"
-    - "Wednesday: 6:00 AM – 6:00 PM"
-    - "Thursday: 6:00 AM – 6:00 PM"
-    - "Friday: 6:00 AM – 6:00 PM"
-    - "Saturday: 6:00 AM – 6:00 PM"
-    - "Sunday: 6:00 AM – 6:00 PM"
+    - 'Monday: 6:00 AM – 6:00 PM'
+    - 'Tuesday: 6:00 AM – 6:00 PM'
+    - 'Wednesday: 6:00 AM – 6:00 PM'
+    - 'Thursday: 6:00 AM – 6:00 PM'
+    - 'Friday: 6:00 AM – 6:00 PM'
+    - 'Saturday: 6:00 AM – 6:00 PM'
+    - 'Sunday: 6:00 AM – 6:00 PM'
 tags:
-  - "agra"
-  - "park"
-quickAnswer: "Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic straight-on Taj view at sunrise or sunset. It's a well-visited site now, not a secret, so arrive near opening to beat tour groups. Expect an hour on-site, plus time for photos."
+  - agra
+  - park
+quickAnswer: >-
+  Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from
+  the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic
+  straight-on Taj view at sunrise or sunset. It's a well-visited site now, not a
+  secret, so arrive near opening to beat tour groups. Expect an hour on-site,
+  plus time for photos.
 faq:
-  - q: "What's the best time to visit Mehtab Bagh?"
-    a: "Sunrise, right at the 6am opening, for the clearest air and the classic mirrored Taj Mahal view before tour groups arrive."
-  - q: "How do I get to Mehtab Bagh from the Taj Mahal?"
-    a: "It's on the opposite riverbank; there's no direct bridge, so it's about a 20-minute drive or auto-rickshaw ride around the Yamuna."
-  - q: "Is the Mehtab Bagh ticket included with the Taj Mahal ticket?"
-    a: "No, it's a separate entry ticket purchased at the Mehtab Bagh gate, with a higher rate typically charged to foreign visitors."
-  - q: "How long should I plan for the visit?"
-    a: "About 45 minutes to an hour; the garden is compact and most visitors spend the time photographing the Taj view."
-  - q: "What else is nearby?"
-    a: "Itmad-ud-Daulah's Tomb (the Baby Taj) is a short drive further along the eastern riverbank and pairs well as a single morning outing."
+  - q: What's the best time to visit Mehtab Bagh?
+    a: >-
+      Sunrise, right at the 6am opening, for the clearest air and the classic
+      mirrored Taj Mahal view before tour groups arrive.
+  - q: How do I get to Mehtab Bagh from the Taj Mahal?
+    a: >-
+      It's on the opposite riverbank; there's no direct bridge, so it's about a
+      20-minute drive or auto-rickshaw ride around the Yamuna.
+  - q: Is the Mehtab Bagh ticket included with the Taj Mahal ticket?
+    a: >-
+      No, it's a separate entry ticket purchased at the Mehtab Bagh gate, with a
+      higher rate typically charged to foreign visitors.
+  - q: How long should I plan for the visit?
+    a: >-
+      About 45 minutes to an hour; the garden is compact and most visitors spend
+      the time photographing the Taj view.
+  - q: What else is nearby?
+    a: >-
+      Itmad-ud-Daulah's Tomb (the Baby Taj) is a short drive further along the
+      eastern riverbank and pairs well as a single morning outing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-11-30'
 ---
 
 ## What you're actually looking at

@@ -2,7 +2,7 @@
 title: 'Tin Hau Temple: Causeway Bay Travel Guide (4.0★)'
 description: >-
   Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's
-  shopping chaos, open daily 9am–4pm. 4.0★ (326 reviews) — what visitors say,
+  shopping chaos, open daily 9am–4pm. 4.0★ (330 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Causeway Bay
@@ -29,7 +29,7 @@ place:
     Ming Tak Mansion, 10號 Tin Hau Temple Rd, Causeway Bay, Hong Kong Island,
     Hong Kong
   rating: 4
-  userRatingsTotal: 326
+  userRatingsTotal: 330
   googleMapsUrl: >-
     https://maps.google.com/?cid=15741115920116278194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       Victoria Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 ## Why go
 

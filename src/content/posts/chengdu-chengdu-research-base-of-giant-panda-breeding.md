@@ -30,7 +30,7 @@ place:
     1375 Xiong Mao Da Dao, Cheng Hua Qu, Cheng Du Shi, Si Chuan Sheng, China,
     610016
   rating: 4.6
-  userRatingsTotal: 3166
+  userRatingsTotal: 3497
   googleMapsUrl: >-
     https://maps.google.com/?cid=15261964047182500215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       or Jinli Ancient Street later the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go

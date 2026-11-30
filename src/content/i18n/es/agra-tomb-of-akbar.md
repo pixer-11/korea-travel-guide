@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: agra-tomb-of-akbar
-srcHash: 'b582aaf0c530'
+srcHash: '56bd2d42d01e'
 title: 'Tumba de Akbar: Guía de viaje de Agra (4.4★)'
-description: 'La Tumba de Akbar se encuentra en Sikandra, en el extremo noroeste de Agra, a unos 10-13 km del Taj Mahal y del Fuerte de Agra. 4.4★ (6.341 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Tumba de Akbar se encuentra en Sikandra, en el extremo noroeste de Agra, a unos 10-13 km del Taj Mahal y del Fuerte de Agra. 4.4★ (6.452 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Tumba de Akbar se encuentra en Sikandra, en el extremo noroeste de Agra, a unos 10-13 km del Taj Mahal y del Fuerte de Agra. Abre todos los días de 6:00 a 18:00, y el momento más tranquilo para la visita es de 7:00 a 10:00 en días de semana o de 7:00 a 11:00 los fines de semana, mucho antes de la hora punta de 13:00 a 18:00 del fin de semana. Conviene reservar entre 60 y 90 minutos para recorrer los jardines y la cámara funeraria.
 faq:
   - q: ¿Dónde se encuentra exactamente la Tumba de Akbar?

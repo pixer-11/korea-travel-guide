@@ -31,7 +31,7 @@ place:
     Yukarı, İbrahimpaşa Köyü İç Yolu No:269 D:285, 50400
     İbrahimpaşa/Ürgüp/Nevşehir, Türkiye
   rating: 4.6
-  userRatingsTotal: 157
+  userRatingsTotal: 179
   googleMapsUrl: >-
     https://maps.google.com/?cid=14952635354719710049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       windows to pair with a Cappadocian meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why Babayan Evi matters

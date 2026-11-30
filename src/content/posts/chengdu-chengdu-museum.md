@@ -4,7 +4,7 @@ description: >-
   Chengdu Museum sits on Tianfu Square in Qingyang District, directly across
   from the Sichuan Science and Technology Museum — free entry (bring ID/passport
   to register), and worth two to three hours for the folk-culture and Sichuan
-  opera galleries alone. 4.4★ (132 reviews) — what visitors say, hours, and
+  opera galleries alone. 4.4★ (143 reviews) — what visitors say, hours, and
   tips.
 country: China
 region: Chengdu
@@ -22,7 +22,7 @@ place:
   name: Chengdu Museum
   address: 'China, Si Chuan Sheng, Cheng Du Shi, Qing Yang Qu, 十二桥路18号 邮政编码: 610032'
   rating: 4.4
-  userRatingsTotal: 132
+  userRatingsTotal: 143
   googleMapsUrl: >-
     https://maps.google.com/?cid=14570000956723593317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -64,7 +64,7 @@ faq:
       away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 ## Why go
 

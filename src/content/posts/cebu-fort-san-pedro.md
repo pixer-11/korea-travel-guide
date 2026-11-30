@@ -24,7 +24,7 @@ place:
   name: Fort San Pedro
   address: '7WR4+X7J, A. Pigafetta Street, Cebu City, 6000 Cebu, Philippines'
   rating: 4.2
-  userRatingsTotal: 8044
+  userRatingsTotal: 8165
   googleMapsUrl: >-
     https://maps.google.com/?cid=14806423460367083778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       trips since this is one of Cebu's most-visited landmarks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-30'
+updatedDate: '2026-11-30'
 ---
 
 ## Why go
