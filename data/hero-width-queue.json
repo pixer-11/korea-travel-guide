@@ -3975,8 +3975,6 @@
   "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_ZXcipwLJSF1KvVfuLKm-r1ocAoKOMUBwv2nX55KsQXw.jpg": 1080,
   "tashkent-sette-restaurant-and-bar\u0001https://fastly.4sqi.net/img/general/original/27227089_7OLE96W2g6-MOKpxw1BgQRkLgMWFLLf6IILRh64qY-w.jpg": 1080,
   "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_P3Clqdkue6KQMbU5ZQqzW12NsLhToVqkz7i4lNS29sQ.jpg": 1440,
-  "chamonix-grotte-de-glace\u0001https://fastly.4sqi.net/img/general/original/58890857_qyQo-u369dfwzjMI11XVnom4SM5xHZx9IpB71USocHs.jpg": 1440,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920,
   "kuala-lumpur-kapitan-s-club\u0001https://fastly.4sqi.net/img/general/original/3958119_j85trDl1sIR79_6CkAUvQ70QQSAG-7qmSPUt5581diM.jpg": 1440,
   "auckland-a-perfect-circle-auckland\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/A_Perfect_Circle_-_Live_in_Piazza_Ariostea%2C_Ferrara_%28June_13%2C_2026%29.jpg/3840px-A_Perfect_Circle_-_Live_in_Piazza_Ariostea%2C_Ferrara_%28June_13%2C_2026%29.jpg": 3840,
   "cairo-amr-diab-cairo-concert\u0001https://upload.wikimedia.org/wikipedia/commons/b/b6/Arash_Mohseni%2C_Amr_Diab.jpg": 1450,
@@ -4016,8 +4014,10 @@
   "tbilisi-kasta-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg/3840px-Cityscapes_of_Tbilisi_-_TbilisiCityscapes8126.jpg": 3840,
   "wan-chai-wan-chai-waterfront\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/HK_Wan_Chai_Waterfront_Promenade_evening_April_2021_SS2_23.jpg/3840px-HK_Wan_Chai_Waterfront_Promenade_evening_April_2021_SS2_23.jpg": 3840,
   "taipei-mr-children-taipei-concert\u0001https://upload.wikimedia.org/wikipedia/commons/d/d3/Taipei_Arena_20090330.jpg": 3000,
-  "buenos-aires-ironman-70-3-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg/1920px-IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg": 1920,
-  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Circuito_de_Albacete_durante_un_entrenamiento.jpg": 3008
+  "monterrey-maraton-powerade-monterrey\u0001https://upload.wikimedia.org/wikipedia/commons/8/88/Skyline_de_Monterrey_%28cropped%29.jpg": 3120,
+  "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/c/c7/EDSA-Pasay_from_air_%28Pasay%3B_01-09-2023%29.jpg": 3552,
+  "san-antonio-82major-82club-out-of-control-tour-san-antonio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Mission_San_Juan_Capistrano_San_Antonio%2C_TX%2C_United_States_-_panoramio_%288%29.jpg/1280px-Mission_San_Juan_Capistrano_San_Antonio%2C_TX%2C_United_States_-_panoramio_%288%29.jpg": 1280,
+  "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/171Pateros_Taguig_City_Landmarks_Heritage_39.jpg/1280px-171Pateros_Taguig_City_Landmarks_Heritage_39.jpg": 1280
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4566,5 +4566,5 @@
    "flaggedAt": "2026-11-29"
   }
  },
- "updated": "2026-11-30T19:38:33.455Z"
+ "updated": "2026-11-30T20:45:33.557Z"
 }
