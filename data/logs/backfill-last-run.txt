@@ -1,25 +1,28 @@
-Places 예산: backfill 몫 25회 (오늘 사용 0/100)
+Places 예산: backfill 몫 25회 (오늘 사용 35/100)
 Priority: 385 itinerary stop(s) queued first
-  – florence-ponte-vecchio.md: nothing new (resting 60d)
-  – hobart-born-in-brunswick.md: nothing new (resting 60d)
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – clarke-quay-boat-quay.md: nothing new (resting 60d)
-  – colmar-maison-pfister.md: nothing new (resting 60d)
-  – genoa-porta-dei-vacca.md: nothing new (resting 60d)
-  – gold-coast-natural-bridge-springbrook-national-park.md: nothing new (resting 60d)
-  – johor-bahru-tan-hiok-nee.md: nothing new (resting 60d)
-  – turin-piazza-san-carlo.md: nothing new (resting 60d)
-  – aberdeen-stubbs-road-lookout.md: nothing new (resting 60d)
-  – brisbane-brisbane-riverwalk.md: nothing new (resting 60d)
+  – da-nang-dragon-bridge.md: nothing new (resting 60d)
   🚫 chamonix-grotte-de-glace.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – gold-coast-snapper-rocks.md: nothing new (resting 60d)
-  – harbin-taiyangdao-park.md: nothing new (resting 60d)
-  – ninh-binh-hoa-lu-ancient-capital.md: nothing new (resting 60d)
+  – clarke-quay-read-bridge.md: nothing new (resting 60d)
+  – da-nang-son-tra-viewpoint.md: nothing new (resting 60d)
+  – da-nang-the-roof-da-nang.md: nothing new (resting 60d)
+  – edinburgh-royal-mile.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – san-francisco-golden-gate-bridge.md: nothing new (resting 60d)
-  – seattle-the-gum-wall.md: nothing new (resting 60d)
+  – segovia-palacio-real-de-la-granja-garden.md: nothing new (resting 60d)
+  – seville-la-giralda.md: nothing new (resting 60d)
+  – seville-plaza-de-espana.md: nothing new (resting 60d)
+  – shakhrisabz-ak-saray-palace.md: nothing new (resting 60d)
+  – shanghai-fuxing-park.md: nothing new (resting 60d)
+  – shanghai-jade-buddha-temple.md: nothing new (resting 60d)
+  – shanghai-the-bund.md: nothing new (resting 60d)
+  – sheung-wan-hollywood-road-park.md: nothing new (resting 60d)
+  – siargao-cloud-9-surfing-area.md: nothing new (resting 60d)
+  – siena-palazzo-salimbeni.md: nothing new (resting 60d)
+  – sihanoukville-otres-beach.md: nothing new (resting 60d)
+  – singapore-singapore-flyer.md: nothing new (resting 60d)
+  – wan-chai-wan-chai-waterfront.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1772, no-new-data 920, no-place 1612, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 18, remaining-askable 3 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1773, no-new-data 924, no-place 1650, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 21, remaining-askable 3 (APPLIED).
