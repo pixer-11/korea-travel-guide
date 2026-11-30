@@ -131,27 +131,28 @@
     "lake-louise-samson-mall",
     "bangkok-fujii-kaze-bangkok",
     "boulogne-billancourt-k-pop-forever-paris",
-    "tbilisi-nazareth-world-tour-tbilisi"
+    "tbilisi-nazareth-world-tour-tbilisi",
+    "barcelona-jay-wheeler-concert"
   ],
-  "lastSentDay": "2026-11-30",
+  "lastSentDay": "2026-12-01",
   "material": {
-    "day": "2026-11-30",
-    "slug": "tbilisi-nazareth-world-tour-tbilisi",
-    "title": "Nazareth World Tour - Tbilisi: Dates, Tickets & Venue (Tbilisi)",
+    "day": "2026-12-01",
+    "slug": "barcelona-jay-wheeler-concert",
+    "title": "Jay Wheeler Concert: Dates, Tickets & Venue (Barcelona)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-11-30-tbilisi-nazareth-world-tour-tbilisi-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-11-30-tbilisi-nazareth-world-tour-tbilisi-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-01-barcelona-jay-wheeler-concert-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-01-barcelona-jay-wheeler-concert-2.jpg"
     ],
-    "igCaption": "Scottish hard rock legends Nazareth hit Tbilisi's Electroyard 2 on December 16, 2026, with \"Hair of the Dog,\" \"Love Hurts\" and decades of classics. Grab some khachapuri, learn to say \"gaumarjos,\" and get ready to sing along.\n\n#Tbilisi #Georgia #events #travel #wanderatlas #NazarethBand #LiveMusic #TravelGuide #ConcertTravel\n📷 Photo: ©Biha / Wikimedia Commons (CC BY-SA 3.0 de) (edited)",
-    "thOption": "Nazareth turned covers like \"Love Hurts\" and \"This Flight Tonight\" into their own classics. Which cover-turned-anthem gets you every time?",
-    "link": "https://wanderatlasguides.com/posts/tbilisi-nazareth-world-tour-tbilisi/"
+    "igCaption": "Jay Wheeler brings \"La Voz Favorita\" to Palau Sant Jordi on Dec 19, 2026, the Olympic arena shaped like a shell on Montjuïc hill. Expect slow-song singalongs, phone torches, and a steep climb up to the Olympic ring before the show.\n\n#Barcelona #Spain #events #travel #wanderatlas #JayWheeler #PalauSantJordi #Montjuic #TravelGuide #ConcertTravel\n📷 Photo: Jose Javy Ferrer / Wikimedia Commons (CC BY 3.0) (edited)",
+    "thOption": "Jay Wheeler's fans call him \"La Voz Favorita\" — would you brave a windy December night atop Montjuïc for an arena full of slow-song singalongs and phone torches?",
+    "link": "https://wanderatlasguides.com/posts/barcelona-jay-wheeler-concert/"
   },
   "social": {
-    "thDay": "2026-11-30",
-    "thId": "18120256121020621",
+    "thDay": "2026-12-01",
+    "thId": "18112569929249958",
     "igDay": "2026-11-30",
     "igId": "17988598866104798",
-    "thSlug": "tbilisi-nazareth-world-tour-tbilisi",
+    "thSlug": "barcelona-jay-wheeler-concert",
     "igSlug": "tbilisi-nazareth-world-tour-tbilisi",
     "history": [
       {
@@ -1003,7 +1004,17 @@
       {
         "day": "2026-11-24",
         "slug": "auckland-a-ap-rocky-don-t-be-dumb-world-tour",
-        "thId": "18110553140209142"
+        "thId": "18110553140209142",
+        "insights": {
+          "at": "2026-12-01",
+          "th": {
+            "views": 14,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-11-25",
@@ -1037,6 +1048,11 @@
         "slug": "tbilisi-nazareth-world-tour-tbilisi",
         "thId": "18120256121020621",
         "igId": "17988598866104798"
+      },
+      {
+        "day": "2026-12-01",
+        "slug": "barcelona-jay-wheeler-concert",
+        "thId": "18112569929249958"
       }
     ]
   }
