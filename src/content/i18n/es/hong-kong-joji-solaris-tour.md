@@ -1,70 +1,70 @@
 ---
 lang: es
 slug: hong-kong-joji-solaris-tour
-srcHash: '13607e4521cc'
-title: 'Joji - SOLARIS Tour en Hong Kong: fecha, entradas y recinto'
-description: El SOLARIS Tour de Joji llega a Hong Kong el domingo 29 de noviembre de 2026. El concierto será en Runway 11, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
-quickAnswer: El SOLARIS Tour de Joji llega a Hong Kong el domingo 29 de noviembre de 2026. El concierto será en Runway 11, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Compre las entradas únicamente en el canal oficial de venta. Lo más cómodo es llegar en el Airport Express, cuya estación AsiaWorld-Expo da directamente a la entrada del recinto. Antes de desplazarse, verifique en la web oficial la fecha, los horarios y la información sobre las entradas.
+srcHash: '86e2295a661e'
+title: 'Joji - SOLARIS Tour: fechas, entradas y recinto (Hong Kong)'
+description: El SOLARIS Tour de Joji tenía fecha en Hong Kong el domingo 29 de noviembre de 2026. El concierto era en Runway 11, dentro de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
+quickAnswer: El SOLARIS Tour de Joji tenía fecha en Hong Kong el domingo 29 de noviembre de 2026. El escenario era Runway 11, dentro de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Las entradas se vendieron por el canal oficial. El Airport Express llega hasta la estación AsiaWorld-Expo, cuya salida da directamente a la puerta del recinto.
 faq:
-  - q: ¿En qué lugar de Hong Kong actúa Joji con el SOLARIS Tour?
-    a: 'En Runway 11, un pabellón del AsiaWorld-Expo situado en la isla de Lantau, al lado del Aeropuerto Internacional de Hong Kong. El recinto cuenta con su propia parada de metro (MTR): la estación AsiaWorld-Expo, final de línea del Airport Express.'
-  - q: ¿Cómo se llega al AsiaWorld-Expo desde Central?
-    a: Tome el Airport Express en la estación Hong Kong (Hong Kong Station). El trayecto dura una media hora y la estación desemboca directamente en el recinto. Si prefiere ahorrar, puede ir en la línea Tung Chung hasta Tung Chung y completar el recorrido con un breve trayecto en autobús o taxi.
-  - q: ¿Qué día es el concierto?
-    a: La fecha anunciada es el domingo 29 de noviembre de 2026. Antes de viajar, verifique en la web oficial la fecha, la hora de apertura de puertas y los datos de las entradas.
-  - q: ¿Cómo se vuelve a la ciudad después del concierto?
-    a: La mayoría del público regresa en el Airport Express hasta las estaciones Kowloon o Hong Kong. Antes del concierto, consulte en la web del MTR a qué hora sale el último tren de la estación AsiaWorld-Expo. Si pasa por los tornos con una tarjeta Octopus o una tarjeta sin contacto, se ahorrará las máquinas expendedoras.
-  - q: ¿Hay algo que hacer cerca del recinto antes del concierto?
-    a: Muy cerca, en Tung Chung, se encuentra Citygate Outlets, con tiendas y zonas de restauración. También en Tung Chung arranca el teleférico Ngong Ping 360, que sube hasta el Buda de Tian Tan. Si se anima a ir, reserve media jornada y calcule la vuelta para llegar a tiempo a la apertura de puertas.
+  - q: ¿En qué lugar de Hong Kong era el concierto del SOLARIS Tour de Joji?
+    a: El concierto tenía como escenario Runway 11, dentro de AsiaWorld-Expo, en la isla de Lantau y junto al Aeropuerto Internacional de Hong Kong. El recinto cuenta con su propia parada de metro (MTR), la estación AsiaWorld-Expo, final de línea del Airport Express.
+  - q: ¿Cómo se llegaba a AsiaWorld-Expo desde Central?
+    a: La vía directa era el Airport Express desde la estación de Hong Kong. El trayecto dura una media hora y la estación desemboca directamente en el recinto. Como alternativa más económica estaba la línea Tung Chung hasta la estación del mismo nombre, con un breve tramo final en autobús o taxi.
+  - q: ¿Qué día era el concierto?
+    a: El concierto estaba programado para el domingo 29 de noviembre de 2026.
+  - q: ¿Cómo se volvía a la ciudad después del concierto?
+    a: Desde la estación AsiaWorld-Expo, el Airport Express regresa a Kowloon y a la estación de Hong Kong. En los torniquetes se aceptan la tarjeta Octopus y las tarjetas sin contacto, de modo que no hacía falta hacer cola en las máquinas expendedoras.
+  - q: ¿Había algo que hacer cerca del recinto antes del concierto?
+    a: Muy cerca, en Tung Chung, el centro comercial Citygate Outlets reúne tiendas y zonas de restauración. También en Tung Chung sale el teleférico Ngong Ping 360, que sube hasta el Buda Tian Tan. La excursión hasta allí ocupa aproximadamente medio día.
 ---
 
 ## Un domingo por la noche junto a las pistas
 
-Joji presenta el SOLARIS Tour en Hong Kong el 29 de noviembre de 2026. El escenario elegido es Runway 11, uno de los pabellones del AsiaWorld-Expo, levantado sobre terrenos ganados al mar en Chek Lap Kok. Esto significa que el concierto se celebra al lado del Aeropuerto Internacional de Hong Kong, muy lejos de los neones de Kowloon.
+Hong Kong era una de las paradas del SOLARIS Tour de Joji, con fecha el 29 de noviembre de 2026 en Runway 11, una de las salas de AsiaWorld-Expo. El recinto se levanta sobre terrenos ganados al mar en Chek Lap Kok, al lado del Aeropuerto Internacional de Hong Kong y muy lejos de los neones de Kowloon.
 
-Al caer en domingo, buena parte del público tendrá que trabajar o ir a clase al día siguiente, y eso condiciona la noche. En cuanto se enciendan las luces habrá una avalancha hacia los trenes, así que conviene tener pensada la vuelta antes de salir de casa.
+La fecha caía en domingo, y la mayoría del público tenía trabajo o clase a la mañana siguiente. En este recinto, los conciertos de domingo por la noche suelen terminar con una carrera hacia los trenes en cuanto se encienden las luces.
 
-El repertorio de Joji abarca desde la melancolía pausada de "Slow Dancing in the Dark" hasta "Glimpse of Us", la balada al piano que lo convirtió en un nombre conocido por todos. Corear esos estribillos junto a miles de personas es, en gran medida, lo que atrae al público.
+El repertorio de Joji abarca desde la melancolía contenida de "Slow Dancing in the Dark" hasta "Glimpse of Us", la balada de piano que lo convirtió en un nombre conocido por todos. Oír al público corear esos estribillos es buena parte de lo que atrae a la gente a sus conciertos.
 
 ## Cómo es Runway 11 por dentro
 
-Runway 11 no es un estadio con gradas, sino un pabellón de exposiciones de suelo plano que se acondiciona como sala de conciertos. Al no haber asientos fijos escalonados alrededor del escenario, la visibilidad depende de cómo distribuya la pista el promotor.
+Runway 11 no es un estadio con gradas, sino una sala de exposiciones de suelo plano que se acondiciona para conciertos. Al no haber asientos fijos escalonados alrededor del escenario, la visibilidad depende de cómo distribuya la pista el promotor.
 
-Antes de llegar, revise la categoría de su entrada: en ella se indica si le corresponde una zona de pie o una localidad asignada. En las zonas de pie, llegar pronto es lo que determina lo cerca que estará del escenario, porque el suelo no tiene pendiente y quienes tiene delante están a su misma altura.
+La categoría de cada entrada determinaba si su titular iba a una zona de pie o tenía asiento asignado. En las zonas de pie de Runway 11, quienes hacen cola primero suelen quedar más cerca del escenario, ya que la pista no tiene pendiente y todos los de delante están a la misma altura.
 
-## En el Airport Express hasta el recinto
+## En Airport Express hasta el recinto
 
-La forma más sencilla de llegar es el Airport Express del MTR. Su última parada, una más allá de la estación Airport, es la estación AsiaWorld-Expo, que da directamente al recinto. Desde la estación Hong Kong, en Central, se tarda una media hora. Las estaciones Kowloon y Tsing Yi también están en esta línea.
+La forma más sencilla de llegar es el Airport Express del MTR. La estación AsiaWorld-Expo, una parada más allá de la del aeropuerto, es el final de la línea y da directamente al recinto. Desde la estación de Hong Kong, en Central, el trayecto dura una media hora. Las estaciones de Kowloon y Tsing Yi se encuentran en la misma línea.
 
-Otras alternativas:
+Otras opciones:
 
-- **Línea Tung Chung más autobús o taxi:** es la opción ferroviaria más económica. En Tung Chung se hace transbordo para recorrer por carretera el corto tramo que queda hasta el recinto.
-- **Taxi desde la ciudad:** el trayecto cruza el puente Tsing Ma y sigue por la autopista North Lantau Highway. A la salida del concierto, cuente con largas colas en la parada.
-- **Alojarse cerca:** el Hong Kong SkyCity Marriott está junto al recinto, y el Regal Airport Hotel se comunica con la terminal del aeropuerto.
+- **Línea Tung Chung con autobús o taxi:** una ruta ferroviaria más barata. Tras el transbordo en Tung Chung, queda un breve trayecto por carretera hasta el recinto.
+- **Taxi desde la ciudad:** el recorrido cruza el puente Tsing Ma y sigue por la autopista North Lantau. Después de los grandes conciertos, la parada de taxis suele tener una cola larga.
+- **Alojamiento cercano:** el Hong Kong SkyCity Marriott está junto al recinto, y el Regal Airport Hotel comunica con la terminal del aeropuerto.
 
-A finales de noviembre, el tiempo en Hong Kong suele ser seco y templado. Para el paseo desde la estación basta con una prenda ligera, y el pabellón cuenta con aire acondicionado.
+A finales de noviembre, el tiempo en Hong Kong suele ser seco y templado. Para el paseo desde la estación basta con una prenda ligera, y la sala cuenta con aire acondicionado.
 
-## La entrada al AsiaWorld-Expo
+## El acceso a AsiaWorld-Expo
 
-Que la noche transcurra sin contratiempos depende en buena parte de algunas costumbres locales.
+Algunas costumbres locales hacen más llevadera una noche en AsiaWorld-Expo.
 
-- **Pase por los tornos del Airport Express con la tarjeta Octopus o una tarjeta bancaria sin contacto.** Así evitará las colas de las máquinas expendedoras, que se colapsan después del concierto.
-- **Descargue la entrada electrónica** antes de salir de la ciudad. Con miles de personas reunidas en un mismo pabellón, la cobertura móvil puede fallar.
-- **Consulte las normas sobre bolsos y cámaras** en la página oficial del evento. En los recintos de conciertos de Hong Kong es habitual que se rechacen las bolsas grandes y el equipo fotográfico profesional, y el AsiaWorld-Expo queda muy apartado de cualquier lugar donde dejarlos.
-- **Respete las filas.** En Hong Kong, el público hace cola de uno en uno y de forma ordenada para el tren, el taxi o el merchandising, y el personal espera que se sigan las vallas.
+- **La tarjeta Octopus o una tarjeta bancaria sin contacto** sirve en los torniquetes del Airport Express. Así se evitan las máquinas expendedoras, que se colapsan tras los grandes conciertos.
+- **Las entradas electrónicas descargadas en el móvil** son lo habitual, porque la cobertura puede caerse cuando miles de personas llenan una misma sala.
+- **Las normas sobre bolsos y cámaras** son estrictas. En los recintos de conciertos de Hong Kong es frecuente que no se admitan bolsos grandes ni equipos fotográficos profesionales, y AsiaWorld-Expo queda lejos de cualquier sitio donde dejarlos.
+- **Hacer cola en fila** es la norma. En Hong Kong, el público espera en fila india y con orden para los trenes, los taxis y el merchandising, y el personal da por hecho que se respetan las vallas.
 
-Para la vuelta, mire en la web del MTR, antes del concierto, la hora de salida del último Airport Express desde la estación AsiaWorld-Expo. Un domingo por la noche, casi todo el pabellón intentará subir a los mismos pocos trenes.
+El último tren de vuelta desde la estación AsiaWorld-Expo depende del horario del Airport Express. Tras un concierto de domingo por la noche, casi toda la sala suele apuntar a los mismos pocos trenes.
 
 ## Antes y después: Tung Chung y el aeropuerto
 
-Si llega pronto a Lantau, puede pasar la tarde por los alrededores. Citygate Outlets, en Tung Chung, está a una parada de la línea Tung Chung o a un breve trayecto del recinto. Sus zonas de restauración y restaurantes resultan mucho más accesibles que cualquier opción del recinto la noche del concierto.
+Lantau ofrece de sobra para llenar una tarde. Citygate Outlets, en Tung Chung, está a una parada de la línea Tung Chung o a un corto trayecto del recinto. Sus zonas de restauración y restaurantes resultan mucho más accesibles en noches de concierto que cualquier opción del propio recinto.
 
-Desde Tung Chung, el teleférico Ngong Ping 360 sube hasta el Buda de Tian Tan. Calcule al menos media jornada y vuelva a tiempo para la apertura de puertas. Cerca del recinto también hay restaurantes en la zona SkyCity del aeropuerto y en el complejo 11 SKIES.
+Desde Tung Chung, el teleférico Ngong Ping 360 sube hasta el Buda Tian Tan, una excursión que ocupa como mínimo medio día. La zona SkyCity del aeropuerto y el complejo 11 SKIES también ofrecen restaurantes cerca del recinto.
 
-Si su vuelo sale el lunes, ya estará al lado de la terminal. Muchos seguidores que vienen de fuera lo aprovechan y reservan un vuelo de mañana y una noche en un hotel del aeropuerto.
+Para quienes volaban el lunes, la terminal está justo al lado. Combinar un hotel del aeropuerto con un vuelo de mañana es habitual entre los fans que viajan para asistir a conciertos aquí.
 
 ## Entradas e información oficial
 
-Los datos esenciales son pocos y claros: Joji, SOLARIS Tour, Runway 11 en el AsiaWorld-Expo, Hong Kong, 29 de noviembre de 2026. El promotor y el canal oficial de venta publican las categorías de entradas, el horario de apertura de puertas y, en su caso, el telonero.
+Los datos anunciados eran breves y claros: Joji, el SOLARIS Tour, Runway 11 en AsiaWorld-Expo, Hong Kong, 29 de noviembre de 2026. Las categorías de entrada, el horario de apertura de puertas y el posible telonero dependían del promotor.
 
-Verifique horarios y entradas en la web oficial y compre solo al vendedor autorizado que figure en ella. En los grandes conciertos de Hong Kong, la reventa es una vía habitual de entradas falsas o duplicadas, y el personal del recinto no deja pasar a nadie cuya entrada no se pueda escanear.
+Las entradas se vendieron a través del canal oficial. En los grandes conciertos de Hong Kong, la reventa es una vía frecuente de entradas falsas o duplicadas, y el personal del recinto no deja pasar a nadie cuya entrada no se pueda escanear.

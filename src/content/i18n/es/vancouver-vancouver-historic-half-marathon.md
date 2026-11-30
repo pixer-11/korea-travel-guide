@@ -1,80 +1,80 @@
 ---
 lang: es
 slug: vancouver-vancouver-historic-half-marathon
-srcHash: '26206c8535f2'
-title: 'Media Maratón Histórica de Vancouver: fechas, inscripciones y recorrido (Vancouver)'
-description: La Media Maratón Histórica de Vancouver es el domingo 29 de noviembre de 2026. Ofrece distancias de 5K, 10K y media maratón por el paseo marítimo que rodea Stanley Park, en Vancouver.
-quickAnswer: La Media Maratón Histórica de Vancouver es el domingo 29 de noviembre de 2026. Sus tres distancias (5K, 10K y media maratón) recorren el paseo marítimo que bordea Stanley Park, en Vancouver. Los enlaces de inscripción y de venta están en la web oficial de la organización. La prueba coincide con la época más fresca y lluviosa del año en Vancouver, por lo que la mayoría de los corredores se viste por capas, con prendas preparadas para la lluvia.
+srcHash: '547cc4fedb57'
+title: 'Media Maratón Histórica de Vancouver: fechas, entradas y sede (Vancouver)'
+description: La Media Maratón Histórica de Vancouver tenía como fecha el domingo 29 de noviembre de 2026. Ofrecía pruebas de 5 km, 10 km y media maratón por el paseo marítimo de Stanley Park.
+quickAnswer: La Media Maratón Histórica de Vancouver (Vancouver Historic Half Marathon) estaba programada para el domingo 29 de noviembre de 2026. Contaba con tres distancias, 5 km, 10 km y media maratón, sobre el paseo marítimo que rodea Stanley Park, en Vancouver. La fecha caía en la época más fresca y lluviosa del año en la ciudad, cuando la mayoría de los corredores se visten por capas preparadas para la lluvia.
 faq:
-  - q: ¿Cuándo es la Media Maratón Histórica de Vancouver en 2026?
-    a: La edición de 2026 es el domingo 29 de noviembre de 2026, por el paseo marítimo de Stanley Park, en Vancouver.
-  - q: ¿Qué distancias se ofrecen?
-    a: 'Hay tres distancias: 5K, 10K y media maratón. Todas se corren por el paseo marítimo de Stanley Park. Los mapas de los recorridos figuran en la web oficial de la organización.'
-  - q: ¿Cómo se llega a la salida en Stanley Park?
-    a: La mayoría de los corredores toma la línea Expo del SkyTrain hasta la estación Burrard o Waterfront y, desde allí, camina por Coal Harbour hasta el parque. También hay autobuses que llegan a la entrada del parque, junto a Lost Lagoon. Dentro del parque, el aparcamiento se paga en los parquímetros del Vancouver Park Board, donde están indicadas las tarifas.
-  - q: ¿Qué tiempo hace en Vancouver a finales de noviembre?
-    a: Suele hacer fresco y llover con frecuencia. Las temperaturas diurnas no suelen pasar de una cifra en grados Celsius, y en los tramos más expuestos del paseo sopla el viento del mar. Lo habitual entre los corredores es llevar una prenda impermeable ligera y guantes, además de ropa seca para después.
-  - q: ¿Qué se puede hacer por la zona después de la carrera?
-    a: Denman Street, en el West End, y la playa de English Bay quedan a pocos minutos a pie. Dentro de Stanley Park están Lost Lagoon, los tótems de Brockton Point, Prospect Point y el Acuario de Vancouver.
+  - q: ¿Cuándo era la Media Maratón Histórica de Vancouver en 2026?
+    a: Su fecha era el domingo 29 de noviembre de 2026, y el recorrido rodeaba Stanley Park por el paseo marítimo de Vancouver.
+  - q: ¿Qué distancias se ofrecían?
+    a: 'El programa anunciaba tres distancias: 5 km, 10 km y media maratón. Las tres transcurrían por el paseo marítimo de Stanley Park.'
+  - q: ¿Cómo se llegaba a la salida en Stanley Park?
+    a: La mayoría de los corredores tomaban la línea Expo del SkyTrain hasta las estaciones de Burrard o Waterfront y desde allí caminaban hasta el parque bordeando Coal Harbour. También había autobuses hasta la entrada del parque junto a Lost Lagoon. El aparcamiento dentro del parque era de pago, mediante los parquímetros del Vancouver Park Board, y las tarifas figuraban en las propias máquinas.
+  - q: ¿Qué tiempo hacía en Vancouver para una carrera a finales de noviembre?
+    a: Solía hacer fresco y llover con frecuencia. Las temperaturas diurnas no pasaban de un dígito en grados Celsius, y en los tramos más expuestos del paseo soplaba el viento desde el agua. Los corredores solían llevar una capa ligera impermeable y guantes, además de ropa seca para cambiarse al terminar.
+  - q: ¿Qué había para hacer cerca después de la carrera?
+    a: A poca distancia a pie quedaban la calle Denman (Denman Street), en el West End, y la playa de English Bay. Dentro de Stanley Park se encontraban Lost Lagoon, los tótems de Brockton Point, Prospect Point y el Acuario de Vancouver.
 ---
 
-## Una carrera junto al océano
+## Una carrera con el océano a un lado
 
-Todo gira en torno al paseo marítimo, el célebre seawall. A un lado, un muro de piedra marca el borde del agua; al otro, los cedros y abetos de Stanley Park ascienden desde el camino. Por esta ruta asfaltada de costa discurre la Media Maratón Histórica de Vancouver (Vancouver Historic Half Marathon), cuya edición de 2026 es el **domingo 29 de noviembre de 2026**.
+Lo esencial de esta prueba era el paseo marítimo (seawall). A un lado, un muro de piedra se asoma al borde del agua; al otro, los cedros y abetos de Stanley Park trepan ladera arriba alejándose del camino. Por este recorrido asfaltado junto a la costa iba a discurrir la Media Maratón Histórica de Vancouver (Vancouver Historic Half Marathon), cuya fecha era el **domingo 29 de noviembre de 2026**.
 
-Se ofrecen tres distancias: 5K, 10K y media maratón. En ninguna de ellas se corre por las calles de la ciudad, ya que todas transcurren a orillas del agua. En la web oficial de la organización figuran el mapa del recorrido, los datos de la salida y la inscripción.
+El programa anunciaba tres distancias: 5 km, 10 km y media maratón. Ninguno de los recorridos salía a las calles de la ciudad; todos mantenían a los corredores junto al agua.
 
-## Tres distancias y una misma costa
+## Tres distancias, una misma costa
 
-El circuito del paseo marítimo alrededor de Stanley Park mide unos 9 km. Por eso, los recorridos de 5K y 10K ocupan solo una parte del circuito, mientras que la media maratón necesita más distancia de la que da una sola vuelta. El trazado exacto de cada prueba aparece en el mapa oficial.
+La vuelta completa a Stanley Park por el paseo marítimo mide unos 9 km. Por eso las pruebas de 5 y 10 km ocupaban solo una parte del circuito, mientras que la media maratón exigía más kilómetros de los que da una sola vuelta.
 
-A lo largo de la vuelta completa se suceden estos puntos emblemáticos:
+A lo largo del circuito completo se suceden estos puntos de referencia:
 
 - **Brockton Point**, con su pequeño faro y los tótems que se alzan muy cerca
-- **El puente Lions Gate**, bajo el cual se pasa en el lado norte del parque
-- **Siwash Rock**, un farallón que emerge del mar a pocos metros de la orilla occidental
+- **El puente Lions Gate**, bajo el cual pasa el camino en el lado norte del parque
+- **La roca Siwash (Siwash Rock)**, un farallón que emerge a pocos metros de la orilla occidental
 - **Third Beach y Second Beach**, dos playas orientadas a English Bay
 
-El camino es prácticamente llano. Gracias a sus largos tramos despejados, muchos corredores lo eligen para intentar batir su marca personal.
+El trazado es casi completamente llano. Gracias a sus largos tramos despejados, es un circuito muy apreciado por quienes buscan batir su marca personal.
 
-## Cómo llegar a Stanley Park la mañana de la carrera
+## Cómo se llegaba a Stanley Park la mañana de la carrera
 
-Stanley Park ocupa el extremo noroeste del centro de la ciudad, y el SkyTrain no entra en el parque. La mayoría de los corredores llega desde las estaciones Burrard o Waterfront de la línea Expo. Desde allí, un paseo llano por Coal Harbour conduce hasta el límite oriental del parque y sirve, de paso, como calentamiento.
+Stanley Park ocupa el extremo noroeste del centro de la ciudad, y el SkyTrain no llega hasta su interior. La mayoría de los corredores partían de las estaciones de Burrard o Waterfront, en la línea Expo. Desde allí, un paseo llano bordeando Coal Harbour los llevaba hasta el límite oriental del parque, y ese mismo trayecto servía de calentamiento.
 
-Los autobuses de TransLink también llegan a la entrada del parque, junto a Lost Lagoon. Dentro del recinto, el aparcamiento es de pago mediante los parquímetros y la aplicación del Vancouver Park Board, y las tarifas aparecen indicadas en las máquinas. Como los aparcamientos próximos a la salida suelen llenarse antes que el resto, muchos vecinos acuden a pie, en bicicleta o en transporte público.
+Los autobuses de TransLink también llegaban a la entrada del parque junto a Lost Lagoon. Dentro del parque, el aparcamiento se pagaba con los parquímetros o la aplicación del Vancouver Park Board, y las tarifas figuraban en las máquinas. Las mañanas de carrera, los aparcamientos cercanos a la salida solían ser los primeros en llenarse, de modo que muchos vecinos llegaban a pie, en bicicleta o en transporte público.
 
-Numerosos visitantes se alojan en el West End, en los alrededores de Denman Street o Robson Street. Desde esa zona, la salida queda a pocos minutos a pie.
+Numerosos visitantes se alojaban en el West End, en los alrededores de la calle Denman (Denman Street) o de la calle Robson (Robson Street). Desde allí, la zona de salida quedaba a pocos minutos a pie.
 
 ## Correr por el paseo marítimo a finales de noviembre
 
-A finales de noviembre, Vancouver está en plena temporada de lluvias. Durante el día, los termómetros no suelen pasar de una cifra en grados Celsius, y el cielo acostumbra a estar bajo y gris. Algunos tramos del paseo quedan totalmente expuestos al viento que llega del mar, sobre todo en la cara occidental, frente a English Bay.
+A finales de noviembre, Vancouver está en plena temporada de lluvias. Las temperaturas diurnas suelen quedarse en un solo dígito en grados Celsius, y el cielo acostumbra a estar bajo y gris. En varios tramos del paseo no hay ningún resguardo frente al viento que llega del agua, sobre todo en el lado occidental, de cara a English Bay.
 
-Los corredores locales con experiencia suelen llevar:
+Los corredores locales con experiencia solían optar por lo siguiente:
 
-- Una chaqueta impermeable ligera o una prenda desechable para la salida
+- Un cortavientos impermeable ligero o una prenda desechable para la salida
 - Guantes y una gorra o una cinta para la cabeza
-- Zapatillas con buen agarre, porque el asfalto mojado y la hojarasca pueden resbalar
-- Una bolsa con ropa seca para cambiarse al llegar a la meta
+- Zapatillas con buen agarre, porque el asfalto mojado y las hojas caídas pueden resbalar
+- Ropa seca en una bolsa para cambiarse después de la meta
 
-En esta época los días son cortos, y la luz empieza a apagarse a media tarde. Las carreras matinales terminan mucho antes.
+En esta época del año los días son cortos, y la luz empieza a menguar a media tarde. Las carreras matinales terminaban mucho antes.
 
-## El paseo marítimo el día de la carrera
+## El paseo marítimo durante la carrera
 
-Durante todo el año, el paseo marítimo es un espacio compartido, y la mañana de la prueba acoge además la carrera. El camino peatonal está separado de un carril bici que los ciclistas recorren en un único sentido, contrario a las agujas del reloj. Durante el evento, los comisarios y la señalización indican qué tramos están reservados a los corredores.
+El paseo marítimo es un espacio compartido durante todo el año, y las mañanas de carrera acogía además la prueba. En cualquier época, la zona peatonal está separada de un carril bici por el que los ciclistas circulan en un único sentido, el contrario a las agujas del reloj. Durante los eventos, los auxiliares y la señalización indicaban qué tramos correspondían a los corredores.
 
-Para el público y para quienes ya han terminado, conviene tener en cuenta algunos detalles:
+Para el público y para quienes ya habían terminado, convenía tener en cuenta algunas cosas:
 
-- Quienes acuden a animar suelen situarse en el césped y en los miradores, no sobre el propio camino.
-- Coal Harbour y el tramo próximo a English Bay son de fácil acceso a pie para las familias.
-- En las cafeterías y los puestos del parque y sus alrededores, lo habitual es pagar con tarjeta sin contacto.
-- Por la zona siguen pasando personas que pasean a sus perros y ciclistas madrugadores, así que un breve «¡por su izquierda!» se agradece mucho.
+- Quienes acudían a animar solían situarse en el césped y en los miradores, no sobre el propio camino.
+- Coal Harbour y el tramo cercano a English Bay eran fáciles de alcanzar a pie para las familias.
+- En las cafeterías y los puestos del parque y sus alrededores, lo habitual era pagar con tarjeta sin contacto.
+- La zona seguía siendo frecuentada por personas que paseaban a sus perros y por ciclistas madrugadores, así que un simple «por su izquierda» marcaba la diferencia.
 
-En las pequeñas carreras populares, el público canadiense anima con entusiasmo. Si se grita el número de dorsal de un corredor o el nombre impreso en él, la respuesta es inmediata.
+En las pequeñas carreras populares, los canadienses animan con generosidad. Bastaba con gritar el dorsal de un corredor o el nombre impreso en él para provocar una reacción sincera.
 
-## Después de cruzar la meta
+## Después de la meta
 
-Con la medalla ya colgada, el West End queda a un paso. En Denman Street, a pocos minutos a pie de English Bay, se suceden locales informales donde comer algo y entrar en calor. Muchos de los que terminan la carrera van directamente allí a tomar algo caliente.
+El West End queda justo al lado de la zona de llegada. En la calle Denman, a un corto paseo de English Bay, se suceden locales informales donde comer algo y entrar en calor, y era una parada habitual para tomar algo caliente después de la carrera.
 
-A quien aún le queden fuerzas para caminar, Lost Lagoon le espera en el extremo oriental del parque. El Acuario de Vancouver se encuentra dentro del propio parque, cerca de Brockton Point. En los días despejados, desde Prospect Point se contempla el puente Lions Gate con las montañas de la North Shore al fondo.
+Para quien quisiera seguir caminando, Lost Lagoon se encuentra en el extremo oriental del parque. El Acuario de Vancouver está dentro del propio parque, cerca de Brockton Point. En los días despejados, desde Prospect Point se contempla el puente Lions Gate con las montañas del North Shore al fondo.
 
-Para una tarde más tranquila, el paseo marítimo de Coal Harbour lleva de vuelta hacia Canada Place. Desde ese puerto despegan los hidroaviones.
+Para una tarde más tranquila, el paseo junto al agua de Coal Harbour lleva de regreso hacia Canada Place. Allí despegan los hidroaviones desde el puerto.

@@ -1,71 +1,71 @@
 ---
 lang: es
 slug: central-avenue-of-stars-hk
-srcHash: '539d1213e6ac'
-title: 'Avenue of Stars en Hong Kong: Guía de viaje de Tsim Sha Tsui (4.4★)'
-description: 'La Avenue of Stars se encuentra en el paseo marítimo de Tsim Sha Tsui, a poca distancia a pie del embarcadero del Star Ferry, con la estatua de Bruce Lee y decenas de placas de huellas que rinden homenaje al cine de Hong Kong. 4.4★ (17,758 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: La Avenue of Stars se encuentra en el paseo marítimo de Tsim Sha Tsui, a poca distancia a pie del embarcadero del Star Ferry, con la estatua de Bruce Lee y decenas de placas de huellas que rinden homenaje al cine de Hong Kong. Está abierta las 24 horas y la entrada es gratuita. Conviene ir entre las 7:00 y las 9:00 para tener el paseo casi para uno mismo, ya que a media tarde los fines de semana se llena hasta las 23:00.
+srcHash: '1e6187909f6b'
+title: 'Avenida de las Estrellas de Hong Kong: guía de viaje por Tsim Sha Tsui (4.4★)'
+description: A pocos minutos a pie del muelle del Star Ferry, en el paseo marítimo de Tsim Sha Tsui, la Avenida de las Estrellas rinde homenaje al cine de Hong Kong con la estatua de Bruce Lee y decenas de placas con huellas de manos. Con 4.4★ en 17,758 reseñas, aquí encontrará qué opinan los visitantes, los horarios y consejos útiles.
+quickAnswer: En el paseo marítimo de Tsim Sha Tsui, a pocos minutos a pie del muelle del Star Ferry, la Avenida de las Estrellas (Avenue of Stars) homenajea al cine de Hong Kong con la estatua de Bruce Lee y decenas de placas con huellas de manos. La entrada es gratuita y el paseo permanece abierto las 24 horas. Entre las 7am y las 9am lo tendrá prácticamente para usted solo. En cambio, los fines de semana se llena a media tarde y no se vacía hasta las 11pm.
 faq:
-  - q: ¿Cómo llego a la Avenue of Stars desde Central?
-    a: Toma el Star Ferry desde el embarcadero de Central hasta Tsim Sha Tsui (unos 8-10 minutos) y luego camina hacia el este por el paseo marítimo. También puedes tomar el MTR hasta la estación de East Tsim Sha Tsui y seguir las señales hacia Salisbury Road.
+  - q: ¿Cómo se llega a la Avenida de las Estrellas desde Central?
+    a: Desde el muelle de Central (Central Pier), el Star Ferry cruza hasta Tsim Sha Tsui en unos 8-10 minutos. Al desembarcar, basta con caminar hacia el este por el paseo marítimo. También puede tomar el MTR hasta la estación East Tsim Sha Tsui y seguir las indicaciones hacia Salisbury Road.
   - q: ¿Hay que pagar entrada?
-    a: No, la Avenue of Stars es gratuita y está abierta al público las 24 horas del día, todos los días.
+    a: No. La Avenida de las Estrellas es gratuita y está abierta al público todos los días, las 24 horas.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Tanto entre semana como los fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00. Conviene evitar las tardes de fin de semana, de 15:00 a 23:00, cuando la afluencia es mayor.
-  - q: ¿Cuánto tiempo debería reservar para la visita?
-    a: Un paseo tranquilo de punta a punta toma entre 45 minutos y una hora, más si haces fila para fotografiarte en la estatua de Bruce Lee o te quedas para el espectáculo de luces nocturno.
+    a: Tanto entre semana como los fines de semana, la franja más tranquila va de las 7am a las 9am. Conviene evitar las tardes de fin de semana entre las 3pm y las 11pm, cuando se concentra la mayor afluencia.
+  - q: ¿Cuánto tiempo hay que reservar para la visita?
+    a: Recorrerla de un extremo a otro sin prisas lleva entre 45 minutos y una hora. Calcule algo más si piensa hacer cola para fotografiarse junto a la estatua de Bruce Lee o quedarse al espectáculo de luces nocturno.
   - q: ¿Qué más hay cerca?
-    a: El Centro Cultural de Hong Kong, el Museo de Arte, el Museo del Espacio y la Torre del Reloj están todos a pocos minutos a pie por el mismo paseo marítimo.
+    a: En el mismo paseo marítimo, a pocos minutos a pie, se encuentran el Centro Cultural de Hong Kong, el Museo de Arte, el Museo del Espacio y la Torre del Reloj.
 ---
 
 ## Por qué ir
 
-Esto no es un museo que se recorre, sino un tramo del paseo marítimo que se camina despacio, con la isla de Hong Kong brillando al otro lado del agua. El atractivo es doble: la vista del perfil urbano y el homenaje a un siglo de cine de Hong Kong.
+No es un museo que se recorre por salas, sino un tramo del paseo marítimo para pasear despacio mientras la isla de Hong Kong resplandece al otro lado del agua. Su atractivo es doble: las vistas del perfil urbano y el homenaje a un siglo de cine hongkonés.
 
-En el suelo hay placas incrustadas con las huellas de estrellas como Jackie Chan, Bruce Lee y Anita Mui. La estatua de bronce de Bruce Lee, con el puño en alto en pleno golpe de kung fu, es el lugar donde todos hacen fila para fotografiarse.
+En el pavimento hay placas con las huellas de las manos de estrellas como Jackie Chan, Bruce Lee o Anita Mui. Todo el mundo hace cola para fotografiar la estatua de bronce de Bruce Lee, que aparece con el puño en alto en plena patada.
 
 ## Cómo llegar
 
-La avenida recorre el paseo marítimo de Tsim Sha Tsui y se llega fácilmente a pie desde el embarcadero del Star Ferry tras cruzar desde Central en ferri, un trayecto que es una atracción en sí mismo. También se puede tomar el MTR hasta la estación de East Tsim Sha Tsui y seguir las señales hacia la Avenue of Stars o Salisbury Road.
+La Avenida de las Estrellas (Avenue of Stars) recorre el paseo marítimo de Tsim Sha Tsui. Lo más cómodo es cruzar desde Central en ferry, un trayecto que ya es una atracción en sí mismo, y llegar a pie desde el muelle del Star Ferry (Star Ferry Pier). Otra opción es ir en MTR hasta la estación East Tsim Sha Tsui y seguir las indicaciones hacia la Avenida de las Estrellas o hacia Salisbury Road.
 
-- **En ferri**: Star Ferry desde el embarcadero de Central y luego caminar hacia el este por el paseo marítimo.
-- **En MTR**: estación de East Tsim Sha Tsui, salida hacia Salisbury Road.
-- **A pie**: conecta directamente con el paseo del Centro Cultural de Hong Kong y el Museo de Arte.
+- **En ferry**: tome el Star Ferry en el muelle de Central (Central Pier) y, al llegar, camine hacia el este por el paseo marítimo.
+- **En MTR**: estación East Tsim Sha Tsui, salida en dirección a Salisbury Road.
+- **A pie**: el paseo enlaza directamente con el del Centro Cultural de Hong Kong (Hong Kong Cultural Centre) y el Museo de Arte (Museum of Art).
 
 ## Qué ver y hacer
 
-Conviene reservar entre 45 minutos y una hora para recorrerla de punta a punta, más si hay que hacer fila para las fotos. Las placas de huellas siguen un orden cronológico aproximado, de modo que basta con caminar para recorrer la historia del cine de Hong Kong.
+Para recorrerla entera hay que contar con entre 45 minutos y una hora, o algo más si toca hacer cola para las fotos. Como las placas con huellas siguen un orden cronológico aproximado, basta con caminar para repasar la historia del cine de Hong Kong.
 
-Además de la estatua de Bruce Lee, vale la pena fijarse en:
+Además de la estatua de Bruce Lee, no se pierda:
 
-- La estructura de iluminación estilo Bauhinia Dorada, encendida cada noche para el espectáculo *A Symphony of Lights*
-- Huellas de directores y estrellas que abarcan décadas de cine de Hong Kong
-- Vistas despejadas del perfil urbano de Central y del puerto Victoria
+- La estructura de iluminación inspirada en la Bauhinia Dorada, que se enciende cada noche para el espectáculo *Sinfonía de Luces* (A Symphony of Lights)
+- Las huellas de directores y actores de varias décadas de cine hongkonés
+- Las vistas despejadas del perfil de Central y del puerto de Victoria
 
-Si se visita después del anochecer, el espectáculo multimedia de luces sobre el puerto se realiza casi todas las noches; conviene verificar los horarios actuales in situ, ya que cambian.
+Casi todas las noches se proyecta sobre el puerto un espectáculo multimedia de luces. Si va a estar allí cuando oscurezca, consulte el horario en el lugar, porque suele cambiar.
 
 ## Cuándo ir
 
-El paseo está abierto las 24 horas todos los días, así que el horario de visita queda a elección de cada uno. Aun así, los patrones de afluencia son muy marcados y conviene tenerlos en cuenta.
+Como el paseo está abierto todos los días a cualquier hora, el momento de la visita depende solo de usted. Eso sí, la afluencia varía mucho según la franja horaria, y merece la pena tenerlo en cuenta.
 
-Tanto entre semana como los fines de semana, la franja tranquila va de **7:00 a 9:00**: apenas se ven corredores y algún fotógrafo, poco más. Las tardes de fin de semana son todo lo contrario: la multitud crece de forma constante desde las 15:00 y se mantiene densa hasta las 23:00.
+Tanto entre semana como los fines de semana, la franja tranquila es de **7am a 9am**: apenas se ven algunos corredores y unos pocos fotógrafos. Las tardes de fin de semana son todo lo contrario, ya que el gentío aumenta sin pausa desde las 3pm y no disminuye hasta las 11pm.
 
-El atardecer ofrece, sin duda, la mejor luz para fotografiar, pero también coincide con las horas de mayor afluencia. Si se busca la foto de la estatua sin veinte personas alrededor, la mañana es la opción a cambio de esa luz.
+La luz del atardecer es sin duda la mejor para las fotos, pero coincide con las horas de mayor afluencia. Si quiere fotografiar la estatua sin una veintena de personas en el encuadre, tendrá que madrugar.
 
 ## Cómo visitarla como un local
 
-Este es un lugar muy popular, no uno escondido, así que el truco está en adelantarse a las multitudes más que en evitarlas por completo. Si se llega justo a las 7:00, es posible tener el puerto, la estatua y las placas casi en exclusiva.
+No se trata de un rincón escondido, sino de una parada muy concurrida. Como no es posible evitar las multitudes del todo, lo mejor es adelantarse a ellas. Si llega a las 7am en punto, el puerto, la estatua y las placas serán casi solo para usted.
 
-- **Pago**: no se necesita ninguno; la avenida en sí es gratuita y no requiere entrada.
-- **Fotos en la estatua de Bruce Lee**: hay que esperar un poco al mediodía; a primera hora de la mañana o después de medianoche suele estar despejada.
-- **Etiqueta**: hay que rodear las placas de huellas en lugar de pisarlas, ya que muchos visitantes las tratan como un paseo de la fama y fotografían cada una.
-- **Error común**: llegar justo al atardecer esperando encontrar espacio. Ese es precisamente el momento de mayor afluencia los fines de semana, sobre todo cerca de la hora del espectáculo de luces.
-- **Se puede combinar con**: la travesía en Star Ferry, el Museo de Arte contiguo o una cena tranquila en Tsim Sha Tsui una vez que las multitudes disminuyen después de las 23:00.
+- **Pago**: no hace falta. La avenida es gratuita y no requiere entrada.
+- **Fotos con la estatua de Bruce Lee**: a mediodía suele haber que esperar un poco, mientras que a primera hora de la mañana o pasada la medianoche normalmente no hay nadie.
+- **Normas de cortesía**: rodee las placas con huellas en lugar de pisarlas. Muchos visitantes las tratan como un paseo de la fama y las fotografían una por una.
+- **Error habitual**: llegar justo al atardecer con la idea de encontrar sitio. Es precisamente cuando más gente hay los fines de semana, sobre todo poco antes del espectáculo de luces.
+- **Para completar la visita**: cruce en el Star Ferry, entre en el Museo de Arte, que está justo al lado, o cene sin prisas en Tsim Sha Tsui cuando la multitud se disperse, a partir de las 11pm.
 
-Conviene llevar capas de ropa si se va al amanecer, ya que el viento del paseo marítimo arrecia temprano, aunque el día luego se caldee.
+Si va a ver el amanecer, lleve ropa de abrigo. En el paseo marítimo el viento sopla con fuerza desde primera hora, aunque el día se vuelva caluroso después.
 
-## Alrededores y datos prácticos
+## Alrededores y consejos prácticos
 
-La avenida está a poca distancia a pie de los principales atractivos de Tsim Sha Tsui, por lo que encaja de forma natural en un itinerario de medio día en lugar de visitarse por separado. El Centro Cultural de Hong Kong, el Museo del Espacio y la Torre del Reloj quedan todos a pocos minutos caminando hacia el este.
+Al estar a poca distancia a pie de los principales lugares de interés de Tsim Sha Tsui, la avenida encaja mejor en un itinerario de media jornada que como visita aislada. El Centro Cultural de Hong Kong, el Museo del Espacio (Hong Kong Space Museum) y la Torre del Reloj (Clock Tower) quedan a pocos minutos a pie hacia el este.
 
-No cobra entrada ni tiene horario de cierre, lo que la convierte en una de las pocas atracciones de Hong Kong que realmente se pueden visitar de improviso, ya sea en un paseo antes del desayuno o como última parada tras una cena tardía al otro lado del puerto.
+Al no tener entrada ni horario de cierre, es uno de los pocos atractivos de Hong Kong que de verdad se pueden visitar de forma improvisada: tanto en un paseo antes del desayuno como en una última parada después de una cena tardía al otro lado del puerto.

@@ -1,34 +1,34 @@
 ---
 lang: es
 slug: asan-korea-masters-bwf-badminton
-srcHash: '4eaf7f086c4f'
-title: 'Korea Masters (bádminton BWF): fechas, entradas y sede (Asan)'
-description: El Korea Masters de bádminton de la BWF es en noviembre de 2026 en Asan, provincia de Chungcheong del Sur, con sede en el Gimnasio Yi Sun-sin.
-quickAnswer: El Korea Masters de bádminton de la BWF es en noviembre de 2026 en Asan, provincia de Chungcheong del Sur, y su sede es el Gimnasio Yi Sun-sin (Yi Sun-sin Gymnasium). Las fechas exactas, los cuadros y los enlaces de venta de entradas figuran en el calendario del BWF World Tour y en la web de la federación organizadora. La mayoría de los visitantes llega a Asan en KTX o SRT hasta la estación de Cheonan-Asan, o bien en la Línea 1 del metro de Seúl hasta Onyangoncheon.
+srcHash: 'a1ce69f4d813'
+title: 'Korea Masters (bádminton BWF): fechas, entradas y sede en Asan'
+description: El Korea Masters 2026 de bádminton BWF estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin de Asan, en la provincia de Chungcheong del Sur.
+quickAnswer: El Korea Masters de bádminton BWF estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin (Yi Sun-sin Gymnasium) de Asan, en la provincia de Chungcheong del Sur. En las últimas temporadas había formado parte de la categoría Super 300 del BWF World Tour. La mayoría de los visitantes llegaba a Asan en KTX o SRT hasta la estación de Cheonan-Asan, o bien en la línea 1 del metro de Seúl hasta Onyangoncheon.
 faq:
-  - q: ¿Cuándo y dónde es el Korea Masters 2026?
-    a: El Korea Masters 2026 es en noviembre de 2026 y su sede es el Gimnasio Yi Sun-sin, en Asan, provincia de Chungcheong del Sur. Las fechas exactas y el orden de juego de cada día figuran en el calendario del BWF World Tour y en las páginas oficiales del torneo.
-  - q: ¿Cómo se llega a Asan desde Seúl?
-    a: 'La vía más rápida es el KTX o el SRT hasta la estación de Cheonan-Asan: desde la estación de Seúl o desde Suseo, el trayecto dura bastante menos de una hora. También llega a Asan la Línea 1 del metro de Seúl, que alcanza la estación de Onyangoncheon en unas dos horas. Desde cualquiera de las dos estaciones es fácil encontrar taxi, y la carrera hasta el pabellón es corta.'
-  - q: ¿De qué categoría es el torneo?
-    a: En las últimas temporadas, el Korea Masters ha formado parte de la categoría Super 300 del BWF World Tour. Incluye individuales y dobles masculinos y femeninos, además de dobles mixtos. En el cuadro suelen coincidir jóvenes promesas y figuras consagradas, y las finales se disputan normalmente en domingo.
-  - q: ¿Dónde suelen alojarse los visitantes?
-    a: Muchos se hospedan en Onyang, el barrio termal de Asan, cuyos hoteles balneario quedan cerca del pabellón. Otros prefieren Cheonan, con más oferta hotelera y conexiones directas por tren. Hay también aficionados que hacen la excursión en el día desde Seúl en KTX.
-  - q: ¿Qué más se puede hacer en Asan durante el torneo?
-    a: El gran atractivo es Hyeonchungsa, el santuario dedicado al almirante Yi Sun-sin, especialmente hermoso en noviembre, cuando cambia el color de las hojas. Entre sesión y sesión también resultan fáciles de visitar los baños termales de Onyang, la Aldea Folclórica de Oeam y la Iglesia Católica de Gongseri.
+  - q: ¿Cuándo y dónde era el Korea Masters 2026?
+    a: El Korea Masters estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin de Asan, en la provincia de Chungcheong del Sur. En este torneo, las finales solían disputarse en domingo.
+  - q: ¿Cómo se llegaba a Asan desde Seúl?
+    a: La opción más rápida era el KTX o el SRT hasta la estación de Cheonan-Asan, a bastante menos de una hora desde la estación de Seúl o desde Suseo. La línea 1 del metro de Seúl también llegaba a Asan y a la estación de Onyangoncheon en unas dos horas. Desde cualquiera de las dos estaciones, el trayecto en taxi hasta el gimnasio era corto y no costaba encontrar uno.
+  - q: ¿De qué categoría era el torneo?
+    a: En las últimas temporadas, el Korea Masters había sido un torneo Super 300 del BWF World Tour. Incluía individual y dobles, tanto masculinos como femeninos, además de dobles mixtos. Era habitual que jóvenes promesas compartieran cuadro con figuras consagradas, y las finales solían jugarse en domingo.
+  - q: ¿Dónde solían alojarse los visitantes?
+    a: Muchos se alojaban en Onyang, el barrio termal de Asan, cuyos hoteles balneario quedaban cerca de la sede. Otros preferían Cheonan, con más oferta hotelera y conexiones ferroviarias directas. Algunos aficionados iban y volvían en el día desde Seúl en KTX.
+  - q: ¿Qué más había para hacer en Asan durante el torneo?
+    a: El principal atractivo era Hyeonchungsa, el santuario dedicado al almirante Yi Sun-sin, especialmente bonito en noviembre, cuando cambian de color las hojas. Entre sesión y sesión también resultaba fácil acercarse a los baños termales de Onyang, a la aldea tradicional de Oeam o a la iglesia católica de Gongseri.
 ---
 
 ## Un torneo en la tierra natal del almirante Yi
 
-Basta el nombre de la sede para saber dónde se encuentra uno. En Asan creció el almirante Yi Sun-sin, y el pabellón que acoge el Korea Masters 2026 lleva precisamente su nombre. Durante una semana, jugadores y aficionados de toda Asia acuden a esta ciudad de tamaño medio, situada a unos 40 minutos de Seúl en tren de alta velocidad, para disfrutar de bádminton internacional.
+Basta el nombre de la sede para entender el lugar. En Asan creció el almirante Yi Sun-sin, y el Korea Masters 2026 estaba previsto en el gimnasio que lleva su nombre. El torneo solía reunir a jugadores y aficionados de toda Asia durante una semana de bádminton internacional en una ciudad mediana, a unos 40 minutos de Seúl en tren de alta velocidad.
 
-Por dentro, el ambiente es el de cualquier competición de la BWF. Sobre el parqué se extienden tapices, los jueces de línea se sientan a ras de pista en los bordes y la silla elevada del árbitro se alza junto a la red. En un remate a plena potencia, el volante viaja más rápido de lo que el ojo alcanza a seguir. El punto termina antes de que el público acabe de contener el aliento.
+Por dentro, el pabellón tenía el aspecto de cualquier competición de la BWF. Sobre el suelo deportivo se extendían las alfombras de juego; los jueces de línea se sentaban a ras de pista, en los bordes, y la silla del árbitro se alzaba junto a la red. Un volante lanzado en un remate a plena potencia viaja más rápido de lo que el ojo puede seguir, y el punto terminaba antes de que el público acabara de contener el aliento.
 
-## Cómo transcurre la semana
+## Cómo transcurría la semana
 
-En las últimas temporadas, el Korea Masters ha ocupado la categoría Super 300 del BWF World Tour. Está, por tanto, por debajo de los grandes Super 1000, y eso tiene su interés para el espectador: en un mismo cuadro suelen coincidir jóvenes promesas y nombres consagrados, de modo que las primeras rondas reúnen sobre la pista mucha calidad a la vez.
+En las últimas temporadas, el Korea Masters había ocupado la categoría Super 300 del BWF World Tour, por debajo de los grandes Super 1000. Para el espectador, eso tenía su importancia: en un mismo cuadro coincidían a menudo jóvenes promesas y nombres consagrados, de modo que las primeras rondas concentraban mucho nivel a la vez sobre la pista.
 
-El torneo comprende cinco modalidades:
+El torneo constaba de cinco modalidades:
 
 - Individual masculino
 - Individual femenino
@@ -36,37 +36,37 @@ El torneo comprende cinco modalidades:
 - Dobles femeninos
 - Dobles mixtos
 
-Durante las primeras jornadas se juega en varias pistas a la vez, y cada cual puede seguir el partido que más le atraiga. Al llegar el fin de semana, la competición se concentra en una única pista central, y las finales se disputan normalmente en domingo. Los cuadros y el orden de juego figuran en las páginas del torneo de la BWF, donde los aficionados consultan quién juega y a qué hora.
+Las primeras rondas solían repartirse entre varias pistas contiguas, y el público podía pasar de un partido a otro según su interés. Hacia el fin de semana, la competición se reducía a una única pista central, y las finales se jugaban normalmente en domingo. Esa última jornada era la más ruidosa del pabellón.
 
 ## Cómo llegar a Asan desde Seúl
 
-El desplazamiento no tiene complicación. La estación de Cheonan-Asan es la parada del KTX y del SRT que da servicio a la zona, y los trenes de alta velocidad que salen de la estación de Seúl o de Suseo llegan en bastante menos de una hora.
+El trayecto era sencillo. La estación de Cheonan-Asan, con parada de KTX y SRT, daba servicio a la zona, y los trenes de alta velocidad desde la estación de Seúl o desde Suseo tardaban bastante menos de una hora.
 
-La alternativa más económica, aunque más lenta, es la Línea 1 del metro de Seúl. Su recorrido hacia el sur pasa por Cheonan y llega hasta Asan y la estación de Onyangoncheon; desde el centro de Seúl, el viaje completo dura unas dos horas. Con una tarjeta T-money se puede pagar el metro, los autobuses urbanos y la mayoría de los taxis. A la salida de ambas estaciones hay fila de taxis, y los conductores de la zona conocen el pabellón por su nombre.
+Más barata y más lenta era la línea 1 del metro de Seúl, que seguía hacia el sur pasando por Cheonan hasta Asan y la estación de Onyangoncheon; desde el centro de Seúl, el viaje completo duraba unas dos horas. Con la tarjeta T-money se pagaban el metro, los autobuses locales y la mayoría de los taxis. A la salida de ambas estaciones esperaban filas de taxis, y los conductores de la zona conocían el gimnasio por su nombre.
 
-Muchos visitantes se alojan en Onyang, el antiguo barrio termal de Asan, cuyos hoteles con aguas termales quedan a un corto trayecto de la sede. Otros eligen Cheonan como base, por su mayor oferta y sus buenas conexiones ferroviarias.
+Muchos visitantes se alojaban en Onyang, el antiguo barrio termal de Asan, cuyos hoteles con aguas termales quedaban a un corto trayecto de la sede. Otros elegían Cheonan, con más oferta y buenas conexiones ferroviarias.
 
-## Normas de comportamiento en las gradas del Gimnasio Yi Sun-sin
+## Normas de cortesía en las gradas del Gimnasio Yi Sun-sin
 
-El bádminton tiene su propio código en la grada, y el público coreano lo respeta con esmero. Mientras se disputa un punto, los espectadores permanecen sentados. Solo se desplazan por las filas cuando el juego se detiene, ya sea entre juegos o durante el descanso de 60 segundos que se concede cuando un jugador llega a 11 puntos. Es habitual que los acomodadores retengan a la gente al final del pasillo hasta que concluya el punto.
+El bádminton tiene su propia etiqueta en las gradas, y el público coreano la respetaba con rigor. Durante los peloteos, los espectadores permanecían sentados. Solo se desplazaban por las filas cuando se detenía el juego, ya fuera entre sets o en la pausa de 60 segundos que se concede cuando un jugador alcanza los 11 puntos. Con frecuencia, los acomodadores retenían a la gente al final del pasillo hasta que concluía el punto.
 
-- **Nada de flash.** Un destello en el campo visual de un jugador es lo único que provoca miradas de reproche entre el público. Las fotos sin flash suelen tolerarse.
-- **Se aplaude el punto, no el saque.** En el momento del servicio el pabellón guarda silencio, y estalla al terminar el intercambio. La afición local suele reservar sus gritos más fuertes para los jugadores coreanos.
-- **Pago con tarjeta.** En Corea, las tarjetas y el pago por móvil se aceptan prácticamente en todas partes, incluidas las tiendas de conveniencia y la mayoría de los puestos de comida próximos a los pabellones.
-- **Sesiones.** Las jornadas de las primeras rondas son largas. Lo normal es que los aficionados entren y salgan a lo largo del día y escojan su asiento según las pistas que más les interesen.
+- **Nada de flash.** Lo único que provocaba miradas de reproche entre el público era un destello en el campo visual de un jugador. Las fotos sin flash solían tolerarse.
+- **Se aplaudía el punto, no el saque.** En el momento del servicio reinaba el silencio, y al final de cada peloteo el pabellón estallaba. La afición local reservaba sus mayores ovaciones para los jugadores coreanos.
+- **Pago con tarjeta.** En Corea, las tarjetas y el pago con el móvil se aceptaban prácticamente en todas partes, incluidas las tiendas de conveniencia y la mayoría de los puestos de comida cercanos a los pabellones.
+- **Sesiones.** Las jornadas de las primeras rondas eran largas. Los aficionados solían entrar y salir, y escogían su asiento en función de las pistas que más les interesaban.
 
-El cuadro y el orden de juego figuran en la web del torneo de la BWF. En Corea, la venta de entradas para competiciones deportivas suele gestionarse a través de la federación organizadora y de plataformas de venta en línea.
+Las entradas para los eventos deportivos en Corea suelen venderse a través de la federación organizadora y de plataformas de venta en línea.
 
 ## Entre sesiones: santuarios, aguas termales y una aldea tradicional
 
-En Asan, la figura del almirante está presente en todas partes. Hyeonchungsa es el conjunto de santuarios erigido en su memoria, rodeado de pinos y estanques, junto a la antigua casa de su familia. En noviembre, cuando los ginkgos y los arces cambian de color, ofrece media jornada de calma lejos del bullicio de las pistas.
+En Asan, la figura del almirante está por todas partes. Hyeonchungsa, el conjunto conmemorativo levantado en su honor, se extiende entre pinos y estanques junto a la antigua casa de su familia. En noviembre, cuando amarillean los ginkgos y enrojecen los arces, ofrecía media jornada de calma lejos del bullicio de las pistas.
 
-Las aguas termales de Onyang atraen visitantes desde que los reyes de la dinastía Joseon acudían aquí a bañarse. Tras horas sentado en una butaca de plástico, los baños públicos y los hoteles balneario resultan muy reconfortantes. Rigen las normas habituales de los baños coreanos: hay que lavarse a fondo antes de entrar en el agua, y en los baños separados por sexos no se permite el bañador.
+Las aguas termales de Onyang atraen visitantes desde que los reyes de la dinastía Joseon acudían a bañarse aquí. Tras horas sentado en un asiento de plástico, los baños públicos y los hoteles balneario resultaban un alivio. Regían las normas habituales de los baños coreanos: antes de entrar había que lavarse por completo, y en los baños, separados por sexos, no se usaba bañador.
 
-La Aldea Folclórica de Oeam se encuentra al pie del monte Seolhwasan. Sus casas, con techumbre de paja o de teja, están rodeadas de muros bajos de piedra, y algunas familias siguen viviendo en ellas. De camino merece una breve parada la Iglesia Católica de Gongseri, de ladrillo rojo, que alberga una de las parroquias más antiguas de Corea.
+A los pies del monte Seolhwasan se encuentra la aldea tradicional de Oeam (Oeam Folk Village), con casas de techumbre de paja y de teja rodeadas de muretes de piedra; algunas familias todavía viven en ellas. De camino merecía una breve parada la iglesia católica de Gongseri, de ladrillo rojo, una de las parroquias más antiguas de Corea.
 
-## Quién acude y por qué funciona
+## Quién acudía y por qué funcionaba
 
-En las gradas se mezclan jugadores de clubes locales, equipos escolares, aficionados llegados de otros países de Asia y entrenadores de visita. El bádminton es uno de los deportes recreativos más practicados en Corea, así que muchos espectadores interpretan una rotación de dobles tan bien como los comentaristas.
+En las gradas del Korea Masters solían mezclarse jugadores de clubes locales, equipos escolares, aficionados llegados de otros países asiáticos y entrenadores de visita. El bádminton es uno de los deportes recreativos más practicados en Corea, así que buena parte del público interpretaba las rotaciones de un partido de dobles tan bien como los comentaristas.
 
-Al tratarse de una ciudad compacta, organizar aquí un fin de semana resulta sencillo. Se puede dedicar la mañana a Hyeonchungsa, ver las semifinales por la tarde y relajarse por la noche en las aguas termales. El almirante nunca imaginó que un pabellón de bádminton llevaría su nombre, pero a la ciudad le sienta de maravilla.
+Al ser una ciudad compacta, cabían sin dificultad en un mismo día una mañana en Hyeonchungsa, una tarde de semifinales y una noche en las aguas termales. El almirante jamás imaginó un pabellón de bádminton con su nombre, pero a la ciudad le sentaba de maravilla.

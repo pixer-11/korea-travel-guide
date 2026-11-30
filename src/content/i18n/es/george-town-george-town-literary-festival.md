@@ -1,59 +1,59 @@
 ---
 lang: es
 slug: george-town-george-town-literary-festival
-srcHash: 'faed411f708d'
-title: 'George Town Literary Festival: fechas, entradas y sedes (George Town)'
-description: Las fechas de la 16.ª edición del George Town Literary Festival son del 27 al 29 de noviembre de 2026. El lema de este año es «Cosmopolises» y las sesiones se reparten entre varias sedes de George Town, en Penang.
-quickAnswer: Las fechas de la 16.ª edición del George Town Literary Festival son del 27 al 29 de noviembre de 2026. Su lema es «Cosmopolises» y el programa se reparte entre varias sedes de George Town, en Penang. Como la mayoría de las sesiones son gratuitas y abiertas al público, para casi todas no hace falta comprar entrada. El casco histórico es tan compacto que entre una charla y otra se recorre cómodamente a pie.
+srcHash: '5f711024d6a4'
+title: 'Festival Literario de George Town: fechas, entradas y sede (George Town)'
+description: La 16.ª edición del Festival Literario de George Town (George Town Literary Festival) estaba prevista del 27 al 29 de noviembre de 2026 en George Town, Penang, con el lema «Cosmópolis».
+quickAnswer: Las fechas anunciadas para la 16.ª edición del Festival Literario de George Town (George Town Literary Festival) eran del 27 al 29 de noviembre de 2026. Las actividades se repartían entre varias sedes de George Town, en Penang, y el lema elegido fue «Cosmópolis». Según lo anunciado, la mayoría de las sesiones eran gratuitas y abiertas al público, de modo que para casi ningún acto hacía falta comprar entrada. El casco histórico es lo bastante pequeño como para recorrerlo a pie de una charla a otra.
 faq:
-  - q: ¿Cuáles son las fechas del George Town Literary Festival 2026?
-    a: Las fechas de la 16.ª edición son del 27 al 29 de noviembre de 2026, en George Town (Penang), y su lema es «Cosmopolises».
-  - q: ¿Hace falta entrada?
-    a: En general, no. El festival sigue siendo en su mayor parte gratuito y abierto al público. Las sesiones que requieren inscripción aparecen señaladas en el programa publicado en los canales oficiales del festival.
-  - q: ¿Dónde se desarrolla?
-    a: En varias sedes de George Town, situadas en su mayoría dentro del casco histórico declarado Patrimonio Mundial por la UNESCO o en sus inmediaciones. Las distancias entre ellas se cubren con un paseo corto, y el autobús gratuito CAT recorre la zona en circuito.
-  - q: ¿Cómo se llega a George Town para el festival?
-    a: En avión, hasta el Aeropuerto Internacional de Penang, a unos 30–45 minutos por carretera, o en tren KTM ETS hasta Butterworth, donde se toma el transbordador a George Town. Quienes van en coche cruzan por cualquiera de los dos puentes de Penang.
+  - q: ¿Cuándo era el Festival Literario de George Town 2026?
+    a: Las fechas anunciadas para la 16.ª edición eran del 27 al 29 de noviembre de 2026, en George Town (Penang), con el lema «Cosmópolis».
+  - q: ¿Hacía falta entrada?
+    a: En general, no. La organización planteó un festival gratuito y abierto al público en su mayor parte. Las sesiones que requerían inscripción figuraban señaladas en el programa.
+  - q: ¿Dónde se celebraba?
+    a: La organización repartió las sesiones entre varias sedes de George Town, casi todas dentro del casco histórico declarado Patrimonio de la Humanidad por la UNESCO o en sus inmediaciones. Las sedes están a poca distancia a pie unas de otras, y el autobús gratuito CAT recorre la zona en circuito.
+  - q: ¿Cómo se llegaba a George Town para el festival?
+    a: El Aeropuerto Internacional de Penang está a unos 30–45 minutos por carretera de George Town. Los trenes KTM ETS llegan hasta Butterworth, desde donde el ferri cruza a George Town. En coche, cualquiera de los dos puentes de Penang une la isla con el continente.
   - q: ¿Qué tiempo hace a finales de noviembre?
-    a: Calor y mucha humedad, ya que coincide con el final de la temporada de lluvias de Penang. Los chaparrones intensos por la tarde son habituales, y por eso los asistentes suelen desplazarse entre sedes bajo los soportales cubiertos.
+    a: Calor y humedad, en el tramo final de la temporada más lluviosa de Penang. Los chaparrones intensos por la tarde son habituales; por eso la gente suele desplazarse entre sedes bajo los soportales cubiertos.
 ---
 
-## Tres días bajo el lema «Cosmopolises»
+## Tres días de «Cosmópolis»
 
-Las fechas de la 16.ª edición son del 27 al 29 de noviembre de 2026. Pocas ciudades encajan tan bien con el lema «Cosmopolises» como George Town. Fundada en 1786 como puerto franco británico, todavía reúne en unas pocas manzanas casas de clan hokkien, templos tamiles, mezquitas malayas y la calle Armenian Street.
+Las fechas anunciadas para la 16.ª edición eran del 27 al 29 de noviembre de 2026. El lema, «Cosmópolis», encajaba de lleno con la ciudad anfitriona. George Town creció a partir de 1786 como puerto franco británico, y todavía hoy las casas de clan hokkien, los templos tamiles, las mezquitas malayas y la calle Armenia (Armenian Street) conviven a pocas manzanas unas de otras.
 
-Desde su nacimiento en 2011, el festival se ha convertido en uno de los encuentros literarios más conocidos del Sudeste Asiático. Las lecturas, mesas redondas y conversaciones no se concentran en una sola sala, sino que se distribuyen por distintos espacios de la ciudad. Así, las calles que se recorren de una sesión a otra acaban formando parte del programa.
+El festival nació en 2011 y desde entonces se ha convertido en uno de los encuentros literarios más conocidos del Sudeste Asiático. Sus lecturas, mesas redondas y conversaciones no se concentran en una única sala, sino que se reparten por distintos espacios de la ciudad. Así, las calles que separan una sesión de otra acaban formando parte del programa.
 
 ## Sedes, entradas y acceso gratuito
 
-En su mayor parte, el festival sigue siendo gratuito y abierto al público. A casi todas las sesiones basta con presentarse y entrar, sin entrada y sin pagar nada. Los actos que requieren inscripción figuran señalados en el programa.
+La organización planteó un festival gratuito y abierto al público en su mayor parte. Para casi todas las sesiones anunciadas bastaba con presentarse, sin entrada y sin pagar nada. Los actos que exigían inscripción previa figuraban señalados en el programa.
 
-Todas las sedes se encuentran dentro del casco histórico de George Town, declarado Patrimonio Mundial por la UNESCO en 2008, o muy cerca de él. Las distancias son cortas: entre la mayoría de los espacios hay de 10–20 minutos a pie por calles de casas-tienda con soportales cubiertos.
+Las sesiones se distribuyeron entre varias sedes de George Town, todas dentro del casco histórico declarado Patrimonio de la Humanidad por la UNESCO en 2008 o muy cerca de él. Las distancias son cortas: entre la mayoría de las sedes hay de 10 a 20 minutos a pie por calles de casas-tienda con soportales cubiertos.
 
-El programa completo, la lista de sedes y los datos de inscripción, cuando los hay, aparecen en los canales oficiales del festival.
+En el programa constaba la sede de cada sesión junto con los requisitos de inscripción, si los había.
 
 ## Cómo llegar a George Town
 
 Penang es un destino de fácil acceso para un fin de semana largo.
 
-- **En avión:** el Aeropuerto Internacional de Penang, en Bayan Lepas, queda aproximadamente a 30–45 minutos de George Town por carretera.
-- **En tren:** los trenes KTM ETS llegan hasta Butterworth, desde donde un transbordador cruza el estrecho hasta el embarcadero de George Town.
-- **Por carretera:** desde el continente se cruza por el puente de Penang o por el puente Sultan Abdul Halim Muadzam Shah.
+- **En avión:** el Aeropuerto Internacional de Penang se encuentra en Bayan Lepas, a unos 30–45 minutos por carretera de George Town.
+- **En tren:** los trenes KTM ETS llegan hasta Butterworth, desde donde el ferri cruza el estrecho hasta el muelle de George Town.
+- **Por carretera:** desde el continente se accede a la isla por el Puente de Penang o por el Puente Sultán Abdul Halim Muadzam Shah.
 
-Dentro de la zona histórica, el autobús gratuito CAT (Central Area Transit) de Rapid Penang hace un recorrido circular por las calles principales. Para trayectos más largos se puede recurrir a Grab, la aplicación de transporte con conductor.
+Dentro de la zona histórica, el autobús gratuito CAT (Central Area Transit) de Rapid Penang recorre en circuito las calles principales. Para trayectos más largos está Grab, la aplicación de vehículos con conductor.
 
 ## Entre sesión y sesión, al estilo de Penang
 
-La entrada libre condiciona el comportamiento del público. Las mesas más populares se llenan por orden de llegada, de modo que los asiduos suelen quedarse en su sitio entre sesiones consecutivas que les interesan, en lugar de confiar en colarse a última hora. El turno de preguntas ocupa un lugar importante en el formato y los asistentes lo aprovechan.
+En festivales como este, la entrada libre condiciona el comportamiento del público. Las mesas redondas más concurridas suelen llenarse por orden de llegada, así que los asistentes habituales tienden a quedarse en su sitio entre dos sesiones seguidas que les interesan, en lugar de confiar en colarse a última hora. El turno de preguntas ocupa un lugar importante en el formato, y el público lo aprovecha.
 
-Las pausas para comer son breves y se hacen cerca. La cultura de la comida callejera de Penang es el combustible natural:
+Las pausas para comer son breves y se hacen cerca. La cultura callejera de los vendedores ambulantes de Penang es el combustible natural:
 
-- **Char kway teow** y **assam laksa** en puestos callejeros y kopitiams, las cafeterías tradicionales, donde se pide en cada puesto y se paga a su dueño al recibir el plato.
+- **Char kway teow** y **assam laksa** en los puestos callejeros y en las cafeterías tradicionales (kopitiam). Allí se pide en cada puesto y se paga a ese mismo puesto cuando llega el plato.
 - **Nasi kandar** en los locales tamiles musulmanes de los alrededores de Lebuh Chulia y Little India.
 - **Cendol** para combatir el calor de la tarde.
 
-En los puestos pequeños suele pagarse solo en efectivo; las cafeterías y librerías más grandes, en cambio, aceptan tarjeta y monederos electrónicos. No se acostumbra a dejar propina.
+Los puestos pequeños suelen aceptar solo efectivo; las cafeterías y librerías de mayor tamaño admiten tarjeta y monederos electrónicos. No es costumbre dejar propina.
 
-A finales de noviembre se cierra la temporada más lluviosa de Penang. Los aguaceros de media tarde son frecuentes, pero los soportales cubiertos permiten ir de una sede a otra sin mojarse. Cerca de los espacios del festival se encuentran varios lugares históricos, como Khoo Kongsi, la mansión Cheong Fatt Tze y la mezquita Kapitan Keling. En los recintos religiosos se espera llevar hombros y rodillas cubiertos.
+A finales de noviembre se apuran los meses más lluviosos de Penang. Por la tarde son frecuentes los aguaceros intensos, y los soportales cubiertos permiten ir de una sede a otra sin mojarse. Cerca de las sedes del festival se encuentran varios monumentos históricos, entre ellos Khoo Kongsi, la Mansión Cheong Fatt Tze y la Mezquita Kapitan Keling. En los lugares de culto es obligatorio llevar hombros y rodillas cubiertos.
 
-Muchos visitantes se alojan en pleno casco histórico, en torno a Lebuh Chulia, Love Lane y Armenian Street. Desde allí todas las sedes quedan a un paseo y los centros de comida callejera nocturnos, a un paso.
+Muchos visitantes se alojan dentro del casco histórico, en torno a Lebuh Chulia, Love Lane y la calle Armenia. Desde allí, las sedes del festival quedan a un paseo y los mercados nocturnos de comida callejera, muy a mano.

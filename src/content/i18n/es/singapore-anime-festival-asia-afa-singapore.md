@@ -1,72 +1,72 @@
 ---
 lang: es
 slug: singapore-anime-festival-asia-afa-singapore
-srcHash: 'e4b200641597'
+srcHash: '9101163de569'
 title: 'Anime Festival Asia (AFA) Singapur: fechas, entradas y sede (Singapur)'
-description: La edición de 2026 de Anime Festival Asia (AFA) Singapur cae en un fin de semana de finales de noviembre. El organizador publica en su web oficial de C3AFA las fechas exactas, la sede y los enlaces de venta de entradas.
-quickAnswer: La edición de 2026 de Anime Festival Asia (AFA) Singapur cae en un fin de semana de finales de noviembre. Las fechas exactas, la sede y los enlaces de venta de entradas los publica el organizador en su web oficial de C3AFA. Las últimas ediciones tuvieron como sede el Suntec Singapore Convention & Exhibition Centre, comunicado por pasarelas subterráneas con las estaciones de MRT Esplanade y Promenade. Por tradición, los pases para la exposición y las entradas de los conciertos se venden por separado.
+description: La edición 2026 de Anime Festival Asia (AFA) Singapur se anunció para un fin de semana de finales de noviembre. Las últimas ediciones se celebraron en el Suntec Singapore Convention & Exhibition Centre.
+quickAnswer: La edición 2026 de Anime Festival Asia (AFA) Singapur estaba prevista para un fin de semana de finales de noviembre. Las ediciones más recientes tuvieron como sede el Suntec Singapore Convention & Exhibition Centre, unido por pasos subterráneos a las estaciones de MRT Esplanade y Promenade. Por tradición, los pases para la exposición y las entradas para los conciertos se vendían por separado.
 faq:
-  - q: ¿Cuándo es Anime Festival Asia Singapur 2026?
-    a: La edición de 2026 ocupa un fin de semana de finales de noviembre. En la web oficial de C3AFA, el organizador publica los días exactos y el programa completo.
+  - q: ¿Qué fechas se anunciaron para Anime Festival Asia Singapur 2026?
+    a: La edición 2026 se fijó para un fin de semana de finales de noviembre, el hueco que el festival suele ocupar en el calendario de Singapur.
   - q: ¿Dónde se celebra AFA Singapur?
-    a: Las últimas ediciones tuvieron como sede el Suntec Singapore Convention & Exhibition Centre, en el distrito de Marina Centre. La web oficial de C3AFA indica la sede de cada edición.
-  - q: ¿Qué estación de MRT queda más cerca de Suntec para ir a AFA?
-    a: Tanto Promenade (líneas Circle y Downtown) como Esplanade (línea Circle) están comunicadas con Suntec City por pasos subterráneos. Desde City Hall se llega a pie por un trayecto cubierto que atraviesa el centro comercial CityLink Mall.
-  - q: ¿El pase de un día de AFA incluye los conciertos?
-    a: Por tradición, no. Los conciertos I Love Anisong tienen entradas propias, con sus propias categorías de asiento, independientes de los pases diarios para la exposición.
-  - q: ¿Cuánto tiempo suele pasar la gente en AFA?
-    a: La mayoría de los visitantes dedica una jornada completa a recorrer los pabellones. Muchos aficionados acérrimos y cosplayers acuden todo el fin de semana y suman además algún concierto nocturno.
+    a: Las ediciones más recientes tuvieron lugar en el Suntec Singapore Convention & Exhibition Centre, en Marina Centre. Se trata de un recinto de varias plantas situado dentro del complejo Suntec City.
+  - q: ¿Qué estación de MRT quedaba más cerca de Suntec durante AFA?
+    a: Tanto la estación de Promenade (líneas Circle y Downtown) como la de Esplanade (línea Circle) se comunican con Suntec City por pasos subterráneos. Desde la estación de City Hall se llega a pie por un trayecto cubierto que atraviesa el centro comercial CityLink Mall.
+  - q: ¿El pase de día de AFA incluía los conciertos?
+    a: Tradicionalmente, no. Los conciertos I Love Anisong tenían entradas propias, independientes de los pases de día para la exposición y con sus propias categorías de asiento.
+  - q: ¿Cuánto tiempo solía pasar el público en AFA?
+    a: La mayoría de los visitantes dedicaba un día entero a recorrer los pabellones de la exposición. Los aficionados más entregados y los cosplayers solían quedarse todo el fin de semana y sumar algún concierto nocturno.
 ---
 
 ## Un fin de semana de cosplay, merchandising y anisong
 
-Imagine un pabellón de congresos repleto de pelucas. Junto a las columnas posan cosplayers con armaduras de goma EVA, mientras los fotógrafos se arrodillan sobre la moqueta para encontrar el mejor ángulo. Hilera tras hilera, los estands ofrecen figuras, soportes de acrílico y artículos de tirada limitada de estudios y editoriales japonesas. Y en algún punto del recinto, un escenario principal encadena durante todo el día charlas con actores de doblaje y estrenos.
+Imagine un pabellón de convenciones repleto de pelucas. Junto a las columnas posan cosplayers con armaduras de espuma, mientras los fotógrafos se arrodillan sobre la moqueta. En hileras de expositores se venden figuras, soportes de acrílico y artículos de tirada limitada de estudios y editoriales japoneses. En algún punto del recinto, un escenario principal encadena durante todo el día charlas con actores de doblaje y estrenos.
 
-Así es Anime Festival Asia, conocido por sus siglas AFA y presentado bajo la marca C3AFA. Se trata de una de las mayores convenciones de anime y cultura pop del Sudeste Asiático. De toda la serie, la edición de Singapur es el evento central, y desde finales de la década de 2000 ocupa un fin de semana de la recta final del año en el calendario de la ciudad.
+Así es Anime Festival Asia, conocido casi siempre como AFA y presentado bajo la marca C3AFA. Figura entre las mayores convenciones de anime y cultura pop del Sudeste Asiático. La edición de Singapur es el evento central de la serie y, desde finales de la década de 2000, ocupa un fin de semana de final de año en el calendario de la ciudad.
 
-## Fechas y sede de la edición de 2026
+## Fechas y sede de la edición 2026
 
-La edición de 2026 ocupa un fin de semana de finales de noviembre. Tanto los días exactos como la sede y el programa completo los publica el organizador en la web oficial de C3AFA y en sus redes sociales.
+El festival de 2026 se anunció para un fin de semana de finales de noviembre. Constaba de un programa de exposición repartido entre ambos días y de conciertos nocturnos con entrada aparte.
 
-En ediciones anteriores, la sede habitual fue el Suntec Singapore Convention & Exhibition Centre, en el distrito de Marina Centre. Este recinto de varias plantas, con grandes pabellones diáfanos, forma parte del complejo Suntec City, junto a la Fuente de la Riqueza (Fountain of Wealth). En festivales pasados, una planta se reservó para los estands de la exposición y otra para las actividades de escenario y los conciertos.
+Las ediciones anteriores se celebraron en su mayoría en el Suntec Singapore Convention & Exhibition Centre, en el distrito de Marina Centre. Este recinto de varias plantas cuenta con amplios pabellones diáfanos y se encuentra dentro del complejo Suntec City, junto a la Fuente de la Riqueza (Fountain of Wealth). En festivales pasados, una planta se reservaba a los expositores y otra a las actividades de escenario y a los conciertos.
 
-## Pases, conciertos y qué incluye cada entrada
+## Pases, conciertos y qué incluía cada entrada
 
-Por lo general, AFA ha vendido dos tipos de entrada:
+Por lo general, AFA vendía dos tipos de entrada:
 
-- **Pases diarios para la exposición**: dan acceso a los pabellones de estands, al programa del escenario principal y a las zonas de cosplay. Se venden para un solo día o para todo el fin de semana.
-- **Entradas para los conciertos I Love Anisong**: corresponden a los conciertos nocturnos del festival, protagonizados por intérpretes japoneses de canciones de anime. Se venden aparte y con categorías de asiento asignado.
+- **Pases de día para la exposición**: daban acceso a los pabellones de expositores, al programa del escenario principal y a las zonas de cosplay. Podían comprarse para un solo día o para todo el fin de semana.
+- **Entradas para los conciertos I Love Anisong**: correspondían a los conciertos nocturnos del festival, protagonizados por intérpretes japoneses de canciones de anime. Se vendían por separado y con categorías de asiento asignadas.
 
-En algunas ediciones pasadas también hubo pases prémium que combinaban acceso prioritario o merchandising exclusivo. Los precios y las categorías varían de un año a otro y figuran en la página oficial de venta de entradas de cada edición. Como las apariciones de los invitados suelen estar ligadas a un día concreto, muchos aficionados eligen qué días acudir en función del calendario del escenario.
+En algunas ediciones también se ofrecieron pases prémium que incluían acceso prioritario o artículos exclusivos. Tanto los precios como las modalidades variaban de una edición a otra. Muchos aficionados elegían sus días en función del programa del escenario, ya que cada invitado solía aparecer en una jornada concreta.
 
 ## Cómo llegar a los pabellones de Marina Centre
 
-A finales de noviembre, Singapur está en plena temporada del monzón del noreste, cuando son frecuentes los fuertes aguaceros por la tarde. Por suerte, desde el MRT se puede llegar a los pabellones de Suntec sin salir al exterior.
+Finales de noviembre coincide en Singapur con el monzón del noreste, época de fuertes aguaceros por la tarde. A los pabellones de Suntec se puede llegar desde el MRT sin salir al exterior.
 
-- **Esplanade (línea Circle)**: un pasaje subterráneo atraviesa el CityLink Mall y desemboca directamente en Suntec City.
-- **Promenade (líneas Circle y Downtown)**: sus salidas conducen directamente a la planta sótano de Suntec City.
-- **City Hall (líneas North-South y East-West)**: el trayecto a pie por el CityLink Mall es más largo, pero va cubierto de principio a fin.
+- **Estación de Esplanade (línea Circle)**: un pasillo subterráneo que atraviesa CityLink Mall desemboca directamente en Suntec City.
+- **Estación de Promenade (líneas Circle y Downtown)**: sus salidas dan directamente al sótano de Suntec City.
+- **Estación de City Hall (líneas North-South y East-West)**: el trayecto a pie por CityLink Mall es más largo, aunque va cubierto en su totalidad.
 
-Los taxis y los vehículos de Grab dejan a los pasajeros en las zonas de acceso rodado de Suntec City. Aun así, cuando los pabellones se vacían al final de la jornada, la mayoría de los asistentes vuelve sin más en tren.
+Los taxis y los vehículos de Grab dejan a los pasajeros en los accesos para coches de Suntec City. Aun así, cuando los pabellones se vacían al final de la jornada, la mayoría de los asistentes vuelve sin más en tren.
 
-## Cosplay, colas y pagos en los estands
+## Cosplay, colas y pagos en los expositores
 
-AFA tiene su propio ritmo, y conviene conocer sus costumbres antes de entrar.
+AFA tiene su propio ritmo y sus propias costumbres.
 
-**Fotografiar a los cosplayers.** Los aficionados piden permiso antes de disparar y esperan a que el cosplayer adopte su pose. Está mal visto bloquear un pasillo para hacer una foto de grupo. Las sesiones más grandes suelen trasladarse a las zonas de cosplay habilitadas o a los espacios abiertos fuera de los pabellones.
+**Fotografiar a los cosplayers.** Los aficionados piden permiso antes de disparar y esperan a que el cosplayer adopte la pose. Bloquear un pasillo con una foto de grupo está mal visto. Las sesiones grandes suelen trasladarse a las zonas de cosplay habilitadas o a los espacios abiertos que rodean los pabellones.
 
-**Disfraces y accesorios.** En ediciones pasadas se publicaron normas sobre las armas de atrezo, sus tamaños y materiales, así como sobre el acceso a los vestuarios. Lo habitual es que los cosplayers lleguen con parte del disfraz puesto y terminen de prepararse en el recinto.
+**Disfraces y accesorios.** En ediciones anteriores se publicaron normas sobre armas de atrezo, tamaños y materiales, así como sobre el uso de los vestuarios. Los cosplayers suelen llegar con parte del disfraz puesto y terminan de arreglarse en el propio recinto.
 
-**Colas de merchandising.** Los artículos exclusivos más codiciados de los estands suelen agotarse, por lo que los coleccionistas más entregados van directos a esos puestos en cuanto se abren las puertas. Algunos estands han repartido números para la cola o han limitado las compras por persona.
+**Colas para el merchandising.** Los artículos exclusivos más codiciados de los expositores tienden a agotarse, de modo que los coleccionistas más entregados suelen dirigirse directamente a esos puestos en cuanto abren las puertas. Algunos expositores llegaron a repartir números para la cola o a limitar las compras por persona.
 
-**Pagos.** En todo Singapur es normal pagar con tarjeta o sin contacto, igual que con PayNow mediante código QR. Algunas mesas pequeñas de creadores en la zona de artistas prefieren a veces PayNow o efectivo, así que los asiduos llevan un poco de cada.
+**Formas de pago.** En todo Singapur es habitual pagar con tarjeta o sin contacto, y también mediante PayNow con código QR. Las mesas más pequeñas de creadores, en la zona de artistas, a veces prefieren PayNow o efectivo, por lo que los habituales llevan un poco de cada.
 
-**Firmas y sesiones de escenario.** Para conseguir una firma de los invitados ha solido hacer falta un derecho de acceso aparte, como un vale de compra o haber ganado un sorteo. El pase diario por sí solo no la garantiza.
+**Autógrafos y sesiones en el escenario.** Las firmas con los invitados han exigido a menudo un derecho de acceso aparte, como un vale de compra o haber resultado agraciado en un sorteo. El pase de día por sí solo no lo garantiza.
 
 ## Comer y pasear por los alrededores de Suntec
 
-Los puestos de comida de la convención se agotan enseguida, de modo que la mayoría de los asistentes come en los centros comerciales cercanos. Suntec City cuenta con un gran patio de comidas en el sótano y decenas de restaurantes en sus plantas inferiores. Encima de la estación de City Hall, el Raffles City ofrece todavía más opciones en su zona gastronómica.
+Los puestos de comida de la convención se quedan sin existencias enseguida, así que la mayoría de los asistentes come en los centros comerciales cercanos. Suntec City dispone de un gran patio de comidas en el sótano y de decenas de restaurantes en sus plantas inferiores. Raffles City, situado sobre la estación de City Hall, ofrece más opciones en su espacio gastronómico.
 
-Para tomarse un respiro de los pabellones, basta con caminar diez minutos hacia el sur hasta Esplanade – Theatres on the Bay y el paseo marítimo de Marina Bay. A una sola parada por la línea Downtown quedan Bugis Junction y las tiendas de Bugis Street, adonde muchos cosplayers se dirigen disfrazados al terminar la jornada.
+Para tomarse un respiro, a diez minutos a pie hacia el sur se encuentran el Esplanade – Theatres on the Bay y el paseo marítimo de Marina Bay. Bugis Junction y las tiendas de Bugis Street quedan a una sola parada por la línea Downtown, y es habitual que los cosplayers acudan allí disfrazados al terminar la jornada.
 
-Durante los fines de semana de AFA hay mucho movimiento en toda la zona de Marina Centre. Los hoteles a los que se llega a pie desde Suntec suelen llenarse de aficionados llegados de fuera, muchos de ellos de Malasia, Indonesia y Filipinas. Quienes se alojan más lejos suelen elegir un lugar en la línea Circle o en la Downtown para llegar sin transbordos.
+Los fines de semana de AFA hay mucho movimiento en toda la zona de Marina Centre. Los hoteles a los que se puede ir andando desde Suntec suelen llenarse de aficionados llegados de fuera, muchos de ellos de Malasia, Indonesia y Filipinas. Quienes se alojan más lejos acostumbran a elegir un lugar en las líneas Circle o Downtown para llegar sin transbordos.

@@ -1,87 +1,87 @@
 ---
 lang: es
 slug: guadalajara-maraton-internacional-guadalajara
-srcHash: '0078cb3c386c'
-title: 'Maratón Internacional Guadalajara: fechas, inscripción y sede (Guadalajara)'
-description: El Maratón Internacional Guadalajara de 2026 es el domingo 29 de noviembre de 2026. En las calles de Guadalajara (Jalisco) corren fondistas internacionales junto a los clubes locales.
-quickAnswer: La fecha del Maratón Internacional Guadalajara de 2026 es el domingo 29 de noviembre de 2026. El recorrido pasa por las calles de Guadalajara (Jalisco), y en él compiten fondistas internacionales junto a los clubes locales. La inscripción, el mapa del recorrido y la hora de salida dependen de los canales oficiales del organizador. Al amanecer, el aire es fresco y seco, y la ciudad está a unos 1500 metros de altitud. Ambos factores influyen en el ritmo que eligen los corredores.
+srcHash: '5e22e14e23c1'
+title: 'Maratón Internacional Guadalajara: fechas, entradas y sede (Guadalajara)'
+description: La fecha anunciada para el Maratón Internacional Guadalajara era el domingo 29 de noviembre de 2026, en las calles de Guadalajara (Jalisco), a unos 1,500 metros de altitud.
+quickAnswer: La fecha anunciada para el Maratón Internacional Guadalajara era el domingo 29 de noviembre de 2026. El recorrido iba por las calles de Guadalajara (Jalisco) y reunía a fondistas internacionales con los clubes locales. La inscripción, el mapa del recorrido y la hora de salida corrían a cargo de la organización. La ciudad se encuentra a unos 1,500 metros de altitud y, a finales de noviembre, sus amaneceres suelen ser frescos y secos, algo que condiciona el ritmo de cualquier corredor.
 faq:
   - q: ¿Cuándo es el Maratón Internacional Guadalajara 2026?
-    a: La fecha de esta edición es el domingo 29 de noviembre de 2026, en Guadalajara (Jalisco). La hora de salida, el mapa del recorrido y la inscripción se gestionan a través de los canales oficiales del organizador.
-  - q: ¿Influye la altitud de Guadalajara en los tiempos del maratón?
-    a: Algo influye. La ciudad está a unos 1500 metros de altitud, de modo que el aire contiene un poco menos de oxígeno que al nivel del mar. Quienes llegan de la costa suelen empezar con más prudencia, y muchos pasan unos días en la ciudad antes de la carrera para aclimatarse.
-  - q: ¿Qué tiempo hace el día de la carrera?
-    a: A finales de noviembre, Guadalajara está en plena temporada seca. Las mañanas suelen ser frescas y despejadas, pero en cuanto sale el sol la temperatura sube con rapidez. Por eso la salida es a primera hora de la mañana.
+    a: Estaba fijado para el domingo 29 de noviembre de 2026, en Guadalajara (Jalisco). La organización se encargaba de la hora de salida, del mapa del recorrido y de la inscripción.
+  - q: ¿Influye la altitud de Guadalajara en las marcas del maratón?
+    a: En cierta medida. La ciudad está a unos 1,500 metros, de modo que el aire contiene algo menos de oxígeno que al nivel del mar. Quienes vienen de la costa suelen salir con más prudencia, y muchos pasan unos días en la ciudad antes de la carrera para aclimatarse.
+  - q: ¿Qué tiempo hace durante la carrera?
+    a: A finales de noviembre, Guadalajara está en plena temporada seca. Las mañanas suelen ser frescas y despejadas, pero en cuanto sale el sol la temperatura sube con rapidez; por eso los maratones de la ciudad arrancan a primera hora.
   - q: ¿Cómo se llega a Guadalajara y cómo moverse el día de la carrera?
-    a: Los visitantes internacionales llegan en avión al Aeropuerto Internacional de Guadalajara (GDL). Por carretera, el trayecto hasta el centro suele durar entre 30–45 minutos. La mañana de la carrera las calles están cerradas al tráfico, así que caminar o usar el tren ligero Mi Tren y la línea de autobús Mi Macro Calzada resulta más fiable que tomar un taxi.
-  - q: ¿Qué se puede hacer en los alrededores después del maratón?
-    a: El Centro Histórico se recorre a pie y reúne la Catedral, el Teatro Degollado y el Hospicio Cabañas. En Tlaquepaque abundan las artesanías, y en El Parián hay mariachis. Los campos de agave de Tequila dan para una excursión de un día. En cuanto a la comida, merece la pena probar una torta ahogada, la birria o un tejuino bien frío.
+    a: Los visitantes extranjeros llegan en avión al Aeropuerto Internacional de Guadalajara (GDL), que suele quedar a 30–45 minutos del centro por carretera. Las mañanas de maratón hay calles cerradas, así que caminar, el tren ligero Mi Tren o la línea de autobús Mi Macro Calzada resultan más fiables que el taxi.
+  - q: ¿Qué se puede hacer cerca después del maratón?
+    a: El Centro Histórico se recorre a pie y reúne la Catedral, el Teatro Degollado y el Hospicio Cabañas. Tlaquepaque es célebre por su artesanía y por los mariachis de El Parián, y los campos de agave de Tequila son una excursión de un día muy popular. Entre los platillos locales destacan la torta ahogada, la birria y el tejuino bien frío.
 ---
 
 ## Un domingo de finales de noviembre
 
-La fecha de la carrera es el 29 de noviembre de 2026. Ese día es domingo, y durante toda la mañana la ciudad cede sus calles a los corredores.
+La carrera estaba fijada para el domingo 29 de noviembre de 2026, y durante esa mañana las calles de la ciudad quedaban reservadas para los corredores.
 
-Guadalajara es la segunda zona metropolitana más grande de México. Su maratón reúne a fondistas internacionales y a los clubes de corredores de Jalisco. Imagine amplias avenidas sin tráfico y las carpas de los clubes junto a las vallas. En las esquinas esperan familias con carteles hechos en casa. La mañana del maratón, las calles tienen una calma que no se ve ningún otro día.
+Guadalajara es la segunda zona metropolitana más grande de México, y el maratón se concibió para reunir a fondistas internacionales con los clubes de atletismo de Jalisco. Aquí, una mañana de maratón suele significar grandes avenidas sin tráfico, carpas de los clubes junto a las vallas y familias apostadas en las esquinas con carteles hechos a mano. Ningún otro día reina en las calles un silencio semejante.
 
-La inscripción, el mapa oficial del recorrido, la hora de salida y la entrega de paquetes dependen de los canales oficiales del organizador. Esta guía no repite esos datos, porque le corresponden al organizador.
+La inscripción, el mapa oficial del recorrido, la hora de salida y la entrega de paquetes corrían a cargo de la organización.
 
-## Correr a 1500 metros
+## Correr a 1,500 metros
 
-Guadalajara se encuentra a unos 1500 metros sobre el nivel del mar. Quien la visita por primera vez apenas nota la altitud al pasear, pero a lo largo de 42 kilómetros sí pasa factura.
+Guadalajara se asienta a unos 1,500 metros sobre el nivel del mar. Paseando por la ciudad, la mayoría de quienes la visitan por primera vez no notan la altitud, pero a lo largo de 42 kilómetros sí pasa factura.
 
-A esa altura, cada respiración aporta un poco menos de oxígeno que en la costa. Los corredores que vienen del nivel del mar suelen salir por debajo de su ritmo objetivo y reservan fuerzas para la segunda mitad. Muchos visitantes, además, pasan unos días en la ciudad antes de la carrera para que el cuerpo tenga tiempo de adaptarse.
+A esa altura, cada respiración aporta algo menos de oxígeno que en la costa. Por eso, quienes llegan desde el nivel del mar suelen salir por debajo de su ritmo objetivo y guardan fuerzas para la segunda mitad. Muchos corredores de fuera también pasan unos días en la ciudad antes de competir para que el cuerpo tenga tiempo de adaptarse.
 
-A finales de noviembre ya ha llegado la temporada seca. Las lluvias del verano han terminado, las mañanas son frescas y el cielo suele estar despejado. En cuanto sale el sol, el calor llega deprisa. El sol del altiplano pega fuerte aunque el aire parezca templado. Por esa razón, aquí los maratones salen hacia el amanecer, igual que en casi todo México.
+Finales de noviembre corresponde a la temporada seca. Las lluvias del verano ya han terminado, las mañanas son frescas y el cielo suele estar despejado. En cuanto sale el sol, el calor aprieta rápido, y el sol del altiplano pega fuerte aunque el aire parezca templado. Esa es la razón por la que aquí, como en casi todo México, los maratones arrancan hacia el amanecer.
 
 ## Dónde suelen alojarse los corredores
 
-El barrio donde se duerme determina cómo transcurre la mañana de la carrera. Con las calles cerradas, nada importa tanto como poder llegar a pie a la salida.
+El barrio donde se duerme marca la mañana de la carrera. Con las calles cerradas, nada importa tanto como poder llegar caminando a la salida.
 
-- **Centro Histórico**: hoteles en torno a la Catedral y la Plaza de Armas. En el extremo oriental de la Plaza Tapatía se alza el Hospicio Cabañas. Es una zona de grandes edificios de cantera y numerosas calles peatonales, muy tranquila a primera hora del domingo.
-- **Colonia Americana y Lafayette**: calles arboladas con cafés y casonas antiguas, cerca de la avenida Chapultepec. Es una base muy apreciada por quienes quieren tener restaurantes a pocos pasos.
-- **Providencia**: al noroeste del centro se extiende esta zona residencial más tranquila. Hay hoteles más grandes y supermercados donde abastecerse antes de la carrera.
+- **Centro Histórico**: hoteles en torno a la Catedral y la Plaza de Armas; el Hospicio Cabañas cierra por el este la Plaza Tapatía. Grandes edificios de cantera, abundantes calles peatonales y mucha calma un domingo temprano.
+- **Colonia Americana y Lafayette**: calles arboladas con cafés y casonas antiguas, cerca de la Avenida Chapultepec. Es una base muy apreciada por quienes quieren tener restaurantes a pocos pasos.
+- **Providencia**: zona residencial más tranquila, al noroeste del centro, con hoteles de mayor tamaño y supermercados donde abastecerse antes de la carrera.
 
-Muchos corredores visitantes prefieren un hotel cercano a la línea de salida para no depender del coche.
+Muchos corredores de fuera prefieren un hotel desde el que se pueda ir andando a la línea de salida antes que depender del coche.
 
 ## Cómo moverse la mañana de la carrera
 
-Los cierres de calles lo cambian todo. Los taxis y los servicios de transporte por aplicación van lentos o, sencillamente, no llegan hasta las vallas. En Guadalajara operan tanto Uber como DiDi.
+Con las calles cerradas, todo cambia. Los taxis y los servicios de transporte por aplicación (en Guadalajara funcionan tanto Uber como DiDi) avanzan con lentitud o directamente no llegan hasta las vallas.
 
-El tren ligero de la ciudad, Mi Tren, cuenta con tres líneas que cruzan el área metropolitana. Por la Calzada Independencia circula la línea de autobús de tránsito rápido Mi Macro Calzada. Mientras las calles están cerradas, ambos sistemas resultan muy prácticos para que el público se desplace entre distintos puntos del recorrido.
+El tren ligero de la ciudad, Mi Tren, cuenta con tres líneas que atraviesan el área metropolitana. Por la Calzada Independencia circula además la línea de autobús de tránsito rápido Mi Macro Calzada. Ambos resultan prácticos para que el público se desplace entre distintos puntos del recorrido mientras las calles de superficie permanecen cerradas.
 
-Los corredores internacionales llegan en avión al Aeropuerto Internacional de Guadalajara (GDL), situado al sureste de la ciudad. Según el tráfico, el trayecto en coche hasta el centro suele llevar entre 30–45 minutos. La mayoría de los visitantes hace ese traslado el viernes o el sábado, y así la mañana de la carrera transcurre sin complicaciones.
+Los corredores internacionales llegan en avión al Aeropuerto Internacional de Guadalajara (GDL). Está al sureste de la ciudad y el trayecto en coche hasta el centro suele durar 30–45 minutos, según el tráfico. La mayoría de los corredores de fuera hacen ese traslado el viernes o el sábado, y así la mañana de la carrera resulta más sencilla.
 
-## Animar desde la acera
+## Animar desde la banqueta
 
-Aquí el público anima a pleno pulmón y de forma muy personal. Si el nombre del corredor aparece en el dorsal, la gente lo grita. Desde cada esquina se oyen el «¡Vamos!» y el «¡Échale ganas!», que viene a significar «dalo todo».
+Aquí el público anima a pleno pulmón y de forma muy personal. Si el nombre del corredor aparece impreso en el dorsal, la gente lo grita, y desde todas las esquinas se oyen «¡Vamos!» y «¡Échale ganas!».
 
-Algunas costumbres útiles:
+Algunas costumbres locales:
 
-- **Llevar pesos en monedas y billetes pequeños.** Los puestos callejeros, los carritos de tamales y los vendedores de jugos del recorrido rara vez aceptan tarjeta. Para cambiar un billete grande, lo más sencillo es acudir a una tienda OXXO.
-- **Quedarse detrás de las vallas.** Los voluntarios y la policía vigilan los cruces, y el público solo pasa donde los auxiliares de la organización lo indican.
-- **Elegir uno o dos puntos para animar, no cinco.** Con las calles cerradas, ir de un tramo del recorrido a otro lleva más tiempo de lo previsto. Por eso las familias suelen quedarse en un punto intermedio y en la meta.
-- **Llevar algo con un nombre escrito.** Los carteles hechos a mano forman parte de la tradición, y los corredores sí los leen.
+- **Pesos en monedas y billetes pequeños.** Los puestos callejeros, los carritos de tamales y los vendedores de jugos a lo largo del recorrido rara vez aceptan tarjeta, y las tiendas OXXO son el lugar más cómodo para cambiar un billete grande.
+- **Quedarse detrás de las vallas.** Voluntarios y policías vigilan los cruces, y el público solo pasa donde los jueces de carrera le dan paso.
+- **Uno o dos puntos para animar, no cinco.** Con las calles cerradas, ir de un tramo del recorrido a otro lleva más tiempo del que parece, así que las familias suelen elegir un punto a mitad de carrera y la meta.
+- **Algo con un nombre escrito.** Los carteles hechos a mano forman parte de la cultura local, y los corredores sí los leen.
 
-En los restaurantes con servicio de mesa, los tapatíos suelen dejar entre un 10–15 por ciento de propina. A menudo la dejan en efectivo aunque hayan pagado la cuenta con tarjeta. Para pedirla basta con decir «la cuenta, por favor»: los meseros no la traen hasta que se les solicita.
+En los restaurantes con servicio de mesa, los tapatíos suelen dejar alrededor de un 10–15 por ciento de propina, a menudo en efectivo, aunque hayan pagado la cuenta con tarjeta. Para pedirla basta decir «la cuenta, por favor»; los meseros no la traen hasta que se les solicita.
 
 ## Torta ahogada en la meta
 
-En Guadalajara, la comida de recuperación tiene nombre propio. La **torta ahogada** es el emblema de la ciudad. Se prepara con un birote crujiente relleno de carnitas de cerdo que va literalmente «ahogado» en salsa de tomate. Encima se añade al gusto una salsa picantísima de chile de árbol. Es una torta que mancha y sabe salada, justo lo que pide un corredor exhausto.
+En Guadalajara, la comida de recuperación tiene nombre propio. La **torta ahogada** es el emblema de la ciudad: un birote crujiente relleno de carnitas de cerdo y bañado en salsa de tomate, al que se añade al gusto una salsa de chile de árbol que pica de verdad. Se come con las manos manchadas, es salada y es justo lo que pide un corredor que lo ha dado todo.
 
-Otros platos locales que conviene conocer por su nombre:
+Otros platillos locales que conviene conocer por su nombre:
 
-- **Birria**: carne de chivo o de res guisada con chiles. Se sirve en un plato hondo con su propio caldo y es un clásico del domingo en Jalisco.
-- **Carne en su jugo**: este invento tapatío consiste en carne de res cocida a fuego lento en su propio jugo, con tocino y frijoles.
-- **Tejuino**: bebida fría de maíz ligeramente fermentado. Se sirve con limón, sal y nieve de limón, y la venden en carritos callejeros. Después de una carrera larga, se bebe de un trago.
-- **Jericalla**: postre originario de Guadalajara, una especie de flan horneado.
+- **Birria**: carne de chivo o de res guisada con chiles y servida en un tazón con su propio caldo. Un clásico de los domingos en Jalisco.
+- **Carne en su jugo**: res cocida a fuego lento en su propio jugo con tocino y frijoles, una invención tapatía.
+- **Tejuino**: bebida fría de maíz ligeramente fermentado que se sirve con limón, sal y nieve de limón. Lo venden en carritos callejeros y, después de una carrera larga, se bebe de un trago.
+- **Jericalla**: postre de natilla horneada originario de Guadalajara.
 
-Los puestos de tortas ahogadas y las birrierías abren casi siempre de la mañana a la tarde. Ese horario le viene de maravilla a un público que terminó de correr antes de la hora de comer.
+Los puestos de torta ahogada y las birrierías abren casi siempre de la mañana a primera hora de la tarde, un horario que encaja bien con los corredores que terminan antes de comer.
 
-## Para alargar el fin de semana
+## Un fin de semana largo
 
-Después del domingo, las piernas agradecen un día tranquilo, y la ciudad lo pone fácil. El Centro Histórico es llano y se recorre a pie. Allí se encuentran la Catedral de dos torres y el Teatro Degollado. También está el Hospicio Cabañas, con los murales de José Clemente Orozco, declarado Patrimonio de la Humanidad por la UNESCO.
+Después de un maratón en domingo, las piernas cansadas piden un día tranquilo, y la ciudad lo pone fácil. El Centro Histórico es llano y se recorre a pie: allí están la Catedral de torres gemelas, el Teatro Degollado y el Hospicio Cabañas, con los murales de José Clemente Orozco y declarado Patrimonio de la Humanidad por la UNESCO.
 
-Al sureste del centro, San Pedro Tlaquepaque tiene calles peatonales llenas de tiendas de cerámica y vidrio. Allí está también El Parián, la gran plaza donde tocan los mariachis. En la vecina Tonalá destaca su mercado de artesanías.
+Al sureste del centro, San Pedro Tlaquepaque ofrece calles peatonales llenas de tiendas de cerámica y vidrio, además de El Parián, la gran plaza donde tocan los mariachis. En la vecina Tonalá destaca su mercado de artesanías.
 
-Si hay tiempo para una excursión de un día, el pueblo de Tequila queda a una hora o algo más por carretera, en dirección noroeste. Lo rodean campos de agave azul, también declarados Patrimonio de la Humanidad por la UNESCO. Esa hora se pasa sentado en un coche o en un autobús turístico, algo que unas piernas cansadas no van a lamentar.
+Para una excursión de un día, el pueblo de Tequila queda a una hora o algo más por carretera, en dirección noroeste. Lo rodean campos de agave azul que también son Patrimonio de la Humanidad de la UNESCO. Esa hora se pasa sentado en un coche o en un autobús turístico, algo que las piernas cansadas agradecen.

@@ -1,70 +1,70 @@
 ---
 lang: es
 slug: london-leenalchi-world-tour-uk-london-bristol-leeds-manchester
-srcHash: '08b1158152ff'
-title: 'Leenalchi World Tour UK (Londres, Bristol, Leeds, Mánchester): fechas, entradas y recinto (Londres)'
-description: La banda surcoreana de pansori-pop Leenalchi lleva su gira por el Reino Unido a Londres y a otras tres ciudades británicas entre el 26 y el 29 de noviembre de 2026.
-quickAnswer: Con la Leenalchi World Tour UK (Londres, Bristol, Leeds, Mánchester), la banda surcoreana de pansori-pop visita Londres y otras tres ciudades británicas entre el 26 y el 29 de noviembre de 2026. En su web oficial, el organizador de la gira publica el recinto de Londres, la fecha de cada ciudad y los enlaces de venta de entradas. Sobre dos bajos y una batería suenan las voces de la antigua narración cantada coreana, y al público se le invita a responder a gritos.
+srcHash: 'e4f59b272706'
+title: 'Gira mundial de Leenalchi por el Reino Unido (Londres, Bristol, Leeds, Mánchester): fechas, entradas y recinto (Londres)'
+description: 'Las fechas anunciadas para la gira británica de Leenalchi eran del 26 al 29 de noviembre de 2026. La banda surcoreana de pansori-pop tenía cuatro ciudades del Reino Unido en su calendario: Londres, Bristol, Leeds y Mánchester.'
+quickAnswer: Las fechas anunciadas para la gira mundial de Leenalchi por el Reino Unido (Londres, Bristol, Leeds, Mánchester) eran del 26 al 29 de noviembre de 2026. Además de Londres, el calendario llevaba a esta banda surcoreana de pansori-pop a otras tres ciudades británicas. En un concierto de Leenalchi, las voces de la antigua narración cantada coreana se combinan con dos bajos y una batería, y se anima al público a responder a gritos.
 faq:
-  - q: ¿Cuáles son las fechas de la Leenalchi World Tour UK?
-    a: Las fechas de la gira por el Reino Unido son del 26 al 29 de noviembre de 2026, con paradas en Londres, Bristol, Leeds y Mánchester. La web oficial del organizador indica la noche exacta de cada ciudad.
-  - q: ¿Dónde es el concierto de Londres?
-    a: El organizador publica el recinto de Londres en su web oficial, junto con las fechas y los enlaces de venta de entradas. Los datos verificados de esta guía abarcan las ciudades y las fechas, pero no el nombre de la sala, por lo que esta página no menciona ningún recinto.
+  - q: ¿Cuándo era la gira mundial de Leenalchi por el Reino Unido?
+    a: Las fechas anunciadas eran del 26 al 29 de noviembre de 2026, con paradas en Londres, Bristol, Leeds y Mánchester.
+  - q: ¿Dónde se celebraba el concierto de Londres?
+    a: La fecha londinense era una de las cuatro paradas británicas entre el 26 y el 29 de noviembre de 2026. Las bandas de este nicho suelen tocar en salas de tamaño medio y no en grandes recintos, así que incluso desde el fondo se distinguen normalmente las expresiones de los cantantes.
   - q: ¿Hace falta entender coreano para disfrutarlo?
-    a: No. Los cantantes de pansori interpretan a cada personaje con la voz y los gestos, y el ritmo del bajo y la batería sostiene las canciones. Además, la banda suele enseñar al público desde el escenario los gritos tradicionales, como «Eolssigu!».
-  - q: ¿Tocan «Tiger Is Coming»?
-    a: Es la canción que más conocen los seguidores internacionales, gracias a los vídeos «Feel the Rhythm of Korea» que la Organización de Turismo de Corea lanzó en 2020, y no suele faltar en los conciertos de la banda. Esta guía no dispone del repertorio de las fechas británicas.
-  - q: ¿Qué se puede hacer cerca antes o después del concierto de Londres?
-    a: Muchos asistentes cenan en los restaurantes coreanos de Soho y Tottenham Court Road, o pasan el día en New Malden, el barrio coreano del suroeste de Londres, antes de ir al concierto.
+    a: No. Los cantantes de pansori interpretan a cada personaje con la voz y los gestos, y el ritmo del bajo y la batería sostiene las canciones. Desde el escenario, la banda suele enseñar al público los gritos tradicionales, como «¡Eolssigu!».
+  - q: ¿Tocarían «Tiger Is Coming»?
+    a: Es la canción que más conocen los seguidores internacionales gracias a los vídeos «Feel the Rhythm of Korea» que la Organización de Turismo de Corea lanzó en 2020, y nunca falta en los directos de la banda.
+  - q: ¿Qué había para hacer en los alrededores antes o después del concierto de Londres?
+    a: Antes del concierto, muchos asistentes solían comer en los restaurantes coreanos de la zona de Soho y Tottenham Court Road, o pasaban el día en New Malden, el barrio coreano del suroeste de Londres.
 ---
 
-Imagine un escenario sin una sola guitarra. Hay dos bajos, una batería y una hilera de cantantes que parecen recién salidos de una sala de narradores de la época Joseon. Así es un concierto de Leenalchi. Las fechas de su gira por el Reino Unido son del **26 al 29 de noviembre de 2026**, con paradas en Londres, Bristol, Leeds y Mánchester.
+Imagine un escenario sin una sola guitarra: solo dos bajos, una batería y una fila de cantantes que parecen recién salidos de una sala de narración de la época Joseon. Así es un concierto de Leenalchi. Las fechas anunciadas para su paso por el Reino Unido eran **del 26 al 29 de noviembre de 2026**, con paradas en Londres, Bristol, Leeds y Mánchester.
 
-## Un sonido que no se parece a nada
+## El sonido que le espera
 
-Leenalchi toma el pansori y lo monta sobre un ritmo bailable. El pansori es la narración cantada de Corea, una tradición con siglos de historia, y la banda no se limita a tomar prestados algunos elementos: construye todo su sonido a partir de ella. Sus cantantes emplean ese timbre áspero, forzado y quebrado a propósito que se adquiere con la formación en pansori. Por debajo, las líneas de bajo son limpias y repetitivas, muy cercanas a la música de baile.
+Leenalchi coloca el pansori sobre un ritmo bailable. Este arte coreano de narración cantada tiene siglos de historia, y la banda no se limita a tomar prestados algunos elementos, sino que construye sobre él. Sus cantantes emplean el timbre áspero, tenso y deliberadamente quebrado que se adquiere con la formación en pansori. Por debajo, las líneas de bajo son limpias y repetitivas, muy cercanas a la música de baile.
 
-El nombre del grupo rinde homenaje a Lee Nal-chi, célebre cantante de pansori de finales de la época Joseon. Buena parte de su repertorio más conocido procede del *Sugungga*, el «Canto del Palacio Submarino», una historia cómica en la que una tortuga engaña a un conejo para llevarlo ante el Rey Dragón. Para seguir el drama no hace falta saber coreano, ya que los cantantes de pansori interpretan a cada personaje con la voz y con los gestos.
+El nombre del grupo rinde homenaje a Lee Nal-chi, célebre cantante de pansori de finales de la era Joseon. Buena parte de su repertorio más conocido procede del *Sugungga*, la «Canción del Palacio Submarino», un relato cómico en el que una tortuga engaña a un conejo para que visite al Rey Dragón. No hace falta saber coreano para seguir la historia, ya que los cantantes de pansori dan vida a cada personaje con la voz y los gestos.
 
 ## El origen de «Tiger Is Coming»
 
-La mayor parte del público británico descubrió a la banda gracias a una sola canción. «Tiger Is Coming» (*Beom Naeryeo-onda*) fue la banda sonora de los vídeos «Feel the Rhythm of Korea» que la Organización de Turismo de Corea lanzó en 2020. En ellos, la compañía Ambiguous Dance Company bailaba por Seúl, Busan y otras ciudades con un vestuario que mezclaba el hanbok y la ropa urbana.
+La mayor parte del público británico descubrió a la banda gracias a una sola canción. «Tiger Is Coming» (*Beom Naeryeo-onda*) fue la banda sonora de los vídeos «Feel the Rhythm of Korea» que la Organización de Turismo de Corea publicó en 2020. En ellos, la Ambiguous Dance Company bailaba por las calles de Seúl, Busan y otras ciudades con un vestuario que fusionaba el hanbok y la ropa urbana.
 
-Aquellos vídeos se hicieron virales en todo el mundo y el tema acabó convirtiéndose en la carta de presentación del grupo. En directo, la banda no lo despacha como un guiño rápido a su éxito, sino que lo convierte en una pieza escénica completa. Quienes acuden por esa canción suelen marcharse conociendo otras tres o cuatro.
+Los vídeos se hicieron virales en todo el mundo y el tema se convirtió en la carta de presentación del grupo. En directo, la banda no lo despacha como un guiño rápido a su éxito, sino que lo convierte en una actuación completa. Quienes acuden por esa canción suelen marcharse conociendo otras tres o cuatro.
 
 ## Cuatro ciudades en cuatro días
 
-Se trata de una gira muy apretada, con cuatro ciudades británicas concentradas entre el 26 y el 29 de noviembre de 2026. El orden de las paradas y la noche exacta de cada ciudad corresponden al organizador. Esta página se centra en la etapa de Londres.
+La gira estaba prevista como un recorrido intenso por cuatro ciudades británicas entre el 26 y el 29 de noviembre de 2026.
 
-En la práctica, el recorrido implica lo siguiente:
+El itinerario abarcaba:
 
-- **Londres** es la parada más grande y la que con más probabilidad atrae a los coreanos residentes en todo el sureste de Inglaterra.
-- **Bristol, Leeds y Mánchester** permiten a los seguidores del suroeste y del norte del país ver el concierto sin desplazarse a la capital.
-- **A finales de noviembre**, la gira coincide con la época oscura y lluviosa del Reino Unido, cuando anochece hacia las 4pm. Un guardarropa y una prenda impermeable importan más que en verano.
+- **Londres**, la ciudad más grande del recorrido y lugar de residencia de coreanos expatriados de todo el sureste de Inglaterra.
+- **Bristol, Leeds y Mánchester**, que ofrecían a los seguidores del suroeste (West Country) y del norte una fecha sin necesidad de viajar a la capital.
+- **Finales de noviembre**, la época oscura y lluviosa del Reino Unido, cuando el sol se pone hacia las 4 de la tarde. En los conciertos de esas semanas lo habitual son los abrigos de invierno y la ropa impermeable.
 
-## Responder a gritos: así se comporta el público del pansori
+## Responder a gritos: cómo se comporta el público del pansori
 
-En una actuación tradicional de pansori, guardar silencio no es lo educado. Los oyentes lanzan *chuimsae*, breves gritos de ánimo dirigidos al cantante cada vez que un verso da en el clavo o una nota se sostiene. Los más habituales son:
+En una representación tradicional de pansori, guardar silencio no es lo más educado. Los oyentes lanzan *chuimsae*, breves gritos de ánimo dirigidos al cantante cuando un verso da en el blanco o una nota se sostiene. Los más habituales son:
 
-- **«Eolssigu!»**: un alegre «¡eso es!»
-- **«Jota!»**: «¡bien!»
-- **«Jalhanda!»**: «¡muy bien hecho!»
-- **«Eolsseeong!»**: una ovación prolongada tras un pasaje importante
+- **«¡Eolssigu!»**: un alegre «¡así se hace!»
+- **«¡Jota!»**: «¡bien!»
+- **«¡Jalhanda!»**: «¡muy bien hecho!»
+- **«¡Eolsseeong!»**: una ovación prolongada tras un pasaje intenso
 
-Los cantantes suelen enseñarlos desde el escenario. Los asistentes coreanos tienden a llevar la voz cantante, y el público británico por lo general se suma enseguida. Cuando llega «Tiger Is Coming», buena parte de la sala ya se está moviendo, y muchos seguidores imitan el baile suelto y saltarín de los vídeos turísticos.
+Los cantantes suelen enseñarlos desde el escenario. Los espectadores coreanos de la sala acostumbran a tomar la iniciativa, y el público británico suele captarlo enseguida. Cuando llega «Tiger Is Coming», buena parte de la sala ya se está moviendo, y muchos seguidores imitan el baile suelto y saltarín de los vídeos turísticos.
 
-Ninguna otra canción hace que se levanten tantos móviles. Por lo demás, estos conciertos se disfrutan más mirando que grabando, porque la mitad de la historia se cuenta en los rostros de los cantantes.
+Es la canción en la que más móviles se levantan. Por lo demás, estos conciertos se disfrutan más mirando que grabando, porque la mitad de la historia se cuenta en los rostros de los cantantes.
 
 ## Aprovechar la noche en Londres
 
-Londres cuenta con una gran comunidad coreana, y eso influye en lo que hace la gente antes y después del concierto. Si el recinto está en el centro, la parada natural previa es la zona de restaurantes coreanos de Soho y Tottenham Court Road. Allí hay mesas con parrilla incorporada para la barbacoa, bibimbap servido en cuencos de piedra caliente y pollo frito acompañado de cerveza.
+Londres cuenta con una gran comunidad coreana, y eso influye en lo que se hace antes y después de un concierto. Para los recintos céntricos, la parada natural antes del espectáculo era el conjunto de restaurantes coreanos de Soho y Tottenham Court Road, con parrillas de barbacoa integradas en las mesas, bibimbap servido en cuencos de piedra caliente y pollo frito acompañado de cerveza.
 
-New Malden, en el suroeste de Londres, es el barrio coreano más conocido de la ciudad, con tiendas de alimentación, panaderías y restaurantes a lo largo de su calle principal (High Street). Los seguidores que llegan desde fuera de Londres suelen organizar una visita diurna al barrio antes del concierto de la noche.
+En el suroeste de la ciudad se encuentra New Malden, el barrio coreano más conocido de Londres, con tiendas de alimentación, panaderías y restaurantes a lo largo de High Street. Muchos seguidores que llegaban de fuera de Londres organizaban allí una visita diurna antes del concierto de la noche.
 
-Seguir a la banda por más de una ciudad es viable gracias a las conexiones ferroviarias. Hay trenes de London Euston a Manchester Piccadilly, de King's Cross a Leeds y de Paddington a Bristol Temple Meads.
+Las ciudades de la gira están bien comunicadas por tren: desde la estación londinense de Euston salen trenes hacia Manchester Piccadilly; desde King's Cross, hacia Leeds, y desde Paddington, hacia Bristol Temple Meads.
 
 ## Entradas y recinto de Londres
 
-En su web oficial, el organizador publica las fechas, el recinto de cada ciudad y los enlaces de venta de entradas. Ese listado es la referencia para saber en qué sala de Londres actúa la banda y en qué noche del periodo del 26 al 29 de noviembre.
+El concierto londinense era una de las cuatro fechas británicas comprendidas entre el 26 y el 29 de noviembre.
 
-Las bandas de este nicho suelen tocar en salas de tamaño medio, no en grandes estadios. Incluso desde el fondo de la sala se suelen distinguir bien las expresiones de los cantantes.
+Las bandas de este nicho suelen actuar en salas de tamaño medio y no en grandes recintos, de modo que incluso desde el fondo se distinguen normalmente las expresiones de los cantantes.
