@@ -13,16 +13,6 @@ eventPerformer:
   name: 82MAJOR
   kind: group
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/20260913_82MAJOR.jpg/3840px-20260913_82MAJOR.jpg
-  credit: 'Photo: Striker9498 / Wikimedia Commons (CC0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:20260913_82MAJOR.jpg
-  focus:
-    x: 48
-    'y': 77
-    top: 73
-    bottom: 80
 gallery: []
 tags:
   - san antonio

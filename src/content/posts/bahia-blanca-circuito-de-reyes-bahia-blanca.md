@@ -9,14 +9,6 @@ eventStartDate: '2027-01-05'
 eventEndDate: '2027-01-05'
 eventRecurring: true
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Circuito_de_Madrid_Jarama_-_RACE%2C_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a%2C_Spain.jpg/3840px-Circuito_de_Madrid_Jarama_-_RACE%2C_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a%2C_Spain.jpg
-  credit: 'Photo: CARLOS TEIXIDOR CADENAS / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Circuito_de_Madrid_Jarama_-_RACE,_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a,_Spain.jpg
-  focus:
-    x: 55
-    'y': 50
 gallery: []
 tags:
   - bahía blanca

@@ -2315,9 +2315,9 @@
  },
  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Circuito_de_Madrid_Jarama_-_RACE%2C_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a%2C_Spain.jpg/3840px-Circuito_de_Madrid_Jarama_-_RACE%2C_o_%22Circuito_del_Jarama%22._Comunidad_de_Madrid._Espa%C3%B1a%2C_Spain.jpg": {
   "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Aerial view of racing circuit track, matches event type",
-  "at": "2026-11-29T20:57:21.532Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"circuito\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T08:24:31.506Z"
  },
  "bali-badung-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Badung_Market.jpg/3840px-Badung_Market.jpg": {
   "slug": "bali-badung-market",
@@ -6220,9 +6220,9 @@
  },
  "buenos-aires-ironman-70-3-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/d/db/Bart_Aernouts_Ironman_70.3_Austria_2012.jpg": {
   "slug": "buenos-aires-ironman-70-3-buenos-aires",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Triathlete racing with bib, plausible Ironman 70.3 event photo",
-  "at": "2026-11-29T20:57:15.374Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"ironman\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T08:24:31.650Z"
  },
  "buenos-aires-jardin-botanico-carlos-thays\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays_Buenos_Aires.jpg/3840px-Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays_Buenos_Aires.jpg": {
   "slug": "buenos-aires-jardin-botanico-carlos-thays",
@@ -25811,9 +25811,9 @@
  },
  "monterrey-maraton-powerade-monterrey\u0001https://upload.wikimedia.org/wikipedia/commons/0/06/35._PZU_Maraton_Warszawski_%2C_29._September_2013_DSC_2500.JPG": {
   "slug": "monterrey-maraton-powerade-monterrey",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Powerade-branded marathon event with runners, race scene",
-  "at": "2026-11-29T20:55:14.207Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"maraton\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T08:24:31.803Z"
  },
  "monterrey-mercado-juarez\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Mercado_Ju%C3%A1rez_de_Monterrey_-_2.jpg/3840px-Mercado_Ju%C3%A1rez_de_Monterrey_-_2.jpg": {
   "slug": "monterrey-mercado-juarez",
@@ -30429,9 +30429,9 @@
  },
  "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/6/6e/Get_Wikified_01.jpg": {
   "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Stage performance with group, plausibly SexBomb-related even",
-  "at": "2026-11-29T21:20:23.997Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T08:24:31.959Z"
  },
  "pasay-get-get-aw-the-sexbomb-concert-rawnd\u0001https://upload.wikimedia.org/wikipedia/commons/8/80/Get_Wikified_09.jpg": {
   "slug": "pasay-get-get-aw-the-sexbomb-concert-rawnd",
@@ -33066,9 +33066,9 @@
  },
  "san-antonio-82major-82club-out-of-control-tour-san-antonio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/20260913_82MAJOR.jpg/3840px-20260913_82MAJOR.jpg": {
   "slug": "san-antonio-82major-82club-out-of-control-tour-san-antonio",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Shows band performing live, valid performer photo.",
-  "at": "2026-11-29T20:50:59.164Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"82major\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T08:24:32.102Z"
  },
  "san-diego-balboa-park\u0001https://upload.wikimedia.org/wikipedia/commons/b/b8/Balboa_Park_Botanical_Building_01.jpg": {
   "slug": "san-diego-balboa-park",
@@ -37992,9 +37992,9 @@
  },
  "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/5/5d/Rocky_Athas.jpg": {
   "slug": "taguig-rocky-fake-it-concert-manila",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Musician with red guitar, plausibly the event's performer",
-  "at": "2026-11-29T21:21:25.420Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"rocky\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T08:24:32.247Z"
  },
  "taguig-rocky-fake-it-concert-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/360%C2%B0_aerial_panorama_from_Rocky_Hill.jpg/3840px-360%C2%B0_aerial_panorama_from_Rocky_Hill.jpg": {
   "slug": "taguig-rocky-fake-it-concert-manila",

@@ -9,14 +9,6 @@ eventStartDate: '2026-12-13'
 eventEndDate: '2026-12-13'
 eventRecurring: true
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/0/06/35._PZU_Maraton_Warszawski_%2C_29._September_2013_DSC_2500.JPG
-  credit: 'Photo: Wistula / Wikimedia Commons (CC BY-SA 3.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:35._PZU_Maraton_Warszawski_,_29._September_2013_DSC_2500.JPG
-  focus:
-    x: 50
-    'y': 50
 gallery: []
 tags:
   - monterrey
