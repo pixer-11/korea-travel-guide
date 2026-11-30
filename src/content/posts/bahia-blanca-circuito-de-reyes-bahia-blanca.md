@@ -26,16 +26,6 @@ faq:
     a: Monte Hermoso, about 100 km east, is the region's classic summer beach. Sierra de la Ventana and Parque Provincial Ernesto Tornquist, a little over 100 km north, offer hill hikes. In the city, the Museo del Puerto in Ingeniero White covers the port's history.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Circuito_de_Albacete_durante_un_entrenamiento.jpg
-  credit: 'Photo: escapadarural.com / Wikimedia Commons (CC BY 2.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Circuito_de_Albacete_durante_un_entrenamiento.jpg
-  focus:
-    x: 40
-    'y': 49
-    top: 46
-    bottom: 51
 ---
 
 ## A race timed to the night before the Kings

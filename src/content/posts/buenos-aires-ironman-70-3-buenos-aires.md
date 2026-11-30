@@ -29,14 +29,6 @@ faq:
     a: December is early summer in Buenos Aires, so expect warm, humid days. The heat usually builds through the middle of the day, which makes the run the toughest leg.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg/1920px-IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg
-  credit: 'Photo: Romanvysansky / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg
-  focus:
-    x: 50
-    'y': 55
 ---
 
 ## A half-distance race in early summer

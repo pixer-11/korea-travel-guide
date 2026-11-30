@@ -2315,9 +2315,9 @@
  },
  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Circuito_de_Albacete_durante_un_entrenamiento.jpg": {
   "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Motorcycle racer at racing circuit venue.",
-  "at": "2026-11-30T19:36:27.934Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"circuito\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T20:44:43.393Z"
  },
  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Tribuna_recta_Circuito_del_Jarama.jpg": {
   "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
@@ -6250,9 +6250,9 @@
  },
  "buenos-aires-ironman-70-3-buenos-aires\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg/1920px-IRONMAN_70.3_Hradec_Kralove_2024_4_c%C3%ADlov%C3%A1_rovinka.jpg": {
   "slug": "buenos-aires-ironman-70-3-buenos-aires",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Ironman 70.3 event setup with timing display, Buenos Aires v",
-  "at": "2026-11-30T19:36:38.324Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"ironman\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-11-30T20:44:43.536Z"
  },
  "buenos-aires-jardin-botanico-carlos-thays\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays_Buenos_Aires.jpg/3840px-Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays_Buenos_Aires.jpg": {
   "slug": "buenos-aires-jardin-botanico-carlos-thays",
