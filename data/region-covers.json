@@ -1,9 +1,4 @@
 {
-  "Arlington": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Rosslyn_Skyline_July_2023.jpg/1280px-Rosslyn_Skyline_July_2023.jpg",
-    "credit": "Photo: Cornflower123 (CC0)",
-    "source": "File:Rosslyn Skyline July 2023.jpg"
-  },
   "Bocaue": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/0027jfBarangays_Taal_Tambubong_Batia_Bocaue_Bulacan_Fields_Roadsfvf_08.jpg/1280px-0027jfBarangays_Taal_Tambubong_Batia_Bocaue_Bulacan_Fields_Roadsfvf_08.jpg",
     "credit": "Photo: Judgefloro (CC0)",
@@ -463,5 +458,10 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/171Pateros_Taguig_City_Landmarks_Heritage_39.jpg/1280px-171Pateros_Taguig_City_Landmarks_Heritage_39.jpg",
     "credit": "Photo: Judgefloro (CC0)",
     "source": "File:171Pateros Taguig City Landmarks Heritage 39.jpg"
+  },
+  "Arlington": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg/1280px-Arlington_June_2020_4_%28AT%26T_Stadium%29.jpg",
+    "credit": "Photo: Michael Barera (CC BY-SA 4.0)",
+    "source": "File:Arlington June 2020 4 (AT&T Stadium).jpg"
   }
 }

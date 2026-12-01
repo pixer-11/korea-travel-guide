@@ -77,6 +77,15 @@ async function genEnglish(region, country, pre = null) {
   return parseEnglish(msg);
 }
 
+// What the hub's guides are about, so a name several places share is written
+// about the right one: Arlington's hub (one guide: BTS at AT&T Stadium, Texas)
+// was introduced as Arlington, Virginia — the Pentagon and the Potomac (12-01).
+const anchorsOf = new Map(); // region -> ["title (venue)", ...]
+const anchorLine = (region) => {
+  const a = (anchorsOf.get(region) || []).slice(0, 4);
+  return a.length ? `This hub's guides are about: ${a.join('; ')}. Several places can share the name ${region} — describe the one these guides are in. Use them only to tell which place it is: the intro is about the place itself and must stay true for years, so do not mention these guides, events or dates. ` : '';
+};
+
 function englishParams(region, country) {
   return {
     model: MODEL, ...thinkingOff(MODEL),
@@ -88,6 +97,7 @@ function englishParams(region, country) {
       content:
         `${HOUSE_STYLE}\n\n` +
         `Write the intro fact-box for the travel hub page of ${region}, ${country}. ` +
+        anchorLine(region) +
         `Use web search to VERIFY transport facts (main airport code / rail line / typical access route). ` +
         `Accuracy rules — this site's #1 rule is factual accuracy: name airports/stations ONLY if verified; ` +
         `durations approximate with "~"; NEVER invent schedules, prices, or specific bus numbers; ` +
@@ -207,6 +217,10 @@ async function main() {
       // blocks these at the gate; this guard covers pre-existing posts.
       if (/^(multiple|various|several|nationwide|citywide|tba|tbd|unknown)\b/i.test(String(data.region).trim())) continue;
       regions.set(data.region, data.country ?? 'South Korea');
+      const venue = typeof data.eventVenue === 'string' && data.eventVenue.trim() ? ` (${data.eventVenue.trim()})` : '';
+      // The description names the place ("set for AT&T Stadium in Arlington, Texas"); a title often does not.
+      const about = String(data.description || data.title || '').replace(/\s+/g, ' ').slice(0, 160);
+      if (about) { const l = anchorsOf.get(data.region) || []; l.push(`${about}${venue}`); anchorsOf.set(data.region, l); }
     } catch {}
   }
 

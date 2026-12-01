@@ -4525,33 +4525,6 @@
       "days": "游览核心景点安排2-3天即可——用一天时间在德岛市内感受阿波舞文化并游览眉山,再抽空前往鸣门漩涡一日游；若想深入山区探访祖谷溪谷,则建议将行程延长至4-5天。"
     }
   },
-  "Arlington": {
-    "en": {
-      "blurb": "Just across the Potomac from Washington, D.C., Arlington, Virginia blends a dense skyline of urban neighborhoods like Rosslyn, Clarendon, and Crystal City with two of the nation's most solemn landmarks — Arlington National Cemetery and the Pentagon. It's less a single destination than a convenient, walkable base from which to explore the capital while returning each night to leafy residential streets and a lively restaurant scene.",
-      "getting": "Ronald Reagan Washington National Airport (DCA) sits directly in Arlington, minutes from Crystal City, and connects to the Washington Metro's Blue and Yellow lines, while the Metro's Orange and Silver lines run through Rosslyn and Pentagon City, linking the county to downtown D.C. and the wider region; taxis, rideshares, and airport shuttles are also widely available for hotel transfers.",
-      "days": "Plan on ~2-3 days to cover Arlington's core sights — the cemetery, the Pentagon area, and a neighborhood or two — though many visitors use it as a multi-day base for day trips into Washington, D.C. itself."
-    },
-    "ko": {
-      "blurb": "워싱턴 D.C.와 포토맥 강을 사이에 두고 마주한 버지니아주 알링턴은 로슬린, 클래런던, 크리스털 시티 같은 밀집된 도심 지역과 함께 미국에서 가장 엄숙한 두 랜드마크, 즉 알링턴 국립묘지와 펜타곤을 품고 있습니다. 하나의 단일한 목적지라기보다는 낮에는 수도 워싱턴 D.C.를 둘러보고 밤에는 나무 우거진 주택가와 활기찬 레스토랑 거리로 돌아올 수 있는, 걷기 편한 편리한 베이스캠프에 가깝습니다.",
-      "getting": "로널드 레이건 워싱턴 내셔널 공항(DCA)은 알링턴 안에 위치해 있으며 크리스털 시티에서 차로 몇 분 거리이고, 워싱턴 메트로의 블루라인과 옐로우라인과 연결됩니다. 또한 메트로의 오렌지라인과 실버라인은 로슬린과 펜타곤 시티를 지나며 알링턴 카운티를 워싱턴 D.C. 시내 및 주변 지역과 이어줍니다. 택시, 차량 공유 서비스, 공항 셔틀도 호텔 이동 시 어렵지 않게 이용할 수 있습니다.",
-      "days": "묘지, 펜타곤 지역, 그리고 한두 개의 동네를 둘러보려면 대략 2~3일 정도를 계획하는 것이 좋습니다. 다만 많은 여행객들이 워싱턴 D.C. 본토로의 당일치기 여행을 위한 며칠간의 베이스캠프로 이곳을 활용하기도 합니다."
-    },
-    "ja": {
-      "blurb": "ワシントンD.C.とポトマック川を挟んで向かい合うバージニア州アーリントンには、ロスリン、クラレンドン、クリスタルシティといった密集した都会的なエリアが広がる一方、全米屈指の厳粛な史跡であるアーリントン国立墓地とペンタゴンも位置しています。ここは単なる観光地というよりも、昼間は首都ワシントンD.C.を歩いて探索し、夜には緑豊かな住宅街や活気あるレストラン街へ戻ってくることができる、便利で歩きやすい拠点と言えるでしょう。",
-      "getting": "ロナルド・レーガン・ワシントン・ナショナル空港（DCA）はアーリントン内にあり、クリスタルシティからわずか数分。ワシントン・メトロのブルーラインとイエローラインに接続しています。また、メトロのオレンジラインとシルバーラインはロスリンとペンタゴン・シティを通り、アーリントン郡をワシントンD.C.中心部やその周辺地域と結んでいます。タクシーやライドシェア、空港シャトルも充実しており、ホテルへの移動も簡単です。",
-      "days": "墓地、ペンタゴン周辺、そしていくつかのエリアを巡るには2〜3日ほど見ておくとよいでしょう。ただし、多くの旅行者はここを拠点にして、数日かけてワシントンD.C.中心部へ日帰り旅行するスタイルで利用しています。"
-    },
-    "es": {
-      "blurb": "Justo al otro lado del río Potomac desde Washington, D.C., Arlington, Virginia combina el denso perfil urbano de barrios como Rosslyn, Clarendon y Crystal City con dos de los lugares más solemnes del país: el Cementerio Nacional de Arlington y el Pentágono. Más que un destino en sí mismo, es una base cómoda y fácil de recorrer a pie desde la cual explorar la capital, para luego volver cada noche a sus tranquilas calles residenciales bordeadas de árboles y su animada escena gastronómica.",
-      "getting": "El Aeropuerto Nacional Ronald Reagan de Washington (DCA) se encuentra justo en Arlington, a pocos minutos de Crystal City, y conecta con las líneas Azul y Amarilla del Metro de Washington, mientras que las líneas Naranja y Plateada del Metro pasan por Rosslyn y Pentagon City, uniendo el condado con el centro de D.C. y la región circundante; también hay taxis, servicios de transporte privado y traslados en furgoneta desde el aeropuerto disponibles para llegar al hotel.",
-      "days": "Calcula entre 2 y 3 días para recorrer los principales atractivos de Arlington —el cementerio, la zona del Pentágono y uno o dos barrios—, aunque muchos visitantes lo usan como base durante varios días para hacer excursiones de un día a la propia Washington, D.C."
-    },
-    "zh": {
-      "blurb": "弗吉尼亚州阿灵顿(Arlington)就在波托马克河对岸,与华盛顿特区隔河相望。这里既有罗斯林(Rosslyn)、克拉伦登(Clarendon)、水晶城(Crystal City)等高楼林立的都市街区,又坐落着阿灵顿国家公墓和五角大楼这两处全美最庄严肃穆的地标。与其说阿灵顿是一个独立的旅游目的地,不如说它是探索首都的理想落脚点——白天步行即可穿梭于各大景点之间,夜晚则可回到绿树成荫的居民区,享受热闹的餐饮生活。",
-      "getting": "罗纳德·里根华盛顿国家机场(DCA)就坐落在阿灵顿境内,距水晶城仅几分钟车程,并与华盛顿地铁蓝线和黄线相连;此外,地铁橙线和银线贯穿罗斯林和五角大楼城(Pentagon City),将阿灵顿县与华盛顿特区市中心及周边地区紧密相连。出租车、网约车和机场班车服务也十分便利,可轻松往返酒店。",
-      "days": "建议安排2-3天时间游览阿灵顿的核心景点——国家公墓、五角大楼周边以及一两个特色街区。不过,许多游客会将阿灵顿作为多日落脚地,以此为基地前往华盛顿特区进行一日游。"
-    }
-  },
   "George Town": {
     "en": {
       "blurb": "George Town is Penang's historic capital, a UNESCO World Heritage-listed port city where centuries of Malay, Chinese, Indian, and British colonial influence collide in rows of pastel shophouses, ornate clan temples, and vivid street art. It's also Malaysia's unofficial food capital, famed for hawker classics like char kway teow and asam laksa served from stalls that spill onto its narrow, atmospheric lanes.",
@@ -17679,6 +17652,33 @@
       "blurb": "坦迪尔坐落于布宜诺斯艾利斯省的腹地，一片花岗岩丘陵从潘帕斯草原上拔地而起——在阿根廷这片一马平川的农牧之地，这样的景致实属罕见，也正因如此，早在一个多世纪前，这里就成了颇受欢迎的山地度假胜地。小镇最为人津津乐道的，是那块如今已不复存在的\"摇摆石\"（Piedra Movediza）：一块重达300吨的巨石，曾在悬崖边摇摇欲坠地矗立了数代人的光阴，直到1912年轰然坠落。而今，吸引着首都游客纷纷前来度周末的，则是这里的奶酪、萨拉米香肠和精酿啤酒。",
       "getting": "坦迪尔有一座小型本地机场（TDL），但并无定期商业客运航班，因此几乎所有游客都是从布宜诺斯艾利斯的雷蒂罗（Retiro）长途客运站乘坐长途巴士前来，车程约5小时，抵达坦迪尔客运总站（Terminal de Ómnibus de Tandil）；此外，沿226号公路（Route 226）自驾也是常见的选择。",
       "days": "建议安排2到3天：这样的时间足够漫步小镇老城区，前往\"摇摆石\"遗址和埃尔森蒂内拉山（Cerro El Centinela）观景台游览，还能深入丘陵地带徒步，或品尝一场农庄奶酪之旅。"
+    }
+  },
+  "Arlington": {
+    "en": {
+      "blurb": "Arlington, Texas sits squarely between Dallas and Fort Worth, a city built around big attractions rather than a traditional downtown, home to the Texas Rangers' ballpark, the Dallas Cowboys' stadium, Six Flags Over Texas and the University of Texas at Arlington. It's one of the largest cities in the United States with no public rail system of its own, so its sprawling entertainment district is best known as a drive-to destination within the wider Dallas-Fort Worth metroplex.",
+      "getting": "Most travellers fly into Dallas Fort Worth International Airport (DFW), then continue by road, as Arlington has no direct DART or TEXRail station at the principal visitor districts, and a rail-based trip requires an onward connection. The closest rail link is the Trinity Railway Express's CentrePort/DFW Airport station, from which the nearest station to Arlington is about 10 minutes from the Entertainment District by car, rideshare or local shuttle.",
+      "days": "Allow ~2-4 days to cover Arlington's main entertainment district and ballpark and stadium precinct at a comfortable pace, with extra time if combining it with nearby Dallas or Fort Worth."
+    },
+    "ko": {
+      "blurb": "텍사스주 알링턴은 댈러스와 포트워스 사이, 그야말로 중간 지점에 자리한 도시다. 전통적인 다운타운을 중심으로 발전한 다른 도시들과 달리, 이곳은 대형 명소들을 중심으로 형성된 곳으로, 텍사스 레인저스의 홈구장과 댈러스 카우보이스의 경기장, 식스 플래그스 오버 텍사스, 그리고 텍사스대학교 알링턴 캠퍼스가 모여 있다. 알링턴은 자체 대중 철도망이 없는 미국 내 최대 규모의 도시 중 하나로, 광범위하게 펼쳐진 엔터테인먼트 지구는 댈러스-포트워스 대도시권 안에서도 자동차로 이동해야 하는 목적지로 잘 알려져 있다.",
+      "getting": "대부분의 여행객은 댈러스 포트워스 국제공항(DFW)으로 입국한 뒤 육로로 이동한다. 알링턴의 주요 방문 지구에는 DART나 TEXRail이 직접 연결되지 않기 때문에, 철도를 이용할 경우 반드시 추가 환승이 필요하다. 가장 가까운 철도 연결편은 트리니티 레일웨이 익스프레스(Trinity Railway Express)의 센터포트/DFW 공항역(CentrePort/DFW Airport station)이며, 이 역에서 알링턴 엔터테인먼트 지구까지는 차량, 라이드셰어 또는 지역 셔틀로 약 10분 거리다.",
+      "days": "알링턴의 주요 엔터테인먼트 지구와 야구장·경기장 일대를 여유 있게 둘러보려면 약 2~4일 정도를 잡는 것이 좋다. 인근의 댈러스나 포트워스까지 함께 둘러볼 계획이라면 일정을 좀 더 넉넉히 잡는 것을 추천한다."
+    },
+    "ja": {
+      "blurb": "テキサス州アーリントンは、ダラスとフォートワースのちょうど中間に位置する街で、昔ながらのダウンタウンを中心に発展したのではなく、大型アトラクションを核に発展してきました。テキサス・レンジャーズの本拠地球場、ダラス・カウボーイズのスタジアム、シックス・フラッグス・オーバー・テキサス、そしてテキサス大学アーリントン校などが集まっています。アメリカ国内でも有数の規模を誇りながら独自の公共鉄道網を持たない都市のひとつで、広大なエンターテインメント地区はダラス・フォートワース都市圏の中でも「車で訪れる」観光地として知られています。",
+      "getting": "多くの旅行者はダラス・フォートワース国際空港(DFW)を利用し、そこから先は車で移動します。アーリントンの主要な観光エリアにはDARTやTEXRailの駅が直接乗り入れておらず、鉄道だけで行こうとすると乗り換えが必要になるためです。最寄りの鉄道駅はトリニティ・レイルウェイ・エクスプレス(Trinity Railway Express)のCentrePort/DFW Airport駅で、そこからエンターテインメント地区までは車やライドシェア、ローカルシャトルで約10分です。",
+      "days": "アーリントンのメインとなるエンターテインメント地区や球場・スタジアム周辺をゆったり巡るなら、2~4日ほど見ておくとよいでしょう。近隣のダラスやフォートワースと組み合わせて観光する場合は、さらに日数を加えるのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Arlington, Texas, se encuentra justo a medio camino entre Dallas y Fort Worth, una ciudad construida en torno a grandes atracciones en lugar de un centro urbano tradicional, sede del estadio de los Texas Rangers, el estadio de los Dallas Cowboys, Six Flags Over Texas y la Universidad de Texas en Arlington. Es una de las ciudades más grandes de Estados Unidos sin sistema propio de transporte ferroviario público, por lo que su extenso distrito de entretenimiento es conocido sobre todo como un destino al que se llega en auto dentro del área metropolitana más amplia de Dallas-Fort Worth.",
+      "getting": "La mayoría de los viajeros llegan en avión al Aeropuerto Internacional de Dallas Fort Worth (DFW) y continúan por carretera, ya que Arlington no cuenta con una estación directa de DART o TEXRail en sus principales zonas de interés turístico, por lo que un viaje en tren requiere una conexión adicional. El enlace ferroviario más cercano es la estación CentrePort/DFW Airport de la Trinity Railway Express, desde donde la estación más próxima a Arlington queda a unos 10 minutos del Distrito de Entretenimiento en auto, servicio de transporte compartido o transporte local.",
+      "days": "Se recomienda reservar entre 2 y 4 días para recorrer con calma el principal distrito de entretenimiento de Arlington y la zona de los estadios, sumando tiempo adicional si se combina la visita con las cercanas Dallas o Fort Worth."
+    },
+    "zh": {
+      "blurb": "德克萨斯州的阿灵顿恰好位于达拉斯和沃斯堡之间,是一座以大型景点而非传统市中心为核心的城市。这里坐拥德州游骑兵队的棒球场、达拉斯牛仔队的橄榄球场、德州六旗乐园以及德克萨斯大学阿灵顿分校。作为美国没有自有公共轻轨系统的大城市之一,阿灵顿广阔的娱乐区更适合自驾前往,是整个达拉斯-沃斯堡都会区内一处驱车可达的热门目的地。",
+      "getting": "大多数游客会先飞抵达拉斯沃斯堡国际机场(DFW),再转乘陆路前往,因为阿灵顿的主要旅游区并没有直达的DART或TEXRail车站,乘坐轻轨出行还需换乘衔接。距离最近的轨道交通是Trinity Railway Express的CentrePort/DFW机场站,从该站到阿灵顿娱乐区,再乘汽车、网约车或当地接驳车约需10分钟车程。",
+      "days": "想要以轻松的节奏游览阿灵顿的主要娱乐区以及棒球场、橄榄球场一带,建议预留约2到4天时间;如果打算顺道游览邻近的达拉斯或沃斯堡,则需额外安排时间。"
     }
   }
 }

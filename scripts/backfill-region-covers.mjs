@@ -30,7 +30,9 @@ const OK_LICENSE = /cc[\s-]by|cc0|\bpd\b|public domain/i;
 // region -> [search terms]. Country in the query keeps "George Town" from
 // matching the wrong continent.
 const TARGETS = {
-  'Arlington': ['Arlington Virginia skyline', 'Arlington County Virginia'],
+  // 12-01: the hub's only guide is BTS at AT&T Stadium — Arlington, TEXAS. These
+  // terms said Virginia, so the tile showed the Rosslyn skyline over a Texas show.
+  'Arlington': ['AT&T Stadium Arlington Texas', 'Arlington Texas Entertainment District', 'Arlington Texas city hall'],
   // 2026-11-13: 두 지역의 유일한 대표사진이 사진 검수에서 빠졌다(페르가나=다른 도시의 동상, 불로뉴비양쿠르=4:1 띠).
   // 랜드마크 먼저 — 도시명 단독 검색은 인물 사진과 박물관 새알 표본을 물어왔다(비전이 걸렀다).
   'Boulogne-Billancourt': ['La Seine Musicale Boulogne-Billancourt', 'Hôtel de ville de Boulogne-Billancourt', 'Boulogne-Billancourt Seine'],
