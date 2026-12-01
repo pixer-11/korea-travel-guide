@@ -29,8 +29,8 @@ place:
   address: >-
     Prasopsook Rd, Tambon Wiang, Amphoe Mueang Chiang Rai, Chang Wat Chiang Rai
     57000, Thailand
-  rating: 4.7
-  userRatingsTotal: 865
+  rating: 4.8
+  userRatingsTotal: 942
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=7152487516828136578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -106,12 +106,12 @@ faq:
       or short tuk-tuk distance, making this a natural lunch stop on an Old City
       sightseeing route.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go
 
-Khao soi is the dish most associated with northern Thailand, and Chiang Rai, quieter and less touristed than Chiang Mai, has its own well-loved versions of it. Khao Soi Restaurant, tucked onto Prasopsook Road in the Wiang subdistrict (Chiang Rai's old town core), has built a strong local and traveler following: a 4.7 rating across more than 800 reviews is a rare consensus for a single-dish specialist.
+Khao soi is the dish most associated with northern Thailand, and Chiang Rai, quieter and less touristed than Chiang Mai, has its own well-loved versions of it. Khao Soi Restaurant, tucked onto Prasopsook Road in the Wiang subdistrict (Chiang Rai's old town core), has built a strong local and traveler following: a 4.8 rating across more than 800 reviews is a rare consensus for a single-dish specialist.
 
 It's the kind of place locals recommend without hesitation, and it sits firmly in the budget price bracket, meaning a full, satisfying bowl typically costs less than a coffee back home.
 

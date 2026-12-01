@@ -18,7 +18,7 @@ place:
   name: Navy Pier
   address: '600 E Grand Ave, Chicago, IL 60611, USA'
   rating: 4.6
-  userRatingsTotal: 88691
+  userRatingsTotal: 89751
   googleMapsUrl: >-
     https://maps.google.com/?cid=15036634696136565980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

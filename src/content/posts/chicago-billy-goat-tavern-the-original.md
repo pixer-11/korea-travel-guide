@@ -3,7 +3,7 @@ title: 'Billy Goat Tavern (The Original): Where to Eat in Chicago'
 description: >-
   Head to the original Billy Goat Tavern below Michigan Avenue on a weekday
   morning between 7am and 10am, when the grill is just firing up and the famous
-  underground room is nearly empty. 4.5★ (6,121 reviews) — what visitors say,
+  underground room is nearly empty. 4.5★ (6,327 reviews) — what visitors say,
   hours, and tips.
 country: United States
 region: Chicago
@@ -28,7 +28,7 @@ place:
   name: Billy Goat Tavern (The Original)
   address: 'Lower 430 North, N Michigan Ave, Chicago, IL 60611, USA'
   rating: 4.5
-  userRatingsTotal: 6121
+  userRatingsTotal: 6327
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=9623985935237188403&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -108,7 +108,7 @@ faq:
       turn over fast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 You find it almost by accident. Walking along North Michigan Avenue near the river, you spot a small, easy-to-miss stairwell sign pointing down into the lower level of the street, the famous "Lower Wacker" tier of Chicago's double-decked roads. Descend, and the light changes: fluorescent tubes instead of daylight, exposed pipes overhead, the low rumble of traffic passing on the level above. This is Billy Goat Tavern, the original location, tucked into Lower 430 North Michigan Avenue since the 1960s, and it looks like it hasn't redecorated since.

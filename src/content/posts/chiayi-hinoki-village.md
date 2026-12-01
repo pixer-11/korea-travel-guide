@@ -3,7 +3,7 @@ title: 'Hinoki Village: Chiayi Travel Guide (4.3★)'
 description: >-
   Hinoki Village is a cluster of nearly 30 restored Japanese-era wooden
   dormitories in Chiayi City, open daily 10am–6pm, and best explored between
-  10am and noon on weekdays before tour groups arrive. 4.3★ (40,614 reviews) —
+  10am and noon on weekdays before tour groups arrive. 4.3★ (41,086 reviews) —
   what visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
@@ -26,9 +26,11 @@ gallery:
 place:
   id: ChIJOb09b8uVbjQRigoLMNW9rpE
   name: Hinoki Village
-  address: 'No. 370號, Gonghe Rd, Linsen Village, East District, Chiayi City, Taiwan 600'
+  address: >-
+    No. 3號, Lane 356, Gonghe Rd, Linsen Village, East District, Chiayi City,
+    Taiwan 600
   rating: 4.3
-  userRatingsTotal: 40614
+  userRatingsTotal: 41086
   googleMapsUrl: >-
     https://maps.google.com/?cid=10497536504778918538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +92,7 @@ faq:
       history.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 You smell Hinoki Village before you fully see it. Warm cypress oil drifts off the raised wooden porches, a scent that clings to the whole East District block once used to house forestry officials during Japanese rule.
 

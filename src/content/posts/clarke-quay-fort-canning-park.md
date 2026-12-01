@@ -3,7 +3,7 @@ title: 'Fort Canning Park: Clarke Quay Travel Guide (4.6★)'
 description: >-
   Fort Canning Park in Clarke Quay is a 24-hour hilltop green space in central
   Singapore, a short walk from the Clarke Quay riverside and Fort Canning MRT
-  station. 4.6★ (12,006 reviews) — what visitors say, hours, and tips.
+  station. 4.6★ (12,163 reviews) — what visitors say, hours, and tips.
 country: Singapore
 region: Clarke Quay
 category: attraction
@@ -26,9 +26,9 @@ heroImage:
 place:
   id: ChIJVSYjJKIZ2jERpRFinATD52s
   name: Fort Canning Park
-  address: Singapore
+  address: Singapore 179620
   rating: 4.6
-  userRatingsTotal: 12006
+  userRatingsTotal: 12163
   googleMapsUrl: >-
     https://maps.google.com/?cid=7775397706249408933&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ quickAnswer: >-
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 Fort Canning Park sits on a low hill right above Clarke Quay, and you feel the change the moment you leave the riverside bars behind. The traffic noise drops away, the air cools under rain trees, and gravel paths replace pavement. It's one of the few spots in this part of Singapore where colonial history, ancient royal legend, and pure green space overlap on a single hillside.
 

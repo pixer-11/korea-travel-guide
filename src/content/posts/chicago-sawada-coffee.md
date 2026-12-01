@@ -21,7 +21,7 @@ place:
   name: Sawada Coffee
   address: '112 N Green St, Chicago, IL 60607, USA'
   rating: 4.6
-  userRatingsTotal: 2233
+  userRatingsTotal: 2279
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=9648987599800477502&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -85,7 +85,7 @@ faq:
       seating suited to lingering, though it can get tight during the busy
       midday weekend window.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

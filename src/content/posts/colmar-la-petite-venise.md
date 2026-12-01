@@ -2,7 +2,7 @@
 title: 'La Petite Venise: Colmar Travel Guide (4.7★)'
 description: >-
   La Petite Venise is the canal-laced quarter of old Colmar, best seen on foot
-  along Quai de la Poissonnerie and by flat-bottomed boat tour. 4.7★ (57,271
+  along Quai de la Poissonnerie and by flat-bottomed boat tour. 4.7★ (58,465
   reviews) — what visitors say, hours, and tips.
 country: France
 region: Colmar
@@ -27,7 +27,7 @@ place:
   name: La Petite Venise
   address: 'Quai de la Poissonnerie, 68000 Colmar, France'
   rating: 4.7
-  userRatingsTotal: 57271
+  userRatingsTotal: 58465
   googleMapsUrl: >-
     https://maps.google.com/?cid=16670084317676015637&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       the covered market (Marché Couvert) are all within a 10-15 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

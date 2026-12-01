@@ -22,7 +22,7 @@ place:
   name: Malayan Settlement
   address: '3 River Valley Rd, Blk B, #1-03, Singapore 179021'
   rating: 4.8
-  userRatingsTotal: 1334
+  userRatingsTotal: 1366
   googleMapsUrl: >-
     https://maps.google.com/?cid=5793566879495373092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -52,7 +52,7 @@ place:
       - 20
       - 21
     venueId: ven_416c5a69486d6d4b48454a52456a325a555046584935634a496843
-  priceLevel: 2
+  priceLevel: 3
   phone: +65 9009 7345
   openingHours:
     - 'Monday: 11:00 AM – 11:00 PM'
@@ -100,7 +100,7 @@ faq:
       are all within a 5-10 minute walk, making it easy to combine with an
       evening riverside stroll.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

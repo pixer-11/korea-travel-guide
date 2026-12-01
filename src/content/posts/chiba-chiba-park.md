@@ -14,7 +14,7 @@ place:
   name: Chiba Park
   address: '3 Chome-1-1 Benten, Chuo Ward, Chiba, 260-0045, Japan'
   rating: 4.1
-  userRatingsTotal: 3344
+  userRatingsTotal: 3406
   googleMapsUrl: >-
     https://maps.google.com/?cid=207317505159274581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,12 +65,14 @@ faq:
       short trip away, making them easy to combine with a park visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Watauchi-ike_of_Chiba_Park_20110412a.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/b/b7/Watauchi-ike_of_Chiba_Park_20110412a.jpg
   credit: 'Photo: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Watauchi-ike_of_Chiba_Park_20110412a.jpg
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Watauchi-ike_of_Chiba_Park_20110412a.jpg
   focus:
     x: 50
     'y': 40

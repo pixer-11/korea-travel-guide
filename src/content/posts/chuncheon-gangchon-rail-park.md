@@ -21,8 +21,8 @@ place:
   id: ChIJ8bG2yNLlYjUR6hyziKi0MK0
   name: Gangchon Rail Park
   address: '1383 Gimyujeong-ro, Sindong-myeon, Chuncheon, Gangwon-do, South Korea'
-  rating: 4.4
-  userRatingsTotal: 7014
+  rating: 4.5
+  userRatingsTotal: 7118
   googleMapsUrl: >-
     https://maps.google.com/?cid=12479673203384589546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       of the visit before heading back into central Chuncheon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 The first thing you notice as you approach the platform at Gimyujeong-ro is the old railbed itself, rusted signal posts and a narrow-gauge track that once carried commuter trains through Gangwon-do's hills, now fitted with rows of pastel-colored four-seat pedal carts. This is Gangchon Rail Park, built on a decommissioned stretch of the Gyeongchun Line, and its whole appeal is simple: you climb into a rail bike, push off, and coast through a landscape of pine-covered slopes and the wide, slow curve of the Bukhan River without a steering wheel or any real physical strain, since the track does most of the navigating for you.
 

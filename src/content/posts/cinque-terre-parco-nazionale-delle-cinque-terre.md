@@ -3,7 +3,7 @@ title: 'Parco Nazionale delle Cinque Terre: Travel Guide (4.7★)'
 description: >-
   Cinque Terre National Park is five cliffside villages — Monterosso, Vernazza,
   Corniglia, Manarola, Riomaggiore — linked by hiking trails, trains and boats
-  along Liguria's protected coast. 4.7★ (46,756 reviews) — what visitors say,
+  along Liguria's protected coast. 4.7★ (46,787 reviews) — what visitors say,
   hours, and tips.
 country: Italy
 region: Cinque Terre
@@ -17,16 +17,18 @@ heroImage:
   source: >-
     https://commons.wikimedia.org/wiki/File:Parco_Nazionale_delle_Cinque_Terre,_Riomaggiore,_Italy_(Unsplash).jpg
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg/3840px-Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg/3840px-Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg
     credit: 'Photo: Timothy A / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Manarola_NW_Cinque_Terre_Sep23_A7C_07233.jpg
 place:
   id: ChIJgQ0GVynw1BIRq9YuQlZ6PVI
   name: Parco Nazionale delle Cinque Terre
   address: '19018 Vernazza, SP, Italy'
   rating: 4.7
-  userRatingsTotal: 46756
+  userRatingsTotal: 46787
   googleMapsUrl: >-
     https://maps.google.com/?cid=5926027195585582763&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,9 +64,9 @@ quickAnswer: >-
   Cinque Terre National Park is five cliffside villages — Monterosso, Vernazza,
   Corniglia, Manarola, Riomaggiore — linked by hiking trails, trains and boats
   along Liguria's protected coast. It's open around the clock, but for a calmer
-  visit aim for weekend mornings between 7am and 10am; avoid the 1pm–2pm, 4pm–6pm and 9pm–11pm weekend
-  crush. Give it a full day minimum, two if you want to actually walk the
-  trails.
+  visit aim for weekend mornings between 7am and 10am; avoid the 1pm–2pm,
+  4pm–6pm and 9pm–11pm weekend crush. Give it a full day minimum, two if you
+  want to actually walk the trails.
 faq:
   - q: How do I get to Cinque Terre and around the five villages?
     a: >-
@@ -80,7 +82,8 @@ faq:
   - q: When is the quietest time to visit?
     a: >-
       On weekends, it stays calm from 7am to 10am; the crowds build hard at
-      1pm–2pm, 4pm–6pm and 9pm–11pm as day-trippers pour in, so aim for an early start.
+      1pm–2pm, 4pm–6pm and 9pm–11pm as day-trippers pour in, so aim for an early
+      start.
   - q: How long should I spend in Cinque Terre?
     a: >-
       A single day lets you see two or three villages comfortably by train; two
@@ -93,7 +96,7 @@ faq:
       the first to reopen. Check official park trail status before setting out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

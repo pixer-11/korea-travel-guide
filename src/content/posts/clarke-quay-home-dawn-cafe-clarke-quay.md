@@ -14,7 +14,7 @@ place:
   name: Home Dawn Cafe @ Clarke Quay
   address: 'Blk 3A River Valley Rd, #02-03, Singapore 179020'
   rating: 4.5
-  userRatingsTotal: 946
+  userRatingsTotal: 1105
   googleMapsUrl: >-
     https://maps.google.com/?cid=1430536472846991723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,7 +67,7 @@ faq:
       Read Bridge, Coleman Bridge, the Central shopping block, river cruise
       jetties, and Fort Canning Park are all within a 10-15 minute walk.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 photoless: true
 ---
 

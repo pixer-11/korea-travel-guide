@@ -21,7 +21,7 @@ place:
   name: Clarke Quay Jetty
   address: '7RQW+XFH, Singapore 179203'
   rating: 4.6
-  userRatingsTotal: 419
+  userRatingsTotal: 448
   googleMapsUrl: >-
     https://maps.google.com/?cid=11602784386776983217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       mall are all within a 10-15 minute walk along the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

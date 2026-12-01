@@ -29,7 +29,7 @@ place:
   name: Wat Phra That Doi Suthep
   address: 'Suthep, Mueang Chiang Mai District, Chiang Mai 50200, Thailand'
   rating: 4.7
-  userRatingsTotal: 12039
+  userRatingsTotal: 12405
   googleMapsUrl: >-
     https://maps.google.com/?cid=11350843871786794529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -108,7 +108,7 @@ faq:
       Suthep–Pui National Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

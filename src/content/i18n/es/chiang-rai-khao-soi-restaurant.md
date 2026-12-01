@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-rai-khao-soi-restaurant
-srcHash: '6ff040a63e86'
+srcHash: 'cee7b3f380f5'
 title: 'Khao Soi Restaurant: dónde comer en Chiang Rai'
 description: Khao Soi Restaurant, en la calle Prasopsook, es un local sencillo y económico en el centro de Chiang Rai que sirve el plato estrella de la región, el khao soi (sopa de fideos de huevo con curry), además de otros clásicos del norte de Tailandia.
 quickAnswer: Khao Soi Restaurant, en la calle Prasopsook, es un local sencillo y económico en el centro de Chiang Rai que sirve el plato estrella de la región, el khao soi (sopa de fideos de huevo con curry), además de otros clásicos del norte de Tailandia. Con una calificación de 4.7 basada en más de 800 reseñas y precios en el rango más bajo, es una parada de almuerzo fácil y sin riesgo mientras se explora la Ciudad Vieja (Old City); calcula entre 30 y 45 minutos y ve temprano, ya que los platos populares del norte de Tailandia suelen agotarse a media tarde.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El khao soi es el plato más asociado con el norte de Tailandia, y Chiang Rai —más tranquila y menos turística que Chiang Mai— tiene sus propias versiones muy apreciadas del plato. Khao Soi Restaurant, ubicado en la calle Prasopsook, en el distrito de Wiang (el núcleo del casco antiguo de Chiang Rai), se ha ganado un fiel seguimiento tanto de locales como de viajeros: una calificación de 4.7 en más de 800 reseñas es un consenso poco común para un restaurante especializado en un solo plato.
+El khao soi es el plato más asociado con el norte de Tailandia, y Chiang Rai —más tranquila y menos turística que Chiang Mai— tiene sus propias versiones muy apreciadas del plato. Khao Soi Restaurant, ubicado en la calle Prasopsook, en el distrito de Wiang (el núcleo del casco antiguo de Chiang Rai), se ha ganado un fiel seguimiento tanto de locales como de viajeros: una calificación de 4.8 en más de 800 reseñas es un consenso poco común para un restaurante especializado en un solo plato.
 
 Es el tipo de lugar que los locales recomiendan sin dudarlo, y se ubica firmemente en el rango de precios económico, lo que significa que un tazón completo y satisfactorio suele costar menos que un café en tu país de origen.
 

@@ -8,10 +8,11 @@ region: Chicago
 category: attraction
 pubDate: 2026-07-21T00:00:00.000Z
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/5950973_-2Ke9yTPd4JOjt_CamjgNOPTjL2nGtGLPxIVTJrZPow.jpg"
-    credit: "Photo: Foursquare user content (Cloud Gate)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b0850dff964a520da0823e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/5950973_-2Ke9yTPd4JOjt_CamjgNOPTjL2nGtGLPxIVTJrZPow.jpg
+    credit: 'Photo: Foursquare user content (Cloud Gate)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b0850dff964a520da0823e3'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/27331709_IVlEJKmiGf57s05jGa4N7hS1HlDT23pQ7qDxWtC530w.jpg
@@ -23,7 +24,7 @@ place:
   name: Cloud Gate
   address: '201 E Randolph St, Chicago, IL 60602, USA'
   rating: 4.7
-  userRatingsTotal: 41313
+  userRatingsTotal: 42498
   googleMapsUrl: >-
     https://maps.google.com/?cid=454089436623948369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -64,7 +65,7 @@ faq:
       minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

@@ -25,7 +25,7 @@ place:
   name: Wat Rong Khun
   address: 'Pa O Don Chai, Mueang Chiang Rai District, Chiang Rai 57000, Thailand'
   rating: 4.6
-  userRatingsTotal: 25160
+  userRatingsTotal: 25556
   googleMapsUrl: >-
     https://maps.google.com/?cid=3097584897929033635&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       Khun for a full day of the city's modern temple art.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why Wat Rong Khun is worth the trip

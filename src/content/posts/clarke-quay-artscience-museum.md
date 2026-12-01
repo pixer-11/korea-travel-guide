@@ -1,9 +1,9 @@
 ---
 title: 'ArtScience Museum: Marina Bay Travel Guide (4.4★)'
 description: >-
-  ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the
-  Bayfront waterfront, and it's open daily 10am–7pm. 4.4★ (18,427 reviews) —
-  what visitors say, hours, and tips.
+  ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront
+  waterfront, and it's open daily 10am–7pm. 4.4★ (18,595 reviews) — what
+  visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: attraction
@@ -29,7 +29,7 @@ place:
   name: ArtScience Museum
   address: '6 Bayfront Ave, Singapore 018974'
   rating: 4.4
-  userRatingsTotal: 18427
+  userRatingsTotal: 18595
   googleMapsUrl: >-
     https://maps.google.com/?cid=9351803658631562569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,11 +63,11 @@ tags:
   - marina bay
   - museum
 quickAnswer: >-
-  ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the
-  Bayfront waterfront, and it's open daily 10am–7pm. It's a very popular stop,
-  so aim for the 10am opening or the 10am–12pm weekday window to beat the
-  crowds. Expect to spend two to three hours moving through its rotating design,
-  science and technology exhibitions.
+  ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront
+  waterfront, and it's open daily 10am–7pm. It's a very popular stop, so aim for
+  the 10am opening or the 10am–12pm weekday window to beat the crowds. Expect to
+  spend two to three hours moving through its rotating design, science and
+  technology exhibitions.
 faq:
   - q: How do I get to ArtScience Museum from Clarke Quay?
     a: >-
@@ -95,7 +95,7 @@ faq:
       and Merlion Park are all within a 5-15 minute walk along the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

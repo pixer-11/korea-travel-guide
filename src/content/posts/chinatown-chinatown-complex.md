@@ -21,7 +21,7 @@ place:
   name: Chinatown Complex
   address: '335 Smith St, Singapore 050335'
   rating: 4.2
-  userRatingsTotal: 8942
+  userRatingsTotal: 9094
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=12402707062307830442&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -96,7 +96,7 @@ faq:
       walking distance, and Amoy Street Food Centre offers a second hawker
       option if you want to keep exploring Chinatown's food scene.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

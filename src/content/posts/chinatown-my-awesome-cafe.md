@@ -23,7 +23,7 @@ place:
   name: My Awesome Cafe
   address: '202 Telok Ayer St, Singapore 068639'
   rating: 4.7
-  userRatingsTotal: 7924
+  userRatingsTotal: 8074
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=14572936874998167985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -87,7 +87,7 @@ faq:
       Street hawker food stalls, making it easy to combine with a heritage walk
       through Chinatown's Telok Ayer conservation district.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

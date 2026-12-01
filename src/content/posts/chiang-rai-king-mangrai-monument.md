@@ -4,7 +4,7 @@ description: >-
   The King Mangrai Monument is a small but locally significant shrine in central
   Chiang Rai honoring the Lanna king who founded the city in 1262 — worth a
   15-20 minute stop on your way between the Clock Tower and the night bazaar.
-  4.7★ (3,530 reviews) — what visitors say, hours, and tips.
+  4.7★ (3,560 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Chiang Rai
 category: attraction
@@ -24,7 +24,7 @@ place:
     WR6R+536 ถนน ห้าแยก Tambon Wiang, Amphoe Mueang Chiang Rai, Chang Wat Chiang
     Rai 57000, Thailand
   rating: 4.7
-  userRatingsTotal: 3530
+  userRatingsTotal: 3560
   googleMapsUrl: >-
     https://maps.google.com/?cid=11372438670517069399&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       evening stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

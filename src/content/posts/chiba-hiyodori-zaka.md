@@ -26,7 +26,7 @@ place:
   name: Hiyodori-Zaka
   address: '5-23 Jōnaichō, Sakura, Chiba 285-0017, Japan'
   rating: 4.2
-  userRatingsTotal: 770
+  userRatingsTotal: 801
   googleMapsUrl: >-
     https://maps.google.com/?cid=5140133282410421040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       Sakura Castle Ruins Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why Hiyodori-Zaka is worth the detour

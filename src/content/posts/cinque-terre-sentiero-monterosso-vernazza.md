@@ -3,7 +3,7 @@ title: 'Sentiero Monterosso - Vernazza: Cinque Terre Travel Guide'
 description: >-
   The Monterosso–Vernazza leg is the classic first stretch of the Sentiero
   Azzurro (Blue Trail): about 3.3km, 1.5–2 hours of climbing and descending
-  between vineyards and cliffside sea views. 4.5★ (1,414 reviews) — what
+  between vineyards and cliffside sea views. 4.5★ (1,468 reviews) — what
   visitors say, hours, and tips.
 country: Italy
 region: Cinque Terre
@@ -26,7 +26,7 @@ place:
   name: Sentiero Monterosso - Vernazza
   address: '19018 Vernazza, SP, Italy'
   rating: 4.5
-  userRatingsTotal: 1414
+  userRatingsTotal: 1468
   googleMapsUrl: >-
     https://maps.google.com/?cid=15408618714545166868&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -103,7 +103,7 @@ faq:
       run frequently and take about 4 minutes, making a one-way hike easy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why this stretch, and not the others
 

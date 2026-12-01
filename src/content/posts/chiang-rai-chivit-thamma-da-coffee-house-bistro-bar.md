@@ -21,10 +21,10 @@ place:
   id: ChIJeWMpkfAG1zARs3NJVf_6_T0
   name: 'Chivit Thamma Da Coffee House, Bistro & Bar'
   address: >-
-    179 หมู่ที่ 2 Bannrongseartean Soi 3, Tambon Rim Kok, Amphoe Mueang Chiang
+    179 Bannrongseartean Soi 3 หมู่ที่ 2 Tambon Rim Kok, Amphoe Mueang Chiang
     Rai, Chang Wat Chiang Rai 57100, Thailand
   rating: 4.6
-  userRatingsTotal: 7205
+  userRatingsTotal: 7413
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=4467002379975881651&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -101,7 +101,7 @@ faq:
       within a reasonable drive north of the city, making a natural half-day
       loop that ends with a meal here.
 aiGenerated: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 draft: true
 ---
 

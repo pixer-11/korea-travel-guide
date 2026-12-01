@@ -21,13 +21,13 @@ place:
   name: 湘厨湖南菜 The Xiang Restaurant
   address: '8 Smith St, Singapore 058922'
   rating: 4.8
-  userRatingsTotal: 1068
+  userRatingsTotal: 889
   googleMapsUrl: >-
     https://maps.google.com/?cid=13601118971024450638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2821061999999999
   lng: 103.8447445
-  priceLevel: 2
+  priceLevel: 3
   phone: +65 9729 7845
   openingHours:
     - 'Monday: 11:00 AM – 10:30 PM'
@@ -75,7 +75,7 @@ faq:
       is a sit-down regional restaurant, not a grab-and-go hawker stall.
 aiGenerated: true
 draft: true
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

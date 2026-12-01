@@ -20,7 +20,7 @@ place:
   name: CQ @ Clarke Quay
   address: '3 River Valley Rd, Singapore 179024'
   rating: 4.5
-  userRatingsTotal: 46112
+  userRatingsTotal: 46335
   googleMapsUrl: >-
     https://maps.google.com/?cid=148155674777145090&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,7 +63,7 @@ faq:
       uphill from the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

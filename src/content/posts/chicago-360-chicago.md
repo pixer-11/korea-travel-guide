@@ -26,7 +26,7 @@ place:
   name: 360 CHICAGO
   address: '875 N Michigan Ave 94th floor, Chicago, IL 60611, USA'
   rating: 4.5
-  userRatingsTotal: 21182
+  userRatingsTotal: 21647
   googleMapsUrl: >-
     https://maps.google.com/?cid=8292414968087964532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       combine with the observatory visit before or after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 ## Why go
 

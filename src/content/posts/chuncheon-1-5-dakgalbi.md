@@ -13,8 +13,8 @@ place:
   name: 1.5 Dakgalbi
   address: '77 Human-ro, Chuncheon, Gangwon-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 1841
-  priceLevel: 2
+  userRatingsTotal: 1851
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=9601503089518764076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -56,10 +56,10 @@ tags:
 quickAnswer: >-
   1.5 Dakgalbi is a well-known dakgalbi restaurant at 77 Human-ro in Chuncheon,
   the city considered the birthplace of this spicy stir-fried chicken dish. It's
-  calmest from 11am to 5pm on weekdays and from 11am to 12pm on weekends, but try to skip
-  the 5pm–10pm weekend window, when tables fill fast. Budget mid-range prices,
-  cash or card, and go with at least one other person since dakgalbi is built
-  for sharing.
+  calmest from 11am to 5pm on weekdays and from 11am to 12pm on weekends, but
+  try to skip the 5pm–10pm weekend window, when tables fill fast. Budget
+  mid-range prices, cash or card, and go with at least one other person since
+  dakgalbi is built for sharing.
 faq:
   - q: How do I get to 1.5 Dakgalbi from Seoul?
     a: >-
@@ -68,9 +68,9 @@ faq:
       Human-ro in the dakgalbi restaurant district.
   - q: When is the quietest time to visit?
     a: >-
-      Foot-traffic data shows it's calmest from 11am to 5pm on weekdays and from 11am to 12pm on
-      weekends — just avoid the weekend dinner window of 5pm to 10pm, when it
-      gets busiest.
+      Foot-traffic data shows it's calmest from 11am to 5pm on weekdays and from
+      11am to 12pm on weekends — just avoid the weekend dinner window of 5pm to
+      10pm, when it gets busiest.
   - q: How much does dakgalbi cost here?
     a: >-
       It's mid-range by Korean standards, typically priced per person for the
@@ -87,7 +87,7 @@ faq:
       people order afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 photoless: true
 ---
 You smell Chuncheon's signature dish before you see it, a sweet-hot cloud of gochujang, garlic, and sesame oil drifting out from doorways along the streets near the city's dakgalbi alley. This is the town where dakgalbi was invented, sometime in the 1960s, when cheap cuts of chicken were marinated in chili paste and grilled tableside as an affordable alternative to pork galbi. Every restaurant here claims its own version is the original, and 1.5 Dakgalbi has built a loyal following with its take on the classic.

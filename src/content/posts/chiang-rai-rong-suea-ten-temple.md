@@ -28,7 +28,7 @@ place:
     306 หมู่ที่ 2 Maekok Rd, Tambon Rim Kok, Amphoe Mueang Chiang Rai, Chang Wat
     Chiang Rai 57100, Thailand
   rating: 4.6
-  userRatingsTotal: 27056
+  userRatingsTotal: 27752
   googleMapsUrl: >-
     https://maps.google.com/?cid=16657700147241485612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,7 +101,7 @@ faq:
       popular half-day temple loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chicago-field-museum
-srcHash: 'c0cab011e633'
+srcHash: '21254c8ff113'
 title: 'Field Museum: Guía de viaje de Chicago (4,7★)'
-description: 'Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás a Sue la T. rex casi para ti solo. 4,7★ (31.809 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás a Sue la T. rex casi para ti solo. 4,7★ (32.564 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás casi para ti solo a Sue la T. rex, las tumbas egipcias y las salas de taxidermia, antes de que se llenen los grupos turísticos. Calcula entre tres y cuatro horas, más si viajas con niños que quieran recorrer con calma el DNA Discovery Center y la exhibición del Antiguo Egipto. Los fines de semana la afluencia se dispara entre las 11am y las 4pm, así que conviene llegar justo a las 9am o pasar después de las 4pm para moverte a tu propio ritmo.
 faq:
   - q: ¿Por qué es tan conocido el Field Museum?

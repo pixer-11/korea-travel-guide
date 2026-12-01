@@ -21,7 +21,7 @@ place:
   name: Chinatown Heritage Centre
   address: '48 Pagoda St, Singapore 059207'
   rating: 4.6
-  userRatingsTotal: 4436
+  userRatingsTotal: 4491
   googleMapsUrl: >-
     https://maps.google.com/?cid=2761724198440999691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       lunch stop afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-01'
 ---
 
 ## Why go
