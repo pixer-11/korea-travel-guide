@@ -1,3 +1,4 @@
+SKIP new city "Central" — weekly new-city cap (2/7d) reached
 SKIP new city "Da Nang" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
 SKIP new city "London" — weekly new-city cap (2/7d) reached
@@ -77,7 +78,7 @@ Ho Chi Minh City, Vietnam — 18 qualifying post(s), variants: 3
 Hobart, Australia — 12 qualifying post(s), variants: 3
   = Hobart 3d — unchanged, skipping
 
-Hong Kong, Hong Kong — 97 qualifying post(s), variants: 3, 5
+Hong Kong, Hong Kong — 98 qualifying post(s), variants: 3, 5
   = Hong Kong 3d — unchanged, skipping
   = Hong Kong 5d — unchanged, skipping
 
@@ -103,7 +104,7 @@ Paris, France — 14 qualifying post(s), variants: 3
 Siem Reap, Cambodia — 16 qualifying post(s), variants: 3
   = Siem Reap 3d — unchanged, skipping
 
-Singapore, Singapore — 81 qualifying post(s), variants: 3, 5
+Singapore, Singapore — 82 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 

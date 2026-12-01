@@ -985,6 +985,12 @@
   "reason": "publish gate: Shows lighthouse in Alanya coastal setting, representative view",
   "at": "2026-11-05T07:49:41.371Z"
  },
+ "alanya-alanya-seyir-terasi\u0001https://fastly.4sqi.net/img/general/original/3337991_D1kw42HQz-2bw0gZsr6QFs8Mcj347J9aWabrlUrdnv0.jpg": {
+  "slug": "alanya-alanya-seyir-terasi",
+  "verdict": "MATCH",
+  "reason": "publish gate: Panoramic view from scenic terrace overlooking Alanya, matches viewpoint purpose",
+  "at": "2026-12-01T07:45:31.166Z"
+ },
  "alanya-damlatas-cave\u0001https://fastly.4sqi.net/img/general/original/573551664_FQomjbIWM0LWN-NVYBytHFZv0A4Vkp3j62dCtyl-sFY.jpg": {
   "slug": "alanya-damlatas-cave",
   "verdict": "MATCH",
@@ -1777,6 +1783,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Nile riverbank with felucca, plausible Elephantine Island scene",
   "at": "2026-11-09T17:54:17.333Z"
+ },
+ "aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan\u0001https://fastly.4sqi.net/img/general/original/8484593_3LTZsSMlCPaSUri9-Pof0uWmQ-KFyNaJhRrtg5St45c.jpg": {
+  "slug": "aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan",
+  "verdict": "MATCH",
+  "reason": "publish gate: Spread of dishes at real venue table setting",
+  "at": "2026-12-01T07:45:31.043Z"
  },
  "aswan-nubian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Aswan_Nubian_Museum_entrance.jpg/1920px-Aswan_Nubian_Museum_entrance.jpg": {
   "slug": "aswan-nubian-museum",
@@ -7896,6 +7908,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Street market scene matches Pottinger Street in Central, HK",
   "at": "2026-10-09T07:38:07.263Z"
+ },
+ "central-sky-terrace-428\u0001https://fastly.4sqi.net/img/general/original/7059122_LsmMx51cxBZ60_jjzjS7rz-MDha8nujgZMwWoy0tPHs.jpg": {
+  "slug": "central-sky-terrace-428",
+  "verdict": "MATCH",
+  "reason": "publish gate: View from Sky Terrace 428 overlook of Hong Kong skyline",
+  "at": "2026-12-01T07:45:30.902Z"
  },
  "central-stone-slab-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Pottinger_Street_stone_steps_at_the_bottom.JPG/3840px-Pottinger_Street_stone_steps_at_the_bottom.JPG": {
   "slug": "central-stone-slab-street",
@@ -28994,6 +29012,12 @@
   "reasonKo": "쇼핑가 아닌 식민지 저택",
   "at": "2026-09-18T16:41:49.925Z"
  },
+ "orchard-road-yang-gallery\u0001https://fastly.4sqi.net/img/general/original/561603963_9KxkcHJm90v5YSlAZddFNbGcRqeHa-6xD1XVj8t7jPQ.jpg": {
+  "slug": "orchard-road-yang-gallery",
+  "verdict": "MATCH",
+  "reason": "publish gate: Storefront exterior showing gallery sign and interior",
+  "at": "2026-12-01T07:45:31.086Z"
+ },
  "orleans-atp-challenger-orleans\u0001https://upload.wikimedia.org/wikipedia/commons/c/c6/Kevin_Anderson_at_the_2021_ATP_Challenger_Tour_Event_in_Nottingham.jpg": {
   "slug": "orleans-atp-challenger-orleans",
   "verdict": "MATCH",
@@ -32111,6 +32135,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows temple gate entrance with signage, representative hero shot",
   "at": "2026-09-20T07:37:03.923Z"
+ },
+ "quebec-city-bistro-l-orygine\u0001https://fastly.4sqi.net/img/general/original/425715731_DgKfg2_5HjFnPEYaw8HF06Nsd5hQ_P-qS9TnME2Wiv8.jpg": {
+  "slug": "quebec-city-bistro-l-orygine",
+  "verdict": "MATCH",
+  "reason": "publish gate: Authentic restaurant interior showing seating, tables, and ambiance",
+  "at": "2026-12-01T07:45:31.127Z"
  },
  "quebec-city-dufferin-terrace\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Victoria_Kiosk_with_Canadian_flags.jpg/1920px-Victoria_Kiosk_with_Canadian_flags.jpg": {
   "slug": "quebec-city-dufferin-terrace",

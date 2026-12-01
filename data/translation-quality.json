@@ -42775,5 +42775,89 @@
   "registerBreak": false,
   "worst": "카페에서는 동전을 테이블에 두고 가기보다, 계산할 때 금액을 올림해 종업원에게 총액을 말하는 것이 일반적",
   "at": "2026-11-30T20:39:44.328Z"
+ },
+ "es/alanya-alanya-seyir-terasi": {
+  "hash": "57d07c0c2ae0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Casi ningún circuito turístico incluye este mirador, aunque quienes lo descubren lo valoran muy bien.",
+  "at": "2026-12-01T07:51:43.915Z"
+ },
+ "es/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
+  "hash": "383a82a41884",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Más que cruzar el río a toda prisa solo para comer, lo recomendable es integrarlo en una media jo",
+  "at": "2026-12-01T07:51:44.917Z"
+ },
+ "es/central-sky-terrace-428": {
+  "hash": "0dcbbc49b50d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Llegar al tejado depende sobre todo de saber esquivar las colas.",
+  "at": "2026-12-01T07:51:45.696Z"
+ },
+ "ja/alanya-alanya-seyir-terasi": {
+  "hash": "676d04c71caf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "街なかから見上げるアラニヤ城（Alanya Kalesi）は、首を反らして仰ぐ城壁にすぎません。",
+  "at": "2026-12-01T07:51:46.741Z"
+ },
+ "ja/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
+  "hash": "86b394e048d2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "実際のところ、アスワンの気候に最も合うのは遅めの朝食です。",
+  "at": "2026-12-01T07:51:52.145Z"
+ },
+ "ja/central-sky-terrace-428": {
+  "hash": "8fb84519bc16",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "トラムの終点はピークタワーの中にあるので、降りればほぼそのまま建物に入れます。",
+  "at": "2026-12-01T07:51:53.147Z"
+ },
+ "ko/alanya-alanya-seyir-terasi": {
+  "hash": "682022019cd2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "반도 전체를 끝까지 눈으로 따라갈 수 있습니다.",
+  "at": "2026-12-01T07:51:57.283Z"
+ },
+ "ko/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
+  "hash": "a078c680f461",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "엘레판티네섬은 아스완 시내 바로 맞은편에서 나일강을 두 갈래로 가르고 있습니다.",
+  "at": "2026-12-01T07:52:03.517Z"
+ },
+ "ko/central-sky-terrace-428": {
+  "hash": "743b27b3059b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "스카이 테라스 428은 현재 이번 주 매일 오전 8시 30분–오후 10시에 문을 엽니다.",
+  "at": "2026-12-01T07:52:11.359Z"
+ },
+ "zh/alanya-alanya-seyir-terasi": {
+  "hash": "242e01bf21c8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "与大多数观景点相比，在这里来的时机更加要紧。",
+  "at": "2026-12-01T07:52:12.177Z"
+ },
+ "zh/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
+  "hash": "052ddcb34a6b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "给它打高分的评价者众多且源源不断，在游客中颇有名气。",
+  "at": "2026-12-01T07:52:16.948Z"
+ },
+ "zh/central-sky-terrace-428": {
+  "hash": "c9824bded167",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "卢吉道是一条环绕山顶的平坦林荫步道，有些路段由混凝土支架托着，悬挂在悬崖外侧。",
+  "at": "2026-12-01T07:52:17.991Z"
  }
 }

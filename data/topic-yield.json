@@ -14,16 +14,16 @@
    "hits": 80
   },
   "viewpoint": {
-   "attempts": 121,
+   "attempts": 122,
    "hits": 30
   },
   "art gallery": {
-   "attempts": 157,
-   "hits": 32
+   "attempts": 160,
+   "hits": 33
   },
   "night view": {
-   "attempts": 139,
-   "hits": 35
+   "attempts": 145,
+   "hits": 37
   },
   "waterfront": {
    "attempts": 64,
@@ -46,7 +46,7 @@
    "hits": 45
   },
   "bookshop": {
-   "attempts": 106,
+   "attempts": 107,
    "hits": 16
   },
   "seafood": {
@@ -78,12 +78,12 @@
    "hits": 0
   },
   "vegetarian": {
-   "attempts": 66,
-   "hits": 3
+   "attempts": 67,
+   "hits": 4
   },
   "concept cafe": {
-   "attempts": 60,
-   "hits": 0
+   "attempts": 61,
+   "hits": 1
   },
   "top attraction": {
    "attempts": 185,
@@ -1412,7 +1412,11 @@
   "Blue Hole": {
    "attempts": 1,
    "hits": 0
+  },
+  "Chinese New Year": {
+   "attempts": 1,
+   "hits": 0
   }
  },
- "updated": "2026-11-30T07:43:21.885Z"
+ "updated": "2026-12-01T07:45:31.252Z"
 }

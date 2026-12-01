@@ -1,6 +1,6 @@
 ---
 title: 'Sanur Village Festival: Dates, Tickets & Venue (Denpasar)'
-description: The Sanur Village Festival (Sanfest) takes place in November 2026 at Mertasari Beach in Sanur, on the southeast coast of Denpasar, Bali.
+description: The 2026 Sanur Village Festival (Sanfest) was set for November 2026 at Mertasari Beach in Sanur, on the southeast coast of Denpasar, Bali.
 country: Indonesia
 region: Denpasar
 category: event
@@ -26,14 +26,14 @@ gallery:
 tags:
   - denpasar
   - event
-quickAnswer: The Sanur Village Festival (Sanfest) takes place in November 2026 at Mertasari Beach in Sanur, on the southeast coast of Denpasar, Bali. Expect traditional kite flying, outrigger boat races, Balinese performances and a food bazaar on the sand. Ticketing and the day-by-day programme sit with the festival organiser's own channels, and no price appears here.
+quickAnswer: The Sanur Village Festival (Sanfest) was set for November 2026 at Mertasari Beach in Sanur, on the southeast coast of Denpasar, Bali. The programme centred on traditional kite flying, outrigger boat races, Balinese performances and a food bazaar on the sand. The festival organiser handled ticketing and the day-by-day programme.
 faq:
   - q: When is the Sanur Village Festival 2026?
-    a: It takes place in November 2026 at Mertasari Beach in Sanur, Denpasar. The organiser runs the day-by-day schedule on the official Sanur Village Festival channels.
+    a: It was set for November 2026 at Mertasari Beach in Sanur, Denpasar. The organiser handled the day-by-day schedule.
   - q: Where exactly is Mertasari Beach?
-    a: At the southern end of Sanur, on Bali's southeast coast in the South Denpasar district. It is usually 30–40 minutes by road from Ngurah Rai International Airport, and you can also reach it on foot or by bike along the Sanur beachfront path.
+    a: At the southern end of Sanur, on Bali's southeast coast in the South Denpasar district. It is usually 30–40 minutes by road from Ngurah Rai International Airport, and it can also be reached on foot or by bike along the Sanur beachfront path.
   - q: What happens at Sanfest?
-    a: Traditional Balinese kite flying, jukung outrigger boat races, dance and gamelan performances, and a food bazaar with Balinese and Indonesian stalls.
+    a: The 2026 programme centred on traditional Balinese kite flying, jukung outrigger boat races, dance and gamelan performances, and a food bazaar with Balinese and Indonesian stalls.
   - q: What is the weather like in November?
     a: November is the start of the rainy season. Mornings are often clear and afternoon showers are common, so visitors usually carry a light rain layer.
   - q: What else is near the festival?
@@ -41,12 +41,11 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Kites, outriggers and a beach full of stalls
 
-Sanfest is Sanur's annual party for itself. It is held at Mertasari Beach, the quiet southern end of Sanur's shoreline, where a reef keeps the water shallow and the low tide exposes wide seagrass flats.
+Sanfest is Sanur's annual party for itself. Its home is Mertasari Beach, the quiet southern end of Sanur's shoreline, where a reef keeps the water shallow and the low tide exposes wide seagrass flats.
 
-The programme centres on four things:
+The 2026 programme centred on four things:
 
 - **Kite flying**: traditional Balinese kites such as the fish-shaped *bebean* and the *janggan*, a dragon with a tail many metres long, each one launched by a team.
 - **Boat races** in *jukung*, the brightly painted outrigger canoes Sanur's fishermen still pull up on the sand.
@@ -55,11 +54,11 @@ The programme centres on four things:
 
 ## Dates, tickets and where it happens
 
-This edition runs in November 2026 at Mertasari Beach, Sanur, in the South Denpasar district. The organiser runs ticketing and the daily schedule on its official Sanur Village Festival channels. This guide prints no times or prices, because none have been verified here.
+This edition was set for November 2026 at Mertasari Beach, Sanur, in the South Denpasar district. The organiser handled ticketing and the daily schedule.
 
-November is the start of Bali's rainy season. Mornings are usually clear and heavy showers tend to come in the afternoon. Experienced visitors carry a light rain layer. They also treat the kite events as weather-dependent, since kites need steady wind.
+November is the start of Bali's rainy season. Mornings are usually clear and heavy showers tend to come in the afternoon. Experienced visitors carry a light rain layer. Kite events also depend on the weather, since kites need steady wind.
 
-Most people give the festival half a day. Many come back for a second session if the programme spreads its kite and boat events across different days.
+Most people give the festival half a day. Many come back for a second session when the programme spreads its kite and boat events across different days.
 
 ## Reaching Mertasari
 
@@ -75,14 +74,14 @@ Nearby, for before or after:
 
 ## Paying, eating and behaving on the sand
 
-Stall-holders at the bazaar mostly take Indonesian rupiah in cash. Many small vendors also display a QRIS code, which most Indonesian banking and e-wallet apps can scan. Foreign cards are less reliable at stalls than in Sanur's restaurants, so attendees usually carry small notes.
+Stall-holders at bazaars like this mostly take Indonesian rupiah in cash. Many small vendors also display a QRIS code, which most Indonesian banking and e-wallet apps can scan. Foreign cards are less reliable at stalls than in Sanur's restaurants, so attendees usually carry small notes.
 
 Food is ordered by pointing at the dish and paying the person at the stall. Locals usually eat standing or on low benches. Helpful words: *terima kasih* (thank you) and *berapa?* (how much?).
 
 Etiquette:
 
-- Small palm-leaf offerings called *canang sari* are often placed on the ground. Walk around them, not over them.
+- Small palm-leaf offerings called *canang sari* are often placed on the ground. People walk around them, not over them.
 - During ceremonial performances, Balinese spectators dress modestly. A sarong and sash is the standard dress at any temple ceremony.
 - Kite teams need clear running space on launch lines. Spectators stand well back from the ropes, because a big kite pulls hard.
 
-Many locals ride scooters to Mertasari, and parking is informal attendant-run lots along the access lanes. Taking a ride-hail drop-off or the beach path avoids that crush.
+Many locals ride scooters to Mertasari, and parking is informal attendant-run lots along the access lanes. A ride-hail drop-off or the beach path avoids that crush.
