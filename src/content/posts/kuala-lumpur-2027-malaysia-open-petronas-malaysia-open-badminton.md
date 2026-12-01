@@ -1,12 +1,12 @@
 ---
 title: '2027 Malaysia Open (Petronas Malaysia Open) Badminton: Dates, Tickets & Venue (Kuala Lumpur)'
-description: The 2027 Malaysia Open (Petronas Malaysia Open) badminton tournament runs from January 5 to 10, 2027 at Axiata Arena in Bukit Jalil, Kuala Lumpur.
+description: The 2027 Malaysia Open (Petronas Malaysia Open) badminton runs from 21 to 31 January 2027 at Unifi Arena, the Bukit Jalil arena in Kuala Lumpur long known as Axiata Arena.
 country: Malaysia
 region: Kuala Lumpur
 category: event
 pubDate: '2026-11-18'
-eventStartDate: '2027-01-05'
-eventEndDate: '2027-01-10'
+eventStartDate: '2027-01-21'
+eventEndDate: '2027-01-31'
 eventRecurring: true
 eventVenue: Axiata Arena, Bukit Jalil
 eventOrganizer:
@@ -16,18 +16,18 @@ eventFactsAsked: true
 tags:
   - kuala lumpur
   - event
-quickAnswer: The 2027 Malaysia Open (Petronas Malaysia Open) badminton tournament runs from January 5 to 10, 2027 at Axiata Arena in Bukit Jalil, Kuala Lumpur. It is a BWF Super 1000 event and the first big stop of the season. The arena is a short walk from Bukit Jalil LRT station on the Sri Petaling Line. The Badminton Association of Malaysia publishes the ticket links and session details.
+quickAnswer: The 2027 Malaysia Open (Petronas Malaysia Open) badminton runs from 21 to 31 January 2027 at Unifi Arena, the Bukit Jalil arena in Kuala Lumpur long known as Axiata Arena. This eleven-day BWF Super 1000 opens the 2027 World Tour, and it is the first event to use the new 3x15 scoring system. The organiser, the Badminton Association of Malaysia (BAM), announces ticket sales on bam.org.my.
 faq:
-  - q: When is the 2027 Malaysia Open?
-    a: It runs from Tuesday, January 5 to Sunday, January 10, 2027. Early rounds fill the first days, and the semi-finals and finals are played over the weekend.
-  - q: Where is it held and how do I get there?
-    a: It is held at Axiata Arena in the National Sports Complex, Bukit Jalil, Kuala Lumpur. The nearest station is Bukit Jalil on the LRT Sri Petaling Line, a short walk from the arena. From KL Sentral, take the Kelana Jaya Line to Masjid Jamek and change to the Sri Petaling Line.
+  - q: When and where is the 2027 Malaysia Open?
+    a: The Petronas Malaysia Open runs from 21 to 31 January 2027 at Unifi Arena in Bukit Jalil, Kuala Lumpur. The arena was long known as Axiata Arena and is part of the National Sports Complex.
+  - q: How do I get to Unifi Arena by public transport?
+    a: Take the LRT Sri Petaling Line to Bukit Jalil station. It sits at the edge of the National Sports Complex, a short walk from the arena. Grab is the usual alternative, though pickups get congested after a session ends.
   - q: Where are tickets sold?
-    a: The Badminton Association of Malaysia hosts the tournament and publishes the ticket links, seating plans and session schedule on its official channels. Current prices are shown there.
-  - q: Which session gives the most badminton for one ticket?
-    a: The early rounds. Several courts run at once, so one session can include many matches across all five events. Weekend sessions focus on fewer, bigger matches on a single court.
-  - q: What should I bring to Axiata Arena?
-    a: Many fans bring a light jacket because the air conditioning is strong. Some also bring a flag or clapper to join in the cheering, and a Touch 'n Go card for the LRT.
+    a: The Badminton Association of Malaysia (BAM) organises the tournament and announces ticket sales on bam.org.my. For the 2026 edition, tickets were sold through Ticket2U.
+  - q: What is the new 3x15 scoring system?
+    a: Matches are best of three games, with each game played to 15 points. The 2027 Malaysia Open is the first event to use this system, which applies to the whole 2027–2028 BWF World Tour calendar.
+  - q: What is there to do near the venue between sessions?
+    a: Pavilion Bukit Jalil mall next to the complex has food courts and restaurants. Bukit Jalil Recreational Park is close by, and Sri Petaling, one LRT stop away, is known for its Chinese and mamak eateries.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,17 +38,20 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-01'
 ---
 
-Six days, five draws, one arena. The 2027 Malaysia Open runs from Tuesday, January 5 to Sunday, January 10. It opens the badminton year at Axiata Arena in Bukit Jalil, the domed indoor hall inside Kuala Lumpur's National Sports Complex.
+## Eleven days in January
 
-It is a BWF Super 1000 tournament, the top tier of the World Tour below the season-ending finals. That status brings the leading shuttlers from China, Japan, Korea and Chinese Taipei to Kuala Lumpur, alongside Malaysia's own players.
+This is a long tournament by badminton standards. The 2027 Petronas Malaysia Open runs from 21 to 31 January 2027, which makes it longer than earlier editions. It is also the first event on the 2027 BWF World Tour. The BWF announced that 2027–2028 calendar on 30 June 2026.
 
-## A season opener with real weight
+It sits in the Super 1000 tier. That is the top level of the World Tour, a step above the Super 750 and 500 events, and it carries the biggest prize money and ranking points. The tournament itself goes back to 1937, so you are watching one of the oldest titles in the sport.
 
-Few tournaments in the sport go back this far. The Malaysia Open dates to the 1930s, and Lee Chong Wei won it more times than anyone. That history explains why the stands treat it as a national occasion and not just another week on the tour.
+## A new scoring system, first used here
 
-Five titles are decided:
+This edition is where the scoring changes. Matches use the new 3x15 system, which means best of three games, each played to 15 points. The whole 2027–2028 calendar uses it, and Kuala Lumpur gets it first.
+
+For spectators, that means shorter games where an early run of points matters more. The traditional five events stay the same:
 
 - Men's singles
 - Women's singles
@@ -56,45 +59,37 @@ Five titles are decided:
 - Women's doubles
 - Mixed doubles
 
-The draw narrows across the week. Early rounds put several courts in play at once, so a single session can show you a dozen matches. By the weekend it comes down to one court and the semi-finals and finals, with the arena lights trained on it.
+## Inside Unifi Arena at Bukit Jalil
 
-## Inside Axiata Arena
+The tournament is held at Unifi Arena. Most fans still know it as Axiata Arena, and before that as Putra Indoor Stadium. It is the indoor hall of the National Sports Complex in Bukit Jalil, in the south of Kuala Lumpur, beside the Bukit Jalil National Stadium.
 
-The arena is a large circular hall with tiered seating rising steeply on every side. Even the upper rows look down on the court from a fairly close angle. The air conditioning runs hard. Plenty of fans carry a light jacket, because January in Kuala Lumpur is hot and humid outside and the change at the door is sharp.
+In the early rounds, several courts run at once on the arena floor. That lets you drift between matches. In the later rounds the play narrows to one show court under the lights, and every seat faces the same rally.
 
-Malaysian crowds are loud. Inflatable clappers, drums and long chants of "Malaysia boleh!" build whenever a home player or pair walks out. In a tight third game the hall can drown out the umpire's call. Neutral fans often say the noise is the reason they come.
+The hall is air-conditioned, which is a real relief in January. Kuala Lumpur is hot and humid then, and heavy afternoon showers are common.
 
 ## Getting to Bukit Jalil
 
-The rail link is simple:
+Most spectators come by rail. Bukit Jalil LRT station, on the Sri Petaling Line, sits at the edge of the sports complex. From there it is a short walk to the arena. The line runs through central stops such as Masjid Jamek and Hang Tuah, so you can get there from the city centre without changing trains.
 
-- **Bukit Jalil LRT station** on the Sri Petaling Line (LRT Line 4) sits beside the National Sports Complex, and a short covered walk brings you to the arena.
-- **From KL Sentral**, riders take the Kelana Jaya Line to Masjid Jamek, then change to the Sri Petaling Line heading south.
-- **From the airport**, the KLIA Transit train stops at Bandar Tasik Selatan, where you can change to the Sri Petaling Line.
+Ride-hailing apps like Grab are the usual alternative. On busy evenings, when a session ends, the pickup points around the complex get congested. A lot of fans walk back to the LRT instead of waiting for a car.
 
-Grab is widely used for the ride, and drivers know the arena by name. The complex has parking. On finals day the roads around Bukit Jalil Stadium next door slow down as the sessions empty out, so many fans just take the train.
+Visitors who want to stay nearby usually choose hotels around Bukit Jalil or Sri Petaling. People who also want city sightseeing tend to stay near Bukit Bintang or KL Sentral and travel in by train.
 
-## Tickets and sessions
+## How the crowd works at Unifi Arena
 
-The Badminton Association of Malaysia hosts the tournament and publishes the ticket links, seating plans and session schedule on its official channels. No prices appear in this guide: any figure here would be a guess. The official ticketing page shows the current categories.
+Malaysian badminton crowds are loud and partisan. They know when to go quiet. The hall falls silent before each serve and erupts after a long rally. Clapping and chanting between points is normal. Shouting during a serve is not, and the umpire will ask for quiet.
 
-Early-round tickets usually cover a session, not a whole day, and those days often run as separate daytime and evening blocks. Weekend semi-final and final sessions are the most sought after. Fans who mainly want to see a lot of badminton often pick a midweek session, when several courts run at once and more seats are free.
+Some other habits are worth knowing:
 
-## Cheering, seats and the walk home
+- **Tickets:** BAM is the organiser and announces ticket sales on bam.org.my. For the 2026 edition, tickets were sold through Ticket2U, and fans usually keep their e-tickets on their phones at the gates.
+- **Sessions:** Early-round days are long, with matches across several courts. Many fans come for a few hours, while committed ones stay from the first match to the last.
+- **Paying:** Cards and e-wallets such as Touch 'n Go are widely used around the complex. A little cash helps at smaller stalls.
+- **Photography:** Flash is a problem for players tracking a shuttle, so regulars keep it switched off during rallies.
 
-Clapping between rallies is welcome. During a point, the crowd goes quiet just before serve, and the umpire will ask for silence if it doesn't. Flash photography is off-limits during play because it distracts players tracking a fast shuttle.
+## Around the sports complex
 
-A few habits regulars tend to share:
+Bukit Jalil is mostly a sports district, but there is enough nearby to fill a gap between sessions. Pavilion Bukit Jalil, the newer large mall next to the complex, has food courts, restaurants and air-conditioning. It is where many spectators eat between matches.
 
-- They move seats or head to the concourse only between games or at the interval at 11 points, not mid-rally.
-- They bring a Malaysian flag or clapper if they want to join the home end. Visiting fans with their own colours are common too.
-- They pay by card or e-wallet at most food stalls and in the nearby mall. Touch 'n Go cards cover the LRT.
-- They go straight for the LRT after evening sessions, since Grab demand jumps once the arena empties.
+Bukit Jalil Recreational Park is close by, with shaded paths that are pleasant in the cooler early morning. For something more local, Sri Petaling is one LRT stop away. It has a dense spread of Chinese and mamak eateries that stay busy late, which suits a night session.
 
-The Malay name to know is *Kejohanan Badminton Terbuka Malaysia*, which you'll see on local signage and in the Malay-language press.
-
-## Around the arena
-
-Bukit Jalil is a suburban district south of the city centre, and the sports complex dominates it. Pavilion Bukit Jalil, a large shopping mall nearby, is where many fans eat between sessions. Its food court and restaurants handle crowds far better than the arena concourse does.
-
-Bukit Jalil Recreational Park, a green space with walking paths, sits close to the complex for a quiet stretch between sessions. Visitors staying several days usually base themselves in Bukit Bintang or around KL Sentral and ride the LRT out each day. The trip takes roughly half an hour, depending on connections.
+For dates, ticket links and other tournament details, the organiser's home is bam.org.my.

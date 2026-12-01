@@ -1,12 +1,12 @@
 ---
 title: 'Yonex Sunrise India Open (BWF Badminton): Dates, Tickets & Venue (New Delhi)'
-description: The Yonex Sunrise India Open (BWF Badminton) takes place in mid-January 2027 at Indira Gandhi Arena in New Delhi's ITO and IP Estate area, a short walk from Indraprastha Metro station on the Blue Line.
+description: The Yonex Sunrise India Open 2027, a BWF World Tour Super 750 badminton tournament in New Delhi, runs from 2 to 7 February 2027.
 country: India
 region: New Delhi
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2027-01-12'
-eventEndDate: '2027-01-18'
+eventStartDate: '2027-02-02'
+eventEndDate: '2027-02-07'
 eventRecurring: true
 eventVenue: Indira Gandhi Arena
 eventOrganizer:
@@ -25,73 +25,68 @@ gallery: []
 tags:
   - new delhi
   - event
-quickAnswer: The Yonex Sunrise India Open (BWF Badminton) takes place in mid-January 2027 at Indira Gandhi Arena in New Delhi's ITO and IP Estate area, a short walk from Indraprastha Metro station on the Blue Line. It is a BWF World Tour Super 750 tournament, so the draw brings in top international players across all five disciplines. The organiser's official site carries the exact dates and ticket links.
+quickAnswer: The Yonex Sunrise India Open 2027, a BWF World Tour Super 750 badminton tournament in New Delhi, runs from 2 to 7 February 2027. It moves from its usual mid-January slot to early February after players complained about Delhi's winter air. Recent editions were played at the Indira Gandhi Stadium complex near ITO, and the Badminton Association of India (BAI) organises the event and handles tickets.
 faq:
-  - q: When is the Yonex Sunrise India Open 2027?
-    a: It takes place in mid-January 2027, its usual slot early in the BWF World Tour calendar. The organiser's official site lists the exact day-by-day schedule.
-  - q: Where is the tournament held and which metro station is closest?
-    a: It is held at Indira Gandhi Arena, inside the Indira Gandhi Sports Complex near ITO in New Delhi. Indraprastha station on the Blue Line is the closest, about a 10–15 minute walk. ITO station on the Violet Line is another option.
-  - q: Which day is best to attend?
-    a: The early rounds put several matches on multiple courts at once, so you see the most badminton for one ticket. The final day has a single show court and decides all five titles. Many fans attend one session of each.
-  - q: Where are tickets sold?
-    a: Ticket links are on the official site of the organiser, the Badminton Association of India. Prices are posted there too.
-  - q: What should I expect from the weather in mid-January?
-    a: It is Delhi's coldest stretch of the year. Foggy mornings often delay flights and trains, and evenings get cold, so spectators bring a warm layer for the trip back from the arena.
+  - q: When is the India Open 2027?
+    a: The Yonex Sunrise India Open 2027 runs from Tuesday 2 to Sunday 7 February 2027 in New Delhi. The finals are on the Sunday. It moved from its usual mid-January slot because of complaints about Delhi's winter air, and it returns to late January in 2028.
+  - q: Where is the India Open played?
+    a: Recent editions were held at the Indira Gandhi Stadium complex near ITO in central New Delhi. Indraprastha station on the Blue Line is the nearest Metro stop. ITO on the Violet Line is a short auto-rickshaw ride away.
+  - q: Where are tickets and the schedule published?
+    a: The Badminton Association of India organises the tournament and publishes tickets and the schedule on its official site. Daily order of play also appears on the BWF's tournament pages.
+  - q: Which days are best to attend?
+    a: The first two days have the most matches, with every court in use from morning into the evening. For fewer matches with higher stakes, Saturday has the semi-finals and Sunday has the finals on a single show court.
+  - q: What can I bring into the stadium?
+    a: There is a security check at the gate, and outside food, bottles and large bags are usually restricted. Fans who carry light get through fastest. UPI QR payment is widely used at the food stalls inside.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## Several courts at once, then just one
+## Six days of shuttles in February
 
-Early in the week, the arena floor holds several courts at once. Shuttles go up from three or four rallies side by side. Line judges sit on low chairs at the edges, and a scoreboard hangs over each court.
+This edition starts on a Tuesday, 2 February 2027, and ends with finals on Sunday, 7 February. Inside the hall, several courts sit side by side under bright overhead lighting. The early rounds run across all of them at once, so a single seat can put two or three matches in view.
 
-By the weekend the floor has been cleared down to a single show court. The same bowl that felt like a trade fair on day one now points every seat at one net. That shift in mood is the reason many fans come for both ends of the week.
+As a Super 750, the India Open is in the BWF World Tour's second-highest tier, below only the Super 1000 events. That status means ranking points and prize money that draw most of the world's top players. All five disciplines are contested:
 
-This is a BWF World Tour Super 750 event, one tier below the season's top tournaments. That ranking draws top international players. It also brings strong groups of travelling fans from East and Southeast Asia, so you will see flags and chants from several countries in the stands.
+- Men's singles
+- Women's singles
+- Men's doubles
+- Women's doubles
+- Mixed doubles
 
-## Dates and how the week runs
+## Why the dates moved
 
-The 2027 edition takes place in mid-January, in its usual slot early in the badminton calendar. The Badminton Association of India hosts it, and the organiser's official site carries the day-by-day dates and the ticket links.
+For years the India Open opened the season in mid-January. The BWF's 2027–2028 calendar, announced on 30 June 2026, pushes the 2027 edition to early February. Players had complained about Delhi's winter air quality, which is often at its worst in January. The tournament returns to late January in 2028.
 
-Super 750 tournaments typically follow the same pattern:
+Early February in Delhi usually brings cool mornings and evenings and milder afternoons. The haze can still linger, so visitors with asthma often carry a mask for the trip across town. Indoors, the hall is a separate world: no wind, steady light and the squeak of court shoes.
 
-- **Early rounds:** a full day on several courts, with men's and women's singles plus men's, women's and mixed doubles all running together.
-- **Quarter-finals:** fewer matches, and the crowd builds.
-- **Semi-finals and finals:** one show court, with all five titles decided on the last day.
+## Inside the Indira Gandhi Stadium complex
 
-Many visitors buy early-round sessions because they can watch several matches at once, and finals day for the atmosphere. On the early days, a ticket often gets you an afternoon of court-hopping without leaving your seat.
+Recent editions were played at the Indira Gandhi Stadium complex. This large sports campus was built for the 1982 Asian Games and upgraded for the 2010 Commonwealth Games. It sits beside the Yamuna, just east of the ITO crossing and Vikas Marg, with several indoor arenas spread across the grounds.
 
-## Getting to Indira Gandhi Arena
+The Delhi Metro is the easiest way in. Indraprastha station on the Blue Line is the closest stop, within walking distance of the complex. ITO station on the Violet Line is a short auto-rickshaw ride away. Taxis and app cabs can be slow on the roads around ITO in the evening, so many fans use the Metro and walk the last stretch.
 
-The arena sits inside the Indira Gandhi Sports Complex, near ITO in central-east Delhi. It was built for the 1982 Asian Games and is one of the largest indoor arenas in India. From the outside it is a broad concrete drum.
+## Following the draw from round one to the finals
 
-**Indraprastha Metro station (Blue Line)** is the closest station, about a 10–15 minute walk away. ITO station on the Violet Line also works if you are coming from the south. The Delhi Metro is how most spectators arrive, because traffic around the ITO junction is heavy in the evening.
+In the first two days, the round of 32 fills every court from morning into the evening. This is the best value for anyone who likes variety: top seeds, qualifiers and rising players often compete under the same roof. Moving between courts during breaks lets you see more than one match.
 
-Auto-rickshaws and app cabs drop off along the Ring Road side. After the night sessions, the crowd walking back to Indraprastha thins out quickly, and lines at the metro gates move fast.
+From Friday the field narrows to quarter-finals, then semi-finals on Saturday. The finals on Sunday are played one after another on a single show court. Daily order of play comes from the BWF tournament software and the organiser. Session timings vary from day to day.
 
-## Between rallies: crowd etiquette at the arena
+India's own history at this event gives the home crowd plenty to shout about. Saina Nehwal and Kidambi Srikanth won the singles titles in 2015, and P.V. Sindhu took the women's title in 2017. In 2022 Lakshya Sen won the men's singles, while Satwiksairaj Rankireddy and Chirag Shetty won the men's doubles.
 
-Badminton crowds follow a rhythm, and the regulars keep to it. Everyone goes quiet the moment a player sets up to serve. The noise only starts once the shuttle hits the floor.
+## Getting through the gates and into the noise
 
-- **Moving seats:** people wait for the end of a rally, or better, the change of ends, before walking along a row.
-- **Photography:** flash is off for the whole match. The players are tracking a white shuttle under bright lights.
-- **Cheering:** Indian players get the loudest roars. Visiting fan groups answer with their own chants, and good rallies get applause from both sides.
-- **Security:** a bag check runs at the entrance, so fans tend to bring a small bag and keep power banks to a minimum.
+The Badminton Association of India publishes tickets and the tournament schedule on its official site. At the gate, security works like it does at most Indian stadiums. Expect a bag check and a pat-down, plus limits on outside food, water bottles and large bags. Fans who carry light usually get through fastest.
 
-Phones held up for long rally videos block the rows behind. Most people film the final points of a game, not the whole match.
+Inside, the crowd is loud and partisan. Chants of "India, India" come up whenever a home player wins a long rally. There are a few habits that keep you on good terms with the umpire and your neighbours:
 
-## Delhi in January
-
-Mid-January is the cold heart of Delhi's winter. Mornings are often foggy, and that fog regularly delays flights and long-distance trains into the city. Many visitors build in a spare day for this reason.
-
-Inside, the arena is a sheltered place to spend a winter afternoon. Outside, evenings turn cold quickly, so regulars carry a jacket for the walk back to the metro. Air quality can be poor at this time of year, and some travellers pack a well-fitted mask.
+- Sit down and stay quiet during rallies. Move to and from your seat only between points or at the interval.
+- Keep camera flash off. Players track a fast shuttle under the lights.
+- Use UPI for snacks and chai. QR-code payment is standard across Delhi, though carrying a little cash covers any gaps.
+- Expect delays on later matches. The schedule often shifts when earlier matches run long.
 
 ## Around ITO between sessions
 
-The arena sits close to several landmarks of central Delhi, which helps fill the gaps between sessions.
+The complex is well placed for short trips out. Raj Ghat, the memorial to Mahatma Gandhi, is just to the north along the river. The ruins of Feroz Shah Kotla, a 14th-century citadel, sit a short ride west off Bahadur Shah Zafar Marg.
 
-- **Raj Ghat**, the memorial to Mahatma Gandhi, is a short ride south-east along the Ring Road.
-- **Purana Qila** and **Pragati Maidan** lie a little further south, toward India Gate.
-- **Daryaganj** and **Old Delhi**, with Jama Masjid and the lanes of Chandni Chowk, are north of ITO.
-
-Visitors usually stay around **Connaught Place**, which is a few metro stops away and has the widest choice of hotels and restaurants. From there, a ride on the Blue Line puts you at Indraprastha without changing lines.
+Further on, Daryaganj leads into Old Delhi, the Red Fort and Jama Masjid, which is where many visitors spend an idle morning before an afternoon session. India Gate and Kartavya Path are a few kilometres south. Most fans who come for the whole week stay in central areas such as Connaught Place, which has Blue Line trains straight to Indraprastha.

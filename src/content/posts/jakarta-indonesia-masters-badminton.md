@@ -1,12 +1,12 @@
 ---
 title: 'Indonesia Masters (Badminton): Dates, Tickets & Venue (Jakarta)'
-description: The Indonesia Masters (Badminton) is held at Istora Senayan, the indoor arena of the Gelora Bung Karno sports complex in Jakarta's Senayan district.
+description: The Indonesia Masters (Badminton) 2027 in Jakarta runs from 9 to 14 February 2027 at Istora Senayan, inside the Gelora Bung Karno sports complex, and the organiser PBSI (Badminton Association of Indonesia) handles tickets.
 country: Indonesia
 region: Jakarta
 category: event
 pubDate: '2026-11-12'
-eventStartDate: '2027-01-19'
-eventEndDate: '2027-01-24'
+eventStartDate: '2027-02-09'
+eventEndDate: '2027-02-14'
 eventRecurring: true
 eventVenue: Istora Senayan
 eventOrganizer:
@@ -31,77 +31,72 @@ gallery:
 tags:
   - jakarta
   - event
-quickAnswer: The Indonesia Masters (Badminton) is held at Istora Senayan, the indoor arena of the Gelora Bung Karno sports complex in Jakarta's Senayan district. The 2027 edition is scheduled for January 19–24, and tickets are sold by session. Finals weekend draws the loudest, fullest crowds, while the early rounds on weekdays spread more matches across several courts at once.
+quickAnswer: The Indonesia Masters (Badminton) 2027 in Jakarta runs from 9 to 14 February 2027 at Istora Senayan, inside the Gelora Bung Karno sports complex, and the organiser PBSI (Badminton Association of Indonesia) handles tickets. It is a BWF World Tour Super 500 event that has moved this year from late January to mid-February. Finals day is Sunday 14 February, and the MRT along Jalan Sudirman is the usual way in.
 faq:
   - q: When is the Indonesia Masters 2027?
-    a: The 2027 edition is scheduled for January 19–24 at Istora Senayan in Jakarta. The 2026 edition ran January 20–25, so the tournament keeps to its usual late-January slot.
+    a: It takes place from Tuesday 9 February to Sunday 14 February 2027. The finals are on Sunday 14 February. The BWF's 2027–2028 calendar moved the tournament from its usual late-January slot.
   - q: Where is the Indonesia Masters held?
-    a: At Istora Senayan, the indoor arena of the Gelora Bung Karno sports complex in Senayan, Jakarta. It sits just off Jalan Sudirman.
+    a: At Istora Senayan (Istora Gelora Bung Karno), the indoor arena inside the Gelora Bung Karno sports complex in central Jakarta. It's the home venue of Indonesian badminton.
   - q: How do I get to Istora Senayan by public transport?
-    a: Take the MRT Jakarta North–South line to Istora or Senayan station; both are a short walk away. You can also take TransJakarta Corridor 1 to the Gelora Bung Karno stop. Gojek and Grab motorbike taxis are the fastest option by road.
+    a: Take the MRT Jakarta North–South line to Istora station, a short walk from the complex, or to Senayan station one stop south. TransJakarta Corridor 1 buses along Jalan Sudirman stop at the Gelora Bung Karno shelter.
+  - q: Who sells tickets for the Indonesia Masters?
+    a: The organiser, PBSI (the Badminton Association of Indonesia), handles ticketing through its official channels. Seating categories and prices come from the organiser.
   - q: Which day is best to attend?
-    a: The early-round weekdays give you the most matches, played on several courts at once. Friday through Sunday covers the quarterfinals, semifinals and finals, with the loudest and fullest crowds, especially on Sunday.
-  - q: Who organises the tournament and sells tickets?
-    a: PBSI, the Badminton Association of Indonesia, organises the event. Ticket tiers and seating plans sit with PBSI and the tournament's official channels, and tickets are sold per session.
+    a: Early rounds have the most matches, on several courts at once, so they are good value for watching lots of play. The weekend semi-finals and the Sunday 14 February finals have the fullest crowds and the loudest atmosphere.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## A roof built for noise
+## Six days of noise in Senayan
 
-Istora Senayan is a round hall with tiered seating that rises steeply on every side. When an Indonesian pair walks out, the whole bowl answers. Inflatable clappers bang together, a drum keeps time somewhere high in the stands, and the chant of "In-do-ne-sia!" rolls around the ring.
+A shuttle hit by an Indonesian pair gets a roar that hardly ever drops below full volume. That's the Indonesia Masters at Istora Senayan, an indoor arena with tiers of seating rising steeply on every side of the courts. The sound has nowhere to go but back down onto the players.
 
-Players on the BWF World Tour talk about this arena the way footballers talk about famous home grounds. The sound is part of the event and one of the reasons to go. For fans used to polite clapping between rallies, the atmosphere here is much closer to a derby match.
+The 2027 edition runs from Tuesday 9 February to Sunday 14 February. It is a BWF World Tour Super 500, one rung below the sport's biggest tour stops. You still get top-tier fields in all five disciplines: men's and women's singles, men's and women's doubles, and mixed doubles.
 
-## Dates and the shape of the week
+## Why February this time
 
-The 2027 edition is scheduled for January 19–24. Last year's ran January 20–25, so the tournament keeps to the same late-January slot.
+The date is new. The BWF's 2027–2028 calendar, announced on 30 June 2026, moved the Indonesia Masters out of its usual late-January slot to mid-February. The 2027 edition falls about three weeks later in the year than earlier editions did.
 
-Over the week, the draw shrinks like this:
+February falls in Jakarta's rainy season. Afternoon downpours are common and they can stop traffic around Senayan. Inside the arena nothing changes. Outside, regulars carry a compact umbrella and leave extra travel time between sessions.
 
-- **Early days:** first rounds across all five events (men's singles, women's singles, men's doubles, women's doubles, mixed doubles), played on several courts at the same time
-- **Friday:** quarterfinals
-- **Saturday:** semifinals
-- **Sunday:** finals, played one at a time on a single show court
+## Istora Senayan and getting in
 
-Early rounds give you the most badminton for each session. Finals day gives you the atmosphere.
+Istora was built for the 1962 Asian Games. It sits within Gelora Bung Karno, the large sports complex in central Jakarta that also contains the main GBK stadium. Many Indonesians call the badminton arena simply "Istora," and it is the home ground of Indonesian badminton.
 
-## Tickets and sessions
+Getting there:
 
-Each ticket is for one session. The organiser is PBSI, the Badminton Association of Indonesia, and ticket tiers, prices and seating plans sit with PBSI and the tournament's official channels. No figures are given here because none have been verified.
+- **MRT Jakarta:** the North–South line runs beneath Jalan Jenderal Sudirman, and Istora station is a short walk from the complex's eastern gates. Senayan station is the next stop south.
+- **TransJakarta:** Corridor 1 buses run along Sudirman and stop at the Gelora Bung Karno shelter.
+- **Ride-hailing:** Gojek and Grab cars and motorbike taxis drop off around the complex. Pick-up points get badly congested as a session empties.
 
-Weekday tickets usually leave seats spare. The weekend sessions, especially Sunday, are the ones local fans fight over. Indonesian doubles pairs have a big following, and their matches fill the hall fastest.
+Most visitors stay around Senayan or along the Sudirman corridor, where a hotel is a short MRT hop or a walk from the gates.
 
-Seats higher up in the bowl look straight down onto the courts, which suits the multi-court early rounds. Lower seats put you close enough to hear the shoes squeak on court.
+## Cheering the way Istora does
 
-## Getting to Senayan
+Crowd noise isn't kept to polite applause between rallies. It builds through a rally and explodes when an Indonesian player wins a point. Chants of "In-do-ne-sia!" roll around the stands, and home fans often bring inflatable clappers and wear red and white.
 
-The Gelora Bung Karno complex sits on the western side of Jalan Sudirman. That puts it on Jakarta's main north–south public transport axis.
+What regulars usually do:
 
-- **MRT Jakarta:** the North–South line runs along Sudirman. The Istora and Senayan stations are both a short walk from the complex gates.
-- **TransJakarta:** Corridor 1 buses stop at Gelora Bung Karno.
-- **Ride-hailing:** Gojek and Grab motorbike taxis get through traffic better than cars, and drivers know "Istora GBK" as a drop-off.
+- **Pay with QR or e-wallet.** QRIS codes, GoPay and OVO are everywhere around GBK, including food stalls. Carrying a few rupiah notes still helps at smaller vendors.
+- **Eat outside the arena.** The complex and the streets around it have plenty of food stalls. Senayan City, Plaza Senayan and FX Sudirman are nearby malls with food courts and air conditioning.
+- **Walk out to Sudirman after the final session.** It's usually quicker than waiting for a car at the gates, and you can pick up the MRT or a ride there.
+- **Learn the locals' names.** Fans shout players' nicknames, and joining in gets a laugh from the people next to you.
 
-January is the middle of the rainy season. Afternoon downpours are common and can bring Sudirman traffic to a crawl, which is why so many fans take the MRT rather than a car on match days.
+Foreign fans are welcome to cheer for their own players. The crowd tends to applaud good badminton from anyone, though it saves its loudest noise for the home side.
 
-## Cheering, queuing and paying at the Istora
+## How the week unfolds
 
-The crowd follows a few unwritten rules.
+The draw shrinks each day. Early rounds pack many matches onto several courts, so a single ticket gets you a long day of badminton. In the closing rounds play narrows to one court, and the matches are fewer but carry much more at stake.
 
-- **Join in, but time it.** Fans go silent while the server prepares and then explode after the point. Nobody minds noise between rallies, but noise during one gets you glared at.
-- **Clappers and flags** are part of the scene. Red and white is the default colour scheme, and plenty of visitors buy a clapper from the sellers outside.
-- **Applaud the visitors too.** Fans here know their badminton, and a great rally from a Japanese, Korean or Chinese player gets real applause.
-- **Pay with your phone.** QRIS codes, Indonesia's standard payment QR, are everywhere, from food stalls to drink sellers. A stored-value transit card or local e-wallet makes the MRT and TransJakarta easier too.
+Fans who want quantity usually come midweek, when courts run side by side and you can wander between matches. Fans who want atmosphere aim for the weekend. Sunday 14 February is finals day, with five titles decided one after another and Istora at its loudest.
 
-Many visiting fans carry a light rain jacket. The walk from the station to the arena is in the open.
+## Tickets and official information
 
-## Between sessions around GBK
+PBSI, the Badminton Association of Indonesia, organises the tournament and handles ticketing through its official channels. Session structure and seating categories come from the organiser, as do prices. This guide quotes none of them.
 
-The complex is large and green by Jakarta standards. The walkways between the venues fill with joggers and families, and Gelora Bung Karno's main football stadium rises just beyond the arena.
+Order of play is set by the tournament each day once results come in. The BWF tournament software shows draws and results as matches finish. Fans often follow it on their phones between sessions to see which courts are worth watching.
 
-When you need air-conditioning and a proper meal, three malls are close by:
+## Around the complex between matches
 
-- **Plaza Senayan** and **Senayan City**, across the road on the southern side, both with large food courts
-- **FX Sudirman**, near the northern edge of the complex
-
-Fans usually head to one of these during the gap between afternoon and evening sessions. Food vendors also set up outside the arena on match days, selling quick snacks and iced drinks.
+Gelora Bung Karno is more than a venue: its tree-lined paths and open spaces are used for jogging and weekend exercise by Jakartans. Between sessions you can walk a lap past the main stadium. Or cross Sudirman into the malls for air conditioning and a proper meal. Further north, the Sudirman–Thamrin corridor leads to Bundaran HI and, beyond it, the National Monument (Monas).
