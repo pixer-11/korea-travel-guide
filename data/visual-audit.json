@@ -7973,8 +7973,8 @@
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/1/1a/Mer_de_Glace_grotte_1.JPG": {
   "slug": "chamonix-grotte-de-glace",
   "verdict": "MATCH",
-  "reason": "patrol replace: Ice cave with glacial formations, Chamonix setting",
-  "at": "2026-11-28T19:36:05.419Z"
+  "reason": "patrol replace: Ice cave with glacial features and visitor setup",
+  "at": "2026-12-01T19:36:54.977Z"
  },
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/Mer_de_Glace_grotte_7.JPG": {
   "slug": "chamonix-grotte-de-glace",
@@ -7982,11 +7982,29 @@
   "reason": "patrol replace: Ice cave with colored LED lighting installation",
   "at": "2026-11-24T19:36:59.885Z"
  },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/Mer_de_Glace_grotte_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "UNMEASURED",
+  "reason": "patrol retry: width: unknown (<640) — could not measure",
+  "at": "2026-12-01T19:36:51.911Z"
+ },
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/9/9b/Mer_de_Glace_grotte_14.JPG": {
   "slug": "chamonix-grotte-de-glace",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Close-up fragment of ice texture, not representative view",
   "at": "2026-11-14T19:37:50.651Z"
+ },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/9/9b/Mer_de_Glace_grotte_14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "UNMEASURED",
+  "reason": "patrol retry: width: unknown (<640) — could not measure",
+  "at": "2026-12-01T19:36:51.670Z"
+ },
+ "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/9/9e/Mer_de_Glace_grotte_8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": {
+  "slug": "chamonix-grotte-de-glace",
+  "verdict": "UNMEASURED",
+  "reason": "patrol retry: width: unknown (<640) — could not measure",
+  "at": "2026-12-01T19:36:51.790Z"
  },
  "chamonix-grotte-de-glace\u0001https://upload.wikimedia.org/wikipedia/commons/b/bc/Mer_de_Glace_grotte_4.JPG": {
   "slug": "chamonix-grotte-de-glace",
@@ -8011,6 +8029,18 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Chamonix cable car station with branded gondola visible",
   "at": "2026-11-29T19:36:18.939Z"
+ },
+ "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
+  "slug": "chamonix-telepherique-aiguille-du-midi",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Alpine glacier view from high altitude, Chamonix region",
+  "at": "2026-12-01T19:37:00.884Z"
+ },
+ "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_G0DKHdIyCxO5VLR0DUmgrcR0lxO_qZSHcBVqwcr-aMY.jpg": {
+  "slug": "chamonix-telepherique-aiguille-du-midi",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Interior cable car view, not showing the Aiguille du Midi itself",
+  "at": "2026-12-01T19:36:58.688Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://upload.wikimedia.org/wikipedia/commons/7/75/Chamonix_-_Le_Telepherique_de_l_aiguille_du_midi_-_panoramio.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -11986,6 +12016,12 @@
   "reason": "event publish gate: Shows venue garden/house at Garden of Morning Calm",
   "at": "2026-11-18T21:11:00.747Z"
  },
+ "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/11155708_bAVE-MBPBYY_G3Kb1ZixCHvAdQQ9NKqGRshzq0mS9L4.jpg": {
+  "slug": "gardena-nam-kitchen",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up dish shot, not the venue itself",
+  "at": "2026-12-01T19:37:09.319Z"
+ },
  "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/177941_KbxqBeUk5wuaAYTblRP3iPENf_UrEGGivd0FSuweJKo.jpg": {
   "slug": "gardena-nam-kitchen",
   "verdict": "MATCH",
@@ -12003,6 +12039,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Close-up of flower in bowl, not venue",
   "at": "2026-11-29T09:30:43.024Z"
+ },
+ "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/757444_6CccCd11E-0GaIMvNPfRJb_DuZH1b2HDYFkv62vxtp4.jpg": {
+  "slug": "gardena-nam-kitchen",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up dish shot, not venue's place or room",
+  "at": "2026-12-01T19:37:10.759Z"
  },
  "gardena-nam-kitchen\u0001https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Kitchen_in_Nam_Long_Congee_Shop.jpg/3840px-Kitchen_in_Nam_Long_Congee_Shop.jpg": {
   "slug": "gardena-nam-kitchen",
@@ -25404,6 +25446,18 @@
   "reason": "Milan storefront with Langosteria signage visible",
   "reasonKo": "랑고스테리아 간판이 있는 밀라노 매장",
   "at": "2026-08-03T14:32:10.468Z"
+ },
+ "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1056953_5hrbGeG6tpRe4xideMqmeQ1seu_Z5EUPh6ZPfnZ3tQw.jpg": {
+  "slug": "milan-lubna-restaurant-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of drink and dish, not venue",
+  "at": "2026-12-01T19:37:20.798Z"
+ },
+ "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_-ALSjZ2zFf6aQVigDPhcS6hzHhIXQT-u1G8SJ3C5W6w.jpg": {
+  "slug": "milan-lubna-restaurant-bar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of food, not the venue itself",
+  "at": "2026-12-01T19:37:19.457Z"
  },
  "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_O4e6f7kBe7KhWzHEJi5h2um5GiRTzZNJzF15hAtk7ig.jpg": {
   "slug": "milan-lubna-restaurant-bar",
@@ -39539,6 +39593,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Isolated coffee cup shot, not representative venue view",
   "at": "2026-11-29T09:39:17.112Z"
+ },
+ "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/67407767_N5yAckd1oYzEdSAVEvAXp8jNNoZ53XEMrWtpmobGgjw.jpg": {
+  "slug": "tashkent-jumanji-restaurant",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Exterior of Jumanji Restaurant in Tashkent",
+  "at": "2026-12-01T19:37:29.360Z"
  },
  "tashkent-kaleo-tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/20180603_N%C3%BCrnberg_Rock_im_Park_Kaleo_0005.jpg/3840px-20180603_N%C3%BCrnberg_Rock_im_Park_Kaleo_0005.jpg": {
   "slug": "tashkent-kaleo-tashkent",

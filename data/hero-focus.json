@@ -8918,5 +8918,13 @@
    "x": 50,
    "y": 45
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Vistas_de_Bahia_Blanca_%2808%29.jpg/1280px-Vistas_de_Bahia_Blanca_%2808%29.jpg": {
+  "w": 1280,
+  "h": 854,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
  }
 }

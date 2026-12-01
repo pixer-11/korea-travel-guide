@@ -6,13 +6,13 @@ region: Chamonix
 category: hidden-gem
 pubDate: '2026-09-29T07:50:49.926Z'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg
+  url: https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg
   credit: 'Photo: Foursquare user content (Aiguille du Midi Cable Car (Téléphérique de l''Aiguille du Midi))'
   license: foursquare
   source: https://foursquare.com/v/4bc197ce920eb7139cfa1a2c
   focus:
-    x: 60
-    'y': 35
+    x: 50
+    'y': 55
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/8/8d/France_ARA_74_Chamonix-Mont-Blanc_Aiguille_du_Midi_01.jpg
     credit: 'Photo: Calips / Wikimedia Commons (CC BY-SA 3.0)'
@@ -46,7 +46,6 @@ faq:
     a: In peak season, yes. Tickets with timed boarding slots are sold on the Compagnie du Mont-Blanc website, and current prices are posted there. Walk-up slots on clear summer days can sell out early.
 aiGenerated: true
 updatedDate: '2026-09-29'
-draft: true
 ---
 Stand on the Place de l'Aiguille du Midi and look straight up. The cables leave the station roof and run towards a granite needle so high it looks painted onto the sky. That needle is where you are going: 3,842 metres up, directly across the glaciers from Mont Blanc. The trip takes about twenty minutes. You start among Chamonix's bakeries and finish in air that makes a flight of stairs feel like work.
 

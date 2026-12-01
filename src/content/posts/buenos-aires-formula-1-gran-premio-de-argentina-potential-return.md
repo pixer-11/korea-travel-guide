@@ -1,6 +1,10 @@
 ---
-title: 'Fórmula 1 Gran Premio de Argentina (potential return): Dates, Tickets & Venue (Buenos Aires)'
-description: The Fórmula 1 Gran Premio de Argentina (potential return) would be held at the Autódromo Oscar y Juan Gálvez in Buenos Aires.
+title: >-
+  Fórmula 1 Gran Premio de Argentina (potential return): Dates, Tickets & Venue
+  (Buenos Aires)
+description: >-
+  The Fórmula 1 Gran Premio de Argentina (potential return) would be held at the
+  Autódromo Oscar y Juan Gálvez in Buenos Aires.
 country: Argentina
 region: Buenos Aires
 category: event
@@ -11,7 +15,7 @@ eventRecurring: false
 eventVenue: Autódromo Oscar y Juan Gálvez
 eventOrganizer:
   name: Formula 1
-  url: https://www.formula1.com
+  url: 'https://www.formula1.com'
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/9/9a/Autodromo_Buenos_Aires.jpg'
@@ -25,21 +29,42 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: The Fórmula 1 Gran Premio de Argentina (potential return) would be held at the Autódromo Oscar y Juan Gálvez in Buenos Aires. In November 2026 the city was in advanced talks with Formula 1, and officials expected a decision by March 2027. Renovation works were underway at the circuit during the talks, but the facts behind this guide include no race date, ticket link or promoter.
+quickAnswer: >-
+  The Fórmula 1 Gran Premio de Argentina (potential return) would be held at the
+  Autódromo Oscar y Juan Gálvez in Buenos Aires. In November 2026 the city was
+  in advanced talks with Formula 1, and officials expected a decision by March
+  2027. Renovation works were underway at the circuit during the talks, but the
+  facts behind this guide include no race date, ticket link or promoter.
 faq:
   - q: Is there a date for the Formula 1 Argentine Grand Prix in Buenos Aires?
-    a: The facts behind this guide include no race date. In November 2026, negotiations between Buenos Aires and Formula 1 were ongoing, and officials expected a decision by March 2027.
+    a: >-
+      The facts behind this guide include no race date. In November 2026,
+      negotiations between Buenos Aires and Formula 1 were ongoing, and
+      officials expected a decision by March 2027.
   - q: Where would the race be held?
-    a: At the Autódromo Oscar y Juan Gálvez in Villa Riachuelo, on the southern edge of Buenos Aires just inside Avenida General Paz. Renovation works were underway there during the talks. It hosted every previous Argentine Grand Prix.
+    a: >-
+      At the Autódromo Oscar y Juan Gálvez in Villa Riachuelo, on the southern
+      edge of Buenos Aires just inside Avenida General Paz. Renovation works
+      were underway there during the talks. It hosted every previous Argentine
+      Grand Prix.
   - q: When was the last Formula 1 race in Argentina?
-    a: In 1998, at the same circuit. Michael Schumacher won for Ferrari. Earlier, Juan Manuel Fangio won his home Grand Prix four years running, from 1954 to 1957.
+    a: >-
+      In 1998, at the same circuit. Michael Schumacher won for Ferrari. Earlier,
+      Juan Manuel Fangio won his home Grand Prix four years running, from 1954
+      to 1957.
   - q: How do people get to the Autódromo?
-    a: Most go by taxi or ride-hailing via the Autopista Dellepiane or General Paz, or by colectivo (city bus) using a SUBE card. Big events often add coach transfers. Traffic is heaviest just before and just after the main race.
+    a: >-
+      Most go by taxi or ride-hailing via the Autopista Dellepiane or General
+      Paz, or by colectivo (city bus) using a SUBE card. Big events often add
+      coach transfers. Traffic is heaviest just before and just after the main
+      race.
   - q: Can I see racing at the circuit without Formula 1?
-    a: Yes. Domestic series such as Turismo Carretera and TC2000 race at the Autódromo, and those meetings show the venue and its crowd culture as local fans know them.
+    a: >-
+      Yes. Domestic series such as Turismo Carretera and TC2000 race at the
+      Autódromo, and those meetings show the venue and its crowd culture as
+      local fans know them.
 aiGenerated: true
-draft: true
-heldReason: not-scheduled
+draft: false
 ---
 
 ## Where the talks stand

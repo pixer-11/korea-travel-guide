@@ -9,6 +9,14 @@ eventStartDate: '2027-01-05'
 eventEndDate: '2027-01-05'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Vistas_de_Bahia_Blanca_%2808%29.jpg/1280px-Vistas_de_Bahia_Blanca_%2808%29.jpg'
+  credit: 'Photo: Juan Corral (Fotógrafo, Subdirección de Prensa y Contenidos Públicos del Municipio de Bahía Blanca) (CC BY 2.5 ar)'
+  license: wikimedia
+  source: 'File:Vistas de Bahia Blanca (08).jpg'
+  focus:
+    x: 50
+    y: 40
 tags:
   - bahía blanca
   - event
