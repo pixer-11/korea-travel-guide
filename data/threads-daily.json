@@ -132,28 +132,31 @@
     "bangkok-fujii-kaze-bangkok",
     "boulogne-billancourt-k-pop-forever-paris",
     "tbilisi-nazareth-world-tour-tbilisi",
-    "barcelona-jay-wheeler-concert"
+    "barcelona-jay-wheeler-concert",
+    "bali-cure-bali"
   ],
-  "lastSentDay": "2026-12-01",
+  "lastSentDay": "2026-12-02",
   "material": {
-    "day": "2026-12-01",
-    "slug": "barcelona-jay-wheeler-concert",
-    "title": "Jay Wheeler Concert: Dates, Tickets & Venue (Barcelona)",
+    "day": "2026-12-02",
+    "slug": "bali-cure-bali",
+    "title": "Cure Bali in Bali",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-01-barcelona-jay-wheeler-concert-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-01-barcelona-jay-wheeler-concert-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-4.jpg"
     ],
-    "igCaption": "Jay Wheeler brings \"La Voz Favorita\" to Palau Sant Jordi on Dec 19, 2026, the Olympic arena shaped like a shell on Montjuïc hill. Expect slow-song singalongs, phone torches, and a steep climb up to the Olympic ring before the show.\n\n#Barcelona #Spain #events #travel #wanderatlas #JayWheeler #PalauSantJordi #Montjuic #TravelGuide #ConcertTravel\n📷 Photo: Jose Javy Ferrer / Wikimedia Commons (CC BY 3.0) (edited)",
-    "thOption": "Jay Wheeler's fans call him \"La Voz Favorita\" — would you brave a windy December night atop Montjuïc for an arena full of slow-song singalongs and phone torches?",
-    "link": "https://wanderatlasguides.com/posts/barcelona-jay-wheeler-concert/"
+    "igCaption": "Singapore's Michelin-starred Cure has landed in Bali, tucked inside the brand-new Regent Bali Canggu. Expect European technique colliding with bold Asian flavor, plus Canggu's beach clubs and cafés for the rest of the day.\n\n#CUREBali #Bali #Indonesia #foodie #travel #wanderatlas #Canggu #CureBali #MichelinStar #TravelIndonesia\n📷 Photo: Foursquare user content (Cure Bali) (edited)",
+    "thOption": "Chef Andrew Walsh earned his Michelin star in Singapore fusing European technique with Asian flavor, now he's brought that same idea to Bali. Would you choose a buzzy new resort restaurant over a local warung for your big Bali dinner?",
+    "link": "https://wanderatlasguides.com/posts/bali-cure-bali/"
   },
   "social": {
-    "thDay": "2026-12-01",
-    "thId": "18112569929249958",
-    "igDay": "2026-11-30",
-    "igId": "17988598866104798",
-    "thSlug": "barcelona-jay-wheeler-concert",
-    "igSlug": "tbilisi-nazareth-world-tour-tbilisi",
+    "thDay": "2026-12-02",
+    "thId": "18444475909176178",
+    "igDay": "2026-12-02",
+    "igId": "18127261786931227",
+    "thSlug": "bali-cure-bali",
+    "igSlug": "bali-cure-bali",
     "history": [
       {
         "day": "2026-10-10",
@@ -1020,7 +1023,25 @@
         "day": "2026-11-25",
         "slug": "seoul-seoul-light-gwanghwamun",
         "thId": "17926383660225673",
-        "igId": "17869323699680487"
+        "igId": "17869323699680487",
+        "insights": {
+          "at": "2026-12-02",
+          "th": {
+            "views": 25,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 1,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 1
+          }
+        }
       },
       {
         "day": "2026-11-26",
@@ -1053,6 +1074,12 @@
         "day": "2026-12-01",
         "slug": "barcelona-jay-wheeler-concert",
         "thId": "18112569929249958"
+      },
+      {
+        "day": "2026-12-02",
+        "slug": "bali-cure-bali",
+        "thId": "18444475909176178",
+        "igId": "18127261786931227"
       }
     ]
   }
