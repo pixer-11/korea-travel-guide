@@ -1,6 +1,6 @@
 ---
 title: 'Andy Lau Hong Kong Coliseum Concert: Dates, Tickets & Venue (Hong Kong)'
-description: The Andy Lau Hong Kong Coliseum Concert, the Hong Kong leg of his 'About Life' tour, runs for 20 shows at the Hong Kong Coliseum in Hung Hom from December 18, 2026 to January 10, 2027, with tickets and the schedule on the sponsor's page at manulife.com.hk.
+description: 'The Andy Lau Hong Kong Coliseum Concert is the Hong Kong leg of his "About Life" tour: 20 shows at the Hong Kong Coliseum in Hung Hom from December 18, 2026 to January 10, 2027.'
 country: Hong Kong
 region: Hong Kong
 category: event
@@ -27,74 +27,75 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: The Andy Lau Hong Kong Coliseum Concert, the Hong Kong leg of his 'About Life' tour, runs for 20 shows at the Hong Kong Coliseum in Hung Hom from December 18, 2026 to January 10, 2027, with tickets and the schedule on the sponsor's page at manulife.com.hk. Shows usually start at 8:15pm. The New Year's Eve show on December 31, 2026 starts at 9:30pm instead.
+quickAnswer: 'The Andy Lau Hong Kong Coliseum Concert is the Hong Kong leg of his "About Life" tour: 20 shows at the Hong Kong Coliseum in Hung Hom from December 18, 2026 to January 10, 2027. Shows usually start at 8:15 PM. The New Year''s Eve show on December 31 starts at 9:30 PM. The arena sits beside Hung Hom MTR Station, so most fans arrive and leave by train.'
 faq:
-  - q: When is the Andy Lau Hong Kong Coliseum Concert?
-    a: 'It runs for 20 shows from December 18, 2026 to January 10, 2027: December 18–21, 23–26 and 28–31, then January 2–5 and 7–10.'
+  - q: When are the Andy Lau Hong Kong Coliseum concert dates?
+    a: 'There are 20 shows: December 18–21, 23–26 and 28–31, 2026, then January 2–5 and 7–10, 2027. All of them are at the Hong Kong Coliseum in Hung Hom.'
   - q: What time do the shows start?
-    a: Shows usually start at 8:15pm. The New Year's Eve show on December 31, 2026 starts at 9:30pm, so it runs past midnight.
+    a: Regular shows start at 8:15 PM. The New Year's Eve show on December 31, 2026 starts later, at 9:30 PM.
   - q: How do I get to the Hong Kong Coliseum?
-    a: Take the MTR to Hung Hom Station on the East Rail Line or Tuen Ma Line. A covered footbridge links the station concourse directly to the Coliseum.
-  - q: Where is ticket information published?
-    a: Manulife, the sponsor of the Hong Kong leg, carries the schedule and ticketing information on its page at manulife.com.hk.
-  - q: What's the easiest way home after the concert?
-    a: Many fans skip the crowded Hung Hom platforms. Some take buses from the Hung Hom Cross-Harbour Tunnel stop to Hong Kong Island. Others walk the harbourfront promenade to Tsim Sha Tsui East.
+    a: Take the MTR to Hung Hom Station on the East Rail or Tuen Ma line. Covered walkways run from the station directly to the arena, and signs inside the station point the way.
+  - q: Are there bad seats at the Coliseum?
+    a: Not many. Cantonese pop shows there usually use a centre stage with steep seating on all four sides. That keeps even the upper rows fairly close to the stage, and they get a full view of the lighting.
+  - q: How do people get home after the show?
+    a: Most crowds head straight for Hung Hom Station, and the walkways move slowly for the first 20 minutes or so. Many fans walk to Tsim Sha Tsui East or Whampoa instead, or take a taxi from the Hung Hom Station rank.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 ---
 
-## Twenty nights over the turn of the year
+## Twenty nights at Hung Kwun
 
-Andy Lau brings 'About Life' home. The Hong Kong leg of the tour is a 20-show run at the Hong Kong Coliseum, spread over four weeks that straddle Christmas and New Year.
+Twenty nights is a residency, not a stop. Andy Lau's "About Life" tour settles into the Hong Kong Coliseum from December 18, 2026 to January 10, 2027. The run spreads across four-night blocks either side of Christmas and New Year.
 
-The run is set out in blocks of four, with a night off between each block:
+Locals call the venue Hung Kwun (紅館), and Hong Kong pop stars treat a long run there as the headline of a career. Lau, known to fans as Wah Jai (華仔), has played the room many times since the 1980s. Some fans remember his 2018 run: illness took his voice and the last shows were cancelled. This run gives that crowd a long winter stretch with him.
+
+## The show calendar
+
+All 20 dates fall in five blocks of four:
 
 - **December 2026:** 18–21, 23–26, 28–31
 - **January 2027:** 2–5, 7–10
 
-The regular start time is 8:15pm. December 31 is different: that show starts at 9:30pm, so the encore runs past midnight and the arena crosses into 2027 with him on stage.
+There are no shows on December 22 and 27 or on January 1 and 6. Regular nights start at **8:15 PM**.
 
-## Why this run matters to Hong Kong
+The exception is **December 31**. That show starts at **9:30 PM**, so it runs on toward midnight. Fans with New Year's Eve tickets usually make dinner their main meal and leave the harbour fireworks crowds to everyone else.
 
-Lau is the last of the four Heavenly Kings of 1990s Cantopop still touring arenas on this scale. His catalogue runs from Cantonese ballads to Mandarin anthems like "Wang Qing Shui" and "Chinese People". Many in the audience have been singing these songs for thirty years.
+## Inside the inverted pyramid
 
-The Coliseum has history with him. His 2018 residency there was cut short when a throat infection forced him to cancel the remaining nights. That makes a full 20-show return to the same room a homecoming many fans have waited years for.
+From the outside, the Hong Kong Coliseum is a concrete pyramid balanced on its point. It looks a little like it was built upside down. It opened in 1983 and holds around 12,500 people. That is small by arena standards, and it's the reason Hong Kong singers prize it.
 
-## Inside the Hong Kong Coliseum
+Most Cantonese pop concerts here use a centre stage, with seating rising steeply on all four sides. Because there's no back wall, there are few truly bad seats. Higher rows show you the whole stage and the lighting rig. The floor and lower blocks put you within a few rows of the performer as the stage turns or he walks its edges.
 
-The building is easy to spot: an inverted concrete pyramid on stilts, sitting above the Hung Hom station concourse. Since 1983 it has hosted Hong Kong's long concert residencies. It holds roughly 12,500 people.
+The venue is run by Hong Kong's Leisure and Cultural Services Department. Prices, the seating plan and resale rules sit with the ticketing platform the promoter uses for this tour. This page lists none of them.
 
-Inside, steep tiers of seating rise on all four sides of the arena floor. Even the top rows feel close to the stage, though the climb to them is steep. Long Cantopop runs here usually build the stage so it plays to every side, and big screens hang above it.
+## Getting to Hung Hom
 
-## Getting to Hung Hom and home again
+The Coliseum is built right up against **Hung Hom Station**, on the MTR East Rail and Tuen Ma lines. Covered walkways link the station concourse to the arena podium, so you never cross a road. Signs inside the station point to the Hong Kong Coliseum.
 
-Few concert venues are this close to a train. Hung Hom Station is on the MTR **East Rail Line** and **Tuen Ma Line**, and a covered footbridge leads straight from the station concourse to the Coliseum entrance. From Admiralty, East Rail takes you under the harbour in a couple of stops.
+Other routes in:
 
-Leaving at the end of the night is the slow part. Thousands of people head down the same walkways to the same platforms. Most fans either ride the crush or take one of these routes:
+- **Cross-harbour buses** stop at the Hung Hom tunnel toll plaza, a short walk away
+- **Star Ferry** boats reach Hung Hom ferry pier from Central and Wan Chai on some routes
+- **On foot** from Tsim Sha Tsui East along the harbourfront promenade takes about 20 minutes
 
-- **Cross-harbour buses:** the Hung Hom Cross-Harbour Tunnel bus stop beside the toll plaza serves Hong Kong Island.
-- **On foot:** the harbourfront promenade leads to Tsim Sha Tsui East, which has more MTR options.
-- **Taxis:** the station's taxi rank queues are long right after the encore.
+Late December in Hong Kong is usually cool and dry. A light jacket is enough for the walk.
 
-On New Year's Eve the late finish lands in the middle of the city's countdown crowds. On that night MTR services usually run overnight.
+## How a Coliseum night works
 
-## Concert night, Coliseum style
+Hong Kong concert crowds follow a routine. Fans gather on the podium outside the doors well before showtime. They take photos with fan-club banners, and the merchandise stalls get busy there. Light sticks and fan towels are standard. Fan clubs often sit in blocks and coordinate cheers, mostly in Cantonese.
 
-Hong Kong concert crowds have their own habits, and fitting in with them makes the night better.
+A few points of etiquette:
 
-- **Learn the shout.** Fans call him "Wah Jai" (華仔), his nickname. You'll hear it between songs from every tier.
-- **Pay by Octopus.** The Octopus card covers the MTR, buses and convenience stores around the station, so you rarely need cash.
-- **Eat before the show.** Most fans eat in Hung Hom or at the malls in Whampoa first. Food options inside the venue are limited.
-- **Expect stewards on camera use.** Coliseum staff take recording rules seriously. Most locals film a chorus at most and keep their phones down for the rest.
-- **Bring a layer.** Late December nights by the harbour turn cool, and the walk to the bus stop or promenade is outdoors.
+- **Shouting "Wah Jai!"** between songs is normal and expected
+- **Standing up** usually follows the crowd around you. When the block sits for a ballad, so do people
+- **Phones** come out for the big numbers, but holding one up for a whole song blocks the rows behind you
+- **Tickets** are checked at the door against the seat block printed on them. Gate numbers run around the building's outer ring
 
-Fans typically gather in the station concourse well before the start time. They meet friends under the Coliseum's stilts and buy drinks from the shops at street level.
+The Octopus card is the most common way people pay for the MTR, and it works at most convenience stores near the station as well.
 
-## Tickets and the official schedule
+## After the encore
 
-Manulife sponsors the Hong Kong leg. The sponsor's page at manulife.com.hk carries the show dates and ticketing information for the run.
+Twelve thousand people leave at once, and nearly all of them head for Hung Hom Station. Staff usually control the flow on the walkways, so the first 20 minutes move slowly. Many locals skip that queue. Some walk to Tsim Sha Tsui East or to Whampoa for a late snack and take the train from there. Others use the taxi rank at Hung Hom Station.
 
-For a residency this size, demand tends to concentrate on Friday and Saturday nights and on December 31. Mid-week shows in the first half of January are the ones fans usually find easier to get.
-
-Visitors from outside Hong Kong mostly stay in Hung Hom, Tsim Sha Tsui or To Kwa Wan. All three are a short walk or one MTR stop from the arena. Over the holiday weeks, harbourfront hotels in Tsim Sha Tsui are among the city's most in demand.
+Between shows, the neighbourhood has plenty to fill a day. Whampoa, with its ship-shaped shopping centre, is a short walk east. Tsim Sha Tsui's waterfront, including the Avenue of Stars and the Hong Kong Museum of Art, is along the promenade. It's an easy way to spend the hours before an 8:15 PM start.

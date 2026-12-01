@@ -52,6 +52,17 @@ jobs:
           EVENTS_PER_COUNTRY: '4'
         run: node scripts/discover-events.mjs
 
+      # Live guides starting within 45 days, each checked again every 21 days
+      # (lib/event-recheck): cancelled, misplaced or already-held events are
+      # held, a moved date is rewritten (translated by the next step), a
+      # confirmed one is stamped. The first full pass on 12-01 held 21 and
+      # rewrote 19 of 445. Never fails the job.
+      - name: Re-check upcoming event guides
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/recheck-upcoming-events.mjs
+
       # Translate the new event guides into ko/ja/es/zh before committing (events
       # are posts too). Resumable + continue-on-error — see publish.yml.
       - name: Translate new events (ko/ja/es/zh)

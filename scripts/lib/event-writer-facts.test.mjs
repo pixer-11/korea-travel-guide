@@ -26,7 +26,12 @@ test('event facts carry venue, organiser, official site, ticket page and perform
   assert.equal(url('https://www.chinaopen.com/en/'), 'https://www.chinaopen.com/en/');
 });
 
-test('the guidance tells the writer to use them, and never a price', () => {
-  assert.match(src, /when facts\.venue is given, name that venue/);
-  assert.match(src, /when facts\.officialTicketPage or facts\.officialSite is given, say tickets and the schedule are published there, naming the site by its domain[^']*never a price/);
+test('the guidance tells the writer to use them, and never a price — one copy, shared', async () => {
+  const { EVENT_GUIDANCE } = await import('./event-guidance.mjs');
+  assert.match(EVENT_GUIDANCE, /when facts\.venue is given, name that venue/);
+  assert.match(EVENT_GUIDANCE, /when facts\.officialTicketPage or facts\.officialSite is given, say tickets and the schedule are published there, naming the site by its domain.*never a price/);
+  assert.match(src, /\? EVENT_GUIDANCE\s*:/, 'discovery uses the shared string');
+  assert.ok(!src.includes('Time-sensitive event discovered'), 'no second copy in discovery');
+  const recheck = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
+  assert.match(recheck, /guidance: EVENT_GUIDANCE/, 'the re-check rewrites with the same string');
 });

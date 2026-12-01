@@ -1,0 +1,161 @@
+#!/usr/bin/env node
+// Re-check live, upcoming event guides against the web and act on what is
+// reliable (lib/event-recheck): hold a cancelled, misplaced or already-held
+// event, rewrite one whose date moved, stamp one that is confirmed. Runs inside
+// discover-events.yml, before translation, so a rewritten guide is translated
+// in the same run.
+//
+//   node scripts/recheck-upcoming-events.mjs                  # act (CI)
+//   REPORT_ONLY=1 node scripts/recheck-upcoming-events.mjs out.json   # look only
+// Env: FROM / TO (default today+3 .. today+45), RECHECK_MAX (default 80),
+// RECHECK_ALL=1 ignores the 21-day stamp, BATCH_WAIT_MIN (default 40).
+//
+// The first pass (12-01, by hand from the same verdicts): 445 guides, 21 held,
+// 19 rewritten. Requests go through the Message Batches API at half price;
+// whatever the batch does not return in time is asked directly. Failures never
+// stop the job: a guide that cannot be checked is left as it was.
+import './lib/env.mjs';
+import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
+import Anthropic from '@anthropic-ai/sdk';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { readFrontmatter, editFrontmatter, splitFrontmatter, DELETE } from './lib/frontmatter-edit.mjs';
+import { bracketsBalanced, endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
+import { verifyPrompt, parseVerdict, applyVerdict, humanDate } from './lib/event-verify.mjs';
+import { recheckAction, isDue } from './lib/event-recheck.mjs';
+import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
+import { nextEditionTitle } from './lib/event-refresh.mjs';
+import { runBatch } from './lib/claude-batch.mjs';
+import { writeArticle } from './lib/writer.mjs';
+import { clip } from './lib/serp.mjs';
+import { eventSchemaName } from '../src/lib/eventName.mjs';
+import { isRecurringEvent } from '../src/lib/eventRecurrence.mjs';
+
+const REPORT_ONLY = process.env.REPORT_ONLY === '1';
+const OUT = process.argv[2] || null;
+const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
+const iso = (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : String(v ?? '').slice(0, 10));
+const addDays = (d, n) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
+const today = new Date().toISOString().slice(0, 10);
+const FROM = process.env.FROM || addDays(today, 3);
+const TO = process.env.TO || addDays(today, 45);
+const MAX = Number(process.env.RECHECK_MAX || 80);
+const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
+
+/** The claim a live guide makes, in the shape lib/event-verify asks about. */
+const claimOf = (data) => ({
+  name: eventSchemaName(data.title),
+  city: data.region,
+  startDate: iso(data.eventStartDate),
+  endDate: iso(data.eventEndDate) || iso(data.eventStartDate),
+  venue: typeof data.eventVenue === 'string' ? data.eventVenue : null,
+  summary: data.quickAnswer || data.description || null,
+});
+
+const guides = [];
+for (const f of readdirSync(POSTS).filter((f) => f.endsWith('.md')).sort()) {
+  let data;
+  try { data = readFrontmatter(readFileSync(join(POSTS, f), 'utf8')); } catch { continue; }
+  if (data.category !== 'event' || data.draft === true) continue;
+  const start = iso(data.eventStartDate);
+  if (!start || start < FROM || start > TO) continue;
+  if (!REPORT_ONLY && process.env.RECHECK_ALL !== '1' && !isDue(data.eventVerifiedOn, today)) continue;
+  guides.push({ slug: f.replace(/\.md$/, ''), data, claim: claimOf(data), recurring: isRecurringEvent(data) });
+}
+// Soonest first: a wrong date matters most to the guide people read this week.
+guides.sort((a, b) => a.claim.startDate.localeCompare(b.claim.startDate));
+const asked = guides.slice(0, MAX);
+console.log(`RECHECK ${asked.length} of ${guides.length} due live event guides starting ${FROM}..${TO}${REPORT_ONLY ? ' (report only)' : ''}`);
+if (!asked.length) process.exit(0);
+
+const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
+const CAN_DISABLE_THINKING = !/opus-5-5|fable-5|mythos-5/.test(MODEL);
+const params = (g) => ({
+  model: MODEL, max_tokens: 3000,
+  ...(CAN_DISABLE_THINKING ? { thinking: { type: 'disabled' } } : {}),
+  tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 3 }],
+  messages: [{ role: 'user', content: verifyPrompt(g.claim, g.data.country) }],
+});
+let got = new Map();
+try { got = await runBatch(client, asked.map((g) => ({ id: g.slug, params: params(g) })), { waitMin: Number(process.env.BATCH_WAIT_MIN || 40) }); }
+catch (e) { console.log(`  ⚠️ batch failed (${String(e.message).slice(0, 120)}) — asking directly`); }
+const textOf = (m) => (m?.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
+
+const results = new Array(asked.length);
+let next = 0;
+await Promise.all(Array.from({ length: 6 }, async () => {
+  for (let i = next++; i < asked.length; i = next++) {
+    const g = asked[i];
+    let v = parseVerdict(textOf(got.get(g.slug)));
+    if (!v) { try { v = parseVerdict(textOf(await client.messages.create(params(g)))); } catch { v = null; } }
+    const applied = v ? applyVerdict({ ...g.claim }, v, g.data.country) : { ok: false, why: 'no readable verdict' };
+    results[i] = { g, verdict: v, applied, act: recheckAction({ claim: g.claim, country: g.data.country, recurring: g.recurring, verdict: v, applied, today }) };
+  }
+}));
+
+const file = (slug) => join(POSTS, `${slug}.md`);
+async function rewrite({ g, verdict, act }) {
+  const raw = readFileSync(file(g.slug), 'utf8');
+  const title = nextEditionTitle(g.data.title, g.claim.startDate, act.startDate);
+  const date = humanDate(act.startDate, act.endDate);
+  // The source may be a news report (lib/event-verify trusts reputable news), so
+  // it is NOT handed over as officialSite — the guidance would name its domain
+  // as where tickets are sold (review, 12-01). The guide's own organiser and
+  // ticket page stay in the frontmatter as they were.
+  const facts = {
+    name: g.claim.name, city: g.data.region, country: g.data.country, date,
+    ...(act.venue ? { venue: String(act.venue).slice(0, 120) } : {}),
+    summary: verdict.summary || g.claim.summary,
+    guidance: EVENT_GUIDANCE,
+  };
+  const { body, quickAnswer, faq } = await writeArticle({ title, region: g.data.region, country: g.data.country, category: 'event', facts });
+  if (!body || body.length < 300 || !quickAnswer) throw new Error('writer gave nothing');
+  // The description passes the checks a new guide's does (discover-events writeRefresh).
+  const qaClip = clip(String(quickAnswer).trim().replace(/\s+/g, ' '));
+  const description = qaClip && /[.!?…](['"”’)\]]*)?$/.test(qaClip) && bracketsBalanced(qaClip) && !endsInAbbreviation(qaClip)
+    ? qaClip
+    : `${g.claim.name} in ${g.data.region}, ${g.data.country} — ${date}. What it is, when and where, and how to plan around it.`;
+  const changes = { title, eventStartDate: act.startDate, eventEndDate: act.endDate, quickAnswer, faq, description, updatedDate: today, eventVerifiedOn: today };
+  if (act.venue) changes.eventVenue = String(act.venue).slice(0, 120);
+  // A move into another year is another edition: last year's ticket page,
+  // organiser link and performer do not carry over (as in lib/event-refresh).
+  if (title !== g.data.title || act.startDate.slice(0, 4) !== g.claim.startDate.slice(0, 4)) {
+    Object.assign(changes, { eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE });
+  }
+  let out = editFrontmatter(raw, changes);
+  const { body: oldBody } = splitFrontmatter(out);
+  const front = out.slice(0, out.length - oldBody.length);
+  const lead = oldBody.match(/^\s*/)[0];
+  const nl = raw.includes('\r\n') ? '\r\n' : '\n';
+  // A bare ~ is GFM strikethrough ("~30 min" twice strikes the text between) —
+  // escaped where every other path writes a body.
+  const safeBody = body.trim().replace(/(^|[^\\])~/g, '$1\\~');
+  writeFileSync(file(g.slug), `${front}${lead}${safeBody.replace(/\r?\n/g, nl)}${nl}`);
+}
+
+const tally = { stamp: 0, hold: 0, rewrite: 0, report: 0, failed: 0 };
+for (const r of results) {
+  const { g, act } = r;
+  if (act.action === 'report') { tally.report++; console.log(`  ·  ${g.slug} — ${act.why}`); continue; }
+  // A difference too small to act on is still worth a line (a venue spelling, a day).
+  if (act.action === 'stamp' && r.applied?.changed?.length) console.log(`  ✓  ${g.slug} — stamped; minor: ${r.applied.changed.join('; ').slice(0, 160)}`);
+  if (REPORT_ONLY) { tally[act.action]++; console.log(`  ${act.action === 'hold' ? '⏸' : act.action === 'rewrite' ? '✏️' : '✓'}  ${g.slug} — ${act.action}${act.reason ? ` (${act.reason})` : ''}${act.startDate ? ` → ${act.startDate}..${act.endDate}` : ''}`); continue; }
+  try {
+    if (act.action === 'stamp') {
+      writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { eventVerifiedOn: today }));
+    } else if (act.action === 'hold') {
+      writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { draft: true, heldReason: act.reason, eventVerifiedOn: today }));
+      console.log(`  ⏸  ${g.slug} — held (${act.reason}): ${String(r.verdict?.note ?? '').slice(0, 140)}`);
+    } else if (act.action === 'rewrite') {
+      await rewrite(r);
+      console.log(`  ✏️  ${g.slug} — ${g.claim.startDate} → ${act.startDate}..${act.endDate} (${r.verdict.sourceUrl ?? 'no url'})`);
+    }
+    tally[act.action]++; // counted once it is done; a failure counts only as failed
+  } catch (e) {
+    tally.failed++;
+    console.log(`  ⚠️  ${g.slug} — ${act.action} failed, left as it was (${String(e.message).slice(0, 120)})`);
+  }
+}
+if (OUT) writeFileSync(OUT, JSON.stringify({ day: today, from: FROM, to: TO, tally, results: results.map((r) => ({ slug: r.g.slug, claim: r.g.claim, recurring: r.g.recurring, verdict: r.verdict, action: r.act })) }, null, 2));
+console.log(`RECHECK_SUMMARY asked=${asked.length} ${Object.entries(tally).map(([k, v]) => `${k}=${v}`).join(' ')}`);

@@ -1,6 +1,6 @@
 ---
 title: 'BOYNEXTDOOR Taiwan Concert: Dates, Tickets & Venue (Taoyuan)'
-description: The BOYNEXTDOOR Taiwan Concert in Taoyuan runs January 8–10, 2027 at Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena).
+description: The BOYNEXTDOOR Taiwan Concert takes place on January 8-10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan.
 country: Taiwan
 region: Taoyuan
 category: event
@@ -16,18 +16,18 @@ eventFactsAsked: true
 tags:
   - taoyuan
   - event
-quickAnswer: The BOYNEXTDOOR Taiwan Concert in Taoyuan runs January 8–10, 2027 at Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena). For tickets and the 2027 schedule, TVBS's entertainment report at news.tvbs.com.tw carries the date and venue details. Most fans take a commuter train on the Taoyuan Airport MRT to A7 Taoyuan Sports University Station, because express trains don't stop there.
+quickAnswer: The BOYNEXTDOOR Taiwan Concert takes place on January 8-10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan. The nearest rail stop is A7 Taoyuan Sports University Station on the Taoyuan Airport MRT, served by the purple commuter trains rather than the express. Ticket sales and seat maps sit with the tour's promoter and its ticketing platform, which also print the prices.
 faq:
-  - q: Where and when is the BOYNEXTDOOR Taiwan Concert?
-    a: It runs January 8–10, 2027 at Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), on the Linkou plateau in Taoyuan.
-  - q: Which MRT station is closest to Linkou Arena?
-    a: A7 Taoyuan Sports University Station on the Taoyuan Airport MRT. Only commuter trains stop there. Express trains skip A7.
-  - q: How long does it take to get there from Taipei Main Station?
-    a: On a commuter train from A1 Taipei Main Station, the ride to A7 takes roughly 35–40 minutes, plus the walk up to the NTSU campus.
-  - q: Where do fans eat before the show?
-    a: The area right around the arena has few options, so many fans eat at Global Mall Linkou (A8 Chang Gung Memorial Hospital) or Mitsui Outlet Park (A9 Linkou). Both are a couple of commuter stops away.
-  - q: Where can I find ticket information?
-    a: TVBS's entertainment report at news.tvbs.com.tw covers the dates and venue. Seat categories and prices appear on the official sale page for the show. Shows of this size in Taiwan typically sell through platforms such as KKTIX, ibon or tixCraft.
+  - q: When and where is the BOYNEXTDOOR Taiwan concert?
+    a: It runs on January 8, 9 and 10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan.
+  - q: What is the nearest MRT station to NTSU Arena?
+    a: A7 Taoyuan Sports University Station on the Taoyuan Airport MRT. Only the purple commuter trains stop there. Express riders change at A8 Chang Gung Memorial Hospital.
+  - q: How long does it take from Taipei Main Station?
+    a: The commuter train from A1 Taipei Main Station to A7 takes around 40 minutes. Add the walk from the station across the campus to the arena.
+  - q: Where do tickets and seat maps come from?
+    a: Tickets, seat maps and prices go through the tour promoter and its ticketing platform. Taiwan treats scalping as an offence, so fans resell only through official channels.
+  - q: Where do fans usually stay for the shows?
+    a: Linkou, around A8 Chang Gung Memorial Hospital and A9 Linkou stations, is the closest base. Taipei Main Station suits visitors who want the city, and airport hotels suit early flights the day after.
 aiGenerated: true
 draft: false
 heroImage:
@@ -45,47 +45,45 @@ updatedDate: '2026-12-01'
 
 ## Three nights on the Linkou plateau
 
-BOYNEXTDOOR plays Taoyuan across three dates. The concert runs from **January 8 to January 10, 2027** at Linkou Arena, on the campus of National Taiwan Sport University.
+BOYNEXTDOOR plays three nights in Taiwan. The dates are January 8, 9 and 10, 2027, and every show is held at NTSU Arena, the big indoor gymnasium on the National Taiwan Sport University campus in Guishan District, Taoyuan.
 
-The six members are Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak. They debuted under KOZ Entertainment, the HYBE label founded by Zico, and built their name on bright, conversational songs like "But Sometimes", "One and Only" and "Earth, Wind & Fire". A three-night run means fans from across Taiwan, Hong Kong and Southeast Asia often stack two shows into a single trip.
+The group is a six-member boy band from KOZ Entertainment, part of the HYBE label family. The members are Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak, and their fans call themselves ONEDOOR. Running across a Friday, Saturday and Sunday, the dates let overseas fans fly in for one show or stay for all three.
 
-## The arena on the hill
+## Inside NTSU Arena
 
-NTSU Arena sits high on the Linkou plateau, where Taoyuan's Guishan District meets New Taipei. The venue's full name is the **Linkou Arena – Multipurpose Gymnasium, National Taiwan Sport University**, and locals simply call it Linkou Arena.
+This is one of the largest indoor arenas in the greater Taipei area. It is an oval bowl of steep tiered seating around a flat floor, built for sport and regularly used for concerts. For K-pop shows the floor usually holds standing or seated blocks in front of an end stage, with the stands rising on three sides.
 
-This is a university sports hall built for large events, so the layout is a classic indoor bowl. Tiered seats wrap the floor, and the floor itself becomes standing or seated blocks depending on the stage plan. The plateau sits noticeably higher than Taipei. January evenings up here tend to be cool and often damp, so fans usually carry a light layer for the queue outside.
+Seat maps, block names and ticket prices are printed by the promoter's ticketing platform. The upper tiers sit high and are steep. Fans in those rows usually bring binoculars, and many say the angle gives a clear view of the full stage formation.
 
-## Riding the purple line to A7
+January on the plateau is cool and often damp, and evening fog is common on this high ground. Attendees typically wear a layer they can tie round the waist, because the bowl warms up fast once it fills.
 
-The Taoyuan Airport MRT is the route nearly everyone uses. The station you want is **A7 Taoyuan Sports University**, and the one catch matters a lot.
+## Getting to Guishan by Airport MRT
 
-- **Take the commuter train.** Express trains skip A7 completely, and they go straight past it.
-- **From Taipei Main Station (A1):** commuter trains run west through New Taipei and climb onto the plateau. The ride takes roughly 35–40 minutes.
-- **From Taoyuan International Airport (A12/A13):** commuter trains head east, and the ride is short. That makes A7 easy to reach on the same day you land.
-- **Paying:** EasyCard and iPASS work at the gates, the same as on the Taipei Metro.
+The Taoyuan Airport MRT does most of the work. The closest stop is **A7 Taoyuan Sports University Station**, and from there the arena is a walk along the campus roads that follow the crowd.
 
-From A7, fans walk up to the NTSU campus with the crowd. After the show, the platform gets packed with people heading toward Taipei. Many attendees spend the first wave in the plaza and board a few trains later.
+- **From Taipei Main Station (A1):** take the purple commuter train. Express trains skip A7.
+- **From Taoyuan International Airport (A12/A13):** the commuter line runs straight to A7 in roughly half an hour.
+- **Express riders:** the blue express stops at A8 Chang Gung Memorial Hospital. Changing there to a commuter train for one stop is the usual move.
+- **Payment:** EasyCard and iPASS both work at the gates, as do contactless bank cards on this line.
 
-## Tickets and where the schedule lives
+After the encore, the platform at A7 fills in waves. Many fans walk to A8 instead, or wait out the first rush over food near the station.
 
-The date and venue for this run are covered in TVBS's entertainment report at **news.tvbs.com.tw**. In Taiwan, K-pop concerts of this size are usually sold through local platforms such as KKTIX, ibon or tixCraft. Each platform verifies buyers in its own way, so read the specific sale page carefully.
+## Concert-night etiquette with ONEDOOR
 
-No ticket price is given in this guide. Seat categories and their prices appear on the official sale page for the show. Resale outside official channels is a known risk in Taiwan, and the law there penalises ticket scalping.
+Taiwanese K-pop crowds are organised and polite. The outside of the venue doubles as a fan meeting point, and the habits are easy to pick up.
 
-## How ONEDOOR does a show night in Linkou
+- **Freebies:** fans hand out photocards, stickers and snacks they made themselves, often from a table or a bag. A thank-you (謝謝, *xièxie*) is the only payment expected.
+- **Lightsticks:** the official lightstick usually pairs with the venue system by seat. Fans unpair and reset theirs after the show.
+- **Queues:** merch lines are long and orderly, and people keep their place without being asked.
+- **Resale:** Taiwan treats ticket scalping as an offence. Fans swap and resell only through the official platform's channels.
+- **Chants:** the fanchant for each song circulates among fans online, and the crowd follows it closely.
 
-BOYNEXTDOOR's fandom is called **ONEDOOR**, and Taiwanese fan culture comes with its own rituals. Knowing them makes the day smoother.
+Most venues of this type set rules on cameras and bag size. The promoter's notice for the show lists what is allowed through the gates.
 
-- **Freebies (應援物):** fans hand out free photocards, stickers and snacks near the venue. Taking one is fine, and a thank-you (謝謝, *xièxie*) is expected.
-- **Official light stick:** the official BOYNEXTDOOR light stick is what you'll see across the bowl. Venue staff often connect them to a central control system so the colours change with each song.
-- **Merch lines:** official merchandise booths usually open hours before the show. On a three-night run, popular items often sell out during the first day.
-- **Queue manners:** Taiwanese crowds line up in an orderly way and follow staff directions. Pushing toward the barrier is frowned upon.
-- **Filming:** rules on phones and cameras differ from show to show. Staff at the entrance and the signs around the hall state the rules for each night.
+## Where fans stay and eat
 
-Cheering works the same way as at shows in Korea. Fan chants for the main songs are shared online in Korean, and Taiwanese fans learn them phonetically.
+Linkou is the easiest base for a multi-night run. Hotels sit around A8, which also has the Global Mall food court. Mitsui Outlet Park Linkou at A9 offers plenty of restaurant floors for a pre-show meal.
 
-## Eating and sleeping around Linkou
+Fans flying in for one night often stay near Taipei Main Station instead. A single commuter-train ride links it to the arena, with night markets and late food close by.
 
-The plateau is mostly residential towers and campus buildings, so pre-show food is limited. Just two commuter stops up the line, **A8 Chang Gung Memorial Hospital** has Global Mall Linkou, with a large food court. **A9 Linkou** is home to Mitsui Outlet Park, which has dozens of restaurants and is a popular place to meet up before shows.
-
-Fans coming in from overseas generally stay in one of two places. Many base themselves in central Taipei near Taipei Main Station, which is a single train line from the arena. Others stay in Taoyuan's Zhongli or Qingpu areas, closer to the airport. After the final show, a Taipei hotel near A1 means one quick commuter ride home without changing trains.
+Taoyuan city proper and the airport hotels around A12 suit anyone with an early flight the morning after the last show on January 10. In every case, the Airport MRT keeps the trip down to one line.

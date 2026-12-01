@@ -46,6 +46,7 @@ import { learnVenueZone } from './lib/province-tz.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict } from './lib/event-verify.mjs';
 import { listInText } from './lib/json-list.mjs';
 import { refreshableEntry, isNextEdition, nextEditionTitle, refreshChanges } from './lib/event-refresh.mjs';
+import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
 import { apartSentence, circuitLead, routeCircuits, MAX_CIRCUIT_CANDIDATES, CIRCUIT_VERIFY_SPARE } from './lib/event-circuits.mjs';
 import { editFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
 
@@ -373,7 +374,7 @@ function planDiscovered(item, ctx, log = console.log) {
         // timing and tickets on the official site" — the sentence the
         // ended-event ADVICE check flags, so 162 of 166 upcoming guides were
         // due a rewrite the day they ended. Say where the facts live, as a fact.
-        ? 'Time-sensitive event discovered via web search. Use the given facts and state the date as announced. The page stays online after the event, so every sentence must still be true the day after it ends: say where dates, venue and tickets are published as a FACT ("The organiser publishes the dates and ticket links on its official site"), naming the organiser or ticketing platform when the facts name it — when facts.venue is given, name that venue in the venue section; when facts.officialTicketPage or facts.officialSite is given, say tickets and the schedule are published there, naming the site by its domain (e.g. "chinaopen.com"), never a price — and give practical tips as what attendees usually do ("Fans typically arrive an hour before doors"), never as an instruction to the reader. NEVER write "confirm/check/verify ... before", "book ahead", "arrive early", "closer to the date/event", "will be announced/confirmed", "have not been confirmed yet", "tickets go on sale", "lineup has yet to", or "once released". Do not invent lineup, prices, or times.'
+        ? EVENT_GUIDANCE
         : 'Recently-opened / trending spot discovered via web search. Use the given facts; describe what it is, where, and why it stands out. Tell readers to confirm hours and reservations before visiting. Do not invent a menu, prices, or exact hours you were not given.',
   };
   // A refreshed guide keeps its own title (and URL); only a year in it moves on.

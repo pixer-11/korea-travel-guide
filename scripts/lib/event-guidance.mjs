@@ -1,0 +1,11 @@
+// The writer's guidance for an event guide — one string for every path that
+// writes one: discovery (discover-events.mjs) and the re-check that rewrites a
+// guide whose date moved (recheck-upcoming-events.mjs). Two copies had begun
+// to drift on 12-01 within hours.
+//
+// 2026-10-06: this used to ask for the standing instruction "Confirm timing and
+// tickets on the official site" — the sentence the ended-event ADVICE check
+// flags, so 162 of 166 upcoming guides were due a rewrite the day they ended.
+// Say where the facts live, as a fact. 12-01: name the venue and the official
+// site when the facts carry them (they reached only the frontmatter before).
+export const EVENT_GUIDANCE = 'Time-sensitive event discovered via web search. Use the given facts and state the date as announced. The page stays online after the event, so every sentence must still be true the day after it ends: say where dates, venue and tickets are published as a FACT ("The organiser publishes the dates and ticket links on its official site"), naming the organiser or ticketing platform when the facts name it — when facts.venue is given, name that venue in the venue section; when facts.officialTicketPage or facts.officialSite is given, say tickets and the schedule are published there, naming the site by its domain (e.g. "chinaopen.com"), never a price — and give practical tips as what attendees usually do ("Fans typically arrive an hour before doors"), never as an instruction to the reader. NEVER write "confirm/check/verify ... before", "book ahead", "arrive early", "closer to the date/event", "will be announced/confirmed", "have not been confirmed yet", "tickets go on sale", "lineup has yet to", or "once released". Do not invent lineup, prices, or times.';
