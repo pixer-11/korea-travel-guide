@@ -1,12 +1,12 @@
 ---
 title: 'La Oreja de Van Gogh concert (Madrid): Dates, Tickets & Venue (Madrid)'
-description: The La Oreja de Van Gogh concert (Madrid) takes place on December 26, 2026, at Movistar Arena, the indoor arena on Avenida de Felipe II in the Salamanca district.
+description: The La Oreja de Van Gogh concert (Madrid) takes place on December 30, 2026 at Movistar Arena, the indoor arena on Avenida Felipe II in Madrid's Salamanca district, and it is the band's sixth concert at the venue.
 country: Spain
 region: Madrid
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2026-12-26'
-eventEndDate: '2026-12-26'
+eventStartDate: '2026-12-30'
+eventEndDate: '2026-12-30'
 eventRecurring: false
 eventVenue: Movistar Arena
 eventPerformer:
@@ -31,76 +31,82 @@ gallery:
 tags:
   - madrid
   - event
-quickAnswer: The La Oreja de Van Gogh concert (Madrid) takes place on December 26, 2026, at Movistar Arena, the indoor arena on Avenida de Felipe II in the Salamanca district. Goya Metro station (Lines 2 and 4) is the closest stop, and Movistar Arena lists its events and authorised ticket sellers on its own website.
+quickAnswer: The La Oreja de Van Gogh concert (Madrid) takes place on December 30, 2026 at Movistar Arena, the indoor arena on Avenida Felipe II in Madrid's Salamanca district, and it is the band's sixth concert at the venue. It is a stop on the 'Tantas cosas que contar Tour 2026', and tickets and event details are published on movistararena.es. Goya metro station (Lines 2 and 4) sits right beside the arena.
 faq:
   - q: When and where is the La Oreja de Van Gogh concert in Madrid?
-    a: It takes place on Saturday, December 26, 2026, at Movistar Arena on Avenida de Felipe II in Madrid's Salamanca district.
-  - q: Which Metro station is closest to Movistar Arena?
-    a: Goya (Lines 2 and 4) is the closest, with exits towards Felipe II. O'Donnell (Line 6) and Príncipe de Vergara (Lines 2 and 9) are a short walk away and often quieter after the show.
-  - q: Where are tickets sold?
-    a: Movistar Arena lists its events and authorised ticket sellers on its own website. Prices and door times aren't included in this guide because they weren't part of the verified facts.
-  - q: What's the difference between pista and grada?
-    a: Pista is the standing floor in front of the stage. Grada is the tiered seating around the arena bowl, split into lower and upper levels.
-  - q: What else is there to do nearby on December 26?
-    a: Retiro Park is about a fifteen-minute walk away. The Plaza Mayor Christmas market and the lights around Puerta del Sol are a short Metro ride on Line 2, and the bars on Calle Goya are where many fans meet for a drink before the show.
+    a: It takes place on December 30, 2026 at Movistar Arena on Avenida Felipe II in the Salamanca district. It is part of the 'Tantas cosas que contar Tour 2026' and is the band's sixth concert at the venue.
+  - q: Where are tickets for the Madrid show sold?
+    a: Movistar Arena's site, movistararena.es, carries the news page for this concert along with its ticket links and door times. Prices appear at the point of sale.
+  - q: What is the nearest metro station to Movistar Arena?
+    a: Goya (Lines 2 and 4) is a few minutes' walk away, and O'Donnell (Line 6) is just to the south. After the show many fans walk to Príncipe de Vergara or Manuel Becerra to avoid the crowd at Goya.
+  - q: Is it better to be on the floor (pista) or in the seats (grada)?
+    a: Pista is standing room in front of the stage. Fans wanting to be close usually arrive well before doors. Grada is numbered tiered seating with a full view of the stage and an easier exit.
+  - q: What else is happening in Madrid on December 30?
+    a: It is the night of the 'preuvas', when crowds gather at Puerta del Sol at midnight to rehearse New Year's Eve by eating twelve grapes or sweets to the clock chimes. Sol is a direct ride on Line 2 from Goya.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## Boxing Day, Basque pop, a Madrid arena
+## Twenty-odd years of choruses, one night before New Year
 
-The date is the hook. On Saturday, December 26, 2026, La Oreja de Van Gogh plays Movistar Arena. Madrid is still lit up for Christmas that night, and the crowd heading up Calle Goya is in winter coats.
+Madrid knows these songs by heart. La Oreja de Van Gogh formed in San Sebastián in the mid-1990s. Albums like *Dile al sol*, *El viaje de Copperpot* and *Lo que te conté mientras te hacías la dormida* turned them into one of the best-selling pop bands in Spanish.
 
-The band formed in San Sebastián in 1996. They became one of the defining Spanish-language pop-rock acts of the late 1990s and 2000s. For a lot of the people in that arena, these songs were the soundtrack to school buses and first heartbreaks, and a band like this tends to draw a singalong crowd.
+On December 30, 2026 they play Movistar Arena as part of the *Tantas cosas que contar Tour 2026*. It is their sixth concert at this venue, and few Spanish pop acts have filled the room that often. The date falls in the gap between Christmas and New Year's Eve, when the city is lit up and half of Spain is on holiday.
 
-## The songbook people come for
+## Movistar Arena on Avenida Felipe II
 
-Their catalogue is mostly melody. Bright guitars, piano and a lead vocal carry very specific, often bittersweet stories, and Spanish audiences know the words.
+The arena is a big oval bowl in the Salamanca district, east of the city centre. Plenty of locals still call it the Palacio de Deportes. The building was rebuilt after a fire in 2001, and since then it has been Madrid's main indoor venue for concerts and basketball.
 
-The albums that made their name:
+For concerts the room splits into two kinds of space:
 
-- **Dile al sol** (1998), the debut
-- **El viaje de Copperpot** (2000), home to "Cuídate", "La playa" and "Soledad"
-- **Lo que te conté mientras te hacías la dormida** (2003), with "Rosas" and "Puedes contar conmigo"
+- **Pista**: the flat standing floor in front of the stage.
+- **Grada**: tiered seating that rises around the bowl, with numbered seats.
 
-The setlist for this night isn't among the published facts, so nobody can tell you which songs get played. The songs above are the ones most Spanish listeners think of first when they hear the band's name. If you don't speak Spanish, reading the lyrics of "Rosas" or "20 de enero" beforehand makes the night much better. Both are stories in miniature.
+The front of the stage is a few streets from Calle de Goya's shops. It is also an easy walk to the north-east corner of the Retiro park.
 
-## Inside Movistar Arena
+## Getting to Goya, and getting home
 
-The building is a large circular indoor arena. It stands on the site of Madrid's old Palacio de los Deportes, and its round shape is easy to spot from the end of Calle Goya. For concerts it splits into two main zones, and Spanish ticketing uses the local terms for both:
+The metro is how most concertgoers arrive. **Goya** station (Lines 2 and 4) comes out on Calle de Goya and Calle de Alcalá, a few minutes' walk from the arena. **O'Donnell** (Line 6) is the other close option, just south of the building, and it is handy if you are coming from the ring line.
 
-- **Pista**: the standing floor in front of the stage
-- **Grada**: the tiered seating that rings the bowl, split into lower and upper levels
+On a concert night the platforms at Goya fill quickly once the show ends. Many fans walk one stop to **Príncipe de Vergara** (Lines 2 and 9) or **Manuel Becerra** (Lines 2 and 6) to dodge the crush. Madrid's metro usually runs until around 1:30am, which covers most arena shows.
 
-On the pista, fans of a band like this usually start queuing well before doors to get close to the barrier. The grada suits anyone who wants a guaranteed view and a seat for the quieter songs. The bowl is steep, so the upper rows see the whole stage, though from a distance.
+Taxis queue along Avenida Felipe II afterwards. Ride-hailing apps work across Madrid too, but the streets around the arena jam for a while after the crowd spills out.
 
-## Getting to Felipe II
+## Tickets, doors and choosing your spot
 
-The Metro is how most of the crowd arrives. **Goya** station (Lines 2 and 4) opens straight onto the streets around the arena, and the exits marked for Felipe II put you a short walk from the doors. **O'Donnell** (Line 6) and **Príncipe de Vergara** (Lines 2 and 9) are both close enough to walk and usually less crowded at the end of the night.
+Movistar Arena's own site, movistararena.es, carries the news page for this date and its ticket links. Door times are listed there as well. Ticket prices are shown at the point of sale and nowhere else, so the arena's page is where to compare floor and seated options.
 
-Driving into the Salamanca district on a concert night means slow traffic and few parking spaces. Most people ride the Metro. Cercanía commuter trains stop at nearby Atocha and Recoletos, and Madrid's taxis and ride-hailing cars line up along the surrounding avenues after the show.
+Which section you pick shapes the whole night:
 
-## A concert in the middle of Navidad
+- **Pista** fans usually arrive well before doors to get close to the stage. Expect hours on your feet and a crowd that sings every word.
+- **Grada** seats suit anyone who wants to see the whole stage and lighting rig. They also make it easier to leave without fighting through the floor.
+- **Side tiers** close to the stage give a sharp, angled view of the band. The higher rows at the far end feel more distant, but you can see the full production.
 
-December 26 isn't a public holiday in Madrid. For much of the city, though, it falls inside a long holiday stretch that runs from Christmas Eve to Three Kings' Day on January 6, and that shapes your day around the show.
+Big Spanish pop shows here usually include an opening slot or a delay before the headliner. Plenty of attendees build in a relaxed dinner rather than rushing straight from work.
 
-Madrileños often spend the afternoon in the centre. The Christmas market in **Plaza Mayor** sells nativity figures and novelty wigs. Calle de Alcalá and Gran Vía are hung with lights. **Puerta del Sol**, with its giant Christmas tree, is one Metro hop from Goya on Line 2.
+## The 30th of December: Madrid's rehearsal night
 
-The arena's own neighbourhood is Salamanca, Madrid's most polished district. Calle de Serrano and Calle de Goya are its main shopping streets. **Retiro Park** is about a fifteen-minute walk south-west, and on a cold, clear December afternoon its paths around the Estanque Grande lake are a good way to pass the hours before doors.
+The date has its own quirk. On December 30 Madrid holds the **preuvas**, a rehearsal of New Year's Eve at the Puerta del Sol. At midnight people eat twelve sweets or grapes, one for each chime of the clock on the Real Casa de Correos, as practice for the real thing the next night.
 
-## Doing the night the Madrid way
+So the city is unusually lively for a weeknight in the holidays. The Christmas lights are still up along Calle de Alcalá and the main shopping streets. Some fans head from the arena towards Sol, a straight run along Line 2 from Goya. Others go home early and save their energy for Nochevieja.
 
-Madrid eats late, and concert nights follow that clock. Locals rarely eat a full dinner before a show. Instead they meet for a caña (a small draught beer) and a tapa in the bars along Calle Goya and Calle del Doctor Esquerdo, then head to the arena together.
+## Singing along the Madrid way
 
-- **Ordering**: "una caña" gets you a small beer and "un vermut" the vermouth Madrid loves. Many bars bring a small free tapa with each drink.
-- **Paying**: cards and phone payments are accepted almost everywhere. Spaniards tip lightly, usually by rounding up or leaving small change.
-- **After the show**: many groups go back to the same bars or walk towards the Goya junction for a late plate of something. Metro de Madrid normally runs until around 1:30am, so most people take the train home.
-- **Singing along**: it's expected. In the slower songs the whole arena often sings the chorus without the band.
+This crowd does not stand and watch. Spanish pop audiences sing entire verses back at the stage, often louder than the PA in the quiet passages, and phone torches go up for the ballads. Knowing a few choruses from the early albums makes the night feel very different.
 
-Madrid in late December is cold and dry, often near freezing after dark. Concertgoers usually wear layers they can strip down to on a warm pista floor.
+A few habits worth knowing:
 
-## Dates and tickets
+- **Paying**: contactless card and mobile payment are normal at the arena bars and around Goya. Cash is rarely necessary.
+- **Tipping**: rounding up or leaving small change at a bar is common, but nobody expects a percentage.
+- **Dinner timing**: Madrid eats late. A pre-show *caña* (small draught beer) with tapas around 7–8pm is the local rhythm, and a proper dinner usually waits until after the show.
+- **Coats**: late December nights in Madrid are cold and dry. Floor fans tend to wear layers they can tie round the waist rather than heavy coats.
+- **Language**: between songs the band talks in Spanish. "*Otra, otra*" is what the crowd chants when it wants an encore.
 
-The facts are simple. La Oreja de Van Gogh performs at Movistar Arena, Madrid, on December 26, 2026. Movistar Arena lists its events and authorised ticket sellers on its own website, and that's the place to compare seating zones and find official ticket links. Door and stage times and prices aren't part of the facts given here, so this guide doesn't list them.
+## Around the arena before and after
 
-Popular Spanish arena dates are a target for resale sites. Fans who want face-value tickets generally buy through the sellers the arena links to, not through the marketplaces that come up first in search results.
+The streets around the arena are well-off residential Madrid: tall apartment blocks with iron balconies, neighbourhood bars and cafés. **Calle de Goya** runs straight to the venue and is lined with shops and tapas bars. On a show night those bars fill with fans in tour T-shirts by early evening.
+
+To the south, **Parque del Retiro** is a short walk away. In winter it closes in the evening, so it works as a daytime stop with the Crystal Palace and the boating lake. Its hours shift through the year, and the city council's site lists the current ones.
+
+North-east of the arena, **Las Ventas** bullring and the small **Parque de la Fuente del Berro** are both walkable. After the show, the bars on Calle de Alcalá and around Manuel Becerra stay open late, which suits a city where midnight counts as early.

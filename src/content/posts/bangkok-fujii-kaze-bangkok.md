@@ -29,7 +29,7 @@ faq:
   - q: What is there to do near the stadium before or after the show?
     a: There's street food on Banthat Thong Road behind the stadium. MBK Center and the Bangkok Art and Culture Centre are across Rama I Road, Jim Thompson House is a short walk away, and Siam Square and Siam Paragon are one BTS stop east.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Fujii_Kaze_Stadium_Live_%22Feelin%27_Good%22_at_Nissan_stadium.jpg
   credit: 'Photo: なまけもの人間 / Wikimedia Commons (CC0)'
@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
+heldReason: cancelled
 ---
 ## A football ground for a piano man
 

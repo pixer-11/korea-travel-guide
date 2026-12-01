@@ -35,7 +35,8 @@ faq:
   - q: Where can I eat near the venue?
     a: Güerrín at Corrientes 1368 and El Cuartito on Talcahuano are both a short walk away. Both are long-running pizzerias known for thick-crust pizza.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 ## A K-pop tribute on Corrientes
 

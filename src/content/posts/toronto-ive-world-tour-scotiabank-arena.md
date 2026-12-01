@@ -44,7 +44,8 @@ faq:
   - q: What is near the arena for a day between shows?
     a: The CN Tower, Ripley's Aquarium of Canada and Rogers Centre are all a short walk west, around Bremner Boulevard.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## Two February nights on Bay Street

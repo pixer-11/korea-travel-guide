@@ -32,7 +32,7 @@ faq:
   - q: Where do fans usually stay for KSPO Dome shows?
     a: Jamsil is the most common base. It has hotels near Lotte World Tower and Line 2 connections across the city. Bangi-dong, next to Olympic Park, is the usual place to eat before and after the show.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/9/91/Tomorrow_X_Together_at_a_Dior_event_in_2025_01.jpg
   credit: 'Photo: K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 3.0)'
@@ -43,6 +43,7 @@ heroImage:
     'y': 10
     top: 2
     bottom: 18
+heldReason: past-event
 ---
 
 ## A gymnastics hall built for 1988

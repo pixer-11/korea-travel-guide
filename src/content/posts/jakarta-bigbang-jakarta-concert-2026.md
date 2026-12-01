@@ -1,14 +1,14 @@
 ---
-title: 'BIGBANG Jakarta Concert 2026: Dates, Tickets & Venue (Jakarta)'
-description: The BIGBANG Jakarta Concert 2026 takes place on December 12, 2026, a Saturday, at the Sentul International Convention Centre (SICC).
+title: 'BIGBANG Jakarta Concert 2027: Dates, Tickets & Venue (Jakarta)'
+description: BIGBANG Jakarta Concert 2027 takes place on January 16–17, 2027, at Jakarta International Stadium in Tanjung Priok, North Jakarta, and tickets, seat plans and entry rules come from the local promoter and its ticketing partner.
 country: Indonesia
 region: Jakarta
 category: event
 pubDate: '2026-10-25'
-eventStartDate: '2026-12-12'
-eventEndDate: '2026-12-12'
+eventStartDate: '2027-01-16'
+eventEndDate: '2027-01-17'
 eventRecurring: false
-eventVenue: Sentul International Convention Centre
+eventVenue: Jakarta International Stadium
 eventPerformer:
   name: BIGBANG
   kind: group
@@ -16,18 +16,18 @@ eventFactsAsked: true
 tags:
   - jakarta
   - event
-quickAnswer: The BIGBANG Jakarta Concert 2026 takes place on December 12, 2026, a Saturday, at the Sentul International Convention Centre (SICC). Despite the Jakarta billing, the venue is in Sentul City, Bogor Regency, about an hour's drive south of central Jakarta on the Jagorawi Toll Road when traffic is light. Tickets, seat plans and entry rules come from the local promoter and its ticketing partner. No prices or set times appear here.
+quickAnswer: BIGBANG Jakarta Concert 2027 takes place on January 16–17, 2027, at Jakarta International Stadium in Tanjung Priok, North Jakarta, and tickets, seat plans and entry rules come from the local promoter and its ticketing partner. Most fans reach the stadium by ride-hailing car or motorbike. Because January falls in Jakarta's wet season, they usually carry a poncho.
 faq:
-  - q: When and where is the BIGBANG Jakarta Concert 2026?
-    a: It takes place on Saturday, December 12, 2026, at the Sentul International Convention Centre (SICC) in Sentul City, Bogor Regency, south of Jakarta.
-  - q: Is SICC actually in Jakarta?
-    a: No. SICC is in Sentul City, West Java, roughly 40–50 km south of central Jakarta, near the Sentul exits of the Jagorawi Toll Road. Without traffic the drive takes about an hour.
-  - q: How do people get to the venue without a car?
-    a: Most use Grab or Gojek, or share a car or minibus with other fans. No rail station serves SICC directly. The KRL Bogor line still leaves a road journey to Sentul City, and rides home after the show are hard to get because so many people request them at once.
-  - q: What is the weather like in December?
-    a: December is rainy season, and Bogor is nicknamed the City of Rain. The concert is indoors, but the queues and car parks are not, so fans usually carry a light poncho.
-  - q: Where do concertgoers usually stay?
-    a: Many stay in Sentul City or Bogor to avoid the late drive back to Jakarta. That also puts the Bogor Botanical Gardens and Jungleland within easy reach the next day.
+  - q: When and where is the BIGBANG Jakarta concert?
+    a: It takes place on January 16 and 17, 2027, at Jakarta International Stadium in Papanggo, Tanjung Priok, North Jakarta.
+  - q: Who sells the tickets?
+    a: The local promoter and its ticketing partner handle tickets, seat plans and entry rules, and they publish the current prices and categories.
+  - q: How do I get to Jakarta International Stadium?
+    a: Most fans use Gojek or Grab, by car or motorbike. From central Jakarta the trip takes 30 minutes to over an hour, depending on traffic and rain.
+  - q: Where should I stay for the concert?
+    a: Visitors usually stay in Kelapa Gading, Sunter or Ancol. All three are a short ride from the stadium and have malls and plenty of places to eat.
+  - q: What is the weather like in Jakarta in January?
+    a: January is the peak of the wet season, with heavy downpours and local flooding in North Jakarta, so many fans carry a light poncho.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,50 +38,42 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-01'
 ---
 
-## Twenty years, one Saturday night
+## Two nights of BIGBANG in North Jakarta
 
-BIGBANG's Jakarta date is Saturday, December 12, 2026. The show is held at the Sentul International Convention Centre, which everyone locally calls SICC. The timing carries weight: the group debuted under YG Entertainment in 2006, so this concert falls in their twentieth-anniversary year.
+The concert runs over two nights: January 16 and 17, 2027. BIGBANG debuted under YG Entertainment in 2006. Songs like "Lies", "Haru Haru", "Fantastic Baby" and "Bang Bang Bang" made them one of the acts that carried K-pop across Southeast Asia.
 
-For Indonesian fans, who call themselves VIPs like BIGBANG fans everywhere, it has been a long wait. The catalogue they grew up on runs from "Lies" and "Haru Haru" to "Fantastic Baby" and "Bang Bang Bang". This guide has no setlist, running time or performer list, so it says nothing about them.
+Indonesian fans have followed the group for nearly two decades. For many people in the stands, this is a reunion show as much as a concert. Expect whole sections to sing the Korean lyrics back, phonetically or word-perfect.
 
-## SICC sits outside the city
+The local promoter and its ticketing partner publish the tickets, seat plans and entry rules. The setlist and show times appear there too, so this guide leaves them out.
 
-"Jakarta concert" is shorthand. SICC is in Sentul City, a planned district in Bogor Regency, West Java, roughly 40–50 km south of central Jakarta. It sits a short drive from the Sentul exits of the Jagorawi Toll Road, the main highway between Jakarta and Bogor.
+## Inside Jakarta International Stadium
 
-The building is a large convention centre used for big concerts, exhibitions and state events. The show itself happens indoors, under a roof. The car parks, drop-off zones and queues outside do not, and that matters in December.
+The stadium is a football ground built to international standard. It sits in Papanggo, Tanjung Priok, near the port, well north of the Sudirman and Thamrin business strip. Its grey steel bowl rises above a plain of car parks and access roads. On concert nights the plaza fills with merch stalls and photo spots long before the music starts.
 
-December is the middle of the rainy season. Bogor's old nickname is *Kota Hujan*, the City of Rain, and afternoon and evening downpours are normal at this time of year. Concertgoers usually carry a light poncho rather than an umbrella, since many venues do not allow umbrellas inside.
+- **Pitch (floor) zones**: standing or seated depending on the promoter's plan. You get the closest view and the longest wait.
+- **Lower tiers**: the best balance of view and sound for most fans.
+- **Upper tiers**: steep stands. The stage looks small from up here, but you see the full lightstick sea.
 
-## The road to Sentul and back
+## Getting to Tanjung Priok
 
-Most people come by car. Your main options:
+From central Jakarta, the drive north can take anywhere from 30 minutes to well over an hour. On weekday evenings the toll roads and port traffic slow everything down. January is also the height of the wet season, and North Jakarta streets flood quickly in heavy rain.
 
-- **Private car or taxi** on the Jagorawi Toll Road. On a clear run it is about an hour from central Jakarta. Saturday traffic leaving the city for Bogor and the Puncak hills often makes it much slower.
-- **Grab or Gojek** cars, which work well on the way in. Getting picked up after the show is harder, because thousands of people are requesting rides from one venue at the same moment. Many fans walk out towards the main road before they request a car.
-- **Shared rides.** Fan groups often split a car or a rented minibus from Jakarta, which also solves the late-night return.
+Here is what attendees usually do:
 
-No rail station serves the venue. The nearest KRL Commuter Line stops are on the Bogor line, and from there you still need a road journey to Sentul City.
+- **Ride-hailing**: Gojek and Grab cars or motorbikes (GoRide, GrabBike) are the default. The motorbikes filter through jams that stop cars dead.
+- **Drop-off**: drivers set down near the stadium perimeter. You walk the last stretch across the plaza.
+- **Going home**: pickup demand spikes after the encore. Many fans walk out to a main road before opening the app, or wait in the area for the rush to clear.
+- **Where to stay**: visitors usually stay in Kelapa Gading, Sunter or Ancol. Each one is a short ride from the stadium, compared with the long trip from South Jakarta.
 
-## Tickets and where the information lives
+## Paying, queuing and lighting up
 
-For K-pop shows in Indonesia, the local promoter issues the ticket categories, the seat plan and the entry rules. Sales go through the ticketing partner the promoter names. That promoter's channels are the source for this concert's prices and ticketing details. This guide does not quote any.
+Indonesia runs on e-wallets. GoPay, OVO, DANA and QRIS codes cover most merch and food stalls, and cards work at larger vendors. Foreign visitors without a local wallet usually carry rupiah in small notes as a backup.
 
-Many Indonesian concerts use a two-step system. Buyers receive an e-ticket and exchange it for a wristband or physical ticket, often with ID that matches the name on the booking. Experienced fans avoid resellers on social media. Ticket scams around big K-pop dates are a long-running problem in Indonesia.
+Fans typically arrive hours before doors so they can queue for official merch. Gate lines form by ticket category, and you will see staff scanning e-tickets and checking ID against the ticket name. Indonesian promoters commonly enforce this at K-pop shows.
 
-## How VIPs do a night at SICC
+BIGBANG's official lightstick is the yellow crown. Fans call themselves VIPs, and a stadium full of glowing crowns is the image people come home with. Fan groups usually organise banner or slogan events, and they share the instructions on social media before the show. Joining in is part of the etiquette, and so is standing only when the people behind you stand.
 
-Indonesian K-pop crowds have their own routines. Knowing them makes the evening easier:
-
-- **Payment is mostly cashless.** Food and merchandise stalls usually take QRIS codes, which you scan with GoPay, OVO, ShopeePay or a banking app. Visitors without an Indonesian wallet often carry some rupiah as backup.
-- **Freebies are traded outside.** Fans hand out free photocards, stickers and snacks before the show. Nobody pays for them. Saying thanks, or swapping something of your own, is the custom.
-- **The lightstick is a crown.** BIGBANG's official lightstick is crown-shaped, and the fandom colour is yellow. You see both everywhere in the crowd.
-- **Fanchants are part of the show.** Indonesian crowds are loud and well rehearsed, and they sing whole choruses back in Korean.
-- **Phones up, then down.** Regulars film a song or two and then watch the rest. Blocking the view of the people behind you is the quickest way to annoy them.
-
-## Staying in Sentul, or heading home
-
-Because the drive back is long, many out-of-town fans spend the night in Sentul City or Bogor rather than central Jakarta. Sentul City has hotels within a short ride of SICC. Bogor city is further, but it has much more choice.
-
-Staying south also sets up Sunday, December 13. The Bogor Botanical Gardens (Kebun Raya Bogor), founded in 1817, lie in the centre of Bogor beside the Presidential Palace. Jungleland, a theme park, is inside Sentul City itself. Fans flying out usually travel from Sentul to Soekarno–Hatta International Airport by toll road. Without traffic it takes about an hour and a half.
+Food inside a stadium means long lines. Many attendees eat in Kelapa Gading beforehand, where you find malls and street-side warungs serving nasi goreng and sate. A light rain poncho is common in the bag because the weather turns fast in January.

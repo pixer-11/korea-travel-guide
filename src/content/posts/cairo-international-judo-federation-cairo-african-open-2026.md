@@ -1,12 +1,12 @@
 ---
 title: 'International Judo Federation Cairo African Open 2026: Dates, Tickets & Venue (Cairo)'
-description: The International Judo Federation Cairo African Open 2026 takes place in Cairo, Egypt, on January 20, 2027, as part of the IJF's international tournament circuit.
+description: The International Judo Federation Cairo African Open 2026 takes place in Cairo, Egypt, on 13 December 2026.
 country: Egypt
 region: Cairo
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2027-01-20'
-eventEndDate: '2027-01-20'
+eventStartDate: '2026-12-13'
+eventEndDate: '2026-12-13'
 eventRecurring: true
 eventOrganizer:
   name: International Judo Federation
@@ -26,77 +26,73 @@ gallery: []
 tags:
   - cairo
   - event
-quickAnswer: The International Judo Federation Cairo African Open 2026 takes place in Cairo, Egypt, on January 20, 2027, as part of the IJF's international tournament circuit. The International Judo Federation publishes the venue, competition schedule and spectator details on its official site, ijf.org. Expect a full day of elimination bouts, with the medal contests in the closing session.
+quickAnswer: The International Judo Federation Cairo African Open 2026 takes place in Cairo, Egypt, on 13 December 2026. The IJF's competition page at ijf.org is the official home for the venue, the athlete entries, the draw and any ticket information. It is a World Judo Tour event with world ranking points, so it pulls judoka from across Africa and beyond.
 faq:
-  - q: When is the IJF Cairo African Open 2026?
-    a: It takes place in Cairo on January 20, 2027. The edition carries 2026 in its name, but the announced date falls in January 2027.
-  - q: Where is the venue and where are tickets sold?
-    a: The International Judo Federation publishes the venue, session schedule and spectator details on its official site, ijf.org. The IJF also streams World Tour events for fans following from abroad.
-  - q: What kind of event is a Continental Open?
-    a: It is a tier of the IJF World Tour below the Grand Prix and Grand Slam. Athletes enter it to earn world-ranking points, and the field mixes established international judoka with rising seniors.
-  - q: How long should I spend at the competition?
-    a: Preliminary rounds usually take up the earlier hours, and the repechage, bronze and gold contests come in a final block. Many spectators come only for that final session, while dedicated fans stay all day.
-  - q: What else is there to do in Cairo in late January?
-    a: January days are mild and dry, which suits sightseeing. Visitors usually add the Giza Pyramids, the Egyptian Museum on Tahrir Square, the Grand Egyptian Museum, Khan el-Khalili and the Citadel of Saladin on the days around the event.
+  - q: When is the Cairo African Open 2026?
+    a: The International Judo Federation Cairo African Open 2026 takes place on 13 December 2026 in Cairo, Egypt.
+  - q: Where is the venue for the Cairo African Open?
+    a: The event page on ijf.org is the official source for the venue in Cairo, alongside the athlete entries and draw.
+  - q: What level of competition is an IJF African Open?
+    a: It is an Open, part of the IJF World Judo Tour below the Grand Prix and Grand Slam tiers. Athletes earn world ranking points that affect seedings and Olympic qualification.
+  - q: How do people get around Cairo for the event?
+    a: Most international visitors fly into Cairo International Airport and use ride-hailing apps such as Uber or Careem. Traffic can stretch journey times considerably, so fans usually stay near the venue.
+  - q: Can I watch it if I'm not in Cairo?
+    a: The IJF's streaming platform, JudoTV, carries World Judo Tour events, and live scores and results appear on ijf.org.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## Seven categories, one long day of throws
+## Ranking points on a Cairo tatami
 
-Judo rewards the patient spectator. At the International Judo Federation Cairo African Open 2026, the day opens with several mats running at once. Pairs of athletes in white and blue judogi bow in, grip up, and try to end it with a single clean throw.
+The Cairo African Open is a working competition. Judoka come to Cairo on 13 December 2026 to collect world ranking points, and those points decide seedings at bigger events and, over a cycle, Olympic places.
 
-The event carries 2026 in its name, but the announced date is January 20, 2027. It draws competitors from across Africa and beyond, along with the coaches, team staff and fans who follow the circuit from city to city.
+Open events sit on the lower rungs of the International Judo Federation's World Judo Tour, below the Grand Prix and Grand Slam tiers. That matters to spectators. You see established national-team athletes beside young judoka chasing their first international medal, and the gap between them is often where the best contests happen.
 
-## Where a Continental Open sits
+## How the day of judo unfolds
 
-Continental Opens are a tier of the IJF World Tour below the Grand Prix and Grand Slam events. They are the working end of the circuit. Athletes go to them to gather world-ranking points, test themselves against new opponents and move up toward bigger draws.
+The rhythm is the same at every IJF event. Preliminary rounds run across several mats at once, with contests starting almost back to back. Later, the remaining medal contests move to a final block, where the hall narrows its focus to one mat at a time.
 
-For a spectator, that means a mix of names. Established international fighters chasing points share the bracket with younger judoka in their first senior seasons. Egypt has long been one of the stronger judo nations in Africa, so home athletes tend to get the loudest support in the hall.
+Each contest is short, with four minutes of regular time for seniors. Golden score decides ties: the first score wins. What to watch for:
 
-## How the mat works
+- **Ippon**: a clean throw onto the back, a 20-second hold-down or a submission ends the contest instantly.
+- **Waza-ari**: a lesser score; two of them add up to ippon.
+- **Shido**: penalties for passivity or grip infringements; a third one loses the contest.
+- **Judogi colours**: one athlete wears white, the other blue, which makes the scoreboard easy to follow from the stands.
 
-The structure is easy to follow once you know it. Each weight category runs as a knockout bracket, and fighters who lose to an eventual finalist go into the repechage. That is why every category awards two bronze medals.
+Losing in the quarter-finals does not always end an athlete's day. The repechage gives those judoka a route back to a bronze medal, so two bronzes are awarded in every weight category.
 
-A few things help you follow the scoring:
+## Where it happens and how to reach it
 
-- **Ippon** ends the contest at once. It is usually a throw that lands the opponent flat on the back with control.
-- **Waza-ari** is a smaller score. Two of them add up to ippon.
-- **Golden score** decides a contest still level after regulation time, with the first score winning.
-- **Shido** penalties go to passivity and illegal grips. A third shido loses the contest.
+The official source for the venue is the event's page at ijf.org. The same page holds the athlete list and draw, and the results once the contests are fought.
 
-Preliminary rounds on the circuit usually fill the earlier hours. The repechage, bronze and gold contests are grouped into a final block, when the number of mats in use drops and the whole hall watches one contest.
+Cairo International Airport, on the north-eastern edge of the city, handles almost all international arrivals. From there, most visitors move around Cairo by ride-hailing app, with Uber and Careem both widely used. Traffic is the variable that matters: crossing the city can take far longer than the map distance suggests, particularly in the late afternoon.
 
-## Getting to the hall and getting in
+Visiting teams and fans usually base themselves near the venue rather than in the old centre. A shorter morning journey matters when the first contests start the day.
 
-The International Judo Federation publishes the venue, the session schedule and any spectator ticketing for the Cairo African Open on ijf.org. The IJF also streams World Tour events, so fans abroad usually follow along on its live channel.
+## In the stands: how judo crowds behave
 
-Cairo is large, and its traffic is slow at the best of times. Visitors typically get around by ride-hailing apps such as Uber and Careem, which are widely used in the city. The Cairo Metro covers the main corridors and avoids the road traffic, though most visitors still finish the trip by car.
+Judo spectators are loud but disciplined. Egyptian crowds bring real noise for home judoka, and cheering, chanting and flags are normal. Coaches shout instructions from their chairs, and nobody minds the volume.
 
-People who only want the medal contests usually turn up for the final block, not the morning preliminaries. Some fans stay for the whole day and pick their favourite categories from the draw.
+A few habits keep you in step with the hall:
 
-## Manners in the stands
+- Crowds usually settle as the athletes bow onto the mat and again at the bow off; applause comes after the result, not during the bow.
+- Spectators generally stay in their seats while a contest is live and move between contests, when the aisles clear.
+- Flash photography is widely avoided near the mats, as it distracts athletes and referees.
+- Athletes often stop for photos with fans in concourse areas after their day ends, especially younger judoka on home soil.
 
-Judo has its own etiquette, and the crowd tends to follow it. Athletes bow at the edge of the mat and again to each other, and the referee runs the contest with hand signals, not shouts. Spectators cheer throws and big moments but go quiet during the formal bows.
+For money, the Egyptian pound is the currency. Cards work in hotels and larger venues, while small cash is the norm for kiosks, taxis and tipping, which is customary in Cairo.
 
-A few habits of regular judo audiences:
+## Cairo in mid-December
 
-- Seating near a single mat gives you the clearest view during the busy preliminary rounds.
-- Coaches sit in marked chairs beside the mat, and fans leave that area to them.
-- At the medal ceremonies, fans usually stand for the anthem of the gold medallist.
-- Egyptian fans are vocal. Chanting for home athletes is normal, and visiting supporters bring flags too.
+December is one of the more comfortable months to be in Cairo. Days are mild and dry, and evenings turn cool enough that a light jacket helps after a long session in an air-conditioned hall.
 
-Friday is the main day of prayer in Egypt, and many offices and shops keep shorter or different hours around midday. This matters if your trip around the event takes in the city's mosques and markets.
+A single competition day leaves room either side for the city. The Giza pyramids and the Great Sphinx sit on the western edge of greater Cairo. Islamic Cairo, with Khan el-Khalili bazaar and the Al-Azhar Mosque, is a dense area of minarets and lanes in the historic core. The Egyptian Museum on Tahrir Square holds the Pharaonic collections it has displayed for over a century.
 
-## Cairo in late January
+Most visitors give the pyramids a half day at minimum. Islamic Cairo rewards an evening, when the bazaar is at its liveliest.
 
-January is one of the more comfortable months in Cairo. Days are mild and dry, and evenings turn cool enough that people carry a jacket or light sweater. That makes it a good season to add sightseeing on either side of competition day.
+## Following from outside the hall
 
-Most visitors pair the trip with the classic sights:
+Not everyone who cares about this result is in Cairo. The IJF runs its own streaming platform, JudoTV, which carries World Judo Tour events. Live scoring and final standings for the event sit on ijf.org.
 
-- **The Giza Pyramids and the Great Sphinx**, on the city's western edge.
-- **The Egyptian Museum** on Tahrir Square, and the Grand Egyptian Museum near Giza.
-- **Islamic Cairo**, including the Al-Azhar Mosque and the Khan el-Khalili bazaar.
-- **The Citadel of Saladin** with the Mosque of Muhammad Ali on its hilltop.
-
-Judo fans usually treat competition day as one full day and spread the sights over the days around it. Cairo's distances and traffic make it hard to pack the pyramids and a full tournament session into a single day.
+The ranking points won here feed straight into the IJF World Ranking List. Long after 13 December, the African Open's effect shows up in who gets seeded where at the next Grand Prix or Grand Slam.

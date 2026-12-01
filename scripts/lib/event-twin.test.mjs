@@ -39,6 +39,23 @@ test('different events that share a city, a stadium or a generic word are not tw
     k('IVE World Tour 2026 "SHOW WHAT I AM" – Taipei: What to Know (Taipei)', 'Taipei', 'Taiwan', '2026-09-11')));
 });
 
+// 12-01: two city marathons on the same Sunday anchored on "marathon" alone.
+test('city races on the same day in different cities are not twins; the same race in one city still is', () => {
+  const kunming = k('Kunming Marathon: Dates, Tickets & Venue (Kunming)', 'Kunming', 'China', '2026-12-06', '2026-12-06', 'Yunnan Haigeng Hall');
+  const shanghai = k('Shanghai Marathon: Dates, Tickets & Venue (Shanghai)', 'Shanghai', 'China', '2026-12-06', '2026-12-06', 'The Bund (start), Shanghai Stadium (finish)');
+  assert.equal(kunming.anchor, 'marathon', 'the premise: both anchor on the generic word');
+  assert.ok(!twin(kunming, shanghai));
+  assert.ok(!twin(
+    k('Shenzhen Marathon: Dates, Tickets & Venue (Shenzhen)', 'Shenzhen', 'China', '2026-12-06'),
+    k('Guangzhou Marathon: Dates, Tickets & Venue (Guangzhou)', 'Guangzhou', 'China', '2026-12-07')));
+  // same city, same race under two names: still caught through the place
+  assert.ok(twin(shanghai, k('Shanghai International Marathon 2026: Dates, Tickets & Venue (Shanghai)', 'Shanghai', 'China', '2026-12-06')));
+  // a distinctive anchor keeps the old 3-day rule
+  assert.ok(twin(
+    k('EDC Korea (Electric Daisy Carnival): Dates, Tickets & Venue (Incheon)', 'Incheon', 'South Korea', '2026-10-03', '2026-10-04'),
+    k('EDC Korea 2026: Dates, Tickets & Venue (Seoul)', 'Seoul', 'South Korea', '2026-10-04', '2026-10-04')));
+});
+
 test('the same act in another country, or months later, is a different stop', () => {
   const a = k('The Weeknd After Hours Til Dawn Tour: Dates, Tickets & Venue (Singapore)', 'Singapore', 'Singapore', '2026-10-02');
   assert.ok(!twin(a, k('The Weeknd After Hours Til Dawn Tour: Dates, Tickets & Venue (Saitama)', 'Saitama', 'Japan', '2026-10-20')));

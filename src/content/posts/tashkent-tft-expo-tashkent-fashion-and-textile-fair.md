@@ -1,12 +1,12 @@
 ---
 title: 'TFT Expo (Tashkent Fashion and Textile Fair): Dates, Tickets & Venue (Tashkent)'
-description: TFT Expo (Tashkent Fashion and Textile Fair) takes place in January 2027 at the Central Asian Expocenter (CAEx) in Tashkent, Uzbekistan.
+description: TFT Expo (Tashkent Fashion and Textile Fair) runs January 25–27, 2027 at the Central Asian Expocenter (CAEx), 1 Milliy Bog Street, Tashkent.
 country: Uzbekistan
 region: Tashkent
 category: event
 pubDate: '2026-11-05'
-eventStartDate: '2027-01-01'
-eventEndDate: '2027-01-31'
+eventStartDate: '2027-01-25'
+eventEndDate: '2027-01-27'
 eventRecurring: true
 eventVenue: Central Asian Expocenter (CAEx)
 eventFactsAsked: true
@@ -22,55 +22,58 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: TFT Expo (Tashkent Fashion and Textile Fair) takes place in January 2027 at the Central Asian Expocenter (CAEx) in Tashkent, Uzbekistan. It is an international trade fair for the fashion and textile industry. The organiser publishes the exact dates and visitor registration on its official site, and most attendees reach the venue by app taxi.
+quickAnswer: TFT Expo (Tashkent Fashion and Textile Fair) runs January 25–27, 2027 at the Central Asian Expocenter (CAEx), 1 Milliy Bog Street, Tashkent. The organiser publishes dates, tickets and visitor registration on tftexpo.com. Most trade visitors spend one or two full days in the halls and reach the venue by ride-hailing taxi.
 faq:
-  - q: When and where is TFT Expo 2027 held?
-    a: TFT Expo (Tashkent Fashion and Textile Fair) takes place in January 2027 at the Central Asian Expocenter (CAEx) in Tashkent, Uzbekistan. The organiser publishes the exact dates on its official site.
-  - q: Who is TFT Expo for?
-    a: 'It is an international trade fair for the fashion and textile industry: buyers, sourcing agents, manufacturers, fabric and yarn suppliers, and equipment makers. It is a business event, not a consumer fashion show.'
-  - q: How do people get to the Central Asian Expocenter?
-    a: Most attendees use Yandex Go, Tashkent's main ride app, from their hotel or from Tashkent International Airport. The Tashkent Metro is useful for getting around the city between fair days.
-  - q: How long do visitors usually spend at the fair?
-    a: 'Buyers with a sourcing brief typically spend two days: one to walk all the halls and one to return to shortlisted stands. A general overview fits into a single day.'
-  - q: What is the weather like in Tashkent in January?
-    a: January is the coldest month, with days around freezing, colder nights and occasional light snow. Attendees usually bring a warm coat for the time spent outdoors waiting for taxis.
+  - q: When and where is TFT Expo 2027?
+    a: TFT Expo (Tashkent Fashion and Textile Fair) runs January 25–27, 2027 at the Central Asian Expocenter (CAEx), 1 Milliy Bog Street, Tashkent, Uzbekistan.
+  - q: Where are tickets and visitor registration published?
+    a: The organiser publishes ticket and registration links, along with exhibitor information, on its official site, tftexpo.com.
+  - q: How do people usually get to CAEx?
+    a: Most attendees use the Yandex Go ride-hailing app, which shows the fare before the ride and accepts card or cash. The Tashkent Metro is useful for getting around the city centre, but visitors usually finish the trip to the venue by taxi.
+  - q: How long do visitors spend at the fair?
+    a: One full day is enough to walk the halls. Buyers who are sourcing seriously usually spend two of the three days, so they can return to shortlisted exhibitors.
+  - q: What is the weather like in Tashkent in late January?
+    a: It is cold. Daytime temperatures usually hover around freezing and snow is possible. The halls are heated, so attendees typically wear layers they can take off indoors.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## A trade floor built on cotton
+## Three January days of cloth and contracts
 
-This is a fair for buyers, not shoppers. TFT Expo brings fashion and textile businesses to the Central Asian Expocenter (CAEx) in Tashkent in January 2027, and the halls run on business cards and order books.
+The 2027 edition runs from January 25 to 27. TFT Expo, the Tashkent Fashion & Textile Expo, is a trade fair first. The aisles are lined with exhibitor stands, and buyers, sourcing agents and manufacturers go from booth to booth with swatch books and business cards.
 
-The setting makes sense. Uzbekistan ranks among the world's larger cotton producers, and the country spent decades moving from shipping raw fibre to spinning, weaving and sewing at home. A fair in Tashkent puts you in front of that supply chain directly: yarn, fabric, finished garments and the machinery between them.
+The setting fits the trade. Uzbekistan is one of the world's major cotton growers. Over the past two decades it has moved from exporting raw fibre to spinning, weaving and sewing at home, and a fair in Tashkent puts you close to that supply chain.
 
-## Reaching the Central Asian Expocenter
+The organiser publishes the dates, exhibitor information and ticket or registration links on tftexpo.com. Exhibitor lists and any programme of talks or shows live there too.
 
-Most visitors land at Tashkent International Airport, a short drive from the city centre. From there, the usual move is an app taxi:
+## Inside the Central Asian Expocenter
 
-- **Yandex Go** is the default ride app in Tashkent and shows the fare before you confirm.
-- **The Tashkent Metro** is cheap and famous for its decorated Soviet-era stations, useful for sightseeing between fair days.
-- **Hotel shuttles** sometimes run for trade fairs; exhibitors usually ask their hotel directly.
+The fair is held at the Central Asian Expocenter, known as CAEx, at 1 Milliy Bog Street. It is a purpose-built international exhibition centre with large column-free halls, which suits a fair where stands display rolls of fabric, finished garments and production equipment.
 
-Many nationalities can enter Uzbekistan visa-free for short stays. The rules differ by passport, and the official e-visa portal sets them out.
+The halls are heated, but Tashkent in late January is cold. Daytime temperatures usually sit around freezing and snow is possible, so the walk between the taxi drop-off and the entrance is a short, chilly one.
 
-## Working the halls at TFT Expo
+- **Address:** 1 Milliy Bog Street, Tashkent
+- **Official site:** tftexpo.com
+- **Typical stay:** one full day to cover the halls, two for serious sourcing
 
-Trade fairs here follow a recognisable rhythm. Badges come from visitor registration, which the organiser runs through its official site, and serious buyers usually register in advance so they skip the desk queue on day one.
+## Getting across Tashkent to CAEx
 
-How business actually gets done:
+Most attendees reach the venue by Yandex Go, the ride-hailing app that dominates Tashkent. Fares appear in the app before you ride, and you can pay by card or in cash. It avoids the haggling that comes with flagging street cabs.
 
-- **Telegram** is the main business messenger in Uzbekistan. Exhibitors expect to swap Telegram contacts alongside business cards.
-- **Russian** is widely used in commerce, with Uzbek and English alongside. Many stands have an English speaker; buyers often hire a fair interpreter for detailed price talks.
-- **Samples and swatches** are the point of a textile stand. Visitors usually carry a tote or small case to take them away.
-- **Tea comes first.** Hospitality is central in Uzbek business, so a stand visit may open with green tea before specifications.
+The Tashkent Metro is cheap and famous for its decorated Soviet-era stations, and it is handy for getting around the centre between fair days. For the last stretch to the expo hall, visitors usually switch to a taxi.
 
-Buyers with a sourcing brief typically spend two days: one to walk every hall, one to return to shortlisted stands.
+Many nationalities can enter Uzbekistan visa-free or with an e-visa. Rules differ by passport, and the official government e-visa portal sets them out. Tashkent International Airport is a short drive from the city centre.
 
-## January in Tashkent around the fair
+## Working the halls in Tashkent
 
-January is Tashkent's coldest month. Days hover around freezing, nights drop below it, and light snow is possible. Attendees usually pack a proper coat for the taxi queue rather than relying on indoor heating alone.
+Business at the stands is conducted in Russian and Uzbek, with English common among export-focused exhibitors. Experienced buyers carry printed business cards and a Russian-speaking contact or interpreter. Translation apps fill the gaps on technical points like fabric weight and minimum order quantities.
 
-Evenings belong to the city. **Chorsu Bazaar**, under its large blue dome, sells dried fruit, nuts and fresh bread year-round. The **Khast Imam** complex holds the Uthman Quran, one of the oldest surviving Qurans. Plov, Uzbekistan's rice-and-mutton dish, is traditionally a lunchtime meal, so locals eat it at midday and visitors often find it gone by evening.
+A few habits that smooth the day:
 
-Fashion visitors also tend to look at **atlas** and **adras**, the ikat silks of Margilan, sold in Tashkent's bazaars and shops. They show the craft roots behind the modern trade on the fair floor.
+- **Greetings:** a handshake between men is standard, often with the right hand placed on the heart. Follow your counterpart's lead with women.
+- **Tea:** being offered green tea at a stand is normal hospitality. Accepting a cup opens the conversation.
+- **Money:** the currency is the Uzbek so'm. Local cards run on Uzcard and Humo, and foreign Visa and Mastercard work at hotels and larger venues. Small cash is handy for food stalls and markets.
+- **Samples:** exhibitors often hand over swatches. Visitors usually bring a sturdy bag for carrying them out.
+
+Evenings are for plov. Most visitors head to the Central Asian Plov Centre near the TV tower, where the rice is cooked in giant kazans. It is a lunchtime dish locally and often runs out by mid-afternoon. Chorsu Bazaar, under its turquoise dome, sells raw cotton, suzani embroidery and ikat silks. Both show the textile tradition the fair grows out of.

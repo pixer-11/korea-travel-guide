@@ -1,12 +1,12 @@
 ---
 title: 'Cruce Tandilia: Dates, Tickets & Venue (Tandil)'
-description: 'Cruce Tandilia is a trail running race in Tandil, Buenos Aires Province, and it takes place in January 2027 over four distances: 50km, 30km, 15km and 8km.'
+description: Cruce Tandilia 2027, the XVII edition of this trail running event in Tandil, Buenos Aires Province, takes place from January 8 to 10, 2027.
 country: Argentina
 region: Tandil
 category: event
 pubDate: '2026-11-29'
-eventStartDate: '2027-01-16'
-eventEndDate: '2027-01-16'
+eventStartDate: '2027-01-08'
+eventEndDate: '2027-01-10'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -21,77 +21,67 @@ gallery: []
 tags:
   - tandil
   - event
-quickAnswer: 'Cruce Tandilia is a trail running race in Tandil, Buenos Aires Province, and it takes place in January 2027 over four distances: 50km, 30km, 15km and 8km. The organiser publishes the exact date, start venue and registration (tickets) on the event''s official channels. Tandil sits roughly five hours'' drive south of Buenos Aires, and most runners spend the night before the race in town.'
+quickAnswer: Cruce Tandilia 2027, the XVII edition of this trail running event in Tandil, Buenos Aires Province, takes place from January 8 to 10, 2027. Its programme is the Tandil Vertical challenge plus 8km, 15km, 30km and 50km distances. Registration and the race schedule are published on crucetandilia.com.ar.
 faq:
   - q: When is Cruce Tandilia 2027?
-    a: The race takes place in January 2027 in Tandil, Buenos Aires Province. The organiser publishes the specific race day on the event's official site and social channels.
+    a: The XVII edition runs from January 8 to 10, 2027, in Tandil, Buenos Aires Province, Argentina.
   - q: What distances does Cruce Tandilia offer?
-    a: 'Four: 50km, 30km, 15km and 8km. The 8km suits newer trail runners, and the 50km is an ultra-distance race through the Tandilia hills.'
-  - q: How do I get to Tandil for the race?
-    a: Tandil is about 350km south of Buenos Aires, roughly a five-hour drive. Long-distance buses run daily from the Retiro terminal. Most runners spend the night before the race in Tandil, which fits around the usual kit pickup.
-  - q: What is the weather like for a January race in Tandil?
-    a: January is midsummer in Argentina, and afternoons are hot. Experienced runners carry plenty of water, especially on the 30km and 50km routes.
-  - q: What else is there to do in Tandil after the race?
-    a: Visitors usually go up to the Piedra Movediza replica, walk around Lago del Fuerte, see the views from Parque Independencia, or take the chairlift at Cerro El Centinela. A board of Tandil's local salame and cheese is the classic post-race meal.
+    a: The 2027 programme includes the Tandil Vertical challenge plus trail distances of 8km, 15km, 30km and 50km.
+  - q: Where do I register and see the race schedule?
+    a: Registration, entry fees and the schedule are published on the official site, crucetandilia.com.ar, on its inscripciones (registration) page.
+  - q: How do I get to Tandil from Buenos Aires?
+    a: Tandil is roughly 360km south of the capital. Long-distance buses from Retiro terminal take around five hours, and many runners drive down instead.
+  - q: What else is there to do in Tandil around the race?
+    a: Popular stops include the Piedra Movediza replica, the lookout in Parque Independencia, Lago del Fuerte and Cerro El Centinela, plus a picada of local salami and cheese.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## Granite, grass and four distances
+## Running the oldest hills in Argentina
 
-Tandil's hills are older than the Andes. The Sierras de Tandilia rise out of the flat Pampas as rounded granite domes, scrubby slopes and boulder fields. Cattle fields run right up to their base.
+The ground under this race is very old. The Sierras de Tandilia are worn granite hills rising out of the flat pampa, and their rock ranks among the oldest exposed on the continent. Rounded domes, loose boulders and stretches of grassland are what runners deal with here, not alpine peaks.
 
-Cruce Tandilia takes that ground and turns it into a trail race. The January 2027 edition runs over four distances:
+Cruce Tandilia 2027 is the event's XVII edition. Seventeen editions have built it into a fixture of the Argentine summer trail calendar. For three days in January the race takes over a town better known for cured salami and weekend escapes from Buenos Aires.
 
-- **50km**, the ultra option
-- **30km**
-- **15km**
-- **8km**, the entry point for newer trail runners
+## Dates and distances for 2027
 
-The hills here are low by mountain standards. That doesn't make them easy. Granite slabs, loose stones and short, sharp climbs fill the Tandilia ranges, and in January you run them in the full heat of the Argentine summer.
+The event runs from January 8 to January 10, 2027. Across those three days it offers five ways to race:
 
-## Which distance suits you
+- **Tandil Vertical**: a short, steep uphill challenge
+- **8km**: the entry-level trail distance
+- **15km**: a middle step into the sierras
+- **30km**: a long day over granite and grassland
+- **50km**: the ultra-length headline course
 
-Each distance is a different day out. The 8km suits road runners who want a first taste of off-road ground. It also works for anyone travelling with family who doesn't want to be gone all morning.
+The organiser publishes the day-by-day schedule, start times and registration on its official site, crucetandilia.com.ar, where the *inscripciones* (registration) page lives. Entry fees appear there too.
 
-The 15km and 30km are where most trail regulars usually land. They give you enough time in the sierras to feel the climbs stack up. The 50km is a proper ultra, and in midsummer the hard part is managing heat and water as much as hills.
+## Where the race happens
 
-The organiser sets the route, elevation profile and any compulsory kit for each distance. That information lives with the official race material, not here. We haven't seen the course, so we don't describe it.
+The sierras ring Tandil on its southern and western edges. Several of the town's hills sit only minutes from the centre, which makes it an unusually easy base for a mountain race.
 
-## Dates, registration and the start area
+Start and finish points, race village details and course maps for each distance are posted on crucetandilia.com.ar. Expect a mix of dirt tracks, rocky ascents and open hillside. January falls in the southern-hemisphere summer, so long stretches of exposed granite can run hot by midday. Runners on the longer distances usually carry more water than they would on a shaded forest course.
 
-The 2027 race takes place in January 2027. The organiser publishes the specific race date, the start and finish venue and the registration link (*inscripción*) on the event's official site and social channels. That's also where entry fees appear. This guide names no prices because none were supplied to us.
+## Getting to Tandil
 
-Argentine trail races usually have a kit pickup (*retiro de kits*) the day before the race. Runners collect their bib and timing chip there. Out-of-town entrants usually travel in on Friday for a weekend race, in time for the pickup.
+Tandil sits roughly 360km south of Buenos Aires. Most visitors come by long-distance bus from Retiro terminal in the capital, a trip of around five hours on several competing companies. Others drive down via Ruta Nacional 3 or Ruta 226, depending on where they start.
 
-## Getting to Tandil from Buenos Aires
-
-Tandil is in the south-east of Buenos Aires Province, roughly 350km from the capital. Most visitors drive, and the trip takes around five hours depending on traffic leaving the city.
-
-Long-distance buses leave the Retiro terminal in Buenos Aires for Tandil's bus station every day. Overnight services are common, but most runners avoid sleeping on a bus before a race. Inside Tandil, distances are short. Taxis and *remises* (pre-booked cars) are how people without a car usually reach the start area.
+Within town, the centre is walkable and built around Plaza Independencia. Taxis and *remises* (pre-booked cars) cover the short hops to trailheads. Race weekend coincides with peak summer holidays, so beds in town fill with runners and holidaymakers alike, and many participants reserve cabins in the hills well in advance.
 
 ## Race weekend, the Tandil way
 
-The town's rhythm is Argentine, and a race weekend runs on it. Dinner rarely starts before 9pm, and restaurants fill up late. Runners with an early start usually eat at a *parrilla* or pasta place soon after it opens, then go to bed while the town is still out.
+The town runs on Argentine hours. That shapes everything around the racing.
 
-A few habits will feel familiar to anyone who has raced in Argentina:
+- **Dinner is late.** Restaurants fill after 9pm, which matters if you want an early night before a dawn start. Runners often eat at their cabin or pick up food from a deli.
+- **Shops pause in the afternoon.** Many smaller businesses close for a long midday break and reopen into the evening.
+- **Paying:** cash in pesos, bank transfers and the Mercado Pago app are all common; smaller shops do not always take foreign cards.
+- **Mate is shared.** If someone at the finish passes you the gourd, drink it all and hand it back. Say *gracias* only when you've had enough.
+- **Cheering:** spectators shout *¡Vamos!* and *¡Dale!* at every runner, not just the leaders.
 
-- **Mate** goes round the start area in shared gourds. Taking a sip when it's offered is normal. Saying "gracias" means you've had enough.
-- **Paying**: small shops and kiosks take cash and bank transfers through Mercado Pago. Larger restaurants take cards.
-- **Tipping**: leaving about ten percent at sit-down restaurants is customary.
-- **Heat**: January afternoons are hot, so experienced runners carry more water than they think they need.
+A little Spanish goes a long way at packet pickup. *Dorsal* is your bib number, *largada* is the start and *llegada* the finish.
 
-Spectators usually gather at the finish rather than out on the course, and many bring folding chairs and a thermos. Supporting runners loudly in Spanish ("¡Vamos!", "¡Dale!") is expected and appreciated.
+## Before and after the run
 
-## Staying on after the finish
+Tandil rewards a spare day. The Piedra Movediza, a famous rocking stone that fell in 1912 and was later replaced by a replica, sits on a hill above town. Parque Independencia climbs to a lookout with a view over the grid of streets and the surrounding sierras.
 
-Tandil is worth a full weekend even without a bib. The **Piedra Movediza** is its best-known sight. The original rocking stone fell in 1912, and a replica now sits on the hilltop at Cerro La Movediza, overlooking the town.
-
-Other places runners usually see once their legs recover:
-
-- **Lago del Fuerte**: a reservoir at the southern edge of town, with a waterside path walkers and cyclists use in the evening
-- **Parque Independencia**: a hilltop park with a Moorish-style castle tower and views over the town grid
-- **Monte Calvario**: a hillside Stations of the Cross route, busiest around Easter
-- **Cerro El Centinela**: a granite outcrop with a chairlift and walking trails just outside town
-
-Tandil is also known across Argentina for its cured salami and cheese. A *picada*, a board of local salame, cheese and bread, is the usual way people refuel after a long run. Delis around the town centre sell vacuum-packed salame to take home.
+Lago del Fuerte, south of the centre, has a lakeside path that suits an easy recovery walk. Cerro El Centinela is known for its balanced boulder and its chairlift. For food, Tandil's *picadas* are the regional signature: boards of local salami, cured meats and cheese, eaten with bread and a drink after the hard work is done.

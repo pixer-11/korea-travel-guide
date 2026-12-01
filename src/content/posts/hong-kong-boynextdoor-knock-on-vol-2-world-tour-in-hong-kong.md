@@ -1,12 +1,12 @@
 ---
 title: 'BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong: Dates, Tickets & Venue (Hong Kong)'
-description: BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong runs from January 8 to 10, 2027, with three dates for the KOZ Entertainment sextet.
+description: BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong plays AsiaWorld-Arena (Hall 1) at AsiaWorld-Expo, beside Hong Kong International Airport, on January 16-17, 2027.
 country: Hong Kong
 region: Hong Kong
 category: event
 pubDate: '2026-11-22'
-eventStartDate: '2027-01-08'
-eventEndDate: '2027-01-10'
+eventStartDate: '2027-01-16'
+eventEndDate: '2027-01-17'
 eventRecurring: false
 eventPerformer:
   name: BOYNEXTDOOR
@@ -15,18 +15,18 @@ eventFactsAsked: true
 tags:
   - hong kong
   - event
-quickAnswer: BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong runs from January 8 to 10, 2027, with three dates for the KOZ Entertainment sextet. The tour's organiser publishes the venue, seat maps and ticket links on its official site. Most fans reach the show by MTR, carrying an Octopus card and an official lightstick.
+quickAnswer: BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong plays AsiaWorld-Arena (Hall 1) at AsiaWorld-Expo, beside Hong Kong International Airport, on January 16-17, 2027. Tickets and the event schedule are on asiaworld-expo.com. The easiest way there is the MTR Airport Express, which ends at AsiaWorld-Expo Station next to the halls.
 faq:
-  - q: When does BOYNEXTDOOR play Hong Kong on the KNOCK ON Vol.2 tour?
-    a: The Hong Kong shows run from January 8 to 10, 2027, which gives three dates in the city.
-  - q: Where do I find the venue and ticket information?
-    a: The tour organiser publishes the venue, seat map, ticket tiers and sales links on its official site. Hong Kong arena tickets normally sell through one licensed platform, and tickets are usually tied to a named buyer.
-  - q: How do fans usually get to concerts in Hong Kong?
-    a: Most fans go by MTR. The Hong Kong Coliseum sits above Hung Hom Station, and AsiaWorld-Expo has its own Airport Express stop. An Octopus card covers trains, buses and convenience stores.
-  - q: What should I bring to the show?
-    a: Bring the official BOYNEXTDOOR lightstick, which syncs with the venue's lighting system. A power bank and a light layer also help, because January nights in Hong Kong are cool.
-  - q: Where do overseas fans usually stay?
-    a: Most overseas fans stay in Tsim Sha Tsui, Hung Hom or Mong Kok. All three have quick MTR links to the Kowloon venues and good transport to the airport.
+  - q: When and where is BOYNEXTDOOR's KNOCK ON Vol.2 concert in Hong Kong?
+    a: There are two shows, on January 16 and 17, 2027, at AsiaWorld-Arena (Hall 1), AsiaWorld-Expo, on Chek Lap Kok next to Hong Kong International Airport.
+  - q: Where are tickets and show times published?
+    a: On the AsiaWorld-Expo event page at asiaworld-expo.com, which carries ticket links, the schedule and the venue's entry rules.
+  - q: How do I get to AsiaWorld-Expo by public transport?
+    a: Take the MTR Airport Express from Hong Kong, Kowloon or Tsing Yi station to its last stop, AsiaWorld-Expo Station, which is beside the halls. Another route is the MTR Tung Chung Line to Tung Chung, then a bus or taxi.
+  - q: Where do fans usually stay?
+    a: Hong Kong SkyCity Marriott is next to AsiaWorld-Expo and Regal Airport Hotel is connected to the terminal. Tung Chung has more hotels around Citygate, one MTR stop from Ngong Ping 360.
+  - q: What else is nearby?
+    a: Ngong Ping 360 and the Tian Tan Buddha, Tai O fishing village, and Citygate Outlets in Tung Chung.
 aiGenerated: true
 draft: false
 heroImage:
@@ -39,34 +39,39 @@ heroImage:
     'y': 23
     top: 10
     bottom: 35
+updatedDate: '2026-12-01'
+eventVenue: AsiaWorld-Arena (Hall 1), AsiaWorld-Expo
 ---
 
-## Three nights in January
+## Two nights at the edge of the runway
 
-The run lasts three nights. BOYNEXTDOOR play Hong Kong from January 8 to 10, 2027, as one stop on the KNOCK ON Vol.2 World Tour. That gives the city one of the longer stays on an Asian K-pop tour schedule.
+BOYNEXTDOOR plays Hong Kong for two shows, not three. The six-member KOZ Entertainment group (Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak) brings its KNOCK ON Vol.2 tour to AsiaWorld-Arena on January 16 and 17, 2027.
 
-The group has six members: Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak. They are signed to KOZ Entertainment, the HYBE label founded by Zico. Their fandom is called ONEDOOR. Many of them follow the tour across more than one city, so you see a lot of overseas fans as well as Hong Kong locals.
+The arena is Hall 1 of AsiaWorld-Expo, a huge exhibition complex on Chek Lap Kok, the island Hong Kong's airport is built on. Hall 1 is a single flat-floored space without fixed seats, so the stage, standing pit and raised seating blocks are all set up for each show.
 
-## Dates, tickets and the hall
+## Where tickets and timings live
 
-The dates are fixed: January 8, 9 and 10, 2027. Facts about the venue and pricing aren't part of what this guide holds, so neither appears here. The organiser publishes the hall, seat map, ticket tiers and sales links on its official site.
+AsiaWorld-Expo runs the official event page at asiaworld-expo.com. Ticket links, the schedule and the venue's entry rules are posted there. Show times and seating plans come from that page, not from fan accounts.
 
-Hong Kong arena concerts normally sell through a single licensed ticketing platform rather than at a box office. Tickets are usually tied to a named buyer, and resale outside official channels is a common source of fake tickets. Fans who travel in for one night often choose the middle date, which gives them a buffer on both sides for flights.
+The two-date schedule means each night is a separate ticketed show. Fans who hold tickets for both nights are a familiar sight at arena tours, and the rest of the queue is usually trading photocards.
 
-## Reaching a Hong Kong arena
+## Getting out of Chek Lap Kok after the encore
 
-Nearly every large concert hall in Hong Kong is on the MTR. The Hong Kong Coliseum is above Hung Hom Station. AsiaWorld-Expo, beside the airport on Lantau, has its own stop on the Airport Express. Taxis are slow after big shows because thousands of fans leave at the same moment.
+The real logistics start at the end of the show. AsiaWorld-Expo is a long way from Central, and a few thousand people leave Hall 1 at the same moment. This is what attendees usually do:
 
-- **Octopus card:** works on the MTR, buses, ferries and in convenience stores.
-- **Layers:** January evenings in Hong Kong are cool and dry, but the halls are warm once full.
-- **Power bank:** queueing for merch and the train home drains phones fast.
+- **Airport Express:** the line ends at AsiaWorld-Expo Station, a short covered walk from the halls. Trains stop at Airport, Tsing Yi, Kowloon and Hong Kong stations. The Octopus card works on the gates.
+- **Tung Chung route:** some fans take a bus or taxi to Tung Chung and switch to the cheaper MTR Tung Chung Line there.
+- **Staying nearby:** Hong Kong SkyCity Marriott sits right beside AsiaWorld-Expo, Regal Airport Hotel is connected to the terminal, and Tung Chung has more options around Citygate.
+- **Taxis:** Lantau taxis are blue. Urban red taxis also take fares out here, and the ranks get long queues.
 
-Fans coming from abroad usually stay in Tsim Sha Tsui, Hung Hom or Mong Kok. All three are a short MTR ride from the Kowloon venues and cover the airport via the Airport Express or bus routes.
+Inside, merch lines form well before doors open, and many fans spend the afternoon there. The official lightstick is the standard thing to carry. Bag rules and camera policy are set by the venue, and staff enforce them at the entry checks.
 
-## Lightsticks, merch lines and the ride home
+## Turning a concert trip into a Lantau day
 
-At Hong Kong K-pop shows the official lightstick is what the crowd uses. Fans usually pair it with the venue's Bluetooth sync so the whole arena changes colour together. Fan-made slogans and banners are handed out free near the entrances, mostly at the busy MTR exits.
+January is Hong Kong's cool, dry month, usually mild during the day and cooler at night by the water. That makes it good weather for the outdoor parts of Lantau before an evening show.
 
-Official merch booths usually open hours before doors, and the queues there are often longer than the entry line. People pay by card and by mobile wallets such as Octopus, Apple Pay and Alipay HK. Many fans buy their merch on the day before their own show to skip the crush.
+- **Ngong Ping 360:** the cable car leaves from Tung Chung MTR and climbs to the Tian Tan Buddha and Po Lin Monastery.
+- **Tai O:** this stilt-house fishing village on Lantau's western shore is reached by bus from Tung Chung.
+- **Citygate Outlets:** the mall sits above Tung Chung Station and has food courts for an early dinner.
 
-Inside, staff are strict about recording rules and large camera lenses. Fan chants for each song circulate online before a tour starts, and the crowd follows them closely. Afterwards the MTR station fills up fast. Locals often walk one stop along before they get on, or stay for a late meal nearby while the platforms clear.
+Visitors flying in for one show often land, see the concert and fly out without ever crossing into the city. The airport is that close.

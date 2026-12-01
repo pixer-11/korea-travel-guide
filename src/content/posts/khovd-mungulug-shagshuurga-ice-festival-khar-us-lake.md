@@ -1,12 +1,12 @@
 ---
 title: 'Mungulug Shagshuurga Ice Festival (Khar Us Lake): Dates, Tickets & Venue (Khovd)'
-description: The Mungulug Shagshuurga Ice Festival (Khar Us Lake) takes place in mid-to-late January 2027 on frozen Khar Us Lake, east of Khovd city in western Mongolia's Khovd Province.
+description: The Mungulug Shagshuurga Ice Festival (Khar Us Lake) takes place on January 30–31, 2027, on the frozen surface of Khar-Us Lake in Khovd aimag, western Mongolia.
 country: Mongolia
 region: Khovd
 category: event
 pubDate: '2026-11-29'
-eventStartDate: '2027-01-20'
-eventEndDate: '2027-01-21'
+eventStartDate: '2027-01-30'
+eventEndDate: '2027-01-31'
 eventRecurring: true
 eventVenue: Khar Us Lake
 eventFactsAsked: true
@@ -22,82 +22,84 @@ gallery: []
 tags:
   - khovd
   - event
-quickAnswer: The Mungulug Shagshuurga Ice Festival (Khar Us Lake) takes place in mid-to-late January 2027 on frozen Khar Us Lake, east of Khovd city in western Mongolia's Khovd Province. It is an annual winter festival of ice games and cultural events that draws tens of thousands of Mongolian and foreign visitors. Most people base themselves in Khovd city and travel out to the lake by road on festival days.
+quickAnswer: The Mungulug Shagshuurga Ice Festival (Khar Us Lake) takes place on January 30–31, 2027, on the frozen surface of Khar-Us Lake in Khovd aimag, western Mongolia. The festival is reported by Montsame, Mongolia's national news agency, at montsame.mn. Visitors usually base themselves in Khovd city and travel out to the lake by road for each festival day.
 faq:
-  - q: When is the Mungulug Shagshuurga Ice Festival in 2027?
-    a: The 2027 edition takes place in mid-to-late January, during the coldest part of the winter when Khar Us Lake is frozen solid. The organisers set the exact day within that window each year.
-  - q: Where exactly is the festival held?
-    a: It is held on the frozen surface of Khar Us Lake in Khovd Province, western Mongolia, inside Khar Us Nuur National Park and east of Khovd city. Visitors usually stay in Khovd city and drive out to the lake.
-  - q: How do international visitors get there?
-    a: Most fly from Ulaanbaatar to Khovd city on a domestic flight. From there they reach the lake by hired car with a driver or on an organised tour. Driving from the capital takes several days.
-  - q: How cold is it, and what should I wear?
-    a: January daytime temperatures around Khovd regularly drop well below minus twenty, and the open ice offers no shelter from the wind. Visitors usually wear extreme-cold boots, layers under a long down coat, mittens over thin gloves, a hat that covers the ears and sunglasses against the glare.
-  - q: What happens at the festival?
-    a: It centres on ice games played on the frozen lake and on cultural events that reflect Khovd's many ethnic communities. It draws tens of thousands of Mongolian and foreign visitors. The programme changes from year to year and comes from the organisers.
+  - q: When is the Mungulug Shagshuurga Ice Festival 2027?
+    a: It takes place on January 30–31, 2027, on the frozen surface of Khar-Us Lake in Khovd aimag, according to Montsame's report at montsame.mn.
+  - q: How do I get to Khar Us Lake from Khovd?
+    a: The lake lies east of Khovd city and there is no scheduled public bus to the festival area. Visitors usually go by hired car or UAZ van with a local driver, or join a day trip run by a Khovd tour operator.
+  - q: How do international visitors reach Khovd?
+    a: Domestic flights link Ulaanbaatar with Khovd Airport, just outside the city. The overland route is well over a thousand kilometres and is rarely used in January.
+  - q: How cold is it at the festival?
+    a: Late January is close to the coldest part of the western Mongolian winter, and daytime temperatures commonly sit well below minus 20°C. The open lake surface is windy, so visitors usually wear a long down parka, deep-cold boots and full face and hand protection.
+  - q: What else is there to see nearby?
+    a: In Khovd city there is Sangiin Kherem, the walled Manchu-era fortress, and the aimag museum. Around the lake, Khar Us Nuur National Park offers winter views toward Jargalant Khairkhan and the Khovd River delta.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## A lake that becomes a playing field
+## Two days on the ice of Khar-Us
 
-In January, Khar Us Lake freezes hard and flat. The reed beds around its edges stand stiff and pale, and the Altai foothills rise to the west. For the Mungulug Shagshuurga Ice Festival, that sheet of ice becomes a venue where games are played and crowds gather.
+Here the festival ground is the lake itself. For two days at the end of January, the Mungulug Shagshuurga snow and ice festival is held on the frozen surface of Khar-Us Lake in Khovd aimag. Underfoot you have thick lake ice, and around you a flat white plain stretches out to mountains on the horizon.
 
-The festival happens every year in Khovd Province and draws tens of thousands of visitors, from Mongolia and from abroad. They come for ice games and cultural events. Few winter gatherings anywhere in the country's far west reach this size, so on the main days you'll find a large crowd on the ice.
+Montsame, Mongolia's national news agency, reports the event as a snow and ice festival. That makes it part of a winter tradition found across the country, where frozen lakes become a stage for a weekend each year. Most of the people who come are from Khovd and the surrounding soums. For an international visitor, that is much of the appeal.
 
-## The January window
+## January 30–31, 2027: why the dates matter
 
-The 2027 edition runs in mid-to-late January. The organisers fix the exact day within that stretch each year. This is the deepest part of the Mongolian winter, and it suits the event: the ice is at its thickest, and the lake stays solid enough to hold vehicles, stalls and crowds.
+The festival runs from January 30 to January 31, 2027. That puts it close to the coldest part of the western Mongolian winter. By late January the ice on large lakes here is at its thickest, and that is exactly why snow and ice festivals happen at this point in the season.
 
-People who come from abroad usually leave a buffer of a day or two around the festival. In January, domestic flights and long road journeys in western Mongolia sometimes slip because of weather. Building that slack into the trip is the norm here, not an overreaction.
+The dates and venue come from Montsame's report at montsame.mn, which is the published source for this edition. The full daily programme and any entry arrangements are handled locally by the organisers in Khovd aimag. People travelling from abroad usually plan around the two dates, the domestic flight schedule and the short winter daylight.
 
-## Getting from Khovd city onto the ice
+## The venue: Khar Us Lake
 
-Khovd city, the provincial capital, is the base for nearly everyone. It has an airport with domestic flights from Ulaanbaatar. By road the capital is well over a thousand kilometres away, a multi-day drive across the steppe, so most foreign visitors fly in.
+Khar-Us Lake (Khar Us Nuur, "black water lake") lies east of Khovd city. It is one of Mongolia's largest freshwater lakes and the centrepiece of Khar Us Nuur National Park. The Khovd River feeds it from the west, and a channel links it to the neighbouring Khar Nuur.
 
-Khar Us Lake lies east of the city. It is part of Khar Us Nuur National Park, and the lake is Mongolia's second-largest freshwater lake. The usual ways to get out there are:
+The lake sits in the Great Lakes Depression, a wide basin between the Altai and the Khangai ranges. The broad bulk of Jargalant Khairkhan rises to the south. In summer the shores are known for reed beds and migratory waterbirds. In January, all of that is frozen and quiet.
 
-- **Hired car with driver**: the most common choice for foreign visitors, arranged through hotels or tour operators in Khovd city.
-- **Organised tour**: Mongolian operators often fold the festival into a winter itinerary of the western aimags.
-- **Shared rides**: locals heading out for the day often travel together, though this works best if you speak some Mongolian.
+## Getting from Khovd to the shore
 
-On the lake, people park their vehicles in rows on the ice, a sight that unsettles first-timers. Experienced drivers only trust the ice where everyone else is parked.
+Most visitors arrive by air. Domestic flights connect Ulaanbaatar with Khovd Airport, just outside the city. The overland route is well over a thousand kilometres and takes days in winter, so few outsiders choose it in January.
 
-## What "ice games" means on Khar Us
+From Khovd city, the lake is a drive east across open steppe. There are no scheduled public buses to the festival area, so people usually go in one of these ways:
 
-The festival is built around ice games and cultural events. Mongolia has a deep tradition of winter contests. Expect competitive games played directly on the frozen surface, with spectators packed in around the edges, rather than a sculpture park you stroll through.
+- a hired car with a local driver, often arranged through a guesthouse or hotel in Khovd
+- a Russian-built UAZ van, the standard vehicle for rough winter tracks
+- a seat with a local tour operator that runs a festival day trip
 
-Khovd is one of Mongolia's most ethnically mixed provinces. It is home to Khalkh, Zakhchin, Torguud, Ööld, Uriankhai and Kazakh communities, among others. Cultural programmes at western Mongolian festivals tend to draw on that mix, so you'll often see more than one style of deel (the long traditional robe) in the crowd.
+Drivers in the region know the tracks and the safe points onto the ice. Most visitors leave the driving to them rather than self-driving on frozen ground.
 
-The full programme for each edition comes from the organisers. This guide doesn't list specific events or start times, because they vary from year to year.
+## Dressing for a lake in late January
 
-## Dressing for open ice in deep winter
+Of all the planning, clothing matters most. Daytime temperatures in western Mongolia in late January commonly sit well below minus 20°C. Out on an open lake there is nothing to break the wind, and you spend hours standing still while you watch.
 
-The cold on the lake is the main practical challenge. Daytime temperatures in Khovd in January regularly fall well below minus twenty, and there's nothing on the ice to block the wind. The bare surface also reflects the low sun straight back at you.
+What experienced winter visitors to Mongolia usually wear:
 
-Visitors who handle the day comfortably usually bring:
+- a long down parka that covers the hips
+- thermal base layers top and bottom, plus a fleece mid-layer
+- insulated boots rated for deep cold, sized for thick socks
+- a fur or down hat with ear flaps, and a face covering
+- mittens over thin liner gloves, so you can use a camera
 
-- **Insulated boots** rated for extreme cold, with a thick sole. Standing still on ice drains heat through your feet faster than anything else.
-- **Layers under a long down coat**, plus a hat that covers the ears.
-- **Mittens over thin gloves**, so you can take the mittens off for a photo without exposing bare skin.
-- **Sunglasses**, because the glare off the ice is strong.
-- **Spare phone batteries kept in an inside pocket**. Cold drains them fast.
+Phone and camera batteries drain fast in this cold. Seasoned photographers carry spares in an inside pocket, close to their body heat. Ice also reflects a lot of light, and sunglasses help on a clear day.
 
-Many locals wear the deel for good reason: the long wool or fur-lined robe and its high collar suit this weather.
+## Moving around the ice with the crowd
 
-## Standing with the crowd on the ice
+A provincial winter festival works by local rhythm, not by printed timetables. Families arrive in vans and cars and park along the edge of the event area, and many keep their engines running to stay warm. People move around between activities, and things start when enough of the crowd has gathered.
 
-Most of the crowd are Mongolian families who drove in from Khovd and nearby soums. These small manners go a long way:
+A few habits help you fit in:
 
-- **Greet people** with *sain baina uu* ("hello"). A simple attempt is warmly received.
-- **Take offered tea or food with your right hand**, or with both hands, and at least taste it. Salty milk tea (*süütei tsai*) is the standard warm drink at winter gatherings.
-- **Give horses a wide berth**, and never walk directly behind one. Herders bring animals to winter events, and a horse on ice is skittish.
-- **Ask before photographing** competitors or older people in traditional dress. A gesture toward your camera and a nod is enough.
-- **Keep clear of the playing area**. Games on ice move fast, and spectators know where the safe edge is. Stand where they stand.
+- **Money:** cards and QR payments are common in Khovd city, but small stalls at a lakeside event tend to work in cash tögrög. Visitors usually withdraw money in town.
+- **Greetings:** a simple "Sain baina uu" (hello) goes a long way. Handing or receiving something with your right hand, supported at the elbow by the left, is a polite gesture.
+- **Photos:** herders in traditional deel and horses with ice on their manes make strong pictures. Ask with a gesture before photographing people up close.
+- **Warming up:** hot milk tea (süütei tsai) and buuz, steamed meat dumplings, are the standard winter food in Mongolia and the usual thing to look for when you get cold.
 
-As for payment, cards and QR payments are common in Khovd city. Out on the lake, small vendors and stalls are more likely to take Mongolian tögrög in cash. Visitors usually withdraw cash in town before heading out, since there are no ATMs on the ice.
+Nobody minds a foreigner asking questions. Many people at a western aimag festival will be curious about where you come from.
 
-## Around Khar Us Lake in winter
+## Khovd city and the land around the lake
 
-The lake sits inside Khar Us Nuur National Park, a wetland system fed by the Khovd River. In summer it is known for its birdlife. Winter strips that back to frozen reeds, wide horizons and the occasional herder's camp on the shore.
+Most visitors stay in Khovd city, the aimag centre, which has hotels and guesthouses. In town, the earthen walls of Sangiin Kherem are worth a slow walk. This was the Manchu-era fortress from Qing rule, and its outline still stands near the centre. The aimag museum covers the ethnic groups of the province, which is one of the most diverse in Mongolia.
 
-Within the lake is Agbash, a large island. The neighbouring lakes of Khar and Dörgön form part of the same basin to the south and east. Most festival visitors combine the trip with a day in Khovd city. They wander the town's central streets and the provincial museum, then head back out to the lake for the main events.
+Khar Us Nuur National Park takes in more than the festival lake. In winter, the views across the frozen basin toward Jargalant Khairkhan are the main draw beyond the event itself. Local drivers sometimes combine the festival with a stop at the Khovd River delta or a herding family's ger, where visitors are usually offered tea.
+
+With the short daylight and the cold, most people limit the outdoor part of each day to a few hours and spend the evenings back in Khovd. Two festival days plus a day in town is a common rhythm for a trip built around the event.

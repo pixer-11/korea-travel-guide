@@ -40,7 +40,8 @@ faq:
   - q: Where do concertgoers usually stay?
     a: Most international visitors stay on the European side, in Beyoğlu, Taksim or Sultanahmet. Kadıköy on the Asian side is closer to the arena and has plenty of food and nightlife.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## A Rammstein voice, without Rammstein

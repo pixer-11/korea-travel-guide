@@ -44,7 +44,8 @@ faq:
   - q: What is the weather like in Macau in January?
     a: January is usually cool and dry, often in the mid-teens Celsius. A light jacket is enough for walking between resorts and sightseeing in Taipa Village or Senado Square.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## Super Show 10 comes to Cotai

@@ -45,7 +45,8 @@ faq:
   - q: Where do fans usually stay for the concert?
     a: Most fans stay around Bugis, City Hall or Lavender, which are a few MRT stops from Kallang. Changi Airport is about a 20-minute drive from the stadium.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## Two nights in Kallang

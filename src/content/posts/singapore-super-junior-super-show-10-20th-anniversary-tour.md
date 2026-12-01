@@ -47,7 +47,8 @@ faq:
   - q: What should I expect at a Super Junior concert?
     a: Expect a sea of pearl sapphire blue light sticks and Korean fanchants shouted by the whole arena. Merch lines are long, and fans swap free photo cards and banners outside the gates.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## Two nights in Kallang

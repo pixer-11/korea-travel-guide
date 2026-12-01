@@ -38,7 +38,8 @@ faq:
   - q: Can I see racing at the circuit without Formula 1?
     a: Yes. Domestic series such as Turismo Carretera and TC2000 race at the Autódromo, and those meetings show the venue and its crowd culture as local fans know them.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: not-scheduled
 ---
 
 ## Where the talks stand

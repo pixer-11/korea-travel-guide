@@ -1,12 +1,12 @@
 ---
 title: 'Mexico City ePrix (Formula E): Dates, Tickets & Venue (Mexico City)'
-description: The Mexico City ePrix (Formula E) takes place in January 2027 at the Autódromo Hermanos Rodríguez, inside the Magdalena Mixiuhca sports complex in Mexico City's Iztacalco borough.
+description: The Mexico City ePrix (Formula E) takes place on 16 January 2027 at the Autódromo Hermanos Rodríguez in Mexico City, as round 3 of the 2026-27 Formula E season.
 country: Mexico
 region: Mexico City
 category: event
 pubDate: '2026-11-02'
-eventStartDate: '2027-01-09'
-eventEndDate: '2027-01-09'
+eventStartDate: '2027-01-16'
+eventEndDate: '2027-01-16'
 eventRecurring: true
 eventVenue: Autódromo Hermanos Rodríguez
 eventOrganizer:
@@ -29,82 +29,77 @@ gallery:
 tags:
   - mexico city
   - event
-quickAnswer: The Mexico City ePrix (Formula E) takes place in January 2027 at the Autódromo Hermanos Rodríguez, inside the Magdalena Mixiuhca sports complex in Mexico City's Iztacalco borough. Formula E publishes the race dates and ticket links on its official site. The nearest Metro stop is Ciudad Deportiva on Line 9.
+quickAnswer: The Mexico City ePrix (Formula E) takes place on 16 January 2027 at the Autódromo Hermanos Rodríguez in Mexico City, as round 3 of the 2026-27 Formula E season. Formula E's official site, fiaformulae.com, carries the season calendar and the ticket links. Most fans reach the circuit by Metro Line 9 to Ciudad Deportiva or Velódromo station.
 faq:
-  - q: When is the Mexico City ePrix 2027?
-    a: The 2027 Mexico City ePrix takes place in January 2027. Formula E publishes the race weekend schedule on its official website.
+  - q: When is the 2027 Mexico City ePrix?
+    a: It takes place on Saturday 16 January 2027, as round 3 of the 2026-27 Formula E season, the first season of the Gen4 cars.
   - q: Where is the Mexico City ePrix held?
-    a: It is held at the Autódromo Hermanos Rodríguez, inside the Magdalena Mixiuhca sports complex in the Iztacalco borough of eastern Mexico City. Formula E uses a shortened layout that runs through the stadium section.
-  - q: How do I get to the Autódromo Hermanos Rodríguez by Metro?
-    a: Take Metro Line 9 to Ciudad Deportiva or Velódromo station. Both serve the sports complex, and most fans use Ciudad Deportiva.
-  - q: Where are Mexico City ePrix tickets sold?
-    a: Formula E's official website carries the ticket links for the race. The seating options there include grandstands in the stadium section.
+    a: At the Autódromo Hermanos Rodríguez, inside the Magdalena Mixhuca sports complex in Iztacalco, eastern Mexico City. The Formula E layout runs through the stadium section known as the Foro Sol.
+  - q: How do I get to the circuit by public transport?
+    a: Metro Line 9 serves the complex directly. Ciudad Deportiva and Velódromo stations both sit on its edge, and Uber and DiDi also drop off nearby.
+  - q: Where are tickets and the session schedule published?
+    a: Formula E's official site, fiaformulae.com, carries the season calendar and ticket links for the Mexico City ePrix. Prices are posted there too.
   - q: What should I expect from the weather in January?
-    a: January is the dry season in Mexico City. Mornings are usually cool, and the midday sun is strong at the city's altitude of about 2,240 metres. Spectators commonly wear layers and a hat and bring sunscreen.
+    a: 'January is dry season in Mexico City: cool mornings and bright, strong sun in the afternoon at around 2,240 metres altitude. Racegoers usually bring a hat, sunscreen and a light layer.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## Electric cars under stadium stands
+## A race that finishes in a ballpark
 
-The sound is the first surprise here. Formula E cars produce a high electric whine rather than a petrol roar, so in the grandstands you can hear tyres scrubbing and the crowd reacting.
+Few circuits end a lap in a stadium. At the Autódromo Hermanos Rodríguez, the Formula E layout threads through the old baseball stadium section long known as the Foro Sol. Steep tiers of seating rise on every side while the cars snake through tight corners below.
 
-The race uses a shortened version of the Autódromo Hermanos Rodríguez. That is the same circuit that hosts the Mexican Grand Prix in Formula 1. The ePrix layout's best-known stretch runs through the stadium section, where cars weave between tiered stands built for a baseball ground.
+That bowl is the heart of the weekend's noise. The rest of the track uses parts of the circuit that also hosts the Mexican Grand Prix, laid out across the flat parkland of the Magdalena Mixhuca sports complex. The city's ePrix dates back to 2016, which makes it one of the longer-running stops on the calendar.
 
-That bowl is the reason people come. You sit in an enclosed amphitheatre and watch cars brake, rotate and accelerate out of a tight sequence of corners right in front of you. The Mexico City ePrix first joined the calendar in 2016. It has been a regular January fixture since then.
+## Date, round and what is on the line
 
-## Dates and where tickets are sold
+The 2027 race takes place on Saturday 16 January 2027. It is round 3 of a 21-race 2026-27 season, the first season of Formula E's Gen4 cars.
 
-The 2027 edition takes place in January 2027. Formula E is the organiser, and its official website carries the race weekend schedule and the links to buy tickets.
+That puts Mexico City early in a new technical era. Teams arrive with only two races of data on the new machinery, so the order can still shift race to race. Formula E's site, fiaformulae.com, is where the full calendar and ticket links live.
 
-Seating mostly falls into two types:
+Formula E runs its weekends compactly. Practice, qualifying and the race are packed into a short programme, so a single day at the track covers most of the action. The official session timetable sits on the organiser's site.
 
-- **Stadium-section grandstands:** the most in-demand seats, with a wide view of the tight, technical corners.
-- **Seats along the rest of the circuit:** quieter, and closer to the faster straights.
+## Getting to the Autódromo Hermanos Rodríguez
 
-The organiser's ticketing pages list the current prices for each section. No figures are given here.
+The circuit sits in Iztacalco, in the east of the city, a short ride from the airport. Driving in is slow on race day, and most attendees leave the car behind.
 
-## Reaching Magdalena Mixiuhca
+- **Metro Line 9:** Ciudad Deportiva and Velódromo stations both border the sports complex.
+- **Ride-hailing:** Uber and DiDi both operate across the city; drop-offs cluster around the complex's outer avenues.
+- **On foot from the gates:** the complex is large, and the walk to your grandstand can take a while.
 
-The circuit is in eastern Mexico City, inside the Ciudad Deportiva Magdalena Mixiuhca sports park. The Palacio de los Deportes and the Estadio GNP Seguros (formerly Foro Sol) share the complex.
+Line 9 runs east–west. From Roma or Condesa, riders usually change lines at Chilpancingo or Centro Médico, then ride east.
 
-Getting there:
+## Altitude, sun and a January afternoon
 
-- **Metro Line 9:** Ciudad Deportiva and Velódromo stations both serve the complex. Most race fans use Ciudad Deportiva.
-- **From the airport:** Benito Juárez International Airport (AICM) is a short drive away, so fans flying in on race day often go straight to the track.
-- **Ride-hailing and taxis:** these are widely used. Traffic on Viaducto and Río Churubusco slows badly around big events at the complex.
+Mexico City sits about 2,240 metres above sea level. Visitors from the coast often feel it as a light head and a faster thirst, especially in a sunlit grandstand.
 
-Fans staying in Roma, Condesa or the Centro Histórico usually ride the Metro rather than sit in post-race traffic.
+January falls in the dry season. Mornings are cool, afternoons usually bright, and the sun hits hard at this height. Seasoned racegoers tend to carry:
 
-## Race day at 2,240 metres
+- a hat and sunscreen
+- a layer for the cooler morning and evening
+- ear protection for practice sessions, though electric cars are far quieter than F1
+- a phone power bank for the long day
 
-Mexico City sits roughly 2,240 metres above sea level. The thin air affects the cars, which get less cooling. It affects spectators too.
+Formula E cars make a high electric whine rather than an engine roar. Many families bring children for exactly that reason.
 
-January is the dry season. Mornings are usually cool and the midday sun is strong at this altitude, which surprises visitors on exposed grandstands. Regulars tend to dress in layers, wear a hat and keep sunscreen with them. Those who pace their water and food usually manage the long day better.
+## Moving through race day like a chilango
 
-A Formula E weekend packs practice, qualifying and the race into a short window. A race-day visit usually takes most of a day once you include getting in, the fan zone and the trip home. Formula E events also typically include a fan village with displays, food stalls and team merchandise.
+Locals call themselves chilangos, and they treat a race day much like a football match. A few habits make the day easier.
 
-## Moving with the stadium crowd
+- **Paying:** cards work at most official stands inside the venue. Street vendors around the Metro exits mostly deal in pesos cash.
+- **Metro tickets:** the rechargeable Mobility Integrated Card covers the Metro; topping it up before the return trip avoids the post-race queue at machines.
+- **Leaving:** crowds pour toward Ciudad Deportiva after the chequered flag. Some fans walk to Velódromo instead, or linger in the fan zone until the platforms thin out.
+- **Language:** "¿Dónde está la tribuna?" (where is the grandstand?) gets you pointed the right way by staff.
 
-The best move is to let Metro Line 9 do the work. Crowds leaving the complex flood Ciudad Deportiva station straight after the chequered flag. Many locals walk to Velódromo instead or wait out the first rush at the fan village.
+Inside the stadium section, vendors walk the aisles with drinks and snacks, as at any Mexican ballpark. People usually wave them down from their seats rather than leaving the race.
 
-A few habits that help:
+## Where to base yourself
 
-- **Paying:** cards and contactless work at most official concessions. Many fans also carry small peso notes for street vendors outside the gates.
-- **Ordering:** "una cerveza" and "una agua" get you through any concession queue. Tacos and tortas from stalls outside the complex are standard pre-race food.
-- **Tipping:** at sit-down restaurants nearby, around 10 to 15 percent is customary in Mexico.
-- **Bags:** large-event security at the complex screens bags at the gates, and fans with small bags usually get through faster.
+Most visitors stay west of the circuit, where the city's walkable neighbourhoods are.
 
-Mexican crowds cheer loudly for home drivers and teams. Joining a chant in the stadium section is part of the experience, not a breach of etiquette.
+- **Roma and Condesa:** tree-lined streets, cafés and the Parque México loop, with Metro connections to Line 9.
+- **Centro Histórico:** the Zócalo, the Metropolitan Cathedral and the Templo Mayor ruins, close to several Metro lines.
+- **Near the airport:** practical for short trips, and close to the circuit.
 
-## Around the circuit and beyond
-
-The streets right around Magdalena Mixiuhca are mostly residential and functional. Most visitors stay elsewhere and travel in.
-
-Popular bases:
-
-- **Roma and Condesa:** tree-lined streets, cafés and restaurants, with an easy cross-town trip to Line 9.
-- **Centro Histórico:** walkable to the Zócalo, the Metropolitan Cathedral and the Templo Mayor.
-- **Near the airport:** practical for anyone combining the race with a tight flight schedule.
-
-A January visit also fits in the city's main sights in mild, dry weather. Chapultepec Park and the National Museum of Anthropology are an easy Metro and taxi trip from the circuit, and a common way to fill the days either side of the race.
+Next to the track, the copper-domed Palacio de los Deportes, built for the 1968 Olympics, marks the complex's edge. Racegoers who have a spare day often pair the ePrix with Chapultepec Park and the National Museum of Anthropology.

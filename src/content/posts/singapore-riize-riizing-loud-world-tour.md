@@ -47,7 +47,8 @@ faq:
   - q: What is the weather like in Singapore in late January?
     a: January falls in the northeast monsoon, so short, heavy showers are common. Fans waiting outside usually bring a compact umbrella, and a light layer helps inside the strongly air-conditioned arena.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## One Sunday night in Kallang

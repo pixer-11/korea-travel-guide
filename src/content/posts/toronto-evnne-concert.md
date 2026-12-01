@@ -1,12 +1,12 @@
 ---
 title: 'EVNNE Concert: Dates, Tickets & Venue (Toronto)'
-description: The EVNNE Concert in Toronto takes place in early December 2026, organised by Live Nation Canada, which publishes the dates, venue and ticket links for the 2026 tickets on its site.
+description: The EVNNE Concert in Toronto plays The Opera House, 735 Queen Street East, on Friday, January 15, 2027 at 6:30 PM, as a stop on the group's 'ONE TAKE' fan-concert tour.
 country: Canada
 region: Toronto
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2026-12-05'
-eventEndDate: '2026-12-06'
+eventStartDate: '2027-01-15'
+eventEndDate: '2027-01-15'
 eventRecurring: false
 eventOrganizer:
   name: Live Nation Canada
@@ -29,62 +29,56 @@ gallery: []
 tags:
   - toronto
   - event
-quickAnswer: 'The EVNNE Concert in Toronto takes place in early December 2026, organised by Live Nation Canada, which publishes the dates, venue and ticket links for the 2026 tickets on its site. Fans usually treat it as a full evening: merch lines, a winter queue outside, then the show.'
+quickAnswer: The EVNNE Concert in Toronto plays The Opera House, 735 Queen Street East, on Friday, January 15, 2027 at 6:30 PM, as a stop on the group's 'ONE TAKE' fan-concert tour. Live Nation publishes the dates and ticket links on livenation.com. The 501 Queen streetcar stops a short walk from the door.
 faq:
-  - q: When is the EVNNE concert in Toronto?
-    a: It takes place in early December 2026. Live Nation Canada, the organiser, publishes the exact dates and venue on its official site.
+  - q: When and where is the EVNNE concert in Toronto?
+    a: It's on Friday, January 15, 2027 at 6:30 PM at The Opera House, 735 Queen Street East, as part of the 'ONE TAKE' fan-concert tour.
   - q: Where are tickets sold?
-    a: Ticket links are on Live Nation Canada's site. Live Nation shows in Canada are typically sold through Ticketmaster as mobile tickets in the app. Current prices for each tier appear on the ticket listing.
-  - q: How do people usually get to the show?
-    a: Most use the TTC subway, which takes PRESTO cards or tap-to-pay credit and debit cards. Line 1 (Yonge–University) and Union Station serve most downtown venues.
-  - q: What should I expect weather-wise?
-    a: Toronto in December is often below freezing at night, and entry queues are usually outdoors. Fans wear warm layers and use the coat check where one is available.
-  - q: Where can I eat nearby before or after?
-    a: Koreatown on Bloor Street West, near Christie Station on Line 2, is the usual choice for fans. It has Korean barbecue, fried chicken and late-opening cafés.
+    a: Live Nation publishes the ticket links and tour dates on its EVNNE artist page at livenation.com.
+  - q: How do I get to The Opera House by transit?
+    a: Take the 501 Queen streetcar, which stops a short walk from the venue. Or take Line 2 to Broadview Station, then the 504 King streetcar south to Queen Street.
+  - q: Is The Opera House seated or standing?
+    a: At most concerts the main floor is standing room and the balcony looks down from above. It's an early-1900s former vaudeville theatre that holds under a thousand people. Live Nation lists the ticket types for this show.
+  - q: What is a fan-concert?
+    a: It's a looser format than a full tour show. K-pop groups usually mix their songs with talk segments, games and moments built around the crowd.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
+eventVenue: The Opera House
 ---
 
-## EVNNE in Toronto, December 2026
+## ONE TAKE comes to Queen East
 
-Seven-piece energy, one Canadian stop. EVNNE, the K-pop group that debuted under Jellyfish Entertainment in September 2023, plays Toronto in early December 2026. Live Nation Canada is the organiser.
+Toronto's date is a Friday night. EVNNE's 'ONE TAKE' fan-concert tour plays The Opera House on Friday, January 15, 2027 at 6:30 PM, according to Live Nation's artist page for the group. Live Nation publishes the tour dates and ticket links on livenation.com.
 
-The group formed out of contestants from the survival show *Boys Planet*. That origin explains the crowd: many fans have followed individual members since the broadcast, and the chants and banners in the room tend to reflect it.
+EVNNE is a Jellyfish Entertainment boy group formed in 2023 from contestants on Mnet's survival show *Boys Planet*. A fan-concert is looser than a standard tour stop. K-pop acts usually mix their singles with talk segments, games and moments built around the crowd.
 
-## Tickets and where the show is held
+## Inside a 1909 vaudeville hall
 
-Live Nation Canada publishes the dates, venue and ticket links on its official site. Live Nation shows in Canada are typically ticketed through Ticketmaster, its sister platform, with tickets delivered as mobile passes in the app rather than paper.
+The room is small, and that's the appeal. The Opera House opened in 1909 as a vaudeville theatre. It still has its proscenium arch over the stage, with a balcony looking down on the main floor.
 
-A few things buyers usually run into:
+It holds under a thousand people, so even the back wall is close to the stage. At most concerts the main floor is standing room. Where you end up standing decides your view. The balcony gives a clearer view from above. Live Nation lists the ticket types for this show.
 
-- **Resale:** fans generally stick to the official platform's fan-to-fan resale, since screenshots of mobile tickets don't scan at the door.
-- **Seating types:** K-pop shows in Toronto often split into a general-admission floor and reserved tiers, and floor fans queue for position.
-- **Price:** the current price for each tier is shown on the ticket listing itself, not here.
+## Getting to 735 Queen Street East
 
-## Concert-night etiquette in a Toronto K-pop crowd
+The venue sits between Leslieville and Riverside, just east of the Don River. Most people come by TTC:
 
-The night starts well before the lights drop. Merch tables open before doors at most Toronto venues, and those lines are often longer than the entry queue. Fans typically arrive an hour or more before doors for that reason alone.
+- **501 Queen streetcar:** runs along Queen Street and stops a short walk from the entrance.
+- **Line 2 (Bloor–Danforth) to Broadview Station:** then the 504 King streetcar south on Broadview to Queen Street, and a short walk east.
+- **Landmark:** the Broadview Hotel, the red-brick corner building at Queen and Broadview, is a few minutes' walk west.
+- **Driving:** street parking along Queen East is limited, so most out-of-town fans use transit or rideshare.
 
-What the crowd usually brings and does:
+Queen East has plenty of restaurants and cafés within walking distance, so fans usually eat nearby before the show.
 
-- **Lightstick:** the official one, fully charged. Venues sometimes sync them to the stage show.
-- **Fan chants:** shouted during the intros and rap breaks of the bigger songs, learned from fan-made chant guides online.
-- **Freebies:** fans often swap handmade photocards and stickers in the queue, and a few spares to trade are expected.
-- **Payment:** Toronto venues are almost entirely card and tap. Bar staff are usually tipped 15–20%, often added on the card machine.
+## Lining up for a January show
 
-Phone filming is common, but holding a screen up for an entire song blocks the row behind. Most fans film a clip or two and put the phone away.
+Standing-floor K-pop shows draw long queues. Fans who want a spot near the barrier typically line up on the Queen Street sidewalk for hours before doors open. In mid-January, Toronto evenings often stay below freezing. Experienced fans wear thermal layers, bring hand warmers and take turns holding places in line.
 
-## Getting around Toronto in December
+The queue has its own customs:
 
-December in Toronto is properly cold, often below freezing after dark. That matters because the entry queue is usually outdoors. Fans dress for standing still for an hour, then check heavy coats where the venue offers it.
+- **Freebies:** fans hand out photocards, stickers and printed slogans along the line, usually free and often traded.
+- **Slogans and banners:** fan groups sometimes organise a banner moment for one song, with instructions passed along the queue or posted on fan accounts.
+- **Merch:** the merch table usually gets a line of its own, and many fans head there first once inside.
+- **Paying:** tap-to-pay cards work almost everywhere in Toronto, including venue bars. Tipping bartenders is standard in Canada.
 
-Getting there and away:
-
-- **TTC subway:** most downtown venues sit within walking distance of Line 1 (Yonge–University). Union Station is the main hub.
-- **Fares:** the TTC accepts PRESTO cards and tap-to-pay with a credit or debit card at the fare gates.
-- **After the show:** subway platforms near downtown venues fill quickly at the end, so many attendees walk a stop or two before boarding.
-- **Rideshare:** surge pricing around venue exits is normal after a big show. Walking a few blocks before ordering a car usually helps.
-
-Out-of-town fans tend to stay downtown, around Union Station or the Entertainment District. Both are close to most large venues and on the subway line home.
-
-For food, Toronto's Koreatown on Bloor Street West, around Christie Station on Line 2, is the usual pre- or post-show stop for K-pop fans. It has Korean barbecue, fried chicken and late-opening cafés.
+After the show, the 501 streetcar on Queen is the simplest way back downtown. Rideshare pickups cluster along the side streets off Queen.

@@ -28,7 +28,8 @@ faq:
   - q: What is the weather like in December?
     a: December is early summer in Buenos Aires, so expect warm, humid days. The heat usually builds through the middle of the day, which makes the run the toughest leg.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## A half-distance race in early summer

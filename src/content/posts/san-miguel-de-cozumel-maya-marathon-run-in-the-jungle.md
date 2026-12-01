@@ -1,12 +1,12 @@
 ---
 title: 'Maya Marathon - Run in the Jungle: Dates, Tickets & Venue (San Miguel de Cozumel)'
-description: The Maya Marathon - Run in the Jungle takes place in San Miguel de Cozumel, Quintana Roo, on December 5–6, 2026.
+description: Maya Marathon - Run in the Jungle is a multi-day running holiday based in San Miguel de Cozumel, Mexico, running December 11–15, 2026, with race day on Sunday, December 13.
 country: Mexico
 region: San Miguel de Cozumel
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2026-12-05'
-eventEndDate: '2026-12-06'
+eventStartDate: '2026-12-11'
+eventEndDate: '2026-12-15'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -21,60 +21,59 @@ gallery: []
 tags:
   - san miguel de cozumel
   - event
-quickAnswer: The Maya Marathon - Run in the Jungle takes place in San Miguel de Cozumel, Quintana Roo, on December 5–6, 2026. The race is themed around the jungle interior of Cozumel island. Runners usually base themselves in San Miguel, the island's only town, and reach it by ferry from Playa del Carmen or by flying into Cozumel International Airport.
+quickAnswer: Maya Marathon - Run in the Jungle is a multi-day running holiday based in San Miguel de Cozumel, Mexico, running December 11–15, 2026, with race day on Sunday, December 13. Runners pick the marathon, half marathon or 10K, and organiser Wild Marathon publishes the package details and registration on wildmarathon.com/mayamarathon/.
 faq:
-  - q: When is the Maya Marathon - Run in the Jungle?
-    a: It takes place on December 5–6, 2026, in San Miguel de Cozumel, Quintana Roo, Mexico.
-  - q: How do I get to Cozumel for the race?
-    a: You can take the passenger ferry from Playa del Carmen, which docks on the San Miguel waterfront, or fly into Cozumel International Airport (CZM), just north of town. Many international runners fly into Cancún and travel down the coast to Playa del Carmen for the ferry.
-  - q: What is the weather like in early December?
-    a: Early December is the start of Cozumel's dry season. Expect warm, humid mornings. The forest interior has much less breeze than the coast, so runners usually carry electrolytes.
-  - q: Where do runners usually stay?
-    a: Most stay in San Miguel de Cozumel, which is walkable to the ferry pier, the waterfront promenade and the main plaza. Hotels further south along the coast road are quieter but depend on taxis.
-  - q: How do you get around the island?
-    a: By union taxi, which charges set fares by zone. Ride-hailing apps don't operate on Cozumel. Taxis wait at the ferry pier and the airport.
+  - q: When is the Maya Marathon 2026?
+    a: The package runs December 11–15, 2026. The race itself, with marathon, half marathon and 10K distances, takes place on Sunday, December 13, 2026.
+  - q: Where are registration and package details published?
+    a: Organiser Wild Marathon publishes registration, the itinerary and what the package includes on wildmarathon.com/mayamarathon/.
+  - q: How do I get to San Miguel de Cozumel?
+    a: You can fly direct into Cozumel International Airport (CZM), just north of town. The other route is to fly into Cancún, transfer about an hour south to Playa del Carmen, and take the passenger ferry, which takes roughly 45 minutes and lands at San Miguel's downtown pier.
+  - q: What is the weather like in December?
+    a: December is the start of the dry season on the Yucatán coast, but it is still warm and humid. That is why races here start early in the morning.
+  - q: What else is there to do around race week?
+    a: Snorkelling and diving in Cozumel's marine park reefs are the main draw. You can also visit the Maya ruins at San Gervasio in the island's interior, or walk the seafront along Avenida Rafael E. Melgar.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## Two days of running on a Caribbean island
+## Five days, one race morning
 
-The dates are December 5–6, 2026. The Maya Marathon carries the theme "Run in the Jungle." It is held on Cozumel, the large flat island off the Yucatán coast. San Miguel de Cozumel is the town on its west shore.
+Race day sits in the middle of the trip. The Maya Marathon is sold as a travel package running December 11–15, 2026, built around a single start on Sunday, December 13.
 
-Inland from the town, the island turns into low, dense scrub forest. That is the jungle in the race's name. Cozumel has no hills to speak of, so the challenge here is heat and humidity rather than climbing.
+That Sunday holds three distances:
 
-Early December falls at the start of the dry season, when mornings are warm and sticky. The sea breeze mostly stays on the coast. Under the trees the air is still.
+- Marathon
+- Half marathon
+- 10K
 
-## Reaching San Miguel
+The days on either side give you time to acclimatise to Caribbean heat and to recover afterwards. Wild Marathon, the organiser, publishes the itinerary, registration and package inclusions on wildmarathon.com/mayamarathon/. No prices appear here, because the only place they are set is that site.
 
-There are two ways onto the island:
+## An island town as base camp
 
-- **Ferry from Playa del Carmen.** Passenger boats cross the channel and dock at the pier on the San Miguel waterfront, a short walk from the central plaza. The crossing takes under an hour, and the channel can be choppy.
-- **Flight into Cozumel International Airport (CZM).** The airport sits just north of town, a few minutes from the centre by taxi.
+San Miguel is Cozumel's only real town. It spreads along the island's west coast, facing the mainland across a channel of startlingly clear water. The seafront road, Avenida Rafael E. Melgar, runs past the ferry pier, the main square and a long strip of dive shops, pharmacies and restaurants.
 
-Runners flying long-haul often land at Cancún and continue south to Playa del Carmen for the ferry. The drive down the coast takes roughly an hour.
+The "jungle" in the race's name refers to Cozumel's interior. Low, dense scrub forest covers most of the island once you leave the coastal strip. Ancient Maya sites are scattered through it, the largest being San Gervasio, a former pilgrimage centre dedicated to the goddess Ixchel.
 
-## Race weekend in town
+## Reaching Cozumel
 
-Most visitors stay in San Miguel itself. From the town you can walk to the ferry pier, the waterfront promenade along Avenida Rafael E. Melgar and the restaurants around the main plaza. The hotels further south along the coast road are quieter, but you'll need a taxi to get into town.
+There are two ways onto the island. Cozumel International Airport (CZM) sits just north of town and takes direct flights from several US cities. Most other travellers fly into Cancún and continue overland.
 
-Registration, distances and the start location all sit with the organiser, not the island's tourism office. This guide has no figures for entry fees or start times. For the morning itself, runners usually pack:
+From Cancún, the usual route is a road transfer of about an hour south to Playa del Carmen. Passenger ferries cross from there to San Miguel's downtown pier in roughly 45 minutes. The ferry lands a short walk from the main square, so many visitors staying in town need no car at all.
 
-- Electrolytes, since humidity under the canopy drains you faster than the temperature suggests
-- Insect repellent for the forest sections
-- Reef-safe sunscreen, which local operators expect on any beach or dive outing afterwards
+December is the start of the dry season on the Yucatán coast. Even so, mornings are warm and humid, which is why distance races here start early in the day.
 
-The island makes for an easy recovery day. You can snorkel off the west-coast reefs, walk the waterfront at sunset or visit the Maya ruins at San Gervasio in the interior.
+## Race week on the island
 
-## Getting around Cozumel on race weekend
+Most runners keep the days after December 13 for the water. Cozumel's reefs are part of a national marine park and draw divers and snorkellers from around the world.
 
-Cozumel's taxis are run by a local drivers' union and charge set fares by zone. Ride-hailing apps don't operate on the island. Drivers wait outside the ferry pier and the airport, and the fare is agreed before you set off.
+A few things locals and regular visitors take for granted:
 
-Mexican pesos are the everyday currency. Hotels and larger restaurants take cards, while small taco stands and market stalls run on cash. A tip of 10–15 percent is customary in sit-down restaurants.
+- **Money:** Mexican pesos are the local currency. US dollars are widely taken along the seafront, but change usually comes back at a poor rate, so most people carry pesos.
+- **Tipping:** around 10–15% at sit-down restaurants is standard. Check the bill first, since some add service already.
+- **Sunscreen:** marine park rules call for reef-safe, mineral sunscreen, and many tour boats enforce this.
+- **Cruise days:** Cozumel is one of the Caribbean's busiest cruise ports. Downtown fills when several ships are docked and empties again in the late afternoon.
+- **Language:** English is common in town. A "buenos días" and "gracias" still go down well at the smaller fondas a few blocks back from the seafront.
 
-A little Spanish goes a long way with marshals and volunteers:
-
-- **salida**: the start
-- **meta**: the finish
-- **abastecimiento**: an aid station
-- **corredor / corredora**: runner
+Runners on the package usually eat close to their hotel the night before the race and celebrate afterwards. Dinner on the main square on Sunday evening is the usual way to mark the medal.

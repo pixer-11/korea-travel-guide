@@ -34,7 +34,8 @@ faq:
   - q: What should I wear to Perang Topat?
     a: You need a sarong and a temple sash tied at the waist, plus clothing that covers your shoulders. Sarongs are customarily available at the entrance. Shoes that can get muddy and a bag that can handle sticky rice are sensible choices.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## Rice cakes as ammunition

@@ -1,12 +1,12 @@
 ---
 title: 'Muse concert (Madrid): Dates, Tickets & Venue (Madrid)'
-description: The Muse concert (Madrid) takes place on December 30, 2026 at the Movistar Arena, the indoor arena on Avenida de Felipe II in Madrid's Salamanca district.
+description: The Muse concert (Madrid) takes place on 19 and 20 January 2027 at the Movistar Arena in Madrid's Salamanca district, two nights on the extended The Wow!
 country: Spain
 region: Madrid
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2026-12-30'
-eventEndDate: '2026-12-30'
+eventStartDate: '2027-01-19'
+eventEndDate: '2027-01-20'
 eventRecurring: false
 eventVenue: Movistar Arena
 eventPerformer:
@@ -25,80 +25,87 @@ gallery: []
 tags:
   - madrid
   - event
-quickAnswer: The Muse concert (Madrid) takes place on December 30, 2026 at the Movistar Arena, the indoor arena on Avenida de Felipe II in Madrid's Salamanca district. Goya (Metro Lines 2 and 4) and O'Donnell (Line 6) are the closest stations. Muse lists its tour dates and ticket links on the band's official site.
+quickAnswer: The Muse concert (Madrid) takes place on 19 and 20 January 2027 at the Movistar Arena in Madrid's Salamanca district, two nights on the extended The Wow! Signal Europa Tour. Dates, venue details and ticket links are on esmadrid.com. Most fans take the Metro to Goya (Lines 2 and 4) or O'Donnell (Line 6), each a short walk from the arena.
 faq:
-  - q: When and where is the Muse concert in Madrid?
-    a: Muse plays the Movistar Arena on Avenida de Felipe II, in Madrid's Salamanca district, on December 30, 2026. The band lists its tour dates and ticket links on its official site.
+  - q: When and where do Muse play in Madrid?
+    a: Muse play the Movistar Arena in Madrid on 19 and 20 January 2027. Both concerts are part of the extended The Wow! Signal Europa Tour.
+  - q: Where are tickets and event details published?
+    a: Madrid's official tourism site, esmadrid.com, lists both concerts on its Muse at Movistar Arena page and links to tickets. Prices and door times come from the ticket seller.
   - q: What is the nearest Metro station to the Movistar Arena?
-    a: Goya (Lines 2 and 4) is the main stop and a short walk away. O'Donnell (Line 6) is the other close option. Retiro (Line 2) is a slightly longer walk and is often less crowded after the show.
-  - q: Should I get pista or grada tickets?
-    a: Pista is the standing floor in front of the stage, where it's loudest and most packed. Grada is the tiered seating around it, which gives a better view of Muse's lights and screen production.
-  - q: What else is happening in Madrid on December 30?
-    a: Puerta del Sol hosts the preuvas, a practice run of the New Year's Eve grape chimes, at midnight. Line 2 runs straight from Goya to Sol. The Plaza Mayor Christmas market and the holiday lights in the centre are also on.
-  - q: How cold is Madrid at the end of December?
-    a: Late-December nights in Madrid are often near freezing. The arena is warm inside, so fans usually wear layers they can take off on the floor and keep a coat for the queue and the walk back to the Metro.
+    a: Goya (Lines 2 and 4) is the closest, right at the arena's corner. O'Donnell (Line 6) and Príncipe de Vergara (Lines 2 and 9) are short walks away and are often less crowded after the show.
+  - q: What is the difference between pista and grada tickets?
+    a: Pista is the standing floor in front of the stage. Grada is the tiered, numbered seating around the arena bowl, which gives a raised view of the whole production.
+  - q: What is there to do near the venue before the concert?
+    a: The Parque del Retiro is a short walk west, and the Las Ventas bullring is a little further east along Calle de Alcalá. The bars and restaurants around Calle de Goya are where most fans have a drink and tapas before the show.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-Late December in Madrid means cold air, Christmas lights strung over the streets of Salamanca, and a city getting ready for New Year's Eve. On December 30, 2026, British rock band Muse adds to that with a concert at the Movistar Arena. It falls the night before Nochevieja, so the show lands right in the middle of Madrid's busiest party week.
+## Two nights on Avenida de Felipe II
 
-## The band and the night
+Muse play Madrid twice, back to back. On 19 and 20 January 2027 the Devon trio of Matt Bellamy, Chris Wolstenholme and Dominic Howard plays the Movistar Arena. Both nights are part of the extended The Wow! Signal Europa Tour.
 
-Muse formed in Teignmouth, Devon, in the 1990s. Matt Bellamy, Chris Wolstenholme and Dominic Howard built their name on huge riffs, falsetto vocals and some of the most elaborate arena productions in rock. Their tours have long used heavy lighting rigs, lasers and big video screens.
+This is a band built for rooms like this one. Their records lean on Bellamy's falsetto, distorted riffs and drum parts that feel like machinery. Live, they have a long habit of turning arena stages into full-scale productions. Two dates in a row tells you how big their Spanish audience is.
 
-Songs like "Plug In Baby", "Hysteria", "Supermassive Black Hole", "Uprising" and "Knights of Cydonia" have been crowd favourites for years. Nobody outside the band knows the setlist for this night. The appeal is clear, though: a loud, theatrical rock show in a covered arena, two days before the year ends.
+## Dates, tickets and where the details live
 
-Muse lists its tour dates and ticket links on the band's official site. The venue's own event listings carry the same concert.
+The schedule is simple:
+
+- **Tuesday 19 January 2027**, Movistar Arena, Madrid
+- **Wednesday 20 January 2027**, Movistar Arena, Madrid
+
+Madrid's official tourism site lists the concerts and links to tickets at esmadrid.com, on its "whats-on" page for Muse at the Movistar Arena. Prices, door times and any support act sit with the ticket seller, not here.
+
+On Spanish arena tickets, two words matter. **Pista** is the standing floor in front of the stage. **Grada** is the tiered seating around it, sold by section, row and seat. Fans who want to be close to Bellamy's guitar end up on the pista. People who want to watch the whole production usually prefer the grada.
 
 ## Inside the Movistar Arena
 
-The arena sits on Avenida de Felipe II, at the point where the Salamanca district meets the edge of Retiro. Madrileños have long called this site the Palacio de Deportes. The building you see today replaced the old sports palace after a fire in 2001, and its broad curved shell is easy to pick out from the street.
+The arena stands where Avenida de Felipe II meets Calle de Goya, in the Salamanca district east of the Retiro. It is a big enclosed bowl, so the sound and lighting don't depend on the weather. That counts for a lot in January.
 
-Inside, it works like most European indoor arenas. Spanish tickets use two main words:
+Many madrileños still call the building by its older name, the Palacio de los Deportes. The site has hosted sport and big concerts for decades, so the neighbourhood is used to crowds pouring out late at night.
 
-- **Pista**: the flat floor in front of the stage, usually standing for rock shows.
-- **Grada**: the tiered seating that rings the floor, split into lower and upper levels.
+The bowl wraps around the floor, so the grada gives a raised, side-on view of the stage. The upper tiers are steep. They are a long way back, but you see the whole show at once.
 
-For a band that relies this much on lights and screens, the grada gives you the full production from above. The pista puts you in the noise and the crush near Bellamy's guitar.
+## Why a rock tour is named after a 1977 radio signal
 
-## Getting to Avenida de Felipe II
+The tour name points at one of astronomy's oldest puzzles. In August 1977, the Big Ear radio telescope at Ohio State University picked up a strong, narrowband signal from the direction of Sagittarius. It lasted about 72 seconds.
 
-The Metro is the simplest way to get there. Two stations serve the arena:
+The astronomer Jerry Ehman circled the readout on the printout and wrote "Wow!" in the margin. The signal was never detected again, and its source is still debated.
 
-- **Goya** (Lines 2 and 4): the main stop for most concertgoers, a short walk along Calle de Goya and Felipe II.
-- **O'Donnell** (Line 6): on the circular line, handy if you're coming from Argüelles, Moncloa or Atocha's southern side.
+The name fits Muse. Their songs have circled space, surveillance and transmissions from elsewhere for years: "Supermassive Black Hole", "Knights of Cydonia" and "Starlight" all sit in that orbit. Fans who know the story of the signal tend to read the tour's visuals through it.
 
-Line 2 runs straight from Sol, so anyone staying in the old centre can be at Goya within a few stops. Retiro station, also on Line 2, is a reasonable walk away if Goya is packed after the show.
+## Getting to Goya and back again
 
-Single Metro journeys need a rechargeable Tarjeta Multi card, sold at station machines. Visitors usually load several trips at once so they skip the machine queues on the way home. Taxis and ride-hail cars gather around the arena after big shows, but the streets around Felipe II jam up fast.
+The Metro is how most of the crowd arrives and leaves. These stations are within walking distance:
 
-## Pre-show in Salamanca
+- **Goya** (Lines 2 and 4): the closest, at the arena's corner of Calle de Goya
+- **O'Donnell** (Line 6): a few minutes' walk to the north-east, and handy for the circular line
+- **Príncipe de Vergara** (Lines 2 and 9): a slightly longer walk west, often quieter after the show
 
-The blocks around Calle de Goya are full of bars, cafés and old-school cervecerías. Before a concert, fans usually head there for a caña and a few tapas. Madrid eats late: restaurants often fill only after 9pm, so an early bite here feels more like a snack than dinner.
+Line 2 runs straight to Sol and the centre, which makes it the obvious route for anyone staying near Puerta del Sol or Gran Vía. Madrid's Metro usually stops running around 1:30am. Night buses, taxis and ride-hailing apps cover later journeys.
 
-In December the area is lit up for Christmas, and Calle de Goya is one of the city's main shopping streets. Retiro Park is close enough for a daytime walk before the show, past the boating lake and the Palacio de Cristal.
+Goya station gets packed right after the encore. A lot of people walk ten minutes to Príncipe de Vergara or O'Donnell instead and get on a calmer train.
 
-## The night before the grapes
+## Concert night, Madrid style
 
-December 30 has its own ritual in Madrid. At midnight on the 31st, Spain eats twelve grapes, one for each chime of the clock on the Real Casa de Correos in Puerta del Sol. The night before, crowds gather in Sol for the *preuvas*, a practice run of the chimes.
+Madrid eats late, and concert nights follow that clock. Locals often have a caña (a small draught beer) and some tapas around Calle de Goya before the show. Proper dinner can wait until afterwards, since kitchens in this city stay open late.
 
-Lots of people use sweets instead of grapes for the rehearsal, and it's looser and more relaxed than the real night. If the concert ends before midnight, Line 2 runs from Goya straight to Sol. You can go from Muse's encore to the practice chimes on the same line.
+Paying is easy. Contactless cards and phone payments are standard at the arena bars and in nearly every bar and restaurant nearby. Tipping isn't expected in Spain. Rounding up or leaving a few coins for good table service is plenty.
 
-Even if you miss them, the centre stays lively late. The Christmas market in Plaza Mayor usually runs right up to the end of the year, and the lights along Calle Preciados and Gran Vía stay on through the holidays.
+At the doors, staff scan tickets on phones, and security checks bags. Fans going to arena shows here usually travel light, because large bags slow the line. On the pista, the crowd near the front fills in steadily before the band comes on. Seated grada ticket holders tend to arrive at a more relaxed pace.
 
-## Doing the arena the Madrid way
+A few words of Spanish help:
 
-Spanish concert crowds sing along loudly, and riff-led songs often get chanted back between verses. Fans usually reach the arena well before doors for floor tickets, because the pista fills from the front. Seated ticket holders tend to arrive more slowly, often after a drink nearby.
+- **Entrada**: ticket
+- **Puerta**: door or gate, printed on your ticket
+- **Una caña, por favor**: a small beer, please
+- **Guardarropa**: cloakroom, if the venue runs one that night
 
-Some practical habits that help:
+## A January evening in Salamanca
 
-- **Paying**: cards and contactless payments work almost everywhere around Goya, including small bars. Tipping is light in Spain; rounding up or leaving a few coins at a bar is normal.
-- **Ordering**: "una caña" gets you a small draught beer, and "un doble" a slightly larger one. Bars in Madrid often bring a small free tapa with a drink.
-- **Leaving**: the main exits empty onto Felipe II all at once. Walking a few blocks before hailing a taxi, or heading to Retiro station instead of Goya, usually beats the crush.
+January in Madrid is dry, bright and cold. Clear nights often drop close to freezing. That's when queuing outside starts to feel long. Concertgoers usually wear layers they can carry inside, because a full arena gets warm.
 
-## Dressing for a December night
+The area has plenty to fill an afternoon before the show. The Parque del Retiro begins a short walk west along Calle de O'Donnell or Calle de Alcalá, and the Crystal Palace and the boating lake are both inside it. Further east along Alcalá, the Las Ventas bullring is worth seeing for its neo-Mudéjar brick facade alone.
 
-Madrid sits high on the Meseta, and late-December nights are often close to freezing. That changes the evening. The arena is warm inside, especially on the packed floor, but the queue outside and the walk to the Metro are cold.
-
-Concertgoers usually wear layers they can strip down to a T-shirt for the pista, and dress more warmly for the queue. If you're on the floor, a jacket you're happy to tie around your waist saves dealing with a cloakroom at the end. Then head into the cold, still humming "Starlight", with New Year's Eve the next night.
+Calle de Serrano and the streets around it are Salamanca's main shopping strip. The grid of side streets between Goya and Velázquez is full of bars, cafés and restaurants that stay busy well past midnight. After a Muse show, that's where much of the crowd ends up.

@@ -37,7 +37,8 @@ faq:
   - q: Is anything else happening in Mexico City during the tournament?
     a: December 12 is the feast of the Virgin of Guadalupe, which brings millions of pilgrims to the Basílica in the north of the city. The posada Christmas celebrations start on December 16. Both make transport and traffic busier.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: wrong-country
 ---
 
 ## Eight days of tackle football at altitude

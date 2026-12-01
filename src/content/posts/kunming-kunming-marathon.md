@@ -1,14 +1,12 @@
 ---
 title: 'Kunming Marathon: Dates, Tickets & Venue (Kunming)'
-description: >-
-  The Kunming Marathon takes place on December 13, 2026, in Kunming, the capital
-  of Yunnan province in southwest China, with roughly 10,000 participants.
+description: The Kunming Marathon takes place on 6 December 2026, starting and finishing at Yunnan Haigeng Hall (云南海埂会堂) on the Dianchi lakeshore in Kunming, and the organiser publishes 2026 tickets (race entries) and the race guide on sco-marathon.com.
 country: China
 region: Kunming
 category: event
 pubDate: '2026-10-29'
-eventStartDate: '2026-12-13'
-eventEndDate: '2026-12-13'
+eventStartDate: '2026-12-06'
+eventEndDate: '2026-12-06'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -23,93 +21,73 @@ gallery: []
 tags:
   - kunming
   - event
-quickAnswer: >-
-  The Kunming Marathon takes place on December 13, 2026, in Kunming, the capital
-  of Yunnan province in southwest China, with roughly 10,000 participants.
-  Entries work as race registration rather than spectator tickets, and the
-  organiser publishes the route, start venue and entry details on its official
-  site. Expect dry, sunny winter weather and an altitude of about 1,900 metres,
-  which runners feel from the first kilometre.
+quickAnswer: 'The Kunming Marathon takes place on 6 December 2026, starting and finishing at Yunnan Haigeng Hall (云南海埂会堂) on the Dianchi lakeshore in Kunming, and the organiser publishes 2026 tickets (race entries) and the race guide on sco-marathon.com. The 11th SCO Kunming Marathon has 20,000 places: 8,000 for the full marathon and 12,000 for the half.'
 faq:
   - q: When is the Kunming Marathon in 2026?
-    a: >-
-      The Kunming Marathon takes place on Sunday, December 13, 2026, in Kunming,
-      Yunnan province, with roughly 10,000 participants.
-  - q: Where does the race start and finish?
-    a: >-
-      The course runs through central Kunming. The organiser publishes the exact
-      start, finish and route map on its official site. Most runners reach the
-      start by metro, because roads along the course close on race morning.
-  - q: Does the altitude affect runners?
-    a: >-
-      Yes. Kunming sits at around 1,900 metres, so effort feels higher than
-      usual at a given pace. Runners from sea level usually arrive several days
-      early to acclimatise and treat it as an enjoyable race rather than a
-      personal-best attempt.
-  - q: What is the weather like in Kunming in mid-December?
-    a: >-
-      It is the dry season: usually sunny, with cold mornings that can approach
-      freezing and strong sun later in the day. Runners typically start in a
-      discardable layer and wear sun protection.
-  - q: How do I get to Kunming for the marathon?
-    a: >-
-      Kunming Changshui International Airport links to the city on Metro Line 6,
-      and high-speed trains arrive at Kunming South Railway Station on Metro
-      Line 1. Visitors often stay near Green Lake or the city centre.
+    a: The 11th SCO Kunming Marathon takes place on Sunday, 6 December 2026. Start times and the bib-collection schedule are in the race guide on sco-marathon.com.
+  - q: Where does the Kunming Marathon start and finish?
+    a: It starts and finishes at Yunnan Haigeng Hall (云南海埂会堂) in the Haigeng area on the northeastern shore of Dianchi Lake, south of central Kunming. Haigeng Dam, Haigeng Park and Yunnan Nationalities Village are all close by.
+  - q: How do I get a race entry?
+    a: 'Registration rules and entry details are on the organiser''s site, sco-marathon.com/html/zhinan.html, which is in Chinese. There are 20,000 places in total: 8,000 for the marathon and 12,000 for the half marathon.'
+  - q: Does the altitude affect the race?
+    a: Yes. Kunming sits at about 1,890 metres, so the air holds less oxygen than at sea level. Lowland runners usually spend several days in Kunming acclimatising in the run-up to race day, start slower than usual and drink more in the dry December air.
+  - q: What is there to do near the course after the race?
+    a: Walk the Haigeng Dam to see the winter gulls on Dianchi Lake, visit Yunnan Nationalities Village, or head across the lake to the Western Hills and Dragon Gate. In the city, Green Lake Park is another popular spot for seeing the gulls.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
+eventVenue: Yunnan Haigeng Hall (云南海埂会堂)
 ---
 
-## Racing at 1,900 metres
+## Race day by the lake
 
-Kunming sits high, and your lungs find out first. The city lies at roughly 1,900 metres on the Yunnan plateau, so the opening kilometres feel harder than the pace on your watch suggests.
+Kunming sits at roughly 1,890 metres. That one number shapes this race more than any hill on the course.
 
-That altitude shapes the whole race. Runners coming from sea level usually treat the Kunming Marathon as a time to enjoy the course rather than chase a personal best. Many fly in several days ahead so their body has time to adjust.
+The 11th SCO Kunming Marathon takes place on Sunday, 6 December 2026. It starts and finishes at Yunnan Haigeng Hall, on the Haigeng strip along the northeastern shore of Dianchi Lake. Twenty thousand runners line up: 8,000 in the full marathon and 12,000 in the half.
 
-December is the heart of Kunming's dry season. Mornings start cold, often only a few degrees above freezing, while the afternoon sun feels strong because of the thin air. Runners typically start in a throwaway layer and still finish with sunburnt shoulders.
+December is the heart of Kunming's dry season. Mornings are cold enough for a throwaway layer, and the sun at this altitude turns harsh by late morning. The city's "Spring City" nickname comes from that mild, steady climate, which is part of why a winter marathon works here at all.
 
-## Date and how entries work
+## Yunnan Haigeng Hall and the Haigeng shore
 
-The race takes place on Sunday, December 13, 2026. Roughly 10,000 participants line up, which puts it in the mid-sized bracket among Chinese city marathons: big enough for closed roads and crowds, small enough to feel personal.
+Haigeng is Kunming's lakeside leisure district, a short way south of the city centre. Yunnan Haigeng Hall acts as the race hub: the start, the finish and the area where runners gather before and after.
 
-"Tickets" here means a race entry. Large Chinese marathons commonly allocate places through online registration, sometimes with a ballot when demand outstrips spots. The organiser publishes the categories, entry rules and fees on its official site.
+The setting does a lot of the work. Across the water rise the Western Hills (Xishan), a forested ridge with the Dragon Gate cliff paths cut into it. Close to the hall you'll find:
 
-International entrants usually register with their passport details. In China, the name on a race bib is generally tied to the ID used at registration, and race-pack collection normally requires that same document.
+- **Haigeng Dam (海埂大坝)**, a long lakeside embankment popular for walking
+- **Haigeng Park**, green space on the shore
+- **Yunnan Nationalities Village**, a large open-air park showing the province's ethnic groups and their architecture
 
-## Venue and getting around the city
+In December the red-billed and black-headed gulls are back on Dianchi. These birds migrate from Siberia every winter, and on the Haigeng Dam they gather in big, noisy flocks over the water. Many runners walk the dam the afternoon before or after the race.
 
-The course runs through central Kunming. The organiser publishes the exact start, finish and route map on its official site, and roads along the course close to traffic on race morning.
+## Entries, tickets and the official guide
 
-Getting to Kunming is straightforward:
+Entries are the "tickets" for this event. The organiser publishes the race guide, registration rules and entry details on sco-marathon.com, on the page at sco-marathon.com/html/zhinan.html.
 
-- **By air:** Kunming Changshui International Airport is one of China's main hubs, with Metro Line 6 linking it to the city.
-- **By rail:** high-speed trains arrive at Kunming South Railway Station, connected to the centre by Metro Line 1.
-- **Around town:** the metro is the usual way to reach the start, since taxis cannot get close to closed roads.
+The site is in Chinese, so browser translation helps. Large Chinese city marathons commonly hand out places by ballot rather than first come, first served, with full and half marathon places drawn separately. Fees, cut-off times, start times and the bib-collection schedule all sit on the organiser's pages. This guide doesn't repeat them, because none of those figures are printed here.
 
-Visitors often stay near Green Lake (Cuihu) or the city centre around Dongfeng Square. Both areas sit on metro lines and have plenty of breakfast spots.
+## Running at 1,890 metres
 
-## Running and cheering among the locals
+Altitude is the real course profile in Kunming. The air holds noticeably less oxygen than at sea level, so a pace that feels easy in Shanghai or Hong Kong can feel heavy here.
 
-On race day, payment in China is almost entirely mobile. Shops, noodle stalls and taxis expect Alipay or WeChat Pay, and both apps now accept international cards. Foreign runners usually set this up before they land, because a phone is the most useful thing in your kit bag after your shoes.
+Runners from the lowlands usually do a few things:
 
-Along the course you will hear one word over and over: **jiāyóu** (加油), literally "add oil". It is the all-purpose cheer. Shout it back at volunteers and spectators and you will get a grin.
+- Spending several days in Kunming in the run-up to race day, so the body can begin adjusting
+- Running the first kilometres slower than their usual race pace
+- Drinking more than they expect to, since the dry winter air pulls moisture out quickly
+- Wearing sunscreen and sunglasses, because UV is strong at this elevation even on cool days
 
-A few habits are typical of Chinese city marathons:
+Plenty of half-marathon runners treat Kunming as a scenic, relaxed run rather than a personal-best attempt. That's a sensible way to read the conditions.
 
-- Bag drop and start corrals are organised by bib colour or letter, and volunteers enforce them.
-- Cut-off times are applied strictly, with sweeper buses following the back of the field.
-- Finishers collect a medal and a recovery bag; a photo with the medal at the finish backdrop is close to compulsory.
+## Race-weekend habits around Haigeng
 
-## Noodles before and after
+Kunming runs on mobile payments. WeChat Pay and Alipay cover noodle stalls, taxis and convenience stores. Both apps now accept many foreign cards, and most international runners set up at least one before the trip. Didi, the ride-hailing app, works inside Alipay, which helps on race morning, when road closures make street taxis hard to flag.
 
-Kunming runs on rice noodles. The classic is **guòqiáo mǐxiàn**, crossing-the-bridge rice noodles: a bowl of scalding broth arrives with raw slices of meat, quail egg, vegetables and noodles on side plates, and you tip them in to cook in the heat.
+On race weekend, roads around the course close and the Haigeng area fills with runners, families and volunteers. Spectators typically gather near Yunnan Haigeng Hall for the finish rather than chasing runners along the route. Runners staying in the city centre usually leave plenty of margin for getting down to the lakeshore.
 
-For a lighter pre-race carb load, many runners pick a simpler bowl of **xiǎoguō mǐxiàn**, small-pot noodles cooked to order in a little copper pot. Afterwards, Yunnan's wild mushroom dishes and **qìguō jī**, steam-pot chicken, are common recovery meals.
+The local breakfast is *mixian* (米线), Yunnan's rice noodles in broth. It's cheap, fast and found on nearly every block. Many runners save the full *guoqiao mixian* (crossing-the-bridge noodles) for the celebration meal. That's the version where raw ingredients get dropped into a bowl of very hot broth at the table.
 
-## Legs to spare: the day after
+## After the finish line
 
-December brings Kunming's most famous visitors. Black-headed gulls arrive from Siberia each winter, and crowds gather at Green Lake Park and along the shore of Dianchi Lake to watch them.
+Kunming rewards a few extra days. Green Lake Park (Cuihu) in the city centre is the other famous winter gull spot, and its pavilions and bridges make for gentle post-race walking. The Western Hills are right across Dianchi from the finish area. Runners who still have legs often take the cable car or the cliff paths up to Dragon Gate for the view back over the lake.
 
-If your legs allow stairs, the Western Hills (Xishan) rise above Dianchi, with the cliff-carved Dragon Gate looking down over the water. For a flat stroll instead, the old streets around Yunnan University and Wenlin Street are a gentle half-day on tired legs.
-
-Runners with a few extra days often take the high-speed train to Dali or continue to Lijiang. Both make the trip much more than a race weekend.
+Further afield, the Stone Forest (Shilin), the karst landscape southeast of the city, is a popular day trip. High-speed trains also link Kunming with Dali and Lijiang, so many visitors fold the marathon into a longer Yunnan journey. Kunming Changshui International Airport handles domestic and international flights, and the city's metro connects the airport to central Kunming.

@@ -40,7 +40,8 @@ faq:
   - q: Where can I eat near the venue?
     a: LaLaport's food floor is on the same site. Petaling Street and Chinatown are a short ride west, and Jalan Alor's hawker stalls in Bukit Bintang are roughly a 20-minute walk.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## "Cupid" plays Hang Tuah

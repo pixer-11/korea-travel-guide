@@ -29,7 +29,7 @@ faq:
   - q: Is there a lot to do near Kintex besides the concert?
     a: Yes. Ilsan Lake Park is nearby and makes an easy daytime addition, and the Ilsan district has considerably more dining options than the Kintex grounds themselves.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Khalid_World_Pride_DC_03.jpg/1920px-Khalid_World_Pride_DC_03.jpg
   credit: 'Photo: Thesavagenorwegian / Wikimedia Commons (CC BY 4.0)'
@@ -40,6 +40,7 @@ heroImage:
     'y': 33
     top: 29
     bottom: 37
+heldReason: cancelled
 ---
 
 ## What's happening and where

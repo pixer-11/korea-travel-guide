@@ -34,7 +34,7 @@ faq:
   - q: Where do visiting fans usually stay?
     a: Most stay in the Entertainment District, along King Street West or near Union Station, because all three are walkable to the downtown waterfront stadiums.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Bangtan_Boys_at_a_fanmeeting_on_Music_Bank_in_July_2013_02.jpg
   credit: 'Photo: BulletProof7BTS / Wikimedia Commons (CC BY 4.0)'
@@ -45,6 +45,7 @@ heroImage:
     'y': 15
     top: 5
     bottom: 25
+heldReason: past-event
 ---
 
 ## Two nights of BTS in December

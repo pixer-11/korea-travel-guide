@@ -38,7 +38,8 @@ faq:
   - q: What else is near the viewing area?
     a: Senado Square, the Ruins of St. Paul's, Lilau Square, the Mandarin's House, A-Ma Temple and Macau Tower are all near the lake, along with plenty of places selling egg tarts and pork chop buns.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## A lake built by reclamation

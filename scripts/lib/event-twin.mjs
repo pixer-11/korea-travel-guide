@@ -20,6 +20,11 @@ import { canonicalRegion } from '../../src/lib/region-alias.mjs';
 
 export const TWIN_WINDOW_DAYS = 10;
 
+// Event-type words that name no particular event: an anchor made of one of
+// these alone cannot prove two guides are one event without the place.
+export const GENERIC_ANCHORS = new Set(['marathon', 'halfmarathon', 'half', 'ultra', 'ultramarathon', 'trail', 'triathlon',
+  'ironman', 'run', 'race', 'expo', 'fair', 'carnival', 'parade', 'fireworks', 'countdown']);
+
 // Words every venue name shares; what is left names the place.
 const VENUE_GENERIC = new Set(['the', 'of', 'and', 'at', 'international', 'national', 'street', 'circuit', 'arena', 'stadium',
   'resort', 'entertainment', 'hall', 'center', 'centre', 'park', 'convention', 'exhibition', 'theatre', 'theater', 'dome',
@@ -74,7 +79,13 @@ export function isEventTwin(a, b) {
   // what keeps a Chiba event and a Tokyo one apart.
   const namedPlace = (a.anchor && a.anchor === b.region) || (b.anchor && b.anchor === a.region);
   const place = (a.region && a.region === b.region) || sameVenue(a.venue, b.venue) || namedPlace;
-  const anchor = a.anchor && a.anchor === b.anchor;
+  // A city race's name is its city plus a generic word; with the city taken
+  // out as geography, "Kunming Marathon" and "Shanghai Marathon" both anchor
+  // on "marathon" and, on the same Sunday, read as one event. China runs
+  // several city marathons a weekend: "Shenzhen Marathon — already covered
+  // (marathon)" was skipped by discovery on 11-25 for exactly this (12-01).
+  // A generic anchor still counts below, where the place has to agree.
+  const anchor = a.anchor && a.anchor === b.anchor && !GENERIC_ANCHORS.has(a.anchor);
   // The anchor alone still needs the old 3-day window: "Palermo Marathon" and
   // "Ravenna Marathon" share it a week apart. Further apart, or with only a
   // shared name word, the same city or venue has to agree too.

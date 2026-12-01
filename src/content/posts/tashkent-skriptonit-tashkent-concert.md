@@ -1,12 +1,12 @@
 ---
 title: 'Skriptonit Tashkent Concert: Dates, Tickets & Venue (Tashkent)'
-description: The Skriptonit Tashkent Concert is a solo show by the Kazakh rapper at Humo Arena, Tashkent, in early 2027; tickets and the exact date are listed on the promoter's and the arena's official pages.
+description: The Skriptonit Tashkent Concert is a solo show by the Kazakh rapper Skryptonite at Humo Arena in Tashkent on February 27, 2027, starting at 19:00.
 country: Uzbekistan
 region: Tashkent
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2027-01-28'
-eventEndDate: '2027-01-28'
+eventStartDate: '2027-02-27'
+eventEndDate: '2027-02-27'
 eventRecurring: false
 eventVenue: Humo Arena
 eventPerformer:
@@ -25,54 +25,56 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: The Skriptonit Tashkent Concert is a solo show by the Kazakh rapper at Humo Arena, Tashkent, in early 2027; tickets and the exact date are listed on the promoter's and the arena's official pages. It is a headline-only night in the city's biggest indoor arena. Most fans travel there by Yandex Go taxi, and winter coats go to the cloakroom.
+quickAnswer: The Skriptonit Tashkent Concert is a solo show by the Kazakh rapper Skryptonite at Humo Arena in Tashkent on February 27, 2027, starting at 19:00. Tickets and event details are published on the arena's site, humo-arena.com.
 faq:
-  - q: Where is the Skriptonit Tashkent concert held?
-    a: At Humo Arena, Tashkent's largest indoor venue. It is an ice-hockey arena, and for concerts it has a standing floor and seated tiers around it.
-  - q: When does Skriptonit play Tashkent?
-    a: The concert takes place in early 2027. The exact date and ticket links are on the promoter's and Humo Arena's official pages.
-  - q: How do people get to Humo Arena?
-    a: Most take a Yandex Go taxi, and the app displays the fare up front. After the show, regulars walk a few blocks away and order a car from there, which avoids the pickup crush and the fare surge.
-  - q: Is there a support act or a set time?
-    a: The announcement names only Skriptonit as headliner and Humo Arena as the venue. It gives no support act or set time.
-  - q: What should I wear to a winter concert in Tashkent?
-    a: Early-year nights in Tashkent are often around freezing, so people come in warm coats and check them at the arena cloakroom (garderob). On the standing floor, people wear light layers underneath.
+  - q: When is the Skryptonite concert in Tashkent?
+    a: It takes place on February 27, 2027, at Humo Arena, with the show starting at 19:00.
+  - q: Where are tickets sold?
+    a: Humo Arena publishes the event page and ticket links on its official site, humo-arena.com, which is also where the prices appear.
+  - q: How do people usually get to Humo Arena?
+    a: Most concertgoers take a taxi booked through Yandex Go, the ride app commonly used in Tashkent. After the show, many walk a block or two from the arena before calling a car to avoid the crowd at the drop-off.
+  - q: What language does Skryptonite perform in?
+    a: He raps in Russian. Russian is widely understood in Tashkent, especially among younger concertgoers.
+  - q: What is the weather like in Tashkent in late February?
+    a: It is cold. Evenings are usually around freezing, and snow or sleet is possible. Attendees typically wear a warm coat and leave it in the cloakroom inside.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-01'
 ---
 
-## A Pavlodar voice under a hockey roof
+## One night at Humo Arena
 
-Skriptonit plays a solo concert at Humo Arena in early 2027. The whole night belongs to Adil Zhalelov, the rapper from Pavlodar in northern Kazakhstan who writes and performs in Russian. His 2015 album "Дом с нормальными явлениями" made him one of the most-streamed rap voices across the former Soviet Union.
+The date is Saturday, February 27, 2027. Skryptonite plays a solo concert at Humo Arena, and the show starts at 19:00.
 
-His style is low and half-murmured, built on hazy, slow beats. That shapes the room: the crowd tends to carry the hooks, and the quieter moments get a full arena singing along. The announcement names the headliner and the venue. It does not name a set time or a support act.
+Humo Arena publishes the event page and ticket links on humo-arena.com, its official site. No support acts are named for this concert, so the evening centres on a headline set by the man himself.
 
-## Humo Arena: where the stage goes up
+## The artist behind the name
 
-The concert is held at Humo Arena, Tashkent's largest indoor venue. It was built for ice hockey and is home ice for the Humo Tashkent club. The name comes from the Humo bird, the mythical bird on Uzbekistan's state emblem.
+Skryptonite is the stage name of Adil Zhalelov, a rapper from Pavlodar in northern Kazakhstan. He raps in Russian, in a low, half-mumbled delivery over slow, smoky beats.
 
-For concerts, the floor becomes a standing area and seated tiers ring the bowl. That gives you two different nights:
-- **Floor:** close to the stage, on your feet the whole show, with the densest crowd.
-- **Tiers:** a full view of the light show and a seat for the quieter songs.
+He broke through in the mid-2010s. His 2015 album *Dom s normalnymi yavleniyami* ("House with Normal Phenomena") made him one of the most-streamed rap names across the Russian-speaking world. Its track "Polozhenie" is the one most casual fans can sing along to.
 
-Most people get there by Yandex Go, the ride-hailing app Tashkent runs on. The app displays the fare up front, which is useful when demand peaks after the show. The Tashkent Metro is also an option for the trip there. Its Soviet-era stations, such as Kosmonavtlar, are worth seeing on another day of your stay.
+In Tashkent, Russian is still widely spoken among younger city crowds. The audience at his shows typically knows the words.
 
-## Dates and tickets for Skriptonit Tashkent 2027
+## Humo Arena and getting there
 
-The concert takes place in early 2027. Dates and ticket links for Humo Arena events are on the promoter's and the arena's official pages, along with tier pricing. This guide prints no prices, because none were supplied.
+Humo Arena is a large indoor arena built for ice hockey and is home to the city's hockey club, Humo Tashkent. For concerts the rink is covered, with a standing floor in front of the stage and tiered seating around the bowl.
 
-Uzbek ticketing is built around the local Humo and Uzcard payment systems. Foreign visitors often have a Russian-speaking contact help with checkout, or pay by card where the site accepts international ones. Tickets are usually scanned from a phone at the gate.
+Most concertgoers come by taxi. Yandex Go is the app people in Tashkent use for rides, and fares are paid in Uzbek som by card or cash. Cars usually crawl at the drop-off after big shows, since thousands of people leave at the same moment.
 
-Early 2027 means winter in Tashkent, when nights often hover around freezing. Many nationalities can enter Uzbekistan visa-free. Visitors who fly in usually land at Tashkent International Airport, a short drive from the city centre.
+February in Tashkent is cold. Evenings usually sit around freezing, and snow or sleet is not unusual. The walk from the drop-off to the doors is short but exposed.
 
-## Doors, coats and the ride home
+## On the night: coats, queues and the crowd
 
-On the night, Humo Arena runs like most big venues in the region. These are the usual habits of people who go:
+Arena shows in Tashkent follow a familiar routine. Here is what attendees usually do:
 
-- **Doors:** floor-ticket holders typically queue an hour before doors to get near the barrier.
-- **Cloakroom:** winter coats go to the *garderob*, a standard feature of post-Soviet venues. Bulky jackets on a packed floor are miserable, so almost everyone checks theirs.
-- **Security:** bags are searched at the entrance. Large bags and drinks brought from outside are usually turned away.
-- **Language:** staff speak Uzbek and Russian. "Где гардероб?" (where's the cloakroom?) and "Выход" (exit) cover most needs.
-- **Documents:** foreigners usually carry their passport, as it is the standard ID in Uzbekistan.
+- **Reach the doors well before 19:00.** Fans typically get there an hour or so ahead, because bag checks and ticket scans at security create the main queue.
+- **Keep the ticket on a phone.** E-tickets bought online are scanned at entry, and many fans keep a screenshot so they are not fumbling with mobile data in the cold.
+- **Leave coats in the cloakroom or dress light underneath.** Standing-floor fans usually check their heavy coats, because the bowl heats up quickly once it fills.
+- **Carry a card and some som.** Cards are widely taken in Tashkent, but cash still covers small purchases.
 
-When the encore ends, thousands of people open the same app at once. Regulars walk a few blocks from the arena and order a car from there. Pickup is faster there and the surge in fares eases. Others wait out the rush over a late plate of plov or shashlik at one of the city's late-opening restaurants.
+Standing-floor fans usually head to the front as soon as doors open. Seated ticket holders tend to arrive later and walk straight to their sections.
+
+Russian-language rap concerts here run loud and close. The crowd films a lot and chants hooks back at the stage. Phones in the air are normal, but people mostly leave big cameras at home.
+
+Taxis are hardest to get in the first half hour after the encore. Many fans walk a block or two away from the arena before calling a car, or wait out the rush inside.

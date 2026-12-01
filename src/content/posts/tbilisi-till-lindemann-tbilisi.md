@@ -46,7 +46,8 @@ faq:
   - q: How long do visitors usually stay in Tbilisi for the concert?
     a: Two or three days is typical. That leaves time for the Old Town, the Abanotubani sulphur baths, Narikala Fortress and Rustaveli Avenue.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## One night in January

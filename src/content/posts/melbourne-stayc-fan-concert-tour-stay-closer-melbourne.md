@@ -44,7 +44,8 @@ faq:
   - q: How do people get home afterwards?
     a: Most attendees use trams and trains, paying with a myki card. Trams inside the CBD's Free Tram Zone need no fare. Stops nearest the exits get crowded, so many fans walk a block to a quieter one.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 ## Friday night, December 11

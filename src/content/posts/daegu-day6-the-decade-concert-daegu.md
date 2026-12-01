@@ -44,7 +44,8 @@ faq:
   - q: What should I eat in Daegu after the show?
     a: Makchang, grilled intestine cooked over charcoal at the table, is the city's signature. Anjirang Gopchang Alley near Anjirang Station (Line 1) and Dongin-dong Jjimgalbi Alley are the best-known food streets.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 ## A ten-year band plays Daegu
 

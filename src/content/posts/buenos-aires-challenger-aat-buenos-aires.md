@@ -35,7 +35,8 @@ faq:
   - q: What else is nearby?
     a: 'Palermo''s parks are close by: El Rosedal, the Jardín Japonés and the Planetario Galileo Galilei. MALBA is in nearby Palermo Chico, and Palermo Soho is where most visitors go for dinner afterwards.'
 aiGenerated: true
-draft: false
+draft: true
+heldReason: unconfirmed-date
 ---
 
 ## Six days on red brick dust
