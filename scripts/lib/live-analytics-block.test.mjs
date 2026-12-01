@@ -14,7 +14,7 @@ test('Cloudflare Web Analytics reports are stopped, on the site and on the old h
 test('Plausible and GA4 stay stopped', () => {
   assert.equal(isAnalyticsRequest('https://plausible.io/api/event'), true);
   assert.equal(isAnalyticsRequest('https://plausible.io/js/pa-8beY2XpeZiWKI7EzsoQ6f.js'), true);
-  assert.equal(isAnalyticsRequest('https://www.googletagmanager.com/gtag/js?id=G-P6WETF9HNF'), true);
+  assert.equal(isAnalyticsRequest('https://www.googletagmanager.com/gtag/js?id=G-PV49V3BZWT'), true);
   assert.equal(isAnalyticsRequest('https://region1.google-analytics.com/g/collect?v=2'), true);
   assert.equal(isAnalyticsRequest('https://stats.g.doubleclick.net/g/collect'), true);
 });

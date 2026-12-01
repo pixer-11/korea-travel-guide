@@ -305,7 +305,10 @@ const orgLd = {
       plausible.init()
     </script>
 
-    <!-- Google Analytics 4 (G-P6WETF9HNF, 2026-10-01). Added because Journey by
+    <!-- Google Analytics 4 (G-PV49V3BZWT since 2026-12-01; first G-P6WETF9HNF
+         from 2026-10-01, a property in a Google account no longer reachable from
+         the owner's browser, so none of its data could be read — the new property
+         "Wander Atlas" sits in the account the owner signs in with). Added because Journey by
          Mediavine — the first ad network in reach — requires a GA4 property;
          Plausible stays the primary dashboard. Three rules:
          · The owner's own visits are skipped by the same flag /ignore-me sets
@@ -316,7 +319,7 @@ const orgLd = {
     {!noAnalytics && <script is:inline>
       (function () {
         try { if (localStorage.getItem('plausible_ignore') === 'true') return; } catch (_) {}
-        var ID = 'G-P6WETF9HNF';
+        var ID = 'G-PV49V3BZWT';
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () { window.dataLayer.push(arguments); };
         gtag('consent', 'default', {
