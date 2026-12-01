@@ -63,6 +63,7 @@ const SAMPLES = {
   "it's worth noting": "It's worth noting the lift closes at six.",
   'rich history/culture': 'The quarter has a rich history of printing.',
   'foodie paradise': 'The night market is a foodie paradise.',
+  'facts we were given': 'No prices appear here, because none were given to us.',
 };
 
 // ── tellSpans: 주간 수리 큐에 넣을 수 있는 모양인가 (2026-09-20) ──
@@ -95,4 +96,30 @@ test('🛑 TELLS 의 모든 항목이 tellSpans 로도 잡힌다 — 두 경로�
     assert.ok(re.test(sample) || new RegExp(re.source, 'i').test(sample), `${name} 정규식이 자기 샘플을 못 잡는다`);
     assert.ok(tellSpans(sample).some((s) => s.tell === name), `${name} 이 tellSpans 에서 빠진다`);
   }
+});
+
+// 12-01: the writer's brief leaking into the guide (118 guides).
+test('the brief-leak forms are caught; ordinary sentences about facts are not', () => {
+  for (const s of [
+    "The setlist for this night isn't in our facts.",
+    'The facts we have cover the headliner and the date.',
+    "We weren't given a schedule, and new places change theirs.",
+    "We haven't been given confirmed opening hours.",
+    'The exact grounds are not part of the facts here.',
+    'Those specifics are not among the facts we hold.',
+    'No ticket price is included in the facts behind this guide.',
+    'No price appears because none is given to us.',
+    'This guide gives no figures, because none of those were given.',
+  ]) assert.ok(firstTell(s), s);
+  for (const s of [
+    'The museum lays out the facts of the 1945 bombing in plain panels.',
+    'Visitors were given free maps at the gate.',
+    'In fact, the walk takes ten minutes.',
+  ]) assert.equal(firstTell(s), null, s);
+});
+test('the writer is told not to mention its brief, and the retry says how to fix it', async () => {
+  const { readFileSync } = await import('node:fs');
+  const w = readFileSync(new URL('./writer.mjs', import.meta.url), 'utf8');
+  assert.match(w, /The reader never sees your brief\. Never mention it/);
+  assert.match(w, /if the phrase talks about what you were or were not given, drop that remark/);
 });

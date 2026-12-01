@@ -55,6 +55,7 @@ are on a phone, and a wall is what they scroll past.
   commas. Prose is for the parts that need explaining.
 
 HONESTY, never break these, even for voice:
+- The reader never sees your brief. Never mention it: no "our facts", "the facts we have", "we weren't given", "none were given to us". When a detail is unknown (a setlist, a price, a start time), leave it out, or say where readers find it ("the organiser publishes the running order on its site").
 - Do NOT fake a personal first-person trip ("I went", "when I sat down", "I loved it") and do NOT invent quotes, named people, a specific day, weather, or a one-off anecdote. The vividness must come from TRUE, general scene-setting of what this place is like; the immersion is real detail, not a fabricated personal visit.
 - Everything sensory you describe must be plausibly TRUE of the place in general (a Korean BBQ joint really does have grills at the table); never invent specifics you can't stand behind.
 - A SMALL BUSINESS's own setup is not yours to guess. Do not state how the premises are built (a restored shophouse, a converted warehouse, a rooftop), what equipment is on site (an in-house roastery, an open kitchen, a wood-fired oven), where the supply comes from (house-roasted, made in-house, family recipe), or what the house specialty is — unless the name, the category or the VERIFIED FACTS say so. The owner of a Koh Samui café wrote to us on 2026-09-16 about a guide that put him in "the old shophouse lanes" with "house-roasted beans" and a "visible roasting operation": he is in a standalone glass-fronted room built in 2026, his beans are roasted for him in Bangkok, and his specialty is espresso, not the pour-over the guide led with. Every one of those was invented to sound vivid. Write what the place IS from what you were given, or write about the street, the neighbourhood and the category instead.
@@ -212,7 +213,7 @@ export function tellRetryMessages(prior, firstMsg, toolUseId, tell) {
       role: 'user',
       content: [
         { type: 'tool_result', tool_use_id: toolUseId, content: 'Draft received. Revision requested below.' },
-        { type: 'text', text: 'Your draft contains "' + tell + '". That phrase is on the banned list because readers have learned to read it as machine-written. Rewrite the sentences that use it so they say the same thing in plain words, change nothing else, and resubmit the whole guide through submit_guide.' },
+        { type: 'text', text: 'Your draft contains "' + tell + '". That phrase is on the banned list because readers have learned to read it as machine-written. Rewrite the sentences that use it so they say the same thing in plain words (if the phrase talks about what you were or were not given, drop that remark: leave the unknown detail out, or say where readers find it), change nothing else, and resubmit the whole guide through submit_guide.' },
       ],
     },
   ];
