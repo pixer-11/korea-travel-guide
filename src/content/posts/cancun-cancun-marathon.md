@@ -1,12 +1,12 @@
 ---
 title: 'Cancún Marathon: Dates, Tickets & Venue (Cancún)'
-description: The Cancún Marathon takes place on December 1, 2026 in Cancún, Quintana Roo, and draws runners from around the world to Mexico's Caribbean coast.
+description: The Cancún Marathon is a night race through Cancún's Hotel Zone on Saturday, December 5, 2026, with marathon, half-marathon and shorter distances.
 country: Mexico
 region: Cancún
 category: event
 pubDate: '2026-11-29'
-eventStartDate: '2026-12-01'
-eventEndDate: '2026-12-01'
+eventStartDate: '2026-12-05'
+eventEndDate: '2026-12-05'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -21,83 +21,86 @@ gallery: []
 tags:
   - cancún
   - event
-quickAnswer: The Cancún Marathon takes place on December 1, 2026 in Cancún, Quintana Roo, and draws runners from around the world to Mexico's Caribbean coast. The organiser publishes the start venue, race distances and registration (tickets) on its official site. Most visiting runners fly into Cancún International Airport (CUN) and stay in either the Hotel Zone or downtown Centro.
+quickAnswer: The Cancún Marathon is a night race through Cancún's Hotel Zone on Saturday, December 5, 2026, with marathon, half-marathon and shorter distances. Organiser Asdeporte publishes the start time, course and registration (tickets) on its official race page.
 faq:
   - q: When is the Cancún Marathon in 2026?
-    a: The Cancún Marathon takes place on December 1, 2026. The organiser publishes the start time, course and race distances on its official site.
-  - q: How do I register or get a race entry?
-    a: Registration happens online through the organiser's official site, where the fees and categories are posted. Runners collect their bib and timing chip in person at the race-pack pickup (entrega de paquetes) in Cancún.
-  - q: Where should I stay for the race?
-    a: Most runners stay in either the Hotel Zone along Boulevard Kukulcán, for beach access, or downtown Centro, for cheaper rooms and local food. The start venue usually decides which base is easier on race morning.
-  - q: What is the weather like for the race?
-    a: Early December is the start of Cancún's dry season, with typical highs in the high 20s Celsius and noticeable humidity. The sun rises a little after 6am, and the roads warm up quickly after that, so many runners pace it as a heat race.
-  - q: How do I get from Cancún airport to the city?
-    a: Cancún International Airport (CUN) is about 20 km south of the Hotel Zone. ADO coaches run from arrivals to the downtown bus terminal, and shuttles and zone-priced taxis serve the Hotel Zone. The R-1 and R-2 buses link the Hotel Zone and Centro.
+    a: It takes place on Saturday, December 5, 2026. It is a night race. Organiser Asdeporte publishes the start time on its official race page.
+  - q: Where does the Cancún Marathon take place?
+    a: The race runs through Cancún's Hotel Zone (Zona Hotelera), mainly along Boulevard Kukulcán between the Nichupté lagoon and the Caribbean. Asdeporte's race page carries the exact course map.
+  - q: What distances can I run?
+    a: There are marathon, half-marathon and shorter distances. Asdeporte lists the full set and registration on its official race page.
+  - q: Is the course hilly?
+    a: No. The Hotel Zone sits on a narrow barrier island, so the boulevard is essentially flat. Humidity is the bigger factor, and the night start helps by avoiding the midday sun.
+  - q: How do spectators get around on race night?
+    a: Most stay in the Hotel Zone and walk to the course, because Boulevard Kukulcán is the only road through the strip. The R-1 and R-2 city buses run along the boulevard and take pesos. Taxis are unmetered, so riders agree the fare before setting off.
 aiGenerated: true
 draft: false
 ---
 
-## A marathon at the start of the dry season
+Boulevard Kukulcán is usually a road of taxis, hotel shuttles and white-and-green buses. For one Saturday night in December, runners take it over. The Cancún Marathon runs through the Hotel Zone after dark on **Saturday, December 5, 2026**. The Nichupté lagoon lies on one side of the course and the Caribbean resort towers on the other.
 
-December 1 lands at a good moment for Cancún. The summer rains and the hurricane season, which officially ends on November 30, are behind the city. The air is drier than in August, but this is still the Caribbean, and humidity stays with you from the first kilometre.
+The event covers several distances: a full marathon, a half-marathon and shorter races. That puts a first 5K and a full 42.195 km on the same strip of road on the same night.
 
-The Cancún Marathon is an annual international race, and the 2026 edition takes place on December 1. It pulls in runners from across Mexico, North America, Europe and Latin America. Many of them treat it as a reason to spend a week on the coast.
+## The race at a glance
 
-## The date, the registration and where details live
+These are the core facts, all in one place.
 
-The race date is fixed at December 1, 2026. Everything else that changes from year to year comes from the organiser: start location, course map, distances offered, start time and registration fees. The organiser publishes the dates, venue and registration links on its official site.
+- **Date:** Saturday, December 5, 2026
+- **Format:** night race
+- **Setting:** the Hotel Zone (Zona Hotelera), Cancún, Quintana Roo
+- **Distances:** marathon, half-marathon and shorter distances
+- **Organiser:** Asdeporte, which publishes the start time, course map and registration on its official race page
 
-Registration works like most big-city marathons. You sign up online and pay the fee shown on the registration page. Then you collect your race pack in person in Cancún in the days around the race. In Spanish, this pickup is called the *entrega de paquetes*, and it is where your bib, or *número*, and timing chip are handed over.
+Asdeporte's race page is where the start time, exact course and entry details live.
 
-## Two Cancúns: where runners base themselves
+## Racing after dark on a sandbar
 
-Cancún is really two places. The Hotel Zone, the *Zona Hotelera*, is a thin strip of land shaped like a figure seven. Boulevard Kukulcán runs its full length, with the Caribbean on one side and the Nichupté Lagoon on the other. Large resorts line almost every metre of it.
+The Hotel Zone is a long, narrow strip of land. From above it looks like the number 7, with the lagoon on the inside of the bend and open sea on the outside. Boulevard Kukulcán runs its full length, from the edge of downtown to Punta Nizuc in the south.
 
-Downtown, known as Centro, is where most residents live. It is a grid of low buildings around Avenida Tulum, the ADO bus terminal and Parque de las Palapas. In the evenings, families gather in that square at the food stalls selling marquesitas, crisp rolled crêpes usually filled with Edam cheese.
+That geography shapes the race. A barrier island has almost no hills, so the course is essentially flat. The real opponent is the air, which stays humid near the water even in December.
 
-Runners tend to choose between these two bases:
+The night start is the reason the format works. December falls in Cancún's drier, milder season, but the midday sun is still strong on open asphalt. Racing after sunset spares runners the worst of it. The resort towers stay lit along the boulevard, so it never feels like running into darkness.
 
-- **Hotel Zone:** beach access, all-inclusive breakfasts and easy recovery swims, but longer taxi rides into town.
-- **Centro:** cheaper rooms, local restaurants and the bus terminal close by, but you need a bus or taxi to reach the sea.
+## Where the Hotel Zone fits in Cancún
 
-The start and finish venue named by the organiser usually decides which side makes more sense for race morning.
+Cancún comes in two halves. The Hotel Zone is the resort strip of beachfront hotels, malls and nightlife around the bend known as Punta Cancún. Downtown, or El Centro, is the working city inland, where most residents live and where you find Mercado 28 and Parque de las Palapas.
 
-## Racing against the Caribbean sunrise
+Runners usually stay in the Hotel Zone if they want to walk to the course. Downtown is the usual choice for travellers who want a cheaper base and don't mind a bus ride to the start.
 
-Here the clock matters as much as the course. Quintana Roo keeps Eastern Standard Time all year, so in early December the sun rises a little after 6am. Within a couple of hours, the low tropical sun warms any stretch of road without shade.
+Cancún International Airport (CUN) sits south of the Hotel Zone. The drive along the southern end of the strip is short, which makes a quick race weekend realistic.
 
-Typical December highs sit in the high 20s Celsius, and the sea breeze helps less on the inland stretches. Experienced runners treat this as a heat race even in winter. That usually means a slower goal pace than at home and drinking at every aid station, or *abastecimiento*.
+## Getting along Boulevard Kukulcán on race night
 
-Runners arriving from northern winters often fly in several days before the race to adjust. Sunburn the day before, from a long afternoon on Playa Delfines, is a classic way to ruin a race.
+The boulevard is the only road through the Hotel Zone, so a race on it changes how everyone moves. Here is how people usually get around.
 
-## Getting to Cancún and getting around
+- **City buses:** routes marked R-1 and R-2 run the length of Boulevard Kukulcán and into downtown. Riders flag them from roadside stops and pay the driver in pesos, so small notes and coins make it easier.
+- **Taxis:** Cancún taxis have no meters. Riders agree the fare with the driver before getting in, and hotel lobbies often post the standard zone rates.
+- **Road closures:** in a city built along one road, a race means traffic gets diverted. Spectators usually walk from their hotel to a spot near the course rather than drive.
 
-Cancún International Airport (CUN) sits about 20 kilometres south of the Hotel Zone. It has direct flights from much of the US, Canada and Europe. From the arrivals area, ADO coaches run to the downtown terminal and onward to Playa del Carmen. Shuttles and taxis handle the run up to the Hotel Zone hotels.
+People ask for the race by its Spanish name, *Maratón de Cancún*. The half is the *medio maratón*. Your race kit is the *paquete* or *kit de corredor*. At aid stations, *agua* is water, and volunteers often call out *hidratación*.
 
-Inside the city, the R-1 and R-2 buses run up and down Boulevard Kukulcán between the Hotel Zone and Centro. They take pesos and run frequently. Taxis have no meters. Fares go by zone, and hotels often post a fare table at the front desk.
+## Cheering, eating and tipping like Cancún does
 
-Road closures for the race usually change bus routes and traffic on race morning. Runners staying far from the start generally line up a ride the night before.
+Mexican road-race crowds are loud. Spectators along the route shout "¡Vamos!" and "¡Échale ganas!", which roughly means "give it everything". Runners who print their first name on their bib usually hear it called out.
 
-## Race-morning habits in Cancún
+After the finish, runners and supporters usually head for food. The Hotel Zone has plenty of late-opening restaurants around Punta Cancún. Downtown, Parque de las Palapas is the traditional evening gathering place, with food stalls selling marquesitas (crisp rolled crêpes) and esquites (corn in a cup).
 
-A few local habits make the weekend smoother:
+In Mexican restaurants, a tip of 10–15% is standard. Card readers are common in the Hotel Zone, but street stalls downtown usually take cash only. Some bills include a service charge, so diners read the bill before adding a tip.
 
-- **Pay in pesos.** Card works in hotels and larger restaurants, but buses, taxis, market stalls and the marquesita carts in Parque de las Palapas usually want cash.
-- **Agree the taxi fare first.** State your destination and get the price before the door shuts. That is normal here, not rude.
-- **Tip the Mexican way.** Around ten to fifteen percent at sit-down restaurants is customary. Hotel staff and baggage handlers expect a small tip in pesos.
-- **Learn the cheers.** Spectators shout *¡Vamos!* and *¡Échale ganas!* ("give it everything"). A wave back goes a long way.
-- **Say *gracias* at the aid tables.** Volunteers staff most race stations, and runners who grab a cup tend to say thanks on the move.
+## Making a trip of it
 
-At pack pickup, bring the confirmation email and photo ID. Staff often speak English, but opening with *buenos días* sets the tone.
+A December race gives you the rest of the weekend in some of the Caribbean's easiest country to explore. Most visitors fit in at least one of these.
 
-## Recovery days on the coast
+- **Playa Delfines:** a wide public beach on the southern stretch of the Hotel Zone, with the big "Cancún" letters on the bluff above
+- **Museo Maya de Cancún and San Miguelito:** a museum of Maya archaeology in the Hotel Zone, with a small Maya site on its grounds
+- **El Rey ruins:** a compact archaeological zone off Boulevard Kukulcán near the lagoon
+- **Isla Mujeres:** a short ferry ride from Puerto Juárez or the Hotel Zone piers, good for a slow, easy recovery day
+- **Puerto Morelos and the cenotes:** south along the Riviera Maya, for snorkelling on the reef or a cool freshwater swim
 
-Nobody comes to Cancún just for the race. Once the medal is around your neck, the region gives your legs an easy few days:
+After a marathon, many runners choose a day lying in the shallow water at Playa Delfines over anything strenuous. Swimmers usually pay attention to the beach flags, because the open-sea side of the Hotel Zone can have strong currents.
 
-- **Playa Delfines:** a wide public beach in the southern Hotel Zone with the colourful CANCÚN letters sign above the sand. Waves can be strong.
-- **Isla Mujeres:** ferries leave from Puerto Juárez, north of Centro. On the island, you rent a golf cart and drive to Punta Sur.
-- **Cenotes:** the freshwater sinkholes along the Ruta de los Cenotes near Puerto Morelos have cool water that tired muscles love.
-- **Chichén Itzá:** the Maya site with the El Castillo pyramid is a long day trip west. It suits the second or third day after the race better than the first.
-- **Museo Maya de Cancún:** an indoor option on Boulevard Kukulcán, next to the San Miguelito ruins, for an afternoon out of the sun.
+## Where the details live
 
-Shaded rest, seafood tacos in Centro and a slow swim in the lagoon-side pools make up the recovery plan most visiting runners settle into.
+There's one authoritative source. Asdeporte's official race page carries the start time, course, distances and registration for the Cancún Marathon. Hotel prices, taxi fares and kit pickup arrangements come from their own providers, and none of them is quoted here.
+
+What doesn't change from year to year is the setting: a flat, lit boulevard on a strip of sand between lagoon and sea, run on a December night when the heat has eased.

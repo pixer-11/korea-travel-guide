@@ -1,12 +1,12 @@
 ---
 title: 'Joey Yung - AURA TOUR: Dates, Tickets & Venue (Hong Kong)'
-description: 'Joey Yung''s AURA TOUR comes to Hong Kong on January 16–17, 2027: two nights from one of Cantopop''s best-known voices, in her home city.'
+description: Joey Yung - AURA TOUR plays Kai Tak Stadium at Kai Tak Sports Park in Kowloon, Hong Kong, on 18, 19, 22, 23 and 24 January 2027, and tickets are sold through HK Ticketing.
 country: Hong Kong
 region: Hong Kong
 category: event
 pubDate: '2026-11-22'
-eventStartDate: '2027-01-16'
-eventEndDate: '2027-01-17'
+eventStartDate: '2027-01-18'
+eventEndDate: '2027-01-24'
 eventRecurring: false
 eventPerformer:
   name: Joey Yung
@@ -26,77 +26,86 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: 'Joey Yung''s AURA TOUR comes to Hong Kong on January 16–17, 2027: two nights from one of Cantopop''s best-known voices, in her home city. Fans usually get the venue, seat map and ticket details from the organiser and its ticketing partner. Hong Kong''s big pop runs usually play either the Hong Kong Coliseum in Hung Hom or AsiaWorld-Arena by the airport, and the trip home is very different from each.'
+quickAnswer: Joey Yung - AURA TOUR plays Kai Tak Stadium at Kai Tak Sports Park in Kowloon, Hong Kong, on 18, 19, 22, 23 and 24 January 2027, and tickets are sold through HK Ticketing. Three dates were announced first and two were added later, so the run covers two weeknights followed by a Friday-to-Sunday weekend. The nearest MTR stop is Kai Tak Station on the Tuen Ma Line.
 faq:
-  - q: When is Joey Yung's AURA TOUR in Hong Kong?
-    a: It plays on January 16 and 17, 2027, a Saturday and Sunday. Start times are printed on the tickets, and fans usually get them from the organiser's ticketing partner.
-  - q: Which venue is it at?
-    a: The venue is printed on the ticket. Hong Kong's large pop concerts are usually held at the Hong Kong Coliseum in Hung Hom (Hung Hom Station, East Rail and Tuen Ma lines) or AsiaWorld-Arena (AsiaWorld-Expo Station, Airport Express).
-  - q: How long does a Hong Kong Cantopop concert usually last?
-    a: Big Cantopop shows usually run well over two hours. The encore section often adds several songs, so fans sort out their transport home with a late finish in mind.
-  - q: How do people get home after the show?
-    a: From the Coliseum, most people walk the covered footbridge back to Hung Hom Station. From AsiaWorld-Arena, they take the Airport Express into the city or head to Tung Chung for the MTR. An Octopus card avoids ticket-machine queues.
-  - q: What is there to do nearby over the concert weekend?
-    a: From Hung Hom you can walk to the Tsim Sha Tsui waterfront and the Avenue of Stars, then take the Star Ferry across to Central. Tsim Sha Tsui and Mong Kok are popular bases for fans staying both nights.
+  - q: When are Joey Yung's AURA concerts in Hong Kong?
+    a: Joey Yung plays five nights on 18, 19, 22, 23 and 24 January 2027. The 18th and 19th are a Monday and Tuesday, and the 22nd to 24th run from Friday to Sunday. The last two dates were added after the first three were announced.
+  - q: Where is the AURA concert held?
+    a: All five shows are at Kai Tak Stadium, the main venue of Kai Tak Sports Park. The park stands on the former Kai Tak airport site in Kowloon, next to Kowloon City.
+  - q: How do I buy tickets?
+    a: Tickets are sold through HK Ticketing. Its event page shows the seating plan, the price for each zone and availability for each date. Unofficial resellers carry a real risk of invalid tickets.
+  - q: What is the best way to get to Kai Tak Stadium?
+    a: Take the MTR Tuen Ma Line to Kai Tak Station, the closest stop. Sung Wong Toi Station, one stop away, is a slightly longer walk and handy for Kowloon City restaurants. Most fans leave by train, because roads around the stadium jam at the end of a show.
+  - q: What should I bring for a January show?
+    a: Hong Kong evenings in January are cool, especially in an open-air stadium by the harbour. Bring a light jacket, an Octopus card or contactless bank card for the MTR, and your own light stick to skip the merchandise queues.
 aiGenerated: true
 draft: false
+eventVenue: Kai Tak Stadium
 ---
 
-## Two January nights, one home crowd
+## Five nights on the old runway
 
-AURA plays Hong Kong on Saturday 16 and Sunday 17 January 2027. That's a weekend pair: one night for fans travelling in, one for the city's own diehards.
+Joey Yung is going big this time. For most of her career, Hong Kong has watched her in the round at the Hong Kong Coliseum in Hung Hom, a famously steep indoor arena. The AURA concerts move her to Kai Tak Stadium, the main venue of Kai Tak Sports Park. It is a far larger space, built on land that was once Hong Kong's international airport.
 
-Joey Yung has been at the top of Cantopop since her debut at the end of the 1990s. A Hong Kong concert from her is a home show in the fullest sense. The crowd knows every word, including the ballads she recorded years before the AURA material existed.
+That airport closed in 1998, and for years the site was a flat, unfinished stretch of reclaimed land between Kowloon City and the harbour. Now the stadium bowl sits there. Its curved roof is visible from the waterfront promenades and from the flats of San Po Kong and To Kwa Wan.
 
-Hong Kong audiences also treat a big concert as a social event. Groups of friends book blocks of seats together. Office colleagues come straight from dinner. Parents bring the children they once sang her songs to.
+For a Cantopop singer who has been releasing records since 1999, a five-night stadium run in her home city is a statement. The audience spans fans who grew up on her early albums and people who know her from more recent years.
 
-## Where Hong Kong stages a show like this
+## A Monday, a Tuesday, then a full weekend
 
-The venue is on the ticket itself. Two halls host most of the city's big pop residencies, and both are worth understanding before you look at a seat map.
+The calendar has an unusual shape. The 2027 shows fall on:
 
-The **Hong Kong Coliseum** in Hung Hom is the traditional home of Cantopop. It is an inverted-pyramid concrete arena opened in 1983. Its stage sits in the middle of the floor with seating rising steeply on all four sides, so even the upper rows feel close to the performer. Joey Yung has played long runs here across her career.
+- Monday 18 January
+- Tuesday 19 January
+- Friday 22 January
+- Saturday 23 January
+- Sunday 24 January
 
-**AsiaWorld-Arena** sits inside the AsiaWorld-Expo complex on Lantau, next to Hong Kong International Airport. It is a flat-floored hall with an end stage, closer in feel to a European arena. The trade-off is distance: it's roughly half an hour by train from the city centre.
+The first three dates were announced on their own, and the 23rd and 24th were added afterwards. The result is two weeknight shows, a two-night gap, then three nights in a row from Friday to Sunday.
 
-## Reaching Hung Hom or the airport
+That split matters if you are flying in. The Monday and Tuesday nights mostly draw people coming straight from offices across Kowloon and Hong Kong Island. The weekend block suits visitors from Macau, Guangdong, Taiwan and Southeast Asia, who often pair a show with two or three days in the city. With a full week in Hong Kong, you could see one show in each block.
 
-Hung Hom is easy to reach by train. Hung Hom Station serves the East Rail line and the Tuen Ma line. Covered footbridges run from the station concourse straight to the Coliseum doors, so you never cross a road.
+January is the cool, dry heart of Hong Kong's winter. Evenings at the harbour edge are often noticeably chilly in an open-air stadium. Regular concertgoers bring a light jacket or scarf they can tie around the waist when the dancing starts.
 
-From Tsim Sha Tsui the walk along the waterfront promenade takes about 20 minutes. Taxis line up on the Coliseum's own approach road, but after the encore that queue gets long.
+## Tickets through HK Ticketing
 
-For AsiaWorld-Arena, the Airport Express stops at AsiaWorld-Expo Station, its last station, right at the hall. Concertgoers heading back to Kowloon or Central usually ride the Airport Express. Others take the MTR from Tung Chung, which is a short bus or taxi ride away.
+There is one ticketing channel. Tickets for AURA in Hong Kong are sold through HK Ticketing, the platform behind many major concerts in the city. Its event page lists the seating plan, price tiers and which of the five dates still has availability.
 
-## Flower boards and the encore chant
+No prices appear here, because none were supplied to us. HK Ticketing posts them by zone on the seating map. Hong Kong concert tickets are usually tied to a named buyer and a specific seat. Resale outside the official channel is a well-known risk, and fans in the city tend to steer clear of unofficial sellers in the days before a big show.
 
-Some Hong Kong concert habits look strange from outside but are part of the night here.
+## Reaching Kai Tak Stadium by MTR
 
-- **Flower boards (花牌, fa paai):** fan clubs and well-wishers order large floral stands for the venue entrance, printed with messages to the singer. Fans photograph them before going in.
-- **Light sticks:** many fans carry official or fan-club light sticks. Whole sections light up in one colour during the ballads.
-- **The encore chant:** when the main set ends, the hall shouts "Encore!" in a rhythmic chant. At Hong Kong shows the encore section often runs long, with several songs.
-- **Singalongs in Cantonese:** the crowd takes over choruses, so learning the hook lines of her older hits pays off.
+The MTR is how most of the crowd arrives. Kai Tak Station on the Tuen Ma Line is the closest stop to the sports park. Sung Wong Toi Station, one stop along on the same line, gives a slightly longer walk from the Kowloon City side.
 
-## Getting through Hung Hom on a concert night
+The Tuen Ma Line connects with other lines at several interchanges:
 
-How it works in practice, from the station to your seat:
+- **From Tsim Sha Tsui or Central:** change at East Tsim Sha Tsui or Hung Hom.
+- **From the New Territories:** the line runs straight through from Tai Wai and Tuen Mun.
+- **From Diamond Hill:** Diamond Hill is a Tuen Ma and Kwun Tong Line interchange, just a few stops away.
 
-- **Pay with Octopus.** The stored-value card covers the MTR, most convenience stores and many food stalls near both venues. Locals rarely pull out cash for small purchases.
-- **Eat beforehand nearby.** Concertgoers at the Coliseum usually have dinner in the malls around Hung Hom Station or in Whampoa. Food inside the hall is limited.
-- **Read your ticket's gate.** Coliseum entrances are grouped by section around the building. Fans walk the outer concourse to the gate printed on the ticket, not the nearest door.
-- **Cameras and phones:** venue rules on recording are printed on the ticket and posted at the doors. Hong Kong ushers do enforce them.
-- **Leaving:** most people walk straight back to Hung Hom Station after the show. Fans in no hurry usually wait out the rush in a nearby café, or walk to Tsim Sha Tsui along the harbour.
+Taxis and ride-hailing cars do serve the area. However, the roads around a full stadium clog quickly at the end of a show, so the train is usually faster.
 
-Useful Cantonese: *hoi chong* (開場) means the show is starting, and *chut hau* (出口) means exit.
+## Inside the bowl: what a stadium show changes
 
-## Tickets and seats
+Distance is the big difference from the Coliseum. In Hung Hom, even the back rows feel close to the stage. In a stadium, the upper tiers rely on the big screens, and the view depends on which end of the seating map your section sits at. Fans who care about seeing her face tend to pick the lower tiers or seats close to the stage. People who want the whole light show often prefer the higher sections.
 
-Fans usually buy through the organiser's official ticketing partner. Shows at the Coliseum, a government-run venue, are traditionally sold through URBTIX. Other arenas use their own ticketing partners.
+The staging, setlist and guests for AURA have not been given to us, so this guide does not guess at them. What you can count on is the scale of the crowd. Tens of thousands of people sing along in Cantonese, and a sea of light sticks in the tour's colours stretches across the stands.
 
-At the Coliseum, the higher rows on the long sides give the cleanest view of choreography and lighting. Floor seats put you near the stage but hide the patterns the lights make. Zone prices are set by the ticketing partner and are not given here.
+## Getting out after the encore
 
-Resale is a sore point in Hong Kong. Tickets for big Cantopop names are widely scalped, and fans warn each other about counterfeit e-tickets. Buying only through the official channel is how regular concertgoers avoid it.
+The ending deserves as much planning as the start. Hong Kong audiences keep calling for encores long after the main set appears to end, and many fans stay to the very last song. When the lights come up, the whole stadium empties towards the same few MTR entrances.
 
-## January in the city
+What experienced concertgoers usually do:
 
-Mid-January is Hong Kong's coolest, driest stretch. Evenings are often in the mid-teens Celsius. Arenas are air-conditioned hard, so locals wear a jacket that comes off easily.
+- **Carry an Octopus card**, or use a contactless bank card at the MTR gates, so they never have to queue at a ticket machine.
+- **Follow the marshals' routing.** Stewards split the crowd between station entrances, and the queues move in waves.
+- **Walk to Sung Wong Toi or into Kowloon City** to eat while the first rush of crowds clears.
+- **Bring their own light stick.** Merchandise queues outside the stadium are often long, and many fans buy before show day when sales open.
 
-The weekend gives time for more. The Avenue of Stars and the Tsim Sha Tsui waterfront are a short walk from Hung Hom. The Star Ferry crosses to Central from Tsim Sha Tsui. Visitors in for both nights usually stay in Tsim Sha Tsui, Hung Hom or Mong Kok, all on train lines that connect directly to either venue.
+Cantonese is the language of the night. Shouting along to the choruses is completely normal, and so is filming a song or two. Holding a phone up through an entire show will annoy the people behind you.
+
+## Eating in Kowloon City before and after
+
+Kowloon City sits right next to the sports park. It has long been known for its dense cluster of Thai restaurants and grocers, the legacy of a Thai community that settled in the district decades ago. Around South Wall Road and Nga Tsin Wai Road, tiny shopfront kitchens serve boat noodles, green curry and grilled pork skewers.
+
+Between meals, Kowloon Walled City Park is a short walk from Sung Wong Toi Station. The landscaped garden stands where the notorious Walled City was demolished in the 1990s, and a few original foundations and the old yamen building survive. Combined with a long dinner, it turns a concert night into a proper half-day in this corner of Kowloon.

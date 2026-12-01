@@ -43,7 +43,8 @@ faq:
   - q: What should first-time KATSEYE concertgoers know?
     a: Fans trade handmade freebies in the queue and do K-pop-style fan chants during songs. Most large US arenas are cashless and have bag-size rules, which are listed on the venue's own site.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 Miami gets a Sunday-night pop show in the middle of its mildest month. KATSEYE THE WILDWORLD TOUR comes to the city on **January 31, 2027**. The group is the global girl group that came out of a joint US-Korean project, and this is their stop in South Florida.

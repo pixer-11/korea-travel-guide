@@ -11976,9 +11976,9 @@
  },
  "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/32568130_0edZSzxP_lQnl3quWvPpWf9JjJ7aruCEkmf4Jega6b0.jpg": {
   "slug": "gardena-nam-kitchen",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Vietnamese pho bowl with fresh herbs, typical NAM Kitchen",
-  "at": "2026-11-29T09:30:45.658Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: food/drink close-up, venue not visible (photo rule 3)",
+  "at": "2026-12-01T07:42:29.432Z"
  },
  "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/32568130_84weM_P0aKLS_YG7jI9Fu5d9RF1EfCsZAjDzWgYdj3E.jpg": {
   "slug": "gardena-nam-kitchen",
@@ -25266,9 +25266,9 @@
  },
  "milan-aalis\u0001https://fastly.4sqi.net/img/general/original/1375335126_JSID7Bt3hWLPwEonaPRDK5m39M91RP81mkZ8JzQr1x0.jpg": {
   "slug": "milan-aalis",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Trendy café setting with specialty coffee and pastry",
-  "at": "2026-11-29T09:34:47.970Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: food/drink close-up, venue not visible (photo rule 3)",
+  "at": "2026-12-01T07:42:29.478Z"
  },
  "milan-aespa-synk-compl-xity-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_4.jpg/3840px-250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_4.jpg": {
   "slug": "milan-aespa-synk-compl-xity-world-tour",
@@ -25389,9 +25389,9 @@
  },
  "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_O4e6f7kBe7KhWzHEJi5h2um5GiRTzZNJzF15hAtk7ig.jpg": {
   "slug": "milan-lubna-restaurant-bar",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Fine dining plated dish, modern presentation, trendy Milan r",
-  "at": "2026-11-29T09:34:55.007Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: food/drink close-up, venue not visible (photo rule 3)",
+  "at": "2026-12-01T07:42:29.521Z"
  },
  "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1399762111_oYtda0dunnxXgbZ92LevoQCFnVIA1uI_N9huhA9mJyE.jpg": {
   "slug": "milan-lubna-restaurant-bar",
@@ -37032,9 +37032,9 @@
  },
  "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_ZXcipwLJSF1KvVfuLKm-r1ocAoKOMUBwv2nX55KsQXw.jpg": {
   "slug": "singapore-visitors-cafe",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Café latte art and pastry, typical hidden gem aesthetic",
-  "at": "2026-11-29T09:38:19.060Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: food/drink close-up, venue not visible (photo rule 3)",
+  "at": "2026-12-01T07:42:29.561Z"
  },
  "singapore-visitors-cafe\u0001https://fastly.4sqi.net/img/general/original/5931716_bqw2-OzMFuInF4itj6GrrdadBu7rLHQ-C_Yb5EGMoO0.jpg": {
   "slug": "singapore-visitors-cafe",
@@ -39494,9 +39494,9 @@
  },
  "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_P3Clqdkue6KQMbU5ZQqzW12NsLhToVqkz7i4lNS29sQ.jpg": {
   "slug": "tashkent-jumanji-restaurant",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Restaurant dish plausibly from Tashkent venue",
-  "at": "2026-11-29T09:39:20.058Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: food/drink close-up, venue not visible (photo rule 3)",
+  "at": "2026-12-01T07:42:29.602Z"
  },
  "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/1417286699_fQH3u_Qzh0NCw3hd3ulnPrhGkdaWtE6SpJgzk5wxuYI.jpg": {
   "slug": "tashkent-jumanji-restaurant",

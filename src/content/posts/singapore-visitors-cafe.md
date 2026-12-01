@@ -21,14 +21,7 @@ faq:
   - q: What else is nearby?
     a: Tanjong Pagar Plaza's own hawker centre is right there, and it's an easy walk to Duxton Hill and Ann Siang Road for more cafes and bars.
 aiGenerated: true
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/5931716_ZXcipwLJSF1KvVfuLKm-r1ocAoKOMUBwv2nX55KsQXw.jpg
-  credit: 'Photo: Foursquare user content (Visitors)'
-  license: foursquare
-  source: https://foursquare.com/v/6a1e4bf4fa20c14a43a194eb
-  focus:
-    x: 40
-    'y': 55
+draft: true
 ---
 
 ## Why Visitors Cafe stands out

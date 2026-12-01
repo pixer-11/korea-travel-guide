@@ -21,14 +21,7 @@ faq:
   - q: What time should I go?
     a: Go for an early-evening aperitivo at the bar, or book a later dinner the way locals eat. We haven't been given confirmed opening hours, so check the official schedule before you go.
 aiGenerated: true
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1399762111_O4e6f7kBe7KhWzHEJi5h2um5GiRTzZNJzF15hAtk7ig.jpg
-  credit: 'Photo: Foursquare user content (Lubna)'
-  license: foursquare
-  source: https://foursquare.com/v/679e925e1ca9851b9e6b1c86
-  focus:
-    x: 50
-    'y': 55
+draft: true
 ---
 
 ## Fire as the organising idea

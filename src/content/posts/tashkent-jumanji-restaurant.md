@@ -21,14 +21,7 @@ faq:
   - q: Is Jumanji Restaurant good for a quick meal?
     a: Not really. The immersive jungle setting and sharing-style fusion menu suit a relaxed dinner more than a fast lunch between errands.
 aiGenerated: true
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/1417286699_P3Clqdkue6KQMbU5ZQqzW12NsLhToVqkz7i4lNS29sQ.jpg
-  credit: 'Photo: Foursquare user content (Jumanji)'
-  license: foursquare
-  source: https://foursquare.com/v/4b9a567cf964a52033ad35e3
-  focus:
-    x: 60
-    'y': 50
+draft: true
 ---
 
 Tashkent has no shortage of restaurants chasing a theme, but few commit to one as fully as Jumanji does. Walk in and the jungle motif isn't a wall mural tacked on for photos: bamboo furnishings frame the room, and greenery presses in close enough that sightlines through the dining space are broken up by leaves rather than open air.

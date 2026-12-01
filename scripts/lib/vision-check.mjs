@@ -210,7 +210,12 @@ export async function verifyHeroImage({ url, name, category, region, country, ev
               `it is a painting/illustration/diagram/logo/map, it shows an unrelated subject (an animal, a portrait of a person for a venue article, ` +
               `a vehicle, an unrelated building type), or it obviously contradicts the venue type (e.g. a church for a cafe).\n` +
               `For restaurants/cafes ALSO REJECT: isolated product-style food shots (studio lighting, plain/white background, packshot look) — ` +
-              `the hero should show the actual PLACE (exterior, interior, or a dish clearly photographed inside a real venue setting).\n` +
+              // 12-01: "or a dish clearly photographed inside a real venue setting"
+              // let five plates and cups on a table through as heroes in one night
+              // (pho, latte and cake, steamed buns, a jellied dish, coffee) —
+              // against the owner's rule since 07-28: a food, drink or menu
+              // close-up does not identify a venue. The gallery prompt already said so.
+              `the hero should show the actual PLACE: its exterior, its room, its counter or terrace. A dish, drink or menu close-up — even on a real table — is NOT the place: REJECT it unless the venue itself (its room, signage, terrace or view) fills a clear part of the frame.\n` +
               `ACCEPT if: it plausibly shows this venue or this exact kind of place in this locale. When unsure, REJECT.\n` +
               `A HERO must be REPRESENTATIVE — the view a visitor would recognise this place by. Reject an incidental fragment (one house on a coastal-village page, a doorway, a wall, a parked car, a close-up of an object) even when it was taken at the right address.\n` +
               // These three clauses were on the GALLERY prompt and not on this one,

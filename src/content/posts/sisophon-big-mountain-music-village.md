@@ -34,7 +34,8 @@ faq:
   - q: What is there to see nearby?
     a: Banteay Chhmar temple is about 60 km north. Battambang and Siem Reap's Angkor temples are both within a couple of hours, and Rong Kluea market at Aranyaprathet is just over the Thai border.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: wrong-country
 ---
 
 ## Two days in the dry season
