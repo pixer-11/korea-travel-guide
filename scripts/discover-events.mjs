@@ -45,6 +45,8 @@ import { isOverAtVenue, endsTooSoon, startsTooSoon, todaySentence, leadSentence,
 import { learnVenueZone } from './lib/province-tz.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict } from './lib/event-verify.mjs';
 import { listInText } from './lib/json-list.mjs';
+import { refreshableEntry, isNextEdition, nextEditionTitle, refreshChanges } from './lib/event-refresh.mjs';
+import { editFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
 
 // Place-name tokens for the filename identity audit (a past host city in a
 // file name is WHERE an edition was held, not another act).
@@ -256,7 +258,10 @@ function planDiscovered(item, ctx, log = console.log) {
     : ['restaurant', 'trendy', 'hidden-gem'].includes(item.category) ? item.category : 'trendy';
   const key = `${kind}:${slugify(`${country}-${item.name}`)}`;
   const slug = slugify(`${item.city}-${item.name}`);
-  if (done.has(key) || existing.has(slug)) return null;
+  // A finished yearly edition takes its next one in place (lib/event-refresh).
+  const prior = kind === 'event' ? ctx.refreshable?.get(slug) : null;
+  const refresh = isNextEdition(prior, item);
+  if (!refresh && (done.has(key) || existing.has(slug))) return null;
   if (kind === 'event' && isOverAtVenue(item, country)) {
     log(`    ⏭️  "${item.name}" — already over (${item.endDate || item.startDate}); not writing a new guide`);
     return null;
@@ -295,7 +300,7 @@ function planDiscovered(item, ctx, log = console.log) {
   // variants ("ChinaJoy" vs "ChinaJoy 2026") that pass the exact-slug check above
   // but collapse to the same normalized topic key that validate-content uses.
   const tkey = topicKey(title, item.city);
-  if (existingTopics.has(tkey)) return null;
+  if (!refresh && existingTopics.has(tkey)) return null;
   // Duplicate coverage, decided BEFORE any spend (writer + hero + vision + four
   // translations went to five rephrased twins on 2026-08-20). Same event =
   // same country, overlapping dates, and either the same anchor word, shared
@@ -312,6 +317,8 @@ function planDiscovered(item, ctx, log = console.log) {
     end: isIsoDate(item.endDate) ? item.endDate : '',
     venue: typeof item.venue === 'string' ? item.venue : '',
   }) : null;
+  // Still checked for a refresh: another guide may already cover the NEW
+  // edition. The guide being refreshed is not its twin — its dates are the old ones.
   if (kind === 'event' && eventAnchors) {
     const twin = eventAnchors.find((ev) => isEventTwin(candKey, ev));
     if (twin) {
@@ -330,20 +337,58 @@ function planDiscovered(item, ctx, log = console.log) {
         ? 'Time-sensitive event discovered via web search. Use the given facts and state the date as announced. The page stays online after the event, so every sentence must still be true the day after it ends: say where dates, venue and tickets are published as a FACT ("The organiser publishes the dates and ticket links on its official site"), naming the organiser or ticketing platform when the facts name it, and give practical tips as what attendees usually do ("Fans typically arrive an hour before doors"), never as an instruction to the reader. NEVER write "confirm/check/verify ... before", "book ahead", "arrive early", "closer to the date/event", "will be announced/confirmed", "have not been confirmed yet", "tickets go on sale", "lineup has yet to", or "once released". Do not invent lineup, prices, or times.'
         : 'Recently-opened / trending spot discovered via web search. Use the given facts; describe what it is, where, and why it stands out. Tell readers to confirm hours and reservations before visiting. Do not invent a menu, prices, or exact hours you were not given.',
   };
-  return { country, cat, key, slug, title, tkey, candKey, facts };
+  // A refreshed guide keeps its own title (and URL); only a year in it moves on.
+  const planTitle = refresh ? nextEditionTitle(prior.title, prior.start, item.startDate) : title;
+  return { country, cat, key, slug, title: planTitle, tkey, candKey, facts, refresh };
+}
+
+// The next edition written into the guide it already has (lib/event-refresh).
+// Photos, organiser, offers and URL stay; dates, text and updatedDate change.
+// Translations follow on the next publish (the English source hash moved).
+async function writeRefresh(slug, item, { title, body, quickAnswer, faq, country }) {
+  const file = join(POSTS_DIR, `${slug}.md`);
+  const raw = await readFile(file, 'utf8');
+  const qaClip = clip(String(quickAnswer || '').trim().replace(/\s+/g, ' '));
+  // Same fallback as a new guide: never last year's description on this year's guide.
+  const description = qaClip && /[.!?…](['"”’)\]]*)?$/.test(qaClip) && bracketsBalanced(qaClip) && !endsInAbbreviation(qaClip)
+    ? qaClip
+    : `${item.name} in ${item.city}, ${country}${item.date ? ` — ${item.date}` : ''}. What it is, when and where, and how to plan around it.`;
+  // Ticket page, organiser and performer from this edition's search, by the
+  // same rules a new guide uses (src/lib/eventOffers) — or removed.
+  const organizer = typeof item.organizer === 'string' && item.organizer.trim()
+    ? { name: item.organizer.trim(), ...(typeof item.organizerUrl === 'string' && /^https?:\/\//.test(item.organizerUrl) && { url: item.organizerUrl.trim() }) }
+    : null;
+  const offer = normalizeOffer({ url: item.ticketUrl, free: item.free, currency: item.currency });
+  const performer = normalizePerformer({ name: item.performer, kind: item.performerKind });
+  const today = new Date().toISOString().slice(0, 10);
+  const out = editFrontmatter(raw, refreshChanges({ item, title, quickAnswer, faq: Array.isArray(faq) ? faq : [], description, today, offer, organizer, performer }));
+  const { body: oldBody } = splitFrontmatter(out);
+  const front = out.slice(0, out.length - oldBody.length);
+  const safeBody = String(body).replace(/(^|[^\\])~/g, '$1\\~');
+  const nl = raw.includes('\r\n') ? '\r\n' : '\n';
+  const lead = oldBody.match(/^\s*/)[0] || nl;
+  await writeFile(file, `${front}${lead}${safeBody.trim().replace(/\r?\n/g, nl)}${nl}`, 'utf8');
 }
 
 async function writeDiscovered(item, ctx) {
   const { kind, existing, done, existingTopics, eventAnchors } = ctx;
   const plan = planDiscovered(item, ctx);
   if (!plan) return false;
-  const { country, cat, key, slug, title, tkey, candKey, facts } = plan;
+  const { country, cat, key, slug, title, tkey, candKey, facts, refresh } = plan;
   const args = { title, region: item.city, country, category: cat, facts };
   const pw = ctx.prewritten?.get(slug);
   ctx.prewritten?.delete(slug);
   const pre = pw && pw.prompt === writerRequest(args).messages[0].content ? pw.msg : null;
   const { body, quickAnswer, faq } = await writeArticle({ ...args, pre });
   if (!body || body.length < 300) return false;
+  if (refresh) {
+    await writeRefresh(slug, item, { title, body, quickAnswer, faq, country });
+    existing.add(slug); done.add(key); existingTopics.add(tkey);
+    ctx.refreshable?.delete(slug);
+    if (eventAnchors) eventAnchors.push(candKey);
+    console.log(`    🔁 [event] ${slug} — next edition ${item.startDate}..${item.endDate || item.startDate}, written into the existing guide`);
+    return true;
+  }
 
   // Try the event/venue's own imagery first (a concert's performer photo is fine
   // for the ARTICLE hero) — the destination TILE already excludes events via
@@ -610,10 +655,15 @@ async function main() {
   // ("BIGBANG 20/26" vs "BIGBANG 2026-2027 XX COSMOS"): each was fully built,
   // translated 4x, then held back by the gate that runs the strict rule.
   const eventAnchors = []; // [{country, region, anchor, toks, start, end}]
+  // Finished yearly editions that may take their next one (lib/event-refresh).
+  const refreshable = new Map(); // slug -> { start, end, title }
+  const todayIso = new Date().toISOString().slice(0, 10);
   for (const f of (await readdir(POSTS_DIR)).filter((f) => f.endsWith('.md'))) {
     try {
       const { data } = matter(await readFile(join(POSTS_DIR, f), 'utf8'));
       if (data.category !== 'event' || !data.title) continue;
+      const ref = refreshableEntry(data, todayIso);
+      if (ref) refreshable.set(f.replace(/\.md$/, ''), ref);
       // eventKey reads a Date as a date — String(Date).slice(0, 10) gave
       // "Sat Oct 03" for every unquoted YAML date.
       eventAnchors.push(eventKey({ title: data.title, country: data.country, region: data.region,
@@ -670,7 +720,7 @@ async function main() {
   // the gates in planDiscovered (already over, too soon) judge the real dates,
   // and nothing unverified can be written. DISCOVER_VERIFY=0 is the old path.
   if (process.env.DISCOVER_VERIFY !== '0') {
-    const probe = { countries, existing: new Set(existing), done: new Set(done), existingTopics: new Set(existingTopics), eventAnchors: [...eventAnchors], kind: 'event', regionSpellings: spellings };
+    const probe = { countries, existing: new Set(existing), done: new Set(done), existingTopics: new Set(existingTopics), eventAnchors: [...eventAnchors], kind: 'event', regionSpellings: spellings, refreshable: new Map(refreshable) };
     const asks = [];
     for (const c of active) {
       let n = 0;
@@ -738,6 +788,8 @@ async function main() {
       // The same spelling map as the real pass, or the batch writes for a slug
       // the real pass never asks for and the writer is paid twice (Codex, 11-12).
       regionSpellings: spellings,
+      // A copy: the shadow pass deletes what it plans, the real pass must not see that.
+      refreshable: new Map(refreshable),
     };
     const asks = [];
     for (const c of active) {
@@ -749,6 +801,7 @@ async function main() {
         if (!plan) continue;
         n++;
         shadow.existing.add(plan.slug); shadow.done.add(plan.key); shadow.existingTopics.add(plan.tkey);
+        shadow.refreshable.delete(plan.slug);
         if (plan.candKey) shadow.eventAnchors.push(plan.candKey);
         asks.push({ id: plan.slug, params: writerRequest({ title: plan.title, region: it.city, country: plan.country, category: plan.cat, facts: plan.facts }) });
       }
@@ -758,7 +811,7 @@ async function main() {
   }
 
   for (const c of active) {
-    const ctx = { country: c.name, countries, existing, done, existingTopics, usedImages, eventAnchors, prewritten, regionSpellings: spellings };
+    const ctx = { country: c.name, countries, existing, done, existingTopics, usedImages, eventAnchors, prewritten, regionSpellings: spellings, refreshable };
     let ev = 0, hs = 0;
     for (const item of lists.get(c.name)) {
       if (ev >= EVENTS_PER_COUNTRY) break;
