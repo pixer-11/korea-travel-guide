@@ -46,6 +46,7 @@ import { learnVenueZone } from './lib/province-tz.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict } from './lib/event-verify.mjs';
 import { listInText } from './lib/json-list.mjs';
 import { refreshableEntry, isNextEdition, nextEditionTitle, refreshChanges } from './lib/event-refresh.mjs';
+import { apartSentence, circuitLead, routeCircuits, MAX_CIRCUIT_CANDIDATES, CIRCUIT_VERIFY_SPARE } from './lib/event-circuits.mjs';
 import { editFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
 
 // Place-name tokens for the filename identity audit (a past host city in a
@@ -72,6 +73,9 @@ const EVENTS_PER_COUNTRY = Number(process.env.EVENTS_PER_COUNTRY ?? 4);
 // Candidates verified per country beyond the cap, so one that fails its check
 // can be replaced by the next on the list (lib/event-verify, 12-01).
 const VERIFY_SPARE = 2;
+// Guides one run may add from the circuit lane, over and above the per-country
+// cap (lib/event-circuits). 0 turns the lane and its search off.
+const CIRCUIT_PER_RUN = Number(process.env.CIRCUIT_PER_RUN ?? 8);
 // OFF since 2026-10-06 (owner: halve the Claude bill to ~$400/month). Raised
 // on 2026-09-09 when Bing gave trendy 0.57 clicks per page against events
 // 0.42; a month later, over every published post, it is event 0.68 against
@@ -88,11 +92,13 @@ const HOTSPOTS_PER_COUNTRY = Number(process.env.HOTSPOTS_PER_COUNTRY ?? 0);
 // model allows it (Opus 5.5 / Fable cannot turn it off, so they get headroom
 // instead), and a reply that is still cut is retried once with twice the room.
 const CAN_DISABLE_THINKING = !/opus-5-5|fable-5|mythos-5/.test(MODEL);
-const searchParams = (prompt, maxTokens) => ({
+// The circuit search covers eleven circuits in one ask, so it gets more searches
+// than a country's list (lib/event-circuits).
+const searchParams = (prompt, maxTokens, maxUses = 4) => ({
   model: MODEL,
   max_tokens: maxTokens,
   ...(CAN_DISABLE_THINKING ? { thinking: { type: 'disabled' } } : {}),
-  tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 4 }],
+  tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: maxUses }],
   messages: [{ role: 'user', content: prompt }],
 });
 // One targeted search per candidate (lib/event-verify). Three searches is
@@ -107,12 +113,12 @@ const verifyParams = (item, country) => ({
 const listIn = (text) => listInText(text);
 
 // `pre`: the reply to searchParams(prompt, maxTokens) a batch already fetched.
-async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null) {
+async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null, { limit = MAX_CANDIDATES, maxUses = 4 } = {}) {
   let msg;
   try {
     // 1600 → 4000 (09-24, eight ~15-field items) → 12000 (10-05): a ceiling,
     // not a spend — only the tokens written are billed.
-    msg = pre || await client.messages.create(searchParams(prompt, maxTokens));
+    msg = pre || await client.messages.create(searchParams(prompt, maxTokens, maxUses));
   } catch (e) {
     // Thrown on, not swallowed: an API failure returned [] here, so with every
     // search down (529s) each country read "0 found", the run's failure guard
@@ -127,7 +133,7 @@ async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null
   // the run log is a column of "already covered; skipping". A longer list is
   // free candidates, and the write path still gates every one of them.
   const arr = listIn(text);
-  if (arr) return arr.slice(0, MAX_CANDIDATES);
+  if (arr) return arr.slice(0, limit);
   // A cut or unparseable reply is NOT "no events". It used to return [] here,
   // so attempt() counted a success and the run ended green with half the
   // countries silently skipped. Retry once with more room, then fail loudly.
@@ -135,7 +141,7 @@ async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null
   // What the parser could not read, so the next miss can be diagnosed from the log.
   console.log(`     head: ${JSON.stringify(text.slice(0, 240))}`);
   console.log(`     tail: ${JSON.stringify(text.slice(-240))}`);
-  if (!retried) return searchJson(prompt, maxTokens * 2, true);
+  if (!retried) return searchJson(prompt, maxTokens * 2, true, null, { limit, maxUses });
   throw new Error(`search reply unusable twice (${msg.stop_reason}, ${text.length} chars)`);
 }
 
@@ -146,8 +152,14 @@ async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null
 // them by hand).
 const PLACE_FIELDS = `"province":"the state / province / first-level region the city is in, in English","timeZone":"the city's IANA time zone, e.g. America/Chicago",`;
 
-const discoverEvents = (country, pre = null) => searchJson(eventsPrompt(country), 12000, false, pre);
-const eventsPrompt = (country) => (
+const discoverEvents = (country, activeNames, pre = null) => searchJson(eventsPrompt(country, activeNames), 12000, false, pre);
+const CIRCUIT_SEARCHES = 8;
+const circuitsPrompt = (activeNames) => circuitLead(activeNames) +
+  `Each must START within the next ~12 weeks. ` +
+  eventRules(MAX_CIRCUIT_CANDIDATES, `"country":"the country it is held in, exactly as in the list above",`);
+const discoverCircuits = (activeNames, pre = null) =>
+  searchJson(circuitsPrompt(activeNames), 12000, false, pre, { limit: MAX_CIRCUIT_CANDIDATES, maxUses: CIRCUIT_SEARCHES });
+const eventsPrompt = (country, activeNames = []) => (
     `Search the web for NOTABLE, currently-UPCOMING events in ${country} over the next ~12 weeks that would draw international visitors: ` +
     // Famous-only was the wrong filter, and the file already knew it: the CTR
     // note above records events at position 24 with 1.15% CTR against generic
@@ -163,6 +175,15 @@ const eventsPrompt = (country) => (
     // Shanghai Masters, BIGBANG in Hanoi, snooker in Xi'an. Lean the pick
     // toward events with a big East Asian following; the count is unchanged.
     `Give priority to events that draw fans from China, Japan, Korea, Taiwan and Hong Kong: tours by Asian pop acts (K-pop, J-pop, Mandopop/C-pop), and international sports with a large East Asian following (tennis, snooker, Formula 1, MotoGP, badminton, table tennis, chess, esports, big-city marathons). ` +
+    // China's list came back as Hong Kong and Macau dates (lib/event-circuits).
+    apartSentence(country, activeNames) +
+    eventRules(MAX_CANDIDATES)
+  );
+
+// What every event search asks for, after its own opening: real dates, the
+// searched-for name, and the item shape. `extraField` is one more JSON field
+// (the circuit lane's "country").
+const eventRules = (count, extraField = '') => (
     `Only REAL, CONFIRMED, upcoming events with a known date and city. ` +
     // The search had no clock. Of 581 candidates logged over four runs, 132 had
     // already ended, over a third of those by three months or more (Australia on
@@ -176,8 +197,8 @@ const eventsPrompt = (country) => (
     `"name" must be the name people actually SEARCH for: include the widely-used short form or act name when one exists (e.g. "F4 (Meteor Garden) Reunion World Tour", not only the official branding "F✦FOREVER 1st World Tour"). ` +
     // MAX_CANDIDATES, not a literal: the slice was raised to 8 on 2026-09-09 but
     // this sentence still said 4, so the model never sent more than 4 (09-24).
-    `Respond with ONLY a JSON array (no prose, no code fence) of up to ${MAX_CANDIDATES} items: ` +
-    `[{"name":"...","city":"...",${PLACE_FIELDS}"date":"human-readable e.g. August 1-9, 2026","startDate":"YYYY-MM-DD","endDate":"YYYY-MM-DD (same as startDate if one day; last day if multi-day)","category":"event","recurring":true,"organizer":"official organizing body, or null","organizerUrl":"its official site, or null","venue":"the named venue where it takes place (stadium, arena, circuit, park, hall) as the sources name it, or null","ticketUrl":"the official ticket or registration page on the event's own site, or null","free":true or false or null,"currency":"ISO 4217 code of the country's currency when free is true, else null","performer":"the named act when the event IS that act performing, else null","performerKind":"person or group, else null","summary":"1-2 factual sentences: what, where, when"}]. ` +
+    `Respond with ONLY a JSON array (no prose, no code fence) of up to ${count} items: ` +
+    `[{"name":"...","city":"...",${extraField}${PLACE_FIELDS}"date":"human-readable e.g. August 1-9, 2026","startDate":"YYYY-MM-DD","endDate":"YYYY-MM-DD (same as startDate if one day; last day if multi-day)","category":"event","recurring":true,"organizer":"official organizing body, or null","organizerUrl":"its official site, or null","venue":"the named venue where it takes place (stadium, arena, circuit, park, hall) as the sources name it, or null","ticketUrl":"the official ticket or registration page on the event's own site, or null","free":true or false or null,"currency":"ISO 4217 code of the country's currency when free is true, else null","performer":"the named act when the event IS that act performing, else null","performerKind":"person or group, else null","summary":"1-2 factual sentences: what, where, when"}]. ` +
     `startDate/endDate MUST be valid ISO dates; omit them only if the exact date is genuinely unknown. ` +
     // Recurrence decides whether the page stays indexed once the date passes
     // and whether it advertises a yearly cadence in schema. It used to be
@@ -326,15 +347,33 @@ function planDiscovered(item, ctx, log = console.log) {
       return null;
     }
   }
+  // What the search (and, since 12-01, the verification) established about an
+  // event, handed to the writer. The guidance below already said "name the
+  // organiser or ticketing platform when the facts name it" — but the facts
+  // never held them: they went to the frontmatter only. The China Open guide
+  // carried eventOffers chinaopen.com and still told Chinese readers, whose top
+  // query was 中国网球公开赛门票, that tickets come from "the official ticketing
+  // partner"; the snooker and table-tennis guides never named their hall
+  // (agent review of three /zh/ tournament guides, 12-01).
+  const str = (v, max = 160) => (typeof v === 'string' && v.trim() && v.trim().toLowerCase() !== 'null' ? v.trim().slice(0, max) : undefined);
+  const url = (v) => (/^https?:\/\/\S+$/.test(String(v || '').trim()) ? String(v).trim() : undefined);
+  const eventFacts = kind === 'event' ? {
+    venue: str(item.venue, 120),
+    organizer: str(item.organizer),
+    officialSite: url(item.organizerUrl),
+    officialTicketPage: url(item.ticketUrl),
+    performer: str(item.performer),
+  } : {};
   const facts = {
     name: item.name, city: item.city, date: item.date, country, summary: item.summary,
+    ...Object.fromEntries(Object.entries(eventFacts).filter(([, v]) => v !== undefined)),
     guidance:
       kind === 'event'
         // 2026-10-06: this used to ask for the standing instruction "Confirm
         // timing and tickets on the official site" — the sentence the
         // ended-event ADVICE check flags, so 162 of 166 upcoming guides were
         // due a rewrite the day they ended. Say where the facts live, as a fact.
-        ? 'Time-sensitive event discovered via web search. Use the given facts and state the date as announced. The page stays online after the event, so every sentence must still be true the day after it ends: say where dates, venue and tickets are published as a FACT ("The organiser publishes the dates and ticket links on its official site"), naming the organiser or ticketing platform when the facts name it, and give practical tips as what attendees usually do ("Fans typically arrive an hour before doors"), never as an instruction to the reader. NEVER write "confirm/check/verify ... before", "book ahead", "arrive early", "closer to the date/event", "will be announced/confirmed", "have not been confirmed yet", "tickets go on sale", "lineup has yet to", or "once released". Do not invent lineup, prices, or times.'
+        ? 'Time-sensitive event discovered via web search. Use the given facts and state the date as announced. The page stays online after the event, so every sentence must still be true the day after it ends: say where dates, venue and tickets are published as a FACT ("The organiser publishes the dates and ticket links on its official site"), naming the organiser or ticketing platform when the facts name it — when facts.venue is given, name that venue in the venue section; when facts.officialTicketPage or facts.officialSite is given, say tickets and the schedule are published there, naming the site by its domain (e.g. "chinaopen.com"), never a price — and give practical tips as what attendees usually do ("Fans typically arrive an hour before doors"), never as an instruction to the reader. NEVER write "confirm/check/verify ... before", "book ahead", "arrive early", "closer to the date/event", "will be announced/confirmed", "have not been confirmed yet", "tickets go on sale", "lineup has yet to", or "once released". Do not invent lineup, prices, or times.'
         : 'Recently-opened / trending spot discovered via web search. Use the given facts; describe what it is, where, and why it stands out. Tell readers to confirm hours and reservations before visiting. Do not invent a menu, prices, or exact hours you were not given.',
   };
   // A refreshed guide keeps its own title (and URL); only a year in it moves on.
@@ -702,16 +741,39 @@ async function main() {
   const useBatch = process.env.DISCOVER_BATCH !== '0';
   const waitMin = () => (useBatch ? batchWaitMin(Number(process.env.DISCOVER_BATCH_WAIT_MIN || 25)) : 0);
   let wait = waitMin();
+  const activeNames = active.map((c) => c.name);
+  // The circuit lane searches across every active country, so a single-country
+  // run (COUNTRY=...) leaves it out.
+  const circuitsOn = CIRCUIT_PER_RUN > 0 && !only;
+  const CIRCUIT_ID = '~circuits'; // no country is spelled this way
   const searched = wait
-    ? await runBatch(client, active.map((c) => ({ id: c.name, params: searchParams(eventsPrompt(c.name), 12000) })), { waitMin: wait })
+    ? await runBatch(client, [
+      ...active.map((c) => ({ id: c.name, params: searchParams(eventsPrompt(c.name, activeNames), 12000) })),
+      ...(circuitsOn ? [{ id: CIRCUIT_ID, params: searchParams(circuitsPrompt(activeNames), 12000, CIRCUIT_SEARCHES) }] : []),
+    ], { waitMin: wait })
     : new Map();
   // Every country's list first (a batched reply, else a direct search), then
   // the guides each list would get, picked by the same checks writeDiscovered
   // applies — on copies, so the real run below still decides everything.
   const lists = new Map();
   for (const c of active) {
-    lists.set(c.name, await attempt(`${c.name} event discovery`, () => discoverEvents(c.name, searched.get(c.name) ?? null), []));
+    lists.set(c.name, await attempt(`${c.name} event discovery`, () => discoverEvents(c.name, activeNames, searched.get(c.name) ?? null), []));
   }
+  if (circuitsOn) {
+    const found = await attempt('circuit discovery', () => discoverCircuits(activeNames, searched.get(CIRCUIT_ID) ?? null), []);
+    const routed = routeCircuits(found, lists, console.log);
+    console.log(`CIRCUIT_SUMMARY found=${found.length} routed=${routed}`);
+  }
+  // Circuit finds are counted apart from the per-country cap, across the run;
+  // one counter per pass (verify, shadow, real), each starting from zero. A
+  // circuit find with no circuit room left competes for its country's own
+  // slots, like any find of that country — or a tournament the country's list
+  // also found would be lost to the circuit cap (review, 12-01).
+  // slot() → 'circuit' | 'country' | null; take() spends it.
+  const circuitTaken = { verify: 0, shadow: 0, real: 0 };
+  const slot = (item, used, cap, pass, circuitCap = CIRCUIT_PER_RUN) =>
+    item?.circuit === true && circuitTaken[pass] < circuitCap ? 'circuit' : used < cap ? 'country' : null;
+  const take = (s, pass) => { if (s === 'circuit') { circuitTaken[pass]++; return 0; } return 1; };
   // Each candidate checked on its own before a word is written (lib/event-verify,
   // 12-01: 5 of 22 sampled event guides had the wrong date, venue or country).
   // Only candidates the plan would take are asked, at most EVENTS_PER_COUNTRY +
@@ -725,10 +787,15 @@ async function main() {
     for (const c of active) {
       let n = 0;
       for (const item of lists.get(c.name)) {
-        if (n >= EVENTS_PER_COUNTRY + VERIFY_SPARE) break;
+        const s = slot(item, n, EVENTS_PER_COUNTRY + VERIFY_SPARE, 'verify', CIRCUIT_PER_RUN + CIRCUIT_VERIFY_SPARE);
+        if (!s) continue;
         const plan = planDiscovered({ ...item }, { ...probe, country: c.name }, () => {});
         if (!plan) continue;
-        n++;
+        // The probe is not updated with what it plans: a tournament found by
+        // both lanes is asked about twice (a few cents), so when one copy's
+        // verdict is unreadable or the circuit cap runs out, the other copy is
+        // still there to be written (review, 12-01).
+        n += take(s, 'verify');
         // The position is the id: a slug-built id was cut at 80 characters, so
         // two long names ("… Night 1" / "… Night 2") shared one reply (review, 12-01).
         asks.push({ id: `v${asks.length}`, country: c.name, planCountry: plan.country, item, params: verifyParams(item, plan.country) });
@@ -795,11 +862,12 @@ async function main() {
     for (const c of active) {
       let n = 0;
       for (const item of lists.get(c.name)) {
-        if (n >= EVENTS_PER_COUNTRY) break;
+        const s = slot(item, n, EVENTS_PER_COUNTRY, 'shadow');
+        if (!s) continue;
         const it = { ...item };
         const plan = planDiscovered(it, { ...shadow, country: c.name }, () => {});
         if (!plan) continue;
-        n++;
+        n += take(s, 'shadow');
         shadow.existing.add(plan.slug); shadow.done.add(plan.key); shadow.existingTopics.add(plan.tkey);
         shadow.refreshable.delete(plan.slug);
         if (plan.candKey) shadow.eventAnchors.push(plan.candKey);
@@ -813,16 +881,21 @@ async function main() {
   for (const c of active) {
     const ctx = { country: c.name, countries, existing, done, existingTopics, usedImages, eventAnchors, prewritten, regionSpellings: spellings, refreshable };
     let ev = 0, hs = 0;
+    let fromCircuit = 0;
     for (const item of lists.get(c.name)) {
-      if (ev >= EVENTS_PER_COUNTRY) break;
-      if (await attempt(`${c.name} event "${item?.name ?? '?'}"`, () => writeDiscovered(item, { ...ctx, kind: 'event' }), false)) { ev++; total++; }
+      const s = slot(item, ev, EVENTS_PER_COUNTRY, 'real');
+      if (!s) continue;
+      if (await attempt(`${c.name} event "${item?.name ?? '?'}"`, () => writeDiscovered(item, { ...ctx, kind: 'event' }), false)) {
+        if (take(s, 'real')) ev++; else fromCircuit++;
+        total++;
+      }
     }
     const hotspots = HOTSPOTS_PER_COUNTRY > 0 ? await attempt(`${c.name} hotspot discovery`, () => discoverHotspots(c.name), []) : [];
     for (const item of hotspots) {
       if (hs >= HOTSPOTS_PER_COUNTRY) break;
       if (await attempt(`${c.name} hotspot "${item?.name ?? '?'}"`, () => writeDiscovered(item, { ...ctx, kind: 'hotspot' }), false)) { hs++; total++; }
     }
-    console.log(`  ${c.flag} ${c.name}: ${ev} event(s), ${hs} hotspot(s)`);
+    console.log(`  ${c.flag} ${c.name}: ${ev} event(s)${fromCircuit ? ` + ${fromCircuit} from the circuit lane` : ''}, ${hs} hotspot(s)`);
   }
 
   await writeFile(PUBLISHED_FILE, JSON.stringify({ done: [...done] }, null, 2) + '\n', 'utf8');

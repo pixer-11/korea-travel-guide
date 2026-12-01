@@ -113,7 +113,9 @@ test('the event search prompt carries that line and the gates stay behind it', (
   const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'utf8');
   const prompt = src.slice(src.indexOf('const eventsPrompt ='), src.indexOf('const discoverHotspots ='));
   assert.ok(prompt.includes('todaySentence()'), 'the prompt no longer says what day it is');
-  assert.ok(src.includes("name: 'web_search', max_uses: 4"), 'the date line must not change how much a search may spend');
+  // A country search still spends four; only the circuit lane asks for more (12-01).
+  assert.ok(src.includes('const searchParams = (prompt, maxTokens, maxUses = 4) =>') && src.includes("name: 'web_search', max_uses: maxUses"), 'the date line must not change how much a search may spend');
+  assert.ok(src.includes('searchParams(eventsPrompt(c.name, activeNames), 12000) })'), 'the country search uses the default');
 });
 
 // 12-01: a guide written under two weeks out is found after the event.

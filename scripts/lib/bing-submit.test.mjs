@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
-import { bingSubmitPool, pickBingSubmissions, getSubmissionQuota, submitUrlBatch, loadPostsForBing, MAX_PER_RUN, SITE } from './bing-submit.mjs';
+import { bingSubmitPool, bingSubmitLanes, pickBingSubmissions, getSubmissionQuota, submitUrlBatch, loadPostsForBing, MAX_PER_RUN, SITE } from './bing-submit.mjs';
 
 const posts = [
   { slug: 'ev-soon', category: 'event', pubDate: '2026-09-20', eventStartDate: '2026-10-15', langs: ['en', 'ja', 'ko'] },
@@ -29,6 +29,41 @@ test('pick: bounded by quota and MAX_PER_RUN, zero quota means nothing, rotates 
   const d2 = pickBingSubmissions(many, '2026-10-11', 1000);
   assert.equal(d1.length, MAX_PER_RUN);
   assert.equal(new Set([...d1, ...d2]).size, 2 * MAX_PER_RUN);
+});
+
+test('lanes (12-01): a fresh guide and the events starting soon are sent every day, not once in 167', () => {
+  const places = Array.from({ length: 4000 }, (_, i) => ({ slug: `pl${i}`, category: 'attraction', pubDate: '2026-08-01', eventStartDate: '', langs: ['en', 'ja', 'zh', 'es', 'ko'] }));
+  const events = Array.from({ length: 30 }, (_, i) => ({ slug: `ev${i}`, category: 'event', pubDate: '2026-11-01', eventStartDate: '2027-01-10', langs: ['en', 'ja', 'zh', 'es', 'ko'] }));
+  const fresh = { slug: 'new-one', category: 'event', pubDate: '2026-11-30', eventStartDate: '2027-01-20', langs: ['en', 'ja', 'zh', 'es', 'ko'] };
+  const all = [...places, ...events, fresh];
+  const day = pickBingSubmissions(all, '2026-12-01', 100);
+  assert.equal(day.length, 100);
+  assert.equal(new Set(day).size, 100, 'no URL twice in a day');
+  // the fresh guide, its languages together, Chinese first; Korean waits for the general lane
+  assert.deepEqual(day.slice(0, 4), ['zh', 'ja', 'en', 'es'].map((l) => `${SITE}${l === 'en' ? '' : l + '/'}posts/new-one/`));
+  // the soon events take the next share in Chinese and Japanese only, both every day
+  const ev = day.filter((u) => /\/posts\/ev\d+\/$/.test(u));
+  assert.ok(ev.length >= 36, `events got ${ev.length}`);
+  assert.ok(ev.every((u) => /\/(zh|ja)\//.test(u)));
+  for (let d = 1; d <= 28; d++) {
+    const any = pickBingSubmissions(all, `2026-12-${String(d).padStart(2, '0')}`, 100);
+    assert.ok(any.some((u) => /\/zh\/posts\/ev/.test(u)) && any.some((u) => /\/ja\/posts\/ev/.test(u)), `day ${d} sends both`);
+  }
+  // over ten days every soon event goes out in Chinese at least once
+  const tenDays = new Set();
+  for (let d = 1; d <= 10; d++) for (const u of pickBingSubmissions(all, `2026-12-${String(d).padStart(2, '0')}`, 100)) tenDays.add(u);
+  for (let i = 0; i < 30; i++) assert.ok(tenDays.has(`${SITE}zh/posts/ev${i}/`), `ev${i} zh`);
+  // the old pool still gets its share
+  assert.ok(day.some((u) => /\/posts\/pl\d+\/$/.test(u)));
+});
+
+test('lanes: an ended event and a draft-free past are not resent; lanes pass unused room down', () => {
+  const ended = { slug: 'ended', category: 'event', pubDate: '2026-11-30', eventStartDate: '2026-11-29', langs: ['en', 'zh'] };
+  const lanes = bingSubmitLanes([ended, ...posts], '2026-12-01');
+  assert.ok(![...lanes.fresh, ...lanes.events, ...lanes.general].some((u) => u.includes('/ended/')));
+  // only places, quota 100, pool smaller: everything once
+  const small = pickBingSubmissions(posts, '2026-10-10', 100);
+  assert.equal(small.length, new Set(bingSubmitPool(posts, '2026-10-10')).size);
 });
 
 test('quota and batch calls use Bing\'s shapes', async () => {

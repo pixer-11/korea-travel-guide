@@ -73,15 +73,77 @@ export function bingSubmitPool(posts, today) {
   return tiers;
 }
 
-/** Today's slice: `quota` URLs, rotating by day from the anchor. */
+// ── Lanes (12-01) ─────────────────────────────────────────────
+// One rotation over the whole pool made the order above decorative: 100 a
+// day through 16,720 URLs reaches the front — the events starting soon —
+// once every 167 days. On 12-01 the day's 100 were place guides published in
+// August, while 463 events starting within 60 days waited. So the day is cut
+// into lanes, each rotating on its own:
+//   1. guides published in the last FRESH_DAYS days, every language, Chinese
+//      first — a guide is fetched the week it appears, not by luck;
+//   2. events starting within EVENT_HORIZON_DAYS, in Chinese, Japanese,
+//      English and Spanish — the languages that click on Bing (08-28..11-27,
+//      event guides: zh 1,097 clicks, ja 648, en 327; China-hosted tournament
+//      guides earned 270 of their 375 in Chinese);
+//   3. the rest of the pool, as before.
+// A lane that has fewer URLs than its share passes the rest down.
+// Each post's languages stay together (zh, ja, … for one guide, then the
+// next): ordered language by language, a day's window landed wholly inside
+// Spanish and Korean and sent no Chinese at all (simulated 12-01). Korean is
+// left to the general lane — 47 of ~2,800 Bing clicks.
+export const FRESH_DAYS = 4;
+export const FRESH_SHARE = 50;
+export const GENERAL_SHARE = 10;
+export const FRESH_LANGS = ['zh', 'ja', 'en', 'es'];
+// zh + ja are 63% of all Bing clicks and nearly all of the event clicks; at
+// ~40 a day the lane cycles in about three weeks, two or three times inside
+// an event's 60-day horizon. en/es of an event go out in the fresh lane.
+export const EVENT_LANGS = ['zh', 'ja'];
+
+const dayIndexOf = (today) => Math.floor((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${ROTATION_ANCHOR}T00:00:00Z`)) / 86400e3);
+
+/** `n` items of `list`, a window that moves by `n` each day. */
+function rotate(list, n, dayIndex) {
+  if (!list.length || n <= 0) return [];
+  const k = Math.min(n, list.length);
+  const start = ((dayIndex * k) % list.length + list.length) % list.length;
+  return Array.from({ length: k }, (_, i) => list[(start + i) % list.length]);
+}
+
+/** The three lanes for a day, each an ordered list of URLs. Pure. */
+export function bingSubmitLanes(posts, today) {
+  const horizon = addDays(today, EVENT_HORIZON_DAYS);
+  const freshFrom = addDays(today, -FRESH_DAYS);
+  const isOverEvent = (p) => p.category === 'event' && p.eventStartDate && p.eventStartDate < today;
+  const live = posts.filter((p) => !isOverEvent(p));
+  const fresh = live.filter((p) => p.pubDate && p.pubDate >= freshFrom && p.pubDate <= today)
+    .sort((a, b) => b.pubDate.localeCompare(a.pubDate) || a.slug.localeCompare(b.slug));
+  const soon = live.filter((p) => p.category === 'event' && p.eventStartDate && p.eventStartDate >= today && p.eventStartDate <= horizon)
+    .sort((a, b) => a.eventStartDate.localeCompare(b.eventStartDate) || a.slug.localeCompare(b.slug));
+  const byLang = (list, langs) => list.flatMap((p) => langs.filter((l) => p.langs.includes(l)).map((l) => postUrl(p.slug, l)));
+  return {
+    fresh: byLang(fresh, FRESH_LANGS),
+    events: byLang(soon, EVENT_LANGS),
+    general: bingSubmitPool(posts, today),
+  };
+}
+
+/** Today's `quota` URLs: fresh guides, then soon events, then the rest, each lane rotating by day. */
 export function pickBingSubmissions(posts, today, quota) {
-  const pool = bingSubmitPool(posts, today);
-  const n = Math.min(Math.max(0, quota | 0), MAX_PER_RUN, pool.length);
-  if (!n) return [];
-  const dayIndex = Math.floor((Date.parse(`${today}T00:00:00Z`) - Date.parse(`${ROTATION_ANCHOR}T00:00:00Z`)) / 86400e3);
-  const start = ((dayIndex * MAX_PER_RUN) % pool.length + pool.length) % pool.length;
-  const out = [];
-  for (let i = 0; i < n; i++) out.push(pool[(start + i) % pool.length]);
+  const total = Math.min(Math.max(0, quota | 0), MAX_PER_RUN);
+  if (!total) return [];
+  const lanes = bingSubmitLanes(posts, today);
+  const dayIndex = dayIndexOf(today);
+  const out = [], seen = new Set();
+  const takeFrom = (list, n) => {
+    const fresh = list.filter((u) => !seen.has(u));
+    for (const u of rotate(fresh, n, dayIndex)) { seen.add(u); out.push(u); }
+  };
+  takeFrom(lanes.fresh, Math.min(FRESH_SHARE, total));
+  takeFrom(lanes.events, total - out.length - Math.min(GENERAL_SHARE, total - out.length));
+  takeFrom(lanes.general, total - out.length);
+  // Small pools: whatever room is left goes back to the event lane.
+  if (out.length < total) takeFrom(lanes.events, total - out.length);
   return out;
 }
 
