@@ -199,7 +199,35 @@ export function thinMonthPageSlugs() {
   return out;
 }
 
+// A city hub whose every live guide is an ended one-off is a page of links to
+// noindexed pages (12-01: 5 of 20 sampled such hubs, e.g. Ahmedabad, Dallas,
+// Newark, Arlington). It stays built — those guides link to it — but it is
+// not submitted, and RegionHub.astro marks the same hubs noindex with the same
+// rule (every live post isNoindexedPost), so the sitemap and the page agree.
+/** @param {Set<string>} noindexPosts */
+function noindexHubs(noindexPosts) {
+  const tally = new Map(); // region -> [live, noindexed]
+  try {
+    const dir = join(__dirname, 'src/content/posts');
+    for (const f of readdirSync(dir)) {
+      if (!f.endsWith('.md')) continue;
+      const raw = readFileSync(join(dir, f), 'utf8');
+      const fm = raw.slice(4, raw.indexOf(String.fromCharCode(10) + '---', 3)).split(String.fromCharCode(10));
+      /** @param {string} k */
+      const val = (k) => { const l = fm.find((x) => x.startsWith(k + ':')); return l ? l.slice(k.length + 1).trim().replace(/^["']|["']$/g, '') : ''; };
+      if (val('draft') === 'true') continue;
+      const region = val('region');
+      if (!region) continue;
+      const t = tally.get(region) || [0, 0];
+      t[0]++;
+      if (noindexPosts.has('/posts/' + f.replace(/.md$/, ''))) t[1]++;
+      tally.set(region, t);
+    }
+  } catch { /* partial checkout */ }
+  return new Set([...tally].filter(([, [live, off]]) => live > 0 && live === off).map(([r]) => '/regions/' + regionSlug(r) + '/'));
+}
 const NOINDEX_SLUGS = new Set([...noindexSlugs(), ...thinMonthPageSlugs()]);
+const NOINDEX_HUBS = noindexHubs(NOINDEX_SLUGS);
 
 const LASTMOD = contentLastmod();
 
@@ -836,7 +864,8 @@ export default defineConfig({
         !page.includes('/ignore-me') &&
         !page.includes('/pinterest-callback') &&
         !Object.keys(REGION_ALIAS).some((a) => page.includes(`/regions/${a}/`)) &&
-        ![...NOINDEX_SLUGS].some((slug) => page.includes(slug + '/') || page.endsWith(slug)),
+        ![...NOINDEX_SLUGS].some((slug) => page.includes(slug + '/') || page.endsWith(slug)) &&
+        ![...NOINDEX_HUBS].some((hub) => page.endsWith(hub)),
       // Advertise per-page freshness. AI search + Google use <lastmod> to decide
       // what to re-crawl and cite; on a daily-rebuilt automated site this is a
       // cheap, honest ranking/citation lever.

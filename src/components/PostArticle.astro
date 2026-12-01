@@ -595,7 +595,12 @@ if (faq.length) {
 
 // Event schema for event posts with a known date — lets Google/AI surface it as a
 // dated event (the whole reason the events hub can win "upcoming …" queries).
-if (d.category === 'event' && d.eventStartDate) {
+// Only while the edition is ahead or running. A recurring guide stays indexed
+// after its date (on purpose), and it used to keep declaring the finished
+// edition as an Event with eventStatus EventScheduled — a past date marked
+// "scheduled" on ~345 guides × 5 languages (12-01). Search shows no card for a
+// past event anyway; the ended box on the page carries the dates for readers.
+if (d.category === 'event' && d.eventStartDate && !isEventPast(d)) {
   const isoDay = (x: string | Date) => new Date(x).toISOString().slice(0, 10);
   // A photoless event (31 of 549 on 2026-10-21) had no image at all, and GSC
   // mailed "'image' 입력란이 누락되었습니다". The answer is a real photograph of
@@ -826,7 +831,10 @@ const saveExtra = tripExtra(post);
       {/* The AI/data disclosure, collapsed, beside the byline it qualifies. */}
       <details class="disclosure-details">
         <summary>{t('post.disclosureTitle')}</summary>
-        <p>{t('post.disclosureBody')} <a href={localizePath('/about', lang)}>{t('post.editorialPolicy')}</a></p>
+        {/* An event's facts come from the organiser and the press, not Google
+            Places (12-01: every event guide said "hours, ratings and location
+            come from Google Places"). */}
+        <p>{t(isEvent ? 'post.disclosureBodyEvent' : 'post.disclosureBody')} <a href={localizePath('/about', lang)}>{t('post.editorialPolicy')}</a></p>
       </details>
       {/* Photoless posts still need a reachable save — the hero overlay below
           (the primary placement) only exists when there is a hero. */}

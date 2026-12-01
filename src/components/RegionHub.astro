@@ -20,7 +20,7 @@ import { buildRoundups } from '../lib/roundups.mjs';
 import { pickOgPhoto, heroWidth } from '../lib/ogPhoto.mjs';
 import { cityHeroForDay, anyEventHero } from '../lib/dest-hub.mjs';
 import regionCovers from '../../data/region-covers.json';
-import { buildToday } from '../lib/eventStatus';
+import { buildToday, isNoindexedPost } from '../lib/eventStatus';
 import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
 import { shortPlaceLabel } from '../lib/placeLabel.mjs';
 import ogMirror from '../../data/og-mirror.json';
@@ -38,6 +38,10 @@ interface Props {
   lang: Lang;
 }
 const { region, posts, lang } = Astro.props;
+// Every live guide here an ended one-off: a page of links to noindexed pages.
+// Kept for the guides that link to it, not offered to search — the same rule
+// astro.config.mjs noindexHubs() applies to the sitemap (12-01).
+const hubNoindex = posts.length > 0 && posts.every((p: any) => isNoindexedPost(p.data));
 const t = useTranslations(lang);
 
 // The region's country (from its posts) — so fallbacks read "…, Japan" not "…, Korea".
@@ -240,7 +244,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
 
 ---
 
-<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} jsonLd={jsonLd} localized={true}>
+<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} jsonLd={jsonLd} localized={true} noindex={hubNoindex}>
   <section class:list={['page-hero', 'rh-hero', { 'page-hero--photo': heroSrc, 'rh-hero--photo': heroSrc }]}>
     {heroSrc && (
       <img
