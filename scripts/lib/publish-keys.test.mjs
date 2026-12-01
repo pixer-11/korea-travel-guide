@@ -118,3 +118,18 @@ test('명소 글의 대표사진 대체 경로는 포스퀘어에 명소 표시�
   assert.ok(call, 'generate.mjs 에서 venuePhotoCandidates 호출을 못 찾았다 — 검사가 눈을 감았다');
   assert.match(call[0], /landmark:\s*isLandmarkPost\(/);
 });
+
+// 12-01: backfill.yml CALLS publish.yml every evening, so a Monday-only step
+// ran twice each Monday (UTC). The weekly translation audit must run on the
+// publish workflow's own pass only — guarded by the caller's name.
+test('weekly translation audit runs only when publish.yml is the caller', () => {
+  const wf = yaml.load(fs.readFileSync('.github/workflows/publish.yml', 'utf8'));
+  const steps = Object.values(wf.jobs).flatMap((j) => j.steps || []);
+  const step = steps.find((s) => /Translation quality catch-up/.test(s.name || ''));
+  assert.ok(step, 'step not found');
+  assert.equal(step.env?.RUN_WORKFLOW, '${{ github.workflow }}');
+  const guard = step.run.match(/if \[ "\$RUN_WORKFLOW" != "([^"]+)" \]; then\s+echo[^\n]*\n\s+exit 0/);
+  assert.ok(guard, 'caller guard missing');
+  assert.equal(guard[1], wf.name, 'guard must name publish.yml exactly');
+  assert.ok(step.run.indexOf(guard[0]) < step.run.indexOf('audit-translation-quality.mjs'), 'guard must come before the audit');
+});

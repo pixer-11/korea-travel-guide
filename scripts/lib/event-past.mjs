@@ -63,3 +63,30 @@ export function endsTooSoon(item, country, now = new Date()) {
   const today = todayAtVenue(country, item?.city, now) ?? shiftDay(now.toISOString().slice(0, 10), -1);
   return last <= shiftDay(today, 1);
 }
+
+// Lead time (2026-12-01). Bing takes about 16 days (median) to show a new
+// guide, so a guide written days before its event is seen, if at all, once the
+// event has started. Over the guides published by 10-31 whose events ended by
+// 11-20, one starting within 14 days of publication earned a fraction of one
+// written 2-8 weeks ahead — the same in every publication month, and with the
+// three biggest posts of each group set aside: recurring 0.18 vs 2.28 Bing
+// clicks a post, one-offs 0.14 vs 0.30. 27% of November's event guides (138 of
+// 508) were that late: a writer and four translations each for the weakest
+// guides. An event already under way is left to the rules above, and one that
+// runs on for six weeks or more (a long exhibition) still has time to be found.
+export const MIN_LEAD_DAYS = 14;
+const LONG_RUN_DAYS = 42;
+
+/** Starts 0-13 days from today at the venue, and its last day is under six weeks away. */
+export function startsTooSoon(item, country, now = new Date()) {
+  const start = ISO.test(String(item?.startDate ?? '')) ? item.startDate : '';
+  if (!start) return false;
+  const today = todayAtVenue(country, item?.city, now) ?? now.toISOString().slice(0, 10);
+  if (start < today) return false;
+  if (start >= shiftDay(today, MIN_LEAD_DAYS)) return false;
+  return lastDay(item) < shiftDay(today, LONG_RUN_DAYS);
+}
+
+/** Tells the search the lead time the gate above wants, so the slots fill with usable events. */
+export const leadSentence = () =>
+  `Only events whose first day is at least ${MIN_LEAD_DAYS} days from today: anything sooner is discarded. Prefer events 3 to 8 weeks away. `;

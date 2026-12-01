@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { isPastEvent, isOverAtVenue, endsTooSoon, todaySentence } from './event-past.mjs';
+import { isPastEvent, isOverAtVenue, endsTooSoon, startsTooSoon, leadSentence, MIN_LEAD_DAYS, todaySentence } from './event-past.mjs';
 
 const T = '2026-10-08';
 test('the four 10-08 strays are past', () => {
@@ -114,4 +114,40 @@ test('the event search prompt carries that line and the gates stay behind it', (
   const prompt = src.slice(src.indexOf('const eventsPrompt ='), src.indexOf('const discoverHotspots ='));
   assert.ok(prompt.includes('todaySentence()'), 'the prompt no longer says what day it is');
   assert.ok(src.includes("name: 'web_search', max_uses: 4"), 'the date line must not change how much a search may spend');
+});
+
+// 12-01: a guide written under two weeks out is found after the event.
+test('starting 0-13 days out is too soon; 14 days out is kept', () => {
+  const run = at('2026-12-01T01:00:00Z'); // 10:00 in Seoul, 12-01
+  assert.equal(startsTooSoon(on('Seoul', '2026-12-01'), 'South Korea', run), true);
+  assert.equal(startsTooSoon(on('Seoul', '2026-12-14'), 'South Korea', run), true);
+  assert.equal(startsTooSoon(on('Seoul', '2026-12-15'), 'South Korea', run), false);
+  assert.equal(startsTooSoon(on('Seoul', '2027-01-20'), 'South Korea', run), false);
+  assert.equal(MIN_LEAD_DAYS, 14);
+});
+test('the lead gate counts from the venue date, not UTC', () => {
+  // 23:30 UTC on 11-30 is already 12-01 in Seoul: 12-15 is 14 days out there.
+  assert.equal(startsTooSoon(on('Seoul', '2026-12-15'), 'South Korea', at('2026-11-30T23:30:00Z')), false);
+  // Los Angeles is still on 11-30: 12-14 is 14 days out there.
+  assert.equal(startsTooSoon(on('Los Angeles', '2026-12-14'), 'United States', at('2026-12-01T05:00:00Z')), false);
+  assert.equal(startsTooSoon(on('Los Angeles', '2026-12-13'), 'United States', at('2026-12-01T05:00:00Z')), true);
+});
+test('recurring events are not exempt from the lead gate (their late guides did worst)', () => {
+  assert.equal(startsTooSoon(on('Seoul', '2026-12-05', { recurring: true }), 'South Korea', at('2026-12-01T01:00:00Z')), true);
+});
+test('already under way, or running six weeks or more, is left alone', () => {
+  const run = at('2026-12-01T01:00:00Z');
+  assert.equal(startsTooSoon({ city: 'Madrid', startDate: '2026-11-01', endDate: '2026-12-20' }, 'Spain', run), false);
+  assert.equal(startsTooSoon({ city: 'Madrid', startDate: '2026-12-05', endDate: '2027-01-12' }, 'Spain', run), false);
+  assert.equal(startsTooSoon({ city: 'Madrid', startDate: '2026-12-05', endDate: '2027-01-11' }, 'Spain', run), true);
+});
+test('no usable start date is not judged here (the dateless rule holds it)', () => {
+  assert.equal(startsTooSoon({ city: 'Seoul' }, 'South Korea'), false);
+  assert.equal(startsTooSoon({ city: 'Seoul', startDate: 'December 2026' }, 'South Korea'), false);
+});
+test('the search is told the lead time and the discovery prompt carries it', () => {
+  assert.match(leadSentence(), /at least 14 days/);
+  const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'utf8');
+  assert.match(src, /todaySentence\(\) \+ leadSentence\(\)/);
+  assert.match(src, /kind === 'event' && startsTooSoon\(item, country\)/);
 });

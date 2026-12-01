@@ -1,0 +1,102 @@
+// lib/event-verify — the per-event check discovery runs before writing (12-01).
+// The verdicts below are the real replies from the 12-01 trial: five guides
+// later found wrong, five found right.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { applyVerdict, parseVerdict, humanDate, verifyPrompt } from './event-verify.mjs';
+
+const V = (o) => ({ inClaimedCity: true, inClaimedCountry: true, sourceUrl: 'https://example.org/x', summary: 'The source summary of what, where and when.', ...o });
+
+test('held in another country is not written (Big Mountain: Pak Chong, Thailand, not Sisophon)', () => {
+  const r = applyVerdict({ name: 'Big Mountain Music Village', city: 'Sisophon', startDate: '2026-12-12', endDate: '2026-12-13' },
+    V({ status: 'corrected', city: 'Pak Chong', country: 'Thailand', inClaimedCity: false, inClaimedCountry: false, startDate: '2026-12-12', endDate: '2026-12-13', venue: 'Farm Chokchai 3' }), 'Cambodia');
+  assert.equal(r.ok, false);
+  assert.match(r.why, /Thailand/);
+});
+
+test('a corrected date and venue replace the claim, and the summary with them (Cancún, Joey Yung)', () => {
+  const r = applyVerdict({ name: 'Cancún Marathon', city: 'Cancún', startDate: '2026-12-01', endDate: '2026-12-01', date: 'December 1, 2026', summary: 'Runs December 1.' },
+    V({ status: 'corrected', city: 'Cancún', country: 'Mexico', startDate: '2026-12-05', endDate: '2026-12-05', venue: 'Malecón Tajamar' }), 'Mexico');
+  assert.equal(r.ok, true);
+  assert.equal(r.item.startDate, '2026-12-05');
+  assert.equal(r.item.date, 'December 5, 2026');
+  assert.equal(r.item.venue, 'Malecón Tajamar');
+  assert.equal(r.item.summary, 'The source summary of what, where and when.');
+  const j = applyVerdict({ name: 'Joey Yung AURA', city: 'Hong Kong', startDate: '2027-01-16', endDate: '2027-01-17' },
+    V({ status: 'corrected', startDate: '2027-01-18', endDate: '2027-01-24', venue: 'Kai Tak Stadium' }), 'Hong Kong');
+  assert.equal(j.item.date, 'January 18-24, 2027');
+  assert.equal(j.item.venue, 'Kai Tak Stadium');
+});
+
+test('a correction into the past comes back corrected — the over-already gate downstream judges it', () => {
+  const r = applyVerdict({ name: 'KATSEYE', city: 'Miami', startDate: '2027-01-31', endDate: '2027-01-31' },
+    V({ status: 'corrected', startDate: '2026-10-13', endDate: '2026-10-13', venue: 'Kaseya Center' }), 'United States');
+  assert.equal(r.ok, true);
+  assert.equal(r.item.startDate, '2026-10-13');
+  const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'utf8');
+  // Verified lists replace the originals BEFORE the shadow plan and the real pass.
+  const verifyAt = src.indexOf('for (const [name, items] of kept) lists.set(name, items);');
+  const shadowAt = src.indexOf('const shadow = {');
+  assert.ok(verifyAt > 0 && shadowAt > verifyAt, 'verification must run before the plan that pre-writes guides');
+});
+
+test('confirmed keeps the claim; a venue the claim lacked is filled in', () => {
+  const item = { name: 'VnExpress Marathon Hai Phong', city: 'Hai Phong', startDate: '2026-12-27', endDate: '2026-12-27', summary: 'Kept.' };
+  const r = applyVerdict(item, V({ status: 'confirmed', startDate: '2026-12-27', endDate: '2026-12-27', venue: null }), 'Vietnam');
+  assert.deepEqual([r.ok, r.changed, r.item.summary], [true, [], 'Kept.']);
+  const b = applyVerdict({ name: 'Skate Berlin', city: 'Berlin', startDate: '2027-02-09', endDate: '2027-02-13' },
+    V({ status: 'confirmed', startDate: '2027-02-09', endDate: '2027-02-13', venue: 'Wellblechpalast' }), 'Germany');
+  assert.equal(b.item.venue, 'Wellblechpalast');
+});
+
+test('unconfirmed, not found, no source, no date, other city: not written', () => {
+  const item = { name: 'X', city: 'Kolkata', startDate: '2027-01-07' };
+  for (const v of [
+    V({ status: 'unconfirmed', note: 'only 2026 dates published' }),
+    // The status decides even when the reply also carries a date and a page.
+    V({ status: 'unconfirmed', startDate: '2027-01-07', note: 'last edition page only' }),
+    V({ status: 'not_found', startDate: '2027-01-07' }),
+    V({ status: 'not_found' }),
+    V({ status: 'confirmed', startDate: '2027-01-07', sourceUrl: null }),
+    V({ status: 'confirmed', startDate: null }),
+    V({ status: 'corrected', startDate: '2027-01-07', city: 'Mumbai', inClaimedCity: false }),
+    null,
+  ]) assert.equal(applyVerdict(item, v, 'India').ok, false, JSON.stringify(v));
+});
+
+test('without the booleans, place names fall back to the strings', () => {
+  const item = { name: 'X', city: 'Ho Chi Minh City', startDate: '2027-01-07' };
+  const base = { status: 'confirmed', startDate: '2027-01-07', sourceUrl: 'https://e.org' };
+  assert.equal(applyVerdict(item, { ...base, city: 'Ho Chi Minh', country: 'Vietnam' }, 'Vietnam').ok, true);
+  assert.equal(applyVerdict(item, { ...base, city: 'Hanoi', country: 'Vietnam' }, 'Vietnam').ok, false);
+  assert.equal(applyVerdict(item, { ...base, city: 'Ho Chi Minh City', country: 'Thailand' }, 'Vietnam').ok, false);
+});
+
+test('an end before the start collapses to one day', () => {
+  const r = applyVerdict({ name: 'X', city: 'Seoul', startDate: '2027-01-07' }, V({ status: 'confirmed', startDate: '2027-01-07', endDate: '2027-01-05' }), 'South Korea');
+  assert.equal(r.item.endDate ?? r.item.startDate, '2027-01-07');
+  const s = applyVerdict({ name: 'X', city: 'Seoul', startDate: '2027-01-01', endDate: '2027-01-03' }, V({ status: 'corrected', startDate: '2027-01-07', endDate: '2027-01-05' }), 'South Korea');
+  assert.deepEqual([s.item.startDate, s.item.endDate], ['2027-01-07', '2027-01-07']);
+});
+
+test('reply parsing and dates', () => {
+  assert.deepEqual(parseVerdict('Here: {"status":"confirmed"} done'), { status: 'confirmed' });
+  assert.equal(parseVerdict('no json'), null);
+  assert.equal(parseVerdict('[1,2]'), null);
+  assert.equal(humanDate('2026-12-30', '2027-01-02'), 'December 30, 2026 - January 2, 2027');
+  assert.equal(humanDate('2026-11-28', '2026-12-01'), 'November 28 - December 1, 2026');
+  assert.match(verifyPrompt({ name: 'A', city: 'B' }, 'C'), /"inClaimedCity"/);
+});
+
+// Review, 12-01: unreadable replies, shared ids.
+test('a verdict after prose with braces is still read', () => {
+  assert.equal(parseVerdict('I will search {"q":1}. {"status":"confirmed","startDate":"2027-01-07"}').status, 'confirmed');
+});
+test('discovery ids verify asks by position, retries an unreadable reply, and fails loudly when most are unreadable', () => {
+  const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'utf8');
+  assert.match(src, /id: `v\$\{asks\.length\}`/);
+  assert.match(src, /if \(!v\) v = parseVerdict\(textOf\(await ask\(a\)\)\);/);
+  assert.match(src, /failures\.push\(`\$\{a\.country\} verify/);
+  assert.match(src, /tally\.unreadable \* 2 > tally\.asked\) \{\s*throw new Error/);
+});

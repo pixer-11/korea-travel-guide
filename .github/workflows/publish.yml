@@ -424,12 +424,21 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # In a called workflow this is the CALLER's name. backfill.yml calls
+          # this file every evening, and on Mondays (UTC) that second pass ran
+          # the weekly check again: 60 + 60 judge calls every week of November
+          # (ledger, 11-02 to 11-30). Weekly means the publish run's pass only.
+          RUN_WORKFLOW: ${{ github.workflow }}
         run: |
           set -o pipefail
           # Monday only. GitHub Actions expressions have no modulo and no date,
           # so the weekday test lives here rather than in an `if:`.
           if [ "$(date -u +%u)" != "1" ]; then
             echo "주간 전수 점검은 월요일에만 — 오늘은 건너뜁니다."
+            exit 0
+          fi
+          if [ "$RUN_WORKFLOW" != "Auto-generate & publish posts" ]; then
+            echo "주간 전수 점검은 발행 작업에서만 — ${RUN_WORKFLOW} 에서는 건너뜁니다."
             exit 0
           fi
           set +e

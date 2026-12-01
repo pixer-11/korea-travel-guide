@@ -41,8 +41,10 @@ import { eventInBodyCandidates, pickFirstPassing } from './lib/inbody-candidates
 import { foreignInFilename, geoTokens, spelledOutInitials } from './lib/event-file-identity.mjs';
 import { loadWorld } from './lib/commons-identity.mjs';
 import { ownCountry } from './lib/country-of-city.mjs';
-import { isOverAtVenue, endsTooSoon, todaySentence } from './lib/event-past.mjs';
+import { isOverAtVenue, endsTooSoon, startsTooSoon, todaySentence, leadSentence, MIN_LEAD_DAYS } from './lib/event-past.mjs';
 import { learnVenueZone } from './lib/province-tz.mjs';
+import { verifyPrompt, parseVerdict, applyVerdict } from './lib/event-verify.mjs';
+import { listInText } from './lib/json-list.mjs';
 
 // Place-name tokens for the filename identity audit (a past host city in a
 // file name is WHERE an edition was held, not another act).
@@ -65,6 +67,9 @@ const MAX_CANDIDATES = Number(process.env.MAX_CANDIDATES ?? 8);
 // the tightest cap on our best-performing page type; four is not a volume push,
 // it is the mix following the numbers.
 const EVENTS_PER_COUNTRY = Number(process.env.EVENTS_PER_COUNTRY ?? 4);
+// Candidates verified per country beyond the cap, so one that fails its check
+// can be replaced by the next on the list (lib/event-verify, 12-01).
+const VERIFY_SPARE = 2;
 // OFF since 2026-10-06 (owner: halve the Claude bill to ~$400/month). Raised
 // on 2026-09-09 when Bing gave trendy 0.57 clicks per page against events
 // 0.42; a month later, over every published post, it is event 0.68 against
@@ -88,12 +93,16 @@ const searchParams = (prompt, maxTokens) => ({
   tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 4 }],
   messages: [{ role: 'user', content: prompt }],
 });
-const listIn = (text) => {
-  // From the first [ to the last ] — prose before or after the list is not the list.
-  const a = text.indexOf('['), b = text.lastIndexOf(']');
-  if (a < 0 || b <= a) return null;
-  try { const arr = JSON.parse(text.slice(a, b + 1).replace(/```/g, '')); return Array.isArray(arr) ? arr : null; } catch { return null; }
-};
+// One targeted search per candidate (lib/event-verify). Three searches is
+// room for the official page plus a news report; the 12-01 trial used two.
+const verifyParams = (item, country) => ({
+  model: MODEL,
+  max_tokens: 3000,
+  ...(CAN_DISABLE_THINKING ? { thinking: { type: 'disabled' } } : {}),
+  tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 3 }],
+  messages: [{ role: 'user', content: verifyPrompt(item, country) }],
+});
+const listIn = (text) => listInText(text);
 
 // `pre`: the reply to searchParams(prompt, maxTokens) a batch already fetched.
 async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null) {
@@ -121,6 +130,9 @@ async function searchJson(prompt, maxTokens = 12000, retried = false, pre = null
   // so attempt() counted a success and the run ended green with half the
   // countries silently skipped. Retry once with more room, then fail loudly.
   console.log(`  ⚠️  search reply was not a JSON list (${msg.stop_reason}, ${text.length} chars)${retried ? '' : ' — retrying with more room'}`);
+  // What the parser could not read, so the next miss can be diagnosed from the log.
+  console.log(`     head: ${JSON.stringify(text.slice(0, 240))}`);
+  console.log(`     tail: ${JSON.stringify(text.slice(-240))}`);
   if (!retried) return searchJson(prompt, maxTokens * 2, true);
   throw new Error(`search reply unusable twice (${msg.stop_reason}, ${text.length} chars)`);
 }
@@ -154,7 +166,7 @@ const eventsPrompt = (country) => (
     // already ended, over a third of those by three months or more (Australia on
     // 11-05: all eight). Each one burns a slot of the list. It is a request, not
     // a gate: planDiscovered still judges every date.
-    todaySentence() +
+    todaySentence() + leadSentence() +
     // The Bangkok F4 lesson (2026-08-07): the official branding was "F✦FOREVER
     // 1st World Tour" but every live search query said "f4 concert bangkok" —
     // the page ranked 4-6 with 0 clicks because the searched-for name appeared
@@ -251,6 +263,10 @@ function planDiscovered(item, ctx, log = console.log) {
   }
   if (kind === 'event' && endsTooSoon(item, country)) {
     log(`    ⏭️  "${item.name}" — one-off ending too soon (${item.endDate || item.startDate}); not writing a new guide`);
+    return null;
+  }
+  if (kind === 'event' && startsTooSoon(item, country)) {
+    log(`    ⏭️  "${item.name}" — starts ${item.startDate}, under ${MIN_LEAD_DAYS} days away (search shows a new guide after ~16 days); not writing a guide`);
     return null;
   }
   // No date, no guide. The publish gate holds every event without
@@ -645,6 +661,69 @@ async function main() {
   const lists = new Map();
   for (const c of active) {
     lists.set(c.name, await attempt(`${c.name} event discovery`, () => discoverEvents(c.name, searched.get(c.name) ?? null), []));
+  }
+  // Each candidate checked on its own before a word is written (lib/event-verify,
+  // 12-01: 5 of 22 sampled event guides had the wrong date, venue or country).
+  // Only candidates the plan would take are asked, at most EVENTS_PER_COUNTRY +
+  // VERIFY_SPARE per country, through the batch at half price. What comes back
+  // replaces the list: corrected items carry the source's dates and venue, so
+  // the gates in planDiscovered (already over, too soon) judge the real dates,
+  // and nothing unverified can be written. DISCOVER_VERIFY=0 is the old path.
+  if (process.env.DISCOVER_VERIFY !== '0') {
+    const probe = { countries, existing: new Set(existing), done: new Set(done), existingTopics: new Set(existingTopics), eventAnchors: [...eventAnchors], kind: 'event', regionSpellings: spellings };
+    const asks = [];
+    for (const c of active) {
+      let n = 0;
+      for (const item of lists.get(c.name)) {
+        if (n >= EVENTS_PER_COUNTRY + VERIFY_SPARE) break;
+        const plan = planDiscovered({ ...item }, { ...probe, country: c.name }, () => {});
+        if (!plan) continue;
+        n++;
+        // The position is the id: a slug-built id was cut at 80 characters, so
+        // two long names ("… Night 1" / "… Night 2") shared one reply (review, 12-01).
+        asks.push({ id: `v${asks.length}`, country: c.name, planCountry: plan.country, item, params: verifyParams(item, plan.country) });
+      }
+    }
+    wait = waitMin();
+    const got = wait && asks.length ? await runBatch(client, asks.map(({ id, params }) => ({ id, params })), { waitMin: wait }) : new Map();
+    const textOf = (msg) => (msg?.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
+    const ask = (a) => attempt(`${a.country} verify "${a.item?.name ?? '?'}"`, () => client.messages.create(a.params), null);
+    // Whatever the batch did not return is asked directly, six at a time — a
+    // cancelled batch must not become 150 calls in a row.
+    const verdicts = new Array(asks.length);
+    let next = 0;
+    await Promise.all(Array.from({ length: 6 }, async () => {
+      for (let i = next++; i < asks.length; i = next++) {
+        const a = asks[i];
+        let v = parseVerdict(textOf(got.get(a.id) ?? await ask(a)));
+        // An unreadable reply is a failure, not a "no": once more directly, then
+        // counted, so a format drift cannot quietly empty every list.
+        if (!v) v = parseVerdict(textOf(await ask(a)));
+        verdicts[i] = v;
+      }
+    }));
+    const kept = new Map(active.map((c) => [c.name, []]));
+    const tally = { asked: asks.length, confirmed: 0, corrected: 0, skipped: 0, unreadable: 0 };
+    asks.forEach((a, i) => {
+      if (!verdicts[i]) {
+        tally.unreadable++;
+        failures.push(`${a.country} verify "${a.item.name}": no readable verdict`);
+        console.log(`    🔎⚠️  "${a.item.name}" (${a.item.city}) — verification reply unreadable twice; not written`);
+        return;
+      }
+      const r = applyVerdict(a.item, verdicts[i], a.planCountry);
+      if (!r.ok) { tally.skipped++; console.log(`    🔎⏭️  "${a.item.name}" (${a.item.city}) — not written: ${r.why}`); return; }
+      if (r.changed.length) { tally.corrected++; console.log(`    🔎✏️  "${a.item.name}" — ${r.changed.join('; ')} (${r.item.verifiedSource})`); }
+      else tally.confirmed++;
+      kept.get(a.country).push(r.item);
+    });
+    for (const [name, items] of kept) lists.set(name, items);
+    console.log(`EVENT_VERIFY_SUMMARY asked=${tally.asked} confirmed=${tally.confirmed} corrected=${tally.corrected} skipped=${tally.skipped} unreadable=${tally.unreadable}`);
+    // Most replies unreadable is the checker broken, not a week without events:
+    // fail loudly rather than publish nothing and end green.
+    if (tally.asked >= 5 && tally.unreadable * 2 > tally.asked) {
+      throw new Error(`event verification unreadable for ${tally.unreadable}/${tally.asked} candidates — check the verifier prompt/parser`);
+    }
   }
   // slug -> { msg, prompt }. The prompt is the request the reply answers; a
   // candidate only takes a reply whose prompt is exactly its own, once — two
