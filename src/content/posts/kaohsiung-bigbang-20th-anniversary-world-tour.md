@@ -1,12 +1,12 @@
 ---
 title: 'BIGBANG 20th Anniversary World Tour: Dates, Tickets & Venue (Kaohsiung)'
-description: BIGBANG's 20th Anniversary World Tour was set for Kaohsiung National Stadium in Zuoying on November 19, 21 and 22, 2026, with no show on November 20.
+description: 'The BIGBANG 20th Anniversary World Tour (<XX : COSMOS>) plays Kaohsiung National Stadium in Zuoying District, Kaohsiung, on 27 and 28 February 2027.'
 country: Taiwan
 region: Kaohsiung
 category: event
 pubDate: '2026-10-12'
-eventStartDate: '2026-11-19'
-eventEndDate: '2026-11-22'
+eventStartDate: '2027-02-27'
+eventEndDate: '2027-02-28'
 eventRecurring: false
 eventVenue: Kaohsiung National Stadium
 eventPerformer:
@@ -16,18 +16,18 @@ eventFactsAsked: true
 tags:
   - kaohsiung
   - event
-quickAnswer: The BIGBANG 20th Anniversary World Tour was set for Kaohsiung National Stadium in Kaohsiung's Zuoying District on November 19, 21 and 22, 2026, with no show on November 20. The stadium sits beside World Games/National Sun Yat-sen University Station (R17) on the Kaohsiung MRT Red Line, one stop from the Zuoying high-speed rail hub. Tickets were sold through the tour's official sales channels.
+quickAnswer: 'The BIGBANG 20th Anniversary World Tour (<XX : COSMOS>) plays Kaohsiung National Stadium in Zuoying District, Kaohsiung, on 27 and 28 February 2027. These are the last two shows of the tour. YG Entertainment carries the 2027 ticket details for both nights on its BIGBANG world-tour page at ygfamily.com, and the stadium is a short walk from World Games MRT Station on the Red Line.'
 faq:
-  - q: When does BIGBANG play Kaohsiung?
-    a: The BIGBANG 20th Anniversary World Tour was set for Kaohsiung National Stadium on November 19, 21 and 22, 2026. The schedule left November 20 free. Kaohsiung was part of the Asia leg, which the tour announced through December 2026.
+  - q: When does BIGBANG play Kaohsiung on the 20th anniversary tour?
+    a: 'BIGBANG play Kaohsiung National Stadium on 27 and 28 February 2027. These two nights are the final shows of the BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.'
+  - q: Where are tickets for the Kaohsiung shows sold?
+    a: YG Entertainment lists the tour's ticketing details on its BIGBANG world-tour page at ygfamily.com. The ticket links for each city, Kaohsiung included, come from that page.
   - q: How do I get to Kaohsiung National Stadium?
-    a: The Kaohsiung MRT Red Line stops at World Games/National Sun Yat-sen University Station (R17), a short walk from the stadium. From Taipei, Taiwan High Speed Rail runs to Zuoying, one MRT stop south. Kaohsiung International Airport has its own Red Line station (R4) on the same line.
-  - q: Where do concertgoers usually stay?
-    a: 'Zuoying, around the high-speed rail station, is the most practical base: it''s one MRT stop from the stadium. Visitors who want more restaurants and nightlife often stay near Formosa Boulevard or Central Park, on the same Red Line.'
-  - q: Where are tickets sold?
-    a: Tickets for the Kaohsiung nights were sold through the tour's official sales channels. Tickets resold outside official channels are where concertgoers most often run into problems.
-  - q: What is there to do near the stadium on the free day?
-    a: Lotus Pond and the Dragon and Tiger Pagodas are close to Zuoying. Pier-2 Art Center and the Cijin Island ferry are on the harbour side of the city. Liuhe and Ruifeng night markets are both on or near the Red Line.
+    a: Take the Kaohsiung MRT Red Line to World Games Station (R17), a short walk from the stadium. From Taipei, ride the High Speed Rail to Zuoying and change to the Red Line northbound.
+  - q: Is the stadium covered?
+    a: No. Kaohsiung National Stadium is an open-air horseshoe with a roof over much of the seating but not the field. Late February is the dry season in Kaohsiung, but evenings are cooler, so fans usually carry a light layer.
+  - q: Did BIGBANG also play elsewhere in Taiwan on this tour?
+    a: Yes. The tour played the Taipei Dome on 10 and 11 October 2026. Those dates were announced in June 2026, at the same time as the Kaohsiung finale.
 aiGenerated: true
 draft: false
 heroImage:
@@ -40,67 +40,68 @@ heroImage:
     'y': 21
     top: 17
     bottom: 25
+updatedDate: '2026-12-01'
 ---
-## Three nights under the dragon roof
+## Two nights that close the tour
 
-From the Red Line platform, the stadium is a long silver curve rising behind the trees. Japanese architect Toyo Ito designed Kaohsiung National Stadium for the 2009 World Games. Its roof spirals around the bowl in an open-ended C, covered in thousands of solar panels, and locals compare the shape to a dragon.
+The tour ends here, in the south. BIGBANG play Kaohsiung National Stadium on 27 and 28 February 2027, and those are the final dates of the BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.
 
-For BIGBANG's 20th anniversary, the tour was set to fill that curve on three stadium nights: November 19, 21 and 22, 2026. Kaohsiung was one stop on the tour's Asia leg, which the tour announced through December 2026. The stadium has roughly 40,000 fixed seats, so the stands rise steeply around the field.
+The run began in August 2026 and marks two decades since the group debuted under YG Entertainment in 2006. The Kaohsiung nights were added in June 2026, announced together with the Taipei Dome shows of 10 and 11 October 2026. Taiwan therefore gets the tour twice: once in the capital and again as its finale.
 
-## Twenty years of crowns
+That finale status changes how the weekend feels. Fans who have followed the tour across several cities often save the last night for themselves, so expect travellers from Korea, Japan and Southeast Asia in the stands alongside local VIPs.
 
-BIGBANG debuted under YG Entertainment in 2006. Over the next decade they produced a run of songs that shaped K-pop's sound. "Lies" and "Haru Haru" made them stars at home. "Fantastic Baby" and "Bang Bang Bang" carried them into stadiums across Asia.
+## Tickets and the official schedule
 
-A two-decade anniversary is rare in a genre built around short contracts and younger acts. That explains the scale of the plan: these were announced as stadium dates, not arena nights. Fans call themselves VIPs. Their symbol is the yellow crown lightstick, and in a stadium this size thousands of them can light the stands together.
+There is one source of truth for this tour. YG Entertainment lists the tour's ticketing details on its BIGBANG world-tour page at ygfamily.com. That page carries the tour's dates and the sales links for each city, including Kaohsiung.
 
-## The gap on November 20
+No ticket prices appear in this guide, because any figure would be a guess. Seat categories, sale dates and any per-person limits sit on the YG page and the ticketing platform it links to. Anything sold through other channels sits outside that official chain.
 
-The announced dates had a hole in the middle. The Kaohsiung stand spanned November 19–22, with no show on Friday the 20th. A free day like this usually sends fans with tickets for both the first and last nights out into the city.
+## Kaohsiung National Stadium, the dragon in Zuoying
 
-Most of the sights are close by:
+The venue looks like an animal curled around a field. Toyo Ito designed the stadium for the 2009 World Games, and its spiralling roof of steel and solar panels coils around the seating in a long, open-ended horseshoe. Locally it is still called the World Games Main Stadium (世運主場館).
 
-- **Lotus Pond**, a short ride from Zuoying, with the zigzag bridges of the Dragon and Tiger Pagodas
-- **Pier-2 Art Center**, warehouses converted into galleries by the harbour, near Yanchengpu Station (O2) on the Orange Line
-- **Cijin Island**, a short ferry ride from Gushan, for seafood and a black-sand beach
-- **Liuhe Night Market**, beside Formosa Boulevard Station (R10/O5), where the Red and Orange Lines cross
+The solar roof was a headline feature when the stadium opened. Its panels were built to power the venue on event days and feed the city grid on the rest. The open end of the horseshoe faces a broad plaza and the surrounding park, so you walk in under the sky rather than through a sealed concourse.
 
-November is part of Kaohsiung's dry season. Days are usually warm and nights mild, which suits an open-sided stadium and a day of walking.
+This is an open-air stadium, not a dome. The stage, the sound and the crowd all sit under the evening sky, which matters for the next section.
 
-## Getting to Zuoying
+## A February night under an open roof
 
-Getting there is easy, because the stadium sits on the Red Line. The nearest stop is World Games/National Sun Yat-sen University Station (R17), and the stadium is a short walk from its exits. Signs in Chinese and English point the way.
+Late February sits inside Kaohsiung's dry season. The south of Taiwan is noticeably milder and sunnier than Taipei at this time of year, and rain is far less common than in the summer months. Daytime is usually warm enough for a T-shirt.
 
-- **From Kaohsiung International Airport:** the airport has its own Red Line station (R4). Trains run north to R17 with no change, in well under an hour.
-- **From Taipei or Taichung:** Taiwan High Speed Rail ends at Zuoying Station. That station is linked to MRT Zuoying (R16), one stop south of the stadium. Taipei to Zuoying takes roughly 1.5–2 hours, depending on the train.
-- **From central Kaohsiung:** any northbound Red Line train from Kaohsiung Main Station or Formosa Boulevard reaches R17 directly.
+Evenings cool down, though, and an open stadium holds no heat. Concertgoers usually carry a light layer for after sunset, especially in the upper tiers where the breeze comes through the open end. Seats under the roof's overhang get some cover; field and lower-front positions get none.
 
-Taxis and ride-hailing work too. Stadium nights load the roads around the venue, so most visitors to big events stick to the train.
+Bags and what you can bring in follow the organiser's rules for the show, and those are set out on the ticketing pages rather than by the stadium alone.
 
-## Seats, sightlines and the ticket trail
+## Getting to World Games Station
 
-Tickets for the Kaohsiung dates were sold through the tour's official sales channels. Tickets bought on third-party resale fall outside that system, and that is where concertgoers most often lose out.
+The stadium is easy to reach by rail. World Games Station (世運站, R17) on the Kaohsiung MRT Red Line sits a short walk from the stadium grounds. On concert nights, the walk from the platform to the gates is one long, slow river of fans.
 
-Stadium concerts here usually follow the same layout. Seats or standing areas cover the field in front of the stage, and the fixed stands wrap around it. The steep rake means upper seats look down onto the whole stage instead of over a sea of heads. Side seats near the stage give a closer, angled view.
+Coming from Taipei, the High Speed Rail runs to Zuoying Station, which shares a hub with Xinzuoying on the MRT Red Line. From there it is a few stops north to World Games. Kaohsiung International Airport is on the same Red Line at the southern end, so fans flying in can ride straight through without changing lines.
 
-Part of the bowl is open to the sky. Concertgoers often pack a light rain layer, since umbrellas block the view behind them.
+- **MRT:** World Games Station (R17), Red Line
+- **High Speed Rail:** Zuoying, then Red Line north
+- **Airport:** Kaohsiung International Airport station, Red Line north
 
-## Leaving with forty thousand crowns
+After the encore, the station is the bottleneck. Many fans walk to a quieter stop or wait out the first surge at a nearby convenience store.
 
-The hardest part of a stadium night comes after the encore. Kaohsiung handles a full stadium the way Taiwan handles most crowds: in orderly lines. Staff with batons and megaphones usually hold the queues at the R17 entrances and let people down to the platform in waves.
+## Crowns in the stands: how the fans do it
 
-A few local habits make the night smoother:
+BIGBANG's fandom is called VIP, and its lightstick is the yellow crown. At a stadium this size, thousands of them glowing together are the main visual of the night. Fans who travel without one often buy at the official merchandise booths outside, where queues for stadium shows tend to start many hours before doors.
 
-- **Stored-value cards.** EasyCard and iPASS both work on the Kaohsiung MRT and in convenience stores. A tap-in saves standing at the ticket machines with everyone else.
-- **Walking one stop.** Some fans head south to Zuoying (R16) instead of joining the R17 queue. It's also the stop for late high-speed trains.
-- **Lightsticks and drinks on the train.** Eating and drinking are banned inside Kaohsiung MRT stations and trains. Staff do enforce the rule, so drinks are finished before the gates.
-- **No tipping.** Tipping isn't customary in Taiwan, whether in taxis, at food stalls or in most restaurants.
+Outside the gates you will also see fans handing out small free gifts: photo cards, stickers, slogan banners. This K-pop custom is open to anyone, and a polite thank-you is the whole price. Fan-made banners with a song title or lyric are common, and fans lift them together at set moments in a song.
 
-Volunteers and fan clubs often hand out free gifts near the gates before K-pop shows: stickers, banners, slogan cards. A quick thank you (*xièxie*) is the normal response.
+On payment and getting around:
 
-## Where concertgoers sleep and eat
+- **Transit cards:** Kaohsiung's own iPASS (一卡通) and the EasyCard both work on the MRT and in convenience stores.
+- **Convenience stores:** 7-Eleven and FamilyMart sell water, snacks and phone chargers near most MRT exits.
+- **Language:** Mandarin is the main language. Most crowd signage also appears in English.
 
-Zuoying is the practical base. The hotels around the high-speed rail station put you one stop from the stadium and one train from Taipei, which suits anyone flying into the north. Shinkong Mitsukoshi and the station's own food courts cover a late meal.
+Fans usually learn the Korean fan chants for the older hits before the show. The crowd sings along to songs like "Haru Haru" and "Fantastic Baby" at full volume, wherever they happen to fall in the set.
 
-Visitors who want more going on stay closer to Formosa Boulevard or Central Park. There you'll find denser streets, more restaurants and a straight Red Line ride north. Ruifeng Night Market, near Kaohsiung Arena Station (R14), is the big local market on that line. Its stalls sell grilled squid, oyster omelettes and bubble tea in a tight grid of alleys.
+## Around Zuoying before and after
 
-Convenience stores are on almost every corner across the city. A 7-Eleven or FamilyMart near the stadium is where most people pick up water, phone chargers and a snack before heading in.
+The stadium sits in Zuoying District, the old military and temple quarter in the north of the city. A short ride south brings you to Lotus Pond, where the Dragon and Tiger Pagodas stand at the end of a zigzag bridge. Enter through the dragon's mouth and exit through the tiger's for good luck, as local custom has it.
+
+Many travelling fans stay near Zuoying HSR or around Sanduo and Central Park on the Red Line. Those areas keep them a few stops from the stadium and close to the city's night markets. Ruifeng Night Market, near Kaohsiung Arena Station, is the usual stop for a late meal after a show.
+
+With two nights back to back, plenty of fans spend the day between them at Pier-2 Art Center or on the ferry to Cijin Island. Both are on the city's western waterfront, well away from the stadium crowds.

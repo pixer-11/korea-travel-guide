@@ -40,7 +40,8 @@ faq:
   - q: How long do visitors usually stay?
     a: Many fans attend all three days and add a day or two for Yas Island attractions such as Ferrari World and Yas Waterworld. They also tend to spend time on the mainland at the Sheikh Zayed Grand Mosque or the Louvre Abu Dhabi on Saadiyat Island.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
 ---
 
 ## Three days at the end of the season
