@@ -27,7 +27,7 @@ place:
   name: Al Fahidi Historical Neighbourhood
   address: Dubai - Al Souq Al Kabeer - Al Fahidi - Dubai - United Arab Emirates
   rating: 4.6
-  userRatingsTotal: 16958
+  userRatingsTotal: 17245
   googleMapsUrl: >-
     https://maps.google.com/?cid=6100264283787384830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       natural half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

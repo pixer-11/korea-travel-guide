@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bugis-lee-kong-chian-natural-history-museum-singapore
-srcHash: 'a1e551baec57'
+srcHash: 'c9ade30ced77'
 title: 'Museo de Historia Natural Lee Kong Chian, Singapur: Guía de viaje'
-description: 'El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Valoración de 4,6★ (2.680 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Valoración de 4,6★ (2.732 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Su gran atractivo son los tres esqueletos montados de dinosaurios diplodócidos, apodados Apollonia, Prince y Twinky, junto a amplias galerías de especímenes conservados. Lo mejor es ir un día laborable por la mañana, antes de las 11h, para evitar la afluencia de fin de semana, que se concentra entre las 11h y las 18h.
 faq:
   - q: ¿Dónde está el Museo de Historia Natural Lee Kong Chian?

@@ -27,7 +27,7 @@ place:
     Historical Neighbourhood - 79 Al Mussallah Rd - Al Souq Al Kabeer - Al
     Fahidi - Dubai - United Arab Emirates
   rating: 4.9
-  userRatingsTotal: 18101
+  userRatingsTotal: 18934
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=15471321918053213578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -103,7 +103,7 @@ faq:
       hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

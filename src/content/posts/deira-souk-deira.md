@@ -2,7 +2,7 @@
 title: 'Souk Deira: Travel Guide (4.4★)'
 description: >-
   Souk Deira is a low-key covered market strip in Al Sabkha, Deira, tucked away
-  from the tour-group crush of the nearby Gold and Spice Souks. 4.4★ (139
+  from the tour-group crush of the nearby Gold and Spice Souks. 4.4★ (144
   reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Deira
@@ -25,7 +25,7 @@ place:
     779X+MQG - Souk Deira St - Al Buteen - Al Sabkha - Dubai - United Arab
     Emirates
   rating: 4.4
-  userRatingsTotal: 139
+  userRatingsTotal: 144
   googleMapsUrl: >-
     https://maps.google.com/?cid=13249871473324040703&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       ride or the Spice/Gold Souks for a half-day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 ## Why go
 

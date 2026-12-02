@@ -15,8 +15,8 @@ place:
   address: >-
     Gate Village 01, Podium Level, Building 1 - زعبيل الثانية - DIFC - دبي -
     United Arab Emirates
-  rating: 4.5
-  userRatingsTotal: 110
+  rating: 4.4
+  userRatingsTotal: 157
   googleMapsUrl: >-
     https://maps.google.com/?cid=14536468031404959148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +70,7 @@ faq:
 aiGenerated: true
 photoless: true
 draft: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why Barrafina matters

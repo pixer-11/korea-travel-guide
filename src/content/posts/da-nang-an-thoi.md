@@ -28,7 +28,7 @@ place:
   name: Ăn Thôi
   address: '114 Bạch Đằng, Hải Châu, Đà Nẵng 550000, Vietnam'
   rating: 4.8
-  userRatingsTotal: 7968
+  userRatingsTotal: 8365
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=15967010791412460319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -87,7 +87,7 @@ faq:
       Try mì Quảng and bánh xèo for local specialties, plus whatever fresh
       seafood is available that day — ask staff about the daily catch.
 aiGenerated: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why Ăn Thôi Stands Out

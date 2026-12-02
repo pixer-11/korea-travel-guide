@@ -3,7 +3,7 @@ title: 'Dubai Old City: Travel Guide (4.6★)'
 description: >-
   Dubai Old City sits in Al Hamriya, on the Deira side of Dubai Creek, a maze of
   low sand-coloured buildings, wind towers and narrow lanes built to evoke the
-  emirate's pre-oil past. 4.6★ (4,457 reviews) — what visitors say, hours, and
+  emirate's pre-oil past. 4.6★ (4,691 reviews) — what visitors say, hours, and
   tips.
 country: United Arab Emirates
 region: Dubai
@@ -33,7 +33,7 @@ place:
   name: Dubai Old City
   address: 7874+GCV - Al Hamriya - Dubai - United Arab Emirates
   rating: 4.6
-  userRatingsTotal: 4457
+  userRatingsTotal: 4691
   googleMapsUrl: >-
     https://maps.google.com/?cid=18352743764306679067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -104,7 +104,7 @@ faq:
       make an easy add-on to the same trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 ## Why go
 

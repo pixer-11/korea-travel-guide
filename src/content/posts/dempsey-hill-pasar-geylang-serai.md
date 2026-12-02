@@ -1,59 +1,83 @@
 ---
-title: "Pasar Geylang Serai: Singapore Travel Guide"
-description: "Pasar Geylang Serai is a wet market and hawker centre in the Geylang Serai district on Singapore's east side, a short walk from Paya Lebar MRT."
-country: "Singapore"
-region: "Singapore"
-category: "hidden-gem"
-pubDate: "2026-08-24T08:18:53.562Z"
+title: 'Pasar Geylang Serai: Singapore Travel Guide'
+description: >-
+  Pasar Geylang Serai is a wet market and hawker centre in the Geylang Serai
+  district on Singapore's east side, a short walk from Paya Lebar MRT.
+country: Singapore
+region: Singapore
+category: hidden-gem
+pubDate: '2026-08-24T08:18:53.562Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Geylang_Serai_Market_aka_Pasar_Geylang_Serai_%282025%29_-_img_02.jpg/3840px-Geylang_Serai_Market_aka_Pasar_Geylang_Serai_%282025%29_-_img_02.jpg"
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Geylang_Serai_Market_aka_Pasar_Geylang_Serai_(2025)_-_img_02.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Geylang_Serai_Market_aka_Pasar_Geylang_Serai_%282025%29_-_img_02.jpg/3840px-Geylang_Serai_Market_aka_Pasar_Geylang_Serai_%282025%29_-_img_02.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Geylang_Serai_Market_aka_Pasar_Geylang_Serai_(2025)_-_img_02.jpg
+  via: act
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/4442208_oJWVH3KVX1g1xsFv7MWVDM8aTnR-t827x3f8Tk8epEY.jpg"
-    credit: "Photo: Foursquare user content (Geylang Serai Market & Food Centre)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b78b612f964a520eade2ee3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/4442208_oJWVH3KVX1g1xsFv7MWVDM8aTnR-t827x3f8Tk8epEY.jpg
+    credit: 'Photo: Foursquare user content (Geylang Serai Market & Food Centre)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b78b612f964a520eade2ee3'
 place:
-  id: "ChIJI9c-3oQZ2jERjgfMBhuoaus"
-  name: "Pasar Geylang Serai"
-  address: "Singapore"
+  id: ChIJI9c-3oQZ2jERjgfMBhuoaus
+  name: Pasar Geylang Serai
+  address: Singapore 402001
   rating: 4.7
-  userRatingsTotal: 95
-  googleMapsUrl: "https://maps.google.com/?cid=16963555780476012430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 98
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=16963555780476012430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3165763
   lng: 103.8982702
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "singapore"
-  - "local market"
-quickAnswer: "Pasar Geylang Serai is a wet market and hawker centre in the Geylang Serai district on Singapore's east side, a short walk from Paya Lebar MRT. It's open 24 hours, but the market stalls and food centre really only run from early morning until early afternoon. Go before 9am on a weekday for the calmest browsing and the freshest catch."
+  - singapore
+  - local market
+quickAnswer: >-
+  Pasar Geylang Serai is a wet market and hawker centre in the Geylang Serai
+  district on Singapore's east side, a short walk from Paya Lebar MRT. It's open
+  24 hours, but the market stalls and food centre really only run from early
+  morning until early afternoon. Go before 9am on a weekday for the calmest
+  browsing and the freshest catch.
 faq:
-  - q: "Is Pasar Geylang Serai actually in Dempsey Hill?"
-    a: "No — despite being grouped with Dempsey Hill in some listings, it's located in Geylang Serai near Paya Lebar, about 20 minutes away by car or MRT."
-  - q: "What are the real opening hours?"
-    a: "The building is accessible 24 hours, but the wet market and hawker stalls typically operate from around 6-7am until early afternoon, so plan a morning visit."
-  - q: "How do I get there without a car?"
-    a: "Take the MRT to Paya Lebar station (Circle or East-West line) and exit toward Paya Lebar Quarter; the market is a short walk from there."
-  - q: "What should I eat at the hawker centre?"
-    a: "Look for nasi padang, mee rebus, soto ayam, and kueh stalls — the market is known for traditional Malay and Indonesian dishes."
-  - q: "Is it crowded, and when's the quietest time?"
-    a: "It stays relatively under-the-radar for tourists. Weekday mornings before 9am are calmest; weekends and Ramadan season bring the biggest crowds."
+  - q: Is Pasar Geylang Serai actually in Dempsey Hill?
+    a: >-
+      No — despite being grouped with Dempsey Hill in some listings, it's
+      located in Geylang Serai near Paya Lebar, about 20 minutes away by car or
+      MRT.
+  - q: What are the real opening hours?
+    a: >-
+      The building is accessible 24 hours, but the wet market and hawker stalls
+      typically operate from around 6-7am until early afternoon, so plan a
+      morning visit.
+  - q: How do I get there without a car?
+    a: >-
+      Take the MRT to Paya Lebar station (Circle or East-West line) and exit
+      toward Paya Lebar Quarter; the market is a short walk from there.
+  - q: What should I eat at the hawker centre?
+    a: >-
+      Look for nasi padang, mee rebus, soto ayam, and kueh stalls — the market
+      is known for traditional Malay and Indonesian dishes.
+  - q: 'Is it crowded, and when''s the quietest time?'
+    a: >-
+      It stays relatively under-the-radar for tourists. Weekday mornings before
+      9am are calmest; weekends and Ramadan season bring the biggest crowds.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-02'
 ---
 ## A market that plays by its own rules
 

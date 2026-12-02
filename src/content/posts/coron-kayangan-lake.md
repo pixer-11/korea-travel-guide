@@ -3,7 +3,7 @@ title: 'Kayangan Lake: Coron Travel Guide (4.7★)'
 description: >-
   Kayangan Lake, often billed as one of the cleanest lakes in the Philippines,
   sits inside a limestone karst above Coron's Barangay Banuang Daan and is only
-  reachable by boat plus a steep staircase. 4.7★ (554 reviews) — what visitors
+  reachable by boat plus a steep staircase. 4.7★ (569 reviews) — what visitors
   say, hours, and tips.
 country: Philippines
 region: Coron
@@ -27,7 +27,7 @@ place:
   name: Kayangan Lake
   address: 'Swimming Area, Island Hopping - Kayangan Lake, Coron, Palawan, Philippines'
   rating: 4.7
-  userRatingsTotal: 554
+  userRatingsTotal: 569
   googleMapsUrl: >-
     https://maps.google.com/?cid=9033288315603804292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       into a single half- or full-day tour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-02'
 ---
 
 ## Why Kayangan Lake pulls people in

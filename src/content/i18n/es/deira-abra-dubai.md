@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: deira-abra-dubai
-srcHash: 'a99739b907b4'
+srcHash: '442e1e08c138'
 title: 'Abra de Dubái: guía de viaje de Deira (4.7★)'
-description: 'La abra de Deira cruza la ría de Dubái (Dubai Creek) las 24 horas por una tarifa muy económica y, en unos cinco a diez minutos, le deja en Al Seef o Al Fahidi, en la orilla de Bur Dubai. 4.7★ (573 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'La abra de Deira cruza la ría de Dubái (Dubai Creek) las 24 horas por una tarifa muy económica y, en unos cinco a diez minutos, le deja en Al Seef o Al Fahidi, en la orilla de Bur Dubai. 4.7★ (613 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La abra de Deira funciona las 24 horas y cruza la ría de Dubái (Dubai Creek) por una tarifa muy económica. En unos cinco a diez minutos llega a Al Seef o Al Fahidi, en la orilla de Bur Dubai. Si va un fin de semana entre las 8am y las 10am, encontrará la barca casi vacía y una luz matinal muy suave. Conviene evitar la franja de 6pm–11pm, cuando a todo el mundo se le ocurre lo mismo y se forman aglomeraciones.
 faq:
   - q: ¿Cuánto cuesta el trayecto en abra?

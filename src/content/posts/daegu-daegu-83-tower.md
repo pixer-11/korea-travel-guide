@@ -26,7 +26,7 @@ place:
   name: Daegu 83 Tower
   address: '200 Duryugongwon-ro, Dalseo District, Daegu, South Korea'
   rating: 4.4
-  userRatingsTotal: 5256
+  userRatingsTotal: 5289
   googleMapsUrl: >-
     https://maps.google.com/?cid=1122512097035319705&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       next door, known for its night-time LED displays.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

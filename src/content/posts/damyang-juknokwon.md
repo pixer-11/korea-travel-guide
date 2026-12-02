@@ -22,7 +22,7 @@ place:
   name: Juknokwon
   address: '119 Jungnogwon-ro, Damyang-eup, Damyang, Jeollanam-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 11260
+  userRatingsTotal: 11299
   googleMapsUrl: >-
     https://maps.google.com/?cid=1813068197343613101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       Damyang-eup.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

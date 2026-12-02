@@ -31,7 +31,7 @@ place:
     J. Palma Gil St, Poblacion District, Davao City, 8000 Davao del Sur,
     Philippines
   rating: 4.5
-  userRatingsTotal: 5571
+  userRatingsTotal: 5635
   googleMapsUrl: >-
     https://maps.google.com/?cid=11778026473717501466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 The gate itself tells you what kind of park this is: tall, deliberately grand, flanked by tropical planting that makes the downtown traffic on J. Palma Gil Street feel like it belongs to another city entirely. Step through and the noise drops away almost immediately, replaced by the click of cicadas and the splash coming from the central fountain area.
 

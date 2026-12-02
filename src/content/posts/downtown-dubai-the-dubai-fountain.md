@@ -3,7 +3,7 @@ title: 'The Dubai Fountain: Downtown Dubai Travel Guide (4.8★)'
 description: >-
   The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa,
   with jets shooting up to 140 meters in time with music and colored lights.
-  4.8★ (138,727 reviews) — what visitors say, hours, and tips.
+  4.8★ (139,098 reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Downtown Dubai
 category: hidden-gem
@@ -26,7 +26,7 @@ place:
   name: The Dubai Fountain
   address: Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates
   rating: 4.8
-  userRatingsTotal: 138727
+  userRatingsTotal: 139098
   googleMapsUrl: >-
     https://maps.google.com/?cid=4502866564103614152&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       helps you get a decent spot at the rail.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

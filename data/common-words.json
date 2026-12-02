@@ -1,7 +1,7 @@
 {
  "_comment": "Ordinary English words, measured from our own guides (mid-sentence lower case >= threshold). Rebuild with scripts/build-common-words.mjs — do not hand-edit.",
  "threshold": 4,
- "posts": 4355,
+ "posts": 4360,
  "words": [
   "aarti",
   "abalone",
@@ -4137,6 +4137,7 @@
   "flowing",
   "flown",
   "flows",
+  "fluency",
   "fluent",
   "fluently",
   "fluid",
@@ -10980,6 +10981,7 @@
   "tavern",
   "taverns",
   "tax",
+  "taxes",
   "taxi",
   "taxidermied",
   "taxidermy",

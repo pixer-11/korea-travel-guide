@@ -2,7 +2,7 @@
 title: 'At The Top, Burj Khalifa: Downtown Dubai Travel Guide (4.2★)'
 description: >-
   At The Top, Burj Khalifa is open daily from 10am to 8pm, with entry to Level
-  124 and 125 (and Level 148 on premium tickets). 4.2★ (6,072 reviews) — what
+  124 and 125 (and Level 148 on premium tickets). 4.2★ (6,062 reviews) — what
   visitors say, hours, and tips.
 country: United Arab Emirates
 region: Downtown Dubai
@@ -29,7 +29,7 @@ place:
     Blvd Dubai Unit LG - 089 - burj khalifa - Sheikh Mohammed bin Rashid Blvd -
     Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates
   rating: 4.2
-  userRatingsTotal: 6072
+  userRatingsTotal: 6062
   googleMapsUrl: >-
     https://maps.google.com/?cid=4672611380277914881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       Burj Khalifa entrance on the lower ground floor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

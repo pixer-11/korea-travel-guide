@@ -3,7 +3,7 @@ title: 'Etihad Museum: Dubai Travel Guide (4.6★)'
 description: >-
   The Etihad Museum sits on Jumeira Street where the UAE's founding fathers
   signed the 1971 union agreement, and its swooping white "manuscript" roofline
-  is worth seeing even before you step inside. 4.6★ (3,287 reviews) — what
+  is worth seeing even before you step inside. 4.6★ (3,382 reviews) — what
   visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
@@ -31,7 +31,7 @@ place:
   name: Etihad Museum
   address: Jumeira St - Jumeira First - Al Mina - Dubai - United Arab Emirates
   rating: 4.6
-  userRatingsTotal: 3287
+  userRatingsTotal: 3382
   googleMapsUrl: >-
     https://maps.google.com/?cid=8517859320716007638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       making it easy to build a half-day around this part of Jumeira.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 You spot the roofline before anything else. Seven curved white pillars rise out of the ground like pages caught mid-turn, each representing one of the seven emirates that signed the union in 1971. That structural gesture isn't decoration. It's the whole point of the building, and it sets the tone for what's inside.

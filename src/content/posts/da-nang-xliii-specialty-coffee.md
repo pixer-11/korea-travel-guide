@@ -20,7 +20,7 @@ place:
   name: XLIII Specialty Coffee
   address: 'Lô 419, 422 Ngô Thì Sĩ, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam'
   rating: 4.7
-  userRatingsTotal: 9873
+  userRatingsTotal: 10543
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=5867309689396930543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -89,7 +89,7 @@ faq:
       Yes — it's close to the Marble Mountains and a short ride from My Khe
       Beach, making it an easy midday stop between the two.
 aiGenerated: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 draft: true
 ---
 

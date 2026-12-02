@@ -3,7 +3,7 @@ title: 'Daegu National Museum: Travel Guide (4.4★)'
 description: >-
   Daegu National Museum, in Suseong District, is a free heritage museum covering
   ancient Korean history, Buddhist stone pagodas, and traditional dome-shaped
-  houses from the region. 4.4★ (1,700 reviews) — what visitors say, hours, and
+  houses from the region. 4.4★ (1,710 reviews) — what visitors say, hours, and
   tips.
 country: South Korea
 region: Daegu
@@ -29,7 +29,7 @@ place:
   name: Daegu National Museum
   address: '321 Cheongho-ro, Suseong District, Daegu, South Korea'
   rating: 4.4
-  userRatingsTotal: 1700
+  userRatingsTotal: 1710
   googleMapsUrl: >-
     https://maps.google.com/?cid=10854536160669132973&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       reconstructions thoroughly.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 ## Why go
 

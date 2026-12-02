@@ -1,6 +1,10 @@
 ---
 title: 'Nazar Kebab: Where to Eat in Daegu'
-description: 'Nazar Kebab is a Turkish/Middle Eastern kebab counter in the Dongseong-ro shopping district of Jung-gu, Daegu — a reliable, affordable stop for döner, İskender, and lahmacun-style flatbreads when you need a break from Korean food.'
+description: >-
+  Nazar Kebab is a Turkish/Middle Eastern kebab counter in the Dongseong-ro
+  shopping district of Jung-gu, Daegu — a reliable, affordable stop for döner,
+  İskender, and lahmacun-style flatbreads when you need a break from Korean
+  food.
 country: South Korea
 region: Daegu
 category: restaurant
@@ -22,7 +26,7 @@ place:
   name: Nazar Kebab
   address: '58-19 Dongseong-ro 3-gil, Jung-gu, Daegu, South Korea'
   rating: 4.4
-  userRatingsTotal: 470
+  userRatingsTotal: 476
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=1644819702415925248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -83,7 +87,7 @@ faq:
       reach, and the entire Dongseong-ro shopping strip is walkable from the
       restaurant's door.
 aiGenerated: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 ## Why go
 

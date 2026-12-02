@@ -29,7 +29,7 @@ place:
   name: The Marble Mountains
   address: '81 Huyền Trân Công Chúa, Hoà Hải, Ngũ Hành Sơn, Đà Nẵng 550000, Vietnam'
   rating: 4.4
-  userRatingsTotal: 42536
+  userRatingsTotal: 43977
   googleMapsUrl: >-
     https://maps.google.com/?cid=13577824764986909893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,7 +101,7 @@ faq:
       for an easy browse.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-02'
 ---
 
 ## Why go

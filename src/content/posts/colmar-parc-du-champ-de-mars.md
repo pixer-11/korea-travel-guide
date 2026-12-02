@@ -2,7 +2,7 @@
 title: 'Parc du Champ de Mars: Colmar Travel Guide (4.5★)'
 description: >-
   Parc du Champ de Mars is Colmar's main green space, a few minutes' walk east
-  of the Old Town on Avenue de la République, open around the clock. 4.5★ (7,330
+  of the Old Town on Avenue de la République, open around the clock. 4.5★ (7,450
   reviews) — what visitors say, hours, and tips.
 country: France
 region: Colmar
@@ -20,7 +20,7 @@ place:
   name: Parc du Champ de Mars
   address: 'Av. de la République, 68000 Colmar, France'
   rating: 4.5
-  userRatingsTotal: 7330
+  userRatingsTotal: 7450
   googleMapsUrl: >-
     https://maps.google.com/?cid=15620016729369929810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
     a: 'No, it''s a free, open public park with no ticket or reservation required.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-08-31'
+updatedDate: '2026-12-02'
 ---
 ## Why go
 
