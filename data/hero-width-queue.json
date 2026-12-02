@@ -4001,7 +4001,9 @@
   "cotai-londoner-galleries\u0001https://fastly.4sqi.net/img/general/original/536782698_3RRePCNfS3MVxb08tzsbel6xNxc3XeTG0BLLsXqTT2M.jpg": 1440,
   "koh-tao-john-suwan-viewpoint\u0001https://fastly.4sqi.net/img/general/original/507432874_-ddF5DPeb63PrXnknPJVP3RI6uJgnzu-Eks6NhPKl2c.jpg": 1440,
   "labuan-bajo-puncak-waringin\u0001https://fastly.4sqi.net/img/general/original/6771764_c1GWzbrrRd9yyrEGo7PLM9FwL47EywJieeWgu1xbRgA.jpg": 1920,
-  "quebec-city-chez-biceps-bbq\u0001https://fastly.4sqi.net/img/general/original/9975360_Fl3Vq9Uttec2ZRgC6WILFNeSON39agdbQafv9ikECoQ.jpg": 1920
+  "quebec-city-chez-biceps-bbq\u0001https://fastly.4sqi.net/img/general/original/9975360_Fl3Vq9Uttec2ZRgC6WILFNeSON39agdbQafv9ikECoQ.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4132,8 +4134,8 @@
   },
   "nagoya-asian-games-2026": {
    "width": 960,
-   "attempts": 13,
-   "nextTry": "2026-12-02",
+   "attempts": 14,
+   "nextTry": "2026-12-09",
    "flaggedAt": "2026-09-02",
    "lastResult": "no-wider"
   },
@@ -4209,15 +4211,15 @@
   },
   "hong-kong-fello": {
    "width": 1080,
-   "attempts": 10,
-   "nextTry": "2026-12-02",
+   "attempts": 11,
+   "nextTry": "2026-12-09",
    "flaggedAt": "2026-09-18",
    "lastResult": "no-wider"
   },
   "hiroshima-hiroshima-botanical-garden": {
    "width": 800,
-   "attempts": 10,
-   "nextTry": "2026-12-02",
+   "attempts": 11,
+   "nextTry": "2026-12-09",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4251,8 +4253,8 @@
   },
   "barcelona-chambacu": {
    "width": 1103,
-   "attempts": 8,
-   "nextTry": "2026-12-02",
+   "attempts": 9,
+   "nextTry": "2026-12-09",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4544,5 +4546,5 @@
    "flaggedAt": "2026-12-01"
   }
  },
- "updated": "2026-12-02T08:05:30.767Z"
+ "updated": "2026-12-02T19:38:11.771Z"
 }

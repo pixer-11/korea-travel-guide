@@ -4919,6 +4919,12 @@
   "reason": "publish gate: Belfast skyline view from The Dome observation deck",
   "at": "2026-10-01T14:44:18.534Z"
  },
+ "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
+  "slug": "belfast-the-dome",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Interior of The Dome, Belfast's iconic geodesic structure",
+  "at": "2026-12-02T19:36:30.319Z"
+ },
  "belfast-titanic-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/c/c0/Titanic_Belfast_HDR.jpg": {
   "slug": "belfast-titanic-belfast",
   "verdict": "MATCH",
@@ -8015,8 +8021,8 @@
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
-  "reason": "patrol replace: Chamonix cable car station with branded gondola visible",
-  "at": "2026-11-29T19:36:18.939Z"
+  "reason": "patrol replace: Chamonix cable car station with 70 ans banner visible",
+  "at": "2026-12-02T19:36:49.381Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -13679,8 +13685,8 @@
  "hangzhou-zhejiang-art-museum\u0001https://live.staticflickr.com/91/282085595_42fc21b782_k.jpg": {
   "slug": "hangzhou-zhejiang-art-museum",
   "verdict": "MISMATCH",
-  "reason": "patrol reject: Lion statue, unrelated to art museum building",
-  "at": "2026-11-29T09:27:10.215Z"
+  "reason": "patrol reject: Stone lion statue, unrelated to art museum subject",
+  "at": "2026-12-02T19:36:15.948Z"
  },
  "hangzhou-zhejiang-art-museum\u0001https://upload.wikimedia.org/wikipedia/commons/1/1d/Bowl%2C_Guan_ware%2C_Hangzhou%2C_Zhejiang_province%2C_China%2C_Southern_Song_dynasty%2C_12th-13th_century_AD%2C_stoneware_with_Guan_glaze_-_Freer_Gallery_of_Art_-_DSC05570.JPG": {
   "slug": "hangzhou-zhejiang-art-museum",

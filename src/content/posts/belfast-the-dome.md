@@ -1,59 +1,57 @@
 ---
-title: "The Dome: Belfast Travel Guide (4.0★)"
-description: "The Dome is the glass viewing gallery on top of Victoria Square shopping centre in Belfast City Centre (BT1 4QL), with 360-degree views across the city to Cave Hill and the Harland & Wolff cranes. 4.0★ (124 reviews) — what visitors say, hours, and tips."
-country: "United Kingdom"
-region: "Belfast"
-category: "hidden-gem"
-pubDate: "2026-10-01T14:44:22.521Z"
+title: 'The Dome: Belfast Travel Guide (4.0★)'
+description: The Dome is the glass viewing gallery on top of Victoria Square shopping centre in Belfast City Centre (BT1 4QL), with 360-degree views across the city to Cave Hill and the Harland & Wolff cranes. 4.0★ (124 reviews) — what visitors say, hours, and tips.
+country: United Kingdom
+region: Belfast
+category: hidden-gem
+pubDate: '2026-10-01T14:44:22.521Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg"
-  credit: "Photo: Simon Burchell / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:The_Dome,_Victoria_Square,_Belfast_06.jpg"
-  via: "act"
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg
+  credit: 'Photo: Simon Burchell / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:The_Dome,_Victoria_Square,_Belfast_09.jpg
   focus:
     x: 50
-    y: 40
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Dome%2C_Victoria_Square%2C_Belfast_01.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_01.jpg"
-    credit: "Photo: Simon Burchell / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:The_Dome,_Victoria_Square,_Belfast_01.jpg"
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Dome%2C_Victoria_Square%2C_Belfast_01.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_01.jpg
+    credit: 'Photo: Simon Burchell / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:The_Dome,_Victoria_Square,_Belfast_01.jpg
 place:
-  id: "ChIJH_qck3sJYUgRx0TPw_U0BQk"
-  name: "The Dome"
-  address: "City Centre, Belfast BT1 4QL, UK"
+  id: ChIJH_qck3sJYUgRx0TPw_U0BQk
+  name: The Dome
+  address: City Centre, Belfast BT1 4QL, UK
   rating: 4
   userRatingsTotal: 124
-  googleMapsUrl: "https://maps.google.com/?cid=649983951381677255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=649983951381677255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 54.5983306
   lng: -5.9251697
   openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 1:00 – 6:00 PM"
+    - 'Monday: 10:00 AM – 6:00 PM'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 1:00 – 6:00 PM'
 tags:
-  - "belfast"
-  - "hidden gem"
-quickAnswer: "The Dome is the glass viewing gallery on top of Victoria Square shopping centre in Belfast City Centre (BT1 4QL), with 360-degree views across the city to Cave Hill and the Harland & Wolff cranes. It opens 10am to 6pm Monday to Saturday and 1pm to 6pm on Sunday. Allow 20 to 30 minutes, and pair it with the Albert Memorial Clock or St George's Market, both a short walk away."
+  - belfast
+  - hidden gem
+quickAnswer: The Dome is the glass viewing gallery on top of Victoria Square shopping centre in Belfast City Centre (BT1 4QL), with 360-degree views across the city to Cave Hill and the Harland & Wolff cranes. It opens 10am to 6pm Monday to Saturday and 1pm to 6pm on Sunday. Allow 20 to 30 minutes, and pair it with the Albert Memorial Clock or St George's Market, both a short walk away.
 faq:
-  - q: "Where exactly is The Dome in Belfast?"
-    a: "It is the glass viewing gallery on the roof of Victoria Square shopping centre in Belfast City Centre, postcode BT1 4QL, between Chichester Street and Ann Street. Follow signs from the upper floors of the centre."
-  - q: "What are The Dome's opening hours?"
-    a: "10am to 6pm Monday to Saturday, and 1pm to 6pm on Sunday. It does not open on Sunday mornings. Check the Victoria Square website before visiting."
-  - q: "How long should I spend at The Dome?"
-    a: "Allow 20 to 30 minutes to walk the full circle of the gallery and pick out the landmarks. That leaves time for St George's Market or the Albert Memorial Clock nearby."
-  - q: "What can you see from The Dome?"
-    a: "You can see the Samson and Goliath cranes at Harland & Wolff, Cave Hill, Black Mountain, Belfast City Hall, the River Lagan and, on clear days, Belfast Lough."
-  - q: "How do I get to The Dome by public transport?"
-    a: "Lanyon Place station is about a ten-minute walk away. Several Glider and city bus routes also stop on the streets around the city centre near Victoria Square."
+  - q: Where exactly is The Dome in Belfast?
+    a: It is the glass viewing gallery on the roof of Victoria Square shopping centre in Belfast City Centre, postcode BT1 4QL, between Chichester Street and Ann Street. Follow signs from the upper floors of the centre.
+  - q: What are The Dome's opening hours?
+    a: 10am to 6pm Monday to Saturday, and 1pm to 6pm on Sunday. It does not open on Sunday mornings. Check the Victoria Square website before visiting.
+  - q: How long should I spend at The Dome?
+    a: Allow 20 to 30 minutes to walk the full circle of the gallery and pick out the landmarks. That leaves time for St George's Market or the Albert Memorial Clock nearby.
+  - q: What can you see from The Dome?
+    a: You can see the Samson and Goliath cranes at Harland & Wolff, Cave Hill, Black Mountain, Belfast City Hall, the River Lagan and, on clear days, Belfast Lough.
+  - q: How do I get to The Dome by public transport?
+    a: Lanyon Place station is about a ten-minute walk away. Several Glider and city bus routes also stop on the streets around the city centre near Victoria Square.
 aiGenerated: true
-draft: true
 ---
 
 ## A glass lid over the shopping centre
