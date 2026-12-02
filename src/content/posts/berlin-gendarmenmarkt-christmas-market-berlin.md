@@ -10,7 +10,6 @@ eventEndDate: '2026-12-31'
 eventRecurring: true
 eventVenue: Gendarmenmarkt
 eventFactsAsked: true
-gallery: []
 tags:
   - berlin
   - event
@@ -28,6 +27,14 @@ faq:
     a: The French and German Cathedrals and the Konzerthaus surround the market. Unter den Linden, Friedrichstraße and Checkpoint Charlie are all within a short walk.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_01.jpg/3840px-2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_01.jpg
+  credit: 'Photo: Sergey Galyonkin / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:2016-11-22_Christmas_market_on_Gendarmenmarkt,_Berlin_01.jpg
+  focus:
+    x: 60
+    'y': 40
 ---
 
 ## Two domes and a concert hall

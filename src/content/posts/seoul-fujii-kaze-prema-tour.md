@@ -13,6 +13,14 @@ eventPerformer:
   name: Fujii Kaze
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Skyline_view_from_Seoul_City_%28South_Korea%29.jpg'
+  credit: 'Photo: Flickr - Laurie Nevay / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_view_from_Seoul_City_(South_Korea).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - seoul

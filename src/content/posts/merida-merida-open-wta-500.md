@@ -13,6 +13,14 @@ eventOrganizer:
   name: WTA
   url: https://www.wtatennis.com/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Skyline_M%C3%A9rida_Yucatan.jpg/1280px-Skyline_M%C3%A9rida_Yucatan.jpg'
+  credit: 'Photo: J. Magno (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'File:Skyline Mérida Yucatan.jpg'
+  focus:
+    x: 35
+    y: 25
 gallery: []
 tags:
   - mérida

@@ -13,6 +13,14 @@ eventOrganizer:
   name: Sydney Festival
   url: https://www.sydneyfestival.org.au
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sydney_%28AU%29%2C_Skyline_--_2019_--_2287.jpg/3840px-Sydney_%28AU%29%2C_Skyline_--_2019_--_2287.jpg'
+  credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Skyline_--_2019_--_2287.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - sydney

@@ -10,7 +10,6 @@ eventEndDate: '2026-12-28'
 eventRecurring: true
 eventVenue: Riverside Park
 eventFactsAsked: true
-gallery: []
 tags:
   - taupō
   - event
@@ -28,6 +27,14 @@ faq:
     a: A riverside track runs from town to Spa Thermal Park, where the warm Otumuheke Stream meets the river. The same track carries on to Huka Falls, about 5 km away. The beaches along Lake Terrace are popular for swimming.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Riverside_Park_693.jpg
+  credit: 'Photo: Cmadler / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Riverside_Park_693.jpg
+  focus:
+    x: 60
+    'y': 45
 ---
 
 ## Two days where the lake becomes a river

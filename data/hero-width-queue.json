@@ -4036,7 +4036,15 @@
   "singapore-singapore-art-week-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Singapore_Art_Museum_-_20131211.jpg/3840px-Singapore_Art_Museum_-_20131211.jpg": 3840,
   "tashkent-bel-suono-three-pianos-show\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Tashkent%2C_Peoples_Friendship_Palace_%286241108689%29.jpg/3840px-Tashkent%2C_Peoples_Friendship_Palace_%286241108689%29.jpg": 3840,
   "tokyo-wrestle-kingdom-new-japan-pro-wrestling\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Tokyo_Dome_2.jpg/3840px-Tokyo_Dome_2.jpg": 3840,
-  "turin-irama-a-chi-ci-sara-sempre-palasport-tour\u0001https://upload.wikimedia.org/wikipedia/commons/2/2d/Irama_%28Feb_2024%29.png": 1920
+  "turin-irama-a-chi-ci-sara-sempre-palasport-tour\u0001https://upload.wikimedia.org/wikipedia/commons/2/2d/Irama_%28Feb_2024%29.png": 1920,
+  "beijing-dan-chyi-2026-concert-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dan_%2B_Shay_in_concert_2017.jpg/3840px-Dan_%2B_Shay_in_concert_2017.jpg": 3840,
+  "beijing-world-aquatics-swimming-championships-25m-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/World_Aquatics_launches_Discover_Water_-_4.jpg/3840px-World_Aquatics_launches_Discover_Water_-_4.jpg": 3840,
+  "berlin-gendarmenmarkt-christmas-market-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_01.jpg/3840px-2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_01.jpg": 3840,
+  "chiang-mai-chiang-mai-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_%282026%29_-_IMG_05.jpg/3840px-Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_%282026%29_-_IMG_05.jpg": 3840,
+  "acapulco-abierto-mexicano-de-tenis-mexican-open\u0001https://upload.wikimedia.org/wikipedia/commons/8/89/Arena-GNP-seguros.jpg": 1280,
+  "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg/3840px-Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg": 3840,
+  "tashkent-christmas-songs-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Paavalinkirkko_Christmas_song_concert_2.jpg/3840px-Paavalinkirkko_Christmas_song_concert_2.jpg": 3840,
+  "taupo-le-currents-festival\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Riverside_Park_693.jpg": 2560
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4319,15 +4327,15 @@
   },
   "istanbul-araf": {
    "width": 1080,
-   "attempts": 6,
-   "nextTry": "2026-12-02",
+   "attempts": 7,
+   "nextTry": "2026-12-09",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
   "istanbul-istanbul-marathon": {
    "width": 1024,
-   "attempts": 6,
-   "nextTry": "2026-12-02",
+   "attempts": 7,
+   "nextTry": "2026-12-09",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4579,5 +4587,5 @@
    "flaggedAt": "2026-12-01"
   }
  },
- "updated": "2026-12-02T21:30:56.949Z"
+ "updated": "2026-12-02T21:43:41.008Z"
 }

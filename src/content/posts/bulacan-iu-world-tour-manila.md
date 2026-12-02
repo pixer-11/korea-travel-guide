@@ -16,6 +16,14 @@ eventPerformer:
   name: IU
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/0456Plaridel_Bulacan_Landmarks_15.jpg/1280px-0456Plaridel_Bulacan_Landmarks_15.jpg'
+  credit: 'Photo: Judgefloro (CC0)'
+  license: wikimedia
+  source: 'File:0456Plaridel Bulacan Landmarks 15.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - bulacan

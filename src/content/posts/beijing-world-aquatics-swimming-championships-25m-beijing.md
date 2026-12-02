@@ -13,7 +13,6 @@ eventOrganizer:
   name: World Aquatics
   url: https://www.worldaquatics.com
 eventFactsAsked: true
-gallery: []
 tags:
   - beijing
   - event
@@ -31,6 +30,16 @@ faq:
     a: The Bird's Nest (Beijing National Stadium) is directly across the Olympic Green. Both stadiums are lit at night, and many fans walk the plaza between sessions.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/World_Aquatics_launches_Discover_Water_-_4.jpg/3840px-World_Aquatics_launches_Discover_Water_-_4.jpg
+  credit: 'Photo: DarDarCH / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:World_Aquatics_launches_Discover_Water_-_4.jpg
+  focus:
+    x: 41
+    'y': 21
+    top: 15
+    bottom: 26
 ---
 
 ## Six days of short-course racing

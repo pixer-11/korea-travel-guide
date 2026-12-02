@@ -12,6 +12,14 @@ eventOrganizer:
   name: Team Matutum
   url: https://teammatutum.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/City_Hall%2C_General_Santos_City%2C_Philippines.JPG/1280px-City_Hall%2C_General_Santos_City%2C_Philippines.JPG'
+  credit: 'Photo: Ryan Jose Ruiz III (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'File:City Hall, General Santos City, Philippines.JPG'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - general santos city

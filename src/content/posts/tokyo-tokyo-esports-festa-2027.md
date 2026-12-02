@@ -16,6 +16,14 @@ eventOffers:
   free: true
   currency: JPY
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tokyo-International-Forum_Square.jpg/3840px-Tokyo-International-Forum_Square.jpg'
+  credit: 'Photo: MaedaAkihiko / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Tokyo-International-Forum_Square.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - tokyo

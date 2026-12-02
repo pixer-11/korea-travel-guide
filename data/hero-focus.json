@@ -8926,5 +8926,125 @@
    "x": 50,
    "y": 40
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Abu_Dhabi_skyline_-_corniche.jpg/3840px-Abu_Dhabi_skyline_-_corniche.jpg": {
+  "w": 3840,
+  "h": 3351,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Drive_in_Adelaide%2C_July_2026_%28028A8478%29.jpg/3840px-The_Drive_in_Adelaide%2C_July_2026_%28028A8478%29.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/0456Plaridel_Bulacan_Landmarks_15.jpg/1280px-0456Plaridel_Bulacan_Landmarks_15.jpg": {
+  "w": 1280,
+  "h": 960,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cairo-skyline.jpg": {
+  "w": 1557,
+  "h": 1219,
+  "focus": {
+   "x": 65,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/City_Hall%2C_General_Santos_City%2C_Philippines.JPG/1280px-City_Hall%2C_General_Santos_City%2C_Philippines.JPG": {
+  "w": 1280,
+  "h": 960,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Goyang.jpg/3840px-Goyang.jpg": {
+  "w": 3840,
+  "h": 2162,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hobart-Tasmania-Australia16.JPG": {
+  "w": 3789,
+  "h": 2526,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kota_Kinabalu_panorama_from_the_air.jpg/3840px-Kota_Kinabalu_panorama_from_the_air.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Skyline_M%C3%A9rida_Yucatan.jpg/1280px-Skyline_M%C3%A9rida_Yucatan.jpg": {
+  "w": 1280,
+  "h": 720,
+  "focus": {
+   "x": 35,
+   "y": 25
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Parvis_de_la_D%C3%A9fense_%2850030235467%29.jpg/3840px-Parvis_de_la_D%C3%A9fense_%2850030235467%29.jpg": {
+  "w": 3840,
+  "h": 2561,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/bb/Skyline_view_from_Seoul_City_%28South_Korea%29.jpg": {
+  "w": 2736,
+  "h": 1824,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sydney_%28AU%29%2C_Skyline_--_2019_--_2287.jpg/3840px-Sydney_%28AU%29%2C_Skyline_--_2019_--_2287.jpg": {
+  "w": 3840,
+  "h": 1280,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/3/36/Qingpu%2C_Taoyuan_City_Skyline_2024.jpg": {
+  "w": 2552,
+  "h": 1280,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/View_from_Hotel_Uzbekistan_in_Tashkent_3.jpg/3840px-View_from_Hotel_Uzbekistan_in_Tashkent_3.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tokyo-International-Forum_Square.jpg/3840px-Tokyo-International-Forum_Square.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
  }
 }

@@ -13,7 +13,6 @@ eventOrganizer:
   name: ATP / Mextenis
   url: https://abiertomexicanodetenis.com
 eventFactsAsked: true
-gallery: []
 tags:
   - acapulco
   - event
@@ -31,6 +30,14 @@ faq:
     a: Many stay in Acapulco Diamante to keep the trip to the arena short. Others choose the Costera Miguel Alemán on the main bay and take a taxi out to the matches.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/8/89/Arena-GNP-seguros.jpg
+  credit: 'Photo: Abierto Méxicano de Tenis / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Arena-GNP-seguros.jpg
+  focus:
+    x: 50
+    'y': 40
 ---
 
 ## A last week of tennis by the Pacific

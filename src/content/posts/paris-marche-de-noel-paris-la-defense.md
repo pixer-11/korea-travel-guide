@@ -13,6 +13,14 @@ eventOffers:
   free: true
   currency: EUR
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Parvis_de_la_D%C3%A9fense_%2850030235467%29.jpg/3840px-Parvis_de_la_D%C3%A9fense_%2850030235467%29.jpg'
+  credit: 'Photo: Martin Pettitt from Bury St Edmunds, UK / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Parvis_de_la_D%C3%A9fense_(50030235467).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - paris

@@ -10,7 +10,6 @@ eventEndDate: '2026-12-25'
 eventRecurring: true
 eventVenue: Turkistan Concert Hall
 eventFactsAsked: true
-gallery: []
 tags:
   - tashkent
   - event
@@ -28,6 +27,16 @@ faq:
     a: Coats go to the cloakroom (garderob) in exchange for a numbered token. Staff speak Uzbek and Russian, and payment in Uzbek sum by local card, app or cash is the norm.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Paavalinkirkko_Christmas_song_concert_2.jpg/3840px-Paavalinkirkko_Christmas_song_concert_2.jpg
+  credit: 'Photo: Ypsilon from Finland / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Paavalinkirkko_Christmas_song_concert_2.jpg
+  focus:
+    x: 50
+    'y': 48
+    top: 44
+    bottom: 52
 ---
 
 ## One night, one hall

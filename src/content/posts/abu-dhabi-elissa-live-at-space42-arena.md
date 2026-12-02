@@ -13,6 +13,14 @@ eventPerformer:
   name: Elissa
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Abu_Dhabi_skyline_-_corniche.jpg/3840px-Abu_Dhabi_skyline_-_corniche.jpg'
+  credit: 'Photo: Sabithnav / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_skyline_-_corniche.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - abu dhabi

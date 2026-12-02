@@ -13,6 +13,14 @@ eventOrganizer:
   name: ATP / WTA
   url: https://www.atptour.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/The_Drive_in_Adelaide%2C_July_2026_%28028A8478%29.jpg/3840px-The_Drive_in_Adelaide%2C_July_2026_%28028A8478%29.jpg'
+  credit: 'Photo: Yu Chu Chin / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:The_Drive_in_Adelaide,_July_2026_(028A8478).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - adelaide

@@ -10,6 +10,14 @@ eventEndDate: '2026-12-19'
 eventRecurring: true
 eventVenue: Citadel Plaza
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/Cairo-skyline.jpg'
+  credit: 'Photo: Ahmed Atef (El-Mosawer) / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Cairo-skyline.jpg'
+  focus:
+    x: 65
+    y: 45
 gallery: []
 tags:
   - cairo

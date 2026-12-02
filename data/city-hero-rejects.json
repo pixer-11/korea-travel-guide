@@ -734,5 +734,25 @@
  "cover:Taguig\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/171Pateros_Taguig_City_Landmarks_Heritage_36.jpg/1280px-171Pateros_Taguig_City_Landmarks_Heritage_36.jpg": {
   "reason": "Photo of a banner/sign, not a place view",
   "at": "2026-11-30T08:34:00.689Z"
+ },
+ "London @ National Gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/National_Gallery%2C_London_%2829_December_2023%29_14.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_14.jpg": {
+  "reason": "Interior gallery wall of paintings, not a representative exterior view",
+  "at": "2026-12-02T21:45:28.721Z"
+ },
+ "London @ National Gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/National_Gallery%2C_London_%2829_December_2023%29_32.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_32.jpg": {
+  "reason": "Generic gallery room, not recognizable National Gallery exterior/interior view",
+  "at": "2026-12-02T21:45:30.022Z"
+ },
+ "London @ National Gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/National_Gallery%2C_London_%2829_December_2023%29_33.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_33.jpg": {
+  "reason": "Photo of signage/map, not the venue itself",
+  "at": "2026-12-02T21:45:32.249Z"
+ },
+ "London @ National Gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/National_Gallery%2C_London_%2829_December_2023%29_18.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_18.jpg": {
+  "reason": "Incidental ceiling detail, not recognizable National Gallery view",
+  "at": "2026-12-02T21:45:38.156Z"
+ },
+ "Tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/f/f7/Ilham_Aliyev_visited_Independence_Monument_in_Tashkent_08.jpg": {
+  "reason": "Focus is on people walking, not a city view",
+  "at": "2026-12-02T21:46:13.368Z"
  }
 }

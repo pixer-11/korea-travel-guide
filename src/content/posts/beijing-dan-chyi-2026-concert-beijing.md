@@ -13,7 +13,6 @@ eventPerformer:
   name: Dan Chyi
   kind: person
 eventFactsAsked: true
-gallery: []
 tags:
   - beijing
   - event
@@ -31,6 +30,16 @@ faq:
     a: The Bird's Nest (National Stadium) and the Water Cube (National Aquatics Center) are a short walk away on the Olympic Green. The Asian Games Village area just to the south has hotels and restaurants.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dan_%2B_Shay_in_concert_2017.jpg/3840px-Dan_%2B_Shay_in_concert_2017.jpg
+  credit: 'Photo: Jana Beamer / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Dan_%2B_Shay_in_concert_2017.jpg
+  focus:
+    x: 71
+    'y': 13
+    top: 7
+    bottom: 18
 ---
 
 ## Three nights to close the tour

@@ -14,15 +14,15 @@ eventOrganizer:
   url: https://www.operabale.gov.tr/en/directorates/istanbul-opera-ve-balesi-2
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Chor%C3%A9gies_d%27Orange_2008_Faust_02.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg/3840px-Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg
   credit: 'Photo: jean-louis zimmermann / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Chor%C3%A9gies_d%27Orange_2008_Faust_02.jpg
+  source: https://commons.wikimedia.org/wiki/File:Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg
   focus:
-    x: 60
-    'y': 49
-    top: 44
-    bottom: 53
+    x: 44
+    'y': 20
+    top: 15
+    bottom: 24
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Chor%C3%A9gies_d%27Orange_2008_Ren%C3%A9_Pape_et_Roberto_Aligna_dans_Faust.jpg
     credit: 'Photo: jean-louis zimmermann / Wikimedia Commons (CC BY 2.0)'
@@ -44,8 +44,6 @@ faq:
   - q: What should I wear to the opera in Istanbul?
     a: Smart casual is typical. Jackets and dresses are common, and neat jeans are fine, especially in the balconies. In December most people bring a warm coat and leave it at the cloakroom.
 aiGenerated: true
-draft: true
-heldReason: wrong-venue-photo
 ---
 
 ## A pact with the devil on Taksim Square

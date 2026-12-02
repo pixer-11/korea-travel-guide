@@ -13,6 +13,14 @@ eventPerformer:
   name: Yesung
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/36/Qingpu%2C_Taoyuan_City_Skyline_2024.jpg'
+  credit: 'Photo: Foxy1219 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Qingpu,_Taoyuan_City_Skyline_2024.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - taoyuan

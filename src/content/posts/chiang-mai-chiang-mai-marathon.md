@@ -10,7 +10,6 @@ eventEndDate: '2026-12-20'
 eventRecurring: true
 eventVenue: Tha Phae Gate
 eventFactsAsked: true
-gallery: []
 tags:
   - chiang mai
   - event
@@ -28,6 +27,14 @@ faq:
     a: Race day is a Sunday, so the Sunday Walking Street market runs along Ratchadamnoen Road from the gate in the evening. Wat Chedi Luang and Wat Phan Tao are a short walk into the Old City.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_%282026%29_-_IMG_05.jpg/3840px-Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_%282026%29_-_IMG_05.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_(2026)_-_IMG_05.jpg
+  focus:
+    x: 45
+    'y': 45
 ---
 
 ## A start line under the old city wall

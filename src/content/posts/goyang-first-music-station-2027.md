@@ -10,6 +10,14 @@ eventEndDate: '2027-01-31'
 eventRecurring: true
 eventVenue: KINTEX
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Goyang.jpg/3840px-Goyang.jpg'
+  credit: 'Photo: Brücke-Osteuropa / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Goyang.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - goyang

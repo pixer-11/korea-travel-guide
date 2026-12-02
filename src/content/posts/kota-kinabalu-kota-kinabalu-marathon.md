@@ -15,6 +15,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.jomrun.com/event/Kota-Kinabalu-Marathon-2027-Powered-By-JomRun
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kota_Kinabalu_panorama_from_the_air.jpg/3840px-Kota_Kinabalu_panorama_from_the_air.jpg'
+  credit: 'Photo: Jason Thien / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kota_Kinabalu_panorama_from_the_air.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - kota kinabalu

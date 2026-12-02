@@ -180,6 +180,48 @@
   "reason": "event publish gate: SEVENTEEN members shown, correct performer for event",
   "at": "2026-11-05T01:14:12.787Z"
  },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/0/0b/Metamorpha_elissa._-_Flickr_-_gailhampshire.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated subject: a butterfly, not event or venue",
+  "at": "2026-12-02T21:38:27.917Z"
+ },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/6/62/Elissa%2C_Mawazine%2C_Lalla_plus_-_Jun_26%2C_2019_09.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Crowd audience shown, not performer or venue itself",
+  "at": "2026-12-02T21:38:14.021Z"
+ },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/8/8e/Elissa%2C_Mawazine%2C_Lalla_plus_-_Jun_26%2C_2019_08.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Dark crowd photo, no performer or venue visible",
+  "at": "2026-12-02T21:38:16.128Z"
+ },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/a/ad/Metamorpha_elissa._Tribe_kallimini_-_Flickr_-_gailhampshire.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Image shows a butterfly, unrelated to concert event",
+  "at": "2026-12-02T21:38:29.439Z"
+ },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Lebanese_Singer_Elissa_visits_The_Cannes_International_Fashion_Photography_Festival.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Gallery event, not Elissa concert or arena venue",
+  "at": "2026-12-02T21:38:12.361Z"
+ },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/SHOOTING_ELISSA_FRIDAY_04_%287772215592%29.jpg/3840px-SHOOTING_ELISSA_FRIDAY_04_%287772215592%29.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated model photo, has watermark, not Elissa or venue",
+  "at": "2026-12-02T21:38:26.256Z"
+ },
+ "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Elissa_Silverman_and_Eric_Bunn.jpg/3840px-Elissa_Silverman_and_Eric_Bunn.jpg": {
+  "slug": "abu-dhabi-elissa-live-at-space42-arena",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated portrait, not Elissa or venue",
+  "at": "2026-12-02T21:38:21.234Z"
+ },
  "abu-dhabi-flavors-grill-abu-dhabi\u0001https://fastly.4sqi.net/img/general/original/544519003_cE15MyDdJ4GpQrq46OF5DXfam4CYyNNb9ek_W8vDMRI.jpg": {
   "slug": "abu-dhabi-flavors-grill-abu-dhabi",
   "verdict": "MATCH",
@@ -632,6 +674,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Temple of Nefertari facade at Abu Simbel accurately",
   "at": "2026-11-09T07:45:45.389Z"
+ },
+ "acapulco-abierto-mexicano-de-tenis-mexican-open\u0001https://upload.wikimedia.org/wikipedia/commons/5/5a/Abierto_de_Ajedrez_Mexicano.jpg": {
+  "slug": "acapulco-abierto-mexicano-de-tenis-mexican-open",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Chess match, unrelated to Mexican Open tennis event",
+  "at": "2026-12-02T21:38:41.867Z"
+ },
+ "acapulco-abierto-mexicano-de-tenis-mexican-open\u0001https://upload.wikimedia.org/wikipedia/commons/6/6e/Jazz_a_cielo_abierto_002.jpg": {
+  "slug": "acapulco-abierto-mexicano-de-tenis-mexican-open",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Concert scene, unrelated to tennis event or venue",
+  "at": "2026-12-02T21:38:43.667Z"
+ },
+ "acapulco-abierto-mexicano-de-tenis-mexican-open\u0001https://upload.wikimedia.org/wikipedia/commons/8/89/Arena-GNP-seguros.jpg": {
+  "slug": "acapulco-abierto-mexicano-de-tenis-mexican-open",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Tennis venue with blue courts, stadium architecture matches",
+  "at": "2026-12-02T21:38:48.540Z"
+ },
+ "acapulco-abierto-mexicano-de-tenis-mexican-open\u0001https://upload.wikimedia.org/wikipedia/commons/e/e6/Jazz_a_cielo_abierto_001.jpg": {
+  "slug": "acapulco-abierto-mexicano-de-tenis-mexican-open",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street musicians scene, unrelated to tennis event",
+  "at": "2026-12-02T21:38:45.486Z"
  },
  "adana-adana-half-marathon-17-adana-yar-maratonu\u0001https://upload.wikimedia.org/wikipedia/commons/b/ba/Adana_Half_Marathon_-_Post-marathon_Zumba.png": {
   "slug": "adana-adana-half-marathon-17-adana-yar-maratonu",
@@ -4681,6 +4747,12 @@
   "reason": "event-mode back-audit: Shows China Open venue entrance with event signage",
   "at": "2026-09-13T16:20:42.801Z"
  },
+ "beijing-dan-chyi-2026-concert-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dan_%2B_Shay_in_concert_2017.jpg/3840px-Dan_%2B_Shay_in_concert_2017.jpg": {
+  "slug": "beijing-dan-chyi-2026-concert-beijing",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Concert performance photo, plausibly Dan Chyi act",
+  "at": "2026-12-02T21:39:09.457Z"
+ },
  "beijing-dashu-canting\u0001https://fastly.4sqi.net/img/general/original/42933638_ZjB3MLZNlIAmr2qPWzsiTabnH4-aKuX963vHXExL0k4.jpg": {
   "slug": "beijing-dashu-canting",
   "verdict": "MISMATCH",
@@ -4816,6 +4888,24 @@
   "verdict": "MATCH",
   "reason": "publish gate: Building exterior clearly showing Wangfujing Bookstore signage at night",
   "at": "2026-09-27T07:49:11.985Z"
+ },
+ "beijing-world-aquatics-swimming-championships-25m-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/5/51/2017_World_Aquatics_Championships_20170722_160654.jpg": {
+  "slug": "beijing-world-aquatics-swimming-championships-25m-beijing",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows Hungary sign, unrelated to Beijing swimming venue",
+  "at": "2026-12-02T21:39:18.316Z"
+ },
+ "beijing-world-aquatics-swimming-championships-25m-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/8/8f/World_Aquatics_Championships_Barcelona_2013_-_Banner.JPG": {
+  "slug": "beijing-world-aquatics-swimming-championships-25m-beijing",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a banner/sign, not the venue itself",
+  "at": "2026-12-02T21:39:20.338Z"
+ },
+ "beijing-world-aquatics-swimming-championships-25m-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/World_Aquatics_launches_Discover_Water_-_4.jpg/3840px-World_Aquatics_launches_Discover_Water_-_4.jpg": {
+  "slug": "beijing-world-aquatics-swimming-championships-25m-beijing",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Swimming pool facility with aquatics branding visible",
+  "at": "2026-12-02T21:39:23.706Z"
  },
  "belek-ironman-70-3-turkey\u0001https://upload.wikimedia.org/wikipedia/commons/0/08/Belinda_Granger_wins_2013_Ironman_70.3_Taiwan.jpg": {
   "slug": "belek-ironman-70-3-turkey",
@@ -5230,6 +5320,18 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Authentic ramen bowl, Japanese cuisine consistent with venue",
   "at": "2026-10-05T21:31:15.643Z"
+ },
+ "berlin-gendarmenmarkt-christmas-market-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_01.jpg/3840px-2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_01.jpg": {
+  "slug": "berlin-gendarmenmarkt-christmas-market-berlin",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Christmas market stall at Gendarmenmarkt, Berlin",
+  "at": "2026-12-02T21:39:30.401Z"
+ },
+ "berlin-gendarmenmarkt-christmas-market-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_02.jpg/3840px-2016-11-22_Christmas_market_on_Gendarmenmarkt%2C_Berlin_02.jpg": {
+  "slug": "berlin-gendarmenmarkt-christmas-market-berlin",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Indoor tent restaurant interior, not Gendarmenmarkt market venue",
+  "at": "2026-12-02T21:39:26.724Z"
  },
  "berlin-german-masters-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Barry_Hawkins_2026_%281%29.jpg/3840px-Barry_Hawkins_2026_%281%29.jpg": {
   "slug": "berlin-german-masters-snooker",
@@ -8403,6 +8505,18 @@
   "verdict": "MISMATCH",
   "reason": "Street food cart, not a restaurant venue",
   "at": "2026-07-25T02:41:38.204Z"
+ },
+ "chiang-mai-chiang-mai-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_%282026%29_-_IMG_05.jpg/3840px-Chiang_Mai_-_Tha_Phae_Gate_%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B9%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%9E_%282026%29_-_IMG_05.jpg": {
+  "slug": "chiang-mai-chiang-mai-marathon",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Tha Phae Gate exterior, Chiang Mai's iconic landmark",
+  "at": "2026-12-02T21:40:07.497Z"
+ },
+ "chiang-mai-chiang-mai-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "chiang-mai-chiang-mai-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene, unrelated to Chiang Mai Marathon",
+  "at": "2026-12-02T21:40:04.726Z"
  },
  "chiang-mai-chiang-mai-national-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Chiang_Mai_National_Museum.jpg/1920px-Chiang_Mai_National_Museum.jpg": {
   "slug": "chiang-mai-chiang-mai-national-museum",
@@ -13727,8 +13841,8 @@
  "hangzhou-zhejiang-art-museum\u0001https://live.staticflickr.com/91/282085595_42fc21b782_k.jpg": {
   "slug": "hangzhou-zhejiang-art-museum",
   "verdict": "MISMATCH",
-  "reason": "patrol reject: Stone lion statue, unrelated to art museum subject",
-  "at": "2026-12-02T19:36:15.948Z"
+  "reason": "patrol reject: Lion statue, not Zhejiang Art Museum building",
+  "at": "2026-12-02T21:38:06.475Z"
  },
  "hangzhou-zhejiang-art-museum\u0001https://upload.wikimedia.org/wikipedia/commons/1/1d/Bowl%2C_Guan_ware%2C_Hangzhou%2C_Zhejiang_province%2C_China%2C_Southern_Song_dynasty%2C_12th-13th_century_AD%2C_stoneware_with_Guan_glaze_-_Freer_Gallery_of_Art_-_DSC05570.JPG": {
   "slug": "hangzhou-zhejiang-art-museum",
@@ -16825,6 +16939,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Opera performance scene, matches Faust event staging",
   "at": "2026-12-02T20:58:00.291Z"
+ },
+ "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg/3840px-Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg": {
+  "slug": "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Stage performance of Faust opera production",
+  "at": "2026-12-02T21:40:51.843Z"
  },
  "istanbul-fide-world-rapid-and-blitz-chess-championships-2026\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg": {
   "slug": "istanbul-fide-world-rapid-and-blitz-chess-championships-2026",
@@ -22471,6 +22591,30 @@
   "reason": "publish gate: Exterior view of the historic building, representative hero shot",
   "at": "2026-10-03T07:41:04.329Z"
  },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/1/1f/Eyck%2C_Jan_van_-_Portret_van_Margareta_van_Eyck.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting, not a photo of venue or event",
+  "at": "2026-12-02T21:40:59.768Z"
+ },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/2/26/Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting, not a photo of venue or event",
+  "at": "2026-12-02T21:41:01.467Z"
+ },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/8/8b/Portrait_of_a_Man_by_Jan_van_Eyck-small.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/portrait, not a photo of venue or event",
+  "at": "2026-12-02T21:41:02.901Z"
+ },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/c/ca/Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29_with_frame.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting, not a photo of venue or event",
+  "at": "2026-12-02T21:40:57.315Z"
+ },
  "london-word-on-the-water-the-london-bookbarge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Word_on_the_Water_0783.jpg/3840px-Word_on_the_Water_0783.jpg": {
   "slug": "london-word-on-the-water-the-london-bookbarge",
   "verdict": "MATCH",
@@ -25062,6 +25206,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Interior market scene with produce stalls and shoppers",
   "at": "2026-10-08T07:45:10.200Z"
+ },
+ "merida-merida-open-wta-500\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Cincinnati-Tennis-2015-ATP-WTA-58_%2820827622816%29.jpg/3840px-Cincinnati-Tennis-2015-ATP-WTA-58_%2820827622816%29.jpg": {
+  "slug": "merida-merida-open-wta-500",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlaid on image",
+  "at": "2026-12-02T21:41:17.831Z"
+ },
+ "merida-merida-open-wta-500\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Cincinnati-Tennis-2015-ATP-WTA-5_%2820666136738%29.jpg/3840px-Cincinnati-Tennis-2015-ATP-WTA-5_%2820666136738%29.jpg": {
+  "slug": "merida-merida-open-wta-500",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlaid on image",
+  "at": "2026-12-02T21:41:14.927Z"
+ },
+ "merida-merida-open-wta-500\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Cincinnati-Tennis-2015-ATP-WTA-165_%2820843811432%29.jpg/3840px-Cincinnati-Tennis-2015-ATP-WTA-165_%2820843811432%29.jpg": {
+  "slug": "merida-merida-open-wta-500",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlay on image",
+  "at": "2026-12-02T21:41:22.839Z"
+ },
+ "merida-merida-open-wta-500\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Cincinnati-Tennis-2015-ATP-WTA-57_%2820844323642%29.jpg/3840px-Cincinnati-Tennis-2015-ATP-WTA-57_%2820844323642%29.jpg": {
+  "slug": "merida-merida-open-wta-500",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlay on image",
+  "at": "2026-12-02T21:41:20.334Z"
  },
  "merida-monumento-a-la-patria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Monumento_a_la_Patria%2C_M%C3%A9rida_Yucat%C3%A1n_-_panoramio.jpg/3840px-Monumento_a_la_Patria%2C_M%C3%A9rida_Yucat%C3%A1n_-_panoramio.jpg": {
   "slug": "merida-monumento-a-la-patria",
@@ -30127,6 +30295,30 @@
   "reasonKo": "루브르 박물관의 상징적 피라미드, 파리",
   "at": "2026-08-03T14:34:58.543Z"
  },
+ "paris-marche-de-noel-paris-la-defense\u0001https://upload.wikimedia.org/wikipedia/commons/e/ec/F%C3%AAte_de_No%C3%ABl_%C3%A0_Saint-P%C3%A9tersbourg_%28la_foule_sur_un_march%C3%A9_de_No%C3%ABl%29_-_btv1b69281786.jpg": {
+  "slug": "paris-marche-de-noel-paris-la-defense",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Old historic photo, unrelated to Paris La Défense market",
+  "at": "2026-12-02T21:41:41.425Z"
+ },
+ "paris-marche-de-noel-paris-la-defense\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/March%C3%A9_de_No%C3%ABl_de_Strasbourg%2C_d%C3%A9cembre_2018_%2832487544558%29.jpg/3840px-March%C3%A9_de_No%C3%ABl_de_Strasbourg%2C_d%C3%A9cembre_2018_%2832487544558%29.jpg": {
+  "slug": "paris-marche-de-noel-paris-la-defense",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Wrong city architecture, not La Défense Paris venue",
+  "at": "2026-12-02T21:41:43.919Z"
+ },
+ "paris-marche-de-noel-paris-la-defense\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/March%C3%A9_de_No%C3%ABl_%C3%A0_Colmar_%2845432773375%29.jpg/3840px-March%C3%A9_de_No%C3%ABl_%C3%A0_Colmar_%2845432773375%29.jpg": {
+  "slug": "paris-marche-de-noel-paris-la-defense",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows Gare de Colmar, unrelated to Paris La Défense event",
+  "at": "2026-12-02T21:41:39.621Z"
+ },
+ "paris-marche-de-noel-paris-la-defense\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/March%C3%A9_de_No%C3%ABl%2C_Place_de_la_Concorde%2C_le_4_d%C3%A9cembre_2014.jpg/3840px-March%C3%A9_de_No%C3%ABl%2C_Place_de_la_Concorde%2C_le_4_d%C3%A9cembre_2014.jpg": {
+  "slug": "paris-marche-de-noel-paris-la-defense",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Wrong venue: Place de la Concorde, not La Défense",
+  "at": "2026-12-02T21:41:34.776Z"
+ },
  "paris-monsieur-dior\u0001https://fastly.4sqi.net/img/general/original/16351_UCkt4KbOORzLGuhE-o6uodbyMFjN_NpEOCJSrD_6bmw.jpg": {
   "slug": "paris-monsieur-dior",
   "verdict": "MISMATCH",
@@ -34749,6 +34941,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Performance portrait plausibly depicts EXO concert act",
   "at": "2026-10-12T00:41:59.607Z"
+ },
+ "seoul-fujii-kaze-prema-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Gocheok_Sky_Dome_%2836530170325%29.jpg/3840px-Gocheok_Sky_Dome_%2836530170325%29.jpg": {
+  "slug": "seoul-fujii-kaze-prema-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Baseball stadium event, not a concert venue for Fujii Kaze",
+  "at": "2026-12-02T21:41:57.747Z"
  },
  "seoul-g-dragon-ubermensch-world-tour-finale\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/G-Dragon_-_M.O.T.T.E_World_Tour_in_Sydney_2017_-_3.jpg/3840px-G-Dragon_-_M.O.T.T.E_World_Tour_in_Sydney_2017_-_3.jpg": {
   "slug": "seoul-g-dragon-ubermensch-world-tour-finale",
@@ -39563,6 +39761,18 @@
   "reason": "publish gate: Park pathway with shops, plausible for Central Park Tashkent",
   "at": "2026-08-23T08:13:42.308Z"
  },
+ "tashkent-christmas-songs-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Paavalinkirkko_Christmas_song_concert_1.jpg/3840px-Paavalinkirkko_Christmas_song_concert_1.jpg": {
+  "slug": "tashkent-christmas-songs-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Church interior unrelated to Tashkent concert hall venue",
+  "at": "2026-12-02T21:42:17.000Z"
+ },
+ "tashkent-christmas-songs-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Paavalinkirkko_Christmas_song_concert_2.jpg/3840px-Paavalinkirkko_Christmas_song_concert_2.jpg": {
+  "slug": "tashkent-christmas-songs-concert",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Choir performance in grand concert hall venue",
+  "at": "2026-12-02T21:42:20.479Z"
+ },
  "tashkent-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Yunusabad_sports_complex_2.jpg/3840px-Yunusabad_sports_complex_2.jpg": {
   "slug": "tashkent-concert",
   "verdict": "MISMATCH",
@@ -40026,6 +40236,12 @@
   "reason": "patrol reject: Chinese Shanghai Restaurant, not Soy Restaurant Tashkent",
   "at": "2026-08-28T03:55:29.509Z"
  },
+ "tashkent-swan-lake-and-the-nutcracker-russian-ballet-moscow\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Swan_Lake_Yellowstone_%2885222%29.jpg/3840px-Swan_Lake_Yellowstone_%2885222%29.jpg": {
+  "slug": "tashkent-swan-lake-and-the-nutcracker-russian-ballet-moscow",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Nature landscape, unrelated to ballet event or venue",
+  "at": "2026-12-02T21:42:30.087Z"
+ },
  "tashkent-syrovarnya\u0001https://fastly.4sqi.net/img/general/original/21817013_ChghzSQD3r9mbvywuX865UYBTfeEbra4wd4YgL-QsII.jpg": {
   "slug": "tashkent-syrovarnya",
   "verdict": "MISMATCH",
@@ -40193,6 +40409,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows waterfall plunging into turquoise water, matches Huka Falls",
   "at": "2026-10-20T14:47:55.224Z"
+ },
+ "taupo-le-currents-festival\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Riverside_Park_693.jpg": {
+  "slug": "taupo-le-currents-festival",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Riverside Park, Taupō - riverside setting with deck",
+  "at": "2026-12-02T21:42:46.974Z"
  },
  "taupo-orakei-korako-geothermal-park-cave\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Looking_down_into_Ruatapu_Cave_at_Orakei_Korako_geothermal_park.jpg/3840px-Looking_down_into_Ruatapu_Cave_at_Orakei_Korako_geothermal_park.jpg": {
   "slug": "taupo-orakei-korako-geothermal-park-cave",

@@ -10,6 +10,14 @@ eventEndDate: '2027-01-03'
 eventRecurring: true
 eventVenue: Cadbury Chocolate Factory, 100 Cadbury Road, Claremont
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/e/e3/Hobart-Tasmania-Australia16.JPG'
+  credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hobart-Tasmania-Australia16.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - hobart
