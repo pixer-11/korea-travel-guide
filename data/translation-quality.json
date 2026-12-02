@@ -39361,11 +39361,11 @@
   "at": "2026-11-09T18:04:09.708Z"
  },
  "ko/buenos-aires-babymetal-buenos-aires": {
-  "hash": "e8b52b4ea4e3",
+  "hash": "75bfdd0e4cb4",
   "score": 1,
   "registerBreak": false,
-  "worst": "관객들은 공연 내내 검지와 새끼손가락을 세운 '키츠네(여우)' 손 모양을 들어 올립니다.",
-  "at": "2026-11-09T18:04:16.305Z"
+  "worst": "B선은 코리엔테스 대로 아래를 지나 오벨리스코 일대까지 곧장 이어집니다.",
+  "at": "2026-12-02T07:58:58.507Z"
  },
  "ko/buenos-aires-deep-purple-buenos-aires-2026": {
   "hash": "02c7f14c6679",
@@ -41657,11 +41657,11 @@
   "at": "2026-11-23T07:44:35.670Z"
  },
  "ko/buenos-aires-tarja-the-spirit-of-christmas": {
-  "hash": "f59c9cef5521",
+  "hash": "ce99bd04152d",
   "score": 1,
   "registerBreak": false,
-  "worst": "눈을 노래하는 타르야의 곡들이 따뜻한 도시를 찾아옵니다.",
-  "at": "2026-11-23T07:44:37.062Z"
+  "worst": "이 정도 팬층을 가진 가수라면 팬들이 대개 객석 문이 열리기 한참 전부터 로비에 모여듭니다.",
+  "at": "2026-12-02T07:59:01.549Z"
  },
  "ko/busan-akmu-paradise-of-rumors-tour": {
   "hash": "8011e08d4c46",
@@ -42721,11 +42721,11 @@
   "at": "2026-11-30T20:39:22.581Z"
  },
  "ko/birmingham-kpop-demon-hunters-golden-world-tour-birmingham": {
-  "hash": "72200efba333",
+  "hash": "7e64e1a87947",
   "score": 1,
   "registerBreak": false,
-  "worst": "무대 의상이 중요한 이야기인 만큼 잘 어울리는 풍경입니다.",
-  "at": "2026-11-30T20:39:24.712Z"
+  "worst": "무대 의상이 중요한 이야기답게 좋아하는 캐릭터로 분장하고 오는 팬도 있습니다.",
+  "at": "2026-12-02T07:58:57.576Z"
  },
  "ko/berlin-artms-berlin-2026": {
   "hash": "cfba5ffda582",
@@ -42915,5 +42915,68 @@
   "registerBreak": false,
   "worst": "跑完马拉松，许多跑者宁愿在海豚海滩的浅水里躺上一天，也不去做任何费力的事。",
   "at": "2026-12-02T04:58:40.610Z"
+ },
+ "es/birmingham-kpop-demon-hunters-golden-world-tour-birmingham": {
+  "hash": "353c6f498a4f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Por eso los grupos suelen acordar un punto de e",
+  "at": "2026-12-02T07:58:37.172Z"
+ },
+ "es/buenos-aires-babymetal-buenos-aires": {
+  "hash": "1e9158caa223",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El grupo combina las voces y coreografías propias de las idols del J-pop con un heavy metal a todo volumen",
+  "at": "2026-12-02T07:58:38.036Z"
+ },
+ "es/buenos-aires-tarja-the-spirit-of-christmas": {
+  "hash": "923096ed8799",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "las parrillas y pizzerías de la avenida Corrientes... atienden hasta mucho después de las 11pm.",
+  "at": "2026-12-02T07:58:41.582Z"
+ },
+ "ja/birmingham-kpop-demon-hunters-golden-world-tour-birmingham": {
+  "hash": "dc5f6739a5ac",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-02T07:58:46.916Z"
+ },
+ "ja/buenos-aires-babymetal-buenos-aires": {
+  "hash": "1b72016fcebe",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "B線はコリエンテス通りの地下を通り、オベリスコ（Obelisco）周辺まで一本で結んでいます。",
+  "at": "2026-12-02T08:01:11.326Z"
+ },
+ "ja/buenos-aires-tarja-the-spirit-of-christmas": {
+  "hash": "d902cbce85b6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "発表の時点では、セットリストや共演ミュージシャンは明らかにされていませんでした。",
+  "at": "2026-12-02T07:58:56.658Z"
+ },
+ "zh/birmingham-kpop-demon-hunters-golden-world-tour-birmingham": {
+  "hash": "62d4ab726d7a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "对一个以舞台服装为看点的故事来说，这再合适不过。",
+  "at": "2026-12-02T07:59:02.372Z"
+ },
+ "zh/buenos-aires-babymetal-buenos-aires": {
+  "hash": "188ce330c3fb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "在体育馆演唱会上，想买周边的歌迷通常一开门就去摊位排队，赶在内场人满之前。",
+  "at": "2026-12-02T07:59:03.202Z"
+ },
+ "zh/buenos-aires-tarja-the-spirit-of-christmas": {
+  "hash": "91049ebfde70",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "引座员会把每位观众领到对号的座位上。按阿根廷观众的传统，通常会给他们一点比索作为小费。",
+  "at": "2026-12-02T07:59:06.953Z"
  }
 }

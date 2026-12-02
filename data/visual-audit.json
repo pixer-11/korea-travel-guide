@@ -7086,6 +7086,12 @@
   "reason": "publish gate: Shows Cape Byron Lighthouse atop headland, representative view",
   "at": "2026-09-28T17:07:40.866Z"
  },
+ "byron-bay-fisherman-s-lookout\u0001https://fastly.4sqi.net/img/general/original/556269306_BhPFK_DjrhfqzmeBUr2EIoOJ-Y_9T23GiWMPNjfKobo.jpg": {
+  "slug": "byron-bay-fisherman-s-lookout",
+  "verdict": "MATCH",
+  "reason": "publish gate: Ocean view from lookout with surfers, consistent with venue type",
+  "at": "2026-12-02T07:45:26.363Z"
+ },
  "cafayate-bodega-vasija-secreta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bodega_Vasija_Secreta%2C_Cafayate_2021.jpg/3840px-Bodega_Vasija_Secreta%2C_Cafayate_2021.jpg": {
   "slug": "cafayate-bodega-vasija-secreta",
   "verdict": "MATCH",
@@ -9599,6 +9605,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows garden park grounds with gate, representative of venue",
   "at": "2026-10-11T07:56:51.573Z"
+ },
+ "cotai-londoner-galleries\u0001https://fastly.4sqi.net/img/general/original/536782698_3RRePCNfS3MVxb08tzsbel6xNxc3XeTG0BLLsXqTT2M.jpg": {
+  "slug": "cotai-londoner-galleries",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Londoner Macau clock tower and buildings at night",
+  "at": "2026-12-02T07:45:26.446Z"
  },
  "cotai-taipa-grande-viewing-platform\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Taipa_Grande_Viewing_Platform_28-01-2023.jpg/3840px-Taipa_Grande_Viewing_Platform_28-01-2023.jpg": {
   "slug": "cotai-taipa-grande-viewing-platform",
@@ -19482,6 +19494,12 @@
   "reasonKo": "태국 코타오의 해변 풍경과 일치",
   "at": "2026-08-16T13:14:56.225Z"
  },
+ "koh-tao-john-suwan-viewpoint\u0001https://fastly.4sqi.net/img/general/original/507432874_-ddF5DPeb63PrXnknPJVP3RI6uJgnzu-Eks6NhPKl2c.jpg": {
+  "slug": "koh-tao-john-suwan-viewpoint",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic viewpoint overlooking turquoise bay with boats, matches locale",
+  "at": "2026-12-02T07:45:26.319Z"
+ },
  "koh-tao-mae-haad-pier\u0001https://upload.wikimedia.org/wikipedia/commons/3/3d/Haven_op_koh_tao-mae_haad_bay_-_panoramio.jpg": {
   "slug": "koh-tao-mae-haad-pier",
   "verdict": "MATCH",
@@ -20948,6 +20966,12 @@
   "verdict": "MISMATCH",
   "reason": "Volcanic landscape, not accommodation/attraction venue",
   "at": "2026-07-25T02:45:51.580Z"
+ },
+ "labuan-bajo-puncak-waringin\u0001https://fastly.4sqi.net/img/general/original/6771764_c1GWzbrrRd9yyrEGo7PLM9FwL47EywJieeWgu1xbRgA.jpg": {
+  "slug": "labuan-bajo-puncak-waringin",
+  "verdict": "MATCH",
+  "reason": "publish gate: Signed venue exterior with distinctive thatched roof building shown",
+  "at": "2026-12-02T07:45:26.258Z"
  },
  "labuan-bajo-taman-laut-handayani-seafood-restaurant-labuan-bajo\u0001https://fastly.4sqi.net/img/general/original/1165129_dOR1qKyFJtLVQuj883xi7HVimaWVdoSvQnsanUY_Tpw.jpg": {
   "slug": "labuan-bajo-taman-laut-handayani-seafood-restaurant-labuan-bajo",
@@ -32195,6 +32219,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Authentic restaurant interior showing seating, tables, and ambiance",
   "at": "2026-12-01T07:45:31.127Z"
+ },
+ "quebec-city-chez-biceps-bbq\u0001https://fastly.4sqi.net/img/general/original/9975360_Fl3Vq9Uttec2ZRgC6WILFNeSON39agdbQafv9ikECoQ.jpg": {
+  "slug": "quebec-city-chez-biceps-bbq",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows exterior of Chez Biceps BBQ restaurant building",
+  "at": "2026-12-02T07:45:26.405Z"
  },
  "quebec-city-dufferin-terrace\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Victoria_Kiosk_with_Canadian_flags.jpg/1920px-Victoria_Kiosk_with_Canadian_flags.jpg": {
   "slug": "quebec-city-dufferin-terrace",
