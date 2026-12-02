@@ -1,83 +1,84 @@
 ---
 lang: es
 slug: khovd-mungulug-shagshuurga-ice-festival-khar-us-lake
-srcHash: 'd8d00c7d5744'
-title: 'Festival del Hielo Mungulug Shagshuurga (lago Khar Us): fechas, entradas y recinto (Khovd)'
-description: Las fechas de la edición de 2027 del Festival del Hielo Mungulug Shagshuurga son entre mediados y finales de enero de 2027. El escenario es el lago Khar Us congelado, al este de la ciudad de Khovd, en la provincia homónima del oeste de Mongolia.
-quickAnswer: Las fechas de la edición de 2027 del Festival del Hielo Mungulug Shagshuurga son entre mediados y finales de enero de 2027. Su escenario es la superficie helada del lago Khar Us, al este de la ciudad de Khovd, en la provincia del mismo nombre, en el oeste de Mongolia. Cada invierno, este festival de juegos sobre hielo y actividades culturales reúne a decenas de miles de visitantes mongoles y extranjeros. La mayoría se aloja en la ciudad de Khovd y, los días del festival, recorre por carretera el trayecto hasta el lago.
+srcHash: '80f36a7c0c4a'
+title: 'Festival del Hielo Mungulug Shagshuurga (lago Khar Us): fechas, entradas y sede (Khovd)'
+description: Las fechas del Festival del Hielo Mungulug Shagshuurga (lago Khar Us) en su edición de 2027 son el 30 y el 31 de enero, sobre la superficie helada del lago Khar-Us, en el aimag de Khovd, al oeste de Mongolia.
+quickAnswer: Las fechas del Festival del Hielo Mungulug Shagshuurga (lago Khar Us) en su edición de 2027 son el 30 y el 31 de enero, y su escenario es la superficie helada del lago Khar-Us, en el aimag de Khovd, al oeste de Mongolia. De este festival informa Montsame, la agencia nacional de noticias de Mongolia, en montsame.mn. Lo habitual entre los visitantes es alojarse en la ciudad de Khovd y desplazarse por carretera hasta el lago cada día del festival.
 faq:
-  - q: ¿Cuándo es el Festival del Hielo Mungulug Shagshuurga en 2027?
-    a: La edición de 2027 corresponde a la segunda quincena de enero, entre mediados y finales de mes, en lo más frío del invierno, cuando el lago Khar Us está completamente congelado. Cada año, los organizadores fijan el día exacto dentro de ese periodo.
-  - q: ¿Dónde se desarrolla exactamente el festival?
-    a: Su escenario es la superficie helada del lago Khar Us, en la provincia de Khovd, en el oeste de Mongolia. El lago se encuentra dentro del Parque Nacional Khar Us Nuur, al este de la ciudad de Khovd. Los visitantes suelen alojarse en la ciudad y desplazarse en coche hasta el lago.
-  - q: ¿Cómo llegan los visitantes internacionales?
-    a: La mayoría toma un vuelo nacional de Ulán Bator a la ciudad de Khovd. Desde allí llegan al lago en un coche de alquiler con conductor o con un circuito organizado. Por carretera, el viaje desde la capital dura varios días.
-  - q: ¿Qué frío hace y qué ropa conviene llevar?
-    a: En enero, las temperaturas diurnas en los alrededores de Khovd bajan con frecuencia muy por debajo de los veinte grados bajo cero, y el hielo a cielo abierto no ofrece ningún resguardo frente al viento. Los visitantes suelen llevar botas para frío extremo, varias capas bajo un plumífero largo, manoplas sobre unos guantes finos, un gorro que cubra las orejas y gafas de sol contra el reflejo.
-  - q: ¿Qué actividades ofrece el festival?
-    a: Sus ejes son los juegos sobre hielo disputados en el lago congelado y las actividades culturales que reflejan la diversidad de comunidades étnicas de Khovd. Reúne a decenas de miles de visitantes mongoles y extranjeros. El programa cambia cada año y corresponde a los organizadores.
+  - q: ¿Cuándo es el Festival del Hielo Mungulug Shagshuurga 2027?
+    a: Según la información publicada por Montsame en montsame.mn, las fechas de esta edición son el 30 y el 31 de enero de 2027, sobre la superficie helada del lago Khar-Us, en el aimag de Khovd.
+  - q: ¿Cómo se llega al lago Khar Us desde Khovd?
+    a: El lago queda al este de la ciudad de Khovd y ningún autobús público de línea regular llega hasta la zona del festival. Los visitantes suelen ir en un coche o una furgoneta UAZ de alquiler con conductor local, o bien se apuntan a la excursión de un día que organiza alguna agencia de Khovd.
+  - q: ¿Cómo llegan a Khovd los visitantes internacionales?
+    a: Hay vuelos nacionales entre Ulán Bator y el aeropuerto de Khovd, situado a las afueras de la ciudad. La ruta por tierra supera con creces los mil kilómetros y en enero casi nadie la utiliza.
+  - q: ¿Qué frío hace durante el festival?
+    a: A finales de enero el invierno del oeste de Mongolia está cerca de su punto más frío, y durante el día es frecuente que el termómetro marque bastante menos de 20 °C bajo cero. Sobre la superficie abierta del lago sopla mucho viento, de modo que los visitantes suelen llevar un plumífero largo, botas para frío extremo y protección completa para la cara y las manos.
+  - q: ¿Qué más se puede ver en los alrededores?
+    a: En la ciudad de Khovd se encuentran Sangiin Kherem, la fortaleza amurallada de la época manchú, y el museo del aimag. En torno al lago, el Parque Nacional Khar Us Nuur ofrece en invierno vistas hacia el Jargalant Khairkhan y el delta del río Khovd.
 ---
 
-## Un lago convertido en terreno de juego
+## Dos días sobre el hielo del Khar-Us
 
-En enero, el lago Khar Us se congela por completo y su superficie queda dura y lisa. En sus orillas, los cañaverales se yerguen rígidos y descoloridos, mientras al oeste se alzan las estribaciones del Altái. Durante el Festival del Hielo Mungulug Shagshuurga, esa lámina de hielo se transforma en un recinto donde se disputan juegos y se congrega el público.
+En este festival, el recinto es el propio lago. Durante dos días de finales de enero, la superficie helada del lago Khar-Us, en el aimag de Khovd, acoge el festival de nieve y hielo Mungulug Shagshuurga. Bajo los pies hay una gruesa capa de hielo; alrededor, una llanura blanca y plana se extiende hasta las montañas del horizonte.
 
-Cada año, el festival atrae en la provincia de Khovd a decenas de miles de visitantes, tanto mongoles como extranjeros. Los reúnen los juegos sobre hielo y las actividades culturales. En todo el extremo occidental del país son pocas las celebraciones invernales que alcanzan semejante magnitud, de modo que en las jornadas principales el hielo se llena de gente.
+Montsame, la agencia nacional de noticias de Mongolia, presenta el evento como un festival de nieve y hielo. Forma parte, por tanto, de una tradición invernal extendida por todo el país, en la que cada año los lagos helados se convierten en escenario durante un fin de semana. La mayoría de los asistentes procede de Khovd y de los soums cercanos, y en eso reside buena parte del atractivo para el visitante extranjero.
 
-## El margen de enero
+## 30 y 31 de enero de 2027: la importancia de las fechas
 
-La edición de 2027 corresponde a la segunda quincena de enero, entre mediados y finales de mes. Cada año, los organizadores fijan el día exacto dentro de ese periodo. Se trata del momento más crudo del invierno mongol, y eso favorece al evento: el hielo alcanza entonces su mayor grosor y el lago resiste sin problema el peso de vehículos, puestos y multitudes.
+Las fechas de la edición de 2027 son el 30 y el 31 de enero, muy cerca del momento más frío del invierno en el oeste de Mongolia. A finales de enero el hielo de los grandes lagos de la región alcanza su máximo grosor, y precisamente por eso los festivales de nieve y hielo coinciden con esta etapa de la temporada.
 
-Quienes llegan del extranjero suelen reservarse uno o dos días de margen antes y después del festival. En enero, el mal tiempo provoca a veces retrasos en los vuelos nacionales y en los largos trayectos por carretera del oeste de Mongolia. Prever esa holgura en el viaje es lo habitual en la región y no ninguna exageración.
+Las fechas y la sede proceden de la información de Montsame en montsame.mn, la fuente publicada de esta edición. Del programa completo de cada jornada y de las condiciones de acceso se ocupan los organizadores locales del aimag de Khovd. Quienes viajan desde el extranjero suelen organizarse en función de esos dos días, del horario de los vuelos nacionales y de las pocas horas de luz invernal.
 
-## De la ciudad de Khovd al hielo
+## La sede: el lago Khar Us
 
-Casi todos los asistentes se alojan en la ciudad de Khovd, capital de la provincia, que cuenta con un aeropuerto con vuelos nacionales desde Ulán Bator. Por carretera, la capital queda a bastante más de mil kilómetros, lo que supone varios días de viaje a través de la estepa; por eso la mayoría de los visitantes extranjeros llega en avión.
+El lago Khar-Us (Khar Us Nuur, «lago de aguas negras») se encuentra al este de la ciudad de Khovd. Es uno de los mayores lagos de agua dulce de Mongolia y la pieza central del Parque Nacional Khar Us Nuur. Por el oeste lo alimenta el río Khovd, y un canal lo comunica con su vecino, el Khar Nuur.
 
-El lago Khar Us se encuentra al este de la ciudad, dentro del Parque Nacional Khar Us Nuur, y es el segundo lago de agua dulce más grande de Mongolia. Para llegar hasta él, lo más habitual es recurrir a alguna de estas opciones:
+El lago ocupa la Depresión de los Grandes Lagos, una amplia cuenca entre las cordilleras del Altái y del Khangai. Al sur se alza la gran mole del Jargalant Khairkhan. En verano, sus orillas son conocidas por los carrizales y las aves acuáticas migratorias; en enero, todo eso queda helado y en silencio.
 
-- **Coche de alquiler con conductor**: es la elección más frecuente entre los visitantes extranjeros, que lo contratan a través de los hoteles o de las agencias de viajes de la ciudad de Khovd.
-- **Circuito organizado**: las agencias mongolas suelen incluir el festival en sus itinerarios invernales por los aimags del oeste.
-- **Viaje compartido**: los vecinos que van a pasar el día al lago a menudo viajan juntos, aunque esta opción resulta más sencilla si se habla algo de mongol.
+## De Khovd a la orilla
 
-Sobre el lago, los vehículos se estacionan en filas encima del hielo, un espectáculo que inquieta a quienes lo ven por primera vez. Los conductores con experiencia solo se fían del hielo allí donde aparcan todos los demás.
+La mayoría de los visitantes llega en avión. Hay vuelos nacionales entre Ulán Bator y el aeropuerto de Khovd, a las afueras de la ciudad. Por tierra hay bastante más de mil kilómetros, y en invierno el trayecto lleva varios días, así que en enero pocos forasteros lo eligen.
 
-## Qué significa «juegos sobre hielo» en el Khar Us
+Desde la ciudad de Khovd se llega al lago en coche, rumbo al este a través de la estepa abierta. Como ningún autobús público de línea regular cubre el trayecto hasta la zona del festival, lo habitual es recurrir a alguna de estas opciones:
 
-El festival gira en torno a los juegos sobre hielo y a las actividades culturales. Mongolia posee una arraigada tradición de competiciones invernales. Más que un parque de esculturas para pasear, lo que cabe esperar son juegos competitivos disputados directamente sobre la superficie helada, con el público apiñado a su alrededor.
+- un coche de alquiler con conductor local, que a menudo gestiona la propia casa de huéspedes u hotel de Khovd
+- una furgoneta UAZ de fabricación rusa, el vehículo de referencia en las pistas difíciles del invierno
+- una plaza en la excursión de un día al festival que ofrecen algunas agencias locales
 
-Khovd es una de las provincias de Mongolia con mayor diversidad étnica. Allí conviven, entre otras, las comunidades jalja, zajchin, torguud, ööld, uriankhai y kazaja. Los programas culturales de los festivales del oeste de Mongolia suelen inspirarse en esa diversidad, por lo que entre el público es frecuente ver más de un estilo de deel, la larga túnica tradicional.
+Los conductores de la zona conocen las pistas y los puntos por donde es seguro entrar en el hielo. La mayoría de los visitantes prefiere dejarles el volante a ellos antes que conducir por su cuenta sobre terreno helado.
 
-El programa completo de cada edición corresponde a los organizadores. Esta guía no detalla pruebas concretas ni horarios de inicio, ya que varían de un año a otro.
+## Cómo vestirse para un lago a finales de enero
 
-## Cómo vestirse para el hielo a cielo abierto en pleno invierno
+De todos los preparativos, el más importante es la ropa. A finales de enero, en el oeste de Mongolia, es frecuente que durante el día la temperatura se mantenga bastante por debajo de los 20 °C bajo cero. En un lago abierto nada frena el viento, y uno pasa horas quieto mientras contempla lo que ocurre.
 
-El principal reto práctico en el lago es el frío. En enero, las temperaturas diurnas de Khovd bajan con frecuencia muy por debajo de los veinte grados bajo cero, y en el hielo no hay nada que frene el viento. Además, la superficie desnuda refleja de lleno el sol, que está bajo en esta época.
+Esto es lo que suelen llevar quienes ya conocen el invierno mongol:
 
-Los visitantes que pasan la jornada sin apuros suelen llevar:
+- un plumífero largo que cubra las caderas
+- ropa interior térmica de arriba abajo y una capa intermedia de forro polar
+- botas aislantes preparadas para frío extremo, de una talla que admita calcetines gruesos
+- un gorro de piel o de plumas con orejeras y algo para cubrir la cara
+- manoplas sobre unos guantes finos, para poder manejar la cámara
 
-- **Botas aislantes** aptas para frío extremo y con suela gruesa. Al permanecer quieto sobre el hielo, el calor del cuerpo se escapa por los pies más deprisa que por ninguna otra parte.
-- **Varias capas bajo un plumífero largo**, además de un gorro que cubra las orejas.
-- **Manoplas sobre unos guantes finos**, para poder quitarse las manoplas al hacer una foto sin dejar la piel al descubierto.
-- **Gafas de sol**, porque el reflejo del hielo es muy intenso.
-- **Baterías de repuesto para el móvil guardadas en un bolsillo interior**, ya que el frío las agota con rapidez.
+Con este frío, las baterías del teléfono y de la cámara se agotan enseguida. Los fotógrafos con experiencia llevan repuestos en un bolsillo interior, junto al calor del cuerpo. El hielo, además, refleja mucha luz, y en los días despejados las gafas de sol resultan útiles.
 
-Muchos lugareños visten el deel, y no sin motivo: esta túnica larga de lana o forrada de piel, con su cuello alto, resulta idónea para este clima.
+## Moverse por el hielo entre la gente
 
-## Entre el público, sobre el hielo
+Un festival invernal de provincia se rige por el ritmo local y no por horarios impresos. Las familias llegan en furgonetas y coches que aparcan en el borde del recinto, y muchas dejan el motor en marcha para no pasar frío. La gente va de una actividad a otra, y cada cosa empieza cuando se ha reunido suficiente público.
 
-La mayor parte del público son familias mongolas llegadas en coche desde Khovd y los soums cercanos. Unos pequeños gestos de cortesía se agradecen mucho:
+Algunas costumbres ayudan a integrarse:
 
-- **Salude a la gente** con un *sain baina uu* («hola»). Cualquier intento, por sencillo que sea, se recibe con calidez.
-- **Acepte el té o la comida que le ofrezcan con la mano derecha**, o con ambas, y pruébelos al menos. El té con leche salado (*süütei tsai*) es la bebida caliente por excelencia en las reuniones invernales.
-- **Mantenga una buena distancia con los caballos** y no pase nunca justo por detrás de uno. Los pastores llevan sus animales a los eventos invernales, y sobre el hielo los caballos se asustan con facilidad.
-- **Pida permiso antes de fotografiar** a los participantes o a las personas mayores con indumentaria tradicional. Basta con señalar la cámara y obtener un gesto de asentimiento.
-- **No invada la zona de juego**. Sobre el hielo, los juegos se desarrollan a gran velocidad, y los espectadores saben dónde queda el límite seguro. Colóquese donde se sitúan ellos.
+- **Dinero:** en la ciudad de Khovd es habitual pagar con tarjeta o con código QR, pero los pequeños puestos de un evento junto al lago suelen funcionar con tögrög en efectivo. Los visitantes acostumbran a sacar dinero en la ciudad.
+- **Saludos:** un sencillo «Sain baina uu» (hola) abre muchas puertas. Dar o recibir algo con la mano derecha, sujetando el codo con la izquierda, es un gesto de cortesía.
+- **Fotos:** los pastores vestidos con el deel tradicional y los caballos con escarcha en las crines dan imágenes muy potentes. Antes de fotografiar a alguien de cerca, pida permiso con un gesto.
+- **Para entrar en calor:** el té caliente con leche (süütei tsai) y los buuz, unas empanadillas de carne al vapor, son la comida invernal por excelencia en Mongolia y lo que suele buscarse cuando aprieta el frío.
 
-En cuanto a los pagos, en la ciudad de Khovd las tarjetas y los pagos con código QR son habituales. En el lago, en cambio, los pequeños vendedores y puestos aceptan más bien tugriks mongoles (tögrög) en efectivo. Como sobre el hielo no hay cajeros automáticos, los visitantes suelen sacar dinero en la ciudad antes de salir.
+A nadie le molesta que un extranjero haga preguntas. En un festival de un aimag del oeste, mucha gente sentirá curiosidad por saber de dónde viene usted.
 
-## El lago Khar Us y sus alrededores en invierno
+## La ciudad de Khovd y el entorno del lago
 
-El lago forma parte del Parque Nacional Khar Us Nuur, un sistema de humedales alimentado por el río Khovd. En verano es famoso por sus aves. El invierno lo reduce todo a cañas heladas, amplios horizontes y algún que otro campamento de pastores en la orilla.
+La mayoría de los visitantes se aloja en la ciudad de Khovd, capital del aimag, que cuenta con hoteles y casas de huéspedes. En la ciudad merece la pena recorrer sin prisa las murallas de tierra de Sangiin Kherem, la fortaleza manchú de la época del dominio Qing, cuyo contorno sigue en pie cerca del centro. El museo del aimag está dedicado a los grupos étnicos de la provincia, una de las de mayor diversidad de Mongolia.
 
-En el interior del lago se encuentra Agbash, una isla de gran tamaño. Al sur y al este, los lagos vecinos Khar y Dörgön pertenecen a la misma cuenca. La mayoría de los asistentes al festival aprovecha el viaje para pasar un día en la ciudad de Khovd, recorriendo sus calles céntricas y el museo provincial, antes de volver al lago para los actos principales.
+El Parque Nacional Khar Us Nuur abarca bastante más que el lago del festival. En invierno, su principal atractivo, aparte del propio evento, son las vistas sobre la cuenca helada hacia el Jargalant Khairkhan. A veces los conductores locales combinan el festival con una parada en el delta del río Khovd o en el ger de una familia de pastores, donde lo habitual es que ofrezcan té a los visitantes.
+
+Por las pocas horas de luz y el frío, casi todo el mundo reduce a unas pocas horas la parte al aire libre de cada jornada y pasa las tardes de vuelta en Khovd. En un viaje organizado en torno al evento, es frecuente dedicar los dos días al festival y uno más a la ciudad.

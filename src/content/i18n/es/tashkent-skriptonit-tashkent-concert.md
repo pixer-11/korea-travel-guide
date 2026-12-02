@@ -1,55 +1,56 @@
 ---
 lang: es
 slug: tashkent-skriptonit-tashkent-concert
-srcHash: '40c787c03952'
+srcHash: 'cbe7782e25fe'
 title: 'Concierto de Skriptonit en Taskent: fechas, entradas y recinto (Taskent)'
-description: El rapero kazajo Skriptonit ofrece un concierto en solitario en el Humo Arena de Taskent a principios de 2027. La fecha exacta y las entradas figuran en las páginas oficiales del promotor y del recinto.
-quickAnswer: El rapero kazajo Skriptonit ofrece un concierto en solitario en el Humo Arena de Taskent a principios de 2027. La fecha exacta y las entradas figuran en las páginas oficiales del promotor y del recinto. En el mayor pabellón cubierto de la ciudad, la noche entera es para el cabeza de cartel. La mayoría del público llega en taxi de Yandex Go, y los abrigos de invierno se quedan en el guardarropa.
+description: El Skriptonit Tashkent Concert es un concierto en solitario del rapero kazajo Skryptonite en el Humo Arena de Taskent, el 27 de febrero de 2027, con inicio a las 19:00.
+quickAnswer: El Skriptonit Tashkent Concert es un concierto en solitario del rapero kazajo Skryptonite. La cita es en el Humo Arena de Taskent el 27 de febrero de 2027, con inicio a las 19:00. El propio recinto publica en su web, humo-arena.com, las entradas y toda la información del evento.
 faq:
-  - q: ¿Dónde es el concierto de Skriptonit en Taskent?
-    a: En el Humo Arena, el mayor recinto cubierto de Taskent. Es un pabellón de hockey sobre hielo que, en los conciertos, cuenta con una pista para el público de pie rodeada de gradas con asiento.
-  - q: ¿Cuándo actúa Skriptonit en Taskent?
-    a: El concierto es a principios de 2027. Tanto la fecha exacta como los enlaces de venta de entradas figuran en las páginas oficiales del promotor y del Humo Arena.
+  - q: ¿Cuándo es el concierto de Skryptonite en Taskent?
+    a: La fecha es el 27 de febrero de 2027, en el Humo Arena, y el espectáculo comienza a las 19:00.
+  - q: ¿Dónde se venden las entradas?
+    a: En su web oficial, humo-arena.com, el Humo Arena publica la página del evento y los enlaces de venta de entradas. Allí figuran también los precios.
   - q: ¿Cómo suele llegar el público al Humo Arena?
-    a: La mayoría pide un taxi de Yandex Go, cuya aplicación muestra la tarifa por adelantado. Al terminar el concierto, los habituales se alejan unas cuantas calles a pie y piden el coche desde allí; así evitan las aglomeraciones en la recogida y la subida de precios.
-  - q: ¿Hay telonero u horario de actuación?
-    a: El anuncio solo menciona a Skriptonit como cabeza de cartel y al Humo Arena como recinto. No incluye ni telonero ni horario de actuación.
-  - q: ¿Qué ropa conviene llevar a un concierto invernal en Taskent?
-    a: A principios de año, las noches en Taskent rondan a menudo los cero grados, de modo que el público acude con abrigos gruesos y los deja en el guardarropa del recinto (el garderob). En la pista, debajo, se llevan prendas ligeras por capas.
+    a: La mayoría va en taxi pedido a través de Yandex Go, la aplicación de transporte más usada en Taskent. Al terminar el concierto, muchos caminan una o dos manzanas desde el pabellón antes de pedir el coche, para evitar las aglomeraciones de la zona de recogida.
+  - q: ¿En qué idioma canta Skryptonite?
+    a: Rapea en ruso, un idioma que en Taskent entiende mucha gente, sobre todo entre el público joven.
+  - q: ¿Qué tiempo hace en Taskent a finales de febrero?
+    a: Hace frío. Por la noche las temperaturas suelen rondar los cero grados y pueden caer nieve o aguanieve. Lo habitual es ir con un abrigo de invierno y dejarlo en el guardarropa del recinto.
 ---
 
-## Una voz de Pavlodar bajo el techo de una pista de hockey
+## Una sola noche en el Humo Arena
 
-A principios de 2027, Skriptonit ofrece un concierto en solitario en el Humo Arena. Toda la noche es para Adil Zhalelov, el rapero de Pavlodar, en el norte de Kazajistán, que compone e interpreta en ruso. Con su álbum de 2015 «Дом с нормальными явлениями» se convirtió en una de las voces del rap más escuchadas en las plataformas de toda la antigua Unión Soviética.
+La fecha es el sábado 27 de febrero de 2027. Skryptonite ofrece un concierto en solitario en el Humo Arena, con inicio a las 19:00.
 
-Su estilo, grave y casi susurrado, descansa sobre bases lentas y brumosas. Eso define el ambiente de la sala: es el público quien suele corear los estribillos, y en los pasajes más íntimos canta el pabellón entero. El anuncio da a conocer al cabeza de cartel y el recinto, pero no menciona ni horario de actuación ni telonero.
+En su web oficial, humo-arena.com, el Humo Arena publica la página del evento y los enlaces para comprar entradas. Como no se ha anunciado ningún telonero, toda la velada gira en torno al repertorio del propio artista.
 
-## Humo Arena: dónde se monta el escenario
+## El artista detrás del nombre
 
-El escenario del concierto es el Humo Arena, el mayor recinto cubierto de Taskent. Construido para el hockey sobre hielo, es la pista del club Humo Tashkent. Su nombre procede del Humo, el ave mítica que figura en el escudo nacional de Uzbekistán.
+Detrás del nombre artístico de Skryptonite está Adil Zhalelov, rapero originario de Pavlodar, en el norte de Kazajistán. Rapea en ruso con una voz grave, casi murmurada, sobre bases lentas y brumosas.
 
-En los conciertos, la pista se convierte en una zona para el público de pie, y las gradas con asiento rodean todo el recinto. De ahí salen dos experiencias muy distintas:
-- **Pista:** cerca del escenario, de pie durante todo el concierto y entre la multitud más apretada.
-- **Gradas:** vista completa del espectáculo de luces y un asiento para las canciones más tranquilas.
+Su despegue llegó a mediados de la década de 2010. Con el álbum *Dom s normalnymi yavleniyami* («Casa con fenómenos normales»), de 2015, se convirtió en uno de los raperos más escuchados en streaming de todo el ámbito rusohablante. De ese disco procede «Polozhenie», el tema que hasta los seguidores más ocasionales saben corear.
 
-La mayoría llega en Yandex Go, la aplicación de transporte con conductor que mueve Taskent. Como muestra la tarifa por adelantado, resulta práctica cuando la demanda se dispara al final del concierto. Para la ida, el metro de Taskent es otra alternativa. Sus estaciones de la época soviética, como Kosmonavtlar, merecen una visita otro día de la estancia.
+Entre el público joven de Taskent el ruso sigue muy extendido, y quienes acuden a sus conciertos suelen conocerse las letras.
 
-## Fechas y entradas de Skriptonit en Taskent 2027
+## El Humo Arena y cómo llegar
 
-El concierto es a principios de 2027. Las fechas y los enlaces de venta de entradas de los eventos del Humo Arena figuran en las páginas oficiales del promotor y del recinto, junto con los precios por zona. Esta guía no recoge precios, ya que no se ha facilitado ninguno.
+El Humo Arena es un gran pabellón cubierto construido para el hockey sobre hielo y sede del club de la ciudad, el Humo Tashkent. En los conciertos se cubre la pista: delante del escenario queda una platea de pie y alrededor se distribuyen las gradas.
 
-La venta de entradas en Uzbekistán funciona con los sistemas de pago locales Humo y Uzcard. Muchos visitantes extranjeros recurren a un contacto que hable ruso para completar la compra, o bien pagan con tarjeta cuando la web admite tarjetas internacionales. En la entrada, lo habitual es escanear la entrada desde el móvil.
+La mayoría del público llega en taxi. En Taskent la aplicación habitual para pedir coche es Yandex Go, y los trayectos se pagan en som uzbekos, con tarjeta o en efectivo. Al terminar los grandes conciertos, miles de personas salen a la vez y los coches suelen avanzar muy despacio en la zona de recogida.
 
-A principios de 2027 es invierno en Taskent, y las noches suelen rondar los cero grados. Los ciudadanos de muchos países pueden entrar en Uzbekistán sin visado. Quienes llegan en avión suelen aterrizar en el Aeropuerto Internacional de Taskent, a poca distancia en coche del centro de la ciudad.
+Febrero es un mes frío en Taskent. Por la noche las temperaturas suelen rondar los cero grados, y no es raro que caiga nieve o aguanieve. El tramo a pie entre la zona de bajada y las puertas es corto, pero queda a la intemperie.
 
-## Puertas, abrigos y vuelta a casa
+## La noche del concierto: abrigos, colas y ambiente
 
-La noche del concierto, el Humo Arena funciona como la mayoría de los grandes recintos de la región. Estas son las costumbres habituales del público:
+Los conciertos en pabellones de Taskent siguen una rutina conocida. Esto es lo que suele hacer el público:
 
-- **Apertura de puertas:** quienes tienen entrada de pista suelen hacer cola una hora antes para colocarse cerca de la valla.
-- **Guardarropa:** los abrigos de invierno se dejan en el *garderob*, un servicio habitual en los recintos postsoviéticos. Cargar con una chaqueta voluminosa en una pista abarrotada es un suplicio, así que casi todo el mundo deja la suya.
-- **Seguridad:** en la entrada se registran los bolsos. Por lo general, no se permite el paso con bolsas grandes ni con bebidas traídas de fuera.
-- **Idioma:** el personal habla uzbeko y ruso. Con «Где гардероб?» (¿dónde está el guardarropa?) y «Выход» (salida) se resuelve casi todo.
-- **Documentación:** los extranjeros suelen llevar el pasaporte encima, ya que es el documento de identidad habitual en Uzbekistán.
+- **Llega a las puertas bastante antes de las 19:00.** Lo habitual es presentarse alrededor de una hora antes, ya que la cola principal se forma en el control de seguridad, donde se revisan los bolsos y se escanean las entradas.
+- **Lleva la entrada en el móvil.** Las entradas electrónicas compradas por internet se escanean en el acceso, y muchos guardan una captura de pantalla para no depender de los datos móviles en pleno frío.
+- **Deja el abrigo en el guardarropa o va ligero de ropa por debajo.** Quienes están en la platea de pie suelen dejar los abrigos gruesos, porque el pabellón se caldea enseguida en cuanto se llena.
+- **Lleva tarjeta y algo de som.** En Taskent la tarjeta se acepta casi en todas partes, aunque para compras pequeñas el efectivo sigue siendo útil.
 
-Cuando termina el bis, miles de personas abren a la vez la misma aplicación. Los habituales se alejan unas cuantas calles del recinto y piden el coche desde allí, donde la recogida es más rápida y la subida de tarifas se suaviza. Otros esperan a que pase la avalancha con un plato de plov o de shashlik a deshoras en alguno de los restaurantes de la ciudad que cierran tarde.
+En cuanto se abren las puertas, el público de la platea de pie suele dirigirse hacia las primeras filas. Quienes tienen asiento acostumbran a llegar más tarde e ir directamente a su sector.
+
+Aquí los conciertos de rap en ruso son ruidosos y se viven muy de cerca. El público graba mucho y corea los estribillos hacia el escenario. Ver móviles en alto es lo normal, pero las cámaras grandes casi siempre se quedan en casa.
+
+Conseguir taxi resulta más difícil durante la primera media hora después del bis. Muchos se alejan una o dos manzanas del pabellón antes de pedir el coche, o bien esperan dentro a que pase la avalancha.

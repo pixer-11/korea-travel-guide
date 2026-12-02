@@ -1,54 +1,58 @@
 ---
 lang: es
 slug: kolkata-tata-steel-india-rapid-blitz-chess
-srcHash: '4fd05df46b5b'
+srcHash: '8205e1edfe53'
 title: 'Tata Steel India Rapid & Blitz Chess: fechas, entradas y sede (Calcuta)'
-description: Las fechas de la edición de 2026 del Tata Steel India Rapid & Blitz Chess son del 7 al 11 de enero, en Calcuta. El torneo reúne a grandes maestros internacionales de primer nivel en las modalidades rápida y relámpago, y entre las figuras que atrae está el excampeón del mundo Viswanathan Anand.
-quickAnswer: Las fechas de la edición de 2026 del Tata Steel India Rapid & Blitz Chess son del 7 al 11 de enero, en Calcuta. En sus secciones de partidas rápidas y relámpago compiten grandes maestros internacionales de primer nivel, y entre los nombres que atrae el torneo figura el excampeón del mundo Viswanathan Anand. Tata Steel, la entidad organizadora, publica en la web oficial del torneo la sede, el calendario y cualquier información sobre entradas o acceso. Se trata de una cita fija de enero, y se prevé que la edición de 2027 caiga en fechas similares.
+description: Las fechas del Tata Steel India Rapid & Blitz Chess en Calcuta son del 7 al 10 de enero de 2027.
+quickAnswer: Las fechas del Tata Steel India Rapid & Blitz Chess en Calcuta (Kolkata) son del 7 al 10 de enero de 2027. En esta octava edición del torneo hay cuatro jornadas de partidas rápidas y relámpago. La sede, los datos sobre las entradas y la lista de jugadores los publica Tata Steel, la organizadora, en su web oficial Tata Steel Chess India.
 faq:
-  - q: ¿Cuáles son las fechas del Tata Steel India Rapid & Blitz Chess 2026?
-    a: Las fechas de la edición de 2026 son del 7 al 11 de enero, en Calcuta. El torneo se disputa cada mes de enero, y se prevé que la edición de 2027 caiga en fechas similares.
+  - q: ¿Cuándo es el Tata Steel Chess India 2027?
+    a: Las fechas de la octava edición son del 7 al 10 de enero de 2027, en Calcuta. Tata Steel hizo públicas estas fechas el 26 de noviembre de 2026.
   - q: ¿Dónde se juega el torneo?
-    a: Las ediciones recientes se disputaron en el auditorio Dhono Dhanye (Dhono Dhanye Auditorium), en el barrio de Alipore, al sur de Calcuta. Tata Steel publica la sede de cada edición en la web oficial del torneo.
-  - q: ¿Cómo se llega a Alipore en transporte público?
-    a: Con la línea 1 del metro (línea Azul) hasta Rabindra Sadan o Jatin Das Park, y desde allí con un breve trayecto en taxi o en coche de aplicación. La mayoría de los espectadores hace todo el recorrido en taxi, de puerta a puerta.
+    a: La ciudad anfitriona es Calcuta. Las últimas ediciones se disputaron en el Dhono Dhanyo Auditorium, situado en Alipore, al sur de la ciudad. La sede de 2027 figura en la web oficial Tata Steel Chess India.
   - q: ¿Qué jugadores participan?
-    a: Grandes maestros internacionales de primer nivel, tanto en la sección de partidas rápidas como en la de relámpago. Entre los nombres que atrae el torneo figura el excampeón del mundo Viswanathan Anand. Las ediciones recientes incluyeron también una sección femenina.
-  - q: ¿Qué se puede hacer cerca entre ronda y ronda?
-    a: Muy cerca quedan el zoológico de Alipore y la Biblioteca Nacional, situada en la finca Belvedere (Belvedere Estate). Tanto el Victoria Memorial como el templo de Kalighat están a un corto trayecto en taxi.
+    a: En el cuadro conviven grandes maestros internacionales de primer nivel con los mejores jugadores de la India. Por ediciones anteriores pasaron Viswanathan Anand, Wesley So y Nihal Sarin. La lista de participantes de 2027 aparece en la web oficial del torneo.
+  - q: ¿Cuánto tiempo suele quedarse el público?
+    a: Muchos espectadores asisten a una sola sesión de unas pocas horas. En las jornadas de rápidas hay menos partidas, pero más largas; en las de relámpago, cada sesión concentra numerosas rondas breves.
+  - q: ¿Qué más hay cerca de la sede, en el sur de Calcuta?
+    a: Desde Alipore se llega en poco tiempo, en taxi o en metro, al zoológico de Alipore (Alipore Zoological Garden), al templo de Kali en Kalighat (Kalighat Kali Temple), al Victoria Memorial y a los restaurantes de Park Street.
 ---
 
-## Cinco días de ajedrez a toda velocidad
+## Cuatro días de ajedrez rápido en Calcuta
 
-Aquí los relojes corren deprisa. Las fechas del Tata Steel India Rapid & Blitz Chess en Calcuta son del 7 al 11 de enero de 2026. Este torneo es la versión india del veterano Tata Steel Chess de Wijk aan Zee, pero en lugar del ajedrez clásico apuesta por las dos modalidades rápidas.
+Las fechas de la octava edición son del 7 al 10 de enero de 2027, según anunció Tata Steel el 26 de noviembre de 2026. El torneo comparte el calendario de enero con su hermano mayor, mucho más veterano: el Tata Steel Chess de ajedrez clásico, que se juega en Wijk aan Zee, en los Países Bajos.
 
-Primero se juegan las partidas rápidas. Después llega el turno de las relámpago, en las que cada jugador dispone de apenas unos minutos para toda la partida y las últimas jugadas suelen decidirse a favor de quien conserva más segundos en el reloj. Cada año participan grandes maestros internacionales de primer nivel, y entre los nombres que atrae el torneo figura el excampeón del mundo Viswanathan Anand. En las ediciones recientes se ha disputado también una sección femenina junto al torneo abierto.
+Ambas modalidades son veloces. Una partida rápida dura bastante menos de una hora y una relámpago se resuelve en pocos minutos. En una sola tarde pueden verse terminar decenas de partidas, muchas veces con apuros de tiempo en los que el reloj pesa tanto como el tablero.
 
-## Cómo acceder a la sala
+## Quién juega y cómo se organizan las jornadas
 
-Tata Steel organiza el torneo y publica en su web oficial la sede, los horarios de las rondas y la información de acceso. Las ediciones recientes se celebraron en el auditorio Dhono Dhanye (Dhono Dhanye Auditorium), una sala amplia y moderna situada en Alipore, al sur de Calcuta, cerca del zoológico.
+En el cuadro se mezclan grandes maestros extranjeros de élite y los jugadores más fuertes de la India. En ediciones anteriores participaron Viswanathan Anand, Wesley So y Nihal Sarin. Anand, cinco veces campeón del mundo, fue quien situó el ajedrez indio en el mapa; Sarin es uno de los mejores jóvenes del país.
 
-Alipore no cuenta con estación de metro propia. La mayoría de los espectadores se desplaza en coches de aplicación o en los clásicos taxis amarillos Ambassador de la ciudad. Las paradas más cercanas de la línea 1 del metro (línea Azul) son Rabindra Sadan y Jatin Das Park, ambas a un corto trayecto en taxi. Enero es el mes más seco y fresco de Calcuta, de modo que, tras la última ronda, las noches junto al Maidan resultan lo bastante templadas como para dar un paseo.
+Las ediciones previas siguieron siempre el mismo esquema:
 
-## Normas de cortesía en la sala de juego
+- **Primero, las rápidas:** las jornadas iniciales se reservan para las partidas más largas.
+- **Las relámpago, al final:** en los últimos días cada sesión concentra muchas rondas breves.
+- **Torneo abierto y femenino:** en los últimos años ambos se jugaron en paralelo, cada uno con su propia bolsa de premios.
 
-Asistir a una partida de ajedrez de élite exige, sobre todo, silencio. Estas son las convenciones habituales:
+La lista de participantes de 2027, los emparejamientos y los horarios de cada ronda figuran en la web oficial Tata Steel Chess India. Las últimas ediciones también se retransmitieron por internet con comentarios en directo.
 
-- **El teléfono, en silencio o apagado.** Según el reglamento de la FIDE, un móvil que suena junto a un tablero puede costarle la partida a un jugador, y del público se espera lo mismo.
-- **Nada de fotografías con flash.** Los fotógrafos suelen disponer de unos pocos minutos al comienzo de cada ronda y después abandonan la sala.
-- **Las conversaciones, fuera.** Los análisis, los pronósticos y las discusiones tienen su sitio en el vestíbulo o en la zona de comentarios, nunca en el área de juego.
-- **Atención a las pantallas.** Como las mesas quedan tras una barrera, el público suele seguir las jugadas en grandes pantallas con tableros en directo.
-- **Pago digital.** En los puestos de comida y las cafeterías de Calcuta lo habitual es pagar con aplicaciones UPI como Google Pay y PhonePe, aunque el efectivo se sigue aceptando casi en todas partes.
+## Desde la sala de juego
 
-Las jornadas de partidas relámpago suelen ser las más bulliciosas, al menos en el vestíbulo. Como las rondas son cortas y se suceden con rapidez, los aficionados acostumbran a acudir a las últimas rondas de la sesión de clausura, cuando ya se ha decidido la clasificación.
+El público del ajedrez es silencioso. Los teléfonos se ponen en silencio, no se usa el flash y solo se conversa en el vestíbulo o en la zona de comentarios. Entre ronda y ronda, a veces los jugadores pasan muy cerca de los espectadores. Los aficionados suelen esperar a que un jugador haya terminado su jornada para pedirle un autógrafo o una foto, y nunca lo hacen en mitad de una ronda.
 
-## Alrededores de la sede en Alipore
+Las últimas ediciones se disputaron en el Dhono Dhanyo Auditorium, un moderno complejo de auditorios situado en Alipore, al sur de Calcuta. En la web del torneo se indican la sede de 2027 y la forma de acceder.
 
-Alipore es uno de los distritos más verdes y tranquilos de Calcuta, y resulta fácil dedicarle media jornada además del ajedrez.
+Los taxis amarillos Ambassador, tan típicos de Calcuta, son cada vez más escasos. Hoy la mayoría de los visitantes recurre a aplicaciones de transporte como Uber y Ola o a la Línea Azul del metro, que atraviesa la ciudad de norte a sur. Es habitual que el público acuda a una sola sesión y no a la jornada completa. Durante las relámpago, la sala se llena de ruido entre ronda y ronda y enmudece en cuanto se reanuda el juego.
 
-- **Zoológico de Alipore (Alipore Zoological Garden)**: abierto desde 1876, es uno de los zoológicos más antiguos de la India y se encuentra cerca del auditorio.
-- **Biblioteca Nacional, en la finca Belvedere (Belvedere Estate)**: antigua residencia del vicegobernador de Bengala, rodeada de amplios jardines.
-- **Victoria Memorial**: este edificio de mármol blanco, en el extremo sur del Maidan, queda a pocos minutos en coche hacia el norte.
-- **Templo de Kalighat**: el principal templo dedicado a Kali en Calcuta, a unos minutos en taxi hacia el sur.
+## Calcuta a principios de enero
 
-Quienes se alojan en el centro suelen cenar en Park Street, una calle de restaurantes y pastelerías de toda la vida. Los aficionados que llegan del extranjero acostumbran a hospedarse en torno a Park Street o Esplanade, cuyos hoteles quedan cerca de la línea Azul del metro.
+Enero es la época más fresca y seca del año en Calcuta. Los días son templados y las noches pueden resultar frías, de modo que conviene llevar una prenda ligera de abrigo al anochecer. En invierno la calidad del aire suele ser mala, y quienes tienen problemas respiratorios acostumbran a llevar mascarilla cuando pasan tiempo al aire libre entre el tráfico.
+
+Entre sesión y sesión, el sur de Calcuta ofrece muchos lugares a poca distancia:
+
+- **El zoológico de Alipore (Alipore Zoological Garden)**, el veterano zoo de la ciudad.
+- **El Victoria Memorial**, monumento de mármol blanco que se alza sobre el Maidan y alberga un museo.
+- **El templo de Kali en Kalighat (Kalighat Kali Temple)**, uno de los santuarios hindúes más importantes de la ciudad.
+- **Park Street**, con restaurantes y cafés de toda la vida. Allí se encuentra desde la década de 1920 el salón de té Flury's.
+
+El invierno es también la temporada de los dulces bengalíes. Durante estos meses, el nolen gur (azúcar sin refinar de palmera datilera) aparece en el sandesh y el rosogolla de las confiterías de toda la ciudad.

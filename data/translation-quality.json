@@ -32193,11 +32193,11 @@
   "at": "2026-11-09T18:04:15.250Z"
  },
  "ko/bukhara-bukhara-night-race": {
-  "hash": "5153eb905e42",
+  "hash": "6a6b3a248a97",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 안내서에서는 대회의 성격과 개최 장소, 그리고 대회에 맞춰 여행을 어떻게 꾸리는지를 다룹니다.",
-  "at": "2026-10-19T09:00:22.272Z"
+  "worst": "대회 소개에는 코스가 '역사 도시를 가로지른다'고 적혀 있었습니다.",
+  "at": "2026-12-02T04:58:36.125Z"
  },
  "es/bathurst-bathurst-1000": {
   "hash": "885b7244b245",
@@ -34054,13 +34054,6 @@
   "worst": "목요일에는 문이 아예 열리지 않으니 이날로는 일정을 짜지 마십시오.",
   "at": "2026-10-12T09:17:30.652Z"
  },
- "ko/hong-kong-khalid-asia-tour-hong-kong": {
-  "hash": "0d5063903c0a",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "이 두 곳의 정보를 믿으시면 됩니다.",
-  "at": "2026-10-12T09:17:31.626Z"
- },
  "ko/ho-chi-minh-city-yakiuo-ishikawa": {
   "hash": "a361da04c128",
   "score": 1,
@@ -34417,13 +34410,6 @@
   "registerBreak": false,
   "worst": "여행자 대부분은 평생 해 보지 못하는 경험입니다.",
   "at": "2026-11-02T08:08:23.988Z"
- },
- "ko/istanbul-pubg-mobile-global-championship-2026": {
-  "hash": "fde3f0b80542",
-  "score": 0,
-  "registerBreak": false,
-  "worst": "",
-  "at": "2026-10-12T10:43:54.760Z"
  },
  "ko/istanbul-sakhalin": {
   "hash": "f9f9268f8d6b",
@@ -39382,11 +39368,11 @@
   "at": "2026-11-09T18:04:16.305Z"
  },
  "ko/buenos-aires-deep-purple-buenos-aires-2026": {
-  "hash": "efbd9ce3dc5f",
+  "hash": "02c7f14c6679",
   "score": 1,
   "registerBreak": false,
-  "worst": "초여름의 목요일 밤이지만, 부에노스아이레스는 원래 늦게까지 잠들지 않는 도시입니다.",
-  "at": "2026-11-09T18:04:17.446Z"
+  "worst": "소리가 경기장 위로 흩어지지 않고 지붕 아래에 머물기 때문에, 해먼드 오르간과 긴 연주 구간이 핵심인 이 밴드의 공연과 잘 어울립니다.",
+  "at": "2026-12-02T04:58:35.257Z"
  },
  "ko/buenos-aires-argentina-comic-con-december-2026": {
   "hash": "0265f5033afa",
@@ -42859,5 +42845,75 @@
   "registerBreak": false,
   "worst": "卢吉道是一条环绕山顶的平坦林荫步道，有些路段由混凝土支架托着，悬挂在悬崖外侧。",
   "at": "2026-12-01T07:52:17.991Z"
+ },
+ "es/buenos-aires-deep-purple-buenos-aires-2026": {
+  "hash": "fa25f14871a7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Como la Línea B recorre en línea recta el subsuelo de la avenida Corrientes...",
+  "at": "2026-12-02T04:58:25.735Z"
+ },
+ "es/bukhara-bukhara-night-race": {
+  "hash": "c8e693ff8c5a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El centro histórico de Bujará, declarado Patrimonio de la Humanidad por la UNESCO, es pequeño se mire como se mire",
+  "at": "2026-12-02T04:58:26.689Z"
+ },
+ "es/cairo-international-judo-federation-cairo-african-open-2026": {
+  "hash": "a98c39614b07",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "el tiempo reglamentario es de cuatro minutos. En caso de empate se recurre al punto de oro",
+  "at": "2026-12-02T04:58:27.590Z"
+ },
+ "ja/buenos-aires-deep-purple-buenos-aires-2026": {
+  "hash": "fc815d84f2bf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "音がピッチの上に散らずに屋根の内側にとどまるので、ハモンド・オルガンと長いインストゥルメンタルが聴きどころのこのバンドにはぴったりです。",
+  "at": "2026-12-02T04:58:28.692Z"
+ },
+ "ja/bukhara-bukhara-night-race": {
+  "hash": "0ae234f8ee42",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-02T04:58:29.458Z"
+ },
+ "ja/cairo-international-judo-federation-cairo-african-open-2026": {
+  "hash": "ca3e09a87ee7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "実績ある各国代表選手と、初の国際大会メダルを目指す若手が同じ畳に上がり、両者の力の差が縮まる場面こそ、名勝負が生まれやすいところだからです。",
+  "at": "2026-12-02T04:58:30.507Z"
+ },
+ "ko/cairo-international-judo-federation-cairo-african-open-2026": {
+  "hash": "fdc063f0e05d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이들에게는 패자부활전을 거쳐 동메달을 노릴 길이 있어서, 체급마다 동메달이 두 개씩 돌아갑니다.",
+  "at": "2026-12-02T04:58:37.131Z"
+ },
+ "zh/buenos-aires-deep-purple-buenos-aires-2026": {
+  "hash": "f67d7fc24d3e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这一点在4月尤为重要：布宜诺斯艾利斯的秋夜可能转凉、下阵雨，但天气丝毫影响不到室内演出。",
+  "at": "2026-12-02T04:58:38.300Z"
+ },
+ "zh/cairo-international-judo-federation-cairo-african-open-2026": {
+  "hash": "7e1fa3c1fe28",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这一点对观众来说颇有意义：场上既有成名已久的国家队主力，也有渴望拿下首枚国际奖牌的年轻选手",
+  "at": "2026-12-02T04:58:39.480Z"
+ },
+ "zh/cancun-cancun-marathon": {
+  "hash": "4fed1862fa88",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "跑完马拉松，许多跑者宁愿在海豚海滩的浅水里躺上一天，也不去做任何费力的事。",
+  "at": "2026-12-02T04:58:40.610Z"
  }
 }

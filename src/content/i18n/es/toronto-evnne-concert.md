@@ -1,63 +1,55 @@
 ---
 lang: es
 slug: toronto-evnne-concert
-srcHash: '1bf537f081ad'
+srcHash: 'a93299b0a9aa'
 title: 'Concierto de EVNNE en Toronto: fechas, entradas y recinto'
-description: El concierto de EVNNE en Toronto es a principios de diciembre de 2026. Lo organiza Live Nation Canada, que publica en su web las fechas, el recinto y los enlaces de venta de las entradas de 2026.
-quickAnswer: 'El concierto de EVNNE en Toronto es a principios de diciembre de 2026. Lo organiza Live Nation Canada, que publica en su web las fechas, el recinto y los enlaces de venta de las entradas de 2026. Para la mayoría de los fans es un plan de toda la tarde: primero, las colas de productos oficiales; después, la espera a la intemperie en pleno invierno, y por último, el espectáculo.'
+description: Dentro de su gira de conciertos para fans 'ONE TAKE', EVNNE actúa en Toronto el viernes 15 de enero de 2027 a las 6:30 PM, en The Opera House (735 Queen Street East).
+quickAnswer: Dentro de su gira de conciertos para fans 'ONE TAKE', EVNNE actúa en Toronto el viernes 15 de enero de 2027 a las 6:30 PM, en The Opera House (735 Queen Street East). Live Nation publica las fechas y los enlaces de venta de entradas en livenation.com. La parada del tranvía 501 Queen queda a pocos pasos de la puerta.
 faq:
-  - q: ¿Cuándo es el concierto de EVNNE en Toronto?
-    a: Es a principios de diciembre de 2026. Las fechas exactas y el recinto figuran en la web oficial de Live Nation Canada, la empresa organizadora.
+  - q: ¿Cuándo y dónde es el concierto de EVNNE en Toronto?
+    a: Es el viernes 15 de enero de 2027 a las 6:30 PM, en The Opera House (735 Queen Street East), y forma parte de la gira de conciertos para fans 'ONE TAKE'.
   - q: ¿Dónde se venden las entradas?
-    a: Los enlaces de venta están en la web de Live Nation Canada. En Canadá, las entradas de los espectáculos de Live Nation suelen venderse a través de Ticketmaster y se reciben en formato móvil dentro de su aplicación. El precio vigente de cada categoría aparece en la propia página de venta.
-  - q: ¿Cómo suele llegar el público al concierto?
-    a: La mayoría utiliza el metro de la TTC, donde se puede pagar con tarjeta PRESTO o con tarjeta de crédito o débito sin contacto. La Línea 1 (Yonge–University) y Union Station dan servicio a casi todos los recintos del centro.
-  - q: ¿Qué tiempo cabe esperar?
-    a: En diciembre, las temperaturas nocturnas en Toronto bajan a menudo de cero, y las colas de acceso suelen formarse al aire libre. Los fans se abrigan con varias capas y, si el recinto dispone de guardarropa, dejan allí el abrigo.
-  - q: ¿Dónde se puede comer cerca antes o después del concierto?
-    a: Los fans suelen ir al barrio coreano (Koreatown) de Bloor Street West, junto a la estación Christie de la Línea 2. Allí hay restaurantes de barbacoa coreana, locales de pollo frito y cafeterías que cierran tarde.
+    a: Live Nation publica los enlaces de venta y las fechas de la gira en la página que dedica a EVNNE en livenation.com.
+  - q: ¿Cómo se llega a The Opera House en transporte público?
+    a: La opción más directa es el tranvía 501 Queen, cuya parada está a pocos pasos del recinto. También puede tomarse la Línea 2 hasta la estación Broadview y, desde allí, el tranvía 504 King en dirección sur hasta Queen Street.
+  - q: ¿The Opera House tiene asientos o es de pie?
+    a: En la mayoría de los conciertos, la platea es de pie y el anfiteatro la domina desde lo alto. Se trata de un antiguo teatro de vodevil de principios del siglo XX con capacidad para menos de mil personas. Live Nation detalla los tipos de entrada disponibles para este concierto.
+  - q: ¿Qué es un concierto para fans?
+    a: Es un formato más distendido que el de un concierto de gira convencional. Los grupos de K-pop suelen alternar sus canciones con ratos de charla, juegos y momentos pensados para interactuar con el público.
 ---
 
-## EVNNE en Toronto, diciembre de 2026
+## ONE TAKE llega a Queen East
 
-Siete integrantes llenos de energía y una única parada en Canadá. EVNNE, el grupo de K-pop que debutó con Jellyfish Entertainment en septiembre de 2023, actúa en Toronto a principios de diciembre de 2026. La organización corre a cargo de Live Nation Canada.
+En Toronto, la cita cae en viernes por la noche. Según la página que Live Nation dedica al grupo, la gira de conciertos para fans 'ONE TAKE' de EVNNE pasa por The Opera House el viernes 15 de enero de 2027 a las 6:30 PM. Live Nation publica las fechas de la gira y los enlaces de venta de entradas en livenation.com.
 
-Sus miembros fueron concursantes del programa de supervivencia *Boys Planet*, y ese origen se nota en el público. Muchos fans siguen a cada integrante desde la emisión del programa, algo que suele reflejarse en los cánticos y las pancartas de la sala.
+EVNNE es un grupo masculino de Jellyfish Entertainment que nació en 2023 a partir de concursantes de *Boys Planet*, el programa de supervivencia de Mnet. Un concierto para fans tiene un tono más distendido que una parada de gira al uso: los artistas de K-pop suelen intercalar sus éxitos con ratos de charla, juegos y momentos pensados para el público.
 
-## Entradas y recinto
+## Un teatro de vodevil de 1909
 
-En su web oficial, Live Nation Canada publica las fechas, el recinto y los enlaces de venta. En Canadá, sus espectáculos suelen venderse a través de Ticketmaster, la plataforma hermana del grupo. Las entradas no se entregan en papel, sino como pases móviles dentro de la aplicación.
+La sala es pequeña, y ahí reside precisamente su encanto. The Opera House abrió sus puertas en 1909 como teatro de vodevil y aún conserva el arco de proscenio sobre el escenario, además de un anfiteatro que se asoma a la platea.
 
-Estas son algunas situaciones habituales para quienes compran:
+Con un aforo inferior a mil personas, incluso desde la pared del fondo se está cerca del escenario. En la mayoría de los conciertos la platea es de pie, de modo que la visibilidad depende del sitio que cada uno consiga. Desde el anfiteatro, en cambio, se ve mejor el escenario desde lo alto. Live Nation detalla los tipos de entrada disponibles para este concierto.
 
-- **Reventa:** por lo general, los fans recurren únicamente a la reventa entre particulares de la plataforma oficial, ya que en la puerta no se aceptan capturas de pantalla de las entradas móviles.
-- **Tipos de localidad:** en Toronto, los conciertos de K-pop suelen dividirse en una pista sin asientos asignados y varias categorías de asiento numerado. Quienes tienen entrada de pista hacen cola para conseguir un buen sitio.
-- **Precio:** el precio vigente de cada categoría figura en la propia página de venta, no en esta guía.
+## Cómo llegar al 735 de Queen Street East
 
-## Normas de cortesía en un concierto de K-pop en Toronto
+El recinto se encuentra entre Leslieville y Riverside, justo al este del río Don. La mayoría del público llega en la red de transporte de Toronto (TTC):
 
-La velada empieza mucho antes de que se apaguen las luces. En la mayoría de los recintos de Toronto, los puestos de productos oficiales abren antes que las puertas, y sus colas suelen ser más largas que la de acceso. Solo por ese motivo, los fans acostumbran a llegar una hora o más antes de la apertura.
+- **Tranvía 501 Queen:** recorre Queen Street y tiene parada a pocos pasos de la entrada.
+- **Línea 2 (Bloor–Danforth) hasta la estación Broadview:** desde allí, el tranvía 504 King baja hacia el sur por Broadview hasta Queen Street; luego basta con caminar un poco hacia el este.
+- **Punto de referencia:** a unos minutos a pie hacia el oeste está el Broadview Hotel, el edificio esquinero de ladrillo rojo situado en el cruce de Queen y Broadview.
+- **En coche:** como el aparcamiento en la calle escasea a lo largo de Queen East, casi todos los fans que vienen de fuera recurren al transporte público o a vehículos con conductor.
 
-Lo que el público suele llevar y hacer:
+En Queen East abundan los restaurantes y las cafeterías a poca distancia a pie, así que los fans suelen cenar por la zona antes del concierto.
 
-- **Barra luminosa:** la oficial, con la batería cargada al máximo. En algunos recintos se sincronizan con el espectáculo del escenario.
-- **Cánticos:** se corean durante las introducciones y las partes de rap de los temas más conocidos. Los fans los aprenden con guías elaboradas por otros seguidores y publicadas en internet.
-- **Regalos:** en la cola es frecuente intercambiar tarjetas fotográficas y pegatinas hechas a mano, así que se espera que cada cual lleve algunas de sobra.
-- **Pago:** en los recintos de Toronto se paga casi siempre con tarjeta o sin contacto. Al personal de barra se le suele dejar una propina del 15–20%, que a menudo se añade directamente en el datáfono.
+## Hacer cola para un concierto en enero
 
-Grabar con el móvil es habitual, pero sostener la pantalla en alto durante toda una canción tapa la vista a la fila de atrás. La mayoría de los fans graba uno o dos fragmentos y después guarda el teléfono.
+Los conciertos de K-pop con platea de pie atraen colas largas. Quienes aspiran a un sitio junto a la valla suelen esperar durante horas en la acera de Queen Street antes de la apertura de puertas. A mediados de enero, las temperaturas nocturnas en Toronto se mantienen a menudo bajo cero. Los fans más curtidos se abrigan con ropa térmica, llevan calentadores de manos y se turnan para guardar el sitio en la fila.
 
-## Cómo moverse por Toronto en diciembre
+La cola tiene sus propias costumbres:
 
-En diciembre, Toronto es realmente frío y, al caer la noche, la temperatura baja a menudo de cero. Es un dato importante, porque la cola de acceso suele formarse al aire libre. Los fans se visten pensando en pasar una hora de pie sin moverse y, cuando el recinto ofrece guardarropa, dejan allí los abrigos gruesos.
+- **Regalos:** a lo largo de la fila, los fans reparten fotocartas, pegatinas y lemas impresos, normalmente gratis y a menudo para intercambiar.
+- **Lemas y pancartas:** a veces los clubes de fans organizan un momento con pancartas durante una canción; las instrucciones circulan de boca en boca por la cola o se publican en sus cuentas.
+- **Mercancía oficial:** el puesto de venta suele tener su propia cola, y muchos fans se dirigen allí nada más entrar.
+- **Pagos:** en Toronto se acepta el pago sin contacto casi en todas partes, incluidas las barras del recinto. En Canadá es costumbre dejar propina a los camareros.
 
-Para ir y volver:
-
-- **Metro de la TTC:** casi todos los recintos del centro quedan a poca distancia a pie de la Línea 1 (Yonge–University). El principal nudo de transporte es Union Station.
-- **Tarifas:** en los torniquetes de la TTC se puede pagar con tarjeta PRESTO o con tarjeta de crédito o débito sin contacto.
-- **Al salir del concierto:** los andenes cercanos a los recintos del centro se llenan enseguida al terminar, por lo que muchos asistentes caminan una o dos paradas antes de subir al metro.
-- **Vehículos con conductor:** tras un gran concierto, es normal que las tarifas se disparen en los alrededores de las salidas. Alejarse unas cuantas manzanas antes de pedir el coche suele ayudar.
-
-Quienes vienen de fuera tienden a alojarse en el centro, en torno a Union Station o al distrito del entretenimiento (Entertainment District). Ambas zonas están cerca de la mayoría de los grandes recintos y en la misma línea de metro para el regreso.
-
-Para comer, los fans del K-pop suelen parar antes o después del concierto en el barrio coreano (Koreatown) de Bloor Street West, en los alrededores de la estación Christie de la Línea 2. Allí hay restaurantes de barbacoa coreana, locales de pollo frito y cafeterías que cierran tarde.
+Al terminar, la forma más sencilla de volver al centro es el tranvía 501 por Queen. Los vehículos con conductor suelen recoger a los pasajeros en las calles laterales que salen de Queen.

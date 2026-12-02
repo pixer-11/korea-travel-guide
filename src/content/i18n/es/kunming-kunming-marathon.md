@@ -1,73 +1,72 @@
 ---
 lang: es
 slug: kunming-kunming-marathon
-srcHash: '02fca6e9f5c5'
-title: 'Maratón de Kunming: fechas, inscripciones y recorrido (Kunming)'
-description: El Maratón de Kunming es el 13 de diciembre de 2026 en Kunming, capital de la provincia de Yunnan, en el suroeste de China, y reúne a unos 10.000 participantes.
-quickAnswer: 'El Maratón de Kunming es el 13 de diciembre de 2026 en Kunming, capital de la provincia de Yunnan, en el suroeste de China, y reúne a unos 10.000 participantes. No hay entradas para el público: lo que se gestiona es la inscripción de los corredores. El organizador publica en su web oficial el recorrido, el lugar de salida y las condiciones de inscripción. Cabe esperar un invierno seco y soleado, además de una altitud de unos 1900 metros que se nota ya en el primer kilómetro.'
+srcHash: '6d7db215d57d'
+title: 'Maratón de Kunming: fechas, inscripciones y sede (Kunming)'
+description: La fecha del Maratón de Kunming es el 6 de diciembre de 2026, con salida y meta en el Auditorio Haigeng de Yunnan (云南海埂会堂), a orillas del lago Dianchi. La organización publica en sco-marathon.com las inscripciones de 2026 y la guía de la carrera.
+quickAnswer: 'La fecha del Maratón de Kunming es el 6 de diciembre de 2026. La salida y la meta están en el Auditorio Haigeng de Yunnan (云南海埂会堂), a orillas del lago Dianchi, en Kunming. La organización publica en sco-marathon.com las inscripciones de 2026 y la guía de la carrera. El XI Maratón SCO de Kunming cuenta con 20,000 plazas: 8,000 corresponden al maratón y 12,000 al medio maratón.'
 faq:
   - q: ¿Cuándo es el Maratón de Kunming en 2026?
-    a: El Maratón de Kunming es el domingo 13 de diciembre de 2026 en Kunming, provincia de Yunnan, y reúne a unos 10.000 participantes.
-  - q: ¿Dónde están la salida y la meta?
-    a: El recorrido atraviesa el centro de Kunming. El organizador publica en su web oficial la ubicación exacta de la salida y la meta, así como el mapa del trazado. La mayoría de los corredores llega a la salida en metro, porque la mañana de la carrera se cortan las calles del circuito.
-  - q: ¿Afecta la altitud a los corredores?
-    a: Sí. Kunming se encuentra a unos 1900 metros, por lo que a un mismo ritmo el esfuerzo se percibe mayor de lo habitual. Quienes vienen del nivel del mar suelen llegar varios días antes para aclimatarse y se toman la prueba como una carrera para disfrutar, no como un intento de mejorar su marca personal.
-  - q: ¿Qué tiempo hace en Kunming a mediados de diciembre?
-    a: 'Es la estación seca: por lo general luce el sol, las mañanas son frías y pueden rondar los cero grados, y más tarde el sol aprieta con fuerza. Los corredores suelen salir con una prenda desechable y protegerse del sol.'
-  - q: ¿Cómo se llega a Kunming para el maratón?
-    a: El Aeropuerto Internacional de Kunming Changshui está conectado con la ciudad por la línea 6 del metro, y los trenes de alta velocidad llegan a la estación de Kunming Sur (Kunming South Railway Station), servida por la línea 1. Los visitantes suelen alojarse cerca del Lago Verde o en el centro.
+    a: La fecha del XI Maratón SCO de Kunming es el domingo 6 de diciembre de 2026. Los horarios de salida y el calendario de recogida de dorsales figuran en la guía de la carrera, disponible en sco-marathon.com.
+  - q: ¿Dónde están la salida y la meta del Maratón de Kunming?
+    a: Ambas se encuentran en el Auditorio Haigeng de Yunnan (云南海埂会堂), en la zona de Haigeng, sobre la orilla nororiental del lago Dianchi y al sur del centro de Kunming. Muy cerca quedan el dique de Haigeng, el parque de Haigeng y el Pueblo de las Nacionalidades de Yunnan.
+  - q: ¿Cómo se consigue una inscripción?
+    a: 'Las normas de inscripción y los detalles de participación aparecen en la web de la organización, sco-marathon.com/html/zhinan.html, que está en chino. En total hay 20,000 plazas: 8,000 para el maratón y 12,000 para el medio maratón.'
+  - q: ¿Influye la altitud en la carrera?
+    a: Sí. Kunming está a unos 1,890 metros sobre el nivel del mar y su aire contiene menos oxígeno. Quienes viven a baja altitud suelen pasar varios días en Kunming antes de la carrera para aclimatarse, salen a un ritmo más lento de lo habitual y beben más de lo normal, ya que el aire de diciembre es muy seco.
+  - q: ¿Qué se puede hacer cerca del recorrido después de la carrera?
+    a: Se puede pasear por el dique de Haigeng para ver las gaviotas que invernan en el lago Dianchi, visitar el Pueblo de las Nacionalidades de Yunnan o cruzar el lago hasta los Montes Occidentales y la Puerta del Dragón. Ya en la ciudad, el parque del Lago Verde es otro lugar muy concurrido para observar las gaviotas.
 ---
 
-## Correr a 1900 metros
+## Un día de carrera junto al lago
 
-Kunming está en alto, y los pulmones son los primeros en notarlo. A unos 1900 metros sobre la meseta de Yunnan, los primeros kilómetros resultan más duros de lo que indica el ritmo del reloj.
+Kunming se alza a unos 1,890 metros de altitud. Esa cifra condiciona esta prueba mucho más que cualquier cuesta del recorrido.
 
-Esa altitud condiciona toda la carrera. Quienes llegan desde el nivel del mar suelen tomarse el Maratón de Kunming como una ocasión para disfrutar del recorrido y no para buscar su mejor marca personal. Muchos aterrizan con varios días de antelación para que el cuerpo tenga tiempo de adaptarse.
+La fecha del XI Maratón SCO de Kunming es el domingo 6 de diciembre de 2026. Tanto la salida como la meta están en el Auditorio Haigeng de Yunnan (云南海埂会堂), en la franja de Haigeng que bordea la orilla nororiental del lago Dianchi. En la línea de salida se reúnen veinte mil corredores: 8,000 en el maratón y 12,000 en el medio maratón.
 
-Diciembre es el corazón de la estación seca en Kunming. Las mañanas son frías, a menudo con apenas unos grados por encima de cero, mientras que por la tarde el sol pega con fuerza debido al aire enrarecido. Lo habitual es salir con una prenda desechable y, aun así, terminar con los hombros quemados.
+Diciembre coincide con el corazón de la estación seca en Kunming. Por la mañana hace el frío suficiente para salir con una prenda desechable, y a media mañana el sol de altura ya pega con dureza. Ese clima suave y estable explica el apodo de «Ciudad de la Eterna Primavera» y es, en buena medida, lo que hace viable aquí un maratón en pleno invierno.
 
-## Fecha y funcionamiento de las inscripciones
+## El Auditorio Haigeng de Yunnan y la orilla de Haigeng
 
-La fecha de la carrera es el domingo 13 de diciembre de 2026. Con unos 10.000 participantes en la línea de salida, ocupa un lugar intermedio entre los maratones urbanos de China: lo bastante grande para cortar calles y atraer público, y lo bastante pequeño para conservar un ambiente cercano.
+Haigeng, a poca distancia al sur del centro, es la zona de ocio lacustre de Kunming. El Auditorio Haigeng de Yunnan funciona como centro neurálgico de la carrera: en él se sitúan la salida y la meta, y allí se concentran los corredores antes y después de la prueba.
 
-Aquí, hablar de «entradas» equivale a hablar de dorsales. En los grandes maratones chinos, las plazas suelen asignarse mediante inscripción en línea y, cuando la demanda supera la oferta, a veces por sorteo. El organizador publica en su web oficial las categorías, el reglamento de inscripción y las cuotas.
+El entorno juega a favor. Al otro lado del agua se levantan los Montes Occidentales (Xishan), una cresta boscosa por cuyos acantilados serpentean los senderos de la Puerta del Dragón. Junto al auditorio se encuentran:
 
-Los corredores extranjeros suelen inscribirse con los datos de su pasaporte. En China, el nombre que figura en el dorsal está por lo general vinculado al documento de identidad empleado al inscribirse, y para recoger la bolsa del corredor normalmente se exige ese mismo documento.
+- **El dique de Haigeng (海埂大坝)**, un largo malecón a orillas del lago muy frecuentado por los paseantes
+- **El parque de Haigeng**, una zona verde junto a la orilla
+- **El Pueblo de las Nacionalidades de Yunnan**, un gran parque al aire libre dedicado a las etnias de la provincia y a su arquitectura
 
-## Recorrido y desplazamientos por la ciudad
+En diciembre regresan al Dianchi las gaviotas reidoras y las de pico rojo. Estas aves llegan cada invierno desde Siberia y, sobre el agua junto al dique de Haigeng, forman bandadas numerosas y bulliciosas. Muchos corredores recorren el dique la tarde anterior a la carrera o la posterior.
 
-El recorrido atraviesa el centro de Kunming. El organizador publica en su web oficial la ubicación exacta de la salida y la meta, junto con el mapa del trazado. La mañana de la carrera, las calles del circuito se cierran al tráfico.
+## Inscripciones y guía oficial
 
-Llegar a Kunming no tiene complicación:
+En esta prueba, las «entradas» son las inscripciones. La organización publica la guía de la carrera, el reglamento de inscripción y los detalles de participación en sco-marathon.com, concretamente en la página sco-marathon.com/html/zhinan.html.
 
-- **En avión:** el Aeropuerto Internacional de Kunming Changshui, uno de los principales nudos aéreos de China, está conectado con la ciudad por la línea 6 del metro.
-- **En tren:** los trenes de alta velocidad llegan a la estación de Kunming Sur (Kunming South Railway Station), unida al centro por la línea 1 del metro.
-- **Por la ciudad:** para llegar a la salida lo habitual es el metro, ya que los taxis no pueden acercarse a las calles cortadas.
+Como la web está en chino, el traductor del navegador resulta de gran ayuda. En los grandes maratones urbanos de China es habitual adjudicar las plazas por sorteo y no por orden de llegada, con sorteos separados para el maratón y el medio maratón. Las cuotas, los tiempos de corte, los horarios de salida y el calendario de recogida de dorsales figuran en las páginas de la organización. Esta guía no los reproduce porque aquí no se ha publicado ninguna de esas cifras.
 
-Los visitantes suelen alojarse junto al Lago Verde (Cuihu) o en el centro, en torno a la plaza Dongfeng. Ambas zonas tienen paradas de metro y abundan en ellas los sitios para desayunar.
+## Correr a 1,890 metros
 
-## Correr y animar entre los vecinos
+En Kunming, el verdadero perfil del recorrido es la altitud. El aire contiene bastante menos oxígeno que a nivel del mar, de modo que un ritmo que resulta cómodo en Shanghái o en Hong Kong aquí puede hacerse pesado.
 
-El día de la carrera conviene saber que en China casi todo se paga con el móvil. Tiendas, puestos de fideos y taxis cuentan con que se pague mediante Alipay o WeChat Pay, dos aplicaciones que ya admiten tarjetas internacionales. Los corredores extranjeros suelen dejarlas configuradas antes de aterrizar, porque después de las zapatillas el teléfono es lo más útil de la bolsa.
+Quienes llegan desde zonas bajas suelen tomar algunas precauciones:
 
-A lo largo del recorrido se oye una palabra una y otra vez: **jiāyóu** (加油), que significa literalmente «echa aceite». Es el grito de ánimo por excelencia. Si se lo devuelve a voluntarios y espectadores, recibirá una sonrisa.
+- Pasar varios días en Kunming antes de la carrera para que el cuerpo empiece a adaptarse
+- Correr los primeros kilómetros por debajo de su ritmo habitual de competición
+- Beber más de lo que creen necesario, porque el aire seco del invierno deshidrata con rapidez
+- Usar protector solar y gafas de sol, ya que a esta altitud la radiación ultravioleta es intensa incluso en los días frescos
 
-En los maratones urbanos de China son habituales algunas costumbres:
+Muchos participantes del medio maratón se toman Kunming como una carrera tranquila y de bonitos paisajes, sin aspirar a una marca personal. Dadas las condiciones, es una forma sensata de afrontarla.
 
-- El guardarropa y los cajones de salida se organizan por el color o la letra del dorsal, y los voluntarios se encargan de que se respeten.
-- Los tiempos de corte se aplican con rigor, y unos autobuses escoba siguen a los últimos corredores.
-- Al terminar, cada corredor recibe una medalla y una bolsa de recuperación. La foto con la medalla ante el photocall de meta es casi obligatoria.
+## Costumbres del fin de semana de carrera en Haigeng
 
-## Fideos antes y después
+En Kunming casi todo se paga con el móvil. WeChat Pay y Alipay sirven para los puestos de fideos, los taxis y las tiendas de conveniencia. Ambas aplicaciones admiten ya muchas tarjetas extranjeras, y la mayoría de los corredores internacionales configuran al menos una antes de viajar. Didi, la aplicación de vehículos con conductor, funciona dentro de Alipay, algo muy útil la mañana de la carrera, cuando los cortes de tráfico dificultan parar un taxi en la calle.
 
-En Kunming todo gira en torno a los fideos de arroz. El plato clásico es el **guòqiáo mǐxiàn**, los «fideos de arroz que cruzan el puente»: llega a la mesa un cuenco de caldo hirviendo acompañado de platillos con lonchas de carne cruda, huevo de codorniz, verduras y fideos, que el comensal vierte en el caldo para que se cuezan con el calor.
+Durante el fin de semana de la prueba se cortan las calles próximas al recorrido y la zona de Haigeng se llena de corredores, familias y voluntarios. El público suele congregarse cerca del Auditorio Haigeng de Yunnan para ver la llegada, en lugar de perseguir a los corredores a lo largo del trazado. Quienes se alojan en el centro suelen calcular un amplio margen de tiempo para bajar hasta la orilla del lago.
 
-Antes de la carrera, muchos corredores prefieren una carga de hidratos más ligera y eligen un sencillo cuenco de **xiǎoguō mǐxiàn**, fideos preparados al momento en una pequeña olla de cobre. Después, las setas silvestres de Yunnan y el **qìguō jī**, pollo cocinado al vapor en olla de barro, son comidas de recuperación habituales.
+El desayuno local por excelencia es el *mixian* (米线), los fideos de arroz en caldo típicos de Yunnan. Es barato y rápido, y se encuentra prácticamente en cada manzana. Muchos corredores reservan para la comida de celebración el *guoqiao mixian* completo, los llamados «fideos que cruzan el puente». En esta versión, los ingredientes crudos se echan en la mesa a un cuenco de caldo muy caliente.
 
-## Piernas de sobra: el día después
+## Después de la meta
 
-Diciembre trae a los visitantes más célebres de Kunming. Cada invierno llegan desde Siberia las gaviotas reidoras, y el público se congrega para verlas en el parque del Lago Verde y en la orilla del lago Dian (Dianchi).
+Kunming merece unos días más. En el centro de la ciudad, el parque del Lago Verde (Cuihu) es el otro gran punto de observación de gaviotas en invierno, y sus pabellones y puentes invitan a pasear sin prisa tras la carrera. Los Montes Occidentales quedan justo enfrente de la zona de meta, al otro lado del Dianchi. Quienes aún conservan fuerzas en las piernas suelen subir en teleférico o por los senderos del acantilado hasta la Puerta del Dragón, desde donde se contempla el lago.
 
-Si las piernas aguantan escaleras, las Colinas del Oeste (Xishan) se alzan sobre el lago Dian, y desde lo alto la Puerta del Dragón, tallada en el acantilado, domina el agua. Para un paseo llano, las calles antiguas en torno a la Universidad de Yunnan y la calle Wenlin ofrecen una tranquila media jornada para piernas cansadas.
-
-Quienes disponen de unos días más suelen tomar el tren de alta velocidad hasta Dalí o seguir hasta Lijiang. Cualquiera de los dos destinos convierte el viaje en mucho más que un fin de semana de carrera.
+Algo más lejos, al sureste de la ciudad, el paisaje kárstico del Bosque de Piedra (Shilin) es una excursión de un día muy popular. Además, los trenes de alta velocidad unen Kunming con Dali y Lijiang, por lo que muchos visitantes integran el maratón en un viaje más largo por Yunnan. El Aeropuerto Internacional de Kunming Changshui opera vuelos nacionales e internacionales, y el metro de la ciudad lo comunica con el centro de Kunming.

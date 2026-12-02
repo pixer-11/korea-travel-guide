@@ -1,55 +1,55 @@
 ---
 lang: es
 slug: istanbul-pubg-mobile-global-championship-2026
-srcHash: '7e1d4a0bb95a'
-title: 'PUBG Mobile Global Championship 2026 en Estambul: fechas, entradas y sede'
-description: Estambul (Turquía) acogerá el PUBG Mobile Global Championship 2026, que se celebrará del 1 de noviembre al 1 de diciembre de 2026, según las fechas anunciadas.
-quickAnswer: Estambul (Turquía) acogerá el PUBG Mobile Global Championship 2026, que se celebrará del 1 de noviembre al 1 de diciembre de 2026, según las fechas anunciadas. La sede, el calendario de partidas y los enlaces de venta de entradas se publican en los canales oficiales de deportes electrónicos de PUBG Mobile. Quienes llegan desde el este y el sudeste de Asia suelen organizar el viaje como una semana de turismo por Estambul en torno a las jornadas que quieren presenciar en directo.
+srcHash: 'e6a81cb354d1'
+title: 'PUBG Mobile Global Championship 2026: fechas, entradas y sede (Estambul)'
+description: Las fechas anunciadas del PUBG Mobile Global Championship 2026 eran del 1 de noviembre al 1 de diciembre de 2026, en Estambul (Turquía), y la Gran Final ponía el cierre al mes.
+quickAnswer: Las fechas anunciadas del PUBG Mobile Global Championship 2026 eran del 1 de noviembre al 1 de diciembre de 2026, en Estambul (Turquía). El torneo se organizaba por fases y la Gran Final quedaba para el final. Quienes viajan desde el este y el sudeste de Asia suelen convertir el PMGC en una semana de turismo por Estambul, organizada en torno a las jornadas que quieren ver en directo.
 faq:
-  - q: ¿Cuándo se celebra el PUBG Mobile Global Championship 2026?
-    a: Según las fechas anunciadas, se disputará en Estambul del 1 de noviembre al 1 de diciembre de 2026. El torneo se desarrolla por fases a lo largo de ese mes y, por tradición, la Gran Final lo cierra.
-  - q: ¿Dónde se publican las entradas y la sede?
-    a: La organización da a conocer la sede, el calendario y los enlaces de venta de entradas en la web oficial de deportes electrónicos de PUBG Mobile y en sus redes sociales. Los precios vigentes y las categorías de asientos aparecen en la propia página de venta.
-  - q: ¿Cómo se llega del aeropuerto de Estambul al centro?
-    a: Desde el aeropuerto de Estambul (IST), tome la línea M11 de metro hasta Gayrettepe y haga transbordo a la línea M2 en dirección a Levent, Şişli y Taksim. La Istanbulkart es válida en metro, tranvías, autobuses y ferris.
-  - q: ¿Dónde suelen alojarse los aficionados que viajan al torneo?
-    a: Sobre todo en Şişli, Beşiktaş y Taksim, en la orilla europea. Los tres barrios están en la línea M2 de metro o muy cerca de ella, lo que facilita llegar tanto a los pabellones como al casco antiguo.
+  - q: ¿Cuándo era el PUBG Mobile Global Championship 2026?
+    a: Las fechas anunciadas eran del 1 de noviembre al 1 de diciembre de 2026, en Estambul. El torneo se repartía en fases a lo largo de ese mes y, por tradición, la Gran Final es la que cierra el PMGC.
+  - q: ¿Dónde se publicaban las entradas y la sede?
+    a: Las entradas se vendían a través de la página de entradas del PMGC, con precios según la categoría de asiento. En Estambul, las grandes producciones de deportes electrónicos suelen celebrarse en pabellones cubiertos de la parte europea, con buena conexión de metro.
+  - q: ¿Cómo se llega del aeropuerto de Estambul al centro de la ciudad?
+    a: El metro M11 une el aeropuerto de Estambul (IST) con Gayrettepe, donde enlaza con la línea M2 en dirección a Levent, Şişli y Taksim. La tarjeta Istanbulkart sirve para el metro, los tranvías, los autobuses y los ferris.
+  - q: ¿Dónde suelen alojarse los aficionados que viajan?
+    a: Sobre todo en Şişli, Beşiktaş y Taksim, en la parte europea. Los tres barrios están en la línea M2 de metro o muy cerca de ella, de modo que llegar a los pabellones y al casco antiguo resulta sencillo.
   - q: ¿Qué se puede hacer en Estambul entre jornada y jornada?
-    a: Puede cruzar el Bósforo en ferri desde Kabataş o Eminönü, o bien ir en tranvía hasta Sultanahmet para visitar Santa Sofía y la Mezquita Azul. Mientras tanto, muchos aficionados siguen las primeras fases en las retransmisiones de PUBG Mobile Esports en YouTube.
+    a: Los ferris del Bósforo salen de Kabataş y Eminönü, y el tranvía llega hasta Sultanahmet, donde se encuentran Santa Sofía y la Mezquita Azul. Además, PUBG Mobile Esports emite sus torneos en YouTube en varios idiomas.
 ---
 
 ## Un mes de escuadras en Estambul
 
-El calendario es largo. Del 1 de noviembre al 1 de diciembre de 2026, Estambul será la sede del PUBG Mobile Global Championship 2026: un mes entero de competición internacional de battle royale. Muy pocos aficionados se quedan de principio a fin.
+El calendario era largo. Las fechas anunciadas del PUBG Mobile Global Championship 2026 eran del 1 de noviembre al 1 de diciembre de 2026, en Estambul: todo un mes de competición internacional de battle royale. Pocos aficionados que viajan se quedan durante un torneo entero de semejante duración.
 
-Por tradición, el PMGC se disputa por fases. Primero, una fase de grupos o de liga va reduciendo el número de equipos, y después un fin de semana de Gran Final pone el broche al torneo. En cada partida, escuadras de cuatro jugadores aterrizan en el mismo mapa, y los puntos se obtienen por la posición final y por las eliminaciones. Tras un par de rondas, el sistema de puntuación se entiende sin necesidad de seguir a un equipo concreto.
+Por tradición, el PMGC se organiza por fases. Una fase de grupos o de liga va reduciendo el número de participantes, y un fin de semana de Gran Final pone el broche. En cada partida, escuadras de cuatro jugadores caen sobre el mismo mapa, y los puntos se obtienen por la posición final y por las eliminaciones. Aunque no se tenga equipo favorito, el sistema de puntuación se entiende tras un par de rondas.
 
-El campeonato arrastra a una enorme afición del este y el sudeste de Asia. En las gradas esto se traduce en banderas de los equipos, cánticos de ánimo en varios idiomas y un público que vibra con cada enfrentamiento en los últimos círculos.
+El campeonato arrastra a una afición numerosa del este y el sudeste de Asia. En las gradas, eso suele traducirse en banderas de los equipos, cánticos de ánimo en varios idiomas y un público que vibra con cada enfrentamiento de los últimos círculos.
 
-## Sede, entradas y dónde consultar la información
+## Sede, entradas y dónde encontrar la información
 
-En la web oficial de deportes electrónicos de PUBG Mobile y en sus redes sociales, la organización publica la sede, el calendario de cada fase y los enlaces para comprar entradas. Los precios vigentes y las categorías de asientos figuran en la página de venta de entradas del PMGC.
+Las entradas se vendían a través de la página de entradas del PMGC, con precios según la categoría de asiento y la fase.
 
-Este torneo ya conoce bien la ciudad, que acogió el PMGC en 2023. Las grandes producciones de deportes electrónicos suelen celebrarse aquí en pabellones cubiertos de la orilla europea, bien comunicados por metro.
+Estambul conoce bien este torneo, ya que acogió el PMGC en 2023. Aquí, las grandes producciones de deportes electrónicos suelen celebrarse en pabellones cubiertos de la parte europea, bien comunicados por metro.
 
-La mayoría de los aficionados que viajan planifican su estancia en torno al fin de semana de la final. Para las fases previas suele ser más fácil conseguir entrada, por lo que resultan ideales para quien pase pocos días en la ciudad.
+Para quienes viajan, el gran atractivo suele ser el fin de semana de la final. Las fases previas, por lo general más accesibles, encajan mejor con quien pasa pocos días en la ciudad.
 
-## Cómo llegar y cómo moverse
+## Cómo llegar y moverse por la ciudad
 
-Casi todos los aficionados internacionales aterrizan en el aeropuerto de Estambul (IST). Desde allí, la línea M11 de metro llega hasta Gayrettepe, donde enlaza con la línea M2, que pasa por Levent, Şişli y Taksim. El otro aeropuerto de la ciudad es el de Sabiha Gökçen (SAW), en la orilla asiática, que concentra más vuelos de bajo coste.
+La mayoría de los aficionados internacionales aterriza en el aeropuerto de Estambul (IST). Desde allí, el metro M11 llega hasta Gayrettepe, donde enlaza con la línea M2, que pasa por Levent, Şişli y Taksim. El otro aeropuerto, Sabiha Gökçen (SAW), está en la parte asiática y concentra más vuelos de bajo coste.
 
-- **Istanbulkart:** una única tarjeta recargable sirve para metro, tranvía, Marmaray, autobuses y ferris. En muchos tornos también se puede pagar con tarjeta bancaria sin contacto.
-- **Dónde se alojan los aficionados:** en Şişli, Beşiktaş y Taksim, barrios situados en la línea M2 o a pocas paradas de ella.
-- **Clima:** en noviembre Estambul es fresca y llueve con frecuencia, así que conviene más una prenda impermeable que un abrigo grueso.
-- **Requisitos de entrada:** los visados dependen de la nacionalidad. El portal oficial de visados electrónicos de Turquía es evisa.gov.tr.
+- **Istanbulkart:** una única tarjeta recargable para el metro, el tranvía, el Marmaray, los autobuses y los ferris. En muchos tornos también se aceptan tarjetas bancarias sin contacto.
+- **Dónde se alojan los aficionados:** en Şişli, Beşiktaş y Taksim, todos ellos en la línea M2 o a un corto trayecto de ella.
+- **Clima:** en Estambul, noviembre es fresco y a menudo lluvioso, así que una prenda impermeable resulta más útil que un abrigo grueso.
+- **Requisitos de entrada:** la necesidad de visado depende de la nacionalidad. El portal oficial de visados electrónicos de Turquía es evisa.gov.tr.
 
-## Costumbres en las gradas durante las jornadas
+## Costumbres en las gradas los días de partido
 
-El público de los deportes electrónicos en Estambul es ruidoso y organizado. Los grupos de aficionados suelen sentarse juntos, vestidos con los colores de su equipo, y el estruendo alcanza su punto álgido durante las rotaciones del círculo final, no con las eliminaciones del inicio de la partida. Si busca vivir el ambiente en comunidad, siéntese cerca del bloque con la bandera de su región.
+El público de los deportes electrónicos en Estambul es ruidoso y organizado. Las peñas suelen sentarse juntas con los colores de su equipo, y el estruendo alcanza su punto álgido durante las rotaciones del círculo final, no con las eliminaciones del principio de la partida. Los asientos con más ambiente suelen estar junto al bloque de banderas de cada región.
 
-- **Móviles y baterías externas:** por lo general se permiten en los recintos, y los aficionados graban las mejores jugadas. En cambio, las pancartas grandes y los mástiles suelen estar sometidos a normas más estrictas en el control de seguridad.
-- **Comida:** las jornadas son largas, de modo que muchos asistentes compran un döner o un simit junto al metro antes de entrar.
-- **Pagos:** en el centro de Estambul se acepta tarjeta prácticamente en todas partes. El efectivo en liras turcas resulta útil en cafeterías pequeñas y puestos callejeros.
-- **Días libres:** desde Kabataş o Eminönü, los ferris cruzan el Bósforo en unos 20 minutos. Santa Sofía y la Mezquita Azul, en Sultanahmet, quedan a un trayecto de tranvía.
+- **Móviles y baterías externas:** los recintos suelen permitirlos, y los aficionados graban las grandes jugadas. Las pancartas grandes y los mástiles, en cambio, suelen toparse con normas más estrictas en el control de seguridad.
+- **Comida:** como las jornadas son largas, los asistentes suelen comprar un döner o un simit cerca del metro antes de entrar.
+- **Pagos:** en el centro de Estambul se aceptan tarjetas casi en todas partes. El efectivo en liras turcas viene bien en las cafeterías pequeñas y en los puestos callejeros.
+- **Días libres:** los ferris que salen de Kabataş o Eminönü cruzan el Bósforo en unos 20 minutos, y Santa Sofía y la Mezquita Azul, en Sultanahmet, quedan a un trayecto en tranvía.
 
-Entre sesiones, los canales de YouTube de PUBG Mobile Esports retransmiten las partidas en varios idiomas. Muchos aficionados siguen la fase de grupos desde el hotel y reservan la visita al pabellón para las jornadas decisivas.
+PUBG Mobile Esports emite sus torneos en YouTube en varios idiomas. Muchos aficionados siguen la fase de grupos desde el hotel y dejan el pabellón para los días decisivos.

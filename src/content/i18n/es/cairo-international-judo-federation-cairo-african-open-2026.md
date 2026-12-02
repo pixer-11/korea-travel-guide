@@ -1,78 +1,73 @@
 ---
 lang: es
 slug: cairo-international-judo-federation-cairo-african-open-2026
-srcHash: 'b9624451e51f'
+srcHash: '707ae57e2d9f'
 title: 'Open Africano de El Cairo 2026 de la Federación Internacional de Judo: fechas, entradas y sede (El Cairo)'
-description: El Open Africano de El Cairo 2026 de la Federación Internacional de Judo, cita del circuito internacional de torneos de la IJF, tiene como fecha el 20 de enero de 2027 en El Cairo (Egipto).
-quickAnswer: 'El Open Africano de El Cairo 2026 de la Federación Internacional de Judo forma parte del circuito internacional de torneos de la IJF, y la fecha de esta edición es el 20 de enero de 2027, en El Cairo (Egipto). En su web oficial, ijf.org, la Federación Internacional de Judo publica la sede, el programa de competición y la información para el público. La jornada es completa: primero se disputan las eliminatorias y la última sesión queda reservada para los combates por las medallas.'
+description: La fecha del Open Africano de El Cairo 2026 de la Federación Internacional de Judo es el 13 de diciembre de 2026, en El Cairo (Egipto).
+quickAnswer: La fecha del Open Africano de El Cairo 2026 de la Federación Internacional de Judo es el 13 de diciembre de 2026, en El Cairo (Egipto). La página oficial del torneo es la que la IJF tiene en ijf.org, donde figuran la sede, los deportistas inscritos, el sorteo y toda la información sobre entradas. Al tratarse de una prueba del World Judo Tour que otorga puntos para la clasificación mundial, atrae a judocas de toda África y de otros continentes.
 faq:
-  - q: ¿Cuándo es el Open Africano de El Cairo 2026 de la IJF?
-    a: La fecha de esta edición es el 20 de enero de 2027, en El Cairo. Aunque el torneo lleva 2026 en el nombre, la fecha anunciada corresponde a enero de 2027.
-  - q: ¿Dónde está la sede y dónde se venden las entradas?
-    a: La Federación Internacional de Judo publica en su web oficial, ijf.org, la sede, el horario de las sesiones y la información para el público. Para los aficionados que siguen la competición desde el extranjero, la IJF retransmite además los torneos del World Tour.
-  - q: ¿Qué tipo de torneo es un Open Continental?
-    a: Dentro del World Tour de la IJF, los Open Continentales ocupan un escalón inferior al de los Grand Prix y los Grand Slam. Los deportistas se inscriben en ellos para sumar puntos en la clasificación mundial, y en el cuadro coinciden judocas internacionales consolidados con jóvenes promesas de categoría absoluta.
-  - q: ¿Cuánto tiempo conviene dedicar a la competición?
-    a: Las rondas preliminares suelen ocupar las primeras horas, mientras que la repesca y los combates por el bronce y el oro se agrupan en un bloque final. Muchos espectadores acuden únicamente a esa última sesión; los aficionados más entregados se quedan todo el día.
-  - q: ¿Qué más se puede hacer en El Cairo a finales de enero?
-    a: En enero los días son templados y secos, un tiempo idóneo para recorrer la ciudad. En los días anteriores y posteriores al torneo, los visitantes suelen conocer las pirámides de Guiza, el Museo Egipcio de la plaza Tahrir, el Gran Museo Egipcio, el bazar de Jan el-Jalili (Khan el-Khalili) y la Ciudadela de Saladino.
+  - q: ¿Cuándo es el Open Africano de El Cairo 2026?
+    a: El Open Africano de El Cairo 2026 de la Federación Internacional de Judo es el 13 de diciembre de 2026, en El Cairo (Egipto).
+  - q: ¿Dónde está la sede del Open Africano de El Cairo?
+    a: La fuente oficial sobre la sede cairota es la página del torneo en ijf.org, que también recoge los deportistas inscritos y el sorteo.
+  - q: ¿Qué nivel de competición tiene un Open Africano de la IJF?
+    a: Es un Open, categoría del World Judo Tour de la IJF situada por debajo de los Grand Prix y los Grand Slam. Los deportistas suman puntos para la clasificación mundial, que influyen en los cabezas de serie y en la clasificación olímpica.
+  - q: ¿Cómo se desplaza el público por El Cairo durante el torneo?
+    a: La mayoría de los visitantes internacionales llega en avión al Aeropuerto Internacional de El Cairo y se mueve con aplicaciones de transporte con conductor, como Uber o Careem. Como el tráfico puede alargar mucho los trayectos, los aficionados suelen alojarse cerca de la sede.
+  - q: ¿Puedo verlo si no estoy en El Cairo?
+    a: JudoTV, la plataforma de retransmisión de la IJF, emite las pruebas del World Judo Tour, y en ijf.org se publican los marcadores en directo y los resultados.
 ---
 
-## Siete categorías y una larga jornada de proyecciones
+## Puntos para la clasificación sobre un tatami cairota
 
-El judo premia al espectador paciente. En el Open Africano de El Cairo 2026 de la Federación Internacional de Judo, la jornada arranca con varios tatamis en funcionamiento a la vez. Sobre ellos, parejas de deportistas con judogi blanco y azul se saludan, buscan el agarre e intentan resolver el combate con una sola proyección limpia.
+El Open Africano de El Cairo (Cairo African Open) es, ante todo, una competición de trabajo. Los judocas que acuden a El Cairo el 13 de diciembre de 2026 buscan puntos para la clasificación mundial, y de esos puntos dependen los cabezas de serie en torneos de mayor rango y, a lo largo de un ciclo, las plazas olímpicas.
 
-Aunque el torneo lleva 2026 en el nombre, la fecha anunciada es el 20 de enero de 2027. Reúne a competidores de toda África y de otros continentes, además de a los entrenadores, los equipos técnicos y los aficionados que acompañan el circuito de ciudad en ciudad.
+Dentro del World Judo Tour de la Federación Internacional de Judo, los Open ocupan los escalones inferiores, por debajo de los Grand Prix y los Grand Slam. Para el espectador, esto tiene su interés: en el mismo tatami coinciden deportistas consagrados de las selecciones nacionales y jóvenes que persiguen su primera medalla internacional, y es precisamente en el choque entre ambos donde suelen verse los mejores combates.
 
-## El lugar de un Open Continental
+## Así transcurre una jornada de judo
 
-Dentro del World Tour de la IJF, los Open Continentales ocupan un escalón inferior al de los Grand Prix y los Grand Slam. Son el tramo de trabajo del circuito: allí acuden los deportistas para sumar puntos en la clasificación mundial, medirse con rivales nuevos y ganarse un sitio en cuadros de mayor nivel.
+Todos los torneos de la IJF siguen el mismo ritmo. Las rondas preliminares se disputan a la vez en varios tatamis, con combates que se encadenan casi sin pausa. Más tarde, los combates por las medallas que quedan pendientes pasan a un bloque final, y entonces toda la atención del pabellón se concentra en un único tatami.
 
-Para el espectador, esto se traduce en un cartel variado. Luchadores internacionales consolidados que persiguen puntos comparten cuadro con judocas jóvenes que disputan sus primeras temporadas en categoría absoluta. Egipto figura desde hace tiempo entre las potencias del judo africano, de modo que los deportistas locales suelen recibir los mayores aplausos del pabellón.
+Los combates son breves: en categoría absoluta, el tiempo reglamentario es de cuatro minutos. En caso de empate se recurre al punto de oro, que da la victoria a quien puntúe primero. Conviene fijarse en lo siguiente:
 
-## Cómo funciona la competición
+- **Ippon**: termina el combate en el acto, ya sea por una proyección limpia de espaldas, por una inmovilización de 20 segundos o por sumisión.
+- **Waza-ari**: es una puntuación menor; dos de ellas equivalen a un ippon.
+- **Shido**: es la sanción por pasividad o por infracciones en el agarre; con el tercero se pierde el combate.
+- **Colores del judogi**: un deportista viste de blanco y el otro de azul, de modo que desde la grada resulta fácil seguir el marcador.
 
-Una vez conocida, la estructura resulta fácil de seguir. Cada categoría de peso se disputa por eliminación directa, y quienes caen ante un futuro finalista pasan a la repesca. Por eso en cada categoría se entregan dos medallas de bronce.
+Caer en cuartos de final no siempre pone fin a la jornada de un deportista. Gracias al repechaje, esos judocas aún pueden optar al bronce, por lo que en cada categoría de peso se reparten dos medallas de bronce.
 
-Para seguir la puntuación, conviene conocer algunos conceptos:
+## Sede y cómo llegar
 
-- **Ippon**: pone fin al combate de inmediato. Normalmente se logra con una proyección controlada que deja al rival de espaldas sobre el tatami.
-- **Waza-ari**: es una puntuación menor. Dos waza-ari equivalen a un ippon.
-- **Punto de oro**: sirve para desempatar un combate igualado al terminar el tiempo reglamentario; gana quien puntúa primero.
-- **Shido**: es la sanción por pasividad o por agarres ilegales. Con el tercer shido se pierde el combate.
+La información oficial sobre la sede se encuentra en la página del torneo en ijf.org. Allí mismo figuran la lista de deportistas, el sorteo y, una vez disputados los combates, los resultados.
 
-En el circuito, las rondas preliminares suelen ocupar las primeras horas. La repesca y los combates por el bronce y el oro se agrupan en un bloque final, cuando quedan menos tatamis en uso y todo el pabellón sigue un único combate.
+Casi todos los vuelos internacionales aterrizan en el Aeropuerto Internacional de El Cairo, situado en el extremo nororiental de la ciudad. Desde allí, la mayoría de los visitantes recorre El Cairo con aplicaciones de transporte con conductor; tanto Uber como Careem están muy extendidas. El factor decisivo es el tráfico: cruzar la ciudad puede llevar mucho más tiempo del que sugiere la distancia en el mapa, sobre todo a última hora de la tarde.
 
-## Cómo llegar al pabellón y acceder
+Por eso, los equipos visitantes y los aficionados suelen alojarse cerca de la sede y no en el centro antiguo. Cuando los primeros combates abren la jornada, un trayecto matinal más corto marca la diferencia.
 
-En ijf.org, la Federación Internacional de Judo publica la sede, el horario de las sesiones y, si la hay, la venta de entradas para el público del Open Africano de El Cairo. Además, la IJF retransmite los torneos del World Tour, así que los aficionados que están en el extranjero suelen seguirlos por su canal en directo.
+## En la grada: el comportamiento del público de judo
 
-El Cairo es una ciudad enorme y su tráfico es lento incluso en los mejores momentos. Los visitantes suelen desplazarse con aplicaciones de transporte con conductor como Uber y Careem, muy extendidas en la ciudad. El metro de El Cairo recorre los ejes principales y evita los atascos, aunque la mayoría de los visitantes termina el trayecto en coche.
+El público del judo es ruidoso, pero disciplinado. Los aficionados egipcios animan con auténtico fervor a los judocas locales, y los gritos, los cánticos y las banderas forman parte del ambiente. Los entrenadores dan instrucciones a voces desde sus sillas sin que a nadie le moleste el volumen.
 
-Quienes solo quieren ver los combates por las medallas suelen llegar para el bloque final, no para las preliminares de la mañana. Algunos aficionados pasan allí la jornada entera y eligen sus categorías favoritas a partir del sorteo.
+Algunas costumbres ayudan a seguir el compás del pabellón:
 
-## Normas de cortesía en la grada
+- El público suele guardar silencio cuando los deportistas saludan al entrar en el tatami y de nuevo al saludar a la salida; los aplausos llegan tras el resultado, no durante el saludo.
+- Mientras se disputa un combate, los espectadores por lo general permanecen sentados y aprovechan los intervalos entre combates, con los pasillos ya despejados, para moverse.
+- Cerca de los tatamis se evita casi siempre la fotografía con flash, porque distrae a deportistas y árbitros.
+- Al terminar su jornada, los deportistas se detienen a menudo en los vestíbulos para fotografiarse con los aficionados, sobre todo los judocas jóvenes que compiten en casa.
 
-El judo tiene su propio protocolo, y el público suele respetarlo. Los deportistas saludan al borde del tatami y vuelven a saludarse entre sí; el árbitro dirige el combate con gestos, no a gritos. Los espectadores aplauden las proyecciones y los grandes momentos, pero guardan silencio durante los saludos formales.
+La moneda es la libra egipcia. En los hoteles y en los recintos grandes se aceptan tarjetas, pero en quioscos y taxis lo habitual es pagar con efectivo en billetes pequeños, igual que para las propinas, que en El Cairo son costumbre.
 
-Estas son algunas costumbres del público habitual del judo:
+## El Cairo a mediados de diciembre
 
-- Durante las ajetreadas rondas preliminares, sentarse cerca de un solo tatami ofrece la mejor vista.
-- Los entrenadores ocupan sillas señalizadas junto al tatami, y los aficionados respetan esa zona.
-- En las ceremonias de entrega de medallas, el público suele ponerse en pie mientras suena el himno del campeón.
-- La afición egipcia es ruidosa. Los cánticos de apoyo a los deportistas locales son habituales, y los seguidores visitantes también llevan sus banderas.
+Diciembre es uno de los meses más agradables para visitar El Cairo. Los días son templados y secos, y por la noche refresca lo suficiente como para agradecer una chaqueta ligera tras una larga sesión en un pabellón con aire acondicionado.
 
-En Egipto, el viernes es el principal día de oración, y muchas oficinas y tiendas reducen o modifican su horario en torno al mediodía. Es un dato que hay que tener en cuenta si el viaje incluye visitas a las mezquitas y los mercados de la ciudad.
+Al tratarse de una sola jornada de competición, queda margen antes o después para conocer la ciudad. En el extremo occidental del Gran Cairo se alzan las pirámides de Guiza y la Gran Esfinge. En el núcleo histórico, El Cairo islámico, con el bazar de Jan el-Jalili y la mezquita de Al-Azhar, forma un denso entramado de alminares y callejuelas. En la plaza Tahrir, el Museo Egipcio conserva las colecciones faraónicas que lleva más de un siglo exhibiendo.
 
-## El Cairo a finales de enero
+La mayoría de los visitantes dedica a las pirámides al menos media jornada. El Cairo islámico se disfruta especialmente al anochecer, cuando el bazar alcanza su máxima animación.
 
-Enero es uno de los meses más agradables en El Cairo. Los días son templados y secos, y por la noche refresca lo bastante como para llevar una chaqueta o un jersey ligero. Es, por tanto, una buena época para hacer turismo antes o después del día de competición.
+## Cómo seguirlo desde fuera del pabellón
 
-La mayoría de los visitantes combina el viaje con los lugares imprescindibles:
+No todos los interesados en este resultado están en El Cairo. La IJF cuenta con su propia plataforma de retransmisión, JudoTV, que emite las pruebas del World Judo Tour. Los marcadores en directo y la clasificación final del torneo se publican en ijf.org.
 
-- **Las pirámides de Guiza y la Gran Esfinge**, en el extremo occidental de la ciudad.
-- **El Museo Egipcio**, en la plaza Tahrir, y el Gran Museo Egipcio, cerca de Guiza.
-- **El Cairo islámico**, con la mezquita de Al-Azhar y el bazar de Jan el-Jalili (Khan el-Khalili).
-- **La Ciudadela de Saladino**, en cuya colina se alza la mezquita de Mehmet Alí.
-
-Los aficionados al judo suelen reservar un día completo para la competición y repartir las visitas entre los días anteriores y posteriores. Por las distancias y el tráfico de El Cairo, es difícil ver las pirámides y asistir a una sesión entera del torneo en una misma jornada.
+Los puntos conseguidos aquí se incorporan directamente a la Clasificación Mundial de la IJF. Mucho después del 13 de diciembre, la huella del Open Africano seguirá notándose en el reparto de los cabezas de serie del siguiente Grand Prix o Grand Slam.

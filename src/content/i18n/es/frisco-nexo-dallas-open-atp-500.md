@@ -1,77 +1,80 @@
 ---
 lang: es
 slug: frisco-nexo-dallas-open-atp-500
-srcHash: '3679d6c0a7c2'
-title: 'Nexo Dallas Open (ATP 500): fechas, entradas y sede (Frisco)'
-description: La edición de 2027 del Nexo Dallas Open (ATP 500) corresponde a febrero de 2027 en Frisco (Texas). El torneo vende las entradas y publica su programa en su web oficial.
-quickAnswer: La edición de 2027 del Nexo Dallas Open (ATP 500) corresponde a febrero de 2027 en Frisco (Texas). El torneo vende las entradas y publica su programa en su web oficial. En las ediciones más recientes se jugó a cubierto en el Ford Center at The Star, el complejo que alberga la sede de los Dallas Cowboys junto a la autopista Dallas North Tollway. Como no existe conexión ferroviaria entre Frisco y Dallas, la mayoría de los aficionados llega en coche.
+srcHash: '8c3dd1b0e0a5'
+title: 'Nexo Dallas Open (ATP 500): fechas, entradas y sede en Frisco'
+description: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, en el Ford Center at The Star de Frisco (Texas). Las entradas por sesión se venden en dallasopen.com.
+quickAnswer: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, y la sede es el Ford Center at The Star, en Frisco (Texas). Las entradas para cada sesión se venden en dallasopen.com. La semana arranca el sábado 6 de febrero con la exhibición All-American Classic y concluye con las finales del domingo 14 de febrero. El vigente campeón, Ben Shelton, figura entre los jugadores comprometidos con el torneo, junto con Taylor Fritz y Frances Tiafoe.
 faq:
-  - q: ¿Cuándo es el Nexo Dallas Open 2027?
-    a: Las fechas de la edición de 2027 corresponden a febrero de 2027, en Frisco (Texas). En la web oficial del torneo figuran las fechas exactas, el orden de juego de cada jornada y los horarios de las sesiones.
-  - q: ¿Dónde se juega el Nexo Dallas Open?
-    a: En las ediciones más recientes, el torneo se disputó a cubierto en el Ford Center at The Star, el complejo de Frisco donde tienen su sede los Dallas Cowboys, muy cerca de la autopista Dallas North Tollway. La web oficial indica la sede de cada año.
-  - q: ¿Cómo se llega a Frisco sin coche?
-    a: El tren ligero de DART no llega hasta Frisco, de modo que quienes no disponen de coche recurren a taxis o a plataformas de transporte con conductor. Desde el Aeropuerto Internacional DFW (DFW International Airport) o desde Dallas Love Field, el trayecto hacia el norte dura entre 30–45 minutos aproximadamente, según el tráfico.
-  - q: ¿Qué sesiones conviene elegir para ver mucho tenis?
-    a: Las sesiones diurnas de la fase previa y de las primeras rondas suelen ofrecer el mayor número de partidos y es en ellas donde resulta más fácil encontrar asiento. Los cuartos de final, las semifinales y la final, ya avanzada la semana, son las jornadas con más demanda.
-  - q: ¿Se puede cambiar de asiento durante un partido?
-    a: Solo en los cambios de lado o entre sets. Mientras se disputan los puntos, los acomodadores retienen al público en las entradas de los pasillos.
+  - q: ¿Cuáles son las fechas del Nexo Dallas Open 2027?
+    a: Del 6 al 14 de febrero de 2027. La apertura corresponde a la exhibición All-American Classic, el sábado 6 de febrero, y el cierre a las finales del domingo 14 de febrero.
+  - q: ¿Cuál es la sede del torneo?
+    a: El Ford Center at The Star, en Frisco (Texas). Se trata del estadio cubierto del complejo que alberga la sede de los Dallas Cowboys, junto a la Dallas North Tollway y Warren Parkway.
+  - q: ¿Dónde se venden las entradas?
+    a: En la web oficial del torneo, dallasopen.com, que vende entradas por sesión. Allí figuran también el programa y el precio de cada sesión.
+  - q: ¿Qué jugadores forman parte del cuadro de 2027?
+    a: Ben Shelton, vigente campeón, y Taylor Fritz y Frances Tiafoe se han comprometido a jugar. El cuadro completo se publica en dallasopen.com.
+  - q: ¿Se puede llegar al Ford Center en transporte público?
+    a: No resulta sencillo. El tren ligero DART no llega a Frisco, de modo que la mayoría de los aficionados va en coche o recurre a servicios de VTC. Tanto el aeropuerto DFW como Dallas Love Field quedan a un trayecto por autopista.
 ---
 
-## Tenis en un estadio de fútbol americano
+Cada mes de febrero, durante una semana, una pista dura de color azul ocupa el suelo del recinto donde entrenan los Dallas Cowboys. El Nexo Dallas Open, torneo masculino de categoría ATP 500 disputado bajo techo, lleva el tenis del circuito profesional a Frisco, localidad del extrarradio situada al norte de Dallas.
 
-Para un torneo de tenis, el escenario resulta poco habitual. En las ediciones más recientes, el Nexo Dallas Open se disputó en el Ford Center at The Star, el estadio cubierto del complejo de Frisco donde tienen su sede los Dallas Cowboys. Durante casi todo el año, el recinto acoge los entrenamientos de los Cowboys y partidos de fútbol americano de institutos. Una semana de febrero, sin embargo, se instala en él una pista dura y lo ocupan jugadores del circuito profesional.
+## Nueve días de febrero
 
-En esta época del año, jugar a cubierto marca la diferencia. En el norte de Texas, a un día templado de febrero puede seguirle otro de hielo. Gracias al techo, cada sesión sigue adelante haga el tiempo que haga en la autopista, y el público disfruta del tenis sin viento, sin deslumbramientos y sin interrupciones por lluvia.
+Las fechas de la edición de 2027 son del 6 al 14 de febrero. El sábado 6 de febrero abre la semana una exhibición, el All-American Classic, y el domingo 14 de febrero la cierran las finales.
 
-## La semana de febrero de 2027
+La final coincide, por tanto, con el Día de San Valentín, y no es raro ver muchas parejas en las gradas.
 
-La edición de 2027 corresponde a febrero. El torneo pertenece a la categoría ATP 500, inmediatamente inferior a la de los Masters 1000, y por eso reúne a jugadores de la parte alta de la clasificación. En la web oficial del torneo figuran las fechas exactas, el orden de juego y los enlaces para comprar entradas.
+Además, el torneo cae en pleno invierno del norte de Texas, una época de cambios bruscos de tiempo: tras una tarde templada puede llegar de noche una ola de frío. Como se juega bajo techo, los partidos no se ven afectados en absoluto, aunque el clima sí influye en el trayecto por carretera y en el paseo desde el aparcamiento.
 
-Las semanas de esta categoría siguen un esquema conocido:
+## El Ford Center at The Star por dentro
 
-- **La fase previa** abre la semana. Es cuando más fácil resulta encontrar asiento y se puede ver el juego muy cerca de la pista.
-- **Las primeras rondas** suelen repartirse entre sesiones diurnas y nocturnas, con partidos de individuales y de dobles intercalados.
-- **De los cuartos de final a la final**, la segunda mitad de la semana concentra la mayor demanda.
+The Star es el complejo que alberga la sede de los Cowboys, y el Ford Center es su estadio cubierto, donde también juegan al fútbol americano los equipos de los institutos de Frisco. Durante el torneo, en el lugar que normalmente ocupa el césped se instala una única pista central, rodeada de gradas provisionales.
 
-Quienes buscan sobre todo ver mucho tenis suelen decantarse por las sesiones diurnas de las primeras rondas. Los aficionados que prefieren a las grandes figuras bajo los focos se inclinan, por lo general, por el fin de semana.
+En una pista dura cubierta, la bola corre rápida y con un bote limpio. Aquí no hay nada que la desvíe: ni viento, ni sol que deslumbre al sacador, ni interrupciones por lluvia. Son condiciones que suelen favorecer a los grandes sacadores, y Shelton, el vigente campeón, es uno de ellos.
 
-## Cómo llegar a Frisco y a The Star
+Lo que da al torneo su ambiente de público local son los nombres estadounidenses. Ben Shelton, Taylor Fritz y Frances Tiafoe se han comprometido a disputar el cuadro de 2027. Cuando hay un jugador de Estados Unidos en pista, las gradas suelen vivir los momentos más ruidosos de la semana.
 
-Frisco es una localidad residencial situada a unas 25 millas al norte del centro de Dallas. Como el tren ligero de DART no llega hasta allí, casi todos los visitantes se desplazan en coche o en vehículos de plataformas de transporte. The Star queda muy cerca de la Dallas North Tollway, una autopista que parte de Dallas en dirección norte y atraviesa la principal zona comercial de Frisco.
+## Sesiones y entradas en dallasopen.com
 
-En cuanto a los aeropuertos, hay dos opciones:
+Las entradas se venden por sesión en dallasopen.com, la web oficial del torneo, donde también figuran el programa y las fechas del evento. Esta guía no recoge los precios: aparecen en dallasopen.com junto a cada sesión.
 
-- **Aeropuerto Internacional DFW (DFW International Airport)**: es la principal puerta de entrada para los vuelos de largo recorrido. Según el tráfico, el trayecto en coche dura entre media hora y 45 minutos, aproximadamente.
-- **Dallas Love Field**: este aeropuerto de vuelos nacionales está más cerca del centro de Dallas, y el recorrido hacia el norte por la autopista es parecido.
+La mayoría de los aficionados organiza su visita según la estructura de la semana:
 
-El complejo de The Star dispone de aparcamiento propio. Como el público de las sesiones nocturnas suele coincidir con la hora punta de la tarde en Frisco, muchos aficionados prefieren cenar en el propio complejo antes de los partidos en lugar de llegar en coche en el último momento.
+- **Sábado 6 de febrero:** la exhibición All-American Classic
+- **Primeras rondas:** varias partidas en una misma sesión, es decir, el máximo de tenis por entrada
+- **Cuartos de final y semifinales:** menos jugadores en el cuadro, pero de más renombre
+- **Domingo 14 de febrero:** las finales
 
-## Normas de comportamiento en el Ford Center
+Los habituales suelen decantarse por una sesión de las primeras rondas, en la que es posible ver a un jugador de mejor clasificación por una fracción de lo que costaría un asiento el fin de semana de las finales.
 
-Aunque el edificio esté pensado para el fútbol americano, aquí rige el protocolo del tenis. Mientras se juega un punto, los acomodadores retienen al público en las entradas de los pasillos. Para ocupar el asiento o abandonarlo hay que esperar a los cambios de lado, que se producen tras los juegos impares, o al final de cada set. Quien se levante en mitad de un juego tendrá que esperar en lo alto de las escaleras.
+## Normas de comportamiento en un ATP 500 bajo techo
 
-Los asiduos respetan algunas costumbres:
+El público del tenis tiene sus propias reglas, y en un pabellón cubierto cualquier ruido se amplifica. Si es la primera vez que asiste a un torneo del circuito, estas son las costumbres que siguen los habituales:
 
-- **Teléfono en silencio y sin flash.** Los jugadores se dan cuenta de ambas cosas, y el juez de silla llamará la atención.
-- **Aplaudir al terminar el punto, nunca durante el juego.** Gritar entre el primer y el segundo saque de un jugador provoca miradas de reproche entre los espectadores cercanos.
-- **Pagar con tarjeta o con el móvil.** En los recintos estadounidenses, los puestos de comida y bebida funcionan casi siempre con tarjeta o pago móvil, y al personal de barra se le suele dejar una propina del 15–20%.
-- **Llevar algo de abrigo.** En los grandes recintos cubiertos la temperatura suele mantenerse baja, así que una chaqueta se agradece durante una sesión larga.
+- **Silencio durante los puntos.** Se puede animar entre punto y punto, pero no durante un intercambio ni mientras el jugador lanza la bola para sacar.
+- **Moverse solo en los cambios de lado.** Los acomodadores retienen al público en el pasillo hasta que los jugadores cambian de lado tras los juegos impares. Los aficionados suelen aprovechar esos momentos para ir a por algo de comer o al baño.
+- **Nada de fotos con flash.** El destello distrae al sacador, y el juez de silla lo advertirá.
+- **Teléfono en silencio.** En un estadio cubierto y callado, un tono de llamada se oye desde muy lejos.
 
-La entrada se presenta en el teléfono. Los aficionados suelen tenerla descargada en la aplicación de cartera del móvil, porque dentro de un gran recinto de hormigón la cobertura puede fallar.
+En los restaurantes de los alrededores de The Star, la propina sigue la costumbre estadounidense: en torno al 18–20% de la cuenta cuando se come en mesa. La mayoría de los aficionados paga todo con tarjeta.
 
-## Entre sesiones en The Star
+## Cómo llegar a The Star, en Frisco
 
-The Star no es solo un estadio, sino un complejo de usos mixtos. Sus paseos están flanqueados por restaurantes, bares y tiendas, de modo que el tiempo entre la sesión diurna y la nocturna se llena con facilidad sin necesidad de mover el coche. En el propio complejo se encuentra el Omni Frisco Hotel, en cuyo bar se reúnen muchos aficionados después de los partidos nocturnos.
+The Star se encuentra en el lado este de la Dallas North Tollway, a la altura de Warren Parkway, en el principal eje norte-sur de Frisco. Justo al sur discurre la Sam Rayburn Tollway (State Highway 121). Como el tren ligero DART no llega a Frisco, casi todo el mundo va en coche o en VTC.
 
-Frisco ha apostado fuerte por el deporte, y eso se nota en el resto de la ciudad. En los alrededores se encuentran:
+Los aeropuertos más cercanos son el Internacional de Dallas Fort Worth (DFW) y Dallas Love Field. A ambos se llega por autopista, y la duración del trayecto depende mucho del tráfico en las autopistas de peaje a la hora punta. Muchos visitantes se alojan en el propio Frisco, de modo que al terminar las sesiones nocturnas la vuelta al hotel es corta. El Omni Frisco Hotel está dentro del complejo de The Star.
 
-- **Toyota Stadium**, el estadio del FC Dallas, que alberga además el Salón Nacional de la Fama del Fútbol (National Soccer Hall of Fame).
-- **Riders Field**, el campo de béisbol de ligas menores.
-- **Comerica Center**, un pabellón cubierto que acoge partidos de hockey y conciertos.
+## Entre sesión y sesión por Frisco
 
-## Dónde se alojan los aficionados al tenis
+En torno a la plaza central de The Star hay restaurantes y bares, todos a poca distancia a pie del Ford Center. Quienes disponen de unas horas entre sesiones suelen quedarse por la zona.
 
-Los aficionados que vienen de fuera suelen alojarse en el propio Frisco, ya sea en el complejo de The Star o a lo largo del eje de Dallas Parkway. Así, el trayecto hasta las sesiones nocturnas resulta corto. Junto a la autopista, tanto en Frisco como en la vecina Plano, se concentra un gran número de hoteles de cadena.
+A pocos minutos en coche, Frisco ofrece otras paradas:
 
-Alojarse en el centro de Dallas permite estar más cerca de los museos de la ciudad y del barrio musical de Deep Ellum, a cambio de recorrer la autopista dos veces al día. Para asistir a una sola sesión no supone ningún problema, pero, para una semana entera de tenis, la mayoría de los aficionados considera más cómodo instalarse en Frisco.
+- **Toyota Stadium:** estadio del FC Dallas, club de la MLS, y sede del National Soccer Hall of Fame
+- **Stonebriar Centre:** el gran centro comercial regional, en el cruce de la Dallas North Tollway con la SH 121
+- **National Videogame Museum:** un museo con abundantes máquinas recreativas, cerca del ayuntamiento de Frisco
+- **Frisco Square:** una manzana peatonal con restaurantes en el centro de la ciudad
+
+Dallas, con el Sixth Floor Museum y el Arts District, queda unas 30 millas al sur en coche. Muchos visitantes reparten la semana entre el tenis y una jornada en la ciudad.

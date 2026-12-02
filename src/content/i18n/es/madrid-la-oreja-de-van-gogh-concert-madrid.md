@@ -1,77 +1,82 @@
 ---
 lang: es
 slug: madrid-la-oreja-de-van-gogh-concert-madrid
-srcHash: 'f57b2d4661c6'
-title: 'La Oreja de Van Gogh en concierto (Madrid): fechas, entradas y recinto'
-description: La fecha del concierto de La Oreja de Van Gogh en Madrid es el 26 de diciembre de 2026, en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el barrio de Salamanca.
-quickAnswer: La fecha del concierto de La Oreja de Van Gogh en Madrid es el 26 de diciembre de 2026, en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el barrio de Salamanca. La parada más cercana es la estación de metro de Goya (líneas 2 y 4). En su propia web, el Movistar Arena recoge su programación y los vendedores de entradas autorizados.
+srcHash: 'f45a4e6e0c46'
+title: 'Concierto de La Oreja de Van Gogh en Madrid: fechas, entradas y recinto'
+description: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Será la sexta vez que el grupo actúa en este recinto.
+quickAnswer: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Es la sexta actuación del grupo en este recinto y forma parte del «Tantas cosas que contar Tour 2026». Las entradas y la información del evento se publican en movistararena.es. Justo al lado del pabellón está la estación de metro de Goya (líneas 2 y 4).
 faq:
   - q: ¿Cuándo y dónde es el concierto de La Oreja de Van Gogh en Madrid?
-    a: La fecha es el sábado 26 de diciembre de 2026, en el Movistar Arena de la avenida de Felipe II, en el barrio madrileño de Salamanca.
+    a: El concierto es el 30 de diciembre de 2026 en el Movistar Arena, en la avenida de Felipe II, dentro del distrito de Salamanca. Forma parte del «Tantas cosas que contar Tour 2026» y es la sexta actuación del grupo en este recinto.
+  - q: ¿Dónde se venden las entradas para el concierto de Madrid?
+    a: En la web del Movistar Arena, movistararena.es, hay una página de noticias dedicada a este concierto, con los enlaces de venta y el horario de apertura de puertas. Los precios figuran en el punto de venta.
   - q: ¿Cuál es la estación de metro más cercana al Movistar Arena?
-    a: La más cercana es Goya (líneas 2 y 4), con salidas hacia Felipe II. O'Donnell (línea 6) y Príncipe de Vergara (líneas 2 y 9) quedan a un corto paseo y suelen estar más tranquilas al terminar el concierto.
-  - q: ¿Dónde se venden las entradas?
-    a: En su propia web, el Movistar Arena recoge su programación y los vendedores de entradas autorizados. Esta guía no incluye precios ni horarios de apertura de puertas porque no figuraban entre los datos verificados.
-  - q: ¿Qué diferencia hay entre pista y grada?
-    a: La pista es la zona de pie situada frente al escenario. La grada está formada por los asientos escalonados que rodean el recinto, repartidos en un nivel inferior y otro superior.
-  - q: ¿Qué más se puede hacer por la zona el 26 de diciembre?
-    a: El parque del Retiro está a unos quince minutos a pie. El mercadillo navideño de la Plaza Mayor y las luces de los alrededores de la Puerta del Sol quedan a un corto trayecto por la línea 2 de metro. Muchos seguidores quedan para tomar algo antes del concierto en los bares de la calle de Goya.
+    a: La de Goya (líneas 2 y 4), a pocos minutos a pie. Justo al sur queda también O'Donnell (línea 6). Al terminar el concierto, muchos asistentes caminan hasta Príncipe de Vergara o Manuel Becerra para no encontrarse con las aglomeraciones de Goya.
+  - q: ¿Qué es mejor, la pista o la grada?
+    a: La pista es la zona de público de pie situada frente al escenario, y quienes quieren ver al grupo de cerca suelen llegar mucho antes de la apertura de puertas. La grada ofrece asientos numerados en distintas alturas, desde donde se ve el escenario completo y resulta más fácil salir.
+  - q: ¿Qué otros planes hay en Madrid el 30 de diciembre?
+    a: 'Esa noche son las «preuvas»: a medianoche, una multitud se reúne en la Puerta del Sol para ensayar la Nochevieja tomando doce uvas o golosinas al compás de las campanadas. Desde Goya se llega a Sol en un trayecto directo por la línea 2.'
 ---
 
-## Un 26 de diciembre, pop donostiarra y un pabellón madrileño
+## Más de veinte años de estribillos, la víspera de Nochevieja
 
-Lo que distingue esta cita es la fecha: el sábado 26 de diciembre de 2026, con La Oreja de Van Gogh sobre el escenario del Movistar Arena. Esa noche Madrid sigue iluminada por la Navidad, y quienes suben por la calle de Goya van bien abrigados.
+Madrid se sabe estas canciones de memoria. La Oreja de Van Gogh nació en San Sebastián a mediados de los noventa, y discos como *Dile al sol*, *El viaje de Copperpot* o *Lo que te conté mientras te hacías la dormida* la convirtieron en uno de los grupos de pop en español que más discos han vendido.
 
-El grupo nació en San Sebastián en 1996 y llegó a ser uno de los nombres imprescindibles del pop rock en español de finales de los noventa y de los años 2000. Para buena parte del público, sus canciones pusieron música a los viajes en autobús escolar y a los primeros desengaños amorosos. Un grupo así suele atraer a un público que canta de principio a fin.
+El 30 de diciembre de 2026 es la fecha de su concierto en el Movistar Arena, dentro del *Tantas cosas que contar Tour 2026*. Se trata de su sexta actuación en este recinto, algo que pocos artistas del pop español han logrado. El día cae entre la Navidad y la Nochevieja, con la ciudad iluminada y media España de vacaciones.
 
-## Las canciones que el público viene a escuchar
+## El Movistar Arena, en la avenida de Felipe II
 
-Su repertorio se apoya sobre todo en la melodía. Guitarras luminosas, piano y una voz principal sostienen historias muy concretas y a menudo agridulces, cuyas letras el público español se sabe de memoria.
+El pabellón, un gran recinto ovalado, se encuentra en el distrito de Salamanca, al este del centro. Muchos madrileños lo siguen llamando Palacio de Deportes. Tras el incendio de 2001 se reconstruyó, y desde entonces es el principal recinto cubierto de la ciudad para conciertos y partidos de baloncesto.
 
-Estos son los discos que les dieron fama:
+En los conciertos, el espacio se divide en dos zonas:
 
-- **Dile al sol** (1998), su debut
-- **El viaje de Copperpot** (2000), donde están «Cuídate», «La playa» y «Soledad»
-- **Lo que te conté mientras te hacías la dormida** (2003), con «Rosas» y «Puedes contar conmigo»
+- **Pista**: la superficie llana frente al escenario, donde el público está de pie.
+- **Grada**: asientos numerados que se elevan en distintas alturas alrededor del recinto.
 
-Como el repertorio de esa noche no figura entre los datos publicados, nadie puede decir qué temas sonarán. Las canciones citadas son, eso sí, las primeras que vienen a la cabeza a la mayoría de los oyentes españoles cuando oyen el nombre del grupo. A quien no hable español, leer antes las letras de «Rosas» o de «20 de enero» le hará disfrutar mucho más de la noche, porque ambas son pequeños relatos.
+La entrada principal queda a pocas calles de los comercios de la calle de Goya, y el extremo nororiental del parque del Retiro está a un paseo.
 
-## El Movistar Arena por dentro
+## Cómo llegar a Goya y cómo volver
 
-Se trata de un gran pabellón cubierto de planta circular, levantado donde se alzaba el antiguo Palacio de los Deportes de Madrid. Su silueta redonda se distingue con facilidad desde el final de la calle de Goya. En los conciertos se divide en dos zonas principales, que la venta de entradas designa con sus nombres habituales:
+La mayoría del público llega en metro. La estación de **Goya** (líneas 2 y 4) tiene salidas a la calle de Goya y a la calle de Alcalá, a pocos minutos a pie del pabellón. La otra opción cercana es **O'Donnell** (línea 6), justo al sur del edificio, muy práctica para quien llega desde la línea circular.
 
-- **Pista**: la zona de pie situada frente al escenario
-- **Grada**: los asientos escalonados que rodean el recinto, repartidos en un nivel inferior y otro superior
+Las noches de concierto, los andenes de Goya se llenan en cuanto termina la actuación. Para evitar las aglomeraciones, muchos asistentes caminan una parada hasta **Príncipe de Vergara** (líneas 2 y 9) o **Manuel Becerra** (líneas 2 y 6). El metro de Madrid suele funcionar hasta la 1:30 de la madrugada aproximadamente, lo que cubre la mayoría de los conciertos del pabellón.
 
-Con un grupo como este, los seguidores que van a pista suelen empezar a hacer cola mucho antes de la apertura de puertas para quedarse cerca de la valla. La grada conviene a quien prefiere tener la visibilidad asegurada y un asiento para los temas más tranquilos. Por la gran inclinación del graderío, desde las filas superiores se ve el escenario completo, aunque de lejos.
+A la salida se forman colas de taxis a lo largo de la avenida de Felipe II. Las aplicaciones de vehículos con conductor también funcionan en toda la ciudad, aunque las calles cercanas quedan colapsadas durante un rato cuando se vacía el recinto.
 
-## Cómo llegar a Felipe II
+## Entradas, apertura de puertas y elección de zona
 
-La mayor parte del público llega en metro. La estación de **Goya** (líneas 2 y 4) desemboca directamente en las calles que rodean el pabellón, y desde las salidas indicadas hacia Felipe II hay un breve paseo hasta las puertas. **O'Donnell** (línea 6) y **Príncipe de Vergara** (líneas 2 y 9) quedan también a una distancia que se recorre a pie, y al terminar la noche suelen estar menos concurridas.
+En la propia web del Movistar Arena, movistararena.es, hay una página de noticias dedicada a esta fecha con los enlaces de venta de entradas, además del horario de apertura de puertas. Los precios solo aparecen en el punto de venta, de modo que es en la página del recinto donde pueden compararse las opciones de pista y de asiento.
 
-Entrar en coche en el barrio de Salamanca una noche de concierto supone tráfico lento y escasez de aparcamiento, así que casi todo el mundo opta por el metro. Los trenes de Cercanías paran en las cercanas estaciones de Atocha y Recoletos. Al acabar el espectáculo, los taxis y los vehículos con conductor se alinean a lo largo de las avenidas cercanas.
+La zona elegida marca toda la experiencia:
 
-## Un concierto en plena Navidad
+- Quienes compran **pista** suelen llegar mucho antes de que se abran las puertas para ponerse cerca del escenario. Son horas de pie entre un público que canta cada palabra.
+- Los asientos de **grada** convienen a quien quiera ver el escenario completo y el montaje de luces, y permiten salir sin tener que abrirse paso entre la multitud de la pista.
+- Desde las **gradas laterales** próximas al escenario se ve al grupo de cerca, aunque en ángulo. Las filas altas del fondo resultan más lejanas, pero ofrecen una visión de conjunto del espectáculo.
 
-El 26 de diciembre no es festivo en Madrid. Aun así, para buena parte de la ciudad cae dentro del largo periodo de fiestas que va de Nochebuena al Día de Reyes, el 6 de enero, y eso condiciona la jornada en torno al concierto.
+En los grandes conciertos de pop español de este recinto suele haber un telonero o cierto retraso antes de que salga el grupo principal. Por eso muchos asistentes prefieren cenar con calma en lugar de llegar corriendo desde el trabajo.
 
-Muchos madrileños pasan la tarde en el centro. En el mercadillo navideño de la **Plaza Mayor** se venden figuras de belén y pelucas de broma, mientras que la calle de Alcalá y la Gran Vía lucen sus luces de Navidad. La **Puerta del Sol**, con su gigantesco árbol navideño, está a un solo trayecto de metro desde Goya por la línea 2.
+## El 30 de diciembre, la noche del ensayo madrileño
 
-El pabellón se encuentra en el barrio de Salamanca, el más elegante de Madrid, cuyas principales calles comerciales son la de Serrano y la de Goya. A unos quince minutos a pie hacia el suroeste queda el **parque del Retiro**: una tarde de diciembre fría y despejada, sus paseos alrededor del Estanque Grande son una buena manera de hacer tiempo hasta la apertura de puertas.
+La fecha tiene su particularidad. Cada 30 de diciembre Madrid vive las **preuvas**, un ensayo de la Nochevieja en la Puerta del Sol. A medianoche, la gente toma doce golosinas o uvas, una por cada campanada del reloj de la Real Casa de Correos, a modo de práctica para la noche siguiente.
 
-## La noche a la madrileña
+Por eso la ciudad está mucho más animada de lo habitual para un día laborable de vacaciones. La iluminación navideña sigue encendida en la calle de Alcalá y en las principales calles comerciales. Algunos asistentes salen del pabellón rumbo a Sol, al que se llega directamente por la línea 2 desde Goya; otros vuelven pronto a casa para reservar fuerzas para la Nochevieja.
 
-En Madrid se cena tarde, y las noches de concierto siguen ese horario. Pocos madrileños hacen una cena completa antes de un espectáculo. Lo habitual es quedar para tomar una caña y una tapa en los bares de la calle de Goya y de la calle del Doctor Esquerdo, y después ir juntos hasta el pabellón.
+## Cantar a la madrileña
 
-- **Para pedir**: con «una caña» le servirán una cerveza pequeña de barril, y con «un vermut», el vermú que tanto gusta en Madrid. En muchos bares cada consumición va acompañada de una pequeña tapa gratuita.
-- **Para pagar**: se aceptan tarjetas y pagos con el móvil prácticamente en todas partes. Los españoles dejan poca propina; por lo general redondean la cuenta o dejan algunas monedas.
-- **Después del concierto**: muchos grupos vuelven a los mismos bares o se acercan a la zona de Goya para tomar algo de comer a última hora. Como el Metro de Madrid suele funcionar hasta la 1:30 de la madrugada aproximadamente, casi todo el mundo regresa a casa en metro.
-- **Cantar**: es lo que se espera. En las canciones más lentas es frecuente que todo el pabellón entone el estribillo sin el grupo.
+Este público no se limita a mirar. En los conciertos de pop español la gente canta estrofas enteras hacia el escenario, a menudo por encima del sonido en los pasajes más tranquilos, y en las baladas se encienden las linternas de los móviles. Saberse algunos estribillos de los primeros discos cambia por completo la noche.
 
-A finales de diciembre, Madrid es fría y seca, y por la noche las temperaturas rondan a menudo los cero grados. Quienes van al concierto suelen vestirse por capas para poder quitárselas en el calor de la pista.
+Algunas costumbres que conviene conocer:
 
-## Fechas y entradas
+- **Pago**: en las barras del pabellón y en los alrededores de Goya lo normal es pagar con tarjeta sin contacto o con el móvil. Rara vez hace falta efectivo.
+- **Propinas**: es habitual redondear o dejar algo de calderilla en el bar, pero nadie espera un porcentaje.
+- **Horario de cena**: en Madrid se cena tarde. Lo típico es tomar una *caña* con tapas hacia las 7–8 de la tarde, antes del concierto, y dejar la cena de verdad para después.
+- **Abrigo**: las noches de finales de diciembre son frías y secas en Madrid. En la pista, la gente suele preferir varias capas que puedan atarse a la cintura antes que un abrigo grueso.
+- **Idioma**: entre canción y canción, el grupo habla en español. Cuando el público quiere un bis, corea «*Otra, otra*».
 
-Los datos son sencillos: la fecha del concierto de La Oreja de Van Gogh en el Movistar Arena de Madrid es el 26 de diciembre de 2026. En su propia web, el Movistar Arena recoge su programación y los vendedores de entradas autorizados; allí pueden compararse las zonas del recinto y encontrarse los enlaces oficiales de venta. Esta guía no incluye los horarios de apertura de puertas y de inicio, ni los precios, porque no forman parte de los datos disponibles.
+## Alrededores del pabellón, antes y después
 
-Las fechas más solicitadas en los grandes pabellones españoles atraen a los sitios de reventa. Los seguidores que quieren pagar el precio oficial suelen comprar a través de los vendedores enlazados por el propio recinto, y no en las plataformas que aparecen en los primeros resultados de búsqueda.
+El entorno del pabellón es un barrio residencial acomodado de Madrid, con altos edificios de viviendas de balcones de hierro, bares de barrio y cafeterías. La **calle de Goya**, flanqueada por tiendas y bares de tapas, lleva directamente hasta el recinto. Las noches de concierto, esos bares se llenan de seguidores con camisetas de la gira desde primera hora de la tarde.
+
+Al sur, a poca distancia a pie, está el **parque del Retiro**. En invierno cierra al anochecer, así que es mejor visitarlo de día para ver el Palacio de Cristal y el estanque. Su horario varía a lo largo del año, y la web del Ayuntamiento publica el vigente.
+
+Al nordeste del pabellón se puede llegar caminando a la plaza de toros de **Las Ventas** y al pequeño **parque de la Fuente del Berro**. Después del concierto, los bares de la calle de Alcalá y de la zona de Manuel Becerra cierran tarde, como corresponde a una ciudad en la que la medianoche se considera temprano.

@@ -1,6 +1,6 @@
 ---
 title: '&Team Tour: Dates, Tickets & Venue (Sydney)'
-description: '&Team Tour plays Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026, and tickets are held by the show''s promoter.'
+description: '&Team was set to play Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026, with tickets sold through the show''s promoter.'
 country: Australia
 region: Sydney
 category: event
@@ -14,50 +14,43 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/7/7c/Sydney_Opera_House_-_Dec_2008.jpg'
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Sydney_Opera_House_-_Dec_2008.jpg
   credit: 'Photo: Diliff / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg
   focus:
     x: 45
-    y: 40
+    'y': 40
 gallery: []
 tags:
   - sydney
   - event
-quickAnswer: '&Team Tour plays Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026, and tickets are held by the show''s promoter. It is a small standing room in the inner east, a short walk from Museum Station. That makes it one of the closest views of the Japanese-Korean group a Sydney fan is likely to get.'
+quickAnswer: '&Team was set to play Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026. Tickets were sold through the show''s promoter. The venue is a small standing room in the inner east, a short walk from Museum Station. That made the show one of the closest views of the Japanese-Korean group a Sydney fan could have had.'
 faq:
   - q: When and where does &Team play in Sydney?
-    a: '&Team plays Oxford Art Factory, 38–46 Oxford Street, Darlinghurst, on Tuesday, December 1, 2026.'
+    a: '&Team was set to play Oxford Art Factory, 38–46 Oxford Street, Darlinghurst, on Tuesday, December 1, 2026.'
   - q: What is the nearest train station to Oxford Art Factory?
     a: Museum Station on the City Circle. From there it is a short walk east along Liverpool Street and onto Oxford Street. Buses running along Oxford Street also stop within a block of the venue.
   - q: Is the show seated or standing?
-    a: Oxford Art Factory is a small club venue with a mostly standing floor. Where you end up in the crowd usually depends on when you join the entry queue.
+    a: Oxford Art Factory is a small club venue with a mostly standing floor. At club shows like this, a fan's place in the crowd usually depends on when they join the entry queue.
   - q: Is there an age limit?
-    a: Licensed venues in New South Wales set age rules show by show. The age condition for this show is printed on the ticket.
+    a: Licensed venues in New South Wales set age rules show by show. The age condition for this show was printed on the ticket.
   - q: Where can I eat or stay nearby?
-    a: Crown Street in Surry Hills and Oxford Street itself are full of restaurants within walking distance. Visitors usually stay in the CBD around Hyde Park or in Surry Hills, so they can walk back after the show.
+    a: Crown Street in Surry Hills and Oxford Street itself are full of restaurants within walking distance. Visitors usually stay in the CBD around Hyde Park or in Surry Hills, so they can walk back after a show.
 aiGenerated: true
 draft: false
 ---
-
 ## A big group in a small room
 
-Most groups from the HYBE system play arenas. On December 1, 2026, &Team plays Oxford Art Factory, a Darlinghurst club venue that holds a few hundred people on a flat floor. Most of the crowd stands, and nobody is far from the stage.
+Most groups from the HYBE system play arenas. &Team was set to play Oxford Art Factory on December 1, 2026. It is a Darlinghurst club venue that holds a few hundred people on a flat floor. Most of the crowd stands, and nobody is far from the stage.
 
-The group formed in Japan under HYBE Labels Japan. Its members came through the survival shows I-LAND and &AUDITION, and it debuted in December 2022. Members from Japan, Korea and further afield sing in Japanese, Korean and English. The Sydney date falls almost exactly four years after that debut.
+The group formed in Japan under HYBE Labels Japan. Its members came through the survival shows I-LAND and &AUDITION, and it debuted in December 2022. Members from Japan, Korea and further afield sing in Japanese, Korean and English. The Sydney date fell almost exactly four years after that debut.
 
 ## The date and the tickets
 
-The show takes place on Tuesday, December 1, 2026. The venue is Oxford Art Factory, 38–46 Oxford Street, Darlinghurst.
+The show was set for Tuesday, December 1, 2026. The venue is Oxford Art Factory, 38–46 Oxford Street, Darlinghurst.
 
-Ticket sales and door times sit with the show's promoter. The face value, the entry conditions and any age restriction are printed on the ticket itself. Licensed music venues in New South Wales set age rules show by show, so the ticket wording is the one that counts at the door.
-
-What this guide does not invent:
-
-- set times or the length of the set
-- support acts
-- ticket tiers, VIP packages or prices
+Ticket sales and door times sat with the show's promoter. The face value, the entry conditions and any age restriction were printed on the ticket itself. Licensed music venues in New South Wales set age rules show by show, so the ticket wording set the rule for this night.
 
 ## Getting to Oxford Street
 
@@ -71,23 +64,23 @@ Opal cards and contactless bank cards both work at the train gates and on buses.
 
 ## Doors, the floor and the merch line
 
-On a floor this size, your spot depends on when you join the queue. Fans at K-pop and J-pop club shows usually start lining up on the footpath well before doors, and the front of the crowd tends to be people who came hours early.
+On a floor this size, a fan's spot depends on when they join the queue. Fans at K-pop and J-pop club shows usually start lining up on the footpath well before doors, and the front of the crowd tends to be people who queued for hours.
 
-Merchandise usually draws its own line. At small tour stops it often runs at the same time as the entry queue, so friends tend to split up. One holds the place in line while the other buys.
+Merchandise usually draws its own line. At small tour stops it often opens at the same time as the entry queue, so friends tend to split up. One holds the place in line while the other buys.
 
 Inside, the room is dark and low-ceilinged, with the bar off to the side. Sightlines from the back are limited for shorter fans. People who want to see the stage over the crowd usually drift to the edges rather than the centre.
 
 ## How the &Team crowd behaves at Oxford Art Factory
 
-Fan culture comes with its own etiquette. Fans usually know the official chants for the songs, and newcomers pick them up by watching the people around them. Bringing fan-made slogans and banners is common. Anything held high for long blocks the view of the person behind you.
+Fan culture comes with its own etiquette. Fans usually know the official chants for the songs, and newcomers pick them up by watching the people around them. Fan-made slogans and banners are common. Anything held high for long blocks the view of the person behind.
 
-A few habits make the night smoother:
+A few habits make a night here smoother:
 
 - **Pay by card.** Sydney bars and merch stands take tap-to-pay as standard, and cash is the exception.
 - **Travel light.** Club venues usually have little or no cloakroom space, and bag rules are part of the ticket conditions.
-- **Phones low.** Holding a phone up for a whole song is what annoys the people behind you most in a room this tight.
+- **Phones low.** Holding a phone up for a whole song is what annoys the people behind most in a room this tight.
 - **Water.** Early December in Sydney is summer, and a packed basement-style room gets hot fast. The bar serves water.
-- **Leaving.** The crowd clears onto Oxford Street all at once, and late trains from Museum fill quickly. Many fans walk to Town Hall instead.
+- **Leaving.** Crowds clear onto Oxford Street all at once, and late trains from Museum fill quickly. Many fans walk to Town Hall instead.
 
 ## Before and after the show
 

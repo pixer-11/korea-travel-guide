@@ -1,6 +1,6 @@
 ---
 title: 'BLACKCAPS v India Test Match: Dates, Tickets & Venue (Christchurch)'
-description: The BLACKCAPS v India Test Match in Christchurch takes place from Friday, 27 November to Tuesday, 1 December 2026.
+description: The BLACKCAPS v India Test Match in Christchurch was set for Friday, 27 November to Tuesday, 1 December 2026 at Hagley Oval.
 country: New Zealand
 region: Christchurch
 category: event
@@ -11,23 +11,23 @@ eventRecurring: false
 eventVenue: One New Zealand Stadium
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Christchurch_Arts_Centre%2C_Christchurch%2C_New_Zealand.jpg/3840px-Christchurch_Arts_Centre%2C_Christchurch%2C_New_Zealand.jpg'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Christchurch_Arts_Centre%2C_Christchurch%2C_New_Zealand.jpg/3840px-Christchurch_Arts_Centre%2C_Christchurch%2C_New_Zealand.jpg
   credit: 'Photo: Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Christchurch_Arts_Centre,_Christchurch,_New_Zealand.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Christchurch_Arts_Centre,_Christchurch,_New_Zealand.jpg
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery: []
 tags:
   - christchurch
   - event
-quickAnswer: The BLACKCAPS v India Test Match in Christchurch takes place from Friday, 27 November to Tuesday, 1 December 2026. Christchurch's Test ground is Hagley Oval, a grass-banked oval inside Hagley Park on the western edge of the city centre. New Zealand Cricket publishes the venue, session times and ticket links on its official site.
+quickAnswer: The BLACKCAPS v India Test Match in Christchurch was set for Friday, 27 November to Tuesday, 1 December 2026. Christchurch's Test ground is Hagley Oval, a grass-banked oval inside Hagley Park on the western edge of the city centre. Saturday and Sunday fell on days two and three.
 faq:
   - q: When is the BLACKCAPS v India Test in Christchurch?
-    a: It runs from Friday, 27 November to Tuesday, 1 December 2026. Saturday and Sunday are days two and three.
+    a: It was scheduled to run from Friday, 27 November to Tuesday, 1 December 2026. Saturday and Sunday were days two and three.
   - q: Where is the match played?
-    a: Christchurch's Test cricket is played at Hagley Oval, in the south-east corner of Hagley Park on the western edge of the city centre. New Zealand Cricket publishes the venue details and ticket links on its official site.
+    a: The Test was set for Hagley Oval. The ground sits in the south-east corner of Hagley Park on the western edge of the city centre.
   - q: How do people get to Hagley Oval?
     a: Most fans walk. It takes about 20–25 minutes from Cathedral Square along Worcester Boulevard, past the Arts Centre. Buses run along Riccarton Road and Deans Avenue, and parking near the oval is limited.
   - q: What should I take for a day on the grass banks?
@@ -39,11 +39,11 @@ draft: false
 ---
 ## Five days, one weekend in the middle
 
-The calendar for this one is unusually kind to fans. The Test starts on Friday, 27 November 2026 and runs to Tuesday, 1 December, so days two and three fall on Saturday and Sunday.
+The calendar for this one was unusually kind to fans. The Test was scheduled to start on Friday, 27 November 2026 and finish on Tuesday, 1 December, so days two and three fell on Saturday and Sunday.
 
-That shape matters for how the ground fills. Weekend days at a New Zealand Test usually draw the biggest local crowds. Monday and Tuesday depend on the match: if it reaches a fifth day with a result still open, the closing session can be the most tense cricket of the week.
+That shape matters at a Test. Weekend days at a New Zealand Test usually draw the biggest local crowds. Monday and Tuesday depend on the match: if a Test reaches a fifth day with a result still open, the closing session can be the most tense cricket of the week.
 
-India touring means a second crowd on top of the local one. New Zealand has a large Indian community, and Indian fans travel well for Test cricket. Expect tricolours alongside the black shirts, and plenty of noise from both.
+An India tour typically brings a second crowd on top of the local one. New Zealand has a large Indian community, and Indian fans travel well for Test cricket, so tricolours usually sit alongside the black shirts, with plenty of noise from both.
 
 ## Hagley Oval, the ground with no grandstand
 
@@ -68,14 +68,14 @@ Cycling is common too. Hagley Park's flat paths are among the easiest riding in 
 
 ## Sitting on the bank: how a Hagley Test day works
 
-A Test day at Hagley runs closer to a picnic than a stadium visit. Most spectators claim a patch of grass bank and stay put, so seating depends on the ticket type rather than a numbered seat for everyone. Regulars usually bring:
+A Test day at Hagley feels closer to a picnic than a stadium visit. Most spectators claim a patch of grass bank and stay put, so seating depends on the ticket type rather than a numbered seat for everyone. Regulars usually bring:
 
 - A rug or low beach chair for the embankment
 - A broad-brimmed hat and sunscreen, reapplied at each break
 - A warm layer for the final session, when the temperature drops
 - Some cash as backup, though cards and phone payments are standard in New Zealand
 
-Tickets are sold through New Zealand Cricket's official channels, and the ground's conditions of entry, including bag and food rules, sit alongside them. Tipping is not expected at food stalls or bars.
+Tickets for this Test were sold through New Zealand Cricket's official channels. The ground's conditions of entry set out bag and food rules. Tipping is not expected at food stalls or bars.
 
 Etiquette is relaxed but Test cricket has its habits. People wait for the end of an over before moving along a row of rugs or walking in front of the sightscreen. Applause for a fifty or a fine spell of bowling crosses team lines, and that includes the visitors.
 
@@ -89,9 +89,9 @@ Wind also shapes the cricket. Swing bowlers watch the flags on the pavilion clos
 
 ## Watching from India's time zone
 
-New Zealand is on daylight saving time during the Test, which puts Christchurch seven and a half hours ahead of India. A morning start at Hagley lands in the small hours in Mumbai or Delhi.
+New Zealand is on daylight saving time in late November, which puts Christchurch seven and a half hours ahead of India. A morning start at Hagley lands in the small hours in Mumbai or Delhi.
 
-That gap is one reason travelling Indian fans value being at the ground. Back home, the first session plays out overnight. Here, it is a mid-morning on the grass with coffee from a nearby café and the whole day in front of you.
+That gap is one reason travelling Indian fans value being at the ground. Back home, the first session plays out overnight. Here, it is a mid-morning on the grass with coffee from a nearby café and the whole day ahead.
 
 ## Around the ground between sessions
 
@@ -104,4 +104,4 @@ A little further on are the places most visitors tick off on a free morning:
 - **Punting on the Avon**, which runs through the gardens and the park
 - **Riverside Market**, an indoor food market on the edge of the central city
 
-If the match finishes early, these fill a spare day easily. Two-day and three-day finishes have happened at Hagley before, so many travellers leave the final days of their trip loose.
+When a Test finishes early, these fill a spare day easily. Two-day and three-day finishes have happened at Hagley before, so many travellers leave the final days of a trip loose.

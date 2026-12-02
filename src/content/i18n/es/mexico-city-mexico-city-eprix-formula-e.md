@@ -1,83 +1,77 @@
 ---
 lang: es
 slug: mexico-city-mexico-city-eprix-formula-e
-srcHash: 'ad44187edc3a'
-title: 'ePrix de la Ciudad de México (Fórmula E): fechas, entradas y sede (Ciudad de México)'
-description: La edición de enero de 2027 del ePrix de la Ciudad de México (Fórmula E) corresponde al Autódromo Hermanos Rodríguez, situado dentro del complejo deportivo Magdalena Mixiuhca, en la alcaldía Iztacalco de la Ciudad de México.
-quickAnswer: La edición de enero de 2027 del ePrix de la Ciudad de México (Fórmula E) corresponde al Autódromo Hermanos Rodríguez, situado dentro del complejo deportivo Magdalena Mixiuhca, en la alcaldía Iztacalco de la Ciudad de México. En su sitio oficial, la Fórmula E publica las fechas de la carrera y los enlaces para comprar entradas. La estación de Metro más cercana es Ciudad Deportiva, de la Línea 9.
+srcHash: '23f3a35f125c'
+title: 'ePrix de la Ciudad de México (Fórmula E): fechas, entradas y sede'
+description: El Autódromo Hermanos Rodríguez de la Ciudad de México acoge el 16 de enero de 2027 el ePrix de la Fórmula E, tercera fecha de la temporada 2026-27.
+quickAnswer: El ePrix de la Ciudad de México de Fórmula E corresponde al 16 de enero de 2027. La sede es el Autódromo Hermanos Rodríguez y la carrera es la tercera fecha de la temporada 2026-27. El calendario de la temporada y los enlaces para comprar entradas figuran en fiaformulae.com, el sitio oficial de la Fórmula E. La mayoría de los aficionados llega al circuito en la Línea 9 del Metro, bajándose en la estación Ciudad Deportiva o en la estación Velódromo.
 faq:
-  - q: ¿Cuándo es el ePrix de la Ciudad de México 2027?
-    a: La edición de 2027 del ePrix de la Ciudad de México corresponde a enero de 2027. La Fórmula E publica en su sitio web oficial el programa del fin de semana de carrera.
+  - q: ¿Cuándo es el ePrix de la Ciudad de México de 2027?
+    a: Corresponde al sábado 16 de enero de 2027 y es la tercera fecha de la temporada 2026-27 de la Fórmula E, la primera con los monoplazas Gen4.
   - q: ¿Dónde se disputa el ePrix de la Ciudad de México?
-    a: Su sede es el Autódromo Hermanos Rodríguez, dentro del complejo deportivo Magdalena Mixiuhca, en la alcaldía Iztacalco, al oriente de la Ciudad de México. La Fórmula E utiliza un trazado recortado que atraviesa la zona del estadio.
-  - q: ¿Cómo se llega en Metro al Autódromo Hermanos Rodríguez?
-    a: Hay que tomar la Línea 9 del Metro hasta la estación Ciudad Deportiva o la de Velódromo. Ambas dan servicio al complejo deportivo, aunque la mayoría de los aficionados utiliza Ciudad Deportiva.
-  - q: ¿Dónde se venden las entradas del ePrix de la Ciudad de México?
-    a: En el sitio web oficial de la Fórmula E figuran los enlaces de venta de entradas para la carrera. Entre las localidades disponibles se incluyen gradas en la zona del estadio.
-  - q: ¿Qué tiempo cabe esperar en enero?
-    a: En la Ciudad de México, enero es temporada seca. Las mañanas suelen ser frescas y, a los cerca de 2,240 metros de altitud de la ciudad, el sol del mediodía pega con fuerza. Los espectadores suelen vestirse por capas, llevar sombrero o gorra y traer protector solar.
+    a: En el Autódromo Hermanos Rodríguez, situado dentro de la Ciudad Deportiva Magdalena Mixhuca, en la alcaldía Iztacalco, al oriente de la Ciudad de México. El trazado de la Fórmula E atraviesa la sección del estadio conocida como Foro Sol.
+  - q: ¿Cómo se llega al circuito en transporte público?
+    a: La Línea 9 del Metro da servicio directo al complejo, ya que las estaciones Ciudad Deportiva y Velódromo se encuentran en sus límites. Uber y DiDi también dejan a los pasajeros en las inmediaciones.
+  - q: ¿Dónde se publican las entradas y el horario de las sesiones?
+    a: El calendario de la temporada y los enlaces de venta de entradas del ePrix de la Ciudad de México figuran en fiaformulae.com, el sitio oficial de la Fórmula E, donde también aparecen los precios.
+  - q: ¿Qué tiempo hace en enero?
+    a: 'En la Ciudad de México, enero es temporada seca: las mañanas son frescas y por la tarde el sol brilla con intensidad, a unos 2,240 metros de altitud. Los asistentes suelen llevar sombrero o gorra, protector solar y una prenda ligera de abrigo.'
 ---
 
-## Coches eléctricos bajo las gradas de un estadio
+## Una carrera que termina en un estadio de béisbol
 
-Lo primero que sorprende aquí es el sonido. En lugar del rugido de un motor de gasolina, los monoplazas de la Fórmula E emiten un zumbido eléctrico agudo, de modo que desde las gradas se oye cómo derrapan los neumáticos y cómo reacciona el público.
+Pocos circuitos cierran la vuelta dentro de un estadio. En el Autódromo Hermanos Rodríguez, el trazado de la Fórmula E se adentra en el antiguo estadio de béisbol que desde hace años se conoce como Foro Sol. Mientras los coches serpentean abajo por curvas cerradas, a su alrededor se alzan por todos lados empinadas gradas.
 
-La carrera se disputa en una versión recortada del Autódromo Hermanos Rodríguez, el mismo circuito que acoge el Gran Premio de México de Fórmula 1. El tramo más conocido del trazado del ePrix atraviesa la zona del estadio, donde los coches serpentean entre las gradas escalonadas que se construyeron para un campo de béisbol.
+Ese recinto concentra el bullicio del fin de semana. El resto de la pista aprovecha tramos del mismo circuito que recibe el Gran Premio de México y se extiende por los terrenos llanos y arbolados de la Ciudad Deportiva Magdalena Mixhuca. El ePrix capitalino existe desde 2016, por lo que figura entre las citas más veteranas del calendario.
 
-Ese graderío es el gran reclamo. Sentado en un anfiteatro cerrado, el espectador ve justo delante cómo los coches frenan, giran y aceleran a la salida de una cerrada secuencia de curvas. El ePrix de la Ciudad de México entró por primera vez en el calendario en 2016 y desde entonces es una cita fija de cada mes de enero.
+## Fecha, ronda y lo que está en juego
 
-## Fechas y venta de entradas
+La carrera de 2027 corresponde al sábado 16 de enero de 2027. Es la tercera de las 21 carreras de la temporada 2026-27, la primera con los monoplazas Gen4 de la Fórmula E.
 
-La edición de 2027 corresponde a enero de 2027. La organización corre a cargo de la Fórmula E, cuyo sitio oficial recoge el programa del fin de semana de carrera y los enlaces para comprar entradas.
+Así, la Ciudad de México llega muy al principio de una nueva era técnica. Los equipos solo cuentan con los datos de dos carreras con los nuevos coches, de modo que la jerarquía todavía puede cambiar de una prueba a otra. En fiaformulae.com, el sitio de la Fórmula E, se encuentran el calendario completo y los enlaces de venta de entradas.
 
-Las localidades se dividen, en general, en dos tipos:
+La Fórmula E organiza sus fines de semana de forma muy concentrada. Los entrenamientos, la clasificación y la carrera caben en un programa breve, así que una sola jornada en el circuito permite ver casi toda la acción. El horario oficial de las sesiones aparece en el sitio del organizador.
 
-- **Gradas de la zona del estadio:** son las más solicitadas y ofrecen una amplia vista de las curvas cerradas y técnicas.
-- **Asientos en el resto del circuito:** más tranquilos y más próximos a las rectas rápidas.
+## Cómo llegar al Autódromo Hermanos Rodríguez
 
-Las páginas de venta del organizador indican los precios vigentes de cada sector, por lo que aquí no se recogen cifras.
+El circuito se ubica en Iztacalco, en el oriente de la ciudad, a poca distancia del aeropuerto. Ir en coche el día de la carrera resulta lento, y la mayoría de los asistentes prefiere dejarlo en casa.
 
-## Cómo llegar a la Magdalena Mixiuhca
+- **Línea 9 del Metro:** las estaciones Ciudad Deportiva y Velódromo colindan con el complejo deportivo.
+- **Aplicaciones de transporte:** tanto Uber como DiDi dan servicio en toda la ciudad; los puntos de descenso se concentran en las avenidas que rodean el complejo.
+- **A pie desde los accesos:** el complejo es muy extenso y llegar caminando hasta la tribuna puede llevar un buen rato.
 
-El circuito se encuentra al oriente de la Ciudad de México, dentro del parque deportivo Ciudad Deportiva Magdalena Mixiuhca. En el mismo complejo están el Palacio de los Deportes y el Estadio GNP Seguros (antiguo Foro Sol).
+La Línea 9 recorre la ciudad de oriente a poniente. Quienes salen de la Roma o la Condesa suelen transbordar en Chilpancingo o en Centro Médico y continuar después hacia el oriente.
 
-Opciones de transporte:
+## Altitud, sol y una tarde de enero
 
-- **Línea 9 del Metro:** tanto la estación Ciudad Deportiva como la de Velódromo dan servicio al complejo. La mayoría de los aficionados utiliza Ciudad Deportiva.
-- **Desde el aeropuerto:** el Aeropuerto Internacional Benito Juárez (AICM) queda a pocos minutos en coche, así que quienes llegan en avión el mismo día de la carrera suelen ir directamente al circuito.
-- **Taxis y aplicaciones de transporte:** se usan mucho, aunque con los grandes eventos del complejo el tráfico en Viaducto y Río Churubusco se vuelve muy lento.
+La Ciudad de México se encuentra a unos 2,240 metros sobre el nivel del mar. Quienes vienen de la costa a menudo lo notan con una ligera sensación de mareo y más sed de lo habitual, sobre todo en una tribuna a pleno sol.
 
-Quienes se alojan en la Roma, la Condesa o el Centro Histórico suelen preferir el Metro antes que quedarse atascados en el tráfico de la salida.
+Enero pertenece a la temporada seca. Las mañanas son frescas, las tardes suelen ser despejadas y a esta altura el sol pega con fuerza. Los asistentes con experiencia acostumbran llevar:
 
-## Día de carrera a 2,240 metros
+- sombrero o gorra y protector solar
+- una prenda de abrigo para el fresco de la mañana y de la noche
+- protección auditiva para los entrenamientos, aunque los coches eléctricos son mucho más silenciosos que los de la F1
+- una batería externa para el teléfono durante la larga jornada
 
-La Ciudad de México está a unos 2,240 metros sobre el nivel del mar. Ese aire enrarecido afecta a los coches, que se refrigeran peor, y también a los espectadores.
+En lugar del rugido de un motor, los coches de la Fórmula E emiten un agudo zumbido eléctrico. Precisamente por eso muchas familias acuden con niños.
 
-Enero es temporada seca. Las mañanas suelen ser frescas y, a esta altitud, el sol del mediodía pega con fuerza, algo que sorprende a los visitantes sentados en gradas sin sombra. Los habituales acostumbran vestirse por capas, llevar sombrero o gorra y tener el protector solar a mano. Quienes se dosifican el agua y la comida suelen aguantar mejor la larga jornada.
+## El día de la carrera, a la manera chilanga
 
-Un fin de semana de Fórmula E concentra en poco tiempo los entrenamientos, la clasificación y la carrera. Si se suman la entrada, la zona de aficionados y el regreso, la visita del día de carrera suele ocupar casi toda la jornada. Además, las pruebas de la Fórmula E suelen contar con una villa para aficionados con exhibiciones, puestos de comida y artículos oficiales de los equipos.
+Los capitalinos se llaman a sí mismos chilangos y viven una jornada de carreras casi como un partido de fútbol. Algunas costumbres hacen el día más llevadero.
 
-## Moverse entre la multitud del estadio
+- **Pagos:** en la mayoría de los puestos oficiales del recinto se aceptan tarjetas. En cambio, los vendedores ambulantes de las salidas del Metro trabajan sobre todo con pesos en efectivo.
+- **Boletos del Metro:** la Tarjeta de Movilidad Integrada, recargable, sirve para el Metro; recargarla antes del regreso evita la fila en las máquinas al terminar la carrera.
+- **La salida:** tras la bandera a cuadros, la multitud se dirige en masa hacia Ciudad Deportiva. Algunos aficionados optan por caminar hasta Velódromo o se quedan en la zona de aficionados hasta que se despejan los andenes.
+- **El idioma:** basta con preguntar al personal «¿Dónde está la tribuna?» para que le indiquen el camino.
 
-Lo más sensato es dejar que la Línea 9 del Metro haga el trabajo. En cuanto cae la bandera a cuadros, la gente que sale del complejo inunda la estación Ciudad Deportiva. Por eso, muchos capitalinos prefieren caminar hasta Velódromo o esperar en la villa de aficionados a que pase la primera avalancha.
+Como en cualquier estadio de béisbol mexicano, en la sección del estadio los vendedores recorren los pasillos con bebidas y botanas. Lo habitual es llamarlos desde el asiento en vez de levantarse y perderse la carrera.
 
-Algunas costumbres útiles:
+## Dónde alojarse
 
-- **Pagos:** en la mayoría de los puestos oficiales se aceptan tarjetas y pagos sin contacto. Aun así, muchos aficionados llevan billetes de baja denominación en pesos para los vendedores ambulantes de fuera de los accesos.
-- **Pedidos:** con «una cerveza» y «un agua» basta para salir airoso de cualquier fila. Los tacos y las tortas de los puestos situados fuera del complejo son la comida típica antes de la carrera.
-- **Propinas:** en los restaurantes con servicio de mesa de la zona, lo habitual en México es dejar alrededor de un 10 a un 15 por ciento.
-- **Bolsos:** en los grandes eventos, el personal de seguridad del complejo revisa los bolsos en los accesos, y quienes llevan uno pequeño suelen pasar más rápido.
+La mayoría de los visitantes se hospeda al poniente del circuito, donde están los barrios de la ciudad más agradables para recorrer a pie.
 
-El público mexicano anima con fuerza a los pilotos y equipos locales. Sumarse a un cántico en la zona del estadio forma parte de la experiencia y no supone ninguna falta de etiqueta.
+- **Roma y Condesa:** calles arboladas, cafeterías y el circuito del Parque México, con conexiones de Metro hacia la Línea 9.
+- **Centro Histórico:** el Zócalo, la Catedral Metropolitana y las ruinas del Templo Mayor, cerca de varias líneas del Metro.
+- **Cerca del aeropuerto:** una opción práctica para estancias cortas y próxima al circuito.
 
-## Alrededor del circuito y más allá
-
-Las calles que rodean la Magdalena Mixiuhca son, sobre todo, residenciales y funcionales. La mayoría de los visitantes se aloja en otras zonas y se desplaza hasta aquí.
-
-Barrios habituales para alojarse:
-
-- **Roma y Condesa:** calles arboladas, cafeterías y restaurantes, con un trayecto sencillo a través de la ciudad hasta la Línea 9.
-- **Centro Histórico:** permite llegar a pie al Zócalo, la Catedral Metropolitana y el Templo Mayor.
-- **Cerca del aeropuerto:** práctico para quien combine la carrera con un horario de vuelos ajustado.
-
-Una visita en enero permite, además, recorrer los principales atractivos de la ciudad con un tiempo templado y seco. El Bosque de Chapultepec y el Museo Nacional de Antropología quedan a un cómodo trayecto en Metro y taxi desde el circuito, y son una forma habitual de aprovechar los días anteriores y posteriores a la carrera.
+Junto a la pista, el Palacio de los Deportes, con su cúpula de cobre construida para los Juegos Olímpicos de 1968, marca el límite del complejo. Los aficionados que disponen de un día libre suelen combinar el ePrix con el Bosque de Chapultepec y el Museo Nacional de Antropología.

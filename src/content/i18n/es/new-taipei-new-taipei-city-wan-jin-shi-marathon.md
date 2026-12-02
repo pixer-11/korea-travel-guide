@@ -1,70 +1,75 @@
 ---
 lang: es
 slug: new-taipei-new-taipei-city-wan-jin-shi-marathon
-srcHash: '1f453e0478b8'
+srcHash: '6cbd12b0386f'
 title: 'Maratón Wan Jin Shi de Nuevo Taipéi: fechas, entradas y sede (Nuevo Taipéi)'
-description: La edición de 2027 del Maratón Wan Jin Shi de Nuevo Taipéi es en enero de 2027, en la costa norte de Nuevo Taipéi. La web oficial de la carrera publica la fecha exacta y las inscripciones, que son aquí las «entradas».
-quickAnswer: 'La edición de 2027 del Maratón Wan Jin Shi de Nuevo Taipéi es en enero de 2027, en la costa norte de Nuevo Taipéi. La fecha exacta y las inscripciones (las «entradas» de una carrera) figuran en la web oficial de la prueba. Esta maratón en ruta cuenta con la Etiqueta de Oro de World Athletics y debe su nombre a los distritos que atraviesa: Wanli, Jinshan y Shimen. Cada año reúne a corredores de élite internacionales y a miles de aficionados.'
+description: El Maratón Wan Jin Shi de Nuevo Taipéi es el domingo 21 de marzo de 2027. La salida y la meta están en el segundo aparcamiento de Pacific Construction, en el distrito de Wanli (Nuevo Taipéi).
+quickAnswer: El Maratón Wan Jin Shi de Nuevo Taipéi es el domingo 21 de marzo de 2027. La salida y la meta están en el segundo aparcamiento de Pacific Construction, en el distrito de Wanli (Nuevo Taipéi). Esta es la 25.ª edición de la prueba. En la web del organizador, wanjinshi-marathon.com.tw, figuran las inscripciones (las «entradas» de una carrera), las categorías y los detalles del día de la prueba. La web también incluye una sección de preguntas frecuentes.
 faq:
-  - q: ¿Cuándo es el Maratón Wan Jin Shi de Nuevo Taipéi en 2027?
-    a: La edición de 2027 es en enero de 2027. En la web oficial de la carrera figuran el día exacto y el lugar de salida y de llegada.
-  - q: ¿Por dónde pasa el recorrido?
-    a: Bordea la costa norte de Nuevo Taipéi y atraviesa los distritos de Wanli, Jinshan y Shimen. Buena parte del trazado sigue la Carretera Provincial 2, junto al mar.
-  - q: ¿Necesitan entrada los espectadores?
-    a: No. Como el recorrido discurre por vías públicas, verla desde la cuneta es gratis. Solo los corredores necesitan inscripción, que se tramita en la web oficial de la carrera.
-  - q: ¿Qué tiempo suele hacer el día de la carrera?
-    a: En enero, el monzón del noreste azota esta costa con temperaturas frescas, viento marino y llovizna frecuente. Los corredores suelen tomar la salida con una prenda desechable o un chubasquero.
-  - q: ¿Qué se puede hacer por la zona después de la carrera?
-    a: Las paradas clásicas tras la meta son las aguas termales de Jinshan y su Calle Antigua. Por la misma carretera costera se encuentran también el Geoparque de Yeliu, la Cueva de Shimen y los restaurantes de marisco del puerto pesquero de Fuji.
+  - q: ¿Cuándo es el Maratón Wan Jin Shi de Nuevo Taipéi de 2027?
+    a: La 25.ª edición es el domingo 21 de marzo de 2027. Los horarios de salida de cada categoría figuran en la web del organizador, wanjinshi-marathon.com.tw.
+  - q: ¿Dónde están la salida y la meta del Maratón Wan Jin Shi?
+    a: Tanto la salida como la meta se sitúan en el segundo aparcamiento de Pacific Construction (太平洋建設第二停車場). Se encuentra en el distrito de Wanli, en la costa norte de Nuevo Taipéi.
+  - q: ¿Cómo se llega a Wanli desde Taipéi?
+    a: Ninguna línea de metro llega a Wanli. Desde Taipéi y desde Keelung hay autobuses interurbanos que recorren la carretera provincial 2, y el trayecto en coche dura alrededor de una hora. Muchos corredores pasan la noche anterior en Jinshan, en Keelung o en el propio Wanli. La información sobre el transporte del día de la carrera está en wanjinshi-marathon.com.tw.
+  - q: ¿Cómo me inscribo y dónde está el reglamento?
+    a: En wanjinshi-marathon.com.tw se recogen las inscripciones, las categorías, los tiempos de corte, las cuotas y la recogida de dorsales. La web cuenta además con una sección de preguntas frecuentes. Para ver la carrera desde el borde de la carretera, el público no necesita entrada.
+  - q: ¿Qué se puede hacer en los alrededores después de la carrera?
+    a: En Wanli están el Geoparque de Yehliu y la Bahía Verde. Jinshan ofrece aguas termales y su calle antigua, famosa por el pato estofado. En Shimen se encuentran el arco marino de la cueva de Shimen y el faro del cabo Fugui.
 ---
 
-## Tres distritos y una sola costa
+## Una carrera que lleva el nombre de una costa
 
-El propio nombre funciona como un mapa. Wan Jin Shi (萬金石) reúne el primer carácter de Wanli (萬里), de Jinshan (金山) y de Shimen (石門). Son los tres distritos que se suceden a lo largo de la orilla norte de Nuevo Taipéi, justo donde la isla mira al mar de China Oriental.
+El propio nombre ya describe el recorrido. Wan, Jin y Shi son los primeros caracteres de Wanli, Jinshan y Shimen, tres distritos de Nuevo Taipéi que se suceden a lo largo del extremo norte de Taiwán. La 25.ª edición del Maratón Wan Jin Shi de Nuevo Taipéi es el domingo 21 de marzo de 2027.
 
-Esa costa es la razón de ser de la carrera. La Carretera Provincial 2 va aquí pegada al mar, entre cabos rocosos, pequeños puertos pesqueros y colinas verdes que caen casi a pico sobre el agua. Durante gran parte del recorrido, los corredores llevan el océano a un lado y, al otro, las laderas del macizo volcánico de Yangmingshan.
+Imagine una carretera costera con el mar abierto a un lado y, al otro, las verdes laderas volcánicas del macizo de Yangmingshan. Este tramo de la carretera provincial 2 se asoma al mar de China Oriental. Entre curva y curva aparecen puertos pesqueros, cabos de arenisca y pequeñas aldeas con un templo a la entrada.
 
-## Una prueba con Etiqueta de Oro
+Con veinticinco ediciones a sus espaldas, la prueba no es ninguna novedad pasajera, sino una cita fija del calendario atlético taiwanés.
 
-La edición de 2027 es en enero. La carrera ostenta la Etiqueta de Oro de World Athletics, una de las máximas categorías para pruebas en ruta, y ese rango se nota en quienes se colocan en primera línea de salida. Aquí ya han ganado atletas internacionales de élite, entre ellos la etíope Fozya Jemal.
+## Salida y meta en Wanli
 
-Tras el grupo de cabeza, el pelotón lo forman sobre todo aficionados de Taiwán y de otros países. Para muchos corredores taiwaneses, es una cita fija del calendario invernal. Al visitante le ofrece una ocasión poco común: correr una maratón con etiqueta entre paisajes y no entre manzanas de edificios.
+Todo empieza y termina en el mismo lugar: el segundo aparcamiento de Pacific Construction, en el distrito de Wanli. En chino se escribe 太平洋建設第二停車場. Conviene llevar este nombre guardado en el móvil, porque los taxistas lo reconocen antes que cualquier versión en inglés.
 
-## Inscripciones, fechas y web oficial
+Un aparcamiento resulta muy práctico como base de la carrera. Su amplia explanada asfaltada deja espacio para los cajones de salida, el guardarropa y la multitud que se reúne al terminar. En Wanli se encuentran además el Geoparque de Yehliu y la curva arenosa de la Bahía Verde (Feicui), de modo que el entorno de la salida tiene aire marinero y nada de urbano.
 
-En una maratón, las «entradas» son las inscripciones. En la web oficial de la carrera figuran la fecha exacta, el lugar de salida y de llegada, las distancias disponibles y el enlace para inscribirse. Esta guía no recoge la cuota de inscripción; la cifra vigente aparece en dicha web.
+## Cómo llegar a la costa norte la mañana de la carrera
 
-Para ver la carrera no hace falta entrada. El recorrido transcurre por vías públicas, de modo que cualquiera puede situarse junto a la calzada, respetando las vallas que coloquen los comisarios.
+Wanli queda muy lejos de la red de metro de Taipéi, y ninguna línea llega hasta la costa norte. Desde Taipéi y desde Keelung salen autobuses interurbanos que recorren la carretera provincial 2. Desde el centro de Taipéi, el viaje en coche suele durar alrededor de una hora, según el tráfico.
 
-## El tiempo en la costa norte en enero
+Por esa distancia, muchos corredores prefieren dormir el sábado en la costa antes que viajar al amanecer. Las opciones habituales son estas:
 
-En enero, esta costa queda a merced del monzón del noreste. El viento sopla desde el mar, el cielo suele estar gris y la llovizna es habitual. Hace fresco, pero no frío, algo que favorece las pruebas de fondo, aunque en los tramos más expuestos el viento de cara puede costar unos minutos.
+- **Jinshan**, por sus hoteles con aguas termales, a poca distancia al oeste de Wanli
+- **Keelung**, ciudad portuaria situada más al este, con abundantes habitaciones de gama media
+- **El propio Wanli**, para tener la salida a un paso
 
-Los corredores suelen llevar:
+En la web del organizador, wanjinshi-marathon.com.tw, se publican el plan de transporte del día de la carrera, los horarios de salida y los cortes de tráfico.
 
-- Una prenda desechable o un chubasquero para el cajón de salida
-- Crema antirrozaduras, porque el viento húmedo agrava los roces
-- Una muda seca en la consigna de bolsas
-- Gafas de sol, ya que entre chubasco y chubasco el cielo puede despejarse de golpe
+## Inscripciones, dorsales y letra pequeña
 
-## La mañana de la carrera en la costa
+Cuando se habla de un maratón, las «entradas» son en realidad las inscripciones. Para el Maratón Wan Jin Shi se tramitan a través de la web del organizador, wanjinshi-marathon.com.tw. Allí figuran las categorías, los tiempos de corte, las cuotas de inscripción y las normas para recoger el dorsal.
 
-El día de la prueba tiene un ritmo muy taiwanés. Las tiendas de conveniencia de la Carretera Provincial 2, casi todas 7-Eleven y FamilyMart, se convierten en el desayuno de los corredores, que compran bolas de arroz (飯糰), huevos cocidos en té y plátanos. La mayoría admite tanto la tarjeta EasyCard (悠遊卡) como efectivo, lo que agiliza las colas previas a la salida.
+La web dispone también de una sección de preguntas frecuentes con las dudas más habituales de los corredores. Para ver la prueba no hace falta nada: el público se coloca sin más a lo largo de la carretera de la costa. Animar desde la cuneta es gratis y no requiere ningún pase.
 
-El público anima al grito de «jiayou!» (加油), que significa literalmente «echa aceite». Devolver el grito a la gente, o dedicárselo al corredor que va sufriendo a su lado, es de lo más normal. Los voluntarios de los avituallamientos son amables y rápidos, y lo habitual es responderles con un breve «xièxie» (gracias).
+## Correr y animar al estilo taiwanés
 
-Los visitantes suelen alojarse en la propia costa y no en el centro de Taipéi, porque con una salida tan temprana y las carreteras costeras, un traslado largo al amanecer resulta estresante. Jinshan concentra la mayor oferta de camas, muchas de ellas en hoteles con aguas termales. Los baños públicos suelen ser separados por sexos y se usan desnudo, y antes de entrar hay que ducharse a fondo.
+Las carreras de ruta en Taiwán tienen sus pequeños rituales. Estas costumbres le harán más llevadero el fin de semana de la prueba:
 
-## Cómo llegar y por qué quedarse
+- **Grite «jiāyóu» (加油).** Significa literalmente «echa aceite» y es el ánimo que se oye en boca de todos los espectadores.
+- **Lleve una EasyCard.** Con esta tarjeta recargable se paga tanto el autobús como el desayuno en 7-Eleven o FamilyMart. Estas tiendas abren temprano y venden bolas de arroz, huevos de té y leche de soja caliente.
+- **Olvídese de la propina.** En Taiwán no es costumbre dejarla, ni en los hoteles ni en los taxis ni en los puestos de comida.
+- **Lleve algo de abrigo en marzo.** El monzón del noreste suele soplar todavía en esta costa, así que es habitual llevar al cajón de salida una prenda que luego se desecha.
+- **Tenga a mano el nombre de la sede en chino.** En la costa norte, muchos conductores y empleados de autobús apenas hablan inglés.
 
-La costa está aproximadamente a una hora del centro de Taipéi por carretera. Los autobuses interurbanos de Kuo-Kuang cubren el trayecto de Taipéi a Jinshan, y las líneas locales unen Keelung y Tamsui por la Carretera Provincial 2. Los cortes de tráfico del día de la carrera alteran estos itinerarios, y la web oficial detalla el transporte previsto para esa jornada.
+Tras cruzar la meta, lo normal es buscar una comida caliente y un baño termal en lugar de emprender de inmediato el largo regreso a Taipéi.
 
-Pocos corredores se marchan nada más cruzar la meta. Estas son algunas paradas cercanas que merecen esas horas de más:
+## Después de la meta: Jinshan, Yehliu y Shimen
 
-- **Calle Antigua de Jinshan (Jinshan Old Street)**, famosa por sus puestos de oca y pato estofados
-- **Aguas termales sulfurosas de Jinshan**, el remedio evidente para las piernas cargadas tras la carrera
-- **Geoparque de Yeliu (Yeliu Geopark)**, en Wanli, con sus rocas de arenisca en forma de seta y la célebre Cabeza de la Reina
-- **Cueva de Shimen (Shimen Cave)**, un arco esculpido por el mar junto a la misma carretera
-- **Puerto pesquero de Fuji (Fuji Fishing Harbor)**, en Shimen, cuyos restaurantes cocinan el marisco que el cliente elige en los acuarios
+Los distritos que dan nombre a la carrera bien merecen media jornada de turismo reparador.
 
-Muchos de los que terminan la prueba dedican el día siguiente a darse baños termales, comer bien y pasear despacio por el malecón: el mejor plan de recuperación que ofrece esta costa.
+- **Geoparque de Yehliu, Wanli:** un cabo de arenisca célebre por sus rocas erosionadas en forma de chimenea, entre las que destaca la llamada Cabeza de la Reina.
+- **Calle antigua de Jinshan (calle Jinbaoli):** un estrecho callejón de mercado famoso por el pato estofado de Jinshan y los dulces de boniato.
+- **Aguas termales de Jinshan:** baños públicos y piscinas de hotel donde acaban las piernas doloridas la tarde de la carrera.
+- **Cueva de Shimen:** un arco marino natural junto a la carretera, en el distrito de Shimen.
+- **Cabo Fugui:** también en Shimen, con un faro blanco y negro que marca el punto más septentrional de la isla principal de Taiwán.
+
+Quien recorra los tres distritos habrá visto desde el asiento del copiloto la misma costa que los corredores cubren a pie.

@@ -1,83 +1,83 @@
 ---
 lang: es
 slug: kaohsiung-bigbang-20th-anniversary-world-tour
-srcHash: '7ed62e40f6f8'
-title: 'Gira mundial del 20.º aniversario de BIGBANG en Kaohsiung: fechas, entradas y recinto'
-description: 'La gira mundial del 20.º aniversario de BIGBANG tenía previstas tres noches en el Estadio Nacional de Kaohsiung, en Zuoying: el 19, el 21 y el 22 de noviembre de 2026, sin concierto el día 20.'
-quickAnswer: Las fechas anunciadas para la gira mundial del 20.º aniversario de BIGBANG en el Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying, eran el 19, el 21 y el 22 de noviembre de 2026; el 20 de noviembre no había concierto. Junto al estadio se encuentra la estación World Games/National Sun Yat-sen University (R17), en la Línea Roja del metro de Kaohsiung, a una sola parada del nudo ferroviario de alta velocidad de Zuoying. Las entradas se vendieron a través de los canales oficiales de la gira.
+srcHash: '0c4431791fe2'
+title: 'Gira mundial del 20.º aniversario de BIGBANG: fechas, entradas y recinto (Kaohsiung)'
+description: 'La gira mundial del 20.º aniversario de BIGBANG (<XX : COSMOS>) llega al Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying, el 27 y el 28 de febrero de 2027.'
+quickAnswer: 'La gira mundial del 20.º aniversario de BIGBANG (<XX : COSMOS>) tiene programadas dos fechas en el Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying: el 27 y el 28 de febrero de 2027. Con estos dos conciertos se cierra la gira. YG Entertainment recoge la información de entradas de 2027 para ambas noches en su página de la gira mundial de BIGBANG, en ygfamily.com. Desde la estación World Games del MRT, en la Línea Roja, hasta el estadio hay un paseo corto.'
 faq:
-  - q: ¿Cuándo actuaba BIGBANG en Kaohsiung?
-    a: La gira mundial del 20.º aniversario de BIGBANG tenía programados conciertos en el Estadio Nacional de Kaohsiung el 19, el 21 y el 22 de noviembre de 2026. El calendario dejaba libre el 20 de noviembre. Kaohsiung formaba parte de la etapa asiática, cuyas fechas anunciadas llegaban hasta diciembre de 2026.
+  - q: ¿Cuándo actúa BIGBANG en Kaohsiung dentro de la gira del 20.º aniversario?
+    a: 'Las fechas de BIGBANG en el Estadio Nacional de Kaohsiung son el 27 y el 28 de febrero de 2027. Esas dos noches son los últimos conciertos de la BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.'
+  - q: ¿Dónde se venden las entradas para los conciertos de Kaohsiung?
+    a: YG Entertainment publica la información sobre la venta de entradas de la gira en su página de la gira mundial de BIGBANG, en ygfamily.com. De esa página parten los enlaces de venta de cada ciudad, también los de Kaohsiung.
   - q: ¿Cómo se llega al Estadio Nacional de Kaohsiung?
-    a: La Línea Roja del metro de Kaohsiung para en la estación World Games/National Sun Yat-sen University (R17), a poca distancia a pie del estadio. Desde Taipéi, el tren de alta velocidad de Taiwán llega hasta Zuoying, una parada de metro más al sur. El Aeropuerto Internacional de Kaohsiung cuenta con estación propia (R4) en esa misma Línea Roja.
-  - q: ¿Dónde suele alojarse el público de los conciertos?
-    a: La base más práctica es Zuoying, en los alrededores de la estación de alta velocidad, ya que queda a una sola parada de metro del estadio. Quienes buscan más restaurantes y vida nocturna suelen alojarse cerca de Formosa Boulevard o de Central Park, en la misma Línea Roja.
-  - q: ¿Dónde se vendían las entradas?
-    a: Las entradas para las noches de Kaohsiung se vendieron a través de los canales oficiales de la gira. Es en la reventa ajena a esos canales donde el público suele encontrarse con más problemas.
-  - q: ¿Qué había para hacer cerca del estadio el día libre?
-    a: El Estanque del Loto (Lotus Pond) y las Pagodas del Dragón y el Tigre quedan cerca de Zuoying. En la zona portuaria de la ciudad se encuentran el Pier-2 Art Center y el transbordador a la isla de Cijin. Los mercados nocturnos de Liuhe y Ruifeng están en la Línea Roja o muy cerca de ella.
+    a: La Línea Roja del MRT de Kaohsiung lleva hasta la estación World Games (R17), a pocos minutos a pie del estadio. Desde Taipéi, lo más directo es el tren de alta velocidad hasta Zuoying y, allí, un transbordo a la Línea Roja en dirección norte.
+  - q: ¿Está cubierto el estadio?
+    a: 'No. El Estadio Nacional de Kaohsiung es una herradura al aire libre: el techo protege buena parte de las gradas, pero no el campo. A finales de febrero Kaohsiung está en plena estación seca, aunque al caer la tarde refresca, de modo que los asistentes suelen llevar alguna prenda ligera de abrigo.'
+  - q: ¿Actuó BIGBANG en otro lugar de Taiwán durante esta gira?
+    a: Sí. La gira pasó por el Taipei Dome el 10 y el 11 de octubre de 2026. Esas fechas se anunciaron en junio de 2026, a la vez que el cierre en Kaohsiung.
 ---
 
-## Tres noches bajo el tejado del dragón
+## Dos noches para cerrar la gira
 
-Desde el andén de la Línea Roja, el estadio aparece como una larga curva plateada que asoma tras los árboles. El arquitecto japonés Toyo Ito diseñó el Estadio Nacional de Kaohsiung para los Juegos Mundiales de 2009. Su cubierta, revestida con miles de paneles solares, envuelve el graderío en espiral hasta formar una C abierta, y los vecinos comparan su silueta con la de un dragón.
+Es en el sur donde se despide la gira. Las fechas de BIGBANG en el Estadio Nacional de Kaohsiung (Kaohsiung National Stadium) son el 27 y el 28 de febrero de 2027, y con ellas concluye la BIGBANG 2026-2027 WORLD TOUR <XX : COSMOS>.
 
-Para celebrar sus 20 años, BIGBANG tenía previsto llenar esa curva en tres noches: el 19, el 21 y el 22 de noviembre de 2026. Kaohsiung era una de las paradas de la etapa asiática de la gira, cuyas fechas anunciadas llegaban hasta diciembre de 2026. Con unas 40,000 localidades fijas, las gradas se elevan con fuerte pendiente alrededor del campo.
+Arrancó en agosto de 2026 para celebrar los veinte años transcurridos desde que el grupo debutó con YG Entertainment en 2006. Las dos noches de Kaohsiung se sumaron al calendario en junio de 2026, en el mismo anuncio que los conciertos del Taipei Dome del 10 y el 11 de octubre de 2026. Taiwán recibe así la gira por partida doble: primero en la capital y después como gran final.
 
-## Veinte años de coronas
+Ese carácter de despedida le da al fin de semana un ambiente propio. Muchos seguidores que han acompañado la gira por varias ciudades se reservan la última noche para sí mismos, por lo que en las gradas es habitual ver a viajeros de Corea, Japón y el Sudeste Asiático junto a los VIP locales.
 
-BIGBANG debutó en 2006 de la mano de YG Entertainment. Durante la década siguiente encadenó una serie de canciones que definieron el sonido del K-pop. Con "Lies" y "Haru Haru" se convirtieron en estrellas en su país, y "Fantastic Baby" y "Bang Bang Bang" los llevaron a estadios de toda Asia.
+## Entradas y calendario oficial
 
-En un género construido en torno a contratos cortos y grupos cada vez más jóvenes, cumplir dos décadas es algo excepcional. De ahí la envergadura del proyecto: se anunciaron fechas en estadios, no noches en pabellones. Los fans se hacen llamar VIP y su emblema es la varita luminosa con forma de corona amarilla. En un estadio de estas dimensiones, miles de ellas pueden iluminar las gradas a la vez.
+Para esta gira solo hay una fuente fiable. YG Entertainment recoge la información sobre la venta de entradas en su página de la gira mundial de BIGBANG, en ygfamily.com. Allí figuran las fechas de la gira y los enlaces de venta de cada ciudad, Kaohsiung incluida.
 
-## El hueco del 20 de noviembre
+Esta guía no incluye precios, ya que cualquier cifra sería una suposición. Las categorías de localidades, las fechas de venta y los posibles límites por persona aparecen en la página de YG y en la plataforma de venta a la que esta remite. Lo que se vende por otros canales queda fuera de esa cadena oficial.
 
-El calendario anunciado tenía un hueco en medio. La estancia en Kaohsiung abarcaba del 19 al 22 de noviembre, pero el viernes 20 no había concierto. Un día libre así suele lanzar a la calle a quienes tienen entradas para la primera y la última noche.
+## El Estadio Nacional de Kaohsiung, el dragón de Zuoying
 
-La mayoría de los atractivos quedan cerca:
+El recinto recuerda a un animal enroscado alrededor de un campo. Lo diseñó Toyo Ito para los Juegos Mundiales de 2009: su cubierta en espiral, de acero y paneles solares, envuelve las gradas formando una larga herradura abierta por un extremo. En la ciudad todavía se le conoce como Estadio Principal de los Juegos Mundiales (世運主場館).
 
-- **Estanque del Loto (Lotus Pond)**: a poca distancia de Zuoying, con los puentes en zigzag de las Pagodas del Dragón y el Tigre
-- **Pier-2 Art Center**: antiguos almacenes junto al puerto convertidos en galerías, cerca de la estación Yanchengpu (O2) de la Línea Naranja
-- **Isla de Cijin**: a un breve trayecto en transbordador desde Gushan, con marisco y una playa de arena negra
-- **Mercado nocturno de Liuhe**: junto a la estación Formosa Boulevard (R10/O5), donde se cruzan las líneas Roja y Naranja
+Cuando se inauguró, el techo solar acaparó los titulares. Sus paneles se concibieron para abastecer el estadio los días de evento y verter energía a la red de la ciudad el resto del tiempo. Como el extremo abierto de la herradura da a una amplia explanada y al parque que la rodea, al público se accede a cielo abierto y no por un vestíbulo cerrado.
 
-Noviembre pertenece a la estación seca de Kaohsiung. Los días suelen ser cálidos y las noches templadas, un clima propicio para un estadio abierto por los lados y para una jornada a pie.
+No se trata de un recinto cubierto, sino de un estadio al aire libre. Escenario, sonido y público quedan bajo el cielo nocturno, algo que conviene tener presente para el siguiente apartado.
 
-## Cómo llegar a Zuoying
+## Una noche de febrero bajo un techo abierto
 
-El acceso es sencillo, porque el estadio está en la Línea Roja. La parada más cercana es la estación World Games/National Sun Yat-sen University (R17); desde sus salidas, el estadio queda a un paseo corto. La señalización en chino e inglés indica el camino.
+A finales de febrero Kaohsiung se encuentra en plena estación seca. En esta época, el sur de Taiwán es claramente más templado y soleado que Taipéi, y llueve mucho menos que en los meses de verano. Durante el día suele hacer calor suficiente para ir en camiseta.
 
-- **Desde el Aeropuerto Internacional de Kaohsiung:** el aeropuerto tiene su propia estación de la Línea Roja (R4). Los trenes suben hacia el norte hasta R17 sin transbordos y tardan bastante menos de una hora.
-- **Desde Taipéi o Taichung:** el tren de alta velocidad de Taiwán termina en la estación de Zuoying, conectada con la estación de metro Zuoying (R16), una parada al sur del estadio. Según el tren, el trayecto entre Taipéi y Zuoying dura unas 1.5–2 horas.
-- **Desde el centro de Kaohsiung:** cualquier tren de la Línea Roja en dirección norte llega directamente a R17 desde la estación principal de Kaohsiung (Kaohsiung Main Station) o desde Formosa Boulevard.
+Al anochecer, sin embargo, refresca, y un estadio abierto no retiene el calor. Los asistentes suelen llevar una prenda ligera para cuando se pone el sol, sobre todo en los anfiteatros superiores, donde entra la brisa por el extremo abierto. Las localidades situadas bajo el voladizo del techo quedan algo resguardadas; las de pista y las primeras filas inferiores, en absoluto.
 
-También es posible moverse en taxi o con vehículos de alquiler con conductor por aplicación. Sin embargo, en las noches de estadio las calles de los alrededores se saturan, por lo que la mayoría del público de los grandes eventos prefiere el tren.
+Lo relativo a bolsos y objetos permitidos depende de las normas que fija la organización para el concierto, y estas figuran en las páginas de venta de entradas, no solo en las del estadio.
 
-## Asientos, visibilidad y el rastro de las entradas
+## Cómo llegar a la estación World Games
 
-Las entradas para las fechas de Kaohsiung se vendieron a través de los canales oficiales de la gira. Las compradas en plataformas de reventa de terceros quedan fuera de ese sistema, y es ahí donde el público suele salir perdiendo.
+En tren se llega con facilidad. La estación World Games (世運站, R17), de la Línea Roja del MRT de Kaohsiung, está a un corto paseo del recinto. Las noches de concierto, el trayecto desde el andén hasta los accesos se convierte en un largo y lento río de seguidores.
 
-Los conciertos en este estadio suelen seguir la misma disposición. Frente al escenario, el campo se cubre de asientos o zonas de pie, y las gradas fijas lo rodean. Gracias a la fuerte inclinación, desde las filas altas se domina todo el escenario en lugar de un mar de cabezas. Los asientos laterales próximos al escenario ofrecen una vista más cercana, aunque en ángulo.
+Desde Taipéi, el tren de alta velocidad (High Speed Rail) llega hasta la estación de Zuoying, que comparte intercambiador con la parada Xinzuoying de la Línea Roja del MRT. Desde allí quedan unas pocas paradas hacia el norte hasta World Games. El Aeropuerto Internacional de Kaohsiung se encuentra en el extremo sur de esa misma Línea Roja, así que quien llega en avión puede ir directo sin hacer transbordo.
 
-Parte del graderío está a cielo abierto. El público suele llevar un chubasquero ligero, ya que los paraguas tapan la vista a quienes están detrás.
+- **MRT:** estación World Games (R17), Línea Roja
+- **Tren de alta velocidad:** hasta Zuoying y, desde allí, Línea Roja en dirección norte
+- **Aeropuerto:** estación del Aeropuerto Internacional de Kaohsiung, Línea Roja en dirección norte
 
-## Salir entre cuarenta mil coronas
+Tras el bis, la estación se convierte en un embudo. Muchos asistentes caminan hasta una parada más tranquila o dejan pasar la primera avalancha en alguna tienda de conveniencia cercana.
 
-Lo más difícil de una noche de estadio llega después del bis. Kaohsiung gestiona un estadio lleno como Taiwán gestiona casi todas las multitudes: con filas ordenadas. Provisto de bastones luminosos y megáfonos, el personal suele contener las colas en los accesos de R17 y dejar bajar al andén por tandas.
+## Coronas en las gradas: así lo viven los fans
 
-Algunas costumbres locales hacen la noche más llevadera:
+Los seguidores de BIGBANG se llaman VIP, y su bastón luminoso es la corona amarilla. En un estadio de estas dimensiones, miles de ellas encendidas a la vez constituyen la gran imagen de la noche. Quienes viajan sin la suya suelen comprarla en los puestos oficiales de mercancía situados fuera, donde las colas para los conciertos en estadios acostumbran a formarse muchas horas antes de la apertura de puertas.
 
-- **Tarjetas recargables.** Tanto EasyCard como iPASS sirven en el metro de Kaohsiung y en las tiendas de conveniencia. Basta con acercarlas al lector para ahorrarse la cola ante las máquinas expendedoras.
-- **Caminar una parada.** En lugar de sumarse a la cola de R17, algunos fans se dirigen al sur, hasta Zuoying (R16). Es también la parada de los últimos trenes de alta velocidad.
-- **Varitas luminosas y bebidas en el tren.** En las estaciones y los trenes del metro de Kaohsiung está prohibido comer y beber. El personal hace cumplir la norma, así que las bebidas se terminan antes de los tornos.
-- **Sin propinas.** En Taiwán no se acostumbra dejar propina, ni en los taxis, ni en los puestos de comida, ni en la mayoría de los restaurantes.
+Junto a los accesos también verá a seguidores que reparten pequeños obsequios gratuitos, como fotocartas, pegatinas o pancartas con lemas. Esta costumbre del K-pop está abierta a todo el mundo, y basta con dar las gracias con cortesía. Abundan las pancartas caseras con el título o un verso de alguna canción, que el público levanta al unísono en momentos concretos del tema.
 
-Antes de los conciertos de K-pop, voluntarios y clubes de fans suelen repartir regalos junto a los accesos, como pegatinas, pancartas o tarjetas con lemas. Lo habitual es responder con un breve agradecimiento (*xièxie*).
+Para pagar y moverse por la ciudad:
 
-## Dónde duerme y come el público
+- **Tarjetas de transporte:** tanto la iPASS (一卡通), propia de Kaohsiung, como la EasyCard sirven en el MRT y en las tiendas de conveniencia.
+- **Tiendas de conveniencia:** junto a la mayoría de las salidas del MRT hay algún 7-Eleven o FamilyMart con agua, tentempiés y cargadores para el móvil.
+- **Idioma:** se habla sobre todo mandarín, aunque la mayor parte de la señalización para el público aparece también en inglés.
 
-Zuoying es la base más práctica. Los hoteles cercanos a la estación de alta velocidad quedan a una parada del estadio y a un solo tren de Taipéi, algo muy conveniente para quien aterriza en el norte. Para cenar tarde están Shinkong Mitsukoshi y los patios de comidas de la propia estación.
+Antes del concierto, los seguidores suelen aprenderse los cánticos coreanos de los éxitos más antiguos. Temas como "Haru Haru" y "Fantastic Baby" los corea el estadio entero a pleno pulmón, sea cual sea el momento del repertorio en que suenen.
 
-Quien busca más ambiente se aloja más cerca de Formosa Boulevard o de Central Park. Allí las calles son más animadas, abundan los restaurantes y la Línea Roja lleva directamente hacia el norte. El gran mercado local de esa línea es el mercado nocturno de Ruifeng, cerca de la estación Kaohsiung Arena (R14). En su apretada cuadrícula de callejones, los puestos venden calamar a la parrilla, tortilla de ostras y té de burbujas.
+## Zuoying antes y después del concierto
 
-En toda la ciudad hay tiendas de conveniencia en casi cada esquina. Antes de entrar, la mayoría de la gente compra agua, cargadores de móvil y algo para picar en algún 7-Eleven o FamilyMart cercano al estadio.
+El estadio se levanta en el distrito de Zuoying, el antiguo barrio militar y de templos del norte de la ciudad. A poca distancia hacia el sur se encuentra el Estanque del Loto (Lotus Pond), donde las Pagodas del Dragón y el Tigre se alzan al final de un puente en zigzag. Según la costumbre local, entrar por la boca del dragón y salir por la del tigre trae buena suerte.
+
+Muchos de los seguidores que viajan se alojan cerca de la estación de alta velocidad de Zuoying o en torno a Sanduo y Central Park, en la Línea Roja. Desde esas zonas, el estadio queda a pocas paradas y los mercados nocturnos de la ciudad, muy a mano. Para cenar tarde después del concierto, el lugar habitual es el mercado nocturno de Ruifeng, cerca de la estación Kaohsiung Arena.
+
+Al tratarse de dos noches seguidas, son muchos los que aprovechan el día intermedio para visitar el Pier-2 Art Center o tomar el ferri a la isla de Cijin. Ambos están en el frente marítimo occidental de la ciudad, bien lejos de las multitudes del estadio.

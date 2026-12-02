@@ -1,56 +1,58 @@
 ---
 lang: es
 slug: tashkent-tft-expo-tashkent-fashion-and-textile-fair
-srcHash: '78e4ee62a83d'
-title: 'TFT Expo (Tashkent Fashion and Textile Fair): fechas, entradas y recinto (Taskent)'
-description: La edición de TFT Expo (Tashkent Fashion and Textile Fair) corresponde a enero de 2027, en el Central Asian Expocenter (CAEx) de Taskent, Uzbekistán.
-quickAnswer: La edición de TFT Expo (Tashkent Fashion and Textile Fair) corresponde a enero de 2027 y su sede es el Central Asian Expocenter (CAEx) de Taskent, en Uzbekistán. Se trata de una feria comercial internacional dedicada al sector de la moda y el textil. En su web oficial, el organizador publica las fechas exactas y el registro de visitantes. Para llegar al recinto, la mayoría de los asistentes pide un taxi por aplicación.
+srcHash: '1eb88cc311ba'
+title: 'TFT Expo (Tashkent Fashion and Textile Fair): fechas, entradas y sede (Taskent)'
+description: Las fechas de la TFT Expo (Tashkent Fashion and Textile Fair) son del 25 al 27 de enero de 2027, con sede en el Central Asian Expocenter (CAEx), 1 Milliy Bog Street, Tashkent.
+quickAnswer: Las fechas de la TFT Expo (Tashkent Fashion and Textile Fair) son del 25 al 27 de enero de 2027, y su sede es el Central Asian Expocenter (CAEx), en 1 Milliy Bog Street, Tashkent. En tftexpo.com, el organizador publica las fechas, las entradas y el registro de visitantes. La mayoría de los visitantes profesionales recorren los pabellones durante una o dos jornadas completas y llegan al recinto en taxi solicitado por aplicación.
 faq:
-  - q: ¿Cuándo y dónde es TFT Expo 2027?
-    a: La edición de TFT Expo (Tashkent Fashion and Textile Fair) corresponde a enero de 2027, en el Central Asian Expocenter (CAEx) de Taskent, Uzbekistán. Las fechas exactas figuran en la web oficial del organizador.
-  - q: ¿A quién va dirigida TFT Expo?
-    a: 'Es una feria comercial internacional pensada para profesionales de la moda y el textil: compradores, agentes de abastecimiento, fabricantes, proveedores de tejidos e hilados y fabricantes de maquinaria. No es un desfile de moda abierto al público, sino un encuentro de negocios.'
-  - q: ¿Cómo se llega al Central Asian Expocenter?
-    a: Desde el hotel o desde el Aeropuerto Internacional de Taskent, la mayoría de los asistentes recurre a Yandex Go, la principal aplicación de transporte de la ciudad. Para moverse por Taskent entre una jornada y otra de la feria, el metro resulta muy práctico.
-  - q: ¿Cuánto tiempo suelen pasar los visitantes en la feria?
-    a: 'Los compradores que acuden con un encargo concreto de abastecimiento suelen dedicarle dos días: el primero para recorrer todos los pabellones y el segundo para volver a los estands preseleccionados. Para hacerse una idea general, basta con una sola jornada.'
-  - q: ¿Qué tiempo hace en Taskent en enero?
-    a: Enero es el mes más frío del año. Durante el día las temperaturas rondan los cero grados, por la noche bajan aún más y de vez en cuando cae alguna nevada ligera. Los asistentes suelen llevar un abrigo grueso para los ratos de espera a la intemperie mientras llega el taxi.
+  - q: ¿Cuándo y dónde es la TFT Expo 2027?
+    a: Las fechas de la TFT Expo (Tashkent Fashion and Textile Fair) son del 25 al 27 de enero de 2027. Su sede es el Central Asian Expocenter (CAEx), en 1 Milliy Bog Street, Tashkent, Uzbekistán.
+  - q: ¿Dónde se publican las entradas y el registro de visitantes?
+    a: En su web oficial, tftexpo.com, el organizador publica los enlaces de entradas y de registro, junto con la información para expositores.
+  - q: ¿Cómo se suele llegar al CAEx?
+    a: La mayoría de los asistentes recurre a Yandex Go, una aplicación de transporte con conductor que muestra la tarifa antes del trayecto y admite pago con tarjeta o en efectivo. El metro de Taskent resulta práctico para moverse por el centro, aunque lo habitual es cubrir el último tramo hasta el recinto en taxi.
+  - q: ¿Cuánto tiempo suelen dedicar los visitantes a la feria?
+    a: Para recorrer los pabellones basta con una jornada completa. Quienes acuden con un propósito serio de compra suelen dedicarle dos de los tres días, lo que les permite volver a los expositores preseleccionados.
+  - q: ¿Qué tiempo hace en Taskent a finales de enero?
+    a: Hace frío. Durante el día, las temperaturas suelen rondar los cero grados y puede nevar. Como los pabellones tienen calefacción, los asistentes acostumbran a vestirse por capas para poder quitarse ropa en el interior.
 ---
 
-## Una feria de negocios con raíces de algodón
+## Tres días de enero entre tejidos y contratos
 
-Aquí no se viene a comprar ropa, sino a cerrar tratos. En enero de 2027, TFT Expo reúne a empresas de la moda y el textil en el Central Asian Expocenter (CAEx) de Taskent, y en sus pabellones lo que circula son tarjetas de visita y libros de pedidos.
+Las fechas de la edición de 2027 son del 25 al 27 de enero. Ante todo, la TFT Expo (Tashkent Fashion & Textile Expo) es una feria profesional. Los pasillos están flanqueados por estands, y entre ellos circulan compradores, agentes de aprovisionamiento y fabricantes con muestrarios de tejidos y tarjetas de visita en la mano.
 
-La elección de la sede tiene su lógica. Uzbekistán figura entre los mayores productores de algodón del mundo y, durante décadas, el país ha pasado de exportar la fibra en bruto a hilarla, tejerla y confeccionarla en su propio territorio. Una feria en Taskent sitúa al visitante directamente ante esa cadena de suministro, desde el hilo y el tejido hasta la prenda terminada, sin olvidar la maquinaria que interviene en cada fase.
+El escenario no podría ser más apropiado. Uzbekistán figura entre los grandes productores de algodón del mundo y, en las dos últimas décadas, ha pasado de exportar la fibra en bruto a hilarla, tejerla y confeccionarla dentro del país. Una feria en Taskent (Tashkent) sitúa al visitante muy cerca de esa cadena de suministro.
 
-## Cómo llegar al Central Asian Expocenter
+En tftexpo.com, el organizador publica las fechas, la información para expositores y los enlaces de entradas o registro. Allí figuran también las listas de expositores y el programa de charlas o desfiles, si lo hay.
 
-La mayoría de los visitantes aterriza en el Aeropuerto Internacional de Taskent, a poca distancia en coche del centro de la ciudad. Desde allí lo habitual es pedir un taxi por aplicación:
+## El Central Asian Expocenter por dentro
 
-- **Yandex Go** es la aplicación de transporte más extendida en Taskent; antes de confirmar el viaje, muestra la tarifa.
-- **El metro de Taskent** es barato y célebre por sus estaciones de la época soviética, ricamente decoradas. Resulta ideal para hacer turismo entre una jornada y otra de la feria.
-- **Algunos hoteles** ofrecen lanzaderas durante las ferias comerciales; los expositores suelen consultarlo directamente con su alojamiento.
+La sede de la feria es el Central Asian Expocenter, conocido como CAEx, en 1 Milliy Bog Street. Se trata de un recinto ferial internacional construido para tal fin, cuyos amplios pabellones carecen de columnas: un espacio idóneo para estands que exhiben rollos de tela, prendas terminadas y maquinaria de producción.
 
-Los ciudadanos de muchos países pueden entrar en Uzbekistán sin visado para estancias cortas. Las condiciones varían según el pasaporte y aparecen detalladas en el portal oficial de visados electrónicos.
+Los pabellones cuentan con calefacción, pero a finales de enero Taskent es una ciudad fría. Las temperaturas diurnas suelen rondar los cero grados y puede nevar, así que el breve paseo desde el punto donde deja el taxi hasta la entrada resulta gélido.
 
-## Cómo moverse por los pabellones de TFT Expo
+- **Dirección:** 1 Milliy Bog Street, Tashkent
+- **Web oficial:** tftexpo.com
+- **Estancia habitual:** una jornada completa para recorrer los pabellones; dos si se viene a comprar en serio
 
-Las ferias comerciales de la ciudad siguen una dinámica fácil de reconocer. Las acreditaciones se obtienen mediante el registro de visitantes, que el organizador gestiona en su web oficial. Los compradores con intereses serios suelen inscribirse con antelación para no hacer cola en el mostrador el primer día.
+## Cómo cruzar Taskent hasta el CAEx
 
-Así se hacen realmente los negocios:
+La mayoría de los asistentes llega al recinto con Yandex Go, la aplicación de transporte con conductor que domina el mercado en Taskent. La tarifa aparece en la aplicación antes de iniciar el trayecto, y se puede pagar con tarjeta o en efectivo. Así se evita el regateo propio de los taxis que se paran en la calle.
 
-- **Telegram** es la principal aplicación de mensajería profesional en Uzbekistán. Los expositores dan por hecho que, además de las tarjetas de visita, se intercambiarán los contactos de Telegram.
-- **El ruso** predomina en el comercio, aunque también se usan el uzbeko y el inglés. En muchos estands hay alguien que habla inglés, pero para negociar precios en detalle los compradores suelen contratar a un intérprete de feria.
-- **Las muestras y los muestrarios de tejido** son la razón de ser de un estand textil. Por eso los visitantes suelen llevar una bolsa o un maletín pequeño para guardarlos.
-- **Primero, el té.** La hospitalidad ocupa un lugar central en los negocios uzbekos, de modo que la visita a un estand puede empezar con una taza de té verde antes de hablar de especificaciones.
+El metro de Taskent es barato y célebre por sus estaciones decoradas de la época soviética; entre una jornada de feria y otra, resulta muy útil para moverse por el centro. Para el último tramo hasta el recinto ferial, los visitantes suelen cambiar al taxi.
 
-Los compradores que acuden con un encargo concreto de abastecimiento suelen dedicar dos días a la feria: el primero para recorrer todos los pabellones y el segundo para volver a los estands preseleccionados.
+Los ciudadanos de muchos países pueden entrar en Uzbekistán sin visado o con un visado electrónico. Las condiciones varían según el pasaporte y están detalladas en el portal oficial de visados electrónicos del Gobierno. El Aeropuerto Internacional de Taskent queda a poca distancia en coche del centro de la ciudad.
 
-## Taskent en enero, más allá de la feria
+## Cómo sacar partido a los pabellones
 
-Enero es el mes más frío en Taskent. Durante el día las temperaturas rondan los cero grados, por la noche descienden por debajo y no es raro que caiga alguna nevada ligera. En lugar de confiar únicamente en la calefacción de los interiores, los asistentes suelen llevar un buen abrigo para la cola de los taxis.
+En los estands se negocia en ruso y en uzbeko, aunque el inglés es habitual entre los expositores orientados a la exportación. Los compradores con experiencia llevan tarjetas de visita impresas y cuentan con un contacto o intérprete que hable ruso. Para cuestiones técnicas, como el gramaje del tejido o los pedidos mínimos, las aplicaciones de traducción cubren las lagunas.
 
-Las tardes y noches son para descubrir la ciudad. Bajo su gran cúpula azul, el **bazar Chorsu** vende frutos secos, fruta deshidratada y pan recién hecho durante todo el año. En el complejo **Khast Imam** se conserva el Corán de Uthmán, uno de los ejemplares más antiguos que han llegado hasta nuestros días. El plov, el plato uzbeko de arroz con cordero, se come tradicionalmente a mediodía; por eso los visitantes que lo buscan por la noche a menudo se encuentran con que ya se ha acabado.
+Algunas costumbres facilitan la jornada:
 
-Quienes vienen por la moda también suelen interesarse por el **atlas** y el **adras**, las sedas ikat de Margilán que se venden en los bazares y tiendas de Taskent. Estos tejidos revelan las raíces artesanales del comercio moderno que llena los pabellones de la feria.
+- **Saludos:** entre hombres, lo normal es estrecharse la mano, a menudo llevándose la mano derecha al corazón. Con las mujeres, conviene dejar que sea la otra persona quien marque la pauta.
+- **Té:** que en un estand le ofrezcan té verde es una muestra corriente de hospitalidad. Aceptar una taza abre la conversación.
+- **Dinero:** la moneda es el som uzbeko (so'm). Las tarjetas locales funcionan con las redes Uzcard y Humo, mientras que las Visa y Mastercard extranjeras se aceptan en hoteles y establecimientos grandes. Llevar algo de efectivo resulta práctico para los puestos de comida y los mercados.
+- **Muestras:** es frecuente que los expositores entreguen muestras de tejido, por lo que los visitantes suelen traer una bolsa resistente para llevárselas.
+
+Las veladas son para el plov. La mayoría de los visitantes acude al Centro de Plov de Asia Central (Central Asian Plov Centre), junto a la torre de televisión, donde el arroz se cocina en enormes kazanes. Aquí es un plato de mediodía y a menudo se agota a media tarde. Bajo su cúpula turquesa, el bazar Chorsu vende algodón en bruto, bordados suzani y sedas ikat. Ambos lugares reflejan la tradición textil de la que nace la feria.

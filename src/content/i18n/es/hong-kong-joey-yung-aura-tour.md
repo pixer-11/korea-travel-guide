@@ -1,78 +1,86 @@
 ---
 lang: es
 slug: hong-kong-joey-yung-aura-tour
-srcHash: 'ee4ca6e15d54'
+srcHash: '0002f9098cd8'
 title: 'Joey Yung - AURA TOUR: fechas, entradas y recinto (Hong Kong)'
-description: 'Las fechas de AURA TOUR de Joey Yung en Hong Kong son el 16 y el 17 de enero de 2027: dos noches en su ciudad natal con una de las voces más conocidas del cantopop.'
-quickAnswer: 'Las fechas de AURA TOUR de Joey Yung en Hong Kong son el 16 y el 17 de enero de 2027: dos noches en su ciudad natal con una de las voces más conocidas del cantopop. El recinto, el plano de asientos y la información sobre las entradas suelen llegar a los fans a través del organizador y de su socio de venta de entradas. En Hong Kong, las grandes series de conciertos de pop acostumbran a repartirse entre dos escenarios: el Hong Kong Coliseum, en Hung Hom, y el AsiaWorld-Arena, junto al aeropuerto. La vuelta a casa cambia mucho de uno a otro.'
+description: Las fechas de Joey Yung - AURA TOUR en Hong Kong son el 18, 19, 22, 23 y 24 de enero de 2027, en el Estadio Kai Tak del Parque Deportivo Kai Tak, en Kowloon. Las entradas se venden a través de HK Ticketing.
+quickAnswer: Las fechas de Joey Yung - AURA TOUR en Hong Kong son el 18, 19, 22, 23 y 24 de enero de 2027, en el Estadio Kai Tak (Kai Tak Stadium) del Parque Deportivo Kai Tak (Kai Tak Sports Park), en Kowloon. Las entradas se venden a través de HK Ticketing. Primero se anunciaron tres fechas y después se sumaron otras dos. Así, la serie consta de dos noches entre semana y, a continuación, un fin de semana completo de viernes a domingo. La parada de MTR más cercana es la estación Kai Tak, en la línea Tuen Ma.
 faq:
-  - q: ¿Cuándo es el AURA TOUR de Joey Yung en Hong Kong?
-    a: Las fechas son el sábado 16 y el domingo 17 de enero de 2027. La hora de inicio figura en las entradas, que los fans suelen conseguir a través del socio de venta de entradas del organizador.
-  - q: ¿En qué recinto es?
-    a: El recinto figura en la propia entrada. Los grandes conciertos de pop de Hong Kong suelen tener lugar en el Hong Kong Coliseum, en Hung Hom (estación de Hung Hom, líneas East Rail y Tuen Ma), o en el AsiaWorld-Arena (estación de AsiaWorld-Expo, Airport Express).
-  - q: ¿Cuánto suele durar un concierto de cantopop en Hong Kong?
-    a: Los grandes espectáculos de cantopop suelen superar con holgura las dos horas. Los bises a menudo suman varias canciones, de modo que los fans organizan el regreso a casa contando con que el final será tardío.
-  - q: ¿Cómo vuelve la gente a casa después del concierto?
-    a: Desde el Coliseum, la mayoría regresa a pie a la estación de Hung Hom por la pasarela cubierta. Desde el AsiaWorld-Arena, el público toma el Airport Express hacia la ciudad o se dirige a Tung Chung para subir al MTR. Con la tarjeta Octopus se evitan las colas de las máquinas expendedoras.
-  - q: ¿Qué se puede hacer en los alrededores durante el fin de semana del concierto?
-    a: Desde Hung Hom se puede ir a pie hasta el paseo marítimo de Tsim Sha Tsui y la Avenida de las Estrellas (Avenue of Stars), y desde allí cruzar a Central en el Star Ferry. Tsim Sha Tsui y Mong Kok son zonas muy elegidas por los fans que se quedan las dos noches.
+  - q: ¿Cuándo son los conciertos AURA de Joey Yung en Hong Kong?
+    a: 'Joey Yung ofrece cinco conciertos: el 18, 19, 22, 23 y 24 de enero de 2027. El 18 y el 19 caen en lunes y martes; del 22 al 24 van de viernes a domingo. Las dos últimas fechas se añadieron después de anunciarse las tres primeras.'
+  - q: ¿Dónde es el concierto AURA?
+    a: Los cinco conciertos son en el Estadio Kai Tak, el recinto principal del Parque Deportivo Kai Tak. El parque ocupa los terrenos del antiguo aeropuerto de Kai Tak, en Kowloon, junto a Kowloon City.
+  - q: ¿Cómo se compran las entradas?
+    a: Las entradas se venden a través de HK Ticketing. En su página del evento figuran el plano de asientos, el precio de cada zona y la disponibilidad de cada fecha. Comprar a revendedores no oficiales conlleva un riesgo real de acabar con entradas no válidas.
+  - q: ¿Cuál es la mejor forma de llegar al Estadio Kai Tak?
+    a: Lo más práctico es tomar la línea Tuen Ma del MTR hasta la estación Kai Tak, la parada más próxima. Desde la estación Sung Wong Toi, una parada más allá, el paseo es algo más largo, pero queda a mano de los restaurantes de Kowloon City. La mayoría del público se marcha en tren, porque al terminar el concierto las calles que rodean el estadio se colapsan.
+  - q: ¿Qué conviene llevar a un concierto en enero?
+    a: En enero las noches de Hong Kong son frescas, sobre todo en un estadio al aire libre junto a la bahía. Lleve una chaqueta ligera y, para el MTR, una tarjeta Octopus o una tarjeta bancaria sin contacto. Si trae su propia barra luminosa, se ahorrará las colas de los puestos de productos oficiales.
 ---
 
-## Dos noches de enero ante el público de casa
+## Cinco noches sobre la antigua pista de aterrizaje
 
-Las fechas de AURA en Hong Kong son el sábado 16 y el domingo 17 de enero de 2027. Es un fin de semana doble: una noche pensada para los fans que llegan de fuera y otra para los incondicionales de la propia ciudad.
+Esta vez Joey Yung apuesta a lo grande. Durante casi toda su carrera, el público de Hong Kong la ha visto en escenario central en el Hong Kong Coliseum de Hung Hom, un recinto cubierto célebre por sus gradas empinadísimas. Con los conciertos de AURA da el salto al Estadio Kai Tak (Kai Tak Stadium), el recinto principal del Parque Deportivo Kai Tak (Kai Tak Sports Park). Se trata de un espacio muchísimo mayor, levantado sobre los terrenos que en su día ocuparon el aeropuerto internacional de Hong Kong.
 
-Desde su debut a finales de los años noventa, Joey Yung se ha mantenido en lo más alto del cantopop. Un concierto suyo en Hong Kong es, en el sentido más pleno, una actuación en casa. El público se sabe todas las letras, incluidas las de las baladas que grabó muchos años antes de que existiera el repertorio de AURA.
+Aquel aeropuerto cerró en 1998, y durante años el solar no fue más que una explanada de terreno ganado al mar, llana y a medio urbanizar, entre Kowloon City y la bahía. Hoy se alza allí el estadio, cuya cubierta curva se distingue desde los paseos marítimos y desde los pisos de San Po Kong y To Kwa Wan.
 
-Para el público hongkonés, además, un gran concierto es todo un acontecimiento social. Las pandillas de amigos compran bloques de asientos juntos, los compañeros de oficina llegan directamente de cenar y hay padres que acuden con los hijos a quienes, de pequeños, cantaban sus canciones.
+Que una cantante de cantopop que publica discos desde 1999 llene un estadio cinco noches en su propia ciudad es toda una declaración de intenciones. Entre el público conviven quienes crecieron con sus primeros álbumes y quienes la descubrieron en los últimos años.
 
-## Dónde monta Hong Kong un espectáculo así
+## Un lunes, un martes y luego un fin de semana entero
 
-El recinto figura en la propia entrada. La mayoría de las grandes temporadas de pop de la ciudad se reparten entre dos pabellones, y conviene conocer ambos antes de mirar un plano de asientos.
+El calendario tiene una forma poco habitual. Las fechas de 2027 son:
 
-El **Hong Kong Coliseum**, en Hung Hom, es la casa tradicional del cantopop. Este pabellón de hormigón con forma de pirámide invertida se inauguró en 1983. El escenario ocupa el centro de la pista y las gradas se elevan con fuerte pendiente por los cuatro lados, de modo que incluso desde las filas más altas el artista se siente cerca. A lo largo de su carrera, Joey Yung ha encadenado aquí largas series de conciertos.
+- Lunes 18 de enero
+- Martes 19 de enero
+- Viernes 22 de enero
+- Sábado 23 de enero
+- Domingo 24 de enero
 
-El **AsiaWorld-Arena** forma parte del complejo AsiaWorld-Expo, en la isla de Lantau, junto al Aeropuerto Internacional de Hong Kong. Es un pabellón de pista plana con el escenario en un extremo, más parecido en ambiente a un recinto europeo. Su inconveniente es la distancia: está a una media hora en tren del centro de la ciudad.
+Las tres primeras fechas se anunciaron por separado; el 23 y el 24 se añadieron más tarde. El resultado son dos conciertos entre semana, dos noches de pausa y tres noches seguidas de viernes a domingo.
 
-## Cómo llegar a Hung Hom o al aeropuerto
+Para quien viaja en avión, este reparto importa. A las noches del lunes y el martes acude sobre todo gente que llega directamente de la oficina, desde Kowloon o desde la isla de Hong Kong. El bloque del fin de semana, en cambio, encaja mejor con los visitantes de Macao, Cantón, Taiwán y el Sudeste Asiático, que suelen combinar el concierto con dos o tres días en la ciudad. Con una semana entera en Hong Kong, podría asistir a un concierto de cada bloque.
 
-A Hung Hom se llega fácilmente en tren. Por la estación de Hung Hom pasan las líneas East Rail y Tuen Ma, y desde su vestíbulo unas pasarelas cubiertas conducen directamente hasta las puertas del Coliseum, sin necesidad de cruzar ninguna calle.
+Enero es el corazón del invierno hongkonés, fresco y seco. En un estadio al aire libre a orillas de la bahía, las noches suelen ser bastante frías. Los asiduos a los conciertos llevan una chaqueta ligera o un pañuelo que puedan atarse a la cintura cuando empieza el baile.
 
-Desde Tsim Sha Tsui, el paseo a pie por el frente marítimo dura unos 20 minutos. En la vía de acceso del propio Coliseum hay una parada de taxis, aunque al terminar los bises la cola se alarga mucho.
+## Entradas a través de HK Ticketing
 
-En el caso del AsiaWorld-Arena, la última parada del Airport Express es la estación de AsiaWorld-Expo, justo al lado del pabellón. Quienes vuelven a Kowloon o a Central suelen tomar el Airport Express. Otros prefieren el MTR desde Tung Chung, a un corto trayecto en autobús o en taxi.
+Solo hay un canal de venta. Las entradas de AURA en Hong Kong se venden a través de HK Ticketing, la plataforma que gestiona muchos de los grandes conciertos de la ciudad. En su página del evento figuran el plano de asientos, las categorías de precio y la disponibilidad de cada una de las cinco fechas.
 
-## Paneles de flores y el clamor del bis
+Aquí no se indican precios porque no nos los han facilitado. HK Ticketing los publica por zonas en el plano de asientos. En Hong Kong, las entradas de conciertos suelen ir asociadas a un comprador nominal y a un asiento concreto. La reventa fuera del canal oficial es un riesgo bien conocido, y en los días previos a un gran concierto el público local tiende a mantenerse alejado de los vendedores no oficiales.
 
-Algunas costumbres de los conciertos hongkoneses resultan curiosas vistas desde fuera, pero aquí forman parte de la velada.
+## Cómo llegar al Estadio Kai Tak en MTR
 
-- **Paneles de flores (花牌, fa paai):** los clubes de fans y otros admiradores encargan grandes composiciones florales para la entrada del recinto, con mensajes impresos dedicados a la cantante. Los fans se fotografían con ellas antes de entrar.
-- **Barras de luz:** muchos asistentes llevan barras luminosas oficiales o de su club de fans. Durante las baladas, sectores enteros se iluminan de un mismo color.
-- **La petición del bis:** cuando termina el repertorio principal, todo el pabellón reclama el bis con un grito acompasado. En los conciertos de Hong Kong, los bises suelen alargarse con varias canciones.
-- **Coros en cantonés:** el público se adueña de los estribillos, así que aprenderse las frases más pegadizas de sus éxitos antiguos tiene recompensa.
+La mayor parte del público llega en MTR. La estación más cercana al parque deportivo es Kai Tak, en la línea Tuen Ma. Desde Sung Wong Toi, la siguiente estación de la misma línea, se llega por el lado de Kowloon City con un paseo algo más largo.
 
-## Hung Hom en noche de concierto
+La línea Tuen Ma enlaza con otras líneas en varios intercambiadores:
 
-Así funciona en la práctica, desde la estación hasta la butaca:
+- **Desde Tsim Sha Tsui o Central:** haga transbordo en East Tsim Sha Tsui o en Hung Hom.
+- **Desde los Nuevos Territorios:** la línea llega directamente desde Tai Wai y Tuen Mun.
+- **Desde Diamond Hill:** esta estación, a pocas paradas, es intercambiador entre las líneas Tuen Ma y Kwun Tong.
 
-- **Pagar con Octopus.** Esta tarjeta recargable sirve para el MTR, para la mayoría de las tiendas de conveniencia y para muchos puestos de comida cercanos a ambos recintos. Los vecinos rara vez sacan efectivo para compras pequeñas.
-- **Cenar antes en la zona.** El público del Coliseum suele cenar en los centros comerciales que rodean la estación de Hung Hom o en Whampoa, ya que dentro del pabellón la oferta de comida es escasa.
-- **Fijarse en la puerta indicada.** Los accesos del Coliseum se agrupan por sectores alrededor del edificio. Los fans recorren el vestíbulo exterior hasta la puerta que figura en su entrada, no hasta la más cercana.
-- **Cámaras y móviles:** las normas del recinto sobre grabaciones figuran en la entrada y están expuestas en las puertas. Los acomodadores de Hong Kong las hacen cumplir.
-- **La salida:** al terminar, la mayoría vuelve directamente a pie a la estación de Hung Hom. Quienes no tienen prisa suelen esperar a que pase la avalancha en alguna cafetería cercana o caminan hasta Tsim Sha Tsui junto al puerto.
+Los taxis y los vehículos con conductor de aplicaciones también dan servicio a la zona. Sin embargo, al acabar el concierto las calles que rodean un estadio lleno se colapsan enseguida, así que el tren suele ser más rápido.
 
-Dos expresiones útiles en cantonés: *hoi chong* (開場) indica que empieza el espectáculo, y *chut hau* (出口) significa salida.
+## Dentro del estadio: lo que cambia un concierto de este tamaño
 
-## Entradas y asientos
+La gran diferencia con el Coliseum es la distancia. En Hung Hom, incluso desde las últimas filas el escenario se siente cerca. En un estadio, las gradas superiores dependen de las pantallas gigantes, y la visibilidad varía según el extremo del plano en que se encuentre su sector. Quienes quieren verle bien la cara suelen escoger las gradas inferiores o los asientos próximos al escenario. Quienes prefieren abarcar todo el espectáculo de luces se decantan a menudo por los sectores altos.
 
-Los fans suelen comprar a través del socio oficial de venta de entradas del organizador. Para los conciertos del Coliseum, un recinto de gestión pública, la venta se hace tradicionalmente por URBTIX, mientras que otros pabellones trabajan con sus propios socios.
+No nos han facilitado la escenografía, el repertorio ni los invitados de AURA, de modo que esta guía no especula sobre ellos. Con lo que sí puede contar es con la magnitud del público: decenas de miles de personas cantando en cantonés y un mar de barras luminosas con los colores de la gira extendiéndose por las gradas.
 
-En el Coliseum, las filas altas de los laterales largos ofrecen la vista más nítida de la coreografía y la iluminación. Los asientos de pista quedan cerca del escenario, pero desde ellos no se aprecian los dibujos que forman las luces. Los precios por zona los fija el socio de venta de entradas y no se recogen aquí.
+## La salida después del bis
 
-La reventa es un asunto delicado en Hong Kong. Las entradas de las grandes figuras del cantopop se revenden de forma masiva, y los fans se advierten unos a otros de las entradas electrónicas falsas. Los asiduos a los conciertos lo evitan comprando únicamente por el canal oficial.
+El final merece tanta planificación como el principio. El público de Hong Kong sigue pidiendo bises mucho después de que el repertorio principal parezca haber terminado, y muchos se quedan hasta la última canción. Cuando se encienden las luces, todo el estadio se vacía en dirección a las mismas pocas entradas del MTR.
 
-## La ciudad en enero
+Esto es lo que suelen hacer los asistentes más experimentados:
 
-Mediados de enero es la época más fresca y seca del año en Hong Kong, con noches que a menudo rondan los quince grados centígrados. Como el aire acondicionado de los pabellones va muy fuerte, los hongkoneses llevan una chaqueta fácil de quitar.
+- **Llevar una tarjeta Octopus** o pagar con tarjeta bancaria sin contacto en los torniquetes del MTR, para no tener que hacer cola en las máquinas de billetes.
+- **Seguir las indicaciones del personal de seguridad.** Los auxiliares reparten a la multitud entre las distintas entradas de la estación, y las colas avanzan por oleadas.
+- **Caminar hasta Sung Wong Toi o adentrarse en Kowloon City** para cenar mientras se disuelve la primera avalancha de gente.
+- **Traer su propia barra luminosa.** Las colas de los puestos de productos oficiales a las puertas del estadio suelen ser largas, y muchos aficionados compran antes del día del concierto, en cuanto se abre la venta.
 
-El fin de semana da para más. La Avenida de las Estrellas (Avenue of Stars) y el paseo marítimo de Tsim Sha Tsui quedan a un corto paseo de Hung Hom, y desde Tsim Sha Tsui el Star Ferry cruza hasta Central. Quienes vienen para las dos noches suelen alojarse en Tsim Sha Tsui, Hung Hom o Mong Kok, barrios con líneas de tren que conectan directamente con cualquiera de los dos recintos.
+El cantonés es el idioma de la noche. Corear los estribillos a pleno pulmón es de lo más normal, igual que grabar alguna que otra canción. Lo que sí molestará a quienes tenga detrás es pasarse el concierto entero con el móvil en alto.
+
+## Comer en Kowloon City antes y después
+
+Kowloon City queda justo al lado del parque deportivo. Desde hace tiempo es famoso por su gran concentración de restaurantes y tiendas de alimentación tailandeses, herencia de la comunidad tailandesa que se asentó en el barrio hace décadas. En torno a South Wall Road y Nga Tsin Wai Road, diminutas cocinas a pie de calle sirven fideos de barca, curry verde y brochetas de cerdo a la parrilla.
+
+Entre comida y comida, el parque de la Ciudad Amurallada de Kowloon (Kowloon Walled City Park) queda a un corto paseo de la estación Sung Wong Toi. Este jardín paisajístico ocupa el lugar donde se alzaba la tristemente célebre Ciudad Amurallada, demolida en la década de 1990, y aún conserva algunos de los cimientos originales y el antiguo edificio del yamen. Si a la visita se suma una cena sin prisas, la noche de concierto se convierte en una auténtica media jornada en este rincón de Kowloon.

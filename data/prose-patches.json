@@ -275,17 +275,6 @@
  "abu-dhabi-khalifa-park": {
   "steps": [
    {
-    "from": "ad3d41299134",
-    "to": "bbbf20d2e46b",
-    "at": "2026-10-17T20:56:29.531Z",
-    "removed": [
-     "Measured foot-traffic shows the calmest stretch on weekdays is 10pm to 11pm, right near closing. On weekends, the quieter window falls in the first hour after opening, before the afternoon crowds arrive. If you're weekend-only, that early slot is your best bet for space to yourself."
-    ],
-    "added": [
-     "Measured foot-traffic shows the calmest stretch on weekdays is 10pm to 11pm, right near closing. On weekends, the quieter window falls in the first hour after opening, before the evening crowds arrive. If you're weekend-only, that early slot is your best bet for space to yourself."
-    ]
-   },
-   {
     "from": "bbbf20d2e46b",
     "to": "36ba50e42261",
     "at": "2026-10-31T21:52:17.814Z",
@@ -313,19 +302,6 @@
  },
  "abu-dhabi-lewis-capaldi-and-zara-larsson-abu-dhabi-gp-after-race-concert": {
   "steps": [
-   {
-    "from": "b80631aca44e",
-    "to": "16d987e2dcc3",
-    "at": "2026-10-17T20:56:47.496Z",
-    "removed": [
-     "- \"Someone You Loved\"\n- \"Survive\", the single that marked his return after a long break from touring",
-     "Etihad Park is Yas Island's open-air concert ground, known as du Arena until it was renamed in 2019. It is a large outdoor space next to Yas Marina Circuit. That location is why it hosts the Grand Prix concerts every year. The circuit's floodlights and the W Abu Dhabi Yas Island hotel, built over the track, are visible from the surrounding roads."
-    ],
-    "added": [
-     "- \"Someone You Loved\"\n- \"Survive\"",
-     "Etihad Park is Yas Island's open-air concert ground, known as du Arena until it was renamed in 2019. It is a large outdoor space next to Yas Marina Circuit. That location is why it hosts the Grand Prix concerts every year. The circuit's floodlights and the W Abu Dhabi – Yas Island hotel, built over the track, are visible from the surrounding roads."
-    ]
-   },
    {
     "from": "16d987e2dcc3",
     "to": "5d44a5b7e867",
@@ -355,17 +331,6 @@
  },
  "abu-dhabi-louvre-abu-dhabi": {
   "steps": [
-   {
-    "from": "b030f50e86e0",
-    "to": "70800fe0d100",
-    "at": "2026-10-17T20:56:58.949Z",
-    "removed": [
-     "Weekends get busy fast, with crowds building steadily from open until around 7pm. If you want the galleries to yourself, arrive right as the doors open on a Saturday or Sunday."
-    ],
-    "added": [
-     "Weekends get busy fast, with crowds building from the moment the doors open. If you want the galleries to yourself, arrive right as the doors open on a Saturday or Sunday."
-    ]
-   },
    {
     "from": "70800fe0d100",
     "to": "6d7f3420f983",
@@ -510,21 +475,6 @@
      "Ticket tiers, gate times and the bag policy were the organiser's to set. Tickets were sold through OFFLIMITS, and at UAE events the conditions printed on the ticket are what security works from at the door.",
      "The Saturday date set up a natural two-day trip. Since 2022 the UAE weekend has been Saturday and Sunday, so the morning after belonged to most residents too.",
      "For a single free daylight window, the Grand Mosque and the Louvre make a good pair. The marble domes in the morning and the Louvre's latticed roof dome in the afternoon both make more sense after a night of stadium lights than another hour by a pool."
-    ]
-   }
-  ]
- },
- "abu-dhabi-saikindo": {
-  "steps": [
-   {
-    "from": "b344b1a1effd",
-    "to": "ddcd46f3e305",
-    "at": "2026-10-17T20:57:28.759Z",
-    "removed": [
-     "Come later in the evening, when the island quiets down and the bar is doing what it was built to do. Allow two to three hours for dinner and drinks. If you are only stopping in, a single drink and one full side of a record takes about an hour."
-    ],
-    "added": [
-     "Come later in the evening, when the island quiets down and the bar is doing what it was built to do. Allow two to three hours for dinner and drinks. If you are only stopping in, a single drink is enough to get a feel for the room."
     ]
    }
   ]
@@ -988,21 +938,6 @@
      "[QUICK ANSWER] Villa Rufolo sits right on Ravello's Piazza Duomo, a 13th-century Moorish-influenced villa whose terraced gardens frame one of the most photographed sea views on the Amalfi Coast. Set aside 45–60 minutes to wander the towers, cloister and belvedere. Crowds are thinnest from 9am to 11am and again in the evening (from 6pm on weekdays, 7pm on weekends); weekends between noon and 5pm are the busiest stretch, so aim either side of that window.",
      "[FAQ 2] Q: When is the quietest time to visit? A: Both on weekdays and weekends, the calmer hours run from 9am to 11am and again in the evening (6pm to 8pm on weekdays, 7pm to 8pm on weekends); the sharpest crowding hits on weekends between 12pm and 5pm, so book either side of that if you can.",
      "Spring and early summer bring the gardens into full bloom, and the Ravello Festival (roughly June through September) turns the belvedere into a concert stage with orchestras performing against the sea view, worth timing a visit around if you can get tickets. Based on typical visitor patterns, the calmest hours to walk the gardens are between 9am and 11am and in the evening (6pm to 8pm on weekdays, 7pm to 8pm on weekends), while the crush really builds on weekends between noon and 5pm, when day-trippers from Amalfi and Positano arrive en masse."
-    ]
-   }
-  ]
- },
- "amritsar-ramgarhia-bunga": {
-  "steps": [
-   {
-    "from": "4ee554e9dfc3",
-    "to": "db2f61e1a081",
-    "at": "2026-10-17T20:57:46.799Z",
-    "removed": [
-     "The towers stand near Guru Ka Langar in Katra Ahluwalia, on the northern edge of the Golden Temple complex, inside Amritsar Cantt. From the temple's clock tower entrance, walk out past the langar hall and ask for Ramgarhia Bunga; locals in the lane know it even though it carries no big signage. It's a five to seven minute walk from the langar hall, under twenty minutes from the main sanctum if you're coming straight off the parikrama."
-    ],
-    "added": [
-     "The towers stand near Guru Ka Langar in Katra Ahluwalia, on the northern edge of the Golden Temple complex, inside Amritsar Cantt. From the temple's clock tower entrance, walk out past the langar hall and ask for Ramgarhia Bunga; locals in the lane know it even though it carries no big signage. It's a short walk from the langar hall, well within reach if you're coming straight off the parikrama."
     ]
    }
   ]
@@ -1693,17 +1628,6 @@
  "austin-f1-united-states-grand-prix": {
   "steps": [
    {
-    "from": "fb1ec2d9e16e",
-    "to": "9ee30b3f642d",
-    "at": "2026-10-17T20:58:00.650Z",
-    "removed": [
-     "Austin turns the race into a city-wide party. Downtown, Sixth Street and Rainey Street fill with fans in team colours every evening. South Congress Avenue is the place for Texas boots and a view of the Capitol. For a quieter hour, Lady Bird Lake has a shaded trail loop. The Congress Avenue Bridge bat colony flies out at dusk while the bats are still in town each autumn."
-    ],
-    "added": [
-     "Austin turns the race into a city-wide party. Downtown, Sixth Street and Rainey Street fill with fans in team colours every evening. South Congress Avenue is the place for Texas boots and a view of the Capitol. For a quieter hour, Lady Bird Lake has a shaded trail loop. The Congress Avenue Bridge bat colony flies out at dusk, and in October the bats are still around to see before they head south for winter."
-    ]
-   },
-   {
     "from": "9ee30b3f642d",
     "to": "549064167f23",
     "at": "2026-10-31T21:54:19.458Z",
@@ -1826,49 +1750,8 @@
    }
   ]
  },
- "avignon-musee-calvet": {
-  "steps": [
-   {
-    "from": "af87c74b8ed6",
-    "to": "c73bbe31dd0a",
-    "at": "2026-10-17T20:58:11.758Z",
-    "removed": [
-     "Ticketing is straightforward: buy at the desk just inside the entrance, no advance booking required for ordinary visits. Check current admission prices before you go, since these do shift year to year, but expect a modest fee well below what the Palais des Papes charges."
-    ],
-    "added": [
-     "Ticketing is straightforward: buy at the desk just inside the entrance, no advance booking required for ordinary visits. Check current admission prices before you go, since these do shift year to year."
-    ]
-   }
-  ]
- },
- "avignon-place-du-palais": {
-  "steps": [
-   {
-    "from": "def17664020e",
-    "to": "7c3eff137f5d",
-    "at": "2026-10-17T20:58:29.087Z",
-    "removed": [
-     "Early morning, before the ticket booths open, the square belongs mostly to locals cutting through on their way to work. After dinner is the other sweet spot: the palace gets floodlit at night, the stone glows amber, and the cafés along the square's edge fill with a slower, evening crowd."
-    ],
-    "added": [
-     "Early morning, before the tour groups arrive, the square is at its quietest, just a handful of early risers crossing the stone underfoot. After dinner is the other sweet spot: the palace gets floodlit at night, the stone glows amber, and the cafés along the square's edge fill with a slower, evening crowd."
-    ]
-   }
-  ]
- },
  "avignon-the-bridge-of-avignon": {
   "steps": [
-   {
-    "from": "59117443bccc",
-    "to": "79ac048b8155",
-    "at": "2026-10-17T20:58:41.605Z",
-    "removed": [
-     "It mattered because Avignon mattered. Once the Rhône crossing was in place, the city became the key link between Provence and the Comtat Venaissin, and later the seat of the papacy itself during the 14th-century Avignon Papacy. The bridge and the Palais des Papes rising above it were built for the same reason: to control this stretch of river."
-    ],
-    "added": [
-     "It mattered because Avignon mattered. The city grew into a major crossing point on the Rhône, and later the seat of the papacy itself during the 14th-century Avignon Papacy. The bridge and the Palais des Papes rising above it were built for the same reason: to control this stretch of river."
-    ]
-   },
    {
     "from": "79ac048b8155",
     "to": "cbdd7e7fb46d",
@@ -1962,21 +1845,6 @@
     "added": [
      "MassKara is Bacolod's \"Festival of Smiles,\" a month-long civic celebration built around masked street dancing. The 2026 edition was set for October 1-25, with street and arena dance competitions held within that period. The programme put closing ceremonies on October 25.",
      "On dance competition days, the best free sidewalk spots along the parade route typically fill well before the troupes start moving. Street vendors sell food and drinks along the route, and cash is the default payment at street stalls."
-    ]
-   }
-  ]
- },
- "bali-cocomo-canggu": {
-  "steps": [
-   {
-    "from": "e4235f6b4831",
-    "to": "8a1cf509a935",
-    "at": "2026-10-17T20:58:50.958Z",
-    "removed": [
-     "Given how much foot traffic this part of Pererenan sees, and how central sharing plates like the tenderloin are to the concept, reserving ahead is the safer move rather than a formality. A table booked for a specific time also means your shared dishes can be timed properly instead of arriving in a rush."
-    ],
-    "added": [
-     "Given how much foot traffic this part of Pererenan sees, and how central sharing plates are to the concept, reserving ahead is the safer move rather than a formality. A table booked for a specific time also means your shared dishes can be timed properly instead of arriving in a rush."
     ]
    }
   ]
@@ -2190,17 +2058,6 @@
  "bangkok-808-festival-2026": {
   "steps": [
    {
-    "from": "3d87f50f170a",
-    "to": "30c8b052ee08",
-    "at": "2026-10-17T20:59:10.120Z",
-    "removed": [
-     "808 Festival has been Bangkok's reference point for electronic dance music since it first launched, and the 2026 edition was its 13th year. Two nights, one venue, and a lineup built around headliners NGHTMRE and SLANDER, both mainstays of the North American bass and dubstep circuit who've become regular draws on Southeast Asia's festival calendar."
-    ],
-    "added": [
-     "808 Festival has been Bangkok's reference point for electronic dance music since it first launched, and the 2026 edition marked its 13th year. Two nights, one venue, and a lineup built around headliners NGHTMRE and SLANDER, both mainstays of the North American bass and dubstep circuit who've become regular draws on Southeast Asia's festival calendar."
-    ]
-   },
-   {
     "from": "30c8b052ee08",
     "to": "9c297e3975f8",
     "at": "2026-10-31T21:55:32.432Z",
@@ -2413,17 +2270,6 @@
  "bangkok-bigbang-world-tour-xx-cosmos-in-bangkok": {
   "steps": [
    {
-    "from": "cc373dc370e6",
-    "to": "c015659feb63",
-    "at": "2026-10-17T20:59:37.934Z",
-    "removed": [
-     "Around the stadium, the streets by Ramkhamhaeng University are lined with cheap student eateries and night stalls. Fans fill up there before the show on noodles, grilled pork skewers and iced Thai tea. Concert nights also bring food carts along the approach roads. Most fans take a refillable water bottle into the evening heat."
-    ],
-    "added": [
-     "Around the stadium, the streets by Ramkhamhaeng University are lined with cheap student eateries and night stalls. Fans fill up there before the show. Concert nights also bring food carts along the approach roads. Most fans take a refillable water bottle into the evening heat."
-    ]
-   },
-   {
     "from": "c015659feb63",
     "to": "b68322805a1c",
     "at": "2026-11-08T07:58:34.572Z",
@@ -2475,17 +2321,6 @@
  },
  "bangkok-bts-world-tour-arirang-in-bangkok": {
   "steps": [
-   {
-    "from": "ebcce02c35f8",
-    "to": "af1d52821762",
-    "at": "2026-10-17T20:59:54.740Z",
-    "removed": [
-     "Rajamangala is Thailand's national stadium, a concrete bowl built for the 1998 Asian Games. It sits inside the Hua Mak Sports Complex on Bangkok's eastern side. It holds roughly 50,000 people, which makes it the city's default venue for the biggest touring acts."
-    ],
-    "added": [
-     "Rajamangala is Thailand's national stadium, a concrete bowl built for the 1998 Asian Games. It sits inside the Hua Mak Sports Complex on Bangkok's eastern side. It is one of the country's largest stadiums, which makes it the city's default venue for the biggest touring acts."
-    ]
-   },
    {
     "from": "af1d52821762",
     "to": "eda144fc97b0",
@@ -2590,17 +2425,6 @@
  },
  "bangkok-jason-mraz-bangkok-2026": {
   "steps": [
-   {
-    "from": "62c310ca2ac1",
-    "to": "6452cc01c308",
-    "at": "2026-10-17T21:00:02.653Z",
-    "removed": [
-     "Bangkok has seen Jason Mraz four times before. The fifth falls on Thursday, October 29, 2026, at BITEC Live, and it comes with a full band rather than a stripped-back solo set. It is also his first Asian tour in seven years, so this is a long-awaited date for Thai fans."
-    ],
-    "added": [
-     "Jason Mraz returns to Bangkok on Thursday, October 29, 2026, at BITEC Live, and it comes with a full band rather than a stripped-back solo set. It is also his first Asian tour in seven years, so this is a long-awaited date for Thai fans."
-    ]
-   },
    {
     "from": "6452cc01c308",
     "to": "eb800db5b964",
@@ -2885,25 +2709,6 @@
    }
   ]
  },
- "barcelona-csio-barcelona": {
-  "steps": [
-   {
-    "from": "c7793528e44a",
-    "to": "b4db091e78f9",
-    "at": "2026-10-17T21:00:20.217Z",
-    "removed": [
-     "This isn't a festival that popped up to catch tourist traffic. CSIO Barcelona predates the vast majority of what gets marketed as \"iconic\" in this city, and the format reflects that institutional weight: national teams, Nations Cup-style team rounds, and individual grand prix classes spread across the four days rather than crammed into one evening show.",
-     "- By taxi or rideshare: the simplest option from most central hotels, roughly 15-20 minutes depending on traffic\n- By metro: nearest stations are on Line 4 (Maresme Fòrum) or Line 2, followed by a walk or short bus/taxi hop\n- By car: the club has grounds large enough for spectator parking during major events, though space fills as the day progresses",
-     "A full day at the club means lunch either at the venue's food and hospitality stands or nearby in Diagonal Mar, with the evening back in central Barcelona. Public transport into the city center, run by TMB, keeps later hours on weekend event days than standard daytime service."
-    ],
-    "added": [
-     "This isn't a festival that popped up to catch tourist traffic. CSIO Barcelona predates most of the landmarks that draw visitors to this city, and the format reflects that institutional weight: national teams, Nations Cup-style team rounds, and individual grand prix classes spread across the four days rather than crammed into one evening show.",
-     "- By taxi or rideshare: the simplest option from most central hotels\n- By metro: nearest stations are on Line 4 (Maresme Fòrum) or Line 2, followed by a walk or short bus/taxi hop\n- By car: the club has grounds large enough for spectator parking during major events, though space fills as the day progresses",
-     "A full day at the club means lunch either at the venue's food and hospitality stands or nearby in Diagonal Mar, with the evening back in central Barcelona. Public transport into the city center, run by TMB, is the simplest way back, though it's worth checking timetables for event days."
-    ]
-   }
-  ]
- },
  "barcelona-guitar-bcn-festival-2026": {
   "steps": [
    {
@@ -3087,17 +2892,6 @@
  },
  "barcelona-la-oreja-de-van-gogh-with-amaia-montero": {
   "steps": [
-   {
-    "from": "c6a1d362b5ad",
-    "to": "7c76f1228b52",
-    "at": "2026-10-17T21:00:35.653Z",
-    "removed": [
-     "Amaia Montero is back with the band. She sang with the San Sebastián group from its start in 1996 until 2007. In that time they made the four albums that defined Spanish pop for a generation: *Dile al sol*, *El viaje de Copperpot*, *Lo que te conté mientras te hacías la dormida* and *Guapa*."
-    ],
-    "added": [
-     "Amaia Montero is back with the band. She sang with the San Sebastián group from its start in 1996 until 2007. In that time they made the albums that defined Spanish pop for a generation: *Dile al sol*, *Lo que te conté mientras te hacías la dormida* and *Guapa*."
-    ]
-   },
    {
     "from": "7c76f1228b52",
     "to": "db53a2e33fcd",
@@ -3367,17 +3161,6 @@
  "barra-lilau-square": {
   "steps": [
    {
-    "from": "71621409e7d6",
-    "to": "01d8ba92746b",
-    "at": "2026-10-17T21:00:45.480Z",
-    "removed": [
-     "Macanese Portuguese has a rhyme about this spring: \"Quem bebe água do Lilau não esquece Macau.\" Whoever drinks Lilau water never forgets Macau. The longer version says they'll either marry here or come back. That line is why people stop at the fountain, and it is the square's whole story in one sentence."
-    ],
-    "added": [
-     "Macanese Portuguese has a rhyme about this spring: whoever drinks Lilau water never forgets Macau. The longer version says they'll either marry here or come back. That line is why people stop at the fountain, and it is the square's whole story in one sentence."
-    ]
-   },
-   {
     "from": "01d8ba92746b",
     "to": "b750363da47a",
     "at": "2026-10-31T21:56:34.505Z",
@@ -3393,17 +3176,6 @@
  "barra-mandarin-s-house": {
   "steps": [
    {
-    "from": "bacfd17604ee",
-    "to": "6e72ff581591",
-    "at": "2026-10-17T21:00:59.487Z",
-    "removed": [
-     "The layout follows the Chinese rule of a series of courtyards and halls. The finishes show a port city where Portuguese, Indian and Chinese builders shared tools and ideas. The government restoration took around eight years, and the house reopened to the public in 2010."
-    ],
-    "added": [
-     "The layout follows the Chinese rule of a series of courtyards and halls. The finishes show a port city where Portuguese, Indian and Chinese builders shared tools and ideas. The house fell into disrepair over the twentieth century before undergoing government restoration and reopening to the public."
-    ]
-   },
-   {
     "from": "6e72ff581591",
     "to": "2d634944d1d6",
     "at": "2026-10-31T21:56:49.241Z",
@@ -3412,21 +3184,6 @@
     ],
     "added": [
      "The house belonged to the family of Zheng Guanying, a merchant, comprador and political thinker of the late Qing dynasty. The house was built in the late Qing dynasty, and the family added to it over the following decades. Locally it is known by the family name: Zheng Jia Da Wu in Mandarin, or Casa do Mandarim in Portuguese."
-    ]
-   }
-  ]
- },
- "barra-maritime-museum": {
-  "steps": [
-   {
-    "from": "490ec2d03e6c",
-    "to": "8fc643106ab8",
-    "at": "2026-10-17T21:01:11.734Z",
-    "removed": [
-     "The galleries rise floor by floor, and each one has its own theme. Here is roughly what you will find going up:"
-    ],
-    "added": [
-     "The galleries rise floor by floor, and each one has its own theme:"
     ]
    }
   ]
@@ -3780,19 +3537,6 @@
  "beijing-lama-temple": {
   "steps": [
    {
-    "from": "aa203f2d1ea6",
-    "to": "a176e4a6cfbe",
-    "at": "2026-10-17T21:01:27.049Z",
-    "removed": [
-     "- **Hall of the Heavenly Kings** – the entry hall, guarded by the four Heavenly Kings and a smiling Maitreya Buddha\n- **Hall of Harmony and Peace** – the main hall, with three bronze Buddha statues representing past, present and future\n- **Hall of Everlasting Protection** – smaller, once the private quarters of the Yongzheng Emperor\n- **Hall of the Wheel of the Law** – home to a large bronze statue of Tsongkhapa, founder of the Gelug school\n- **Pavilion of Ten Thousand Happinesses** – the finale, housing an 18-meter sandalwood Maitreya Buddha carved from a single tree trunk",
-     "Lama Temple opens daily from 9am to 5pm, with last entry typically around 4:30pm. Arriving right at 9am is the surest way to walk the courtyards with some breathing room before tour groups arrive later in the morning. The complex is popular enough that midday, especially on weekends and around Chinese New Year, gets genuinely crowded around the main incense-burning stations."
-    ],
-    "added": [
-     "- **Hall of the Heavenly Kings** – the entry hall, guarded by the four Heavenly Kings and a smiling Maitreya Buddha\n- **Hall of Harmony and Peace** – the main hall, with three bronze Buddha statues representing past, present and future\n- **Hall of Everlasting Protection** – smaller, once the private quarters of the Yongzheng Emperor\n- **Hall of the Wheel of the Law** – home to a large bronze statue of Tsongkhapa, founder of the Gelug school\n- **Pavilion of Ten Thousand Happinesses** – the finale, housing a towering sandalwood Maitreya Buddha",
-     "Lama Temple opens daily from 9am to 5pm. Arriving right at 9am is the surest way to walk the courtyards with some breathing room before tour groups arrive later in the morning. The complex is popular enough that midday, especially on weekends and around Chinese New Year, gets genuinely crowded around the main incense-burning stations."
-    ]
-   },
-   {
     "from": "a176e4a6cfbe",
     "to": "6bd8262184c6",
     "at": "2026-10-31T21:57:54.784Z",
@@ -3900,17 +3644,6 @@
  "belfast-peace-wall-belfast": {
   "steps": [
    {
-    "from": "42f86e6baaa6",
-    "to": "49d4b012c64b",
-    "at": "2026-10-17T21:01:45.999Z",
-    "removed": [
-     "Crowds here follow the tour schedule. On weekdays the wall is quiet right through its open hours, from 7am to 7pm. You'll often have long stretches of it almost to yourself."
-    ],
-    "added": [
-     "Crowds here follow the tour schedule. On weekdays the wall is quiet throughout its open hours of 7am to 7pm. You'll often have long stretches of it almost to yourself."
-    ]
-   },
-   {
     "from": "49d4b012c64b",
     "to": "28ed78fad475",
     "at": "2026-11-02T21:47:18.089Z",
@@ -3977,21 +3710,6 @@
    }
   ]
  },
- "bengaluru-bengaluru-fort": {
-  "steps": [
-   {
-    "from": "bc6e3f1ca7c6",
-    "to": "6075674b490a",
-    "at": "2026-10-17T21:01:58.638Z",
-    "removed": [
-     "The gate itself is the story. Thick stone walls curve into a narrow arched passage, carved with weathered floral and geometric motifs typical of late 18th-century Mysore military architecture, built under Hyder Ali and expanded by Tipu Sultan."
-    ],
-    "added": [
-     "The gate itself is the story. Thick stone walls curve into a narrow arched passage, carved with weathered floral and geometric motifs typical of late 18th-century Mysore military architecture."
-    ]
-   }
-  ]
- },
  "bengaluru-bengaluru-midnight-marathon": {
   "steps": [
    {
@@ -4028,17 +3746,6 @@
  },
  "bengaluru-guns-n-roses-india-tour": {
   "steps": [
-   {
-    "from": "173bd56413d3",
-    "to": "856582a2219b",
-    "at": "2026-10-17T21:02:11.201Z",
-    "removed": [
-     "- **Breakfast at MTR** on Lalbagh Road, a Bengaluru institution since 1924, known for masala dosa and rava idli; queues are common at weekends\n- **Lalbagh Botanical Garden**, next door, with its glasshouse modelled on London's Crystal Palace\n- **Cubbon Park**, the city's central green lung, flanked by the granite Vidhana Soudha and the red High Court building\n- **Church Street and MG Road**, for bookshops, cafés and microbreweries in the evening"
-    ],
-    "added": [
-     "- **Breakfast at MTR** on Lalbagh Road, a Bengaluru institution since 1924; queues are common at weekends\n- **Lalbagh Botanical Garden**, next door, with its glasshouse modelled on London's Crystal Palace\n- **Cubbon Park**, the city's central green lung, flanked by the granite Vidhana Soudha and the red High Court building\n- **Church Street and MG Road**, for bookshops, cafés and microbreweries in the evening"
-    ]
-   },
    {
     "from": "856582a2219b",
     "to": "7639b959826e",
@@ -4183,23 +3890,6 @@
  "bengaluru-lalbagh-botanical-garden": {
   "steps": [
    {
-    "from": "cb5ae73ddd8a",
-    "to": "5c549f70c34f",
-    "at": "2026-10-17T21:02:30.966Z",
-    "removed": [
-     "Lalbagh isn't just a park. It's Bengaluru's green lung and a 250-year-old living museum of trees. Founded in the 1760s under Hyder Ali and expanded by his son Tipu Sultan, it now sprawls across 240 acres in the heart of Mavalli.",
-     "The centerpiece is the Glass House, a domed iron-and-glass pavilion built in 1889 and modeled on London's Crystal Palace. It hosts flower shows twice a year, in January and August, when the beds around it explode with color.",
-     "Walk the paths toward the center of the park and you hit the Peninsular Gneiss, a bare grey boulder estimated at roughly 3,000 million years old, one of the oldest rock formations on Earth. It's an odd, humbling thing to stumble on mid-stroll.",
-     "The garden opens at 5am and closes at 7pm every day of the week, and mornings are when Bengaluru's walkers and joggers claim the paths. Foot traffic is lightest on weekdays between 7am and 11am. The air is cooler, the light is better for photos, and the paths near the Glass House are nearly empty."
-    ],
-    "added": [
-     "Lalbagh isn't just a park. It's Bengaluru's green lung and a 250-year-old living museum of trees. Founded in the 1760s under Hyder Ali and expanded by his son Tipu Sultan, it now sprawls across 240 acres in Mavalli.",
-     "The centerpiece is the Glass House, a domed iron-and-glass pavilion built in 1889 and modeled on London's Crystal Palace. It hosts flower shows that fill the beds around it with color.",
-     "Walk the paths toward the center of the park and you hit the Peninsular Gneiss, a bare grey boulder, one of the oldest rock formations on Earth. It's an odd, humbling thing to stumble on mid-stroll.",
-     "The garden opens at 5am and closes at 7pm every day of the week, and mornings are when Bengaluru's walkers and joggers claim the paths. Foot traffic is lighter on weekdays than on weekends. The air is cooler, the light is better for photos, and the paths near the Glass House are nearly empty."
-    ]
-   },
-   {
     "from": "5c549f70c34f",
     "to": "9606b3916f62",
     "at": "2026-11-07T22:24:28.130Z",
@@ -4228,17 +3918,6 @@
  "bengaluru-museum-of-art-photography-map": {
   "steps": [
    {
-    "from": "e90e0f0fb49b",
-    "to": "f4c11c0d0405",
-    "at": "2026-10-17T21:02:42.207Z",
-    "removed": [
-     "- **Book ahead**: tickets are usually sold online through MAP's own site as well as at the door; booking in advance skips the counter queue, especially on weekends.\n- **Payment**: cards and UPI are standard; cash is accepted but rarely necessary.\n- **Timing**: come right at 10am on a weekend, or any weekday afternoon before the after-work crowd. Avoid arriving between noon and closing on Saturday or Sunday, when tour groups and families cluster.\n- **Etiquette**: photography is allowed in most galleries but flash and tripods usually aren't. Check gallery signage rather than assuming.\n- **Local mistake to avoid**: treating it as a quick one-hour stop. The museum is deceptively large across five levels, and rushing the textiles or photography floors is the most common regret visitors mention."
-    ],
-    "added": [
-     "- **Book ahead**: tickets are usually sold online through MAP's own site as well as at the door; booking in advance skips the counter queue, especially on weekends.\n- **Payment**: cards and UPI are standard; cash is accepted but rarely necessary.\n- **Timing**: come right at 10am on a weekend, or any quiet weekday afternoon. Avoid arriving between noon and closing on Saturday or Sunday, when tour groups and families cluster.\n- **Etiquette**: photography is allowed in most galleries but flash and tripods usually aren't. Check gallery signage rather than assuming.\n- **Local mistake to avoid**: treating it as a quick one-hour stop. The museum is deceptively large across five levels, and rushing the textiles or photography floors is the most common regret visitors mention."
-    ]
-   },
-   {
     "from": "f4c11c0d0405",
     "to": "2b6cea2b7e14",
     "at": "2026-11-02T21:47:18.090Z",
@@ -4255,19 +3934,6 @@
  },
  "bengaluru-visvesvaraya-industrial-technological-museum": {
   "steps": [
-   {
-    "from": "b91a85bcc8b2",
-    "to": "66bafde8905e",
-    "at": "2026-10-17T21:02:53.301Z",
-    "removed": [
-     "The museum sits on Kasturba Road, right by Chinnaswamy Stadium, in the heart of central Bengaluru. It's an easy walk from Cubbon Park and MG Road.",
-     "Arrive at opening or within that first hour, by late morning on weekends, ticket lines snake outside the entrance and gallery floors turn shoulder-to-shoulder. Tickets are sold at the counter on-site; carry small cash as a backup even though card payment is generally accepted, since counter queues move faster with exact change."
-    ],
-    "added": [
-     "The museum sits on Kasturba Road, right by Chinnaswamy Stadium, in central Bengaluru. It's an easy walk from Cubbon Park and MG Road.",
-     "Arrive at opening or within that first hour, by late morning on weekends, ticket lines snake outside the entrance and gallery floors turn shoulder-to-shoulder. Tickets are sold at the counter on-site; queues move faster if you have exact change ready."
-    ]
-   },
    {
     "from": "66bafde8905e",
     "to": "25313dfb1e9e",
@@ -4292,21 +3958,6 @@
     ],
     "added": [
      "On November 25, 2026, ARTMS plays here. The group is HeeJin, HaSeul, Kim Lip, JinSoul and Choerry, all formerly of LOONA, now with the label Modhaus. The set list and support acts, along with door times and prices, have not been announced yet."
-    ]
-   }
-  ]
- },
- "berlin-berlin-cathedral": {
-  "steps": [
-   {
-    "from": "936ed288b3c9",
-    "to": "352bcd9ba44d",
-    "at": "2026-10-17T21:03:07.604Z",
-    "removed": [
-     "The easiest way in is the U5. Get off at **Museumsinsel**, which opened in 2021 with a deep blue, star-studded ceiling. You come up a few minutes' walk from the cathedral steps."
-    ],
-    "added": [
-     "The easiest way in is the U5. Get off at **Museumsinsel**. You come up a few minutes' walk from the cathedral steps."
     ]
    }
   ]
@@ -4618,19 +4269,6 @@
  "berlin-neues-museum": {
   "steps": [
    {
-    "from": "c2e200db4dcd",
-    "to": "28fc4e664974",
-    "at": "2026-10-17T21:03:25.333Z",
-    "removed": [
-     "Most visitors make straight for the bust of Nefertiti. It's a painted limestone portrait of the Egyptian queen, made around 1345 BC in the workshop of the sculptor Thutmose. A German expedition dug it up at Amarna in 1912.",
-     "- Heinrich Schliemann's finds from Troy and the story of what was lost after 1945\n- The Neanderthal skull from Le Moustier in France\n- Stone Age tools and grave goods arranged as a walk through time"
-    ],
-    "added": [
-     "Most visitors make straight for the bust of Nefertiti. It's a painted limestone portrait of the Egyptian queen.",
-     "- Heinrich Schliemann's finds from Troy and the story of what was lost after 1945\n- A Neanderthal skull in the prehistoric collection\n- Stone Age tools and grave goods arranged as a walk through time"
-    ]
-   },
-   {
     "from": "28fc4e664974",
     "to": "4de7f94a6b50",
     "at": "2026-10-31T21:58:48.191Z",
@@ -4646,17 +4284,6 @@
  "berlin-tiergarten": {
   "steps": [
    {
-    "from": "f9ceea77439a",
-    "to": "21f4473fb182",
-    "at": "2026-10-17T21:03:41.203Z",
-    "removed": [
-     "Allow at least two hours for the Victory Column and a lakeside loop. Make it half a day if you add the memorials, a beer garden and the gas lamps. After dark the park is large and poorly lit away from the boulevard, so stick to the main paths if you cross it at night."
-    ],
-    "added": [
-     "Allow time for the Victory Column and a lakeside loop. Make it half a day if you add the memorials, a beer garden and the gas lamps. After dark the park is large and poorly lit away from the boulevard, so stick to the main paths if you cross it at night."
-    ]
-   },
-   {
     "from": "21f4473fb182",
     "to": "10d5c3ce6e37",
     "at": "2026-10-31T21:59:05.828Z",
@@ -4665,21 +4292,6 @@
     ],
     "added": [
      "On weekends it's calmest from 7am–9am. At that hour you mostly share the paths with joggers and dog walkers, and the light falls low across the canals. Try to avoid arriving in the afternoon on a weekend. That's when families, picnic groups and tourists walking from the Brandenburg Gate fill the main routes and the lakeside seats."
-    ]
-   }
-  ]
- },
- "berlin-young-posse-europe-tour-pilot3": {
-  "steps": [
-   {
-    "from": "29b5a73b2943",
-    "to": "361172d099a3",
-    "at": "2026-10-17T21:03:50.393Z",
-    "removed": [
-     "- **Kottbusser Tor** (U1, U3, U8): about five minutes west along Oranienstraße\n- **Görlitzer Bahnhof** (U1, U3): about five minutes south via Manteuffelstraße\n- **Night buses** cover the area, and the U-Bahn runs all night on Friday and Saturday nights only"
-    ],
-    "added": [
-     "- **Kottbusser Tor** (U1, U3, U8): about five minutes west along Oranienstraße\n- **Görlitzer Bahnhof** (U1, U3): about five minutes south via Manteuffelstraße\n- **Night buses** cover the area, and weekend night service on the U-Bahn can offer another option for the trip home"
     ]
    }
   ]
@@ -4837,19 +4449,47 @@
    }
   ]
  },
- "birmingham-shri-venkateswara-balaji-temple-tividale": {
+ "birmingham-kpop-demon-hunters-golden-world-tour-birmingham": {
   "steps": [
    {
-    "from": "8335e5cba245",
-    "to": "32a58d09d2d4",
-    "at": "2026-10-17T21:04:06.061Z",
+    "from": "c9bd809420ab",
+    "to": "a82dab4cf9e1",
+    "at": "2026-12-02T05:01:03.965Z",
     "removed": [
-     "The guided tours are pre-booked, and they are the best way to learn what each shrine means. Arrange one through the temple before you travel rather than turning up and asking. On festival days the halls fill quickly. Visitors who aren't Hindu are welcome, but they should stay at the edges during ceremonies."
+     "[DESCRIPTION] KPop Demon Hunters Golden World Tour - Birmingham plays Utilita Arena Birmingham, the canal-side arena beside Brindleyplace, in 2026, and it is a live concert experience built on the hit Netflix animated film.",
+     "[QUICK ANSWER] KPop Demon Hunters Golden World Tour - Birmingham plays Utilita Arena Birmingham, the canal-side arena beside Brindleyplace, in 2026, and it is a live concert experience built on the hit Netflix animated film. The organiser publishes the exact date and ticket links on its official site. Most fans reach the arena on foot from Birmingham New Street or by tram to the Library stop.",
+     "[FAQ 1] Q: Where is the KPop Demon Hunters Golden World Tour held in Birmingham? A: It plays Utilita Arena Birmingham on King Edward's Road. The arena sits beside the canal, opposite Brindleyplace, on the western edge of the city centre. Locals still often call it the NIA, its original name.",
+     "[FAQ 2] Q: When is the Birmingham show? A: The Birmingham stop takes place in 2026. The organiser publishes the exact date, door times and ticket links on the tour's official site.",
+     "[FAQ 4] Q: What kind of show is it? A: It is a live concert experience inspired by the Netflix animated film KPop Demon Hunters, whose soundtrack includes \"Golden\", \"How It's Done\" and \"Soda Pop\". The audience usually includes plenty of families and younger fans.",
+     "The film started this tour. KPop Demon Hunters is the Netflix animated feature about HUNTR/X, a K-pop trio of Rumi, Mira and Zoey who fight demons with their voices. The Golden World Tour turns that story into a live concert experience, and its Birmingham stop is at Utilita Arena Birmingham in 2026.",
+     "The name comes from \"Golden\", the film's breakout song. Its soundtrack also includes \"How It's Done\", \"Soda Pop\" and \"Your Idol\", the last two sung by the rival demon boy band, the Saja Boys. The organiser publishes the date, ticket links and the show's own description on its official site.",
+     "The rhythm of an arena night here is predictable. Fans typically arrive an hour or so before doors. The merchandise stands usually have the longest queues just after doors open and again in the interval or straight after the encore. Standing-floor ticket holders tend to queue first, because the spot you end up in depends on when you get in.",
+     "A few things that usually smooth the night:",
+     "- **Tickets** are mostly mobile at UK arenas, so a charged phone matters more than a printout.\n- **Payment** is by contactless card or phone almost everywhere in central Birmingham, the arena concourses included.\n- **Bags** go through a security search at the entrance. UK arenas usually set size limits, and the venue's website gives the current policy.\n- **Age rules** for under-16s are set by the venue and the ticket type, and they are printed with the ticket terms.",
+     "This film has a big following among children and teenagers, so expect plenty of families. Some fans dress as their favourite character, which suits a story about stage outfits. When the show ends, the canal-side exit towards Brindleyplace gets busy fast. Groups usually agree on a meeting point, such as the footbridge or Centenary Square, before the lights go up.",
+     "Fans travelling from further away often make a weekend of it. Hotels cluster around Broad Street, Brindleyplace and the streets near New Street, all close enough to walk back after the show.",
+     "During the day, the **Jewellery Quarter** is a 20-minute walk north. You'll find working workshops and the Museum of the Jewellery Quarter there. **Birmingham Museum and Art Gallery** on Chamberlain Square is known for its Pre-Raphaelite collection. South of the centre, the **Balti Triangle** around Ladypool Road is where the city's own style of curry grew up. Eating there makes a better Birmingham dinner than a quick bite near the arena."
     ],
     "added": [
-     "Guided tours may be available, and they are the best way to learn what each shrine means. Arrange one through the temple before you travel rather than turning up and asking. On festival days the halls fill quickly. Visitors who aren't Hindu are welcome, but they should stay at the edges during ceremonies."
+     "[DESCRIPTION] KPop Demon Hunters Golden World Tour - Birmingham was set for 2026 at Utilita Arena Birmingham, a live concert experience built on the Netflix film.",
+     "[QUICK ANSWER] KPop Demon Hunters Golden World Tour - Birmingham was set for 2026 at Utilita Arena Birmingham, the canal-side arena beside Brindleyplace. The show was billed as a live concert experience built on the hit Netflix animated film. Most fans reach the arena on foot from Birmingham New Street or by tram to the Library stop.",
+     "[FAQ 1] Q: Where is the KPop Demon Hunters Golden World Tour held in Birmingham? A: The Birmingham stop was booked into Utilita Arena Birmingham on King Edward's Road. The arena sits beside the canal, opposite Brindleyplace, on the western edge of the city centre. Locals still often call it the NIA, its original name.",
+     "[FAQ 2] Q: When is the Birmingham show? A: The Birmingham stop was set for 2026 at Utilita Arena Birmingham, as part of the Golden World Tour.",
+     "[FAQ 4] Q: What kind of show is it? A: It was billed as a live concert experience inspired by the Netflix animated film KPop Demon Hunters, whose soundtrack includes \"Golden\", \"How It's Done\" and \"Soda Pop\". The film has a big following among families and younger fans.",
+     "The film started this tour. KPop Demon Hunters is the Netflix animated feature about HUNTR/X, a K-pop trio of Rumi, Mira and Zoey who fight demons with their voices. The Golden World Tour turned that story into a live concert experience, and its Birmingham stop was set for Utilita Arena Birmingham in 2026.",
+     "The tour took its name from \"Golden\", the film's breakout song. The soundtrack also includes \"How It's Done\", \"Soda Pop\" and \"Your Idol\", the last two sung by the rival demon boy band, the Saja Boys.",
+     "The rhythm of an arena night here is predictable. Fans typically arrive an hour or so before doors. The merchandise stands usually have the longest queues just after doors open and again in the interval or straight after the encore. Standing-floor ticket holders tend to queue first, because the spot they end up in depends on when they get in.",
+     "A few things shape a typical night at the arena:",
+     "- **Tickets** are mostly mobile at UK arenas, so a charged phone matters more than a printout.\n- **Payment** is by contactless card or phone almost everywhere in central Birmingham, the arena concourses included.\n- **Bags** go through a security search at the entrance, and UK arenas usually set size limits.\n- **Age rules** for under-16s are set by the venue and the ticket type, and they are printed with the ticket terms.",
+     "The film has a big following among children and teenagers, and shows built around it draw plenty of families. Some fans dress as their favourite character, which suits a story about stage outfits. When an arena show ends, the canal-side exit towards Brindleyplace gets busy fast. Groups usually agree on a meeting point, such as the footbridge or Centenary Square, before the lights go up.",
+     "Fans travelling from further away often make a weekend of an arena show here. Hotels cluster around Broad Street, Brindleyplace and the streets near New Street, all close enough to walk back after a concert.",
+     "During the day, the **Jewellery Quarter** is a 20-minute walk north. It has working workshops and the Museum of the Jewellery Quarter. **Birmingham Museum and Art Gallery** on Chamberlain Square is known for its Pre-Raphaelite collection. South of the centre, the **Balti Triangle** around Ladypool Road is where the city's own style of curry grew up, and it makes a better Birmingham dinner than a quick bite near the arena."
     ]
-   },
+   }
+  ]
+ },
+ "birmingham-shri-venkateswara-balaji-temple-tividale": {
+  "steps": [
    {
     "from": "32a58d09d2d4",
     "to": "315821fae84c",
@@ -5059,19 +4699,6 @@
  "bologna-basilica-di-san-petronio": {
   "steps": [
    {
-    "from": "98753d2d0014",
-    "to": "12feb6c6077c",
-    "at": "2026-10-17T21:04:15.877Z",
-    "removed": [
-     "Down the centre of the floor runs the Meridian Line, a 66.8-metre sundial built in 1655 by astronomer Gian Domenico Cassini, once used to calibrate clocks across the city and still functional on sunny days.",
-     "- Quietest: 2pm–3pm, both weekdays and weekends\n- Busiest: weekends, 10am to 6pm straight through\n- Best plan: arrive right at 10am opening, or return in the 2pm lull"
-    ],
-    "added": [
-     "Down the centre of the floor runs the Meridian Line, a long sundial once used to calibrate clocks across the city and still functional on sunny days.",
-     "- Quietest: 2pm–3pm, both weekdays and weekends\n- Busiest: weekends, all day\n- Best plan: arrive right at 10am opening, or return in the 2pm lull"
-    ]
-   },
-   {
     "from": "12feb6c6077c",
     "to": "7a1be81197fc",
     "at": "2026-10-31T21:59:21.432Z",
@@ -5163,19 +4790,6 @@
  "bologna-museo-per-la-memoria-di-ustica": {
   "steps": [
    {
-    "from": "9cd86ac14cec",
-    "to": "6d7547bf62db",
-    "at": "2026-10-17T21:04:25.007Z",
-    "removed": [
-     "Arrive well before 8pm; last entry is typically earlier than closing, so don't plan a 7:45 arrival. The building sits on Via di Saliceto 3/22 in the Bolognina neighborhood, north of Bologna Centrale station. It's a walkable 15-20 minutes from the station, or a short ride on buses serving Via di Saliceto. There's no dedicated visitor parking lot, so street parking or public transit is the practical option.",
-     "- Keep voices low inside the installation room; the audio loop is meant to be heard clearly.\n- Photography is generally tolerated but flash and posed shots feel out of place here.\n- Read the introductory panels near the entrance before the main hall; they give context the installation itself doesn't spell out.\n- Budget the full 45 minutes; rushing through defeats the point of Boltanski's design."
-    ],
-    "added": [
-     "Arrive well before 8pm, since the museum may stop admitting visitors before the posted closing time. The building sits on Via di Saliceto 3/22 in the Bolognina neighborhood, north of Bologna Centrale station. It's a walkable 15-20 minutes from the station, or a short ride on buses serving Via di Saliceto. There's no dedicated visitor parking lot, so street parking or public transit is the practical option.",
-     "- Keep voices low inside the installation room; the audio loop is meant to be heard clearly.\n- Photography is generally tolerated but flash and posed shots feel out of place here.\n- Read the introductory panels near the entrance before the main hall; they give context the installation itself doesn't spell out.\n- Take your time; rushing through defeats the point of Boltanski's design."
-    ]
-   },
-   {
     "from": "6d7547bf62db",
     "to": "6e9692730c7c",
     "at": "2026-10-31T21:59:41.020Z",
@@ -5184,21 +4798,6 @@
     ],
     "added": [
      "The crash itself remains one of Italy's great unsolved cases: decades of investigations have pointed toward a missile strike, but no state has ever admitted responsibility. The museum, opened in 2007, treats the wreckage as memorial rather than forensic exhibit; there's little text, mostly darkness, metal and sound."
-    ]
-   }
-  ]
- },
- "bordeaux-grosse-cloche": {
-  "steps": [
-   {
-    "from": "cbab0bab9131",
-    "to": "15edc03a86e2",
-    "at": "2026-10-17T21:04:32.682Z",
-    "removed": [
-     "The bell itself weighs 7.75 tons and dates to the 18th century, hung in the belfry above what was once a holding cell for juvenile prisoners. It's rung only on special occasions, not daily, so don't expect to hear it on an ordinary visit. The dungeon below adds a darker layer to a monument most people photograph for its facade alone."
-    ],
-    "added": [
-     "The bell itself hangs in the belfry above what was once a holding cell for juvenile prisoners. It's rung only on special occasions, not daily, so don't expect to hear it on an ordinary visit. The dungeon below adds a darker layer to a monument most people photograph for its facade alone."
     ]
    }
   ]
@@ -5229,36 +4828,6 @@
     ],
     "added": [
      "Saturday is when Brattle fills up. Crowds typically build through the late morning and stay heavy into the afternoon. The shop currently opens at 9am, so arriving right at opening gives you the first hour before the weekend peak. You also get first look at the outdoor carts."
-    ]
-   }
-  ]
- },
- "boston-public-garden": {
-  "steps": [
-   {
-    "from": "70f2a6fd179b",
-    "to": "f99e2cc87bc9",
-    "at": "2026-10-17T21:04:46.941Z",
-    "removed": [
-     "Weekdays are calmer throughout, and the quietest stretch of all is late at night, between 10pm and 11pm, though the park's charm at that hour is more about empty benches than active sightseeing since the swan boats and most amenities are long closed by then. For a livelier but still manageable visit, weekend mornings before 11am are your best window; the park stays comparatively open from 7am onward on Saturdays and Sundays before the midday surge."
-    ],
-    "added": [
-     "Weekdays are calmer throughout, and the quietest stretch of all is late at night, between 10pm and 11pm, though the park's charm at that hour is more about empty benches than active sightseeing since the swan boats and most amenities are long closed by then. For a livelier but still manageable visit, weekend mornings before 11am are your best window, before the midday surge of visitors arrives."
-    ]
-   }
-  ]
- },
- "boston-the-paul-revere-house": {
-  "steps": [
-   {
-    "from": "f4486de0b6fe",
-    "to": "15b57c9cd097",
-    "at": "2026-10-17T21:05:00.815Z",
-    "removed": [
-     "Because it's one of the most visited historic houses in the city, weekends fill the small rooms fast. The quietest stretch is 10am to 11am on Saturdays and Sundays; after 11am and through mid-afternoon, expect a steady crowd until closer to closing. On weekdays, traffic stays fairly even across the whole day, so there's less need to rush there at opening."
-    ],
-    "added": [
-     "Because it's one of the most visited historic houses in the city, weekends fill the small rooms fast. The quietest stretch is 10am to 11am on Saturdays and Sundays; after 11am and through mid-afternoon, expect a steady crowd until closer to closing. On weekdays, crowds tend to be lighter throughout the day, so there's less need to rush there at opening."
     ]
    }
   ]
@@ -5370,17 +4939,6 @@
  },
  "brisbane-rugby-league-world-cup-2026-final": {
   "steps": [
-   {
-    "from": "c7a208585666",
-    "to": "bc87068ef9aa",
-    "at": "2026-10-17T21:05:10.399Z",
-    "removed": [
-     "- **Train:** Milton station sits just across from the stadium on the Ipswich/Rosewood and Springfield lines. Roma Street station is about a 15-minute walk away along Caxton Street, on most suburban lines.\n- **Bus:** event shuttles usually run from the CBD and from suburban hubs.\n- **Ticket travel:** Suncorp event tickets have traditionally included Translink public transport on match day. Check the conditions printed on your ticket."
-    ],
-    "added": [
-     "- **Train:** Milton station sits just across from the stadium on the Ipswich/Rosewood and Springfield lines. Roma Street station is about a 15-minute walk away.\n- **Bus:** event shuttles usually run from the CBD and from suburban hubs.\n- **Ticket travel:** Suncorp event tickets have traditionally included Translink public transport on match day. Check the conditions printed on your ticket."
-    ]
-   },
    {
     "from": "bc87068ef9aa",
     "to": "1cd515a4600d",
@@ -5494,6 +5052,41 @@
     ],
     "added": [
      "arteBA 2026 is scheduled for October 30 to November 1, 2026. It is Argentina's leading contemporary art fair, and each edition fills La Rural, the exhibition grounds of the Sociedad Rural Argentina in Palermo, with gallery booths and the works collectors pick out each year."
+    ]
+   }
+  ]
+ },
+ "buenos-aires-babymetal-buenos-aires": {
+  "steps": [
+   {
+    "from": "56ec9cbc1e8f",
+    "to": "808cdcf9625f",
+    "at": "2026-12-02T05:01:03.969Z",
+    "removed": [
+     "[DESCRIPTION] BABYMETAL Buenos Aires takes place on Tuesday, December 1, 2026, at Movistar Arena in Villa Crespo.",
+     "[QUICK ANSWER] BABYMETAL Buenos Aires takes place on Tuesday, December 1, 2026, at Movistar Arena in Villa Crespo. It's an indoor arena show by the Japanese metal idol group. The arena sits on Humboldt street, about a 10-minute walk from Dorrego station on Subte Line B.",
+     "[FAQ 1] Q: When and where is BABYMETAL playing in Buenos Aires? A: BABYMETAL plays Movistar Arena, Humboldt 450 in Villa Crespo, on Tuesday, December 1, 2026.",
+     "[FAQ 2] Q: What's the best way to get to Movistar Arena? A: Take Subte Line B to Dorrego or Malabia station, then walk about 10 minutes. You pay with a rechargeable SUBE card, sold at kiosks and Subte ticket windows.",
+     "[FAQ 3] Q: How do I get back after the show? A: Line B stops running around midnight. Fans leaving later usually take a taxi, a ride-hail car or a night colectivo along Avenida Corrientes.",
+     "[FAQ 5] Q: Where should I stay for the concert? A: Palermo is closest. Microcentro and San Nicolás also work well, since Line B connects them directly to Dorrego station.",
+     "BABYMETAL plays Movistar Arena on Tuesday, December 1, 2026. The group fuses J-pop idol vocals and choreography with full-volume heavy metal. That mix has filled rooms across Europe, North America and Japan since the early 2010s.",
+     "The crowd raises the \"kitsune\" fox hand sign, with the index and little fingers up, all night. Songs like \"Gimme Chocolate!!\", \"Megitsune\" and \"Karate\" built the fan base, and those are the ones a crowd shouts along to. The facts available here don't include a setlist or support act, so this guide doesn't name one.",
+     "- **Subte:** Line B to Dorrego, then roughly a 10-minute walk south-west through Villa Crespo. Malabia, also on Line B, works too.\n- **Bus:** many colectivo lines run along Avenida Corrientes and Avenida Warnes nearby.\n- **Taxi or ride-hail:** convenient after the show, but the streets around the arena jam up as the crowd leaves.",
+     "Fans heading for merchandise usually join the stand queues as soon as doors open, before the floor fills. Ticket prices and door times appear on the venue's official ticketing page, so this guide doesn't print them.",
+     "For a daytime plan, the Mercado de Abasto shopping centre is two stops east on Line B at Carlos Gardel station. It's housed in a striking 1930s Art Deco market building."
+    ],
+    "added": [
+     "[DESCRIPTION] BABYMETAL Buenos Aires was set for Tuesday, December 1, 2026, at Movistar Arena in Villa Crespo.",
+     "[QUICK ANSWER] BABYMETAL Buenos Aires was set for Tuesday, December 1, 2026, at Movistar Arena in Villa Crespo. The show was announced as an indoor arena concert by the Japanese metal idol group. The arena sits on Humboldt street, about a 10-minute walk from Dorrego station on Subte Line B.",
+     "[FAQ 1] Q: When and where is BABYMETAL playing in Buenos Aires? A: BABYMETAL was set to play Movistar Arena, Humboldt 450 in Villa Crespo, on Tuesday, December 1, 2026.",
+     "[FAQ 2] Q: What's the best way to get to Movistar Arena? A: Subte Line B stops at Dorrego and Malabia stations, both about a 10-minute walk from the arena. Fares are paid with a rechargeable SUBE card, sold at kiosks and Subte ticket windows.",
+     "[FAQ 3] Q: How do I get back after the show? A: Line B stops running around midnight. Late leavers usually take a taxi, a ride-hail car or a night colectivo along Avenida Corrientes.",
+     "[FAQ 5] Q: Where should I stay for the concert? A: Palermo is the closest area. Microcentro and San Nicolás also work well, since Line B connects them directly to Dorrego station.",
+     "BABYMETAL was set to play Movistar Arena on Tuesday, December 1, 2026. The group fuses J-pop idol vocals and choreography with full-volume heavy metal. That mix has filled rooms across Europe, North America and Japan since the early 2010s.",
+     "At BABYMETAL shows, crowds typically raise the \"kitsune\" fox hand sign, with the index and little fingers up. Songs like \"Gimme Chocolate!!\", \"Megitsune\" and \"Karate\" built the fan base, and those are the ones crowds usually shout along to.",
+     "- **Subte:** Line B to Dorrego, then roughly a 10-minute walk south-west through Villa Crespo. Malabia, also on Line B, works too.\n- **Bus:** many colectivo lines run along Avenida Corrientes and Avenida Warnes nearby.\n- **Taxi or ride-hail:** convenient after a show, but the streets around the arena jam up as crowds leave.",
+     "At arena concerts, fans heading for merchandise usually join the stand queues as soon as doors open, before the floor fills.",
+     "For a daytime outing, the Mercado de Abasto shopping centre is two stops east on Line B at Carlos Gardel station. It's housed in a striking 1930s Art Deco market building."
     ]
    }
   ]
@@ -5917,6 +5510,43 @@
    }
   ]
  },
+ "buenos-aires-tarja-the-spirit-of-christmas": {
+  "steps": [
+   {
+    "from": "9951351a241a",
+    "to": "3c802dbc1c75",
+    "at": "2026-12-02T05:01:03.972Z",
+    "removed": [
+     "[DESCRIPTION] Tarja - The Spirit of Christmas plays Teatro Coliseo in Buenos Aires on Tuesday, December 1, 2026, with Finnish soprano and former Nightwish singer Tarja Turunen fronting a Christmas-themed concert.",
+     "[QUICK ANSWER] Tarja - The Spirit of Christmas plays Teatro Coliseo in Buenos Aires on Tuesday, December 1, 2026, with Finnish soprano and former Nightwish singer Tarja Turunen fronting a Christmas-themed concert. The theatre sits on Marcelo T. de Alvear in the city centre, a short walk from Teatro Colón and Tribunales–Teatro Colón station on Subte Line D.",
+     "[FAQ 1] Q: When and where is Tarja - The Spirit of Christmas in Buenos Aires? A: It takes place on Tuesday, December 1, 2026, at Teatro Coliseo, Marcelo T. de Alvear 1125, in central Buenos Aires.",
+     "[FAQ 3] Q: Is it a seated show? A: Yes. Teatro Coliseo is a theatre with numbered seats in the stalls and upper tiers, and ushers (acomodadores) show you to your seat.",
+     "[FAQ 4] Q: Where are tickets sold? A: Through the Teatro Coliseo box office on Marcelo T. de Alvear and the theatre's authorised online seller. Prices by section appear on the seating map there.",
+     "Tarja brings snow songs to a warm city. On December 1, 2026, Tarja Turunen performs her Christmas show at Teatro Coliseo, a seated theatre in central Buenos Aires.",
+     "Buenos Aires is personal ground for her. Her husband, Marcelo Cabuli, is Argentine, and she has spent long stretches living in the city. Local fans know this, and it shapes the mood in the room.",
+     "Seats for Teatro Coliseo shows are sold through the theatre's box office on Marcelo T. de Alvear and its authorised online seller. Prices vary by section, and the seating map on the sale page shows each tier.",
+     "December 1, 2026 is a Tuesday. Early December is early summer in Buenos Aires, so evenings are usually warm, and a light layer is enough for the walk home.",
+     "The setlist and supporting musicians are not part of the known facts. Her earlier Christmas tours mixed traditional carols, Finnish seasonal songs and her own originals in orchestral and rock arrangements.",
+     "- **Acomodadores:** ushers walk you to your numbered seat. Argentine theatregoers traditionally hand them a small tip in pesos, so a few notes in your pocket helps.\n- **Timing:** fans of a singer with this kind of following typically gather in the lobby well before the house opens. The merch table draws its crowd at that point too.\n- **Applause:** this audience sings along and chants her name between songs. Football-style \"olé, olé\" chants are common at international concerts in Argentina.\n- **Phones:** filming the whole set blocks the people behind you in a raked theatre. Most people keep it to a clip or two.",
+     "Dinner comes after the show. Porteños eat late, and the parrillas and pizzerías along Avenida Corrientes, a few blocks south, serve well past 11pm. Many concertgoers end the night with a slice of fugazzeta there rather than eating beforehand."
+    ],
+    "added": [
+     "[DESCRIPTION] Tarja - The Spirit of Christmas was set for Teatro Coliseo, Buenos Aires, on Tuesday, December 1, 2026, with former Nightwish singer Tarja Turunen.",
+     "[QUICK ANSWER] Tarja - The Spirit of Christmas was set for Teatro Coliseo in Buenos Aires on Tuesday, December 1, 2026, with Finnish soprano and former Nightwish singer Tarja Turunen fronting a Christmas-themed concert. The theatre sits on Marcelo T. de Alvear in the city centre, a short walk from Teatro Colón and Tribunales–Teatro Colón station on Subte Line D.",
+     "[FAQ 1] Q: When and where is Tarja - The Spirit of Christmas in Buenos Aires? A: The concert was set for Tuesday, December 1, 2026, at Teatro Coliseo, Marcelo T. de Alvear 1125, in central Buenos Aires.",
+     "[FAQ 3] Q: Is it a seated show? A: Yes. Teatro Coliseo is a theatre with numbered seats in the stalls and upper tiers, and ushers (acomodadores) show audience members to their seats.",
+     "[FAQ 4] Q: Where are tickets sold? A: Tickets were sold through the Teatro Coliseo box office on Marcelo T. de Alvear and the theatre's authorised online seller. Prices by section appeared on the seating map there.",
+     "This was a show of snow songs booked into a warm city. Tarja Turunen's Christmas concert was set for December 1, 2026, at Teatro Coliseo, a seated theatre in central Buenos Aires.",
+     "Buenos Aires is personal ground for her. Her husband, Marcelo Cabuli, is Argentine, and she has spent long stretches living in the city. Local fans know this well.",
+     "Seats for the concert were sold through the theatre's box office on Marcelo T. de Alvear and its authorised online seller. Prices varied by section, and the seating map on the sale page showed each tier.",
+     "December 1, 2026 was a Tuesday. Early December is early summer in Buenos Aires, so evenings are usually warm, and a light layer is generally enough after dark.",
+     "The announcement did not name a setlist or supporting musicians. Her earlier Christmas tours mixed traditional carols, Finnish seasonal songs and her own originals in orchestral and rock arrangements.",
+     "- **Acomodadores:** ushers walk each person to a numbered seat. Argentine theatregoers traditionally hand them a small tip in pesos.\n- **Timing:** fans of a singer with this kind of following typically gather in the lobby well before the house opens. The merch table usually draws its crowd at that point too.\n- **Applause:** Argentine audiences tend to sing along and chant a performer's name between songs. Football-style \"olé, olé\" chants are common at international concerts in Argentina.\n- **Phones:** filming a whole set blocks the people behind in a raked theatre. Most people keep it to a clip or two.",
+     "Dinner usually comes after a show. Porteños eat late, and the parrillas and pizzerías along Avenida Corrientes, a few blocks south, serve well past 11pm. Many concertgoers end the night with a slice of fugazzeta there rather than eating beforehand."
+    ]
+   }
+  ]
+ },
  "buenos-aires-tres-de-febrero-park": {
   "steps": [
    {
@@ -5970,19 +5600,6 @@
  "bugis-albert-centre-market-food-centre": {
   "steps": [
    {
-    "from": "7e5d9de444e0",
-    "to": "0a3b375ab101",
-    "at": "2026-10-17T21:05:25.592Z",
-    "removed": [
-     "The market sits at 270 Queen St, #01-53, an easy 5-8 minute walk from Bugis MRT station (East-West and Downtown lines).",
-     "Weekends are the crunch point, foot traffic stays heavy from 11am straight through to 7pm, with no real lull. If you want breathing room, a weekday visit right after the 11am opening is your best bet, before the lunch crowd from nearby offices and shoppers arrives."
-    ],
-    "added": [
-     "The market sits near Bugis MRT station (East-West and Downtown lines).",
-     "Weekends are the crunch point, with foot traffic staying heavy through most of the afternoon. If you want breathing room, a weekday visit right after the 11am opening is your best bet, before the lunch crowd from nearby offices and shoppers arrives."
-    ]
-   },
-   {
     "from": "0a3b375ab101",
     "to": "40a3c11f7ee1",
     "at": "2026-10-31T22:00:22.672Z",
@@ -5993,21 +5610,6 @@
     "added": [
      "- **Ground floor**: a wet market, with stalls selling fresh produce and other goods.\n- **Second floor**: the food centre proper, dozens of cooked-food stalls ringing a communal seating hall.",
      "- Various noodle dishes\n- Char kway teow cooked over high flame woks\n- Nasi lemak and mixed economy rice stalls\n- Fresh fruit juice and traditional dessert stalls (chendol, ice kachang)"
-    ]
-   }
-  ]
- },
- "bugis-kwan-im-thong-hood-cho-temple": {
-  "steps": [
-   {
-    "from": "886d6ef4f0b1",
-    "to": "4a9201b1e717",
-    "at": "2026-10-17T21:05:33.172Z",
-    "removed": [
-     "Opening hours run 7am to 6:30pm every day of the week, no exceptions listed. Weekdays tend to be quieter, but weekends are a different story, especially around Chinese New Year and other festival dates. If you want the temple closer to empty, arrive shortly after opening on a weekend before the queues build."
-    ],
-    "added": [
-     "Opening hours run 7am to 6:30pm every day of the week, no exceptions listed. Weekdays tend to be quieter, but weekends are a different story, especially around Chinese New Year and other festival dates. If you want the temple closer to empty, arrive shortly after opening on a weekday before the queues build."
     ]
    }
   ]
@@ -6057,34 +5659,8 @@
    }
   ]
  },
- "bukhara-bolo-hauz-mosque": {
-  "steps": [
-   {
-    "from": "42335aec3bf3",
-    "to": "740689c336d9",
-    "at": "2026-10-17T21:05:43.462Z",
-    "removed": [
-     "Stand at the pool's edge and look up at the iwan, the recessed portico where the carved columns cluster. The wood is elm, brought from Russia, and the painted patterns were restored using traditional pigment techniques."
-    ],
-    "added": [
-     "Stand at the pool's edge and look up at the iwan, the recessed portico where the carved columns cluster. The painted patterns were restored using traditional pigment techniques."
-    ]
-   }
-  ]
- },
  "bukhara-bukhara-night-race": {
   "steps": [
-   {
-    "from": "25ff7d410a24",
-    "to": "fe2c7eef1eaa",
-    "at": "2026-10-17T21:06:03.756Z",
-    "removed": [
-     "- **Poi Kalyan ensemble:** the Kalyan Minaret dates from 1127 and stands roughly 46 metres tall, between the Kalyan Mosque and the Mir-i-Arab Madrasa. Its banded brickwork shows clearly under lights.\n- **Lyabi-Hauz:** a stone-edged pool from the 16th and 17th centuries, ringed by old mulberry trees and teahouse platforms, with the Nadir Divan-Begi Madrasa on one side.\n- **The trading domes:** brick-domed bazaars such as Toqi Zargaron (the jewellers' dome) built over old crossroads.\n- **The Ark:** the walled fortress of the former emirs, with a long sloping ramp up to its gate.\n- **Bolo Hauz Mosque and the Samanid Mausoleum:** both a short distance west of the Ark, the mausoleum being one of the oldest buildings in Central Asia."
-    ],
-    "added": [
-     "- **Poi Kalyan ensemble:** the Kalyan Minaret, which dates from 1127 and stands roughly 46 metres tall, rises between the Kalyan Mosque and the Mir-i-Arab Madrasa. Its banded brickwork shows clearly under lights.\n- **Lyabi-Hauz:** a stone-edged pool from the 16th and 17th centuries, ringed by old mulberry trees and teahouse platforms, with the Nadir Divan-Begi Madrasa on one side.\n- **The trading domes:** brick-domed bazaars such as Toqi Zargaron (the jewellers' dome) built over old crossroads.\n- **The Ark:** the walled fortress of the former emirs, with a long sloping ramp up to its gate.\n- **Bolo Hauz Mosque and the Samanid Mausoleum:** both a short distance west of the Ark, the mausoleum being one of the oldest buildings in Central Asia."
-    ]
-   },
    {
     "from": "fe2c7eef1eaa",
     "to": "1442f9bcd3fc",
@@ -6168,34 +5744,8 @@
    }
   ]
  },
- "bukhara-kalan-mosque": {
-  "steps": [
-   {
-    "from": "d1a91924433c",
-    "to": "aafae79b2977",
-    "at": "2026-10-17T21:06:10.904Z",
-    "removed": [
-     "The courtyard is ringed by a colonnade carrying 288 small domes, each one lighting a bay below. At the far end, a tiled iwan portal frames the entrance, its turquoise and cobalt majolica largely original 16th-century work. The blue-ribbed dome over the mihrab chamber is visible from across the old city."
-    ],
-    "added": [
-     "The courtyard is ringed by a colonnade carrying many small domes, each one lighting a bay below. At the far end, a tiled iwan portal frames the entrance, its turquoise and cobalt majolica largely original 16th-century work. The blue-ribbed dome over the mihrab chamber is visible from across the old city."
-    ]
-   }
-  ]
- },
  "bukhara-toqi-zargaron": {
   "steps": [
-   {
-    "from": "985912f9f90b",
-    "to": "11f5618a1924",
-    "at": "2026-10-17T21:06:21.402Z",
-    "removed": [
-     "Toqi Zargaron is open 24 hours every day, though the stalls themselves keep more normal shopping hours, roughly mid-morning to early evening. The structure itself, and its atmosphere, changes completely depending on when you arrive."
-    ],
-    "added": [
-     "Toqi Zargaron is open 24 hours every day, though the stalls themselves keep more normal shopping hours. The structure itself, and its atmosphere, changes completely depending on when you arrive."
-    ]
-   },
    {
     "from": "11f5618a1924",
     "to": "4d92b84081a1",
@@ -6235,23 +5785,6 @@
    }
   ]
  },
- "bukit-timah-bukit-timah-nature-reserve-visitor-centre": {
-  "steps": [
-   {
-    "from": "73e1be64c59a",
-    "to": "9aa1fe3fee0e",
-    "at": "2026-10-17T21:06:31.290Z",
-    "removed": [
-     "The Visitor Centre itself is small but worth ten minutes, dioramas and displays explain the reserve's role as a water catchment and its surprising biodiversity, including long-tailed macaques, flying lemurs, and over 800 plant species packed into a few square kilometres.",
-     "The mistake most first-timers make is treating this like a quick photo stop. Give the summit hike at least 90 minutes round trip, and wear shoes you don't mind getting muddy, afternoon showers roll in often enough that the paved sections turn slick."
-    ],
-    "added": [
-     "The Visitor Centre itself is small but worth ten minutes, dioramas and displays explain the reserve's role as a water catchment and its surprising biodiversity, including long-tailed macaques, flying lemurs, and a dense variety of plant life packed into a few square kilometres.",
-     "The mistake most first-timers make is treating this like a quick photo stop. Give the summit hike plenty of time round trip, and wear shoes you don't mind getting muddy, afternoon showers roll in often enough that the paved sections turn slick."
-    ]
-   }
-  ]
- },
  "bukit-timah-bukit-timah-plaza": {
   "steps": [
    {
@@ -6263,21 +5796,6 @@
     ],
     "added": [
      "Give the mall itself as much time as your errands need. Add more time if you combine it with the food centre or a walk nearby."
-    ]
-   }
-  ]
- },
- "bukit-timah-murugan-hill-temple": {
-  "steps": [
-   {
-    "from": "f69bfdbaa431",
-    "to": "d6fa7d683430",
-    "at": "2026-10-17T21:06:40.862Z",
-    "removed": [
-     "- Remove your shoes before stepping onto the temple floor; racks near the entrance are for leaving them.\n- Dress modestly: shoulders and knees covered is the safe default.\n- Photography is generally fine in the outer courtyard, but ask before photographing the inner sanctum or people in prayer.\n- Offerings of flowers, fruit, or coconuts are sold by vendors near temples like this if you want to make one; it's not required.\n- Keep voices low near the sanctum, particularly during active prayer sessions in the morning and evening windows."
-    ],
-    "added": [
-     "- Remove your shoes before stepping onto the temple floor; racks near the entrance are for leaving them.\n- Dress modestly: shoulders and knees covered is the safe default.\n- Photography is generally fine in the outer courtyard, but ask before photographing the inner sanctum or people in prayer.\n- If you'd like to make an offering, flowers, fruit, or coconuts are traditional choices; it's not required.\n- Keep voices low near the sanctum, particularly during active prayer sessions in the morning and evening windows."
     ]
    }
   ]
@@ -7046,19 +6564,6 @@
  "cameron-highlands-lavender-garden-cameron-lavender": {
   "steps": [
    {
-    "from": "6334d2f6d0d8",
-    "to": "2524c94ee1e3",
-    "at": "2026-10-17T21:06:54.202Z",
-    "removed": [
-     "Don't expect a botanical garden's scale. This is a small, packed attraction, and most people move through it in under 90 minutes.",
-     "Cameron Lavender sits just outside Brinchang, on the road network that links Tanah Rata, Brinchang and the strawberry/tea estate strip most visitors already drive through. It's addressed simply as 59, Tanah Rata, 39000 Brinchang."
-    ],
-    "added": [
-     "Don't expect a botanical garden's scale. This is a small, packed attraction that doesn't take long to see.",
-     "Cameron Lavender sits just outside Brinchang, on the road network that links Tanah Rata, Brinchang and the strawberry/tea estate strip most visitors already drive through."
-    ]
-   },
-   {
     "from": "2524c94ee1e3",
     "to": "ad6b918558ca",
     "at": "2026-10-31T22:01:01.305Z",
@@ -7140,34 +6645,8 @@
    }
   ]
  },
- "cancun-yamil-lu-um": {
-  "steps": [
-   {
-    "from": "c19beadb9ddc",
-    "to": "bb94305bd1b3",
-    "at": "2026-10-17T21:07:02.061Z",
-    "removed": [
-     "Don't expect Chichén Itzá. This is a pair of compact limestone structures on a sandy rise, and most people spend 20 to 30 minutes here. What you get is space. Big tour groups skip it, so you often have the stones and the view out over the turquoise water to yourself."
-    ],
-    "added": [
-     "Don't expect Chichén Itzá. This is a pair of compact limestone structures on a sandy rise, and a visit here is brief rather than a half-day outing. What you get is space. Big tour groups skip it, so you often have the stones and the view out over the turquoise water to yourself."
-    ]
-   }
-  ]
- },
  "cannes-abbaye-de-lerins": {
   "steps": [
-   {
-    "from": "adc787045544",
-    "to": "a4c671d6d105",
-    "at": "2026-10-17T21:07:11.617Z",
-    "removed": [
-     "Weekdays between 9am and 10am are the calmest hours on the island, right as the first boats land. Weekends stay busy nearly all day, with the heaviest crowds between 11am and 5pm."
-    ],
-    "added": [
-     "Weekdays between 9am and 10am are the calmest hours on the island, right as the first boats land. Weekends are busiest between 11am and 5pm, with crowds easing off outside that window."
-    ]
-   },
    {
     "from": "a4c671d6d105",
     "to": "d72108079beb",
@@ -7177,21 +6656,6 @@
     ],
     "added": [
      "Weekdays between 9am and 10am are the calmest hours on the island, right as the first boats land. Weekends are busiest in the late morning and into the afternoon, with crowds easing off outside that window."
-    ]
-   }
-  ]
- },
- "cannes-croix-des-gardes": {
-  "steps": [
-   {
-    "from": "5f5ebf8dafc3",
-    "to": "82c6db49f260",
-    "at": "2026-10-17T21:07:20.983Z",
-    "removed": [
-     "The hill takes its name from a stone cross planted at its 164-metre summit, a marker that has stood watch over the bay since medieval times when guards used it to spot approaching ships. That cross is still the destination most walkers aim for, and the payoff at the top is a genuinely wide panorama, not a glimpse between buildings."
-    ],
-    "added": [
-     "The hill takes its name from a stone cross planted at its summit, a marker that has stood watch over the bay since medieval times when guards used it to spot approaching ships. That cross is still the destination most walkers aim for, and the payoff at the top is a genuinely wide panorama, not a glimpse between buildings."
     ]
    }
   ]
@@ -7218,36 +6682,6 @@
     ],
     "added": [
      "Avoid weekend afternoons and evenings: the precinct gets busy from 9am through 9pm on Saturdays and Sundays, filling with joggers, cyclists and families out for the sea breeze. Even so, arriving early still gets you a stretch of promenade largely to yourself, even on weekends."
-    ]
-   }
-  ]
- },
- "causeway-bay-fashion-walk-food-street": {
-  "steps": [
-   {
-    "from": "c89d97ed3213",
-    "to": "cdd8cc6f84d2",
-    "at": "2026-10-17T21:07:32.116Z",
-    "removed": [
-     "Fashion Walk sits in the heart of Causeway Bay, a few minutes' walk from Causeway Bay MTR Station (Island Line), exit F1 or F2 puts you closest to the shopping strip. From there, follow the signs toward Kingston Street and Cleveland Street, where the Fashion Walk cluster of shops and eateries fans out."
-    ],
-    "added": [
-     "Fashion Walk sits a few minutes' walk from Causeway Bay MTR Station (Island Line); exit F1 or F2 puts you closest to the shopping strip. From there, follow the signs toward Kingston Street and Cleveland Street, where the Fashion Walk cluster of shops and eateries fans out."
-    ]
-   }
-  ]
- },
- "causeway-bay-tin-hau-temple-causeway-bay": {
-  "steps": [
-   {
-    "from": "97a52842275b",
-    "to": "eaf8bde4cfab",
-    "at": "2026-10-17T21:07:46.631Z",
-    "removed": [
-     "The temple gets busier between 11am and 3pm, when local worshippers and curious visitors overlap. If you want photos without people in frame, arrive before 10am."
-    ],
-    "added": [
-     "The temple gets busier later in the morning and into the afternoon, as local worshippers and curious visitors overlap. If you want photos without people in frame, arrive before 10am."
     ]
    }
   ]
@@ -7281,17 +6715,6 @@
  "central-central-mid-levels-escalators": {
   "steps": [
    {
-    "from": "e6bf45ded385",
-    "to": "3ad8fe10d7f9",
-    "at": "2026-10-17T21:07:55.214Z",
-    "removed": [
-     "The escalators run 6am to midnight daily, but direction changes through the day. Downhill service runs roughly 6–10am for the morning commute; uphill service takes over from about 10:20am until midnight."
-    ],
-    "added": [
-     "The escalators run 6am to midnight daily, but direction changes through the day, running downhill in the morning for the commute into Central before switching to uphill for the rest of the day and evening."
-    ]
-   },
-   {
     "from": "3ad8fe10d7f9",
     "to": "f20a211e2f0f",
     "at": "2026-11-02T21:47:18.093Z",
@@ -7319,36 +6742,6 @@
     ],
     "added": [
      "[FAQ 1] Q: What are the best hours to avoid crowds at Cupping Room? A: Go on a weekday between 8am and 9am, right after opening — that's the quietest window in the forecast. Weekend afternoons from noon to 5pm are the busiest, so avoid arriving then if you want a table without waiting."
-    ]
-   }
-  ]
- },
- "central-lan-kwai-fong": {
-  "steps": [
-   {
-    "from": "0608ed68befd",
-    "to": "4fdcfd947aa1",
-    "at": "2026-10-17T21:08:09.886Z",
-    "removed": [
-     "The Chinese name, 蘭桂坊, pairs orchid (lan) and osmanthus (kwai) with fong, an old word for a lane or square. Take a look at the name before you picture a garden. What you get is neon, stacked signage and a crowd holding drinks in the middle of the road."
-    ],
-    "added": [
-     "The Chinese name, 蘭桂坊, pairs orchid (lan) and osmanthus (kwai) with fong, an old word for a lane or square. Don't let the name fool you into picturing a garden. What you get is neon, stacked signage and a crowd holding drinks in the middle of the road."
-    ]
-   }
-  ]
- },
- "central-man-mo-temple": {
-  "steps": [
-   {
-    "from": "794be5a29781",
-    "to": "dbed582c642a",
-    "at": "2026-10-17T21:08:23.589Z",
-    "removed": [
-     "Crowds are heaviest on weekends between 11am and 4pm, when tour groups tend to funnel through alongside independent travelers. If you're visiting on a Saturday or Sunday, aim for the 8–9am window right at opening instead."
-    ],
-    "added": [
-     "Crowds are heaviest on weekends between 11am and 4pm, when tour groups tend to funnel through alongside independent travelers. If you're visiting on a Saturday or Sunday, aim to arrive right at opening, around 8am, instead."
     ]
    }
   ]
@@ -7431,21 +6824,6 @@
    }
   ]
  },
- "chengdu-people-s-park": {
-  "steps": [
-   {
-    "from": "2cdd5087fb99",
-    "to": "13059d1f7e00",
-    "at": "2026-10-17T21:08:32.359Z",
-    "removed": [
-     "Payment is simple and cheap, paid to the server rather than up front. Mobile payment via WeChat or Alipay is standard if you have a Chinese payment app set up; otherwise small cash works fine."
-    ],
-    "added": [
-     "Tea is paid for afterward, to the server rather than up front. Mobile payment via WeChat or Alipay is standard if you have a Chinese payment app set up; otherwise small cash works fine."
-    ]
-   }
-  ]
- },
  "chennai-arulmigu-marundeeswarar-temple": {
   "steps": [
    {
@@ -7513,17 +6891,6 @@
  "chennai-snow-kingdom": {
   "steps": [
    {
-    "from": "d09f804218cf",
-    "to": "ebda6536ffaa",
-    "at": "2026-10-17T21:08:45.291Z",
-    "removed": [
-     "Weekday visits are noticeably calmer across the full 10am–8pm window. Weekends are a different story, crowds build steadily from 12pm, peaking around 7pm, with long queues for jackets, boots, and the sled slope."
-    ],
-    "added": [
-     "Weekday visits are noticeably calmer across the full 10am–8pm window. Weekends are a different story, crowds build steadily from 12pm, peaking in the afternoon before tapering toward closing time, with long queues for jackets, boots, and the sled slope."
-    ]
-   },
-   {
     "from": "ebda6536ffaa",
     "to": "ec5d50951c4a",
     "at": "2026-11-07T22:29:02.385Z",
@@ -7532,23 +6899,6 @@
     ],
     "added": [
      "Snow Kingdom is built for families with kids, couples looking for a novelty date spot, and anyone in Chennai craving a physical break from the heat. It's less a destination for serious thrill-seekers than a sensory reset, cold air, snow underfoot, and a brief escape from the Bay of Bengal heat."
-    ]
-   }
-  ]
- },
- "chennai-thiru-vi-ka-park": {
-  "steps": [
-   {
-    "from": "2eea85ce6472",
-    "to": "440ae8db675c",
-    "at": "2026-10-17T21:08:57.775Z",
-    "removed": [
-     "Thiru Vi Ka Park sits on Thuru Vi Ka Park Road in Shenoy Nagar, a residential pocket of central Chennai. It's a walled, gated green space built around a walking track, not a garden of monuments or ruins. Locals use it as a fitness loop: joggers, walkers, and older residents doing morning stretches on the grass verges. The pond and landscaped beds inside make it a step up from a bare municipal ground, which is why it holds a strong 4.5 rating across over 2,000 reviews.",
-     "Getting there is straightforward by autorickshaw or taxi to Shenoy Nagar; the park address (No 13, Thuru Vi Ka Park Road) is well known to local drivers. Shenoy Nagar Metro station, on the Chennai Metro Blue Line, is the nearest rail link, putting you within a short auto ride of the gate. Pair a morning visit here with breakfast at one of the small idli-and-filter-coffee stalls that dot the surrounding residential streets, a low-key way to see how the neighbourhood actually runs its day."
-    ],
-    "added": [
-     "Thiru Vi Ka Park sits on Thiru Vi Ka Park Road in Shenoy Nagar, a residential pocket of central Chennai. It's a walled, gated green space built around a walking track, not a garden of monuments or ruins. Locals use it as a fitness loop: joggers, walkers, and older residents doing morning stretches on the grass verges. The pond and landscaped beds inside make it a step up from a bare municipal ground, which is why it holds a strong 4.5 rating across over 2,000 reviews.",
-     "Getting there is straightforward by autorickshaw or taxi to Shenoy Nagar; the park address (No 13, Thuru Vi Ka Park Road) is well known to local drivers. Shenoy Nagar Metro station, on the Chennai Metro Blue Line, is the nearest rail link, putting you within a short auto ride of the gate. Pair a morning visit here with a walk through the surrounding residential streets afterward, a low-key way to see how the neighbourhood actually runs its day."
     ]
    }
   ]
@@ -8243,6 +7593,39 @@
     ],
     "added": [
      "- It staged the opening match of the 2015 Cricket World Cup.\n- Brendon McCullum hit the fastest century in Test history here, off 54 balls against Australia in 2016.\n- It hosted the final of the 2022 Women's Cricket World Cup.\n- New Zealand have also beaten India in a Test at this ground."
+    ]
+   },
+   {
+    "from": "e876ebb600cf",
+    "to": "9b148c25d826",
+    "at": "2026-12-02T05:01:34.357Z",
+    "removed": [
+     "[DESCRIPTION] The BLACKCAPS v India Test Match in Christchurch takes place from Friday, 27 November to Tuesday, 1 December 2026.",
+     "[QUICK ANSWER] The BLACKCAPS v India Test Match in Christchurch takes place from Friday, 27 November to Tuesday, 1 December 2026. Christchurch's Test ground is Hagley Oval, a grass-banked oval inside Hagley Park on the western edge of the city centre. New Zealand Cricket publishes the venue, session times and ticket links on its official site.",
+     "[FAQ 1] Q: When is the BLACKCAPS v India Test in Christchurch? A: It runs from Friday, 27 November to Tuesday, 1 December 2026. Saturday and Sunday are days two and three.",
+     "[FAQ 2] Q: Where is the match played? A: Christchurch's Test cricket is played at Hagley Oval, in the south-east corner of Hagley Park on the western edge of the city centre. New Zealand Cricket publishes the venue details and ticket links on its official site.",
+     "The calendar for this one is unusually kind to fans. The Test starts on Friday, 27 November 2026 and runs to Tuesday, 1 December, so days two and three fall on Saturday and Sunday.",
+     "That shape matters for how the ground fills. Weekend days at a New Zealand Test usually draw the biggest local crowds. Monday and Tuesday depend on the match: if it reaches a fifth day with a result still open, the closing session can be the most tense cricket of the week.",
+     "India touring means a second crowd on top of the local one. New Zealand has a large Indian community, and Indian fans travel well for Test cricket. Expect tricolours alongside the black shirts, and plenty of noise from both.",
+     "A Test day at Hagley runs closer to a picnic than a stadium visit. Most spectators claim a patch of grass bank and stay put, so seating depends on the ticket type rather than a numbered seat for everyone. Regulars usually bring:",
+     "Tickets are sold through New Zealand Cricket's official channels, and the ground's conditions of entry, including bag and food rules, sit alongside them. Tipping is not expected at food stalls or bars.",
+     "New Zealand is on daylight saving time during the Test, which puts Christchurch seven and a half hours ahead of India. A morning start at Hagley lands in the small hours in Mumbai or Delhi.",
+     "That gap is one reason travelling Indian fans value being at the ground. Back home, the first session plays out overnight. Here, it is a mid-morning on the grass with coffee from a nearby café and the whole day in front of you.",
+     "If the match finishes early, these fill a spare day easily. Two-day and three-day finishes have happened at Hagley before, so many travellers leave the final days of their trip loose."
+    ],
+    "added": [
+     "[DESCRIPTION] The BLACKCAPS v India Test Match in Christchurch was set for Friday, 27 November to Tuesday, 1 December 2026 at Hagley Oval.",
+     "[QUICK ANSWER] The BLACKCAPS v India Test Match in Christchurch was set for Friday, 27 November to Tuesday, 1 December 2026. Christchurch's Test ground is Hagley Oval, a grass-banked oval inside Hagley Park on the western edge of the city centre. Saturday and Sunday fell on days two and three.",
+     "[FAQ 1] Q: When is the BLACKCAPS v India Test in Christchurch? A: It was scheduled to run from Friday, 27 November to Tuesday, 1 December 2026. Saturday and Sunday were days two and three.",
+     "[FAQ 2] Q: Where is the match played? A: The Test was set for Hagley Oval. The ground sits in the south-east corner of Hagley Park on the western edge of the city centre.",
+     "The calendar for this one was unusually kind to fans. The Test was scheduled to start on Friday, 27 November 2026 and finish on Tuesday, 1 December, so days two and three fell on Saturday and Sunday.",
+     "That shape matters at a Test. Weekend days at a New Zealand Test usually draw the biggest local crowds. Monday and Tuesday depend on the match: if a Test reaches a fifth day with a result still open, the closing session can be the most tense cricket of the week.",
+     "An India tour typically brings a second crowd on top of the local one. New Zealand has a large Indian community, and Indian fans travel well for Test cricket, so tricolours usually sit alongside the black shirts, with plenty of noise from both.",
+     "A Test day at Hagley feels closer to a picnic than a stadium visit. Most spectators claim a patch of grass bank and stay put, so seating depends on the ticket type rather than a numbered seat for everyone. Regulars usually bring:",
+     "Tickets for this Test were sold through New Zealand Cricket's official channels. The ground's conditions of entry set out bag and food rules. Tipping is not expected at food stalls or bars.",
+     "New Zealand is on daylight saving time in late November, which puts Christchurch seven and a half hours ahead of India. A morning start at Hagley lands in the small hours in Mumbai or Delhi.",
+     "That gap is one reason travelling Indian fans value being at the ground. Back home, the first session plays out overnight. Here, it is a mid-morning on the grass with coffee from a nearby café and the whole day ahead.",
+     "When a Test finishes early, these fill a spare day easily. Two-day and three-day finishes have happened at Hagley before, so many travellers leave the final days of a trip loose."
     ]
    }
   ]
@@ -12853,6 +12236,49 @@
    }
   ]
  },
+ "hong-kong-simple-plan-bigger-than-you-think-tour": {
+  "steps": [
+   {
+    "from": "6ee37f8a67b2",
+    "to": "4abf78edc405",
+    "at": "2026-12-02T05:01:34.360Z",
+    "removed": [
+     "[DESCRIPTION] Simple Plan - Bigger Than You Think! Tour plays Hong Kong on Tuesday, December 1, 2026, with the Montreal pop-punk band stopping in the city on this run.",
+     "[QUICK ANSWER] Simple Plan - Bigger Than You Think! Tour plays Hong Kong on Tuesday, December 1, 2026, with the Montreal pop-punk band stopping in the city on this run. The facts we have do not name a venue or ticket seller, so confirm the venue, door times and tickets on Simple Plan's official site, and buy only through the link it gives.",
+     "[FAQ 1] Q: When does Simple Plan play Hong Kong on the Bigger Than You Think! Tour? A: The announced date is Tuesday, 1 December 2026. Confirm door and show times on Simple Plan's official site.",
+     "[FAQ 2] Q: Where is the Hong Kong show held? A: Our facts don't name the venue. Check Simple Plan's official site for the venue and its official ticket link.",
+     "[FAQ 3] Q: How do I buy tickets safely? A: Use only the ticket seller linked from the band's official site. Hong Kong shows are often sold through local platforms like Cityline, HK Ticketing or Ticketflap. Be wary of resale offers on social media, especially for named or QR-code e-tickets.",
+     "[FAQ 4] Q: How do I get home after the concert? A: Take the MTR with an Octopus card or a contactless bank card, and check last-train times for your line before the show, since service ends shortly after midnight. Red taxis cover most of the city. Have your address written in Chinese.",
+     "Simple Plan bring the Bigger Than You Think! Tour to Hong Kong on 1 December 2026. That date is a Tuesday, so this is a school-night show. Plan your work, flights and hotel check-out around a late finish.",
+     "The band formed in Montreal in 1999. Their 2002 debut, *No Pads, No Helmets... Just Balls*, and 2004's *Still Not Getting Any...* carried them across Asia. Expect a crowd that grew up on these songs:",
+     "We don't have the setlist or any support acts, so don't plan your night around one song.",
+     "Our facts list the city and date only. Hong Kong concerts are usually sold through local platforms such as Cityline, HK Ticketing or Ticketflap. Which one sells this show, and where it is held, is on the band's official site. Confirm timing and tickets there and follow its link rather than searching for sellers yourself.",
+     "Resale listings on social media are where fans in Hong Kong most often get caught out. Many local shows use named or QR-code e-tickets. Check the ticket terms before you buy from anyone except the official outlet. Prices sit with the official seller as well. Read them there, not on a reposted screenshot.",
+     "- **Pay with an Octopus card** or a contactless bank card at the gates. Tap in and tap out. The Octopus also works in convenience stores and many food stalls near venues.\n- **Don't eat or drink** in paid areas of the MTR or on trains. Station staff enforce this, and that includes the drink you're finishing after the gig.\n- **Stand right, walk left** on escalators, and keep to the queue lines painted on the platform.\n- **Check last-train times** for your line in the MTR app before the show. Lines stop running shortly after midnight, and a Tuesday encore can run close to that.",
+     "Taxis are colour-coded by area. Red ones cover most of the city, green ones the New Territories and blue ones Lantau. Have your hotel's address written in Chinese to show the driver. Ride-hailing apps work too, but surge pricing after a big show is common.",
+     "On a Tuesday night, eat before the doors open. Harbourside neighbourhoods like Tsim Sha Tsui and Wan Chai have cha chaan teng diners serving milk tea and pork-chop buns into the evening. Christmas lights usually go up along the Victoria Harbour waterfront in late November. The Tsim Sha Tsui Promenade is an easy walk after the show if your route home passes through Kowloon.",
+     "Flying in for the gig? Book a hotel near an MTR interchange such as Admiralty, Central or Mong Kok. From there you can reach most of the city without changing trains more than once."
+    ],
+    "added": [
+     "[DESCRIPTION] Simple Plan - Bigger Than You Think! Tour was set for Hong Kong on Tuesday, December 1, 2026, a stop by the Montreal pop-punk band on this run.",
+     "[QUICK ANSWER] Simple Plan - Bigger Than You Think! Tour was set for Hong Kong on Tuesday, December 1, 2026, with the Montreal pop-punk band stopping in the city on this run. The announcement named the city and date but no venue, door times or ticket seller. Hong Kong concerts are usually sold through local platforms such as Cityline, HK Ticketing or Ticketflap.",
+     "[FAQ 1] Q: When does Simple Plan play Hong Kong on the Bigger Than You Think! Tour? A: The announced date was Tuesday, 1 December 2026. No door or show times were given with the date.",
+     "[FAQ 2] Q: Where is the Hong Kong show held? A: The announcement for the Hong Kong date named no venue. Most of the city's concert venues are reached by MTR.",
+     "[FAQ 3] Q: How do I buy tickets safely? A: The safe route for any tour date is the official outlet linked from the band's own site. Hong Kong shows are often sold through local platforms like Cityline, HK Ticketing or Ticketflap. Resale offers on social media are a common risk, especially for named or QR-code e-tickets.",
+     "[FAQ 4] Q: How do I get home after the concert? A: The MTR takes an Octopus card or a contactless bank card, and service ends shortly after midnight. Red taxis cover most of the city, and drivers find it easiest when shown an address written in Chinese.",
+     "Simple Plan's Bigger Than You Think! Tour was set to reach Hong Kong on 1 December 2026. The date fell on a Tuesday, making it a school-night show.",
+     "The band formed in Montreal in 1999. Their 2002 debut, *No Pads, No Helmets... Just Balls*, and 2004's *Still Not Getting Any...* carried them across Asia. The songs most associated with the band include:",
+     "The announcement named no setlist and no support acts.",
+     "The announcement gave the city and date only. Hong Kong concerts are usually sold through local platforms such as Cityline, HK Ticketing or Ticketflap, and the official outlet for a tour date is the one linked from the band's own site.",
+     "Resale listings on social media are where fans in Hong Kong most often get caught out. Many local shows use named or QR-code e-tickets, which come with their own transfer terms. Face-value prices are set by the official seller, and reposted screenshots of them are often out of date or wrong.",
+     "- **Octopus cards** and contactless bank cards work at the gates. Passengers tap in and tap out. The Octopus also works in convenience stores and many food stalls near venues.\n- **No eating or drinking** is allowed in paid areas of the MTR or on trains. Station staff enforce this, and that includes a drink being finished after a gig.\n- **Stand right, walk left** is the custom on escalators, and passengers keep to the queue lines painted on the platform.\n- **Last-train times** for each line are listed in the MTR app. Lines stop running shortly after midnight, and a late weeknight encore can come close to that.",
+     "Taxis are colour-coded by area. Red ones cover most of the city, green ones the New Territories and blue ones Lantau. Drivers find it easiest when shown a hotel's address written in Chinese. Ride-hailing apps work too, but surge pricing after a big show is common.",
+     "Harbourside neighbourhoods like Tsim Sha Tsui and Wan Chai have cha chaan teng diners serving milk tea and pork-chop buns into the evening. Christmas lights usually go up along the Victoria Harbour waterfront in late November. The Tsim Sha Tsui Promenade is an easy evening walk for anyone heading home through Kowloon.",
+     "Hotels near an MTR interchange such as Admiralty, Central or Mong Kok put most of the city within reach without changing trains more than once."
+    ]
+   }
+  ]
+ },
  "hong-kong-the-weeknd-after-hours-til-dawn-tour": {
   "steps": [
    {
@@ -13582,6 +13008,47 @@
      "Friday rush hour shapes evenings at Zorlu. Many people pay for transit with an **Istanbulkart**, a reloadable card sold and topped up at machines in metro stations. One card can pay for several people on the same ride, which helps a group heading home together after the encore.",
      "Cards and contactless payment work across Zorlu Center's restaurants and bars, so cash is rarely needed inside. Turkish concert crowds sing along loudly to the hits they know. Fans often eat in the mall first, because the halls downstairs have nowhere to sit down for a meal.",
      "After shows, crowds head for Gayrettepe all at once. Some people let the first wave pass over a drink upstairs. Others walk down towards Beşiktaş, where the bars along the waterfront stay open late."
+    ]
+   }
+  ]
+ },
+ "istanbul-pubg-mobile-global-championship-2026": {
+  "steps": [
+   {
+    "from": "7e1d4a0bb95a",
+    "to": "e6a81cb354d1",
+    "at": "2026-12-02T05:01:34.363Z",
+    "removed": [
+     "[DESCRIPTION] The PUBG Mobile Global Championship 2026 takes place in Istanbul, Turkey, with dates announced as November 1 to December 1, 2026.",
+     "[QUICK ANSWER] The PUBG Mobile Global Championship 2026 takes place in Istanbul, Turkey, with dates announced as November 1 to December 1, 2026. The organiser publishes the venue, match schedule and ticket links on its official PUBG Mobile esports channels. Fans coming in from East and Southeast Asia usually treat the trip as a week of Istanbul sightseeing built around the match days they want to see live.",
+     "[FAQ 1] Q: When is the PUBG Mobile Global Championship 2026? A: The announced dates are November 1 to December 1, 2026, in Istanbul. The tournament runs in stages across that month, and the Grand Finals traditionally close it.",
+     "[FAQ 2] Q: Where are tickets and the venue listed? A: The organiser publishes the venue, schedule and ticket links on its official PUBG Mobile esports site and social channels. Current prices and seating categories are on the ticket listing itself.",
+     "[FAQ 3] Q: How do I get from Istanbul Airport to the city centre? A: Take the M11 metro from Istanbul Airport (IST) to Gayrettepe and change to the M2 line for Levent, Şişli and Taksim. An Istanbulkart covers the metro, trams, buses and ferries.",
+     "[FAQ 5] Q: What is there to do in Istanbul between match days? A: Take a Bosphorus ferry from Kabataş or Eminönü, or ride the tram to Sultanahmet for Hagia Sophia and the Blue Mosque. Many fans watch the earlier stages on PUBG Mobile Esports' YouTube streams in between.",
+     "The calendar is long. The PUBG Mobile Global Championship 2026 is set for November 1 to December 1, 2026, in Istanbul. That is a full month of international battle royale, and very few fans stay for all of it.",
+     "PMGC traditionally runs in stages. A group or league phase whittles down the field, and a Grand Finals weekend closes the event. Every match drops a lobby of four-player squads onto the same map, and points come from placement and eliminations. You don't need to follow a single team to get the scoring after a couple of rounds.",
+     "The championship draws a heavy following from East and Southeast Asia. In the stands that means team flags, cheer chants in several languages, and a crowd that reacts to every late-circle fight.",
+     "The organiser publishes the venue, the stage-by-stage schedule and ticket links on its official PUBG Mobile esports site and social channels. The PMGC ticket listing has the current prices and seating categories.",
+     "Most travelling fans plan around the finals weekend. The earlier stages tend to be easier to get into and suit anyone in town on a shorter visit.",
+     "Esports crowds in Istanbul are loud and organised. Fan groups usually sit together in team colours, and the noise peaks during final-circle rotations, not kills in the early game. If you want the communal experience, sit near your region's flag block.",
+     "- **Phones and power banks:** venues usually allow them, and fans film the big plays. Large banners and poles often face stricter rules at security.\n- **Food:** match days run long, so attendees often pick up a döner or simit near the metro on the way in.\n- **Paying:** cards are accepted almost everywhere in central Istanbul. Small cafés and street vendors are where Turkish lira cash comes in handy.\n- **Off days:** ferries from Kabataş or Eminönü cross the Bosphorus in about 20 minutes. Sultanahmet's Hagia Sophia and Blue Mosque are a tram ride away.",
+     "Matches between sessions are streamed on PUBG Mobile Esports' YouTube channels in several languages. Many fans watch the group stage from their hotel and save the arena for the decisive days."
+    ],
+    "added": [
+     "[DESCRIPTION] The PUBG Mobile Global Championship 2026 was set for November 1 to December 1, 2026, in Istanbul, Turkey, with the Grand Finals closing the month.",
+     "[QUICK ANSWER] The PUBG Mobile Global Championship 2026 was set for November 1 to December 1, 2026, in Istanbul, Turkey. The tournament was organised in stages, with the Grand Finals at the end. Fans coming in from East and Southeast Asia usually treat a PMGC trip as a week of Istanbul sightseeing built around the match days they want to see live.",
+     "[FAQ 1] Q: When is the PUBG Mobile Global Championship 2026? A: The announced dates were November 1 to December 1, 2026, in Istanbul. The tournament was planned in stages across that month, and the Grand Finals traditionally close PMGC.",
+     "[FAQ 2] Q: Where are tickets and the venue listed? A: Tickets were sold through the PMGC ticket listing, with prices set by seating category. Large esports productions in Istanbul usually use indoor arenas on the European side, which the metro serves.",
+     "[FAQ 3] Q: How do I get from Istanbul Airport to the city centre? A: The M11 metro runs from Istanbul Airport (IST) to Gayrettepe, where it connects with the M2 line for Levent, Şişli and Taksim. An Istanbulkart covers the metro, trams, buses and ferries.",
+     "[FAQ 5] Q: What is there to do in Istanbul between match days? A: Bosphorus ferries leave from Kabataş and Eminönü, and the tram goes to Sultanahmet for Hagia Sophia and the Blue Mosque. PUBG Mobile Esports also streams its tournaments on YouTube in several languages.",
+     "The calendar was long. The PUBG Mobile Global Championship 2026 was set for November 1 to December 1, 2026, in Istanbul. That made a full month of international battle royale, and few travelling fans stay for the whole of any tournament that long.",
+     "PMGC is traditionally organised in stages. A group or league phase whittles down the field, and a Grand Finals weekend closes the event. Every match drops a lobby of four-player squads onto the same map, and points come from placement and eliminations. The scoring makes sense after a couple of rounds, even without a favourite team.",
+     "The championship draws a heavy following from East and Southeast Asia. In the stands that usually means team flags, cheer chants in several languages, and a crowd that reacts to every late-circle fight.",
+     "Tickets were sold through the PMGC ticket listing, with prices set by seating category and stage.",
+     "The finals weekend is usually the main draw for travelling fans. Earlier stages tend to be easier to get into and suit anyone in town on a shorter visit.",
+     "Esports crowds in Istanbul are loud and organised. Fan groups usually sit together in team colours, and the noise peaks during final-circle rotations, not kills in the early game. The most communal seats are usually near a region's flag block.",
+     "- **Phones and power banks:** venues usually allow them, and fans film the big plays. Large banners and poles often face stricter rules at security.\n- **Food:** match days are long, so attendees often pick up a döner or simit near the metro on the way in.\n- **Paying:** cards are accepted almost everywhere in central Istanbul. Small cafés and street vendors are where Turkish lira cash comes in handy.\n- **Off days:** ferries from Kabataş or Eminönü cross the Bosphorus in about 20 minutes. Sultanahmet's Hagia Sophia and Blue Mosque are a tram ride away.",
+     "PUBG Mobile Esports streams its tournaments on YouTube in several languages. Many fans follow the group stage from their hotel and save the arena for the decisive days."
     ]
    }
   ]
@@ -21318,6 +20785,43 @@
    }
   ]
  },
+ "phnom-penh-dough-sokheng-festival-kite-flying-festival": {
+  "steps": [
+   {
+    "from": "07465b168ca8",
+    "to": "589cb5f7e0b8",
+    "at": "2026-12-02T05:01:34.366Z",
+    "removed": [
+     "[DESCRIPTION] The Dough Sokheng Festival (Kite Flying Festival) in Phnom Penh takes place in November–December 2026, on the full moon of the Khmer month of Maksir, exactly one month after the Water Festival.",
+     "[QUICK ANSWER] The Dough Sokheng Festival (Kite Flying Festival) in Phnom Penh takes place in November–December 2026, on the full moon of the Khmer month of Maksir, exactly one month after the Water Festival. It brings kite makers from across Cambodia together to pray for a good harvest and good weather. The details we have name no ticketing platform and no single fixed venue, so it works more like an open-air folk gathering than a ticketed show.",
+     "[FAQ 1] Q: When is the Dough Sokheng Festival in 2026? A: It falls in the November–December 2026 window, on the full moon of the Khmer month of Maksir, exactly one month after the Water Festival.",
+     "[FAQ 2] Q: Do I need tickets for the Kite Flying Festival in Phnom Penh? A: The details available name no ticketing platform. It is a traditional open-air gathering of kite makers, and you watch the kites from open ground, not from reserved seats.",
+     "The date follows the moon, not the Western calendar. The festival falls exactly one month after the Water Festival, on the full moon of the Khmer month of Maksir. In 2026 that puts it in the November–December window.",
+     "This is a folk tradition, not a promoted event. The information available to us names no single fixed venue and no ticketing platform for the 2026 edition. We would rather say so than print a location or a price nobody has confirmed.",
+     "Some things follow from how kites work. They need open ground and clear sky, away from power lines and tall buildings. The flying happens on big open spaces, not inside a hall, and you see it as much from a distance as from up close.",
+     "- There is no seat to reserve. You watch from the ground, and the kites are visible from a long way off.\n- Larger kites take a team to launch, so the space around them gets busy.\n- The sound carries further than you might expect, which helps you find the flying.",
+     "Most visitors only notice size. Spend some time on the craft and there is more to see. A Khmer kite has a split-bamboo frame covered in paper or cloth. The bow on top is what tells you it is a *khleng ek* and not a plain kite.",
+     "Watch for:",
+     "Kite lines are the hazard most visitors never think about. Keep these in mind:",
+     "- **Walk around launch teams, not between them.** A line can lie almost invisibly across the grass, and stepping over it at launch can bring a kite down.\n- **Ask before photographing makers up close.** A smile and a gesture toward your camera is the usual way. Most people are happy to show off a kite they built.\n- **Dress with prayers in mind.** The festival carries a prayer for the harvest, so covered shoulders and knees fit in better than beachwear.\n- **Carry small notes.** US dollars and Cambodian riel both circulate in Phnom Penh, and street vendors handle small riel notes most easily.\n- **Get around by tuk-tuk or ride-hailing.** PassApp and Grab are the usual way to cross the city. Drivers know the Khmer name *Bon Dough Sokheng* better than \"kite festival\"."
+    ],
+    "added": [
+     "[DESCRIPTION] Phnom Penh's 2026 Dough Sokheng (Kite Flying) Festival was set for the Maksir full moon in November–December, one month after the Water Festival.",
+     "[QUICK ANSWER] The 2026 Dough Sokheng Festival (Kite Flying Festival) in Phnom Penh was set for the November–December window, on the full moon of the Khmer month of Maksir, exactly one month after the Water Festival. The festival brings kite makers from across Cambodia together to pray for a good harvest and good weather. No ticketing platform and no single fixed venue were announced. It is an open-air folk gathering, not a ticketed show.",
+     "[FAQ 1] Q: When is the Dough Sokheng Festival in 2026? A: It was set for the November–December 2026 window, on the full moon of the Khmer month of Maksir, exactly one month after the Water Festival.",
+     "[FAQ 2] Q: Do I need tickets for the Kite Flying Festival in Phnom Penh? A: No ticketing platform was announced. It is a traditional open-air gathering of kite makers, and the kites are seen from open ground, not from reserved seats.",
+     "The date follows the moon, not the Western calendar. The festival falls exactly one month after the Water Festival, on the full moon of the Khmer month of Maksir. In 2026 that placed it in the November–December window.",
+     "This is a folk tradition, not a promoted event. No single fixed venue and no ticketing platform were announced for the 2026 edition.",
+     "Some things follow from how kites work. They need open ground and clear sky, away from power lines and tall buildings. The flying happens on big open spaces, not inside a hall, and it is seen as much from a distance as from up close.",
+     "- There is no seat to reserve. Spectators stand on the ground, and the kites are visible from a long way off.\n- Larger kites take a team to launch, so the space around them gets busy.\n- The sound carries a surprisingly long way, which makes the flying easy to find.",
+     "Most visitors only notice size. Spend some time on the craft and there is more to see. A Khmer kite has a split-bamboo frame covered in paper or cloth. The bow on top is what marks it as a *khleng ek* and not a plain kite.",
+     "Details worth noticing:",
+     "Kite lines are the hazard most visitors never think about. A few points of etiquette:",
+     "- **Walk around launch teams, not between them.** A line can lie almost invisibly across the grass, and stepping over it at launch can bring a kite down.\n- **Ask before photographing makers up close.** A smile and a gesture toward a camera is the usual way. Most people are happy to show off a kite they built.\n- **Dress with prayers in mind.** The festival carries a prayer for the harvest, so covered shoulders and knees fit in better than beachwear.\n- **Carry small notes.** US dollars and Cambodian riel both circulate in Phnom Penh, and street vendors handle small riel notes most easily.\n- **Get around by tuk-tuk or ride-hailing.** PassApp and Grab are the usual way to cross the city. Drivers know the Khmer name *Bon Dough Sokheng* better than \"kite festival\"."
+    ]
+   }
+  ]
+ },
  "phnom-penh-king-norodom-sihamoni-s-coronation-day": {
   "steps": [
    {
@@ -23138,6 +22642,45 @@
      "Gocheok Sky Dome opened in 2015 as Korea's first domed baseball stadium, and the Kiwoom Heroes play their home games there. It sits beside the Anyangcheon stream in Guro-gu, southwest Seoul. The fixed roof keeps mid-November cold and rain outside, which matters in a month when Seoul evenings are often near freezing.",
      "When a show ends, Guil's platforms fill up quickly. Many attendees walk along the stream to Gaebong, or take a taxi from the main road and avoid the station rush.",
      "Ticketing is the step international fans struggle with most. Korean platforms often require local identity or phone verification, so overseas fans usually go through a platform's global site or a ticket proxy service. Past editions sold through Melon's own ticketing platform, and tickets for the 2026 edition were sold through Korean ticketing platforms. Resale outside official channels is a common source of invalid tickets."
+    ]
+   }
+  ]
+ },
+ "seoul-monsta-x-the-x-nexus-concert": {
+  "steps": [
+   {
+    "from": "349d1e7fe571",
+    "to": "695925d9f855",
+    "at": "2026-12-02T05:01:34.385Z",
+    "removed": [
+     "[DESCRIPTION] MONSTA X \"THE X : NEXUS\" Concert plays KSPO Dome in Olympic Park, Seoul, in 2026 as part of the group's 2026 tour, so tickets for the Seoul leg are for KSPO Dome.",
+     "[QUICK ANSWER] MONSTA X \"THE X : NEXUS\" Concert plays KSPO Dome in Olympic Park, Seoul, in 2026 as part of the group's 2026 tour, so tickets for the Seoul leg are for KSPO Dome. The arena sits beside Olympic Park Station on subway Line 5. Fans usually treat it as a full afternoon: merch queues, photo spots in the park, then the show.",
+     "[FAQ 1] Q: Where is the MONSTA X \"THE X : NEXUS\" concert in Seoul? A: It is held at KSPO Dome inside Olympic Park in Songpa-gu, southeast Seoul. The arena was built as the gymnastics venue for the 1988 Seoul Olympics.",
+     "[FAQ 2] Q: Which subway station is closest to KSPO Dome? A: Olympic Park Station on Line 5. Exit 3 is the usual exit for the dome. Mongchontoseong (Line 8) and Hanseong Baekje (Line 9) are both reachable on foot through the park and are often less crowded after the show.",
+     "\"THE X : NEXUS\" brings Monsta X back to a stage they know. KSPO Dome sits inside Olympic Park in Songpa-gu. It opened as the gymnastics arena for the 1988 Seoul Olympics, and after its renovation it became one of the city's main concert halls. It is a round bowl of tiered seating with a low domed roof, and most Seoul K-pop tours of this size play here.",
+     "The concert is a stop on the group's 2026 tour. For many Monbebe, the fandom name, a Seoul show is the one that counts. Monsta X debuted under Starship Entertainment in 2015 after the survival show *No.Mercy*. A hometown arena date is where the group's history and its newest material share one setlist.",
+     "The concert takes place at KSPO Dome in 2026. The tour's official announcements give the exact performance days and doors times, and this guide does not repeat them. No ticket prices appear here either: the official ticketing page lists every seat category with its current price.",
+     "- **Olympic Park Station (Line 5), Exit 3**: the closest exit, a short walk to the dome's plaza\n- **Mongchontoseong Station (Line 8)**: a walk through the park, often quieter after the show\n- **Hanseong Baekje Station (Line 9)**: on the park's western edge, good if you are coming from Gangnam",
+     "After the encore, the Line 5 platforms at Olympic Park get very crowded. Fans staying in Jamsil or Gangnam often walk to Mongchontoseong or Hanseong Baekje to skip the crush. The walk takes around 15 minutes through the park.",
+     "Show day starts well before the music. The official merch booth is set up on the plaza outside the arena. Fans typically queue there for hours, and popular items run out. Many attendees head straight for the line and fit everything else around it.",
+     "The concert sits inside one of Seoul's largest green spaces, so there is plenty to do around it. The **World Peace Gate** near Olympic Park Station is the park's best-known landmark and a popular meeting point. Further in, the grassy earthen walls of **Mongchontoseong**, a Baekje-era fortress, rise above walking paths and the \"Lonely Tree\" on its knoll.",
+     "For food, Bangi-dong's restaurant alleys sit one stop away on Line 5 at Bangi Station. Their grill houses and pubs stay busy late. Jamsil is a short ride south, with Lotte World Tower and the lakeside paths of Seokchon Lake. Many fans visiting from abroad book hotels there for an easy trip home after the show.",
+     "The **SOMA Museum of Art** and the park's sculpture garden fill a slow morning before the merch queue begins. A full day usually runs from the plaza around midday to the last trains after the encore."
+    ],
+    "added": [
+     "[DESCRIPTION] MONSTA X's \"THE X : NEXUS\" concert was set for KSPO Dome in Olympic Park, Seoul, in 2026 as a stop on the group's 2026 tour.",
+     "[QUICK ANSWER] MONSTA X \"THE X : NEXUS\" Concert was set for KSPO Dome in Olympic Park, Seoul, in 2026 as part of the group's 2026 tour, and tickets for the Seoul leg were for KSPO Dome. The arena sits beside Olympic Park Station on subway Line 5. Fans usually treat a show there as a full afternoon: merch queues, photo spots in the park, then the concert.",
+     "[FAQ 1] Q: Where is the MONSTA X \"THE X : NEXUS\" concert in Seoul? A: The concert was set for KSPO Dome inside Olympic Park in Songpa-gu, southeast Seoul. The arena was built as the gymnastics venue for the 1988 Seoul Olympics.",
+     "[FAQ 2] Q: Which subway station is closest to KSPO Dome? A: Olympic Park Station on Line 5. Exit 3 is the usual exit for the dome. Mongchontoseong (Line 8) and Hanseong Baekje (Line 9) are both reachable on foot through the park and are often less crowded after a show.",
+     "\"THE X : NEXUS\" was planned as Monsta X's return to a stage they know. KSPO Dome sits inside Olympic Park in Songpa-gu. It opened as the gymnastics arena for the 1988 Seoul Olympics, and after its renovation it became one of the city's main concert halls. It is a round bowl of tiered seating with a low domed roof, and most Seoul K-pop tours of this size play here.",
+     "The concert was announced as a stop on the group's 2026 tour. For many Monbebe, the fandom name, a Seoul show is the one that counts. Monsta X debuted under Starship Entertainment in 2015 after the survival show *No.Mercy*. A hometown arena date is where the group's history and its newest material share one setlist.",
+     "The concert was scheduled for KSPO Dome in 2026, with tickets sold by seat category for the Seoul leg.",
+     "- **Olympic Park Station (Line 5), Exit 3**: the closest exit, a short walk to the dome's plaza\n- **Mongchontoseong Station (Line 8)**: a walk through the park, often quieter after a show\n- **Hanseong Baekje Station (Line 9)**: on the park's western edge, handy for Gangnam",
+     "After an encore, the Line 5 platforms at Olympic Park get very crowded. Fans staying in Jamsil or Gangnam often walk to Mongchontoseong or Hanseong Baekje to skip the crush. The walk takes around 15 minutes through the park.",
+     "Show day starts well before the music. The official merch booth is usually set up on the plaza outside the arena. Fans typically queue there for hours, and popular items go quickly. Many attendees head straight for the line and fit everything else around it.",
+     "KSPO Dome sits inside one of Seoul's largest green spaces, so there is plenty to do around it. The **World Peace Gate** near Olympic Park Station is the park's best-known landmark and a popular meeting point. Further in, the grassy earthen walls of **Mongchontoseong**, a Baekje-era fortress, rise above walking paths and the \"Lonely Tree\" on its knoll.",
+     "For food, Bangi-dong's restaurant alleys sit one stop away on Line 5 at Bangi Station. Their grill houses and pubs stay busy late. Jamsil is a short ride south, with Lotte World Tower and the lakeside paths of Seokchon Lake. Many fans visiting from abroad stay there for an easy trip back after a show.",
+     "The **SOMA Museum of Art** and the park's sculpture garden fill a slow morning before the merch queue begins. A typical concert day stretches from the plaza around midday to the last trains after the encore."
     ]
    }
   ]
@@ -25243,6 +24786,51 @@
     ],
     "added": [
      "This place has its own daily rhythm. The best hour is the first one. Gates open at 7am every day of the week, and the forecast quiet window runs from 7am to 9am on weekdays and 7am to 10am on weekends."
+    ]
+   }
+  ]
+ },
+ "sydney-team-tour": {
+  "steps": [
+   {
+    "from": "6dce543f0db3",
+    "to": "725a3b7c8673",
+    "at": "2026-12-02T05:01:34.390Z",
+    "removed": [
+     "[DESCRIPTION] &Team Tour plays Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026, and tickets are held by the show's promoter.",
+     "[QUICK ANSWER] &Team Tour plays Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026, and tickets are held by the show's promoter. It is a small standing room in the inner east, a short walk from Museum Station. That makes it one of the closest views of the Japanese-Korean group a Sydney fan is likely to get.",
+     "[FAQ 1] Q: When and where does &Team play in Sydney? A: &Team plays Oxford Art Factory, 38–46 Oxford Street, Darlinghurst, on Tuesday, December 1, 2026.",
+     "[FAQ 3] Q: Is the show seated or standing? A: Oxford Art Factory is a small club venue with a mostly standing floor. Where you end up in the crowd usually depends on when you join the entry queue.",
+     "[FAQ 4] Q: Is there an age limit? A: Licensed venues in New South Wales set age rules show by show. The age condition for this show is printed on the ticket.",
+     "[FAQ 5] Q: Where can I eat or stay nearby? A: Crown Street in Surry Hills and Oxford Street itself are full of restaurants within walking distance. Visitors usually stay in the CBD around Hyde Park or in Surry Hills, so they can walk back after the show.",
+     "Most groups from the HYBE system play arenas. On December 1, 2026, &Team plays Oxford Art Factory, a Darlinghurst club venue that holds a few hundred people on a flat floor. Most of the crowd stands, and nobody is far from the stage.",
+     "The group formed in Japan under HYBE Labels Japan. Its members came through the survival shows I-LAND and &AUDITION, and it debuted in December 2022. Members from Japan, Korea and further afield sing in Japanese, Korean and English. The Sydney date falls almost exactly four years after that debut.",
+     "The show takes place on Tuesday, December 1, 2026. The venue is Oxford Art Factory, 38–46 Oxford Street, Darlinghurst.",
+     "Ticket sales and door times sit with the show's promoter. The face value, the entry conditions and any age restriction are printed on the ticket itself. Licensed music venues in New South Wales set age rules show by show, so the ticket wording is the one that counts at the door.",
+     "What this guide does not invent:",
+     "- set times or the length of the set\n- support acts\n- ticket tiers, VIP packages or prices",
+     "On a floor this size, your spot depends on when you join the queue. Fans at K-pop and J-pop club shows usually start lining up on the footpath well before doors, and the front of the crowd tends to be people who came hours early.",
+     "Merchandise usually draws its own line. At small tour stops it often runs at the same time as the entry queue, so friends tend to split up. One holds the place in line while the other buys.",
+     "Fan culture comes with its own etiquette. Fans usually know the official chants for the songs, and newcomers pick them up by watching the people around them. Bringing fan-made slogans and banners is common. Anything held high for long blocks the view of the person behind you.",
+     "A few habits make the night smoother:",
+     "- **Pay by card.** Sydney bars and merch stands take tap-to-pay as standard, and cash is the exception.\n- **Travel light.** Club venues usually have little or no cloakroom space, and bag rules are part of the ticket conditions.\n- **Phones low.** Holding a phone up for a whole song is what annoys the people behind you most in a room this tight.\n- **Water.** Early December in Sydney is summer, and a packed basement-style room gets hot fast. The bar serves water.\n- **Leaving.** The crowd clears onto Oxford Street all at once, and late trains from Museum fill quickly. Many fans walk to Town Hall instead."
+    ],
+    "added": [
+     "[DESCRIPTION] &Team was set to play Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026, with tickets sold through the show's promoter.",
+     "[QUICK ANSWER] &Team was set to play Oxford Art Factory on Oxford Street, Darlinghurst, Sydney on Tuesday, December 1, 2026. Tickets were sold through the show's promoter. The venue is a small standing room in the inner east, a short walk from Museum Station. That made the show one of the closest views of the Japanese-Korean group a Sydney fan could have had.",
+     "[FAQ 1] Q: When and where does &Team play in Sydney? A: &Team was set to play Oxford Art Factory, 38–46 Oxford Street, Darlinghurst, on Tuesday, December 1, 2026.",
+     "[FAQ 3] Q: Is the show seated or standing? A: Oxford Art Factory is a small club venue with a mostly standing floor. At club shows like this, a fan's place in the crowd usually depends on when they join the entry queue.",
+     "[FAQ 4] Q: Is there an age limit? A: Licensed venues in New South Wales set age rules show by show. The age condition for this show was printed on the ticket.",
+     "[FAQ 5] Q: Where can I eat or stay nearby? A: Crown Street in Surry Hills and Oxford Street itself are full of restaurants within walking distance. Visitors usually stay in the CBD around Hyde Park or in Surry Hills, so they can walk back after a show.",
+     "Most groups from the HYBE system play arenas. &Team was set to play Oxford Art Factory on December 1, 2026. It is a Darlinghurst club venue that holds a few hundred people on a flat floor. Most of the crowd stands, and nobody is far from the stage.",
+     "The group formed in Japan under HYBE Labels Japan. Its members came through the survival shows I-LAND and &AUDITION, and it debuted in December 2022. Members from Japan, Korea and further afield sing in Japanese, Korean and English. The Sydney date fell almost exactly four years after that debut.",
+     "The show was set for Tuesday, December 1, 2026. The venue is Oxford Art Factory, 38–46 Oxford Street, Darlinghurst.",
+     "Ticket sales and door times sat with the show's promoter. The face value, the entry conditions and any age restriction were printed on the ticket itself. Licensed music venues in New South Wales set age rules show by show, so the ticket wording set the rule for this night.",
+     "On a floor this size, a fan's spot depends on when they join the queue. Fans at K-pop and J-pop club shows usually start lining up on the footpath well before doors, and the front of the crowd tends to be people who queued for hours.",
+     "Merchandise usually draws its own line. At small tour stops it often opens at the same time as the entry queue, so friends tend to split up. One holds the place in line while the other buys.",
+     "Fan culture comes with its own etiquette. Fans usually know the official chants for the songs, and newcomers pick them up by watching the people around them. Fan-made slogans and banners are common. Anything held high for long blocks the view of the person behind.",
+     "A few habits make a night here smoother:",
+     "- **Pay by card.** Sydney bars and merch stands take tap-to-pay as standard, and cash is the exception.\n- **Travel light.** Club venues usually have little or no cloakroom space, and bag rules are part of the ticket conditions.\n- **Phones low.** Holding a phone up for a whole song is what annoys the people behind most in a room this tight.\n- **Water.** Early December in Sydney is summer, and a packed basement-style room gets hot fast. The bar serves water.\n- **Leaving.** Crowds clear onto Oxford Street all at once, and late trains from Museum fill quickly. Many fans walk to Town Hall instead."
     ]
    }
   ]

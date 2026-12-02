@@ -1,70 +1,75 @@
 ---
 lang: es
 slug: hong-kong-andy-lau-hong-kong-coliseum-concert
-srcHash: 'f1bdb1f15716'
-title: 'Concierto de Andy Lau en el Coliseo de Hong Kong: fechas, entradas y recinto (Hong Kong)'
-description: El 31 de diciembre de 2026 es la fecha del concierto de Andy Lau en el Coliseo de Hong Kong (Hong Kong Coliseum), dentro de la serie de Nochevieja que la estrella del cantopop ofrece en Hung Hom, Kowloon.
-quickAnswer: El 31 de diciembre de 2026 es la fecha del concierto de Andy Lau en el Coliseo de Hong Kong (Hong Kong Coliseum), dentro de la serie de Nochevieja que la estrella del cantopop ofrece en Hung Hom, Kowloon. La venta de entradas corresponde al promotor del concierto, cuyos canales publican el plano de asientos y las condiciones de venta. Como el recinto está pegado a la estación Hung Hom del MTR, la mayoría del público llega en tren.
+srcHash: '1be359660a6f'
+title: 'Concierto de Andy Lau en el Hong Kong Coliseum: fechas, entradas y recinto (Hong Kong)'
+description: 'El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life»: 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027.'
+quickAnswer: El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life», con 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027. Por lo general, las funciones empiezan a las 8:15 PM, salvo la de Nochevieja, el 31 de diciembre, que comienza a las 9:30 PM. El recinto está pegado a la estación de Hung Hom del MTR, por lo que la mayoría del público va y vuelve en tren.
 faq:
-  - q: ¿Cuándo y dónde es el concierto de Andy Lau en el Coliseo de Hong Kong?
-    a: La fecha es el 31 de diciembre de 2026 y el escenario, el Coliseo de Hong Kong, en Hung Hom (Kowloon). El concierto forma parte de la serie de Nochevieja de Andy Lau.
-  - q: ¿Cómo se llega al Coliseo de Hong Kong?
-    a: En MTR hasta la estación Hung Hom, en la línea East Rail o en la línea Tuen Ma. Desde la estación, unas pasarelas cubiertas y señalizadas llevan directamente al pabellón. Desde Tsim Sha Tsui East hay unos 15 minutos a pie por pasarelas elevadas.
-  - q: ¿Quién vende las entradas?
-    a: El promotor del concierto, no el recinto. En sus canales figuran el plano de asientos, las categorías de precios y las condiciones de venta de cada noche de la serie.
-  - q: ¿Cuáles son las mejores localidades del Coliseo?
-    a: El escenario suele situarse en el centro, rodeado de gradas por los cuatro lados. Las localidades de la grada inferior en los lados largos son las más cercanas al escenario, mientras que las empinadas gradas superiores permiten ver el montaje completo desde arriba.
-  - q: ¿Qué otros eventos hay en la zona en Nochevieja?
-    a: A medianoche, los fuegos artificiales del puerto de Victoria atraen a multitudes enormes al paseo marítimo de Tsim Sha Tsui, contiguo a Hung Hom. En años anteriores, el MTR ofreció trenes durante toda la noche y aplicó medidas de control de multitudes en las estaciones cercanas.
+  - q: ¿Cuáles son las fechas de los conciertos de Andy Lau en el Hong Kong Coliseum?
+    a: 'Hay 20 funciones: del 18 al 21, del 23 al 26 y del 28 al 31 de diciembre de 2026, y después del 2 al 5 y del 7 al 10 de enero de 2027. Todas tienen lugar en el Hong Kong Coliseum de Hung Hom.'
+  - q: ¿A qué hora empiezan las funciones?
+    a: Las funciones habituales empiezan a las 8:15 PM. La de Nochevieja, el 31 de diciembre de 2026, comienza más tarde, a las 9:30 PM.
+  - q: ¿Cómo se llega al Hong Kong Coliseum?
+    a: En el MTR, hasta la estación de Hung Hom, que da servicio a las líneas East Rail y Tuen Ma. Desde la estación, unas pasarelas cubiertas llevan directamente al recinto, y en el interior hay carteles que indican el camino.
+  - q: ¿Hay asientos con mala visibilidad en el Coliseum?
+    a: Pocos. En los conciertos de pop cantonés suele montarse un escenario central rodeado por gradas de fuerte pendiente en sus cuatro lados. Gracias a ello, incluso las filas superiores quedan bastante cerca del escenario y gozan de una vista completa de la iluminación.
+  - q: ¿Cómo vuelve la gente a casa después del concierto?
+    a: El grueso del público se dirige directamente a la estación de Hung Hom, y durante los primeros 20 minutos, más o menos, se avanza despacio por las pasarelas. Muchos seguidores prefieren ir a pie hasta Tsim Sha Tsui East o Whampoa, o bien tomar un taxi en la parada de la estación de Hung Hom.
 ---
 
-## Una Nochevieja con escenario central
+## Veinte noches en el Hung Kwun
 
-El 31 de diciembre de 2026 es la noche de Andy Lau en el Coliseo. Este concierto forma parte de su serie de Nochevieja en el Coliseo de Hong Kong (Hong Kong Coliseum), el pabellón de Hung Hom donde las grandes figuras del cantopop encadenan largas temporadas de actuaciones desde los años ochenta.
+Con veinte noches, esto ya no es una simple parada de gira, sino una residencia en toda regla. Del 18 de diciembre de 2026 al 10 de enero de 2027, la gira «About Life» de Andy Lau se instala en el Hong Kong Coliseum. Las funciones se reparten en bloques de cuatro noches antes y después de Navidad y Año Nuevo.
 
-Lau saltó a la fama en los noventa como uno de los «Cuatro Reyes Celestiales» del cantopop, junto a Jacky Cheung, Leon Lai y Aaron Kwok. Su dilatada trayectoria en el cine explica que entre su público convivan quienes crecieron escuchando sus baladas y quienes lo conocen sobre todo por la gran pantalla.
+Los hongkoneses llaman al recinto Hung Kwun (紅館), y para las estrellas del pop local, una larga temporada en él supone la cumbre de una carrera. Lau, a quien sus seguidores apodan Wah Jai (華仔), ha actuado allí en numerosas ocasiones desde los años ochenta. Algunos aún recuerdan su temporada de 2018, cuando una enfermedad le dejó sin voz y hubo que cancelar las últimas funciones. Esta vez, ese mismo público tiene por delante un largo invierno en su compañía.
 
-## El edificio: una pirámide invertida en Hung Hom
+## Calendario de funciones
 
-Es imposible no reconocer el Coliseo. Se trata de una pirámide invertida que descansa sobre cuatro enormes pilares de hormigón, de modo que la parte más ancha del edificio queda arriba. Inaugurado en 1983, tiene capacidad para unas 12.500 personas.
+Las 20 fechas se agrupan en cinco bloques de cuatro:
 
-Lo que lo distingue de la mayoría de los pabellones es el escenario. Suele montarse en el centro de la pista y las gradas se elevan con fuerte pendiente por sus cuatro lados. Los artistas van dirigiéndose por turnos a cada lado de la sala; por eso aquí no existen localidades realmente malas, sino simplemente más cercanas o más lejanas.
+- **Diciembre de 2026:** 18–21, 23–26, 28–31
+- **Enero de 2027:** 2–5, 7–10
 
-En las gradas superiores, los asientos son empinados y están muy juntos. Buena parte del encanto de la sala reside precisamente en la vista cenital del escenario que se disfruta desde allí.
+No hay funciones el 22 ni el 27 de diciembre, ni tampoco el 1 ni el 6 de enero. Las noches habituales comienzan a las **8:15 PM**.
+
+La excepción es el **31 de diciembre**, cuya función empieza a las **9:30 PM** y se prolonga hasta cerca de la medianoche. Quienes tienen entrada para Nochevieja suelen convertir la cena en la comida principal del día y dejan a los demás el gentío de los fuegos artificiales del puerto.
+
+## Dentro de la pirámide invertida
+
+Visto desde fuera, el Hong Kong Coliseum es una pirámide de hormigón que se sostiene sobre su vértice, como si alguien lo hubiera construido al revés. Se inauguró en 1983 y tiene capacidad para unas 12.500 personas. Para ser un pabellón, es pequeño, y precisamente por eso lo aprecian tanto los cantantes de Hong Kong.
+
+En la mayoría de los conciertos de pop cantonés se instala un escenario central, rodeado en sus cuatro lados por gradas muy empinadas. Al no haber pared de fondo, apenas existen localidades realmente malas. Desde las filas altas se abarcan el escenario entero y toda la estructura de luces. En la pista y en los sectores bajos, en cambio, el artista queda a pocas filas cuando el escenario gira o cuando él recorre sus bordes.
+
+El recinto lo gestiona el Departamento de Servicios Culturales y de Ocio de Hong Kong (Leisure and Cultural Services Department). Los precios, el plano de asientos y las normas de reventa dependen de la plataforma de venta de entradas que utiliza el promotor para esta gira, y en esta página no figura ninguno de esos datos.
 
 ## Cómo llegar a Hung Hom
 
-Lo más lógico es ir en MTR. La estación Hung Hom, servida por la línea East Rail y la línea Tuen Ma, se encuentra justo al lado del Coliseo, y unas pasarelas cubiertas y señalizadas comunican el vestíbulo de la estación con la plataforma del pabellón.
+El Coliseum está construido justo al lado de la **estación de Hung Hom**, en las líneas East Rail y Tuen Ma del MTR. Unas pasarelas cubiertas unen el vestíbulo de la estación con la plataforma del recinto, de modo que no hay que cruzar ninguna calle. Dentro de la estación, los carteles señalan el camino hacia el Hong Kong Coliseum.
 
-Estas son otras opciones habituales entre los asistentes:
+Hay otras formas de llegar:
 
-- **A pie desde Tsim Sha Tsui East:** unos 15 minutos caminando por las pasarelas elevadas que recorren el paseo marítimo.
-- **Autobuses que cruzan la bahía:** a poca distancia quedan las paradas del túnel Cross-Harbour de Hung Hom, con conexiones directas a la isla de Hong Kong.
-- **Taxi:** los vehículos dejan a los pasajeros en la zona de la estación de Hung Hom. Al terminar el concierto se forman largas colas en la parada.
+- **Autobuses que cruzan el puerto**, con parada en la plaza de peaje del túnel de Hung Hom, a pocos minutos a pie
+- **Barcos del Star Ferry**, que en algunas rutas llegan al muelle de Hung Hom desde Central y Wan Chai
+- **A pie** desde Tsim Sha Tsui East, por el paseo marítimo, en unos 20 minutos
 
-En Nochevieja, esta zona vive la noche de mayor afluencia del año en Kowloon. Multitudes enormes se concentran en el paseo marítimo de Tsim Sha Tsui para ver a medianoche los fuegos artificiales del puerto de Victoria (Victoria Harbour). En años anteriores, el MTR ofreció servicio de trenes durante toda la noche y aplicó medidas de control de multitudes en las estaciones cercanas.
+A finales de diciembre, el tiempo en Hong Kong suele ser fresco y seco, y para el paseo basta con una chaqueta ligera.
 
-## Dentro de la pirámide: así es el público del Coliseo
+## Una noche en el Coliseum
 
-El público del cantopop en este recinto es ruidoso y organizado, y canta a coro. El veterano club de fans de Lau, Andy World Club, suele estar muy presente. Es frecuente que sus miembros lleven barras luminosas o pancartas con los colores del club, y que secciones enteras devuelvan al escenario los estribillos de las baladas clásicas.
+El público de los conciertos hongkoneses tiene sus propios rituales. Mucho antes de la hora de inicio, los seguidores se congregan en la plataforma frente a las puertas, donde se fotografían con las pancartas de los clubes de fans y donde los puestos de recuerdos se llenan de gente. Las barras de luz y las toallas con el nombre del artista son imprescindibles. A menudo, los clubes de fans se sientan juntos por sectores y coordinan los cánticos, casi siempre en cantonés.
 
-Los habituales conocen bien algunas particularidades del recinto:
+Algunas normas de etiqueta:
 
-- **Comida y bebida:** por lo general no se permite entrarlas en la sala. La gente cena antes en Hung Hom o en Whampoa.
-- **Grabaciones:** las normas del recinto limitan la grabación del espectáculo, y los acomodadores recorren los pasillos para hacerlas cumplir.
-- **Accesos y secciones:** alrededor de la pirámide están numerados y señalizados por colores. La entrada indica en qué lado del escenario se encuentra su asiento y, por tanto, qué acceso del vestíbulo le corresponde.
-- **Salida:** lleva su tiempo, porque las 12.500 personas abandonan el recinto por la misma plataforma. Muchos fans prefieren quedarse unos minutos en su asiento antes que sumarse a la primera avalancha hacia la estación.
+- **Gritar «¡Wah Jai!»** entre canción y canción es habitual y forma parte del espectáculo
+- **Ponerse de pie** suele depender de lo que haga el público de alrededor: si el sector se sienta para escuchar una balada, todos se sientan
+- **Los móviles** salen a relucir en los grandes éxitos, pero sostener uno en alto durante toda una canción tapa la vista a las filas de atrás
+- **Las entradas** se revisan en la puerta según el sector impreso en ellas, y los números de las puertas se suceden a lo largo del anillo exterior del edificio
 
-## Entradas y asientos
+La tarjeta Octopus es el medio de pago más extendido en el MTR y también se acepta en la mayoría de las tiendas de conveniencia próximas a la estación.
 
-Las entradas no las vende el recinto, sino el promotor del concierto. En sus canales figuran el plano de asientos, las categorías de precios y las condiciones de venta de cada noche de la serie.
+## Después del bis
 
-Al estar el escenario en el centro, el plano se organiza por lados y niveles de grada, no de delante hacia atrás. Las localidades de la grada inferior en los lados largos son las más próximas al escenario. Las gradas superiores quedan más lejos, pero a cambio ofrecen una vista completa del montaje desde arriba, y hay fans que la prefieren en las grandes producciones.
+Doce mil personas salen a la vez, y casi todas se encaminan hacia la estación de Hung Hom. El personal suele regular el paso por las pasarelas, así que durante los primeros 20 minutos se avanza con lentitud. Muchos hongkoneses se ahorran esa cola: unos van andando hasta Tsim Sha Tsui East o Whampoa para tomar algo antes de subir al tren allí, y otros recurren a la parada de taxis de la estación de Hung Hom.
 
-Los conciertos de Nochevieja de las grandes figuras del cantopop figuran entre las entradas más difíciles de conseguir en Hong Kong. Para los fans, la propia venta suele ser todo un acontecimiento.
-
-## Antes y después del concierto
-
-Hung Hom se presta a una velada sencilla en torno al concierto. A poca distancia a pie hacia el este, Whampoa reúne hileras de restaurantes locales y el centro comercial Whampoa, construido con forma de barco. Hacia el oeste, el paseo de Tsim Sha Tsui East ofrece vistas al perfil urbano de la isla de Hong Kong al otro lado del puerto.
-
-Muchos visitantes se alojan en Tsim Sha Tsui o en Hung Hom para poder volver a pie después del espectáculo. En Nochevieja, eso significa librarse por completo de los trenes abarrotados.
+Entre función y función, el barrio ofrece de sobra para llenar un día. Whampoa, con su centro comercial en forma de barco, queda a un corto paseo hacia el este. Siguiendo el paseo marítimo se llega a la ribera de Tsim Sha Tsui, con la Avenida de las Estrellas (Avenue of Stars) y el Museo de Arte de Hong Kong. Es una forma sencilla de pasar las horas previas a un concierto que empieza a las 8:15 PM.

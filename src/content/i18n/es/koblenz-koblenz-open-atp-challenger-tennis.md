@@ -1,56 +1,60 @@
 ---
 lang: es
 slug: koblenz-koblenz-open-atp-challenger-tennis
-srcHash: 'e5f2177ca6b0'
+srcHash: 'edca95f3c734'
 title: 'Koblenz Open (tenis ATP Challenger): fechas, entradas y sede (Coblenza)'
-description: El Koblenz Open (tenis ATP Challenger) es un torneo anual de febrero que se juega en pista dura cubierta en Coblenza (Alemania).
-quickAnswer: El Koblenz Open (tenis ATP Challenger) es un torneo anual de febrero que se juega en pista dura cubierta en Coblenza (Alemania). La edición de 2027 corresponde a febrero de 2027; la de 2026 fue del 2 al 8 de febrero. En su web oficial, el organizador publica las fechas exactas, la sede y los enlaces para comprar entradas.
+description: Las fechas de la edición de 2027 del Koblenz Open (tenis ATP Challenger) son del 17 al 24 de enero de 2027, en el EPG Arena de Coblenza (Koblenz), Alemania. La página oficial del torneo y las entradas están en epg-arena.com.
+quickAnswer: Las fechas de la edición de 2027 del Koblenz Open (tenis ATP Challenger) son del 17 al 24 de enero de 2027, en el EPG Arena de Coblenza (Koblenz), Alemania. En epg-arena.com están tanto la página oficial del torneo como las entradas. Este año el torneo tiene categoría Challenger 75, de modo que el campeón suma 75 puntos para el ranking ATP. La semana suele comenzar con la fase previa, y la final es el domingo 24 de enero.
 faq:
-  - q: ¿Cuándo es el Koblenz Open 2027?
-    a: La edición de 2027 corresponde a febrero de 2027. La de 2026 fue del 2 al 8 de febrero, de lunes a domingo, con el formato habitual de una semana de los Challenger. Las fechas exactas figuran en la web oficial del organizador.
-  - q: ¿Qué tipo de torneo es?
-    a: Forma parte del ATP Challenger Tour y se juega en pista dura cubierta. El circuito Challenger está un escalón por debajo del ATP Tour principal, y sus partidos otorgan puntos para el ranking.
-  - q: ¿Qué días conviene ir?
-    a: En las primeras jornadas hay más partidos repartidos en varias pistas, de modo que se puede ver a muchos jugadores. El fin de semana se reservan las semifinales y las finales de individuales y de dobles.
+  - q: ¿Cuáles son las fechas del Koblenz Open 2027?
+    a: Las fechas son del domingo 17 al domingo 24 de enero de 2027. Primero suele disputarse la fase previa, y la final es el domingo de clausura.
+  - q: ¿Dónde se juega y dónde se venden las entradas?
+    a: La sede del torneo es el EPG Arena de Coblenza. La página del evento, con los enlaces para comprar entradas y sus precios, está en epg-arena.com.
+  - q: ¿Qué nivel de tenis ofrece?
+    a: Es un torneo del ATP Challenger Tour que en 2027 asciende a la categoría Challenger 75, de modo que el campeón individual obtiene 75 puntos de ranking. Se trata del escalón inmediatamente inferior al ATP Tour.
   - q: ¿Cómo se llega a Coblenza?
-    a: La estación central de Coblenza (Koblenz Hauptbahnhof) está en la principal línea ferroviaria del Rin, con trenes directos desde ciudades como Colonia o Maguncia. Muchos aficionados hacen el viaje en tren y vuelven en el día.
-  - q: ¿Qué más se puede hacer en Coblenza en febrero?
-    a: Merece la pena visitar el Deutsches Eck, donde confluyen el Rin y el Mosela; la fortaleza de Ehrenbreitstein, en la otra orilla del Rin, y las tabernas del casco antiguo. Además, febrero es temporada de carnaval en Renania.
+    a: La estación central de Coblenza (Koblenz Hauptbahnhof) está en la línea del Rin, entre Colonia y Maguncia, con trenes directos desde las zonas de Fráncfort y de Colonia/Bonn. La mayoría de los visitantes se aloja en el casco antiguo o cerca de la estación.
+  - q: ¿Qué más se puede ver en los alrededores?
+    a: Merece la pena visitar el Deutsches Eck, donde el Mosela se une al Rin, o cruzar el río en el teleférico (Seilbahn) hasta la fortaleza de Ehrenbreitstein. En el casco antiguo se encuentran la basílica de San Cástor y varias vinotecas que sirven riesling de la zona.
 ---
 
-## Tenis de invierno en la confluencia de dos ríos
+## Ocho días de tenis bajo techo en pleno invierno
 
-Aquí el tenis profesional se vive tan de cerca que casi se puede tocar. El Koblenz Open es una de las paradas del ATP Challenger Tour, el circuito situado un nivel por debajo de los grandes torneos ATP. Como se juega en pista dura cubierta, el tiempo que haga fuera en febrero no altera la programación.
+A mediados de enero, el tenis de Coblenza se refugia bajo techo. Las fechas del Koblenz Open son **del domingo 17 al domingo 24 de enero de 2027**, y la sede es el **EPG Arena**. Fuera, el invierno tiñe de gris el Rin y el Mosela; dentro, la pista dura está iluminada y solo se oye el chirrido de las zapatillas.
 
-El cuadro es internacional. Llegan jugadores de toda Europa y de países más lejanos, como Japón. Muchos ocupan puestos justo por detrás del top 100, o son jóvenes que avanzan hacia él. Los puntos de los Challenger cuentan para el ranking ATP, así que los partidos son reñidos y muy disputados; nada que ver con una exhibición.
+La edición de 2027 sube de categoría y pasa a ser **Challenger 75**. Esa cifra corresponde a los puntos de ranking que obtiene el campeón individual. Así, el torneo pertenece al segundo escalón del circuito profesional masculino: por debajo del ATP Tour y por encima del circuito ITF.
 
-## Cómo se organiza la semana del torneo
+## Cómo transcurre la semana
 
-La edición de 2027 corresponde a febrero de 2027. La anterior fue del lunes 2 al domingo 8 de febrero de 2026, según el esquema habitual de los Challenger: una semana completa, de lunes a domingo.
+Las semanas Challenger siguen siempre el mismo ritmo. Los primeros días se dedican a la fase previa, y el cuadro principal se juega a lo largo de la semana. Tanto el individual como el dobles terminan el último fin de semana.
 
-La mayoría de las semanas Challenger siguen este orden:
+- **Primeros días:** fase previa, con partidos encadenados en varias pistas; es cuando más tenis se ve por hora.
+- **Mitad de semana:** rondas del cuadro principal, en las que empiezan a aparecer los cabezas de serie.
+- **Último fin de semana:** semifinales y finales; el título individual se decide el **domingo 24 de enero**.
 
-- **Primeros días:** fase previa y primera ronda del cuadro principal, con varias pistas en juego a la vez
-- **Mitad de semana:** segunda ronda y cuartos de final, además de los dobles
-- **Fin de semana:** semifinales y, en la última jornada, las finales de individuales y de dobles
+Lo habitual es encontrar tres perfiles de jugador: jóvenes que escalan en el ranking, veteranos que regresan tras una lesión y habituales del top 150. El orden de juego se publica día a día, y en epg-arena.com están la página del torneo y los enlaces para comprar entradas. En los Challenger, el público suele sentarse a pocas filas de la línea de fondo, tan cerca que se oyen las indicaciones de los jugadores y los consejos que llegan desde el palco.
 
-A principios de semana es cuando más jugadores se ven con menos esfuerzo, porque cada partido empieza en cuanto termina el anterior. El fin de semana queda para los mejores del cuadro, y las gradas se llenan más. En su web oficial, el organizador publica las fechas, la sede, el orden de juego y los enlaces para comprar entradas.
+## Desde la grada
 
-## Normas de comportamiento en la grada de un Challenger
+En el tenis rigen normas de comportamiento más discretas que en el fútbol, y Coblenza no es una excepción.
 
-Los asientos quedan muy cerca de la pista y el pabellón es pequeño. Como cualquier ruido se oye, el público respeta con rigor la etiqueta del circuito:
+- **Cambiar de asiento:** solo se entra y se sale en los cambios de lado, tras los juegos impares, cuando los jugadores se sientan. Mientras se disputa un punto, los acomodadores mantienen la puerta cerrada.
+- **Ruido:** desde el saque hasta el final del punto, el público guarda silencio. Los aplausos llegan cuando termina el punto, y nadie aplaude una doble falta.
+- **Teléfonos:** en silencio y nunca con flash, porque queda justo en la línea de visión de los jugadores.
+- **Pagos:** en Alemania se acepta la tarjeta casi en todas partes, aunque muchos puestos pequeños y panaderías de Coblenza siguen prefiriendo el efectivo (*Bargeld*).
+- **Idioma:** un «Danke» o un «Entschuldigung» se agradece mucho cuando hay que pasar entre una fila de asientos.
 
-- **Entradas y salidas:** solo se entra o se sale en los cambios de lado, es decir, en la pausa que sigue a cada juego impar. Es frecuente que el personal retenga al público en la puerta hasta ese momento.
-- **Durante los puntos:** los móviles permanecen en silencio y nadie habla. Se aplaude al terminar el punto, nunca en mitad del intercambio.
-- **Pagos:** en Alemania el efectivo sigue teniendo bastante peso. Aunque cada vez más sitios aceptan tarjeta, los aficionados suelen llevar euros para los puestos de comida y bebida.
-- **Trato con los jugadores:** calientan y pasan muy cerca del público. A este nivel es normal pedirles un autógrafo o una foto al acabar el partido.
+El fin de semana, para las semifinales y las finales, muchas familias de la zona acuden al completo. Entre semana, en cambio, la grada la ocupan sobre todo aficionados fieles que conocen bien a los jugadores.
 
-Los habituales toman las primeras rondas como una salida de un día entero. Más que un único partido, suelen quedarse a ver varios seguidos.
+## Cómo llegar a Coblenza y qué hacer entre partidos
 
-## Coblenza entre partido y partido
+La estación central de Coblenza (Koblenz Hauptbahnhof) se encuentra en la línea del Rin por la margen izquierda, entre Colonia y Maguncia. Por eso, quien aterriza en Fráncfort o en Colonia/Bonn llega cómodamente en tren directo. La mayoría de los visitantes se aloja en el casco antiguo (Altstadt) o cerca de la estación, y se desplaza al pabellón en autobús urbano o en taxi.
 
-La estación central de Coblenza (Koblenz Hauptbahnhof) está en la principal línea ferroviaria del Rin. Hay trenes directos desde Colonia y desde Maguncia, por lo que muchos aficionados vienen solo a pasar el día, sin hacer noche. Desde la estación se llega a pie al casco antiguo (Altstadt), donde abundan las tabernas de vino y las panaderías para llenar las horas entre sesiones.
+Entre sesiones, o en una mañana libre, hay mucho que ver:
 
-En el Deutsches Eck, el Mosela desemboca en el Rin; señala el lugar una enorme estatua ecuestre del emperador Guillermo I. En la otra orilla del Rin, la fortaleza de Ehrenbreitstein domina la ciudad desde lo alto de su risco. Es una de las fortalezas mejor conservadas y más grandes de Europa.
+- **Deutsches Eck:** el punto donde el Mosela desemboca en el Rin, presidido por una enorme estatua ecuestre del káiser Guillermo I.
+- **Teleférico de Coblenza (Seilbahn Koblenz):** cruza el Rin hasta la meseta de la otra orilla. En invierno el horario es más reducido, y el operador publica el que está vigente.
+- **Fortaleza de Ehrenbreitstein (Festung Ehrenbreitstein):** una de las mayores fortalezas de Europa, en lo alto de la margen derecha, con amplias vistas sobre ambos ríos.
+- **Casco antiguo:** sus plazas rodean la iglesia de Nuestra Señora (Liebfrauenkirche) y la basílica de San Cástor. En sus vinotecas se sirven rieslings del Mosela y del Rin Medio.
 
-Febrero es, además, temporada de carnaval en Renania, y Coblenza lo festeja. Según cómo caiga el calendario, la semana del torneo puede coincidir con desfiles callejeros y con multitudes disfrazadas por el casco antiguo.
+En un día completo da tiempo a recorrer la fortaleza y la confluencia de los ríos. Quien se quede toda la semana del torneo puede hacer además una excursión invernal en tren por el valle del Mosela hasta Cochem.

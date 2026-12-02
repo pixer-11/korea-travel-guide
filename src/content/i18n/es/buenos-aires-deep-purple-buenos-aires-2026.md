@@ -1,69 +1,66 @@
 ---
 lang: es
 slug: buenos-aires-deep-purple-buenos-aires-2026
-srcHash: 'a20cb011a91a'
-title: 'Deep Purple en Buenos Aires 2026: fecha, entradas y recinto (Buenos Aires)'
-description: Deep Purple toca en Buenos Aires el jueves 10 de diciembre de 2026, en el Movistar Arena del barrio de Villa Crespo.
-quickAnswer: La fecha de Deep Purple en Buenos Aires es el jueves 10 de diciembre de 2026, en el Movistar Arena del barrio de Villa Crespo. Este estadio cubierto queda a poca distancia a pie de la línea B del Subte. En su propia web, el Movistar Arena publica el calendario de eventos y los enlaces para comprar entradas.
+srcHash: '1c5084d59500'
+title: 'Deep Purple en Buenos Aires 2027: fechas, entradas y recinto (Buenos Aires)'
+description: El concierto de Deep Purple en Buenos Aires 2027 es el 19 de abril de 2027 en el Movistar Arena. Este estadio cubierto de Villa Crespo queda a pocas cuadras de la estación Dorrego, en la Línea B del subte. La banda publica las fechas de su gira en deep-purple.com, y en la web del Movistar Arena figuran su calendario de eventos y los enlaces de venta de entradas.
+quickAnswer: El concierto de Deep Purple en Buenos Aires 2027 es el 19 de abril de 2027 en el Movistar Arena. Este estadio cubierto de Villa Crespo queda a pocas cuadras de la estación Dorrego, en la Línea B del subte. La banda publica las fechas de su gira en deep-purple.com, y en la web del Movistar Arena figuran su calendario de eventos y los enlaces de venta de entradas.
 faq:
-  - q: ¿Cuándo y dónde toca Deep Purple en Buenos Aires en 2026?
-    a: Deep Purple toca el jueves 10 de diciembre de 2026 en el Movistar Arena, situado en el barrio porteño de Villa Crespo.
-  - q: ¿Cómo se llega al Movistar Arena en transporte público?
-    a: Lo más práctico es la línea B del Subte, que recorre la avenida Corrientes. Las estaciones más utilizadas son Dorrego y Malabia, y desde cualquiera de ellas se llega al estadio en unos 10–15 minutos a pie. También llegan los colectivos que circulan por Corrientes. Tanto el Subte como los colectivos se pagan con la tarjeta SUBE.
+  - q: ¿Cuándo y dónde toca Deep Purple en Buenos Aires en 2027?
+    a: La fecha de Deep Purple en Buenos Aires es el 19 de abril de 2027, en el Movistar Arena, un recinto cubierto situado en la calle Humboldt, en el barrio de Villa Crespo.
   - q: ¿Dónde se venden las entradas?
-    a: La web oficial del Movistar Arena reúne su calendario de eventos y los enlaces de venta. En el plano de ubicaciones, «campo» designa la pista para ver el concierto de pie y «platea», las gradas con asientos.
-  - q: ¿Qué tiempo hace en Buenos Aires en diciembre?
-    a: 'Es el comienzo del verano: las noches suelen ser cálidas y a menudo húmedas, y las tormentas repentinas son frecuentes. Como el concierto es bajo techo, el tiempo solo influye en el trayecto de ida y vuelta al estadio.'
-  - q: ¿Dónde se puede comer o tomar algo cerca del recinto?
-    a: En Villa Crespo abundan los bodegones, las parrillas y los bares de vinos a los que se llega caminando. Al otro lado de la avenida Córdoba está Palermo Soho, en torno a la plaza Serrano, una zona muy animada hasta tarde a la que mucha gente va al terminar el concierto.
+    a: En la web oficial del Movistar Arena figuran su calendario de eventos y los enlaces de venta de entradas, y la banda publica el itinerario de su gira en deep-purple.com. Los precios vigentes y los sectores de ubicación aparecen en esas páginas.
+  - q: ¿Cuál es la forma más sencilla de llegar al Movistar Arena?
+    a: Lo más práctico es tomar la Línea B del subte hasta la estación Dorrego, a pocas cuadras del estadio; la estación Malabia también queda cerca. La Línea B recorre el subsuelo de la avenida Corrientes desde el centro, sin transbordos. El pasaje se paga con la tarjeta SUBE.
+  - q: ¿Qué canciones suele tocar Deep Purple?
+    a: El repertorio de la noche lo decide la banda. Históricamente, sus conciertos se han apoyado en clásicos como «Highway Star» y «Smoke on the Water», cuyo riff el público argentino corea de forma célebre.
+  - q: ¿Dónde se puede comer o tomar algo cerca del estadio?
+    a: En la avenida Corrientes, a poca distancia a pie, hay pizzerías clásicas y bares. Al norte, Palermo Soho ofrece cafés y coctelerías que cierran tarde, y en Chacarita, a una parada de la Línea B, abundan los bodegones tradicionales. En Buenos Aires, las cocinas suelen servir pasada la medianoche.
 ---
 
-## Una noche, una canción mítica, un estadio
+## Una institución del hard rock bajo techo
 
-El 10 de diciembre de 2026 Deep Purple sube al escenario del Movistar Arena. Cae en jueves, al comienzo del verano, y de todos modos Buenos Aires nunca se acuesta temprano.
+La fecha de Deep Purple en el Movistar Arena es el 19 de abril de 2027. Fundada en 1968 en Hertford (Inglaterra), la banda lleva más de medio siglo convirtiendo un puñado de riffs en patrimonio común: «Smoke on the Water», «Highway Star», «Child in Time», «Perfect Strangers».
 
-Hablamos del grupo que regaló al mundo «Smoke on the Water». Nació en Inglaterra en 1968, y *Machine Head*, el álbum de 1972, sigue siendo el disco que la mayor parte del público espera escuchar. Argentina mantiene desde hace décadas una relación larga y estruendosa con el hard rock británico, y en estos conciertos varias generaciones comparten la pista.
+Pocas bandas han recorrido Sudamérica con tanta constancia, y el público porteño vive estos conciertos como una cita familiar. En las gradas conviven las colas de caballo canosas con adolescentes que lucen camisetas de gira prestadas. Y el estadio entero corea un riff de guitarra, porque en Argentina los riffs se cantan como si fueran cánticos de fútbol.
+
+## Fechas, entradas y dónde encontrarlas
+
+La fecha del concierto es el 19 de abril de 2027. En la sección de fechas de gira de deep-purple.com, la banda publica su itinerario completo. Por su parte, la web del Movistar Arena recoge el calendario de eventos del recinto y los enlaces de venta de entradas para cada espectáculo.
+
+Los precios, los planos de ubicaciones y los horarios de apertura de puertas figuran en esas páginas, no en esta guía. En Buenos Aires, las entradas para estadios cubiertos suelen venderse por sectores: delante del escenario está el «campo», de pie, y a su alrededor se elevan las «plateas», con asiento. El nombre del sector impreso en la entrada determina por qué puerta se accede.
 
 ## El Movistar Arena por dentro
 
-El estadio se encuentra en Villa Crespo, un barrio residencial entre Palermo y Caballito, de edificios bajos y cafés de esquina. Se trata de una sala de conciertos construida para ese fin y totalmente cerrada, de modo que el espectáculo no depende del tiempo de diciembre.
+Se trata de un recinto moderno y completamente cerrado, situado en la calle Humboldt, en Villa Crespo. En abril, ese detalle importa: en otoño, las noches porteñas pueden volverse frescas y lluviosas, pero el tiempo no afecta en absoluto a un concierto bajo techo.
 
-Conviene conocer dos términos de las entradas:
-
-- **Campo**: la pista frente al escenario, donde el público está de pie.
-- **Platea**: las gradas con asientos que rodean la pista.
-
-Quienes tienen entrada de campo suelen llegar mucho antes que la banda, porque los mejores sitios junto al escenario se ocupan primero. Los de platea, en cambio, acostumbran a llegar más cerca de la hora de inicio. En la web del Movistar Arena figuran sus eventos, los planos de ubicaciones y los enlaces de venta.
+Gracias a su forma de cuenco, las plateas altas quedan más cerca del escenario que en los conciertos que la ciudad organiza en estadios de fútbol. Además, el sonido se mantiene bajo la cubierta en lugar de dispersarse sobre un campo de juego, algo ideal para una banda cuyo espectáculo se apoya en el órgano Hammond y en largos pasajes instrumentales. A lo largo de los pasillos que rodean las gradas hay puestos de comida y bebida.
 
 ## Cómo llegar a Villa Crespo
 
-La mayoría del público va en Subte. La línea B circula bajo la avenida Corrientes, y para ir al estadio se suelen usar las estaciones Dorrego y Malabia. Desde cualquiera de las dos se tarda unos 10–15 minutos a pie por calles residenciales tranquilas.
+La opción más sencilla es la Línea B del subte. La estación Dorrego está a pocas cuadras del estadio, y Malabia es la otra parada cercana de la misma línea. Como la Línea B recorre en línea recta el subsuelo de la avenida Corrientes desde el Microcentro, el trayecto desde Carlos Pellegrini o Callao es directo y sin transbordos.
 
-Desde el centro, la línea B parte de Leandro N. Alem, cerca del Microcentro, y avanza en línea recta por Corrientes. Por esa misma avenida pasan también numerosas líneas de colectivo. Tanto el Subte como los colectivos se pagan con la tarjeta SUBE.
+Otras alternativas:
+- **Colectivos (autobuses urbanos):** varias líneas circulan por la avenida Corrientes y la avenida Dorrego.
+- **Taxi o vehículo de aplicación:** resulta cómodo a la ida, pero se complica tras los bises, cuando miles de personas salen a la vez.
+- **A pie:** desde Palermo Hollywood o Chacarita, el paseo es corto y llano.
 
-Al terminar el concierto salen miles de personas a la vez y el tráfico frente al estadio suele colapsarse mientras se vacía. Por eso muchos aficionados se alejan unas cuadras de las puertas antes de pedir un coche o parar uno de los taxis negros y amarillos.
+## Así transcurre una noche de concierto porteña
 
-## La noche a la manera porteña
+Buenos Aires vive con horarios tardíos, y las noches de concierto no son una excepción. Antes de que abran las puertas, los seguidores suelen llenar los bares de la avenida Corrientes y de las calles laterales de Villa Crespo; después del espectáculo, cenan como es debido. En la ciudad, las cocinas sirven habitualmente pasada la medianoche, así que nadie va con prisas.
 
-Aquí se cena tarde, algo que encaja muy bien con una noche de concierto. Los vecinos de la ciudad se llaman a sí mismos porteños, y para ellos cenar a las 21:00 es cenar temprano. Muchos aficionados comen después del bis.
+Algunas costumbres útiles:
+- **Pagar el subte con la tarjeta SUBE.** Es la tarjeta recargable del transporte porteño, y se vende y recarga en quioscos y estaciones.
+- **Ubicar primero la puerta.** Los porteños miran la letra de la puerta impresa en la entrada y van directamente hacia ella, sin dar vueltas alrededor del estadio.
+- **Llevar poco equipaje.** En los estadios de la ciudad se revisan los bolsos en el acceso, y con uno pequeño se pasa más rápido.
+- **Sumarse al cántico.** Entre canción y canción estalla el «olé, olé, olé», a menudo con el nombre de la banda intercalado. Es un elogio, y los grupos en gira suelen esperarlo.
 
-- **Pagos:** en la mayoría de los restaurantes y bares se aceptan tarjetas, y en muchos locales también se puede pagar con QR a través de Mercado Pago. Aun así, conviene llevar algunos pesos para los kioscos y los vendedores ambulantes.
-- **Propinas:** en un restaurante con servicio de mesa lo habitual es dejar alrededor del diez por ciento. Suele dejarse en efectivo, porque el datáfono no siempre permite sumarla.
-- **Qué pedir:** en una parrilla, el corte clásico es el *bife de chorizo*, y la *provoleta* es queso provolone a la plancha. El *choripán*, un bocadillo de chorizo, es el tentempié callejero por excelencia en los eventos de Buenos Aires.
-- **Idioma:** «una entrada» es un billete de acceso y «la salida» es la puerta de salida. Un simple «gracias» siempre se agradece.
+Cuando se apaga el último acorde de «Smoke on the Water», el campo se vacía lentamente, como una marea, en dirección a Dorrego. Muchos seguidores evitan por completo las aglomeraciones del andén y caminan antes diez minutos hasta una pizzería o una parrilla.
 
-En los grandes conciertos de rock en Argentina, el público corea cánticos entre canción y canción. Muchos aficionados lucen además camisetas de giras anteriores, como prueba de las veces que han visto a la banda.
+## Antes y después, en los alrededores del estadio
 
-## Antes y después del concierto
+Villa Crespo es un barrio trabajador con una larga historia judía y armenia. También es conocido por las tiendas de outlet de ropa que se concentran en torno a las calles Aguirre y Gurruchaga, que merecen un paseo de día antes de la noche de concierto.
 
-Villa Crespo es uno de los barrios con más vida gastronómica y nocturna de la ciudad. En sus calles conviven los bodegones, esos comedores de toda la vida que sirven milanesas y platos enormes de pasta, con bares de vinos y cafés más recientes.
+Justo al norte empieza Palermo Soho, cuyos cafés, librerías y coctelerías cierran tarde. Es la base habitual de los visitantes que prefieren volver caminando después del concierto. Al oeste, a un breve trayecto en la Línea B, se encuentra Chacarita, con sus bodegones de toda la vida y sus vinotecas.
 
-Palermo queda justo al otro lado de la avenida Córdoba. En las cuadras de Palermo Soho que rodean la plaza Serrano, los bares siguen abiertos hasta mucho después de la medianoche, y muchos visitantes terminan allí la noche tras el bis.
-
-El barrio tiene además una larga tradición en el comercio textil de la ciudad. De día, las tiendas de fábrica de la avenida Córdoba y sus calles cercanas atraen a quienes buscan buenas ofertas. Si pasa unos días en la ciudad, es fácil combinar esa visita con una tarde en los parques de Palermo.
-
-## Diciembre en Buenos Aires
-
-En el hemisferio sur, diciembre marca el comienzo del verano. Las noches suelen ser cálidas y a menudo húmedas, y las tormentas estivales pueden llegar de repente. Con ropa ligera, el paseo desde el Subte resulta cómodo, y gracias al techo del estadio nadie se moja en pleno concierto.
-
-Muchos visitantes se alojan en Palermo, lo bastante cerca como para ir al estadio a pie o en taxi. Otros prefieren Recoleta o San Telmo y toman la línea B desde el centro. En diciembre, además, los jacarandás terminan su floración y las terrazas de la ciudad se llenan de gente, así que el concierto encaja perfectamente en un viaje más largo.
+Para un plato clásico antes del concierto, lo ideal es una pizzería porteña que sirva fugazzeta, la pizza de cebolla y queso que la ciudad considera propia. La avenida Corrientes está repleta de ellas hasta el Obelisco.
