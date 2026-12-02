@@ -37,6 +37,7 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  phone: '+33 3 68 98 50 00'
 tags:
   - "strasbourg"
   - "historic site"

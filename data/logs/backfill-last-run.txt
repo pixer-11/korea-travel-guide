@@ -1,28 +1,23 @@
 Places 예산: backfill 몫 25회 (오늘 사용 35/100)
 Priority: 385 itinerary stop(s) queued first
+  – brighton-meo-brighton.md: nothing new (resting 60d)
+  – york-rise.md: nothing new (resting 60d)
+  🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – da-nang-dragon-bridge.md: nothing new (resting 60d)
+  – alanya-alanya-seyir-terasi.md: nothing new (resting 60d)
   🚫 chamonix-grotte-de-glace.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – clarke-quay-read-bridge.md: nothing new (resting 60d)
-  – da-nang-son-tra-viewpoint.md: nothing new (resting 60d)
-  – da-nang-the-roof-da-nang.md: nothing new (resting 60d)
-  – edinburgh-royal-mile.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – segovia-palacio-real-de-la-granja-garden.md: nothing new (resting 60d)
-  – seville-la-giralda.md: nothing new (resting 60d)
-  – seville-plaza-de-espana.md: nothing new (resting 60d)
-  – shakhrisabz-ak-saray-palace.md: nothing new (resting 60d)
-  – shanghai-fuxing-park.md: nothing new (resting 60d)
-  – shanghai-jade-buddha-temple.md: nothing new (resting 60d)
-  – shanghai-the-bund.md: nothing new (resting 60d)
-  – sheung-wan-hollywood-road-park.md: nothing new (resting 60d)
-  – siargao-cloud-9-surfing-area.md: nothing new (resting 60d)
-  – siena-palazzo-salimbeni.md: nothing new (resting 60d)
-  – sihanoukville-otres-beach.md: nothing new (resting 60d)
-  – singapore-singapore-flyer.md: nothing new (resting 60d)
-  – wan-chai-wan-chai-waterfront.md: nothing new (resting 60d)
+  ✓ strasbourg-temple-de-l-amour.md +phone
+  – suncheon-suncheon-bay.md: nothing new (resting 60d)
+  – surabaya-bungkul-park.md: nothing new (resting 60d)
+  – suzhou-classical-gardens-of-suzhou.md: nothing new (resting 60d)
+  – suzhou-lion-grove-garden.md: nothing new (resting 60d)
+  – sydney-darling-harbour.md: nothing new (resting 60d)
+  – taichung-rainbow-village.md: nothing new (resting 60d)
+  – tainan-anping-old-street.md: nothing new (resting 60d)
+  – taipei-elephant-mountain.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1773, no-new-data 924, no-place 1650, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 21, remaining-askable 3 (APPLIED).
+BACKFILL RESULT: updated 1, backlog-updated 1, already-complete 1777, no-new-data 923, no-place 1650, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 16, remaining-askable 4 (APPLIED).
