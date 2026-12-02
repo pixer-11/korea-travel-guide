@@ -133,29 +133,30 @@
     "boulogne-billancourt-k-pop-forever-paris",
     "tbilisi-nazareth-world-tour-tbilisi",
     "barcelona-jay-wheeler-concert",
-    "bali-cure-bali"
+    "bali-cure-bali",
+    "bangkok-chinatown-night-market"
   ],
-  "lastSentDay": "2026-12-02",
+  "lastSentDay": "2026-12-03",
   "material": {
-    "day": "2026-12-02",
-    "slug": "bali-cure-bali",
-    "title": "Cure Bali in Bali",
+    "day": "2026-12-03",
+    "slug": "bangkok-chinatown-night-market",
+    "title": "Chinatown Night Market: Where to Eat in Bangkok",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-02-bali-cure-bali-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-4.jpg"
     ],
-    "igCaption": "Singapore's Michelin-starred Cure has landed in Bali, tucked inside the brand-new Regent Bali Canggu. Expect European technique colliding with bold Asian flavor, plus Canggu's beach clubs and cafés for the rest of the day.\n\n#CUREBali #Bali #Indonesia #foodie #travel #wanderatlas #Canggu #CureBali #MichelinStar #TravelIndonesia\n📷 Photo: Foursquare user content (Cure Bali) (edited)",
-    "thOption": "Chef Andrew Walsh earned his Michelin star in Singapore fusing European technique with Asian flavor, now he's brought that same idea to Bali. Would you choose a buzzy new resort restaurant over a local warung for your big Bali dinner?",
-    "link": "https://wanderatlasguides.com/posts/bali-cure-bali/"
+    "igCaption": "Chinatown Night Market: Where to Eat in Bangkok — Bangkok, Thailand\n📷 Photo: Foursquare user content (Sleepless In Chinatown) (edited)\n📷 Photo: Foursquare user content (Chinatown drama theatre) (edited)",
+    "thOption": "Guay jub's peppery pork-belly broth or kuay chap's dark noodle soup near Soi Texas — which one are you hitting first in Bangkok's Ch",
+    "link": "https://wanderatlasguides.com/posts/bangkok-chinatown-night-market/"
   },
   "social": {
-    "thDay": "2026-12-02",
-    "thId": "18444475909176178",
+    "thDay": "2026-12-03",
+    "thId": "18164007181504520",
     "igDay": "2026-12-02",
     "igId": "18127261786931227",
-    "thSlug": "bali-cure-bali",
+    "thSlug": "bangkok-chinatown-night-market",
     "igSlug": "bali-cure-bali",
     "history": [
       {
@@ -1046,7 +1047,17 @@
       {
         "day": "2026-11-26",
         "slug": "lima-robbie-williams-concert",
-        "thId": "18115712456625129"
+        "thId": "18115712456625129",
+        "insights": {
+          "at": "2026-12-03",
+          "th": {
+            "views": 12,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-11-27",
@@ -1080,6 +1091,11 @@
         "slug": "bali-cure-bali",
         "thId": "18444475909176178",
         "igId": "18127261786931227"
+      },
+      {
+        "day": "2026-12-03",
+        "slug": "bangkok-chinatown-night-market",
+        "thId": "18164007181504520"
       }
     ]
   }
