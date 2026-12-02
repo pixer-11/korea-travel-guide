@@ -35,6 +35,7 @@ faq:
     a: You could ride the bamboo train, visit Wat Ek Phnom and Phnom Banan, or watch the bats stream out of the cave at Phnom Sampov at dusk, about 12km southwest of town.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 ## Three days of Khmer arts on the Sangker
 

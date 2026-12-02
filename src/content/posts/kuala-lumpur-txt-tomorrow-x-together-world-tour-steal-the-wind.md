@@ -41,6 +41,7 @@ faq:
     a: Most fans take the LRT or Grab, and both get very crowded straight after the show. Many walk to a nearby mall or a quieter street and call a car from there, or wait out the first rush over a late meal.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five members, one Saturday in March

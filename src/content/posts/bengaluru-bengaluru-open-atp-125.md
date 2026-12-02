@@ -37,6 +37,7 @@ faq:
     a: Early January is dry and mild in Bengaluru. Mornings are cool and afternoons are sunny, and the open stands get direct sun from midday.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Six days of Challenger tennis in January

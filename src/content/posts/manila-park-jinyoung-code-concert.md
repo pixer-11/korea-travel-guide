@@ -39,6 +39,7 @@ faq:
     a: Fan clubs and individual fans commonly hand out free photocards, stickers and banners ahead of the show. Many attendees bring a small folder for photocards and a power bank, and banner projects tied to specific songs are common.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night, one name on the poster

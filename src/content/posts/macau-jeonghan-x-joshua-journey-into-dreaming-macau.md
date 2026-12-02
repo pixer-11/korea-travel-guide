@@ -40,6 +40,7 @@ heroImage:
   focus:
     x: 40
     'y': 30
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights on the Cotai Strip

@@ -43,6 +43,7 @@ faq:
     a: Yes. The December 22 edition falls just before Christmas and draws large crowds, especially on the riverbank and the An Hoi footbridge. Quieter full moons come in other months.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A town that switches itself off

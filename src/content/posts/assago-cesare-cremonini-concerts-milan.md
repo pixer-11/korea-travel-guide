@@ -39,6 +39,7 @@ faq:
     a: Ticket links and dates for the run live on Cesare Cremonini's official channels and on the Unipol Forum's event calendar, where current prices are also shown.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 Five December nights, one arena, and a Bologna songwriter whose choruses half of Italy can finish for him. Cesare Cremonini brings a multi-night run to the Unipol Forum in Assago between December 15 and 19, 2026. That makes it one of the larger Italian pop events of the Milan winter.
 

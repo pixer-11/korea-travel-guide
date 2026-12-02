@@ -41,6 +41,7 @@ faq:
     a: Mid-December usually brings the Midosuji illumination and Osaka Hikari Renaissance on Nakanoshima. Tsuruhashi, Osaka's Korea Town on the JR Loop Line, draws K-pop fans for its Korean food and idol goods shops.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One Sunday under the silver roof

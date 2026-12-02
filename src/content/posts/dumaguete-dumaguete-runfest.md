@@ -38,6 +38,7 @@ faq:
     a: You can walk Rizal Boulevard, try silvanas from Sans Rival Cakes and Pastries, or visit Silliman University and the cathedral bell tower. With an extra day, take a boat from Malatapay to snorkel at Apo Island, or head up to Twin Lakes Balinsasayao.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A Sunday morning on the city's streets
 

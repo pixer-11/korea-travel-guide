@@ -35,6 +35,7 @@ faq:
     a: Runners often visit the Canton Tower, walk Shamian Island, see the carvings at the Chen Clan Ancestral Hall or take a Pearl River night cruise. Cantonese dim sum (yum cha) is the classic post-race meal.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Race day: 20 December 2026

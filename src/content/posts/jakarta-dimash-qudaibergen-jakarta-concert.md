@@ -45,6 +45,7 @@ faq:
     a: Plaza Senayan, Senayan City and FX Sudirman are all next to the GBK complex. Visitors usually stay along the Sudirman–Thamrin corridor or in SCBD, both easy to reach on the MRT.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A six-octave voice in Senayan

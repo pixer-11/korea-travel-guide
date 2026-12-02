@@ -38,6 +38,7 @@ faq:
     a: Mumbai electronic events are usually 21+ with photo ID checked at the gate, and bars check again. International visitors usually bring their passport.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Christmas Eve, Afro house, Mumbai

@@ -38,6 +38,7 @@ faq:
     a: You can visit Chureito Pagoda in Arakurayama Sengen Park, which involves a lot of steps. You can also walk the cedar approach of Kitaguchi Hongu Fuji Sengen Jinja, see Fuji from Honcho-dori, or take a lakeside walk at Lake Kawaguchi. For food, try a bowl of the famously firm local Yoshida udon.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A December Sunday under the mountain

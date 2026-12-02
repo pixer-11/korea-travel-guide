@@ -41,6 +41,7 @@ faq:
     a: Late January is Osaka's coldest time of year. Spectators usually wear heavy coats, gloves and hats, and carry hand warmers from convenience stores.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A winter race through Osaka's streets

@@ -41,6 +41,7 @@ faq:
     a: Rue Oberkampf and Rue Jean-Pierre Timbaud, right beside the Bataclan, are packed with bars, wine bars and quick, inexpensive restaurants. Canal Saint-Martin is about a fifteen-minute walk north.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A first for Europe, in a pagoda

@@ -46,6 +46,7 @@ faq:
     a: Most use O-Train Line 1. Rideau and Parliament stations are both a short walk from the canal and the downtown sculpture sites. Gatineau is reached on foot or by bus over the Portage or Alexandra bridges.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Your blades scrape over ice that sits directly on a 19th-century canal. Office towers rise on one bank and the Gothic Revival towers of Parliament Hill on the other. Winterlude is the festival Ottawa and Gatineau hold each year around the coldest stretch of the calendar. It treats the cold as the main event.

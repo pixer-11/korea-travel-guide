@@ -45,6 +45,7 @@ faq:
     a: December is in the northeast monsoon, which brings frequent heavy showers. Covered walkways link City Hall MRT to the area around the theatre, and inside, the air-conditioning runs cold.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A 1930 cinema built for feedback

@@ -39,6 +39,7 @@ faq:
     a: Within walking distance are Amir Timur Square and the Amir Timur Museum, plus Sayilgoh Street (Tashkent Broadway), which is lined with cafés and stalls. Kosmonavtlar metro station, known for its decoration, is a short ride away.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A tree in the city's ceremonial square

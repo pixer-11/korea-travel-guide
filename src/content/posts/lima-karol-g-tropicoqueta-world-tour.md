@@ -43,6 +43,7 @@ faq:
     a: Most visitors stay in Miraflores, Barranco or San Isidro and treat the concert as one trip across the city. The historic centre, with the Plaza Mayor and the Monastery of San Francisco, is a short drive from the stadium.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night, one stadium

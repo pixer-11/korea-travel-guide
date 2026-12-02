@@ -41,6 +41,7 @@ faq:
     a: December is part of Kuala Lumpur's wet season, and heavy evening showers are common. The seating bowl is under a roof but the floor area is open, so floor-ticket holders usually bring a poncho.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights in Bukit Jalil

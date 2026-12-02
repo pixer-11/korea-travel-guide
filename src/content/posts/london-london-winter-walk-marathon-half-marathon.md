@@ -41,6 +41,7 @@ faq:
     a: It is usually cold, damp and grey, from just above freezing to the high single digits Celsius, with frequent drizzle. Daylight lasts from just before 8am to around 4:30pm.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A cricket ground in deep winter

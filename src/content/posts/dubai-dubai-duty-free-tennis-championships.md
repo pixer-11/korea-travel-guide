@@ -41,6 +41,7 @@ faq:
     a: February is one of Dubai's mildest months, with warm days and cooler evenings. Smart-casual clothing that covers shoulders and knees is a sensible choice, plus a light layer for night sessions.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A centre court beside the runways

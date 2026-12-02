@@ -37,6 +37,7 @@ faq:
     a: Most people use taxis or ride-hailing apps such as Careem and Uber, because Abu Dhabi has no metro. Road closures mean drop-offs usually happen a few blocks from the start, and runners staying near the Corniche often walk.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 For one Saturday morning in December, Abu Dhabi closes its multi-lane boulevards to traffic and gives them to runners. The ADNOC Abu Dhabi Marathon takes place on **December 12, 2026**. It is an annual road race with four distances, so the field runs from elite marathoners to families pushing through 2.5 kilometres.

@@ -36,6 +36,7 @@ faq:
     a: Gandan Monastery and the National Museum of Mongolia are in the city. The Chinggis Khaan equestrian statue at Tsonjin Boldog is about an hour's drive east. Tsagaan Sar, the Lunar New Year, often falls soon after the festival.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Horses in the deep of winter

@@ -39,6 +39,7 @@ faq:
     a: Gyeongbokgung Palace and Gwanghwamun gate are at the north end of the square. The King Sejong and Admiral Yi Sun-sin statues, Sejong Center and the start of Cheonggyecheon stream are all on or next to it. Bosingak bell pavilion, where the New Year's bell is rung, is a short walk east near Jonggak Station.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A boulevard turned into a canvas

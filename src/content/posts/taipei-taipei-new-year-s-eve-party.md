@@ -46,6 +46,7 @@ faq:
     a: On past New Year's Eves Taipei Metro ran through the night. Many attendees walk one or two stations away from the square before boarding, or wait in Xinyi's malls and bars until the first rush has cleared.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A plaza facing the tallest tower in town

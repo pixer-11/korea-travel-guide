@@ -40,6 +40,7 @@ faq:
     a: The palace terrace has wide views across London, and the surrounding park is good for a walk. Muswell Hill Broadway, just west of the palace, has plenty of pubs and restaurants between sessions.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A week on one table

@@ -35,6 +35,7 @@ heroImage:
   focus:
     x: 50
     'y': 35
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Race morning on Jalan Pemuda

@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Six days of shuttles in February

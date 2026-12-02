@@ -35,6 +35,7 @@ faq:
     a: Parque Fundidora, with the Horno3 steel museum, and the Paseo Santa Lucía river walk are flat options for tired legs. Both connect toward the Macroplaza and Barrio Antiguo. Parque Ecológico Chipinque in the mountains above San Pedro Garza García suits visitors who still want to hike.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 The mountains circle the whole city. From almost any corner of the course, you can see the Sierra Madre Oriental: grey limestone ridges standing over the avenues of Monterrey. The twin-humped Cerro de la Silla rises to the east. On December 13, 2026, thousands of runners take those avenues over for 42.195 kilometres, and the city comes out to watch.

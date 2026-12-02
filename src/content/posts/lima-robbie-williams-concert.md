@@ -45,6 +45,7 @@ faq:
     a: Parque de las Leyendas zoo and archaeological park is close by in San Miguel. Lima's historic centre, with Plaza Mayor, the Cathedral and the Monastery of San Francisco, is a short ride east.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Saturday Night at San Marcos

@@ -35,6 +35,7 @@ faq:
     a: You can walk the Malecón Figueredo, which looks out at San Lorenzo Island, or eat pejerrey and ceviche at a Cevichería in Callao. The Fortaleza del Real Felipe and the murals of Callao Monumental are a short taxi ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Saturday on the Pacific edge

@@ -38,6 +38,7 @@ faq:
     a: Most spectators use Grab, either a motorbike or a car. In mid-March's damp drizzle, many choose cars. From Noi Bai airport, the road over Nhat Tan Bridge leads straight into the West Lake side of the city.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Two names on one banner tell you a lot about this event. Ciputra Hanoi is the big gated urban district on the city's northwest edge. Yonex Sunrise is the racket-and-shuttle brand found in nearly every badminton bag in Southeast Asia. Between them sits a six-day BWF tournament in Hanoi, running **March 16 to 21, 2027**.

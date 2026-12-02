@@ -37,6 +37,7 @@ faq:
     a: Seville's Estadio de La Cartuja has hosted several recent finals, including 2024 and 2025. It sits on the Isla de la Cartuja, across the Guadalquivir from the old town.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## One night, sixteen ties

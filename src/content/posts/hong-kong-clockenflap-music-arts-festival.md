@@ -38,6 +38,7 @@ faq:
     a: No. The programme mixes international, regional and local live music with film screenings and art installations around the site.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A festival with the harbour as its back wall

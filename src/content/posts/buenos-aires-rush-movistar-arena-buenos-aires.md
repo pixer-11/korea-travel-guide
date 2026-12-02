@@ -43,6 +43,7 @@ faq:
     a: Palermo Soho's bars and restaurants around Plaza Serrano are a short walk north, and the Villa Crespo outlet shops are on Avenida Aguirre. Parque Centenario and the Argentine Museum of Natural Sciences are to the south.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A trio from Toronto, a roof in Villa Crespo
 

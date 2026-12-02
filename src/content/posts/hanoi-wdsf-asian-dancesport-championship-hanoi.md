@@ -38,6 +38,7 @@ faq:
     a: Most stay around Hoan Kiem Lake and the Old Quarter. From there, Grab rides reach most of the city, and Noi Bai International Airport is roughly 30–45 minutes away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days of championship ballroom

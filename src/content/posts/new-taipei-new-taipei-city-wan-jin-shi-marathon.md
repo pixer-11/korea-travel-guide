@@ -38,6 +38,7 @@ faq:
 aiGenerated: true
 updatedDate: '2026-12-01'
 eventVenue: Pacific Construction Second Parking Lot, Wanli District (太平洋建設第二停車場)
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A race named after a coastline

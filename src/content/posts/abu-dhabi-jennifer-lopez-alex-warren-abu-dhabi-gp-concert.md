@@ -47,6 +47,7 @@ faq:
     a: Ferrari World Abu Dhabi, Warner Bros. World Abu Dhabi, Yas Waterworld, Yas Mall and the restaurants of Yas Marina are all on Yas Island.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Track floodlights at your back, a stage in front of you, and a Friday crowd still wearing team caps from the day's running. That is the set-up for the second night of the Abu Dhabi Grand Prix after-race concert series. On December 4, 2026, Jennifer Lopez returns to Abu Dhabi and shares the bill with Alex Warren at Etihad Live.

@@ -40,6 +40,7 @@ faq:
     a: Buford Highway through Chamblee and Doraville, and Pleasant Hill Road in Duluth, have most of the Atlanta area's Korean barbecue restaurants, bakeries and the large H Mart. Both get busy on Friday nights.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## The ONE TAKE stop in Atlanta

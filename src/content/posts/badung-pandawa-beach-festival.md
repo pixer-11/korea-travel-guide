@@ -40,6 +40,7 @@ faq:
     a: Melasti Beach is a short drive west. Garuda Wisnu Kencana Cultural Park and the Nusa Dua resort area are also within easy reach.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A stage below the limestone

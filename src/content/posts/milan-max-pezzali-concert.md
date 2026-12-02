@@ -41,6 +41,7 @@ faq:
     a: Usually near Milano Centrale or around Porta Romana. Both are on the M3, which runs direct to Rogoredo with no change. With Christmas travel peaking on December 23–24, many out-of-town fans stay the night rather than catch a late train.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Pezzali night at Unipol Dome

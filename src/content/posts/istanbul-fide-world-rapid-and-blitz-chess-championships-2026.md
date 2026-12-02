@@ -40,6 +40,7 @@ faq:
     a: International flights land at Istanbul Airport (IST) or Sabiha Gökçen (SAW). In the city, an Istanbulkart covers the metro, trams, Marmaray and ferries. Expect cool, often rainy late-December weather.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Fifteen minutes on the clock, plus ten seconds added after every move. That is the rapid time control, and it is the slow half of this tournament. In blitz, each player starts with three minutes and gains two seconds a move. Games that would take a classical match an entire afternoon end here before your tea goes cold.

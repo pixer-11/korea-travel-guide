@@ -43,6 +43,7 @@ faq:
     a: Keenan's tours have often asked fans to keep phones away during the performance, sometimes using sealed pouches. Regular fans expect a phone-free show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One singer, two sets

@@ -41,6 +41,7 @@ faq:
     a: No, it isn't required. But the official BOYNEXTDOOR lightstick is the one that syncs with the show's lighting, changing colour with the arena. Other glow sticks light up but won't follow the show's colours.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A knock on the door, two days after Christmas

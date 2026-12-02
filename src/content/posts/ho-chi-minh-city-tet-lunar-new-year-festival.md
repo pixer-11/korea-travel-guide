@@ -43,6 +43,7 @@ faq:
     a: Yes, if you want the flower markets, the fireworks and the pagoda rituals. Transport out of the city is usually packed in the days before New Year, and food options are fewer on the first days. Many visitors find the near-empty streets after New Year's Day the most pleasant part of the week.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## The week the city turns yellow

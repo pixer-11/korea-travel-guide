@@ -38,6 +38,7 @@ faq:
     a: It's high summer, usually warm and often humid, with strong sun. Runners and spectators typically bring sun protection and extra fluids.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Race day on a volcano

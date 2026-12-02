@@ -43,6 +43,7 @@ faq:
     a: Hinoki Village and Chiayi Park are in the city. Chiayi is also the usual starting point for trips to Alishan and its forest railway.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two weeks of brass in Taiwan's band city

@@ -41,6 +41,7 @@ faq:
     a: Kingsland Road, a few minutes east, has a long row of Vietnamese restaurants known as the "Pho Mile". Hoxton Square and the streets towards Old Street have plenty of pubs and bars, which get busy on Friday nights.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Seoul R&B voice, a fringe-theatre room

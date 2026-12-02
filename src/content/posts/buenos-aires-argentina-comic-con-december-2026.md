@@ -36,6 +36,7 @@ faq:
     a: Inland from the venue you'll find Palermo's Parque Tres de Febrero with the Rosedal rose garden, and the Jardín Japonés. The Costanera has parrillas and food carts along the river, and Palermo Soho and Palermo Hollywood have plenty of places for dinner.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Three days on the Costanera
 

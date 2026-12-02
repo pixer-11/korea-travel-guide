@@ -40,6 +40,7 @@ heroImage:
     'y': 26
     top: 22
     bottom: 29
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights under the Big Egg

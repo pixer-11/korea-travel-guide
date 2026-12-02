@@ -36,6 +36,7 @@ faq:
     a: Most visitors stay for both festival days and spend at least one extra night in Khatgal, since the trip from Mörön and the limited winter flights leave little slack.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A festival on a metre of ice

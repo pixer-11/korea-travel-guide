@@ -44,6 +44,7 @@ faq:
   - q: Can I see the procession without going to the caves?
     a: Yes. The silver chariot leaves the Sri Maha Mariamman Temple on Jalan Tun H.S. Lee in Chinatown on the eve of Thaipusam. Many people see it set off in Chinatown or pass along the route north, and some then travel on to Batu Caves.
 aiGenerated: true
+eventVerifiedOn: '2026-12-01'
 ---
 
 Look up from the forecourt and a gold figure of Lord Murugan, more than 40 metres tall, stands against a limestone cliff. Beside him, 272 steps climb into the rock. On Thaipusam those steps are packed from bottom to top with people carrying milk pots, peacock-feather frames and steel hooks, climbing towards the shrine inside the mountain.

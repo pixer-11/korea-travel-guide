@@ -40,6 +40,7 @@ faq:
     a: Most visitors come for the final weekend, arriving Friday or Saturday and staying through Sunday, January 17, 2027. A spare day lets you visit Bakhawan Eco-Park or a piña weaving workshop near Kalibo.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Drums, soot and the Santo Niño

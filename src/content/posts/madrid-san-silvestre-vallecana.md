@@ -37,6 +37,7 @@ faq:
     a: Most people take Metro Line 1 back to the centre. At midnight they gather at Puerta del Sol for the bells and eat the traditional twelve grapes.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Ten kilometres to close the year

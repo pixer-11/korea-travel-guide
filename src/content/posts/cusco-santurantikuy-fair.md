@@ -46,6 +46,7 @@ faq:
     a: The Cathedral and La Compañía de Jesús are both on the plaza. The San Blas artisan quarter is a short climb uphill, and Qorikancha is a short walk down Avenida El Sol.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A plaza full of saints

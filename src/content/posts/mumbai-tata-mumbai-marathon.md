@@ -40,6 +40,7 @@ faq:
     a: Marine Drive has long, open views along the seafront promenade. The finish area near Azad Maidan has the biggest crowds and the most noise.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Race morning on the Queen's Necklace

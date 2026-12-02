@@ -43,6 +43,7 @@ faq:
     a: The tournament's Extreme Heat Policy can suspend play on the outer courts and close the retractable roofs on the three main show courts. Fans usually bring hats and sunscreen and refill water at the drinking taps around the grounds.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Blue courts, a white roof over Rod Laver Arena, and the Melbourne skyline behind the trees of Birrarung Marr. That's the picture behind the season's first Grand Slam. The Australian Open 2027 runs from January 11 to January 31 at Melbourne Park. It starts with Opening Week and ends with the singles finals on January 30 and 31.

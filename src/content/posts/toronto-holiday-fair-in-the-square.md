@@ -39,6 +39,7 @@ faq:
     a: 'Dress for an open, paved plaza in a Toronto December: an insulated coat, a hat, gloves that work with a phone, and waterproof boots for slush. The square has no shelter, but the Eaton Centre across the street is the usual place to warm up.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eleven days at Yonge and Dundas

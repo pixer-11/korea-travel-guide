@@ -41,6 +41,7 @@ faq:
     a: Olympic Park itself has walking paths and the Mongchon Fortress earthworks. Jamsil, with Lotte World Tower and its malls, is close by for food before or after the show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Forty years of one voice

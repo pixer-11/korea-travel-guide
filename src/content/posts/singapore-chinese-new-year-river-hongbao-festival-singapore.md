@@ -42,6 +42,7 @@ faq:
     a: Chinatown's street light-up and festive market are a short MRT ride away. Gardens by the Bay and the Merlion are both within walking distance of the Marina Bay waterfront.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Lanterns on the water at Marina Bay

@@ -41,6 +41,7 @@ faq:
     a: It's cold, often below freezing at night, and wind crosses the open plazas around KINTEX. Fans waiting outside usually wear long padded coats and gloves and carry hand warmers.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Christmas Eve, Hangul Banners and a Hall the Size of an Airfield

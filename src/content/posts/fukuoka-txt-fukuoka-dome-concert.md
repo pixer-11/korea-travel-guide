@@ -39,6 +39,7 @@ faq:
     a: MARK IS Fukuoka Momochi mall is attached to the dome, Fukuoka Tower is a short walk west, and Momochi Seaside Park's beach sits right on the bay.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## STEAL THE WIND reaches Kyushu

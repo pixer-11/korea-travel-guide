@@ -39,6 +39,7 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-01'
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eleven days in January

@@ -45,6 +45,7 @@ faq:
     a: Most visiting fans stay in the Melbourne CBD, Southbank or Docklands itself. All three are a walk or a short tram ride from the stadium.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Arirang comes to Docklands

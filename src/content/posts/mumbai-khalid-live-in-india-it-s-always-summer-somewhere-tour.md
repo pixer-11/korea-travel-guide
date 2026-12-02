@@ -38,6 +38,7 @@ faq:
     a: Most use Uber or Ola. Many walk a short distance from the gates before calling a ride, which avoids the worst of the surge and the crush at pickup. Suburban trains are the budget option but very crowded late at night.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A first for Indian fans

@@ -41,6 +41,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVenue: Kai Tak Stadium
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five nights on the old runway

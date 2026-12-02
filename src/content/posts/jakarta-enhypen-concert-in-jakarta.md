@@ -41,6 +41,7 @@ faq:
     a: January is rainy season in Jakarta, so fans usually pack a compact poncho, water where it is allowed, a power bank for ride-hailing apps and the official lightstick. Umbrellas are impractical in the crowd.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A stadium night on the north coast

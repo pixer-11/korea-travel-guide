@@ -45,6 +45,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVenue: The Opera House
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## ONE TAKE comes to Queen East

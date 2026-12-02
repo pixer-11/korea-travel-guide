@@ -65,6 +65,7 @@ faq:
       local fans know them.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Where the talks stand

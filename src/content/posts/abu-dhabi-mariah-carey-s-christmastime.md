@@ -47,6 +47,7 @@ faq:
     a: The Yas Bay Waterfront and Pier 71 restaurants sit right beside the arena, and Yas Mall is a short drive away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## One December night on Yas Bay
 

@@ -41,6 +41,7 @@ faq:
     a: January is Hong Kong's cool, dry season. Mornings are usually in the low-to-mid teens Celsius. It can still feel warm in the late morning on the exposed parts of the course.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Nathan Road with no traffic on it

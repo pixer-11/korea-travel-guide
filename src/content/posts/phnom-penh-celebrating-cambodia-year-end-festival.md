@@ -38,6 +38,7 @@ faq:
     a: The Royal Palace and Silver Pagoda, the National Museum, Wat Phnom, Central Market and Tuol Sleng Genocide Museum are all in or near the centre. January 1 is a public holiday, so some smaller businesses keep shorter hours.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A city that gets three New Years

@@ -50,6 +50,7 @@ faq:
     a: The Venetian Macao and The Parisian Macao connect to The Londoner on foot. Taipa Village's Rua do Cunha, known for Macanese snacks, is a short taxi ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Starship's nine-piece sound comes to Cotai

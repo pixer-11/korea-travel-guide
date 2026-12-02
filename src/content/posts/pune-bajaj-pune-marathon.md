@@ -35,6 +35,7 @@ faq:
     a: Central neighbourhoods such as Shivajinagar, Deccan Gymkhana and Koregaon Park are popular. Pune International Airport in Lohegaon and Pune Junction railway station are the main arrival points.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A December race on the Deccan Plateau

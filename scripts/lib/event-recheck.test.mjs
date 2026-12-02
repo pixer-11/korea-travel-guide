@@ -77,6 +77,25 @@ test(`a guide is due when never checked or checked ${RECHECK_EVERY_DAYS}+ days a
   assert.equal(isDue(new Date('2026-11-30'), TODAY), false);
 });
 
+// 12-03: the first scheduled run asked about 80 guides and 76 were ones the
+// 12-01 pass had confirmed two days earlier — nothing had recorded that.
+test('a guide that was asked about recently is not due, whether it was confirmed or only reported', () => {
+  assert.equal(isDue(undefined, TODAY, '2026-11-25'), false, 'reported 6 days ago');
+  assert.equal(isDue(undefined, TODAY, '2026-11-01'), true, 'reported 30 days ago');
+  assert.equal(isDue('2026-10-01', TODAY, '2026-11-28'), false, 'the later of the two dates counts');
+  assert.equal(isDue('2026-11-28', TODAY, '2026-10-01'), false);
+  assert.equal(isDue(undefined, TODAY, new Date('2026-11-30')), false);
+  assert.equal(isDue(undefined, TODAY, 'not a date'), true);
+});
+
+test('a reported answer is noted (not an unreadable one), and a guide verified at birth is stamped at birth', () => {
+  const src = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
+  assert.match(src, /isDue\(data\.eventVerifiedOn, today, data\.eventCheckedOn\)/);
+  assert.match(src, /if \(!REPORT_ONLY && r\.verdict\) \{\s*try \{ writeFileSync\(file\(g\.slug\), editFrontmatter\(readFileSync\(file\(g\.slug\), 'utf8'\), \{ eventCheckedOn: today \}\)\)/);
+  const disc = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'utf8');
+  assert.match(disc, /cat === 'event' && item\.verifiedSource && \{ eventVerifiedOn: new Date\(\)\.toISOString\(\)\.slice\(0, 10\) \}/);
+});
+
 test('the re-check runs in the discovery job before translation, and cannot fail it', () => {
   const wf = readFileSync(new URL('../../.github/workflows/discover-events.yml', import.meta.url), 'utf8');
   const step = wf.indexOf('node scripts/recheck-upcoming-events.mjs');

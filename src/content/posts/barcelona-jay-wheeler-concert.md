@@ -41,6 +41,7 @@ faq:
     a: The Estadi Olímpic, the Montjuïc Communications Tower, the Museu Nacional d'Art de Catalunya, Fundació Joan Miró and Montjuïc Castle are all on the same hill. Poble-sec's Carrer de Blai is the usual stop for food before the show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Saturday night on Montjuïc

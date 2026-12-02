@@ -40,6 +40,7 @@ faq:
     a: February temperatures often drop below minus fifteen Celsius, and wind chill on the Plains makes it feel colder. Regulars wear thermal layers, a down coat, insulated boots with grip, a tuque, a neck gaiter and mittens.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Ten days of Bonhomme

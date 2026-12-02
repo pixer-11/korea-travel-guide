@@ -38,6 +38,7 @@ faq:
     a: 'Most visitors spend two to three hours: a picnic and a performance at the Bowl of Brooklands, then a slow loop past the main lake, Poet''s Bridge and the lit gullies.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 The lights hang in the treetops above a steep, fern-filled gully. Below them, a path drops toward black water where a red bridge glows twice, once in the air and once in the lake. For five summer weeks, from December 19, 2026 to January 23, 2027, the TSB Festival of Lights turns Pukekura Park into New Plymouth's after-dark living room.

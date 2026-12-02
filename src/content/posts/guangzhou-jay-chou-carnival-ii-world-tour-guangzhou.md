@@ -42,6 +42,7 @@ faq:
     a: Most stay in Tianhe or Zhujiang New Town, one or two metro stops from the stadium. Hotels around Guangzhou East Railway Station suit fans arriving by high-speed train from Shenzhen or Hong Kong.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights of Jay Chou in Tianhe

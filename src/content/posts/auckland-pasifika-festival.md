@@ -49,6 +49,7 @@ faq:
     a: Auckland Zoo and MOTAT border Western Springs Park, and the park's lake and walking paths sit right beside the festival grounds. Ponsonby and Grey Lynn are a short ride east.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days, one park, a dozen islands

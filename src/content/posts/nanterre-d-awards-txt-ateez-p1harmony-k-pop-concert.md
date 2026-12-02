@@ -39,6 +39,7 @@ faq:
     a: Westfield Les 4 Temps, the large shopping centre above La Défense station, has chain restaurants and a supermarket. It's also somewhere warm to wait out of the wind that crosses the esplanade in January.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights, three fandoms, one roof

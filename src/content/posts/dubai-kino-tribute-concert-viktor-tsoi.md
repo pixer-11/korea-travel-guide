@@ -41,6 +41,7 @@ faq:
     a: City Walk sits right outside the arena and has pedestrian streets full of restaurants and cafés. Downtown Dubai and Dubai Mall are a short drive away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A voice from 1990, a band on stage tonight

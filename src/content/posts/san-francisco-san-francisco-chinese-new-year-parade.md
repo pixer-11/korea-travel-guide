@@ -49,6 +49,7 @@ faq:
     a: Most spectators stay for more than an hour. The Golden Dragon closes the parade, so the people who stay to the end are the ones who see the highlight.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A parade that happens after dark

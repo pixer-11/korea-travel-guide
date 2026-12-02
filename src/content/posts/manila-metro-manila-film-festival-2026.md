@@ -36,6 +36,7 @@ heroImage:
   focus:
     x: 32
     'y': 30
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Christmas Day, Filipino films only

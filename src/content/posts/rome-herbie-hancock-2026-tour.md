@@ -43,6 +43,7 @@ faq:
     a: MAXXI, Zaha Hadid's museum of contemporary art, Nervi's Palazzetto dello Sport, the Ponte della Musica and the ruins of a Roman villa on the Auditorium grounds are all within walking distance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One Monday night in Flaminio

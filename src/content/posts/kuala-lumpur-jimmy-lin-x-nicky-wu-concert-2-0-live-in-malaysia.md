@@ -39,6 +39,7 @@ faq:
     a: Bring a light jacket, because summit evenings are often in the mid-teens Celsius and the halls are air-conditioned. Fans also usually bring their own lightsticks or banners. Most out-of-town attendees stay overnight on the hilltop rather than drive down after the show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two Taiwanese idols, one mountaintop stage

@@ -43,6 +43,7 @@ faq:
     a: Parc de Bercy is right behind the venue. Bercy Village on Cour Saint-Émilion has restaurants in old wine storehouses, and the Cinémathèque française and the Simone-de-Beauvoir footbridge are a short walk away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A grass-walled pyramid on the Seine

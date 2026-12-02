@@ -38,6 +38,7 @@ faq:
     a: The National Museum of Cambodia, the Royal Palace and Silver Pagoda, and the Sisowath Quay riverside are all in central Phnom Penh and make easy add-ons.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Four days of Khmer print

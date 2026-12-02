@@ -38,6 +38,7 @@ faq:
     a: Courchevel 1850 is closest to the finish area. Le Praz, Courchevel Village, Moriond and La Tania are linked by lifts and are popular bases, especially during the busy Christmas holiday week.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two runs, one day, tight gates

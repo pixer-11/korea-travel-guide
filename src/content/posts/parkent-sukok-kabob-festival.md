@@ -36,6 +36,7 @@ faq:
     a: The Big Solar Furnace of the Physical-Technical Institute "Sun" is in the foothills nearby. The Chimgan mountain area in Bostanliq district is the region's main winter getaway.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Smoke, Skewers and Snowline

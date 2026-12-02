@@ -36,6 +36,7 @@ faq:
     a: Mangawhai Heads, a short drive east, has a patrolled surf beach and estuary that many people head to on New Year's Day. The Kaipara Harbour lies to the west and the Waipu coast to the north. January 1 and 2 are both public holidays, so some small-town shops keep reduced hours.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A paddock, a sound system, a countdown

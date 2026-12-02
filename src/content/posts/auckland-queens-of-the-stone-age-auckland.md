@@ -41,6 +41,7 @@ faq:
     a: Spark Arena's website lists its events and the ticketing partner for each show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Desert rock on the waterfront

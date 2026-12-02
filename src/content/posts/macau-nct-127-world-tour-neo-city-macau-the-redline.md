@@ -43,6 +43,7 @@ faq:
     a: Taipa Village and Rua do Cunha are a short walk from the resort strip. Coloane Village is a little further south. The Historic Centre of Macao, with Senado Square and the Ruins of St. Paul's, is a short bus or taxi ride away on the peninsula.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night in January

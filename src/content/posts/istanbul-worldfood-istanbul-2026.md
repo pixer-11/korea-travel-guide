@@ -36,6 +36,7 @@ faq:
     a: Hotels in Yeşilköy, Ataköy and Bakırköy keep the commute shortest. Many visitors stay in Sultanahmet or Beyoğlu instead and travel in on the T1 tram or the M2, changing to the M1A.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Four days of food business in Yeşilköy

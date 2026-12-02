@@ -41,6 +41,7 @@ faq:
     a: The neo-Gothic Catedral de La Plata on Plaza Moreno, the Paseo del Bosque park, the Museo de La Plata natural history museum, and Le Corbusier's Casa Curutchet are all in or near the compact centre. Opening hours vary through the year and are listed on each venue's official site.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A December night in La Plata

@@ -41,6 +41,7 @@ faq:
     a: December 8 is a national holiday, the day after Milan's Sant'Ambrogio feast. The traditional Oh Bej! Oh Bej! fair is held near Castello Sforzesco around those days, and the Christmas lights in the Galleria and Piazza del Duomo are a short walk from the theatre.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A tribute night, not a tour stop

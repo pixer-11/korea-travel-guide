@@ -41,6 +41,7 @@ faq:
     a: Most head to the Britomart precinct, the Commercial Bay food hall or Viaduct Harbour. All three are a short walk from the arena.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night on Mahuhu Crescent

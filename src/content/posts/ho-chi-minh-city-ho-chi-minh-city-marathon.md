@@ -36,6 +36,7 @@ faq:
     a: January is in Ho Chi Minh City's dry season, the most comfortable time of year. It still gets hot and humid once the sun is up, which is why the city's big road races start in the dark.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Lê Duẩn Boulevard is wide, straight and lined with tamarind and oil trees. At its northern end stand the cream gates of Independence Palace. On a normal day this stretch carries a river of motorbikes. On Sunday, 17 January 2027, the motorbikes give way to runners: the Ho Chi Minh City Marathon, Vietnam's largest road race, starts and finishes here.

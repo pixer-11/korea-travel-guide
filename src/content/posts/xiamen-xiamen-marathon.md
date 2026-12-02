@@ -35,6 +35,7 @@ faq:
     a: Most visiting runners stay in Siming District, near the seafront or Zhongshan Road. On race morning the metro and walking are the easiest options while roads are closed.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Sea on one side, the city on the other

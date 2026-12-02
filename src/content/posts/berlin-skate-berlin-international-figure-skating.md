@@ -35,6 +35,7 @@ faq:
     a: Yes, after a programme ends. This is a skating tradition. Wrap flowers in plastic, choose toys with no loose parts, and never throw anything while someone is skating.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five days of ice in a February city

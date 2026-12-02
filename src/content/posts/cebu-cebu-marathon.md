@@ -41,6 +41,7 @@ faq:
     a: The old downtown is compact and flat. It has the Basilica Minore del Santo Niño, Magellan's Cross, Fort San Pedro and Colon Street. Mactan Island's beaches are a short drive away, and the Sinulog Festival follows a week later.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A race timed to Sinulog

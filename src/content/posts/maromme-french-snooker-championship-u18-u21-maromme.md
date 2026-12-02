@@ -34,6 +34,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days, two age groups

@@ -36,6 +36,7 @@ faq:
     a: The Sphinx, the Valley Temple of Khafre and the Panoramic Point on the plateau itself, the Grand Egyptian Museum a couple of kilometres away, and the pyramids of Saqqara and Dahshur as a half-day trip south.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A course laid out around Khufu
 

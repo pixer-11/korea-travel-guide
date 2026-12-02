@@ -50,6 +50,7 @@ faq:
     a: The Grand Canal Shoppes are inside the same resort. The Londoner and The Parisian are next door, and Taipa Village's Rua do Cunha is about a 15-minute walk away for local snacks.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights of Crowd Lu on the Cotai Strip

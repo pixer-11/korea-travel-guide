@@ -40,6 +40,7 @@ faq:
     a: Nami Island, Petite France and Cheongpyeong Lake are all a short drive away in Gapyeong County. Many day tours from Seoul pair one of them with the light festival.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A valley of trees wired with light

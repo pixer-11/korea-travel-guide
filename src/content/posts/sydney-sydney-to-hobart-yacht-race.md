@@ -45,6 +45,7 @@ faq:
     a: It finishes in Hobart, Tasmania, about 628 nautical miles south. You can follow the fleet's progress on the live tracker on the organiser's site.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Boxing Day on the harbour

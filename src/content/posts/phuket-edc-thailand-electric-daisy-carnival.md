@@ -39,6 +39,7 @@ faq:
     a: December is in the dry season, so evenings are generally clear, but they stay warm and humid. Light clothing, closed shoes and plenty of water help over three nights.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Insomniac's carnival lands on the Andaman coast

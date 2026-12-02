@@ -36,6 +36,7 @@ faq:
     a: The BTS stops running around midnight, so most attendees use Grab or Bolt after the parties end. Many also carry their physical passport, because Bangkok venues often ask for photo ID at the door.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Six nights, one dress code
 

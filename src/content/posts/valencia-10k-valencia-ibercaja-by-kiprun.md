@@ -35,6 +35,7 @@ faq:
     a: Metrovalencia Lines 3 and 5 link the airport to the city centre. AVE high-speed trains from Madrid take about two hours to reach Joaquín Sorolla station.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A 10K built for the clock

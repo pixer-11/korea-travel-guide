@@ -37,6 +37,7 @@ faq:
     a: Late January on the Po plain is typically cold and damp, and morning fog is common. Runners usually wear a throwaway layer in the start area, and spectators dress for standing outside for several hours.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Sunday, 24 January 2027

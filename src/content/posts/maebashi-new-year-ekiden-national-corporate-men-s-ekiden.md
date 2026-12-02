@@ -35,6 +35,7 @@ faq:
     a: Wear warm layers, gloves and a hat. Gunma in January is cold and often windy because of the dry karakkaze wind. Disposable hand warmers from convenience stores are a common sight at the roadside.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## New Year's morning on the Gunma plain

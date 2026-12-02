@@ -41,6 +41,7 @@ faq:
     a: The Laghetto dell'EUR lake sits right below the arena. The arched Palazzo della Civiltà Italiana (the 'Square Colosseum') and the Basilica dei Santi Pietro e Paolo are both within walking distance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Three voices and one ribbed concrete dome. On December 17, 2026, Il Volo plays the Palazzo dello Sport in Rome, a hometown-country show for the trio that took Italian operatic pop around the world. The arena sits on a rise in EUR, the planned district south of the historic centre, and its round roof is visible from across the neighbourhood's wide, straight avenues.

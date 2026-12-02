@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days, dozens of short matches

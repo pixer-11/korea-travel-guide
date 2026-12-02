@@ -35,6 +35,7 @@ faq:
     a: Putrajaya's lakeside sights, including the Putra Mosque and the Perdana Putra complex, are a short drive away. Central Kuala Lumpur is roughly 30km north.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two planned cities, one night course

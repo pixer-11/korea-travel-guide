@@ -44,6 +44,7 @@ faq:
     a: Harry Potter tribute concerts usually draw plenty of families. The music is familiar from the films, which makes it an easy first concert for older children.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night of film scores in Tbilisi

@@ -45,6 +45,7 @@ faq:
     a: Ninth Avenue in Hell's Kitchen, three blocks west, has plenty of casual restaurants. Koreatown on West 32nd Street is a popular spot for late Korean food after the concert.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A December night under Broadway

@@ -45,6 +45,7 @@ faq:
     a: Zorlu Center has its own restaurant floors, so many people eat on site. Nearby are Dolmabahçe Palace, Yıldız Park, Ortaköy's waterfront and the boutiques of Nişantaşı.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night, one hall, one date

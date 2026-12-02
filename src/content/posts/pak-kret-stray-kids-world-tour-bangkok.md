@@ -41,6 +41,7 @@ faq:
     a: Yes. Don Mueang Airport is a short drive east of Muang Thong Thani, which makes it handy for fans arriving on regional flights.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights in Muang Thong Thani

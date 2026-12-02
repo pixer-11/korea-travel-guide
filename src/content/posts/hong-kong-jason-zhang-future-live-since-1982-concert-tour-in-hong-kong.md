@@ -38,6 +38,7 @@ faq:
     a: December evenings are usually cool and dry, often in the mid-teens Celsius. A light jacket is enough for the walk from the station and for air-conditioned halls.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A birthday show on a Sunday night

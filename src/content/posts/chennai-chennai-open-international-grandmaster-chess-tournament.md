@@ -35,6 +35,7 @@ faq:
     a: The dates overlap with the end of the Margazhi music season, with Carnatic concerts in the sabhas of Mylapore and T. Nagar. The Kapaleeshwarar Temple and Marina Beach are also good for evenings between rounds.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Eight days, one trophy
 

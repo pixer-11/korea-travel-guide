@@ -40,6 +40,7 @@ heroImage:
   focus:
     x: 55
     'y': 35
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## What the show is

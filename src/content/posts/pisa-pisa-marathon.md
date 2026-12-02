@@ -35,6 +35,7 @@ faq:
     a: Next to the finish, Piazza dei Miracoli has the cathedral, baptistery and Camposanto. Piazza dei Cavalieri and the riverside church of Santa Maria della Spina are a short walk away. Lucca's city walls and Florence are both easy day trips by train.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Pisa is flat. For anyone weighing up a winter marathon, that one fact counts for a lot. The city sits on the Arno plain a few kilometres from the Tuscan coast, and its old centre has almost no climbs to wear down your legs.

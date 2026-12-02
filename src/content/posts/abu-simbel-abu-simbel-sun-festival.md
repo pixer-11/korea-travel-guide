@@ -36,6 +36,7 @@ faq:
     a: The Small Temple of Hathor and Nefertari stands right beside the Great Temple. In the evening there is a sound-and-light show. Nubian music and dance usually fill the forecourt on festival morning.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Four seated colossi of Ramesses II, each about 20 metres tall, are carved straight out of a sandstone cliff above Lake Nasser. On the morning of February 22, 2027, the low sun clears the water and shines straight through the temple doorway between them. That beam is the whole reason for the Abu Simbel Sun Festival.

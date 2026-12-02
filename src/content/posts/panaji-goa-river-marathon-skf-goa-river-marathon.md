@@ -35,6 +35,7 @@ faq:
     a: Walk the Campal promenade to Miramar Beach, explore the Fontainhas Latin Quarter, or head about 10 km upriver to Old Goa for the Basilica of Bom Jesus.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Race morning on the river

@@ -36,6 +36,7 @@ faq:
     a: Sunway Putra Mall is directly across the road. Chow Kit market and Kampung Baru are a short walk or ride away. Masjid Jamek, Masjid Negara and the Islamic Arts Museum Malaysia are a few stops south and make a good follow-on visit.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Four days, one convention centre, and a programme built around three things: exhibitions, interactive displays and lectures. The Malaysia Muslim Festival returns to the World Trade Centre Kuala Lumpur from **January 28 to 31, 2027**. It's an annual Islamic cultural festival in a city where the call to prayer carries over the traffic five times a day, so the subject matter belongs here.

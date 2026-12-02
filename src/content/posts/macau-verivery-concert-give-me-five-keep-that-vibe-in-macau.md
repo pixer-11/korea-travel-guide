@@ -44,6 +44,7 @@ faq:
     a: Galaxy's Promenade and the Broadway Macau food street are right beside the venue. Taipa Village, with Rua do Cunha's snack shops, is a short ride away, and the Ruins of St. Paul's are on the peninsula.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One Saturday on Cotai

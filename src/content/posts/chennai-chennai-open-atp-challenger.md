@@ -38,6 +38,7 @@ faq:
     a: Most people pay by UPI using a QR code. International visitors usually carry small cash notes as well, and app cabs accept international cards.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 ## A Challenger week in February
 

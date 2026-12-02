@@ -41,6 +41,7 @@ faq:
     a: Evenings on Giza's desert outskirts are cool in December, often in the low teens Celsius after dark. Regular concertgoers bring a jacket or a scarf.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A hushed band under a desert sky

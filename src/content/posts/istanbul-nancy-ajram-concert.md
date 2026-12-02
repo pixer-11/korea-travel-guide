@@ -41,6 +41,7 @@ faq:
     a: It is cold, damp and windy, and the city is very busy with New Year visitors. Hotels fill up, and the areas around Taksim and the Bosphorus get crowded on December 31.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Beirut voice, one night before New Year

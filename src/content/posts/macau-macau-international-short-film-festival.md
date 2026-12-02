@@ -39,6 +39,7 @@ faq:
     a: On the peninsula there are Senado Square, the Ruins of St. Paul's and the Cinematheque·Passion arthouse cinema. On Taipa you can walk the lanes of Taipa Village around Rua do Cunha and visit the Taipa Houses.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Nine days, dozens of small stories

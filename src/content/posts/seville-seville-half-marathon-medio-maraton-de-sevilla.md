@@ -35,6 +35,7 @@ faq:
     a: The race falls within the Christmas season. Nativity scenes (belenes) are set up across the city, a Christmas market for nativity figures traditionally runs near the Cathedral, and the Cathedral holds the Los Seises dance during the octave of the Immaculate Conception, which begins on 8 December.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Sunday race on flat ground

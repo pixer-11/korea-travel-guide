@@ -41,6 +41,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVenue: Ford Center at The Star
+eventVerifiedOn: '2026-12-01'
 ---
 
 For one week each February, a blue hard court sits on the floor of the building where the Dallas Cowboys practise. The Nexo Dallas Open is an ATP 500 men's indoor event, and it brings tour-level tennis to the suburb of Frisco, north of Dallas.

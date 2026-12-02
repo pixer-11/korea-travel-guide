@@ -601,6 +601,10 @@ async function writeDiscovered(item, ctx) {
     // schema. Only stored when the model returned a valid date.
     ...(cat === 'event' && isIsoDate(item.startDate) && { eventStartDate: item.startDate }),
     ...(cat === 'event' && isIsoDate(item.endDate || item.startDate) && { eventEndDate: item.endDate || item.startDate }),
+    // Checked against the web minutes ago (lib/event-verify sets verifiedSource):
+    // stamped at birth, or the re-check step of this same job asks about it
+    // again (12-03: 76 of 80 re-checks were guides confirmed two days earlier).
+    ...(cat === 'event' && item.verifiedSource && { eventVerifiedOn: new Date().toISOString().slice(0, 10) }),
     // Recurrence as a FACT from the search, not a guess from the title. Only
     // stored when the model actually answered — an absent field falls back to
     // the title heuristic, which is what the 110 posts written before today

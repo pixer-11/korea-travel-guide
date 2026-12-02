@@ -41,6 +41,7 @@ faq:
     a: Usually, yes. December 25 is a national public holiday, so families fill the decorated malls on the day and the evening before. Visitors who want quieter photos tend to come on a weekday earlier in December.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 In Kuala Lumpur, the snow is indoors. It sits under mall skylights, wrapped around a tree several storeys tall, while outside the street is humid and the air-conditioning hums at the glass doors. That contrast is the whole charm of Christmas here.

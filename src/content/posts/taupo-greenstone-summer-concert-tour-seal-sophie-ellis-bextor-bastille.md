@@ -45,6 +45,7 @@ faq:
     a: Huka Falls is about 10 minutes north of town. Spa Thermal Park's hot stream, the Craters of the Moon geothermal walk and the Lake Taupō swimming beaches are all close by. The Tongariro Alpine Crossing is about an hour south for those staying longer.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Sunday Night on the Big Lake

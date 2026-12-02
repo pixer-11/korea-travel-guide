@@ -39,6 +39,7 @@ faq:
     a: Kallang Wave Mall, next to the stadium, has a food court, a supermarket and casual restaurants. Old Airport Road Food Centre, a short taxi ride east, is one of Singapore's best-known hawker centres.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Kallang on a concert Saturday runs on two colours: the green-and-grey of the Sports Hub concrete and the glow of a few thousand lightsticks waiting to be switched on. BoyNextDoor bring their 'Knock On Vol.2' tour to the **Singapore Indoor Stadium on January 23, 2027**. That's one night under the arena's pagoda-style roof, beside the Kallang Basin.

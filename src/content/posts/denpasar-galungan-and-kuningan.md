@@ -42,6 +42,7 @@ faq:
     a: Many stay open, especially in tourist areas, but some family-run warungs, shops and offices close around Galungan and Umanis Galungan. Roads are busier than usual on the preparation day and the visiting day.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Bamboo arches over every street
 

@@ -38,6 +38,7 @@ faq:
     a: Close to the river you can walk the Roman-era Taşköprü (Stone Bridge), visit the Sabancı Central Mosque and explore the bazaars around the Büyük Saat clock tower. Then eat Adana kebab with şalgam. The Varda Viaduct makes a half-day trip north of the city.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A winter race in a summer city
 

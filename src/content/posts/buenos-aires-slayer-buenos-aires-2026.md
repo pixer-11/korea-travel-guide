@@ -43,6 +43,7 @@ faq:
     a: The Subte stops running at night, so many people take a taxi or a ride-hailing app such as Uber or Cabify. They usually walk a few blocks towards Avenida Corrientes or Córdoba first to get clear of the traffic. Visitors staying in nearby Palermo often just walk.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Thrash on a Monday in December

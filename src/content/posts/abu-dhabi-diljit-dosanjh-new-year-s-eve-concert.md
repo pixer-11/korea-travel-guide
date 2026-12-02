@@ -41,6 +41,7 @@ faq:
     a: The legal drinking age in Abu Dhabi is 21. Licensed bars inside venues ask for ID.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A Punjabi countdown on Yas Island
 

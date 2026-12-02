@@ -37,6 +37,7 @@ faq:
     a: Most use the Tashkent Metro and the Yandex Go taxi app. Tashkent International Airport is a short taxi ride south of the centre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Four days of the fastest blade

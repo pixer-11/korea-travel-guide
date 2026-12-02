@@ -41,6 +41,7 @@ faq:
     a: Yes. SM Aura has restaurants on several floors and a supermarket. Market! Market! across the road has quick, cheaper options, and Bonifacio High Street is a short ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Sunday before Christmas with ROCKY

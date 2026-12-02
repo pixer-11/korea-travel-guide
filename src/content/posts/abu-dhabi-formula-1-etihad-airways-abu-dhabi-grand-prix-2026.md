@@ -41,6 +41,7 @@ faq:
     a: Yas Island also holds Yas Mall, Ferrari World, and Warner Bros. World, all within a short walk or shuttle ride of the circuit, making it easy to fill a full day around the race sessions.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 Every December, the F1 calendar ends here, on the artificial island purpose-built for exactly this. The Abu Dhabi Grand Prix has closed the season at Yas Marina Circuit since 2009, and the 2026 edition runs December 4-6.
 

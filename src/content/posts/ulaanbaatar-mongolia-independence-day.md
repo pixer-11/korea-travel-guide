@@ -38,6 +38,7 @@ faq:
     a: Government offices and banks close for the holiday. Many shops, cafés and restaurants in the centre trade during the New Year shopping period, but hours vary from place to place.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A winter date with 1911

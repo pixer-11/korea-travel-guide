@@ -41,6 +41,7 @@ faq:
     a: The Londoner connects indoors to The Venetian Macao and The Parisian Macao, which have shopping arcades, food courts and the Venetian's canal walk. Taipa Village's old streets are a short taxi ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Taipei songwriter on the Cotai Strip

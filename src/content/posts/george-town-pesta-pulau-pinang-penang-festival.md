@@ -39,6 +39,7 @@ faq:
     a: Stalls mostly take cash in small ringgit notes, and many also accept DuitNow QR or Touch 'n Go eWallet. Ride charges are posted at each ride, and tipping isn't expected.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Three days of stages, stalls and rides

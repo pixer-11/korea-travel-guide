@@ -41,6 +41,7 @@ faq:
     a: Broadway Food Street is attached to the complex. Taipa Village, with pork chop buns and almond cookies on Rua do Cunha, is a short taxi ride away. Senado Square and the Ruins of St. Paul's on the Macau peninsula make a good half-day trip.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A streaming giant's year-end party

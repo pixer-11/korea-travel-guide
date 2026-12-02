@@ -43,6 +43,7 @@ faq:
     a: MBK Center is linked to National Stadium BTS by skywalk. The Bangkok Art and Culture Centre sits opposite, Jim Thompson House is a short walk north, and Siam Square is one BTS stop east.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Six days of shuttles on Rama I Road

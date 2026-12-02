@@ -40,6 +40,7 @@ heroImage:
     'y': 18
     top: 10
     bottom: 25
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## The night NEO CITY reaches Bukit Jalil

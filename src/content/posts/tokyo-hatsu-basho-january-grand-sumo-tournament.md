@@ -41,6 +41,7 @@ faq:
     a: Yes, in the box seats and chairs, and the hall's yakitori and bento are standard. Ringside tamari seats don't allow food, drink or photography.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Shrine Roof Hanging Over a Clay Ring

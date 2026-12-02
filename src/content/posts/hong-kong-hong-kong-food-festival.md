@@ -40,6 +40,7 @@ faq:
     a: Golden Bauhinia Square and the harbour promenade are on the waterfront. Tai Yuen Street market, the Blue House on Stone Nullah Lane and the Lockhart Road restaurants are a short walk south.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five days of eating over Christmas

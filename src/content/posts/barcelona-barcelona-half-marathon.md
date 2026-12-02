@@ -38,6 +38,7 @@ faq:
     a: International runners usually arrive on the Friday or Saturday so they have time to collect their bib at the race expo. Many stay a day or two after the race to see the city once the running is done.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Valentine's Sunday on the seafront

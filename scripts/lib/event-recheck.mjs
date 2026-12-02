@@ -79,8 +79,12 @@ export function recheckAction({ claim, country = '', recurring = false, verdict,
 
 /** Due for a re-check: never checked, or last checked RECHECK_EVERY_DAYS or more ago. */
 export const RECHECK_EVERY_DAYS = 21;
-export function isDue(verifiedOn, today) {
+export function isDue(verifiedOn, today, checkedOn) {
   // An unquoted YAML date reads back as a Date: String(Date) is "Mon Nov 30 …".
-  const v = verifiedOn instanceof Date ? verifiedOn.toISOString().slice(0, 10) : String(verifiedOn ?? '').slice(0, 10);
-  return !ISO.test(v) || days(v, today) >= RECHECK_EVERY_DAYS;
+  const day = (x) => (x instanceof Date ? x.toISOString().slice(0, 10) : String(x ?? '').slice(0, 10));
+  // The later of "confirmed on" and "asked on": a guide whose answer was only
+  // reported (unconfirmed, last year's edition) was asked again on every run —
+  // the same question, the same answer, billed twice a week (12-03).
+  const last = [day(verifiedOn), day(checkedOn)].filter((d) => ISO.test(d)).sort().pop();
+  return !last || days(last, today) >= RECHECK_EVERY_DAYS;
 }

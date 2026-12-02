@@ -45,6 +45,7 @@ faq:
     a: LaLaport TOKYO-BAY and IKEA Tokyo-Bay are both a short walk from the arena. Both have food options and indoor space to warm up on cold December days.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five December nights on Tokyo Bay

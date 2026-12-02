@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 30
     'y': 25
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Borrowed choreography, real lightsticks

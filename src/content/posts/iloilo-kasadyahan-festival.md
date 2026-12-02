@@ -44,6 +44,7 @@ faq:
     a: Most stay in Iloilo Business Park or Smallville in Mandurriao, or downtown near Calle Real (J.M. Basa Street). Rooms fill fast on Dinagyang weekend.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Saturday belongs to the towns

@@ -41,6 +41,7 @@ faq:
     a: The official lightstick, towels or banners for individual members, and an Octopus card for transport. Fan clubs often hand out free support merch near the entrance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Twelve on one stage

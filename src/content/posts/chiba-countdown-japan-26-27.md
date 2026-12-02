@@ -40,6 +40,7 @@ faq:
     a: Diving, crowd-surfing and moshing are banned. Filming performances is normally not allowed. Rubbish goes to sorting stations, and most attendees leave their coats in the cloakroom for the day.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five days, one rest day, 179 acts

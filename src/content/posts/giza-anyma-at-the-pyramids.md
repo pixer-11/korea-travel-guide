@@ -40,6 +40,7 @@ heroImage:
     'y': 36
     top: 32
     bottom: 40
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A techno show in front of a 4,500-year-old tomb

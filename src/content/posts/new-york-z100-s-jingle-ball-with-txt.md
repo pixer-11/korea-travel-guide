@@ -42,6 +42,7 @@ faq:
     a: Fans usually bring a TXT lightstick, a charged phone for their mobile ticket and warm layers for the outdoor queue. Madison Square Garden publishes its bag policy on its official site, and it is strict, so most people carry only a small bag.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Friday in December at the Garden

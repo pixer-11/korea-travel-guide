@@ -39,6 +39,7 @@ faq:
     a: Kallang Wave Mall, next to the arena, has a food court and restaurants. For hawker food, ride the Circle Line to Dakota MRT and walk to Old Airport Road Food Centre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A pagoda roof over a Counter-Strike stage

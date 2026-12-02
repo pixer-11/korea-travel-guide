@@ -38,6 +38,7 @@ faq:
     a: The December Music Season fills sabhas in Mylapore, T. Nagar and Alwarpet with Carnatic concerts and canteen tiffin. Kapaleeshwarar Temple, Marina Beach and a day trip to Mamallapuram are all within reach.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Three days of clocks being slapped

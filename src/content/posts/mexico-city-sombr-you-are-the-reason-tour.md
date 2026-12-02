@@ -41,6 +41,7 @@ faq:
     a: January nights at Mexico City's altitude get cold even though days are mild. Most attendees bring a light layer, because the arena gets warm inside but the walk out after the show is chilly.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night on Insurgentes Sur

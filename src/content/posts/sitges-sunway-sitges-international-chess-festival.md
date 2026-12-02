@@ -38,6 +38,7 @@ faq:
     a: You can walk the Passeig Marítim, climb to the Església de Sant Bartomeu i Santa Tecla on the headland, or visit the Cau Ferrat museum in Santiago Rusiñol's former home. The town is far quieter than in summer.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eleven days of rated chess by the sea

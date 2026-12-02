@@ -41,6 +41,7 @@ faq:
     a: Late December and January are usually cool, damp and grey, with temperatures in single digits Celsius, frequent rain and occasional snow. A warm, waterproof layer is useful for transit and ferry crossings.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A world final a long way from home

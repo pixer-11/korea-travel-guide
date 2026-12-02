@@ -39,6 +39,7 @@ faq:
     a: Most visitors spend one to two hours browsing the stalls. Adding the Castello courtyards, its museums and Parco Sempione turns it into a half-day outing.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Four days under the castle walls

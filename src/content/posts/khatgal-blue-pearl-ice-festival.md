@@ -36,6 +36,7 @@ faq:
     a: Most visitors stay two to three days for the festival, plus a travel day at each end for the Mörön connection. Extra time lets you add the Uushigiin Övör deer stones near Mörön.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 Lake Khövsgöl freezes so hard that trucks cross it in winter. For one stretch of late winter the frozen surface off Khatgal also serves as a racetrack, a shooting range and a skating rink, with snow-dusted larch hills all around it. The ice under your boots is often clear enough to see cracks and trapped bubbles running down into dark water.

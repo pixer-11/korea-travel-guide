@@ -41,6 +41,7 @@ faq:
     a: Kallang Wave Mall, connected to the Sports Hub, has a food court and restaurants. For hawker food, Old Airport Road Food Centre is two Circle Line stops away at Dakota (CC8).
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eleven days of table tennis under one roof

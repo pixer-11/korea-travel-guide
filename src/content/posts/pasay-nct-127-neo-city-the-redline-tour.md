@@ -43,6 +43,7 @@ faq:
     a: SM Mall of Asia is next door for food and shopping. The SM by the Bay seawall faces Manila Bay, and fans go there to watch the sun set.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night on the bay

@@ -39,6 +39,7 @@ faq:
     a: Hotels in Sydney Olympic Park are within walking distance of the stadium. Parramatta is a short train or ferry ride away and has more options. The CBD suits visitors who want to see the harbour over the weekend.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights at Homebush

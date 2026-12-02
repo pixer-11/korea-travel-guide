@@ -38,6 +38,7 @@ faq:
     a: The Penguin Parade on the Summerland Peninsula runs at dusk. You can also walk the Nobbies boardwalks or the Cape Woolamai headland, eat in Cowes, or visit the heritage farm on Churchill Island. Expect everything to be busier than usual during the race.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A season opener on the edge of Bass Strait

@@ -39,6 +39,7 @@ faq:
     a: The Canadian Museum of History is in Gatineau's Hull sector. Across the river are Parliament Hill, the ByWard Market and the National Gallery of Canada. Gatineau Park offers cross-country skiing and snowshoeing, and the Rideau Canal Skateway sometimes opens in January when ice conditions allow.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A national title, decided on the Quebec side of the river

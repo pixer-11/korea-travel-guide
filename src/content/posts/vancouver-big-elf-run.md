@@ -35,6 +35,7 @@ faq:
     a: Most use SkyTrain and buses. You can tap a credit card, phone or Compass Card at the gates, and weekend service starts later than on weekdays.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Four distances, one Saturday

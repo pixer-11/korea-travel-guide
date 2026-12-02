@@ -36,6 +36,7 @@ faq:
     a: Peruvians wear yellow for luck, eat twelve grapes at midnight, carry lentils for prosperity and sometimes run around the block with an empty suitcase to bring travel. Families across the city also traditionally burn a muñeco of the old year, and fireworks go up from rooftops.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A stadium built for 80,000 voices

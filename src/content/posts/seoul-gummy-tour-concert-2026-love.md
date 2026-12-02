@@ -45,6 +45,7 @@ faq:
     a: Cold. In mid-December, nights below freezing are normal. Fans who queue outside for merchandise usually wear long padded coats, then take off a layer inside the heated hall.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights, one voice

@@ -36,6 +36,7 @@ faq:
     a: Earlier editions started the full marathon well before dawn so that runners finished before the tropical heat. The bridges have no shade, so the cooler pre-dawn hours make a real difference.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## The race on December 13, 2026
 

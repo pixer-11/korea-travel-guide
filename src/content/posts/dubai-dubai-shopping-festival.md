@@ -41,6 +41,7 @@ faq:
     a: Dubai Festivals and Retail Establishment, the organiser, publishes the programme, venues and participating retailers on the official festival site. Arena concert ticket links sit with Coca-Cola Arena.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Six weeks of discounts, raffles and free shows take over a city that already treats the mall as a public square. The 32nd Dubai Shopping Festival runs from December 4, 2026 to January 17, 2027. It falls in Dubai's cooler months, when daytime temperatures usually sit in the low to mid 20s°C and evenings outdoors are pleasant.

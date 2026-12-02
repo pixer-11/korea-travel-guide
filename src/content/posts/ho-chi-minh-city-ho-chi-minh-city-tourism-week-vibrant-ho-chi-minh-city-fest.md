@@ -41,6 +41,7 @@ faq:
     a: December is in the dry season. Days are warm with little rain, so outdoor and evening events suit the timing.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Nine days, one city

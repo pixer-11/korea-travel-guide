@@ -42,6 +42,7 @@ faq:
     a: 'Many visitors go for dim sum: Nom Wah Tea Parlor on Doyers Street has served it since 1920. Others walk to Columbus Park, the Mahayana Temple on Canal Street or the Museum of Chinese in America on Centre Street.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Drums on Mott Street

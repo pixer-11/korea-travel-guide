@@ -43,6 +43,7 @@ faq:
     a: So Heng Tai mansion in Talat Noi, the galleries and antique shops of River City Bangkok on Charoen Krung, and the evening street food on Yaowarat Road in Chinatown.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eleven days in the old town

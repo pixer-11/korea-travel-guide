@@ -35,6 +35,7 @@ faq:
     a: Most stay around Hoan Kiem Lake and the Old Quarter for the street food and the weekend walking-street nights, then take Grab to the venue.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A Monday final in Hanoi

@@ -34,6 +34,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days of national-circuit snooker

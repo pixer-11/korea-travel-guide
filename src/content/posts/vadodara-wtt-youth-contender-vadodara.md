@@ -38,6 +38,7 @@ faq:
     a: Laxmi Vilas Palace and Sayaji Baug are both in the city. Champaner-Pavagadh, a UNESCO World Heritage Site, is about an hour's drive away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Juniors on the world circuit

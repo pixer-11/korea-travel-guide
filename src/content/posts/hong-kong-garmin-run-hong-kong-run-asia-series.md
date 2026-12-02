@@ -36,6 +36,7 @@ faq:
     a: Walk the Ma On Shan Promenade along Tolo Harbour, eat breakfast at a cha chaan teng or in MOSTown by Ma On Shan Station, or take the Tuen Ma Line to Sha Tin for the Hong Kong Heritage Museum and the Shing Mun River promenade.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A December Sunday on Tolo Harbour

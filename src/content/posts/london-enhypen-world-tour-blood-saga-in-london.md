@@ -50,6 +50,7 @@ faq:
     a: Greenwich town is a short bus ride away, with Cutty Sark, the Royal Observatory and the Prime Meridian, Greenwich Market and the National Maritime Museum. Up at The O2 also runs guided climbs over the dome's roof.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights under the white tent

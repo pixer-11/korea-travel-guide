@@ -38,6 +38,7 @@ faq:
     a: Yes, usually. Locals pay through UPI, while visitors typically use international cards or the festival's own cashless wristband top-up counters. Carry the photo ID that matches your ticket for entry and for alcohol purchases.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Miami rap brand lands on the Arabian Sea

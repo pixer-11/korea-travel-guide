@@ -40,6 +40,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVenue: Hacoaj Nautical Club
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Red clay at the delta's edge

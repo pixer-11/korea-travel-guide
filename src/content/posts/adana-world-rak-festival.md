@@ -36,6 +36,7 @@ faq:
     a: Adana kebab with lavaş and sumac onions, white cheese and melon, spicy ezme, liver skewers, and a glass of şalgam, the sour fermented turnip juice the city drinks with kebab.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A bazaar that stays up all night
 

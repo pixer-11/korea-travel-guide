@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVenue: EPG Arena
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eight days of indoor tennis in midwinter

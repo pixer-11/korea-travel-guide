@@ -45,6 +45,7 @@ faq:
     a: December is monsoon season, so attendees usually bring a poncho instead of an umbrella, plus a power bank and a contactless card or phone for the MRT. Highlight fans often carry the group's official lightstick.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A K-pop New Year at the Kallang waterfront

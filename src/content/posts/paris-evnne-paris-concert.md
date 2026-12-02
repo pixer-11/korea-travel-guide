@@ -44,6 +44,7 @@ faq:
     a: Paris venues search bags under the Vigipirate security plan, so a small bag gets through fastest. Phones and the official lightstick are normal, but professional cameras with detachable lenses are routinely refused.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Valentine's night, K-pop style

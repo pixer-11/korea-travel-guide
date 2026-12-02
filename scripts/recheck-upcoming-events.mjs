@@ -60,7 +60,7 @@ for (const f of readdirSync(POSTS).filter((f) => f.endsWith('.md')).sort()) {
   if (data.category !== 'event' || data.draft === true) continue;
   const start = iso(data.eventStartDate);
   if (!start || start < FROM || start > TO) continue;
-  if (!REPORT_ONLY && process.env.RECHECK_ALL !== '1' && !isDue(data.eventVerifiedOn, today)) continue;
+  if (!REPORT_ONLY && process.env.RECHECK_ALL !== '1' && !isDue(data.eventVerifiedOn, today, data.eventCheckedOn)) continue;
   guides.push({ slug: f.replace(/\.md$/, ''), data, claim: claimOf(data), recurring: isRecurringEvent(data) });
 }
 // Soonest first: a wrong date matters most to the guide people read this week.
@@ -137,7 +137,15 @@ async function rewrite({ g, verdict, act }) {
 const tally = { stamp: 0, hold: 0, rewrite: 0, report: 0, failed: 0 };
 for (const r of results) {
   const { g, act } = r;
-  if (act.action === 'report') { tally.report++; console.log(`  ·  ${g.slug} — ${act.why}`); continue; }
+  if (act.action === 'report') {
+    tally.report++; console.log(`  ·  ${g.slug} — ${act.why}`);
+    // Asked and answered, though not acted on: noted, so the same question is
+    // not sent again on every run. An unreadable reply is not an answer.
+    if (!REPORT_ONLY && r.verdict) {
+      try { writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { eventCheckedOn: today })); } catch { /* left as it was */ }
+    }
+    continue;
+  }
   // A difference too small to act on is still worth a line (a venue spelling, a day).
   if (act.action === 'stamp' && r.applied?.changed?.length) console.log(`  ✓  ${g.slug} — stamped; minor: ${r.applied.changed.join('; ').slice(0, 160)}`);
   if (REPORT_ONLY) { tally[act.action]++; console.log(`  ${act.action === 'hold' ? '⏸' : act.action === 'rewrite' ? '✏️' : '✓'}  ${g.slug} — ${act.action}${act.reason ? ` (${act.reason})` : ''}${act.startDate ? ` → ${act.startDate}..${act.endDate}` : ''}`); continue; }

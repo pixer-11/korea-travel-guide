@@ -45,6 +45,7 @@ faq:
     a: Greektown starts right along Danforth Avenue around the hall, with tavernas, souvlaki counters and bakeries a short walk away. Many concertgoers eat there before doors.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A violin where the lead guitar should be

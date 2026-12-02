@@ -39,6 +39,7 @@ faq:
   - q: What is the weather like in Lima in early December?
     a: It is the start of summer. Skies are usually clearer than in winter, rain is very rare and evenings are mild, so a light layer is usually enough.
 aiGenerated: true
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three Voices, One Stadium Night

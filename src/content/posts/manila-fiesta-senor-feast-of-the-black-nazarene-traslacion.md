@@ -42,6 +42,7 @@ faq:
     a: The crowds are huge, and the crush near the carriage is dangerous. Spectators usually watch from side streets or overpasses and carry very little. They also agree on meeting points beforehand, because mobile signal has been shut down along parts of the route in past years.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Barefoot, in maroon, all day

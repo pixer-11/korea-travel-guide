@@ -36,6 +36,7 @@ faq:
     a: The Giza pyramids and the Great Sphinx are about 2 km away. The historic Mena House hotel sits at the foot of the plateau, and the Step Pyramid of Djoser at Saqqara is roughly 25 km to the south.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One orchestra, one Friday, one giant museum

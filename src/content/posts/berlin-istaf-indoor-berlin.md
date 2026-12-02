@@ -40,6 +40,7 @@ faq:
     a: The East Side Gallery is directly across Mühlenstraße. The Oberbaumbrücke leads into Kreuzberg, and Karl-Marx-Allee and Boxhagener Platz are a short walk north.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A track meet under a roof

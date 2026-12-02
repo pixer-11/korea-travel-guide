@@ -40,6 +40,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
+eventVerifiedOn: '2026-12-01'
 ---
 
 Paseo de la Reforma is a wide boulevard lined with jacarandas, glass towers and traffic circles, and each one has a monument at its centre. On Sunday, December 13, 2026, the Rock 'n' Roll Running Series closes it to cars for a half marathon and a 10K. Bands play beside the course and a concert follows the finish.

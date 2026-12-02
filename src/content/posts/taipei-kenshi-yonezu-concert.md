@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 48
     'y': 50
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night at Taipei Dome

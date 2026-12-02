@@ -42,6 +42,7 @@ faq:
     a: Fans often spend their days at Sanya Bay, Dadonghai or Yalong Bay. Other common stops are the Guanyin statue at Nanshan, Tianya Haijiao, Luhuitou Park and a boat trip to Wuzhizhou Island.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights at the southern tip of China

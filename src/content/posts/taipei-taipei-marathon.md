@@ -41,6 +41,7 @@ faq:
     a: No. Eating and drinking are banned in the MRT paid area and on trains, and that includes water and gels. Fines apply, so runners usually finish their drinks outside the gates.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two plazas, one long morning

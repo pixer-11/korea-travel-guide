@@ -46,6 +46,7 @@ faq:
     a: Burnham Park has its lake and rowboats right at the parade finish. Baguio Cathedral stands above Session Road. Baguio City Market off Magsaysay Avenue sells strawberry and ube jam to take home.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A month of flowers on a mountain city

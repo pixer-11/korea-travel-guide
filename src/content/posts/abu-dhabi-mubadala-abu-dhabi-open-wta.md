@@ -39,6 +39,7 @@ faq:
     a: The Sheikh Zayed Grand Mosque is a short taxi ride from Zayed Sports City. The Corniche, Qasr Al Hosn and Louvre Abu Dhabi on Saadiyat Island are all easy to fit around sessions.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Late January is the one stretch of the Abu Dhabi year when an afternoon in an open stadium feels pleasant rather than punishing. Daytime temperatures usually sit in the low-to-mid twenties Celsius. Evenings turn cool enough that people bring a light layer. That climate is the reason a women's tennis tournament can sit here on the calendar at all.

@@ -37,6 +37,7 @@ heroImage:
     'y': 27
     top: 18
     bottom: 35
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Carrà night in EUR

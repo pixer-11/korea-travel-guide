@@ -39,6 +39,7 @@ faq:
     a: Easter Road stadium, Holyrood Park, Arthur's Seat and Calton Hill are all close. The Christmas markets in East Princes Street Gardens are a short bus ride west.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Seven days of snooker at Meadowbank
 

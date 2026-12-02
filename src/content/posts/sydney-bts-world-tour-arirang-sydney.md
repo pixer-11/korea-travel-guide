@@ -44,6 +44,7 @@ faq:
     a: Most choose either the CBD, for sightseeing and dining, or hotels in Sydney Olympic Park and Parramatta, for a short trip home after the show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights at Homebush

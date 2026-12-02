@@ -35,6 +35,7 @@ faq:
     a: The Nebelhornbahn cable car goes up to alpine viewpoints, and the frozen Breitachklamm gorge is a short trip south. Cross-country ski trails start at the edge of town.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Six days of skating at the end of the line

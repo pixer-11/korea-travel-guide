@@ -39,6 +39,7 @@ faq:
     a: The Museum of Modern Egyptian Art is on the Opera grounds and Cairo Tower is a short walk north. For dinner afterwards, people often go to Zamalek's restaurants or cross back to downtown around Tahrir Square.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Gezira Island sits in the middle of the Nile, and on December 17, 2026 its cream-and-white opera complex hosts an evening of oud-led music. Cairo Steps performs with Basem Darwisch at the Cairo Opera House. This is the ensemble's founder playing with his own group in Egypt's main hall for serious music.

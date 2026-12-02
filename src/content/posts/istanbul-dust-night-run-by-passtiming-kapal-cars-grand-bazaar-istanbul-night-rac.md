@@ -39,6 +39,7 @@ faq:
     a: Divanyolu has kebab shops and lokantas for a post-race meal, and salep is the classic warm drink in winter. Hagia Sophia, the Blue Mosque, Çemberlitaş Hamamı and Süleymaniye Mosque are all within walking distance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Running past a 1,700-year-old column

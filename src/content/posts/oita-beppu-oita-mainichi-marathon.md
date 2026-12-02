@@ -35,6 +35,7 @@ faq:
     a: Take the JR Nippo Main Line between Beppu Station and Oita Station, which is a short ride. Roads on the course are closed during the race, so spectators usually walk from the nearest station to their viewing spot.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Two cities face each other across Beppu Bay, and on one Sunday in February a road race joins them. The Beppu-Oita Mainichi Marathon takes place on **February 7, 2027**. On the day, Japanese runners and fans just call it "Betsudai," short for its Japanese name, 別府大分毎日マラソン.

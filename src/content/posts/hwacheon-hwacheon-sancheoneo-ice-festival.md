@@ -36,6 +36,7 @@ faq:
     a: 'Most visitors spend a full day: two or three hours fishing, lunch at the grill zones, the ice sculpture plaza, and the lantern street after dark. Many stay overnight in Chuncheon, which has more hotels.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A town that fishes through the floor

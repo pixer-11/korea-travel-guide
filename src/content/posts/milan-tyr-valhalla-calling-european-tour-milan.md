@@ -39,6 +39,7 @@ faq:
     a: It is a standing club gig with Viking-themed folk metal and big singalong choruses. Songs like "Hail to the Hammer" and the Faroese ballad "Ormurin Langi" are fan favourites.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night, one Italian date

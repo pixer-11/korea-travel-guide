@@ -35,6 +35,7 @@ faq:
     a: Finishers often walk Qilou Old Street and its arcaded shophouses or visit the Wugong Ci memorial temple. Some head to Holiday Beach on the western seafront. Then they eat Hainan fen noodles or Wenchang chicken.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A winter race on the Qiongzhou Strait

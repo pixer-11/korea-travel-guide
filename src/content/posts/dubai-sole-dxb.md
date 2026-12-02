@@ -36,6 +36,7 @@ faq:
     a: The Dubai Water Canal boardwalk is right nearby, and Alserkal Avenue's galleries in Al Quoz and City Walk are short taxi rides away. Downtown Dubai is also close, with the Dubai Fountain, the Burj Khalifa and The Dubai Mall.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three days of sneakers at d3

@@ -39,6 +39,7 @@ faq:
     a: Kallang Wave Mall is built into the Sports Hub next to the stadium, but it gets crowded on show days. Old Airport Road Food Centre, a well-known hawker centre, is a short ride east and makes a good pre-show meal.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Six nights in a row is a long run, even for a stadium. BTS brings the ARIRANG tour to Singapore's National Stadium from 17 to 22 December 2026, and that makes it the last big K-pop event of the year in Singapore. The tour takes its name from *Arirang*, the best-known Korean folk song. For a week in December, Kallang belongs to ARMY.

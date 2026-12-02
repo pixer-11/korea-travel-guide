@@ -36,6 +36,7 @@ faq:
     a: The organiser publishes the lineup, ticket links and any travel packages on the official Tomorrowland website. Prices are shown there too.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three days in a Chonburi valley

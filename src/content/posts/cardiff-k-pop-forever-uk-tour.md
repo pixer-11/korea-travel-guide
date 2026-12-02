@@ -41,6 +41,7 @@ faq:
     a: Cardiff Castle and Bute Park are in the centre. The Victorian arcades and Cardiff Market are a short walk away, and Cardiff Bay with the Wales Millennium Centre is about ten minutes by train from Queen Street.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Picture a sea of phone screens held up for a chorus, sung back in a language most of the room learned from lyric videos. K-Pop Forever! brings that to Cardiff on **Saturday 12 December 2026**. It's a large-scale tribute show built on the songs of Blackpink, BTS, Twice and others, with music from *KPop Demon Hunters* in the mix too.

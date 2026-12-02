@@ -35,6 +35,7 @@ faq:
     a: You can walk the Casco Medieval up to the Catedral de Santa María, visit Plaza de la Virgen Blanca and Parque de la Florida, or go for pintxos on Calle Cuchillería. Many shops close on Sunday, but old-town bars stay busy.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A winter road race on the Álava plain

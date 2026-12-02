@@ -46,6 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Twenty-odd years of choruses, one night before New Year

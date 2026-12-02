@@ -40,6 +40,7 @@ heroImage:
     'y': 24
     top: 15
     bottom: 32
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One Saturday under the white canopy

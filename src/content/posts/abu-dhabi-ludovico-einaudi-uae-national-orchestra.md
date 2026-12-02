@@ -45,6 +45,7 @@ faq:
     a: The Yas Bay promenade, right beside the arena, has waterfront restaurants. Elsewhere on Yas Island you'll find Ferrari World, Yas Waterworld, Warner Bros. World, Yas Marina Circuit and Yas Mall.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A piano, an orchestra and an arena by the water

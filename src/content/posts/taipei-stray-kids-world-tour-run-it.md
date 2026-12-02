@@ -41,6 +41,7 @@ faq:
     a: Songshan Cultural and Creative Park is right next door. The Sun Yat-sen Memorial Hall is a short walk, and Taipei 101 and the Xinyi shopping district are a little further east.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night under the Taipei Dome roof

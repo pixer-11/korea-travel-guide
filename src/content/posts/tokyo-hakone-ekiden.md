@@ -42,6 +42,7 @@ faq:
     a: Yes. Many fans watch Leg 5 on January 2, stay overnight in Hakone, and watch the Leg 6 descent from Lake Ashi the next morning. Others watch the Tokyo start on day one and the Otemachi finish on day two.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days, ten legs, one sash

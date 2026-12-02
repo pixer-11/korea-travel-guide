@@ -45,6 +45,7 @@ faq:
     a: Drinking is legal only in licensed venues such as the resort. Public drunkenness can lead to fines or arrest, and the UAE has zero tolerance for drink-driving. Guests usually carry a passport or Emirates ID for age checks.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A pink arch at the end of the Palm

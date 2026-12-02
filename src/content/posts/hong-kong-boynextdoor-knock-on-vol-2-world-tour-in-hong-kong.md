@@ -41,6 +41,7 @@ heroImage:
     bottom: 35
 updatedDate: '2026-12-01'
 eventVenue: AsiaWorld-Arena (Hall 1), AsiaWorld-Expo
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights at the edge of the runway

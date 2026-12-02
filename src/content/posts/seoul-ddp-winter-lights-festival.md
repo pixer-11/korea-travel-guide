@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 20
     'y': 40
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Light on a Building With No Corners

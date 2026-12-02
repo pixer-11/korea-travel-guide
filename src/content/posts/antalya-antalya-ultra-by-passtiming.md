@@ -39,6 +39,7 @@ faq:
     a: Many people walk the Konyaaltı promenade or ride the Tünektepe cable car for the bay view. Others visit the Antalya Museum at the beach's eastern end or explore Kaleiçi, the walled old town.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A winter ultra on the Konyaaltı shore

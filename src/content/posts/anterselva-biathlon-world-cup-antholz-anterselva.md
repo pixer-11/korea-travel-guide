@@ -41,6 +41,7 @@ faq:
     a: The Antholzer See lake just above the arena has a shoreline path. There are cross-country trails between the Antholz villages, and Kronplatz ski area rises above Bruneck/Brunico, which is also the main town for dining and hotels.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Four days at the end of a valley

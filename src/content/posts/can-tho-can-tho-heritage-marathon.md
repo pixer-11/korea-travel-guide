@@ -35,6 +35,7 @@ faq:
     a: Many runners visit Cai Rang floating market at dawn by boat from Ninh Kieu wharf. Others walk to Chùa Ông temple on the riverfront or head out to Binh Thuy Ancient House.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## A December race on the river
 

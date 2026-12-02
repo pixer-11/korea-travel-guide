@@ -38,6 +38,7 @@ faq:
     a: Many shops, restaurants and offices close on the holiday days, while hotels generally keep operating. Travellers usually buy food from supermarkets on the days before Bituun.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## No box office, no stage

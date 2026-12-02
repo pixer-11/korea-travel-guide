@@ -41,6 +41,7 @@ faq:
     a: Yes. BBC One broadcasts the display live every year, and plenty of Londoners watch it that way and skip the crowds and the cold.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Midnight over the Thames

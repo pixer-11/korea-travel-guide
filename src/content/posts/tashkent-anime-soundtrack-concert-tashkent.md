@@ -36,6 +36,7 @@ faq:
     a: Evenings are cold and often near freezing. Concertgoers usually wear winter layers and leave them at the hall's cloakroom.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night of anime scores on Navoi Street

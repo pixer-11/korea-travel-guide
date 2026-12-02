@@ -35,6 +35,7 @@ faq:
     a: Most runners head home or to their hotel for the late Argentine New Year's Eve dinner. Then comes a midnight toast and fireworks across the city. Visitors usually stay near the centre so they don't have to cross the city that night.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Eight kilometres, then midnight

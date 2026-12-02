@@ -39,6 +39,7 @@ faq:
     a: Rue de Lappe and rue de la Roquette, right next to the venue, have many bars and bistros open late. The Place de la Bastille, the Opéra Bastille and the Marais are all within walking distance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A K-pop show in a back passage at Bastille

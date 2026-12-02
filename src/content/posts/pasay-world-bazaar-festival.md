@@ -39,6 +39,7 @@ faq:
     a: SM Mall of Asia and its Manila Bay promenade are a few minutes away. The Cultural Center of the Philippines complex is just to the north, with Malate, Rizal Park and Intramuros further up Roxas Boulevard.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Six hundred stalls under one roof

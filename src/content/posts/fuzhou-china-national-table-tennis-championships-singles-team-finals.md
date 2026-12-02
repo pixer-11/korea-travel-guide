@@ -38,6 +38,7 @@ heroImage:
     'y': 16
     top: 10
     bottom: 22
+eventVerifiedOn: '2026-12-01'
 ---
 ## Eight days of paddles in Fuzhou
 

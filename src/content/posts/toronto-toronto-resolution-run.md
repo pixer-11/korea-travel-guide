@@ -35,6 +35,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five kilometres before the year gets going

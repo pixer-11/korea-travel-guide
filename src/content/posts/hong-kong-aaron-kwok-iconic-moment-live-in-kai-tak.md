@@ -41,6 +41,7 @@ faq:
     a: Kowloon City, a short walk inland, is known for its Thai restaurants and for Kowloon Walled City Park. The Kai Tak Cruise Terminal sits at the tip of the old runway.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A countdown with a Heavenly King

@@ -45,6 +45,7 @@ faq:
     a: Yes. Most of Wonho's fans, known as Wenee, carry his official lightstick. They also learn the fan chants, and many trade free photo cards and slogans in the queue.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Wonho's night in Philadelphia

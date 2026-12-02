@@ -40,6 +40,7 @@ faq:
     a: Usually warm and dry during the day, with cooler evenings. It falls before Delhi's hottest months, but a long day outdoors still calls for light clothing and water.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days of K-pop in Delhi

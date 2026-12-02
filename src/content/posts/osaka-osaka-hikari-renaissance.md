@@ -46,6 +46,7 @@ faq:
     a: Weeknights early in the run are usually calmer. Weekends and the nights before Christmas, especially Christmas Eve, draw the biggest crowds.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Light on the Island Between Two Rivers

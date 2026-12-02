@@ -39,6 +39,7 @@ faq:
     a: February is midsummer in Buenos Aires and the stands are mostly open to the sun. Regulars bring a hat, sunscreen and water. Cards and QR payments are widely accepted around the city.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 Red dust gets onto the shoelaces of the players, the ball kids and anyone in the front rows. At the IEB+ Argentina Open the courts are crushed brick, which Argentines call *polvo de ladrillo*. That brick surface has defined the tournament for decades, and the 2027 edition is reported to be its last.
 

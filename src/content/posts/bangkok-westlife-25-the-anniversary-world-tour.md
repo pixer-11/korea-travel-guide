@@ -44,6 +44,7 @@ faq:
     a: It's the cool, dry season. Evenings are warm but comfortable outside, and indoor arenas are heavily air-conditioned.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Monday night of key changes

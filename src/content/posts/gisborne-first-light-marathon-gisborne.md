@@ -38,6 +38,7 @@ faq:
     a: Swim at Waikanae Beach, walk up Titirangi (Kaiti Hill) to the lookout and the Cook landing site, visit Tairāwhiti Museum or a Chardonnay cellar door. With a car you can reach Eastwood Hill Arboretum or the Rere Rockslide.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A race named for the sunrise

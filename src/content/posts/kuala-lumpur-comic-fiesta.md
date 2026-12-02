@@ -43,6 +43,7 @@ faq:
     a: Many independent artists take Malaysian e-wallet QR payments such as DuitNow and Touch 'n Go eWallet, and plenty also accept cash. Card readers are more common at the larger commercial booths.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days under the Twin Towers

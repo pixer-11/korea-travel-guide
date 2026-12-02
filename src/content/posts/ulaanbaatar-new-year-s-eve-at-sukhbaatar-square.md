@@ -39,6 +39,7 @@ faq:
     a: Most people staying centrally walk, because taxis and ride-hailing are scarce for the first hour after the fireworks. Hotels along Peace Avenue are within walking distance of the square.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A stage, a statue and a midnight sky

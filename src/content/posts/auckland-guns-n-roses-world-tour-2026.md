@@ -41,6 +41,7 @@ faq:
     a: Most stay in Auckland's CBD or in Ponsonby. Both are a short train, bus or rideshare from Kingsland and still have places open after a late finish.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Thursday night at the national stadium

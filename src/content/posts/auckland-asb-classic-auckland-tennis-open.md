@@ -47,6 +47,7 @@ faq:
     a: The Auckland Domain and the Auckland War Memorial Museum are just uphill. Parnell Road has cafés and restaurants, and the Parnell Rose Gardens, the Wintergardens and the Viaduct waterfront are all within easy reach.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## The fortnight on Stanley Street

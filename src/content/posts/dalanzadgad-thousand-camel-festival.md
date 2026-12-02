@@ -36,6 +36,7 @@ faq:
     a: Gobi Gurvan Saikhan National Park starts close to town. It includes the Yolyn Am ice gorge, the Bayanzag Flaming Cliffs and, further west, the Khongoryn Els sand dunes.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Three days of two-humped racing

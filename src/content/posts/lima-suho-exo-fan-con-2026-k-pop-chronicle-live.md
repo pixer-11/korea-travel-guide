@@ -43,6 +43,7 @@ faq:
     a: MALI (Museo de Arte de Lima) is inside the same park. Parque de la Reserva's Circuito Mágico del Agua fountains are just south, Estadio Nacional is across the Vía Expresa, and Plaza San Martín is about a 15-minute walk north.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night, one EXO leader, one park

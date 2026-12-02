@@ -45,6 +45,7 @@ faq:
     a: Old Tbilisi, Sololaki and the area around Rustaveli Avenue have the most hotels. All three are a short taxi ride from most parts of the city.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One December night, one Scottish band

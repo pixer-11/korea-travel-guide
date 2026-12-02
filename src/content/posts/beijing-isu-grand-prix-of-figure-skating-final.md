@@ -40,6 +40,7 @@ faq:
     a: Cold and dry. Days are usually around freezing, nights are well below, and the wind can be sharp. The subway, Alipay or WeChat Pay with a linked foreign card, and DiDi for late rides make getting around simple.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 ## Six skaters per discipline, one weekend
 

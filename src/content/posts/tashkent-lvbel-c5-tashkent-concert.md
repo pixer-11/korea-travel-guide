@@ -43,6 +43,7 @@ faq:
     a: Chorsu Bazaar, the Khast Imam Complex and the decorated Soviet-era metro stations are the classic city sights. Many visitors also take the Afrosiyob high-speed train to Samarkand or Bukhara.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Turkish rapper's first night in Uzbekistan

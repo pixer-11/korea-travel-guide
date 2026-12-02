@@ -38,6 +38,7 @@ faq:
     a: Within a short ride of each other you have the Tsingtao Brewery Museum on Dengzhou Road, Zhanqiao Pier, the villa streets of Badaguan and May Fourth Square. Laoshan, east of the city, fills a full rest day with coastal trails and Taoist temples.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Six days of team badminton on the Yellow Sea

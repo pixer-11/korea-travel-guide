@@ -41,6 +41,7 @@ faq:
     a: The Valley of the Kings, the Valley of the Queens, the Tombs of the Nobles, Medinet Habu, the Ramesseum and the Colossi of Memnon are all on the West Bank. Karnak and Luxor Temple are on the East Bank.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A start line cut into the cliffs

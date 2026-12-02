@@ -37,6 +37,7 @@ faq:
     a: Nara Park and its deer, Todai-ji's Great Buddha Hall, Kofuku-ji's pagoda and the old merchant quarter of Nara-machi are all within walking distance of the city centre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A December race past temple gates

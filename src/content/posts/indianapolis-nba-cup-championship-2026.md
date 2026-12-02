@@ -38,6 +38,7 @@ faq:
     a: Most stay downtown, where hotels are concentrated and many are linked by skywalks. Broad Ripple Village, just north of Butler, is the closest area with bars and restaurants.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A title game in a 1928 college gym

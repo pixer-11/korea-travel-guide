@@ -47,6 +47,7 @@ faq:
     a: The Deutsches Technikmuseum, the Topographie des Terrors and Potsdamer Platz are all within walking distance. The Liquidrom spa is inside the Tempodrom building. For food after a session, Kreuzberg around Bergmannstraße and Mehringdamm has plenty of late-opening options.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 A white, peaked roof rises over the old rail land beside Anhalter Bahnhof. Inside, the light drops to one green rectangle. For a week each winter, the Tempodrom's tent-shaped arena becomes one of the loudest rooms in snooker between shots, and one of the quietest during them.
 

@@ -36,6 +36,7 @@ faq:
     a: Lake Parramatta has picnic areas and a summer swimming spot. Parramatta Park and Old Government House are about 3km south, and Church Street in central Parramatta has many restaurants.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A half marathon in the bush, inside the suburbs

@@ -39,6 +39,7 @@ faq:
     a: Downtown San Antonio is a short drive away. In December the River Walk is lit for the holidays, and the Alamo, Market Square and the King William Historic District are all close by on foot.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Friday night, December 11

@@ -45,6 +45,7 @@ faq:
     a: Average February temperatures in Sapporo are below freezing, and pavements are often icy. Visitors usually wear warm layers they can open in heated subways and shops, plus waterproof boots. Many buy strap-on shoe grips, which are sold in convenience stores around the city.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Most of the year, Odori Park is a long strip of lawn, flowerbeds and fountains running between two lanes of traffic. It stretches roughly 1.5 kilometres west from the Sapporo TV Tower. From February 4 to 11, 2027, its blocks fill with snow buildings several storeys high, carved scenes and smaller works by amateur teams. The 77th Sapporo Snow Festival spreads across three venues in central Sapporo: Odori Park, Susukino and Tsudome.

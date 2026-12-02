@@ -41,6 +41,7 @@ faq:
     a: '"Old Town" and "Let It Begin" from the 2018 album Where We Were Together are their best-known songs. The 2022 album The Last Thing Left covers their more recent material.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Busan band on a Phnom Penh stage

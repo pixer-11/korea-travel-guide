@@ -39,6 +39,7 @@ faq:
     a: Popular choices include Ximending, Raohe or Shilin night market, Taipei 101 in Xinyi, and the hot springs in Beitou. Taipei's New Year's Eve fireworks at Taipei 101 come a few days after the shows.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights, one long singalong

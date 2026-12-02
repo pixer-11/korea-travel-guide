@@ -42,6 +42,7 @@ faq:
     a: Olympic Park has the World Peace Gate, the Seoul Olympic Museum and the Mongchontoseong fortress walk. Lotte World Tower, Lotte World Mall and Seokchon Lake are in Jamsil, a short ride on Line 8.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights of Christmas with JYP

@@ -38,6 +38,7 @@ faq:
     a: No rail station is close, so most visitors take a Grab or taxi from KL Sentral. It's a short ride, but the hill road gets congested over the holiday.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Red lanterns, drums and a quieter city

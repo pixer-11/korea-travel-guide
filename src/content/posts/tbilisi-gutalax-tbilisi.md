@@ -45,6 +45,7 @@ faq:
     a: Old Tbilisi, the Abanotubani sulphur baths and Rustaveli Avenue are the usual bases. December is low season, so they are quieter than in summer.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A toilet-brush pit in Tbilisi

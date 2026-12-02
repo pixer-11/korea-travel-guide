@@ -39,6 +39,7 @@ faq:
     a: New Year's Eve draws the biggest crowd. The nights from 27 to 30 December also have concerts, drone shows and cultural performances, and many visitors find them easier to enjoy.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Five nights on the Thonburi bank

@@ -43,6 +43,7 @@ faq:
     a: Downtown roads close for the processions, so most attendees take a taxi or ride-hail as close as the closures allow. They walk the rest of the way to the basilica or the parade route.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Eleven days for the Santo Niño
 

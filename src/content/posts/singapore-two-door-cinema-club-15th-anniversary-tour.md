@@ -41,6 +41,7 @@ faq:
     a: Clarke Quay and Robertson Quay along the Singapore River are just downhill from the park. The Orchard Road malls by Dhoby Ghaut have basement food halls for a quick meal.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A hill, a lawn and a decade and a half of guitars

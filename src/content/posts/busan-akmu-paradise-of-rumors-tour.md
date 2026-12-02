@@ -42,6 +42,7 @@ faq:
     a: Most stay in Centum City, Haeundae or Gwangalli, all close to the venue. Seomyeon suits fans arriving by KTX because it sits on both Line 1 and Line 2.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 Two nights, one city, and a sibling duo who built a career on songs that sound like a private joke between a brother and sister. AKMU brings the Paradise of Rumors tour to BEXCO in Busan on December 19 and 20, 2026. For many fans outside the capital, this is the closest the tour comes to home.

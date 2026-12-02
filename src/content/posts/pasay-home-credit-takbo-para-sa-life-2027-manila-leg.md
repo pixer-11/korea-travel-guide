@@ -39,6 +39,7 @@ faq:
     a: January is part of the cool, dry amihan season, so mornings are among the most comfortable of the year. Humidity off the bay still rises quickly after sunrise.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Race day on the bay

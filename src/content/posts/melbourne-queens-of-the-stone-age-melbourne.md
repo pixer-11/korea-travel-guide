@@ -45,6 +45,7 @@ faq:
     a: Swan Street in Richmond has pubs and restaurants close to Richmond station. On the city side, Federation Square and the riverside lawns of Birrarung Marr are a short walk from the arena.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One Sunday, one arena

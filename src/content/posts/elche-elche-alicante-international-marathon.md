@@ -35,6 +35,7 @@ faq:
     a: Walk through the Huerto del Cura palm garden and the Parque Municipal, see the Basilica of Santa María, and order arroz con costra, the local baked rice with an egg crust, for a late Spanish lunch.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Full Marathon Among the Palms

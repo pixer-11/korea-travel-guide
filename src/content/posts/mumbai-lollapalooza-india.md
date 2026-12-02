@@ -36,6 +36,7 @@ faq:
     a: Haji Ali Dargah, Mahalaxmi Temple and the Mahalaxmi Dhobi Ghat open-air laundry are all close to the race course. Worli Sea Face, with its views of the Bandra–Worli Sea Link, is just to the north.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two days on a racing oval

@@ -35,6 +35,7 @@ faq:
     a: 'Most use Uber, Cabify or InDrive and leave hours early because of match-day traffic, especially on Javier Prado toward the Monumental. The Estadio Nacional is the exception: it''s a short walk from the Estadio Nacional station on the Metropolitano bus line.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A city split into colours

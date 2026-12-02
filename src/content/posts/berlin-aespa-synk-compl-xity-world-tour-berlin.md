@@ -48,6 +48,7 @@ faq:
     a: It is usually cold, often around freezing. Fans queuing outside for standing areas typically wear warm layers and check their coats inside.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night on the Spree

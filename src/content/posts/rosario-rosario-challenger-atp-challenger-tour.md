@@ -38,6 +38,7 @@ faq:
     a: You can visit the Monumento Nacional a la Bandera, walk the Costanera along the Paraná River, explore Parque de la Independencia or take a boat to the island beaches across the river.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Red clay beside the Paraná

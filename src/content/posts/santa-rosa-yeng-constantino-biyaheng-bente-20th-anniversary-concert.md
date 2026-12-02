@@ -39,6 +39,7 @@ faq:
     a: Hotels around Nuvali and Paseo de Santa Rosa are the usual choice. Staying there avoids the late drive back up the SLEX.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Twenty years from Pinoy Dream Academy

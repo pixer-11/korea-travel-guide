@@ -42,6 +42,7 @@ faq:
     a: No. The Golden Disc Awards gives separate grand prizes for digital songs and albums, and the lineup usually differs between nights. The per-night lineup comes from the organiser's official GDA channels.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights of K-pop in Hanoi

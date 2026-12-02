@@ -40,6 +40,7 @@ faq:
     a: December is in Mumbai's dry season, with no monsoon rain and cooler evenings. It's comfortable for an outdoor show, but a packed crowd still gets warm, so drink plenty of water.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights, three cities, Mumbai first

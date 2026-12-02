@@ -39,6 +39,7 @@ faq:
     a: The south terrace of Alexandra Palace has a wide view over London. Alexandra Park and its boating lake are just below. Muswell Hill Broadway, a short walk or bus ride west, has pubs and restaurants where many fans eat before a session.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A bigger room on the same hill

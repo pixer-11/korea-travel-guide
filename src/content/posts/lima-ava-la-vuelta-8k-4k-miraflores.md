@@ -35,6 +35,7 @@ faq:
     a: There is breakfast on Avenida Larco or around Parque Kennedy. You can walk the clifftop Malecón past Parque del Amor and Larcomar, or head south to Barranco's Puente de los Suspiros.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two distances, one Sunday by the Pacific

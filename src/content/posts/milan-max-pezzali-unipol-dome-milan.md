@@ -41,6 +41,7 @@ faq:
     a: Santa Giulia has few established restaurants. Most fans eat in Porta Romana or around Corso Lodi, a couple of M3 stops away, or in central Milan, then ride the metro down to Rogoredo.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Ten thousand voices that know every word

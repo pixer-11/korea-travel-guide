@@ -38,6 +38,7 @@ faq:
     a: One full day session covers a good spread of outside-court matches and practice sessions. Fans who want to watch players move through the draw often come back for a few days across the nine-day event, with the final weekend the most sought-after.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 ## Nine days on the Tennyson hardcourts
 

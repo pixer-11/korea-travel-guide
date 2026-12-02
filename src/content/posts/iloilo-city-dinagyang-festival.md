@@ -47,6 +47,7 @@ faq:
     a: Bring sun protection, water and clothes you don't mind getting stained by the dancers' body paint. The route has little shade, and the crowds at the curb are dense.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Drums on the fourth Sunday

@@ -39,6 +39,7 @@ faq:
     a: You can walk to Heunginjimun Gate and up the Seoul City Wall to Naksan Park and Ihwa Mural Village. Gwangjang Market is one stop away for mung bean pancakes, or you can follow the Cheonggyecheon stream west toward City Hall.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Four days on a silver curve

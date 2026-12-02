@@ -48,6 +48,7 @@ faq:
     a: Most fans bring the official ARMY Bomb lightstick paired to their seat, the ID that matches their ticket for redemption, a power bank, and often small freebies like photocards to swap. Stalls mostly take QRIS and e-wallet payments.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Two nights between Christmas and New Year

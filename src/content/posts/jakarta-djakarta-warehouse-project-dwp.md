@@ -38,6 +38,7 @@ faq:
     a: December is rainy season in Jakarta, so evenings are hot and humid with frequent heavy showers. Attendees usually wear light clothes and closed shoes, and carry a poncho.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights on an old airfield

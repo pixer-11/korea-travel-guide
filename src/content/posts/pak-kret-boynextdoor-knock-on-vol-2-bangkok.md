@@ -41,6 +41,7 @@ faq:
     a: January falls in Bangkok's cooler, drier season. That makes outdoor queues and merch lines much more comfortable than at shows held mid-year, and the arena itself is air-conditioned.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## One night at IMPACT Arena

@@ -39,6 +39,7 @@ faq:
     a: The Georgian National Museum, Tbilisi Opera and Ballet Theatre, Kashveti Church and Freedom Square are all within walking distance along Rustaveli Avenue. The old town and the Abanotubani sulphur baths are just beyond Freedom Square.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## Ten days of silence on Rustaveli Avenue

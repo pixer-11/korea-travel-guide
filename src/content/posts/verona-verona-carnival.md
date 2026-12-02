@@ -38,6 +38,7 @@ faq:
     a: Gnocchi, especially on Venerdì Gnocolar, often with butter and sage or with pastissada de caval. Bakeries sell galani and frittelle throughout the carnival season.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-01'
 ---
 
 ## A carnival ruled by a plate of gnocchi

@@ -41,6 +41,7 @@ faq:
     a: Some stay in Bukit Jalil to walk to and from the stadium. Many international visitors stay in Bukit Bintang and travel by monorail to Hang Tuah, then take the Sri Petaling Line to Bukit Jalil.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Crowns in the dark at Bukit Jalil

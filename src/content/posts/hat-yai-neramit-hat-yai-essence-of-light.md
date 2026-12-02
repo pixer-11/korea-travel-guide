@@ -39,6 +39,7 @@ faq:
     a: 'Most visitors make an evening of it: a couple of hours walking the lit streets, plus dinner in the downtown food streets. They add daytime trips to Kim Yong Market, Hat Yai Municipal Park or Songkhla''s Samila Beach.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Downtown Hat Yai, lit for ten nights

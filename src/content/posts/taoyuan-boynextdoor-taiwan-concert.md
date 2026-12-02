@@ -41,6 +41,7 @@ heroImage:
     top: 10
     bottom: 30
 updatedDate: '2026-12-01'
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three nights on the Linkou plateau

@@ -38,6 +38,7 @@ faq:
     a: It is usually cool and dry, with far less humidity than in summer. That is why the city's road-racing season is concentrated in winter.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A championship race over 21.1 km

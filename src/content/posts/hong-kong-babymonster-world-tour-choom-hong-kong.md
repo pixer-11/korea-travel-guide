@@ -39,6 +39,7 @@ faq:
     a: Tung Chung is next door. From there you can ride Ngong Ping 360 up to the Tian Tan Buddha, shop and eat at Citygate Outlets, or take a bus to the stilt-house village of Tai O.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## A Saturday Night at the Edge of the Runway

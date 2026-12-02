@@ -35,6 +35,7 @@ faq:
     a: Ferries run from Sihanoukville to Koh Rong and Koh Rong Samloem. Ream National Park and the hilltop temple Wat Leu are both close to town.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-01'
 ---
 
 ## Three days when the coast is the stage
