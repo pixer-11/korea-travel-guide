@@ -38,6 +38,7 @@ faq:
     a: 'Try dahibara aloodum, Cuttack''s signature street food: lentil fritters in tempered yoghurt topped with spicy potato curry. Chhena poda and rasabali are the Odia sweets to look for.'
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 Shuttles cross the net on several courts at once, under hall lights, inside an indoor arena in an old river city. That is the Odisha Masters Super 100 in its first days: a lot of badminton, at close range. In 2026 it runs from **December 8 to 13** in Cuttack, Odisha's former capital. It comes straight after the Guwahati Masters, so much of the field arrives from Assam already match-sharp.
 

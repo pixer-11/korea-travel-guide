@@ -36,6 +36,7 @@ faq:
     a: Independiente's Estadio Libertadores de América is a couple of blocks away. La Boca and Barracas in Buenos Aires are just across the Riachuelo river.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 ## A finish line inside El Cilindro
 

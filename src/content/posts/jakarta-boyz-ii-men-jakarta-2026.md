@@ -45,6 +45,7 @@ faq:
     a: FX Sudirman, Plaza Senayan, Senayan City and Senayan Park all have restaurants and food courts close to GBK. The Fairmont Jakarta, Hotel Mulia Senayan and The Sultan Hotel are near enough to walk to the complex.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One Wednesday, three voices

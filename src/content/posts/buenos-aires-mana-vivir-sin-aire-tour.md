@@ -45,6 +45,7 @@ faq:
     a: It is early summer, so evenings are generally warm and humid, with occasional short thunderstorms. Light layers and a thin rain jacket suit an outdoor stadium night.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Maná in River Plate's house

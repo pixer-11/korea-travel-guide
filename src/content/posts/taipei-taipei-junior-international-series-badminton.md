@@ -38,6 +38,7 @@ faq:
     a: Cool and often drizzly, with daytimes usually in the mid-teens Celsius. Spectators typically bring a light layer for the cooler sports halls.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Six days of under-19 badminton

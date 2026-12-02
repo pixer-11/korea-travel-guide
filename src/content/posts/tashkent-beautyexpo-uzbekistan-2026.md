@@ -39,6 +39,7 @@ faq:
     a: Cold and dry, with daytime temperatures around freezing and occasional snow. A warm coat is standard.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three days of beauty trade in December

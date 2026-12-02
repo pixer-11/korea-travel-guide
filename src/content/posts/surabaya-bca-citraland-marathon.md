@@ -39,6 +39,7 @@ faq:
     a: December is wet season in East Java. Mornings are hot and humid, and heavy afternoon storms are common. This is why Indonesian road races usually start before sunrise.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Racing the heat in West Surabaya

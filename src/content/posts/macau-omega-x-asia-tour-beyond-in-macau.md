@@ -43,6 +43,7 @@ faq:
     a: Broadway Macau's food street is next to Galaxy Macau, and Taipa Village with Rua do Cunha is close by. The Ruins of St. Paul's and Senado Square on the peninsula are a short taxi or bus ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One Saturday in Cotai

@@ -36,6 +36,7 @@ faq:
     a: Taipa Village, with its Rua do Cunha snack lane and the Taipa Houses, is close to the stadium. The Cotai resorts are nearby too. Senado Square and the Ruins of St. Paul's are across the bridges on the peninsula.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Sunday, December 6, 2026

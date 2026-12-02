@@ -37,6 +37,7 @@ heroImage:
     'y': 22
     top: 18
     bottom: 25
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Seven Hundred Years of Turning

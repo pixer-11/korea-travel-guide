@@ -41,6 +41,7 @@ faq:
     a: Locals eat late, so a Georgian supper after the show is normal. People head to the Old Town, Sololaki or Rustaveli Avenue for khinkali, khachapuri and qvevri wine. The next day, Narikala Fortress, the Abanotubani sulphur baths and the cable car over the Mtkvari River are all close together.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Waltz time on a December Saturday

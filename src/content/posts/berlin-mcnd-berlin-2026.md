@@ -41,6 +41,7 @@ faq:
     a: Bring your ticket QR code, a passport or ID card (German venues often ask for ID), your lightstick, and some coins for the cloakroom. Berlin is cold in December, so most fans come in a warm coat and leave it at the Garderobe.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 ## A Sunday show on Hermannstraße
 

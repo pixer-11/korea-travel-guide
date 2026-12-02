@@ -1,12 +1,12 @@
 ---
 title: 'Bangkok Marathon: Dates, Tickets & Venue (Bangkok)'
-description: The Bangkok Marathon 2026 was set for November 8, 2026 in central Bangkok, with 5 km, 10 km, 21.1 km half and 42.195 km full marathon races.
+description: The 37th Bangkok Marathon takes place on January 10, 2027, and is based on Sanam Chai Road beside the Grand Palace in Bangkok's old Rattanakosin quarter.
 country: Thailand
 region: Bangkok
 category: event
 pubDate: '2026-10-08'
-eventStartDate: '2026-11-08'
-eventEndDate: '2026-11-08'
+eventStartDate: '2027-01-10'
+eventEndDate: '2027-01-10'
 eventRecurring: true
 eventVenue: Sanam Chai Road
 eventFactsAsked: true
@@ -22,82 +22,90 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: 'The Bangkok Marathon 2026 was set for November 8, 2026 in central Bangkok, with four distances: 5 km, 10 km, the 21.1 km half and the full 42.195 km marathon. The organiser handled registration, race packs and the start venue. Bangkok races start in the dark to beat the heat, so runners usually reach the start by taxi or ride-hailing app.'
+quickAnswer: 'The 37th Bangkok Marathon takes place on January 10, 2027, and is based on Sanam Chai Road beside the Grand Palace in Bangkok''s old Rattanakosin quarter. There are four distances: Marathon, Half Marathon, Mini Marathon and Micro Marathon. The organiser publishes registration, entry fees and race-day timings on its official site.'
 faq:
-  - q: When is the Bangkok Marathon 2026?
-    a: The race was set for Sunday, November 8, 2026, in central Bangkok.
-  - q: What distances can I enter?
-    a: 'The race offered four categories: 5 km, 10 km, a 21.1 km half marathon and the full 42.195 km marathon. The shorter ones suit beginners and walkers.'
+  - q: When is the 37th Bangkok Marathon?
+    a: It takes place on Sunday, January 10, 2027. The organiser's official site lists the start time for each distance.
+  - q: Where does the Bangkok Marathon start?
+    a: The race is based on Sanam Chai Road in Bangkok's old Rattanakosin district. The road runs beside the Grand Palace's eastern wall and opposite Wat Pho, with Sanam Luang at its northern end.
+  - q: Which distances can I enter?
+    a: 'There are four: Marathon, Half Marathon, Mini Marathon and Micro Marathon. The organiser publishes registration details and entry fees for each category on its official site.'
   - q: How do runners get to the start before dawn?
-    a: Bangkok races begin before sunrise, before the BTS Skytrain and MRT start running. Most runners take a Grab, Bolt or metered taxi, or stay in a hotel within walking distance of the start.
-  - q: Who handles registration and the start venue?
-    a: The race organiser handled registration, race-pack collection and the start location. Bibs at Bangkok races are usually collected in the days before the race, and international runners typically show their passport.
-  - q: What's the weather like in Bangkok in November?
-    a: November is the start of the cool, dry season, so there is usually less rain than earlier in the year. It is still warm and humid, which is why races start in the dark.
+    a: The longer races start before the trains run. Most runners stay in Rattanakosin, Banglamphu or Chinatown and walk, or take Grab or a metered taxi to the edge of the road closures. Later in the morning, MRT Sanam Chai station on the Blue Line is right at the southern end of Sanam Chai Road.
+  - q: What is there to do near the finish?
+    a: Wat Pho and its Reclining Buddha are across the road, and the Grand Palace is right beside the course. Museum Siam, Saranrom Park and the Pak Khlong Talat flower market are all within walking distance, and a ferry from Tha Tien pier crosses to Wat Arun. Both temples require covered shoulders and knees.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-02'
 ---
-## Four distances, one Sunday in November
 
-The Bangkok Marathon 2026 was set for November 8, on a course through the city centre. It offered four categories, for nervous first-timers and seasoned marathoners alike:
+Under the floodlights on Sanam Chai Road, the white crenellated wall of the Grand Palace runs alongside the start corral. Gilded spires show above it against a sky that is still black. On race morning thousands of runners pack into Bangkok's oldest district, wearing bibs and headlamps, while the city around them is mostly asleep.
 
-- **5 km**: the fun-run distance, popular with families, office teams and walkers
-- **10 km**: the most common first "proper" race for newer runners
-- **21.1 km**: the half marathon
-- **42.195 km**: the full marathon
+## The 37th edition at a glance
 
-The shorter categories made this a social event as much as a sporting one. Groups often enter different distances and meet at the finish once everyone is done. The organiser set the registration process, distance caps and race-day rules.
+The 37th Bangkok Marathon takes place on Sunday, January 10, 2027. It is one of the longest-running road races in Southeast Asia. The course passes the Grand Palace and other landmarks of the old royal city.
 
-## Racing the dawn: why Bangkok runs in the dark
+There are four distances, so serious runners and families can both take part:
 
-Bangkok road races begin long before sunrise. The reason is simple. By mid-morning the city's concrete holds heat, and the humidity rarely gives runners a break, even in November.
+- **Marathon** (42.195 km)
+- **Half Marathon** (21.1 km)
+- **Mini Marathon**, the mid-length fun-run option
+- **Micro Marathon**, the shortest race, popular with first-timers and younger runners
 
-So the start area is lit by floodlights and the glow of race arches, not daylight. Full marathoners usually set off first, because they need the most hours of cool air. The shorter distances follow in waves.
+The organiser publishes registration, entry fees, category rules and cut-off times on its official site. No figures are given here because they change from edition to edition.
 
-For visitors, that changes the whole shape of race weekend. Runners eat dinner early and sleep in the evening. Then they wake at an hour when the only things open are convenience stores and street stalls serving the night shift. Many runners finish as Bangkok is only starting its working day.
+## Sanam Chai Road and the old city
 
-## Why November suits the race
+The race is based on Sanam Chai Road. This straight boulevard runs south from Sanam Luang, the big oval royal field, past the eastern wall of the Grand Palace. Within a short walk along it are:
 
-November falls at the start of Thailand's cool, dry season. The monsoon rains have usually eased by then, and the air is less heavy than in April or May. "Cool" is relative, though. Bangkok in November is still warm by European or North American standards, and the sun climbs quickly once it is up.
+- **Wat Pho**, home of the Reclining Buddha, just across the road
+- **Museum Siam**, in a colonnaded former ministry building
+- **Saranrom Park**, a shaded garden on the east side
 
-Runners from colder countries often treat the race as a heat race whatever their pace. Many spend several days in the city beforehand, adjusting to the climate and the time difference. Those days also give them time to see the city on foot before the legs are tired.
+This is Rattanakosin Island, the core of Bangkok since the late 18th century. It is a district of temples, government buildings and palace walls, not tower blocks. The Chao Phraya River is a few streets to the west, and Tha Tien pier sits behind Wat Pho.
 
-## Getting to a start line before the trains run
+## Racing the sunrise
 
-The BTS Skytrain and MRT are the easiest way around central Bangkok on most days. They do not run in the small hours, though, and that matters on race morning. Runners usually travel to the start by:
+Bangkok's heat sets the timing of this race. Even in January, the coolest month, the midday sun on bare asphalt is punishing. Because of that, the longer distances traditionally set off in the dark, hours before dawn.
 
-- **Grab or Bolt**: ride-hailing apps that show the fare and destination before you get in
-- **Metered taxis**: pink, green-and-yellow or blue cabs, plentiful around hotels even at night
-- **On foot**: the easiest option, used by runners who stay within walking distance of the start
+For marathoners, this changes the whole day. The first half is run under streetlights through empty avenues. Then the sky turns grey over the river and the temple roofs catch the first light. Most full-distance runners finish with the sun already up and the temperature climbing.
 
-Road closures around the course can leave drivers stopping a few blocks short. Runners often save the drop-off point as a pin in their maps app, so the driver gets clear directions with no confusion. After the finish, the BTS and MRT are usually running again, which makes the trip back simpler.
+Shorter races start later, but they still run in the cooler morning hours. The organiser's official site lists the start time for each distance. Those times matter more here than at most city marathons, because they decide where you sleep and how you get to the start.
 
-## Bib collection, water stations and the Thai cheer
+## Getting to the start line
 
-Big Bangkok road races follow a familiar pattern.
+The longest races begin before Bangkok's trains run. Most runners therefore stay close by or come in by car. Hotels and guesthouses in these areas are a walk or a short ride away:
 
-**Race packs.** Bibs, timing chips and race shirts are usually handed out at a pick-up event in the days before the race, not on the morning itself. International runners typically bring their passport and registration confirmation. Thai organisers check ID against the entry.
+- **Rattanakosin** (around Tha Tien and Tha Chang)
+- **Banglamphu**, near Khao San Road
+- **Chinatown**, around Yaowarat Road
 
-**On the course.** Water stations hand out cups of water and sports drink, and many Thai races add sponges or ice along the route. Runners usually grab, drink and drop cups at the edge of the road. Volunteers sweep them up afterwards.
+These are the neighbourhoods participants usually book.
 
-**The cheer.** Volunteers and spectators shout "*su su!*" (สู้ๆ). It means roughly "fight on" or "keep going". A quick wave or a *khop khun khrap/kha* (thank you) back goes down well.
+From further out, runners from Sukhumvit or Silom generally take Grab or a metered taxi in the small hours. Before dawn the roads are clear, but closures around the course push drop-offs to the edge of the race zone. Drivers often let runners out near Sanam Luang or on Charoen Krung Road.
 
-**Respect.** Thais stand still when the national anthem plays in public places, and sometimes at official ceremonies. When it plays around a finish area, people stop and stand until it ends, and visitors do the same.
+At more civilised hours, the MRT Blue Line's Sanam Chai station is right at the southern end of the road beside Museum Siam. It is the obvious way back to the rest of the city after the race.
 
-## Where runners stay and what they eat
+## Race-morning manners in the royal quarter
 
-Most visiting runners choose a hotel close to the start, so race morning means a short walk, not a taxi hunt in the dark. Central districts with BTS or MRT stations make the rest of the trip easier too. Sukhumvit, Silom and Siam are the usual picks because the rail lines connect them to everything else.
+Bib pickup happens before race day at a pre-race collection point that the organiser names. Runners collect their own bib, chip and shirt, usually bringing ID and their registration confirmation. Many international entrants fly in a few days before race day, partly to collect their bib and partly to adjust to the humidity.
 
-Carb-loading in Bangkok is easy. The usual pre-race favourites are:
+On the course, Thai volunteers staff the water stations. A quick "khob khun khrap" (men) or "khob khun kha" (women), meaning thank you, goes a long way. Spectators are fewer than at big Western marathons, so the cheering comes in bursts at the aid stations and near the finish.
 
-- **Khao man gai**: poached chicken over rice cooked in chicken fat, plain and easy on the stomach
-- **Jok**: rice porridge, sold from early morning stalls
-- **Pad see ew**: wide rice noodles stir-fried in soy sauce, filling without much chilli
+Afterwards, many runners walk straight to the Grand Palace or Wat Pho in their race kit. Both temples require covered shoulders and knees. Runners who plan a visit usually pack a T-shirt and long trousers or a sarong in their bag-drop bag. Shoes come off before you enter temple halls.
 
-Runners racing the next day often go easy on the chilli and on raw street-food salads such as som tam. After the finish, a fresh coconut, drunk straight from the shell, is the standard Bangkok recovery drink, sold at stalls all over the city.
+The street-food stalls nearby take cash, and most also take Thai PromptPay QR payments. Tipping is not expected at stalls, though rounding up in sit-down restaurants is common.
 
-## After the medal: an easy recovery day
+## After the finish: the old town at breakfast time
 
-Tired legs pair well with slow sightseeing. A Chao Phraya Express Boat ride along the river takes in Wat Arun and the riverside temples without much walking. Lumphini Park in the centre has flat, shaded paths, and Bangkok's own runners use it daily. It suits a gentle shakeout loop the day after.
+The best reward is right next to the finish area. Wat Pho opens to visitors in the morning, and its sprawling courtyard of chedis and the 46-metre Reclining Buddha are a few minutes' walk from Sanam Chai Road. The temple is also the historic home of Thai massage. Its massage school pavilions are a well-worn stop for tired legs, though opening hours change, so ask at the temple.
 
-A traditional Thai massage is the other ritual many runners go for on recovery day. Massage shops are everywhere in the tourist districts. Telling the therapist about the race, and pointing to the sore spots, gets a gentler session that is better for tired muscles.
+To refuel, follow the backstreets around Tha Tien. They lead to rice-and-curry shops and noodle stalls that serve early workers, and they look onto the river. Pak Khlong Talat, Bangkok's flower market, is a short walk south. Its rows of marigold garlands and jasmine strings are piled up from the early hours.
+
+For a slower recovery, a cross-river ferry from Tha Tien goes to Wat Arun. The temple's porcelain-studded prang looks straight back at the course you have just run.
+
+## January weather and what runners wear
+
+January falls in Bangkok's cool, dry season. Rain is unlikely and pre-dawn temperatures are the lowest of the year. "Cool" is relative, though: humidity stays high and the air warms quickly once the sun is up.
+
+Runners from colder countries usually race in their lightest summer kit and carry electrolytes. They tend to slow their goal pace compared with a race at home. A cap and sunglasses help in the last hour of the marathon, when the run turns from dark streets to full morning sun. Light, breathable clothing works for spectators too. At a pre-dawn start, a thin layer is enough while you wait.

@@ -38,6 +38,7 @@ faq:
     a: Early December is Christmas season. Hyde Park's Winter Wonderland, the Southbank Centre winter market and the lights on Regent Street and Oxford Street usually run at this time of year.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three distances, one December Sunday

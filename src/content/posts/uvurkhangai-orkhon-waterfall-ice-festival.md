@@ -36,6 +36,7 @@ faq:
     a: Kharkhorin and Erdene Zuu Monastery lie on the usual route, and the spa town of Khujirt is along the way. The whole area is part of the Orkhon Valley Cultural Landscape UNESCO World Heritage Site.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## When the Orkhon stops falling

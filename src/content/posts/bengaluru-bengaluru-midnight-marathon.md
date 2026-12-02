@@ -35,6 +35,7 @@ faq:
     a: December nights in Bengaluru are usually dry and cool, often in the mid-teens Celsius, because the city is about 900m above sea level. Many runners wear a throwaway layer at the start.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 ## A race that starts when the traffic stops
 

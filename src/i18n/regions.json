@@ -17680,5 +17680,140 @@
       "getting": "大多数游客会先飞抵达拉斯沃斯堡国际机场(DFW),再转乘陆路前往,因为阿灵顿的主要旅游区并没有直达的DART或TEXRail车站,乘坐轻轨出行还需换乘衔接。距离最近的轨道交通是Trinity Railway Express的CentrePort/DFW机场站,从该站到阿灵顿娱乐区,再乘汽车、网约车或当地接驳车约需10分钟车程。",
       "days": "想要以轻松的节奏游览阿灵顿的主要娱乐区以及棒球场、橄榄球场一带,建议预留约2到4天时间;如果打算顺道游览邻近的达拉斯或沃斯堡,则需额外安排时间。"
     }
+  },
+  "Acapulco": {
+    "en": {
+      "blurb": "Acapulco is a long-established resort city on Mexico's Pacific coast in the state of Guerrero, built around a dramatic horseshoe-shaped bay backed by jungle-covered hills. Once Mexico's most glamorous getaway and still a major draw for cliff-diving shows, historic forts and beach nightlife, it remains one of the country's best-known seaside destinations.",
+      "getting": "Most travellers fly into General Juan N. Álvarez International Airport (ACA), the city's main gateway, located a few miles southeast of the city centre; there is no passenger rail service to Acapulco. Long-distance buses from Mexico City and other regional hubs also run to Acapulco's bus terminals, typically taking several hours depending on the route.",
+      "days": "Allow ~3 to 5 days to cover the bay's beaches, the historic centre and a cliff-diving show, with extra time if venturing further along the coast."
+    },
+    "ko": {
+      "blurb": "아카풀코는 멕시코 태평양 연안, 게레로주에 자리한 유서 깊은 휴양 도시로, 정글로 뒤덮인 언덕을 배경으로 말발굽 모양의 장엄한 만을 따라 발달했다. 한때 멕시코에서 가장 화려한 휴양지로 명성을 떨쳤던 이곳은 지금도 절벽 다이빙 쇼와 유서 깊은 요새, 활기찬 해변 나이트라이프로 많은 이들을 끌어모으며 멕시코를 대표하는 해안 관광지로서의 입지를 지키고 있다.",
+      "getting": "대부분의 여행객은 시내에서 남동쪽으로 몇 마일 떨어진 곳에 위치한 아카풀코의 관문, 후안 N. 알바레스 장군 국제공항(ACA)을 이용해 도착한다. 아카풀코까지 운행되는 여객 철도는 없다. 멕시코시티를 비롯한 주요 지역 거점에서 출발하는 장거리 버스도 아카풀코의 버스 터미널까지 운행되며, 노선에 따라 보통 몇 시간이 소요된다.",
+      "days": "만의 해변과 구시가지, 절벽 다이빙 쇼까지 둘러보려면 대략 3~5일 정도를 잡는 것이 좋으며, 해안을 따라 더 멀리 여행할 계획이라면 여유 시간을 추가로 확보하는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "アカプルコは、メキシコ太平洋岸、ゲレロ州に位置する老舗のリゾート都市で、ジャングルに覆われた丘々を背に、馬蹄形の美しい湾を中心に発展してきました。かつてはメキシコで最も華やかな行楽地として名を馳せ、今なお断崖ダイビングのショーや歴史的な要塞、賑やかなビーチナイトライフを求めて多くの旅行者が訪れる、同国屈指の海辺のリゾート地です。",
+      "getting": "多くの旅行者は、市街地の南東数マイルに位置するアカプルコの玄関口、フアン・N・アルバレス将軍国際空港(ACA)を利用します。なお、アカプルコへの旅客鉄道は運行していません。メキシコシティをはじめとする周辺都市からは長距離バスも運行しており、アカプルコのバスターミナルまでは経路によって数時間程度かかります。",
+      "days": "湾沿いのビーチ、歴史地区の散策、そして断崖ダイビングショーの見学には、3〜5日ほど見ておくとよいでしょう。さらに海岸線の先まで足を延ばす場合は、もう少し日数に余裕を持たせることをおすすめします。"
+    },
+    "es": {
+      "blurb": "Acapulco es una ciudad turística de larga tradición en la costa del Pacífico mexicano, en el estado de Guerrero, construida alrededor de una espectacular bahía en forma de herradura rodeada de colinas cubiertas de selva. Alguna vez el destino más glamoroso de México y todavía una gran atracción por sus espectáculos de clavadistas, sus fuertes históricos y su animada vida nocturna junto al mar, sigue siendo uno de los destinos costeros más conocidos del país.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Internacional General Juan N. Álvarez (ACA), la principal puerta de entrada a la ciudad, ubicado a pocos kilómetros al sureste del centro; Acapulco no cuenta con servicio de tren de pasajeros. También circulan autobuses de larga distancia desde la Ciudad de México y otros centros regionales hacia las terminales de autobuses de Acapulco, con trayectos que suelen durar varias horas según la ruta.",
+      "days": "Se recomienda dedicar entre 3 y 5 días para recorrer las playas de la bahía, el centro histórico y disfrutar de un espectáculo de clavadistas, con tiempo adicional si se planea explorar más allá a lo largo de la costa."
+    },
+    "zh": {
+      "blurb": "阿卡普尔科是墨西哥太平洋沿岸格雷罗州一座历史悠久的度假城市,依偎在一片马蹄形海湾周围,背靠郁郁葱葱的丛林山丘。它曾是墨西哥最负盛名的度假胜地,如今依然凭借悬崖跳水表演、历史悠久的古堡以及热闹的海滩夜生活吸引着八方游客,是墨西哥最知名的海滨目的地之一。",
+      "getting": "大多数游客会选择飞抵胡安·阿尔瓦雷斯将军国际机场(ACA),这是该市主要的空中门户,位于市中心东南方向几英里处;阿卡普尔科目前没有客运铁路服务。此外,从墨西哥城及其他区域枢纽出发的长途巴士也可直达阿卡普尔科的汽车客运站,车程视路线不同通常需要数小时。",
+      "days": "建议安排约3到5天时间,游览海湾沿岸的海滩、历史城区以及观看悬崖跳水表演;若想进一步探索周边海岸线,则需预留更多时间。"
+    }
+  },
+  "Bulacan": {
+    "en": {
+      "blurb": "Bulacan is a province just north of Metro Manila, known for its colonial-era church towns, its historic role in the Philippine Revolution, and its modern Ciudad de Victoria complex, home to the Philippine Arena and the Philippine Sports Stadium. It blends old Spanish-period heritage sites with large-scale contemporary venues built for sport, worship, and entertainment on a national scale.",
+      "getting": "Most travellers reach Bulacan overland from Metro Manila, typically via the North Luzon Expressway (NLEX), with Ninoy Aquino International Airport (NAIA, code MNL) serving as the nearest major air gateway; there is no direct rail line into the province, so onward travel from Manila relies on buses, vans, or private vehicles to the relevant town or terminal.",
+      "days": "Plan on ~1 to 2 days to take in a specific Bulacan town or site, as most visits are day trips from Manila rather than extended stays."
+    },
+    "ko": {
+      "blurb": "불라칸은 메트로 마닐라 바로 북쪽에 위치한 주(州)로, 스페인 식민 시대의 유서 깊은 성당 마을들과 필리핀 혁명에서의 역사적 역할, 그리고 필리핀 아레나와 필리핀 스포츠 스타디움이 자리한 현대적인 복합단지 시우다드 데 빅토리아로 잘 알려져 있다. 스페인 통치 시대의 유산이 깃든 유적지와, 스포츠와 종교, 엔터테인먼트를 아우르는 국가적 규모의 대형 현대식 시설들이 공존하는 독특한 매력을 지닌 곳이다.",
+      "getting": "대부분의 여행자는 메트로 마닐라에서 육로로 불라칸에 도착하며, 보통 북루손 고속도로(NLEX)를 이용한다. 가장 가까운 주요 공항은 니노이 아키노 국제공항(NAIA, 공항 코드 MNL)이지만, 불라칸으로 바로 연결되는 철도는 없기 때문에 마닐라에서 목적지 마을이나 터미널까지는 버스, 밴, 또는 자가용을 이용해 이동해야 한다.",
+      "days": "불라칸의 특정 마을이나 명소를 둘러보는 데는 보통 1~2일 정도면 충분하다. 대부분의 방문이 장기 체류보다는 마닐라에서 당일치기로 다녀오는 형태이기 때문이다."
+    },
+    "ja": {
+      "blurb": "ブラカン州は、メトロマニラのすぐ北に位置する州で、スペイン統治時代を物語る教会の町並み、フィリピン革命における歴史的な役割、そして「フィリピン・アリーナ」や「フィリピン・スポーツ・スタジアム」を擁する近代的な複合施設「シウダ・デ・ビクトリア」で知られています。スペイン統治時代からの由緒ある史跡と、スポーツ・宗教行事・娯楽を国家規模で支える大型の現代的施設とが共存しているのが特徴です。",
+      "getting": "ブラカン州を訪れる旅行者の多くは、メトロマニラから陸路でアクセスし、一般的には北ルソン高速道路(NLEX)を利用します。最寄りの主要空港はニノイ・アキノ国際空港(NAIA、空港コード:MNL)ですが、州内へ直通する鉄道路線はないため、マニラからの移動はバス、バン、または自家用車で目的の町やターミナルまで向かう形になります。",
+      "days": "ブラカン州内の特定の町や名所を訪れるなら、1〜2日程度を見ておくとよいでしょう。多くの訪問はマニラからの日帰り旅行であり、長期滞在するケースは少ないのが実情です。"
+    },
+    "es": {
+      "blurb": "Bulacan es una provincia situada justo al norte de Metro Manila, conocida por sus pueblos con iglesias de la época colonial, su papel histórico en la Revolución Filipina y su moderno complejo Ciudad de Victoria, sede del Philippine Arena y el Philippine Sports Stadium. La provincia combina sitios patrimoniales del período español con grandes recintos contemporáneos construidos para el deporte, el culto religioso y el entretenimiento a escala nacional.",
+      "getting": "La mayoría de los viajeros llegan a Bulacan por tierra desde Metro Manila, generalmente a través de la Autopista Norte de Luzón (NLEX), siendo el Aeropuerto Internacional Ninoy Aquino (NAIA, código MNL) la principal puerta de entrada aérea más cercana. No existe una línea ferroviaria directa hacia la provincia, por lo que el traslado desde Manila depende de autobuses, vans o vehículos particulares hasta el pueblo o terminal correspondiente.",
+      "days": "Calcula entre 1 y 2 días para conocer un pueblo o sitio específico de Bulacan, ya que la mayoría de las visitas son excursiones de un día desde Manila en lugar de estadías prolongadas."
+    },
+    "zh": {
+      "blurb": "布拉干省位于大马尼拉地区以北，以西班牙殖民时期遗留下来的教堂古镇、菲律宾革命时期的重要历史地位，以及现代化的维多利亚城综合体（Ciudad de Victoria）而闻名，后者是菲律宾体育馆（Philippine Arena）和菲律宾体育场（Philippine Sports Stadium）的所在地。这里将古老的西班牙时期遗迹与为体育赛事、宗教活动和大型娱乐表演而建的现代化大型场馆融为一体。",
+      "getting": "大多数游客从大马尼拉地区经陆路前往布拉干省，通常经由北吕宋高速公路（NLEX）；距离最近的主要航空门户是尼诺伊·阿basketball基诺国际机场（NAIA，代码MNL）。由于没有直达该省的铁路线，从马尼拉出发的后续行程需依靠巴士、客运面包车或私家车前往相应的城镇或车站。",
+      "days": "建议安排约1至2天时间游览布拉干省的某个特定城镇或景点，因为大多数游客都是从马尼拉出发的一日游，而非长时间停留。"
+    }
+  },
+  "General Santos City": {
+    "en": {
+      "blurb": "General Santos City sits on Sarangani Bay in South Cotabato, at the southern tip of Mindanao in the Philippines, and is widely known as the Tuna Capital of the Philippines for its vast fishing fleet and fish port complex. It is also a highly urbanized regional hub for the SOCCSKSARGEN area, serving as a gateway for trade, commerce and travel into southern Mindanao.",
+      "getting": "Most travellers arrive via General Santos International Airport (GES), located in Barangay Tambler, which connects the city to Manila and other domestic hubs. From the airport, the city centre is reached by taxi or van along the main road into town, a trip of roughly 20 to 30 minutes depending on traffic.",
+      "days": "Plan on ~2 to 3 days to cover the city's main sights, tuna-centred food and markets, and a visit to the fish port complex, with extra days if combining it with wider trips around South Cotabato and Sarangani."
+    },
+    "ko": {
+      "blurb": "제너럴산토스시는 필리핀 민다나오 섬 남단, 남코타바토주의 사랑가니 만을 끼고 자리한 도시로, 대규모 어선단과 수산항 단지를 바탕으로 '필리핀 참치의 수도'라는 별명으로 널리 알려져 있다. 또한 SOCCSKSARGEN 지역을 대표하는 고도 도시화 거점으로서, 민다나오 남부로 이어지는 무역과 상업, 여행의 관문 역할을 하고 있다.",
+      "getting": "대부분의 여행자는 탐블러 지구에 위치한 제너럴산토스 국제공항(GES)을 통해 도착하며, 이 공항은 마닐라를 비롯한 국내 주요 도시들과 연결되어 있다. 공항에서 시내까지는 택시나 밴을 이용해 시내로 이어지는 주요 도로를 따라 이동하면 되는데, 교통 상황에 따라 대략 20~30분 정도 소요된다.",
+      "days": "도시의 주요 명소와 참치를 중심으로 한 먹거리와 시장, 그리고 수산항 단지 방문까지 둘러보려면 대략 2~3일 정도를 계획하는 것이 좋으며, 남코타바토와 사랑가니 일대까지 폭넓게 여행할 계획이라면 며칠을 더 추가하는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ジェネラル・サントス市は、フィリピン・ミンダナオ島の最南端、南コタバト州のサランガニ湾に面した都市です。大規模な漁船団と魚市場複合施設を擁することから「フィリピンのツナの都」として広く知られています。また、SOCCSKSARGEN地域における高度に都市化された中心都市でもあり、ミンダナオ島南部への貿易・商業・旅行の玄関口としての役割を担っています。",
+      "getting": "多くの旅行者は、バランガイ・タンブラーにあるジェネラル・サントス国際空港(GES)を利用して訪れます。この空港はマニラをはじめとする国内各地のハブ都市と結ばれています。空港から市街中心部へは、タクシーやバンで幹線道路を進むのが一般的で、交通状況にもよりますが所要時間はおよそ20〜30分です。",
+      "days": "市内の主な見どころ、ツナ料理や市場めぐり、そして魚市場複合施設の見学を一通り楽しむには、2〜3日ほどを見ておくとよいでしょう。南コタバトやサランガニ州一帯を広く巡る旅と組み合わせる場合は、さらに日数を加えることをおすすめします。"
+    },
+    "es": {
+      "blurb": "General Santos City se encuentra a orillas de la bahía de Sarangani, en South Cotabato, en el extremo sur de Mindanao, Filipinas, y es ampliamente conocida como la Capital del Atún de Filipinas gracias a su extensa flota pesquera y a su complejo portuario pesquero. Es, además, un importante centro urbano regional para la zona de SOCCSKSARGEN, y funciona como puerta de entrada al comercio y los viajes hacia el sur de Mindanao.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional de General Santos (GES), ubicado en el Barangay Tambler, que conecta la ciudad con Manila y otros destinos nacionales. Desde el aeropuerto, se puede llegar al centro de la ciudad en taxi o van por la vía principal, en un trayecto de entre 20 y 30 minutos aproximadamente, según el tráfico.",
+      "days": "Se recomienda dedicar entre 2 y 3 días para recorrer los principales atractivos de la ciudad, disfrutar de su gastronomía y mercados centrados en el atún, y visitar el complejo portuario pesquero. Conviene sumar días adicionales si se combina la visita con recorridos más amplios por South Cotabato y Sarangani."
+    },
+    "zh": {
+      "blurb": "三端市（General Santos City）坐落在南哥打巴托省（South Cotabato）的萨兰加尼湾（Sarangani Bay）畔，位于菲律宾棉兰老岛（Mindanao）的最南端，以庞大的渔船队和渔港综合体闻名，素有“菲律宾金枪鱼之都”的美誉。同时，它也是SOCCSKSARGEN地区高度城市化的区域枢纽，是通往棉兰老岛南部贸易、商业与旅行的重要门户。",
+      "getting": "大多数旅客通过位于坦布勒区（Barangay Tambler）的三端市国际机场（GES）抵达，该机场与马尼拉及其他国内枢纽相连。出机场后，沿主干道前往市中心，乘坐出租车或客运小巴即可，车程约20至30分钟，具体视路况而定。",
+      "days": "建议安排约2至3天时间，游览市内主要景点、品尝以金枪鱼为特色的美食并逛逛当地市场，同时参观渔港综合体；如果打算顺道游览南哥打巴托省（South Cotabato）和萨兰加尼省（Sarangani）周边地区，建议预留更多时间。"
+    }
+  },
+  "Lorne": {
+    "en": {
+      "blurb": "Lorne is a small coastal town in Victoria, Australia, set where the Erskine River meets Louttit Bay on the Great Ocean Road, with the Otway Ranges rising steeply behind it. Long a favourite escape for Melburnians, it combines a sheltered beach and historic pier with cafes, galleries and bushwalks to waterfalls in the nearby Great Otway National Park.",
+      "getting": "Lorne sits roughly 140km (~2 hours) southwest of Melbourne; most visitors fly into Melbourne Airport (MEL) and either hire a car for the scenic drive via Geelong and the Great Ocean Road, or take the Skybus into the city and connect with V/Line rail and coach services from Southern Cross Station to Geelong, then a connecting coach along the coast to Lorne. There is no train station in Lorne itself and no local public transport once you arrive, so many travellers base themselves in the town centre for easy walking access.",
+      "days": "Plan on 1 to 2 days to cover the town's beach, pier and cafe strip along with a side trip to Erskine Falls and the surrounding Otway Ranges."
+    },
+    "ko": {
+      "blurb": "로른(Lorne)은 호주 빅토리아주의 작은 해안 마을로, 어스킨강(Erskine River)이 루티트 베이(Louttit Bay)와 만나는 지점, 그레이트 오션 로드(Great Ocean Road)를 따라 자리잡고 있으며 뒤로는 오트웨이산맥(Otway Ranges)이 가파르게 솟아 있습니다. 오래전부터 멜버른 시민들이 즐겨 찾는 휴양지로, 아늑한 해변과 유서 깊은 부두가 카페와 갤러리, 그리고 인근 그레이트 오트웨이 국립공원(Great Otway National Park)의 폭포로 이어지는 부시워크와 어우러져 있습니다.",
+      "getting": "로른은 멜버른에서 남서쪽으로 약 140km(약 2시간) 떨어진 곳에 있습니다. 대부분의 여행객은 멜버른 공항(MEL)으로 입국한 후, 차를 빌려 질롱(Geelong)과 그레이트 오션 로드를 거치는 경치 좋은 드라이브 코스를 이용하거나, 스카이버스(Skybus)를 타고 시내로 이동한 뒤 서던크로스역(Southern Cross Station)에서 V/Line 기차와 코치를 이용해 질롱까지 간 다음, 해안을 따라 로른으로 가는 연계 코치를 이용합니다. 로른에는 기차역이 없고 도착 후 이용할 수 있는 대중교통도 없기 때문에, 많은 여행객들이 도보로 편리하게 이동할 수 있도록 마을 중심부에 숙소를 정합니다.",
+      "days": "마을의 해변과 부두, 카페 거리를 둘러보고 어스킨 폭포(Erskine Falls)와 주변 오트웨이산맥으로 당일 여행을 다녀오려면 1~2일 정도를 계획하는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "ローンは、オーストラリア・ビクトリア州の小さな海辺の町で、グレート・オーシャン・ロード沿い、アースカイン川がラウティット湾に注ぐ地点に位置し、背後にはオトウェイ山脈が切り立っています。古くからメルボルンっ子に人気の避暑地として親しまれ、波の穏やかなビーチと歴史あるピアに加え、カフェやギャラリー、そして近隣のグレート・オトウェイ国立公園へ滝を巡るブッシュウォークも楽しめる町です。",
+      "getting": "ローンはメルボルンから南西へ約140km(車でおよそ2時間)の場所にあります。多くの旅行者はメルボルン空港(MEL)に到着し、そこから車をレンタルしてジーロング経由、グレート・オーシャン・ロードを走る景色の良いルートで向かうか、スカイバスで市内へ出てサザン・クロス駅からV/Line鉄道とバスを乗り継いでジーロングへ行き、さらに海沿いを走る連絡バスでローンへ向かいます。ローンには鉄道駅がなく、到着後の市内公共交通機関もないため、多くの旅行者は町の中心部に宿を取り、徒歩で移動できるようにしています。",
+      "days": "ビーチやピア、カフェが並ぶ通りを巡り、さらにアースカイン滝や周辺のオトウェイ山脈への小旅行も楽しむなら、1〜2日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Lorne es un pequeño pueblo costero de Victoria, Australia, ubicado en el punto donde el río Erskine desemboca en Louttit Bay, sobre la Great Ocean Road, con las Otway Ranges elevándose abruptamente a sus espaldas. Desde hace mucho tiempo un refugio predilecto para los habitantes de Melbourne, combina una playa resguardada y un histórico muelle con cafés, galerías de arte y caminatas por el monte hasta cascadas en el cercano Great Otway National Park.",
+      "getting": "Lorne se encuentra a unos 140 km (~2 horas) al suroeste de Melbourne. La mayoría de los visitantes llega en avión al Melbourne Airport (MEL) y luego alquila un auto para disfrutar del recorrido escénico vía Geelong y la Great Ocean Road, o bien toma el Skybus hasta el centro de la ciudad para conectar con los servicios de tren y autobús de V/Line desde Southern Cross Station hasta Geelong, y desde allí un autobús de conexión bordea la costa hasta Lorne. Lorne no cuenta con estación de tren propia ni con transporte público local una vez que se llega, por lo que muchos viajeros se alojan en el centro del pueblo para poder recorrerlo fácilmente a pie.",
+      "days": "Se recomienda dedicar entre 1 y 2 días para recorrer la playa, el muelle y la zona de cafés del pueblo, además de hacer una excursión a Erskine Falls y explorar las Otway Ranges que lo rodean."
+    },
+    "zh": {
+      "blurb": "洛恩（Lorne）是澳大利亚维多利亚州的一座滨海小镇，坐落在大洋路（Great Ocean Road）沿线厄斯金河（Erskine River）与劳蒂湾（Louttit Bay）交汇之处，身后是陡然耸立的奥特威山脉（Otway Ranges）。这里历来是墨尔本人钟爱的度假去处，既有避风的海滩和历史悠久的栈桥，又有咖啡馆、画廊，还能徒步前往附近大奥特威国家公园（Great Otway National Park）内的瀑布群。",
+      "getting": "洛恩位于墨尔本西南方约140公里处（车程约2小时）。大多数游客会先飞抵墨尔本机场（MEL），然后选择租车经吉朗（Geelong）沿大洋路风景道自驾前往，或乘坐Skybus机场巴士进入市区，再从南十字星车站（Southern Cross Station）转乘V/Line火车及巴士前往吉朗，最后换乘沿海岸行驶的巴士抵达洛恩。洛恩镇上没有火车站，当地也没有公共交通，因此许多游客会选择入住镇中心，方便徒步游览。",
+      "days": "建议安排1至2天时间，游览小镇的海滩、栈桥和咖啡馆街区，并可顺道前往厄斯金瀑布（Erskine Falls）及周边的奥特威山脉。"
+    }
+  },
+  "Mérida": {
+    "en": {
+      "blurb": "Mérida is the capital of Mexico's Yucatán state, a colonial city built atop the ancient Maya settlement of T'hó and still faced in places with stones from those original structures. Known as \"La Ciudad Blanca\" for its whitewashed buildings, it blends Spanish colonial architecture, Maya heritage and a lively regional cuisine, serving as the cultural and commercial hub of the Yucatán Peninsula.",
+      "getting": "Most travellers fly into Mérida International Airport (MID), located a few kilometres southwest of downtown, which connects to major cities in Mexico, the US and Canada. From the airport, taxis and authorised shuttles run directly into the city centre, and Mérida is also linked by highway to other Yucatán Peninsula destinations such as Cancún.",
+      "days": "Plan on ~3-4 days to explore the historic centre, colonial mansions and museums, with extra time if combining a visit with nearby Maya archaeological sites or coastal towns."
+    },
+    "ko": {
+      "blurb": "메리다는 멕시코 유카탄주의 주도로, 고대 마야 정착지였던 '토(T'hó)' 위에 세워진 식민지 시대 도시입니다. 지금도 곳곳에서 당시 건축물에 쓰였던 돌들을 마주할 수 있습니다. 하얗게 칠해진 건물들 덕분에 \"라 시우다드 블랑카(La Ciudad Blanca, 하얀 도시)\"로 불리는 메리다는 스페인 식민지 건축과 마야 문화유산, 그리고 활기 넘치는 지역 요리가 어우러진 곳으로, 유카탄 반도의 문화·상업 중심지 역할을 하고 있습니다.",
+      "getting": "대부분의 여행객은 메리다 국제공항(MID)을 통해 입국합니다. 공항은 시내 중심에서 남서쪽으로 몇 킬로미터 떨어진 곳에 위치하며, 멕시코 주요 도시뿐 아니라 미국, 캐나다와도 연결됩니다. 공항에서는 택시나 공식 셔틀을 이용해 시내 중심까지 바로 이동할 수 있으며, 메리다는 고속도로를 통해 칸쿤을 비롯한 유카탄 반도의 다른 지역과도 연결되어 있습니다.",
+      "days": "역사 지구와 식민지 시대 저택, 박물관 등을 둘러보려면 약 3~4일 정도를 계획하는 것이 좋으며, 인근 마야 유적지나 해안 마을까지 함께 둘러볼 경우 일정을 좀 더 여유 있게 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "メリダはメキシコ・ユカタン州の州都であり、古代マヤの集落「ティホー」の跡地に築かれた植民地都市です。街の随所には、かつての建造物に使われていた石材が今も残されています。白壁の建物が立ち並ぶことから「ラ・シウダー・ブランカ(白い街)」と呼ばれ、スペイン植民地時代の建築とマヤの伝統、そして活気ある郷土料理が融合した、ユカタン半島の文化・商業の中心地となっています。",
+      "getting": "多くの旅行者は、中心部から南西に数キロの場所にあるメリダ国際空港(MID)を利用します。この空港はメキシコ国内の主要都市のほか、アメリカやカナダとも結ばれています。空港からはタクシーや認可シャトルで市街中心部まで直行でき、また、メリダはハイウェイでカンクンなどユカタン半島内の他の都市ともつながっています。",
+      "days": "歴史地区や植民地時代の邸宅、博物館などを巡るには、3~4日程度を見ておくとよいでしょう。近郊のマヤ遺跡や沿岸部の町にも足を延ばす場合は、さらに日数を加えることをおすすめします。"
+    },
+    "es": {
+      "blurb": "Mérida es la capital del estado mexicano de Yucatán, una ciudad colonial construida sobre el antiguo asentamiento maya de T'hó y que aún conserva, en algunos tramos, piedras de aquellas construcciones originales. Conocida como \"La Ciudad Blanca\" por sus edificios encalados, combina arquitectura colonial española, herencia maya y una animada gastronomía regional, consolidándose como el centro cultural y comercial de la península de Yucatán.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional de Mérida (MID), ubicado a pocos kilómetros al suroeste del centro, con conexiones a las principales ciudades de México, Estados Unidos y Canadá. Desde el aeropuerto, taxis y transportes autorizados van directo al centro de la ciudad, y Mérida también está conectada por carretera con otros destinos de la península de Yucatán, como Cancún.",
+      "days": "Se recomienda dedicar entre 3 y 4 días para recorrer el centro histórico, las mansiones coloniales y los museos, sumando tiempo extra si se combina la visita con sitios arqueológicos mayas cercanos o pueblos costeros."
+    },
+    "zh": {
+      "blurb": "梅里达是墨西哥尤卡坦州的首府，一座建在古玛雅聚落特霍（T'hó）遗址之上的殖民城市，至今城中仍有部分建筑镶嵌着当年原始建筑所用的石块。梅里达素有\"白城\"（La Ciudad Blanca）之称，得名于城内粉刷成白色的建筑，这里融合了西班牙殖民建筑风格、玛雅文化遗产与丰富多彩的地方美食，是尤卡坦半岛的文化与商业中心。",
+      "getting": "大多数游客会选择飞抵梅里达国际机场（MID），该机场位于市中心西南几公里处，开通有通往墨西哥各大城市以及美国、加拿大的航班。从机场出发，乘坐出租车或正规接驳巴士即可直达市中心；此外，梅里达还有公路与尤卡坦半岛其他目的地（如坎昆）相连。",
+      "days": "建议安排约3-4天时间游览历史城区、殖民时期豪宅及各类博物馆；若计划顺道探访附近的玛雅考古遗址或沿海小镇，则需预留更多时间。"
+    }
   }
 }

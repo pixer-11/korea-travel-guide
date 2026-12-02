@@ -35,6 +35,7 @@ faq:
     a: Most international visitors stay in Miraflores, Barranco or San Isidro and reach the event with Uber, Cabify or InDrive. Lima's traffic is heavy, so journeys can take longer than the distance suggests.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A weekend of anime, manga and cosplay

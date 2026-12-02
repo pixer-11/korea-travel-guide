@@ -39,6 +39,7 @@ faq:
     a: Jalan Alor's hawker street is about a 10–15 minute walk north, and Chinatown and Petaling Street are near Merdeka station. LaLaport, in the same development as Zepp, has a food court.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One night of Taiwanese R&B in Bukit Bintang

@@ -41,6 +41,7 @@ faq:
     a: Entries go through registration on the official Valencia Marathon website, and the number of places is limited. Check the official site for availability and conditions.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A finish line over water

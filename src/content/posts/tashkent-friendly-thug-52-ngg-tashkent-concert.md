@@ -46,6 +46,7 @@ faq:
     a: Visa and Mastercard are widely accepted in central Tashkent, alongside the local Uzcard and Humo networks. Some kiosks and smaller counters still prefer Uzbek som in cash, so visitors usually carry a little.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A Saturday in Tashkent's north

@@ -41,6 +41,7 @@ faq:
     a: Hot and humid, during the northeast monsoon season. Heavy afternoon or evening downpours are common, so fans waiting outside usually bring a poncho or a compact umbrella.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A question mark on the poster

@@ -41,6 +41,7 @@ faq:
     a: December falls in Cambodia's cooler dry season, after the wet months and before the hottest part of the year, making early morning temperatures more manageable for distance running.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 This is not a marathon you run past scenery. You run through it: past sandstone causeways, moat water, and tree roots that have been growing over stone since the 12th century, with thousands of other runners doing the same thing at dawn.
 

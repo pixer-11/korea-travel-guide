@@ -41,6 +41,7 @@ faq:
     a: Kowloon Walled City Park is a short walk away. It is a garden on the site of the former Walled City, with the old yamen building still standing. The Kai Tak waterfront promenade has views across Victoria Harbour.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A stadium built on an old runway

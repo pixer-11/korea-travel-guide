@@ -45,6 +45,7 @@ faq:
     a: FX Sudirman, Plaza Senayan and Senayan City are all on the edge of the GBK complex. They have air-conditioned food courts, which helps during December's evening rain.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One Sunday night in Senayan

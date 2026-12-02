@@ -35,6 +35,7 @@ faq:
     a: Most stay in the Hotel Zone and walk to the course, because Boulevard Kukulcán is the only road through the strip. The R-1 and R-2 city buses run along the boulevard and take pesos. Taxis are unmetered, so riders agree the fare before setting off.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 Boulevard Kukulcán is usually a road of taxis, hotel shuttles and white-and-green buses. For one Saturday night in December, runners take it over. The Cancún Marathon runs through the Hotel Zone after dark on **Saturday, December 5, 2026**. The Nichupté lagoon lies on one side of the course and the Caribbean resort towers on the other.

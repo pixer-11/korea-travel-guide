@@ -40,6 +40,7 @@ heroImage:
     'y': 26
     top: 13
     bottom: 38
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three nights at Melbourne Park

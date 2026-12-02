@@ -38,6 +38,7 @@ faq:
     a: Yes. It is a strong tradition at Russian-language concerts in Tashkent. Fans hand bouquets to the performer at the stage edge, usually during slower songs, and use odd numbers of stems.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A Monday night with Lolita

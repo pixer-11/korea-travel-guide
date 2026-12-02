@@ -41,6 +41,7 @@ faq:
     a: Early December is usually cool, damp and windy, often with rain. The arena is indoors and heated, so people tend to wear light layers rather than a heavy coat.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A Gaza-raised voice in a Maslak arena

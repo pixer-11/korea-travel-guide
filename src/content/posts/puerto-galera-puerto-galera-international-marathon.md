@@ -39,6 +39,7 @@ faq:
     a: White Beach suits groups and nightlife, Sabang suits divers, and Muelle in the town proper is quieter and closest to the main pier. Short tricycle rides link all three.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three distances on Mindoro's north coast

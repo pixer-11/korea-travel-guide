@@ -36,6 +36,7 @@ faq:
     a: December is Dubai's mild season, with warm, dry days and cooler evenings. The halls are strongly air-conditioned, so a light layer is useful indoors.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 ## Five days of tech in December
 

@@ -39,6 +39,7 @@ faq:
     a: Montjuïc has the MNAC, the Fundació Joan Miró, Poble Espanyol and the Magic Fountain. For dinner after a session, the pintxo bars on Carrer de Blai in Poble-sec and the tapas bars of Sant Antoni are just down the hill.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Eight pairs, one glass court

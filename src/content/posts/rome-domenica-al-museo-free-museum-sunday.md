@@ -41,6 +41,7 @@ faq:
     a: Take Metro Line B to Colosseo station, which opens directly opposite the amphitheatre. For the Baths of Caracalla, Circo Massimo station on the same line is one stop further.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One Sunday, the whole state collection

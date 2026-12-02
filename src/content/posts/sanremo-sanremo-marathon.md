@@ -35,6 +35,7 @@ faq:
     a: You can walk La Pigna old town, see the Casinò di Sanremo and Teatro Ariston, visit the Russian Orthodox church, or jog the flat coastal cycle path. December 8 is a national holiday, so the town is busy across the long weekend.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Race day on the Riviera dei Fiori

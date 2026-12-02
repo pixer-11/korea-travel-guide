@@ -41,6 +41,7 @@ faq:
     a: River Plate's Estadio Monumental is next door. Parque de la Memoria sits on the river a short ride north, and Belgrano's Barrio Chino and the cafés of Avenida Cabildo are just to the south.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Daniel Caesar in Núñez on December 5, 2026

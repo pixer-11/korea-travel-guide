@@ -41,6 +41,7 @@ heroImage:
     'y': 24
     top: 18
     bottom: 30
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A week framed by two travel days

@@ -37,6 +37,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVenue: Yunnan Haigeng Hall (云南海埂会堂)
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Race day by the lake

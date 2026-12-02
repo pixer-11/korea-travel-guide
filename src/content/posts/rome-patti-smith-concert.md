@@ -45,6 +45,7 @@ faq:
     a: Nervi's Palazzetto dello Sport is across the road. Zaha Hadid's MAXXI museum is about ten minutes' walk away. The Auditorium itself displays the remains of a Roman villa found during its construction.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Horses, in Renzo Piano's halls

@@ -41,6 +41,7 @@ faq:
     a: Many walk towards Haji Ali or Worli and order an Uber or Ola from there, which avoids the jammed pickup points at the gates. Others take the Western line from Mahalaxmi station or hail a metered kaali-peeli taxi.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A debut on the racecourse grass

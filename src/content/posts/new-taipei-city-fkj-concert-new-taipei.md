@@ -39,6 +39,7 @@ faq:
     a: The Fuduxin area around Zepp has malls with food courts, and Xinzhuang Baseball Stadium is nearby. Xinzhuang Old Street and its temple-street night market are a short ride away if you want a more traditional meal.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 Picture a stage that looks more like a cluttered studio than a club set. There's a saxophone on a stand, a bass and a guitar within arm's reach, keyboards in a half-circle, and one man in the middle building songs out of loops. That's an FKJ show. On **December 8, 2026**, the French multi-instrumentalist brings it to **ZEPP New Taipei** in Xinzhuang.

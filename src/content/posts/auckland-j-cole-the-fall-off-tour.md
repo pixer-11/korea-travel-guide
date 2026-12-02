@@ -41,6 +41,7 @@ faq:
     a: Britomart's laneways, a few blocks west, are the usual pre-show stop. Parnell Road uphill to the southeast and Viaduct Harbour on the waterfront are the other common choices.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One Saturday night at Quay Park

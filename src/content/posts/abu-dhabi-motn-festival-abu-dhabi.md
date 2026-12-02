@@ -35,6 +35,7 @@ faq:
     a: From the Corniche, you can easily reach Corniche Beach, Marina Mall, Heritage Village on the Breakwater, Qasr Al Hosn, Qasr Al Watan and Emirates Palace Mandarin Oriental.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Four weeks of winter evenings

@@ -37,6 +37,7 @@ faq:
     a: Ohori Park and the Fukuoka Castle ruins are right next to the stadium. The Tenjin shopping district and the Nakasu yatai stalls are a few minutes away by subway.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 ## An elite race with a long record
 

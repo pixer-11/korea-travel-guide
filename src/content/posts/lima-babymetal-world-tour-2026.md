@@ -45,6 +45,7 @@ faq:
     a: The organiser publishes ticket links and zone details on its official site. Local fans typically buy only through the authorised ticketing platform, because counterfeit tickets do circulate outside large Lima concerts.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three fingers up for the fox god

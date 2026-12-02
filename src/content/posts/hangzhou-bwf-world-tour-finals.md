@@ -37,6 +37,7 @@ faq:
     a: West Lake, Lingyin Temple and the Longjing tea villages are across the Qiantang River, roughly 40 minutes away by metro or taxi. Fans often visit them in the mornings before the matches start.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Five days, five draws, no easy rounds

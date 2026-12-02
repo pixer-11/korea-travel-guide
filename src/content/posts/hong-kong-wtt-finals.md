@@ -40,6 +40,7 @@ faq:
     a: From Hung Hom you can walk to the Tsim Sha Tsui Promenade and the Avenue of Stars. The Star Ferry crosses to Central, and Temple Street Night Market is a short MTR ride away for late food after evening sessions.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Five days in December

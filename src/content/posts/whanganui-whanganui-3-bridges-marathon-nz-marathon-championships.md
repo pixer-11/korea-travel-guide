@@ -39,6 +39,7 @@ faq:
     a: Ride the Durie Hill Elevator to the memorial tower, walk Pākaitore (Moutoa Gardens) and Victoria Avenue, or drive the Whanganui River Road upriver.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A national title decided on a river

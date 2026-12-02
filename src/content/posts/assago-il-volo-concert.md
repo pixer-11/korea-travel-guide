@@ -45,6 +45,7 @@ faq:
     a: December 7 is Sant'Ambrogio, Milan's patron saint's day, when La Scala traditionally opens its season. The Oh Bej! Oh Bej! Christmas market usually runs near the Castello Sforzesco over the same days.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three Voices, One Indoor Arena

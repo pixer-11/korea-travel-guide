@@ -62,6 +62,14 @@ export default {
     "Moroleón": {
       "tz": "America/Mexico_City",
       "province": "Guanajuato"
+    },
+    "Mérida": {
+      "tz": "America/Merida",
+      "province": "Yucatan"
+    },
+    "Acapulco": {
+      "tz": "America/Mexico_City",
+      "province": "Guerrero"
     }
   },
   "Canada": {
@@ -72,6 +80,12 @@ export default {
     "Mississauga": {
       "tz": "America/Toronto",
       "province": "Ontario"
+    }
+  },
+  "Australia": {
+    "Lorne": {
+      "tz": "Australia/Melbourne",
+      "province": "Victoria"
     }
   }
 };

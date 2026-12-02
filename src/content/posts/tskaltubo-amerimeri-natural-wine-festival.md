@@ -35,6 +35,7 @@ faq:
     a: Prometheus Cave sits just outside Tskaltubo, and the town has its Soviet-era thermal baths. In and around Kutaisi you'll find Sataplia's dinosaur footprints, Gelati Monastery, Bagrati Cathedral and the Green Bazaar.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A spa town turns to wine

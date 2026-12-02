@@ -39,6 +39,7 @@ faq:
     a: Fushoushan Farm with Tianchi lake is just uphill. Wuling Farm is about an hour along Highway 7A, and Hehuanshan is on the drive from Taichung. In the village itself there are high-mountain apples, pears and oolong tea.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A village on a ridge, lit for a month

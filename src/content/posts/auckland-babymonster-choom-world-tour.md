@@ -44,6 +44,7 @@ faq:
     a: Most stay in the city centre, around Britomart, Queen Street or the Viaduct, so the walk back after the show is short. Parnell, just east of the arena, is a quieter option that is also walkable.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 ## A Tuesday night on the waterfront
 

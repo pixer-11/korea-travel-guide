@@ -41,6 +41,7 @@ faq:
     a: The arena is part of the SM Mall of Asia complex, which has a large food court, restaurants and shops. There's also a seaside promenade with Manila Bay sunset views and the MOA Eye Ferris wheel.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Two nights on Manila Bay

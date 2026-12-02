@@ -38,6 +38,7 @@ faq:
     a: See the Riace Bronzes at the Museo Archeologico Nazionale on Piazza De Nava. Walk the Lungomare Falcomatà facing Sicily, and take the short train ride north to the fishing village of Scilla. The museum's official site lists its current hours.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Six days of tennis on the Strait

@@ -41,6 +41,7 @@ faq:
     a: Angeles City is the home of sisig, and the old town around the Holy Rosary Parish Church keeps Spanish-era houses. In December, San Fernando, just south of Angeles, is full of roadside stalls selling its famous parol Christmas lanterns.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Fifty years, one finish line

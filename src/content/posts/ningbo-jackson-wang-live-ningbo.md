@@ -43,6 +43,7 @@ faq:
     a: Many stay around Sanjiangkou and the Laowaitan riverside, which sit close to Tianyi Pavilion, Moon Lake and the city's restaurants.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One night, one arena

@@ -41,6 +41,7 @@ faq:
     a: Sector 29, right next to Leisure Valley, is one of Gurugram's main clusters of restaurants and bars. It is a walk from the venue.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A first night in Delhi NCR

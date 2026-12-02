@@ -35,6 +35,7 @@ faq:
     a: Sunday, December 6, brings the weekly Teguise market to the old town of Teguise, a short bus ride inland. Jardín de Cactus, Jameos del Agua and Timanfaya National Park are all within easy driving distance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Black lava, white walls, a December start line

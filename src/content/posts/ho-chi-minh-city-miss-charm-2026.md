@@ -36,6 +36,7 @@ faq:
     a: Tan Son Nhat International Airport is about 8km from District 1; a taxi or Grab ride typically takes 20 to 30 minutes depending on traffic.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## What Miss Charm 2026 actually is

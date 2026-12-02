@@ -44,6 +44,7 @@ faq:
     a: The AEON mall beside the dome has food and shops. The Tokugawa Art Museum and Tokugawa Garden are close by in Higashi-ku, and Nagoya Castle and the Osu shopping arcade are a short subway ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A silver roof in Higashi-ku

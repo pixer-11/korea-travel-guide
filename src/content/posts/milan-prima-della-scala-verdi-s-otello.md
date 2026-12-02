@@ -39,6 +39,7 @@ faq:
     a: Yes. Rai has traditionally broadcast the Prima live on television and on Rai Radio 3. The city's Prima Diffusa programme has screened it at venues around Milan.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Saint Ambrose's night, Verdi's opera

@@ -40,6 +40,7 @@ faq:
     a: Yes. The food areas are one of the main draws, with Italian regional producers and international exhibitors serving hot dishes and selling products to take home. Shared seating near the food areas is busiest around midday.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Nine days, one very long glass roof

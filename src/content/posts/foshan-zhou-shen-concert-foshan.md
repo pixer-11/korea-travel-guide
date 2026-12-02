@@ -39,6 +39,7 @@ faq:
     a: The Ancestral Temple (Zumiao) and Lingnan Tiandi in Chancheng, the Nanfeng Ancient Kiln in Shiwan, and Shunde's food scene and Qinghui Garden.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Two nights under the lotus roof

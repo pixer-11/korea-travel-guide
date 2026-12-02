@@ -1,84 +1,90 @@
 ---
 lang: es
 slug: bangkok-bangkok-marathon
-srcHash: '9aca841611f6'
-title: 'Maratón de Bangkok: fechas, inscripción y sede (Bangkok)'
-description: El Maratón de Bangkok 2026 tenía como fecha el 8 de noviembre de 2026, en el centro de Bangkok, con pruebas de 5 km, 10 km, media maratón de 21,1 km y maratón completa de 42,195 km.
-quickAnswer: 'La fecha anunciada del Maratón de Bangkok 2026 era el 8 de noviembre de 2026, en el centro de la ciudad, con cuatro distancias: 5 km, 10 km, la media maratón de 21,1 km y la maratón completa de 42,195 km. La organización se encargaba de la inscripción, la entrega de dorsales y la zona de salida. En Bangkok las carreras arrancan de noche para esquivar el calor, por lo que los corredores suelen llegar a la salida en taxi o con una aplicación de transporte.'
+srcHash: '5a9b9f65ce00'
+title: 'Maratón de Bangkok: fechas, inscripciones y sede (Bangkok)'
+description: La fecha de la 37.ª edición del Maratón de Bangkok es el 10 de enero de 2027. La carrera tiene su base en la calle Sanam Chai, junto al Gran Palacio, en el antiguo barrio de Rattanakosin.
+quickAnswer: 'La fecha de la 37.ª edición del Maratón de Bangkok es el 10 de enero de 2027. La carrera tiene su base en la calle Sanam Chai (Sanam Chai Road), junto al Gran Palacio (Grand Palace), en el antiguo barrio de Rattanakosin. Hay cuatro distancias: Maratón, Medio Maratón, Minimaratón y Micromaratón. En su web oficial, el organizador publica la información sobre inscripciones, cuotas y horarios del día de la carrera.'
 faq:
-  - q: ¿Qué fecha tenía el Maratón de Bangkok 2026?
-    a: La carrera estaba fijada para el domingo 8 de noviembre de 2026, en el centro de Bangkok.
-  - q: ¿En qué distancias se podía participar?
-    a: 'Había cuatro categorías: 5 km, 10 km, media maratón de 21,1 km y maratón completa de 42,195 km. Las más cortas son adecuadas para principiantes y para quienes prefieren caminar.'
+  - q: ¿Cuál es la fecha de la 37.ª edición del Maratón de Bangkok?
+    a: Es el domingo 10 de enero de 2027. En la web oficial del organizador figura la hora de salida de cada distancia.
+  - q: ¿Dónde está la salida del Maratón de Bangkok?
+    a: La carrera tiene su base en la calle Sanam Chai, en el antiguo barrio de Rattanakosin de Bangkok. Esta vía bordea la muralla oriental del Gran Palacio, frente a Wat Pho, y en su extremo norte se encuentra Sanam Luang.
+  - q: ¿En qué distancias puedo inscribirme?
+    a: 'Hay cuatro: Maratón, Medio Maratón, Minimaratón y Micromaratón. La información sobre la inscripción y las cuotas de cada categoría aparece en la web oficial del organizador.'
   - q: ¿Cómo llegan los corredores a la salida antes del amanecer?
-    a: En Bangkok las carreras empiezan antes de que salga el sol y antes de que abran el BTS Skytrain y el metro (MRT). La mayoría de los corredores recurre a Grab, a Bolt o a un taxi con taxímetro, y otros se alojan en un hotel desde el que se llega a pie a la salida.
-  - q: ¿Quién se encargaba de la inscripción y de la zona de salida?
-    a: De la inscripción, la entrega de la bolsa del corredor y el punto de salida se ocupaba la organización de la carrera. En las carreras de Bangkok los dorsales suelen recogerse durante los días previos, y los corredores extranjeros normalmente presentan el pasaporte.
-  - q: ¿Qué tiempo hace en Bangkok en noviembre?
-    a: Con noviembre comienza la temporada fresca y seca, así que suele llover menos que en los meses anteriores. Aun así, el ambiente sigue siendo cálido y húmedo, y por eso las carreras salen de noche.
+    a: Las pruebas más largas empiezan antes de que circulen los trenes. La mayoría de los corredores se alojan en Rattanakosin, Banglamphu o el barrio chino y van andando, o bien toman un Grab o un taxi con taxímetro hasta el límite de los cortes de tráfico. Más tarde, la estación Sanam Chai de la línea azul del MRT queda justo en el extremo sur de la calle Sanam Chai.
+  - q: ¿Qué se puede hacer cerca de la meta?
+    a: Wat Pho, con su Buda Reclinado, está al otro lado de la calle, y el Gran Palacio se alza junto al recorrido. Museum Siam, el parque Saranrom y el mercado de flores de Pak Khlong Talat quedan a poca distancia a pie, y desde el muelle de Tha Tien sale un transbordador que cruza el río hasta Wat Arun. En ambos templos es obligatorio llevar hombros y rodillas cubiertos.
 ---
 
-## Cuatro distancias y un domingo de noviembre
+Los focos iluminan la calle Sanam Chai y, a un costado del cajón de salida, se extiende la blanca muralla almenada del Gran Palacio (Grand Palace). Por encima asoman sus agujas doradas, recortadas contra un cielo todavía negro. La mañana de la carrera, miles de corredores con dorsal y linterna frontal abarrotan el barrio más antiguo de Bangkok mientras la ciudad, a su alrededor, apenas ha despertado.
 
-La fecha anunciada del Maratón de Bangkok 2026 era el 8 de noviembre, con un recorrido por el centro de la ciudad. Sus cuatro categorías servían tanto a quien se estrenaba con nervios como al maratoniano veterano:
+## La 37.ª edición en pocas palabras
 
-- **5 km**: la distancia popular, muy concurrida por familias, equipos de empresa y caminantes
-- **10 km**: la primera carrera «de verdad» más habitual entre quienes llevan poco tiempo corriendo
-- **21,1 km**: la media maratón
-- **42,195 km**: la maratón completa
+La fecha de la 37.ª edición del Maratón de Bangkok es el domingo 10 de enero de 2027. Pocas carreras de asfalto del Sudeste Asiático tienen una trayectoria tan larga como esta. Su recorrido pasa ante el Gran Palacio y otros emblemas de la antigua ciudad real.
 
-Gracias a las categorías cortas, la cita tenía tanto de encuentro social como de competición deportiva. Es frecuente que un mismo grupo se reparta entre varias distancias y se reúna en la meta cuando todos han terminado. La organización fijaba el proceso de inscripción, los cupos de cada distancia y el reglamento del día de la carrera.
+Al haber cuatro distancias, pueden participar tanto los corredores más exigentes como las familias:
 
-## Una carrera contra el amanecer: por qué en Bangkok se corre de noche
+- **Maratón** (42.195 km)
+- **Medio Maratón** (21.1 km)
+- **Minimaratón**, la opción lúdica de distancia intermedia
+- **Micromaratón**, la prueba más corta, muy apreciada por quienes debutan y por los corredores más jóvenes
 
-Las carreras en ruta de Bangkok empiezan mucho antes de que salga el sol, y el motivo es sencillo. A media mañana el hormigón de la ciudad ya acumula calor, y la humedad apenas da tregua a los corredores, ni siquiera en noviembre.
+Las inscripciones, las cuotas, el reglamento de cada categoría y los tiempos de corte aparecen en la web oficial del organizador. Aquí no se indican cifras, ya que varían de una edición a otra.
 
-Por eso la zona de salida no la ilumina la luz del día, sino los focos y los arcos luminosos de la carrera. Los maratonianos suelen salir primero, porque son quienes más horas de aire fresco necesitan, y detrás van saliendo por oleadas las distancias más cortas.
+## La calle Sanam Chai y la ciudad antigua
 
-Para el visitante, esto transforma por completo el fin de semana de carrera. Se cena pronto y se duerme a primera hora de la noche. Luego toca levantarse a una hora en la que solo están abiertos las tiendas de conveniencia y los puestos callejeros que dan de comer al turno de noche. Muchos corredores cruzan la meta cuando Bangkok apenas empieza su jornada laboral.
+La carrera tiene su base en la calle Sanam Chai (Sanam Chai Road), un bulevar rectilíneo que parte de Sanam Luang, la gran explanada real de forma ovalada, y discurre hacia el sur junto a la muralla oriental del Gran Palacio. A pocos pasos de esta vía se encuentran:
 
-## Por qué noviembre le sienta bien a la carrera
+- **Wat Pho**, el templo del Buda Reclinado, justo enfrente
+- **Museum Siam**, instalado en un antiguo edificio ministerial con columnatas
+- **El parque Saranrom**, un jardín sombreado en el lado este
 
-En noviembre arranca la temporada fresca y seca de Tailandia. Para entonces las lluvias del monzón suelen haber remitido, y el aire pesa menos que en abril o mayo. Eso sí, lo de «fresco» es relativo: para un europeo o un norteamericano, Bangkok sigue siendo caluroso en noviembre, y el sol sube deprisa en cuanto asoma.
+Estamos en la isla de Rattanakosin, el corazón de Bangkok desde finales del siglo XVIII. Aquí no hay rascacielos, sino templos, edificios oficiales y murallas palaciegas. Unas pocas calles al oeste fluye el río Chao Phraya, y el muelle de Tha Tien queda detrás de Wat Pho.
 
-Los corredores que vienen de países fríos suelen afrontarla como una carrera de calor, sea cual sea su ritmo. Muchos pasan varios días en la ciudad antes de la prueba para adaptarse al clima y al cambio horario. Esos días les permiten además recorrer la ciudad a pie mientras las piernas todavía están frescas.
+## Una carrera contra el amanecer
 
-## Llegar a la salida antes de que circulen los trenes
+El calor de Bangkok marca los horarios de esta prueba. Ni siquiera en enero, el mes más fresco, da tregua el sol de mediodía sobre el asfalto desnudo. Por eso las distancias largas salen tradicionalmente de noche, varias horas antes del alba.
 
-Casi todos los días, el BTS Skytrain y el MRT son la forma más cómoda de moverse por el centro de Bangkok. Sin embargo, de madrugada no funcionan, y eso pesa la mañana de la carrera. Para llegar a la salida, los corredores suelen optar por:
+Para quien corre el maratón, eso transforma toda la jornada. La primera mitad transcurre por avenidas vacías bajo las farolas. Después, el cielo se vuelve gris sobre el río y los primeros rayos alcanzan los tejados de los templos. La mayoría de los participantes en la distancia completa llegan a meta con el sol ya en lo alto y la temperatura en aumento.
 
-- **Grab o Bolt**: aplicaciones de transporte que muestran la tarifa y el destino antes de subir al coche
-- **Taxis con taxímetro**: rosas, verdes y amarillos o azules, abundan junto a los hoteles incluso de noche
-- **A pie**: la opción más sencilla, propia de quienes se alojan cerca de la salida
+Las pruebas cortas empiezan más tarde, aunque también se disputan durante las horas frescas de la mañana. En la web oficial del organizador figura la hora de salida de cada distancia. Aquí esos horarios pesan más que en la mayoría de los maratones urbanos, porque de ellos depende dónde dormir y cómo llegar a la salida.
 
-Con los cortes de tráfico en torno al recorrido, puede que el conductor tenga que parar a unas cuantas manzanas. Muchos corredores guardan el punto de llegada como marcador en su aplicación de mapas, de modo que el conductor recibe indicaciones claras y sin malentendidos. Al terminar, el BTS y el MRT suelen estar ya en servicio, lo que facilita la vuelta.
+## Cómo llegar a la línea de salida
 
-## Dorsales, avituallamientos y los ánimos tailandeses
+Las pruebas más largas arrancan antes de que circulen los trenes de Bangkok. Por ese motivo, casi todos los corredores se alojan cerca o llegan en coche. Desde los hoteles y pensiones de estas zonas, la salida queda a un paseo o a un trayecto corto:
 
-Las grandes carreras en ruta de Bangkok siguen un esquema conocido.
+- **Rattanakosin** (en torno a Tha Tien y Tha Chang)
+- **Banglamphu**, cerca de la calle Khao San
+- **El barrio chino (Chinatown)**, en torno a la calle Yaowarat
 
-**Bolsa del corredor.** Dorsales, chips de cronometraje y camisetas se entregan normalmente en un evento de recogida durante los días previos, y no la misma mañana de la prueba. Los corredores extranjeros suelen llevar el pasaporte y la confirmación de inscripción, ya que los organizadores tailandeses cotejan la identidad con los datos de la inscripción.
+Son los barrios que suelen elegir los participantes.
 
-**En el recorrido.** En los avituallamientos se reparten vasos de agua y de bebida isotónica, y muchas carreras tailandesas añaden esponjas o hielo a lo largo de la ruta. Lo habitual es coger el vaso, beber y dejarlo en el borde de la calzada; después los voluntarios se encargan de recogerlos.
+Quienes vienen de más lejos, por ejemplo de Sukhumvit o Silom, suelen pedir un Grab o tomar un taxi con taxímetro de madrugada. A esas horas las calles están despejadas, pero los cortes de tráfico obligan a bajarse en el límite de la zona de carrera. Los conductores dejan a menudo a los corredores cerca de Sanam Luang o en la calle Charoen Krung.
 
-**Los ánimos.** Voluntarios y espectadores gritan «*su su!*» (สู้ๆ), algo así como «¡ánimo!» o «¡sigue!». Un saludo con la mano o un *khop khun khrap/kha* (gracias) en respuesta siempre se agradece.
+A horas más razonables, la estación Sanam Chai de la línea azul del MRT queda justo en el extremo sur de la calle, al lado de Museum Siam. Tras la carrera, es la forma más evidente de volver al resto de la ciudad.
 
-**El respeto.** Cuando suena el himno nacional en lugares públicos, y a veces en ceremonias oficiales, los tailandeses se quedan inmóviles. Si suena cerca de la meta, la gente se detiene y permanece de pie hasta que termina, y los visitantes hacen lo mismo.
+## Normas de cortesía en el barrio real
 
-## Dónde se alojan los corredores y qué comen
+Los dorsales se recogen antes del día de la carrera en el punto que indica el organizador. Cada corredor retira personalmente su dorsal, su chip y su camiseta, y lo habitual es llevar un documento de identidad y la confirmación de inscripción. Muchos participantes extranjeros llegan unos días antes, tanto para recoger el dorsal como para aclimatarse a la humedad.
 
-La mayoría de los corredores que vienen de fuera eligen un hotel próximo a la salida, para que la mañana de la carrera se reduzca a un corto paseo en lugar de una búsqueda de taxi a oscuras. Los barrios céntricos con estación de BTS o MRT también facilitan el resto del viaje. Sukhumvit, Silom y Siam son los favoritos, porque el tren los conecta con todo lo demás.
+En el recorrido, los avituallamientos están atendidos por voluntarios tailandeses. Un breve «khob khun khrap» (hombres) o «khob khun kha» (mujeres), es decir, «gracias», se agradece mucho. Hay menos público que en los grandes maratones occidentales, de modo que los ánimos llegan a ráfagas, en los avituallamientos y cerca de la meta.
 
-Cargar hidratos en Bangkok no tiene ningún misterio. Estos son los clásicos antes de una carrera:
+Al terminar, muchos corredores se dirigen directamente al Gran Palacio o a Wat Pho con la ropa de carrera puesta. En ambos templos es obligatorio llevar hombros y rodillas cubiertos. Quienes piensan visitarlos suelen guardar en la bolsa del guardarropa una camiseta y un pantalón largo o un pareo. Para entrar en las salas de los templos hay que descalzarse.
 
-- **Khao man gai**: pollo escalfado sobre arroz cocido en grasa de pollo, sencillo y ligero para el estómago
-- **Jok**: gachas de arroz que venden los puestos desde primera hora
-- **Pad see ew**: fideos anchos de arroz salteados con salsa de soja, contundentes y con poco picante
+Los puestos de comida callejera de la zona aceptan efectivo y, en su mayoría, también pagos con código QR de PromptPay, el sistema tailandés. En los puestos no se espera propina, aunque en los restaurantes con mesa es habitual redondear la cuenta.
 
-Quienes corren al día siguiente suelen moderarse con el chile y con las ensaladas crudas de la comida callejera, como el som tam. Tras cruzar la meta, la bebida de recuperación por excelencia en Bangkok es un coco fresco, que se bebe directamente de la cáscara y se vende en puestos por toda la ciudad.
+## Después de la meta: el casco antiguo a la hora del desayuno
 
-## Después de la medalla: un día de recuperación tranquilo
+La mejor recompensa está junto a la zona de meta. Wat Pho abre sus puertas por la mañana, y su extenso patio de chedis y el Buda Reclinado de 46 metros quedan a pocos minutos a pie de la calle Sanam Chai. El templo es, además, la cuna histórica del masaje tailandés. Los pabellones de su escuela de masaje son una parada clásica para las piernas cansadas; como los horarios cambian, conviene preguntar en el propio templo.
 
-Unas piernas cansadas piden turismo sin prisas. Un trayecto en el Chao Phraya Express Boat por el río permite ver Wat Arun y los templos de la ribera sin apenas caminar. En el centro, el parque Lumphini tiene senderos llanos y a la sombra que los propios corredores de Bangkok frecuentan a diario, ideales para un trote suave al día siguiente.
+Para reponer fuerzas, basta con adentrarse en las callejuelas de Tha Tien, que se asoman al río. Allí hay casas de comidas de arroz con curry y puestos de fideos que dan de comer a los trabajadores madrugadores. Algo más al sur, a un corto paseo, se encuentra Pak Khlong Talat, el mercado de flores de Bangkok, donde desde primera hora se amontonan hileras de guirnaldas de caléndulas y ristras de jazmín.
 
-El otro ritual que muchos corredores eligen en su jornada de recuperación es un masaje tailandés tradicional. En los barrios turísticos hay locales de masaje por todas partes. Si se le cuenta al masajista lo de la carrera y se le señalan las zonas doloridas, la sesión será más suave y más adecuada para unos músculos cansados.
+Si prefiere una recuperación más pausada, tome el transbordador que cruza el río desde Tha Tien hasta Wat Arun. Desde la otra orilla, la torre del templo, salpicada de porcelana, mira de frente al recorrido que acaba de completar.
+
+## El tiempo en enero y la ropa de los corredores
+
+Enero corresponde a la estación fresca y seca de Bangkok. Las lluvias son poco probables y, antes del amanecer, se registran las temperaturas más bajas del año. Con todo, lo de «fresco» es relativo: la humedad sigue siendo alta y el aire se calienta deprisa en cuanto sale el sol.
+
+Los corredores procedentes de países más fríos suelen competir con su equipación de verano más ligera y llevar electrolitos. También tienden a fijarse un ritmo objetivo más lento que en las carreras de su país. En la última hora del maratón, cuando las calles a oscuras dan paso al pleno sol de la mañana, una gorra y unas gafas de sol resultan de gran ayuda. Para el público, la ropa ligera y transpirable es igualmente adecuada. Con una salida antes del alba, una prenda fina basta para la espera.

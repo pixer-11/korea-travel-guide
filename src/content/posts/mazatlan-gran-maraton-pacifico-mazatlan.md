@@ -37,6 +37,7 @@ faq:
     a: Two to three days covers the race, recovery and sightseeing. Near the course you'll find the old town's cathedral, Plaza Machado, the Teatro Ángela Peralta, the cliff divers at Glorieta Sánchez Taboada, and El Faro lighthouse on Cerro del Crestón.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Two days in December on the Pacific

@@ -39,6 +39,7 @@ faq:
     a: Visitors usually stay in Old Tbilisi, Sololaki or Vera. All three are central, are full of restaurants and bars, and are a short taxi ride from most venues.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One night, one stage

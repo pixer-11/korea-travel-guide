@@ -37,6 +37,7 @@ heroImage:
   focus:
     x: 60
     'y': 40
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A city that runs before sunrise

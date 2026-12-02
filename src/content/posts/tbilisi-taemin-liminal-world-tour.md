@@ -43,6 +43,7 @@ faq:
     a: Visiting fans often spend extra days in Old Town, ride the cable car up to Narikala Fortress, visit the Abanotubani sulphur baths, and spend evenings at Fabrika.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A December night at the Sports Palace

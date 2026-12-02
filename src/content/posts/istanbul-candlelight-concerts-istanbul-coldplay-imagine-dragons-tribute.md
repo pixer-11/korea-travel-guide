@@ -39,6 +39,7 @@ faq:
     a: İstiklal Avenue stays busy at night. Çiçek Pasajı and Nevizade Sokak near Galatasaray are known for meze and rakı, and Galata Tower is a downhill walk past Şişhane.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Stadium songs in a candlelit room

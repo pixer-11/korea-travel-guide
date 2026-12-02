@@ -17,6 +17,12 @@
     "es": "Abu Simbel",
     "zh": "阿布辛贝"
   },
+  "Acapulco": {
+    "ko": "아카풀코",
+    "ja": "アカプルコ",
+    "es": "Acapulco",
+    "zh": "阿卡普尔科"
+  },
   "Adana": {
     "ko": "아다나",
     "ja": "アダナ",
@@ -556,6 +562,12 @@
     "ja": "ブキ・ティマ",
     "es": "Bukit Timah",
     "zh": "武吉知马"
+  },
+  "Bulacan": {
+    "ko": "불라칸",
+    "ja": "ブラカン州",
+    "es": "Bulacán",
+    "zh": "布拉干省"
   },
   "Buleleng": {
     "ko": "불렐렝",
@@ -1276,6 +1288,12 @@
     "ja": "ガティノー",
     "es": "Gatineau",
     "zh": "加蒂诺"
+  },
+  "General Santos City": {
+    "ko": "헤네랄산토스",
+    "ja": "ジェネラル・サントス",
+    "es": "General Santos",
+    "zh": "三宝颜将军市"
   },
   "Genoa": {
     "ko": "제노바",
@@ -2189,6 +2207,12 @@
     "es": "Londres",
     "zh": "伦敦"
   },
+  "Lorne": {
+    "ko": "론",
+    "ja": "ローン",
+    "es": "Lorne",
+    "zh": "洛恩"
+  },
   "Los Angeles": {
     "ko": "로스앤젤레스",
     "ja": "ロサンゼルス",
@@ -2548,6 +2572,12 @@
     "ja": "マラガ",
     "es": "Málaga",
     "zh": "马拉加"
+  },
+  "Mérida": {
+    "ko": "메리다",
+    "ja": "メリダ",
+    "es": "Mérida",
+    "zh": "梅里达"
   },
   "NAPE": {
     "ko": "나페",

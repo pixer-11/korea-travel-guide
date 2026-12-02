@@ -38,6 +38,7 @@ faq:
     a: WWE live events draw lots of families. The pyro and entrance music are loud indoors, so many parents bring ear protection for younger children.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A Wednesday night at Melbourne Park

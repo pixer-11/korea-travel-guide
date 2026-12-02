@@ -43,6 +43,7 @@ faq:
     a: Bring photo ID (locals carry their DNI, visitors usually a passport or a copy) and a card for the official bars. Small soles notes help with street food vendors. Keep bags small, since security checks them at the entrance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A Monday night in Ate

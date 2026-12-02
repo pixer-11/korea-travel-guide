@@ -41,6 +41,7 @@ faq:
     a: The basement food courts at Taipei 101 and the Shin Kong Mitsukoshi malls are a short walk from TICC. Linjiang Street (Tonghua) Night Market is near Xinyi Anhe Station, one MRT stop west.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Khalid plays Xinyi on December 7

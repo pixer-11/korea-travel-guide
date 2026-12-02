@@ -41,6 +41,7 @@ faq:
     a: The Star Vista mall near Buona Vista MRT is the closest cluster of restaurants. Rochester Commons is a short taxi ride away, and Holland Village is one Circle Line stop further, with cafés, bars and a hawker centre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## One night, one voice, one theatre

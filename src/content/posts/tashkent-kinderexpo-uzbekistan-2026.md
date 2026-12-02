@@ -36,6 +36,7 @@ faq:
     a: The Tashkent TV Tower, the Japanese Garden, the Botanical Garden and the Central Asian Plov Centre are all a short taxi ride away in the north of the city.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Three days of prams, toys and baby formula

@@ -39,6 +39,7 @@ faq:
     a: Early December in Shanghai is usually cool and damp, with mornings often in the single digits Celsius. Runners commonly wear throwaway layers at the start, and spectators bring a warm coat.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## A Platinum race on December 6, 2026

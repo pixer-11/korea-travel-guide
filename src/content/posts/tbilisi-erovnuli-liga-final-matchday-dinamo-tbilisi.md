@@ -36,6 +36,7 @@ faq:
     a: Cold. Evening temperatures are often near freezing and most seats are uncovered, so fans come in heavy coats, hats and gloves.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## The last whistle of the 2026 season

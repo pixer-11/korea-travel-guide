@@ -41,6 +41,7 @@ faq:
     a: The organiser publishes the ticketing platform, seating map and entry rules, including ID and wristband redemption, on its official channels.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## KNOCK ON Vol.2 comes to BSD

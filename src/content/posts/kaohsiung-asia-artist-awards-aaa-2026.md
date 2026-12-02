@@ -42,6 +42,7 @@ faq:
     a: Lotus Pond and its Dragon and Tiger Pagodas are in Zuoying, close to the stadium. Ruifeng Night Market is near Kaohsiung Arena Station (R14), and Liuhe Night Market and Pier-2 Art Center are in central Kaohsiung.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 ## Two nights under a dragon's back

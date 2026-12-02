@@ -38,6 +38,7 @@ faq:
     a: Fans usually bring a charged official lightstick, a small bag to get through security faster, and a warm coat for the December queue. Many Paris halls have a cloakroom where coats can be left before the show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-02'
 ---
 
 Two cities, two nights, one train line between them. MCND plays Paris on Tuesday, December 8, 2026, then Lyon on Wednesday, December 9. Both shows are stops on the group's European tour. For French fans, that means one show in the capital and one in the Rhône valley, with an easy rail link connecting them.
