@@ -477,3 +477,86 @@ export function textView(facts) {
   v.season.rows = v.season.rows.map(({ label, sub }) => ({ label, sub }));
   return v;
 }
+
+// ── One repair round (2026-12-02) ──
+// The limits are in the prompt, and a monthly rebuild still came back with
+// cards past them: Singapore went from 4 summary cards and 4 visa cards to 1
+// and 1 ("too long for a card", "name not in the guide"), South Korea lost its
+// six-row transit table, and the live check failed on the page. Each rebuild
+// is a fresh draw, so what the vetting dropped is handed back once with the
+// reasons, and the better of the two vetted results is kept.
+
+/** How much of a vetted extraction survived — the yardstick between two drafts. */
+export function factsScore(f) {
+  if (!f) return -1;
+  return (f.summary?.length ?? 0) * 3 + (f.visa?.cards?.length ?? 0) * 2 + (f.transport?.rows?.length ?? 0)
+    + (f.money?.budget ? 2 : 0) + (f.season?.rows?.length ?? 0) + (f.emergency?.numbers?.length ?? 0)
+    + (f.visa?.warnings?.length ?? 0) + (f.transport?.tips?.length ?? 0) + (f.money?.tips?.length ?? 0) + (f.emergency?.chips?.length ?? 0);
+}
+
+// Each section is vetted on its own against its own part of the guide, so the
+// richer of the two is taken SECTION BY SECTION. Whole-draft choice let a
+// repair with more visa cards and transit rows win while it had lost the
+// budget and the emergency numbers (review, 12-02).
+const SECTION_SCORE = {
+  visa: (f) => (f.visa?.cards?.length ?? 0) * 2 + (f.visa?.warnings?.length ?? 0),
+  transport: (f) => (f.transport?.rows?.length ?? 0) + (f.transport?.tips?.length ?? 0),
+  money: (f) => (f.money?.budget ? 2 : 0) + (f.money?.tips?.length ?? 0),
+  season: (f) => (f.season?.rows?.length ?? 0) + (f.season?.best?.length ? 1 : 0),
+  emergency: (f) => (f.emergency?.numbers?.length ?? 0) + (f.emergency?.chips?.length ?? 0),
+};
+
+/** Which draft each section is taken from: 'a' (the first) unless 'b' is strictly richer. */
+export function chooseSections(a, b) {
+  const from = {};
+  for (const [k, score] of Object.entries(SECTION_SCORE)) from[k] = score(b) > score(a) ? 'b' : 'a';
+  return from;
+}
+
+/**
+ * The better of two vetted drafts: each section from the richer draft, and the
+ * summary card by card (the first draft's card when both have it).
+ */
+export function betterFacts(a, b) {
+  if (!a) return b;
+  if (!b) return a;
+  const from = chooseSections(a, b);
+  const out = structuredClone(a);
+  for (const k of Object.keys(from)) if (from[k] === 'b') out[k] = structuredClone(b[k]);
+  out.summary = SUMMARY_KEYS.map((k) => a.summary.find((c) => c.key === k) ?? b.summary.find((c) => c.key === k)).filter(Boolean).map((c) => structuredClone(c));
+  return out;
+}
+
+/**
+ * The build script's decision after the repair call. `second` is the vetted
+ * repair ({facts, dropped}) or null when the call failed. Returns the facts to
+ * keep and the drops that still apply to THEM: a section taken from a draft
+ * reports that draft's drops for it; a summary key still missing reports why.
+ */
+export function applyRepair(first, second) {
+  if (!second?.facts) return { ...first, improved: false };
+  const facts = betterFacts(first.facts, second.facts);
+  if (factsScore(facts) <= factsScore(first.facts)) return { ...first, improved: false };
+  const from = chooseSections(first.facts, second.facts);
+  const have = new Set(facts.summary.map((c) => c.key));
+  const sectionOf = (d) => String(d).split(/[.:]/)[0];
+  const dropped = [
+    ...second.dropped.filter((d) => sectionOf(d) === 'summary' && !have.has(String(d).slice(8).split(':')[0])),
+    ...Object.keys(from).flatMap((k) => (from[k] === 'b' ? second.dropped : first.dropped).filter((d) => sectionOf(d) === k)),
+  ];
+  return { facts, dropped, improved: true };
+}
+
+/** The follow-up asking for the rejected items again, with the reason each was rejected. */
+export function repairNote(previous, dropped) {
+  return `Your previous document is below. These items were REJECTED by our checker and will not be shown:
+${dropped.map((d) => `- ${d}`).join('\n')}
+
+Send the WHOLE document again with submit_facts, same shape. Keep every item that was not rejected exactly as it was. For each rejected item:
+- "too long": shorten it to the limit in the shape (summary title max 28 characters, sub max 60; visa who ≤ 70, cost ≤ 30, stay ≤ 30, note ≤ 90). Count the characters.
+- "not in the guide" (a name, number or month): use only the words, numbers and months exactly as the guide writes them, or drop that detail. Never describe a route with a label of your own ("Visa-free (standard)"); use the guide's own name for it.
+- If the guide really does not support the item, leave it out.
+
+PREVIOUS DOCUMENT
+${JSON.stringify(previous)}`;
+}

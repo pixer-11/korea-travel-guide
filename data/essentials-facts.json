@@ -17052,30 +17052,69 @@
       "en": {
         "summary": [
           {
+            "key": "entry",
+            "title": "Visa-free + SG Arrival Card",
+            "sub": "30 or 90 days visa-free; free SGAC mandatory before arrival"
+          },
+          {
+            "key": "money",
+            "title": "Cashless, but carry cash",
+            "sub": "Keep S$50–S$100 for hawker centres and small shops"
+          },
+          {
             "key": "season",
             "title": "Year-round, drier Feb–Apr",
-            "sub": "Wettest Nov–Jan due to northeast monsoon"
+            "sub": "Northeast monsoon brings wettest weather Nov–Jan"
+          },
+          {
+            "key": "transport",
+            "title": "Tap contactless card",
+            "sub": "Bank card or EZ-Link beats paper; no paper tickets exist"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "Transit facility",
+              "name": "30 days visa-free",
+              "code": "",
+              "who": "About 160 nationalities, including many visiting on tourism",
+              "cost": "Free",
+              "stay": "30 days",
+              "note": "ICA officer sets exact permitted length of stay at the border"
+            },
+            {
+              "name": "90 days visa-free",
+              "code": "",
+              "who": "Australia, EU states, New Zealand, Norway, South Korea, Switzerland, UK, US",
+              "cost": "Free",
+              "stay": "90 days",
+              "note": "ICA officer sets exact permitted length of stay at the border"
+            },
+            {
+              "name": "SG Arrival Card (SGAC)",
+              "code": "",
+              "who": "Nearly all travellers, regardless of visa status",
+              "cost": "Free",
+              "stay": "",
+              "note": "Submit within 3 days before arrival via official ICA e-Service or MyICA app only; not a visa"
+            },
+            {
+              "name": "Visa-required transit facility",
               "code": "",
               "who": "Nationals who require a visa, if eligible",
               "cost": "",
               "stay": "",
-              "note": "Not a full visa waiver and not guaranteed; no general visa on arrival for visa-required passports"
+              "note": "Short transit facility only, not a full visa waiver and not guaranteed; no visa on arrival offered"
             }
           ],
           "warnings": [
             {
-              "title": "Third-party SGAC websites",
-              "text": "ICA has repeatedly warned against paying any third-party website for the free SGAC service."
+              "title": "Third-party SGAC sites",
+              "text": "ICA has warned against paying any third-party website for the free SG Arrival Card service."
             },
             {
-              "title": "Submit SGAC before airport",
-              "text": "Airlines may verify your SGAC submission before boarding under the No-Boarding Directive scheme, so complete it before leaving for the airport."
+              "title": "No-Boarding Directive",
+              "text": "Since 30 January 2026 ICA screens travellers using SGAC details and the flight manifest, and airlines may verify SGAC submission before boarding."
             },
             {
               "title": "Strict drug laws",
@@ -17088,15 +17127,15 @@
           "tips": [
             {
               "title": "Tap a contactless bank card",
-              "text": "Most visitors will pay less by tapping a bank card or EZ-Link card, even after the S$0.60 daily foreign card fee."
+              "text": "Most visitors pay less tapping a contactless Visa, Mastercard or Apple/Google Pay than other options, even with the S$0.60 daily foreign card fee."
             },
             {
-              "title": "Tourist Pass only for heavy use",
+              "title": "Tourist Pass only for heavy riders",
               "text": "You only come out ahead with the Singapore Tourist Pass if you make five or more separate charged journeys a day, every day of the pass."
             },
             {
-              "title": "EZ-Link card cost",
-              "text": "An EZ-Link card costs S$10: a non-refundable S$5 card cost plus S$5 of travel value."
+              "title": "EZ-Link for longer stays",
+              "text": "Rechargeable EZ-Link card costs S$10: S$5 non-refundable card cost plus S$5 of travel value."
             }
           ]
         },
@@ -17104,15 +17143,15 @@
           "budget": null,
           "tips": [
             {
-              "title": "Keep some cash on hand",
-              "text": "Hawker centres and small shops often require cash or local QR-code payments; keep S$50 to S$100 in small denominations."
+              "title": "Carry some cash",
+              "text": "Keep S$50 to S$100 in small denominations for hawker centres and small shops that require cash or local QR payments."
             },
             {
-              "title": "No tipping expected",
+              "title": "No tipping needed",
               "text": "Tipping is not part of local etiquette, and many restaurants already add a 10% service charge plus GST."
             },
             {
-              "title": "ATMs cheaper than airport counters",
+              "title": "ATM cheaper than airport counters",
               "text": "Withdrawing cash from an ATM with a travel-friendly card is usually cheaper than using airport exchange counters."
             },
             {
@@ -17130,12 +17169,12 @@
             {
               "number": "999",
               "label": "Police",
-              "note": "24/7, free to call, including from mobile phones without a local SIM"
+              "note": "Free to call 24/7, including from mobile phones without a local SIM"
             },
             {
               "number": "995",
               "label": "SCDF Fire and Ambulance",
-              "note": "24/7, free to call; non-emergency conveyance assessed cases cost around $274"
+              "note": "Free to call 24/7; non-emergency cases assessed and conveyed may cost around $274"
             },
             {
               "number": "70999",
@@ -17149,45 +17188,83 @@
             }
           ],
           "chips": [
-            "Low crime rate",
-            "No free healthcare for visitors",
-            "Get travel medical insurance",
+            "Low crime, well-organised response",
+            "Healthcare not free for visitors",
             "Strict laws on drugs, littering, vaping",
-            "1777 hotline ends 1 Jan 2027"
+            "1777 hotline retiring 1 Jan 2027"
           ]
         }
       },
       "ko": {
         "summary": [
           {
-            "title": "연중 가능, 2월~4월이 더 건조",
-            "sub": "북동 몬순으로 11월~1월이 가장 습함",
+            "title": "무비자 입국 + SG 입국카드",
+            "sub": "30일 또는 90일 무비자 입국; 도착 전 무료 SGAC 필수 제출",
+            "key": "entry"
+          },
+          {
+            "title": "현금 없는 사회지만 현금은 소지",
+            "sub": "호커센터와 소규모 상점을 위해 S$50~S$100 보유",
+            "key": "money"
+          },
+          {
+            "title": "연중 방문 가능, 2월~4월이 더 건조",
+            "sub": "11월~1월 북동 몬순이 가장 많은 비를 몰고 옴",
             "key": "season"
+          },
+          {
+            "title": "비접촉 카드로 태그",
+            "sub": "은행 카드나 EZ-Link가 종이 티켓보다 편리; 종이 티켓은 없음",
+            "key": "transport"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "환승 편의 제도",
+              "name": "30일 무비자",
               "code": "",
-              "who": "비자가 필요한 국민, 자격이 되는 경우",
+              "who": "관광 목적 방문객을 포함한 약 160개국 국민",
+              "cost": "무료",
+              "stay": "30일",
+              "note": "정확한 체류 허용 기간은 입국 시 ICA 담당관이 결정"
+            },
+            {
+              "name": "90일 무비자",
+              "code": "",
+              "who": "호주, EU 회원국, 뉴질랜드, 노르웨이, 대한민국, 스위스, 영국, 미국",
+              "cost": "무료",
+              "stay": "90일",
+              "note": "정확한 체류 허용 기간은 입국 시 ICA 담당관이 결정"
+            },
+            {
+              "name": "SG 입국카드(SGAC)",
+              "code": "",
+              "who": "비자 상태와 무관하게 거의 모든 여행자",
+              "cost": "무료",
+              "stay": "",
+              "note": "공식 ICA 전자 서비스 또는 MyICA 앱을 통해 도착 3일 전 이내에만 제출; 비자가 아님"
+            },
+            {
+              "name": "비자 필요자 환승 편의",
+              "code": "",
+              "who": "비자가 필요한 국민 중 자격이 되는 경우",
               "cost": "",
               "stay": "",
-              "note": "완전한 비자 면제가 아니며 보장되지 않음. 비자가 필요한 여권 소지자에게 일반적인 도착 비자는 없음"
+              "note": "단기 환승 편의일 뿐 완전한 비자 면제가 아니며 보장되지 않음; 도착 비자는 제공되지 않음"
             }
           ],
           "warnings": [
             {
-              "title": "제3자 SGAC 웹사이트",
-              "text": "ICA는 무료 SGAC 서비스에 대해 제3자 웹사이트에 비용을 지불하지 말라고 반복적으로 경고했습니다."
+              "title": "제3자 SGAC 사이트",
+              "text": "ICA는 무료 SG 입국카드 서비스에 대해 제3자 웹사이트에 비용을 지불하지 말라고 경고했습니다."
             },
             {
-              "title": "공항 가기 전 SGAC 제출",
-              "text": "항공사는 노보딩 지침(No-Boarding Directive) 제도에 따라 탑승 전 SGAC 제출 여부를 확인할 수 있으니 공항으로 출발하기 전에 작성을 완료하세요."
+              "title": "탑승 거부 지침",
+              "text": "2026년 1월 30일부터 ICA는 SGAC 정보와 항공편 탑승자 명단을 대조하여 여행자를 선별하며, 항공사는 탑승 전 SGAC 제출 여부를 확인할 수 있습니다."
             },
             {
               "title": "엄격한 마약법",
-              "text": "싱가포르는 엄격한 마약법을 시행하므로 불법 약물을 절대 소지하지 마세요."
+              "text": "싱가포르는 엄격한 마약법을 시행하므로 불법 물질을 절대 소지하지 마세요."
             }
           ]
         },
@@ -17195,16 +17272,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "비접촉식 은행 카드 태그",
-              "text": "대부분의 방문객은 S$0.60의 일일 외국 카드 수수료를 내더라도 은행 카드나 EZ-Link 카드를 태그하는 것이 더 저렴합니다."
+              "title": "비접촉 은행 카드 태그",
+              "text": "대부분의 방문객은 S$0.60의 일일 해외 카드 수수료를 내더라도 비접촉 Visa, Mastercard 또는 Apple/Google Pay를 태그하는 것이 다른 방법보다 저렴합니다."
             },
             {
-              "title": "투어리스트 패스는 많이 이용할 때만",
-              "text": "패스 유효 기간 매일 다섯 번 이상 별도의 유료 이동을 한다면 싱가포르 투어리스트 패스가 이득입니다."
+              "title": "투어리스트 패스는 많이 이용하는 사람에게만 유리",
+              "text": "싱가포르 투어리스트 패스는 패스 유효 기간 동안 매일 5회 이상 별도의 유료 이동을 해야만 이득입니다."
             },
             {
-              "title": "EZ-Link 카드 비용",
-              "text": "EZ-Link 카드는 S$10로, 환불되지 않는 카드 비용 S$5와 이동 충전금 S$5로 구성됩니다."
+              "title": "장기 체류자는 EZ-Link",
+              "text": "충전식 EZ-Link 카드는 S$10: 환불 불가 카드 비용 S$5에 이동 충전금 S$5 추가."
             }
           ]
         },
@@ -17212,20 +17289,20 @@
           "budget": null,
           "tips": [
             {
-              "title": "약간의 현금을 소지하세요",
-              "text": "호커 센터와 소규모 상점에서는 현금이나 현지 QR코드 결제를 요구하는 경우가 많으니, 소액권으로 S$50~S$100를 준비하세요."
+              "title": "현금을 소지하세요",
+              "text": "현금이나 현지 QR 결제가 필요한 호커센터와 소규모 상점을 위해 소액권으로 S$50~S$100을 보유하세요."
             },
             {
               "title": "팁은 필요 없음",
-              "text": "팁은 현지 관습이 아니며, 많은 식당이 이미 10%의 서비스 요금과 GST를 추가합니다."
+              "text": "팁은 현지 관습이 아니며, 많은 레스토랑이 이미 10%의 서비스 요금과 GST를 추가합니다."
             },
             {
-              "title": "ATM이 공항 환전소보다 저렴",
+              "title": "공항 환전소보다 ATM이 저렴",
               "text": "여행에 적합한 카드로 ATM에서 현금을 인출하는 것이 보통 공항 환전소를 이용하는 것보다 저렴합니다."
             },
             {
               "title": "일반적인 식사 비용",
-              "text": "패스트푸드 한 끼는 약 S$7~S$10이며, 일반 레스토랑 식사는 1인당 S$20~S$40 정도입니다."
+              "text": "패스트푸드 식사는 약 S$7~S$10이고, 일반 레스토랑 식사는 1인당 S$20~S$40입니다."
             }
           ]
         },
@@ -17238,64 +17315,102 @@
             {
               "number": "999",
               "label": "경찰",
-              "note": "24시간 연중무휴, 현지 유심이 없는 휴대폰에서도 무료 통화 가능"
+              "note": "현지 유심이 없는 휴대폰을 포함해 24시간 무료 통화"
             },
             {
               "number": "995",
-              "label": "SCDF 소방 및 구급",
-              "note": "24시간 연중무휴, 무료 통화; 응급이 아닌 이송으로 판정된 경우 약 $274 비용 발생"
+              "label": "SCDF 소방 및 구급차",
+              "note": "24시간 무료 통화; 비응급 상황 평가 및 이송은 약 $274가 들 수 있음"
             },
             {
               "number": "70999",
               "label": "경찰 긴급 SMS",
-              "note": "통화가 안전하지 않을 때 이용"
+              "note": "말하기 안전하지 않은 상황을 위한 것"
             },
             {
               "number": "6262 6262",
               "label": "NurseFirst 상담 전화",
-              "note": "전문 간호사의 비긴급 의료 상담"
+              "note": "훈련된 간호사의 비응급 의료 상담"
             }
           ],
           "chips": [
-            "낮은 범죄율",
-            "방문객에게 무료 의료 혜택 없음",
-            "여행자 의료보험 가입 필요",
+            "낮은 범죄율, 체계적인 대응",
+            "방문객에게 무료가 아닌 의료 서비스",
             "마약, 쓰레기 투기, 전자담배에 대한 엄격한 법률",
-            "1777 핫라인은 2027년 1월 1일 종료"
+            "1777 핫라인은 2027년 1월 1일 종료 예정"
           ]
         }
       },
       "ja": {
         "summary": [
           {
-            "title": "通年利用可、2月~4月は比較的乾燥",
-            "sub": "北東モンスーンにより11月~1月が最も雨が多い",
+            "title": "ビザ免除＋SG入国カード",
+            "sub": "30日または90日間ビザ免除；到着前に無料のSGAC提出が必須",
+            "key": "entry"
+          },
+          {
+            "title": "キャッシュレス社会だが現金も携帯",
+            "sub": "ホーカーセンターや小さな店のためにS$50〜S$100を用意",
+            "key": "money"
+          },
+          {
+            "title": "通年快適、2月〜4月は特に乾燥",
+            "sub": "11月〜1月の北東モンスーンが最も雨の多い時期",
             "key": "season"
+          },
+          {
+            "title": "非接触型カードでタッチ",
+            "sub": "銀行カードやEZ-Linkが紙の切符より便利；紙の切符は存在しない",
+            "key": "transport"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "トランジット制度",
+              "name": "30日間ビザ免除",
               "code": "",
-              "who": "ビザが必要な国籍の人(該当する場合)",
+              "who": "観光目的の訪問者を含む約160か国の国民",
+              "cost": "無料",
+              "stay": "30日間",
+              "note": "正確な滞在許可期間は入国審査官（ICA）が国境で決定"
+            },
+            {
+              "name": "90日間ビザ免除",
+              "code": "",
+              "who": "オーストラリア、EU加盟国、ニュージーランド、ノルウェー、韓国、スイス、英国、米国",
+              "cost": "無料",
+              "stay": "90日間",
+              "note": "正確な滞在許可期間は入国審査官（ICA）が国境で決定"
+            },
+            {
+              "name": "SG入国カード（SGAC）",
+              "code": "",
+              "who": "ビザの有無にかかわらずほぼすべての旅行者",
+              "cost": "無料",
+              "stay": "",
+              "note": "公式ICA eサービスまたはMyICAアプリのみで到着3日前以内に提出；ビザではない"
+            },
+            {
+              "name": "ビザ要件のトランジット便宜",
+              "code": "",
+              "who": "ビザが必要な国籍者で該当する場合",
               "cost": "",
               "stay": "",
-              "note": "完全なビザ免除ではなく保証もされません。ビザが必要なパスポート保持者への一般的な到着ビザはありません"
+              "note": "短時間のトランジット便宜のみで完全なビザ免除ではなく、保証もされない；到着時ビザの発行はなし"
             }
           ],
           "warnings": [
             {
-              "title": "第三者のSGACウェブサイト",
-              "text": "ICAは無料のSGACサービスについて第三者のウェブサイトに料金を支払わないよう繰り返し警告しています。"
+              "title": "第三者のSGACサイト",
+              "text": "ICAは無料のSG入国カードサービスに対して第三者のウェブサイトに料金を支払わないよう警告しています。"
             },
             {
-              "title": "空港へ行く前にSGACを提出",
-              "text": "航空会社はNo-Boarding Directive制度のもと搭乗前にSGACの提出を確認する場合があるため、空港へ向かう前に手続きを完了してください。"
+              "title": "搭乗拒否指令",
+              "text": "2026年1月30日以降、ICAはSGACの情報とフライトマニフェストを照合して旅行者を審査し、航空会社は搭乗前にSGAC提出を確認する場合があります。"
             },
             {
               "title": "厳格な薬物法",
-              "text": "シンガポールは厳格な薬物法を施行しているため、違法薬物は絶対に所持しないでください。"
+              "text": "シンガポールは厳格な薬物法を施行しているため、違法薬物は絶対に携帯しないでください。"
             }
           ]
         },
@@ -17303,16 +17418,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "非接触型銀行カードをタップ",
-              "text": "ほとんどの旅行者は、1日あたりS$0.60の海外カード手数料がかかっても、銀行カードやEZ-Linkカードをタップした方が安く済みます。"
+              "title": "非接触型銀行カードでタッチ",
+              "text": "外国カード利用の1日S$0.60の手数料がかかっても、非接触型のVisa、Mastercard、Apple/Google Payでタッチする方が他の方法より安く済む場合がほとんどです。"
             },
             {
-              "title": "ツーリストパスは利用頻度が高い場合のみお得",
-              "text": "シンガポール・ツーリストパスは、パス有効期間中毎日5回以上の個別の課金移動をする場合にのみ元が取れます。"
+              "title": "ツーリストパスは利用頻度が高い人向け",
+              "text": "シンガポール・ツーリストパスで元を取るには、パス有効期間中、毎日5回以上の個別課金の移動が必要です。"
             },
             {
-              "title": "EZ-Linkカードの費用",
-              "text": "EZ-Linkカードの費用はS$10で、返金不可のカード代S$5と利用額S$5から成ります。"
+              "title": "長期滞在にはEZ-Link",
+              "text": "チャージ式EZ-Linkカードは S$10：返金不可のカード代S$5にチャージ額S$5を加えたもの。"
             }
           ]
         },
@@ -17320,20 +17435,20 @@
           "budget": null,
           "tips": [
             {
-              "title": "現金を少し持っておく",
-              "text": "ホーカーセンターや小さな店では現金や現地のQRコード決済が必要な場合が多いので、小額紙幣でS$50~S$100を用意しましょう。"
+              "title": "現金を持ち歩く",
+              "text": "現金や現地のQR決済が必要なホーカーセンターや小さな店のために、小額紙幣でS$50〜S$100を用意しておきましょう。"
             },
             {
               "title": "チップは不要",
               "text": "チップは現地の習慣ではなく、多くのレストランではすでに10%のサービス料とGSTが加算されています。"
             },
             {
-              "title": "ATMは空港の両替所より割安",
-              "text": "旅行に適したカードでATMから現金を引き出す方が、通常は空港の両替カウンターを利用するより安く済みます。"
+              "title": "空港の両替所よりATMが安い",
+              "text": "旅行に適したカードでATMから現金を引き出す方が、空港の両替所を利用するより通常は安くなります。"
             },
             {
               "title": "一般的な食事代",
-              "text": "ファストフードの食事はおよそS$7~S$10で、一般的なレストランでの食事は1人あたりS$20~S$40程度です。"
+              "text": "ファストフードの食事はおよそS$7〜S$10、一般的なレストランでの食事は1人あたりS$20〜S$40です。"
             }
           ]
         },
@@ -17346,64 +17461,102 @@
             {
               "number": "999",
               "label": "警察",
-              "note": "24時間年中無休、現地SIMなしの携帯電話からも無料で通話可能"
+              "note": "現地SIMのない携帯電話も含め24時間無料で通話可能"
             },
             {
               "number": "995",
               "label": "SCDF 消防・救急",
-              "note": "24時間年中無休、無料通話。緊急性なしと判断された搬送は約$274の費用がかかります"
+              "note": "24時間無料で通話可能；緊急性が低いと判断され搬送された場合、約$274かかることがある"
             },
             {
               "number": "70999",
               "label": "警察緊急SMS",
-              "note": "通話が安全でない場合に利用"
+              "note": "話すのが危険な場合に使用"
             },
             {
               "number": "6262 6262",
-              "label": "NurseFirstヘルプライン",
-              "note": "訓練を受けた看護師による緊急性のない医療相談"
+              "label": "NurseFirstホットライン",
+              "note": "訓練を受けた看護師による緊急性の低い医療相談"
             }
           ],
           "chips": [
-            "犯罪率が低い",
-            "旅行者向けの無料医療はなし",
-            "旅行医療保険に加入すること",
+            "犯罪率が低く、対応が整備されている",
+            "訪問者には医療が無料ではない",
             "薬物、ポイ捨て、電子タバコに関する厳格な法律",
-            "1777ホットラインは2027年1月1日終了"
+            "1777ホットラインは2027年1月1日に廃止予定"
           ]
         }
       },
       "es": {
         "summary": [
           {
+            "title": "Exención de visado + SG Arrival Card",
+            "sub": "30 o 90 días sin visado; la SGAC gratuita es obligatoria antes de llegar",
+            "key": "entry"
+          },
+          {
+            "title": "Sin efectivo, pero lleva dinero en efectivo",
+            "sub": "Guarda S$50–S$100 para los hawker centres y tiendas pequeñas",
+            "key": "money"
+          },
+          {
             "title": "Todo el año, más seco de feb a abr",
-            "sub": "Más lluvioso de nov a ene por el monzón del noreste",
+            "sub": "El monzón del noreste trae el clima más lluvioso de nov a ene",
             "key": "season"
+          },
+          {
+            "title": "Toca con tarjeta sin contacto",
+            "sub": "Una tarjeta bancaria o EZ-Link es mejor que el papel; no existen billetes de papel",
+            "key": "transport"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "Facilidad de tránsito",
+              "name": "30 días sin visado",
               "code": "",
-              "who": "Nacionales que requieren visado, si son elegibles",
+              "who": "Unas 160 nacionalidades, incluidos muchos visitantes turísticos",
+              "cost": "Gratis",
+              "stay": "30 días",
+              "note": "El oficial de la ICA determina la duración exacta de estancia permitida en la frontera"
+            },
+            {
+              "name": "90 días sin visado",
+              "code": "",
+              "who": "Australia, estados de la UE, Nueva Zelanda, Noruega, Corea del Sur, Suiza, Reino Unido, EE. UU.",
+              "cost": "Gratis",
+              "stay": "90 días",
+              "note": "El oficial de la ICA determina la duración exacta de estancia permitida en la frontera"
+            },
+            {
+              "name": "SG Arrival Card (SGAC)",
+              "code": "",
+              "who": "Casi todos los viajeros, independientemente de su estatus de visado",
+              "cost": "Gratis",
+              "stay": "",
+              "note": "Envíala dentro de los 3 días previos a la llegada solo a través del e-Service oficial de la ICA o la app MyICA; no es un visado"
+            },
+            {
+              "name": "Facilidad de tránsito para quienes requieren visado",
+              "code": "",
+              "who": "Nacionales que requieren visado, si cumplen los requisitos",
               "cost": "",
               "stay": "",
-              "note": "No es una exención total de visado ni está garantizada; no hay visado a la llegada general para pasaportes que requieren visado"
+              "note": "Solo una facilidad de tránsito corto, no una exención total de visado y no está garantizada; no se ofrece visado a la llegada"
             }
           ],
           "warnings": [
             {
-              "title": "Sitios web de terceros para SGAC",
-              "text": "La ICA ha advertido repetidamente contra pagar a cualquier sitio web de terceros por el servicio gratuito SGAC."
+              "title": "Sitios web de terceros para la SGAC",
+              "text": "La ICA ha advertido contra pagar a cualquier sitio web de terceros por el servicio gratuito de la SG Arrival Card."
             },
             {
-              "title": "Envía el SGAC antes de ir al aeropuerto",
-              "text": "Las aerolíneas pueden verificar tu envío del SGAC antes de embarcar según el esquema No-Boarding Directive, así que complétalo antes de salir hacia el aeropuerto."
+              "title": "Directiva de no embarque",
+              "text": "Desde el 30 de enero de 2026, la ICA examina a los viajeros usando los datos de la SGAC y el manifiesto de vuelo, y las aerolíneas pueden verificar el envío de la SGAC antes de embarcar."
             },
             {
-              "title": "Leyes estrictas sobre drogas",
-              "text": "Singapur aplica leyes estrictas sobre drogas, así que nunca lleves sustancias ilegales."
+              "title": "Leyes estrictas contra las drogas",
+              "text": "Singapur aplica leyes estrictas contra las drogas, así que nunca lleves sustancias ilegales."
             }
           ]
         },
@@ -17411,16 +17564,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "Usa una tarjeta bancaria sin contacto",
-              "text": "La mayoría de los visitantes pagan menos usando una tarjeta bancaria o una tarjeta EZ-Link, incluso después de la tarifa diaria de S$0.60 por tarjeta extranjera."
+              "title": "Toca con una tarjeta bancaria sin contacto",
+              "text": "La mayoría de los visitantes pagan menos tocando con una Visa, Mastercard o Apple/Google Pay sin contacto que con otras opciones, incluso con la tarifa diaria de S$0.60 por tarjeta extranjera."
             },
             {
-              "title": "Tourist Pass solo para uso intensivo",
+              "title": "El Tourist Pass solo conviene a grandes usuarios",
               "text": "Solo sales ganando con el Singapore Tourist Pass si haces cinco o más viajes de pago separados al día, todos los días del pase."
             },
             {
-              "title": "Costo de la tarjeta EZ-Link",
-              "text": "Una tarjeta EZ-Link cuesta S$10: S$5 de costo de tarjeta no reembolsable más S$5 de valor de viaje."
+              "title": "EZ-Link para estancias más largas",
+              "text": "La tarjeta recargable EZ-Link cuesta S$10: S$5 de coste de tarjeta no reembolsable más S$5 de saldo de viaje."
             }
           ]
         },
@@ -17429,19 +17582,19 @@
           "tips": [
             {
               "title": "Lleva algo de efectivo",
-              "text": "Los hawker centres y las tiendas pequeñas a menudo requieren efectivo o pagos con código QR local; lleva entre S$50 y S$100 en billetes pequeños."
+              "text": "Guarda entre S$50 y S$100 en billetes pequeños para los hawker centres y tiendas pequeñas que requieren efectivo o pagos QR locales."
             },
             {
-              "title": "No se espera propina",
+              "title": "No es necesario dar propina",
               "text": "Dar propina no forma parte de la etiqueta local, y muchos restaurantes ya añaden un cargo por servicio del 10% más el GST."
             },
             {
-              "title": "Los cajeros son más baratos que los mostradores del aeropuerto",
-              "text": "Retirar efectivo de un cajero automático con una tarjeta apta para viajes suele ser más barato que usar los mostradores de cambio del aeropuerto."
+              "title": "El cajero es más barato que los mostradores del aeropuerto",
+              "text": "Retirar efectivo de un cajero automático con una tarjeta apta para viajar suele ser más barato que usar los mostradores de cambio del aeropuerto."
             },
             {
               "title": "Costos típicos de comida",
-              "text": "Una comida rápida cuesta entre S$7 y S$10, y una comida promedio en restaurante cuesta entre S$20 y S$40 por persona."
+              "text": "Una comida de comida rápida cuesta aproximadamente entre S$7 y S$10, y una comida en un restaurante promedio cuesta entre S$20 y S$40 por persona."
             }
           ]
         },
@@ -17454,12 +17607,12 @@
             {
               "number": "999",
               "label": "Policía",
-              "note": "24/7, llamada gratuita, incluso desde teléfonos móviles sin SIM local"
+              "note": "Llamada gratuita las 24 horas, incluso desde móviles sin SIM local"
             },
             {
               "number": "995",
-              "label": "Bomberos y ambulancia SCDF",
-              "note": "24/7, llamada gratuita; los traslados no urgentes evaluados cuestan alrededor de $274"
+              "label": "Bomberos y ambulancia (SCDF)",
+              "note": "Llamada gratuita las 24 horas; los casos no urgentes evaluados y trasladados pueden costar alrededor de $274"
             },
             {
               "number": "70999",
@@ -17469,49 +17622,87 @@
             {
               "number": "6262 6262",
               "label": "Línea de ayuda NurseFirst",
-              "note": "Consejo médico no urgente de enfermeras capacitadas"
+              "note": "Asesoramiento médico no urgente de enfermeras capacitadas"
             }
           ],
           "chips": [
-            "Baja tasa de criminalidad",
-            "Sin atención médica gratuita para visitantes",
-            "Contrata un seguro médico de viaje",
+            "Baja criminalidad, respuesta bien organizada",
+            "La atención médica no es gratuita para los visitantes",
             "Leyes estrictas sobre drogas, basura y vapeo",
-            "La línea 1777 termina el 1 de enero de 2027"
+            "La línea 1777 se retira el 1 de enero de 2027"
           ]
         }
       },
       "zh": {
         "summary": [
           {
-            "title": "全年皆宜,2月至4月较干燥",
-            "sub": "受东北季风影响,11月至1月雨量最多",
+            "title": "免签证 + SG入境卡",
+            "sub": "30天或90天免签证；抵达前必须提交免费的SGAC",
+            "key": "entry"
+          },
+          {
+            "title": "无现金社会，但仍需带现金",
+            "sub": "为小贩中心和小商店准备S$50–S$100现金",
+            "key": "money"
+          },
+          {
+            "title": "全年皆宜，2月至4月更干燥",
+            "sub": "11月至1月的东北季风带来最多雨水",
             "key": "season"
+          },
+          {
+            "title": "刷非接触式卡",
+            "sub": "银行卡或EZ-Link比纸质车票更方便；不存在纸质车票",
+            "key": "transport"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "过境便利安排",
+              "name": "30天免签证",
               "code": "",
-              "who": "需要签证的国民,如符合资格",
+              "who": "约160个国籍，包括许多旅游访客",
+              "cost": "免费",
+              "stay": "30天",
+              "note": "确切的允许停留时间由ICA官员在边境决定"
+            },
+            {
+              "name": "90天免签证",
+              "code": "",
+              "who": "澳大利亚、欧盟各国、新西兰、挪威、韩国、瑞士、英国、美国",
+              "cost": "免费",
+              "stay": "90天",
+              "note": "确切的允许停留时间由ICA官员在边境决定"
+            },
+            {
+              "name": "SG入境卡（SGAC）",
+              "code": "",
+              "who": "几乎所有旅客，无论签证状态如何",
+              "cost": "免费",
+              "stay": "",
+              "note": "仅通过官方ICA电子服务或MyICA应用在抵达前3天内提交；不是签证"
+            },
+            {
+              "name": "需要签证者的过境便利",
+              "code": "",
+              "who": "需要签证的国民，如符合条件",
               "cost": "",
               "stay": "",
-              "note": "并非完全免签,也不保证获批;需要签证的护照持有人没有通用的落地签"
+              "note": "仅为短期过境便利，不是完全的签证豁免，也不保证获批；不提供落地签证"
             }
           ],
           "warnings": [
             {
               "title": "第三方SGAC网站",
-              "text": "ICA已多次警告,不要向任何第三方网站支付费用以办理免费的SGAC服务。"
+              "text": "ICA已警告不要为免费的SG入境卡服务向任何第三方网站付费。"
             },
             {
-              "title": "出发前往机场前提交SGAC",
-              "text": "根据禁止登机指令(No-Boarding Directive)制度,航空公司可能会在登机前核实你的SGAC提交情况,因此请在前往机场前完成填写。"
+              "title": "禁止登机指令",
+              "text": "自2026年1月30日起，ICA将使用SGAC信息与航班舱单进行核对以筛查旅客，航空公司可能会在登机前核实SGAC提交情况。"
             },
             {
               "title": "严格的毒品法律",
-              "text": "新加坡严格执行毒品法律,切勿携带任何违禁物品。"
+              "text": "新加坡执行严格的毒品法律，切勿携带任何违禁物品。"
             }
           ]
         },
@@ -17520,15 +17711,15 @@
           "tips": [
             {
               "title": "刷非接触式银行卡",
-              "text": "即使需支付每日S$0.60的外卡手续费,大多数游客刷银行卡或EZ-Link卡仍然更划算。"
+              "text": "即使每天收取S$0.60的外国卡费用，大多数游客使用非接触式Visa、Mastercard或Apple/Google Pay支付的费用仍比其他方式更低。"
             },
             {
-              "title": "仅在高频使用时才选择旅游通票",
-              "text": "只有在通票有效期内每天搭乘五次或以上的单独收费行程时,新加坡旅游通票才划算。"
+              "title": "旅游卡仅适合高频出行者",
+              "text": "只有在通行证有效期内每天进行五次或以上独立计费出行，使用新加坡旅游卡才划算。"
             },
             {
-              "title": "EZ-Link卡费用",
-              "text": "EZ-Link卡费用为S$10:其中S$5为不可退还的卡费,另外S$5为充值金额。"
+              "title": "长期停留可选EZ-Link",
+              "text": "可充值的EZ-Link卡售价S$10：其中S$5为不可退还的卡费，另外S$5为可用乘车金额。"
             }
           ]
         },
@@ -17536,20 +17727,20 @@
           "budget": null,
           "tips": [
             {
-              "title": "随身携带一些现金",
-              "text": "小贩中心和小商店通常需要现金或本地二维码支付;建议携带S$50到S$100的小面额现金。"
+              "title": "携带一些现金",
+              "text": "为需要现金或本地二维码支付的小贩中心和小商店准备S$50到S$100的小面额现金。"
             },
             {
-              "title": "无需支付小费",
-              "text": "小费并非当地习俗,许多餐厅已经加收10%的服务费和消费税(GST)。"
+              "title": "无需小费",
+              "text": "小费不是当地习俗的一部分，而且许多餐厅已经加收10%的服务费和消费税（GST）。"
             },
             {
-              "title": "ATM取款比机场柜台更划算",
-              "text": "使用适合旅行的银行卡在ATM取现,通常比在机场兑换柜台更便宜。"
+              "title": "ATM比机场柜台更便宜",
+              "text": "使用适合旅行的银行卡从ATM取现通常比在机场兑换柜台更划算。"
             },
             {
-              "title": "常见餐费",
-              "text": "快餐一餐约为S$7至S$10,普通餐厅用餐每人约为S$20至S$40。"
+              "title": "典型餐饮费用",
+              "text": "一顿快餐大约S$7到S$10，普通餐厅用餐每人约S$20到S$40。"
             }
           ]
         },
@@ -17562,12 +17753,12 @@
             {
               "number": "999",
               "label": "警察",
-              "note": "全天候24小时,免费拨打,即使使用没有本地SIM卡的手机也可拨打"
+              "note": "24小时免费拨打，包括没有本地SIM卡的手机"
             },
             {
               "number": "995",
               "label": "SCDF 消防与救护车",
-              "note": "全天候24小时,免费拨打;经评估为非紧急的转运费用约为$274"
+              "note": "24小时免费拨打；经评估和运送的非紧急病例可能收费约$274"
             },
             {
               "number": "70999",
@@ -17576,16 +17767,15 @@
             },
             {
               "number": "6262 6262",
-              "label": "NurseFirst 护理热线",
+              "label": "NurseFirst 热线",
               "note": "由专业护士提供的非紧急医疗建议"
             }
           ],
           "chips": [
-            "犯罪率低",
-            "游客无免费医疗",
-            "请购买旅行医疗保险",
+            "犯罪率低，应对体系完善",
+            "医疗对游客不免费",
             "对毒品、乱扔垃圾、电子烟有严格法律",
-            "1777热线将于2027年1月1日终止"
+            "1777热线将于2027年1月1日停用"
           ]
         }
       }
@@ -17595,35 +17785,61 @@
       "en": {
         "summary": [
           {
+            "key": "entry",
+            "title": "K-ETA exempt till 2026",
+            "sub": "e-Arrival Card still required within 3 days of arrival"
+          },
+          {
+            "key": "money",
+            "title": "Card-friendly, carry won",
+            "sub": "Carry roughly ₩100,000-₩200,000 cash as backup"
+          },
+          {
             "key": "season",
             "title": "Spring or autumn best",
-            "sub": "Mid-April to May and late September to November are mildest"
+            "sub": "Mid-April to May and late September to November"
           },
           {
             "key": "transport",
             "title": "Get a T-money card",
-            "sub": "Works on subways, buses, most taxis, and convenience stores"
+            "sub": "Works on subways, buses, most taxis, convenience stores"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "e-Arrival Card",
+              "name": "Visa-waiver with K-ETA exemption",
               "code": "",
-              "who": "Every foreign traveller, including K-ETA-exempt nationalities, without valid K-ETA",
+              "who": "Nationals of 67 countries/territories, incl. GCC states, Canada, during exemption window",
               "cost": "Free",
+              "stay": "30 to 90 days",
+              "note": "Must still file free e-Arrival Card within 3 days of arrival; exemption ends Dec 31, 2026"
+            },
+            {
+              "name": "K-ETA",
+              "code": "",
+              "who": "Exempt nationals who want to skip the e-Arrival Card step each trip",
+              "cost": "Non-refundable, ~₩10,000",
               "stay": "",
-              "note": ""
+              "note": "Approval exempts you from completing an arrival card upon entry"
+            },
+            {
+              "name": "Standard 90-day waiver",
+              "code": "",
+              "who": "US, Canada, EU, UK, and Australia nationals",
+              "cost": "",
+              "stay": "90 days standard",
+              "note": "Stay length depends on nationality and reciprocal agreements"
             }
           ],
           "warnings": [
             {
-              "title": "K-ETA exemption not permanent",
-              "text": "As of October 11, 2026, no extension beyond December 31, 2026 had been announced, so the requirement could return January 1, 2027."
+              "title": "Exemption count confusion",
+              "text": "Some blog posts claim only 22 or 24 countries are exempt, but these cover only a partial list; use the official K-ETA portal."
             },
             {
-              "title": "Don't trust secondhand lists",
-              "text": "Some blog posts claim only 22 or 24 countries are exempt; treat the official K-ETA portal as the final word."
+              "title": "Exemption may end 2027",
+              "text": "As of October 11, 2026, no extension had been announced, so the K-ETA requirement could return January 1, 2027 for currently exempt nationals."
             }
           ]
         },
@@ -17632,15 +17848,15 @@
           "tips": [
             {
               "title": "Foreign cards work at kiosks, not gates",
-              "text": "Since March 17, 2026, 440 new machines on Lines 1-8 sell tickets and passes to international card holders (about 3.7% fee), but you still need T-money or a tourist pass to ride through the gate."
+              "text": "Since March 17, 2026, 440 new machines on Lines 1-8 sell tickets and passes to Visa/Mastercard holders (about 3.7% fee), but you still need T-money or a tourist pass to ride."
             },
             {
               "title": "Climate Card tourist pass",
-              "text": "Physical card is 3,000 won; passes run from 1 day (5,000 won) to 7 days (20,000 won) for unlimited Seoul subway and bus rides."
+              "text": "Physical card is 3,000 won; passes run from 1 day (5,000 won) to 7 days (20,000 won) for unlimited Seoul subway/bus rides."
             },
             {
-              "title": "High-speed rail merger",
-              "text": "On 1 September 2026 SRT merged into KTX, and the Seoul-Busan fare dropped from 59,800 won to 54,400 won."
+              "title": "T-money is the fallback",
+              "text": "A physical T-money card remains the simplest fallback everywhere, especially in smaller cities where reload machines are often cash-only."
             }
           ]
         },
@@ -17648,20 +17864,20 @@
           "budget": null,
           "tips": [
             {
+              "title": "Carry cash as backup",
+              "text": "Carry roughly ₩100,000-₩200,000 in cash as backup, keep at least two cards, and have a working transit payment method."
+            },
+            {
               "title": "Cards widely accepted",
               "text": "Hotels, malls, convenience stores, cafés, airports, and train stations usually take cards without trouble."
             },
             {
-              "title": "Cash still needed",
-              "text": "Traditional markets, street food stalls, small local restaurants, and transit card top-ups often need cash."
-            },
-            {
-              "title": "Use the right ATMs",
-              "text": "Look for machines marked Global ATM, International ATM, or showing Visa, Mastercard, Plus, Cirrus, JCB, or UnionPay logos."
+              "title": "Cash still needed sometimes",
+              "text": "Cash still matters at traditional markets, street food stalls, small local restaurants, and for transit card top-ups."
             },
             {
               "title": "Mobile wallets unreliable",
-              "text": "Apple Pay and similar wallets still have patchy acceptance for visiting tourists."
+              "text": "Mobile wallets like Apple Pay still have patchy acceptance for visiting tourists, so don't rely on them exclusively."
             }
           ]
         },
@@ -17675,8 +17891,18 @@
           ],
           "rows": [
             {
+              "label": "Spring",
+              "sub": "Cherry blossoms",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
               "label": "Autumn",
-              "sub": "Late September to November, fiery foliage, fewer crowds than spring",
+              "sub": "Fall foliage, fewer crowds than spring",
               "best": [
                 9,
                 10,
@@ -17702,17 +17928,18 @@
             {
               "number": "1330",
               "label": "Korea Travel Hotline",
-              "note": "Free 24-hour line in Korean, English, Japanese, Chinese, run by Korea Tourism Organization"
+              "note": "Free, 24-hour line in Korean, English, Japanese, Chinese, run by Korea Tourism Organization"
             },
             {
               "number": "1339",
               "label": "KDCA medical information line",
-              "note": "Disease-consultation line, not a dispatch line; call 119 for actual emergencies"
+              "note": "Disease-consultation line, not a dispatch line; call 119 for actual emergency"
             }
           ],
           "chips": [
-            "Save 112, 119, 1330 before landing",
-            "Language barrier is main risk",
+            "Low violent crime",
+            "Excellent medical infrastructure",
+            "Main risk is language barrier",
             "All emergency numbers are free"
           ]
         }
@@ -17720,12 +17947,22 @@
       "ko": {
         "summary": [
           {
-            "title": "봄이나 가을이 최적",
-            "sub": "4월 중순부터 5월, 9월 말부터 11월이 가장 온화함",
+            "title": "2026년까지 K-ETA 면제",
+            "sub": "입국 후 3일 이내 e-Arrival Card는 여전히 필수",
+            "key": "entry"
+          },
+          {
+            "title": "카드 친화적, 원화도 지참",
+            "sub": "예비용으로 현금 약 ₩100,000-₩200,000 지참",
+            "key": "money"
+          },
+          {
+            "title": "봄 또는 가을이 최적",
+            "sub": "4월 중순~5월, 9월 말~11월",
             "key": "season"
           },
           {
-            "title": "T-money 카드를 준비하세요",
+            "title": "T-money 카드 구입",
             "sub": "지하철, 버스, 대부분의 택시, 편의점에서 사용 가능",
             "key": "transport"
           }
@@ -17733,22 +17970,38 @@
         "visa": {
           "cards": [
             {
-              "name": "사전입국신고서(e-Arrival Card)",
+              "name": "K-ETA 면제 무비자 입국",
               "code": "",
-              "who": "유효한 K-ETA가 없는 모든 외국인 여행자 (K-ETA 면제 국적자 포함)",
+              "who": "GCC 국가, 캐나다 등 67개국/지역 국민, 면제 기간 중",
               "cost": "무료",
+              "stay": "30~90일",
+              "note": "입국 후 3일 이내 무료 e-Arrival Card 제출 필수; 면제는 2026년 12월 31일 종료"
+            },
+            {
+              "name": "K-ETA",
+              "code": "",
+              "who": "매 여행마다 e-Arrival Card 작성을 생략하고 싶은 면제 대상 국민",
+              "cost": "환불 불가, 약 ₩10,000",
               "stay": "",
-              "note": ""
+              "note": "승인 시 입국 시 도착 카드 작성 면제"
+            },
+            {
+              "name": "표준 90일 무비자",
+              "code": "",
+              "who": "미국, 캐나다, EU, 영국, 호주 국민",
+              "cost": "",
+              "stay": "표준 90일",
+              "note": "체류 기간은 국적 및 상호 협정에 따라 다름"
             }
           ],
           "warnings": [
             {
-              "title": "K-ETA 면제는 영구적이지 않음",
-              "text": "2026년 10월 11일 기준, 2026년 12월 31일 이후 연장 발표가 없었으므로 2027년 1월 1일부터 요건이 다시 적용될 수 있습니다."
+              "title": "면제 국가 수 혼동",
+              "text": "일부 블로그는 22개국 또는 24개국만 면제 대상이라고 주장하지만 이는 일부 목록만 다룬 것; 공식 K-ETA 포털을 확인하세요."
             },
             {
-              "title": "출처 불분명한 목록을 믿지 마세요",
-              "text": "일부 블로그 글은 22개국 또는 24개국만 면제된다고 주장하지만, 공식 K-ETA 포털을 최종 기준으로 삼으세요."
+              "title": "면제가 2027년 종료될 수 있음",
+              "text": "2026년 10월 11일 기준 연장 발표가 없어, 현재 면제 대상 국민에게 2027년 1월 1일부터 K-ETA 의무가 재도입될 수 있습니다."
             }
           ]
         },
@@ -17756,16 +18009,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "외국 카드는 키오스크에서만 가능, 개찰구는 불가",
-              "text": "2026년 3월 17일부터 1~8호선에 설치된 440대의 신형 기기에서 외국 카드 소지자에게 승차권과 패스를 판매하지만(약 3.7% 수수료), 개찰구를 통과하려면 여전히 T-money나 관광객용 패스가 필요합니다."
+              "title": "외국 카드는 키오스크에서만, 개찰구는 불가",
+              "text": "2026년 3월 17일부터 1~8호선의 신규 키오스크 440대에서 Visa/Mastercard로 승차권과 패스 구매 가능(수수료 약 3.7%)하지만, 탑승에는 여전히 T-money나 관광객용 패스가 필요합니다."
             },
             {
               "title": "기후동행카드 관광객용 패스",
-              "text": "실물 카드는 3,000원이며, 패스는 1일권(5,000원)부터 7일권(20,000원)까지 있어 서울 지하철과 버스를 무제한 이용할 수 있습니다."
+              "text": "실물 카드는 3,000원이며, 패스는 1일권(5,000원)부터 7일권(20,000원)까지 서울 지하철/버스 무제한 이용 가능합니다."
             },
             {
-              "title": "고속철도 통합",
-              "text": "2026년 9월 1일 SRT가 KTX로 통합되면서 서울-부산 요금이 59,800원에서 54,400원으로 인하되었습니다."
+              "title": "T-money가 최선의 대안",
+              "text": "실물 T-money 카드는 어디서나 가장 간단한 대안이며, 충전기가 현금만 받는 경우가 많은 소도시에서 특히 유용합니다."
             }
           ]
         },
@@ -17773,28 +18026,38 @@
           "budget": null,
           "tips": [
             {
-              "title": "카드 결제가 널리 통용됨",
-              "text": "호텔, 쇼핑몰, 편의점, 카페, 공항, 기차역에서는 대체로 카드 결제가 문제없이 가능합니다."
+              "title": "예비용 현금 지참",
+              "text": "예비용으로 현금 약 ₩100,000-₩200,000을 지참하고, 카드는 최소 두 장을 소지하며, 작동하는 교통카드 결제 수단을 준비하세요."
             },
             {
-              "title": "현금은 여전히 필요",
-              "text": "전통시장, 길거리 음식점, 소규모 식당, 교통카드 충전 시에는 현금이 필요한 경우가 많습니다."
+              "title": "카드 결제 널리 통용",
+              "text": "호텔, 쇼핑몰, 편의점, 카페, 공항, 기차역에서는 대부분 카드 결제에 문제가 없습니다."
             },
             {
-              "title": "올바른 ATM 이용하기",
-              "text": "Global ATM, International ATM 표시가 있거나 Visa, Mastercard, Plus, Cirrus, JCB, UnionPay 로고가 있는 기기를 찾으세요."
+              "title": "현금이 여전히 필요한 경우도",
+              "text": "전통시장, 길거리 음식, 작은 현지 식당, 교통카드 충전 시에는 현금이 여전히 중요합니다."
             },
             {
-              "title": "모바일 결제는 불안정",
-              "text": "Apple Pay 등 모바일 결제는 외국인 관광객에게 여전히 수용률이 들쭉날쭉합니다."
+              "title": "모바일 지갑은 신뢰도 낮음",
+              "text": "Apple Pay 같은 모바일 지갑은 관광객에게 수용도가 일정하지 않으니 전적으로 의존하지 마세요."
             }
           ]
         },
         "season": {
           "rows": [
             {
+              "label": "봄",
+              "sub": "벚꽃",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
               "label": "가을",
-              "sub": "9월 말부터 11월, 화려한 단풍과 봄보다 적은 인파",
+              "sub": "단풍, 봄보다 인파 적음",
               "best": [
                 9,
                 10,
@@ -17817,40 +18080,51 @@
             {
               "number": "112",
               "label": "경찰",
-              "note": "즉각 대응; 112로 문자 전송 가능; 영어 지원 가능"
+              "note": "즉각 대응; 112로 문자 가능; 영어 지원 제공"
             },
             {
               "number": "119",
               "label": "소방 및 구급",
-              "note": "모든 의료 응급상황, 화재, 구조 상황 시 전화"
+              "note": "모든 의료 응급상황, 화재, 구조 상황 시 신고"
             },
             {
               "number": "1330",
               "label": "한국 여행 안내 전화",
-              "note": "한국어, 영어, 일본어, 중국어로 운영되는 무료 24시간 전화, 한국관광공사 운영"
+              "note": "한국관광공사 운영, 한국어·영어·일본어·중국어 무료 24시간 상담"
             },
             {
               "number": "1339",
-              "label": "질병관리청 의료정보 전화",
-              "note": "질병 상담 전화이며 출동 전화는 아님; 실제 응급상황은 119로 연락"
+              "label": "질병관리청 의료 정보 안내",
+              "note": "질병 상담 전용 번호이며 출동 번호 아님; 실제 응급 시 119로 신고"
             }
           ],
           "chips": [
-            "입국 전 112, 119, 1330 저장해두기",
-            "언어 장벽이 주요 위험 요소",
-            "모든 응급 전화는 무료"
+            "낮은 강력범죄율",
+            "우수한 의료 인프라",
+            "주요 위험 요소는 언어 장벽",
+            "모든 긴급 전화는 무료"
           ]
         }
       },
       "ja": {
         "summary": [
           {
-            "title": "春か秋がベストシーズン",
-            "sub": "4月中旬から5月、9月下旬から11月が最も穏やか",
+            "title": "2026年までK-ETA免除",
+            "sub": "入国後3日以内のe-Arrival Cardは引き続き必須",
+            "key": "entry"
+          },
+          {
+            "title": "カード利用可、ウォンも携帯を",
+            "sub": "予備として現金約₩100,000-₩200,000を携帯",
+            "key": "money"
+          },
+          {
+            "title": "春か秋がベスト",
+            "sub": "4月中旬~5月、9月下旬~11月",
             "key": "season"
           },
           {
-            "title": "T-moneyカードを入手しよう",
+            "title": "T-moneyカードを入手",
             "sub": "地下鉄、バス、ほとんどのタクシー、コンビニで利用可能",
             "key": "transport"
           }
@@ -17858,22 +18132,38 @@
         "visa": {
           "cards": [
             {
-              "name": "電子渡航申告書（e-Arrival Card）",
+              "name": "K-ETA免除のビザなし入国",
               "code": "",
-              "who": "有効なK-ETAを持たないすべての外国人旅行者（K-ETA免除国籍者を含む）",
+              "who": "GCC諸国、カナダなど67カ国・地域の国民、免除期間中",
               "cost": "無料",
+              "stay": "30~90日",
+              "note": "入国後3日以内に無料のe-Arrival Card提出が必須；免除は2026年12月31日に終了"
+            },
+            {
+              "name": "K-ETA",
+              "code": "",
+              "who": "毎回のe-Arrival Card手続きを省略したい免除対象国民",
+              "cost": "返金不可、約₩10,000",
               "stay": "",
-              "note": ""
+              "note": "承認されると入国時の到着カード記入が免除される"
+            },
+            {
+              "name": "標準90日免除",
+              "code": "",
+              "who": "米国、カナダ、EU、英国、オーストラリア国民",
+              "cost": "",
+              "stay": "標準90日",
+              "note": "滞在期間は国籍と相互協定により異なる"
             }
           ],
           "warnings": [
             {
-              "title": "K-ETA免除は恒久的ではない",
-              "text": "2026年10月11日時点で、2026年12月31日以降の延長は発表されておらず、2027年1月1日から要件が復活する可能性があります。"
+              "title": "免除対象国数の混乱",
+              "text": "一部のブログでは22カ国または24カ国のみが免除対象と記載されているが、これは一部のリストのみを示している；公式K-ETAポータルを確認すること。"
             },
             {
-              "title": "二次情報のリストを信用しない",
-              "text": "一部のブログ記事では免除国が22カ国または24カ国のみと主張していますが、公式K-ETAポータルを最終的な情報源としてください。"
+              "title": "免除が2027年に終了する可能性",
+              "text": "2026年10月11日時点で延長の発表はなく、現在免除対象の国民に対し2027年1月1日からK-ETA義務が復活する可能性がある。"
             }
           ]
         },
@@ -17881,16 +18171,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "外国カードはキオスクのみ対応、改札は不可",
-              "text": "2026年3月17日以降、1〜8号線に設置された440台の新型機で外国カード保有者向けに乗車券やパスを販売（手数料約3.7%）していますが、改札を通るにはT-moneyまたは観光客用パスが依然として必要です。"
+              "title": "外国カードはキオスクのみ、改札は不可",
+              "text": "2026年3月17日以降、1~8号線の新しいキオスク440台でVisa/Mastercardによる切符・パス購入が可能（手数料約3.7%）だが、乗車にはT-moneyか観光客用パスが依然として必要。"
             },
             {
-              "title": "気候同行カード（観光客用パス）",
-              "text": "実物カードは3,000ウォン、パスは1日券（5,000ウォン）から7日券（20,000ウォン）まであり、ソウルの地下鉄とバスが乗り放題になります。"
+              "title": "気候同行カード観光客用パス",
+              "text": "実物カードは3,000ウォン、パスは1日券（5,000ウォン）から7日券（20,000ウォン）まであり、ソウルの地下鉄・バスが乗り放題。"
             },
             {
-              "title": "高速鉄道の統合",
-              "text": "2026年9月1日にSRTがKTXに統合され、ソウル-釜山間の運賃は59,800ウォンから54,400ウォンに下がりました。"
+              "title": "T-moneyが最終手段",
+              "text": "実物のT-moneyカードはどこでも最も簡単な代替手段であり、チャージ機が現金のみの小都市では特に有効。"
             }
           ]
         },
@@ -17898,28 +18188,38 @@
           "budget": null,
           "tips": [
             {
-              "title": "カード払いが広く普及",
-              "text": "ホテル、モール、コンビニ、カフェ、空港、駅では通常カードが問題なく使えます。"
+              "title": "予備の現金を携帯",
+              "text": "予備として現金約₩100,000-₩200,000を携帯し、カードは最低2枚持ち、使える交通系決済手段を用意すること。"
             },
             {
-              "title": "現金もまだ必要",
-              "text": "伝統市場、屋台、地元の小さな食堂、交通カードのチャージには現金が必要なことが多いです。"
+              "title": "カードは広く使える",
+              "text": "ホテル、モール、コンビニ、カフェ、空港、駅では通常カードで問題なく支払える。"
             },
             {
-              "title": "正しいATMを利用する",
-              "text": "Global ATM、International ATMの表示や、Visa、Mastercard、Plus、Cirrus、JCB、UnionPayのロゴがある機器を探しましょう。"
+              "title": "現金が必要な場面も",
+              "text": "伝統市場、屋台、小さな地元の食堂、交通カードのチャージでは現金が依然として重要。"
             },
             {
               "title": "モバイルウォレットは不安定",
-              "text": "Apple Payなどのモバイルウォレットは旅行者にとって対応状況にばらつきがあります。"
+              "text": "Apple Payなどのモバイルウォレットは観光客への対応がまだ不安定なため、それだけに頼らないこと。"
             }
           ]
         },
         "season": {
           "rows": [
             {
+              "label": "春",
+              "sub": "桜",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
               "label": "秋",
-              "sub": "9月下旬から11月、鮮やかな紅葉、春より人出が少ない",
+              "sub": "紅葉、春より混雑が少ない",
               "best": [
                 9,
                 10,
@@ -17947,7 +18247,7 @@
             {
               "number": "119",
               "label": "消防・救急",
-              "note": "医療緊急事態、火災、救助が必要な場合はこちらへ"
+              "note": "医療緊急事態、火災、救助のいずれでも通報可能"
             },
             {
               "number": "1330",
@@ -17956,49 +18256,76 @@
             },
             {
               "number": "1339",
-              "label": "疾病管理庁 医療情報ライン",
-              "note": "疾病相談用の電話であり出動窓口ではない；実際の緊急時は119へ"
+              "label": "KDCA医療情報ライン",
+              "note": "疾病相談用であり出動窓口ではない；実際の緊急時は119へ通報"
             }
           ],
           "chips": [
-            "到着前に112、119、1330を登録しておく",
-            "言語の壁が最大のリスク",
-            "すべての緊急電話は無料"
+            "凶悪犯罪発生率が低い",
+            "優れた医療インフラ",
+            "主なリスクは言語の壁",
+            "緊急通報は全て無料"
           ]
         }
       },
       "es": {
         "summary": [
           {
+            "title": "Exención de K-ETA hasta 2026",
+            "sub": "Aún se requiere la e-Arrival Card dentro de los 3 días posteriores a la llegada",
+            "key": "entry"
+          },
+          {
+            "title": "Se aceptan tarjetas, pero lleva wones",
+            "sub": "Lleva aproximadamente ₩100,000-₩200,000 en efectivo como respaldo",
+            "key": "money"
+          },
+          {
             "title": "Primavera u otoño son lo mejor",
-            "sub": "De mediados de abril a mayo y de finales de septiembre a noviembre es cuando el clima es más templado",
+            "sub": "De mediados de abril a mayo y de finales de septiembre a noviembre",
             "key": "season"
           },
           {
             "title": "Consigue una tarjeta T-money",
-            "sub": "Funciona en metro, autobuses, la mayoría de taxis y tiendas de conveniencia",
+            "sub": "Funciona en el metro, autobuses, la mayoría de taxis y tiendas de conveniencia",
             "key": "transport"
           }
         ],
         "visa": {
           "cards": [
             {
-              "name": "Tarjeta de llegada electrónica (e-Arrival Card)",
+              "name": "Exención de visado con exención de K-ETA",
               "code": "",
-              "who": "Todo viajero extranjero, incluidas las nacionalidades exentas de K-ETA, que no tenga un K-ETA válido",
+              "who": "Nacionales de 67 países/territorios, incl. estados del CCG, Canadá, durante el período de exención",
               "cost": "Gratis",
+              "stay": "30 a 90 días",
+              "note": "Aún se debe presentar la e-Arrival Card gratuita dentro de los 3 días posteriores a la llegada; la exención termina el 31 de diciembre de 2026"
+            },
+            {
+              "name": "K-ETA",
+              "code": "",
+              "who": "Nacionales exentos que quieren omitir el paso de la e-Arrival Card en cada viaje",
+              "cost": "No reembolsable, ~₩10,000",
               "stay": "",
-              "note": ""
+              "note": "La aprobación te exime de completar una tarjeta de llegada al entrar"
+            },
+            {
+              "name": "Exención estándar de 90 días",
+              "code": "",
+              "who": "Nacionales de EE. UU., Canadá, UE, Reino Unido y Australia",
+              "cost": "",
+              "stay": "90 días estándar",
+              "note": "La duración de la estancia depende de la nacionalidad y los acuerdos recíprocos"
             }
           ],
           "warnings": [
             {
-              "title": "La exención de K-ETA no es permanente",
-              "text": "Al 11 de octubre de 2026, no se había anunciado ninguna extensión más allá del 31 de diciembre de 2026, por lo que el requisito podría volver el 1 de enero de 2027."
+              "title": "Confusión sobre el número de países exentos",
+              "text": "Algunos blogs afirman que solo 22 o 24 países están exentos, pero esto cubre solo una lista parcial; usa el portal oficial de K-ETA."
             },
             {
-              "title": "No confíes en listas de segunda mano",
-              "text": "Algunas entradas de blog afirman que solo 22 o 24 países están exentos; considera el portal oficial de K-ETA como la fuente definitiva."
+              "title": "La exención podría terminar en 2027",
+              "text": "Al 11 de octubre de 2026 no se había anunciado ninguna extensión, por lo que el requisito de K-ETA podría volver el 1 de enero de 2027 para los nacionales actualmente exentos."
             }
           ]
         },
@@ -18006,16 +18333,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "Las tarjetas extranjeras funcionan en los quioscos, no en los torniquetes",
-              "text": "Desde el 17 de marzo de 2026, 440 nuevas máquinas en las líneas 1-8 venden billetes y pases a titulares de tarjetas internacionales (con una comisión de alrededor del 3.7%), pero aún necesitas una T-money o un pase turístico para pasar por el torniquete."
+              "title": "Las tarjetas extranjeras funcionan en quioscos, no en los torniquetes",
+              "text": "Desde el 17 de marzo de 2026, 440 nuevas máquinas en las líneas 1-8 venden boletos y pases a titulares de Visa/Mastercard (comisión de aprox. 3.7%), pero aún necesitas T-money o un pase turístico para viajar."
             },
             {
               "title": "Pase turístico Climate Card",
-              "text": "La tarjeta física cuesta 3,000 wones; los pases van desde 1 día (5,000 wones) hasta 7 días (20,000 wones) para viajes ilimitados en metro y autobús en Seúl."
+              "text": "La tarjeta física cuesta 3,000 wones; los pases van desde 1 día (5,000 wones) hasta 7 días (20,000 wones) para viajes ilimitados en metro/autobús en Seúl."
             },
             {
-              "title": "Fusión del tren de alta velocidad",
-              "text": "El 1 de septiembre de 2026, el SRT se fusionó con el KTX, y la tarifa Seúl-Busan bajó de 59,800 wones a 54,400 wones."
+              "title": "T-money es la opción de respaldo",
+              "text": "Una tarjeta T-money física sigue siendo la opción de respaldo más simple en todas partes, especialmente en ciudades más pequeñas donde las máquinas de recarga suelen aceptar solo efectivo."
             }
           ]
         },
@@ -18023,28 +18350,38 @@
           "budget": null,
           "tips": [
             {
-              "title": "Las tarjetas se aceptan ampliamente",
+              "title": "Lleva efectivo como respaldo",
+              "text": "Lleva aproximadamente ₩100,000-₩200,000 en efectivo como respaldo, mantén al menos dos tarjetas y ten un método de pago de transporte funcional."
+            },
+            {
+              "title": "Tarjetas ampliamente aceptadas",
               "text": "Hoteles, centros comerciales, tiendas de conveniencia, cafés, aeropuertos y estaciones de tren suelen aceptar tarjetas sin problema."
             },
             {
-              "title": "El efectivo todavía es necesario",
-              "text": "Los mercados tradicionales, los puestos de comida callejera, los restaurantes locales pequeños y las recargas de tarjetas de transporte a menudo requieren efectivo."
+              "title": "El efectivo aún es necesario a veces",
+              "text": "El efectivo sigue siendo importante en mercados tradicionales, puestos de comida callejera, pequeños restaurantes locales y para recargar tarjetas de transporte."
             },
             {
-              "title": "Usa los cajeros automáticos correctos",
-              "text": "Busca máquinas marcadas como Global ATM, International ATM, o que muestren los logos de Visa, Mastercard, Plus, Cirrus, JCB o UnionPay."
-            },
-            {
-              "title": "Las billeteras móviles no son fiables",
-              "text": "Apple Pay y billeteras similares todavía tienen una aceptación irregular para los turistas que visitan el país."
+              "title": "Las billeteras móviles no son confiables",
+              "text": "Las billeteras móviles como Apple Pay todavía tienen una aceptación irregular para turistas, así que no dependas únicamente de ellas."
             }
           ]
         },
         "season": {
           "rows": [
             {
+              "label": "Primavera",
+              "sub": "Flores de cerezo",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
               "label": "Otoño",
-              "sub": "De finales de septiembre a noviembre, follaje intenso, menos multitudes que en primavera",
+              "sub": "Follaje otoñal, menos multitudes que en primavera",
               "best": [
                 9,
                 10,
@@ -18067,7 +18404,7 @@
             {
               "number": "112",
               "label": "Policía",
-              "note": "Respuesta inmediata; puedes enviar un mensaje de texto al 112; hay soporte en inglés"
+              "note": "Respuesta inmediata; puedes enviar un mensaje de texto al 112; hay asistencia en inglés disponible"
             },
             {
               "number": "119",
@@ -18077,17 +18414,18 @@
             {
               "number": "1330",
               "label": "Línea de ayuda turística de Corea",
-              "note": "Línea gratuita 24 horas en coreano, inglés, japonés y chino, gestionada por la Organización de Turismo de Corea"
+              "note": "Línea gratuita de 24 horas en coreano, inglés, japonés y chino, administrada por la Organización de Turismo de Corea"
             },
             {
               "number": "1339",
               "label": "Línea de información médica del KDCA",
-              "note": "Línea de consulta sobre enfermedades, no de despacho; llama al 119 para emergencias reales"
+              "note": "Línea de consulta sobre enfermedades, no de despacho; llama al 119 para una emergencia real"
             }
           ],
           "chips": [
-            "Guarda 112, 119 y 1330 antes de aterrizar",
-            "La barrera del idioma es el principal riesgo",
+            "Baja criminalidad violenta",
+            "Excelente infraestructura médica",
+            "El principal riesgo es la barrera del idioma",
             "Todos los números de emergencia son gratuitos"
           ]
         }
@@ -18095,8 +18433,18 @@
       "zh": {
         "summary": [
           {
+            "title": "K-ETA豁免至2026年",
+            "sub": "抵达后3天内仍需提交电子入境卡（e-Arrival Card）",
+            "key": "entry"
+          },
+          {
+            "title": "刷卡便利，也需带韩元",
+            "sub": "备用现金携带约₩100,000-₩200,000",
+            "key": "money"
+          },
+          {
             "title": "春季或秋季最佳",
-            "sub": "4月中旬至5月，以及9月底至11月气候最宜人",
+            "sub": "4月中旬至5月，以及9月下旬至11月",
             "key": "season"
           },
           {
@@ -18108,22 +18456,38 @@
         "visa": {
           "cards": [
             {
-              "name": "电子入境卡（e-Arrival Card）",
+              "name": "K-ETA豁免的免签入境",
               "code": "",
-              "who": "所有没有有效K-ETA的外国旅客，包括免K-ETA国籍人士",
+              "who": "67个国家/地区国民，包括海湾合作委员会成员国、加拿大，适用于豁免期内",
               "cost": "免费",
+              "stay": "30至90天",
+              "note": "抵达后3天内仍须提交免费的电子入境卡；豁免于2026年12月31日结束"
+            },
+            {
+              "name": "K-ETA",
+              "code": "",
+              "who": "希望每次旅行省去电子入境卡步骤的豁免国民",
+              "cost": "不可退款，约₩10,000",
               "stay": "",
-              "note": ""
+              "note": "获批后入境时无需填写入境卡"
+            },
+            {
+              "name": "标准90天免签",
+              "code": "",
+              "who": "美国、加拿大、欧盟、英国及澳大利亚国民",
+              "cost": "",
+              "stay": "标准90天",
+              "note": "停留时长取决于国籍及双边协议"
             }
           ],
           "warnings": [
             {
-              "title": "K-ETA免签并非永久",
-              "text": "截至2026年10月11日，尚未宣布2026年12月31日之后的延期，因此该要求可能于2027年1月1日恢复实施。"
+              "title": "豁免国家数量存在混淆",
+              "text": "部分博客文章声称只有22或24个国家获得豁免，但这只是部分名单；请以官方K-ETA门户网站为准。"
             },
             {
-              "title": "不要轻信二手信息列表",
-              "text": "部分博客文章声称仅有22个或24个国家获得免签，请以K-ETA官方网站信息为准。"
+              "title": "豁免可能于2027年结束",
+              "text": "截至2026年10月11日，尚未宣布延长，因此对目前豁免国民而言，K-ETA要求可能自2027年1月1日起恢复。"
             }
           ]
         },
@@ -18131,16 +18495,16 @@
           "rows": [],
           "tips": [
             {
-              "title": "外国卡仅限自助机使用，不能刷闸机",
-              "text": "自2026年3月17日起，1至8号线上的440台新设备可为国际卡持有人出售车票和交通卡（手续费约3.7%），但进出闸机仍需使用T-money卡或游客交通卡。"
+              "title": "外国卡仅限自助机使用，闸机不可",
+              "text": "自2026年3月17日起，1-8号线440台新机器可供Visa/Mastercard持卡人购买车票和交通卡（手续费约3.7%），但乘车仍需使用T-money或游客交通卡。"
             },
             {
-              "title": "气候同行卡游客卡",
-              "text": "实体卡售价3,000韩元；通票从1日券（5,000韩元）到7日券（20,000韩元）不等，可无限次乘坐首尔地铁和公交。"
+              "title": "气候同行卡游客版",
+              "text": "实体卡售价3,000韩元；通票从1日票（5,000韩元）到7日票（20,000韩元）不等，可无限次乘坐首尔地铁/公交。"
             },
             {
-              "title": "高铁合并",
-              "text": "2026年9月1日，SRT并入KTX，首尔至釜山票价从59,800韩元降至54,400韩元。"
+              "title": "T-money是最佳备用方案",
+              "text": "实体T-money卡在任何地方都是最简单的备用方案，尤其是在充值机通常只收现金的小城市。"
             }
           ]
         },
@@ -18148,28 +18512,38 @@
           "budget": null,
           "tips": [
             {
+              "title": "携带备用现金",
+              "text": "携带约₩100,000-₩200,000现金作为备用，至少准备两张银行卡，并确保有可用的交通支付方式。"
+            },
+            {
               "title": "刷卡被广泛接受",
               "text": "酒店、商场、便利店、咖啡馆、机场和火车站通常都可以顺利刷卡。"
             },
             {
-              "title": "仍需准备现金",
-              "text": "传统市场、路边摊、小型本地餐馆以及交通卡充值常常需要现金。"
+              "title": "有时仍需现金",
+              "text": "在传统市场、街头小吃摊、小型本地餐馆以及交通卡充值时，现金仍然很重要。"
             },
             {
-              "title": "使用正确的ATM机",
-              "text": "寻找标有Global ATM、International ATM字样，或显示Visa、Mastercard、Plus、Cirrus、JCB或UnionPay标志的机器。"
-            },
-            {
-              "title": "移动支付不太可靠",
-              "text": "Apple Pay等移动钱包对游客的接受程度仍然参差不齐。"
+              "title": "移动支付钱包不够可靠",
+              "text": "Apple Pay等移动支付钱包对游客的接受度仍不稳定，不要完全依赖它们。"
             }
           ]
         },
         "season": {
           "rows": [
             {
+              "label": "春季",
+              "sub": "樱花",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
               "label": "秋季",
-              "sub": "9月底至11月，红叶绚烂，游客比春季少",
+              "sub": "秋叶，人群比春季少",
               "best": [
                 9,
                 10,
@@ -18192,27 +18566,28 @@
             {
               "number": "112",
               "label": "警察",
-              "note": "即时响应；可发短信至112；提供英语服务"
+              "note": "即时响应；可发短信至112；提供英语支持"
             },
             {
               "number": "119",
               "label": "消防与救护车",
-              "note": "任何医疗紧急情况、火灾或救援情况请拨打"
+              "note": "任何医疗紧急情况、火灾或救援情况均可拨打"
             },
             {
               "number": "1330",
               "label": "韩国旅游热线",
-              "note": "由韩国观光公社运营的免费24小时热线，提供韩语、英语、日语、汉语服务"
+              "note": "由韩国旅游发展局运营，提供韩语、英语、日语、中文的24小时免费热线"
             },
             {
               "number": "1339",
               "label": "疾病管理厅医疗信息热线",
-              "note": "疾病咨询热线，非调度热线；真正紧急情况请拨打119"
+              "note": "疾病咨询热线，非派遣热线；实际紧急情况请拨打119"
             }
           ],
           "chips": [
-            "抵达前先保存112、119、1330",
-            "语言障碍是主要风险",
+            "暴力犯罪率低",
+            "医疗基础设施完善",
+            "主要风险是语言障碍",
             "所有紧急电话均为免费"
           ]
         }

@@ -19,7 +19,7 @@ import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { findToolSpill } from './lib/tool-spill.mjs';
-import { vetFacts, bodyHash, translationProblems, withStructureFrom, textView, normalizeToolOutput, pruneProblems } from './lib/essentials-facts.mjs';
+import { vetFacts, bodyHash, translationProblems, withStructureFrom, textView, normalizeToolOutput, pruneProblems, factsScore, applyRepair, repairNote } from './lib/essentials-facts.mjs';
 
 const SRC = fileURLToPath(new URL('../src/content/essentials/', import.meta.url));
 const OUT = fileURLToPath(new URL('../data/essentials-facts.json', import.meta.url));
@@ -163,8 +163,21 @@ async function main() {
         facts = have.en;
         console.log(`  ${fm.country}: re-translating ${failedLangs.join(', ')}`);
       } else {
-        extracted = normalizeToolOutput(await callTool(EXTRACT, extractPrompt(fm.country, body), 6000), EXTRACT_KEYS);
+        const prompt = extractPrompt(fm.country, body);
+        extracted = normalizeToolOutput(await callTool(EXTRACT, prompt, 6000), EXTRACT_KEYS);
         ({ facts, dropped } = vetFacts(extracted, body));
+        // One repair round on what the vetting dropped (lib/essentials-facts
+        // repairNote, 12-02). A failed repair keeps the first draft.
+        if (dropped.length) {
+          let second = null;
+          try {
+            const again = normalizeToolOutput(await callTool(EXTRACT, `${prompt}\n\n${repairNote(extracted, dropped)}`, 6000), EXTRACT_KEYS);
+            second = vetFacts(again, body);
+          } catch (e) { console.log(`  ${fm.country}: repair round failed (${e.message}) — first draft kept`); }
+          const before = factsScore(facts);
+          ({ facts, dropped } = applyRepair({ facts, dropped }, second));
+          if (second) console.log(`  ${fm.country}: repair round — score ${before} → ${factsScore(facts)}`);
+        }
       }
       // Nothing at all survived: that is a reply we could not read, not a guide
       // with nothing in it. Refuse it rather than store an empty page.

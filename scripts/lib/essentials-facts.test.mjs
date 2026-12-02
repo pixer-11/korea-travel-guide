@@ -2,7 +2,7 @@
 // 양방향: 본문에 있는 사실은 통과, 지어낸 숫자·이름·달은 탈락.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { vetFacts, monthRuns, unsupportedMonths, translationProblems, withStructureFrom, textView, sectionsOf, bodyHash } from './essentials-facts.mjs';
+import { vetFacts, factsScore, betterFacts, chooseSections, applyRepair, repairNote, monthRuns, unsupportedMonths, translationProblems, withStructureFrom, textView, sectionsOf, bodyHash } from './essentials-facts.mjs';
 
 const BODY = `**Quick answer:** Most visitors need an ETA or eVisitor before departure.
 
@@ -275,4 +275,89 @@ test('a thousands dot is read as such only in the translation — an English dec
   // Codex review 2026-10-01: stripping the dot on the English side too let
   // 1.25 km pass as 1,250 km.
   assert.equal(translationProblems({ s: 'The walk is 1.250 km.' }, { s: '1,250km' }).length, 1);
+});
+
+// 12-02: 월간 재생성에서 싱가포르가 요약 4칸→1칸(너무 길다)으로 줄어 실서버 검사가 실패했다.
+// 잘린 이유를 돌려주는 수리 한 번 — 나아진 쪽만 쓰고, 나빠지면 첫 초안을 지킨다.
+test('수리 한 번: 너무 긴 요약 칸이 돌아오면 고친 쪽을 쓴다', () => {
+  const long = structuredClone(RAW);
+  long.summary[0].title = 'ETA or eVisitor needed before departure for all visitors';
+  long.summary[1].sub = 'Tipping is optional in Australia, around ten per cent if you want to';
+  const first = vetFacts(long, BODY);
+  assert.equal(first.facts.summary.length, 2);
+  assert.match(first.dropped.join(' '), /summary\.entry: too long/);
+  const second = vetFacts(RAW, BODY);
+  const best = betterFacts(first.facts, second.facts);
+  assert.equal(best.summary.length, 4);
+  assert.deepEqual(best.summary.map((c) => c.key), ['entry', 'money', 'season', 'transport']);
+  assert.ok(factsScore(best) > factsScore(first.facts));
+});
+
+test('수리 한 번: 고친 쪽이 더 나쁘면 첫 초안을 지키고, 빠진 요약 칸만 채운다', () => {
+  const good = vetFacts(RAW, BODY).facts;
+  const worse = structuredClone(RAW);
+  worse.visa.cards = [];
+  worse.transport.rows = [];
+  const second = vetFacts(worse, BODY).facts;
+  assert.deepEqual(betterFacts(good, second), good);
+  // 첫 초안에 없는 요약 칸은 다른 쪽에서 가져와 순서대로 놓는다
+  const noEntry = structuredClone(good);
+  noEntry.summary = noEntry.summary.filter((c) => c.key !== 'entry');
+  const merged = betterFacts(noEntry, second);
+  assert.deepEqual(merged.summary.map((c) => c.key), ['entry', 'money', 'season', 'transport']);
+  assert.equal(merged.visa.cards.length, 2, '섹션은 이긴 쪽 통째로');
+  assert.equal(betterFacts(null, good), good);
+});
+
+test('수리 문구는 잘린 이유와 이전 문서를 그대로 싣는다', () => {
+  const note = repairNote({ summary: [] }, ['summary.entry: too long for a card', 'visa.Visa-free (standard): name "Visa-free (standard)" not in the guide']);
+  assert.match(note, /- summary\.entry: too long for a card/);
+  assert.match(note, /Visa-free \(standard\)/);
+  assert.match(note, /max 28 characters/);
+  assert.match(note, /PREVIOUS DOCUMENT\n\{"summary":\[\]\}/);
+});
+
+test('섹션별로 고른다: 수리본이 비자·교통이 많아도 첫 초안의 예산·긴급번호를 지운다면 그 섹션은 첫 초안 (검토, 12-02)', () => {
+  const good = vetFacts(RAW, BODY).facts;
+  const first = structuredClone(good);
+  first.visa.cards = []; first.transport.rows = [];
+  const second = structuredClone(good);
+  second.money.budget = null; second.emergency.numbers = []; second.emergency.chips = [];
+  const best = betterFacts(first, second);
+  assert.equal(best.money.budget.amount, 'AUD 220–380');
+  assert.equal(best.emergency.numbers.length, 2);
+  assert.equal(best.visa.cards.length, 2);
+  assert.equal(best.transport.rows.length, 3);
+  assert.deepEqual(chooseSections(first, second), { visa: 'b', transport: 'b', money: 'a', season: 'a', emergency: 'a' });
+});
+
+test('수리 결정: 실패·악화는 첫 초안 그대로, 나아지면 남은 탈락은 고른 쪽 것만', () => {
+  const good = vetFacts(RAW, BODY);
+  const long = structuredClone(RAW);
+  long.summary[0].title = 'ETA or eVisitor needed before departure for all visitors';
+  long.visa.cards = [];
+  const first = vetFacts(long, BODY);
+  first.dropped.push('visa.X: name "X" not in the guide');
+  // 수리 호출 실패(null) → 첫 초안과 그 탈락 목록 그대로
+  assert.deepEqual(applyRepair(first, null), { ...first, improved: false });
+  // 수리본이 더 나쁘면 → 첫 초안
+  const worse = vetFacts({ ...structuredClone(RAW), summary: [], visa: { cards: [], warnings: [] } }, BODY);
+  assert.equal(applyRepair(first, worse).improved, false);
+  assert.equal(applyRepair(first, worse).facts, first.facts);
+  // 수리본이 나으면 → 요약 4칸·비자 2장, 고쳐진 탈락(entry·visa)은 목록에서 빠진다
+  const r = applyRepair(first, good);
+  assert.equal(r.improved, true);
+  assert.equal(r.facts.summary.length, 4);
+  assert.equal(r.facts.visa.cards.length, 2);
+  assert.deepEqual(r.dropped, []);
+  // 수리본도 entry 를 못 고쳤으면 그 이유는 남는다
+  const stillLong = vetFacts({ ...structuredClone(long), visa: structuredClone(RAW.visa) }, BODY);
+  assert.match(applyRepair(first, stillLong).dropped.join(' '), /summary\.entry: too long/);
+});
+
+test('생성 스크립트는 수리 결정을 lib 에 맡긴다', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../build-essentials-facts.mjs', import.meta.url), 'utf8');
+  assert.match(src, /repairNote\(extracted, dropped\)/);
+  assert.match(src, /\(\{ facts, dropped \} = applyRepair\(\{ facts, dropped \}, second\)\);/);
 });
