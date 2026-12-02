@@ -1861,7 +1861,6 @@
   "barcelona-tru\u0001https://fastly.4sqi.net/img/general/original/70817453_bEbetBtyiNyRgQKpJGSSgqrCNW_x8KsJ_iq7pPFXUoE.jpg": 1440,
   "bath-museum-of-bath-at-work\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Museum_of_Bath_at_Work.jpg/1920px-Museum_of_Bath_at_Work.jpg": 1920,
   "adana-world-rak-festival\u0001https://upload.wikimedia.org/wikipedia/commons/6/60/Adana_Rak%C4%B1_Festival2.jpg": 2322,
-  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
   "birmingham-lapworth-museum-of-geology\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Lapworth_Museum.jpg/1920px-Lapworth_Museum.jpg": 1920,
   "brighton-lost-in-the-lanes\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Lost_in_the_Lanes%2C_Nile_Street%2C_Brighton_2025-07-08.jpg/3840px-Lost_in_the_Lanes%2C_Nile_Street%2C_Brighton_2025-07-08.jpg": 3840,
   "brighton-meo-brighton\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Meo_Plants_%26_Cafe%2C_Brighton_2023-09-16.jpg/3840px-Meo_Plants_%26_Cafe%2C_Brighton_2023-09-16.jpg": 3840,
@@ -3995,8 +3994,9 @@
   "central-sky-terrace-428\u0001https://fastly.4sqi.net/img/general/original/7059122_LsmMx51cxBZ60_jjzjS7rz-MDha8nujgZMwWoy0tPHs.jpg": 1960,
   "orchard-road-yang-gallery\u0001https://fastly.4sqi.net/img/general/original/561603963_9KxkcHJm90v5YSlAZddFNbGcRqeHa-6xD1XVj8t7jPQ.jpg": 1920,
   "quebec-city-bistro-l-orygine\u0001https://fastly.4sqi.net/img/general/original/425715731_DgKfg2_5HjFnPEYaw8HF06Nsd5hQ_P-qS9TnME2Wiv8.jpg": 1920,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080,
-  "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/67407767_N5yAckd1oYzEdSAVEvAXp8jNNoZ53XEMrWtpmobGgjw.jpg": 960
+  "tashkent-jumanji-restaurant\u0001https://fastly.4sqi.net/img/general/original/67407767_N5yAckd1oYzEdSAVEvAXp8jNNoZ53XEMrWtpmobGgjw.jpg": 960,
+  "bahia-blanca-circuito-de-reyes-bahia-blanca\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Vistas_de_Bahia_Blanca_%2808%29.jpg/1280px-Vistas_de_Bahia_Blanca_%2808%29.jpg": 1280,
+  "buenos-aires-formula-1-gran-premio-de-argentina-potential-return\u0001https://upload.wikimedia.org/wikipedia/commons/9/9a/Autodromo_Buenos_Aires.jpg": 1998
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4532,12 +4532,6 @@
    "nextTry": "2026-11-29",
    "flaggedAt": "2026-11-29"
   },
-  "chamonix-telepherique-aiguille-du-midi": {
-   "width": 1080,
-   "attempts": 0,
-   "nextTry": "2026-12-01",
-   "flaggedAt": "2026-12-01"
-  },
   "tashkent-jumanji-restaurant": {
    "width": 960,
    "attempts": 0,
@@ -4545,5 +4539,5 @@
    "flaggedAt": "2026-12-01"
   }
  },
- "updated": "2026-12-01T19:38:38.969Z"
+ "updated": "2026-12-02T05:16:51.653Z"
 }
