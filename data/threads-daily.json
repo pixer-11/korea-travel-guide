@@ -134,30 +134,30 @@
     "tbilisi-nazareth-world-tour-tbilisi",
     "barcelona-jay-wheeler-concert",
     "bali-cure-bali",
-    "bangkok-chinatown-night-market"
+    "bangkok-chinatown-night-market",
+    "milan-milan-fashion-week-men-s-milano-moda-uomo"
   ],
-  "lastSentDay": "2026-12-03",
+  "lastSentDay": "2026-12-04",
   "material": {
-    "day": "2026-12-03",
-    "slug": "bangkok-chinatown-night-market",
-    "title": "Chinatown Night Market: Where to Eat in Bangkok",
+    "day": "2026-12-04",
+    "slug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
+    "title": "Milan Fashion Week Men's (Milano Moda Uomo): Dates, Tickets & Venue (Milan)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-03-bangkok-chinatown-night-market-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-04-milan-milan-fashion-week-men-s-milano-moda-uomo-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-04-milan-milan-fashion-week-men-s-milano-moda-uomo-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-04-milan-milan-fashion-week-men-s-milano-moda-uomo-3.jpg"
     ],
-    "igCaption": "Chinatown Night Market: Where to Eat in Bangkok — Bangkok, Thailand\n📷 Photo: Foursquare user content (Sleepless In Chinatown) (edited)\n📷 Photo: Foursquare user content (Chinatown drama theatre) (edited)",
-    "thOption": "Guay jub's peppery pork-belly broth or kuay chap's dark noodle soup near Soi Texas — which one are you hitting first in Bangkok's Ch",
-    "link": "https://wanderatlasguides.com/posts/bangkok-chinatown-night-market/"
+    "igCaption": "Milan Fashion Week Men's runs January 15–19, 2027, with Fall/Winter 2027-28 shows scattered across palazzos, theatres and industrial spaces city-wide. No public tickets exist, but you can still catch the arrivals and wander the Quadrilatero della Moda for free.\n\n#Milan #Italy #events #travel #wanderatlas #MilanFashionWeek #MilanoModaUomo #ItalyTravel #StreetStyle #FashionWeek2027\n📷 Photo: br1dotcom / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: Foursquare user content (Milan Cathedral (Duomo di Milano)) (edited)",
+    "thOption": "Street style photographers cluster outside every venue before a show starts — would you brave the near-freezing January mornings in Milan just to watch the arrivals?",
+    "link": "https://wanderatlasguides.com/posts/milan-milan-fashion-week-men-s-milano-moda-uomo/"
   },
   "social": {
-    "thDay": "2026-12-03",
-    "thId": "18164007181504520",
-    "igDay": "2026-12-02",
-    "igId": "18127261786931227",
-    "thSlug": "bangkok-chinatown-night-market",
-    "igSlug": "bali-cure-bali",
+    "thDay": "2026-12-04",
+    "thId": "18127019332904861",
+    "igDay": "2026-12-04",
+    "igId": "18648347407045316",
+    "thSlug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
+    "igSlug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
     "history": [
       {
         "day": "2026-10-10",
@@ -1063,7 +1063,25 @@
         "day": "2026-11-27",
         "slug": "lake-louise-samson-mall",
         "thId": "18649207870014613",
-        "igId": "18202551493385192"
+        "igId": "18202551493385192",
+        "insights": {
+          "at": "2026-12-04",
+          "th": {
+            "views": 9,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 1,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 1
+          }
+        }
       },
       {
         "day": "2026-11-28",
@@ -1096,6 +1114,12 @@
         "day": "2026-12-03",
         "slug": "bangkok-chinatown-night-market",
         "thId": "18164007181504520"
+      },
+      {
+        "day": "2026-12-04",
+        "slug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
+        "thId": "18127019332904861",
+        "igId": "18648347407045316"
       }
     ]
   }
