@@ -43041,5 +43041,33 @@
   "registerBreak": false,
   "worst": "目前每周七天均为7:00–22:00开放。",
   "at": "2026-12-03T07:43:52.485Z"
+ },
+ "es/tokyo-enhypen-world-tour-blood-saga": {
+  "hash": "15a13b6a2091",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El funcionamiento de cada entrada suele depender de unos pocos factores:",
+  "at": "2026-12-03T09:19:57.503Z"
+ },
+ "ja/tokyo-enhypen-world-tour-blood-saga": {
+  "hash": "5bc8f93240b2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "文京区にそびえる白い空気膜構造の屋根から、地元では「ビッグエッグ」の愛称で親しまれています。",
+  "at": "2026-12-03T09:20:03.357Z"
+ },
+ "ko/tokyo-enhypen-world-tour-blood-saga": {
+  "hash": "fbe89f225d75",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "일본의 콘서트 관객이 지키는 규칙 가운데에는 처음 온 사람이 놀랄 만한 것도 있습니다.",
+  "at": "2026-12-03T09:20:04.473Z"
+ },
+ "zh/tokyo-enhypen-world-tour-blood-saga": {
+  "hash": "dc4dce385679",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "工作人员举着牌子标示队尾，指到哪里，歌迷就排到哪里，不允许占位。",
+  "at": "2026-12-03T09:20:05.733Z"
  }
 }
