@@ -13,7 +13,6 @@ eventPerformer:
   name: Della Ding
   kind: person
 eventFactsAsked: true
-gallery: []
 tags:
   - beijing
   - event
@@ -31,6 +30,14 @@ faq:
     a: Beijing Zoo, the Soviet-style Beijing Exhibition Center with its Moscow Restaurant, and the National Library of China are all within a short walk. The Xizhimen area has malls and food courts for a quicker meal.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Capital_Indoor_Stadium_%2820220206170359%29.jpg/3840px-Capital_Indoor_Stadium_%2820220206170359%29.jpg
+  credit: 'Photo: N509FZ / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Capital_Indoor_Stadium_(20220206170359).jpg
+  focus:
+    x: 50
+    'y': 40
 ---
 
 ## Ballads on a Saturday night

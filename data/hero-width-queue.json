@@ -4056,7 +4056,12 @@
   "sydney-sydney-festival-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sydney_%28AU%29%2C_Skyline_--_2019_--_2287.jpg/3840px-Sydney_%28AU%29%2C_Skyline_--_2019_--_2287.jpg": 3840,
   "tashkent-swan-lake-and-the-nutcracker-russian-ballet-moscow\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/View_from_Hotel_Uzbekistan_in_Tashkent_3.jpg/3840px-View_from_Hotel_Uzbekistan_in_Tashkent_3.jpg": 3840,
   "tokyo-tokyo-esports-festa-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tokyo-International-Forum_Square.jpg/3840px-Tokyo-International-Forum_Square.jpg": 3840,
-  "taoyuan-yesung-concert-taoyuan\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Qingpu%2C_Taoyuan_City_Skyline_2024.jpg": 2552
+  "taoyuan-yesung-concert-taoyuan\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Qingpu%2C_Taoyuan_City_Skyline_2024.jpg": 2552,
+  "beijing-della-ding-a-night-tour-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Capital_Indoor_Stadium_%2820220206170359%29.jpg/3840px-Capital_Indoor_Stadium_%2820220206170359%29.jpg": 3840,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080,
+  "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/0/0f/Studio_2%2C_Copenhagen_Concert_Hall.jpg": 2493,
+  "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Gingerbread_city.jpg": 2048
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4222,8 +4227,8 @@
   },
   "dubai-suteki": {
    "width": 903,
-   "attempts": 12,
-   "nextTry": "2026-12-03",
+   "attempts": 13,
+   "nextTry": "2026-12-10",
    "flaggedAt": "2026-09-10",
    "lastResult": "no-wider"
   },
@@ -4278,8 +4283,8 @@
   },
   "hiroshima-nagataya": {
    "width": 1024,
-   "attempts": 10,
-   "nextTry": "2026-12-03",
+   "attempts": 11,
+   "nextTry": "2026-12-10",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4313,8 +4318,8 @@
   },
   "kyoto-kurama-fire-festival": {
    "width": 1024,
-   "attempts": 8,
-   "nextTry": "2026-12-03",
+   "attempts": 9,
+   "nextTry": "2026-12-10",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4326,8 +4331,8 @@
   },
   "beijing-beijing-marathon": {
    "width": 1024,
-   "attempts": 7,
-   "nextTry": "2026-12-03",
+   "attempts": 8,
+   "nextTry": "2026-12-10",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4597,7 +4602,13 @@
    "attempts": 0,
    "nextTry": "2026-12-01",
    "flaggedAt": "2026-12-01"
+  },
+  "chamonix-telepherique-aiguille-du-midi": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-03",
+   "flaggedAt": "2026-12-03"
   }
  },
- "updated": "2026-12-03T09:24:09.571Z"
+ "updated": "2026-12-03T19:39:13.027Z"
 }

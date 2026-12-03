@@ -13,6 +13,14 @@ eventOrganizer:
   name: National Gallery
   url: https://www.nationalgallery.org.uk/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/National_Gallery%2C_London_%2829_December_2023%29_03.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_03.jpg'
+  credit: 'Photo: DiscoA340 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:National_Gallery,_London_(29_December_2023)_03.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - london

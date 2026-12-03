@@ -10,6 +10,14 @@ eventEndDate: '2027-01-24'
 eventRecurring: false
 eventVenue: The Moore Theatre
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Seattle_I-5_skyline_dllu.jpg/3840px-Seattle_I-5_skyline_dllu.jpg'
+  credit: 'Photo: Dllu / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Seattle_I-5_skyline_dllu.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - seattle

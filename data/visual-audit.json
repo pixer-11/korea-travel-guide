@@ -188,9 +188,9 @@
  },
  "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/6/62/Elissa%2C_Mawazine%2C_Lalla_plus_-_Jun_26%2C_2019_09.jpg": {
   "slug": "abu-dhabi-elissa-live-at-space42-arena",
-  "verdict": "MISMATCH",
-  "reason": "patrol reject: Crowd audience shown, not performer or venue itself",
-  "at": "2026-12-02T21:38:14.021Z"
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Concert crowd scene representative of live event",
+  "at": "2026-12-03T19:39:45.217Z"
  },
  "abu-dhabi-elissa-live-at-space42-arena\u0001https://upload.wikimedia.org/wikipedia/commons/8/8e/Elissa%2C_Mawazine%2C_Lalla_plus_-_Jun_26%2C_2019_08.jpg": {
   "slug": "abu-dhabi-elissa-live-at-space42-arena",
@@ -4783,6 +4783,18 @@
   "reason": "hand-reviewed: filename shares only \"della\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-03T07:49:40.234Z"
  },
+ "beijing-della-ding-a-night-tour-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Capital_Indoor_Stadium_%2820220206170359%29.jpg/3840px-Capital_Indoor_Stadium_%2820220206170359%29.jpg": {
+  "slug": "beijing-della-ding-a-night-tour-beijing",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Capital Indoor Stadium exterior, Beijing, red banners visibl",
+  "at": "2026-12-03T19:36:48.820Z"
+ },
+ "beijing-della-ding-a-night-tour-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Capital_Indoor_Stadium_%2820221112161613%29.jpg/3840px-Capital_Indoor_Stadium_%2820221112161613%29.jpg": {
+  "slug": "beijing-della-ding-a-night-tour-beijing",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated building, not Capital Indoor Stadium or performer",
+  "at": "2026-12-03T19:36:46.126Z"
+ },
  "beijing-din-tai-fung\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Taiwan_2009_Taipei_DinTaiFung_Dumpling_House_at_Pacific_Sogo_ZhongXiao_Store_FRD_9000.jpg/1920px-Taiwan_2009_Taipei_DinTaiFung_Dumpling_House_at_Pacific_Sogo_ZhongXiao_Store_FRD_9000.jpg": {
   "slug": "beijing-din-tai-fung",
   "verdict": "MATCH",
@@ -5018,8 +5030,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "publish gate: Belfast skyline view from The Dome observation deck",
-  "at": "2026-10-01T14:44:18.534Z"
+  "reason": "patrol replace: Belfast cityscape with iconic clock tower visible",
+  "at": "2026-12-03T19:36:53.662Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
@@ -8153,8 +8165,8 @@
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
-  "reason": "patrol replace: Alpine glacier view from high altitude, Chamonix region",
-  "at": "2026-12-01T19:37:00.884Z"
+  "reason": "patrol replace: Aerial view of snow-capped Alps from Aiguille du Midi",
+  "at": "2026-12-03T19:37:11.022Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_G0DKHdIyCxO5VLR0DUmgrcR0lxO_qZSHcBVqwcr-aMY.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -19099,6 +19111,24 @@
   "reason": "publish gate: Shows LOVE sculpture with Kaohsiung skyline, matches lookout name",
   "at": "2026-08-23T07:54:41.496Z"
  },
+ "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/0/0f/Studio_2%2C_Copenhagen_Concert_Hall.jpg": {
+  "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Modern arena interior with professional staging setup",
+  "at": "2026-12-03T19:37:36.705Z"
+ },
+ "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/4/40/Studio_PARTITA.jpg": {
+  "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random night market crowd, not venue or performer",
+  "at": "2026-12-03T19:37:31.161Z"
+ },
+ "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/5/51/Studio_3%2C_Copenhagen_Concert_Hall.jpg": {
+  "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated rehearsal room, not Kaohsiung Arena or event",
+  "at": "2026-12-03T19:37:32.992Z"
+ },
  "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Concert_au_studio_de_l%27Ermitage.jpg/1920px-Concert_au_studio_de_l%27Ermitage.jpg": {
   "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
   "verdict": "MISMATCH",
@@ -22417,6 +22447,12 @@
   "reason": "event publish gate: ENHYPEN group photo, valid performer hero for tour event",
   "at": "2026-11-18T21:16:05.331Z"
  },
+ "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Gingerbread_city.jpg": {
+  "slug": "london-gingerbread-city-exhibition",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Gingerbread city model, festive winter display",
+  "at": "2026-12-03T19:37:42.577Z"
+ },
  "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/7/70/Gingerbread_Radio_City_Music_Hall_%2832713037152%29.jpg": {
   "slug": "london-gingerbread-city-exhibition",
   "verdict": "MISMATCH",
@@ -22615,6 +22651,12 @@
   "reason": "publish gate: Exterior view of the historic building, representative hero shot",
   "at": "2026-10-03T07:41:04.329Z"
  },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/0/0f/Jan_van_Eyck_001.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting, not a photo of venue or event",
+  "at": "2026-12-03T19:37:53.631Z"
+ },
  "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/1/1f/Eyck%2C_Jan_van_-_Portret_van_Margareta_van_Eyck.jpg": {
   "slug": "london-van-eyck-the-portraits",
   "verdict": "MISMATCH",
@@ -22627,6 +22669,18 @@
   "reason": "patrol reject: Painting, not a photo of venue or event",
   "at": "2026-12-02T21:41:01.467Z"
  },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Van_Eyck_-_Arnolfini_PortraitFXD.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a painting, not a photo",
+  "at": "2026-12-03T19:37:54.924Z"
+ },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/6/6a/Jan_van_Eyck_-_L%C3%A9al_Souvenir_-_National_Gallery%2C_London.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/portrait, not photo of venue or event",
+  "at": "2026-12-03T19:37:51.995Z"
+ },
  "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/8/8b/Portrait_of_a_Man_by_Jan_van_Eyck-small.jpg": {
   "slug": "london-van-eyck-the-portraits",
   "verdict": "MISMATCH",
@@ -22638,6 +22692,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Painting, not a photo of venue or event",
   "at": "2026-12-02T21:40:57.315Z"
+ },
+ "london-van-eyck-the-portraits\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/3840px-Van_Eyck_-_Arnolfini_Portrait.jpg": {
+  "slug": "london-van-eyck-the-portraits",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/illustration, not a photo of venue or event",
+  "at": "2026-12-03T19:37:50.145Z"
  },
  "london-word-on-the-water-the-london-bookbarge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Word_on_the_Water_0783.jpg/3840px-Word_on_the_Water_0783.jpg": {
   "slug": "london-word-on-the-water-the-london-bookbarge",
@@ -34201,6 +34261,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-03T07:49:40.772Z"
+ },
+ "seattle-k-pop-superstars-live-seattle\u0001https://upload.wikimedia.org/wikipedia/commons/3/39/Seattle_-_Moore_Theatre_-_poles1.jpg": {
+  "slug": "seattle-k-pop-superstars-live-seattle",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Dark wall with wooden poles, not venue or performer",
+  "at": "2026-12-03T19:38:09.421Z"
  },
  "seattle-katseye-the-wildworld-tour-seattle\u0001https://upload.wikimedia.org/wikipedia/commons/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg": {
   "slug": "seattle-katseye-the-wildworld-tour-seattle",

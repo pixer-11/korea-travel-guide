@@ -10,6 +10,14 @@ eventEndDate: '2027-01-02'
 eventRecurring: true
 eventVenue: Leighton's Farm, South Head
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/b5/Auckland_Skyline_as_seen_from_Devonport_100128_2.jpg'
+  credit: 'Photo: DXR / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Auckland_Skyline_as_seen_from_Devonport_100128_2.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - auckland

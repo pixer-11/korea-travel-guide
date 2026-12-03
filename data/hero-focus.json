@@ -9046,5 +9046,37 @@
    "x": 50,
    "y": 50
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/b5/Auckland_Skyline_as_seen_from_Devonport_100128_2.jpg": {
+  "w": 3354,
+  "h": 2245,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Beijing_National_Indoor_Stadium_2019_2.jpg/3840px-Beijing_National_Indoor_Stadium_2019_2.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/National_Gallery%2C_London_%2829_December_2023%29_03.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_03.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Seattle_I-5_skyline_dllu.jpg/3840px-Seattle_I-5_skyline_dllu.jpg": {
+  "w": 3840,
+  "h": 2511,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

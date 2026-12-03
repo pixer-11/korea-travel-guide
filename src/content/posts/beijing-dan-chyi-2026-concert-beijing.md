@@ -13,6 +13,14 @@ eventPerformer:
   name: Dan Chyi
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Beijing_National_Indoor_Stadium_2019_2.jpg/3840px-Beijing_National_Indoor_Stadium_2019_2.jpg'
+  credit: 'Photo: Arne Müseler / Wikimedia Commons (CC BY-SA 3.0 de)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Beijing_National_Indoor_Stadium_2019_2.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - beijing
   - event

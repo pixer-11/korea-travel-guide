@@ -10,7 +10,6 @@ eventEndDate: '2027-01-03'
 eventRecurring: true
 eventVenue: Space House, 1 Kemble Street, London WC2B 4AN
 eventFactsAsked: true
-gallery: []
 tags:
   - london
   - event
@@ -28,6 +27,14 @@ faq:
     a: Somerset House and its seasonal ice rink are a short walk south on the Strand. Sir John Soane's Museum on Lincoln's Inn Fields and the shops and market halls of Covent Garden are also close by.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/18/Gingerbread_city.jpg
+  credit: 'Photo: No machine-readable author provided. / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Gingerbread_city.jpg
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## A city you could eat

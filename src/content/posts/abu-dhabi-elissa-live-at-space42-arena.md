@@ -14,13 +14,13 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Abu_Dhabi_skyline_-_corniche.jpg/3840px-Abu_Dhabi_skyline_-_corniche.jpg'
-  credit: 'Photo: Sabithnav / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/6/62/Elissa%2C_Mawazine%2C_Lalla_plus_-_Jun_26%2C_2019_09.jpg
+  credit: 'Photo: Lalla plus / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_skyline_-_corniche.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Elissa,_Mawazine,_Lalla_plus_-_Jun_26,_2019_09.jpg
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 tags:
   - abu dhabi
