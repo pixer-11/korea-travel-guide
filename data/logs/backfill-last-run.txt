@@ -1,23 +1,30 @@
-Places 예산: backfill 몫 25회 (오늘 사용 35/100)
+Places 예산: backfill 몫 25회 (오늘 사용 0/100)
 Priority: 385 itinerary stop(s) queued first
-  – brighton-meo-brighton.md: nothing new (resting 60d)
-  – york-rise.md: nothing new (resting 60d)
+  – berlin-brandenburg-gate.md: nothing new (resting 60d)
+  – berlin-teufelsberg.md: nothing new (resting 60d)
+  – cotai-londoner-galleries.md: nothing new (resting 60d)
+  – dempsey-hill-pasar-geylang-serai.md: nothing new (resting 60d)
+  – kolkata-roastery-coffee-house-kolkata.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – alanya-alanya-seyir-terasi.md: nothing new (resting 60d)
+  – dusseldorf-stadtgraben-konigsallee.md: nothing new (resting 60d)
   🚫 chamonix-grotte-de-glace.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
+  – gold-coast-burleigh-head-national-park.md: nothing new (resting 60d)
+  – harbin-saint-sophia-s-church.md: nothing new (resting 60d)
+  – hsinchu-hsinchu-moat-park.md: nothing new (resting 60d)
+  – labuan-bajo-puncak-waringin.md: nothing new (resting 60d)
+  – putrajaya-seri-perdana-bridge.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  ✓ strasbourg-temple-de-l-amour.md +phone
-  – suncheon-suncheon-bay.md: nothing new (resting 60d)
-  – surabaya-bungkul-park.md: nothing new (resting 60d)
-  – suzhou-classical-gardens-of-suzhou.md: nothing new (resting 60d)
-  – suzhou-lion-grove-garden.md: nothing new (resting 60d)
-  – sydney-darling-harbour.md: nothing new (resting 60d)
-  – taichung-rainbow-village.md: nothing new (resting 60d)
-  – tainan-anping-old-street.md: nothing new (resting 60d)
-  – taipei-elephant-mountain.md: nothing new (resting 60d)
+  – taiyuan-jinci.md: nothing new (resting 60d)
+  – taiyuan-yingze-park.md: nothing new (resting 60d)
+  – taroko-gorge-taroko-national-park.md: nothing new (resting 60d)
+  – tashkent-tashkent-city-park.md: nothing new (resting 60d)
+  – tioman-tioman-island.md: nothing new (resting 60d)
+  – ubud-ubud-palace.md: nothing new (resting 60d)
+  – udaipur-eklingji-temple.md: nothing new (resting 60d)
+  – udaipur-gulab-bagh.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 1, backlog-updated 1, already-complete 1777, no-new-data 923, no-place 1650, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 16, remaining-askable 4 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1782, no-new-data 929, no-place 1707, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 23, remaining-askable 4 (APPLIED).
