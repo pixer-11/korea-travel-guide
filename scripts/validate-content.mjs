@@ -31,7 +31,7 @@ import { clampBusynessHours } from '../src/lib/hours.mjs';
 import { words as paraWords } from '../src/lib/paragraphs.mjs';
 import { endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE, VENUE_UNCONFIRMED, NAMED_DIRECTIONS } from '../src/lib/ended-event-claims.mjs';
-import { upcomingPastTense, endedPresentTense } from './lib/invented-outcomes.mjs';
+import { upcomingPastTense } from './lib/invented-outcomes.mjs';
 import { ratingClaimProblems } from './lib/prose-rating-sync.mjs';
 import { hasBodyDisclosure } from './lib/body-disclosure.mjs';
 import { spellingTwins } from './lib/region-spelling.mjs';
@@ -491,17 +491,19 @@ export function postProblems(p, { today = new Date().toISOString().slice(0, 10),
         }
       }
     }
-    // The plain schedule sentence, still in the present: "takes place in Seoul on
-    // November 1, 2026" (30+ ended guides on 11-02). Same label family, so the
-    // publish repair picks it up with the rest (STALE= grep above).
-    const start = isoDay(p.eventStart || p.eventEnd);
-    for (const [where, text] of surfaces) {
-      const hit = endedPresentTense(text, start.slice(0, 4), [start.slice(5, 7), isoDay(p.eventEnd).slice(5, 7)])[0];
-      if (hit) {
-        issues.push(`ENDED-EVENT-PRESENT-TENSE: ${p.f} — ended ${isoDay(p.eventEnd)} but the ${where} still says "${hit.sentence.slice(0, 120)}"`);
-        break;
-      }
-    }
+    // NOT reported here any more (owner, 2026-12-03): the plain schedule
+    // sentence still in the present — "takes place in Seoul on November 1,
+    // 2026". From 11-02 it was ENDED-EVENT-PRESENT-TENSE, and the STALE= grep in
+    // publish.yml / alt-photos.yml sent every such guide to an Opus rewrite and
+    // four full re-translations the day it ended: 454 of 587 upcoming guides
+    // would have gone that way, 306 of them in December alone ($90-100 a
+    // month). The owner's rule: write the guide so nothing needs editing when
+    // it ends, and when it ends only move it to the ended events. So the same
+    // jury (lib/invented-outcomes endedPresentTense) is now asked at BIRTH
+    // (lib/writer eventStalePresent, one retry), the page's ended box states
+    // the dates, and a guide written the old way keeps its sentence. The three
+    // checks above stay: a promise, an invented past and advice are false, not
+    // merely dated. Do not wire this back without the owner.
   }
 
   // The mirror image: an event that has NOT happened, already reported as over

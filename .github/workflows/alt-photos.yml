@@ -293,7 +293,7 @@ jobs:
           # The audit names each stale translation as "<lang>/<slug>"; its
           # "nothing was recognised" sentence carries the same prefix and must
           # not become a key, which is what the grep is for.
-          TENSE_KEYS=$(node scripts/audit-ended-event-tense-i18n.mjs --list 2>/dev/null | grep -E '^ENDED-EVENT-I18N-TENSE: [a-z]{2}/' | awk '{print $2}' | tr '\n' ' ' || true)
+          TENSE_KEYS=$(node scripts/audit-ended-event-tense-i18n.mjs --list --ended-within=7 2>/dev/null | grep -E '^ENDED-EVENT-I18N-TENSE: [a-z]{2}/' | awk '{print $2}' | tr '\n' ' ' || true)
           if [ -n "$TENSE_KEYS" ]; then
             echo "ended-event tense: re-translating $(echo $TENSE_KEYS | wc -w) translation(s)"
             KEYS="$TENSE_KEYS" LIMIT=200 BATCH=40 node scripts/repair-flagged-translations.mjs 2>&1 | tail -6 || true

@@ -23,6 +23,14 @@ const I18N = 'src/content/i18n';
 const LANGS = ['ko', 'ja', 'es', 'zh'];
 const LIST = process.argv.includes('--list');
 const TODAY = new Date().toISOString().slice(0, 10);
+// --ended-within=N: only events that ended in the last N days. The repair step
+// (publish.yml, alt-photos.yml) passes 7: a translation the translator cannot
+// turn stays on this audit's report, but is not re-billed twice a day for ever.
+// Since 12-03 the English of an ended guide is no longer rewritten first, so
+// the translator works from a present-tense source; 12 of 12 came back clean
+// on the first pass that day, and this bounds the case that does not.
+const WITHIN = Number((process.argv.find((a) => a.startsWith('--ended-within=')) || '').split('=')[1] || 0);
+const SINCE = WITHIN > 0 ? new Date(Date.parse(`${TODAY}T00:00:00Z`) - WITHIN * 864e5).toISOString().slice(0, 10) : '';
 
 // The verb lists live in lib so the test can reach them without re-running
 // this script (importing a scripts/*.mjs executes it).
@@ -71,6 +79,7 @@ for (const file of readdirSync(POSTS).filter((f) => f.endsWith('.md'))) {
   const start = dayOf(/^eventStartDate:.*$/m.exec(src)?.[0]);
   const day = end || start;
   if (!day || day >= TODAY) continue;
+  if (SINCE && day < SINCE) continue;
   // A quarantined post is not a published page. Counting its translations put 30
   // of 44 findings on pages no reader can reach, and sent the repair tool after
   // files translate-posts correctly refuses to touch (it skips drafts too).

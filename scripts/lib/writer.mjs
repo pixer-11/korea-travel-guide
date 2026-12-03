@@ -10,7 +10,7 @@ import { firstTell } from './ai-tells.mjs';
 import { HOUSE_STYLE } from './prose-style.mjs'; // the house rules every reader-facing generator shares (AGENTS.md)
 import { reflow } from '../../src/lib/paragraphs.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE } from '../../src/lib/ended-event-claims.mjs';
-import { upcomingPastTense } from './invented-outcomes.mjs';
+import { upcomingPastTense, endedPresentTense, splitSentences } from './invented-outcomes.mjs';
 
 const MODEL = process.env.WRITER_MODEL || 'claude-opus-5-5';
 
@@ -160,7 +160,15 @@ export const EVENT_TIMELESS_RULE = 'EVENT PAGES STAY ONLINE AFTER THE EVENT, so 
   // ("took place", "was held", "played Galaxy Arena") — true the day after,
   // false from publish day until the event. 17 upcoming guides went live that
   // way, Stray Kids and BIGBANG among them. Say which tense is wanted.
-  '(4) The guide is published BEFORE the event. State this edition as a schedule in the present tense: "takes place on", "runs from … to", "is held at", "plays Galaxy Arena on". NEVER the past tense for this edition ("took place", "was held", "ran", "played", "drew", "sold out"): it has not happened yet, and nobody here will see it happen. Past tense is only for earlier editions or the act\'s history.';
+  // 2026-12-03 (owner: "write it from the start so nothing has to be edited
+  // when it ends; just move it to the ended events"): the wording asked for
+  // above was "takes place on" / "runs from" / "is held at" — exactly what the
+  // ended-event check (endedPresentTense, 11-02) flags the day after. 454 of
+  // 587 upcoming guides carried it, each one an Opus rewrite and four full
+  // re-translations on the day it ended. A dated FACT is true on both days.
+  '(4) The guide is published BEFORE the event and stays online AFTER it. State this edition\'s schedule as a dated FACT that is true on both days: "The dates are December 4-6, 2026, at Yas Marina Circuit", "The Tokyo dates are January 16 and 17, 2027, and the venue is Tokyo Dome", "The schedule lists the final on December 6", "The programme covers three days, December 4-6", "The venue for all three days is Yas Marina Circuit". ' +
+  'Do NOT announce this edition as coming: no "takes place on", "is held on/at", "will be held", "kicks off", "runs from … to", "comes to", "returns to", "plays … on", "will play", "is set for", "is scheduled for" with this edition\'s date — each of those is false the morning after. ' +
+  'And NEVER the past tense for this edition ("took place", "was held", "ran", "played", "drew", "sold out"): it has not happened yet, and nobody here will see it happen. Past tense is only for earlier editions or the act\'s history. A habit of a recurring event may keep the present with a frequency word ("is held every December").';
 
 /**
  * The retry conversation, shaped the way the API demands: the assistant turn
@@ -228,10 +236,87 @@ export function pastTenseRetryMessages(prior, firstMsg, toolUseId, sentence) {
       role: 'user',
       content: [
         { type: 'tool_result', tool_use_id: toolUseId, content: 'Draft received. Revision requested below.' },
-        { type: 'text', text: 'Your draft reports this edition as if it had already happened: "' + sentence + '". The guide is published BEFORE the event. Resubmit the whole guide with every sentence about this edition in the present tense as a schedule ("takes place on", "runs from", "is held at", "plays … on"), changing nothing else. ' + EVENT_TIMELESS_RULE },
+        { type: 'text', text: 'Your draft reports this edition as if it had already happened: "' + sentence + '". The guide is published BEFORE the event. Resubmit the whole guide with every sentence about this edition stating its schedule as a dated fact in the present ("The dates are …", "The venue is …", "The schedule lists …"), changing nothing else. ' + EVENT_TIMELESS_RULE },
       ],
     },
   ];
+}
+
+/** Same conversation shape, for a schedule announced as coming ("takes place on …"). */
+export function stalePresentRetryMessages(prior, firstMsg, toolUseId, sentence) {
+  return [
+    ...priorTurns(prior),
+    { role: 'assistant', content: firstMsg.content },
+    {
+      role: 'user',
+      content: [
+        { type: 'tool_result', tool_use_id: toolUseId, content: 'Draft received. Revision requested below.' },
+        { type: 'text', text: 'Your draft announces this edition as coming: "' + sentence + '". The page stays online after the event, and that sentence is false the morning after. Resubmit the whole guide with every such sentence stating the schedule as a dated fact ("The dates are …", "The venue is …", "The schedule lists …") — not "takes place", "is held", "runs from", "kicks off", "comes to", and never the past tense — changing nothing else. ' + EVENT_TIMELESS_RULE },
+      ],
+    },
+  ];
+}
+
+const MONTH_NAMES = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+/** Month numbers named in a human date ("December 30, 2026 - January 2, 2027" → [12, 1]). */
+export function monthsNamed(date) {
+  const s = String(date || '').toLowerCase();
+  return MONTH_NAMES.map((m, i) => (new RegExp(`\\b${m}\\b`).test(s) ? i + 1 : 0)).filter(Boolean);
+}
+
+/**
+ * The first sentence that will be false the day after the event — the same
+ * jury the validator used on ended guides (endedPresentTense), asked at birth.
+ */
+export function eventStalePresent(out, year, months) {
+  const fields = [out?.quickAnswer, out?.description, out?.body, ...(Array.isArray(out?.faq) ? out.faq.map((f) => f?.a) : [])];
+  for (const t of fields) {
+    const hit = endedPresentTense(String(t || ''), year, months)[0];
+    if (hit) return hit.sentence;
+    const act = actAnnounced(String(t || ''), year, months);
+    if (act) return act;
+  }
+  return null;
+}
+
+// The concert form of the same announcement: "BIGBANG plays Kaohsiung National
+// Stadium on February 27 and 28, 2027" (the first trial draft under the new
+// rule, 12-03 — the old rule's own example was "plays Galaxy Arena on"). Asked
+// at birth only: the ended-guide jury is left as it was. Same scoping as
+// endedPresentTense — a sentence that names this edition (its year and no
+// other, or a day of the event's month) and is not about a habit.
+// "opens / starts / begins on" counts only when a DATE follows: "the route
+// begins on Marina Boulevard" is a place (review, 12-03).
+const ACT_WHEN = '(?:\\d|(?:mon|tues|wednes|thurs|fri|satur|sun)day|january|february|march|april|may|june|july|august|september|october|november|december)';
+const ACT_ANNOUNCED = new RegExp(`\\b(?:plays?|performs?|headlines?)\\s+(?:at\\s+|in\\s+|on\\s+)?(?:the\\s+)?(?:[A-Z]|\\d|two|three|four|five|six)|\\b(?:opens|starts|begins)\\s+on\\s+(?:the\\s+)?${ACT_WHEN}`, 'i');
+// The capital after the verb is checked case-sensitively (the pattern is not).
+const ACT_OBJECT = /^(?:plays?|performs?|headlines?)\s+(?:at\s+|in\s+|on\s+)?(?:the\s+)?(?:[A-Z]|\d|two|three|four|five|six)|^(?:opens|starts|begins)\s/;
+const HABIT = /\b(?:every|each|annually|yearly|usually|typically|traditionally|normally|generally|often)\b/i;
+export function actAnnounced(text, year, months) {
+  const y = String(year || '');
+  if (!/^\d{4}$/.test(y)) return null;
+  const alt = [...new Set([].concat(months).map((m) => MONTH_NAMES[Number(m) - 1]).filter(Boolean))].join('|');
+  const dayOfMonth = alt ? new RegExp(`\\b(?:(?:${alt})\\s+\\d{1,2}|\\d{1,2}\\s+(?:${alt}))\\b`, 'i') : null;
+  for (const line of String(text || '').split('\n')) {
+    if (/^\s*#/.test(line)) continue;
+    for (const raw of splitSentences(line)) {
+      const sentence = raw.replace(/\s+/g, ' ').trim();
+      const years = sentence.match(/\b(?:19|20)\d{2}\b/g) || [];
+      if (years.some((x) => x !== y)) continue;
+      if (!years.length && !(dayOfMonth && dayOfMonth.test(sentence))) continue;
+      if (HABIT.test(sentence)) continue;
+      const m = [...sentence.matchAll(new RegExp(ACT_ANNOUNCED.source, 'gi'))].find((x) => ACT_OBJECT.test(sentence.slice(x.index)));
+      if (!m) continue;
+      // "to play", "has played", "the songs the band plays on …": not an
+      // announcement. "will play … on" IS one (review, 12-03). "the order of
+      // play", "the play Hamlet": a noun.
+      const before = sentence.slice(0, m.index);
+      if (/\b(?:to|has|have|had|would|that|which|of|the|a|this|each)\s+$/i.test(before)) continue;
+      if (/\b(?:songs?|tracks?|set ?lists?|music|pieces?|repertoire)\b[^,;:]*$/i.test(before)) continue;
+      return sentence;
+    }
+  }
+  return null;
 }
 
 /** The first sentence that reports this edition in the past, or null. */
@@ -363,9 +448,21 @@ export async function writeArticle({ apiKey, title, region, country, category, f
   // comes from the facts' date or the title; without one there is nothing to
   // anchor "this edition" to, and the gate stays out of the way.
   const editionYear = category === 'event' ? `${facts?.date || ''} ${title || ''}`.match(/\b(20\d\d)\b/)?.[1] : null;
+  // Born-clean gate for the schedule announced as coming (2026-12-03): asked
+  // BEFORE the past-tense gate, so a correction that overshoots into "took
+  // place" is caught by the gate below. One retry, then ship with a log line —
+  // nothing rewrites it later (the ended box on the page carries the dates).
+  const staleLine = editionYear ? eventStalePresent(out, editionYear, monthsNamed(facts?.date)) : null;
+  if (staleLine) {
+    console.log('  (event draft announces this edition as coming: "' + staleLine.slice(0, 90) + '" - asking for a dated fact)');
+    if (await revise(stalePresentRetryMessages(history, msg, toolUse.id, staleLine))) {
+      const left = eventStalePresent(out, editionYear, monthsNamed(facts?.date));
+      if (left) console.log('  (event draft still announces this edition as coming after retry - shipping: "' + left.slice(0, 90) + '")');
+    }
+  }
   const pastLine = editionYear ? eventPastTense(out, editionYear) : null;
   if (pastLine) {
-    console.log('  (event draft reports this edition in the past: "' + pastLine.slice(0, 90) + '" - asking for the present tense)');
+    console.log('  (event draft reports this edition in the past: "' + pastLine.slice(0, 90) + '" - asking for a dated fact, not the past)');
     if (await revise(pastTenseRetryMessages(history, msg, toolUse.id, pastLine))) {
       const left = eventPastTense(out, editionYear);
       if (left) console.log('  (event draft still reports this edition in the past after retry - shipping; the daily validation lists it)');
