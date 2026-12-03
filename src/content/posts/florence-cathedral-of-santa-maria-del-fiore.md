@@ -27,7 +27,7 @@ place:
   name: Cathedral of Santa Maria del Fiore
   address: 'Piazza del Duomo, 50122 Firenze FI, Italy'
   rating: 4.8
-  userRatingsTotal: 111006
+  userRatingsTotal: 113138
   googleMapsUrl: >-
     https://maps.google.com/?cid=6165783601337790965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       outside.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 ## Why go
 

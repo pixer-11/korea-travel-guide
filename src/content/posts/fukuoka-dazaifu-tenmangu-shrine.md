@@ -26,7 +26,7 @@ place:
   name: Dazaifu Tenmangu Shrine
   address: '4-chōme-7-1 Saifu, Dazaifu, Fukuoka 818-0117, Japan'
   rating: 4.5
-  userRatingsTotal: 43984
+  userRatingsTotal: 45478
   googleMapsUrl: >-
     https://maps.google.com/?cid=13268960937318002327&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -107,7 +107,7 @@ faq:
       notable Kengo Kuma-designed Starbucks worth a quick stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 
 ## Why Dazaifu Tenmangu Matters

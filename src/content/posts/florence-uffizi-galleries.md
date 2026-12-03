@@ -25,7 +25,7 @@ place:
   name: Uffizi Galleries
   address: 'Piazzale degli Uffizi, 6, 50122 Firenze FI, Italy'
   rating: 4.7
-  userRatingsTotal: 94351
+  userRatingsTotal: 96383
   googleMapsUrl: >-
     https://maps.google.com/?cid=14834496294842582221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       pairing but needs its own separate ticket.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

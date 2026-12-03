@@ -27,7 +27,7 @@ place:
   name: Ohori Park
   address: 'Japan, 〒810-0051 Fukuoka, Chuo Ward, Ōhorikōen, 1 公園管理事務所'
   rating: 4.5
-  userRatingsTotal: 15431
+  userRatingsTotal: 16282
   googleMapsUrl: >-
     https://maps.google.com/?cid=14839213291318671256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       doable in a single half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

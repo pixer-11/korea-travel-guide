@@ -1,22 +1,28 @@
 ---
 title: 'Al-Bithnah Fort: Fujairah Travel Guide (4.3★)'
-description: Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20 minutes inland from Fujairah city, open daily 8am–4pm. 4.3★ (322 reviews) — what visitors say, hours, and tips.
+description: >-
+  Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20
+  minutes inland from Fujairah city, open daily 8am–4pm. 4.3★ (332 reviews) —
+  what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Fujairah
 category: attraction
 pubDate: '2026-08-20T09:36:48.054Z'
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg/1920px-Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg/1920px-Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg
     credit: 'Photo: Mike Che / Wikimedia Commons (CC BY-SA 3.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Side_View,_Fujairah,_UAE.jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Fujairah_Fort_Side_View,_Fujairah,_UAE.jpg
 place:
   id: ChIJ_WZMMI5U9D4RRJxScks68sI
   name: Al-Bithnah Fort
   address: 56PQ+H45 - Al Bithnah - Fujairah - United Arab Emirates
   rating: 4.3
-  userRatingsTotal: 322
-  googleMapsUrl: https://maps.google.com/?cid=14047354283436973124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 332
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14047354283436973124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.186389
   lng: 56.2378657
@@ -31,28 +37,50 @@ place:
 tags:
   - fujairah
   - historic site
-quickAnswer: Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20 minutes inland from Fujairah city, open daily 8am–4pm. It takes only 20-30 minutes to see, and since it's rarely crowded, any time in that window works — early morning is best if you want the light and heat on your side. Pair it with the nearby Bithnah archaeological tomb site for a fuller half-day trip.
+quickAnswer: >-
+  Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20
+  minutes inland from Fujairah city, open daily 8am–4pm. It takes only 20-30
+  minutes to see, and since it's rarely crowded, any time in that window works —
+  early morning is best if you want the light and heat on your side. Pair it
+  with the nearby Bithnah archaeological tomb site for a fuller half-day trip.
 faq:
   - q: How long should I spend at Al-Bithnah Fort?
-    a: About 20 to 30 minutes is enough to walk the exterior, climb the tower, and take in the wadi views. It's a compact site, not a half-day destination on its own.
+    a: >-
+      About 20 to 30 minutes is enough to walk the exterior, climb the tower,
+      and take in the wadi views. It's a compact site, not a half-day
+      destination on its own.
   - q: What are the opening hours?
-    a: The fort is open every day of the week, 8:00 AM to 4:00 PM. Hours are consistent across all seven days, but it's worth confirming before you drive out since schedules can change.
+    a: >-
+      The fort is open every day of the week, 8:00 AM to 4:00 PM. Hours are
+      consistent across all seven days, but it's worth confirming before you
+      drive out since schedules can change.
   - q: How do I get to Al-Bithnah Fort from Fujairah city?
-    a: It's about a 20-minute drive inland along the Wadi Ham road. There's no direct public transit, so a rental car or taxi is the most practical way to get there.
+    a: >-
+      It's about a 20-minute drive inland along the Wadi Ham road. There's no
+      direct public transit, so a rental car or taxi is the most practical way
+      to get there.
   - q: Is Al-Bithnah Fort crowded?
-    a: No — it's an under-the-radar site with light foot traffic, so you can visit comfortably at almost any point during opening hours without dealing with crowds.
+    a: >-
+      No — it's an under-the-radar site with light foot traffic, so you can
+      visit comfortably at almost any point during opening hours without dealing
+      with crowds.
   - q: What else is nearby worth visiting?
-    a: The Bithnah archaeological site, home to one of the oldest known tombs in the UAE, is close by and pairs well with the fort for a combined half-day trip.
+    a: >-
+      The Bithnah archaeological site, home to one of the oldest known tombs in
+      the UAE, is close by and pairs well with the fort for a combined half-day
+      trip.
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/48064788_LNGacHOyNa--OAK_8CrR6_9I5Kur6Z-yq2zuJCiyc70.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/48064788_LNGacHOyNa--OAK_8CrR6_9I5Kur6Z-yq2zuJCiyc70.jpg
   credit: 'Photo: Foursquare user content (Al Bithnah Fort)'
   license: foursquare
-  source: https://foursquare.com/v/4e9976908b81f319133dfba7
+  source: 'https://foursquare.com/v/4e9976908b81f319133dfba7'
   focus:
     x: 75
     'y': 40
+updatedDate: '2026-12-03'
 ---
 You come off the main road into Al-Bithnah village and the fort appears almost without warning, a squat, sand-colored tower rising off a rocky outcrop above a dry wadi bed. There's no ticket booth crowd, no tour buses idling out front. Just the fort, the mountains behind it, and the low hum of the village going about its day.
 

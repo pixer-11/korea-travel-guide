@@ -2,7 +2,7 @@
 title: 'Tlos Ruins: Fethiye Travel Guide (4.6★)'
 description: >-
   Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye,
-  near Saklıkent Gorge, open daily 8:30am–7:30pm. 4.6★ (4,848 reviews) — what
+  near Saklıkent Gorge, open daily 8:30am–7:30pm. 4.6★ (5,026 reviews) — what
   visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
@@ -24,7 +24,7 @@ place:
   name: Tlos Ruins
   address: 'Yakaköy, Saklıkent Yolu, 48850 Fethiye/Muğla, Türkiye'
   rating: 4.6
-  userRatingsTotal: 4848
+  userRatingsTotal: 5026
   googleMapsUrl: >-
     https://maps.google.com/?cid=643029271735501607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       the entrance kiosk, so bring water, a hat, and sun protection.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 
 You spot Tlos long before you reach it. The rock tombs cut into the cliff face above Yakaköy village look like doorways for giants, carved into limestone that glows orange in low light. This is one of the oldest and largest cities in ancient Lycia, and it still feels vast once you're inside.

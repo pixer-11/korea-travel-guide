@@ -12,7 +12,7 @@ place:
   name: Al-Farg'oniy haykali
   address: 'Al'' Fargoniy, Quva, Fergana Region, Uzbekistan'
   rating: 4.5
-  userRatingsTotal: 53
+  userRatingsTotal: 57
   googleMapsUrl: >-
     https://maps.google.com/?cid=5007000638641531870&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -52,7 +52,7 @@ faq:
       have the square largely to yourself.
 aiGenerated: true
 photoless: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

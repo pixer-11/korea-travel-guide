@@ -21,7 +21,7 @@ place:
     Umbrella Beach - Al Faseel Rd(E99) - Al Faseel - Fujairah - United Arab
     Emirates
   rating: 4.8
-  userRatingsTotal: 621
+  userRatingsTotal: 730
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=15192413988834966263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -98,7 +98,7 @@ faq:
       Fujairah Fort, Al Bidyah Mosque, or Fujairah Museum, all a short drive
       away.
 aiGenerated: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 ## Why go
 

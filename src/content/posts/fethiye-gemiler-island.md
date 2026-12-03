@@ -3,7 +3,7 @@ title: 'Gemiler Island: Fethiye Travel Guide (4.8★)'
 description: >-
   Gemiler Island, just off the Fethiye coast near Ölüdeniz, is a boat-only,
   uninhabited island scattered with Byzantine ruins — churches, barrel-vaulted
-  arcades, and a mysterious "Tomb of St. Nicholas. 4.8★ (744 reviews) — what
+  arcades, and a mysterious "Tomb of St. Nicholas. 4.8★ (766 reviews) — what
   visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
@@ -25,7 +25,7 @@ place:
   name: Gemiler Island
   address: 'Gemiler Adası, Okul Sok. 4/A, 48300 Fethiye/Muğla, Türkiye'
   rating: 4.8
-  userRatingsTotal: 744
+  userRatingsTotal: 766
   googleMapsUrl: >-
     https://maps.google.com/?cid=6788496572798375647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       trip or charter, which varies by operator and season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 ## Why Gemiler Island is worth the boat ride
 

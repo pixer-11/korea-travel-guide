@@ -27,7 +27,7 @@ place:
     8865+8GP Siliman University, Hibbard Ave, Dumaguete City, Negros Oriental,
     Philippines
   rating: 4.7
-  userRatingsTotal: 100
+  userRatingsTotal: 101
   googleMapsUrl: >-
     https://maps.google.com/?cid=12108401964109744860&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       from the main gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 ## Why go
 

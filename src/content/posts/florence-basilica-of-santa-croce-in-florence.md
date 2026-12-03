@@ -30,7 +30,7 @@ place:
   name: Basilica of Santa Croce in Florence
   address: 'Piazza di Santa Croce, 16, 50122 Firenze FI, Italy'
   rating: 4.8
-  userRatingsTotal: 42227
+  userRatingsTotal: 43348
   googleMapsUrl: >-
     https://maps.google.com/?cid=10340961167418266197&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       of which overlap with those other sights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 You feel Santa Croce before you see its famous facade. The piazza in front of it is one of Florence's largest open spaces, a flat expanse of grey stone that in the 16th century hosted calcio storico matches and public executions, and today hosts tourists photographing the church's green-and-white marble front, a 19th-century neo-Gothic addition, not original to the medieval building behind it.
 

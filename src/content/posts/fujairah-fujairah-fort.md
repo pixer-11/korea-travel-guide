@@ -24,7 +24,7 @@ place:
   name: Fujairah Fort
   address: 48QP+FRQ بجوار متحف - Al Sharyah - Fujairah - United Arab Emirates
   rating: 4.4
-  userRatingsTotal: 2739
+  userRatingsTotal: 2796
   googleMapsUrl: >-
     https://maps.google.com/?cid=12352422005674639885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       beaches around Al Aqah make good pairings for a fuller day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

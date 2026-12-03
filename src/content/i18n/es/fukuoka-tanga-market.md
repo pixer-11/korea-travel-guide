@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: fukuoka-tanga-market
-srcHash: '88c614d5de0b'
+srcHash: 'f18f8bcda416'
 title: 'Mercado de Tanga: guía de viaje de Fukuoka (4.0★)'
-description: En el distrito de Kokurakita, en Kitakyushu, el mercado de Tanga reúne más de 100 puestos bajo una galería cubierta. Es la versión de Kyushu del mercado Kuromon de Osaka, sin las multitudes de los viajes organizados extranjeros. Con una valoración de 4.0★ (5,739 reseñas), aquí encontrará qué opinan los visitantes, su horario y consejos prácticos.
+description: En el distrito de Kokurakita, en Kitakyushu, el mercado de Tanga reúne más de 100 puestos bajo una galería cubierta. Es la versión de Kyushu del mercado Kuromon de Osaka, sin las multitudes de los viajes organizados extranjeros. Con una valoración de 4.0★ (5,881 reseñas), aquí encontrará qué opinan los visitantes, su horario y consejos prácticos.
 quickAnswer: En el distrito de Kokurakita, en Kitakyushu, el mercado de Tanga reúne más de 100 puestos bajo una galería cubierta. Es la versión de Kyushu del mercado Kuromon de Osaka, sin las multitudes de los viajes organizados extranjeros. Si busca el pescado más fresco y espacio para moverse, vaya un día laborable por la mañana, entre las 10am y el mediodía. Los domingos permanece cerrado y el resto de los días cierra a las 5pm, así que conviene plantearlo como una salida de media mañana que se alarga hasta la hora de comer, nunca como un plan de tarde-noche. Para recorrerlo sin prisa basta con una hora, aunque necesitará más si piensa ir picoteando de puesto en puesto.
 faq:
   - q: ¿Cómo se llega al mercado de Tanga?

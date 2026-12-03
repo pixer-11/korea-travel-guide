@@ -1,47 +1,76 @@
 ---
-title: "Small Lagoon: El Nido Travel Guide (4.9★)"
-description: "Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat as part of El Nido's Tour A. Go early, before the mid-morning convoy of island-hopping boats arrives, and paddle a kayak through the narrow limestone gap into the enclosed pool beyond. 4.9★ (321 reviews) — what visitors say, hours, and tips."
-country: "Philippines"
-region: "El Nido"
-category: "hidden-gem"
-pubDate: "2026-08-12T08:56:44.658Z"
+title: 'Small Lagoon: El Nido Travel Guide (4.9★)'
+description: >-
+  Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat
+  as part of El Nido's Tour A. Go early, before the mid-morning convoy of
+  island-hopping boats arrives, and paddle a kayak through the narrow limestone
+  gap into the enclosed pool beyond. 4.9★ (320 reviews) — what visitors say,
+  hours, and tips.
+country: Philippines
+region: El Nido
+category: hidden-gem
+pubDate: '2026-08-12T08:56:44.658Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Small_lagoon.jpg/3840px-Small_lagoon.jpg"
-  credit: "Photo: Joewen bragasin / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Small_lagoon.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Small_lagoon.jpg/3840px-Small_lagoon.jpg
+  credit: 'Photo: Joewen bragasin / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Small_lagoon.jpg'
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Small_Lagoon%2C_El_Nido%2C_Philippines_%2836957476521%29.jpg/3840px-Small_Lagoon%2C_El_Nido%2C_Philippines_%2836957476521%29.jpg"
-    credit: "Photo: Fabio Achilli from Milano, Italy / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Small_Lagoon,_El_Nido,_Philippines_(36957476521).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Small_Lagoon%2C_El_Nido%2C_Philippines_%2836957476521%29.jpg/3840px-Small_Lagoon%2C_El_Nido%2C_Philippines_%2836957476521%29.jpg
+    credit: 'Photo: Fabio Achilli from Milano, Italy / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Small_Lagoon,_El_Nido,_Philippines_(36957476521).jpg
 place:
-  id: "ChIJQyNL44hTtjMRLmx3vHPd40Q"
-  name: "Small Lagoon"
-  address: "584C+GHR Miniloc Island, El Nido, Palawan, Philippines"
+  id: ChIJQyNL44hTtjMRLmx3vHPd40Q
+  name: Small Lagoon
+  address: '584C+GHR Miniloc Island, El Nido, Palawan, Philippines'
   rating: 4.9
-  userRatingsTotal: 321
-  googleMapsUrl: "https://maps.google.com/?cid=4964054703445339182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 320
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4964054703445339182&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 11.1563625
   lng: 119.3213906
 tags:
-  - "el nido"
-  - "hidden gem"
-quickAnswer: "Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat as part of El Nido's Tour A. Go early, before the mid-morning convoy of island-hopping boats arrives, and paddle a kayak through the narrow limestone gap into the enclosed pool beyond. Bring reef-safe sunscreen, water shoes, and cash for kayak rental — there's no dock, road, or shop out here."
+  - el nido
+  - hidden gem
+quickAnswer: >-
+  Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat
+  as part of El Nido's Tour A. Go early, before the mid-morning convoy of
+  island-hopping boats arrives, and paddle a kayak through the narrow limestone
+  gap into the enclosed pool beyond. Bring reef-safe sunscreen, water shoes, and
+  cash for kayak rental — there's no dock, road, or shop out here.
 faq:
-  - q: "How do I get to Small Lagoon?"
-    a: "By boat only, as part of El Nido's Tour A island-hopping route from El Nido town. The ride across Bacuit Bay takes about 30–40 minutes, and boats are booked through resorts or tour desks in town the day before."
-  - q: "Is there an entrance fee?"
-    a: "Small Lagoon is covered by El Nido's environmental fee, which most tour operators collect upfront, plus a small cash fee for kayak rental at the lagoon entrance itself."
-  - q: "What's the best time of day to visit?"
-    a: "Aim to arrive before 10am, ideally as the first stop on your tour, to beat the mid-morning bottleneck of boats converging on the narrow kayak entrance."
-  - q: "Do I need to swim or can I just kayak?"
-    a: "A kayak is the easiest way through the shallow rock channel, but confident swimmers can wade or swim in. Water shoes are recommended either way for the rocky, coral-scattered entrance."
-  - q: "What else is nearby on the same tour?"
-    a: "Small Lagoon is typically paired with Big Lagoon, Shimizu Island, and Seven Commandos Beach on the standard Tour A circuit around Bacuit Bay."
+  - q: How do I get to Small Lagoon?
+    a: >-
+      By boat only, as part of El Nido's Tour A island-hopping route from El
+      Nido town. The ride across Bacuit Bay takes about 30–40 minutes, and boats
+      are booked through resorts or tour desks in town the day before.
+  - q: Is there an entrance fee?
+    a: >-
+      Small Lagoon is covered by El Nido's environmental fee, which most tour
+      operators collect upfront, plus a small cash fee for kayak rental at the
+      lagoon entrance itself.
+  - q: What's the best time of day to visit?
+    a: >-
+      Aim to arrive before 10am, ideally as the first stop on your tour, to beat
+      the mid-morning bottleneck of boats converging on the narrow kayak
+      entrance.
+  - q: Do I need to swim or can I just kayak?
+    a: >-
+      A kayak is the easiest way through the shallow rock channel, but confident
+      swimmers can wade or swim in. Water shoes are recommended either way for
+      the rocky, coral-scattered entrance.
+  - q: What else is nearby on the same tour?
+    a: >-
+      Small Lagoon is typically paired with Big Lagoon, Shimizu Island, and
+      Seven Commandos Beach on the standard Tour A circuit around Bacuit Bay.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-03'
 ---
 
 ## Why Small Lagoon earns the name

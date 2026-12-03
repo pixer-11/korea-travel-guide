@@ -31,7 +31,7 @@ place:
     Hamad Bin Abdulla Rd - Fujairah City Center - Fujairah - United Arab
     Emirates
   rating: 4.1
-  userRatingsTotal: 3661
+  userRatingsTotal: 3712
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=7204596882635071138&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -109,7 +109,7 @@ faq:
       Museum, Al Bidyah Mosque, and the Fujairah Corniche are all easy to
       combine with a meal here.
 aiGenerated: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

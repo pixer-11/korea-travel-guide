@@ -28,7 +28,7 @@ place:
   name: Palazzo Vecchio
   address: 'P.za della Signoria, 50122 Firenze FI, Italy'
   rating: 4.7
-  userRatingsTotal: 25904
+  userRatingsTotal: 26404
   googleMapsUrl: >-
     https://maps.google.com/?cid=16492793057943902087&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       you want to guarantee a slot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 
 You see it before you reach the square: a rough-hewn stone tower punching 94 meters into the Florentine sky, off-center and asymmetrical in a way that no modern architect would allow. That crookedness is the point. Palazzo Vecchio wasn't built to be pretty. It was built to survive, a fortress for a government that genuinely feared being overthrown. Notice the machicolations along the top, the small windows, the sheer defensive bulk of it, and the whole building starts to read less like a museum and more like a bunker with frescoes inside.

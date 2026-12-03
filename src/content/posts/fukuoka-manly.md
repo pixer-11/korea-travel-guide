@@ -9,10 +9,11 @@ region: Fukuoka
 category: trendy
 pubDate: 2026-07-21T00:00:00.000Z
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/146963046_1d5B5BfUldW4Mu6Hbe4nn4caSIXklUdmfHIA_6RaUCI.jpg"
-    credit: "Photo: Foursquare user content (Australian Cafe & Bar Manly)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b5b26f3f964a520dae628e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/146963046_1d5B5BfUldW4Mu6Hbe4nn4caSIXklUdmfHIA_6RaUCI.jpg
+    credit: 'Photo: Foursquare user content (Australian Cafe & Bar Manly)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b5b26f3f964a520dae628e3'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/81002774_x_ji6d2X6LgOdAwWt7uq6Nx85lMltF8iAdrMgg2WF3A.jpg
@@ -27,7 +28,7 @@ place:
   name: Manly
   address: 'Japan, 〒810-0021 Fukuoka, Chuo Ward, Imaizumi, 1-chōme−18−５５ 天神南ロイヤルハイツ 1F'
   rating: 4.5
-  userRatingsTotal: 1531
+  userRatingsTotal: 1590
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=1438667526739351486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -63,20 +64,38 @@ place:
 tags:
   - fukuoka
   - trendy cafe
-quickAnswer: Manly is an Australian-themed all-day café in Imaizumi, a short walk south of Tenjin, best known for fluffy ricotta hotcakes, all-day breakfast plates, and meat pies. Go on a weekday morning or mid-afternoon to snag one of the small outdoor tables and avoid the weekend brunch queue; it's mid-range for the city, and plan on 45–75 minutes for a relaxed sit-down meal.
+quickAnswer: >-
+  Manly is an Australian-themed all-day café in Imaizumi, a short walk south of
+  Tenjin, best known for fluffy ricotta hotcakes, all-day breakfast plates, and
+  meat pies. Go on a weekday morning or mid-afternoon to snag one of the small
+  outdoor tables and avoid the weekend brunch queue; it's mid-range for the
+  city, and plan on 45–75 minutes for a relaxed sit-down meal.
 faq:
   - q: How do I get to Manly in Fukuoka?
-    a: Walk about 5–7 minutes east from Tenjin Minami Station (Nanakuma Line) into Imaizumi, or about 10–12 minutes south from Tenjin/Nishitetsu Fukuoka Station through the Imaizumi shopping streets.
+    a: >-
+      Walk about 5–7 minutes east from Tenjin Minami Station (Nanakuma Line)
+      into Imaizumi, or about 10–12 minutes south from Tenjin/Nishitetsu Fukuoka
+      Station through the Imaizumi shopping streets.
   - q: What is Manly known for?
-    a: It's an Australian-themed café known for ricotta hotcakes, meat pies, and hearty all-day breakfast plates, served in a rustic interior with outdoor seating — a change of pace from Fukuoka's typical souffle-pancake cafés.
+    a: >-
+      It's an Australian-themed café known for ricotta hotcakes, meat pies, and
+      hearty all-day breakfast plates, served in a rustic interior with outdoor
+      seating — a change of pace from Fukuoka's typical souffle-pancake cafés.
   - q: How much does a meal cost?
-    a: It's mid-range for a Fukuoka café; confirm current menu prices on-site as they can change.
+    a: >-
+      It's mid-range for a Fukuoka café; confirm current menu prices on-site as
+      they can change.
   - q: How long should I plan to stay?
-    a: Most visits run 45–75 minutes for a full sit-down meal, longer if you're claiming an outdoor table on a nice day.
+    a: >-
+      Most visits run 45–75 minutes for a full sit-down meal, longer if you're
+      claiming an outdoor table on a nice day.
   - q: When is the best time to visit to avoid crowds?
-    a: Weekday mornings right at opening (11am) through noon are calmer; weekend brunch hours, especially Saturday midday, are the busiest given its strong local following.
+    a: >-
+      Weekday mornings right at opening (11am) through noon are calmer; weekend
+      brunch hours, especially Saturday midday, are the busiest given its strong
+      local following.
 aiGenerated: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 ## Why Manly stands out in Fukuoka's café scene
 

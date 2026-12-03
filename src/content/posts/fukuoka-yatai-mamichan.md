@@ -20,9 +20,9 @@ place:
   id: ChIJo-IIvI-RQTUR04hr5CDJZNo
   name: Yatai Mamichan
   address: 'Japan, 〒810-0001 Fukuoka, Chuo Ward, Tenjin, 2-chōme−13−１ 昭和通り側'
-  rating: 4.3
-  userRatingsTotal: 638
-  priceLevel: 2
+  rating: 4.2
+  userRatingsTotal: 667
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=15736924141047744723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -74,7 +74,7 @@ faq:
       also within a few minutes on foot.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

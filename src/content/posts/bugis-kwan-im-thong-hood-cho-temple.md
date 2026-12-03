@@ -1,43 +1,50 @@
 ---
-title: "Kwan Im Thong Hood Cho Temple: Bugis Travel Guide (4.7★)"
-description: "Kwan Im Thong Hood Cho Temple sits on Waterloo Street in Bugis, open daily 7am–6:30pm. 4.7★ (8,260 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Bugis"
-category: "attraction"
-pubDate: "2026-09-02T10:40:58.837Z"
+title: 'Kwan Im Thong Hood Cho Temple: Bugis Travel Guide (4.7★)'
+description: >-
+  Kwan Im Thong Hood Cho Temple sits on Waterloo Street in Bugis, open daily
+  7am–6:30pm. 4.7★ (8,390 reviews) — what visitors say, hours, and tips.
+country: Singapore
+region: Bugis
+category: attraction
+pubDate: '2026-09-02T10:40:58.837Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kwan_Im_Thong_Hood_Cho_Temple_%E8%A7%80%E9%9F%B3%E5%A0%82%E4%BD%9B%E7%A5%96%E5%BB%9F_%282025%29_-_img_09.jpg/1920px-Kwan_Im_Thong_Hood_Cho_Temple_%E8%A7%80%E9%9F%B3%E5%A0%82%E4%BD%9B%E7%A5%96%E5%BB%9F_%282025%29_-_img_09.jpg"
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Kwan_Im_Thong_Hood_Cho_Temple_%E8%A7%80%E9%9F%B3%E5%A0%82%E4%BD%9B%E7%A5%96%E5%BB%9F_(2025)_-_img_09.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kwan_Im_Thong_Hood_Cho_Temple_%E8%A7%80%E9%9F%B3%E5%A0%82%E4%BD%9B%E7%A5%96%E5%BB%9F_%282025%29_-_img_09.jpg/1920px-Kwan_Im_Thong_Hood_Cho_Temple_%E8%A7%80%E9%9F%B3%E5%A0%82%E4%BD%9B%E7%A5%96%E5%BB%9F_%282025%29_-_img_09.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Kwan_Im_Thong_Hood_Cho_Temple_%E8%A7%80%E9%9F%B3%E5%A0%82%E4%BD%9B%E7%A5%96%E5%BB%9F_(2025)_-_img_09.jpg
   focus:
     x: 55
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kwan_Im_Thong_Hood_Cho_Temple%2C_Singapore_-_20080829.jpg/3840px-Kwan_Im_Thong_Hood_Cho_Temple%2C_Singapore_-_20080829.jpg"
-    credit: "Photo: Ibnuyahya. / Wikimedia Commons (CC BY 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Kwan_Im_Thong_Hood_Cho_Temple,_Singapore_-_20080829.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kwan_Im_Thong_Hood_Cho_Temple%2C_Singapore_-_20080829.jpg/3840px-Kwan_Im_Thong_Hood_Cho_Temple%2C_Singapore_-_20080829.jpg
+    credit: 'Photo: Ibnuyahya. / Wikimedia Commons (CC BY 3.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Kwan_Im_Thong_Hood_Cho_Temple,_Singapore_-_20080829.jpg
 place:
-  id: "ChIJSXU0BrsZ2jER4HhOboVXKJ0"
-  name: "Kwan Im Thong Hood Cho Temple"
-  address: "178 Waterloo St, Singapore 187964"
+  id: ChIJSXU0BrsZ2jER4HhOboVXKJ0
+  name: Kwan Im Thong Hood Cho Temple
+  address: '178 Waterloo St, Singapore 187964'
   rating: 4.7
-  userRatingsTotal: 8260
-  googleMapsUrl: "https://maps.google.com/?cid=11324397493616015584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 8390
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11324397493616015584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3008575999999998
   lng: 103.8529932
   openingHours:
-    - "Monday: 7:00 AM – 6:30 PM"
-    - "Tuesday: 7:00 AM – 6:30 PM"
-    - "Wednesday: 7:00 AM – 6:30 PM"
-    - "Thursday: 7:00 AM – 6:30 PM"
-    - "Friday: 7:00 AM – 6:30 PM"
-    - "Saturday: 7:00 AM – 6:30 PM"
-    - "Sunday: 7:00 AM – 6:30 PM"
+    - 'Monday: 7:00 AM – 6:30 PM'
+    - 'Tuesday: 7:00 AM – 6:30 PM'
+    - 'Wednesday: 7:00 AM – 6:30 PM'
+    - 'Thursday: 7:00 AM – 6:30 PM'
+    - 'Friday: 7:00 AM – 6:30 PM'
+    - 'Saturday: 7:00 AM – 6:30 PM'
+    - 'Sunday: 7:00 AM – 6:30 PM'
   busyness:
-    updated: 2026-09-02
+    updated: 2026-09-02T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -54,24 +61,40 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_304a4b58566f624f68483452456a325a737242305558534a496843"
+    venueId: ven_304a4b58566f624f68483452456a325a737242305558534a496843
 tags:
-  - "bugis"
-  - "historic site"
-quickAnswer: "Kwan Im Thong Hood Cho Temple sits on Waterloo Street in Bugis, open daily 7am–6:30pm. It's a heavily visited Chinese Buddhist temple, so weekends between 10am and 5pm draw the thickest crowds; arriving at 7–8am on a weekend or basically any weekday keeps it calm. No entry fee, and Bugis MRT is a five-minute walk."
+  - bugis
+  - historic site
+quickAnswer: >-
+  Kwan Im Thong Hood Cho Temple sits on Waterloo Street in Bugis, open daily
+  7am–6:30pm. It's a heavily visited Chinese Buddhist temple, so weekends
+  between 10am and 5pm draw the thickest crowds; arriving at 7–8am on a weekend
+  or basically any weekday keeps it calm. No entry fee, and Bugis MRT is a
+  five-minute walk.
 faq:
-  - q: "What are the opening hours?"
-    a: "Daily, 7:00 AM to 6:30 PM, with no variation by day of the week."
-  - q: "Is there an entrance fee?"
-    a: "No, entry is free; bring small change if you'd like to donate or buy incense from the stalls outside."
-  - q: "When is it quietest?"
-    a: "Weekday mornings through the whole day are calm; on weekends, the narrow quiet window is 7am–8am, before the 10am–5pm rush sets in."
-  - q: "How do I get there?"
-    a: "It's on Waterloo Street, Bugis: about a 2-minute walk from Bras Basah MRT (Circle Line) or 5-7 minutes from Bugis MRT (exit B, East-West/Downtown Lines)."
-  - q: "How long should I plan for the visit?"
-    a: "Twenty to thirty minutes covers the main hall and courtyard; add time if you want a fortune-stick reading or want to browse the Waterloo Street stalls."
+  - q: What are the opening hours?
+    a: 'Daily, 7:00 AM to 6:30 PM, with no variation by day of the week.'
+  - q: Is there an entrance fee?
+    a: >-
+      No, entry is free; bring small change if you'd like to donate or buy
+      incense from the stalls outside.
+  - q: When is it quietest?
+    a: >-
+      Weekday mornings through the whole day are calm; on weekends, the narrow
+      quiet window is 7am–8am, before the 10am–5pm rush sets in.
+  - q: How do I get there?
+    a: >-
+      It's on Waterloo Street, Bugis: about a 2-minute walk from Bras Basah MRT
+      (Circle Line) or 5-7 minutes from Bugis MRT (exit B, East-West/Downtown
+      Lines).
+  - q: How long should I plan for the visit?
+    a: >-
+      Twenty to thirty minutes covers the main hall and courtyard; add time if
+      you want a fortune-stick reading or want to browse the Waterloo Street
+      stalls.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-03'
 ---
 ## Waterloo Street's main draw
 

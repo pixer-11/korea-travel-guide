@@ -3,7 +3,7 @@ title: 'Tanga Market: Fukuoka Travel Guide (4.0★)'
 description: >-
   Tanga Market is a 100-plus-stall covered arcade in Kokurakita Ward, Kitakyushu
   — Kyushu's answer to Osaka's Kuromon, minus the crowds of foreign package
-  tours. 4.0★ (5,739 reviews) — what visitors say, hours, and tips.
+  tours. 4.0★ (5,881 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Fukuoka
 category: hidden-gem
@@ -25,7 +25,7 @@ place:
   name: Tanga Market
   address: '4-chōme-2-18 Uomachi, Kokurakita Ward, Kitakyushu, Fukuoka 802-0006, Japan'
   rating: 4
-  userRatingsTotal: 5739
+  userRatingsTotal: 5881
   googleMapsUrl: >-
     https://maps.google.com/?cid=18374036434297552873&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       everything shuts by 5pm and there's no evening or dinner service.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 ## Why Tanga Market is worth the detour
 

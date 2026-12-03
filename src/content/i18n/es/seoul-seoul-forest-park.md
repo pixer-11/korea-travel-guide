@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seoul-seoul-forest-park
-srcHash: '611845f038f0'
+srcHash: 'dd4d0a91494b'
 title: 'Parque Forestal de Seúl (Seoul Forest Park): Guía de viaje (4,6★)'
-description: 'El Parque Forestal de Seúl (Seoul Forest, en Seongdong-gu) es un parque público gratuito y abierto las 24 horas junto al río Han, conocido sobre todo por su recinto de ciervos, su jardín de mariposas, su jardín de rosas y sus sendas para bicicleta a orillas del río. 4,6★ (10.886 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Parque Forestal de Seúl (Seoul Forest, en Seongdong-gu) es un parque público gratuito y abierto las 24 horas junto al río Han, conocido sobre todo por su recinto de ciervos, su jardín de mariposas, su jardín de rosas y sus sendas para bicicleta a orillas del río. 4,6★ (11.106 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Forestal de Seúl (Seoul Forest, en Seongdong-gu) es un parque público gratuito y abierto las 24 horas junto al río Han, conocido sobre todo por su recinto de ciervos, su jardín de mariposas, su jardín de rosas y sus sendas para bicicleta a orillas del río. Es muy popular, especialmente los fines de semana, por lo que las mañanas de entre semana son el momento más tranquilo para visitarlo. No se necesita entrada, pero conviene confirmar en la web oficial de Seoul Forest los horarios de las exposiciones especiales antes de ir.
 faq:
   - q: ¿Cómo se llega al Parque Forestal de Seúl?

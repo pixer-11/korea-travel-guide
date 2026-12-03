@@ -1,30 +1,40 @@
 ---
 title: 'Sapporo Beer Museum: Travel Guide (4.3★)'
-description: The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum, housed in a red-brick former brewery near Sapporo Garden Park. 4.3★ (18,372 reviews) — what visitors say, hours, and tips.
+description: >-
+  The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum,
+  housed in a red-brick former brewery near Sapporo Garden Park. 4.3★ (19,156
+  reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction
 pubDate: '2026-09-01T10:44:08.019Z'
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/a/a6/Sapporo_Beer_Museum.jpg"
-    credit: "Photo: MIKI Yoshihito derivative work: MrPanyGoff / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Sapporo_Beer_Museum.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/a/a6/Sapporo_Beer_Museum.jpg
+    credit: >-
+      Photo: MIKI Yoshihito derivative work: MrPanyGoff / Wikimedia Commons (CC
+      BY 2.0)
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Sapporo_Beer_Museum.jpg'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/146031718_6VMVLnbJuEr_Bb_LrdRrNgfRsiato7W-7e8YdT4G6Bw.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/146031718_6VMVLnbJuEr_Bb_LrdRrNgfRsiato7W-7e8YdT4G6Bw.jpg
   credit: 'Photo: Foursquare user content (Sapporo Beer Museum (サッポロビール博物館))'
   license: foursquare
-  source: https://foursquare.com/v/4b6d0103f964a52087622ce3
+  source: 'https://foursquare.com/v/4b6d0103f964a52087622ce3'
   focus:
     x: 30
     'y': 30
 place:
   id: ChIJ0fYsL4QpC18Ry-fF7_rGYBM
   name: Sapporo Beer Museum
-  address: 9-chōme-1-1 Kita 7 Jōhigashi, Higashi Ward, Sapporo, Hokkaido 065-8633, Japan
+  address: >-
+    9-chōme-1-1 Kita 7 Jōhigashi, Higashi Ward, Sapporo, Hokkaido 065-8633,
+    Japan
   rating: 4.3
-  userRatingsTotal: 18372
-  googleMapsUrl: https://maps.google.com/?cid=1396334665551701963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 19156
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1396334665551701963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.0714671
   lng: 141.3689124
@@ -40,20 +50,36 @@ place:
 tags:
   - sapporo
   - museum
-quickAnswer: The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum, housed in a red-brick former brewery near Sapporo Garden Park. Admission to the exhibits is free, daily 11:00 AM–5:30 PM, though paid tastings and tours cost extra. It's very popular with tour groups, so aim for right at opening or later afternoon to avoid the crush.
+quickAnswer: >-
+  The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum,
+  housed in a red-brick former brewery near Sapporo Garden Park. Admission to
+  the exhibits is free, daily 11:00 AM–5:30 PM, though paid tastings and tours
+  cost extra. It's very popular with tour groups, so aim for right at opening or
+  later afternoon to avoid the crush.
 faq:
   - q: Is admission to the Sapporo Beer Museum free?
-    a: Yes, entry to the exhibit floors is free. You only pay for guided tours and for beer tastings in the separate tasting hall.
+    a: >-
+      Yes, entry to the exhibit floors is free. You only pay for guided tours
+      and for beer tastings in the separate tasting hall.
   - q: How do I get to the Sapporo Beer Museum from Sapporo Station?
-    a: It's about a 10-15 minute walk from the east side of JR Sapporo Station, or a short streetcar/taxi ride if you prefer not to walk.
+    a: >-
+      It's about a 10-15 minute walk from the east side of JR Sapporo Station,
+      or a short streetcar/taxi ride if you prefer not to walk.
   - q: How long should I spend there?
-    a: Plan on about 45-60 minutes for the self-guided exhibits, plus extra time for a tasting. Two hours total covers most visits comfortably.
+    a: >-
+      Plan on about 45-60 minutes for the self-guided exhibits, plus extra time
+      for a tasting. Two hours total covers most visits comfortably.
   - q: What's the best time to visit to avoid crowds?
-    a: Arrive right at the 11:00 AM opening or go in the last hour before the 5:30 PM close; tour groups tend to fill the middle of the day.
+    a: >-
+      Arrive right at the 11:00 AM opening or go in the last hour before the
+      5:30 PM close; tour groups tend to fill the middle of the day.
   - q: What beer should I try at the tasting?
-    a: Order Sapporo Classic, a maltier Hokkaido-only beer you won't easily find elsewhere in Japan, plus any seasonal limited release on the menu.
+    a: >-
+      Order Sapporo Classic, a maltier Hokkaido-only beer you won't easily find
+      elsewhere in Japan, plus any seasonal limited release on the menu.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-03'
 ---
 This is where Japanese beer actually started, and the building makes no attempt to hide its age. The Sapporo Beer Museum occupies a former sugar-then-beer factory dating to 1890, all dark red brick and iron trusses, on the northeast edge of central Sapporo in Higashi Ward.
 

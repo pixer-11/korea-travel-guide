@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bugis-kwan-im-thong-hood-cho-temple
-srcHash: '4a9201b1e717'
+srcHash: 'effe39dc0dbd'
 title: 观音堂佛祖庙：武吉士（Bugis）旅行指南（4.7★）
-description: 观音堂佛祖庙位于武吉士（Bugis）滑铁卢街（Waterloo Street），每日7:00至18:30开放。4.7星（8,260条评价）——游客怎么说、开放时间与实用贴士。
+description: 观音堂佛祖庙位于武吉士（Bugis）滑铁卢街（Waterloo Street），每日7:00至18:30开放。4.7星（8,390条评价）——游客怎么说、开放时间与实用贴士。
 quickAnswer: 观音堂佛祖庙坐落在武吉士（Bugis）的滑铁卢街（Waterloo Street）上，每天早上7点开到晚上6点半。作为一座香火极旺的华人佛寺，周末上午10点到下午5点这段时间人潮最为拥挤；若想清静些，不妨选在周末早上7点到8点前往，平日几乎任何时段都比较从容。参观无需门票，从武吉士地铁站步行过去大约五分钟。
 faq:
   - q: 开放时间是几点到几点？

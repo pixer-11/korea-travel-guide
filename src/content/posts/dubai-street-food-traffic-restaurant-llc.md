@@ -19,10 +19,10 @@ place:
   id: ChIJ31WuXr5tXz4RIioQ2iy_E1s
   name: Street Food Traffic Restaurant LLC
   address: >-
-    Midtown by Deyaar - AFNAN 01 Midtown by Deyaar - Shop 1 - معيصم الأولى -
+    Midtown by Deyaar - AFNAN 1 - Midtown by Deyaar - Shop 1 - معيصم الأولى -
     Dubai Production City - دبي - United Arab Emirates
   rating: 4.7
-  userRatingsTotal: 696
+  userRatingsTotal: 726
   googleMapsUrl: >-
     https://maps.google.com/?cid=6562799281366903330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       media-district area also close by.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 ---
 
 ## Why go

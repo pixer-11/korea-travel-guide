@@ -1,8 +1,8 @@
 ---
-title: 'Shees Park: Sharjah Travel Guide (4.4★)'
+title: 'Shees Park: Sharjah Travel Guide (4.5★)'
 description: >-
   Shees Park sits just off the Al Dhaid–Masafi mountain road, on the
-  Sharjah/Fujairah border, and it's open daily from 8am to 10pm. 4.4★ (6,665
+  Sharjah/Fujairah border, and it's open daily from 8am to 10pm. 4.5★ (6,790
   reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Sharjah
@@ -28,8 +28,8 @@ place:
   id: ChIJXXq2kMBN9D4R94C3n7ebSJ4
   name: Shees Park
   address: Al Dhaid Rd - Shees - Sharjah - United Arab Emirates
-  rating: 4.4
-  userRatingsTotal: 6665
+  rating: 4.5
+  userRatingsTotal: 6790
   googleMapsUrl: >-
     https://maps.google.com/?cid=11405537269276705015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       use of the lawns, walking paths, and picnic or barbecue areas.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 ## Why go
 

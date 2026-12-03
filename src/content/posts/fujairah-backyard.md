@@ -19,8 +19,8 @@ place:
   id: ChIJIa15PgBX9D4RBzUOtfqf-zk
   name: Backyard
   address: 49X4+F3V - Al Faseel - Fujairah - United Arab Emirates
-  rating: 4.7
-  userRatingsTotal: 186
+  rating: 4.6
+  userRatingsTotal: 217
   googleMapsUrl: >-
     https://maps.google.com/?cid=4178108978444514567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       short drive away, making Backyard an easy add-on to a half-day loop of
       Fujairah City's historic and waterfront sights.
 aiGenerated: true
-updatedDate: '2026-09-01'
+updatedDate: '2026-12-03'
 draft: true
 ---
 

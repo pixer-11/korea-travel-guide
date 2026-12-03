@@ -3,7 +3,7 @@ title: 'Ohori Park Japanese Garden: Fukuoka Travel Guide (4.5★)'
 description: >-
   Ohori Park Japanese Garden is a small, walled 1.2-acre garden tucked inside
   Fukuoka's larger Ohori Park in Chuo Ward, open Tuesday to Sunday 9am–6pm
-  (closed Mondays). 4.5★ (1,278 reviews) — what visitors say, hours, and tips.
+  (closed Mondays). 4.5★ (1,353 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Fukuoka
 category: attraction
@@ -31,7 +31,7 @@ place:
   name: Ohori Park Japanese Garden
   address: '1-7 Ōhorikōen, Chuo Ward, Fukuoka, 810-0051, Japan'
   rating: 4.5
-  userRatingsTotal: 1278
+  userRatingsTotal: 1353
   googleMapsUrl: >-
     https://maps.google.com/?cid=3684926055179100047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       Museum are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-03'
 ---
 You step through a plain wooden gate off the main park path, and the traffic noise from Ohori Park's outer loop just falls away. Inside, gravel paths curve around a series of ponds, clipped pines lean at practiced angles, and a stone lantern marks the turn toward the teahouse. It's a pocket garden, only about 1.2 acres, but it's laid out so you can't see the whole thing at once, every bend hides the next view.
 
