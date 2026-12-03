@@ -14188,6 +14188,12 @@
   "reasonKo": null,
   "at": "2026-08-14T16:51:02.278Z"
  },
+ "harbin-saint-sophia-s-church\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/%E8%81%96%E7%B4%A2%E8%8F%B2%E4%BA%9E%E6%95%99%E5%A0%82_Saint_Sophia_Cathedral_-_panoramio_%281%29.jpg": {
+  "slug": "harbin-saint-sophia-s-church",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Byzantine dome and crosses of Saint Sophia's Church",
+  "at": "2026-12-03T07:40:36.036Z"
+ },
  "harbin-taiyangdao-park\u0001https://upload.wikimedia.org/wikipedia/commons/b/bc/Taiyangdao_Park_%E5%A4%AA%E9%99%BD%E5%B3%B6%E5%85%AC%E5%9C%92_-_panoramio.jpg": {
   "slug": "harbin-taiyangdao-park",
   "verdict": "MATCH",
@@ -15800,6 +15806,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior of the red brick historic gallery building",
   "at": "2026-11-26T07:50:33.636Z"
+ },
+ "hsinchu-hsinchu-moat-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Hsinchu_City_Moat_Park-20250329.jpg/3840px-Hsinchu_City_Moat_Park-20250329.jpg": {
+  "slug": "hsinchu-hsinchu-moat-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows moat, stone bridge, park setting in Taiwan",
+  "at": "2026-12-03T07:40:36.137Z"
  },
  "hsinchu-hsinchu-zoo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/New_gate_1_of_Hsinchu_Zoo_2020.jpg/1920px-New_gate_1_of_Hsinchu_Zoo_2020.jpg": {
   "slug": "hsinchu-hsinchu-zoo",
@@ -18624,6 +18636,12 @@
   "reason": "publish gate: Iconic Petra Monastery facade, representative hero shot",
   "at": "2026-08-26T08:10:18.331Z"
  },
+ "jordan-sky-corridor-sightseeing-deck\u0001https://fastly.4sqi.net/img/general/original/84453337_RopRd-zP4KlvUVf0nTpYkk3Bp_arroAeQ8QDng3LJKU.jpg": {
+  "slug": "jordan-sky-corridor-sightseeing-deck",
+  "verdict": "MATCH",
+  "reason": "publish gate: View from sightseeing deck showing skyline and harbor",
+  "at": "2026-12-03T07:40:36.179Z"
+ },
  "jordan-spicy-salt-hk\u0001https://upload.wikimedia.org/wikipedia/commons/6/62/HK_night_%E4%BD%90%E6%95%A6_Jordan_%E5%81%89%E6%99%B4%E8%A1%97_31_Wai_Ching_Street_shop_Spicy_Salt_July_2022_Px3_02.jpg": {
   "slug": "jordan-spicy-salt-hk",
   "verdict": "MATCH",
@@ -19827,6 +19845,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Recognizable New Market exterior with clock tower and signage",
   "at": "2026-09-26T07:49:10.258Z"
+ },
+ "kolkata-roastery-coffee-house-kolkata\u0001https://fastly.4sqi.net/img/general/original/85593762_cYK_wcIrjB4C40SFqSDitJLBUyofJf32wHf4BtpO3pY.jpg": {
+  "slug": "kolkata-roastery-coffee-house-kolkata",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows roastery equipment and coffee counter interior clearly",
+  "at": "2026-12-03T07:40:36.091Z"
  },
  "kolkata-tata-steel-india-rapid-blitz-chess\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Divya_Deshmukh_at_the_Tata_Steel_Chess_Tournament_2024.jpg/3840px-Divya_Deshmukh_at_the_Tata_Steel_Chess_Tournament_2024.jpg": {
   "slug": "kolkata-tata-steel-india-rapid-blitz-chess",
@@ -32522,6 +32546,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows flag square with Malaysian flags, representative view",
   "at": "2026-11-03T07:54:01.825Z"
+ },
+ "putrajaya-seri-perdana-bridge\u0001https://fastly.4sqi.net/img/general/original/3934850_1mNkjlHwPUrNusOsrqxPbFMILe49Jn00YrMUYhGoe2U.jpg": {
+  "slug": "putrajaya-seri-perdana-bridge",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows bridge with decorative arches, lamps, matching Putrajaya architecture",
+  "at": "2026-12-03T07:40:35.969Z"
  },
  "putrajaya-seri-wawasan-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Jambatan_Seri_Wawasan_4493633704_3cbff54de1.jpg/1920px-Jambatan_Seri_Wawasan_4493633704_3cbff54de1.jpg": {
   "slug": "putrajaya-seri-wawasan-bridge",

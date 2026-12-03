@@ -42957,5 +42957,89 @@
   "registerBreak": false,
   "worst": "引座员会把每位观众领到对号的座位上。按阿根廷观众的传统，通常会给他们一点比索作为小费。",
   "at": "2026-12-02T07:59:06.953Z"
+ },
+ "es/harbin-saint-sophia-s-church": {
+  "hash": "ddd92a821e83",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El frío agota enseguida la batería del móvil, así que guárdelo en un bolsillo interior.",
+  "at": "2026-12-03T07:43:15.259Z"
+ },
+ "es/hsinchu-hsinchu-moat-park": {
+  "hash": "26c5bf6bd1ab",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según la previsión de afluencia habitual de BestTime, la franja más tranquila del fin de semana va de 7am a 8am.",
+  "at": "2026-12-03T07:43:16.331Z"
+ },
+ "es/jordan-sky-corridor-sightseeing-deck": {
+  "hash": "7ac8819e35fd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "La mayoría de la gente pasa por debajo maleta en mano sin reparar en él.",
+  "at": "2026-12-03T07:43:17.464Z"
+ },
+ "ja/harbin-saint-sophia-s-church": {
+  "hash": "9dd55a43c9a8",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-03T07:43:18.337Z"
+ },
+ "ja/hsinchu-hsinchu-moat-park": {
+  "hash": "12c81edac11c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "古いのは運河そのものだけです。その周りはすべて、街が堀と共に暮らすすべを身につけてきた跡といえます。",
+  "at": "2026-12-03T07:43:29.305Z"
+ },
+ "ja/jordan-sky-corridor-sightseeing-deck": {
+  "hash": "a51efa5e072f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "エスカレーターや通路をふさがないようにしましょう。写真を撮るときは、動くエスカレーターの降り口ではなく",
+  "at": "2026-12-03T07:43:30.487Z"
+ },
+ "ko/harbin-saint-sophia-s-church": {
+  "hash": "c2fb19409aec",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "돔 위에 눈이 쌓이면 성당은 러시아의 겨울 카드 속 풍경처럼 보입니다.",
+  "at": "2026-12-03T07:43:35.636Z"
+ },
+ "ko/hsinchu-hsinchu-moat-park": {
+  "hash": "312cd2d87fec",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "베스트타임의 평소 유동 인구 예측에 따르면 주말에 가장 한산한 때는 오전 7시부터 8시까지입니다.",
+  "at": "2026-12-03T07:45:31.056Z"
+ },
+ "ko/jordan-sky-corridor-sightseeing-deck": {
+  "hash": "90aa1d4b3f10",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "역에서 본 풍경에 이어 하늘에서 내려다보는 전경까지 즐기고 싶은 분께 알맞습니다.",
+  "at": "2026-12-03T07:43:44.520Z"
+ },
+ "zh/harbin-saint-sophia-s-church": {
+  "hash": "94a57ca46cf0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "教堂的底座低矮而厚重，屋顶线条却向上扬起。",
+  "at": "2026-12-03T07:43:46.226Z"
+ },
+ "zh/hsinchu-hsinchu-moat-park": {
+  "hash": "e1b67c65b135",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "根据BestTime对日常人流的预测，周末最清静的时段是早上7点到8点。",
+  "at": "2026-12-03T07:43:47.286Z"
+ },
+ "zh/jordan-sky-corridor-sightseeing-deck": {
+  "hash": "c609433ebdfb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "目前每周七天均为7:00–22:00开放。",
+  "at": "2026-12-03T07:43:52.485Z"
  }
 }

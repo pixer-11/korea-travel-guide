@@ -519,55 +519,6 @@
  "abu-dhabi-tamer-hosny-and-tamer-ashour-concert": {
   "steps": [
    {
-    "from": "d6a0b9dd5bf3",
-    "to": "7dcf59040be2",
-    "at": "2026-10-18T07:52:05.823Z",
-    "removed": [
-     "[DESCRIPTION] Tamer Hosny and Tamer Ashour Concert in Abu Dhabi, United Arab Emirates — October 17, 2026. What it is, when and where, and how to plan around it.",
-     "[QUICK ANSWER] The Tamer Hosny and Tamer Ashour Concert lands at Etihad Arena on Yas Island, Abu Dhabi on October 17, 2026, pairing two of Egypt's biggest voices for one night of ballads and dance anthems. Confirm timing and tickets on the official Etihad Arena or ticketing platform site before you book flights or hotels. Arrive early if you want a spot near the floor, since arena shows here routinely sell out the closest sections first.",
-     "[FAQ 1] Q: Where is the Tamer Hosny and Tamer Ashour Concert held? A: At Etihad Arena on Yas Island, Abu Dhabi, part of the Yas Bay Waterfront development near Yas Mall and Yas Marina Circuit.",
-     "[FAQ 2] Q: What date is the concert? A: October 17, 2026. Confirm timing and any schedule details on the official Etihad Arena or ticketing site before booking travel.",
-     "[FAQ 3] Q: How do I get tickets? A: Buy through the official Etihad Arena site or an authorised regional ticketing platform. Avoid unverified resale links, and compare floor, lower-tier and upper-tier seating options before purchasing.",
-     "[FAQ 5] Q: What else is nearby for a full day out? A: Yas Mall, Yas Marina Circuit, and Warner Bros. World Abu Dhabi are all on Yas Island. Consider visiting those earlier in the day and treating the concert as your evening plan.",
-     "Etihad Arena has hosted plenty of Arabic-language megastars since it opened, but a joint bill of Tamer Hosny and Tamer Ashour is the kind of pairing that fills a room with people who know every lyric before the first note lands. Hosny brings the pop-star wattage and decades of chart-topping singles; Ashour, the newer generation's favourite for aching, piano-led ballads. Together on one stage, on October 17, 2026, it's a night built for singing along, not standing quietly at the back.",
-     "Both artists built their careers on emotional Arabic pop, the kind where a slow verse builds into a chorus the whole room shouts back. Expect a set that alternates between Hosny's upbeat, danceable hits and Ashour's more introspective ballads, likely with at least one moment where they share the stage together.",
-     "There's no official setlist published for concerts like this in advance, and prices, seating charts and start times aren't listed here because they shift by platform and section. Confirm timing and tickets on the official site before making plans.",
-     "Etihad Arena sits on Yas Island, part of the same waterfront cluster as Yas Mall, Warner Bros. World, and Yas Marina Circuit. It's an easy taxi or rideshare from most Abu Dhabi hotels, generally 20 to 30 minutes from the city centre depending on traffic.",
-     "- Drivers can use the on-site multi-storey car park, which serves the whole Yas Bay Waterfront development.\n- Public buses connect Yas Island to central Abu Dhabi, though a taxi is far less hassle on concert nights.\n- If you're staying on Yas Island itself (W Abu Dhabi, Yas Viceroy), the arena is walkable along the waterfront promenade.",
-     "Concerts at Etihad Arena typically sell through the venue's own site and major regional ticketing platforms, with seating usually split into floor standing, lower tier, and upper tier categories. Floor and lower-tier sections closest to the stage sell fastest for pairings like this one, given the crossover fan base between Hosny and Ashour's audiences.",
-     "- Buy directly through the official Etihad Arena site or an authorised ticketing partner, never a resale link you can't verify.\n- Compare seating charts before choosing a tier; sightlines from the upper levels are still solid in this venue, just farther from the stage.\n- Keep a digital or printed copy of your ticket confirmation for entry, since arena box offices can have long queues on show night.",
-     "Arena doors typically open well before the advertised start time, and that gap is your best window to find your seat, use the restroom, and grab a drink before the crowd thickens. Bag policies at Etihad Arena tend to restrict large bags and professional cameras, so travel light.",
-     "Security screening runs like an airport-style check at the entrance gates, so leave extra time if you're arriving in the last half hour before doors close. Ushers inside can point you to your section; the arena's bowl design means even upper-tier seats have a direct line to the stage.",
-     "Since Etihad Arena sits inside the Yas Bay Waterfront, it makes sense to arrive early and eat before the show rather than rush in. The waterfront promenade around the arena has a strip of restaurants and cafes with outdoor seating facing the marina, popular with concertgoers grabbing dinner beforehand.",
-     "Parking and roads around Yas Island get busy in the hour before a big concert, so building in extra time for the drive and the walk from the car park is worth it. If you're combining the trip with a day at Yas Marina Circuit or Yas Mall, plan that for earlier in the day and treat the concert as your evening anchor.",
-     "## Practical notes before you go",
-     "Confirm timing, ticket categories and any age or entry restrictions on the official Etihad Arena site or the authorised ticketing platform before travelling. Details like exact doors time, support acts, and specific seating maps are set by the venue and organisers rather than published far in advance.",
-     "If you're flying in specifically for this show, book accommodation on or near Yas Island to cut down on concert-night travel stress, and keep your ticket confirmation accessible on your phone as a backup."
-    ],
-    "added": [
-     "[DESCRIPTION] The Tamer Hosny and Tamer Ashour Concert was set for October 17, 2026 at Etihad Arena on Yas Island, Abu Dhabi, United Arab Emirates.",
-     "[QUICK ANSWER] The Tamer Hosny and Tamer Ashour Concert was set for October 17, 2026 at Etihad Arena on Yas Island, Abu Dhabi. It paired two of Egypt's biggest voices for one night of ballads and dance anthems. Tickets were sold through the Etihad Arena site and authorised ticketing platforms. At arena shows here, the sections closest to the floor usually sell out first.",
-     "[FAQ 1] Q: Where is the Tamer Hosny and Tamer Ashour Concert held? A: The concert was scheduled at Etihad Arena on Yas Island, Abu Dhabi. The arena is part of the Yas Bay Waterfront development near Yas Mall and Yas Marina Circuit.",
-     "[FAQ 2] Q: What date is the concert? A: The concert was set for October 17, 2026.",
-     "[FAQ 3] Q: How do I get tickets? A: Tickets were sold through the official Etihad Arena site and authorised regional ticketing platforms. Seating was split into floor, lower-tier and upper-tier options.",
-     "[FAQ 5] Q: What else is nearby for a full day out? A: Yas Mall, Yas Marina Circuit and Warner Bros. World Abu Dhabi are all on Yas Island. They are close enough to fill the day before an evening at the arena.",
-     "Etihad Arena has hosted plenty of Arabic-language megastars since it opened. A joint bill of Tamer Hosny and Tamer Ashour is the kind of pairing that draws people who know every lyric before the first note lands. Hosny brings the pop-star wattage and decades of chart-topping singles. Ashour is the newer generation's favourite for aching, piano-led ballads. The two were billed together on one stage on October 17, 2026, for a night built around singing along.",
-     "Both artists built their careers on emotional Arabic pop, the kind where a slow verse builds into a chorus the whole room shouts back. The bill paired Hosny's upbeat, danceable hits with Ashour's more introspective ballads.",
-     "Concerts like this rarely come with a setlist in advance. Prices, seating charts and start times typically vary by platform and section.",
-     "Etihad Arena sits on Yas Island, part of the same waterfront cluster as Yas Mall, Warner Bros. World and Yas Marina Circuit. It's an easy taxi or rideshare from most Abu Dhabi hotels, generally 20 to 30 minutes from the city centre depending on traffic.",
-     "- Drivers can use the on-site multi-storey car park, which serves the whole Yas Bay Waterfront development.\n- Public buses connect Yas Island to central Abu Dhabi, though a taxi is far less hassle on concert nights.\n- From hotels on Yas Island itself (W Abu Dhabi, Yas Viceroy), the arena is walkable along the waterfront promenade.",
-     "Concerts at Etihad Arena typically sell through the venue's own site and major regional ticketing platforms. Seating is usually split into floor standing, lower tier and upper tier categories. For pairings like this one, the floor and lower-tier sections closest to the stage tend to sell fastest, given the crossover between Hosny's and Ashour's audiences.",
-     "- Tickets for this show were sold through the official Etihad Arena site and authorised ticketing partners.\n- Sightlines from the upper levels are solid in this venue, just farther from the stage.\n- Entry is by digital or printed ticket, and arena box offices can have long queues on show night.",
-     "Arena doors typically open well before the advertised start time. That gap is the easiest window to find a seat, use the restroom and grab a drink before the crowd thickens. Bag policies at Etihad Arena tend to restrict large bags and professional cameras.",
-     "Security screening is an airport-style check at the entrance gates, and queues build in the last half hour before doors close. Ushers inside point guests to their sections. The arena's bowl design gives even upper-tier seats a direct line to the stage.",
-     "Etihad Arena sits inside the Yas Bay Waterfront, so dinner is right on the doorstep. The waterfront promenade around the arena has a strip of restaurants and cafes with outdoor seating facing the marina. It is popular with concertgoers before shows.",
-     "Roads and parking around Yas Island get busy in the hour before a big concert, and the walk from the car park adds a few minutes. Yas Marina Circuit and Yas Mall are close enough to fill the earlier part of a concert day.",
-     "## Practical notes",
-     "The venue and organisers set details like exact doors time, support acts, specific seating maps and any age or entry restrictions. These are not usually fixed far in advance. Ticket categories for this show were sold through the Etihad Arena site and the authorised ticketing platform.",
-     "Hotels on or near Yas Island sit within easy reach of the arena, which cuts down on concert-night travel. Ticket confirmations on a phone are standard for entry at arena shows."
-    ]
-   },
-   {
     "from": "7dcf59040be2",
     "to": "039edfe58946",
     "at": "2026-10-31T21:53:04.641Z",
@@ -2154,56 +2105,6 @@
    }
   ]
  },
- "bangkok-bangkok-international-festival-of-dance-music": {
-  "steps": [
-   {
-    "from": "f84a74984180",
-    "to": "3cd51f22409a",
-    "at": "2026-10-18T09:47:41.016Z",
-    "removed": [
-     "[DESCRIPTION] Bangkok International Festival of Dance & Music in Bangkok, Thailand — September 5 - October 17, 2026. What it is, when and where, and how to plan around it.",
-     "[QUICK ANSWER] The Bangkok International Festival of Dance & Music returns for its 28th edition from September 5 to October 17, 2026, staged mainly at the Thailand Cultural Centre with 12 international productions — opera, ballet, contemporary dance, and multimedia performance — from nine countries. Book tickets and confirm show-specific dates, times, and venues on the festival's official channels once the full program drops, since individual productions run on their own short schedules within that six-week window.",
-     "[FAQ 1] Q: What are the festival dates for 2026? A: The 28th edition runs September 5 through October 17, 2026, though individual productions within that span typically only perform for a few nights each — check the specific show's dates before booking.",
-     "[FAQ 2] Q: Where is it held? A: The main venue is the Thailand Cultural Centre on Ratchadaphisek Road, reachable directly via Thailand Cultural Centre MRT station (Blue Line).",
-     "[FAQ 3] Q: How do I get tickets and how much do they cost? A: Tickets were generally sold through the festival's or venue's official booking channels; prices and on-sale dates were not confirmed here.",
-     "[FAQ 4] Q: What kind of performances are featured? A: The 2026 edition includes 12 productions from nine countries spanning opera, ballet, contemporary dance, and multimedia performance — a deliberately varied program rather than a single genre.",
-     "[FAQ 5] Q: How long should I plan to stay in Bangkok for this? A: Since the festival spans over six weeks with rotating shows, most visitors pick one or two specific productions and plan a shorter trip around those dates rather than trying to cover the whole season.",
-     "You come to this festival for the thing Bangkok doesn't otherwise offer in concentrated form: a six-week stretch where the Thailand Cultural Centre effectively becomes a small international performing-arts hub, pulling in opera companies, ballet troupes, and experimental multimedia acts from nine different countries and putting them on stages a short train ride from wherever you're staying. For one autumn, a city famous for street food and temple spires quietly turns into a place where you can catch European ballet one night and an avant-garde multimedia piece the next.",
-     "Now in its 28th year, the Bangkok International Festival of Dance & Music has built a reputation as Thailand's longest-running showcase of large-scale international performance. Twelve productions spanning opera, ballet, contemporary dance, and multimedia work make up the 2026 edition, running September 5 through October 17. That's a long runway by festival standards, not a single frantic weekend, but a slow rotation of touring companies passing through, each usually staying for just a handful of performances before moving on.",
-     "[DELETE]",
-     "The anchor venue is the Thailand Cultural Centre (Ratchadaphisek Road), Bangkok's main state-run performing arts complex and the default home for this festival across its history. It sits right by Thailand Cultural Centre MRT station on the Blue Line, with the station's exits feeding directly into the plaza in front of the complex, genuinely one of the easier venues in the city to reach without a taxi.",
-     "The centre houses multiple halls (a main concert hall and a smaller theatre among them), so it's worth checking which specific hall your ticket is for before you leave home; festival programs like this often split productions between the two spaces depending on scale.",
-     "Because the festival draws from nine countries, the programming tends to swing wide: a night of classical ballet might sit in the same week as a boundary-pushing multimedia performance blending video projection with live movement, or a touring opera company doing a full staged production. That range is the point. This isn't a single-genre event, so it rewards checking the program for two or three different show types rather than assuming it's all one thing.",
-     "Productions are typically staged for only a few nights each within the September–October window, so a title that excites you may only be around for a weekend.",
-     "With dates running from September 5 to October 17, 2026, you're looking at early autumn in Bangkok, still deep in the rainy season, with warm, humid evenings and the chance of a downpour on your walk from the MRT. Indoor, air-conditioned venues make weather largely a non-issue once you're inside, but budget a few extra minutes for transit if it's raining.",
-     "Because the festival spans more than six weeks with different productions rotating through, there's no single \"peak\" date to aim for. The smarter approach was to decide which specific production interested you, then plan your Bangkok trip, or your evening, around that show's dates.",
-     "Bangkok theatregoers tend to book ahead for anything with international billing rather than hoping to walk up, since these touring productions often play only a night or two. Tickets for events at the Thailand Cultural Centre are typically sold online through the festival or venue's official booking system, with card payment standard; arrive with time to spare, as bag checks and ticket collection at the entrance plaza can create a short queue right before curtain.",
-     "Smart casual is the norm, Thai audiences dress a notch up for evening performances here, though nobody polices it strictly. The mistake visitors most often make is assuming the festival is a single fixed event with one set of dates; it's really a season of separate shows, so always double check the specific date, start time, and hall for the production you actually want to see.",
-     "If you're making a night of it, the Cultural Centre's MRT-side location puts you within easy reach of Bangkok's broader Ratchadaphisek dining and nightlife strip, and a short ride further connects to the Sukhumvit and Silom areas for a pre- or post-show meal. Given performances often run a couple of hours, pairing an early dinner near the venue with a show is the simplest way to build an evening around the festival without excessive cross-town travel."
-    ],
-    "added": [
-     "[DESCRIPTION] Bangkok International Festival of Dance & Music was set for Sept 5–Oct 17, 2026 at the Thailand Cultural Centre, with 12 productions from nine countries.",
-     "[QUICK ANSWER] The 28th edition of the Bangkok International Festival of Dance & Music was set for September 5 to October 17, 2026, staged mainly at the Thailand Cultural Centre. The programme announced 12 international productions from nine countries, covering opera, ballet, contemporary dance and multimedia performance. Each production had its own short schedule within that six-week window.",
-     "[FAQ 1] Q: What are the festival dates for 2026? A: The 28th edition was scheduled for September 5 through October 17, 2026. Individual productions at this festival typically perform for only a few nights each within that span.",
-     "[FAQ 2] Q: Where is it held? A: The main venue was the Thailand Cultural Centre on Ratchadaphisek Road, which is reachable directly via Thailand Cultural Centre MRT station on the Blue Line.",
-     "[FAQ 3] Q: How do I get tickets and how much do they cost? A: Tickets were generally sold through the festival's or the venue's own booking channels.",
-     "[FAQ 4] Q: What kind of performances are featured? A: The 2026 programme announced 12 productions from nine countries spanning opera, ballet, contemporary dance and multimedia performance. It was a deliberately varied programme rather than a single genre.",
-     "[FAQ 5] Q: How long should I plan to stay in Bangkok for this? A: The festival was planned to span over six weeks with rotating shows. For a season like this, visitors usually build a shorter trip around one or two productions rather than the whole six weeks.",
-     "This festival offered something Bangkok doesn't otherwise have in concentrated form: a six-week stretch planned to turn the Thailand Cultural Centre into a small international performing-arts hub. Opera companies, ballet troupes and experimental multimedia acts from nine countries were programmed for stages a short train ride from much of the city. The idea was classical ballet one night and an avant-garde multimedia piece the next, in a city better known for street food and temple spires.",
-     "The 2026 edition was the festival's 28th. Over that time, the Bangkok International Festival of Dance & Music has built a reputation as Thailand's longest-running showcase of large-scale international performance. Twelve productions spanning opera, ballet, contemporary dance and multimedia work made up the announced 2026 programme, set for September 5 through October 17. That is a long runway by festival standards. It is not a single frantic weekend but a slow rotation of touring companies, each usually staying for a handful of performances before moving on.",
-     "The anchor venue was the Thailand Cultural Centre on Ratchadaphisek Road. It is Bangkok's main state-run performing arts complex and has been the festival's usual home across its history. It sits right by Thailand Cultural Centre MRT station on the Blue Line, with the station's exits feeding directly into the plaza in front of the complex. That makes it one of the easier venues in the city to reach without a taxi.",
-     "The centre houses multiple halls, among them a main concert hall and a smaller theatre. Festival programmes like this often split productions between the two spaces depending on scale.",
-     "With companies from nine countries, the programme was built to swing wide. Classical ballet sat alongside multimedia performance blending video projection with live movement, and touring opera in full staged productions. That range was the point. This was not a single-genre event.",
-     "Productions at festivals like this are typically staged for only a few nights each. Within the September–October window, a single title might be on for just a weekend.",
-     "The dates, September 5 to October 17, 2026, fall in early autumn in Bangkok. This is still deep in the rainy season, with warm, humid evenings and frequent downpours. The indoor, air-conditioned venues make weather largely a non-issue once inside, though rain does slow transit across the city.",
-     "The festival was planned to span more than six weeks, with different productions rotating through. There was no single \"peak\" date. Each production had its own dates within the season.",
-     "Bangkok theatregoers tend to book ahead for anything with international billing, since touring productions often play only a night or two. Tickets for events at the Thailand Cultural Centre are typically sold online through the festival's or the venue's booking system, and card payment is standard. Bag checks and ticket collection at the entrance plaza can create a short queue right before curtain.",
-     "Smart casual is the norm. Thai audiences dress a notch up for evening performances here, though nobody polices it strictly. A common misconception is that the festival is a single fixed event with one set of dates. It is really a season of separate shows, each with its own date, start time and hall.",
-     "The Cultural Centre's MRT-side location puts Bangkok's Ratchadaphisek dining and nightlife strip within easy reach. A short ride further connects to the Sukhumvit and Silom areas for a pre- or post-show meal. Performances often last a couple of hours, so an early dinner near the venue is the simplest way to pair a meal with a show without much cross-town travel."
-    ]
-   }
-  ]
- },
  "bangkok-bangkok-marathon": {
   "steps": [
    {
@@ -2341,22 +2242,6 @@
     ],
     "added": [
      "The schedule includes a night off partway through the run. The second show also falls on 5 December, a Thai national holiday. It marks the birthday of the late King Bhumibol and is also National Father's Day."
-    ]
-   }
-  ]
- },
- "bangkok-chinatown-bangkok-yaowarat": {
-  "steps": [
-   {
-    "from": "5935e1f6eaa2",
-    "to": "e71b461d5b28",
-    "at": "2026-10-18T11:35:06.038Z",
-    "removed": [],
-    "added": [
-     "## From our visit",
-     "We walked Yaowarat Road at dusk on a rainy evening in October. The rain kept the crowds down, so the pavements were far easier going than the busy-hour figures later in this guide would suggest. If crowds put you off, a wet night is worth considering.",
-     "What stayed with us was how much it felt like Hong Kong. Stacked vertical signs, old shophouse facades and neon flickering on over wet tarmac all add to that feeling. During our visit, yellow Vegetarian Festival banners were strung across the road.",
-     "Our advice is simple: don't treat Yaowarat as a single sight to tick off. Walk the road slowly, look at what the stalls and shopfronts are cooking, and let the street set the pace."
     ]
    }
   ]
@@ -13264,77 +13149,6 @@
    }
   ]
  },
- "jakarta-babymonster-jakarta-concert": {
-  "steps": [
-   {
-    "from": "72ad26a14478",
-    "to": "dd4dec38874d",
-    "at": "2026-10-18T07:53:47.223Z",
-    "removed": [
-     "[DESCRIPTION] The BABYMONSTER Jakarta Concert is on October 17, 2026, at Indonesia Arena inside the Gelora Bung Karno sports complex in Senayan, Central Jakarta.",
-     "[QUICK ANSWER] The BABYMONSTER Jakarta Concert is on October 17, 2026, at Indonesia Arena inside the Gelora Bung Karno sports complex in Senayan, Central Jakarta. Confirm tickets, start time and entry rules on the official promoter's site. The easiest way to get there is the MRT to Istora Mandiri station, which avoids most of Senayan's traffic.",
-     "[FAQ 1] Q: When and where is the BABYMONSTER Jakarta concert? A: It's on October 17, 2026, at Indonesia Arena in the Gelora Bung Karno (GBK) sports complex in Senayan, Central Jakarta. Confirm the start time and entry details on the official promoter's site.",
-     "[FAQ 2] Q: What is the best way to get to Indonesia Arena? A: Take the MRT North–South line to Istora Mandiri station and walk across the GBK grounds. Senayan MRT station, TransJakarta Corridor 1 (Gelora Bung Karno stop) and Palmerah KRL station also work. Driving on Jalan Sudirman on a concert night is slow, and odd-even plate rules apply at set hours.",
-     "[FAQ 3] Q: Do I need ID to get in or to redeem my ticket? A: Large Jakarta concerts often match ticket names to ID and may make you swap your e-ticket for a wristband first. International visitors should bring their original passport. Check this show's exact redemption and ID rules on the official ticketing site.",
-     "[FAQ 4] Q: How do I get home after the show? A: Istora Mandiri MRT station gets very crowded after an arena show. Walking to Senayan station, or waiting in Senayan City or Plaza Senayan for the crowd to clear, usually goes more smoothly. Check the MRT's last train times before you go in.",
-     "[FAQ 5] Q: What should I bring to Indonesia Arena? A: Bring your ticket, original ID, a charged official lightstick, a compact poncho for October rain and a QRIS-ready payment app or small rupiah notes. Check the official banned-items list first, because GBK venues run bag checks.",
-     "The date is October 17, 2026. YG Entertainment's seven-member girl group, BABYMONSTER, brings its show to Indonesia Arena in Jakarta. The members are Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita.",
-     "Treat the announced date and venue as your fixed points and plan everything else around them. Confirm the start time, ticket tiers and entry rules on the official promoter's site and BABYMONSTER's official channels. Those are the only sources that count.",
-     "The steep tiers are good news if you're in the upper bowl. Sightlines drop straight down to the stage, without the long, shallow view you get in an old stadium. The arena is fully air-conditioned too. In Jakarta that matters, because the queue outside will leave you sweating.",
-     "The arena is part of the Gelora Bung Karno complex, usually just called GBK. That is the same sports park as GBK Main Stadium and the older Istora Senayan hall. On a concert night, thousands of fans in lightstick lanyards and group merch walk across one huge campus of plazas and footpaths, all heading to the same doors.",
-     "Plan on the train. Jalan Sudirman, the main road past Senayan, is one of Jakarta's most congested roads at the best of times. A sold-out arena show makes it worse. On parts of Sudirman, private cars also fall under the odd-even plate rule (*ganjil-genap*) during set hours.",
-     "Your rail and bus options:",
-     "- **MRT Jakarta, North–South line:** get off at **Istora Mandiri** station. It's the closest stop to the GBK complex, and from there you walk across the grounds. **Senayan** station, one stop south, also works.\n- **TransJakarta Corridor 1:** the bus runs along Sudirman and stops at Gelora Bung Karno.\n- **KRL Commuter Line:** **Palmerah** station is on the western edge of GBK. It's handy if you're coming from Tangerang or the south-west suburbs.",
-     "Ride-hailing apps work, especially Gojek and Grab. The motorbike option (*GoRide* or *GrabBike*) is the quickest way through stopped traffic. Arrange your pickup point outside the immediate arena area, though. Drivers can get boxed in by the crowd and road closures.",
-     "Buy only through the official ticketing partner named by the promoter. At big K-pop shows in Indonesia, scalper listings on social media and marketplace apps are a familiar problem. Fake e-tickets get turned away at the gate.",
-     "Many large concerts in Jakarta use a redemption step. You swap your e-ticket for a physical wristband or pass at a separate booth, sometimes on a different day. Check whether this show does the same before you go. Ticket names are often matched to ID:",
-     "- **Indonesian residents:** usually a KTP (national ID card).\n- **International visitors:** bring your passport, not a photocopy, unless the official rules say a copy is fine.\n- **Transfers:** if a friend bought your ticket, read the official transfer policy carefully. A name that doesn't match is the most common reason fans get stuck at redemption.",
-     "The official rules also list banned items. Read them before you pack, because bag checks are standard at GBK venues. Check what kind of power bank, camera and banner are allowed. Your lightstick should be the official MONSTIEZ one, and fully charged.",
-     "Leaving takes planning, just like arriving. When the lights come up, most of the arena heads for the same footpaths at once, and then to the same MRT entrance. The platform at Istora Mandiri fills fast and staff may hold people back in waves.",
-     "- **Walk to Senayan station instead.** It's a short stretch along Sudirman, and the crowd thins out as you go.\n- **Wait it out.** The shopping malls next to the complex, Senayan City and Plaza Senayan, plus FX Sudirman a little further along, are good places to eat and let the crowd clear.\n- **Book your ride-hailing pickup from a mall drop-off point,** not the GBK gates.",
-     "Before you go in, check the MRT's last trains on the official MRT Jakarta channels. If the show runs late, you want a backup plan already decided.",
-     "Indonesian K-pop fandoms are known for organised fan projects. Volunteers hand out printed slogans or banners before the show and ask the whole venue to hold them up at a set moment. If someone gives you one, keep it and follow the cue from the people around you.",
-     "Fans often trade freebies outside the venue too: photocards, stickers and small gifts. This is friendly and casual. Ask before you take a photo of someone's display or outfit.",
-     "For money, have **QRIS** ready. It's Indonesia's national QR payment standard, and most vendors and food stalls around Senayan accept it. Many international visitors can't link a foreign card to Indonesian e-wallets. Carry some rupiah in small notes for street vendors, and check the arena's own payment rules for official merch.",
-     "Mid-October in Jakarta is the start of the rainy season. Humid days and heavy afternoon downpours are common. Pack a compact poncho, because umbrellas are a nuisance in a dense queue and are often banned inside. Keep your ticket and ID in a waterproof pouch.",
-     "Official merch lines at Jakarta K-pop shows tend to form early. If merch is a priority, plan to get to GBK well before the official start time. Check the promoter's channels for the booth location and any pre-order system.",
-     "For a place to stay, look at hotels along the Sudirman–Senayan corridor or near any station on the North–South MRT line. Then it's one train ride home instead of a cross-city taxi. Hotels within walking distance of GBK fill quickly on big event weekends, so book early.",
-     "Confirm timing, tickets and venue rules on the official site before you set out."
-    ],
-    "added": [
-     "[DESCRIPTION] The BABYMONSTER Jakarta Concert was set for October 17, 2026, at Indonesia Arena inside the Gelora Bung Karno sports complex in Senayan, Central Jakarta.",
-     "[QUICK ANSWER] The BABYMONSTER Jakarta Concert was set for October 17, 2026, at Indonesia Arena inside the Gelora Bung Karno sports complex in Senayan, Central Jakarta. The promoter handled tickets, start time and entry rules. The easiest way to reach the arena is the MRT to Istora Mandiri station, which avoids most of Senayan's traffic.",
-     "[FAQ 1] Q: When and where is the BABYMONSTER Jakarta concert? A: The concert was set for October 17, 2026, at Indonesia Arena in the Gelora Bung Karno (GBK) sports complex in Senayan, Central Jakarta. The promoter handled the start time and entry details.",
-     "[FAQ 2] Q: What is the best way to get to Indonesia Arena? A: The MRT North–South line to Istora Mandiri station is the easiest route, followed by a walk across the GBK grounds. Senayan MRT station, TransJakarta Corridor 1 (Gelora Bung Karno stop) and Palmerah KRL station also work. Driving on Jalan Sudirman on a concert night is slow, and odd-even plate rules apply at set hours.",
-     "[FAQ 3] Q: Do I need ID to get in or to redeem my ticket? A: Large Jakarta concerts often match ticket names to ID and may require swapping an e-ticket for a wristband first. International visitors usually need their original passport for this.",
-     "[FAQ 4] Q: How do I get home after the show? A: Istora Mandiri MRT station gets very crowded after an arena show. Walking to Senayan station, or waiting in Senayan City or Plaza Senayan for the crowd to clear, usually goes more smoothly. The MRT's last trains set a firm limit on late nights.",
-     "[FAQ 5] Q: What should I bring to Indonesia Arena? A: Concertgoers at Indonesia Arena typically carry their ticket, original ID, a charged official lightstick, a compact poncho for October rain and a QRIS-ready payment app or small rupiah notes. GBK venues run bag checks against a banned-items list.",
-     "The concert was set for October 17, 2026, at Indonesia Arena in Jakarta, with YG Entertainment's seven-member girl group, BABYMONSTER, as the act. The members are Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita.",
-     "The announcement centred on two fixed points: the date and the venue. The promoter handled the start time, ticket tiers and entry rules.",
-     "The steep tiers are good news for the upper bowl. Sightlines drop straight down to the stage, without the long, shallow view of an old stadium. The arena is fully air-conditioned too. In Jakarta that matters, because the queues outside are hot and humid.",
-     "The arena is part of the Gelora Bung Karno complex, usually just called GBK. That is the same sports park as GBK Main Stadium and the older Istora Senayan hall. On concert nights, thousands of fans in lightstick lanyards and group merch walk across one huge campus of plazas and footpaths, all heading to the same doors.",
-     "The train is the practical choice. Jalan Sudirman, the main road past Senayan, is one of Jakarta's most congested roads at the best of times. A full arena show makes it worse. On parts of Sudirman, private cars also fall under the odd-even plate rule (*ganjil-genap*) during set hours.",
-     "The rail and bus options:",
-     "- **MRT Jakarta, North–South line:** the stop is **Istora Mandiri** station. It's the closest stop to the GBK complex, and from there it's a walk across the grounds. **Senayan** station, one stop south, also works.\n- **TransJakarta Corridor 1:** the bus runs along Sudirman and stops at Gelora Bung Karno.\n- **KRL Commuter Line:** **Palmerah** station is on the western edge of GBK. It's handy for anyone coming from Tangerang or the south-west suburbs.",
-     "Ride-hailing apps work, especially Gojek and Grab. The motorbike option (*GoRide* or *GrabBike*) is the quickest way through stopped traffic. Pickup points outside the immediate arena area work better, because drivers can get boxed in by the crowd and road closures.",
-     "Tickets were sold through the official ticketing partner named by the promoter. At big K-pop shows in Indonesia, scalper listings on social media and marketplace apps are a familiar problem. Fake e-tickets get turned away at the gate.",
-     "Many large concerts in Jakarta use a redemption step. Fans swap their e-ticket for a physical wristband or pass at a separate booth, sometimes on a different day. Ticket names are often matched to ID:",
-     "- **Indonesian residents:** usually a KTP (national ID card).\n- **International visitors:** an original passport, not a photocopy, unless the rules allow a copy.\n- **Transfers:** tickets bought by a friend fall under the transfer policy. A name that doesn't match is the most common reason fans get stuck at redemption.",
-     "Concert rules at GBK venues also list banned items, and bag checks are standard. Power banks, cameras and banners are the items most often restricted. The official lightstick for this show was the MONSTIEZ one, and fans bring it fully charged.",
-     "Leaving is as crowded as arriving. When the lights come up, most of the arena heads for the same footpaths at once, and then to the same MRT entrance. The platform at Istora Mandiri fills fast and staff may hold people back in waves.",
-     "- **Walking to Senayan station instead.** It's a short stretch along Sudirman, and the crowd thins out along the way.\n- **Waiting it out.** The shopping malls next to the complex, Senayan City and Plaza Senayan, plus FX Sudirman a little further along, are good places to eat and let the crowd clear.\n- **Booking ride-hailing pickups from a mall drop-off point,** not the GBK gates.",
-     "The MRT's last trains are the firm limit on a late night. Late finishes and last trains are a common clash at GBK, so regulars keep a backup route in mind.",
-     "Indonesian K-pop fandoms are known for organised fan projects. Volunteers hand out printed slogans or banners before the show and ask the whole venue to hold them up at a set moment. People who receive one keep it and follow the cue from those around them.",
-     "Fans often trade freebies outside the venue too: photocards, stickers and small gifts. This is friendly and casual. Asking before photographing someone's display or outfit is the norm.",
-     "For money, **QRIS** is the main option. It's Indonesia's national QR payment standard, and most vendors and food stalls around Senayan accept it. Many international visitors can't link a foreign card to Indonesian e-wallets. Small rupiah notes cover street vendors, and official merch booths set their own payment rules.",
-     "Mid-October in Jakarta is the start of the rainy season. Humid days and heavy afternoon downpours are common. Compact ponchos suit dense queues better than umbrellas, which are a nuisance in a crowd and often banned inside. A waterproof pouch keeps tickets and ID dry.",
-     "Official merch lines at Jakarta K-pop shows tend to form early, often well before the official start time. Booth locations and pre-order systems vary from show to show.",
-     "Hotels along the Sudirman–Senayan corridor or near any station on the North–South MRT line put the arena one train ride away instead of a cross-city taxi. Hotels within walking distance of GBK fill quickly on big event weekends.",
-     "Senayan's malls, MRT stations and footpaths make GBK one of the easier big venues in Jakarta to reach without a car."
-    ]
-   }
-  ]
- },
  "jakarta-guns-n-roses-jakarta-concert": {
   "steps": [
    {
@@ -19897,57 +19711,6 @@
    }
   ]
  },
- "paris-celine-dion-paris-residency": {
-  "steps": [
-   {
-    "from": "258eae127365",
-    "to": "ce9eea8d8f72",
-    "at": "2026-10-18T09:48:40.723Z",
-    "removed": [
-     "[DESCRIPTION] Céline Dion Paris Residency in Paris, France — September 12 - October 17, 2026. What it is, when and where, and how to plan around it.",
-     "[QUICK ANSWER] The Céline Dion Paris Residency runs September 12 – October 17, 2026 at Plénitude Arena on the eastern edge of Paris, with the run sold out. If you don't already have a ticket, your best bet is checking official resale links or verified secondary marketplaces rather than showing up hoping for box-office availability. Confirm exact dates, showtimes and ticket status on the official site before you plan travel.",
-     "[FAQ 1] Q: What are the dates of the Céline Dion Paris Residency? A: The residency runs from September 12 to October 17, 2026, entirely at Plénitude Arena in Paris. Confirm exact show dates and any schedule changes on the official site.",
-     "[FAQ 2] Q: Where is Plénitude Arena located? A: Plénitude Arena is a large indoor arena on the outskirts of central Paris. Check the venue's official transport page for the RER or Métro connection nearest your ticketed date.",
-     "[FAQ 3] Q: Are tickets still available for the residency? A: The run is sold out. Your best options are official resale queues tied to the original ticket seller or established secondary marketplaces — verify seller authenticity before purchasing.",
-     "[FAQ 4] Q: How early should I arrive before the show? A: Arrive 45–60 minutes before your ticket's listed entry time to allow for security screening and bag checks, which slow down considerably closer to showtime.",
-     "[FAQ 5] Q: Is it better to drive or take public transit to the arena? A: Public transit is strongly recommended. Parking near large Paris arenas fills quickly and costs more than expected, while RER and Métro lines are built to handle event crowds.",
-     "Céline Dion returning to a Paris stage for a run this long is a genuine event, not just another tour stop. After years away from full-scale touring, she's set up camp at one purpose-built arena for over a month rather than passing through for a single night. That structure (same venue, same city, dozens of dates) is closer to how Las Vegas residencies work than a typical European tour leg, and it's rare for an artist of her stature to do it in France.",
-     "Plénitude Arena is the stage for every date of the residency, from September 12 through October 17, 2026. It's one of the newer large-capacity indoor arenas serving the Paris region, built for exactly this kind of long concert run, good sightlines, modern sound rigging, and enough capacity to make a residency financially viable instead of a one-off spectacle.",
-     "Like most big Paris arenas, it sits outside the historic center, so factor in transit time. Look up the venue's own transport page for the nearest RER or Métro connection tied to your specific date, since shuttle and station arrangements around major residencies sometimes shift over a run this long.",
-     "Treat an arena show like an airport departure, not a neighborhood bar.",
-     "- Check your ticket for the exact entry time and gate, residencies with repeat dates often assign different entrances by ticket tier.\n- Build in at least 45–60 minutes before doors for security screening and bag checks.\n- Arenas on the Paris periphery are usually best reached by RER or a direct Métro line rather than driving; parking near large venues fills early and costs more than expected.\n- Keep a digital and printed copy of your ticket, some resale tickets fail to scan if transferred incorrectly.",
-     "The residency is billed as sold out, which changes your strategy entirely. Don't expect box-office walk-up availability on any date between September 12 and October 17, 2026.",
-     "Your realistic paths are official resale (many major tours now run their own verified resale queue) or established secondary marketplaces. Avoid unofficial resellers on social media or classified sites, counterfeit and duplicate-sold tickets are the most common scam around sold-out residencies like this one.",
-     "Before paying anything, confirm the seller is authorized and check current ticket status on the official site. Prices on the resale market for a run this in-demand can swing wildly by date and proximity to the stage, so compare a few listings before committing.",
-     "With over a month of shows, some dates will be calmer than others. Weeknight performances, especially early in the run, tend to draw a slightly less frenetic crowd than weekend dates or the final shows in mid-October, which often carry extra emotional weight as a \"residency closer\" and sell at a premium on resale.",
-     "If you're building a Paris trip around this and want flexibility for sightseeing on either side, a midweek date in late September gives you breathing room from both opening-night hype and closing-week crowds.",
-     "- Buy a carnet of Métro tickets or load a Navigo Easy card in advance rather than queuing at a machine right before doors.\n- Eat before you arrive, arena food is limited and lines move slowly right before a headline set.\n- Don't bring large bags; security lines move fastest for people carrying only what fits under a seat.\n- If leaving right after the encore, expect a crush at the nearest station, waiting 15–20 minutes lets the platform crowd thin out considerably.\n- Locals rarely tip at concession stands in French venues; rounding up is a courtesy, not an expectation.",
-     "The single biggest mistake visitors make is assuming a sold-out show means the trip is off. Confirm timing and tickets on the official site first, verified resale channels regularly surface seats throughout a run this long, especially closer to specific weeknight dates."
-    ],
-    "added": [
-     "[DESCRIPTION] Céline Dion Paris Residency in Paris, France: September 12 - October 17, 2026, at Plénitude Arena on the eastern edge of Paris.",
-     "[QUICK ANSWER] The Céline Dion Paris Residency was set for September 12 – October 17, 2026 at Plénitude Arena on the eastern edge of Paris. The programme put every date at the same arena. For residencies of this scale, box-office availability at the door is rare, and resale usually goes through official resale queues tied to the original seller or verified secondary marketplaces.",
-     "[FAQ 1] Q: What are the dates of the Céline Dion Paris Residency? A: The residency was set for September 12 to October 17, 2026, with every date at Plénitude Arena in Paris.",
-     "[FAQ 2] Q: Where is Plénitude Arena located? A: Plénitude Arena is a large indoor arena on the outskirts of central Paris. It is reached by RER and Métro connections rather than from the historic center on foot.",
-     "[FAQ 3] Q: Are tickets still available for the residency? A: Tickets were sold through the original ticket seller. For a residency like this, resale usually goes through official resale queues tied to that seller or established secondary marketplaces, where seller authenticity matters most.",
-     "[FAQ 4] Q: How early should I arrive before the show? A: At arena shows like this, 45–60 minutes before the listed entry time usually covers security screening and bag checks, which slow down considerably as showtime approaches.",
-     "[FAQ 5] Q: Is it better to drive or take public transit to the arena? A: Public transit is generally the better option. Parking near large Paris arenas fills quickly and costs more than many drivers assume, while RER and Métro lines are built to handle event crowds.",
-     "A run this long on a Paris stage for Céline Dion was a different proposition from a tour stop. After years away from full-scale touring, she was set to base herself at one purpose-built arena for over a month rather than passing through for a single night. That structure (same venue, same city, dozens of dates) resembles Las Vegas residencies more than a typical European tour leg, and it is rare for an artist of her stature to do it in France.",
-     "The residency put every date, from September 12 through October 17, 2026, at Plénitude Arena. It is one of the newer large-capacity indoor arenas serving the Paris region, built for long concert runs, with good sightlines, modern sound rigging, and enough capacity to make a residency financially viable instead of a one-off spectacle.",
-     "Like most big Paris arenas, it sits outside the historic center, so transit time matters. The nearest RER or Métro connection is the usual way in, and shuttle and station arrangements around major residencies sometimes shift over a run this long.",
-     "An arena show works more like an airport departure than a neighborhood bar.",
-     "- Residencies with repeat dates often assign different entrances by ticket tier, with the entry time and gate printed on the ticket.\n- Security screening and bag checks at venues this size typically take 45–60 minutes before doors.\n- Arenas on the Paris periphery are usually easiest to reach by RER or a direct Métro line; parking near large venues fills early and costs more than most drivers assume.\n- Some resale tickets fail to scan if transferred incorrectly, which is why many concertgoers carry both a digital and a printed copy.",
-     "Tickets for the dates between September 12 and October 17, 2026 were sold through the original ticket seller. For residencies at this scale, box-office walk-up availability is rare on any date.",
-     "The usual secondary routes are official resale (many major tours now operate their own verified resale queue) and established secondary marketplaces. Unofficial resellers on social media or classified sites carry the most risk; counterfeit and duplicate-sold tickets are the most common scam around high-demand residencies like this one.",
-     "Resale prices for a run this in-demand typically swing widely by date and proximity to the stage, with large gaps between listings for the same show.",
-     "The programme spread the shows across more than a month, with the final dates in mid-October. At residencies like this, weeknight performances, especially early in a run, tend to draw a slightly less frenetic crowd than weekend dates or the final shows, which often carry extra emotional weight as a \"residency closer\" and sell at a premium on resale.",
-     "For a Paris trip with sightseeing on either side, a midweek date in late September sat comfortably between opening-night hype and closing-week crowds.",
-     "- Many locals carry a carnet of Métro tickets or a loaded Navigo Easy card rather than queuing at a machine right before doors.\n- Arena food is limited and lines move slowly right before a headline set, so eating beforehand is common.\n- Security lines move fastest for people carrying only what fits under a seat.\n- Stations nearest large arenas get a crush right after the encore; waiting 15–20 minutes lets the platform crowd thin out considerably.\n- Locals rarely tip at concession stands in French venues; rounding up is a courtesy, not an obligation.",
-     "Long residencies differ from single-night shows in one useful way: verified resale channels regularly surface seats throughout a run of this length, especially for weeknight dates."
-    ]
-   }
-  ]
- },
  "paris-freya-skye-stars-align-tour": {
   "steps": [
    {
@@ -21460,67 +21223,6 @@
      "Fan-club perks such as soundcheck access, hi-touch sessions and send-offs were tied to specific ticket packages. They were not standard, and the package description on the ticket was the only reliable record of what a seat included. Social-media resale is where Filipino K-pop fans most often report scams. Experienced fans avoid paying strangers by bank transfer for screenshots.",
      "- **Freebies come before the show.** Fan groups hand out photocards, stickers, fans and banners outside the venue. Some give them free; others ask fans to follow an account or show a ticket.\n- **The official lightstick matters.** Many K-pop shows sync lightsticks to the stage over Bluetooth. Fans usually pair theirs at their seat when staff or the screens prompt them.\n- **Fanchants are part of the show.** Chant guides for izna's title tracks circulate among fans. In Manila, a crowd that shouts along makes up a big part of the night.\n- **Payment is mostly cashless.** GCash and Maya are everywhere, but small food stalls nearby still prefer cash.\n- **Queue numbers are respected.** For standing sections, fans who leave the line hand back their spot. Cutting in draws loud, public objections.",
      "Large bags, professional cameras and outside food are commonly restricted at Metro Manila concert venues. For this show, the rules printed on the ticket were the ones set for the night."
-    ]
-   }
-  ]
- },
- "quezon-city-louis-tomlinson-manila-concert": {
-  "steps": [
-   {
-    "from": "d53dcafac1f8",
-    "to": "bd5813786b8e",
-    "at": "2026-10-18T07:55:21.142Z",
-    "removed": [
-     "[DESCRIPTION] The Louis Tomlinson Manila Concert takes place on October 17, 2026 at Smart Araneta Coliseum in Cubao, Quezon City, the domed arena locals call the Big Dome.",
-     "[QUICK ANSWER] The Louis Tomlinson Manila Concert takes place on October 17, 2026 at Smart Araneta Coliseum in Cubao, Quezon City, the domed arena locals call the Big Dome. It is easiest to reach by MRT-3 or LRT-2 to Araneta Center–Cubao station. Confirm timing, seating and tickets on the official site and the promoter's channels before you buy.",
-     "[FAQ 1] Q: When and where is the Louis Tomlinson Manila concert? A: It was announced for October 17, 2026 at Smart Araneta Coliseum in Araneta City, Cubao, Quezon City. Confirm exact timing on the official site and the promoter's announcement.",
-     "[FAQ 2] Q: What is the best way to get to Smart Araneta Coliseum? A: Take the MRT-3 or LRT-2 to Araneta Center–Cubao station, then walk through or alongside Gateway Mall to the Coliseum. Rail is usually faster than driving on EDSA on a concert night.",
-     "[FAQ 3] Q: Where should I buy tickets? A: Buy only from the ticket seller named in the official announcement. TicketNet has long been the Coliseum's ticketing partner. Avoid unofficial resellers, because those tickets may not scan at the gate.",
-     "[FAQ 4] Q: Which seats give the best view? A: Floor and Patron seats are closest to the stage. Lower Box gives a raised side view that many regulars like for sightlines. Upper Box and General Admission are high in the bowl. Check this show's official seat map, because layouts vary.",
-     "[FAQ 5] Q: What is there to do nearby before or after the show? A: Gateway Mall, Ali Mall and Farmers Plaza surround the Coliseum and have plenty of places to eat. Cubao Expo, a former shoe market turned into small bars and vintage shops, is a short walk away. Novotel Manila Araneta City is inside the complex if you want to stay overnight.",
-     "Louis Tomlinson plays Manila on October 17, 2026. The venue is Smart Araneta Coliseum in Quezon City, a round, domed arena that has been Metro Manila's default stage for big indoor nights since it opened in 1960.",
-     "He sang in One Direction and has since built a solo catalogue. His albums *Walls* and *Faith in the Future* gave his live shows a guitar-heavy, Britpop-leaning sound. Expect a crowd that knows every word, including the 1D-era fans who have followed him since the beginning.",
-     "These are the announced details:",
-     "We have not listed set times, opening acts or prices because none were verified for this guide. Confirm timing and tickets on the official site and on the promoter's announcement before you plan around them. TicketNet has long been the Coliseum's ticketing partner, but check which seller the official announcement names before you pay.",
-     "Buy only from the seller the announcement names. Resale screenshots in fan group chats are a common way to lose money on big Manila shows. A ticket from an unofficial reseller may not scan at the gate.",
-     "Grab and taxis are fine for getting there. Leaving is harder, because thousands of people try to book a ride at once. If you are staying in Makati or BGC, take the MRT-3 south along EDSA. If you are staying near Katipunan or Marikina, take the LRT-2 east.",
-     "Check the seat plan before you choose. Floor setups change from show to show:",
-     "- **Floor or Patron:** closest to Louis, usually the first to sell out\n- **Lower Box:** a raised, side-on view that many regulars rate as the best value for sightlines\n- **Upper Box and General Admission:** far from the stage, but loud and full of energy, with the whole bowl in view",
-     "Check the official seat map for this show rather than assuming last year's layout.",
-     "Since then the dome has hosted Philippine basketball finals, beauty pageants and decades of international tours. Arriving early gives you time to look at that history. Walk past Ali Mall and look up at the dome's curve from the plaza, then go inside.",
-     "Manila concert crowds arrive early and queue patiently. Expect fans to be gathered outside the entrances well before the gates open. Merchandise and fan-made freebies usually change hands in the plaza at this point. For seated tickets, the gate time on your ticket matters more than how early you arrive.",
-     "Practical habits that make the night smoother:",
-     "- **Pack light.** Bags are checked at the entrance. Large bags, professional cameras and outside food are commonly refused, so read the venue's list of allowed items on the official announcement.\n- **Have your ticket ready.** Open the QR code or have the printed ticket in hand before you reach the front of the line. Mobile data gets patchy when thousands of phones are in one plaza.\n- **Carry two ways to pay.** GCash and Maya are everywhere in Araneta City, and so are cards. Small vendors outside sometimes want cash.\n- **Plan for rain.** October falls in the wet season, and showers are common. A compact umbrella or poncho makes the outdoor queue much easier.",
-     "When the show ends, don't rush the exits. Many locals wait in the mall or eat a late snack while the first wave fills the rail stations. They head home once the platforms clear.",
-     "You won't go hungry here. Gateway Mall and Gateway Mall 2 have food courts and plenty of Filipino and international chains within a few minutes' walk of the Coliseum. Farmers Plaza and Ali Mall add cheaper, older-school options. Long-running Filipino fast food sits beside sit-down restaurants.",
-     "For something with more character, walk to Cubao Expo, on the edge of Araneta City. It is a low-rise courtyard that used to be a shoe market and is now lined with small bars, vintage shops and independent restaurants. It suits a post-concert drink while the stations empty out.",
-     "If you need a bed close by, Novotel Manila Araneta City is inside the complex, so you can walk back to your hotel. That beats queuing for a ride at midnight."
-    ],
-    "added": [
-     "[DESCRIPTION] The Louis Tomlinson Manila Concert was set for October 17, 2026 at Smart Araneta Coliseum in Cubao, Quezon City, the domed arena locals call the Big Dome.",
-     "[QUICK ANSWER] The Louis Tomlinson Manila Concert was set for October 17, 2026 at Smart Araneta Coliseum in Cubao, Quezon City, the domed arena locals call the Big Dome. The Coliseum is easiest to reach by MRT-3 or LRT-2 to Araneta Center–Cubao station. TicketNet has long been the Coliseum's ticketing partner.",
-     "[FAQ 1] Q: When and where is the Louis Tomlinson Manila concert? A: It was set for October 17, 2026 at Smart Araneta Coliseum in Araneta City, Cubao, Quezon City.",
-     "[FAQ 2] Q: What is the best way to get to Smart Araneta Coliseum? A: The MRT-3 and LRT-2 both stop at Araneta Center–Cubao station, a short walk through or alongside Gateway Mall to the Coliseum. Rail is usually faster than driving on EDSA on a concert night.",
-     "[FAQ 3] Q: Where should I buy tickets? A: TicketNet has long been the Coliseum's ticketing partner. Tickets bought from unofficial resellers may not scan at the gate.",
-     "[FAQ 4] Q: Which seats give the best view? A: Floor and Patron seats are closest to the stage. Lower Box gives a raised side view that many regulars like for sightlines. Upper Box and General Admission are high in the bowl. Layouts vary from show to show.",
-     "[FAQ 5] Q: What is there to do nearby before or after the show? A: Gateway Mall, Ali Mall and Farmers Plaza surround the Coliseum and have plenty of places to eat. Cubao Expo, a former shoe market turned into small bars and vintage shops, is a short walk away. Novotel Manila Araneta City is inside the complex for overnight stays.",
-     "Louis Tomlinson was set to play Manila on October 17, 2026. The venue is Smart Araneta Coliseum in Quezon City, a round, domed arena that has been Metro Manila's default stage for big indoor nights since it opened in 1960.",
-     "He sang in One Direction and has since built a solo catalogue. His albums *Walls* and *Faith in the Future* gave his live shows a guitar-heavy, Britpop-leaning sound. His Manila following includes the 1D-era fans who have followed him since the beginning.",
-     "These were the announced details:",
-     "TicketNet has long been the Coliseum's ticketing partner.",
-     "Resale screenshots in fan group chats are a common way to lose money on big Manila shows. A ticket from an unofficial reseller may not scan at the gate.",
-     "Grab and taxis work well for getting there. Leaving is harder, because thousands of people try to book a ride at once. For Makati or BGC, the MRT-3 runs south along EDSA. For Katipunan or Marikina, the LRT-2 runs east.",
-     "Floor setups change from show to show:",
-     "- **Floor or Patron:** closest to the stage, usually the first to sell out\n- **Lower Box:** a raised, side-on view that many regulars rate as the best value for sightlines\n- **Upper Box and General Admission:** far from the stage, but loud and full of energy, with the whole bowl in view",
-     "No two tours use quite the same layout.",
-     "Since then the dome has hosted Philippine basketball finals, beauty pageants and decades of international tours. The plaza beside Ali Mall gives the best view of the dome's curve.",
-     "Manila concert crowds typically arrive early and queue patiently, gathering outside the entrances well before the gates open. Merchandise and fan-made freebies usually change hands in the plaza at this point. For seated tickets, the gate time on the ticket matters more than how early people arrive.",
-     "How entry and payment usually work here:",
-     "- **Bags.** Bags are checked at the entrance. Large bags, professional cameras and outside food are commonly refused.\n- **Tickets.** Mobile data gets patchy when thousands of phones are in one plaza, so regulars have the QR code open or a printed ticket in hand before reaching the front of the line.\n- **Payment.** GCash and Maya are everywhere in Araneta City, and so are cards. Small vendors outside sometimes want cash.\n- **Rain.** October falls in the wet season, and showers are common. A compact umbrella or poncho makes the outdoor queue much easier.",
-     "After big shows, many locals wait in the mall or eat a late snack while the first wave fills the rail stations. They head home once the platforms clear.",
-     "Food is easy to find here. Gateway Mall and Gateway Mall 2 have food courts and plenty of Filipino and international chains within a few minutes' walk of the Coliseum. Farmers Plaza and Ali Mall add cheaper, older-school options. Long-running Filipino fast food sits beside sit-down restaurants.",
-     "For something with more character, Cubao Expo sits on the edge of Araneta City. It is a low-rise courtyard that used to be a shoe market and is now lined with small bars, vintage shops and independent restaurants. It suits a post-concert drink while the stations empty out.",
-     "Novotel Manila Araneta City is inside the complex, within walking distance of the Coliseum. That beats queuing for a ride at midnight."
     ]
    }
   ]
@@ -23647,50 +23349,6 @@
    }
   ]
  },
- "singapore-bigbang-xx-cosmos-world-tour": {
-  "steps": [
-   {
-    "from": "90e8bd587f7c",
-    "to": "27dbc949ad8e",
-    "at": "2026-10-18T07:55:48.837Z",
-    "removed": [
-     "[DESCRIPTION] BigBang XX: Cosmos World Tour in Singapore, Singapore — October 17, 2026. What it is, when and where, and how to plan around it.",
-     "[QUICK ANSWER] BigBang XX: Cosmos World Tour brings the K-pop trio G-Dragon, Taeyang and Daesung to Singapore's National Stadium on October 17, 2026, part of a run marking the group's 20th anniversary and first tour in nine years. It's a single Singapore date at the country's biggest stadium venue in the Kallang sports precinct. Confirm timing and tickets on the official BigBang and venue channels before you book flights or accommodation.",
-     "[FAQ 1] Q: Where exactly is the BigBang concert in Singapore held? A: At National Stadium, part of the Singapore Sports Hub in Kallang, on October 17, 2026.",
-     "[FAQ 2] Q: How do I get to National Stadium for the show? A: Take the Circle Line MRT to Stadium station, which sits right at the Sports Hub entrance; Mountbatten station on the same line is a useful backup, especially for the exit crowd afterward.",
-     "[FAQ 3] Q: Where do I buy tickets? A: Through the official tour or venue ticketing channels rather than resellers. Confirm timing and tickets on the official site before purchasing, since pricing and seating tiers are set by the promoter and venue directly.",
-     "[FAQ 5] Q: How long has it been since BigBang last toured? A: This is the group's first full world tour in nine years, marking their 20th anniversary with G-Dragon, Taeyang and Daesung performing.",
-     "BigBang, the group that shaped a generation of K-pop with G-Dragon, Taeyang and Daesung at its core, plays Singapore's National Stadium on October 17, 2026. It's a stop on their <XX: Cosmos> world tour, built around the group's 20th anniversary and their first full tour in nine years. For long-time fans, that gap matters: this isn't a routine comeback show, it's a reunion tour, and Singapore is one stamp on a route that's taking the group through multiple countries.",
-     "National Stadium sits inside the Singapore Sports Hub in Kallang, a short ride east of the city centre. It's the country's largest arena, a retractable-roof bowl that regularly hosts the biggest touring acts to pass through Southeast Asia. Expect a full-capacity, stadium-scale production: tiered seating, a large center or B-stage setup typical of K-pop stadium shows, and crowds arriving in waves from early evening.",
-     "Getting there is straightforward. The Stadium MRT station on the Circle Line sits right at the doorstep of the Sports Hub, and Mountbatten station on the same line is a short walk away as a backup exit route. Driving in is possible but parking at the Sports Hub fills fast on event nights, so budget extra time or plan on public transport both ways.",
-     "Ticketing for stadium K-pop shows in Singapore typically runs through major regional platforms, with tiered pricing based on seating zone: pitch standing, lower tier, and upper tier seats usually see the widest price spread. Exact prices, seat maps, and on-sale mechanics for this show are set by the official promoter and venue, not by third parties, so treat any number you see elsewhere as unverified. Confirm timing and tickets on the official site before making any purchase.",
-     "Stadium shows in Kallang draw dense crowds converging on a handful of MRT exits and taxi pickup points, so a bit of pre-planning goes a long way.",
-     "- Eat before you arrive: food options inside the Sports Hub thin out fast once doors open.\n- Arrive with time to clear bag checks and find your gate; stadium security queues move slower than arena ones.\n- If you're not driving, treat Stadium MRT as your main route in and Mountbatten as your fallback for the exit crush afterward.\n- Confirm doors and set times only through the official tour or venue channels, since stadium shows often list door time separately from the performance start.",
-     "National Stadium's seating bowl is split into numbered gates that correspond to specific seating zones, printed directly on your ticket. Match your gate number before you leave the MRT concourse rather than wandering the concourse ring once you're inside; it's a large building and gate signage is clearest from outside. Ushers at each gate can redirect you, but during peak arrival in the hour before showtime, lines at the wrong gate cost real time.",
-     "Locals attending big stadium concerts here tend to skip the taxi queue after the show entirely and walk the ten to fifteen minutes toward Kallang or Nicoll Highway MRT stations instead, since ride-hailing surge pricing and gridlock around the Sports Hub can drag on for over an hour post-show.",
-     "Singapore rewards a day either side of the concert. The Sports Hub itself sits beside the Kallang Basin, with waterside paths good for a pre-show walk, and the broader Kallang and Marina Bay areas are a short MRT ride away for dinner or a night out afterward. If you're flying in specifically for the show, book accommodation near a Circle Line or East-West Line station so getting to and from National Stadium doesn't eat into your trip.",
-     "As with all details of the show itself, treat the date given as the best current information and confirm timing and tickets on the official source closer to booking."
-    ],
-    "added": [
-     "[DESCRIPTION] BigBang XX: Cosmos World Tour in Singapore, Singapore, on October 17, 2026, at National Stadium in Kallang with G-Dragon, Taeyang and Daesung.",
-     "[QUICK ANSWER] BigBang XX: Cosmos World Tour was set to bring the K-pop trio G-Dragon, Taeyang and Daesung to Singapore's National Stadium on October 17, 2026. The show was part of a tour marking the group's 20th anniversary and their first tour in nine years. It was a single Singapore date at the country's biggest stadium venue, in the Kallang sports precinct.",
-     "[FAQ 1] Q: Where exactly is the BigBang concert in Singapore held? A: The concert was set for National Stadium, part of the Singapore Sports Hub in Kallang, on October 17, 2026.",
-     "[FAQ 2] Q: How do I get to National Stadium for the show? A: The Circle Line MRT stops at Stadium station, right at the Sports Hub entrance. Mountbatten station on the same line is a useful backup, especially when crowds leave after a show.",
-     "[FAQ 3] Q: Where do I buy tickets? A: Tickets were sold through the official tour and venue ticketing channels. Pricing and seating tiers were set by the promoter and venue directly.",
-     "[FAQ 5] Q: How long has it been since BigBang last toured? A: The Cosmos tour was billed as the group's first full world tour in nine years. It marked their 20th anniversary, with G-Dragon, Taeyang and Daesung on the bill.",
-     "BigBang, the group that shaped a generation of K-pop with G-Dragon, Taeyang and Daesung at its core, was scheduled to play Singapore's National Stadium on October 17, 2026. The show was a stop on their <XX: Cosmos> world tour, built around the group's 20th anniversary and their first full tour in nine years. For long-time fans, that gap mattered. This was billed as a reunion tour rather than a routine comeback show, and Singapore was one stamp on a route through multiple countries.",
-     "National Stadium sits inside the Singapore Sports Hub in Kallang, a short ride east of the city centre. It's the country's largest arena, a retractable-roof bowl that regularly hosts the biggest touring acts to pass through Southeast Asia. K-pop stadium shows here typically use a full stadium-scale production, with tiered seating and a large centre or B-stage setup. Crowds tend to arrive in waves from early evening.",
-     "Getting there is straightforward. The Stadium MRT station on the Circle Line sits right at the doorstep of the Sports Hub, and Mountbatten station on the same line is a short walk away as a backup exit route. Driving in is possible, but parking at the Sports Hub fills fast on event nights, so public transport both ways is usually the easier option.",
-     "Ticketing for stadium K-pop shows in Singapore typically goes through major regional platforms, with tiered pricing based on seating zone. Pitch standing, lower tier and upper tier seats usually see the widest price spread. Exact prices, seat maps and on-sale mechanics for this show were set by the official promoter and venue, not by third parties.",
-     "Stadium shows in Kallang draw dense crowds that converge on a handful of MRT exits and taxi pickup points.",
-     "- Food options inside the Sports Hub thin out fast once doors open, so many concertgoers eat beforehand.\n- Stadium security queues move slower than arena ones, and clearing bag checks and finding the right gate takes time.\n- Stadium MRT is the main route in, and Mountbatten is the usual fallback for the exit crush afterward.\n- Stadium shows often list door time separately from the performance start.",
-     "National Stadium's seating bowl is split into numbered gates that correspond to specific seating zones, and the gate number is printed directly on each ticket. Gates are easiest to match from the MRT concourse, before entering the concourse ring. It's a large building, and gate signage is clearest from outside. Ushers at each gate redirect people, but during peak arrival in the hour before showtime, lines at the wrong gate cost real time.",
-     "Locals attending big stadium concerts here tend to skip the taxi queue after the show entirely. Instead they walk the ten to fifteen minutes toward Kallang or Nicoll Highway MRT stations, since ride-hailing surge pricing and gridlock around the Sports Hub can drag on for over an hour post-show.",
-     "Singapore rewards a day either side of a concert. The Sports Hub sits beside the Kallang Basin, with waterside paths that suit a pre-show walk. The broader Kallang and Marina Bay areas are a short MRT ride away for dinner or a night out afterward. Accommodation near a Circle Line or East-West Line station keeps the trip to and from National Stadium short."
-    ]
-   }
-  ]
- },
  "singapore-cats-the-musical": {
   "steps": [
    {
@@ -25249,51 +24907,6 @@
    }
   ]
  },
- "taipei-xg-taipei-arena-concert": {
-  "steps": [
-   {
-    "from": "c8b04eff1dd7",
-    "to": "7506e351480c",
-    "at": "2026-10-18T07:56:19.953Z",
-    "removed": [
-     "[DESCRIPTION] XG Taipei Arena Concert in Taipei, Taiwan — October 17, 2026. What it is, when and where, and how to plan around it.",
-     "[QUICK ANSWER] XG's Taipei Arena concert is set for October 17, 2026, part of the Japanese girl group's world tour stop in Taipei's Songshan District. The venue holds around 15,000 people and sits directly above Taipei Arena MRT Station, so getting there is straightforward. Confirm timing and tickets on the official site before you book flights or hotels around the date.",
-     "[FAQ 1] Q: When is the XG Taipei Arena concert? A: The show is dated October 17, 2026. Confirm timing and tickets on the official site, since exact doors and set times are set by the promoter.",
-     "[FAQ 2] Q: How do I get to Taipei Arena? A: Take the MRT Brown Line (Wenhu Line) directly to Taipei Arena Station, which exits straight into the venue concourse. This is more reliable than driving, since on-site parking fills quickly on show nights.",
-     "[FAQ 3] Q: Where should I buy tickets? A: Buy only through the official tour announcement or authorized Taiwan ticketing platforms such as KKTIX. Resale listings circulate for arena shows in Taipei and are not always legitimate.",
-     "[FAQ 4] Q: How early should I arrive? A: Arrive 60-90 minutes before doors if you have floor or general-admission seating, since sightlines depend on queue position. Seated ticket holders can arrive closer to doors.",
-     "XG built its following through a self-produced sound out of Japan, and the group's arrival at Taipei Arena on October 17, 2026 slots Taipei into a world tour that's been drawing sold-out crowds across Asia. This is a big-room show, not a club date, and the venue itself shapes how the night unfolds.",
-     "The building is circular, with concourses wrapping the seating bowl, so wayfinding is mostly a matter of following the signage to your gate number rather than hunting through corridors. A shopping mall (ATT4FUN-style retail plus restaurants) sits at ground level, useful for a pre-show meal without leaving the complex.",
-     "- Exit directly into the arena concourse; no street crossing needed\n- The Songshan Airport MRT stop on the same line is one stop away, useful if flying in same-day\n- Taxis and rideshare drop-offs cluster at the Nanjing East Road side; expect this lane to back up in the thirty minutes before doors\n- On-site parking exists but fills fast on concert nights; the MRT is the more reliable option",
-     "Exact prices, seating charts, and on-sale windows are set by the promoter and ticketing partner rather than fixed facts that hold steady over time. Confirm timing and tickets on the official site or authorized ticketing platform before purchasing, and buy only through official channels: resale listings for arena shows in Taipei are common and not always legitimate.",
-     "Taipei Arena shows for touring pop acts typically run two to two and a half hours including an opening set or intro segment, though exact set times are the promoter's call rather than published fact.",
-     "Seating is assigned by ticket zone, and floor sections are usually standing-room general admission within your gate. Bag checks and clear-bag policies are standard at this venue, so leave oversized bags at the hotel if possible.",
-     "Songshan District around the arena has convenience stores, bakery chains, and casual Taiwanese eateries within a few minutes' walk, useful for a quick pre-show bite rather than a sit-down meal.",
-     "Doors typically open well before the listed show time at Taipei Arena, and arriving early matters most if you're in a floor or general-admission zone, since good sightlines depend on how early you queue at your gate.",
-     "- Aim to arrive at least 60-90 minutes before doors if you want a strong floor position\n- Merchandise stands, when present, tend to draw their own line separate from entry, so decide which queue matters more to you\n- Security screening moves faster if you have tickets ready on your phone at full brightness rather than fumbling with screenshots\n- After the show, the MRT station absorbs the crowd fairly efficiently, but expect a wait for the first few trains out",
-     "Confirm timing and tickets on the official site closer to your travel dates, since exact doors time, support acts, and any schedule changes are the promoter's to announce, not fixed details that stay static for a tour spanning multiple cities."
-    ],
-    "added": [
-     "[DESCRIPTION] XG's Taipei Arena concert was set for October 17, 2026 in Taipei, Taiwan. The venue sits directly above Taipei Arena MRT Station in Songshan District.",
-     "[QUICK ANSWER] XG's Taipei Arena concert was set for October 17, 2026, as the Japanese girl group's world tour stop in Taipei's Songshan District. The venue holds around 15,000 people and sits directly above Taipei Arena MRT Station, so getting there is straightforward. Doors and set times were the promoter's to announce.",
-     "[FAQ 1] Q: When is the XG Taipei Arena concert? A: The show was dated October 17, 2026. Exact doors and set times were the promoter's call.",
-     "[FAQ 2] Q: How do I get to Taipei Arena? A: The MRT Brown Line (Wenhu Line) runs directly to Taipei Arena Station, which exits straight into the venue concourse. This is more reliable than driving, since on-site parking fills quickly on show nights.",
-     "[FAQ 3] Q: Where should I buy tickets? A: Arena shows in Taipei typically sell through the official tour announcement or authorized Taiwan ticketing platforms such as KKTIX. Resale listings circulate for arena shows in Taipei and are not always legitimate.",
-     "[FAQ 4] Q: How early should I arrive? A: Floor and general-admission ticket holders at Taipei Arena typically arrive 60-90 minutes before doors, since sightlines depend on queue position. Seated ticket holders usually come later, around the time doors open.",
-     "XG built its following through a self-produced sound out of Japan. The group's Taipei Arena show was set for October 17, 2026, as the Taipei stop on a world tour across Asia. Taipei Arena is a big-room venue, not a club, and the building itself shapes how a night here unfolds.",
-     "The building is circular, with concourses wrapping the seating bowl, so wayfinding is mostly a matter of following the signage to your gate number rather than hunting through corridors. A shopping mall (ATT4FUN-style retail plus restaurants) sits at ground level, handy for a pre-show meal without leaving the complex.",
-     "- The station exits directly into the arena concourse; no street crossing needed\n- The Songshan Airport MRT stop on the same line is one stop away, handy for same-day arrivals by air\n- Taxis and rideshare drop-offs cluster at the Nanjing East Road side; this lane typically backs up in the thirty minutes before doors\n- On-site parking exists but fills fast on concert nights; the MRT is the more reliable option",
-     "Exact prices, seating charts, and on-sale windows for this show were the promoter's and ticketing partner's to set. Resale listings for arena shows in Taipei are common and not always legitimate.",
-     "Taipei Arena shows for touring pop acts typically run two to two and a half hours including an opening set or intro segment, though exact set times are the promoter's call.",
-     "Seating is assigned by ticket zone, and floor sections are usually standing-room general admission within your gate. Bag checks and clear-bag policies are standard at this venue, which makes oversized bags a hassle.",
-     "Songshan District around the arena has convenience stores, bakery chains, and casual Taiwanese eateries within a few minutes' walk, good for a quick pre-show bite rather than a sit-down meal.",
-     "Doors typically open well before the listed show time at Taipei Arena, and early arrival matters most in floor or general-admission zones, since good sightlines depend on queue position at the gate.",
-     "- Regulars chasing a strong floor position typically arrive at least 60-90 minutes before doors\n- Merchandise stands, when present, tend to draw their own line separate from entry\n- Security screening moves faster when tickets are ready on a phone at full brightness rather than as screenshots\n- After shows, the MRT station absorbs the crowd fairly efficiently, though a wait for the first few trains out is common",
-     "Exact doors time, support acts, and any schedule changes for this show were the promoter's to announce, as with any tour spanning multiple cities."
-    ]
-   }
-  ]
- },
  "taiyuan-yingze-park": {
   "steps": [
    {
@@ -26227,6 +25840,55 @@
      "The two dates fell on a Saturday and Sunday. That suited fans coming from other parts of Japan or from overseas. Hotels near the bay, and around Shimbashi and Toyosu, are the closest bases for Ariake.",
      "Late November is autumn foliage season across Tokyo. The ginkgo trees in the city's parks turn gold at this time of year. The days are mild and the evenings are cold.",
      "The two Ariake nights were announced as the closing dates of the Everyone's A Star! world tour."
+    ]
+   }
+  ]
+ },
+ "tokyo-enhypen-world-tour-blood-saga": {
+  "steps": [
+   {
+    "from": "1424da157ba1",
+    "to": "76e26aa40f05",
+    "at": "2026-12-03T07:47:47.738Z",
+    "removed": [
+     "[DESCRIPTION] ENHYPEN World Tour 'Blood Saga' plays Tokyo Dome on December 1-2, 2026, as announced: two nights in Bunkyo, Tokyo, as part of a Japan dome tour that also stops in Nagoya and Osaka.",
+     "[QUICK ANSWER] ENHYPEN World Tour 'Blood Saga' plays Tokyo Dome on December 1-2, 2026, as announced: two nights in Bunkyo, Tokyo, as part of a Japan dome tour that also stops in Nagoya and Osaka. Tickets in Japan usually go through lotteries and are issued digitally, so confirm dates, ticket routes and entry rules on the official site.",
+     "[FAQ 1] Q: When and where is ENHYPEN's 'Blood Saga' tour in Tokyo? A: As announced, it is at Tokyo Dome in Bunkyo, Tokyo, on December 1 and 2, 2026. Check exact show times on the official site.",
+     "[FAQ 2] Q: Which station is best for Tokyo Dome? A: Suidobashi (JR Chuo-Sobu and Toei Mita lines) and Korakuen (Tokyo Metro Marunouchi and Namboku lines) are the closest. Kasuga (Toei Oedo and Mita lines) is a good choice after the show, when Suidobashi's JR platforms are packed.",
+     "[FAQ 3] Q: Can international fans get tickets? A: Usually, but Japanese dome tickets mostly go through lotteries, often fan club first, and are issued digitally. Check the official channels for which routes are open to overseas fans and whether you need a Japanese phone number.",
+     "[FAQ 4] Q: Do I need ID to enter? A: Bring your passport. Name and ID checks are common at Japanese K-pop concerts, and the name on your ticket may need to match it.",
+     "[FAQ 5] Q: Are there other Japan dates on this tour? A: Yes. The Tokyo shows are part of a Japan dome tour that also visits Nagoya and Osaka. Dates for those cities are on the official site.",
+     "Tokyo Dome is the stage here. Locals call it the \"Big Egg\" for the white air-supported roof that rises over Bunkyo ward. For concerts it holds tens of thousands, and the 'Blood Saga' stop fills it on December 1 and 2, 2026.",
+     "The Tokyo shows sit inside a Japan dome run that also visits Nagoya and Osaka. Set times and the show length are not listed in our facts. Confirm timing and tickets on the official site.",
+     "Before you count on a seat, check these points on the official channels:",
+     "- Whether your ticket comes through a Japanese fan club or a global one\n- Whether it is digital, which usually means a smartphone app that needs a Japanese phone number\n- Whether the name on the ticket must match photo ID at the gate\n- Resale rules, since resale outside official channels is generally banned in Japan",
+     "Bring your passport. Name and ID checks are common at Japanese K-pop shows, and the ID has to match the name on the ticket.",
+     "After the encore, Suidobashi's JR platforms are the most crowded. Walking to Kasuga or Korakuen usually gets you onto a train sooner. Tokyo Dome City wraps around the stadium with its rollercoaster, shops and restaurants. Koishikawa Korakuen, an Edo-period garden, is just west of it if you have time before doors.",
+     "Early December evenings in Tokyo are cold, and the merch queue is outdoors. Dress for a long wait outside followed by a warm arena.",
+     "Japanese concert crowds follow some rules that surprise visitors. Unless the official rules say otherwise, assume filming and photography during the show are banned. Most fans stay in their own seat space and keep penlights and fan banners below head height so the people behind can see.",
+     "Merch stands open well before doors, and the queues are strictly marshalled. Staff with signs mark the end of each line, so join where they point and don't save places. Coin lockers at the nearby stations fill fast on show days. Bring only what you are willing to carry all night.",
+     "The exit is staggered. Staff announce in Japanese which seating blocks may leave, one block at a time. Stay put until your block is called; leaving early just puts you in a jam at the gate. Most fans pay for train fares with a rechargeable IC card such as Suica or Pasmo, which saves time at ticket machines after the show.",
+     "For anything that varies between tours, including bag limits, penlight rules and gate allocations, the official tour notices are the authority."
+    ],
+    "added": [
+     "[DESCRIPTION] ENHYPEN World Tour 'Blood Saga' was set to play Tokyo Dome on December 1-2, 2026, two nights in Bunkyo on a Japan dome tour with Nagoya and Osaka stops.",
+     "[QUICK ANSWER] ENHYPEN World Tour 'Blood Saga' was set to play Tokyo Dome on December 1-2, 2026. The plan was two nights in Bunkyo, Tokyo, as part of a Japan dome tour that also included Nagoya and Osaka. Concert tickets in Japan usually go through lotteries and are issued digitally.",
+     "[FAQ 1] Q: When and where is ENHYPEN's 'Blood Saga' tour in Tokyo? A: The shows were set for Tokyo Dome in Bunkyo, Tokyo, on December 1 and 2, 2026.",
+     "[FAQ 2] Q: Which station is best for Tokyo Dome? A: Suidobashi (JR Chuo-Sobu and Toei Mita lines) and Korakuen (Tokyo Metro Marunouchi and Namboku lines) are the closest. Kasuga (Toei Oedo and Mita lines) works well after a show, when Suidobashi's JR platforms are packed.",
+     "[FAQ 3] Q: Can international fans get tickets? A: Usually. Japanese dome tickets mostly go through lotteries, often fan club first, and are issued digitally. Some ticket routes require a Japanese phone number.",
+     "[FAQ 4] Q: Do I need ID to enter? A: Name and ID checks are common at Japanese K-pop concerts. The name on a ticket often has to match photo ID, and overseas fans use their passport.",
+     "[FAQ 5] Q: Are there other Japan dates on this tour? A: Yes. The Tokyo shows were part of a Japan dome tour that also included Nagoya and Osaka.",
+     "Tokyo Dome is the stage here. Locals call it the \"Big Egg\" for the white air-supported roof that rises over Bunkyo ward. For concerts it holds tens of thousands. The 'Blood Saga' stop was set for December 1 and 2, 2026.",
+     "The Tokyo shows were part of a Japan dome run that also included Nagoya and Osaka.",
+     "A few points usually decide how a ticket works:",
+     "- Whether it comes through a Japanese fan club or a global one\n- Whether it is digital, which usually means a smartphone app that needs a Japanese phone number\n- Whether the name on the ticket must match photo ID at the gate\n- Resale rules, since resale outside official channels is generally banned in Japan",
+     "Name and ID checks are common at Japanese K-pop shows. The ID usually has to match the name on the ticket, and overseas fans use their passport.",
+     "After a show, Suidobashi's JR platforms are the most crowded. Walking to Kasuga or Korakuen usually gets you onto a train sooner. Tokyo Dome City wraps around the stadium with its rollercoaster, shops and restaurants. Koishikawa Korakuen, an Edo-period garden, lies just west of it.",
+     "Early December evenings in Tokyo are cold, and merch queues at the Dome are usually outdoors. A long wait outside is typically followed by a warm arena.",
+     "Japanese concert crowds follow some rules that surprise visitors. Filming and photography during shows are usually banned. Most fans stay in their own seat space and keep penlights and fan banners below head height so the people behind can see.",
+     "Merch stands open well before doors, and the queues are strictly marshalled. Staff with signs mark the end of each line, fans join where they point, and saving places is not allowed. Coin lockers at the nearby stations fill fast on show days.",
+     "The exit is staggered. Staff announce in Japanese which seating blocks may leave, one block at a time. Fans stay put until their block is called, since leaving early only ends in a jam at the gate. Most fans pay for train fares with a rechargeable IC card such as Suica or Pasmo, which saves time at ticket machines after a show.",
+     "Bag limits, penlight rules and gate allocations vary between tours and are set in each tour's own notices."
     ]
    }
   ]
