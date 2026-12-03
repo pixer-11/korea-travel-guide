@@ -13,16 +13,6 @@ eventPerformer:
   name: T.O.P
   kind: person
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Concert_au_studio_de_l%27Ermitage.jpg/1920px-Concert_au_studio_de_l%27Ermitage.jpg
-  credit: 'Photo: GrosseBertha31 / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Concert_au_studio_de_l%27Ermitage.jpg
-  focus:
-    x: 38
-    'y': 40
-    top: 32
-    bottom: 48
 gallery: []
 tags:
   - kaohsiung

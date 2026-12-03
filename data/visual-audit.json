@@ -1966,9 +1966,9 @@
  },
  "auckland-aum-festival\u0001https://upload.wikimedia.org/wikipedia/commons/1/12/Aum_-_Bangalore_parade_float.jpg": {
   "slug": "auckland-aum-festival",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Street festival procession matches AUM Festival event type",
-  "at": "2026-12-02T21:01:35.278Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"aum\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-03T07:49:39.865Z"
  },
  "auckland-babymonster-choom-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/8/8b/Babymonster_Sep%2724.png": {
   "slug": "auckland-babymonster-choom-world-tour",
@@ -4749,9 +4749,9 @@
  },
  "beijing-dan-chyi-2026-concert-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dan_%2B_Shay_in_concert_2017.jpg/3840px-Dan_%2B_Shay_in_concert_2017.jpg": {
   "slug": "beijing-dan-chyi-2026-concert-beijing",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Concert performance photo, plausibly Dan Chyi act",
-  "at": "2026-12-02T21:39:09.457Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-03T07:49:40.058Z"
  },
  "beijing-dashu-canting\u0001https://fastly.4sqi.net/img/general/original/42933638_ZjB3MLZNlIAmr2qPWzsiTabnH4-aKuX963vHXExL0k4.jpg": {
   "slug": "beijing-dashu-canting",
@@ -4779,9 +4779,9 @@
  },
  "beijing-della-ding-a-night-tour-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/5/58/Della.JPG": {
   "slug": "beijing-della-ding-a-night-tour-beijing",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer singing with mic, concert event context",
-  "at": "2026-12-02T20:55:25.693Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"della\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-03T07:49:40.234Z"
  },
  "beijing-din-tai-fung\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Taiwan_2009_Taipei_DinTaiFung_Dumpling_House_at_Pacific_Sogo_ZhongXiao_Store_FRD_9000.jpg/1920px-Taiwan_2009_Taipei_DinTaiFung_Dumpling_House_at_Pacific_Sogo_ZhongXiao_Store_FRD_9000.jpg": {
   "slug": "beijing-din-tai-fung",
@@ -19101,9 +19101,9 @@
  },
  "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Concert_au_studio_de_l%27Ermitage.jpg/1920px-Concert_au_studio_de_l%27Ermitage.jpg": {
   "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Live concert stage performance, matches event type",
-  "at": "2026-12-02T20:56:03.705Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"studio\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-03T07:49:40.413Z"
  },
  "kaohsiung-treasure-the-stage-2026-new-wave-live\u0001https://upload.wikimedia.org/wikipedia/commons/f/f4/Treasure_Island%2C_Ada_East_%28P1090935%29.jpg": {
   "slug": "kaohsiung-treasure-the-stage-2026-new-wave-live",
@@ -22419,9 +22419,9 @@
  },
  "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/7/70/Gingerbread_Radio_City_Music_Hall_%2832713037152%29.jpg": {
   "slug": "london-gingerbread-city-exhibition",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Gingerbread Radio City model, fitting exhibition subject matter",
-  "at": "2026-12-02T20:59:53.542Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"gingerbread\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-03T07:49:40.593Z"
  },
  "london-hatsune-miku-concert\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/Cosplay_Contest_at_Copenhagen_Sakura_Festival_2023_19.jpg": {
   "slug": "london-hatsune-miku-concert",
@@ -34198,9 +34198,9 @@
  },
  "seattle-k-pop-superstars-live-seattle\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
   "slug": "seattle-k-pop-superstars-live-seattle",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer on stage, valid hero for K-pop concert",
-  "at": "2026-12-02T20:53:55.013Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-03T07:49:40.772Z"
  },
  "seattle-katseye-the-wildworld-tour-seattle\u0001https://upload.wikimedia.org/wikipedia/commons/1/13/Katseye_at_Wango_Tango_2025_%28cropped%29.jpg": {
   "slug": "seattle-katseye-the-wildworld-tour-seattle",

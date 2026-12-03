@@ -10,14 +10,6 @@ eventEndDate: '2027-01-02'
 eventRecurring: true
 eventVenue: Leighton's Farm, South Head
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/1/12/Aum_-_Bangalore_parade_float.jpg
-  credit: 'Photo: Matthew Logelin from Los Angeles, CA, USA / Wikimedia Commons (CC BY 2.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Aum_-_Bangalore_parade_float.jpg
-  focus:
-    x: 50
-    'y': 40
 gallery: []
 tags:
   - auckland

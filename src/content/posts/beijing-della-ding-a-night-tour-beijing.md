@@ -13,16 +13,6 @@ eventPerformer:
   name: Della Ding
   kind: person
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/5/58/Della.JPG
-  credit: 'Photo: Chintung Lee / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Della.JPG
-  focus:
-    x: 73
-    'y': 14
-    top: 2
-    bottom: 26
 gallery: []
 tags:
   - beijing

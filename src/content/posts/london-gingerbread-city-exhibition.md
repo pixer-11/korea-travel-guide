@@ -10,14 +10,6 @@ eventEndDate: '2027-01-03'
 eventRecurring: true
 eventVenue: Space House, 1 Kemble Street, London WC2B 4AN
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/7/70/Gingerbread_Radio_City_Music_Hall_%2832713037152%29.jpg
-  credit: 'Photo: daryl_mitchell from Saskatoon, Saskatchewan, Canada / Wikimedia Commons (CC BY-SA 2.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Gingerbread_Radio_City_Music_Hall_(32713037152).jpg
-  focus:
-    x: 50
-    'y': 45
 gallery: []
 tags:
   - london
