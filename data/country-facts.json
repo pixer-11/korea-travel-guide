@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-04",
   "countries": {
     "South Korea": {
       "climate": [
@@ -1355,80 +1355,80 @@
       "climate": [
         {
           "m": 1,
-          "hi": 12,
-          "lo": 4,
-          "rain": 64
+          "hi": 7,
+          "lo": 0,
+          "rain": 52
         },
         {
           "m": 2,
-          "hi": 14,
-          "lo": 5,
-          "rain": 67
+          "hi": 9,
+          "lo": 1,
+          "rain": 66
         },
         {
           "m": 3,
-          "hi": 16,
-          "lo": 6,
-          "rain": 64
+          "hi": 12,
+          "lo": 2,
+          "rain": 57
         },
         {
           "m": 4,
-          "hi": 20,
-          "lo": 9,
-          "rain": 48
+          "hi": 16,
+          "lo": 5,
+          "rain": 51
         },
         {
           "m": 5,
-          "hi": 23,
-          "lo": 13,
-          "rain": 55
+          "hi": 20,
+          "lo": 10,
+          "rain": 68
         },
         {
           "m": 6,
-          "hi": 30,
-          "lo": 18,
-          "rain": 29
+          "hi": 27,
+          "lo": 14,
+          "rain": 41
         },
         {
           "m": 7,
-          "hi": 33,
-          "lo": 21,
-          "rain": 20
+          "hi": 31,
+          "lo": 17,
+          "rain": 28
         },
         {
           "m": 8,
-          "hi": 33,
-          "lo": 22,
-          "rain": 27
+          "hi": 30,
+          "lo": 17,
+          "rain": 42
         },
         {
           "m": 9,
-          "hi": 28,
-          "lo": 18,
-          "rain": 71
+          "hi": 24,
+          "lo": 13,
+          "rain": 64
         },
         {
           "m": 10,
-          "hi": 23,
-          "lo": 14,
-          "rain": 62
+          "hi": 19,
+          "lo": 9,
+          "rain": 105
         },
         {
           "m": 11,
-          "hi": 17,
-          "lo": 9,
-          "rain": 119
+          "hi": 12,
+          "lo": 5,
+          "rain": 141
         },
         {
           "m": 12,
-          "hi": 14,
-          "lo": 5,
-          "rain": 85
+          "hi": 8,
+          "lo": 2,
+          "rain": 73
         }
       ],
-      "climateCity": "Rome",
-      "climateLat": 41.8902102,
-      "climateLng": 12.4922309,
+      "climateCity": "Florence",
+      "climateLat": 43.7685683,
+      "climateLng": 11.262267699999999,
       "climateYears": 10,
       "holidays": [
         {
@@ -1649,8 +1649,8 @@
         }
       ],
       "climateCity": "Beijing",
-      "climateLat": 39.9168038,
-      "climateLng": 116.39716209999999,
+      "climateLat": 39.919565999999996,
+      "climateLng": 116.30631899999999,
       "climateYears": 10,
       "holidays": [
         {
@@ -2103,8 +2103,8 @@
         }
       ],
       "climateCity": "Ho Chi Minh City",
-      "climateLat": 10.7773167,
-      "climateLng": 106.6977562,
+      "climateLat": 10.755345,
+      "climateLng": 106.683944,
       "climateYears": 10,
       "holidays": [
         {
@@ -2517,8 +2517,8 @@
         }
       ],
       "climateCity": "Taipei",
-      "climateLat": 25.0508047,
-      "climateLng": 121.51897659999999,
+      "climateLat": 25.036838,
+      "climateLng": 121.50216479999999,
       "climateYears": 10,
       "holidays": [
         {
@@ -5015,80 +5015,80 @@
       "climate": [
         {
           "m": 1,
-          "hi": 22,
-          "lo": 13,
-          "rain": 49
+          "hi": 28,
+          "lo": 14,
+          "rain": 81
         },
         {
           "m": 2,
-          "hi": 21,
-          "lo": 12,
-          "rain": 43
+          "hi": 27,
+          "lo": 13,
+          "rain": 66
         },
         {
           "m": 3,
-          "hi": 20,
+          "hi": 24,
           "lo": 12,
-          "rain": 55
+          "rain": 94
         },
         {
           "m": 4,
-          "hi": 17,
-          "lo": 10,
-          "rain": 43
+          "hi": 20,
+          "lo": 8,
+          "rain": 40
         },
         {
           "m": 5,
-          "hi": 14,
-          "lo": 8,
-          "rain": 51
+          "hi": 15,
+          "lo": 5,
+          "rain": 36
         },
         {
           "m": 6,
-          "hi": 12,
-          "lo": 7,
-          "rain": 56
+          "hi": 11,
+          "lo": 2,
+          "rain": 38
         },
         {
           "m": 7,
-          "hi": 12,
-          "lo": 6,
-          "rain": 48
+          "hi": 11,
+          "lo": 2,
+          "rain": 33
         },
         {
           "m": 8,
-          "hi": 12,
-          "lo": 6,
-          "rain": 56
+          "hi": 13,
+          "lo": 2,
+          "rain": 35
         },
         {
           "m": 9,
-          "hi": 14,
-          "lo": 6,
-          "rain": 53
+          "hi": 16,
+          "lo": 4,
+          "rain": 36
         },
         {
           "m": 10,
-          "hi": 15,
-          "lo": 8,
-          "rain": 89
+          "hi": 20,
+          "lo": 7,
+          "rain": 68
         },
         {
           "m": 11,
-          "hi": 17,
+          "hi": 23,
           "lo": 9,
-          "rain": 73
+          "rain": 84
         },
         {
           "m": 12,
-          "hi": 19,
-          "lo": 11,
-          "rain": 73
+          "hi": 26,
+          "lo": 12,
+          "rain": 70
         }
       ],
-      "climateCity": "Hobart",
-      "climateLat": -42.8726495,
-      "climateLng": 147.314666,
+      "climateCity": "Canberra",
+      "climateLat": -35.2811355,
+      "climateLng": 149.1484327,
       "climateYears": 10,
       "holidays": [
         {
@@ -5666,7 +5666,7 @@
     },
     "Macau": {
       "climateRejected": {
-        "checked": "2026-11-03",
+        "checked": "2026-12-04",
         "tried": [
           {
             "city": "Macau Peninsula",
@@ -6388,79 +6388,79 @@
         {
           "m": 1,
           "hi": 24,
-          "lo": 17,
-          "rain": 94
+          "lo": 12,
+          "rain": 82
         },
         {
           "m": 2,
           "hi": 24,
-          "lo": 18,
-          "rain": 84
+          "lo": 12,
+          "rain": 75
         },
         {
           "m": 3,
-          "hi": 22,
-          "lo": 17,
-          "rain": 80
+          "hi": 21,
+          "lo": 10,
+          "rain": 74
         },
         {
           "m": 4,
-          "hi": 20,
-          "lo": 15,
-          "rain": 107
+          "hi": 18,
+          "lo": 8,
+          "rain": 94
         },
         {
           "m": 5,
-          "hi": 18,
-          "lo": 13,
-          "rain": 125
+          "hi": 15,
+          "lo": 6,
+          "rain": 97
         },
         {
           "m": 6,
-          "hi": 15,
-          "lo": 11,
-          "rain": 142
+          "hi": 11,
+          "lo": 4,
+          "rain": 81
         },
         {
           "m": 7,
-          "hi": 14,
-          "lo": 10,
-          "rain": 160
+          "hi": 11,
+          "lo": 3,
+          "rain": 115
         },
         {
           "m": 8,
-          "hi": 14,
-          "lo": 10,
-          "rain": 117
+          "hi": 12,
+          "lo": 3,
+          "rain": 80
         },
         {
           "m": 9,
-          "hi": 16,
-          "lo": 11,
-          "rain": 113
+          "hi": 14,
+          "lo": 5,
+          "rain": 71
         },
         {
           "m": 10,
           "hi": 17,
-          "lo": 12,
-          "rain": 96
+          "lo": 6,
+          "rain": 93
         },
         {
           "m": 11,
-          "hi": 20,
-          "lo": 14,
-          "rain": 92
+          "hi": 19,
+          "lo": 9,
+          "rain": 83
         },
         {
           "m": 12,
           "hi": 22,
-          "lo": 16,
-          "rain": 84
+          "lo": 11,
+          "rain": 95
         }
       ],
-      "climateCity": "Auckland",
-      "climateLat": -36.8511952,
-      "climateLng": 174.7661728,
+      "climateCity": "Christchurch",
+      "climateLat": -43.5464991,
+      "climateLng": 172.5476348,
       "climateYears": 10,
       "holidays": [
         {
@@ -6614,80 +6614,80 @@
       "climate": [
         {
           "m": 1,
-          "hi": -6,
-          "lo": -16,
-          "rain": 70
+          "hi": 6,
+          "lo": 3,
+          "rain": 189
         },
         {
           "m": 2,
-          "hi": -3,
-          "lo": -14,
-          "rain": 70
+          "hi": 6,
+          "lo": 2,
+          "rain": 122
         },
         {
           "m": 3,
-          "hi": 3,
-          "lo": -6,
-          "rain": 68
+          "hi": 9,
+          "lo": 4,
+          "rain": 126
         },
         {
           "m": 4,
-          "hi": 10,
-          "lo": 0,
-          "rain": 97
+          "hi": 12,
+          "lo": 7,
+          "rain": 92
         },
         {
           "m": 5,
-          "hi": 18,
-          "lo": 8,
-          "rain": 67
+          "hi": 16,
+          "lo": 10,
+          "rain": 62
         },
         {
           "m": 6,
-          "hi": 24,
-          "lo": 14,
-          "rain": 87
+          "hi": 18,
+          "lo": 12,
+          "rain": 51
         },
         {
           "m": 7,
-          "hi": 28,
-          "lo": 17,
-          "rain": 91
+          "hi": 22,
+          "lo": 15,
+          "rain": 24
         },
         {
           "m": 8,
-          "hi": 27,
+          "hi": 22,
           "lo": 16,
-          "rain": 96
+          "rain": 37
         },
         {
           "m": 9,
-          "hi": 23,
-          "lo": 12,
-          "rain": 64
+          "hi": 18,
+          "lo": 13,
+          "rain": 83
         },
         {
           "m": 10,
-          "hi": 15,
-          "lo": 6,
-          "rain": 107
+          "hi": 13,
+          "lo": 9,
+          "rain": 158
         },
         {
           "m": 11,
-          "hi": 5,
-          "lo": -3,
-          "rain": 73
+          "hi": 9,
+          "lo": 6,
+          "rain": 213
         },
         {
           "m": 12,
-          "hi": -2,
-          "lo": -10,
-          "rain": 81
+          "hi": 6,
+          "lo": 3,
+          "rain": 204
         }
       ],
-      "climateCity": "Montreal",
-      "climateLat": 45.5089549,
-      "climateLng": -73.5514907,
+      "climateCity": "Vancouver",
+      "climateLat": 49.2420477,
+      "climateLng": -123.11379869999999,
       "climateYears": 10,
       "holidays": [
         {
@@ -7320,80 +7320,80 @@
       "climate": [
         {
           "m": 1,
-          "hi": 23,
-          "lo": 9,
-          "rain": 0
+          "hi": 22,
+          "lo": 6,
+          "rain": 1
         },
         {
           "m": 2,
-          "hi": 25,
-          "lo": 10,
+          "hi": 24,
+          "lo": 8,
           "rain": 0
         },
         {
           "m": 3,
-          "hi": 31,
-          "lo": 15,
+          "hi": 29,
+          "lo": 12,
           "rain": 0
         },
         {
           "m": 4,
-          "hi": 36,
-          "lo": 19,
+          "hi": 35,
+          "lo": 17,
           "rain": 0
         },
         {
           "m": 5,
-          "hi": 40,
-          "lo": 24,
+          "hi": 39,
+          "lo": 21,
           "rain": 0
         },
         {
           "m": 6,
-          "hi": 42,
-          "lo": 26,
+          "hi": 41,
+          "lo": 24,
           "rain": 0
         },
         {
           "m": 7,
           "hi": 41,
-          "lo": 27,
+          "lo": 25,
           "rain": 0
         },
         {
           "m": 8,
           "hi": 42,
-          "lo": 28,
+          "lo": 25,
           "rain": 1
         },
         {
           "m": 9,
           "hi": 40,
-          "lo": 26,
+          "lo": 23,
           "rain": 0
         },
         {
           "m": 10,
-          "hi": 36,
-          "lo": 22,
+          "hi": 35,
+          "lo": 19,
           "rain": 0
         },
         {
           "m": 11,
-          "hi": 30,
-          "lo": 16,
+          "hi": 29,
+          "lo": 14,
           "rain": 0
         },
         {
           "m": 12,
-          "hi": 25,
-          "lo": 11,
+          "hi": 24,
+          "lo": 9,
           "rain": 0
         }
       ],
-      "climateCity": "Abu Simbel",
-      "climateLat": 22.3372319,
-      "climateLng": 31.625798999999997,
+      "climateCity": "Luxor",
+      "climateLat": 25.7193971,
+      "climateLng": 32.6561666,
       "climateYears": 10,
       "holidays": [
         {
