@@ -13,6 +13,14 @@ eventPerformer:
   name: T.O.P
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kaohsiung_Arena_20151206.jpg/3840px-Kaohsiung_Arena_20151206.jpg'
+  credit: 'Photo: Chi-Hung Lin / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kaohsiung_Arena_20151206.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - kaohsiung
   - event

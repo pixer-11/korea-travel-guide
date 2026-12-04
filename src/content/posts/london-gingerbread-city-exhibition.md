@@ -10,6 +10,14 @@ eventEndDate: '2027-01-03'
 eventRecurring: true
 eventVenue: Space House, 1 Kemble Street, London WC2B 4AN
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/82/River_Thames_riverside_park_with_London_skyline_at_Vauxhall-2026.jpg'
+  credit: 'Photo: Raman Ghimire / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:River_Thames_riverside_park_with_London_skyline_at_Vauxhall-2026.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - london
   - event

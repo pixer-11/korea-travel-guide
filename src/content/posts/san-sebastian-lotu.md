@@ -5,7 +5,6 @@ country: Spain
 region: San Sebastian
 category: hidden-gem
 pubDate: '2026-10-01'
-gallery: []
 tags:
   - san sebastián
   - new & trending
@@ -22,7 +21,14 @@ faq:
   - q: What is there to do nearby?
     a: Combine a meal with a walk along La Concha bay and Monte Urgull, or go on to the pintxos bars of the Parte Vieja afterwards.
 aiGenerated: true
-draft: true
+heroImage:
+  url: https://fastly.4sqi.net/img/general/original/7929232_ZH6CkHzpk2U2IhxsE0uS9PvtPR_eVk1hDnG_rjs2y2I.jpg
+  credit: 'Photo: Foursquare user content (Lotu Restaurante)'
+  license: foursquare
+  source: https://foursquare.com/v/6a91d2993701e76c61b86abd
+  focus:
+    x: 45
+    'y': 55
 ---
 
 ## Mugaritz, minus the drive

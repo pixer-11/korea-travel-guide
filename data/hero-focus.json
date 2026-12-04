@@ -9078,5 +9078,21 @@
    "x": 50,
    "y": 45
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kaohsiung_Arena_20151206.jpg/3840px-Kaohsiung_Arena_20151206.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/8/82/River_Thames_riverside_park_with_London_skyline_at_Vauxhall-2026.jpg": {
+  "w": 1600,
+  "h": 1200,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

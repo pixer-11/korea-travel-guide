@@ -4066,7 +4066,10 @@
   "malang-wisata-paralayang\u0001https://fastly.4sqi.net/img/general/original/1364702221_o1YHXbRzzAn8Uv27jV8992cl8M-wloqA-bhENYOBVRw.jpg": 1440,
   "nikko-kegon-falls-observation-deck-elevator-fee-applies\u0001https://fastly.4sqi.net/img/general/original/430522319_mw-LWjVlaeIpd8LHKn4f4_tr8rVz6XpInj9eCuMVQBw.jpg": 1440,
   "seattle-k-pop-superstars-live-seattle\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Seattle_I-5_skyline_dllu.jpg/3840px-Seattle_I-5_skyline_dllu.jpg": 3840,
-  "yellowknife-down-to-earth-gallery\u0001https://fastly.4sqi.net/img/general/original/1412192497_Dpj9wxDNv2wWC3Z53SEg5F2kZzkugHI404fiEbWyPJU.jpg": 1440
+  "yellowknife-down-to-earth-gallery\u0001https://fastly.4sqi.net/img/general/original/1412192497_Dpj9wxDNv2wWC3Z53SEg5F2kZzkugHI404fiEbWyPJU.jpg": 1440,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920,
+  "san-sebastian-lotu\u0001https://fastly.4sqi.net/img/general/original/7929232_ZH6CkHzpk2U2IhxsE0uS9PvtPR_eVk1hDnG_rjs2y2I.jpg": 1440
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4148,8 +4151,8 @@
   },
   "cameron-highlands-sam-poh-temple": {
    "width": 674,
-   "attempts": 15,
-   "nextTry": "2026-12-04",
+   "attempts": 16,
+   "nextTry": "2026-12-11",
    "flaggedAt": "2026-08-20",
    "lastResult": "no-wider"
   },
@@ -4162,15 +4165,15 @@
   },
   "hong-kong-montana": {
    "width": 1080,
-   "attempts": 14,
-   "nextTry": "2026-12-04",
+   "attempts": 15,
+   "nextTry": "2026-12-11",
    "flaggedAt": "2026-08-28",
    "lastResult": "no-wider"
   },
   "lyon-ayla": {
    "width": 1008,
-   "attempts": 14,
-   "nextTry": "2026-12-04",
+   "attempts": 15,
+   "nextTry": "2026-12-11",
    "flaggedAt": "2026-08-28",
    "lastResult": "no-wider"
   },
@@ -4211,8 +4214,8 @@
   },
   "jakarta-erre-urrechu": {
    "width": 1080,
-   "attempts": 13,
-   "nextTry": "2026-12-04",
+   "attempts": 14,
+   "nextTry": "2026-12-11",
    "flaggedAt": "2026-09-03",
    "lastResult": "no-wider"
   },
@@ -4609,5 +4612,5 @@
    "flaggedAt": "2026-12-01"
   }
  },
- "updated": "2026-12-04T16:13:24.249Z"
+ "updated": "2026-12-04T19:37:41.501Z"
 }
