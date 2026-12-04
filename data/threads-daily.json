@@ -135,28 +135,30 @@
     "barcelona-jay-wheeler-concert",
     "bali-cure-bali",
     "bangkok-chinatown-night-market",
-    "milan-milan-fashion-week-men-s-milano-moda-uomo"
+    "milan-milan-fashion-week-men-s-milano-moda-uomo",
+    "jumeirah-dubai-old-village"
   ],
-  "lastSentDay": "2026-12-04",
+  "lastSentDay": "2026-12-05",
   "material": {
-    "day": "2026-12-04",
-    "slug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
-    "title": "Milan Fashion Week Men's (Milano Moda Uomo): Dates, Tickets & Venue (Milan)",
+    "day": "2026-12-05",
+    "slug": "jumeirah-dubai-old-village",
+    "title": "Dubai Old Village: Travel Guide (4.6★)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-04-milan-milan-fashion-week-men-s-milano-moda-uomo-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-04-milan-milan-fashion-week-men-s-milano-moda-uomo-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-04-milan-milan-fashion-week-men-s-milano-moda-uomo-3.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-4.jpg"
     ],
-    "igCaption": "Milan Fashion Week Men's runs January 15–19, 2027, with Fall/Winter 2027-28 shows scattered across palazzos, theatres and industrial spaces city-wide. No public tickets exist, but you can still catch the arrivals and wander the Quadrilatero della Moda for free.\n\n#Milan #Italy #events #travel #wanderatlas #MilanFashionWeek #MilanoModaUomo #ItalyTravel #StreetStyle #FashionWeek2027\n📷 Photo: br1dotcom / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: Foursquare user content (Milan Cathedral (Duomo di Milano)) (edited)",
-    "thOption": "Street style photographers cluster outside every venue before a show starts — would you brave the near-freezing January mornings in Milan just to watch the arrivals?",
-    "link": "https://wanderatlasguides.com/posts/milan-milan-fashion-week-men-s-milano-moda-uomo/"
+    "igCaption": "Coral stone, gypsum walls, and wind towers that cooled homes long before AC existed — Dubai Old Village recreates the city's pre-oil waterfront with barely any crowds in sight. A 4.6★ stop most visitors skip in favor of Al Fahidi, but this one rewards the quiet.\n\n#DubaiOldvillage #Dubai #UnitedArabEmirates #travelguide #travel #wanderatlas #DubaiOldVillage #DubaiTravel #HeritageTravel #AlHamriya\n📷 Photo: Philosographer / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Foursquare user content (Dubai Old City) (edited)",
+    "thOption": "Al Fahidi and Al Seef get all the heritage-trail traffic, while this spot sits quietly across the Creek with barely any visitors. Would you trade the crowds for total quiet, even with no vendors or ticket booth?",
+    "link": "https://wanderatlasguides.com/posts/jumeirah-dubai-old-village/"
   },
   "social": {
-    "thDay": "2026-12-04",
-    "thId": "18127019332904861",
+    "thDay": "2026-12-05",
+    "thId": "18157964128526438",
     "igDay": "2026-12-04",
     "igId": "18648347407045316",
-    "thSlug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
+    "thSlug": "jumeirah-dubai-old-village",
     "igSlug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
     "history": [
       {
@@ -1086,7 +1088,17 @@
       {
         "day": "2026-11-28",
         "slug": "bangkok-fujii-kaze-bangkok",
-        "thId": "18108837491635990"
+        "thId": "18108837491635990",
+        "insights": {
+          "at": "2026-12-05",
+          "th": {
+            "views": 15,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-11-29",
@@ -1120,6 +1132,11 @@
         "slug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
         "thId": "18127019332904861",
         "igId": "18648347407045316"
+      },
+      {
+        "day": "2026-12-05",
+        "slug": "jumeirah-dubai-old-village",
+        "thId": "18157964128526438"
       }
     ]
   }
