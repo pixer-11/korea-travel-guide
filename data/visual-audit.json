@@ -19125,9 +19125,9 @@
  },
  "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/0/0f/Studio_2%2C_Copenhagen_Concert_Hall.jpg": {
   "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Modern arena interior with professional staging setup",
-  "at": "2026-12-03T19:37:36.705Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"studio\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-04T07:58:36.898Z"
  },
  "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/4/40/Studio_PARTITA.jpg": {
   "slug": "kaohsiung-t-o-p-pre-studio-2026-kaohsiung",
@@ -22461,9 +22461,9 @@
  },
  "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Gingerbread_city.jpg": {
   "slug": "london-gingerbread-city-exhibition",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Gingerbread city model, festive winter display",
-  "at": "2026-12-03T19:37:42.577Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"gingerbread\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-04T07:58:37.146Z"
  },
  "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/7/70/Gingerbread_Radio_City_Music_Hall_%2832713037152%29.jpg": {
   "slug": "london-gingerbread-city-exhibition",

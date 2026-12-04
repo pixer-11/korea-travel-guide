@@ -30,14 +30,6 @@ faq:
     a: Many stay around Zuoying for the easy high-speed rail connection. Others stay near the Kaohsiung Arena MRT area, which puts them within walking distance of the venue.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Studio_2%2C_Copenhagen_Concert_Hall.jpg
-  credit: 'Photo: seier+seier / Wikimedia Commons (CC BY 2.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Studio_2,_Copenhagen_Concert_Hall.jpg
-  focus:
-    x: 50
-    'y': 50
 ---
 
 ## A Saturday Night Under the Dome
