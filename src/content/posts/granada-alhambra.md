@@ -30,7 +30,7 @@ place:
   name: Alhambra
   address: 'C. Real de la Alhambra, s/n, Centro, 18009 Granada, Spain'
   rating: 4.8
-  userRatingsTotal: 158844
+  userRatingsTotal: 161591
   googleMapsUrl: >-
     https://maps.google.com/?cid=9263290833302561407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       Nevada, and continue to Sacromonte for Granada's flamenco cave venues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

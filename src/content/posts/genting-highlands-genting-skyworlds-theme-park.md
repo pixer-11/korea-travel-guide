@@ -2,7 +2,7 @@
 title: 'Genting SkyWorlds Theme Park: Genting Highlands Travel Guide'
 description: >-
   Genting SkyWorlds is a Hollywood-themed park atop Genting Highlands, reachable
-  by cable car from Awana Skyway station. 4.2★ (17,092 reviews) — what visitors
+  by cable car from Awana Skyway station. 4.2★ (17,289 reviews) — what visitors
   say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
@@ -29,7 +29,7 @@ place:
     Genting SkyWorlds, Resorts World, Theme Park, Genting Highlands, 69000
     Genting Highlands, Pahang, Malaysia
   rating: 4.2
-  userRatingsTotal: 17092
+  userRatingsTotal: 17289
   googleMapsUrl: >-
     https://maps.google.com/?cid=2216963311521651915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       younger children.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 The clouds are the first thing you notice. Genting Highlands sits at roughly 1,800 metres, and as your cable car climbs out of the jungle canopy toward the resort, mist often rolls across the ridgeline below you. By the time you step off at the top, the air has that cool, damp mountain bite, a jolt after the tropical heat of Kuala Lumpur an hour and a half down the road.

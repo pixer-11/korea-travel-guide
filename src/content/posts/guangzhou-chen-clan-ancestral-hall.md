@@ -21,7 +21,7 @@ place:
   name: Chen Clan Ancestral Hall
   address: 'China, Guang Dong Sheng, Guang Zhou Shi, Li Wan Qu, 中山七八路恩龙里34号 邮政编码: 510040'
   rating: 4.5
-  userRatingsTotal: 1433
+  userRatingsTotal: 1582
   googleMapsUrl: >-
     https://maps.google.com/?cid=15501981304300860543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       easy reach for continuing an old-Guangzhou themed day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 You come up out of the metro stairwell already inside the experience, Chen Clan Academy Station's own platform is decorated with reproductions of the hall's woodcarving panels, a kind of warm-up act for what's above ground. Walk out the exit and the complex sits back from the road behind a low wall and a pond, its grey brick facade suddenly much quieter than the traffic on Zhongshan Qi Road behind you.

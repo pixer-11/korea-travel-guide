@@ -3,16 +3,17 @@ title: 'Chin Swee Caves Temple: Genting Highlands Travel Guide'
 description: >-
   Chin Swee Caves Temple is a 28-acre Buddhist complex clinging to a
   mountainside at 4,600 feet, just below Genting Highlands, open daily 7am–7pm.
-  4.6★ (11,070 reviews) — what visitors say, hours, and tips.
+  4.6★ (11,413 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
 category: attraction
 pubDate: '2026-08-20T08:11:11.753Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chin_Swee_Caves_Temple_combined.jpg/1920px-Chin_Swee_Caves_Temple_combined.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chin_Swee_Caves_Temple_combined.jpg/1920px-Chin_Swee_Caves_Temple_combined.jpg
   credit: 'Photo: Gryffindor / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Chin_Swee_Caves_Temple_combined.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Chin_Swee_Caves_Temple_combined.jpg'
   focus:
     x: 65
     'y': 55
@@ -28,7 +29,7 @@ place:
   name: Chin Swee Caves Temple
   address: 'Exit 68, Genting Sempah, 28750 Bentong, Pahang, Malaysia'
   rating: 4.6
-  userRatingsTotal: 11070
+  userRatingsTotal: 11413
   googleMapsUrl: >-
     https://maps.google.com/?cid=17976587867535514692&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,18 +81,33 @@ quickAnswer: >-
   arrival within opening hours is your best bet for a calmer visit.
 faq:
   - q: How long should I spend at Chin Swee Caves Temple?
-    a: Plan for 45 minutes to see the main pagoda and shrine halls, or up to 90 minutes if you want to climb every tier and linger in the quieter upper terraces.
+    a: >-
+      Plan for 45 minutes to see the main pagoda and shrine halls, or up to 90
+      minutes if you want to climb every tier and linger in the quieter upper
+      terraces.
   - q: What's the quietest time to visit?
-    a: The temple is open 7am–7pm every day and stays relatively calm 7am–10am and 6pm–7pm on weekdays and 7am–9am and 6pm–7pm on weekends. The one time to avoid is the weekend crowd surge between 10am and 6pm.
+    a: >-
+      The temple is open 7am–7pm every day and stays relatively calm 7am–10am
+      and 6pm–7pm on weekdays and 7am–9am and 6pm–7pm on weekends. The one time
+      to avoid is the weekend crowd surge between 10am and 6pm.
   - q: How do I get to Chin Swee Caves Temple without a car?
-    a: There's no direct public bus to the gate at Exit 68 near Genting Sempah. Taxis and ride-hail apps from Genting Highlands or Kuala Lumpur are the most reliable options.
+    a: >-
+      There's no direct public bus to the gate at Exit 68 near Genting Sempah.
+      Taxis and ride-hail apps from Genting Highlands or Kuala Lumpur are the
+      most reliable options.
   - q: Is there an entrance fee?
-    a: Entry policies and any fees can change, so confirm current details on-site or with your hotel before visiting. Donations for incense or offerings are typically cash-based.
+    a: >-
+      Entry policies and any fees can change, so confirm current details on-site
+      or with your hotel before visiting. Donations for incense or offerings are
+      typically cash-based.
   - q: Can I combine it with a Genting Highlands day trip?
-    a: Yes — it sits just below Genting on the old hill road, so most visitors stop here in the morning before heading up to the resort's rides, casinos, and cable car.
+    a: >-
+      Yes — it sits just below Genting on the old hill road, so most visitors
+      stop here in the morning before heading up to the resort's rides, casinos,
+      and cable car.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 ## Why go
 

@@ -20,7 +20,7 @@ place:
   name: Generalife
   address: 'Centro, 18009 Granada, Spain'
   rating: 4.8
-  userRatingsTotal: 11231
+  userRatingsTotal: 11858
   googleMapsUrl: >-
     https://maps.google.com/?cid=1856826878432050517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       across the valley — easily combined into a half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 You climb out of the Alhambra's ticket gardens, past cypress hedges clipped into tight green walls, and the noise of the crowd starts to thin before you even reach the entrance. That's the first clue the Generalife works differently from the rest of the Alhambra complex. It was built as a retreat, and it still feels like one, even on a busy afternoon.
 

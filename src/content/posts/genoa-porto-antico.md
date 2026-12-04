@@ -3,7 +3,7 @@ title: 'Porto Antico: Genoa Travel Guide (4.5★)'
 description: >-
   Porto Antico is Genoa's revitalized old harbor, home to Europe's
   second-largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront
-  promenade. 4.5★ (14,732 reviews) — what visitors say, hours, and tips.
+  promenade. 4.5★ (14,825 reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Genoa
 category: hidden-gem
@@ -25,7 +25,7 @@ place:
   name: Porto Antico
   address: 'Calata Molo Vecchio, 15, 16128 Genova GE, Italy'
   rating: 4.5
-  userRatingsTotal: 14732
+  userRatingsTotal: 14825
   googleMapsUrl: >-
     https://maps.google.com/?cid=633559702875814440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 ## Why go
 

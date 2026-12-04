@@ -29,7 +29,7 @@ place:
   name: Huacheng Square
   address: '48FF+MV5, Tianhe District, Guangzhou, Guangdong Province, China, 510620'
   rating: 4.6
-  userRatingsTotal: 649
+  userRatingsTotal: 707
   googleMapsUrl: >-
     https://maps.google.com/?cid=17821113880481398912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       River.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

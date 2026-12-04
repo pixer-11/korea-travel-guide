@@ -25,7 +25,7 @@ place:
   name: Gyeongpo Beach
   address: 'Gyeongpo Beach, 산1 Gangmun-dong, Gangneung, Gangwon-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 8207
+  userRatingsTotal: 8210
   googleMapsUrl: >-
     https://maps.google.com/?cid=2426069416526478333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       drive or bus ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

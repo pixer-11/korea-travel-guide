@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: granada-nasrid-palaces
-srcHash: '85605a7a769c'
+srcHash: '9d10d8e2072d'
 title: 'Palacios Nazaríes: Guía de Viaje de Granada (4.9★)'
-description: 'Los Palacios Nazaríes son el corazón de la Alhambra de Granada: la residencia real del siglo XIV de los sultanes nazaríes, célebre por el Patio de los Leones, el Patio de los Arrayanes y sus techos cubiertos de yeserías talladas y muros de azulejos. 4.9★ (33.116 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Los Palacios Nazaríes son el corazón de la Alhambra de Granada: la residencia real del siglo XIV de los sultanes nazaríes, célebre por el Patio de los Leones, el Patio de los Arrayanes y sus techos cubiertos de yeserías talladas y muros de azulejos. 4.9★ (34.150 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Los Palacios Nazaríes son el corazón de la Alhambra de Granada: la residencia real del siglo XIV de los sultanes nazaríes, célebre por el Patio de los Leones, el Patio de los Arrayanes y sus techos cubiertos de yeserías talladas y muros de azulejos. Es necesario reservar una entrada con hora asignada con bastante antelación, idealmente con semanas de margen, y hay que presentarse exactamente en la media hora impresa en el ticket. Si puede elegir, acuda justo a la apertura o en los primeros turnos de la mañana: los palacios están más tranquilos durante la franja de las 8:30, antes de la avalancha de visitantes que llena los patios entre las 11:00 y las 18:00 los fines de semana.'
 faq:
   - q: ¿Necesito una entrada aparte para los Palacios Nazaríes?

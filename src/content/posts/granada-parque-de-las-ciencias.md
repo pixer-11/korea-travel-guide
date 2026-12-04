@@ -3,7 +3,7 @@ title: 'Parque de las Ciencias: Granada Travel Guide (4.5★)'
 description: >-
   Parque de las Ciencias is Granada's hands-on science museum in the Ronda
   district, a 15-minute walk or short bus ride south of the historic center,
-  built. 4.5★ (4,876 reviews) — what visitors say, hours, and tips.
+  built. 4.5★ (5,110 reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Granada
 category: attraction
@@ -31,13 +31,13 @@ place:
   name: Parque de las Ciencias
   address: 'Av. de la Ciencia, s/n, Ronda, 18006 Granada, Spain'
   rating: 4.5
-  userRatingsTotal: 4876
+  userRatingsTotal: 5110
   googleMapsUrl: >-
     https://maps.google.com/?cid=2822232618034022293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.1624608
   lng: -3.6068027
-  phone: '+34 958 13 19 00'
+  phone: +34 958 13 19 00
   openingHours:
     - 'Monday: Closed'
     - 'Tuesday: 10:00 AM – 7:00 PM'
@@ -85,7 +85,7 @@ faq:
       Salón and the Cathedral/Plaza Nueva district.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 You reach it by crossing the Genil river south of the old town, past the university faculties and the leafy Paseo del Salón, until a low white-and-glass complex opens up with its distinctive angular tower jutting above the treeline. That tower is your landmark from most of southern Granada, a 50-metre observation deck that on a clear day lines up the red-tiled rooftops of the Albaicín against the snow-streaked ridge of the Sierra Nevada.

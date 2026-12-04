@@ -1,6 +1,9 @@
 ---
 title: 'Goa Market: Travel Guide (4.1★)'
-description: Goa Market — better known locally as the Municipal Market — is Panaji's everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the city centre. 4.1★ (488 reviews) — what visitors say, hours, and tips.
+description: >-
+  Goa Market — better known locally as the Municipal Market — is Panaji's
+  everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the
+  city centre. 4.1★ (488 reviews) — what visitors say, hours, and tips.
 country: India
 region: Goa
 category: hidden-gem
@@ -9,10 +12,13 @@ gallery: []
 place:
   id: ChIJxYLafGDBvzsRBHixifGQNbE
   name: Goa Market
-  address: FRXF+G28, Rua Heliodoro Salgado, Near Municipal Market, Panaji, Goa 403001, India
+  address: >-
+    FRXF+G28, Rua Heliodoro Salgado, Near Municipal Market, Panaji, Goa 403001,
+    India
   rating: 4.1
-  userRatingsTotal: 488
-  googleMapsUrl: https://maps.google.com/?cid=12769271685550536708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 493
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12769271685550536708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 15.498795
   lng: 73.8225877
@@ -48,20 +54,39 @@ place:
 tags:
   - goa
   - local market
-quickAnswer: Goa Market — better known locally as the Municipal Market — is Panaji's everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the city centre. It's open daily 9am–9pm, and the calmest visit is on a weekday between 9am and 11am, well before the 5pm–8pm evening rush. Give it 45 minutes to an hour, and go on foot — the surrounding lanes are narrow and parking is tight.
+quickAnswer: >-
+  Goa Market — better known locally as the Municipal Market — is Panaji's
+  everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the
+  city centre. It's open daily 9am–9pm, and the calmest visit is on a weekday
+  between 9am and 11am, well before the 5pm–8pm evening rush. Give it 45 minutes
+  to an hour, and go on foot — the surrounding lanes are narrow and parking is
+  tight.
 faq:
   - q: How do I get to Goa Market in Panaji?
-    a: It's on Rua Heliodoro Salgado, right next to the old Municipal Market building in central Panaji. It's walkable from the Mandovi riverfront or Church Square, and any taxi or rickshaw driver will recognise it as 'Municipal Market'.
+    a: >-
+      It's on Rua Heliodoro Salgado, right next to the old Municipal Market
+      building in central Panaji. It's walkable from the Mandovi riverfront or
+      Church Square, and any taxi or rickshaw driver will recognise it as
+      'Municipal Market'.
   - q: What are the opening hours?
-    a: It's open every day of the week from 9am to 9pm, so there's no closing day to plan around.
+    a: >-
+      It's open every day of the week from 9am to 9pm, so there's no closing day
+      to plan around.
   - q: When is the quietest time to visit?
-    a: Weekday mornings between 9am and 11am are calmest. Try to avoid 5pm–8pm, especially on weekends, when the market is at its busiest.
+    a: >-
+      Weekday mornings between 9am and 11am are calmest. Try to avoid 5pm–8pm,
+      especially on weekends, when the market is at its busiest.
   - q: How much time should I plan for a visit?
-    a: Around 45 minutes to an hour is enough to walk the fish, produce, and spice sections and pick up a few things to buy.
+    a: >-
+      Around 45 minutes to an hour is enough to walk the fish, produce, and
+      spice sections and pick up a few things to buy.
   - q: What should I buy or try there?
-    a: Look for fresh kingfish and prawns, Goan chorizo sausage, kokum, dried bombil, and local chillies. Bring cash, as most stalls don't accept cards.
+    a: >-
+      Look for fresh kingfish and prawns, Goan chorizo sausage, kokum, dried
+      bombil, and local chillies. Bring cash, as most stalls don't accept cards.
 aiGenerated: true
 draft: true
+updatedDate: '2026-12-04'
 ---
 ## Why go
 

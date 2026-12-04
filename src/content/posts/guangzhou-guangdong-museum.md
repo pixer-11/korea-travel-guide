@@ -2,7 +2,7 @@
 title: 'Guangdong Museum: Guangzhou Travel Guide (4.3★)'
 description: >-
   Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou
-  Opera House and Guangzhou Library. 4.3★ (320 reviews) — what visitors say,
+  Opera House and Guangzhou Library. 4.3★ (343 reviews) — what visitors say,
   hours, and tips.
 country: China
 region: Guangzhou
@@ -30,7 +30,7 @@ place:
     2 Zhu Jiang Dong Lu, Tian He Qu, Guang Zhou Shi, Guang Dong Sheng, China,
     510623
   rating: 4.3
-  userRatingsTotal: 320
+  userRatingsTotal: 343
   googleMapsUrl: >-
     https://maps.google.com/?cid=6052074136758150335&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       five-minute walk, forming an easy cultural loop in Zhujiang New Town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 ## Why go
 

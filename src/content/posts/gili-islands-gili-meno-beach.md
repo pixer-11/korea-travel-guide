@@ -3,7 +3,7 @@ title: 'Gili Meno beach: Gili Islands Travel Guide (4.7★)'
 description: >-
   Gili Meno beach is the quietest of the three Gili Islands' shorelines —
   powdery white sand, turquoise water, and none of the nightlife crowds of Gili
-  Trawangan. 4.7★ (209 reviews) — what visitors say, hours, and tips.
+  Trawangan. 4.7★ (226 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Gili Islands
 category: attraction
@@ -29,7 +29,7 @@ place:
     J3W6+FM, Gili Indah, Pemenang, North Lombok Regency, West Nusa Tenggara
     83352, Indonesia
   rating: 4.7
-  userRatingsTotal: 209
+  userRatingsTotal: 226
   googleMapsUrl: >-
     https://maps.google.com/?cid=17058313511555149946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       within walking or short-swim distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 The boat cuts its engine and drifts the last few meters onto sand so pale it looks bleached. No cars honk, no scooters buzz, just the slap of water on the hull and someone raking a beach path with a bamboo broom. This is Gili Meno, the smallest and sleepiest of the three Gili Islands off Lombok's northwest coast.

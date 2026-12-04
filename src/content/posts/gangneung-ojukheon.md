@@ -2,7 +2,7 @@
 title: 'Ojukheon: Gangneung Travel Guide (4.4★)'
 description: >-
   Ojukheon is Gangneung's most important historic house-museum, the birthplace
-  of scholar Yi Yulgok and his mother, the artist Shin Saimdang. 4.4★ (10,738
+  of scholar Yi Yulgok and his mother, the artist Shin Saimdang. 4.4★ (10,801
   reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Gangneung
@@ -25,7 +25,7 @@ place:
   name: Ojukheon
   address: '24 Yulgok-ro 3139beon-gil, Gangneung, Gangwon-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 10738
+  userRatingsTotal: 10801
   googleMapsUrl: >-
     https://maps.google.com/?cid=40011413540831017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       naturally with Ojukheon for a half-day Gangneung itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 ## Why go
 

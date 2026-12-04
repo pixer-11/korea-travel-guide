@@ -2,7 +2,7 @@
 title: 'Naval Aviation Museum: Goa Travel Guide (4.6★)'
 description: >-
   The Naval Aviation Museum sits on Bogmalo Road near Dabolim, a short hop from
-  Goa's airport, and is the only museum of its kind in Asia. 4.6★ (7,572
+  Goa's airport, and is the only museum of its kind in Asia. 4.6★ (7,705
   reviews) — what visitors say, hours, and tips.
 country: India
 region: Goa
@@ -21,7 +21,7 @@ place:
   name: Naval Aviation Museum
   address: 'Bogmalo Road, Vasco Da Gama, Bogmalo, Goa 403806, India'
   rating: 4.6
-  userRatingsTotal: 7572
+  userRatingsTotal: 7705
   googleMapsUrl: >-
     https://maps.google.com/?cid=5666763130028800433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -86,7 +86,7 @@ faq:
       museum visit followed by an afternoon at the beach.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

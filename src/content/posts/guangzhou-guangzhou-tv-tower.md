@@ -3,7 +3,7 @@ title: 'Guangzhou TV Tower: Travel Guide (4.6★)'
 description: >-
   The Guangzhou TV Tower — nicknamed "Canton Tower" and known locally for its
   hourglass silhouette — sits on the south bank of the Pearl River in Haizhu,
-  facing Yuexiu District across the water. 4.6★ (118 reviews) — what visitors
+  facing Yuexiu District across the water. 4.6★ (123 reviews) — what visitors
   say, hours, and tips.
 country: China
 region: Guangzhou
@@ -25,7 +25,7 @@ place:
   name: Guangzhou TV Tower
   address: 'Yuexiu District, Guangzhou, China, 510030'
   rating: 4.6
-  userRatingsTotal: 118
+  userRatingsTotal: 123
   googleMapsUrl: >-
     https://maps.google.com/?cid=9415360450289391331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,7 +65,7 @@ faq:
       and Yuexiu District's older streets sit just across the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why the Canton Tower is worth your time

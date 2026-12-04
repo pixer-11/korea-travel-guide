@@ -22,7 +22,7 @@ place:
   name: Arte Museum Valley Gangneung
   address: '131 Nanseolheon-ro, Gangneung, Gangwon-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 3084
+  userRatingsTotal: 3127
   googleMapsUrl: >-
     https://maps.google.com/?cid=12167183461232249187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       Ojukheon House, Gyeongpo Lake and Beach, and Anmok coffee street are all
       within easy taxi range for a combined half-day or full-day itinerary.
 aiGenerated: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

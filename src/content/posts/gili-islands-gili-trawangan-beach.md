@@ -3,7 +3,7 @@ title: 'Gili Trawangan Beach: Gili Islands Travel Guide (4.6★)'
 description: >-
   Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy
   water) or right at sunset over the Lombok volcano — midday sun and midweek
-  boat arrivals are the main crowds to dodge. 4.6★ (233 reviews) — what visitors
+  boat arrivals are the main crowds to dodge. 4.6★ (234 reviews) — what visitors
   say, hours, and tips.
 country: Indonesia
 region: Gili Islands
@@ -32,7 +32,7 @@ place:
     Jl. Pantai Gili Trawangan, Gili Indah, Kec. Pemenang, Kabupaten Lombok
     Utara, Nusa Tenggara Bar. 83352, Indonesia
   rating: 4.6
-  userRatingsTotal: 233
+  userRatingsTotal: 234
   googleMapsUrl: >-
     https://maps.google.com/?cid=6292748626935740597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       make an easy day trip or overnight add-on from Trawangan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 You feel the difference the moment you step off the boat: no engines, no horns, just the crunch of sand under bare feet and the clop of a cidomo horse cart somewhere behind you. Gili Trawangan runs on no motorized traffic at all, and that single fact shapes everything about how the beach feels.

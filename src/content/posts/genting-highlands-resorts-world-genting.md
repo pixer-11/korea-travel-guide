@@ -3,7 +3,7 @@ title: 'Resorts World Genting: Genting Highlands Travel Guide (4.5★)'
 description: >-
   Resorts World Genting is Malaysia's cloud-level casino-and-theme-park resort
   atop the Genting Highlands, reached by a 10-minute cable car (the Genting
-  SkyWay) from Genting Skyway Station near Gohtong Jaya. 4.5★ (74,519 reviews) —
+  SkyWay) from Genting Skyway Station near Gohtong Jaya. 4.5★ (74,993 reviews) —
   what visitors say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
@@ -27,7 +27,7 @@ place:
   name: Resorts World Genting
   address: 'Genting Highlands, 69000 Genting Highlands, Pahang, Malaysia'
   rating: 4.5
-  userRatingsTotal: 74519
+  userRatingsTotal: 74993
   googleMapsUrl: >-
     https://maps.google.com/?cid=710400650635761291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       Malaysia.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

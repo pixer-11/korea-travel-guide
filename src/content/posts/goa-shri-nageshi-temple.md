@@ -3,7 +3,7 @@ title: 'Shri Nageshi Temple,: Goa Travel Guide (4.8★)'
 description: >-
   Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's
   oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva
-  as serpent-lord). 4.8★ (3,029 reviews) — what visitors say, hours, and tips.
+  as serpent-lord). 4.8★ (3,124 reviews) — what visitors say, hours, and tips.
 country: India
 region: Goa
 category: attraction
@@ -27,7 +27,7 @@ place:
   name: 'Shri Nageshi Temple,'
   address: 'Bandiwade, Donshiwado, Ponda, Bandiwada, Goa 403401, India'
   rating: 4.8
-  userRatingsTotal: 3029
+  userRatingsTotal: 3124
   googleMapsUrl: >-
     https://maps.google.com/?cid=4105028328264114314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       join a puja or receive prasad.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

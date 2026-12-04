@@ -19,7 +19,7 @@ place:
   name: Jumunjin Lighthouse (주문진등대)
   address: '24-7 Yetdeungdae-gil, Jumunjin-eup, Gangneung, Gangwon-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 768
+  userRatingsTotal: 771
   googleMapsUrl: >-
     https://maps.google.com/?cid=287617425259701913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -61,7 +61,7 @@ faq:
       Jumunjin Beach is a short drive away, offering a quieter alternative to
       Gyeongpo Beach in central Gangneung.
 aiGenerated: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 ## Why go
 

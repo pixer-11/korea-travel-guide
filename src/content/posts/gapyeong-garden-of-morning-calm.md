@@ -20,8 +20,8 @@ place:
   id: ChIJzzJLib-ffDURjaM7pZPPh10
   name: Garden of Morning Calm
   address: '432 Sumogwon-ro, Sang-myeon, Gapyeong-gun, Gyeonggi-do, South Korea'
-  rating: 4.4
-  userRatingsTotal: 17272
+  rating: 4.5
+  userRatingsTotal: 17360
   googleMapsUrl: >-
     https://maps.google.com/?cid=6739583600422527885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -74,7 +74,7 @@ faq:
       same day, along with the Petite France theme village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

@@ -2,7 +2,7 @@
 title: 'Skytropolis Indoor Theme Park: Genting Highlands Travel Guide'
 description: >-
   Skytropolis Indoor Theme Park sits on Level 1 of First World Plaza at Resorts
-  World Genting, open daily 11am–9pm (10pm Saturdays). 4.0★ (3,070 reviews) —
+  World Genting, open daily 11am–9pm (10pm Saturdays). 4.0★ (3,109 reviews) —
   what visitors say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
@@ -32,7 +32,7 @@ place:
     Level 1, First World Plaza Resorts World, Genting Highlands, 69000 Genting
     Highlands, Pahang, Malaysia
   rating: 4
-  userRatingsTotal: 3070
+  userRatingsTotal: 3109
   googleMapsUrl: >-
     https://maps.google.com/?cid=5471680348969665291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       options at Genting Highlands when the summit is fogged in or rainy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why Skytropolis exists

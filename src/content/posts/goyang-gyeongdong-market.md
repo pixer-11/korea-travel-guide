@@ -3,7 +3,7 @@ title: 'Gyeongdong Market: Seoul Travel Guide (4.1★)'
 description: >-
   Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun
   District, Seoul — Korea's largest traditional herbal medicine market. 4.1★
-  (11,044 reviews) — what visitors say, hours, and tips.
+  (11,106 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: hidden-gem
@@ -28,7 +28,7 @@ place:
   name: Gyeongdong Market
   address: '3 Gosanja-ro 36-gil, Dongdaemun District, Seoul, South Korea'
   rating: 4.1
-  userRatingsTotal: 11044
+  userRatingsTotal: 11106
   googleMapsUrl: >-
     https://maps.google.com/?cid=12337373499240131389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,9 +63,9 @@ tags:
   - local market
 quickAnswer: >-
   Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun
-  District, Seoul — Korea's largest traditional herbal medicine market. It's open daily
-  9am–6pm, and the calmest visit is a weekend morning between 9am and 10am,
-  before the 11am–5pm rush sets in. Budget 1–2 hours to wander the alleys,
+  District, Seoul — Korea's largest traditional herbal medicine market. It's
+  open daily 9am–6pm, and the calmest visit is a weekend morning between 9am and
+  10am, before the 11am–5pm rush sets in. Budget 1–2 hours to wander the alleys,
   sample roasted grains and ginseng, and grab a bowl of noodles.
 faq:
   - q: Is Gyeongdong Market actually in Goyang?
@@ -90,7 +90,7 @@ faq:
       the food alley, and grab a snack or noodle bowl.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 ## Why Gyeongdong Market is worth the trip
 

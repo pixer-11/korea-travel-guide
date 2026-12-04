@@ -22,7 +22,7 @@ place:
   name: Gyeongpo Lake
   address: '94 Jeo-dong, Gangneung, Gangwon-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 580
+  userRatingsTotal: 584
   googleMapsUrl: >-
     https://maps.google.com/?cid=1557699194575768186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       Gyeongpo Beach is a 5–10 minute walk away, and Ojukheon House, the
       historic home linked to scholar Yi I, is a short ride from the lake.
 aiGenerated: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why go

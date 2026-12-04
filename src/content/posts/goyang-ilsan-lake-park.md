@@ -20,7 +20,7 @@ place:
   name: Ilsan Lake Park
   address: '595 Hosu-ro, Ilsandong-gu, Goyang-si, Gyeonggi-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 6162
+  userRatingsTotal: 6200
   googleMapsUrl: >-
     https://maps.google.com/?cid=16332245652735139565&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       the park, an easy walk for a meal or coffee after your visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 You come out of the subway, cross a wide boulevard lined with apartment towers, and within a few minutes the noise of Ilsan's streets falls away behind a screen of pines. That's the first thing you notice at Ilsan Lake Park: how quickly the city disappears. The lake itself opens up wide and flat, ringed by a paved path that locals use for everything from stroller pushes to serious training runs, and on a clear morning the water throws back the skyline in sheets of pale gold.
 

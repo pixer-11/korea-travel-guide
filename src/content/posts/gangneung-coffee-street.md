@@ -20,7 +20,7 @@ place:
   name: Gangneung Cafe Street
   address: 'Gyeonso-dong, Gangneung-si, Gangwon-do, South Korea'
   rating: 4.3
-  userRatingsTotal: 1869
+  userRatingsTotal: 1897
   googleMapsUrl: >-
     https://maps.google.com/?cid=10812687165396855652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +70,7 @@ faq:
       market are also within easy reach for a fuller day trip.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-04'
 ---
 
 ## Why Coffee Street Exists
