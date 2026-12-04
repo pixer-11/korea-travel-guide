@@ -14,12 +14,12 @@
    "hits": 80
   },
   "viewpoint": {
-   "attempts": 123,
-   "hits": 30
+   "attempts": 126,
+   "hits": 33
   },
   "art gallery": {
-   "attempts": 169,
-   "hits": 35
+   "attempts": 171,
+   "hits": 37
   },
   "night view": {
    "attempts": 152,
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-03T07:40:36.208Z"
+ "updated": "2026-12-04T07:44:23.344Z"
 }

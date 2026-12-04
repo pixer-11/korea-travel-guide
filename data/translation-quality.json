@@ -29890,18 +29890,18 @@
   "at": "2026-09-28T17:14:38.233Z"
  },
  "ko/fujairah-fujairah-museum": {
-  "hash": "488d7d594015",
+  "hash": "2b60021c617b",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 박물관의 가치는 그 구체성에 있습니다. 걸프 지역 역사를 두루 다루는 개괄적인 전시가 아니라, 푸자이라 고유의 고고학적 기록을 보여주기 때문입니다.",
-  "at": "2026-10-12T03:40:28.875Z"
+  "worst": "이곳의 진가는 구체성에 있습니다.",
+  "at": "2026-12-04T07:50:43.490Z"
  },
  "ko/fujairah-shees-park": {
-  "hash": "2ab481e2ff32",
+  "hash": "a4ef5a857c08",
   "score": 1,
   "registerBreak": false,
-  "worst": "구불구불한 산길을 내려오면 기온이 한 단계 뚝 떨어지고, 바위를 스치는 바람 소리 대신 그늘과 잔디, 흐르는 물소리가 반겨줍니다.",
-  "at": "2026-09-28T17:14:40.834Z"
+  "worst": "화려한 볼거리를 갖춘 식물원은 아니지만, 주변 경관이 그 몫을 충분히 해 줍니다.",
+  "at": "2026-12-04T07:50:48.567Z"
  },
  "ko/fukuoka-fukuoka-city-science-museum": {
   "hash": "ee01cc17c4f8",
@@ -35594,13 +35594,6 @@
   "worst": "Los vehículos de transporte con conductor tardan en llegar a los alrededores del complejo...",
   "at": "2026-10-16T08:18:20.573Z"
  },
- "ja/abu-dhabi-lewis-capaldi-and-zara-larsson-abu-dhabi-gp-after-race-concert": {
-  "hash": "03e88f934b59",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "片方は、ピアノを軸にした失恋ソングでキャリアを築き、観客全員が一語一句を大合唱するアーティスト。",
-  "at": "2026-11-15T07:50:28.521Z"
- },
  "ja/bangkok-babymonster-world-tour-choom": {
   "hash": "349e5ea654f5",
   "score": 1,
@@ -35614,13 +35607,6 @@
   "registerBreak": false,
   "worst": "这正是许多观众干脆不开车的主要原因。",
   "at": "2026-10-16T08:18:52.958Z"
- },
- "zh/abu-dhabi-lewis-capaldi-and-zara-larsson-abu-dhabi-gp-after-race-concert": {
-  "hash": "67e480365525",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "由于我们未能核实两人的歌单与出场顺序，本文不作介绍。",
-  "at": "2026-11-15T07:50:52.296Z"
  },
  "zh/bangkok-babymonster-world-tour-choom": {
   "hash": "479bcd7b09af",
@@ -43069,5 +43055,75 @@
   "registerBreak": false,
   "worst": "工作人员举着牌子标示队尾，指到哪里，歌迷就排到哪里，不允许占位。",
   "at": "2026-12-03T09:20:05.733Z"
+ },
+ "es/fujairah-fujairah-museum": {
+  "hash": "532920bc30ec",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según el calor que haga, puede llegar en un breve trayecto en coche o con un paseo asequible.",
+  "at": "2026-12-04T07:50:36.934Z"
+ },
+ "es/fujairah-shees-park": {
+  "hash": "97e8a85b598f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El error más habitual es plantearlo como una parada rápida de 20 minutos. Con todo lo",
+  "at": "2026-12-04T07:50:37.788Z"
+ },
+ "ja/fujairah-fujairah-museum": {
+  "hash": "a5d1f092bf86",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-04T07:50:38.499Z"
+ },
+ "ja/fujairah-shees-park": {
+  "hash": "c385d9cd1a56",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この落差こそが一番の魅力です。",
+  "at": "2026-12-04T07:50:39.732Z"
+ },
+ "zh/fujairah-fujairah-museum": {
+  "hash": "60e7fe190dcb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "顺着这一带文化遗产景点的节奏走，可以省去来回折返",
+  "at": "2026-12-04T07:50:53.268Z"
+ },
+ "zh/fujairah-shees-park": {
+  "hash": "5dc1249a89be",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "若想独享步道和草坪，最好在工作日上午8点开园后不久就到。",
+  "at": "2026-12-04T07:50:54.045Z"
+ },
+ "es/chamonix-argentiere-grands-montets": {
+  "hash": "a1324027910f",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-04T07:50:54.774Z"
+ },
+ "ja/chamonix-argentiere-grands-montets": {
+  "hash": "f640aa2e16b1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この山では、街のお店でのマナー以上に山のルールが重視されます。",
+  "at": "2026-12-04T07:51:00.243Z"
+ },
+ "ko/chamonix-argentiere-grands-montets": {
+  "hash": "14ff1df50cca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "알프스에서 이곳만큼 날것 그대로의 빙하에 가까이 다가갈 수 있는 리프트는 드뭅니다.",
+  "at": "2026-12-04T07:51:01.181Z"
+ },
+ "zh/chamonix-argentiere-grands-montets": {
+  "hash": "f9d964434787",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "很少有哪套缆车系统能像这里一样，把人送到离原始冰川如此近的地方。",
+  "at": "2026-12-04T07:51:07.047Z"
  }
 }

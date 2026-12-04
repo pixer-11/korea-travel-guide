@@ -8084,6 +8084,12 @@
   "reason": "publish gate: Shows Peak Tower's distinctive architecture, representative hero image",
   "at": "2026-11-22T07:43:51.887Z"
  },
+ "chamonix-argentiere-grands-montets\u0001https://fastly.4sqi.net/img/general/original/32553675_wk_ISvs_cvMT_DV04IQ6-letJMkUZJvsOt-mUI2cgGw.jpg": {
+  "slug": "chamonix-argentiere-grands-montets",
+  "verdict": "MATCH",
+  "reason": "publish gate: Mountain panorama consistent with Grands Montets viewpoint scenery",
+  "at": "2026-12-04T07:44:23.277Z"
+ },
  "chamonix-grotte-de-glace\u0001https://fastly.4sqi.net/img/general/original/36857714_j5cf7TBpPuKjQnTe9zVMofmcdvm-v_HfFXJ93MWJdlM.jpg": {
   "slug": "chamonix-grotte-de-glace",
   "verdict": "MISMATCH",
@@ -9767,6 +9773,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Viewing platform with greenery and visitors, plausible venue view",
   "at": "2026-11-24T07:44:12.416Z"
+ },
+ "cotai-teamlab-supernature-macao\u0001https://fastly.4sqi.net/img/general/original/1946901_hoP-24FoLBitlx4ALuH9QUSrhBRqw2qn-seffKL54Hg.jpg": {
+  "slug": "cotai-teamlab-supernature-macao",
+  "verdict": "MATCH",
+  "reason": "publish gate: Immersive installation with people, plausible teamLab venue interior",
+  "at": "2026-12-04T07:44:23.119Z"
  },
  "cotai-the-cotai-strip\u0001https://upload.wikimedia.org/wikipedia/commons/5/51/Macau_Cotai_Strip_%2812469090953%29.jpg": {
   "slug": "cotai-the-cotai-strip",
@@ -24370,6 +24382,12 @@
   "reasonKo": "전통 인도네시아 시장의 음식 노점",
   "at": "2026-08-16T13:15:03.842Z"
  },
+ "malang-wisata-paralayang\u0001https://fastly.4sqi.net/img/general/original/1364702221_o1YHXbRzzAn8Uv27jV8992cl8M-wloqA-bhENYOBVRw.jpg": {
+  "slug": "malang-wisata-paralayang",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic overlook view matching paragliding hilltop attraction",
+  "at": "2026-12-04T07:44:23.237Z"
+ },
  "manchester-alexandra-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/June_evening_at_dusk_in_Alexandra_Park%2C_Manchester_01.jpg/3840px-June_evening_at_dusk_in_Alexandra_Park%2C_Manchester_01.jpg": {
   "slug": "manchester-alexandra-park",
   "verdict": "MATCH",
@@ -28836,6 +28854,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Live samurai/geisha performance, representative of Edo Wonderland shows",
   "at": "2026-09-25T07:48:13.382Z"
+ },
+ "nikko-kegon-falls-observation-deck-elevator-fee-applies\u0001https://fastly.4sqi.net/img/general/original/430522319_mw-LWjVlaeIpd8LHKn4f4_tr8rVz6XpInj9eCuMVQBw.jpg": {
+  "slug": "nikko-kegon-falls-observation-deck-elevator-fee-applies",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Kegon Falls view from observation deck, as advertised",
+  "at": "2026-12-04T07:44:23.318Z"
  },
  "nikko-nikko-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/8/8a/Lake_chuzenji_and_kegon_waterfall.jpg": {
   "slug": "nikko-nikko-national-park",
@@ -43787,6 +43811,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior storefront with sign clearly showing Aurora Emporium",
   "at": "2026-11-06T07:43:49.287Z"
+ },
+ "yellowknife-down-to-earth-gallery\u0001https://fastly.4sqi.net/img/general/original/1412192497_Dpj9wxDNv2wWC3Z53SEg5F2kZzkugHI404fiEbWyPJU.jpg": {
+  "slug": "yellowknife-down-to-earth-gallery",
+  "verdict": "MATCH",
+  "reason": "publish gate: Gallery interior showing paintings displayed on wall",
+  "at": "2026-12-04T07:44:23.186Z"
  },
  "yellowknife-prince-of-wales-northern-heritage-centre\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Prince_of_Wales_Northern_Heritage_Centre%2C_Yellowknife%2C_NT%2C_from_city_hall.jpg/1920px-Prince_of_Wales_Northern_Heritage_Centre%2C_Yellowknife%2C_NT%2C_from_city_hall.jpg": {
   "slug": "yellowknife-prince-of-wales-northern-heritage-centre",

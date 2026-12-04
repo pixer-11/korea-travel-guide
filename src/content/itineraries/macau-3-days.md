@@ -6,7 +6,7 @@ title: 'Macau in 3 days: Barra heritage, Cotai resorts and Coloane''s coast'
 description: A 3-day Macau itinerary moving from Barra's temple and heritage lanes to Cotai's resort canals and Taipa's colonial houses, then out to Coloane's hilltop temple, pandas and Hac Sa's beach and park.
 quickAnswer: 'This is a 3-day Macau itinerary: day one covers Barra''s A-Ma Temple, Maritime Museum, Penha Hill chapel, Lilau Square and Mandarin''s House; day two moves from The Venetian Macao and a long lunch in Cotai to an evening among Taipa Village''s colonial houses; day three heads to Coloane for a hilltop temple village, giant pandas, a reservoir park and an afternoon and evening at Hac Sa Beach and Hac Sa Park.'
 pubDate: '2026-11-04T07:52:18.118Z'
-stopsHash: 6e5e9c19cfd4986a655758ff4aa3821aba9ff2d9
+stopsHash: fa5640530527268167d3780507a108aa9e9eee6f
 packedAvailable: true
 faq:
   - q: How much walking does this 3-day Macau itinerary involve?
@@ -77,15 +77,15 @@ itinerary:
         why: Tucked inside a huge resort and easy to overlook, it's a consistently well-rated spot to settle in for a long, relaxed lunch.
         dwellMin: 300
         walkToNext:
-          km: 0.4
+          km: 0.3
           minutes: null
           transit: true
-      - slug: cotai-eiffel-tower
+      - slug: cotai-londoner-galleries
         slot: evening
-        why: An attraction rated 4.6 by visitors, included as a stop on this route.
-        dwellMin: 60
+        why: An attraction rated 4.9 by visitors, included as a stop on this route.
+        dwellMin: 45
         walkToNext: null
-    rainSwapSlug: cotai-londoner-galleries
+    rainSwapSlug: cotai-wynn-palace
   - label: Coloane hilltop to black-sand coast
     intro: Day three heads out along Estrada do Alto de Coloane and into Macao's southern reaches, starting at a hilltop temple complex, dropping to pandas and a reservoir park, then settling in for an afternoon and evening at Hac Sa's black-sand beach and its park grounds. It's the greenest, most spread-out day of the trip.
     stops:
@@ -126,9 +126,9 @@ itinerary:
         why: Sitting directly behind the beach, it's an easy, unhurried way to close out the day among lawns and open grounds.
         dwellMin: 240
         walkToNext: null
-    rainSwapSlug: cotai-wynn-palace
+    rainSwapSlug: cotai-the-ritz-carlton-cafe
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02T08:01:15.322Z'
+updatedDate: '2026-12-04T07:51:11.225Z'
 ---
 

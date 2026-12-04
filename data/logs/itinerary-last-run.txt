@@ -90,9 +90,16 @@ Istanbul, Turkey — 12 qualifying post(s), variants: 3
 Los Angeles, United States — 16 qualifying post(s), variants: 3
   = Los Angeles 3d — unchanged, skipping
 
-Macau, Macau — 55 qualifying post(s), variants: 3, 5
-  = Macau 3d — unchanged, skipping
-  = Macau 5d — unchanged, skipping
+Macau, Macau — 56 qualifying post(s), variants: 3, 5
+  ~ Macau 3d — minor structure change (2 slug diff), keeping existing prose
+  ✅ Macau 3d — updated
+  ~ Macau 5d — minor structure change (2 slug diff), keeping existing prose
+  ⚠ Macau 5d — validator found 4 prose-fixable issue(s); correcting once
+    · AREA-CLAIM-UNSUPPORTED: macau-5-days.md — day 1 names "A-Ma Temple" but no stop of that day attests it
+    · AREA-CLAIM-UNSUPPORTED: macau-5-days.md — day 1 names "Penha Hill" but no stop of that day attests it
+    · AREA-CLAIM-UNSUPPORTED: macau-5-days.md — day 1 names "Lilau Square" but no stop of that day attests it
+    · AREA-CLAIM-UNSUPPORTED: macau-5-days.md — day 2 names "Londoner Grand" but no stop of that day attests it
+  ✅ Macau 5d — updated
 
 New Orleans, United States — 17 qualifying post(s), variants: 3
   = New Orleans 3d — unchanged, skipping
@@ -110,7 +117,7 @@ Singapore, Singapore — 82 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
-Done. Nothing changed.
+Done.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0

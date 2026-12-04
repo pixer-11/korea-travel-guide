@@ -1,64 +1,64 @@
 ---
 lang: es
 slug: fujairah-fujairah-museum
-srcHash: 'f3f3c1fbb438'
-title: 'Museo de Fujairah: guía de viaje (4,3★)'
-description: 'El Museo de Fujairah es un museo del patrimonio pequeño y bien organizado, cercano al Fuerte de Fujairah, abierto todos los días de 9:00 a 17:00, y que merece cerca de una hora de visita. 4,4★ (797 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Fujairah es un museo del patrimonio pequeño y bien organizado, cercano al Fuerte de Fujairah, abierto todos los días de 9:00 a 17:00, y que merece cerca de una hora de visita. Es una parada sencilla y poco concurrida para entender la historia del emirato antes del petróleo, a través de herramientas y armas excavadas y de la antigua vida costera, antes de dirigirse a la playa o al fuerte contiguo.
+srcHash: '1b9e73c833b7'
+title: 'Museo de Fujairah: guía de viaje (4.4★)'
+description: 'Junto al Fuerte de Fujairah se encuentra el Museo de Fujairah, un pequeño museo del patrimonio muy bien organizado que abre todos los días de 9:00 a 17:00 y merece aproximadamente una hora de visita. 4.4★ (797 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Muy cerca del Fuerte de Fujairah, el Museo de Fujairah es un pequeño museo del patrimonio, muy bien organizado, que abre a diario de 9:00 a 17:00. Basta con dedicarle aproximadamente una hora. Es una parada cómoda y tranquila en la que se descubre la historia del emirato anterior al petróleo a través de herramientas halladas en excavaciones, armas y testimonios de la antigua vida costera. Después puede seguir hacia la playa o hacia el fuerte, que queda justo al lado.
 faq:
-  - q: ¿Cuánto tiempo debería dedicar al Museo de Fujairah?
-    a: 'Calcule entre 45 minutos y una hora: es una colección compacta, ubicada en un solo edificio, no un museo extenso.'
+  - q: ¿Cuánto tiempo hay que dedicar al Museo de Fujairah?
+    a: Cuente con unos 45 minutos o una hora. No es un museo de grandes dimensiones, sino una colección compacta reunida en un solo edificio.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana de 9:00 a 17:00, sin día de cierre semanal.
+    a: Abre todos los días de la semana de 9:00 a 17:00 y no tiene ningún día de cierre semanal.
   - q: ¿Suele haber mucha gente?
-    a: No. Es una parada poco conocida, así que en general puede esperar una visita tranquila y sin prisas cualquier día de la semana.
-  - q: ¿Cómo se llega hasta allí?
-    a: Se encuentra en Al Sharyah, a poca distancia a pie o en coche del Fuerte de Fujairah. El taxi o el coche de alquiler son la manera más fiable de llegar, ya que el transporte público local no cubre la zona con frecuencia.
-  - q: ¿Debería visitar primero el museo o el fuerte?
-    a: Cualquier orden funciona, ya que están a pocos minutos uno del otro, pero visitar primero el museo aporta un contexto útil antes de ver el fuerte.
+    a: No. Es un lugar poco conocido, así que lo normal es disfrutar de una visita tranquila y sin prisas cualquier día de la semana.
+  - q: ¿Cómo se llega?
+    a: Se encuentra en Al Sharyah, a poca distancia del Fuerte de Fujairah, tanto a pie como en coche. Lo más fiable es ir en taxi o en coche de alquiler, ya que el transporte público local pasa con poca frecuencia por la zona.
+  - q: ¿Conviene visitar primero el museo o el fuerte?
+    a: Están a pocos minutos el uno del otro, así que el orden es indiferente. Aun así, empezar por el museo aporta un contexto muy útil para luego contemplar el fuerte.
 ---
 
-Al Museo de Fujairah se viene por el contexto, no por las multitudes. Está ubicado en Al Sharyah, a la sombra del Fuerte de Fujairah, y la mayoría de los visitantes trata ambos lugares como una sola parada: primero el fuerte y después el museo, o al revés.
+Al Museo de Fujairah no se viene huyendo de las multitudes, sino en busca de contexto. Se levanta en Al Sharyah, a la sombra del Fuerte de Fujairah, y la mayoría de los visitantes combina ambos lugares en una sola parada: primero el fuerte y luego el museo, o al revés.
 
-Por fuera, el edificio es modesto, bajo y de color arena, fácil de confundir con una oficina gubernamental. Por dentro, lo primero que se percibe es el aire acondicionado, todo un alivio si se ha caminado desde el fuerte bajo el calor del mediodía. Las salas son compactas y están tenuemente iluminadas para proteger las piezas, lo que hace que las vitrinas resplandezcan.
+Por fuera, el edificio no llama la atención. Es bajo, de color arena, y podría confundirse fácilmente con una oficina de la administración. Lo primero que se agradece al entrar es el aire acondicionado, todo un alivio si se llega caminando desde el fuerte con el calor del mediodía. Las salas son reducidas y tienen una iluminación tenue para proteger las piezas, de modo que las vitrinas parecen brillar en la penumbra.
 
 ## Por qué merece una hora
 
-No se trata de un museo nacional extenso, sino de una colección concentrada en un solo edificio que premia un recorrido lento y atento en lugar de una vuelta apresurada. Podrá ver herramientas excavadas, armas de bronce y hierro, fragmentos de cerámica y joyas recuperadas de yacimientos de toda la región de Fujairah, algunas con miles de años de antigüedad.
+No es un gran museo nacional de dimensiones abrumadoras. Su colección, reunida en un único edificio y bien acotada, se disfruta más recorriéndola con calma y atención que dando una vuelta apresurada. En ella se exponen herramientas procedentes de excavaciones, armas de bronce y de hierro, fragmentos de cerámica y joyas extraídas de yacimientos de toda la región de Fujairah. Algunas de estas piezas tienen miles de años de antigüedad.
 
-Lo que hace valiosa la visita es su especificidad: se trata del propio registro arqueológico de Fujairah, no de un repaso genérico de la historia del Golfo. Se sale entendiendo por qué esta costa está sembrada de fuertes y atalayas, y cómo el comercio y la vida de montaña la moldearon mucho antes del petróleo.
+Su verdadero valor reside en lo concreto de su propuesta. Lo que aquí se muestra es el registro arqueológico propio de Fujairah, y no un repaso genérico de la historia del Golfo. Al salir, el visitante entiende por qué esta costa está salpicada de fuertes y atalayas, y cómo el comercio y la vida en la montaña la moldearon mucho antes de la llegada del petróleo.
 
-## Qué se puede ver realmente
+## Qué se ve realmente
 
-La colección está organizada de forma flexible por época y temática, más que como un único recorrido cronológico.
+Más que seguir un largo pasillo cronológico, la colección se organiza de forma flexible por épocas y temas.
 
-- Herramientas y armas de sílex procedentes de yacimientos cercanos de la Edad del Bronce y la Edad del Hierro
-- Réplicas de armamento tradicional, incluidos jambiyas (khanjars) y espadas
-- Artesanía doméstica: cerámica, herramientas de tejido y objetos del hogar
-- Maquetas y fotografías que vinculan las piezas con yacimientos concretos de excavación en Fujairah
+- Herramientas de sílex y armas de yacimientos cercanos de la Edad del Bronce y de la Edad del Hierro
+- Reconstrucciones de armas tradicionales, entre ellas *khanjars* y espadas
+- Artesanía doméstica: cerámica, utensilios de tejer y objetos del hogar
+- Maquetas y fotografías que relacionan cada pieza con el yacimiento concreto de Fujairah donde se halló
 
-Los rótulos están en árabe e inglés y, aunque el museo es pequeño, las vitrinas contienen tanta información que conviene leer algunas con atención en lugar de solo echar un vistazo.
+Las cartelas están en árabe y en inglés. Aunque el museo es pequeño, las vitrinas están repletas, así que conviene detenerse a leer algunas en lugar de pasar la vista por encima.
 
 ## Cómo llegar
 
-El Museo de Fujairah se encuentra tierra adentro respecto a la corniche, lo bastante cerca del Fuerte de Fujairah como para ir de uno a otro caminando en pocos minutos. La mayoría de los visitantes llega en taxi o en coche de alquiler, ya que el transporte público de Fujairah no cubre con frecuencia este rincón concreto de Al Sharyah.
+El Museo de Fujairah está algo alejado del paseo marítimo, hacia el interior, y tan cerca del Fuerte de Fujairah que se puede ir de uno a otro a pie en pocos minutos. La mayoría de los visitantes llega en taxi o en coche de alquiler, ya que el transporte público de Fujairah no ofrece líneas frecuentes a este rincón concreto de Al Sharyah.
 
-Si ya se está explorando el fuerte, el Pueblo del Patrimonio (Heritage Village) o el casco antiguo, conviene sumar el museo a esa misma salida: se llega en un breve trayecto en coche o a pie, según el calor.
+Si ya tiene previsto recorrer el fuerte, el Pueblo del Patrimonio (Heritage Village) o la zona del casco antiguo, incluya el museo en esa misma salida. Según el calor que haga, puede llegar en un breve trayecto en coche o con un paseo asequible.
 
 ## Cuándo ir
 
-El museo mantiene un horario constante todos los días de la semana, de 9:00 a 17:00, sin cierre al mediodía ni día de descanso semanal, algo inusualmente práctico para planificar junto con otras paradas en Fujairah. Dado su perfil poco conocido, es improbable encontrar aglomeraciones a cualquier hora, aunque ir temprano combina mejor con una visita al fuerte antes de que el sol apriete. Reserve entre 45 minutos y una hora para el interior, más si le gusta leer todos los rótulos.
+El horario es el mismo todos los días de la semana: de 9:00 a 17:00, sin cierre a mediodía ni día de descanso semanal. Esto resulta especialmente práctico para encajar la visita con otras paradas en Fujairah. Al ser un lugar poco conocido, es difícil que encuentre aglomeraciones a cualquier hora. Aun así, lo ideal es ir temprano y combinarlo con el fuerte antes de que el sol apriete. Calcule entre 45 minutos y una hora dentro, o algo más si le gusta leer todas las cartelas.
 
-## Cómo visitarlo como un local
+## Cómo visitarlo como la gente del lugar
 
-Conviene tratarlo como una parada tranquila y práctica, no como una atracción estelar; así es exactamente como lo usan los habitantes de la zona.
+Los residentes no lo consideran una atracción estelar, sino una parada tranquila y práctica, y así conviene plantearlo.
 
-- Combínelo con el Fuerte de Fujairah, justo al lado; aprovechar el ritmo conjunto de estos dos sitios patrimoniales evita tener que volver sobre los mismos pasos
-- Vaya un día de semana por la mañana si quiere tener las salas prácticamente para usted
-- Use calzado cómodo pensando en la visita al fuerte, que suele acompañar esta parada, ya que allí el suelo de piedra es irregular
-- Infórmese con antelación sobre el precio de la entrada y los métodos de pago aceptados para evitar sorpresas
-- No pase por alto los paneles sobre los yacimientos de excavación: son la parte que explica por qué el resto del emirato luce como luce
+- Combínelo con el Fuerte de Fujairah, que está justo al lado: seguir el recorrido conjunto por los lugares patrimoniales de la zona le evitará dar rodeos
+- Si quiere tener las salas prácticamente para usted, vaya una mañana entre semana
+- Lleve calzado cómodo, porque esta parada suele ir acompañada de la visita al fuerte, donde el suelo es de piedra irregular
+- Infórmese de antemano sobre el precio de la entrada y los medios de pago aceptados para evitar sorpresas
+- Dedique tiempo a los paneles sobre los yacimientos arqueológicos, pues son los que explican por qué el resto del emirato tiene el aspecto que tiene
 
-El error más frecuente entre los visitantes es saltarse por completo este museo por quedarse solo con el exterior fotogénico del fuerte. Quince minutos más aquí convierten el fuerte de un simple telón de fondo bonito en algo que realmente se comprende: de dónde vienen las piedras, quién las construyó y por qué este tramo de costa importó lo suficiente como para defenderlo.
+El error más habitual es saltarse el museo y quedarse solo con la fotogénica fachada del fuerte. Con quince minutos más aquí, el fuerte deja de ser un bonito telón de fondo y se convierte en algo que realmente se comprende: de dónde salieron sus piedras, quién lo construyó y por qué este tramo de costa era lo bastante importante como para defenderlo.
 
-Conviene confirmar los horarios oficiales antes de visitar en un día festivo, ya que los horarios del museo pueden variar brevemente en torno a las festividades nacionales de los EAU, aunque la semana estándar transcurre de domingo a sábado sin día de cierre.
+Si piensa ir en un día festivo, consulte antes el horario oficial. Aunque la semana habitual va de domingo a sábado sin día de cierre, los horarios de los museos pueden variar durante unos días en torno a las fiestas nacionales de los Emiratos Árabes Unidos.
