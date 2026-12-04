@@ -62,6 +62,7 @@ place:
       - 15
       - 16
     venueId: ven_304a4b58566f624f68483452456a325a737242305558534a496843
+  phone: '+65 6337 9227'
 tags:
   - bugis
   - historic site
