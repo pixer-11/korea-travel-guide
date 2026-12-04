@@ -4057,8 +4057,6 @@
   "tokyo-tokyo-esports-festa-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tokyo-International-Forum_Square.jpg/3840px-Tokyo-International-Forum_Square.jpg": 3840,
   "taoyuan-yesung-concert-taoyuan\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Qingpu%2C_Taoyuan_City_Skyline_2024.jpg": 2552,
   "beijing-della-ding-a-night-tour-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Capital_Indoor_Stadium_%2820220206170359%29.jpg/3840px-Capital_Indoor_Stadium_%2820220206170359%29.jpg": 3840,
-  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080,
   "beijing-dan-chyi-2026-concert-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Beijing_National_Indoor_Stadium_2019_2.jpg/3840px-Beijing_National_Indoor_Stadium_2019_2.jpg": 3840,
   "chamonix-argentiere-grands-montets\u0001https://fastly.4sqi.net/img/general/original/32553675_wk_ISvs_cvMT_DV04IQ6-letJMkUZJvsOt-mUI2cgGw.jpg": 1920,
   "cotai-teamlab-supernature-macao\u0001https://fastly.4sqi.net/img/general/original/1946901_hoP-24FoLBitlx4ALuH9QUSrhBRqw2qn-seffKL54Hg.jpg": 1440,
@@ -4609,13 +4607,7 @@
    "attempts": 0,
    "nextTry": "2026-12-01",
    "flaggedAt": "2026-12-01"
-  },
-  "chamonix-telepherique-aiguille-du-midi": {
-   "width": 1080,
-   "attempts": 0,
-   "nextTry": "2026-12-03",
-   "flaggedAt": "2026-12-03"
   }
  },
- "updated": "2026-12-04T07:59:28.849Z"
+ "updated": "2026-12-04T16:13:24.249Z"
 }
