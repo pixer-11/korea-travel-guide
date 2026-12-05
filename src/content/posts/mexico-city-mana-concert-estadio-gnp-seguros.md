@@ -23,7 +23,11 @@ heroImage:
     'y': 36
     top: 25
     bottom: 47
-gallery: []
+gallery:
+  - url: "https://upload.wikimedia.org/wikipedia/commons/4/43/Man%C3%A1_2007.06.26_003.jpg"
+    credit: "Photo: livepict.com / Wikimedia Commons (CC BY-SA 3.0)"
+    license: "wikimedia"
+    source: "https://commons.wikimedia.org/wiki/File:Man%C3%A1_2007.06.26_003.jpg"
 tags:
   - mexico city
   - event
@@ -41,6 +45,7 @@ faq:
     a: December 16 is the first night of the Posadas, a run of festive gatherings that lasts until December 24. Holiday markets and decorations around the Zócalo and the Centro Histórico fill the days around both shows.
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-12-05'
 ---
 
 ## Two December nights with Maná
