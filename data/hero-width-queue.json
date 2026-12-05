@@ -4074,7 +4074,9 @@
   "kobe-1003-sensan\u0001https://fastly.4sqi.net/img/general/original/2657919_tA1ZsQDovF7pgg_Mto0bDIxL2o2JTlDo4zROdMKliiY.jpg": 1920,
   "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/8/82/River_Thames_riverside_park_with_London_skyline_at_Vauxhall-2026.jpg": 1600,
   "makassar-gravity-sky-lounge\u0001https://fastly.4sqi.net/img/general/original/97140_06JVarXZvknrw9Pvz2PAowLTDFKa8Cfq65MMjnfvu2o.jpg": 1920,
-  "whistler-vallea-lumina\u0001https://fastly.4sqi.net/img/general/original/406244_xKqACFDCMa_Yuznmwy0Tm5u8urjiCQVWGuIl1QXyblI.jpg": 1920
+  "whistler-vallea-lumina\u0001https://fastly.4sqi.net/img/general/original/406244_xKqACFDCMa_Yuznmwy0Tm5u8urjiCQVWGuIl1QXyblI.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4303,8 +4305,8 @@
   },
   "sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
    "width": 1055,
-   "attempts": 10,
-   "nextTry": "2026-12-05",
+   "attempts": 11,
+   "nextTry": "2026-12-12",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4317,8 +4319,8 @@
   },
   "bali-sana-uluwatu": {
    "width": 1080,
-   "attempts": 9,
-   "nextTry": "2026-12-05",
+   "attempts": 10,
+   "nextTry": "2026-12-12",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4621,7 +4623,13 @@
    "attempts": 0,
    "nextTry": "2026-12-05",
    "flaggedAt": "2026-12-05"
+  },
+  "chamonix-telepherique-aiguille-du-midi": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-05",
+   "flaggedAt": "2026-12-05"
   }
  },
- "updated": "2026-12-05T16:34:27.988Z"
+ "updated": "2026-12-05T19:37:28.060Z"
 }

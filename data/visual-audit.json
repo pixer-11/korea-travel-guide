@@ -5036,8 +5036,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Belfast cityscape with iconic clock tower visible",
-  "at": "2026-12-03T19:36:53.662Z"
+  "reason": "patrol replace: Belfast cityscape with clock tower from elevated venue",
+  "at": "2026-12-05T19:36:14.499Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
@@ -8177,8 +8177,8 @@
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
-  "reason": "patrol replace: Aerial view of snow-capped Alps from Aiguille du Midi",
-  "at": "2026-12-03T19:37:11.022Z"
+  "reason": "patrol replace: Aiguille du Midi peak with glaciers, Chamonix Alps.",
+  "at": "2026-12-05T19:36:28.681Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_G0DKHdIyCxO5VLR0DUmgrcR0lxO_qZSHcBVqwcr-aMY.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
