@@ -136,29 +136,30 @@
     "bali-cure-bali",
     "bangkok-chinatown-night-market",
     "milan-milan-fashion-week-men-s-milano-moda-uomo",
-    "jumeirah-dubai-old-village"
+    "jumeirah-dubai-old-village",
+    "bali-chai-of-the-tiger-indian-street-food"
   ],
-  "lastSentDay": "2026-12-05",
+  "lastSentDay": "2026-12-06",
   "material": {
-    "day": "2026-12-05",
-    "slug": "jumeirah-dubai-old-village",
-    "title": "Dubai Old Village: Travel Guide (4.6★)",
+    "day": "2026-12-06",
+    "slug": "bali-chai-of-the-tiger-indian-street-food",
+    "title": "CHAI OF THE TIGER (Indian Street Food): Where to Eat in Bali",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-05-jumeirah-dubai-old-village-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-4.jpg"
     ],
-    "igCaption": "Coral stone, gypsum walls, and wind towers that cooled homes long before AC existed — Dubai Old Village recreates the city's pre-oil waterfront with barely any crowds in sight. A 4.6★ stop most visitors skip in favor of Al Fahidi, but this one rewards the quiet.\n\n#DubaiOldvillage #Dubai #UnitedArabEmirates #travelguide #travel #wanderatlas #DubaiOldVillage #DubaiTravel #HeritageTravel #AlHamriya\n📷 Photo: Philosographer / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Foursquare user content (Dubai Old City) (edited)",
-    "thOption": "Al Fahidi and Al Seef get all the heritage-trail traffic, while this spot sits quietly across the Creek with barely any visitors. Would you trade the crowds for total quiet, even with no vendors or ticket booth?",
-    "link": "https://wanderatlasguides.com/posts/jumeirah-dubai-old-village/"
+    "igCaption": "In the middle of Ubud's warungs and brunch cafés, CHAI OF THE TIGER serves up proper Indian street food, think chaat, kathi rolls, and spiced masala chai. Tucked into a quiet Peliatan lane with a 4.6 rating from nearly 800 reviews, it's Ubud's best under-the-radar bite.\n\n#CHAIOFTHETIGERIndianStreetFood #Bali #Indonesia #foodie #travel #wanderatlas #Ubud #StreetFood #IndianFood #TravelFoodie\n📷 Photo: Foursquare user content (Chai Of The Tiger) (edited)",
+    "thOption": "Chaat, kathi rolls, and masala chai in Ubud, not something you see every day. Would you trade a rice terrace view for authentic Mumbai-style street food in a residential lane?",
+    "link": "https://wanderatlasguides.com/posts/bali-chai-of-the-tiger-indian-street-food/"
   },
   "social": {
-    "thDay": "2026-12-05",
-    "thId": "18157964128526438",
+    "thDay": "2026-12-06",
+    "thId": "18039021752892810",
     "igDay": "2026-12-04",
     "igId": "18648347407045316",
-    "thSlug": "jumeirah-dubai-old-village",
+    "thSlug": "bali-chai-of-the-tiger-indian-street-food",
     "igSlug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
     "history": [
       {
@@ -1103,7 +1104,17 @@
       {
         "day": "2026-11-29",
         "slug": "boulogne-billancourt-k-pop-forever-paris",
-        "thId": "18157484026499518"
+        "thId": "18157484026499518",
+        "insights": {
+          "at": "2026-12-06",
+          "th": {
+            "views": 38,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-11-30",
@@ -1137,6 +1148,11 @@
         "day": "2026-12-05",
         "slug": "jumeirah-dubai-old-village",
         "thId": "18157964128526438"
+      },
+      {
+        "day": "2026-12-06",
+        "slug": "bali-chai-of-the-tiger-indian-street-food",
+        "thId": "18039021752892810"
       }
     ]
   }
