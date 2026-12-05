@@ -84,10 +84,9 @@ heroImage:
     x: 50
     'y': 50
 ---
-
 ## Why go
 
-Bangkok's rooftop scene is famous for its sky-high showstoppers (the ones with the vertigo-inducing glass floors and the price tags to match. View Rooftop is the other kind: a 9th-floor terrace bar at the Novotel Bangkok Platinum Pratunam that doesn't try to out-tower anyone. What it does instead is give you an honest, unpretentious slice of the Bangkok skyline) a jumble of shophouse roofs, condo towers, and the neon wash of the Pratunam wholesale-fashion district spreading out below, without the velvet-rope routine.
+Bangkok's rooftop scene is famous for its sky-high showstoppers (the ones with the vertigo-inducing glass floors and the price tags to match). View Rooftop is the other kind: a 9th-floor terrace bar at the Novotel Bangkok Platinum Pratunam that doesn't try to out-tower anyone. What it does instead is give you an honest, unpretentious slice of the Bangkok skyline — a jumble of shophouse roofs, condo towers, and the neon wash of the Pratunam wholesale-fashion district spreading out below, without the velvet-rope routine.
 
 It's become one of the better-reviewed rooftops in the city, and it's easy to see why: the setting is relaxed enough that you can actually linger.
 

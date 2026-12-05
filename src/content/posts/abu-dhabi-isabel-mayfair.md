@@ -60,7 +60,7 @@ The Galleria sits on Al Maryah Island, Abu Dhabi's financial and luxury retail d
 
 Fine-dining rooms like this tend to fill fastest on Thursday and Friday evenings, the start of the Gulf weekend. If you want a quieter, more relaxed pace, an early weeknight dinner is your best bet.
 
-Because the restaurant only opened in spring 2026, opening hours and reservation policies may still be settling. Call ahead or check the official Isabel Mayfair channels the same day you plan to visit, rather than relying on hours listed elsewhere online.
+Because the restaurant only recently opened, opening hours and reservation policies may still be settling. Call ahead or check the official Isabel Mayfair channels the same day you plan to visit, rather than relying on hours listed elsewhere online.
 
 ## How to Visit Like a Local
 

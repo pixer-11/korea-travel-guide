@@ -103,7 +103,7 @@ Each year's mug has its own design, and plenty of visitors keep theirs as a souv
 A few other habits help:
 
 - **Cash** is still the default at many stalls. Card and phone payment are common but not universal, so locals usually keep coins and small notes handy.
-- **Ordering**: say "Einen Glühwein, bitte" or "Einmal heißer Äppler". You pay right away, before you step aside.
+- **Ordering**: say "A Glühwein, please" or "Einmal heißer Äppler". You pay right away, before you step aside.
 - **Queues** at the counters are loose. Wait your turn, order, and move to a standing table, because the counter isn't for lingering.
 - **Tipping** is small: people usually round up or tell the vendor to keep the change.
 - **Standing tables** are shared. Joining strangers at a high table is expected, and a nod is enough of a greeting.

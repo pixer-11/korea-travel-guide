@@ -44,7 +44,7 @@ The cathedral's twin spires stand 157 metres high, directly above the stall roof
 
 ## Dates for the 2026 season
 
-The season lasts a little over five weeks, with one gap. The market closes on **Totensonntag, November 22**, the Protestant day of remembrance for the dead, when German Christmas markets traditionally stay shut. It reopens the following day and keeps trading until December 23.
+The season lasts a little over five weeks, with one gap. The market closes on **Totensonntag (November 22)**, the Protestant day of remembrance for the dead, when German Christmas markets traditionally stay shut. It reopens the following day and keeps trading until December 23.
 
 There is no Christmas Eve trading here. Anyone arriving in the final days of December will find the square empty of stalls.
 

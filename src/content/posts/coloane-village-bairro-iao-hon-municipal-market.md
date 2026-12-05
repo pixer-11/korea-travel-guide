@@ -73,7 +73,7 @@ draft: false
 
 The address, Rua do Mercado de Iao Hon, puts the market in the Iao Hon neighbourhood of the northern Macau peninsula. Pair it with other sights on the northern peninsula.
 
-In Cantonese the market is 祐漢街市, Iao Hon gaai si. Showing those characters to a taxi driver works better than the Portuguese street name.
+In Cantonese the market goes by its own local name. Showing a written Chinese version to a taxi driver works better than the Portuguese street name.
 
 ## What's inside a Macau municipal market
 

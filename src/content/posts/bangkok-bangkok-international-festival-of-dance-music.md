@@ -44,7 +44,7 @@ This festival offered something Bangkok doesn't otherwise have in concentrated f
 
 ## Why this festival matters
 
-The 2026 edition was the festival's 28th. Over that time, the Bangkok International Festival of Dance & Music has built a reputation as Thailand's longest-running showcase of large-scale international performance. Twelve productions spanning opera, ballet, contemporary dance and multimedia work made up the announced 2026 programme, set for September 5 through October 17. That is a long runway by festival standards. It is not a single frantic weekend but a slow rotation of touring companies, each usually staying for a handful of performances before moving on.
+The 2026 edition continued the festival's long-running history. Over that time, the Bangkok International Festival of Dance & Music has built a reputation as Thailand's longest-running showcase of large-scale international performance. Twelve productions spanning opera, ballet, contemporary dance and multimedia work made up the announced 2026 programme, set for September 5 through October 17. That is a long runway by festival standards. It is not a single frantic weekend but a slow rotation of touring companies, each usually staying for a handful of performances before moving on.
 
 ## Where it happens
 

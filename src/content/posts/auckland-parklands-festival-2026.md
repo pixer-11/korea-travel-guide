@@ -41,7 +41,7 @@ draft: false
 
 Albert Park is a strange place for a dance stage. It is a Victorian park laid out in the 1880s on the site of the old Albert Barracks. It has a cast-iron fountain, a statue of Queen Victoria, formal flower beds and huge old trees whose roots ripple across the lawns.
 
-Parklands Festival was set to turn that formal garden into a music festival on November 14, 2026. The setting is much of the appeal: sloping grass above the city's main street, with the University of Auckland on one side and the gallery on the other.
+Parklands Festival was set to turn that formal garden into a festival site for a day. The setting is much of the appeal: sloping grass above the city's main street, with the University of Auckland on one side and the gallery on the other.
 
 ## Who is on the bill
 

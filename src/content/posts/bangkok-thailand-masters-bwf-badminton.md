@@ -45,7 +45,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## Six days of shuttles on Rama I Road
 
 Badminton is loud up close. Inside Nimibutr Stadium the sound is a steady crack of smashes, the squeak of court shoes and a crowd that reacts to every long rally.
@@ -80,7 +79,7 @@ February falls in Bangkok's dry season. Days are hot and the evenings are mild, 
 
 Badminton crowds follow a few unwritten rules, and Thai spectators know them well.
 
-- **Stay put during rallies.** People move to and from their seats between points, at the interval when the leader reaches 11, or between games. Ushers often hold latecomers at the aisle entrance until play stops.
+- **Stay put during rallies.** People move to and from their seats between points, at the mid-game interval, when the first side reaches 11 points, or between games. Ushers often hold latecomers at the aisle entrance until play stops.
 - **Cheer between points, not during them.** The shuttle is light and players read it by sound and sight. Noise erupts after a winner, then drops to silence for the serve.
 - **No flash.** A flash in a player's eyeline mid-rally is the quickest way to annoy the whole row.
 - **Learn one chant.** Thai fans shout "Su su!" (fight on) for home players, and joining in is welcome.

@@ -129,7 +129,7 @@ On the metro, get off at **Darsena**, the stop by the old dock, and walk a few m
 
 ## Walking the caruggi with the Genoese
 
-The streets around the gate are a neighbourhood where people live, not a museum set. Here is how to blend in:
+The streets around the gate are a neighbourhood where people live, not a museum set. Here is how to be a respectful visitor:
 
 - **Keep to one side.** Via del Campo is narrow, and residents with shopping bags and scooters have right of way. Step into a doorway to take photos.
 - **Photograph the stone, not the people.** People sitting in doorways and at shop counters did not agree to be in your picture.

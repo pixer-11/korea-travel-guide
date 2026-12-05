@@ -80,7 +80,7 @@ Wrought-iron lampposts, wavy black-and-white mosaic tiles underfoot near the Lic
 
 The boulevard runs from Plaça de Catalunya, served by Catalunya station (Metro lines L1 and L3, plus the Aerobús airport shuttle), down to the Columbus Monument at Port Vell. You can enter or exit at several points along the way: Liceu station (L3) drops you roughly at the midpoint, near the opera house, and Drassanes station (L3) sits at the southern end near the harbor.
 
-If you're coming from the Gothic Quarter, any of the small side streets off the eastern side, Carrer de Ferran is the main one, will feed you onto La Rambla within a couple of minutes' walk.
+If you're coming from the Gothic Quarter, any of the small side streets off the eastern side (Carrer de Ferran is the main one) will feed you onto La Rambla within a couple of minutes' walk.
 
 ## What to see along the way
 
@@ -96,7 +96,7 @@ Avoid early-to-mid afternoon on weekends, when cruise ship crowds, day-trippers,
 
 ## How to visit like a local
 
-Locals treat La Rambla as a route to walk through, not a place to linger (nearly everyone crossing it is headed somewhere else, to the Boqueria, the Gothic Quarter, or the harbor. Do the same: walk with purpose on the outer edges of the central path rather than drifting in the middle where the crowd bottlenecks. Skip eating or drinking at the cafés directly on the boulevard) prices run high and quality is inconsistent, geared entirely toward footfall rather than repeat customers.
+Locals treat La Rambla as a route to walk through, not a place to linger (nearly everyone crossing it is headed somewhere else, to the Boqueria, the Gothic Quarter, or the harbor). Do the same: walk with purpose on the outer edges of the central path rather than drifting in the middle where the crowd bottlenecks. Skip eating or drinking at the cafés directly on the boulevard — prices run high and quality is inconsistent, geared entirely toward footfall rather than repeat customers.
 
 Instead, duck one block in either direction into El Raval or the Gothic Quarter for food. Keep bags zipped and worn in front; pickpocketing is a well-documented, longstanding issue on this specific street given the density of distracted tourists, and it's the single biggest complaint locals raise about the area. Payment on the boulevard itself is almost entirely card or contactless at legitimate shops, but street performers and human statues who ask for tips generally expect small coins in cash.
 

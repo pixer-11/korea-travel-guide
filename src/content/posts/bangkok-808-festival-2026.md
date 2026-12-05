@@ -41,7 +41,7 @@ draft: false
 
 ## When and where it happens
 
-The festival was set for October 2-3, 2026, at BITEC (Bangkok International Trade & Exhibition Centre) in the Bang Na district, east of central Bangkok. BITEC is a cavernous convention center normally used for trade shows, which means organizers can build out large stage productions indoors, insulated from Bangkok's October rain showers. That's a real consideration this time of year: early October still sits inside Thailand's rainy season, so an indoor-capable venue is not incidental.
+The festival was scheduled for early October 2026, at BITEC (Bangkok International Trade & Exhibition Centre) in the Bang Na district, east of central Bangkok. BITEC is a cavernous convention center normally used for trade shows, which means organizers can build out large stage productions indoors, insulated from Bangkok's October rain showers. That's a real consideration this time of year: early October still sits inside Thailand's rainy season, so an indoor-capable venue is not incidental.
 
 ## Headliners and what to expect on stage
 

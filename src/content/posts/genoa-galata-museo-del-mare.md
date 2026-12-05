@@ -118,7 +118,7 @@ Budget a solid two hours for the main museum, three if you add the submarine and
 
 Opening hours are the same every day of the week, 10am to 7pm, so this isn't a place with an early-morning or late-evening slot to exploit. Weekdays run quieter throughout the full 10am–7pm window. Weekends are a different story: 12pm to 6pm is consistently the busiest stretch, with school groups and cruise-ship passengers stacking up at the ticket counter and submarine entrance.
 
-If you're only in Genoa on a Saturday or Sunday, arrive within the first half hour of opening, before the 12pm surge, or come after 6pm knowing you'll be rushed toward closing. Given the museum's very high review volume and reputation, it does not function as an under-the-radar stop; treat it as a headline attraction and plan around its crowds rather than expecting to have it to yourself.
+If you're only in Genoa on a Saturday or Sunday, arrive within the first half hour of opening, before the 12pm surge, or come after 6pm and accept a shorter visit before closing. Given the museum's very high review volume and reputation, it does not function as an under-the-radar stop; treat it as a headline attraction and plan around its crowds rather than expecting to have it to yourself.
 
 ## Getting the submarine ticket right
 

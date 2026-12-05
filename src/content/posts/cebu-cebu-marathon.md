@@ -43,10 +43,9 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## A race timed to Sinulog
 
-Cebu City in January is already in festival mode. Streets are hung with Santo Niño banners, drums practise in barangay halls, and hotel lobbies fill with people in for the Sinulog. The Cebu Marathon runs into the middle of all this on **Sunday, January 10, 2027**, exactly one week before Sinulog's main parade day on the third Sunday of the month.
+Cebu City in January is already in festival mode. Streets are hung with Santo Niño banners, drums practise in barangay halls, and hotel lobbies fill with people in for the Sinulog. The Cebu Marathon runs into the middle of all this on **Sunday, January 10, 2027**, exactly one week before Sinulog's main parade day, the third Sunday of January.
 
 That timing shapes the trip. A runner who lands for the race can stay on for the festival, and many visitors plan their week that way. The marathon is the athletic start to the city's busiest fortnight of the year.
 

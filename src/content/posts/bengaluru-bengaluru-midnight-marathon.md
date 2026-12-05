@@ -47,7 +47,7 @@ That range shapes the start area. People running their first 5K share the street
 
 The basics for this edition:
 
-- **When:** dates vary by edition, overnight
+- **When:** overnight, with exact dates varying by edition
 - **Distances:** from 5K up to the full marathon
 - **Where it happens:** on Bengaluru's city roads, with the start venue and route set for each edition
 - **Registration and fees:** on the event's official registration page

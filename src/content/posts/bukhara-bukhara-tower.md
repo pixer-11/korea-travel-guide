@@ -121,7 +121,7 @@ There's no metro or tram system in Bukhara, so taxis, rideshare apps, or your ow
 
 The tower is open every day, 8am to 10pm, so there's no awkward closed-Monday surprise to plan around.
 
-On weekends, the calmest window is 8–9am, right after opening. Crowds build quickly, peaking between 9am and 11am, with another busy stretch from 4pm to 5pm, so if you're visiting on a Saturday or Sunday, don't roll in at midday expecting empty platforms.
+On weekends, the calmest window is 8–9am, right after opening. Crowds build quickly, peaking from mid-morning into the early afternoon, with another busy stretch from 4pm to 5pm, so if you're visiting on a Saturday or Sunday, don't roll in at midday expecting empty platforms.
 
 On weekdays the forecast flags no standout quiet hour, and 7–8pm is busiest, so arriving close to opening is a safe bet.
 

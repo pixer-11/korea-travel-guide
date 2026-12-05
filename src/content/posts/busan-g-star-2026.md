@@ -39,9 +39,9 @@ draft: false
 ---
 ## Four days of Korean gaming at BEXCO
 
-G-STAR 2026 was set for November 19 to 22 at BEXCO. Korea's largest international game show fills the convention centre with publishers' stands, playable demos and stage events. Visitors include gaming fans and industry people from across East Asia. In Korean it is 지스타, and most locals just say "G-STAR."
+G-STAR 2026 is scheduled for November 19 to 22 at BEXCO. Korea's largest international game show fills the convention centre with publishers' stands, playable demos and stage events. Visitors include gaming fans and industry people from across East Asia. In Korean it is 지스타, and most locals just say "G-STAR."
 
-The show began at KINTEX near Seoul in 2005. It moved to Busan in 2009, and BEXCO has been its home in most years since. Past editions kept the consumer floor separate from the business area, where developers, investors and publishers hold meetings. For players, the public halls are the main event. For deal-makers, the business side is.
+The show began at KINTEX near Seoul in 2005. It moved to Busan in 2009, and BEXCO has been its home in most years since. Past editions kept the consumer floor separate from the business area, where developers, investors and publishers hold meetings. For players, the public halls are the main event. For deal-makers, the business side is where the meetings happen.
 
 For each edition, G-STAR's organiser typically handles ticketing and the hall layout.
 

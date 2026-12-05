@@ -83,7 +83,6 @@ faq:
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---
-
 ## Why go
 
 Most visitors come to this stretch of Rattanakosin Island for the Grand Palace and Wat Phra Kaew, snap their photos, and leave without realizing that a few hundred meters north, inside a converted 18th-century palace, sits one of Asia's great collections of Siamese art and history. The National Museum Bangkok occupies the former Wang Na, the "Front Palace" built in 1782 for the deputy king, and that alone makes it worth the detour. You're walking through royal architecture, not a purpose-built exhibition hall.
@@ -104,7 +103,7 @@ Don't miss the Red House (Tamnak Daeng), a teak royal residence moved here from 
 
 ## When to go
 
-The museum is closed Mondays and Tuesdays, so plan your visit for Wednesday through Sunday. Free English-language guided tours have traditionally run on Wednesday and Thursday mornings, and Thai tours are more frequent. Check the schedule posted at the entrance or ask at the ticket counter when you arrive, since these can shift. Mornings are cooler and calmer than afternoons, and going earlier also means better natural light for the murals in the un-air-conditioned pavilions.
+The museum is closed Mondays and Tuesdays, so plan your visit for Wednesday through Sunday. The museum offers free guided tours in English on select days, with Thai tours more frequent. Check the schedule posted at the entrance or ask at the ticket counter when you arrive, since these can shift. Mornings are cooler and calmer than afternoons, and going earlier also means better natural light for the murals in the un-air-conditioned pavilions.
 
 Because the buildings are spread across open courtyards, an overcast morning or one just after the midday heat breaks is far more comfortable than a midday visit in the dry season.
 

@@ -50,12 +50,11 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## One night on the Spree
 
 Aespa plays Berlin on January 26, 2027. The stop is part of the 'Synk: Complæxity' world tour, and the venue is Uber Arena, the city's largest indoor hall. It sits on Mercedes-Platz in Friedrichshain, a few minutes from the river.
 
-The group is Karina, Giselle, Winter and Ningning, an SM Entertainment act that debuted in 2020 with "Black Mamba". Their earlier tours carried the same "Synk" naming: Synk: Hyper Line and Synk: Parallel Line. The setlist for this run is not part of the facts here, so expect nothing specific beyond the group's catalogue, from "Next Level" and "Savage" to "Supernova" and "Whiplash".
+The group is Karina, Giselle, Winter and Ningning, an SM Entertainment act that debuted in 2020 with "Black Mamba". Their earlier tours carried the same "Synk" naming: Synk: Hyper Line and Synk: Parallel Line. The setlist for this run has not been confirmed, so expect selections from the group's catalogue, from "Next Level" and "Savage" to "Supernova" and "Whiplash".
 
 ## Inside Uber Arena
 
@@ -73,7 +72,7 @@ Rail is the easiest route, and most fans take it.
 
 Mercedes-Platz itself is ringed with restaurants, a cinema and a bowling alley. Fans tend to fill these in the hours before the show, so a sit-down meal right outside the arena often means a wait.
 
-## How MY fans do a Berlin arena night
+## How MY fans handle a Berlin arena night
 
 Aespa's fandom is called MY, and Berlin draws fans from across Germany, Poland and the Netherlands. A few habits make the night smoother.
 

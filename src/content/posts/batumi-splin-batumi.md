@@ -52,7 +52,7 @@ Splin is a rock band from St Petersburg, led by singer and songwriter Alexander 
 
 Expect a crowd that knows every word. Songs like these regularly turn a hall into one loud choir:
 
-- "Выхода нет" (Vykhoda net)
+- "Vykhoda Net"
 - "Романс" (Romans)
 - "Моё сердце" (Moyo serdtse)
 

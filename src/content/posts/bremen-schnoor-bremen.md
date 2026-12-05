@@ -78,7 +78,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Your shoulders are the measuring stick here. Some of Schnoor's alleys are so narrow that two people coming from opposite directions have to turn sideways to pass. Above you the houses lean in close, low gabled fronts in brick and painted plaster. Many have doorways you would duck through. Then the alley opens onto a slightly wider lane with café tables and shop windows, and you're back in the flow of people.
 
 ## A fishermen's quarter that got left alone
@@ -102,7 +101,7 @@ Look up as well as along. The best details are in the carved door frames, hangin
 
 ## The 7am Schnoor
 
-Schnoor's timing quirk is that it belongs to two different crowds. On weekdays it's calmest between 7am and 8am. At weekends the quiet windows are 7am–9am and again 10pm–11pm. At those hours you'll mostly share the cobbles with residents taking out bins or walking dogs, and the narrow passages are clear enough to photograph end to end.
+Schnoor's timing quirk is that it belongs to two different crowds. On weekdays it's calmest between 7am and 8am. At weekends the quiet window shifts to early morning and again late in the evening. At those hours you'll mostly share the cobbles with residents taking out bins or walking dogs, and the narrow passages are clear enough to photograph end to end.
 
 Try not to arrive on a weekend between 11am and 9pm. That's the busiest stretch. The narrowest alleys turn into single-file queues and the café terraces fill up. If a weekend is your only option, see the lanes early and come back after dark. Late in the evening the quarter is lit by lamps and shop windows, and it's quiet again.
 

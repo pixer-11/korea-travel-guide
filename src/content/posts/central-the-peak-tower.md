@@ -55,7 +55,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A wok on the ridge
 
 From the harbourfront you can pick out the building's shape. The Peak Tower's roof curves up at both ends like a bowl on a stand, and people have compared it to a wok since Terry Farrell's design opened in 1997. It sits at 128 Peak Road, on the saddle just below the summit of Victoria Peak.
@@ -80,7 +79,7 @@ On the upper levels you'll find sit-down restaurants with windows facing the har
 
 ## Beating the tram queue
 
-This is one of Hong Kong's busiest sights, and the queue is the part most visitors complain about. Here is how to keep the waiting short:
+This is one of Hong Kong's busiest sights, and the queue is the part most visitors complain about. A few things help:
 
 - **Go early.** The building currently opens at 7am. If you arrive soon after, you'll usually be ahead of the tour groups and day-trippers who come late morning.
 - **Pick a weekday.** On weekends and public holidays, local families join the tourists.

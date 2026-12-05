@@ -40,7 +40,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Look up from the stalls on Richard-Strauss-Platz and the Wetterstein range fills the southern sky. That backdrop is the reason this market is worth the trip. Other Bavarian squares have the wooden huts and the mulled wine. Few of them sit under Germany's highest mountain.
 
 The 2026 edition runs from **November 20, 2026 to January 5, 2027**. It sits on Richard-Strauss-Platz, the open square at the centre of the Garmisch side of town.
@@ -53,7 +52,7 @@ The square takes its name from Richard Strauss. The composer built his villa in 
 
 ## What fills the stalls
 
-Expect the classic Bavarian Christmas market spread rather than a souvenir mall. The verified facts do not list individual vendors, so here is what markets in this region usually serve:
+Expect the classic Bavarian Christmas market spread rather than a souvenir mall. The verified facts do not list individual vendors, but markets in this region typically serve the following:
 
 - **Glühwein**, hot spiced wine, plus fruit punch and children's punch (Kinderpunsch)
 - **Bratwurst** in a bread roll, eaten standing at a high table

@@ -38,7 +38,7 @@ heroImage:
 ---
 ## A marathon with the Gulf on one side
 
-Bang Saen faces the Gulf of Thailand. Its beach road is lined with casuarina trees, rows of deckchairs under umbrellas, and food stalls that keep the weekend crowd from Bangkok fed. The Bangsaen42 Chonburi Marathon was set for November 15, 2026, on this stretch of coast. Organisers announced a full 42.195km road race, and much of its appeal is the setting: flat coastal tarmac, sea air and a town that usually turns out to watch.
+Bang Saen faces the Gulf of Thailand. Its beach road is lined with casuarina trees, rows of deckchairs under umbrellas, and food stalls that keep the weekend crowd from Bangkok fed. The Bangsaen42 Chonburi Marathon takes place in mid-November, on this stretch of coast. Organisers announced a full 42.195km road race, and much of its appeal is the setting: flat coastal tarmac, sea air and a town that usually turns out to watch.
 
 Mid-November explains the timing. The rainy season is mostly over by then and the air is a little drier. Bang Saen is still the tropics, though, and that shapes everything about how a race day here works.
 
@@ -84,6 +84,6 @@ Burapha University's campus also sits on the edge of town, which explains the st
 
 ## Who the race suits
 
-The Bangsaen42 was aimed at runners who wanted a complete 42.195km marathon close to Bangkok, without flying anywhere. It suited a first marathon for runners trained in heat. It also suited regional runners looking for a coastal course with a town behind it.
+The Bangsaen42 is aimed at runners who want a complete 42.195km marathon close to Bangkok, without flying anywhere. It suited a first marathon for runners trained in heat. It also suited regional runners looking for a coastal course with a town behind it.
 
 For partners and families who weren't running, Bang Saen is an easy beach weekend: the finish area in the morning, then seafood and sand for the rest of the day.

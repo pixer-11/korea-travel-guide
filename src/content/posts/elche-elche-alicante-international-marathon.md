@@ -37,7 +37,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## A Full Marathon Among the Palms
 
 Forty-two kilometres and 195 metres. That is the job on Sunday 13 December 2026, when the Elche-Alicante International Marathon runs through Elche (Elx in Valencian) on the Costa Blanca. It is a road race over the official marathon distance. That makes it a real target race, not a fun run with a long name.
@@ -75,7 +74,7 @@ A few habits are worth knowing:
 
 - **Cafés open on Sunday mornings**, but many shops stay shut, so runners usually buy gels and breakfast supplies on Saturday.
 - **Cards and contactless payment** are accepted almost everywhere, including bars. Tipping is small and optional: rounding up is normal.
-- **Lunch starts late.** A post-race meal in Spain begins around 2pm, so restaurants fill up from then onward rather than at noon.
+- **Lunch starts late.** Restaurants tend to fill up later in the afternoon rather than at noon.
 - **Don't step into the road** to hand runners things. Supporters stay behind the barriers and leave the course to the official aid stations.
 
 ## After the Finish Line

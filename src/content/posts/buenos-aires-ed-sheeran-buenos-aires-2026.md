@@ -48,7 +48,7 @@ draft: false
 ---
 ## One man, one loop pedal, one old palace
 
-The date is Tuesday, December 1, 2026. Ed Sheeran brings a stadium show to Estadio Huracán in Buenos Aires, and FINNEAS opens as the guest act. That is everything known about the night, and it's enough to plan around.
+The date is Tuesday, December 1, 2026. Ed Sheeran brings a stadium show to Estadio Huracán in Buenos Aires, and FINNEAS opens as the guest act. That's the core lineup for the night.
 
 If you have never seen Sheeran live, the format is the surprise. For most of his career he has played stadiums more or less alone, building songs layer by layer on a loop pedal: a guitar slap for the beat, a hummed harmony, then the chorus over the top. A stadium crowd waiting on one man to stamp a pedal is a strange and very good kind of tension.
 

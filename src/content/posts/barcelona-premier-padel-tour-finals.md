@@ -41,10 +41,9 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
 ---
-
 ## Eight pairs, one glass court
 
-The season ends on a hill above the city. Every December, the Premier Padel Tour closes with a Finals event, and in 2026 it runs from Thursday, December 10 to Sunday, December 13. The field is small: only the top eight pairs in the world ranking qualify.
+The season's finale takes place on a hill above the city. Every December, the Premier Padel Tour closes with a Finals event, and in 2026 it runs from Thursday, December 10 to Sunday, December 13. The field is small: only the top eight pairs in the world ranking qualify.
 
 That makes this a different week from a regular tour stop. No early rounds against qualifiers, no outside courts. Every match on the schedule is between pairs who have spent the year near the top of the ranking, and every one of them is played in the same arena.
 

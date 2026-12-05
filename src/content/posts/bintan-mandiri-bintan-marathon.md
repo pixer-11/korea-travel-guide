@@ -71,6 +71,6 @@ How things work on the ground:
 - **Money:** Indonesian rupiah is the currency. Resorts and larger outlets take cards, and small food stalls are mostly cash.
 - **Greetings:** "terima kasih" (thank you) is warmly received by marshals and volunteers.
 - **Dress:** beachwear stays at the resort. Covering up is the norm in villages and in Tanjung Pinang.
-- **After the finish:** groups usually head to the beach or the hotel pool. Seafood dinners in Lagoi are the usual post-race meal.
+- **After the finish:** groups usually head to the beach or the hotel pool. Seafood dinners in Lagoi are a popular way to celebrate afterward.
 
 Ferry seats on race weekends typically fill with runners in matching club shirts, so the return crossing doubles as an informal finish-line debrief.

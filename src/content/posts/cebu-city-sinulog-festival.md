@@ -58,7 +58,7 @@ The festival has two calendars running side by side, one religious and one civic
 - **Novena masses** fill the basilica's open-air pilgrim centre every day in the run-up to the feast.
 - **The Walk with Jesus**, a pre-dawn foot procession through downtown streets, traditionally opens the main weekend.
 - **The fluvial procession** carries the image by boat across the Mactan Channel on the Saturday before the feast.
-- **The grand parade and ritual showcase** traditionally fall on the third Sunday of January, which is January 17 in 2027.
+- **The grand parade and ritual showcase** traditionally fall on the festival's final Sunday.
 
 The Sunday is the longest day by far. Contingents dance the parade route for hours before the judged ritual showcase.
 

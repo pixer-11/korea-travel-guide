@@ -68,7 +68,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A Colonnade on the Boulevard
 
 North Terrace is Adelaide's cultural spine. Along one stretch of plane trees you pass the State Library, the South Australian Museum and the sandstone of the University of Adelaide. The Art Gallery of South Australia is the classical façade with the columned portico at number 490. It's hard to miss: steps rise from the footpath, and banners for the current exhibition hang between the pillars.
@@ -98,7 +97,7 @@ Special exhibitions are often ticketed, but general entry to the collection is f
 
 ## Getting to 490 North Terrace
 
-The gallery is in the city's northeast corner, so you can easily walk there from most CBD hotels.
+The gallery is in the city centre, so you can easily walk there from most CBD hotels.
 
 - **On foot from Rundle Mall:** walk north up Pulteney Street or along the arcades to North Terrace, about ten minutes.
 - **By tram:** the North Terrace tram line runs along the boulevard in front of the gallery, and city tram travel is free.

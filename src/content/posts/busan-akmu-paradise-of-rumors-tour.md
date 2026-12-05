@@ -44,7 +44,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 Two nights, one city, and a sibling duo who built a career on songs that sound like a private joke between a brother and sister. AKMU brings the Paradise of Rumors tour to BEXCO in Busan on December 19 and 20, 2026. For many fans outside the capital, this is the closest the tour comes to home.
 
 ## Two siblings, one stage
@@ -98,7 +97,7 @@ Two beaches are within easy reach:
 - **Haeundae Beach**, a few stops east on Line 2, with the Haeundae Market alley for fish cakes and hotteok
 - **Gwangalli Beach**, across the river, where the Gwangan Bridge is lit at night and the waterfront is lined with bars and cafés
 
-For a post-show meal, Busan's signature *dwaeji gukbap* (pork and rice soup) is the classic choice. It is served in a stone bowl with chives, salted shrimp and kimchi on the side. Many gukbap shops around Seomyeon and Haeundae keep late hours, which makes them a natural finish to a concert night.
+For a post-show meal, Busan's signature *dwaeji gukbap* (pork and rice soup) is the classic choice. Many gukbap shops around Seomyeon and Haeundae keep late hours, which makes them a natural finish to a concert night.
 
 ## Where fans stay for a two-night run
 

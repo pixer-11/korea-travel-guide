@@ -115,7 +115,7 @@ Look for Coptic crosses cut into the older reliefs, and for chiselled-out faces.
 
 ## Timing the boat and the crowds
 
-The temple currently opens 6am–5pm every day this week. Hours can change with the season, so check the official Egyptian antiquities site before you go. Mornings tend to be quietest, before the tour groups arrive. Late-morning arrivals tend to land at the same time as the tour groups.
+The temple currently opens 6am–5pm every day this week. Hours can change with the season, so check the official Egyptian antiquities site before you go. Mornings tend to be quietest, before the tour groups arrive. Late-morning arrivals tend to coincide with the tour groups.
 
 Early starts suit Aswan because the stone courts hold the heat from midday. Give the island 1.5–2 hours. The crossing takes only a few minutes, but a taxi from central Aswan to Shellal adds more time. The evening sound and light show is a separate ticketed event outside these daytime hours, so book it on its own.
 

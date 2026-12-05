@@ -65,7 +65,7 @@ The building mixes styles, and that is the reason to come. Inside, the Mughal sy
 - **The central courtyard**, lined with pillared halls on all four sides
 - **Serpentine brackets** holding up flat stone ceilings, a feature of Hindu temple and palace work
 - **Jharokha balconies** where the women could watch the courtyard without being seen
-- **River-facing rooms** on the east side, with views over the Yamuna toward the Taj Mahal, about 2.5 km downstream
+- **River-facing rooms** on the east side, with views over the Yamuna toward the Taj Mahal
 
 Walk the east terraces to see how this sandstone palace sits beside Shah Jahan's white marble pavilions. The Khas Mahal and the Musamman Burj are a short walk away. Seeing the two generations together makes the shift in taste obvious.
 

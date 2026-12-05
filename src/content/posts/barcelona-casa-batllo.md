@@ -108,7 +108,7 @@ Locals nicknamed it Casa dels Ossos, the House of Bones, and once you're standin
 
 ## Getting there
 
-Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample (Barcelona's grid-planned 19th-century expansion district. The closest stop is Passeig de Gràcia station, served by metro lines L2, L3, and L4, just a couple of minutes' walk from the entrance. It's also an easy 10–15 minute stroll from Plaça Catalunya if you're coming from the Old Town, and the same boulevard leads you north toward Gaudí's other Eixample showpiece, Casa Milà (La Pedrera), about a seven-minute walk away) worth pairing the two in a single Modernisme-focused afternoon.
+Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample (Barcelona's grid-planned 19th-century expansion district). The closest stop is Passeig de Gràcia station, served by metro lines L2, L3, and L4, just a couple of minutes' walk from the entrance. It's also an easy 10–15 minute stroll from Plaça Catalunya if you're coming from the Old Town, and the same boulevard leads you north toward Gaudí's other Eixample showpiece, Casa Milà (La Pedrera), about a seven-minute walk away—worth pairing the two in a single Modernisme-focused afternoon.
 
 ## What to see inside
 

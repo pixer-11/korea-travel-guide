@@ -36,7 +36,7 @@ That pedigree alone would draw crowds, but the setting is what makes the visit f
 
 ## Why NISABA matters
 
-For years, Mehrotra was the name behind Indian Accent's globally-inflected Indian tasting menus, the kind of cooking that put the restaurant on international "best of" lists. NISABA, opened January 17, 2026, is his own project, run under MMCA, and it takes a deliberately different angle: instead of fine-dining abstraction, the food looks back toward the everyday, home kitchens, small-town bylanes, roadside stalls, and dhabas.
+For years, Mehrotra was the name behind Indian Accent's globally-inflected Indian tasting menus, the kind of cooking that put the restaurant on international "best of" lists. NISABA is his own project, run under MMCA, and it takes a deliberately different angle: instead of fine-dining abstraction, the food looks back toward the everyday, home kitchens, small-town bylanes, roadside stalls, and dhabas.
 
 The name itself nods to grain, and the menu is built around reworking the humble, grain-based dishes that Indians actually grow up eating, elevated in technique and presentation but rooted in something recognisably familiar.
 

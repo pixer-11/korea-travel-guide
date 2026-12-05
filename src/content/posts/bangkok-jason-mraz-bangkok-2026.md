@@ -72,7 +72,7 @@ Habits that save time at Bangkok shows:
 - **A topped-up Rabbit card** helps. The post-concert queue at the Bang Na ticket machines is often the slowest part of the night.
 - **ID matters** for named tickets. Staff may ask to see it at entry.
 - **QR payment is common.** Most Thai vendors take PromptPay, and many visitors' banking apps can scan it. Some stalls still take only baht.
-- **Eating beforehand is easier.** Bang Na has shopping malls near the BTS line, and a meal there beats the venue concession queue.
+- **Eating beforehand is easier.** Bang Na has shopping malls near the BTS line, and a meal there beats queuing at the venue concessions.
 
 Singing along is normal, often in loud, confident English. Phones go up for the big choruses. Being polite matters more than claiming space: a quiet "khor thot" (excuse me) gets you through a crowd.
 

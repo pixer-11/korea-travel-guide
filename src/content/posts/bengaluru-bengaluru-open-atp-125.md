@@ -39,12 +39,11 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## Six days of Challenger tennis in January
 
 The 2027 edition runs from January 5 to 10. That puts it in the first full week of the tennis season, while the tour's top tier plays warm-ups for the Australian Open. At Challenger 125 level, the second-highest rung of the men's professional ladder, the draw mixes ranked players chasing points with Indian hopefuls on home courts.
 
-Indian players have won here before. Sumit Nagal took the singles title in 2017, and Indian doubles pairs regularly go deep in the draw. Early-week days usually mean several courts running at once. The finals weekend narrows everything down to the centre court.
+Indian players have won here before, and Indian doubles pairs regularly go deep in the draw. Early-week days usually mean several courts running at once. The finals weekend narrows everything down to the centre court.
 
 ## KSLTA Stadium, Cubbon Park
 

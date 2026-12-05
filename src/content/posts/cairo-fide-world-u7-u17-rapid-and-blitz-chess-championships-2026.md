@@ -43,7 +43,6 @@ heroImage:
     bottom: 30
 eventVerifiedOn: '2026-12-02'
 ---
-
 ## A week framed by two travel days
 
 The calendar opens and closes with suitcases. The 2026 FIDE World U7-U17 Rapid and Blitz Chess Championships runs in Cairo from December 8 to December 15, 2026. Those two dates mark arrivals and departures, so the rounds themselves fall in the days between.
@@ -78,7 +77,7 @@ The etiquette at a FIDE youth event is strict, and it is the same in Cairo as an
 - **Handshakes bookend every game.** Children are expected to shake hands before the first move and after the result, whatever happened.
 - **Coaches debrief away from the hall.** Post-mortems happen in corridors and hotel rooms, never beside a board that is still in play.
 
-Outside the venue, the courtesies are Cairo's own. A *salam alaykum* on arrival and a *shukran* (thank you) go a long way. Small tips, known as *baksheesh*, are customary for porters, drivers and anyone who helps with bags. Visitors usually carry some Egyptian pounds in cash for kiosks, cafés and tips. Uber and Careem both operate in the city.
+Outside the venue, the courtesies are Cairo's own. A friendly hello on arrival and a *shukran* (thank you) go a long way. Small tips, known as *baksheesh*, are customary for porters, drivers and anyone who helps with bags. Visitors usually carry some Egyptian pounds in cash for kiosks, cafés and tips. Uber and Careem both operate in the city.
 
 ## Cairo in mid-December
 

@@ -42,7 +42,7 @@ draft: false
 ---
 ## Three days at La Rural
 
-arteBA 2026 was set for October 30 to November 1, 2026. It is Argentina's leading contemporary art fair, and each edition fills La Rural, the exhibition grounds of the Sociedad Rural Argentina in Palermo, with gallery booths and the works collectors pick out each year.
+arteBA 2026 is set to run for three days in Buenos Aires. It is Argentina's leading contemporary art fair, and each edition fills La Rural, the exhibition grounds of the Sociedad Rural Argentina in Palermo, with gallery booths and the works collectors pick out each year.
 
 The fair dates from 1991, and Fundación arteBA, a non-profit, has organised it ever since. Over the decades it has grown into the main meeting point for the Argentine art market. Booths come from established Buenos Aires galleries, from younger spaces and from galleries elsewhere in Latin America.
 

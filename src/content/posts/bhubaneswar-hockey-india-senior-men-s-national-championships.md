@@ -41,7 +41,7 @@ draft: false
 ---
 ## Twelve days of state-against-state hockey
 
-This is the domestic title, and the rivalries are deep ones. The 16th Hockey India Senior Men's National Championships was set for November 10 to 21, 2026, in Bhubaneswar. The teams are Hockey India's member units, mostly state associations, so the matchups are Punjab against Haryana or Odisha against Karnataka rather than club sides.
+This is the domestic title, and the rivalries are deep ones. The 16th Hockey India Senior Men's National Championships was scheduled for November 2026, in Bhubaneswar. The teams are Hockey India's member units, mostly state associations, so the matchups are Punjab against Haryana or Odisha against Karnataka rather than club sides.
 
 Indian internationals usually turn out for their home states, which makes this a rare chance to see national-team players spread across a dozen jerseys. Recent editions have used a pool stage followed by knockout rounds. Match days stack several games back to back, and the fixtures tighten toward the final on the last day.
 

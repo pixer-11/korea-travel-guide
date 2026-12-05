@@ -41,12 +41,11 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## Five nights on the Thonburi bank
 
 The river is the stage. ICONSIAM sits on the west bank of the Chao Phraya in Khlong San, facing the old Bangkok side across the water. Each year it turns its riverfront into the setting for Thailand's best-known New Year party.
 
-The 2027 edition runs from 27 to 31 December 2026. The five nights mix concerts, drone shows and Thai cultural performances. Everything leads up to New Year's Eve, when a fireworks display stretches 1,400 metres along the river and the crowd counts down into 2027.
+The 2026 edition runs from 27 to 31 December 2026. The five nights mix concerts, drone shows and Thai cultural performances. Everything leads up to New Year's Eve, when a fireworks display stretches 1,400 metres along the river and the crowd counts down into 2027.
 
 The event carries the "Amazing Thailand" name, the national tourism brand of the Tourism Authority of Thailand. Expect it to be staged for Thai families and foreign visitors alike, with plenty of national pride on show.
 

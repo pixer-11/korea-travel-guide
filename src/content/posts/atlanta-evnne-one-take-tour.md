@@ -42,7 +42,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## The ONE TAKE stop in Atlanta
 
 It's a Friday night in late January. The Atlanta date of EVNNE's ONE TAKE tour falls on January 29, 2027. That puts it at the end of a month in which the group works its way through several US cities.
@@ -95,7 +94,7 @@ A K-pop show runs on unwritten rules, and newcomers pick them up quickly. Here's
 
 **Fan chants.** Members' names and set call-and-response lines are shouted during specific songs. Fans learn them from guide videos the group's label posts. If you don't know them, cheering along at the chorus is fine.
 
-**Freebies and trading.** Fan clubs often hand out free photocards, stickers or printed slogans outside the venue. Trading photocards in the queue is normal and friendly. Payment at the merch stand is usually by card.
+**Freebies and trading.** Fan clubs often hand out free photocards, stickers or printed slogans outside the venue. Trading photocards in the queue is normal and friendly.
 
 **Phones.** Filming rules depend on the tour and the venue, and staff announce them. Phones held high block the view behind them, and regular concertgoers will tell you so.
 

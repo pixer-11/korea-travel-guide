@@ -44,7 +44,7 @@ draft: false
 ---
 ## A stadium show on a school night
 
-Tuesday is an unusual night for a stadium concert. Robbie Williams was set to bring his BRITPOP World Tour to Eden Park on Tuesday, November 24, 2026. The booking gave New Zealand's biggest stadium a pop show for one evening instead of a rugby test.
+Tuesday is an unusual night for a stadium concert. Robbie Williams brought his BRITPOP World Tour to Eden Park on Tuesday, November 24, 2026. The booking gave New Zealand's biggest stadium a pop show for one evening instead of a rugby test.
 
 A weekday date shapes the whole night at a stadium like this. Plenty of people usually come straight from work, and trains tend to be packed both ways. On big event nights the suburban streets around the ground carry more foot traffic than they see at any other time of year.
 

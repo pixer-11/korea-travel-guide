@@ -52,7 +52,7 @@ The date sat just before the UAE National Day holiday on 2 December. Many visito
 
 ## Inside Coca-Cola Arena
 
-The venue opened in 2019 and is Dubai's largest indoor, air-conditioned arena, holding up to roughly 17,000 people. For a concert, the floor in front of the stage is usually standing or seated depending on the show's layout. Tiered seating rises around it on the other three sides.
+Coca-Cola Arena is Dubai's largest indoor, air-conditioned arena, holding up to roughly 17,000 people. For a concert, the floor in front of the stage is usually standing or seated depending on the show's layout. Tiered seating rises around it on the other three sides.
 
 Late November is mild by Dubai standards. Inside, though, the air conditioning is strong, and regulars usually bring a light layer for the upper tiers.
 
