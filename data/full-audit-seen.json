@@ -2556,20 +2556,10 @@
   }
  },
  "da-nang-my-son": {
-  "bodyHash": "d98e90895f60",
+  "bodyHash": "a4413553c8cb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
-  "result": {
-   "slug": "da-nang-my-son",
-   "category": "attraction",
-   "region": "Da Nang",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Pay entrance fees in Vietnamese dong cash; card acceptance at rural ticket counters is unreliable"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "penang-kek-lok-si-temple": {
   "bodyHash": "14fa065a043b",
@@ -2875,24 +2865,10 @@
   "result": null
  },
  "bohol-national-museum-of-the-philippines-bohol": {
-  "bodyHash": "c803417fd3e4",
+  "bodyHash": "ab940e1be951",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
-  "result": {
-   "slug": "bohol-national-museum-of-the-philippines-bohol",
-   "category": "attraction",
-   "region": "Bohol",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Pay at the entrance"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "Most visitors treat the museum as a half-day-morning anchor before continuing inland toward the Chocolate Hills or Loboc River in the afternoon."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "antalya-antalya-toy-museum": {
   "bodyHash": "ab418f5a214d",
@@ -4005,9 +3981,9 @@
   "result": null
  },
  "dubai-nancy-ajram-live-in-dubai": {
-  "bodyHash": "5cecf0abb56c",
+  "bodyHash": "9e2714254e5a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
+  "at": "2026-12-05T18:39:53.002Z",
   "result": {
    "slug": "dubai-nancy-ajram-live-in-dubai",
    "category": "event",
@@ -4015,11 +3991,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Her concert was held at Coca-Cola Arena, the emirate's main indoor venue for arena-scale concerts."
-    },
-    {
-     "type": "other-glaring",
-     "quote": "The date was billed as a seated-and-standing arena show rather than a festival"
+     "quote": "Her concert was held at Coca-Cola Arena, the emirate's main indoor arena."
     }
    ]
   }
@@ -4724,9 +4696,9 @@
   }
  },
  "chicago-garfield-park-conservatory": {
-  "bodyHash": "77a980663090",
+  "bodyHash": "55e934afb3e3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
+  "at": "2026-12-05T18:39:53.002Z",
   "result": {
    "slug": "chicago-garfield-park-conservatory",
    "category": "attraction",
@@ -4734,7 +4706,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "The surrounding Garfield Park itself spans 184 acres to wander through, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool, worth a look if the weather's decent and you want to extend the visit."
+     "quote": "The surrounding Garfield Park itself spans 184 acres, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool to wander through"
     }
    ]
   }
@@ -4843,20 +4815,10 @@
   }
  },
  "chiba-aobanomori-park": {
-  "bodyHash": "cefddf18b259",
+  "bodyHash": "a995882e1725",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
-  "result": {
-   "slug": "chiba-aobanomori-park",
-   "category": "attraction",
-   "region": "Chiba",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "weekends from 9am to 6pm are when the park fills up"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "monza-giardini-della-villa-reale": {
   "bodyHash": "53959938fc52",
@@ -6089,20 +6051,10 @@
   "result": null
  },
  "bengaluru-lalbagh-botanical-garden": {
-  "bodyHash": "bb5c4fad0dbd",
+  "bodyHash": "01e4e0ac1df2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
-  "result": {
-   "slug": "bengaluru-lalbagh-botanical-garden",
-   "category": "attraction",
-   "region": "Bengaluru",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The mistake first-time visitors make is treating this as a quick 20-minute photo stop."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "bengaluru-bengaluru-fort": {
   "bodyHash": "ee86a58ffb90",
@@ -7160,9 +7112,9 @@
   }
  },
  "phnom-penh-bon-om-touk-cambodian-water-festival": {
-  "bodyHash": "fd2abe8c8209",
+  "bodyHash": "26ff3ac2b74b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:30:59.122Z",
+  "at": "2026-12-05T18:39:53.102Z",
   "result": null
  },
  "taipei-nobuo": {
@@ -8698,20 +8650,10 @@
   "result": null
  },
  "dempsey-hill-singapore-botanic-gardens": {
-  "bodyHash": "0aeeb2efd2b4",
+  "bodyHash": "0a40cf15bb06",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "dempsey-hill-singapore-botanic-gardens",
-   "category": "attraction",
-   "region": "Dempsey Hill",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "payable by card or via the SingPass-linked booking system in recent years"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "alanya-damlatas-cave": {
   "bodyHash": "fe1a23f30e2f",
@@ -9180,9 +9122,9 @@
   }
  },
  "el-nido-taraw-cliff": {
-  "bodyHash": "478b2c7307aa",
+  "bodyHash": "33aa879241db",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
+  "at": "2026-12-05T18:39:53.002Z",
   "result": {
    "slug": "el-nido-taraw-cliff",
    "category": "attraction",
@@ -9190,7 +9132,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Weekend evenings are when this area sees the most foot traffic"
+     "quote": "Weekend mornings are when this area sees the most foot traffic"
     }
    ]
   }
@@ -9264,9 +9206,9 @@
   }
  },
  "berlin-mustafa-s-gemuse-kebap": {
-  "bodyHash": "ea7d6e62dfe9",
+  "bodyHash": "0fa1dc7dde77",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:39.082Z",
+  "at": "2026-12-05T18:39:50.565Z",
   "result": {
    "slug": "berlin-mustafa-s-gemuse-kebap",
    "category": "restaurant",
@@ -9274,7 +9216,7 @@
    "prose": [
     {
      "type": "invented-specifics",
-     "quote": "Thursday and Sunday hours are posted at the kiosk itself, so check before you plan around them."
+     "quote": "Thursday and Sunday hours vary, so check before you plan around them."
     }
    ]
   }
@@ -9478,17 +9420,17 @@
   "result": null
  },
  "dresden-kunsthofpassage-dresden": {
-  "bodyHash": "8cad8e140b7d",
+  "bodyHash": "31e0d9c46c8f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:39.082Z",
+  "at": "2026-12-05T18:39:50.565Z",
   "result": {
    "slug": "dresden-kunsthofpassage-dresden",
    "category": "hidden-gem",
    "region": "Dresden",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "The complex opened in stages around the turn of the millennium."
+     "type": "other-glaring",
+     "quote": "Turn up at the 8am opening and the courtyards are still mostly yours."
     }
    ]
   }
@@ -9562,9 +9504,9 @@
   "result": null
  },
  "berlin-bless-restaurant": {
-  "bodyHash": "c964a8ab8e8e",
+  "bodyHash": "80f5a0d82778",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:39.082Z",
+  "at": "2026-12-05T18:39:50.565Z",
   "result": {
    "slug": "berlin-bless-restaurant",
    "category": "restaurant",
@@ -9572,7 +9514,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "still (*still*)"
+     "quote": "so look for them on the way in rather than after dinner"
     }
    ]
   }
@@ -10058,17 +10000,21 @@
   "result": null
  },
  "florence-florence-marathon": {
-  "bodyHash": "c13333c423e1",
+  "bodyHash": "c6ef1d0eeeec",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:50.460Z",
+  "at": "2026-12-05T18:39:50.565Z",
   "result": {
    "slug": "florence-florence-marathon",
    "category": "event",
    "region": "Florence",
    "prose": [
     {
-     "type": "foreign-fragment",
-     "quote": "\"Dai!\" or \"Vai!\""
+     "type": "other-glaring",
+     "quote": "Dai!"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "pay at the cassa (till) first and then hand over the receipt"
     }
    ]
   }
@@ -10140,9 +10086,9 @@
   "result": null
  },
  "hong-kong-joji-solaris-tour": {
-  "bodyHash": "0294dfca038b",
+  "bodyHash": "127e482efdfd",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:43:57.052Z",
+  "at": "2026-12-05T18:39:50.565Z",
   "result": null
  },
  "hanoi-standard-chartered-hanoi-marathon-heritage-race": {
@@ -10577,9 +10523,9 @@
   }
  },
  "tokyo-enhypen-world-tour-blood-saga": {
-  "bodyHash": "5f000283d61a",
+  "bodyHash": "73c7c0be2b44",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:31.561Z",
+  "at": "2026-12-05T18:39:51.625Z",
   "result": {
    "slug": "tokyo-enhypen-world-tour-blood-saga",
    "category": "event",
@@ -12363,20 +12309,10 @@
   "result": null
  },
  "cotai-wynn-palace": {
-  "bodyHash": "fa380063859d",
+  "bodyHash": "f53107345e89",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:40:14.021Z",
-  "result": {
-   "slug": "cotai-wynn-palace",
-   "category": "trendy",
-   "region": "Cotai",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Hong Kong dollars are used at the tables"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:45.569Z",
+  "result": null
  },
  "belfast-ulster-museum": {
   "bodyHash": "0a113ac373d5",
@@ -12517,17 +12453,17 @@
   "result": null
  },
  "belfast-peace-wall-belfast": {
-  "bodyHash": "5fb6f839fefc",
+  "bodyHash": "1b8f0af9e89a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.797Z",
+  "at": "2026-12-05T18:39:45.569Z",
   "result": {
    "slug": "belfast-peace-wall-belfast",
    "category": "attraction",
    "region": "Belfast",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "Several gates in the interface network still close at night."
+     "type": "invented-specifics",
+     "quote": "quietest from 7am to 9am and from 6pm to 7pm, and busiest from 12pm to 1pm"
     }
    ]
   }
@@ -12745,9 +12681,9 @@
   "result": null
  },
  "dubai-emirates-dubai-7s-rugby-sevens": {
-  "bodyHash": "8a3cfcadf2ec",
+  "bodyHash": "71b1a127d11d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.797Z",
+  "at": "2026-12-05T18:39:46.731Z",
   "result": null
  },
  "frankfurt-nct-127-wayv-tour": {
@@ -12757,9 +12693,9 @@
   "result": null
  },
  "bukhara-bukhara-night-race": {
-  "bodyHash": "e2c00c64d7d1",
+  "bodyHash": "e09003d4d2f2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:55.981Z",
+  "at": "2026-12-05T18:39:48.380Z",
   "result": null
  },
  "cuttack-odisha-masters-super-100": {
@@ -12897,20 +12833,10 @@
   "result": null
  },
  "bangkok-bangkok-marathon": {
-  "bodyHash": "ffffebbcb4e5",
+  "bodyHash": "a2d0eb177b4e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:40:15.548Z",
-  "result": {
-   "slug": "bangkok-bangkok-marathon",
-   "category": "event",
-   "region": "Bangkok",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The Bangkok Marathon 2026 was set for November 8, 2026"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:46.731Z",
+  "result": null
  },
  "kuala-lumpur-jeong-eunji-solo-concert-asia-tour": {
   "bodyHash": "9dd4ada593bc",
@@ -13093,9 +13019,9 @@
   "result": null
  },
  "manila-aia-rock-n-roll-manila-marathon": {
-  "bodyHash": "2110a8a734c2",
+  "bodyHash": "5c5d1b8f0fbd",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:07.395Z",
+  "at": "2026-12-05T18:39:48.044Z",
   "result": null
  },
  "mexico-city-formula-1-mexico-city-grand-prix": {
@@ -14326,17 +14252,17 @@
   "result": null
  },
  "bengaluru-guns-n-roses-india-tour": {
-  "bodyHash": "545fda71c053",
+  "bodyHash": "0ed09c69986e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.829Z",
+  "at": "2026-12-05T18:39:48.380Z",
   "result": {
    "slug": "bengaluru-guns-n-roses-india-tour",
    "category": "event",
    "region": "Bengaluru",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "Recent tours have routinely run close to three hours."
+     "type": "other-glaring",
+     "quote": "The date carried its own joke."
     }
    ]
   }
@@ -14606,9 +14532,9 @@
   }
  },
  "kuala-lumpur-evanescence-live-in-kuala-lumpur-2026": {
-  "bodyHash": "1b92987d05de",
+  "bodyHash": "46bc7e017a1b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:33.822Z",
+  "at": "2026-12-05T18:39:50.475Z",
   "result": null
  },
  "melbourne-melbourne-cup": {
@@ -14618,9 +14544,9 @@
   "result": null
  },
  "kaohsiung-bts-world-tour-arirang-in-kaohsiung": {
-  "bodyHash": "76a850e3108a",
+  "bodyHash": "d4a151f777b5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:33.872Z",
+  "at": "2026-12-05T18:39:49.516Z",
   "result": {
    "slug": "kaohsiung-bts-world-tour-arirang-in-kaohsiung",
    "category": "event",
@@ -14628,11 +14554,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "BTS bring the 'ARIRANG' world tour to Kaohsiung for three shows."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "The dates are November 19, 21 and 22, 2026, with November 20 left free."
+     "quote": "The ticket machines at R17 tend to jam after an encore."
     }
    ]
   }
@@ -14760,24 +14682,10 @@
   }
  },
  "pushkar-pushkar-camel-fair": {
-  "bodyHash": "cf1560635478",
+  "bodyHash": "a76ab3087727",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:37.267Z",
-  "result": {
-   "slug": "pushkar-pushkar-camel-fair",
-   "category": "event",
-   "region": "Pushkar",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The 2026 fair runs November 17-24"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Ajmer Junction, about 15 km away"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:50.564Z",
+  "result": null
  },
  "munich-dianatempel": {
   "bodyHash": "6e18d099d968",
@@ -14886,9 +14794,9 @@
   }
  },
  "taipei-ultra-taiwan-2026": {
-  "bodyHash": "1f358fbca896",
+  "bodyHash": "890cfe752ab8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:38.966Z",
+  "at": "2026-12-05T18:39:52.014Z",
   "result": {
    "slug": "taipei-ultra-taiwan-2026",
    "category": "event",
@@ -14896,11 +14804,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Linjiang Street Night Market is in Da'an, so it is too far for a quick bite."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "ULTRA Taiwan 2026 is the sixth edition of the event"
+     "quote": "ULTRA Taiwan 2026 was billed as the sixth edition of the event, on a single day."
     }
    ]
   }
@@ -15322,20 +15226,10 @@
   }
  },
  "turin-torino-city-marathon": {
-  "bodyHash": "aa01f9d1c342",
+  "bodyHash": "57f2ce49b6ab",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:51.566Z",
-  "result": {
-   "slug": "turin-torino-city-marathon",
-   "category": "event",
-   "region": "Turin",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "has served it since 1763"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:50.564Z",
+  "result": null
  },
  "dresden-pulverturm": {
   "bodyHash": "6bb2501e3341",
@@ -15356,9 +15250,9 @@
   "result": null
  },
  "hong-kong-simple-plan-bigger-than-you-think-tour": {
-  "bodyHash": "bcffb4ca2100",
+  "bodyHash": "93135b54217b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T22:00:09.820Z",
+  "at": "2026-12-05T18:39:50.565Z",
   "result": null
  },
  "konya-mevlana-festival-whirling-dervishes-festival": {
@@ -15426,20 +15320,10 @@
   "result": null
  },
  "valencia-motogp-valencia-motul-grand-prix-of-the-valencian-community": {
-  "bodyHash": "037f371b6931",
+  "bodyHash": "d425c19f93fa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T22:00:14.773Z",
-  "result": {
-   "slug": "valencia-motogp-valencia-motul-grand-prix-of-the-valencian-community",
-   "category": "event",
-   "region": "Valencia",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is how to make it easier"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "central-lan-kwai-fong": {
   "bodyHash": "de9416272758",
@@ -15957,15 +15841,10 @@
   }
  },
  "jakarta-joyland-festival": {
-  "bodyHash": "2d8c56b96237",
+  "bodyHash": "6bb2fdcc1d1d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:54:57.280Z",
-  "result": {
-   "slug": "jakarta-joyland-festival",
-   "category": "event",
-   "region": "Jakarta",
-   "image": "NO HERO"
-  }
+  "at": "2026-12-05T18:39:24.627Z",
+  "result": null
  },
  "jakarta-synchronize-festival": {
   "bodyHash": "b28b6aba850e",
@@ -16127,9 +16006,9 @@
   "result": null
  },
  "new-delhi-new-delhi-marathon": {
-  "bodyHash": "fc95e2ee3837",
+  "bodyHash": "f66dbeaf9166",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:54:59.635Z",
+  "at": "2026-12-05T18:39:43.618Z",
   "result": {
    "slug": "new-delhi-new-delhi-marathon",
    "category": "event",
@@ -16382,9 +16261,9 @@
   "result": null
  },
  "bangkok-amazing-thailand-marathon-bangkok": {
-  "bodyHash": "a9b97ebcb630",
+  "bodyHash": "f101d5fe88f5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:03.459Z",
+  "at": "2026-12-05T18:39:43.618Z",
   "result": null
  },
  "abu-dhabi-offlimits-music-festival-shakira-jonas-brothers": {
@@ -16923,9 +16802,9 @@
   }
  },
  "istanbul-pubg-mobile-global-championship-2026": {
-  "bodyHash": "8309fa5058a9",
+  "bodyHash": "d90bead715ae",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:13.910Z",
+  "at": "2026-12-05T18:39:44.040Z",
   "result": {
    "slug": "istanbul-pubg-mobile-global-championship-2026",
    "category": "event",
@@ -16955,20 +16834,10 @@
   }
  },
  "kaohsiung-bigbang-20th-anniversary-world-tour": {
-  "bodyHash": "12d3d6b1c252",
+  "bodyHash": "9957eda3bed1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:11.215Z",
-  "result": {
-   "slug": "kaohsiung-bigbang-20th-anniversary-world-tour",
-   "category": "event",
-   "region": "Kaohsiung",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "November 19, 21 and 22, 2026"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:44.040Z",
+  "result": null
  },
  "jakarta-kanye-west-jakarta": {
   "bodyHash": "315fdb40cfa4",
@@ -16987,10 +16856,20 @@
   }
  },
  "istanbul-ittf-world-youth-championships-table-tennis": {
-  "bodyHash": "bb5739cc72ea",
+  "bodyHash": "3847dfce1863",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:15.137Z",
-  "result": null
+  "at": "2026-12-05T18:39:45.413Z",
+  "result": {
+   "slug": "istanbul-ittf-world-youth-championships-table-tennis",
+   "category": "event",
+   "region": "Istanbul",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "The 2026 World Table Tennis Youth Championships were scheduled to run in Istanbul from November 21 to 28, 2026."
+    }
+   ]
+  }
  },
  "kuala-lumpur-boynextdoor-knock-on-vol-2": {
   "bodyHash": "cf13fe2ad782",
@@ -17358,18 +17237,17 @@
   "result": null
  },
  "quezon-city-aq-prime-international-open-chess-championship": {
-  "bodyHash": "8cddb05e1f84",
+  "bodyHash": "d91c31122b1c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:21.800Z",
+  "at": "2026-12-05T18:39:46.607Z",
   "result": {
    "slug": "quezon-city-aq-prime-international-open-chess-championship",
    "category": "event",
    "region": "Manila",
-   "image": "NO HERO",
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "a quiet \"po\" adds politeness when speaking Tagalog to someone older"
+     "quote": "was set to hold from November 17 to 26, 2026"
     }
    ]
   }
@@ -17999,9 +17877,9 @@
   }
  },
  "phnom-penh-photo-phnom-penh-festival": {
-  "bodyHash": "2d0321056309",
+  "bodyHash": "def63c23b4e4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:34.971Z",
+  "at": "2026-12-05T18:39:49.417Z",
   "result": {
    "slug": "phnom-penh-photo-phnom-penh-festival",
    "category": "event",
@@ -18009,7 +17887,7 @@
    "prose": [
     {
      "type": "template-chatter",
-     "quote": "Here is how people get around and pay:"
+     "quote": "Here is how people get around and pay"
     }
    ]
   }
@@ -18639,20 +18517,10 @@
   }
  },
  "auckland-maungawhau-mount-eden": {
-  "bodyHash": "383ff5835ca0",
+  "bodyHash": "aedd5d22c6b9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:36.201Z",
-  "result": {
-   "slug": "auckland-maungawhau-mount-eden",
-   "category": "attraction",
-   "region": "Auckland",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Hours here run by the clock, and the clock changes."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:23.173Z",
+  "result": null
  },
  "montreal-jean-talon-market": {
   "bodyHash": "1f99e6b64f05",
@@ -19441,9 +19309,9 @@
   "result": null
  },
  "churchill-cape-merry": {
-  "bodyHash": "e211b5339011",
+  "bodyHash": "07dc8e3ce860",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:36.201Z",
+  "at": "2026-12-05T18:39:23.173Z",
   "result": {
    "slug": "churchill-cape-merry",
    "category": "attraction",
@@ -19451,7 +19319,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Avoid on weekends:** 8am–9am, 12pm–1pm, 2pm–3pm and 7pm–8pm"
+     "quote": "Avoid on weekends:** 8am–9am and 12pm–1pm"
     }
    ]
   }
@@ -19549,10 +19417,20 @@
   "result": null
  },
  "batumi-fide-world-cadet-chess-championship-2026": {
-  "bodyHash": "90655cd1b676",
+  "bodyHash": "f6e81f9893d9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:49.951Z",
-  "result": null
+  "at": "2026-12-05T18:39:23.584Z",
+  "result": {
+   "slug": "batumi-fide-world-cadet-chess-championship-2026",
+   "category": "event",
+   "region": "Batumi",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "the 2026 edition was set for Batumi, Georgia"
+    }
+   ]
+  }
  },
  "abu-dhabi-bredx-festival-bryson-tiller-central-cee": {
   "bodyHash": "c839b9982166",
@@ -19561,9 +19439,9 @@
   "result": null
  },
  "bologna-davis-cup-finals-2026": {
-  "bodyHash": "902bf4efa7e6",
+  "bodyHash": "5edc8d9038f4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:50.818Z",
+  "at": "2026-12-05T18:39:23.584Z",
   "result": null
  },
  "buleleng-pemuteran-bay-festival": {
@@ -19579,9 +19457,9 @@
   "result": null
  },
  "denpasar-sanur-village-festival": {
-  "bodyHash": "44508f5d14c0",
+  "bodyHash": "8829f269874a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:18.194Z",
+  "at": "2026-12-05T18:39:23.585Z",
   "result": null
  },
  "dresden-dresden-striezelmarkt-dresden-christmas-market": {
@@ -19611,10 +19489,20 @@
   }
  },
  "barcelona-korea-spotlight-barcelona-2026": {
-  "bodyHash": "fc2e297e7cde",
+  "bodyHash": "0b311e1c1a4a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:51.806Z",
-  "result": null
+  "at": "2026-12-05T18:39:24.627Z",
+  "result": {
+   "slug": "barcelona-korea-spotlight-barcelona-2026",
+   "category": "event",
+   "region": "Barcelona",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Korea Spotlight was set to return to Barcelona"
+    }
+   ]
+  }
  },
  "bengaluru-infosys-foundation-india-international-challenge-badminton": {
   "bodyHash": "6680ecb668df",
@@ -19700,9 +19588,9 @@
   "result": null
  },
  "istanbul-carpenter-brut-istanbul": {
-  "bodyHash": "71d3d4c3d996",
+  "bodyHash": "12d0bd500fb4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:20.944Z",
+  "at": "2026-12-05T18:39:23.585Z",
   "result": {
    "slug": "istanbul-carpenter-brut-istanbul",
    "category": "event",
@@ -19710,7 +19598,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "The promoter handles the venue, door time and ticket sales for the Istanbul show."
+     "quote": "was set to play Istanbul on Saturday, November 28, 2026"
     }
    ]
   }
@@ -19728,20 +19616,10 @@
   "result": null
  },
  "istanbul-duman-istanbul": {
-  "bodyHash": "6bcec399ed09",
+  "bodyHash": "ded3965f702a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:21.413Z",
-  "result": {
-   "slug": "istanbul-duman-istanbul",
-   "category": "event",
-   "region": "Istanbul",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "the title track of the 2005 album"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:23.585Z",
+  "result": null
  },
  "ho-chi-minh-city-ippudo-le-thanh-ton": {
   "bodyHash": "33f157cb9c51",
@@ -19852,10 +19730,20 @@
   "result": null
  },
  "osaka-osaka-marathon": {
-  "bodyHash": "ccd78d86bc93",
+  "bodyHash": "5e6769d3db19",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:23.206Z",
-  "result": null
+  "at": "2026-12-05T18:39:23.585Z",
+  "result": {
+   "slug": "osaka-osaka-marathon",
+   "category": "event",
+   "region": "Osaka",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "The race first ran in 2011."
+    }
+   ]
+  }
  },
  "montreal-katseye-the-wildworld-tour-centre-bell": {
   "bodyHash": "e1b212f08930",
@@ -20688,9 +20576,9 @@
   "result": null
  },
  "byron-bay-bangalow-heritage-house-museum": {
-  "bodyHash": "bd0c62ca56f8",
+  "bodyHash": "9e8ee90e6f24",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.078Z",
+  "at": "2026-12-05T18:39:23.701Z",
   "result": {
    "slug": "byron-bay-bangalow-heritage-house-museum",
    "category": "attraction",
@@ -20698,7 +20586,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Byron Street's shopfront rows, built with deep verandahs, still define the town's main street."
+     "quote": "The old shopfront rows along Byron Street, built with deep verandahs, still define the town's main street today."
     }
    ]
   }
@@ -20881,26 +20769,16 @@
   }
  },
  "bangkok-bangkok-theatre-festival-2026": {
-  "bodyHash": "bd15b0212b0d",
+  "bodyHash": "288e551cac78",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:56.048Z",
+  "at": "2026-12-05T18:39:23.701Z",
   "result": null
  },
  "bangkok-vijit-chao-phraya-2026": {
-  "bodyHash": "aa6f9957b507",
+  "bodyHash": "53b9c258a5fd",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.078Z",
-  "result": {
-   "slug": "bangkok-vijit-chao-phraya-2026",
-   "category": "event",
-   "region": "Bangkok",
-   "prose": [
-    {
-     "type": "foreign-fragment",
-     "quote": "วิจิตรเจ้าพระยา"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:23.701Z",
+  "result": null
  },
  "abu-dhabi-mariah-carey-s-christmastime": {
   "bodyHash": "0efe82c1f3ee",
@@ -21407,9 +21285,9 @@
   }
  },
  "seoul-monsta-x-the-x-nexus-concert": {
-  "bodyHash": "8812ff47a4ae",
+  "bodyHash": "9284dac765f7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:48.898Z",
+  "at": "2026-12-05T18:39:24.258Z",
   "result": {
    "slug": "seoul-monsta-x-the-x-nexus-concert",
    "category": "event",
@@ -21418,10 +21296,6 @@
     {
      "type": "template-chatter",
      "quote": "Here is what Seoul concertgoers usually bring and do"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "the upper tiers stay fairly close to the stage"
     }
    ]
   }
@@ -21505,10 +21379,20 @@
   }
  },
  "tokyo-nhk-trophy-isu-grand-prix-of-figure-skating": {
-  "bodyHash": "b73025a759ed",
+  "bodyHash": "ef8482b353ad",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:50.356Z",
-  "result": null
+  "at": "2026-12-05T18:39:24.627Z",
+  "result": {
+   "slug": "tokyo-nhk-trophy-isu-grand-prix-of-figure-skating",
+   "category": "event",
+   "region": "Tokyo",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Until a naming-rights deal it was called Musashino Forest Sport Plaza"
+    }
+   ]
+  }
  },
  "seville-copa-del-rey-round-of-32": {
   "bodyHash": "50bbe6cec84b",
@@ -22050,25 +21934,15 @@
   }
  },
  "auckland-bnz-auckland-diwali-festival": {
-  "bodyHash": "2b615081a8c8",
+  "bodyHash": "69c6f094721f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:55.065Z",
-  "result": {
-   "slug": "auckland-bnz-auckland-diwali-festival",
-   "category": "event",
-   "region": "Auckland",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The BNZ Auckland Diwali Festival was set for Saturday, October 31 to Sunday, November 1, 2026."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:21.304Z",
+  "result": null
  },
  "barcelona-guitar-bcn-festival-2026": {
-  "bodyHash": "ebbf20718dfb",
+  "bodyHash": "7aaef9ec4ef7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:55.065Z",
+  "at": "2026-12-05T18:39:21.305Z",
   "result": {
    "slug": "barcelona-guitar-bcn-festival-2026",
    "category": "event",
@@ -22076,7 +21950,11 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "The 2026 edition was set for November."
+     "quote": "The 2026 edition did not run on a single date."
+    },
+    {
+     "type": "other-glaring",
+     "quote": "Dates varied across the 2026 programme, and each concert had its own date and ticket."
     }
    ]
   }
@@ -22253,9 +22131,9 @@
   }
  },
  "hong-kong-andy-lau-hong-kong-coliseum-concert": {
-  "bodyHash": "a62c24c4f1d0",
+  "bodyHash": "837a5cfd3067",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:50:40.804Z",
+  "at": "2026-12-05T18:39:21.385Z",
   "result": {
    "slug": "hong-kong-andy-lau-hong-kong-coliseum-concert",
    "category": "event",
@@ -22263,7 +22141,15 @@
    "prose": [
     {
      "type": "invented-specifics",
-     "quote": "seats roughly 12,500"
+     "quote": "Regular nights start at **8:15 PM**"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "That show starts at **9:30 PM**"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Some fans remember his 2018 run: illness took his voice and the last shows were cancelled."
     }
    ]
   }
@@ -22291,31 +22177,26 @@
   "result": null
  },
  "george-town-george-town-literary-festival": {
-  "bodyHash": "fcdb10aad144",
+  "bodyHash": "290cc651d5e3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:50:41.184Z",
+  "at": "2026-12-05T18:39:22.414Z",
   "result": {
    "slug": "george-town-george-town-literary-festival",
    "category": "event",
    "region": "George Town",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "Any event that needs registration is marked on the programme."
+     "type": "other-glaring",
+     "quote": "Small stalls often take cash only, while larger cafés and bookshops accept cards and e-wallets. Tipping is not customary."
     }
    ]
   }
  },
  "kunming-kunming-marathon": {
-  "bodyHash": "aaaafd992fef",
+  "bodyHash": "15d9fa3d64b6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:50:41.225Z",
-  "result": {
-   "slug": "kunming-kunming-marathon",
-   "category": "event",
-   "region": "Kunming",
-   "image": "NO HERO"
-  }
+  "at": "2026-12-05T18:39:23.066Z",
+  "result": null
  },
  "lima-dimash-qudaibergen-dimensions-world-tour": {
   "bodyHash": "e0d3865e9f09",
@@ -22616,20 +22497,10 @@
   "result": null
  },
  "singapore-anime-festival-asia-afa-singapore": {
-  "bodyHash": "583b22a61780",
+  "bodyHash": "ae96d7cf228e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:50:48.467Z",
-  "result": {
-   "slug": "singapore-anime-festival-asia-afa-singapore",
-   "category": "event",
-   "region": "Singapore",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Earlier editions mostly used Suntec Singapore Convention & Exhibition Centre in the Marina Centre district."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:21.521Z",
+  "result": null
  },
  "queenstown-queenstown-marathon": {
   "bodyHash": "effdfcb51efe",
@@ -23627,17 +23498,21 @@
   "result": null
  },
  "bangkok-my-chemical-romance-bangkok": {
-  "bodyHash": "c517ebcaf588",
+  "bodyHash": "e176d141e425",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:56.137Z",
+  "at": "2026-12-05T18:39:21.521Z",
   "result": {
    "slug": "bangkok-my-chemical-romance-bangkok",
    "category": "event",
    "region": "Bangkok",
    "prose": [
     {
+     "type": "invented-specifics",
+     "quote": "built with no pillars, so the floor is flat, wide and open"
+    },
+    {
      "type": "other-glaring",
-     "quote": "Ticket prices were set per zone."
+     "quote": "The exit crush is real."
     }
    ]
   }
@@ -23741,21 +23616,20 @@
   "result": null
  },
  "ho-chi-minh-city-vietnam-open-badminton": {
-  "bodyHash": "19bbc866418a",
+  "bodyHash": "fbd2b4fb11e4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:11.093Z",
+  "at": "2026-12-05T18:39:23.173Z",
   "result": {
    "slug": "ho-chi-minh-city-vietnam-open-badminton",
    "category": "event",
    "region": "Ho Chi Minh City",
-   "image": "NO HERO",
    "prose": [
     {
      "type": "other-glaring",
      "quote": "Earlier editions have mostly been played in September."
     },
     {
-     "type": "invented-specifics",
+     "type": "other-glaring",
      "quote": "September falls in the city's rainy season."
     }
    ]
@@ -23802,10 +23676,20 @@
   "result": null
  },
  "jakarta-bigbang-jakarta-concert-2026": {
-  "bodyHash": "03c068ab8b6d",
+  "bodyHash": "129ae30c4638",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:12.041Z",
-  "result": null
+  "at": "2026-12-05T18:39:21.737Z",
+  "result": {
+   "slug": "jakarta-bigbang-jakarta-concert-2026",
+   "category": "event",
+   "region": "Jakarta",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is what attendees usually do:"
+    }
+   ]
+  }
  },
  "jakarta-dimash-qudaibergen-jakarta-concert": {
   "bodyHash": "58546442f9fb",
@@ -23973,20 +23857,10 @@
   "result": null
  },
  "london-ktam-unleashed": {
-  "bodyHash": "30ad1f2e3529",
+  "bodyHash": "7b6d94f94360",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:15.474Z",
-  "result": {
-   "slug": "london-ktam-unleashed",
-   "category": "event",
-   "region": "London",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The specific venue for each date sits with the organiser's listings rather than in this guide"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:23.701Z",
+  "result": null
  },
  "ottawa-k-pop-infinity-tour-ontario": {
   "bodyHash": "ab09724f60b3",
@@ -24044,20 +23918,25 @@
   }
  },
  "siem-reap-tini-tinou-international-circus-festival": {
-  "bodyHash": "35488d440882",
+  "bodyHash": "aa40904ad748",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:17.217Z",
+  "at": "2026-12-05T18:39:24.030Z",
   "result": {
    "slug": "siem-reap-tini-tinou-international-circus-festival",
    "category": "event",
    "region": "Siem Reap",
-   "image": "NO HERO"
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "The lineup announced over 100 artists."
+    }
+   ]
   }
  },
  "nevsehir-ettu-european-u13-championships": {
-  "bodyHash": "83b05a7b60f2",
+  "bodyHash": "459ad80da5fa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:17.366Z",
+  "at": "2026-12-05T18:39:23.798Z",
   "result": null
  },
  "singapore-5-seconds-of-summer-everyone-s-a-star-world-tour": {
@@ -24090,9 +23969,9 @@
   }
  },
  "seoul-seoul-design-festival": {
-  "bodyHash": "814333aab966",
+  "bodyHash": "0e913982346d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:18.339Z",
+  "at": "2026-12-05T18:39:23.583Z",
   "result": null
  },
  "saarbrucken-bwf-hylo-open": {
@@ -24156,15 +24035,10 @@
   }
  },
  "tashkent-mayot-tashkent-concert": {
-  "bodyHash": "cb742885ffeb",
+  "bodyHash": "06b17a1a8a96",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:19.162Z",
-  "result": {
-   "slug": "tashkent-mayot-tashkent-concert",
-   "category": "event",
-   "region": "Tashkent",
-   "image": "NO HERO"
-  }
+  "at": "2026-12-05T18:39:24.258Z",
+  "result": null
  },
  "tbilisi-china-moses-tbilisi-concert": {
   "bodyHash": "c1f5407e3bee",
@@ -24388,24 +24262,10 @@
   }
  },
  "bangkok-earth-house-restaurant-wine-bar": {
-  "bodyHash": "01f5d1dba45f",
+  "bodyHash": "713655601897",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "bangkok-earth-house-restaurant-wine-bar",
-   "category": "restaurant",
-   "region": "Bangkok",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "since the forecast flags no standout quiet hour"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "neighborhood's small galleries and design shops keep similarly relaxed hours"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "seattle-biang-biang-noodles": {
   "bodyHash": "bcc26a07ccf6",
@@ -24536,9 +24396,9 @@
   }
  },
  "ayutthaya-bueng-phra-ram-park": {
-  "bodyHash": "e96bc94e89b6",
+  "bodyHash": "74e030776bc8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
+  "at": "2026-12-05T18:39:53.003Z",
   "result": {
    "slug": "ayutthaya-bueng-phra-ram-park",
    "category": "attraction",
@@ -24547,10 +24407,6 @@
     {
      "type": "invented-specifics",
      "quote": "that 4pm–11pm stretch is when the park is at its fullest"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "rent one from a shop near Chao Phrom Market rather than relying on tuk-tuks, since the flat, walkable island makes cycling both cheaper and more pleasant."
     }
    ]
   }
@@ -24580,20 +24436,10 @@
   }
  },
  "barcelona-museu-d-art-contemporani-de-barcelona": {
-  "bodyHash": "197ba7133ecc",
+  "bodyHash": "6e2db864b4d3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "barcelona-museu-d-art-contemporani-de-barcelona",
-   "category": "attraction",
-   "region": "Barcelona",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "makes an easy combined-ticket pairing"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
  },
  "fukuoka-tanga-market": {
   "bodyHash": "be7474c2b069",
@@ -24602,20 +24448,10 @@
   "result": null
  },
  "barcelona-la-colmena": {
-  "bodyHash": "8dc50d5c3b22",
+  "bodyHash": "9dff67fdc3cb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "barcelona-la-colmena",
-   "category": "trendy",
-   "region": "Barcelona",
-   "prose": [
-    {
-     "type": "foreign-fragment",
-     "quote": "cent grams"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
  },
  "taipei-addiction-aquatic-development": {
   "bodyHash": "8aeae549b3a0",
@@ -24796,20 +24632,10 @@
   }
  },
  "amalfi-coast-valle-delle-ferriere": {
-  "bodyHash": "b5e40d94205c",
+  "bodyHash": "46cbcba5fd1e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "amalfi-coast-valle-delle-ferriere",
-   "category": "attraction",
-   "region": "Amalfi Coast",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "so this isn't a stroll in sandals, trail runners or hiking shoes make a genuine difference here"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
  },
  "las-vegas-old-las-vegas-mormon-fort-state-historic-park": {
   "bodyHash": "f22fe037759c",
@@ -24852,17 +24678,17 @@
   }
  },
  "ayutthaya-wat-phra-si-sanphet": {
-  "bodyHash": "7e49f21d83e1",
+  "bodyHash": "7122f0ead672",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
+  "at": "2026-12-05T18:39:53.003Z",
   "result": {
    "slug": "ayutthaya-wat-phra-si-sanphet",
    "category": "attraction",
    "region": "Ayutthaya",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "that entire window counts as the calmer stretch of the day according to visitor traffic patterns"
+     "type": "invented-specifics",
+     "quote": "Buy your ticket at the entrance booth in cash"
     }
    ]
   }
@@ -24908,18 +24734,17 @@
   }
  },
  "busan-museum-1": {
-  "bodyHash": "d2d93f6b5805",
+  "bodyHash": "91377cf5a926",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
+  "at": "2026-12-05T18:39:53.003Z",
   "result": {
    "slug": "busan-museum-1",
    "category": "attraction",
    "region": "Busan",
-   "image": "NO HERO",
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "peak in a distinct crush between noon and 6pm"
+     "quote": "so there's no real rush hour to dodge"
     }
    ]
   }
@@ -25349,20 +25174,14 @@
   "result": null
  },
  "chiayi-taiping-old-street": {
-  "bodyHash": "698d37bed580",
+  "bodyHash": "9832ea3a86fa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:13.592Z",
+  "at": "2026-12-05T18:39:00.222Z",
   "result": {
    "slug": "chiayi-taiping-old-street",
    "category": "hidden-gem",
    "region": "Chiayi",
-   "image": "NO HERO",
-   "prose": [
-    {
-     "type": "foreign-fragment",
-     "quote": "太平老街"
-    }
-   ]
+   "image": "NO HERO"
   }
  },
  "montreal-saint-joseph-s-oratory-of-mount-royal": {
@@ -25418,9 +25237,9 @@
   "result": null
  },
  "asan-korea-masters-bwf-badminton": {
-  "bodyHash": "b2acd219c92b",
+  "bodyHash": "ae86121dc03f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:13.592Z",
+  "at": "2026-12-05T18:39:00.222Z",
   "result": null
  },
  "auckland-westlife-25-the-anniversary-world-tour": {
@@ -25442,9 +25261,9 @@
   "result": null
  },
  "buenos-aires-deep-purple-buenos-aires-2026": {
-  "bodyHash": "c072d353f031",
+  "bodyHash": "7e1dccb337d2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:15:45.564Z",
+  "at": "2026-12-05T18:39:00.329Z",
   "result": null
  },
  "chichibu-chichibu-night-festival": {
@@ -25460,9 +25279,9 @@
   "result": null
  },
  "avellaneda-racing-club-10k-5k-race": {
-  "bodyHash": "dc86dc3e5e37",
+  "bodyHash": "524023b3a2ab",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:14.647Z",
+  "at": "2026-12-05T18:39:01.373Z",
   "result": {
    "slug": "avellaneda-racing-club-10k-5k-race",
    "category": "event",
@@ -25470,7 +25289,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "The stadium got its nickname, El Cilindro, from its shape."
+     "quote": "The 10km, 5km and 1km courses all end at Estadio Presidente Perón."
     }
    ]
   }
@@ -25810,14 +25629,19 @@
   }
  },
  "tashkent-tft-expo-tashkent-fashion-and-textile-fair": {
-  "bodyHash": "e9ade6df05c6",
+  "bodyHash": "87971a14ad1f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:15:54.732Z",
+  "at": "2026-12-05T18:39:01.510Z",
   "result": {
    "slug": "tashkent-tft-expo-tashkent-fashion-and-textile-fair",
    "category": "event",
    "region": "Tashkent",
-   "image": "NO HERO"
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Evenings are for plov. Most visitors head to the Central Asian Plov Centre near the TV tower"
+    }
+   ]
   }
  },
  "tokyo-hakone-ekiden": {
@@ -26105,17 +25929,17 @@
   }
  },
  "cinque-terre-punta-mesco": {
-  "bodyHash": "bf1e56ad4b9b",
+  "bodyHash": "be9990981bd2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:14.647Z",
+  "at": "2026-12-05T18:39:00.593Z",
   "result": {
    "slug": "cinque-terre-punta-mesco",
    "category": "hidden-gem",
    "region": "Cinque Terre",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "Here is how to make the most of it:"
+     "type": "template-chatter",
+     "quote": "Here is how to make the most of the quiet"
     }
    ]
   }
@@ -26189,9 +26013,9 @@
   "result": null
  },
  "berlin-leenalchi-concert": {
-  "bodyHash": "0970cdd7d3ad",
+  "bodyHash": "f006be70780b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:15.060Z",
+  "at": "2026-12-05T18:39:00.594Z",
   "result": {
    "slug": "berlin-leenalchi-concert",
    "category": "event",
@@ -26199,7 +26023,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Curry 36**, right by Mehringdamm station, Berlin's best-known currywurst stand"
+     "quote": "was set to play that room on November 15, 2026"
     }
    ]
   }
@@ -26301,17 +26125,17 @@
   }
  },
  "christchurch-all-whites-v-india-international-friendly": {
-  "bodyHash": "74e4cb47aedd",
+  "bodyHash": "778da8c3213d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:55.080Z",
+  "at": "2026-12-05T18:39:01.726Z",
   "result": {
    "slug": "christchurch-all-whites-v-india-international-friendly",
    "category": "event",
    "region": "Christchurch",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "the All Whites were set to host India's national team"
+     "type": "invented-specifics",
+     "quote": "opening as part of that rebuild"
     }
    ]
   }
@@ -26563,17 +26387,17 @@
   }
  },
  "mexico-city-mexico-city-eprix-formula-e": {
-  "bodyHash": "65e7559aca59",
+  "bodyHash": "e55b9bbb41fc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:12.522Z",
+  "at": "2026-12-05T18:39:21.060Z",
   "result": {
    "slug": "mexico-city-mexico-city-eprix-formula-e",
    "category": "event",
    "region": "Mexico City",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "The Mexico City ePrix first joined the calendar in 2016."
+     "type": "invented-specifics",
+     "quote": "It is round 3 of a 21-race 2026-27 season"
     }
    ]
   }
@@ -26835,20 +26659,10 @@
   "result": null
  },
  "telangana-national-women-chess-championship": {
-  "bodyHash": "3e7ee523ff06",
+  "bodyHash": "a0bbf321f9a9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:39.415Z",
-  "result": {
-   "slug": "telangana-national-women-chess-championship",
-   "category": "event",
-   "region": "Telangana",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "which makes November 27–28 the busiest time for spectators"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:22.837Z",
+  "result": null
  },
  "montreal-montreal-underground-city": {
   "bodyHash": "adc5ec27b05f",
@@ -27359,20 +27173,10 @@
   "result": null
  },
  "jakarta-indonesia-masters-badminton": {
-  "bodyHash": "d8cb5def2179",
+  "bodyHash": "bac6a8b1f597",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:38:26.038Z",
-  "result": {
-   "slug": "jakarta-indonesia-masters-badminton",
-   "category": "event",
-   "region": "Jakarta",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Last year's ran January 20–25, so the tournament keeps to the same late-January slot."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:41.294Z",
+  "result": null
  },
  "giza-marakez-pyramids-half-marathon": {
   "bodyHash": "86f850a1c23b",
@@ -27505,17 +27309,17 @@
   "result": null
  },
  "osaka-treasure-osaka-concert-pulse-on": {
-  "bodyHash": "23a8514bccba",
+  "bodyHash": "e708d8138528",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:38:28.065Z",
+  "at": "2026-12-05T18:38:41.294Z",
   "result": {
    "slug": "osaka-treasure-osaka-concert-pulse-on",
    "category": "event",
    "region": "Osaka",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "These often open hours before the show."
+     "type": "other-glaring",
+     "quote": "It sits beside the Kizu and Shirinashi rivers on the western side of central Osaka."
     }
    ]
   }
@@ -27569,17 +27373,17 @@
   "result": null
  },
  "seoul-stray-kids-run-it-tour-seoul": {
-  "bodyHash": "ce40f5ef2e5e",
+  "bodyHash": "7dd5fd65b25b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:38:39.239Z",
+  "at": "2026-12-05T18:38:41.294Z",
   "result": {
    "slug": "seoul-stray-kids-run-it-tour-seoul",
    "category": "event",
    "region": "Seoul",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "a 2026 run that has pulled large crowds across Asia"
+     "type": "invented-specifics",
+     "quote": "The eight-member JYP Entertainment group debuted in 2018"
     }
    ]
   }
@@ -28193,9 +27997,9 @@
   }
  },
  "antalya-2026-un-climate-change-conference-cop31": {
-  "bodyHash": "a56ff978a0ac",
+  "bodyHash": "ac23e51ef075",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:40:32.864Z",
+  "at": "2026-12-05T18:38:56.970Z",
   "result": {
    "slug": "antalya-2026-un-climate-change-conference-cop31",
    "category": "event",
@@ -28203,7 +28007,7 @@
    "prose": [
     {
      "type": "foreign-fragment",
-     "quote": "Hesap, lütfen"
+     "quote": "Teşekkürler"
     }
    ]
   }
@@ -28221,10 +28025,20 @@
   "result": null
  },
  "buenos-aires-babymetal-buenos-aires": {
-  "bodyHash": "0655b92285a3",
+  "bodyHash": "1c05fc4047ea",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:02.743Z",
-  "result": null
+  "at": "2026-12-05T18:38:57.185Z",
+  "result": {
+   "slug": "buenos-aires-babymetal-buenos-aires",
+   "category": "event",
+   "region": "Buenos Aires",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "BABYMETAL was set to play Movistar Arena on Tuesday, December 1, 2026."
+    }
+   ]
+  }
  },
  "buenos-aires-rush-movistar-arena-buenos-aires": {
   "bodyHash": "fde43be0fa6e",
@@ -28239,9 +28053,9 @@
   "result": null
  },
  "cairo-cairo-international-film-festival": {
-  "bodyHash": "5ce6bc1f05d8",
+  "bodyHash": "934ce674c335",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:41:11.673Z",
+  "at": "2026-12-05T18:38:57.384Z",
   "result": {
    "slug": "cairo-cairo-international-film-festival",
    "category": "event",
@@ -28249,7 +28063,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "The Cairo International Film Festival was set for **November 11 to November 20, 2026**."
+     "quote": "This was its 47th edition."
     }
    ]
   }
@@ -28261,46 +28075,22 @@
   "result": null
  },
  "buenos-aires-argentina-comic-con-december-2026": {
-  "bodyHash": "8c9baa907b7d",
+  "bodyHash": "7ad5953b7123",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:03.476Z",
-  "result": {
-   "slug": "buenos-aires-argentina-comic-con-december-2026",
-   "category": "event",
-   "region": "Buenos Aires",
-   "prose": [
-    {
-     "type": "foreign-fragment",
-     "quote": "¿Te puedo sacar una foto?"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "dinner in Palermo Soho or Palermo Hollywood rarely gets going before 9pm"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:58.462Z",
+  "result": null
  },
  "christchurch-coca-cola-christmas-in-the-park-christchurch": {
-  "bodyHash": "ae347e6d746e",
+  "bodyHash": "597922c94e95",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:03.476Z",
+  "at": "2026-12-05T18:38:58.337Z",
   "result": null
  },
  "cairo-cairo-international-art-festival": {
-  "bodyHash": "3a47390eb6bd",
+  "bodyHash": "415e755ebb9f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:04.001Z",
-  "result": {
-   "slug": "cairo-cairo-international-art-festival",
-   "category": "event",
-   "region": "Cairo",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "runs from Wednesday, November 11 to Friday, November 20, 2026"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:58.337Z",
+  "result": null
  },
  "cusco-santurantikuy-fair": {
   "bodyHash": "2725af9939e4",
@@ -28321,15 +28111,25 @@
   "result": null
  },
  "giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza": {
-  "bodyHash": "1676d656022a",
+  "bodyHash": "29414fbebe78",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:04.001Z",
-  "result": null
+  "at": "2026-12-05T18:38:58.337Z",
+  "result": {
+   "slug": "giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza",
+   "category": "event",
+   "region": "Giza",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Shakira's Las Mujeres Ya No Lloran World Tour was set to stop at the Pyramids of Giza on November 28, 2026"
+    }
+   ]
+  }
  },
  "chennai-chennai-open-international-grandmaster-chess-tournament": {
-  "bodyHash": "e07cf486f1cd",
+  "bodyHash": "8a44e475a374",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:04.131Z",
+  "at": "2026-12-05T18:38:58.581Z",
   "result": {
    "slug": "chennai-chennai-open-international-grandmaster-chess-tournament",
    "category": "event",
@@ -28337,7 +28137,7 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Most Chennai shops, cafés and autos take UPI payments by phone, so visitors rarely need much cash for the day."
+     "quote": "Most Chennai shops and cafés take UPI payments by phone, though autos are often cash-only, so visitors should carry some cash for the day."
     }
    ]
   }
@@ -28395,9 +28195,9 @@
   "result": null
  },
  "kuala-lumpur-as-if-she-were-here-chen-jia-sings-teresa-teng": {
-  "bodyHash": "56db08c829e6",
+  "bodyHash": "e1087fb902fa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:06.381Z",
+  "at": "2026-12-05T18:38:59.510Z",
   "result": null
  },
  "lima-chayanne-lima-2026": {
@@ -28439,17 +28239,17 @@
   }
  },
  "london-leenalchi-world-tour-uk-london-bristol-leeds-manchester": {
-  "bodyHash": "36b1c962c441",
+  "bodyHash": "4e43fb60594c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:06.922Z",
+  "at": "2026-12-05T18:38:58.581Z",
   "result": {
    "slug": "london-leenalchi-world-tour-uk-london-bristol-leeds-manchester",
    "category": "event",
    "region": "London",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "with sunset around 4pm"
+     "type": "other-glaring",
+     "quote": "Bands in this niche usually play mid-sized rooms, not arenas."
     }
    ]
   }
@@ -28593,9 +28393,9 @@
   "result": null
  },
  "namwon-namwon-chunghyang-national-marathon": {
-  "bodyHash": "e31ef64d0f06",
+  "bodyHash": "b1f8586b580a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:27.780Z",
+  "at": "2026-12-05T18:39:00.329Z",
   "result": null
  },
  "quebec-city-quebec-winter-carnival-carnaval-de-quebec": {
@@ -28617,9 +28417,9 @@
   "result": null
  },
  "penang-i-am-what-i-am-world-tour-penang": {
-  "bodyHash": "f3c9e7c630c5",
+  "bodyHash": "da8dab72e0eb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:28.675Z",
+  "at": "2026-12-05T18:39:01.028Z",
   "result": null
  },
  "samarkand-20th-cites-conference-of-the-parties-cop20": {
@@ -28639,9 +28439,9 @@
   }
  },
  "taipei-diana-krall-concert-taipei": {
-  "bodyHash": "93c7889bc7d0",
+  "bodyHash": "b68cb3c057ee",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:29.194Z",
+  "at": "2026-12-05T18:39:00.222Z",
   "result": null
  },
  "taipei-khalid-concert-taipei": {
@@ -29083,20 +28883,10 @@
   "result": null
  },
  "cordoba-palacio-de-viana": {
-  "bodyHash": "dcaa7215f91e",
+  "bodyHash": "21a3768053c7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:23.129Z",
-  "result": {
-   "slug": "cordoba-palacio-de-viana",
-   "category": "attraction",
-   "region": "Cordoba",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "On Saturday the quieter window is 3pm–4pm."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:17.175Z",
+  "result": null
  },
  "london-aux-pains-de-papy": {
   "bodyHash": "7f8103a825ff",
@@ -29203,20 +28993,10 @@
   "result": null
  },
  "denpasar-galungan-and-kuningan": {
-  "bodyHash": "eab7750f0aa3",
+  "bodyHash": "d2f69515957d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:24.432Z",
-  "result": {
-   "slug": "denpasar-galungan-and-kuningan",
-   "category": "event",
-   "region": "Denpasar",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Tuesday 12 January, Penampahan Galungan"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:34.272Z",
+  "result": null
  },
  "denpasar-sanur-bali-international-half-marathon": {
   "bodyHash": "727a52a20aac",
@@ -29225,20 +29005,10 @@
   "result": null
  },
  "dubai-gitex-global-2026": {
-  "bodyHash": "8e8b06df41a4",
+  "bodyHash": "9d571060fa1c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:24.433Z",
-  "result": {
-   "slug": "dubai-gitex-global-2026",
-   "category": "event",
-   "region": "Dubai",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Expo 2020 station, the Red Line's southern terminus branch"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:34.272Z",
+  "result": null
  },
  "buenos-aires-las-guardianas-k-pop-concert": {
   "bodyHash": "c1ed21642f0a",
@@ -29335,26 +29105,40 @@
   "result": null
  },
  "el-gouna-recap-festival-el-gouna": {
-  "bodyHash": "ebe1c041ee3c",
+  "bodyHash": "f1723beb1021",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:25.529Z",
+  "at": "2026-12-05T18:38:35.916Z",
   "result": {
    "slug": "el-gouna-recap-festival-el-gouna",
    "category": "event",
    "region": "El Gouna",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "Daylight ends early, around 5pm"
+     "type": "other-glaring",
+     "quote": "More than 30 artists perform across the Gouna Concert Hall"
     }
    ]
   }
  },
  "kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton": {
-  "bodyHash": "bf1fb6baa284",
+  "bodyHash": "1b33a8017641",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:25.529Z",
-  "result": null
+  "at": "2026-12-05T18:38:35.978Z",
+  "result": {
+   "slug": "kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton",
+   "category": "event",
+   "region": "Kuala Lumpur",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "The BWF announced that 2027–2028 calendar on 30 June 2026."
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "For the 2026 edition, tickets were sold through Ticket2U"
+    }
+   ]
+  }
  },
  "foshan-zhou-shen-concert-foshan": {
   "bodyHash": "cfbc1fe0b2c4",
@@ -29369,10 +29153,20 @@
   "result": null
  },
  "lima-agua-marina-lima": {
-  "bodyHash": "112d5a3ca0af",
+  "bodyHash": "c02c8370866b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:25.712Z",
-  "result": null
+  "at": "2026-12-05T18:38:35.978Z",
+  "result": {
+   "slug": "lima-agua-marina-lima",
+   "category": "event",
+   "region": "Lima",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "each zone carried its own price"
+    }
+   ]
+  }
  },
  "lima-marshmello-lima": {
   "bodyHash": "5fcc2e1246f8",
@@ -29405,20 +29199,10 @@
   "result": null
  },
  "new-taipei-new-taipei-city-wan-jin-shi-marathon": {
-  "bodyHash": "242040d77fd1",
+  "bodyHash": "155783786d73",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:05.566Z",
-  "result": {
-   "slug": "new-taipei-new-taipei-city-wan-jin-shi-marathon",
-   "category": "event",
-   "region": "New Taipei",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Elite international runners have won here before, including Ethiopia's Fozya Jemal."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:35.978Z",
+  "result": null
  },
  "ningbo-jackson-wang-live-ningbo": {
   "bodyHash": "369a5229cd6e",
@@ -29487,20 +29271,10 @@
   "result": null
  },
  "boston-brattle-book-shop": {
-  "bodyHash": "6e551ed4f16a",
+  "bodyHash": "c1961582f3df",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:06.776Z",
-  "result": {
-   "slug": "boston-brattle-book-shop",
-   "category": "hidden-gem",
-   "region": "Boston",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Crowds typically build from 10am to 5pm, which covers nearly the whole trading day."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:36.234Z",
+  "result": null
  },
  "fremantle-new-edition": {
   "bodyHash": "a2c22b4a2369",
@@ -29527,40 +29301,16 @@
   "result": null
  },
  "brighton-city-books": {
-  "bodyHash": "35ca752bb10b",
+  "bodyHash": "b4a027ad9819",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:06.776Z",
-  "result": {
-   "slug": "brighton-city-books",
-   "category": "hidden-gem",
-   "region": "Brighton",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is one way to put it together"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:36.234Z",
+  "result": null
  },
  "chinatown-city-view": {
-  "bodyHash": "8394a11e2996",
+  "bodyHash": "443b49ab397a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:06.776Z",
-  "result": {
-   "slug": "chinatown-city-view",
-   "category": "attraction",
-   "region": "Chinatown",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Singapura 049323"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "drinking alcohol in public places is banned from 10:30pm to 7am"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:36.234Z",
+  "result": null
  },
  "seattle-elliott-bay-book-company": {
   "bodyHash": "e2f79a66f275",
@@ -29779,20 +29529,10 @@
   "result": null
  },
  "adana-adana-half-marathon-17-adana-yar-maratonu": {
-  "bodyHash": "04b7dfb459e3",
+  "bodyHash": "1beb00ae2d40",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:06.777Z",
-  "result": {
-   "slug": "adana-adana-half-marathon-17-adana-yar-maratonu",
-   "category": "event",
-   "region": "Adana",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is how ordering usually works"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:36.234Z",
+  "result": null
  },
  "sitges-sunway-sitges-international-chess-festival": {
   "bodyHash": "91242249bd7f",
@@ -29845,36 +29585,16 @@
   "result": null
  },
  "beijing-isu-grand-prix-of-figure-skating-final": {
-  "bodyHash": "693e6e078162",
+  "bodyHash": "39b8c9383964",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.238Z",
-  "result": {
-   "slug": "beijing-isu-grand-prix-of-figure-skating-final",
-   "category": "event",
-   "region": "Beijing",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "lunch in a nearby hotpot or roast duck restaurant"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:37.062Z",
+  "result": null
  },
  "buenos-aires-k4os-at-movistar-arena": {
-  "bodyHash": "8ffe346f2671",
+  "bodyHash": "b0465b22d77b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.238Z",
-  "result": {
-   "slug": "buenos-aires-k4os-at-movistar-arena",
-   "category": "event",
-   "region": "Buenos Aires",
-   "prose": [
-    {
-     "type": "template-chatter",
-     "quote": "Here is what the crowd at a show like this typically does"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:37.062Z",
+  "result": null
  },
  "busan-haeundae-light-festival": {
   "bodyHash": "28ce2a5372b9",
@@ -29889,9 +29609,9 @@
   "result": null
  },
  "tangerang-astra-half-marathon": {
-  "bodyHash": "d394d06f4d3d",
+  "bodyHash": "f2d9a7092417",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.346Z",
+  "at": "2026-12-05T18:38:37.273Z",
   "result": null
  },
  "chiba-countdown-japan-26-27": {
@@ -29901,36 +29621,26 @@
   "result": null
  },
  "da-nang-da-nang-new-year-countdown-da-nang-concert": {
-  "bodyHash": "b6fb05aa9081",
+  "bodyHash": "170725c763b3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.347Z",
+  "at": "2026-12-05T18:38:37.273Z",
   "result": {
    "slug": "da-nang-da-nang-new-year-countdown-da-nang-concert",
    "category": "event",
    "region": "Da Nang",
    "prose": [
     {
-     "type": "other-glaring",
-     "quote": "Here is what shapes the trip:"
+     "type": "template-chatter",
+     "quote": "Here is what to plan around"
     }
    ]
   }
  },
  "assago-cesare-cremonini-concerts-milan": {
-  "bodyHash": "36fc246ea448",
+  "bodyHash": "74677c56117d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.805Z",
-  "result": {
-   "slug": "assago-cesare-cremonini-concerts-milan",
-   "category": "event",
-   "region": "Assago",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Oh Bej! Oh Bej!, is usually held in early December, so it may be over by the time these concerts start"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:37.294Z",
+  "result": null
  },
  "dubai-dubai-duty-free-tennis-championships": {
   "bodyHash": "b2d39079539c",
@@ -29945,20 +29655,10 @@
   "result": null
  },
  "edinburgh-robbie-williams-britpop-tour-uk": {
-  "bodyHash": "b0aef12ddd97",
+  "bodyHash": "453d29877db3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:07.805Z",
-  "result": {
-   "slug": "edinburgh-robbie-williams-britpop-tour-uk",
-   "category": "event",
-   "region": "Edinburgh",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "closes in Lima, Peru, on 12 December 2026"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:37.273Z",
+  "result": null
  },
  "thanh-hoa-vietnam-jungle-marathon-pu-luong": {
   "bodyHash": "3a6aabdf6a22",
@@ -30001,9 +29701,9 @@
   }
  },
  "cairo-zamna-egypt": {
-  "bodyHash": "e1cf6022cc5c",
+  "bodyHash": "7523472496f9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:08.424Z",
+  "at": "2026-12-05T18:38:38.319Z",
   "result": null
  },
  "indianapolis-nba-cup-championship-2026": {
@@ -30103,9 +29803,9 @@
   }
  },
  "macau-kara-once-again-glowstage-in-macau": {
-  "bodyHash": "df6b8e6e3c57",
+  "bodyHash": "4a67019af3a8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:47.370Z",
+  "at": "2026-12-05T18:38:37.294Z",
   "result": null
  },
  "macau-omega-x-asia-tour-beyond-in-macau": {
@@ -30115,9 +29815,9 @@
   "result": null
  },
  "madrid-la-oreja-de-van-gogh-concert-madrid": {
-  "bodyHash": "f517efe73f32",
+  "bodyHash": "e45c743e0826",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:47.370Z",
+  "at": "2026-12-05T18:38:37.294Z",
   "result": {
    "slug": "madrid-la-oreja-de-van-gogh-concert-madrid",
    "category": "event",
@@ -30125,16 +29825,26 @@
    "prose": [
     {
      "type": "invented-specifics",
-     "quote": "Metro de Madrid normally runs until around 1:30am"
+     "quote": "Madrid's metro usually runs until around 1:30am"
     }
    ]
   }
  },
  "madrid-muse-concert-madrid": {
-  "bodyHash": "0a6607c9685a",
+  "bodyHash": "ef1cd8a1f5d9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:47.370Z",
-  "result": null
+  "at": "2026-12-05T18:38:37.294Z",
+  "result": {
+   "slug": "madrid-muse-concert-madrid",
+   "category": "event",
+   "region": "Madrid",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Madrid's Metro usually stops running around 1:30am"
+    }
+   ]
+  }
  },
  "mazatlan-gran-maraton-pacifico-mazatlan": {
   "bodyHash": "11c20946053e",
@@ -30239,10 +29949,20 @@
   }
  },
  "new-delhi-yonex-sunrise-india-open-bwf-badminton": {
-  "bodyHash": "98e7525dc591",
+  "bodyHash": "3a6e4591be3c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:49.302Z",
-  "result": null
+  "at": "2026-12-05T18:38:38.778Z",
+  "result": {
+   "slug": "new-delhi-yonex-sunrise-india-open-bwf-badminton",
+   "category": "event",
+   "region": "New Delhi",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Use UPI for snacks and chai."
+    }
+   ]
+  }
  },
  "quezon-city-doh-kyung-soo-concert-tour-day-off-in-manila": {
   "bodyHash": "75fb4424ad15",
@@ -30261,20 +29981,10 @@
   }
  },
  "san-miguel-de-cozumel-maya-marathon-run-in-the-jungle": {
-  "bodyHash": "d296a7a3c06e",
+  "bodyHash": "f7c49ba99c4b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:49.766Z",
-  "result": {
-   "slug": "san-miguel-de-cozumel-maya-marathon-run-in-the-jungle",
-   "category": "event",
-   "region": "San Miguel de Cozumel",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "San Miguel de Cozumel is the town on its west shore."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:39.774Z",
+  "result": null
  },
  "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo": {
   "bodyHash": "12827095e24a",
@@ -30283,9 +29993,9 @@
   "result": null
  },
  "sharm-el-sheikh-sharm-el-sheikh-international-half-marathon": {
-  "bodyHash": "b499399296e5",
+  "bodyHash": "3a2c95e69d23",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:39:50.058Z",
+  "at": "2026-12-05T18:38:40.453Z",
   "result": null
  },
  "seville-seville-half-marathon-medio-maraton-de-sevilla": {
@@ -30483,25 +30193,17 @@
   }
  },
  "chicago-field-museum": {
-  "bodyHash": "33036f00a8ce",
+  "bodyHash": "db63f3909c75",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
+  "at": "2026-12-05T18:39:53.003Z",
   "result": {
    "slug": "chicago-field-museum",
    "category": "attraction",
    "region": "Chicago",
    "prose": [
     {
-     "type": "broken-markdown",
-     "quote": "is Sue (the largest, most complete T. rex skeleton ever found, 40 feet of fossil that the museum bought at auction in the 1990s and has anchored its identity around ever since. That single specimen, plus the sheer range of what's under this roof) Egyptian mummies"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "Give Sue real time (the skeleton has its own second-floor gallery now with context on how she was discovered in South Dakota and prepared for display."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "the meteorite collection reward a slower pace) cases of raw and cut stones lit like jewelry-store windows."
+     "type": "other-glaring",
+     "quote": "The crunch comes on weekends between 11am and 4pm"
     }
    ]
   }
@@ -30529,24 +30231,10 @@
   }
  },
  "florence-galleria-dell-accademia-di-firenze": {
-  "bodyHash": "204d05855070",
+  "bodyHash": "f41c1fd66507",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.720Z",
-  "result": {
-   "slug": "florence-galleria-dell-accademia-di-firenze",
-   "category": "attraction",
-   "region": "Florence",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "Book your timed-entry ticket online well ahead (this is standard practice for anyone in Florence who isn't a first-time tourist, since walk-up tickets mean standing in a line that wraps around the block. Entry is ticketed by time slot, so show up at your slot rather than early; security and bag-check take a few minutes. Payment for tickets is almost entirely online or by card at the counter) cash-only queues are increasingly rare here."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "the calm window is early, between 8:15am and 9am at opening"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
  },
  "jeju-jeju-national-museum": {
   "bodyHash": "2c92d161c08a",
@@ -30561,20 +30249,10 @@
   "result": null
  },
  "chiang-rai-baan-dam-museum": {
-  "bodyHash": "bc1b691b8f84",
+  "bodyHash": "1ae536688e7e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.720Z",
-  "result": {
-   "slug": "chiang-rai-baan-dam-museum",
-   "category": "attraction",
-   "region": "Chiang Rai",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "There's no need to book ahead (this isn't a timed-entry site, and the grounds are large enough to absorb visitors without ever feeling like a queue."
-    }
-   ]
-  }
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
  },
  "yokohama-yokohama-museum-of-art": {
   "bodyHash": "01ca17fde124",
@@ -30862,9 +30540,9 @@
   "result": null
  },
  "cairo-international-judo-federation-cairo-african-open-2026": {
-  "bodyHash": "7e4fd5d8cd48",
+  "bodyHash": "532be1076f64",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:38:58.172Z",
+  "at": "2026-12-05T18:38:10.328Z",
   "result": null
  },
  "bangkok-amazing-thailand-countdown-2027": {
@@ -30896,9 +30574,9 @@
   "result": null
  },
  "birmingham-kpop-demon-hunters-golden-world-tour-birmingham": {
-  "bodyHash": "0e80b369abdd",
+  "bodyHash": "9f98a0eafd14",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:38:59.765Z",
+  "at": "2026-12-05T18:38:10.464Z",
   "result": null
  },
  "hong-kong-jason-zhang-future-live-since-1982-concert-tour-in-hong-kong": {
@@ -30986,18 +30664,14 @@
   }
  },
  "lima-omar-courtz-lima": {
-  "bodyHash": "17da42e72148",
+  "bodyHash": "c713497a3477",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:00.678Z",
+  "at": "2026-12-05T18:38:10.328Z",
   "result": {
    "slug": "lima-omar-courtz-lima",
    "category": "event",
    "region": "Lima",
    "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Sunset over the Pacific comes a little after 6pm at this time of year."
-    },
     {
      "type": "other-glaring",
      "quote": "known to fans as **Ousi**"
@@ -31218,33 +30892,23 @@
   "result": null
  },
  "taipei-mamamoo-4ward-world-tour-taipei": {
-  "bodyHash": "04ae26bee644",
+  "bodyHash": "99f09db1c325",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:02.088Z",
-  "result": {
-   "slug": "taipei-mamamoo-4ward-world-tour-taipei",
-   "category": "event",
-   "region": "Taipei",
-   "prose": [
-    {
-     "type": "foreign-fragment",
-     "quote": "臺北小巨蛋 (Taipei Xiaojudan, \"the Little Dome\")"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:13.121Z",
+  "result": null
  },
  "taoyuan-boynextdoor-taiwan-concert": {
-  "bodyHash": "8c0db41a5816",
+  "bodyHash": "8cfb990adbc9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:02.088Z",
+  "at": "2026-12-05T18:38:13.121Z",
   "result": {
    "slug": "taoyuan-boynextdoor-taiwan-concert",
    "category": "event",
    "region": "Taoyuan",
    "prose": [
     {
-     "type": "foreign-fragment",
-     "quote": "應援物"
+     "type": "other-glaring",
+     "quote": "the dates let overseas fans fly in for one show or stay for all three"
     }
    ]
   }
@@ -31256,10 +30920,20 @@
   "result": null
  },
  "toronto-evnne-concert": {
-  "bodyHash": "0832101d9824",
+  "bodyHash": "4865372e51ba",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:12.213Z",
-  "result": null
+  "at": "2026-12-05T18:38:14.550Z",
+  "result": {
+   "slug": "toronto-evnne-concert",
+   "category": "event",
+   "region": "Toronto",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "at 6:30 PM"
+    }
+   ]
+  }
  },
  "toronto-toronto-raptors-nba-games-scotiabank-arena": {
   "bodyHash": "1e20306a76c0",
@@ -31492,10 +31166,20 @@
   "result": null
  },
  "buenos-aires-tarja-the-spirit-of-christmas": {
-  "bodyHash": "50b8ebf01341",
+  "bodyHash": "46dd89ab0bc2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:12.214Z",
-  "result": null
+  "at": "2026-12-05T18:38:14.550Z",
+  "result": {
+   "slug": "buenos-aires-tarja-the-spirit-of-christmas",
+   "category": "event",
+   "region": "Buenos Aires",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Argentine theatregoers traditionally hand them a small tip in pesos."
+    }
+   ]
+  }
  },
  "busan-akmu-paradise-of-rumors-tour": {
   "bodyHash": "bececd9a7bf7",
@@ -31594,9 +31278,9 @@
   "result": null
  },
  "hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong": {
-  "bodyHash": "4024ff8c4711",
+  "bodyHash": "b49d3fbd6510",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:13.545Z",
+  "at": "2026-12-05T18:38:14.550Z",
   "result": {
    "slug": "hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong",
    "category": "event",
@@ -31604,21 +31288,21 @@
    "prose": [
     {
      "type": "other-glaring",
-     "quote": "Many fans buy their merch on the day before their own show to skip the crush."
+     "quote": "Fans who hold tickets for both nights are a familiar sight at arena tours, and the rest of the queue is usually trading photocards."
     }
    ]
   }
  },
  "hong-kong-joey-yung-aura-tour": {
-  "bodyHash": "8e7d82f9b338",
+  "bodyHash": "485f6989b1eb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:13.545Z",
+  "at": "2026-12-05T18:38:14.550Z",
   "result": null
  },
  "incheon-nmixx-1st-world-tour-finale-episode-1-zero-frontier": {
-  "bodyHash": "337aaa92fba9",
+  "bodyHash": "3f3637bc1dcc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:13.546Z",
+  "at": "2026-12-05T18:38:14.550Z",
   "result": null
  },
  "hai-phong-vnexpress-marathon-hai-phong": {
@@ -31646,17 +31330,17 @@
   "result": null
  },
  "kolkata-tata-steel-india-rapid-blitz-chess": {
-  "bodyHash": "1355711cafae",
+  "bodyHash": "fc3f3510f39f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:14.250Z",
+  "at": "2026-12-05T18:38:14.550Z",
   "result": {
    "slug": "kolkata-tata-steel-india-rapid-blitz-chess",
    "category": "event",
    "region": "Kolkata",
    "prose": [
     {
-     "type": "invented-specifics",
-     "quote": "runs in Kolkata from January 7 to 11, 2026"
+     "type": "other-glaring",
+     "quote": "Tata Steel announced the dates on 26 November 2026"
     }
    ]
   }
@@ -31916,20 +31600,10 @@
   "result": null
  },
  "koblenz-koblenz-open-atp-challenger-tennis": {
-  "bodyHash": "7c575e94511a",
+  "bodyHash": "53f987c8b3db",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:39:36.575Z",
-  "result": {
-   "slug": "koblenz-koblenz-open-atp-challenger-tennis",
-   "category": "event",
-   "region": "Koblenz",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The last edition ran from Monday 2 to Sunday 8 February 2026"
-    }
-   ]
-  }
+  "at": "2026-12-05T18:38:37.062Z",
+  "result": null
  },
  "tskaltubo-amerimeri-natural-wine-festival": {
   "bodyHash": "086f5ff78790",
@@ -32955,6 +32629,2771 @@
     {
      "type": "other-glaring",
      "quote": "Weekends from noon to 7pm are the opposite"
+    }
+   ]
+  }
+ },
+ "cusco-museo-maximo-laura": {
+  "bodyHash": "d4989ed2167d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": {
+   "slug": "cusco-museo-maximo-laura",
+   "category": "attraction",
+   "region": "Cusco",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is the current schedule"
+    }
+   ]
+  }
+ },
+ "kobe-1003-sensan": {
+  "bodyHash": "ece178035f5f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "annecy-point-de-vue-col-pre-vernet": {
+  "bodyHash": "17a10a27cb3d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": {
+   "slug": "annecy-point-de-vue-col-pre-vernet",
+   "category": "attraction",
+   "region": "Annecy",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Busiest at weekends:** 5pm–6pm and 8pm–11pm"
+    }
+   ]
+  }
+ },
+ "makassar-gravity-sky-lounge": {
+  "bodyHash": "27f7930982a4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "whistler-vallea-lumina": {
+  "bodyHash": "ee02b64f1086",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "nikko-kegon-falls-observation-deck-elevator-fee-applies": {
+  "bodyHash": "71246c3882a2",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "chamonix-argentiere-grands-montets": {
+  "bodyHash": "6ace0b981b93",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "malang-wisata-paralayang": {
+  "bodyHash": "3ab33f23bbba",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": {
+   "slug": "malang-wisata-paralayang",
+   "category": "attraction",
+   "region": "Malang",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Try not to arrive between 7am and 8am, when sunrise crowds peak, or anywhere from 12pm to 11pm, which is busy for the whole stretch."
+    }
+   ]
+  }
+ },
+ "yellowknife-down-to-earth-gallery": {
+  "bodyHash": "fc44dfb2fda2",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "cotai-teamlab-supernature-macao": {
+  "bodyHash": "a2dbf58c793f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.414Z",
+  "result": null
+ },
+ "jordan-sky-corridor-sightseeing-deck": {
+  "bodyHash": "6b637e951f1b",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": null
+ },
+ "hsinchu-hsinchu-moat-park": {
+  "bodyHash": "e4c22090b4a1",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": {
+   "slug": "hsinchu-hsinchu-moat-park",
+   "category": "attraction",
+   "region": "Hsinchu",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "From 11am to 10pm on Saturdays and Sundays"
+    }
+   ]
+  }
+ },
+ "kolkata-roastery-coffee-house-kolkata": {
+  "bodyHash": "5f9de9e22d66",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": null
+ },
+ "harbin-saint-sophia-s-church": {
+  "bodyHash": "ee6a887097b8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": null
+ },
+ "putrajaya-seri-perdana-bridge": {
+  "bodyHash": "8195a30e85df",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": null
+ },
+ "cotai-londoner-galleries": {
+  "bodyHash": "e7a6fb807eed",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": null
+ },
+ "quebec-city-chez-biceps-bbq": {
+  "bodyHash": "f5931403221a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.415Z",
+  "result": null
+ },
+ "byron-bay-fisherman-s-lookout": {
+  "bodyHash": "46a869689df8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.418Z",
+  "result": null
+ },
+ "koh-tao-john-suwan-viewpoint": {
+  "bodyHash": "cb42970bb443",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.419Z",
+  "result": null
+ },
+ "labuan-bajo-puncak-waringin": {
+  "bodyHash": "8ec19ac931c2",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.420Z",
+  "result": null
+ },
+ "abu-dhabi-elissa-live-at-space42-arena": {
+  "bodyHash": "a78f376c0a8e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.420Z",
+  "result": null
+ },
+ "acapulco-abierto-mexicano-de-tenis-mexican-open": {
+  "bodyHash": "84f785f1b3d3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.420Z",
+  "result": {
+   "slug": "acapulco-abierto-mexicano-de-tenis-mexican-open",
+   "category": "event",
+   "region": "Acapulco",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "The event played on clay until 2014, then switched to hard courts"
+    },
+    {
+     "type": "template-chatter",
+     "quote": "Here is the rough shape of an ATP 500 week"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Rafael Nadal won the title four times, in 2005, 2013, 2020 and 2022"
+    }
+   ]
+  }
+ },
+ "beijing-della-ding-a-night-tour-beijing": {
+  "bodyHash": "cf4af5923697",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.420Z",
+  "result": {
+   "slug": "beijing-della-ding-a-night-tour-beijing",
+   "category": "event",
+   "region": "Beijing",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "with the show starting at 19:00"
+    }
+   ]
+  }
+ },
+ "beijing-world-aquatics-swimming-championships-25m-beijing": {
+  "bodyHash": "952187a1ef51",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.420Z",
+  "result": {
+   "slug": "beijing-world-aquatics-swimming-championships-25m-beijing",
+   "category": "event",
+   "region": "Beijing",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "where Michael Phelps won his eight gold medals"
+    }
+   ]
+  }
+ },
+ "bengaluru-dj-snake-india-tour-bengaluru": {
+  "bodyHash": "8b909774a306",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.421Z",
+  "result": null
+ },
+ "berlin-gendarmenmarkt-christmas-market-berlin": {
+  "bodyHash": "b253bad74d3c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.422Z",
+  "result": null
+ },
+ "cairo-oliver-the-musical-fabrica-theatre": {
+  "bodyHash": "7b89b3a20f92",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.422Z",
+  "result": null
+ },
+ "chiang-mai-chiang-mai-marathon": {
+  "bodyHash": "ad72c76192dd",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.422Z",
+  "result": null
+ },
+ "chicago-evnne-one-take-tour-chicago": {
+  "bodyHash": "b8e8da07ae23",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.422Z",
+  "result": null
+ },
+ "chicago-wonho-noche-tour-chicago": {
+  "bodyHash": "ecf579d47cd8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:29.422Z",
+  "result": {
+   "slug": "chicago-wonho-noche-tour-chicago",
+   "category": "event",
+   "region": "Chicago",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "It opens in Seattle on January 9 and ends in New York on January 29."
+    }
+   ]
+  }
+ },
+ "bulacan-iu-world-tour-manila": {
+  "bodyHash": "8003efc27293",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.678Z",
+  "result": null
+ },
+ "giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza": {
+  "bodyHash": "9b60d8820908",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.678Z",
+  "result": {
+   "slug": "giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza",
+   "category": "event",
+   "region": "Giza",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "It was first scheduled for 28 November 2026 and was moved to the spring because of regional security concerns."
+    }
+   ]
+  }
+ },
+ "auckland-aum-festival": {
+  "bodyHash": "385aefb4ddf9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.856Z",
+  "result": null
+ },
+ "beijing-dan-chyi-2026-concert-beijing": {
+  "bodyHash": "7c4dc8e09b5a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.970Z",
+  "result": null
+ },
+ "hong-kong-hong-kong-new-year-countdown": {
+  "bodyHash": "5f761628a657",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.970Z",
+  "result": {
+   "slug": "hong-kong-hong-kong-new-year-countdown",
+   "category": "event",
+   "region": "Hong Kong",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Hong Kong counts down to 2027 over open water."
+    }
+   ]
+  }
+ },
+ "hong-kong-longines-hong-kong-international-horse-show": {
+  "bodyHash": "ccb0b5bb7fda",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.970Z",
+  "result": {
+   "slug": "hong-kong-longines-hong-kong-international-horse-show",
+   "category": "event",
+   "region": "Hong Kong",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "runs from January 30 to February 1, 2026"
+    }
+   ]
+  }
+ },
+ "incheon-kenshi-yonezu-world-tour": {
+  "bodyHash": "40ee58a54b02",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.970Z",
+  "result": null
+ },
+ "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet": {
+  "bodyHash": "c8f8595ab780",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.970Z",
+  "result": null
+ },
+ "istanbul-giant-rooks-istanbul": {
+  "bodyHash": "96fdcc1c0cfd",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:30.970Z",
+  "result": {
+   "slug": "istanbul-giant-rooks-istanbul",
+   "category": "event",
+   "region": "Istanbul",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Their debut album, *Rookery*, arrived in 2020"
+    }
+   ]
+  }
+ },
+ "general-santos-city-team-matutum-marathon": {
+  "bodyHash": "c273e0b9bff5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.028Z",
+  "result": {
+   "slug": "general-santos-city-team-matutum-marathon",
+   "category": "event",
+   "region": "General Santos City",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is how the morning usually works"
+    }
+   ]
+  }
+ },
+ "kota-kinabalu-borneo-half-marathon-kota-kinabalu": {
+  "bodyHash": "cce37a8bcdcb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.028Z",
+  "result": null
+ },
+ "cairo-cairo-art-book-fair": {
+  "bodyHash": "139297234b6e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.174Z",
+  "result": {
+   "slug": "cairo-cairo-art-book-fair",
+   "category": "event",
+   "region": "Cairo",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is a book fair with a fortress behind it."
+    }
+   ]
+  }
+ },
+ "kuala-lumpur-westlife-live-in-kuala-lumpur": {
+  "bodyHash": "7c28d2e01850",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.174Z",
+  "result": null
+ },
+ "lima-hohoho-sinfonico": {
+  "bodyHash": "c877fc4cc419",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.174Z",
+  "result": null
+ },
+ "adelaide-adelaide-international": {
+  "bodyHash": "1dc9629c8b96",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.341Z",
+  "result": null
+ },
+ "goyang-first-music-station-2027": {
+  "bodyHash": "9c91f09dd4e1",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": null
+ },
+ "lorne-lorne-pier-to-pub-mountain-to-surf-running-events": {
+  "bodyHash": "a39c08816d95",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": null
+ },
+ "macau-ella-chen-it-s-me-world-tour": {
+  "bodyHash": "d985536890a3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": null
+ },
+ "macau-hins-cheung-x-macao-chinese-orchestra-unplugged-shengle": {
+  "bodyHash": "69c8bd4713e0",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": null
+ },
+ "macau-leon-lai-robbaba-concert-2027": {
+  "bodyHash": "e6b4dcabb844",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": null
+ },
+ "macau-max-changmin-live-session-resonance-in-macau": {
+  "bodyHash": "eded12041bc7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": {
+   "slug": "macau-max-changmin-live-session-resonance-in-macau",
+   "category": "event",
+   "region": "Macau",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "his solo work began with the mini album *Chocolate* in 2020"
+    }
+   ]
+  }
+ },
+ "makati-ayala-tacbo-run-manila-half-marathon": {
+  "bodyHash": "0f5f6a80d857",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:31.930Z",
+  "result": null
+ },
+ "london-gingerbread-city-exhibition": {
+  "bodyHash": "61d36fa8aa03",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.206Z",
+  "result": {
+   "slug": "london-gingerbread-city-exhibition",
+   "category": "event",
+   "region": "London",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "The 2026 edition marks the exhibition's 10th anniversary."
+    }
+   ]
+  }
+ },
+ "mexico-city-camila-concert-arena-cdmx": {
+  "bodyHash": "438ca0c5edeb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.206Z",
+  "result": null
+ },
+ "mexico-city-mana-concert-estadio-gnp-seguros": {
+  "bodyHash": "eb77e47d0e7f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.206Z",
+  "result": null
+ },
+ "mumbai-gorillaz-mumbai-2027": {
+  "bodyHash": "8f1aa4655f2e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.206Z",
+  "result": null
+ },
+ "ninh-binh-cuc-phuong-jungle-paths-marathon": {
+  "bodyHash": "5f04aa002a27",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.206Z",
+  "result": {
+   "slug": "ninh-binh-cuc-phuong-jungle-paths-marathon",
+   "category": "event",
+   "region": "Ninh Binh",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "starts at 6PM on Saturday, December 26"
+    }
+   ]
+  }
+ },
+ "hobart-cadbury-marathon": {
+  "bodyHash": "15a9ab8df55a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.387Z",
+  "result": {
+   "slug": "hobart-cadbury-marathon",
+   "category": "event",
+   "region": "Hobart",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is how the morning usually goes"
+    }
+   ]
+  }
+ },
+ "london-van-eyck-the-portraits": {
+  "bodyHash": "41c00d2be4d0",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.562Z",
+  "result": {
+   "slug": "london-van-eyck-the-portraits",
+   "category": "event",
+   "region": "London",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Easter, which falls on 28 March in 2027"
+    }
+   ]
+  }
+ },
+ "kaohsiung-t-o-p-pre-studio-2026-kaohsiung": {
+  "bodyHash": "88d692f725c7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.570Z",
+  "result": null
+ },
+ "seoul-taeyeon-concert-f-l-y-in-seoul": {
+  "bodyHash": "d0e96636b310",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.570Z",
+  "result": {
+   "slug": "seoul-taeyeon-concert-f-l-y-in-seoul",
+   "category": "event",
+   "region": "Seoul",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is what attendees usually do"
+    }
+   ]
+  }
+ },
+ "shanghai-henry-lau-2026-enjoy-the-show-tour-shanghai": {
+  "bodyHash": "e592e3156659",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.570Z",
+  "result": null
+ },
+ "singapore-singapore-art-week-2027": {
+  "bodyHash": "3867df133453",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.570Z",
+  "result": {
+   "slug": "singapore-singapore-art-week-2027",
+   "category": "event",
+   "region": "Singapore",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "a gallery block on a former barracks hill and an expo hall under a hotel"
+    }
+   ]
+  }
+ },
+ "kota-kinabalu-kota-kinabalu-marathon": {
+  "bodyHash": "8a8d78afae91",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:32.742Z",
+  "result": null
+ },
+ "merida-merida-open-wta-500": {
+  "bodyHash": "73d78ae674b8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:33.389Z",
+  "result": null
+ },
+ "tashkent-bel-suono-three-pianos-show": {
+  "bodyHash": "534c3f858983",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:33.389Z",
+  "result": {
+   "slug": "tashkent-bel-suono-three-pianos-show",
+   "category": "event",
+   "region": "Tashkent",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "a cloakroom tip that some people leave"
+    }
+   ]
+  }
+ },
+ "tashkent-christmas-songs-concert": {
+  "bodyHash": "95328722af76",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:33.389Z",
+  "result": null
+ },
+ "taupo-le-currents-festival": {
+  "bodyHash": "1a492351e640",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.218Z",
+  "result": null
+ },
+ "tokyo-wrestle-kingdom-new-japan-pro-wrestling": {
+  "bodyHash": "9a14265728eb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": {
+   "slug": "tokyo-wrestle-kingdom-new-japan-pro-wrestling",
+   "category": "event",
+   "region": "Tokyo",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "The 2027 edition runs in early January, keeping that tradition."
+    }
+   ]
+  }
+ },
+ "turin-irama-a-chi-ci-sara-sempre-palasport-tour": {
+  "bodyHash": "d3d41d2d5289",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": null
+ },
+ "alanya-alanya-seyir-terasi": {
+  "bodyHash": "54e0526eacc9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": {
+   "slug": "alanya-alanya-seyir-terasi",
+   "category": "attraction",
+   "region": "Alanya",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Say \"Bektaş, seyir terası\" (\"Bektaş, the viewing terrace\"), or just show the address on your phone."
+    }
+   ]
+  }
+ },
+ "quebec-city-bistro-l-orygine": {
+  "bodyHash": "6599611e96f4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": null
+ },
+ "orchard-road-yang-gallery": {
+  "bodyHash": "5d7e05f81440",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": {
+   "slug": "orchard-road-yang-gallery",
+   "category": "attraction",
+   "region": "Orchard Road",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Hours are currently 10am–7pm on all seven days, with no midweek closure this week."
+    }
+   ]
+  }
+ },
+ "aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
+  "bodyHash": "6b09def3331b",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": null
+ },
+ "central-sky-terrace-428": {
+  "bodyHash": "0d221bfd5f27",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": null
+ },
+ "clarke-quay-read-bridge": {
+  "bodyHash": "e670556c2664",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.402Z",
+  "result": {
+   "slug": "clarke-quay-read-bridge",
+   "category": "attraction",
+   "region": "Clarke Quay",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Singapore bans drinking alcohol in public places from 10:30pm to 7am"
+    }
+   ]
+  }
+ },
+ "wan-chai-wan-chai-waterfront": {
+  "bodyHash": "546025bf7ea2",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": {
+   "slug": "wan-chai-wan-chai-waterfront",
+   "category": "attraction",
+   "region": "Wan Chai",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Here is how to avoid them"
+    }
+   ]
+  }
+ },
+ "da-nang-the-roof-da-nang": {
+  "bodyHash": "c84e805e1ad0",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": null
+ },
+ "da-nang-danang-fine-arts-museum": {
+  "bodyHash": "6231b2a542be",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": null
+ },
+ "da-nang-son-tra-viewpoint": {
+  "bodyHash": "de4dbf898aa5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": {
+   "slug": "da-nang-son-tra-viewpoint",
+   "category": "attraction",
+   "region": "Da Nang",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Prices are mid-range for Da Nang, and they're on the menu."
+    },
+    {
+     "type": "other-glaring",
+     "quote": "The total number of reviews is still small, so you are early to this one."
+    }
+   ]
+  }
+ },
+ "harbin-taiyangdao-park": {
+  "bodyHash": "cde5b7647a19",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": null
+ },
+ "sydney-elizabeth-s-bookshop": {
+  "bodyHash": "de022c9444f8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": null
+ },
+ "aberdeen-stubbs-road-lookout": {
+  "bodyHash": "cb2175629435",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:34.403Z",
+  "result": null
+ },
+ "anterselva-biathlon-world-cup-antholz-anterselva": {
+  "bodyHash": "26a5e18a28f8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:43.585Z",
+  "result": {
+   "slug": "anterselva-biathlon-world-cup-antholz-anterselva",
+   "category": "event",
+   "region": "Anterselva",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "The stadium also hosted biathlon at the 2026 Winter Olympics"
+    }
+   ]
+  }
+ },
+ "auckland-a-perfect-circle-auckland": {
+  "bodyHash": "596c05c0f74d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:43.585Z",
+  "result": {
+   "slug": "auckland-a-perfect-circle-auckland",
+   "category": "event",
+   "region": "Auckland",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "which is the start of Auckland's summer"
+    }
+   ]
+  }
+ },
+ "cairo-amr-diab-cairo-concert": {
+  "bodyHash": "7de9b95f889f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:43.752Z",
+  "result": {
+   "slug": "cairo-amr-diab-cairo-concert",
+   "category": "event",
+   "region": "Cairo",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Here's how attendees usually handle the night:"
+    }
+   ]
+  }
+ },
+ "guadalajara-maraton-internacional-guadalajara": {
+  "bodyHash": "a12f46d73e14",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:44.401Z",
+  "result": null
+ },
+ "buenos-aires-san-silvestre-buenos-aires": {
+  "bodyHash": "d793bdbdc3f9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:44.621Z",
+  "result": null
+ },
+ "bahia-blanca-circuito-de-reyes-bahia-blanca": {
+  "bodyHash": "7bd25cf311e5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:45.153Z",
+  "result": {
+   "slug": "bahia-blanca-circuito-de-reyes-bahia-blanca",
+   "category": "event",
+   "region": "Bahía Blanca",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "the 2027 race to be the 69th edition"
+    }
+   ]
+  }
+ },
+ "cancun-cancun-marathon": {
+  "bodyHash": "7f3f819d532e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:45.345Z",
+  "result": null
+ },
+ "hat-yai-neramit-hat-yai-essence-of-light": {
+  "bodyHash": "8206839f10b5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:45.459Z",
+  "result": {
+   "slug": "hat-yai-neramit-hat-yai-essence-of-light",
+   "category": "event",
+   "region": "Hat Yai",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Here is the general pattern."
+    }
+   ]
+  }
+ },
+ "ho-chi-minh-city-ho-chi-minh-city-tourism-week-vibrant-ho-chi-minh-city-fest": {
+  "bodyHash": "6d86fc683906",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.112Z",
+  "result": null
+ },
+ "kuala-lumpur-bigbang-2026-world-tour-kuala-lumpur": {
+  "bodyHash": "f8249b39c2b0",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.112Z",
+  "result": null
+ },
+ "kuala-lumpur-chinese-new-year-celebrations": {
+  "bodyHash": "6d1291ad8c2a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.112Z",
+  "result": {
+   "slug": "kuala-lumpur-chinese-new-year-celebrations",
+   "category": "event",
+   "region": "Kuala Lumpur",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "The public holidays run from Saturday, February 6 to Monday, February 8, 2027."
+    }
+   ]
+  }
+ },
+ "kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline": {
+  "bodyHash": "4523c829b337",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.112Z",
+  "result": null
+ },
+ "hue-felet-vietnam-international-series-2026-badminton": {
+  "bodyHash": "b0f462899abb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.209Z",
+  "result": {
+   "slug": "hue-felet-vietnam-international-series-2026-badminton",
+   "category": "event",
+   "region": "Hue",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "- **Bún bò Huế**: lemongrass beef noodle soup with a chili kick"
+    }
+   ]
+  }
+ },
+ "milan-milan-fashion-week-men-s-milano-moda-uomo": {
+  "bodyHash": "a04808369def",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.209Z",
+  "result": null
+ },
+ "khovd-mungulug-shagshuurga-ice-festival-khar-us-lake": {
+  "bodyHash": "6dfdf038b38d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.503Z",
+  "result": null
+ },
+ "kaiwaka-northern-bass-festival": {
+  "bodyHash": "ea227efa51ee",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.738Z",
+  "result": null
+ },
+ "mumbai-fred-again-india-tour-2026": {
+  "bodyHash": "5b742a0e452f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:46.738Z",
+  "result": null
+ },
+ "lima-peru-comic-con-2026": {
+  "bodyHash": "553eb24e84e9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:47.163Z",
+  "result": null
+ },
+ "orvieto-umbria-jazz-winter": {
+  "bodyHash": "97705f404039",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:47.163Z",
+  "result": {
+   "slug": "orvieto-umbria-jazz-winter",
+   "category": "event",
+   "region": "Orvieto",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "**December 30, 2026 to January 3, 2027**"
+    }
+   ]
+  }
+ },
+ "samarkand-winter-warmth-festival-samarkand": {
+  "bodyHash": "f495ae3d7c41",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:37:54.412Z",
+  "result": null
+ },
+ "singapore-eoy-j-culture-festival-cosplay-festival": {
+  "bodyHash": "2a58303dcdf8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:06.749Z",
+  "result": null
+ },
+ "singapore-boynextdoor-knock-on-vol-2-tour": {
+  "bodyHash": "ce09cfa72034",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:07.734Z",
+  "result": null
+ },
+ "taguig-rocky-fake-it-concert-manila": {
+  "bodyHash": "efaad5208059",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:07.884Z",
+  "result": {
+   "slug": "taguig-rocky-fake-it-concert-manila",
+   "category": "event",
+   "region": "Taguig",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "He left the group in 2023 and has worked as a solo artist since then."
+    }
+   ]
+  }
+ },
+ "taipei-mr-children-taipei-concert": {
+  "bodyHash": "70f695dd8af4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:09.071Z",
+  "result": null
+ },
+ "tandil-cruce-tandilia": {
+  "bodyHash": "379c2aa792af",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:09.094Z",
+  "result": null
+ },
+ "tbilisi-nazareth-world-tour-tbilisi": {
+  "bodyHash": "9b9bca8a892b",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:09.094Z",
+  "result": null
+ },
+ "tbilisi-vienna-strauss-philharmonic-orchestra-tbilisi": {
+  "bodyHash": "2957af8fcba3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:09.094Z",
+  "result": {
+   "slug": "tbilisi-vienna-strauss-philharmonic-orchestra-tbilisi",
+   "category": "event",
+   "region": "Tbilisi",
+   "prose": [
+    {
+     "type": "foreign-fragment",
+     "quote": "gamarjoba"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "Bolt is the ride-hailing app most visitors and locals use in Tbilisi"
+    }
+   ]
+  }
+ },
+ "toronto-toronto-maple-leafs-home-games-nhl": {
+  "bodyHash": "bafc1b48c891",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:09.094Z",
+  "result": {
+   "slug": "toronto-toronto-maple-leafs-home-games-nhl",
+   "category": "event",
+   "region": "Toronto",
+   "prose": [
+    {
+     "type": "template-chatter",
+     "quote": "Here is what regulars usually do"
+    }
+   ]
+  }
+ },
+ "verona-verona-carnival": {
+  "bodyHash": "a56c36adcb3d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:09.094Z",
+  "result": null
+ },
+ "tbilisi-kasta-tbilisi-concert": {
+  "bodyHash": "39cd15449f62",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:10.328Z",
+  "result": null
+ },
+ "rome-domenica-al-museo-free-museum-sunday": {
+  "bodyHash": "85023ca0ea5a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:11.628Z",
+  "result": {
+   "slug": "rome-domenica-al-museo-free-museum-sunday",
+   "category": "event",
+   "region": "Rome",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Galleria Borghese also runs timed, reserved entry."
+    }
+   ]
+  }
+ },
+ "qingdao-badminton-asia-mixed-team-championships-2027": {
+  "bodyHash": "dd256ac70939",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:11.887Z",
+  "result": {
+   "slug": "qingdao-badminton-asia-mixed-team-championships-2027",
+   "category": "event",
+   "region": "Qingdao",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "A nation needs depth across all five to win"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Clams stir-fried with chilli (蛤蜊, *gala* in the local accent) are the city's signature."
+    }
+   ]
+  }
+ },
+ "rosario-rosario-challenger-atp-challenger-tour": {
+  "bodyHash": "725430de733e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:13.120Z",
+  "result": null
+ },
+ "tashkent-caex-horeca-uzfpt-2027": {
+  "bodyHash": "37ad9060e1d1",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:14.437Z",
+  "result": {
+   "slug": "tashkent-caex-horeca-uzfpt-2027",
+   "category": "event",
+   "region": "Tashkent",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "it is best before the pots run low"
+    }
+   ]
+  }
+ },
+ "siem-reap-angkor-trail-ultra-trail-angkor": {
+  "bodyHash": "d7120700eafb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:14.550Z",
+  "result": {
+   "slug": "siem-reap-angkor-trail-ultra-trail-angkor",
+   "category": "event",
+   "region": "Siem Reap",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "**January 23, 2027**"
+    }
+   ]
+  }
+ },
+ "tashkent-tashkent-international-winter-festival": {
+  "bodyHash": "58401f586b23",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:15.568Z",
+  "result": {
+   "slug": "tashkent-tashkent-international-winter-festival",
+   "category": "event",
+   "region": "Tashkent",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "The festival runs through January 2027, and the exact days change each year."
+    }
+   ]
+  }
+ },
+ "macau-macau-international-short-film-festival": {
+  "bodyHash": "a2967fb2e9e4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:15.701Z",
+  "result": null
+ },
+ "tigre-challenger-de-tigre-atp-challenger-tour": {
+  "bodyHash": "7964f63f2a46",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:15.955Z",
+  "result": null
+ },
+ "mumbai-lollapalooza-india": {
+  "bodyHash": "762028a4e1c9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:16.949Z",
+  "result": null
+ },
+ "manila-fiesta-senor-feast-of-the-black-nazarene-traslacion": {
+  "bodyHash": "33bc5c977336",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:17.373Z",
+  "result": null
+ },
+ "george-town-pesta-pulau-pinang-penang-festival": {
+  "bodyHash": "9e2abfbd89f1",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:38.713Z",
+  "result": null
+ },
+ "tashkent-skriptonit-tashkent-concert": {
+  "bodyHash": "3cc5a23b3370",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:40.568Z",
+  "result": {
+   "slug": "tashkent-skriptonit-tashkent-concert",
+   "category": "event",
+   "region": "Tashkent",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Skryptonite plays a solo concert"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "the show starts at 19:00"
+    },
+    {
+     "type": "template-chatter",
+     "quote": "Here is what attendees usually do"
+    }
+   ]
+  }
+ },
+ "toraja-lovely-december-toraja": {
+  "bodyHash": "e4189c6ae9e0",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:41.294Z",
+  "result": null
+ },
+ "toronto-holiday-fair-in-the-square": {
+  "bodyHash": "0865b828bdbb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:38:42.072Z",
+  "result": null
+ },
+ "tainan-moonrock-cafe": {
+  "bodyHash": "ab3635e42717",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:50.475Z",
+  "result": {
+   "slug": "tainan-moonrock-cafe",
+   "category": "trendy",
+   "region": "Tainan",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Flame whisky with bacon flavour"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Foie gras ravioli"
+    }
+   ]
+  }
+ },
+ "phnom-penh-sombok-restaurant": {
+  "bodyHash": "3ca29846ddf5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:50.565Z",
+  "result": {
+   "slug": "phnom-penh-sombok-restaurant",
+   "category": "restaurant",
+   "region": "Phnom Penh",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Sombok serves from early morning to late night, which is unusual for a chef-driven restaurant and gives you real flexibility."
+    }
+   ]
+  }
+ },
+ "san-sebastian-lotu": {
+  "bodyHash": "5e9cc2af967e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:50.565Z",
+  "result": {
+   "slug": "san-sebastian-lotu",
+   "category": "hidden-gem",
+   "region": "San Sebastian",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "lunch usually starts around 2pm and dinner rarely before 9pm"
+    }
+   ]
+  }
+ },
+ "samarkand-sirius-restaurant": {
+  "bodyHash": "4bce98abcebb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
+ },
+ "tashkent-jumanji-restaurant": {
+  "bodyHash": "cc2c2c764d22",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": {
+   "slug": "tashkent-jumanji-restaurant",
+   "category": "restaurant",
+   "region": "Tashkent",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "the Jumanji fish, the restaurant's signature plate"
+    }
+   ]
+  }
+ },
+ "tashkent-sette-restaurant-and-bar": {
+  "bodyHash": "7c644521424e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": {
+   "slug": "tashkent-sette-restaurant-and-bar",
+   "category": "trendy",
+   "region": "Tashkent",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Because it's newly established and part of a major international hotel brand"
+    }
+   ]
+  }
+ },
+ "istanbul-kinu-cafe": {
+  "bodyHash": "6a4d921fe6d7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.002Z",
+  "result": null
+ },
+ "madrid-osa": {
+  "bodyHash": "684073346ea8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "madrid-osa",
+   "category": "restaurant",
+   "region": "Madrid",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Madrileños who chase the city's best new openings don't wait for a table to magically appear (they book the moment reservations open and treat that calendar date like an appointment."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "this isn't a place to rush through before an 11pm show, so block out your evening rather than sandwiching it between other plans.) "
+    },
+    {
+     "type": "other-glaring",
+     "quote": "What followed wasn't a quiet, gradual build, OSA arrived as one of the city's genuine buzz restaurants"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "look up OSA's current address on Google Maps or the restaurant's own site right before you leave your hotel, treat this as step one of the evening, not an afterthought"
+    }
+   ]
+  }
+ },
+ "osaka-bible-club-osaka": {
+  "bodyHash": "f70ab00d1afc",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "osaka-bible-club-osaka",
+   "category": "trendy",
+   "region": "Osaka",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "a sincere thank-you to the bartender covers it. If the bar takes reservations, book a day or two ahead, especially since its Asia's 100 Best Bars listing means demand has likely picked up; walking in cold on a weekend night is the classic tourist misstep. The other common mistake is treating it like a loud group pre-game spot)"
+    }
+   ]
+  }
+ },
+ "shanghai-yu-garden": {
+  "bodyHash": "0d6159bd2569",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
+ },
+ "milan-galleria-vittorio-emanuele-ii": {
+  "bodyHash": "133b5e624d0a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
+ },
+ "new-york-times-square": {
+  "bodyHash": "ee53d90de5b2",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
+ },
+ "barcelona-park-guell": {
+  "bodyHash": "d7a0666339f8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
+ },
+ "rome-trevi-fountain": {
+  "bodyHash": "6b8f2e38c29a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "rome-trevi-fountain",
+   "category": "attraction",
+   "region": "Rome",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Nicola Salvi's design, finished in 1762 after his death"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Avoid showing up between 2pm and 9pm on a weekend"
+    }
+   ]
+  }
+ },
+ "hong-kong-nan-lian-garden": {
+  "bodyHash": "78fbe80d78a6",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "hong-kong-nan-lian-garden",
+   "category": "hidden-gem",
+   "region": "Hong Kong",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "char siu-style vegetarian dishes"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "under ten minutes on foot"
+    }
+   ]
+  }
+ },
+ "new-orleans-mother-s-restaurant": {
+  "bodyHash": "3224e2fa1f97",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "new-orleans-mother-s-restaurant",
+   "category": "restaurant",
+   "region": "New Orleans",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "debris-and-gravy breakfast plate"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "The baked ham itself, cured and slow-cooked in-house, is what put Mother's on the map decades ago"
+    }
+   ]
+  }
+ },
+ "mumbai-leopold-cafe": {
+  "bodyHash": "0db7ab95572b",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "mumbai-leopold-cafe",
+   "category": "trendy",
+   "region": "Mumbai",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "the mutton or chicken cutlets, the club sandwich, chili chicken or chicken Manchurian"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "(that long window is part of its charm, working equally as a breakfast counter, a lunch stop, and a late-night bar."
+    },
+    {
+     "type": "other-glaring",
+     "quote": "butter chicken with rumali roti"
+    }
+   ]
+  }
+ },
+ "chicago-billy-goat-tavern-the-original": {
+  "bodyHash": "1540d03c36c7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": {
+   "slug": "chicago-billy-goat-tavern-the-original",
+   "category": "restaurant",
+   "region": "Chicago",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "so the trick isn't discovery (it's timing"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Budget 30–45 minutes total"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "heaviest crush from noon to 10pm"
+    }
+   ]
+  }
+ },
+ "bilbao-cafe-bar-bilbao": {
+  "bodyHash": "01ab297407b2",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.003Z",
+  "result": null
+ },
+ "paris-les-deux-magots": {
+  "bodyHash": "92c25333a9a9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "paris-les-deux-magots",
+   "category": "trendy",
+   "region": "Paris",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "their own hot chocolate, which arrives thick and dark in a small silver pot"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "The menu leans classic French brasserie, and their own hot chocolate, which arrives thick and dark in a small silver pot."
+    }
+   ]
+  }
+ },
+ "rome-saint-peter-s-basilica": {
+  "bodyHash": "0436ed45462c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "rome-saint-peter-s-basilica",
+   "category": "attraction",
+   "region": "Rome",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "The real spike is 10am to 2pm on weekends"
+    }
+   ]
+  }
+ },
+ "jinju-jinjuseong-fortress": {
+  "bodyHash": "c3ddd151d72c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": null
+ },
+ "new-york-central-park": {
+  "bodyHash": "c5d2a1de1cbe",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "new-york-central-park",
+   "category": "attraction",
+   "region": "New York",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "1.58-mile path"
+    }
+   ]
+  }
+ },
+ "guangzhou-guangzhou-restaurant": {
+  "bodyHash": "fcd1ef105e73",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "guangzhou-guangzhou-restaurant",
+   "category": "restaurant",
+   "region": "Guangzhou",
+   "image": "NO HERO",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "isn't a discovery you stumble on by accident (it's a landmark of Cantonese cooking that's been feeding this city for generations, and the name itself (广州酒家, literally \"Guangzhou Restaurant\") tells you exactly what it's proud of representing."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "banquet dishes) whole steamed fish, clay-pot rice, double-boiled soups, that a lot of newer restaurants"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "earlier in the day (classic Cantonese dim sum staples are the draw at that hour."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "a locked door (but timing still matters for comfort."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "casual meal (this is a walk-in, take-a-numbered-ticket kind of restaurant"
+    }
+   ]
+  }
+ },
+ "lyon-les-ventres-jaunes": {
+  "bodyHash": "349a654a12f7",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "lyon-les-ventres-jaunes",
+   "category": "restaurant",
+   "region": "Lyon",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "tourist trap charging for atmosphere alone. Save room, or don't order a starter) the mains alone can be a full meal."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "pace yourself (Lyonnais meals here are built in courses, not rushed."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "Dress is casual) this is a place for eating well"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "a service charge is already included in French dining by law"
+    }
+   ]
+  }
+ },
+ "turin-mercato-centrale-torino": {
+  "bodyHash": "b061139d6f8d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "turin-mercato-centrale-torino",
+   "category": "restaurant",
+   "region": "Turin",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "tram lines 4 or 13"
+    }
+   ]
+  }
+ },
+ "chuncheon-gangchon-rail-park": {
+  "bodyHash": "b04bf1f26440",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "chuncheon-gangchon-rail-park",
+   "category": "hidden-gem",
+   "region": "Chuncheon",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(pedaling is optional on the flat and downhill sections, though you'll want to contribute on any uphill grade."
+    }
+   ]
+  }
+ },
+ "new-orleans-cafe-du-monde": {
+  "bodyHash": "51d8bc93e6d5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": null
+ },
+ "madrid-plaza-mayor": {
+  "bodyHash": "cf75f6d2edc5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": null
+ },
+ "chicago-sawada-coffee": {
+  "bodyHash": "6a5598ac2af3",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "chicago-sawada-coffee",
+   "category": "trendy",
+   "region": "Chicago",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "if you're weekend visiting, aim to arrive before 11am"
+    }
+   ]
+  }
+ },
+ "madrid-royal-palace-of-madrid": {
+  "bodyHash": "2587789d9e8c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "madrid-royal-palace-of-madrid",
+   "category": "attraction",
+   "region": "Madrid",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "even weekend mornings stay fairly full from 10am through 4pm"
+    }
+   ]
+  }
+ },
+ "xi-an-fortifications-of-xi-an": {
+  "bodyHash": "d4ad5df5ad4c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": null
+ },
+ "valencia-tapas-boatella": {
+  "bodyHash": "1a62e3012970",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "valencia-tapas-boatella",
+   "category": "restaurant",
+   "region": "Valencia",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "flan or an orange-scented arroz con leche if it's on offer that day"
+    }
+   ]
+  }
+ },
+ "hong-kong-tim-ho-wan-central": {
+  "bodyHash": "54e7ee60afcf",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "hong-kong-tim-ho-wan-central",
+   "category": "restaurant",
+   "region": "Hong Kong",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Payment is straightforward (cash or card, no tipping culture to navigate beyond a modest service charge that may already be added to the bill."
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Budget 20 to 40 minutes at the table"
+    }
+   ]
+  }
+ },
+ "suncheon-suncheon-bay-national-garden": {
+  "bodyHash": "6bb7679e9e14",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "suncheon-suncheon-bay-national-garden",
+   "category": "hidden-gem",
+   "region": "Suncheon",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Weekends fill up hard between 11am and 6pm"
+    }
+   ]
+  }
+ },
+ "san-francisco-the-buena-vista": {
+  "bodyHash": "ab2985570b8c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "san-francisco-the-buena-vista",
+   "category": "trendy",
+   "region": "San Francisco",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Skip the idea of a reservation (walk in, and if the tables are full, claim a stool at the bar, where service is often quicker anyway."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "The rookie mistake is stirring the cream into the coffee) it's meant to be sipped through"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "The crush hits hard on Saturdays and Sundays between 11am and 8pm"
+    }
+   ]
+  }
+ },
+ "florence-basilica-of-santa-croce-in-florence": {
+  "bodyHash": "a07ef6e46285",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "florence-basilica-of-santa-croce-in-florence",
+   "category": "hidden-gem",
+   "region": "Florence",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "his tomb designed by Vasari"
+    }
+   ]
+  }
+ },
+ "seattle-chihuly-garden-and-glass": {
+  "bodyHash": "6f4c4e29f3d6",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": {
+   "slug": "seattle-chihuly-garden-and-glass",
+   "category": "hidden-gem",
+   "region": "Seattle",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Thursday and Saturday it stays open until 9:30pm"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "a 100-foot glass sculpture"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "a 40-foot glass-and-steel structure with a 100-foot suspended sculpture overhead"
+    }
+   ]
+  }
+ },
+ "taiyuan-shanxi-museum": {
+  "bodyHash": "5d604f0bb004",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.004Z",
+  "result": null
+ },
+ "lyon-cafe-joyeux": {
+  "bodyHash": "559d757eb958",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "lyon-cafe-joyeux",
+   "category": "trendy",
+   "region": "Lyon",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Inside, it's compact (a counter, a handful of tables, big windows that catch the morning light off the pedestrian street."
+    },
+    {
+     "type": "other-glaring",
+     "quote": "It's unhurried without being slow) the kind of place"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Prices sit in the mid-range for central Lyon"
+    }
+   ]
+  }
+ },
+ "new-orleans-mardi-gras-world": {
+  "bodyHash": "edcb5b468399",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "new-orleans-mardi-gras-world",
+   "category": "hidden-gem",
+   "region": "New Orleans",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(an easy 10 to 15-minute walk from the Warehouse District or a short ride from the French Quarter."
+    }
+   ]
+  }
+ },
+ "paris-arc-de-triomphe": {
+  "bodyHash": "dd72e6781c14",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "paris-arc-de-triomphe",
+   "category": "attraction",
+   "region": "Paris",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Skip the surface crossing entirely (always use the underpass from Charles de Gaulle–Étoile station"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "its flame relit every evening at 6:30pm"
+    }
+   ]
+  }
+ },
+ "paris-palace-of-versailles": {
+  "bodyHash": "28aa1454e525",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "paris-basilique-du-sacre-c-ur-de-montmartre": {
+  "bodyHash": "05f988d212da",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "paris-basilique-du-sacre-c-ur-de-montmartre",
+   "category": "attraction",
+   "region": "Paris",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "then walk the residential streets just west of the basilica) Rue Cortot, Rue de l'Abreuvoir, where the crowds thin out within a couple of blocks."
+    },
+    {
+     "type": "other-glaring",
+     "quote": "those lines are typically to the side of the main entrance. Cash and card are both accepted for the paid areas."
+    }
+   ]
+  }
+ },
+ "paris-notre-dame-cathedral-of-paris": {
+  "bodyHash": "75051c7a1836",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "paris-notre-dame-cathedral-of-paris",
+   "category": "attraction",
+   "region": "Paris",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(a good option if you want to see the interior lit for evening and avoid the daytime crush. Weekend hours run a bit differently, so it's worth checking before you go. Crowd patterns are predictable here: weekday mornings through early evening stay manageable, but on Saturdays and Sundays the calm window is narrow)"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "(it's one of the most-visited religious buildings in the world, and the smart move is working around that rather than pretending otherwise."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "so it's queue-and-enter) the line moves faster than it looks"
+    }
+   ]
+  }
+ },
+ "suzhou-humble-administrator-s-garden": {
+  "bodyHash": "98c7b0dbdadf",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "suzhou-humble-administrator-s-garden",
+   "category": "hidden-gem",
+   "region": "Suzhou",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "named Wang Xianchen"
+    }
+   ]
+  }
+ },
+ "mumbai-kanheri-caves": {
+  "bodyHash": "ef0343d0d09f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "chicago-360-chicago": {
+  "bodyHash": "29c665ed372e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "chicago-360-chicago",
+   "category": "hidden-gem",
+   "region": "Chicago",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "card is standard, cash is rarely needed. There's no real dress code or etiquette quirk here, but do give the window space to people trying to line up a photo without your reflection in it) with a deck this popular"
+    }
+   ]
+  }
+ },
+ "hangzhou-lingyin-temple": {
+  "bodyHash": "709dc24aa081",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "hangzhou-lingyin-temple",
+   "category": "hidden-gem",
+   "region": "Hangzhou",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(pricing structures here have changed over the years (entry to the Feilai Feng grounds and the temple itself are sometimes ticketed separately), so confirm current admission at the gate rather than relying on what a blog told you. Bring your own incense sticks or buy the plain, unbundled ones sold near the entrance)"
+    }
+   ]
+  }
+ },
+ "paris-louvre-museum": {
+  "bodyHash": "6580b5d4028d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "paris-louvre-museum",
+   "category": "attraction",
+   "region": "Paris",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "spend twenty minutes in the Egyptian or Greek antiquities first while the entrance hall crowd clears, then loop back. Cloakrooms are free and worth using; bags and coats slow you down in the packed rooms. Payment is overwhelmingly card and mobile pay these days, and given how many people pass through daily, don't expect quiet corners in the headline galleries) the real trick"
+    }
+   ]
+  }
+ },
+ "kuala-lumpur-batu-caves": {
+  "bodyHash": "bbcf080856b5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "kuala-lumpur-batu-caves",
+   "category": "hidden-gem",
+   "region": "Kuala Lumpur",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "no taxi negotiation required. It's also one of the cheapest ways to do a major KL sight: a few ringgit each way. If you'd rather use a ride-hail app, Grab from central KL usually takes 25–40 minutes depending on traffic on the Middle Ring Road, longer during rush hour. There's no need to book anything in advance) this is an open-air public shrine"
+    }
+   ]
+  }
+ },
+ "manila-rizal-park": {
+  "bodyHash": "7f5c6a07a89f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "manila-rizal-park",
+   "category": "hidden-gem",
+   "region": "Manila",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "From the Line 2 side, Recto Station connects to Line 1 for the same route."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "Burgos), since the park is long"
+    }
+   ]
+  }
+ },
+ "washington-dc-surfside-taco-stand": {
+  "bodyHash": "907385942617",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "washington-dc-surfside-taco-stand",
+   "category": "restaurant",
+   "region": "Washington DC",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(it's cafeteria-style, meaning you order at the counter, grab a tray, and find a seat among the surf-shack decor: hanging surfboards, string lights, painted tile, picnic-style tables. The food leans classic taqueria) tacos, burritos, quesadillas, chips loaded with salsa"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "from 4pm to 11pm on Saturday and Sunday"
+    }
+   ]
+  }
+ },
+ "granada-mirador-de-san-nicolas": {
+  "bodyHash": "b3935f1344d8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "taipei-elephant-mountain": {
+  "bodyHash": "53f436f9420e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "miami-talkin-tacos-brickell": {
+  "bodyHash": "9e3ed8faa5be",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "alcaniz-parador-de-alcaniz": {
+  "bodyHash": "60d52a9a83ae",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "bhubaneswar-regional-museum-of-natural-history": {
+  "bodyHash": "deb42fcd8c6d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "bhubaneswar-regional-museum-of-natural-history",
+   "category": "hidden-gem",
+   "region": "Bhubaneswar",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "so a natural history museum can feel like an odd detour on a temple-hopping itinerary"
+    }
+   ]
+  }
+ },
+ "istanbul-grand-bazaar": {
+  "bodyHash": "5a04807d8558",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "istanbul-grand-bazaar",
+   "category": "hidden-gem",
+   "region": "Istanbul",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "plan around that if it's the only day you have free in Istanbul. Given how heavily visited it is, the real question isn't which day but which hour: arriving close to opening, before the cruise-ship and tour-bus crowds filter in from around mid-morning onward, gives you a genuinely different experience) shopkeepers still setting out displays"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "though a fairly enjoyable one. The single biggest mistake visitors make is trying to see the whole bazaar in one pass; locals treat it more like a neighborhood than an attraction, popping in for one specific errand) a repair, a gift, a specific stone"
+    }
+   ]
+  }
+ },
+ "manila-fort-santiago": {
+  "bodyHash": "26bd0fcb8a06",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "provence-abbaye-notre-dame-de-senanque": {
+  "bodyHash": "8843362e7f93",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "provence-abbaye-notre-dame-de-senanque",
+   "category": "hidden-gem",
+   "region": "Provence",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(that's the narrow window everyone is chasing, and it's also when crowds are heaviest."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "dress modestly (covered shoulders, no beachwear (you'll be turned away in swimwear straight off a Luberon lake), and don't walk into the lavender rows for photos)"
+    }
+   ]
+  }
+ },
+ "hyderabad-golconda-fort": {
+  "bodyHash": "0bcd1ad145ba",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "las-vegas-springs-preserve": {
+  "bodyHash": "b50d1bc02fd4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "ibiza-castle-of-ibiza": {
+  "bodyHash": "e893dd523996",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "ibiza-castle-of-ibiza",
+   "category": "hidden-gem",
+   "region": "Ibiza",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "There's no single ticket booth for the whole hilltop (some individual sites inside the walls (the cathedral, the museum) may charge small entry fees"
+    }
+   ]
+  }
+ },
+ "turin-baratti-milano": {
+  "bodyHash": "4f59d1c8313a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "agra-agra-fort": {
+  "bodyHash": "47702c218a0f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "agra-agra-fort",
+   "category": "hidden-gem",
+   "region": "Agra",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(this was a working fortress as much as a palace."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "a starfield) peer through the grated windows"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "avoids the line at the gate. Hiring one of the licensed guides"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "a good guide will point out details) Persian calligraphy"
+    }
+   ]
+  }
+ },
+ "san-francisco-fort-point-national-historic-site": {
+  "bodyHash": "e18455b86ff4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "bilbao-itsasmuseum-bilbao": {
+  "bodyHash": "d05243ba0a2e",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "bilbao-itsasmuseum-bilbao",
+   "category": "hidden-gem",
+   "region": "Bilbao",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "Cash and card are both accepted at the desk."
+    },
+    {
+     "type": "other-glaring",
+     "quote": "this isn't a venue that regularly sells out"
+    }
+   ]
+  }
+ },
+ "jaipur-jal-mahal": {
+  "bodyHash": "7b599e273759",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "jaipur-jal-mahal",
+   "category": "hidden-gem",
+   "region": "Jaipur",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "20-30 minutes most people spend"
+    }
+   ]
+  }
+ },
+ "san-sebastian-haizearen-orrazia": {
+  "bodyHash": "e00c8784aa6a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": null
+ },
+ "monza-reggia-di-monza": {
+  "bodyHash": "00d3232e490b",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "monza-reggia-di-monza",
+   "category": "hidden-gem",
+   "region": "Monza",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "Because weekends draw steady crowds from roughly 10am to 7pm"
+    }
+   ]
+  }
+ },
+ "lyon-parc-de-la-tete-d-or": {
+  "bodyHash": "8669022eca64",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "lyon-parc-de-la-tete-d-or",
+   "category": "hidden-gem",
+   "region": "Lyon",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "around 100,000 rose bushes across hundreds of varieties"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "19th-century Grand Ballon railings near the main entrance"
+    }
+   ]
+  }
+ },
+ "new-delhi-humayun-s-tomb": {
+  "bodyHash": "4a464feb3872",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "new-delhi-humayun-s-tomb",
+   "category": "hidden-gem",
+   "region": "New Delhi",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "there's little shade once you're past the garden treeline. Modest dress is appreciated"
+    }
+   ]
+  }
+ },
+ "siena-piazza-del-campo": {
+  "bodyHash": "37c8deb5b9ff",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "siena-piazza-del-campo",
+   "category": "hidden-gem",
+   "region": "Siena",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "built lower than Florence's towers by deliberate civic agreement, Sienese pride runs deep, but so did the old rivalry-management"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Rising from it, the Torre del Mangia climbs over 300 feet"
+    }
+   ]
+  }
+ },
+ "nice-cascade-du-chateau": {
+  "bodyHash": "92f2c0beb0cd",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "nice-cascade-du-chateau",
+   "category": "hidden-gem",
+   "region": "Nice",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "There's nothing to pay and nothing to book (this is a public park, so you simply walk in, and the free lift means there's no reason to skip the hill even if the stairs put you off."
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "it was demolished in 1706"
+    }
+   ]
+  }
+ },
+ "guangzhou-chen-clan-ancestral-hall": {
+  "bodyHash": "4dca470563ce",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "guangzhou-chen-clan-ancestral-hall",
+   "category": "hidden-gem",
+   "region": "Guangzhou",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(the entrance is essentially at street level from the station exit, a couple of minutes' walk. The full address is on Zhongshan Qi/Ba Road in Liwan District, and staff or ticket-counter signage will confirm current hours and admission on the day, since these can shift seasonally) worth a quick check before you go rather than assuming."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "(there's no need for a middleman here. Most locals treat this as a half-morning outing rather than an all-day museum crawl, then move on to lunch in one of the noodle or congee shops nearby rather than eating on-site. Etiquette is simple: keep voices down in the exhibit halls, don't touch the carved screens or lattice work no matter how tempting the texture looks, and expect to remove hats for photos in front of the main hall if a docent asks) a small courtesy that keeps the sightlines clear for everyone else."
+    }
+   ]
+  }
+ },
+ "venice-grand-canal": {
+  "bodyHash": "66ce0a7cd725",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "venice-grand-canal",
+   "category": "attraction",
+   "region": "Venice",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "it's romantic but expensive and slow, while the vaporetto gives you the same views for a fraction of the cost. Whichever you choose, stand or sit toward the bow rather than fighting for a window seat inside the cabin, and keep your ticket or pass on you) spot checks happen."
+    }
+   ]
+  }
+ },
+ "new-york-balthazar": {
+  "bodyHash": "5a41f70e9f24",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.005Z",
+  "result": {
+   "slug": "new-york-balthazar",
+   "category": "restaurant",
+   "region": "New York",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(locals treat it as a reliable special-occasion or visiting-friends spot rather than a secret, and the crowds reflect that."
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "the croissants and baguettes sold there supply half the good bakeries in the neighborhood"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "a French toast that leans custardy rather than sweet"
+    }
+   ]
+  }
+ },
+ "strasbourg-cathedrale-notre-dame-de-strasbourg": {
+  "bodyHash": "301087a6a308",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "strasbourg-cathedrale-notre-dame-de-strasbourg",
+   "category": "hidden-gem",
+   "region": "Strasbourg",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "332 spiral steps"
+    }
+   ]
+  }
+ },
+ "bordeaux-miroir-d-eau": {
+  "bodyHash": "405408b4b5eb",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "bordeaux-miroir-d-eau",
+   "category": "hidden-gem",
+   "region": "Bordeaux",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Line B (walk out and you're basically standing in it."
+    }
+   ]
+  }
+ },
+ "seattle-jack-s-fish-spot": {
+  "bodyHash": "d34427a2be68",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "seattle-jack-s-fish-spot",
+   "category": "restaurant",
+   "region": "Seattle",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "arriving before 10am solves that problem too"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "Payment is straightforward (cash or card both work, and there's no real tipping ritual beyond dropping change in the jar if the counter has one, since this is takeout-style service, not a table with a server. Ordering is simple: look at the chalkboard, know roughly what you want before you reach the counter (the line moves fast and staff appreciate a quick decision), and don't be shy about asking what's freshest that day) the answer changes with the tide and the boats."
+    }
+   ]
+  }
+ },
+ "seattle-the-pink-door": {
+  "bodyHash": "f9dfdb69183f",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "seattle-the-pink-door",
+   "category": "restaurant",
+   "region": "Seattle",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "house-made pastas and other classic dishes that regulars order on repeat. Portions are generous"
+    }
+   ]
+  }
+ },
+ "bhubaneswar-udayagiri-and-khandagiri-caves": {
+  "bodyHash": "42bcb87243f9",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "bhubaneswar-udayagiri-and-khandagiri-caves",
+   "category": "attraction",
+   "region": "Bhubaneswar",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(a double-storeyed excavation wrapped in relief carvings of battle scenes, elopements, and courtly processions, its pillared verandas still legible after two millennia of wear."
+    }
+   ]
+  }
+ },
+ "new-orleans-napoleon-house": {
+  "bodyHash": "a5ed56590ed8",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "new-orleans-napoleon-house",
+   "category": "restaurant",
+   "region": "New Orleans",
+   "prose": [
+    {
+     "type": "other-glaring",
+     "quote": "it's steady from opening straight through closing on both weekdays and weekends, but the crunch point to avoid is 3pm to 8pm on weekends"
+    }
+   ]
+  }
+ },
+ "udaipur-ambrai-ghat": {
+  "bodyHash": "a3585db3f3e5",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": null
+ },
+ "las-vegas-peppermill-restaurant-and-fireside-lounge": {
+  "bodyHash": "04807c090268",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "las-vegas-peppermill-restaurant-and-fireside-lounge",
+   "category": "restaurant",
+   "region": "Las Vegas",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "the Denver omelet and the corned beef hash are old standbys for breakfast"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "On weekends, things stay busy from mid-morning all the way through 11pm"
+    }
+   ]
+  }
+ },
+ "marseille-port-antique": {
+  "bodyHash": "4a84263f9642",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "marseille-port-antique",
+   "category": "hidden-gem",
+   "region": "Marseille",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Visiting is simple (you just walk down the steps and in, so there's nothing to plan beyond timing your visit outside the Saturday–Sunday afternoon rush. Locals tend to treat it less as a destination and more as a shortcut or a quiet breather between the Vieux-Port and the shopping streets around Rue de la République, so don't expect a crowd of history buffs) you'll often have long stretches of the path alone."
+    }
+   ]
+  }
+ },
+ "varanasi-chet-singh-ghat-varanasi": {
+  "bodyHash": "b5acf4c24d96",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "varanasi-chet-singh-ghat-varanasi",
+   "category": "hidden-gem",
+   "region": "Varanasi",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "sunrise boat rides (roughly 5:30–7am depending on the season)"
+    }
+   ]
+  }
+ },
+ "san-francisco-rich-table": {
+  "bodyHash": "19289bde6b01",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "san-francisco-rich-table",
+   "category": "restaurant",
+   "region": "San Francisco",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(nice jeans and a collared shirt fit right in, no need for a jacket. Payment is by card as the norm"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "The mistake newcomers make is treating this as a fast pre-theater dinner) kitchens like this move at their own pace"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "Weekends are a different story: the whole evening from 5 to 10pm runs steadier and fuller"
+    }
+   ]
+  }
+ },
+ "bengaluru-aquarium-paradise": {
+  "bodyHash": "ccf1c5147b02",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "bengaluru-aquarium-paradise",
+   "category": "hidden-gem",
+   "region": "Bengaluru",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "priced well into four figures"
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "people setting up 200-gallon tanks"
+    }
+   ]
+  }
+ },
+ "davao-philippine-eagle-center": {
+  "bodyHash": "38279b14321d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "davao-philippine-eagle-center",
+   "category": "hidden-gem",
+   "region": "Davao",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "Wear closed shoes (the trail is dirt and gravel, occasionally muddy after rain, and definitely not sandal-friendly."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "Move slowly and quietly near the enclosures) sudden noise"
+    }
+   ]
+  }
+ },
+ "granada-generalife": {
+  "bodyHash": "4cfbec5e0c61",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": null
+ },
+ "chicago-navy-pier": {
+  "bodyHash": "5983d4db50bd",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "chicago-navy-pier",
+   "category": "attraction",
+   "region": "Chicago",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(the crowd thickens, the lake wind picks up, and the skyline suddenly opens up behind you as Lake Michigan spreads out to the horizon."
+    }
+   ]
+  }
+ },
+ "kaohsiung-dome-of-light": {
+  "bodyHash": "ca0d1479037a",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "kaohsiung-dome-of-light",
+   "category": "hidden-gem",
+   "region": "Kaohsiung",
+   "prose": [
+    {
+     "type": "invented-specifics",
+     "quote": "budget 20–30 minutes if you want to walk the full circle"
+    }
+   ]
+  }
+ },
+ "los-angeles-urth-caffe": {
+  "bodyHash": "34e09bb29062",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "los-angeles-urth-caffe",
+   "category": "trendy",
+   "region": "Los Angeles",
+   "image": "NO HERO"
+  }
+ },
+ "taipei-din-tai-fung-101": {
+  "bodyHash": "993ed1fd5b43",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "taipei-din-tai-fung-101",
+   "category": "restaurant",
+   "region": "Taipei",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(the basement level (B1)."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "rather than making it a dedicated trip."
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "and moving briskly through your meal is normal here, not rude."
+    },
+    {
+     "type": "invented-specifics",
+     "quote": "crab roe and pork xiaolongbao if it's on the menu"
+    }
+   ]
+  }
+ },
+ "los-angeles-hollywood-walk-of-fame": {
+  "bodyHash": "f97b580e7b96",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "los-angeles-hollywood-walk-of-fame",
+   "category": "attraction",
+   "region": "Los Angeles",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "come early in the morning) the street vendors"
+    }
+   ]
+  }
+ },
+ "chuncheon-1-5-dakgalbi": {
+  "bodyHash": "92a1d7da2cf4",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-05T18:39:53.006Z",
+  "result": {
+   "slug": "chuncheon-1-5-dakgalbi",
+   "category": "restaurant",
+   "region": "Chuncheon",
+   "image": "NO HERO",
+   "prose": [
+    {
+     "type": "broken-markdown",
+     "quote": "(you're missing the reason people make the trip. 1.5 Dakgalbi has earned a strong reputation"
+    },
+    {
+     "type": "broken-markdown",
+     "quote": "It's not a quiet insider secret) this is a well-known address"
+    },
+    {
+     "type": "other-glaring",
+     "quote": "try to avoid arriving between 5pm and 10pm on Saturdays and Sundays"
     }
    ]
   }
