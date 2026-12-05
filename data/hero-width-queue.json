@@ -4069,7 +4069,14 @@
   "yellowknife-down-to-earth-gallery\u0001https://fastly.4sqi.net/img/general/original/1412192497_Dpj9wxDNv2wWC3Z53SEg5F2kZzkugHI404fiEbWyPJU.jpg": 1440,
   "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
   "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920,
-  "san-sebastian-lotu\u0001https://fastly.4sqi.net/img/general/original/7929232_ZH6CkHzpk2U2IhxsE0uS9PvtPR_eVk1hDnG_rjs2y2I.jpg": 1440
+  "san-sebastian-lotu\u0001https://fastly.4sqi.net/img/general/original/7929232_ZH6CkHzpk2U2IhxsE0uS9PvtPR_eVk1hDnG_rjs2y2I.jpg": 1440,
+  "annecy-point-de-vue-col-pre-vernet\u0001https://fastly.4sqi.net/img/general/original/139754969_SBIOJsKCXG4rvhQzDHmsBmSpbExEI9XtXBtXxXgOPVg.jpg": 1080,
+  "cusco-museo-maximo-laura\u0001https://fastly.4sqi.net/img/general/original/1968204_qFFF6o6TRKXC4nAFzvWFj0C4Zb6zLdWDgPfZq9NgFSI.jpg": 1920,
+  "kaohsiung-t-o-p-pre-studio-2026-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Kaohsiung_Arena_20151206.jpg/3840px-Kaohsiung_Arena_20151206.jpg": 3840,
+  "kobe-1003-sensan\u0001https://fastly.4sqi.net/img/general/original/2657919_tA1ZsQDovF7pgg_Mto0bDIxL2o2JTlDo4zROdMKliiY.jpg": 1920,
+  "london-gingerbread-city-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/8/82/River_Thames_riverside_park_with_London_skyline_at_Vauxhall-2026.jpg": 1600,
+  "makassar-gravity-sky-lounge\u0001https://fastly.4sqi.net/img/general/original/97140_06JVarXZvknrw9Pvz2PAowLTDFKa8Cfq65MMjnfvu2o.jpg": 1920,
+  "whistler-vallea-lumina\u0001https://fastly.4sqi.net/img/general/original/406244_xKqACFDCMa_Yuznmwy0Tm5u8urjiCQVWGuIl1QXyblI.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4610,7 +4617,13 @@
    "attempts": 0,
    "nextTry": "2026-12-01",
    "flaggedAt": "2026-12-01"
+  },
+  "annecy-point-de-vue-col-pre-vernet": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-05",
+   "flaggedAt": "2026-12-05"
   }
  },
- "updated": "2026-12-04T19:37:41.501Z"
+ "updated": "2026-12-05T07:57:14.676Z"
 }
