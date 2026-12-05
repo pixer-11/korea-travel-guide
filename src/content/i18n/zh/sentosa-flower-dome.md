@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: sentosa-flower-dome
-srcHash: '4167216457f1'
+srcHash: 'a7be4faabaf8'
 title: 花穹：滨海湾旅行指南（4.7★）
-description: 花穹坐落于滨海湾花园，是世界上最大的无柱温室，地址为18 Marina Gardens Dr，位于滨海湾南花园（Bay South）一侧。4.7★（26,669条评价）——看看游客怎么说，附开放时间和游览建议。
+description: 花穹坐落于滨海湾花园，是世界上最大的无柱温室，地址为18 Marina Gardens Dr，位于滨海湾南花园（Bay South）一侧。4.7★（27,028条评价）——看看游客怎么说，附开放时间和游览建议。
 quickAnswer: 花穹坐落于滨海湾花园，是世界上最大的无柱温室，地址为18 Marina Gardens Dr，位于滨海湾南花园（Bay South）一侧。这里每天9点到21点开放，由于人气很高，建议选在工作日早上刚开门时或18点以后前往，可以避开旅行团。逛完种有橄榄树、猴面包树和沙漠多肉植物的主题花园，通常需要花上45到75分钟。
 faq:
   - q: 花穹真的在圣淘沙岛上吗？

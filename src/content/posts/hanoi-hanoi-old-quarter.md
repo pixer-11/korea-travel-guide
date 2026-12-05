@@ -29,7 +29,7 @@ place:
   name: Hanoi Old Quarter
   address: 'P. Hàng Ngang, Hàng Đào, Hoàn Kiếm, Hà Nội 100000, Vietnam'
   rating: 4.6
-  userRatingsTotal: 10189
+  userRatingsTotal: 10831
   googleMapsUrl: >-
     https://maps.google.com/?cid=6436514622737634446&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       like the Ancient House at 87 Ma May, charge a small admission fee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

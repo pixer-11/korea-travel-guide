@@ -4,7 +4,7 @@ description: >-
   Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace
   site, is the single best place to understand the Silla Kingdom's thousand-year
   run as a royal capital — plan on two to three hours for the main halls and
-  outdoor grounds. 4.6★ (13,323 reviews) — what visitors say, hours, and tips.
+  outdoor grounds. 4.6★ (13,520 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: attraction
@@ -25,9 +25,9 @@ gallery:
 place:
   id: ChIJRawRj0NOZjURV-Bwn4zSng4
   name: Gyeongju National Museum
-  address: "186 Iljeong-ro, Gyeongju, Gyeongsangbuk-do, South Korea"
+  address: '186 Iljeong-ro, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 13323
+  userRatingsTotal: 13520
   googleMapsUrl: >-
     https://maps.google.com/?cid=1053510864263503959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -35,8 +35,12 @@ place:
   lng: 129.2278919
   busyness:
     updated: 2026-08-05T00:00:00.000Z
-    weekdayQuiet: [10, 17]
-    weekendQuiet: [18, 19]
+    weekdayQuiet:
+      - 10
+      - 17
+    weekendQuiet:
+      - 18
+      - 19
     weekendBusy:
       - 11
       - 12
@@ -46,7 +50,7 @@ place:
       - 16
       - 17
     venueId: ven_34676e537a346e77422d5652556a5a4f4e306a527761524a496843
-  phone: '+82 54-740-7500'
+  phone: +82 54-740-7500
   openingHours:
     - 'Monday: 10:00 AM – 6:00 PM'
     - 'Tuesday: 10:00 AM – 6:00 PM'
@@ -93,7 +97,7 @@ faq:
       half-day loop with the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 You come up the long approach road off Iljeong-ro and the first thing that registers is how much space the museum gives itself, lawns, pine trees, a reflecting pond, and low stone-and-glass pavilions arranged so no single building dominates. That restraint is deliberate. Everything here exists to point back to Silla, the kingdom that ruled from Gyeongju for close to a thousand years, and the museum treats its objects like the relics of a still-living capital rather than dusty curiosities in glass boxes.
 

@@ -1,6 +1,8 @@
 ---
 title: 'Tofrom Yaesu: Tokyo Travel Guide'
-description: 'Tofrom Yaesu in Tokyo, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: >-
+  Tofrom Yaesu in Tokyo, Japan — a new/trending spot: what it is, where it is,
+  and how to visit.
 country: Japan
 region: Tokyo
 category: trendy
@@ -8,39 +10,64 @@ pubDate: '2026-09-02'
 tags:
   - tokyo
   - new & trending
-quickAnswer: Tofrom Yaesu is the new mixed-use complex built directly into Tokyo Station's Yaesu side, opening September 10, 2026, with 68 restaurants and shops packed under one roof. It's the move if you want a serious meal (there's a 170-year-old kappo house and Michelin-starred tempura and yakitori) without leaving the station concourse. Go on a weekday lunch or early evening before the shinkansen rush to actually get a table.
+quickAnswer: >-
+  Tofrom Yaesu is the new mixed-use complex built directly into Tokyo Station's
+  Yaesu side, opening September 10, 2026, with 68 restaurants and shops packed
+  under one roof. It's the move if you want a serious meal (there's a
+  170-year-old kappo house and Michelin-starred tempura and yakitori) without
+  leaving the station concourse. Go on a weekday lunch or early evening before
+  the shinkansen rush to actually get a table.
 faq:
   - q: Where exactly is Tofrom Yaesu located?
-    a: It's built directly into the Yaesu side of Tokyo Station, connected to the station itself rather than a separate nearby building. Follow Yaesu-side signage once you're inside the station.
+    a: >-
+      It's built directly into the Yaesu side of Tokyo Station, connected to the
+      station itself rather than a separate nearby building. Follow Yaesu-side
+      signage once you're inside the station.
   - q: When does Tofrom Yaesu open?
-    a: September 10, 2026. As with any new opening, double-check that individual restaurants inside are running on day one, since some tenants in large complexes stagger their openings.
+    a: >-
+      September 10, 2026. As with any new opening, double-check that individual
+      restaurants inside are running on day one, since some tenants in large
+      complexes stagger their openings.
   - q: Do I need a reservation to eat there?
-    a: Almost certainly yes for the standout spots, the 170-year-old kappo restaurant and the Michelin-starred tempura and yakitori venues, since counter-style formats like these typically run on limited seating. Confirm booking channels closer to opening.
+    a: >-
+      Almost certainly yes for the standout spots, the 170-year-old kappo
+      restaurant and the Michelin-starred tempura and yakitori venues, since
+      counter-style formats like these typically run on limited seating. Confirm
+      booking channels closer to opening.
   - q: What's the best time to visit to avoid crowds?
-    a: Aim for a weekday after the morning commuter rush or an early evening sitting before the after-work crowd, since the complex sits inside Tokyo Station's normal commuter and shinkansen traffic patterns.
+    a: >-
+      Aim for a weekday after the morning commuter rush or an early evening
+      sitting before the after-work crowd, since the complex sits inside Tokyo
+      Station's normal commuter and shinkansen traffic patterns.
   - q: Is Tofrom Yaesu good for a quick meal before catching a shinkansen?
-    a: It can be, but the standout restaurants (kappo, tempura, yakitori) are course-based and unhurried by design, so build in real buffer time rather than treating it as grab-and-go.
+    a: >-
+      It can be, but the standout restaurants (kappo, tempura, yakitori) are
+      course-based and unhurried by design, so build in real buffer time rather
+      than treating it as grab-and-go.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/24451503_eXn1dSqtqkFxu0s6Oa5BVykpxsu7WhXzJvWkArT04dE.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/24451503_eXn1dSqtqkFxu0s6Oa5BVykpxsu7WhXzJvWkArT04dE.jpg
   credit: 'Photo: Foursquare user content (TOFROM YAESU)'
   license: foursquare
-  source: https://foursquare.com/v/69b607393b24f162760af339
+  source: 'https://foursquare.com/v/69b607393b24f162760af339'
   focus:
     x: 55
     'y': 40
 place:
   id: ChIJJ_HnLACLGGARTzGXYmGYym8
   name: TOFROM YAESU TOWER
-  address: 1-chōme-6-1 Yaesu, Chuo City, Tokyo 103-0028, Japan
+  address: '1-chōme-6-1 Yaesu, Chuo City, Tokyo 103-0028, Japan'
   rating: 3.8
-  userRatingsTotal: 97
-  googleMapsUrl: https://maps.google.com/?cid=8055418427538878799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 186
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8055418427538878799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.681281999999996
   lng: 139.77072049999998
 draft: true
 heldReason: rating
+updatedDate: '2026-12-05'
 ---
 
 Tokyo Station has always been a place people pass through, not linger in. Tofrom Yaesu is the district's attempt to flip that: a purpose-built complex fused to the station's Yaesu side, holding 68 restaurants and shops behind one address, opening September 10, 2026.

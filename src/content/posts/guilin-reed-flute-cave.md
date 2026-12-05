@@ -29,7 +29,7 @@ place:
     1 Lu Di Lu, Xiu Feng Qu, Gui Lin Shi, Guang Xi Zhuang Zu Zi Zhi Qu, China,
     541002
   rating: 4.4
-  userRatingsTotal: 362
+  userRatingsTotal: 383
   googleMapsUrl: >-
     https://maps.google.com/?cid=6756866672255507546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       back toward central Guilin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 ## Why go
 

@@ -3,7 +3,7 @@ title: 'Seongdong Market: Gyeongju Travel Guide (4.1★)'
 description: >-
   Seongdong Market is Gyeongju's old-town covered market near the train area — a
   working, unglamorous food-and-produce market rather than a tourist attraction,
-  open daily 5am–7pm. 4.1★ (2,405 reviews) — what visitors say, hours, and tips.
+  open daily 5am–7pm. 4.1★ (2,423 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: hidden-gem
@@ -16,7 +16,7 @@ heroImage:
   source: 'https://commons.wikimedia.org/w/index.php?curid=10020351'
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
   - url: >-
       https://upload.wikimedia.org/wikipedia/commons/6/68/Korea-Gyeongju-Seongdong_Market-Matsutake_shop-01E.jpg
@@ -29,7 +29,7 @@ place:
   name: Seongdong Market
   address: '11 Wonhwa-ro 281beon-gil, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.1
-  userRatingsTotal: 2405
+  userRatingsTotal: 2423
   googleMapsUrl: >-
     https://maps.google.com/?cid=5743562567584635626&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,9 +83,9 @@ faq:
       days listed.
   - q: When is the quietest time to visit?
     a: >-
-      Foot-traffic data shows it is calmest between 7am and 9am and between 6pm and 7pm on
-      both weekdays and weekends. For the easiest browsing, aim for a weekday
-      morning between 7am and 9am.
+      Foot-traffic data shows it is calmest between 7am and 9am and between 6pm
+      and 7pm on both weekdays and weekends. For the easiest browsing, aim for a
+      weekday morning between 7am and 9am.
   - q: When should I avoid going?
     a: >-
       Weekend afternoons between 10am and 6pm are the busiest stretch, when
@@ -102,7 +102,7 @@ faq:
       stall, and pick up snacks or produce to take with you.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why Seongdong Market is worth the detour

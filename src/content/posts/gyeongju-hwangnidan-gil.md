@@ -24,8 +24,8 @@ place:
   id: ChIJA8nY8ExPZjURPC-8kcf4l4E
   name: Hwangnidan-gil Street
   address: 'South Korea, Gyeongsangbuk-do, Gyeongju, 황남동 Poseok-ro, 일대'
-  rating: 4.2
-  userRatingsTotal: 7791
+  rating: 4.3
+  userRatingsTotal: 7933
   googleMapsUrl: >-
     https://maps.google.com/?cid=9338205888403222332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       taxi ride further out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 ## Why go
 

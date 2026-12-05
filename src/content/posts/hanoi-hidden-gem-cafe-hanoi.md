@@ -27,7 +27,7 @@ place:
   name: Hidden Gem Cafe Hanoi
   address: '1 Hàng Mắm, Phố cổ Hà Nội, Hoàn Kiếm, Hà Nội 10000, Vietnam'
   rating: 4.8
-  userRatingsTotal: 4483
+  userRatingsTotal: 4868
   googleMapsUrl: >-
     https://maps.google.com/?cid=10116230245087341686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -55,7 +55,7 @@ place:
       - 19
       - 20
     venueId: ven_77495a52384d552d786d645245544e724b69326553636a4a496843
-  priceLevel: 1
+  priceLevel: 2
   phone: +84 962 011 540
   openingHours:
     - 'Monday: 7:00 AM – 10:00 PM'
@@ -102,7 +102,7 @@ faq:
       streets are all within a few minutes' walk, making it easy to fold into a
       broader Old Quarter walking route.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

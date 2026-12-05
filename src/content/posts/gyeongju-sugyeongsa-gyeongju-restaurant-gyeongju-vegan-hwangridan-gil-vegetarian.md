@@ -21,7 +21,7 @@ place:
   name: Sugyeongsa
   address: '4-1 Sajeong-dong, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.9
-  userRatingsTotal: 286
+  userRatingsTotal: 378
   googleMapsUrl: >-
     https://maps.google.com/?cid=4024495193424719619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -74,7 +74,7 @@ faq:
       you're already based near Hwangridan-gil, it's walkable.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why Sugyeongsa stands out

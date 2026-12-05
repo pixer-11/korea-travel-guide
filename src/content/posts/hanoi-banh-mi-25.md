@@ -3,7 +3,7 @@ title: 'Banh Mi 25: Where to Eat in Hanoi'
 description: >-
   Banh Mi 25, at 25 Hàng Cá in Hanoi's Old Quarter, is one of the city's most
   popular banh mi stalls — a cheap, fast, no-frills sandwich stop with a huge
-  menu and simple seating across the street. 4.5★ (17,284 reviews) — what
+  menu and simple seating across the street. 4.5★ (18,267 reviews) — what
   visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
@@ -23,8 +23,8 @@ place:
   name: Banh Mi 25
   address: '25 P. Hàng Cá, Phố cổ Hà Nội, Hoàn Kiếm, Hà Nội 100000, Vietnam'
   rating: 4.5
-  userRatingsTotal: 17284
-  priceLevel: 1
+  userRatingsTotal: 18267
+  priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=17004396853142544051&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       daikon and carrot, cucumber, herbs, and a chili sauce dash — ask for it
       'cay' if you want extra spice.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

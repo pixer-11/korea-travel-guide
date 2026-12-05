@@ -1,59 +1,82 @@
 ---
-title: "Odori Park: Sapporo Travel Guide (4.5★)"
-description: "Odori Park is the long green spine that splits central Sapporo into north and south, running from Odori Station out to the TV Tower at Nishi 1-chome. 4.5★ (3,721 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Sapporo"
-category: "attraction"
-pubDate: "2026-09-02T10:42:31.960Z"
+title: 'Odori Park: Sapporo Travel Guide (4.5★)'
+description: >-
+  Odori Park is the long green spine that splits central Sapporo into north and
+  south, running from Odori Station out to the TV Tower at Nishi 1-chome. 4.5★
+  (4,079 reviews) — what visitors say, hours, and tips.
+country: Japan
+region: Sapporo
+category: attraction
+pubDate: '2026-09-02T10:42:31.960Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hokkaido_Sapporo_Odori_Park.jpg/1920px-Hokkaido_Sapporo_Odori_Park.jpg"
-  credit: "Photo: Nkns / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Hokkaido_Sapporo_Odori_Park.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hokkaido_Sapporo_Odori_Park.jpg/1920px-Hokkaido_Sapporo_Odori_Park.jpg
+  credit: 'Photo: Nkns / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hokkaido_Sapporo_Odori_Park.jpg'
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Odori_Park_in_Sapporo_-_Hokkaido_Prefecture_at_night_in_March_2026.jpg/3840px-Odori_Park_in_Sapporo_-_Hokkaido_Prefecture_at_night_in_March_2026.jpg"
-    credit: "Photo: contri / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Odori_Park_in_Sapporo_-_Hokkaido_Prefecture_at_night_in_March_2026.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Odori_Park_in_Sapporo_-_Hokkaido_Prefecture_at_night_in_March_2026.jpg/3840px-Odori_Park_in_Sapporo_-_Hokkaido_Prefecture_at_night_in_March_2026.jpg
+    credit: 'Photo: contri / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Odori_Park_in_Sapporo_-_Hokkaido_Prefecture_at_night_in_March_2026.jpg
 place:
-  id: "ChIJKdPFSFEpC18RnuAg7TaybA4"
-  name: "Odori Park"
-  address: "Japan, 〒060-0042 北海道札幌市中央区大通西１〜１２丁目"
+  id: ChIJKdPFSFEpC18RnuAg7TaybA4
+  name: Odori Park
+  address: 'Japan, 〒060-0042 北海道札幌市中央区大通西１〜１２丁目'
   rating: 4.5
-  userRatingsTotal: 3721
-  googleMapsUrl: "https://maps.google.com/?cid=1039401562992074910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 4079
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1039401562992074910&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.060752099999995
   lng: 141.3544308
-  phone: "+81 11-251-0438"
+  phone: +81 11-251-0438
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "sapporo"
-  - "park"
-quickAnswer: "Odori Park is the long green spine that splits central Sapporo into north and south, running from Odori Station out to the TV Tower at Nishi 1-chome. It's open 24 hours and free to walk any day of the year. Best time is early morning for empty benches, or February for the Snow Festival crowds it's famous for."
+  - sapporo
+  - park
+quickAnswer: >-
+  Odori Park is the long green spine that splits central Sapporo into north and
+  south, running from Odori Station out to the TV Tower at Nishi 1-chome. It's
+  open 24 hours and free to walk any day of the year. Best time is early morning
+  for empty benches, or February for the Snow Festival crowds it's famous for.
 faq:
-  - q: "How do I get to Odori Park?"
-    a: "Take the subway to Odori Station (Namboku, Tozai, or Toho lines); the station connects directly underground to the park's midsection."
-  - q: "Is there an entrance fee?"
-    a: "No, the park itself is free and open 24 hours. Only the TV Tower observation deck and select ticketed festival events cost extra."
-  - q: "When is the best time to visit?"
-    a: "For a quiet walk, early morning on an ordinary day works well. For the famous Sapporo Snow Festival, come in February, but expect heavy crowds."
-  - q: "How long should I spend there?"
-    a: "A straight walk end to end takes 20-30 minutes; add extra time for the TV Tower, food carts, or festival exhibits."
-  - q: "What's nearby?"
-    a: "The Sapporo TV Tower sits at the eastern end, the Clock Tower is a few blocks north, and the Botanical Garden is near the western end of the park."
+  - q: How do I get to Odori Park?
+    a: >-
+      Take the subway to Odori Station (Namboku, Tozai, or Toho lines); the
+      station connects directly underground to the park's midsection.
+  - q: Is there an entrance fee?
+    a: >-
+      No, the park itself is free and open 24 hours. Only the TV Tower
+      observation deck and select ticketed festival events cost extra.
+  - q: When is the best time to visit?
+    a: >-
+      For a quiet walk, early morning on an ordinary day works well. For the
+      famous Sapporo Snow Festival, come in February, but expect heavy crowds.
+  - q: How long should I spend there?
+    a: >-
+      A straight walk end to end takes 20-30 minutes; add extra time for the TV
+      Tower, food carts, or festival exhibits.
+  - q: What's nearby?
+    a: >-
+      The Sapporo TV Tower sits at the eastern end, the Clock Tower is a few
+      blocks north, and the Botanical Garden is near the western end of the
+      park.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-05'
 ---
 
 ## Layout and how to navigate it

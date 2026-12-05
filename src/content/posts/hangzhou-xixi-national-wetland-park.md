@@ -1,52 +1,81 @@
 ---
-title: "Xixi National Wetland Park: Hangzhou Travel Guide (4.5★)"
-description: "Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds and old fishing villages on Hangzhou's western edge — open daily 7:30am–6:30pm. 4.5★ (210 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Hangzhou"
-category: "attraction"
-pubDate: "2026-08-06T10:23:30.773Z"
+title: 'Xixi National Wetland Park: Hangzhou Travel Guide (4.5★)'
+description: >-
+  Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds
+  and old fishing villages on Hangzhou's western edge — open daily
+  7:30am–6:30pm. 4.5★ (221 reviews) — what visitors say, hours, and tips.
+country: China
+region: Hangzhou
+category: attraction
+pubDate: '2026-08-06T10:23:30.773Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Xixi_Wetland_Park%2C_Hangzhou%2C_China.jpg/1920px-Xixi_Wetland_Park%2C_Hangzhou%2C_China.jpg"
-  credit: "Photo: Yoshi Canopus / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Xixi_Wetland_Park,_Hangzhou,_China.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Xixi_Wetland_Park%2C_Hangzhou%2C_China.jpg/1920px-Xixi_Wetland_Park%2C_Hangzhou%2C_China.jpg
+  credit: 'Photo: Yoshi Canopus / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Xixi_Wetland_Park,_Hangzhou,_China.jpg
 gallery: []
 place:
-  id: "ChIJi12LoKBkSzQRi81B9em3LvM"
-  name: "Xixi National Wetland Park"
-  address: "China, Zhe Jiang Sheng, Hang Zhou Shi, Xi Hu Qu, 天目山路518号 邮政编码: 310023"
+  id: ChIJi12LoKBkSzQRi81B9em3LvM
+  name: Xixi National Wetland Park
+  address: 'China, Zhe Jiang Sheng, Hang Zhou Shi, Xi Hu Qu, 天目山路518号 邮政编码: 310023'
   rating: 4.5
-  userRatingsTotal: 210
-  googleMapsUrl: "https://maps.google.com/?cid=17523145415615171979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 221
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17523145415615171979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.268055999999998
   lng: 120.06629
-  phone: "+86 571 8810 6789"
+  phone: +86 571 8810 6789
   openingHours:
-    - "Monday: 7:30 AM – 6:30 PM"
-    - "Tuesday: 7:30 AM – 6:30 PM"
-    - "Wednesday: 7:30 AM – 6:30 PM"
-    - "Thursday: 7:30 AM – 6:30 PM"
-    - "Friday: 7:30 AM – 6:30 PM"
-    - "Saturday: 7:30 AM – 6:30 PM"
-    - "Sunday: 7:30 AM – 6:30 PM"
+    - 'Monday: 7:30 AM – 6:30 PM'
+    - 'Tuesday: 7:30 AM – 6:30 PM'
+    - 'Wednesday: 7:30 AM – 6:30 PM'
+    - 'Thursday: 7:30 AM – 6:30 PM'
+    - 'Friday: 7:30 AM – 6:30 PM'
+    - 'Saturday: 7:30 AM – 6:30 PM'
+    - 'Sunday: 7:30 AM – 6:30 PM'
 tags:
-  - "hangzhou"
-  - "park"
-quickAnswer: "Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds and old fishing villages on Hangzhou's western edge — open daily 7:30am–6:30pm. Give it a half-day to a full day, ideally by boat, and go in the early morning to have the boardwalks mostly to yourself. It's a quieter alternative to West Lake, so pace and season matter more than fighting crowds here."
+  - hangzhou
+  - park
+quickAnswer: >-
+  Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds
+  and old fishing villages on Hangzhou's western edge — open daily
+  7:30am–6:30pm. Give it a half-day to a full day, ideally by boat, and go in
+  the early morning to have the boardwalks mostly to yourself. It's a quieter
+  alternative to West Lake, so pace and season matter more than fighting crowds
+  here.
 faq:
-  - q: "How do I get to Xixi National Wetland Park from central Hangzhou?"
-    a: "Taxi or ride-hail to the Main Gate (Zhengmen) on Tianmushan Road takes roughly 25–40 minutes from West Lake depending on traffic. Local buses also run along Tianmushan Road, but confirm the current route with your hotel before heading out."
-  - q: "How long should I spend at Xixi?"
-    a: "A half-day covers the highlights via boat and boardwalk; a full day lets you add the Wetland Museum, a teahouse stop, and a slower loop through Qiushui'an without rushing."
-  - q: "What are the opening hours?"
-    a: "The park is open daily from 7:30am to 6:30pm, with no variation by day of the week — good for planning either an early morning or a late-afternoon visit."
-  - q: "When is the best time to avoid crowds?"
-    a: "Early morning right at the 7:30am opening is calmest, especially on weekdays outside Chinese public holidays. Weekends and holiday periods bring noticeably more visitors to the boat docks and main boardwalks."
-  - q: "Is Xixi worth visiting if I've already seen West Lake?"
-    a: "Yes — it's a genuinely different experience: quieter, wilder, and centered on canals and fishing villages rather than lake views, and it remains far less visited than West Lake despite its size and rating."
+  - q: How do I get to Xixi National Wetland Park from central Hangzhou?
+    a: >-
+      Taxi or ride-hail to the Main Gate (Zhengmen) on Tianmushan Road takes
+      roughly 25–40 minutes from West Lake depending on traffic. Local buses
+      also run along Tianmushan Road, but confirm the current route with your
+      hotel before heading out.
+  - q: How long should I spend at Xixi?
+    a: >-
+      A half-day covers the highlights via boat and boardwalk; a full day lets
+      you add the Wetland Museum, a teahouse stop, and a slower loop through
+      Qiushui'an without rushing.
+  - q: What are the opening hours?
+    a: >-
+      The park is open daily from 7:30am to 6:30pm, with no variation by day of
+      the week — good for planning either an early morning or a late-afternoon
+      visit.
+  - q: When is the best time to avoid crowds?
+    a: >-
+      Early morning right at the 7:30am opening is calmest, especially on
+      weekdays outside Chinese public holidays. Weekends and holiday periods
+      bring noticeably more visitors to the boat docks and main boardwalks.
+  - q: Is Xixi worth visiting if I've already seen West Lake?
+    a: >-
+      Yes — it's a genuinely different experience: quieter, wilder, and centered
+      on canals and fishing villages rather than lake views, and it remains far
+      less visited than West Lake despite its size and rating.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-05'
 ---
 ## Why Xixi feels different from anywhere else in Hangzhou
 

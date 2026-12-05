@@ -28,7 +28,7 @@ place:
   name: Halong Bay
   address: 'X27X+Q63, Bai Chay, Quang Ninh, Vietnam'
   rating: 4.8
-  userRatingsTotal: 93
+  userRatingsTotal: 115
   googleMapsUrl: >-
     https://maps.google.com/?cid=7811676735986183028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +70,7 @@ faq:
       departs from.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## What you're actually looking at

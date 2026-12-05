@@ -2,7 +2,7 @@
 title: 'Quang Ninh Museum: Ha Long Bay Travel Guide (4.5★)'
 description: >-
   Quang Ninh Museum sits on Tran Quoc Nghiem road along Ha Long's waterfront,
-  easily combined with a Ha Long Bay boat trip. 4.5★ (12,101 reviews) — what
+  easily combined with a Ha Long Bay boat trip. 4.5★ (12,331 reviews) — what
   visitors say, hours, and tips.
 country: Vietnam
 region: Ha Long Bay
@@ -23,7 +23,7 @@ place:
   name: Quang Ninh Museum
   address: 'Trần Quốc Nghiễn, Hồng Gai, Quảng Ninh, Vietnam'
   rating: 4.5
-  userRatingsTotal: 12101
+  userRatingsTotal: 12331
   googleMapsUrl: >-
     https://maps.google.com/?cid=18296984995193476482&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       feasible add-ons for the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

@@ -1,60 +1,87 @@
 ---
-title: "Flower Dome: Marina Bay Travel Guide (4.7★)"
-description: "Flower Dome at Gardens by the Bay is the world's largest columnless glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina Bay. 4.7★ (26,669 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Marina Bay"
-category: "attraction"
-pubDate: "2026-09-02T10:44:58.353Z"
+title: 'Flower Dome: Marina Bay Travel Guide (4.7★)'
+description: >-
+  Flower Dome at Gardens by the Bay is the world's largest columnless
+  glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina
+  Bay. 4.7★ (27,028 reviews) — what visitors say, hours, and tips.
+country: Singapore
+region: Marina Bay
+category: attraction
+pubDate: '2026-09-02T10:44:58.353Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Flower_Dome_%28II%29.jpg/3840px-Flower_Dome_%28II%29.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Flower_Dome_%28II%29.jpg/3840px-Flower_Dome_%28II%29.jpg
   credit: 'Photo: Supanut Arunoprayote / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Flower_Dome_(II).jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Flower_Dome_(II).jpg'
   via: act
   focus:
     x: 50
     'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Flower_Dome_y_Gardens_by_the_Bay%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_29.jpg/3840px-Flower_Dome_y_Gardens_by_the_Bay%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_29.jpg"
-    credit: "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Flower_Dome_y_Gardens_by_the_Bay,_Marina_Bay,_Singapur,_2023-08-17,_DD_29.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Flower_Dome_y_Gardens_by_the_Bay%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_29.jpg/3840px-Flower_Dome_y_Gardens_by_the_Bay%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_29.jpg
+    credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Flower_Dome_y_Gardens_by_the_Bay,_Marina_Bay,_Singapur,_2023-08-17,_DD_29.jpg
 place:
-  id: "ChIJPYrvewEZ2jERK-pztVWcDig"
-  name: "Flower Dome"
-  address: "18 Marina Gardens Dr, Singapore 018953"
+  id: ChIJPYrvewEZ2jERK-pztVWcDig
+  name: Flower Dome
+  address: '18 Marina Gardens Dr, Singapore 018953'
   rating: 4.7
-  userRatingsTotal: 26669
-  googleMapsUrl: "https://maps.google.com/?cid=2886416303121492523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 27028
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2886416303121492523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.2846292
   lng: 103.86469749999999
-  phone: "+65 6420 6848"
+  phone: +65 6420 6848
   openingHours:
-    - "Monday: 9:00 AM – 9:00 PM"
-    - "Tuesday: 9:00 AM – 9:00 PM"
-    - "Wednesday: 9:00 AM – 9:00 PM"
-    - "Thursday: 9:00 AM – 9:00 PM"
-    - "Friday: 9:00 AM – 9:00 PM"
-    - "Saturday: 9:00 AM – 9:00 PM"
-    - "Sunday: 9:00 AM – 9:00 PM"
+    - 'Monday: 9:00 AM – 9:00 PM'
+    - 'Tuesday: 9:00 AM – 9:00 PM'
+    - 'Wednesday: 9:00 AM – 9:00 PM'
+    - 'Thursday: 9:00 AM – 9:00 PM'
+    - 'Friday: 9:00 AM – 9:00 PM'
+    - 'Saturday: 9:00 AM – 9:00 PM'
+    - 'Sunday: 9:00 AM – 9:00 PM'
 tags:
-  - "marina bay"
-  - "park"
-quickAnswer: "Flower Dome at Gardens by the Bay is the world's largest columnless glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina Bay. It's open daily 9am to 9pm, and since it's very popular, aim for a weekday morning right at opening or after 6pm to avoid tour groups. Expect to spend 45-75 minutes wandering its themed gardens of olive trees, baobabs and desert succulents."
+  - marina bay
+  - park
+quickAnswer: >-
+  Flower Dome at Gardens by the Bay is the world's largest columnless
+  glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina
+  Bay. It's open daily 9am to 9pm, and since it's very popular, aim for a
+  weekday morning right at opening or after 6pm to avoid tour groups. Expect to
+  spend 45-75 minutes wandering its themed gardens of olive trees, baobabs and
+  desert succulents.
 faq:
-  - q: "Is Flower Dome actually on Sentosa island?"
-    a: "No. It's part of Gardens by the Bay on the Marina Bay waterfront, about a 20-minute trip from Sentosa via MRT or taxi. The address is 18 Marina Gardens Dr."
-  - q: "What are the opening hours?"
-    a: "Flower Dome is open every day, including weekends and public holidays, from 9:00 AM to 9:00 PM, with no weekly closure."
-  - q: "When is it least crowded?"
-    a: "Weekday mornings right at 9am opening, or after 6pm in the evening, tend to be quieter. Weekend afternoons are the busiest and draw the most tour groups."
-  - q: "Do I need a separate ticket from the outdoor Gardens?"
-    a: "Yes. The outdoor areas like Supertree Grove are free, but Flower Dome requires a paid ticket, usually sold as a combo with the neighbouring Cloud Forest dome. Book online in advance to skip the counter queue."
-  - q: "How long should I plan to spend there?"
-    a: "Most visitors spend 45 to 75 minutes in Flower Dome alone. Pair it with Cloud Forest next door for a half-day indoor visit."
+  - q: Is Flower Dome actually on Sentosa island?
+    a: >-
+      No. It's part of Gardens by the Bay on the Marina Bay waterfront, about a
+      20-minute trip from Sentosa via MRT or taxi. The address is 18 Marina
+      Gardens Dr.
+  - q: What are the opening hours?
+    a: >-
+      Flower Dome is open every day, including weekends and public holidays,
+      from 9:00 AM to 9:00 PM, with no weekly closure.
+  - q: When is it least crowded?
+    a: >-
+      Weekday mornings right at 9am opening, or after 6pm in the evening, tend
+      to be quieter. Weekend afternoons are the busiest and draw the most tour
+      groups.
+  - q: Do I need a separate ticket from the outdoor Gardens?
+    a: >-
+      Yes. The outdoor areas like Supertree Grove are free, but Flower Dome
+      requires a paid ticket, usually sold as a combo with the neighbouring
+      Cloud Forest dome. Book online in advance to skip the counter queue.
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visitors spend 45 to 75 minutes in Flower Dome alone. Pair it with
+      Cloud Forest next door for a half-day indoor visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-05'
 ---
 
 Flower Dome sits in the Gardens by the Bay complex at 18 Marina Gardens Dr, on the Marina Bay waterfront across from the Marina Bay Sands hotel.

@@ -27,7 +27,7 @@ place:
   name: Donggung Palace & Wolji Pond
   address: '102 Wonhwa-ro, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.5
-  userRatingsTotal: 20697
+  userRatingsTotal: 21018
   googleMapsUrl: >-
     https://maps.google.com/?cid=15982962502447630845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       through Silla-era Gyeongju.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

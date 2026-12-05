@@ -25,14 +25,14 @@ place:
   id: ChIJ8W4jgzlZSjERUjrTt8bb3BM
   name: La Luna Coffee Hạ Long
   address: '780 Hạ Long, Bãi Cháy, Quảng Ninh, Vietnam'
-  rating: 4.4
-  userRatingsTotal: 2060
+  rating: 4.3
+  userRatingsTotal: 2088
   googleMapsUrl: >-
     https://maps.google.com/?cid=1431260428131056210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.966998999999998
   lng: 107.0211992
-  priceLevel: 1
+  priceLevel: 2
   phone: +84 889 776 886
   openingHours:
     - 'Monday: 7:00 AM – 11:00 PM'
@@ -79,7 +79,7 @@ faq:
       and peak holiday periods can mean waiting for the best window-side or
       terrace tables.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 draft: true
 ---
 

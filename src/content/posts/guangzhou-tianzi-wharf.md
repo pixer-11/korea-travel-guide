@@ -26,7 +26,7 @@ place:
     China, Guang Dong Sheng, Guang Zhou Shi, Yue Xiu Qu, Yan Jiang Zhong Lu, 泰康街
     邮政编码: 510115
   rating: 4.3
-  userRatingsTotal: 154
+  userRatingsTotal: 168
   googleMapsUrl: >-
     https://maps.google.com/?cid=1061305755795321240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       viewpoint.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

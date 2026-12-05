@@ -15,7 +15,7 @@ place:
   name: Cafe Arae Heon
   address: '181 Bobul-ro, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.9
-  userRatingsTotal: 1492
+  userRatingsTotal: 1428
   googleMapsUrl: >-
     https://maps.google.com/?cid=16367502947453881127&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

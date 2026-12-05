@@ -2,7 +2,7 @@
 title: 'Yangdong Folk Village: Gyeongju Travel Guide (4.1★)'
 description: >-
   Yangdong Folk Village is a still-inhabited 500-year-old clan village about
-  16km northeast of Gyeongju, open daily 9am–5pm. 4.1★ (3,301 reviews) — what
+  16km northeast of Gyeongju, open daily 9am–5pm. 4.1★ (3,314 reviews) — what
   visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
@@ -30,7 +30,7 @@ place:
     91 Yangdongmaeuran-gil, Gangdong-myeon, Gyeongju, Gyeongsangbuk-do, South
     Korea
   rating: 4.1
-  userRatingsTotal: 3301
+  userRatingsTotal: 3314
   googleMapsUrl: >-
     https://maps.google.com/?cid=7634449484111934690&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       structures near the entrance may be open for closer viewing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 ## Why Yangdong is worth the detour
 

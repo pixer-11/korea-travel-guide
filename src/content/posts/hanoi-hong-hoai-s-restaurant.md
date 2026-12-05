@@ -25,7 +25,7 @@ place:
   name: Hong Hoai's Restaurant
   address: 'P. Bát Đàn/20 P. Hàng Bồ, Phuờng, Hoàn Kiếm, Hà Nội 100000, Vietnam'
   rating: 4.9
-  userRatingsTotal: 24299
+  userRatingsTotal: 26504
   googleMapsUrl: >-
     https://maps.google.com/?cid=5051223794725005124&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       St. Joseph's Cathedral are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

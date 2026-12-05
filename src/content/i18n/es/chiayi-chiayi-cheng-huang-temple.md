@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chiayi-chiayi-cheng-huang-temple
-srcHash: '262baee867a4'
+srcHash: '80cd72c25f50'
 title: 'Templo Cheng Huang de Chiayi: guía de viaje (4,7★)'
-description: 'El Templo Cheng Huang de Chiayi, santuario histórico reconocido a nivel nacional en Wufeng North Road, en el distrito East de la ciudad de Chiayi, abre todos los días de 7:00 a 21:00 y la entrada es gratuita. 4,7★ (2.817 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Templo Cheng Huang de Chiayi, santuario histórico reconocido a nivel nacional en Wufeng North Road, en el distrito East de la ciudad de Chiayi, abre todos los días de 7:00 a 21:00 y la entrada es gratuita. 4,7★ (2.959 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo Cheng Huang de Chiayi es un santuario histórico reconocido a nivel nacional, ubicado en Wufeng North Road, en el distrito East de la ciudad de Chiayi. Abre todos los días de 7:00 a 21:00 y la entrada es gratuita. El momento más tranquilo para visitarlo son las mañanas entre semana, de 7:00 a 9:00, mientras que los fines de semana se mantiene concurrido de 9:00 a 17:00. Conviene reservar entre 30 y 45 minutos, más si se quiere apreciar con calma las tallas.
 faq:
   - q: ¿Cuál es el horario del Templo Cheng Huang de Chiayi?

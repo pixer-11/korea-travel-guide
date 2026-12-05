@@ -1,44 +1,52 @@
 ---
-title: "Thian Hock Keng Temple: Tiong Bahru Travel Guide (4.5★)"
-description: "Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite the regional listing. 4.5★ (2,411 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Tiong Bahru"
-category: "attraction"
-pubDate: "2026-09-02T10:49:36.648Z"
+title: 'Thian Hock Keng Temple: Tiong Bahru Travel Guide (4.5★)'
+description: >-
+  Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong
+  Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite
+  the regional listing. 4.5★ (2,426 reviews) — what visitors say, hours, and
+  tips.
+country: Singapore
+region: Tiong Bahru
+category: attraction
+pubDate: '2026-09-02T10:49:36.648Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Singapore_Tempel_Thian_Hock_Keng_1.jpg/1920px-Singapore_Tempel_Thian_Hock_Keng_1.jpg"
-  credit: "Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Singapore_Tempel_Thian_Hock_Keng_1.jpg/1920px-Singapore_Tempel_Thian_Hock_Keng_1.jpg
+  credit: 'Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Singapore_Tempel_Thian_Hock_Keng_1.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/12878249_qCzJ7dwRphYkOLX8xefrL38IcoCtGxEdN1FZWwewgQo.jpg"
-    credit: "Photo: Foursquare user content (Thian Hock Keng)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b05880ef964a520e4ae22e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/12878249_qCzJ7dwRphYkOLX8xefrL38IcoCtGxEdN1FZWwewgQo.jpg
+    credit: 'Photo: Foursquare user content (Thian Hock Keng)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b05880ef964a520e4ae22e3'
 place:
-  id: "ChIJ9e68CQ0Z2jER4G80iFVcJgo"
-  name: "Thian Hock Keng Temple"
-  address: "158 Telok Ayer St, Singapore 068613"
+  id: ChIJ9e68CQ0Z2jER4G80iFVcJgo
+  name: Thian Hock Keng Temple
+  address: '158 Telok Ayer St, Singapore 068613'
   rating: 4.5
-  userRatingsTotal: 2411
-  googleMapsUrl: "https://maps.google.com/?cid=731373511921397728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 2426
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=731373511921397728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.280939
   lng: 103.8476354
-  phone: "+65 6423 4616"
+  phone: +65 6423 4616
   openingHours:
-    - "Monday: 7:30 AM – 5:00 PM"
-    - "Tuesday: 7:30 AM – 5:00 PM"
-    - "Wednesday: 7:30 AM – 5:00 PM"
-    - "Thursday: 7:30 AM – 5:00 PM"
-    - "Friday: 7:30 AM – 5:00 PM"
-    - "Saturday: 7:30 AM – 5:00 PM"
-    - "Sunday: 7:30 AM – 5:00 PM"
+    - 'Monday: 7:30 AM – 5:00 PM'
+    - 'Tuesday: 7:30 AM – 5:00 PM'
+    - 'Wednesday: 7:30 AM – 5:00 PM'
+    - 'Thursday: 7:30 AM – 5:00 PM'
+    - 'Friday: 7:30 AM – 5:00 PM'
+    - 'Saturday: 7:30 AM – 5:00 PM'
+    - 'Sunday: 7:30 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-02
+    updated: 2026-09-02T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 16
@@ -53,24 +61,45 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_6f674a635646693038473452456a325a305143383665394a496843"
+    venueId: ven_6f674a635646693038473452456a325a305143383665394a496843
 tags:
-  - "tiong bahru"
-  - "historic site"
-quickAnswer: "Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite the regional listing. It's open daily 7:30am–5pm and free to enter. Go on a weekday, or before 9am on weekends, to see the carved beams and courtyard shrines without the tour groups."
+  - tiong bahru
+  - historic site
+quickAnswer: >-
+  Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong
+  Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite
+  the regional listing. It's open daily 7:30am–5pm and free to enter. Go on a
+  weekday, or before 9am on weekends, to see the carved beams and courtyard
+  shrines without the tour groups.
 faq:
-  - q: "Is Thian Hock Keng actually in Tiong Bahru?"
-    a: "No. It's on Telok Ayer Street near the Chinatown/Tanjong Pagar CBD fringe, roughly a 15–20 minute walk or one MRT stop from central Tiong Bahru. The regional listing groups it broadly, but plan your route via Telok Ayer or Tanjong Pagar MRT, not Tiong Bahru MRT."
-  - q: "What are the opening hours and is there an entry fee?"
-    a: "The temple is open daily from 7:30am to 5:00pm, and entry is free. A donation box near the entrance is optional."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends before 9am are the calmest window. On weekdays it stays fairly quiet throughout the day; the busiest stretch is weekends from 9am to 5pm, when tour groups tend to arrive."
-  - q: "How long should I plan for a visit?"
-    a: "Most visitors spend 20–30 minutes seeing the main halls and courtyard. Add another 10–15 minutes if you want to read the heritage inscriptions or check the small exhibit inside the compound."
-  - q: "What's nearby if I want to extend the trip?"
-    a: "Al-Abrar Mosque and Nagore Dargah are both a few minutes' walk along the same street. Tanjong Pagar's food and drink strip is a short walk away for a meal afterward."
+  - q: Is Thian Hock Keng actually in Tiong Bahru?
+    a: >-
+      No. It's on Telok Ayer Street near the Chinatown/Tanjong Pagar CBD fringe,
+      roughly a 15–20 minute walk or one MRT stop from central Tiong Bahru. The
+      regional listing groups it broadly, but plan your route via Telok Ayer or
+      Tanjong Pagar MRT, not Tiong Bahru MRT.
+  - q: What are the opening hours and is there an entry fee?
+    a: >-
+      The temple is open daily from 7:30am to 5:00pm, and entry is free. A
+      donation box near the entrance is optional.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekends before 9am are the calmest window. On weekdays it stays fairly
+      quiet throughout the day; the busiest stretch is weekends from 9am to 5pm,
+      when tour groups tend to arrive.
+  - q: How long should I plan for a visit?
+    a: >-
+      Most visitors spend 20–30 minutes seeing the main halls and courtyard. Add
+      another 10–15 minutes if you want to read the heritage inscriptions or
+      check the small exhibit inside the compound.
+  - q: What's nearby if I want to extend the trip?
+    a: >-
+      Al-Abrar Mosque and Nagore Dargah are both a few minutes' walk along the
+      same street. Tanjong Pagar's food and drink strip is a short walk away for
+      a meal afterward.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-05'
 ---
 
 Telok Ayer Street runs along what used to be Singapore's shoreline, back before land reclamation pushed the sea nearly a kilometre away. Thian Hock Keng stands exactly where Hokkien immigrants once stepped off their junks and walked straight to the Goddess of the Sea to give thanks for surviving the crossing. That's the whole reason it's here: this patch of ground was the first solid land many of them touched.

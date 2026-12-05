@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sentosa-flower-dome
-srcHash: '4167216457f1'
+srcHash: 'a7be4faabaf8'
 title: 'Flower Dome: guía de viaje de Marina Bay (4,7★)'
-description: 'El Flower Dome de Gardens by the Bay es el invernadero de cristal sin columnas más grande del mundo, ubicado en 18 Marina Gardens Dr, en el lado de Bay South, dentro de Marina Bay. 4,7★ (26.669 opiniones): qué dicen los visitantes, horarios y consejos.'
+description: 'El Flower Dome de Gardens by the Bay es el invernadero de cristal sin columnas más grande del mundo, ubicado en 18 Marina Gardens Dr, en el lado de Bay South, dentro de Marina Bay. 4,7★ (27.028 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Flower Dome de Gardens by the Bay es el invernadero de cristal sin columnas más grande del mundo, ubicado en 18 Marina Gardens Dr, en el lado de Bay South, dentro de Marina Bay. Abre todos los días de 9:00 a 21:00 y, dado que es muy popular, conviene ir un día de semana justo a la apertura o después de las 18:00 para evitar los grupos turísticos. Calcule entre 45 y 75 minutos para recorrer sus jardines temáticos de olivos, baobabs y suculentas del desierto.
 faq:
   - q: ¿El Flower Dome está en la isla de Sentosa?

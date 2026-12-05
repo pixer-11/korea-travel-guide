@@ -20,7 +20,7 @@ place:
   name: Lingyin Temple
   address: 'Xihu, Hangzhou, China, 310058'
   rating: 4.6
-  userRatingsTotal: 1178
+  userRatingsTotal: 1226
   googleMapsUrl: >-
     https://maps.google.com/?cid=13739566334886680172&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,7 +65,7 @@ faq:
       Temple morning visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

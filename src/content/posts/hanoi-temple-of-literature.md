@@ -2,7 +2,7 @@
 title: 'Temple Of Literature: Hanoi Travel Guide (4.6★)'
 description: >-
   The Temple of Literature, Vietnam's first national university, is open daily
-  8am–5pm at 58 Quốc Tử Giám, Đống Đa district. 4.6★ (25,128 reviews) — what
+  8am–5pm at 58 Quốc Tử Giám, Đống Đa district. 4.6★ (27,221 reviews) — what
   visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
@@ -30,7 +30,7 @@ place:
   name: Temple Of Literature
   address: '58 Quốc Tử Giám, Văn Miếu, Đống Đa, Hà Nội, Vietnam'
   rating: 4.6
-  userRatingsTotal: 25128
+  userRatingsTotal: 27221
   googleMapsUrl: >-
     https://maps.google.com/?cid=6345017207668727582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       when visiting.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 You pass through the Great Portico first, its curved tile roof and stone dragons framing the noise of Quốc Tử Giám street behind you. Inside, the traffic drops away almost instantly. Five walled courtyards unfold one after another, each gate a little more hushed than the last.
 

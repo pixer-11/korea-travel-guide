@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sapporo-hokkaido-jingu
-srcHash: '56588a941fb6'
+srcHash: '866b525d9824'
 title: 'Hokkaido Jingu: Guía de viaje de Sapporo (4.6★)'
-description: 'Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, dentro de los terrenos boscosos del parque Maruyama. 4.6★ (16.327 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, dentro de los terrenos boscosos del parque Maruyama. 4.6★ (17.068 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, dentro de los terrenos boscosos del parque Maruyama. Abre todos los días de 6:00 a 17:00, y el momento más tranquilo para visitarlo es entre las 7:00 y las 8:00 cualquier día, o de 16:00 a 17:00 entre semana, ya que los fines de semana la afluencia de visitantes aumenta rápidamente de 9:00 a 16:00. Conviene reservar entre 45 minutos y una hora, más si después se pasea por el parque o se sube al monte Maruyama.
 faq:
   - q: ¿Cómo se llega a Hokkaido Jingu?

@@ -23,9 +23,9 @@ gallery:
 place:
   id: ChIJL4jvm3xaSjERkLl09IYRBPk
   name: Sung Sot Cave
-  address: 'Ha Long Bay, Halong City, Hồng Gai'
+  address: '4 hàng tre, Phố cổ Hà Nội, Hoàn Kiếm, Hà Nội 100000, Vietnam'
   rating: 4.5
-  userRatingsTotal: 12730
+  userRatingsTotal: 13108
   googleMapsUrl: >-
     https://maps.google.com/?cid=17943486086675478928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       midday tends to be the most congested as multiple cruise boats often
       arrive together.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

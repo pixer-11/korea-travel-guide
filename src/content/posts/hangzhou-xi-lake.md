@@ -28,7 +28,7 @@ place:
   name: Xi Lake
   address: 'Xi Lake, Hangzhou, China'
   rating: 4.7
-  userRatingsTotal: 1162
+  userRatingsTotal: 1221
   googleMapsUrl: >-
     https://maps.google.com/?cid=17362089467146632905&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   lat: 30.2479326
@@ -73,7 +73,7 @@ faq:
       hills, at tea houses around Meijiawu village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 ## Why go

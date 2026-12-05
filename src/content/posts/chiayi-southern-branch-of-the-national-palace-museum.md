@@ -3,7 +3,7 @@ title: 'Southern Branch of the National Palace Museum: Chiayi Travel Guide'
 description: >-
   The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi
   County, about a 15-minute drive or free shuttle ride from Chiayi High Speed
-  Rail Station. 4.3★ (41,650 reviews) — what visitors say, hours, and tips.
+  Rail Station. 4.3★ (42,371 reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction
@@ -19,10 +19,13 @@ heroImage:
     x: 75
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/40630492_3U8O1TXqwFmbgKRa6wDkb_PrR5M1OmrlmKbr_Fk_8ts.jpg"
-    credit: "Photo: Foursquare user content (Southern Branch of National Palace Museum (國立故宮博物院南部院區))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/55223174498e10c6b2bd87d8"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/40630492_3U8O1TXqwFmbgKRa6wDkb_PrR5M1OmrlmKbr_Fk_8ts.jpg
+    credit: >-
+      Photo: Foursquare user content (Southern Branch of National Palace Museum
+      (國立故宮博物院南部院區))
+    license: foursquare
+    source: 'https://foursquare.com/v/55223174498e10c6b2bd87d8'
 place:
   id: ChIJe6XdK9SbbjQRy7gVi-RqGWk
   name: Southern Branch of the National Palace Museum
@@ -30,7 +33,7 @@ place:
     No. 888, Gugong Blvd, Dongshi Village, Taibao City, Chiayi County, Taiwan
     612
   rating: 4.3
-  userRatingsTotal: 41650
+  userRatingsTotal: 42371
   googleMapsUrl: >-
     https://maps.google.com/?cid=7573201778218744011&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +95,7 @@ faq:
       collection.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 ## What you're looking at
 

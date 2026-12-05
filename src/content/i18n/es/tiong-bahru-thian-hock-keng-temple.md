@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tiong-bahru-thian-hock-keng-temple
-srcHash: '2d661904c7a6'
+srcHash: '8d584ab5df1c'
 title: 'Templo Thian Hock Keng: Guía de viaje de Tiong Bahru (4,5★)'
-description: 'El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho a pesar de aparecer bajo esa zona. 4,5★ (2.411 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho a pesar de aparecer bajo esa zona. 4,5★ (2.426 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho a pesar de aparecer bajo esa zona. Abre todos los días de 7:30 a 17:00 y la entrada es gratuita. Conviene ir un día de semana, o antes de las 9:00 los fines de semana, para ver las vigas talladas y los altares del patio sin grupos turísticos de por medio.
 faq:
   - q: ¿Está el templo Thian Hock Keng realmente en Tiong Bahru?

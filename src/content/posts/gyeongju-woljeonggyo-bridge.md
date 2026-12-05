@@ -27,7 +27,7 @@ place:
   name: Woljeonggyo Bridge
   address: '48 Gyo-dong, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 8799
+  userRatingsTotal: 9042
   googleMapsUrl: >-
     https://maps.google.com/?cid=14772591377768146715&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       Donggung Palace and Wolji Pond are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 ## Why Go
 

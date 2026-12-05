@@ -3,7 +3,7 @@ title: 'Seokguram: Gyeongju Travel Guide (4.4★)'
 description: >-
   Seokguram is the Silla-dynasty grotto shrine on Mt. Tohamsan, famous for its
   serene granite Buddha overlooking the East Sea, and it's open daily 9am–6pm.
-  4.4★ (7,941 reviews) — what visitors say, hours, and tips.
+  4.4★ (8,082 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: attraction
@@ -22,7 +22,7 @@ place:
   name: Seokguram
   address: '238 Seokgul-ro, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 7941
+  userRatingsTotal: 8082
   googleMapsUrl: >-
     https://maps.google.com/?cid=14971987049258150098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       installed to prevent humidity and touch damage, so you view it from just
       outside the chamber.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 ---
 
 You climb through pine forest before you see it. The road up Mt. Tohamsan switchbacks through cool shade, cicadas buzzing in summer, and then the shrine appears almost without ceremony, a low stone structure set into the hillside, facing east toward a hidden slice of ocean.

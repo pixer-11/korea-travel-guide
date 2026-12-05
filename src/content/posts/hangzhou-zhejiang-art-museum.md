@@ -15,7 +15,7 @@ place:
   name: Zhejiang Art Museum
   address: '138 Nan Shan Lu, Xi Hu Qu, Hang Zhou Shi, Zhe Jiang Sheng, China, 310007'
   rating: 4.5
-  userRatingsTotal: 63
+  userRatingsTotal: 64
   googleMapsUrl: >-
     https://maps.google.com/?cid=497666194855115949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,7 +62,7 @@ faq:
       a half-day loop around West Lake's southern shore.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-05'
 photoless: true
 ---
 

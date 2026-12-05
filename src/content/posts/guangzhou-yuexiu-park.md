@@ -3,7 +3,7 @@ title: 'Yuexiu Park: Guangzhou Travel Guide (4.6★)'
 description: >-
   Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old
   city walls, and the landmark Five Rams statue, best explored on foot in the
-  early morning. 4.6★ (1,073 reviews) — what visitors say, hours, and tips.
+  early morning. 4.6★ (1,135 reviews) — what visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction
@@ -30,7 +30,7 @@ place:
     988 Jie Fang Bei Lu, Yue Xiu Qu, Guang Zhou Shi, Guang Dong Sheng, China,
     510040
   rating: 4.6
-  userRatingsTotal: 1073
+  userRatingsTotal: 1135
   googleMapsUrl: >-
     https://maps.google.com/?cid=3552384087728838055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       and the area is a short metro ride from Canton Tower and Shamian Island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-02'
+updatedDate: '2026-12-05'
 ---
 ## Why go
 
