@@ -37155,13 +37155,6 @@
   "worst": "알루미늄 관람석에 내리쬐는 오후 햇볕은 12월이라는 계절이 무색할 만큼 강합니다.",
   "at": "2026-10-26T08:17:06.572Z"
  },
- "ko/abu-dhabi-jennifer-lopez-alex-warren-abu-dhabi-gp-concert": {
-  "hash": "20416f2d5483",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "그녀에게 이번 공연은 아부다비 데뷔 무대가 아닙니다. 다시 찾는 무대입니다.",
-  "at": "2026-10-26T08:17:10.315Z"
- },
  "ko/auckland-asb-auckland-marathon": {
   "hash": "cad717c38b91",
   "score": 1,
@@ -43125,5 +43118,89 @@
   "registerBreak": false,
   "worst": "很少有哪套缆车系统能像这里一样，把人送到离原始冰川如此近的地方。",
   "at": "2026-12-04T07:51:07.047Z"
+ },
+ "es/annecy-point-de-vue-col-pre-vernet": {
+  "hash": "8519bea28302",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Al tratarse de un enclave al aire libre, Google lo indica actualmente como abierto las 24 horas.",
+  "at": "2026-12-05T07:51:37.968Z"
+ },
+ "es/cusco-museo-maximo-laura": {
+  "hash": "7af62aad1e9f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Los visitantes lo puntúan de forma excelente una y otra vez, así que su tamaño reducido no juega en su contra.",
+  "at": "2026-12-05T07:51:41.714Z"
+ },
+ "es/kobe-1003-sensan": {
+  "hash": "6077ff051af0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Actualmente la librería abre los siete días de la semana, de 12pm–7pm, así que una visita",
+  "at": "2026-12-05T07:51:42.971Z"
+ },
+ "ja/annecy-point-de-vue-col-pre-vernet": {
+  "hash": "ab12b7ba5751",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "こちら側からは西を向くことになるため、写真の出来栄えはスムノの背後から差す光で決まります。",
+  "at": "2026-12-05T07:51:43.890Z"
+ },
+ "ja/cusco-museo-maximo-laura": {
+  "hash": "27766f22ef5e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "訪れた人からの評価は一貫して非常に高く、規模の小ささは欠点になっていません。",
+  "at": "2026-12-05T07:51:44.724Z"
+ },
+ "ja/kobe-1003-sensan": {
+  "hash": "6766a6cb5133",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "1003があるのは、栄町通に建つ東方ビル（Toho Sangyo Toho Building）の5階。",
+  "at": "2026-12-05T07:51:50.983Z"
+ },
+ "ko/annecy-point-de-vue-col-pre-vernet": {
+  "hash": "b8927abc1331",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-05T07:51:51.522Z"
+ },
+ "ko/cusco-museo-maximo-laura": {
+  "hash": "0fb62bb47026",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "고도 적응이 필요한 첫날이라면 이곳처럼 평지에 있는 실내 명소를 찾는 것이 몸에 무리가 덜합니다.",
+  "at": "2026-12-05T07:51:58.167Z"
+ },
+ "ko/kobe-1003-sensan": {
+  "hash": "56232c469bee",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "그 위층은 작은 가게와 작업실로 채워져 왔습니다.",
+  "at": "2026-12-05T07:52:05.216Z"
+ },
+ "zh/annecy-point-de-vue-col-pre-vernet": {
+  "hash": "84bcb2470b84",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "由于观景台在湖的东侧、面朝西方，照片拍得好不好，全看塞姆诺兹山背后的光线。",
+  "at": "2026-12-05T07:52:06.189Z"
+ },
+ "zh/cusco-museo-maximo-laura": {
+  "hash": "d8134af90b02",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "据预测，一周七天人最少的时段都一样：13:00–14:00和18:00–19:00。",
+  "at": "2026-12-05T07:52:10.546Z"
+ },
+ "zh/kobe-1003-sensan": {
+  "hash": "55769725c9eb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "书店目前每天中午12点至晚上7点营业，一周七天都开门，所以上午是去不了的。",
+  "at": "2026-12-05T07:52:11.469Z"
  }
 }

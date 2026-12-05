@@ -1573,6 +1573,12 @@
   "reason": "publish gate: Rural house with grounds, plausible animal park setting",
   "at": "2026-09-14T07:38:00.295Z"
  },
+ "annecy-point-de-vue-col-pre-vernet\u0001https://fastly.4sqi.net/img/general/original/139754969_SBIOJsKCXG4rvhQzDHmsBmSpbExEI9XtXBtXxXgOPVg.jpg": {
+  "slug": "annecy-point-de-vue-col-pre-vernet",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic overlook view of lake, consistent with viewpoint subject",
+  "at": "2026-12-05T07:44:36.856Z"
+ },
  "annecy-pont-des-amours\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Pont_des_Amours%2C_Annecy_%2836454379061%29.jpg/3840px-Pont_des_Amours%2C_Annecy_%2836454379061%29.jpg": {
   "slug": "annecy-pont-des-amours",
   "verdict": "MATCH",
@@ -9857,6 +9863,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Cityscape view of Cusco from the viewpoint, as expected",
   "at": "2026-10-27T15:24:23.828Z"
+ },
+ "cusco-museo-maximo-laura\u0001https://fastly.4sqi.net/img/general/original/1968204_qFFF6o6TRKXC4nAFzvWFj0C4Zb6zLdWDgPfZq9NgFSI.jpg": {
+  "slug": "cusco-museo-maximo-laura",
+  "verdict": "MATCH",
+  "reason": "publish gate: Museum interior with visitors viewing tapestry art",
+  "at": "2026-12-05T07:44:51.101Z"
  },
  "cusco-orellana-pumaqchupan-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Parque_Orellana_Pumaqchupan_-_Cusco_-_Peru_-_street_bench.jpg/3840px-Parque_Orellana_Pumaqchupan_-_Cusco_-_Peru_-_street_bench.jpg": {
   "slug": "cusco-orellana-pumaqchupan-park",
@@ -19458,6 +19470,12 @@
   "reason": "publish gate: Representative steppe/mountain landscape matching Khustai National Park scenery",
   "at": "2026-10-11T07:44:49.529Z"
  },
+ "kobe-1003-sensan\u0001https://fastly.4sqi.net/img/general/original/2657919_tA1ZsQDovF7pgg_Mto0bDIxL2o2JTlDo4zROdMKliiY.jpg": {
+  "slug": "kobe-1003-sensan",
+  "verdict": "MATCH",
+  "reason": "publish gate: Bookstore interior with event, matches hidden-gem bookshop venue",
+  "at": "2026-12-05T07:44:36.903Z"
+ },
  "kobe-ikuta-shrine\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ikuta_Shrine_honden.jpg/1920px-Ikuta_Shrine_honden.jpg": {
   "slug": "kobe-ikuta-shrine",
   "verdict": "MATCH",
@@ -24200,6 +24218,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows fort's brick wall and grounds, representative view",
   "at": "2026-09-14T07:44:51.048Z"
+ },
+ "makassar-gravity-sky-lounge\u0001https://fastly.4sqi.net/img/general/original/97140_06JVarXZvknrw9Pvz2PAowLTDFKa8Cfq65MMjnfvu2o.jpg": {
+  "slug": "makassar-gravity-sky-lounge",
+  "verdict": "MATCH",
+  "reason": "publish gate: View from sky lounge showing Makassar cityscape and fort",
+  "at": "2026-12-05T07:44:36.805Z"
  },
  "makassar-pantai-losari\u0001https://upload.wikimedia.org/wikipedia/commons/b/be/Pantai_Losari_Makassar_-_panoramio.jpg": {
   "slug": "makassar-pantai-losari",
@@ -43604,6 +43628,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Peak 2 Peak gondola cabin over Whistler forest view",
   "at": "2026-10-21T13:29:32.586Z"
+ },
+ "whistler-vallea-lumina\u0001https://fastly.4sqi.net/img/general/original/406244_xKqACFDCMa_Yuznmwy0Tm5u8urjiCQVWGuIl1QXyblI.jpg": {
+  "slug": "whistler-vallea-lumina",
+  "verdict": "MATCH",
+  "reason": "publish gate: Illuminated night forest matches Vallea Lumina light installation experience",
+  "at": "2026-12-05T07:44:36.735Z"
  },
  "whistler-whistler-village-stroll\u0001https://upload.wikimedia.org/wikipedia/commons/4/40/Stilt_hockey%2C_Whistler_Village_%288221622796%29.jpg": {
   "slug": "whistler-whistler-village-stroll",
