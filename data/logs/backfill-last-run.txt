@@ -1,26 +1,32 @@
 Places 예산: backfill 몫 25회 (오늘 사용 0/100)
 Priority: 385 itinerary stop(s) queued first
-  – berlin-mustafa-s-gemuse-kebap.md: nothing new (resting 60d)
+  – brighton-roti-king-brighton.md: nothing new (resting 60d)
+  – istanbul-sultanahmet-square.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – el-nido-small-lagoon.md: nothing new (resting 60d)
-  ✓ bugis-kwan-im-thong-hood-cho-temple.md +phone
-  – chamonix-argentiere-grands-montets.md: nothing new (resting 60d)
+  – jakarta-jakarta-old-town.md: nothing new (resting 60d)
+  – koh-chang-salak-khok-fishing-village.md: nothing new (resting 60d)
+  – koh-tao-mae-haad-pier.md: nothing new (resting 60d)
+  – kolkata-bow-barracks.md: nothing new (resting 60d)
+  – krabi-emerald-pool.md: nothing new (resting 60d)
+  – liverpool-the-beatles-statues.md: nothing new (resting 60d)
+  – madrid-puerta-de-alcala.md: nothing new (resting 60d)
+  – malacca-dutch-square-red-square-melaka.md: nothing new (resting 60d)
+  – tulum-gran-cenote.md: nothing new (resting 60d)
+  – annecy-point-de-vue-col-pre-vernet.md: nothing new (resting 60d)
+  – cancun-yamil-lu-um.md: nothing new (resting 60d)
   🚫 chamonix-grotte-de-glace.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – guadalajara-plaza-de-la-liberacion.md: nothing new (resting 60d)
+  – cologne-severinstorburg.md: nothing new (resting 60d)
+  – frankfurt-bethmann-park.md: nothing new (resting 60d)
+  – guanajuato-monumento-al-pipila.md: nothing new (resting 60d)
+  – leipzig-clara-zetkin-park.md: nothing new (resting 60d)
+  – little-india-former-house-of-tan-teng-niah.md: nothing new (resting 60d)
+  – london-two-temple-place.md: nothing new (resting 60d)
+  – merida-dzibilchaltun.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – venice-grand-canal.md: nothing new (resting 60d)
-  – venice-piazza-san-marco.md: nothing new (resting 60d)
-  – verona-arena-di-verona.md: nothing new (resting 60d)
-  – vigan-plaza-padre-jose-burgos.md: nothing new (resting 60d)
-  – wan-chai-golden-bauhinia-square.md: nothing new (resting 60d)
-  – wan-chai-wan-chai-temporary-promenade.md: nothing new (resting 60d)
-  – xi-an-bell-tower-of-xi-an.md: nothing new (resting 60d)
-  – xi-an-xingqinggong-park.md: nothing new (resting 60d)
-  – xian-ancient-city-wall.md: nothing new (resting 60d)
-  – yokohama-yokohama-chinatown.md: nothing new (resting 60d)
+  – yogyakarta-taman-sari-tourist-village.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 1, backlog-updated 1, already-complete 1786, no-new-data 929, no-place 1707, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 19, remaining-askable 4 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1784, no-new-data 926, no-place 1701, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 25, remaining-askable 7 (APPLIED).

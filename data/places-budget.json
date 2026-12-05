@@ -1,17 +1,12 @@
 {
- "date": "2026-12-04",
- "spent": 61,
+ "date": "2026-12-05",
+ "spent": 25,
  "byJob": {
-  "backfill": 19,
-  "quality": 2,
-  "refresh": 35,
-  "publish": 5
+  "backfill": 25
  },
  "search": {
-  "spent": 7,
-  "byJob": {
-   "publish": 7
-  }
+  "spent": 0,
+  "byJob": {}
  },
- "updated": "2026-12-05T07:44:51.150Z"
+ "updated": "2026-12-05T16:28:15.037Z"
 }
