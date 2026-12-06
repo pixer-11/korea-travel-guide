@@ -3440,5 +3440,200 @@
         "delta": -100
       }
     ]
+  },
+  {
+    "week": "2026-12-06",
+    "pageviews": 6661,
+    "visits": 6483,
+    "top": [
+      {
+        "path": "/",
+        "views": 74
+      },
+      {
+        "path": "/zh/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "views": 41
+      },
+      {
+        "path": "/ja/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "views": 33
+      },
+      {
+        "path": "/zh/",
+        "views": 33
+      },
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 28
+      },
+      {
+        "path": "/zh/posts/hong-kong-jason-zhang-future-live-since-1982-concert-tour-in-hong-kong/",
+        "views": 28
+      },
+      {
+        "path": "/zh/posts/bangkok-bts-world-tour-arirang-in-bangkok/",
+        "views": 18
+      },
+      {
+        "path": "/zh/essentials/georgia/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/chinatown-chinatown-complex/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/macau-macao-international-marathon/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/singapore-pgl-major-singapore-2026-playoffs-counter-strike-2/",
+        "views": 15
+      },
+      {
+        "path": "/zh/essentials/luggage-storage/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/beijing-world-aquatics-swimming-championships-25m-beijing/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/jasper-jasper-national-park/",
+        "views": 14
+      },
+      {
+        "path": "/zh/posts/paris-prix-de-l-arc-de-triomphe/",
+        "views": 13
+      },
+      {
+        "path": "/zh/essentials/united-states/",
+        "views": 13
+      },
+      {
+        "path": "/zh/posts/shanghai-ignis-table/",
+        "views": 13
+      },
+      {
+        "path": "/zh/posts/ningbo-jackson-wang-live-ningbo/",
+        "views": 13
+      },
+      {
+        "path": "/regions/",
+        "views": 13
+      },
+      {
+        "path": "/zh/essentials/south-korea/",
+        "views": 13
+      },
+      {
+        "path": "/posts/tokyo-miss-international-2026/",
+        "views": 12
+      },
+      {
+        "path": "/zh/posts/florence-ponte-vecchio/",
+        "views": 12
+      },
+      {
+        "path": "/posts/bali-chai-of-the-tiger-indian-street-food/",
+        "views": 12
+      },
+      {
+        "path": "/ja/posts/new-york-rockefeller-center-christmas-tree-lighting/",
+        "views": 12
+      },
+      {
+        "path": "/zh/posts/avignon-the-bridge-of-avignon/",
+        "views": 11
+      },
+      {
+        "path": "/posts/bangkok-chinatown-night-market/",
+        "views": 11
+      },
+      {
+        "path": "/zh/posts/hong-kong-victoria-harbour/",
+        "views": 11
+      },
+      {
+        "path": "/zh/regions/sharjah/",
+        "views": 11
+      },
+      {
+        "path": "/zh/posts/central-central-mid-levels-escalators/",
+        "views": 11
+      },
+      {
+        "path": "/zh/posts/foshan-zhou-shen-concert-foshan/",
+        "views": 11
+      }
+    ],
+    "risers": [
+      {
+        "path": "/zh/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "delta": 41
+      },
+      {
+        "path": "/ja/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "delta": 33
+      },
+      {
+        "path": "/zh/essentials/georgia/",
+        "delta": 17
+      },
+      {
+        "path": "/zh/posts/chinatown-chinatown-complex/",
+        "delta": 17
+      },
+      {
+        "path": "/zh/",
+        "delta": 16
+      },
+      {
+        "path": "/zh/posts/macau-macao-international-marathon/",
+        "delta": 16
+      },
+      {
+        "path": "/zh/essentials/luggage-storage/",
+        "delta": 15
+      },
+      {
+        "path": "/zh/posts/beijing-world-aquatics-swimming-championships-25m-beijing/",
+        "delta": 15
+      }
+    ],
+    "fallers": [
+      {
+        "path": "/zh/posts/rome-raffaella-carra-official-hologram-concert/",
+        "delta": -36
+      },
+      {
+        "path": "/zh/posts/jakarta-indonesia-masters-badminton/",
+        "delta": -35
+      },
+      {
+        "path": "/zh/posts/lima-eros-ramazzotti-una-historia-importante-world-tour/",
+        "delta": -35
+      },
+      {
+        "path": "/zh/posts/sydney-sydney-trail-half-marathon/",
+        "delta": -32
+      },
+      {
+        "path": "/zh/posts/edfu-edfu-temple/",
+        "delta": -32
+      },
+      {
+        "path": "/zh/posts/kom-ombo-crocodile-museum/",
+        "delta": -32
+      },
+      {
+        "path": "/zh/posts/dahab-wadi-gnai/",
+        "delta": -31
+      },
+      {
+        "path": "/zh/posts/las-vegas-f1-las-vegas-grand-prix/",
+        "delta": -31
+      }
+    ]
   }
 ]
