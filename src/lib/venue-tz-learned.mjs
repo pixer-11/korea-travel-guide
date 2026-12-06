@@ -24,6 +24,10 @@ export default {
     "San Antonio": {
       "tz": "America/Chicago",
       "province": "Texas"
+    },
+    "Inglewood": {
+      "tz": "America/Los_Angeles",
+      "province": "California"
     }
   },
   "Indonesia": {

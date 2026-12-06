@@ -17815,5 +17815,248 @@
       "getting": "大多数游客会选择飞抵梅里达国际机场（MID），该机场位于市中心西南几公里处，开通有通往墨西哥各大城市以及美国、加拿大的航班。从机场出发，乘坐出租车或正规接驳巴士即可直达市中心；此外，梅里达还有公路与尤卡坦半岛其他目的地（如坎昆）相连。",
       "days": "建议安排约3-4天时间游览历史城区、殖民时期豪宅及各类博物馆；若计划顺道探访附近的玛雅考古遗址或沿海小镇，则需预留更多时间。"
     }
+  },
+  "Cajamarca": {
+    "en": {
+      "blurb": "Cajamarca is a highland city in the northern Peruvian Andes, set at around 2,750m in a fertile valley famed for dairy farming and hot springs. It is best known as the place where Francisco Pizarro's forces captured the Inca emperor Atahualpa in 1532, an event that still shapes the city's colonial churches, plazas and surrounding pre-Inca sites.",
+      "getting": "Most travellers reach Cajamarca by air via Cajamarca Airport (CJA), which has domestic connections to Lima; some also arrive overland by long-distance bus from coastal cities such as Trujillo or Chiclayo. There is no passenger rail service to the city, so flights or buses from the regional hub are the standard routes in.",
+      "days": "Allow ~2 to 3 days to cover the city's colonial centre, the Atahualpa ransom room and nearby sites like Cumbemayo and the Baños del Inca hot springs, with an extra day if you want to acclimatise to the altitude."
+    },
+    "ko": {
+      "blurb": "카하마르카는 페루 북부 안데스 고원에 자리한 도시로, 해발 약 2,750m의 비옥한 계곡에 위치해 있으며 낙농업과 온천으로 유명합니다. 1532년 프란시스코 피사로의 군대가 잉카 황제 아타우알파를 사로잡은 역사적 장소로 가장 잘 알려져 있으며, 이 사건은 오늘날까지도 도시 곳곳의 식민지 시대 성당과 광장, 그리고 주변의 잉카 이전 유적지에 깊은 흔적을 남기고 있습니다.",
+      "getting": "대부분의 여행자는 카하마르카 공항(CJA)을 통해 항공편으로 이곳에 도착하며, 리마와 국내선으로 연결됩니다. 트루히요나 치클라요 같은 해안 도시에서 장거리 버스를 타고 육로로 이동하는 경우도 있습니다. 이 도시로 가는 여객 철도는 없기 때문에, 항공편이나 주요 거점 도시에서 출발하는 버스가 가장 일반적인 이동 수단입니다.",
+      "days": "식민지 시대의 도심과 아타우알파의 몸값 방(Ransom Room), 그리고 쿰베마요와 바뇨스 델 잉카 온천 같은 인근 명소까지 둘러보려면 약 2~3일 정도 일정을 잡는 것이 좋습니다. 고산 지대에 적응할 시간이 필요하다면 하루 정도 여유를 더 두는 것을 추천합니다."
+    },
+    "ja": {
+      "blurb": "カハマルカは、ペルー北部アンデス山中にある高地の町で、標高およそ2,750メートルの肥沃な谷あいに位置し、酪農と温泉で知られています。1532年にフランシスコ・ピサロの軍勢がインカ皇帝アタワルパを捕らえた地として特に有名で、この出来事は今なお、町に残る植民地時代の教会や広場、そして周辺に点在するインカ以前の遺跡の数々に色濃く影を落としています。",
+      "getting": "カハマルカへ向かう旅行者の多くは、リマと国内線で結ばれているカハマルカ空港(CJA)を利用して空路で訪れます。また、トルヒーヨやチクラヨといった沿岸都市から長距離バスで陸路入りする人も少なくありません。市内へ鉄道は通っていないため、空路かバスが定番のアクセス手段となります。",
+      "days": "植民地時代の面影を残す旧市街、アタワルパの身代金の間、そして近郊のクンベマヨや温泉地バーニョス・デル・インカなどを巡るには、2~3日ほど見ておくとよいでしょう。標高に体を慣らしたい場合は、さらに1日プラスするのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Cajamarca es una ciudad andina del norte del Perú, situada a unos 2750 m de altitud en un fértil valle conocido por su producción lechera y sus aguas termales. Es célebre sobre todo por ser el lugar donde las huestes de Francisco Pizarro capturaron al emperador inca Atahualpa en 1532, un episodio que todavía marca sus iglesias coloniales, sus plazas y los yacimientos preincaicos de los alrededores.",
+      "getting": "La mayoría de los viajeros llega a Cajamarca por vía aérea, a través del Aeropuerto de Cajamarca (CJA), que cuenta con conexiones nacionales con Lima; otros optan por llegar por tierra en autobuses de larga distancia desde ciudades costeras como Trujillo o Chiclayo. La ciudad no cuenta con servicio ferroviario de pasajeros, así que los vuelos o los autobuses desde el centro regional son las vías habituales de acceso.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer el centro colonial de la ciudad, el Cuarto del Rescate de Atahualpa y lugares cercanos como Cumbemayo y los Baños del Inca, y sumar un día más si se quiere aclimatar a la altitud."
+    },
+    "zh": {
+      "blurb": "卡哈马卡（Cajamarca）是秘鲁北部安第斯山区的一座高原城市，坐落在海拔约2750米的肥沃山谷中，以乳制品养殖业和温泉闻名。这里因1532年弗朗西斯科·皮萨罗（Francisco Pizarro）的军队俘获印加皇帝阿塔瓦尔帕（Atahualpa）而广为人知，这一历史事件至今仍深刻影响着城市的殖民风格教堂、广场以及周边的前印加遗址。",
+      "getting": "大多数游客通过卡哈马卡机场（CJA）乘飞机抵达，该机场设有飞往利马的国内航班；也有人选择从特鲁希略（Trujillo）或奇克拉约（Chiclayo）等沿海城市乘长途汽车经陆路前往。由于当地没有客运铁路服务，从区域枢纽乘飞机或长途汽车是进入卡哈马卡的常规方式。",
+      "days": "建议安排2到3天时间游览市区的殖民时期中心、阿塔瓦尔帕赎金屋（el cuarto del rescate），以及附近的昆韦马约（Cumbemayo）和印加温泉（Baños del Inca）等景点；如果想适应当地的高海拔环境，最好再多留一天。"
+    }
+  },
+  "Lille": {
+    "en": {
+      "blurb": "This is Lille in northern France, the capital of the Hauts-de-France region and a historic Flemish-influenced city built along the Deûle river near the Belgian border. Its mix of cobbled old-town squares and the modern Euralille business district reflects a city that has long served as a crossroads between France, Belgium and the rest of Europe.",
+      "getting": "Lille is reached by high-speed rail, with Lille-Europe station handling Eurostar, TGV and Thalys services and Lille-Flandres station covering TGV and regional TER lines; the nearest airport is Lille Lesquin (LIL), which has no on-site train station but connects to the city centre by bus. Travellers from the UK and Brussels typically arrive directly by Eurostar or Thalys, while those flying in usually continue on from a larger hub like Paris or Brussels by train.",
+      "days": "Plan on ~1 to 2 days to take in Lille's old town, its main squares and museums, with Euralille and the city's transport hubs all within easy walking or metro distance of the centre."
+    },
+    "ko": {
+      "blurb": "프랑스 북부에 위치한 릴은 오드프랑스 지역의 주도로, 벨기에 국경 근처 되흘 강을 따라 발달한 플랑드르풍의 유서 깊은 도시입니다. 자갈 깔린 구시가 광장들과 현대적인 외랄리유 비즈니스 지구가 공존하는 모습은 프랑스와 벨기에, 나아가 유럽 전역을 잇는 교차로 역할을 오랫동안 해온 이 도시의 성격을 잘 보여줍니다.",
+      "getting": "릴은 고속철도로 접근하기 좋은 도시로, 릴-외로프역에서는 유로스타, TGV, 탈리스 노선을 이용할 수 있고, 릴-플랑드르역에서는 TGV와 지역 TER 노선을 탈 수 있습니다. 가장 가까운 공항은 릴 레스켕 공항(LIL)이지만 공항 내 기차역은 없고 버스로 시내와 연결됩니다. 영국이나 브뤼셀에서 오는 여행자라면 보통 유로스타나 탈리스를 타고 바로 도착하는 경우가 많고, 비행기로 오는 경우에는 파리나 브뤼셀 같은 큰 허브에서 기차로 갈아타고 오는 것이 일반적입니다.",
+      "days": "구시가지와 주요 광장, 박물관 등을 둘러보려면 1~2일 정도면 충분하며, 외랄리유를 비롯한 시내 교통 거점들은 모두 중심가에서 도보나 지하철로 쉽게 오갈 수 있는 거리에 있습니다."
+    },
+    "ja": {
+      "blurb": "リールはフランス北部、オー=ド=フランス地域圏の州都であり、ベルギー国境近くを流れるデュール川沿いに発展した、フランドルの影響を色濃く残す歴史都市です。石畳が広がる旧市街の広場と、近代的なビジネス街ユーラリールが共存するその街並みは、フランス・ベルギー、そしてヨーロッパ各地を結ぶ交差点として長く機能してきたリールの歴史を物語っています。",
+      "getting": "リールへは高速鉄道でのアクセスが中心です。リール・ウーロップ駅にはユーロスター、TGV、タリスが乗り入れ、リール・フランドル駅はTGVおよび近郊列車TERの発着駅となっています。最寄り空港のリール・レスカン空港(LIL)には鉄道駅がなく、市内へはバスで移動します。イギリスやブリュッセルからはユーロスターやタリスで直接リールに入るのが一般的ですが、飛行機を利用する場合は、パリやブリュッセルなどの主要都市でいったん乗り継ぎ、そこから鉄道でリールへ向かうのが通例です。",
+      "days": "リールの旧市街や主要な広場、美術館・博物館を巡るには1~2日ほど見ておくとよいでしょう。ユーラリール地区や各交通拠点も中心部から徒歩圏内、もしくは地下鉄ですぐにアクセスできます。"
+    },
+    "es": {
+      "blurb": "Esta es Lille, en el norte de Francia, capital de la región de Hauts-de-France y una ciudad histórica de marcada influencia flamenca, construida a orillas del río Deûle, cerca de la frontera belga. Su combinación de plazas empedradas del casco antiguo y el moderno distrito de negocios de Euralille refleja una ciudad que desde hace mucho tiempo funciona como punto de encuentro entre Francia, Bélgica y el resto de Europa.",
+      "getting": "A Lille se llega en tren de alta velocidad: la estación de Lille-Europa concentra los servicios Eurostar, TGV y Thalys, mientras que la estación de Lille-Flandres cubre los TGV y las líneas regionales TER. El aeropuerto más cercano es Lille Lesquin (LIL), que no cuenta con estación de tren propia, pero se conecta con el centro de la ciudad mediante autobús. Los viajeros procedentes del Reino Unido y de Bruselas suelen llegar directamente en Eurostar o Thalys, mientras que quienes viajan en avión normalmente hacen escala en un gran centro de conexiones como París o Bruselas antes de continuar en tren.",
+      "days": "Conviene reservar entre 1 y 2 días para recorrer el casco antiguo de Lille, sus plazas principales y sus museos, ya que tanto Euralille como los principales puntos de transporte de la ciudad quedan a poca distancia a pie o en metro desde el centro."
+    },
+    "zh": {
+      "blurb": "里尔位于法国北部，是上法兰西大区的首府，也是一座深受佛兰芒文化影响的历史名城，沿代尔河而建，临近比利时边境。城中鹅卵石铺就的老城广场与现代化的欧洲里尔商务区交相辉映，正体现出这座城市长久以来作为法国、比利时及欧洲其他地区交汇枢纽的地位。",
+      "getting": "里尔可通过高速铁路抵达：里尔欧洲站（Lille-Europe）运营欧洲之星（Eurostar）、法国高铁（TGV）及大力士列车（Thalys），里尔弗兰德station（Lille-Flandres）则主要承担TGV及地区TER列车服务；最近的机场是里尔莱斯坎机场（LIL），机场本身没有火车站，但可乘坐巴士前往市中心。来自英国和布鲁塞尔的旅客通常可直接乘坐欧洲之星或大力士列车抵达，而乘飞机前来的旅客则一般会先飞往巴黎或布鲁塞尔等大型枢纽，再转乘火车前往里尔。",
+      "days": "建议安排1到2天时间，游览里尔的老城区、主要广场及各大博物馆，欧洲里尔商务区与城市各大交通枢纽均在市中心步行或地铁可达的范围内。"
+    }
+  },
+  "Nakhon Sawan": {
+    "en": {
+      "blurb": "Nakhon Sawan sits at the point where the Ping and Nan rivers visibly merge, their waters running in contrasting shades before joining to form the Chao Phraya, Thailand's principal river. Known locally as Pak Nam Pho, this lower northern Thai city has long served as a riverside gateway linking the central plains to the north.",
+      "getting": "Most travellers reach Nakhon Sawan by train on the State Railway's Northern Line from Bangkok, a journey of roughly ~3 to 5 hours; long-distance buses from Bangkok's Mo Chit terminal also serve the city. There is a small local airport near the city, but with no scheduled commercial flights, so visitors flying in typically arrive via Bangkok's airports and continue overland.",
+      "days": "Plan on ~1 to 2 days to take in the riverside confluence and the town's main sights at an easy pace."
+    },
+    "ko": {
+      "blurb": "나콘사완은 삥강과 난강이 눈에 띄게 서로 다른 빛깔의 물줄기를 이루며 합류해, 태국의 대표적인 강인 짜오프라야강을 이루기 시작하는 지점에 자리하고 있습니다. 현지에서는 '빡남포'라는 이름으로 더 친숙한 이 도시는 태국 북부 하단에 위치하며, 오래전부터 중부 평원과 북부 지방을 잇는 강변 관문 역할을 해왔습니다.",
+      "getting": "나콘사완을 찾는 여행객 대부분은 방콕에서 출발하는 태국 국영철도(State Railway) 북부 노선 기차를 이용하며, 소요 시간은 대략 3~5시간 정도입니다. 방콕의 모칫(Mo Chit) 터미널에서 출발하는 장거리 버스도 이 도시를 오가고 있습니다. 시내 인근에 소규모 공항이 있긴 하지만 정기 상업 항공편은 운항하지 않아서, 비행기로 이동하려는 여행객들은 보통 방콕의 공항을 이용한 뒤 육로로 이동하게 됩니다.",
+      "days": "강이 합류하는 풍경과 시내의 주요 명소들을 여유롭게 둘러보려면 1~2일 정도 일정을 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "ナコーンサワンは、ピン川とナン川がはっきりと異なる色合いの水をたたえながら合流し、タイの大動脈チャオプラヤー川となって流れ出す地点に位置しています。地元では「パークナムポー」とも呼ばれ、この北部タイ南端の街は、中央平原と北部地方を結ぶ川沿いの玄関口として古くから栄えてきました。",
+      "getting": "多くの旅行者は、バンコクからタイ国鉄の北本線で向かい、所要時間はおよそ3~5時間です。バンコクのモーチット・バスターミナルからの長距離バスも利用できます。市街地近くには小さな地方空港がありますが、定期便の就航はないため、空路で訪れる場合は通常バンコクの空港を経由し、そこから陸路で向かうことになります。",
+      "days": "川の合流地点や街の主な見どころをのんびり巡るなら、1~2日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Nakhon Sawan se asienta en el punto donde los ríos Ping y Nan confluyen de forma visible, sus aguas de tonos contrastantes corriendo una junto a otra antes de unirse para formar el Chao Phraya, el principal río de Tailandia. Conocida localmente como Pak Nam Pho, esta ciudad del bajo norte tailandés ha sido durante mucho tiempo una puerta de entrada fluvial que conecta las llanuras centrales con el norte del país.",
+      "getting": "La mayoría de los viajeros llegan a Nakhon Sawan en tren, por la Línea Norte de los Ferrocarriles Estatales desde Bangkok, un trayecto de aproximadamente 3 a 5 horas; también hay autobuses de larga distancia que salen de la terminal Mo Chit de Bangkok y llegan hasta la ciudad. Existe un pequeño aeropuerto local cerca de la ciudad, pero no opera vuelos comerciales regulares, por lo que quienes viajan en avión suelen llegar a través de los aeropuertos de Bangkok y continuar el trayecto por tierra.",
+      "days": "Conviene reservar entre 1 y 2 días para disfrutar con calma de la confluencia de los ríos y de los principales atractivos de la ciudad."
+    },
+    "zh": {
+      "blurb": "北榄坡（Pak Nam Pho），当地人对佛丕河畔这座城市的称呼，正是泰国北碧河与难河交汇之处——两条颜色迥异的河水在此交融，共同孕育出泰国的母亲河湄南河（昭披耶河）。素有\"北榄坡\"之称的呵叻沙万（Nakhon Sawan），地处泰国下北部，自古便是连接中部平原与北部地区的重要水路门户。",
+      "getting": "多数旅客选择搭乘泰国国家铁路北线列车从曼谷前往呵叻沙万，车程约3至5小时；曼谷茂集（Mo Chit）汽车站也有长途巴士直达。市郊虽设有小型机场，但并无定期商业航班运营，因此搭乘飞机前来的游客通常需先抵达曼谷的机场，再转陆路交通前往。",
+      "days": "建议安排1至2天时间，不紧不慢地游览河流交汇的壮丽景致以及城中主要景点。"
+    }
+  },
+  "Nanning": {
+    "en": {
+      "blurb": "Nanning is the capital of the Guangxi Zhuang Autonomous Region in southern China, a subtropical city long known as a gateway between inland China and Southeast Asia. Its mix of Zhuang culture, lush greenery and modern civic architecture has earned it the nickname \"Green City\".",
+      "getting": "Most travellers arrive via Nanning Wuxu International Airport (NNG), located around 32 km southwest of the city centre, with an adjacent high-speed rail station linking onward into the city and the wider regional network. From the airport or Nanning's main railway stations, the city centre and districts like Wuxiang New District are reachable by metro, taxi or airport bus.",
+      "days": "This hub covers ~2 days in Nanning, enough time to take in the city's main sights and a major event at its Wuxiang New District sports complex."
+    },
+    "ko": {
+      "blurb": "난닝(南寧)은 중국 남부 광시좡족자치구의 성도로, 중국 내륙과 동남아시아를 잇는 관문으로 오랫동안 알려져 온 아열대 도시다. 좡족 문화와 풍부한 녹지, 현대적인 공공 건축이 어우러져 \"녹색 도시\"라는 별칭을 얻었다.",
+      "getting": "대부분의 여행자는 시내 중심에서 남서쪽으로 약 32km 떨어진 난닝우쉬국제공항(NNG)을 통해 입국한다. 공항 바로 옆에는 고속철도역이 있어 시내는 물론 주변 지역 전체로 이동할 수 있다. 공항이나 난닝의 주요 기차역에서는 지하철, 택시, 공항버스를 이용해 시내 중심가와 우샹신구 같은 지역으로 이동할 수 있다.",
+      "days": "이 허브는 난닝에서의 약 2일 일정을 다루며, 도시의 주요 명소를 둘러보고 우샹신구 스포츠 콤플렉스에서 열리는 주요 행사를 즐기기에 충분한 시간이다."
+    },
+    "ja": {
+      "blurb": "南寧（ナンニン）は中国南部、広西チワン族自治区の省都であり、中国内陸部と東南アジアを結ぶ玄関口として古くから知られてきた亜熱帯都市です。チワン族の文化と豊かな緑、そして近代的な都市建築が調和した街並みから、「緑城（グリーンシティ）」の愛称でも親しまれています。",
+      "getting": "多くの旅行者は、市中心部から南西へ約32kmに位置する南寧呉圩国際空港（NNG）を利用して訪れます。空港に隣接する高速鉄道駅からは、市内はもちろん、周辺エリアへのアクセスも便利です。空港や南寧市内の主要鉄道駅からは、地下鉄やタクシー、空港リムジンバスを利用して、中心部や呉圩新区（ウーシャン新区）などの各エリアへ向かうことができます。",
+      "days": "このハブでは、南寧滞在の約2日間を取り上げます。市内の主要な見どころを巡るとともに、呉圩新区（ウーシャン新区）のスポーツ施設で開催される大規模イベントを楽しむのにも十分な日程です。"
+    },
+    "es": {
+      "blurb": "Nanning es la capital de la Región Autónoma de Guangxi Zhuang, en el sur de China, una ciudad subtropical reconocida desde hace tiempo como puerta de entrada entre el interior de China y el sudeste asiático. Su mezcla de cultura zhuang, abundante vegetación y arquitectura cívica moderna le ha valido el apodo de \"Ciudad Verde\".",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional de Nanning Wuxu (NNG), ubicado a unos 32 km al suroeste del centro de la ciudad, que cuenta con una estación de tren de alta velocidad contigua que conecta tanto con la ciudad como con la red regional más amplia. Desde el aeropuerto o desde las principales estaciones ferroviarias de Nanning, se puede llegar al centro y a zonas como el Nuevo Distrito de Wuxiang en metro, taxi o autobús del aeropuerto.",
+      "days": "Este hub cubre aproximadamente 2 días en Nanning, tiempo suficiente para conocer los principales atractivos de la ciudad y asistir a un evento destacado en el complejo deportivo del Nuevo Distrito de Wuxiang."
+    },
+    "zh": {
+      "blurb": "南宁是中国南部广西壮族自治区的首府，这座亚热带城市长期以来都是连接中国内陆与东南亚的门户。壮族文化、葱郁绿意与现代都市建筑在这里交相辉映，令南宁赢得了\"绿城\"的美誉。",
+      "getting": "大多数旅客会经由南宁吴圩国际机场（NNG）抵达，该机场位于市中心西南约32公里处，旁边设有高铁站，可便捷接驳市区及更广泛的区域铁路网络。从机场或南宁各主要火车站出发，乘坐地铁、出租车或机场大巴即可前往市中心及五象新区等地区。",
+      "days": "本指南涵盖在南宁约2天的行程，足以游览这座城市的主要景点，并参加在五象新区体育中心举办的重大活动。"
+    }
+  },
+  "Pachacámac": {
+    "en": {
+      "blurb": "Pachacámac is a district in the Lurín valley, just south of Lima, built around the pre-Hispanic sanctuary of the same name where pilgrims once travelled from across the Andes to consult a powerful oracle. Its ruins spread across a dry, sun-baked promontory between green valley farmland and the Pacific coast, with pyramids and temples raised by successive cultures over more than a thousand years.",
+      "getting": "Most travellers reach Pachacámac from Lima by road: tours and taxis from Miraflores or Barranco take roughly 45 minutes, while buses from the city centre take around 1.5 hours. There is no airport or rail line serving the area directly, so a car, taxi or bus along the Panamericana Sur remains the standard route in.",
+      "days": "Allow around half a day to a full day to cover the valley's main sights at an unhurried pace."
+    },
+    "ko": {
+      "blurb": "파차카막은 리마 바로 남쪽, 루린 계곡에 자리한 지역으로, 과거 안데스 전역의 순례자들이 강력한 신탁을 구하러 찾아오던 동명의 선(先)스페인 시대 성소를 중심으로 형성되었다. 유적지는 푸른 계곡 농경지와 태평양 연안 사이, 햇볕에 바짝 마른 돌출 대지 위에 펼쳐져 있으며, 천 년이 넘는 세월 동안 여러 문명이 차례로 세운 피라미드와 신전들이 자리하고 있다.",
+      "getting": "대부분의 여행자는 육로로 리마에서 파차카막을 찾는다. 미라플로레스나 바랑코에서 출발하는 투어나 택시로는 약 45분, 시내 중심가에서 출발하는 버스로는 약 1시간 30분이 걸린다. 이 지역을 직접 연결하는 공항이나 철도는 없기 때문에, 파나메리카나 수르 도로를 따라 자동차, 택시, 혹은 버스로 이동하는 것이 일반적인 방법이다.",
+      "days": "계곡의 주요 볼거리를 여유롭게 둘러보려면 반나절에서 하루 정도의 시간을 잡아두는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "パチャカマックは、リマの南に位置するルリン渓谷にある地区で、プレヒスパニック時代の聖域「パチャカマック」を中心に発展しました。かつてはアンデス各地から巡礼者が訪れ、強力な神託を授かるために足を運んだ場所です。遺跡は、緑豊かな渓谷の農地と太平洋岸にはさまれた、乾燥した陽光降り注ぐ岬一帯に広がり、千年以上にわたって次々と栄えた文化が築き上げたピラミッドや神殿が点在しています。",
+      "getting": "パチャカマックへは、多くの旅行者がリマから陸路でアクセスします。ミラフローレスやバランコからのツアーやタクシーなら所要時間は約45分、市内中心部からのバスではおよそ1時間半かかります。この地域には空港も鉄道もないため、パナメリカーナ・スール(南米大陸横断道路)を使って車、タクシー、またはバスで向かうのが一般的なルートです。",
+      "days": "渓谷の主要な見どころをゆったりと巡るなら、半日からまる一日を見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Pachacámac es un distrito del valle de Lurín, justo al sur de Lima, que se formó en torno al santuario prehispánico del mismo nombre, al que antiguamente llegaban peregrinos desde todos los rincones de los Andes para consultar a un poderoso oráculo. Sus ruinas se extienden sobre un promontorio árido y castigado por el sol, entre los campos verdes del valle y la costa del Pacífico, con pirámides y templos levantados por distintas culturas a lo largo de más de mil años.",
+      "getting": "La mayoría de los viajeros llega a Pachacámac desde Lima por carretera: los tours y taxis que salen de Miraflores o Barranco demoran unos 45 minutos, mientras que los buses desde el centro de la ciudad tardan alrededor de 1 hora y media. La zona no cuenta con aeropuerto ni línea de tren propios, así que la opción más habitual sigue siendo llegar en auto, taxi o bus por la Panamericana Sur.",
+      "days": "Conviene reservar entre medio día y un día completo para recorrer con calma los principales atractivos del valle."
+    },
+    "zh": {
+      "blurb": "帕查卡马克（Pachacámac）是利马以南鲁林河谷（Lurín valley）中的一个地区，因同名的前西班牙时期圣地而闻名。昔日，朝圣者曾不远千里、跨越安第斯山脉前来此处求问神谕。如今的遗址坐落在一片干燥向阳的高地上，一侧是郁郁葱葱的河谷农田，一侧紧邻太平洋海岸，历经一千多年间不同文化的更迭，留下了层层叠叠的金字塔与神庙建筑群。",
+      "getting": "大多数游客选择从利马驱车前往帕查卡马克：从米拉弗洛雷斯（Miraflores）或巴兰科（Barranco）出发，乘坐旅游团车或出租车约需45分钟；若从市中心乘坐巴士，则大约需要1.5小时。当地没有机场或铁路直达，因此沿泛美公路南段（Panamericana Sur）驾车、打车或乘巴士前往，仍是最常见的方式。",
+      "days": "建议预留半天到一整天的时间，便能从容游览河谷内的主要景点。"
+    }
+  },
+  "Parañaque": {
+    "en": {
+      "blurb": "Parañaque is a coastal city in Metro Manila, Philippines, best known as the home of Entertainment City, a strip of casino resorts and reclaimed waterfront along Manila Bay. It also shares the grounds of the country's main international airport with its neighbour Pasay, making it one of the busiest and most accessible corners of the capital region.",
+      "getting": "Most travellers arrive via Ninoy Aquino International Airport (NAIA), which straddles the border of Parañaque and Pasay City, with onward trips into the city typically made by taxi, ride-hailing app or airport shuttle given Metro Manila's congested roads. Public buses and jeepneys along Roxas Boulevard and the coastal road also connect Parañaque to central Manila and other parts of the metro area.",
+      "days": "A visit can range from a single day trip to Entertainment City's resorts and casinos to ~2-3 days if combining it with Manila Bay sights and onward travel through NAIA."
+    },
+    "ko": {
+      "blurb": "파라냐케(Parañaque)는 필리핀 메트로 마닐라에 위치한 해안 도시로, 마닐라만을 따라 조성된 매립지와 카지노 리조트 단지인 엔터테인먼트 시티(Entertainment City)로 가장 잘 알려져 있습니다. 또한 이웃 도시 파사이(Pasay)와 함께 필리핀의 관문인 주요 국제공항 부지를 공유하고 있어, 수도권에서도 손꼽히게 접근성이 좋고 활기찬 지역 중 하나로 꼽힙니다.",
+      "getting": "대부분의 여행객은 파라냐케와 파사이 시티의 경계에 걸쳐 있는 니노이 아키노 국제공항(NAIA)을 통해 입국합니다. 메트로 마닐라의 교통 체증이 심한 편이라, 시내로 이동할 때는 보통 택시, 차량 호출 앱, 또는 공항 셔틀을 이용하게 됩니다. 록사스 대로(Roxas Boulevard)와 해안도로를 따라 운행하는 시내버스와 지프니(jeepney) 역시 파라냐케와 마닐라 중심부, 그리고 메트로 내 다른 지역을 연결해 줍니다.",
+      "days": "엔터테인먼트 시티의 리조트와 카지노만 둘러보는 당일치기 여행으로도 충분하지만, 마닐라만 주변 명소 관광과 NAIA를 통한 다음 여정까지 함께 계획한다면 2~3일 정도 머무는 것도 좋습니다."
+    },
+    "ja": {
+      "blurb": "パラニャーケは、フィリピン・メトロマニラに位置する海沿いの都市で、マニラ湾に面した埋立地に広がるカジノリゾート街「エンターテインメント・シティ」があることで知られています。また、隣接するパサイ市と共にフィリピンの玄関口である国際空港の敷地を分け合っており、首都圏の中でも特にアクセスが良く、人の往来が盛んなエリアの一つとなっています。",
+      "getting": "多くの旅行者は、パラニャーケ市とパサイ市にまたがって位置するニノイ・アキノ国際空港(NAIA)を利用して到着します。メトロマニラは交通渋滞が激しいため、市内への移動はタクシーや配車アプリ、空港シャトルを利用するのが一般的です。また、ロハス大通りや沿岸道路を走る公共バスやジープニーも、パラニャーケとマニラ中心部や首都圏の他エリアを結んでいます。",
+      "days": "エンターテインメント・シティのリゾートやカジノを日帰りで楽しむだけなら1日で十分ですが、マニラ湾周辺の観光やNAIAを経由した移動も組み合わせる場合は2~3日程度あるとより充実した滞在になります。"
+    },
+    "es": {
+      "blurb": "Parañaque es una ciudad costera del Área Metropolitana de Manila, Filipinas, conocida sobre todo por albergar Entertainment City, una franja de resorts con casinos y terrenos ganados al mar a lo largo de la bahía de Manila. La ciudad también comparte terreno con su vecina Pasay, donde se ubica el principal aeropuerto internacional del país, lo que la convierte en uno de los rincones más transitados y accesibles de la región capital.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional Ninoy Aquino (NAIA), que se extiende sobre el límite entre Parañaque y la ciudad de Pasay. Desde allí, lo habitual es continuar hacia la ciudad en taxi, mediante una app de transporte privado o en los shuttles del aeropuerto, dado el intenso tráfico que caracteriza las vías de Metro Manila. Los buses públicos y los jeepneys que circulan por el bulevar Roxas y la carretera costera también conectan Parañaque con el centro de Manila y otras zonas del área metropolitana.",
+      "days": "Una visita puede ser tan breve como una excursión de un solo día a los resorts y casinos de Entertainment City, o extenderse a unos 2-3 días si se combina con un recorrido por los atractivos de la bahía de Manila y una conexión posterior a través del NAIA."
+    },
+    "zh": {
+      "blurb": "巴拉纳克是菲律宾大马尼拉地区的一座滨海城市，最为人熟知的是\"娱乐城\"（Entertainment City）——马尼拉湾畔一片由填海造地建成的赌场度假区。该市还与邻近的帕赛市共同拥有菲律宾最主要的国际机场，使其成为首都圈内交通最繁忙、也最便捷可达的区域之一。",
+      "getting": "大多数旅客经由尼诺伊·阿基诺国际机场（NAIA）抵达，该机场横跨巴拉纳克与帕赛市的交界处。由于大马尼拉地区道路拥堵，从机场前往市区通常搭乘出租车、网约车或机场班车。此外，沿着罗哈斯大道和海滨公路行驶的公共巴士和吉普尼（jeepney）也将巴拉纳克与马尼拉市中心及大都会其他地区连接起来。",
+      "days": "游览时间可长可短：若只是到娱乐城的度假村和赌场一日游即可满足；若想顺道游览马尼拉湾沿岸景点，再经由NAIA转往其他目的地，则建议安排2-3天。"
+    }
+  },
+  "Pyeongchang": {
+    "en": {
+      "blurb": "Pyeongchang is a mountain county in South Korea's Gangwon province, set high in the Taebaek range and best known internationally as host of the 2018 Winter Olympics and Paralympics. Its elevated, snowy terrain, dotted with ski resorts and the forested trails of Odaesan National Park, has long made it a magnet for winter sports and mountain scenery.",
+      "getting": "Most travellers fly into Incheon International Airport (ICN) near Seoul, then continue by KTX high-speed rail on the Gyeonggang Line, which serves Pyeongchang Station and Jinbu Station; the journey from Seoul takes roughly 1.5 hours. There is no direct airport at Pyeongchang itself, so onward travel from the regional rail stations by local bus or taxi is typical for reaching specific towns within the county.",
+      "days": "Allow around 2 to 3 days to take in the county's mountain scenery, temples and winter sports venues at a comfortable pace."
+    },
+    "ko": {
+      "blurb": "평창은 대한민국 강원도에 위치한 산간 군(郡)으로, 태백산맥 깊숙한 고지대에 자리하고 있습니다. 2018년 동계올림픽과 패럴림픽 개최지로 국제적으로 널리 알려져 있죠. 스키 리조트들이 곳곳에 자리한 눈 덮인 고지대 지형과 오대산국립공원의 울창한 숲길 덕분에, 오래전부터 겨울 스포츠와 산악 절경을 즐기려는 이들을 끌어모아 온 곳입니다.",
+      "getting": "대부분의 여행객은 서울 인근의 인천국제공항(ICN)으로 입국한 뒤, 경강선 KTX 고속철도를 이용해 이동합니다. 경강선은 평창역과 진부역을 지나며, 서울에서는 약 1시간 30분이 소요됩니다. 평창에는 자체 공항이 없기 때문에, 기차역에 도착한 후에는 지역 버스나 택시를 이용해 군 내 원하는 목적지까지 이동하는 것이 일반적입니다.",
+      "days": "평창의 산악 절경과 사찰, 겨울 스포츠 시설을 여유롭게 둘러보려면 2~3일 정도의 일정을 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "平昌(ピョンチャン)は韓国・江原道にある山間の郡で、太白山脈の懐に抱かれた高地に位置し、2018年の冬季オリンピック・パラリンピックの開催地として世界的に知られています。スキーリゾートが点在する雪深い高原地帯と、オデサン(五台山)国立公園の森に覆われたトレイルが広がり、昔からウィンタースポーツと山岳美を求める人々を惹きつけてきました。",
+      "getting": "多くの旅行者はまずソウル近郊の仁川国際空港(ICN)に到着し、そこからKTX高速鉄道の京江線に乗り継ぎます。この路線は平昌駅と珍富(チンブ)駅に停車し、ソウルからの所要時間はおよそ1時間半です。平昌自体には空港がないため、鉄道駅から郡内の各町へ向かうにはローカルバスやタクシーを利用するのが一般的です。",
+      "days": "郡内の山岳風景や寺院、ウィンタースポーツ施設をゆったりと巡るには、2〜3日程度を見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Pyeongchang es un condado de montaña en la provincia surcoreana de Gangwon, enclavado en lo alto de la cordillera de Taebaek y conocido internacionalmente por haber sido sede de los Juegos Olímpicos y Paralímpicos de Invierno de 2018. Su terreno elevado y nevado, salpicado de estaciones de esquí y los senderos boscosos del Parque Nacional de Odaesan, lo ha convertido desde hace tiempo en un imán para los deportes de invierno y los paisajes de montaña.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Internacional de Incheon (ICN), cerca de Seúl, y continúa en el tren de alta velocidad KTX por la línea Gyeonggang, que tiene paradas en la estación de Pyeongchang y la estación de Jinbu; el trayecto desde Seúl dura aproximadamente 1 hora y media. Pyeongchang no cuenta con aeropuerto propio, por lo que lo habitual es completar el viaje desde estas estaciones regionales en autobús local o taxi para llegar a los distintos pueblos del condado.",
+      "days": "Se recomienda dedicar entre 2 y 3 días para disfrutar con calma de los paisajes de montaña, los templos y las instalaciones de deportes de invierno del condado."
+    },
+    "zh": {
+      "blurb": "平昌是韩国江原道的一个山区郡,坐落在太白山脉的高处,因举办2018年冬季奥运会及残奥会而在国际上声名大噪。这里地势高耸、冬季多雪,滑雪度假村星罗棋布,五台山国家公园的林间小径纵横交错,长期以来一直是冬季运动爱好者和山景游客心向往之的目的地。",
+      "getting": "大多数游客会先飞抵首尔附近的仁川国际机场(ICN),然后换乘京江线KTX高速列车前往,该线路设有平昌站和珍富站,从首尔出发车程约1.5小时。平昌本地并没有直达机场,因此从这些铁路车站抵达后,通常还需转乘当地巴士或出租车,才能到达郡内各个具体城镇。",
+      "days": "建议安排2至3天时间,以轻松从容的节奏游览这里的山间美景、寺庙古刹以及各大冬季运动场馆。"
+    }
+  },
+  "Santa María del Mar": {
+    "en": {
+      "blurb": "Santa María del Mar is a small, affluent seaside district on Lima's southern coast, prized for the calm, clean sands of Playa Grande and Embajadores beaches. Nicknamed the \"Capri of South America,\" it draws Limeños escaping the capital for a quieter, more exclusive stretch of Pacific shoreline than the busier beaches nearby.",
+      "getting": "Most travellers drive south from Lima along the Panamericana Sur, turning off around km 50 to 52.5, a trip that takes roughly 45 minutes to an hour by car outside peak traffic. Those without a vehicle can take one of the southbound intercity buses from hubs like Puente Atocongo or Mall del Sur and continue the final stretch by mototaxi or shared taxi from the San Bartolo paradero.",
+      "days": "These guides cover a single day out, enough time to enjoy the beach, a seafood lunch and the walk along the seafront before heading back to Lima."
+    },
+    "ko": {
+      "blurb": "산타 마리아 델 마르는 리마 남부 해안에 자리한 작고 부유한 해변 마을로, 플라야 그란데와 엠바하도레스 해변의 잔잔하고 깨끗한 백사장으로 유명하다. \"남미의 카프리\"라는 별명으로 불리는 이곳은, 번잡한 인근 해변보다 한적하고 고급스러운 태평양 연안을 찾아 수도를 벗어나려는 리메뇨들의 발길이 끊이지 않는다.",
+      "getting": "대부분의 여행자는 리마에서 파나메리카나 수르를 따라 남쪽으로 차를 몰아 50~52.5km 지점에서 빠져나가며, 혼잡 시간대를 피하면 차로 약 45분에서 1시간 정도 걸린다. 차가 없는 경우, 푸엔테 아토콩고나 몰 델 수르 같은 터미널에서 남부행 시외버스를 타고, 산 바르톨로 정류장에서 모토택시나 합승 택시로 갈아타 남은 구간을 이동하면 된다.",
+      "days": "이 가이드는 하루 나들이 코스를 다루며, 해변을 즐기고 해산물 점심을 먹은 뒤 해안가를 따라 산책하고 리마로 돌아오기에 충분한 시간이다."
+    },
+    "ja": {
+      "blurb": "サンタ・マリア・デル・マールは、リマ南岸に位置する小さく裕福な海辺のエリアで、プラヤ・グランデとエンバハドーレスという、穏やかで澄んだ砂浜が自慢のビーチで知られています。「南米のカプリ」の愛称で呼ばれ、周辺の賑やかなビーチよりも静かで洗練された太平洋岸を求めて、首都を離れるリマっ子たちを惹きつけています。",
+      "getting": "多くの旅行者は、リマからパナメリカーナ・スール(南米横断道路)を南下し、km50~52.5付近で道を外れて向かいます。ピーク時の渋滞を避ければ、車でおよそ45分から1時間の道のりです。車を持たない人は、プエンテ・アトコンゴやモール・デル・スールなどのターミナルから南方面行きの都市間バスに乗り、サン・バルトロのパラデロからはモトタクシーや乗合タクシーで最後の区間を移動することができます。",
+      "days": "このガイドが扱うのは日帰り旅行です。ビーチでのひとときやシーフードランチ、海沿いの散策を楽しんでからリマへ戻るのに十分な時間となっています。"
+    },
+    "es": {
+      "blurb": "Santa María del Mar es un pequeño y exclusivo balneario en la costa sur de Lima, apreciado por la tranquilidad y la limpieza de las arenas de las playas Playa Grande y Embajadores. Apodada el \"Capri de Sudamérica\", atrae a los limeños que buscan escapar de la capital hacia un tramo de litoral pacífico más tranquilo y selecto que el de las playas vecinas, mucho más concurridas.",
+      "getting": "La mayoría de los viajeros llega desde Lima manejando hacia el sur por la Panamericana Sur, desviándose alrededor del km 50 a 52.5, un trayecto que toma entre 45 minutos y una hora en auto fuera de las horas punta. Quienes no cuentan con vehículo propio pueden tomar uno de los buses interprovinciales con rumbo sur desde paraderos como Puente Atocongo o Mall del Sur, y completar el tramo final en mototaxi o taxi compartido desde el paradero de San Bartolo.",
+      "days": "Estas guías están pensadas para una salida de un solo día, tiempo suficiente para disfrutar de la playa, almorzar algo de mariscos y caminar por el malecón antes de regresar a Lima."
+    },
+    "zh": {
+      "blurb": "圣玛利亚德尔马（Santa María del Mar）是利马南部海岸一个富裕的小型海滨社区，以Playa Grande和Embajadores两处沙滩水清沙净、风平浪静而闻名。这里素有\"南美卡普里\"之称，吸引着众多利马人前来逃离都市喧嚣，享受一段比附近热门海滩更为幽静、更显尊贵的太平洋海岸时光。",
+      "getting": "大多数游客会自驾从利马沿泛美公路南线（Panamericana Sur）南下，在约50至52.5公里处转入，避开高峰时段的话，车程大约需要45分钟到1小时。没有车的游客可以从Puente Atocongo或Mall del Sur等枢纽乘坐南下的城际巴士，再从San Bartolo车站换乘摩的或拼车前往最后一段路程。",
+      "days": "这些指南涵盖一日游行程，时间足够让你享受沙滩时光、品尝一顿海鲜午餐，并沿海边漫步一番，然后再返回利马。"
+    }
+  },
+  "Inglewood": {
+    "en": {
+      "blurb": "Inglewood is a city in Los Angeles County, California, sitting just southeast of LAX and forming part of the dense urban fabric of greater Los Angeles. Once known mainly as a working class suburb, it has become one of the region's major entertainment and sports hubs, anchored by a cluster of large modern venues built on former racetrack and golf course land.",
+      "getting": "The city's main access point is Los Angeles International Airport (LAX), just a few miles away, with onward links via Metro's K Line light rail, which runs through Inglewood with stops including Downtown Inglewood and Westchester/Veterans and connects to the C Line toward LAX; buses and rideshares also cover the short hop from the airport.",
+      "days": "Most visits to Inglewood are built around a single venue visit or event and can be managed in a day, though pairing it with wider Los Angeles sightseeing typically stretches a stay to ~2-4 days."
+    },
+    "ko": {
+      "blurb": "잉글우드는 캘리포니아주 로스앤젤레스 카운티에 속한 도시로, LAX 공항 바로 남동쪽에 위치하며 대 로스앤젤레스 지역을 이루는 촘촘한 도시 구역의 일부를 형성하고 있다. 한때는 노동자 계층이 주로 거주하는 교외 지역으로 알려졌지만, 지금은 옛 경마장과 골프장 부지에 들어선 대형 현대식 시설들을 중심으로 이 지역 최대의 엔터테인먼트 및 스포츠 중심지 가운데 하나로 거듭났다.",
+      "getting": "잉글우드로 가는 주요 관문은 불과 몇 마일 떨어진 로스앤젤레스 국제공항(LAX)으로, 이후 이동은 메트로 K 라인 경전철을 이용하면 된다. K 라인은 잉글우드 시내를 지나며 다운타운 잉글우드, 웨스트체스터/베터랜스 등의 역에 정차하고 LAX 방향 C 라인과도 연결된다. 버스나 라이드셰어를 이용해도 공항에서 금방 올 수 있다.",
+      "days": "잉글우드 여행은 대부분 특정 공연장 방문이나 이벤트 관람 하나를 중심으로 짜여지며, 하루 일정으로도 충분히 소화할 수 있다. 다만 로스앤젤레스 전역을 둘러보는 일정과 함께 묶으면 보통 2~4일 정도로 체류 기간이 늘어나는 경우가 많다."
+    },
+    "ja": {
+      "blurb": "イングルウッドはカリフォルニア州ロサンゼルス郡にある都市で、LAX（ロサンゼルス国際空港）のすぐ南東に位置し、ロサンゼルス都市圏の密集した市街地の一角を形成している。かつては労働者階級が暮らすベッドタウンとして知られていたが、今ではかつての競馬場やゴルフ場跡地に建設された大型最新施設群を中心に、この地域屈指のエンターテインメント・スポーツの拠点へと変貌を遂げている。",
+      "getting": "イングルウッドへの玄関口となるのは、わずか数マイルの距離にあるロサンゼルス国際空港（LAX）だ。そこからはメトロのKラインが市内を通り、ダウンタウン・イングルウッドやウェストチェスター／ベテランズといった駅に停車しながら、空港方面へ向かうCラインとも接続している。バスやライドシェアを使えば、空港からの短い移動も難なくこなせる。",
+      "days": "イングルウッド観光の多くは、特定の施設を訪れたりイベントに参加したりすることが目的で、基本的には日帰りで十分楽しめる。ただし、ロサンゼルス市内の観光と組み合わせる場合は、滞在期間が2〜4日程度に延びるのが一般的だ。"
+    },
+    "es": {
+      "blurb": "Inglewood es una ciudad del condado de Los Ángeles, California, ubicada justo al sureste de LAX y que forma parte del denso tejido urbano del área metropolitana de Los Ángeles. Conocida antes principalmente como un suburbio de clase trabajadora, se ha convertido en uno de los principales polos de entretenimiento y deportes de la región, gracias a un conjunto de grandes recintos modernos construidos sobre terrenos que antes ocupaban un hipódromo y un campo de golf.",
+      "getting": "El principal punto de acceso a la ciudad es el Aeropuerto Internacional de Los Ángeles (LAX), ubicado a solo unos kilómetros de distancia, con conexiones a través de la línea de tren ligero K de Metro, que atraviesa Inglewood con paradas como Downtown Inglewood y Westchester/Veterans, y enlaza con la línea C hacia LAX; también hay autobuses y servicios de transporte privado que cubren el breve trayecto desde el aeropuerto.",
+      "days": "La mayoría de las visitas a Inglewood giran en torno a un evento o recinto en particular y pueden completarse en un solo día, aunque si se combina con un recorrido más amplio por Los Ángeles, la estancia suele extenderse a entre 2 y 4 días."
+    },
+    "zh": {
+      "blurb": "英格尔伍德（Inglewood）是加利福尼亚州洛杉矶县的一座城市，位于洛杉矶国际机场（LAX）的东南方向，是大洛杉矶都市区密集城市版图的一部分。这里曾经主要是一个工薪阶层聚居的郊区，如今已发展成为该地区重要的娱乐和体育中心之一，众多大型现代化场馆拔地而起，而这些场馆大多建在昔日赛马场和高尔夫球场的旧址之上。",
+      "getting": "英格尔伍德的主要门户是距其仅几英里之遥的洛杉矶国际机场（LAX），从机场前往市区可乘坐地铁K线轻轨，该线路贯穿英格尔伍德，沿途设有英格尔伍德市中心（Downtown Inglewood）和韦斯特切斯特/退伍军人（Westchester/Veterans）等站点，并与开往LAX方向的C线相连；此外，公交车和拼车服务也能便捷地完成这段从机场出发的短途行程。",
+      "days": "大多数前往英格尔伍德的行程都是围绕单一场馆或某场活动展开的，一天时间通常就足够了；不过，如果把它和更广泛的洛杉矶观光计划结合起来，行程往往会延长到大约2到4天。"
+    }
   }
 }

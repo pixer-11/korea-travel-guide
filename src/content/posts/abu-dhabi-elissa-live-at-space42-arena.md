@@ -39,6 +39,7 @@ faq:
     a: December evenings are mild, usually in the low 20s °C. Many people bring a light layer for the air-conditioned arena.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## The Queen of Emotions on a Saturday night

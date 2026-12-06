@@ -1,79 +1,73 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-christmas-market-new-year-village
-srcHash: '70f9149a8912'
+srcHash: '01ff378eeb41'
 title: 'Mercado navideño de Tiflis / Aldea de Año Nuevo: fechas, entradas y ubicación (Tiflis)'
-description: Del 12 de diciembre de 2026 al 14 de enero de 2027, el Mercado navideño de Tiflis / Aldea de Año Nuevo llena de puestos festivos e iluminación las calles de la capital de Georgia, con un concierto municipal en Nochevieja.
-quickAnswer: Las fechas del Mercado navideño de Tiflis (Tbilisi) / Aldea de Año Nuevo van del 12 de diciembre de 2026 al 14 de enero de 2027. En la capital de Georgia hay puestos festivos y calles iluminadas, y la ciudad ofrece un concierto en Nochevieja. La temporada abarca a propósito la Navidad ortodoxa, el 7 de enero, y el Año Nuevo Viejo, en la noche del 13 al 14 de enero. Por eso figura entre los mercados navideños más largos de Europa.
+description: Las fechas de la edición 2026/27 del Mercado navideño / Aldea de Año Nuevo de Tiflis son del 10 de diciembre de 2026 al 14 de enero de 2027. El recinto es la plaza de la Primera República, en pleno centro de Tiflis, en el extremo superior de la avenida Rustaveli.
+quickAnswer: 'Las fechas de la edición 2026/27 del Mercado navideño / Aldea de Año Nuevo de Tiflis (Tbilisi) son del 10 de diciembre de 2026 al 14 de enero de 2027. El recinto es la plaza de la Primera República, en el centro de la ciudad, en el extremo superior de la avenida Rustaveli. En esas cinco semanas caben tres fechas clave del calendario georgiano: el Año Nuevo del 1 de enero, la Navidad ortodoxa del 7 de enero y el Año Nuevo Viejo del 14 de enero. La parada de metro más cercana es la estación Rustaveli, de la Línea 1.'
 faq:
-  - q: ¿Cuáles son las fechas del Mercado navideño de Tiflis / Aldea de Año Nuevo?
-    a: Van del 12 de diciembre de 2026 al 14 de enero de 2027. La temporada incluye la Nochevieja, la Navidad ortodoxa del 7 de enero y el Año Nuevo Viejo, en la noche del 13 al 14 de enero.
-  - q: ¿Hace falta entrada para visitarlo?
-    a: Los mercados de temporada de Tiflis son al aire libre y la gente suele llegar directamente desde la calle. Los posibles extras de pago dependen del organizador y de los operadores, y los precios de los puestos figuran en carteles junto a cada mostrador.
-  - q: ¿Cómo se llega en metro?
-    a: Las ediciones anteriores se concentraron en la avenida Rustaveli. La línea 1 tiene allí las estaciones Plaza de la Libertad (Tavisuplebis Moedani) y Rustaveli, situadas en los dos extremos del tramo iluminado.
-  - q: ¿Qué ocurre en Nochevieja?
-    a: La ciudad ofrece un concierto de Nochevieja en el centro. A medianoche se lanzan fuegos artificiales desde balcones y colinas de toda Tiflis. Mucha gente los contempla desde zonas altas, como Mtatsminda o los alrededores de Narikala.
-  - q: ¿Qué conviene comer o comprar en el mercado?
-    a: Vale la pena probar la churchkhela (nueces bañadas en mosto de uva), el gozinaki (crocante de miel y nueces) y el jachapuri. También merece la pena buscar un chichilaki, el arbolito de rama de avellano tallada que los georgianos usan en Año Nuevo.
+  - q: ¿Cuáles son las fechas del Mercado navideño / Aldea de Año Nuevo de Tiflis 2026/27?
+    a: Las fechas son del 10 de diciembre de 2026 al 14 de enero de 2027. Según Georgia Today, que cita documentos de contratación del Ayuntamiento de Tiflis, el montaje y el desmontaje abarcan del 1 de diciembre de 2026 al 25 de enero de 2027, de modo que algunas estructuras pueden verse en la plaza fuera de ese periodo.
+  - q: ¿Dónde se encuentra y cómo se llega?
+    a: El recinto es la plaza de la Primera República, en el extremo noroeste de la avenida Rustaveli, en el centro de Tiflis. La estación de metro Rustaveli, de la Línea 1, queda a pocos minutos a pie. Desde la plaza de la Libertad, el paseo por la avenida Rustaveli es de unos 1.5 km.
+  - q: ¿Por qué termina el 14 de enero?
+    a: El 14 de enero es el Año Nuevo Viejo, es decir, el día de Año Nuevo según el calendario juliano, una fiesta que en Georgia se sigue celebrando. Como la Iglesia ortodoxa georgiana festeja la Navidad el 7 de enero, la temporada se prolonga bastante más allá del 1 de enero.
+  - q: ¿Hace falta entrada?
+    a: El encargo de la aldea corresponde al Ayuntamiento de Tiflis, que es también quien informa sobre las condiciones de acceso y sobre los conciertos o espectáculos con entrada que se organicen en ella. La plaza, por su parte, es un espacio público del centro de la ciudad.
+  - q: ¿Qué conviene comer o comprar allí?
+    a: Entre los manjares típicos del Año Nuevo georgiano figuran el gozinaki (nueces ligadas con miel), la churchkhela (frutos secos recubiertos de mosto de uva) y el vino caliente, que se vende con el nombre de glintvein. Un chichilaki, el árbol de Año Nuevo hecho con virutas de madera, es un recuerdo ligero.
 ---
 
-## Cinco semanas y dos Navidades
+## Cinco semanas que culminan en el Año Nuevo Viejo
 
-Pocos mercados duran tanto como este. El Mercado navideño y la Aldea de Año Nuevo de Tiflis abren el 12 de diciembre de 2026 y siguen en pie hasta el 14 de enero de 2027.
+La fecha de cierre ya da una pista: por las particularidades del calendario local, en Georgia las fiestas duran más que en Europa occidental.
 
-La fecha de cierre tiene su razón de ser. La Iglesia ortodoxa georgiana celebra la Navidad el 7 de enero, y muchas familias festejan también el Año Nuevo Viejo, el *Dzveli Akhali Tseli*, en la noche del 13 al 14 de enero. Así, la aldea conserva su animación mucho después de que Europa occidental haya guardado los adornos.
+Las fechas de la edición 2026/27 son del 10 de diciembre de 2026 al 14 de enero de 2027. El calendario lo publicó Georgia Today a partir de documentos de contratación del Ayuntamiento de Tiflis. Según esos mismos documentos, el montaje y el desmontaje de los espacios festivos abarcan del 1 de diciembre de 2026 al 25 de enero de 2027, de modo que puede haber puestos y estructuras en la plaza antes y después de las fechas oficiales.
 
-En la práctica, la temporada vive tres momentos de máxima afluencia:
+El 14 de enero no es un límite elegido al azar. Ese día es el *Dzveli Akhali Tseli*, el Año Nuevo Viejo, que coincide con el día de Año Nuevo del calendario juliano. La Iglesia ortodoxa georgiana, además, celebra la Navidad el 7 de enero. Por eso, quien acuda durante la primera semana de enero no llega al final de la temporada, sino a su punto álgido.
 
-- **De mediados a finales de diciembre:** el mercado acaba de abrir y las tardes entre semana resultan más tranquilas.
-- **31 de diciembre:** concierto municipal y, a medianoche, fuegos artificiales.
-- **6 y 7 de enero:** Nochebuena y Navidad, cuando a los curiosos que recorren los puestos se suman las procesiones religiosas.
+## La plaza de la Primera República y cómo llegar
 
-## Dónde se instala la aldea
+La aldea ocupa toda la plaza de la Primera República, situada en el extremo noroeste de la avenida Rustaveli, el gran bulevar de Tiflis.
 
-En ediciones anteriores, la aldea no ocupaba un único recinto cerrado, sino que se repartía por el centro de Tiflis. Cada invierno se ilumina el tramo de la avenida Rustaveli comprendido entre la plaza de la Libertad y la plaza de la Revolución de las Rosas, y los puestos de madera solían agruparse en las plazas que lo jalonan.
+- **Metro:** la salida de la estación Rustaveli, de la Línea 1, queda a pocos pasos de la plaza.
+- **A pie desde el casco antiguo:** desde la plaza de la Libertad, la avenida Rustaveli recorre aproximadamente 1.5 km. Por el camino se pasa junto al Museo Nacional de Georgia, la iglesia de Kashveti y el Teatro de Ópera y Ballet, de estilo morisco.
+- **Taxi:** Bolt es la aplicación de transporte que utiliza la mayoría de los visitantes en Tiflis. Como muestra la tarifa antes de aceptar el viaje, se evita el regateo por el taxímetro.
 
-En metro, la línea 1 deja justo allí. Al bajar en Plaza de la Libertad (Tavisuplebis Moedani) o en Rustaveli, se sale junto a la avenida. Muchos visitantes recorren el tramo completo en unos 20 minutos y pasan por delante del Parlamento y de la Ópera.
-
-La ubicación exacta de los puestos en esta edición corresponde al organizador, de modo que esta guía no los sitúa en ninguna plaza concreta.
-
-## Entradas y acceso
-
-A una calle no se entra con entrada. Los mercados de temporada de este tipo en Tiflis son al aire libre y basta con llegar a pie desde la acera.
-
-Cualquier atractivo de pago, ya sea un escenario con entrada o una atracción mecánica, depende del organizador y de cada operador. Como ninguno aparece en los datos en los que se basa esta guía, aquí no figura ningún importe. En los puestos de comida o artesanía, el precio está indicado en un cartel o una etiqueta junto al mostrador.
+Por la avenida Rustaveli circulan también las multitudes de Nochevieja, así que en las grandes noches de la temporada los vecinos suelen prescindir del coche.
 
 ## Qué ofrecen los puestos
 
-Predominan los clásicos del invierno georgiano por encima de la tradición alemana del vino caliente, aunque este tampoco falta. Merece la pena buscar lo siguiente:
+En los mercados de invierno georgianos manda la mesa festiva. Los comerciantes cambian de un año a otro, pero hay productos que casi nunca faltan en el Año Nuevo de Tiflis:
 
-- **Churchkhela:** ristras de nueces bañadas en mosto de uva espesado, que cuelgan en hileras como si fueran velas.
-- **Gozinaki:** el dulce tradicional de Año Nuevo, un crocante de nueces y miel cortado en rombos.
-- **Chichilaki:** la alternativa georgiana al abeto, un arbolito hecho con una rama de avellano o de nogal tallada en finos rizos de color claro.
-- **Jachapuri y mazorcas a la brasa:** comida callejera bien caliente para pasar una noche fría de pie.
-- **Artesanía de fieltro y esmalte:** bufandas y zapatillas hechas a mano, además de joyas de esmalte tabicado *minankari*.
+- **Gozinaki:** nueces ligadas con miel cocida y cortadas en rombos; es el dulce tradicional de Año Nuevo.
+- **Churchkhela:** ristras de nueces o avellanas que se bañan una y otra vez en mosto de uva espesado y después se cuelgan a secar.
+- **Vino caliente:** se vende con el nombre de *glintvein*. Al tratarse de un país vinícola, suele prepararse con un tinto local como el saperavi.
+- **Khachapuri y otros hojaldres calientes:** nada mejor que un pan de queso recién hecho para calentarse las manos.
 
-El invierno en Tiflis es frío, aunque no tiene nada de alpino. Por la noche las temperaturas suelen rondar los cero grados, y rara vez nieva en el centro. La mayoría de la gente acude cuando ya ha oscurecido, porque con las luces encendidas la avenida luce en todo su esplendor.
+En diciembre y enero, Tiflis es más fría que gélida. Al caer la noche, el termómetro ronda a menudo los cero grados y el viento se encajona en la avenida Rustaveli.
 
-## Nochevieja y las noches siguientes
+## Laris, glintvein y el chichilaki
 
-El 31 de diciembre es la gran cita. La ciudad organiza su concierto de Nochevieja y el público va llegando a lo largo de la noche, a medida que se acercan las doce.
+Algunas costumbres locales, relacionadas casi todas con el dinero y con los rituales, hacen la velada más sencilla.
 
-A medianoche, el cielo se convierte en un caos. Los fuegos artificiales no salen de una única barcaza oficial, sino de balcones y laderas de toda Tiflis. Algunos vecinos prefieren contemplarlos desde zonas altas, como Mtatsminda o los alrededores de Narikala, desde donde se ve destellar a la vez toda la hondonada en la que se asienta la ciudad.
+La moneda es el lari georgiano (GEL). En el centro de Tiflis, la mayoría de los comercios fijos aceptan pagos con tarjeta o con el móvil. Donde más se agradece llevar efectivo en billetes pequeños es en los puestos de comida y artesanía, y por eso muchos visitantes llevan algo encima. En el mostrador de un mercado no se espera propina; en los cafés cercanos con servicio de mesa, en cambio, es habitual redondear la cuenta.
 
-Los días siguientes transcurren con más calma. Muchos georgianos pasan el 1 y el 2 de enero en casa, visitando a la familia en largos banquetes o *supra*. Después, el mercado vuelve a llenarse con la llegada de la Navidad, el 7 de enero.
+Merece la pena fijarse en el *chichilaki*, un pequeño «árbol» blanco que se obtiene al rebajar una rama de avellano o de nogal en largas virutas rizadas. Las familias lo colocan en Año Nuevo y, según la tradición, lo queman hacia la Navidad ortodoxa o el Año Nuevo Viejo para despedir los pesares del año anterior. Los artesanos suelen venderlos y, como ocupan poco, caben bien en la maleta.
 
-## Pagos, brindis y cómo moverse entre la multitud
+Un saludo abre muchas puertas: *Gilotsavt akhal tsels* significa «Feliz Año Nuevo», y *gaumarjos* es el brindis que se oye entre vasos de glintvein.
 
-La moneda de Georgia es el lari (GEL). En todo el centro de Tiflis se aceptan tarjetas y pagos con el móvil, pero los pequeños puestos de artesanía y de churchkhela suelen preferir efectivo, y en Rustaveli nunca hay un cajero lejos. En los puestos de comida los precios son fijos. Regatear por una pieza de artesanía está bien visto, siempre que se haga con buen tono.
+## La plaza y el Tiflis invernal
 
-Unas pocas palabras abren muchas puertas:
+La aldea luce más como una parada dentro de la velada que como plan único, y buena parte de la ciudad queda a un paseo de distancia.
 
-- **Gilotsavt Akhal Tsels:** feliz Año Nuevo.
-- **Gaumarjos:** salud, el brindis que acompaña cada copa alzada.
-- **Madloba:** gracias.
+- **Mercado del Puente Seco (Dry Bridge):** el rastro de Tiflis, con insignias soviéticas, cámaras antiguas y cuadros, a un paseo hacia el este, en dirección al río Kurá (Mtkvari).
+- **Abanotubani:** los baños de azufre del casco antiguo, coronados por cúpulas de ladrillo. Reservar una sala privada es una forma muy apreciada de entrar en calor en una noche fría.
+- **Fortaleza de Narikala:** se sube en teleférico desde el parque Rike. Las luces de la ciudad se ven en todo su esplendor en una noche despejada de invierno.
+- **Sololaki:** barrio de casas decimonónicas con balcones de madera tallada, justo por encima de la plaza de la Libertad.
 
-En Nochevieja, muchos vecinos llegan en metro y no en taxi, porque cerca de la medianoche el tráfico de la avenida queda completamente paralizado. Esa noche conviene ir con cuidado: los petardos se encienden a pie de calle y la gente guarda las distancias con quien lleve un mechero en la mano.
+Quienes se alojan en Sololaki o en el casco antiguo suelen subir a pie por la avenida Rustaveli hasta la plaza y regresar en metro o en Bolt.
 
-A principios de enero, las iglesias próximas a la avenida, como la de Kashveti, frente al Parlamento, ofician misas de Nochebuena. Los visitantes que entran suelen quedarse en silencio al fondo. Las mujeres se cubren la cabeza, por lo general, y nadie va en pantalón corto.
+## Acceso e información oficial
+
+El encargo de los espacios festivos corresponde al Ayuntamiento de Tiflis, de modo que es la ciudad quien informa sobre las condiciones de acceso y sobre los eventos con entrada que se organicen dentro de la aldea. La plaza, en sí, es un espacio público del centro de la ciudad. Los programas de cada concierto o espectáculo los facilitan el Ayuntamiento y los organizadores de cada evento.

@@ -50,6 +50,7 @@ faq:
     a: The Grand Canal Shoppes, with their indoor canals and gondolas, are in the same building. The Parisian and the Londoner are connected by walkways, and Taipa Village, with its cookie shops and Macanese restaurants, is a short taxi ride away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two nights of Ella on the Cotai Strip

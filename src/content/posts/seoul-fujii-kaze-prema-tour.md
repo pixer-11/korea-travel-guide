@@ -39,6 +39,7 @@ faq:
     a: No setlist or support act is part of the public details for this date. Fujii Kaze's official site is where tour information is kept.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## One night, one dome, one piano

@@ -39,6 +39,7 @@ faq:
     a: The front rows of the amfiteatr, the raised section behind the stalls, show the whole stage, which suits large corps scenes like the swans. Seats far to the sides can lose sight of the wings.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two nights, two Tchaikovsky scores

@@ -44,6 +44,7 @@ faq:
     a: Taeyeon's official lightstick, a passport or ID matching the ticket, and warm clothes for the outdoor merch queue. Mid-January evenings in Seoul are usually below freezing.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Three January nights at KSPO Dome

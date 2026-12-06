@@ -1,11 +1,11 @@
 ---
 title: 'Tbilisi Christmas Market / New Year Village: Dates, Tickets & Venue (Tbilisi)'
-description: The Tbilisi Christmas Market / New Year Village runs from December 12, 2026 to January 14, 2027 in Tbilisi, Georgia, with festive stalls, street lights and a city concert on New Year's Eve.
+description: The Tbilisi Christmas Market / New Year Village dates for 2026/27 are December 10, 2026 to January 14, 2027, and the venue is First Republic Square in central Tbilisi, at the top end of Rustaveli Avenue.
 country: Georgia
 region: Tbilisi
 category: event
 pubDate: '2026-10-29'
-eventStartDate: '2026-12-12'
+eventStartDate: '2026-12-10'
 eventEndDate: '2027-01-14'
 eventRecurring: true
 eventOffers:
@@ -23,78 +23,75 @@ heroImage:
 tags:
   - tbilisi
   - event
-quickAnswer: The Tbilisi Christmas Market / New Year Village runs from December 12, 2026 to January 14, 2027 in Tbilisi, Georgia, with festive stalls, street lights and a city concert on New Year's Eve. The season deliberately covers Orthodox Christmas on January 7 and Old New Year on the night of January 13–14. That makes it one of the longest holiday-market runs in Europe.
+quickAnswer: The Tbilisi Christmas Market / New Year Village dates for 2026/27 are December 10, 2026 to January 14, 2027, and the venue is First Republic Square in central Tbilisi, at the top end of Rustaveli Avenue. Those five weeks cover Georgian New Year on January 1, Orthodox Christmas on January 7 and Old New Year on January 14. The closest metro stop is Rustaveli station on Line 1.
 faq:
-  - q: When does the Tbilisi Christmas Market / New Year Village run?
-    a: It runs from December 12, 2026 to January 14, 2027. The season covers New Year's Eve, Orthodox Christmas on January 7 and Old New Year on the night of January 13–14.
-  - q: Do you need a ticket to visit?
-    a: Tbilisi's seasonal markets are open-air, and people usually walk in from the street. Any ticketed extras are up to the organiser and the operators, and stall prices are on boards at each counter.
-  - q: How do I get there by metro?
-    a: Earlier editions centred on Rustaveli Avenue. Line 1 serves it at Liberty Square (Tavisuplebis Moedani) and Rustaveli stations, which sit at either end of the lit-up stretch.
-  - q: What happens on New Year's Eve?
-    a: The city holds a New Year's Eve concert in the centre. At midnight, fireworks go off from balconies and hills all across Tbilisi. Many people watch from higher ground such as Mtatsminda or around Narikala.
-  - q: What should I eat or buy at the market?
-    a: Try churchkhela (walnuts dipped in grape juice), gozinaki (honey-walnut brittle) and khachapuri. Look out for a chichilaki too, the shaved hazelnut-branch tree Georgians use at New Year.
+  - q: What are the dates of the Tbilisi Christmas Market / New Year Village 2026/27?
+    a: The dates are December 10, 2026 to January 14, 2027. According to Georgia Today, citing Tbilisi City Hall procurement documents, setup and dismantling run from December 1, 2026 to January 25, 2027, so some structures may be on the square outside those dates.
+  - q: Where is it held and how do I get there?
+    a: The venue is First Republic Square, at the northwestern end of Rustaveli Avenue in central Tbilisi. Rustaveli metro station on Line 1 is a short walk away. Walking up Rustaveli from Freedom Square is about 1.5 km.
+  - q: Why does it end on January 14?
+    a: January 14 is Old New Year, New Year's Day in the Julian calendar, which is still celebrated in Georgia. The Georgian Orthodox Church celebrates Christmas on January 7, so the season runs well past January 1.
+  - q: Do I need a ticket?
+    a: Tbilisi City Hall commissions the village, and it is the source for entry arrangements and any ticketed concerts or shows held there. The square itself is a public space in the city centre.
+  - q: What should I eat or buy there?
+    a: Typical Georgian New Year foods include gozinaki (walnuts set in honey), churchkhela (nuts coated in grape juice) and mulled wine sold as glintvein. A chichilaki, the shaved-wood New Year tree, makes a light souvenir.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-06'
+eventVerifiedOn: '2026-12-06'
+eventVenue: First Republic Square
 ---
 
-## Five weeks, two Christmases
+## Five weeks that end on Old New Year
 
-This market runs longer than most. The Tbilisi Christmas Market and New Year Village opens on December 12, 2026 and runs to January 14, 2027.
+The end date is a clue. In Georgia, the holiday season runs longer than in Western Europe because of how the local calendar works.
 
-That end date isn't random. Georgia's Orthodox Church celebrates Christmas on January 7. Many families also mark Old New Year, *Dzveli Akhali Tseli*, on the night of January 13–14. So the village goes on being busy well after Western Europe has taken its decorations down.
+The 2026/27 dates are December 10, 2026 to January 14, 2027. Georgia Today reported the schedule, citing Tbilisi City Hall procurement documents. Those documents put the setup and dismantling of the festive spaces between December 1, 2026 and January 25, 2027, so stalls and structures can be standing on the square outside the official dates.
 
-In practice the season has three peaks:
+January 14 is no random cut-off. It is *Dzveli Akhali Tseli*, Old New Year, which falls on New Year's Day in the Julian calendar. The Georgian Orthodox Church keeps Christmas on January 7. A visit in the first week of January therefore still lands in the middle of the season, not the tail end of it.
 
-- **Mid to late December:** the market is new, and the weekday evenings are calmer.
-- **December 31:** the city concert, then fireworks at midnight.
-- **January 6–7:** Christmas Eve and Christmas Day, when the streets fill with church processions as well as stall-browsers.
+## First Republic Square and the walk in
 
-## Where the village sets up
+The village fills First Republic Square. The square sits at the northwestern end of Rustaveli Avenue, which is Tbilisi's main boulevard.
 
-Earlier editions spread across central Tbilisi rather than sitting on one enclosed site. The stretch of Rustaveli Avenue, between Freedom Square and Rose Revolution Square, is lit up every winter. Wooden stalls have usually clustered on the squares along it.
+- **Metro:** Rustaveli station, Line 1, comes up a short walk from the square.
+- **On foot from the Old Town:** Rustaveli Avenue runs roughly 1.5 km from Freedom Square. On the way you pass the Georgian National Museum, Kashveti Church and the Moorish-style Opera and Ballet Theatre.
+- **Taxi:** Bolt is the ride app most visitors use in Tbilisi. It shows the fare before you confirm, so you skip the haggling over the meter.
 
-From the metro, Line 1 gets you there. Get off at Liberty Square (Tavisuplebis Moedani) or Rustaveli and you come up next to the avenue. Many visitors walk the whole strip in about 20 minutes, passing the Parliament building and the Opera House on the way.
-
-The exact stall locations for this edition are the organiser's to set, so this guide doesn't fix them to a square.
-
-## Tickets and getting in
-
-You don't buy a ticket for a street. Seasonal markets of this kind in Tbilisi are open-air, and people simply walk in off the pavement.
-
-Any paid element, such as a ticketed stage or a ride, is up to the organiser and the individual operators. None is listed in the facts behind this guide, so no figure appears here. Where a stall sells food or crafts, the price is written on a board or label at the counter.
+Rustaveli is also the route for the city's New Year's Eve crowds. Locals usually leave the car at home on the big nights of the season.
 
 ## What fills the stalls
 
-Expect Georgian winter staples more than imported German Glühwein culture, though mulled wine does turn up. Look for these:
+Georgian winter markets lean heavily on the holiday table. The exact stallholders change from year to year, but certain foods turn up at a Tbilisi New Year almost without fail:
 
-- **Churchkhela:** strings of walnuts dipped in thickened grape juice. They hang in rows like candles.
-- **Gozinaki:** walnut and honey brittle, cut into diamonds. It's the traditional New Year sweet.
-- **Chichilaki:** a small tree made from a hazelnut or walnut branch, shaved into pale curls. It's the Georgian alternative to a fir tree.
-- **Khachapuri and grilled corn:** warm street food for standing about on a cold night.
-- **Felt and enamel crafts:** handmade scarves, slippers and *minankari* cloisonné jewellery.
+- **Gozinaki:** walnuts bound in boiled honey and cut into diamonds. It is the traditional New Year sweet.
+- **Churchkhela:** strings of walnuts or hazelnuts dipped again and again in thickened grape juice, then hung up to dry.
+- **Mulled wine:** sold as *glintvein*. In a winemaking country the base is often a local red such as Saperavi.
+- **Khachapuri and other hot pastries:** warm cheese bread is the obvious thing to hold in cold hands.
 
-Tbilisi winters are cold but not alpine. Evenings often sit around freezing, and snow in the city centre is unusual. Most people come after dark, when the lights are on and the avenue looks its best.
+Tbilisi in December and January is cold rather than freezing. After dark the temperature often sits around zero, and the wind funnels down Rustaveli.
 
-## New Year's Eve and the nights after
+## Lari, glintvein and the chichilaki
 
-December 31 is the main event. The city stages its New Year's Eve concert, and the crowd builds through the evening towards midnight.
+A few local habits make the evening easier. Most of them come down to money and ritual.
 
-At midnight the sky goes chaotic. Fireworks are fired from balconies and hillsides all over Tbilisi, not just from one official barge. Some residents watch from higher ground such as Mtatsminda or the Narikala area instead. From up there the whole bowl of the city flashes at once.
+The currency is the Georgian lari (GEL). In central Tbilisi, card and phone payments work at most fixed businesses. Small food and craft stalls are where cash in small notes is most useful, and plenty of visitors carry some for exactly that reason. Tipping is not expected at a market counter. Rounding up for table service in cafés nearby is normal.
 
-The days after are quieter. Many Georgians spend January 1 and 2 at home, visiting family over long *supra* feasts. The market then fills up again for Christmas on January 7.
+Look out for the *chichilaki*. It is a small white "tree" made by shaving a hazel or walnut branch into long curls. Families put one up at New Year and traditionally burn it around Orthodox Christmas or Old New Year to send off the past year's troubles. Craft sellers often have them, and they pack flat enough for a suitcase.
 
-## Paying, toasting and moving through the crowd
+A greeting goes a long way. *Gilotsavt akhal tsels* means "Happy New Year", and *gaumarjos* is the toast you will hear over cups of glintvein.
 
-Georgia uses the lari (GEL). Cards and phone payments are accepted all over central Tbilisi, but small craft and churchkhela stalls often prefer cash, and an ATM is never far from Rustaveli. Prices at food stalls are fixed. Haggling over a craft piece is fine if you keep it friendly.
+## Pairing the square with winter Tbilisi
 
-A few words go a long way:
+The village works best as one stop in an evening, not the whole evening. Plenty of the city sits within walking distance.
 
-- **Gilotsavt Akhal Tsels:** Happy New Year.
-- **Gaumarjos:** cheers, said whenever a glass goes up.
-- **Madloba:** thank you.
+- **Dry Bridge market:** Tbilisi's flea market of Soviet badges, old cameras and paintings, a walk east toward the Mtkvari River.
+- **Abanotubani:** the brick-domed sulphur baths in the Old Town. A private room is a popular way to warm up on a cold night.
+- **Narikala Fortress:** reached by cable car from Rike Park. The city lights look their best on a clear winter evening.
+- **Sololaki:** a district of 19th-century houses with carved wooden balconies, just above Freedom Square.
 
-On New Year's Eve, many locals travel in by metro rather than taxi, because traffic on the avenue grinds to a halt near midnight. Watch out on that night: fireworks get lit at street level, and people keep a step back from anyone holding a lighter.
+Visitors who stay in Sololaki or the Old Town usually walk up Rustaveli to the square and take the metro or a Bolt back.
 
-If you visit in early January, churches near the avenue hold Christmas Eve services, such as Kashveti, opposite the Parliament. Visitors who step inside usually stand quietly at the back. Women typically cover their heads, and nobody wears shorts.
+## Entry and official information
+
+Tbilisi City Hall commissions the festive spaces, so the city is the source for entry arrangements and any ticketed events inside the village. The square itself is a public space in the city centre. Programme details for individual concerts or shows come from City Hall and the event organisers.

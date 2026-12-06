@@ -39,6 +39,7 @@ faq:
     a: Yes. Taoyuan International Airport is on the same Airport MRT line, a handful of commuter-train stops west of A7. That makes it a convenient venue for fans flying in.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Ten years of a solo voice, two nights in Linkou

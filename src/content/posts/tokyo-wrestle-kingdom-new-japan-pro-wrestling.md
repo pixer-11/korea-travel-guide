@@ -39,6 +39,7 @@ faq:
     a: Korakuen Hall, the small arena known as the home of Japanese wrestling and boxing, is in Tokyo Dome City right beside the stadium. The Koishikawa Korakuen garden, the LaQua complex and the Tokyo Dome City amusement park are all within walking distance.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 A ring sits under the white fabric roof of Tokyo Dome. Every seat around it points toward a long entrance ramp. For New Japan Pro-Wrestling, this is the night the whole year builds toward. Wrestle Kingdom takes place at Tokyo Dome in early January 2027, and it draws fans from across Asia and well beyond.

@@ -37,6 +37,7 @@ heroImage:
     'y': 48
     top: 44
     bottom: 52
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## One night, one hall

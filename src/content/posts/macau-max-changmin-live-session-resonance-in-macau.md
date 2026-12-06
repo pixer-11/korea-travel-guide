@@ -46,6 +46,7 @@ faq:
     a: The Venetian Macao, The Parisian Macao and Taipa Village with Rua do Cunha are all close to the theatre. The Ruins of St. Paul's and Senado Square are a short ride away on the Macau peninsula.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## A solo night for TVXQ's younger half

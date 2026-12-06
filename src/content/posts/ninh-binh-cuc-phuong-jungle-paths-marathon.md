@@ -36,6 +36,7 @@ faq:
     a: Inside the park you can visit the Endangered Primate Rescue Center, the Turtle Conservation Center and the Cave of Prehistoric Man. Tràng An and Tam Coc in Ninh Binh offer boat trips through limestone karst.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two days, four distances

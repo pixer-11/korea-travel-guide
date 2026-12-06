@@ -38,6 +38,7 @@ faq:
     a: The Bird's Nest (National Stadium) and the Water Cube (National Aquatics Center) are a short walk away on the Olympic Green. The Asian Games Village area just to the south has hotels and restaurants.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Three nights to close the tour

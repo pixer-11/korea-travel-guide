@@ -50,6 +50,7 @@ faq:
     a: No. Hins Cheung performs acoustic-style arrangements with the Macao Chinese Orchestra, a traditional ensemble with instruments such as the erhu, pipa, dizi and guzheng.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Erhu, pipa and a Cantopop voice

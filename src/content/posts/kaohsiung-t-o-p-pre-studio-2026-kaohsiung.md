@@ -38,6 +38,7 @@ faq:
     a: Many stay around Zuoying for the easy high-speed rail connection. Others stay near the Kaohsiung Arena MRT area, which puts them within walking distance of the venue.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## A Saturday Night Under the Dome

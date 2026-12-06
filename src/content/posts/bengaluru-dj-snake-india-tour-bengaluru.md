@@ -45,6 +45,7 @@ faq:
     a: Concertgoers usually carry their ticket, a government photo ID for age checks, a charged phone with UPI or a card for stalls, and a small bag that gets through security quickly. The ticketing page lists the event's banned items.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## A Friday in December, under open sky

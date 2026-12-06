@@ -42,6 +42,7 @@ faq:
     a: Hundreds of thousands of people typically line the harbour. In past years police have divided the waterfront into barriered zones, closed some roads and sealed full areas, and getting out after midnight usually takes longer than the fireworks.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Midnight over Victoria Harbour

@@ -41,6 +41,7 @@ faq:
     a: Turin's Luci d'Artista light installations hang over central streets every winter. Via Roma and the squares around it make an easy lit walk before or after the show.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## A Monday-night arena show before Christmas

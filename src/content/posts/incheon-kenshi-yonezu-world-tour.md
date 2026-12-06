@@ -39,6 +39,7 @@ faq:
     a: It is cold and windy. Yeongjong Island is open, low ground beside the sea, and night temperatures regularly fall below freezing. The arena itself is fully indoors.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Four nights by the airport

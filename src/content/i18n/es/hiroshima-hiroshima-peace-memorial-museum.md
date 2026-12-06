@@ -1,59 +1,63 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-peace-memorial-museum
-srcHash: '968e49768cbc'
-title: 'Museo Memorial de la Paz de Hiroshima: Guía de viaje (4,7★)'
-description: Reserva entre 90 minutos y dos horas para el Museo Memorial de la Paz de Hiroshima, ubicado en el Parque Memorial de la Paz, en el distrito de Naka, a poca distancia a pie o en tranvía del centro. 4,6★ (31.627 reseñas) — qué dicen los visitantes, horarios y consejos.
-quickAnswer: 'Reserva entre 90 minutos y dos horas para el Museo Memorial de la Paz de Hiroshima, ubicado en el Parque Memorial de la Paz, en el distrito de Naka, a poca distancia a pie o en tranvía del centro. Si puedes, ve temprano en una mañana de día laborable: las exposiciones son emocionalmente intensas y querrás recorrer con calma el Edificio Este y el Edificio Principal antes de que los grupos turísticos llenen las salas hacia el mediodía. Combínalo con un paseo hasta la Cúpula de la Bomba Atómica y el Cenotafio, ambos a pocos minutos a pie.'
+srcHash: '7131c8e9d421'
+title: 'Museo Conmemorativo de la Paz de Hiroshima: guía de viaje (4.6★)'
+description: Reserve entre 90 minutos y dos horas para el Museo Conmemorativo de la Paz de Hiroshima. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, a pocos minutos del centro a pie o en tranvía. Tiene una valoración de 4.6★ (31,627 reseñas); aquí encontrará las opiniones de los visitantes, información sobre horarios y algunos consejos.
+quickAnswer: Para recorrer el Museo Conmemorativo de la Paz de Hiroshima conviene reservar entre 90 minutos y dos horas. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, y desde el centro se llega con un breve paseo o en tranvía. Si puede, vaya temprano un día laborable. Las exposiciones tienen una enorme carga emocional y merece la pena recorrer con calma el Edificio Este y el Edificio Principal antes de que, hacia el mediodía, los grupos organizados llenen las salas. A pocos minutos a pie están la Cúpula de la Bomba Atómica y el Cenotafio, por lo que resulta fácil completar la visita con ambos.
 faq:
-  - q: ¿Cuánto tiempo debería dedicar al museo?
-    a: Planea entre 90 minutos y dos horas para recorrer bien tanto el Edificio Este como el Edificio Principal; añade tiempo extra si quieres leer testimonios y ver alguna grabación de charlas de supervivientes.
+  - q: ¿Cuánto tiempo hay que dedicar al museo?
+    a: Para recorrer con detenimiento el Edificio Este y el Edificio Principal, calcule entre 90 minutos y dos horas. Si quiere leer los testimonios o ver alguna de las charlas grabadas de supervivientes, necesitará algo más de tiempo.
   - q: ¿Cuál es la estación o parada más cercana?
-    a: Toma el tranvía de Hiroshima (Hiroshima streetcar) en dirección a Miyajima-guchi o Eba y bájate en Genbaku-Dome-mae, luego camina unos cinco minutos hacia el sur hasta entrar en el Parque Memorial de la Paz. También se puede llegar caminando en llano desde la Estación de Hiroshima en 25-30 minutos.
+    a: La más cercana es la parada Genbaku-Dome-mae del tranvía de Hiroshima, en las líneas con destino a Miyajima-guchi o Eba. Desde allí hay que caminar unos cinco minutos hacia el sur hasta llegar al Parque Conmemorativo de la Paz. Desde la estación de Hiroshima también se puede ir andando en 25–30 minutos por un trayecto llano.
   - q: ¿Cuándo hay menos gente?
-    a: Las mañanas de los días laborables suelen ser las más tranquilas, antes de que lleguen los grupos turísticos y las excursiones escolares más tarde en el día. Evita el 6 de agosto si quieres una visita reflexiva y sin aglomeraciones, ya que es el aniversario del bombardeo y atrae grandes multitudes por las ceremonias.
-  - q: ¿Qué más vale la pena ver cerca?
-    a: La Cúpula de la Bomba Atómica, el Cenotafio, el Monumento de la Paz de los Niños y el Salón Memorial Nacional de la Paz para las Víctimas de la Bomba Atómica, de entrada gratuita, están todos a pocos minutos a pie, dentro del mismo parque.
-  - q: ¿Es el museo apropiado para niños?
-    a: Algunas exposiciones son gráficas y emocionalmente intensas; muchas familias locales comienzan por el contexto histórico del Edificio Este antes de decidir si los niños más pequeños están listos para las exhibiciones de objetos del Edificio Principal.
+    a: 'Las mañanas de los días laborables suelen ser las más tranquilas, porque los grupos organizados y las excursiones escolares acostumbran a llegar más tarde. Si busca una visita serena y sin aglomeraciones, evite el 6 de agosto: en el aniversario del bombardeo se celebra una ceremonia que reúne a muchísima gente.'
+  - q: ¿Qué más merece la pena ver en los alrededores?
+    a: Dentro del mismo parque, a pocos minutos a pie, se encuentran la Cúpula de la Bomba Atómica, el Cenotafio, el Monumento a la Paz de los Niños y el Salón Conmemorativo Nacional de la Paz por las Víctimas de la Bomba Atómica, cuya entrada es gratuita.
+  - q: ¿Es un museo adecuado para niños?
+    a: Algunas exposiciones son muy explícitas y tienen una gran intensidad emocional. Por eso, muchas familias de la zona empiezan por el contexto histórico del Edificio Este y, a partir de ahí, deciden si los niños más pequeños están preparados para ver los objetos expuestos en el Edificio Principal.
 ---
 
 ## Por qué ir
 
-Sales del tranvía o cruzas el puente y el parque se abre ante ti, verde y silencioso, y cuesta reconciliar esa calma con lo que estás a punto de ver dentro. El Museo Memorial de la Paz de Hiroshima no es un museo que se "disfrute" en el sentido habitual: es uno con el que te sientas a estar presente. Fiambreras derretidas, el triciclo de un niño, sombras grabadas a fuego en escalones de piedra: los objetos hablan por sí solos, y lo hacen sin necesitar demasiado texto alrededor.
+Al bajar del tranvía o cruzar el puente aparece ante usted un parque verde y silencioso. Cuesta conciliar esa calma con lo que está a punto de ver en el interior. El Museo Conmemorativo de la Paz de Hiroshima no se «disfruta» en el sentido habitual de la palabra: es un lugar que exige detenerse y reflexionar. Fiambreras fundidas, el triciclo de un niño, sombras grabadas a fuego en unos escalones de piedra… Los objetos hablan por sí solos y apenas necesitan textos que los acompañen.
 
-Pocos museos en el mundo reciben el tipo de elogio casi universal que este recibe de visitantes de todas las nacionalidades, y esa reputación está más que merecida.
+Pocos museos del mundo reciben elogios tan unánimes de visitantes de todas las nacionalidades, y su fama es más que merecida.
 
 ## Cómo llegar
 
-El museo se encuentra en el extremo sur del Parque Memorial de la Paz, en 1-2 Nakajimachō, distrito de Naka (Naka Ward). Desde la Estación de Hiroshima (Hiroshima Station), la ruta más sencilla es el Hiroshima Electric Railway (los icónicos tranvías de la ciudad): toma uno con destino a Miyajima-guchi o Eba y bájate en la parada Genbaku-Dome-mae, luego camina hacia el sur cruzando el río hasta entrar en el parque, unos cinco minutos.
+El museo ocupa el extremo sur del Parque Conmemorativo de la Paz, en 1-2 Nakajimachō, en el distrito de Naka. Desde la estación de Hiroshima, la opción más sencilla es el emblemático tranvía de la ciudad (Hiroshima Electric Railway). Suba a uno con destino a Miyajima-guchi o Eba y bájese en la parada Genbaku-Dome-mae. Desde allí basta con cruzar el río en dirección sur para entrar en el parque, un trayecto de unos cinco minutos.
 
-Alternativamente, se puede llegar caminando en llano desde la estación en unos 25-30 minutos, si prefieres ver la ciudad a nivel de calle primero. Una vez dentro del parque, el museo es imposible de pasar por alto: es el edificio largo y elevado de concreto diseñado por Kenzō Tange, que se alinea con el eje central del parque junto con el Cenotafio y la Cúpula de la Bomba Atómica más allá.
+Si prefiere conocer antes la ciudad a pie de calle, también puede ir andando desde la estación en 25–30 minutos por un recorrido llano y cómodo. Una vez en el parque, es imposible no ver el museo. Se trata del largo edificio de hormigón elevado sobre pilares que diseñó Kenzō Tange. Se alza sobre el eje central del parque, y tras él quedan alineados el Cenotafio y la Cúpula de la Bomba Atómica.
 
-## Qué verás dentro
+## Qué verá en el interior
 
-El museo se divide en dos estructuras conectadas, el Edificio Principal (Main Building) y el Edificio Este (East Building). La mayoría de los visitantes recorren el museo en orden cronológico: el Edificio Este establece el contexto histórico —Hiroshima antes de la guerra, los sucesos previos al 6 de agosto de 1945 y la reconstrucción de posguerra de la ciudad— mientras que el Edificio Principal contiene el material más duro: pertenencias personales donadas por supervivientes y familiares de las víctimas, fotografías de las secuelas y testimonios de los hibakusha (supervivientes de la bomba).
+El museo se reparte entre dos edificios comunicados entre sí: el Edificio Principal y el Edificio Este. La mayoría de los visitantes los recorre en orden cronológico. El Edificio Este expone el contexto histórico: cómo era Hiroshima antes de la guerra, los acontecimientos que precedieron al 6 de agosto de 1945 y la reconstrucción de la ciudad en la posguerra.
 
-Todo está etiquetado en japonés e inglés. Tómate tiempo de verdad frente a las vitrinas con los objetos en lugar de pasar de largo; este es un lugar donde leer las pequeñas notas manuscritas junto a cada objeto donado cambia lo que te llevas de la experiencia. Muchos visitantes dicen que la experiencia los acompaña en silencio durante el resto del viaje, y ese es precisamente el propósito del diseño del museo.
+En el Edificio Principal se encuentra el material más duro. Allí se exponen objetos personales donados por supervivientes y familias de las víctimas, fotografías de las consecuencias del bombardeo y testimonios de los hibakusha, como se llama en japonés a los supervivientes de la bomba.
 
-## Alrededor del parque
+Todas las piezas cuentan con cartelas en japonés e inglés. No pase deprisa ante las vitrinas y deténgase el tiempo que haga falta. Las pequeñas notas manuscritas que acompañan a cada objeto donado cambian por completo la impresión con la que uno sale del museo. Muchos visitantes cuentan que la experiencia los acompaña en silencio durante el resto del viaje, y precisamente ese es el propósito con el que se concibió el museo.
 
-Una vez que sales de nuevo al exterior, el resto del Parque Memorial de la Paz merece una o dos horas sin prisas. La Cúpula de la Bomba Atómica (Genbaku Dome), la ruina esquelética del antiguo Salón de Promoción Industrial, está a cinco minutos a pie hacia el norte, cruzando el río Motoyasu, y sigue siendo el punto visual de referencia de todo el sitio.
+## Por el parque
 
-Más cerca del museo pasarás por el Cenotafio, que enmarca la Llama de la Paz y la Cúpula en una sola línea de visión, y el Monumento de la Paz de los Niños, adornado con miles de grullas de papel plegadas enviadas desde escuelas de todo el mundo.
+Al salir, merece la pena dedicar una o dos horas sin prisa al resto del Parque Conmemorativo de la Paz. La Cúpula de la Bomba Atómica (Genbaku Dome) es el esqueleto en ruinas del antiguo Pabellón de Promoción Industrial. Se encuentra a cinco minutos a pie hacia el norte, al otro lado del río Motoyasu, y sigue siendo el gran referente visual de todo el conjunto.
 
-Si tienes tiempo, el Salón Memorial Nacional de la Paz para las Víctimas de la Bomba Atómica ofrece un espacio más tranquilo y contemplativo, con un archivo de testimonios de supervivientes.
+Más cerca del museo verá el Cenotafio, que enmarca la Llama de la Paz y la Cúpula en una misma perspectiva. También pasará junto al Monumento a la Paz de los Niños, adornado con miles de grullas de papel que envían escuelas de todo el mundo.
+
+Si dispone de tiempo, visite el Salón Conmemorativo Nacional de la Paz por las Víctimas de la Bomba Atómica. Es un espacio más tranquilo, invita al recogimiento y alberga un archivo de testimonios de supervivientes.
 
 ## Cuándo ir
 
-Las mañanas, especialmente en días laborables, son más tranquilas que las tardes, cuando suelen llegar oleadas de autobuses turísticos y grupos escolares. El 6 de agosto, aniversario del bombardeo, atrae a grandes multitudes por la Ceremonia Memorial de la Paz anual, y es un día conmovedor pero muy concurrido para visitar el museo; vale la pena vivirlo si tu viaje coincide con esa fecha, pero no es el día ideal para un recorrido tranquilo y reflexivo por las exposiciones.
+Las mañanas, sobre todo entre semana, son más tranquilas que las tardes, cuando suelen llegar oleadas de autocares turísticos y grupos escolares. Cada 6 de agosto, aniversario del bombardeo, se celebra la Ceremonia Conmemorativa de la Paz, que atrae a una gran multitud. Ese día la visita resulta emotiva, pero también muy concurrida. Si su viaje coincide con esa fecha, vale la pena vivirla, aunque no es el mejor momento para recorrer las exposiciones con calma y en actitud de reflexión.
 
-Los cerezos en flor de la primavera y el follaje otoñal en el parque circundante merecen que reserves tiempo extra, ya que los propios jardines son tan parte de la visita como el museo.
+Conviene reservar algo más de tiempo en primavera, con los cerezos en flor, y en otoño, cuando cambian de color las hojas del parque. Los jardines forman parte de la visita tanto como el propio museo.
 
 ## Cómo visitarlo como un local
 
-Compra tu entrada en la taquilla o en la máquina justo dentro de la entrada; es una entrada sencilla y económica, y las filas avanzan rápido fuera de temporada alta. Por lo general se permite fotografiar sin flash en la mayoría de las áreas, pero ten en cuenta a los demás visitantes que leen en silencio a tu lado; hablar en voz alta se siente realmente fuera de lugar aquí.
+Las entradas se compran en la taquilla o en la máquina situada justo al entrar. La entrada es asequible y el trámite es sencillo, y fuera de temporada alta las colas avanzan con rapidez. Por lo general se permite hacer fotografías sin flash en casi todas las salas, pero tenga en cuenta a quienes leen en silencio a su lado: aquí las conversaciones en voz alta están realmente fuera de lugar.
 
-Hay audioguías disponibles en varios idiomas, y vale la pena pagar la pequeña tarifa de alquiler si quieres contexto más allá de los carteles en inglés.
+Hay audioguías en varios idiomas. Si quiere más contexto del que ofrecen los carteles en inglés, el pequeño importe del alquiler está bien empleado.
 
-Los locales que visitan con niños suelen empezar por el Edificio Este para introducirlos gradualmente en el tema antes de las exposiciones más duras del Edificio Principal. El error más grande que cometen los turistas es tratar esta visita como una parada rápida entre puntos fotogénicos: reserva tiempo de verdad y no programes nada emocionalmente exigente justo después. Confirma los horarios de apertura vigentes y los días de cierre en el sitio oficial del museo antes de ir, ya que los horarios cambian según la temporada.
+Las familias locales que acuden con niños suelen empezar por el Edificio Este para acercarse poco a poco al tema antes de llegar a las salas más duras del Edificio Principal. El error más habitual entre los turistas es tomarse el museo como una parada rápida entre un punto fotográfico y otro. Dedíquele el tiempo que merece y no programe nada emocionalmente exigente justo después.
+
+El horario cambia según la temporada, así que antes de ir consulte en la web oficial del museo el horario vigente y los días de cierre.

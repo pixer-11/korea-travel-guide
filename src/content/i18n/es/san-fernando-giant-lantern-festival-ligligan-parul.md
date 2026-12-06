@@ -1,80 +1,82 @@
 ---
 lang: es
 slug: san-fernando-giant-lantern-festival-ligligan-parul
-srcHash: '494dacf803ee'
-title: 'Festival de los Faroles Gigantes (Ligligan Parul) en San Fernando: fechas, entradas y lugar'
-description: El Festival de los Faroles Gigantes (Ligligan Parul) se celebra en San Fernando (Pampanga) del 13 de diciembre de 2026 al 1 de enero de 2027.
-quickAnswer: El Festival de los Faroles Gigantes (Ligligan Parul) se celebra en San Fernando (Pampanga) del 13 de diciembre de 2026 al 1 de enero de 2027. En este concurso compiten enormes faroles luminosos, los llamados parol, que construyen los barangáis de la ciudad. Con él empieza la temporada navideña en San Fernando, que se proclama a sí misma Capital de la Navidad de Filipinas. El Gobierno Municipal de San Fernando organiza el festival y facilita la información sobre el recinto y el acceso.
+srcHash: 'f06efea0c556'
+title: 'Festival de los Faroles Gigantes (Ligligan Parul): fechas, entradas y sede (San Fernando)'
+description: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga.
+quickAnswer: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga. La exposición de faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027, de modo que quien no pueda asistir al concurso tiene ocasión de contemplarlos durante las fiestas.
 faq:
-  - q: ¿Cuándo se celebra el Festival de los Faroles Gigantes (Ligligan Parul) de 2026?
-    a: La edición de 2026 tendrá lugar en San Fernando (Pampanga) del 13 de diciembre de 2026 al 1 de enero de 2027. El concurso de faroles con jurado es el acto central del festival.
-  - q: ¿Quién organiza el festival y dónde se puede consultar la información sobre el recinto y las entradas?
-    a: El Ligligan Parul lo organiza el Gobierno Municipal de San Fernando. Su oficina de turismo es la fuente oficial de información sobre el recinto, la noche del concurso y las condiciones de acceso.
-  - q: ¿Cómo se llega a San Fernando desde Manila?
-    a: La mayoría de la gente va en coche hacia el norte por la NLEX y toma las salidas de San Fernando, a unos 60–70 km del área metropolitana de Manila. Desde Cubao y Pasay salen autobuses con destino a Pampanga, y el Aeropuerto Internacional de Clark está a unos 30–45 minutos al norte de la ciudad.
-  - q: ¿Qué hace que los faroles gigantes se muevan?
-    a: 'Cada farol tiene un rotor que se gira a mano: un tambor giratorio provisto de clavijas que enciende y apaga en secuencia distintos grupos de bombillas. Gracias a él, los dibujos ondulan y los colores se persiguen alrededor de la estrella.'
-  - q: ¿Qué más se puede hacer en los alrededores?
-    a: Los visitantes recorren los puestos y talleres de parol de la ciudad, visitan la Catedral Metropolitana de San Fernando y las casas históricas cercanas, y prueban la cocina pampanga, como el sisig, que se popularizó en la vecina ciudad de Ángeles.
+  - q: ¿Cuáles son las fechas del Festival de los Faroles Gigantes de 2026 en San Fernando?
+    a: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul) es el sábado 19 de diciembre de 2026. El periodo de exposición de los faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027.
+  - q: ¿Dónde es el festival de 2026?
+    a: La sede es Robinsons Starmills Pampanga, en la avenida Jose Abad Santos del barangay San Jose, en la ciudad de San Fernando. Queda a pocos minutos en coche de la salida de San Fernando de la NLEX.
+  - q: ¿Cómo se llega desde Manila sin coche?
+    a: Desde Cubao o Pasay salen autobuses provinciales hacia San Fernando (Pampanga). Desde la parada donde se baja o desde la terminal de la ciudad, un jeepney, un triciclo o un coche de Grab le dejan en Robinsons Starmills.
+  - q: '¿Qué conviene más: la noche del concurso o la exposición?'
+    a: 'La noche del concurso reúne al público, la música y la deliberación del jurado, y los faroles se encienden uno tras otro. Los días de exposición, hasta el 1 de enero, son más tranquilos: resulta más fácil acercarse y hacer fotografías.'
+  - q: ¿Qué hace que los faroles se muevan?
+    a: Cada farol funciona con un rotor, un tambor que se gira a mano. Está forrado con cinta de carrocero recortada y lleva horquillas que encienden y apagan los distintos circuitos de bombillas. Gracias a él, los dibujos de luz ondulan y cambian al compás de la música.
 ---
 
-## Acero, bombillas y una estrella del tamaño de una casa
+## Faroles del tamaño de una casa
 
-Todo parol nace como una estrella. En San Fernando, sin embargo, acaba pareciéndose más a un edificio: una estructura circular de acero de varios metros de diámetro, recorrida por miles de bombillas y revestida de plástico de colores o de paneles al estilo de las conchas capiz. Cuando se enciende a plena potencia, su luz es tan intensa que tiñe de color al público que la contempla.
+Un farol gigante pampango no tiene nada que ver con el adorno navideño que se cuelga en una ventana. Se trata de una estrella de varios metros de diámetro, con armazón de acero, que se monta en posición vertical y se recubre de plástico de colores. En su interior se cablean miles de bombillas dispuestas en anillos concéntricos.
 
-Así es el Ligligan Parul, que en pampango significa «concurso de faroles». Los barangáis de toda la ciudad presentan obras en las que sus propios artesanos han trabajado durante meses. El jurado las puntúa por su diseño y por el movimiento de la luz. El público, por su parte, emite su veredicto a gritos.
+Al accionar el interruptor, el dibujo no se limita a brillar: ondula, se abre como una flor y vuelve a plegarse sobre sí mismo al ritmo de la música. Los colores laten desde el centro hacia fuera, como un caleidoscopio que girara despacio. Esa luz en movimiento es lo que valora el jurado, y por ella hay quien sube desde Manila para pasar una sola noche de diciembre.
 
-## Cómo se desarrolla el festival del 13 de diciembre al 1 de enero
+El festival se llama Ligligan Parul, que en pampango significa «concurso de faroles». *Parul* es el nombre local de la linterna en forma de estrella que en el resto de Filipinas se conoce como *parol*. Este oficio artesanal es lo que permite a San Fernando presentarse como la Capital de la Navidad de Filipinas.
 
-La edición de 2026 se celebra del 13 de diciembre de 2026 al 1 de enero de 2027. Su eje central es el concurso con jurado, el momento que atrae a la mayoría de los visitantes. El resto del calendario prolonga la temporada navideña de la ciudad hasta el día de Año Nuevo.
+## La edición de 2026: fechas y sede
 
-El festival tiene su origen en las lubenas, pequeñas procesiones de faroles que recorrían los pueblos de Pampanga a principios del siglo XX. Con el paso de las décadas, los faroles crecieron, se electrificaron y terminaron convirtiéndose en un certamen. Hoy, el honor de la victoria corresponde al barangay ganador y a la familia de artesanos que ha construido su farol.
+El festival de 2026 es la 118.ª edición. La noche del concurso es el sábado 19 de diciembre de 2026, y la sede es Robinsons Starmills Pampanga, en la ciudad de San Fernando.
 
-El Gobierno Municipal de San Fernando organiza el evento. Su oficina de turismo es la fuente oficial de información sobre el recinto, la noche del concurso y las condiciones de acceso o venta de entradas de cada año.
+La exposición de faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027. Hay, por tanto, dos maneras de ver los faroles:
 
-## El rotor: por qué los faroles parecen bailar
+- **Noche del concurso, 19 de diciembre:** los faroles se iluminan uno tras otro ante el jurado y con todo el público presente.
+- **La quincena de exposición:** los faroles terminados permanecen expuestos hasta el día de Año Nuevo, por lo general con un ambiente más pausado.
 
-Las luces no se limitan a parpadear. Cada farol funciona gracias a un rotor, un gran tambor giratorio que tradicionalmente se envuelve con cinta de carrocero y lleva clavijas metálicas. Al girar el tambor, las clavijas abren y cierran los circuitos de los distintos grupos de bombillas. Así se consiguen las ondas que se expanden hacia fuera, los pétalos que se abren y los colores que se persiguen alrededor de la estrella.
+El festival lo organiza el Gobierno municipal de San Fernando. De su oficina de turismo dependen el acceso al recinto, la venta de entradas, si la hay, y el programa de cada edición. Esta guía no indica ningún precio porque para esta edición no se ha facilitado ninguno.
 
-Detrás del farol, un equipo de operarios mueve los rotores a mano, y la secuencia es un secreto que los artesanos guardan con celo. Una buena candidatura encadena varios movimientos, y cada uno transforma la silueta de la estrella. Cuando se sabe que están ahí, observar a quienes manejan los rotores constituye la mitad del encanto.
+## Cómo un rotor hace bailar una estrella
 
-La noche del concurso, el espectáculo de luces va acompañado de música sincronizada. Los faroles, además, ocupan todo el campo de visión, incluso desde las últimas filas.
+Esto es lo que casi ningún visitante primerizo sabe: los dibujos en movimiento no los controla ningún ordenador. Salen del *rotor*, un gran tambor que alguien gira a mano detrás del farol.
 
-## Cómo llegar a San Fernando
+Los artesanos forran el rotor con tiras de cinta de carrocero recortadas según un diseño y le insertan horquillas dobladas que hacen de contactos. Al girar el tambor, las horquillas rozan los contactos y encienden o apagan cada circuito de bombillas. Cada vuelta completa reproduce una secuencia de luz.
 
-San Fernando, capital de Pampanga, se encuentra a unos 60–70 km al norte del área metropolitana de Manila. La mayoría de los visitantes viaja en coche por la autopista del Norte de Luzón (North Luzon Expressway, NLEX) y toma las salidas de San Fernando. Si no hay mucho tráfico, el trayecto desde el norte de Manila suele durar algo más de una hora. Eso sí, diciembre no es precisamente un mes de carreteras despejadas.
+Así pues, ese florecer pausado y acompasado con la música que contempla el espectador se debe a una persona que, en la parte de atrás, da vueltas a un tambor a velocidad constante. Cada farol es obra de un equipo que trabaja en él durante meses. Tradicionalmente, los equipos concursan en representación de su barangay, es decir, de su barrio dentro de la ciudad. Por eso el orgullo vecinal forma parte de lo que se juzga esa noche.
 
-Otras opciones habituales:
+Este arte nació de las *lubenas*, las procesiones de la novena de Navidad en las que los vecinos portaban pequeños faroles. Con el paso de las décadas, aquellos faroles ganaron tamaño y brillo, hasta desembocar en el farol gigante eléctrico.
 
-- **Autobús:** desde las terminales de Cubao y Pasay salen autobuses con destino a Pampanga, y muchos dejan a los pasajeros en las principales vías de la ciudad.
-- **Aeropuerto Internacional de Clark:** a unos 30–45 minutos en coche hacia el norte, resulta práctico para quienes llegan desde el extranjero o desde las Bisayas y Mindanao.
-- **Pasar la noche:** quienes se quedan hasta tarde suelen reservar hotel en el propio San Fernando o en Ángeles y Clark para no tener que conducir de vuelta a Manila de noche.
+## Noche del concurso o exposición
 
-## Dónde situarse la noche del concurso
+La noche del concurso es el plato fuerte. Los faroles se encienden por turnos; cada uno recorre sus secuencias al son de la música y el público reacciona ante todos ellos. Las familias suelen asegurarse un sitio mucho antes de que se ilumine el primero, y el recinto permanece lleno hasta que se anuncian los ganadores.
 
-La noche del concurso, el público empieza a congregarse a media tarde y no deja de crecer. Las familias suelen llegar con tiempo para acomodarse, y muchas llevan taburetes plegables o algo donde sentarse. Como los faroles están orientados hacia el jurado, las mejores vistas suelen obtenerse de frente y algo alejado, desde donde se aprecia la estrella entera y no solo uno de sus segmentos iluminados.
+Los días de exposición ofrecen una experiencia distinta. Los faroles se alzan juntos y se encienden al caer la noche. Es posible acercarse, hacer fotografías sin una muralla de móviles en alto por delante y observar con detenimiento el armazón y las capas de plástico de colores.
 
-Algunas costumbres de los asiduos:
+Para quien solo disponga de una tarde, el concurso aporta el ambiente. A quien le interese el oficio, la exposición le da tiempo para mirar.
 
-- **Animar a un barangay.** Los seguidores acuden en grupo, a veces con camisetas a juego, y los aplausos que siguen a cada farol forman parte del ambiente de la competición.
-- **Quedarse hasta el último farol.** Los faroles se encienden uno tras otro y después todos a la vez; esa imagen final del conjunto es la que todos esperan.
-- **Grabar vídeo, no solo hacer fotos.** Una imagen fija no puede reflejar lo que hace un rotor; un vídeo de treinta segundos, sí.
-- **Llevar dinero suelto.** Los puestos de comida que rodean el recinto aceptan sobre todo efectivo, y aunque el pago por móvil, como GCash, está extendido, no se admite en todas partes.
+## Cómo llegar a Robinsons Starmills
 
-Salir del recinto tras el final es lo más lento de la noche. En lugar de sumarse a la primera oleada de coches, mucha gente se queda a tomar comida callejera mientras se despejan los aparcamientos y las carreteras.
+Robinsons Starmills Pampanga se encuentra en el barangay San Jose, en la avenida Jose Abad Santos, a pocos minutos en coche de la salida de San Fernando de la autopista del Norte de Luzón (North Luzon Expressway, NLEX). En coche desde el área metropolitana de Manila, el trayecto dura menos de dos horas si hay poco tráfico, algo poco habitual en las tardes de diciembre.
 
-## Los puestos de parol junto a las carreteras
+Sin coche, lo habitual es tomar en Cubao o en Pasay un autobús provincial con destino a San Fernando (Pampanga). Desde allí, apeándose cerca del centro comercial o en la terminal de la ciudad, se completa el trayecto en jeepney o en triciclo. En la ciudad también operan coches de Grab.
 
-El festival no es más que el escaparate; el comercio se mantiene durante toda la temporada. En talleres y puestos al borde de la carretera de todo San Fernando se venden parol de todos los tamaños, desde pequeñas estrellas para colgar en la ventana hasta grandes faroles cableados con sus propias secuencias de luces. Muchas familias de la ciudad llevan generaciones construyendo faroles, y algunos de los artesanos del concurso también venden piezas más pequeñas.
+El aparcamiento del centro comercial se llena enseguida la noche del concurso. Por eso muchos visitantes procedentes de Manila pernoctan en San Fernando o en las cercanas Angeles y Clark, en lugar de volver en coche después del último farol.
 
-Los compradores suelen fijarse tanto en la estructura y el cableado como en el color. Cada puesto fija sus precios, y en las piezas grandes es habitual regatear con cortesía. Los faroles de mayor tamaño suelen entregarse desmontados o semimontados, así que conviene pensar de antemano cómo cabrá en el coche o en la maleta.
+## Ver los faroles a la manera pampanga
 
-## Cocina pampanga entre farol y farol
+Algunas costumbres hacen la noche más llevadera:
 
-Los filipinos atribuyen a Pampanga parte de la mejor cocina del país, y diciembre es un buen momento para recorrerla a bocados. El sisig, una plancha chisporroteante de cerdo picado con cebolla y calamansí, procede de esta provincia, y fue en Ángeles, justo al norte, donde se popularizó. Otros platos locales que merece la pena buscar:
+- **El efectivo sigue siendo útil.** En los puestos de comida, los jeepneys y los triciclos de los alrededores se paga casi siempre en metálico. Dentro del centro comercial se aceptan ampliamente las tarjetas y los monederos electrónicos como GCash.
+- **Lleve algo para sentarse.** Los lugareños suelen acudir con una esterilla o un taburete pequeño para la larga espera previa al encendido.
+- **Aplauda el oficio, no solo al ganador.** El público ovaciona cada farol cuando su secuencia alcanza el punto culminante. Sumarse a los aplausos es lo esperado; abuchear al barangay rival, no.
+- **Baje el móvil.** Quienes están detrás también han venido a ver la luz, y nada los molesta tanto como una tableta sostenida en alto.
+- **Dígalo bien.** En pampango se dice *parul*, y en inglés todo el mundo llama *giant lantern* a las grandes piezas del concurso.
 
-- **Tocino:** cerdo curado y dulce, imprescindible en el desayuno pampango.
-- **Bringhe:** arroz glutinoso pampango con leche de coco y cúrcuma que se prepara a menudo en Navidad.
-- **Tibok-tibok y otros kakanin:** dulces de arroz y leche que se venden en las fiestas.
+Tras la entrega de premios, la gente se marcha en una enorme oleada. La avenida Jose Abad Santos se colapsa, así que muchas familias se quedan a cenar tarde en el centro comercial y esperan a que se despeje el atasco antes de volver a casa.
 
-De día puede visitarse la Catedral Metropolitana de San Fernando, situada en el casco antiguo, en cuyos alrededores se conservan casas históricas de las épocas española y estadounidense. Muchos visitantes organizan así la jornada: un paseo por esa zona durante el día, comida pampanga por la tarde y los faroles al caer la noche.
+## San Fernando en temporada de faroles
+
+Pampanga tiene fama de ser la capital gastronómica de Filipinas, de modo que la visita merece aprovecharse también en la mesa. El sisig, un plato de cerdo picado que se sirve chisporroteando, se hizo célebre en la vecina Angeles. El *tocino* y la *longganisa* de Pampanga son los recuerdos que suelen llevarse a casa.
+
+En el centro, la catedral metropolitana de San Fernando (Metropolitan Cathedral of San Fernando) preside el antiguo barrio histórico, y a pocos pasos se conservan varias casas solariegas. Durante todo diciembre, los talleres instalados junto a las carreteras de la ciudad venden faroles de todos los tamaños, desde pequeñas estrellas al estilo de las de concha capiz hasta piezas iluminadas para la verja de una casa familiar. Comprar uno es lo más parecido a llevarse el festival a casa.

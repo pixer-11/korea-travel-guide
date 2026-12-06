@@ -46,6 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-12-05'
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two December nights with Maná

@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Ballads on a Saturday night

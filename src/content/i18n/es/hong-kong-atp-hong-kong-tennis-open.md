@@ -1,58 +1,53 @@
 ---
 lang: es
 slug: hong-kong-atp-hong-kong-tennis-open
-srcHash: '08f39b47ce81'
-title: 'Abierto ATP de Tenis de Hong Kong: fechas, entradas y sede (Hong Kong)'
-description: Del 5 al 11 de enero de 2027, el Victoria Park Tennis Stadium de Causeway Bay, en Hong Kong, acoge el Abierto ATP de Tenis de Hong Kong (Bank of China Hong Kong Tennis Open).
-quickAnswer: Del 5 al 11 de enero de 2027 se disputa en el Victoria Park Tennis Stadium de Causeway Bay, en Hong Kong, el Abierto ATP de Tenis de Hong Kong (Bank of China Hong Kong Tennis Open). Pertenece a la categoría ATP 250. Para llegar, lo más cómodo es bajarse en la estación de metro de Tin Hau, en la Island Line. En la web oficial del torneo, el organizador informa sobre las entradas.
+srcHash: 'c22f57f15789'
+title: 'Torneo ATP de Hong Kong: fechas, entradas y sede (Hong Kong)'
+description: Las fechas del torneo ATP de Hong Kong son del 3 al 10 de enero de 2027, y su sede es el estadio de tenis de Victoria Park, en Causeway Bay (isla de Hong Kong).
+quickAnswer: Las fechas del torneo ATP de Hong Kong son del 3 al 10 de enero de 2027, y su sede es el estadio de tenis de Victoria Park (Victoria Park Tennis Stadium), en Causeway Bay, en la isla de Hong Kong. Este ATP 250, cuyo nombre oficial es Bank of China Hong Kong Tennis Open, figura entre las primeras paradas del circuito en la temporada. En la web oficial del torneo se encuentran los enlaces de venta de entradas y el orden de juego.
 faq:
-  - q: ¿Cuándo se celebra el Abierto ATP de Tenis de Hong Kong 2027?
-    a: Se juega del 5 al 11 de enero de 2027, y la final está prevista para el domingo 11 de enero.
-  - q: ¿Dónde tiene lugar el torneo?
-    a: En el Victoria Park Tennis Stadium de Causeway Bay, en la isla de Hong Kong. La parada más cercana es la estación de metro de Tin Hau (Island Line), salida A2.
+  - q: ¿Cuándo es el torneo ATP de Hong Kong 2027?
+    a: Las fechas son del 3 al 10 de enero de 2027. El programa termina con el fin de semana de finales, el 10 de enero.
+  - q: ¿Dónde está la sede?
+    a: En el estadio de tenis de Victoria Park (Victoria Park Tennis Stadium), situado en el extremo oriental de Victoria Park, en Causeway Bay, en la isla de Hong Kong.
+  - q: ¿Cuál es la estación de metro más cercana?
+    a: La estación Tin Hau de la línea Island (Island Line), con la salida A2, queda a pocos minutos a pie. También sirve la salida E de la estación Causeway Bay, aunque desde allí hay que cruzar el parque y el paseo es más largo.
   - q: ¿Dónde se venden las entradas?
-    a: En la web oficial del torneo, donde el organizador publica los enlaces de venta, los precios y la información de cada sesión.
-  - q: ¿De qué categoría es el torneo?
-    a: Es un ATP 250, el escalón de entrada del circuito ATP. Como se disputa justo antes del Abierto de Australia, los jugadores lo aprovechan para afinar su juego en pista dura antes de viajar a Melbourne.
-  - q: ¿Qué se puede hacer cerca de la sede?
-    a: A poca distancia a pie, o a una sola parada de tranvía o de metro, se encuentran el templo de Tin Hau, las calles comerciales de Causeway Bay en torno a Times Square y Hysan Place, el Noonday Gun del paseo marítimo y el hipódromo de Happy Valley.
+    a: La web oficial del torneo reúne los enlaces de venta de entradas y el orden de juego de cada día. En esta página no figuran precios.
+  - q: ¿Qué tiempo hace en enero para ver los partidos?
+    a: Enero coincide con la estación seca de Hong Kong, de días templados y frescos. Como la pista central está al aire libre, en las sesiones nocturnas puede hacer fresco, y por eso el público suele llevar alguna prenda ligera de abrigo.
 ---
 
-## Una semana de tenis ATP en Causeway Bay
+## Ocho días de tenis en Causeway Bay en pleno enero
 
-Tenis de categoría ATP 250 en pleno parque urbano: así es este torneo. Del 5 al 11 de enero de 2027, el Bank of China Hong Kong Tennis Open se instala durante una semana en el Victoria Park Tennis Stadium. Victoria Park es el parque más grande de la isla de Hong Kong y queda encajado entre los rascacielos de Causeway Bay y el frente marítimo del puerto.
+Esta edición ocupa la primera semana de la temporada, con fechas del 3 al 10 de enero de 2027. Se trata de un ATP 250, la categoría de acceso del circuito masculino, y su nombre completo es Bank of China Hong Kong Tennis Open.
 
-Las fechas no son casuales. El torneo se juega en las dos primeras semanas de la temporada, justo antes del Abierto de Australia, y por eso los jugadores acuden a Hong Kong en busca de partidos en pista dura antes de llegar a Melbourne. La categoría ATP 250 es el primer escalón del circuito, de modo que cabe esperar un cuadro en el que figuras consagradas conviven con jugadores que persiguen puntos para el ranking.
+Su lugar en el calendario no es casual. Como Hong Kong precede al Abierto de Australia, los jugadores aprovechan esta semana para sumar partidos antes de viajar a Melbourne. Las primeras rondas reúnen la fase previa y la primera ronda del individual, además de los partidos de dobles en las pistas exteriores. El programa termina con el fin de semana de finales, el 10 de enero.
 
-## Cómo llegar al Victoria Park Tennis Stadium
+## El estadio de tenis de Victoria Park
 
-El estadio ocupa la parte oriental del parque, la más próxima a Tin Hau.
+Durante los ocho días, toda la competición transcurre en el estadio de tenis de Victoria Park (Victoria Park Tennis Stadium), el centro de tenis situado dentro de Victoria Park. Es el mayor parque público de la isla de Hong Kong: un terreno llano, dividido en céspedes, campos de fútbol y piscinas, que se extiende entre las calles comerciales de Causeway Bay y el barrio de Tin Hau.
 
-- **Metro (MTR):** estación de Tin Hau (Island Line), salida A2. Desde allí basta con cruzar Causeway Road y caminar unos minutos para entrar en el parque.
-- **Alternativa:** estación de Causeway Bay (Island Line), salida E. Se sale por el extremo occidental del parque, así que el paseo por el recinto es más largo.
-- **Tranvía:** la línea de Hong Kong Tramways recorre Causeway Road y King's Road y tiene paradas cerca de Tin Hau.
-- **Tarjeta Octopus:** sirve para pagar el metro, el tranvía y los autobuses, y también se acepta en la mayoría de las tiendas de conveniencia de los alrededores del parque.
+El centro de tenis se encuentra en el extremo oriental del parque. La pista central es descubierta y de superficie dura; la rodean gradas escalonadas y, a su lado, hay varias pistas más pequeñas. Enero coincide con la estación seca de Hong Kong, cuyos días templados y frescos resultan idóneos para jugar al aire libre. Por la noche puede hacer fresco, así que muchos espectadores llevan una chaqueta ligera.
 
-Ir en coche rara vez compensa. El tráfico y el aparcamiento en Causeway Bay tienen fama de ser una pesadilla, y desde casi cualquier punto de la isla o de Kowloon el metro resulta más rápido.
+## Cómo llegar en metro y en tranvía
 
-## Normas en la grada y costumbres del día de partido
+Al parque se llega desde dos estaciones de la línea Island (Island Line):
 
-En el tenis, el público también tiene sus reglas. Durante los puntos, los espectadores permanecen sentados y solo se mueven en los cambios de lado, cuando los jugadores descansan tras los juegos impares. Hasta que se detiene el juego, los acomodadores retienen a la gente a la entrada de los pasillos. Los móviles deben estar en silencio, y quien haga fotos con flash durante un intercambio recibirá una advertencia.
+- **Estación Tin Hau**, salida A2: es la opción más cercana al centro de tenis, a pocos minutos a pie por Causeway Road.
+- **Estación Causeway Bay**, salida E: desemboca en el borde occidental del parque. Desde allí el paseo es más largo, ya que hay que cruzar el parque junto a los céspedes.
+- **Hong Kong Tramways**: los tranvías de dos pisos que recorren Causeway Road paran junto al parque y cobran una tarifa única.
 
-- **Clima:** en enero, las noches de Hong Kong son frescas y suelen ser secas. Para las sesiones nocturnas en este estadio al aire libre, los aficionados locales acostumbran a llevar una chaqueta ligera.
-- **Sol:** en las sesiones de día puede seguir luciendo con fuerza, por lo que es habitual ver gafas de sol y gorras.
-- **Pistas de entrenamiento:** los aficionados suelen merodear por las pistas exteriores para ver de cerca cómo pelotean los jugadores, algo que no cuesta nada más allá de la entrada.
-- **Comida:** muchos asistentes comen antes o después del partido en Causeway Bay o en Tin Hau. Ambos barrios están repletos de cha chaan teng, casas de fideos y puestos de comida al estilo dai pai dong.
+En Causeway Bay escasea el aparcamiento y además es caro, por lo que la mayoría del público opta por el metro. Con la tarjeta Octopus se paga el metro, el tranvía, el autobús y la compra en casi todas las tiendas de conveniencia de la zona.
 
-## Entradas, fechas y alrededores
+## Costumbres a pie de pista en Victoria Park
 
-En la web oficial del torneo, el organizador publica el calendario, la estructura de las sesiones y los enlaces de venta de entradas, junto con los precios. En las primeras rondas, cada sesión suele incluir varios partidos. La final se juega el domingo 11 de enero.
+El tenis tiene unas normas de comportamiento muy estrictas, y aquí el personal de sala se encarga de hacerlas cumplir. Solo se permite entrar o salir de las gradas en los cambios de lado, es decir, tras cada juego impar, y nunca con la bola en juego. Los teléfonos deben estar en silencio, y durante los puntos el público no usa el flash.
 
-Entre partido y partido merece la pena hacer hueco para algunas visitas:
+En las jornadas de las primeras rondas, los aficionados suelen ir de una pista exterior a otra, donde pueden ver a escasos metros a jugadores situados holgadamente dentro del top 100. El orden de juego aparece en la web oficial y en la aplicación del torneo. Los asistentes suelen consultarlo cada mañana, porque un partido largo en la pista central retrasa todos los que vienen detrás.
 
-- **Templo de Tin Hau:** pequeño templo del siglo XVIII dedicado a la diosa del mar, a pocos minutos cuesta arriba desde la estación de Tin Hau.
-- **Compras en Causeway Bay:** desde la puerta oeste del parque se llega a pie a Times Square, a Hysan Place y a las callejuelas de Lee Garden.
-- **Noonday Gun:** histórico cañón de señales de Jardine's situado en el paseo marítimo de Causeway Bay, que se dispara cada día a mediodía.
-- **Hipódromo de Happy Valley:** está a una parada de metro o a un trayecto en tranvía. Las noches de carreras ofrecen una segunda velada deportiva.
+Al salir del parque, las calles de alrededor ofrecen comida de sobra. En los callejones de Causeway Bay que rodean Jardine's Crescent y Lee Garden Road abundan las casas de fideos, los cafés de estilo cha chaan teng y los puestos de postres. Entre sesión y sesión suelen estar más tranquilas las callejuelas de Tin Hau, cerca del pequeño templo de Tin Hau que da nombre al barrio.
 
-La mayoría de los visitantes se aloja en la isla de Hong Kong, ya sea en Causeway Bay, en Wan Chai o en North Point. Desde cualquiera de estos barrios, el estadio queda a un breve trayecto en metro o en tranvía.
+En los ratos libres entre partidos, basta un corto paseo hacia el oeste del parque para llegar al Noonday Gun, junto al puerto. Desde el paseo marítimo que bordea el refugio contra tifones se contempla Kowloon al otro lado.
+
+Hong Kong acogió por primera vez tenis del circuito masculino hace décadas, y este torneo prolonga esa tradición. Como la sede está en uno de los barrios más animados de la ciudad, resulta muy fácil combinar una jornada de tenis con una cena y unas compras en Causeway Bay.

@@ -36,6 +36,7 @@ faq:
     a: Bring some Egyptian pounds in cash, since not every small exhibitor takes cards. A flat tote bag protects books, and a layer helps because the open-air venue cools quickly after the early December sunset.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Paper under the citadel walls

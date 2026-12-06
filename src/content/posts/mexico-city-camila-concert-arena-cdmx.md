@@ -41,6 +41,7 @@ faq:
     a: Ride-hailing pickups near the arena get congested and fares surge after big shows. Many attendees walk a few blocks away before requesting a car, or use Line 6 of the Metro.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Camila on December 16

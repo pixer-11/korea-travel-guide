@@ -36,6 +36,7 @@ faq:
     a: MONA (Museum of Old and New Art) is in Berriedale, the neighbouring suburb towards Hobart. Salamanca Place, the waterfront and kunanyi / Mount Wellington are all an easy drive away.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## A start line at a chocolate factory

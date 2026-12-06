@@ -45,6 +45,7 @@ faq:
     a: Yes. The official BABYMONSTER lightstick is widely used and syncs during the show. Fans also hand out and swap free fan-made photocards and stickers outside the venue.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two arenas, three days

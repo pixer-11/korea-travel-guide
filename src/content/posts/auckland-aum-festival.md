@@ -36,6 +36,7 @@ faq:
     a: Helensville has a supermarket, cafés and petrol. Nearby Parakai has geothermal hot pools, and Muriwai's black-sand beach and gannet colony are further south along SH16.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Four days on the Kaipara side of Auckland

@@ -39,6 +39,7 @@ faq:
     a: The station near the arena gets very busy straight after the encore, and Grab pickups near the venue are slow. Many fans wait 20–30 minutes and then head for the LRT, or walk clear of the drop-off area and then request a car.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two nights in Bukit Jalil

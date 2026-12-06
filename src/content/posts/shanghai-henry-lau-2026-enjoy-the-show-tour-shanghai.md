@@ -45,6 +45,7 @@ faq:
     a: It is usually cold and damp, with temperatures in single figures Celsius and wind off the river. The arena itself is heated, so most fans dress in layers.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Two December nights in a flying saucer

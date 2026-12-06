@@ -617,6 +617,12 @@
     "es": "El Cairo",
     "zh": "开罗"
   },
+  "Cajamarca": {
+    "ko": "카하마르카",
+    "ja": "カハマルカ",
+    "es": "Cajamarca",
+    "zh": "卡哈马卡"
+  },
   "Calgary": {
     "ko": "캘거리",
     "ja": "カルガリー",
@@ -1697,6 +1703,12 @@
     "es": "Indonesia",
     "zh": "印度尼西亚"
   },
+  "Inglewood": {
+    "ko": "잉글우드",
+    "ja": "イングルウッド",
+    "es": "Inglewood",
+    "zh": "英格尔伍德"
+  },
   "Inverness": {
     "ko": "인버네스",
     "ja": "インヴァネス",
@@ -2177,6 +2189,12 @@
     "es": "Lijiang",
     "zh": "丽江"
   },
+  "Lille": {
+    "ko": "릴",
+    "ja": "リール",
+    "es": "Lille",
+    "zh": "里尔"
+  },
   "Lima": {
     "ko": "리마",
     "ja": "リマ",
@@ -2609,6 +2627,12 @@
     "es": "Nakhon Ratchasima",
     "zh": "呵叻"
   },
+  "Nakhon Sawan": {
+    "ko": "나콘사완",
+    "ja": "ナコーンサワン",
+    "es": "Nakhon Sawan",
+    "zh": "那空沙旺"
+  },
   "Namangan": {
     "ko": "나망간",
     "ja": "ナマンガン",
@@ -2632,6 +2656,12 @@
     "ja": "南京",
     "es": "Nankín",
     "zh": "南京"
+  },
+  "Nanning": {
+    "ko": "난닝",
+    "ja": "南寧",
+    "es": "Nanning",
+    "zh": "南宁"
   },
   "Nanterre": {
     "ko": "낭테르",
@@ -2885,6 +2915,12 @@
     "es": "Oxford",
     "zh": "牛津"
   },
+  "Pachacámac": {
+    "ko": "파차카막",
+    "ja": "パチャカマック",
+    "es": "Pachacámac",
+    "zh": "帕查卡马克"
+  },
   "Pai": {
     "ko": "빠이",
     "ja": "パーイ",
@@ -2944,6 +2980,12 @@
     "ja": "パラカス",
     "es": "Paracas",
     "zh": "帕拉卡斯"
+  },
+  "Parañaque": {
+    "ko": "파라냐케",
+    "ja": "パラニャーケ",
+    "es": "Parañaque",
+    "zh": "帕拉纳克"
   },
   "Paris": {
     "ko": "파리",
@@ -3173,6 +3215,12 @@
     "es": "Putrajaya",
     "zh": "布城"
   },
+  "Pyeongchang": {
+    "ko": "평창",
+    "ja": "平昌",
+    "es": "Pyeongchang",
+    "zh": "平昌"
+  },
   "Qingdao": {
     "ko": "칭다오",
     "ja": "青島",
@@ -3376,6 +3424,12 @@
     "ja": "サン・バイ・デ・リョブレガート",
     "es": "Sant Boi de Llobregat",
     "zh": "略布雷加特河畔圣博伊"
+  },
+  "Santa María del Mar": {
+    "ko": "산타마리아델마르",
+    "ja": "サンタ・マリア・デル・マル",
+    "es": "Santa María del Mar",
+    "zh": "圣玛丽亚德尔马"
   },
   "Santa Rosa": {
     "ko": "산타로사",

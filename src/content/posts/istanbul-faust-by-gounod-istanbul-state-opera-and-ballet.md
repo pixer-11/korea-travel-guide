@@ -44,6 +44,9 @@ faq:
   - q: What should I wear to the opera in Istanbul?
     a: Smart casual is typical. Jackets and dresses are common, and neat jeans are fine, especially in the balconies. In December most people bring a warm coat and leave it at the cloakroom.
 aiGenerated: true
+eventVerifiedOn: '2026-12-06'
+draft: true
+heldReason: wrong-venue-photo
 ---
 
 ## A pact with the devil on Taksim Square

@@ -39,6 +39,7 @@ faq:
     a: Race day is a Sunday, so the open-air Legazpi Sunday Market in nearby Legazpi Village is a popular choice. Greenbelt and Glorietta, both a short walk from the Gardens, have plenty of restaurants and food courts.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Makati's office towers, without the traffic

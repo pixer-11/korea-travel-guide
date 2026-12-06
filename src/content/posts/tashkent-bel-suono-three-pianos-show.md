@@ -39,6 +39,7 @@ faq:
     a: The organiser and the palace box office handle sales, and local online ticketing platforms usually list big concerts at the palace. Prices by seating zone are shown there and at the box office.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 Three black grand pianos stand on one stage, lids raised, angled so the players can see one another. That is the whole premise of Bel Suono, and on 20 December 2026 they bring it to the Peoples' Friendship Palace in Tashkent. The trio's name is Italian for "beautiful sound". Expect a concert that sits somewhere between a recital and a stage show.

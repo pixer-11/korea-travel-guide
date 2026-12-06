@@ -35,6 +35,7 @@ heroImage:
   focus:
     x: 45
     'y': 45
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## A start line under the old city wall

@@ -41,6 +41,7 @@ faq:
     a: Most take a taxi or a Grab ride from the city centre or from Kota Kinabalu International Airport. Runners staying near the waterfront sometimes walk along Likas Bay.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Four distances, one Sunday by Likas Bay

@@ -36,6 +36,7 @@ faq:
     a: San Borja is quiet at night. Most visitors stay and eat in Miraflores, San Isidro or Barranco and take a taxi or ride-hailing app to the theatre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-06'
 ---
 
 ## Three December nights of carols

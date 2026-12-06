@@ -37,6 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'
+eventVerifiedOn: '2026-12-06'
 ---
 
 Under the floodlights on Sanam Chai Road, the white crenellated wall of the Grand Palace runs alongside the start corral. Gilded spires show above it against a sky that is still black. On race morning thousands of runners pack into Bangkok's oldest district, wearing bibs and headlamps, while the city around them is mostly asleep.
