@@ -137,30 +137,29 @@
     "bangkok-chinatown-night-market",
     "milan-milan-fashion-week-men-s-milano-moda-uomo",
     "jumeirah-dubai-old-village",
-    "bali-chai-of-the-tiger-indian-street-food"
+    "bali-chai-of-the-tiger-indian-street-food",
+    "chiayi-2026-chiayi-city-international-band-festival"
   ],
-  "lastSentDay": "2026-12-06",
+  "lastSentDay": "2026-12-07",
   "material": {
-    "day": "2026-12-06",
-    "slug": "bali-chai-of-the-tiger-indian-street-food",
-    "title": "CHAI OF THE TIGER (Indian Street Food): Where to Eat in Bali",
+    "day": "2026-12-07",
+    "slug": "chiayi-2026-chiayi-city-international-band-festival",
+    "title": "2026 Chiayi City International Band Festival: Dates, Tickets & Venue (Chiayi)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-06-bali-chai-of-the-tiger-indian-street-food-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-07-chiayi-2026-chiayi-city-international-band-festival-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-07-chiayi-2026-chiayi-city-international-band-festival-2.jpg"
     ],
-    "igCaption": "In the middle of Ubud's warungs and brunch cafés, CHAI OF THE TIGER serves up proper Indian street food, think chaat, kathi rolls, and spiced masala chai. Tucked into a quiet Peliatan lane with a 4.6 rating from nearly 800 reviews, it's Ubud's best under-the-radar bite.\n\n#CHAIOFTHETIGERIndianStreetFood #Bali #Indonesia #foodie #travel #wanderatlas #Ubud #StreetFood #IndianFood #TravelFoodie\n📷 Photo: Foursquare user content (Chai Of The Tiger) (edited)",
-    "thOption": "Chaat, kathi rolls, and masala chai in Ubud, not something you see every day. Would you trade a rice terrace view for authentic Mumbai-style street food in a residential lane?",
-    "link": "https://wanderatlasguides.com/posts/bali-chai-of-the-tiger-indian-street-food/"
+    "igCaption": "Two weeks of marching bands take over Chiayi's streets, from school and community ensembles to overseas guests, running straight through New Year's into 2027. Grab a stool, find a spot near the Central Fountain, and don't forget the turkey rice after the show.\n\n#Chiayi #Taiwan #events #travel #wanderatlas #BandFestival #TaiwanTravel #StreetPerformance #AsiaTravel\n📷 Photo: Mk2010 / Wikimedia Commons (CC BY-SA 4.0) (edited)",
+    "thOption": "The 2026 Chiayi International Band Festival runs right into New Year's, straight through January 1, 2027. Would you brave the crowds for a street-side view of drumlines and brass in matching uniforms?",
+    "link": "https://wanderatlasguides.com/posts/chiayi-2026-chiayi-city-international-band-festival/"
   },
   "social": {
-    "thDay": "2026-12-06",
-    "thId": "18039021752892810",
-    "igDay": "2026-12-04",
-    "igId": "18648347407045316",
-    "thSlug": "bali-chai-of-the-tiger-indian-street-food",
-    "igSlug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
+    "thDay": "2026-12-07",
+    "thId": "17952056316367690",
+    "igDay": "2026-12-07",
+    "igId": "18074493029628576",
+    "thSlug": "chiayi-2026-chiayi-city-international-band-festival",
+    "igSlug": "chiayi-2026-chiayi-city-international-band-festival",
     "history": [
       {
         "day": "2026-10-10",
@@ -1120,7 +1119,25 @@
         "day": "2026-11-30",
         "slug": "tbilisi-nazareth-world-tour-tbilisi",
         "thId": "18120256121020621",
-        "igId": "17988598866104798"
+        "igId": "17988598866104798",
+        "insights": {
+          "at": "2026-12-07",
+          "th": {
+            "views": 28,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-01",
@@ -1153,6 +1170,12 @@
         "day": "2026-12-06",
         "slug": "bali-chai-of-the-tiger-indian-street-food",
         "thId": "18039021752892810"
+      },
+      {
+        "day": "2026-12-07",
+        "slug": "chiayi-2026-chiayi-city-international-band-festival",
+        "thId": "17952056316367690",
+        "igId": "18074493029628576"
       }
     ]
   }
