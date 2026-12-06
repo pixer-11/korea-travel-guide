@@ -4076,7 +4076,12 @@
   "makassar-gravity-sky-lounge\u0001https://fastly.4sqi.net/img/general/original/97140_06JVarXZvknrw9Pvz2PAowLTDFKa8Cfq65MMjnfvu2o.jpg": 1920,
   "whistler-vallea-lumina\u0001https://fastly.4sqi.net/img/general/original/406244_xKqACFDCMa_Yuznmwy0Tm5u8urjiCQVWGuIl1QXyblI.jpg": 1920,
   "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080,
+  "cotai-elizabeth-tower\u0001https://fastly.4sqi.net/img/general/original/54924370_gvN70ytrfAaI8PHZXlM2jfeODHePerzsPP1XrG1GIMQ.jpg": 1440,
+  "chivay-puente-inca\u0001https://fastly.4sqi.net/img/general/original/4101252_xoqqBhKh8737R12xxNMpWjy8NAPaG0UT45Fzjt4kJbM.jpg": 1080,
+  "medan-rahmat-international-wildlife-museum-gallery\u0001https://fastly.4sqi.net/img/general/original/26817459_GT4VOoZT8eGWBNIZSABhSQ1UpFL1CnKoRU90GrooMI0.jpg": 1920,
+  "nha-trang-tram-huong-tower\u0001https://upload.wikimedia.org/wikipedia/commons/b/b0/Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_tower_-_panoramio.jpg": 2048,
+  "paihia-opua-forest-paihia-lookout-track-entrance\u0001https://fastly.4sqi.net/img/general/original/41375950_vVly4JifxKQUsPQ1f5Og0DYe9ayKpLLOnR-DVwx1Vy4.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4629,7 +4634,13 @@
    "attempts": 0,
    "nextTry": "2026-12-05",
    "flaggedAt": "2026-12-05"
+  },
+  "chivay-puente-inca": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-06",
+   "flaggedAt": "2026-12-06"
   }
  },
- "updated": "2026-12-05T19:37:28.060Z"
+ "updated": "2026-12-06T08:14:57.758Z"
 }
