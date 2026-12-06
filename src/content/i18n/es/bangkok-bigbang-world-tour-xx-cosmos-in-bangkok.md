@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-bigbang-world-tour-xx-cosmos-in-bangkok
-srcHash: '1ba3d81237f6'
+srcHash: 'fc92a7f37a60'
 title: 'BIGBANG World Tour [XX : COSMOS] en Bangkok: fechas, entradas y recinto (Bangkok)'
 description: 'La fecha anunciada para el BIGBANG World Tour [XX : COSMOS] en Bangkok era el 7 de noviembre de 2026, en el Estadio Nacional Rajamangala (Rajamangala National Stadium), situado en la zona de Hua Mak.'
 quickAnswer: 'La fecha anunciada para el BIGBANG World Tour [XX : COSMOS] en Bangkok era el 7 de noviembre de 2026, en el Estadio Nacional Rajamangala (Rajamangala National Stadium), en la zona de Hua Mak. Se trataba de la parada tailandesa de la gira mundial 2026-2027 del grupo, y tanto las entradas como los planos de asientos dependían del promotor del espectáculo. Como ninguna línea ferroviaria llega hasta las puertas del estadio, la mayoría de los fans toma el Airport Rail Link y completa el trayecto con un breve viaje en taxi o en Grab.'

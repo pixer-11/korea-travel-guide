@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-cebu-marathon
-srcHash: '99f46d1cff7e'
+srcHash: 'fdc3277ff2fd'
 title: 'Maratón de Cebú: fechas, inscripciones y sede (Cebú)'
 description: La edición de 2027 del Maratón de Cebú tiene como fecha el 10 de enero de 2027, en la ciudad de Cebú, una semana antes del domingo grande del Festival Sinulog.
 quickAnswer: 'La fecha de la edición de 2027 del Maratón de Cebú es el 10 de enero de 2027, en la ciudad de Cebú. Es exactamente una semana antes del domingo grande del Festival Sinulog. Se trata de una carrera en ruta con certificación AIMS y cuatro distancias: 5K, 10K, 21K y 42K. En su web oficial, el organizador publica el recorrido, la zona de salida y los enlaces de inscripción.'

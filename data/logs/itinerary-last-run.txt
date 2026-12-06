@@ -1,3 +1,4 @@
+SKIP new city "Cotai" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
 SKIP new city "London" — weekly new-city cap (2/7d) reached
@@ -67,9 +68,7 @@ Christchurch, New Zealand — 12 qualifying post(s), variants: 3
   = Christchurch 3d — unchanged, skipping
 
 Da Nang, Vietnam — 12 qualifying post(s), variants: 3
-  ⚠ Da Nang 3d — validator found 1 prose-fixable issue(s); correcting once
-    · DURATION-CONTRADICTION: da-nang-3-days.md — day 2 stop "da-nang-my-son" why says "half-day" (~240 min) but dwellMin is 60
-NEW_ITINERARY: Da Nang 3d
+  = Da Nang 3d — unchanged, skipping
 
 Dubai, United Arab Emirates — 13 qualifying post(s), variants: 3
   = Dubai 3d — unchanged, skipping
@@ -96,7 +95,7 @@ Istanbul, Turkey — 12 qualifying post(s), variants: 3
 Los Angeles, United States — 16 qualifying post(s), variants: 3
   = Los Angeles 3d — unchanged, skipping
 
-Macau, Macau — 56 qualifying post(s), variants: 3, 5
+Macau, Macau — 57 qualifying post(s), variants: 3, 5
   = Macau 3d — unchanged, skipping
   = Macau 5d — unchanged, skipping
 
@@ -116,7 +115,7 @@ Singapore, Singapore — 82 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
-Done.
+Done. Nothing changed.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-porta-dei-vacca
-srcHash: '2b3dc59d2102'
+srcHash: 'a56681745d3e'
 title: 'Porta dei Vacca: guía de viaje de Génova (4.3★)'
 description: 'En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. 4.3★ (281 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. Según el horario publicado, abre los domingos y los lunes de 9:00 a 17:00 y permanece cerrada de martes a sábado, así que conviene reservar uno de esos dos días para visitarla con calma. La puerta en sí requiere entre 20 y 30 minutos; si además recorre Via del Campo y Via Prè, calcule una hora.
@@ -62,7 +62,7 @@ En metro, bájese en **Darsena**, la parada junto a la antigua dársena, y camin
 
 ## Por los caruggi como un genovés
 
-Las calles que rodean la puerta no son un decorado de museo, sino un barrio habitado. Algunas pautas para pasar desapercibido:
+Las calles que rodean la puerta no son un decorado de museo, sino un barrio habitado. Algunas pautas para ser un visitante respetuoso:
 
 - **Camine por un lado.** Via del Campo es estrecha, y los vecinos cargados con la compra o en moto tienen preferencia. Para hacer fotos, refúgiese en un portal.
 - **Fotografíe la piedra, no a las personas.** Quienes están sentados en los portales o detrás de los mostradores no han dado su permiso para salir en sus fotos.

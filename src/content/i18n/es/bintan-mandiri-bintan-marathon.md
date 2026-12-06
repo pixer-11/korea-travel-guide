@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bintan-mandiri-bintan-marathon
-srcHash: '836112adcf07'
+srcHash: '688ee747a81a'
 title: 'Mandiri Bintan Marathon: fechas, inscripción y sede (Bintan)'
 description: Las fechas anunciadas de la Mandiri Bintan Marathon eran el 21 y 22 de noviembre de 2026. La sede era Lagoi Bay, el distrito turístico de la costa norte de la isla de Bintan, en Indonesia.
 quickAnswer: Las fechas anunciadas de la Mandiri Bintan Marathon eran el 21 y 22 de noviembre de 2026. La sede era Lagoi Bay, el distrito turístico de la costa norte de la isla de Bintan, en Indonesia. La mayoría de los corredores internacionales llegaba en ferri desde Singapur. El barco atracaba en la terminal de Bandar Bentan Telani, a pocos minutos en coche de la zona de la carrera. El organizador se encargaba de la inscripción y de la información sobre la prueba.
@@ -50,6 +50,6 @@ Así funcionan las cosas sobre el terreno:
 - **Dinero:** la moneda es la rupia indonesia. Los complejos turísticos y los comercios grandes aceptan tarjeta, pero en los puestos de comida pequeños se paga casi siempre en efectivo.
 - **Saludos:** los jueces de carrera y los voluntarios agradecen mucho oír un «terima kasih» (gracias).
 - **Vestimenta:** la ropa de playa se reserva para el complejo turístico. En los pueblos y en Tanjung Pinang lo normal es ir más tapado.
-- **Después de la meta:** los grupos suelen irse a la playa o a la piscina del hotel. Lo típico después de la carrera es una cena de marisco en Lagoi.
+- **Después de la meta:** los grupos suelen irse a la playa o a la piscina del hotel. Una cena de marisco en Lagoi es una forma muy popular de celebrarlo después.
 
 Los fines de semana de carrera, los ferris suelen llenarse de corredores con la camiseta de su club. Así, el viaje de vuelta acaba convirtiéndose en una charla informal para comentar la carrera.

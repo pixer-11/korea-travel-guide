@@ -14,16 +14,16 @@
    "hits": 80
   },
   "viewpoint": {
-   "attempts": 129,
-   "hits": 35
+   "attempts": 132,
+   "hits": 37
   },
   "art gallery": {
-   "attempts": 172,
-   "hits": 38
+   "attempts": 174,
+   "hits": 39
   },
   "night view": {
-   "attempts": 153,
-   "hits": 44
+   "attempts": 156,
+   "hits": 46
   },
   "waterfront": {
    "attempts": 64,
@@ -34,7 +34,7 @@
    "hits": 53
   },
   "noodles": {
-   "attempts": 81,
+   "attempts": 82,
    "hits": 3
   },
   "old quarter": {
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-05T07:44:51.150Z"
+ "updated": "2026-12-06T07:40:45.215Z"
 }

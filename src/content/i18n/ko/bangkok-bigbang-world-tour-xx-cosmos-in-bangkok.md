@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bangkok-bigbang-world-tour-xx-cosmos-in-bangkok
-srcHash: '1ba3d81237f6'
+srcHash: 'fc92a7f37a60'
 title: '빅뱅 월드투어 [XX : COSMOS] 방콕 공연: 일정·티켓·공연장 안내 (방콕)'
 description: '빅뱅 월드투어 [XX : COSMOS] 방콕 공연의 일정은 2026년 11월 7일, 장소는 방콕 후아막(Hua Mak) 지역의 라자망갈라 국립경기장(Rajamangala National Stadium)이었습니다.'
 quickAnswer: '빅뱅 월드투어 [XX : COSMOS] 방콕 공연의 일정은 2026년 11월 7일, 장소는 방콕 후아막(Hua Mak) 지역의 라자망갈라 국립경기장(Rajamangala National Stadium)이었습니다. 2026-2027 월드투어 가운데 태국에서 공연하는 날이었고, 티켓과 좌석 배치도는 공연 주최사가 맡았습니다. 경기장 정문 앞에 서는 철도 노선이 없습니다. 그래서 팬들은 대부분 공항철도를 타고 간 다음 택시나 그랩(Grab)으로 잠깐 더 이동합니다.'

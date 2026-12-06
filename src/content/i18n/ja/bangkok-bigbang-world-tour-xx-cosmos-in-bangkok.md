@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: bangkok-bigbang-world-tour-xx-cosmos-in-bangkok
-srcHash: '1ba3d81237f6'
+srcHash: 'fc92a7f37a60'
 title: 'BIGBANG World Tour [XX : COSMOS] in Bangkok：日程・チケット・会場ガイド（バンコク）'
 description: 'BIGBANG World Tour [XX : COSMOS]のバンコク公演は、2026年11月7日にバンコク・フアマーク地区のラジャマンガラ国立競技場で行われる予定でした。'
 quickAnswer: 'BIGBANG World Tour [XX : COSMOS]のバンコク公演は、2026年11月7日にバンコク・フアマーク（Hua Mak）地区のラジャマンガラ国立競技場（Rajamangala National Stadium）で行われる予定でした。2026-2027年ワールドツアーのタイ公演にあたり、チケットと座席表は主催するプロモーターから出ていました。競技場の目の前に停まる鉄道路線はないため、多くのファンはエアポート・レイル・リンクに乗り、最後は短い距離をタクシーやグラブ（Grab）で移動しています。'

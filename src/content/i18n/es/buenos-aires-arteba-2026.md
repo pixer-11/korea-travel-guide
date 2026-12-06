@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-arteba-2026
-srcHash: 'a5a90b60c3ff'
+srcHash: 'ecc0bf0d2cde'
 title: 'arteBA 2026: fechas, entradas y sede (Buenos Aires)'
 description: La feria de arte contemporáneo de Buenos Aires, arteBA 2026, estaba prevista en La Rural, en Palermo, del 30 de octubre al 1 de noviembre de 2026.
 quickAnswer: La feria de arte contemporáneo de Buenos Aires, arteBA 2026, estaba prevista en La Rural, en Palermo, del 30 de octubre al 1 de noviembre de 2026. Las entradas se vendían en el sitio oficial de la Fundación arteBA, la entidad sin fines de lucro que organiza la feria. La estación Plaza Italia, en la línea D del subte, queda a las puertas del predio.
@@ -20,7 +20,7 @@ faq:
 
 ## Tres días en La Rural
 
-Las fechas anunciadas para arteBA 2026 eran del 30 de octubre al 1 de noviembre de 2026. Se trata de la principal feria de arte contemporáneo de Argentina. En cada edición, los stands de las galerías y las obras que los coleccionistas eligen año tras año ocupan La Rural, el predio ferial de la Sociedad Rural Argentina en Palermo.
+Está previsto que arteBA 2026 se celebre durante tres días en Buenos Aires. Se trata de la principal feria de arte contemporáneo de Argentina. En cada edición, los stands de las galerías y las obras que los coleccionistas eligen año tras año ocupan La Rural, el predio ferial de la Sociedad Rural Argentina en Palermo.
 
 La feria nació en 1991 y desde entonces la organiza la Fundación arteBA, una entidad sin fines de lucro. Con el paso de las décadas se ha convertido en el gran punto de encuentro del mercado del arte argentino. Junto a las galerías consagradas de Buenos Aires participan espacios más jóvenes y galerías de otros países de América Latina.
 

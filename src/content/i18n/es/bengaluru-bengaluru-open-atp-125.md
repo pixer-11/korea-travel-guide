@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-bengaluru-open-atp-125
-srcHash: '1fe552b6c666'
+srcHash: 'af2ddaf865d7'
 title: 'Bengaluru Open ATP 125: fechas, entradas y sede (Bengaluru)'
 description: Las fechas del Bengaluru Open ATP 125 son del 5 al 10 de enero de 2027. Su sede habitual es el KSLTA Stadium, dentro de Cubbon Park, a pocos minutos a pie de la estación de metro Cubbon Park, en la Línea Morada (Purple Line).
 quickAnswer: 'Las fechas del Bengaluru Open ATP 125 son del 5 al 10 de enero de 2027. Desde hace años, el torneo tiene su sede en el KSLTA Stadium, dentro de Cubbon Park, a pocos minutos a pie de la estación de metro Cubbon Park, en la Línea Morada (Purple Line). Se trata de un ATP Challenger 125 en pista dura: la semana empieza con la fase previa y las primeras rondas y termina con la final del fin de semana. La información sobre entradas y acceso corresponde a la KSLTA, la federación estatal de tenis que organiza el torneo.'
@@ -22,7 +22,7 @@ faq:
 
 Las fechas de la edición de 2027 son del 5 al 10 de enero, en plena primera semana completa de la temporada, mientras la élite del circuito disputa sus torneos de preparación para el Abierto de Australia. La categoría Challenger 125 es el segundo escalón del tenis profesional masculino, y su cuadro reúne a jugadores clasificados en busca de puntos con jóvenes promesas indias que compiten ante su público.
 
-Los tenistas locales ya saben lo que es ganar aquí: Sumit Nagal se llevó el título individual en 2017, y las parejas indias de dobles suelen llegar lejos en el cuadro. En los primeros días de la semana es habitual ver partidos simultáneos en varias pistas, mientras que el fin de semana de las finales toda la acción se concentra en la pista central.
+Los tenistas locales ya saben lo que es ganar aquí, y las parejas indias de dobles suelen llegar lejos en el cuadro. En los primeros días de la semana es habitual ver partidos simultáneos en varias pistas, mientras que el fin de semana de las finales toda la acción se concentra en la pista central.
 
 ## KSLTA Stadium, Cubbon Park
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-fide-world-u7-u17-rapid-and-blitz-chess-championships-2026
-srcHash: '83e748e6f67d'
+srcHash: '0be5877b3b3f'
 title: 'Campeonatos Mundiales de Ajedrez Rápido y Relámpago Sub-7 a Sub-17 de la FIDE 2026: fechas, entradas y sede (El Cairo)'
 description: Los Campeonatos Mundiales de Ajedrez Rápido y Relámpago Sub-7 a Sub-17 de la FIDE 2026 tienen como sede El Cairo (Egipto). Los jugadores llegan el 8 de diciembre y se marchan el 15 de diciembre de 2026, y en los días intermedios compiten en seis categorías de edad.
 quickAnswer: Los Campeonatos Mundiales de Ajedrez Rápido y Relámpago Sub-7 a Sub-17 de la FIDE 2026 tienen como sede El Cairo (Egipto). Los jugadores llegan el 8 de diciembre y se marchan el 15 de diciembre de 2026, y en los días intermedios compiten en seis categorías de edad. La FIDE y la Federación Egipcia de Ajedrez organizan conjuntamente el torneo, y en su web oficial el organizador publica la sede, el calendario y la información sobre público y entradas.
@@ -52,7 +52,7 @@ En un torneo juvenil de la FIDE, las normas de conducta son estrictas, y en El C
 - **Cada partida empieza y termina con un apretón de manos.** De los niños se espera que se den la mano antes de la primera jugada y después del resultado, haya pasado lo que haya pasado.
 - **Los entrenadores analizan las partidas lejos de la sala.** Los análisis se hacen en los pasillos y en las habitaciones del hotel, nunca junto a un tablero donde todavía se está jugando.
 
-Fuera de la sede mandan las cortesías propias de El Cairo. Un *salam alaykum* al llegar y un *shukran* (gracias) se agradecen mucho. Es costumbre dar pequeñas propinas, llamadas *baksheesh*, a mozos, conductores y a cualquiera que ayude con el equipaje. Los visitantes suelen llevar algo de efectivo en libras egipcias para los quioscos, los cafés y las propinas. En la ciudad funcionan tanto Uber como Careem.
+Fuera de la sede mandan las cortesías propias de El Cairo. Un saludo amable al llegar y un *shukran* (gracias) se agradecen mucho. Es costumbre dar pequeñas propinas, llamadas *baksheesh*, a mozos, conductores y a cualquiera que ayude con el equipaje. Los visitantes suelen llevar algo de efectivo en libras egipcias para los quioscos, los cafés y las propinas. En la ciudad funcionan tanto Uber como Careem.
 
 ## El Cairo a mediados de diciembre
 

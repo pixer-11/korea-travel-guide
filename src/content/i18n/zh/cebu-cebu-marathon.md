@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cebu-cebu-marathon
-srcHash: '99f46d1cff7e'
+srcHash: 'fdc3277ff2fd'
 title: 宿务马拉松：比赛日期、报名与场地（宿务）
 description: 本届宿务马拉松的比赛日期为2027年1月10日，地点为宿务市，比圣婴节（Sinulog）主日早一周。
 quickAnswer: 本届宿务马拉松的比赛日期为2027年1月10日，地点为宿务市（Cebu City），比圣婴节（Sinulog）主日早整整一周。赛事为经AIMS认证的路跑，设5公里、10公里、21公里和42公里四个项目。赛道路线、起点区域和报名链接均由主办方在官方网站公布。

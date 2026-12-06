@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-bigbang-world-tour-xx-cosmos-in-bangkok
-srcHash: '1ba3d81237f6'
+srcHash: 'fc92a7f37a60'
 title: 'BIGBANG世界巡演[XX : COSMOS]曼谷站：日期、门票与场馆（曼谷）'
 description: 'BIGBANG世界巡演[XX : COSMOS]曼谷站的日程为2026年11月7日，地点是曼谷华目（Hua Mak）一带的拉加曼加拉国家体育场。'
 quickAnswer: 'BIGBANG世界巡演[XX : COSMOS]曼谷站的日程为2026年11月7日，地点是曼谷华目（Hua Mak）一带的拉加曼加拉国家体育场（Rajamangala National Stadium）。这是该组合2026-2027世界巡演的泰国站，门票与座位图均由演出主办方发布。体育场门口没有轨道交通站点，所以大多数歌迷都是先坐机场快线，再换乘出租车或Grab走完最后一小段路。'

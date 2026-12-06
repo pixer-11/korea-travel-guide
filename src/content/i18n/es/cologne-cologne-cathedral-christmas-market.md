@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-cologne-cathedral-christmas-market
-srcHash: '4c00168537fd'
+srcHash: '6592b0ba381d'
 title: 'Mercado navideño de la catedral de Colonia: fechas, entradas y ubicación'
 description: El mercado navideño de la catedral de Colonia abre en 2026 del 16 de noviembre al 23 de diciembre en la Roncalliplatz, la plaza situada a los pies de la catedral. El domingo 22 de noviembre, Totensonntag, permanece cerrado.
 quickAnswer: En 2026, el mercado navideño de la catedral de Colonia abre del 16 de noviembre al 23 de diciembre en la Roncalliplatz, la plaza que se extiende a los pies de la catedral. Cierra únicamente el 22 de noviembre, Totensonntag. El acceso a la plaza es libre y no requiere entrada. La comida, la bebida y los regalos se pagan en cada puesto. Como la estación central de Colonia (Köln Hauptbahnhof) queda a pocos minutos a pie, la mayoría de los visitantes llega en tren.

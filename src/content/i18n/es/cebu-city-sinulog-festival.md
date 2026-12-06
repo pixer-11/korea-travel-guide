@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-city-sinulog-festival
-srcHash: 'd49f21bd4609'
+srcHash: '6b1cf12f3738'
 title: 'Festival Sinulog: fechas, entradas y sedes (Ciudad de Cebú)'
 description: Las fechas del Festival Sinulog de la Ciudad de Cebú son del 8 al 18 de enero de 2027. Su programa de misas, procesiones y danzas callejeras gira en torno a la Basílica Menor del Santo Niño, en el centro.
 quickAnswer: Las fechas del Festival Sinulog de la Ciudad de Cebú son del 8 al 18 de enero de 2027. Su programa de misas, procesiones y danzas callejeras gira en torno a la Basílica Menor del Santo Niño (Basilica Minore del Santo Niño), en el centro. Ver el desfile desde la calle es gratis, y las entradas de tribuna solo dan acceso a la exhibición ritual, con asiento. Por tradición, el gran desfile coincide con el tercer domingo de enero, que en 2027 cae el 17 de enero.
@@ -31,7 +31,7 @@ El festival sigue dos calendarios paralelos: uno religioso y otro cívico.
 - **Misas de novena.** En los días previos a la fiesta, llenan a diario el centro de peregrinos al aire libre de la basílica.
 - **La Caminata con Jesús (Walk with Jesus).** Por tradición, esta procesión a pie por las calles del centro abre el fin de semana principal antes del amanecer.
 - **La procesión fluvial.** El sábado anterior a la fiesta, la imagen cruza en barco el canal de Mactán.
-- **El gran desfile y la exhibición ritual.** Por tradición, coinciden con el tercer domingo de enero, que en 2027 es el 17 de enero.
+- **El gran desfile y la exhibición ritual.** Por tradición, coinciden con el último domingo del festival.
 
 El domingo es, con diferencia, la jornada más larga. Las comparsas recorren el trayecto del desfile bailando durante horas antes de la exhibición ritual con jurado.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-schnoor-bremen
-srcHash: '827cd05f3a34'
+srcHash: '1e67483ce85b'
 title: 'Schnoor: guía de viaje de Bremen (4.7★)'
 description: Entre la catedral y el Weser se apiña el Schnoor, el barrio más antiguo de Bremen, con sus casitas de frontón y sus callejuelas empedradas a pocos minutos a pie de la Marktplatz, en el casco antiguo (Altstadt). Tiene una valoración de 4.7★ (20,878 reseñas). Aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Schnoor es el barrio más antiguo de Bremen. Sus casitas de frontón y sus callejuelas empedradas se apiñan entre la catedral y el Weser, a pocos minutos a pie de la Marktplatz, en pleno casco antiguo (Altstadt). Se puede recorrer a cualquier hora del día o de la noche. Entre semana, el momento más tranquilo va de las 7 a. m. a las 8 a. m.; los fines de semana, de las 7 a. m. a las 9 a. m. o de las 10 p. m. a las 11 p. m. Conviene evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando se registra la mayor afluencia.
@@ -43,7 +43,7 @@ No mire solo al frente: levante también la vista. Los detalles más bonitos est
 
 ## El Schnoor a las 7 de la mañana
 
-La particularidad del Schnoor es que tiene dos públicos distintos según la hora. Entre semana, la mayor tranquilidad se da entre las 7 a. m. y las 8 a. m. Los fines de semana hay dos franjas tranquilas: de 7 a. m. a 9 a. m. y, de nuevo, de 10 p. m. a 11 p. m. A esas horas, casi solo se cruzará con vecinos que sacan la basura o pasean al perro, y los pasajes estrechos están lo bastante despejados como para fotografiarlos de punta a punta.
+La particularidad del Schnoor es que tiene dos públicos distintos según la hora. Entre semana, la mayor tranquilidad se da entre las 7 a. m. y las 8 a. m. Los fines de semana, la franja tranquila se desplaza a primera hora de la mañana y, de nuevo, a última hora de la noche. A esas horas, casi solo se cruzará con vecinos que sacan la basura o pasean al perro, y los pasajes estrechos están lo bastante despejados como para fotografiarlos de punta a punta.
 
 Procure no llegar un fin de semana entre las 11 a. m. y las 9 p. m., que es la franja de mayor afluencia. En los callejones más angostos se forman colas de a uno y las terrazas de los cafés se llenan. Si solo puede ir en fin de semana, recorra las callejuelas temprano y vuelva cuando haya anochecido: a última hora, el barrio recupera la calma bajo la luz de las farolas y los escaparates.
 

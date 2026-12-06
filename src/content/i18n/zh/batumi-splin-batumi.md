@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: batumi-splin-batumi
-srcHash: '657ab463b57c'
+srcHash: 'd8533acc9799'
 title: 斯普林乐队巴统演唱会：日期、门票与场馆（巴统）
 description: 斯普林巴统演唱会是俄罗斯摇滚乐队斯普林（Splin）在格鲁吉亚巴统马戏竞技场（Circus Arena）举办的演唱会，演出日期为2026年11月30日。
 quickAnswer: 斯普林巴统演唱会是俄罗斯摇滚乐队斯普林（Splin）在格鲁吉亚巴统马戏竞技场（Circus Arena）举办的演唱会，演出日期为2026年11月30日。门票和座位信息由演出主办方发布。外地乐迷大多住在海滨一带或巴统老城，再打车前往场馆。

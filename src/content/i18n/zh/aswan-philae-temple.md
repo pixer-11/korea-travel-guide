@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: aswan-philae-temple
-srcHash: 'fe5a11b21ec2'
+srcHash: 'a7028811b2fc'
 title: 菲莱神庙：阿斯旺旅行指南（4.8★）
 description: 菲莱神庙坐落在阿斯旺城南、阿斯旺老坝附近的阿吉尔基亚岛（Agilkia Island）上，要从谢拉尔码头（Shellal）乘摩托艇上岛。评分4.8★（15,046条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 菲莱神庙位于阿斯旺城南的阿吉尔基亚岛（Agilkia Island），靠近阿斯旺老坝，从谢拉尔码头（Shellal）乘摩托艇即可上岛。目前开放时间为上午6点至下午5点。一般早上人最少，可以赶在旅行团到来之前参观。岛上游览建议留出两小时左右，乘船时间另计。

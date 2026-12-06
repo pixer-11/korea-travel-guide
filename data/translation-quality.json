@@ -56,11 +56,11 @@
   "at": "2026-11-02T17:39:28.350Z"
  },
  "es/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "3788761c8619",
+  "hash": "e289b48e3fbc",
   "score": 1,
   "registerBreak": false,
-  "worst": "El Louvre Abu Dabi es una de las atracciones más visitadas de los Emiratos Árabes Unidos",
-  "at": "2026-11-01T08:02:02.739Z"
+  "worst": "a unos 20-30 minutos en taxi o VTC desde el centro de Abu Dabi",
+  "at": "2026-12-06T07:55:43.146Z"
  },
  "es/abu-dhabi-qasr-al-hosn": {
   "hash": "bffea87230d4",
@@ -7525,11 +7525,11 @@
   "at": "2026-11-02T17:39:32.739Z"
  },
  "ja/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "a944149ebb23",
+  "hash": "8fe00fcb7b10",
   "score": 1,
   "registerBreak": false,
   "worst": "人類の創造性はそれぞれの国の物語ではなく、ひとつの連続した物語である――そう主張するために作られた美術館なのです。",
-  "at": "2026-11-01T08:02:06.643Z"
+  "at": "2026-12-06T07:55:52.624Z"
  },
  "ja/abu-dhabi-qasr-al-hosn": {
   "hash": "61b5275acf0e",
@@ -14658,11 +14658,11 @@
   "at": "2026-11-30T07:51:57.979Z"
  },
  "ko/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "c491b1b8c55b",
+  "hash": "f43e040fde05",
   "score": 0,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-11-30T07:51:57.486Z"
+  "at": "2026-12-06T07:56:07.221Z"
  },
  "ko/abu-dhabi-qasr-al-hosn": {
   "hash": "c3af7ef86546",
@@ -21896,11 +21896,11 @@
   "at": "2026-11-02T17:39:48.621Z"
  },
  "zh/abu-dhabi-louvre-abu-dhabi": {
-  "hash": "606050d62a3e",
+  "hash": "2a2a14062e93",
   "score": 1,
   "registerBreak": false,
-  "worst": "馆外，博物馆真正被水环绕——海湾的水一直拍打到建筑外墙边，这里还提供绕馆皮划艇游览项目，是馆内视角无法比拟的体验。",
-  "at": "2026-11-01T08:02:26.724Z"
+  "worst": "是馆内视角无法比拟的体验",
+  "at": "2026-12-06T07:56:10.012Z"
  },
  "zh/abu-dhabi-qasr-al-hosn": {
   "hash": "07c878ef8f87",
@@ -33263,13 +33263,6 @@
   "worst": "",
   "at": "2026-10-12T04:18:16.947Z"
  },
- "ko/gurugram-fred-again-india-debut-tour": {
-  "hash": "bd2d9b91011b",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "정작 골치 아픈 것은 공연이 끝난 뒤입니다. 수천 명이 동시에 차량 호출 앱을 켜는 탓에 요금이 치솟고 출입구 앞에서는 배차가 좀처럼 되지 않습니다.",
-  "at": "2026-10-12T04:18:16.949Z"
- },
  "ko/guwahati-guwahati-masters-super-100": {
   "hash": "88e3833dd444",
   "score": 1,
@@ -33816,13 +33809,6 @@
   "worst": "다들 같은 시간대에 노을과 야경으로 이어지는 순간을 보러 몰리기 때문에, 이 시간대에 전망대가 가장 빨리 붐빕니다.",
   "at": "2026-10-12T08:07:42.015Z"
  },
- "ko/ho-chi-minh-city-miss-charm-2026": {
-  "hash": "624651bfd6aa",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "전체 쇼가 아니라 대관식 순간만을 노리고 있다면, 이 장면은 최종 인터뷰 라운드를 거쳐 최상위 후보가 좁혀진 뒤...",
-  "at": "2026-10-12T08:07:45.502Z"
- },
  "ko/ho-chi-minh-city-techcombank-ho-chi-minh-city-international-marathon": {
   "hash": "c85728a05644",
   "score": 1,
@@ -34102,13 +34088,6 @@
   "registerBreak": false,
   "worst": "바 레오네를 만든 로렌초 안티노리와 시몬 카포랄레 듀오가, 세계 50대 바에 여러 차례 이름을 올린 바르셀로나의 바 립스의 그림자 아래",
   "at": "2026-10-12T09:17:42.477Z"
- },
- "ko/hong-kong-stray-kids-world-tour-run-it-hong-kong": {
-  "hash": "0574d431de44",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "수요가 많은 공연일수록 소셜 미디어에 올라오는 양도 제안은 의심부터 하는 팬이 많습니다.",
-  "at": "2026-10-12T09:17:42.787Z"
  },
  "ko/hong-kong-standard-chartered-hong-kong-marathon": {
   "hash": "e9e82abdf234",
@@ -38255,11 +38234,11 @@
   "at": "2026-11-02T08:10:55.714Z"
  },
  "ko/abu-dhabi-spartan-world-championship": {
-  "hash": "053833c9f7a1",
+  "hash": "0ce323016cf6",
   "score": 1,
   "registerBreak": false,
-  "worst": "스파르탄에는 고유한 예절이 있어서, 이를 모르는 초보자는 금방 눈에 띕니다.",
-  "at": "2026-11-23T19:36:52.423Z"
+  "worst": "스파르탄 월드 챔피언십은 2026년 11월 중 나흘간 열릴 예정이었고, 무대는 아부다비 남동쪽의 모래 언덕 지대였습니다.",
+  "at": "2026-12-06T07:56:08.335Z"
  },
  "ko/angeles-city-milo-marathon-national-finals": {
   "hash": "c170ef557149",
@@ -39123,11 +39102,11 @@
   "at": "2026-11-23T19:36:51.507Z"
  },
  "ko/abu-dhabi-isabel-mayfair": {
-  "hash": "216c4be7f9e1",
+  "hash": "0e0538453468",
   "score": 1,
   "registerBreak": false,
-  "worst": "남들의 시선을 즐기며 자신을 드러내고 싶어 하는 이들이 오래전부터 모여들었습니다",
-  "at": "2026-11-22T07:50:30.223Z"
+  "worst": "모든 표면이 은은하게 빛을 머금은 듯한 공간을 떠올려 보시기 바랍니다.",
+  "at": "2026-12-06T07:56:06.561Z"
  },
  "ko/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
   "hash": "5053e8005517",
@@ -41223,11 +41202,11 @@
   "at": "2026-11-22T07:49:57.609Z"
  },
  "es/abu-dhabi-isabel-mayfair": {
-  "hash": "53aa24c8d3a2",
+  "hash": "97a998be9d20",
   "score": 1,
   "registerBreak": false,
-  "worst": "La capital emiratí aspira a convertirse, al igual que Dubái, en un auténtico destino de alta cocina",
-  "at": "2026-11-22T07:50:03.409Z"
+  "worst": "The Galleria se encuentra en la isla de Al Maryah, el distrito financiero...",
+  "at": "2026-12-06T07:58:14.812Z"
  },
  "ja/abu-dhabi-diljit-dosanjh-new-year-s-eve-concert": {
   "hash": "1cc5a192a1ad",
@@ -41237,11 +41216,11 @@
   "at": "2026-11-22T07:50:10.338Z"
  },
  "ja/abu-dhabi-isabel-mayfair": {
-  "hash": "88dcd7aa6513",
+  "hash": "0f8e5fb0f94c",
   "score": 1,
   "registerBreak": false,
-  "worst": "どこを見ても光がきらめくような空間を思い浮かべてみてください。",
-  "at": "2026-11-22T07:50:15.814Z"
+  "worst": "そのなかでも、このお店は格の違う経歴を持っています。",
+  "at": "2026-12-06T07:55:48.320Z"
  },
  "zh/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
   "hash": "a06201b9b371",
@@ -41258,11 +41237,11 @@
   "at": "2026-11-22T07:50:38.946Z"
  },
  "zh/abu-dhabi-isabel-mayfair": {
-  "hash": "feb45c4b840a",
+  "hash": "d2584c920dd7",
   "score": 1,
   "registerBreak": false,
-  "worst": "开业时机颇有深意。这座首都城市正努力与迪拜比肩，要成为名副其实的高级餐饮目的地，而不只是旅途中的一站。",
-  "at": "2026-11-22T07:50:39.964Z"
+  "worst": "这座首都城市正努力与迪拜比肩，要成为名副其实的高级餐饮目的地，而不只是旅途中的一站。",
+  "at": "2026-12-06T07:56:09.235Z"
  },
  "es/assago-korn-milan-assago-2026": {
   "hash": "699fab4d01f8",
@@ -41636,11 +41615,11 @@
   "at": "2026-11-23T19:36:14.358Z"
  },
  "es/abu-dhabi-spartan-world-championship": {
-  "hash": "852809dc8ad5",
+  "hash": "c3513afa9013",
   "score": 1,
   "registerBreak": false,
-  "worst": "Las fechas anunciadas para el Campeonato Mundial Spartan eran del 19 al 22 de noviembre de 2026",
-  "at": "2026-11-23T19:36:15.667Z"
+  "worst": "El Campeonato Mundial Spartan estaba previsto para cuatro días de noviembre de 2026, en las dunas",
+  "at": "2026-12-06T07:55:44.165Z"
  },
  "ja/abu-dhabi-dream-concert-abu-dhabi-seventeen-g-i-dle": {
   "hash": "577ddb50d22d",
@@ -41650,11 +41629,11 @@
   "at": "2026-11-23T19:36:28.021Z"
  },
  "ja/abu-dhabi-spartan-world-championship": {
-  "hash": "e9a0cbf9384f",
+  "hash": "2e964d1ceffa",
   "score": 1,
   "registerBreak": false,
-  "worst": "スパルタン・ワールドチャンピオンシップの会期は2026年11月19日〜22日、舞台はアブダビ南東の砂丘でした。",
-  "at": "2026-11-23T19:36:35.461Z"
+  "worst": "スタートエリアは、シーズンを通して出場権を勝ち取ったり、この一戦に向けて鍛えてきたりした各国のレーサーを迎えるためのものでした。",
+  "at": "2026-12-06T07:56:02.292Z"
  },
  "zh/abu-dhabi-dream-concert-abu-dhabi-seventeen-g-i-dle": {
   "hash": "eff5409ffa0e",
@@ -41664,11 +41643,11 @@
   "at": "2026-11-23T19:37:00.350Z"
  },
  "zh/abu-dhabi-spartan-world-championship": {
-  "hash": "3b4459b83ea7",
+  "hash": "d8726cddf12a",
   "score": 1,
   "registerBreak": false,
-  "worst": "计时芯片按发放时的样子固定在号码布或手腕上，不要改动",
-  "at": "2026-11-23T19:43:06.677Z"
+  "worst": "住在大陆一侧，早上去赛场的车程会短一些。从迪拜出发，沿高速公路开过来大约90分钟。",
+  "at": "2026-12-06T07:56:10.959Z"
  },
  "ko/cairo-egypt-defence-expo-edex": {
   "hash": "0fc2f7f93e03",

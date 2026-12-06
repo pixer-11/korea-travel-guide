@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-atif-aslam-live
-srcHash: '782945afe1f8'
+srcHash: 'afb7797b8bc0'
 title: 'Atif Aslam en directo: fecha, entradas y recinto (Dubái)'
 description: El concierto Atif Aslam Live en Dubái estaba anunciado para el 27 de noviembre de 2026 en el Coca-Cola Arena de City Walk. Esta guía repasa el recinto, el transporte y el ambiente de sus conciertos en la ciudad.
 quickAnswer: La fecha anunciada para Atif Aslam Live en Dubái era el 27 de noviembre de 2026, en el Coca-Cola Arena de City Walk. Se presentó como el regreso del cantante paquistaní a la ciudad, donde había agotado las entradas durante cinco años consecutivos. El recinto vende las entradas de sus espectáculos en su web oficial y en taquilla.
@@ -28,7 +28,7 @@ La fecha caía justo antes del Día Nacional de los Emiratos, festivo el 2 de di
 
 ## Dentro del Coca-Cola Arena
 
-Inaugurado en 2019, es el mayor recinto cubierto y climatizado de Dubái, con capacidad para unas 17.000 personas. En los conciertos, la pista situada frente al escenario puede ser de pie o con asientos, según la configuración de cada espectáculo. En los otros tres lados se elevan las gradas.
+El Coca-Cola Arena es el mayor recinto cubierto y climatizado de Dubái, con capacidad para unas 17.000 personas. En los conciertos, la pista situada frente al escenario puede ser de pie o con asientos, según la configuración de cada espectáculo. En los otros tres lados se elevan las gradas.
 
 A finales de noviembre el clima de Dubái es suave para lo que suele ser la ciudad. Dentro, en cambio, el aire acondicionado es intenso, y los asiduos suelen llevar una prenda ligera para las gradas superiores.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: garmisch-partenkirchen-garmisch-partenkirchen-christmas-market
-srcHash: '1df0760710fd'
+srcHash: '1ec277debe52'
 title: 加尔米施-帕滕基兴圣诞市集：日期、门票与场地（加尔米施-帕滕基兴）
 description: 加尔米施-帕滕基兴圣诞市集日程为2026年11月20日至2027年1月5日，地点在这座巴伐利亚度假小镇西半部加尔米施的理查德·施特劳斯广场。
 quickAnswer: 加尔米施-帕滕基兴圣诞市集日程为2026年11月20日至2027年1月5日，地点在理查德·施特劳斯广场（Richard-Strauss-Platz）。广场位于加尔米施，也就是这座巴伐利亚度假小镇的西半部。慕尼黑中央火车站有区域列车直达加尔米施-帕滕基兴火车站，出站步行不远即到广场，当天往返十分方便。圣诞节过后市集仍继续开放，一直持续到主显节假日前一天。

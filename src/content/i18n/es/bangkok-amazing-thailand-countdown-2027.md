@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-amazing-thailand-countdown-2027
-srcHash: '78e689b70fcd'
+srcHash: 'bee16e14753c'
 title: 'Amazing Thailand Countdown 2027: fechas, entradas y recinto (Bangkok)'
 description: Las fechas de Amazing Thailand Countdown 2027 son del 27 al 31 de diciembre de 2026, en ICONSIAM, a orillas del río Chao Phraya, en el distrito bangkokiano de Khlong San.
 quickAnswer: Las fechas de Amazing Thailand Countdown 2027 son del 27 al 31 de diciembre de 2026, y el escenario es ICONSIAM, a orillas del río Chao Phraya, en el distrito de Khlong San de Bangkok. El programa reúne durante cinco noches conciertos, espectáculos de drones y actuaciones culturales, y culmina en Nochevieja con un despliegue de fuegos artificiales de 1.400 metros. La organización publica en su web oficial la información sobre entradas y acceso.
@@ -22,7 +22,7 @@ faq:
 
 El gran escenario es el propio río. En la margen occidental del Chao Phraya, en Khlong San, se alza ICONSIAM, frente al viejo Bangkok que asoma al otro lado del agua. Cada año, su fachada fluvial se transforma en el decorado de la fiesta de Año Nuevo más célebre de Tailandia.
 
-Las fechas de la edición de 2027 son del 27 al 31 de diciembre de 2026. A lo largo de esas cinco noches se suceden conciertos, espectáculos de drones y actuaciones de cultura tailandesa. Todo desemboca en la Nochevieja: mientras el público cuenta los segundos que faltan para 2027, un despliegue de fuegos artificiales recorre 1.400 metros del río.
+Las fechas de la edición de 2026 son del 27 al 31 de diciembre de 2026. A lo largo de esas cinco noches se suceden conciertos, espectáculos de drones y actuaciones de cultura tailandesa. Todo desemboca en la Nochevieja: mientras el público cuenta los segundos que faltan para 2027, un despliegue de fuegos artificiales recorre 1.400 metros del río.
 
 El evento lleva el nombre de «Amazing Thailand», la marca turística nacional de la Autoridad de Turismo de Tailandia. Su puesta en escena está pensada tanto para las familias tailandesas como para los visitantes extranjeros, y el orgullo nacional ocupa en ella un lugar destacado.
 

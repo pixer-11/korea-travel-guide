@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '291acb07886f'
+srcHash: '8b32e5a90f2e'
 title: 'Gira mundial ''Synk: Complæxity'' de Aespa en Berlín: fechas, entradas y recinto (Berlín)'
 description: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto.'
 quickAnswer: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto. Desde la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1, se llega al pabellón en un corto paseo; junto a él se extiende la East Side Gallery.'
@@ -22,7 +22,7 @@ faq:
 
 El 26 de enero de 2027 es la fecha de Aespa en Berlín. Esta parada forma parte de la gira mundial 'Synk: Complæxity' y tiene como escenario el Uber Arena, el mayor pabellón cubierto de la ciudad. El recinto se encuentra en la Mercedes-Platz de Friedrichshain, a pocos minutos del río.
 
-Karina, Giselle, Winter y Ningning integran este grupo de SM Entertainment, que debutó en 2020 con "Black Mamba". Sus giras anteriores ya llevaban el nombre "Synk": Synk: Hyper Line y Synk: Parallel Line. El repertorio de esta gira no figura entre los datos disponibles, de modo que no cabe esperar nada concreto más allá del catálogo del grupo, que va de "Next Level" y "Savage" a "Supernova" y "Whiplash".
+Karina, Giselle, Winter y Ningning integran este grupo de SM Entertainment, que debutó en 2020 con "Black Mamba". Sus giras anteriores ya llevaban el nombre "Synk": Synk: Hyper Line y Synk: Parallel Line. El repertorio de esta gira aún no se ha confirmado, así que cabe esperar una selección del catálogo del grupo, que va de "Next Level" y "Savage" a "Supernova" y "Whiplash".
 
 ## Dentro del Uber Arena
 

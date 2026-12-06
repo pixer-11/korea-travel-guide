@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-national-museum-bangkok
-srcHash: '9ec5e9ee12fc'
+srcHash: 'f092e5eb1d54'
 title: 'Museo Nacional: Guía de viaje de Bangkok (4,7★)'
 description: 'El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. 4,7★ (10.120 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. Dedícale entre dos y tres horas, viste algo que cubra hombros y rodillas, y si puedes coincidir con el horario, participa en una visita guiada gratuita en inglés (miércoles o jueves por la mañana). Procura ir en la mañana de un día de semana para evitar las multitudes de los buses turísticos y el calor más intenso.
+quickAnswer: El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. Dedícale entre dos y tres horas, viste algo que cubra hombros y rodillas, y si puedes coincidir con el horario, participa en una visita guiada gratuita en inglés (se ofrecen en días determinados). Procura ir en la mañana de un día de semana para evitar las multitudes de los buses turísticos y el calor más intenso.
 faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Planea entre dos y tres horas para ver bien las salas principales, más si haces una visita guiada o te detienes a contemplar las galerías de arte organizadas cronológicamente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Vale la pena combinarlo con el Gran Palacio?
     a: 'Sí: está a 15-20 minutos a pie del Gran Palacio y de Wat Pho, por lo que es fácil incluirlo en un día de recorrido por los templos de la isla Rattanakosin.'
   - q: ¿Hay visitas guiadas en inglés?
-    a: Tradicionalmente se han ofrecido visitas guiadas gratuitas en inglés los miércoles y jueves por la mañana; confirma el horario actual en la entrada, ya que puede cambiar.
+    a: Sí, el museo ofrece visitas guiadas gratuitas en inglés en días determinados; confirma el horario actual en la entrada, ya que puede cambiar.
   - q: ¿Cómo llego sin auto?
     a: Toma el Chao Phraya Express Boat hasta el muelle Tha Chang y camina unos 10 minutos, o toma un taxi directamente a Na Phra That Road, ya que no hay ninguna estación de BTS/MRT a una distancia cómoda a pie.
 ---
@@ -38,7 +38,7 @@ No te pierdas la Casa Roja (Tamnak Daeng), una residencia real de teca trasladad
 
 ## Cuándo ir
 
-El museo cierra los lunes y martes, así que planea tu visita entre miércoles y domingo. Las visitas guiadas gratuitas en inglés se han ofrecido tradicionalmente los miércoles y jueves por la mañana, y las visitas en tailandés son más frecuentes; revisa el horario publicado en la entrada o pregunta en la taquilla al llegar, ya que estos horarios pueden cambiar.
+El museo cierra los lunes y martes, así que planea tu visita entre miércoles y domingo. El museo ofrece visitas guiadas gratuitas en inglés en días determinados, y las visitas en tailandés son más frecuentes; revisa el horario publicado en la entrada o pregunta en la taquilla al llegar, ya que estos horarios pueden cambiar.
 
 Las mañanas son más frescas y tranquilas que las tardes, y llegar temprano también significa mejor luz natural para los murales en los pabellones sin aire acondicionado. Como los edificios están repartidos entre patios abiertos, una mañana nublada o una justo después de que pase el calor del mediodía resulta mucho más cómoda que una visita al mediodía en temporada seca.
 

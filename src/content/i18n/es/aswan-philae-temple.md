@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-philae-temple
-srcHash: 'fe5a11b21ec2'
+srcHash: 'a7028811b2fc'
 title: 'Templo de Filae: guía de viaje de Asuán (4.8★)'
 description: El templo de Filae se alza en la isla de Agilkia, al sur de Asuán y cerca de la Antigua Presa, y se llega en lancha motora desde el embarcadero de Shellal. Con 4.8★ (15,046 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El templo de Filae se alza en la isla de Agilkia, al sur de Asuán y cerca de la Antigua Presa de Asuán. Se llega en lancha motora desde el embarcadero de Shellal. Actualmente abre de 6am–5pm. Por la mañana suele haber más calma, antes de que lleguen los grupos organizados. Calcule unas dos horas en la isla, a las que hay que sumar el trayecto en barca.

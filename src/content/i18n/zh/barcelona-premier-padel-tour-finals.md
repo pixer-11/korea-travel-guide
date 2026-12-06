@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-premier-padel-tour-finals
-srcHash: '767bf8025d9e'
+srcHash: 'c97810caef3d'
 title: Premier Padel 年终总决赛（巴塞罗那）：日期、门票与场馆
 description: 2026年 Premier Padel 年终总决赛的日程为12月10日至13日，比赛地点为巴塞罗那蒙锥克山上的圣乔迪宫（Palau Sant Jordi）。世界排名前八的组合在这里争夺本赛季的最后一座冠军奖杯。
 quickAnswer: 2026年 Premier Padel 年终总决赛的日程为12月10日至13日，比赛地点为巴塞罗那蒙锥克山上的圣乔迪宫（Palau Sant Jordi）。世界排名前八的组合在这里争夺本赛季的最后一座冠军奖杯。门票和各场次信息由主办方 Premier Padel 在官网公布。多数球迷先乘地铁 L1 或 L3 线到西班牙广场站（Espanya），再搭户外自动扶梯上山前往场馆。

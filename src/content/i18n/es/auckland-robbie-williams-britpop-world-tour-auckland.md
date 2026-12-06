@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-robbie-williams-britpop-world-tour-auckland
-srcHash: 'bf3000d302da'
+srcHash: 'b0adc6f53593'
 title: 'Robbie Williams BRITPOP World Tour en Auckland: fechas, entradas y recinto (Auckland)'
 description: La gira BRITPOP World Tour de Robbie Williams tenía una fecha programada el martes 24 de noviembre de 2026 en Eden Park, el estadio situado en el límite entre Kingsland y Mount Eden.
 quickAnswer: La gira BRITPOP World Tour de Robbie Williams tenía una fecha programada el martes 24 de noviembre de 2026 en Eden Park, el estadio situado en el límite entre Kingsland y Mount Eden. La organización anunció la fecha, el recinto y los enlaces de venta de entradas para el concierto de Auckland. Como apenas hay aparcamiento junto al estadio los días de evento, la mayor parte del público suele llegar en tren hasta las estaciones de Kingsland o Morningside, en la Western Line.
@@ -20,7 +20,7 @@ faq:
 
 ## Un concierto de estadio entre semana
 
-No es habitual que un concierto de estadio caiga en martes. Robbie Williams tenía previsto llevar su BRITPOP World Tour a Eden Park el martes 24 de noviembre de 2026. Gracias a esa fecha, el mayor estadio de Nueva Zelanda cambiaba por una noche el rugby internacional por el pop.
+No es habitual que un concierto de estadio caiga en martes. Robbie Williams llevó su BRITPOP World Tour a Eden Park el martes 24 de noviembre de 2026. Gracias a esa fecha, el mayor estadio de Nueva Zelanda cambiaba por una noche el rugby internacional por el pop.
 
 En un estadio como este, que el concierto sea entre semana condiciona toda la velada. Mucha gente suele llegar directamente desde el trabajo, y los trenes acostumbran a ir llenos tanto a la ida como a la vuelta. Las noches de grandes eventos, las calles residenciales que rodean el recinto soportan más peatones que en cualquier otro momento del año.
 

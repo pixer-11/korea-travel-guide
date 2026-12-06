@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-bangkok-international-festival-of-dance-music
-srcHash: '3cd51f22409a'
+srcHash: '2060284aef75'
 title: 'Festival Internacional de Danza y Música de Bangkok: lo esencial (Bangkok)'
 description: El Festival Internacional de Danza y Música de Bangkok anunció 12 producciones de nueve países en el Centro Cultural de Tailandia. Las fechas anunciadas iban del 5 de septiembre al 17 de octubre de 2026.
 quickAnswer: Las fechas anunciadas para la 28.ª edición del Festival Internacional de Danza y Música de Bangkok (Bangkok International Festival of Dance & Music) iban del 5 de septiembre al 17 de octubre de 2026. La sede principal era el Centro Cultural de Tailandia (Thailand Cultural Centre). El programa anunciaba 12 producciones internacionales de nueve países, entre ópera, ballet, danza contemporánea y espectáculos multimedia. Dentro de esas seis semanas, cada producción tenía su propio calendario, siempre breve.
@@ -24,7 +24,7 @@ Bangkok es más famosa por su comida callejera y las agujas de sus templos, pero
 
 ## Por qué importa este festival
 
-La de 2026 era la 28.ª edición. En todos estos años, el Festival Internacional de Danza y Música de Bangkok (Bangkok International Festival of Dance & Music) se ha ganado la fama de ser el escaparate más veterano de Tailandia para los grandes espectáculos internacionales. El programa anunciado para 2026 reunía doce producciones de ópera, ballet, danza contemporánea y obras multimedia.
+La edición de 2026 daba continuidad a la larga trayectoria del festival. En todos estos años, el Festival Internacional de Danza y Música de Bangkok (Bangkok International Festival of Dance & Music) se ha ganado la fama de ser el escaparate más veterano de Tailandia para los grandes espectáculos internacionales. El programa anunciado para 2026 reunía doce producciones de ópera, ballet, danza contemporánea y obras multimedia.
 
 Las fechas anunciadas eran del 5 de septiembre al 17 de octubre. Es un margen amplio para tratarse de un festival. Lejos de concentrarse en un fin de semana frenético, las compañías en gira se iban turnando sin prisa y cada una solía ofrecer apenas unas cuantas funciones antes de marcharse.
 

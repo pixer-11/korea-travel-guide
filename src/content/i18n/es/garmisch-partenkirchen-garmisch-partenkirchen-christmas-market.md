@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: garmisch-partenkirchen-garmisch-partenkirchen-christmas-market
-srcHash: '1df0760710fd'
+srcHash: '1ec277debe52'
 title: 'Mercado navideño de Garmisch-Partenkirchen: fechas, entradas y ubicación (Garmisch-Partenkirchen)'
 description: El mercado navideño de Garmisch-Partenkirchen ocupa la Richard-Strauss-Platz, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027.
 quickAnswer: El mercado navideño de Garmisch-Partenkirchen ocupa la Richard-Strauss-Platz, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027. La plaza queda a un corto paseo de la estación de Garmisch-Partenkirchen, a la que llegan trenes regionales directos desde la estación central de Múnich (München Hauptbahnhof), de modo que la excursión de un día resulta sencilla. Sus puestos permanecen abiertos mucho después de Navidad, hasta la víspera del Día de Reyes.

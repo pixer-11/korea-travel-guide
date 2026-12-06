@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-cornwall-park
-srcHash: 'c51bdf52b205'
+srcHash: 'd965e56f4211'
 title: 'Cornwall Park: guía de viaje de Auckland (4.8★)'
 description: 'En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. 4.8★ (11,491 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. Entre semana, las horas más tranquilas van de 7am a 9am y de 6pm a 8pm. Los fines de semana, la calma se limita a la franja de 7am a 8am y a la de 6pm a 8pm. Conviene evitar los sábados y domingos entre las 8am y las 5pm, cuando hay más gente.
@@ -56,7 +56,7 @@ No hay que olvidar que los animales son ganado y no un zoológico de contacto. Q
 
 Aquí la hora de llegada importa mucho. Entre semana, los momentos más tranquilos van de 7am a 9am y, de nuevo, de 6pm a 8pm. Los fines de semana el parque suele llenarse más temprano, por lo que no se puede contar tanto con esas mismas franjas de calma.
 
-Procure no llegar un sábado o un domingo entre las 8am y las 5pm. A esas horas se llenan los aparcamientos, la cumbre se abarrota y crece la cola del café. Si madruga un día laborable, tendrá el cono casi para usted solo, con la única compañía de algunos corredores y las ovejas.
+Si le es posible, evite visitar el parque un sábado o un domingo entre las 8am y las 5pm. A esas horas se llenan los aparcamientos, la cumbre se abarrota y crece la cola del café. Si madruga un día laborable, tendrá el cono casi para usted solo, con la única compañía de algunos corredores y las ovejas.
 
 Actualmente el parque abre todos los días de 7am a 8pm. Como el horario cambia a lo largo del año, antes de planear un paseo vespertino consulte en la web oficial de Cornwall Park el horario del mes.
 

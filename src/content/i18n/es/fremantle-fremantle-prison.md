@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-fremantle-prison
-srcHash: '9c8be324fda0'
+srcHash: 'a8b107c696d1'
 title: 'Prisión de Fremantle: guía de viaje (4.7★)'
 description: En lo alto de la colina que domina el centro de Fremantle, en 1 The Terrace, se alza la antigua prisión de la ciudad. Tiene una valoración de 4.7★ con 4,291 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La prisión de Fremantle (Fremantle Prison) se encuentra en 1 The Terrace, en la colina que domina el centro de Fremantle. Los convictos la levantaron en piedra caliza y hoy es Patrimonio de la Humanidad de la UNESCO. Se recorre con visitas guiadas que pasan por las celdas, el patíbulo y los túneles del subsuelo. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 4pm. Si busca visitas más tranquilas, le conviene ir un día laborable.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a la prisión de Fremantle desde Perth?
     a: Tome la línea de tren de Fremantle hasta Fremantle Station, la última parada. Desde allí hay unos 15 minutos a pie hasta 1 The Terrace, con una cuesta en el tramo final. El autobús gratuito Fremantle CAT también recorre la ciudad en circuito.
   - q: ¿Cuál es el momento más tranquilo para visitar la prisión de Fremantle?
-    a: Entre semana hay poca gente de 9am a 5pm. Los fines de semana conviene evitar la franja de 11am a 4pm, que es la de mayor afluencia. El resto del horario, de 9am a 5pm, es más tranquilo.
+    a: Entre semana hay poca gente de 9am a 5pm. Los fines de semana conviene evitar la franja de 11am a 4pm, que es la de mayor afluencia. El resto del horario es más tranquilo.
   - q: ¿Cuánto tiempo hay que dedicar a la prisión de Fremantle?
     a: Cada visita guiada dura entre 60 y 90 minutos. Si quiere hacer dos, por ejemplo Doing Time y Tunnels, y almorzar en la cafetería, reserve media jornada.
   - q: ¿La visita Tunnels es apta para todo el mundo?
@@ -39,7 +39,7 @@ Fíjese en las celdas a medida que avanza, porque su tamaño aumenta conforme se
 
 La afluencia habitual no deja lugar a dudas. Los fines de semana, entre las 11am y las 4pm, las familias y los excursionistas llegados desde Perth llenan los turnos de las visitas más solicitadas. Si se presenta en esa franja sin reserva, es posible que tenga que esperar mucho hasta conseguir plaza.
 
-Entre semana, el ambiente suele ser tranquilo. Los fines de semana también hay calma de 9am a 5pm, siempre que se evite el pico de 11am a 4pm. Los horarios de apertura y de las visitas cambian según la temporada, por lo que es recomendable consultar la web oficial antes de ir.
+Entre semana, el ambiente suele ser tranquilo. Los fines de semana también hay calma, siempre que se evite el pico de 11am a 4pm. Los horarios de apertura y de las visitas cambian según la temporada, por lo que es recomendable consultar la web oficial antes de ir.
 
 ## Reserva de turno y normas durante la visita
 

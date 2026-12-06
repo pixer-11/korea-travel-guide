@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-808-festival-2026
-srcHash: 'ab8c46882ec4'
+srcHash: 'c62f03b5ad78'
 title: '808 Festival 2026: fechas, entradas y recinto (Bangkok)'
 description: El 808 Festival 2026 tenía como fechas el 2 y el 3 de octubre de 2026 en el BITEC de Bangkok, y NGHTMRE y SLANDER encabezaban el cartel de su 13.ª edición.
 quickAnswer: Las fechas anunciadas del 808 Festival 2026 eran el 2 y el 3 de octubre de 2026, en el BITEC de Bangkok. Era la 13.ª edición del mayor festival de música electrónica de baile de Tailandia, con NGHTMRE y SLANDER como cabezas de cartel. La organización lo concibió como un programa de dos noches, y las entradas se vendían en la web oficial del 808 Festival y a través de su socio de venta de entradas.
@@ -22,7 +22,7 @@ Desde su primera edición, el 808 Festival es el gran referente de la música el
 
 ## Cuándo y dónde
 
-El festival tenía como fechas el 2 y el 3 de octubre de 2026, en el BITEC (Bangkok International Trade & Exhibition Centre), situado en el distrito de Bang Na, al este del centro de Bangkok. El BITEC es un enorme centro de convenciones que suele acoger ferias comerciales, de modo que la organización puede montar grandes producciones escénicas bajo techo, a resguardo de los chaparrones de octubre.
+El festival estaba previsto para principios de octubre de 2026, en el BITEC (Bangkok International Trade & Exhibition Centre), situado en el distrito de Bang Na, al este del centro de Bangkok. El BITEC es un enorme centro de convenciones que suele acoger ferias comerciales, de modo que la organización puede montar grandes producciones escénicas bajo techo, a resguardo de los chaparrones de octubre.
 
 En esta época del año no es un detalle menor: a principios de octubre Tailandia sigue en plena temporada de lluvias, así que contar con un recinto cubierto no es casualidad.
 

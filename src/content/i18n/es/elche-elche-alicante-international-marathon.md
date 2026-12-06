@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: elche-elche-alicante-international-marathon
-srcHash: 'b56620c8f05e'
+srcHash: 'f7d3ba0d1239'
 title: 'Maratón Internacional Elche-Alicante: fechas, inscripciones y recorrido (Elche)'
 description: El Maratón Internacional Elche-Alicante recorre las calles de Elche (España) el domingo 13 de diciembre de 2026, sobre la distancia completa de 42.195 km en ruta.
 quickAnswer: 'La fecha del Maratón Internacional Elche-Alicante es el domingo 13 de diciembre de 2026, en Elche (España), sobre la distancia completa de 42.195 km en ruta. No existen entradas: los corredores se inscriben a través de la organización. Los espectadores se sitúan a lo largo de las calles públicas y animan gratis.'
@@ -55,7 +55,7 @@ Conviene conocer algunas costumbres:
 
 - **Las cafeterías abren el domingo por la mañana**, pero muchas tiendas permanecen cerradas, por lo que los corredores suelen comprar los geles y el desayuno el sábado.
 - **El pago con tarjeta y sin contacto** se acepta casi en todas partes, bares incluidos. La propina es pequeña y opcional; lo habitual es redondear.
-- **Se come tarde.** En España la comida empieza hacia las 2 de la tarde, así que los restaurantes se llenan a partir de esa hora y no a mediodía.
+- **Se come tarde.** Los restaurantes suelen llenarse ya avanzada la tarde, y no a mediodía.
 - **No invada la calzada** para dar nada a los corredores. El público permanece tras las vallas y deja el avituallamiento a los puestos oficiales.
 
 ## Después de la meta

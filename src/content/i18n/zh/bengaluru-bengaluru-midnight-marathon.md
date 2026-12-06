@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bengaluru-bengaluru-midnight-marathon
-srcHash: '7766fb91179b'
+srcHash: '8f7738a0a20b'
 title: 班加罗尔午夜马拉松：日期、报名与场地（班加罗尔）
 description: 班加罗尔午夜马拉松在班加罗尔举行，日期每届不同。各组别全部在夜间开跑，距离从5公里到全程马拉松不等。
 quickAnswer: 班加罗尔午夜马拉松在班加罗尔举行，日期每届不同。各组别全部在夜间开跑，距离从5公里到全程马拉松不等。门票（即赛事报名）、起跑场地和赛道图均由主办方在赛事官网公布。

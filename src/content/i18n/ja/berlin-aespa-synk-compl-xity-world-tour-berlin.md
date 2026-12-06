@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '291acb07886f'
+srcHash: '8b32e5a90f2e'
 title: 'aespa「SYNK : COMPLÆXITY」ワールドツアー ベルリン公演：日程・チケット・会場ガイド（ベルリン）'
 description: 'aespa「SYNK : COMPLÆXITY」ワールドツアーのベルリン公演は2027年1月26日、会場はベルリン・フリードリヒスハイン地区のウーバー・アリーナです。チケットはアリーナのイベント情報ページで販売しています。'
 quickAnswer: 'aespa「SYNK : COMPLÆXITY」ワールドツアーのベルリン公演は2027年1月26日、会場はベルリン・フリードリヒスハイン地区のウーバー・アリーナ（Uber Arena）です。チケットはアリーナのイベント情報ページで販売しています。会場はイーストサイド・ギャラリーのすぐ隣にあり、SバーンとU1が乗り入れるワルシャウアー・シュトラーセ駅（Warschauer Straße）から歩いてすぐです。'
@@ -22,7 +22,7 @@ faq:
 
 aespa（エスパ）のベルリン公演は2027年1月26日です。「SYNK : COMPLÆXITY」ワールドツアーの一環で、会場はベルリン最大の屋内ホール、ウーバー・アリーナ（Uber Arena）です。アリーナはフリードリヒスハイン地区（Friedrichshain）のメルセデス・プラッツ（Mercedes-Platz）に建ち、川までは数分の距離です。
 
-メンバーはカリナ、ジゼル、ウィンター、ニンニンの4人です。SMエンタテインメントに所属し、2020年に「Black Mamba」でデビューしました。これまでのツアーにも「SYNK」の名が冠されており、「SYNK : HYPER LINE」「SYNK : PARALLEL LINE」が行われてきました。今回のセットリストは本ガイドの情報に含まれていないため、具体的な曲目は挙げられません。グループの持ち曲には「Next Level」や「Savage」から「Supernova」「Whiplash」まで、幅広いレパートリーがあります。
+メンバーはカリナ、ジゼル、ウィンター、ニンニンの4人です。SMエンタテインメントに所属し、2020年に「Black Mamba」でデビューしました。これまでのツアーにも「SYNK」の名が冠されており、「SYNK : HYPER LINE」「SYNK : PARALLEL LINE」が行われてきました。今回のセットリストはまだ発表されていませんが、「Next Level」や「Savage」から「Supernova」「Whiplash」まで、グループの持ち曲から選曲されると考えられます。
 
 ## ウーバー・アリーナの場内
 

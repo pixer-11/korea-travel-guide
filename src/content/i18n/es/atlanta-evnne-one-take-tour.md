@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: atlanta-evnne-one-take-tour
-srcHash: '1e4ee4edb95c'
+srcHash: 'a15100178269'
 title: 'Gira ONE TAKE de EVNNE en Atlanta: fechas, entradas y recinto'
 description: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos.
 quickAnswer: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos. En su web oficial, el organizador de la gira publica el recinto, el horario de apertura de puertas y los enlaces para comprar entradas. Muchos aficionados aprovechan para pasar la tarde fuera y, antes del concierto, comen cocina coreana en Buford Highway o en Duluth.
@@ -70,7 +70,7 @@ Un concierto de K-pop se rige por normas no escritas que los recién llegados ap
 
 **Cánticos.** En determinadas canciones, el público grita los nombres de los integrantes y responde con frases fijas. Los fans los aprenden con los vídeos de guía que publica la discográfica del grupo. Si no se los sabe, basta con animar durante los estribillos.
 
-**Regalos e intercambios.** Los clubes de fans suelen repartir fotocartas, pegatinas o lemas impresos de forma gratuita en el exterior del recinto. Intercambiar fotocartas mientras se espera en la cola es algo normal y se hace con buen ambiente. En el puesto de productos oficiales se suele pagar con tarjeta.
+**Regalos e intercambios.** Los clubes de fans suelen repartir fotocartas, pegatinas o lemas impresos de forma gratuita en el exterior del recinto. Intercambiar fotocartas mientras se espera en la cola es algo normal y se hace con buen ambiente.
 
 **Móviles.** Las normas sobre grabación dependen de la gira y del recinto, y el personal las anuncia. Un móvil en alto tapa la vista a quien está detrás, y los asistentes habituales no dudarán en recordárselo.
 

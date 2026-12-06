@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-g-star-2026
-srcHash: '81185606829c'
+srcHash: '4615f9a44368'
 title: 'G-STAR 2026: fechas, entradas y sede (Busan)'
 description: Las fechas anunciadas para G-STAR 2026 eran del 19 al 22 de noviembre de 2026, en BEXCO, dentro del distrito de Centum City de Busan.
 quickAnswer: Las fechas anunciadas para G-STAR 2026 eran del 19 al 22 de noviembre de 2026, en BEXCO, dentro del distrito de Centum City de Busan. Se trata de la mayor feria internacional de videojuegos de Corea, con una zona de exposición abierta al público y un área profesional para los visitantes del sector. La estación Centum City, de la línea 2 del metro de Busan, se encuentra justo al lado del centro de convenciones.
@@ -20,9 +20,9 @@ faq:
 
 ## Cuatro días de videojuegos coreanos en BEXCO
 
-Las fechas anunciadas para G-STAR 2026 eran del 19 al 22 de noviembre, en BEXCO. La mayor feria internacional de videojuegos de Corea llena el centro de convenciones de estands de editoras, demos jugables y actividades sobre el escenario. Entre el público hay tanto aficionados como profesionales del sector llegados de todo el este de Asia. En coreano se escribe 지스타, aunque la mayoría de la gente del lugar dice simplemente «G-STAR».
+G-STAR 2026 está programado del 19 al 22 de noviembre, en BEXCO. La mayor feria internacional de videojuegos de Corea llena el centro de convenciones de estands de editoras, demos jugables y actividades sobre el escenario. Entre el público hay tanto aficionados como profesionales del sector llegados de todo el este de Asia. En coreano se escribe 지스타, aunque la mayoría de la gente del lugar dice simplemente «G-STAR».
 
-La feria nació en 2005 en KINTEX, cerca de Seúl. En 2009 se trasladó a Busan y, desde entonces, BEXCO ha sido su sede la mayoría de los años. En ediciones anteriores, la zona destinada al público se mantenía separada del área profesional, donde desarrolladores, inversores y editoras celebran sus reuniones. Para los jugadores, lo principal son los pabellones abiertos al público; para quienes acuden a cerrar acuerdos, lo es el área profesional.
+La feria nació en 2005 en KINTEX, cerca de Seúl. En 2009 se trasladó a Busan y, desde entonces, BEXCO ha sido su sede la mayoría de los años. En ediciones anteriores, la zona destinada al público se mantenía separada del área profesional, donde desarrolladores, inversores y editoras celebran sus reuniones. Para los jugadores, lo principal son los pabellones abiertos al público; para quienes acuden a cerrar acuerdos, el área profesional es donde tienen lugar las reuniones.
 
 En cada edición, la venta de entradas y la distribución de los pabellones suelen correr a cargo de la organización de G-STAR.
 

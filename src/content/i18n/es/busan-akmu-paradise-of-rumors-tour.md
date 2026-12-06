@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-akmu-paradise-of-rumors-tour
-srcHash: '5a563a484071'
+srcHash: 'cc8af8eff5cc'
 title: 'AKMU Paradise of Rumors Tour en Busan: fechas, entradas y recinto'
 description: Las fechas del AKMU Paradise of Rumors Tour en Busan son el 19 y el 20 de diciembre de 2026, y el escenario es BEXCO, el gran centro de exposiciones y convenciones de Haeundae-gu.
 quickAnswer: Las fechas del AKMU Paradise of Rumors Tour en Busan son el 19 y el 20 de diciembre de 2026, y el escenario es BEXCO, el gran centro de exposiciones y convenciones de Haeundae-gu. La parada de metro más cercana es la estación de Centum City, en la línea 2 del metro de Busan. Para las horas previas y posteriores al concierto, las playas de Haeundae y Gwangalli quedan a pocas paradas.
@@ -71,7 +71,7 @@ Hay dos playas a un paso:
 - **La playa de Haeundae**, unas paradas al este por la línea 2, donde el callejón del mercado de Haeundae ofrece pasteles de pescado y *hotteok*
 - **La playa de Gwangalli**, al otro lado del río, donde el puente Gwangan se ilumina por la noche y el paseo marítimo está lleno de bares y cafeterías
 
-Para cenar después del concierto, lo clásico es el plato emblemático de Busan, el *dwaeji gukbap* (sopa de cerdo con arroz). Se sirve en un cuenco de piedra, acompañado de cebollino, gambas saladas y kimchi. Muchos locales de gukbap de Seomyeon y Haeundae cierran tarde, por lo que son el broche natural de una noche de concierto.
+Para cenar después del concierto, lo clásico es el plato emblemático de Busan, el *dwaeji gukbap* (sopa de cerdo con arroz). Muchos locales de gukbap de Seomyeon y Haeundae cierran tarde, por lo que son el broche natural de una noche de concierto.
 
 ## Dónde alojarse para las dos noches
 

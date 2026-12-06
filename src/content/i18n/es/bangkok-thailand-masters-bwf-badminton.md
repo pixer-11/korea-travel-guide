@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-thailand-masters-bwf-badminton
-srcHash: 'e4f4c7a2e130'
+srcHash: 'f8cff37a6ab8'
 title: 'Thailand Masters (bádminton BWF): fechas, entradas y sede (Bangkok)'
 description: Las fechas de la edición de 2027 del Thailand Masters (bádminton BWF) son del 16 al 21 de febrero, en el estadio Nimibutr de Bangkok. Se trata de un torneo Super 300 del BWF World Tour cuyas entradas se venden a través de los canales del organizador.
 quickAnswer: Las fechas de la edición de 2027 del Thailand Masters (bádminton BWF) son del 16 al 21 de febrero, en el estadio Nimibutr de Bangkok. Se trata de un torneo Super 300 del BWF World Tour cuyas entradas se venden a través de los canales del organizador. El pabellón se encuentra dentro del complejo deportivo del Estadio Nacional, en la avenida Rama I, a un corto paseo de la estación National Stadium del BTS. La jornada de finales es el domingo 21 de febrero.
@@ -52,7 +52,7 @@ Febrero coincide con la estación seca de Bangkok. Los días son calurosos y las
 
 El público del bádminton respeta unas cuantas reglas no escritas que los espectadores tailandeses conocen bien.
 
-- **No se mueva durante los peloteos.** La gente entra y sale de su asiento entre punto y punto, en la pausa que se hace cuando quien va en cabeza llega a 11 o entre juegos. Es habitual que los acomodadores retengan a los rezagados a la entrada del pasillo hasta que se detiene el juego.
+- **No se mueva durante los peloteos.** La gente entra y sale de su asiento entre punto y punto, en la pausa a mitad de juego, cuando el primero de los dos bandos llega a 11 puntos, o entre juegos. Es habitual que los acomodadores retengan a los rezagados a la entrada del pasillo hasta que se detiene el juego.
 - **Anime entre puntos, nunca durante ellos.** El volante es ligero, y los jugadores lo siguen tanto con la vista como con el oído. Tras un golpe ganador estalla el estruendo, y después se hace el silencio para el saque.
 - **Nada de flash.** No hay manera más rápida de irritar a toda la fila que disparar un flash en la línea de visión de un jugador en pleno peloteo.
 - **Apréndase un cántico.** Los aficionados tailandeses gritan «¡Su su!» («¡a luchar!») para apoyar a los jugadores locales, y quien se suma es bien recibido.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-frankfurt-christmas-market-weihnachtsmarkt
-srcHash: 'dcabd44c147a'
+srcHash: '2684860b9332'
 title: 'Mercado de Navidad de Fráncfort (Weihnachtsmarkt): fechas, entradas y ubicación'
 description: 'Del 23 de noviembre al 22 de diciembre de 2026, el mercado de Navidad de Fráncfort (Weihnachtsmarkt) ocupa seis plazas del casco antiguo: Römerberg, Paulsplatz, Mainkai, Hauptwache, Friedrich-Stoltze-Platz y Roßmarkt.'
 quickAnswer: 'Del 23 de noviembre al 22 de diciembre de 2026, el mercado de Navidad de Fráncfort (Weihnachtsmarkt) ocupa seis plazas del casco antiguo (Altstadt): Römerberg, Paulsplatz, Mainkai, Hauptwache, Friedrich-Stoltze-Platz y Roßmarkt. No hay entradas y el acceso es gratuito, así que basta con presentarse allí. Desde la estación de metro Dom/Römer se llega en pocos minutos a pie hasta el árbol de 26 metros que preside Römerberg.'
@@ -81,7 +81,7 @@ Cada año se estrena un diseño de taza distinto, y son muchos los visitantes qu
 Conviene tener en cuenta algunas costumbres más:
 
 - **Efectivo**: en muchos puestos sigue siendo la forma de pago habitual. Aunque se acepta a menudo la tarjeta o el móvil, no ocurre en todas partes, así que la gente de la zona suele llevar monedas y billetes pequeños a mano.
-- **Cómo pedir**: basta con decir «Einen Glühwein, bitte» o «Einmal heißer Äppler». Se paga en el acto, antes de apartarse.
+- **Cómo pedir**: basta con decir «Un Glühwein, por favor» o «Einmal heißer Äppler». Se paga en el acto, antes de apartarse.
 - **Colas**: frente a los mostradores no son muy ordenadas. Espere su turno, pida y retírese a una mesa alta, porque el mostrador no es lugar para quedarse.
 - **Propinas**: son modestas. Lo normal es redondear o pedir al vendedor que se quede con el cambio.
 - **Mesas altas**: se comparten. Es costumbre colocarse junto a desconocidos, y basta un gesto con la cabeza a modo de saludo.

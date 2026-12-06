@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-frankfurt-christmas-market-weihnachtsmarkt
-srcHash: 'dcabd44c147a'
+srcHash: '2684860b9332'
 title: 法兰克福圣诞市场（Weihnachtsmarkt）：日期、门票与场地全攻略
 description: 2026年法兰克福圣诞市场（Weihnachtsmarkt）将于11月23日至12月22日举办，场地分布在老城区（Altstadt）的六处广场：罗马广场、保罗广场、美因河畔、哈普特瓦赫、弗里德里希-施托尔策广场和罗斯市场广场。
 quickAnswer: 2026年法兰克福圣诞市场（Weihnachtsmarkt）的举办时间为11月23日至12月22日，场地分布在老城区（Altstadt）的六处广场：罗马广场（Römerberg）、保罗广场（Paulsplatz）、美因河畔（Mainkai）、哈普特瓦赫（Hauptwache）、弗里德里希-施托尔策广场（Friedrich-Stoltze-Platz）和罗斯市场广场（Roßmarkt）。市场免费开放，不设门票，直接走进去即可。从大教堂/罗马广场（Dom/Römer）地铁站出来，步行不远就能看到罗马广场上那棵26米高的圣诞树。
@@ -81,7 +81,7 @@ faq:
 另外还有几条实用的小规矩：
 
 - **现金**：许多摊位仍以现金为主。刷卡和手机支付虽然常见，但并非处处可用，所以当地人一般都会备些硬币和小面额纸币。
-- **点单**：说一句"Einen Glühwein, bitte"（请来一杯热红酒）或"Einmal heißer Äppler"（来一份热苹果酒）即可。点完当场付款，然后再让到一旁。
+- **点单**：说一句"A Glühwein, please"（请来一杯热红酒）或"Einmal heißer Äppler"（来一份热苹果酒）即可。点完当场付款，然后再让到一旁。
 - **排队**：柜台前的队伍不算整齐。按顺序等候、点单，拿到饮品后就移步到站桌旁，柜台前不宜久留。
 - **小费**：给得不多，通常是把零头凑整，或者让摊主不用找零。
 - **站桌**：高脚站桌都是共用的。和陌生人拼桌再平常不过，点个头就算打过招呼了。

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: barcelona-premier-padel-tour-finals
-srcHash: '767bf8025d9e'
+srcHash: 'c97810caef3d'
 title: '프리미어 파델 투어 파이널스: 일정, 티켓, 경기장 안내 (바르셀로나)'
 description: 2026년 프리미어 파델 투어 파이널스의 일정은 12월 10~13일, 장소는 바르셀로나 몬주익(Montjuïc)의 팔라우 산 조르디(Palau Sant Jordi)입니다. 세계 랭킹 상위 8개 조가 시즌 마지막 타이틀을 놓고 겨루는 무대입니다.
 quickAnswer: 2026년 프리미어 파델 투어 파이널스의 일정은 12월 10~13일, 장소는 바르셀로나 몬주익(Montjuïc)의 팔라우 산 조르디(Palau Sant Jordi)입니다. 세계 랭킹 상위 8개 조가 시즌 마지막 타이틀을 두고 맞붙습니다. 티켓과 세션 정보는 주최사 프리미어 파델(Premier Padel)이 공식 사이트에 공개합니다. 대부분의 관객은 지하철 에스파냐(Espanya)역(L1/L3)에서 내려 언덕 위로 이어지는 에스컬레이터를 타고 경기장까지 올라갑니다.

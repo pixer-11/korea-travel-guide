@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-nubian-museum
-srcHash: '4d2c98a03bd8'
+srcHash: '62dcdbde3fd7'
 title: 'Museo Nubio de Asuán: guía de viaje (4.6★)'
 description: En una ladera sobre la Corniche de Asuán, a poca distancia del hotel Old Cataract, se alza el Museo Nubio. Con 4.6★ (4,276 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos.
 quickAnswer: En una ladera sobre la Corniche de Asuán, a poca distancia del hotel Old Cataract, se alza el Museo Nubio. Su recorrido narra la historia de Nubia desde la prehistoria hasta las aldeas que quedaron sumergidas bajo el lago Nasser. El momento más tranquilo suele ser entre las 9am y las 10am. Conviene evitar las tardes de fin de semana, de 2pm a 5pm, y reservar unas dos horas para la visita.
@@ -63,7 +63,7 @@ En dos horas se recorren sin prisa las salas y el jardín, aunque los aficionado
 
 ## La visita al estilo de Asuán
 
-El museo queda colina arriba desde la Corniche, en el tramo próximo al hotel Old Cataract. Desde la ribera se puede subir a pie, pero la cuesta es pronunciada. Con el calor, la mayoría prefiere ir en taxi o en un vehículo pedido por aplicación y bajar andando después. Pida al conductor que le lleve a «el-Matḥaf en-Nūbī».
+El museo queda colina arriba desde la Corniche, en el tramo próximo al hotel Old Cataract. Desde la ribera se puede subir a pie, pero la cuesta es pronunciada. Con el calor, la mayoría prefiere ir en taxi o en un vehículo pedido por aplicación y bajar andando después. Pida al conductor que le lleve al Museo Nubio, indicándole el nombre.
 
 - **Entradas**: se compran en la taquilla junto a la puerta. El precio vigente figura allí y en la web oficial de antigüedades. Las taquillas de los recintos egipcios están adoptando cada vez más el pago con tarjeta, así que lleve tarjeta y también algo de efectivo.
 - **Fotografía**: las normas sobre móviles y cámaras pueden variar, de modo que es mejor preguntar en la taquilla que darlo por sentado.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '291acb07886f'
+srcHash: '8b32e5a90f2e'
 title: 'aespa“Synk: Complæxity”世界巡演柏林站：日期、门票与场馆（柏林）'
 description: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区的Uber Arena，门票通过场馆官网的活动页面发售。'
 quickAnswer: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区（Friedrichshain）的Uber Arena，门票通过场馆官网的活动页面发售。场馆紧邻东边画廊（East Side Gallery），从城铁和U1线的华沙大街站（Warschauer Straße）步行过去不远。'
@@ -22,7 +22,7 @@ faq:
 
 aespa柏林站的演出日期为2027年1月26日，属于“Synk: Complæxity”世界巡演的一站。场馆Uber Arena是柏林最大的室内场馆，位于弗里德里希斯海因区（Friedrichshain）的梅赛德斯广场（Mercedes-Platz），离河边只有几分钟路程。
 
-aespa是SM娱乐旗下的女子组合，成员为柳智敏（Karina）、内永枝利（Giselle）、金冬天（Winter）和宁艺卓（Ningning），2020年凭《Black Mamba》出道。此前两轮巡演同样沿用“Synk”命名，分别是Synk: Hyper Line和Synk: Parallel Line。本轮巡演的曲目单不在本文所掌握的信息之内，因此无从具体预告，只能说范围不出组合的作品库，从《Next Level》《Savage》到《Supernova》《Whiplash》都在其中。
+aespa是SM娱乐旗下的女子组合，成员为柳智敏（Karina）、内永枝利（Giselle）、金冬天（Winter）和宁艺卓（Ningning），2020年凭《Black Mamba》出道。此前两轮巡演同样沿用“Synk”命名，分别是Synk: Hyper Line和Synk: Parallel Line。本轮巡演的曲目单尚未公布，预计会从组合的作品中选唱，从《Next Level》《Savage》到《Supernova》《Whiplash》都在其中。
 
 ## 走进Uber Arena
 

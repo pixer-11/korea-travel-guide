@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-bengaluru-midnight-marathon
-srcHash: '7766fb91179b'
+srcHash: '8f7738a0a20b'
 title: 'Maratón de Medianoche de Bengaluru: fechas, inscripciones y lugar de salida (Bengaluru)'
 description: El Maratón de Medianoche de Bengaluru es a principios de diciembre de 2026. Todas sus distancias, desde los 5K hasta el maratón completo, se corren de noche.
 quickAnswer: La edición de 2026 del Maratón de Medianoche de Bengaluru (Bengaluru Midnight Marathon) es a principios de diciembre. Todas sus distancias se corren de noche y van desde los 5K hasta el maratón completo. El organizador publica en la web oficial del evento las inscripciones, el lugar de salida y el mapa del recorrido.
@@ -28,7 +28,7 @@ Esa variedad marca el ambiente de la zona de salida. Quienes se estrenan en un 5
 
 Lo esencial de esta edición:
 
-- **Cuándo:** las fechas varían según la edición; se corre durante la noche
+- **Cuándo:** se corre durante la noche; las fechas exactas varían según la edición
 - **Distancias:** desde los 5K hasta el maratón completo
 - **Dónde:** por las calles de Bengaluru; el lugar de salida y el recorrido se fijan en cada edición
 - **Inscripción y cuotas:** en la página oficial de inscripción del evento

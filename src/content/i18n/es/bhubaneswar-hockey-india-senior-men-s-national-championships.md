@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-hockey-india-senior-men-s-national-championships
-srcHash: '100b73fa8230'
+srcHash: '3b9b8ddda1bc'
 title: 'Campeonato Nacional Sénior Masculino de Hockey India: fechas, entradas y sede (Bhubaneswar)'
 description: La 16.ª edición del Campeonato Nacional Sénior Masculino de Hockey India tenía como sede Bhubaneswar (Odisha), con fechas anunciadas del 10 al 21 de noviembre de 2026.
 quickAnswer: Bhubaneswar, en el estado de Odisha, era la sede anunciada de la 16.ª edición del Campeonato Nacional Sénior Masculino de Hockey India, programada del 10 al 21 de noviembre de 2026. En ella, los mejores equipos masculinos del país se disputaban el título nacional. El anuncio mencionaba la ciudad, pero no un estadio concreto. El principal recinto de hockey de Bhubaneswar es el estadio Kalinga (Kalinga Stadium), que ha acogido dos Copas del Mundo.
@@ -20,7 +20,7 @@ faq:
 
 ## Doce días de hockey entre estados
 
-Se trata del título nacional, y las rivalidades vienen de lejos. Las fechas anunciadas para la 16.ª edición del Campeonato Nacional Sénior Masculino de Hockey India eran del 10 al 21 de noviembre de 2026, en Bhubaneswar. Compiten las unidades afiliadas a Hockey India, en su mayoría federaciones estatales. Por eso los cruces no enfrentan a clubes, sino a Punyab contra Haryana o a Odisha contra Karnataka.
+Se trata del título nacional, y las rivalidades vienen de lejos. La 16.ª edición del Campeonato Nacional Sénior Masculino de Hockey India estaba programada para noviembre de 2026, en Bhubaneswar. Compiten las unidades afiliadas a Hockey India, en su mayoría federaciones estatales. Por eso los cruces no enfrentan a clubes, sino a Punyab contra Haryana o a Odisha contra Karnataka.
 
 Los internacionales indios suelen jugar con su estado de origen, lo que brinda la rara ocasión de ver a los jugadores de la selección repartidos entre una docena de camisetas. En las últimas ediciones, a una fase de grupos le seguían las eliminatorias. Cada jornada encadena varios partidos seguidos, y el calendario se va apretando hasta la final del último día.
 

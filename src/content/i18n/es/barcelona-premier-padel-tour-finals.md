@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-premier-padel-tour-finals
-srcHash: '767bf8025d9e'
+srcHash: 'c97810caef3d'
 title: 'Finales del Premier Padel Tour: fechas, entradas y sede (Barcelona)'
 description: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), donde las ocho mejores parejas del ranking mundial se disputan el último título de la temporada.
 quickAnswer: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), y allí las ocho mejores parejas del ranking mundial se disputan el último título de la temporada. Premier Padel, el organizador, publica en su web oficial las entradas y los detalles de cada sesión. La mayoría de los aficionados llega en metro hasta Espanya (L1/L3) y sube la colina por las escaleras mecánicas.

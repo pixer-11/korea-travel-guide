@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: delhi-nisaba
-srcHash: 'a653d6f4f3aa'
+srcHash: 'b8f2d7ef6525'
 title: 'NISABA: Dónde comer en Delhi'
 description: 'NISABA en Delhi, India — un lugar nuevo y de tendencia: qué es, dónde está y cómo visitarlo.'
 quickAnswer: NISABA es el primer restaurante en solitario del chef Manish Mehrotra desde que dejó Indian Accent, inaugurado el 17 de enero de 2026 dentro del complejo de Sunder Nursery / la Tumba de Humayun (Humayun's Tomb) en Delhi. El concepto se centra en versiones elevadas, con protagonismo de los cereales, de la comida callejera india de todos los días y de los platos de dhaba. Como es un lugar recién inaugurado y se encuentra dentro de un complejo de jardines patrimoniales, conviene reservar con antelación y confirmar el horario actual y la política de reservas antes de ir.
@@ -17,13 +17,14 @@ faq:
   - q: ¿Puedo combinar la visita con turismo?
     a: 'Sí: la Tumba de Humayun y el Dargah de Nizamuddin están a poca distancia caminando, por lo que es fácil combinar una comida con unas horas de visita a los monumentos.'
 ---
+
 Sientes el cambio incluso antes de llegar a la puerta. El ruido del tráfico de Mathura Road queda atrás, el aire se refresca bajo el dosel de los árboles centenarios de Sunder Nursery y, más allá de los césped bien cuidados y las tumbas de la era mogol, un restaurante moderno se ha instalado sigilosamente en uno de los escenarios más insólitos de Delhi.
 
 Este es NISABA, el primer restaurante que el chef Manish Mehrotra abre bajo su propio nombre tras dos décadas dando forma al menú de Indian Accent, uno de los restaurantes más premiados del país. Ese prestigio ya bastaría para atraer multitudes, pero es el entorno lo que hace que la visita se sienta distinta a cualquier otra propuesta actual en el mapa gastronómico de Delhi.
 
 ## Por qué NISABA es importante
 
-Durante años, Mehrotra fue el nombre detrás de los menús degustación de Indian Accent, de inspiración india con toques globales, el tipo de cocina que colocó al restaurante en las listas internacionales de "los mejores". NISABA, inaugurado el 17 de enero de 2026, es su proyecto propio, gestionado bajo MMCA, y toma un enfoque deliberadamente distinto: en lugar de la abstracción de la alta cocina, la comida mira hacia lo cotidiano —las cocinas hogareñas, las callejuelas de pueblos pequeños, los puestos ambulantes y los dhabas—.
+Durante años, Mehrotra fue el nombre detrás de los menús degustación de Indian Accent, de inspiración india con toques globales, el tipo de cocina que colocó al restaurante en las listas internacionales de "los mejores". NISABA es su proyecto propio, gestionado bajo MMCA, y toma un enfoque deliberadamente distinto: en lugar de la abstracción de la alta cocina, la comida mira hacia lo cotidiano —las cocinas hogareñas, las callejuelas de pueblos pequeños, los puestos ambulantes y los dhabas—.
 
 El propio nombre hace referencia al grano, y el menú está construido en torno a reinventar los humildes platos a base de cereales con los que realmente crecen comiendo los indios, elevados en técnica y presentación, pero con raíces en algo reconociblemente familiar.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-jason-mraz-bangkok-2026
-srcHash: 'c47468c32dc7'
+srcHash: 'e478207ef493'
 title: 杰森·玛耶兹2026曼谷演唱会：日期、门票与场馆（曼谷）
 description: 杰森·玛耶兹（Jason Mraz）2026曼谷演唱会的演出时间为2026年10月29日，地点在曼谷挽那（Bang Na）的BITEC Live，采用完整乐队编制。
 quickAnswer: 杰森·玛耶兹（Jason Mraz）2026曼谷演唱会日程为2026年10月29日（星期四），地点在曼谷挽那（Bang Na）的BITEC Live，采用完整乐队编制。按官方公布的信息，这是他第五次来曼谷演出，也是他重返亚洲巡演中的一站。BITEC紧邻BTS素坤逸线挽那站，坐轻轨比打车更快。

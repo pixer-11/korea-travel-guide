@@ -9227,6 +9227,12 @@
   "reason": "hand-reviewed: strip wider than 3.3:1, blurry sliver in a 16:9 banner (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:38:00.497Z"
  },
+ "chivay-puente-inca\u0001https://fastly.4sqi.net/img/general/original/4101252_xoqqBhKh8737R12xxNMpWjy8NAPaG0UT45Fzjt4kJbM.jpg": {
+  "slug": "chivay-puente-inca",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows stone Inca bridge spanning canyon near Chivay",
+  "at": "2026-12-06T07:40:44.974Z"
+ },
  "chonburi-bangsaen42-chonburi-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Bang_Saen_03.JPG/3840px-Bang_Saen_03.JPG": {
   "slug": "chonburi-bangsaen42-chonburi-marathon",
   "verdict": "MISMATCH",
@@ -9755,6 +9761,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Parisian-style building with Eiffel Tower structure at Cotai",
   "at": "2026-11-26T07:47:48.018Z"
+ },
+ "cotai-elizabeth-tower\u0001https://fastly.4sqi.net/img/general/original/54924370_gvN70ytrfAaI8PHZXlM2jfeODHePerzsPP1XrG1GIMQ.jpg": {
+  "slug": "cotai-elizabeth-tower",
+  "verdict": "MATCH",
+  "reason": "publish gate: Clear recognizable Elizabeth Tower replica in Cotai, Macau",
+  "at": "2026-12-06T07:40:45.039Z"
  },
  "cotai-galaxy-macau\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Cotai_%E9%8A%80%E6%B2%B3_Galaxy_Macao_shopping_mall_%E6%B0%B4%E6%99%B6%E5%BB%B3_Crystal_Lobby_morning_November_2024_R12S_07.jpg/3840px-MC_%E6%BE%B3%E9%96%80_Macau_%E8%B7%AF%E6%B0%B9_Cotai_%E9%8A%80%E6%B2%B3_Galaxy_Macao_shopping_mall_%E6%B0%B4%E6%99%B6%E5%BB%B3_Crystal_Lobby_morning_November_2024_R12S_07.jpg": {
   "slug": "cotai-galaxy-macau",
@@ -25080,6 +25092,12 @@
   "reason": "publish gate: Exterior view of the Chinese-style temple building",
   "at": "2026-09-20T07:41:09.562Z"
  },
+ "medan-rahmat-international-wildlife-museum-gallery\u0001https://fastly.4sqi.net/img/general/original/26817459_GT4VOoZT8eGWBNIZSABhSQ1UpFL1CnKoRU90GrooMI0.jpg": {
+  "slug": "medan-rahmat-international-wildlife-museum-gallery",
+  "verdict": "MATCH",
+  "reason": "publish gate: Taxidermy exhibit matches wildlife museum gallery display",
+  "at": "2026-12-06T07:40:45.188Z"
+ },
  "medan-taman-cadika-pramuka\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Taman_Hutan_Kota_Cadika_2.jpg/3840px-Taman_Hutan_Kota_Cadika_2.jpg": {
   "slug": "medan-taman-cadika-pramuka",
   "verdict": "MATCH",
@@ -28704,6 +28722,12 @@
   "reason": "Ancient stone carving typical of Po Nagar Temple",
   "at": "2026-07-25T02:47:17.575Z"
  },
+ "nha-trang-tram-huong-tower\u0001https://upload.wikimedia.org/wikipedia/commons/b/b0/Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_tower_-_panoramio.jpg": {
+  "slug": "nha-trang-tram-huong-tower",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lotus-shaped lit tower matches Tram Huong Tower at night",
+  "at": "2026-12-06T07:40:45.146Z"
+ },
  "niagara-falls-brock-s-monument\u0001https://upload.wikimedia.org/wikipedia/commons/5/5a/Brock%27s_Monument_-_panoramio.jpg": {
   "slug": "niagara-falls-brock-s-monument",
   "verdict": "MATCH",
@@ -29957,6 +29981,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Vintage steam train on bridge matches heritage railway attraction",
   "at": "2026-10-27T07:54:40.683Z"
+ },
+ "paihia-opua-forest-paihia-lookout-track-entrance\u0001https://fastly.4sqi.net/img/general/original/41375950_vVly4JifxKQUsPQ1f5Og0DYe9ayKpLLOnR-DVwx1Vy4.jpg": {
+  "slug": "paihia-opua-forest-paihia-lookout-track-entrance",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic viewpoint overlook showing bay and hills, plausible track view",
+  "at": "2026-12-06T07:40:45.103Z"
  },
  "paihia-paihia-wharf\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Paihia_Wharf%2C_2013_%2801%29.jpg/3840px-Paihia_Wharf%2C_2013_%2801%29.jpg": {
   "slug": "paihia-paihia-wharf",

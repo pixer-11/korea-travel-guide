@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cologne-cologne-cathedral-christmas-market
-srcHash: '4c00168537fd'
+srcHash: '6592b0ba381d'
 title: 科隆大教堂圣诞市场：日期、门票与场地（科隆）
 description: 2026年科隆大教堂圣诞市场的日程为11月16日至12月23日，地点在科隆大教堂脚下的罗恩卡利广场（Roncalliplatz），11月22日亡者纪念日（Totensonntag）当天闭市。
 quickAnswer: 2026年科隆大教堂圣诞市场的日程为11月16日至12月23日，地点在科隆大教堂脚下的罗恩卡利广场（Roncalliplatz），11月22日亡者纪念日（Totensonntag）当天闭市。广场开放进出，无需门票。吃喝和礼物都在各个摊位单独付款。市场离科隆中央火车站（Köln Hauptbahnhof）只有几分钟步行路程，所以大多数游客都坐火车前来。

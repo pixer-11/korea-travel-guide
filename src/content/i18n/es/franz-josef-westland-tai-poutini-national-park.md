@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: franz-josef-westland-tai-poutini-national-park
-srcHash: 'e8e2572ec3f5'
+srcHash: '3a70229a4c69'
 title: 'Parque Nacional Westland Tai Poutini: guía de viaje de Franz Josef'
 description: 'El Parque Nacional Westland Tai Poutini rodea las localidades de Franz Josef y Fox Glacier, en la Costa Oeste de Nueva Zelanda, y las caminatas por los valles glaciares comienzan a pocos minutos en coche de cada una. Valoración de 4.7★ (954 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Costa Oeste de Nueva Zelanda, el Parque Nacional Westland Tai Poutini rodea las localidades de Franz Josef y Fox Glacier. Desde cada una de ellas se llega en pocos minutos de coche al inicio de las caminatas por los valles glaciares. Si va en fin de semana, procure llegar entre las 8am y las 9am o entre las 4pm y las 5pm, porque la mayor afluencia se concentra de 9am a 4pm. Conviene dedicar un día completo a los dos valles glaciares y al lago Matheson, y reservar otro día de margen por si la lluvia o las nubes obligan a cancelar un vuelo en helicóptero.
@@ -40,7 +40,7 @@ Pisar el hielo solo es posible en una excursión guiada con helicóptero (heli-h
 
 Según Google, el parque abre actualmente de 8am a 8pm de lunes a sábado y de 8:30am a 5pm los domingos. Como los horarios cambian a lo largo del año, consulte en la web del Departamento de Conservación (DOC) los de este mes.
 
-Los fines de semana, las horas más tranquilas van de 8am a 9am y de 4pm a 5pm; el domingo, la franja matinal empieza a las 8:30. Evite llegar entre las 9am y las 4pm del sábado o del domingo, cuando se llenan los aparcamientos de los valles y aparecen los autocares de excursiones. No hay previsiones de horas tranquilas entre semana, pero madrugar sigue siendo una buena idea.
+Los fines de semana, las horas más tranquilas van de 8am a 9am y de 4pm a 5pm; el domingo, la franja matinal empieza a las 8:30. Evite llegar entre las 9am y las 4pm del sábado o del domingo, cuando se llenan los aparcamientos de los valles y los senderos se llenan de gente. No hay previsiones de horas tranquilas entre semana, pero madrugar sigue siendo una buena idea.
 
 La Costa Oeste es una de las regiones más lluviosas de Nueva Zelanda. Aquí lo normal es que llueva, y en menos de una hora las nubes pueden ocultar las cumbres. Las mejores vistas suelen darse en las mañanas despejadas que siguen a un temporal.
 

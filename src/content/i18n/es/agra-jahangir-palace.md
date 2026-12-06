@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-jahangir-palace
-srcHash: '1bb2156d83b3'
+srcHash: '1fb516d73659'
 title: 'Palacio de Jahangir: guía de viaje de Agra (4.5★)'
 description: 'Dentro del Fuerte de Agra, en la zona de Rakabganj, se alza el Palacio de Jahangir (Jahangiri Mahal), una gran residencia de arenisca roja a la que se accede por la Puerta de Amar Singh con la misma entrada del fuerte. 4.5★ (453 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Dentro del Fuerte de Agra, en la zona de Rakabganj, se alza el Palacio de Jahangir (Jahangiri Mahal), una gran residencia de arenisca roja a la que se accede por la Puerta de Amar Singh con la misma entrada del fuerte. Conviene dedicarle entre 30 y 45 minutos. Según el horario publicado, abre de 7:00 AM a 6:00 PM y cierra los viernes. Si quiere disfrutar de sus patios casi en soledad, lo mejor es ir a primera hora de la mañana.
@@ -31,7 +31,7 @@ El principal atractivo del edificio es su mezcla de estilos. En el interior, la 
 - **El patio central**, rodeado por los cuatro costados de salas con columnas
 - **Las ménsulas serpentiformes** que sostienen los techos planos de piedra, un rasgo típico de los templos y palacios hindúes
 - **Los balcones jharokha**, desde los que las mujeres podían observar el patio sin ser vistas
-- **Las estancias del lado este**, asomadas al Yamuna, con vistas al Taj Mahal, situado unos 2.5 km río abajo
+- **Las estancias del lado este**, asomadas al Yamuna, con vistas al Taj Mahal
 
 Recorra las terrazas orientales para apreciar el contraste entre este palacio de arenisca y los pabellones de mármol blanco de Sha Jahan. El Khas Mahal y el Musamman Burj quedan a pocos pasos. Al contemplar juntas las obras de ambas generaciones, el cambio de gusto salta a la vista.
 

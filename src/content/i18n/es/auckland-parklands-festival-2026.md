@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-parklands-festival-2026
-srcHash: '09f1a16e4a9b'
+srcHash: 'd9ff93dd3e0d'
 title: 'Parklands Festival 2026: fechas, entradas y recinto (Auckland)'
 description: El Parklands Festival 2026 tenía como fecha el 14 de noviembre de 2026 y como escenario Albert Park, en pleno centro de Auckland. Entre los artistas del cartel figuraba el productor australiano de house Wax Motif.
 quickAnswer: La fecha anunciada del Parklands Festival 2026 era el 14 de noviembre de 2026, y el recinto, Albert Park, en el centro de Auckland. El productor australiano de house Wax Motif formaba parte del cartel. Las entradas se vendían en la web oficial del festival. Como el parque ocupa la colina que domina Queen Street, la mayoría del público llegaba a pie desde el centro.
@@ -22,7 +22,7 @@ faq:
 
 Pocos lugares parecen tan improbables para una pista de baile como Albert Park. Este parque victoriano se trazó en la década de 1880 sobre el solar del antiguo cuartel de Albert Barracks. Conserva una fuente de hierro fundido, una estatua de la reina Victoria y parterres de diseño formal. Sus enormes árboles centenarios extienden las raíces por el césped como si fueran olas.
 
-El 14 de noviembre de 2026 era la fecha en la que el Parklands Festival iba a convertir ese jardín clásico en un festival de música. Buena parte del atractivo residía en el entorno: una ladera de hierba sobre la principal arteria de la ciudad, flanqueada a un lado por la Universidad de Auckland y al otro por la galería de arte.
+El Parklands Festival iba a convertir ese jardín clásico en un recinto festivalero durante un día. Buena parte del atractivo residía en el entorno: una ladera de hierba sobre la principal arteria de la ciudad, flanqueada a un lado por la Universidad de Auckland y al otro por la galería de arte.
 
 ## El cartel
 
