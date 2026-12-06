@@ -5045,6 +5045,12 @@
   "reason": "patrol replace: Interior of The Dome, Belfast's iconic geodesic structure",
   "at": "2026-12-04T19:36:10.998Z"
  },
+ "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": {
+  "slug": "belfast-the-dome",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Iconic geodesic dome interior, Belfast cityscape visible",
+  "at": "2026-12-06T19:36:17.189Z"
+ },
  "belfast-titanic-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/c/c0/Titanic_Belfast_HDR.jpg": {
   "slug": "belfast-titanic-belfast",
   "verdict": "MATCH",
@@ -8172,7 +8178,7 @@
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
   "reason": "patrol replace: Chamonix cable car station with 70 ans banner visible",
-  "at": "2026-12-04T19:36:27.303Z"
+  "at": "2026-12-06T19:36:37.480Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",

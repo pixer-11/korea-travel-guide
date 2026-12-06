@@ -6,13 +6,13 @@ region: Belfast
 category: hidden-gem
 pubDate: '2026-10-01T14:44:22.521Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg
   credit: 'Photo: Simon Burchell / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:The_Dome,_Victoria_Square,_Belfast_06.jpg
+  source: https://commons.wikimedia.org/wiki/File:The_Dome,_Victoria_Square,_Belfast_07.jpg
   focus:
     x: 50
-    'y': 50
+    'y': 40
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Dome%2C_Victoria_Square%2C_Belfast_01.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_01.jpg
     credit: 'Photo: Simon Burchell / Wikimedia Commons (CC BY-SA 4.0)'
@@ -52,7 +52,6 @@ faq:
   - q: How do I get to The Dome by public transport?
     a: Lanyon Place station is about a ten-minute walk away. Several Glider and city bus routes also stop on the streets around the city centre near Victoria Square.
 aiGenerated: true
-draft: true
 ---
 
 ## A glass lid over the shopping centre

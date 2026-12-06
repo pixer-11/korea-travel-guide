@@ -4079,7 +4079,9 @@
   "chivay-puente-inca\u0001https://fastly.4sqi.net/img/general/original/4101252_xoqqBhKh8737R12xxNMpWjy8NAPaG0UT45Fzjt4kJbM.jpg": 1080,
   "medan-rahmat-international-wildlife-museum-gallery\u0001https://fastly.4sqi.net/img/general/original/26817459_GT4VOoZT8eGWBNIZSABhSQ1UpFL1CnKoRU90GrooMI0.jpg": 1920,
   "nha-trang-tram-huong-tower\u0001https://upload.wikimedia.org/wikipedia/commons/b/b0/Tr%E1%BA%A7m_H%C6%B0%C6%A1ng_tower_-_panoramio.jpg": 2048,
-  "paihia-opua-forest-paihia-lookout-track-entrance\u0001https://fastly.4sqi.net/img/general/original/41375950_vVly4JifxKQUsPQ1f5Og0DYe9ayKpLLOnR-DVwx1Vy4.jpg": 1920
+  "paihia-opua-forest-paihia-lookout-track-entrance\u0001https://fastly.4sqi.net/img/general/original/41375950_vVly4JifxKQUsPQ1f5Og0DYe9ayKpLLOnR-DVwx1Vy4.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4273,8 +4275,8 @@
   },
   "jakarta-esa": {
    "width": 1080,
-   "attempts": 11,
-   "nextTry": "2026-12-06",
+   "attempts": 12,
+   "nextTry": "2026-12-13",
    "flaggedAt": "2026-09-17",
    "lastResult": "no-wider"
   },
@@ -4315,8 +4317,8 @@
   },
   "istanbul-bosphorus-view-point": {
    "width": 1080,
-   "attempts": 10,
-   "nextTry": "2026-12-06",
+   "attempts": 11,
+   "nextTry": "2026-12-13",
    "flaggedAt": "2026-09-21",
    "lastResult": "no-wider"
   },
@@ -4634,5 +4636,5 @@
    "flaggedAt": "2026-12-06"
   }
  },
- "updated": "2026-12-06T16:38:08.412Z"
+ "updated": "2026-12-06T19:37:40.395Z"
 }
