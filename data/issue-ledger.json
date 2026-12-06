@@ -1,5 +1,11 @@
 {
   "validate-content": {},
-  "audit-translations": {},
+  "audit-translations": {
+    "broken-syllable posts/ko/medan-rahmat-international-wildlife-museum-gallery.md": {
+      "since": "2026-12-06",
+      "last": "2026-12-06",
+      "seen": 1
+    }
+  },
   "audit-hours-claims": {}
 }
