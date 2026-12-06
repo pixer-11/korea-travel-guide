@@ -26,7 +26,7 @@ place:
   name: Japanese Bridge
   address: 'Nguyễn Thị Minh Khai, Hội An, Đà Nẵng 564010, Vietnam'
   rating: 4.3
-  userRatingsTotal: 29144
+  userRatingsTotal: 29875
   googleMapsUrl: >-
     https://maps.google.com/?cid=8527676766481631302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       the bridge a good anchor point for an old town walking loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

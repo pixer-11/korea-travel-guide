@@ -22,7 +22,7 @@ place:
   name: GYUMON Hiroshima
   address: 'Japan, 〒730-0035 Hiroshima, Naka Ward, Hondōri, 8−１８ ＨＭ本通会館 ４階'
   rating: 4.9
-  userRatingsTotal: 1589
+  userRatingsTotal: 2469
   googleMapsUrl: >-
     https://maps.google.com/?cid=11121136149249994780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       dinner after visiting those sites.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why GYUMON stands out

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-war-remnants-museum
-srcHash: '7b3dd62dcac8'
+srcHash: 'fb5a9bc9656e'
 title: 'Museo de los Vestigios de Guerra: Guía de viaje de Ciudad Ho Chi Minh'
 description: El Museo de los Vestigios de Guerra se encuentra en 28 Vo Van Tan Street, en el Distrito 3, a un corto paseo o viaje en taxi del Palacio de la Reunificación y a unos 10–15 minutos de la zona del mercado Ben Thanh.
 quickAnswer: El Museo de los Vestigios de Guerra se encuentra en 28 Vo Van Tan Street, en el Distrito 3, a un corto paseo o viaje en taxi del Palacio de la Reunificación y a unos 10–15 minutos de la zona del mercado Ben Thanh. Reserva entre 1,5 y 2,5 horas para ver el material militar al aire libre y las galerías fotográficas interiores, que son crudas y emocionalmente intensas. Ve temprano en la mañana en un día entre semana para evitar las multitudes de los tours en autobús y el peor calor del mediodía.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Museo de los Vestigios de Guerra (War Remnants Museum) es uno de los lugares más visitados y comentados de Ciudad Ho Chi Minh, con más de 40.000 reseñas y una calificación de 4.5 que refleja cuán profundamente impacta a los visitantes. Documenta la Guerra de Vietnam (y el conflicto anterior de Indochina francesa) principalmente a través del fotoperiodismo, equipo militar capturado y exhibiciones reconstruidas como las "jaulas de tigre" usadas para retener a prisioneros políticos.
+El Museo de los Vestigios de Guerra (War Remnants Museum) es uno de los lugares más visitados y comentados de Ciudad Ho Chi Minh, con más de 40.000 reseñas y una calificación de 4.6 que refleja cuán profundamente impacta a los visitantes. Documenta la Guerra de Vietnam (y el conflicto anterior de Indochina francesa) principalmente a través del fotoperiodismo, equipo militar capturado y exhibiciones reconstruidas como las "jaulas de tigre" usadas para retener a prisioneros políticos.
 
 El museo presenta una perspectiva vietnamita, y a menudo de fotógrafos antibélicos, en lugar de un relato neutral con ambas versiones; vale la pena saberlo de antemano, ya que esto determina el enfoque de cada galería. Incluso los visitantes que consideran el mensaje unilateral suelen describir las exposiciones fotográficas, especialmente la colección Requiem con las últimas imágenes de corresponsales de guerra, como algunas de las más impactantes del sudeste asiático.
 

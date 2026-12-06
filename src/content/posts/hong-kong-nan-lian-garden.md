@@ -3,7 +3,7 @@ title: 'Nan Lian Garden: Hong Kong Travel Guide (4.6★)'
 description: >-
   Nan Lian Garden, next to Chi Lin Nunnery in Diamond Hill, is a Tang
   Dynasty-style park of gold-hued halls, black timber pavilions and a
-  waterfall-fed lotus pond — free to enter and open daily 7am–9pm. 4.6★ (2,735
+  waterfall-fed lotus pond — free to enter and open daily 7am–9pm. 4.6★ (2,860
   reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
@@ -26,7 +26,7 @@ place:
   name: Nan Lian Garden
   address: 'Fung Tak Rd, Diamond Hill, Kowloon, Hong Kong'
   rating: 4.6
-  userRatingsTotal: 2735
+  userRatingsTotal: 2860
   googleMapsUrl: >-
     https://maps.google.com/?cid=17252081587366620367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       one trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

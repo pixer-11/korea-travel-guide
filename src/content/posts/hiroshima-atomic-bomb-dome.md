@@ -25,7 +25,7 @@ place:
   name: Atomic Bomb Dome
   address: '1-chōme-1-10 Ōtemachi, Naka Ward, Hiroshima, 730-0051, Japan'
   rating: 4.7
-  userRatingsTotal: 34390
+  userRatingsTotal: 34663
   googleMapsUrl: >-
     https://maps.google.com/?cid=3811847912070496406&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -104,7 +104,7 @@ faq:
       the Dome is also illuminated at night for atmospheric evening viewing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

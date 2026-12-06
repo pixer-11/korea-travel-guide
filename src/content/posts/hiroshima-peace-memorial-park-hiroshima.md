@@ -25,7 +25,7 @@ place:
   name: Peace Memorial Park - Hiroshima
   address: '1 Nakajimacho, Naka Ward, Hiroshima, 730-0811, Japan'
   rating: 4.7
-  userRatingsTotal: 30511
+  userRatingsTotal: 31744
   googleMapsUrl: >-
     https://maps.google.com/?cid=16224726549913736805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       in under an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

@@ -3,7 +3,7 @@ title: 'Hong Kong Observation Wheel: Travel Guide (4.3★)'
 description: >-
   The Hong Kong Observation Wheel sits right on the Central waterfront near the
   Star Ferry Pier, offering 20-minute rides in enclosed, air-conditioned cabins
-  with harbour and skyline views. 4.3★ (14,431 reviews) — what visitors say,
+  with harbour and skyline views. 4.3★ (14,692 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Hong Kong
@@ -28,7 +28,7 @@ place:
   name: Hong Kong Observation Wheel
   address: '33 Man Kwong St, Central, Hong Kong Island, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 14431
+  userRatingsTotal: 14692
   googleMapsUrl: >-
     https://maps.google.com/?cid=5468245673994485481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       lines up well with the nightly Symphony of Lights show at 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

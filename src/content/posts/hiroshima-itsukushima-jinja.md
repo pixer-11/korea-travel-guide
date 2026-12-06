@@ -26,7 +26,7 @@ place:
   name: Itsukushima Jinja
   address: '1-1 Miyajimachō, Hatsukaichi, Hiroshima 739-0588, Japan'
   rating: 4.6
-  userRatingsTotal: 36416
+  userRatingsTotal: 37561
   googleMapsUrl: >-
     https://maps.google.com/?cid=3851185676178806160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -102,7 +102,7 @@ faq:
       cakes, all sold along the Omotesando approach street near the shrine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

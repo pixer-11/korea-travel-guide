@@ -3,7 +3,7 @@ title: 'East Coast Boardwalk: Hong Kong Travel Guide (4.5★)'
 description: >-
   East Coast Boardwalk is a waterfront path tucked beneath the Island Eastern
   Corridor in Causeway Bay, popular with runners, cyclists and sunset-watchers
-  rather than tour groups. 4.5★ (156 reviews) — what visitors say, hours, and
+  rather than tour groups. 4.5★ (169 reviews) — what visitors say, hours, and
   tips.
 country: Hong Kong
 region: Hong Kong
@@ -28,7 +28,7 @@ place:
   name: East Coast Boardwalk
   address: 'Island Eastern Corridor, Causeway Bay, Hong Kong Island, Hong Kong'
   rating: 4.5
-  userRatingsTotal: 156
+  userRatingsTotal: 169
   googleMapsUrl: >-
     https://maps.google.com/?cid=8947599204189607383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       North Point's streets, a short walk inland, have plenty of options.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

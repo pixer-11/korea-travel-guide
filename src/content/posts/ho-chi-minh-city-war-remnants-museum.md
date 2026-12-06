@@ -30,8 +30,8 @@ place:
   id: ChIJzwg3ojAvdTERqnQUK99K2Xw
   name: War Remnants Museum
   address: 'Phường 6, Quận 3, Hồ Chí Minh 700000, Vietnam'
-  rating: 4.5
-  userRatingsTotal: 41408
+  rating: 4.6
+  userRatingsTotal: 42632
   googleMapsUrl: >-
     https://maps.google.com/?cid=8996304053010199722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,12 +98,12 @@ faq:
       historical walking loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go
 
-The War Remnants Museum is one of Ho Chi Minh City's most visited and most talked-about sites, with over 40,000 reviews and a 4.5 rating reflecting how consistently it affects visitors. It documents the Vietnam War (and earlier French Indochina conflict) primarily through photojournalism, captured military equipment, and reconstructed exhibits like the "tiger cages" used to hold political prisoners. The museum presents a Vietnamese and often anti-war-photographer perspective rather than a neutral, both-sides account, worth knowing going in, since it shapes the framing of every gallery.
+The War Remnants Museum is one of Ho Chi Minh City's most visited and most talked-about sites, with over 40,000 reviews and a 4.6 rating reflecting how consistently it affects visitors. It documents the Vietnam War (and earlier French Indochina conflict) primarily through photojournalism, captured military equipment, and reconstructed exhibits like the "tiger cages" used to hold political prisoners. The museum presents a Vietnamese and often anti-war-photographer perspective rather than a neutral, both-sides account, worth knowing going in, since it shapes the framing of every gallery.
 
 Even visitors who find the messaging one-sided generally describe the photography exhibits, especially the Requiem collection of war correspondents' final images, as some of the most powerful in Southeast Asia.
 

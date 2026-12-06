@@ -2,7 +2,7 @@
 title: 'Saigon Skydeck: Ho Chi Minh City Travel Guide (4.4★)'
 description: >-
   Saigon Skydeck sits on the 49th floor of the Bitexco Financial Tower at 36 Hồ
-  Tùng Mậu, open daily 9:30am–9:30pm. 4.4★ (12,739 reviews) — what visitors say,
+  Tùng Mậu, open daily 9:30am–9:30pm. 4.4★ (12,769 reviews) — what visitors say,
   hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
@@ -29,7 +29,7 @@ place:
   name: Saigon Skydeck
   address: '36 Hồ Tùng Mậu, Sài Gòn, Hồ Chí Minh 700000, Vietnam'
   rating: 4.4
-  userRatingsTotal: 12739
+  userRatingsTotal: 12769
   googleMapsUrl: >-
     https://maps.google.com/?cid=9912077567163923324&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       taxi drop-off right at the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 The elevator ride alone tells you this building means business. You step into a mirrored car in the Bitexco lobby, ears popping as it rockets up 49 floors in under a minute, and the doors open onto a hushed, air-conditioned deck wrapped in glass.
 

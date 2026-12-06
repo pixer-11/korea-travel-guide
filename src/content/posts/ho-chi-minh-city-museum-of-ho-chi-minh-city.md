@@ -2,7 +2,7 @@
 title: 'Museum of Ho Chi Minh City: Travel Guide (4.2★)'
 description: >-
   The Museum of Ho Chi Minh City occupies a pale-yellow French colonial building
-  at 65 Lý Tự Trọng in District 1, open daily 8am–5pm. 4.2★ (3,171 reviews) —
+  at 65 Lý Tự Trọng in District 1, open daily 8am–5pm. 4.2★ (3,374 reviews) —
   what visitors say, hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
@@ -24,7 +24,7 @@ place:
   name: Museum of Ho Chi Minh City
   address: '65 Lý Tự Trọng, Sài Gòn, Hồ Chí Minh, Vietnam'
   rating: 4.2
-  userRatingsTotal: 3171
+  userRatingsTotal: 3374
   googleMapsUrl: >-
     https://maps.google.com/?cid=3299832101564296819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -86,7 +86,7 @@ faq:
       Cathedral for a half-day loop through the colonial core of District 1.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 You spot the building before you spot the sign: a mustard-yellow colonial pile with a squat clock tower, wide verandas, and shutters painted the same green as the tamarind trees lining Lý Tự Trọng street. This was once the Gia Long Palace, home to French governors and later South Vietnamese officials. Now it's a municipal museum tracing Ho Chi Minh City's path from colonial outpost to reunified Vietnam.

@@ -20,7 +20,7 @@ place:
   name: Hoi An Night Market
   address: '3 Nguyễn Hoàng, An Hội, Hội An, Đà Nẵng, Vietnam'
   rating: 4.4
-  userRatingsTotal: 50197
+  userRatingsTotal: 50392
   googleMapsUrl: >-
     https://maps.google.com/?cid=739909871252957407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +70,7 @@ faq:
       stalls; for Hoi An's signature cao lầu noodles, check sit-down shops just
       off the main market street.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

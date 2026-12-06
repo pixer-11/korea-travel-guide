@@ -2,7 +2,7 @@
 title: 'Quan Cong Temple: Hoi An Travel Guide (4.4★)'
 description: >-
   Quan Cong Temple is a small 17th-century Chinese temple on Trần Phú Street in
-  Hoi An's Old Town, dedicated to the revered general Quan Cong. 4.4★ (211
+  Hoi An's Old Town, dedicated to the revered general Quan Cong. 4.4★ (217
   reviews) — what visitors say, hours, and tips.
 country: Vietnam
 region: Hoi An
@@ -28,7 +28,7 @@ place:
   name: Quan Cong Temple
   address: '24 Trần Phú, Old Town, Hội An, Đà Nẵng, Vietnam'
   rating: 4.4
-  userRatingsTotal: 211
+  userRatingsTotal: 217
   googleMapsUrl: >-
     https://maps.google.com/?cid=17436593586558471722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       Central Market is a short walk further along Trần Phú Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

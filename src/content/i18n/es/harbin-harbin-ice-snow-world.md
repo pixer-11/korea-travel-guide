@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: harbin-harbin-ice-snow-world
-srcHash: '63bc0fbeb492'
+srcHash: '7c100b23c7e9'
 title: 'Harbin Ice and Snow World: Guía de viaje (4,7★)'
-description: 'Harbin Ice and Snow World es un enorme parque de temporada invernal con edificios de hielo iluminados y toboganes junto al río Songhua, que suele funcionar aproximadamente desde finales de diciembre hasta febrero. 4,7★ (179 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Harbin Ice and Snow World es un enorme parque de temporada invernal con edificios de hielo iluminados y toboganes junto al río Songhua, que suele funcionar aproximadamente desde finales de diciembre hasta febrero. 4,7★ (183 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Harbin Ice and Snow World es un enorme parque de temporada invernal con edificios de hielo iluminados y toboganes junto al río Songhua, que suele funcionar aproximadamente desde finales de diciembre hasta febrero. Ve después de que anochezca, idealmente en un día entre semana, cuando los LED de colores dentro de los bloques de hielo brillan más intensamente y las multitudes disminuyen. Calcula entre dos y tres horas y vístete para temperaturas muy por debajo de cero.
 faq:
   - q: ¿Cómo llego a Harbin Ice and Snow World desde el centro de Harbin?

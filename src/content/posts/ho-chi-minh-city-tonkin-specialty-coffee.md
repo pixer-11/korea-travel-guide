@@ -32,8 +32,8 @@ place:
   name: Tonkin Specialty Coffee
   address: '91 Lý Tự Trọng, Bến Thành, Hồ Chí Minh 700000, Vietnam'
   rating: 4.8
-  userRatingsTotal: 4668
-  priceLevel: 1
+  userRatingsTotal: 4875
+  priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=15124390137210096992&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       Saigon Notre-Dame Cathedral / Central Post Office are both within 10-15
       minutes on foot.
 aiGenerated: true
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

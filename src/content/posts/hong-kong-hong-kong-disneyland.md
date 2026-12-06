@@ -25,7 +25,7 @@ place:
   name: Hong Kong Disneyland
   address: 'Lantau Island, New Territories, Hong Kong'
   rating: 4.5
-  userRatingsTotal: 66131
+  userRatingsTotal: 67286
   googleMapsUrl: >-
     https://maps.google.com/?cid=3869629387062596613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       360, if you want to combine attractions.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 
 The moment you step off the train at Sunny Bay and transfer onto the Disneyland Resort Line, you already know you've left ordinary Hong Kong behind. The carriage windows are shaped like Mickey's ears, the handrails are gold-topped with the same silhouette, and the whole two-minute ride feels like a warm-up act before the curtain rises. When the train pulls into Disneyland Resort Station, the building itself, all copper domes and manicured topiary, sets the tone for what's ahead.

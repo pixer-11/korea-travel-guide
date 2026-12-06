@@ -1,9 +1,9 @@
 ---
-title: 'Hiroshima Peace Memorial Museum: Travel Guide (4.7★)'
+title: 'Hiroshima Peace Memorial Museum: Travel Guide (4.6★)'
 description: >-
   Set aside 90 minutes to two hours for the Hiroshima Peace Memorial Museum,
   located in Peace Memorial Park in Naka Ward, a short walk or streetcar ride
-  from downtown. 4.7★ (29,905 reviews) — what visitors say, hours, and tips.
+  from downtown. 4.6★ (31,627 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Hiroshima
 category: attraction
@@ -20,14 +20,14 @@ place:
   id: ChIJtyvayxKiWjURgIGSanFnMPE
   name: Hiroshima Peace Memorial Museum
   address: '1-2 Nakajimachō, Naka Ward, Hiroshima, 730-0811, Japan'
-  rating: 4.7
-  userRatingsTotal: 29905
+  rating: 4.6
+  userRatingsTotal: 31627
   googleMapsUrl: >-
     https://maps.google.com/?cid=17379504698839695744&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.3915027
   lng: 132.45315779999999
-  phone: '+81 82-241-4004'
+  phone: +81 82-241-4004
   openingHours:
     - 'Monday: 7:30 AM – 7:00 PM'
     - 'Tuesday: 7:30 AM – 7:00 PM'
@@ -76,7 +76,7 @@ faq:
       younger children are ready for the Main Building's artifact displays.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

@@ -28,7 +28,7 @@ place:
   name: Hai’s Restaurant
   address: '257 Lý Tự Trọng, Bến Thành, Hồ Chí Minh 700000, Vietnam'
   rating: 4.9
-  userRatingsTotal: 8420
+  userRatingsTotal: 10419
   googleMapsUrl: >-
     https://maps.google.com/?cid=8396396902027329302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,7 +101,7 @@ faq:
       making it easy to build a half-day itinerary around the meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why Hai's Restaurant Stands Out

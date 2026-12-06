@@ -1,55 +1,79 @@
 ---
-title: "Liang Yi Museum: Sheung Wan Travel Guide"
-description: "Liang Yi Museum, on Hollywood Road in Sheung Wan, is a private collection of antique Chinese furniture and rare European vanity cases open only Monday to Friday, 10am to 6pm, and closed all weekend."
-country: "Hong Kong"
-region: "Sheung Wan"
-category: "attraction"
-pubDate: "2026-09-03T10:39:16.151Z"
+title: 'Liang Yi Museum: Sheung Wan Travel Guide'
+description: >-
+  Liang Yi Museum, on Hollywood Road in Sheung Wan, is a private collection of
+  antique Chinese furniture and rare European vanity cases open only Monday to
+  Friday, 10am to 6pm, and closed all weekend.
+country: Hong Kong
+region: Sheung Wan
+category: attraction
+pubDate: '2026-09-03T10:39:16.151Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/LiangYi-Exterior.jpg/1920px-LiangYi-Exterior.jpg"
-  credit: "Photo: Liang Yi Museum / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:LiangYi-Exterior.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/LiangYi-Exterior.jpg/1920px-LiangYi-Exterior.jpg
+  credit: 'Photo: Liang Yi Museum / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:LiangYi-Exterior.jpg'
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery: []
 place:
-  id: "ChIJXUIbqX4ABDQR2zdA8I5K6ik"
-  name: "Liang Yi Museum"
-  address: "181, 199 Hollywood Rd, Sheung Wan, Hong Kong Island, Hong Kong"
+  id: ChIJXUIbqX4ABDQR2zdA8I5K6ik
+  name: Liang Yi Museum
+  address: '181, 199 Hollywood Rd, Sheung Wan, Hong Kong Island, Hong Kong'
   rating: 4.2
-  userRatingsTotal: 56
-  googleMapsUrl: "https://maps.google.com/?cid=3020308477881890779&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 57
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3020308477881890779&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.284763299999998
   lng: 114.14958999999999
-  phone: "+852 2806 8280"
+  phone: +852 2806 8280
   openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+    - 'Monday: 10:00 AM – 6:00 PM'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: Closed'
+    - 'Sunday: Closed'
 tags:
-  - "sheung wan"
-  - "museum"
-quickAnswer: "Liang Yi Museum, on Hollywood Road in Sheung Wan, is a private collection of antique Chinese furniture and rare European vanity cases open only Monday to Friday, 10am to 6pm, and closed all weekend. Because entry is by appointment and numbers are kept small, it's one of the few genuinely quiet museum visits left on Hong Kong Island. Book ahead by email or through the museum's website; there's no walk-in ticket booth."
+  - sheung wan
+  - museum
+quickAnswer: >-
+  Liang Yi Museum, on Hollywood Road in Sheung Wan, is a private collection of
+  antique Chinese furniture and rare European vanity cases open only Monday to
+  Friday, 10am to 6pm, and closed all weekend. Because entry is by appointment
+  and numbers are kept small, it's one of the few genuinely quiet museum visits
+  left on Hong Kong Island. Book ahead by email or through the museum's website;
+  there's no walk-in ticket booth.
 faq:
-  - q: "Do I need to book Liang Yi Museum in advance?"
-    a: "Yes. Entry is by appointment only through the museum's website or email; there is no walk-in ticket counter, so book before you arrive in Hong Kong if possible."
-  - q: "What days is Liang Yi Museum open?"
-    a: "Monday to Friday, 10am to 6pm. It is closed both Saturday and Sunday, so plan a weekday visit."
-  - q: "How do I get to Liang Yi Museum from the MTR?"
-    a: "Sheung Wan Station or Central Station are both about a 10 to 12 minute uphill walk to Hollywood Road, near the junction with Aberdeen Street."
-  - q: "How long should I plan for a visit?"
-    a: "Most guided visits run around 1 to 1.5 hours, covering both the Chinese furniture floors and the European vanity case collection upstairs."
-  - q: "Is Liang Yi Museum touristy or crowded?"
-    a: "No, it's an under-the-radar stop even in a well-visited neighbourhood, since tours are kept to small groups by appointment rather than open ticketing."
+  - q: Do I need to book Liang Yi Museum in advance?
+    a: >-
+      Yes. Entry is by appointment only through the museum's website or email;
+      there is no walk-in ticket counter, so book before you arrive in Hong Kong
+      if possible.
+  - q: What days is Liang Yi Museum open?
+    a: >-
+      Monday to Friday, 10am to 6pm. It is closed both Saturday and Sunday, so
+      plan a weekday visit.
+  - q: How do I get to Liang Yi Museum from the MTR?
+    a: >-
+      Sheung Wan Station or Central Station are both about a 10 to 12 minute
+      uphill walk to Hollywood Road, near the junction with Aberdeen Street.
+  - q: How long should I plan for a visit?
+    a: >-
+      Most guided visits run around 1 to 1.5 hours, covering both the Chinese
+      furniture floors and the European vanity case collection upstairs.
+  - q: Is Liang Yi Museum touristy or crowded?
+    a: >-
+      No, it's an under-the-radar stop even in a well-visited neighbourhood,
+      since tours are kept to small groups by appointment rather than open
+      ticketing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-06'
 ---
 Most visitors walking Hollywood Road are chasing antique shops and the smell of dried seafood drifting up from Des Voeux Road. Liang Yi Museum sits behind an unmarked, almost fortress-like facade at 181-199 Hollywood Rd, and unless you already know it's there, you'll walk straight past it.
 

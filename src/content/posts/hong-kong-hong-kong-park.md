@@ -2,7 +2,7 @@
 title: 'Hong Kong Park: Travel Guide (4.5★)'
 description: >-
   Hong Kong Park is a free, always-open green pocket in Central, best known for
-  its aviary, waterfall walk, and the Edward Youde conservatory. 4.5★ (2,331
+  its aviary, waterfall walk, and the Edward Youde conservatory. 4.5★ (2,408
   reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
@@ -20,7 +20,7 @@ place:
   name: Hong Kong Park
   address: '19號 Cotton Tree Dr, Central, Hong Kong Island, Hong Kong'
   rating: 4.5
-  userRatingsTotal: 2331
+  userRatingsTotal: 2408
   googleMapsUrl: >-
     https://maps.google.com/?cid=639489834470487389&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       Victoria Peak.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

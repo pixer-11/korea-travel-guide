@@ -4,7 +4,7 @@ description: >-
   The Vietnam Military History Museum sits on the new Km6+500 site out toward
   Xuân Phương, west of the Old Quarter, and is open Tuesday, Wednesday,
   Thursday, Saturday and Sunday from 8am to 4:30pm — closed Monday and Friday.
-  4.5★ (12,712 reviews) — what visitors say, hours, and tips.
+  4.5★ (13,268 reviews) — what visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: attraction
@@ -25,7 +25,7 @@ place:
   name: Vietnam Military History Museum
   address: 'Km6+500, CT03, Xuân Phương, Hà Nội, Vietnam'
   rating: 4.5
-  userRatingsTotal: 12712
+  userRatingsTotal: 13268
   googleMapsUrl: >-
     https://maps.google.com/?cid=12006859623440621745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       from ancient dynasties to the American War.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

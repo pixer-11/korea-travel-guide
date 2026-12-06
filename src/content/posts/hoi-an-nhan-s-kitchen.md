@@ -20,7 +20,7 @@ place:
   name: Nhan's kitchen
   address: '167 Trần Nhân Tông, Hội An Đông, Đà Nẵng, Vietnam'
   rating: 4.9
-  userRatingsTotal: 5796
+  userRatingsTotal: 6052
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=3874352643480556924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -96,7 +96,7 @@ faq:
       — just be prepared for a short queue at peak meal times given its strong
       reputation.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

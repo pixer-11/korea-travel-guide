@@ -1,25 +1,32 @@
 ---
 title: 'Jile Temple: Harbin Travel Guide'
-description: Jile Temple (极乐寺) sits on Dong Da Zhi Jie in Nangang District, a working Buddhist monastery rather than a tourist set piece — expect incense smoke, chanting, and far fewer visitors than Harbin's big-name sights.
+description: >-
+  Jile Temple (极乐寺) sits on Dong Da Zhi Jie in Nangang District, a working
+  Buddhist monastery rather than a tourist set piece — expect incense smoke,
+  chanting, and far fewer visitors than Harbin's big-name sights.
 country: China
 region: Harbin
 category: attraction
 pubDate: '2026-08-14T08:53:39.101Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jile_Temple_6.jpg/3840px-Jile_Temple_6.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Jile_Temple_6.jpg/3840px-Jile_Temple_6.jpg
   credit: 'Photo: EditQ / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Jile_Temple_6.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Jile_Temple_6.jpg'
   focus:
     x: 50
     'y': 45
 place:
   id: ChIJVU-_Gf5_RF4Rxwvfygjn450
   name: Jile Temple
-  address: 9 Dong Da Zhi Jie, Nan Gang Qu, Ha Er Bin Shi, Hei Long Jiang Sheng, China, 150009
+  address: >-
+    9 Dong Da Zhi Jie, Nan Gang Qu, Ha Er Bin Shi, Hei Long Jiang Sheng, China,
+    150009
   rating: 4.6
-  userRatingsTotal: 57
-  googleMapsUrl: https://maps.google.com/?cid=11377191108617374663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 56
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11377191108617374663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.776453
   lng: 126.664462
@@ -27,19 +34,39 @@ place:
 tags:
   - harbin
   - historic site
-quickAnswer: Jile Temple (极乐寺) sits on Dong Da Zhi Jie in Nangang District, a working Buddhist monastery rather than a tourist set piece — expect incense smoke, chanting, and far fewer visitors than Harbin's big-name sights. Plan on 45–90 minutes, go on a weekday morning for the calmest, most contemplative visit, and pair it with a walk down Dong Da Zhi Jie or a stop at nearby Songbei-side attractions. Dress modestly and bring small bills for incense donations.
+quickAnswer: >-
+  Jile Temple (极乐寺) sits on Dong Da Zhi Jie in Nangang District, a working
+  Buddhist monastery rather than a tourist set piece — expect incense smoke,
+  chanting, and far fewer visitors than Harbin's big-name sights. Plan on 45–90
+  minutes, go on a weekday morning for the calmest, most contemplative visit,
+  and pair it with a walk down Dong Da Zhi Jie or a stop at nearby Songbei-side
+  attractions. Dress modestly and bring small bills for incense donations.
 faq:
   - q: How do I get to Jile Temple in Harbin?
-    a: It's at 9 Dong Da Zhi Jie in Nangang District, easily reached by taxi or ride-hailing app from Harbin Railway Station or downtown. If you're already in Nangang, it's walkable.
+    a: >-
+      It's at 9 Dong Da Zhi Jie in Nangang District, easily reached by taxi or
+      ride-hailing app from Harbin Railway Station or downtown. If you're
+      already in Nangang, it's walkable.
   - q: Is there an entrance fee?
-    a: Many active Buddhist temples in China charge a small nominal fee or none at all, but this can change — confirm current pricing and hours locally before visiting.
+    a: >-
+      Many active Buddhist temples in China charge a small nominal fee or none
+      at all, but this can change — confirm current pricing and hours locally
+      before visiting.
   - q: When is the quietest time to visit?
-    a: Weekday mornings offer the calmest experience, with monks performing rituals and few other visitors around. It's an under-the-radar site, so even midday rarely feels crowded.
+    a: >-
+      Weekday mornings offer the calmest experience, with monks performing
+      rituals and few other visitors around. It's an under-the-radar site, so
+      even midday rarely feels crowded.
   - q: How much time should I plan for the visit?
-    a: Most visitors spend 45 minutes to 90 minutes, enough to walk the courtyards, see the main hall and pagoda, and sit quietly for a while.
+    a: >-
+      Most visitors spend 45 minutes to 90 minutes, enough to walk the
+      courtyards, see the main hall and pagoda, and sit quietly for a while.
   - q: What should I wear or bring?
-    a: Dress modestly with shoulders and knees covered, and bring small bills if you'd like to light incense or leave a small donation.
+    a: >-
+      Dress modestly with shoulders and knees covered, and bring small bills if
+      you'd like to light incense or leave a small donation.
 aiGenerated: true
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

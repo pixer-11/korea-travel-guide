@@ -3,7 +3,7 @@ title: 'Hong Kong Museum of Art: Travel Guide (4.5★)'
 description: >-
   The Hong Kong Museum of Art sits right on the Tsim Sha Tsui waterfront, a few
   minutes' walk from Star Ferry pier, with harbour views as good as the Chinese
-  paintings and antiquities inside. 4.5★ (4,720 reviews) — what visitors say,
+  paintings and antiquities inside. 4.5★ (4,907 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Hong Kong
@@ -23,7 +23,7 @@ place:
     G/F, Hong Kong Museum Of Art, 10號 Salisbury Rd, Tsim Sha Tsui, Kowloon, Hong
     Kong
   rating: 4.5
-  userRatingsTotal: 4720
+  userRatingsTotal: 4907
   googleMapsUrl: >-
     https://maps.google.com/?cid=15448981288587933820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       promenade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 
 ## Why go

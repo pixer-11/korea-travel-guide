@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: east-coast-sri-srinivasa-perumal-temple
-srcHash: '179637579f83'
+srcHash: 'b9f38401342a'
 title: 'Templo Sri Srinivasa Perumal: guía de viaje de Little India (4,8★)'
-description: 'El templo Sri Srinivasa Perumal se encuentra en Serangoon Road, en Little India, y es uno de los templos hindúes más visitados de Singapur gracias a su imponente rajagopuram de colores vivos. 4,8★ (5.576 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'El templo Sri Srinivasa Perumal se encuentra en Serangoon Road, en Little India, y es uno de los templos hindúes más visitados de Singapur gracias a su imponente rajagopuram de colores vivos. 4,8★ (5.719 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Srinivasa Perumal se encuentra en Serangoon Road, en Little India, y es uno de los templos hindúes más visitados de Singapur gracias a su imponente rajagopuram de colores vivos. Conviene ir entre las 6:00 y las 12:00 o entre las 18:00 y las 21:00, que es cuando abre, y hay que contar con más afluencia los fines de semana, de 8:00 a 21:00. Reserve entre 30 y 45 minutos, más si coincide con la procesión anual de Thaipusam, que arranca aquí.
 faq:
   - q: ¿Dónde está exactamente el templo Sri Srinivasa Perumal?

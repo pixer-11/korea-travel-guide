@@ -3,7 +3,7 @@ title: 'Hong Kong Museum of History: Travel Guide (4.3★)'
 description: >-
   The Hong Kong Museum of History in Tsim Sha Tsui is the city's best
   introduction to how a fishing village became a global metropolis, anchored by
-  "The Hong Kong Story" walk-through exhibit. 4.3★ (9,133 reviews) — what
+  "The Hong Kong Story" walk-through exhibit. 4.3★ (9,307 reviews) — what
   visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
@@ -20,7 +20,7 @@ place:
   name: Hong Kong Museum of History
   address: '100 Chatham Rd S, Tsim Sha Tsui, Kowloon, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 9133
+  userRatingsTotal: 9307
   googleMapsUrl: >-
     https://maps.google.com/?cid=9387465653202413858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       the Star Ferry pier are both within a 15-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

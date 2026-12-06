@@ -26,7 +26,7 @@ place:
   name: Mê Hội An Rooftop Coffee & Kitchen
   address: '166 Trần Phú, Old Town, Hội An, Đà Nẵng 560000, Vietnam'
   rating: 4.9
-  userRatingsTotal: 2672
+  userRatingsTotal: 3170
   googleMapsUrl: >-
     https://maps.google.com/?cid=14326689060177770475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -54,7 +54,7 @@ place:
       - 18
       - 19
     venueId: ven_5973306675385465645f3652456a515045624f72485f624a496843
-  priceLevel: 1
+  priceLevel: 2
   phone: +84 374 099 375
   openingHours:
     - 'Monday: 8:00 AM – 10:30 PM'
@@ -100,7 +100,7 @@ faq:
       houses and monuments require the separate Hoi An Ancient Town entrance
       ticket.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

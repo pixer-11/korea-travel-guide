@@ -3,7 +3,7 @@ title: 'Thong Nhat Park: Hanoi Travel Guide (4.3★)'
 description: >-
   Thong Nhat Park (also called Lenin Park) is Hanoi's biggest green space, built
   around Bay Mau Lake with shaded paths, paddle boats, and fitness areas. 4.3★
-  (16,244 reviews) — what visitors say, hours, and tips.
+  (16,435 reviews) — what visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: attraction
@@ -27,9 +27,9 @@ gallery:
 place:
   id: ChIJfyTf5o6rNTER6dKWJmY9GOY
   name: Thong Nhat Park
-  address: '354A Đ. Lê Duẩn, Văn Miếu - Quốc Tử Giám, Hà Nội, Vietnam'
+  address: 'Hai Ba Trung, Ha Noi, Vietnam'
   rating: 4.3
-  userRatingsTotal: 16244
+  userRatingsTotal: 16435
   googleMapsUrl: >-
     https://maps.google.com/?cid=16580069537107858153&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       pairs well with a morning at the park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-03'
+updatedDate: '2026-12-06'
 ---
 ## Why go
 

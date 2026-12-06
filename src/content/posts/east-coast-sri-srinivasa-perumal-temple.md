@@ -1,44 +1,52 @@
 ---
-title: "Sri Srinivasa Perumal Temple: Little India Travel Guide (4.8★)"
-description: "Sri Srinivasa Perumal Temple sits on Serangoon Road in Little India, and it's one of Singapore's most visited Hindu temples thanks to its towering, brightly painted rajagopuram. 4.8★ (5,576 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Little India"
-category: "attraction"
-pubDate: "2026-09-04T10:46:09.097Z"
+title: 'Sri Srinivasa Perumal Temple: Little India Travel Guide (4.8★)'
+description: >-
+  Sri Srinivasa Perumal Temple sits on Serangoon Road in Little India, and it's
+  one of Singapore's most visited Hindu temples thanks to its towering, brightly
+  painted rajagopuram. 4.8★ (5,719 reviews) — what visitors say, hours, and
+  tips.
+country: Singapore
+region: Little India
+category: attraction
+pubDate: '2026-09-04T10:46:09.097Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Little_India_SG_-_Sri_Nivasa_Perumal_Temple_Singapore_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2_%282025%29_-_img_20.jpg/1920px-Little_India_SG_-_Sri_Nivasa_Perumal_Temple_Singapore_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2_%282025%29_-_img_20.jpg"
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Little_India_SG_-_Sri_Nivasa_Perumal_Temple_Singapore_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2_(2025)_-_img_20.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Little_India_SG_-_Sri_Nivasa_Perumal_Temple_Singapore_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2_%282025%29_-_img_20.jpg/1920px-Little_India_SG_-_Sri_Nivasa_Perumal_Temple_Singapore_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2_%282025%29_-_img_20.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Little_India_SG_-_Sri_Nivasa_Perumal_Temple_Singapore_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%E0%AE%A8%E0%AE%BF%E0%AE%B5%E0%AE%BE%E0%AE%9A%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%86%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AE%BE%E0%AE%B3%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B5%E0%AE%BF%E0%AE%B2_(2025)_-_img_20.jpg
   focus:
     x: 53
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/7510844_qxTVtI2IRpLmlO1O_fIUGADe2OZqLZUdPahAM84asXw.jpg"
-    credit: "Photo: Foursquare user content (Sri Srinivasa Perumal Temple)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b05880ff964a520fdae22e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/7510844_qxTVtI2IRpLmlO1O_fIUGADe2OZqLZUdPahAM84asXw.jpg
+    credit: 'Photo: Foursquare user content (Sri Srinivasa Perumal Temple)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b05880ff964a520fdae22e3'
 place:
-  id: "ChIJS4JLYM8Z2jERUetgLiSW_Q8"
-  name: "Sri Srinivasa Perumal Temple"
-  address: "397 Serangoon Rd, Singapore 218123"
+  id: ChIJS4JLYM8Z2jERUetgLiSW_Q8
+  name: Sri Srinivasa Perumal Temple
+  address: '397 Serangoon Rd, Singapore 218123'
   rating: 4.8
-  userRatingsTotal: 5576
-  googleMapsUrl: "https://maps.google.com/?cid=1152242161817807697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 5719
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1152242161817807697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3132705999999998
   lng: 103.8560729
-  phone: "+65 6298 5771"
+  phone: +65 6298 5771
   openingHours:
-    - "Monday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
-    - "Tuesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
-    - "Wednesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
-    - "Thursday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
-    - "Friday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
-    - "Saturday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
-    - "Sunday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM"
+    - 'Monday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Tuesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Wednesday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Thursday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Friday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Saturday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
+    - 'Sunday: 6:00 AM – 12:00 PM, 6:00 – 9:00 PM'
   busyness:
-    updated: 2026-09-04
+    updated: 2026-09-04T00:00:00.000Z
     weekendBusy:
       - 8
       - 9
@@ -47,24 +55,40 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_38515f5753694c6774655552456a325a384d594c4a34534a496843"
+    venueId: ven_38515f5753694c6774655552456a325a384d594c4a34534a496843
 tags:
-  - "little india"
-  - "historic site"
-quickAnswer: "Sri Srinivasa Perumal Temple sits on Serangoon Road in Little India, and it's one of Singapore's most visited Hindu temples thanks to its towering, brightly painted rajagopuram. Come between 6am and 12pm or 6pm and 9pm, when it's open, and expect it busiest on weekends from 8am to 9pm. Set aside 30-45 minutes, more during the annual Thaipusam procession that starts here."
+  - little india
+  - historic site
+quickAnswer: >-
+  Sri Srinivasa Perumal Temple sits on Serangoon Road in Little India, and it's
+  one of Singapore's most visited Hindu temples thanks to its towering, brightly
+  painted rajagopuram. Come between 6am and 12pm or 6pm and 9pm, when it's open,
+  and expect it busiest on weekends from 8am to 9pm. Set aside 30-45 minutes,
+  more during the annual Thaipusam procession that starts here.
 faq:
-  - q: "Where exactly is Sri Srinivasa Perumal Temple?"
-    a: "It's at 397 Serangoon Rd, Singapore, in the Little India district, a short walk from Little India MRT station."
-  - q: "What are the opening hours?"
-    a: "Daily from 6am to 12pm and again from 6pm to 9pm. It's closed to visitors in the afternoon gap between 12pm and 6pm."
-  - q: "When is it least crowded?"
-    a: "Weekends are busy from 8am to 9pm, so an early weekday morning right after the 6am opening is your best bet for a quieter visit."
-  - q: "How long should I spend there?"
-    a: "Most visitors spend 30 to 45 minutes; allow longer if you want to study the gopuram carvings or if you visit during Thaipusam."
-  - q: "Is there an entrance fee?"
-    a: "No, entry is free, though donation boxes are available near the main shrine for those who wish to contribute."
+  - q: Where exactly is Sri Srinivasa Perumal Temple?
+    a: >-
+      It's at 397 Serangoon Rd, Singapore, in the Little India district, a short
+      walk from Little India MRT station.
+  - q: What are the opening hours?
+    a: >-
+      Daily from 6am to 12pm and again from 6pm to 9pm. It's closed to visitors
+      in the afternoon gap between 12pm and 6pm.
+  - q: When is it least crowded?
+    a: >-
+      Weekends are busy from 8am to 9pm, so an early weekday morning right after
+      the 6am opening is your best bet for a quieter visit.
+  - q: How long should I spend there?
+    a: >-
+      Most visitors spend 30 to 45 minutes; allow longer if you want to study
+      the gopuram carvings or if you visit during Thaipusam.
+  - q: Is there an entrance fee?
+    a: >-
+      No, entry is free, though donation boxes are available near the main
+      shrine for those who wish to contribute.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-06'
 ---
 
 Walk up Serangoon Road from Little India MRT and the temple announces itself long before the entrance: a five-tiered gopuram crowded with painted deities, stacked in tiers of blue, gold and red against the low shophouse skyline around it. Founded in 1855, it's dedicated to Vishnu in his form as Perumal, and it remains one of the oldest and most active Hindu temples in Singapore.
