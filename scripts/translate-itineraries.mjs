@@ -33,6 +33,7 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
+import { hasReplacementChar } from './lib/replacement-char.mjs';
 
 const DEFAULT_SOURCE_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
 const DEFAULT_OUT_DIR = fileURLToPath(new URL('../src/content/itineraries-i18n/', import.meta.url));
@@ -101,6 +102,11 @@ export function validateTranslationOutput(out, srcDays, stopSlugs, srcFaqCount) 
   // following key is lost entirely.
   const spill = findToolSpill(out);
   if (spill.length) throw new Error(`tool-call spill in ${spill.join(', ')}`);
+  // A broken letter (U+FFFD). translate-posts has refused one since 10-05; this
+  // writer never did, and zh/macau-5-days shipped 「大多数游客�ure少涉足」 on
+  // 2026-12-04 (found by the src/ U+FFFD test, evening sweep 12-06). The English
+  // source is clean, so any U+FFFD in the reply is the model's to redo.
+  if (hasReplacementChar(JSON.stringify(out))) throw new Error('broken letter (U+FFFD) in the reply');
   if (typeof out.title !== 'string' || !out.title) throw new Error('model output missing title');
   if (typeof out.description !== 'string' || !out.description) throw new Error('model output missing description');
   if (!Array.isArray(out.days) || out.days.length !== srcDays.length) {

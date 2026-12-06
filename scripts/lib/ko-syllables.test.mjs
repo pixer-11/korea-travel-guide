@@ -49,6 +49,11 @@ test('allows 쿠르슌루 (Kurşunlu) but not a stray 슌 (2026-11-16)', () => {
   assert.deepEqual(koBrokenSyllables('슌서대로'), ['슌 — 슌서대로']);
 });
 
+test('allows 알마슌 (Al-Mashun, Medan) but a stray 슌 still flags (2026-12-06)', () => {
+  assert.deepEqual(koBrokenSyllables('**알마슌 대모스크(Masjid Raya Al-Mashun)**'), []);
+  assert.deepEqual(koBrokenSyllables('마슌'), ['슌 — 마슌']);
+});
+
 test('됭 is allowed only inside 베르됭 — 됭장 is still a typo (Codex, 10-03)', () => {
   assert.deepEqual(koBrokenSyllables('됭장찌개'), ['됭 — 됭장찌개']);
 });

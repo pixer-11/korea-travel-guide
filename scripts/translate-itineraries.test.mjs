@@ -95,6 +95,17 @@ test('validateTranslationOutput: throws when whys is missing a source stop slug'
   assert.throws(() => validateTranslationOutput(out, srcDays, stopSlugs), /missing why for stop slug "b"/);
 });
 
+test('validateTranslationOutput: refuses a broken letter (U+FFFD) in any field (2026-12-06)', () => {
+  const out = {
+    title: 't', description: 'd', quickAnswer: 'q', faq: [],
+    days: [{ label: 'L', intro: 'I' }],
+    whys: { a: '大多数游客�ure少涉足', b: 'why b' },
+  };
+  assert.throws(() => validateTranslationOutput(out, srcDays, stopSlugs), /U\+FFFD/);
+  out.whys.a = '大多数游客很少涉足';
+  assert.doesNotThrow(() => validateTranslationOutput(out, srcDays, stopSlugs));
+});
+
 test('validateTranslationOutput: throws when whys has a blank string for a slug', () => {
   const out = {
     title: 't', description: 'd', quickAnswer: 'q', faq: [],

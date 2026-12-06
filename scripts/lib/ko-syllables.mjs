@@ -49,7 +49,10 @@ export const KO_EXTENDED_OK = new Set([...'웻똠쩻뻄뻭녓얙뻉뜽냣셱췩�
 // is 슌). The fixer would delete nevsehir-ettu-european-u13-championships for
 // it and the retranslation would write it again (2026-11-16). A word, not the
 // syllable: 슌 is one jamo off 순 and 숀.
-export const KO_WORDS_OK = ['베르됭', '푈클링겐', '쿠르슌루'];
+// 알마슌 (Al-Mashun — Masjid Raya Al-Mashun, the Great Mosque of Medan). The
+// fixer would delete medan-rahmat-international-wildlife-museum-gallery for it
+// and the retranslation would write it again (2026-12-06). Same 슌 as above.
+export const KO_WORDS_OK = ['베르됭', '푈클링겐', '쿠르슌루', '알마슌'];
 const okWords = new RegExp(KO_WORDS_OK.join('|'), 'g');
 
 // Every broken syllable in `text`, each with a little context so a human can see
