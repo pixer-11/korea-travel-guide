@@ -13,6 +13,14 @@ eventVenue: Balneario de Santa María del Mar
 eventOrganizer:
   name: Sports Perú Entertainment
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/05/Santa_Mar%C3%ADa_del_Mar_2.JPG'
+  credit: 'Photo: Manuel González Olaechea y Franco / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Mar_2.JPG'
+  focus:
+    x: 35
+    y: 40
 gallery: []
 tags:
   - santa maría del mar

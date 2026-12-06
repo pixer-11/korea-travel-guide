@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Jais Festival Ground
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Mountain_view%2C_Jebel_Jais_Ras_al_Khaimah%2C_UAE.jpg/3840px-Mountain_view%2C_Jebel_Jais_Ras_al_Khaimah%2C_UAE.jpg'
+  credit: 'Photo: Tashmetova808 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Mountain_view,_Jebel_Jais_Ras_al_Khaimah,_UAE.jpg'
+  focus:
+    x: 35
+    y: 40
 gallery: []
 tags:
   - ras al khaimah

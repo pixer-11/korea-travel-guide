@@ -19,7 +19,6 @@ eventPerformer:
   name: F4 (Jerry Yan, Vanness Wu, Vic Chou) with Ashin
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - macau
   - event
@@ -37,6 +36,14 @@ faq:
     a: Most stay inside the Galaxy Macau complex, which includes Galaxy Hotel, Banyan Tree, Hotel Okura, JW Marriott and The Ritz-Carlton, or at other resorts on Cotai within walking distance.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Galaxy_Macau_01.JPG
+  credit: 'Photo: Abasaa / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Galaxy_Macau_01.JPG
+  focus:
+    x: 75
+    'y': 40
 ---
 
 ## Three closing nights in Cotai

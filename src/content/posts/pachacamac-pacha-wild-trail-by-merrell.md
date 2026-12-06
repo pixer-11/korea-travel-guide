@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Santuario de Amancay, Valle de Pachacámac
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Iglesia_Matriz_de_Pachac%C3%A1mac.jpg/1280px-Iglesia_Matriz_de_Pachac%C3%A1mac.jpg'
+  credit: 'Photo: Luciana (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Iglesia Matriz de Pachacámac.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - pachacámac

@@ -14,7 +14,6 @@ eventPerformer:
   name: Westlife
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - singapore
   - event
@@ -32,6 +31,16 @@ faq:
     a: The setlist isn't public. As an anniversary tour, it's widely expected to cover the band's career, including ballads like "Flying Without Wings" and "My Love".
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a8/Westlifegroupspore06.JPG
+  credit: 'Photo: Wikimedia Commons contributor / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Westlifegroupspore06.JPG
+  focus:
+    x: 60
+    'y': 43
+    top: 40
+    bottom: 46
 ---
 
 ## Two nights of key changes in Kallang

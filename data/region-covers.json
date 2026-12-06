@@ -478,5 +478,20 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Skyline_M%C3%A9rida_Yucatan.jpg/1280px-Skyline_M%C3%A9rida_Yucatan.jpg",
     "credit": "Photo: J. Magno (CC BY-SA 2.0)",
     "source": "File:Skyline Mérida Yucatan.jpg"
+  },
+  "Cajamarca": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Lake_Yaguarcocha_in_Cajamarca%2C_Peru_-_06.jpg/1280px-Lake_Yaguarcocha_in_Cajamarca%2C_Peru_-_06.jpg",
+    "credit": "Photo: Satdeep Gill (CC BY 4.0)",
+    "source": "File:Lake Yaguarcocha in Cajamarca, Peru - 06.jpg"
+  },
+  "Nakhon Sawan": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Nong_Pling%2C_Mueang_Nakhon_Sawan_District%2C_Nakhon_Sawan_60000%2C_Thailand_-_panoramio_%288%29.jpg/1280px-Nong_Pling%2C_Mueang_Nakhon_Sawan_District%2C_Nakhon_Sawan_60000%2C_Thailand_-_panoramio_%288%29.jpg",
+    "credit": "Photo: katsunori.n (CC BY 3.0)",
+    "source": "File:Nong Pling, Mueang Nakhon Sawan District, Nakhon Sawan 60000, Thailand - panoramio (8).jpg"
+  },
+  "Pachacámac": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Iglesia_Matriz_de_Pachac%C3%A1mac.jpg/1280px-Iglesia_Matriz_de_Pachac%C3%A1mac.jpg",
+    "credit": "Photo: Luciana (CC BY-SA 4.0)",
+    "source": "File:Iglesia Matriz de Pachacámac.jpg"
   }
 }

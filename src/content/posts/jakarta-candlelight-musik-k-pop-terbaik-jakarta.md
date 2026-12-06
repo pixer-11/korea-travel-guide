@@ -14,7 +14,6 @@ eventOrganizer:
   name: Candlelight Concerts
   url: https://candlelightexperience.com/
 eventFactsAsked: true
-gallery: []
 tags:
   - jakarta
   - event
@@ -32,6 +31,16 @@ faq:
     a: No. It's a tribute concert where a small acoustic ensemble, often a string quartet, plays instrumental arrangements of K-pop songs.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1P5A0332.jpg/3840px-1P5A0332.jpg
+  credit: 'Photo: 2018McC / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:1P5A0332.jpg
+  focus:
+    x: 44
+    'y': 29
+    top: 15
+    bottom: 42
 ---
 
 ## A pop concert played by candlelight

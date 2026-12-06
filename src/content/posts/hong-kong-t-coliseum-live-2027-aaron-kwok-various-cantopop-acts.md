@@ -11,7 +11,6 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Hong Kong Coliseum
 eventFactsAsked: true
-gallery: []
 tags:
   - hong kong
   - event
@@ -29,6 +28,14 @@ faq:
     a: The stage sits in the centre with seats on all four sides, rising in steep tiers. Distance from the stage matters more than which side you are on.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/5/54/Hong_Kong_Coliseum_2022_05_part1.jpg
+  credit: 'Photo: Qwer132477 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Hong_Kong_Coliseum_2022_05_part1.jpg
+  focus:
+    x: 50
+    'y': 40
 ---
 
 ## Not Aaron Kwok: this is Gareth.T's run

@@ -14,6 +14,14 @@ eventOrganizer:
   name: Guadalajara Municipal Sports Council
   url: https://www.maratonguadalajara.org
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Glorieta_Jard%C3%ADnes_del_Bosque%2C_Guadalajara%2C_Jalisco.jpg/3840px-Glorieta_Jard%C3%ADnes_del_Bosque%2C_Guadalajara%2C_Jalisco.jpg'
+  credit: 'Photo: ProtoplasmaKid / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Glorieta_Jard%C3%ADnes_del_Bosque,_Guadalajara,_Jalisco.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - guadalajara

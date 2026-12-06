@@ -17,14 +17,15 @@ eventOffers:
   url: https://www.zurichmaratonsevilla.es
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/e/e5/Salidaselmaratonciudaddesevilla2009.JPG
+  url: https://upload.wikimedia.org/wikipedia/commons/7/75/CorredoresdelaMarat%C3%B3nCiudaddeSevilla.JPG
   credit: 'Photo: Frobles / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Salidaselmaratonciudaddesevilla2009.JPG
+  source: https://commons.wikimedia.org/wiki/File:CorredoresdelaMarat%C3%B3nCiudaddeSevilla.JPG
   focus:
-    x: 50
-    'y': 55
-gallery: []
+    x: 52
+    'y': 24
+    top: 15
+    bottom: 32
 tags:
   - seville
   - event
@@ -41,8 +42,6 @@ faq:
   - q: Is the Seville Marathon a good race for a personal best?
     a: Yes. It is known as one of the flattest big-city marathons in Europe, and February mornings in Seville are usually cool and dry. That combination is why runners chasing fast times fill the field so early.
 aiGenerated: true
-draft: true
-heldReason: wrong-venue-photo
 ---
 
 ## Paseo de las Delicias at 8:30am

@@ -14,6 +14,14 @@ eventOrganizer:
   name: Riot Games
   url: https://valorantesports.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Hangzhou_Skyline_against_the_West_Lake.png/3840px-Hangzhou_Skyline_against_the_West_Lake.png'
+  credit: 'Photo: Y Chen / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hangzhou_Skyline_against_the_West_Lake.png'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - hangzhou

@@ -16,7 +16,6 @@ eventOrganizer:
 eventOffers:
   url: https://genjiten.jp/
 eventFactsAsked: true
-gallery: []
 tags:
   - tokyo
   - event
@@ -34,6 +33,14 @@ faq:
     a: Photography is usually not permitted in special exhibitions in Japan, especially for National Treasure works on paper. Signs at the gallery entrance state the rule for this show.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg/3840px-%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg
+  credit: 'Photo: Roy Zuo / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:(20260604_134849390)_Staatsbibliothek_zu_Berlin,_Unter_den_Linden.jpg
+  focus:
+    x: 40
+    'y': 45
 ---
 
 ## A thousand-year-old novel, unrolled in Ueno

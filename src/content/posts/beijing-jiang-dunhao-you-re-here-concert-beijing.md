@@ -14,6 +14,14 @@ eventPerformer:
   name: Jiang Dunhao
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg/3840px-Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg'
+  credit: 'Photo: N509FZ / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - beijing

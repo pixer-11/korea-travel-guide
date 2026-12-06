@@ -4114,7 +4114,19 @@
   "toronto-simple-plan-bigger-than-you-think-canada-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/My_Tam_joins_Simple_Plan_on_stage_at_MTV_EXIT_concert_in_Hanoi_against_human_trafficking_%287280165088%29.jpg/3840px-My_Tam_joins_Simple_Plan_on_stage_at_MTV_EXIT_concert_in_Hanoi_against_human_trafficking_%287280165088%29.jpg": 3840,
   "vancouver-scpc-chilly-chase-5k-10k-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Skyline_with_seawall_-_Vancouver%2C_Canada_-_DSC09329.JPG/3840px-Skyline_with_seawall_-_Vancouver%2C_Canada_-_DSC09329.JPG": 3840,
   "taipei-yoasobi-taipei-super-planet-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/61/Ikura_at_YOASOBI_London.jpg": 3024,
-  "venice-venice-new-year-s-concert-teatro-la-fenice\u0001https://upload.wikimedia.org/wikipedia/commons/5/58/Venezia_-_Teatro_La_Fenice_02.JPG": 3198
+  "venice-venice-new-year-s-concert-teatro-la-fenice\u0001https://upload.wikimedia.org/wikipedia/commons/5/58/Venezia_-_Teatro_La_Fenice_02.JPG": 3198,
+  "garmisch-partenkirchen-four-hills-tournament-vierschanzentournee-oberstdorf-garm\u0001https://upload.wikimedia.org/wikipedia/commons/4/41/Nejc_De%C5%BEman_%2815595887423%29.jpg": 3037,
+  "hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts\u0001https://upload.wikimedia.org/wikipedia/commons/5/54/Hong_Kong_Coliseum_2022_05_part1.jpg": 2960,
+  "jakarta-candlelight-musik-k-pop-terbaik-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1P5A0332.jpg/3840px-1P5A0332.jpg": 3840,
+  "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Chor%C3%A9gies_d%27Orange_2008_Faust_02.jpg": 2592,
+  "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": 3840,
+  "macau-f4-meteor-garden-reunion-world-tour-f-forever-macau\u0001https://upload.wikimedia.org/wikipedia/commons/7/7f/Galaxy_Macau_01.JPG": 2048,
+  "paranaque-bigbang-xx-cosmos-world-tour-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Big_Bang_at_their_Big_Show_performance%2C_2011_-_6.jpg/3840px-Big_Bang_at_their_Big_Show_performance%2C_2011_-_6.jpg": 3840,
+  "pyeongchang-pyeongchang-trout-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Pyeongchang_Trout_Festival_%283%29.jpg/3840px-Pyeongchang_Trout_Festival_%283%29.jpg": 3840,
+  "seville-seville-marathon-zurich-maraton-de-sevilla\u0001https://upload.wikimedia.org/wikipedia/commons/7/75/CorredoresdelaMarat%C3%B3nCiudaddeSevilla.JPG": 2592,
+  "singapore-westlife-25-the-anniversary-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/a/a8/Westlifegroupspore06.JPG": 2048,
+  "taipei-nct-127-taipei\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/NCT_127_at_SBS_Power_FM_on_March_19%2C_2020_02.png": 3556,
+  "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg/3840px-%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4417,8 +4429,8 @@
   },
   "paris-hando-champs-elysees": {
    "width": 1080,
-   "attempts": 5,
-   "nextTry": "2026-12-06",
+   "attempts": 6,
+   "nextTry": "2026-12-13",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4669,5 +4681,5 @@
    "flaggedAt": "2026-12-06"
   }
  },
- "updated": "2026-12-06T21:21:38.844Z"
+ "updated": "2026-12-06T21:29:38.305Z"
 }

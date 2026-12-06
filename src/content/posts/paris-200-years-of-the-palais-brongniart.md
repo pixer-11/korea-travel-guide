@@ -17,6 +17,14 @@ eventOffers:
   free: true
   currency: EUR
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg/3840px-Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg'
+  credit: 'Photo: JLPC / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Paris_Palais_Brongniart_d%C3%A9tail_2012.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - paris

@@ -14,7 +14,6 @@ eventPerformer:
   name: NCT 127
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - taipei
   - event
@@ -32,6 +31,16 @@ faq:
     a: Raohe Street Night Market is a few stops east at Songshan Station and stays open late. Breeze Nanjing mall is a short walk west, and the cafés of Fujin Street are about 15 minutes' walk north-east.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/2/25/NCT_127_at_SBS_Power_FM_on_March_19%2C_2020_02.png
+  credit: 'Photo: SBS Radio 에라오 / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:NCT_127_at_SBS_Power_FM_on_March_19,_2020_02.png
+  focus:
+    x: 50
+    'y': 20
+    top: 10
+    bottom: 30
 ---
 
 ## January 2, at Taipei Arena

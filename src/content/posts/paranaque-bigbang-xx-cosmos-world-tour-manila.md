@@ -19,7 +19,6 @@ eventPerformer:
   name: BIGBANG
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - parañaque
   - event
@@ -37,6 +36,16 @@ faq:
     a: The Entertainment City resorts, including Okada Manila, City of Dreams Manila and Solaire, are on the same bayside stretch. Budget travellers often stay in Pasay or near Ninoy Aquino International Airport, which is a short drive away.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Big_Bang_at_their_Big_Show_performance%2C_2011_-_6.jpg/3840px-Big_Bang_at_their_Big_Show_performance%2C_2011_-_6.jpg
+  credit: 'Photo: Korea.net / Korean Culture and Information Service / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Big_Bang_at_their_Big_Show_performance,_2011_-_6.jpg
+  focus:
+    x: 52
+    'y': 25
+    top: 20
+    bottom: 30
 ---
 
 ## Twenty years of the crown

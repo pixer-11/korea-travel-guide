@@ -14,6 +14,14 @@ eventPerformer:
   name: IU
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/9/93/Rajamangala_Stadium%2C_Bangkok.jpg'
+  credit: 'Photo: Slyronit / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Rajamangala_Stadium,_Bangkok.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - bangkok

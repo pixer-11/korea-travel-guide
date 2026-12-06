@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Al Jazeera Al Hamra Heritage Village
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/c/c5/Ras_Al_Khaimah_sunset.jpg'
+  credit: 'Photo: Zanisj / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ras_Al_Khaimah_sunset.jpg'
+  focus:
+    x: 35
+    y: 45
 gallery: []
 tags:
   - ras al khaimah

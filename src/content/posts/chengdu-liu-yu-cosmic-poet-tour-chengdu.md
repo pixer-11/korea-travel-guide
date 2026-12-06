@@ -14,6 +14,14 @@ eventPerformer:
   name: Liu Yu
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Chengdu_skyline_June_2017.jpg'
+  credit: 'Photo: George N / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Chengdu_skyline_June_2017.jpg'
+  focus:
+    x: 15
+    y: 25
 gallery: []
 tags:
   - chengdu

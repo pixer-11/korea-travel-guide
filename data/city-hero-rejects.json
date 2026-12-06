@@ -758,5 +758,29 @@
  "London @ National Gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/National_Gallery%2C_London_%2829_December_2023%29_15.jpg/3840px-National_Gallery%2C_London_%2829_December_2023%29_15.jpg": {
   "reason": "Ceiling close-up, not representative exterior/view of gallery",
   "at": "2026-12-03T19:40:24.345Z"
+ },
+ "cover:Nakhon Sawan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nong_Pling%2C_Mueang_Nakhon_Sawan_District%2C_Nakhon_Sawan_60000%2C_Thailand_-_panoramio_%289%29.jpg/1280px-Nong_Pling%2C_Mueang_Nakhon_Sawan_District%2C_Nakhon_Sawan_60000%2C_Thailand_-_panoramio_%289%29.jpg": {
+  "reason": "Blurry generic roadside view, not a recognizable landmark",
+  "at": "2026-12-06T21:30:08.715Z"
+ },
+ "cover:Nanning\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Mademoiselle_Nineteen_International_Folk_Song_Art_Festival_Nanning%2C_Guangxi_CHINA_September_2012.jpg/1280px-Mademoiselle_Nineteen_International_Folk_Song_Art_Festival_Nanning%2C_Guangxi_CHINA_September_2012.jpg": {
+  "reason": "Main subject is a man with guitar, not a city view",
+  "at": "2026-12-06T21:30:22.739Z"
+ },
+ "Dubai\u0001https://upload.wikimedia.org/wikipedia/commons/b/bc/Linea_verde_metropolitana_di_Dubai.png": {
+  "reason": "This is a map diagram, not a photo",
+  "at": "2026-12-06T21:32:15.094Z"
+ },
+ "Dubai\u0001https://upload.wikimedia.org/wikipedia/commons/2/23/Linea_rossa_metropolitana_di_Dubai.png": {
+  "reason": "This is a transit map diagram, not a photo",
+  "at": "2026-12-06T21:32:17.626Z"
+ },
+ "Dubai\u0001https://upload.wikimedia.org/wikipedia/commons/7/76/Tranvia_di_Dubai.png": {
+  "reason": "This is a map/diagram, not a photo",
+  "at": "2026-12-06T21:32:19.006Z"
+ },
+ "Ras Al Khaimah\u0001https://upload.wikimedia.org/wikipedia/commons/2/2c/Magnificent_Skyline_on_route_to_Ras_Al_Khaimah.jpg": {
+  "reason": "Generic sky/desert view, not representative of Ras Al Khaimah",
+  "at": "2026-12-06T21:32:39.669Z"
  }
 }

@@ -13,6 +13,14 @@ eventOffers:
   free: true
   currency: PEN
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Lake_Yaguarcocha_in_Cajamarca%2C_Peru_-_06.jpg/1280px-Lake_Yaguarcocha_in_Cajamarca%2C_Peru_-_06.jpg'
+  credit: 'Photo: Satdeep Gill (CC BY 4.0)'
+  license: wikimedia
+  source: 'File:Lake Yaguarcocha in Cajamarca, Peru - 06.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - cajamarca

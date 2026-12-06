@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Sawan Park (Nong Somboon)
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Nong_Pling%2C_Mueang_Nakhon_Sawan_District%2C_Nakhon_Sawan_60000%2C_Thailand_-_panoramio_%288%29.jpg/1280px-Nong_Pling%2C_Mueang_Nakhon_Sawan_District%2C_Nakhon_Sawan_60000%2C_Thailand_-_panoramio_%288%29.jpg'
+  credit: 'Photo: katsunori.n (CC BY 3.0)'
+  license: wikimedia
+  source: 'File:Nong Pling, Mueang Nakhon Sawan District, Nakhon Sawan 60000, Thailand - panoramio (8).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - nakhon sawan

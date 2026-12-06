@@ -14,6 +14,14 @@ eventPerformer:
   name: Doh Kyung Soo (D.O. of EXO)
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/64/Entrance_to_the_Singapore_Indoor_Stadium.jpg'
+  credit: 'Photo: William Cho / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Entrance_to_the_Singapore_Indoor_Stadium.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - singapore

@@ -16,6 +16,14 @@ eventPerformer:
   name: Buena Vista Social Club Legacy
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/40/Dubai_Skyline_on_10_January_2008.jpg'
+  credit: 'Photo: Imre Solt / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dubai_Skyline_on_10_January_2008.jpg'
+  focus:
+    x: 25
+    y: 40
 gallery: []
 tags:
   - dubai

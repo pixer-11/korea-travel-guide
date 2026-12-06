@@ -4844,6 +4844,12 @@
   "reason": "event publish gate: Figure skating pair performing, valid event hero photo",
   "at": "2026-11-15T20:48:28.247Z"
  },
+ "beijing-jiang-dunhao-you-re-here-concert-beijing\u0001https://upload.wikimedia.org/wikipedia/commons/e/e4/Jiang_in_2023.jpg": {
+  "slug": "beijing-jiang-dunhao-you-re-here-concert-beijing",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unidentified woman, not the performer or venue",
+  "at": "2026-12-06T21:23:01.071Z"
+ },
  "beijing-jingshan-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Beijing_Jingshan_Park_Pavilion_%2810553761515%29.jpg/3840px-Beijing_Jingshan_Park_Pavilion_%2810553761515%29.jpg": {
   "slug": "beijing-jingshan-park",
   "verdict": "MATCH",
@@ -5693,6 +5699,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Victoria Square buildings and plaza in Birmingham",
   "at": "2026-10-14T07:48:33.884Z"
+ },
+ "bocaue-lalala-fest-manila-ft-olivia-dean\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/Festival_des_Vieilles_Charrues_2019_-_Lalala_Napoli_-_020.jpg": {
+  "slug": "bocaue-lalala-fest-manila-ft-olivia-dean",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Accordion player unrelated to Olivia Dean event",
+  "at": "2026-12-06T21:23:09.353Z"
+ },
+ "bocaue-lalala-fest-manila-ft-olivia-dean\u0001https://upload.wikimedia.org/wikipedia/commons/b/b5/Festival_des_Vieilles_Charrues_2019_-_Lalala_Napoli-_006.jpg": {
+  "slug": "bocaue-lalala-fest-manila-ft-olivia-dean",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in France, post says Philippines",
+  "at": "2026-12-06T21:23:20.212Z"
+ },
+ "bocaue-lalala-fest-manila-ft-olivia-dean\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Festival_des_Vieilles_Charrues_2019_-_Lalala_Napoli_-_016.jpg/3840px-Festival_des_Vieilles_Charrues_2019_-_Lalala_Napoli_-_016.jpg": {
+  "slug": "bocaue-lalala-fest-manila-ft-olivia-dean",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in France, post says Philippines",
+  "at": "2026-12-06T21:23:12.430Z"
+ },
+ "bocaue-lalala-fest-manila-ft-olivia-dean\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Festival_des_Vieilles_Charrues_2019_-_Lalala_Napoli_-_008.jpg/3840px-Festival_des_Vieilles_Charrues_2019_-_Lalala_Napoli_-_008.jpg": {
+  "slug": "bocaue-lalala-fest-manila-ft-olivia-dean",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different band/event, unrelated concert stage",
+  "at": "2026-12-06T21:23:14.107Z"
  },
  "bocaue-post-malone-live-in-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Post_Malone_%2828688652561%29.jpg/3840px-Post_Malone_%2828688652561%29.jpg": {
   "slug": "bocaue-post-malone-live-in-manila",
@@ -8471,6 +8501,48 @@
   "reasonKo": "현대 건물과 전통 사찰 마당",
   "at": "2026-08-16T13:14:43.513Z"
  },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/Liu_Yu_%28Song_Wudi%29.jpg": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/illustration, not a real event photo",
+  "at": "2026-12-06T21:23:44.019Z"
+ },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/4/4b/Ada_Liu_and_Peng_Yu_9.jpg": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street scene, not Liu Yu concert or venue",
+  "at": "2026-12-06T21:23:47.576Z"
+ },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/4/4e/20240906_Site_of_the_Fortresses_of_Liu_Bang_and_Xiang_Yu_06.jpg": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated landscape/nature scene, not concert venue or performer",
+  "at": "2026-12-06T21:23:49.818Z"
+ },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/5/5f/Liu_Yu%2CSong_Wudi.png": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Painting/illustration, not a real photo",
+  "at": "2026-12-06T21:23:46.037Z"
+ },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%E6%B8%85_%E6%9F%B3%E5%A0%89_%E6%BA%AA%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9C%96_%E5%8D%B7-Traveling_Amid_Streams_and_Mountains_MET_DP205860.jpg/3840px-%E6%B8%85_%E6%9F%B3%E5%A0%89_%E6%BA%AA%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9C%96_%E5%8D%B7-Traveling_Amid_Streams_and_Mountains_MET_DP205860.jpg": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ancient Chinese painting, unrelated to the tour event",
+  "at": "2026-12-06T21:23:42.379Z"
+ },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/%E6%B8%85_%E6%9F%B3%E5%A0%89_%E6%BA%AA%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9C%96_%E5%8D%B7-Traveling_Amid_Streams_and_Mountains_MET_DP205858_CRD.jpg/3840px-%E6%B8%85_%E6%9F%B3%E5%A0%89_%E6%BA%AA%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9C%96_%E5%8D%B7-Traveling_Amid_Streams_and_Mountains_MET_DP205858_CRD.jpg": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Traditional ink painting, unrelated to concert tour event",
+  "at": "2026-12-06T21:23:38.345Z"
+ },
+ "chengdu-liu-yu-cosmic-poet-tour-chengdu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/%E6%B8%85_%E6%9F%B3%E5%A0%89_%E6%BA%AA%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9C%96_%E5%8D%B7-Traveling_Amid_Streams_and_Mountains_MET_DP205855.jpg/3840px-%E6%B8%85_%E6%9F%B3%E5%A0%89_%E6%BA%AA%E5%B1%B1%E8%A1%8C%E6%97%85%E5%9C%96_%E5%8D%B7-Traveling_Amid_Streams_and_Mountains_MET_DP205855.jpg": {
+  "slug": "chengdu-liu-yu-cosmic-poet-tour-chengdu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Blank fabric with gold flecks, unrelated to event",
+  "at": "2026-12-06T21:23:40.120Z"
+ },
  "chengdu-people-s-park\u0001https://upload.wikimedia.org/wikipedia/commons/9/9c/People%27s_Park%2C_Chengdu%2C_Sichuan%2C_China%2C_610041_-_panoramio.jpg": {
   "slug": "chengdu-people-s-park",
   "verdict": "MATCH",
@@ -10769,6 +10841,30 @@
   "reasonKo": "사진이 612px로 너무 작음",
   "at": "2026-09-22T22:25:21.957Z"
  },
+ "dubai-buena-vista-social-club-legacy-concert\u0001https://upload.wikimedia.org/wikipedia/commons/0/0e/Buena_Vista%2C_Colorado_barns_2021.jpg": {
+  "slug": "dubai-buena-vista-social-club-legacy-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural barn and mountains, unrelated to concert or Dubai Opera",
+  "at": "2026-12-06T21:23:59.970Z"
+ },
+ "dubai-buena-vista-social-club-legacy-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Buena_Vista%2C_Colorado_%289179294197%29.jpg/3840px-Buena_Vista%2C_Colorado_%289179294197%29.jpg": {
+  "slug": "dubai-buena-vista-social-club-legacy-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Aerial mountain landscape, unrelated to concert or Dubai Opera",
+  "at": "2026-12-06T21:24:01.787Z"
+ },
+ "dubai-buena-vista-social-club-legacy-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Buena_Vista%2C_Colorado%2C_Town_Hall.jpg/3840px-Buena_Vista%2C_Colorado%2C_Town_Hall.jpg": {
+  "slug": "dubai-buena-vista-social-club-legacy-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated US town hall building, not Dubai Opera",
+  "at": "2026-12-06T21:23:57.989Z"
+ },
+ "dubai-buena-vista-social-club-legacy-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Buena_Vista%2C_Colorado_%289179293411%29.jpg/3840px-Buena_Vista%2C_Colorado_%289179293411%29.jpg": {
+  "slug": "dubai-buena-vista-social-club-legacy-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Aerial landscape, unrelated to concert or venue",
+  "at": "2026-12-06T21:24:03.581Z"
+ },
  "dubai-creek-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/CREEK_PARK_DUBAI.jpg/3840px-CREEK_PARK_DUBAI.jpg": {
   "slug": "dubai-creek-park",
   "verdict": "MATCH",
@@ -12312,6 +12408,12 @@
   "reason": "event publish gate: Ski jump venue with crowd, matches event location",
   "at": "2026-12-06T20:59:35.619Z"
  },
+ "garmisch-partenkirchen-four-hills-tournament-vierschanzentournee-oberstdorf-garm\u0001https://upload.wikimedia.org/wikipedia/commons/4/41/Nejc_De%C5%BEman_%2815595887423%29.jpg": {
+  "slug": "garmisch-partenkirchen-four-hills-tournament-vierschanzentournee-oberstdorf-garm",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ski jumper at Four Hills Tournament competition",
+  "at": "2026-12-06T21:24:15.594Z"
+ },
  "garmisch-partenkirchen-garmisch-partenkirchen-christmas-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/20230608_Ludwigstra%C3%9Fe_Garmisch-Partenkirchen_01.jpg/3840px-20230608_Ludwigstra%C3%9Fe_Garmisch-Partenkirchen_01.jpg": {
   "slug": "garmisch-partenkirchen-garmisch-partenkirchen-christmas-market",
   "verdict": "MISMATCH",
@@ -13126,6 +13228,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Pit lane with race car and crew at circuit",
   "at": "2026-10-15T00:05:25.662Z"
+ },
+ "guadalajara-21k-electrolit-guadalajara-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/c/c2/Adana_Half_Marathon_-_21K_Race_Podium.png": {
+  "slug": "guadalajara-21k-electrolit-guadalajara-half-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different event in Adana, Turkey, not Guadalajara",
+  "at": "2026-12-06T21:24:24.388Z"
  },
  "guadalajara-alcalde\u0001https://fastly.4sqi.net/img/general/original/84323006_Utd2pYldUPWW08-XS4Q6HDVgq_e1EM5znGESUQqWe8Q.jpg": {
   "slug": "guadalajara-alcalde",
@@ -14497,6 +14605,30 @@
   "reason": "patrol replace: Exterior storefront clearly shows A by TUNG signage, modern ",
   "at": "2026-10-05T21:33:44.024Z"
  },
+ "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Bruce_Springsteen_-_Concert_for_Valor_in_Washington%2C_D.C._Nov._11%2C_2014.jpg": {
+  "slug": "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Musician performing, unrelated to esports gaming championship event",
+  "at": "2026-12-06T21:24:39.641Z"
+ },
+ "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Concert_for_Valor_2014_%2816087972235%29.jpg/3840px-The_Concert_for_Valor_2014_%2816087972235%29.jpg": {
+  "slug": "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Military personnel with rifle, unrelated to esports event",
+  "at": "2026-12-06T21:24:54.115Z"
+ },
+ "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Concert_for_Valor_2014_%2815900511258%29.jpg/3840px-The_Concert_for_Valor_2014_%2815900511258%29.jpg": {
+  "slug": "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random crowd photo, unrelated to esports event",
+  "at": "2026-12-06T21:24:44.520Z"
+ },
+ "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/The_Concert_for_Valor_2014_%2815465626164%29.jpg/3840px-The_Concert_for_Valor_2014_%2815465626164%29.jpg": {
+  "slug": "ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Too dark, shows Capitol building not gaming event",
+  "at": "2026-12-06T21:24:48.795Z"
+ },
  "ho-chi-minh-city-banh-canh-cua-ba-ba\u0001/editor-photos/ho-chi-minh-city-banh-canh-cua-ba-ba-1.jpg": {
   "slug": "ho-chi-minh-city-banh-canh-cua-ba-ba",
   "verdict": "MATCH",
@@ -15633,6 +15765,18 @@
   "reason": "event publish gate: Group photo of performers suitable for tour hero",
   "at": "2026-10-12T00:02:52.609Z"
  },
+ "hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts\u0001https://upload.wikimedia.org/wikipedia/commons/5/54/Hong_Kong_Coliseum_2022_05_part1.jpg": {
+  "slug": "hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Hong Kong Coliseum exterior, correct venue.",
+  "at": "2026-12-06T21:25:05.839Z"
+ },
+ "hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Hong_Kong_Coliseum_in_2018.jpg/3840px-Hong_Kong_Coliseum_in_2018.jpg": {
+  "slug": "hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Roof under construction with scaffolding/netting, not visitor-ready",
+  "at": "2026-12-06T21:25:02.956Z"
+ },
  "hong-kong-tai-po-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tai_Po_New_Town_1.jpg/3840px-Tai_Po_New_Town_1.jpg": {
   "slug": "hong-kong-tai-po-half-marathon",
   "verdict": "MATCH",
@@ -15848,6 +15992,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Empty concert arena, matches venue type for event",
   "at": "2026-12-06T20:58:58.320Z"
+ },
+ "hong-kong-westlife-hong-kong-2027\u0001https://upload.wikimedia.org/wikipedia/commons/e/ee/Westlife_2011.jpg": {
+  "slug": "hong-kong-westlife-hong-kong-2027",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Concert performers on stage, representative of Westlife event",
+  "at": "2026-12-06T21:31:24.389Z"
  },
  "hong-kong-wtt-finals\u0001https://upload.wikimedia.org/wikipedia/commons/d/de/WTT_Finals_Fukuoka_2024.jpeg": {
   "slug": "hong-kong-wtt-finals",
@@ -17057,8 +17207,8 @@
  "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Chor%C3%A9gies_d%27Orange_2008_Faust_02.jpg": {
   "slug": "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet",
   "verdict": "MATCH",
-  "reason": "event publish gate: Opera performance scene, matches Faust event staging",
-  "at": "2026-12-02T20:58:00.291Z"
+  "reason": "patrol replace: Opera performance, plausibly Faust production",
+  "at": "2026-12-06T21:25:17.613Z"
  },
  "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg/3840px-Chor%C3%A9gies_d%27Orange_2008_Roberto_Alagna_et_Ren%C3%A9_Pape.jpg": {
   "slug": "istanbul-faust-by-gounod-istanbul-state-opera-and-ballet",
@@ -17807,6 +17957,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Concert performers on stage, matches BTS tour event",
   "at": "2026-10-18T22:48:29.570Z"
+ },
+ "jakarta-candlelight-musik-k-pop-terbaik-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/1P5A0332.jpg/3840px-1P5A0332.jpg": {
+  "slug": "jakarta-candlelight-musik-k-pop-terbaik-jakarta",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Choir performance, formal attire, concert setting",
+  "at": "2026-12-06T21:25:23.157Z"
  },
  "jakarta-de-tiger\u0001https://fastly.4sqi.net/img/general/original/19037808_MUq46H1PHbs2rkFfKR_euzxpxpEgEZykh4dCmvLq530.jpg": {
   "slug": "jakarta-de-tiger",
@@ -20288,6 +20444,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: BIGBANG members performing on concert stage",
   "at": "2026-11-29T20:53:02.316Z"
+ },
+ "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": {
+  "slug": "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Concert venue interior, blue stage lighting, large crowd",
+  "at": "2026-12-06T21:25:36.029Z"
  },
  "kuala-lumpur-bobby-s-burgers\u0001https://fastly.4sqi.net/img/general/original/1383771403_pfvNlwL5tIpMt3GhBCYNyCF2goj9KrlfaGpDIX1AVrM.jpg": {
   "slug": "kuala-lumpur-bobby-s-burgers",
@@ -23794,6 +23956,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer on stage with microphone, concert tour photo",
   "at": "2026-12-02T21:00:42.573Z"
+ },
+ "macau-f4-meteor-garden-reunion-world-tour-f-forever-macau\u0001https://upload.wikimedia.org/wikipedia/commons/7/7f/Galaxy_Macau_01.JPG": {
+  "slug": "macau-f4-meteor-garden-reunion-world-tour-f-forever-macau",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Galaxy Arena, Macau resort exterior landmark.",
+  "at": "2026-12-06T21:25:53.249Z"
  },
  "macau-grasshopper-three-in-love-concert-2026\u0001https://live.staticflickr.com/5460/17403486022_61874a0e27_b.jpg": {
   "slug": "macau-grasshopper-three-in-love-concert-2026",
@@ -27355,6 +27523,18 @@
   "reason": "patrol reject: audit: Shop storefront, not event venue or tug-of-war",
   "at": "2026-10-01T23:33:06.756Z"
  },
+ "nakhon-sawan-nakhon-sawan-lantern-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Lantern_in_Koenji_%2853416681626%29.jpg/3840px-Lantern_in_Koenji_%2853416681626%29.jpg": {
+  "slug": "nakhon-sawan-nakhon-sawan-lantern-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Japanese signage/lantern, unrelated to Thailand lantern festival",
+  "at": "2026-12-06T21:26:15.670Z"
+ },
+ "nakhon-sawan-nakhon-sawan-lantern-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/2022_Taiwan_Lantern_Festival_02.jpg/3840px-2022_Taiwan_Lantern_Festival_02.jpg": {
+  "slug": "nakhon-sawan-nakhon-sawan-lantern-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated light show scene, not lantern festival venue",
+  "at": "2026-12-06T21:26:13.020Z"
+ },
  "namangan-namangan-handicrafts-fair\u0001https://upload.wikimedia.org/wikipedia/commons/0/05/Namangan_banner_Bobur_Park.png": {
   "slug": "namangan-namangan-handicrafts-fair",
   "verdict": "MISMATCH",
@@ -27402,6 +27582,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Snooker arena with table, representative of event type",
   "at": "2026-10-08T00:45:05.486Z"
+ },
+ "nanning-zhou-shen-new-year-s-eve-concert-nanning\u0001https://upload.wikimedia.org/wikipedia/commons/2/23/Charlie_Zhou_Shen_and_Elvis_Wang%2C_April_14%2C_2019_%284%29.jpg": {
+  "slug": "nanning-zhou-shen-new-year-s-eve-concert-nanning",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlaid on image",
+  "at": "2026-12-06T21:26:26.477Z"
+ },
+ "nanning-zhou-shen-new-year-s-eve-concert-nanning\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/Charlie_Zhou_Shen_and_Elvis_Wang%2C_April_14%2C_2019_%283%29.jpg": {
+  "slug": "nanning-zhou-shen-new-year-s-eve-concert-nanning",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible watermark signature overlaid on photo",
+  "at": "2026-12-06T21:26:28.698Z"
+ },
+ "nanning-zhou-shen-new-year-s-eve-concert-nanning\u0001https://upload.wikimedia.org/wikipedia/commons/a/ae/Charlie_Zhou_Shen_and_Elvis_Wang%2C_April_14%2C_2019_%282%29.jpg": {
+  "slug": "nanning-zhou-shen-new-year-s-eve-concert-nanning",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible watermark signature overlaid on photo",
+  "at": "2026-12-06T21:26:24.174Z"
+ },
+ "nanning-zhou-shen-new-year-s-eve-concert-nanning\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Charlie_Zhou_Shen_and_Elvis_Wang%2C_April_14%2C_2019_%281%29.jpg": {
+  "slug": "nanning-zhou-shen-new-year-s-eve-concert-nanning",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible watermark/signature overlaid on photo",
+  "at": "2026-12-06T21:26:30.391Z"
  },
  "nanterre-rolex-paris-masters\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Match_entre_Jack_Sock_et_Lucas_Pouille_au_Rolex_Paris_Masters_2017.jpg/3840px-Match_entre_Jack_Sock_et_Lucas_Pouille_au_Rolex_Paris_Masters_2017.jpg": {
   "slug": "nanterre-rolex-paris-masters",
@@ -30058,6 +30262,12 @@
   "reason": "publish gate: Exterior view of Turf Tavern building with sign visible",
   "at": "2026-11-01T07:58:52.306Z"
  },
+ "pachacamac-pacha-wild-trail-by-merrell\u0001https://upload.wikimedia.org/wikipedia/commons/0/05/Pacha_Pesalu_%28Telugu-_%E0%B0%AA%E0%B0%9A%E0%B1%8D%E0%B0%9A_%E0%B0%AA%E0%B1%86%E0%B0%B8%E0%B0%B2%E0%B1%81%29_%283823395308%29.jpg": {
+  "slug": "pachacamac-pacha-wild-trail-by-merrell",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of flower, unrelated to trail event",
+  "at": "2026-12-06T21:26:42.209Z"
+ },
  "pai-huai-nam-dang-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/e/ec/Huai_Nam_Dang_National_Park.jpg": {
   "slug": "pai-huai-nam-dang-national-park",
   "verdict": "MATCH",
@@ -30340,6 +30550,36 @@
   "verdict": "MATCH",
   "reason": "publish gate: Coastal desert cliffs match Paracas reserve landscape",
   "at": "2026-10-27T15:22:19.389Z"
+ },
+ "paranaque-bigbang-xx-cosmos-world-tour-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Big_Bang_at_their_Big_Show_performance%2C_2011_-_6.jpg/3840px-Big_Bang_at_their_Big_Show_performance%2C_2011_-_6.jpg": {
+  "slug": "paranaque-bigbang-xx-cosmos-world-tour-manila",
+  "verdict": "MATCH",
+  "reason": "patrol replace: BIGBANG performance on stage, concert setting",
+  "at": "2026-12-06T21:26:57.727Z"
+ },
+ "paris-200-years-of-the-palais-brongniart\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_03.jpg/3840px-2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_03.jpg": {
+  "slug": "paris-200-years-of-the-palais-brongniart",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Train at station, unrelated to Palais Brongniart event",
+  "at": "2026-12-06T21:27:16.958Z"
+ },
+ "paris-200-years-of-the-palais-brongniart\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_11.jpg/3840px-2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_11.jpg": {
+  "slug": "paris-200-years-of-the-palais-brongniart",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Train at UK station, unrelated to Palais Brongniart",
+  "at": "2026-12-06T21:27:15.403Z"
+ },
+ "paris-200-years-of-the-palais-brongniart\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_12.jpg/3840px-2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_12.jpg": {
+  "slug": "paris-200-years-of-the-palais-brongniart",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Train at station, unrelated to Palais Brongniart event",
+  "at": "2026-12-06T21:27:18.837Z"
+ },
+ "paris-200-years-of-the-palais-brongniart\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Railway_200_Years_liveried_66710_at_Eastleigh_Works.jpg/3840px-Railway_200_Years_liveried_66710_at_Eastleigh_Works.jpg": {
+  "slug": "paris-200-years-of-the-palais-brongniart",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Train locomotive, unrelated to Palais Brongniart venue",
+  "at": "2026-12-06T21:27:09.914Z"
  },
  "paris-2026-tour-de-france-final-stages-paris-finish\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tour_de_France%2C_2014_02.jpg/3840px-Tour_de_France%2C_2014_02.jpg": {
   "slug": "paris-2026-tour-de-france-final-stages-paris-finish",
@@ -32836,6 +33076,12 @@
   "reason": "Scenic overlook with green space, Putrajaya cityscape visibl",
   "reasonKo": "푸트라자야 전망, 녹지 공간",
   "at": "2026-08-13T14:04:41.296Z"
+ },
+ "pyeongchang-pyeongchang-trout-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Pyeongchang_Trout_Festival_%283%29.jpg/3840px-Pyeongchang_Trout_Festival_%283%29.jpg": {
+  "slug": "pyeongchang-pyeongchang-trout-festival",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ice sculpture fence at Pyeongchang trout festival venue",
+  "at": "2026-12-06T21:27:25.275Z"
  },
  "qingdao-qingdao-international-beer-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Qingdao_International_Beer_City.jpg/1920px-Qingdao_International_Beer_City.jpg": {
   "slug": "qingdao-qingdao-international-beer-festival",
@@ -35890,6 +36136,12 @@
   "reason": "publish gate: Shows Metropol Parasol's distinctive lit walkway structure at night",
   "at": "2026-11-13T07:48:51.012Z"
  },
+ "seville-seville-marathon-zurich-maraton-de-sevilla\u0001https://upload.wikimedia.org/wikipedia/commons/7/75/CorredoresdelaMarat%C3%B3nCiudaddeSevilla.JPG": {
+  "slug": "seville-seville-marathon-zurich-maraton-de-sevilla",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Marathon runners with race bibs at event",
+  "at": "2026-12-06T21:28:04.992Z"
+ },
  "seville-seville-marathon-zurich-maraton-de-sevilla\u0001https://upload.wikimedia.org/wikipedia/commons/e/e5/Salidaselmaratonciudaddesevilla2009.JPG": {
   "slug": "seville-seville-marathon-zurich-maraton-de-sevilla",
   "verdict": "MATCH",
@@ -37272,6 +37524,30 @@
   "reason": "hand-reviewed 2026-10-05: other-event — The Commons description and categories ('National Day Parade 2011', 'Fireworks in Singapore', 'Marina Bay, Singapore, at night') say this is the 2011 National Day Parade fireworks preview at Marina Bay. The image shows f",
   "at": "2026-10-05T08:36:33.108Z"
  },
+ "singapore-doh-kyung-soo-day-off-tour\u0001https://upload.wikimedia.org/wikipedia/commons/0/06/Larissa_Doh_et_Marina_Kouassi_du_groupe_Eden_8.jpg": {
+  "slug": "singapore-doh-kyung-soo-day-off-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated concert, not Do Kyungsoo or venue",
+  "at": "2026-12-06T21:28:17.545Z"
+ },
+ "singapore-doh-kyung-soo-day-off-tour\u0001https://upload.wikimedia.org/wikipedia/commons/2/2e/Larissa_Doh_et_Marina_Kouassi_du_groupe_Eden_6.jpg": {
+  "slug": "singapore-doh-kyung-soo-day-off-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated performers, wrong event, not Do Kyungsoo",
+  "at": "2026-12-06T21:28:13.636Z"
+ },
+ "singapore-doh-kyung-soo-day-off-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/Larissa_Doh_et_Marina_Kouassi_du_groupe_Eden_11.jpg": {
+  "slug": "singapore-doh-kyung-soo-day-off-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated performers, not Doh Kyung Soo concert",
+  "at": "2026-12-06T21:28:15.656Z"
+ },
+ "singapore-doh-kyung-soo-day-off-tour\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Larissa_Doh_et_Marina_Kouassi_du_groupe_Eden_10.jpg": {
+  "slug": "singapore-doh-kyung-soo-day-off-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated performers, not Doh Kyung Soo event or venue",
+  "at": "2026-12-06T21:28:19.450Z"
+ },
  "singapore-eoy-j-culture-festival-cosplay-festival\u0001https://upload.wikimedia.org/wikipedia/commons/b/b6/Luce_cosplay.jpg": {
   "slug": "singapore-eoy-j-culture-festival-cosplay-festival",
   "verdict": "MATCH",
@@ -37905,6 +38181,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Surfing photo unrelated to wave to earth concert event",
   "at": "2026-10-12T00:45:05.444Z"
+ },
+ "singapore-westlife-25-the-anniversary-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/a/a8/Westlifegroupspore06.JPG": {
+  "slug": "singapore-westlife-25-the-anniversary-world-tour",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Five performers on stage, concert setting plausible for West",
+  "at": "2026-12-06T21:28:34.329Z"
  },
  "singapore-wtt-singapore-smash\u0001https://upload.wikimedia.org/wikipedia/commons/c/c2/Singapore_OCBC_Arena.jpg": {
   "slug": "singapore-wtt-singapore-smash",
@@ -39468,6 +39750,12 @@
   "reason": "National Taiwan Museum building, Taipei exterior view",
   "reasonKo": "타이완 국립박물관 건물 외관",
   "at": "2026-08-19T13:30:00.740Z"
+ },
+ "taipei-nct-127-taipei\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/NCT_127_at_SBS_Power_FM_on_March_19%2C_2020_02.png": {
+  "slug": "taipei-nct-127-taipei",
+  "verdict": "MATCH",
+  "reason": "patrol replace: NCT 127 performance on stage with microphones",
+  "at": "2026-12-06T21:28:45.935Z"
  },
  "taipei-neihu-fb-kitchen\u0001https://fastly.4sqi.net/img/general/original/48621569__P6MP0HNSOCzpDfSa9iqXru_H6MExctrSk77zP9zJqs.jpg": {
   "slug": "taipei-neihu-fb-kitchen",
@@ -41702,6 +41990,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: This shows Tbilisi, Georgia, not Tokyo, Japan",
   "at": "2026-09-17T22:26:11.616Z"
+ },
+ "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg/3840px-%2820260604_134849390%29_Staatsbibliothek_zu_Berlin%2C_Unter_den_Linden.jpg": {
+  "slug": "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Museum display of historical Japanese court artifacts",
+  "at": "2026-12-06T21:28:52.807Z"
  },
  "tokyo-tofrom-yaesu\u0001https://fastly.4sqi.net/img/general/original/18510062_ajbFMceRmjL_ZPKcuN_5omjGSMQ_vx-ViKNjgVZrp8Y.jpg": {
   "slug": "tokyo-tofrom-yaesu",

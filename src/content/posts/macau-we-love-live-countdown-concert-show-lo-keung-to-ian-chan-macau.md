@@ -16,6 +16,14 @@ eventPerformer:
   name: Show Lo, Keung To, Ian Chan, ROVER, Jacky Fan
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/9/9d/Macau_skyline_2013.JPG'
+  credit: 'Photo: Mimihitam / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Macau_skyline_2013.JPG'
+  focus:
+    x: 25
+    y: 50
 gallery: []
 tags:
   - macau

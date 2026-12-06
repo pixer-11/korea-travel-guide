@@ -15,14 +15,15 @@ eventOrganizer:
   url: https://www.fis-ski.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/3/33/Neujahrsskispringen2008.jpg
-  credit: 'Photo: Garmisch / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/4/41/Nejc_De%C5%BEman_%2815595887423%29.jpg
+  credit: 'Photo: Harald Kanins from Mils bei Imst / Tirol, Austria / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Neujahrsskispringen2008.jpg
+  source: https://commons.wikimedia.org/wiki/File:Nejc_De%C5%BEman_(15595887423).jpg
   focus:
-    x: 50
-    'y': 45
-gallery: []
+    x: 47
+    'y': 17
+    top: 11
+    bottom: 22
 tags:
   - garmisch-partenkirchen
   - event
@@ -39,8 +40,6 @@ faq:
   - q: What else is there to do in Garmisch-Partenkirchen during the event?
     a: The Partnach Gorge path starts near the ski stadium. The painted houses of Ludwigstraße are in Partenkirchen. The Zugspitze, Germany's highest peak, can be reached by the Eibsee cable car or the rack railway.
 aiGenerated: true
-draft: true
-heldReason: wrong-venue-photo
 ---
 
 ## A landing hill that ends in a stadium

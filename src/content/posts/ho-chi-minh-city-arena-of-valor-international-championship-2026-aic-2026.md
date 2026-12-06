@@ -10,6 +10,14 @@ eventEndDate: '2026-12-27'
 eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/f/f0/Ho_Chi_Minh_City_Skyline_2022_%282%29.jpg'
+  credit: 'Photo: Xuanphuocle / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Skyline_2022_(2).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - ho chi minh city

@@ -14,6 +14,14 @@ eventPerformer:
   name: Zhou Shen
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Nanning_skyline_2008.JPG'
+  credit: 'Photo: Saigon punkid (talk) / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Nanning_skyline_2008.JPG'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - nanning

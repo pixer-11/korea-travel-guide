@@ -11,7 +11,6 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Odaecheon Stream, Jinbu-myeon, Pyeongchang
 eventFactsAsked: true
-gallery: []
 tags:
   - pyeongchang
   - event
@@ -29,6 +28,14 @@ faq:
     a: Odaesan National Park and Woljeongsa Temple are just north of Jinbu, and the Pyeongchang ski resorts are a short drive away.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Pyeongchang_Trout_Festival_%283%29.jpg/3840px-Pyeongchang_Trout_Festival_%283%29.jpg
+  credit: 'Photo: Christian Bolz / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Pyeongchang_Trout_Festival_(3).jpg
+  focus:
+    x: 50
+    'y': 45
 ---
 
 ## A month on the frozen Odaecheon

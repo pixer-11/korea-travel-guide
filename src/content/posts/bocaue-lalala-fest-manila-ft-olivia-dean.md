@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-06'
 eventRecurring: true
 eventVenue: Philippine Arena
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/NLEX_Paso_De_Blas_NB%2C_Meycauayan%2C_Marilao%2C_Bocaue_drone_distant_PDB_%28Valenzuela_City%3B_01-05-2026%29.jpg/3840px-NLEX_Paso_De_Blas_NB%2C_Meycauayan%2C_Marilao%2C_Bocaue_drone_distant_PDB_%28Valenzuela_City%3B_01-05-2026%29.jpg'
+  credit: 'Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:NLEX_Paso_De_Blas_NB,_Meycauayan,_Marilao,_Bocaue_drone_distant_PDB_(Valenzuela_City;_01-05-2026).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - bocaue

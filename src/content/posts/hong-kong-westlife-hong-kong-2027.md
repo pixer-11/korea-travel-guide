@@ -15,13 +15,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/AsiaWorld_Expo_AsiaWorld-Arena_Hall_1_201011.JPG
-  credit: 'Photo: Pp0912 / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Westlife_2011.jpg
+  credit: 'Photo: Khánh Hmoong from Nha Trang, Vietnam / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:AsiaWorld_Expo_AsiaWorld-Arena_Hall_1_201011.JPG
+  source: https://commons.wikimedia.org/wiki/File:Westlife_2011.jpg
   focus:
-    x: 50
-    'y': 45
+    x: 35
+    'y': 23
+    top: 18
+    bottom: 27
 gallery: []
 tags:
   - hong kong
