@@ -240,12 +240,33 @@
    },
    "attempted": 785,
    "failed": 0
+  },
+  {
+   "at": "2026-12-07",
+   "pins": 840,
+   "impressions": 140,
+   "saves": 0,
+   "outboundClicks": 0,
+   "before": {
+    "pins": 237,
+    "impressions": 0,
+    "saves": 0,
+    "outboundClicks": 0
+   },
+   "after": {
+    "pins": 603,
+    "impressions": 140,
+    "saves": 0,
+    "outboundClicks": 0
+   },
+   "attempted": 840,
+   "failed": 0
   }
  ],
- "at": "2026-11-30T00:50:41.045Z",
+ "at": "2026-12-07T00:50:39.531Z",
  "window": {
-  "start": "2026-10-31",
-  "end": "2026-11-30"
+  "start": "2026-11-07",
+  "end": "2026-12-07"
  },
  "pins": [
   {
@@ -4828,7 +4849,7 @@
    "pinId": "1103100502529719950",
    "country": "Thailand",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -4878,7 +4899,7 @@
    "pinId": "1103100502529761556",
    "country": "Indonesia",
    "category": "event",
-   "impressions": 3,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -4918,7 +4939,7 @@
    "pinId": "1103100502529805359",
    "country": "Australia",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -4938,7 +4959,7 @@
    "pinId": "1103100502529842905",
    "country": "India",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -4978,7 +4999,7 @@
    "pinId": "1103100502529889761",
    "country": "Germany",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5028,7 +5049,7 @@
    "pinId": "1103100502529927773",
    "country": "Japan",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5078,7 +5099,7 @@
    "pinId": "1103100502529973813",
    "country": "New Zealand",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5098,7 +5119,7 @@
    "pinId": "1103100502530017072",
    "country": "Georgia",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5118,7 +5139,7 @@
    "pinId": "1103100502530017080",
    "country": "Vietnam",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5138,7 +5159,7 @@
    "pinId": "1103100502530067522",
    "country": "China",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5318,7 +5339,7 @@
    "pinId": "1103100502530328570",
    "country": "Mongolia",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5408,7 +5429,7 @@
    "pinId": "1103100502530431095",
    "country": "Spain",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5428,9 +5449,9 @@
    "pinId": "1103100502530431099",
    "country": "Malaysia",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
-   "pinClicks": 1,
+   "pinClicks": 0,
    "outboundClicks": 0
   },
   {
@@ -5468,7 +5489,7 @@
    "pinId": "1103100502530483777",
    "country": "Mexico",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -5808,7 +5829,7 @@
    "pinId": "1103100502530877987",
    "country": "Georgia",
    "category": "event",
-   "impressions": 2,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7078,7 +7099,7 @@
    "pinId": "1103100502532293983",
    "country": "South Korea",
    "category": "event",
-   "impressions": 4,
+   "impressions": 5,
    "saves": 0,
    "pinClicks": 1,
    "outboundClicks": 0
@@ -7438,7 +7459,7 @@
    "pinId": "1103100502532648746",
    "country": "United Kingdom",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7458,7 +7479,7 @@
    "pinId": "1103100502532699614",
    "country": "Taiwan",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7478,7 +7499,7 @@
    "pinId": "1103100502532738044",
    "country": "Australia",
    "category": "event",
-   "impressions": 0,
+   "impressions": 4,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7528,7 +7549,7 @@
    "pinId": "1103100502532790080",
    "country": "New Zealand",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7698,7 +7719,7 @@
    "pinId": "1103100502532956056",
    "country": "Japan",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7728,7 +7749,7 @@
    "pinId": "1103100502532990418",
    "country": "New Zealand",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7918,7 +7939,7 @@
    "pinId": "1103100502533203185",
    "country": "China",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -8087,6 +8108,556 @@
    "slug": "kaiwaka-northern-bass-festival",
    "pinId": "1103100502533374670",
    "country": "New Zealand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "khovd-mungulug-shagshuurga-ice-festival-khar-us-lake",
+   "pinId": "1103100502533406018",
+   "country": "Mongolia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kuala-lumpur-bigbang-2026-world-tour-kuala-lumpur",
+   "pinId": "1103100502533406019",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kuala-lumpur-chinese-new-year-celebrations",
+   "pinId": "1103100502533406020",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline",
+   "pinId": "1103100502533406023",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "milan-milan-fashion-week-men-s-milano-moda-uomo",
+   "pinId": "1103100502533448488",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "moroleon-maraton-internacional-moroleon",
+   "pinId": "1103100502533448490",
+   "country": "Mexico",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "oita-beppu-oita-mainichi-marathon",
+   "pinId": "1103100502533448491",
+   "country": "Japan",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "orvieto-umbria-jazz-winter",
+   "pinId": "1103100502533448492",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "singapore-boynextdoor-knock-on-vol-2-tour",
+   "pinId": "1103100502533480560",
+   "country": "Singapore",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "tandil-cruce-tandilia",
+   "pinId": "1103100502533480563",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "verona-verona-carnival",
+   "pinId": "1103100502533480565",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "tokyo-hatsu-basho-january-grand-sumo-tournament",
+   "pinId": "1103100502533480566",
+   "country": "Japan",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "taoyuan-boynextdoor-taiwan-concert",
+   "pinId": "1103100502533524489",
+   "country": "Taiwan",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "toronto-evnne-concert",
+   "pinId": "1103100502533524490",
+   "country": "Canada",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "singapore-jay-chou-carnival-ii-world-tour",
+   "pinId": "1103100502533524492",
+   "country": "Singapore",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "dubai-dubai-marathon-2027",
+   "pinId": "1103100502533524494",
+   "country": "United Arab Emirates",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kaohsiung-bigbang-20th-anniversary-world-tour",
+   "pinId": "1103100502533556128",
+   "country": "Taiwan",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cotai-londoner-galleries",
+   "pinId": "1103100502533556129",
+   "country": "Macau",
+   "category": "attraction",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "quebec-city-chez-biceps-bbq",
+   "pinId": "1103100502533556130",
+   "country": "Canada",
+   "category": "restaurant",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "byron-bay-fisherman-s-lookout",
+   "pinId": "1103100502533556131",
+   "country": "Australia",
+   "category": "attraction",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "acapulco-abierto-mexicano-de-tenis-mexican-open",
+   "pinId": "1103100502533599966",
+   "country": "Mexico",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "adelaide-adelaide-international",
+   "pinId": "1103100502533599967",
+   "country": "Australia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "bulacan-iu-world-tour-manila",
+   "pinId": "1103100502533599968",
+   "country": "Philippines",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cairo-oliver-the-musical-fabrica-theatre",
+   "pinId": "1103100502533599969",
+   "country": "Egypt",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "chicago-evnne-one-take-tour-chicago",
+   "pinId": "1103100502533631599",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "chicago-wonho-noche-tour-chicago",
+   "pinId": "1103100502533631606",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "general-santos-city-team-matutum-marathon",
+   "pinId": "1103100502533631609",
+   "country": "Philippines",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza",
+   "pinId": "1103100502533631610",
+   "country": "Egypt",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "goyang-first-music-station-2027",
+   "pinId": "1103100502533677232",
+   "country": "South Korea",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "hobart-cadbury-marathon",
+   "pinId": "1103100502533677235",
+   "country": "Australia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "hong-kong-longines-hong-kong-international-horse-show",
+   "pinId": "1103100502533677237",
+   "country": "Hong Kong",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "incheon-kenshi-yonezu-world-tour",
+   "pinId": "1103100502533677239",
+   "country": "South Korea",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "istanbul-giant-rooks-istanbul",
+   "pinId": "1103100502533710631",
+   "country": "Turkey",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kota-kinabalu-borneo-half-marathon-kota-kinabalu",
+   "pinId": "1103100502533710635",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kota-kinabalu-kota-kinabalu-marathon",
+   "pinId": "1103100502533710637",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kuala-lumpur-westlife-live-in-kuala-lumpur",
+   "pinId": "1103100502533710639",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
+   "pinId": "1103100502533758390",
+   "country": "Australia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "macau-ella-chen-it-s-me-world-tour",
+   "pinId": "1103100502533758392",
+   "country": "Macau",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "macau-leon-lai-robbaba-concert-2027",
+   "pinId": "1103100502533758394",
+   "country": "Macau",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "macau-max-changmin-live-session-resonance-in-macau",
+   "pinId": "1103100502533758397",
+   "country": "Macau",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "makati-ayala-tacbo-run-manila-half-marathon",
+   "pinId": "1103100502533794406",
+   "country": "Philippines",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "merida-merida-open-wta-500",
+   "pinId": "1103100502533794408",
+   "country": "Mexico",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "mumbai-gorillaz-mumbai-2027",
+   "pinId": "1103100502533794411",
+   "country": "India",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "seattle-k-pop-superstars-live-seattle",
+   "pinId": "1103100502533794413",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "seoul-fujii-kaze-prema-tour",
+   "pinId": "1103100502533843667",
+   "country": "South Korea",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "seoul-taeyeon-concert-f-l-y-in-seoul",
+   "pinId": "1103100502533843668",
+   "country": "South Korea",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "singapore-singapore-art-week-2027",
+   "pinId": "1103100502533843670",
+   "country": "Singapore",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "sydney-sydney-festival-2027",
+   "pinId": "1103100502533876870",
+   "country": "Australia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "tokyo-tokyo-esports-festa-2027",
+   "pinId": "1103100502533876872",
+   "country": "Japan",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "medan-rahmat-international-wildlife-museum-gallery",
+   "pinId": "1103100502533876873",
+   "country": "Indonesia",
+   "category": "attraction",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "nha-trang-tram-huong-tower",
+   "pinId": "1103100502533876875",
+   "country": "Vietnam",
+   "category": "attraction",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "bangkok-iu-world-tour-concert",
+   "pinId": "1103100502533926312",
+   "country": "Thailand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "bangkok-park-jinyoung-got7-concert",
+   "pinId": "1103100502533926315",
+   "country": "Thailand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "beijing-jiang-dunhao-you-re-here-concert-beijing",
+   "pinId": "1103100502533926317",
+   "country": "China",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "beijing-william-chan-o-to-the-nth-power-concert-beijing",
+   "pinId": "1103100502533926319",
+   "country": "China",
    "category": "event",
    "impressions": 0,
    "saves": 0,
