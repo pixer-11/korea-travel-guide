@@ -24,11 +24,11 @@ place:
   address: >-
     Ctra. de Platja d'en Bossa, 10, 07817 Sant Jordi de ses Salines, Illes
     Balears, Spain
-  rating: 4.5
-  userRatingsTotal: 141
+  rating: 4.4
+  userRatingsTotal: 224
   googleMapsUrl: >-
     https://maps.google.com/?cid=6634030030498499167&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: 38.8845894
   lng: 1.4035898999999998
   phone: +34 626 38 43 78
@@ -80,7 +80,8 @@ faq:
       Ibiza's taxi availability tightens considerably during peak summer
       evenings, particularly around dinner and club hours.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
+draft: true
 ---
 
 ## Why StreetXO Ibiza Matters

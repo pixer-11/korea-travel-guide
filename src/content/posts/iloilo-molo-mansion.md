@@ -3,7 +3,7 @@ title: 'Molo Mansion: Iloilo Travel Guide (4.5★)'
 description: >-
   Molo Mansion is a restored early-1900s ancestral home in Molo, Iloilo City,
   now housing a café and souvenir shop full of local artisanal goods. 4.5★
-  (1,617 reviews) — what visitors say, hours, and tips.
+  (1,657 reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction
@@ -28,7 +28,7 @@ place:
     Yusay-Consing Mansion, 2 Locsin St, Katilingban, Molo, Iloilo City, 5000
     Iloilo, Philippines
   rating: 4.5
-  userRatingsTotal: 1617
+  userRatingsTotal: 1657
   googleMapsUrl: >-
     https://maps.google.com/?cid=9359065144462112092&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 You spot the mansion before you reach it, a pale, wide-eaved silhouette rising behind a low fence on Locsin Street, its wooden shutters and capiz windows catching the afternoon glare. This is the Yusay-Consing Mansion, better known now as Molo Mansion, and stepping through its gate feels like crossing out of the traffic noise of Molo district into someone's parlor from a century ago.

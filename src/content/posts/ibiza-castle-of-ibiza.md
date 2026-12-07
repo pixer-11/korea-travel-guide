@@ -19,15 +19,15 @@ gallery: []
 place:
   id: ChIJvwbPqbFGmRIRkMtWbQIVzBw
   name: Castle of Ibiza
-  address: 'Carrer Bisbe Torres Mayans, 14, 07800 Eivissa, Illes Balears, Spain'
+  address: 'Plaça de la Catedral, 1, 07800 Eivissa, Illes Balears, Spain'
   rating: 4.7
-  userRatingsTotal: 8208
+  userRatingsTotal: 8328
   googleMapsUrl: >-
     https://maps.google.com/?cid=2075056628479478672&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 38.9067529
   lng: 1.4366501999999999
-  phone: '+34 971 39 92 32'
+  phone: +34 971 39 92 32
 tags:
   - ibiza
   - hidden gem
@@ -69,7 +69,7 @@ faq:
       especially if visiting in summer heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why Dalt Vila's summit is worth the climb

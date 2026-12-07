@@ -29,7 +29,7 @@ place:
     No. 71號, Zhongshan Rd, Minzu Village, Hualien City, Hualien County, Taiwan
     970
   rating: 4
-  userRatingsTotal: 3334
+  userRatingsTotal: 3383
   googleMapsUrl: >-
     https://maps.google.com/?cid=11632365269604150055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       Dongdamen Night Market area is within easy reach for food afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

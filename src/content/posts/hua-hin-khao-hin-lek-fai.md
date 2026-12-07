@@ -2,7 +2,7 @@
 title: 'Khao Hin Lek Fai: Hua Hin Travel Guide (4.3★)'
 description: >-
   Khao Hin Lek Fai is Hua Hin's hilltop viewpoint, a short but steep drive or
-  hike above town, open daily 6am–8pm. 4.3★ (2,072 reviews) — what visitors say,
+  hike above town, open daily 6am–8pm. 4.3★ (2,115 reviews) — what visitors say,
   hours, and tips.
 country: Thailand
 region: Hua Hin
@@ -27,7 +27,7 @@ place:
     527/3 ตำบล หัวหิน หัวเหล็กไฟ Tambon Hua Hin, Amphoe Hua Hin, Chang Wat
     Prachuap Khiri Khan 77110, Thailand
   rating: 4.3
-  userRatingsTotal: 2072
+  userRatingsTotal: 2115
   googleMapsUrl: >-
     https://maps.google.com/?cid=6398212877323731328&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -74,7 +74,7 @@ faq:
       it an easy add-on to a Hua Hin day rather than a half-day excursion.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

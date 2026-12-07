@@ -25,8 +25,8 @@ place:
   id: ChIJj6mupo6WyzsRWjNa1t_sdms
   name: Golconda Fort
   address: 'Khair Complex, Ibrahim Bagh, Hyderabad, Telangana 500008, India'
-  rating: 4.4
-  userRatingsTotal: 143568
+  rating: 4.5
+  userRatingsTotal: 145495
   googleMapsUrl: >-
     https://maps.google.com/?cid=7743637055428244314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       to see it with more breathing room.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 You feel Golconda before you see all of it. From the ticket gate near the Fateh Darwaza, the "Victory Gate," the path angles up through a scatter of studded iron doors designed to stop war elephants, and the granite underfoot is already worn smooth by six centuries of footsteps. Stand under the dome just inside the gate and clap once.
 

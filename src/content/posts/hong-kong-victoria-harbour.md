@@ -4,7 +4,7 @@ description: >-
   Victoria Harbour is Hong Kong's waterfront centerpiece, best seen from the
   Tsim Sha Tsui Promenade or the Central/Admiralty side around sunset, when the
   skyline lights up and the Symphony of Lights show runs nightly at 8pm. 4.6★
-  (5,721 reviews) — what visitors say, hours, and tips.
+  (5,967 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction
@@ -28,7 +28,7 @@ place:
   name: Victoria Harbour
   address: 'Admiralty, Hong Kong Island, Hong Kong'
   rating: 4.6
-  userRatingsTotal: 5721
+  userRatingsTotal: 5967
   googleMapsUrl: >-
     https://maps.google.com/?cid=15676829791910550695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       calmer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

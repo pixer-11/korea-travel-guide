@@ -2,7 +2,7 @@
 title: 'National Museum of the Philippines: Iloilo Travel Guide'
 description: >-
   The National Museum of the Philippines - Iloilo occupies the old Iloilo
-  customs house on Bonifacio Drive, right along the river esplanade. 4.7★ (169
+  customs house on Bonifacio Drive, right along the river esplanade. 4.7★ (182
   reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
@@ -30,7 +30,7 @@ place:
   name: National Museum of the Philippines - Iloilo
   address: 'PH39+8G4, Bonifacio Dr, Iloilo City Proper, Iloilo City, Iloilo, Philippines'
   rating: 4.7
-  userRatingsTotal: 169
+  userRatingsTotal: 182
   googleMapsUrl: >-
     https://maps.google.com/?cid=12260617749343480224&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       Saturday and Sunday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

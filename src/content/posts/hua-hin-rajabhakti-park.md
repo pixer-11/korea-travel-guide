@@ -3,7 +3,7 @@ title: 'Rajabhakti Park: Hua Hin Travel Guide (4.4★)'
 description: >-
   Rajabhakti Park is a military-built monument park south of Hua Hin centre,
   home to seven towering bronze statues of Thai kings, a small museum, and a
-  breezy seafront plaza. 4.4★ (11,108 reviews) — what visitors say, hours, and
+  breezy seafront plaza. 4.4★ (11,183 reviews) — what visitors say, hours, and
   tips.
 country: Thailand
 region: Hua Hin
@@ -27,7 +27,7 @@ place:
     FXX8+H8H, 8 Phet Kasem Rd, Tambon Nong Kae, Amphoe Hua Hin, Chang Wat
     Prachuap Khiri Khan 77110, Thailand
   rating: 4.4
-  userRatingsTotal: 11108
+  userRatingsTotal: 11183
   googleMapsUrl: >-
     https://maps.google.com/?cid=5103563836113227680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       half-day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

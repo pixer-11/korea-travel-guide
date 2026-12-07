@@ -1,15 +1,19 @@
 ---
 title: 'Wolmi Theme Park: Incheon Travel Guide'
-description: 'Wolmi Theme Park is a compact, old-school amusement park on Wolmido Island in Incheon''s Jung-gu, best reached via Incheon Station (Incheon Line 1) followed by a short taxi or bus ride.'
+description: >-
+  Wolmi Theme Park is a compact, old-school amusement park on Wolmido Island in
+  Incheon's Jung-gu, best reached via Incheon Station (Incheon Line 1) followed
+  by a short taxi or bus ride.
 region: Incheon
 country: South Korea
 category: attraction
 pubDate: 2026-07-21T00:00:00.000Z
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/29025250_oKCaJE1ggv9ZnHLkx_0sO9blsdmux7QZ_mQ-a3k3ooc.jpg"
-    credit: "Photo: Foursquare user content (Wolmi Theme Park (월미테마파크))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4c4af0489c8d2d7f376f3f6a"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/29025250_oKCaJE1ggv9ZnHLkx_0sO9blsdmux7QZ_mQ-a3k3ooc.jpg
+    credit: 'Photo: Foursquare user content (Wolmi Theme Park (월미테마파크))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4c4af0489c8d2d7f376f3f6a'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/29025250_E1gmsva8dhudPTTcj_v6icgQ5w1UqWQafIytgP7oMe0.jpg
@@ -24,7 +28,7 @@ place:
   name: Wolmi Theme Park
   address: '81 Wolmimunhwa-ro, Jung-gu, Incheon, South Korea'
   rating: 4
-  userRatingsTotal: 8143
+  userRatingsTotal: 8174
   googleMapsUrl: >-
     https://maps.google.com/?cid=5874050428522527237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +104,7 @@ faq:
       Chinatown and Jayu Park near Incheon Station make an easy add-on since
       they're all close to the same subway stop.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

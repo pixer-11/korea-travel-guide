@@ -1,8 +1,9 @@
 {
  "date": "2026-12-07",
- "spent": 5,
+ "spent": 40,
  "byJob": {
-  "publish": 5
+  "publish": 5,
+  "refresh": 35
  },
  "search": {
   "spent": 16,
@@ -10,5 +11,5 @@
    "overnight": 16
   }
  },
- "updated": "2026-12-07T08:05:30.398Z"
+ "updated": "2026-12-07T19:36:37.381Z"
 }

@@ -28,8 +28,8 @@ place:
   name: Maison Trang
   address: '24, 26 Võ Thị Sáu, Thuận Hóa, Huế 530000, Vietnam'
   rating: 4.8
-  userRatingsTotal: 4399
-  priceLevel: 1
+  userRatingsTotal: 4482
+  priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=4463079858273222996&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -104,7 +104,7 @@ faq:
       its popularity.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why Maison Trang Stands Out

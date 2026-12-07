@@ -1,6 +1,9 @@
 ---
 title: 'Haesong Ssambap: Where to Eat in Incheon'
-description: 'Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in Jung-gu, Incheon, near Incheon International Airport — a practical, satisfying stop before an early flight or right after landing.'
+description: >-
+  Haesong Ssambap is a large, well-known ssambap (leaf-wrap rice) restaurant in
+  Jung-gu, Incheon, near Incheon International Airport — a practical, satisfying
+  stop before an early flight or right after landing.
 country: South Korea
 region: Incheon
 category: restaurant
@@ -11,7 +14,7 @@ place:
   name: Haesong Ssambap
   address: '177 Gonghangseo-ro, Nambuk-dong, Jung-gu, Incheon, South Korea'
   rating: 4
-  userRatingsTotal: 2988
+  userRatingsTotal: 3005
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=10022234624646630729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -67,7 +70,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

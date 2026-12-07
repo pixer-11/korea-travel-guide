@@ -23,8 +23,8 @@ place:
   name: Vietnamese Food - Hue Local Food & FastFood 22 Restaurant (Huế)
   address: '22 Trần Huy Liệu, Phú Xuân, Huế 49000, Vietnam'
   rating: 4.9
-  userRatingsTotal: 2087
-  priceLevel: 1
+  userRatingsTotal: 2194
+  priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=17482862134830255862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -54,7 +54,12 @@ place:
 tags:
   - hue
   - street food
-quickAnswer: Head to 22 Trần Huy Liệu in Phú Xuân ward, a few minutes' walk from Hue's Citadel, for cheap, high-volume Vietnamese and Hue-style local food (rated 4.9 from over 2,000 reviews). It's a budget-friendly spot for a full meal of Hue specialties like bún bò Huế, bánh khoái, or com hen, and go at lunch or early evening when turnover keeps everything fresh.
+quickAnswer: >-
+  Head to 22 Trần Huy Liệu in Phú Xuân ward, a few minutes' walk from Hue's
+  Citadel, for cheap, high-volume Vietnamese and Hue-style local food (rated 4.9
+  from over 2,000 reviews). It's a budget-friendly spot for a full meal of Hue
+  specialties like bún bò Huế, bánh khoái, or com hen, and go at lunch or early
+  evening when turnover keeps everything fresh.
 faq:
   - q: Where exactly is this restaurant located?
     a: >-
@@ -84,7 +89,7 @@ faq:
       the same riverbank, making it easy to combine a meal here with
       sightseeing.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

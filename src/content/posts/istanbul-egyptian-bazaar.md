@@ -27,7 +27,7 @@ place:
   name: Egyptian Bazaar
   address: 'Rüstem Paşa, 34116 Fatih/İstanbul, Türkiye'
   rating: 4.5
-  userRatingsTotal: 191487
+  userRatingsTotal: 195121
   googleMapsUrl: >-
     https://maps.google.com/?cid=4952815606638334045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       Bazaar leans toward jewelry, textiles, and antiques.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

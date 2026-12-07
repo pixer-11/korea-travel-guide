@@ -3,7 +3,7 @@ title: 'Incheon Grand Park: Travel Guide (4.5★)'
 description: >-
   Incheon Grand Park is a big, hilly city park in Namdong-gu combining a free
   zoo, a botanical garden, ponds and wide lawns — worth two to four hours. 4.5★
-  (6,754 reviews) — what visitors say, hours, and tips.
+  (6,787 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Incheon
 category: attraction
@@ -22,7 +22,7 @@ place:
   name: Incheon Grand Park
   address: '236 Munemi-ro, Namdong-gu, Incheon, South Korea'
   rating: 4.5
-  userRatingsTotal: 6754
+  userRatingsTotal: 6787
   googleMapsUrl: >-
     https://maps.google.com/?cid=9858616721135377774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       Yes, though spring blossoms and autumn foliage are the visual highlights.
       Summer is hot with limited shade, so mornings are best in July and August.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

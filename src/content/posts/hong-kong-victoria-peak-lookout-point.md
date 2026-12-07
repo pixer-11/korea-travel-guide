@@ -20,8 +20,8 @@ place:
   id: ChIJ1TYmbAT_AzQRloNtDotRBxo
   name: Victoria Peak Lookout Point
   address: 'The Peak, Hong Kong Island, Hong Kong'
-  rating: 4.4
-  userRatingsTotal: 82
+  rating: 4.5
+  userRatingsTotal: 86
   googleMapsUrl: >-
     https://maps.google.com/?cid=1875557427507463062&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       or 15-20 minutes for a quick look at the main viewpoint.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

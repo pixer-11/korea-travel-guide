@@ -4,7 +4,7 @@ title: >-
   Our Lady of Candles: Iloilo Travel Guide
 description: >-
   Jaro Metropolitan Cathedral sits in Jaro plaza, Iloilo City, and is free to
-  enter. 4.7★ (1,771 reviews) — what visitors say, hours, and tips.
+  enter. 4.7★ (1,807 reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction
@@ -31,9 +31,9 @@ place:
   name: >-
     Jaro Metropolitan Cathedral of St. Elizabeth of Hungary & National Shrine of
     Our Lady of Candles
-  address: 'PHF4+GH3, Jaro, Iloilo City, 5000 Iloilo, Philippines'
+  address: 'PHF4+FH3, Jaro, Iloilo City, 5000 Iloilo, Philippines'
   rating: 4.7
-  userRatingsTotal: 1771
+  userRatingsTotal: 1807
   googleMapsUrl: >-
     https://maps.google.com/?cid=7054453812962060482&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       trees, and several preserved ancestral houses reflecting Jaro's
       colonial-era heritage.
 aiGenerated: true
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 You spot the bell tower before you spot the church itself. It stands across the road from the main façade, not attached to it, a detail that trips up almost every first-time visitor to Jaro.
 

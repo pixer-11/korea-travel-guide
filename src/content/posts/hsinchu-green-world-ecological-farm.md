@@ -1,9 +1,9 @@
 ---
-title: 'Green World Ecological Farm: Hsinchu Travel Guide (4.6★)'
+title: 'Green World Ecological Farm: Hsinchu Travel Guide (4.5★)'
 description: >-
   Green World Ecological Farm is a large open-air wildlife park and botanical
-  garden in Beipu Township, about 40–50 minutes by car from Hsinchu city. 4.6★
-  (32,673 reviews) — what visitors say, hours, and tips.
+  garden in Beipu Township, about 40–50 minutes by car from Hsinchu city. 4.5★
+  (31,145 reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Hsinchu
 category: hidden-gem
@@ -26,8 +26,8 @@ place:
   id: ChIJE4DOdplIaDQRONNfLcJwi9A
   name: Green World Ecological Farm
   address: '314, Taiwan, Hsinchu County, Beipu Township, 大湖村尾隘子7鄰20號'
-  rating: 4.6
-  userRatingsTotal: 32673
+  rating: 4.5
+  userRatingsTotal: 31145
   googleMapsUrl: >-
     https://maps.google.com/?cid=15027228560939012920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

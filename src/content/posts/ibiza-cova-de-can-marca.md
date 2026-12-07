@@ -28,7 +28,7 @@ place:
     Cueva de Can Marsa, Port de Balansat, 07815 Puerto de San Miguel - Ibiza,
     Illes Balears, Spain
   rating: 4.1
-  userRatingsTotal: 4969
+  userRatingsTotal: 5101
   googleMapsUrl: >-
     https://maps.google.com/?cid=11930376678264467314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       the entrance cover a quick coffee or snack.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 You reach Cova de Can Marçà by driving down through the pine-covered hills above Port de Sant Miquel, on Ibiza's north coast, until the road dead-ends near the bay. From the car park, a path cut into the cliff face leads to the cave mouth, already you feel the temperature drop and hear water dripping somewhere below. This isn't a natural show cave in the polished, artificial sense; it's a genuine former smugglers' hideout, and that history is stitched into everything you walk past.

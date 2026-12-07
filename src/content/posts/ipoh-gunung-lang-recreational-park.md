@@ -25,7 +25,7 @@ place:
   name: Gunung Lang Recreational Park
   address: 'Jalan Damai, 30100 Ipoh, Perak, Malaysia'
   rating: 4.1
-  userRatingsTotal: 10850
+  userRatingsTotal: 10930
   googleMapsUrl: >-
     https://maps.google.com/?cid=5210701487701794960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       Ipoh's limestone hills.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

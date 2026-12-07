@@ -2,7 +2,7 @@
 title: 'Hsinchu Zoo: Travel Guide (4.1★)'
 description: >-
   Hsinchu Zoo, inside Hsinchu Park in the East District, is Taiwan's oldest zoo
-  — small enough to see in 90 minutes to 2 hours. 4.1★ (19,765 reviews) — what
+  — small enough to see in 90 minutes to 2 hours. 4.1★ (20,073 reviews) — what
   visitors say, hours, and tips.
 country: Taiwan
 region: Hsinchu
@@ -20,7 +20,7 @@ place:
   name: Hsinchu Zoo
   address: '300, Taiwan, Hsinchu City, East District, Gongyuan Village, 食品路66號'
   rating: 4.1
-  userRatingsTotal: 19765
+  userRatingsTotal: 20073
   googleMapsUrl: >-
     https://maps.google.com/?cid=7300429280064920527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       tower, and shaded lawns worth combining into a half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

@@ -19,7 +19,7 @@ place:
   name: Han Chin Pet Soo
   address: '3, Jalan Bijeh Timah, 30100 Ipoh, Perak, Malaysia'
   rating: 4.7
-  userRatingsTotal: 1145
+  userRatingsTotal: 1170
   googleMapsUrl: >-
     https://maps.google.com/?cid=2683347516235184564&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       distance for a combined half-day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 You almost walk past it. On Jalan Bijeh Timah, literally "Tin Ore Street", in Ipoh's old town, Han Chin Pet Soo hides behind a plain, colonial-era shophouse facade with a modest signboard, giving no hint that behind the door is one of the most atmospheric small museums in Malaysia. There's no queue snaking out front, no ticket booth blaring signage. You knock, or arrive for your booked slot, and someone lets you in.
 

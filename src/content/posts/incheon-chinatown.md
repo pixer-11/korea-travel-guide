@@ -27,7 +27,7 @@ place:
   name: Incheon Chinatown
   address: '12-17 Chinatown-ro 26beon-gil, Jung-gu, Incheon, South Korea'
   rating: 4
-  userRatingsTotal: 13334
+  userRatingsTotal: 13460
   googleMapsUrl: >-
     https://maps.google.com/?cid=10949434055960441801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       the uphill walk to Jayu Park more comfortable than summer's heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

@@ -27,7 +27,7 @@ place:
   name: Songdo Central Park
   address: '160 Convensia-daero, Yeonsu-gu, Incheon, South Korea'
   rating: 4.5
-  userRatingsTotal: 6142
+  userRatingsTotal: 6226
   googleMapsUrl: >-
     https://maps.google.com/?cid=16093307205238936118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       of the park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

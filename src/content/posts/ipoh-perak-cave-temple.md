@@ -2,7 +2,7 @@
 title: 'Perak Cave Temple: Ipoh Travel Guide (4.4★)'
 description: >-
   Perak Cave Temple (Perak Tong) sits on Jalan Kuala Kangsar just north of
-  central Ipoh, open daily 8am–4:30pm. 4.4★ (3,867 reviews) — what visitors say,
+  central Ipoh, open daily 8am–4:30pm. 4.4★ (3,971 reviews) — what visitors say,
   hours, and tips.
 country: Malaysia
 region: Ipoh
@@ -32,7 +32,7 @@ place:
   name: Perak Cave Temple
   address: 'Jln. Kuala Kangsar, Kawasan Perindustrian Tasek, 31400 Ipoh, Perak, Malaysia'
   rating: 4.4
-  userRatingsTotal: 3867
+  userRatingsTotal: 3971
   googleMapsUrl: >-
     https://maps.google.com/?cid=17058320608514305940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       half-day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

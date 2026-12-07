@@ -3,7 +3,7 @@ title: 'Molo Plaza: Iloilo Travel Guide (4.5★)'
 description: >-
   Molo Plaza is a small, marble-paved park in Iloilo City's Molo district, built
   around a neoclassical rotunda and facing the striking twin-spired Molo Church.
-  4.5★ (1,187 reviews) — what visitors say, hours, and tips.
+  4.5★ (1,204 reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction
@@ -29,7 +29,7 @@ place:
   name: Molo Plaza
   address: 'MGWV+RJ5, San Pedro St, Molo, Iloilo City, 5000 Iloilo, Philippines'
   rating: 4.5
-  userRatingsTotal: 1187
+  userRatingsTotal: 1204
   googleMapsUrl: >-
     https://maps.google.com/?cid=6591444033975578963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       plaza and church.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 You feel Molo before you see it, the traffic noise of the Molo-Arevalo road thins out, and the street opens onto a square of pale marble and old acacia trees. At the center sits a domed rotunda, its columns and balustrades gone slightly gray with age, ringed by benches where old men read newspapers and vendors push carts of taho and boiled peanuts.
 

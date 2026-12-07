@@ -8,10 +8,12 @@ region: Hue
 category: attraction
 pubDate: '2026-07-22T09:29:23.776Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg/1920px-Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg/1920px-Gate_in_Imperial_City%2C_Hu%E1%BA%BF_%28III%29.jpg
   credit: 'Photo: Supanut Arunoprayote / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Gate_in_Imperial_City,_Hu%E1%BA%BF_(III).jpg
 gallery:
   - url: >-
       https://fastly.4sqi.net/img/general/original/3709928_NCzU6P02oFeigsVn9CZK_HBca5Y49q7yAdNMExSyCic.jpg
@@ -23,7 +25,7 @@ place:
   name: Hue Imperial City
   address: 'Huế, Hue, Vietnam'
   rating: 4.6
-  userRatingsTotal: 24208
+  userRatingsTotal: 24910
   googleMapsUrl: >-
     https://maps.google.com/?cid=4713272375747801587&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +78,7 @@ faq:
       in the Forbidden Purple City ruins.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

@@ -1,41 +1,48 @@
 ---
-title: "Iloilo City Garden of Love: Travel Guide"
-description: "Iloilo City Garden of Love is a small, under-the-radar park in La Paz, Iloilo City, open daily 6:00 AM–9:30 PM."
-country: "Philippines"
-region: "Iloilo"
-category: "hidden-gem"
-pubDate: "2026-08-12T09:48:03.241Z"
+title: 'Iloilo City Garden of Love: Travel Guide'
+description: >-
+  Iloilo City Garden of Love is a small, under-the-radar park in La Paz, Iloilo
+  City, open daily 6:00 AM–9:30 PM.
+country: Philippines
+region: Iloilo
+category: hidden-gem
+pubDate: '2026-08-12T09:48:03.241Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_03.jpg/3840px-Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_03.jpg"
-  credit: "Photo: OnlyJanz / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_03.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_03.jpg/3840px-Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_03.jpg
+  credit: 'Photo: OnlyJanz / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_03.jpg
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_01.jpg/3840px-Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_01.jpg"
-    credit: "Photo: OnlyJanz / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_01.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_01.jpg/3840px-Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_01.jpg
+    credit: 'Photo: OnlyJanz / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Floral_Wonders_at_the_Iloilo_City_Garden_of_Love_01.jpg
 place:
-  id: "ChIJ50vEuKPlrjMRceDn994Iz1I"
-  name: "Iloilo City Garden of Love"
-  address: "PH26+V3Q, La Paz, Iloilo City, Iloilo, Philippines"
+  id: ChIJ50vEuKPlrjMRceDn994Iz1I
+  name: Iloilo City Garden of Love
+  address: 'PH26+V3Q, La Paz, Iloilo City, Iloilo, Philippines'
   rating: 4.5
-  userRatingsTotal: 78
-  googleMapsUrl: "https://maps.google.com/?cid=5966997785024127089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 79
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5966997785024127089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 10.7022163
   lng: 122.56024250000002
-  phone: "+63 33 333 1111"
+  phone: +63 33 333 1111
   openingHours:
-    - "Monday: 6:00 AM – 9:30 PM"
-    - "Tuesday: 6:00 AM – 9:30 PM"
-    - "Wednesday: 6:00 AM – 9:30 PM"
-    - "Thursday: 6:00 AM – 9:30 PM"
-    - "Friday: 6:00 AM – 9:30 PM"
-    - "Saturday: 6:00 AM – 9:30 PM"
-    - "Sunday: 6:00 AM – 9:30 PM"
+    - 'Monday: 6:00 AM – 9:30 PM'
+    - 'Tuesday: 6:00 AM – 9:30 PM'
+    - 'Wednesday: 6:00 AM – 9:30 PM'
+    - 'Thursday: 6:00 AM – 9:30 PM'
+    - 'Friday: 6:00 AM – 9:30 PM'
+    - 'Saturday: 6:00 AM – 9:30 PM'
+    - 'Sunday: 6:00 AM – 9:30 PM'
   busyness:
-    updated: 2026-08-12
+    updated: 2026-08-12T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -51,24 +58,39 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_49317a493439396e446563524d6a726c504b75457630354a496843"
+    venueId: ven_49317a493439396e446563524d6a726c504b75457630354a496843
 tags:
-  - "iloilo"
-  - "hidden gem"
-quickAnswer: "Iloilo City Garden of Love is a small, under-the-radar park in La Paz, Iloilo City, open daily 6:00 AM–9:30 PM. Go on a weekday morning between 7am and 8am for near-total quiet, or a weekend late morning (10am–1pm) if you want the space mostly to yourself. Budget 30–45 minutes — it's a pocket park, not a half-day outing."
+  - iloilo
+  - hidden gem
+quickAnswer: >-
+  Iloilo City Garden of Love is a small, under-the-radar park in La Paz, Iloilo
+  City, open daily 6:00 AM–9:30 PM. Go on a weekday morning between 7am and 8am
+  for near-total quiet, or a weekend late morning (10am–1pm) if you want the
+  space mostly to yourself. Budget 30–45 minutes — it's a pocket park, not a
+  half-day outing.
 faq:
-  - q: "How do I get to Iloilo City Garden of Love?"
-    a: "It's located at PH26+V3Q in La Paz, Iloilo City. The easiest way is by tricycle or a ride-hailing app like Grab from central Iloilo City or the Esplanade — it's a short, cheap trip."
-  - q: "Is there an entrance fee?"
-    a: "No ticket booth or fee is required; it's a free, open public park."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays between 7am and 8am are calmest. On weekends, 10am–1pm is quieter than the evening rush, which builds between 5pm and 9pm."
-  - q: "How long should I plan to spend there?"
-    a: "30 to 45 minutes is enough — it's a small neighborhood garden, not a large park, so most visitors treat it as a quick stop."
-  - q: "What's nearby worth combining with a visit?"
-    a: "La Paz Public Market and several original La Paz batchoy eateries are just a few minutes away by tricycle, making a natural pairing with the garden."
+  - q: How do I get to Iloilo City Garden of Love?
+    a: >-
+      It's located at PH26+V3Q in La Paz, Iloilo City. The easiest way is by
+      tricycle or a ride-hailing app like Grab from central Iloilo City or the
+      Esplanade — it's a short, cheap trip.
+  - q: Is there an entrance fee?
+    a: 'No ticket booth or fee is required; it''s a free, open public park.'
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays between 7am and 8am are calmest. On weekends, 10am–1pm is quieter
+      than the evening rush, which builds between 5pm and 9pm.
+  - q: How long should I plan to spend there?
+    a: >-
+      30 to 45 minutes is enough — it's a small neighborhood garden, not a large
+      park, so most visitors treat it as a quick stop.
+  - q: What's nearby worth combining with a visit?
+    a: >-
+      La Paz Public Market and several original La Paz batchoy eateries are just
+      a few minutes away by tricycle, making a natural pairing with the garden.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-07'
 ---
 ## Why go
 

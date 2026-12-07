@@ -25,7 +25,7 @@ place:
   name: Chowmahalla Palace
   address: '20-4-236, Khilwath Rd, Khilwat, Hyderabad, Telangana 500002, India'
   rating: 4.4
-  userRatingsTotal: 52997
+  userRatingsTotal: 53874
   googleMapsUrl: >-
     https://maps.google.com/?cid=5609749306868100072&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -39,7 +39,7 @@ place:
     - 'Friday: Closed'
     - 'Saturday: 10:00 AM – 5:00 PM'
     - 'Sunday: 10:00 AM – 5:00 PM'
-  phone: '+91 40 2452 2032'
+  phone: +91 40 2452 2032
 tags:
   - hyderabad
   - top attraction
@@ -78,7 +78,7 @@ faq:
       current opening schedule before you plan your visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go

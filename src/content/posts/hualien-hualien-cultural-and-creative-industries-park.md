@@ -3,7 +3,7 @@ title: 'Hualien Cultural and Creative Industries Park: Travel Guide'
 description: >-
   Hualien Cultural and Creative Industries Park is a cluster of early-1900s
   Japanese-era winery warehouses turned into red-brick galleries, craft shops
-  and industrial-style cafés in central Hualien City. 4.1★ (12,815 reviews) —
+  and industrial-style cafés in central Hualien City. 4.1★ (12,964 reviews) —
   what visitors say, hours, and tips.
 country: Taiwan
 region: Hualien
@@ -27,7 +27,7 @@ place:
     No. 144號, Zhonghua Rd, Zhugong Village, Hualien City, Hualien County, Taiwan
     970
   rating: 4.1
-  userRatingsTotal: 12815
+  userRatingsTotal: 12964
   googleMapsUrl: >-
     https://maps.google.com/?cid=9879545460223302655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       and galleries rather than just walk past the buildings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-07'
 ---
 
 ## Why go
