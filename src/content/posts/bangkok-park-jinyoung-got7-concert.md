@@ -14,16 +14,6 @@ eventPerformer:
   name: Park Jinyoung
   kind: person
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/8/83/Got7_on_the_red_carpet_of_2018_Asia_Artist_Awards%28AAA%29%2C_28_November_2018_02.jpg
-  credit: 'Photo: 뉴스인스타 (NEWSINSTAR) / Wikimedia Commons (CC BY 3.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Got7_on_the_red_carpet_of_2018_Asia_Artist_Awards(AAA),_28_November_2018_02.jpg
-  focus:
-    x: 51
-    'y': 18
-    top: 10
-    bottom: 25
 gallery: []
 tags:
   - bangkok

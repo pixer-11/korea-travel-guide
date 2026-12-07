@@ -17,14 +17,6 @@ eventOffers:
   free: true
   currency: AUD
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Australia_Day_2013_Perth_39.jpg/3840px-Australia_Day_2013_Perth_39.jpg
-  credit: 'Photo: Kaoz69 / Wikimedia Commons (CC BY-SA 3.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Australia_Day_2013_Perth_39.jpg
-  focus:
-    x: 50
-    'y': 30
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Australia_Day_exhibit_2014%2C_near_Brisbane%2C_Australia_-_panoramio.jpg
     credit: 'Photo: zpunout / Wikimedia Commons (CC BY-SA 3.0)'

@@ -14,16 +14,6 @@ eventOffers:
   free: true
   currency: EUR
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Capodanno_con_Fedez_%2824559990297%29.jpg/3840px-Capodanno_con_Fedez_%2824559990297%29.jpg
-  credit: 'Photo: Città di Parma / Wikimedia Commons (CC BY-SA 2.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Capodanno_con_Fedez_(24559990297).jpg
-  focus:
-    x: 53
-    'y': 19
-    top: 10
-    bottom: 27
 gallery: []
 tags:
   - rome

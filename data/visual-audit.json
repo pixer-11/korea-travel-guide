@@ -3617,9 +3617,9 @@
  },
  "bangkok-park-jinyoung-got7-concert\u0001https://upload.wikimedia.org/wikipedia/commons/8/83/Got7_on_the_red_carpet_of_2018_Asia_Artist_Awards%28AAA%29%2C_28_November_2018_02.jpg": {
   "slug": "bangkok-park-jinyoung-got7-concert",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Shows GOT7 members, including performer, acceptable anywhere",
-  "at": "2026-12-06T20:52:54.115Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"got7\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T08:52:40.592Z"
  },
  "bangkok-piscari\u0001https://fastly.4sqi.net/img/general/original/31993_8tuWXJcVJqpculA9v6SX11yv5th72fq_x5rV15Gzc3g.jpg": {
   "slug": "bangkok-piscari",
@@ -20465,9 +20465,9 @@
  },
  "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": {
   "slug": "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Concert venue interior, blue stage lighting, large crowd",
-  "at": "2026-12-06T21:25:36.029Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"blue\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T08:52:40.737Z"
  },
  "kuala-lumpur-bobby-s-burgers\u0001https://fastly.4sqi.net/img/general/original/1383771403_pfvNlwL5tIpMt3GhBCYNyCF2goj9KrlfaGpDIX1AVrM.jpg": {
   "slug": "kuala-lumpur-bobby-s-burgers",
@@ -21893,9 +21893,9 @@
  },
  "lille-k-pop-forever-lille\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
   "slug": "lille-k-pop-forever-lille",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer portrait, acceptable hero for K-pop event",
-  "at": "2026-12-06T20:53:06.429Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T08:52:40.890Z"
  },
  "lima-agua-marina-lima\u0001https://upload.wikimedia.org/wikipedia/commons/9/90/Concierto-agua-marina-piura-2024.jpg": {
   "slug": "lima-agua-marina-lima",
@@ -33553,9 +33553,9 @@
  },
  "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Capodanno_con_Fedez_%2824559990297%29.jpg/3840px-Capodanno_con_Fedez_%2824559990297%29.jpg": {
   "slug": "rome-capodanno-new-year-s-eve-celebrations-across-italy",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Concert performer on stage, valid event imagery",
-  "at": "2026-12-06T20:54:36.976Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"capodanno\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T08:52:41.043Z"
  },
  "rome-colosseum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Colosseum_in_Rome-April_2007-1-_copie_2B.jpg/1920px-Colosseum_in_Rome-April_2007-1-_copie_2B.jpg": {
   "slug": "rome-colosseum",
@@ -38962,9 +38962,9 @@
  },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Australia_Day_2013_Perth_39.jpg/3840px-Australia_Day_2013_Perth_39.jpg": {
   "slug": "sydney-australia-day",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Fireworks over harbour match Australia Day Sydney event",
-  "at": "2026-12-06T20:59:22.925Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"australia\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T08:52:41.190Z"
  },
  "sydney-australian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Australian_Museum%2C_Sydney-William_Street_view.jpg/1920px-Australian_Museum%2C_Sydney-William_Street_view.jpg": {
   "slug": "sydney-australian-museum",
