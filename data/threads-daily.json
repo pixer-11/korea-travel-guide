@@ -138,27 +138,30 @@
     "milan-milan-fashion-week-men-s-milano-moda-uomo",
     "jumeirah-dubai-old-village",
     "bali-chai-of-the-tiger-indian-street-food",
-    "chiayi-2026-chiayi-city-international-band-festival"
+    "chiayi-2026-chiayi-city-international-band-festival",
+    "kalibo-ati-atihan-festival"
   ],
-  "lastSentDay": "2026-12-07",
+  "lastSentDay": "2026-12-08",
   "material": {
-    "day": "2026-12-07",
-    "slug": "chiayi-2026-chiayi-city-international-band-festival",
-    "title": "2026 Chiayi City International Band Festival: Dates, Tickets & Venue (Chiayi)",
+    "day": "2026-12-08",
+    "slug": "kalibo-ati-atihan-festival",
+    "title": "Ati-Atihan Festival: Dates, Tickets & Venue (Kalibo)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-07-chiayi-2026-chiayi-city-international-band-festival-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-07-chiayi-2026-chiayi-city-international-band-festival-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-4.jpg"
     ],
-    "igCaption": "Two weeks of marching bands take over Chiayi's streets, from school and community ensembles to overseas guests, running straight through New Year's into 2027. Grab a stool, find a spot near the Central Fountain, and don't forget the turkey rice after the show.\n\n#Chiayi #Taiwan #events #travel #wanderatlas #BandFestival #TaiwanTravel #StreetPerformance #AsiaTravel\n📷 Photo: Mk2010 / Wikimedia Commons (CC BY-SA 4.0) (edited)",
-    "thOption": "The 2026 Chiayi International Band Festival runs right into New Year's, straight through January 1, 2027. Would you brave the crowds for a street-side view of drumlines and brass in matching uniforms?",
-    "link": "https://wanderatlasguides.com/posts/chiayi-2026-chiayi-city-international-band-festival/"
+    "igCaption": "Drums, soot-blackened dancers, and a candlelit procession for the Santo Niño — Kalibo's Ati-Atihan Festival turns the whole town into one long parade. The 2027 edition runs January 11–18, peaking on Sunday the 17th.\n\n#Kalibo #Philippines #events #travel #wanderatlas #AtiAtihan #TravelPH #FestivalTravel #SantoNiño\n📷 Photo: Mike A. Kouklis / Wikimedia Commons (CC BY-SA 3.0) (edited)\n📷 Photo: Elisolidum / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Kremlin28 / Wikimedia Commons (CC BY-SA 4.0) (edited)",
+    "thOption": "Ati-Atihan's chant is \"Hala bira! Puera pasma!\" — would you shout it back and let a stranger blacken your face with soot?",
+    "link": "https://wanderatlasguides.com/posts/kalibo-ati-atihan-festival/"
   },
   "social": {
-    "thDay": "2026-12-07",
-    "thId": "17952056316367690",
+    "thDay": "2026-12-08",
+    "thId": "18128582407709630",
     "igDay": "2026-12-07",
     "igId": "18074493029628576",
-    "thSlug": "chiayi-2026-chiayi-city-international-band-festival",
+    "thSlug": "kalibo-ati-atihan-festival",
     "igSlug": "chiayi-2026-chiayi-city-international-band-festival",
     "history": [
       {
@@ -1142,7 +1145,17 @@
       {
         "day": "2026-12-01",
         "slug": "barcelona-jay-wheeler-concert",
-        "thId": "18112569929249958"
+        "thId": "18112569929249958",
+        "insights": {
+          "at": "2026-12-08",
+          "th": {
+            "views": 0,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-02",
@@ -1176,6 +1189,11 @@
         "slug": "chiayi-2026-chiayi-city-international-band-festival",
         "thId": "17952056316367690",
         "igId": "18074493029628576"
+      },
+      {
+        "day": "2026-12-08",
+        "slug": "kalibo-ati-atihan-festival",
+        "thId": "18128582407709630"
       }
     ]
   }
