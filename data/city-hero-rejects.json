@@ -782,5 +782,9 @@
  "Ras Al Khaimah\u0001https://upload.wikimedia.org/wikipedia/commons/2/2c/Magnificent_Skyline_on_route_to_Ras_Al_Khaimah.jpg": {
   "reason": "Generic sky/desert view, not representative of Ras Al Khaimah",
   "at": "2026-12-06T21:32:39.669Z"
+ },
+ "cover:Lille\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lille%2C_Vieux_Lille%2C_Sphynx_du_temple_de_la_rue_Thiers.jpg/1280px-Lille%2C_Vieux_Lille%2C_Sphynx_du_temple_de_la_rue_Thiers.jpg": {
+  "reason": "Close-up of decorative relief, not a representative city view",
+  "at": "2026-12-07T20:41:46.426Z"
  }
 }
