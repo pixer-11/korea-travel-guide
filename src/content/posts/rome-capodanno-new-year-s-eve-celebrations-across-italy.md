@@ -14,7 +14,6 @@ eventOffers:
   free: true
   currency: EUR
 eventFactsAsked: true
-gallery: []
 tags:
   - rome
   - event
@@ -32,6 +31,14 @@ faq:
     a: The cenone dinner traditionally ends with lentils, which stand for money in the new year, served with cotechino or zampone pork sausage. People toast midnight with spumante, and many wear red underwear for luck.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg/3840px-Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg
+  credit: 'Photo: Sonse / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Circus_Maximus_%E2%80%A2_Circo_Massimo_(46813512141).jpg
+  focus:
+    x: 60
+    'y': 45
 ---
 
 ## A countdown on an ancient racetrack

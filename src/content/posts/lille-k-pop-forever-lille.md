@@ -17,7 +17,6 @@ eventPerformer:
   name: K-Pop Forever!
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - lille
   - event
@@ -35,6 +34,14 @@ faq:
     a: In December the Christmas market on Place Rihour and the big wheel on the Grand'Place are both about 15 minutes' walk away. The Flemish brasseries of Vieux-Lille are close too, for a meal before the show.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Z%C3%A9nith_de_Lille_2014.JPG/3840px-Z%C3%A9nith_de_Lille_2014.JPG
+  credit: 'Photo: Gabrielle Lédé / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Z%C3%A9nith_de_Lille_2014.JPG
+  focus:
+    x: 60
+    'y': 40
 ---
 
 ## A tribute show built on the choruses

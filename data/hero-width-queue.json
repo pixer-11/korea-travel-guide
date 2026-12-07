@@ -4144,48 +4144,53 @@
   "ras-al-khaimah-raknye-new-year-s-eve-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Mountain_view%2C_Jebel_Jais_Ras_al_Khaimah%2C_UAE.jpg/3840px-Mountain_view%2C_Jebel_Jais_Ras_al_Khaimah%2C_UAE.jpg": 3840,
   "santa-maria-del-mar-santa-maria-7-5k-run-by-tottus\u0001https://upload.wikimedia.org/wikipedia/commons/0/05/Santa_Mar%C3%ADa_del_Mar_2.JPG": 2556,
   "singapore-doh-kyung-soo-day-off-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/Entrance_to_the_Singapore_Indoor_Stadium.jpg": 1260,
-  "tbilisi-lado-gudiashvili-exhibition-hall\u0001https://fastly.4sqi.net/img/general/original/68998061_JtxCWCI_TvAOll-E9gWrxHRX0P9V0PYsRtNSlpCFX8c.jpg": 1920
+  "tbilisi-lado-gudiashvili-exhibition-hall\u0001https://fastly.4sqi.net/img/general/original/68998061_JtxCWCI_TvAOll-E9gWrxHRX0P9V0PYsRtNSlpCFX8c.jpg": 1920,
+  "bangkok-park-jinyoung-got7-concert\u0001https://upload.wikimedia.org/wikipedia/commons/6/62/Got7_in_2017.jpg": 2000,
+  "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/8/89/Z.TAO_at_IS_BLUE_Concert%2C_2019.jpg": 3024,
+  "lille-k-pop-forever-lille\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Z%C3%A9nith_de_Lille_2014.JPG/3840px-Z%C3%A9nith_de_Lille_2014.JPG": 3840,
+  "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg/3840px-Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg": 3840,
+  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Australia_Day.jpg": 2000
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
    "width": 1080,
-   "attempts": 18,
-   "nextTry": "2026-12-07",
+   "attempts": 19,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "ajman-souryana-restaurant-and-cafe": {
    "width": 1100,
-   "attempts": 18,
-   "nextTry": "2026-12-07",
+   "attempts": 19,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "hue-maison-trang": {
    "width": 1080,
-   "attempts": 18,
-   "nextTry": "2026-12-07",
+   "attempts": 19,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "jeonju-jeonju-hanok-village-cafe-masirange": {
    "width": 1080,
-   "attempts": 18,
-   "nextTry": "2026-12-07",
+   "attempts": 19,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "phuket-day-night-of-phuket": {
    "width": 1080,
-   "attempts": 18,
-   "nextTry": "2026-12-07",
+   "attempts": 19,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "provence-lavender-sunflower-field": {
    "width": 1080,
-   "attempts": 18,
-   "nextTry": "2026-12-07",
+   "attempts": 19,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
@@ -4198,8 +4203,8 @@
   },
   "el-nido-taraw-cliff": {
    "width": 960,
-   "attempts": 17,
-   "nextTry": "2026-12-07",
+   "attempts": 18,
+   "nextTry": "2026-12-14",
    "flaggedAt": "2026-08-10",
    "lastResult": "no-wider"
   },
@@ -4699,5 +4704,5 @@
    "flaggedAt": "2026-12-06"
   }
  },
- "updated": "2026-12-07T08:53:30.030Z"
+ "updated": "2026-12-07T19:39:58.516Z"
 }

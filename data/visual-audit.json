@@ -3615,6 +3615,12 @@
   "reasonKo": "국립박물관이 아닌 불교사찰",
   "at": "2026-08-05T14:59:21.362Z"
  },
+ "bangkok-park-jinyoung-got7-concert\u0001https://upload.wikimedia.org/wikipedia/commons/6/62/Got7_in_2017.jpg": {
+  "slug": "bangkok-park-jinyoung-got7-concert",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Group performance on stage, plausible concert act",
+  "at": "2026-12-07T19:36:10.333Z"
+ },
  "bangkok-park-jinyoung-got7-concert\u0001https://upload.wikimedia.org/wikipedia/commons/8/83/Got7_on_the_red_carpet_of_2018_Asia_Artist_Awards%28AAA%29%2C_28_November_2018_02.jpg": {
   "slug": "bangkok-park-jinyoung-got7-concert",
   "verdict": "MISMATCH",
@@ -20463,6 +20469,12 @@
   "reason": "event publish gate: BIGBANG members performing on concert stage",
   "at": "2026-11-29T20:53:02.316Z"
  },
+ "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/8/89/Z.TAO_at_IS_BLUE_Concert%2C_2019.jpg": {
+  "slug": "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Concert performer on stage at venue event",
+  "at": "2026-12-07T19:36:54.149Z"
+ },
  "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": {
   "slug": "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur",
   "verdict": "MISMATCH",
@@ -21896,6 +21908,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-07T08:52:40.890Z"
+ },
+ "lille-k-pop-forever-lille\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Z%C3%A9nith_de_Lille_2014.JPG/3840px-Z%C3%A9nith_de_Lille_2014.JPG": {
+  "slug": "lille-k-pop-forever-lille",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Zénith de Lille venue exterior, correct location",
+  "at": "2026-12-07T19:37:16.354Z"
  },
  "lima-agua-marina-lima\u0001https://upload.wikimedia.org/wikipedia/commons/9/90/Concierto-agua-marina-piura-2024.jpg": {
   "slug": "lima-agua-marina-lima",
@@ -33551,11 +33569,23 @@
   "reason": "performer upgrade: Bob Dylan tour shirt, concert crowd, relevant event photo",
   "at": "2026-10-08T14:52:21.337Z"
  },
+ "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/6/6e/Rome_%28IT%29%2C_Circus_Maximus_--_2013_--_3354.jpg": {
+  "slug": "rome-capodanno-new-year-s-eve-celebrations-across-italy",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ancient ruins, not Circus Maximus event or venue view",
+  "at": "2026-12-07T19:37:47.770Z"
+ },
  "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Capodanno_con_Fedez_%2824559990297%29.jpg/3840px-Capodanno_con_Fedez_%2824559990297%29.jpg": {
   "slug": "rome-capodanno-new-year-s-eve-celebrations-across-italy",
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"capodanno\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-07T08:52:41.043Z"
+ },
+ "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg/3840px-Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg": {
+  "slug": "rome-capodanno-new-year-s-eve-celebrations-across-italy",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Circus Maximus in Rome, correct venue",
+  "at": "2026-12-07T19:37:50.269Z"
  },
  "rome-colosseum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Colosseum_in_Rome-April_2007-1-_copie_2B.jpg/1920px-Colosseum_in_Rome-April_2007-1-_copie_2B.jpg": {
   "slug": "rome-colosseum",
@@ -38960,11 +38990,35 @@
   "reason": "patrol reject: Random woman at barricade, unrelated to ARIA Awards event",
   "at": "2026-10-22T00:16:55.217Z"
  },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/0/09/Retro_%26_Funky_%288415305927%29.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated costumed cyclists, not Australia Day event or Sydney Harbour",
+  "at": "2026-12-07T19:37:58.692Z"
+ },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/5/54/Fine_Dining_%288416389858%29_%282%29.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Interior dining room unrelated to Australia Day Sydney Harbour",
+  "at": "2026-12-07T19:38:00.566Z"
+ },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Australia_Day.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Sydney Opera House, Sydney Harbour, Australia Day celebratio",
+  "at": "2026-12-07T19:38:03.920Z"
+ },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Australia_Day_2013_Perth_39.jpg/3840px-Australia_Day_2013_Perth_39.jpg": {
   "slug": "sydney-australia-day",
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"australia\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-07T08:52:41.190Z"
+ },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Hot_Air_Ballooning_%288417148776%29.jpg/3840px-Hot_Air_Ballooning_%288417148776%29.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Hot air balloon unrelated to Australia Day Sydney Harbour",
+  "at": "2026-12-07T19:37:57.199Z"
  },
  "sydney-australian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Australian_Museum%2C_Sydney-William_Street_view.jpg/1920px-Australian_Museum%2C_Sydney-William_Street_view.jpg": {
   "slug": "sydney-australian-museum",

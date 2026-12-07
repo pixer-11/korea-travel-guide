@@ -31,6 +31,16 @@ faq:
     a: KL's rail lines close around midnight, so people who miss the last LRT or Monorail usually book a Grab car. Pickups run from the Bukit Bintang City Centre drop-off area.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/8/89/Z.TAO_at_IS_BLUE_Concert%2C_2019.jpg
+  credit: 'Photo: Mydaydream89 / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Z.TAO_at_IS_BLUE_Concert,_2019.jpg
+  focus:
+    x: 60
+    'y': 43
+    top: 39
+    bottom: 46
 ---
 
 ## A Sunday night date in January
