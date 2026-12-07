@@ -31,16 +31,6 @@ faq:
     a: Many out-of-town fans stay in Muang Thong Thani itself, including the Novotel attached to the IMPACT complex. That avoids the long post-show ride back into the city.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/6/62/Got7_in_2017.jpg
-  credit: 'Photo: Gnosis / Wikimedia Commons (CC BY 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Got7_in_2017.jpg
-  focus:
-    x: 54
-    'y': 15
-    top: 10
-    bottom: 20
 ---
 
 ## Two nights at IMPACT Arena

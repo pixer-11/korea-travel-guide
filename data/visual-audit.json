@@ -3617,9 +3617,9 @@
  },
  "bangkok-park-jinyoung-got7-concert\u0001https://upload.wikimedia.org/wikipedia/commons/6/62/Got7_in_2017.jpg": {
   "slug": "bangkok-park-jinyoung-got7-concert",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Group performance on stage, plausible concert act",
-  "at": "2026-12-07T19:36:10.333Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"got7\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T21:06:14.406Z"
  },
  "bangkok-park-jinyoung-got7-concert\u0001https://upload.wikimedia.org/wikipedia/commons/8/83/Got7_on_the_red_carpet_of_2018_Asia_Artist_Awards%28AAA%29%2C_28_November_2018_02.jpg": {
   "slug": "bangkok-park-jinyoung-got7-concert",
@@ -20471,9 +20471,9 @@
  },
  "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/8/89/Z.TAO_at_IS_BLUE_Concert%2C_2019.jpg": {
   "slug": "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Concert performer on stage at venue event",
-  "at": "2026-12-07T19:36:54.149Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"blue\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T21:06:14.580Z"
  },
  "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": {
   "slug": "kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur",
@@ -39004,9 +39004,9 @@
  },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Australia_Day.jpg": {
   "slug": "sydney-australia-day",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Sydney Opera House, Sydney Harbour, Australia Day celebratio",
-  "at": "2026-12-07T19:38:03.920Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"australia\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-07T21:06:14.748Z"
  },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Australia_Day_2013_Perth_39.jpg/3840px-Australia_Day_2013_Perth_39.jpg": {
   "slug": "sydney-australia-day",
