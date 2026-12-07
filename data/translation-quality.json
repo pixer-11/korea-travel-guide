@@ -2947,11 +2947,11 @@
   "at": "2026-08-15T03:22:12.213Z"
  },
  "es/hsinchu-green-world-ecological-farm": {
-  "hash": "5c54f482b836",
+  "hash": "800a0c52e298",
   "score": 1,
   "registerBreak": false,
-  "worst": "para ganarle una hora o algo así a la avalancha de visitantes.",
-  "at": "2026-08-15T03:22:11.912Z"
+  "worst": "esa curiosa superposición de pasarelas selváticas y parque temático de granja",
+  "at": "2026-12-07T21:02:59.073Z"
  },
  "es/hsinchu-hsinchu-zoo": {
   "hash": "ff3f19d705cf",
@@ -10283,11 +10283,11 @@
   "at": "2026-08-15T06:25:45.005Z"
  },
  "ja/hsinchu-green-world-ecological-farm": {
-  "hash": "fa6938a189b5",
+  "hash": "bfc0e877fa26",
   "score": 1,
   "registerBreak": false,
-  "worst": "新竹エリアで最もレビュー数の多い観光スポットのひとつで、その規模も納得できるものです。",
-  "at": "2026-08-15T02:53:26.146Z"
+  "worst": "週末の午前10時以降に到着してすべてを見ようとすると、閉園前の最後の1時間が駆け足になりがちです。",
+  "at": "2026-12-07T21:03:02.382Z"
  },
  "ja/hsinchu-hsinchu-zoo": {
   "hash": "7892f771c2cc",
@@ -17584,11 +17584,11 @@
   "at": "2026-10-12T09:17:47.609Z"
  },
  "ko/hsinchu-green-world-ecological-farm": {
-  "hash": "e3e6438d511e",
+  "hash": "f57fb10430af",
   "score": 1,
   "registerBreak": false,
-  "worst": "신주 지역에서 리뷰가 가장 많이 달린 명소 중 하나로, 그 규모 또한 이름값을 합니다.",
-  "at": "2026-10-12T09:17:51.065Z"
+  "worst": "농장은 신주현 베이푸향에 있어 시내 중심가에서 꽤 떨어져 있습니다.",
+  "at": "2026-12-07T21:03:28.734Z"
  },
  "ko/hsinchu-hsinchu-zoo": {
   "hash": "8c1bcf240db6",
@@ -24423,11 +24423,11 @@
   "at": "2026-08-15T12:03:59.310Z"
  },
  "zh/hsinchu-green-world-ecological-farm": {
-  "hash": "21799c9269cc",
+  "hash": "c0a543fd80ec",
   "score": 1,
   "registerBreak": false,
-  "worst": "它是新竹地区评论数最多的景点之一,规模也名副其实。",
-  "at": "2026-08-15T09:17:12.351Z"
+  "worst": "在可步入式鸟园里，鹦鹉和犀鸟就栖息在身边，不用长焦镜头也能拍清楚。",
+  "at": "2026-12-07T21:03:38.167Z"
  },
  "zh/hsinchu-hsinchu-zoo": {
   "hash": "713e7b254d0a",
@@ -43251,5 +43251,47 @@
   "registerBreak": false,
   "worst": "공연을 보러 일부러 여행을 오는 분이라면 좌석이 남아 있는 쪽은 두 번째 회차입니다.",
   "at": "2026-12-07T08:15:43.910Z"
+ },
+ "es/bangkok-bts-world-tour-arirang-in-bangkok": {
+  "hash": "9bef0d4baa9b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El verdadero problema llega al final de la noche. Cuando 50,000 personas abandonan el estadio a",
+  "at": "2026-12-07T21:02:53.853Z"
+ },
+ "es/siem-reap-angkor-wat-international-half-marathon": {
+  "hash": "f9aef7b103d5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Para lo que es habitual en las carreteras camboyanas, el firme es bastante llano",
+  "at": "2026-12-07T21:03:00.140Z"
+ },
+ "ja/bangkok-bts-world-tour-arirang-in-bangkok": {
+  "hash": "38e635412a72",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "こうして買ったチケットでは、入場できないおそれがあります。大型K-POPツアーではゲートでの本人確認が通例",
+  "at": "2026-12-07T21:03:01.334Z"
+ },
+ "ja/siem-reap-angkor-wat-international-half-marathon": {
+  "hash": "b53d86023103",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "トゥクトゥクでアンコールを巡ったことのあるランナーからは、こんな声がよく聞かれます。走るペースで、しかも比較的静かな",
+  "at": "2026-12-07T21:03:18.866Z"
+ },
+ "ko/bangkok-bts-world-tour-arirang-in-bangkok": {
+  "hash": "ede860b81b79",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "다만 콘크리트가 오후의 열기를 그대로 머금고 있어 관람석에서 밤에 쌀쌀함을 느끼는 일은 드뭅니다.",
+  "at": "2026-12-07T21:03:27.757Z"
+ },
+ "zh/bangkok-bts-world-tour-arirang-in-bangkok": {
+  "hash": "24cfb4788560",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "在他们看来，这个名字意味着整场演出围绕防弹少年团的根源展开。",
+  "at": "2026-12-07T21:03:36.912Z"
  }
 }
