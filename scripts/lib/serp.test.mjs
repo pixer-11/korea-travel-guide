@@ -90,9 +90,20 @@ test('makeTitle keeps Italian and other connectors attached to the city (Bing au
 // Saône à: Lyon Travel Guide" passed it as clean (2026-10-05 audit). Both now
 // read TITLE_CONNECTORS; this is the gate's own expression.
 test('the dangling-connector gate flags what makeTitle would never write', async () => {
-  const { makeTitle, TITLE_CONNECTORS } = await import('./titles.mjs');
-  const gate = new RegExp(String.raw`(?<![\p{L}\p{N}])(${TITLE_CONNECTORS})\s*:\s`, 'iu');
+  const { makeTitle, CONNECTOR_HEAD } = await import('./titles.mjs');
+  const gate = new RegExp(String.raw`${CONNECTOR_HEAD}\s*:\s`, 'iu');
   for (const t of ['Quais de Saône à: Lyon Travel Guide', 'Arena di: Verona Travel Guide', 'Classical Gardens of: Suzhou Travel Guide']) assert.ok(gate.test(t), t);
   for (const t of ['Panthéon: Paris Travel Guide', 'Quais de Saône à Lyon: Travel Guide (4.5★)', 'Tokyo Tower: Travel Guide']) assert.ok(!gate.test(t), t);
   assert.equal(makeTitle('Quais de Saône à Lyon', { region: 'Lyon', category: 'attraction' }), 'Quais de Saône à Lyon: Travel Guide');
+});
+
+// A lone A/E/Y after Group, Division… names a part of the event, not a connector
+// (IIHF U20 "Division III Group A:", 2026-12-07). Both directions.
+test('a group letter before the colon is not a dangling connector', async () => {
+  const { makeTitle, CONNECTOR_HEAD } = await import('./titles.mjs');
+  const gate = new RegExp(String.raw`${CONNECTOR_HEAD}\s*:\s`, 'iu');
+  for (const t of ['IIHF U20 World Championship Division III Group A: Dates, Tickets & Venue (Istanbul)', 'Pool E: Rugby Guide', 'Hall Y: Expo Guide']) assert.ok(!gate.test(t), t);
+  for (const t of ['Group of: Lyon Travel Guide', 'Viaggio a: Roma Travel Guide', 'Casa y: Madrid Travel Guide', 'Arena di: Verona Travel Guide']) assert.ok(gate.test(t), t);
+  assert.equal(makeTitle('Hall A Bangkok', { region: 'Bangkok', category: 'attraction' }), 'Hall A: Bangkok Travel Guide');
+  assert.equal(makeTitle('Arena di Verona', { region: 'Verona', category: 'attraction' }), 'Arena di Verona: Travel Guide');
 });

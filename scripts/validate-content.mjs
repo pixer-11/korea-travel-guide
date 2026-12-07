@@ -22,7 +22,7 @@ import { offTopicToken } from './lib/offtopic.mjs';
 import { topicKey, FILLER } from './lib/topic-key.mjs';
 import { liveTwinOf, noteLive } from './lib/live-twin.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
-import { TITLE_CONNECTORS } from './lib/titles.mjs';
+import { CONNECTOR_HEAD } from './lib/titles.mjs';
 import { CURRENCY_WORDS, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES, CODED_AMOUNT_PATTERN, AMOUNT_DIGITS } from './lib/money-claim.mjs';
 import { eventKey, isEventTwin } from './lib/event-twin.mjs';
 import { identityRejection } from './lib/photo-verdict.mjs';
@@ -361,7 +361,7 @@ export function postProblems(p, { today = new Date().toISOString().slice(0, 10),
   // "Classical Gardens of Suzhou" and shipped "Classical Gardens of: Suzhou …".
   // JS \b is ASCII-only: "Panthéon: …" read as "Panth" + "on:" (2026-09-28). Letter-aware boundary.
   // Connector list shared with makeTitle (lib/titles.mjs).
-  if (new RegExp(String.raw`(?<![\p{L}\p{N}])(${TITLE_CONNECTORS})\s*:\s`, 'iu').test(p.title) || /[&@+\-–—/]\s*:\s/.test(p.title)) {
+  if (new RegExp(String.raw`${CONNECTOR_HEAD}\s*:\s`, 'iu').test(p.title) || /[&@+\-–—/]\s*:\s/.test(p.title)) {
     issues.push(`BROKEN TITLE (dangling connector before ":"): ${p.f} — "${p.title}"`);
   }
 

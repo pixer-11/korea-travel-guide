@@ -89,8 +89,8 @@ for (const p of ['/newsletter/', '/ko/newsletter/']) {
 
 // 8. dangling connector in titles (the same list as the publish gate)
 {
-  const { TITLE_CONNECTORS } = await import('../lib/titles.mjs');
-  const gate = new RegExp(String.raw`(?<![\p{L}\p{N}])(${TITLE_CONNECTORS})\s*:\s`, 'iu');
+  const { CONNECTOR_HEAD } = await import('../lib/titles.mjs');
+  const gate = new RegExp(String.raw`${CONNECTOR_HEAD}\s*:\s`, 'iu');
   const { html: xml } = await get('/sitemap-en-posts.xml');
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(/^https?:\/\/[^/]+/, ''));
   const bad = [];

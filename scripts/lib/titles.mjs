@@ -45,6 +45,13 @@ export function cleanVenueName(name) {
 // shorter copy without à/a or the Italian/German connectors, so "Quais de Saône
 // à: Lyon Travel Guide" passed it as clean (2026-10-05 audit).
 export const TITLE_CONNECTORS = 'of|the|de|du|des|at|in|on|and|for|à|a|el|la|le|les|di|del|della|delle|dello|dei|degli|da|dal|dalla|do|dos|das|von|vom|zum|zur|der|van|y|e|et|und';
+// Where a connector STARTS, as a regex fragment for the 'iu' flag. The single
+// letters a/e/y are also how a competition or a building names a part of
+// itself — "IIHF U20 World Championship Division III Group A: Dates…" was
+// flagged as dangling on "A" (2026-12-07). After one of these words, a lone
+// a/e/y is that designation, not a connector. "Group of:" still dangles.
+const DESIGNATIONS = 'Group|Division|Pool|Category|Class|Section|Zone|Hall|Gate|Terminal|Block|Building|Level|Stage|Round|League|Tier|Series|Type|Conference|Bracket|Phase|Heat';
+export const CONNECTOR_HEAD = String.raw`(?<![\p{L}\p{N}])(?!(?<=(?:${DESIGNATIONS})\s)[aey](?![\p{L}\p{N}]))(${TITLE_CONNECTORS})`;
 
 // An event's own name can carry its local script as a gloss: "MandoWave Festival
 // (曼波祭)". The body keeps that, but an English title may not, and the event
@@ -71,7 +78,7 @@ export function makeTitle(name, target, place) {
   // Italian, Spanish, Portuguese, German and Dutch connectors too: "Arena di
   // Verona" became "Arena di: Verona Travel Guide", and four more like it
   // (Bing audit, 2026-10-05).
-  const danglesConnector = new RegExp(String.raw`(?<![\p{L}\p{N}])(${TITLE_CONNECTORS})$|[&@+\-–—/]$`, 'iu').test(deEchoed);
+  const danglesConnector = new RegExp(String.raw`${CONNECTOR_HEAD}$|[&@+\-–—/]$`, 'iu').test(deEchoed);
   if (deEchoed.length >= 5 && !danglesConnector) base = deEchoed;
   // If the venue name itself contains the city ("Tokyo Tower"), don't repeat it in
   // the suffix — "Tokyo Tower: Travel Guide", not "…: Tokyo Travel Guide".
