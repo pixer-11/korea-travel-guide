@@ -14,16 +14,16 @@
    "hits": 80
   },
   "viewpoint": {
-   "attempts": 132,
-   "hits": 37
+   "attempts": 136,
+   "hits": 38
   },
   "art gallery": {
-   "attempts": 174,
-   "hits": 39
+   "attempts": 178,
+   "hits": 40
   },
   "night view": {
-   "attempts": 156,
-   "hits": 46
+   "attempts": 161,
+   "hits": 48
   },
   "waterfront": {
    "attempts": 64,
@@ -46,8 +46,8 @@
    "hits": 45
   },
   "bookshop": {
-   "attempts": 108,
-   "hits": 17
+   "attempts": 109,
+   "hits": 18
   },
   "seafood": {
    "attempts": 100,
@@ -58,7 +58,7 @@
    "hits": 61
   },
   "breakfast": {
-   "attempts": 76,
+   "attempts": 77,
    "hits": 6
   },
   "trendy cafe": {
@@ -94,7 +94,7 @@
    "hits": 1
   },
   "design shop": {
-   "attempts": 58,
+   "attempts": 59,
    "hits": 0
   },
   "Sisowath Quay Riverside": {
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-06T07:40:45.215Z"
+ "updated": "2026-12-07T08:05:30.400Z"
 }

@@ -6,7 +6,7 @@ title: 'Macau in 3 days: Barra heritage, Cotai resorts and Coloane''s coast'
 description: A 3-day Macau itinerary moving from Barra's temple and heritage lanes to Cotai's resort canals and Taipa's colonial houses, then out to Coloane's hilltop temple, pandas and Hac Sa's beach and park.
 quickAnswer: 'This is a 3-day Macau itinerary: day one covers Barra''s A-Ma Temple, Maritime Museum, Penha Hill chapel, Lilau Square and Mandarin''s House; day two moves from The Venetian Macao and a long lunch in Cotai to an evening among Taipa Village''s colonial houses; day three heads to Coloane for a hilltop temple village, giant pandas, a reservoir park and an afternoon and evening at Hac Sa Beach and Hac Sa Park.'
 pubDate: '2026-11-04T07:52:18.118Z'
-stopsHash: fa5640530527268167d3780507a108aa9e9eee6f
+stopsHash: 9babc8ab02c79b494792ece63475d8ff6b60e050
 packedAvailable: true
 faq:
   - q: How much walking does this 3-day Macau itinerary involve?
@@ -23,21 +23,13 @@ itinerary:
   - label: Barra's temple hill and heritage lanes
     intro: Day one stays in Macao, around the hilltop of Penha Hill, tracing the old Barra quarter from the harbour-front temple up to a hilltop chapel and back down through a quiet square to a restored family compound. It's a walkable loop that moves from sea goddess shrine to maritime history to colonial-era streets.
     stops:
-      - slug: macau-a-ma-temple
+      - slug: barra-macau-tower-convention-and-entertainment-center
         slot: morning
-        why: As Macau's oldest temple, built for the sea goddess A-Ma, it's the natural starting point for a day exploring Barra's heritage streets.
-        dwellMin: 53
+        why: An attraction rated 4.4 by visitors, included as a stop on this route.
+        dwellMin: 90
         walkToNext:
-          km: 0.1
-          minutes: null
-          transit: true
-      - slug: barra-maritime-museum
-        slot: afternoon
-        why: Sitting right across the square from A-Ma Temple, it adds maritime history to the same stretch of waterfront without extra travel.
-        dwellMin: 30
-        walkToNext:
-          km: 0.6
-          minutes: 8
+          km: 1
+          minutes: 13
           transit: false
       - slug: barra-chapel-of-our-lady-of-penha
         slot: afternoon
@@ -56,11 +48,19 @@ itinerary:
           minutes: 1
           transit: false
       - slug: barra-mandarin-s-house
-        slot: evening
+        slot: afternoon
         why: This restored Guangdong-style family compound is a fitting way to close the day, rounding out Barra's run of UNESCO-listed heritage sites.
         dwellMin: 30
+        walkToNext:
+          km: 0.6
+          minutes: null
+          transit: true
+      - slug: macau-a-ma-temple
+        slot: evening
+        why: As Macau's oldest temple, built for the sea goddess A-Ma, it's the natural starting point for a day exploring Barra's heritage streets.
+        dwellMin: 53
         walkToNext: null
-    rainSwapSlug: macau-peninsula-wong-chi-kei
+    rainSwapSlug: barra-maritime-museum
   - label: Cotai canals to Taipa's colonial row
     intro: Day two shifts from the canals and shops of Cotai to a long, unhurried lunch, then crosses to Taipa Village for an evening among the mint-green colonial houses on Avenida da Praia. It's a day of contrasts, from vast indoor resort architecture to small-scale heritage houses.
     stops:
@@ -129,6 +129,6 @@ itinerary:
     rainSwapSlug: cotai-the-ritz-carlton-cafe
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04T07:51:11.225Z'
+updatedDate: '2026-12-07T08:21:23.753Z'
 ---
 

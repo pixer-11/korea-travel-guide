@@ -4567,6 +4567,12 @@
   "reason": "publish gate: Narrow Macau street with colonial buildings, plausible Lilau Square area",
   "at": "2026-10-06T14:38:33.691Z"
  },
+ "barra-macau-tower-convention-and-entertainment-center\u0001https://fastly.4sqi.net/img/general/original/56859522_1qZkHVNaZQ0J5xyhCgsggS6updyR4ykoZgDn1cdRBoA.jpg": {
+  "slug": "barra-macau-tower-convention-and-entertainment-center",
+  "verdict": "MATCH",
+  "reason": "publish gate: Skywalk view from Macau Tower showing city and river",
+  "at": "2026-12-07T08:05:05.442Z"
+ },
  "barra-mandarin-s-house\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Mandarin%27s_House%2C_2023_%2806%29.jpg/1920px-Mandarin%27s_House%2C_2023_%2806%29.jpg": {
   "slug": "barra-mandarin-s-house",
   "verdict": "MATCH",
@@ -13331,6 +13337,12 @@
   "reason": "publish gate: Interior market hall view, representative of Mercado Hidalgo",
   "at": "2026-10-06T08:02:03.702Z"
  },
+ "guanajuato-mirador-hacia-el-pipila\u0001https://fastly.4sqi.net/img/general/original/52070315_qH39y5BdNhe-MFMjiFMHr2u-8lIXN8RsM3lJmHk_Sog.jpg": {
+  "slug": "guanajuato-mirador-hacia-el-pipila",
+  "verdict": "MATCH",
+  "reason": "publish gate: Panoramic view of Guanajuato from the Pipila viewpoint",
+  "at": "2026-12-07T08:05:30.333Z"
+ },
  "guanajuato-monumento-al-pipila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Monumento_al_P%C3%ADpila_en_Guanajuato%2C_Guanajuato_09.jpg/3840px-Monumento_al_P%C3%ADpila_en_Guanajuato%2C_Guanajuato_09.jpg": {
   "slug": "guanajuato-monumento-al-pipila",
   "verdict": "MATCH",
@@ -14744,6 +14756,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: Foursquare venue Com Ga Ta Quang Nom, a chicken-rice shop (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:38:11.293Z"
+ },
+ "ho-chi-minh-city-pages-of-passion-bookstore\u0001https://fastly.4sqi.net/img/general/original/14224324_kaA_WTuos1V7hMB0yAFfZ8MQ2Gb4IRwkiB2EjOKrfAY.jpg": {
+  "slug": "ho-chi-minh-city-pages-of-passion-bookstore",
+  "verdict": "MATCH",
+  "reason": "publish gate: Interior bookstore shelves, representative hero shot",
+  "at": "2026-12-07T08:05:30.370Z"
  },
  "ho-chi-minh-city-pot-au-pho-2-0\u0001https://fastly.4sqi.net/img/general/original/18988795_QyVvwbtS2zLt-zhTNcQAwetlYJk3XTcXLxJXLpT4kwk.jpg": {
   "slug": "ho-chi-minh-city-pot-au-pho-2-0",
@@ -33089,6 +33107,12 @@
   "reason": "event-mode back-audit: Festival grounds with rides, stalls, banners in Qingdao",
   "at": "2026-08-07T13:04:19.925Z"
  },
+ "qingdao-qingdao-music-square\u0001https://fastly.4sqi.net/img/general/original/7316723_u09_Gl1-CaoS7JzqrI_Fv6zNRg9B4ShT0qsRqzYuzRg.jpg": {
+  "slug": "qingdao-qingdao-music-square",
+  "verdict": "MATCH",
+  "reason": "publish gate: Colorful sculpture at seaside park matches Qingdao Music Square",
+  "at": "2026-12-07T08:05:05.349Z"
+ },
  "qingdao-zhanqiao-pier\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg/1920px-%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg": {
   "slug": "qingdao-zhanqiao-pier",
   "verdict": "MATCH",
@@ -41171,6 +41195,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Live concert performers on stage, matches event type",
   "at": "2026-10-25T23:02:46.165Z"
+ },
+ "tbilisi-lado-gudiashvili-exhibition-hall\u0001https://fastly.4sqi.net/img/general/original/68998061_JtxCWCI_TvAOll-E9gWrxHRX0P9V0PYsRtNSlpCFX8c.jpg": {
+  "slug": "tbilisi-lado-gudiashvili-exhibition-hall",
+  "verdict": "MATCH",
+  "reason": "publish gate: Representative interior view of exhibition hall with artwork",
+  "at": "2026-12-07T08:05:05.405Z"
  },
  "tbilisi-mtatsminda-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mtatsminda_park_January_2013_11.jpg/1920px-Mtatsminda_park_January_2013_11.jpg": {
   "slug": "tbilisi-mtatsminda-park",

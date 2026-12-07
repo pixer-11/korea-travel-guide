@@ -6,7 +6,7 @@ title: 'Macau in 5 days: Cotai resorts, Barra heritage, Guia Hill and Coloane'
 description: A 5-day Macau itinerary moving from Cotai's casino resorts through Barra's temple hill, Guia Hill's fortress views, and Coloane's beaches, parks and village temples.
 quickAnswer: 'This is a 5-day Macau itinerary: a Cotai resorts day, a Barra heritage hill day, a market-to-fortress day near Guia Hill, a Coloane beach and coastal trail day, and a final Coloane day covering temples, a panda pavilion and a park.'
 pubDate: '2026-11-04T07:53:25.858Z'
-stopsHash: e2aa0c942842f39f8ae41d336a89d73f5cb9ffde
+stopsHash: 4101ea4cf7a229acf6199b43050c5b1b779a5a0b
 packedAvailable: true
 faq:
   - q: How much walking does this 5-day Macau itinerary involve?
@@ -48,21 +48,13 @@ itinerary:
   - label: Barra's temple hill and colonial lanes
     intro: Day two centers on Macao's Barra area and the Hilltop of Penha Hill, climbing from a harbourside temple up to a hilltop chapel before dropping back into small historic squares and a restored family mansion. It is an easy, walkable loop that mixes a historic temple, a maritime museum, a hilltop chapel and a restored house.
     stops:
-      - slug: macau-a-ma-temple
+      - slug: barra-macau-tower-convention-and-entertainment-center
         slot: morning
-        why: As Macau's oldest temple, sitting right at Barra, it's the natural starting point for a day exploring the area's history, and its quiet early window makes a calm first stop.
-        dwellMin: 53
+        why: An attraction rated 4.4 by visitors, included as a stop on this route.
+        dwellMin: 90
         walkToNext:
-          km: 0.1
-          minutes: null
-          transit: true
-      - slug: barra-maritime-museum
-        slot: afternoon
-        why: It faces A-Ma Temple directly across the square, so it's an easy, short follow-on that adds maritime context to the area.
-        dwellMin: 30
-        walkToNext:
-          km: 0.6
-          minutes: 8
+          km: 1
+          minutes: 13
           transit: false
       - slug: barra-chapel-of-our-lady-of-penha
         slot: afternoon
@@ -81,11 +73,19 @@ itinerary:
           minutes: 1
           transit: false
       - slug: barra-mandarin-s-house
-        slot: evening
+        slot: afternoon
         why: This large restored family compound rounds out the day with a deeper look at a Guangdong-style residence, just a short walk from Lilau Square.
         dwellMin: 30
+        walkToNext:
+          km: 0.6
+          minutes: null
+          transit: true
+      - slug: macau-a-ma-temple
+        slot: evening
+        why: As Macau's oldest temple, sitting right at Barra, it's the natural starting point for a day exploring the area's history, and its quiet early window makes a calm first stop.
+        dwellMin: 53
         walkToNext: null
-    rainSwapSlug: macau-peninsula-wong-chi-kei
+    rainSwapSlug: barra-maritime-museum
   - label: Market mornings to hilltop fortress views
     intro: Day three starts at a working Art Deco market in Macao, then moves to a Ming-era temple and a garden at the foot of Guia Hill around Estr. do Eng. Trigo. The day climbs to finish among the fortress, chapel and lighthouse at the peninsula's highest point.
     stops:
@@ -195,6 +195,6 @@ itinerary:
     rainSwapSlug: taipa-village-taipa-houses
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04T07:51:41.304Z'
+updatedDate: '2026-12-07T08:21:23.805Z'
 ---
 

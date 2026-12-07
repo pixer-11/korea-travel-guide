@@ -2,62 +2,62 @@
 lang: es
 slug: singapore-byd-singapore-international-marathon-standard-chartered-singapore-mara
 srcHash: '712af9a21aa6'
-title: 'Maratón Internacional BYD de Singapur (Maratón Standard Chartered de Singapur): fechas, inscripciones y recorrido (Singapur)'
-description: 'Del 4 al 6 de diciembre de 2026, Singapur acoge el Maratón Internacional BYD (Maratón Standard Chartered de Singapur), que estrena un formato de dos días: la media maratón y la maratón se disputan por separado.'
-quickAnswer: 'Del 4 al 6 de diciembre de 2026, Singapur acoge el Maratón Internacional BYD (Maratón Standard Chartered de Singapur), que estrena un formato de dos días: la media maratón y la maratón se disputan por separado. Participan más de 55.000 corredores. Las inscripciones, que hacen las veces de entradas, y la información sobre el recorrido pueden consultarse en la web oficial de la carrera.'
+title: 'Maratón Internacional BYD de Singapur (Standard Chartered Singapore Marathon): fechas, inscripciones y recorrido (Singapur)'
+description: Las fechas anunciadas del Maratón Internacional BYD de Singapur (Standard Chartered Singapore Marathon) eran del 4 al 6 de diciembre de 2026. Esa edición estrenaba un formato de dos jornadas, con el medio maratón y el maratón en días distintos.
+quickAnswer: Las fechas anunciadas del Maratón Internacional BYD de Singapur (BYD Singapore International Marathon), también llamado Standard Chartered Singapore Marathon, eran del 4 al 6 de diciembre de 2026. La gran novedad era un formato de dos jornadas, con el medio maratón y el maratón completo en días distintos. La prueba reunía a más de 55,000 corredores. En la web oficial de la carrera se encontraban las inscripciones, que hacían las veces de entradas, y toda la información sobre el recorrido.
 faq:
-  - q: ¿Cuándo se celebra el Maratón Internacional BYD de Singapur en 2026?
-    a: Del 4 al 6 de diciembre de 2026. Con el nuevo formato de dos días, la media maratón y la maratón se disputan en jornadas distintas.
-  - q: ¿Dónde se consiguen las inscripciones o entradas?
-    a: Se venden en la web oficial de la carrera, donde también se detallan las categorías y la información del recorrido. Esta guía no incluye precios.
-  - q: ¿Dónde tiene lugar la carrera?
-    a: Por las calles de Singapur. En ediciones anteriores se centró en el Distrito Cívico (Civic District) y Marina Bay, en torno al Padang y el Esplanade. Los mapas del recorrido de 2026 están disponibles en la web oficial.
-  - q: ¿Cuál es la estación de metro (MRT) más cercana?
-    a: Para la zona de Marina Bay y el Padang, las paradas habituales son City Hall (líneas North-South y East-West), Esplanade (Circle Line) y Promenade (líneas Circle y Downtown).
-  - q: ¿Qué tiempo hace durante la carrera?
-    a: Diciembre es un mes caluroso y húmedo, en plena temporada de monzón, por lo que los chaparrones son frecuentes. Para evitar las horas de más calor, las carreras de larga distancia en Singapur arrancan tradicionalmente antes del amanecer.
+  - q: ¿Cuándo era el Maratón Internacional BYD de Singapur en 2026?
+    a: Las fechas anunciadas eran del 4 al 6 de diciembre de 2026. Con el nuevo formato de dos jornadas, el medio maratón y el maratón completo se corrían en días distintos.
+  - q: ¿Dónde se conseguían las inscripciones o entradas?
+    a: Las inscripciones se vendían en la web oficial de la carrera, que también detallaba las categorías y el recorrido. Esta guía no recoge precios.
+  - q: ¿Dónde se disputaba la carrera?
+    a: Por las calles de Singapur. En ediciones anteriores, el recorrido se centraba en el Distrito Cívico (Civic District) y en Marina Bay, en torno al Padang y al Esplanade. Los planos del recorrido de 2026 figuraban en la web oficial.
+  - q: ¿Qué estación de MRT quedaba más cerca?
+    a: Para la zona de Marina Bay y el Padang, las paradas habituales eran City Hall (líneas Norte-Sur y Este-Oeste), Esplanade (línea Circle) y Promenade (líneas Circle y Downtown).
+  - q: ¿Qué tiempo hacía durante la carrera?
+    a: Diciembre es un mes caluroso y húmedo, en plena temporada de monzón, por lo que los chubascos son frecuentes. En Singapur, las carreras de fondo arrancan tradicionalmente antes del amanecer para esquivar las horas de más calor.
 ---
 
-## Una carrera Gold Label en pleno trópico
+## Una carrera con Etiqueta de Oro en pleno trópico
 
-Ninguna otra carrera en ruta del Sudeste Asiático ostenta la etiqueta Gold Label de World Athletics. Gracias a esta distinción, el maratón de Singapur figura entre las pruebas en ruta de mayor nivel de la región. Reúne a más de 55.000 corredores, miles de los cuales viajan desde el extranjero para participar.
+Era la única carrera en ruta del sudeste asiático con la Etiqueta de Oro de World Athletics, un distintivo que situaba el maratón de Singapur entre las grandes pruebas de la región. Atraía a más de 55,000 corredores, miles de ellos llegados en avión desde el extranjero.
 
-La edición de 2026 se celebrará del 4 al 6 de diciembre y llega con un cambio de fondo en su organización. La media maratón y la maratón se disputan ahora en días distintos, de modo que las dos pruebas más multitudinarias ya no tienen que compartir una única mañana de calles cortadas.
+Para la edición de 2026, las fechas anunciadas eran del 4 al 6 de diciembre. El cambio más importante afectaba a la propia estructura de la prueba: el medio maratón y el maratón pasaban a disputarse en días distintos. Así, los dos grupos más numerosos ya no tenían que compartir una única mañana de cortes de tráfico.
 
-Diciembre coincide con el monzón del noreste: las mañanas son húmedas y por la tarde suelen caer chaparrones breves. Por eso las carreras de larga distancia en Singapur arrancan tradicionalmente de noche, para que la mayor parte del recorrido transcurra antes de que el sol apriete.
+En diciembre sopla el monzón del nordeste. Las mañanas son húmedas y por la tarde suelen caer chaparrones breves. Por eso las carreras de fondo en Singapur arrancan tradicionalmente de noche: de ese modo, casi todo el recorrido se completa antes de que el sol apriete.
 
 ## Recorrido, sede y desplazamientos
 
-Se trata de un circuito urbano. En ediciones anteriores atravesaba el Distrito Cívico (Civic District) y rodeaba la bahía de Marina Bay, pasando junto al Padang, las cúpulas puntiagudas del Esplanade y las torres del Marina Bay Sands. En la web oficial de la carrera figuran la salida, la meta y los mapas del recorrido de 2026.
+Se trataba de un circuito urbano. En ediciones anteriores atravesaba el Distrito Cívico (Civic District) y rodeaba la bahía de Marina Bay, pasando junto al Padang, las cúpulas puntiagudas del Esplanade y las torres del Marina Bay Sands. Los planos de salida, meta y recorrido de 2026 figuraban en la web oficial de la carrera.
 
-Estas son las paradas de metro (MRT) que suelen utilizarse para llegar a la zona del paseo marítimo:
+Para llegar a esa zona del paseo marítimo, las paradas de MRT más habituales eran estas:
 
-- **City Hall** (líneas North-South y East-West): para el Padang y el Distrito Cívico
-- **Esplanade** (Circle Line): para el Esplanade y el paseo de Marina Bay
+- **City Hall** (líneas Norte-Sur y Este-Oeste): para el Padang y el Distrito Cívico
+- **Esplanade** (línea Circle): para el Esplanade y el paseo de Marina Bay
 - **Promenade** (líneas Circle y Downtown): para la orilla oriental de la bahía
 
-Una carrera de estas dimensiones implica cortes de tráfico en todo el centro de la ciudad. Como los taxis y los vehículos de transporte con conductor a menudo no pueden acceder directamente a la zona de salida, la mayoría de los corredores opta por el metro o llega a pie desde los hoteles cercanos.
+Una carrera de estas dimensiones conlleva cortes de calles en todo el centro. Los taxis y los vehículos de transporte con conductor a menudo no podían acceder directamente a la zona de salida, de modo que la mayoría de los corredores llegaban en MRT o a pie desde los hoteles cercanos.
 
-## Inscripciones y formato de dos días
+## Inscripciones y formato de dos jornadas
 
-En esta prueba, las inscripciones equivalen a las entradas. Se venden en la web oficial de la carrera, donde también se detallan las distancias de cada categoría. Esta guía no indica precios, ya que no se han facilitado los de 2026.
+Las inscripciones cumplían la función de entradas. Se vendían en la web oficial de la carrera, donde también se detallaban las distancias de cada categoría. Esta guía no recoge precios, ya que no se facilitó ninguno para 2026.
 
-Repartir la carrera en dos días tiene consecuencias prácticas:
+Repartir la prueba en dos días tenía consecuencias prácticas:
 
-- Los cajones de salida de cada jornada acogen a menos corredores.
-- El público puede presenciar tanto la media maratón como la maratón.
-- Muchos corredores que vienen de fuera y se inscriben en una sola distancia organizan el viaje en función del día en que se disputa.
+- En los cajones de salida de cada jornada había menos participantes.
+- El público podía presenciar tanto el medio maratón como el maratón completo.
+- Muchos corredores llegados de fuera e inscritos en una sola distancia organizaban el viaje en función del día de su carrera.
 
-Los hoteles de Marina Bay y del Distrito Cívico, los más próximos a la salida, se llenan enseguida el fin de semana de la carrera.
+Los hoteles de Marina Bay y del Distrito Cívico, los más cercanos a la salida, se llenaban enseguida el fin de semana de la carrera.
 
 ## El fin de semana de carrera en las calles de Singapur
 
-Corredores y espectadores siguen aquí algunas costumbres muy arraigadas.
+Corredores y espectadores tenían aquí costumbres muy arraigadas.
 
-- **Recogida del material.** En las grandes carreras de Singapur, la bolsa del corredor suele entregarse antes del día de la prueba. Allí se reparten el dorsal, el chip de cronometraje y la camiseta del evento, por lo que rara vez hay que recoger algo la misma mañana de la carrera.
-- **Llegada a la salida.** Dado que se sale antes del amanecer, lo habitual es alojarse a poca distancia a pie de la salida o planificar el trayecto en torno a los primeros servicios de transporte de la ciudad.
-- **Gestión del calor.** Los corredores con experiencia afrontan el recorrido como una carrera de calor: beben en los avituallamientos desde los primeros kilómetros, no solo cuando tienen sed, y toman electrolitos.
-- **Ánimos.** El público se concentra en el paseo de Marina Bay y en las largas rectas próximas al Padang, donde los corredores pasan muy cerca. Abundan los carteles escritos a mano. Los aplausos son bienvenidos, pero no lo es invadir el recorrido para ofrecer comida o bebida.
-- **Pagos.** En Singapur se paga con tarjeta y sin contacto. Los torniquetes del metro aceptan directamente tarjetas bancarias sin contacto, lo que ahorra al visitante tener que comprar una tarjeta de transporte aparte.
+- **Recogida del material.** En las grandes carreras de Singapur, la entrega de la bolsa del corredor suele organizarse antes del día de la prueba. En ella se reparten el dorsal, el chip de cronometraje y la camiseta oficial, así que rara vez hay que recoger nada la misma mañana de la carrera.
+- **Llegada a la salida.** Como las salidas se dan antes del amanecer, los corredores solían alojarse a poca distancia a pie o se organizaban en función de los primeros servicios de transporte de la ciudad.
+- **Control del calor.** Los corredores con experiencia afrontaban el recorrido como una carrera con calor. Bebían en los avituallamientos desde los primeros kilómetros, sin esperar a tener sed, y tomaban electrolitos.
+- **Ánimos.** El público se concentraba en el paseo de Marina Bay y en las largas rectas próximas al Padang, donde los corredores pasan muy cerca. Abundaban los carteles escritos a mano. Los aplausos eran bienvenidos; en cambio, no lo era invadir el recorrido para ofrecer comida o bebida.
+- **Pagos.** En Singapur casi todo se paga con tarjeta o sin contacto. Los tornos del MRT admiten directamente las tarjetas bancarias sin contacto, con lo que el visitante se ahorra comprar una tarjeta de transporte aparte.
 
-Tras cruzar la meta, muchos corredores desayunan en los centros de comida callejera (hawker centres) cercanos al Distrito Cívico. El más conocido es Lau Pa Sat, a un corto paseo de Raffles Place. La comida de recuperación por excelencia consiste en tostadas de kaya, huevos pasados por agua y kopi.
+Tras cruzar la meta, muchos corredores iban a desayunar a los mercados de comida popular (hawker centres) cercanos al Distrito Cívico. El más conocido es Lau Pa Sat, a un corto paseo de Raffles Place. La comida de recuperación por excelencia consistía en tostadas de kaya, huevos pasados por agua y kopi, el café local.
