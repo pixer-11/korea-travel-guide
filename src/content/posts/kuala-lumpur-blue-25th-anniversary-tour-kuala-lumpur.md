@@ -14,6 +14,14 @@ eventPerformer:
   name: Blue
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Istana_Negara_with_Kuala_Lumpur_skyline_in_the_background.jpg/3840px-Istana_Negara_with_Kuala_Lumpur_skyline_in_the_background.jpg'
+  credit: 'Photo: Azreey / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Istana_Negara_with_Kuala_Lumpur_skyline_in_the_background.jpg'
+  focus:
+    x: 50
+    y: 40
 tags:
   - kuala lumpur
   - event

@@ -39,6 +39,16 @@ faq:
     a: January 26 marks the First Fleet's arrival at Sydney Cove in 1788. For many Aboriginal and Torres Strait Islander people, that date began dispossession, so they call it Invasion Day or Survival Day. Ceremonies led by Gadigal elders and large marches through the CBD are part of how Sydney marks the day.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/14/Big_Day_Out_%285393542055%29.jpg
+  credit: 'Photo: Eva Rinaldi / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Big_Day_Out_(5393542055).jpg
+  focus:
+    x: 53
+    'y': 28
+    top: 22
+    bottom: 34
 ---
 
 ## Date, venue and what entry involves

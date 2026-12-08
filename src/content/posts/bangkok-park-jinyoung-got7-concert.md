@@ -14,6 +14,14 @@ eventPerformer:
   name: Park Jinyoung
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Bangkok_skyline%2C_Bangkok%2C_Thailand.jpg'
+  credit: 'Photo: Vyacheslav Argenberg / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Bangkok_skyline,_Bangkok,_Thailand.jpg'
+  focus:
+    x: 50
+    y: 40
 tags:
   - bangkok
   - event

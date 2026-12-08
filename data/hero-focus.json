@@ -9238,5 +9238,21 @@
    "x": 50,
    "y": 45
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/2/2e/Bangkok_skyline%2C_Bangkok%2C_Thailand.jpg": {
+  "w": 3072,
+  "h": 2048,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Istana_Negara_with_Kuala_Lumpur_skyline_in_the_background.jpg/3840px-Istana_Negara_with_Kuala_Lumpur_skyline_in_the_background.jpg": {
+  "w": 3840,
+  "h": 2158,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
  }
 }

@@ -5066,8 +5066,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Belfast cityscape with clock tower from elevated venue",
-  "at": "2026-12-05T19:36:14.499Z"
+  "reason": "patrol replace: Belfast cityscape view from modern dome structure",
+  "at": "2026-12-08T19:36:32.098Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
@@ -8267,8 +8267,8 @@
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
-  "reason": "patrol replace: Aiguille du Midi peak with glaciers, Chamonix Alps.",
-  "at": "2026-12-05T19:36:28.681Z"
+  "reason": "patrol replace: Alpine glaciers and peaks visible from Aiguille du Midi",
+  "at": "2026-12-08T19:36:37.788Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_G0DKHdIyCxO5VLR0DUmgrcR0lxO_qZSHcBVqwcr-aMY.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -15259,11 +15259,29 @@
   "reason": "patrol reject: French building, wrong country, not Hong Kong venue",
   "at": "2026-11-29T09:31:32.103Z"
  },
+ "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Maison_commune_%C3%A0_Saulnot.jpg/3840px-Maison_commune_%C3%A0_Saulnot.jpg": {
+  "slug": "hong-kong-commune-maison",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: French town hall building, not Hong Kong venue",
+  "at": "2026-12-08T19:36:56.329Z"
+ },
  "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Tulette_-_maison_commune_3.jpg/3840px-Tulette_-_maison_commune_3.jpg": {
   "slug": "hong-kong-commune-maison",
   "verdict": "MISMATCH",
   "reason": "patrol reject: Stone carving fragment, not representative of venue",
   "at": "2026-11-29T09:31:37.145Z"
+ },
+ "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/MAISON_DES_JEUNES_COMMUNE_AIN_TAOUJDATE.jpg/3840px-MAISON_DES_JEUNES_COMMUNE_AIN_TAOUJDATE.jpg": {
+  "slug": "hong-kong-commune-maison",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Arabic signage, church-like building, not Hong Kong venue",
+  "at": "2026-12-08T19:36:52.025Z"
+ },
+ "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tulette_-_maison_commune_2.jpg/3840px-Tulette_-_maison_commune_2.jpg": {
+  "slug": "hong-kong-commune-maison",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: European-style facade, not a Hong Kong venue photo",
+  "at": "2026-12-08T19:36:49.164Z"
  },
  "hong-kong-commune-maison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/%C3%80_la_Maison_Commune_quartier_d%27Annappes_%28Villeneuve_d%27Ascq%29_%284%29.jpg/3840px-%C3%80_la_Maison_Commune_quartier_d%27Annappes_%28Villeneuve_d%27Ascq%29_%284%29.jpg": {
   "slug": "hong-kong-commune-maison",
@@ -39014,6 +39032,12 @@
   "reason": "patrol reject: Unrelated costumed cyclists, not Australia Day event or Sydney Harbour",
   "at": "2026-12-07T19:37:58.692Z"
  },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/1/14/Big_Day_Out_%285393542055%29.jpg": {
+  "slug": "sydney-australia-day",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Stadium crowd, Australian flag balloon, celebration scene",
+  "at": "2026-12-08T19:37:14.576Z"
+ },
  "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/5/54/Fine_Dining_%288416389858%29_%282%29.jpg": {
   "slug": "sydney-australia-day",
   "verdict": "MISMATCH",
@@ -39037,6 +39061,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Hot air balloon unrelated to Australia Day Sydney Harbour",
   "at": "2026-12-07T19:37:57.199Z"
+ },
+ "sydney-australia-day\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Caragabal_Australia_Day_Sign.JPG/3840px-Caragabal_Australia_Day_Sign.JPG": {
+  "slug": "sydney-australia-day",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a sign, not Sydney venue",
+  "at": "2026-12-08T19:37:11.803Z"
  },
  "sydney-australian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Australian_Museum%2C_Sydney-William_Street_view.jpg/1920px-Australian_Museum%2C_Sydney-William_Street_view.jpg": {
   "slug": "sydney-australian-museum",
