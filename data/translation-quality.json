@@ -43293,5 +43293,89 @@
   "registerBreak": false,
   "worst": "在他们看来，这个名字意味着整场演出围绕防弹少年团的根源展开。",
   "at": "2026-12-07T21:03:36.912Z"
+ },
+ "es/cairo-duchess": {
+  "hash": "1d4bcfa90df1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Indique al conductor el código plus 2FHV+CGG o la dirección completa",
+  "at": "2026-12-08T07:46:39.359Z"
+ },
+ "es/kaikoura-point-kean-viewpoint": {
+  "hash": "9a359b467689",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "procure no llegar entre las 9am y las 6pm, cuando el aparcamiento se llena",
+  "at": "2026-12-08T07:46:40.568Z"
+ },
+ "es/puno-mirador-el-condor": {
+  "hash": "43c6997f288e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Aquí está usted por encima de la ciudad, que de por sí se alza a unos 3,800 metros.",
+  "at": "2026-12-08T07:46:45.005Z"
+ },
+ "ja/cairo-duchess": {
+  "hash": "64b2bdccb7ad",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "ダッチェスは朝食レストランとして登録されており、価格帯は中くらいです。",
+  "at": "2026-12-08T07:46:49.128Z"
+ },
+ "ja/kaikoura-point-kean-viewpoint": {
+  "hash": "4a9bfdfc6d39",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-08T07:46:49.817Z"
+ },
+ "ja/puno-mirador-el-condor": {
+  "hash": "f161113590c2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "ボートは港から出ているので、陸に戻ってからそのまま車でミラドールへ上がれます。",
+  "at": "2026-12-08T07:46:57.270Z"
+ },
+ "ko/cairo-duchess": {
+  "hash": "4c1a482c4d6a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "더치스까지 지하철로 간편하게 갈 방법은 없습니다.",
+  "at": "2026-12-08T07:46:58.322Z"
+ },
+ "ko/kaikoura-point-kean-viewpoint": {
+  "hash": "27775430d697",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "서식지가 주차장에서 몇 걸음 거리에 있다 보니 가볍게 여기기 쉽습니다.",
+  "at": "2026-12-08T07:46:59.459Z"
+ },
+ "ko/puno-mirador-el-condor": {
+  "hash": "93d95d3d94c4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "호숫가 마을이 아니라 산에 간다고 생각하고 짐을 챙기십시오.",
+  "at": "2026-12-08T07:47:00.528Z"
+ },
+ "zh/cairo-duchess": {
+  "hash": "e9cbc1cc4ecd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "能在一天真正热闹起来之前独享店堂。",
+  "at": "2026-12-08T07:47:05.784Z"
+ },
+ "zh/kaikoura-point-kean-viewpoint": {
+  "hash": "368f547b034f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "大海与雪峰相互映衬，正是这里口碑始终如一的原因。",
+  "at": "2026-12-08T07:47:11.556Z"
+ },
+ "zh/puno-mirador-el-condor": {
+  "hash": "bd1560b2a794",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "工作日上午的人流比周末晚上少得多。遇到小贩或当地家庭，想给他们拍照之前，先用西班牙语问一声",
+  "at": "2026-12-08T07:47:12.742Z"
  }
 }

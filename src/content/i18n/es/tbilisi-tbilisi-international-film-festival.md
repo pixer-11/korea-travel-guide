@@ -3,66 +3,66 @@ lang: es
 slug: tbilisi-tbilisi-international-film-festival
 srcHash: '928aef2d8243'
 title: 'Festival Internacional de Cine de Tiflis: fechas, entradas y sede (Tiflis)'
-description: Del 1 al 7 de diciembre de 2026, el cine Amirani, en el centro de Tiflis, acoge el Festival Internacional de Cine de Tiflis. La organización del festival publica las entradas y el calendario de proyecciones.
-quickAnswer: Del 1 al 7 de diciembre de 2026, el cine Amirani (Amirani Cinema), en el centro de Tiflis, acoge el Festival Internacional de Cine de Tiflis. La organización del festival publica las entradas y el calendario de proyecciones. Pocas citas culturales de la ciudad tienen una trayectoria tan larga, y su programación combina títulos internacionales con el cine georgiano más reciente. La mayoría de los visitantes le reserva dos o tres noches y aprovecha las horas de luz para recorrer el casco antiguo de Tiflis.
+description: El Festival Internacional de Cine de Tiflis 2026 estaba programado del 1 al 7 de diciembre en el cine Amirani, en el centro de la ciudad. El organizador del festival publicaba las entradas y el calendario de proyecciones.
+quickAnswer: Las fechas anunciadas para el Festival Internacional de Cine de Tiflis (Tbilisi) 2026 eran del 1 al 7 de diciembre. La sede era el cine Amirani (Amirani Cinema), en el centro de la ciudad, y el organizador del festival publicaba las entradas y el calendario de proyecciones. Se trata de uno de los acontecimientos culturales más veteranos de Tiflis, con una programación que combinaba títulos internacionales y nuevo cine georgiano. La mayoría de los visitantes le dedicaba dos o tres noches y pasaba las horas de luz en el casco antiguo.
 faq:
-  - q: ¿Cuándo se celebra el Festival Internacional de Cine de Tiflis 2026?
-    a: Se celebra del 1 al 7 de diciembre de 2026. La organización publica cada día el calendario de proyecciones en la web oficial del festival.
-  - q: ¿Dónde tiene lugar el festival?
-    a: La edición de 2026 se celebra en el cine Amirani, en el centro de Tiflis. Como hay una única sede, resulta sencillo alojarse cerca y llegar a pie o con un breve trayecto en taxi.
-  - q: ¿Se proyectan las películas con subtítulos en inglés?
-    a: Depende de la película. En el programa oficial, la ficha de cada título indica el idioma y los subtítulos, y los visitantes que hablan inglés suelen elegir las sesiones en función de esos datos.
-  - q: ¿Cuántos días conviene dedicar al festival?
-    a: La mayoría de los visitantes le reserva dos o tres noches y dedica el día a conocer el casco antiguo de Tiflis, los baños de azufre y la fortaleza de Narikala. Los cinéfilos más entregados se quedan a veces los siete días completos.
+  - q: ¿Cuándo era el Festival Internacional de Cine de Tiflis 2026?
+    a: Las fechas anunciadas eran del 1 al 7 de diciembre de 2026. El organizador publicaba en la web oficial del festival la programación diaria de proyecciones.
+  - q: ¿Dónde se celebraba el festival?
+    a: La sede de la edición de 2026 era el cine Amirani, en el centro de Tiflis. Al tratarse de una única sede, resultaba sencillo alojarse cerca y llegar a pie o tras un breve trayecto en taxi.
+  - q: ¿Se proyectaban las películas con subtítulos en inglés?
+    a: Dependía de cada película. En el programa oficial, cada ficha indicaba el idioma y los subtítulos, y los visitantes de habla inglesa solían elegir las sesiones en función de ese dato.
+  - q: ¿Cuántos días convenía dedicar al festival?
+    a: La mayoría de los visitantes le reservaba dos o tres noches y dedicaba las horas de día a recorrer el casco antiguo de Tiflis, los baños de azufre y la fortaleza de Narikala. Los cinéfilos más entregados se quedaban a veces los siete días completos.
   - q: ¿Qué tiempo hace en Tiflis a principios de diciembre?
-    a: Hace frío, y por la noche las temperaturas suelen rondar los cero grados. Con un abrigo de invierno y un buen calzado, el paseo de ida y vuelta a las sesiones nocturnas resulta mucho más llevadero.
+    a: Hace frío, y por la noche las temperaturas suelen rondar los cero grados. Con un buen abrigo y un calzado adecuado, el trayecto a pie de ida y vuelta a las sesiones nocturnas resulta mucho más llevadero.
 ---
 
 ## Una semana de cine al comienzo del invierno
 
-En diciembre, Tiflis es una ciudad fría donde anochece pronto. Durante una semana, además, se convierte en la capital del cine. Del 1 al 7 de diciembre de 2026, el Festival Internacional de Cine de Tiflis llena el cine Amirani (Amirani Cinema) con una cuidada selección de películas internacionales y obras georgianas.
+En diciembre, Tiflis (Tbilisi) es una ciudad fría en la que anochece temprano. Durante una semana, sin embargo, se convertía también en la ciudad del cine. Las fechas anunciadas para el Festival Internacional de Cine de Tiflis eran del 1 al 7 de diciembre de 2026, con el cine Amirani (Amirani Cinema) como sede y una cuidada selección de películas internacionales y obras georgianas.
 
-Se trata de una de las citas culturales más veteranas de Tiflis. Para el visitante, esto significa encontrarse con un festival que cuenta con un público local fiel, y no solo con profesionales del sector. En la sala se sentará junto a gente que ha venido, sencillamente, a ver cine.
+Es uno de los acontecimientos culturales más veteranos de Tiflis. Para el visitante, eso significaba un festival con un público local fiel, y no un encuentro reservado a los profesionales del sector. En la sala se sentaba gente que iba sencillamente a ver películas.
 
 ## El cine Amirani y el ritmo de la semana
 
-Todo gira en torno a una única sede. Durante los siete días, el festival tiene su casa en el cine Amirani, de modo que nunca tendrá que cruzar la ciudad entre una sesión y otra. Basta con alojarse en un mismo barrio para tener a pie casi todo lo necesario.
+Todo giraba en torno a una sola sede. El cine Amirani acogía el festival durante los siete días, de modo que no hacía falta cruzar la ciudad entre una proyección y otra. Bastaba con alojarse en un barrio y moverse a pie para casi todo.
 
-Una jornada de festival suele organizarse así:
+Una jornada de festival solía organizarse así:
 
-- **Durante el día:** visitas, cafés y paseos por el casco antiguo mientras aún hay luz.
-- **A última hora de la tarde:** las primeras proyecciones, justo cuando empieza a oscurecer.
-- **Por la noche:** el momento de mayor afluencia, cuando los vecinos salen del trabajo y llenan las butacas.
+- **De día:** visitas, cafés y casco antiguo, aprovechando que aún había luz.
+- **Al caer la tarde:** las primeras proyecciones, a medida que oscurecía.
+- **Por la noche:** el tramo de mayor afluencia, cuando los vecinos salían del trabajo y llenaban las butacas.
 
-Siete días dan para vivirlo como una pequeña temporada. Hay asistentes que ven una película cada noche durante toda la semana, mientras que otros concentran tres o cuatro en un fin de semana.
+Siete días daban para vivirlo como una pequeña temporada. Algunos asistentes veían una película cada noche durante toda la semana; otros concentraban tres o cuatro en un solo fin de semana.
 
-## Qué se proyecta
+## Qué había en cartel
 
-La programación se divide en dos secciones: la selección internacional y el cine georgiano. Es en esta última donde el visitante descubre lo que difícilmente podría ver en su país.
+La programación se articulaba en dos líneas: la selección internacional y el cine georgiano. Era en esta segunda donde el visitante encontraba lo que difícilmente habría podido ver en su país.
 
-Georgia posee una sólida tradición cinematográfica. De allí salieron directores como Tengiz Abuladze y Otar Iosseliani, y en ese país rodó Serguéi Paradzhánov algunas de sus obras más conocidas. Las nuevas películas georgianas recogen ese legado, y un estreno ante el público local tiene un ambiente muy particular: los espectadores aplauden al reconocer nombres en los créditos.
+Georgia tiene una honda tradición cinematográfica. De allí salieron directores como Tengiz Abuladze y Otar Iosseliani, y fue en el país donde Serguéi Paradzhánov rodó algunas de sus obras más conocidas. El nuevo cine georgiano es heredero de ese linaje, y un estreno ante el público local tiene un ambiente propio: los espectadores vitorean los nombres que reconocen en los créditos.
 
-En la web oficial del festival, la organización publica la programación completa, los horarios de las sesiones y los enlaces para comprar entradas. La ficha de cada película indica el idioma y los subtítulos, un dato clave para el visitante. De hecho, quienes hablan inglés suelen fijarse antes que nada en la línea de los subtítulos.
+En la web oficial del festival, el organizador publicaba el cartel completo, los horarios de las sesiones y los enlaces de venta de entradas. Cada ficha indicaba el idioma de la película y sus subtítulos, un dato importante para los visitantes. Quienes hablaban inglés solían fijarse antes que nada en la línea de los subtítulos.
 
 ## Cómo conseguir butaca en el Amirani
 
-La venta de entradas se rige por el sistema propio del festival, y los enlaces de compra se encuentran en la web oficial. La mayoría de los visitantes extranjeros compra por internet, ya que en taquilla la atención es en georgiano y, con colas largas, puede resultar lenta.
+La venta de entradas seguía el sistema propio del festival, y los enlaces de compra se encontraban en la web oficial. La mayoría de los visitantes extranjeros compraba en línea, ya que con una cola larga las gestiones en georgiano en la taquilla podían alargarse.
 
-Algunas costumbres ayudan a que la velada transcurra sin contratiempos:
+Algunas costumbres ayudaban a que la velada transcurriera sin contratiempos:
 
-- **Pago:** en el centro de Tiflis se paga habitualmente con tarjeta, y el pago sin contacto funciona casi en todas partes. Aun así, conviene llevar algunos laris georgianos para los taxis y los pequeños quioscos.
-- **Sesiones más solicitadas:** los estrenos georgianos y los títulos de la noche inaugural suelen atraer a más público. Los habituales llegan al vestíbulo con bastante antelación.
-- **Normas de cortesía:** en cuanto se apagan las luces, los teléfonos se silencian y se guardan. Es habitual aplaudir al final, sobre todo si en la sala se encuentra el director o algún miembro del reparto.
-- **Un saludo:** decir «gamarjoba» (hola) y «madloba» (gracias) le abrirá muchas puertas con los acomodadores y el personal de taquilla.
+- **Pago:** en el centro de Tiflis lo habitual es pagar con tarjeta, y el pago sin contacto funciona casi en todas partes. Aun así, llevar algunos laris georgianos en el bolsillo resultaba útil para los taxis y los quioscos pequeños.
+- **Sesiones más solicitadas:** los estrenos georgianos y los títulos de la noche inaugural solían reunir al público más numeroso. Los habituales acostumbraban a llegar al vestíbulo con bastante antelación.
+- **Normas de cortesía:** en cuanto se apagaban las luces, los teléfonos quedaban en silencio y con la pantalla apagada. Los aplausos al final eran frecuentes, sobre todo si en la sala se encontraba el director o algún miembro del reparto.
+- **Un saludo:** decir «gamarjoba» (hola) y «madloba» (gracias) a los acomodadores y al personal de taquilla abría muchas puertas.
 
-## Desplazarse por la ciudad en diciembre
+## Moverse por la ciudad en diciembre
 
-Tiflis es una ciudad compacta. Entre comidas y películas, los barrios céntricos y la zona de la avenida Rustaveli se recorren fácilmente a pie. Tras una sesión nocturna, casi todo el mundo pide un taxi por aplicación. En la ciudad se usa mucho Bolt, que ofrece una tarifa cerrada sin necesidad de regatear.
+Tiflis es una ciudad compacta. Entre comida y película, los distritos céntricos y la zona de la avenida Rustaveli se recorren cómodamente a pie. Tras una sesión tardía, la mayoría optaba por un taxi a través de aplicación: Bolt está muy extendido en la ciudad y ofrece una tarifa cerrada, sin necesidad de regatear.
 
-Para trayectos más largos, el metro es barato y rápido, aunque quienes salen tarde del cine prefieren el taxi. Conviene ir bien abrigado: a principios de diciembre, las temperaturas nocturnas suelen rondar los cero grados, y la vuelta a pie desde el cine resulta más fría de lo que uno imagina.
+Para trayectos más largos, el metro es barato y rápido, aunque los cinéfilos trasnochadores preferían el taxi. Hacía falta ir bien abrigado: a principios de diciembre las noches suelen rondar los cero grados, y el regreso a pie desde el cine resulta más frío de lo que uno imagina.
 
-## Qué hacer entre película y película
+## Las horas entre película y película
 
-Las horas de luz son para la ciudad. El casco antiguo de Tiflis, los baños de azufre de Abanotubani y la fortaleza de Narikala que se alza sobre ellos ocupan una mañana o una tarde enteras. Desde el parque Rike, el teleférico sube hasta Narikala y regala una panorámica sobre el río Mtkvari.
+El día pertenecía a la ciudad. Entre el casco antiguo de Tiflis, los baños de azufre de Abanotubani y la fortaleza de Narikala, que se alza sobre ellos, se llena media jornada completa. Desde el parque Rike, el teleférico que sube hasta Narikala ofrece una vista panorámica sobre el río Mtkvari.
 
-Para cenar, lo lógico es optar por la cocina georgiana: unos jinkali (empanadillas rellenas de caldo), un jachapuri (pan de queso) y una copa de vino elaborado en qvevri. Aquí resulta natural alargar la cena después de la última película, porque en Georgia las comidas rara vez se hacen con prisa. El invierno, además, es la estación ideal para los baños, y darse un baño entre sesión y sesión es una forma clásica de entrar en calor.
+Para cenar, lo natural era elegir cocina georgiana: khinkali (empanadillas rellenas de caldo), jachapuri (pan de queso) y una copa de vino elaborado en qvevri. Alargar la cena después de la última película resultaba de lo más natural, porque en Georgia las comidas rara vez se hacen con prisa. El invierno, además, es buena época para los baños, y darse un baño caliente entre sesiones era una forma clásica de entrar en calor.

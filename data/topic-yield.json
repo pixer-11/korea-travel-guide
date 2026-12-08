@@ -14,16 +14,16 @@
    "hits": 80
   },
   "viewpoint": {
-   "attempts": 136,
-   "hits": 38
+   "attempts": 137,
+   "hits": 39
   },
   "art gallery": {
-   "attempts": 178,
-   "hits": 40
+   "attempts": 180,
+   "hits": 41
   },
   "night view": {
-   "attempts": 161,
-   "hits": 48
+   "attempts": 163,
+   "hits": 50
   },
   "waterfront": {
    "attempts": 64,
@@ -46,7 +46,7 @@
    "hits": 45
   },
   "bookshop": {
-   "attempts": 109,
+   "attempts": 110,
    "hits": 18
   },
   "seafood": {
@@ -58,8 +58,8 @@
    "hits": 61
   },
   "breakfast": {
-   "attempts": 77,
-   "hits": 6
+   "attempts": 78,
+   "hits": 7
   },
   "trendy cafe": {
    "attempts": 181,
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-07T08:05:30.400Z"
+ "updated": "2026-12-08T07:44:40.096Z"
 }

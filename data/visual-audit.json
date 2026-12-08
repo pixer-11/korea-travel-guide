@@ -7422,6 +7422,12 @@
   "reason": "publish gate: Representative exterior facade of the Coptic Museum entrance",
   "at": "2026-11-09T17:54:17.713Z"
  },
+ "cairo-duchess\u0001https://fastly.4sqi.net/img/general/original/1401198818_PUXzhkfqucW4H558NVmdm8IDztZmgE5IgmK6YWr8pnQ.jpg": {
+  "slug": "cairo-duchess",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows restaurant interior seating area, representative of venue",
+  "at": "2026-12-08T07:44:40.025Z"
+ },
  "cairo-egypt-defence-expo-edex\u0001https://upload.wikimedia.org/wikipedia/commons/0/03/20121020_AK_W105465_0001.JPG_-_Flickr_-_NZ_Defence_Force_%282%29.jpg": {
   "slug": "cairo-egypt-defence-expo-edex",
   "verdict": "MISMATCH",
@@ -19097,6 +19103,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: the Mt Fyffe lookout 13 km away, and a 5:1 strip (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:37:43.653Z"
+ },
+ "kaikoura-point-kean-viewpoint\u0001https://fastly.4sqi.net/img/general/original/1411029440_jLLyuBouA1tpMw6QIhgGiVFVVo2YGO--siwQ3I2EnfI.jpg": {
+  "slug": "kaikoura-point-kean-viewpoint",
+  "verdict": "MATCH",
+  "reason": "publish gate: Coastal rocky viewpoint scene, consistent with Kaikoura locale",
+  "at": "2026-12-08T07:44:40.066Z"
  },
  "kaikoura-whale-watch-kaikoura\u0001https://upload.wikimedia.org/wikipedia/commons/d/db/Whale_watching_Kaikoura_NZ_%2812008134353%29.jpg": {
   "slug": "kaikoura-whale-watch-kaikoura",
@@ -33021,6 +33033,12 @@
   "reason": "event publish gate: Group photo with Bajaj Pune Marathon event branding",
   "at": "2026-10-15T00:05:28.018Z"
  },
+ "puno-mirador-el-condor\u0001https://fastly.4sqi.net/img/general/original/68463174_GV86swJERcEZG3NeMn5nFRyqmd3O8KP-dEChH4ctf_A.jpg": {
+  "slug": "puno-mirador-el-condor",
+  "verdict": "MATCH",
+  "reason": "publish gate: Condor statue, matches attraction's name and likely landmark",
+  "at": "2026-12-08T07:44:39.991Z"
+ },
  "puno-museo-carlos-dreyer\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Museo_Carlos_Dreyer_en_Puno_02.jpg/3840px-Museo_Carlos_Dreyer_en_Puno_02.jpg": {
   "slug": "puno-museo-carlos-dreyer",
   "verdict": "MATCH",
@@ -41261,6 +41279,18 @@
   "verdict": "MATCH",
   "reason": "publish gate: Ferris wheel at Mtatsminda Park overlooking Tbilisi",
   "at": "2026-10-19T15:41:58.396Z"
+ },
+ "tbilisi-mtatsminda-view-point\u0001https://fastly.4sqi.net/img/general/original/26490140_rXfJFA8s-0j2apa7ls2HA0l2gZto8dWlP-Irk09v_CI.jpg": {
+  "slug": "tbilisi-mtatsminda-view-point",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Mtatsminda mountain, tower, and church—recognizable viewpoint locale",
+  "at": "2026-12-08T07:44:39.957Z"
+ },
+ "tbilisi-national-gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Exhibition_Georgian_Modernism_at_the_National_Gallery_of_Georgia._Tbilisi._2022.jpg/3840px-Exhibition_Georgian_Modernism_at_the_National_Gallery_of_Georgia._Tbilisi._2022.jpg": {
+  "slug": "tbilisi-national-gallery",
+  "verdict": "MATCH",
+  "reason": "publish gate: Gallery interior with artworks and visitors, representative view",
+  "at": "2026-12-08T07:44:39.908Z"
  },
  "tbilisi-nazareth-world-tour-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/20140808-0817_PictureOn_2014-Nazareth-Pete_Agnew.JPG/3840px-20140808-0817_PictureOn_2014-Nazareth-Pete_Agnew.JPG": {
   "slug": "tbilisi-nazareth-world-tour-tbilisi",
