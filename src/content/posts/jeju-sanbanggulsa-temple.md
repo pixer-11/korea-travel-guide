@@ -1,44 +1,68 @@
 ---
-title: "Sanbanggulsa Temple: Jeju Travel Guide (4.2★)"
-description: "Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's southwest coast, right beside Yongmeori Coast in Sagye-ri. 4.2★ (179 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Jeju"
-category: "attraction"
-pubDate: "2026-08-09T08:28:53.520Z"
+title: 'Sanbanggulsa Temple: Jeju Travel Guide (4.2★)'
+description: >-
+  Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's
+  southwest coast, right beside Yongmeori Coast in Sagye-ri. 4.2★ (191 reviews)
+  — what visitors say, hours, and tips.
+country: South Korea
+region: Jeju
+category: attraction
+pubDate: '2026-08-09T08:28:53.520Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Sanbanggulsa_Temple_02.jpg/3840px-Sanbanggulsa_Temple_02.jpg"
-  credit: "Photo: Bernard Gagnon / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Sanbanggulsa_Temple_02.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Sanbanggulsa_Temple_02.jpg/3840px-Sanbanggulsa_Temple_02.jpg
+  credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Sanbanggulsa_Temple_02.jpg'
 gallery: []
 place:
-  id: "ChIJh5WIigRDDDURHaC8-BK5CMs"
-  name: "Sanbanggulsa Temple"
-  address: "218-12 Sanbang-ro, Seogwipo, Jeju-do, South Korea"
+  id: ChIJh5WIigRDDDURHaC8-BK5CMs
+  name: Sanbanggulsa Temple
+  address: '218-12 Sanbang-ro, Seogwipo, Jeju-do, South Korea'
   rating: 4.2
-  userRatingsTotal: 179
-  googleMapsUrl: "https://maps.google.com/?cid=14630146880646717469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 191
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14630146880646717469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 33.2380765
   lng: 126.313081
-  phone: "+82 64-794-2940"
+  phone: +82 64-794-2940
 tags:
-  - "jeju"
-  - "historic site"
-quickAnswer: "Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's southwest coast, right beside Yongmeori Coast in Sagye-ri. Plan on 45 minutes to an hour, including the short climb to the cave shrine — go early morning or late afternoon to skip the tour-bus crowds and catch the coastal light. It pairs naturally with a walk along Yongmeori's wave-cut rock shelf below."
+  - jeju
+  - historic site
+quickAnswer: >-
+  Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's
+  southwest coast, right beside Yongmeori Coast in Sagye-ri. Plan on 45 minutes
+  to an hour, including the short climb to the cave shrine — go early morning or
+  late afternoon to skip the tour-bus crowds and catch the coastal light. It
+  pairs naturally with a walk along Yongmeori's wave-cut rock shelf below.
 faq:
-  - q: "How long should I spend at Sanbanggulsa?"
-    a: "About 45 minutes to an hour for the cave and climb, plus extra time if you walk the adjacent Yongmeori Coast path."
-  - q: "Is there an entrance fee?"
-    a: "Yes, a small admission fee typically covers both Sanbanggulsa and the Yongmeori Coast area — confirm the current price at the ticket booth since fees can change."
-  - q: "What's the best time to visit to avoid crowds?"
-    a: "Sanbanggulsa stays fairly quiet even on weekends since it's less trafficked than Jeju's major sights, but early morning or late afternoon avoids the tour buses heading to Yongmeori."
-  - q: "How do I get to Sanbanggulsa without a car?"
-    a: "Public buses run infrequently to this part of Jeju's southwest coast, so most visitors arrive by rental car or taxi from Jeju City or Seogwipo."
-  - q: "What else is nearby?"
-    a: "Yongmeori Coast's volcanic rock shelf sits right below the temple, and Sagye Beach and Songaksan are both a short drive away for a longer coastal loop."
+  - q: How long should I spend at Sanbanggulsa?
+    a: >-
+      About 45 minutes to an hour for the cave and climb, plus extra time if you
+      walk the adjacent Yongmeori Coast path.
+  - q: Is there an entrance fee?
+    a: >-
+      Yes, a small admission fee typically covers both Sanbanggulsa and the
+      Yongmeori Coast area — confirm the current price at the ticket booth since
+      fees can change.
+  - q: What's the best time to visit to avoid crowds?
+    a: >-
+      Sanbanggulsa stays fairly quiet even on weekends since it's less
+      trafficked than Jeju's major sights, but early morning or late afternoon
+      avoids the tour buses heading to Yongmeori.
+  - q: How do I get to Sanbanggulsa without a car?
+    a: >-
+      Public buses run infrequently to this part of Jeju's southwest coast, so
+      most visitors arrive by rental car or taxi from Jeju City or Seogwipo.
+  - q: What else is nearby?
+    a: >-
+      Yongmeori Coast's volcanic rock shelf sits right below the temple, and
+      Sagye Beach and Songaksan are both a short drive away for a longer coastal
+      loop.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

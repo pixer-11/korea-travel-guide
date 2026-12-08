@@ -2,7 +2,7 @@
 title: 'Dalt Vila: Ibiza Travel Guide (4.8★)'
 description: >-
   Dalt Vila, Ibiza Town's walled old quarter, is open around the clock and free
-  to wander, though the cathedral and museums keep their own hours. 4.8★ (178
+  to wander, though the cathedral and museums keep their own hours. 4.8★ (217
   reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Ibiza
@@ -31,7 +31,7 @@ place:
   name: Dalt Vila
   address: 'Plaça dels Desemparats, 07800 Eivissa, Illes Balears, Spain'
   rating: 4.8
-  userRatingsTotal: 178
+  userRatingsTotal: 217
   googleMapsUrl: >-
     https://maps.google.com/?cid=13981997182295855835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       are a five-minute walk from the Portal de ses Taules gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 Dalt Vila means "upper town" in Ibicenco, and that's exactly what it is: a fortified hill rising straight out of Ibiza Town's harbour, ringed by Renaissance walls that UNESCO listed as a World Heritage Site in 1999. You enter through the Portal de ses Taules, the main gate facing the sea, flanked by two worn Roman statues and a dry moat that once kept pirates out.
 

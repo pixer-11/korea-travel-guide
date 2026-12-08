@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seattle-the-museum-of-flight
-srcHash: '70c0438b5bf3'
+srcHash: '977c9ca1cf91'
 title: 'Museo de Vuelo de Seattle: guía de viaje (4,8★)'
-description: 'El Museo de Vuelo (Museum of Flight), situado en la zona de Georgetown/Tukwila de Seattle junto a Boeing Field, es uno de los museos aeroespaciales más grandes del mundo y abre todos los días de 10:00 a 17:00. 4,8★ (18.548 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo de Vuelo (Museum of Flight), situado en la zona de Georgetown/Tukwila de Seattle junto a Boeing Field, es uno de los museos aeroespaciales más grandes del mundo y abre todos los días de 10:00 a 17:00. 4,8★ (18.897 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Vuelo, en la zona de Georgetown/Tukwila de Seattle junto a Boeing Field, es uno de los museos aeroespaciales más grandes del mundo y abre todos los días de 10:00 a 17:00. Es muy popular, así que conviene aprovechar la franja de apertura, entre las 10:00 y las 11:00, tanto entre semana como el fin de semana, para evitar las aglomeraciones; los sábados y domingos se llena entre las 11:00 y las 16:00. Conviene reservar al menos tres horas para ver la Great Gallery, la cápsula del Apolo y el retirado Air Force One.
 faq:
   - q: ¿Cuál es el horario del Museo de Vuelo?

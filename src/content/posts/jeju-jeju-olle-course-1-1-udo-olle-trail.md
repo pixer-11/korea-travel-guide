@@ -20,8 +20,8 @@ place:
   id: ChIJXfGOezMVDTURaRmAIBtEht8
   name: Jeju Olle Course 1-1 (Udo Olle Trail)
   address: 'Yeonpyeong-ri, Udo-myeon, Jeju-si, Jeju-do, South Korea'
-  rating: 4.5
-  userRatingsTotal: 121
+  rating: 4.6
+  userRatingsTotal: 128
   googleMapsUrl: >-
     https://maps.google.com/?cid=16106636000637229417&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,7 +57,7 @@ place:
       - 16
       - 17
     venueId: ven_38746845744249416d526152555444564d7a654f4766584a496843
-  phone: '+82 64-762-2190'
+  phone: +82 64-762-2190
   openingHours:
     - 'Monday: Open 24 hours'
     - 'Tuesday: Open 24 hours'
@@ -102,7 +102,7 @@ faq:
       short drive from the ferry port and pairs well as a same-day add-on.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

@@ -27,7 +27,7 @@ place:
   name: Seongsan Ilchulbong
   address: '78 Seongsan-ri, Seongsan-eup, Seogwipo, Jeju-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 4884
+  userRatingsTotal: 4958
   googleMapsUrl: >-
     https://maps.google.com/?cid=7165225140963032069&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       it easy to build a half-day itinerary around the peak.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why Go

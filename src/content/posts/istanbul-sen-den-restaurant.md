@@ -27,8 +27,8 @@ place:
   id: ChIJV_TZUF65yhQR6CKNYH2RyBY
   name: sen‘den
   address: 'Kemankeş Karamustafa Paşa, Kemankeş Cd. 45A, 34425 Beyoğlu/İstanbul, Türkiye'
-  rating: 4.4
-  userRatingsTotal: 81
+  rating: 4.7
+  userRatingsTotal: 216
   googleMapsUrl: >-
     https://maps.google.com/?cid=1641722031853347560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       distance, making it easy to build a full evening around dinner.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why Sen'den Stands Out

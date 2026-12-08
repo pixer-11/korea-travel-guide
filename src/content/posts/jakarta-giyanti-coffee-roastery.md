@@ -30,7 +30,7 @@ place:
     Jl. Surabaya No.20, RT.15/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat,
     Daerah Khusus Ibukota Jakarta 10310, Indonesia
   rating: 4.6
-  userRatingsTotal: 4374
+  userRatingsTotal: 4498
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=8767492921603617647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -101,7 +101,7 @@ faq:
       broader Menteng neighborhood offers colonial-era architecture worth a
       short walk.
 aiGenerated: true
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

@@ -28,7 +28,7 @@ place:
     Jl. Taman Mini Indonesia Indah, Ceger, Kec. Cipayung, Kota Jakarta Timur,
     Daerah Khusus Ibukota Jakarta 13820, Indonesia
   rating: 4.6
-  userRatingsTotal: 174770
+  userRatingsTotal: 175293
   googleMapsUrl: >-
     https://maps.google.com/?cid=518239111622089228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,7 +101,7 @@ faq:
       are the standout highlights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

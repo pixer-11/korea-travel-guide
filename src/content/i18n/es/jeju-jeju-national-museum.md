@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jeju-jeju-national-museum
-srcHash: 'bcb50f863fb5'
+srcHash: 'c5d5b0a284d4'
 title: 'Museo Nacional de Jeju: Guía de Viaje (4,4★)'
-description: 'Situado cerca de la zona costera de Sammu-ro/Iljudong-ro, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. 4,4★ (2.980 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'Situado cerca de la zona costera de Sammu-ro/Iljudong-ro, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. 4,4★ (3.011 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Situado cerca de la zona costera de Sammu-ro/Iljudong-ro, en la ciudad de Jeju, el Museo Nacional de Jeju es una parada bien organizada para entender la geología volcánica de la isla, la cultura chamánica de la era Tamna y la historia del destierro durante el período Joseon antes de salir a explorar los paisajes naturales. Abre de martes a domingo de 9:00 a 18:00 (cerrado los lunes); conviene reservar entre 1 y 1,5 horas para la visita. Los fines de semana, el momento de mayor afluencia es entre las 11:00 y las 17:00, así que lo más tranquilo es ir temprano por la mañana o entre semana.
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Museo Nacional de Jeju?

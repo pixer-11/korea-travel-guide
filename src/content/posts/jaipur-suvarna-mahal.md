@@ -18,10 +18,12 @@ heroImage:
 place:
   id: ChIJ0RfdzAK0bTkRIyPIfI-iC7s
   name: Suvarna Mahal
-  address: 'RAMBAGH PALACE, Bhawani Singh Rd, Rambagh, Jaipur, Rajasthan 302015, India'
+  address: >-
+    RAMBAGH PALACE, Bhawani Singh Rd, Rambagh, Jaipur, Jaipur Nagar Nigam Area,
+    Rajasthan 302015, India
   rating: 4.7
-  userRatingsTotal: 3620
-  priceLevel: 2
+  userRatingsTotal: 3626
+  priceLevel: 4
   googleMapsUrl: >-
     https://maps.google.com/?cid=13478045046993855267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +77,7 @@ faq:
       grand dining room meant to be savored, not rushed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 You come up the long, floodlit driveway of Rambagh Palace past clipped hedges and a fountain that used to greet Jaipur's royal family, and by the time a turbaned doorman swings open the heavy wooden door, you already understand this isn't going to be a quick curry-and-rice stop. Suvarna Mahal sits inside the palace itself, Rambagh was the maharaja's home before it became a Taj hotel, and the dining room was once used for state banquets.

@@ -29,7 +29,7 @@ place:
     Cumhuriyet Hacıahmet Silahşör Cad, Cumhuriyet, Yeniyol Sk. No:2, 34440
     Şişli/İstanbul, Türkiye
   rating: 4.7
-  userRatingsTotal: 1184
+  userRatingsTotal: 1216
   googleMapsUrl: >-
     https://maps.google.com/?cid=11086473770627030104&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       Michelin Green Star for its sustainable approach to gastronomy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why TURK Fatih Tutak stands out

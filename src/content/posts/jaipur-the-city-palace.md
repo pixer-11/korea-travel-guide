@@ -3,7 +3,7 @@ title: 'The City Palace: Jaipur Travel Guide (4.4★)'
 description: >-
   The City Palace sits at the heart of Jaipur's Pink City, open daily
   9:30am–7:30pm, and needs a solid two to three hours to see properly. 4.4★
-  (59,331 reviews) — what visitors say, hours, and tips.
+  (60,463 reviews) — what visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction
@@ -28,9 +28,11 @@ gallery:
 place:
   id: ChIJwbAghgu0bTkRYHt9ATEVgEQ
   name: The City Palace
-  address: 'Gangori Bazaar, J.D.A. Market, Kanwar Nagar, Jaipur, Rajasthan 302002, India'
+  address: >-
+    Gangori Bazaar, J.D.A. Market, Kanwar Nagar, Jaipur, Jaipur Nagar Nigam
+    Area, Rajasthan 302002, India
   rating: 4.4
-  userRatingsTotal: 59331
+  userRatingsTotal: 60463
   googleMapsUrl: >-
     https://maps.google.com/?cid=4935968491820645216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +92,7 @@ faq:
       making a natural half-day Pink City loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why the City Palace still matters

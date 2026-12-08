@@ -4,7 +4,7 @@ description: >-
   Jeju National Museum, near Jeju City's coastal Sammu-ro/Iljudong-ro area, is a
   well-organized stop for understanding the island's volcanic geology, shamanist
   Tamna-era culture, and Joseon-period exile history before you head out to the
-  natural sights. 4.4★ (2,980 reviews) — what visitors say, hours, and tips.
+  natural sights. 4.4★ (3,011 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: attraction
@@ -22,9 +22,9 @@ gallery: []
 place:
   id: ChIJVSkvCznjDDURxEceY37fW2A
   name: Jeju National Museum
-  address: '17 Iljudong-ro, Cheju, Jeju-do, South Korea'
+  address: '17 Iljudong-ro, 특별자치도, Cheju, Jeju-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 2980
+  userRatingsTotal: 3011
   googleMapsUrl: >-
     https://maps.google.com/?cid=6943388984443553732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       Hallasan or visiting lava tubes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 ## Why go
 

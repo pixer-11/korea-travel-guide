@@ -19,7 +19,7 @@ place:
   name: Grand Bazaar
   address: 'Beyazıt, 34126 Fatih/İstanbul, Türkiye'
   rating: 4.4
-  userRatingsTotal: 187353
+  userRatingsTotal: 191574
   googleMapsUrl: >-
     https://maps.google.com/?cid=7262168797111490731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       cash often gets a better final deal than card.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-04'
+updatedDate: '2026-12-08'
 ---
 You hear the Grand Bazaar before you fully see it, a low hum of vendors calling out in half a dozen languages, the clink of tea glasses on brass trays, the scrape of shutters rolling up. Then you step through one of its stone gates and the ceiling opens above you: barrel vaults painted in faded reds and blues, daylight filtering through arched windows set high in the brick, more than sixty covered streets fanning out in every direction.
 

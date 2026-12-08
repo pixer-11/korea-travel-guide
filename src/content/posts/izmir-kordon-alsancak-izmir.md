@@ -4,7 +4,7 @@ description: >-
   Kordon in Alsancak is Izmir's long waterfront promenade along the Gulf of
   Izmir — free, open 24 hours, and best walked in the early morning (7–10am
   weekdays, 7–11am weekends) before the crowds and café crowds arrive. 4.5★
-  (26,875 reviews) — what visitors say, hours, and tips.
+  (27,109 reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Izmir
 category: attraction
@@ -29,7 +29,7 @@ place:
   name: Kordon Alsancak İzmir
   address: 'Alsancak, 35250 Konak/İzmir, Türkiye'
   rating: 4.5
-  userRatingsTotal: 26875
+  userRatingsTotal: 27109
   googleMapsUrl: >-
     https://maps.google.com/?cid=7681954373669413488&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -108,7 +108,7 @@ faq:
       tea garden or linger for sunset.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 ## Why go
 

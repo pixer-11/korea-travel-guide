@@ -1,50 +1,75 @@
 ---
-title: "Temple of Domitian: Selcuk Travel Guide"
-description: "The Temple of Domitian sits at the top of Curetes Street in the ancient city of Ephesus, near Selçuk in the Izmir region."
-country: "Turkey"
-region: "Selcuk"
-category: "attraction"
-pubDate: "2026-08-19T08:08:50.947Z"
+title: 'Temple of Domitian: Selcuk Travel Guide'
+description: >-
+  The Temple of Domitian sits at the top of Curetes Street in the ancient city
+  of Ephesus, near Selçuk in the Izmir region.
+country: Turkey
+region: Selcuk
+category: attraction
+pubDate: '2026-08-19T08:08:50.947Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ephesus_-_Temple_of_Domitian_02.jpg/3840px-Ephesus_-_Temple_of_Domitian_02.jpg"
-  credit: "Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Ephesus_-_Temple_of_Domitian_02.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Ephesus_-_Temple_of_Domitian_02.jpg/3840px-Ephesus_-_Temple_of_Domitian_02.jpg
+  credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ephesus_-_Temple_of_Domitian_02.jpg'
   focus:
     x: 45
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Ephesus_-_Temple_of_Domitian_01.jpg/3840px-Ephesus_-_Temple_of_Domitian_01.jpg"
-    credit: "Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Ephesus_-_Temple_of_Domitian_01.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Ephesus_-_Temple_of_Domitian_01.jpg/3840px-Ephesus_-_Temple_of_Domitian_01.jpg
+    credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Ephesus_-_Temple_of_Domitian_01.jpg
 place:
-  id: "ChIJLXfCfEatvhQROhjJAikAmog"
-  name: "Temple of Domitian"
-  address: "Atatürk, 35920 Selçuk/İzmir, Türkiye"
+  id: ChIJLXfCfEatvhQROhjJAikAmog
+  name: Temple of Domitian
+  address: 'Atatürk, 35920 Selçuk/İzmir, Türkiye'
   rating: 4.7
-  userRatingsTotal: 91
-  googleMapsUrl: "https://maps.google.com/?cid=9843180111712032826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 94
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=9843180111712032826&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.9368254
   lng: 27.343429399999998
 tags:
-  - "selcuk"
-  - "historic site"
-quickAnswer: "The Temple of Domitian sits at the top of Curetes Street in the ancient city of Ephesus, near Selçuk in the Izmir region. It's a small, easy-to-miss ruin — a few vaulted substructure chambers, a podium, and a colossal statue head and arm now displayed nearby — best paired with the main Ephesus walk rather than visited alone. Go early, before the tour buses from Kuşadası fill Curetes Street."
+  - selcuk
+  - historic site
+quickAnswer: >-
+  The Temple of Domitian sits at the top of Curetes Street in the ancient city
+  of Ephesus, near Selçuk in the Izmir region. It's a small, easy-to-miss ruin —
+  a few vaulted substructure chambers, a podium, and a colossal statue head and
+  arm now displayed nearby — best paired with the main Ephesus walk rather than
+  visited alone. Go early, before the tour buses from Kuşadası fill Curetes
+  Street.
 faq:
-  - q: "Do I need a separate ticket for the Temple of Domitian?"
-    a: "No — it's included in the standard Ephesus archaeological site entrance ticket, since it sits directly on Curetes Street within the ruins."
-  - q: "How much time should I set aside just for this spot?"
-    a: "5-10 minutes at the temple substructure and museum building, though it's best combined with a 2.5-3 hour walk through all of Ephesus."
-  - q: "What's the best way to get there from Izmir city?"
-    a: "Take an intercity bus or minibus from Izmir's otogar to Selçuk (about an hour), then a short taxi or 30-40 minute walk to the Ephesus gates."
-  - q: "Is this considered a must-see, or skippable?"
-    a: "It's a quieter, less-visited part of Ephesus compared to the Library of Celsus or Great Theatre, which makes it a good spot to slow down without crowds."
-  - q: "What else is nearby worth combining with this visit?"
-    a: "The Temple of Hadrian, the Terrace Houses (separate ticket), and the Ephesus Museum in Selçuk, which displays artifacts found at the temple site."
+  - q: Do I need a separate ticket for the Temple of Domitian?
+    a: >-
+      No — it's included in the standard Ephesus archaeological site entrance
+      ticket, since it sits directly on Curetes Street within the ruins.
+  - q: How much time should I set aside just for this spot?
+    a: >-
+      5-10 minutes at the temple substructure and museum building, though it's
+      best combined with a 2.5-3 hour walk through all of Ephesus.
+  - q: What's the best way to get there from Izmir city?
+    a: >-
+      Take an intercity bus or minibus from Izmir's otogar to Selçuk (about an
+      hour), then a short taxi or 30-40 minute walk to the Ephesus gates.
+  - q: 'Is this considered a must-see, or skippable?'
+    a: >-
+      It's a quieter, less-visited part of Ephesus compared to the Library of
+      Celsus or Great Theatre, which makes it a good spot to slow down without
+      crowds.
+  - q: What else is nearby worth combining with this visit?
+    a: >-
+      The Temple of Hadrian, the Terrace Houses (separate ticket), and the
+      Ephesus Museum in Selçuk, which displays artifacts found at the temple
+      site.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-08'
 ---
 
 ## Why it's worth the detour

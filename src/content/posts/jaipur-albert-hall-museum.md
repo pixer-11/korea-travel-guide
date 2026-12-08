@@ -2,7 +2,7 @@
 title: 'Albert Hall Museum: Jaipur Travel Guide (4.5★)'
 description: >-
   Albert Hall Museum sits inside Ram Niwas Garden in central Jaipur, open daily
-  9am–8pm. 4.5★ (73,144 reviews) — what visitors say, hours, and tips.
+  9am–8pm. 4.5★ (74,304 reviews) — what visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction
@@ -25,9 +25,11 @@ gallery:
 place:
   id: ChIJXyn5OrC2bTkRaGk8EzNDuwU
   name: Albert Hall Museum
-  address: 'Ram Niwas Garden, Ashok Nagar, Jaipur, Rajasthan 302004, India'
+  address: >-
+    Ram Niwas Garden, Ashok Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan
+    302004, India
   rating: 4.5
-  userRatingsTotal: 73144
+  userRatingsTotal: 74304
   googleMapsUrl: >-
     https://maps.google.com/?cid=412997677479651688&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +94,7 @@ faq:
       photographed sights from outside the gates, even if you don't go in.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

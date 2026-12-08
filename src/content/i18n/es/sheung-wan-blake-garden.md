@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sheung-wan-blake-garden
-srcHash: '64ca5fa0a97f'
+srcHash: 'b96992f94d8b'
 title: 'Blake Garden: guía de viaje de Sheung Wan (4.0★)'
-description: 'Blake Garden, en Sheung Wan, es un pequeño parque de barrio situado entre Kui In Fong y Po Hing Fong, abierto todos los días de 7:30 a 22:00. 4.0★ (520 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'Blake Garden, en Sheung Wan, es un pequeño parque de barrio situado entre Kui In Fong y Po Hing Fong, abierto todos los días de 7:30 a 22:00. 4.0★ (528 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Blake Garden, en Sheung Wan, es un pequeño parque de barrio situado entre Kui In Fong y Po Hing Fong, abierto todos los días de 7:30 a 22:00. Está más tranquilo las mañanas de entre semana, entre las 8:00 y las 10:00, y más concurrido las tardes de fin de semana, entre las 16:00 y las 21:00, así que conviene visitarlo temprano si se quieren los bancos para uno mismo. Basta con 15 a 30 minutos, y combina bien con un paseo por las Ladder Streets o una parada en el cercano Templo Man Mo.
 faq:
   - q: ¿Cómo se llega a Blake Garden desde el metro (MTR)?

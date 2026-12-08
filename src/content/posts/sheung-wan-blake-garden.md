@@ -1,45 +1,52 @@
 ---
-title: "Blake Garden: Sheung Wan Travel Guide (4.0★)"
-description: "Blake Garden in Sheung Wan is a small neighbourhood park tucked between Kui In Fong and Po Hing Fong, open daily from 7:30am to 10pm. 4.0★ (520 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Sheung Wan"
-category: "attraction"
-pubDate: "2026-09-04T10:39:20.705Z"
+title: 'Blake Garden: Sheung Wan Travel Guide (4.0★)'
+description: >-
+  Blake Garden in Sheung Wan is a small neighbourhood park tucked between Kui In
+  Fong and Po Hing Fong, open daily from 7:30am to 10pm. 4.0★ (528 reviews) —
+  what visitors say, hours, and tips.
+country: Hong Kong
+region: Sheung Wan
+category: attraction
+pubDate: '2026-09-04T10:39:20.705Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_playground_April_2021_SS2_03.jpg/3840px-HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_playground_April_2021_SS2_03.jpg"
-  credit: "Photo: SammyLu Yoomepooa / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_playground_April_2021_SS2_03.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_playground_April_2021_SS2_03.jpg/3840px-HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_playground_April_2021_SS2_03.jpg
+  credit: 'Photo: SammyLu Yoomepooa / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_playground_April_2021_SS2_03.jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/12204542_epHIjx4SwE0SyNEllh80YVdonbJK82v2gJkWftv8DWg.jpg"
-    credit: "Photo: Foursquare user content (Blake Garden (卜公花園))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4d6f2bc5641254819261ca93"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/12204542_epHIjx4SwE0SyNEllh80YVdonbJK82v2gJkWftv8DWg.jpg
+    credit: 'Photo: Foursquare user content (Blake Garden (卜公花園))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4d6f2bc5641254819261ca93'
 place:
-  id: "ChIJKcuSNHkABDQRob0wNzajxcY"
-  name: "Blake Garden"
-  address: "香港上環普興坊與, 交界 Kui In Fong, Sheung Wan, Hong Kong Island, Hong Kong"
+  id: ChIJKcuSNHkABDQRob0wNzajxcY
+  name: Blake Garden
+  address: '香港上環普興坊與, 交界 Kui In Fong, Sheung Wan, Hong Kong Island, Hong Kong'
   rating: 4
-  userRatingsTotal: 520
-  googleMapsUrl: "https://maps.google.com/?cid=14323033643171233185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 528
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14323033643171233185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.284319500000002
   lng: 114.1481218
-  phone: "+852 2853 2563"
+  phone: +852 2853 2563
   openingHours:
-    - "Monday: 7:30 AM – 10:00 PM"
-    - "Tuesday: 7:30 AM – 10:00 PM"
-    - "Wednesday: 7:30 AM – 10:00 PM"
-    - "Thursday: 7:30 AM – 10:00 PM"
-    - "Friday: 7:30 AM – 10:00 PM"
-    - "Saturday: 7:30 AM – 10:00 PM"
-    - "Sunday: 7:30 AM – 10:00 PM"
+    - 'Monday: 7:30 AM – 10:00 PM'
+    - 'Tuesday: 7:30 AM – 10:00 PM'
+    - 'Wednesday: 7:30 AM – 10:00 PM'
+    - 'Thursday: 7:30 AM – 10:00 PM'
+    - 'Friday: 7:30 AM – 10:00 PM'
+    - 'Saturday: 7:30 AM – 10:00 PM'
+    - 'Sunday: 7:30 AM – 10:00 PM'
   busyness:
-    updated: 2026-09-04
+    updated: 2026-09-04T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
@@ -56,24 +63,40 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_5963786a617a4e7730626f52514442416b484e5375634b4a496843"
+    venueId: ven_5963786a617a4e7730626f52514442416b484e5375634b4a496843
 tags:
-  - "sheung wan"
-  - "park"
-quickAnswer: "Blake Garden in Sheung Wan is a small neighbourhood park tucked between Kui In Fong and Po Hing Fong, open daily from 7:30am to 10pm. It's quietest on weekday mornings between 8am and 10am, and busiest on weekend afternoons from 4pm to 9pm, so aim for an early visit if you want the benches to yourself. Give it 15 to 30 minutes; it pairs naturally with a wander up the Ladder Streets or a stop at nearby Man Mo Temple."
+  - sheung wan
+  - park
+quickAnswer: >-
+  Blake Garden in Sheung Wan is a small neighbourhood park tucked between Kui In
+  Fong and Po Hing Fong, open daily from 7:30am to 10pm. It's quietest on
+  weekday mornings between 8am and 10am, and busiest on weekend afternoons from
+  4pm to 9pm, so aim for an early visit if you want the benches to yourself.
+  Give it 15 to 30 minutes; it pairs naturally with a wander up the Ladder
+  Streets or a stop at nearby Man Mo Temple.
 faq:
-  - q: "How do I get to Blake Garden from the MTR?"
-    a: "Take Sheung Wan Station on the Island Line, leave via Exit A2, and walk uphill about 10 to 15 minutes through the Ladder Street area to the junction of Kui In Fong and Po Hing Fong."
-  - q: "What's the quietest time to visit?"
-    a: "Weekdays between 8am and 10am are calmest. On weekends, the quiet window shrinks to 8am–9am before family crowds arrive for the play area."
-  - q: "When should I avoid visiting?"
-    a: "Skip weekend afternoons between 4pm and 9pm, when the park is at its busiest with after-school and after-work visitors."
-  - q: "Is there an entrance fee or set closing time?"
-    a: "No admission is charged. The garden is open daily from 7:30am to 10pm."
-  - q: "How long should I plan to spend there?"
-    a: "Most visitors spend 15 to 30 minutes, since it's a small neighbourhood park best combined with nearby stops like Man Mo Temple or PMQ."
+  - q: How do I get to Blake Garden from the MTR?
+    a: >-
+      Take Sheung Wan Station on the Island Line, leave via Exit A2, and walk
+      uphill about 10 to 15 minutes through the Ladder Street area to the
+      junction of Kui In Fong and Po Hing Fong.
+  - q: What's the quietest time to visit?
+    a: >-
+      Weekdays between 8am and 10am are calmest. On weekends, the quiet window
+      shrinks to 8am–9am before family crowds arrive for the play area.
+  - q: When should I avoid visiting?
+    a: >-
+      Skip weekend afternoons between 4pm and 9pm, when the park is at its
+      busiest with after-school and after-work visitors.
+  - q: Is there an entrance fee or set closing time?
+    a: 'No admission is charged. The garden is open daily from 7:30am to 10pm.'
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visitors spend 15 to 30 minutes, since it's a small neighbourhood
+      park best combined with nearby stops like Man Mo Temple or PMQ.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-08'
 ---
 Blake Garden sits at the point where Kui In Fong meets Po Hing Fong, a pocket of paved terraces stepped into the slope above Hollywood Road. It's not a destination anyone flies to Hong Kong for, and that's exactly the point. This is a park built for the people who live on the hill above it, and visiting it means slowing down to their pace for half an hour.
 

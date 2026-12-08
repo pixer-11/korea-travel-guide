@@ -27,7 +27,7 @@ place:
     Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310,
     Indonesia
   rating: 4.8
-  userRatingsTotal: 8446
+  userRatingsTotal: 8817
   priceLevel: 3
   googleMapsUrl: >-
     https://maps.google.com/?cid=7289675080238461861&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -66,20 +66,41 @@ place:
 tags:
   - jakarta
   - local restaurant
-quickAnswer: Social House Grand Indonesia is a lush, greenery-filled all-day restaurant and wine bar on the ground floor of East Mall Grand Indonesia in Menteng, Central Jakarta — best reached via Bundaran HI MRT Station (Exit 1/2, connected by a covered pedestrian bridge). Expect an extensive international menu, roughly 300 wine labels by the glass or bottle, and prices on the pricier side for the city. It's genuinely popular, so aim for an early lunch or a weeknight dinner before 7pm to skip the wait.
+quickAnswer: >-
+  Social House Grand Indonesia is a lush, greenery-filled all-day restaurant and
+  wine bar on the ground floor of East Mall Grand Indonesia in Menteng, Central
+  Jakarta — best reached via Bundaran HI MRT Station (Exit 1/2, connected by a
+  covered pedestrian bridge). Expect an extensive international menu, roughly
+  300 wine labels by the glass or bottle, and prices on the pricier side for the
+  city. It's genuinely popular, so aim for an early lunch or a weeknight dinner
+  before 7pm to skip the wait.
 faq:
   - q: How do I get to Social House Grand Indonesia by public transport?
-    a: Take the Jakarta MRT to Bundaran HI Station and use the connected pedestrian bridge into Grand Indonesia; Social House is on the ground floor (Lt. 1) of East Mall.
+    a: >-
+      Take the Jakarta MRT to Bundaran HI Station and use the connected
+      pedestrian bridge into Grand Indonesia; Social House is on the ground
+      floor (Lt. 1) of East Mall.
   - q: How much does a meal cost?
-    a: It's priced on the pricier side for Jakarta, depending on how many wine glasses or shared plates you order. Check the menu at the venue for current prices.
+    a: >-
+      It's priced on the pricier side for Jakarta, depending on how many wine
+      glasses or shared plates you order. Check the menu at the venue for
+      current prices.
   - q: Do I need a reservation?
-    a: Walk-ins work on quieter weekdays, but weekend dinners get busy given its 4.8-star reputation, so booking ahead (by phone or a platform like Chope) is recommended for groups.
+    a: >-
+      Walk-ins work on quieter weekdays, but weekend dinners get busy given its
+      4.8-star reputation, so booking ahead (by phone or a platform like Chope)
+      is recommended for groups.
   - q: What is Social House known for?
-    a: An international comfort-food menu (pizza, pasta, burgers, Asian fusion plates) paired with an extensive wine list of about 300 labels, served in a plant-filled, semi-outdoor-feeling dining room.
+    a: >-
+      An international comfort-food menu (pizza, pasta, burgers, Asian fusion
+      plates) paired with an extensive wine list of about 300 labels, served in
+      a plant-filled, semi-outdoor-feeling dining room.
   - q: What's a good time to visit to avoid crowds?
-    a: Weekday lunch around noon or an early dinner before 6:30pm tends to be calmer than weekend evenings, when it doubles as a post-work wine bar.
+    a: >-
+      Weekday lunch around noon or an early dinner before 6:30pm tends to be
+      calmer than weekend evenings, when it doubles as a post-work wine bar.
 aiGenerated: true
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 ## Why go
 

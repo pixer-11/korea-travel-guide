@@ -2,7 +2,7 @@
 title: 'Sheesh Mahal, Amber Fort: Jaipur Travel Guide (4.6★)'
 description: >-
   Sheesh Mahal sits inside Amber Fort's private royal quarters, open daily
-  8am–5:30pm. 4.6★ (6,300 reviews) — what visitors say, hours, and tips.
+  8am–5:30pm. 4.6★ (6,398 reviews) — what visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction
@@ -26,9 +26,11 @@ gallery:
 place:
   id: ChIJcXc6vH2xbTkRbcIu9i9aSk8
   name: 'Sheesh Mahal, Amber Fort'
-  address: 'JAIGARH FORT, Devisinghpura, Amber, Jaipur, Rajasthan 302028, India'
+  address: >-
+    JAIGARH FORT, Devisinghpura, Amber, Jaipur, Jaipur Heritage (M Corp.)
+    (Part), Rajasthan 302028, India
   rating: 4.6
-  userRatingsTotal: 6300
+  userRatingsTotal: 6398
   googleMapsUrl: >-
     https://maps.google.com/?cid=5713478239313117805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +78,7 @@ faq:
       effect the room was originally designed to create with candlelight.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why Sheesh Mahal stops people mid-step

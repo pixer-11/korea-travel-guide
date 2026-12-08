@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: ibiza-dalt-vila
-srcHash: '54c58de7eda1'
+srcHash: '48d407dffb51'
 title: 'Dalt Vila: guía de viaje de Ibiza (4,8★)'
-description: 'Dalt Vila, el casco antiguo amurallado de Ibiza ciudad, permanece abierto las 24 horas y se puede recorrer libremente, aunque la catedral y los museos tienen su propio horario. 4,8★ (178 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Dalt Vila, el casco antiguo amurallado de Ibiza ciudad, permanece abierto las 24 horas y se puede recorrer libremente, aunque la catedral y los museos tienen su propio horario. 4,8★ (217 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dalt Vila, el casco antiguo amurallado de Ibiza ciudad, permanece abierto las 24 horas y se puede recorrer libremente, aunque la catedral y los museos tienen su propio horario. Los fines de semana la afluencia alcanza su punto máximo entre las 13:00 y las 14:00, así que conviene ir a primera hora de la mañana o aprovechar la franja de 19:00 a 21:00, cuando las callejuelas se vacían y la luz se vuelve dorada. Calcule entre dos y tres horas para subir desde la puerta del puerto hasta la plaza de la catedral.
 faq:
   - q: ¿Cuánto tiempo se necesita para visitar Dalt Vila?

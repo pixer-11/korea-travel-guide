@@ -3,7 +3,7 @@ title: 'Hallim Park: Jeju Travel Guide (4.4★)'
 description: >-
   Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a
   small zoo and a folk village into one walkable site — plan on 2 to 3 hours.
-  4.4★ (6,209 reviews) — what visitors say, hours, and tips.
+  4.4★ (6,252 reviews) — what visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: attraction
@@ -25,7 +25,7 @@ place:
   name: Hallim Park
   address: '300 Hallim-ro, Hallim-eup, Cheju, Jeju-do, South Korea'
   rating: 4.4
-  userRatingsTotal: 6209
+  userRatingsTotal: 6252
   googleMapsUrl: >-
     https://maps.google.com/?cid=17250413333016456819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,8 +78,8 @@ faq:
       days — always confirm on the day if you're visiting a public holiday.
   - q: When is the quietest time to visit?
     a: >-
-      Weekdays stay calm 9am–11am and 5pm–6pm. On weekends, try to
-      arrive right at 9am, since crowds build steadily from noon to 5pm.
+      Weekdays stay calm 9am–11am and 5pm–6pm. On weekends, try to arrive right
+      at 9am, since crowds build steadily from noon to 5pm.
   - q: How do I get to Hallim Park without a car?
     a: >-
       Intercity buses from Jeju City's bus terminal stop near the entrance, but
@@ -91,7 +91,7 @@ faq:
       an easy pairing for a coastal half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why Hallim Park is worth the drive

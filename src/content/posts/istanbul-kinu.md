@@ -20,8 +20,8 @@ place:
   id: ChIJK8B_Fia3yhQRmySyReiPzP4
   name: kinu matcha bar
   address: 'Kuloğlu, Faik Paşa Cd. No: 29/A, 34433 Beyoğlu/İstanbul, Türkiye'
-  rating: 4.8
-  userRatingsTotal: 127
+  rating: 4.6
+  userRatingsTotal: 162
   googleMapsUrl: >-
     https://maps.google.com/?cid=18360208008647156891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       official channels before visiting.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why kinu matters right now

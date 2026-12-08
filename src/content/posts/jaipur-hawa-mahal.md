@@ -25,10 +25,10 @@ place:
   id: ChIJpQvTG0uxbTkRDLLMHlNdDoY
   name: Hawa Mahal
   address: >-
-    Hawa Mahal Rd, Badi Choupad, J.D.A. Market, Kanwar Nagar, Jaipur, Rajasthan
-    302002, India
+    Hawa Mahal Rd, Badi Choupad, J.D.A. Market, Kanwar Nagar, Jaipur, Jaipur
+    Nagar Nigam Area, Rajasthan 302002, India
   rating: 4.5
-  userRatingsTotal: 167022
+  userRatingsTotal: 170581
   googleMapsUrl: >-
     https://maps.google.com/?cid=9659760862336692748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       windows.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

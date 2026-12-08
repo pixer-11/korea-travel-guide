@@ -27,7 +27,7 @@ place:
   name: Clock Tower of İzmir
   address: 'Kültür, Atatürk Cd., 35220 Konak/İzmir, Türkiye'
   rating: 4.7
-  userRatingsTotal: 26362
+  userRatingsTotal: 26710
   googleMapsUrl: >-
     https://maps.google.com/?cid=14232999032560315068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       Kemeraltı Bazaar and the Kordon promenade are both a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 ## Why go
 

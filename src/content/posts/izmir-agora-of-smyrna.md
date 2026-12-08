@@ -21,7 +21,7 @@ place:
   name: Agora of Smyrna
   address: 'Namazgah, Tarik Sari Sokağı No:29, 35240 Konak/İzmir, Türkiye'
   rating: 4.5
-  userRatingsTotal: 3746
+  userRatingsTotal: 3872
   googleMapsUrl: >-
     https://maps.google.com/?cid=4271554743902750663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 You come down off the busy Anafartalar Caddesi traffic, cut through a gap between low apartment blocks, and the ground just drops away, a sunken rectangle of grey-white stone, columns standing at odd heights, and suddenly the city noise thins out. That's the Agora of Smyrna, the Roman-era marketplace of ancient Smyrna, sitting several meters below the modern street grade of Konak because two thousand years of rebuilding simply buried it in place.
 

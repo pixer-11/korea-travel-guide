@@ -19,9 +19,9 @@ gallery: []
 place:
   id: ChIJlXJ26RuxbTkR0qsToxFP05c
   name: Jal Mahal
-  address: 'Jal Mahal, Amer, Jaipur, Rajasthan 302002, India'
-  rating: 4.2
-  userRatingsTotal: 40274
+  address: 'Jal Mahal, Amer, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302002, India'
+  rating: 4.3
+  userRatingsTotal: 41248
   googleMapsUrl: >-
     https://maps.google.com/?cid=10940174856982080466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       calmest water for reflections, softer light, and fewer crowds than midday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 ## What you're actually looking at
 

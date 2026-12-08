@@ -26,7 +26,7 @@ place:
   name: Yongyeon Suspension Bridge
   address: 'Yongdam 2(i)-dong, Jeju-si, Jeju-do, South Korea'
   rating: 4.2
-  userRatingsTotal: 2682
+  userRatingsTotal: 2712
   googleMapsUrl: >-
     https://maps.google.com/?cid=10676300007768441201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       central Jeju City with Dongmun Market and Chilsipni Food Street is about a
       10–15 minute drive.
 aiGenerated: true
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

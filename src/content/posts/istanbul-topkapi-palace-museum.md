@@ -21,7 +21,7 @@ place:
   name: Topkapi Palace Museum
   address: 'Cankurtaran, Babı Hümayun Cad No: 1, 34122 Fatih/İstanbul, Türkiye'
   rating: 4.6
-  userRatingsTotal: 120120
+  userRatingsTotal: 123165
   googleMapsUrl: >-
     https://maps.google.com/?cid=1561087999662445312&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       to arrange.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 ## Why go
 

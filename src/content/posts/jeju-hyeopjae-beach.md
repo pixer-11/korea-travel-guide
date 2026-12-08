@@ -25,7 +25,7 @@ place:
   name: Hyeopjae Beach
   address: '329-10 Hallim-ro, Hallim-eup, Cheju, Jeju-do, South Korea'
   rating: 4.6
-  userRatingsTotal: 8834
+  userRatingsTotal: 8979
   googleMapsUrl: >-
     https://maps.google.com/?cid=7846060190408541184&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -105,7 +105,7 @@ faq:
       Geumneung Eutteum Beach sits just south along the coast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why go

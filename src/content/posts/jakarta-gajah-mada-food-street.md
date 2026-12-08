@@ -22,7 +22,7 @@ place:
     Jl. Gajah Mada No.83, RT.4/RW.8, Krukut, Kec. Taman Sari, Kota Jakarta
     Barat, Daerah Khusus Ibukota Jakarta 11180, Indonesia
   rating: 4.5
-  userRatingsTotal: 2878
+  userRatingsTotal: 2908
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=14100983612380112036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -89,7 +89,7 @@ faq:
       Chinatown district, walkable for temple visits, old shophouses, and
       additional street-food stops before or after your meal.
 aiGenerated: true
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-08'
 ---
 
 ## Why Gajah Mada Food Street Matters
