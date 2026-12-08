@@ -139,30 +139,29 @@
     "jumeirah-dubai-old-village",
     "bali-chai-of-the-tiger-indian-street-food",
     "chiayi-2026-chiayi-city-international-band-festival",
-    "kalibo-ati-atihan-festival"
+    "kalibo-ati-atihan-festival",
+    "macau-taeyeon-concert-f-l-y-in-macau"
   ],
-  "lastSentDay": "2026-12-08",
+  "lastSentDay": "2026-12-09",
   "material": {
-    "day": "2026-12-08",
-    "slug": "kalibo-ati-atihan-festival",
-    "title": "Ati-Atihan Festival: Dates, Tickets & Venue (Kalibo)",
+    "day": "2026-12-09",
+    "slug": "macau-taeyeon-concert-f-l-y-in-macau",
+    "title": "TAEYEON Concert - F.L.Y. in Macau: Dates, Tickets & Venue (Macau)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-08-kalibo-ati-atihan-festival-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-09-macau-taeyeon-concert-f-l-y-in-macau-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-09-macau-taeyeon-concert-f-l-y-in-macau-2.jpg"
     ],
-    "igCaption": "Drums, soot-blackened dancers, and a candlelit procession for the Santo Niño — Kalibo's Ati-Atihan Festival turns the whole town into one long parade. The 2027 edition runs January 11–18, peaking on Sunday the 17th.\n\n#Kalibo #Philippines #events #travel #wanderatlas #AtiAtihan #TravelPH #FestivalTravel #SantoNiño\n📷 Photo: Mike A. Kouklis / Wikimedia Commons (CC BY-SA 3.0) (edited)\n📷 Photo: Elisolidum / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Kremlin28 / Wikimedia Commons (CC BY-SA 4.0) (edited)",
-    "thOption": "Ati-Atihan's chant is \"Hala bira! Puera pasma!\" — would you shout it back and let a stranger blacken your face with soot?",
-    "link": "https://wanderatlasguides.com/posts/kalibo-ati-atihan-festival/"
+    "igCaption": "TAEYEON brings F.L.Y. to Macau for two nights — January 30 & 31, 2027 — at Galaxy Arena inside Galaxy Macau. It's her first international stop after Seoul, with the whole Cotai Strip (and Taipa Village's almond cookies) wai\n\n#Macau #events #travel #wanderatlas\n📷 Photo: KIYOUNG KIM / Wikimedia Commons (CC BY 2.0) (edited)",
+    "thOption": "Fans usually check the Seoul shows on social media before F.L.Y. hits Macau, just to catch a hint of the setlist. Would you want spoilers, or go in blind for TAEYEON's first international stop?",
+    "link": "https://wanderatlasguides.com/posts/macau-taeyeon-concert-f-l-y-in-macau/"
   },
   "social": {
-    "thDay": "2026-12-08",
-    "thId": "18128582407709630",
-    "igDay": "2026-12-07",
-    "igId": "18074493029628576",
-    "thSlug": "kalibo-ati-atihan-festival",
-    "igSlug": "chiayi-2026-chiayi-city-international-band-festival",
+    "thDay": "2026-12-09",
+    "thId": "17924662263533534",
+    "igDay": "2026-12-09",
+    "igId": "18128362231937668",
+    "thSlug": "macau-taeyeon-concert-f-l-y-in-macau",
+    "igSlug": "macau-taeyeon-concert-f-l-y-in-macau",
     "history": [
       {
         "day": "2026-10-10",
@@ -1161,7 +1160,25 @@
         "day": "2026-12-02",
         "slug": "bali-cure-bali",
         "thId": "18444475909176178",
-        "igId": "18127261786931227"
+        "igId": "18127261786931227",
+        "insights": {
+          "at": "2026-12-09",
+          "th": {
+            "views": 30,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-03",
@@ -1194,6 +1211,12 @@
         "day": "2026-12-08",
         "slug": "kalibo-ati-atihan-festival",
         "thId": "18128582407709630"
+      },
+      {
+        "day": "2026-12-09",
+        "slug": "macau-taeyeon-concert-f-l-y-in-macau",
+        "thId": "17924662263533534",
+        "igId": "18128362231937668"
       }
     ]
   }
