@@ -4143,7 +4143,12 @@
   "singapore-doh-kyung-soo-day-off-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/Entrance_to_the_Singapore_Indoor_Stadium.jpg": 1260,
   "tbilisi-lado-gudiashvili-exhibition-hall\u0001https://fastly.4sqi.net/img/general/original/68998061_JtxCWCI_TvAOll-E9gWrxHRX0P9V0PYsRtNSlpCFX8c.jpg": 1920,
   "lille-k-pop-forever-lille\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Z%C3%A9nith_de_Lille_2014.JPG/3840px-Z%C3%A9nith_de_Lille_2014.JPG": 3840,
-  "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg/3840px-Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg": 3840
+  "rome-capodanno-new-year-s-eve-celebrations-across-italy\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg/3840px-Circus_Maximus_%E2%80%A2_Circo_Massimo_%2846813512141%29.jpg": 3840,
+  "cairo-duchess\u0001https://fastly.4sqi.net/img/general/original/1401198818_PUXzhkfqucW4H558NVmdm8IDztZmgE5IgmK6YWr8pnQ.jpg": 1080,
+  "kaikoura-point-kean-viewpoint\u0001https://fastly.4sqi.net/img/general/original/1411029440_jLLyuBouA1tpMw6QIhgGiVFVVo2YGO--siwQ3I2EnfI.jpg": 1960,
+  "puno-mirador-el-condor\u0001https://fastly.4sqi.net/img/general/original/68463174_GV86swJERcEZG3NeMn5nFRyqmd3O8KP-dEChH4ctf_A.jpg": 1900,
+  "tbilisi-mtatsminda-view-point\u0001https://fastly.4sqi.net/img/general/original/26490140_rXfJFA8s-0j2apa7ls2HA0l2gZto8dWlP-Irk09v_CI.jpg": 1920,
+  "tbilisi-national-gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Exhibition_Georgian_Modernism_at_the_National_Gallery_of_Georgia._Tbilisi._2022.jpg/3840px-Exhibition_Georgian_Modernism_at_the_National_Gallery_of_Georgia._Tbilisi._2022.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4696,7 +4701,13 @@
    "attempts": 0,
    "nextTry": "2026-12-06",
    "flaggedAt": "2026-12-06"
+  },
+  "cairo-duchess": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-08",
+   "flaggedAt": "2026-12-08"
   }
  },
- "updated": "2026-12-07T21:07:06.825Z"
+ "updated": "2026-12-08T07:52:52.135Z"
 }
