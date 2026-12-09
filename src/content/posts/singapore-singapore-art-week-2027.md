@@ -41,6 +41,7 @@ faq:
     a: Three days is a common shape. Give one day to Marina Bay and the fairs, one to the Civic District and Bras Basah, and an afternoon to Gillman Barracks, which sits away from the centre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-09'
 ---
 
 Singapore Art Week has no front gate. It runs on a museum lawn, a gallery block on a former barracks hill and an expo hall under a hotel. For eleven days the city's visual arts calendar becomes one long programme. The 15th edition runs from **January 21 to 31, 2027**. It brings together more than 100 exhibitions, installations and art fairs, with Southeast Asian art at the centre.

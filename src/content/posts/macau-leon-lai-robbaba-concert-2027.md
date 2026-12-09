@@ -50,6 +50,7 @@ faq:
     a: Taipa Village and Rua do Cunha are a short ride away. The Ruins of St. Paul's and Senado Square in the historic centre and Coloane Village's egg-tart bakeries make easy day trips.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-09'
 ---
 
 ## A pirate ship for a Heavenly King

@@ -41,6 +41,7 @@ faq:
     a: The tour organiser and the Copernicus Center are the official sources for ticket links, seating plans and door times for the Chicago date.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-09'
 ---
 
 ## A Friday night on Lawrence Avenue

@@ -42,6 +42,7 @@ faq:
     a: The Forum has its own cafés and restaurants. The izakaya under the JR tracks at Yurakucho and the basement food halls in Ginza are both within a few minutes' walk.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-09'
 ---
 
 ## Six games, three days, one forum

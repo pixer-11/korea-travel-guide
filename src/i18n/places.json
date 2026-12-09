@@ -1139,6 +1139,12 @@
     "es": "Elche",
     "zh": "埃尔切"
   },
+  "Elmont": {
+    "ko": "엘몬트",
+    "ja": "エルモント",
+    "es": "Elmont",
+    "zh": "埃尔蒙特"
+  },
   "Erdenet": {
     "ko": "에르데네트",
     "ja": "エルデネト",
@@ -1726,6 +1732,12 @@
     "ja": "イキトス",
     "es": "Iquitos",
     "zh": "伊基托斯"
+  },
+  "Ishigaki": {
+    "ko": "이시가키",
+    "ja": "石垣",
+    "es": "Ishigaki",
+    "zh": "石垣"
   },
   "Istanbul": {
     "ko": "이스탄불",
@@ -3083,6 +3095,12 @@
     "es": "Nom Pen",
     "zh": "金边"
   },
+  "Phoenix": {
+    "ko": "피닉스",
+    "ja": "フェニックス",
+    "es": "Fénix",
+    "zh": "凤凰城"
+  },
   "Phong Nha": {
     "ko": "퐁냐",
     "ja": "フォンニャ",
@@ -3317,6 +3335,12 @@
     "es": "Rotorua",
     "zh": "罗托鲁瓦"
   },
+  "Ruhpolding": {
+    "ko": "루폴딩",
+    "ja": "ルーポルディング",
+    "es": "Ruhpolding",
+    "zh": "鲁波尔丁"
+  },
   "Saadiyat Island": {
     "ko": "사디야트 섬",
     "ja": "サディヤット島",
@@ -3424,6 +3448,12 @@
     "ja": "サン・バイ・デ・リョブレガート",
     "es": "Sant Boi de Llobregat",
     "zh": "略布雷加特河畔圣博伊"
+  },
+  "Santa Margherita Ligure": {
+    "ko": "산타 마르게리타 리구레",
+    "ja": "サンタ・マルゲリータ・リグレ",
+    "es": "Santa Margherita Ligure",
+    "zh": "利古里亚圣马尔盖里塔"
   },
   "Santa María del Mar": {
     "ko": "산타마리아델마르",
@@ -3568,6 +3598,12 @@
     "ja": "上環",
     "es": "Sheung Wan",
     "zh": "上环"
+  },
+  "Shirakawa": {
+    "ko": "시라카와",
+    "ja": "白川",
+    "es": "Shirakawa",
+    "zh": "白川"
   },
   "Siargao": {
     "ko": "시아르가오",
@@ -4318,6 +4354,12 @@
     "ja": "サンボアンガ",
     "es": "Zamboanga",
     "zh": "三宝颜"
+  },
+  "Zapopan": {
+    "ko": "사포판",
+    "ja": "サポパン",
+    "es": "Zapopan",
+    "zh": "萨波潘"
   },
   "Zaragoza": {
     "ko": "사라고사",

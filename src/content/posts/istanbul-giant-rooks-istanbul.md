@@ -45,6 +45,7 @@ faq:
     a: Zorlu Center has its own restaurants and cafés. Nişantaşı is two M2 stops south at Osmanbey, and Beşiktaş and Ortaköy are a short taxi ride down toward the Bosphorus.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-09'
 ---
 
 ## A Friday night in Zincirlikuyu

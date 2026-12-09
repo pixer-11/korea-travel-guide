@@ -28,6 +28,14 @@ export default {
     "Inglewood": {
       "tz": "America/Los_Angeles",
       "province": "California"
+    },
+    "Phoenix": {
+      "tz": "America/Phoenix",
+      "province": "Arizona"
+    },
+    "Elmont": {
+      "tz": "America/New_York",
+      "province": "New York"
     }
   },
   "Indonesia": {
@@ -74,6 +82,10 @@ export default {
     "Acapulco": {
       "tz": "America/Mexico_City",
       "province": "Guerrero"
+    },
+    "Zapopan": {
+      "tz": "America/Mexico_City",
+      "province": "Jalisco"
     }
   },
   "Canada": {

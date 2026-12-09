@@ -18058,5 +18058,194 @@
       "getting": "英格尔伍德的主要门户是距其仅几英里之遥的洛杉矶国际机场（LAX），从机场前往市区可乘坐地铁K线轻轨，该线路贯穿英格尔伍德，沿途设有英格尔伍德市中心（Downtown Inglewood）和韦斯特切斯特/退伍军人（Westchester/Veterans）等站点，并与开往LAX方向的C线相连；此外，公交车和拼车服务也能便捷地完成这段从机场出发的短途行程。",
       "days": "大多数前往英格尔伍德的行程都是围绕单一场馆或某场活动展开的，一天时间通常就足够了；不过，如果把它和更广泛的洛杉矶观光计划结合起来，行程往往会延长到大约2到4天。"
     }
+  },
+  "Elmont": {
+    "en": {
+      "blurb": "Elmont is a hamlet in Nassau County, New York, sitting right on the border with Queens on western Long Island. It is best known for Belmont Park racetrack, home of the Belmont Stakes, and for UBS Arena, the home of the NHL's New York Islanders.",
+      "getting": "Travellers reach Elmont by Long Island Rail Road, with direct trains of ~30 minutes from Penn Station or Grand Central Madison to the Elmont-UBS Arena station; the station sits a short walk or free shuttle ride from the arena grounds. Drivers typically approach via the Cross Island Parkway, and local MTA and NICE buses also serve the area.",
+      "days": "A single day is enough to cover Elmont's main sights, Belmont Park and UBS Arena, since the hamlet itself is compact and most visits are built around an event or race day."
+    },
+    "ko": {
+      "blurb": "엘몬트는 뉴욕주 나소 카운티에 속한 마을로, 롱아일랜드 서쪽 끝에서 퀸스와 경계를 맞대고 있다. 벨몬트 스테이크스가 열리는 벨몬트 파크 경마장과 NHL 뉴욕 아일랜더스의 홈구장인 UBS 아레나로 특히 잘 알려져 있다.",
+      "getting": "엘몬트를 찾는 여행객들은 보통 롱아일랜드 철도(LIRR)를 이용한다. 펜 스테이션이나 그랜드 센트럴 매디슨에서 엘몬트-UBS 아레나 역까지 직행열차로 약 30분이 걸리며, 역에서 경기장까지는 걸어가거나 무료 셔틀을 타면 금방이다. 차로 올 경우에는 보통 크로스 아일랜드 파크웨이를 이용하며, MTA와 NICE 버스 노선도 이 지역을 지난다.",
+      "days": "엘몬트의 주요 볼거리인 벨몬트 파크와 UBS 아레나는 하루면 충분히 둘러볼 수 있다. 마을 자체가 그리 크지 않은 데다, 대부분의 방문이 경기나 경마가 열리는 날에 맞춰 이루어지기 때문이다."
+    },
+    "ja": {
+      "blurb": "エルモントは、ニューヨーク州ナッソー郡にある小さな町で、ロングアイランド西部、クイーンズとの境界線上に位置しています。ベルモントステークスの開催地として知られるベルモントパーク競馬場や、NHLニューヨーク・アイランダーズの本拠地であるUBSアリーナがあることで有名です。",
+      "getting": "エルモントへはロングアイランド鉄道(LIRR)が便利で、ペン駅またはグランド・セントラル・マディソンからエルモント・UBSアリーナ駅まで直通約30分で到着します。駅からアリーナまでは徒歩圏内、または無料シャトルバスも利用できます。車の場合はクロス・アイランド・パークウェイ経由が一般的で、MTAやNICEの路線バスもこの地域をカバーしています。",
+      "days": "エルモントの主要スポットであるベルモントパークとUBSアリーナを巡るなら、1日あれば十分です。町自体はコンパクトなので、観戦やイベント参加を中心に予定を組む旅行者がほとんどです。"
+    },
+    "es": {
+      "blurb": "Elmont es una pequeña localidad del condado de Nassau, en Nueva York, ubicada justo en el límite con Queens, en el extremo occidental de Long Island. Es conocida principalmente por el hipódromo de Belmont Park, sede del Belmont Stakes, y por el UBS Arena, hogar de los New York Islanders de la NHL.",
+      "getting": "Para llegar a Elmont, lo más práctico es tomar el Long Island Rail Road: hay trenes directos de unos 30 minutos desde Penn Station o desde Grand Central Madison hasta la estación Elmont-UBS Arena, que queda a pocos minutos a pie del recinto o se puede llegar en un shuttle gratuito. Quienes viajan en auto suelen acceder por la Cross Island Parkway, y la zona también cuenta con servicio de autobuses locales de MTA y NICE.",
+      "days": "Con un solo día alcanza para conocer los principales atractivos de Elmont, Belmont Park y el UBS Arena, ya que la localidad en sí es pequeña y la mayoría de las visitas giran en torno a un evento o un día de carreras."
+    },
+    "zh": {
+      "blurb": "埃尔蒙特（Elmont）是纽约州拿骚县的一个村庄，位于长岛西部，与皇后区接壤。这里最为人熟知的是贝尔蒙特公园赛马场（Belmont Park），贝尔蒙特锦标赛（Belmont Stakes）的举办地，以及UBS球馆（UBS Arena），NHL纽约岛人队（New York Islanders）的主场。",
+      "getting": "前往埃尔蒙特，最方便的方式是乘坐长岛铁路（LIRR）：从宾夕法尼亚车站（Penn Station）或大中央-麦迪逊车站（Grand Central Madison）出发，有直达列车可到埃尔蒙特-UBS球馆站（Elmont-UBS Arena），车程约30分钟。出站后步行或搭乘免费穿梭巴士即可抵达球馆。自驾游客一般走十字岛公园道（Cross Island Parkway）前往，当地的MTA和NICE公交线路也覆盖这一地区。",
+      "days": "埃尔蒙特本身面积不大，游览贝尔蒙特公园和UBS球馆这两大主要景点，一天时间就足够了，大多数人到访也都是为了赶上某场赛事或比赛日。"
+    }
+  },
+  "Ishigaki": {
+    "en": {
+      "blurb": "Ishigaki Island is the largest and most populated of the Yaeyama Islands in Okinawa Prefecture, serving as the region's transportation and economic hub. It is known for its coral reefs and turquoise bays like Kabira, its interior of mountains and sugarcane fields, and its role as the launching point for day trips to nearby Taketomi and Iriomote.",
+      "getting": "Most travellers arrive by air into Ishigaki Airport (ISG), which has direct domestic flights from major Japanese cities as well as some seasonal international routes; from the airport, central Ishigaki City is roughly a 30 minute drive. Those combining Ishigaki with Okinawa's main island typically connect through Naha before flying onward to Ishigaki.",
+      "days": "Allow around 3 days to cover Ishigaki's own beaches and sights, or 4 to 5 days if adding day trips to neighbouring Taketomi and Iriomote Islands."
+    },
+    "ko": {
+      "blurb": "이시가키 섬은 오키나와현 야에야마 제도에서 가장 크고 인구가 많은 섬으로, 이 지역 교통과 경제의 중심지 역할을 하고 있습니다. 카비라만 같은 산호초와 에메랄드빛 바다로 유명하며, 섬 내륙에는 산과 사탕수수밭이 펼쳐져 있습니다. 또한 인근 다케토미 섬과 이리오모테 섬으로 떠나는 당일치기 여행의 출발점이기도 합니다.",
+      "getting": "대부분의 여행객은 이시가키 공항(ISG)을 통해 항공편으로 도착합니다. 이 공항은 일본 주요 도시에서 출발하는 국내선 직항편은 물론, 계절에 따라 일부 국제선도 운항합니다. 공항에서 이시가키 시내 중심부까지는 차로 약 30분 거리입니다. 오키나와 본섬과 이시가키를 함께 여행하는 경우에는 보통 나하를 경유해 이시가키행 항공편으로 갈아타게 됩니다.",
+      "days": "이시가키 섬 자체의 해변과 명소를 둘러보려면 3일 정도면 충분하며, 인근 다케토미 섬과 이리오모테 섬으로의 당일치기 여행까지 포함한다면 4~5일 정도를 계획하는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "石垣島は沖縄県・八重山諸島の中で最大の面積と人口を誇る島で、この地域における交通と経済の中心地となっています。カビラ湾をはじめとするエメラルドグリーンの海とサンゴ礁、山々やさとうきび畑が広がる内陸部で知られるほか、竹富島や西表島への日帰り旅行の拠点としても重要な役割を担っています。",
+      "getting": "ほとんどの旅行者は空路で石垣空港(ISG)に到着します。同空港には日本国内の主要都市からの直行便が就航しているほか、季節により国際線も運航されています。空港から石垣市街地までは車でおよそ30分です。沖縄本島とあわせて訪れる場合は、那覇を経由して石垣へ向かうのが一般的です。",
+      "days": "石垣島内のビーチや見どころを巡るだけなら3日程度を目安に。隣接する竹富島や西表島への日帰り旅行を組み合わせる場合は、4〜5日ほど確保しておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "La isla de Ishigaki es la más grande y poblada de las islas Yaeyama, en la prefectura de Okinawa, y funciona como el principal centro de transporte y actividad económica de la región. Es famosa por sus arrecifes de coral y bahías de aguas turquesas, como la de Kabira, por su interior montañoso salpicado de campos de caña de azúcar, y por ser el punto de partida habitual para excursiones de un día a las cercanas islas de Taketomi e Iriomote.",
+      "getting": "La mayoría de los viajeros llega por aire al aeropuerto de Ishigaki (ISG), que cuenta con vuelos domésticos directos desde las principales ciudades de Japón, además de algunas rutas internacionales de temporada. Desde el aeropuerto, el centro de la ciudad de Ishigaki queda a unos 30 minutos en auto. Quienes combinan Ishigaki con la isla principal de Okinawa suelen hacer escala en Naha antes de tomar un vuelo de conexión hacia Ishigaki.",
+      "days": "Conviene reservar unos 3 días para recorrer las playas y atractivos propios de Ishigaki, o de 4 a 5 días si se suman excursiones a las vecinas islas de Taketomi e Iriomote."
+    },
+    "zh": {
+      "blurb": "石垣岛是冲绳县八重山群岛中面积最大、人口最多的岛屿,是该地区的交通和经济中心。这里以川平湾等如翡翠般湛蓝的海湾和珊瑚礁闻名,岛内则遍布山峦与甘蔗田,同时也是前往邻近的竹富岛和西表岛一日游的出发据点。",
+      "getting": "大多数游客会搭乘飞机抵达石垣机场(ISG),该机场开通了多条往返日本主要城市的国内直飞航班,部分季节还有国际航线。从机场到石垣市中心车程约30分钟。若计划将石垣与冲绳本岛行程结合,通常会先经那霸转机,再飞往石垣。",
+      "days": "若只游览石垣岛本身的海滩与景点,安排约3天即可;如果还想加上竹富岛和西表岛的一日游行程,建议安排4到5天。"
+    }
+  },
+  "Phoenix": {
+    "en": {
+      "blurb": "Phoenix is the capital of Arizona and the anchor of a vast desert metropolis ringed by saguaro-studded mountain preserves. Known for its scorching summers and mild winters, it has grown into one of the largest cities in the United States, blending Sonoran Desert landscapes with a sprawling, sun-soaked urban core.",
+      "getting": "Most travellers arrive via Phoenix Sky Harbor International Airport (PHX), a major hub just a few miles from downtown. From the airport, the free PHX Sky Train connects directly to the Valley Metro light rail system, offering an easy onward route into the city.",
+      "days": "Plan on ~3-5 days to take in downtown, the surrounding desert preserves and nearby cities like Tempe and Scottsdale."
+    },
+    "ko": {
+      "blurb": "피닉스는 애리조나주의 주도이자, 사와로 선인장이 뒤덮인 산악 보호구역에 둘러싸인 광활한 사막 대도시의 중심지입니다. 타는 듯한 여름과 온화한 겨울로 잘 알려진 이 도시는 미국 내 손꼽히는 대도시로 성장했으며, 소노란 사막의 풍경과 햇살 가득한 광대한 도심이 어우러진 모습을 보여줍니다.",
+      "getting": "대부분의 여행자는 다운타운에서 불과 몇 마일 떨어진 주요 허브 공항인 피닉스 스카이 하버 국제공항(PHX)을 통해 도착합니다. 공항에서는 무료로 운행되는 PHX 스카이트레인이 밸리 메트로 경전철과 바로 연결되어, 시내로 손쉽게 이동할 수 있습니다.",
+      "days": "다운타운과 주변 사막 보호구역, 그리고 템피(Tempe)와 스코츠데일(Scottsdale) 같은 인근 도시까지 둘러보려면 약 3~5일 정도를 계획하는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "フェニックスはアリゾナ州の州都であり、サグアロサボテンが点在する山岳保護区に囲まれた広大な砂漠都市圏の中心地です。灼熱の夏と穏やかな冬で知られ、ソノラ砂漠の景観と広々とした陽光あふれる都市部が融合する、全米屈指の大都市へと発展してきました。",
+      "getting": "多くの旅行者は、ダウンタウンからわずか数マイルに位置する主要ハブ、フェニックス・スカイハーバー国際空港（PHX）を利用して到着します。空港からは無料のPHXスカイトレインが直結しており、バレーメトロのライトレールへも簡単に乗り継いで市内へアクセスできます。",
+      "days": "ダウンタウンや周辺の砂漠保護区、さらにテンピやスコッツデールといった近郊の街まで楽しむには、3～5日程度の滞在がおすすめです。"
+    },
+    "es": {
+      "blurb": "Phoenix es la capital de Arizona y el eje de una vasta metrópolis desértica rodeada de sierras salpicadas de saguaros. Conocida por sus veranos abrasadores e inviernos templados, se ha convertido en una de las ciudades más grandes de Estados Unidos, combinando los paisajes del desierto de Sonora con un extenso núcleo urbano bañado por el sol.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional Phoenix Sky Harbor (PHX), un importante centro de conexiones a solo unos kilómetros del centro de la ciudad. Desde el aeropuerto, el PHX Sky Train, gratuito, conecta directamente con el sistema de tren ligero Valley Metro, ofreciendo una vía fácil para continuar hacia la ciudad.",
+      "days": "Conviene reservar entre 3 y 5 días para recorrer el centro, las sierras desérticas de los alrededores y ciudades cercanas como Tempe y Scottsdale."
+    },
+    "zh": {
+      "blurb": "凤凰城是亚利桑那州的首府，坐落在一片广袤的沙漠都会区中央，四周群山环绕，遍布高大的巨柱仙人掌。这里以酷热的夏季和温和的冬季著称，如今已发展成为美国最大的城市之一，将索诺兰沙漠的自然风貌与阳光普照、辐射四方的都市格局融为一体。",
+      "getting": "大多数游客会通过凤凰城天港国际机场（PHX）抵达，这是一座距市中心仅数英里的主要枢纽机场。从机场出发，免费的PHX天空列车可直接接驳瓦利地铁轻轨系统，让你轻松前往市区。",
+      "days": "建议安排约3到5天时间，用来游览市中心、周边的沙漠保护区，以及坦佩（Tempe）和斯科茨代尔（Scottsdale）等邻近城市。"
+    }
+  },
+  "Ruhpolding": {
+    "en": {
+      "blurb": "Ruhpolding is a village in the Chiemgau Alps of Upper Bavaria, tucked into a valley ringed by limestone peaks near the Austrian border. It has long been known as a traditional alpine resort, with a centuries-old dairy farming and woodcarving heritage alongside its modern identity as a winter sports town.",
+      "getting": "The nearest major airport is Munich (MUC), from which travellers typically take the S-Bahn into Munich and then a regional train south via Traunstein, where a branch line continues directly to Ruhpolding's own station; the journey takes roughly 2 to 3 hours. Salzburg's airport offers a shorter approach for those coming from the Austrian side, again connecting through Traunstein by train.",
+      "days": "Most visits to Ruhpolding run 2 to 4 days, enough time to combine the village itself with nearby lakes, hiking or skiing in the surrounding Chiemgau Alps, and day trips to Traunstein or the Chiemsee."
+    },
+    "ko": {
+      "blurb": "루프폴딩은 오버바이에른의 킴가우 알프스에 자리한 마을로, 오스트리아 국경 근처 석회암 봉우리들로 둘러싸인 계곡에 포근히 안겨 있다. 오래전부터 전통 알프스 휴양지로 이름이 나 있었으며, 수백 년을 이어온 낙농업과 목공예 전통을 간직한 채 오늘날에는 겨울 스포츠 마을로도 널리 알려져 있다.",
+      "getting": "가장 가까운 주요 공항은 뮌헨(MUC)으로, 보통 S반을 타고 뮌헨 시내로 이동한 뒤 남쪽으로 향하는 지역 열차를 이용해 트라운슈타인을 거친다. 이곳에서 지선 열차로 갈아타면 루프폴딩 역까지 곧장 연결되며, 전체 여정은 대략 2~3시간 정도 걸린다. 오스트리아 쪽에서 온다면 잘츠부르크 공항을 이용하는 편이 더 빠르며, 이 경우에도 트라운슈타인에서 열차로 환승하게 된다.",
+      "days": "루프폴딩 여행은 대개 2~4일 일정으로 이루어지며, 마을 자체를 둘러보는 것은 물론 주변 호수와 킴가우 알프스에서의 하이킹이나 스키, 그리고 트라운슈타인이나 킴제로의 당일치기 여행까지 함께 즐기기에 충분한 시간이다."
+    },
+    "ja": {
+      "blurb": "ルホポルディングは、上バイエルンのキームガウ・アルプスに位置する村で、オーストリア国境近く、石灰岩の山々に囲まれた谷あいに抱かれるように広がっています。古くから伝統的なアルプスの保養地として知られ、何世紀にもわたる酪農と木彫りの伝統を受け継ぐ一方で、今ではウィンタースポーツの町としての顔も持っています。",
+      "getting": "最寄りの主要空港はミュンヘン(MUC)で、ここから旅行者は通常Sバーンでミュンヘン市内へ向かい、そこから南へ向かう地域列車でトラウンシュタインを経由します。トラウンシュタインからは支線がルホポルディング駅まで直通しており、所要時間はおよそ2〜3時間です。オーストリア側から訪れる場合は、ザルツブルク空港を利用するとより近く、こちらも鉄道でトラウンシュタインを経由して接続します。",
+      "days": "ルホポルディングの滞在は2〜4日程度が一般的で、村そのものを楽しむだけでなく、周辺のキームガウ・アルプスでのハイキングやスキー、近くの湖めぐり、さらにはトラウンシュタインやキーム湖への日帰り旅行まで組み合わせるのにちょうどよい長さです。"
+    },
+    "es": {
+      "blurb": "Ruhpolding es un pueblo situado en los Alpes de Chiemgau, en la Alta Baviera, enclavado en un valle rodeado de picos calizos cerca de la frontera austriaca. Desde hace siglos es conocido como un resort alpino tradicional, con una herencia centenaria de ganadería lechera y tallado en madera que convive con su identidad moderna como localidad de deportes de invierno.",
+      "getting": "El aeropuerto principal más cercano es el de Múnich (MUC), desde donde los viajeros suelen tomar el S-Bahn hasta el centro de Múnich y luego un tren regional hacia el sur, pasando por Traunstein, donde un ramal continúa directamente hasta la propia estación de Ruhpolding; el trayecto dura aproximadamente entre 2 y 3 horas. El aeropuerto de Salzburgo ofrece un acceso más corto para quienes llegan desde el lado austriaco, conectando también a través de Traunstein en tren.",
+      "days": "La mayoría de las visitas a Ruhpolding duran entre 2 y 4 días, tiempo suficiente para combinar el pueblo en sí con los lagos cercanos, senderismo o esquí en los Alpes de Chiemgau que lo rodean, y excursiones de un día a Traunstein o al Chiemsee."
+    },
+    "zh": {
+      "blurb": "鲁波尔丁（Ruhpolding）是上巴伐利亚基姆高阿尔卑斯山区的一个小镇，坐落在靠近奥地利边境、四周环绕着石灰岩山峰的山谷之中。这里长期以来都是一处传统的阿尔卑斯度假胜地，既有数百年历史的奶牛养殖与木雕工艺传统，又兼具现代冬季运动小镇的身份。",
+      "getting": "距离最近的主要机场是慕尼黑机场（MUC）。游客通常先乘坐S-Bahn城铁进入慕尼黑市区，再转乘区域列车南下，经特劳恩施泰因（Traunstein）换乘支线直达鲁波尔丁站，全程大约需要2到3小时。如果是从奥地利一侧前来，萨尔茨堡机场则是更便捷的选择，同样可经特劳恩施泰因转乘火车抵达。",
+      "days": "大多数人在鲁波尔丁停留2到4天，这样既能充分游览小镇本身，也有时间前往附近的湖泊，在周边的基姆高阿尔卑斯山区徒步或滑雪，还能安排一日游前往特劳恩施泰因或基姆湖（Chiemsee）。"
+    }
+  },
+  "Santa Margherita Ligure": {
+    "en": {
+      "blurb": "Santa Margherita Ligure is an elegant resort town on the Gulf of Tigullio, on the eastern flank of the Portofino promontory in Liguria, Italy. Its palm-lined seafront, pastel villas and small fishing harbour have made it a genteel base for exploring the Italian Riviera, just a few kilometres from Portofino itself.",
+      "getting": "Most travellers arrive via Genoa Cristoforo Colombo Airport (GOA), ~45km away, connecting onward by taxi, shuttle bus or train into Genoa and then by rail. The town itself sits on the Genoa to La Spezia coastal line, with its own station, Santa Margherita Ligure-Portofino, a short walk from the harbour.",
+      "days": "Allow ~2-4 days to take in the seafront, harbour and nearby villages at an unhurried pace, including a half-day excursion to Portofino."
+    },
+    "ko": {
+      "blurb": "산타 마르게리타 리구레는 이탈리아 리구리아주, 포르토피노곶 동쪽에 자리한 티굴리오만의 우아한 휴양 도시입니다. 야자수가 늘어선 해변 산책로와 파스텔톤 저택들, 아담한 어항이 어우러져 이탈리안 리비에라를 여행하기에 더없이 품격 있는 거점이 되어주며, 포르토피노와도 불과 몇 킬로미터 거리에 있습니다.",
+      "getting": "대부분의 여행자는 약 45km 떨어진 제노바 크리스토포로 콜롬보 공항(GOA)을 통해 들어옵니다. 공항에서 택시나 셔틀버스, 기차를 이용해 제노바 시내로 이동한 뒤, 기차로 환승하면 됩니다. 산타 마르게리타 리구레는 제노바와 라스페치아를 잇는 해안 철도 노선상에 위치해 있으며, 마을에는 '산타 마르게리타 리구레-포르토피노'라는 자체 역이 있어 항구까지 걸어서 금방 갈 수 있습니다.",
+      "days": "해변과 항구, 인근 마을들을 여유롭게 둘러보려면 2~4일 정도 잡는 것이 좋으며, 포르토피노로의 반나절 나들이도 일정에 포함하는 것을 추천합니다."
+    },
+    "ja": {
+      "blurb": "サンタ・マルゲリータ・リグレは、イタリア・リグーリア州、ポルトフィーノ岬の東側、ティグッリオ湾に面したエレガントなリゾートタウンです。ヤシの木が並ぶ海岸沿いの遊歩道、パステルカラーの邸宅、そして小さな漁港が織りなす上品な雰囲気は、イタリアン・リヴィエラを巡る旅の拠点として最適で、ポルトフィーノまでもわずか数キロの距離にあります。",
+      "getting": "多くの旅行者は、約45km離れたジェノヴァ・クリストフォロ・コロンボ空港(GOA)を利用し、タクシーやシャトルバス、鉄道でジェノヴァ市内へ移動した後、そこから電車で向かいます。町自体はジェノヴァ〜ラ・スペツィア間の海岸線上に位置し、「サンタ・マルゲリータ・リグレ=ポルトフィーノ駅」という専用の駅があり、港まで歩いてすぐの距離です。",
+      "days": "海岸沿いの散策や港、周辺の村々をゆったりと楽しむには、ポルトフィーノへの半日観光も含めて2〜4日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Santa Margherita Ligure es una elegante localidad turística situada en el golfo de Tigullio, en el flanco oriental del promontorio de Portofino, en Liguria, Italia. Su paseo marítimo bordeado de palmeras, sus villas de tonos pastel y su pequeño puerto pesquero la han convertido en una base distinguida desde la que explorar la Riviera italiana, a solo unos kilómetros del mismísimo Portofino.",
+      "getting": "La mayoría de los viajeros llega a través del aeropuerto de Génova Cristoforo Colombo (GOA), situado a unos 45 km, desde donde se continúa en taxi, autobús lanzadera o tren hasta Génova y luego en ferrocarril. La propia localidad se encuentra en la línea costera Génova-La Spezia, con su propia estación, Santa Margherita Ligure-Portofino, a poca distancia a pie del puerto.",
+      "days": "Conviene reservar entre 2 y 4 días para disfrutar con calma del paseo marítimo, el puerto y los pueblos cercanos, incluyendo una excursión de medio día a Portofino."
+    },
+    "zh": {
+      "blurb": "圣玛格丽塔利古雷是一座优雅的度假小镇,坐落在意大利利古里亚大区蒂古利奥湾畔,位于波托菲诺海岬的东侧。镇上棕榈树夹道的海滨大道、色彩柔和的别墅群以及小巧的渔港,使其成为探索意大利里维埃拉海岸的理想据点,距离波托菲诺本身也仅有几公里之遥。",
+      "getting": "大多数游客会先抵达热那亚哥伦布机场(GOA),该机场距小镇约45公里,可乘坐出租车、机场巴士或火车前往热那亚市区,再转乘火车抵达。小镇本身就位于热那亚至拉斯佩齐亚的沿海铁路线上,设有自己的车站——圣玛格丽塔利古雷-波托菲诺站,从车站步行即可到达港口。",
+      "days": "建议安排约2至4天的行程,以悠闲的节奏游览海滨大道、港口及周边村落,其中可留出半天时间专程前往波托菲诺一游。"
+    }
+  },
+  "Shirakawa": {
+    "en": {
+      "blurb": "Shirakawa refers here to Shirakawa village in Gifu Prefecture, home to the Ogimachi district: a farming settlement tucked into a steep mountain valley in the Hida region. It is renowned for its gassho-zukuri houses, steep thatched-roof farmhouses built to shed heavy snow, and together with the nearby Gokayama villages it was inscribed as a UNESCO World Heritage Site in 1995.",
+      "getting": "The village has no railway station, so every route ends on a highway bus: travellers typically take a train to Takayama or Kanazawa and continue by bus, a ride of roughly ~50 minutes from Takayama or ~75 minutes from Kanazawa. Seat reservations are generally required on these buses, especially from Kanazawa.",
+      "days": "Half a day is enough to walk Ogimachi, step inside a gassho-zukuri house and climb to the viewpoint above the village, though an overnight stay adds a quieter, after-hours view once the day-trip crowds have gone."
+    },
+    "ko": {
+      "blurb": "여기서 말하는 시라카와는 기후현 시라카와무라를 가리키며, 그 중심에 있는 오기마치 지구로 잘 알려져 있습니다. 히다 지방의 깊은 산골짜기에 자리한 이 농촌 마을은 폭설을 견디도록 가파른 경사의 초가지붕을 얹은 갓쇼즈쿠리 가옥들로 유명합니다. 인근 고카야마 마을들과 함께 1995년 유네스코 세계문화유산으로 등재되었습니다.",
+      "getting": "이 마을에는 기차역이 없어서 결국 모든 여정은 고속버스로 마무리됩니다. 보통 다카야마나 가나자와까지 기차로 이동한 뒤 버스로 갈아타는데, 다카야마에서는 약 50분, 가나자와에서는 약 75분 정도 걸립니다. 이 버스들은 대개 좌석 예약이 필요하며, 특히 가나자와 노선은 예약이 필수에 가깝습니다.",
+      "days": "오기마치 마을을 거닐고 갓쇼즈쿠리 가옥 내부를 둘러본 뒤 마을이 내려다보이는 전망대까지 올라가 보는 데는 반나절이면 충분합니다. 다만 하룻밤 묵으면 당일 여행객들이 모두 빠져나간 뒤의 고요한 야경까지 덤으로 즐길 수 있습니다."
+    },
+    "ja": {
+      "blurb": "ここでいう「白川郷」は、岐阜県白川村にある荻町地区を指します。飛騨地方の険しい山あいの谷に抱かれた、小さな農村集落です。豪雪に耐えられるよう急勾配の茅葺き屋根を持つ合掌造りの家々で知られ、近隣の五箇山の集落とともに、1995年にユネスコ世界遺産に登録されました。",
+      "getting": "村には鉄道の駅がないため、どのルートで行っても最後は高速バスでの移動になります。一般的には、まず高山または金沢まで鉄道で向かい、そこからバスに乗り継ぎます。所要時間は高山からだと約50分、金沢からだと約75分ほどです。これらのバスは座席指定が必要な場合が多く、特に金沢発の便では事前予約をおすすめします。",
+      "days": "荻町の散策、合掌造りの家屋の見学、そして集落を見下ろす展望台への散策だけなら、半日もあれば十分楽しめます。ただし、日帰り観光客が引き上げた後に訪れる静かな夜景は格別なので、一泊すればより落ち着いた白川郷の表情を味わえます。"
+    },
+    "es": {
+      "blurb": "Aquí, Shirakawa hace referencia al pueblo de Shirakawa, en la prefectura de Gifu, sede del distrito de Ogimachi: un asentamiento agrícola enclavado en un valle de montaña escarpado, en la región de Hida. Es célebre por sus casas gassho-zukuri, granjas de techo de paja muy inclinado construidas para resistir las fuertes nevadas, y junto con los cercanos pueblos de Gokayama fue declarado Patrimonio de la Humanidad por la UNESCO en 1995.",
+      "getting": "El pueblo no cuenta con estación de tren, así que todas las rutas terminan en un autobús de carretera: lo habitual es tomar un tren hasta Takayama o Kanazawa y continuar en autobús, un trayecto de unos 50 minutos desde Takayama o cerca de 75 minutos desde Kanazawa. Por lo general es necesario reservar asiento en estos autobuses, especialmente si se viaja desde Kanazawa.",
+      "days": "Con medio día alcanza para recorrer Ogimachi a pie, entrar en una casa gassho-zukuri y subir hasta el mirador que domina el pueblo, aunque pasar la noche allí permite disfrutar de una vista más tranquila, fuera de horario, una vez que se han ido los visitantes de un día."
+    },
+    "zh": {
+      "blurb": "这里所说的白川，指的是岐阜县白川村，也就是荻町地区所在地：一座坐落在飞騨地区陡峭山谷中的农耕聚落。这里以合掌造民居闻名——一种屋顶陡峭、以茅草铺就的传统农舍，专为抵御当地的豪雪而建。1995年，白川乡与邻近的五箇山村落一同被列入联合国教科文组织世界遗产名录。",
+      "getting": "村内没有火车站，因此无论从哪里出发，最后一程都要靠高速巴士：游客通常先乘火车到高山或金泽，再转乘巴士前往，从高山约需50分钟，从金泽约需75分钟。这些巴士大多需要提前预约座位，尤其是从金泽出发的班次。",
+      "days": "半天时间便足以漫步荻町、参观合掌造民居内部，并登上村落上方的观景台；若能留宿一晚，还能在白天的游客散去后，欣赏到一份更为静谧的夜间景色。"
+    }
+  },
+  "Zapopan": {
+    "en": {
+      "blurb": "Zapopan is the largest and most populous municipality in the Mexican state of Jalisco, forming part of the Guadalajara metropolitan area while retaining its own civic identity. The city centers on the Basilica of Our Lady of Zapopan, home to a venerated 16th-century Virgin Mary statue carried in one of Mexico's great annual processions, and it also anchors modern landmarks like Estadio Akron and the Andares shopping and business district.",
+      "getting": "Travellers reach Zapopan through Guadalajara International Airport (GDL), the regional hub located roughly 25 km to the southeast, with taxis, rideshares and buses covering the transfer in approximately 30 to 50 minutes depending on traffic. As Zapopan is woven into the Guadalajara metropolitan area, it is also easily reached by road or local transit directly from central Guadalajara.",
+      "days": "Plan on 2 to 3 days to take in the basilica, its museums and the surrounding plazas at an unhurried pace, with extra time if you want to combine a city visit with Zapopan's outlying natural attractions."
+    },
+    "ko": {
+      "blurb": "사포판은 멕시코 할리스코주에서 가장 크고 인구가 많은 지자체로, 과달라하라 대도시권의 일부를 이루면서도 독자적인 도시 정체성을 유지하고 있다. 도시의 중심은 사포판의 성모 대성당(Basilica of Our Lady of Zapopan)으로, 이곳에는 멕시코의 대표적인 연례 행렬 중 하나에서 운반되는 16세기의 신성한 성모 마리아 상이 모셔져 있다. 이 밖에도 아크론 경기장(Estadio Akron)과 쇼핑·비즈니스 지구인 안다레스(Andares) 같은 현대적인 랜드마크들이 도시를 떠받치고 있다.",
+      "getting": "사포판을 찾는 여행자들은 남동쪽으로 약 25km 떨어진 지역 허브 공항인 과달라하라 국제공항(GDL)을 통해 도착한다. 택시, 차량 공유 서비스, 버스를 이용하면 교통 상황에 따라 약 30분에서 50분 정도면 시내로 이동할 수 있다. 사포판은 과달라하라 대도시권과 긴밀하게 연결되어 있어, 과달라하라 중심부에서도 도로나 지역 대중교통을 이용해 손쉽게 접근할 수 있다.",
+      "days": "대성당과 그 부속 박물관들, 그리고 주변 광장들을 여유롭게 둘러보려면 2~3일 정도를 계획하는 것이 좋다. 사포판 외곽의 자연 명소까지 함께 둘러보고 싶다면 일정을 좀 더 넉넉히 잡는 것을 추천한다."
+    },
+    "ja": {
+      "blurb": "サポパンは、メキシコ・ハリスコ州最大かつ最も人口の多い自治体でありながら、グアダラハラ大都市圏の一部を構成し、独自の都市としてのアイデンティティを保ち続けている街です。街の中心となっているのはサポパンの聖母バシリカ(大聖堂)で、ここには16世紀に遡る由緒ある聖母マリア像が安置されており、メキシコ屈指の規模を誇る年次行列でその像が担がれて街を練り歩く様子は圧巻です。また、サッカースタジアムのエスタディオ・アクロンや、ショッピング・ビジネスエリアとして人気のアンダレス地区など、現代的なランドマークも街の見どころとなっています。",
+      "getting": "サポパンへの玄関口となるのは、南東へ約25kmの場所にあるグアダラハラ国際空港(GDL)です。空港からはタクシー、ライドシェア、バスなどを利用でき、交通状況にもよりますが、所要時間はおよそ30分から50分です。サポパンはグアダラハラ大都市圏に組み込まれた街であるため、グアダラハラ中心部からも道路や地元の交通機関を使って簡単にアクセスできます。",
+      "days": "バシリカやその付属博物館、周辺の広場をゆったりと巡るなら2~3日ほど見ておくとよいでしょう。さらにサポパン郊外の自然スポットも合わせて楽しみたい場合は、もう少し日数を確保するのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Zapopan es el municipio más grande y poblado del estado mexicano de Jalisco, y forma parte del área metropolitana de Guadalajara sin dejar de tener una identidad propia. El corazón de la ciudad es la Basílica de Nuestra Señora de Zapopan, que alberga una venerada imagen de la Virgen María del siglo XVI, protagonista de una de las grandes procesiones anuales de México. Zapopan también es sede de referentes modernos como el Estadio Akron y el distrito comercial y empresarial de Andares.",
+      "getting": "Para llegar a Zapopan, lo habitual es volar al Aeropuerto Internacional de Guadalajara (GDL), el principal aeropuerto de la región, ubicado a unos 25 km al sureste. Desde ahí, taxis, servicios de transporte privado y autobuses hacen el trayecto en aproximadamente 30 a 50 minutos, según el tráfico. Como Zapopan está integrado al área metropolitana de Guadalajara, también se puede llegar fácilmente por carretera o en transporte local desde el centro de Guadalajara.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer con calma la basílica, sus museos y las plazas de los alrededores, y sumar algo más de tiempo si quieres combinar la visita a la ciudad con los atractivos naturales que rodean Zapopan."
+    },
+    "zh": {
+      "blurb": "瓜达拉哈拉是墨西哥哈利斯科州面积最大、人口最多的市镇，虽隶属于大瓜达拉哈拉都会区，却始终保有自己独特的城市个性——这里说的正是萨波潘。城市的核心是萨波潘圣母圣殿，殿内供奉着一尊深受信众敬仰的16世纪圣母玛利亚像，每年都会在墨西哥最盛大的宗教游行之一中被信众抬着巡游全城。与此同时，萨波潘也是现代地标的聚集地，阿克隆体育场和安达雷斯商业购物区都坐落于此。",
+      "getting": "前往萨波潘，大多数旅客会选择经由瓜达拉哈拉国际机场（GDL）中转，这座区域枢纽机场位于市区东南方约25公里处，乘坐出租车、网约车或巴士通常需要30到50分钟，具体视路况而定。由于萨波潘本身就融入了大瓜达拉哈拉都会区，从瓜达拉哈拉市中心出发，无论是自驾还是搭乘当地公共交通，都能轻松抵达。",
+      "days": "建议安排2到3天时间，不紧不慢地游览圣殿、周边博物馆及广场。如果还想把市区观光与萨波潘郊外的自然景观结合起来，不妨多预留一些时间。"
+    }
   }
 }
