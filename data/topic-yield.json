@@ -22,12 +22,12 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 163,
-   "hits": 50
+   "attempts": 171,
+   "hits": 54
   },
   "waterfront": {
-   "attempts": 64,
-   "hits": 5
+   "attempts": 65,
+   "hits": 6
   },
   "museum": {
    "attempts": 107,
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-08T07:44:40.096Z"
+ "updated": "2026-12-09T07:40:54.138Z"
 }

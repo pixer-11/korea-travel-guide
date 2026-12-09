@@ -851,6 +851,12 @@
   "reason": "publish gate: Mountain landscape consistent with Machu Picchu sanctuary surroundings",
   "at": "2026-10-22T14:55:56.286Z"
  },
+ "aguas-calientes-manco-capac-square\u0001https://fastly.4sqi.net/img/general/original/8321920_rjZzgnzmdhn50VYtIKUW7gwElwYN-M9u2OY0uehRV7I.jpg": {
+  "slug": "aguas-calientes-manco-capac-square",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows plaza with mountains, flags, buildings in Aguas Calientes",
+  "at": "2026-12-09T07:40:53.962Z"
+ },
  "aguas-calientes-the-temple-of-the-sun\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Temple_of_the_Sun_at_Machu_Picchu.jpg": {
   "slug": "aguas-calientes-the-temple-of-the-sun",
   "verdict": "MATCH",
@@ -1849,6 +1855,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Aswan Museum building exterior with gardens",
   "at": "2026-11-11T07:47:09.917Z"
+ },
+ "aswan-dock-sabena\u0001https://fastly.4sqi.net/img/general/original/15033344_QNrZU9tzDLDa_GzPjfwckWNqvhQQfws05iZbZ1_YF2Q.jpg": {
+  "slug": "aswan-dock-sabena",
+  "verdict": "MATCH",
+  "reason": "publish gate: Nile dock view at night from Aswan cruise ship",
+  "at": "2026-12-09T07:40:54.049Z"
  },
  "aswan-elephantine\u0001https://upload.wikimedia.org/wikipedia/commons/0/0e/Aswan%2C_Elephantine%2C_west_bank%2C_Egypt%2C_Oct_2004.jpg": {
   "slug": "aswan-elephantine",
@@ -11779,6 +11791,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows glacier valley with ice flow, representative hero view",
   "at": "2026-10-20T14:48:08.194Z"
+ },
+ "franz-josef-minnehaha-walk\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Minnehaha_Walk_MRD_05.jpg/3840px-Minnehaha_Walk_MRD_05.jpg": {
+  "slug": "franz-josef-minnehaha-walk",
+  "verdict": "MATCH",
+  "reason": "publish gate: Forest stream scene with fern, matches walk setting",
+  "at": "2026-12-09T07:40:54.086Z"
  },
  "franz-josef-westland-tai-poutini-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/5/51/Westland-NationalparkWestland_Tai_Poutini_National_Park_02.jpg": {
   "slug": "franz-josef-westland-tai-poutini-national-park",
@@ -30611,6 +30629,12 @@
   "reason": "publish gate: Rocky island with birds and sea lions, matches Islas Ballestas",
   "at": "2026-10-26T15:34:23.175Z"
  },
+ "paracas-la-catedral\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Reserva_Nacional_de_Paracas%2C_La_Catedral_%28marzo_2014%29%2C_Ica%2C_Per%C3%BA.JPG/3840px-Reserva_Nacional_de_Paracas%2C_La_Catedral_%28marzo_2014%29%2C_Ica%2C_Per%C3%BA.JPG": {
+  "slug": "paracas-la-catedral",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows La Cátedral rock formation at Paracas coastline",
+  "at": "2026-12-09T07:40:54.014Z"
+ },
  "paracas-reserva-nacional-de-paracas\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Paracas_National_Reserve._Ica%2C_Peru.jpg/1920px-Paracas_National_Reserve._Ica%2C_Peru.jpg": {
   "slug": "paracas-reserva-nacional-de-paracas",
   "verdict": "MATCH",
@@ -38482,6 +38506,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows multiple carved face sculptures in landscape setting",
   "at": "2026-10-20T14:47:21.785Z"
+ },
+ "stepantsminda-kazbegi-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Kazbegi%2C_Stepantsminda%2C_Panoramic_view%2C_Georgia.jpg/3840px-Kazbegi%2C_Stepantsminda%2C_Panoramic_view%2C_Georgia.jpg": {
+  "slug": "stepantsminda-kazbegi-view",
+  "verdict": "MATCH",
+  "reason": "publish gate: Aerial mountain valley view with village, matches Kazbegi scenery",
+  "at": "2026-12-09T07:40:54.116Z"
  },
  "strasbourg-cathedrale-notre-dame-de-strasbourg\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Cath%C3%A9drale_Notre-Dame_de_Strasbourg_Steeples.jpg/1920px-Cath%C3%A9drale_Notre-Dame_de_Strasbourg_Steeples.jpg": {
   "slug": "strasbourg-cathedrale-notre-dame-de-strasbourg",

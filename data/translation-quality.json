@@ -37043,13 +37043,6 @@
   "worst": "보컬만큼이나 금관과 기타 연주자가 중요한 공연에서는 이 점이 쓸모 있습니다.",
   "at": "2026-11-02T08:11:03.140Z"
  },
- "ko/auckland-babymonster-choom-world-tour": {
-  "hash": "f65af6ee7445",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "받았다면 고맙다고 인사하고 자기가 준비한 것을 건네는 것이 예의입니다.",
-  "at": "2026-11-02T08:11:01.506Z"
- },
  "ko/auckland-christmas-in-the-park-auckland": {
   "hash": "ae5d3fc00da7",
   "score": 1,
@@ -43377,5 +43370,89 @@
   "registerBreak": false,
   "worst": "工作日上午的人流比周末晚上少得多。遇到小贩或当地家庭，想给他们拍照之前，先用西班牙语问一声",
   "at": "2026-12-08T07:47:12.742Z"
+ },
+ "es/aguas-calientes-manco-capac-square": {
+  "hash": "e2bc520a0812",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según Google, la plaza abre actualmente todos los días de 7am–5pm.",
+  "at": "2026-12-09T07:43:24.637Z"
+ },
+ "es/aswan-dock-sabena": {
+  "hash": "012b4679bf3e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Procure no presentarse los fines de semana entre las 9pm y las 11pm.",
+  "at": "2026-12-09T07:43:25.456Z"
+ },
+ "es/franz-josef-minnehaha-walk": {
+  "hash": "6efb3469cfc2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "franjas de 8am–9am, de 10am–9pm y de 10pm–11pm, que es cuando suele haber más gente",
+  "at": "2026-12-09T07:43:31.111Z"
+ },
+ "ja/aguas-calientes-manco-capac-square": {
+  "hash": "b5e5f7fc7197",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Googleでは現在、営業時間を毎日午前7時〜午後5時としています。",
+  "at": "2026-12-09T07:43:34.999Z"
+ },
+ "ja/aswan-dock-sabena": {
+  "hash": "ec3b4038dec9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この時間はアスワンで一日のうちいちばん涼しく、午後の気温がたびたび40°Cを超える5月〜9月には特にありがたい時間帯です。",
+  "at": "2026-12-09T07:43:36.376Z"
+ },
+ "ja/franz-josef-minnehaha-walk": {
+  "hash": "73bc00a8cf8d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "週末の午前8時〜午前9時、午前10時〜午後9時、午後10時〜午後11時は、なるべく避けましょう。",
+  "at": "2026-12-09T07:43:43.137Z"
+ },
+ "ko/aguas-calientes-manco-capac-square": {
+  "hash": "00d09446cfe1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "광장 가장자리에 늘어선 식당의 차양 말고는 비를 피할 곳이 거의 없으니 가벼운 방수 재킷을 챙기시기 바랍니다.",
+  "at": "2026-12-09T07:43:44.355Z"
+ },
+ "ko/aswan-dock-sabena": {
+  "hash": "d0b6a1f15965",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "구글에는 도크 사베나가 24시간 운영한다고 나와 있지만, 정작 중요한 것은 사람이 가장 적은 시간대입니다.",
+  "at": "2026-12-09T07:43:45.553Z"
+ },
+ "ko/franz-josef-minnehaha-walk": {
+  "hash": "aa11cbe91895",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "주말의 오전 8시–9시, 오전 10시–오후 9시, 오후 10시–11시는 되도록 피하세요.",
+  "at": "2026-12-09T07:43:54.606Z"
+ },
+ "zh/aguas-calientes-manco-capac-square": {
+  "hash": "9b3ddb09b7e4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "广场却是以印加王朝的传奇开国君主曼科·卡帕克命名的，不少游客在雕像前合影时都会弄混。",
+  "at": "2026-12-09T07:43:55.853Z"
+ },
+ "zh/aswan-dock-sabena": {
+  "hash": "55c2fb0fe3b6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "河面最宁静的时刻...谷歌显示萨贝纳码头全天24小时开放，但真正值得关注的是人最少的时段。",
+  "at": "2026-12-09T07:43:56.974Z"
+ },
+ "zh/franz-josef-minnehaha-walk": {
+  "hash": "17ad4484a19f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周末通常晚上9点到10点最清静，非常适合看萤火虫。周末早上8点到9点、上午10点到晚上9点以及晚上10点到11点一般是人流高峰",
+  "at": "2026-12-09T07:43:58.173Z"
  }
 }
