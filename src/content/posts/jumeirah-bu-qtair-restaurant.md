@@ -3,7 +3,7 @@ title: 'Bu Qtair Restaurant: Where to Eat in Jumeirah (4.2★)'
 description: >-
   Bu Qtair is a no-frills, pick-your-fish shack near Umm Suqeim's fishing
   harbour, known for fried and curried seafood eaten at plastic tables by the
-  water. 4.2★ (11,402 reviews) — what visitors say, hours, and tips.
+  water. 4.2★ (11,602 reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
 category: restaurant
@@ -26,7 +26,7 @@ place:
     Fishing Harbour 2 - Old 32B Street - Umm Suqeim Second - Umm Suqeim 2 -
     Dubai - United Arab Emirates
   rating: 4.2
-  userRatingsTotal: 11402
+  userRatingsTotal: 11602
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=14563443071571644258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -95,7 +95,7 @@ faq:
       garlic naan to soak up the tamarind chili sauce.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 
 ## Why Bu Qtair matters

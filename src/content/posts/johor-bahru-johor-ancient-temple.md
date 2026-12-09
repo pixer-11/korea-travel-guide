@@ -3,7 +3,7 @@ title: 'Johor Ancient Temple: Johor Bahru Travel Guide (4.5★)'
 description: >-
   Johor Ancient Temple (Johor Old Temple) on Jalan Trus in downtown Johor Bahru
   is open daily from 7:30am to 5:30pm and takes about 30–45 minutes to see
-  properly. 4.5★ (1,920 reviews) — what visitors say, hours, and tips.
+  properly. 4.5★ (1,962 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Johor Bahru
 category: attraction
@@ -31,7 +31,7 @@ place:
     Lot 653, Jalan Trus, Bandar Johor Bahru, 80000 Johor Bahru, Johor Darul
     Ta'zim, Malaysia
   rating: 4.5
-  userRatingsTotal: 1920
+  userRatingsTotal: 1962
   googleMapsUrl: >-
     https://maps.google.com/?cid=6658914344587049805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       quick e-hailing ride if you'd rather skip the heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 ## Why go
 

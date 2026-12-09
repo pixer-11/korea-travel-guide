@@ -3,7 +3,7 @@ title: 'Hong Kong Heritage Museum: Sha Tin Travel Guide (4.3★)'
 description: >-
   The Hong Kong Heritage Museum sits in Sha Tin, New Territories, beside the
   Shing Mun River, and it's one of the territory's largest, most-visited
-  museums. 4.3★ (7,832 reviews) — what visitors say, hours, and tips.
+  museums. 4.3★ (7,982 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: attraction
@@ -23,7 +23,7 @@ place:
   name: Hong Kong Heritage Museum
   address: '1 Man Lam Rd, Sha Tin, New Territories, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 7832
+  userRatingsTotal: 7982
   googleMapsUrl: >-
     https://maps.google.com/?cid=7298605324121661976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       short walk from the museum, near Sha Tin Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 ## Getting your bearings first
 

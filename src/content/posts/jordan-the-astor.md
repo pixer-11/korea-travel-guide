@@ -3,7 +3,7 @@ title: 'The Astor: Jordan Travel Guide (4.0★)'
 description: >-
   The Astor is a buffet restaurant inside a hotel on Nathan Road in Jordan, open
   daily 6:30am–9:30pm, best tackled at breakfast when it's calmest — 7am–9am on
-  weekdays or 7am–11am on weekends. 4.0★ (1,510 reviews) — what visitors say,
+  weekdays or 7am–11am on weekends. 4.0★ (1,524 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Jordan
@@ -25,7 +25,7 @@ place:
   name: The Astor
   address: '380 Nathan Rd, Jordan, Kowloon, Hong Kong'
   rating: 4
-  userRatingsTotal: 1510
+  userRatingsTotal: 1524
   googleMapsUrl: >-
     https://maps.google.com/?cid=7595600059007412222&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       the stations without feeling rushed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

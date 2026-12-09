@@ -3,7 +3,7 @@ title: 'Dubai Water Canal: Jumeirah Travel Guide (4.6★)'
 description: >-
   The Dubai Water Canal is a 3.2km artificial waterway looping through Al Safa
   and Jumeirah, lined with promenades, bridges, and the Dubai Water Canal Mall —
-  free to walk anytime, since it's open 24 hours. 4.6★ (2,084 reviews) — what
+  free to walk anytime, since it's open 24 hours. 4.6★ (2,119 reviews) — what
   visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
@@ -21,7 +21,7 @@ place:
   name: Dubai Water Canal
   address: شارع - Jumeira Second - Al Safa - Dubai - United Arab Emirates
   rating: 4.6
-  userRatingsTotal: 2084
+  userRatingsTotal: 2119
   googleMapsUrl: >-
     https://maps.google.com/?cid=1773058114003591270&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -111,7 +111,7 @@ faq:
       canal walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 ## Why go
 

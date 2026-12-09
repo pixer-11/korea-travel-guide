@@ -3,7 +3,7 @@ title: 'Jordan Valley Park: Hong Kong Travel Guide (4.3★)'
 description: >-
   Jordan Valley Park sits off New Clear Water Bay Road in Cha Liu Au — despite
   the name, it's a bus or taxi ride from Jordan proper, not walkable. 4.3★
-  (3,410 reviews) — what visitors say, hours, and tips.
+  (3,455 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: hidden-gem
@@ -27,7 +27,7 @@ place:
   name: Jordan Valley Park
   address: '71號 New Clear Water Bay Rd, Cha Liu Au, Kowloon, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 3410
+  userRatingsTotal: 3455
   googleMapsUrl: >-
     https://maps.google.com/?cid=10675279041107761480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       get a feel for the local etiquette before joining in.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why Jordan Valley Park surprises people

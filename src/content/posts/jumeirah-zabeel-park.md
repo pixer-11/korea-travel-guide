@@ -3,7 +3,7 @@ title: 'Zabeel Park: Dubai Travel Guide (4.6★)'
 description: >-
   Zabeel Park in Dubai's Al Kifaf/Al Jafiliya district (near Zabeel metro
   station) is a 117-acre green space famous for the Dubai Frame and a weekend
-  flea market. 4.6★ (42,058 reviews) — what visitors say, hours, and tips.
+  flea market. 4.6★ (42,724 reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction
@@ -29,7 +29,7 @@ place:
     Zabeel Area - Metro Station - near Al Jafiliya - Al Kifaf - Dubai - United
     Arab Emirates
   rating: 4.6
-  userRatingsTotal: 42058
+  userRatingsTotal: 42724
   googleMapsUrl: >-
     https://maps.google.com/?cid=8995850694126943080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       the after-work joggers and weekend flea-market crowds arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 ## What's actually here
 

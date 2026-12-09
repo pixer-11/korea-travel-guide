@@ -2,7 +2,7 @@
 title: 'LEGOLAND Malaysia: Johor Bahru Travel Guide (4.4★)'
 description: >-
   LEGOLAND Malaysia in Iskandar Puteri, Johor Bahru, is open 10am–6pm every day
-  except Wednesday. 4.4★ (28,790 reviews) — what visitors say, hours, and tips.
+  except Wednesday. 4.4★ (28,896 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Johor Bahru
 category: attraction
@@ -30,7 +30,7 @@ place:
     7, Persiaran Medini Utara 3, 79100 Iskandar Puteri, Johor Darul Ta'zim,
     Malaysia
   rating: 4.4
-  userRatingsTotal: 28790
+  userRatingsTotal: 28896
   googleMapsUrl: >-
     https://maps.google.com/?cid=9321053552233428299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       fine too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

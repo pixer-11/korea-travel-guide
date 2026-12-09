@@ -3,7 +3,7 @@ title: 'Nokor BaChey temple: Kampong Cham Travel Guide (4.4★)'
 description: >-
   Nokor BaChey (Wat Nokor) is a 11th-century sandstone temple on the edge of
   Kampong Cham town, with a working Buddhist monastery built right inside its
-  ancient walls. 4.4★ (595 reviews) — what visitors say, hours, and tips.
+  ancient walls. 4.4★ (608 reviews) — what visitors say, hours, and tips.
 country: Cambodia
 region: Kampong Cham
 category: attraction
@@ -28,7 +28,7 @@ place:
   name: Nokor BaChey temple
   address: 'Wat Nokor, Bachey, Kampong Siem District, Cambodia'
   rating: 4.4
-  userRatingsTotal: 595
+  userRatingsTotal: 608
   googleMapsUrl: >-
     https://maps.google.com/?cid=15632776827429588882&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       is customary and appreciated.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 ## Why Nokor BaChey is worth the detour
 

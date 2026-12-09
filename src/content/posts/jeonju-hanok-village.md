@@ -25,7 +25,7 @@ place:
   name: Jeonju Hanok Village
   address: '99 Girin-daero, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
   rating: 4.1
-  userRatingsTotal: 29239
+  userRatingsTotal: 29358
   googleMapsUrl: >-
     https://maps.google.com/?cid=10301067274212115598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       makgeolli served with side dishes at local taverns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

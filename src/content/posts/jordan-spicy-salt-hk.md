@@ -21,7 +21,7 @@ place:
   name: Spicy Salt HK
   address: '31 Wai Ching St, Yau Ma Tei, Kowloon, Hong Kong'
   rating: 4.8
-  userRatingsTotal: 92
+  userRatingsTotal: 93
   googleMapsUrl: >-
     https://maps.google.com/?cid=17609226661731474630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,9 +62,9 @@ quickAnswer: >-
 faq:
   - q: What's the best time to visit to avoid crowds?
     a: >-
-      Weekend afternoons between 4pm and 7pm are the quietest window in the forecast.
-      Weekend evenings from 7pm to 11pm are the busiest — try to avoid arriving
-      then.
+      Weekend afternoons between 4pm and 7pm are the quietest window in the
+      forecast. Weekend evenings from 7pm to 11pm are the busiest — try to avoid
+      arriving then.
   - q: How do I get to Spicy Salt HK?
     a: >-
       It's at 31 Wai Ching St in Yau Ma Tei, a short walk from Jordan MTR
@@ -82,7 +82,7 @@ faq:
       It's under-the-radar even within Jordan, drawing a mostly local,
       late-night crowd rather than tour groups.
 aiGenerated: true
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

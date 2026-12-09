@@ -1,44 +1,51 @@
 ---
-title: "Washington Park Arboretum: Seattle Travel Guide (4.8★)"
-description: "Washington Park Arboretum in Seattle's Madison Valley/Montlake area is open daily from 8am to 8pm and free to walk any time during those hours. 4.8★ (8,277 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Seattle"
-category: "attraction"
-pubDate: "2026-09-05T10:38:53.852Z"
+title: 'Washington Park Arboretum: Seattle Travel Guide (4.8★)'
+description: >-
+  Washington Park Arboretum in Seattle's Madison Valley/Montlake area is open
+  daily from 8am to 8pm and free to walk any time during those hours. 4.8★
+  (8,374 reviews) — what visitors say, hours, and tips.
+country: United States
+region: Seattle
+category: attraction
+pubDate: '2026-09-05T10:38:53.852Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/UWArboretumwetlands.JPG/1920px-UWArboretumwetlands.JPG"
-  credit: "Photo: Waqcku at English Wikipedia / Wikimedia Commons (Public domain)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:UWArboretumwetlands.JPG"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/UWArboretumwetlands.JPG/1920px-UWArboretumwetlands.JPG
+  credit: 'Photo: Waqcku at English Wikipedia / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:UWArboretumwetlands.JPG'
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Washington_Park_Arboretum%2C_Seattle%2C_August_2024_%281%29.jpg/3840px-Washington_Park_Arboretum%2C_Seattle%2C_August_2024_%281%29.jpg"
-    credit: "Photo: Another Believer / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Washington_Park_Arboretum,_Seattle,_August_2024_(1).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Washington_Park_Arboretum%2C_Seattle%2C_August_2024_%281%29.jpg/3840px-Washington_Park_Arboretum%2C_Seattle%2C_August_2024_%281%29.jpg
+    credit: 'Photo: Another Believer / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Washington_Park_Arboretum,_Seattle,_August_2024_(1).jpg
 place:
-  id: "ChIJgTy59sYUkFQRin5kehZcTqI"
-  name: "Washington Park Arboretum"
-  address: "2300 Arboretum Dr E, Seattle, WA 98112, USA"
+  id: ChIJgTy59sYUkFQRin5kehZcTqI
+  name: Washington Park Arboretum
+  address: '2300 Arboretum Dr E, Seattle, WA 98112, USA'
   rating: 4.8
-  userRatingsTotal: 8277
-  googleMapsUrl: "https://maps.google.com/?cid=11695386533940199050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 8374
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11695386533940199050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.6364162
   lng: -122.2958146
-  phone: "+1 206-543-8800"
+  phone: +1 206-543-8800
   openingHours:
-    - "Monday: 8:00 AM – 8:00 PM"
-    - "Tuesday: 8:00 AM – 8:00 PM"
-    - "Wednesday: 8:00 AM – 8:00 PM"
-    - "Thursday: 8:00 AM – 8:00 PM"
-    - "Friday: 8:00 AM – 8:00 PM"
-    - "Saturday: 8:00 AM – 8:00 PM"
-    - "Sunday: 8:00 AM – 8:00 PM"
+    - 'Monday: 8:00 AM – 8:00 PM'
+    - 'Tuesday: 8:00 AM – 8:00 PM'
+    - 'Wednesday: 8:00 AM – 8:00 PM'
+    - 'Thursday: 8:00 AM – 8:00 PM'
+    - 'Friday: 8:00 AM – 8:00 PM'
+    - 'Saturday: 8:00 AM – 8:00 PM'
+    - 'Sunday: 8:00 AM – 8:00 PM'
   busyness:
-    updated: 2026-09-05
+    updated: 2026-09-05T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
@@ -55,24 +62,44 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_497154635a68656b356e695251466b55597339357954674a496843"
+    venueId: ven_497154635a68656b356e695251466b55597339357954674a496843
 tags:
-  - "seattle"
-  - "park"
-quickAnswer: "Washington Park Arboretum in Seattle's Madison Valley/Montlake area is open daily from 8am to 8pm and free to walk any time during those hours. Weekends get busy between 11am and 6pm, so if you want quieter paths, arrive right at 8am. The Japanese Garden inside the arboretum charges separate admission and keeps its own hours, so confirm those before you go."
+  - seattle
+  - park
+quickAnswer: >-
+  Washington Park Arboretum in Seattle's Madison Valley/Montlake area is open
+  daily from 8am to 8pm and free to walk any time during those hours. Weekends
+  get busy between 11am and 6pm, so if you want quieter paths, arrive right at
+  8am. The Japanese Garden inside the arboretum charges separate admission and
+  keeps its own hours, so confirm those before you go.
 faq:
-  - q: "What are the opening hours for Washington Park Arboretum?"
-    a: "It's open daily from 8am to 8pm, year-round. The Japanese Garden inside has its own separate hours and admission, so check those independently."
-  - q: "When is the quietest time to visit?"
-    a: "Weekday mornings are consistently calm throughout the 8am-8pm window. On weekends, try to arrive right at 8am, since crowds build steadily from 11am to 6pm."
-  - q: "Is there an entrance fee?"
-    a: "The main arboretum grounds are free and open to the public. Only the separate Seattle Japanese Garden charges admission, typically a modest fee; confirm current pricing before you go."
-  - q: "How long should I plan to spend there?"
-    a: "Budget at least 90 minutes for a solid walk along Azalea Way and a side loop. Add extra time if you're visiting the Japanese Garden or walking out to Foster Island."
-  - q: "Where's the best place to park?"
-    a: "The Graham Visitor Center lot off Arboretum Drive East is most central but fills fast on weekends after 11am. Weekday visits or early weekend arrivals make parking much easier."
+  - q: What are the opening hours for Washington Park Arboretum?
+    a: >-
+      It's open daily from 8am to 8pm, year-round. The Japanese Garden inside
+      has its own separate hours and admission, so check those independently.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekday mornings are consistently calm throughout the 8am-8pm window. On
+      weekends, try to arrive right at 8am, since crowds build steadily from
+      11am to 6pm.
+  - q: Is there an entrance fee?
+    a: >-
+      The main arboretum grounds are free and open to the public. Only the
+      separate Seattle Japanese Garden charges admission, typically a modest
+      fee; confirm current pricing before you go.
+  - q: How long should I plan to spend there?
+    a: >-
+      Budget at least 90 minutes for a solid walk along Azalea Way and a side
+      loop. Add extra time if you're visiting the Japanese Garden or walking out
+      to Foster Island.
+  - q: Where's the best place to park?
+    a: >-
+      The Graham Visitor Center lot off Arboretum Drive East is most central but
+      fills fast on weekends after 11am. Weekday visits or early weekend
+      arrivals make parking much easier.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-09'
 ---
 ## What you're actually walking into
 

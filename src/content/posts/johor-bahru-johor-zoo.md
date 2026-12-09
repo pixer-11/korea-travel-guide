@@ -30,7 +30,7 @@ place:
     Jalan Gertak Merah, Taman Istana, 80000 Johor Bahru, Johor Darul Ta'zim,
     Malaysia
   rating: 4.1
-  userRatingsTotal: 9621
+  userRatingsTotal: 9774
   googleMapsUrl: >-
     https://maps.google.com/?cid=12142728934710053044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       into one half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

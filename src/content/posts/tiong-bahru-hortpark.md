@@ -1,43 +1,49 @@
 ---
-title: "HortPark: Tiong Bahru Travel Guide (4.5★)"
-description: "HortPark in Tiong Bahru is a free, 23-hectare gardening park just off Alexandra Road, open daily from 6am to 11pm. 4.5★ (3,280 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Tiong Bahru"
-category: "attraction"
-pubDate: "2026-09-05T10:42:51.153Z"
+title: 'HortPark: Tiong Bahru Travel Guide (4.5★)'
+description: >-
+  HortPark in Tiong Bahru is a free, 23-hectare gardening park just off
+  Alexandra Road, open daily from 6am to 11pm. 4.5★ (3,296 reviews) — what
+  visitors say, hours, and tips.
+country: Singapore
+region: Tiong Bahru
+category: attraction
+pubDate: '2026-09-05T10:42:51.153Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Silver_Garden_HortPark_Singapore.jpg/1920px-Silver_Garden_HortPark_Singapore.jpg"
-  credit: "Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Silver_Garden_HortPark_Singapore.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Silver_Garden_HortPark_Singapore.jpg/1920px-Silver_Garden_HortPark_Singapore.jpg
+  credit: 'Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Silver_Garden_HortPark_Singapore.jpg'
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/85142592_Yc6cI44EuZicvPtjxhRlSq5naPDxh4x_f1ae7SxmcRE.jpg"
-    credit: "Photo: Foursquare user content (HortPark)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b399348f964a520d85d25e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/85142592_Yc6cI44EuZicvPtjxhRlSq5naPDxh4x_f1ae7SxmcRE.jpg
+    credit: 'Photo: Foursquare user content (HortPark)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b399348f964a520d85d25e3'
 place:
-  id: "ChIJC_hOgcgb2jERfF9HNB10xfI"
-  name: "HortPark"
-  address: "33 Hyderabad Rd, Singapore 119578"
+  id: ChIJC_hOgcgb2jERfF9HNB10xfI
+  name: HortPark
+  address: '33 Hyderabad Rd, Singapore 119578'
   rating: 4.5
-  userRatingsTotal: 3280
-  googleMapsUrl: "https://maps.google.com/?cid=17493515996370526076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3296
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17493515996370526076&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.2791306999999998
   lng: 103.7998185
   openingHours:
-    - "Monday: 6:00 AM – 11:00 PM"
-    - "Tuesday: 6:00 AM – 11:00 PM"
-    - "Wednesday: 6:00 AM – 11:00 PM"
-    - "Thursday: 6:00 AM – 11:00 PM"
-    - "Friday: 6:00 AM – 11:00 PM"
-    - "Saturday: 6:00 AM – 11:00 PM"
-    - "Sunday: 6:00 AM – 11:00 PM"
+    - 'Monday: 6:00 AM – 11:00 PM'
+    - 'Tuesday: 6:00 AM – 11:00 PM'
+    - 'Wednesday: 6:00 AM – 11:00 PM'
+    - 'Thursday: 6:00 AM – 11:00 PM'
+    - 'Friday: 6:00 AM – 11:00 PM'
+    - 'Saturday: 6:00 AM – 11:00 PM'
+    - 'Sunday: 6:00 AM – 11:00 PM'
   busyness:
-    updated: 2026-09-05
+    updated: 2026-09-05T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 22
@@ -57,24 +63,45 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_4966783031424e4839466652456a32626763674f685f434a496843"
+    venueId: ven_4966783031424e4839466652456a32626763674f685f434a496843
 tags:
-  - "tiong bahru"
-  - "park"
-quickAnswer: "HortPark in Tiong Bahru is a free, 23-hectare gardening park just off Alexandra Road, open daily from 6am to 11pm. It's best known for its themed demonstration gardens, a gardening retail shop, and a European restaurant tucked among the greenery. The quietest hours run 7am–11pm on both weekdays and weekends, but weekend crowds build fast between 10am and 9pm, so an early or late visit works best."
+  - tiong bahru
+  - park
+quickAnswer: >-
+  HortPark in Tiong Bahru is a free, 23-hectare gardening park just off
+  Alexandra Road, open daily from 6am to 11pm. It's best known for its themed
+  demonstration gardens, a gardening retail shop, and a European restaurant
+  tucked among the greenery. The quietest hours run 7am–11pm on both weekdays
+  and weekends, but weekend crowds build fast between 10am and 9pm, so an early
+  or late visit works best.
 faq:
-  - q: "Is HortPark free to enter?"
-    a: "Yes, walking through the themed gardens and grounds is free. You only pay if you shop at the gardening retail store or eat at the on-site European restaurant."
-  - q: "What are HortPark's opening hours?"
-    a: "It's open daily from 6am to 11pm, with no separate closing day, making it easy to fit in early morning or evening visits."
-  - q: "When is HortPark quietest?"
-    a: "It stays calm from 7am to 11pm on both weekdays and weekends. The one stretch to avoid is 10am–9pm on weekends, when it gets noticeably busier with families and Southern Ridges walkers."
-  - q: "How do I get to HortPark without a car?"
-    a: "The nearest MRT stations are Redhill (East-West Line) and Telok Blangah (Circle Line), each about a 15-20 minute walk away. A taxi or ride-hail drop-off at Hyderabad Road is faster."
-  - q: "Can I combine HortPark with other attractions nearby?"
-    a: "Yes, it sits at one end of the Southern Ridges trail, which connects to Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park, making it a natural start or end point for a longer walk."
+  - q: Is HortPark free to enter?
+    a: >-
+      Yes, walking through the themed gardens and grounds is free. You only pay
+      if you shop at the gardening retail store or eat at the on-site European
+      restaurant.
+  - q: What are HortPark's opening hours?
+    a: >-
+      It's open daily from 6am to 11pm, with no separate closing day, making it
+      easy to fit in early morning or evening visits.
+  - q: When is HortPark quietest?
+    a: >-
+      It stays calm from 7am to 11pm on both weekdays and weekends. The one
+      stretch to avoid is 10am–9pm on weekends, when it gets noticeably busier
+      with families and Southern Ridges walkers.
+  - q: How do I get to HortPark without a car?
+    a: >-
+      The nearest MRT stations are Redhill (East-West Line) and Telok Blangah
+      (Circle Line), each about a 15-20 minute walk away. A taxi or ride-hail
+      drop-off at Hyderabad Road is faster.
+  - q: Can I combine HortPark with other attractions nearby?
+    a: >-
+      Yes, it sits at one end of the Southern Ridges trail, which connects to
+      Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park, making it a
+      natural start or end point for a longer walk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-09'
 ---
 HortPark sits on a sloped stretch of land off Hyderabad Road, wedged between the Alexandra Arch and the start of the Southern Ridges trail system. It doesn't look like a typical Singapore park from the entrance: no single sweeping lawn, but a series of themed garden "rooms" stepped down the hillside, each demonstrating a different landscaping style. That layout is deliberate. This is the National Parks Board's hub for home gardening ideas, and it's built to be walked slowly, plot by plot.
 

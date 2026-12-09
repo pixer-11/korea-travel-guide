@@ -3,7 +3,7 @@ title: 'Victoria Peak Garden: Hong Kong Travel Guide (4.5★)'
 description: >-
   Victoria Peak Garden sits at the very top of Mount Austin Road on Hong Kong
   Island, a short uphill walk past the Peak Tower crowds, and it's open 24 hours
-  with no admission fee. 4.5★ (2,755 reviews) — what visitors say, hours, and
+  with no admission fee. 4.5★ (2,800 reviews) — what visitors say, hours, and
   tips.
 country: Hong Kong
 region: Hong Kong
@@ -30,7 +30,7 @@ place:
   name: Victoria Peak Garden
   address: 'Mount Austin Rd, The Peak, Hong Kong Island, Hong Kong'
   rating: 4.5
-  userRatingsTotal: 2755
+  userRatingsTotal: 2800
   googleMapsUrl: >-
     https://maps.google.com/?cid=14901315704724577510&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       panoramic views around the summit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

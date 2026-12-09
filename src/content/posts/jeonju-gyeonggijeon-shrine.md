@@ -3,7 +3,7 @@ title: 'Gyeonggijeon Shrine: Jeonju Travel Guide (4.3★)'
 description: >-
   Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open
   daily 9am–6pm, and holds the portrait hall built in 1410 to honor Joseon
-  Dynasty founder King Taejo. 4.3★ (2,020 reviews) — what visitors say, hours,
+  Dynasty founder King Taejo. 4.3★ (2,062 reviews) — what visitors say, hours,
   and tips.
 country: South Korea
 region: Jeonju
@@ -26,7 +26,7 @@ place:
   name: Gyeonggijeon Shrine
   address: '44 Taejo-ro, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
   rating: 4.3
-  userRatingsTotal: 2020
+  userRatingsTotal: 2062
   googleMapsUrl: >-
     https://maps.google.com/?cid=2275971247110376241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       are both within walking distance, making it easy to build a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why Gyeonggijeon matters

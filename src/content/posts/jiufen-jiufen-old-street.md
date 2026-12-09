@@ -28,7 +28,7 @@ place:
   name: Jiufen Old Street
   address: 'Jishan St, Ruifang District, New Taipei City, Taiwan 224'
   rating: 4.3
-  userRatingsTotal: 108259
+  userRatingsTotal: 109694
   googleMapsUrl: >-
     https://maps.google.com/?cid=6851525733968553938&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       a day-tour minivan from Taipei.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 The alley announces itself before you see it: a funnel of red lanterns strung so tightly overhead that daylight comes through in patches, and underneath, a slow-moving river of people shuffling past stalls selling taro balls, fish ball soup, and grilled squid on sticks. This is Jishan Street, the spine of Jiufen Old Street, and it's steep, stone steps worn smooth by decades of feet, narrow enough that two people with umbrellas have to turn sideways to pass.

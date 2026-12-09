@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-jeonju-hanok-village-restaurant-jeonju-is-jeonju
-srcHash: 'f3ece419fd07'
+srcHash: '90eb215ce2b2'
 title: 'Restaurantes en la Aldea Hanok de Jeonju: dónde comer'
 description: Ve a la Aldea Hanok de Jeonju (Wansan-gu) para probar el plato insignia de la ciudad, el bibimbap, junto con makgeolli (vino de arroz) y kongnamul-gukbap (sopa de brotes de soja con arroz).
 quickAnswer: Ve a la Aldea Hanok de Jeonju (Wansan-gu) para probar el plato insignia de la ciudad, el bibimbap, junto con makgeolli (vino de arroz) y kongnamul-gukbap (sopa de brotes de soja con arroz). Una dirección para orientar la visita es 31 Taejo-ro, Wansan-gu, un restaurante de la aldea hanok con una calificación de 4.1 sobre 315 reseñas, pero tómalo como punto de partida y prevé picar en varios puestos y pequeños comedores cercanos en lugar de comer una sola vez. Reserva entre 2 y 3 horas para comer y recorrer los callejones de alrededor.
@@ -38,7 +38,7 @@ Pide **kongnamul-gukbap** si desayunas o necesitas algo después de una noche de
 
 Acompaña las comidas con **makgeolli**, el vino de arroz lechoso y ligeramente burbujeante; la versión de Jeonju suele servirse con un montaje completo en la mesa, con una docena de pequeños platos de acompañamiento (anju) incluidos en el precio, algo que forma parte de la costumbre local de bebida y no un recargo. Para comer algo mientras recorres los callejones, busca los pasteles de hallabong/choco de **PNB** o **Pungnyeon**, el **kkojangeo** (brochetas de anguila a la parrilla o pastelillos de pescado) y el **modu-tteok**.
 
-El restaurante de 31 Taejo-ro, con su calificación de 4.1 sobre 315 reseñas, es una opción razonable para probar bibimbap y acompañamientos tradicionales en un solo lugar si prefieres sentarte a comer en vez de ir picando.
+El restaurante de 31 Taejo-ro, con su calificación de 4.2 sobre 315 reseñas, es una opción razonable para probar bibimbap y acompañamientos tradicionales en un solo lugar si prefieres sentarte a comer en vez de ir picando.
 
 ## Cuándo ir y cuánto tiempo quedarse
 

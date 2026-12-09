@@ -24,8 +24,8 @@ place:
   id: ChIJyVTgBRH8bjURWf4_s1eOxZg
   name: Jinju National Museum
   address: '626-35 Namgang-ro, Jinju, Gyeongsangnam-do, South Korea'
-  rating: 4.7
-  userRatingsTotal: 1273
+  rating: 4.6
+  userRatingsTotal: 1291
   googleMapsUrl: >-
     https://maps.google.com/?cid=11008361371497659993&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       night.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why Jinju National Museum matters

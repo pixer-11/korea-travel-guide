@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-jeonju-hanok-village-cafe-masirange
-srcHash: '10f281ffb521'
+srcHash: 'f89bc8438f1d'
 title: 'Café Masirange en la aldea hanok de Jeonju: Guía de viaje'
 description: Masirange es una cafetería de estilo hanok escondida en el sector de Jeondong de la Aldea Hanok de Jeonju (Jeonju Hanok Village), a poca distancia a pie de la Iglesia Católica de Jeondong; lo ideal es visitarla en una mañana de semana o a última hora de la tarde para evitar la avalancha de grupos turísticos.
 quickAnswer: Masirange es una cafetería de estilo hanok escondida en el sector de Jeondong de la Aldea Hanok de Jeonju (Jeonju Hanok Village), a poca distancia a pie de la Iglesia Católica de Jeondong; lo ideal es visitarla en una mañana de semana o a última hora de la tarde para evitar la avalancha de grupos turísticos. Espera té tradicional, postres inspirados en el estilo hanok y un entorno de patio o terraza en la azotea ideal para fotos; reserva entre 45 y 60 minutos para tomar algo y echar un vistazo. Combina de manera natural con un paseo por la aldea alquilando un hanbok y una parada en el Santuario Gyeonggijeon (Gyeonggijeon Shrine) cercano.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-La Aldea Hanok de Jeonju (Jeonju Hanok Village) está llena de cafeterías que persiguen la estética "hanok de moda", pero Masirange (masiranghe se traduce aproximadamente de un dialecto regional como "probemos" o "delicioso") destaca por su constancia: mantiene una calificación de 4.5 en más de 500 reseñas, lo cual, en un barrio tan saturado de trampas para turistas, es una señal significativa.
+La Aldea Hanok de Jeonju (Jeonju Hanok Village) está llena de cafeterías que persiguen la estética "hanok de moda", pero Masirange (masiranghe se traduce aproximadamente de un dialecto regional como "probemos" o "delicioso") destaca por su constancia: mantiene una calificación de 4.6 en más de 500 reseñas, lo cual, en un barrio tan saturado de trampas para turistas, es una señal significativa.
 
 El atractivo no es una bebida llamativa, sino la combinación de un edificio hanok auténtico, opciones de té y postres tradicionales, y una ubicación cercana a los lugares más fotografiados de la aldea. Es una buena parada para quienes quieren vivir la experiencia de una cafetería hanok sin caer en una cadena tematizada.
 

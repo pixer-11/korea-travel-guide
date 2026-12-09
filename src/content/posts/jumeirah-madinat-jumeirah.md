@@ -3,7 +3,7 @@ title: 'Madinat: Jumeirah Travel Guide (4.7★)'
 description: >-
   Madinat Jumeirah is Dubai's canal-laced Arabian-style resort in Jumeirah, home
   to a modern souk, waterside restaurants, and views of Burj Al Arab across the
-  water. 4.7★ (12,776 reviews) — what visitors say, hours, and tips.
+  water. 4.7★ (12,940 reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
 category: hidden-gem
@@ -23,9 +23,9 @@ gallery:
 place:
   id: ChIJWUREIVVqXz4Rdpwi6w3vHao
   name: Madinat Jumeirah
-  address: Al Safouh First - Al Sufouh 1 - Dubai - United Arab Emirates
+  address: Al Safouh First - Al Sufouh - Dubai - United Arab Emirates
   rating: 4.7
-  userRatingsTotal: 12776
+  userRatingsTotal: 12940
   googleMapsUrl: >-
     https://maps.google.com/?cid=12258216603830885494&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       Waterpark sits right beside the resort complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

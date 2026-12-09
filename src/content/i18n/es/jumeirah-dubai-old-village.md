@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jumeirah-dubai-old-village
-srcHash: 'a0c49ecbda50'
+srcHash: '308c7dbd1422'
 title: 'Dubai Old Village (Pueblo Antiguo de Dubái): Guía de viaje (4.6★)'
-description: 'Dubai Old Village, en Al Hamriya, en el lado de Bur Dubai del Dubai Creek, es un barrio histórico reconstruido con edificios de piedra coralina y yeso que muestra cómo era Dubái antes del boom petrolero. 4.6★ (1,109 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Dubai Old Village, en Al Hamriya, en el lado de Bur Dubai del Dubai Creek, es un barrio histórico reconstruido con edificios de piedra coralina y yeso que muestra cómo era Dubái antes del boom petrolero. 4.6★ (1,164 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dubai Old Village, en Al Hamriya, en el lado de Bur Dubai del Dubai Creek, es un barrio histórico reconstruido con edificios de piedra coralina y yeso que muestra cómo era Dubái antes del boom petrolero. Pasa bastante desapercibido en comparación con Al Fahidi y Al Seef, así que muchas veces tendrá los callejones para usted solo. Calcule entre 45 minutos y una hora, idealmente durante las horas más frescas de la mañana o al final de la tarde.
 faq:
   - q: ¿Dónde está exactamente Dubai Old Village?

@@ -3,7 +3,7 @@ title: 'Dubai Old Village: Travel Guide (4.6★)'
 description: >-
   Dubai Old Village in Al Hamriya, on the Bur Dubai side of Dubai Creek, is a
   reconstructed heritage quarter of coral-stone and gypsum buildings showing how
-  Dubai looked before the oil boom. 4.6★ (1,109 reviews) — what visitors say,
+  Dubai looked before the oil boom. 4.6★ (1,164 reviews) — what visitors say,
   hours, and tips.
 country: United Arab Emirates
 region: Dubai
@@ -31,7 +31,7 @@ place:
   name: Dubai Old village
   address: 7865+X46 - Al Hamriya - Dubai - United Arab Emirates
   rating: 4.6
-  userRatingsTotal: 1109
+  userRatingsTotal: 1164
   googleMapsUrl: >-
     https://maps.google.com/?cid=14742228966630576518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +70,7 @@ faq:
       little shade and midday heat can be uncomfortable.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 ## What you're actually looking at
 

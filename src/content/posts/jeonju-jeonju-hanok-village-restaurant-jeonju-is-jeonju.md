@@ -23,8 +23,8 @@ place:
   id: ChIJSxYQqAUlcDURTXVtvBVQq8I
   name: Jeonju hanok village restaurant jeonju is jeonju
   address: '31 Taejo-ro, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
-  rating: 4.1
-  userRatingsTotal: 321
+  rating: 4.2
+  userRatingsTotal: 434
   googleMapsUrl: >-
     https://maps.google.com/?cid=14027393518661367117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -48,7 +48,7 @@ place:
       - 20
       - 21
     venueId: ven_4938715156427674565854525544636c554171515978534a496843
-  priceLevel: 2
+  priceLevel: 1
   phone: +82 50-71369-4405
   openingHours:
     - 'Monday: 11:00 AM – 11:00 PM'
@@ -97,7 +97,7 @@ faq:
       vendors often prefer or require cash, so carry some Korean won as backup.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 ## Why Jeonju is a food destination first
 
@@ -115,7 +115,7 @@ Start with **Jeonju bibimbap**, the dish that put the city on the culinary map: 
 
 Pair meals with **makgeolli**, the milky, lightly fizzy rice wine; Jeonju's version is often served in a full table setting with a dozen small side dishes (anju) included in the price, which is part of the local drinking custom, not an upsell. For something to eat on the move through the alleys, look for **PNB** or **Pungnyeon** hallabong/choco pies, **kkojangeo** (grilled skewered eel or fish cakes), and **modu-tteok**.
 
-The restaurant at 31 Taejo-ro, with its 4.1 rating across 315 reviews, is a reasonable one-stop option for bibimbap and traditional sides if you'd rather sit down for a full meal than graze.
+The restaurant at 31 Taejo-ro, with its 4.2 rating across 315 reviews, is a reasonable one-stop option for bibimbap and traditional sides if you'd rather sit down for a full meal than graze.
 
 ## When to go and how long to stay
 

@@ -2,7 +2,7 @@
 title: 'Nambu Market: Jeonju Travel Guide (4.0★)'
 description: >-
   Nambu Market sits just south of Jeonju's Hanok Village, by the Pungnammun
-  Gate, and it's open daily 6am–10pm. 4.0★ (6,205 reviews) — what visitors say,
+  Gate, and it's open daily 6am–10pm. 4.0★ (6,248 reviews) — what visitors say,
   hours, and tips.
 country: South Korea
 region: Jeonju
@@ -21,7 +21,7 @@ place:
   name: Nambu Market
   address: '19-3 Pungnammun 1-gil, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
   rating: 4
-  userRatingsTotal: 6205
+  userRatingsTotal: 6248
   googleMapsUrl: >-
     https://maps.google.com/?cid=16351501396578763078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       market, allow two hours or more.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why Nambu Market is worth the walk

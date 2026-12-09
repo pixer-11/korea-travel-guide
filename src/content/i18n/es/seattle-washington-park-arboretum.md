@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seattle-washington-park-arboretum
-srcHash: '7c1e5afe0b8c'
+srcHash: '282ffffeee43'
 title: 'Washington Park Arboretum: Guía de viaje de Seattle (4.8★)'
-description: 'El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días de 8:00 a 20:00 y su acceso es gratuito durante ese horario. 4.8★ (8,277 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días de 8:00 a 20:00 y su acceso es gratuito durante ese horario. 4.8★ (8,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días de 8:00 a 20:00 y se puede recorrer gratis en cualquier momento dentro de ese horario. Los fines de semana se llena entre las 11:00 y las 18:00, así que si prefiere senderos más tranquilos, llegue justo a las 8:00. El Jardín Japonés, dentro del arboreto, cobra entrada aparte y tiene su propio horario, así que conviene confirmarlo antes de ir.
 faq:
   - q: ¿Cuál es el horario del Washington Park Arboretum?

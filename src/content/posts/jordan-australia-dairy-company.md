@@ -3,7 +3,7 @@ title: 'Australia Dairy Company: Where to Eat in Jordan (4.0★)'
 description: >-
   Australia Dairy Company in Jordan is a legendary cha chaan teng famous for
   wobbly steamed egg white omelettes, silky scrambled eggs on toast, and staff
-  who move fast and expect you to too. 4.0★ (6,362 reviews) — what visitors say,
+  who move fast and expect you to too. 4.0★ (6,673 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Jordan
@@ -22,10 +22,10 @@ gallery: []
 place:
   id: ChIJgR3J8gIBBDQRz3-Yaz5vVPo
   name: Australia Dairy Company
-  address: '47號 Parkes St, Jordan, Hong Kong Island, Hong Kong'
+  address: '47號 Parkes St, Jordan, Kowloon, Hong Kong'
   rating: 4
-  userRatingsTotal: 6362
-  priceLevel: 2
+  userRatingsTotal: 6673
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=18038164721409490895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       and tea costs relatively little, though cash is the safer payment method.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why everyone queues here

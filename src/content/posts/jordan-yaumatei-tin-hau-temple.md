@@ -3,7 +3,7 @@ title: 'Yaumatei Tin Hau Temple: Jordan Travel Guide (4.2★)'
 description: >-
   Yaumatei Tin Hau Temple is a compound of five linked temple halls on a raised
   square just off Temple Street in Jordan, dedicated mainly to the sea goddess
-  Tin Hau. 4.2★ (1,780 reviews) — what visitors say, hours, and tips.
+  Tin Hau. 4.2★ (1,839 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Jordan
 category: attraction
@@ -21,7 +21,7 @@ place:
   name: Yaumatei Tin Hau Temple
   address: '56-58 Temple Street, 56-58 Temple St, Yau Ma Tei, Kowloon, Hong Kong'
   rating: 4.2
-  userRatingsTotal: 1780
+  userRatingsTotal: 1839
   googleMapsUrl: >-
     https://maps.google.com/?cid=5360285686307601728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       naturally into a Yau Ma Tei walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

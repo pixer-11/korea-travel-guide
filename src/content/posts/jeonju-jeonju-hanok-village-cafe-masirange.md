@@ -21,8 +21,8 @@ place:
   id: ChIJVxc79EwlcDURb1xrhVQrFfI
   name: Jeonju hanok village cafe masirange
   address: '100 Jeondongseongdang-gil, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
-  rating: 4.5
-  userRatingsTotal: 527
+  rating: 4.6
+  userRatingsTotal: 547
   googleMapsUrl: >-
     https://maps.google.com/?cid=17443896373705137263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,11 +94,11 @@ faq:
       hanbok-rental stroll through the rest of the Hanok Village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 ## Why go
 
-Jeonju Hanok Village is packed with cafés chasing the "trendy hanok" aesthetic, but Masirange (masiranghe roughly translates from a regional dialect meaning "let's have a taste"/"delicious") stands out for consistency, it holds a 4.5 rating across more than 500 reviews, which in a neighborhood this saturated with tourist-trap options is a meaningful signal. The appeal isn't a gimmick drink; it's the combination of a genuine hanok building, traditional tea and dessert options, and a location close to the village's most photographed landmarks. It's a good stop for travelers who want the hanok-café experience without wandering into a themed chain.
+Jeonju Hanok Village is packed with cafés chasing the "trendy hanok" aesthetic, but Masirange (masiranghe roughly translates from a regional dialect meaning "let's have a taste"/"delicious") stands out for consistency, it holds a 4.6 rating across more than 500 reviews, which in a neighborhood this saturated with tourist-trap options is a meaningful signal. The appeal isn't a gimmick drink; it's the combination of a genuine hanok building, traditional tea and dessert options, and a location close to the village's most photographed landmarks. It's a good stop for travelers who want the hanok-café experience without wandering into a themed chain.
 
 ## Getting there
 

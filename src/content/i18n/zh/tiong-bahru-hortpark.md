@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: tiong-bahru-hortpark
-srcHash: '8ccbb29702ac'
+srcHash: '75be731facae'
 title: HortPark（惹兰红山公园）：中峇鲁旅行指南（4.5★）
-description: HortPark 位于中峇鲁（Tiong Bahru），紧邻亚历山大路（Alexandra Road），是一座占地23公顷的免费园艺公园，每日6:00至23:00开放。4.5★（3,280条评价）——游客怎么说、开放时间及游览建议，一文看懂。
+description: HortPark 位于中峇鲁（Tiong Bahru），紧邻亚历山大路（Alexandra Road），是一座占地23公顷的免费园艺公园，每日6:00至23:00开放。4.5★（3,296条评价）——游客怎么说、开放时间及游览建议，一文看懂。
 quickAnswer: HortPark 位于中峇鲁，紧邻亚历山大路，是一座占地23公顷的免费园艺公园，每日6:00至23:00开放。这里最吸引人的是主题示范花园、一家园艺用品店，以及藏身绿意之中的一家欧式餐厅。无论平日还是周末，7:00至23:00这段时间都相对清静，但周末10:00至21:00人流会明显增多，因此建议尽量选择清晨或傍晚前往。
 faq:
   - q: HortPark 免费入场吗？

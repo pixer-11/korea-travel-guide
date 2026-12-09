@@ -1,9 +1,9 @@
 ---
-title: 'Yat Tung Heen - Eaton HK: Where to Eat in Jordan (4.3★)'
+title: 'Yat Tung Heen - Eaton HK: Where to Eat in Jordan (4.2★)'
 description: >-
   Yat Tung Heen is the acclaimed Cantonese restaurant tucked in the basement of
   Eaton HK on Nathan Road, known for polished dim sum and slow-cooked classics
-  like roast goose. 4.3★ (2,172 reviews) — what visitors say, hours, and tips.
+  like roast goose. 4.2★ (2,278 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Jordan
 category: restaurant
@@ -23,8 +23,8 @@ place:
   id: ChIJffLwceoABDQRgOVMpNQC1kw
   name: Yat Tung Heen - Eaton HK
   address: '香港逸東酒店B2樓層 Level B2, Eaton HK 九龍, 380 Nathan Rd, Jordan, Kowloon, Hong Kong'
-  rating: 4.3
-  userRatingsTotal: 2172
+  rating: 4.2
+  userRatingsTotal: 2278
   googleMapsUrl: >-
     https://maps.google.com/?cid=5536615904211428736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       budget dim sum spot, but not the city's most extravagant either.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-05'
+updatedDate: '2026-12-09'
 ---
 
 ## Why go

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seattle-seattle-washington-temple
-srcHash: '7400ae2a2278'
+srcHash: 'f3065dc43dd8'
 title: 'Templo de Seattle Washington: Guía de viaje (4,9★)'
-description: 'El Templo de Seattle Washington se encuentra en Bellevue, en el 2808 148th Ave SE, y no en la propia Seattle, así que conviene planear el trayecto en auto o con servicio de transporte privado. 4,9★ (1.791 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Templo de Seattle Washington se encuentra en Bellevue, en el 2808 148th Ave SE, y no en la propia Seattle, así que conviene planear el trayecto en auto o con servicio de transporte privado. 4,9★ (1.803 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Seattle Washington se encuentra en Bellevue, en el 2808 148th Ave SE, y no en la propia Seattle, así que conviene planear el trayecto en auto o con servicio de transporte privado. Permanece cerrado los domingos y lunes, y el resto de la semana abre aproximadamente entre las 5:30 o 6:30 a. m. y las 8:15 p. m. Los fines de semana suele haber mucha afluencia entre las 8:00 a. m. y las 8:00 p. m., por lo que las primeras horas de la mañana o una tarde entre semana cerca del cierre suelen ser momentos más tranquilos.
 faq:
   - q: ¿Está realmente en Seattle el Templo de Seattle Washington?

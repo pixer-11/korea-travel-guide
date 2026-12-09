@@ -3,7 +3,7 @@ title: 'Jurong Lake Gardens: Travel Guide (4.6★)'
 description: >-
   Jurong Lake Gardens is Singapore's largest park outside the city centre,
   wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run
-  and kayaking. 4.6★ (6,480 reviews) — what visitors say, hours, and tips.
+  and kayaking. 4.6★ (6,528 reviews) — what visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: attraction
@@ -24,9 +24,9 @@ gallery:
 place:
   id: ChIJWQLwKP0P2jER-AOMrDbkIW8
   name: Jurong Lake Gardens
-  address: 'Yuan Ching Rd, Singapore'
+  address: 'Yuan Ching Rd, Singapore 619604'
   rating: 4.6
-  userRatingsTotal: 6480
+  userRatingsTotal: 6528
   googleMapsUrl: >-
     https://maps.google.com/?cid=8007932535915676664&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       an easy add-on walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 ## Why Jurong Lake Gardens is worth the trip out west
 

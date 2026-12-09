@@ -3,7 +3,7 @@ title: 'Japanese Garden: Jurong Travel Guide (4.5★)'
 description: >-
   Japanese Garden in Jurong is a quiet, traditionally landscaped island park
   with ponds, stone lanterns and arched bridges — open daily 5:30am to midnight.
-  4.5★ (900 reviews) — what visitors say, hours, and tips.
+  4.5★ (927 reviews) — what visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: hidden-gem
@@ -21,7 +21,7 @@ place:
   name: Japanese Garden
   address: '60 Yuan Ching Rd, Singapore 619672'
   rating: 4.5
-  userRatingsTotal: 900
+  userRatingsTotal: 927
   googleMapsUrl: >-
     https://maps.google.com/?cid=4792071418374951163&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       Gardens more broadly offers additional walking trails and picnic lawns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 ## Why go
 

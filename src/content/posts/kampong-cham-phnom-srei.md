@@ -3,7 +3,7 @@ title: 'Phnom Srei: Kampong Cham Travel Guide (4.3★)'
 description: >-
   Phnom Srei ("Woman's Mountain") is a modest hilltop temple in Kampong Siem
   District, just outside Kampong Cham town in Cambodia, best visited early
-  morning or late afternoon when the heat and glare ease off. 4.3★ (292 reviews)
+  morning or late afternoon when the heat and glare ease off. 4.3★ (302 reviews)
   — what visitors say, hours, and tips.
 country: Cambodia
 region: Kampong Cham
@@ -31,7 +31,7 @@ place:
   name: Phnom Srei
   address: '2CJC+2PW, Kampong Siem District, Cambodia'
   rating: 4.3
-  userRatingsTotal: 292
+  userRatingsTotal: 302
   googleMapsUrl: >-
     https://maps.google.com/?cid=8592399152608778053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -74,7 +74,7 @@ faq:
       calmer atmosphere, making it a good contrast rather than a repeat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-09'
 ---
 
 ## Why Phnom Srei is worth the detour
