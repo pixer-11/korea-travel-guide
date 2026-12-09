@@ -14,6 +14,14 @@ eventOrganizer:
   name: Asdeporte
   url: https://www.asdeporte.com/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/9/92/Capilla_de_Zapopan.JPG'
+  credit: 'Photo: Rezeile / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Capilla_de_Zapopan.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - zapopan

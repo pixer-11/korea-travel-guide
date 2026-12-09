@@ -14,6 +14,14 @@ eventPerformer:
   name: ENHYPEN
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Milan_skyline_skyscrapers_of_Porta_Nuova_business_district.jpg/3840px-Milan_skyline_skyscrapers_of_Porta_Nuova_business_district.jpg'
+  credit: 'Photo: Francesco Ungaro / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Milan_skyline_skyscrapers_of_Porta_Nuova_business_district.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - milan

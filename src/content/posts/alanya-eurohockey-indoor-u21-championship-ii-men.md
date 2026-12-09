@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Alanya Atatürk Spor Salonu
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/f/fa/Alanya_Turcja.JPG'
+  credit: 'Photo: Kornelka2 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Alanya_Turcja.JPG'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - alanya

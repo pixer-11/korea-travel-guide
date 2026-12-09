@@ -4189,7 +4189,11 @@
   "singapore-qwer-rockation-tour\u0001https://upload.wikimedia.org/wikipedia/commons/9/96/QWER_%27Harmony_from_Discord%27_Showcase_01.png": 1608,
   "singapore-sienna-spiro-my-house-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Sienna_Spiro_%281%29_New_Pop_Festival_2026_Theater_Baden-Baden_TR259539_2026-09-19_yj.jpg/3840px-Sienna_Spiro_%281%29_New_Pop_Festival_2026_Theater_Baden-Baden_TR259539_2026-09-19_yj.jpg": 3840,
   "singapore-young-k-youngest-solo-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2022_KATUSA%27s_Got_Talent_-_015.jpg/3840px-2022_KATUSA%27s_Got_Talent_-_015.jpg": 3840,
-  "tokyo-txt-tomorrow-x-together-world-tour-steal-the-wind-tokyo-dome\u0001https://upload.wikimedia.org/wikipedia/commons/a/a8/Tomorrow_X_Together_at_a_Dior_event%2C_April_18%2C_2025.png": 3448
+  "tokyo-txt-tomorrow-x-together-world-tour-steal-the-wind-tokyo-dome\u0001https://upload.wikimedia.org/wikipedia/commons/a/a8/Tomorrow_X_Together_at_a_Dior_event%2C_April_18%2C_2025.png": 3448,
+  "gold-coast-gold-coast-marathon-ballot-opens\u0001https://upload.wikimedia.org/wikipedia/commons/f/ff/Broadwater_Parklands_wharf_2026.jpg": 3593,
+  "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Londoner_theatre_entrance.jpg/3840px-Londoner_theatre_entrance.jpg": 3840,
+  "merida-marathon-merida-banorte\u0001https://upload.wikimedia.org/wikipedia/commons/7/7e/Monumento_a_la_Patria_06.JPG": 1632,
+  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Eric_Johnson_Concert_10-01-2025.jpg": 2605
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4472,15 +4476,15 @@
   },
   "istanbul-araf": {
    "width": 1080,
-   "attempts": 7,
-   "nextTry": "2026-12-09",
+   "attempts": 8,
+   "nextTry": "2026-12-16",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
   "istanbul-istanbul-marathon": {
    "width": 1024,
-   "attempts": 7,
-   "nextTry": "2026-12-09",
+   "attempts": 8,
+   "nextTry": "2026-12-16",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4756,5 +4760,5 @@
    "flaggedAt": "2026-12-08"
   }
  },
- "updated": "2026-12-09T21:21:15.768Z"
+ "updated": "2026-12-09T21:29:26.061Z"
 }

@@ -17,6 +17,14 @@ eventPerformer:
   name: EXO-KaSe (Kai & Sehun)
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Seoul_night_skyline_2018.jpg/3840px-Seoul_night_skyline_2018.jpg'
+  credit: 'Photo: Takipoint123 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Seoul_night_skyline_2018.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - seoul

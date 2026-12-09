@@ -17,6 +17,14 @@ eventOffers:
   free: true
   currency: HKD
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Hong_Kong_Cityscape_34.JPG/3840px-Hong_Kong_Cityscape_34.JPG'
+  credit: 'Photo: ReeveJ / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Cityscape_34.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - hong kong

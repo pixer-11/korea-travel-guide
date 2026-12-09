@@ -626,5 +626,33 @@
  "cover:Lille\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lille%2C_Vieux_Lille%2C_Sphynx_du_temple_de_la_rue_Thiers.jpg/1280px-Lille%2C_Vieux_Lille%2C_Sphynx_du_temple_de_la_rue_Thiers.jpg": {
   "reason": "Close-up of decorative relief, not a representative city view",
   "at": "2026-12-07T20:41:46.426Z"
+ },
+ "Abu Dhabi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Louvre_abu_dhabi%2C_interno%2C_cortile_coperto_01.jpg/3840px-Louvre_abu_dhabi%2C_interno%2C_cortile_coperto_01.jpg": {
+  "reason": "Interior view, not a representative exterior landmark shot",
+  "at": "2026-12-09T21:30:48.344Z"
+ },
+ "Abu Dhabi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Louvre_abu_dhabi%2C_interno%2C_cortile_coperto_02.jpg/3840px-Louvre_abu_dhabi%2C_interno%2C_cortile_coperto_02.jpg": {
+  "reason": "Interior view with ceiling, not a cityscape",
+  "at": "2026-12-09T21:30:50.092Z"
+ },
+ "Abu Dhabi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Louvre_abu_dhabi%2C_interno%2C_prima_sala_del_medioevo.jpg/3840px-Louvre_abu_dhabi%2C_interno%2C_prima_sala_del_medioevo.jpg": {
+  "reason": "Museum interior, not a city view of Abu Dhabi",
+  "at": "2026-12-09T21:30:51.664Z"
+ },
+ "Abu Dhabi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Louvre_abu_dhabi%2C_interno%2C_sala_del_barocco_e_rococ%C3%B2.jpg/3840px-Louvre_abu_dhabi%2C_interno%2C_sala_del_barocco_e_rococ%C3%B2.jpg": {
+  "reason": "Interior museum gallery, not Abu Dhabi cityscape",
+  "at": "2026-12-09T21:30:53.561Z"
+ },
+ "Cairo\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/The_Khan_el-Khalili_market_in_Cairo%2C_Egypt_%282743501345%29.jpg": {
+  "reason": "Crowded market scene, focus is on people, not place",
+  "at": "2026-12-09T21:31:19.678Z"
+ },
+ "Cairo\u0001https://upload.wikimedia.org/wikipedia/commons/1/15/Khan_el-Khalili%2C_Cairo_Egypt_-_panoramio_%287%29.jpg": {
+  "reason": "Main subject is crowd of people, not city view",
+  "at": "2026-12-09T21:31:21.472Z"
+ },
+ "Hong Kong\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kowloon_Waterfront%2C_Hong_Kong%2C_2013-08-09%2C_DD_05.jpg/3840px-Kowloon_Waterfront%2C_Hong_Kong%2C_2013-08-09%2C_DD_05.jpg": {
+  "reason": "Main subject is taxis, not the skyline view",
+  "at": "2026-12-09T21:31:35.358Z"
  }
 }

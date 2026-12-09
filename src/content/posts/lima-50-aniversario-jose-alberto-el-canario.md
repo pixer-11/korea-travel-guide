@@ -16,6 +16,14 @@ eventPerformer:
   name: José Alberto 'El Canario'
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/1/19/Lima_Peru_City_Skyline_Skyscrapers.jpg'
+  credit: 'Photo: Hector Becerra / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Lima_Peru_City_Skyline_Skyscrapers.jpg'
+  focus:
+    x: 40
+    y: 35
 gallery: []
 tags:
   - lima

@@ -14,6 +14,14 @@ eventPerformer:
   name: Anyma
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Khan_el-Khalili%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2840944963223%29.jpg/3840px-Khan_el-Khalili%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2840944963223%29.jpg'
+  credit: 'Photo: Warren LeMay from Cincinnati, OH, United States / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Khan_el-Khalili,_Old_Cairo,_al-Q%C4%81hirah,_CG,_EGY_(40944963223).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - cairo

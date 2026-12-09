@@ -10,6 +10,14 @@ eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Santa_Margherita_Ligure_-_Castello_di_Santa_Margherita_Ligure_-_2023-09-28_14-22-14_001.jpg/1280px-Santa_Margherita_Ligure_-_Castello_di_Santa_Margherita_Ligure_-_2023-09-28_14-22-14_001.jpg'
+  credit: 'Photo: Marcobici63 (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Santa Margherita Ligure - Castello di Santa Margherita Ligure - 2023-09-28 14-22-14 001.jpg'
+  focus:
+    x: 25
+    y: 35
 gallery: []
 tags:
   - santa margherita ligure

@@ -16,6 +16,14 @@ eventOffers:
   free: true
   currency: THB
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/43/CHIANG_MAI_NIGHT_BAZAAR_THAILAND_FEB_2012_%286869571256%29.jpg'
+  credit: 'Photo: calflier001 / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:CHIANG_MAI_NIGHT_BAZAAR_THAILAND_FEB_2012_(6869571256).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - chiang mai

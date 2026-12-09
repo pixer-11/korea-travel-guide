@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://tegsport.com.au/event/rocnz27/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/48/Wellington_Westpac_Stadium_in_2010.jpg'
+  credit: 'Photo: Alexander T. Carroll, cropped by Blackcat / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Wellington_Westpac_Stadium_in_2010.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - wellington

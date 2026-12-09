@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Ishigaki Central Sports Park Athletic Field
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2015-12-16_Ishigaki_City_Hall%28%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%BD%B9%E6%89%80%29DSCF2107.jpg/1280px-2015-12-16_Ishigaki_City_Hall%28%E7%9F%B3%E5%9E%A3%E5%B8%82%E5%BD%B9%E6%89%80%29DSCF2107.jpg'
+  credit: 'Photo: 松岡明芳 (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:2015-12-16 Ishigaki City Hall(石垣市役所)DSCF2107.jpg'
+  focus:
+    x: 60
+    y: 50
 gallery: []
 tags:
   - ishigaki

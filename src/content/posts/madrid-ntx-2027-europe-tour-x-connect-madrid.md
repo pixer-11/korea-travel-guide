@@ -16,6 +16,14 @@ eventPerformer:
   name: NTX
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/bf/Madrid_skyline_-_142366_Torres.jpg'
+  credit: 'Photo: Gonzalo Malpartida / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Madrid_skyline_-_142366_Torres.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - madrid

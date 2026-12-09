@@ -18,15 +18,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg/3840px-250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg
-  credit: 'Photo: sublimitas viii / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/20250306_Aespa_Amsterdam_concert_02.jpg/1920px-20250306_Aespa_Amsterdam_concert_02.jpg
+  credit: 'Photo: Robbie Klinkenberg / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:250315_aespa_SYNK_PARALLEL_LINE_Encore_Giselle_1.jpg
+  source: https://commons.wikimedia.org/wiki/File:20250306_Aespa_Amsterdam_concert_02.jpg
   focus:
-    x: 51
+    x: 34
     'y': 21
-    top: 10
-    bottom: 32
+    top: 16
+    bottom: 25
 gallery: []
 tags:
   - barcelona

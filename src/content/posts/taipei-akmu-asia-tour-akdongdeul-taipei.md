@@ -14,6 +14,14 @@ eventPerformer:
   name: AKMU
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Taipei_skyline_at_dusk.jpg/3840px-Taipei_skyline_at_dusk.jpg'
+  credit: 'Photo: Debjyoti Bardhan / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Taipei_skyline_at_dusk.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - taipei

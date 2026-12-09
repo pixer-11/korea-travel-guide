@@ -19,7 +19,6 @@ eventPerformer:
   name: U'RE
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - macau
   - event
@@ -37,6 +36,14 @@ faq:
     a: The Venetian Macao and The Parisian Macao, with its Eiffel Tower replica, are linked by walkways. Taipa Village is a short ride away, and the Ruins of St. Paul's and Senado Square are about twenty minutes away on the peninsula.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Londoner_theatre_entrance.jpg/3840px-Londoner_theatre_entrance.jpg
+  credit: 'Photo: 任晏延 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Londoner_theatre_entrance.jpg
+  focus:
+    x: 37
+    'y': 25
 ---
 
 ## One night on the Cotai Strip

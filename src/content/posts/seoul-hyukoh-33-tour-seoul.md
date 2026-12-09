@@ -14,6 +14,14 @@ eventPerformer:
   name: Hyukoh
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/N_Seoul_Tower_view_2.jpg/3840px-N_Seoul_Tower_view_2.jpg'
+  credit: 'Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_view_2.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - seoul

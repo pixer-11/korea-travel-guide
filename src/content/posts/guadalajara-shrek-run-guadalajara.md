@@ -13,6 +13,14 @@ eventOrganizer:
   name: Asdeporte
   url: https://www.asdeporte.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/0a/Skyline_Guadalajara_%28cropped%29.jpg'
+  credit: 'Photo: Allenpivot / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_Guadalajara_(cropped).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - guadalajara

@@ -18,7 +18,6 @@ eventOffers:
   free: true
   currency: AUD
 eventFactsAsked: true
-gallery: []
 tags:
   - gold coast
   - event
@@ -36,6 +35,14 @@ faq:
     a: Mostly in Southport and Main Beach, which are within walking distance of the start. Surfers Paradise and Broadbeach are also popular and both are on the G:link line.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Broadwater_Parklands_wharf_2026.jpg
+  credit: 'Photo: Totallynotarandomalt69 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Broadwater_Parklands_wharf_2026.jpg
+  focus:
+    x: 50
+    'y': 50
 ---
 
 Southport's waterfront is a long lawn beside a calm tidal lagoon. Ferries and jet skis cross the Broadwater, and the towers of Surfers Paradise stand a few kilometres to the south. For one weekend each July, that lawn becomes the start and finish of the ASICS Gold Coast Marathon. Getting a place starts with a free ballot months earlier.

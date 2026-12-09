@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Circuito Estadio Akron
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Monumento_Las_%C3%81guilas%2C_Zapopan_0825.jpg/1280px-Monumento_Las_%C3%81guilas%2C_Zapopan_0825.jpg'
+  credit: 'Photo: Juan Carlos Fonseca Mata (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Monumento Las Águilas, Zapopan 0825.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - zapopan

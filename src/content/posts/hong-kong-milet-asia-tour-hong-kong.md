@@ -14,6 +14,14 @@ eventPerformer:
   name: milet
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Hong_Kong_Disneyland_Main_Street.jpg'
+  credit: 'Photo: Louiemantia / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Main_Street.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - hong kong

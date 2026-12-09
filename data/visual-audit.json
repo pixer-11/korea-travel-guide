@@ -639,6 +639,12 @@
   "reason": "patrol reject: Shows Santa Monica, USA street, not Abu Dhabi",
   "at": "2026-08-23T06:12:12.650Z"
  },
+ "abu-dhabi-this-is-michael-michael-jackson-tribute\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Manchester_city_etihad_stadium.jpg/3840px-Manchester_city_etihad_stadium.jpg": {
+  "slug": "abu-dhabi-this-is-michael-michael-jackson-tribute",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows Etihad Stadium Manchester, not Etihad Arena Abu Dhabi",
+  "at": "2026-12-09T21:22:53.791Z"
+ },
  "abu-dhabi-uae-presidential-palace\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/UAE_Presidential_Palace_entrance_01.jpg/3840px-UAE_Presidential_Palace_entrance_01.jpg": {
   "slug": "abu-dhabi-uae-presidential-palace",
   "verdict": "MATCH",
@@ -1082,6 +1088,30 @@
   "reason": "Cave interior with stalactites, matches Damlataş Cave",
   "reasonKo": "종유석 있는 동굴 내부, 다믈라타시 동굴과 일치",
   "at": "2026-08-12T14:02:37.216Z"
+ },
+ "alanya-eurohockey-indoor-u21-championship-ii-men\u0001https://upload.wikimedia.org/wikipedia/commons/3/37/Eurohockey_%282321559866%29.jpg": {
+  "slug": "alanya-eurohockey-indoor-u21-championship-ii-men",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Outdoor field hockey match, not indoor men's event",
+  "at": "2026-12-09T21:23:14.277Z"
+ },
+ "alanya-eurohockey-indoor-u21-championship-ii-men\u0001https://upload.wikimedia.org/wikipedia/commons/5/56/Eurohockey_%282321566868%29.jpg": {
+  "slug": "alanya-eurohockey-indoor-u21-championship-ii-men",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Women's field hockey, not U21 men's indoor event",
+  "at": "2026-12-09T21:23:09.617Z"
+ },
+ "alanya-eurohockey-indoor-u21-championship-ii-men\u0001https://upload.wikimedia.org/wikipedia/commons/9/9a/Eurohockey_%282321557284%29.jpg": {
+  "slug": "alanya-eurohockey-indoor-u21-championship-ii-men",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Women's outdoor field hockey, not men's indoor event",
+  "at": "2026-12-09T21:23:07.599Z"
+ },
+ "alanya-eurohockey-indoor-u21-championship-ii-men\u0001https://upload.wikimedia.org/wikipedia/commons/e/eb/Eurohockey_2015_Final_England_v_Netherlands_%2820408653083%29.jpg": {
+  "slug": "alanya-eurohockey-indoor-u21-championship-ii-men",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows women's hockey team, not men's event",
+  "at": "2026-12-09T21:23:03.972Z"
  },
  "alanya-mustafa-kemal-ataturk-monument\u0001https://upload.wikimedia.org/wikipedia/commons/8/81/Alanya._Monument_to_Mustafa_Kemal_Atat%C3%BCrk.jpg": {
   "slug": "alanya-mustafa-kemal-ataturk-monument",
@@ -4091,6 +4121,12 @@
   "reason": "event publish gate: Performer on stage with mic, matches concert event",
   "at": "2026-12-09T20:57:20.607Z"
  },
+ "barcelona-aespa-synk-compl-xity-world-tour-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/20250306_Aespa_Amsterdam_concert_02.jpg/1920px-20250306_Aespa_Amsterdam_concert_02.jpg": {
+  "slug": "barcelona-aespa-synk-compl-xity-world-tour-barcelona",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Performers on stage, valid for concert event hero",
+  "at": "2026-12-09T21:30:34.518Z"
+ },
  "barcelona-bar-super\u0001https://fastly.4sqi.net/img/general/original/566395797_Wipy2z8mYJd8ikuleU6UDb6Wh53MbyyXhzpsIktNe-M.jpg": {
   "slug": "barcelona-bar-super",
   "verdict": "MATCH",
@@ -6541,6 +6577,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer photo, valid hero for her tour event",
   "at": "2026-12-06T21:02:58.016Z"
+ },
+ "buenos-aires-love-the-90s-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Love_5.jpg": {
+  "slug": "buenos-aires-love-the-90s-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Illustration/drawing, not a real event photo",
+  "at": "2026-12-09T21:23:33.813Z"
+ },
+ "buenos-aires-love-the-90s-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Love_Areni.jpg/3840px-Love_Areni.jpg": {
+  "slug": "buenos-aires-love-the-90s-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated silhouette scene, not this event or venue",
+  "at": "2026-12-09T21:23:36.767Z"
+ },
+ "buenos-aires-love-the-90s-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/LOVE_Liebe.JPG/3840px-LOVE_Liebe.JPG": {
+  "slug": "buenos-aires-love-the-90s-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Decorative sign on wall, unrelated to event",
+  "at": "2026-12-09T21:23:32.482Z"
+ },
+ "buenos-aires-love-the-90s-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/A_love_to_the_Sun.jpg/3840px-A_love_to_the_Sun.jpg": {
+  "slug": "buenos-aires-love-the-90s-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated sunset hands photo, not event or venue",
+  "at": "2026-12-09T21:23:35.121Z"
  },
  "buenos-aires-mana-vivir-sin-aire-tour\u0001https://upload.wikimedia.org/wikipedia/commons/d/da/Man%C3%A1_2007.06.26_001.jpg": {
   "slug": "buenos-aires-mana-vivir-sin-aire-tour",
@@ -13009,6 +13069,24 @@
   "reason": "publish gate: Shows tunnel entrance, representative hero shot of attraction",
   "at": "2026-10-02T07:52:03.136Z"
  },
+ "gold-coast-gold-coast-marathon-ballot-opens\u0001https://upload.wikimedia.org/wikipedia/commons/f/ff/Broadwater_Parklands_wharf_2026.jpg": {
+  "slug": "gold-coast-gold-coast-marathon-ballot-opens",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Broadwater Parklands ferry stop, Gold Coast venue",
+  "at": "2026-12-09T21:24:12.329Z"
+ },
+ "gold-coast-gold-coast-marathon-ballot-opens\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Marathon_-_French_Grocer.jpg/3840px-Marathon_-_French_Grocer.jpg": {
+  "slug": "gold-coast-gold-coast-marathon-ballot-opens",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated grocer building, not marathon venue",
+  "at": "2026-12-09T21:24:09.165Z"
+ },
+ "gold-coast-gold-coast-marathon-ballot-opens\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "gold-coast-gold-coast-marathon-ballot-opens",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene, unrelated to marathon event in Gold Coast",
+  "at": "2026-12-09T21:24:07.781Z"
+ },
  "gold-coast-natural-bridge-springbrook-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Natural_Bridge%2C_Springbrook_National_Park_18.jpg/3840px-Natural_Bridge%2C_Springbrook_National_Park_18.jpg": {
   "slug": "gold-coast-natural-bridge-springbrook-national-park",
   "verdict": "MATCH",
@@ -13396,6 +13474,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Colonial courtyard arcade, representative of museum's architecture",
   "at": "2026-10-05T16:19:58.921Z"
+ },
+ "guadalajara-shrek-run-guadalajara\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Shrek_4-D.jpg/1920px-Shrek_4-D.jpg": {
+  "slug": "guadalajara-shrek-run-guadalajara",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shrek 4D ride sign, unrelated to Shrek Run event",
+  "at": "2026-12-09T21:24:18.471Z"
  },
  "guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Bas%C3%ADlica_Colegiata_de_Guanajuato_M-11-148-04-00.JPG/3840px-Bas%C3%ADlica_Colegiata_de_Guanajuato_M-11-148-04-00.JPG": {
   "slug": "guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato",
@@ -15410,6 +15494,48 @@
   "reason": "patrol re-check: Interior bar scene with wine glass, matches venue type",
   "at": "2026-10-18T23:09:10.366Z"
  },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/0/0d/FEHD_IntroPanel.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Indoor exhibition panel, not Fa Hui Park fair",
+  "at": "2026-12-09T21:24:33.598Z"
+ },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/HK_FEHD_vehicle.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows parked vehicles, not the park or fair",
+  "at": "2026-12-09T21:24:29.223Z"
+ },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/4/46/Mein_Fehd_und_Handlungen_%28Berlichingen%29_076.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Page of German text, not the fair or venue",
+  "at": "2026-12-09T21:24:31.960Z"
+ },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/4/4d/HK_WCD_%E5%A4%A7%E5%9D%91_Tai_Hang_%E8%93%AE%E8%8A%B1%E5%AE%AE%E5%85%AC%E5%85%B1%E5%BB%81%E6%89%80_Lin_Fa_Kung_Public_Toilets_name_sign_January_2021_SS2_01.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Public toilet sign, unrelated to CNY Fair at Fa Hui Park",
+  "at": "2026-12-09T21:24:24.157Z"
+ },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/HK_%E6%9F%B4%E7%81%A3_Chai_Wan_%E6%80%A1%E8%B1%90%E8%A1%97_33_Yee_Fung_Street_%E6%BC%81%E7%81%A3%E8%A1%97%E5%B8%82%E5%8F%8A%E7%86%9F%E9%A3%9F%E4%B8%AD%E5%BF%83_Yue_Wan_Market_night_September_2021_SS2_02.jpg/1920px-HK_%E6%9F%B4%E7%81%A3_Chai_Wan_%E6%80%A1%E8%B1%90%E8%A1%97_33_Yee_Fung_Street_%E6%BC%81%E7%81%A3%E8%A1%97%E5%B8%82%E5%8F%8A%E7%86%9F%E9%A3%9F%E4%B8%AD%E5%BF%83_Yue_Wan_Market_night_September_2021_SS2_02.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Wrong venue: market building, not Fa Hui Park fair",
+  "at": "2026-12-09T21:24:26.036Z"
+ },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_Po_Yan_Street_%E6%96%B0%E8%A1%97_New_Street_FEHD_uniform_March_2020_SS2_09.jpg/1920px-HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_Po_Yan_Street_%E6%96%B0%E8%A1%97_New_Street_FEHD_uniform_March_2020_SS2_09.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: FEHD worker on street, not fair venue",
+  "at": "2026-12-09T21:24:30.617Z"
+ },
+ "hong-kong-fehd-chinese-new-year-fair-fa-hui-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/HK_%E6%9F%B4%E7%81%A3_Chai_Wan_%E6%80%A1%E8%B1%90%E8%A1%97_33_Yee_Fung_Street_FEHD_%E9%A3%9F%E7%89%A9%E7%92%B0%E5%A2%83%E8%A1%9B%E7%94%9F%E7%BD%B2_%E6%BC%81%E7%81%A3%E8%A1%97%E5%B8%82%E5%A4%A7%E5%BB%88_Food_and_Environmental_Hygiene_Department_Yue_Wan_Market_Building_%E6%BC%81%E7%81%A3%E8%A1%97%E5%B8%82%E5%8F%8A%E7%86%9F%E9%A3%9F%E4%B8%AD%E5%BF%83_Yue_Wan_Market_night_September_2021_SS2_01.jpg/3840px-thumbnail.jpg": {
+  "slug": "hong-kong-fehd-chinese-new-year-fair-fa-hui-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows sports centre/buildings, not Fa Hui Park",
+  "at": "2026-12-09T21:24:27.801Z"
+ },
  "hong-kong-fello\u0001https://fastly.4sqi.net/img/general/original/84453337_2kr1qmZ8wrK9P-v4_sbI6u5adAR7oRPBZKcDrQfAfTA.jpg": {
   "slug": "hong-kong-fello",
   "verdict": "MISMATCH",
@@ -15780,6 +15906,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performers on concert stage, valid event photo",
   "at": "2026-10-08T00:27:43.378Z"
+ },
+ "hong-kong-milet-asia-tour-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Milet.jpg/3840px-Milet.jpg": {
+  "slug": "hong-kong-milet-asia-tour-hong-kong",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ancient ruins, unrelated to Hong Kong arena event",
+  "at": "2026-12-09T21:24:45.197Z"
  },
  "hong-kong-mirror-12-as-1-live-2026\u0001https://upload.wikimedia.org/wikipedia/commons/f/f0/MIRROR_One_and_All_Live_2021.jpg": {
   "slug": "hong-kong-mirror-12-as-1-live-2026",
@@ -16998,6 +17130,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Casa de Fierro's iron facade in Iquitos, Peru",
   "at": "2026-10-22T14:51:37.065Z"
+ },
+ "ishigaki-ishigaki-island-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/c/c7/Ishigaki_Island_ISS038.jpg": {
+  "slug": "ishigaki-ishigaki-island-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Satellite map image, not event or venue photo",
+  "at": "2026-12-09T21:24:52.501Z"
+ },
+ "ishigaki-ishigaki-island-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Ishigaki_Island_views_2.jpg/3840px-Ishigaki_Island_views_2.jpg": {
+  "slug": "ishigaki-ishigaki-island-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Sugarcane field landscape, unrelated to marathon event",
+  "at": "2026-12-09T21:24:50.537Z"
+ },
+ "ishigaki-ishigaki-island-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Ishigaki_Island_East_coast.jpg/3840px-Ishigaki_Island_East_coast.jpg": {
+  "slug": "ishigaki-ishigaki-island-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Scenic landscape, no marathon, athletes, or venue shown",
+  "at": "2026-12-09T21:24:54.433Z"
+ },
+ "ishigaki-ishigaki-island-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ishigaki_Island_views.jpg/3840px-Ishigaki_Island_views.jpg": {
+  "slug": "ishigaki-ishigaki-island-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Empty rural road, not marathon venue or event",
+  "at": "2026-12-09T21:24:48.991Z"
  },
  "istanbul-30th-istanbul-theatre-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Theatre%2C_Kadikoey%2C_Istanbul_%28P1100155%29.jpg/3840px-Theatre%2C_Kadikoey%2C_Istanbul_%28P1100155%29.jpg": {
   "slug": "istanbul-30th-istanbul-theatre-festival",
@@ -24041,6 +24197,24 @@
   "reason": "Manhole cover, not venue-specific imagery",
   "at": "2026-07-25T02:46:17.289Z"
  },
+ "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/2026-2027-toastmasters-board-of-directors.jpg": {
+  "slug": "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated group photo, not fancon event or venue",
+  "at": "2026-12-09T21:25:31.398Z"
+ },
+ "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/Venus_2026_-_2027.png": {
+  "slug": "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Astronomy diagram, unrelated to concert event/venue",
+  "at": "2026-12-09T21:25:29.889Z"
+ },
+ "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Londoner_theatre_entrance.jpg/3840px-Londoner_theatre_entrance.jpg": {
+  "slug": "macau-2026-2027-flare-u-fancon-tour-where-u-re-in-macau",
+  "verdict": "MATCH",
+  "reason": "patrol replace: The Londoner Theatre interior, Macau venue",
+  "at": "2026-12-09T21:25:34.144Z"
+ },
  "macau-2026-gong-yoo-asia-fanmeeting-tour-the-long-take-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/d/d5/LG%EC%A0%84%EC%9E%90%2C_%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0_%E2%80%98%EC%98%B5%ED%8B%B0%EB%A8%B8%EC%8A%A4%E2%80%99_%EB%AA%A8%EB%8D%B8%EB%A1%9C_%E2%80%98%EA%B3%B5%EC%9C%A0%E2%80%99_%EC%98%81%EC%9E%85.jpg": {
   "slug": "macau-2026-gong-yoo-asia-fanmeeting-tour-the-long-take-in-macau",
   "verdict": "MATCH",
@@ -24515,6 +24689,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Concert stage with event title displayed, matches tour show",
   "at": "2026-10-21T23:46:39.564Z"
+ },
+ "madrid-ntx-2027-europe-tour-x-connect-madrid\u0001https://upload.wikimedia.org/wikipedia/commons/7/71/Tomos_NTX_%282%29.jpg": {
+  "slug": "madrid-ntx-2027-europe-tour-x-connect-madrid",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Motorcycle shop interior, unrelated to event",
+  "at": "2026-12-09T21:25:43.479Z"
+ },
+ "madrid-ntx-2027-europe-tour-x-connect-madrid\u0001https://upload.wikimedia.org/wikipedia/commons/b/bf/VH-NTX_Beechjet_400_%287358398836%29.jpg": {
+  "slug": "madrid-ntx-2027-europe-tour-x-connect-madrid",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Private jet unrelated to tour event",
+  "at": "2026-12-09T21:25:47.256Z"
+ },
+ "madrid-ntx-2027-europe-tour-x-connect-madrid\u0001https://upload.wikimedia.org/wikipedia/commons/d/d9/Moto_Guzzi_NTX_350.jpg": {
+  "slug": "madrid-ntx-2027-europe-tour-x-connect-madrid",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Motorcycle, not event venue or performer",
+  "at": "2026-12-09T21:25:45.980Z"
+ },
+ "madrid-ntx-2027-europe-tour-x-connect-madrid\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/EC-NTX_18-6-22_Schiphol_%2852643731022%29.jpg/3840px-EC-NTX_18-6-22_Schiphol_%2852643731022%29.jpg": {
+  "slug": "madrid-ntx-2027-europe-tour-x-connect-madrid",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated subject: airplane, not event/venue related",
+  "at": "2026-12-09T21:25:49.310Z"
  },
  "madrid-osa\u0001https://fastly.4sqi.net/img/general/original/458846555_aXovBlIt50zbmzYo4Ip9N1_kjK3W7dbCeDSAynbrgL8.jpg": {
   "slug": "madrid-osa",
@@ -25789,6 +25987,24 @@
   "reason": "publish gate: Exterior entrance with visible restaurant signage, representative facade view",
   "at": "2026-10-04T13:40:09.344Z"
  },
+ "merida-marathon-merida-banorte\u0001https://upload.wikimedia.org/wikipedia/commons/7/7e/Monumento_a_la_Patria_06.JPG": {
+  "slug": "merida-marathon-merida-banorte",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Monumento a la Patria, Paseo de Montejo, Mérida",
+  "at": "2026-12-09T21:26:05.928Z"
+ },
+ "merida-marathon-merida-banorte\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Marathon_-_French_Grocer.jpg/3840px-Marathon_-_French_Grocer.jpg": {
+  "slug": "merida-marathon-merida-banorte",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated grocery store, not marathon or venue",
+  "at": "2026-12-09T21:26:02.568Z"
+ },
+ "merida-marathon-merida-banorte\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "merida-marathon-merida-banorte",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene, unrelated to marathon event or venue",
+  "at": "2026-12-09T21:26:01.378Z"
+ },
  "merida-mercado-merida\u0001https://upload.wikimedia.org/wikipedia/commons/0/09/El_mercado_-_M%C3%A9rida%2C_Yucat%C3%A1n%2C_2008.jpg": {
   "slug": "merida-mercado-merida",
   "verdict": "MATCH",
@@ -26308,6 +26524,18 @@
   "verdict": "MATCH",
   "reason": "Rooftop spires of Milan Cathedral, iconic view",
   "at": "2026-07-25T02:46:38.979Z"
+ },
+ "milan-enhypen-world-tour-blood-saga-milan\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Enhypen_-_Border_DAY_ONE_%28Cover%29.jpg": {
+  "slug": "milan-enhypen-world-tour-blood-saga-milan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Abstract album cover graphic, not event or venue photo",
+  "at": "2026-12-09T21:26:19.777Z"
+ },
+ "milan-enhypen-world-tour-blood-saga-milan\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/Enhypen_-_Border_Carnival_%28Cover%29.jpg": {
+  "slug": "milan-enhypen-world-tour-blood-saga-milan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Album cover graphic, not event or venue photo",
+  "at": "2026-12-09T21:26:18.415Z"
  },
  "milan-galleria-vittorio-emanuele-ii\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Galleria_Milano_%28179532365%29.jpeg/1920px-Galleria_Milano_%28179532365%29.jpeg": {
   "slug": "milan-galleria-vittorio-emanuele-ii",
@@ -35870,6 +36098,12 @@
   "reason": "event publish gate: Shows Hangang River with Seoul skyline, plausible venue view",
   "at": "2026-10-08T00:23:25.452Z"
  },
+ "seoul-hyukoh-33-tour-seoul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Olympic_National_Park_%2823085830791%29.jpg/3840px-Olympic_National_Park_%2823085830791%29.jpg": {
+  "slug": "seoul-hyukoh-33-tour-seoul",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated nature photo, not concert or venue",
+  "at": "2026-12-09T21:26:50.127Z"
+ },
  "seoul-ikseon-dong\u0001https://fastly.4sqi.net/img/general/original/36873318_O91iMH3KoWIHa5khDYXJFLyrKQYI3Hrsud5Oede2jNE.jpg": {
   "slug": "seoul-ikseon-dong",
   "verdict": "MATCH",
@@ -36100,6 +36334,42 @@
   "verdict": "MISMATCH",
   "reason": "Generic Seoul skyline, not the café venue",
   "at": "2026-07-25T02:49:15.379Z"
+ },
+ "seoul-plave-world-tour-keep-it-manic-seoul-encore\u0001https://upload.wikimedia.org/wikipedia/commons/2/2e/PLAVE_04.08.2014_038.jpg": {
+  "slug": "seoul-plave-world-tour-keep-it-manic-seoul-encore",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural mountain village, unrelated to PLAVE concert or venue",
+  "at": "2026-12-09T21:27:10.959Z"
+ },
+ "seoul-plave-world-tour-keep-it-manic-seoul-encore\u0001https://upload.wikimedia.org/wikipedia/commons/4/45/PLAVE_04.08.2014_006.jpg": {
+  "slug": "seoul-plave-world-tour-keep-it-manic-seoul-encore",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural landscape, unrelated to venue or performers",
+  "at": "2026-12-09T21:27:05.948Z"
+ },
+ "seoul-plave-world-tour-keep-it-manic-seoul-encore\u0001https://upload.wikimedia.org/wikipedia/commons/6/63/PLAVE_2024_cropped.jpg": {
+  "slug": "seoul-plave-world-tour-keep-it-manic-seoul-encore",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Illustration banner, not a photo of performers or venue",
+  "at": "2026-12-09T21:27:01.217Z"
+ },
+ "seoul-plave-world-tour-keep-it-manic-seoul-encore\u0001https://upload.wikimedia.org/wikipedia/commons/6/64/PLAVE_04.08.2014_001.jpg": {
+  "slug": "seoul-plave-world-tour-keep-it-manic-seoul-encore",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural landscape, unrelated to concert or venue",
+  "at": "2026-12-09T21:27:07.879Z"
+ },
+ "seoul-plave-world-tour-keep-it-manic-seoul-encore\u0001https://upload.wikimedia.org/wikipedia/commons/b/bb/PLAVE_04.08.2014_002.jpg": {
+  "slug": "seoul-plave-world-tour-keep-it-manic-seoul-encore",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural landscape unrelated to concert or Gocheok Sky Dome",
+  "at": "2026-12-09T21:27:03.157Z"
+ },
+ "seoul-plave-world-tour-keep-it-manic-seoul-encore\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/PLAVE_%E4%B8%80%E5%91%A8%E5%B9%B4_%E5%BF%A0%E5%AD%9D%E6%96%B0%E7%94%9F%E7%AB%99_2.jpg/3840px-PLAVE_%E4%B8%80%E5%91%A8%E5%B9%B4_%E5%BF%A0%E5%AD%9D%E6%96%B0%E7%94%9F%E7%AB%99_2.jpg": {
+  "slug": "seoul-plave-world-tour-keep-it-manic-seoul-encore",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a poster/banner image, not a photo of event",
+  "at": "2026-12-09T21:26:59.603Z"
  },
  "seoul-predator-league-korea-2027\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Nitro_v_Helios%2C_Predator_League_2025.jpg": {
   "slug": "seoul-predator-league-korea-2027",
@@ -37829,6 +38099,24 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Cosplayer at EOY festival venue, event photo",
   "at": "2026-11-29T20:54:29.126Z"
+ },
+ "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Eric_Johnson_Concert_10-01-2025.jpg": {
+  "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Live band performance on stage, concert setting",
+  "at": "2026-12-09T21:27:33.962Z"
+ },
+ "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Feuertal_2013_Eric_Fish_003.JPG": {
+  "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Germany, post says Singapore",
+  "at": "2026-12-09T21:27:30.032Z"
+ },
+ "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/7/74/Eric_Moo_and_His_Fans.JPG": {
+  "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Group photo of fans, not performer or venue",
+  "at": "2026-12-09T21:27:26.822Z"
  },
  "singapore-formula-1-singapore-grand-prix-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg/3840px-Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg": {
   "slug": "singapore-formula-1-singapore-grand-prix-2026",
@@ -41436,6 +41724,30 @@
   "reason": "publish gate: Plausible botanical reserve park scene with trees and lawn",
   "at": "2026-10-21T07:49:46.757Z"
  },
+ "tbilisi-abba-hits-by-mystery-ensemble\u0001https://upload.wikimedia.org/wikipedia/commons/5/58/Abba_-_52236449979.jpg": {
+  "slug": "tbilisi-abba-hits-by-mystery-ensemble",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark in bottom left corner",
+  "at": "2026-12-09T21:27:53.730Z"
+ },
+ "tbilisi-abba-hits-by-mystery-ensemble\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/Legoland_Windsor_-_Abba_Concert_%282835831404%29.jpg": {
+  "slug": "tbilisi-abba-hits-by-mystery-ensemble",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: LEGO miniature scene, unrelated to ABBA event or venue",
+  "at": "2026-12-09T21:28:04.814Z"
+ },
+ "tbilisi-abba-hits-by-mystery-ensemble\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Abba_Voyage_2023.jpg/3840px-Abba_Voyage_2023.jpg": {
+  "slug": "tbilisi-abba-hits-by-mystery-ensemble",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated crowded bar venue, not library or ABBA event",
+  "at": "2026-12-09T21:28:02.882Z"
+ },
+ "tbilisi-abba-hits-by-mystery-ensemble\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Abba_2.jpg/3840px-Abba_2.jpg": {
+  "slug": "tbilisi-abba-hits-by-mystery-ensemble",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Visible watermark/signature on image",
+  "at": "2026-12-09T21:28:01.230Z"
+ },
  "tbilisi-bridge-of-love\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Bridge_of_love_in_Abanotubani%2C_Tbilisi.jpg/3840px-Bridge_of_love_in_Abanotubani%2C_Tbilisi.jpg": {
   "slug": "tbilisi-bridge-of-love",
   "verdict": "MATCH",
@@ -42804,6 +43116,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer portrait, acceptable as concert hero image",
   "at": "2026-11-12T04:31:23.645Z"
+ },
+ "toronto-lucy-world-tour-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Lucy_Branham_274007v.jpg": {
+  "slug": "toronto-lucy-world-tour-toronto",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Historic suffrage photo unrelated to LUCY tour event",
+  "at": "2026-12-09T21:28:19.221Z"
+ },
+ "toronto-lucy-world-tour-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/9/99/Lucy_Branham_in_Occoquan_prison_dress._276031v.jpg": {
+  "slug": "toronto-lucy-world-tour-toronto",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Old historical photo unrelated to Lucy World Tour event",
+  "at": "2026-12-09T21:28:20.675Z"
+ },
+ "toronto-lucy-world-tour-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/a/af/Miss_Lucy_Ewing_150008v.jpg": {
+  "slug": "toronto-lucy-world-tour-toronto",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Old portrait photo unrelated to LUCY World Tour event",
+  "at": "2026-12-09T21:28:22.662Z"
+ },
+ "toronto-lucy-world-tour-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/f/fc/Lucy_Arbell_photographed_by_Paul_Nadar.jpg": {
+  "slug": "toronto-lucy-world-tour-toronto",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Vintage studio portrait unrelated to Lucy World Tour event",
+  "at": "2026-12-09T21:28:25.247Z"
  },
  "toronto-old-town-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Old_Town%2C_Toronto%2C_ON%2C_Canada_-_panoramio_%2860%29.jpg/3840px-Old_Town%2C_Toronto%2C_ON%2C_Canada_-_panoramio_%2860%29.jpg": {
   "slug": "toronto-old-town-toronto",

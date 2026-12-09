@@ -14,6 +14,14 @@ eventOrganizer:
   name: World Table Tennis
   url: https://www.worldtabletennis.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/9/93/Shanghai_Oriental_Sports_Center_11.jpg'
+  credit: 'Photo: 钉钉 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Shanghai_Oriental_Sports_Center_11.jpg'
+  focus:
+    x: 65
+    y: 45
 gallery: []
 tags:
   - shanghai

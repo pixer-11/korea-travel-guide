@@ -14,6 +14,14 @@ eventOffers:
   free: true
   currency: EGP
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Cairo_skyline_%2814609334379%29.jpg/3840px-Cairo_skyline_%2814609334379%29.jpg'
+  credit: 'Photo: Jorge Láscar from Melbourne, Australia / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Cairo_skyline_(14609334379).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - cairo

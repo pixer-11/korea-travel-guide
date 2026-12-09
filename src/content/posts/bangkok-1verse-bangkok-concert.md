@@ -14,6 +14,14 @@ eventPerformer:
   name: 1VERSE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/34/Bangkok%2C_Thailand%2C_Sukhumvit_Skyline%2C_2024.jpg'
+  credit: 'Photo: OPK-Photography / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Bangkok,_Thailand,_Sukhumvit_Skyline,_2024.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - bangkok

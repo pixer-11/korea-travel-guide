@@ -14,6 +14,14 @@ eventPerformer:
   name: Mystery Ensemble
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Narikala_fortress%2C_Tbilisi%2C_Georgia.jpg/3840px-Narikala_fortress%2C_Tbilisi%2C_Georgia.jpg'
+  credit: 'Photo: This work is created by George Melashvili. / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Narikala_fortress,_Tbilisi,_Georgia.jpg'
+  focus:
+    x: 25
+    y: 35
 gallery: []
 tags:
   - tbilisi

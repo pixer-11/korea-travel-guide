@@ -11,7 +11,6 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Monumento a la Patria, Paseo de Montejo
 eventFactsAsked: true
-gallery: []
 tags:
   - mérida
   - event
@@ -29,6 +28,14 @@ faq:
     a: Palacio Cantón, which houses the Museo Regional de Antropología, plus Quinta Montes Molina and the Casas Gemelas are all on Paseo de Montejo. Plaza Grande and the Cathedral of San Ildefonso are a short walk south.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Monumento_a_la_Patria_06.JPG
+  credit: 'Photo: Raymundo1972 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Monumento_a_la_Patria_06.JPG
+  focus:
+    x: 50
+    'y': 35
 ---
 
 ## A finish line carved in stone

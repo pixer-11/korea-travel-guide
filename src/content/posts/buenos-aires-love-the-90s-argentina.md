@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Movistar Arena
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Buenos_aires_from_the_natural_reserve_%285308%29.jpg/3840px-Buenos_aires_from_the_natural_reserve_%285308%29.jpg'
+  credit: 'Photo: Luis Argerich / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Buenos_aires_from_the_natural_reserve_(5308).jpg'
+  focus:
+    x: 50
+    y: 35
 gallery: []
 tags:
   - buenos aires

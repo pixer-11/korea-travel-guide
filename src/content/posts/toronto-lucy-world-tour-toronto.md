@@ -14,6 +14,14 @@ eventPerformer:
   name: LUCY
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/41/Ricoh_Coliseum%2C_Toronto.JPG'
+  credit: 'Photo: Pjposullivan / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ricoh_Coliseum,_Toronto.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - toronto

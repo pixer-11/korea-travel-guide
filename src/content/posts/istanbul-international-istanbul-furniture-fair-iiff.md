@@ -13,6 +13,14 @@ eventVenue: Tüyap Fair and Congress Center & Istanbul Expo Center (İFM)
 eventOrganizer:
   name: TOBB
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/63/Istanbul_skyline_at_night.jpg'
+  credit: 'Photo: Hakan Sarıtaş / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Istanbul_skyline_at_night.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - istanbul

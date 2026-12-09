@@ -19,6 +19,14 @@ eventPerformer:
   name: PLAVE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Gocheok_Sky_Dome_%2836530170325%29.jpg/3840px-Gocheok_Sky_Dome_%2836530170325%29.jpg'
+  credit: 'Photo: redlegsfan21 from Vandalia, OH, United States / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Gocheok_Sky_Dome_(36530170325).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - seoul
