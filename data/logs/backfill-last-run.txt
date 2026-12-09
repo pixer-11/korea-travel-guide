@@ -1,28 +1,19 @@
 Places 예산: backfill 몫 25회 (오늘 사용 35/100)
 Priority: 395 itinerary stop(s) queued first
-  – cotai-the-venetian-macao.md: nothing new (resting 60d)
+  – tiong-bahru-hortpark.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – bologna-portici-di-bologna.md: nothing new (resting 60d)
-  – central-lan-kwai-fong.md: nothing new (resting 60d)
-  – central-pottinger-street.md: nothing new (resting 60d)
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – cotai-galaxy-macau.md: nothing new (resting 60d)
-  – guadalajara-mercado-libertad-san-juan-de-dios.md: nothing new (resting 60d)
-  – london-leadenhall-market.md: nothing new (resting 60d)
-  – london-portobello-road-market.md: nothing new (resting 60d)
-  – macau-peninsula-lin-fung-temple.md: nothing new (resting 60d)
-  – surabaya-alun-alun-surabaya.md: nothing new (resting 60d)
+  – marina-bay-singapore-skyline-view.md: nothing new (resting 60d)
+  – merida-mercado-merida.md: nothing new (resting 60d)
+  – sydney-chinatown-sydney.md: nothing new (resting 60d)
+  – aswan-dock-sabena.md: nothing new (resting 60d)
   🚫 chamonix-grotte-de-glace.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – hobart-elizabeth-street-pier.md: nothing new (resting 60d)
-  – izmir-temple-of-domitian.md: nothing new (resting 60d)
-  – jeju-sanbanggulsa-temple.md: nothing new (resting 60d)
-  – kaikoura-point-kean-viewpoint.md: nothing new (resting 60d)
-  – macau-peninsula-senado-square.md: nothing new (resting 60d)
-  – puno-mirador-el-condor.md: nothing new (resting 60d)
+  – franz-josef-minnehaha-walk.md: nothing new (resting 60d)
+  – manchester-st-peter-s-square.md: nothing new (resting 60d)
+  – paracas-la-catedral.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – tbilisi-mtatsminda-view-point.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1798, no-new-data 938, no-place 1773, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 21, remaining-askable 4 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1800, no-new-data 941, no-place 1835, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 12, remaining-askable 4 (APPLIED).
