@@ -140,27 +140,28 @@
     "bali-chai-of-the-tiger-indian-street-food",
     "chiayi-2026-chiayi-city-international-band-festival",
     "kalibo-ati-atihan-festival",
-    "macau-taeyeon-concert-f-l-y-in-macau"
+    "macau-taeyeon-concert-f-l-y-in-macau",
+    "ninh-binh-cuc-phuong-jungle-paths-marathon"
   ],
-  "lastSentDay": "2026-12-09",
+  "lastSentDay": "2026-12-10",
   "material": {
-    "day": "2026-12-09",
-    "slug": "macau-taeyeon-concert-f-l-y-in-macau",
-    "title": "TAEYEON Concert - F.L.Y. in Macau: Dates, Tickets & Venue (Macau)",
+    "day": "2026-12-10",
+    "slug": "ninh-binh-cuc-phuong-jungle-paths-marathon",
+    "title": "Cuc Phuong Jungle Paths Marathon: Dates, Tickets & Venue (Ninh Binh)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-09-macau-taeyeon-concert-f-l-y-in-macau-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-09-macau-taeyeon-concert-f-l-y-in-macau-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-10-ninh-binh-cuc-phuong-jungle-paths-marathon-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-10-ninh-binh-cuc-phuong-jungle-paths-marathon-2.jpg"
     ],
-    "igCaption": "TAEYEON brings F.L.Y. to Macau for two nights — January 30 & 31, 2027 — at Galaxy Arena inside Galaxy Macau. It's her first international stop after Seoul, with the whole Cotai Strip (and Taipa Village's almond cookies) wai\n\n#Macau #events #travel #wanderatlas\n📷 Photo: KIYOUNG KIM / Wikimedia Commons (CC BY 2.0) (edited)",
-    "thOption": "Fans usually check the Seoul shows on social media before F.L.Y. hits Macau, just to catch a hint of the setlist. Would you want spoilers, or go in blind for TAEYEON's first international stop?",
-    "link": "https://wanderatlasguides.com/posts/macau-taeyeon-concert-f-l-y-in-macau/"
+    "igCaption": "Two days, four distances, one ancient jungle. The Cuc Phuong Jungle Paths Marathon runs Dec 26–27, 2026 through Vietnam's oldest national park — roots, karst, and a 100km that starts in total darkness.\nKO: 이틀, 네 개의 거리, 하나의 고대 정글. 2026년 12월 26-27일, 베트남 최고(最古)의 국립공원을 가\n\n#NinhBinh #Vietnam #events #travel #wanderatlas\n📷 Photo: hds / Wikimedia Commons (CC BY 2.0) (edited)",
+    "thOption": "Would you tackle a 25K where packed earth turns to leaf litter, roots and sharp limestone with constant climbs? Runners say it feels nothing like a normal 25K.",
+    "link": "https://wanderatlasguides.com/posts/ninh-binh-cuc-phuong-jungle-paths-marathon/"
   },
   "social": {
-    "thDay": "2026-12-09",
-    "thId": "17924662263533534",
+    "thDay": "2026-12-10",
+    "thId": "18079810271737460",
     "igDay": "2026-12-09",
     "igId": "18128362231937668",
-    "thSlug": "macau-taeyeon-concert-f-l-y-in-macau",
+    "thSlug": "ninh-binh-cuc-phuong-jungle-paths-marathon",
     "igSlug": "macau-taeyeon-concert-f-l-y-in-macau",
     "history": [
       {
@@ -1183,7 +1184,17 @@
       {
         "day": "2026-12-03",
         "slug": "bangkok-chinatown-night-market",
-        "thId": "18164007181504520"
+        "thId": "18164007181504520",
+        "insights": {
+          "at": "2026-12-10",
+          "th": {
+            "views": 98,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-04",
@@ -1217,6 +1228,11 @@
         "slug": "macau-taeyeon-concert-f-l-y-in-macau",
         "thId": "17924662263533534",
         "igId": "18128362231937668"
+      },
+      {
+        "day": "2026-12-10",
+        "slug": "ninh-binh-cuc-phuong-jungle-paths-marathon",
+        "thId": "18079810271737460"
       }
     ]
   }
