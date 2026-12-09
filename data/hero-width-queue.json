@@ -4289,8 +4289,8 @@
   },
   "nagoya-asian-games-2026": {
    "width": 960,
-   "attempts": 14,
-   "nextTry": "2026-12-09",
+   "attempts": 15,
+   "nextTry": "2026-12-16",
    "flaggedAt": "2026-09-02",
    "lastResult": "no-wider"
   },
@@ -4366,15 +4366,15 @@
   },
   "hong-kong-fello": {
    "width": 1080,
-   "attempts": 11,
-   "nextTry": "2026-12-09",
+   "attempts": 12,
+   "nextTry": "2026-12-16",
    "flaggedAt": "2026-09-18",
    "lastResult": "no-wider"
   },
   "hiroshima-hiroshima-botanical-garden": {
    "width": 800,
-   "attempts": 11,
-   "nextTry": "2026-12-09",
+   "attempts": 12,
+   "nextTry": "2026-12-16",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4408,8 +4408,8 @@
   },
   "barcelona-chambacu": {
    "width": 1103,
-   "attempts": 9,
-   "nextTry": "2026-12-09",
+   "attempts": 10,
+   "nextTry": "2026-12-16",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4725,5 +4725,5 @@
    "flaggedAt": "2026-12-08"
   }
  },
- "updated": "2026-12-09T07:49:03.235Z"
+ "updated": "2026-12-09T19:37:11.081Z"
 }
