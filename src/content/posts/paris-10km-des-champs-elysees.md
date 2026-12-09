@@ -11,16 +11,6 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Avenue des Champs-Élysées
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/f/f3/2018-12-09_12-59-04_10km-hericourt.jpg
-  credit: 'Photo: Thomas Bresson / Wikimedia Commons (CC BY 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2018-12-09_12-59-04_10km-hericourt.jpg
-  focus:
-    x: 34
-    'y': 25
-    top: 20
-    bottom: 30
 gallery: []
 tags:
   - paris

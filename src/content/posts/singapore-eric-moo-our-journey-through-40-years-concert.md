@@ -31,14 +31,6 @@ faq:
     a: Many fans arrange a ride-hailing pickup or use the Resorts World taxi stand. Others walk the Sentosa Boardwalk back to HarbourFront MRT to avoid the monorail queue. Operating hours for the MRT and Sentosa Express are posted by their operators.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/1/18/Eric_Johnson_Concert_10-01-2025.jpg
-  credit: 'Photo: Red0ctober22 / Wikimedia Commons (CC0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Eric_Johnson_Concert_10-01-2025.jpg
-  focus:
-    x: 50
-    'y': 45
 ---
 
 ## One night, one ballroom, four decades

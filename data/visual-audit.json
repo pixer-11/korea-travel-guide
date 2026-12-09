@@ -17647,9 +17647,9 @@
  },
  "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg": {
   "slug": "istanbul-karate-1-premier-league-istanbul",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Karate competition match, valid for Karate 1 Premier League event",
-  "at": "2026-12-09T20:59:18.049Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"karate\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-09T22:40:44.064Z"
  },
  "istanbul-kenan-dogulu-symphonity\u0001https://upload.wikimedia.org/wikipedia/commons/8/84/Kenan_Do%C4%9Fulu_ve_On%27lar_A_Capella.jpg": {
   "slug": "istanbul-kenan-dogulu-symphonity",
@@ -30997,9 +30997,9 @@
  },
  "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/f/f3/2018-12-09_12-59-04_10km-hericourt.jpg": {
   "slug": "paris-10km-des-champs-elysees",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Generic race photo matches event type",
-  "at": "2026-12-09T20:56:06.084Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"10km\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-09T22:40:44.239Z"
  },
  "paris-200-years-of-the-palais-brongniart\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_03.jpg/3840px-2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_03.jpg": {
   "slug": "paris-200-years-of-the-palais-brongniart",
@@ -38102,9 +38102,9 @@
  },
  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Eric_Johnson_Concert_10-01-2025.jpg": {
   "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Live band performance on stage, concert setting",
-  "at": "2026-12-09T21:27:33.962Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"eric\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-09T22:40:44.407Z"
  },
  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Feuertal_2013_Eric_Fish_003.JPG": {
   "slug": "singapore-eric-moo-our-journey-through-40-years-concert",

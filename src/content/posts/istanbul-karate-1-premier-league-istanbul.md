@@ -10,16 +10,6 @@ eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg
-  credit: 'Photo: Miguel Angel Omaña Rojas / Wikimedia Commons (CC0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Karate_International_tournament.jpg
-  focus:
-    x: 78
-    'y': 24
-    top: 20
-    bottom: 28
 gallery: []
 tags:
   - istanbul
