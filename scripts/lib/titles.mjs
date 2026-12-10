@@ -62,7 +62,19 @@ export const CONNECTOR_HEAD = String.raw`(?<![\p{L}\p{N}])(?!(?<=(?:${DESIGNATIO
 export function latinTitleName(name) {
   const raw = String(name ?? '').trim();
   const out = raw.replace(/\s*[(（][^()（）]*[^\P{L}\p{Script=Latin}\p{Script=Common}][^()（）]*[)）]/gu, ' ').replace(/\s+/g, ' ').replace(/ ([,:;.!?])/g, '$1').trim();
-  return out || raw;
+  return slashListToWords(out || raw);
+}
+
+// A name that lists its parts with slashes — "SCPC Chilly Chase 5K/10K/Half
+// Marathon" — reads in a title as a pile of search terms, and the publish gate
+// flags two or more "/" as QUERY-LIKE (2026-12-10, the only such title live).
+// Three or more parts joined by bare slashes become "5K, 10K & Half Marathon";
+// a single slash ("AC/DC", "24/7") is part of a name and stays.
+export function slashListToWords(name) {
+  return String(name ?? '').replace(/([\p{L}\p{N}][\p{L}\p{N}.'’-]*(?:\/[\p{L}\p{N}][\p{L}\p{N}.'’-]*){2,})/gu, (run) => {
+    const parts = run.split('/');
+    return `${parts.slice(0, -1).join(', ')} & ${parts[parts.length - 1]}`;
+  });
 }
 
 export function makeTitle(name, target, place) {

@@ -1,5 +1,5 @@
 ---
-title: 'SCPC Chilly Chase 5K/10K/Half Marathon: Dates, Tickets & Venue (Vancouver)'
+title: 'SCPC Chilly Chase 5K, 10K & Half Marathon: Dates, Tickets & Venue (Vancouver)'
 description: The SCPC Chilly Chase 5K/10K/Half Marathon in Vancouver has its race day on Sunday, January 24, 2027, on Vancouver's Seawall.
 country: Canada
 region: Vancouver
