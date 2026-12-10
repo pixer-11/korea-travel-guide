@@ -16,6 +16,14 @@ eventPerformer:
   name: This Is Michael
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG/3840px-Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG'
+  credit: 'Photo: FritzDaCat / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_Skyline_fron_Corniche_Rd.JPG'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - abu dhabi

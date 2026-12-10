@@ -5145,7 +5145,7 @@
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
   "reason": "patrol replace: Interior of The Dome, Belfast's iconic geodesic structure",
-  "at": "2026-12-04T19:36:10.998Z"
+  "at": "2026-12-10T19:36:58.162Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": {
   "slug": "belfast-the-dome",
@@ -8376,7 +8376,7 @@
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
   "reason": "patrol replace: Chamonix cable car station with 70 ans banner visible",
-  "at": "2026-12-06T19:36:37.480Z"
+  "at": "2026-12-10T19:37:17.773Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -11281,6 +11281,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Neon sign for Iris Suteki restaurant interior",
   "at": "2026-09-10T21:50:29.216Z"
+ },
+ "dubai-suteki\u0001https://fastly.4sqi.net/img/general/original/516067332_AghEPh9eMR1hDo-kvU2cCqnh20ACLUe1I3xVJQOm3Uo.jpg": {
+  "slug": "dubai-suteki",
+  "verdict": "MATCH",
+  "reason": "width upgrade: Interior showing restaurant's bottle displays and dining space",
+  "at": "2026-12-10T19:39:42.837Z"
  },
  "dubai-trevor-noah-live-in-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/4/4f/Trevor_Noah_at_Malapo_Crossing.jpg": {
   "slug": "dubai-trevor-noah-live-in-dubai",
@@ -17662,6 +17668,30 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
   "at": "2026-10-19T11:33:02.702Z"
+ },
+ "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/1/12/21st_Century_Karate_Training.png": {
+  "slug": "istanbul-karate-1-premier-league-istanbul",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Text overlay quote image, not event photo",
+  "at": "2026-12-10T19:37:32.875Z"
+ },
+ "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/9/9d/Karate_Fighting_Championship.jpg": {
+  "slug": "istanbul-karate-1-premier-league-istanbul",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Karate competition match in indoor arena",
+  "at": "2026-12-10T19:37:43.434Z"
+ },
+ "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/a/ac/Baby_Madison_-_Karate.png": {
+  "slug": "istanbul-karate-1-premier-league-istanbul",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Cartoon illustration, not a real photo",
+  "at": "2026-12-10T19:37:40.685Z"
+ },
+ "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Seido_Kaikan_Karate_Daito_Suminodo.jpg/3840px-Seido_Kaikan_Karate_Daito_Suminodo.jpg": {
+  "slug": "istanbul-karate-1-premier-league-istanbul",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Karate dojo storefront, not Istanbul event or competition",
+  "at": "2026-12-10T19:37:34.163Z"
  },
  "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg": {
   "slug": "istanbul-karate-1-premier-league-istanbul",
@@ -26543,6 +26573,12 @@
   "reason": "Rooftop spires of Milan Cathedral, iconic view",
   "at": "2026-07-25T02:46:38.979Z"
  },
+ "milan-enhypen-world-tour-blood-saga-milan\u0001https://upload.wikimedia.org/wikipedia/commons/1/19/Enhypen_in_2026_at_GDA.png": {
+  "slug": "milan-enhypen-world-tour-blood-saga-milan",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Performer group photo, valid for ENHYPEN tour event",
+  "at": "2026-12-10T19:41:10.199Z"
+ },
  "milan-enhypen-world-tour-blood-saga-milan\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Enhypen_-_Border_DAY_ONE_%28Cover%29.jpg": {
   "slug": "milan-enhypen-world-tour-blood-saga-milan",
   "verdict": "MISMATCH",
@@ -31024,6 +31060,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: BIGBANG performance on stage, concert setting",
   "at": "2026-12-06T21:26:57.727Z"
+ },
+ "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/4/4e/2018-12-09_12-49-43_10km-hericourt.jpg": {
+  "slug": "paris-10km-des-champs-elysees",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Running event in rainy Paris street setting",
+  "at": "2026-12-10T19:38:08.942Z"
  },
  "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/f/f3/2018-12-09_12-59-04_10km-hericourt.jpg": {
   "slug": "paris-10km-des-champs-elysees",
@@ -38136,6 +38178,12 @@
   "reason": "hand-reviewed: filename shares only \"eric\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-09T22:40:44.407Z"
  },
+ "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/2/24/Eric_Clapton_01May2015.jpg": {
+  "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different performer, not Eric Moo",
+  "at": "2026-12-10T19:38:31.812Z"
+ },
  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Feuertal_2013_Eric_Fish_003.JPG": {
   "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
   "verdict": "MISMATCH",
@@ -38147,6 +38195,18 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Group photo of fans, not performer or venue",
   "at": "2026-12-09T21:27:26.822Z"
+ },
+ "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Eric_Rigler_live_in_Concert_2012.jpg/3840px-Eric_Rigler_live_in_Concert_2012.jpg": {
+  "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Flute player, unrelated to Eric Moo concert",
+  "at": "2026-12-10T19:38:33.048Z"
+ },
+ "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg/1920px-Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg": {
+  "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Performer on stage at concert venue",
+  "at": "2026-12-10T19:38:39.147Z"
  },
  "singapore-formula-1-singapore-grand-prix-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg/3840px-Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg": {
   "slug": "singapore-formula-1-singapore-grand-prix-2026",
@@ -43164,6 +43224,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Old portrait photo unrelated to LUCY World Tour event",
   "at": "2026-12-09T21:28:22.662Z"
+ },
+ "toronto-lucy-world-tour-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/LUCY_Shin_Yechan.jpg": {
+  "slug": "toronto-lucy-world-tour-toronto",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Performer playing violin, plausible LUCY tour hero photo",
+  "at": "2026-12-10T19:42:05.698Z"
  },
  "toronto-lucy-world-tour-toronto\u0001https://upload.wikimedia.org/wikipedia/commons/f/fc/Lucy_Arbell_photographed_by_Paul_Nadar.jpg": {
   "slug": "toronto-lucy-world-tour-toronto",

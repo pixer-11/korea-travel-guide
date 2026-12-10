@@ -11,7 +11,6 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Avenue des Champs-Élysées
 eventFactsAsked: true
-gallery: []
 tags:
   - paris
   - event
@@ -29,6 +28,16 @@ faq:
     a: The Petit Palais, the Grand Palais, Place de la Concorde and Pont Alexandre III are all within a few minutes' walk. The Tuileries Garden leads on toward the Louvre.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/2018-12-09_12-49-43_10km-hericourt.jpg
+  credit: 'Photo: Thomas Bresson / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:2018-12-09_12-49-43_10km-hericourt.jpg
+  focus:
+    x: 32
+    'y': 25
+    top: 20
+    bottom: 29
 ---
 
 ## A winter Sunday on the widest avenue in Paris

@@ -4219,7 +4219,12 @@
   "cairo-the-jungle-cafe\u0001https://fastly.4sqi.net/img/general/original/15832924_mLBe8iTpXlEQ94DWmHmkmTeBa801kKQG-OWG0bilkDM.jpg": 1900,
   "gudauri-gudauri-view-point\u0001https://fastly.4sqi.net/img/general/original/1377755274_VGRcdbIUaYINL7zmC3ka9IAOmkrbXwslYZC3xdrOLVo.jpg": 1440,
   "new-taipei-xiangshan-firework-lookout\u0001https://fastly.4sqi.net/img/general/original/490945_BHFr55kH52m0UzP_-6S5c08YMtHiz1lGSaqSr1NoYYE.jpg": 1440,
-  "nha-trang-eo-luong-son\u0001https://fastly.4sqi.net/img/general/original/97775304_jNEW-2rgPEeah_pLlbfjhVv9DLGBc0pTL8OodvvQv3I.jpg": 1920
+  "nha-trang-eo-luong-son\u0001https://fastly.4sqi.net/img/general/original/97775304_jNEW-2rgPEeah_pLlbfjhVv9DLGBc0pTL8OodvvQv3I.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920,
+  "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/9/9d/Karate_Fighting_Championship.jpg": 2000,
+  "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/4/4e/2018-12-09_12-49-43_10km-hericourt.jpg": 3000,
+  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg/1920px-Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4383,13 +4388,6 @@
    "flaggedAt": "2026-09-03",
    "lastResult": "no-wider"
   },
-  "dubai-suteki": {
-   "width": 903,
-   "attempts": 13,
-   "nextTry": "2026-12-10",
-   "flaggedAt": "2026-09-10",
-   "lastResult": "no-wider"
-  },
   "istanbul-akbank-jazz-festival": {
    "width": 1004,
    "attempts": 1,
@@ -4441,8 +4439,8 @@
   },
   "hiroshima-nagataya": {
    "width": 1024,
-   "attempts": 11,
-   "nextTry": "2026-12-10",
+   "attempts": 12,
+   "nextTry": "2026-12-17",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4476,8 +4474,8 @@
   },
   "kyoto-kurama-fire-festival": {
    "width": 1024,
-   "attempts": 9,
-   "nextTry": "2026-12-10",
+   "attempts": 10,
+   "nextTry": "2026-12-17",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4489,8 +4487,8 @@
   },
   "beijing-beijing-marathon": {
    "width": 1024,
-   "attempts": 8,
-   "nextTry": "2026-12-10",
+   "attempts": 9,
+   "nextTry": "2026-12-17",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4780,5 +4778,5 @@
    "flaggedAt": "2026-12-08"
   }
  },
- "updated": "2026-12-10T07:52:05.942Z"
+ "updated": "2026-12-10T19:40:15.863Z"
 }

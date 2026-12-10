@@ -15,13 +15,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Milan_skyline_skyscrapers_of_Porta_Nuova_business_district.jpg/3840px-Milan_skyline_skyscrapers_of_Porta_Nuova_business_district.jpg'
-  credit: 'Photo: Francesco Ungaro / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/1/19/Enhypen_in_2026_at_GDA.png
+  credit: 'Photo: https://www.youtube.com/@_TV10 / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Milan_skyline_skyscrapers_of_Porta_Nuova_business_district.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Enhypen_in_2026_at_GDA.png
   focus:
-    x: 50
-    y: 45
+    x: 60
+    'y': 12
+    top: 2
+    bottom: 22
 gallery: []
 tags:
   - milan

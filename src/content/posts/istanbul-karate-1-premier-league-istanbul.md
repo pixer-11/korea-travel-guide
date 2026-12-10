@@ -10,7 +10,6 @@ eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventFactsAsked: true
-gallery: []
 tags:
   - istanbul
   - event
@@ -28,6 +27,16 @@ faq:
     a: Cold, often rainy and occasionally snowy. A warm waterproof layer is useful for getting between the venue, ferries and the sights.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9d/Karate_Fighting_Championship.jpg
+  credit: 'Photo: Myeyes.picture / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Karate_Fighting_Championship.jpg
+  focus:
+    x: 31
+    'y': 28
+    top: 22
+    bottom: 33
 ---
 
 ## Three days on the mats
