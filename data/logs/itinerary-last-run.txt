@@ -1,3 +1,4 @@
+SKIP new city "Central" — weekly new-city cap (2/7d) reached
 SKIP new city "Cotai" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
@@ -55,11 +56,13 @@ Buenos Aires, Argentina — 14 qualifying post(s), variants: 3
 Busan, South Korea — 13 qualifying post(s), variants: 3
   = Busan 3d — unchanged, skipping
 
+Cairo, Egypt — 12 qualifying post(s), variants: 3
+  ⚠ Cairo 3d — validator found 1 prose-fixable issue(s); correcting once
+    · DURATION-CONTRADICTION: cairo-3-days.md — day 2 stop "cairo-the-national-museum-of-egyptian-civilization" why says "3 hours" (~180 min) but dwellMin is 60
+NEW_ITINERARY: Cairo 3d
+
 Canberra, Australia — 12 qualifying post(s), variants: 3
   = Canberra 3d — unchanged, skipping
-
-Central, Hong Kong — 12 qualifying post(s), variants: 3
-  · Central 3d — skipped: day 1 totals only 202 min (floor 240) and no further sight can be added to it
 
 Chicago, United States — 12 qualifying post(s), variants: 3
   = Chicago 3d — unchanged, skipping
@@ -115,7 +118,7 @@ Singapore, Singapore — 82 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
-Done. Nothing changed.
+Done.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0

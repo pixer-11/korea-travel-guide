@@ -43454,5 +43454,89 @@
   "registerBreak": false,
   "worst": "周末通常晚上9点到10点最清静，非常适合看萤火虫。周末早上8点到9点、上午10点到晚上9点以及晚上10点到11点一般是人流高峰",
   "at": "2026-12-09T07:43:58.173Z"
+ },
+ "es/cairo-the-jungle-cafe": {
+  "hash": "7fab35d85012",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Si pensaba desayunar aquí un viernes, encontrará la puerta cerrada.",
+  "at": "2026-12-10T07:42:33.132Z"
+ },
+ "es/chamonix-grand-balcon-nord-chamonix": {
+  "hash": "50206b2c56db",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Los fines de semana, procure no salir entre las 7am y las 8am, la franja en la que...",
+  "at": "2026-12-10T07:45:20.526Z"
+ },
+ "es/gudauri-gudauri-view-point": {
+  "hash": "42311962e03d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "las franjas más calmadas suelen ser de 7am a 8am y de 9pm a 11pm",
+  "at": "2026-12-10T07:42:47.494Z"
+ },
+ "ja/cairo-the-jungle-cafe": {
+  "hash": "14d4d6448e91",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "たいていの旅行者が目的地へ向かう途中で通り過ぎるだけのこの通りで、席に着いてコーヒーを味わい、街の喧騒からひと息つけます。",
+  "at": "2026-12-10T07:42:54.688Z"
+ },
+ "ja/chamonix-grand-balcon-nord-chamonix": {
+  "hash": "9f39bd360d5f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "予測では週末の午前7時–8時が最も混み合うため、この時間帯の出発はなるべく避けてください。",
+  "at": "2026-12-10T07:42:55.630Z"
+ },
+ "ja/gudauri-gudauri-view-point": {
+  "hash": "5d5448411129",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "今の時代に祝うには気まずい題材で、実際にそう口にするジョージアの人も少なくありません。",
+  "at": "2026-12-10T07:42:56.565Z"
+ },
+ "ko/cairo-the-jungle-cafe": {
+  "hash": "77a6d2101d37",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-10T07:43:08.212Z"
+ },
+ "ko/chamonix-grand-balcon-nord-chamonix": {
+  "hash": "0994cdc4c616",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "북향 구간에는 6월 하순까지 눈이 남아 있는 경우가 많아서, 확실한 시기는 7월부터 9월까지입니다.",
+  "at": "2026-12-10T07:43:09.525Z"
+ },
+ "ko/gudauri-gudauri-view-point": {
+  "hash": "8a9dd25fecc8",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-10T07:43:10.088Z"
+ },
+ "zh/cairo-the-jungle-cafe": {
+  "hash": "34ba56b4d656",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-10T07:43:10.677Z"
+ },
+ "zh/chamonix-grand-balcon-nord-chamonix": {
+  "hash": "bdf2009a1642",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "根据客流预测，这是步道上最拥挤的时段。",
+  "at": "2026-12-10T07:43:11.488Z"
+ },
+ "zh/gudauri-gudauri-view-point": {
+  "hash": "caf0e0111bd9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "让人对眼前景色的尺度一下子有了概念",
+  "at": "2026-12-10T07:43:16.245Z"
  }
 }

@@ -7632,6 +7632,12 @@
   "reason": "publish gate: Representative view of Saladin Citadel with mosque minarets",
   "at": "2026-11-10T07:46:31.059Z"
  },
+ "cairo-the-jungle-cafe\u0001https://fastly.4sqi.net/img/general/original/15832924_mLBe8iTpXlEQ94DWmHmkmTeBa801kKQG-OWG0bilkDM.jpg": {
+  "slug": "cairo-the-jungle-cafe",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows café exterior, signage, and themed entrance clearly",
+  "at": "2026-12-10T07:40:54.811Z"
+ },
  "cairo-the-national-museum-of-egyptian-civilization\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Ancient_Egyptian_cosmetics%3B_National_Museum_of_Egyptian_Civilization%2C_Cairo_%2852087350129%29.jpg/3840px-Ancient_Egyptian_cosmetics%3B_National_Museum_of_Egyptian_Civilization%2C_Cairo_%2852087350129%29.jpg": {
   "slug": "cairo-the-national-museum-of-egyptian-civilization",
   "verdict": "MATCH",
@@ -8287,6 +8293,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Mountain panorama consistent with Grands Montets viewpoint scenery",
   "at": "2026-12-04T07:44:23.277Z"
+ },
+ "chamonix-grand-balcon-nord-chamonix\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Grand_Balcon_Nord_7.jpg/3840px-Grand_Balcon_Nord_7.jpg": {
+  "slug": "chamonix-grand-balcon-nord-chamonix",
+  "verdict": "MATCH",
+  "reason": "publish gate: Mountain trail view matching Grand Balcon Nord hiking path",
+  "at": "2026-12-10T07:40:54.684Z"
  },
  "chamonix-grotte-de-glace\u0001https://fastly.4sqi.net/img/general/original/36857714_j5cf7TBpPuKjQnTe9zVMofmcdvm-v_HfFXJ93MWJdlM.jpg": {
   "slug": "chamonix-grotte-de-glace",
@@ -13711,6 +13723,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Snowy mountain landscape plausible for Gudauri ski resort",
   "at": "2026-10-19T15:41:57.872Z"
+ },
+ "gudauri-gudauri-view-point\u0001https://fastly.4sqi.net/img/general/original/1377755274_VGRcdbIUaYINL7zmC3ka9IAOmkrbXwslYZC3xdrOLVo.jpg": {
+  "slug": "gudauri-gudauri-view-point",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows viewpoint structure and surrounding mountain landscape in Gudauri",
+  "at": "2026-12-10T07:40:54.770Z"
  },
  "gudauri-jvari-pass\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/Jvari_pass_%28G.N._2011%29.jpg": {
   "slug": "gudauri-jvari-pass",
@@ -29005,6 +29023,12 @@
   "reason": "publish gate: Garden with flowers and pavilion plausible for park scene",
   "at": "2026-08-23T07:58:01.550Z"
  },
+ "new-taipei-xiangshan-firework-lookout\u0001https://fastly.4sqi.net/img/general/original/490945_BHFr55kH52m0UzP_-6S5c08YMtHiz1lGSaqSr1NoYYE.jpg": {
+  "slug": "new-taipei-xiangshan-firework-lookout",
+  "verdict": "MATCH",
+  "reason": "publish gate: View of Taipei skyline from Xiangshan lookout at dusk",
+  "at": "2026-12-10T07:40:54.613Z"
+ },
  "new-taipei-yangmingshan-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Mount_Qixing_under_clear_sky_on_13th_February_2016.jpg/1920px-Mount_Qixing_under_clear_sky_on_13th_February_2016.jpg": {
   "slug": "new-taipei-yangmingshan-national-park",
   "verdict": "MATCH",
@@ -29421,6 +29445,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Exterior of Prudential Center, the venue itself",
   "at": "2026-11-12T04:23:19.631Z"
+ },
+ "nha-trang-eo-luong-son\u0001https://fastly.4sqi.net/img/general/original/97775304_jNEW-2rgPEeah_pLlbfjhVv9DLGBc0pTL8OodvvQv3I.jpg": {
+  "slug": "nha-trang-eo-luong-son",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic overlook view, consistent with Đèo Lương Sơn viewpoint",
+  "at": "2026-12-10T07:40:54.727Z"
  },
  "nha-trang-la-nha\u0001https://fastly.4sqi.net/img/general/original/43566592_vTU2BV172-5VNX5uictWgYyC4mBdCNBfYHbCuecRqCo.jpg": {
   "slug": "nha-trang-la-nha",
