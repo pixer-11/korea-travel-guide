@@ -3,7 +3,7 @@ title: 'Kenting National Park: Travel Guide (4.5★)'
 description: >-
   Kenting National Park sprawls across the southern tip of Taiwan, mixing
   coral-reef coastline, tropical forest, and grassy highlands — plan on a full
-  day with your own scooter or car to link the highlights. 4.5★ (21,952 reviews)
+  day with your own scooter or car to link the highlights. 4.5★ (22,074 reviews)
   — what visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
@@ -27,7 +27,7 @@ place:
   name: Kenting National Park
   address: 'Pingtung County, Taiwan'
   rating: 4.5
-  userRatingsTotal: 21952
+  userRatingsTotal: 22074
   googleMapsUrl: >-
     https://maps.google.com/?cid=17804875196966761855&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       swimming or water sports.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

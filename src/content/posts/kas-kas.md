@@ -1,54 +1,78 @@
 ---
-title: "Kaş: Kas Travel Guide (4.8★)"
-description: "Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky peninsula facing the Greek island of Meis (Kastellorizo). 4.8★ (207 reviews) — what visitors say, hours, and tips."
-country: "Turkey"
-region: "Kas"
-category: "attraction"
-pubDate: "2026-08-21T08:05:49.013Z"
+title: 'Kaş: Kas Travel Guide (4.8★)'
+description: >-
+  Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky
+  peninsula facing the Greek island of Meis (Kastellorizo). 4.8★ (211 reviews) —
+  what visitors say, hours, and tips.
+country: Turkey
+region: Kas
+category: attraction
+pubDate: '2026-08-21T08:05:49.013Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/1920px-View_Kas.jpg"
-  credit: "Photo: Luc Coekaerts / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:View_Kas.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/1920px-View_Kas.jpg
+  credit: 'Photo: Luc Coekaerts / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:View_Kas.jpg'
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery: []
 place:
-  id: "ChIJYz08T1fawRQRRN_d1RVyXSQ"
-  name: "Kaş"
-  address: "Andifli, Atatürk Blv. No:17, 07580 Kaş/Antalya, Türkiye"
+  id: ChIJYz08T1fawRQRRN_d1RVyXSQ
+  name: Kaş
+  address: 'Andifli, Atatürk Blv. No:17, 07580 Kaş/Antalya, Türkiye'
   rating: 4.8
-  userRatingsTotal: 207
-  googleMapsUrl: "https://maps.google.com/?cid=2620375996307464004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 211
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2620375996307464004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 36.200013
   lng: 29.639339000000003
   openingHours:
-    - "Monday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM"
-    - "Tuesday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM"
-    - "Wednesday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM"
-    - "Thursday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM"
-    - "Friday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+    - 'Monday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
+    - 'Thursday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
+    - 'Friday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
+    - 'Saturday: Closed'
+    - 'Sunday: Closed'
 tags:
-  - "kas"
-  - "park"
-quickAnswer: "Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky peninsula facing the Greek island of Meis (Kastellorizo). Come for quiet cobbled lanes, a Hellenistic rock-cut tomb above the town, and swimming off smooth limestone platforms rather than sand. Visit on weekday mornings when the harbor is calmest and the municipal office listed here (9am–12:30pm, 1–5pm, closed weekends) is actually open."
+  - kas
+  - park
+quickAnswer: >-
+  Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky
+  peninsula facing the Greek island of Meis (Kastellorizo). Come for quiet
+  cobbled lanes, a Hellenistic rock-cut tomb above the town, and swimming off
+  smooth limestone platforms rather than sand. Visit on weekday mornings when
+  the harbor is calmest and the municipal office listed here (9am–12:30pm,
+  1–5pm, closed weekends) is actually open.
 faq:
-  - q: "How do you get to Kaş from Antalya?"
-    a: "By car or intercity bus/dolmuş along the coastal highway, roughly 1.5 hours. There's no train or airport in Kaş itself — fly into Antalya first."
-  - q: "What are the opening hours for the municipal office on Atatürk Bulvarı?"
-    a: "Weekdays 9:00 AM–12:30 PM and 1:00–5:00 PM. It's closed Saturday and Sunday, so plan any official visit for a weekday."
-  - q: "Is Kaş good for beaches?"
-    a: "There's no sandy beach in town — swimming is off smooth limestone platforms at spots like Küçük Çakıl and Büyükçakıl, a short walk from the harbor."
-  - q: "When is Kaş least crowded?"
-    a: "Weekday mornings, and shoulder-season months like May, June, and September, avoid both the midsummer heat and the peak day-tripper crowds."
-  - q: "How long should I spend in Kaş?"
-    a: "At least two nights. It's a slow, walkable town, and a single-night stopover doesn't give you time for a Kekova boat trip or the quieter evening pace."
+  - q: How do you get to Kaş from Antalya?
+    a: >-
+      By car or intercity bus/dolmuş along the coastal highway, roughly 1.5
+      hours. There's no train or airport in Kaş itself — fly into Antalya first.
+  - q: What are the opening hours for the municipal office on Atatürk Bulvarı?
+    a: >-
+      Weekdays 9:00 AM–12:30 PM and 1:00–5:00 PM. It's closed Saturday and
+      Sunday, so plan any official visit for a weekday.
+  - q: Is Kaş good for beaches?
+    a: >-
+      There's no sandy beach in town — swimming is off smooth limestone
+      platforms at spots like Küçük Çakıl and Büyükçakıl, a short walk from the
+      harbor.
+  - q: When is Kaş least crowded?
+    a: >-
+      Weekday mornings, and shoulder-season months like May, June, and
+      September, avoid both the midsummer heat and the peak day-tripper crowds.
+  - q: How long should I spend in Kaş?
+    a: >-
+      At least two nights. It's a slow, walkable town, and a single-night
+      stopover doesn't give you time for a Kekova boat trip or the quieter
+      evening pace.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-10'
 ---
 ## Why go
 

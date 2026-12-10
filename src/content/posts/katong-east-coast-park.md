@@ -3,7 +3,7 @@ title: 'East Coast Park: Katong Travel Guide (4.6★)'
 description: >-
   East Coast Park is a long, open-24-hours strip of reclaimed beachfront on
   Singapore's southeast coast, best reached via Katong/Marine Parade and best
-  enjoyed by bike, on skates, or over a plate of chilli crab. 4.6★ (32,156
+  enjoyed by bike, on skates, or over a plate of chilli crab. 4.6★ (32,358
   reviews) — what visitors say, hours, and tips.
 country: Singapore
 region: Katong
@@ -22,7 +22,7 @@ place:
   name: East Coast Park
   address: Singapore
   rating: 4.6
-  userRatingsTotal: 32156
+  userRatingsTotal: 32358
   googleMapsUrl: >-
     https://maps.google.com/?cid=12681473382849091322&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       views.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

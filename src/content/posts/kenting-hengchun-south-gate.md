@@ -3,7 +3,7 @@ title: 'Hengchun South Gate: Kenting Travel Guide (4.3★)'
 description: >-
   Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in
   Hengchun, sitting inside a busy traffic roundabout on the road into Kenting.
-  4.3★ (2,533 reviews) — what visitors say, hours, and tips.
+  4.3★ (2,590 reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction
@@ -31,7 +31,7 @@ place:
   name: Hengchun South Gate
   address: 'Hengchun Township, Pingtung County, Taiwan 946'
   rating: 4.3
-  userRatingsTotal: 2533
+  userRatingsTotal: 2590
   googleMapsUrl: >-
     https://maps.google.com/?cid=13999640618005265215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       Hengchun town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why it's worth the stop

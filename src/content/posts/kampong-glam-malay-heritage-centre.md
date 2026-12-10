@@ -2,7 +2,7 @@
 title: 'Malay Heritage Centre: Kampong Glam Travel Guide (4.3★)'
 description: >-
   The Malay Heritage Centre in Kampong Glam sits at 85 Sultan Gate, inside the
-  restored Istana Kampong Gelam right behind Sultan Mosque. 4.3★ (1,777 reviews)
+  restored Istana Kampong Gelam right behind Sultan Mosque. 4.3★ (1,807 reviews)
   — what visitors say, hours, and tips.
 country: Singapore
 region: Kampong Glam
@@ -23,7 +23,7 @@ place:
   name: Malay Heritage Centre
   address: '85 Sultan Gate, Singapore 198501'
   rating: 4.3
-  userRatingsTotal: 1777
+  userRatingsTotal: 1807
   googleMapsUrl: >-
     https://maps.google.com/?cid=1446868462579818486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +70,7 @@ faq:
       five-minute walk, making an easy half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 You spot the building before you find the entrance, a pale yellow palace with a low, tiled roof, tucked behind a screen of trees just off Sultan Gate. This is Istana Kampong Gelam, once home to Singapore's Malay royalty, and now the Malay Heritage Centre.

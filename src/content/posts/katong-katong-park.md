@@ -1,9 +1,9 @@
 ---
-title: 'Katong Park: Travel Guide (4.2★)'
+title: 'Katong Park: Travel Guide (4.1★)'
 description: >-
   Katong Park is a small, leafy neighborhood park on Fort Road in Katong, open
   24 hours, built around the last visible remnant of old Fort Tomahawk and a
-  quiet stretch of park connector. 4.2★ (292 reviews) — what visitors say,
+  quiet stretch of park connector. 4.1★ (291 reviews) — what visitors say,
   hours, and tips.
 country: Singapore
 region: Katong
@@ -20,8 +20,8 @@ place:
   id: ChIJOVwso1wY2jERh5Hlxm0HNMQ
   name: Katong Park
   address: '59 Fort Rd, Singapore 439105'
-  rating: 4.2
-  userRatingsTotal: 292
+  rating: 4.1
+  userRatingsTotal: 291
   googleMapsUrl: >-
     https://maps.google.com/?cid=14137933298292593031&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       away, along with East Coast Park if you're cycling the park connector.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why go
 

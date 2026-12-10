@@ -29,7 +29,7 @@ place:
     800, Taiwan, Kaohsiung City, Sinsing District, Mingzhuang Village, Zhongshan
     1st Rd, 115號B1
   rating: 4.4
-  userRatingsTotal: 4623
+  userRatingsTotal: 4811
   googleMapsUrl: >-
     https://maps.google.com/?cid=5053331800542941857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       food stalls around the station exits.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why go
 

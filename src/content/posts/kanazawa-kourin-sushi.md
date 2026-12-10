@@ -22,7 +22,7 @@ place:
   name: Kourin Sushi
   address: '79 Bakuromachi, Kanazawa, Ishikawa 920-0903, Japan'
   rating: 4.7
-  userRatingsTotal: 1492
+  userRatingsTotal: 1545
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=9224456968411507390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -79,7 +79,7 @@ faq:
       before an afternoon of sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why Kourin Sushi
 

@@ -3,7 +3,7 @@ title: 'Kaş Old town: Kas Travel Guide (4.8★)'
 description: >-
   Kaş Old Town is the tangle of whitewashed, bougainvillea-draped lanes around
   İbrahim Serin Caddesi in central Kaş, open around the clock with no ticket
-  needed. 4.8★ (236 reviews) — what visitors say, hours, and tips.
+  needed. 4.8★ (270 reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Kas
 category: attraction
@@ -20,7 +20,7 @@ place:
   name: Kaş Old town
   address: 'Andifli, İbrahim Serin Cd. No:10, 07580 Kaş/Antalya, Türkiye'
   rating: 4.8
-  userRatingsTotal: 236
+  userRatingsTotal: 270
   googleMapsUrl: >-
     https://maps.google.com/?cid=15610951358735144546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why Kaş Old Town is worth your time

@@ -3,7 +3,7 @@ title: 'Higashi Chaya District: Kanazawa Travel Guide (4.2★)'
 description: >-
   Higashi Chaya District in Kanazawa is a preserved geisha teahouse quarter east
   of the Asano River, easily reached by bus or taxi from Kanazawa Station. 4.2★
-  (23,609 reviews) — what visitors say, hours, and tips.
+  (24,548 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: attraction
@@ -35,7 +35,7 @@ place:
   name: Higashi Chaya District
   address: '1 Chome-13 Higashiyama, Kanazawa, Ishikawa 920-0831, Japan'
   rating: 4.2
-  userRatingsTotal: 23609
+  userRatingsTotal: 24548
   googleMapsUrl: >-
     https://maps.google.com/?cid=13514310865568533876&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,9 +101,10 @@ faq:
       to go inside.
   - q: When is the quietest time to visit?
     a: >-
-      Foot traffic is calmest from 7am to 8am and again late in the evening, 8pm to 11pm on weekdays and 9pm to 11pm on weekends.
-      For the emptiest streets, aim for right around 7am; avoid 10am–6pm on
-      weekends, which is the busiest window.
+      Foot traffic is calmest from 7am to 8am and again late in the evening, 8pm
+      to 11pm on weekdays and 9pm to 11pm on weekends. For the emptiest streets,
+      aim for right around 7am; avoid 10am–6pm on weekends, which is the busiest
+      window.
   - q: How long should I spend here?
     a: >-
       Two to three hours covers the main street, a teahouse museum or two, and a
@@ -116,7 +117,7 @@ faq:
       expecting a walk-in show.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 You turn off a fairly ordinary street and the pavement changes first, smooth wood-toned tiles replacing concrete, and suddenly the buildings lean in close, dark timber lattices called kimusuko screening every window.
 

@@ -3,7 +3,7 @@ title: 'Patara Ancient City: Kas Travel Guide (4.6★)'
 description: >-
   Patara Ancient City sits between Kalkan and Kas on Turkey's Lycian coast,
   combining a sprawling Roman-era ruin field with one of the country's longest
-  sandy beaches. 4.6★ (7,631 reviews) — what visitors say, hours, and tips.
+  sandy beaches. 4.6★ (7,873 reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Kas
 category: attraction
@@ -30,7 +30,7 @@ place:
   name: Patara Ancient City
   address: 'Kalkan, 07960 Kaş/Antalya, Türkiye'
   rating: 4.6
-  userRatingsTotal: 7631
+  userRatingsTotal: 7873
   googleMapsUrl: >-
     https://maps.google.com/?cid=1533914281606679521&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       is a good idea.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why Patara is worth the detour
 

@@ -3,7 +3,7 @@ title: 'Green Cathedral: Kampot Travel Guide (4.2★)'
 description: >-
   The Green Cathedral in Kampot, Cambodia is a bamboo-and-jungle canopy walkway
   a short drive from Kampot town, best visited in the cooler early morning or
-  late afternoon light before the heat sets in. 4.2★ (135 reviews) — what
+  late afternoon light before the heat sets in. 4.2★ (142 reviews) — what
   visitors say, hours, and tips.
 country: Cambodia
 region: Kampot
@@ -15,7 +15,7 @@ place:
   name: Green Cathedral
   address: 'M52J+HW, Kampot, Cambodia'
   rating: 4.2
-  userRatingsTotal: 135
+  userRatingsTotal: 142
   googleMapsUrl: >-
     https://maps.google.com/?cid=14525395783881530206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,7 +57,7 @@ faq:
       doing the same loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 photoless: true
 ---
 

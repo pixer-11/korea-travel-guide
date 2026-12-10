@@ -27,7 +27,7 @@ place:
   name: Sultan Mosque
   address: '3 Muscat St, Singapore 198833'
   rating: 4.7
-  userRatingsTotal: 14086
+  userRatingsTotal: 14318
   googleMapsUrl: >-
     https://maps.google.com/?cid=18204021739493151507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       five daily prayer times.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

@@ -24,7 +24,7 @@ place:
   name: Kampong Glam Cafe
   address: '17 Bussorah St, Singapore 199438'
   rating: 4.2
-  userRatingsTotal: 3124
+  userRatingsTotal: 3164
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=5776996569112996577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -92,7 +92,7 @@ faq:
       behind it, and Haji Lane and Arab Street's boutiques and murals are a
       short stroll further.
 aiGenerated: true
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

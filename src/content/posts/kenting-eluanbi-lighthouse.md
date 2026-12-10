@@ -3,7 +3,7 @@ title: 'Eluanbi Lighthouse: Kenting Travel Guide (4.4★)'
 description: >-
   Eluanbi Lighthouse sits at Taiwan's southernmost tip, a squat white
   fortress-lighthouse ringed by gun ports and tropical gardens, open Tuesday to
-  Sunday 9am–6pm (closed Mondays). 4.4★ (14,844 reviews) — what visitors say,
+  Sunday 9am–6pm (closed Mondays). 4.4★ (15,064 reviews) — what visitors say,
   hours, and tips.
 country: Taiwan
 region: Kenting
@@ -23,7 +23,7 @@ place:
     No. 90號, Dengta Rd, Eluan Village, Hengchun Township, Pingtung County,
     Taiwan 946
   rating: 4.4
-  userRatingsTotal: 14844
+  userRatingsTotal: 15064
   googleMapsUrl: >-
     https://maps.google.com/?cid=6293730153168282640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       combined half-day at the southern tip of the peninsula.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

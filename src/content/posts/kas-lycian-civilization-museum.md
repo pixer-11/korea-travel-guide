@@ -2,7 +2,7 @@
 title: 'Lycian Civilization Museum: Kas Travel Guide (4.7★)'
 description: >-
   The Lycian Civilization Museum sits in Büyükkum, just outside Demre (about an
-  hour from Kas), and is open daily 8:30am–7:00pm. 4.7★ (1,913 reviews) — what
+  hour from Kas), and is open daily 8:30am–7:00pm. 4.7★ (1,985 reviews) — what
   visitors say, hours, and tips.
 country: Turkey
 region: Kas
@@ -24,7 +24,7 @@ place:
   name: Lycian Civilization Museum
   address: 'Büyükkum, 07570 Demre/Antalya, Türkiye'
   rating: 4.7
-  userRatingsTotal: 1913
+  userRatingsTotal: 1985
   googleMapsUrl: >-
     https://maps.google.com/?cid=2090641894713181764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       is in central Demre, making a natural half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 You come to Demre for St. Nicholas Church or the rock-cut tombs of Myra, and the Lycian Civilization Museum almost gets treated as an afterthought. That's a mistake. It's a small, purpose-built space, but it does something the open-air sites can't: it explains what you're looking at.

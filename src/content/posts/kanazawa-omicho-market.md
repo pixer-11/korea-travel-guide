@@ -3,7 +3,7 @@ title: 'Omicho Market: Kanazawa Travel Guide (4.0★)'
 description: >-
   Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a
   well-visited spot — not a hidden secret — so the trick is timing your visit
-  right at opening. 4.0★ (19,332 reviews) — what visitors say, hours, and tips.
+  right at opening. 4.0★ (19,885 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: hidden-gem
@@ -29,9 +29,9 @@ gallery:
 place:
   id: ChIJ0xPT93Az-F8RpTSlbHwo9L8
   name: Omicho Market
-  address: '50 Kamiōmichō, Kanazawa, Ishikawa 920-0905, Japan'
+  address: '50-1 Kamiōmichō, Kanazawa, Ishikawa 920-0905, Japan'
   rating: 4
-  userRatingsTotal: 19332
+  userRatingsTotal: 19885
   googleMapsUrl: >-
     https://maps.google.com/?cid=13831724870425457829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       region.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why Omicho Market is worth the detour
 

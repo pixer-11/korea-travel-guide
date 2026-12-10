@@ -3,7 +3,7 @@ title: 'Shoushan LOVE Lookout: Kaohsiung Travel Guide (4.5★)'
 description: >-
   Shoushan LOVE Lookout is an observation deck on Shoushan (Monkey Mountain) in
   Kaohsiung's Gushan District, best known for its illuminated metal "LOVE" sign
-  and sweeping views over the harbor and city skyline. 4.5★ (8,618 reviews) —
+  and sweeping views over the harbor and city skyline. 4.5★ (8,737 reviews) —
   what visitors say, hours, and tips.
 country: Taiwan
 region: Kaohsiung
@@ -34,7 +34,7 @@ place:
     No. 30號, Zhongyi Rd, Fengnan Village, Gushan District, Kaohsiung City,
     Taiwan 804
   rating: 4.5
-  userRatingsTotal: 8618
+  userRatingsTotal: 8737
   googleMapsUrl: >-
     https://maps.google.com/?cid=3577787414373091721&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -105,7 +105,7 @@ faq:
       behavior.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 You climb the switchbacks of Shoushan Road and the trees suddenly open onto a concrete platform jutting toward the Taiwan Strait. That's the lookout. The big metal "LOVE" letters stand chest-high, painted red, angled so every visitor's photo gets the harbor and Kaohsiung's tower blocks stacked behind them in the frame.

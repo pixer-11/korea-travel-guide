@@ -20,7 +20,7 @@ place:
   name: Kampong Glam
   address: '26 Bussorah St, Singapore 199444'
   rating: 4.6
-  userRatingsTotal: 99
+  userRatingsTotal: 108
   googleMapsUrl: >-
     https://maps.google.com/?cid=851863401573817024&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -86,7 +86,7 @@ faq:
       Civic District and Marina Bay area are reachable within about 15-20
       minutes by MRT or taxi.
 aiGenerated: true
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

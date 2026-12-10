@@ -2,7 +2,7 @@
 title: 'D.T. Suzuki Museum: Kanazawa Travel Guide (4.5★)'
 description: >-
   The D.T. Suzuki Museum in Kanazawa's Hondamachi district is dedicated to the
-  Zen Buddhist scholar D.T. Suzuki, who was born in the city. 4.5★ (2,355
+  Zen Buddhist scholar D.T. Suzuki, who was born in the city. 4.5★ (2,462
   reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
@@ -31,7 +31,7 @@ place:
   name: D.T. Suzuki Museum
   address: '3-chōme-4-20 Hondamachi, Kanazawa, Ishikawa 920-0964, Japan'
   rating: 4.5
-  userRatingsTotal: 2355
+  userRatingsTotal: 2462
   googleMapsUrl: >-
     https://maps.google.com/?cid=2416929768116691553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       architect Yoshio Taniguchi, was built in his honor near his birthplace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

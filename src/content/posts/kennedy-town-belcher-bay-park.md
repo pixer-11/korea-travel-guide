@@ -3,7 +3,7 @@ title: 'Belcher Bay Park: Kennedy Town Travel Guide (4.0★)'
 description: >-
   Belcher Bay Park is a slim, tree-shaded waterfront strip in Kennedy Town, good
   for an early jog, a harbour sunset, or letting kids loose in the playground.
-  4.0★ (1,615 reviews) — what visitors say, hours, and tips.
+  4.0★ (1,626 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Kennedy Town
 category: attraction
@@ -22,7 +22,7 @@ place:
     Belcher Bay Park, Belcher Bay Park, Praya, Kennedy Town, Kennedy Town, Hong
     Kong Island, Hong Kong
   rating: 4
-  userRatingsTotal: 1615
+  userRatingsTotal: 1626
   googleMapsUrl: >-
     https://maps.google.com/?cid=4824670614044992453&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       Town's main food streets are a short walk uphill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

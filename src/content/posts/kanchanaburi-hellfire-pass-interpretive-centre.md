@@ -3,7 +3,7 @@ title: 'Hellfire Pass Interpretive Centre: Kanchanaburi Travel Guide'
 description: >-
   Hellfire Pass Interpretive Centre, about 80km northwest of Kanchanaburi town
   in Sai Yok district, is open daily 9am–4pm and admission is free (donations
-  welcome). 4.7★ (5,339 reviews) — what visitors say, hours, and tips.
+  welcome). 4.7★ (5,492 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Kanchanaburi
 category: hidden-gem
@@ -32,7 +32,7 @@ place:
   name: Hellfire Pass Interpretive Centre
   address: '207 Tambon Tha Sao, Amphoe Sai Yok, Chang Wat Kanchanaburi 71150, Thailand'
   rating: 4.7
-  userRatingsTotal: 5339
+  userRatingsTotal: 5492
   googleMapsUrl: >-
     https://maps.google.com/?cid=16522234409050578147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       wheelchair-friendly and can be tough for young children in the heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 You feel the temperature change before you understand why. Down a long staircase behind the museum, the jungle presses in on both sides and the air goes still and thick. Then the rock walls appear (sheer, hand-chiseled, twelve metres high in places), and you're standing in Hellfire Pass itself.

@@ -4,7 +4,7 @@ description: >-
   Kenting National Forest Recreation Area is a limestone-and-jungle park on the
   edge of Kenting Village, open daily 8am–5pm, best explored in 2-3 hours along
   its raised boardwalks through coral-rock caves and banyan-root tunnels. 4.7★
-  (2,209 reviews) — what visitors say, hours, and tips.
+  (2,249 reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction
@@ -26,7 +26,7 @@ place:
     No. 201號, Gongyuan Rd, Kending Village, Hengchun Township, Pingtung County,
     Taiwan 946
   rating: 4.7
-  userRatingsTotal: 2209
+  userRatingsTotal: 2249
   googleMapsUrl: >-
     https://maps.google.com/?cid=6890898137242618756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       places.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

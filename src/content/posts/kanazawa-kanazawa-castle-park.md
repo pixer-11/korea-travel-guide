@@ -2,7 +2,7 @@
 title: 'Kanazawa Castle Park: Travel Guide (4.3★)'
 description: >-
   Kanazawa Castle Park sits right next to Kenrokuen Garden in central Kanazawa,
-  open daily 7am–6pm. 4.3★ (12,012 reviews) — what visitors say, hours, and
+  open daily 7am–6pm. 4.3★ (12,183 reviews) — what visitors say, hours, and
   tips.
 country: Japan
 region: Kanazawa
@@ -31,7 +31,7 @@ place:
   name: Kanazawa Castle Park
   address: '1-1 Marunouchi, Kanazawa, Ishikawa 920-0937, Japan'
   rating: 4.3
-  userRatingsTotal: 12012
+  userRatingsTotal: 12183
   googleMapsUrl: >-
     https://maps.google.com/?cid=12116680391895948874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,17 +77,26 @@ quickAnswer: >-
   the interior.
 faq:
   - q: How do I get to Kanazawa Castle Park?
-    a: It's a short walk or Kanazawa Loop Bus ride from Kanazawa Station; get off at the Kenrokuen-shita/Kanazawa Castle stop and walk across the bridge into the park.
+    a: >-
+      It's a short walk or Kanazawa Loop Bus ride from Kanazawa Station; get off
+      at the Kenrokuen-shita/Kanazawa Castle stop and walk across the bridge
+      into the park.
   - q: What are the opening hours?
-    a: 7:00 AM to 6:00 PM every day, with no listed variation by day of the week.
+    a: '7:00 AM to 6:00 PM every day, with no listed variation by day of the week.'
   - q: When is it least crowded?
-    a: Traffic is quiet 7am–9am and 5pm–6pm; the clearest advice is to avoid 11am–4pm on weekends, when crowds peak.
+    a: >-
+      Traffic is quiet 7am–9am and 5pm–6pm; the clearest advice is to avoid
+      11am–4pm on weekends, when crowds peak.
   - q: How long should I plan for a visit?
-    a: 60–90 minutes covers the grounds and turret exteriors; add 20-30 minutes if you tour the Hishi Yagura and Gojukken Nagaya interiors.
+    a: >-
+      60–90 minutes covers the grounds and turret exteriors; add 20-30 minutes
+      if you tour the Hishi Yagura and Gojukken Nagaya interiors.
   - q: Is it worth combining with Kenrokuen Garden?
-    a: Yes, they connect by a bridge and most visitors do both in one trip; combined tickets are usually available on site.
+    a: >-
+      Yes, they connect by a bridge and most visitors do both in one trip;
+      combined tickets are usually available on site.
 aiGenerated: true
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 Kanazawa Castle Park anchors the city's historic core at 1-1 Marunouchi, directly across from Kenrokuen Garden. What stands today is a reconstruction: the original 16th-century castle burned repeatedly, and the white lead-plastered walls you see now date mostly from restoration work completed in the 2000s and 2010s.
 

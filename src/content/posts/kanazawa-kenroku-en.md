@@ -26,7 +26,7 @@ place:
   name: Kenroku-en
   address: '1 Kenrokumachi, Kanazawa, Ishikawa 920-0936, Japan'
   rating: 4.4
-  userRatingsTotal: 37857
+  userRatingsTotal: 39006
   googleMapsUrl: >-
     https://maps.google.com/?cid=10883646955444237028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       the D.T. Suzuki Museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why Kenroku-en Is Worth Your Time

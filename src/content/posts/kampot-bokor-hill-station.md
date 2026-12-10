@@ -2,7 +2,7 @@
 title: 'Bokor Hill Station: Kampot Travel Guide (4.3★)'
 description: >-
   Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot
-  town inside Preah Monivong (Bokor) National Park. 4.3★ (2,916 reviews) — what
+  town inside Preah Monivong (Bokor) National Park. 4.3★ (3,004 reviews) — what
   visitors say, hours, and tips.
 country: Cambodia
 region: Kampot
@@ -28,7 +28,7 @@ place:
   name: Bokor Hill Station
   address: 'J2CG+VJ4, Phumi Pôpôk Vil, Cambodia'
   rating: 4.3
-  userRatingsTotal: 2916
+  userRatingsTotal: 3004
   googleMapsUrl: >-
     https://maps.google.com/?cid=14321425438850643704&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       costs locally before you go rather than assuming it's free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why go

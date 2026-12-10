@@ -3,7 +3,7 @@ title: 'Kaohsiung Museum of Fine Arts: Travel Guide (4.5★)'
 description: >-
   Kaohsiung Museum of Fine Arts, in Gushan District, is a contemporary art
   museum set inside a sprawling public park with a sculpture garden and lakes.
-  4.5★ (11,507 reviews) — what visitors say, hours, and tips.
+  4.5★ (11,797 reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Kaohsiung
 category: attraction
@@ -26,7 +26,7 @@ place:
     No. 80號, Meishuguan Rd, Longshui Village, Gushan District, Kaohsiung City,
     Taiwan 80460
   rating: 4.5
-  userRatingsTotal: 11507
+  userRatingsTotal: 11797
   googleMapsUrl: >-
     https://maps.google.com/?cid=5733275076913806623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -86,7 +86,7 @@ faq:
       Ferry area and Shoushan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why go
 

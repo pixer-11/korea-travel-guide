@@ -22,7 +22,7 @@ place:
     No. 11號, Zhongshan 1st Rd, Rongzhi Village, Qianjin District, Kaohsiung
     City, Taiwan 801
   rating: 4.5
-  userRatingsTotal: 16391
+  userRatingsTotal: 16853
   googleMapsUrl: >-
     https://maps.google.com/?cid=10105961157288545313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       Kaohsiung Main Station and the Love River area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why go
 

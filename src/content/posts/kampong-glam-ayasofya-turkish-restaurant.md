@@ -18,7 +18,7 @@ place:
   name: Ayasofya Turkish Restaurant
   address: '51 Bussorah St, Singapore 199467'
   rating: 4.8
-  userRatingsTotal: 4921
+  userRatingsTotal: 5169
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=16487134899567384094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -93,7 +93,7 @@ faq:
       Malay Heritage Centre is 5–10 minutes away, and Arab Street's textile and
       basket shops are just around the corner.
 aiGenerated: true
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 
 ## Why Ayasofya belongs on your Kampong Glam list

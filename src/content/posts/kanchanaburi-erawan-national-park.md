@@ -3,7 +3,7 @@ title: 'Erawan National Park: Kanchanaburi Travel Guide (4.6★)'
 description: >-
   Erawan National Park, about two hours from Kanchanaburi town, is famous for
   its seven-tier turquoise waterfall and swimming pools cut into the limestone
-  forest. 4.6★ (16,715 reviews) — what visitors say, hours, and tips.
+  forest. 4.6★ (17,037 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Kanchanaburi
 category: attraction
@@ -27,7 +27,7 @@ place:
   name: Erawan National Park
   address: 'Tha Kradan, Si Sawat District, Kanchanaburi, Thailand'
   rating: 4.6
-  userRatingsTotal: 16715
+  userRatingsTotal: 17037
   googleMapsUrl: >-
     https://maps.google.com/?cid=6120001268474890618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       from town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-10'
 ---
 ## Why Erawan is worth the drive
 
