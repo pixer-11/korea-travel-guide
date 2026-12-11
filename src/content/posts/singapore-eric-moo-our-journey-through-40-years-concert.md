@@ -31,16 +31,6 @@ faq:
     a: Many fans arrange a ride-hailing pickup or use the Resorts World taxi stand. Others walk the Sentosa Boardwalk back to HarbourFront MRT to avoid the monorail queue. Operating hours for the MRT and Sentosa Express are posted by their operators.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg/1920px-Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg
-  credit: 'Photo: Haggis MacHaggis / Wikimedia Commons (CC0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Eric_Clapton_@_Sportpaleis_Antwerp,_12-06-2022.jpg
-  focus:
-    x: 53
-    'y': 20
-    top: 15
-    bottom: 25
 ---
 
 ## One night, one ballroom, four decades

@@ -17677,9 +17677,9 @@
  },
  "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/9/9d/Karate_Fighting_Championship.jpg": {
   "slug": "istanbul-karate-1-premier-league-istanbul",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Karate competition match in indoor arena",
-  "at": "2026-12-10T19:37:43.434Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"karate\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-11T00:34:46.334Z"
  },
  "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/a/ac/Baby_Madison_-_Karate.png": {
   "slug": "istanbul-karate-1-premier-league-istanbul",
@@ -31063,9 +31063,9 @@
  },
  "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/4/4e/2018-12-09_12-49-43_10km-hericourt.jpg": {
   "slug": "paris-10km-des-champs-elysees",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Running event in rainy Paris street setting",
-  "at": "2026-12-10T19:38:08.942Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"10km\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-11T00:34:46.544Z"
  },
  "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/f/f3/2018-12-09_12-59-04_10km-hericourt.jpg": {
   "slug": "paris-10km-des-champs-elysees",
@@ -38204,9 +38204,9 @@
  },
  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg/1920px-Eric_Clapton_%40_Sportpaleis_Antwerp%2C_12-06-2022.jpg": {
   "slug": "singapore-eric-moo-our-journey-through-40-years-concert",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Performer on stage at concert venue",
-  "at": "2026-12-10T19:38:39.147Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"eric\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-11T00:34:46.710Z"
  },
  "singapore-formula-1-singapore-grand-prix-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg/3840px-Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg": {
   "slug": "singapore-formula-1-singapore-grand-prix-2026",
