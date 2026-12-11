@@ -142,27 +142,30 @@
     "kalibo-ati-atihan-festival",
     "macau-taeyeon-concert-f-l-y-in-macau",
     "ninh-binh-cuc-phuong-jungle-paths-marathon",
-    "bangkok-jason-mraz-bangkok-2026"
+    "bangkok-jason-mraz-bangkok-2026",
+    "yas-island-emirates-heritage-village"
   ],
-  "lastSentDay": "2026-12-11",
+  "lastSentDay": "2026-12-12",
   "material": {
-    "day": "2026-12-11",
-    "slug": "bangkok-jason-mraz-bangkok-2026",
-    "title": "Jason Mraz Bangkok 2026: Dates, Tickets & Venue (Bangkok)",
+    "day": "2026-12-12",
+    "slug": "yas-island-emirates-heritage-village",
+    "title": "Emirates Heritage Village: Abu Dhabi Travel Guide (4.3★)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-11-bangkok-jason-mraz-bangkok-2026-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-11-bangkok-jason-mraz-bangkok-2026-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-4.jpg"
     ],
-    "igCaption": "Jason Mraz brings a full band back to Bangkok for a night of \"I'm Yours,\" \"Lucky,\" and a crowd singing every word. Here's how to get to BITEC, beat the Bang Na rush, and skip the fake ticket traps.\n\n#Bangkok #Thailand #events #travel #wanderatlas #JasonMraz #ThailandTravel #ConcertTravel #BITEC #TravelTips\n📷 Photo: Moses / Wikimedia Commons (CC BY 2.0) (edited)",
-    "thOption": "Thai concert crowds queue early, sing loud, and still say \"khor thot\" to get through. Would you brave the post-show rush at Bang Na, or wait out the crowd at the food courts first?",
-    "link": "https://wanderatlasguides.com/posts/bangkok-jason-mraz-bangkok-2026/"
+    "igCaption": "Barasti huts, a goat-hair Bedouin tent, and a falaj channel — all rebuilt on the Breakwater, staring straight at Abu Dhabi's glass sky\n\n#EmiratesHeritageVillage #AbuDhabi #UnitedArabEmirates #travelguide #travel\n📷 Photo: xiquinhosilva / Wikimedia Commons (CC BY 4.0) (edited)\n📷 Photo: Banja-Frans Mulder / Wikimedia Commons (CC BY 3.0) (edited)\n📷 Photo: giggel / Wikimedia Commons (CC BY 3.0) (edited)",
+    "thOption": "If offered gahwa (Arabic coffee) from a brass dallah at the craft workshops, would you know to take it with your right hand and shake the cup when you're done?",
+    "link": "https://wanderatlasguides.com/posts/yas-island-emirates-heritage-village/"
   },
   "social": {
-    "thDay": "2026-12-11",
-    "thId": "17997021564064859",
+    "thDay": "2026-12-12",
+    "thId": "17916485430488669",
     "igDay": "2026-12-11",
     "igId": "18138919489764998",
-    "thSlug": "bangkok-jason-mraz-bangkok-2026",
+    "thSlug": "yas-island-emirates-heritage-village",
     "igSlug": "bangkok-jason-mraz-bangkok-2026",
     "history": [
       {
@@ -1224,7 +1227,17 @@
       {
         "day": "2026-12-05",
         "slug": "jumeirah-dubai-old-village",
-        "thId": "18157964128526438"
+        "thId": "18157964128526438",
+        "insights": {
+          "at": "2026-12-12",
+          "th": {
+            "views": 60,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-06",
@@ -1258,6 +1271,11 @@
         "slug": "bangkok-jason-mraz-bangkok-2026",
         "thId": "17997021564064859",
         "igId": "18138919489764998"
+      },
+      {
+        "day": "2026-12-12",
+        "slug": "yas-island-emirates-heritage-village",
+        "thId": "17916485430488669"
       }
     ]
   }
