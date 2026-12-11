@@ -57,9 +57,7 @@ Busan, South Korea — 13 qualifying post(s), variants: 3
   = Busan 3d — unchanged, skipping
 
 Cairo, Egypt — 12 qualifying post(s), variants: 3
-  ⚠ Cairo 3d — validator found 1 prose-fixable issue(s); correcting once
-    · DURATION-CONTRADICTION: cairo-3-days.md — day 2 stop "cairo-the-national-museum-of-egyptian-civilization" why says "3 hours" (~180 min) but dwellMin is 60
-NEW_ITINERARY: Cairo 3d
+  = Cairo 3d — unchanged, skipping
 
 Canberra, Australia — 12 qualifying post(s), variants: 3
   = Canberra 3d — unchanged, skipping
@@ -118,7 +116,7 @@ Singapore, Singapore — 82 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
-Done.
+Done. Nothing changed.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0

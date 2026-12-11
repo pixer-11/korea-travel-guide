@@ -3577,11 +3577,11 @@
   "at": "2026-08-15T03:25:04.631Z"
  },
  "es/katong-katong-park": {
-  "hash": "f679a206ca95",
+  "hash": "81055f9ed6fc",
   "score": 1,
   "registerBreak": false,
-  "worst": "que es como la mayoría de la gente vive realmente esta zona",
-  "at": "2026-08-15T03:25:06.765Z"
+  "worst": "Lleve un calzado que no le importe ensuciar un poco de polvo, porque no todos los caminos están pavimentados",
+  "at": "2026-12-11T00:27:47.268Z"
  },
  "es/kennedy-town-belcher-bay-park": {
   "hash": "5710296cc717",
@@ -10899,11 +10899,11 @@
   "at": "2026-08-15T02:56:21.416Z"
  },
  "ja/katong-katong-park": {
-  "hash": "7f96139a2113",
+  "hash": "2eb5326b5abf",
   "score": 1,
   "registerBreak": false,
-  "worst": "見どころの中心は、かつてのフォート・トマホークの砲台跡である、低く構えたコンクリート構造物です。",
-  "at": "2026-08-15T02:56:27.425Z"
+  "worst": "柵で囲まれているものの、外からでもはっきりと見えます。",
+  "at": "2026-12-11T00:27:49.211Z"
  },
  "ja/kennedy-town-belcher-bay-park": {
   "hash": "ff701066a696",
@@ -18109,11 +18109,11 @@
   "at": "2026-10-12T16:52:05.962Z"
  },
  "ko/katong-katong-park": {
-  "hash": "2d88b5b99cff",
+  "hash": "83925f8d5c10",
   "score": 1,
   "registerBreak": false,
-  "worst": "매립으로 해안선이 더 밖으로 밀려나기 전, 이 일대는 실제 해변이었고 도시로 진입하는 길목을 지키던 해안 요새들이 늘어선 지역의 일부였습니다.",
-  "at": "2026-10-12T16:52:06.395Z"
+  "worst": "처음 방문하는 사람들은 흔히 안내판과 전시물을 제대로 갖춘 군사 유적지를 기대하고 갔다가 실망하곤 합니다.",
+  "at": "2026-12-11T00:27:51.506Z"
  },
  "ko/kennedy-town-belcher-bay-park": {
   "hash": "993852e80573",
@@ -24997,11 +24997,11 @@
   "at": "2026-08-15T03:59:16.119Z"
  },
  "zh/katong-katong-park": {
-  "hash": "84d1d09ba3c5",
+  "hash": "eed408b4663b",
   "score": 1,
   "registerBreak": false,
-  "worst": "工作日晚上下班之后通常比周末安静一些,不过具体哪个时段最清静并没有确切数据。",
-  "at": "2026-08-15T10:48:15.514Z"
+  "worst": "对新加坡沿海军事历史感兴趣的人，来这里会有所收获。",
+  "at": "2026-12-11T00:27:53.657Z"
  },
  "zh/kennedy-town-belcher-bay-park": {
   "hash": "e3f1d568036e",
@@ -43538,5 +43538,33 @@
   "registerBreak": false,
   "worst": "让人对眼前景色的尺度一下子有了概念",
   "at": "2026-12-10T07:43:16.245Z"
+ },
+ "es/vancouver-scpc-chilly-chase-5k-10k-half-marathon": {
+  "hash": "d87a67ddd55e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Para lo que es Canadá, el mes de enero en Vancouver resulta templado, aunque casi cualquier",
+  "at": "2026-12-11T00:27:48.271Z"
+ },
+ "ja/vancouver-scpc-chilly-chase-5k-10k-half-marathon": {
+  "hash": "789333ed4798",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "折り返しコースでは、右側に寄って走ることがいっそう大切になります。同じアスファルトの上を、速いランナーが向かい側から戻ってくるからです。",
+  "at": "2026-12-11T00:27:50.416Z"
+ },
+ "ko/vancouver-scpc-chilly-chase-5k-10k-half-marathon": {
+  "hash": "088f5896b2ed",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "칠리 체이스를 여러 번 달려 본 주자들은 젖은 노면에서 급하게 몸을 틀지 않고, 고깔 앞에서 한 걸음쯤 속도를 늦춥니다.",
+  "at": "2026-12-11T00:27:52.714Z"
+ },
+ "zh/vancouver-scpc-chilly-chase-5k-10k-half-marathon": {
+  "hash": "ee24091d327a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "有经验的Chilly Chase跑者到了标志桶前会放慢一步，而不是在湿滑的路面上急转。",
+  "at": "2026-12-11T00:27:54.729Z"
  }
 }
