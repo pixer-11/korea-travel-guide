@@ -27,7 +27,7 @@ place:
   name: Tarnim Magic Garden
   address: 'FXMV+5Q9, Na Mueang, Ko Samui District, Surat Thani 84140, Thailand'
   rating: 4.4
-  userRatingsTotal: 6547
+  userRatingsTotal: 6682
   googleMapsUrl: >-
     https://maps.google.com/?cid=4274554202448473969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -35,12 +35,17 @@ place:
   lng: 99.9944804
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet: [9, 17]
+    weekdayQuiet:
+      - 9
+      - 17
     weekdayBusy:
       - 12
       - 13
       - 14
-    weekendQuiet: [9, 10, 17]
+    weekendQuiet:
+      - 9
+      - 10
+      - 17
     weekendBusy:
       - 12
       - 13
@@ -93,7 +98,7 @@ faq:
       same Na Mueang area and pair well as a half-day inland loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## Why go

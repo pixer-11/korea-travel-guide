@@ -3,7 +3,7 @@ title: 'Mu Ko Chang National Park: Koh Chang Travel Guide (4.5★)'
 description: >-
   Mu Ko Chang National Park covers most of Koh Chang island and its surrounding
   archipelago in Trat province, Thailand, with jungle waterfall trails,
-  snorkeling reefs, and mangrove-lined bays. 4.5★ (4,336 reviews) — what
+  snorkeling reefs, and mangrove-lined bays. 4.5★ (4,364 reviews) — what
   visitors say, hours, and tips.
 country: Thailand
 region: Koh Chang
@@ -32,7 +32,7 @@ place:
     23/7 หมู่ที่ 3 ตำบล เกาะช้าง ตำบล เกาะช้าง อำเภอ กิ่ง Amphoe Ko Chang, Chang
     Wat Trat 23170, Thailand
   rating: 4.5
-  userRatingsTotal: 4336
+  userRatingsTotal: 4364
   googleMapsUrl: >-
     https://maps.google.com/?cid=653534973708971426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       busiest windows.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## Why Mu Ko Chang Is Worth the Trip

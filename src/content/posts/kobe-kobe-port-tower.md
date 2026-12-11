@@ -3,7 +3,7 @@ title: 'Kobe Port Tower: Travel Guide (4.2★)'
 description: >-
   Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's
   Meriken Park, open daily 9am–11pm with an observation deck around 90–100m up.
-  4.2★ (11,835 reviews) — what visitors say, hours, and tips.
+  4.2★ (12,343 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction
@@ -24,7 +24,7 @@ place:
   name: Kobe Port Tower
   address: '5-5 Hatobachō, Chuo Ward, Kobe, Hyogo 650-0042, Japan'
   rating: 4.2
-  userRatingsTotal: 11835
+  userRatingsTotal: 12343
   googleMapsUrl: >-
     https://maps.google.com/?cid=13253604249006812290&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       restaurants and shops are a 10–15 minute walk west along the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 You spot it before you reach the water, a lattice of red steel pinched in the middle like an hourglass, rising 108 meters over Kobe's harbor. Kobe Port Tower has anchored Meriken Park since 1963, and it's still the silhouette most people picture when they think of this city.

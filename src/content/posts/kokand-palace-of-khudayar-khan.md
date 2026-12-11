@@ -3,7 +3,7 @@ title: 'Palace of Khudáyár Khán: Kokand Travel Guide (4.7★)'
 description: >-
   The Palace of Khudáyár Khán, on Istiqlol St 1 in Kokand, is open daily
   9am–10pm and rarely feels crowded — go weekdays 9am–11am or weekend mornings
-  before noon for the quietest look at its tiled courtyards. 4.7★ (927 reviews)
+  before noon for the quietest look at its tiled courtyards. 4.7★ (987 reviews)
   — what visitors say, hours, and tips.
 country: Uzbekistan
 region: Kokand
@@ -27,7 +27,7 @@ place:
   name: Palace of Khudáyár Khán
   address: 'Istiqlol St 1, Kokand, Fergana Region, Uzbekistan'
   rating: 4.7
-  userRatingsTotal: 927
+  userRatingsTotal: 987
   googleMapsUrl: >-
     https://maps.google.com/?cid=14035124529520945630&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## First impression
 

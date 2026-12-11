@@ -3,7 +3,7 @@ title: 'Biswa Bangla Gate: Kolkata Travel Guide (4.5★)'
 description: >-
   Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D,
   best known as a photo landmark with an elevated viewing deck and a rooftop
-  restaurant serving Bengali, Chinese and Italian food. 4.5★ (39,461 reviews) —
+  restaurant serving Bengali, Chinese and Italian food. 4.5★ (40,386 reviews) —
   what visitors say, hours, and tips.
 country: India
 region: Kolkata
@@ -28,9 +28,9 @@ gallery:
 place:
   id: ChIJ09TgI3B1AjoRKShIdUJtI1A
   name: Biswa Bangla Gate
-  address: 'Biswa Bangla Upas, Action Area 1D, Newtown, West Bengal 700156, India'
+  address: 'Biswa Bangla Upas, Action Area 1D, New Town, West Bengal 700156, India'
   rating: 4.5
-  userRatingsTotal: 39461
+  userRatingsTotal: 40386
   googleMapsUrl: >-
     https://maps.google.com/?cid=5774579279422040105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -45,6 +45,7 @@ place:
     - 'Friday: 12:00 – 4:00 PM, 7:00 – 10:00 PM'
     - 'Saturday: 12:00 – 4:00 PM, 7:00 – 10:00 PM'
     - 'Sunday: 12:00 – 4:00 PM, 7:00 – 10:00 PM'
+  priceLevel: 2
 tags:
   - kolkata
   - viewpoint
@@ -66,9 +67,9 @@ faq:
       nearest station before you travel.
   - q: What's the best time to visit to avoid crowds?
     a: >-
-      Weekday afternoons (12–4pm) come before the evening crowd the lit-up gate draws. If you want the lit-up
-      night look with fewer crowds, arrive right at the 7pm reopening on a
-      weekday rather than the weekend.
+      Weekday afternoons (12–4pm) come before the evening crowd the lit-up gate
+      draws. If you want the lit-up night look with fewer crowds, arrive right
+      at the 7pm reopening on a weekday rather than the weekend.
   - q: Is it worth eating at the restaurant inside?
     a: >-
       The food (Bengali, Chinese and Italian) is decent but the real draw is the
@@ -79,7 +80,7 @@ faq:
       before heading to the gate for its evening light display.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## Why go
 

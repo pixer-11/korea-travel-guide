@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: khiva-toshhovli-palace
-srcHash: '013dabeadd25'
+srcHash: 'b02e4c47bd8f'
 title: 'Palacio de Toshhovli: Guía de Viaje de Jiva (4,7★)'
-description: 'El Palacio de Toshhovli se encuentra dentro de Ichan-Qala, la ciudad amurallada de Jiva, a cinco minutos a pie de la ciudadela de Kunya-Ark. 4,7★ (525 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Palacio de Toshhovli se encuentra dentro de Ichan-Qala, la ciudad amurallada de Jiva, a cinco minutos a pie de la ciudadela de Kunya-Ark. 4,7★ (606 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio de Toshhovli se encuentra dentro de Ichan-Qala, la ciudad amurallada de Jiva, a cinco minutos a pie de la ciudadela de Kunya-Ark. Construido entre 1830 y 1840 por el kan Allakuli, recibe menos visitantes que los sitios más famosos de Jiva a pesar de su tamaño, así que conviene ir a media mañana o al final de la tarde y reservar entre 45 y 60 minutos. La entrada suele estar incluida en el ticket combinado de museos de Ichan-Qala, que se vende en las puertas.
 faq:
   - q: ¿Cuánto tiempo debería reservar para visitar el Palacio de Toshhovli?

@@ -3,7 +3,7 @@ title: 'Monkey Bay: Koh Phi Phi Travel Guide (4.2★)'
 description: >-
   Monkey Bay is a small, cliff-hemmed cove off Koh Phi Phi Don, reachable only
   by longtail boat, speedboat, or a rough overland trail — famous for the troop
-  of long-tailed macaques that patrols its narrow strip of sand. 4.2★ (1,683
+  of long-tailed macaques that patrols its narrow strip of sand. 4.2★ (1,767
   reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Koh Phi Phi
@@ -21,7 +21,7 @@ place:
   name: Monkey Bay
   address: 'PQC9+HV9, Ao Nang, Mueang Krabi District, Krabi, Thailand'
   rating: 4.2
-  userRatingsTotal: 1683
+  userRatingsTotal: 1767
   googleMapsUrl: >-
     https://maps.google.com/?cid=4690045134869956800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,7 +65,7 @@ faq:
       Monkey Bay on the same island-hopping route from Tonsai.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## Why go
 

@@ -3,7 +3,7 @@ title: 'Hat Noppharat Thara-Mu Ko Phi Phi National Park: Koh Phi Phi Travel Guid
 description: >-
   Hat Noppharat Thara-Mu Ko Phi Phi National Park is the marine park covering
   Koh Phi Phi, Maya Bay and the mainland beach near Ao Nang in Krabi province.
-  4.6★ (2,153 reviews) — what visitors say, hours, and tips.
+  4.7★ (2,267 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Koh Phi Phi
 category: attraction
@@ -31,8 +31,8 @@ place:
   id: ChIJmyyg9ADAUTARsgAo9BSyccA
   name: Hat Noppharat Thara-Mu Ko Phi Phi National Park
   address: '79, Tambon Ao Nang, Amphoe Mueang Krabi, Chang Wat Krabi 81180, Thailand'
-  rating: 4.6
-  userRatingsTotal: 2153
+  rating: 4.7
+  userRatingsTotal: 2267
   googleMapsUrl: >-
     https://maps.google.com/?cid=13867060530715820210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       typically collected in cash at the checkpoint, so bring cash and ID.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## What this park actually covers
 

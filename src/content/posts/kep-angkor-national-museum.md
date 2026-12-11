@@ -1,9 +1,9 @@
 ---
-title: 'Angkor National Museum: Siem Reap Travel Guide (4.4★)'
+title: 'Angkor National Museum: Siem Reap Travel Guide (4.5★)'
 description: >-
   The Angkor National Museum is in Siem Reap, on Vithei Preah Sihanouk Ave, a
   short walk or tuk-tuk ride from the town center, and it's open daily
-  8:30am–6pm. 4.4★ (6,313 reviews) — what visitors say, hours, and tips.
+  8:30am–6pm. 4.5★ (6,574 reviews) — what visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -21,8 +21,8 @@ place:
   id: ChIJn8MGzAwXEDER469lVTwERp8
   name: Angkor National Museum
   address: '968 Vithei Preah Sihanouk Ave, Krong Siem Reap, Cambodia'
-  rating: 4.4
-  userRatingsTotal: 6313
+  rating: 4.5
+  userRatingsTotal: 6574
   googleMapsUrl: >-
     https://maps.google.com/?cid=11476865357577564131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       and the other temples, so seeing the museum first makes the ruins easier
       to understand.
 aiGenerated: true
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-11'
 ---
 
 ## Why go before the temples

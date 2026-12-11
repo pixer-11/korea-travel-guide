@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: khiva-kalta-minor-minaret
-srcHash: '44c6043a5a8e'
+srcHash: 'd40ac94fcb11'
 title: 'Minarete Kalta Minor: Guía de viaje de Jiva (4,8★)'
-description: 'Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). 4,8★ (1.482 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). 4,8★ (1.678 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Kalta Minor es el minarete rechoncho de azulejos turquesa que se alza en el casco antiguo de Ichan-Qala, en Jiva; se puede ver desde la calle a cualquier hora y de forma gratuita (la pequeña plaza interior que lo rodea tiene una entrada modesta incluida en el ticket del complejo de Ichan-Qala). Conviene ir entre las 7:00 y las 9:00, cuando el patio está casi vacío y el sol bajo resalta los azulejos, y basta con dedicarle entre 20 y 30 minutos antes de seguir explorando el resto del casco antiguo.
 faq:
   - q: ¿Es gratis visitar Kalta Minor?

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kolkata-biswa-bangla-gate
-srcHash: 'cbbd575115de'
+srcHash: '670919261608'
 title: 'Biswa Bangla Gate: guía de viaje de Calcuta (4,5★)'
-description: 'Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante en la azotea con cocina bengalí, china e italiana. 4,5★ (39.461 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante en la azotea con cocina bengalí, china e italiana. 4,5★ (40.386 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante en la azotea con cocina bengalí, china e italiana. Permanece cerrado los lunes; el resto de días abre de 12:00 a 16:00 y de 19:00 a 22:00. Conviene ir justo a las 19:00, cuando reabre para la cena y la estructura se ilumina contra el cielo del atardecer.
 faq:
   - q: ¿Cuál es el horario de Biswa Bangla Gate?

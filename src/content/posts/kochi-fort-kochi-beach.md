@@ -3,7 +3,7 @@ title: 'Fort Kochi Beach: Travel Guide (4.3★)'
 description: >-
   Fort Kochi Beach is less about swimming and more about the scene: giant
   Chinese fishing nets silhouetted against the Arabian Sea, sunset crowds, snack
-  stalls, and a slow promenade walk. 4.3★ (7,536 reviews) — what visitors say,
+  stalls, and a slow promenade walk. 4.3★ (7,733 reviews) — what visitors say,
   hours, and tips.
 country: India
 region: Kochi
@@ -25,9 +25,9 @@ gallery:
 place:
   id: ChIJFYThj61tCDsRPR-WJg0Ncwg
   name: Fort Kochi Beach
-  address: 'X67P+FXP, Beach, Fort Kochi, Kochi, Kerala 682001, India'
+  address: 'X67P+FXP, Beach, Fort Kochi, Kochi, Keralam 682001, India'
   rating: 4.3
-  userRatingsTotal: 7536
+  userRatingsTotal: 7733
   googleMapsUrl: >-
     https://maps.google.com/?cid=608844724758257469&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       rickshaw distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## Why go
 

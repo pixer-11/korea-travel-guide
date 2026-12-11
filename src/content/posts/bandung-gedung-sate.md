@@ -1,59 +1,90 @@
 ---
-title: "Gedung Sate: Bandung Travel Guide (4.7★)"
-description: "Gedung Sate in Bandung's Citarum area (Bandung Wetan district) is the grand Dutch colonial building on Jl. Diponegoro that now serves as West Java's provincial government house. 4.7★ (8,658 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Bandung"
-category: "attraction"
-pubDate: "2026-09-07T10:39:38.234Z"
+title: 'Gedung Sate: Bandung Travel Guide (4.7★)'
+description: >-
+  Gedung Sate in Bandung's Citarum area (Bandung Wetan district) is the grand
+  Dutch colonial building on Jl. Diponegoro that now serves as West Java's
+  provincial government house. 4.7★ (9,187 reviews) — what visitors say, hours,
+  and tips.
+country: Indonesia
+region: Bandung
+category: attraction
+pubDate: '2026-09-07T10:39:38.234Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg/1920px-Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg"
-  credit: "Photo: Rahmatdenas / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg/1920px-Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg
+  credit: 'Photo: Rahmatdenas / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/0/01/Gedung_Sate_Bandung.jpg"
-    credit: "Photo: Gunawan Kartapranata / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Gedung_Sate_Bandung.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/0/01/Gedung_Sate_Bandung.jpg
+    credit: 'Photo: Gunawan Kartapranata / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Gedung_Sate_Bandung.jpg'
 place:
-  id: "ChIJ5WaIXkzmaC4R7fd11cl6vjc"
-  name: "Gedung Sate"
-  address: "Jl. Diponegoro No.22, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115, Indonesia"
+  id: ChIJ5WaIXkzmaC4R7fd11cl6vjc
+  name: Gedung Sate
+  address: >-
+    Jl. Diponegoro No.22, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat
+    40115, Indonesia
   rating: 4.7
-  userRatingsTotal: 8658
-  googleMapsUrl: "https://maps.google.com/?cid=4016782924949354477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 9187
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4016782924949354477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -6.9024715
   lng: 107.6187018
-  phone: "+62 22 4224852"
+  phone: +62 22 4224852
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:30 AM – 4:00 PM"
-    - "Wednesday: 9:30 AM – 4:00 PM"
-    - "Thursday: 9:30 AM – 4:00 PM"
-    - "Friday: 9:30 AM – 4:00 PM"
-    - "Saturday: 9:30 AM – 4:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:30 AM – 4:00 PM'
+    - 'Wednesday: 9:30 AM – 4:00 PM'
+    - 'Thursday: 9:30 AM – 4:00 PM'
+    - 'Friday: 9:30 AM – 4:00 PM'
+    - 'Saturday: 9:30 AM – 4:00 PM'
+    - 'Sunday: Closed'
 tags:
-  - "bandung"
-  - "historic site"
-quickAnswer: "Gedung Sate in Bandung's Citarum area (Bandung Wetan district) is the grand Dutch colonial building on Jl. Diponegoro that now serves as West Java's provincial government house. It's open Tuesday through Saturday, 9:30am to 4pm, and closed Monday and Sunday, so plan around that before you show up. Go for the museum inside and the wide front lawn, and budget an hour to 90 minutes."
+  - bandung
+  - historic site
+quickAnswer: >-
+  Gedung Sate in Bandung's Citarum area (Bandung Wetan district) is the grand
+  Dutch colonial building on Jl. Diponegoro that now serves as West Java's
+  provincial government house. It's open Tuesday through Saturday, 9:30am to
+  4pm, and closed Monday and Sunday, so plan around that before you show up. Go
+  for the museum inside and the wide front lawn, and budget an hour to 90
+  minutes.
 faq:
-  - q: "What are Gedung Sate's opening hours?"
-    a: "It's open Tuesday through Saturday from 9:30am to 4:00pm, and closed all day Monday and Sunday. There are no evening hours on any day."
-  - q: "Why is it called Gedung Sate?"
-    a: "The name means 'Satay Building' in Indonesian, referring to the ornament on its central tower that resembles six skewered satay balls, said to symbolize the 6 million guilders spent on construction."
-  - q: "How long should I spend at Gedung Sate?"
-    a: "Plan on about an hour to 90 minutes: roughly 45 minutes for the small history museum inside and 20-30 minutes to walk the grounds and photograph the facade."
-  - q: "Is Gedung Sate crowded?"
-    a: "Yes, it's one of Bandung's most-visited landmarks. Arriving close to the 9:30am opening and choosing a weekday (Tuesday to Thursday) over Saturday, its only open weekend day, helps you avoid the heaviest crowds."
-  - q: "What else is near Gedung Sate?"
-    a: "The Bandung Geological Museum sits directly across Jl. Diponegoro and pairs well as a same-visit stop. The building is centrally located in Bandung Wetan, a short ride from the Braga and Cihampelas areas."
+  - q: What are Gedung Sate's opening hours?
+    a: >-
+      It's open Tuesday through Saturday from 9:30am to 4:00pm, and closed all
+      day Monday and Sunday. There are no evening hours on any day.
+  - q: Why is it called Gedung Sate?
+    a: >-
+      The name means 'Satay Building' in Indonesian, referring to the ornament
+      on its central tower that resembles six skewered satay balls, said to
+      symbolize the 6 million guilders spent on construction.
+  - q: How long should I spend at Gedung Sate?
+    a: >-
+      Plan on about an hour to 90 minutes: roughly 45 minutes for the small
+      history museum inside and 20-30 minutes to walk the grounds and photograph
+      the facade.
+  - q: Is Gedung Sate crowded?
+    a: >-
+      Yes, it's one of Bandung's most-visited landmarks. Arriving close to the
+      9:30am opening and choosing a weekday (Tuesday to Thursday) over Saturday,
+      its only open weekend day, helps you avoid the heaviest crowds.
+  - q: What else is near Gedung Sate?
+    a: >-
+      The Bandung Geological Museum sits directly across Jl. Diponegoro and
+      pairs well as a same-visit stop. The building is centrally located in
+      Bandung Wetan, a short ride from the Braga and Cihampelas areas.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-11'
 ---
 Most visitors to Bandung know Gedung Sate from photos: a long white facade, a central tower topped with an ornament shaped like a satay skewer, set behind a lawn big enough to fly kites on weekends. Seeing it in person, what strikes you is the scale. The building runs nearly 180 meters along Jl. Diponegoro, and it was designed to look imposing from a distance, which is exactly the point of a colonial government headquarters.
 

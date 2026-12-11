@@ -2,7 +2,7 @@
 title: 'Kuhna Ark: Khiva Travel Guide (4.6★)'
 description: >-
   Kuhna Ark sits at the western end of Khiva's Ichan Qala, right by the West
-  Gate, and is open daily 9am–5pm. 4.6★ (336 reviews) — what visitors say,
+  Gate, and is open daily 9am–5pm. 4.6★ (364 reviews) — what visitors say,
   hours, and tips.
 country: Uzbekistan
 region: Khiva
@@ -29,7 +29,7 @@ place:
   name: Kuhna Ark
   address: '99H5+P5R, 220900, Khiva, Xorazm Region, Uzbekistan'
   rating: 4.6
-  userRatingsTotal: 336
+  userRatingsTotal: 364
   googleMapsUrl: >-
     https://maps.google.com/?cid=931216769186283130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       visiting multiple sites the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 You spot Kuhna Ark before you reach it, a long mud-brick wall punctuated by a gateway flanked by two round towers, standing at the western edge of Ichan Qala, Khiva's walled inner city. This was the seat of the Khivan khans, part fortress and part residence, built up over centuries as successive rulers added rooms, courtyards and defensive walls.

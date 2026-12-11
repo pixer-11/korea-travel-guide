@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kep-kep-national-park
-srcHash: 'd6e8e3d9100c'
+srcHash: '26cabf69fe9f'
 title: 'Parque Nacional de Kep: Guía de viaje (4,2★)'
-description: 'El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. 4,2★ (419 opiniones): qué dicen los visitantes, horarios y consejos.'
+description: 'El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. 4,2★ (439 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. Calcule entre dos y tres horas para completar el circuito, use calzado adecuado y lleve su propia agua. Los fines de semana el parque está más tranquilo de 19:00 a 20:00, mientras que las llegadas alcanzan su pico de 9:00 a 11:00, de 13:00 a 14:00, de 15:00 a 19:00 y de 21:00 a 23:00; por eso conviene empezar temprano o aprovechar la franja de 19:00 a 20:00 para evitar las multitudes.
 faq:
   - q: ¿Cuánto se tarda en recorrer el Parque Nacional de Kep?

@@ -1,41 +1,46 @@
 ---
-title: "Le Panier: Seattle Travel Guide (4.7★)"
-description: "Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place Market, best known for its lavender shortbread and towers of macarons. 4.7★ (3,102 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Seattle"
-category: "trendy"
-pubDate: "2026-09-06T10:55:14.111Z"
+title: 'Le Panier: Seattle Travel Guide (4.7★)'
+description: >-
+  Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place
+  Market, best known for its lavender shortbread and towers of macarons. 4.7★
+  (3,163 reviews) — what visitors say, hours, and tips.
+country: United States
+region: Seattle
+category: trendy
+pubDate: '2026-09-06T10:55:14.111Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Le_Panier%2C_Seattle_%282022%29_-_02.jpg/1920px-Le_Panier%2C_Seattle_%282022%29_-_02.jpg"
-  credit: "Photo: Another Believer / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Le_Panier,_Seattle_(2022)_-_02.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Le_Panier%2C_Seattle_%282022%29_-_02.jpg/1920px-Le_Panier%2C_Seattle_%282022%29_-_02.jpg
+  credit: 'Photo: Another Believer / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Le_Panier,_Seattle_(2022)_-_02.jpg'
   focus:
     x: 25
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJSZYmxLJqkFQRw_JlbdtkVBE"
-  name: "Le Panier"
-  address: "1902 Pike Pl, Seattle, WA 98101, USA"
+  id: ChIJSZYmxLJqkFQRw_JlbdtkVBE
+  name: Le Panier
+  address: '1902 Pike Pl, Seattle, WA 98101, USA'
   rating: 4.7
-  userRatingsTotal: 3102
-  priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=1248733890284483267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3163
+  priceLevel: 1
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1248733890284483267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.609844599999995
   lng: -122.34219370000001
-  phone: "+1 206-441-3669"
+  phone: +1 206-441-3669
   openingHours:
-    - "Monday: 7:00 AM – 6:00 PM"
-    - "Tuesday: 7:00 AM – 6:00 PM"
-    - "Wednesday: 7:00 AM – 6:00 PM"
-    - "Thursday: 7:00 AM – 6:00 PM"
-    - "Friday: 7:00 AM – 6:00 PM"
-    - "Saturday: 7:00 AM – 6:00 PM"
-    - "Sunday: 7:00 AM – 6:00 PM"
+    - 'Monday: 7:00 AM – 6:00 PM'
+    - 'Tuesday: 7:00 AM – 6:00 PM'
+    - 'Wednesday: 7:00 AM – 6:00 PM'
+    - 'Thursday: 7:00 AM – 6:00 PM'
+    - 'Friday: 7:00 AM – 6:00 PM'
+    - 'Saturday: 7:00 AM – 6:00 PM'
+    - 'Sunday: 7:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-06
+    updated: 2026-09-06T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -52,24 +57,42 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_4542566b7464626c4a5f775251466b714a4c786d595a534a496843"
+    venueId: ven_4542566b7464626c4a5f775251466b714a4c786d595a534a496843
 tags:
-  - "seattle"
-  - "bakery"
-quickAnswer: "Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place Market, best known for its lavender shortbread and towers of macarons. It's open daily 7am–6pm, and the calmest stretch to visit is right at opening on a weekday; weekends stay busy from 9am until nearly closing, easing off only in the last hour before 6pm. Expect a short outdoor queue most of the day, cash and card both accepted, and a walk-up counter rather than table service."
+  - seattle
+  - bakery
+quickAnswer: >-
+  Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place
+  Market, best known for its lavender shortbread and towers of macarons. It's
+  open daily 7am–6pm, and the calmest stretch to visit is right at opening on a
+  weekday; weekends stay busy from 9am until nearly closing, easing off only in
+  the last hour before 6pm. Expect a short outdoor queue most of the day, cash
+  and card both accepted, and a walk-up counter rather than table service.
 faq:
-  - q: "What is Le Panier best known for?"
-    a: "Its lavender shortbread, a house specialty, along with French macarons, canelés, and croissants baked fresh daily."
-  - q: "What are Le Panier's hours?"
-    a: "Open daily from 7am to 6pm, seven days a week, with no early or late exceptions."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays are steady all day, but the calmest single window is 5pm–6pm on weekends, right before closing. Weekends stay busy from 9am to 5pm."
-  - q: "How do I get to Le Panier without a car?"
-    a: "It's about a 10-minute walk downhill from Westlake Station on the Link light rail, or a short walk from the Seattle Streetcar's Westlake stops."
-  - q: "Is there seating at Le Panier?"
-    a: "Seating is minimal and it's mainly a walk-up counter; most people eat standing at the ledge or take pastries to benches overlooking Elliott Bay nearby."
+  - q: What is Le Panier best known for?
+    a: >-
+      Its lavender shortbread, a house specialty, along with French macarons,
+      canelés, and croissants baked fresh daily.
+  - q: What are Le Panier's hours?
+    a: >-
+      Open daily from 7am to 6pm, seven days a week, with no early or late
+      exceptions.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays are steady all day, but the calmest single window is 5pm–6pm on
+      weekends, right before closing. Weekends stay busy from 9am to 5pm.
+  - q: How do I get to Le Panier without a car?
+    a: >-
+      It's about a 10-minute walk downhill from Westlake Station on the Link
+      light rail, or a short walk from the Seattle Streetcar's Westlake stops.
+  - q: Is there seating at Le Panier?
+    a: >-
+      Seating is minimal and it's mainly a walk-up counter; most people eat
+      standing at the ledge or take pastries to benches overlooking Elliott Bay
+      nearby.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-11'
 ---
 Pike Place Market has hundreds of stalls selling everything from fish to flowers, but the smell that stops foot traffic cold is butter and sugar drifting out of a narrow storefront near the market's north end. That's Le Panier, and the queue spilling onto the sidewalk is usually the first sign you've found it.
 

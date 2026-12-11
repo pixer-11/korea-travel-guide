@@ -30,7 +30,7 @@ place:
     24/36, Bo Put, Amphoe Koh samui, ตำบล บ่อผุด koh samui, สุราษฎร์ธานี 84320,
     Thailand
   rating: 4.9
-  userRatingsTotal: 1418
+  userRatingsTotal: 1932
   googleMapsUrl: >-
     https://maps.google.com/?cid=12435870833262051624&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -45,7 +45,7 @@ place:
     - 'Friday: 1:00 – 11:00 PM'
     - 'Saturday: 1:00 – 11:00 PM'
     - 'Sunday: 1:00 – 11:00 PM'
-  priceLevel: 2
+  priceLevel: 3
 tags:
   - koh samui
   - local restaurant
@@ -81,7 +81,7 @@ faq:
       Friday evenings for its walking street market, or pair with a sunset walk
       on quieter Bo Put beach.
 aiGenerated: true
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## Why Salt & Oak stands out

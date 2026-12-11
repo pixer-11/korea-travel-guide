@@ -3,7 +3,7 @@ title: 'Kobe Harborland: Travel Guide (4.3★)'
 description: >-
   Kobe Harborland is a waterside shopping and dining district built around the
   old Kobe railway station, best visited in the late afternoon so you can shop
-  before dark and watch the harbor lights come on. 4.3★ (12,034 reviews) — what
+  before dark and watch the harbor lights come on. 4.3★ (12,677 reviews) — what
   visitors say, hours, and tips.
 country: Japan
 region: Kobe
@@ -25,7 +25,7 @@ place:
   name: Kobe Harborland
   address: '1 Chome-7 Higashikawasakicho, Chuo Ward, Kobe, Hyogo 650-0044, Japan'
   rating: 4.3
-  userRatingsTotal: 12034
+  userRatingsTotal: 12677
   googleMapsUrl: >-
     https://maps.google.com/?cid=12749193704110128037&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       reservations are worth booking ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## Why go

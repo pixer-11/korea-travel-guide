@@ -3,7 +3,7 @@ title: 'Mattancherry Palace: Kochi Travel Guide (4.2★)'
 description: >-
   Mattancherry Palace (also called the Dutch Palace) is open 10am–5pm daily
   except Friday, and it's small enough to see properly in 45–60 minutes. 4.2★
-  (19,985 reviews) — what visitors say, hours, and tips.
+  (20,564 reviews) — what visitors say, hours, and tips.
 country: India
 region: Kochi
 category: attraction
@@ -24,9 +24,9 @@ gallery:
 place:
   id: ChIJG3_h00RtCDsRyLV04bOkgGg
   name: Mattancherry Palace
-  address: 'Mattancherry, Kochi, Kerala 682002, India'
+  address: 'Mattancherry, Kochi, Keralam 682002, India'
   rating: 4.2
-  userRatingsTotal: 19985
+  userRatingsTotal: 20564
   googleMapsUrl: >-
     https://maps.google.com/?cid=7530199669452092872&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       Mattancherry loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 You step off Bazaar Road into a low, laterite-walled courtyard, and the noise of Mattancherry's tuk-tuks drops away almost immediately. This isn't a palace of soaring domes or gilded gates. It's a squat, single-storey Kerala-style structure with a pitched, tiled roof, originally built by the Portuguese and later renovated by the Dutch, which is why most people here still call it the Dutch Palace.
 

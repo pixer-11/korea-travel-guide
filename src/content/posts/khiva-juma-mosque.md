@@ -2,7 +2,7 @@
 title: 'Juma Mosque: Khiva Travel Guide (4.7★)'
 description: >-
   The Juma Mosque sits in the heart of Itchan Kala, Khiva's walled inner city,
-  open daily 9am–6pm. 4.7★ (995 reviews) — what visitors say, hours, and tips.
+  open daily 9am–6pm. 4.7★ (1,088 reviews) — what visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction
@@ -27,7 +27,7 @@ place:
   name: Juma Mosque
   address: '99G5+XXV, Khiva, Xorazm Region, Uzbekistan'
   rating: 4.7
-  userRatingsTotal: 995
+  userRatingsTotal: 1088
   googleMapsUrl: >-
     https://maps.google.com/?cid=4606812180014022673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       inside Itchan Kala, making an easy half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 You step through a low wooden doorway off a sun-bleached lane in Itchan Kala, and the noise of the old city just stops. No dome overhead, no soaring iwan, just a flat mud roof held up by a dark, silent forest of wood.
 

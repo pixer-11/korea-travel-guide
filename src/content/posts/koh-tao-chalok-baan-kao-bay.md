@@ -2,7 +2,7 @@
 title: 'Chalok baan kao bay: Koh Tao Travel Guide (4.4★)'
 description: >-
   Chalok Baan Kao Bay is a curved, coconut-palm-backed beach on Koh Tao's south
-  coast, quieter and more local-feeling than Sairee Beach up north. 4.4★ (652
+  coast, quieter and more local-feeling than Sairee Beach up north. 4.4★ (659
   reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Koh Tao
@@ -30,7 +30,7 @@ place:
   name: Chalok baan kao bay
   address: '3R8G+R2M, Ko Tao, Ko Pha-ngan District, Surat Thani 84280, Thailand'
   rating: 4.4
-  userRatingsTotal: 652
+  userRatingsTotal: 659
   googleMapsUrl: >-
     https://maps.google.com/?cid=13801417189905161683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -104,7 +104,7 @@ faq:
       Pinnacle and Southwest Pinnacle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## Why go
 

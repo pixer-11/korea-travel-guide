@@ -4,7 +4,7 @@ description: >-
   Kalta Minor is Khiva's stubby, turquoise-tiled minaret in the Ichan-Qala old
   town, open around the clock and free to view from the street (the small inner
   square around it has a modest entry fee as part of the Ichan-Qala complex
-  ticket). 4.8★ (1,482 reviews) — what visitors say, hours, and tips.
+  ticket). 4.8★ (1,678 reviews) — what visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: hidden-gem
@@ -31,7 +31,7 @@ place:
   name: Kalta Minor Minaret
   address: '99H5+85H, Khiva, Xorazm Region, Uzbekistan'
   rating: 4.8
-  userRatingsTotal: 1482
+  userRatingsTotal: 1678
   googleMapsUrl: >-
     https://maps.google.com/?cid=13053319094721247504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -113,7 +113,7 @@ faq:
       hour, or half a day for the whole old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 You see it before you reach it, a fat turquoise barrel rising over the mud-brick skyline of Ichan-Qala, looking less like a minaret and more like the base of something that was supposed to keep going.

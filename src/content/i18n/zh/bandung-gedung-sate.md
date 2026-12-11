@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bandung-gedung-sate
-srcHash: '8f43898be8b4'
+srcHash: 'f636ed83c5d1'
 title: Gedung Sate（沙德大楼）万隆旅行指南（4.7星）
-description: Gedung Sate（沙德大楼）坐落于万隆芝塔龙（Citarum）一带的万隆韦丹区（Bandung Wetan），位于Diponegoro路上，是一座宏伟的荷兰殖民时期建筑，如今是西爪哇省政府所在地。4.7星（8,658条评论）——看看游客怎么说，以及开放时间和游览贴士。
+description: Gedung Sate（沙德大楼）坐落于万隆芝塔龙（Citarum）一带的万隆韦丹区（Bandung Wetan），位于Diponegoro路上，是一座宏伟的荷兰殖民时期建筑，如今是西爪哇省政府所在地。4.7星（9,187条评论）——看看游客怎么说，以及开放时间和游览贴士。
 quickAnswer: Gedung Sate（沙德大楼）坐落于万隆芝塔龙（Citarum）一带的万隆韦丹区（Bandung Wetan），位于Diponegoro路上，是一座宏伟的荷兰殖民时期建筑，如今是西爪哇省政府所在地。开放时间为周二至周六上午9:30到下午4点，周一和周日闭馆，出发前最好先安排好行程。这里值得一看的是内部的博物馆和门前宽阔的草坪，建议预留一小时到一个半小时。
 faq:
   - q: Gedung Sate的开放时间是怎样的？

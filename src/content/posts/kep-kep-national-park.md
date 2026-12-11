@@ -3,7 +3,7 @@ title: 'Kep National Park: Travel Guide (4.2★)'
 description: >-
   Kep National Park is a small, walkable coastal hill park in southern Cambodia,
   best known for its circular ridge trail, sea viewpoints, and a hilltop pagoda.
-  4.2★ (419 reviews) — what visitors say, hours, and tips.
+  4.2★ (439 reviews) — what visitors say, hours, and tips.
 country: Cambodia
 region: Kep
 category: attraction
@@ -23,7 +23,7 @@ place:
   name: Kep National Park
   address: 'Krong Kaeb, Cambodia'
   rating: 4.2
-  userRatingsTotal: 419
+  userRatingsTotal: 439
   googleMapsUrl: >-
     https://maps.google.com/?cid=10899307425206914596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -54,8 +54,9 @@ quickAnswer: >-
   Kep National Park is a small, walkable coastal hill park in southern Cambodia,
   best known for its circular ridge trail, sea viewpoints, and a hilltop pagoda.
   Budget two to three hours for the full loop, wear real shoes, and bring your
-  own water. Weekends are quietest from 7pm to 8pm — arrivals peak from 9am to 11am,
-  1pm to 2pm, 3pm to 7pm and 9pm to 11pm, so an early start or that 7pm to 8pm lull avoids the crowds.
+  own water. Weekends are quietest from 7pm to 8pm — arrivals peak from 9am to
+  11am, 1pm to 2pm, 3pm to 7pm and 9pm to 11pm, so an early start or that 7pm to
+  8pm lull avoids the crowds.
 faq:
   - q: How long does it take to walk Kep National Park?
     a: >-
@@ -63,9 +64,9 @@ faq:
       pace. A shorter walk to the first viewpoint and back takes under an hour.
   - q: When is the quietest time to visit?
     a: >-
-      On weekends, the park is calmest between 7pm and 8pm. Arrivals peak
-      from 9am to 11am, 1pm to 2pm, 3pm to 7pm and 9pm to 11pm, so plan around those stretches if
-      you want the trail to yourself.
+      On weekends, the park is calmest between 7pm and 8pm. Arrivals peak from
+      9am to 11am, 1pm to 2pm, 3pm to 7pm and 9pm to 11pm, so plan around those
+      stretches if you want the trail to yourself.
   - q: Do I need to book or pay an entrance fee?
     a: >-
       There's no formal booking system. Bring small cash for any entrance
@@ -83,7 +84,7 @@ faq:
       full sun.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-06'
+updatedDate: '2026-12-11'
 ---
 ## Why go
 

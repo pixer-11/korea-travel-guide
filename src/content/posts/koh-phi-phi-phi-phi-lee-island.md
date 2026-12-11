@@ -28,7 +28,7 @@ place:
   name: Phi Phi Lee Island
   address: '89 ริชาร์ด ทัวร์ Richard Tour 7 ตำบล ไม้ขาว อำเภอถลาง ภูเก็ต 83110, Thailand'
   rating: 4.8
-  userRatingsTotal: 86
+  userRatingsTotal: 88
   googleMapsUrl: >-
     https://maps.google.com/?cid=7352663727558494117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       Lagoon or Loh Samah Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## Why Phi Phi Lee, not just Phi Phi Don

@@ -21,19 +21,22 @@ heroImage:
     x: 50
     'y': 35
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/16132548_pKZoudoSA4AgXYlGdOZ57-nHJe_1oJZQNWG8CsqUnXI.jpg"
-    credit: "Photo: Foursquare user content (Angthong Islands National Marine Park (อุทยานแห่งชาติ หมู่เกาะอ่างทอง))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4c6cade223c1a1cd41721acf"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/16132548_pKZoudoSA4AgXYlGdOZ57-nHJe_1oJZQNWG8CsqUnXI.jpg
+    credit: >-
+      Photo: Foursquare user content (Angthong Islands National Marine Park
+      (อุทยานแห่งชาติ หมู่เกาะอ่างทอง))
+    license: foursquare
+    source: 'https://foursquare.com/v/4c6cade223c1a1cd41721acf'
 place:
   id: ChIJ5x4DAX7-VDARkJi8xghaoRg
   name: Mu Ko Ang Thong National Marine Park
   address: 'Ang Thong, Ko Samui District, Surat Thani 84280, Thailand'
   rating: 4.7
-  userRatingsTotal: 4672
+  userRatingsTotal: 4757
   googleMapsUrl: >-
     https://maps.google.com/?cid=1774798721901172880&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: 9.6352349
   lng: 99.671822
   phone: +66 77 286 025
@@ -100,8 +103,8 @@ faq:
       Yes, the park operates 8am to 5pm daily, though your actual visiting hours
       depend on your tour's schedule rather than the gate times themselves.
 aiGenerated: true
-draft: false
-updatedDate: '2026-09-07'
+draft: true
+updatedDate: '2026-12-11'
 ---
 
 ## What you're actually visiting

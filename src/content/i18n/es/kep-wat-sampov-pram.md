@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kep-wat-sampov-pram
-srcHash: '831bb37b49ad'
+srcHash: '19726015c030'
 title: 'Wat Sampov Pram: guía de viaje de Kampot (4.5★)'
-description: 'En la meseta de Bokor, provincia de Kampot (Camboya), muy cerca de la antigua estación de montaña de Bokor, se alza el templo budista Wat Sampov Pram. Conviene llegar temprano, antes de que la niebla cubra la montaña. 4.5★ (674 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'En la meseta de Bokor, provincia de Kampot (Camboya), muy cerca de la antigua estación de montaña de Bokor, se alza el templo budista Wat Sampov Pram. Conviene llegar temprano, antes de que la niebla cubra la montaña. 4.5★ (720 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Wat Sampov Pram es un templo budista situado en la meseta de Bokor, en la provincia camboyana de Kampot, a poca distancia de la antigua estación de montaña de Bokor (Bokor Hill Station). La mayoría de los viajeros lo visita durante una excursión de un día a Bokor desde Kampot. Lo ideal es llegar temprano, antes de que la niebla suba por la montaña, y reservar entre 30 y 60 minutos, además de unos momentos de silencio si coincide con algún monje.
 faq:
   - q: ¿Cómo se llega a Wat Sampov Pram?

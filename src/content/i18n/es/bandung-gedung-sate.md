@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bandung-gedung-sate
-srcHash: '8f43898be8b4'
+srcHash: 'f636ed83c5d1'
 title: 'Gedung Sate: Guía de viaje de Bandung (4,7★)'
-description: 'El Gedung Sate, en la zona de Citarum de Bandung (distrito de Bandung Wetan), es el imponente edificio colonial neerlandés de Jl. Diponegoro que hoy alberga la sede del gobierno provincial de Java Occidental. 4,7★ (8.658 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Gedung Sate, en la zona de Citarum de Bandung (distrito de Bandung Wetan), es el imponente edificio colonial neerlandés de Jl. Diponegoro que hoy alberga la sede del gobierno provincial de Java Occidental. 4,7★ (9.187 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Gedung Sate, en la zona de Citarum de Bandung (distrito de Bandung Wetan), es el imponente edificio colonial neerlandés de Jl. Diponegoro que hoy funciona como sede del gobierno provincial de Java Occidental. Abre de martes a sábado, de 9:30 a 16:00, y permanece cerrado los lunes y domingos, así que conviene organizarse antes de ir. Vale la pena visitarlo por el museo interior y el amplio jardín delantero; conviene reservar entre una hora y 90 minutos.
 faq:
   - q: ¿Cuál es el horario del Gedung Sate?

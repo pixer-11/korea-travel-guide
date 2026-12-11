@@ -1,44 +1,53 @@
 ---
-title: "Buddha Tooth Relic Temple: Chinatown Travel Guide (4.6★)"
-description: "The Buddha Tooth Relic Temple in Chinatown, Singapore is open daily from 7am to 5pm, and the calmest time to visit is right at opening, between 7am and 10am, before tour groups arrive. 4.6★ (12,281 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Chinatown"
-category: "attraction"
-pubDate: "2026-09-07T10:41:34.453Z"
+title: 'Buddha Tooth Relic Temple: Chinatown Travel Guide (4.6★)'
+description: >-
+  The Buddha Tooth Relic Temple in Chinatown, Singapore is open daily from 7am
+  to 5pm, and the calmest time to visit is right at opening, between 7am and
+  10am, before tour groups arrive. 4.6★ (12,503 reviews) — what visitors say,
+  hours, and tips.
+country: Singapore
+region: Chinatown
+category: attraction
+pubDate: '2026-09-07T10:41:34.453Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg/1920px-BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg"
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg/1920px-BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:BTRTM_as_seen_from_Maxwell_MRT_entrance_(2025)_-_img_05.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Chinatown_-_Buddha_Tooth_Relic_temple.jpg"
-    credit: "Photo: Orderinchaos / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Chinatown_-_Buddha_Tooth_Relic_temple.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/0/0f/Chinatown_-_Buddha_Tooth_Relic_temple.jpg
+    credit: 'Photo: Orderinchaos / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Chinatown_-_Buddha_Tooth_Relic_temple.jpg
 place:
-  id: "ChIJ0bwmznIZ2jEREOCMNggtIBk"
-  name: "Buddha Tooth Relic Temple"
-  address: "288 S Bridge Rd, Singapore 058840"
+  id: ChIJ0bwmznIZ2jEREOCMNggtIBk
+  name: Buddha Tooth Relic Temple
+  address: '288 S Bridge Rd, Singapore 058840'
   rating: 4.6
-  userRatingsTotal: 12281
-  googleMapsUrl: "https://maps.google.com/?cid=1810496563501129744&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 12503
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1810496563501129744&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.2815155
   lng: 103.84423969999999
-  phone: "+65 6220 0220"
+  phone: +65 6220 0220
   openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-07
+    updated: 2026-09-07T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -57,24 +66,43 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_6b42497467674e4d434f4552456a325a496e7a6d7762304a496843"
+    venueId: ven_6b42497467674e4d434f4552456a325a496e7a6d7762304a496843
 tags:
-  - "chinatown"
-  - "museum"
-quickAnswer: "The Buddha Tooth Relic Temple in Chinatown, Singapore is open daily from 7am to 5pm, and the calmest time to visit is right at opening, between 7am and 10am, before tour groups arrive. It's free to enter (small optional donation), sits on South Bridge Road a short walk from Chinatown MRT, and holds a rooftop garden, a museum of Buddhist relics and a top-floor stupa room. Budget 45 minutes to an hour, more if you linger in the rooftop garden."
+  - chinatown
+  - museum
+quickAnswer: >-
+  The Buddha Tooth Relic Temple in Chinatown, Singapore is open daily from 7am
+  to 5pm, and the calmest time to visit is right at opening, between 7am and
+  10am, before tour groups arrive. It's free to enter (small optional donation),
+  sits on South Bridge Road a short walk from Chinatown MRT, and holds a rooftop
+  garden, a museum of Buddhist relics and a top-floor stupa room. Budget 45
+  minutes to an hour, more if you linger in the rooftop garden.
 faq:
-  - q: "How much does it cost to enter the Buddha Tooth Relic Temple?"
-    a: "Entry is free. There's a donation box near the entrance, and contributions are optional, not required."
-  - q: "What's the nearest MRT station?"
-    a: "Chinatown MRT (exits A/E area) is about a 5-7 minute walk. The temple is at 288 South Bridge Road."
-  - q: "When is the quietest time to visit?"
-    a: "Both weekdays and weekends are calmest from 7am to 10am, right after the 7am opening. Try to avoid 11am to 4pm on weekends, when it's busiest."
-  - q: "How long should I plan to spend there?"
-    a: "Most visitors spend 45 minutes to an hour, covering the main hall, museum floors and rooftop garden. Add extra time if the Buddhist culture museum interests you."
-  - q: "Is there a dress code?"
-    a: "Yes, shoulders and knees should be covered. Shawls are typically available to borrow at the entrance if needed, and shoes come off before certain upper rooms."
+  - q: How much does it cost to enter the Buddha Tooth Relic Temple?
+    a: >-
+      Entry is free. There's a donation box near the entrance, and contributions
+      are optional, not required.
+  - q: What's the nearest MRT station?
+    a: >-
+      Chinatown MRT (exits A/E area) is about a 5-7 minute walk. The temple is
+      at 288 South Bridge Road.
+  - q: When is the quietest time to visit?
+    a: >-
+      Both weekdays and weekends are calmest from 7am to 10am, right after the
+      7am opening. Try to avoid 11am to 4pm on weekends, when it's busiest.
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visitors spend 45 minutes to an hour, covering the main hall, museum
+      floors and rooftop garden. Add extra time if the Buddhist culture museum
+      interests you.
+  - q: Is there a dress code?
+    a: >-
+      Yes, shoulders and knees should be covered. Shawls are typically available
+      to borrow at the entrance if needed, and shoes come off before certain
+      upper rooms.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-11'
 ---
 Four storeys of dark timber and red lacquer rise above the shophouses on South Bridge Road, built in the style of Tang dynasty temples even though the building itself is only from 2007. It's easy to spot: the roofline alone, tiered and heavy with carved eaves, stands out from the low, pastel-painted shopfronts around it in the heart of Chinatown.
 

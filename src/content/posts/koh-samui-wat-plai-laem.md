@@ -3,7 +3,7 @@ title: 'Wat Plai Laem: Koh Samui Travel Guide (4.7★)'
 description: >-
   Wat Plai Laem, on Koh Samui's northeast coast near Bophut and Big Buddha
   Beach, is a modern Buddhist-Chinese temple complex famous for its lake and the
-  18-armed Guanyin statue rising from the water. 4.7★ (8,429 reviews) — what
+  18-armed Guanyin statue rising from the water. 4.7★ (8,661 reviews) — what
   visitors say, hours, and tips.
 country: Thailand
 region: Koh Samui
@@ -32,7 +32,7 @@ place:
     Wat Plai Laem, 4171, Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani
     84320, Thailand
   rating: 4.7
-  userRatingsTotal: 8429
+  userRatingsTotal: 8661
   googleMapsUrl: >-
     https://maps.google.com/?cid=14938483372172266431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       visited on the same trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## What you're actually looking at

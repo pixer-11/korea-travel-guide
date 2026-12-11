@@ -1,40 +1,45 @@
 ---
-title: "Lincoln Memorial: Washington DC Travel Guide (4.8★)"
-description: "The Lincoln Memorial in Washington DC sits at the west end of the National Mall, facing the Reflecting Pool and the Washington Monument. 4.8★ (54,427 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Washington DC"
-category: "attraction"
-pubDate: "2026-09-06T10:45:15.891Z"
+title: 'Lincoln Memorial: Washington DC Travel Guide (4.8★)'
+description: >-
+  The Lincoln Memorial in Washington DC sits at the west end of the National
+  Mall, facing the Reflecting Pool and the Washington Monument. 4.8★ (54,287
+  reviews) — what visitors say, hours, and tips.
+country: United States
+region: Washington DC
+category: attraction
+pubDate: '2026-09-06T10:45:15.891Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/1920px-Lincoln_Memorial_east_side.JPG"
-  credit: "Photo: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/1920px-Lincoln_Memorial_east_side.JPG
+  credit: 'Photo: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJh2KQ4HG3t4kRti5cycnRSRA"
-  name: "Lincoln Memorial"
-  address: "2 Lincoln Memorial Cir NW, Washington, DC 20002, USA"
+  id: ChIJh2KQ4HG3t4kRti5cycnRSRA
+  name: Lincoln Memorial
+  address: '2 Lincoln Memorial Cir NW, Washington, DC 20002, USA'
   rating: 4.8
-  userRatingsTotal: 54427
-  googleMapsUrl: "https://maps.google.com/?cid=1173699842503618230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 54287
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1173699842503618230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 38.8892686
   lng: -77.050176
-  phone: "+1 202-426-6841"
+  phone: +1 202-426-6841
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-06
+    updated: 2026-09-06T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -63,24 +68,44 @@ place:
       - 19
       - 20
       - 21
-    venueId: "ven_415253526e637963356974526b347433474834514b32684a496843"
+    venueId: ven_415253526e637963356974526b347433474834514b32684a496843
 tags:
-  - "washington dc"
-  - "historic site"
-quickAnswer: "The Lincoln Memorial in Washington DC sits at the west end of the National Mall, facing the Reflecting Pool and the Washington Monument. It's open 24 hours daily and free to enter, with the calmest window between 7am and 9am on both weekdays and weekends; expect heavy crowds from 10am to 10pm on weekends. Budget 45–60 minutes to climb the steps, see the statue and read the inscribed speeches."
+  - washington dc
+  - historic site
+quickAnswer: >-
+  The Lincoln Memorial in Washington DC sits at the west end of the National
+  Mall, facing the Reflecting Pool and the Washington Monument. It's open 24
+  hours daily and free to enter, with the calmest window between 7am and 9am on
+  both weekdays and weekends; expect heavy crowds from 10am to 10pm on weekends.
+  Budget 45–60 minutes to climb the steps, see the statue and read the inscribed
+  speeches.
 faq:
-  - q: "What are the opening hours for the Lincoln Memorial?"
-    a: "It's open 24 hours every day of the week, with no admission fee and no ticket required."
-  - q: "When is the quietest time to visit?"
-    a: "Foot traffic is lowest between 7am and 9am on both weekdays and weekends. Weekends from 10am to 10pm are the busiest stretch, so avoid arriving then if you want fewer crowds."
-  - q: "How do I get to the Lincoln Memorial without driving?"
-    a: "The nearest Metro station is Foggy Bottom-GWU on the Blue, Orange and Silver lines, about a 20-minute walk. The DC Circulator's National Mall route also stops nearby."
-  - q: "How long should I plan to spend there?"
-    a: "Most visitors spend 45 minutes to an hour, enough time to read both inscribed speeches, view the murals, and take photos from the steps."
-  - q: "What else is nearby?"
-    a: "The Vietnam Veterans Memorial and Korean War Veterans Memorial are both a short walk away, and the Martin Luther King Jr. Memorial is about 10 minutes on foot along the Tidal Basin."
+  - q: What are the opening hours for the Lincoln Memorial?
+    a: >-
+      It's open 24 hours every day of the week, with no admission fee and no
+      ticket required.
+  - q: When is the quietest time to visit?
+    a: >-
+      Foot traffic is lowest between 7am and 9am on both weekdays and weekends.
+      Weekends from 10am to 10pm are the busiest stretch, so avoid arriving then
+      if you want fewer crowds.
+  - q: How do I get to the Lincoln Memorial without driving?
+    a: >-
+      The nearest Metro station is Foggy Bottom-GWU on the Blue, Orange and
+      Silver lines, about a 20-minute walk. The DC Circulator's National Mall
+      route also stops nearby.
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visitors spend 45 minutes to an hour, enough time to read both
+      inscribed speeches, view the murals, and take photos from the steps.
+  - q: What else is nearby?
+    a: >-
+      The Vietnam Veterans Memorial and Korean War Veterans Memorial are both a
+      short walk away, and the Martin Luther King Jr. Memorial is about 10
+      minutes on foot along the Tidal Basin.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-11'
 ---
 ## Getting your bearings
 

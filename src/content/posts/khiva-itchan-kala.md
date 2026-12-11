@@ -3,7 +3,7 @@ title: 'Itchan Kala: Khiva Travel Guide (4.7★)'
 description: >-
   Itchan Kala, Khiva's walled inner city, is open daily 9am–7pm and is best
   explored early — between 9am and 11am is the calmest window, even on weekends,
-  before tour groups fill the lanes from noon onward. 4.7★ (3,939 reviews) —
+  before tour groups fill the lanes from noon onward. 4.7★ (4,235 reviews) —
   what visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
@@ -27,7 +27,7 @@ place:
   name: Itchan Kala
   address: 'А, Болтаева-41, 220900, Xiva, Xorazm Viloyati, Uzbekistan'
   rating: 4.7
-  userRatingsTotal: 3939
+  userRatingsTotal: 4235
   googleMapsUrl: >-
     https://maps.google.com/?cid=4116523595029854662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       of the Islom Hoja minaret.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 ## Why go
 

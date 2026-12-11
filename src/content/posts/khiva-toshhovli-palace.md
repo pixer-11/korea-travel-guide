@@ -2,7 +2,7 @@
 title: 'Toshhovli Palace: Khiva Travel Guide (4.7★)'
 description: >-
   Toshhovli Palace sits inside Khiva's walled old city, Ichan-Qala, a
-  five-minute walk from the Kunya-Ark citadel. 4.7★ (525 reviews) — what
+  five-minute walk from the Kunya-Ark citadel. 4.7★ (606 reviews) — what
   visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
@@ -27,7 +27,7 @@ place:
   name: Toshhovli Palace
   address: 'Khiva, Xorazm Region, Uzbekistan'
   rating: 4.7
-  userRatingsTotal: 525
+  userRatingsTotal: 606
   googleMapsUrl: >-
     https://maps.google.com/?cid=4315588712759149024&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       wooden columns is an easy walk within the same old-city walls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 ## Why Toshhovli stands apart

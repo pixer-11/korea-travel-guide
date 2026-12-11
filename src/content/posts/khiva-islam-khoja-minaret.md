@@ -1,9 +1,9 @@
 ---
-title: 'Islam Khoja Minaret: Khiva Travel Guide (4.6★)'
+title: 'Islam Khoja Minaret: Khiva Travel Guide (4.5★)'
 description: >-
   The Islam Khoja Minaret is the tallest and most photogenic landmark inside
   Khiva's walled old town, Itchan Kala, rising in bold bands of turquoise, dark
-  blue, and cream tile. 4.6★ (471 reviews) — what visitors say, hours, and tips.
+  blue, and cream tile. 4.5★ (503 reviews) — what visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction
@@ -23,8 +23,8 @@ place:
   id: ChIJ7_GqMxCk30ERk9LzZUsdXjY
   name: Islam Khoja Minaret
   address: 'Islomxoʻja madrasasi va minorasi, Xiva, Xorazm Viloyati, Uzbekistan'
-  rating: 4.6
-  userRatingsTotal: 471
+  rating: 4.5
+  userRatingsTotal: 503
   googleMapsUrl: >-
     https://maps.google.com/?cid=3917600935529140883&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -74,7 +74,7 @@ faq:
       Kala's walls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-11'
 ---
 
 You spot it long before you reach it. Above the mud-brick rooftops of Itchan Kala, a slim tapering tower catches the light in rings of turquoise and cobalt, the tallest thing for miles in this flat Khorezm oasis town.

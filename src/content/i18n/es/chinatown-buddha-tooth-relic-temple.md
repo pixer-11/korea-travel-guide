@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chinatown-buddha-tooth-relic-temple
-srcHash: '7943e5ecb02e'
+srcHash: '1570cf4f8bc3'
 title: 'Templo de la Reliquia del Diente de Buda: Guía de Viaje por Chinatown (4,6★)'
-description: 'El Templo de la Reliquia del Diente de Buda en Chinatown, Singapur, abre a diario de 7:00 a 17:00, y el momento más tranquilo para visitarlo es justo a la apertura, entre las 7:00 y las 10:00, antes de que lleguen los grupos turísticos. 4,6★ (12.281 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Templo de la Reliquia del Diente de Buda en Chinatown, Singapur, abre a diario de 7:00 a 17:00, y el momento más tranquilo para visitarlo es justo a la apertura, entre las 7:00 y las 10:00, antes de que lleguen los grupos turísticos. 4,6★ (12.503 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de la Reliquia del Diente de Buda en Chinatown, Singapur, abre a diario de 7:00 a 17:00, y el momento más tranquilo para visitarlo es justo a la apertura, entre las 7:00 y las 10:00, antes de que lleguen los grupos turísticos. La entrada es gratuita (con donativo opcional), se encuentra en South Bridge Road a poca distancia a pie de la estación Chinatown MRT, y alberga un jardín en la azotea, un museo de reliquias budistas y una sala con una estupa en el último piso. Conviene reservar entre 45 minutos y una hora, más si se demora en el jardín de la azotea.
 faq:
   - q: ¿Cuánto cuesta entrar al Templo de la Reliquia del Diente de Buda?

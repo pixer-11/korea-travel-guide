@@ -1,50 +1,75 @@
 ---
-title: "Modari Khan Mausoleum: Kokand Travel Guide"
-description: "Modari Khan Mausoleum is a quiet 19th-century royal tomb on the northern edge of Kokand, easy to pair with the nearby Khudayar Khan Palace on a half-day loop of the city."
-country: "Uzbekistan"
-region: "Kokand"
-category: "hidden-gem"
-pubDate: "2026-08-20T09:00:58.717Z"
+title: 'Modari Khan Mausoleum: Kokand Travel Guide'
+description: >-
+  Modari Khan Mausoleum is a quiet 19th-century royal tomb on the northern edge
+  of Kokand, easy to pair with the nearby Khudayar Khan Palace on a half-day
+  loop of the city.
+country: Uzbekistan
+region: Kokand
+category: hidden-gem
+pubDate: '2026-08-20T09:00:58.717Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Modari_Khan_Mausoleum_02.jpg/3840px-Modari_Khan_Mausoleum_02.jpg"
-  credit: "Photo: Bgag / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Modari_Khan_Mausoleum_02.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Modari_Khan_Mausoleum_02.jpg/3840px-Modari_Khan_Mausoleum_02.jpg
+  credit: 'Photo: Bgag / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Modari_Khan_Mausoleum_02.jpg'
   focus:
     x: 47
-    y: 30
+    'y': 30
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/1155361_PSvF65drPv6Ew-SNnAtUspa8IqyU7-ZjUoFz5RRAVtc.jpg"
-    credit: "Photo: Foursquare user content (Modari Khan Mausoleum)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/641c2956d815914dbbcd994c"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/1155361_PSvF65drPv6Ew-SNnAtUspa8IqyU7-ZjUoFz5RRAVtc.jpg
+    credit: 'Photo: Foursquare user content (Modari Khan Mausoleum)'
+    license: foursquare
+    source: 'https://foursquare.com/v/641c2956d815914dbbcd994c'
 place:
-  id: "ChIJrRsMBuDuujgR_aMYBVjVgtc"
-  name: "Modari Khan Mausoleum"
-  address: "GXQ3+C92, Unnamed Road, Қўқон, Farg'ona Viloyati, Uzbekistan"
-  rating: 4.7
-  userRatingsTotal: 56
-  googleMapsUrl: "https://maps.google.com/?cid=15529209039146230781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  id: ChIJrRsMBuDuujgR_aMYBVjVgtc
+  name: Modari Khan Mausoleum
+  address: 'GXQ3+C92, Unnamed Road, Қўқон, Farg''ona Viloyati, Uzbekistan'
+  rating: 4.6
+  userRatingsTotal: 65
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15529209039146230781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 40.5385147
   lng: 70.95340449999999
 tags:
-  - "kokand"
-  - "hidden gem"
-quickAnswer: "Modari Khan Mausoleum is a quiet 19th-century royal tomb on the northern edge of Kokand, easy to pair with the nearby Khudayar Khan Palace on a half-day loop of the city. Give it 20-30 minutes — there's rarely anyone else around, so you can look closely at the tilework without jostling for space. Go by taxi or rented car, since it sits on an unnamed side road away from the main tourist strip."
+  - kokand
+  - hidden gem
+quickAnswer: >-
+  Modari Khan Mausoleum is a quiet 19th-century royal tomb on the northern edge
+  of Kokand, easy to pair with the nearby Khudayar Khan Palace on a half-day
+  loop of the city. Give it 20-30 minutes — there's rarely anyone else around,
+  so you can look closely at the tilework without jostling for space. Go by taxi
+  or rented car, since it sits on an unnamed side road away from the main
+  tourist strip.
 faq:
-  - q: "How do I get to Modari Khan Mausoleum?"
-    a: "Take a taxi or rented car in Kokand and navigate using the map pin (GXQ3+C92) rather than the name, since it's on an unnamed side road most drivers won't recognize by address."
-  - q: "How much time should I plan for the visit?"
-    a: "20-30 minutes is enough to walk around the dome, look at the tile fragments, and step into the small tomb chamber."
-  - q: "Is there an entry fee?"
-    a: "There's no formal ticket booth on site; bring some cash in Uzbek som just in case, but don't expect an official admission system like at the Khudayar Khan Palace."
-  - q: "What else should I see nearby?"
-    a: "Pair it with the Khudayar Khan Palace, the Dakhma-i-Shakhon tomb complex, and the Juma Mosque, all a short drive away in central Kokand."
-  - q: "Is it crowded?"
-    a: "No — it's genuinely under-the-radar with no tour groups or queues, so you'll likely have the site to yourself at any time of day."
+  - q: How do I get to Modari Khan Mausoleum?
+    a: >-
+      Take a taxi or rented car in Kokand and navigate using the map pin
+      (GXQ3+C92) rather than the name, since it's on an unnamed side road most
+      drivers won't recognize by address.
+  - q: How much time should I plan for the visit?
+    a: >-
+      20-30 minutes is enough to walk around the dome, look at the tile
+      fragments, and step into the small tomb chamber.
+  - q: Is there an entry fee?
+    a: >-
+      There's no formal ticket booth on site; bring some cash in Uzbek som just
+      in case, but don't expect an official admission system like at the
+      Khudayar Khan Palace.
+  - q: What else should I see nearby?
+    a: >-
+      Pair it with the Khudayar Khan Palace, the Dakhma-i-Shakhon tomb complex,
+      and the Juma Mosque, all a short drive away in central Kokand.
+  - q: Is it crowded?
+    a: >-
+      No — it's genuinely under-the-radar with no tour groups or queues, so
+      you'll likely have the site to yourself at any time of day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-11'
 ---
 
 Kokand doesn't announce this one. You turn off a quiet residential road onto an unmarked lane, past low mud-brick walls and a scatter of apricot trees, and the mausoleum appears almost without warning, a squat, domed structure the colour of baked earth, standing alone in a patch of open ground.
