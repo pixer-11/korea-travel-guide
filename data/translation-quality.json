@@ -43566,5 +43566,89 @@
   "registerBreak": false,
   "worst": "有经验的Chilly Chase跑者到了标志桶前会放慢一步，而不是在湿滑的路面上急转。",
   "at": "2026-12-11T00:27:54.729Z"
+ },
+ "es/borjomi-borjomi-plato-cafe-bar": {
+  "hash": "a1d9ef2dd14a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según el horario de esta semana, el local abre a las 10am y cierra a las 10pm los siete días.",
+  "at": "2026-12-11T07:49:41.532Z"
+ },
+ "es/cancun-mumma-rooftop-bar": {
+  "hash": "b9993c86f6ec",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Así se dispone de un punto de encuentro para trasnochar en El Centro sin necesidad",
+  "at": "2026-12-11T07:49:42.404Z"
+ },
+ "es/los-cabos-the-rooftop-at-the-cape-a-thompson-hotel": {
+  "hash": "841ea04d34f2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Los establecimientos de hotel suelen modificar sus horarios según la temporada",
+  "at": "2026-12-11T07:49:43.148Z"
+ },
+ "ja/borjomi-borjomi-plato-cafe-bar": {
+  "hash": "cfae38e9bf63",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "口コミを書く人たちから安定して高い評価を得ているバー&グリルですが、公園の入口付近のにぎやかな店に比べると、まだあまり知られていません。",
+  "at": "2026-12-11T07:49:44.141Z"
+ },
+ "ja/cancun-mumma-rooftop-bar": {
+  "hash": "7acb256f55c0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "現在は毎日午前11時に開店しています。そのため、マンマは夜のスポットであると同時に、昼の屋上バーとしても使えます。",
+  "at": "2026-12-11T07:49:45.263Z"
+ },
+ "ja/los-cabos-the-rooftop-at-the-cape-a-thompson-hotel": {
+  "hash": "eff4bc64c58b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "カボ周辺ではドル表示の価格が客に不利な形で端数を丸められていることがよくあるからです。",
+  "at": "2026-12-11T07:49:46.103Z"
+ },
+ "ko/borjomi-borjomi-plato-cafe-bar": {
+  "hash": "74de749fa94b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "식당은 아래 마을에 있는데 꼭대기에서 점심을 먹을 생각으로 언덕을 올라가거나, 반대로 위에 있는데 아래에서 헤매는 일이 없도록 출발 전에 지도에서 위치를 꼭 확인하시기 바랍니다.",
+  "at": "2026-12-11T07:49:47.508Z"
+ },
+ "ko/cancun-mumma-rooftop-bar": {
+  "hash": "96093d06f9a1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이곳에서는 올인클루시브 손목밴드 대신 사무실과 택시, 타코 노점이 도시를 움직이며, 시간도 이곳만의 속도로 흘러갑니다.",
+  "at": "2026-12-11T07:49:54.314Z"
+ },
+ "ko/los-cabos-the-rooftop-at-the-cape-a-thompson-hotel": {
+  "hash": "108131b7fb29",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "일요일부터 목요일까지는 오후 11:00에 닫고, 금요일과 토요일에는 새벽 1:00까지 영업합니다.",
+  "at": "2026-12-11T07:49:55.244Z"
+ },
+ "zh/borjomi-borjomi-plato-cafe-bar": {
+  "hash": "ef99ab843b54",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "按本周的安排，这里每周七天营业，上午10点开门，晚上10点打烊。",
+  "at": "2026-12-11T07:50:03.664Z"
+ },
+ "zh/cancun-mumma-rooftop-bar": {
+  "hash": "24603b0d49e8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这样一来，不必回酒店区泡夜店，在市中心也有个深夜落脚处。",
+  "at": "2026-12-11T07:50:04.524Z"
+ },
+ "zh/los-cabos-the-rooftop-at-the-cape-a-thompson-hotel": {
+  "hash": "38769568fd95",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "卡波一带用美元标价时，常常取整取得对游客不利",
+  "at": "2026-12-11T07:50:05.431Z"
  }
 }

@@ -6049,6 +6049,12 @@
   "reason": "publish gate: Forest stream scene plausible for Borjomi Park setting",
   "at": "2026-10-25T13:00:55.562Z"
  },
+ "borjomi-borjomi-plato-cafe-bar\u0001https://fastly.4sqi.net/img/general/original/9640802_mPbU-L9A0mkF4kaDwtHSSq8-q1Vhw6GLtPd-DjrHPWc.jpg": {
+  "slug": "borjomi-borjomi-plato-cafe-bar",
+  "verdict": "MATCH",
+  "reason": "publish gate: Terrace table with scenic mountain view represents cafe's seating area",
+  "at": "2026-12-11T07:44:08.910Z"
+ },
  "borjomi-gogia-fortress\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/2024-08-25_Gogia_Fortress%2C_Borjomi.jpg/3840px-2024-08-25_Gogia_Fortress%2C_Borjomi.jpg": {
   "slug": "borjomi-gogia-fortress",
   "verdict": "MATCH",
@@ -7922,6 +7928,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Market stalls with vendor goods, plausible Cancun market exterior",
   "at": "2026-10-08T07:39:51.528Z"
+ },
+ "cancun-mumma-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/4184795_Yy8Aj-7zCUza3LWhSK1Ocg5pkOPJzKhDIrx-73Bjbwg.jpg": {
+  "slug": "cancun-mumma-rooftop-bar",
+  "verdict": "MATCH",
+  "reason": "publish gate: Interior view of bar with signage, seating, matches venue type",
+  "at": "2026-12-11T07:44:08.962Z"
  },
  "cancun-yamil-lu-um\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Yamiluum1.JPG/1920px-Yamiluum1.JPG": {
   "slug": "cancun-yamil-lu-um",
@@ -23872,6 +23884,12 @@
   "reason": "publish gate: Coastal beach scene plausible for Cabo Pulmo national park",
   "at": "2026-10-17T07:46:10.984Z"
  },
+ "los-cabos-the-rooftop-at-the-cape-a-thompson-hotel\u0001https://fastly.4sqi.net/img/general/original/46114071_Ggsz9scukfYf2Wz2Oad9Euzz-gluDkNoTcpy8-tA7L0.jpg": {
+  "slug": "los-cabos-the-rooftop-at-the-cape-a-thompson-hotel",
+  "verdict": "MATCH",
+  "reason": "publish gate: Rooftop terrace with pool and ocean view, matches venue",
+  "at": "2026-12-11T07:44:09.074Z"
+ },
  "lucca-lucca-comics-and-games\u0001https://upload.wikimedia.org/wikipedia/commons/0/08/Winshluss_-_Lucca_Comics_%26_Games_2015.JPG": {
   "slug": "lucca-lucca-comics-and-games",
   "verdict": "MISMATCH",
@@ -33084,6 +33102,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: strip wider than 3.3:1, blurry sliver in a 16:9 banner (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:38:00.949Z"
+ },
+ "playa-del-carmen-fives-rooftop\u0001https://fastly.4sqi.net/img/general/original/150806_qliDDb1oIDEd4f6iCSWV97NKAXyxT510zXJ0NkghmLg.jpg": {
+  "slug": "playa-del-carmen-fives-rooftop",
+  "verdict": "MATCH",
+  "reason": "publish gate: Rooftop pool view over Playa del Carmen cityscape and ocean",
+  "at": "2026-12-11T07:44:09.038Z"
  },
  "playa-del-carmen-portal-maya\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Portal_Maya_%28El_Cierre_del_Ciclo_de_la_Cuenta_Larga_Maya%29_by_Jos%C3%A9_Arturo_Tavares..._in_morning_twilight_-_Playa_del_Carmen%2C_Mexico_-_August_15%2C_2014_01.png/3840px-Portal_Maya_%28El_Cierre_del_Ciclo_de_la_Cuenta_Larga_Maya%29_by_Jos%C3%A9_Arturo_Tavares..._in_morning_twilight_-_Playa_del_Carmen%2C_Mexico_-_August_15%2C_2014_01.png": {
   "slug": "playa-del-carmen-portal-maya",
@@ -43429,6 +43453,12 @@
   "verdict": "MATCH",
   "reason": "patrol re-check: Waterfront promenade plaza with skyline view, consistent with venue",
   "at": "2026-08-16T20:35:40.804Z"
+ },
+ "tskaltubo-bathhouse-8\u0001https://fastly.4sqi.net/img/general/original/19116430_qqmpjgnF09js5rktO0xFOaGLBbDD1rCYkDOyqAfGRxM.jpg": {
+  "slug": "tskaltubo-bathhouse-8",
+  "verdict": "MATCH",
+  "reason": "publish gate: Abandoned bathhouse interior in Tskaltubo, matches venue type",
+  "at": "2026-12-11T07:44:09.002Z"
  },
  "tskaltubo-magnolia\u0001https://fastly.4sqi.net/img/general/original/1384058018_13N_Ex2UpJjtu1xSSMhsSiV8M_Pu8Q9NPDyBWSwUR14.jpg": {
   "slug": "tskaltubo-magnolia",
