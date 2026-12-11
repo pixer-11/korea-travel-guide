@@ -10,6 +10,14 @@ eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Istanbul_Skyline.jpg/3840px-Istanbul_Skyline.jpg'
+  credit: 'Photo: Ben Morlok / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Istanbul_Skyline.jpg'
+  focus:
+    x: 50
+    y: 40
 tags:
   - istanbul
   - event

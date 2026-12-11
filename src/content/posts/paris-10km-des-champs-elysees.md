@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-09'
 eventRecurring: true
 eventVenue: Avenue des Champs-Élysées
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Boutique_Lancel%2C_Champs_Elys%C3%A9es%2C_Paris.jpg/3840px-Boutique_Lancel%2C_Champs_Elys%C3%A9es%2C_Paris.jpg'
+  credit: 'Photo: Yann Forget / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Boutique_Lancel,_Champs_Elys%C3%A9es,_Paris.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - paris
   - event

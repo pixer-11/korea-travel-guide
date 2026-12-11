@@ -14,6 +14,14 @@ eventPerformer:
   name: Eric Moo
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg/3840px-Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg'
+  credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg'
+  focus:
+    x: 25
+    y: 45
 tags:
   - singapore
   - event

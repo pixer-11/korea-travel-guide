@@ -4225,7 +4225,9 @@
   "cancun-mumma-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/4184795_Yy8Aj-7zCUza3LWhSK1Ocg5pkOPJzKhDIrx-73Bjbwg.jpg": 1920,
   "los-cabos-the-rooftop-at-the-cape-a-thompson-hotel\u0001https://fastly.4sqi.net/img/general/original/46114071_Ggsz9scukfYf2Wz2Oad9Euzz-gluDkNoTcpy8-tA7L0.jpg": 1920,
   "playa-del-carmen-fives-rooftop\u0001https://fastly.4sqi.net/img/general/original/150806_qliDDb1oIDEd4f6iCSWV97NKAXyxT510zXJ0NkghmLg.jpg": 1920,
-  "tskaltubo-bathhouse-8\u0001https://fastly.4sqi.net/img/general/original/19116430_qqmpjgnF09js5rktO0xFOaGLBbDD1rCYkDOyqAfGRxM.jpg": 1440
+  "tskaltubo-bathhouse-8\u0001https://fastly.4sqi.net/img/general/original/19116430_qqmpjgnF09js5rktO0xFOaGLBbDD1rCYkDOyqAfGRxM.jpg": 1440,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4307,8 +4309,8 @@
   },
   "cameron-highlands-sam-poh-temple": {
    "width": 674,
-   "attempts": 16,
-   "nextTry": "2026-12-11",
+   "attempts": 17,
+   "nextTry": "2026-12-18",
    "flaggedAt": "2026-08-20",
    "lastResult": "no-wider"
   },
@@ -4321,15 +4323,15 @@
   },
   "hong-kong-montana": {
    "width": 1080,
-   "attempts": 15,
-   "nextTry": "2026-12-11",
+   "attempts": 16,
+   "nextTry": "2026-12-18",
    "flaggedAt": "2026-08-28",
    "lastResult": "no-wider"
   },
   "lyon-ayla": {
    "width": 1008,
-   "attempts": 15,
-   "nextTry": "2026-12-11",
+   "attempts": 16,
+   "nextTry": "2026-12-18",
    "flaggedAt": "2026-08-28",
    "lastResult": "no-wider"
   },
@@ -4370,8 +4372,8 @@
   },
   "jakarta-erre-urrechu": {
    "width": 1080,
-   "attempts": 14,
-   "nextTry": "2026-12-11",
+   "attempts": 15,
+   "nextTry": "2026-12-18",
    "flaggedAt": "2026-09-03",
    "lastResult": "no-wider"
   },
@@ -4777,7 +4779,13 @@
    "attempts": 0,
    "nextTry": "2026-12-08",
    "flaggedAt": "2026-12-08"
+  },
+  "chamonix-telepherique-aiguille-du-midi": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-11",
+   "flaggedAt": "2026-12-11"
   }
  },
- "updated": "2026-12-11T07:53:51.096Z"
+ "updated": "2026-12-11T19:37:41.421Z"
 }

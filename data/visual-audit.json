@@ -5150,8 +5150,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Iconic geodesic dome interior, Belfast cityscape visible",
-  "at": "2026-12-06T19:36:17.189Z"
+  "reason": "patrol replace: Iconic dome interior, Belfast cityscape visible",
+  "at": "2026-12-11T19:36:15.119Z"
  },
  "belfast-titanic-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/c/c0/Titanic_Belfast_HDR.jpg": {
   "slug": "belfast-titanic-belfast",
@@ -8393,8 +8393,8 @@
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
-  "reason": "patrol replace: Alpine glaciers and peaks visible from Aiguille du Midi",
-  "at": "2026-12-08T19:36:37.788Z"
+  "reason": "patrol replace: Aerial view of Chamonix glaciers and peaks from cable car",
+  "at": "2026-12-11T19:36:30.108Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_G0DKHdIyCxO5VLR0DUmgrcR0lxO_qZSHcBVqwcr-aMY.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -17424,6 +17424,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Photo of a menu card, not the venue itself",
   "at": "2026-08-20T20:02:55.124Z"
+ },
+ "istanbul-casa-lavanda\u0001https://fastly.4sqi.net/img/general/original/31771864_NV5N1zACAsUEPM9G5DPtrWUCgqdf6ms6kk2s3TjtHH8.jpg": {
+  "slug": "istanbul-casa-lavanda",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: View from window, not Istanbul, not the venue itself",
+  "at": "2026-12-11T19:36:36.024Z"
  },
  "istanbul-casa-lavanda\u0001https://fastly.4sqi.net/img/general/original/63348528_WImhqN6Sj2PDpdaQAF2hf843FdGLrdr0kD_jDq7Tzhw.jpg": {
   "slug": "istanbul-casa-lavanda",
