@@ -42,3 +42,16 @@ test('a same-named city in another country is not this one', () => {
   assert.equal(scopeOf({ t: 'Victoria', s: 'Canada', k: 'City' }, 'Victoria', 'Seychelles'), 2);
   assert.equal(scopeOf({ t: 'x', s: 'Victoria, Canada', k: 'Guide' }, 'Victoria', 'Seychelles'), 2);
 });
+
+// 2026-12-12: the box first hooked onto `[data-search]`, an attribute four other
+// components already use for their own filters (essentials, checklist, topic
+// tables, destination cards). Put on every page, its script grabbed those too
+// and threw, and the twice-daily live check caught JS errors on /essentials/
+// and the checklist. Its hook attribute must stay its own.
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+test('the site search hook attribute is used by the search box alone', () => {
+  const dir = new URL('../components/', import.meta.url).pathname;
+  const users = readdirSync(dir).filter((f) => f.endsWith('.astro') && readFileSync(join(dir, f), 'utf8').includes('data-site-search'));
+  assert.deepEqual(users, ['Search.astro']);
+});
