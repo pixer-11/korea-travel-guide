@@ -359,6 +359,17 @@ try {
   const tryCommons = async (q, subject, near, opts) =>
     rank(await commonsCandidates(q, 8, subject, near, opts)).map((c) => ({ url: c.url, credit: c.credit }));
 
+  // The post's own gallery first: those photos already passed the site's
+  // photo pipeline for this very place (Manly, Fukuoka 11-16 went out with one
+  // photo while its gallery held another). Still judged by the same gate.
+  const ownGallery = (Array.isArray(post.fm.gallery) ? post.fm.gallery : [])
+    .map((g) => ({ url: String(g?.url || '').trim(), credit: g?.credit || '' }))
+    .filter((g) => /^https:\/\//.test(g.url));
+  if (ownGallery.length) {
+    await addFrom('gallery', ownGallery,
+      { name: venueName, category: post.fm.category, eventMode: isEvent });
+  }
+
   if (isEvent) {
     // EVENT posts search without the town and without the subject-name test:
     // uploaders tag riders and circuits, not municipalities — "MotoGP … Alcañiz"
@@ -411,6 +422,13 @@ try {
       })) cands.push({ url: c.url, credit: c.credit });
     }
     await addFrom('place', cands, judge);
+    // Still short: the city or area it is in, judged as an AREA (Secret
+    // Lagoon, Palawan and Yingze Park, Taiyuan went out with one photo in
+    // November). Only fills what the place's own photos could not.
+    if (slides.length < 3 && region) {
+      await addFrom('city', await tryCommons(region, region, at, { region }),
+        { name: region, category: 'city', eventMode: false });
+    }
   }
   console.log(`carousel: ${slides.length - (igImage ? 1 : 0)} extra photo(s) ${JSON.stringify(added)}`);
 } catch (e) { console.error('carousel photos skipped:', e.message); }
