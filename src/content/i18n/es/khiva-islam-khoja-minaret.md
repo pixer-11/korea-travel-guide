@@ -1,69 +1,69 @@
 ---
 lang: es
 slug: khiva-islam-khoja-minaret
-srcHash: '69cd20225d8b'
-title: 'Minarete Islam Khoja: Guía de Viaje de Khiva (4.5★)'
-description: 'El minarete Islam Khoja es el monumento más alto y fotogénico del casco antiguo amurallado de Khiva, Itchan Kala, con sus llamativas franjas de azulejo turquesa, azul oscuro y crema. 4.5★ (503 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El minarete Islam Khoja es el monumento más alto y fotogénico del casco antiguo amurallado de Khiva, Itchan Kala, con sus llamativas franjas de azulejo turquesa, azul oscuro y crema. Abre todos los días, de 8:00 a 20:00 de lunes a viernes y de 8:00 a 18:00 los fines de semana, y se visita junto con el museo de la madrasa contigua. Conviene ir a primera hora de la mañana o cerca del cierre, cuando la luz es más suave y hay mucha menos gente subiendo por la estrecha escalera.
+srcHash: 'e9f26453a5fd'
+title: 'Minarete de Islam Khoja: guía de viaje de Jiva (4.5★)'
+description: 'Con sus franjas de azulejos turquesa, azul oscuro y crema, el Minarete de Islam Khoja es el monumento más alto y fotogénico de Itchan Kala, la ciudad amurallada de Jiva. 4.5★ (503 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'Dentro de Itchan Kala, el casco antiguo amurallado de Jiva (Khiva), ningún monumento es tan alto ni tan fotogénico como el Minarete de Islam Khoja, revestido de llamativas franjas de azulejos turquesa, azul oscuro y crema. Abre todos los días: de lunes a viernes, de 8:00 a 20:00, y los fines de semana, de 8:00 a 18:00. La visita se completa con el museo de la madrasa contigua. Si acude a primera hora de la mañana o poco antes del cierre, disfrutará de una luz más suave y encontrará mucha menos gente subiendo delante de usted por la estrecha escalera.'
 faq:
-  - q: ¿Cuál es el horario del minarete Islam Khoja?
-    a: De 8:00 a 20:00 de lunes a viernes, y de 8:00 a 18:00 los sábados y domingos. Conviene confirmarlo sobre el terreno antes de la visita, ya que el horario puede variar según la temporada.
-  - q: ¿Cuánto tiempo debo reservar para la visita?
-    a: 'Alrededor de una hora en total: entre 20 y 30 minutos para la subida y las vistas, más otros 20 a 30 minutos en el museo de la madrasa contigua.'
-  - q: ¿Necesito una entrada aparte para subir al minarete?
-    a: Un pase combinado de Itchan Kala suele cubrir el acceso al recinto del monumento, pero subir a la torre en sí a veces requiere el pago de una pequeña tarifa adicional en el lugar.
-  - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Justo a las 8:00, al abrir, o durante la última hora antes del cierre, cuando la luz es más suave, la escalera está más fresca y los grupos turísticos han disminuido.
+  - q: ¿Cuál es el horario del Minarete de Islam Khoja?
+    a: De lunes a viernes abre de 8:00 a 20:00, y los sábados y domingos, de 8:00 a 18:00. Como el horario puede variar según la temporada, confírmelo allí antes de ir.
+  - q: ¿Cuánto tiempo conviene reservar para la visita?
+    a: 'En total, alrededor de una hora: entre 20 y 30 minutos para subir y contemplar la vista, y otros 20 o 30 minutos para el museo de la madrasa contigua.'
+  - q: ¿Hace falta una entrada aparte para subir al minarete?
+    a: La entrada combinada de Itchan Kala suele incluir el acceso al recinto del monumento, pero a veces para subir a la torre hay que pagar en el propio lugar un pequeño suplemento.
+  - q: ¿Cuál es el mejor momento del día para ir?
+    a: Justo a las 8:00, cuando abren, o en la última hora antes del cierre. Entonces la luz es más suave, la escalera está más fresca y hay menos grupos organizados.
   - q: ¿Qué más hay cerca?
-    a: El minarete Kalta Minor, la fortaleza Kunya-Ark y la Mezquita Juma, con su bosque de columnas de madera tallada, están todos a poca distancia a pie dentro de las murallas de Itchan Kala.
+    a: Dentro de las murallas de Itchan Kala, a un corto paseo, se encuentran el minarete Kalta Minor, la fortaleza Kunya-Ark y la Mezquita Juma, con su bosque de columnas de madera tallada.
 ---
 
-Lo detectas mucho antes de llegar hasta él. Por encima de los tejados de adobe de Itchan Kala, una torre esbelta y afilada capta la luz con sus anillos de turquesa y cobalto, siendo lo más alto en kilómetros a la redonda en esta llana ciudad-oasis de Khorezm.
+Se divisa mucho antes de llegar. Por encima de los tejados de adobe de Itchan Kala se alza una torre esbelta que se va afinando hacia lo alto y cuyos anillos turquesa y cobalto atrapan la luz. En esta llana ciudad oasis de Corasmia (Khorezm), no hay nada más alto en muchos kilómetros a la redonda.
 
-Construido en 1910, el minarete Islam Khoja llegó tarde para los estándares de Khiva —la mayoría de los monumentos de la ciudad vieja son siglos más antiguos—, pero se ha convertido en el emblema que todos fotografían. Con unos 45 metros de altura, es el minarete más alto de Khiva, y sus proporciones resultan inusualmente esbeltas, casi frágiles contra el cielo.
+Para lo que es habitual en Jiva, el Minarete de Islam Khoja es una construcción tardía: data de 1910, mientras que la mayoría de los monumentos del casco antiguo le llevan siglos de ventaja. Aun así, se ha convertido en el emblema que todo el mundo fotografía. Con unos 45 metros, es el minarete más alto de Jiva, y sus proporciones resultan insólitamente estilizadas, casi frágiles, recortadas contra el cielo.
 
 ## Por qué merece la pena subir
 
-El minarete fue encargado por Islam Khoja, un visir reformista, junto con la madrasa situada en su base. Ambas estructuras comparten la misma paleta de azulejos vidriados que define el perfil urbano de Khiva.
+Islam Khoja, un visir reformista, encargó tanto el minarete como la madrasa que se levanta a sus pies. Ambos edificios comparten la misma paleta de azulejos vidriados que define el perfil de Jiva.
 
-En el interior, una escalera de caracol estrecha asciende entre la penumbra ladrillo, iluminada por pequeñas ventanas alargadas. Es empinada, angosta y no apta para quienes se sienten incómodos en espacios reducidos.
+En el interior, una angosta escalera de caracol asciende entre muros de ladrillo en penumbra, iluminados apenas por pequeñas ventanas en forma de rendija. La subida es empinada y estrecha, por lo que no conviene a quien se sienta incómodo en espacios reducidos.
 
-En la parte superior, una pequeña galería se abre a una vista de 360 grados sobre los tejados planos de Itchan Kala, la achaparrada cúpula turquesa del Kalta Minor y el desierto que se extiende más allá de las murallas de la ciudad.
+Arriba, una pequeña galería ofrece una vista de 360 grados que abarca los tejados planos de Itchan Kala, el achaparrado tambor turquesa del Kalta Minor y, más allá de las murallas, el desierto.
 
-## El museo de la madrasa, en la planta baja
+## El museo de la madrasa
 
-La madrasa anexa al minarete alberga hoy un museo que forma parte de la colección de artes aplicadas de Khiva.
+Hoy la madrasa adosada al minarete alberga un museo que forma parte de la colección de artes aplicadas de Jiva.
 
-Las vitrinas exhiben textiles bordados suzani, puertas de madera talladas y herramientas de artesanos que explican cómo esta ciudad del desierto llegó a convertirse en un centro de talla en madera y trabajo en azulejo. Es una parada tranquila y sin prisas: basta con dedicarle entre 20 y 30 minutos.
+En sus vitrinas se exponen textiles suzani bordados, puertas de madera tallada y herramientas de artesanos que explican cómo esta ciudad del desierto llegó a ser un centro de la talla en madera y de la azulejería. Es una parada tranquila, para recorrer sin prisas; bastan de 20 a 30 minutos.
 
-Sumando la subida al minarete, calcula alrededor de una hora en total, más si te detienes a contemplar las piezas expuestas.
+Sumando la subida al minarete, calcule alrededor de una hora, o algo más si se entretiene con las piezas expuestas.
 
 ## Cómo llegar y entradas
 
-Itchan Kala es peatonal, así que se entra a pie por una de sus cuatro puertas; la mayoría de los visitantes accede por la Puerta Oeste (Ata Darvoza).
+Itchan Kala es una zona exclusivamente peatonal, así que se accede a pie por una de sus cuatro puertas. La mayoría de los visitantes entra por la Puerta Oeste (Ata Darvoza).
 
-- El minarete se encuentra cerca del centro de la ciudad, junto a la Mezquita Juma y sus famosos pilares de madera tallada
-- Una entrada combinada a Itchan Kala suele incluir el acceso a varios monumentos, entre ellos este; se compra en la puerta principal
-- Subir al minarete a veces requiere el pago de una pequeña tarifa aparte, que se abona en el lugar
-- Conviene confirmar los precios vigentes sobre el terreno, ya que cambian de un año a otro
+- El minarete se encuentra cerca del centro de la ciudad, junto a la Mezquita Juma y sus célebres columnas de madera tallada
+- La entrada combinada de Itchan Kala, que se compra en la puerta principal, suele dar acceso a varios monumentos, entre ellos este
+- En ocasiones, para subir al minarete hay que abonar en el propio lugar un pequeño suplemento
+- Los precios varían de un año a otro, así que conviene confirmarlos allí mismo
 
 ## Cuándo ir
 
-El horario es de 8:00 a 20:00 de lunes a viernes, y de 8:00 a 18:00 los sábados y domingos; si planeas visitarlo en fin de semana, ten en cuenta ese cierre más temprano.
+Abre de lunes a viernes de 8:00 a 20:00, y los sábados y domingos de 8:00 a 18:00. Si piensa ir en fin de semana, tenga en cuenta que cierra antes.
 
-El sol de mediodía en Khorezm es intenso, sobre todo entre junio y agosto, y la escalera de ladrillo retiene el calor. Ir a primera hora, justo después de la apertura, ofrece una luz más suave para las fotos y una subida más fresca.
+El sol del mediodía en Corasmia es implacable, sobre todo de junio a agosto, y la escalera de ladrillo retiene el calor. A primera hora, nada más abrir, la luz es más suave para las fotos y la subida resulta más fresca.
 
-La última parte de la tarde también funciona bien, especialmente en primavera y otoño, cuando los azulejos brillan con un tono dorado antes del atardecer.
+La última hora de la tarde también es buena opción, especialmente en primavera y otoño, cuando los azulejos adquieren un brillo dorado antes de la puesta de sol.
 
 ## Cómo visitarlo como un local
 
-Este sigue siendo un rincón relativamente poco conocido dentro de los imprescindibles de Khiva, así que, si se elige bien el momento, a menudo se puede disfrutar la galería de la torre casi en solitario.
+Dentro de la lista de imprescindibles de Jiva, este rincón sigue pasando relativamente desapercibido, de modo que, si elige bien el momento, es fácil tener la galería de la torre para usted solo.
 
-- Llega hacia las 8:00, justo al abrir, o durante la última hora antes del cierre: los grupos turísticos tienden a concentrarse entre media mañana y primera hora de la tarde
-- Usa calzado adecuado para subir por escaleras de piedra estrechas, ya que buena parte del ascenso no tiene barandilla
-- Paga las entradas en moneda local y en efectivo, porque los datáfonos no siempre funcionan bien en las taquillas pequeñas
-- Evita la fotografía con flash dentro del museo de la madrasa: la luz natural que entra por las ventanas es suficiente, y el personal te pedirá que la apagues
-- Mira hacia arriba antes de subir: el trabajo de ladrillo muqarnas sobre la entrada es fácil de pasar por alto si vas concentrado en los escalones
-- Combina la visita con un paseo tranquilo hasta el minarete Kalta Minor y la fortaleza Kunya-Ark, ambos a poca distancia dentro de las mismas murallas
+- Llegue hacia las 8:00, cuando abren, o en la última hora antes del cierre: los grupos organizados suelen concentrarse entre media mañana y primera hora de la tarde
+- Lleve un calzado adecuado para subir por estrechos peldaños de piedra, ya que en buena parte del ascenso no hay barandilla
+- Pague las entradas en efectivo y en moneda local, porque en las pequeñas taquillas los datáfonos no son fiables
+- No use flash dentro del museo de la madrasa: basta con la luz natural que entra por las ventanas, y el personal le pedirá que no lo haga
+- Antes de subir, levante la vista: si solo se fija en la escalera, es fácil pasar por alto los mocárabes de ladrillo que coronan la entrada
+- Complete la visita con un paseo tranquilo hasta el minarete Kalta Minor y la fortaleza Kunya-Ark, ambos a poca distancia y dentro del mismo recinto amurallado
 
-El error que comete la mayoría de los visitantes es tratarlo como una parada fotográfica de cinco minutos desde el exterior. La verdadera recompensa está en la subida misma y en la vista desde arriba, sobre una ciudad amurallada que no ha cambiado de forma en siglos.
+El error más común es tomárselo como una parada de cinco minutos para hacer una foto desde fuera. La verdadera recompensa es la propia subida y la vista desde lo alto sobre una ciudad amurallada cuya forma no ha cambiado en siglos.

@@ -18137,11 +18137,11 @@
   "at": "2026-10-12T16:52:12.952Z"
  },
  "ko/kep-angkor-national-museum": {
-  "hash": "a0384d0fb478",
+  "hash": "110f7a5091e6",
   "score": 1,
   "registerBreak": false,
-  "worst": "플래시 촬영이 필요한 전시실은 아예 건너뛰세요 — 대부분의 구역에서 카메라 사용이 금지되어 있습니다",
-  "at": "2026-10-12T16:52:14.904Z"
+  "worst": "사암 유적을 오르내리기 전에 이곳부터 들르시기 바랍니다.",
+  "at": "2026-12-12T00:43:46.352Z"
  },
  "ko/khiva-itchan-kala": {
   "hash": "5d711030044e",
@@ -34944,11 +34944,11 @@
   "at": "2026-10-12T16:52:19.645Z"
  },
  "ko/khiva-islam-khoja-minaret": {
-  "hash": "927135f7b68f",
+  "hash": "e955f9c1ea20",
   "score": 1,
   "registerBreak": false,
-  "worst": "대부분의 방문객이 저지르는 실수는 이곳을 바깥에서 사진 한 장 찍고 지나가는 5분짜리 코스로만 여기는 것입니다.",
-  "at": "2026-10-12T16:52:20.157Z"
+  "worst": "평평한 호라즘 오아시스 도시에서 몇 킬로미터 안에 이보다 높은 건물은 없습니다.",
+  "at": "2026-12-12T00:43:51.415Z"
  },
  "ko/khiva-kalta-minor-minaret": {
   "hash": "e8a66c30a91a",
@@ -43650,5 +43650,47 @@
   "registerBreak": false,
   "worst": "卡波一带用美元标价时，常常取整取得对游客不利",
   "at": "2026-12-11T07:50:05.431Z"
+ },
+ "es/kep-angkor-national-museum": {
+  "hash": "4cdd244472c9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Abre todos los días de 8:30am a 6pm y no tiene ningún día de cierre semanal que deba tener en cuenta.",
+  "at": "2026-12-12T00:43:32.585Z"
+ },
+ "es/khiva-islam-khoja-minaret": {
+  "hash": "6f1f19803844",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-12T00:43:33.117Z"
+ },
+ "ja/kep-angkor-national-museum": {
+  "hash": "a0f38bc0d2d2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "予備知識がなければ、遺跡はただの立派ながれきの山に見えてしまうかもしれません。",
+  "at": "2026-12-12T00:43:33.959Z"
+ },
+ "ja/khiva-islam-khoja-minaret": {
+  "hash": "47bda93cf9a2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "平らなホラズムのオアシスの町で、周囲何マイルにもわたってこれより高いものはありません。",
+  "at": "2026-12-12T00:43:38.141Z"
+ },
+ "zh/kep-angkor-national-museum": {
+  "hash": "d8d2842e3cd8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周末人流增长很快，客流量一路攀升，从下午1点直到下午6点闭馆都居高不下。",
+  "at": "2026-12-12T00:43:52.220Z"
+ },
+ "zh/khiva-islam-khoja-minaret": {
+  "hash": "91439430955c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周末前往时，别忘了闭馆时间会提前。",
+  "at": "2026-12-12T00:43:52.908Z"
  }
 }

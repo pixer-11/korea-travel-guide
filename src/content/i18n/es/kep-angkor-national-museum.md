@@ -1,69 +1,69 @@
 ---
 lang: es
 slug: kep-angkor-national-museum
-srcHash: '621a12f04afe'
+srcHash: '8c602cd0edf5'
 title: 'Museo Nacional de Angkor: guía de viaje de Siem Reap (4.5★)'
-description: 'El Museo Nacional de Angkor está en Siem Reap, en la avenida Vithei Preah Sihanouk, a poca distancia a pie o en tuk-tuk del centro de la ciudad, y abre todos los días de 8:30 a 18:00. 4.5★ (6.574 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Angkor está en Siem Reap, en la avenida Vithei Preah Sihanouk, a poca distancia a pie o en tuk-tuk del centro de la ciudad, y abre todos los días de 8:30 a 18:00. El momento más tranquilo es justo al abrir, entre las 9:00 y las 10:00, antes de que lleguen los autobuses turísticos; conviene evitar el tramo de 13:00 a 18:00 los fines de semana, cuando la afluencia es máxima. Calcule unas dos horas de visita y vaya antes, no después, de su recorrido por el Parque Arqueológico de Angkor.
+description: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave, a un corto paseo o trayecto en tuk-tuk del centro, y abre todos los días de 8:30am–6pm. Con una valoración de 4.5★ (6,574 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
+quickAnswer: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave. Desde el centro se llega con un corto paseo o en tuk-tuk, y abre todos los días de 8:30am–6pm. El momento más tranquilo es justo después de la apertura, entre las 9am y las 10am, antes de que lleguen los autobuses de excursiones; los fines de semana conviene evitar la franja de 1pm–6pm, cuando la afluencia alcanza su punto máximo. Reserve unas dos horas y visítelo antes del Parque Arqueológico de Angkor, no después.
 faq:
-  - q: ¿De verdad está el Museo Nacional de Angkor en Kep?
-    a: 'No: el museo está en Siem Reap, en la avenida Vithei Preah Sihanouk, y no en la localidad costera de Kep. Es el principal museo destinado a los visitantes del Parque Arqueológico de Angkor.'
+  - q: ¿El Museo Nacional de Angkor está realmente en Kep?
+    a: No. El museo no se encuentra en la localidad costera de Kep, sino en Siem Reap, en la Vithei Preah Sihanouk Avenue. Es el museo de referencia para quienes visitan el Parque Arqueológico de Angkor.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 8:30 a 18:00, sin día de cierre semanal.
-  - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Tanto entre semana como los fines de semana, la franja de 9:00 a 10:00, justo después de la apertura, es la más tranquila. Los fines de semana se llena mucho a partir de las 13:00 y hasta el cierre.
-  - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcule unas dos horas para una visita completa; añada tiempo extra si alquila la audioguía y lee todos los paneles de las salas.
-  - q: ¿Conviene visitarlo antes o después de los templos?
-    a: Antes. Las salas explican la historia y el simbolismo detrás de Angkor Wat y del resto de templos, así que ver primero el museo ayuda a entender mejor las ruinas.
+    a: Abre todos los días de 8:30am a 6pm y no cierra ningún día de la semana.
+  - q: ¿Cuándo hay menos gente?
+    a: Tanto entre semana como en fin de semana, la franja más tranquila es de 9am a 10am, nada más abrir. Los fines de semana se llena mucho desde la 1pm hasta el cierre.
+  - q: ¿Cuánto tiempo debo dedicarle?
+    a: Para una visita completa, calcule unas dos horas. Si alquila la audioguía y piensa leer todos los paneles de cada sala, necesitará algo más de tiempo.
+  - q: ¿Es mejor visitarlo antes o después de los templos?
+    a: Antes. Sus salas explican la historia y el simbolismo de Angkor Wat y de los demás templos, de modo que, si pasa primero por el museo, comprenderá mucho mejor las ruinas.
 ---
 
-## Por qué ir antes de los templos
+## Por qué conviene ir antes que a los templos
 
-Empiece aquí antes de lanzarse a trepar por la piedra arenisca. El Museo Nacional de Angkor existe para explicar lo que está a punto de ver en Angkor Wat, Bayon y Ta Prohm, y cumple bien esa función.
+Antes de ponerse a trepar por la arenisca, empiece por aquí. El Museo Nacional de Angkor existe precisamente para explicar lo que verá después en Angkor Wat, el Bayón y Ta Prohm, y cumple esa misión con creces.
 
-En su interior, salas con aire acondicionado albergan cientos de piezas jemeres autênticas: budas de piedra arenisca, deidades hindúes, estelas con inscripciones, trajes reales. Sin este contexto, los templos se reducen a ruinas imponentes. Con él, uno empieza a leer las tallas.
+En sus salas climatizadas se exponen cientos de piezas jemeres auténticas: budas de arenisca, deidades hindúes, estelas con inscripciones y vestimentas reales. Sin este contexto, los templos no pasan de ser unos escombros impresionantes. Con él, uno empieza a saber leer los relieves.
 
-## Lo que realmente encontrará
+## Qué verá realmente
 
-El museo se despliega en ocho salas temáticas, organizadas de forma aproximadamente cronológica a lo largo de la civilización jemer. La pieza central es la Galería de los Mil Budas, una sala en penumbra y llena de atmósfera, repleta de estatuas de Buda de todos los tamaños, algunas sin cabeza o sin manos tras siglos de expolios y guerras.
+El recorrido se reparte entre ocho salas temáticas que siguen, a grandes rasgos, el orden cronológico de la civilización jemer. La joya del museo es la Galería de los Mil Budas, un salón en penumbra y de gran atmósfera repleto de estatuas de Buda de todos los tamaños. A algunas les faltan la cabeza o las manos, consecuencia de siglos de saqueos y guerras.
 
-Otras salas abordan:
+Las demás salas están dedicadas a:
 
-- El vestuario y los textiles jemeres, con maniquíes vestidos con trajes reales
-- La escultura religiosa (Shiva, Vishnu y la iconografía hindú anterior a la época budista de Angkor)
-- El propio Angkor Wat, con una sala dedicada a su construcción y simbolismo
-- La historia preangkoriana, que sigue el rastro de los reinos anteriores al gran auge constructor de los templos
+- La indumentaria y los tejidos jemeres, con maniquíes vestidos con trajes reales
+- La escultura religiosa: Shiva, Vishnu y una iconografía hindú anterior a la etapa budista de Angkor
+- El propio Angkor Wat, con una sala dedicada a su construcción y a su simbolismo
+- La historia preangkoriana, que repasa los reinos anteriores al gran auge de la construcción de templos
 
-La mayoría de los paneles están en inglés y en jemer, y en el mostrador de la entrada se ofrece una audioguía en varios idiomas. Por lo general, no se permite tomar fotografías dentro, así que lo mejor es guardar la cámara y simplemente mirar.
+La mayoría de los paneles están en inglés y en jemer, y en el mostrador de la entrada se puede alquilar una audioguía disponible en varios idiomas. Por lo general, dentro no se permite hacer fotos, así que guarde la cámara en la bolsa y limítese a contemplar.
 
 ## Cómo llegar y cuándo ir
 
-El museo se encuentra en la avenida Vithei Preah Sihanouk, lo bastante cerca del centro de Siem Reap como para que la mayoría de los visitantes lleguen caminando, en bicicleta o en un breve trayecto de tuk-tuk. Queda más o menos a medio camino entre el casco antiguo y la carretera que lleva a la entrada del Parque Arqueológico de Angkor, por lo que resulta fácil sumarlo tanto antes como después de recorrer los templos.
+El museo se encuentra en la Vithei Preah Sihanouk Avenue, tan cerca del centro de Siem Reap que la mayoría de los visitantes llegan a pie, en bicicleta o tras un breve trayecto en tuk-tuk. Queda más o menos a medio camino entre el casco antiguo y la carretera que conduce a la entrada del Parque Arqueológico de Angkor, por lo que resulta fácil incluirlo antes o después de la ruta por los templos.
 
-Abre todos los días de 8:30 a 18:00, sin ningún día de cierre semanal que haya que tener en cuenta. Dos horas bastan para verlo todo sin prisas, aunque si se detiene a leer cada rótulo de cada sala, la visita puede alargarse hasta tres.
+Abre todos los días de 8:30am a 6pm y no tiene ningún día de cierre semanal que deba tener en cuenta. Con dos horas basta para verlo todo sin prisas, aunque quien se detenga a leer cada cartela puede llegar a necesitar tres.
 
-Vaya temprano. La franja con menos gente es de 9:00 a 10:00, tanto entre semana como los fines de semana, antes de que lleguen los grupos de excursionistas de un día.
+Madrugue. Tanto entre semana como en fin de semana, la franja más tranquila es de 9am a 10am, antes de que lleguen los grupos de excursionistas.
 
-Los fines de semana la afluencia sube con rapidez y se mantiene alta desde la 1 de la tarde hasta el cierre, a las 18:00. Si solo puede visitarlo un sábado o un domingo, llegue justo a la apertura y tendrá las salas casi para usted durante esa primera hora.
+Los fines de semana el museo se llena enseguida: la afluencia de público crece sin parar y se mantiene alta desde la 1pm hasta el cierre a las 6pm. Si solo puede ir un sábado o un domingo, llegue a la hora de apertura y durante esa primera hora tendrá las salas prácticamente para usted.
 
-## Cómo visitarlo como un local
+## Cómo visitarlo como un lugareño
 
-Este museo atrae a un volumen importante de turistas, así que adelantarse a las colas es la clave. Llegue a las 8:30, hora de apertura, o justo después: entrará directamente en salas vacías en lugar de ir siguiendo a un grupo turístico.
+Este museo atrae a muchísimos turistas, así que la clave está en adelantarse a las colas. Llegue a la apertura de las 8:30am o poco después: en lugar de avanzar a paso lento detrás de un grupo organizado, entrará directamente en salas vacías.
 
-Las entradas se suelen comprar en la taquilla al llegar; se acepta ampliamente el pago con tarjeta junto con efectivo en dólares estadounidenses, la moneda de uso diario en Siem Reap junto con el riel camboyano. Rara vez es necesario reservar con antelación por internet, aunque conviene confirmar el precio en la taquilla, ya que las tarifas de entrada de los museos cambian con el tiempo.
+Las entradas suelen comprarse en taquilla al llegar. Se acepta ampliamente el pago con tarjeta, además del efectivo en dólares estadounidenses, que junto con el riel camboyano es la moneda de uso cotidiano en Siem Reap. Rara vez hace falta reservar por internet, pero consulte el precio vigente en la puerta, ya que las tarifas de los museos varían con el tiempo.
 
-El error que comete la mayoría de los visitantes es tratar esta visita como algo opcional y saltársela, o, peor aún, hacerla después de los templos, como un añadido cansado al final del día. Quienes trabajan en el sector turístico local coinciden en que el orden contrario funciona mejor: si se ve primero el museo, después las tallas de los monumentos cobran sentido.
+El error más habitual es considerarlo un complemento prescindible y saltárselo o, peor aún, dejarlo para después de los templos, cuando ya se llega cansado y sin ganas. Quienes trabajan en el sector turístico de la zona recomiendan justo el orden inverso: primero el museo, y así los relieves de los monumentos cobran sentido.
 
-- Alquile la audioguía: sin ella, las salas de escultura tienen muy poco texto en inglés
-- Evite por completo usar flash; en la mayor parte del museo no se permiten cámaras
-- Vista con capas ligeras, ya que el aire acondicionado es fuerte en comparación con el calor de Siem Reap en el exterior
-- Combine la visita con un café después, en alguno de los locales de la misma avenida
+- Alquile la audioguía, porque de lo contrario las salas de escultura apenas ofrecen textos en inglés
+- Olvídese por completo de la fotografía con flash: en la mayor parte del museo no se permiten cámaras
+- Lleve varias capas de ropa ligera, ya que el aire acondicionado es intenso en comparación con el calor de Siem Reap
+- Al terminar, aproveche para tomar un café en alguna de las cafeterías de la misma avenida
 
-Deje un margen de tiempo antes de una jornada de templos por la tarde. Dos horas aquí, sumadas al trayecto hasta el foso exterior de Angkor Wat, conforman una media jornada realista si se combinan ambas visitas.
+Deje un margen de tiempo si por la tarde piensa recorrer los templos. Sumando las dos horas de museo y el trayecto hasta el foso exterior de Angkor Wat, la combinación ocupa, de forma realista, media jornada.
 
 ## Qué hay cerca y con qué combinarlo
 
-Su ubicación en la avenida Sihanouk sitúa al museo cerca de la zona del Mercado Viejo (Old Market) de Siem Reap y de la franja de restaurantes y bares junto al río, lo que facilita integrarlo en una salida nocturna. Muchos visitantes combinan una visita matutina al museo con una tarde en Angkor Wat o una parada al atardecer en Phnom Bakheng.
+Gracias a su ubicación en la Sihanouk Avenue, el museo queda cerca de la zona del Mercado Viejo (Old Market) de Siem Reap y de la franja de restaurantes y bares junto al río, de modo que es fácil integrarlo en una salida nocturna. Muchos visitantes dedican la mañana al museo y la tarde a Angkor Wat, o bien terminan el día viendo el atardecer desde el Phnom Bakheng.
 
-Si está preparando un itinerario de varios días por Angkor, considere esta visita como el primer día, la primera hora: todo lo que vea después en los templos se percibirá de otra manera una vez que haya pasado tiempo frente a las tallas y estatuas reales bajo la iluminación del museo.
+Si está preparando un itinerario de varios días por Angkor, reserve para el museo la primera hora del primer día. Después de contemplar los relieves y las estatuas auténticos bajo la iluminación del museo, verá con otros ojos todo lo que encuentre luego en los templos.
