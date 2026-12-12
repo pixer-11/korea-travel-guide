@@ -24,8 +24,21 @@
 // the page is going away is not reliably handed to the route. So launch() also
 // swallows that one call inside the page (CF_RUM_SOURCE below).
 
-/** Third-party analytics hosts: every request to them is answered empty. */
-const HOSTS = /^https?:\/\/([^/]+\.)?(plausible\.io|googletagmanager\.com|google-analytics\.com|doubleclick\.net)\//;
+// The ad network is stopped the same way (2026-12-12). AdSense went on that
+// day, and the checks' Chrome then loaded the real ad code on every page:
+//   · our own runs would be shown ads and counted as impressions — automated
+//     views the ad network treats as invalid traffic, on an account still
+//     under review;
+//   · the ad code frames www.google.com, whose own report-only CSP prints a
+//     console error ("Framing 'https://www.google.com/' violates … frame-
+//     ancestors 'self'"), and the events check read that as a page error
+//     (/events/japan/, run 48986282133: 27/28).
+// The loader tag carries crossorigin="anonymous", so the empty answer also
+// carries Access-Control-Allow-Origin (launch() in scripts/live/lib.mjs);
+// without it the browser prints a CORS error instead.
+
+/** Third-party analytics and ad hosts: every request to them is answered empty. */
+const HOSTS = /^https?:\/\/([^/]+\.)?(plausible\.io|googletagmanager\.com|google-analytics\.com|doubleclick\.net|googlesyndication\.com|googleadservices\.com|adtrafficquality\.google|fundingchoicesmessages\.google\.com)\//;
 /** Cloudflare Web Analytics' report endpoint, on any host. */
 const CF_RUM = /^https?:\/\/[^/]+\/cdn-cgi\/rum(?:[/?#]|$)/;
 /** The same pattern as text, for the in-page lock (an init script cannot close over a RegExp). */

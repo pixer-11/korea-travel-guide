@@ -19,6 +19,15 @@ test('Plausible and GA4 stay stopped', () => {
   assert.equal(isAnalyticsRequest('https://stats.g.doubleclick.net/g/collect'), true);
 });
 
+test('the ad network is stopped too — the checks are not readers to show ads to', () => {
+  assert.equal(isAnalyticsRequest('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5622935093030406'), true);
+  assert.equal(isAnalyticsRequest('https://tpc.googlesyndication.com/sodar/sodar2.js'), true);
+  assert.equal(isAnalyticsRequest('https://www.googleadservices.com/pagead/conversion.js'), true);
+  assert.equal(isAnalyticsRequest('https://ep1.adtrafficquality.google/getconfig/sodar?sv=200'), true);
+  assert.equal(isAnalyticsRequest('https://fundingchoicesmessages.google.com/i/pub-5622935093030406'), true);
+  assert.equal(isAnalyticsRequest('https://googleads.g.doubleclick.net/pagead/ads'), true);
+});
+
 test('the beacon SCRIPT is let through — an emptied one fails its integrity hash and reds the check', () => {
   assert.equal(isAnalyticsRequest('https://static.cloudflareinsights.com/beacon.min.js/v31eddc5c8b8d4a8a9d8'), false);
 });
@@ -32,6 +41,7 @@ test('the site itself is never blocked', () => {
     'https://wanderatlasguides.com/cdn-cgi/rumble',
     'https://wanderatlasguides.com/posts/rum-distillery-tour/',
     'https://upload.wikimedia.org/wikipedia/commons/a.jpg',
+    'https://www.google.com/maps/embed?pb=x',
     'https://notplausible.io.example.com/x',
   ]) assert.equal(isAnalyticsRequest(u), false, u);
 });
