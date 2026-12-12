@@ -1,41 +1,30 @@
 ---
 title: 'Mu Ko Ang Thong National Marine Park: Koh Samui Travel Guide'
-description: >-
-  Mu Ko Ang Thong National Marine Park is an archipelago of 42 limestone islands
-  off Koh Samui, reached only by organized boat tour or private charter from
-  Bangrak or Nathon pier. 4.7★ (4,672 reviews) — what visitors say, hours, and
-  tips.
+description: Mu Ko Ang Thong National Marine Park is an archipelago of 42 limestone islands off Koh Samui, reached only by organized boat tour or private charter from Bangrak or Nathon pier. 4.7★ (4,672 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Koh Samui
 category: attraction
 pubDate: '2026-09-07T10:40:37.093Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg/3840px-Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mu_Ko_Ang_Thong_Marine_Park_-_Salt_Water_Lake.jpg/3840px-Mu_Ko_Ang_Thong_Marine_Park_-_Salt_Water_Lake.jpg
   credit: 'Photo: Livingfilms23 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg
-  via: act
+  source: https://commons.wikimedia.org/wiki/File:Mu_Ko_Ang_Thong_Marine_Park_-_Salt_Water_Lake.jpg
   focus:
     x: 50
-    'y': 35
+    'y': 45
 gallery:
-  - url: >-
-      https://fastly.4sqi.net/img/general/original/16132548_pKZoudoSA4AgXYlGdOZ57-nHJe_1oJZQNWG8CsqUnXI.jpg
-    credit: >-
-      Photo: Foursquare user content (Angthong Islands National Marine Park
-      (อุทยานแห่งชาติ หมู่เกาะอ่างทอง))
+  - url: https://fastly.4sqi.net/img/general/original/16132548_pKZoudoSA4AgXYlGdOZ57-nHJe_1oJZQNWG8CsqUnXI.jpg
+    credit: 'Photo: Foursquare user content (Angthong Islands National Marine Park (อุทยานแห่งชาติ หมู่เกาะอ่างทอง))'
     license: foursquare
-    source: 'https://foursquare.com/v/4c6cade223c1a1cd41721acf'
+    source: https://foursquare.com/v/4c6cade223c1a1cd41721acf
 place:
   id: ChIJ5x4DAX7-VDARkJi8xghaoRg
   name: Mu Ko Ang Thong National Marine Park
-  address: 'Ang Thong, Ko Samui District, Surat Thani 84280, Thailand'
+  address: Ang Thong, Ko Samui District, Surat Thani 84280, Thailand
   rating: 4.7
   userRatingsTotal: 4757
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1774798721901172880&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1774798721901172880&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_TEMPORARILY
   lat: 9.6352349
   lng: 99.671822
@@ -70,41 +59,22 @@ place:
 tags:
   - koh samui
   - park
-quickAnswer: >-
-  Mu Ko Ang Thong National Marine Park is an archipelago of 42 limestone islands
-  off Koh Samui, reached only by organized boat tour or private charter from
-  Bangrak or Nathon pier. The park gate opens 8am–5pm daily, and boats time
-  arrivals for late morning, so the calmest window is 8am–10am before the bulk
-  of day-trip groups land. Budget a full day: most tours run 8am to 5pm and
-  include the viewpoint hike, Emerald Lake, and a snorkel stop.
+quickAnswer: 'Mu Ko Ang Thong National Marine Park is an archipelago of 42 limestone islands off Koh Samui, reached only by organized boat tour or private charter from Bangrak or Nathon pier. The park gate opens 8am–5pm daily, and boats time arrivals for late morning, so the calmest window is 8am–10am before the bulk of day-trip groups land. Budget a full day: most tours run 8am to 5pm and include the viewpoint hike, Emerald Lake, and a snorkel stop.'
 faq:
   - q: How do you get to Mu Ko Ang Thong National Marine Park from Koh Samui?
-    a: >-
-      By organized boat tour or private charter only; there's no public ferry.
-      Most tours depart Bangrak or Nathon pier between 8am and 9am for a 60-90
-      minute speedboat crossing, or longer on a catamaran.
+    a: By organized boat tour or private charter only; there's no public ferry. Most tours depart Bangrak or Nathon pier between 8am and 9am for a 60-90 minute speedboat crossing, or longer on a catamaran.
   - q: How much time do you need for a visit?
-    a: >-
-      Plan for a full day. Most tours run from around 8am to 5pm and cover the
-      Emerald Lake boardwalk, the Ko Wua Talap viewpoint hike, kayaking, and a
-      snorkel stop.
+    a: Plan for a full day. Most tours run from around 8am to 5pm and cover the Emerald Lake boardwalk, the Ko Wua Talap viewpoint hike, kayaking, and a snorkel stop.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 8am and 10am, right as the
-      earliest boats arrive. Avoid the viewpoint trail and Emerald Lake
-      boardwalk between 11am and 4pm on weekends, when tour groups stack up.
+    a: Both weekdays and weekends are calmest between 8am and 10am, right as the earliest boats arrive. Avoid the viewpoint trail and Emerald Lake boardwalk between 11am and 4pm on weekends, when tour groups stack up.
   - q: What should you bring?
-    a: >-
-      Real shoes for the steep viewpoint climb, water shoes for rocky shore
-      entries, reef-safe sunscreen applied before boarding, a dry bag, and
-      motion sickness tablets if you're prone to seasickness.
+    a: Real shoes for the steep viewpoint climb, water shoes for rocky shore entries, reef-safe sunscreen applied before boarding, a dry bag, and motion sickness tablets if you're prone to seasickness.
   - q: Is the park open every day?
-    a: >-
-      Yes, the park operates 8am to 5pm daily, though your actual visiting hours
-      depend on your tour's schedule rather than the gate times themselves.
+    a: Yes, the park operates 8am to 5pm daily, though your actual visiting hours depend on your tour's schedule rather than the gate times themselves.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-11'
+heldReason: closed
 ---
 
 ## What you're actually visiting

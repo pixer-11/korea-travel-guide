@@ -5156,8 +5156,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Interior of The Dome, Belfast's iconic geodesic structure",
-  "at": "2026-12-10T19:36:58.162Z"
+  "reason": "patrol replace: Interior of the Dome, Belfast with distinctive geodesic arch",
+  "at": "2026-12-12T19:36:12.970Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": {
   "slug": "belfast-the-dome",
@@ -8400,7 +8400,7 @@
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
   "reason": "patrol replace: Chamonix cable car station with 70 ans banner visible",
-  "at": "2026-12-10T19:37:17.773Z"
+  "at": "2026-12-12T19:36:17.379Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -20337,6 +20337,42 @@
   "verdict": "MISMATCH",
   "reason": "Beach aerial view, not coffee shop interior/exterior",
   "at": "2026-07-25T02:45:22.021Z"
+ },
+ "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://fastly.4sqi.net/img/general/original/1404992194_WCALX4N4La5Dm8ssiRC-UvMOEEi0VniphAQ5dE71uxo.jpg": {
+  "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: credit names \"Angthong Islands National Marine Park (อุทยานแห่งชาติ หมู่เกาะอ่างทอง)\", post is \"Mu Ko Ang Thong National Marine Park\"",
+  "at": "2026-12-12T19:36:32.634Z"
+ },
+ "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://fastly.4sqi.net/img/general/original/16132548_9Nej_8wAMLggLagL41EJkeloUwRs24GgYbi6Vwb7-cw.jpg": {
+  "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: credit names \"Angthong Islands National Marine Park (อุทยานแห่งชาติ หมู่เกาะอ่างทอง)\", post is \"Mu Ko Ang Thong National Marine Park\"",
+  "at": "2026-12-12T19:36:27.490Z"
+ },
+ "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://fastly.4sqi.net/img/general/original/16132548_pKZoudoSA4AgXYlGdOZ57-nHJe_1oJZQNWG8CsqUnXI.jpg": {
+  "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: credit names \"Angthong Islands National Marine Park (อุทยานแห่งชาติ หมู่เกาะอ่างทอง)\", post is \"Mu Ko Ang Thong National Marine Park\"",
+  "at": "2026-12-12T19:36:25.126Z"
+ },
+ "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://fastly.4sqi.net/img/general/original/16132548_zjyWJceYFeBE7jrH0I5nis4JdxdSaHihrQVd8gIXhIA.jpg": {
+  "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: credit names \"Angthong Islands National Marine Park (อุทยานแห่งชาติ หมู่เกาะอ่างทอง)\", post is \"Mu Ko Ang Thong National Marine Park\"",
+  "at": "2026-12-12T19:36:29.909Z"
+ },
+ "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mu_Ko_Ang_Thong_Marine_Park_-_Salt_Water_Lake.jpg/3840px-Mu_Ko_Ang_Thong_Marine_Park_-_Salt_Water_Lake.jpg": {
+  "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Emerald lagoon surrounded by limestone cliffs, lush jungle",
+  "at": "2026-12-12T19:36:37.077Z"
+ },
+ "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Mu_Ko_Ang_Thong_National_Marine_Park.jpg/3840px-Mu_Ko_Ang_Thong_National_Marine_Park.jpg": {
+  "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural wooden house, unrelated to marine park island scenery",
+  "at": "2026-12-12T19:36:33.911Z"
  },
  "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg/3840px-Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg": {
   "slug": "koh-samui-mu-ko-ang-thong-national-marine-park",

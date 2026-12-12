@@ -4232,7 +4232,9 @@
   "akhaltsikhe-old-rabati\u0001https://fastly.4sqi.net/img/general/original/40162725_aA_sC8aQpSsTMZPLrW1TS4gyM1nrwY4A_-vxqHgFg3g.jpg": 1920,
   "guanajuato-mirador-de-rayas\u0001https://fastly.4sqi.net/img/general/original/1180883_YiBC7RFafNkqit6Txdh4mFw18Q_P0JhyiRQaTIHM1-0.jpg": 1920,
   "kutaisi-white-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/c/ce/White_bridge._2017.jpg": 3384,
-  "waitomo-ruakuri-bushwalk\u0001https://fastly.4sqi.net/img/general/original/20247720_DKpw5ruk0d6wB4n4t2YLZhGQH3c3tmxZJqa0meC1Htk.jpg": 1920
+  "waitomo-ruakuri-bushwalk\u0001https://fastly.4sqi.net/img/general/original/20247720_DKpw5ruk0d6wB4n4t2YLZhGQH3c3tmxZJqa0meC1Htk.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4454,8 +4456,8 @@
   },
   "sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
    "width": 1055,
-   "attempts": 11,
-   "nextTry": "2026-12-12",
+   "attempts": 12,
+   "nextTry": "2026-12-19",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4468,8 +4470,8 @@
   },
   "bali-sana-uluwatu": {
    "width": 1080,
-   "attempts": 10,
-   "nextTry": "2026-12-12",
+   "attempts": 11,
+   "nextTry": "2026-12-19",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4786,5 +4788,5 @@
    "flaggedAt": "2026-12-08"
   }
  },
- "updated": "2026-12-12T07:56:59.083Z"
+ "updated": "2026-12-12T19:37:31.092Z"
 }
