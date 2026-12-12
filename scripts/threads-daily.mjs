@@ -67,12 +67,11 @@ if (!FORCE && !DRY && state.lastSentDay === kstDay()) {
   process.exit(0);
 }
 
-// No new card between midnight and 07:00 KST (lib/social-window.mjs): GitHub's
-// backup crons arrive 10–15 h late, just after midnight KST, and used to post
-// the day's card then — at night in Vietnam — ahead of the 07:30 morning run.
-// The card is not skipped; the morning run makes it.
+// A new card only in the morning, 07:00–13:59 KST = 05:00–11:59 Vietnam
+// (lib/social-window.mjs): GitHub's backup crons arrive 10–15 h late, just
+// after midnight KST, and used to post the day's card at night in Vietnam.
 if (!FORCE && !DRY && !newCardAllowed()) {
-  console.log('before 07:00 KST — today\'s card is left to the morning run. Use --force to override.');
+  console.log('outside the morning window (05:00–11:59 Vietnam) — no new card from this run. Use --force to override.');
   process.exit(0);
 }
 
@@ -392,6 +391,14 @@ try {
         name: venueName, lat: post.fm.place?.lat, lng: post.fm.place?.lng,
         near: `${region}, ${country}`, event: true,
       })).map((c) => ({ url: c.url, credit: c.credit })), eventJudge);
+    }
+    // Last: the host city itself, judged as an AREA — a true picture of where
+    // the card says the event is (Fujii Kaze in Bangkok: no free photo of the
+    // act or of the stadium passed, 12-12 dry run). Never a stand-in for the
+    // act: it only fills the slides the event's own photos could not.
+    if (slides.length < 3 && region) {
+      await addFrom('city', await tryCommons(region, region, at, { region }),
+        { name: region, category: 'city', eventMode: false });
     }
   } else {
     const judge = { name: venueName, category: post.fm.category, eventMode: false };

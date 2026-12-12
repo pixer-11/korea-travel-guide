@@ -104,8 +104,19 @@ jobs:
         run: |
           if [ -n "$DRY_SLUGS" ]; then
             for s in ${DRY_SLUGS//,/ }; do node scripts/threads-daily.mjs --dry "--slug=$s"; done
+          elif [ "${{ inputs.force }}" = "true" ]; then
+            node scripts/threads-daily.mjs --force   # once: a retry would make a second fresh card
           else
-            node scripts/threads-daily.mjs ${{ inputs.force == 'true' && '--force' || '' }}
+            # Up to 3 attempts, 15 min apart, so a bad moment (API error,
+            # Meta hiccup) does not cost the morning card (owner 12-12: once
+            # every morning). A retry is safe: once the card is made the day
+            # guard sends nothing again and only re-posts a channel that
+            # failed; a new card is never made outside 05:00-11:59 Vietnam.
+            for a in 1 2 3; do
+              node scripts/threads-daily.mjs && exit 0
+              [ "$a" -lt 3 ] && { echo "attempt $a failed — retrying in 15 minutes"; sleep 900; }
+            done
+            exit 1
           fi
 
       - name: Commit state
