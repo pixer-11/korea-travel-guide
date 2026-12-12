@@ -7,6 +7,8 @@
 import { render } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import AboutNav from './AboutNav.astro';
+import adsData from '../../data/ads.json';
+import { adsEnabled } from '../lib/ads.mjs';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
 
 interface Props { entry: any; translation: any; lang: Lang; kind: 'privacy' | 'terms' }
@@ -54,13 +56,13 @@ const FOLD_INDEX = kind === 'privacy' ? 4 : -1;
 const CHIPS_INDEX = kind === 'privacy' ? 1 : -1;
 
 type Card = [string, string, string]; // icon, title, body
-const C: Record<Lang, { eyebrow: string; summaryNote: string; toc: string; privacy: Card[]; terms: Card[]; chips: string[]; foldTag: string;
+const C: Record<Lang, { eyebrow: string; summaryNote: string; toc: string; privacy: Card[]; terms: Card[]; chips: string[]; foldTag: string; adsCard: Card;
   reqT: string; reqB: string; reqCta: string; reqSubject: string; offT: string; offVisa: string; offEmerg: string; askT: string; askCta: string }> = {
   en: {
     eyebrow: 'Legal', summaryNote: 'The summary is here to help; the full text below prevails.', toc: 'Contents',
     privacy: [['lock', 'No account needed', 'You can read the whole site without signing up. We ask for your name or email only if you subscribe or write to us; page visits are measured as described below.'], ['ban', 'Never sold or rented', 'We do not sell or rent your personal information.'], ['megaphone', 'No ads right now', 'Google Analytics runs with its advertising features switched off.'], ['phone', '“My trip” stays on your device', 'Saved places are kept in your own browser and are not sent to us.']],
     terms: [['info', 'General information', 'Travel details change often. Check official sources before you travel.'], ['alert', 'Not professional advice', 'For visa, health or safety matters, ask the official authority or a qualified professional.'], ['sparkles', 'AI assistance is disclosed', 'Guides are drafted with AI help and checked against data sources.']],
-    chips: ['Plausible · no cookies', 'GA4 · ad features off', 'EEA/UK/CH · consent denied'], foldTag: 'Applies only once ads start',
+    chips: ['Plausible · no cookies', 'GA4 · ad features off', 'EEA/UK/CH · consent denied'], foldTag: 'Applies only once ads start', adsCard: ['megaphone', 'Ads by Google AdSense', 'Google may use cookies to show ads; you can turn off personalized ads in Google Ads Settings.'],
     reqT: 'Request your data', reqB: 'To access, correct or delete your data, email us. Newsletter subscribers can also unsubscribe from the link in every email.', reqCta: 'Email a request →', reqSubject: '[Privacy request]',
     offT: 'Official information', offVisa: 'Visa & entry by country', offEmerg: 'Emergency numbers by country', askT: 'Questions about these terms?', askCta: 'Contact us →',
   },
@@ -68,7 +70,7 @@ const C: Record<Lang, { eyebrow: string; summaryNote: string; toc: string; priva
     eyebrow: '법적 고지', summaryNote: '요약은 이해를 돕기 위한 것이며, 아래 본문이 우선합니다.', toc: '목차',
     privacy: [['lock', '계정 없이 이용해요', '가입하지 않아도 사이트 전체를 볼 수 있어요. 이름·이메일은 뉴스레터를 구독하거나 메일을 보내실 때만 받고, 서버 기록과 방문 통계는 아래 1·2항대로 처리해요.'], ['ban', '팔거나 빌려주지 않아요', '개인정보를 판매하거나 대여하지 않습니다.'], ['megaphone', '지금은 광고가 없어요', 'Google 애널리틱스의 광고 기능은 꺼 두었습니다.'], ['phone', '‘내 여행’은 내 기기에만', '저장한 장소는 이용자 브라우저에만 남고 저희에게 전송되지 않아요.']],
     terms: [['info', '일반 참고용 정보예요', '여행 정보는 자주 바뀌어요. 떠나기 전 공식 출처에서 꼭 확인하세요.'], ['alert', '전문 자문이 아니에요', '비자·건강·안전 문제는 공식 기관이나 자격 있는 전문가와 상담하세요.'], ['sparkles', 'AI 도움을 밝혀요', '가이드는 AI의 도움을 받아 만들고, 데이터 출처와 대조해 검토합니다.']],
-    chips: ['Plausible · 쿠키 없음', 'GA4 · 광고 기능 꺼짐', 'EEA·영국·스위스 · 동의 거부 모드'], foldTag: '광고를 시작하면 적용',
+    chips: ['Plausible · 쿠키 없음', 'GA4 · 광고 기능 꺼짐', 'EEA·영국·스위스 · 동의 거부 모드'], foldTag: '광고를 시작하면 적용', adsCard: ['megaphone', 'Google AdSense 광고', 'Google이 쿠키로 광고를 보여줄 수 있어요. 맞춤 광고는 Google 광고 설정에서 끌 수 있어요.'],
     reqT: '내 정보 요청하기', reqB: '열람·수정·삭제를 원하시면 메일을 보내 주세요. 뉴스레터는 메일 속 링크로 바로 구독 취소할 수 있어요.', reqCta: '요청 메일 쓰기 →', reqSubject: '[개인정보 요청]',
     offT: '공식 정보', offVisa: '나라별 비자·입국', offEmerg: '나라별 긴급 번호', askT: '약관에 대해 궁금한 점이 있나요?', askCta: '문의하기 →',
   },
@@ -76,7 +78,7 @@ const C: Record<Lang, { eyebrow: string; summaryNote: string; toc: string; priva
     eyebrow: '法的事項', summaryNote: '要約は理解を助けるためのもので、下の本文が優先されます。', toc: '目次',
     privacy: [['lock', 'アカウント不要', '登録しなくてもサイト全体を読めます。お名前やメールアドレスをいただくのは、ニュースレター登録時とメールをいただいたときだけです。アクセス計測は下記のとおりです。'], ['ban', '販売・貸与しません', '個人情報を販売したり貸与したりすることはありません。'], ['megaphone', '現在は広告なし', 'Google アナリティクスの広告機能はオフにしています。'], ['phone', '「マイトリップ」は端末の中だけ', '保存した場所はお使いのブラウザにだけ残り、私たちには送信されません。']],
     terms: [['info', '一般的な参考情報です', '旅行情報はよく変わります。出発前に公式の情報源で必ず確認してください。'], ['alert', '専門的な助言ではありません', 'ビザ・健康・安全の問題は、公的機関や資格のある専門家にご相談ください。'], ['sparkles', 'AIの利用を明示します', 'ガイドはAIの助けを借りて作成し、データの出典と照合して確認しています。']],
-    chips: ['Plausible · Cookieなし', 'GA4 · 広告機能オフ', 'EEA・英国・スイス · 同意拒否モード'], foldTag: '広告開始後に適用',
+    chips: ['Plausible · Cookieなし', 'GA4 · 広告機能オフ', 'EEA・英国・スイス · 同意拒否モード'], foldTag: '広告開始後に適用', adsCard: ['megaphone', 'Google AdSense の広告', 'Google が Cookie を使って広告を表示することがあります。パーソナライズ広告は Google の広告設定でオフにできます。'],
     reqT: '自分の情報を請求する', reqB: '閲覧・訂正・削除をご希望の場合はメールでご連絡ください。ニュースレターは各メールのリンクからすぐに解除できます。', reqCta: '請求メールを書く →', reqSubject: '[個人情報の請求]',
     offT: '公式情報', offVisa: '国別のビザ・入国', offEmerg: '国別の緊急番号', askT: '規約についてのご質問は？', askCta: 'お問い合わせ →',
   },
@@ -84,7 +86,7 @@ const C: Record<Lang, { eyebrow: string; summaryNote: string; toc: string; priva
     eyebrow: 'Legal', summaryNote: 'El resumen es solo una ayuda; prevalece el texto completo de abajo.', toc: 'Índice',
     privacy: [['lock', 'Sin cuenta', 'Puedes leer todo el sitio sin registrarte. Solo te pedimos nombre o correo si te suscribes o nos escribes; las visitas se miden como se explica abajo.'], ['ban', 'No se vende ni se alquila', 'No vendemos ni alquilamos tu información personal.'], ['megaphone', 'Ahora no hay anuncios', 'Google Analytics funciona con sus funciones publicitarias desactivadas.'], ['phone', '“Mi viaje” se queda en tu dispositivo', 'Los lugares guardados se quedan en tu navegador y no se nos envían.']],
     terms: [['info', 'Información general', 'Los datos de viaje cambian a menudo. Compruébalos en fuentes oficiales antes de viajar.'], ['alert', 'No es asesoramiento profesional', 'Para visados, salud o seguridad, consulta a la autoridad oficial o a un profesional cualificado.'], ['sparkles', 'Decimos cuándo usamos IA', 'Las guías se redactan con ayuda de IA y se contrastan con fuentes de datos.']],
-    chips: ['Plausible · sin cookies', 'GA4 · publicidad desactivada', 'EEE/RU/CH · consentimiento denegado'], foldTag: 'Solo cuando haya anuncios',
+    chips: ['Plausible · sin cookies', 'GA4 · publicidad desactivada', 'EEE/RU/CH · consentimiento denegado'], foldTag: 'Solo cuando haya anuncios', adsCard: ['megaphone', 'Anuncios de Google AdSense', 'Google puede usar cookies para mostrar anuncios; puedes desactivar los anuncios personalizados en la Configuración de anuncios de Google.'],
     reqT: 'Solicitar tus datos', reqB: 'Para acceder, corregir o borrar tus datos, escríbenos. Los suscriptores pueden darse de baja desde el enlace de cada correo.', reqCta: 'Escribir la solicitud →', reqSubject: '[Solicitud de privacidad]',
     offT: 'Información oficial', offVisa: 'Visados y entrada por país', offEmerg: 'Números de emergencia por país', askT: '¿Dudas sobre estos términos?', askCta: 'Contacto →',
   },
@@ -92,13 +94,16 @@ const C: Record<Lang, { eyebrow: string; summaryNote: string; toc: string; priva
     eyebrow: '法律信息', summaryNote: '摘要仅为方便理解，以下方正文为准。', toc: '目录',
     privacy: [['lock', '无需注册账号', '不注册也能浏览整个网站。只有在您订阅新闻通讯或给我们写信时才会收到您的姓名或邮箱；访问统计的处理方式见下文。'], ['ban', '绝不出售或出租', '我们不会出售或出租您的个人信息。'], ['megaphone', '目前没有广告', 'Google Analytics 的广告功能已关闭。'], ['phone', '“我的行程”只存在您的设备上', '保存的地点只保留在您自己的浏览器中，不会发送给我们。']],
     terms: [['info', '一般参考信息', '旅行信息经常变化。出发前请务必通过官方渠道核实。'], ['alert', '并非专业建议', '签证、健康或安全问题，请咨询官方机构或合格的专业人士。'], ['sparkles', '公开 AI 的使用', '指南借助 AI 撰写，并与数据来源核对。']],
-    chips: ['Plausible · 不使用 Cookie', 'GA4 · 广告功能关闭', '欧洲经济区/英国/瑞士 · 拒绝模式'], foldTag: '开始投放广告后适用',
+    chips: ['Plausible · 不使用 Cookie', 'GA4 · 广告功能关闭', '欧洲经济区/英国/瑞士 · 拒绝模式'], foldTag: '开始投放广告后适用', adsCard: ['megaphone', 'Google AdSense 广告', 'Google 可能使用 Cookie 展示广告；您可以在 Google 广告设置中关闭个性化广告。'],
     reqT: '申请查询个人信息', reqB: '如需查询、更正或删除您的信息，请给我们写信。新闻通讯可通过每封邮件中的链接直接退订。', reqCta: '写申请邮件 →', reqSubject: '[个人信息申请]',
     offT: '官方信息', offVisa: '各国签证与入境', offEmerg: '各国紧急电话', askT: '对条款有疑问？', askCta: '联系我们 →',
   },
 };
 const c = C[lang];
-const cards = kind === 'privacy' ? c.privacy : c.terms;
+// Once an AdSense id is set the site shows ads: the summary card says so and
+// the advertising section stops folding away as "applies only once ads start".
+const adsOn = adsEnabled(adsData);
+const cards = kind === 'privacy' ? (adsOn ? c.privacy.map((x) => (x[0] === 'megaphone' ? c.adsCard : x)) : c.privacy) : c.terms;
 const contactEmail = 'hello@wanderatlasguides.com';
 const tones = ['is-green', 'is-green', 'is-peach', 'is-cream'];
 ---
@@ -125,7 +130,7 @@ const tones = ['is-green', 'is-green', 'is-peach', 'is-cream'];
     </section>
     <div class="lg-grid">
       <div class="lg-body">
-        {sections.map((s) => s.i === FOLD_INDEX ? (
+        {sections.map((s) => s.i === FOLD_INDEX && !adsOn ? (
           <details class="lg-sec lg-fold" id={s.id}>
             <summary><span class="lg-num">{String(s.i + 1).padStart(2, '0')}</span><i><Fragment set:html={svg(SECTION_ICONS[s.i] ?? 'info')} /></i><h2>{s.title}</h2><em>{c.foldTag}</em></summary>
             <div class="prose" set:html={s.body} />
