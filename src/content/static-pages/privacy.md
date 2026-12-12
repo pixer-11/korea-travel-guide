@@ -3,7 +3,7 @@ metaTitle: "Privacy Policy"
 metaDescription: "Privacy policy for Wander Atlas — what data is collected, which services process it, and the choices you have."
 eyebrow: "Legal"
 h1: "Privacy Policy"
-lastUpdated: "2026-10-01"
+lastUpdated: "2026-12-12"
 ---
 
 This policy explains what information Wander Atlas (the "Site"), an independent travel publication run by its editor, Pixer, collects, which services process it, and the choices you have.
@@ -36,14 +36,12 @@ When you follow an affiliate link, or use a partner search widget shown on some 
 
 ## Advertising
 
-The Site does not currently display ads. If we begin showing ads, for example through Google AdSense, the following will apply:
+The Site displays ads served by Google AdSense. The following applies:
 
 - Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.
 - Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this Site and/or other sites on the Internet. You can learn more in [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
 - You can opt out of personalized advertising by visiting [Google Ads Settings](https://adssettings.google.com). You can also opt out of some third-party vendors' use of cookies for personalized advertising at [www.aboutads.info](https://www.aboutads.info/choices/) or, in Europe, [www.youronlinechoices.eu](https://www.youronlinechoices.eu/).
 - Visitors in the European Economic Area, the United Kingdom and Switzerland will be asked for consent through a consent tool before such cookies are used.
-
-We will update this policy when ads are turned on.
 
 ## Pinterest API
 

@@ -1,12 +1,12 @@
 ---
 lang: ja
 slug: privacy
-srcHash: 'bd4f41d88078'
+srcHash: 'f42c3eee77af'
 metaTitle: プライバシーポリシー
 metaDescription: Wander Atlasのプライバシーポリシー — 収集する情報の内容、処理を行うサービス、そしてお客様が選択できる事項について。
 eyebrow: 法的情報
 h1: プライバシーポリシー
-lastUpdated: '2026-10-01'
+lastUpdated: '2026-12-12'
 ---
 
 本ポリシーでは、編集者のPixerが運営する独立系旅行メディアであるWander Atlas(以下「本サイト」)がどのような情報を収集し、どのサービスがそれを処理し、お客様にどのような選択肢があるかについて説明します。
@@ -39,14 +39,12 @@ lastUpdated: '2026-10-01'
 
 ## 広告
 
-現在、本サイトでは広告を表示していません。Google AdSenseなどを通じて広告の表示を開始する場合、以下が適用されます。
+本サイトではGoogle AdSenseによる広告を表示しています。以下が適用されます。
 
 - Googleを含む第三者ベンダーは、Cookieを使用して、本サイトまたは他のウェブサイトへのお客様の過去の訪問履歴に基づいて広告を配信します。
 - Googleが広告用Cookieを使用することにより、Googleおよびそのパートナーは、本サイトおよび/またはインターネット上の他のサイトへのお客様の訪問履歴に基づいて広告を配信することができます。詳細については、[Googleがそのサービスを使用するサイトやアプリから収集した情報をどのように使用するか](https://policies.google.com/technologies/partner-sites)をご覧ください。
 - [Google広告設定](https://adssettings.google.com)にアクセスすることで、パーソナライズ広告を無効にすることができます。また、[www.aboutads.info](https://www.aboutads.info/choices/)、欧州の場合は[www.youronlinechoices.eu](https://www.youronlinechoices.eu/)から、一部の第三者ベンダーによるパーソナライズ広告用Cookieの使用を無効にすることもできます。
 - 欧州経済領域、英国、スイスの訪問者には、こうしたCookieが使用される前に、同意管理ツールを通じて同意を求めます。
-
-広告掲載を開始する際には、本ポリシーを更新いたします。
 
 ## Pinterest API
 

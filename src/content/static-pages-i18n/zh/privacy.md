@@ -1,12 +1,12 @@
 ---
 lang: zh
 slug: privacy
-srcHash: 'bd4f41d88078'
+srcHash: 'f42c3eee77af'
 metaTitle: 隐私政策
 metaDescription: Wander Atlas 隐私政策——我们收集哪些数据、由哪些服务处理这些数据，以及您可以做出的选择。
 eyebrow: 法律
 h1: 隐私政策
-lastUpdated: '2026-10-01'
+lastUpdated: '2026-12-12'
 ---
 
 本政策说明 Wander Atlas（“本网站”，由其编辑 Pixer 运营的独立旅行刊物）收集哪些信息、由哪些服务处理这些信息，以及您可以做出的选择。
@@ -39,14 +39,12 @@ lastUpdated: '2026-10-01'
 
 ## 广告
 
-本网站目前不展示广告。如果我们开始展示广告，例如通过 Google AdSense，以下内容将适用：
+本网站展示由 Google AdSense 投放的广告。以下内容适用：
 
 - 包括 Google 在内的第三方供应商会使用 Cookie，根据您之前对本网站或其他网站的访问情况来投放广告。
 - Google 使用广告 Cookie 使其及其合作伙伴能够根据您对本网站和/或互联网上其他网站的访问情况向您投放广告。您可以在[Google 如何使用来自使用其服务的网站或应用的信息](https://policies.google.com/technologies/partner-sites)中了解更多信息。
 - 您可以访问 [Google 广告设置](https://adssettings.google.com) 来选择退出个性化广告。您也可以在 [www.aboutads.info](https://www.aboutads.info/choices/)，或者在欧洲地区通过 [www.youronlinechoices.eu](https://www.youronlinechoices.eu/) 选择退出部分第三方供应商出于个性化广告目的使用 Cookie。
 - 欧洲经济区、英国和瑞士的访客在使用此类 Cookie 之前，将通过同意工具被要求给予同意。
-
-我们将在广告启用后更新本政策。
 
 ## Pinterest API
 

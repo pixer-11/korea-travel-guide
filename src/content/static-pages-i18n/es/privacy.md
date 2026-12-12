@@ -1,12 +1,12 @@
 ---
 lang: es
 slug: privacy
-srcHash: 'bd4f41d88078'
+srcHash: 'f42c3eee77af'
 metaTitle: Política de Privacidad
 metaDescription: Política de privacidad de Wander Atlas — qué datos se recopilan, qué servicios los procesan y qué opciones tienes.
 eyebrow: Legal
 h1: Política de Privacidad
-lastUpdated: '2026-10-01'
+lastUpdated: '2026-12-12'
 ---
 
 Esta política explica qué información recopila Wander Atlas (el "Sitio"), una publicación de viajes independiente gestionada por su editor, Pixer, qué servicios la procesan y qué opciones tienes.
@@ -39,14 +39,12 @@ Cuando sigues un enlace de afiliado, o utilizas un widget de búsqueda de un soc
 
 ## Publicidad
 
-Actualmente el Sitio no muestra anuncios. Si comenzamos a mostrar anuncios, por ejemplo a través de Google AdSense, se aplicará lo siguiente:
+El Sitio muestra anuncios servidos por Google AdSense. Se aplica lo siguiente:
 
 - Proveedores externos, incluido Google, utilizan cookies para mostrar anuncios basados en tus visitas anteriores a este sitio web u otros sitios web.
 - El uso de cookies publicitarias por parte de Google le permite a Google y a sus socios mostrarte anuncios basados en tus visitas a este Sitio y/o a otros sitios de Internet. Puedes obtener más información en [Cómo usa Google la información de los sitios o las aplicaciones que utilizan sus servicios](https://policies.google.com/technologies/partner-sites).
 - Puedes optar por no recibir publicidad personalizada visitando [Configuración de anuncios de Google](https://adssettings.google.com). También puedes optar por que algunos proveedores externos no utilicen cookies para publicidad personalizada en [www.aboutads.info](https://www.aboutads.info/choices/) o, en Europa, en [www.youronlinechoices.eu](https://www.youronlinechoices.eu/).
 - A los visitantes del Espacio Económico Europeo, el Reino Unido y Suiza se les solicitará su consentimiento a través de una herramienta de consentimiento antes de utilizar dichas cookies.
-
-Actualizaremos esta política cuando se activen los anuncios.
 
 ## API de Pinterest
 

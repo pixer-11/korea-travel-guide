@@ -1,12 +1,12 @@
 ---
 lang: ko
 slug: privacy
-srcHash: 'bd4f41d88078'
+srcHash: 'f42c3eee77af'
 metaTitle: 개인정보 처리방침
 metaDescription: Wander Atlas의 개인정보 처리방침 — 수집하는 데이터, 이를 처리하는 서비스, 그리고 이용자가 가진 선택권에 대해 안내합니다.
 eyebrow: 법적 고지
 h1: 개인정보 처리방침
-lastUpdated: '2026-10-01'
+lastUpdated: '2026-12-12'
 ---
 
 이 방침은 편집자 Pixer가 운영하는 독립 여행 매체인 Wander Atlas("사이트")가 수집하는 정보, 이를 처리하는 서비스, 그리고 이용자가 가진 선택권에 대해 설명합니다.
@@ -39,14 +39,12 @@ lastUpdated: '2026-10-01'
 
 ## 광고
 
-현재 사이트는 광고를 게재하지 않습니다. 만약 Google AdSense 등을 통해 광고를 게재하기 시작하면 다음 사항이 적용됩니다.
+사이트는 Google AdSense를 통해 광고를 게재합니다. 다음 사항이 적용됩니다.
 
 - Google을 포함한 제3자 공급업체는 이용자가 이전에 본 웹사이트 또는 다른 웹사이트를 방문한 이력을 기반으로 광고를 게재하기 위해 쿠키를 사용합니다.
 - Google의 광고 쿠키 사용을 통해 Google 및 그 파트너는 이용자가 본 사이트 및/또는 인터넷상의 다른 사이트를 방문한 이력을 기반으로 광고를 게재할 수 있습니다. 자세한 내용은 [Google이 자사 서비스를 사용하는 사이트 또는 앱에서 얻은 정보를 사용하는 방법](https://policies.google.com/technologies/partner-sites)에서 확인할 수 있습니다.
 - [Google 광고 설정](https://adssettings.google.com)에서 맞춤형 광고를 거부할 수 있습니다. 또한 일부 제3자 공급업체의 맞춤형 광고를 위한 쿠키 사용은 [www.aboutads.info](https://www.aboutads.info/choices/)에서, 유럽의 경우 [www.youronlinechoices.eu](https://www.youronlinechoices.eu/)에서 거부할 수 있습니다.
 - 유럽경제지역(EEA), 영국, 스위스의 방문자에게는 이러한 쿠키가 사용되기 전에 동의 도구를 통해 동의를 요청합니다.
-
-광고가 활성화되면 이 방침을 업데이트하겠습니다.
 
 ## Pinterest API
 
