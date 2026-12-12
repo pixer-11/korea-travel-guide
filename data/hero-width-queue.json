@@ -1299,7 +1299,6 @@
   "washington-dc-lincoln-memorial\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/1920px-Lincoln_Memorial_east_side.JPG": 1920,
   "bandung-gedung-sate\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg/1920px-Gedung_Sate_Oktober_2024_-_Rahmatdenas.jpg": 1920,
   "chinatown-buddha-tooth-relic-temple\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg/1920px-BTRTM_as_seen_from_Maxwell_MRT_entrance_%282025%29_-_img_05.jpg": 1920,
-  "koh-samui-mu-ko-ang-thong-national-marine-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg/3840px-Mu_Ko_Ang_Thong_Marine_Park_Stairway.jpg": 3840,
   "koh-samui-wat-phra-yai\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Budda_kuju.jpg/1920px-Budda_kuju.jpg": 1920,
   "washington-dc-united-states-botanic-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2017_United_States_Botanic_Garden.jpg/1920px-2017_United_States_Botanic_Garden.jpg": 1920,
   "hue-thien-mu-pagoda\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-01.jpg/3840px-Hue_Vietnam_Thien-Mu-Temple-and-Pagoda-01.jpg": 3840,
@@ -4226,8 +4225,9 @@
   "los-cabos-the-rooftop-at-the-cape-a-thompson-hotel\u0001https://fastly.4sqi.net/img/general/original/46114071_Ggsz9scukfYf2Wz2Oad9Euzz-gluDkNoTcpy8-tA7L0.jpg": 1920,
   "playa-del-carmen-fives-rooftop\u0001https://fastly.4sqi.net/img/general/original/150806_qliDDb1oIDEd4f6iCSWV97NKAXyxT510zXJ0NkghmLg.jpg": 1920,
   "tskaltubo-bathhouse-8\u0001https://fastly.4sqi.net/img/general/original/19116430_qqmpjgnF09js5rktO0xFOaGLBbDD1rCYkDOyqAfGRxM.jpg": 1440,
-  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": 3840,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
+  "istanbul-karate-1-premier-league-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Istanbul_Skyline.jpg/3840px-Istanbul_Skyline.jpg": 3840,
+  "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Boutique_Lancel%2C_Champs_Elys%C3%A9es%2C_Paris.jpg/3840px-Boutique_Lancel%2C_Champs_Elys%C3%A9es%2C_Paris.jpg": 3840,
+  "singapore-eric-moo-our-journey-through-40-years-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg/3840px-Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4779,13 +4779,7 @@
    "attempts": 0,
    "nextTry": "2026-12-08",
    "flaggedAt": "2026-12-08"
-  },
-  "chamonix-telepherique-aiguille-du-midi": {
-   "width": 1080,
-   "attempts": 0,
-   "nextTry": "2026-12-11",
-   "flaggedAt": "2026-12-11"
   }
  },
- "updated": "2026-12-11T19:37:41.421Z"
+ "updated": "2026-12-12T00:50:25.402Z"
 }
