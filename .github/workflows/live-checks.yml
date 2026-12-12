@@ -18,6 +18,10 @@ on:
         description: 'true = also send the once-a-day list of data still to fill'
         required: false
         default: 'false'
+      quiet:
+        description: 'true = a verification run (after a fix): no Telegram alert either way'
+        required: false
+        default: 'false'
 
 concurrency:
   group: live-checks
@@ -45,8 +49,12 @@ jobs:
           LIVE_OUT: /tmp/live
         run: node scripts/live/run-all.mjs https://wanderatlasguides.com
 
+      # Only the scheduled runs on main alert the owner. A verification run
+      # (quiet=true) or a run on a work branch reports in its own thread
+      # instead — 12-12 the owner got three alerts in one evening, two of them
+      # from runs that were checking a fix.
       - name: Notify Telegram on failure
-        if: failure()
+        if: failure() && github.ref == 'refs/heads/main' && inputs.quiet != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

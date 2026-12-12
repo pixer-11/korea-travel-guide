@@ -1203,6 +1203,8 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     .bt-w-list b { font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .bt-w-list small { font-size: .74rem; opacity: .75; }
     .bt-w-list em { font-style: normal; font-size: .74rem; font-weight: 700; background: #e3ecd9; color: #26301f; padding: 4px 10px; border-radius: var(--r-pill); white-space: nowrap; }
+    /* On a phone the chip may wrap: its text follows the hour ("tranquilo hasta …"), and at some hours the Spanish chip on one line pushed the row 4px past a 360px screen (live check 12-12, run 48989807678). */
+    @media (max-width: 480px) { .bt-w-list em { white-space: normal; min-width: 0; text-align: center; } }
     .bt-w-none { font-size: .9rem; opacity: .85; position: relative; }
     .bt-w-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; position: relative; z-index: 1; }
     .bt-w-stats div { background: rgba(255,255,255,.08); border-radius: 14px; padding: 10px; }
