@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-da-nang-new-year-countdown-da-nang-concert
-srcHash: 'fdf1e09532a5'
+srcHash: '4742bd07cd8b'
 title: 'Cuenta atrás de Año Nuevo y Concierto de Da Nang: fechas, entradas y ubicación (Da Nang)'
 description: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang son del 30 de diciembre de 2026 al 3 de enero de 2027. El escenario es la calle peatonal Bach Dang y el puente del Dragón, en el centro de Da Nang.
 quickAnswer: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang (Da Nang New Year Countdown & Da Nang Concert) son del 30 de diciembre de 2026 al 3 de enero de 2027. El escenario es la calle peatonal Bach Dang y el puente del Dragón, en el centro de Da Nang. La cuenta atrás corresponde al 31 de diciembre, y el Concierto de Da Nang, al 1 de enero de 2027. En los canales oficiales del organizador figuran las condiciones de venta de entradas y la lista de artistas.
@@ -32,11 +32,11 @@ El 31 de diciembre, el público se reparte a lo largo de Bach Dang y ocupa tambi
 
 A pocos minutos a pie hacia el norte por Bach Dang se encuentra el puente del río Han, desde el que se obtiene otra perspectiva del dragón al otro lado del agua. A una manzana del paseo, hacia el interior, está el mercado Han (Han Market); los cafés y puestos de comida callejera de esas calles atienden a la multitud.
 
-La información en la que se basa esta guía no recoge los artistas del Concierto de Da Nang, ni su hora de inicio, ni las condiciones de acceso. Los tres datos figuran en los canales oficiales del organizador.
+Esta guía no recoge los artistas del Concierto de Da Nang, ni su hora de inicio, ni las condiciones de acceso. Los tres datos figuran en los canales oficiales del organizador.
 
 ## Cómo llegar a Bach Dang y al puente del Dragón
 
-Casi todo en Da Nang queda cerca de la zona del evento. Estos son los aspectos que conviene tener en cuenta al planificar:
+Casi todo en Da Nang queda cerca de la zona del evento:
 
 - **Aeropuerto:** el Aeropuerto Internacional de Da Nang está a unos 3km al suroeste del río; cuando no hay cortes de tráfico, basta un trayecto corto en Grab.
 - **Alojamiento:** en la orilla oeste, los hoteles cercanos a Bach Dang permiten llegar a pie. Los de la playa de My Khe, al otro lado del puente del Dragón, quedan a un corto trayecto en coche.

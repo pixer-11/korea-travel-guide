@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: el-gouna-recap-festival-el-gouna
-srcHash: 'fe2bead5c742'
+srcHash: 'b0074efa365d'
 title: 'Recap Festival El Gouna: fechas, entradas y recintos (El Gouna)'
 description: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027.
 quickAnswer: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027. Más de 30 artistas actúan entre el Gouna Concert Hall y los espacios de playa de la localidad. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Hurghada, a una media hora en coche hacia el sur, y se queda las cinco noches para no perderse la Nochevieja.
@@ -20,7 +20,7 @@ faq:
 
 Cinco noches, un cambio de año y una localidad levantada en torno a lagunas de agua salada. Las fechas de Recap son del 29 de diciembre de 2026 al 2 de enero de 2027, de modo que la cuenta atrás hacia 2027 cae justo en mitad del programa. Es la primera edición del festival en El Gouna.
 
-El formato alterna la sala cubierta y la arena. Más de 30 artistas actúan entre el Gouna Concert Hall y varios espacios de playa. La música electrónica es el eje, y a su alrededor se articula una propuesta cultural más amplia.
+El formato alterna la sala cubierta y la arena. Numerosos artistas actúan entre el Gouna Concert Hall y varios espacios de playa. La música electrónica es el eje, y a su alrededor se articula una propuesta cultural más amplia.
 
 ## Cinco noches a orillas del mar Rojo
 
@@ -31,7 +31,7 @@ Los dos tipos de recinto ofrecen experiencias muy distintas:
 - **Gouna Concert Hall**: un espacio cubierto, con público sentado o de pie, reservado a las sesiones que piden un buen equipo de sonido y paredes alrededor.
 - **Espacios de playa**: al aire libre, con arena bajo los pies y el agua a pocos pasos; aquí el viento que llega del mar al caer la tarde forma parte de la noche.
 
-La organización publica en los canales oficiales del festival el cartel completo, los horarios y el reparto por recintos. En esta guía no figuran artistas porque no se nos facilitó ningún nombre.
+La organización publica en los canales oficiales del festival el cartel completo, los horarios y el reparto por recintos. En esta guía no figuran artistas: consulte los canales oficiales del festival para conocer el cartel completo y los horarios.
 
 ## Una localidad hecha a la medida
 

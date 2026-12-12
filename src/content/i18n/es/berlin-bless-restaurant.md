@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-bless-restaurant
-srcHash: '47920281b16e'
+srcHash: '4a98741b523d'
 title: 'BLESS Restaurant: dónde comer en Berlín (4.8★)'
 description: Muy bien valorado, el restaurante asiático BLESS Restaurant se encuentra en la plaza Hausvogteiplatz, en Berlín-Mitte, a pocos pasos de la estación de Hausvogteiplatz (U2) y a un breve paseo del Gendarmenmarkt.
 quickAnswer: Muy bien valorado, el restaurante asiático BLESS Restaurant se encuentra en la plaza Hausvogteiplatz, en Berlín-Mitte, a pocos pasos de la estación de Hausvogteiplatz (U2) y a un breve paseo del Gendarmenmarkt. Entre semana, la franja más tranquila va de 3pm a 5pm. Los fines de semana conviene evitar el horario de 7pm a 10pm, que es el de mayor afluencia, y reservar con antelación si se desea cenar.
@@ -38,7 +38,7 @@ Caminando, el Gendarmenmarkt queda a unos cinco minutos. Justo al norte están e
 
 Antes de sentarse a la mesa, merece la pena conocer la historia de la plaza. Desde mediados del siglo XIX hasta la década de 1930, la Hausvogteiplatz fue el corazón de la industria textil berlinesa, la llamada *Konfektion*. Los edificios que la rodean estaban ocupados por casas de moda y talleres, muchos de ellos en manos de propietarios judíos. La persecución nazi acabó con todo aquel sector.
 
-Al llegar, fíjese en la salida del metro. Allí se levanta un monumento conmemorativo: una escalinata de espejo en la que están grabados los nombres de las casas de moda que funcionaron en este lugar. Como de noche pasa fácilmente desapercibida, es mejor buscarla a la llegada que después de cenar. Leerla lleva apenas un minuto, y confiere a la plaza un peso que pocas calles de restaurantes tienen.
+Al llegar, fíjese en la salida del metro. Allí se levanta un monumento conmemorativo: una escalinata de espejo en la que están grabados los nombres de las casas de moda que funcionaron en este lugar. Como de noche pasa fácilmente desapercibida, merece la pena dedicar un momento a buscarla antes de entrar a cenar. Leerla lleva apenas un minuto, y confiere a la plaza un peso que pocas calles de restaurantes tienen.
 
 ## La calma de las 3pm y el lleno del fin de semana
 

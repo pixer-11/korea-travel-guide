@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-world-aquatics-swimming-championships-25m-beijing
-srcHash: '5d17e14a1e92'
+srcHash: 'f773646e8439'
 title: 'Campeonato Mundial de Natación en piscina corta (25 m) de Pekín: fechas, entradas y sede'
 description: Las fechas del Campeonato Mundial de Natación de World Aquatics en piscina corta (25 m) de Pekín son del 1 al 6 de diciembre de 2026. La sede es el Centro Acuático Nacional de Pekín, el célebre Cubo de Agua del Parque Olímpico.
 quickAnswer: Las fechas del Campeonato Mundial de Natación de World Aquatics en piscina corta (25 m) de Pekín son del 1 al 6 de diciembre de 2026. Las pruebas se disputan en el Centro Acuático Nacional de Pekín, el Cubo de Agua del Parque Olímpico. En worldaquatics.com, World Aquatics publica el calendario de pruebas y los enlaces para la compra de entradas. Desde la estación Olympic Green, en la línea 8 del metro, se llega a pie en pocos minutos.
@@ -32,7 +32,7 @@ La organización corre a cargo de World Aquatics, el organismo que rige este dep
 
 ## El interior del Cubo de Agua
 
-La sede es el Centro Acuático Nacional de Pekín (Beijing National Aquatics Centre), construido para los Juegos Olímpicos de 2008, en los que Michael Phelps se colgó sus ocho medallas de oro. Sobre una estructura de acero, sus muros exteriores se componen de cojines azules de plástico ETFE cuyo dibujo recuerda a las pompas de jabón. Al caer la noche, la fachada se ilumina y su resplandor baña toda la explanada.
+La sede es el Centro Acuático Nacional de Pekín (Beijing National Aquatics Centre), construido para los Juegos Olímpicos de 2008. Sobre una estructura de acero, sus muros exteriores se componen de cojines azules de plástico ETFE cuyo dibujo recuerda a las pompas de jabón. Al caer la noche, la fachada se ilumina y su resplandor baña toda la explanada.
 
 Dentro, las gradas se elevan con gran pendiente a ambos lados del vaso, de manera que incluso desde las filas más altas se ven las calles justo debajo. Frente al edificio, al otro lado del Parque Olímpico, se alza el Nido de Pájaro, es decir, el Estadio Nacional de Pekín. Entre la sesión de mañana y la de tarde, la visita resulta casi obligada.
 

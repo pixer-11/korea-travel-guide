@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: george-town-george-town-literary-festival
-srcHash: '5f711024d6a4'
+srcHash: 'b7545662e9a1'
 title: 'Festival Literario de George Town: fechas, entradas y sede (George Town)'
 description: La 16.ª edición del Festival Literario de George Town (George Town Literary Festival) estaba prevista del 27 al 29 de noviembre de 2026 en George Town, Penang, con el lema «Cosmópolis».
 quickAnswer: Las fechas anunciadas para la 16.ª edición del Festival Literario de George Town (George Town Literary Festival) eran del 27 al 29 de noviembre de 2026. Las actividades se repartían entre varias sedes de George Town, en Penang, y el lema elegido fue «Cosmópolis». Según lo anunciado, la mayoría de las sesiones eran gratuitas y abiertas al público, de modo que para casi ningún acto hacía falta comprar entrada. El casco histórico es lo bastante pequeño como para recorrerlo a pie de una charla a otra.
@@ -52,7 +52,7 @@ Las pausas para comer son breves y se hacen cerca. La cultura callejera de los v
 - **Nasi kandar** en los locales tamiles musulmanes de los alrededores de Lebuh Chulia y Little India.
 - **Cendol** para combatir el calor de la tarde.
 
-Los puestos pequeños suelen aceptar solo efectivo; las cafeterías y librerías de mayor tamaño admiten tarjeta y monederos electrónicos. No es costumbre dejar propina.
+Los puestos pequeños suelen aceptar solo efectivo; las cafeterías y librerías de mayor tamaño admiten tarjeta y monederos electrónicos.
 
 A finales de noviembre se apuran los meses más lluviosos de Penang. Por la tarde son frecuentes los aguaceros intensos, y los soportales cubiertos permiten ir de una sede a otra sin mojarse. Cerca de las sedes del festival se encuentran varios monumentos históricos, entre ellos Khoo Kongsi, la Mansión Cheong Fatt Tze y la Mezquita Kapitan Keling. En los lugares de culto es obligatorio llevar hombros y rodillas cubiertos.
 

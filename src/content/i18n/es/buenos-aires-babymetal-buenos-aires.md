@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-babymetal-buenos-aires
-srcHash: '808cdcf9625f'
+srcHash: '276a332e9bfb'
 title: 'BABYMETAL en Buenos Aires: fecha, entradas y recinto (Buenos Aires)'
 description: El concierto de BABYMETAL en Buenos Aires estaba anunciado para el martes 1 de diciembre de 2026 en el Movistar Arena, en Villa Crespo.
 quickAnswer: El concierto de BABYMETAL en Buenos Aires estaba anunciado para el martes 1 de diciembre de 2026 en el Movistar Arena, en Villa Crespo. Se presentó como un concierto bajo techo de este grupo japonés de idols del metal. El estadio se encuentra en la calle Humboldt, a unos 10 minutos a pie de la estación Dorrego de la línea B del subte.
@@ -20,7 +20,7 @@ faq:
 
 ## Un espectáculo del dios zorro en la calle Humboldt
 
-La actuación de BABYMETAL en el Movistar Arena estaba anunciada para el martes 1 de diciembre de 2026. El grupo combina las voces y coreografías propias de las idols del J-pop con un heavy metal a todo volumen, una mezcla que desde principios de la década de 2010 ha llenado salas en Europa, Norteamérica y Japón.
+La actuación de BABYMETAL en el Movistar Arena está anunciada para el martes 1 de diciembre de 2026. El grupo combina las voces y coreografías propias de las idols del J-pop con un heavy metal a todo volumen, una mezcla que desde principios de la década de 2010 ha llenado salas en Europa, Norteamérica y Japón.
 
 En sus conciertos, el público suele levantar la mano haciendo el gesto del zorro, o «kitsune», con el índice y el meñique en alto. Temas como «Gimme Chocolate!!», «Megitsune» y «Karate» forjaron su base de seguidores, y son precisamente los que más se corean.
 

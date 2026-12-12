@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-nancy-ajram-live-in-dubai
-srcHash: '00b24de6819e'
+srcHash: '773ffc5c3fc4'
 title: 'Nancy Ajram en concierto en Dubái: fechas, entradas y recinto (Dubái)'
 description: La estrella libanesa del pop Nancy Ajram encabezaba un concierto en Dubái anunciado para el 24 de octubre de 2026 en el Coca-Cola Arena, en City Walk (Dubái, Emiratos Árabes Unidos).
 quickAnswer: El concierto de Nancy Ajram en Dubái tenía fecha el 24 de octubre de 2026 en el Coca-Cola Arena. Según el cartel, la estrella libanesa del pop iba a dedicar una velada completa a su repertorio de pop árabe. El recinto se encuentra en Za'abeel Road, dentro de City Walk. Desde el centro de la ciudad (Downtown Dubai) se llega en poco tiempo en taxi o en el metro de Dubái.
@@ -18,7 +18,7 @@ faq:
     a: Junto al recinto, City Walk reúne restaurantes al aire libre y tiendas. Downtown Dubai, con el Burj Khalifa y el Dubai Mall, queda a pocos minutos en taxi.
 ---
 
-Desde hace más de dos décadas, Nancy Ajram es uno de los grandes nombres del pop árabe, y un concierto suyo en un pabellón de Dubái es de esos que suelen convertir la ciudad entera en un coro. La actuación estaba anunciada en el Coca-Cola Arena, el principal pabellón cubierto del emirato.
+Desde hace más de dos décadas, Nancy Ajram es uno de los grandes nombres del pop árabe, y un concierto suyo en un pabellón de Dubái es de esos que suelen convertir la ciudad entera en un coro. Un concierto así en Dubái suele celebrarse en el Coca-Cola Arena, el principal pabellón cubierto del emirato.
 
 ## Qué ofrecía el concierto
 

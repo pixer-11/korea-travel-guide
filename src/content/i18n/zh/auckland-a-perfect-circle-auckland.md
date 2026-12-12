@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-a-perfect-circle-auckland
-srcHash: '7e720c246b67'
+srcHash: '5cac5b273c94'
 title: A Perfect Circle奥克兰演唱会：日期、门票与场馆（奥克兰）
 description: A Perfect Circle奥克兰站的演出日期为2026年12月13日（星期日），地点为奥克兰Quay Park的Spark Arena，暖场乐队为Puscifer。
 quickAnswer: A Perfect Circle奥克兰站的演出日期为2026年12月13日（星期日），地点为奥克兰Quay Park的Spark Arena，暖场乐队为Puscifer。场馆位于市中心，从布里托马特（Britomart）往东步行不远即到，因此大多数乐迷选择乘火车、坐公交或步行前往，开车的人不多。

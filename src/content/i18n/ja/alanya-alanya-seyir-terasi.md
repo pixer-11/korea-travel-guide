@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: alanya-alanya-seyir-terasi
-srcHash: 'c47962673a95'
+srcHash: '62fa849fa46a'
 title: アラニヤ展望テラス（ALANYA SEYİR TERASI）旅行ガイド（4.6★）
 description: アラニヤ展望テラス（ALANYA SEYİR TERASI）は、アラニヤの街の背後にそびえる丘の上、ビュユックハスバフチェ地区のベクタシュ通りにある展望テラスです。評価は4.6★（321件のレビュー）。訪れた人の声や営業時間、訪問のコツをまとめました。
 quickAnswer: アラニヤ展望テラス（ALANYA SEYİR TERASI）は、街の背後の丘の高台、ビュユックハスバフチェ（Büyükhasbahçe）地区のベクタシュ通り（Bektaş Caddesi）にある展望テラスです。眼下には家々の屋根が連なり、城のある半島と湾まで一望できます。上まではタクシーで向かい、滞在時間は30～45分ほど見ておきましょう。光がやわらかくなる夕方の訪問がおすすめです。営業時間は公表されていないため、出発前にGoogleマップで確認してください。

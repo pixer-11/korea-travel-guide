@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: gisborne-rhythm-and-vines
-srcHash: 'ed98c92a2f0d'
+srcHash: '20cbba885efe'
 title: '리듬 앤 바인스(Rhythm and Vines): 일정, 티켓, 장소 안내 (기즈번)'
 description: 2026년 리듬 앤 바인스의 일정은 12월 28~31일, 장소는 뉴질랜드 기즈번의 와이오히카 에스테이트입니다. 마지막 날은 새해 전야입니다.
 quickAnswer: 2026년 리듬 앤 바인스(Rhythm and Vines)의 일정은 12월 28~31일이며, 마지막 날은 새해 전야입니다. 장소는 뉴질랜드 기즈번(Gisborne)의 와이오히카 에스테이트(Waiohika Estate)입니다. 티켓과 캠핑 옵션, 라인업은 주최 측이 페스티벌 공식 사이트에 공개합니다. 관람객 대부분은 기즈번 공항까지 비행기로 오거나 국도 2호선(State Highway 2)을 따라 차로 들어오며, 무대 가까이에서 캠핑하는 사람도 많습니다.

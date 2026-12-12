@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza
-srcHash: 'ecee4e876010'
+srcHash: 'eb5979e9d54f'
 title: 'Shakira en las pirámides de Guiza con el Las Mujeres Ya No Lloran World Tour: fechas, entradas y recinto (Guiza)'
 description: El Las Mujeres Ya No Lloran World Tour de Shakira tenía prevista una única noche, el 28 de noviembre de 2026, en las pirámides de Guiza, a unos 20km del centro de El Cairo.
 quickAnswer: La fecha anunciada del Las Mujeres Ya No Lloran World Tour de Shakira en las pirámides de Guiza era el 28 de noviembre de 2026. Se trataba de un concierto de una sola noche en las pirámides de Guiza (Egipto), en el extremo occidental de la ciudad y a unos 20km del centro de El Cairo. Las entradas se vendieron a través de los canales oficiales de la gira de Shakira. La mayoría de quienes visitan la meseta se alojan en Guiza o en el centro de El Cairo y llegan hasta allí en Uber, Careem o taxi.
@@ -20,7 +20,7 @@ faq:
 
 ## Un escenario a los pies de 4.500 años de piedra caliza
 
-Aquí el decorado es más antiguo que cualquier canción. El Las Mujeres Ya No Lloran World Tour de Shakira tenía programada una parada en las pirámides de Guiza el 28 de noviembre de 2026. Era una fecha única dentro de la gira, con el horizonte más reconocible del mundo antiguo como telón de fondo.
+Aquí el decorado es más antiguo que cualquier canción. El Las Mujeres Ya No Lloran World Tour de Shakira tenía programada una parada en las pirámides de Guiza. Era una parada única dentro de la gira, con el horizonte más reconocible del mundo antiguo como telón de fondo.
 
 En la meseta se alzan la Gran Pirámide de Keops, las pirámides de Kefrén y Micerino y la Gran Esfinge. Todas se levantaron con enormes bloques de piedra caliza de la zona y descansan sobre una plataforma desértica que domina la extensa mancha verde de la ciudad de Guiza. De noche, los focos iluminan la piedra y las pirámides se recortan sobre el cielo negro como triángulos pálidos de tono cálido.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-della-ding-a-night-tour-beijing
-srcHash: '86e57a66d6a3'
+srcHash: 'c2e85f3920e1'
 title: 'Della Ding ''A Night Tour'' en Pekín: fechas, entradas y recinto (Pekín)'
 description: La parada pekinesa de 'A Night Tour', de Della Ding, está programada para el sábado 19 de diciembre de 2026 a las 19:00 en el Estadio Cubierto de la Capital (首都体育馆), en el distrito de Haidian.
 quickAnswer: La parada pekinesa de 'A Night Tour', de Della Ding, está programada para el sábado 19 de diciembre de 2026 a las 19:00 en el Estadio Cubierto de la Capital (首都体育馆), en el distrito de Haidian. Desde la estación Biblioteca Nacional, en las líneas 4 y 9 del metro, se llega al pabellón en un breve paseo. En la China continental, las entradas para los grandes conciertos son nominativas, de modo que el público suele llevar el mismo documento de identidad o pasaporte con el que hizo la compra.
@@ -20,7 +20,7 @@ faq:
 
 ## Baladas en la noche del sábado
 
-Este es un concierto pensado para quienes se saben las letras de memoria. Della Ding (丁当) lleva su gira 'A Night Tour' a Pekín el sábado 19 de diciembre de 2026, con inicio a las 19:00. El título chino, 夜游2.0, incluye un «2.0» que lo presenta como el segundo capítulo de la serie Night Tour.
+Este es un concierto pensado para quienes se saben las letras de memoria. Della Ding (丁当) lleva su gira 'A Night Tour' a Pekín el sábado 19 de diciembre de 2026. El título chino, 夜游2.0, incluye un «2.0» que lo presenta como el segundo capítulo de la serie Night Tour.
 
 La cantante taiwanesa ha construido su fama a base de grandes baladas mandopop cargadas de desgarro. Temas como 我爱他, 猜不透 y 手掌心 son los que el público de la China continental suele corear a pleno pulmón. Todo el espectáculo gira en torno a su voz: notas sostenidas, crescendos pausados y un pabellón que enmudece antes de cada estribillo.
 

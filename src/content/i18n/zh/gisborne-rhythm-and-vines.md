@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gisborne-rhythm-and-vines
-srcHash: 'ed98c92a2f0d'
+srcHash: '20cbba885efe'
 title: Rhythm and Vines音乐节：日期、门票与场地（吉斯伯恩）
 description: Rhythm and Vines音乐节在新西兰吉斯伯恩的怀奥希卡酒庄（Waiohika Estate）举办，日程为2026年12月28日至31日，以跨年夜收尾。
 quickAnswer: Rhythm and Vines音乐节在新西兰吉斯伯恩的怀奥希卡酒庄（Waiohika Estate）举办，日程为2026年12月28日至31日，最后一天正是跨年夜。门票、露营方案和演出阵容均由主办方在音乐节官网公布。多数乐迷乘飞机抵达吉斯伯恩机场，或沿2号国道（State Highway 2）自驾前往，不少人就在舞台附近露营。

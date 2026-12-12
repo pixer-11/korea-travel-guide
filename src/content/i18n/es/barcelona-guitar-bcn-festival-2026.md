@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-guitar-bcn-festival-2026
-srcHash: 'e722963ea596'
+srcHash: 'b6e40cf2d6d7'
 title: 'Guitar BCN Festival 2026: fechas, entradas y recinto (Barcelona)'
 description: El Guitar BCN Festival 2026 se anunció en Barcelona para noviembre de 2026. Jorge Drexler encabezaba el cartel en L'Auditori de Barcelona, junto a la plaza de las Glòries.
 quickAnswer: El Guitar BCN Festival 2026 se anunció en Barcelona para noviembre de 2026. Su fecha estelar era el concierto de Jorge Drexler en L'Auditori de Barcelona, en la calle Lepant (Carrer de Lepant), muy cerca de la plaza de las Glòries (Plaça de les Glòries). Cada espectáculo tenía su propia fecha y su propia entrada. Las estaciones de metro más próximas a la sala son Marina (L1) y Monumental (L2).

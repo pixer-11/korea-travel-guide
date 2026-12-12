@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-art-book-fair
-srcHash: '9e34521ed2a7'
+srcHash: '400c9b1d9e60'
 title: 'Feria del Libro de Arte de El Cairo: fechas, entradas y sede (El Cairo)'
 description: Las fechas de la Feria del Libro de Arte de El Cairo (CABF) en 2026 son del 16 al 19 de diciembre. La sede es Citadel Plaza, un espacio cultural al aire libre con vistas a la Ciudadela, en el centro histórico de la ciudad.
 quickAnswer: Las fechas de la Feria del Libro de Arte de El Cairo (CABF) en 2026 son del 16 al 19 de diciembre. La sede es Citadel Plaza, un espacio cultural al aire libre en el centro histórico de El Cairo que se asoma a la Ciudadela. En esta quinta edición, la feria deja Heliópolis, donde tuvieron lugar tres de las anteriores, y se traslada al perfil de la ciudad antigua. La mayoría de los visitantes pasa entre dos y tres horas recorriendo los puestos y aprovecha para visitar también la Ciudadela o el parque Al-Azhar.
@@ -20,7 +20,7 @@ faq:
 
 ## Papel al pie de las murallas
 
-Pocas ferias del libro tienen una fortaleza como telón de fondo. Durante cuatro días, del 16 al 19 de diciembre de 2026, la Feria del Libro de Arte de El Cairo ocupa Citadel Plaza. Desde este espacio cultural al aire libre se contempla de frente la Ciudadela de El Cairo, el bastión sobre la colina que Saladino empezó a fortificar en la década de 1170.
+Durante cuatro días, del 16 al 19 de diciembre de 2026, la Feria del Libro de Arte de El Cairo ocupa Citadel Plaza. Desde este espacio cultural al aire libre se contempla de frente la Ciudadela de El Cairo, el bastión sobre la colina que Saladino empezó a fortificar en la década de 1170.
 
 Desde la explanada, el horizonte lo domina la Mezquita de Muhammad Ali, terminada en la década de 1840, con sus cúpulas de estilo otomano y sus dos alminares finos como agujas. A ras de suelo, en cambio, hay mesas de caballete, montones de material impreso y gente inclinada sobre ellos pasando páginas. Buena parte de la vida cultural cairota transcurre bajo techo. Esta cita, no.
 

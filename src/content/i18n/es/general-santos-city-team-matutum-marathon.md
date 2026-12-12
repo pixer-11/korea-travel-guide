@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: general-santos-city-team-matutum-marathon
-srcHash: '0d73dc8d5424'
+srcHash: '431fd33a2584'
 title: 'Maratón Team Matutum: fechas, inscripciones y sede (General Santos)'
 description: El Maratón Team Matutum corresponde al 30 de enero de 2027 en General Santos (General Santos City), en Cotabato del Sur, con pruebas de 5K, 10K, 21K y 42K.
 quickAnswer: 'La fecha del Maratón Team Matutum es el 30 de enero de 2027, en General Santos (General Santos City), en la provincia de Cotabato del Sur. Hay cuatro distancias: 5K, 10K, 21K y 42K. De las inscripciones, la entrega de los kits y la zona de salida y meta se encarga Team Matutum, la entidad organizadora. Quienes no viven en la ciudad suelen llegar en avión al Aeropuerto Internacional de General Santos y alojarse allí una o dos noches en torno a la fecha de la carrera.'
@@ -39,7 +39,7 @@ En las carreras de ruta filipinas, lo habitual es entregar los kits (dorsal, chi
 
 En Filipinas, las carreras de ruta suelen salir antes del amanecer para evitar el calor del mediodía. Primero parten los participantes del maratón completo y, en último lugar, los del 5K. Incluso en enero, GenSan es caluroso y húmedo, así que los corredores cuentan con los avituallamientos como parte de su estrategia y no como un mero recurso de emergencia.
 
-Así suele transcurrir la mañana:
+Algunos aspectos prácticos para la mañana de la carrera:
 
 - **Cómo llegar a la salida:** los triciclos y los multicabs cubren los trayectos entre los hoteles y la zona de salida. Los conductores cobran en efectivo y prefieren billetes pequeños.
 - **Pagos en la ciudad:** GCash se acepta en muchas tiendas y casas de comidas, pero para el transporte el efectivo sigue siendo la opción más segura.

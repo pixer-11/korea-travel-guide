@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-billy-goat-tavern-the-original
-srcHash: '392657ad4bdc'
+srcHash: '5a49a64a6293'
 title: 'Billy Goat Tavern (el original): dónde comer en Chicago'
 description: 'Ve al Billy Goat Tavern original, bajo Michigan Avenue, un día entre semana por la mañana, entre las 7am y las 10am, cuando la parrilla apenas se está encendiendo y la famosa sala subterránea está casi vacía. 4.5★ (6,327 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Ve al Billy Goat Tavern original, bajo Michigan Avenue, un día entre semana por la mañana, entre las 7am y las 10am, cuando la parrilla apenas se está encendiendo y la famosa sala subterránea está casi vacía. Pide una "cheezborger" (o dos), una bolsa de papas fritas de bolsa y una Coca-Cola: se acepta efectivo y tarjeta, es un lugar cómodo para pagar en efectivo pero no exclusivo de efectivo, y toda la visita cuesta menos que un almuerzo sentado en cualquier otro lugar del Loop. Calcula entre 30 y 45 minutos; es una experiencia de mostrador para comer de pie, no una comida relajada sentado.'
@@ -52,4 +52,4 @@ Este es ahora una parada conocida en el circuito turístico, no un hallazgo esco
 
 No esperes servicio de mesa: pides en el mostrador, tomas un número o esperas a que digan tu nombre, y luego recoges tú mismo tu bandeja. El error clásico de novato es tratarlo como una hamburguesería con servicio de mesa y pedir sustituciones o una explicación del menú; recibirás un "no" cordial pero firme y retrasarás la fila detrás de ti.
 
-Calcula entre 30 y 45 minutos en total, toma tu foto de la pared de recortes de prensa y recuerdos de la era Bill Murray, y luego deja libre tu mesa para la siguiente tanda de oficinistas hambrientos y turistas que bajan por las escaleras.
+Haz una visita breve, toma tu foto de la pared de recortes de prensa y recuerdos de la era Bill Murray, y luego deja libre tu mesa para la siguiente tanda de oficinistas hambrientos y turistas que bajan por las escaleras.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chuncheon-1-5-dakgalbi
-srcHash: '1872da56b2e4'
+srcHash: '8bf362d19f8b'
 title: '1.5 Dakgalbi: dónde comer en Chuncheon'
 description: 1.5 Dakgalbi es un conocido restaurante de dakgalbi ubicado en 77 Human-ro, en Chuncheon, la ciudad considerada la cuna de este salteado picante de pollo.
 quickAnswer: 1.5 Dakgalbi es un conocido restaurante de dakgalbi ubicado en 77 Human-ro, en Chuncheon, la ciudad considerada la cuna de este salteado picante de pollo. El ambiente es más tranquilo entre las 11:00 y las 17:00 entre semana y entre las 11:00 y las 12:00 los fines de semana, aunque conviene evitar la franja de 17:00 a 22:00 los fines de semana, cuando las mesas se llenan rápido. Los precios son de rango medio, se puede pagar en efectivo o con tarjeta, y lo ideal es ir acompañado de al menos otra persona, ya que el dakgalbi está pensado para compartir.
@@ -42,7 +42,7 @@ Desde la estación de Chuncheon o la terminal de autobuses, el taxi resulta econ
 
 ## Cuándo ir
 
-Este restaurante suele estar más tranquilo fuera del horario pico de la cena. La excepción es la hora punta de la cena de fin de semana: conviene evitar llegar entre las 17:00 y las 22:00 los sábados y domingos, cuando las mesas tardan en liberarse y los grupos deben esperar a que quede una sartén libre. Si se puede comer tarde al mediodía o cenar temprano entre semana, se consigue mesa más rápido y se disfruta con más calma de la cocina en la mesa, sin sentir la presión de una fila formándose detrás.
+Este restaurante suele estar más tranquilo fuera del horario pico de la cena. La excepción es la hora punta de la cena de fin de semana: conviene evitar llegar en las horas punta de la cena los sábados y domingos, cuando las mesas tardan en liberarse y los grupos deben esperar a que quede una sartén libre. Si se puede comer tarde al mediodía o cenar temprano entre semana, se consigue mesa más rápido y se disfruta con más calma de la cocina en la mesa, sin sentir la presión de una fila formándose detrás.
 
 ## Cómo visitarlo como un local
 

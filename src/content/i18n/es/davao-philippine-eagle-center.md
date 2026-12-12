@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-philippine-eagle-center
-srcHash: '92c3f8aa3d8d'
+srcHash: '78e125601ea4'
 title: 'Centro del Águila Filipina: Guía de viaje de Davao'
 description: El Centro del Águila Filipina se encuentra en Malagos, a unos 45–60 minutos del centro de Davao, y abre todos los días de 8:00 a. m. a 4:30 p. m.
 quickAnswer: 'El Centro del Águila Filipina se encuentra en Malagos, a unos 45–60 minutos del centro de Davao, y abre todos los días de 8:00 a. m. a 4:30 p. m. Calcula entre 1.5 y 2 horas para recorrer el sendero boscoso que pasa junto a los recintos con cúpulas de malla, y ve una mañana entre semana si puedes: es un lugar conocido, pero está lo suficientemente alejado de la ciudad como para que rara vez se sienta abarrotado. Combínalo con el cercano Malagos Garden Resort o la finca de chocolate para armar una excursión de medio día.'
@@ -34,7 +34,7 @@ El camino asciende de forma constante al salir de la ciudad, y para cuando llega
 
 ## Qué ver
 
-El centro está organizado como un sendero peatonal sombreado y boscoso, no como un circuito de zoológico pavimentado: espera terreno irregular, raíces y luz moteada en lugar de caminos de concreto despejados. A lo largo del recorrido, recintos con cúpulas de malla albergan no solo águilas filipinas, sino también otras rapaces nativas, incluido el milano brahmánico (Brahminy kite) y varias especies de búhos, junto con paneles informativos que explican la historia de rescate de cada ave.
+El centro está organizado como un sendero peatonal sombreado y boscoso, no como un circuito de zoológico pavimentado: espera terreno irregular, raíces y luz moteada en lugar de caminos de concreto despejados. A lo largo del recorrido, recintos con cúpulas de malla albergan águilas filipinas y otras rapaces nativas, incluido el milano brahmánico (Brahminy kite) y varias especies de búhos, junto con paneles informativos que explican la historia de rescate de cada ave.
 
 Las águilas son, por supuesto, el gran atractivo: presta atención a la enorme envergadura cuando una extiende las alas, a sus penetrantes ojos de color azul pálido y a la cresta de plumas que se abre en abanico cuando el ave está alerta.
 

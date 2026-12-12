@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-basilica-of-santa-croce-in-florence
-srcHash: '5c6d28337fed'
+srcHash: '88b73213b4d3'
 title: 'Basílica de la Santa Croce en Florencia: guía de viaje'
 description: La Santa Croce es la gran basílica franciscana de Florencia, situada en la Piazza di Santa Croce y célebre por los frescos de Giotto y las tumbas de Miguel Ángel, Galileo y Maquiavelo.
 quickAnswer: La Santa Croce es la gran basílica franciscana de Florencia, situada en la Piazza di Santa Croce y célebre por los frescos de Giotto y las tumbas de Miguel Ángel, Galileo y Maquiavelo. Es un lugar muy concurrido, así que conviene visitarla entre las 9:30 y las 11:00, justo después de la apertura (los domingos abre más tarde, a las 12:30), para poder ver la Capilla Pazzi y el Crucifijo de Donatello sin una muralla de gente delante. Calcula entre 60 y 90 minutos, más si te detienes en la escuela de cuero y en los claustros.
@@ -24,7 +24,7 @@ Al cruzar las puertas baja la temperatura, el bullicio de la plaza queda atrás 
 
 ## Por qué visitarla
 
-Esto no es solo una iglesia: es, en la práctica, el panteón de Italia. Aquí está enterrado Miguel Ángel, en una tumba diseñada por Vasari. También lo está Galileo, cuyo monumento se encuentra enfrente, colocado un siglo después de su muerte, una vez que se habían enfriado las objeciones de la Iglesia. Maquiavelo, Rossini y el poeta Ugo Foscolo también descansan aquí, junto con un cenotafio dedicado a Dante, quien nunca llegó a regresar del exilio para ser enterrado en su ciudad natal.
+Esto no es solo una iglesia: es, en la práctica, el panteón de Italia. Aquí está enterrado Miguel Ángel. También lo está Galileo, cuyo monumento se encuentra enfrente, colocado un siglo después de su muerte, una vez que se habían enfriado las objeciones de la Iglesia. Maquiavelo, Rossini y el poeta Ugo Foscolo también descansan aquí, junto con un cenotafio dedicado a Dante, quien nunca llegó a regresar del exilio para ser enterrado en su ciudad natal.
 
 Más allá de las tumbas, el gran atractivo para los amantes del arte son los ciclos de frescos de Giotto en las capillas Bardi y Peruzzi, cerca del altar: desgastados en algunas zonas, pero fundamentales para la pintura occidental, realizados décadas antes de sus obras más conocidas en Padua y Asís.
 

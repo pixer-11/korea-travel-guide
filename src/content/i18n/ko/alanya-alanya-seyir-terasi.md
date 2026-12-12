@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: alanya-alanya-seyir-terasi
-srcHash: 'c47962673a95'
+srcHash: '62fa849fa46a'
 title: 알라니아 전망 테라스(ALANYA SEYİR TERASI) 여행 가이드 (4.6★)
 description: 알라니아 전망 테라스(ALANYA SEYİR TERASI)는 알라니아 시내 뒤편의 높은 언덕에 있습니다. 뷔윅하스바흐체(Büyükhasbahçe) 지구의 벡타시 거리(Bektaş Caddesi)에 자리한 전망대로, 평점은 4.6★(리뷰 321개)입니다. 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 알라니아 전망 테라스(ALANYA SEYİR TERASI)는 뷔윅하스바흐체(Büyükhasbahçe) 지구의 벡타시 거리(Bektaş Caddesi)에 있는 전망대입니다. 시내 뒤편 높은 언덕에 자리해 있어 시내 지붕들과 성채가 있는 반도, 그리고 만이 한눈에 내려다보입니다. 택시를 타고 올라가는 편이 좋으며, 머무는 시간은 30~45분 정도 잡으면 됩니다. 빛이 가장 부드러운 늦은 오후에 찾아가기를 권합니다. 운영 시간은 따로 공개되어 있지 않으니 출발 전에 구글 지도에서 꼭 확인하시기 바랍니다.

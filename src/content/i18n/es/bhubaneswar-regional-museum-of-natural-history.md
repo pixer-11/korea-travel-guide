@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-regional-museum-of-natural-history
-srcHash: '74ac11b0335b'
+srcHash: 'e106cec20578'
 title: 'Museo Regional de Historia Natural: Guía de viaje de Bhubaneswar'
 description: El Museo Regional de Historia Natural se encuentra en Sachivalaya Marg, en Acharya Vihar, justo al lado del Planetario Pathani Samanta, y abre de 10am a 6pm todos los días excepto los lunes.
 quickAnswer: El Museo Regional de Historia Natural se encuentra en Sachivalaya Marg, en Acharya Vihar, justo al lado del Planetario Pathani Samanta, y abre de 10am a 6pm todos los días excepto los lunes. Calcula entre 90 minutos y dos horas para recorrer las galerías, el vivario y el jardín botánico para personas con discapacidad visual, y trata de llegar temprano o un día entre semana por la tarde, ya que los fines de semana se llena entre las 11am y las 6pm. La entrada es económica, pero conviene confirmar el precio actual en la taquilla, ya que suele cambiar.
@@ -44,7 +44,7 @@ Si quieres tener las galerías para ti solo, apunta a una mañana entre semana, 
 
 ## Cómo visitarlo como un local
 
-Este no es un tesoro escondido: es una institución conocida y bien valorada, que muchas familias de Bhubaneswar ya consideran un paseo habitual en las vacaciones escolares, así que no esperes tenerlo para ti solo, sobre todo los fines de semana. El truco práctico local es la sincronización: ve un día entre semana, idealmente justo a la hora de apertura, y así evitarás tanto el calor de afuera como las multitudes de adentro.
+Es una institución conocida y bien valorada, que muchas familias de Bhubaneswar ya consideran un paseo habitual en las vacaciones escolares, así que no esperes tenerlo para ti solo, sobre todo los fines de semana. El truco práctico local es la sincronización: ve un día entre semana, idealmente justo a la hora de apertura, y así evitarás tanto el calor de afuera como las multitudes de adentro.
 
 Las entradas se venden en una taquilla en el lugar y son económicas, pero los precios sí se revisan, así que trata cualquier cifra que hayas leído en línea como aproximada y lleva algo de efectivo. Por lo general, se permite fotografiar en las galerías, pero revisa la señalización cerca del vivario y de cualquier exhibición temporal, ya que las áreas con animales vivos a veces restringen el uso de flash.
 

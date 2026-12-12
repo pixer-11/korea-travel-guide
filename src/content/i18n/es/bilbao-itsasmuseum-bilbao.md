@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bilbao-itsasmuseum-bilbao
-srcHash: 'e91a245a8ae7'
+srcHash: 'eb4ae2bf2164'
 title: 'Itsasmuseum: Guía de viaje de Bilbao'
 description: El Itsasmuseum de Bilbao se ubica junto a la Ría de Bilbao, en el antiguo astillero de Euskalduna, a poca distancia a pie del Guggenheim, y recorre la construcción naval y la transformación del puerto en la ciudad ribereña actual.
 quickAnswer: El Itsasmuseum de Bilbao se ubica junto a la Ría de Bilbao, en el antiguo astillero de Euskalduna, a poca distancia a pie del Guggenheim, y recorre la construcción naval y la transformación del puerto en la ciudad ribereña actual. Abre de martes a domingo, de 11:00 a 19:00 (cerrado los lunes), y conviene reservar entre 60 y 90 minutos para la visita. Los fines de semana el museo se mantiene concurrido durante todo el horario de 11:00 a 19:00, así que una visita entre semana, idealmente poco después de la apertura, es la mejor opción para disfrutarlo con más calma.
@@ -52,7 +52,7 @@ Las mañanas entre semana, poco después de la apertura a las 11:00, son la opci
 
 ## Cómo visitarlo como un local
 
-Compra la entrada directamente en taquilla en lugar de preocuparte por reservarla con antelación: no es un lugar que suela agotar entradas. En taquilla se acepta tanto efectivo como tarjeta. No pases de largo por el dique seco exterior para entrar directamente al edificio; es fácil tratarlo como un mero paso previo y perderse lo que en realidad es una de las partes más memorables de la visita: baja hasta el fondo y mira hacia arriba, hacia las paredes.
+Compra la entrada directamente en taquilla en lugar de preocuparte por reservarla con antelación: no es un lugar que suela agotar entradas. No pases de largo por el dique seco exterior para entrar directamente al edificio; es fácil tratarlo como un mero paso previo y perderse lo que en realidad es una de las partes más memorables de la visita: baja hasta el fondo y mira hacia arriba, hacia las paredes.
 
 El error de etiqueta que cometen la mayoría de los visitantes primerizos es tratarlo como un desvío de cinco minutos antes o después del Guggenheim; dedícale una hora completa y lee los textos de las paredes sobre la historia industrial de la ría, porque ese contexto cambia la forma en que verás el resto del paseo fluvial ya renovado de Bilbao.
 

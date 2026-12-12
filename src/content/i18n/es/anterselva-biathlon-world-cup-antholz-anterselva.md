@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: anterselva-biathlon-world-cup-antholz-anterselva
-srcHash: '7aa51a4bbbbf'
+srcHash: 'dcc21e2f2644'
 title: 'Copa del Mundo de Biatlón de Antholz-Anterselva: fechas, entradas y sede (Anterselva)'
 description: Las fechas de la Copa del Mundo de Biatlón de Antholz-Anterselva son del 14 al 17 de enero de 2027. La sede es el Anterselva Biathlon Arena, en lo alto del valle de Antholz, en el Tirol del Sur (Italia).
 quickAnswer: Las fechas de la Copa del Mundo de Biatlón de Antholz-Anterselva son del 14 al 17 de enero de 2027. Las pruebas se disputan en el Anterselva Biathlon Arena, situado en lo alto del valle de Antholz, en el Tirol del Sur (Italia). Este mismo estadio acogió las pruebas de biatlón de los Juegos Olímpicos de Invierno de 2026. En su web oficial, el organizador publica el calendario de carreras y los enlaces para comprar entradas.
@@ -22,7 +22,7 @@ faq:
 
 La carretera que sube a Antholz no lleva a ninguna otra parte. Se desvía del Val Pusteria (Pustertal) en Rasen y avanza hacia el norte entre granjas dispersas y capillas con cúpula de bulbo, hasta detenerse junto a un lago helado al pie del paso de Staller Sattel. Poco antes de que termine el asfalto aparece el Anterselva Biathlon Arena.
 
-Del 14 al 17 de enero de 2027, este estadio es una de las etapas del circuito de la Copa del Mundo de Biatlón, y figura entre las sedes más queridas de la temporada. Aquí se disputaron también las pruebas de biatlón de los Juegos Olímpicos de Invierno de 2026, de modo que los participantes de 2027 compiten sobre una nieve en la que el recuerdo olímpico sigue muy vivo.
+Del 14 al 17 de enero de 2027, este estadio es una de las etapas del circuito de la Copa del Mundo de Biatlón, y figura entre las sedes más queridas de la temporada, conocida por la fidelidad de su público y por un campo de tiro capaz de decidir una carrera en cuestión de segundos.
 
 ## Competir a 1.600 metros
 

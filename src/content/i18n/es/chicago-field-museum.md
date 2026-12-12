@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-field-museum
-srcHash: '21254c8ff113'
+srcHash: '8b013941a70b'
 title: 'Field Museum: Guía de viaje de Chicago (4,7★)'
 description: 'Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás a Sue la T. rex casi para ti solo. 4,7★ (32.564 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás casi para ti solo a Sue la T. rex, las tumbas egipcias y las salas de taxidermia, antes de que se llenen los grupos turísticos. Calcula entre tres y cuatro horas, más si viajas con niños que quieran recorrer con calma el DNA Discovery Center y la exhibición del Antiguo Egipto. Los fines de semana la afluencia se dispara entre las 11am y las 4pm, así que conviene llegar justo a las 9am o pasar después de las 4pm para moverte a tu propio ritmo.
@@ -42,7 +42,7 @@ Las familias se dirigen sobre todo al Crown Family PlayLab y al recorrido de "Un
 
 ## Cuándo ir
 
-Los patrones de afluencia aquí son bastante predecibles. Tanto entre semana como los fines de semana, el momento más tranquilo va desde la apertura hasta aproximadamente el mediodía, y lo mismo ocurre temprano los fines de semana. La aglomeración llega los fines de semana entre las 11am y las 4pm, cuando coinciden grupos escolares, familias y autobuses turísticos, y tanto el gran salón principal como la galería de Sue se saturan.
+Los patrones de afluencia aquí son bastante predecibles. Tanto entre semana como los fines de semana, el momento más tranquilo va desde la apertura hasta aproximadamente el mediodía, y lo mismo ocurre temprano los fines de semana. La aglomeración llega los fines de semana entre el mediodía y las 4pm, cuando coinciden grupos escolares, familias y autobuses turísticos, y tanto el gran salón principal como la galería de Sue se saturan.
 
 Si tu horario lo permite, una mañana de entre semana es, sin duda, el mejor momento para ver las exhibiciones principales sin tener que avanzar entre la multitud.
 

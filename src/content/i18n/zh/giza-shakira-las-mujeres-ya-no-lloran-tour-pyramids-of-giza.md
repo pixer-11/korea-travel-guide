@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza
-srcHash: '5a79b39bffdd'
+srcHash: '9b0ba1bad77e'
 title: 夏奇拉Las Mujeres Ya No Lloran巡回演唱会吉萨金字塔站：日期、门票与场地（吉萨）
 description: 夏奇拉Las Mujeres Ya No Lloran巡回演唱会吉萨金字塔站的演出日期为2027年4月2日，地点为埃及吉萨的吉萨金字塔高原，门票通过ticketegypt.venflare.com发售。
-quickAnswer: 夏奇拉Las Mujeres Ya No Lloran巡回演唱会吉萨金字塔站的演出日期为2027年4月2日，地点为埃及吉萨的吉萨金字塔高原，门票通过ticketegypt.venflare.com发售。演出原定于2026年11月28日举行，因地区安全形势而改期。主办方为Venture Lifestyle。
+quickAnswer: 夏奇拉Las Mujeres Ya No Lloran巡回演唱会吉萨金字塔站的演出日期为2027年4月2日，地点为埃及吉萨的吉萨金字塔高原，门票通过ticketegypt.venflare.com发售。演出原定于2026年晚些时候的另一个日期举行，后改到了春季。主办方为Venture Lifestyle。
 faq:
   - q: 夏奇拉的吉萨金字塔演唱会是哪天？
-    a: 演出日期为2027年4月2日，地点为吉萨金字塔高原。演出原本安排在2026年11月28日，后因地区安全形势改期。
+    a: 演出日期为2027年4月2日，地点为吉萨金字塔高原。演出原本安排在2026年晚些时候的另一个日期，后改到了春季。
   - q: 官方门票在哪里发售？
     a: 门票由Ticket Egypt在本场演出的官方售票页面ticketegypt.venflare.com发售，座位分区和现行票价都公布在该页面上。主办方为Venture Lifestyle。
   - q: 观众怎样前往吉萨高原看演出？
@@ -26,7 +26,7 @@ faq:
 
 ## 演出日期与改期原因
 
-演出日期为**2027年4月2日**。这场演唱会原定于2026年11月28日举行，因地区安全形势而改到了春季。
+演出日期为**2027年4月2日**。这场演唱会原定于2026年晚些时候的另一个日期举行，后改到了春季。
 
 改期也改变了演出当晚的体验。吉萨高原四月初的白天通常温暖干燥；日落后沙漠空气降温很快，不少观众会带一件薄外套，以备演出后半段之需。若是在十一月底，夜里会冷得多。
 

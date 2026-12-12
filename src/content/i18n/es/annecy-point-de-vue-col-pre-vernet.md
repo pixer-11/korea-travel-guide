@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: annecy-point-de-vue-col-pre-vernet
-srcHash: 'e3bbc15734ca'
+srcHash: '93a21ae85a4f'
 title: 'Mirador del Col Pré Vernet (Point de vue Col Pré Vernet): guía de viaje de Annecy'
 description: Desde la ladera que domina Annecy-le-Vieux, el mirador del Col Pré Vernet, situado en la Route du Mont Baron, ofrece una vista hacia el oeste sobre el lago de Annecy y la ciudad.
-quickAnswer: Desde la ladera que domina Annecy-le-Vieux, el mirador del Col Pré Vernet (Point de vue Col Pré Vernet), situado en la Route du Mont Baron, ofrece una vista hacia el oeste sobre el lago de Annecy y la ciudad. Los momentos más tranquilos son entre las 8:00 y las 9:00 los días laborables y entre las 8:00 y las 14:00 los fines de semana. Conviene no llegar entre las 17:00 y las 18:00 ni entre las 20:00 y las 23:00 los fines de semana, cuando se llena de gente que sube a ver la puesta de sol.
+quickAnswer: Desde la ladera que domina Annecy-le-Vieux, el mirador del Col Pré Vernet (Point de vue Col Pré Vernet), situado en la Route du Mont Baron, ofrece una vista hacia el oeste sobre el lago de Annecy y la ciudad. Los momentos más tranquilos son entre las 8:00 y las 9:00 los días laborables y entre las 8:00 y las 14:00 los fines de semana. Conviene no llegar entre las 17:00 y las 23:00 los fines de semana, cuando se llena de gente que sube a ver la puesta de sol.
 faq:
   - q: ¿Dónde se encuentra exactamente el mirador del Col Pré Vernet?
     a: Está en la Route du Mont Baron (74940 Annecy), en la orilla oriental del lago de Annecy. Esta carretera de curvas cerradas sube desde Annecy-le-Vieux por la ladera hacia el Mont Baron y el Mont Veyrier.
   - q: ¿Cuál es el mejor momento para encontrarlo tranquilo?
-    a: Suele haber menos gente entre las 8:00 y las 9:00 los días laborables y entre las 8:00 y las 14:00 los fines de semana. Los sábados y domingos, las franjas de mayor afluencia van de las 17:00 a las 18:00 y de las 20:00 a las 23:00, así que es mejor evitarlas.
+    a: Suele haber menos gente entre las 8:00 y las 9:00 los días laborables y entre las 8:00 y las 14:00 los fines de semana. Los sábados y domingos, la franja de mayor afluencia va de las 17:00 a las 23:00, así que es mejor evitarla.
   - q: ¿Es un buen lugar para ver la puesta de sol?
     a: 'Sí. Como está orientado al oeste, mira por encima del lago hacia la sierra del Semnoz, y por eso las tardes del fin de semana son el momento de más afluencia. Si prefiere una visita más tranquila, venga por la mañana: el sol queda entonces a su espalda e ilumina la ciudad.'
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -32,7 +32,7 @@ Más que el acceso, lo que importa es el momento de la visita. Por lo general:
 
 - **Menos gente entre semana:** de 8:00 a 9:00
 - **Menos gente el fin de semana:** de 8:00 a 14:00
-- **Más gente el fin de semana:** de 17:00 a 18:00 y de 20:00 a 23:00
+- **Más gente el fin de semana:** de 17:00 a 23:00
 
 Las horas punta de la tarde coinciden con la puesta de sol sobre el Semnoz. Si quiere disfrutar de la vista en soledad, la mañana es la mejor opción. A esa hora tendrá el sol a su espalda: iluminará de lleno la ciudad y el agua, y no habrá deslumbramientos.
 

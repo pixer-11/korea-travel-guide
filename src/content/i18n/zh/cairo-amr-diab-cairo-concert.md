@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-amr-diab-cairo-concert
-srcHash: '00d520c06e62'
+srcHash: 'e3d0cbf92252'
 title: 阿姆鲁·迪亚卜开罗演唱会：日期、门票与场馆（开罗）
 description: 阿姆鲁·迪亚卜开罗演唱会的日期为2026年12月3日（星期四），地点是新开罗的马纳拉体育馆（Al Manara Arena），门票由演出主办方发售。
 quickAnswer: 阿姆鲁·迪亚卜开罗演唱会的日期为2026年12月3日（星期四），地点是新开罗的马纳拉体育馆（Al Manara Arena），门票由演出主办方发售。场馆位于开罗东郊，离市中心很远，大多数游客打Uber或Careem前往。本文不涉及票价和入场时间。

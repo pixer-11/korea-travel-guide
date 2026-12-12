@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: acapulco-abierto-mexicano-de-tenis-mexican-open
-srcHash: 'fb16aab416fd'
+srcHash: 'ed9cfc76816a'
 title: 'Abierto Mexicano de Tenis: fechas, entradas y sede (Acapulco)'
 description: Las fechas de la edición de 2027 del Abierto Mexicano de Tenis son del 20 al 27 de febrero, en el Arena GNP Seguros de Acapulco.
 quickAnswer: Las fechas de la edición de 2027 del Abierto Mexicano de Tenis son del 20 al 27 de febrero, en el Arena GNP Seguros de Acapulco. Se trata de la 34.ª y última edición de este torneo ATP 500. En el cuadro figuran el vigente campeón, Flavio Cobolli, y Ben Shelton, que forma parte del top 10. Mextenis, la empresa organizadora, publica en los canales oficiales del torneo las fechas, el orden de juego y los enlaces para comprar entradas.
@@ -24,7 +24,7 @@ Con esta edición se cierra una etapa. Del sábado 20 al sábado 27 de febrero d
 
 Pertenece a la categoría ATP 500, justo por debajo de los Masters 1000. Eso significa que reparte puntos de verdad para el ranking y que reúne un cuadro de nivel. En él figuran Ben Shelton, que está entre los diez mejores del mundo, y el vigente campeón, Flavio Cobolli.
 
-El torneo tiene una larga historia. Rafael Nadal lo ganó cuatro veces: en 2005, 2013, 2020 y 2022. Alexander Zverev se impuso en 2019 y 2021. Hasta 2014 se jugaba sobre tierra batida; después pasó a pista dura, una superficie que favorece a los grandes sacadores que hoy encabezan el cartel.
+El torneo tiene una larga historia. Rafael Nadal ha levantado aquí el trofeo en más de una ocasión. Alexander Zverev se impuso en 2019 y 2021. A lo largo de su historia ha cambiado de superficie, algo que favorece a los grandes sacadores que hoy encabezan el cartel.
 
 ## El Arena GNP Seguros y la zona de Diamante
 
@@ -44,7 +44,7 @@ Las sesiones de día atraen a otro tipo de visitante. En las primeras rondas los
 
 ## Cómo suele desarrollarse la semana
 
-A medida que avanzan los días, el cuadro se va estrechando. Una semana de ATP 500 sigue, a grandes rasgos, este esquema:
+A medida que avanzan los días, el cuadro se va estrechando. La semana suele desarrollarse así:
 
 - **Fin de semana inicial:** fase previa, con acceso libre a las pistas exteriores y jugadores menos conocidos.
 - **Primeros días laborables:** partidos de primera ronda en todas las pistas; es la jornada con más oferta.

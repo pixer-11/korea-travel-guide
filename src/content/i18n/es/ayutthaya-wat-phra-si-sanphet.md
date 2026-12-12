@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-wat-phra-si-sanphet
-srcHash: '816b598e1d91'
+srcHash: '5e5cc473c670'
 title: 'Wat Phra Si Sanphet: Guía de viaje de Ayutthaya (4.7★)'
 description: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. 4.7★ (13.880 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. Dedíquele entre 45 y 60 minutos, y venga justo a la apertura o después de media tarde para evitar los autobuses de turistas; combínelo con el cercano Wihan Phra Mongkhon Bophit, justo al lado. Los fines de semana la afluencia es mayor entre las 10:00 y las 17:00, así que conviene evitar esa franja, aunque el recinto abre en realidad de 8:00 a 18:30 todos los días.'
@@ -52,7 +52,7 @@ Ir temprano por la mañana también significa una luz más suave y temperaturas 
 
 ## Cómo visitarlo como un local
 
-Compre la entrada en efectivo en la taquilla de acceso; conviene llevar billetes pequeños, porque el cambio puede tardar cuando llegan grupos turísticos en bloque. La vestimenta importa: este sigue siendo un antiguo sitio real y sagrado, así que hay que cubrir hombros y rodillas, y como en la puerta no se alquilan prendas para cubrirse, es mejor resolverlo antes de llegar. Use calzado fácil de quitar, ya que algunas plataformas piden ir descalzo.
+Compre la entrada en la taquilla de acceso y cuente con que la fila avance despacio cuando llegan grupos turísticos en bloque. La vestimenta importa: este sigue siendo un antiguo sitio real y sagrado, así que hay que cubrir hombros y rodillas, y como en la puerta no se alquilan prendas para cubrirse, es mejor resolverlo antes de llegar. Use calzado fácil de quitar, ya que algunas plataformas piden ir descalzo.
 
 El error más común entre quienes visitan el lugar por primera vez es tratarlo como una parada fotográfica de cinco minutos y correr hacia la siguiente ruina. Conviene ir despacio, recorrer todo el circuito, y así se notarán detalles de ladrillo y fragmentos de Buda que la mayoría pasa por alto en su prisa por llegar al punto fotográfico de los tres chedis.
 

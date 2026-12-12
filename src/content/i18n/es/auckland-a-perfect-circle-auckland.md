@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-a-perfect-circle-auckland
-srcHash: '7e720c246b67'
+srcHash: '5cac5b273c94'
 title: 'A Perfect Circle en Auckland: fechas, entradas y recinto (Auckland)'
 description: La fecha de A Perfect Circle en Auckland es el domingo 13 de diciembre de 2026, en el Spark Arena del barrio de Quay Park, con Puscifer como teloneros.
 quickAnswer: La fecha de A Perfect Circle en Auckland es el domingo 13 de diciembre de 2026, en el Spark Arena del barrio de Quay Park, con Puscifer como teloneros. El recinto queda a un corto paseo al este de Britomart, en pleno centro de la ciudad, por lo que la mayoría del público llega en tren, en autobús o a pie en lugar de en coche.
@@ -28,7 +28,7 @@ Puscifer es un proyecto más extraño. Gira en torno a Keenan, Mat Mitchell y Ca
 
 ## El Spark Arena un domingo por la noche
 
-El concierto cae en domingo, a principios de diciembre, cuando arranca el verano en Auckland. Como la luz del día dura hasta pasadas las 8 de la tarde, lo normal es entrar todavía de día y salir ya de noche.
+El concierto cae en domingo, a principios de diciembre, en pleno comienzo del verano en Auckland. Como la luz del día dura hasta pasadas las 8 de la tarde, lo normal es entrar todavía de día y salir ya de noche.
 
 El Spark Arena se encuentra en Mahuhu Crescent, en el barrio de Quay Park, entre el frente marítimo del centro y Parnell. Es un pabellón cubierto con una pista de pie delante del escenario y gradas escalonadas en tres de sus lados. Desde las gradas se aprecia muy bien la iluminación del escenario, algo nada menor en los conciertos de Keenan, que juegan mucho con la luz y la sombra.
 

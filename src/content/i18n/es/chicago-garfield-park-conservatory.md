@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-garfield-park-conservatory
-srcHash: '16c8742d910e'
+srcHash: 'c1b1f0f59082'
 title: 'Garfield Park Conservatory: Guía de viaje de Chicago (4.8★)'
 description: 'El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 184 acres. 4.8★ (10,658 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 184 acres. Permanece cerrado los lunes y martes, abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a domingo, y la entrada es gratuita. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
@@ -47,7 +47,7 @@ El miércoles es el único día en que el invernadero permanece abierto hasta la
 
 El invernadero cuenta con su propia parada de la Línea Verde (Green Line) de la CTA, Conservatory–Central Park Drive, que deja a los visitantes a pocos pasos de la entrada principal. Esta es la forma más sencilla de llegar si se viene desde el centro (downtown) o el Loop.
 
-También se puede ir en coche: hay un estacionamiento propio en el lugar, y aparcar en la calle a lo largo de Central Park Avenue suele ser factible fuera de las horas punta del fin de semana. El propio Garfield Park, que lo rodea, ofrece 184 acres para pasear, con una laguna de pesca, campos deportivos, canchas de tenis y una piscina al aire libre; vale la pena explorarlo si el clima acompaña y se quiere alargar la visita.
+También se puede ir en coche: hay un estacionamiento propio en el lugar, y aparcar en la calle a lo largo de Central Park Avenue suele ser factible fuera de las horas punta del fin de semana. El propio Garfield Park, que lo rodea, abarca 184 acres, con una laguna de pesca, campos deportivos, canchas de tenis y una piscina al aire libre; vale la pena explorarlo si el clima acompaña y se quiere alargar la visita.
 
 ## Recorrerlo como un habitual
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: acapulco-abierto-mexicano-de-tenis-mexican-open
-srcHash: 'fb16aab416fd'
+srcHash: 'ed9cfc76816a'
 title: 墨西哥网球公开赛（Abierto Mexicano de Tenis）：赛期、门票与场馆（阿卡普尔科）
 description: 2027年墨西哥网球公开赛（Abierto Mexicano de Tenis）日程为2月20日至27日，比赛场馆为阿卡普尔科的Arena GNP Seguros。
 quickAnswer: 2027年墨西哥网球公开赛（Abierto Mexicano de Tenis）日程为2月20日至27日，比赛场馆为阿卡普尔科的Arena GNP Seguros。这项ATP 500赛事迎来第34届，也是最后一届。卫冕冠军弗拉维奥·科博利（Flavio Cobolli）和世界前十的本·谢尔顿（Ben Shelton）均在参赛名单之列。赛事日期、每日赛程和购票链接由主办方Mextenis在赛事官方渠道发布。
@@ -24,7 +24,7 @@ faq:
 
 赛事级别为ATP 500，仅次于大师赛（Masters 1000）。这意味着积分含金量十足，参赛阵容也足够强大。世界前十的本·谢尔顿（Ben Shelton）在列，卫冕冠军弗拉维奥·科博利（Flavio Cobolli）同样参赛。
 
-这项赛事底蕴深厚。纳达尔曾四度夺冠，分别是2005年、2013年、2020年和2022年；兹维列夫则在2019年和2021年两度捧杯。2014年以前比赛在红土场进行，此后改为硬地，恰好适合如今担纲主角的那批重炮发球手。
+这项赛事底蕴深厚。纳达尔曾不止一次在这里捧起奖杯；兹维列夫则在2019年和2021年两度捧杯。赛事历史上曾更换过场地类型，恰好适合如今担纲主角的那批重炮发球手。
 
 ## Arena GNP Seguros与钻石区
 
@@ -44,7 +44,7 @@ faq:
 
 ## 一周赛程的大致节奏
 
-随着时间推移，签表逐渐收窄。一项ATP 500赛事的一周大致如下：
+随着时间推移，签表逐渐收窄。一周的赛程通常是这样展开的：
 
 - **开幕周末**：资格赛，可自由出入外场，看看名气稍逊的球员。
 - **工作日前几天**：第一轮比赛在所有场地展开，是选择最多的日子。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-museo-maximo-laura
-srcHash: '0f9a7605c0f2'
+srcHash: '087ce7259ea2'
 title: 'Museo Máximo Laura: guía de viaje de Cusco (4.9★)'
 description: En pleno centro de Cusco, en Santa Catalina Ancha 304 y a pocos pasos de la Plaza de Armas, el Museo Máximo Laura es un pequeño museo de tapices peruanos contemporáneos. Con una valoración de 4.9★ (309 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En Santa Catalina Ancha 304, en pleno centro de Cusco y a poca distancia a pie de la Plaza de Armas, se encuentra el Museo Máximo Laura, un pequeño museo dedicado a los tapices peruanos contemporáneos. Las horas más tranquilas son de 1pm a 2pm y de 6pm a 7pm. Los fines de semana conviene no llegar entre las 2pm y las 6pm. La mayoría de los visitantes dedica entre 45 minutos y una hora al recorrido, y por ahora el museo cierra a las 8pm de lunes a sábado.
@@ -37,7 +37,7 @@ Cusco se encuentra a unos 3,400 metros de altitud. Una visita bajo techo y sin d
 
 ## Cuándo ir
 
-El horario actual es el siguiente:
+Horario habitual de apertura:
 
 - **De lunes a viernes:** 9am–8pm
 - **Sábado:** 10am–8pm

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-my-chemical-romance-bangkok
-srcHash: 'f3c5311e1a49'
+srcHash: 'ec1294857181'
 title: 'My Chemical Romance en Bangkok: fechas, entradas y recinto (Bangkok)'
 description: El martes 17 de noviembre de 2026 era la fecha anunciada para el concierto de My Chemical Romance en el Impact Challenger Hall de Muang Thong Thani, justo al norte del centro de Bangkok.
 quickAnswer: El concierto de My Chemical Romance en Bangkok estaba programado para el martes 17 de noviembre de 2026 en el Impact Challenger Hall de Muang Thong Thani, justo al norte del centro de la ciudad. Al recinto se llega sobre todo en taxi o con la línea rosa del MRT (Pink Line). Tras un gran espectáculo, salir suele llevar más tiempo que llegar, porque todo el público se marcha a la vez.
@@ -26,7 +26,7 @@ El grupo se formó en Nueva Jersey en 2001 y se separó en 2013. Volvió a reuni
 
 ## Dentro del Challenger Hall
 
-El Challenger Hall no es un estadio, sino un enorme pabellón de exposiciones del complejo IMPACT Muang Thong Thani. Al estar construido sin pilares, ofrece una pista llana, amplia y diáfana. Como ninguna columna estorba, la visibilidad depende sobre todo de la distancia al escenario y de las cabezas que uno tenga delante.
+El Challenger Hall no es un estadio, sino un enorme pabellón de exposiciones del complejo IMPACT Muang Thong Thani. Cuenta con una gran pista diáfana. Como ninguna columna estorba, la visibilidad depende sobre todo de la distancia al escenario y de las cabezas que uno tenga delante.
 
 El pabellón acoge con frecuencia grandes conciertos internacionales, giras de K-pop y ferias comerciales. A su alrededor, el complejo reúne el IMPACT Arena, varios pabellones de exposiciones, un lago y una sucesión de zonas de restauración y tiendas de conveniencia. Las noches de rock, mucho antes de que se abran las puertas, los pasillos entre edificios suelen llenarse de ojos perfilados en negro, camisetas de grupos y alguna que otra chaqueta de banda de música.
 
@@ -54,7 +54,7 @@ El público tailandés es entusiasta, organizado y, por lo general, muy educado.
 - **Se paga con el móvil.** Los puestos de comida y las tiendas de conveniencia de IMPACT aceptan el pago tailandés por código QR (PromptPay). Para los puestos que no lo admiten, bastan unos billetes pequeños.
 - **Se revisan los bolsos.** En la entrada de los grandes recintos de conciertos de Tailandia hay controles de seguridad, así que el público acude con poco equipaje. Con un bolso pequeño se pasa antes.
 - **Cantar a pleno pulmón, empujar lo justo.** El público local tiende a mantener su sitio en lugar de abalanzarse hacia delante. Quien se abre paso a empujones se gana miradas de reproche.
-- **La avalancha de la salida es real.** Al terminar el concierto, miles de personas se dirigen a la vez hacia la línea rosa y las paradas de taxi. Como las tarifas de los servicios por aplicación se disparan, muchos optan por cenar cerca o esperar dentro del complejo hasta que la multitud se disperse.
+- **La salida se llena de gente.** Al terminar el concierto, miles de personas se dirigen a la vez hacia la línea rosa y las paradas de taxi. Como las tarifas de los servicios por aplicación se disparan, muchos optan por cenar cerca o esperar dentro del complejo hasta que la multitud se disperse.
 
 En noviembre comienza la estación fresca y seca de Bangkok, de modo que hacer cola al aire libre por la tarde resulta mucho más llevadero que en abril. Aun así, dentro de un pabellón abarrotado sigue haciendo calor, por lo que los asistentes suelen vestirse pensando en la temperatura más que en la estética del cartel.
 

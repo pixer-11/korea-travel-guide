@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-aquarium-paradise
-srcHash: '24ab7941a911'
+srcHash: 'edb0f3d06128'
 title: 'Aquarium Paradise: Guía de viaje de Bengaluru'
 description: Aquarium Paradise es una tienda-showroom compacta de peces ornamentales en Jayamahal Main Road, frente a la TV Tower en J.C. Nagar, abierta todos los días de 10:30am a 8pm.
 quickAnswer: Aquarium Paradise es una tienda-showroom compacta de peces ornamentales en Jayamahal Main Road, frente a la TV Tower en J.C. Nagar, abierta todos los días de 10:30am a 8pm. No es tanto una atracción turística como una tienda de suministros para acuarios en funcionamiento con cientos de peceras llenas de peces, y atrae a aficionados de toda la ciudad — así que conviene ir un día de semana por la mañana o al final de la tarde para evitar la avalancha de después del trabajo y los fines de semana. Calcula entre 30 y 45 minutos, y lleva efectivo o tarjeta para lo que decidas comprar.
@@ -34,7 +34,7 @@ Conducir tú mismo es sencillo los días de semana, aunque el estacionamiento en
 
 ## Qué ver (y quizás llevarte a casa)
 
-El atractivo aquí es la pura variedad: pecera tras pecera de especies de agua dulce y marinas, algunas por unos pocos cientos de rupias, otras — los arawanas más grandes, cíclidos raros, peces marinos importados — con precios que superan las cuatro cifras. El personal está acostumbrado a responder preguntas tanto de principiantes totales como de personas que están montando peceras de 200 galones, y normalmente te explicarán la compatibilidad (qué peces pueden convivir en una misma pecera sin comerse entre ellos) si lo pides.
+El atractivo aquí es la pura variedad: pecera tras pecera de especies de agua dulce y marinas, algunas por unos pocos cientos de rupias, otras — los arawanas más grandes, cíclidos raros, peces marinos importados — con precios notablemente más altos. El personal está acostumbrado a responder preguntas tanto de principiantes totales como de aficionados con experiencia que están montando grandes peceras en casa, y normalmente te explicarán la compatibilidad (qué peces pueden convivir en una misma pecera sin comerse entre ellos) si lo pides.
 
 Además de los animales vivos, hay pasillos enteros de equipo: filtros, bombas de aire, madera flotante, plantas artificiales y vivas, decoraciones para pecera y alimento en bolsas. Aunque no planees comprar un pez y llevártelo a casa, vale la pena pasar 20 minutos paseando entre las peceras — el color y el movimiento son genuinamente hipnotizantes, especialmente en la sección marina, donde la iluminación cambia para hacer brillar el plástico que imita coral y la roca viva.
 

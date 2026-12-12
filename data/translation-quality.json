@@ -42539,11 +42539,11 @@
   "at": "2026-12-07T08:15:36.926Z"
  },
  "es/alanya-alanya-seyir-terasi": {
-  "hash": "57d07c0c2ae0",
+  "hash": "5964b866719b",
   "score": 1,
   "registerBreak": false,
-  "worst": "Casi ningún circuito turístico incluye este mirador, aunque quienes lo descubren lo valoran muy bien.",
-  "at": "2026-12-01T07:51:43.915Z"
+  "worst": "Lo que se viene a buscar aquí es, sobre todo, la vista.",
+  "at": "2026-12-12T23:21:04.237Z"
  },
  "es/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
   "hash": "383a82a41884",
@@ -42560,11 +42560,11 @@
   "at": "2026-12-01T07:51:45.696Z"
  },
  "ja/alanya-alanya-seyir-terasi": {
-  "hash": "676d04c71caf",
+  "hash": "91dc34843132",
   "score": 1,
   "registerBreak": false,
   "worst": "街なかから見上げるアラニヤ城（Alanya Kalesi）は、首を反らして仰ぐ城壁にすぎません。",
-  "at": "2026-12-01T07:51:46.741Z"
+  "at": "2026-12-12T23:21:07.162Z"
  },
  "ja/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
   "hash": "86b394e048d2",
@@ -42581,11 +42581,11 @@
   "at": "2026-12-01T07:51:53.147Z"
  },
  "ko/alanya-alanya-seyir-terasi": {
-  "hash": "682022019cd2",
+  "hash": "0b389fb7559b",
   "score": 1,
   "registerBreak": false,
-  "worst": "반도 전체를 끝까지 눈으로 따라갈 수 있습니다.",
-  "at": "2026-12-01T07:51:57.283Z"
+  "worst": "결국 이곳에서 얻는 것은 경치가 거의 전부입니다.",
+  "at": "2026-12-12T23:21:18.998Z"
  },
  "ko/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
   "hash": "a078c680f461",
@@ -42602,11 +42602,11 @@
   "at": "2026-12-01T07:52:11.359Z"
  },
  "zh/alanya-alanya-seyir-terasi": {
-  "hash": "242e01bf21c8",
+  "hash": "475613033e13",
   "score": 1,
   "registerBreak": false,
   "worst": "与大多数观景点相比，在这里来的时机更加要紧。",
-  "at": "2026-12-01T07:52:12.177Z"
+  "at": "2026-12-12T23:21:30.486Z"
  },
  "zh/aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan": {
   "hash": "052ddcb34a6b",
@@ -42938,11 +42938,11 @@
   "at": "2026-12-04T07:51:07.047Z"
  },
  "es/annecy-point-de-vue-col-pre-vernet": {
-  "hash": "8519bea28302",
+  "hash": "1d3a8604f7ca",
   "score": 1,
   "registerBreak": false,
   "worst": "Al tratarse de un enclave al aire libre, Google lo indica actualmente como abierto las 24 horas.",
-  "at": "2026-12-05T07:51:37.968Z"
+  "at": "2026-12-12T23:21:05.063Z"
  },
  "es/cusco-museo-maximo-laura": {
   "hash": "7af62aad1e9f",
@@ -42959,11 +42959,11 @@
   "at": "2026-12-05T07:51:42.971Z"
  },
  "ja/annecy-point-de-vue-col-pre-vernet": {
-  "hash": "ab12b7ba5751",
+  "hash": "99d126829a3a",
   "score": 1,
   "registerBreak": false,
-  "worst": "こちら側からは西を向くことになるため、写真の出来栄えはスムノの背後から差す光で決まります。",
-  "at": "2026-12-05T07:51:43.890Z"
+  "worst": "こうした道端の展望スポットに、大きな駐車場はまず期待できません。",
+  "at": "2026-12-12T23:21:07.923Z"
  },
  "ja/cusco-museo-maximo-laura": {
   "hash": "27766f22ef5e",
@@ -42980,11 +42980,11 @@
   "at": "2026-12-05T07:51:50.983Z"
  },
  "ko/annecy-point-de-vue-col-pre-vernet": {
-  "hash": "b8927abc1331",
-  "score": 0,
+  "hash": "b15147245b54",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-05T07:51:51.522Z"
+  "at": "2026-12-12T23:21:22.767Z"
  },
  "ko/cusco-museo-maximo-laura": {
   "hash": "0fb62bb47026",
@@ -43001,11 +43001,11 @@
   "at": "2026-12-05T07:52:05.216Z"
  },
  "zh/annecy-point-de-vue-col-pre-vernet": {
-  "hash": "84bcb2470b84",
+  "hash": "145e4cc4df9e",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于观景台在湖的东侧、面朝西方，照片拍得好不好，全看塞姆诺兹山背后的光线。",
-  "at": "2026-12-05T07:52:06.189Z"
+  "worst": "若要继续登顶，请预留半天时间",
+  "at": "2026-12-12T23:21:31.308Z"
  },
  "zh/cusco-museo-maximo-laura": {
   "hash": "d8134af90b02",
@@ -43127,11 +43127,11 @@
   "at": "2026-12-07T08:14:44.365Z"
  },
  "ko/acapulco-abierto-mexicano-de-tenis-mexican-open": {
-  "hash": "d50d5d14fc4e",
+  "hash": "7d8286c1bcd8",
   "score": 1,
   "registerBreak": false,
-  "worst": "대회 기간 중 목요일이라면 야간 세션에 앞서 녹색 포솔레 한 그릇을 비우는 것이 아카풀코다운 보상이자 의식입니다.",
-  "at": "2026-12-07T08:14:44.813Z"
+  "worst": "덕분에 지금 대회의 주역인 강서버들에게 잘 맞는 무대가 되었습니다.",
+  "at": "2026-12-12T23:21:11.634Z"
  },
  "ko/abu-dhabi-andrea-bocelli-yasalam-classics": {
   "hash": "925c999b8947",
@@ -43776,5 +43776,26 @@
   "registerBreak": false,
   "worst": "作为一处路边观景点，这里标注为全天开放，这也在意料之中。",
   "at": "2026-12-12T07:53:06.486Z"
+ },
+ "es/acapulco-abierto-mexicano-de-tenis-mexican-open": {
+  "hash": "809312bdba41",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Rafael Nadal ha levantado aquí el trofeo en más de una ocasión.",
+  "at": "2026-12-12T23:20:59.614Z"
+ },
+ "ja/acapulco-abierto-mexicano-de-tenis-mexican-open": {
+  "hash": "3dfaee26281b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "メキシコのテニス観戦はウィンブルドンよりにぎやかですが、基本的なマナーは変わりません。",
+  "at": "2026-12-12T23:21:06.128Z"
+ },
+ "zh/acapulco-abierto-mexicano-de-tenis-mexican-open": {
+  "hash": "aafba705d0cd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "赛事历史上曾更换过场地类型，恰好适合如今担纲主角的那批重炮发球手。",
+  "at": "2026-12-12T23:21:29.821Z"
  }
 }

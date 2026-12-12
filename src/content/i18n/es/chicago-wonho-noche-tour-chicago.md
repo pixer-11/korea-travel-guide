@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-wonho-noche-tour-chicago
-srcHash: '76240a6e412a'
+srcHash: '4dffffa5182a'
 title: 'Wonho NOCHE Tour - Chicago: fechas, entradas y recinto (Chicago)'
 description: 'La parada de Chicago de la gira 2027 World Tour: NOCHE de Wonho, Wonho NOCHE Tour - Chicago, es el lunes 18 de enero de 2027 en Cermak Hall.'
 quickAnswer: 'Wonho NOCHE Tour - Chicago, la parada en esta ciudad de su gira 2027 World Tour: NOCHE, es el lunes 18 de enero de 2027 en Cermak Hall. Ese día coincide con el Día de Martin Luther King Jr. y llega a mitad de un recorrido por 10 ciudades de Norteamérica que arranca en Seattle el 9 de enero y termina en Nueva York el 29 de enero.'
@@ -26,7 +26,7 @@ También supone enero en Chicago. A mediados de mes, las máximas diurnas rondan
 
 ## El lugar de Chicago en el mapa de NOCHE
 
-En tres semanas, la 2027 World Tour: NOCHE pasa por 10 ciudades de Norteamérica. El arranque es en Seattle el 9 de enero y el cierre, en Nueva York el 29 de enero. Chicago llega en la segunda mitad del recorrido, tras semana y media de conciertos.
+En tres semanas, la 2027 World Tour: NOCHE pasa por 10 ciudades de Norteamérica. La gira pasa por varias ciudades de Norteamérica antes y después de Chicago. Chicago llega en la segunda mitad del recorrido, tras semana y media de conciertos.
 
 Para los fans del Medio Oeste, es la parada a la que se puede ir en coche. Suelen acudir desde Milwaukee, Indianápolis, Detroit y las Ciudades Gemelas. Otros llegan en avión a O'Hare o a Midway, los dos aeropuertos de la ciudad, ambos conectados con el centro mediante los trenes 'L' de la CTA.
 

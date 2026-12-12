@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gisborne-rhythm-and-vines
-srcHash: 'ed98c92a2f0d'
+srcHash: '20cbba885efe'
 title: 'Rhythm and Vines: fechas, entradas y recinto (Gisborne)'
 description: Las fechas de la edición de 2026 de Rhythm and Vines son del 28 al 31 de diciembre, en Waiohika Estate (Gisborne, Nueva Zelanda), con cierre en Nochevieja.
 quickAnswer: Las fechas de la edición de 2026 de Rhythm and Vines son del 28 al 31 de diciembre, y el broche final llega en Nochevieja. El escenario es Waiohika Estate, en Gisborne (Nueva Zelanda). En la web oficial del festival, la organización publica las entradas, las opciones de acampada y el cartel. La mayoría de los asistentes vuela al aeropuerto de Gisborne o llega en coche por la State Highway 2, y muchos acampan a poca distancia de los escenarios.

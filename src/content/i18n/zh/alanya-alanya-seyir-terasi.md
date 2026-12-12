@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alanya-alanya-seyir-terasi
-srcHash: 'c47962673a95'
+srcHash: '62fa849fa46a'
 title: ALANYA SEYİR TERASI（阿拉尼亚观景台）旅行指南（4.6★）
 description: ALANYA SEYİR TERASI是一处观景平台，位于阿拉尼亚Büyükhasbahçe街区的Bektaş Caddesi上，高踞城后山间。评分4.6★（321条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: ALANYA SEYİR TERASI位于阿拉尼亚Büyükhasbahçe街区的Bektaş Caddesi上，高踞城后山间。站在平台上，可以俯瞰全城屋顶、城堡半岛和海湾。建议打车上山，预留30–45分钟。傍晚光线最柔和，是来访的最佳时段。这里没有公布开放时间，出发前请先在Google地图上确认。

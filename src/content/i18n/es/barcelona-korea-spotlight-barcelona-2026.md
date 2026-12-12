@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-korea-spotlight-barcelona-2026
-srcHash: '313da5d9883d'
+srcHash: '5b64badd2147'
 title: 'Korea Spotlight Barcelona 2026: fechas, entradas y recinto (Barcelona)'
 description: Korea Spotlight Barcelona 2026, una muestra de K-pop respaldada por la KOCCA, estaba programada para el miércoles 25 de noviembre de 2026 en Razzmatazz (Paral·lel 62), en Barcelona.
 quickAnswer: La fecha anunciada de Korea Spotlight Barcelona 2026 era el miércoles 25 de noviembre de 2026, y como recinto figuraba Razzmatazz (Paral·lel 62), en Barcelona. Se trataba de una muestra de K-pop organizada junto con el Ministerio de Cultura, Deportes y Turismo de Corea a través de la KOCCA (Agencia Coreana de Contenidos Creativos). Los enlaces de venta y el cartel corrían a cargo de la organización; aquí no constan ni precios ni nombres de artistas.
@@ -20,7 +20,7 @@ faq:
 
 ## Un miércoles de K-pop en Barcelona
 
-La fecha anunciada para el regreso de Korea Spotlight a Barcelona era el miércoles 25 de noviembre de 2026. No se trataba de la parada de una gira de un solo artista, sino de una muestra colectiva. Este formato existe para dar a conocer grupos y solistas coreanos ante el público y la industria europeos.
+La fecha anunciada para la celebración de Korea Spotlight en Barcelona era el miércoles 25 de noviembre de 2026. No se trataba de la parada de una gira de un solo artista, sino de una muestra colectiva. Este formato existe para dar a conocer grupos y solistas coreanos ante el público y la industria europeos.
 
 La organización corría a cargo del Ministerio de Cultura, Deportes y Turismo de Corea del Sur, a través de la KOCCA (Agencia Coreana de Contenidos Creativos). Ese respaldo institucional explica el planteamiento: un cartel seleccionado con cuidado, una sala de tamaño medio y tanto interés en presentar a los artistas como en celebrarlos. Aquí no constan ni los nombres de los intérpretes ni los horarios ni los precios.
 

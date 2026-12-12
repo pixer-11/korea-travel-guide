@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-guitar-bcn-festival-2026
-srcHash: 'e722963ea596'
+srcHash: 'b6e40cf2d6d7'
 title: 2026吉他巴塞罗那音乐节（Guitar BCN）：日期、门票与场馆
 description: 2026吉他巴塞罗那音乐节（Guitar BCN Festival 2026）日程为2026年11月，在巴塞罗那举办。豪尔赫·德雷克斯勒是领衔艺人，演出地点为荣耀广场附近的巴塞罗那音乐厅（L'Auditori de Barcelona）。
 quickAnswer: 2026吉他巴塞罗那音乐节（Guitar BCN Festival 2026）日程为2026年11月，在巴塞罗那举办。领衔场次由豪尔赫·德雷克斯勒（Jorge Drexler）登台，地点是巴塞罗那音乐厅（L'Auditori de Barcelona）。音乐厅位于莱潘特街（Carrer de Lepant），靠近荣耀广场（Plaça de les Glòries）。各场演出日期不一，每场音乐会单独设日期、单独售票。离音乐厅最近的地铁站是Marina站（L1）和Monumental站（L2）。
@@ -77,6 +77,6 @@ faq:
 
 ## 日期与门票信息
 
-2026年的节目单上各场日期不一，每场音乐会都有自己的日期和门票。门票按场出售，不设音乐节通票。巴塞罗那音乐厅自己的演出季节目单里，也列有它承办的这些场次。
+2026年的节目单分布在多个日期，每场音乐会单独售票。门票按场出售，不设音乐节通票。巴塞罗那音乐厅自己的演出季节目单里，也列有它承办的这些场次。
 
 帕乌·卡萨尔斯厅的座位图在购票时显示。乐迷一般在靠前的池座和两侧较高的座位之间挑选。各场票价不尽相同。

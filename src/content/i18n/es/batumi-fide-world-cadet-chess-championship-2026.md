@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-fide-world-cadet-chess-championship-2026
-srcHash: '620373c25fb0'
+srcHash: '9d2746b836d5'
 title: 'Campeonato Mundial Cadete de Ajedrez FIDE 2026: fechas, entradas y sede (Batumi)'
 description: Batumi (Georgia) fue la sede elegida para el Campeonato Mundial Cadete de Ajedrez FIDE 2026. Las fechas anunciadas eran del 21 al 29 de noviembre de 2026, con categorías sub-8, sub-10 y sub-12.
 quickAnswer: Batumi (Georgia) fue la sede elegida para el Campeonato Mundial Cadete de Ajedrez FIDE 2026, organizado por la FIDE, la federación internacional de ajedrez. Las fechas anunciadas eran del 21 al 29 de noviembre de 2026, con categorías sub-8, sub-10 y sub-12. La información sobre la sala de juego, el acceso del público y las posibles entradas procedía de la FIDE y de los organizadores locales. En los torneos juveniles de este tipo, la entrada a la sala de juego suele estar restringida.

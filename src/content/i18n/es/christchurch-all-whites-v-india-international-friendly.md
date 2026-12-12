@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-all-whites-v-india-international-friendly
-srcHash: '737fbea45d6b'
+srcHash: '9bdf0ac11075'
 title: 'All Whites vs. India (amistoso internacional): fechas, entradas y estadio (Christchurch)'
 description: El amistoso entre los All Whites e India estaba fijado para el 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio techado del centro de Christchurch.
 quickAnswer: El amistoso internacional entre los All Whites e India estaba fijado para el domingo 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio cubierto del centro de Christchurch. La venta de entradas corría a cargo de la Federación de Fútbol de Nueva Zelanda (New Zealand Football) y de la empresa de venta oficial del estadio, que eran quienes fijaban la hora de inicio, la distribución de las localidades y los precios.
@@ -33,7 +33,7 @@ El momento le daba cierta relevancia al encuentro, que llegaba pocos meses despu
 
 Durante años, esta ciudad careció de un estadio en el centro. El antiguo Lancaster Park sufrió graves daños en el terremoto de febrero de 2011 y nunca volvió a abrir. Desde entonces, los grandes partidos se trasladaron a un recinto provisional en Addington, al oeste del centro, concebido desde el principio como una solución temporal.
 
-Te Kaha vino a sustituirlo. Se levantó sobre terrenos despejados en la zona este del centro, ya reconstruida, y su inauguración formó parte de esa misma reconstrucción. Que la selección nacional de fútbol jugara aquí demostraba hasta qué punto la ciudad había transformado las calles de alrededor. Para los aficionados locales, poder ver a un equipo mundialista a un paseo de Cathedral Square era toda una novedad.
+Te Kaha vino a sustituirlo. Se levantó sobre terrenos despejados en la zona este del centro, ya reconstruida. Que la selección nacional de fútbol jugara aquí demostraba hasta qué punto la ciudad había transformado las calles de alrededor. Para los aficionados locales, poder ver a un equipo mundialista a un paseo de Cathedral Square era toda una novedad.
 
 ## Te Kaha: un estadio con techo luminoso
 

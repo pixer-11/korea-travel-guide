@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-mustafa-s-gemuse-kebap
-srcHash: '4bd9d69fc88f'
+srcHash: '3cc82b317341'
 title: 'Mustafa''s Gemüse Kebap: dónde comer en Berlín (4.2★)'
 description: En Mehringdamm 33, en pleno Kreuzberg (Berlín) y a pocos pasos de la estación de U-Bahn Mehringdamm (U6 y U7), se encuentra Mustafa's Gemüse Kebap, un diminuto quiosco de comida para llevar famoso por sus kebabs de pollo repletos de verduras a la plancha. Con 4.2★ (22,378 reseñas), aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En Mehringdamm 33, en pleno Kreuzberg (Berlín) y a pocos pasos de la estación de U-Bahn Mehringdamm (U6 y U7), se encuentra Mustafa's Gemüse Kebap, un diminuto quiosco de comida para llevar famoso por sus kebabs de pollo repletos de verduras a la plancha. Entre semana, la cola es más corta fuera de las horas punta del almuerzo y la cena; los fines de semana, de 11am a 1pm. Conviene evitar los sábados y domingos de 1pm a 11pm, cuando se forman las colas más largas. Tenga en cuenta, además, que los viernes no abre hasta las 2pm.
@@ -52,7 +52,7 @@ Tenga servilletas a mano y no se ponga su mejor camisa, porque con tanta verdura
 
 ## Un horario que se alarga hasta la madrugada
 
-El quiosco está pensado para el hambre nocturna y su horario se prolonga hasta muy tarde. De lunes a miércoles abre de 11am a 11:30pm. El horario de los jueves y domingos varía, así que compruébelo antes de organizar su visita en función de él.
+El quiosco está pensado para el hambre nocturna y su horario se prolonga hasta muy tarde. De lunes a miércoles abre de 11am a 11:30pm.
 
 El viernes es la excepción: el quiosco no abre a las 11am, sino a las **2pm**, por lo que no sirve para almorzar ese día, aunque permanece abierto hasta las 2:30am. El sábado es la jornada más larga, de 11am a 2:30am, lo que lo convierte en una parada cómoda al final de una noche de fiesta en Kreuzberg.
 
