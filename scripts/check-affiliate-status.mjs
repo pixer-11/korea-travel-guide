@@ -112,6 +112,17 @@ function isOwnDeepLink(url) {
   try { const u = new URL(url); return u.pathname === '/r' && u.searchParams.has('marker'); } catch { return false; }
 }
 
+// The stamp the site's own click script puts on /go/klook links (worker
+// freshClickStamp). Only /go/klook paths get it; anything else is unchanged.
+function withClickStamp(url, now = Date.now()) {
+  try {
+    const u = new URL(url);
+    if (!/^\/go\/klook\/?$/.test(u.pathname)) return url;
+    u.searchParams.set('k', now.toString(36));
+    return u.href;
+  } catch { return url; }
+}
+
 // Follow redirects by hand so every hop's URL can be searched for the marker.
 // MAX_HOPS redirects are followed and the URL they land on is still judged.
 const MAX_HOPS = 8;
@@ -134,7 +145,13 @@ async function followLink(url) {
     // (run 40701413871 failed without this: refused as a bot, 403 at klook.com).
     const ownHop = /^https:\/\/(www\.)?wanderatlasguides\.com\//.test(cur);
     const READER = { Referer: 'https://wanderatlasguides.com/', 'Sec-Fetch-Site': 'same-origin', 'Sec-Fetch-Mode': 'navigate' };
-    try { ({ res } = ownHop ? await rawGet(cur, READER) : await get(cur, { redirect: 'manual' })); }
+    // Since 12-12 /go/klook also wants the click stamp (k = Date.now() in base36)
+    // that BaseLayout's script adds when a reader actually presses the link; a
+    // request without it is sent straight to klook.com with no marker, and Klook
+    // answers this runner 403 (run 48945944384). A reader's click carries it, so
+    // the probe does too.
+    const hopUrl = ownHop ? withClickStamp(cur) : cur;
+    try { ({ res } = ownHop ? await rawGet(hopUrl, READER) : await get(cur, { redirect: 'manual' })); }
     catch (e) { return { verdict: 'unmeasured', detail: e.name === 'AbortError' ? 'timeout' : e.message }; }
     if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
       cur = new URL(res.headers.get('location'), cur).href;
