@@ -30,8 +30,8 @@ place:
     228 หมู่ที่ 3 Thanon Khlong Hang, Tambon Ao Nang, Amphoe Mueang Krabi, Chang
     Wat Krabi 81180, Thailand
   rating: 4.7
-  userRatingsTotal: 10251
-  priceLevel: 2
+  userRatingsTotal: 10754
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=7828349515681075331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -107,7 +107,7 @@ faq:
       lunch and dinner peaks, especially in the November–March high season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why Kodam Kitchen Is Worth the Trip

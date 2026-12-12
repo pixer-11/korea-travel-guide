@@ -1,44 +1,52 @@
 ---
-title: "United States Botanic Garden: Washington DC Travel Guide"
-description: "The United States Botanic Garden sits on Maryland Avenue SW at the foot of Capitol Hill, and it's free to enter every day from 10am to 5pm. 4.8★ (18,829 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Washington DC"
-category: "attraction"
-pubDate: "2026-09-07T10:37:31.987Z"
+title: 'United States Botanic Garden: Washington DC Travel Guide'
+description: >-
+  The United States Botanic Garden sits on Maryland Avenue SW at the foot of
+  Capitol Hill, and it's free to enter every day from 10am to 5pm. 4.8★ (18,897
+  reviews) — what visitors say, hours, and tips.
+country: United States
+region: Washington DC
+category: attraction
+pubDate: '2026-09-07T10:37:31.987Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2017_United_States_Botanic_Garden.jpg/1920px-2017_United_States_Botanic_Garden.jpg"
-  credit: "Photo: Farragutful / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:2017_United_States_Botanic_Garden.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/2017_United_States_Botanic_Garden.jpg/1920px-2017_United_States_Botanic_Garden.jpg
+  credit: 'Photo: Farragutful / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:2017_United_States_Botanic_Garden.jpg
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/United_States_Botanic_Garden_Washington_April_2017_002.jpg/3840px-United_States_Botanic_Garden_Washington_April_2017_002.jpg"
-    credit: "Photo: King of Hearts / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:United_States_Botanic_Garden_Washington_April_2017_002.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/United_States_Botanic_Garden_Washington_April_2017_002.jpg/3840px-United_States_Botanic_Garden_Washington_April_2017_002.jpg
+    credit: 'Photo: King of Hearts / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:United_States_Botanic_Garden_Washington_April_2017_002.jpg
 place:
-  id: "ChIJHU6C1IC3t4kRIH_SA_6ydp0"
-  name: "United States Botanic Garden"
-  address: "100 Maryland Ave SW, Washington, DC 20001, USA"
+  id: ChIJHU6C1IC3t4kRIH_SA_6ydp0
+  name: United States Botanic Garden
+  address: '100 Maryland Ave SW, Washington, DC 20001, USA'
   rating: 4.8
-  userRatingsTotal: 18829
-  googleMapsUrl: "https://maps.google.com/?cid=11346453115262107424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 18897
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11346453115262107424&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 38.888145099999996
   lng: -77.0128833
-  phone: "+1 202-225-8333"
+  phone: +1 202-225-8333
   openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+    - 'Monday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-07
+    updated: 2026-09-07T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 16
@@ -50,24 +58,40 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_30706479365f41535f4849526b347433434931433655484a496843"
+    venueId: ven_30706479365f41535f4849526b347433434931433655484a496843
 tags:
-  - "washington dc"
-  - "park"
-quickAnswer: "The United States Botanic Garden sits on Maryland Avenue SW at the foot of Capitol Hill, and it's free to enter every day from 10am to 5pm. Weekends get crowded fast, so aim for that 10-11am opening window if you want the Conservatory's glass jungle to yourself. It's a very popular stop, so plan for a busy midday on Saturdays and Sundays, and budget 60-90 minutes."
+  - washington dc
+  - park
+quickAnswer: >-
+  The United States Botanic Garden sits on Maryland Avenue SW at the foot of
+  Capitol Hill, and it's free to enter every day from 10am to 5pm. Weekends get
+  crowded fast, so aim for that 10-11am opening window if you want the
+  Conservatory's glass jungle to yourself. It's a very popular stop, so plan for
+  a busy midday on Saturdays and Sundays, and budget 60-90 minutes.
 faq:
-  - q: "Is the United States Botanic Garden free to visit?"
-    a: "Yes, admission is free every day, with no tickets required. It's open daily from 10am to 5pm."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays stay calm throughout the 10am-5pm day. On weekends, arrive between 10am and 11am before the midday crowds build."
-  - q: "What's the nearest Metro station?"
-    a: "Federal Center SW, served by the Blue, Orange, and Silver lines, is a short walk from the garden's entrance on Maryland Avenue SW."
-  - q: "How long should I plan for a visit?"
-    a: "Most visitors spend 60 to 90 minutes seeing the Conservatory rooms and the outdoor National Garden without rushing."
-  - q: "Is the butterfly garden worth visiting in winter?"
-    a: "Not particularly. The outdoor Butterfly Garden is most active in warmer months when its nectar plants are flowering and attracting pollinators."
+  - q: Is the United States Botanic Garden free to visit?
+    a: >-
+      Yes, admission is free every day, with no tickets required. It's open
+      daily from 10am to 5pm.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays stay calm throughout the 10am-5pm day. On weekends, arrive
+      between 10am and 11am before the midday crowds build.
+  - q: What's the nearest Metro station?
+    a: >-
+      Federal Center SW, served by the Blue, Orange, and Silver lines, is a
+      short walk from the garden's entrance on Maryland Avenue SW.
+  - q: How long should I plan for a visit?
+    a: >-
+      Most visitors spend 60 to 90 minutes seeing the Conservatory rooms and the
+      outdoor National Garden without rushing.
+  - q: Is the butterfly garden worth visiting in winter?
+    a: >-
+      Not particularly. The outdoor Butterfly Garden is most active in warmer
+      months when its nectar plants are flowering and attracting pollinators.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-12'
 ---
 
 You come off the National Mall expecting more grass and gravel paths, and instead find a Victorian-style glasshouse standing right against the Capitol grounds, its steel-ribbed dome visible from the Capitol Reflecting Pool. That's the Conservatory, the heart of the United States Botanic Garden, and it's easy to miss if you're focused on the museums further up the Mall.

@@ -3,7 +3,7 @@ title: 'KLCC Park: Kuala Lumpur Travel Guide (4.7★)'
 description: >-
   KLCC Park is the 50-acre green space at the foot of the Petronas Twin Towers,
   open daily 6am–10pm, best known for its choreographed fountain shows and the
-  Lake Symphony views back up at the towers. 4.7★ (63,986 reviews) — what
+  Lake Symphony views back up at the towers. 4.7★ (64,557 reviews) — what
   visitors say, hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
@@ -33,7 +33,7 @@ place:
     City Centre, Kuala Lumpur City Centre, 50450 Kuala Lumpur, Wilayah
     Persekutuan Kuala Lumpur, Malaysia
   rating: 4.7
-  userRatingsTotal: 63986
+  userRatingsTotal: 64557
   googleMapsUrl: >-
     https://maps.google.com/?cid=14903106194266946126&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       at the base of the Petronas Twin Towers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

@@ -20,7 +20,7 @@ place:
   name: Tanjung Aru Beach
   address: 'Tanjung Aru Beach Resort, Tanjung Aru, 88100 Kota Kinabalu, Sabah, Malaysia'
   rating: 4.3
-  userRatingsTotal: 14153
+  userRatingsTotal: 14256
   googleMapsUrl: >-
     https://maps.google.com/?cid=1697797055601177772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       combine a sunset stop with a flight.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 ## Why go
 

@@ -31,7 +31,7 @@ place:
     359 หมู่ที่ 1 Tambon Khao Thong, Amphoe Mueang Krabi, Chang Wat Krabi 81000,
     Thailand
   rating: 4.9
-  userRatingsTotal: 5282
+  userRatingsTotal: 5989
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=8230160411464154988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -84,7 +84,7 @@ faq:
       the weekend night market are all within a short drive, making it easy to
       build a half-day loop.
 aiGenerated: true
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 ## Why go
 

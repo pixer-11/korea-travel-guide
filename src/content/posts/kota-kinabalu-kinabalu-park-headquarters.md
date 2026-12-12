@@ -2,7 +2,7 @@
 title: 'Kinabalu Park Headquarters: Kota Kinabalu Travel Guide'
 description: >-
   Kinabalu Park Headquarters sits at 1,563m elevation, about a 2-hour drive from
-  Kota Kinabalu, and is open daily 7am–5pm. 4.4★ (3,522 reviews) — what visitors
+  Kota Kinabalu, and is open daily 7am–5pm. 4.4★ (3,548 reviews) — what visitors
   say, hours, and tips.
 country: Malaysia
 region: Kota Kinabalu
@@ -22,9 +22,9 @@ gallery: []
 place:
   id: ChIJU1xk7-GYOzIRL-kZzHTAFwY
   name: Kinabalu Park Headquarters
-  address: 'Kinabalu GeoPark, Mt, Kinabalu Park, 89300 Ranau, Sabah, Malaysia'
+  address: 'Kinabalu Mt, Kinabalu Park, 89300 Ranau, Sabah, Malaysia'
   rating: 4.4
-  userRatingsTotal: 3522
+  userRatingsTotal: 3548
   googleMapsUrl: >-
     https://maps.google.com/?cid=439031096564902191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +76,7 @@ faq:
       seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

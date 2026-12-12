@@ -2,7 +2,7 @@
 title: 'Kubah National Park: Kuching Travel Guide (4.3★)'
 description: >-
   Kubah National Park sits about 20km west of Kuching city, a mountainous
-  rainforest reserve with waterfall and viewpoint trails. 4.3★ (1,493 reviews) —
+  rainforest reserve with waterfall and viewpoint trails. 4.3★ (1,504 reviews) —
   what visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
@@ -25,7 +25,7 @@ place:
   name: Kubah National Park
   address: '93050 Kuching, Sarawak, Malaysia'
   rating: 4.3
-  userRatingsTotal: 1493
+  userRatingsTotal: 1504
   googleMapsUrl: >-
     https://maps.google.com/?cid=12182252121323698212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       year-round.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 
 ## Why Kubah is worth the drive

@@ -20,7 +20,7 @@ place:
   name: Batu Caves
   address: 'Gombak, 68100 Batu Caves, Selangor, Malaysia'
   rating: 4.4
-  userRatingsTotal: 81465
+  userRatingsTotal: 83298
   googleMapsUrl: >-
     https://maps.google.com/?cid=17491958630477438713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,7 +65,7 @@ faq:
       anyone with mobility limitations.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

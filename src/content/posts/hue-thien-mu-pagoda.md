@@ -2,7 +2,7 @@
 title: 'Thien Mu Pagoda: Hue Travel Guide (4.6★)'
 description: >-
   Thien Mu Pagoda sits on the north bank of the Perfume River in Kim Long, about
-  5km west of Hue's Imperial City, and it's open daily 7am–5:30pm. 4.6★ (20,134
+  5km west of Hue's Imperial City, and it's open daily 7am–5:30pm. 4.6★ (20,642
   reviews) — what visitors say, hours, and tips.
 country: Vietnam
 region: Hue
@@ -20,16 +20,17 @@ heroImage:
     x: 49
     'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/11715177_mgMbR8RBKxKYrJclMOJwNQrZfgud5eRwUov24KFRHRw.jpg"
-    credit: "Photo: Foursquare user content (Chùa Thiên Mụ (Thien Mu Pagoda))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4bce8007b6c49c74df5e9791"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/11715177_mgMbR8RBKxKYrJclMOJwNQrZfgud5eRwUov24KFRHRw.jpg
+    credit: 'Photo: Foursquare user content (Chùa Thiên Mụ (Thien Mu Pagoda))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4bce8007b6c49c74df5e9791'
 place:
   id: ChIJ0wVgLJemQTERunn1THqLJvc
   name: Thien Mu Pagoda
   address: 'Kim Long, Hue 532761, Vietnam'
   rating: 4.6
-  userRatingsTotal: 20134
+  userRatingsTotal: 20642
   googleMapsUrl: >-
     https://maps.google.com/?cid=17809075133876631994&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +96,7 @@ faq:
       since this can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 Seven tiled roofs stack above the treeline as you approach from the river road, each tier smaller than the one below it, the whole tower the color of old brick left in the sun. This is the Phuoc Duyen tower, and it's what every photo of Hue's skyline is quietly borrowing from. The pagoda behind it dates to 1601, making it one of the oldest religious structures in the city, and monks still live and study on the grounds today.
 

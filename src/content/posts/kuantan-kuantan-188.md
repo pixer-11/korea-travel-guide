@@ -2,7 +2,7 @@
 title: 'Kuantan 188: Travel Guide (4.5★)'
 description: >-
   Kuantan 188 is the observation tower and riverside leisure hub on Jalan Besar,
-  right by the Kuantan River in Pahang's state capital. 4.5★ (3,470 reviews) —
+  right by the Kuantan River in Pahang's state capital. 4.5★ (3,563 reviews) —
   what visitors say, hours, and tips.
 country: Malaysia
 region: Kuantan
@@ -28,7 +28,7 @@ place:
   name: Kuantan 188
   address: 'Jalan Besar, 25000 Kuantan, Pahang, Malaysia'
   rating: 4.5
-  userRatingsTotal: 3470
+  userRatingsTotal: 3563
   googleMapsUrl: >-
     https://maps.google.com/?cid=9625772822944085053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       an easy, low-key stop for families, especially in the cooler evening
       hours.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 You spot the tower before you spot the town. Kuantan 188 rises above the low rooftops of Jalan Besar, its lattice frame catching the last orange light as the Kuantan River slides past below.
 

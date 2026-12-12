@@ -24,7 +24,7 @@ place:
   name: Railay Beach
   address: 'Railay Beach, Ao Nang, Krabi, Thailand'
   rating: 4.4
-  userRatingsTotal: 5054
+  userRatingsTotal: 5209
   googleMapsUrl: >-
     https://maps.google.com/?cid=7050538811056541825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,7 +67,7 @@ faq:
       choppy boat crossings, though showers are usually brief.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

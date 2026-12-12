@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: washington-dc-united-states-botanic-garden
-srcHash: 'e04e51dd9251'
+srcHash: 'e29071594405'
 title: 'Jardín Botánico de Estados Unidos: guía de viaje de Washington D.C.'
-description: 'El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita todos los días de 10 a 17 h. 4.8★ (18.829 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita todos los días de 10 a 17 h. 4.8★ (18.897 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita todos los días de 10 a 17 h. Los fines de semana se llena rápido, así que conviene ir entre las 10 y las 11 de la mañana, justo tras la apertura, si se quiere disfrutar a solas de la jungla de cristal del Invernadero. Se trata de una parada muy popular, por lo que hay que contar con bastante afluencia al mediodía los sábados y domingos, y reservar entre 60 y 90 minutos para la visita.
 faq:
   - q: ¿Es gratuita la entrada al Jardín Botánico de Estados Unidos?

@@ -2,7 +2,7 @@
 title: 'Islamic Arts Museum Malaysia: Kuala Lumpur Travel Guide'
 description: >-
   The Islamic Arts Museum Malaysia sits in the Perdana Botanical Gardens area of
-  Kuala Lumpur, open daily 9:30am–6pm. 4.7★ (5,955 reviews) — what visitors say,
+  Kuala Lumpur, open daily 9:30am–6pm. 4.7★ (6,120 reviews) — what visitors say,
   hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
@@ -32,7 +32,7 @@ place:
     Islamic Arts Museum Malaysia, Jalan Lembah, Tasik Perdana, 50480 Kuala
     Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
   rating: 4.7
-  userRatingsTotal: 5955
+  userRatingsTotal: 6120
   googleMapsUrl: >-
     https://maps.google.com/?cid=8999738247126300043&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       through the Perdana Botanical Gardens, making for a full half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 You climb the museum's ramp expecting another marble lobby, and instead the roofline stops you first, a rippling blue-and-turquoise tiled dome overhead, cut by shafts of natural light. That dome, visible from the entrance courtyard, is your first clue this isn't a dusty relics hall. It's one of the best-designed museum spaces in Southeast Asia, and it knows it.
 

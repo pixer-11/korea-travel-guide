@@ -3,7 +3,7 @@ title: 'Borneo Cultures Museum: Kuching Travel Guide (4.7★)'
 description: >-
   The Borneo Cultures Museum, on Jalan Tun Abang Haji Openg in central Kuching,
   is one of Malaysia's best-executed museums — five sprawling floors covering
-  Sarawak's indigenous cultures, wildlife and archaeology. 4.7★ (4,698 reviews)
+  Sarawak's indigenous cultures, wildlife and archaeology. 4.7★ (4,853 reviews)
   — what visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
@@ -31,7 +31,7 @@ place:
   name: Borneo Cultures Museum
   address: 'Jalan Tun Abang Haji Openg, 93400 Kuching, Sarawak, Malaysia'
   rating: 4.7
-  userRatingsTotal: 4698
+  userRatingsTotal: 4853
   googleMapsUrl: >-
     https://maps.google.com/?cid=8767006205871787343&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 
 ## Why it's worth your time

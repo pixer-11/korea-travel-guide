@@ -3,7 +3,7 @@ title: 'Alaaddin Hill Park: Konya Travel Guide (4.4★)'
 description: >-
   Alaaddin Hill Park (Alaaddin Tepesi) is a mound-top park in the heart of
   Konya's Selçuklu district, wrapped around the ruins of the Seljuk Alaaddin
-  Mosque and a stubby fragment of the old Seljuk palace. 4.4★ (26,281 reviews) —
+  Mosque and a stubby fragment of the old Seljuk palace. 4.4★ (26,597 reviews) —
   what visitors say, hours, and tips.
 country: Turkey
 region: Konya
@@ -29,7 +29,7 @@ place:
   name: Alaaddin Hill Park
   address: 'Hamidiye Mh, 42060 Selçuklu/Konya, Türkiye'
   rating: 4.4
-  userRatingsTotal: 26281
+  userRatingsTotal: 26597
   googleMapsUrl: >-
     https://maps.google.com/?cid=3900037686219802288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       uphill from the Mevlana Museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 ## Why go
 

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hue-thien-mu-pagoda
-srcHash: 'cfb4b220f694'
+srcHash: '3953eaa2a5e2'
 title: 'Pagoda Thien Mu: Guía de Viaje de Hue (4.6★)'
-description: 'La Pagoda Thien Mu se alza en la orilla norte del río Perfume, en Kim Long, a unos 5 km al oeste de la Ciudadela Imperial de Hue, y abre todos los días de 7:00 a 17:30. 4.6★ (20.134 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Pagoda Thien Mu se alza en la orilla norte del río Perfume, en Kim Long, a unos 5 km al oeste de la Ciudadela Imperial de Hue, y abre todos los días de 7:00 a 17:30. 4.6★ (20.642 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Pagoda Thien Mu se alza en la orilla norte del río Perfume, en Kim Long, a unos 5 km al oeste de la Ciudadela Imperial de Hue, y abre todos los días de 7:00 a 17:30. Conviene llegar justo a la apertura, entre las 7:00 y las 9:00, el momento más tranquilo tanto entre semana como los fines de semana, ya que los autobuses turísticos llenan el recinto de 10:00 a 17:00. Calcule entre 45 minutos y una hora para la visita, más si llega en barco por el río.
 faq:
   - q: ¿Cuál es el horario de la Pagoda Thien Mu?

@@ -3,7 +3,7 @@ title: 'Komodo National Park: Travel Guide (4.6★)'
 description: >-
   Komodo National Park, in East Nusa Tenggara, is best visited on a multi-day
   boat trip from Labuan Bajo covering Komodo and Rinca islands for dragon treks,
-  plus Padar Island and Pink Beach for snorkeling. 4.6★ (7,161 reviews) — what
+  plus Padar Island and Pink Beach for snorkeling. 4.6★ (7,189 reviews) — what
   visitors say, hours, and tips.
 country: Indonesia
 region: Komodo
@@ -21,7 +21,7 @@ place:
   name: Komodo National Park
   address: 'East Nusa Tenggara, Indonesia'
   rating: 4.6
-  userRatingsTotal: 7161
+  userRatingsTotal: 7189
   googleMapsUrl: >-
     https://maps.google.com/?cid=12799519898554388834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       Island has a larger dragon population — many multi-day trips visit both.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

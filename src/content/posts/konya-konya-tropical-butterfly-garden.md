@@ -3,7 +3,7 @@ title: 'Konya Tropical Butterfly Garden: Travel Guide (4.6★)'
 description: >-
   Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya)
   is a glass-domed tropical park where thousands of free-flying butterflies
-  drift through humid, plant-choked air alongside an insect museum. 4.6★ (30,017
+  drift through humid, plant-choked air alongside an insect museum. 4.6★ (30,634
   reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Konya
@@ -22,7 +22,7 @@ place:
   name: Konya Tropical Butterfly Garden
   address: 'Parsana, İsmail Kaya Cd. NO:244, 42250 Selçuklu/Konya, Türkiye'
   rating: 4.6
-  userRatingsTotal: 30017
+  userRatingsTotal: 30634
   googleMapsUrl: >-
     https://maps.google.com/?cid=4195485712108175799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

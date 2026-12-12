@@ -4,7 +4,7 @@ description: >-
   Wat Kaew Korawaram is Krabi Town's showpiece Buddhist temple, a short walk or
   tuk-tuk ride from the riverside market — famous for its gleaming
   white-and-gold ordination hall and the giant golden Buddha statue on the
-  hillside behind it. 4.6★ (356 reviews) — what visitors say, hours, and tips.
+  hillside behind it. 4.6★ (376 reviews) — what visitors say, hours, and tips.
 country: Thailand
 region: Krabi
 category: attraction
@@ -30,13 +30,13 @@ place:
     ถนนอิศรา Krabi, Tambon Pak Nam, Amphoe Mueang Krabi, Chang Wat Krabi 81000,
     Thailand
   rating: 4.6
-  userRatingsTotal: 356
+  userRatingsTotal: 376
   googleMapsUrl: >-
     https://maps.google.com/?cid=4145200940836364642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 8.0632606
   lng: 98.9141363
-  phone: '+66 93 648 2206'
+  phone: +66 93 648 2206
   openingHours:
     - 'Monday: 8:00 AM – 4:30 PM'
     - 'Tuesday: 8:00 AM – 4:30 PM'
@@ -81,7 +81,7 @@ faq:
       make the outdoor staircases slippery.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

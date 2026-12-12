@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: komodo-pink-beach
-srcHash: '1e8468b0c0e5'
+srcHash: '3aa5bb2208db'
 title: 'Playa Rosa (Pink Beach): guía de viaje a Komodo (4,9★)'
-description: 'La Playa Rosa se encuentra dentro del Parque Nacional de Komodo y solo se puede llegar en barco, normalmente como parada dentro de un itinerario en liveaboard o excursión de un día por Komodo/Rinca que sale de Labuan Bajo. 4,9★ (876 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Playa Rosa se encuentra dentro del Parque Nacional de Komodo y solo se puede llegar en barco, normalmente como parada dentro de un itinerario en liveaboard o excursión de un día por Komodo/Rinca que sale de Labuan Bajo. 4,9★ (940 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Playa Rosa se encuentra dentro del Parque Nacional de Komodo y solo se puede llegar en barco, normalmente como parada dentro de un itinerario en liveaboard o excursión de un día por Komodo/Rinca que sale de Labuan Bajo. Conviene ir temprano o planificar según los datos de afluencia: los fines de semana se llena entre las 8:00 y las 13:00, mientras que las tardes-noches entre semana (18:00-22:00) y las tardes de fin de semana (después de las 13:00) son mucho más tranquilas. Lleve calzado de agua, equipo de esnórquel y efectivo, ya que en la arena no hay tiendas ni instalaciones.'
 faq:
   - q: ¿Cómo se llega a la Playa Rosa en Komodo?

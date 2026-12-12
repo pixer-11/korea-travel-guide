@@ -3,7 +3,7 @@ title: 'Pink Beach: Komodo Travel Guide (4.9★)'
 description: >-
   Pink Beach sits inside Komodo National Park and is reachable only by boat,
   usually as a stop on a Komodo/Rinca liveaboard or day-trip itinerary out of
-  Labuan Bajo. 4.9★ (876 reviews) — what visitors say, hours, and tips.
+  Labuan Bajo. 4.9★ (940 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Komodo
 category: hidden-gem
@@ -26,7 +26,7 @@ place:
   name: Pink Beach
   address: '8HV5+HPJ, Komodo, West Manggarai Regency, East Nusa Tenggara, Indonesia'
   rating: 4.9
-  userRatingsTotal: 876
+  userRatingsTotal: 940
   googleMapsUrl: >-
     https://maps.google.com/?cid=10064465412188913822&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -105,7 +105,7 @@ faq:
       snorkelling, and photos before the boat moves to the next site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 ## Why Pink Beach is worth the boat ride
 

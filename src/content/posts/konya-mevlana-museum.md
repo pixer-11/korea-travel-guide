@@ -2,7 +2,7 @@
 title: 'Mevlana Museum: Konya Travel Guide (4.7★)'
 description: >-
   The Mevlana Museum, the mausoleum and dervish lodge of Rumi, opens daily from
-  9am to 6:30pm. 4.7★ (75,899 reviews) — what visitors say, hours, and tips.
+  9am to 6:30pm. 4.7★ (77,291 reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: attraction
@@ -25,7 +25,7 @@ place:
   name: Mevlana Museum
   address: 'Aziziye, Mevlana Cd. No:1, 42030 Karatay/Konya, Türkiye'
   rating: 4.7
-  userRatingsTotal: 75899
+  userRatingsTotal: 77291
   googleMapsUrl: >-
     https://maps.google.com/?cid=9528404627959747600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       mausoleum hall. It's a working shrine as well as a museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

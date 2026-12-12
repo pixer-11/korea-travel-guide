@@ -2,7 +2,7 @@
 title: 'Victoria Memorial: Kolkata Travel Guide (4.6★)'
 description: >-
   Victoria Memorial is Kolkata's grand white-marble monument-turned-museum in
-  the Maidan, open Tuesday to Sunday, 10am–6pm (closed Monday). 4.6★ (91,892
+  the Maidan, open Tuesday to Sunday, 10am–6pm (closed Monday). 4.6★ (93,423
   reviews) — what visitors say, hours, and tips.
 country: India
 region: Kolkata
@@ -23,7 +23,7 @@ place:
     Victoria Memorial Hall, 1, Queens Way, Maidan, Kolkata, West Bengal 700071,
     India
   rating: 4.6
-  userRatingsTotal: 91892
+  userRatingsTotal: 93423
   googleMapsUrl: >-
     https://maps.google.com/?cid=51018321950381923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       walking or short-cab distance and pair well with a Maidan morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

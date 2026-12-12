@@ -3,7 +3,7 @@ title: 'Indian Museum: Kolkata Travel Guide (4.5★)'
 description: >-
   The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest
   museum, worth two to three hours for its Egyptian mummy, meteorite collection
-  and Bharhut Buddhist railings. 4.5★ (57,744 reviews) — what visitors say,
+  and Bharhut Buddhist railings. 4.5★ (58,654 reviews) — what visitors say,
   hours, and tips.
 country: India
 region: Kolkata
@@ -33,7 +33,7 @@ place:
     27, Jawaharlal Nehru Rd, Colootola, New Market Area, Dharmatala, Taltala,
     Kolkata, West Bengal 700016, India
   rating: 4.5
-  userRatingsTotal: 57744
+  userRatingsTotal: 58654
   googleMapsUrl: >-
     https://maps.google.com/?cid=11517681280649857964&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       shopping, while the Victoria Memorial is a quick cab ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

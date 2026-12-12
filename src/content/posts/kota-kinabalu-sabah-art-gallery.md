@@ -2,7 +2,7 @@
 title: 'Sabah Art Gallery: Kota Kinabalu Travel Guide (4.4★)'
 description: >-
   Sabah Art Gallery sits on Jalan Shantung in Kota Kinabalu, open 9am–4pm daily
-  except Monday. 4.4★ (794 reviews) — what visitors say, hours, and tips.
+  except Monday. 4.4★ (817 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Kota Kinabalu
 category: attraction
@@ -29,7 +29,7 @@ place:
   name: Sabah Art Gallery
   address: '14, Jalan Shantung, 88300 Kota Kinabalu, Sabah, Malaysia'
   rating: 4.4
-  userRatingsTotal: 794
+  userRatingsTotal: 817
   googleMapsUrl: >-
     https://maps.google.com/?cid=10050336172824923218&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       you want to combine art with the region's natural history and ethnography.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

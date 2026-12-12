@@ -3,33 +3,40 @@ title: 'Eco Park: Kolkata Travel Guide (4.5★)'
 description: >-
   Eco Park (officially Prakriti Tirtha) in New Town is Kolkata's biggest urban
   park — a 480-acre spread of lakes, gardens, boating and cycling trails, plus
-  mini replicas of world landmarks. 4.5★ (182,739 reviews) — what visitors say,
+  mini replicas of world landmarks. 4.5★ (183,410 reviews) — what visitors say,
   hours, and tips.
 country: India
 region: Kolkata
 category: attraction
 pubDate: '2026-08-17T08:10:34.759Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Eco_Park_Promenade_%2825_February_2024%29.jpg/1920px-Eco_Park_Promenade_%2825_February_2024%29.jpg
-  credit: 'Photo: This photograph is created by Sbb1413. / Wikimedia Commons (CC BY 4.0)'
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Eco_Park_Promenade_%2825_February_2024%29.jpg/1920px-Eco_Park_Promenade_%2825_February_2024%29.jpg
+  credit: >-
+    Photo: This photograph is created by Sbb1413. / Wikimedia Commons (CC BY
+    4.0)
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Eco_Park_Promenade_(25_February_2024).jpg
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Eco_Park_Promenade_(25_February_2024).jpg
   focus:
     x: 50
     'y': 50
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Eco_Park_%2825_February_2024%29.jpg/1920px-Eco_Park_%2825_February_2024%29.jpg
-    credit: 'Photo: This photograph is created by Sbb1413. / Wikimedia Commons (CC BY 4.0)'
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Eco_Park_%2825_February_2024%29.jpg/1920px-Eco_Park_%2825_February_2024%29.jpg
+    credit: >-
+      Photo: This photograph is created by Sbb1413. / Wikimedia Commons (CC BY
+      4.0)
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Eco_Park_(25_February_2024).jpg
+    source: 'https://commons.wikimedia.org/wiki/File:Eco_Park_(25_February_2024).jpg'
 place:
   id: ChIJb1sq4kR1AjoRZefrzpDLKvI
   name: Eco Park
   address: >-
     Major Arterial Road(South-East, Biswa Bangla Sarani, AA II, Deshbandhu
-    Nagar, Newtown, Kolkata, Ghuni, West Bengal 700161, India
+    Nagar, New Town, Kolkata, Ghuni, West Bengal 700161, India
   rating: 4.5
-  userRatingsTotal: 182739
+  userRatingsTotal: 183410
   googleMapsUrl: >-
     https://maps.google.com/?cid=17449983529007703909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -76,7 +83,7 @@ faq:
       or a payment card.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why Eco Park is worth the trip

@@ -3,7 +3,7 @@ title: 'Tomb of Mevlana Rumi: Konya Travel Guide (4.9★)'
 description: >-
   The Tomb of Mevlana Rumi (the Mevlana Museum) in Konya's Karatay district is
   open daily 9am–4:40pm, Mondays from 10am, and needs about 60–90 minutes. 4.9★
-  (241 reviews) — what visitors say, hours, and tips.
+  (248 reviews) — what visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: attraction
@@ -23,7 +23,7 @@ place:
   name: Tomb of Mevlana Rumi
   address: 'Aziziye, Şht. Nazım Bey Cd. No:2, 42030, 42030 Karatay/Konya, Türkiye'
   rating: 4.9
-  userRatingsTotal: 241
+  userRatingsTotal: 248
   googleMapsUrl: >-
     https://maps.google.com/?cid=7175786534678936181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       entering the tomb chamber.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 You spot the dome before you spot the entrance (a ribbed cone of turquoise tile rising above Karatay's rooftops, catching the light differently depending on whether it's 9am haze or late-afternoon sun. That's the Kubbe-i Hadra, the "Green Dome," and it marks the resting place of Jalal ad-Din Muhammad Rumi, the 13th-century poet and mystic whose followers founded the Mevlevi order) the "whirling dervishes."

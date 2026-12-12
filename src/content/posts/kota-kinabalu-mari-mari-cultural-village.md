@@ -29,7 +29,7 @@ place:
   name: Mari Mari Cultural Village
   address: 'Road, Jalan Kionsom, Inanam, 88450 Kota Kinabalu, Sabah, Malaysia'
   rating: 4.7
-  userRatingsTotal: 3998
+  userRatingsTotal: 4071
   googleMapsUrl: >-
     https://maps.google.com/?cid=4270562597201813531&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       price.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 
 ## Why go

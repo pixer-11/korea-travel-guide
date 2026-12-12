@@ -25,13 +25,13 @@ place:
   name: Wat Tham Suea
   address: '35 Tambon Krabi Noi, Amphoe Mueang Krabi, Chang Wat Krabi 81000, Thailand'
   rating: 4.6
-  userRatingsTotal: 13933
+  userRatingsTotal: 14350
   googleMapsUrl: >-
     https://maps.google.com/?cid=6104414347015522321&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 8.1239259
   lng: 98.92513100000001
-  phone: '+66 88 792 6519'
+  phone: +66 88 792 6519
   openingHours:
     - 'Monday: 6:00 AM – 6:00 PM'
     - 'Tuesday: 6:00 AM – 6:00 PM'
@@ -77,7 +77,7 @@ faq:
       Early morning, close to opening (around 5-6am), during the dry season from
       November to March, to avoid heat, crowds, and slick steps.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 ## Why go
 

@@ -3,7 +3,7 @@ title: 'Thean Hou Temple: Kuala Lumpur Travel Guide (4.6★)'
 description: >-
   Thean Hou Temple is a six-tiered Buddhist-Taoist temple on Robson Heights,
   open daily 8am–8pm, best visited on a weekday or right at 8am on weekends
-  before the 10am–8pm crowd surge hits. 4.6★ (16,791 reviews) — what visitors
+  before the 10am–8pm crowd surge hits. 4.6★ (17,420 reviews) — what visitors
   say, hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
@@ -32,7 +32,7 @@ place:
     65, Persiaran Endah, Taman Persiaran Desa, 50460 Kuala Lumpur, Wilayah
     Persekutuan Kuala Lumpur, Malaysia
   rating: 4.6
-  userRatingsTotal: 16791
+  userRatingsTotal: 17420
   googleMapsUrl: >-
     https://maps.google.com/?cid=15823561113861941612&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -102,7 +102,7 @@ faq:
       of worship, and remove hats before entering the main prayer hall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-12'
 ---
 ## First impression
 

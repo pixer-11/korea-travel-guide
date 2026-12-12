@@ -2,7 +2,7 @@
 title: 'Dakshineswar Kali Temple: Kolkata Travel Guide (4.7★)'
 description: >-
   Dakshineswar Kali Temple sits on the Hooghly's east bank in north Kolkata,
-  open daily 5–12:30pm and 3:30–7:30pm. 4.7★ (103,394 reviews) — what visitors
+  open daily 5–12:30pm and 3:30–7:30pm. 4.7★ (105,330 reviews) — what visitors
   say, hours, and tips.
 country: India
 region: Kolkata
@@ -30,7 +30,7 @@ place:
   name: Dakshineswar Kali Temple
   address: 'Dakshineswar, Kolkata, West Bengal 700035, India'
   rating: 4.7
-  userRatingsTotal: 103394
+  userRatingsTotal: 105330
   googleMapsUrl: >-
     https://maps.google.com/?cid=18420708668840369484&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       natural pairing for a half-day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-07'
+updatedDate: '2026-12-12'
 ---
 ## Why go
 
