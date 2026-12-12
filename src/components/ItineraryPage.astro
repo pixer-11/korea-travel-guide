@@ -375,6 +375,8 @@ const coverImage = mosaic[0]?.src;
   localized={true}
   localizedLangs={availableLangs}
   suppressPopup={true}
+  searchRegion={d.city}
+  searchCountry={d.country}
 >
   <article class="article wrap itin-page" data-itin-page data-slug={itinerary.id}
     data-clash-none={u('clashNone')} data-clash-n={u('clashN')} data-clash-tip={u('clashTip')} data-day-word={t('itin.day')}

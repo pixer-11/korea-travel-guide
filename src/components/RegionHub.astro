@@ -244,7 +244,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
 
 ---
 
-<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} jsonLd={jsonLd} localized={true} noindex={hubNoindex}>
+<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} jsonLd={jsonLd} localized={true} searchRegion={region} searchCountry={country} noindex={hubNoindex}>
   <section class:list={['page-hero', 'rh-hero', { 'page-hero--photo': heroSrc, 'rh-hero--photo': heroSrc }]}>
     {heroSrc && (
       <img

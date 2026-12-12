@@ -381,6 +381,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
 ---
 
 <BaseLayout
+  siteSearch={false}
   title={H('metaTitle')}
   description={H('metaDesc', { c: live.length })}
   image={cover?.data.heroImage?.url}

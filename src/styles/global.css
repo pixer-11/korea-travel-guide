@@ -1104,6 +1104,15 @@ html[lang^='zh'] .cover-inner h1 {
 .sr-t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sr-s { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
 .search-empty { padding: 0.9rem 1rem; color: var(--muted); font-size: 0.9rem; }
+/* Every page's search box (2026-12-12), a slim strip under the sticky header.
+   Same box and results as the hero's, smaller and quieter; the results panel
+   still floats over the page below. */
+.sitewide-search { border-bottom: 1px solid var(--line-soft); padding: 0.55rem 0; }
+.site-search--bar { max-width: 640px; margin: 0 auto; }
+.site-search--bar .search-ico { top: 50%; transform: translateY(-50%); left: 0.9rem; }
+.site-search--bar .search-input { padding: 0.55rem 0.9rem 0.55rem 2.5rem; border: 1px solid #ddd3c2; box-shadow: 0 2px 8px rgba(0,0,0,0.06); font-size: 1rem; }
+.site-search--bar .search-results { top: calc(100% + 6px); }
+@media print { .sitewide-search { display: none; } }
 @media (prefers-reduced-motion: reduce) { .wall-row { animation: none; } }
 
 /* Latest stories */

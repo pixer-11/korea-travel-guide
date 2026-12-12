@@ -2,9 +2,15 @@
 // Client-side search over the build-time index (/search.json). Type a country,
 // city, or place name and jump straight to it.
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
+import { localizePlace } from '../i18n/places';
 
-interface Props { placeholder?: string }
-const { placeholder = 'Search a country, city, or place…' } = Astro.props;
+// `bar`: the slim box every page carries under the header (owner, 2026-12-12:
+// "모든 페이지에 검색란"). `region`/`country` (English names) scope it: on a
+// place's page, that place's results sort first — the index already carries
+// each item's localized "Region, Country" in `s`, so the scope is matched on
+// the same localized strings and the index needs no new field.
+interface Props { placeholder?: string; variant?: 'hero' | 'bar'; region?: string; country?: string }
+const { placeholder = 'Search a country, city, or place…', variant = 'hero', region, country } = Astro.props;
 // The visible placeholder arrives already localized; the aria-label was
 // hardcoded English, so a screen reader on /ja/ announced this field in a
 // language the rest of the page is not in.
@@ -15,12 +21,15 @@ const t = useTranslations(lang);
 // and "서울" on /ko/ found nothing. Labels and the empty message travel as data
 // attributes because the client script cannot call t().
 const indexUrl = lang === 'en' ? '/search.json' : `/${lang}/search.json`;
+const scopeCountry = country ? localizePlace(country, lang) : '';
+const scopeRegion = region && region !== country ? localizePlace(region, lang) : '';
 const labels = JSON.stringify({
   Country: t('search.kind.Country'), City: t('search.kind.City'), Itinerary: t('search.kind.Itinerary'), Event: t('search.kind.Event'), Guide: t('search.kind.Guide'),
   ended: t('search.ended'), empty: t('search.empty'),
 });
 ---
-<div class="site-search" data-search data-index={indexUrl} data-labels={labels}>
+<div class:list={['site-search', { 'site-search--bar': variant === 'bar' }]} data-search data-index={indexUrl} data-labels={labels}
+  data-scope-region={scopeRegion || undefined} data-scope-country={scopeCountry || undefined}>
   <svg class="search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
   <input type="search" class="search-input" placeholder={placeholder} autocomplete="off" spellcheck="false" aria-label={t('a11y.searchInput')} />
   <div class="search-results" role="listbox" hidden></div>
@@ -28,6 +37,7 @@ const labels = JSON.stringify({
 
 <script>
   import { isOver } from '../lib/evDay';
+  import { scopeOf } from '../lib/searchScope.mjs';
   document.querySelectorAll('[data-search]').forEach((box) => {
     const input = box.querySelector('.search-input') as HTMLInputElement;
     const panel = box.querySelector('.search-results') as HTMLElement;
@@ -36,6 +46,8 @@ const labels = JSON.stringify({
     const indexUrl = (box as HTMLElement).dataset.index || '/search.json';
     let labels: Record<string, string> = {};
     try { labels = JSON.parse((box as HTMLElement).dataset.labels || '{}'); } catch { labels = {}; }
+    const scopeR = (box as HTMLElement).dataset.scopeRegion || '';
+    const scopeC = (box as HTMLElement).dataset.scopeCountry || '';
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c] as string));
 
     async function load() {
@@ -75,9 +87,12 @@ const labels = JSON.stringify({
       const starts = (i: { t: string; a?: string; s: string; k: string }) =>
         i.t.toLowerCase().startsWith(query) || (i.a ?? '').toLowerCase().startsWith(query)
         || (i.k === 'Itinerary' && i.s.toLowerCase().startsWith(query)) ? 0 : 1;
+      // On a place's page that place comes first, then its country, then the
+      // rest of the world (owner, 2026-12-12; rules in lib/searchScope).
+      const scope = (i: { t: string; s: string; k: string }) => scopeOf(i, scopeR, scopeC);
       const hits = index
         .filter(has)
-        .sort((a, b) => (over(a) ? 1 : 0) - (over(b) ? 1 : 0) || starts(a) - starts(b) || rankOf(a) - rankOf(b) || a.t.length - b.t.length)
+        .sort((a, b) => (over(a) ? 1 : 0) - (over(b) ? 1 : 0) || scope(a) - scope(b) || starts(a) - starts(b) || rankOf(a) - rankOf(b) || a.t.length - b.t.length)
         .slice(0, 8);
       if (!hits.length) {
         panel.innerHTML = `<div class="search-empty">${esc(labels.empty || 'No matches — try a country or city.')}</div>`;
