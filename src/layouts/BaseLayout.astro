@@ -415,6 +415,26 @@ const orgLd = {
       })();
     </script>
     <script is:inline>
+      // Stamp /go/klook links the moment a reader presses one (worker/index.mjs
+      // freshClickStamp, 2026-12-12): the relay only records an affiliate
+      // click for a stamped link, so hrefs replayed by bots straight from the
+      // HTML no longer count as Klook clicks. pointerdown covers mouse and touch
+      // (long-press "open in new tab" too), keydown covers Enter.
+      (function () {
+        function stamp(e) {
+          var a = e.target && e.target.closest && e.target.closest('a[href*="/go/klook"]');
+          if (!a) return;
+          try {
+            var u = new URL(a.getAttribute('href'), location.href);
+            if (u.origin !== location.origin || !/^\/go\/klook\/?$/.test(u.pathname)) return;
+            u.searchParams.set('k', Date.now().toString(36));
+            a.setAttribute('href', u.pathname + u.search);
+          } catch (_) {}
+        }
+        ['pointerdown', 'keydown', 'click', 'auxclick', 'contextmenu'].forEach(function (type) {
+          document.addEventListener(type, stamp, true);
+        });
+      })();
       // Outbound affiliate-click tracking. Fires to whatever analytics is present
       // (GA4/gtag, Plausible, or dataLayer) — a harmless no-op until one is added,
       // so we can measure which CTAs/widgets actually drive booking clicks.

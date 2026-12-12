@@ -13,7 +13,7 @@ const go = async (to, country) => {
   // A reader's click (browser UA + one of our pages as Referer) — since 10-18
   // anything else skips the affiliate redirect (isReaderClick, klook-relay.test).
   const reader = { 'user-agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)', referer: 'https://wanderatlasguides.com/zh/posts/seoul-gyeongbokgung-palace/' };
-  const req = new Request(`https://wanderatlasguides.com/go/klook/?to=${encodeURIComponent(to)}`, { headers: country ? { ...reader, 'cf-ipcountry': country } : reader });
+  const req = new Request(`https://wanderatlasguides.com/go/klook/?to=${encodeURIComponent(to)}&k=${Date.now().toString(36)}`, { headers: country ? { ...reader, 'cf-ipcountry': country } : reader });
   const r = await worker.fetch(req, { ASSETS: { fetch: async () => new Response('', { status: 404 }) } });
   return new URL(r.headers.get('location')).searchParams.get('k_site');
 };

@@ -49,7 +49,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
-          EVENTS_PER_COUNTRY: '4'
+          # Per-country cap: data/publish-throttle.json eventsPerCountry (weekly autopilot).
         run: node scripts/discover-events.mjs
 
       # Live guides starting within 45 days, each checked again every 21 days

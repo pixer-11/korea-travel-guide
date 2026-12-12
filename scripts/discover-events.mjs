@@ -60,6 +60,15 @@ const POSTS_DIR = join(ROOT, 'src', 'content', 'posts');
 const COUNTRIES_FILE = join(ROOT, 'data', 'countries.json');
 const PUBLISHED_FILE = join(ROOT, 'data', 'published.json');
 
+function eventsPerCountryFromThrottle() {
+  try {
+    const n = Number(JSON.parse(readFileSync(join(ROOT, 'data', 'publish-throttle.json'), 'utf8')).eventsPerCountry);
+    return Number.isInteger(n) && n >= 0 && n <= 10 ? n : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
 // How many candidates one search may return. Raising it costs nothing per run.
@@ -70,7 +79,11 @@ const MAX_CANDIDATES = Number(process.env.MAX_CANDIDATES ?? 8);
 // quota, so they cost nothing that the daily publish needs. Two per country was
 // the tightest cap on our best-performing page type; four is not a volume push,
 // it is the mix following the numbers.
-const EVENTS_PER_COUNTRY = Number(process.env.EVENTS_PER_COUNTRY ?? 4);
+// Since 2026-12-12 the weekly autopilot (scripts/auto-throttle.mjs) sets this in
+// data/publish-throttle.json `eventsPerCountry`, inside 2..4, on cost alone:
+// events stay the cheapest click, so they are the last producer cut. An env
+// value still wins for a one-off manual run.
+const EVENTS_PER_COUNTRY = Number(process.env.EVENTS_PER_COUNTRY ?? eventsPerCountryFromThrottle() ?? 4);
 // Candidates verified per country beyond the cap, so one that fails its check
 // can be replaced by the next on the list (lib/event-verify, 12-01).
 const VERIFY_SPARE = 2;

@@ -1,6 +1,7 @@
 {
   "postsPerRun": 5,
   "backfillPerRun": 25,
+ "eventsPerCountry": 4,
   "setAt": "2026-09-09",
   "revisitAt": "2026-10-07",
   "reason": "RESTORED on 2026-09-09 by the rule pre-registered on 2026-08-28, one day before its own revisitAt, because the crawl-stats axis it told us to read FIRST came back decisive. Googlebot's requests to this site: 3,657/day (07-21..31) -> 784 (08-01..12) -> 162 (08-13..26, just before the throttle) -> 81 (08-27..09-07, under it). The throttle halved an already-collapsing crawl rate, which is the 'backfired' threshold verbatim: the experiment cost freshness signal without draining the queue. The queue did not drain either - 'Discovered - currently not indexed' went 5,036 -> 6,544 and total not-indexed 7,993 -> 9,549 while indexed slipped 5,229 -> 5,207, which is the 'intakeWasNotTheConstraint' threshold. Two axes, one answer. The throttle was honestly applied (5 posts/day since 09-01, verified from pubDates), so 'throttleNotApplied' does not explain it.",

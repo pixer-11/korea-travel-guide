@@ -39,11 +39,21 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/audit-index-coverage.mjs
+      # Weekly publish-volume autopilot (owner, 2026-12-12): moves postsPerRun
+      # and eventsPerCountry in data/publish-throttle.json by at most 1, inside
+      # fixed bounds, from the 30-day Claude bill and how many 30-90-day-old
+      # posts Google shows. A failure keeps last week's numbers.
+      - name: Adjust publish volume
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/auto-throttle.mjs
       - name: Commit coverage log
         run: |
           git config user.name "Korea Travel Guide"
           git config user.email "bot@wanderatlasguides.com"
-          git add data/logs/index-coverage.json
+          git add data/logs/index-coverage.json data/publish-throttle.json
           if git diff --cached --quiet; then
             echo "변화 없음 — 커밋 생략"
           else

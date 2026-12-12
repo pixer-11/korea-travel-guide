@@ -482,6 +482,24 @@ export function isReaderClick(request) {
   return !ref.pathname.startsWith('/go/');
 }
 
+// Was the link stamped by our page's own click handler (BaseLayout.astro)?
+//
+// 2026-12-12: the header test above no longer holds them back. Travelpayouts
+// counted 20.7k Klook clicks in November and 12.7k in December 1-12, with one
+// booking, while GA4 — which keeps every JS-running visitor, bots included —
+// saw 99 affiliate_click events in November and Plausible 43 in December 1-11.
+// So the clicks come from requests that never ran the click handler: hrefs
+// replayed with forged browser headers. The handler now adds k=<epoch ms in
+// base 36> the moment a reader presses the link; a replayed href has no k.
+// The window is wide (two days either side) so a reader with a wrong clock
+// still counts; it only stops an old stamped URL from being replayed forever.
+export function freshClickStamp(url, now = Date.now()) {
+  const raw = url?.searchParams?.get('k') || '';
+  if (!/^[0-9a-z]{7,10}$/.test(raw)) return false;
+  const t = parseInt(raw, 36);
+  return Number.isFinite(t) && Math.abs(now - t) <= 2 * 86400000;
+}
+
 async function handleKlookGo(request) {
   const reqUrl = new URL(request.url);
   const to = reqUrl.searchParams.get('to');
@@ -499,6 +517,7 @@ async function handleKlookGo(request) {
   const fallback = `https://affiliate.klook.com/redirect?aid=api%7C13694%7C-754088%7Cpid%7C754088&k_site=${encodeURIComponent(dest)}`;
   // Not a reader: straight to Klook, no affiliate redirect, no click minted.
   if (!isReaderClick(request)) return Response.redirect(dest, 302);
+  if (!freshClickStamp(reqUrl)) return Response.redirect(dest, 302);
   try {
     // The SubID rides on the request that MINTS the token — that fetch is the
     // click Travelpayouts records, so this is the only point where it can be
