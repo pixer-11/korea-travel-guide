@@ -19,6 +19,9 @@ on:
       force:
         description: 'true = send again today (fresh material + fresh posts)'
         required: false
+      dry_slugs:
+        description: 'comma-separated slugs: build each card and report its photo count only — nothing is sent, posted or saved'
+        required: false
 
 permissions:
   contents: write
@@ -46,7 +49,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: main
+          # A dry run (dry_slugs) checks the code it was dispatched on — a work
+          # branch — and writes nothing, so it needs no fresh main.
+          ref: ${{ inputs.dry_slugs && github.ref || 'main' }}
 
       - uses: actions/setup-node@v5
         with:
@@ -95,7 +100,13 @@ jobs:
           SOCIAL_TOKEN_KEY: ${{ secrets.SOCIAL_TOKEN_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-        run: node scripts/threads-daily.mjs ${{ inputs.force == 'true' && '--force' || '' }}
+          DRY_SLUGS: ${{ inputs.dry_slugs }}
+        run: |
+          if [ -n "$DRY_SLUGS" ]; then
+            for s in ${DRY_SLUGS//,/ }; do node scripts/threads-daily.mjs --dry "--slug=$s"; done
+          else
+            node scripts/threads-daily.mjs ${{ inputs.force == 'true' && '--force' || '' }}
+          fi
 
       - name: Commit state
         # always(): the script now exits red when a channel failed to post,
@@ -104,7 +115,9 @@ jobs:
         # forget a successful post and double-post it on the next attempt —
         # the exact opposite of what the red exit is for. The diff guard
         # below keeps failure-before-any-state runs a no-op.
-        if: always()
+        # Never on a dry run: it changed nothing, and its checkout may be a work
+        # branch that git-push-retry.sh would push onto main.
+        if: always() && !inputs.dry_slugs
         run: |
           git config user.name "content-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -119,7 +132,9 @@ jobs:
       # Committed on its own and last: a runner forgets everything, and this is the
       # only record of what this job spent on Claude.
       - name: Commit the Claude cost ledger
-        if: always()
+        # Never on a dry run: it changed nothing, and its checkout may be a work
+        # branch that git-push-retry.sh would push onto main.
+        if: always() && !inputs.dry_slugs
         run: |
           [ -f data/claude-cost.jsonl ] || exit 0
           git config user.name "content-bot"

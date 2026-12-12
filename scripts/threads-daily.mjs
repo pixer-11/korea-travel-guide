@@ -21,6 +21,7 @@ import { imageFetch } from './lib/image-fetch.mjs';
 import { socialCover, grade } from './lib/social-cover.mjs';
 import { sendTelegram, sendTelegramForm, telegramCreds } from './lib/telegram.mjs';
 import { buildIgCaption } from './lib/ig-caption.mjs';
+import { inMorningWindow } from './lib/social-window.mjs';
 
 const POSTS_DIR = 'src/content/posts';
 const STATE_FILE = 'data/threads-daily.json';
@@ -43,7 +44,11 @@ const state = (() => {
 // and let a second attempt through.
 const kstDay = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const FORCE = process.argv.includes('--force');
-if (!FORCE && state.lastSentDay === kstDay()) {
+// --dry (with --slug): build one post's slides and report how many real photos
+// it got, then stop — nothing is uploaded, sent, posted or saved. The way to
+// check a carousel change without a public post.
+const DRY = process.argv.includes('--dry');
+if (!FORCE && !DRY && state.lastSentDay === kstDay()) {
   // Material went out on an earlier attempt. The three-a-morning schedule now
   // ALSO carries the auto-posting (2026-08-27), so a later attempt's job is to
   // retry whatever channel has not posted yet — never to make new material.
@@ -59,6 +64,13 @@ if (!FORCE && state.lastSentDay === kstDay()) {
     }
   }
   console.log(`already sent today (${state.lastSentDay}) — skipping. Use --force to override.`);
+  process.exit(0);
+}
+
+// New material only in the morning (lib/social-window.mjs): GitHub's backup
+// crons arrive 10–15 h late, just after midnight KST, and used to post then.
+if (!FORCE && !DRY && !inMorningWindow()) {
+  console.log('outside the morning window (07:00–11:59 KST) — today\'s card waits for the morning run. Use --force to override.');
   process.exit(0);
 }
 
@@ -310,56 +322,88 @@ try {
   // actual names of the places.
   const looksLikeStreet = /(-(ro|gil|daero)|\b(street|road|avenue|lane|boulevard))\s*$/i.test(rawName);
   const venueName = !rawName || looksLikeStreet ? titleName : rawName;
-  const cands = [];
   // Landmarks/areas: Commons usually has several free shots of the same subject.
   // Featured/quality-assessed Commons files first: when the pool has a shot the
   // Wikimedia community itself flagged as excellent, it should lead.
   const rank = (arr) => arr.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
   const at = post.fm.place?.lat && post.fm.place?.lng
     ? { lat: post.fm.place.lat, lng: post.fm.place.lng } : null;
-  // EVENT posts search without the town and without the subject-name test:
-  // uploaders tag riders and circuits, not municipalities — "MotoGP … Alcañiz"
-  // returned one usable file while the bare event name returns pages of them,
-  // and the owner got a two-slide set for a race with hundreds of free photos.
-  // The event-mode vision gate below still judges every candidate.
   const isEvent = post.fm.category === 'event';
-  const q = isEvent ? venueName : `${venueName} ${region}`;
-  for (const c of rank(await commonsCandidates(q, 8, isEvent ? '' : venueName, isEvent ? null : at, { region: isEvent ? '' : region }))) {
-    cands.push({ url: c.url, credit: c.credit });
-  }
-  // Venues: the same Foursquare/Flickr sources the site's photo pipeline uses.
-  if (cands.length < 3) {
-    for (const c of await venuePhotoCandidates({
-      name: venueName, lat: post.fm.place?.lat, lng: post.fm.place?.lng,
-      near: `${region}, ${country}`, event: isEvent,
-    })) cands.push({ url: c.url, credit: c.credit });
-  }
-
   const seen = new Set([heroUrl]);
-  for (const c of cands) {
-    // Owner's spec (2026-07-31): 2-3 place photos + the closing name card.
-    // The title card is place photo #1, so up to two more real shots join it —
-    // a tighter set reads better than five slides of diminishing quality.
-    if (slides.length >= 3) break;           // 3 place photos + name card = 4 slides
-    if (!c.url || seen.has(c.url)) continue;
-    seen.add(c.url);
-    let v;
-    try {
-      v = await verifyGalleryImage({
-        url: c.url, heroUrl, name: venueName,
-        category: post.fm.category, region, country, eventMode: isEvent,
-      });
-    } catch { continue; }
-    if (!v?.ok) continue;
-    try {
-      // Same film grade as the cover so the carousel reads as one set.
-      const buf = await sharp(await grade(await fetchBuf(c.url)))
-        .composite([{ input: Buffer.from(CORNER_PIN) }])
-        .jpeg({ quality: 92, chromaSubsampling: "4:4:4" }).toBuffer();
-      slides.push(buf);
-      if (c.credit) slideCredits.push(c.credit);
-    } catch { /* skip unreadable image */ }
+  const added = {};
+  // Owner's spec (2026-07-31): 2-3 place photos + the closing name card.
+  // The title card is place photo #1, so up to two more real shots join it —
+  // a tighter set reads better than five slides of diminishing quality.
+  const addFrom = async (label, cands, judge) => {
+    for (const c of cands) {
+      if (slides.length >= 3) break;           // 3 place photos + name card = 4 slides
+      if (!c.url || seen.has(c.url)) continue;
+      seen.add(c.url);
+      let v;
+      try {
+        v = await verifyGalleryImage({ url: c.url, heroUrl, region, country, ...judge });
+      } catch { continue; }
+      if (!v?.ok) continue;
+      try {
+        // Same film grade as the cover so the carousel reads as one set.
+        const buf = await sharp(await grade(await fetchBuf(c.url)))
+          .composite([{ input: Buffer.from(CORNER_PIN) }])
+          .jpeg({ quality: 92, chromaSubsampling: "4:4:4" }).toBuffer();
+        slides.push(buf);
+        if (c.credit) slideCredits.push(c.credit);
+        added[label] = (added[label] || 0) + 1;
+      } catch { /* skip unreadable image */ }
+    }
+  };
+  const tryCommons = async (q, subject, near, opts) =>
+    rank(await commonsCandidates(q, 8, subject, near, opts)).map((c) => ({ url: c.url, credit: c.credit }));
+
+  if (isEvent) {
+    // EVENT posts search without the town and without the subject-name test:
+    // uploaders tag riders and circuits, not municipalities — "MotoGP … Alcañiz"
+    // returned one usable file while the bare event name returns pages of them.
+    // The event-mode vision gate still judges every candidate.
+    //
+    // 2026-12-12: 9 of the last 12 event cards went out with ONE photo (every
+    // non-event card had three). The search ran on the title — "Jason Mraz
+    // Bangkok 2026" — which names no Commons file; the hero itself had been
+    // found under the performer's name. So: the performer first, then the
+    // title as before, then the venue the post names, judged as a venue
+    // (a photo of BITEC Live is a true picture for "Dates, Tickets & Venue").
+    const eventJudge = { name: venueName, category: post.fm.category, eventMode: true };
+    const performer = String(post.fm.eventPerformer?.name || '').trim();
+    if (performer) await addFrom('performer', await tryCommons(performer, '', null, { region: '' }), eventJudge);
+    if (slides.length < 3) await addFrom('event', await tryCommons(venueName, '', null, { region: '' }), eventJudge);
+    const ev = String(post.fm.eventVenue || '').trim();
+    if (slides.length < 3 && ev) {
+      const venueCands = await tryCommons(`${ev} ${region}`, ev, at, { region });
+      if (venueCands.length < 3) {
+        for (const c of await venuePhotoCandidates({
+          name: ev, lat: post.fm.place?.lat, lng: post.fm.place?.lng, near: `${region}, ${country}`,
+        })) venueCands.push({ url: c.url, credit: c.credit });
+      }
+      await addFrom('venue', venueCands, { name: ev, category: 'event venue', eventMode: false });
+    }
+    // Still short: the event's own photo sources, as before.
+    if (slides.length < 3) {
+      await addFrom('event', (await venuePhotoCandidates({
+        name: venueName, lat: post.fm.place?.lat, lng: post.fm.place?.lng,
+        near: `${region}, ${country}`, event: true,
+      })).map((c) => ({ url: c.url, credit: c.credit })), eventJudge);
+    }
+  } else {
+    const judge = { name: venueName, category: post.fm.category, eventMode: false };
+    const cands = await tryCommons(`${venueName} ${region}`, venueName, at, { region });
+    // Venues: the same Foursquare/Flickr sources the site's photo pipeline uses.
+    if (cands.length < 3) {
+      for (const c of await venuePhotoCandidates({
+        name: venueName, lat: post.fm.place?.lat, lng: post.fm.place?.lng,
+        near: `${region}, ${country}`, event: false,
+      })) cands.push({ url: c.url, credit: c.credit });
+    }
+    await addFrom('place', cands, judge);
   }
+  console.log(`carousel: ${slides.length - (igImage ? 1 : 0)} extra photo(s) ${JSON.stringify(added)}`);
 } catch (e) { console.error('carousel photos skipped:', e.message); }
 
 // Closing brand card — always last, even when no extra photo was found.
@@ -391,6 +435,12 @@ const credit = slideCredits.length
   // CC BY / BY-SA licences on Commons photos ask that changes be indicated.
   ? '\n📷 ' + [...new Set(slideCredits)].map((c) => `${c} (edited)`).join('\n📷 ')
   : (post.fm.heroImage?.credit ? `\n📷 ${post.fm.heroImage.credit}` : '');
+if (DRY) {
+  const photos = Math.max(slides.length - (brandCard ? 1 : 0), 0);
+  console.log(`DRY ${post.slug}: ${photos} photo(s) + ${brandCard ? 'name card' : 'no name card'} — nothing uploaded, sent or saved`);
+  process.exit(0);
+}
+
 // -------- stage for auto-posting (2026-08-27) --------
 // Meta fetches images by public URL only, so the slides go into the existing
 // R2 bucket (served at /og/social/...) — live immediately, no site rebuild.
