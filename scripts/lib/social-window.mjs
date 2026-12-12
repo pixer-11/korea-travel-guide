@@ -1,17 +1,24 @@
-// When the daily social card may go out (2026-12-12, owner: "아침에 업로드되던
-//게 왜 최근 저녁에 올라가지?").
+// When a NEW daily social card may be made (2026-12-12, owner: "아침에
+// 업로드되던 게 왜 최근 저녁에 올라가지?" … "건너뛰라는 게 아니라 오전에 하루
+// 한 번씩 되도록").
 //
-// The morning run is dispatched at 07:30 KST by the social-alarm worker, with
-// GitHub's own crons (07:25 / 08:25 / 10:25 KST) as backups. GitHub delivered
-// those backups 10–15 hours late (12-10 15:27 UTC, 12-11 16:34 UTC, 12-12
-// 15:40 UTC) — just after midnight KST, when the day guard reads a NEW day and
-// let the late run post at once: 22:27, 23:34 and 22:40 in Vietnam, beating
-// the morning dispatch to it. New material is now made only inside the
-// morning window; a late run outside it leaves the day to the next morning.
-export const WINDOW_KST = { from: 7, to: 12 }; // 07:00–11:59 KST = 05:00–09:59 Vietnam
+// One card per KST day, posted in the morning. The social-alarm worker
+// dispatches this job at 07:30 KST (05:30 Vietnam) — it has fired every day
+// since 10-05 (69 of 69) — and GitHub's own crons (07:25 / 08:25 / 10:25 KST)
+// are backups. GitHub delivered those backups 10–15 hours late (12-10 15:27
+// UTC, 12-11 16:34 UTC, 12-12 15:40 UTC): just after midnight KST, when the
+// day guard reads a NEW day, so the late run made and posted the card at once
+// — 22:27, 23:34 and 22:40 in Vietnam — and the morning dispatch found the
+// day already done.
+//
+// So a new card is not made between midnight and 07:00 KST. Nothing is
+// skipped: the day's card still goes out, from the 07:30 morning dispatch a
+// few hours later. And if the morning attempts all fail, any later run that
+// same KST day still makes it — late beats missing.
+export const EARLIEST_KST_HOUR = 7; // 07:00 KST = 05:00 Vietnam
 
 /** @param {Date} [now] */
-export function inMorningWindow(now = new Date()) {
+export function newCardAllowed(now = new Date()) {
   const h = new Date(now.getTime() + 9 * 3600e3).getUTCHours();
-  return h >= WINDOW_KST.from && h < WINDOW_KST.to;
+  return h >= EARLIEST_KST_HOUR;
 }
