@@ -21,7 +21,7 @@ import { imageFetch } from './lib/image-fetch.mjs';
 import { socialCover, grade } from './lib/social-cover.mjs';
 import { sendTelegram, sendTelegramForm, telegramCreds } from './lib/telegram.mjs';
 import { buildIgCaption } from './lib/ig-caption.mjs';
-import { inMorningWindow } from './lib/social-window.mjs';
+import { newCardAllowed } from './lib/social-window.mjs';
 
 const POSTS_DIR = 'src/content/posts';
 const STATE_FILE = 'data/threads-daily.json';
@@ -67,10 +67,12 @@ if (!FORCE && !DRY && state.lastSentDay === kstDay()) {
   process.exit(0);
 }
 
-// New material only in the morning (lib/social-window.mjs): GitHub's backup
-// crons arrive 10–15 h late, just after midnight KST, and used to post then.
-if (!FORCE && !DRY && !inMorningWindow()) {
-  console.log('outside the morning window (07:00–11:59 KST) — today\'s card waits for the morning run. Use --force to override.');
+// No new card between midnight and 07:00 KST (lib/social-window.mjs): GitHub's
+// backup crons arrive 10–15 h late, just after midnight KST, and used to post
+// the day's card then — at night in Vietnam — ahead of the 07:30 morning run.
+// The card is not skipped; the morning run makes it.
+if (!FORCE && !DRY && !newCardAllowed()) {
+  console.log('before 07:00 KST — today\'s card is left to the morning run. Use --force to override.');
   process.exit(0);
 }
 
