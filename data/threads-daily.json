@@ -143,29 +143,28 @@
     "macau-taeyeon-concert-f-l-y-in-macau",
     "ninh-binh-cuc-phuong-jungle-paths-marathon",
     "bangkok-jason-mraz-bangkok-2026",
-    "yas-island-emirates-heritage-village"
+    "yas-island-emirates-heritage-village",
+    "singapore-chinese-new-year-river-hongbao-festival-singapore"
   ],
-  "lastSentDay": "2026-12-12",
+  "lastSentDay": "2026-12-13",
   "material": {
-    "day": "2026-12-12",
-    "slug": "yas-island-emirates-heritage-village",
-    "title": "Emirates Heritage Village: Abu Dhabi Travel Guide (4.3★)",
+    "day": "2026-12-13",
+    "slug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
+    "title": "Chinese New Year / River Hongbao Festival Singapore: Dates, Tickets & Venue (Singapore)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-12-yas-island-emirates-heritage-village-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-13-singapore-chinese-new-year-river-hongbao-festival-singapore-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-13-singapore-chinese-new-year-river-hongbao-festival-singapore-2.jpg"
     ],
-    "igCaption": "Barasti huts, a goat-hair Bedouin tent, and a falaj channel — all rebuilt on the Breakwater, staring straight at Abu Dhabi's glass sky\n\n#EmiratesHeritageVillage #AbuDhabi #UnitedArabEmirates #travelguide #travel\n📷 Photo: xiquinhosilva / Wikimedia Commons (CC BY 4.0) (edited)\n📷 Photo: Banja-Frans Mulder / Wikimedia Commons (CC BY 3.0) (edited)\n📷 Photo: giggel / Wikimedia Commons (CC BY 3.0) (edited)",
-    "thOption": "If offered gahwa (Arabic coffee) from a brass dallah at the craft workshops, would you know to take it with your right hand and shake the cup when you're done?",
-    "link": "https://wanderatlasguides.com/posts/yas-island-emirates-heritage-village/"
+    "igCaption": "Giant lanterns glow over Marina Bay, fireworks light up the countdown, and food stalls line the waterfront for free — Singapore's biggest Chinese New Year party has run since 1987. The 2027 edition welcomes the Year of the Goat around 6–7 February.\n\n#Singapore #events #RiverHongbao #MarinaBaySingapore #ChineseNewYearSG\n📷 Photo: Zarate123 / Wikimedia Commons (CC BY-SA 4.0) (edited)",
+    "thOption": "Countdown night packs the waterfront before fireworks, then empties out fast after the last burst. Would you brave the crowds for the countdown, or sneak in on a quieter weeknight for lantern photos?",
+    "link": "https://wanderatlasguides.com/posts/singapore-chinese-new-year-river-hongbao-festival-singapore/"
   },
   "social": {
-    "thDay": "2026-12-12",
-    "thId": "17916485430488669",
+    "thDay": "2026-12-13",
+    "thId": "18137059090757441",
     "igDay": "2026-12-11",
     "igId": "18138919489764998",
-    "thSlug": "yas-island-emirates-heritage-village",
+    "thSlug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
     "igSlug": "bangkok-jason-mraz-bangkok-2026",
     "history": [
       {
@@ -1242,7 +1241,17 @@
       {
         "day": "2026-12-06",
         "slug": "bali-chai-of-the-tiger-indian-street-food",
-        "thId": "18039021752892810"
+        "thId": "18039021752892810",
+        "insights": {
+          "at": "2026-12-13",
+          "th": {
+            "views": 56,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-07",
@@ -1276,6 +1285,11 @@
         "day": "2026-12-12",
         "slug": "yas-island-emirates-heritage-village",
         "thId": "17916485430488669"
+      },
+      {
+        "day": "2026-12-13",
+        "slug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
+        "thId": "18137059090757441"
       }
     ]
   }
