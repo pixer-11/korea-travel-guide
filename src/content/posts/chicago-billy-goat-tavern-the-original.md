@@ -110,7 +110,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 ---
-
 You find it almost by accident. Walking along North Michigan Avenue near the river, you spot a small, easy-to-miss stairwell sign pointing down into the lower level of the street, the famous "Lower Wacker" tier of Chicago's double-decked roads. Descend, and the light changes: fluorescent tubes instead of daylight, exposed pipes overhead, the low rumble of traffic passing on the level above. This is Billy Goat Tavern, the original location, tucked into Lower 430 North Michigan Avenue since the 1960s, and it looks like it hasn't redecorated since.
 
 ## Why go
@@ -137,7 +136,6 @@ Weekends stay busy nearly all day, with the heaviest crush from noon to 10pm, wo
 
 ## How to visit like a local
 
-This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery (it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers ("cheeseburger, cheese, no onions") said plainly, no hesitation).
+This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery, it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers ("cheeseburger, cheese, no onions") said plainly, no hesitation).
 
-Don't expect table service: you order at the counter, take a number or wait for your name, and bus your own tray after. The classic rookie mistake is treating it like a sit-down burger joint and asking for substitutions or a menu explanation. You'll get a good-natured but firm "no" and hold up the line behind you. Budget 30–45 minutes total, snap your photo of the wall of press clippings and Bill Murray-era memorabilia, then free up your table for the next round of hungry office workers and tourists filing down the stairs.
-
+Don't expect table service: you order at the counter, take a number or wait for your name, and bus your own tray after. The classic rookie mistake is treating it like a sit-down burger joint and asking for substitutions or a menu explanation. You'll get a good-natured but firm "no" and hold up the line behind you. Keep your visit brief, snap your photo of the wall of press clippings and Bill Murray-era memorabilia, then free up your table for the next round of hungry office workers and tourists filing down the stairs.

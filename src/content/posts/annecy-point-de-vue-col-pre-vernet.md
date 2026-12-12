@@ -72,7 +72,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A col above Annecy-le-Vieux
 
 This is a saddle on the eastern slope. Route du Mont Baron leaves the edge of Annecy-le-Vieux and climbs in hairpins through woodland. Col Pré Vernet is one of the openings on the way up, where the trees give way and you can see the whole basin below.
@@ -87,7 +86,7 @@ Timing matters more than access. Usually:
 
 - **Quietest on weekdays:** 8am–9am
 - **Quietest at weekends:** 8am–2pm
-- **Busiest at weekends:** 5pm–6pm and 8pm–11pm
+- **Busiest at weekends:** 5pm–11pm
 
 The evening peaks follow the sunset over Semnoz. Morning is the better bet if you want the view to yourself. The sun is behind you then, lighting the town and the water directly, with no glare.
 

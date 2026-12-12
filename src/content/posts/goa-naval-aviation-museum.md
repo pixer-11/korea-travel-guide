@@ -88,7 +88,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'
 ---
-
 ## Why go
 
 You come here for scale, not subtlety. A retired Sea Harrier fighter jet stands nose-up on a plinth by the entrance, and behind it a lawn is scattered with decommissioned helicopters, missiles and radar units you can walk right up to.
@@ -131,7 +130,7 @@ This is a well-visited, well-reviewed stop on the Goa circuit, not a quiet find,
 
 - **Go early on a weekday**: mornings right after 9:30am opening are your best shot at empty aircraft for photos.
 - **Avoid Saturday/Sunday 11am-5pm**: that's the forecast peak window, when tour groups and families cluster.
-- **Pay at the gate**: entry fees are modest and typically paid in cash at the ticket counter; carry small notes.
+- **Pay at the gate**: check current entry fees and payment options on-site before you go; carry small notes just in case.
 - **Wear closed shoes**: the aircraft park is outdoors on tarmac and gravel, and there's genuine walking involved between exhibits.
 - **Ask about cockpit access**: some aircraft allow you to climb in briefly. Staff nearby can tell you which ones on the day.
 - **Combine it with Bogmalo Beach**: locals and repeat visitors often pair the museum with an afternoon at the beach just down the road, since the heat peaks right when the museum gets busiest.

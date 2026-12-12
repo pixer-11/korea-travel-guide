@@ -46,10 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A coffee stop that takes its name from the view
 
-The view gets top billing, and the name says so. Son Tra Viewpoint is listed on Google as a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so you are early to this one.
+The view gets top billing, and the name says so. Son Tra Viewpoint is listed on Google as a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so it's still a relatively undiscovered spot.
 
 Expect what a Vietnamese café usually serves:
 
@@ -57,7 +56,7 @@ Expect what a Vietnamese café usually serves:
 - **Cà phê đen đá**: the same coffee black, over ice
 - **Trà đá**: weak iced tea, often poured without being ordered
 
-The menu, seating and specialities are the shop's business, so look at what's on the counter when you arrive. Prices are mid-range for Da Nang, and they're on the menu.
+The menu, seating and specialities are the shop's business, so look at what's on the counter when you arrive. Expect prices typical of Da Nang cafés.
 
 ## Finding 4835+97
 

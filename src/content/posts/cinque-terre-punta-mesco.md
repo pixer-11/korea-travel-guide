@@ -114,7 +114,7 @@ This is the angle that explains the Cinque Terre: five villages wedged into one 
 
 ## Getting the ridge to yourself
 
-Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. Here is how to make the most of the quiet:
+Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. A few ways to make the most of the quiet:
 
 - **Start early.** Climbing in the cool of the morning beats the midday heat on the exposed steps. The eastern coast is also usually lit well then.
 - **Go up and come back, or carry on.** Most people return the same way to Monterosso. You can also continue over the ridge and down to Levanto, about three hours end to end, and take the train back. Trains on the Cinque Terre line run between the two towns often.

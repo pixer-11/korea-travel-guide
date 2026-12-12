@@ -139,7 +139,7 @@ Have napkins ready and don't wear your best shirt. With vegetables, sauce and ch
 
 ## Hours that run late
 
-The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm. Thursday and Sunday hours vary, so check before you plan around them.
+The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm.
 
 Friday is the odd one out. The kiosk opens at **2pm** rather than 11am, so you can't make it a Friday lunch stop, but it stays open until 2:30am. Saturday runs the longest, from 11am through to 2:30am. That makes it an easy late stop after a night out in Kreuzberg.
 

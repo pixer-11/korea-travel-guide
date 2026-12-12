@@ -101,7 +101,7 @@ updatedDate: '2026-11-28'
 ---
 ## Why go
 
-Bhubaneswar is a city built on temples (Lingaraj, Mukteshwar, the whole Old Town skyline of curved shikharas), so a natural history museum can feel like an odd detour on a temple-hopping itinerary. That's exactly why it's worth the detour. This is a science museum run under India's Ministry of Environment, Forest and Climate Change, and it does something most temple visits don't: it hands you a fossil to touch, lets you press a button and watch a model volcano light up, and walks you through Odisha's own ecology (its mangroves, its Similipal forest tigers, its Chilika Lake birdlife) before you ever set foot in the wild version of any of it.
+Bhubaneswar is a city built on temples (Lingaraj, Mukteshwar, the whole Old Town skyline of curved shikharas), so a natural history museum can feel like an odd detour from a temple-hopping itinerary. That's exactly why it's worth the detour. This is a science museum run under India's Ministry of Environment, Forest and Climate Change, and it does something most temple visits don't: it hands you a fossil to touch, lets you press a button and watch a model volcano light up, and walks you through Odisha's own ecology (its mangroves, its Similipal forest tigers, its Chilika Lake birdlife) before you ever set foot in the wild version of any of it.
 
 ## Getting there
 
@@ -123,7 +123,7 @@ If you want the galleries to yourself, aim for a weekday morning close to openin
 
 ## How to visit like a local
 
-This isn't a hidden gem. It's a well-known, well-reviewed institution that plenty of Bhubaneswar families already treat as a standard school-holiday outing, so don't expect to have it to yourself, especially on weekends. The practical local move is timing: go on a weekday, ideally right at opening time, and you'll beat both the heat outside and the crowds inside.
+It's a well-known, well-reviewed institution that plenty of Bhubaneswar families already treat as a standard school-holiday outing, so don't expect to have it to yourself, especially on weekends. The practical local move is timing: go on a weekday, ideally right at opening time, and you'll beat both the heat outside and the crowds inside.
 
 Tickets are sold at a counter on-site and are inexpensive, but prices do get revised, so treat any figure you've read online as approximate and just budget a small amount in cash. Photography is generally allowed in the galleries but check signage near the vivarium and any temporary exhibits, since live-animal areas sometimes restrict flash photography. Pair the visit with the adjacent planetarium if you have half a day free. Many visitors do both back to back, and combining them saves a second trip across town.
 

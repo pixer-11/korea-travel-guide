@@ -90,7 +90,7 @@ Driving yourself is straightforward on weekdays, though street parking near the 
 
 ## What to see (and maybe bring home)
 
-The draw here is the sheer range: tank after tank of freshwater and marine species, some for a few hundred rupees, others (the larger arowanas, rare cichlids, imported marine fish) priced well into four figures. Staff are used to fielding questions from total beginners as well as people setting up 200-gallon tanks, and they'll usually walk you through compatibility (which fish can share a tank without eating each other) if you ask.
+The draw here is the sheer range: tank after tank of freshwater and marine species, some for a few hundred rupees, others (the larger arowanas, rare cichlids, imported marine fish) priced noticeably higher. Staff are used to fielding questions from total beginners as well as experienced hobbyists setting up large home tanks, and they'll usually walk you through compatibility (which fish can share a tank without eating each other) if you ask.
 
 Beyond livestock, there are aisles of equipment: filters, air pumps, driftwood, artificial and live plants, tank decorations, and bagged food. Even if you're not planning to buy a fish and fly home with it, it's worth 20 minutes just to wander past the tanks. The colour and motion of it is genuinely mesmerizing, especially the marine section where the lighting shifts to make coral-mimicking plastic and live rock glow.
 

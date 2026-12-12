@@ -41,7 +41,7 @@ heroImage:
 ---
 ## November Rain, in November
 
-The date carried its own joke. The Bengaluru show was set for November 14, 2026, a Saturday, as part of a two-city tour. It was the band's second run of Indian shows. A November date held out the chance of a field full of people singing "November Rain" in the month it is named for.
+The date carried a built-in pun. The Bengaluru show was set for November 14, 2026, a Saturday, as part of a two-city tour. It was the band's second run of Indian shows. A November date held out the chance of a field full of people singing "November Rain" in the month it is named for.
 
 Since 2016 the touring lineup has centred on the reunited core of Axl Rose, Slash and Duff McKagan. Shows tend to run long. That is a long time on your feet on an open ground.
 

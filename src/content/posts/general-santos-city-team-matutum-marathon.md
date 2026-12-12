@@ -39,7 +39,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Four distances, one Saturday morning
 
 The date is January 30, 2027. The Team Matutum Marathon is an annual road race in General Santos City, the tuna port on Sarangani Bay at the southern end of Mindanao. It offers four distances:
@@ -61,7 +60,7 @@ Philippine road races usually hand out kits (bib, timing chip where used, race s
 
 Road races in the Philippines usually start before dawn to avoid the midday heat. Full-marathon runners go off first and the 5K field goes last. GenSan is hot and humid even in January, so runners treat the aid stations as part of their plan rather than a backup.
 
-Here is how the morning usually works:
+A few practical points for race morning:
 
 - **Getting to the start:** tricycles and multicabs fill the gaps between hotels and the start area. Drivers expect cash, in small notes.
 - **Payment around town:** GCash is widely accepted at shops and eateries, but cash is still the safe default for transport.

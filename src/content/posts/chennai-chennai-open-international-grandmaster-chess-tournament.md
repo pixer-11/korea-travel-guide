@@ -71,7 +71,7 @@ At a rated tournament, spectators follow the same quiet rules as the players. Th
 - **Photos at the start only.** Many events allow photos in the first minutes of a round, then ask cameras away.
 - **Leave quietly.** People who step out usually wait until no nearby game is in a time scramble.
 
-Most Chennai shops and cafés take UPI payments by phone, though autos are often cash-only, so visitors should carry some cash for the day.
+Most Chennai shops and cafés accept UPI payments, but small vendors and autos are often cash-only, so visitors should carry some cash for the day.
 
 ## Getting there and staying nearby
 

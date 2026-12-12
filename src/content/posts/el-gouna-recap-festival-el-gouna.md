@@ -39,7 +39,7 @@ eventVerifiedOn: '2026-12-01'
 ---
 Five nights, one calendar flip, and a town laid out around saltwater lagoons. Recap runs from December 29, 2026 to January 2, 2027, so the countdown to 2027 lands right in the middle of the program. This is the festival's first edition in El Gouna.
 
-The format splits between indoors and sand. More than 30 artists perform across the Gouna Concert Hall and a set of beach venues. Electronic music is the core, with a wider culture side built around it.
+The format splits between indoors and sand. Multiple artists perform across the Gouna Concert Hall and a set of beach venues. Electronic music is the core, with a wider culture side built around it.
 
 ## The shape of five nights on the Red Sea
 
@@ -50,7 +50,7 @@ The two kinds of venue feel very different:
 - **Gouna Concert Hall**: a roofed, seated-or-standing space, the place for sets that need a proper sound system and walls around them.
 - **Beach venues**: open-air, with sand underfoot and the water a few steps away, where the evening wind off the sea is part of the night.
 
-The organiser publishes the full lineup, set times and venue split on its official festival channels. We don't list artists here because none were given to us.
+The organiser publishes the full lineup, set times and venue split on its official festival channels. We don't list artists here — check the official festival channels for the full lineup and set times.
 
 ## A resort town built for this
 

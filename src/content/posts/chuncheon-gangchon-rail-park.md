@@ -105,7 +105,7 @@ If you're coming without a car, taxis from Gangchon Station are inexpensive and 
 
 ## What to expect on site
 
-Carts seat two or four people, and the effort required is minimal (pedaling is optional on the flat and downhill sections, though you'll want to contribute on any uphill grade. Bring layers if you're visiting in cooler months, since the tunnels are noticeably cooler than the open track. There's a small food and snack area near the departure platform, and the surrounding hillsides shift color dramatically with the seasons) cherry blossoms in spring, dense green in summer, and a particularly striking run of red and gold foliage in autumn, which is when the park sees its heaviest crowds.
+Carts seat two or four people, and the effort required is minimal (pedaling is optional on the flat and downhill sections, though you'll want to contribute on any uphill grade). Bring layers if you're visiting in cooler months, since the tunnels are noticeably cooler than the open track. There's a small food and snack area near the departure platform, and the surrounding hillsides shift color dramatically with the seasons) cherry blossoms in spring, dense green in summer, and a particularly striking run of red and gold foliage in autumn, which is when the park sees its heaviest crowds.
 
 ## When to go
 

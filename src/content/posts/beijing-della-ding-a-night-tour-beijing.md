@@ -40,10 +40,9 @@ heroImage:
     'y': 40
 eventVerifiedOn: '2026-12-06'
 ---
-
 ## Ballads on a Saturday night
 
-This is a concert for people who know the words. Della Ding (丁当) brings her 'A Night Tour' to Beijing on Saturday, December 19, 2026, with the show starting at 19:00. The Chinese title, 夜游2.0, carries a "2.0" that marks it as a second chapter of the Night Tour name.
+This is a concert for people who know the words. Della Ding (丁当) brings her 'A Night Tour' to Beijing on Saturday, December 19, 2026. The Chinese title, 夜游2.0, carries a "2.0" that marks it as a second chapter of the Night Tour name.
 
 Ding is a Taiwanese singer whose reputation rests on big, aching Mandopop ballads. Songs like 我爱他, 猜不透 and 手掌心 are the ones mainland audiences tend to sing back at full volume. Expect a room built around her voice: long held notes, slow builds and an arena that goes quiet before each chorus.
 

@@ -130,7 +130,7 @@ If you're visiting on a Saturday or Sunday, aim to be through the doors by mid-m
 
 This is one of the most visited attractions on Michigan Avenue, so don't expect a quiet, undiscovered corner. The smart move is timing, not secrecy. Buy tickets online in advance; it saves a ticket-counter line on arrival and lets you walk straight to security. If TILT interests you, do it early in your visit, since the line for it lengthens independently of the main deck's crowd.
 
-Tickets and any bar tab are paid the way you'd expect at any major U.S. attraction (card is standard, cash is rarely needed. There's no real dress code or etiquette quirk here, but do give the window space to people trying to line up a photo without your reflection in it) with a deck this popular, a little patience at the glass goes a long way.
+Tickets and any bar tab are paid the way you'd expect at any major U.S. attraction (card is standard, cash is rarely needed). There's no real dress code or etiquette quirk here, but do give the window space to people trying to line up a photo without your reflection in it. With a deck this popular, a little patience at the glass goes a long way.
 
 The mistake most first-timers make is treating this purely as a photo op and rushing through in fifteen minutes; the bar and the rotating light of early evening reward slowing down. Pair the visit with a walk to nearby Oak Street Beach or the shops of the Mag Mile so the trip up doesn't feel like the entire afternoon's plan.
 

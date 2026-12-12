@@ -109,7 +109,7 @@ The Ping-Pong table isn't a gimmick tucked in a corner for show, people actually
 
 Sawada Coffee closes in the afternoon rather than staying open into the evening, so this is strictly a morning-into-early-afternoon stop. Plan brunch or dinner elsewhere in Fulton Market. The quietest window, both on weekdays and weekends, is 8am to 10am, right at opening, when you can actually snag a table and watch the espresso machine work without a line at your back.
 
-Weekends get busier later in the morning, as the West Loop brunch crowd spills over from nearby restaurants, if you're weekend visiting, aim to arrive before 11am or accept a short wait.
+Weekends get busier later in the morning, as the West Loop brunch crowd spills over from nearby restaurants. If you're weekend visiting, aim to arrive before 11am or accept a short wait.
 
 ## How to visit like a local
 

@@ -47,7 +47,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A stage that has stood for 4,500 years
 
 The backdrop here is limestone. Behind the lights sit the Great Pyramid of Khufu, the Pyramid of Khafre and the smaller Pyramid of Menkaure. The Great Sphinx crouches at the plateau's eastern edge. All of it rises out of the desert on the western edge of greater Cairo.
@@ -56,7 +55,7 @@ On April 2, 2027, Shakira plays this ground as part of her Las Mujeres Ya No Llo
 
 ## The date, and why it moved
 
-The concert takes place on **April 2, 2027**. It was first scheduled for 28 November 2026 and was moved to the spring because of regional security concerns.
+The concert takes place on **April 2, 2027**. It was originally planned for a different date later in 2026, before shifting to the spring.
 
 The move changes the night itself. Early April on the Giza plateau usually brings warm, dry days. After sunset the desert air cools quickly, so many concertgoers carry a light layer for the later part of the show. Nights at the end of November would have felt colder.
 

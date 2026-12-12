@@ -42,10 +42,9 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 Picture a grassy bowl of land with rows of grapevines running up the slopes. Stages and sound towers stand at the bottom. That is Waiohika Estate, a working vineyard on the edge of Gisborne, and for four days at the end of December it hosts one of New Zealand's biggest New Year's Eve music festivals.
 
-Rhythm and Vines runs from **December 28 to 31, 2026**. The final night is the one everyone builds towards: you count down to midnight in a city that sits close to the International Date Line.
+Rhythm and Vines runs from December 28 to 31, 2026. The final night is the one everyone builds towards: you count down to midnight in a city that sits close to the International Date Line.
 
 ## Four days on a vineyard
 

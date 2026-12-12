@@ -78,7 +78,7 @@ Food breaks are short and close by. Penang's hawker culture is the obvious fuel:
 - **Nasi kandar** from the Tamil-Muslim shops around Lebuh Chulia and Little India.
 - **Cendol** for the afternoon heat.
 
-Small stalls often take cash only, while larger cafés and bookshops accept cards and e-wallets. Tipping is not customary.
+Small stalls often take cash only, while larger cafés and bookshops accept cards and e-wallets.
 
 Late November falls at the tail of Penang's wetter months. Heavy afternoon downpours are common, and the five-foot ways keep walkers dry between venues. Several heritage sites sit near the festival venues, including Khoo Kongsi, the Cheong Fatt Tze Mansion and Kapitan Keling Mosque. Religious sites require covered shoulders and knees.
 

@@ -71,7 +71,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'
 ---
-
 You smell the river before you see the pool, a faint mineral dampness carried off the Garonne, mixing with waffle batter and coffee from the cafés lining the quay. Then you round the corner from Rue Fernand Philippart and the Place de la Bourse opens up in front of you: honey-colored stone, curved colonnades, and at its feet, a thin sheet of water stretched across 3,450 square meters of black granite, doubling the whole scene like a photograph folded in half.
 
 This is the Miroir d'eau, the "water mirror," and it's genuinely one of the largest reflecting pools anywhere in the world.
@@ -86,7 +85,7 @@ It's the kind of thing that photographs well because it genuinely looks differen
 
 ## Getting there
 
-The Miroir d'eau sits on Place de la Bourse, directly on the Quai Richelieu in central Bordeaux, facing the Garonne. The closest tram stop is Place de la Bourse itself, on Line B (walk out and you're basically standing in it. From the Bordeaux Saint-Jean train station, it's about a 15–20 minute tram ride on Line C toward the city center, then a short walk along the riverbank. It's flat, stroller-friendly, and impossible to miss once you're on the quay) just follow the water.
+The Miroir d'eau sits on Place de la Bourse, directly on the Quai Richelieu in central Bordeaux, facing the Garonne. The closest tram stop is Place de la Bourse itself, on Line B — walk out and you're basically standing in it. From the Bordeaux Saint-Jean train station, it's about a 15–20 minute tram ride on Line C toward the city center, then a short walk along the riverbank. It's flat, stroller-friendly, and impossible to miss once you're on the quay — just follow the water.
 
 ## When to go
 

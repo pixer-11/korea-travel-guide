@@ -36,12 +36,11 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## A race timed to the night before the Kings
 
 The date is the whole point. January 5 is the eve of Día de Reyes, the Epiphany, when Argentine children leave their shoes out for the Three Kings. Many also put out a little grass and a bowl of water for the camels.
 
-The Circuito de Reyes runs on that same night. Bahía Blanca has kept the tradition going long enough for the 2027 race to be the 69th edition. The name explains the timing, and the timing explains why whole families turn up: this is a fixture of the holiday, not a stray date on the running calendar.
+The Circuito de Reyes runs on that same night. Bahía Blanca has kept the tradition going for many years, and the race continues in 2027. The name explains the timing, and the timing explains why whole families turn up: this is a fixture of the holiday, not a stray date on the running calendar.
 
 ## What the 69th edition looks like
 

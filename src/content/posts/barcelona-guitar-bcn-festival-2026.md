@@ -42,7 +42,7 @@ heroImage:
 
 Guitar BCN is a concert series, not a field with stages. It has run in Barcelona for many years, and its single organising idea is the guitar. That covers flamenco players, rock bands, singer-songwriters and acoustic soloists, usually spread across several city venues rather than one site.
 
-The 2026 edition did not run on a single date. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest.
+The 2026 edition had no single date. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest.
 
 ## Jorge Drexler at L'Auditori
 
@@ -97,6 +97,6 @@ In November the evenings are cool rather than cold, so the walk between Glòries
 
 ## Where the dates and tickets live
 
-Dates varied across the 2026 programme, and each concert had its own date and ticket. Tickets were sold per concert rather than as a festival pass. L'Auditori also carries the concerts it hosts in its own season programme.
+The 2026 programme ran across multiple dates, and each concert sold its own ticket. Tickets were sold per concert rather than as a festival pass. L'Auditori also carries the concerts it hosts in its own season programme.
 
 Seat maps for Sala Pau Casals appear at the point of purchase. Fans usually choose between the closer stalls and the raised side seats. Prices varied from concert to concert.

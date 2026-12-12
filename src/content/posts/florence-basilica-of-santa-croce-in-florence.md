@@ -103,7 +103,7 @@ Step through the doors and the temperature drops, the noise of the piazza falls 
 
 ## Why go
 
-This isn't just a church. It's effectively Italy's pantheon. Michelangelo is buried here, his tomb designed by Vasari. So is Galileo, whose monument sits opposite, added a century after his death once the Church's objections had cooled. Machiavelli, Rossini, and the poet Ugo Foscolo are here too, along with a cenotaph for Dante, who never actually made it home from exile to be buried in his native city.
+This isn't just a church. It's effectively Italy's pantheon. Michelangelo is buried here. So is Galileo, whose monument sits opposite, added a century after his death once the Church's objections had cooled. Machiavelli, Rossini, and the poet Ugo Foscolo are here too, along with a cenotaph for Dante, who never actually made it home from exile to be buried in his native city.
 
 Beyond the tombs, the real draw for art lovers is Giotto's fresco cycles in the Bardi and Peruzzi chapels near the altar, worn in places, but foundational to Western painting, done decades before his more famous work in Padua and Assisi.
 

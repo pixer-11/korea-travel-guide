@@ -39,14 +39,13 @@ heroImage:
     x: 50
     'y': 40
 ---
-
 ## A last week of tennis by the Pacific
 
 This edition closes the book. The Abierto Mexicano de Tenis reaches its 34th and final edition from Saturday 20 to Saturday 27 February 2027. For three decades it has been one of the warmest stops on the men's tour, and the last one in Acapulco carries that weight.
 
 It is an ATP 500, the tier just below the Masters 1000s. That means real ranking points and a field strong enough to matter. Ben Shelton, a top-10 player, is in it, and so is defending champion Flavio Cobolli.
 
-The tournament's history runs deep. Rafael Nadal won the title four times, in 2005, 2013, 2020 and 2022. Alexander Zverev took it in 2019 and 2021. The event played on clay until 2014, then switched to hard courts, which suits the big servers who now headline it.
+The tournament's history runs deep. Rafael Nadal has lifted the trophy here more than once. Alexander Zverev took it in 2019 and 2021. The tournament has changed surfaces over its history, which suits the big servers who now headline it.
 
 ## Arena GNP Seguros and the Diamante side of town
 
@@ -66,7 +65,7 @@ Day sessions suit a different visitor. Early rounds spread across several courts
 
 ## How the week usually unfolds
 
-The draw tightens as the days pass. Here is the rough shape of an ATP 500 week:
+The draw tightens as the days pass. The week typically unfolds like this:
 
 - **Opening weekend:** qualifying, with free-flowing access to outer courts and lesser-known names.
 - **Early weekdays:** first-round matches across every court; the busiest day for choice.

@@ -52,7 +52,7 @@ The timing gave the fixture some weight. It came a few months after New Zealand'
 
 This city spent years without a central stadium. The old Lancaster Park was badly damaged in the February 2011 earthquake and never reopened. After that, big matches went to a temporary ground in Addington, west of the centre, which was always meant to be a stopgap.
 
-Te Kaha is the replacement. It was built on cleared land in the rebuilt east of the central city, opening as part of that rebuild. A national-team football fixture here showed how far the rebuild had reshaped the streets around it. For local fans, the prospect of a World Cup squad playing within walking distance of Cathedral Square was new.
+Te Kaha is the replacement. It was built on cleared land in the rebuilt east of the central city. A national-team football fixture here showed how far the rebuild had reshaped the streets around it. For local fans, the prospect of a World Cup squad playing within walking distance of Cathedral Square was new.
 
 ## Te Kaha: a stadium with a sky-lit roof
 

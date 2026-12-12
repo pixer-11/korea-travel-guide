@@ -55,11 +55,11 @@ On December 31 the crowd spreads along Bach Dang and onto the bridge approaches.
 
 The Han River Bridge, a short walk north along Bach Dang, gives you a second view back across the water toward the dragon. Han Market sits one block inland from the promenade, and the cafés and street-food stalls in those blocks serve the crowd.
 
-The facts behind this guide don't include the Da Nang Concert's performers, start time or ticketing terms. The organiser's official channels are the source for all three.
+This guide doesn't cover the Da Nang Concert's performers, start time or ticketing terms. The organiser's official channels are the source for all three.
 
 ## Reaching Bach Dang and Dragon Bridge
 
-The venue is close to almost everything in Da Nang. Here is what to plan around:
+The venue is close to almost everything in Da Nang:
 
 - **Airport:** Da Nang International Airport is about 3km southwest of the river, so it's a short Grab ride outside road closures.
 - **Where people stay:** On the west bank, hotels near Bach Dang are within walking distance. Across Dragon Bridge, the hotels along My Khe Beach are a short ride away.

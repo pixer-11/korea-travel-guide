@@ -43,12 +43,11 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## Four days at the end of a valley
 
 The road into Antholz goes nowhere else. It leaves the Pustertal (Val Pusteria) at Rasen, climbs north past scattered farmhouses and onion-domed chapels, and stops near a frozen lake at the foot of the Staller Sattel pass. The Anterselva Biathlon Arena sits just before the end of the road.
 
-From January 14 to 17, 2027, this is a stop on the Biathlon World Cup circuit. It's one of the best-loved venues on the tour. The stadium also hosted biathlon at the 2026 Winter Olympics, so the 2027 field races on snow with Olympic memories still fresh.
+From January 14 to 17, 2027, this is a stop on the Biathlon World Cup circuit. It's one of the best-loved venues on the tour, known for its loyal crowds and a shooting range that can decide a race in seconds.
 
 ## Racing at 1,600 metres
 

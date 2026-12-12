@@ -112,7 +112,7 @@ Families gravitate to the Crown Family PlayLab and the walk-through "Underground
 
 ## When to go
 
-Crowd patterns here are fairly predictable. On both weekdays and weekends, the calmest window is right at opening through roughly midday, and the same holds true early on weekends. The crunch comes on weekends between 11am and 4pm, when school groups, families, and tour buses converge at once and the main hall and Sue's gallery both bottleneck. If your schedule allows, a weekday morning is the single best time to see the big-ticket exhibits without shuffling behind a crowd.
+Crowd patterns here are fairly predictable. On both weekdays and weekends, the calmest window is right at opening through roughly midday, and the same holds true early on weekends. The crunch comes on weekends between midday and 4pm, when school groups, families, and tour buses converge at once and the main hall and Sue's gallery both bottleneck. If your schedule allows, a weekday morning is the single best time to see the big-ticket exhibits without shuffling behind a crowd.
 
 ## How to visit like a local
 

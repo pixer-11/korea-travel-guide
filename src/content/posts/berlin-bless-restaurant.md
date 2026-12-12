@@ -120,7 +120,7 @@ On foot, Gendarmenmarkt is roughly five minutes away. The Auswärtiges Amt (Fede
 
 The square has a past worth knowing before you sit down. From the mid-1800s until the 1930s, Hausvogteiplatz was the centre of Berlin's garment trade, the *Konfektion*. Fashion houses and workshops filled the buildings around it, and many were Jewish-owned. Nazi persecution destroyed that industry.
 
-Look at the U-Bahn exit when you arrive. A memorial stands there: a set of mirrored steps engraved with the names of the fashion houses that once operated here. The steps are easy to miss in the dark, so look for them on the way in rather than after dinner. They take a minute to read, and they give the square a weight that most restaurant streets don't have.
+Look at the U-Bahn exit when you arrive. A memorial stands there: a set of mirrored steps engraved with the names of the fashion houses that once operated here. The steps are easy to miss in the dark, so take a moment to find them before you head in to eat. They take a minute to read, and they give the square a weight that most restaurant streets don't have.
 
 ## The 3pm lull and the weekend crush
 

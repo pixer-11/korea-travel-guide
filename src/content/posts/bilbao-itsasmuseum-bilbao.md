@@ -118,6 +118,6 @@ The museum is open most days of the week, though it's worth confirming the exact
 
 ## How to visit like a local
 
-Buy your ticket at the counter rather than worrying about advance booking, this isn't a venue that regularly sells out. Cash and card are both accepted at the desk. Don't rush straight past the outdoor dry dock to get inside; it's easy to treat it as mere approach and miss what's actually one of the most memorable parts of the visit, descend into it and look up at the walls.
+Buy your ticket at the counter rather than worrying about advance booking; this isn't a venue that regularly sells out. Don't rush straight past the outdoor dry dock to get inside; it's easy to treat it as mere approach and miss what's actually one of the most memorable parts of the visit, descend into it and look up at the walls.
 
 The etiquette mistake most first-time visitors make is treating this as a five-minute detour before or after the Guggenheim; give it a proper hour and read the wall texts on the ría's industrial history, because that context reframes everything else you'll see in Bilbao's now-polished riverfront. If you're weekend-bound and want fewer people around the ship models, aim for the 11am opening rather than midafternoon.

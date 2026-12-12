@@ -48,7 +48,7 @@ draft: false
 ---
 ## A stage below 4,500 years of limestone
 
-The backdrop here is older than any song. Shakira's Las Mujeres Ya No Lloran World Tour was set to stop at the Pyramids of Giza on November 28, 2026. The date was a one-off on the tour, against the most recognisable skyline of the ancient world.
+The backdrop here is older than any song. Shakira's Las Mujeres Ya No Lloran World Tour was set to stop at the Pyramids of Giza. The stop was a one-off on the tour, against the most recognisable skyline of the ancient world.
 
 The plateau holds the Great Pyramid of Khufu, the pyramids of Khafre and Menkaure, and the Great Sphinx. All of them are built from huge blocks of local limestone, and they sit on a desert shelf above the green sprawl of Giza city. After dark the stone is floodlit, so the pyramids show up as warm, pale triangles against a black sky.
 

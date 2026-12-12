@@ -45,7 +45,7 @@ draft: false
 ---
 ## Nine days of very small players
 
-Picture rows of tables with boards and clocks. Behind each one sits a child whose feet may not reach the floor. That is the FIDE World Cadet Chess Championship, and the 2026 edition was set for Batumi, Georgia, from November 21 to 29, 2026.
+Picture rows of tables with boards and clocks. Behind each one sits a child whose feet may not reach the floor. That is the FIDE World Cadet Chess Championship, and the 2026 edition was set to take place in Batumi, Georgia, from November 21 to 29, 2026.
 
 Organisers planned three sections: Under-8, Under-10 and Under-12. The announced field numbered 48 of the world's top young players, from Europe to East Asia. Some of the strongest grandmasters of today first appeared at events like this. Their games were watched by a handful of parents pressed against a rope line.
 

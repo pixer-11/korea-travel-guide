@@ -38,10 +38,9 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
 ---
-
 ## Paper under the citadel walls
 
-Here is a book fair with a fortress behind it. For four days, December 16–19, 2026, the Cairo Art Book Fair sets up at Citadel Plaza. The open-air cultural space looks across at the Cairo Citadel, the hilltop stronghold Salah al-Din began fortifying in the 1170s.
+For four days, December 16–19, 2026, the Cairo Art Book Fair sets up at Citadel Plaza. The open-air cultural space looks across at the Cairo Citadel, the hilltop stronghold Salah al-Din began fortifying in the 1170s.
 
 From the plaza, the skyline is the Mosque of Muhammad Ali: Ottoman-style domes and two needle-thin minarets, finished in the 1840s. Down at ground level are trestle tables, stacks of printed matter and people bent over them turning pages. Plenty of Cairo's cultural events happen indoors. This one doesn't.
 

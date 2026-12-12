@@ -43,7 +43,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
 ---
-
 ## A holiday Monday in deep winter
 
 Chicago gets its NOCHE night on Monday, January 18, 2027. That Monday is Martin Luther King Jr. Day, a federal holiday. For plenty of fans it means a free day for travel and the merch line, then a working Tuesday morning.
@@ -52,7 +51,7 @@ It also means January in Chicago. Daytime highs in the middle of the month usual
 
 ## Where Chicago sits on the NOCHE map
 
-The 2027 World Tour: NOCHE covers 10 North American cities in three weeks. It opens in Seattle on January 9 and ends in New York on January 29. Chicago comes in the second half of the run, after a week and a half of shows.
+The 2027 World Tour: NOCHE covers 10 North American cities in three weeks. It runs through several North American cities before and after Chicago. Chicago comes in the second half of the run, after a week and a half of shows.
 
 For fans across the Midwest, this is the stop within driving distance. People usually come in from Milwaukee, Indianapolis, Detroit and the Twin Cities. Others fly into O'Hare or Midway, the city's two airports, both linked to downtown by the CTA 'L' trains.
 

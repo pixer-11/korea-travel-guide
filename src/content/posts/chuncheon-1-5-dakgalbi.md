@@ -94,7 +94,7 @@ You smell Chuncheon's signature dish before you see it, a sweet-hot cloud of goc
 
 ## Why go
 
-Chuncheon without dakgalbi is like Jeonju without bibimbap (you're missing the reason people make the trip. 1.5 Dakgalbi has earned a strong reputation locally and among visitors, holding a rating of 4.4 across nearly 1,800 reviews, which puts it firmly among the city's most consistently well-regarded spots for the dish. It's not a quiet insider secret) this is a well-known address that regularly draws a crowd, and the room fills with the hiss and clatter of metal spatulas scraping against giant round pans from late afternoon onward.
+Chuncheon without dakgalbi is like Jeonju without bibimbap—you're missing the reason people make the trip. 1.5 Dakgalbi has earned a strong reputation locally and among visitors, holding a rating of 4.4 across nearly 1,800 reviews, which puts it firmly among the city's most consistently well-regarded spots for the dish. It's not a quiet insider secret; this is a well-known address that regularly draws a crowd, and the room fills with the hiss and clatter of metal spatulas scraping against giant round pans from late afternoon onward.
 
 ## What to eat
 
@@ -108,7 +108,7 @@ The restaurant sits at 77 Human-ro in Chuncheon, Gangwon-do, within the cluster 
 
 ## When to go
 
-This restaurant tends to be calmer outside of peak dinner hours. The exception is the weekend dinner rush: try to avoid arriving between 5pm and 10pm on Saturdays and Sundays, when tables turn over slowly and groups wait for pans to free up. If you can eat a late lunch or an early weekday dinner, you'll get seated faster and have more room to enjoy the tabletop cooking without feeling rushed by a line forming behind you.
+This restaurant tends to be calmer outside of peak dinner hours. The exception is the weekend dinner rush: try to avoid arriving during peak dinner hours on Saturdays and Sundays, when tables turn over slowly and groups wait for pans to free up. If you can eat a late lunch or an early weekday dinner, you'll get seated faster and have more room to enjoy the tabletop cooking without feeling rushed by a line forming behind you.
 
 ## How to visit like a local
 

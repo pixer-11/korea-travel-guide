@@ -48,7 +48,7 @@ The band formed in New Jersey in 2001 and broke up in 2013. It reunited in 2019,
 
 ## Inside Challenger Hall
 
-Challenger Hall is not a stadium. It is one huge exhibition hall at the IMPACT Muang Thong Thani complex, built with no pillars, so the floor is flat, wide and open. With no columns in the way, sightlines across the floor depend mostly on how far back you stand and on the heads in front of you.
+Challenger Hall is not a stadium. It is one huge exhibition hall at the IMPACT Muang Thong Thani complex, with a large open floor. With no columns in the way, sightlines across the floor depend mostly on how far back you stand and on the heads in front of you.
 
 The hall regularly hosts major international concerts, K-pop tours and trade fairs. The surrounding complex includes the IMPACT Arena, several exhibition halls, a lake and a run of food courts and convenience stores. On rock nights, the walkways between buildings typically fill with black eyeliner, band shirts and the odd marching-band jacket well before doors.
 
@@ -76,7 +76,7 @@ Thai concert crowds are enthusiastic, organised and usually very polite. A few h
 - **Pay with your phone.** Food stalls and convenience stores at IMPACT take Thai QR payment (PromptPay). Small cash notes cover any stall that doesn't.
 - **Bags get checked.** Large concert halls in Thailand run security checks at the entrance, so fans travel light. Small bags get through faster.
 - **Sing loud, push less.** Local crowds tend to hold their spot instead of surging. Shoving toward the front draws looks.
-- **The exit crush is real.** When a show ends, thousands of people head for the Pink Line and the taxi ranks at the same moment. Ride-hailing prices surge, so many fans eat nearby or wait inside the complex until the rush thins.
+- **Exits get crowded.** When a show ends, thousands of people head for the Pink Line and the taxi ranks at the same moment. Ride-hailing prices surge, so many fans eat nearby or wait inside the complex until the rush thins.
 
 November is the start of Bangkok's cool, dry season, which makes an evening queue outdoors far more bearable than in April. Inside a packed hall it still feels warm, so concertgoers tend to dress for heat rather than for the poster.
 

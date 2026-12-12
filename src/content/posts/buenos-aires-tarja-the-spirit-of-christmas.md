@@ -72,7 +72,7 @@ The announcement did not name a setlist or supporting musicians. Her earlier Chr
 
 A seated concert here follows theatre habits more than gig habits. These are the customs regulars keep to:
 
-- **Acomodadores:** ushers walk each person to a numbered seat. Argentine theatregoers traditionally hand them a small tip in pesos.
+- **Acomodadores:** ushers walk each person to a numbered seat.
 - **Timing:** fans of a singer with this kind of following typically gather in the lobby well before the house opens. The merch table usually draws its crowd at that point too.
 - **Applause:** Argentine audiences tend to sing along and chant a performer's name between songs. Football-style "olé, olé" chants are common at international concerts in Argentina.
 - **Phones:** filming a whole set blocks the people behind in a raked theatre. Most people keep it to a clip or two.

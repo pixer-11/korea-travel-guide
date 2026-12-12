@@ -41,7 +41,6 @@ heroImage:
     top: 15
     bottom: 26
 ---
-
 ## Six days of short-course racing
 
 The pool is 25 metres, so every race has twice the turns. From December 1–6, 2026, the World Aquatics Swimming Championships (25m) bring the world's fastest short-course swimmers to Beijing. Races are decided as much off the walls as in open water: underwater kicks and tumble turns count for more here than in Olympic-length pools.
@@ -56,7 +55,7 @@ World Aquatics, the sport's global governing body, runs the event. Its site, wor
 
 ## Inside the Water Cube
 
-The venue is the Beijing National Aquatics Centre. It was built for the 2008 Olympics, where Michael Phelps won his eight gold medals. The outer walls are blue ETFE plastic cushions patterned like soap bubbles, set on a steel frame. After dark the façade is lit, and it glows across the plaza.
+The venue is the Beijing National Aquatics Centre. It was built for the 2008 Olympics. The outer walls are blue ETFE plastic cushions patterned like soap bubbles, set on a steel frame. After dark the façade is lit, and it glows across the plaza.
 
 Inside, the stands rise steeply on both sides of the pool, so even the upper rows look straight down onto the lanes. The Bird's Nest, the Beijing National Stadium, stands directly across the Olympic Green. It is a natural stop between the morning and evening sessions.
 

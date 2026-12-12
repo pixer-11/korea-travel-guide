@@ -42,7 +42,7 @@ draft: false
 ---
 ## A Wednesday night of K-pop in Barcelona
 
-Korea Spotlight was set to return to Barcelona on Wednesday, November 25, 2026. The event was a showcase, not a single-artist tour stop. The format exists to put Korean acts in front of European audiences and industry.
+Korea Spotlight was scheduled to take place in Barcelona on Wednesday, November 25, 2026. The event was a showcase, not a single-artist tour stop. The format exists to put Korean acts in front of European audiences and industry.
 
 The event was organised with South Korea's Ministry of Culture, Sports and Tourism through KOCCA, the Korea Creative Content Agency. That government backing explains the format: a curated bill, a mid-size room, and a focus on introducing acts as much as celebrating them. No performers, set times or prices are recorded here.
 

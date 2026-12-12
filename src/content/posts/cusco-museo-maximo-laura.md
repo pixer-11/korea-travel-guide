@@ -79,7 +79,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Wool instead of stone
 
 Most of Cusco's sights are built from Inca stone. This one is made of thread. Maximo Laura is a weaver from Ayacucho, and his contemporary wall weavings take Andean imagery and rework it in saturated colour: birds, suns, musicians and spiralling geometric figures.
@@ -99,7 +98,7 @@ Cusco sits at about 3,400 metres. A flat indoor stop like this one is a gentle w
 
 ## Timing your visit
 
-Here is the current schedule:
+Typical opening hours:
 
 - **Monday to Friday:** 9am–8pm
 - **Saturday:** 10am–8pm

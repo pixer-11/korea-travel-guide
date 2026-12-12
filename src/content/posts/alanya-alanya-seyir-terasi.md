@@ -48,7 +48,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Alanya, laid out below you
 
 Most visitors only see Alanya from the beach. Up on Bektaş Caddesi, you get the whole town at once. Concrete apartment blocks run downhill to the shore, and the castle rock rises out of the sea at the far end.
@@ -77,7 +76,7 @@ Spring and autumn usually bring clearer air than high summer. They're also kinde
 
 Doing this hill comfortably comes down to one thing: arranging your ride both ways. Taxis queue in the centre, but they don't wait around in Bektaş, and you could be left on a quiet hillside.
 
-- **Tell the driver clearly.** Say "Bektaş, seyir terası" ("Bektaş, the viewing terrace"), or just show the address on your phone.
+- **Tell the driver clearly.** Say 'Bektaş, seyir terası' ("Bektaş, the viewing terrace"), or just show the address on your phone.
 - **Check the meter.** Turkish taxis run a taksimetre. Make sure it's on when you pull away.
 - **Arrange the return.** Ask the driver to wait, or agree on a pickup time, before you get out. Another option is to save the number of a taxi rank in town.
 - **Pay in lira.** Most people round up the fare rather than tipping a percentage.

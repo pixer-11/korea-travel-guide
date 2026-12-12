@@ -50,7 +50,7 @@ draft: false
 
 Picture brick vaults and cast-iron columns. Gretchen sits in the old stables of a Prussian guard dragoon regiment on Obentrautstraße in Kreuzberg. Horses once stood where the dance floor is now, and the arched ceilings and pillars from that era still carry the sound.
 
-LEENALCHI was set to play that room on November 15, 2026. The South Korean group is known as a pansori-fusion band. Their songs take sung storytelling from 19th-century Korea and put it over a rhythm section that sounds more like a dance club than a concert hall.
+LEENALCHI is set to play that room on November 15, 2026. The South Korean group is known as a pansori-fusion band. Their songs take sung storytelling from 19th-century Korea and put it over a rhythm section that sounds more like a dance club than a concert hall.
 
 ## Who LEENALCHI are
 

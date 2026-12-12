@@ -119,7 +119,7 @@ Google currently lists the site as open 24 hours. That only means it's an open o
 Crowds are easy to plan around:
 - **Quietest on weekdays:** 8pm–9pm.
 - **Quietest on weekends:** 3pm–7pm.
-- **Avoid on weekends:** 8am–9am and 12pm–1pm, when the point fills up.
+- **Avoid on weekends:** late morning and midday, when the point fills up.
 
 July evenings stay light late at this latitude, so an after-dinner visit works well.
 

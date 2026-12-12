@@ -95,7 +95,7 @@ The road climbs steadily out of the city, and by the time you arrive the air is 
 
 ## What to see
 
-The center is arranged as a shaded, forest-like walking trail rather than a paved zoo circuit. Expect uneven ground, roots, and dappled light rather than open concrete paths. Along the route, mesh-domed enclosures house not just Philippine eagles but other native raptors, including the Brahminy kite and various owl species, alongside informational panels explaining each bird's rescue story. The eagles themselves are the obvious draw: watch for the enormous wingspan when one stretches, the piercing pale-blue eyes, and the crest of feathers that fans out when a bird is alert.
+The center is arranged as a shaded, forest-like walking trail rather than a paved zoo circuit. Expect uneven ground, roots, and dappled light rather than open concrete paths. Along the route, mesh-domed enclosures house Philippine eagles and other native raptors, including the Brahminy kite and various owl species, alongside informational panels explaining each bird's rescue story. The eagles themselves are the obvious draw: watch for the enormous wingspan when one stretches, the piercing pale-blue eyes, and the crest of feathers that fans out when a bird is alert.
 
 A small breeding facility and viewing area sits deeper into the grounds, and staff or posted signage explain the captive-breeding program that has, since the center's founding, produced multiple eagle chicks. Give yourself 1.5 to 2 hours to walk the full loop at an unhurried pace, more if you like reading every placard.
 
@@ -105,6 +105,6 @@ Check the center's opening hours before you head out, so there's flexibility in 
 
 ## How to visit like a local
 
-Wear closed shoes (the trail is dirt and gravel, occasionally muddy after rain, and definitely not sandal-friendly. Bring cash in small bills; entrance fees and any souvenir or snack purchases at the small on-site stalls are typically cash-only, and there's no reliable card payment out here. Move slowly and quietly near the enclosures) sudden noise or flash photography tends to stress the birds, and long-time visitors know that patience is rewarded with more natural behavior, like an eagle spreading its wings or calling out.
+Wear closed shoes (the trail is dirt and gravel, occasionally muddy after rain, and definitely not sandal-friendly). Bring cash in small bills; entrance fees and any souvenir or snack purchases at the small on-site stalls are typically cash-only, and there's no reliable card payment out here. Move slowly and quietly near the enclosures; sudden noise or flash photography tends to stress the birds, and long-time visitors know that patience is rewarded with more natural behavior, like an eagle spreading its wings or calling out.
 
 The most common mistake first-timers make is treating it like a quick zoo stop between other Davao sights; rushing through in twenty minutes means missing the informational context that makes this place matter; slow down and read the rescue stories posted at each enclosure. It's well-known enough that Filipino tour groups and school trips are a regular sight, but it's far enough from the city center that it never feels overrun the way a downtown attraction might, a genuinely quiet, forested morning is still very much on offer if you time it right.

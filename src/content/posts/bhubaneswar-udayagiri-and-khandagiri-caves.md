@@ -115,7 +115,7 @@ The caves sit about 6-7 km west of Bhubaneswar's city center, an easy 15-20 minu
 
 ## What to see
 
-Udayagiri, the larger of the two hills, is where you'll spend most of your time. Cave 1, Rani Gumpha ("Queen's Cave"), is the showpiece (a double-storeyed excavation wrapped in relief carvings of battle scenes, elopements, and courtly processions, its pillared verandas still legible after two millennia of wear. Cave 14, Hathi Gumpha ("Elephant Cave"), carries a long Prakrit inscription attributed to King Kharavela of the Mahameghavahana dynasty, one of the most important early historical inscriptions in eastern India) even if you can't read the script, a guide or the on-site signage will walk you through what it records.
+Udayagiri, the larger of the two hills, is where you'll spend most of your time. Cave 1, Rani Gumpha ("Queen's Cave"), is the showpiece — a double-storeyed excavation wrapped in relief carvings of battle scenes, elopements, and courtly processions, its pillared verandas still legible after two millennia of wear. Cave 14, Hathi Gumpha ("Elephant Cave"), carries a long Prakrit inscription attributed to King Kharavela of the Mahameghavahana dynasty, one of the most important early historical inscriptions in eastern India — even if you can't read the script, a guide or the on-site signage will walk you through what it records.
 
 Climb to the top of Udayagiri and you get a wide, unglamorous but honest view over the surrounding plain and quarries.
 

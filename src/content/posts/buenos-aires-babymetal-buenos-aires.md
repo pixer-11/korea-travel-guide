@@ -48,7 +48,7 @@ draft: false
 ---
 ## A fox-god show on Humboldt street
 
-BABYMETAL was set to play Movistar Arena on Tuesday, December 1, 2026. The group fuses J-pop idol vocals and choreography with full-volume heavy metal. That mix has filled rooms across Europe, North America and Japan since the early 2010s.
+BABYMETAL is set to play Movistar Arena on Tuesday, December 1, 2026. The group fuses J-pop idol vocals and choreography with full-volume heavy metal. That mix has filled rooms across Europe, North America and Japan since the early 2010s.
 
 At BABYMETAL shows, crowds typically raise the "kitsune" fox hand sign, with the index and little fingers up. Songs like "Gimme Chocolate!!", "Megitsune" and "Karate" built the fan base, and those are the ones crowds usually shout along to.
 

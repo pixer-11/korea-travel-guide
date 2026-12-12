@@ -42,7 +42,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## The night in New Cairo
 
 Amr Diab plays Al Manara Arena on Thursday, December 3, 2026. That puts Egypt's biggest pop star in the eastern suburbs, a long way from the Nile hotels where most visitors stay.
@@ -71,7 +70,7 @@ Amr Diab tickets in Egypt sell fast and draw heavy resale activity. Fans who sti
 
 Concerts in Cairo run on a late clock. Headliners rarely come on near the printed start time, so locals tend to have dinner first and drift in during the support acts. Crowds dress smart-casual or better. For many it's a night out with family or friends as much as a gig.
 
-Here's how attendees usually handle the night:
+Here's how attendees usually spend the night:
 
 - **ID and phone:** fans carry a national ID or passport along with a fully charged phone holding the e-ticket. Gate security often involves bag checks and separate queues for women and men.
 - **Layers:** December nights in Cairo turn cool, even after a warm afternoon.

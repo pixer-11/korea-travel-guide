@@ -70,7 +70,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A crossing older than the party
 
 Read Bridge carries no cars, only people. It is a short, low steel span across the Singapore River. Clarke Quay's restored godowns sit at one end, and the Riverside Point side and Merchant Road lie at the other.
@@ -118,7 +117,7 @@ Try not to come between 9pm and 11pm on a weekend unless the crowd is what you'r
 Read Bridge is narrow enough that one group stopped for a photo can block it. Locals and regular riverside walkers keep to one side, and you should too.
 
 - **Photos:** step to the railing instead of stopping in the middle of the deck, especially in the weekend evening peak.
-- **Drinks:** Singapore bans drinking alcohol in public places from 10:30pm to 7am. Finish your drink at the bar before you carry on along the river late at night.
+- **Drinks:** Singapore restricts drinking alcohol in public places during late-night hours. Finish your drink at the bar before you carry on along the river late at night.
 - **Smoking:** the rules are strict and smoking is only allowed in marked areas. Check the signs along the quay before you light up.
 - **Litter:** there are bins along the promenade. Fines for littering are real and enforced.
 

@@ -133,6 +133,6 @@ Early morning also means softer light and cooler temperatures, which matters her
 
 ## How to visit like a local
 
-Buy your ticket at the entrance booth in cash, small notes help, since change can be slow when tour groups arrive in clusters. Dress matters: this remains a former royal and sacred site, so shoulders and knees should be covered, and there's no dedicated cover-up rental at the gate, so sort this out before you arrive. Wear shoes you can slip off easily, since some platforms request bare feet.
+Buy your ticket at the entrance booth, and expect the line to move slowly when tour groups arrive in clusters. Dress matters: this remains a former royal and sacred site, so shoulders and knees should be covered, and there's no dedicated cover-up rental at the gate, so sort this out before you arrive. Wear shoes you can slip off easily, since some platforms request bare feet.
 
 The mistake most first-time visitors make is treating this as a five-minute photo stop and rushing to the next ruin, slow down, walk the full loop, and you'll notice brick details and Buddha fragments most people miss in the rush toward the three-chedi photo spot. Combine it with Wihan Phra Mongkhon Bophit immediately next door, home to a large seated Buddha, for a natural two-stop visit that takes under ninety minutes total.

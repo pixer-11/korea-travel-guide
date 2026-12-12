@@ -45,7 +45,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## One singer, two sets
 
 Maynard James Keenan works double shifts on this bill. He fronts both A Perfect Circle and Puscifer, so a Puscifer opening set means you see him twice in one night, in two very different moods.
@@ -56,7 +55,7 @@ Puscifer is a stranger project. It's built around Keenan, Mat Mitchell and Carin
 
 ## Spark Arena on a Sunday night
 
-The show is on a Sunday in early December, which is the start of Auckland's summer. Daylight hangs on past 8pm, so you usually walk in while it's still light and come out into the dark.
+The show is on a Sunday in early December, during Auckland's early summer. Daylight hangs on past 8pm, so you usually walk in while it's still light and come out into the dark.
 
 Spark Arena sits on Mahuhu Crescent in Quay Park, between the downtown waterfront and Parnell. It's an indoor arena with a general-admission floor in front of the stage and tiered seating on three sides. The tiers give you a clear look down at the stage lighting, and Keenan's shows lean heavily on light and shadow.
 
