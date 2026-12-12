@@ -925,6 +925,12 @@
   "reason": "publish gate: Aerial view of Rabati Castle complex, representative hero shot",
   "at": "2026-10-19T15:41:57.975Z"
  },
+ "akhaltsikhe-old-rabati\u0001https://fastly.4sqi.net/img/general/original/40162725_aA_sC8aQpSsTMZPLrW1TS4gyM1nrwY4A_-vxqHgFg3g.jpg": {
+  "slug": "akhaltsikhe-old-rabati",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Rabati courtyard architecture viewed through window, representative",
+  "at": "2026-12-12T07:44:41.718Z"
+ },
  "akhaltsikhe-samtskhe-javakheti-history-museum\u0001https://upload.wikimedia.org/wikipedia/commons/a/a2/Akhaltsikhe_museum.jpg": {
   "slug": "akhaltsikhe-samtskhe-javakheti-history-museum",
   "verdict": "MATCH",
@@ -2808,6 +2814,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Pinky Porky pork martabak stall interior, Bandung",
   "at": "2026-09-20T21:45:10.399Z"
+ },
+ "bandung-vesper-sky-bar-lounge\u0001https://fastly.4sqi.net/img/general/original/1355151_k_P7bLhEmQfXqHDu62CzSDEWQjy8vTXSETpxDQL6OJM.jpg": {
+  "slug": "bandung-vesper-sky-bar-lounge",
+  "verdict": "MATCH",
+  "reason": "publish gate: Rooftop skyline view of Bandung, matches sky bar viewpoint",
+  "at": "2026-12-12T07:44:41.768Z"
  },
  "bandung-wheels-coffee-roasters-heritage-lifestyle-hub-riau\u0001https://fastly.4sqi.net/img/general/original/44083177_upwliGeDUn_uFftewKyLQDAGi-OhXlru3Goq9Zcvlxo.jpg": {
   "slug": "bandung-wheels-coffee-roasters-heritage-lifestyle-hub-riau",
@@ -13523,6 +13535,12 @@
   "reason": "publish gate: Interior market hall view, representative of Mercado Hidalgo",
   "at": "2026-10-06T08:02:03.702Z"
  },
+ "guanajuato-mirador-de-rayas\u0001https://fastly.4sqi.net/img/general/original/1180883_YiBC7RFafNkqit6Txdh4mFw18Q_P0JhyiRQaTIHM1-0.jpg": {
+  "slug": "guanajuato-mirador-de-rayas",
+  "verdict": "MATCH",
+  "reason": "publish gate: Viewpoint panorama of Guanajuato cityscape from overlook",
+  "at": "2026-12-12T07:44:41.546Z"
+ },
  "guanajuato-mirador-hacia-el-pipila\u0001https://fastly.4sqi.net/img/general/original/52070315_qH39y5BdNhe-MFMjiFMHr2u-8lIXN8RsM3lJmHk_Sog.jpg": {
   "slug": "guanajuato-mirador-hacia-el-pipila",
   "verdict": "MATCH",
@@ -21656,6 +21674,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Clear representative view of Colchis Fountain in Kutaisi",
   "at": "2026-10-19T15:41:57.814Z"
+ },
+ "kutaisi-white-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/c/ce/White_bridge._2017.jpg": {
+  "slug": "kutaisi-white-bridge",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lit bridge visible at night, matches White Bridge landmark",
+  "at": "2026-12-12T07:44:41.618Z"
  },
  "kvareli-gremi-s-archangels-complex\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Complex_of_small_churches_at_Gremi%2C_Georgia.jpg/3840px-Complex_of_small_churches_at_Gremi%2C_Georgia.jpg": {
   "slug": "kvareli-gremi-s-archangels-complex",
@@ -44719,6 +44743,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows kiwi statue and entrance sign at venue",
   "at": "2026-11-08T07:46:14.336Z"
+ },
+ "waitomo-ruakuri-bushwalk\u0001https://fastly.4sqi.net/img/general/original/20247720_DKpw5ruk0d6wB4n4t2YLZhGQH3c3tmxZJqa0meC1Htk.jpg": {
+  "slug": "waitomo-ruakuri-bushwalk",
+  "verdict": "MATCH",
+  "reason": "publish gate: Boardwalk through lush bush, matches Ruakuri Bushwalk setting",
+  "at": "2026-12-12T07:44:41.670Z"
  },
  "waitomo-waitomo-glowworm-caves\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Glowworm_Grotto%2C_Waitomo_Glowworm_Cave.jpg/1920px-Glowworm_Grotto%2C_Waitomo_Glowworm_Cave.jpg": {
   "slug": "waitomo-waitomo-glowworm-caves",

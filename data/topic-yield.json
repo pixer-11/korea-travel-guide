@@ -22,8 +22,8 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 181,
-   "hits": 63
+   "attempts": 190,
+   "hits": 68
   },
   "waterfront": {
    "attempts": 65,
@@ -78,7 +78,7 @@
    "hits": 0
   },
   "vegetarian": {
-   "attempts": 68,
+   "attempts": 69,
    "hits": 4
   },
   "concept cafe": {
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-11T07:44:09.091Z"
+ "updated": "2026-12-12T07:44:41.798Z"
 }

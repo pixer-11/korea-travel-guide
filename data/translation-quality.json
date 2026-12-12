@@ -43692,5 +43692,89 @@
   "registerBreak": false,
   "worst": "周末前往时，别忘了闭馆时间会提前。",
   "at": "2026-12-12T00:43:52.908Z"
+ },
+ "es/akhaltsikhe-old-rabati": {
+  "hash": "4197c2e4a43e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Esa historia superpuesta se refleja en sus edificios. Dentro del recinto amurallado encontrará:",
+  "at": "2026-12-12T07:52:31.047Z"
+ },
+ "es/bandung-vesper-sky-bar-lounge": {
+  "hash": "6ec9896aa0ae",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "La lluvia pesa más.",
+  "at": "2026-12-12T07:52:35.221Z"
+ },
+ "es/guanajuato-mirador-de-rayas": {
+  "hash": "56d43d03bde2",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-12T07:52:35.717Z"
+ },
+ "ja/akhaltsikhe-old-rabati": {
+  "hash": "276ee194ea2e",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-12T07:52:36.232Z"
+ },
+ "ja/bandung-vesper-sky-bar-lounge": {
+  "hash": "5fc540b6d9e3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "訪れる人の大半がショーウィンドウばかり見ているこの通りでは、それ自体がひとつの魅力といえるでしょう。",
+  "at": "2026-12-12T07:52:37.127Z"
+ },
+ "ja/guanajuato-mirador-de-rayas": {
+  "hash": "bbacb2e7218f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "グアナフアトの運転手はこうした頼みに慣れていますし、通りがかる車を道端で当てもなく待たずに済みます。",
+  "at": "2026-12-12T07:52:38.283Z"
+ },
+ "ko/akhaltsikhe-old-rabati": {
+  "hash": "0df4fcfabce4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이 집의 메뉴는 밖에서 짐작할 수 있는 것이 아닙니다. 테이블에 앉아 메뉴판을 보면 현재 가격도 함께 나와",
+  "at": "2026-12-12T07:52:44.913Z"
+ },
+ "ko/bandung-vesper-sky-bar-lounge": {
+  "hash": "1fb34455e721",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "베스퍼 스카이 바 앤 라운지는 사람들을 따라가다 발견하는 곳이 아니라 고개를 들어야 비로소 눈에 들어오는 곳입니다.",
+  "at": "2026-12-12T07:52:49.390Z"
+ },
+ "ko/guanajuato-mirador-de-rayas": {
+  "hash": "68cdb40c8bc3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "등 뒤로는 그 화려한 바로크 석조 건축의 자금줄이었던 땅이 펼쳐져 있습니다.",
+  "at": "2026-12-12T07:52:52.866Z"
+ },
+ "zh/akhaltsikhe-old-rabati": {
+  "hash": "8fe5df5f5cff",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "餐厅的菜单光在门外是猜不出来的，入座后翻看即可，上面也标有当前价格。",
+  "at": "2026-12-12T07:53:00.553Z"
+ },
+ "zh/bandung-vesper-sky-bar-lounge": {
+  "hash": "def1c1f68868",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "在一条游客目光都盯着橱窗的街上，这一点本身就很难得。",
+  "at": "2026-12-12T07:53:01.317Z"
+ },
+ "zh/guanajuato-mirador-de-rayas": {
+  "hash": "230ddcf7f6b7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "作为一处路边观景点，这里标注为全天开放，这也在意料之中。",
+  "at": "2026-12-12T07:53:06.486Z"
  }
 }
