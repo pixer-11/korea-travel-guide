@@ -274,16 +274,18 @@ async function plausibleViaPublicDashboard() {
     });
     google = { day: gd?.metrics?.[0] ?? 0, d28: g28?.metrics?.[0] ?? 0 };
   } catch (e) { console.log('google-source metric skipped:', e.message); }
-  // Monday: the week's affiliate clicks by placement, partner and page kind
+  // Monday: the week's affiliate clicks by page kind and top pages
   // (lib/affiliate-breakdown.mjs). A failed query costs only these lines.
   let affLines = null;
   if (isBreakdownDay(new Date(), process.env.AFF_BREAKDOWN === '1')) {
     try {
       const week = [`${isoDay(-7).slice(0, 10)}T00:00:00+00:00`, `${dayLabel}T23:59:59+00:00`];
       const goal = [['is', 'event:goal', ['Affiliate click']]];
-      const dim = (d) => pq({ metrics: ['events'], filters: goal, dimensions: [d], date_range: week, pagination: { limit: 50 } });
-      const [placement, partner, page] = await Promise.all(['placement', 'partner', 'page'].map((k) => dim(`event:props:${k}`)));
-      affLines = breakdownLines({ placement, partner, page }, { eventSlugs: eventSlugSet() });
+      // By page only: custom properties (placement, partner) are not in the
+      // site's Plausible plan — "does not have access to the custom properties
+      // feature" (dry run, 2026-12-13). The page a click came from is.
+      const page = await pq({ metrics: ['events'], filters: goal, dimensions: ['event:page'], date_range: week, pagination: { limit: 200 } });
+      affLines = breakdownLines({ page }, { eventSlugs: eventSlugSet(), pageLabel });
     } catch (e) { console.log('affiliate breakdown skipped:', e.message); }
   }
   const [visitors = 0, pageviews = 0, bounce = 0, dur = 0] = agg?.metrics ?? [];

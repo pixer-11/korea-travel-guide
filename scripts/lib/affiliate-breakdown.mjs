@@ -1,6 +1,7 @@
-// Which link earns the clicks — a weekly breakdown of the site's own
+// Which pages earn the clicks — a weekly breakdown of the site's own
 // "Affiliate click" events (BaseLayout tags each with placement, partner and
-// page). The daily report carried only a total, so "which button, on which
+// page; the Plausible plan exposes only the page, so the report uses that —
+// placement/partner rows are formatted if a plan change ever provides them). The daily report carried only a total, so "which button, on which
 // kind of page" could not be answered from anything the owner reads.
 //
 // Booking-side numbers (Travelpayouts' statistics API) need a token the owner
@@ -50,7 +51,7 @@ const top = (rows, n) => rows.filter((r) => r.n > 0).sort((a, b) => b.n - a.n).s
 const join = (rows) => rows.map((r) => `${r.k} ${r.n}`).join(' · ');
 
 // rows: Plausible query results ({ dimensions: [value], metrics: [events] }).
-export function breakdownLines({ placement = [], partner = [], page = [] }, { eventSlugs, days = 7 } = {}) {
+export function breakdownLines({ placement = [], partner = [], page = [] }, { eventSlugs, days = 7, pageLabel } = {}) {
   const sum = (rows) => rows.reduce((s, r) => s + (Number(r.metrics?.[0]) || 0), 0);
   const total = sum(placement) || sum(partner) || sum(page);
   if (!total) return [`🔗 지난 ${days}일 제휴 클릭 0회`];
@@ -68,7 +69,12 @@ export function breakdownLines({ placement = [], partner = [], page = [] }, { ev
   const pk = top(byKey(page, (p) => pageKind(p, eventSlugs)), 5);
   if (pl.length) L.push(`   └ 자리: ${join(pl)}`);
   if (pa.length) L.push(`   └ 제휴처: ${join(pa)}`);
-  if (pk.length) L.push(`   └ 페이지: ${join(pk)}`);
+  if (pk.length) L.push(`   └ 페이지 종류: ${join(pk)}`);
+  // The pages themselves, when a labeller is given (the report's pageLabel).
+  if (pageLabel) {
+    const pages = top(byKey(page, (p) => pageLabel(String(p || '').replace(/^\/(ko|ja|es|zh)(?=\/)/, ''))), 3);
+    for (const r of pages) L.push(`   • ${r.k} — ${r.n}`);
+  }
   return L;
 }
 
