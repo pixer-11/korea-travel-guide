@@ -4237,7 +4237,9 @@
   "kennedy-town-new-praya-kennedy-town\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/New_Praya%2C_Kennedy_Town_22-09-2021.jpg/1920px-New_Praya%2C_Kennedy_Town_22-09-2021.jpg": 1920,
   "lombok-malimbu-hill\u0001https://fastly.4sqi.net/img/general/original/11565646_glBsmuDwaurDlsr7q2wZYCa9x8C08mLlN8dARYx9cnI.jpg": 960,
   "matamata-kaimai-mamaku-lookout\u0001https://fastly.4sqi.net/img/general/original/1381049123_h1dqXIyD_40JHshBnHHJhZWVxjHFza63Wv2L2mZ07QI.jpg": 1920,
-  "san-miguel-de-allende-el-mirador\u0001https://fastly.4sqi.net/img/general/original/52070315_rG2D_pH4gOx1TKuQxvdKdjawXXFoj6Zl10DCMAmzrUs.jpg": 1920
+  "san-miguel-de-allende-el-mirador\u0001https://fastly.4sqi.net/img/general/original/52070315_rG2D_pH4gOx1TKuQxvdKdjawXXFoj6Zl10DCMAmzrUs.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4424,8 +4426,8 @@
   },
   "jakarta-esa": {
    "width": 1080,
-   "attempts": 12,
-   "nextTry": "2026-12-13",
+   "attempts": 13,
+   "nextTry": "2026-12-20",
    "flaggedAt": "2026-09-17",
    "lastResult": "no-wider"
   },
@@ -4466,8 +4468,8 @@
   },
   "istanbul-bosphorus-view-point": {
    "width": 1080,
-   "attempts": 11,
-   "nextTry": "2026-12-13",
+   "attempts": 12,
+   "nextTry": "2026-12-20",
    "flaggedAt": "2026-09-21",
    "lastResult": "no-wider"
   },
@@ -4795,7 +4797,13 @@
    "attempts": 0,
    "nextTry": "2026-12-13",
    "flaggedAt": "2026-12-13"
+  },
+  "chamonix-telepherique-aiguille-du-midi": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-13",
+   "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-13T07:52:31.623Z"
+ "updated": "2026-12-13T19:37:23.318Z"
 }
