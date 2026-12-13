@@ -378,5 +378,24 @@
     "after": 111,
     "delta": -0.42487046632124353,
     "level": "insufficient"
+  },
+  {
+    "measured": "2026-12-10",
+    "window": {
+      "prev": {
+        "startDate": "2026-11-27",
+        "endDate": "2026-12-03"
+      },
+      "next": {
+        "startDate": "2026-12-04",
+        "endDate": "2026-12-10"
+      }
+    },
+    "size": 12,
+    "survived": 10,
+    "before": 174,
+    "after": 147,
+    "delta": -0.15517241379310345,
+    "level": "insufficient"
   }
 ]

@@ -1,75 +1,85 @@
 {
- "measured": "2026-12-06",
+ "measured": "2026-12-13",
  "window": {
-  "start": "2026-11-06",
-  "end": "2026-12-04"
+  "start": "2026-11-13",
+  "end": "2026-12-11"
  },
  "note": "Per-slug Search Console performance, languages summed. Written by scripts/gsc-report.mjs on its daily run; consumed by scripts/backfill-photos-alt.mjs to serve the photo queue in earnings order.",
  "pages": {
+  "pattaya-the-collective-pattaya": {
+   "clicks": 1,
+   "impressions": 1,
+   "position": 7
+  },
   "tokyo-miss-international-2026": {
    "clicks": 2,
-   "impressions": 29,
+   "impressions": 28,
    "position": 1
   },
   "ho-chi-minh-city-ben-nghe-street-food": {
    "clicks": 1,
-   "impressions": 11,
-   "position": 60.7
+   "impressions": 26,
+   "position": 59.8
   },
   "okinawa-chatan-steam-seafood": {
    "clicks": 1,
+   "impressions": 4,
+   "position": 40.3
+  },
+  "al-ain-al-ain-oasis": {
+   "clicks": 0,
    "impressions": 1,
-   "position": 11
+   "position": 44
   },
   "alcaniz-motogp-aragon-grand-prix": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 83
+   "impressions": 8,
+   "position": 80.3
+  },
+  "ayutthaya-the-artisans-ayutthaya": {
+   "clicks": 0,
+   "impressions": 9,
+   "position": 12
   },
   "ayutthaya-wat-mahathat": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 82.3
+   "impressions": 4,
+   "position": 76.5
   },
   "bangkok-chatuchak-weekend-market": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 76
+   "impressions": 3,
+   "position": 75.7
   },
   "bangkok-chinatown-night-market": {
    "clicks": 0,
    "impressions": 1,
    "position": 72
   },
-  "bengaluru-guns-n-roses-india-tour": {
-   "clicks": 0,
-   "impressions": 19,
-   "position": 5
-  },
   "bologna-piazza-maggiore": {
    "clicks": 0,
    "impressions": 3,
    "position": 82.3
   },
-  "chengdu-anshun-bridge": {
+  "bordeaux-miroir-d-eau": {
    "clicks": 0,
    "impressions": 1,
+   "position": 73
+  },
+  "chengdu-anshun-bridge": {
+   "clicks": 0,
+   "impressions": 2,
    "position": 8
   },
-  "chiang-mai-wat-chedi-luang": {
+  "chiang-rai-khao-soi-restaurant": {
    "clicks": 0,
    "impressions": 1,
    "position": 100
   },
   "da-nang-the-marble-mountains": {
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "position": 19
-  },
-  "genting-highlands-resorts-world-genting": {
-   "clicks": 0,
-   "impressions": 2,
-   "position": 55
   },
   "hiroshima-itsukushima-jinja": {
    "clicks": 0,
@@ -80,6 +90,11 @@
    "clicks": 0,
    "impressions": 1,
    "position": 41
+  },
+  "hyderabad-golconda-fort": {
+   "clicks": 0,
+   "impressions": 3,
+   "position": 1.5
   },
   "istanbul-eurovolley-women-2026-final-stage": {
    "clicks": 0,
@@ -93,8 +108,8 @@
   },
   "jeju-black-pork": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 68.7
+   "impressions": 2,
+   "position": 69.5
   },
   "jumeirah-souk-madinat-jumeirah": {
    "clicks": 0,
@@ -116,11 +131,6 @@
    "impressions": 1,
    "position": 9
   },
-  "lombok-vandal-restaurant-elevated-global-street-food": {
-   "clicks": 0,
-   "impressions": 79,
-   "position": 2
-  },
   "los-angeles-hollyhock-house": {
    "clicks": 0,
    "impressions": 1,
@@ -133,7 +143,7 @@
   },
   "madrid-el-campero": {
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "position": 27
   },
   "madrid-formula-1-spanish-grand-prix-madring": {
@@ -143,8 +153,8 @@
   },
   "milan-langosteria-montenapoleone": {
    "clicks": 0,
-   "impressions": 12,
-   "position": 66.8
+   "impressions": 16,
+   "position": 66.4
   },
   "new-delhi-yamuna-ghat": {
    "clicks": 0,
@@ -173,13 +183,23 @@
   },
   "provence-lavender-fields": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 45
+   "impressions": 7,
+   "position": 90.9
+  },
+  "seoul-euljiro": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 71
   },
   "seoul-restaurant-san": {
    "clicks": 0,
    "impressions": 2,
    "position": 1
+  },
+  "seoul-stray-kids-concert": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 11
   },
   "sepang-malaysia-motogp-petronas-grand-prix-of-malaysia": {
    "clicks": 0,
@@ -191,11 +211,6 @@
    "impressions": 8,
    "position": 2
   },
-  "sheung-wan-hollywood-road-park": {
-   "clicks": 0,
-   "impressions": 5,
-   "position": 1
-  },
   "suzhou-classical-gardens-of-suzhou": {
    "clicks": 0,
    "impressions": 2,
@@ -203,23 +218,33 @@
   },
   "tokyo-comic-market-108-summer-comiket": {
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "position": 33
+  },
+  "tokyo-pan-pacific-open-toray-pan-pacific-open": {
+   "clicks": 0,
+   "impressions": 7,
+   "position": 8
   },
   "vancouver-boynextdoor-concert-queen-elizabeth-theatre": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 10
+   "impressions": 1,
+   "position": 9
   },
   "agra-taj-terrace": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 6.5
+   "impressions": 1,
+   "position": 8
   },
   "austin-formula-1-united-states-grand-prix": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 29.7
+   "impressions": 2,
+   "position": 7
+  },
+  "bali-secret-garden-village": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 5
   },
   "bali-this-is-bali-balinese-food-desserts": {
    "clicks": 0,
@@ -228,8 +253,13 @@
   },
   "bangkok-the-island-bangkok-top-rated-thai-restaurant-bar": {
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "position": 6
+  },
+  "bengaluru-guns-n-roses-india-tour": {
+   "clicks": 0,
+   "impressions": 19,
+   "position": 5
   },
   "busan-billie-jean": {
    "clicks": 0,
@@ -238,7 +268,7 @@
   },
   "busan-cheongsapo": {
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "position": 7
   },
   "busan-haeundae": {
@@ -248,7 +278,7 @@
   },
   "central-central-mid-levels-escalators": {
    "clicks": 0,
-   "impressions": 9,
+   "impressions": 14,
    "position": 3
   },
   "christchurch-riccarton-house-and-bush": {
@@ -279,12 +309,12 @@
   "ho-chi-minh-city-2026-vietnam-national-games": {
    "clicks": 0,
    "impressions": 3,
-   "position": 6
+   "position": 7
   },
-  "huacachina-huacachina-oasis": {
+  "hue-vietnamese-food-hue-local-food-fastfood-22-restaurant-hue": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 37
+   "impressions": 2,
+   "position": 2
   },
   "jaipur-sheesh-mahal-amber-fort": {
    "clicks": 0,
@@ -298,13 +328,13 @@
   },
   "jakarta-taman-mini-indonesia-indah": {
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "position": 4
   },
   "kaohsiung-kaohsiung-central-park": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 11.3
+   "impressions": 1,
+   "position": 19
   },
   "katong-east-coast-park": {
    "clicks": 0,
@@ -321,35 +351,30 @@
    "impressions": 5,
    "position": 33
   },
+  "phuket-green-elephant-sanctuary-park": {
+   "clicks": 0,
+   "impressions": 2,
+   "position": 17
+  },
   "shanghai-chinajoy": {
    "clicks": 0,
    "impressions": 2,
    "position": 1
   },
+  "sheung-wan-hollywood-road-park": {
+   "clicks": 0,
+   "impressions": 4,
+   "position": 1
+  },
   "singapore-lau-pa-sat": {
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "position": 7
-  },
-  "singapore-mozmoji": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
   },
   "sokcho-seoraksan-cable-car": {
    "clicks": 0,
    "impressions": 1,
    "position": 10
-  },
-  "tangerang-boynextdoor-indonesia": {
-   "clicks": 0,
-   "impressions": 8,
-   "position": 10
-  },
-  "tokyo-pan-pacific-open-toray-pan-pacific-open": {
-   "clicks": 0,
-   "impressions": 5,
-   "position": 8
   },
   "washington-dc-founding-farmers-dc": {
    "clicks": 0,
@@ -358,7 +383,7 @@
   },
   "bali-livingstone": {
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "position": 20
   },
   "dubai-al-fahidi-historical-neighbourhood": {
@@ -378,28 +403,13 @@
   },
   "harbin-jile-temple": {
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "position": 21
-  },
-  "hobart-port-arthur-historic-site": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 3
   },
   "hoi-an-me-hoi-an-rooftop-coffee-kitchen": {
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "position": 7
-  },
-  "hue-vietnamese-food-hue-local-food-fastfood-22-restaurant-hue": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
-  "jakarta-gajah-mada-food-street": {
-   "clicks": 0,
-   "impressions": 5,
-   "position": 2
   },
   "jeonju-jeonju-hanok-village-cafe-masirange": {
    "clicks": 0,
@@ -410,6 +420,11 @@
    "clicks": 0,
    "impressions": 1,
    "position": 35
+  },
+  "little-india-little-india-arcade": {
+   "clicks": 0,
+   "impressions": 2,
+   "position": 47
   },
   "los-angeles-grand-central-market": {
    "clicks": 0,
@@ -431,15 +446,10 @@
    "impressions": 2,
    "position": 7
   },
-  "new-york-strand-bookstore": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
   "paju-the-third-tunnel": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 41
+   "impressions": 2,
+   "position": 23
   },
   "phuket-phuket-old-town": {
    "clicks": 0,
@@ -448,38 +458,33 @@
   },
   "qingdao-zhanshan-temple": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 73
+   "impressions": 2,
+   "position": 47.5
   },
   "seoul-gyeongbokgung-palace": {
    "clicks": 0,
    "impressions": 1,
    "position": 1
   },
-  "seville-plaza-de-espana": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 78
-  },
-  "shanghai-atelier-kau-lou-opia": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 4
-  },
   "shanghai-shanghai-museum": {
    "clicks": 0,
-   "impressions": 7,
-   "position": 82.3
+   "impressions": 6,
+   "position": 83.2
   },
   "shanghai-shanghai-tower": {
    "clicks": 0,
-   "impressions": 6,
-   "position": 12.2
+   "impressions": 3,
+   "position": 14
   },
   "sheung-wan-liang-yi-museum": {
    "clicks": 0,
    "impressions": 1,
    "position": 1
+  },
+  "tangerang-boynextdoor-indonesia": {
+   "clicks": 0,
+   "impressions": 7,
+   "position": 3
   },
   "tokyo-smith-wollensky": {
    "clicks": 0,
@@ -488,33 +493,33 @@
   },
   "tokyo-vannelli-coffee": {
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 5,
    "position": 2
-  },
-  "turin-museo-egizio": {
-   "clicks": 0,
-   "impressions": 2,
-   "position": 16
   },
   "xi-an-beiyuanmen": {
    "clicks": 0,
-   "impressions": 5,
-   "position": 11.7
+   "impressions": 3,
+   "position": 1
   },
   "zhangjiajie-zhangjiajie-glass-bridge": {
    "clicks": 0,
    "impressions": 1,
    "position": 80
   },
+  "abu-dhabi-qasr-al-hosn": {
+   "clicks": 0,
+   "impressions": 2,
+   "position": 2
+  },
   "ajman-the-seat-cafe": {
    "clicks": 0,
-   "impressions": 12,
-   "position": 15.4
+   "impressions": 17,
+   "position": 13.4
   },
   "ajman-yemeni-corner-restaurant": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 9.5
+   "impressions": 2,
+   "position": 41.5
   },
   "andong-talbing-go": {
    "clicks": 0,
@@ -526,15 +531,15 @@
    "impressions": 1,
    "position": 3
   },
-  "ayutthaya-the-artisans-ayutthaya": {
+  "ayutthaya-ayutthaya-historical-park": {
    "clicks": 0,
-   "impressions": 5,
-   "position": 12
+   "impressions": 2,
+   "position": 59
   },
   "ayutthaya-the-summer-house": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 53.5
+   "impressions": 4,
+   "position": 32.8
   },
   "baguio-baguio-city-market": {
    "clicks": 0,
@@ -543,7 +548,7 @@
   },
   "bali-bingin-uluwatu-pak-gula": {
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 9,
    "position": 8.4
   },
   "bali-chai-of-the-tiger-indian-street-food": {
@@ -553,23 +558,28 @@
   },
   "bali-cure-bali": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 95.7
+   "impressions": 2,
+   "position": 94
   },
   "bandung-hummingbird-eatery-space": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 41.5
+   "impressions": 3,
+   "position": 49.7
   },
   "bandung-wheels-coffee-roasters-heritage-lifestyle-hub-riau": {
    "clicks": 0,
-   "impressions": 9,
-   "position": 42.9
+   "impressions": 10,
+   "position": 48.7
   },
   "bangkok-cheaper-better-street-food": {
    "clicks": 0,
    "impressions": 1,
    "position": 9
+  },
+  "bangkok-hidden-bangkok-tours": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 52
   },
   "bangkok-jason-mraz-bangkok-2026": {
    "clicks": 0,
@@ -578,8 +588,8 @@
   },
   "bangkok-sea-life-bangkok-ocean-world": {
    "clicks": 0,
-   "impressions": 17,
-   "position": 72.9
+   "impressions": 24,
+   "position": 72.5
   },
   "bangkok-somsak": {
    "clicks": 0,
@@ -593,8 +603,8 @@
   },
   "bangkok-treehouse-cafe-bar": {
    "clicks": 0,
-   "impressions": 8,
-   "position": 47.5
+   "impressions": 12,
+   "position": 49.5
   },
   "bath-royal-victoria-park": {
    "clicks": 0,
@@ -603,13 +613,13 @@
   },
   "bilbao-victor-montes": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 72
+   "impressions": 4,
+   "position": 58.8
   },
   "bodrum-bodrum-castle": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 28
+   "impressions": 3,
+   "position": 22.3
   },
   "boracay-willy-s-rock": {
    "clicks": 0,
@@ -620,6 +630,11 @@
    "clicks": 0,
    "impressions": 2,
    "position": 35
+  },
+  "cameron-highlands-lavender-garden-cameron-lavender": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 44
   },
   "cannes-mural-cannes-cinema": {
    "clicks": 0,
@@ -646,15 +661,20 @@
    "impressions": 2,
    "position": 9
   },
+  "chiang-mai-best-khao-soi-chang-mai": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 81
+  },
   "chuncheon-1-5-dakgalbi": {
    "clicks": 0,
    "impressions": 1,
-   "position": 46
+   "position": 64
   },
   "dubai-al-khayma-heritage-restaurant": {
    "clicks": 0,
-   "impressions": 6,
-   "position": 75.8
+   "impressions": 4,
+   "position": 68.5
   },
   "frankfurt-frankfurter-romer": {
    "clicks": 0,
@@ -663,8 +683,13 @@
   },
   "fujairah-al-meshwar-restaurant": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 32
+   "impressions": 2,
+   "position": 54
+  },
+  "fukuoka-gyukatsu-motomura-fukuoka-parco-branch": {
+   "clicks": 0,
+   "impressions": 5,
+   "position": 33.5
   },
   "fukuoka-manly": {
    "clicks": 0,
@@ -679,17 +704,12 @@
   "guangzhou-shangxiajiu-commercial-pedestrian-street": {
    "clicks": 0,
    "impressions": 2,
-   "position": 19
+   "position": 46.5
   },
   "gyeongju-cafe-arae-heon": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 4
-  },
-  "gyeongju-seongdong-market": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 11
+   "impressions": 3,
+   "position": 4.3
   },
   "hangzhou-xi-lake": {
    "clicks": 0,
@@ -698,8 +718,8 @@
   },
   "hanoi-banh-mi-25": {
    "clicks": 0,
-   "impressions": 9,
-   "position": 71
+   "impressions": 11,
+   "position": 71.1
   },
   "hanoi-hidden-gem-cafe-hanoi": {
    "clicks": 0,
@@ -709,7 +729,12 @@
   "hiroshima-nagataya": {
    "clicks": 0,
    "impressions": 3,
-   "position": 68
+   "position": 56
+  },
+  "ho-chi-minh-city-hai-s-restaurant": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 11
   },
   "ho-chi-minh-city-tonkin-specialty-coffee": {
    "clicks": 0,
@@ -723,38 +748,48 @@
   },
   "ibiza-streetxo-ibiza": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 60
+   "impressions": 2,
+   "position": 60.5
   },
   "incheon-haesong-ssambap": {
    "clicks": 0,
    "impressions": 10,
-   "position": 9.8
+   "position": 8.7
   },
   "incheon-songdo-central-park": {
    "clicks": 0,
-   "impressions": 7,
-   "position": 78.6
+   "impressions": 8,
+   "position": 78.9
   },
   "jaipur-suvarna-mahal": {
    "clicks": 0,
-   "impressions": 7,
-   "position": 72.3
+   "impressions": 9,
+   "position": 69.4
+  },
+  "jakarta-gajah-mada-food-street": {
+   "clicks": 0,
+   "impressions": 4,
+   "position": 64.8
+  },
+  "jakarta-social-house-grand-indonesia": {
+   "clicks": 0,
+   "impressions": 5,
+   "position": 54.2
   },
   "jeju-yongyeon-suspension-bridge": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 25
+   "impressions": 6,
+   "position": 34.4
   },
   "kanazawa-curio-espresso-and-vintage-design-cafe": {
    "clicks": 0,
    "impressions": 5,
-   "position": 29.2
+   "position": 34.6
   },
   "kaohsiung-dome-of-light": {
    "clicks": 0,
-   "impressions": 8,
-   "position": 64.8
+   "impressions": 9,
+   "position": 65.4
   },
   "kota-kinabalu-atkinson-clock-tower": {
    "clicks": 0,
@@ -764,7 +799,12 @@
   "kota-kinabalu-tanjung-aru-beach": {
    "clicks": 0,
    "impressions": 14,
-   "position": 76.4
+   "position": 75.5
+  },
+  "kuala-lumpur-jalinan": {
+   "clicks": 0,
+   "impressions": 3,
+   "position": 49
   },
   "kyoto-yoichiba": {
    "clicks": 0,
@@ -773,18 +813,33 @@
   },
   "labuan-bajo-la-moringa-labuan-bajo": {
    "clicks": 0,
+   "impressions": 3,
+   "position": 38.7
+  },
+  "labuan-bajo-pondok-pohon-tanjung-bunga": {
+   "clicks": 0,
    "impressions": 2,
-   "position": 29.5
+   "position": 5
   },
   "langkawi-kilim-geoforest-park": {
    "clicks": 0,
    "impressions": 2,
    "position": 25.5
   },
+  "las-vegas-peppermill-restaurant-and-fireside-lounge": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 97
+  },
   "little-india-super-deluxe-kitchen": {
    "clicks": 0,
    "impressions": 3,
    "position": 7.7
+  },
+  "lombok-vandal-restaurant-elevated-global-street-food": {
+   "clicks": 0,
+   "impressions": 80,
+   "position": 7
   },
   "los-angeles-bad-roman": {
    "clicks": 0,
@@ -793,38 +848,58 @@
   },
   "los-angeles-urth-caffe": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 71.3
+   "impressions": 6,
+   "position": 64.3
+  },
+  "lyon-carmelo": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 71
   },
   "makati-kowloon-station": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 82
+   "impressions": 3,
+   "position": 77.3
+  },
+  "marina-bay-satay-by-the-bay": {
+   "clicks": 0,
+   "impressions": 4,
+   "position": 69.5
   },
   "nagoya-atsuta-horaiken-honten": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 87.3
+   "impressions": 5,
+   "position": 78.8
   },
   "nagoya-noritake-garden": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 63.3
+   "impressions": 6,
+   "position": 66.5
+  },
+  "nara-todai-ji": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 60
   },
   "new-orleans-napoleon-house": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 56
-  },
-  "new-york-city-atomix": {
-   "clicks": 0,
-   "impressions": 3,
-   "position": 43.3
+   "impressions": 4,
+   "position": 61.3
   },
   "okinawa-zhyvago-coffee-works-okinawa": {
    "clicks": 0,
+   "impressions": 2,
+   "position": 50.5
+  },
+  "orchard-road-ion-sky": {
+   "clicks": 0,
    "impressions": 1,
-   "position": 52
+   "position": 5
+  },
+  "osaka-osaka-castle": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 63
   },
   "palawan-puerto-princesa-subterranean-river-national-park": {
    "clicks": 0,
@@ -833,43 +908,43 @@
   },
   "palawan-secret-lagoon": {
    "clicks": 0,
-   "impressions": 21,
-   "position": 68.8
+   "impressions": 27,
+   "position": 68.7
   },
   "pattaya-mini-siam": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 78.3
+   "impressions": 4,
+   "position": 81.8
   },
   "phuket-cafe-phuket-viewpoint": {
    "clicks": 0,
-   "impressions": 5,
-   "position": 8.6
+   "impressions": 3,
+   "position": 7.3
   },
   "phuket-hug-street-food-kata-phuket": {
    "clicks": 0,
-   "impressions": 342,
-   "position": 52.4
+   "impressions": 366,
+   "position": 49.2
   },
   "provence-lavender-sunflower-field": {
    "clicks": 0,
-   "impressions": 6,
-   "position": 84.7
+   "impressions": 11,
+   "position": 82.6
   },
   "ras-al-khaimah-rukn-al-falafel-cafeteria": {
    "clicks": 0,
-   "impressions": 10,
-   "position": 10.1
+   "impressions": 4,
+   "position": 9.5
   },
   "san-francisco-rich-table": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 72.8
+   "impressions": 5,
+   "position": 77
   },
   "seattle-pike-place-market": {
    "clicks": 0,
-   "impressions": 9,
-   "position": 76.3
+   "impressions": 10,
+   "position": 75.6
   },
   "sentosa-sentosa-sensoryscape": {
    "clicks": 0,
@@ -878,13 +953,18 @@
   },
   "seoul-bukchon-yukgyeong-photo-spot": {
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "position": 1
   },
   "seoul-dallas-pizza": {
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 6,
    "position": 8.7
+  },
+  "seoul-plant-cafe-seoul-yeonnam": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 72
   },
   "seville-la-giralda": {
    "clicks": 0,
@@ -903,23 +983,23 @@
   },
   "singapore-bop-bartenders-of-pony": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 74.8
+   "impressions": 7,
+   "position": 76.1
   },
   "singapore-bouillon-gavroche": {
    "clicks": 0,
-   "impressions": 4,
-   "position": 59.5
+   "impressions": 7,
+   "position": 52.1
   },
   "singapore-casa-mori": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 54
+   "impressions": 4,
+   "position": 68.8
   },
   "singapore-smash-street": {
    "clicks": 0,
-   "impressions": 1,
-   "position": 66
+   "impressions": 3,
+   "position": 70
   },
   "strasbourg-musee-de-l-uvre-notre-dame": {
    "clicks": 0,
@@ -928,18 +1008,23 @@
   },
   "surabaya-surabaya-north-quay": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 10.3
+   "impressions": 4,
+   "position": 10.5
   },
   "suzhou-lion-grove-garden": {
    "clicks": 0,
    "impressions": 1,
-   "position": 53
+   "position": 99
   },
   "taipei-din-tai-fung-101": {
    "clicks": 0,
-   "impressions": 9,
-   "position": 67.7
+   "impressions": 11,
+   "position": 65.5
+  },
+  "taiyuan-jinci": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 97
   },
   "tokyo-formula-e-tokyo-e-prix": {
    "clicks": 0,
@@ -948,8 +1033,8 @@
   },
   "tokyo-fuglen-tokyo": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 4.5
+   "impressions": 1,
+   "position": 1
   },
   "tokyo-ise-sueyoshi": {
    "clicks": 0,
@@ -961,10 +1046,15 @@
    "impressions": 1,
    "position": 10
   },
+  "tokyo-september-grand-sumo-tournament-aki-basho": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 73
+  },
   "tokyo-shinjuku-gyoen-national-garden": {
    "clicks": 0,
-   "impressions": 3,
-   "position": 6
+   "impressions": 4,
+   "position": 5.3
   },
   "turin-baratti-milano": {
    "clicks": 0,
@@ -976,10 +1066,10 @@
    "impressions": 7,
    "position": 66.3
   },
-  "washington-dc-u-s-national-arboretum": {
+  "turin-museo-egizio": {
    "clicks": 0,
    "impressions": 1,
-   "position": 48
+   "position": 66
   },
   "xi-an-xingqinggong-park": {
    "clicks": 0,
@@ -993,13 +1083,8 @@
   },
   "zhangjiajie-tianmenshan-temple": {
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "position": 6
-  },
-  "beijing-arabica-baitasi-store": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 10
   },
   "beijing-hongqiao-market": {
    "clicks": 0,
@@ -1013,13 +1098,8 @@
   },
   "boston-boston-common": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 20
-  },
-  "central-man-mo-temple": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 73
+   "impressions": 3,
+   "position": 46.7
   },
   "chengdu-chengdu-museum": {
    "clicks": 0,
@@ -1033,13 +1113,18 @@
   },
   "chiang-mai-the-baristro-asian-style": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 49
+   "impressions": 3,
+   "position": 51.3
   },
   "chinatown-my-awesome-cafe": {
    "clicks": 0,
-   "impressions": 10,
-   "position": 55.2
+   "impressions": 6,
+   "position": 55
+  },
+  "genting-highlands-resorts-world-genting": {
+   "clicks": 0,
+   "impressions": 4,
+   "position": 52.3
   },
   "guangzhou-guangzhou-tv-tower": {
    "clicks": 0,
@@ -1061,15 +1146,10 @@
    "impressions": 1,
    "position": 30
   },
-  "hangzhou-leifeng-pagoda": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 84
-  },
   "harbin-harbin-ice-snow-world": {
    "clicks": 0,
-   "impressions": 2,
-   "position": 9.5
+   "impressions": 1,
+   "position": 9
   },
   "hiroshima-hiroshima-breakfast": {
    "clicks": 0,
@@ -1080,11 +1160,6 @@
    "clicks": 0,
    "impressions": 6,
    "position": 19.8
-  },
-  "little-india-chola-cafe-biryani-house-best-biryani-in-singapore": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 1
   },
   "lombok-elamu-lombok": {
    "clicks": 0,
@@ -1111,6 +1186,11 @@
    "impressions": 1,
    "position": 9
   },
+  "paris-kubaba": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
   "philadelphia-reading-terminal-market": {
    "clicks": 0,
    "impressions": 5,
@@ -1136,25 +1216,25 @@
    "impressions": 1,
    "position": 21
   },
-  "strasbourg-christmas-in-alsace": {
-   "clicks": 0,
-   "impressions": 1,
-   "position": 2
-  },
   "suzhou-master-of-the-nets-garden": {
    "clicks": 0,
-   "impressions": 9,
-   "position": 4.6
+   "impressions": 1,
+   "position": 10
   },
   "taiping-taiping-lake-gardens": {
    "clicks": 0,
-   "impressions": 5,
-   "position": 5
+   "impressions": 6,
+   "position": 5.8
   },
   "taiyuan-shanxi-museum": {
    "clicks": 0,
    "impressions": 1,
    "position": 12
+  },
+  "tokyo-tokyo-tower": {
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9
   }
  }
 }
