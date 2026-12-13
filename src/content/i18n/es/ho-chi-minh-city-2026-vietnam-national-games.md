@@ -1,50 +1,50 @@
 ---
 lang: es
 slug: ho-chi-minh-city-2026-vietnam-national-games
-srcHash: 'e89cb18e3d03'
+srcHash: 'fba4d7f13956'
 title: 'Juegos Nacionales de Vietnam 2026: fechas, entradas y sede (Ciudad Ho Chi Minh)'
-description: Los Juegos Nacionales de Vietnam 2026 se celebran en Ciudad Ho Chi Minh, Vietnam, del 20 de noviembre al 12 de diciembre de 2026. Qué son, cuándo y dónde se disputan, y cómo organizar una visita.
-quickAnswer: Los Juegos Nacionales de Vietnam 2026 se disputan del 20 de noviembre al 12 de diciembre de 2026, con Ciudad Ho Chi Minh como sede principal y pruebas adicionales en Đồng Nai y Đồng Tháp. Se trata de la décima edición del mayor evento multideportivo del país, con 973 pruebas repartidas en 48 disciplinas. Antes de planificar la visita conviene confirmar en el sitio oficial los horarios exactos de cada sede y los detalles de las entradas.
+description: Los Juegos Nacionales de Vietnam 2026 tenían como fechas anunciadas del 20 de noviembre al 12 de diciembre de 2026, en Ciudad Ho Chi Minh, con 973 pruebas repartidas en 48 deportes.
+quickAnswer: Las fechas anunciadas para los Juegos Nacionales de Vietnam 2026 eran del 20 de noviembre al 12 de diciembre de 2026. La sede principal era Ciudad Ho Chi Minh, y otras pruebas se repartían entre Đồng Nai y Đồng Tháp. Se trataba de la 10.ª edición del mayor acontecimiento multideportivo del país, con 973 pruebas en 48 deportes. Cada deporte tenía sus propias sedes, horarios de sesión y sistema de venta de entradas.
 faq:
-  - q: ¿Cuándo se celebran exactamente los Juegos Nacionales de Vietnam 2026?
-    a: Del 20 de noviembre al 12 de diciembre de 2026, con Ciudad Ho Chi Minh como sede principal y pruebas adicionales en las provincias de Đồng Nai y Đồng Tháp.
-  - q: ¿Dónde puedo consultar el calendario oficial y la lista de sedes?
-    a: El sitio oficial de los Juegos Nacionales de Vietnam publica la asignación de sedes por deporte y los horarios de cada sesión; conviene revisarlo antes de organizar los desplazamientos entre sedes.
-  - q: ¿Cómo consigo las entradas?
-    a: Lo mejor es confirmar horarios y entradas directamente en el sitio oficial, ya que las condiciones pueden variar según el deporte y la sede.
-  - q: ¿Ciudad Ho Chi Minh es la única ciudad anfitriona?
-    a: No. Ciudad Ho Chi Minh acoge la mayoría de las pruebas, pero las provincias de Đồng Nai y Đồng Tháp también organizan una parte de las 973 pruebas repartidas en 48 deportes.
-  - q: ¿Qué hay cerca si tengo un día libre entre sesiones?
-    a: Los puntos de interés del Distrito 1 de Ciudad Ho Chi Minh (el mercado de Bến Thành, el Palacio de la Reunificación y la zona de la Catedral de Notre-Dame de Saigón) están a poca distancia en coche de la mayoría de las sedes céntricas los días sin competición.
+  - q: ¿Cuáles eran las fechas exactas de los Juegos Nacionales de Vietnam 2026?
+    a: Las fechas anunciadas eran del 20 de noviembre al 12 de diciembre de 2026. Ciudad Ho Chi Minh ejercía de anfitriona principal y había sedes adicionales en las provincias de Đồng Nai y Đồng Tháp.
+  - q: ¿Dónde figuraban el calendario oficial y la lista de sedes?
+    a: En el programa anunciado, cada deporte tenía asignados una sede y unos horarios de sesión propios, distribuidos entre Ciudad Ho Chi Minh, Đồng Nai y Đồng Tháp. Entre algunas sedes había una hora o más de trayecto por carretera.
+  - q: ¿Cómo se conseguían las entradas?
+    a: La venta de entradas variaba según el deporte y la sede. En Vietnam, los juegos nacionales de esta envergadura han combinado tradicionalmente rondas clasificatorias de acceso libre con finales de pago en los deportes más populares.
+  - q: ¿Era Ciudad Ho Chi Minh la única ciudad anfitriona?
+    a: No. Ciudad Ho Chi Minh acogía la mayoría de las pruebas como sede principal, mientras que a las provincias de Đồng Nai y Đồng Tháp les correspondía una parte de las 973 pruebas de los 48 deportes.
+  - q: ¿Qué había cerca para aprovechar un día libre entre sesiones?
+    a: Los lugares emblemáticos del Distrito 1 de Ciudad Ho Chi Minh, como el mercado Bến Thành, el Palacio de la Reunificación o la zona de la catedral de Notre-Dame de Saigón, quedaban a un breve trayecto de la mayoría de las sedes céntricas.
 ---
 
-## Qué son en realidad los Juegos Nacionales de Vietnam 2026
+## Qué son realmente los Juegos Nacionales de Vietnam 2026
 
-Se trata de la décima edición de los Juegos Nacionales de Vietnam (Đại hội Thể thao toàn quốc), el equivalente doméstico de unos Juegos Olímpicos nacionales que se celebran aproximadamente cada cuatro años. Se disputan del 20 de noviembre al 12 de diciembre de 2026: 973 pruebas, 48 deportes y miles de atletas procedentes de provincias y ciudades de todo Vietnam. Ciudad Ho Chi Minh es la sede principal, y comparte la organización con las provincias de Đồng Nai y Đồng Tháp.
+Los 10.º Juegos Nacionales de Vietnam (Đại hội Thể thao toàn quốc) vienen a ser unas olimpiadas de ámbito nacional y se celebran aproximadamente cada cuatro años. Las fechas anunciadas para esta edición eran del 20 de noviembre al 12 de diciembre de 2026, con 973 pruebas, 48 deportes y miles de deportistas procedentes de provincias y ciudades de todo el país. Ciudad Ho Chi Minh fue designada anfitriona principal y compartía la organización con las provincias de Đồng Nai y Đồng Tháp.
 
-Para quien visite el evento, esto se traduce en tres semanas de competición casi ininterrumpida en lugar de un espectáculo de un solo día. La carga se reparte entre la infraestructura deportiva ya existente en Ciudad Ho Chi Minh —estadios, pabellones cubiertos, centros acuáticos y salas de tiro o deportes de combate distribuidos por la ciudad y sus distritos periféricos—, a la que se suman las sedes de las dos provincias asociadas.
+Para el visitante, esto suponía tres semanas de competición casi ininterrumpida, muy lejos de un gran espectáculo de un solo día. El programa aprovechaba las instalaciones deportivas ya existentes en Ciudad Ho Chi Minh: estadios, pabellones cubiertos, centros acuáticos y salas de tiro o de deportes de combate repartidos por la ciudad y sus distritos periféricos, además de las sedes de las dos provincias asociadas.
 
 ## Dónde se disputan las pruebas
 
-Con 48 deportes repartidos entre tres localidades, ningún estadio concentra la totalidad de los Juegos. Las sedes más grandes de Ciudad Ho Chi Minh, entre ellas sus principales instalaciones de escala nacional y los complejos deportivos universitarios, suelen acoger los deportes estrella: atletismo, natación y gimnasia.
+Al repartirse 48 deportes entre tres localidades, ningún estadio tenía asignados los Juegos completos. Las grandes instalaciones de Ciudad Ho Chi Minh, entre ellas sus recintos de categoría de estadio nacional y los complejos deportivos universitarios, suelen acoger los deportes estrella, como el atletismo, la natación y la gimnasia.
 
-- Provincia de Đồng Nai: sedes adicionales para algunos deportes, a poca distancia en coche al noreste de Ciudad Ho Chi Minh.
-- Provincia de Đồng Tháp: más pruebas, en la región del delta del Mekong, al suroeste de la ciudad.
-- La asignación exacta de sedes por deporte y los calendarios completos solo aparecen en el sitio oficial de los Juegos, no en la cobertura general de prensa.
+- Provincia de Đồng Nai: sedes adicionales para algunos deportes, a poca distancia en coche al nordeste de Ciudad Ho Chi Minh.
+- Provincia de Đồng Tháp: otras pruebas, en la región del delta del Mekong, al suroeste de la ciudad.
+- Las sedes y los horarios de sesión se fijaban deporte por deporte, no para el conjunto de los Juegos.
 
-Si el objetivo es un deporte concreto, conviene consultar su sede y horarios específicos antes de reservar el transporte, ya que una final de tiro y una serie de natación el mismo día pueden estar a una hora de distancia en coche.
+Las distancias pesaban mucho: una final de tiro y una serie de natación del mismo día podían estar a una hora en coche la una de la otra.
 
-## Cómo conseguir entradas y organizar el viaje
+## Entradas y elección de fechas para el viaje
 
-En Vietnam, los juegos nacionales multideportivos de esta envergadura han combinado tradicionalmente rondas clasificatorias de entrada gratuita con finales de pago para los deportes más populares, aunque las condiciones exactas varían según la sede y el deporte. Lo más fiable es confirmar horarios y entradas en el sitio oficial en lugar de fiarse de listados de terceros.
+En Vietnam, los juegos nacionales multideportivos de esta envergadura han combinado tradicionalmente rondas clasificatorias de acceso libre con finales de pago en los deportes más populares. En esta edición, la venta de entradas variaba según la sede y el deporte.
 
-Como los Juegos se extienden a lo largo de tres semanas y media, conviene elegir las fechas del viaje en función de los deportes que realmente se quieran ver, en vez de intentar abarcarlo todo. Las ceremonias de apertura y clausura suelen concentrar las mayores multitudes y la logística más complicada; las sesiones entre semana, a mitad del evento, suelen ser más tranquilas.
+Con un calendario programado a lo largo de tres semanas y media, ninguna visita corta permitía abarcar todos los deportes. Las ceremonias de inauguración y clausura suelen atraer a las mayores multitudes y exigir la logística más complicada, mientras que las sesiones entre semana a mitad de los Juegos acostumbran a ser más tranquilas.
 
-## Cómo moverse durante las semanas de competición
+## Cómo desplazarse durante las semanas de los Juegos
 
-Ciudad Ho Chi Minh se mueve en motocicleta, con aplicaciones de transporte con conductor (Grab es la dominante) y taxis con taxímetro; existen autobuses públicos, pero resultan más lentos para los trayectos entre sedes situadas en distintas zonas de la ciudad. Las motos y coches de Grab son la opción práctica por defecto para llegar a los complejos deportivos periféricos.
+En Ciudad Ho Chi Minh la movilidad gira en torno a las motos, las aplicaciones de transporte (Grab es la predominante) y los taxis con taxímetro. Hay autobuses públicos, pero resultan más lentos para cruzar la ciudad de una sede a otra. Las motos y los coches de Grab eran la opción más práctica para llegar a los complejos deportivos de la periferia.
 
-- Conviene reservar los trayectos de Grab con antelación en torno al inicio y el final de las sesiones, cuando la demanda cerca de las sedes se dispara.
-- Si un deporte se disputa en Đồng Nai o Đồng Tháp, es mejor plantearlo como excursión de un día completo, calculando entre dos y tres horas de carretera en cada trayecto.
-- El vietnamita es el idioma predominante en las sedes; la señalización básica del evento puede no estar en varios idiomas, así que conviene confirmar con antelación los números de puerta y entrada a través del sitio oficial.
-- De finales de noviembre a principios de diciembre, Ciudad Ho Chi Minh está en plena estación seca, por lo que hay que esperar calor y sol antes que lluvia; conviene llevar agua para las sedes de atletismo al aire libre o de tiro.
+- La demanda de Grab en los alrededores de las sedes solía dispararse al principio y al final de cada sesión.
+- Asistir a un deporte en Đồng Nai o Đồng Tháp equivalía a una excursión de un día desde Ciudad Ho Chi Minh, con dos o tres horas de carretera en cada sentido.
+- En las sedes se hablaba sobre todo vietnamita, y la señalización básica no siempre era bilingüe, ni siquiera la de los números de puertas y accesos.
+- De finales de noviembre a principios de diciembre es estación seca en Ciudad Ho Chi Minh, con más calor y sol que lluvia, algo que se notaba sobre todo en las sedes de atletismo y tiro al aire libre.

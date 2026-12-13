@@ -1,72 +1,72 @@
 ---
 lang: es
 slug: adana-world-rak-festival
-srcHash: 'b472184b8ee6'
+srcHash: 'e16af55c2e58'
 title: 'Festival Mundial del Rakı en Adana: fechas, entradas y lugar'
-description: 'El sábado 12 de diciembre de 2026, Adana celebra el Festival Mundial del Rakı: toda una noche de kebab, música y baile en plena calle, en torno al bazar de Kazancılar, en el casco antiguo.'
-quickAnswer: El sábado 12 de diciembre de 2026, Adana celebra el Festival Mundial del Rakı (World Rakı Festival). Durante toda la noche, las calles que rodean el bazar de Kazancılar, en el casco antiguo, se llenan de kebab, música y baile. La cita se repite cada año la noche del segundo sábado de diciembre. Antes de viajar, conviene consultar en la fuente oficial del festival el programa definitivo, los límites del recinto y la venta de entradas, si la hubiera.
+description: El Festival Mundial del Rakı de Adana tenía como fecha el sábado 12 de diciembre de 2026. Era una fiesta callejera de toda la noche en torno al bazar de Kazancılar, en el casco antiguo.
+quickAnswer: La edición de 2026 del Festival Mundial del Rakı de Adana tenía como fecha el sábado 12 de diciembre de 2026. Era una fiesta callejera de kebab, música y baile que duraba toda la noche en torno al bazar de Kazancılar (Kazancılar Çarşısı), en el casco antiguo. Se celebra cada año la noche del segundo sábado de diciembre. Las calles eran de acceso libre, mientras que los restaurantes y las meyhanes de la zona gestionaban sus propias mesas.
 faq:
-  - q: ¿Cuándo se celebra el Festival Mundial del Rakı en 2026?
-    a: El sábado 12 de diciembre de 2026. Todos los años tiene lugar la noche del segundo sábado de diciembre y se prolonga sin interrupción hasta la mañana del domingo.
-  - q: ¿En qué zona de Adana se celebra?
-    a: En los alrededores del bazar de Kazancılar, en pleno casco antiguo. Se encuentra en el distrito de Seyhan, cerca de la torre del reloj Büyük Saat y a poca distancia del río Seyhan.
+  - q: ¿Cuándo es el Festival Mundial del Rakı en 2026?
+    a: La fecha anunciada para la edición de 2026 era el sábado 12 de diciembre de 2026. El festival se celebra cada año la noche del segundo sábado de diciembre y la fiesta se prolonga hasta la mañana del domingo.
+  - q: ¿En qué parte de Adana se celebra el festival?
+    a: En los alrededores del bazar de Kazancılar, en el casco antiguo. La zona pertenece al distrito de Seyhan y queda cerca de la torre del reloj Büyük Saat y del río Seyhan.
   - q: ¿Hace falta entrada?
-    a: Se trata de un festival callejero, aunque cada restaurante y cada meyhane gestiona sus propias mesas. Lo recomendable es consultar la venta de entradas en la fuente oficial del festival y reservar directamente en los locales donde se quiera tomar asiento.
+    a: Se trata de una fiesta callejera y el acceso a las calles es libre. Cada restaurante y cada meyhane gestionaba sus propias mesas, y los asientos se reservaban directamente con cada local.
   - q: ¿Cómo se llega desde el aeropuerto?
-    a: Adana cuenta ahora con el Aeropuerto Internacional de Çukurova, situado a un buen trayecto en coche al oeste de la ciudad. Para llegar al centro, lo más práctico es un taxi o un traslado reservado de antemano. La noche del festival, el casco antiguo se recorre mejor a pie o en taxi.
+    a: Adana cuenta ahora con el Aeropuerto Internacional de Çukurova, situado a un buen trecho en coche al oeste de la ciudad. Hay taxis y traslados que lo comunican con el centro, y las noches del festival lo más cómodo para moverse por el casco antiguo era ir a pie o en taxi.
   - q: ¿Qué se come con el rakı en Adana?
-    a: Kebab de Adana con pan lavaş y cebolla con zumaque, queso blanco con melón, la picante ezme, brochetas de hígado y un vaso de şalgam, el zumo ácido de nabo fermentado que en la ciudad acompaña siempre al kebab.
+    a: El kebab de Adana con pan lavaş y cebolla con zumaque, queso blanco con melón, la picante ezme, brochetas de hígado y un vaso de şalgam, el zumo agrio de nabo fermentado con el que la ciudad acompaña el kebab.
 ---
 
 ## Un bazar que no duerme en toda la noche
 
-Adana es la ciudad del kebab, pero una noche al año se convierte también en la ciudad del rakı. El Festival Mundial del Rakı se adueña entonces de las callejuelas que rodean el bazar de Kazancılar, el antiguo barrio de los caldereros, y la fiesta dura hasta el amanecer. No hay salas con entrada: es un festival callejero, y las parrillas, las mesas, la música y el baile invaden las calles.
+Adana es la ciudad del kebab, y una noche al año se convierte también en la ciudad del rakı. El Festival Mundial del Rakı llena las callejuelas que rodean el bazar de Kazancılar, el antiguo barrio de los caldereros, y se alarga hasta el amanecer. No es un espectáculo en una sala con entrada, sino una fiesta callejera: las parrillas, las mesas, la música y el baile se reparten por todas las calles.
 
-Imagine el viejo corazón comercial de Adana, con sus edificios bajos de piedra y ladrillo alineados en calles estrechas junto a la Büyük Saat, la torre del reloj del siglo XIX. Allí, el festival se vive al aire libre: en las aceras, dentro de las meyhanes (tabernas) y entre la multitud que va de una a otra.
+El escenario es el viejo corazón comercial de Adana. Cerca de la Büyük Saat, la torre del reloj del siglo XIX, se suceden edificios bajos de piedra y ladrillo a lo largo de calles estrechas. El festival transcurre al aire libre: en las aceras, en las meyhanes (tabernas) y entre la gente que va de una a otra.
 
-## Fechas y entradas para 2026
+## Fechas y entradas en 2026
 
-El festival se celebra una vez al año durante la noche de un sábado, aunque la fecha exacta cambia cada año. Como se prolonga toda la noche, la fiesta continúa pasada la medianoche hasta la mañana del domingo.
+El festival se celebra una vez al año durante la noche de un sábado, aunque la fecha exacta cambia cada año. La de 2026 era el sábado 12 de diciembre. Al tratarse de una fiesta nocturna, la celebración seguía pasada la medianoche hasta la mañana del domingo.
 
-Las entradas dependen de cómo organice su velada cada local. Las calles son públicas, pero los restaurantes y meyhanes de la zona gestionan sus propias mesas y reservas. Consulte en la fuente oficial del festival los horarios, los límites del recinto y las entradas. Si tiene un restaurante en mente, reserve mesa directamente con él.
+Lo de las entradas dependía de cómo organizara cada local su propia velada. Las calles eran de acceso libre, pero los restaurantes y las meyhanes del recinto llevaban sus propias mesas y reservas. Para tener mesa en un restaurante concreto, la reserva se hacía directamente con él.
 
 ## Cómo llegar al bazar de Kazancılar
 
-El bazar se encuentra en Seyhan, el distrito central situado en la orilla oeste del río del mismo nombre. Estos son algunos puntos de referencia cercanos:
+El bazar se encuentra en Seyhan, el distrito central, en la orilla oeste del río del mismo nombre. Estos son algunos puntos de referencia cercanos:
 
-- **Büyük Saat**: la torre del reloj, el lugar de encuentro más sencillo del casco antiguo.
-- **Taşköprü**: el puente de piedra de época romana que cruza el Seyhan.
-- **Sabancı Merkez Camii**: la gran mezquita de seis minaretes junto al río, visible desde buena parte del centro.
+- **Büyük Saat**: la torre del reloj, el lugar de encuentro más sencillo del casco antiguo
+- **Taşköprü**: el puente de piedra de época romana que cruza el Seyhan
+- **Sabancı Merkez Camii**: la gran mezquita de seis minaretes junto al río, que se divisa desde buena parte del centro
 
-Los vuelos aterrizan ahora en el Aeropuerto Internacional de Çukurova, que en 2024 sustituyó al antiguo aeropuerto del centro urbano. Como queda a un buen trayecto en coche al oeste de la ciudad, conviene prever un taxi o un traslado. La noche del festival, mejor dejar el coche aparcado: las calles del casco antiguo se llenan de gente y moverse a pie o en taxi resulta mucho más sencillo que buscar aparcamiento.
+Los vuelos aterrizan ahora en el Aeropuerto Internacional de Çukurova, que en 2024 sustituyó al antiguo aeropuerto situado en pleno centro. Queda a un buen trecho en coche al oeste de la ciudad, y el trayecto se cubre en taxi o con traslados. Las noches del festival, las calles del casco antiguo se llenan de gente, así que el taxi o los paseos a pie resultan mucho más sencillos que buscar aparcamiento.
 
 ## Lo que llega a la mesa
 
-En Turquía, el rakı nunca se bebe con el estómago vacío, y Adana lo acompaña con generosidad. El kebab que lleva el nombre de la ciudad se prepara con cordero picado a mano, que se moldea sobre una brocheta ancha y plana y se asa a la brasa de carbón. Se sirve con pan plano lavaş, tomates y pimientos a la parrilla y un buen montón de cebolla con zumaque y perejil.
+En Turquía el rakı nunca se bebe con el estómago vacío, y Adana lo acompaña con generosidad. El kebab al que la ciudad da nombre se elabora con cordero picado a cuchillo, prensado sobre una brocheta ancha y plana y asado a la brasa de carbón. Se sirve con pan plano lavaş, tomates y pimientos a la parrilla y un buen montón de cebolla con zumaque y perejil.
 
-Junto a él, merece la pena probar lo siguiente:
+Suelen acompañarlo otros platos:
 
-- **Şalgam**: zumo de nabo y zanahoria fermentados, de color morado oscuro y sabor ácido, que en Adana se bebe con el kebab y, a veces, también con el rakı.
-- **Beyaz peynir y kavun**: queso blanco con melón, el clásico para abrir una mesa de rakı.
-- **Ezme**: ensalada picante de tomate y pimiento muy picados.
-- **Ciğer**: brochetas de hígado, que suelen tomarse ya bien entrada la noche.
+- **Şalgam**: zumo agrio de nabo y zanahoria fermentados, de color morado oscuro, que en Adana se bebe con el kebab y a veces también con el rakı
+- **Beyaz peynir y kavun**: queso blanco con melón, la apertura clásica de toda mesa de rakı
+- **Ezme**: una ensalada picante de tomate y pimiento muy picados
+- **Ciğer**: brochetas de hígado, que se comen a menudo bien entrada la noche
 
 ## Cómo se bebe el rakı en Adana
 
-El rakı es un aguardiente anisado con su propio protocolo. Si aprende algunas costumbres, en la mesa le tratarán como a uno más.
+El rakı es un aguardiente anisado con sus propias normas de cortesía. Basta con conocer algunas para que la mesa le acoja como a uno más.
 
-- **Primero el agua, después el hielo.** Se sirve el rakı en un vaso alto y se añade agua fría hasta que adquiera un color blanco lechoso; solo entonces se echa el hielo. Ponerlo directamente sobre el rakı solo se considera de mal gusto.
-- **Siempre dos vasos.** Lo habitual entre los locales es tener un vaso de agua junto al de rakı e ir alternando sorbos.
-- **Brindis a baja altura.** Al chocar los vasos se dice «Şerefe». Si la otra persona es mayor que usted, apoye la base de su vaso un poco por debajo del suyo: es una forma discreta de mostrar respeto.
-- **Sin prisas.** Una mesa de rakı es una comida larga y pausada, hecha de conversación y platillos. Lo mejor es pedir los mezes poco a poco, no todos de golpe.
-- **Pague como se paga en Turquía.** En los restaurantes se aceptan tarjetas casi siempre, pero los vendedores ambulantes pueden preferir efectivo. En las mesas con servicio, lo normal es redondear la cuenta o dejar alrededor de un diez por ciento.
+- **Primero el agua, después el hielo.** El rakı se sirve en un vaso alto; luego se añade agua fría, que lo vuelve de un blanco lechoso, y al final el hielo. Echar hielo directamente al rakı solo se considera de mal gusto.
+- **Dos vasos en la mesa.** Los lugareños suelen tener un vaso de agua junto al de rakı y van bebiendo a sorbos de uno y otro.
+- **Brindar por lo bajo.** Al chocar los vasos se dice «Şerefe». Golpear con la base del propio vaso un poco por debajo del de una persona mayor es una discreta muestra de respeto.
+- **Sin prisas.** Una mesa de rakı es una comida larga y pausada, hecha de conversación y platillos. Los mezes llegan poco a poco, nunca todos a la vez.
+- **Pagar a la turca.** En los restaurantes se aceptan tarjetas casi siempre, pero los vendedores callejeros pueden preferir efectivo. En una comida en mesa lo habitual es redondear la cuenta o dejar en torno a un diez por ciento.
 
-Cuando empieza la música, la gente se levanta a bailar, y quien quiera unirse al corro será bienvenido. Observe antes una vuelta para poder seguir los pasos.
+Cuando empieza la música, la gente se levanta a bailar. Sumarse a un corro es bien recibido, y los recién llegados suelen quedarse sentados durante una ronda para aprender los pasos.
 
-## Cómo organizar la noche y la mañana siguiente
+## La noche y la mañana siguiente
 
-Reserve el hotel con antelación. Al tratarse de un sábado fijo, el festival atrae a visitantes de toda Turquía, y las habitaciones más prácticas son las cercanas al casco antiguo. Alojarse a poca distancia a pie de la torre del reloj le ahorrará tener que buscar taxi a las 3 de la madrugada.
+Un único sábado fijo atrae a visitantes de toda Turquía, y los alojamientos más prácticos son los cercanos al casco antiguo. Quien se aloja a poca distancia a pie de la torre del reloj se ahorra buscar taxi a las 3 de la madrugada.
 
-Aunque los días son templados, en diciembre las noches de Adana son frescas. Como la mayor parte de la velada transcurre al aire libre, vístase por capas. Tenga en cuenta, además, que se encuentra en un barrio de bazar en plena actividad, con aceras irregulares y callejones estrechos.
+En diciembre, las noches de Adana son frescas aunque los días sean templados. Como casi toda la velada transcurre al aire libre, conviene vestirse por capas. Además, es un barrio de bazar en plena actividad, con aceras irregulares y callejones estrechos.
 
-El domingo, nada mejor que un paseo junto al río para despejarse. Cruce el Taşköprü y diríjase después a los jardines de la Sabancı Merkez Camii. Para rematar, tome un cuenco de sopa de callos o un vaso de şalgam, el remedio local para la mañana siguiente. Antes de cerrar el viaje, confirme horarios y entradas en la web oficial.
+Las mañanas de domingo en Adana invitan a pasear sin prisa junto al río. El Taşköprü cruza el Seyhan y los jardines de la Sabancı Merkez Camii quedan a un corto paseo. Un plato de sopa de callos o un vaso de şalgam es el remedio local para la mañana siguiente.

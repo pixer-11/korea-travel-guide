@@ -18247,5 +18247,383 @@
       "getting": "前往萨波潘，大多数旅客会选择经由瓜达拉哈拉国际机场（GDL）中转，这座区域枢纽机场位于市区东南方约25公里处，乘坐出租车、网约车或巴士通常需要30到50分钟，具体视路况而定。由于萨波潘本身就融入了大瓜达拉哈拉都会区，从瓜达拉哈拉市中心出发，无论是自驾还是搭乘当地公共交通，都能轻松抵达。",
       "days": "建议安排2到3天时间，不紧不慢地游览圣殿、周边博物馆及广场。如果还想把市区观光与萨波潘郊外的自然景观结合起来，不妨多预留一些时间。"
     }
+  },
+  "Cappelle-la-Grande": {
+    "en": {
+      "blurb": "Cappelle-la-Grande is a small commune in the Nord department of Hauts-de-France, tucked directly against the edge of Dunkirk on France's North Sea coast. Despite its name, meaning \"the great chapel\", it is a modest, residential town best understood as part of greater Dunkirk's urban fringe rather than a destination in its own right.",
+      "getting": "Most travellers arrive via Dunkirk station, which has direct rail links to Lille and onward TGV connections toward Paris and Brussels; from there, local buses or a short taxi ride cover the final few kilometres into Cappelle-la-Grande. There is no airport in the town itself, so visitors typically fly into a regional hub such as Lille and continue by train and local bus.",
+      "days": "Plan on a single day to see the town itself, as its compact size and proximity to Dunkirk mean most visits are short stops folded into a longer stay on the Flanders coast."
+    },
+    "ko": {
+      "blurb": "카펠라그랑드(Cappelle-la-Grande)는 프랑스 북해 연안, 됭케르크(Dunkirk) 바로 외곽에 자리한 오드프랑스주 노르 데파르트망의 작은 코뮌이다. \"위대한 예배당\"이라는 거창한 이름과 달리, 실제로는 소박한 주거 지역으로, 독자적인 여행지라기보다는 대(大)됭케르크 생활권의 일부로 이해하는 편이 맞다.",
+      "getting": "대부분의 여행자는 됭케르크역을 통해 이곳에 도착한다. 이 역은 릴(Lille)로 직행 열차가 다니고, 거기서 파리와 브뤼셀 방면 TGV로 환승할 수 있다. 됭케르크역에서 카펠라그랑드까지 남은 몇 킬로미터는 로컬 버스나 짧은 택시 이동으로 해결하면 된다. 마을 자체에는 공항이 없으므로, 보통 릴 같은 인근 거점 공항으로 입국한 뒤 기차와 로컬 버스를 갈아타고 이동하게 된다.",
+      "days": "마을 자체를 둘러보는 데는 하루면 충분하다. 규모가 작고 됭케르크와도 가까워서, 대개는 플랑드르 해안 여행의 일정 속에 짧게 들르는 코스로 소화하게 된다."
+    },
+    "ja": {
+      "blurb": "カペル=ラ=グランドは、フランス北部オー=ド=フランス地域圏ノール県にある小さなコミューンで、北海に面したダンケルクのすぐ外縁に位置しています。「大いなる礼拝堂」を意味する名前とは裏腹に、実際は素朴な住宅地で、独立した観光目的地というよりも、ダンケルク都市圏の一部として捉えるのがふさわしい町です。",
+      "getting": "多くの旅行者はまずダンケルク駅を経由します。同駅はリールへの直通列車があり、さらにTGVでパリやブリュッセル方面へも接続しています。そこから路線バスやタクシーで数キロ移動すれば、カペル=ラ=グランドに到着します。町自体には空港がないため、訪問者は通常リールなどの近隣の主要空港に飛行機で入り、その後鉄道と路線バスを乗り継いでアクセスします。",
+      "days": "町そのものを見て回るなら1日あれば十分です。コンパクトな規模とダンケルクへの近さから、多くの場合は単独の旅行先というより、フランドル海岸沿いの長めの滞在に組み込む短い立ち寄り先として訪れられています。"
+    },
+    "es": {
+      "blurb": "Cappelle-la-Grande es una pequeña localidad del departamento de Nord, en la región de Hauts-de-France, situada justo al borde de Dunkerque, en la costa del mar del Norte francesa. A pesar de su nombre, que significa \"la gran capilla\", se trata de un municipio residencial y modesto, que se entiende mejor como parte de la periferia urbana de Dunkerque que como un destino turístico por derecho propio.",
+      "getting": "La mayoría de los viajeros llegan a través de la estación de Dunkerque, que cuenta con conexiones ferroviarias directas a Lille y enlaces posteriores de TGV hacia París y Bruselas; desde allí, autobuses locales o un corto trayecto en taxi cubren los pocos kilómetros que faltan hasta Cappelle-la-Grande. La localidad no tiene aeropuerto propio, por lo que los visitantes suelen volar hasta un aeropuerto regional como el de Lille y continuar en tren y autobús local.",
+      "days": "Basta con un solo día para conocer la localidad, ya que su tamaño reducido y su cercanía a Dunkerque hacen que la mayoría de las visitas sean paradas breves dentro de una estancia más larga en la costa de Flandes."
+    },
+    "zh": {
+      "blurb": "卡佩勒拉格朗德（Cappelle-la-Grande）是法国上法兰西大区诺尔省的一个小镇，紧邻敦刻尔克（Dunkirk），坐落在法国北海海岸边上。虽然名字的意思是\"大教堂\"，但它其实只是一个安静的居住型小镇，与其说是一个独立的旅游目的地，不如说是大敦刻尔克都市圈边缘的一部分，更适合这样理解。",
+      "getting": "大多数游客会先抵达敦刻尔克火车站，那里有直达里尔（Lille）的铁路线，并可换乘TGV高铁前往巴黎或布鲁塞尔；从敦刻尔克出发，再乘坐当地公交车或打车，几分钟车程即可到达卡佩勒拉格朗德。镇上本身没有机场，因此游客通常会先飞抵里尔等区域枢纽机场，再转乘火车和当地公交车前往。",
+      "days": "游览小镇本身一天时间就足够了，由于它面积不大，又紧邻敦刻尔克，大多数游客只是把它当作在法兰德斯海岸长途旅行中的一个短暂停留点。"
+    }
+  },
+  "Cesenatico": {
+    "en": {
+      "blurb": "Cesenatico is a seaside town on Italy's Adriatic coast in Emilia-Romagna, located in the province of Forlì-Cesena roughly midway between Rimini and Ravenna. Its defining feature is the Porto Canale, a harbour canal surveyed by Leonardo da Vinci in 1502, still lined with colourful fishermen's houses, moored traditional sailing boats and a floating maritime museum, with long sandy beaches stretching along the shore beyond it.",
+      "getting": "Cesenatico has its own railway station on the Rimini to Ravenna coastal line, with regional trains also continuing on to Bologna, making rail the most practical way in. The nearest airport is Rimini's Federico Fellini International Airport, roughly ~30 minutes away by car or bus and train combined, with Bologna's Guglielmo Marconi Airport serving as a larger, slightly more distant alternative.",
+      "days": "A single day is enough to walk the canal, visit the maritime museum and relax on the beach, while 2-3 days allow time to also explore nearby coastal towns along the same rail line."
+    },
+    "ko": {
+      "blurb": "체세나티코는 이탈리아 아드리아해 연안, 에밀리아로마냐주 포를리체세나 지방에 자리한 바닷가 마을로, 리미니와 라벤나 사이 거의 중간 지점에 위치해 있다. 이 마을의 가장 큰 특징은 포르토 카날레(Porto Canale), 즉 1502년 레오나르도 다 빈치가 측량한 항구 운하다. 지금도 운하를 따라 알록달록한 어부의 집들과 정박한 전통 범선, 그리고 수상 해양 박물관이 늘어서 있으며, 그 너머로는 길게 뻗은 모래 해변이 펼쳐진다.",
+      "getting": "체세나티코에는 리미니와 라벤나를 잇는 해안 철도 노선 위에 자체 기차역이 있으며, 지역 열차는 볼로냐까지도 운행되어 기차가 가장 편리한 이동 수단이다. 가장 가까운 공항은 리미니의 페데리코 펠리니 국제공항으로, 자동차나 버스와 기차를 이용하면 약 30분 거리에 있다. 볼로냐의 굴리엘모 마르코니 공항은 규모가 더 크지만 조금 더 먼 대안이 된다.",
+      "days": "운하를 따라 걷고 해양 박물관을 둘러본 뒤 해변에서 여유를 즐기기에는 하루면 충분하지만, 같은 철도 노선을 따라 인근 해안 마을들까지 둘러보려면 2~3일 정도의 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "チェゼナーティコは、イタリア・アドリア海に面したエミリア=ロマーニャ州の海辺の町で、フォルリ=チェゼーナ県に位置し、リミニとラヴェンナのほぼ中間にあります。町の象徴といえるのが、1502年にレオナルド・ダ・ヴィンチが測量を行ったことでも知られる運河港「ポルト・カナーレ」。今も色とりどりの漁師の家々が立ち並び、伝統的な帆船が係留され、水に浮かぶ海洋博物館もあります。そのさらに先には、長く続く砂浜のビーチが広がっています。",
+      "getting": "チェゼナーティコには、リミニとラヴェンナを結ぶ海岸沿いの鉄道路線上に自駅があり、普通列車はボローニャまで延びているため、鉄道が最も便利なアクセス手段です。最寄り空港はリミニのフェデリコ・フェリーニ国際空港で、車、またはバスと鉄道を組み合わせて約30分ほど。ボローニャのグリエルモ・マルコーニ空港は、やや距離はあるものの規模が大きく、もう一つの選択肢となります。",
+      "days": "運河沿いを散策し、海洋博物館を訪れ、ビーチでのんびり過ごすだけなら1日あれば十分です。2〜3日あれば、同じ鉄道路線沿いにある近隣の海辺の町々まで足を延ばして楽しむこともできます。"
+    },
+    "es": {
+      "blurb": "Cesenatico es una localidad costera situada en el litoral adriático de Italia, en la región de Emilia-Romaña, dentro de la provincia de Forlì-Cesena, a medio camino entre Rímini y Rávena. Su rasgo más característico es el Porto Canale, un canal portuario que fue estudiado por Leonardo da Vinci en 1502 y que conserva hoy sus coloridas casas de pescadores, embarcaciones tradicionales amarradas y un museo marítimo flotante, además de largas playas de arena que se extienden a lo largo de la costa más allá del canal.",
+      "getting": "Cesenatico cuenta con su propia estación de ferrocarril en la línea costera que une Rímini con Rávena, por la que también circulan trenes regionales que continúan hasta Bolonia, por lo que el tren es la forma más práctica de llegar. El aeropuerto más cercano es el Aeropuerto Internacional Federico Fellini de Rímini, a unos 30 minutos en coche o combinando autobús y tren, mientras que el Aeropuerto Guglielmo Marconi de Bolonia es una alternativa más grande, aunque algo más alejada.",
+      "days": "Un solo día basta para pasear junto al canal, visitar el museo marítimo y disfrutar de la playa, mientras que entre 2 y 3 días permiten además explorar otras localidades costeras cercanas situadas en la misma línea de tren."
+    },
+    "zh": {
+      "blurb": "切塞纳蒂科（Cesenatico）是意大利亚得里亚海沿岸的一座海滨小城，位于艾米利亚-罗马涅大区的弗利-切塞纳省境内，大致处在里米尼（Rimini）和拉韦纳（Ravenna）两城之间。小城最具代表性的景观是波尔托运河（Porto Canale），这条港湾运河早在1502年就曾由达·芬奇亲自勘测规划，如今两岸依然排列着色彩斑斓的渔家小屋，停泊着传统帆船，还有一座漂浮式海事博物馆点缀其间；运河之外，则是绵延伸展的沙质海滩。",
+      "getting": "切塞纳蒂科拥有自己的火车站，坐落在里米尼至拉韦纳的沿海铁路线上，区域列车还可继续北上直达博洛尼亚（Bologna），因此乘火车是最便捷的抵达方式。最近的机场是里米尼的费德里科·费里尼国际机场（Federico Fellini International Airport），无论自驾还是公交转乘火车，车程大约都在30分钟左右；博洛尼亚的古列尔莫·马可尼机场（Guglielmo Marconi Airport）则是规模更大但距离稍远的备选方案。",
+      "days": "只需一天，就能沿运河漫步、参观海事博物馆，再到海滩上悠闲放松；若安排2-3天，则还能顺着同一条铁路线，探访周边的其他海滨小镇。"
+    }
+  },
+  "Chongqing": {
+    "en": {
+      "blurb": "Chongqing is a sprawling mountain municipality in southwest China, built in dramatic tiers above the point where the Yangtze and Jialing rivers meet. Its steep, layered terrain has produced a famously surreal cityscape of sky bridges, tunnels and light rail lines that cut straight through residential towers, alongside a reputation for fiery, numbing hotpot.",
+      "getting": "Most travellers arrive via Chongqing Jiangbei International Airport (CKG), the city's main air hub located north of the centre, or by high-speed rail into Chongqing North or Chongqing West stations. From either the airport or the main stations, the city centre is typically reached by metro or taxi in well under an hour.",
+      "days": "Plan on ~3-4 days to take in the riverside skyline, old town streets and signature transport curiosities at an unhurried pace, with extra time if adding a Yangtze cruise or a day trip into the surrounding karst and canyon scenery."
+    },
+    "ko": {
+      "blurb": "충칭은 중국 남서부에 자리한 광활한 산악 직할시로, 양쯔강과 자링강이 만나는 지점 위로 극적인 계단식 지형을 이루며 펼쳐져 있다. 가파르고 층층이 쌓인 지형 덕분에 하늘다리, 터널, 그리고 주거용 건물을 그대로 관통하는 경전철 노선이 만들어내는 초현실적인 도시 풍경으로 유명하며, 얼얼하고 매운맛으로 이름난 훠궈(마라 핫팟)의 본고장이기도 하다.",
+      "getting": "대부분의 여행자는 시내 북쪽에 위치한 충칭의 주요 공항인 장베이 국제공항(CKG)을 통해 입국하거나, 고속철도를 이용해 충칭베이역(충칭북역) 또는 충칭시역(충칭서역)으로 도착한다. 공항이나 주요 기차역에서 시내 중심부까지는 지하철이나 택시로 한 시간이 채 걸리지 않는 것이 일반적이다.",
+      "days": "강변 스카이라인과 구시가지 골목, 그리고 충칭 특유의 독특한 교통 명소들을 여유롭게 둘러보려면 약 3~4일 정도를 계획하는 것이 좋다. 양쯔강 크루즈를 추가하거나 주변의 카르스트 지형과 협곡 경관으로 당일치기 여행을 더할 경우에는 그만큼 일정을 더 넉넉히 잡아야 한다."
+    },
+    "ja": {
+      "blurb": "重慶は中国南西部に広がる山岳都市で、長江と嘉陵江が合流する地点の上に、段々と積み重なるように築かれている。急峻で幾重にも折り重なった地形から生まれたのは、空中回廊やトンネル、そして住宅タワーを貫くように走るモノレールといった、まさに非現実的とも言える街並みだ。加えて、舌がしびれるほど辛い火鍋の本場としても知られている。",
+      "getting": "多くの旅行者は、市街地北部に位置する重慶江北国際空港（CKG）を利用するか、高速鉄道で重慶北駅または重慶西駅に到着する。空港からも主要駅からも、市街中心部へは地下鉄またはタクシーで1時間もかからずアクセスできる。",
+      "days": "川沿いのスカイラインや旧市街の街並み、名物の奇抜な交通網などをのんびり楽しむなら、3〜4日ほどを見ておきたい。長江クルーズや、周辺のカルスト地形・渓谷への日帰り旅を加える場合は、さらに日数に余裕を持たせるとよい。"
+    },
+    "es": {
+      "blurb": "Chongqing es una vasta municipalidad montañosa en el suroeste de China, construida en espectaculares niveles escalonados sobre el punto donde confluyen los ríos Yangtsé y Jialing. Su terreno escarpado y lleno de desniveles ha dado lugar a un paisaje urbano célebremente surrealista, con puentes elevados, túneles y líneas de metro ligero que atraviesan de lleno torres residenciales, además de una reputación bien ganada por su hotpot picante y adormecedor.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional de Chongqing Jiangbei (CKG), el principal hub aéreo de la ciudad, ubicado al norte del centro, o en tren de alta velocidad hasta las estaciones de Chongqing Norte o Chongqing Oeste. Tanto desde el aeropuerto como desde las estaciones principales, el centro de la ciudad suele alcanzarse en metro o taxi en bastante menos de una hora.",
+      "days": "Conviene planear entre 3 y 4 días para disfrutar con calma del perfil urbano junto al río, las calles del casco antiguo y las singulares curiosidades de su transporte, sumando más tiempo si se incluye un crucero por el Yangtsé o una excursión de un día por los paisajes kársticos y los cañones de los alrededores."
+    },
+    "zh": {
+      "blurb": "重庆是中国西南部一座依山而建的庞大山城,层层叠叠地矗立在长江与嘉陵江的交汇处。陡峭起伏的地形,造就了这座城市光怪陆离、令人叹为观止的景观——空中天桥、隧道纵横交错,轻轨列车甚至直接穿楼而过。与此同时,重庆也因麻辣鲜香、让人欲罢不能的火锅而闻名遐迩。",
+      "getting": "大多数游客通过重庆江北国际机场(CKG)抵达,这是位于市区以北的主要空中门户;也可以选择乘坐高铁,抵达重庆北站或重庆西站。无论是从机场还是从主要火车站出发,乘地铁或出租车前往市中心通常都用不了一个小时。",
+      "days": "建议安排3-4天的行程,从容地游览江畔天际线、老城街巷,以及那些独具特色的\"魔幻\"交通奇观。如果还计划体验长江游轮,或前往周边喀斯特峡谷风光一日游,则需要预留更多时间。"
+    }
+  },
+  "Columbus": {
+    "en": {
+      "blurb": "Columbus is Ohio's capital and largest city, a sprawling Midwestern hub built around government, finance and one of the biggest university campuses in the country at Ohio State. It has a reputation as an unpretentious testing ground for new restaurants and retail brands, giving its downtown and surrounding neighbourhoods a constantly evolving, youthful energy.",
+      "getting": "Most travellers fly into John Glenn Columbus International Airport (CMH), located a few miles east of downtown, with onward journeys typically made by taxi, rideshare or airport shuttle, or by buses from the regional transit hub. Columbus is also well connected by interstate highway, making it a straightforward stop for road trips through the Midwest.",
+      "days": "Plan on ~2 to 3 days to cover downtown, the university area and a few neighbourhood highlights at an easy pace."
+    },
+    "ko": {
+      "blurb": "콜럼버스는 오하이오 주의 주도이자 최대 도시로, 행정과 금융, 그리고 오하이오 주립대학교라는 미국 최대 규모의 캠퍼스를 중심으로 발달한 광활한 중서부의 거점 도시입니다. 새로운 레스토랑과 소매 브랜드들이 부담 없이 시험 무대로 삼는 곳으로도 유명해서, 다운타운과 주변 동네들은 늘 새롭게 변화하는 젊고 활기찬 분위기를 띠고 있습니다.",
+      "getting": "대부분의 여행객은 다운타운에서 동쪽으로 몇 마일 떨어진 존 글렌 콜럼버스 국제공항(CMH)을 이용합니다. 공항에서 시내까지는 보통 택시, 라이드셰어, 공항 셔틀을 이용하거나 지역 환승 허브에서 출발하는 버스를 타면 됩니다. 콜럼버스는 주간고속도로망도 잘 갖춰져 있어 중서부를 가로지르는 자동차 여행 중 들르기에도 좋은 도시입니다.",
+      "days": "다운타운과 대학가, 그리고 몇몇 동네의 볼거리까지 여유롭게 둘러보려면 약 2~3일 정도를 계획하는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "コロンバスはオハイオ州の州都であり、同州最大の都市です。行政、金融、そして全米屈指の規模を誇るオハイオ州立大学のキャンパスを中心に広がる、中西部らしいスケール感のあるハブ都市と言えます。気取らない雰囲気の中で新しいレストランや小売ブランドが次々と試される「実験の場」としても知られ、ダウンタウンとその周辺エリアには常に変化し続ける若々しいエネルギーが感じられます。",
+      "getting": "多くの旅行者は、ダウンタウンから数マイル東に位置するジョン・グレン・コロンバス国際空港(CMH)を利用します。空港からはタクシーやライドシェア、空港シャトルのほか、地域交通のハブとなるバスターミナルからのバスでも市内へアクセスできます。また、コロンバスは州間高速道路網の要衝でもあり、中西部をめぐるロードトリップの立ち寄り先としても便利な立地です。",
+      "days": "ダウンタウン、大学エリア、そしていくつかの注目スポットをゆったり巡るなら、目安として2〜3日あると良いでしょう。"
+    },
+    "es": {
+      "blurb": "Columbus es la capital de Ohio y su ciudad más grande, un extenso centro del Medio Oeste articulado en torno al gobierno, las finanzas y uno de los campus universitarios más grandes del país, el de Ohio State. Tiene fama de ser un terreno de pruebas sin pretensiones para nuevos restaurantes y marcas comerciales, lo que le confiere a su centro y a los barrios vecinos una energía juvenil en constante evolución.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional John Glenn Columbus (CMH), ubicado a pocos kilómetros al este del centro, desde donde continúan el trayecto en taxi, servicios de transporte privado, traslado del aeropuerto o autobuses que salen de la terminal de transporte regional. Columbus también está bien conectada por autopistas interestatales, lo que la convierte en una parada natural para quienes recorren el Medio Oeste por carretera.",
+      "days": "Calcula entre 2 y 3 días para recorrer con calma el centro, la zona universitaria y algunos de los puntos destacados de los barrios aledaños."
+    },
+    "zh": {
+      "blurb": "哥伦布是俄亥俄州的首府，也是该州最大的城市，这座中西部大都市围绕政府机构、金融业以及全美最大的大学校园之一——俄亥俄州立大学——蓬勃发展。它素以亲民、不摆架子著称，是新餐厅和零售品牌的试验田，这让市中心及周边社区始终洋溢着一种不断推陈出新的年轻活力。",
+      "getting": "大多数游客会选择飞抵位于市中心以东几英里处的约翰·格伦哥伦布国际机场（CMH），之后可以打车、乘坐网约车或机场班车前往市区，也可以搭乘区域交通枢纽发出的公交车。哥伦布的州际公路网络四通八达，使其成为穿越中西部公路旅行途中一个理想的中转站。",
+      "days": "建议安排2到3天时间，以轻松的节奏游览市中心、大学城区域，以及周边几个值得一看的社区。"
+    }
+  },
+  "Erzurum": {
+    "en": {
+      "blurb": "Erzurum is the largest city in eastern Anatolia, a high plateau stronghold at roughly 1,890 metres above sea level, ringed by mountains that top 3,000 metres. Shaped by Seljuk and Ottoman rule, it pairs a compact old centre of carved stone medreses and a hilltop citadel with the long, snowbound winters and nearby Palandöken slopes that make it Turkey's highest major city and a hub for eastern Anatolian travel.",
+      "getting": "Most travellers fly into Erzurum Airport (ERZ), a few kilometres from the city centre, which has domestic and some seasonal international connections; overland arrivals typically come by long-distance bus or road from Erzincan and other eastern Anatolian hubs, since the terrain and distances make flying or intercity coach the most practical options.",
+      "days": "Plan on ~2-3 days to cover Erzurum's old town sights, citadel and museums at an easy pace, with an extra day if you want to head up to the Palandöken slopes above the city."
+    },
+    "ko": {
+      "blurb": "에르주룸은 동부 아나톨리아에서 가장 큰 도시로, 해발 약 1,890미터의 고원 지대에 자리 잡은 요새 도시입니다. 3,000미터가 넘는 산들에 둘러싸여 있으며, 셀주크와 오스만 제국의 통치를 거치며 형성된 역사를 간직하고 있습니다. 돌을 조각해 만든 메드레세(신학교)들과 언덕 위 성채로 이루어진 아담한 구시가지와 더불어, 길고 눈 덮인 겨울과 인근 팔란도켄 슬로프가 있어 터키에서 가장 높은 지대에 위치한 주요 도시이자 동부 아나톨리아 여행의 관문 역할을 하고 있습니다.",
+      "getting": "대부분의 여행자는 시내에서 몇 킬로미터 떨어진 에르주룸 공항(ERZ)을 통해 도착하며, 이 공항은 국내선과 일부 계절 국제선을 운항합니다. 육로로 이동할 경우 보통 장거리 버스를 이용하거나 에르진잔 등 동부 아나톨리아의 다른 거점 도시를 거쳐 도로로 이동하는데, 지형과 거리상 비행기나 시외버스를 이용하는 것이 가장 현실적인 방법입니다.",
+      "days": "구시가지의 명소와 성채, 박물관을 여유롭게 둘러보려면 약 2~3일 정도를 계획하는 것이 좋으며, 시내 위쪽에 있는 팔란도켄 슬로프까지 다녀오고 싶다면 하루를 더 추가하면 됩니다."
+    },
+    "ja": {
+      "blurb": "エルズルムは東アナトリア最大の都市で、標高およそ1,890メートルの高原に築かれた城塞都市です。周囲を3,000メートル級の山々に囲まれ、セルジューク朝とオスマン帝国の支配下で発展してきました。石彫りの美しいメドレセが並ぶコンパクトな旧市街と丘の上にそびえる城塞を擁し、長く雪深い冬と近郊のパランドケン・スキー場も相まって、トルコで最も標高の高い大都市であり、東アナトリア周遊の拠点となっています。",
+      "getting": "多くの旅行者は、市街中心部から数キロの場所にあるエルズルム空港（ERZ）を利用して到着します。国内線のほか、季節限定の国際線も就航しています。陸路の場合は、エルズィンジャンなど東アナトリアの主要都市から長距離バスで向かうのが一般的で、地形や距離の事情から、飛行機か都市間バスが最も現実的な移動手段となっています。",
+      "days": "旧市街の見どころや城塞、博物館をゆったり巡るなら2～3日ほどを見ておくとよいでしょう。さらに市街を見下ろすパランドケンのスキー場まで足を延ばしたい場合は、もう1日プラスするのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Erzurum es la ciudad más grande del este de Anatolia, un bastión asentado en una meseta elevada a unos 1.890 metros sobre el nivel del mar, rodeado de montañas que superan los 3.000 metros. Marcada por el dominio selyúcida y otomano, combina un compacto centro histórico de medresas de piedra tallada y una ciudadela en lo alto de una colina con inviernos largos y cubiertos de nieve, además de las cercanas pistas de Palandöken, lo que la convierte en la ciudad importante más alta de Turquía y en un punto neurálgico para recorrer el este de Anatolia.",
+      "getting": "La mayoría de los viajeros llega en avión al aeropuerto de Erzurum (ERZ), situado a pocos kilómetros del centro de la ciudad, que cuenta con conexiones nacionales y algunas internacionales de temporada. Por tierra, se suele llegar en autobús de larga distancia o por carretera desde Erzincan y otros puntos del este de Anatolia, ya que el terreno y las distancias hacen que el avión o el autocar interurbano sean las opciones más prácticas.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer con calma el casco antiguo, la ciudadela y los museos de Erzurum, y sumar un día más si se quiere subir a las pistas de Palandöken, sobre la ciudad."
+    },
+    "zh": {
+      "blurb": "埃尔祖鲁姆是安纳托利亚东部最大的城市，坐落在海拔约1890米的高原上，四周群山环抱，峰顶多在3000米以上，是名副其实的高原要塞。这座城市历经塞尔柱和奥斯曼统治的洗礼，紧凑的老城区里散布着石雕神学院（medrese）和一座高踞山头的城堡，再加上漫长封雪的冬季和近在咫尺的帕兰多肯（Palandöken）滑雪场，使埃尔祖鲁姆成为土耳其海拔最高的大城市，也是游览安纳托利亚东部的重要枢纽。",
+      "getting": "大多数旅行者会选择飞抵埃尔祖鲁姆机场（ERZ），该机场距市中心仅几公里，提供国内航班及部分季节性国际航线。陆路抵达者通常乘坐长途巴士，经由埃尔津詹（Erzincan）等安纳托利亚东部枢纽城市前来。由于当地地形复杂、路途遥远，乘坐飞机或长途客车是最为实际的出行方式。",
+      "days": "建议安排2-3天时间，以轻松的节奏游览埃尔祖鲁姆老城区的景点、城堡和各类博物馆；如果还想前往城外的帕兰多肯滑雪场，最好再多留一天。"
+    }
+  },
+  "Kaş": {
+    "en": {
+      "blurb": "Kaş is a small harbour town on Turkey's Lycian coast in Antalya province, built on a hillside above the ancient Greek settlement of Antiphellos, whose rock tombs and theatre still sit among the modern streets. Its heart is Cumhuriyet Meydanı, the palm-lined square overlooking the harbour, from where gulets set out to the sunken ruins of Kekova and the wider Turquoise Coast.",
+      "getting": "Kaş has no airport of its own: most travellers fly into Dalaman (DLM), roughly ~150 km to the northwest, or Antalya (AYT), roughly ~190 to 200 km to the east, then continue by road. From either airport the typical route is a transfer or coach to the regional bus terminal, followed by a minibus or coach along the coast road to Kaş, a journey of around ~2 to 4 hours depending on the airport chosen.",
+      "days": "Plan on at least 2 to 4 days in Kaş to cover the old town and harbour, a boat trip to Kekova, and time on the Çukurbağ peninsula's coves."
+    },
+    "ko": {
+      "blurb": "카슈는 터키 안탈리아 주, 리키아 해안에 자리한 작은 항구 마을로, 고대 그리스 정착지 안티필로스가 있던 언덕 비탈에 세워졌다. 그 시절의 바위 무덤과 원형 극장은 지금도 현대적인 거리 사이사이에 남아 있다. 마을의 중심은 항구가 내려다보이는 야자수 광장, 줌후리예트 광장(Cumhuriyet Meydanı)이다. 이곳에서 굴레트 배들이 출항해 물에 잠긴 케코바 유적과 더 넓은 터키석 해안으로 향한다.",
+      "getting": "카슈에는 자체 공항이 없다. 대부분의 여행자는 북서쪽으로 약 150km 떨어진 달라만 공항(DLM)이나, 동쪽으로 약 190~200km 떨어진 안탈리아 공항(AYT)을 이용한 뒤 육로로 이동한다. 두 공항 모두 보통 셔틀이나 코치버스를 타고 지역 버스터미널까지 간 다음, 미니버스나 코치버스로 해안도로를 따라 카슈까지 이동하는 경로이며, 선택한 공항에 따라 약 2~4시간이 소요된다.",
+      "days": "구시가지와 항구를 둘러보고, 케코바로 가는 보트 투어를 즐기고, 추쿠르바으(Çukurbağ) 반도의 아기자기한 만들을 여유롭게 즐기려면 최소 2~4일은 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "カシュは、トルコ・アンタルヤ県のリキア海岸に位置する小さな港町で、古代ギリシャの集落アンティフェロスの跡地の丘の上に広がっています。岩窟墓や劇場跡は今も現代の街並みの中に溶け込むように残っています。町の中心はジュムフリイェット広場（Cumhuriyet Meydanı）。ヤシの木が並び港を見渡せるこの広場から、グレット船（伝統的な木造帆船）が出航し、海に沈んだケコヴァの遺跡や、ターコイズコーストの各地を目指します。",
+      "getting": "カシュには空港がないため、ほとんどの旅行者はダラマン空港（DLM、北西へ約150km）かアンタルヤ空港（AYT、東へ約190〜200km）を利用し、そこから陸路で向かいます。どちらの空港からも、まず送迎バスや長距離バスで最寄りのバスターミナルへ移動し、その後ミニバスまたは長距離バスで海岸沿いの道をたどってカシュへ向かうのが一般的なルートです。所要時間は利用する空港によって異なりますが、おおよそ2〜4時間程度です。",
+      "days": "カシュを満喫するには、少なくとも2〜4日は見ておきたいところです。旧市街や港を巡る時間に加え、ケコヴァへのボートツアー、そしてチュクルバー半島の入り江でのんびり過ごす時間も確保しておきましょう。"
+    },
+    "es": {
+      "blurb": "Kaş es un pequeño pueblo portuario en la costa licia de Turquía, en la provincia de Antalya, construido en la ladera de una colina sobre el antiguo asentamiento griego de Antiphellos, cuyas tumbas rupestres y teatro siguen presentes entre las calles modernas. Su corazón es Cumhuriyet Meydanı, la plaza bordeada de palmeras que domina el puerto, desde donde zarpan los gulets rumbo a las ruinas sumergidas de Kekova y al resto de la Costa Turquesa.",
+      "getting": "Kaş no cuenta con aeropuerto propio: la mayoría de los viajeros llega en avión a Dalaman (DLM), a unos ~150 km al noroeste, o a Antalya (AYT), a unos ~190-200 km al este, y luego continúa por carretera. Desde cualquiera de los dos aeropuertos, lo habitual es tomar un traslado o autocar hasta la terminal de autobuses regional y, desde allí, un minibús o autocar que recorre la carretera costera hasta Kaş, un trayecto de entre ~2 y 4 horas según el aeropuerto elegido.",
+      "days": "Conviene reservar al menos de 2 a 4 días en Kaş para recorrer el casco antiguo y el puerto, hacer una excursión en barco a Kekova y disfrutar de las calas de la península de Çukurbağ."
+    },
+    "zh": {
+      "blurb": "卡什（Kaş）是土耳其安塔利亚省利西亚海岸上的一座小港口城镇，依山而建，脚下便是古希腊城邦安提菲洛斯（Antiphellos）的遗址，其岩凿墓葬和古剧场至今仍散落在现代街巷之间。小镇的中心是共和广场（Cumhuriyet Meydanı），这座棕榈树环绕的广场俯瞰港湾，传统木制帆船“古雷特”（gulet）便是从这里出发，驶向凯科瓦（Kekova）的沉没遗迹以及更广阔的土耳其蓝色海岸。",
+      "getting": "卡什本地没有机场，大多数游客会先飞抵达拉曼机场（DLM，距卡什约150公里）或安塔利亚机场（AYT，距卡什约190至200公里），再转乘陆路交通前往。从这两座机场出发，通常的路线是先乘接驳车或长途客车到地区汽车站，再换乘小巴或长途车沿海岸公路前往卡什，全程约需2至4小时，具体时长取决于选择哪座机场。",
+      "days": "建议在卡什至少停留2到4天，用来游览老城和港口、乘船前往凯科瓦，再留些时间去丘库尔巴半岛（Çukurbağ）的海湾享受悠闲时光。"
+    }
+  },
+  "Liwa": {
+    "en": {
+      "blurb": "Liwa is a crescent of oasis villages strung along the northern edge of the Rub' al Khali, the Empty Quarter, the largest uninterrupted sand desert on Earth, in Abu Dhabi's remote Al Dhafra region. Date palm groves and centuries-old forts sit in striking contrast against towering red and gold dunes, including some of the tallest in the UAE, making it the ancestral heartland of Abu Dhabi's ruling family and the Bani Yas tribe.",
+      "getting": "Liwa has no airport or rail link of its own, so most travellers fly into Abu Dhabi International Airport (AUH) and continue by road, a drive of roughly 2 to 2.5 hours on the E11 highway southwest towards the Saudi border. Self-drive and taxis are the most reliable options, though a limited public bus service also runs from Abu Dhabi's central bus station to Liwa's main town, Mezaira'a.",
+      "days": "Allow at least a full day trip from Abu Dhabi, or ideally 1 to 2 nights, to properly explore the oasis villages, forts and dunes without rushing the long drive in and out."
+    },
+    "ko": {
+      "blurb": "리와는 지구상에서 가장 넓게 펼쳐진 사막, '룹알할리'(빈 지역, Empty Quarter)의 북쪽 끝자락을 따라 초승달 모양으로 늘어선 오아시스 마을들로, 아부다비의 외딴 알다프라 지역에 자리하고 있다. 대추야자 숲과 수백 년 된 요새들이 UAE에서도 손꼽히는 높이를 자랑하는 붉고 황금빛 모래 언덕과 극적인 대비를 이루며, 이곳은 아부다비 왕가와 바니 야스 부족의 조상 대대로 내려온 고향이다.",
+      "getting": "리와에는 공항이나 철도가 없어, 대부분의 여행자는 아부다비 국제공항(AUH)으로 입국한 뒤 육로로 이동한다. E11 고속도로를 따라 남서쪽 사우디아라비아 국경 방향으로 약 2~2.5시간 운전하면 도착할 수 있다. 자가 운전이나 택시가 가장 믿을 만한 이동 수단이며, 아부다비 중앙 버스터미널에서 리와의 중심 마을인 메자이라아까지 운행하는 제한적인 공영 버스 노선도 있다.",
+      "days": "아부다비에서 당일치기로 다녀올 수도 있지만, 오아시스 마을과 요새, 모래 언덕을 서두르지 않고 제대로 둘러보려면 최소 하루, 가능하다면 1박 2일에서 2박 3일 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "リワは、アブダビの辺境地域アル・ダフラにあるオアシス集落群が三日月状に連なるエリアで、地球最大級の砂漠「ルブアルハリ(空白地帯)」の北端に位置している。ナツメヤシの林や何世紀も前に建てられた砦が、UAE屈指の高さを誇る赤や金色の巨大な砂丘と鮮やかなコントラストを描き出す。ここはアブダビ首長家とバニ・ヤス族発祥の地としても知られ、まさに一族のルーツとなる土地である。",
+      "getting": "リワには空港も鉄道もないため、多くの旅行者はまずアブダビ国際空港(AUH)まで飛行機で向かい、そこから陸路で移動する。E11号線を南西に進み、サウジアラビア国境方面へ約2〜2.5時間のドライブとなる。レンタカーやタクシーが最も確実な移動手段だが、アブダビ中央バスターミナルからリワの中心地メザイラアまでを結ぶ本数の限られた路線バスも利用できる。",
+      "days": "アブダビからの日帰り旅行なら最低でも丸1日、オアシス集落や砦、砂丘をじっくり巡りたいなら1〜2泊するのが理想的だ。長距離移動の往復を慌ただしくこなさずに済む。"
+    },
+    "es": {
+      "blurb": "Liwa es una media luna de pueblos oasis que se extiende a lo largo del borde norte del Rub' al Khali, el Cuarto Vacío, el desierto de arena ininterrumpido más grande de la Tierra, en la remota región de Al Dhafra, en Abu Dabi. Palmerales de dátiles y fortalezas centenarias contrastan de forma asombrosa con imponentes dunas rojas y doradas, algunas de las más altas de los EAU, lo que convierte a Liwa en la tierra ancestral de la familia gobernante de Abu Dabi y de la tribu Bani Yas.",
+      "getting": "Liwa no cuenta con aeropuerto ni conexión ferroviaria propia, por lo que la mayoría de los viajeros llega al Aeropuerto Internacional de Abu Dabi (AUH) y continúa por carretera, un trayecto de aproximadamente 2 a 2,5 horas por la autopista E11 en dirección suroeste, hacia la frontera con Arabia Saudí. Conducir por cuenta propia o tomar un taxi son las opciones más fiables, aunque también existe un servicio limitado de autobuses públicos desde la estación central de autobuses de Abu Dabi hasta Mezaira'a, la localidad principal de Liwa.",
+      "days": "Se recomienda dedicar al menos un día completo en una excursión desde Abu Dabi, o idealmente de 1 a 2 noches, para explorar con calma los pueblos oasis, las fortalezas y las dunas sin tener que apresurar el largo trayecto de ida y vuelta."
+    },
+    "zh": {
+      "blurb": "利瓦是一片新月形的绿洲村落，沿鲁卜哈利沙漠（即\"空旷地带\"，地球上面积最大的连绵沙漠）北缘延伸而建，坐落于阿布扎比偏远的扎弗拉地区。成片的椰枣林与历经数百年沧桑的古堡，与高耸的红金色沙丘形成鲜明对比，其中不乏阿联酋境内最高的沙丘。这里正是阿布扎比统治家族和巴尼亚斯部落世代传承的祖居之地。",
+      "getting": "利瓦本身没有机场或铁路连接，因此大多数旅客会先飞抵阿布扎比国际机场（AUH），再经陆路前往，沿E11公路向西南方向朝沙特边境行驶，车程约2至2.5小时。自驾或打车是最可靠的出行方式，不过也有班次有限的公共巴士从阿布扎比中央巴士站开往利瓦的主要城镇迈济拉。",
+      "days": "建议至少安排一整天从阿布扎比出发的行程，若条件允许，最好留宿1至2晚，这样才能从容探索绿洲村落、古堡与沙丘，而不必为往返的长途车程而匆忙赶路。"
+    }
+  },
+  "Llandudno": {
+    "en": {
+      "blurb": "Llandudno is a grand Victorian seaside resort on the north coast of Wales, curving around a sweeping bay between the limestone headlands of the Great Orme and the Little Orme. Built as a single planned development in the 1850s, it is known for its long pier, wide promenade and the cable tramway that climbs to the Great Orme's summit.",
+      "getting": "Llandudno has its own railway station on the North Wales coast line, with regular Transport for Wales services connecting to Chester and the wider rail network. The nearest airports are Manchester and Liverpool, each roughly ~2-3 hours away by train with a change en route.",
+      "days": "Allow ~2 to 3 days to take in the pier, promenade, Great Orme and the town's Victorian architecture at an easy pace."
+    },
+    "ko": {
+      "blurb": "란디드노는 웨일스 북쪽 해안에 자리한 웅장한 빅토리아 시대의 해변 휴양 도시로, 석회암 곶인 그레이트 오르메와 리틀 오르메 사이로 펼쳐진 넓은 만을 따라 둥글게 형성되어 있다. 1850년대에 하나의 계획 도시로 조성된 이곳은 긴 부두와 넓은 산책로, 그리고 그레이트 오르메 정상까지 오르는 케이블 트램웨이로 잘 알려져 있다.",
+      "getting": "란디드노에는 노스 웨일스 해안 노선 위에 자체 기차역이 있으며, 트랜스포트 포 웨일스의 정기 열차가 체스터를 비롯한 더 넓은 철도망과 연결된다. 가장 가까운 공항은 맨체스터와 리버풀로, 각각 기차로 환승을 거쳐 약 2~3시간 정도 걸린다.",
+      "days": "부두와 산책로, 그레이트 오르메, 그리고 도시 곳곳의 빅토리아풍 건축물을 여유롭게 둘러보려면 약 2~3일 정도를 잡아두는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ランドゥドノは、ウェールズ北岸に広がる壮麗なヴィクトリア朝のリゾートタウンです。石灰岩の岬、グレート・オルムとリトル・オルムに挟まれた弧を描く湾に沿って街が広がっています。1850年代に一つの都市計画として築かれたこの町は、長い桟橋、幅広いプロムナード、そしてグレート・オルムの頂上まで登るケーブルトラムで知られています。",
+      "getting": "ランドゥドノには北ウェールズ海岸線上に独自の鉄道駅があり、Transport for Wales（トランスポート・フォー・ウェールズ）の定期列車がチェスターをはじめ広範な鉄道網へと結んでいます。最寄りの空港はマンチェスターとリバプールで、いずれも途中で乗り換えを挟み、列車でおよそ2～3時間の距離にあります。",
+      "days": "桟橋やプロムナード、グレート・オルム、そして町並みに残るヴィクトリア朝建築をゆったりと楽しむなら、2～3日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Llandudno es un majestuoso balneario victoriano situado en la costa norte de Gales, que se extiende en torno a una amplia bahía entre los promontorios calcáreos del Great Orme y el Little Orme. Construido como un desarrollo urbanístico unificado en la década de 1850, es conocido por su largo muelle, su amplio paseo marítimo y el tranvía por cable que asciende hasta la cima del Great Orme.",
+      "getting": "Llandudno cuenta con su propia estación de tren en la línea costera del norte de Gales, con servicios regulares de Transport for Wales que conectan con Chester y el resto de la red ferroviaria. Los aeropuertos más cercanos son los de Manchester y Liverpool, cada uno a unas ~2-3 horas en tren con un transbordo en el camino.",
+      "days": "Conviene reservar entre ~2 y 3 días para disfrutar con calma del muelle, el paseo marítimo, el Great Orme y la arquitectura victoriana de la ciudad."
+    },
+    "zh": {
+      "blurb": "兰迪德诺是威尔士北海岸一座宏伟的维多利亚式海滨度假小镇,坐落在大奥姆岬和小奥姆岬两座石灰岩海岬之间的开阔海湾上,呈优美的弧形展开。小镇于19世纪50年代作为一个整体规划项目建成,以其长长的海滨栈桥、宽阔的滨海大道,以及直达大奥姆山顶的缆索电车而闻名。",
+      "getting": "兰迪德诺拥有自己的火车站,位于北威尔士海岸线上,威尔士交通公司(Transport for Wales)提供班次频密的列车服务,连接切斯特(Chester)及更广泛的铁路网络。最近的机场是曼彻斯特机场和利物浦机场,乘火车前往均需约2-3小时,且途中需要换乘。",
+      "days": "建议安排约2到3天时间,以轻松的节奏游览海滨栈桥、滨海大道、大奥姆以及小镇的维多利亚式建筑。"
+    }
+  },
+  "Mehsana": {
+    "en": {
+      "blurb": "Mehsana is a city in north Gujarat, headquartered in the district of the same name, known as the home of Dudhsagar Dairy, one of the largest dairy cooperatives in Asia. Founded in the 14th century by Mehsaji Chavda and later part of the Gaekwads' Baroda State, it has grown into a major centre for dairy, oil and natural gas production, while still serving as a gateway to nearby heritage sites such as the Modhera Sun Temple.",
+      "getting": "The nearest airport is Sardar Vallabhbhai Patel International Airport (AMD) in Ahmedabad, roughly 75 km away, from where prepaid taxis and GSRTC buses run to Mehsana. The city is also a junction on the Ahmedabad–Palanpur railway corridor, with Mahesana Junction (MSH) offering direct rail links to Ahmedabad, Delhi, Mumbai and other major Indian cities.",
+      "days": "Most visitors base themselves here for ~1-2 days, enough to cover the city's dairy heritage and historic sites alongside a day trip to nearby attractions like the Modhera Sun Temple."
+    },
+    "ko": {
+      "blurb": "메흐사나는 구자라트 북부에 위치한 도시로, 동명의 메흐사나 지구의 중심지이자 아시아 최대의 유제품 협동조합 중 하나인 두드사가르 데어리(Dudhsagar Dairy)의 본고장으로 알려져 있다. 14세기에 메흐사지 차브다(Mehsaji Chavda)가 세웠으며 훗날 가이크와드 가문의 바로다 왕국에 편입되었던 이곳은, 오늘날 유제품과 석유·천연가스 생산의 주요 거점으로 성장한 한편, 모데라 태양 사원(Modhera Sun Temple)을 비롯한 인근 유적지로 향하는 관문 역할도 하고 있다.",
+      "getting": "가장 가까운 공항은 아마다바드에 있는 사르다르 발라브바이 파텔 국제공항(AMD)으로, 메흐사나까지 약 75km 거리에 있으며 이곳에서 프리페이드 택시와 GSRTC 버스를 이용해 메흐사나로 이동할 수 있다. 이 도시는 또한 아마다바드-팔란푸르 철도 구간의 분기점으로, 메흐사나 분기역(Mahesana Junction, MSH)을 통해 아마다바드, 델리, 뭄바이 등 인도 주요 도시들과 직통으로 연결된다.",
+      "days": "대부분의 여행객은 이곳에서 약 1~2일 정도 머물며, 도시의 유제품 유산과 역사 유적지를 둘러보고 모데라 태양 사원 같은 인근 명소로 당일치기 여행을 다녀오기에 충분한 시간을 보낸다."
+    },
+    "ja": {
+      "blurb": "メーサーナーは、グジャラート州北部に位置する都市で、同名の県の県庁所在地でもあります。アジア最大級の酪農協同組合のひとつ、ドゥドサーガル・デーリーの本拠地として知られています。14世紀にメーサージー・チャウダーによって創建され、その後ガエクワード家が治めるバローダ藩王国の一部となったこの町は、現在では酪農、石油、天然ガス生産の一大拠点へと発展を遂げました。それと同時に、モーデーラーの太陽寺院をはじめとする近隣の史跡を訪れる際の玄関口としての役割も担っています。",
+      "getting": "最寄り空港は、アフマダーバードにあるサルダール・ヴァッラブバーイー・パテール国際空港（AMD）で、メーサーナーまでは約75kmの距離です。空港からはプリペイド・タクシーやGSRTC（グジャラート州交通公社）のバスが運行しています。また、メーサーナーはアフマダーバード〜パーランプル間の鉄道路線の分岐点にも当たり、メーサーナー・ジャンクション駅（MSH）からはアフマダーバード、デリー、ムンバイなど、インド各地の主要都市へ直通列車が出ています。",
+      "days": "多くの旅行者は、ここを拠点に1～2日ほど滞在します。これだけあれば、市内の酪農にまつわる史跡や歴史的名所を巡りつつ、モーデーラーの太陽寺院など近郊の見どころへ日帰りで足を延ばすのに十分な時間です。"
+    },
+    "es": {
+      "blurb": "Mehsana es una ciudad del norte de Guyarat y capital del distrito homónimo, conocida por albergar Dudhsagar Dairy, una de las cooperativas lecheras más grandes de Asia. Fundada en el siglo XIV por Mehsaji Chavda y, más tarde, parte del Estado de Baroda bajo los Gaekwad, se ha convertido en un importante centro de producción láctea, petrolera y de gas natural, sin dejar de ser la puerta de entrada a sitios patrimoniales cercanos como el Templo del Sol de Modhera.",
+      "getting": "El aeropuerto más cercano es el Aeropuerto Internacional Sardar Vallabhbhai Patel (AMD), en Ahmedabad, a unos 75 km de distancia, desde donde hay taxis con tarifa prepagada y autobuses de GSRTC que llegan hasta Mehsana. La ciudad también es un nudo ferroviario en el corredor Ahmedabad–Palanpur, y la estación de Mahesana Junction (MSH) ofrece conexiones directas con Ahmedabad, Delhi, Mumbai y otras grandes ciudades de la India.",
+      "days": "La mayoría de los visitantes se quedan aquí entre 1 y 2 días, tiempo suficiente para conocer el patrimonio lechero y los sitios históricos de la ciudad, además de hacer una excursión de un día a atracciones cercanas como el Templo del Sol de Modhera."
+    },
+    "zh": {
+      "blurb": "梅赫萨纳（Mehsana）是古吉拉特邦北部的一座城市，也是同名专区的行政中心，以亚洲最大的乳业合作社之一——杜达萨加尔乳业（Dudhsagar Dairy）的所在地而闻名。该城始建于14世纪，由梅赫萨吉·查夫达（Mehsaji Chavda）创立，后来成为盖克瓦德王朝巴罗达邦的一部分。如今，梅赫萨纳已发展为乳制品、石油和天然气生产的重要中心，同时也是通往莫德拉太阳神庙（Modhera Sun Temple）等周边文化遗产景点的门户城市。",
+      "getting": "距离梅赫萨纳最近的机场是艾哈迈达巴德的萨达尔·瓦拉巴伊·帕特尔国际机场（AMD），车程约75公里，可从机场乘坐预付出租车或GSRTC邦营巴士前往市区。梅赫萨纳同时也是艾哈迈达巴德至帕兰普尔铁路线上的重要枢纽，梅赫萨纳枢纽站（Mahesana Junction，站code: MSH）设有直达艾哈迈达巴德、德里、孟买等印度主要城市的列车。",
+      "days": "大多数游客会在此停留1-2天左右，这样的时间足以探访城市的乳业文化与历史古迹，并安排一日游前往附近的莫德拉太阳神庙等景点。"
+    }
+  },
+  "Moc Chau": {
+    "en": {
+      "blurb": "Moc Chau is a highland plateau in Vietnam's Son La province, roughly 1,000 metres up, where rolling tea plantations, plum and peach orchards, and dairy pastures stretch across a cool, mist-touched landscape. Its best-known sight is a heart-shaped tea hill near Tan Lap, part of a wider plateau that has grown tea commercially since the state farms of the late 1950s.",
+      "getting": "There is no airport or railway in Moc Chau, so travellers reach it overland from Hanoi, about 180 to 200km away, by bus, limousine van or private car along National Highway 6, with buses and vans departing from hubs such as My Dinh or Yen Nghia bus stations. The road journey takes roughly 4 to 5 hours.",
+      "days": "Most visitors base themselves in Moc Chau for 2 to 3 days, enough time to cover the town centre, the surrounding tea hills and viewpoints, and at least one outlying village or waterfall that requires a car or scooter to reach."
+    },
+    "ko": {
+      "blurb": "목차(Moc Chau)는 베트남 선라성(Son La)에 위치한 해발 약 1,000미터의 고원 지대로, 완만하게 펼쳐진 차밭과 자두·복숭아 과수원, 그리고 목장이 서늘하고 안개 낀 풍경 속에 어우러져 있다. 이곳에서 가장 유명한 명소는 딴랍(Tan Lap) 인근에 있는 하트 모양의 차밭 언덕으로, 1950년대 후반 국영 농장 시절부터 상업적으로 차를 재배해온 넓은 고원 지대의 일부다.",
+      "getting": "목차에는 공항이나 철도가 없어, 여행자들은 하노이(Hanoi)에서 약 180~200km 떨어진 이곳까지 6번 국도(National Highway 6)를 따라 버스, 리무진 밴, 또는 자가용으로 육로 이동해야 한다. 버스와 밴은 미딘(My Dinh)이나 옌응이아(Yen Nghia) 버스터미널 등에서 출발하며, 이동 시간은 대략 4~5시간 정도 걸린다.",
+      "days": "대부분의 여행자는 목차에서 2~3일 정도 머무르는데, 이 정도면 시내 중심가와 주변 차밭 및 전망 포인트를 둘러보고, 차나 스쿠터가 있어야 갈 수 있는 외곽 마을이나 폭포도 최소 한 곳 다녀올 수 있는 충분한 시간이다."
+    },
+    "ja": {
+      "blurb": "モクチャウは、ベトナム・ソンラ省にある標高およそ1,000メートルの高原地帯です。なだらかに広がる茶畑や、プラム・桃の果樹園、牧草地が、涼しく霧に包まれた風景の中に広がっています。中でも有名なのが、タンラップ近郊にあるハート型の茶畑の丘。1950年代後半、国営農場として茶の商業栽培が始まって以来、この高原一帯で茶づくりが続けられてきました。",
+      "getting": "モクチャウには空港も鉄道もないため、ハノイから陸路でアクセスするのが基本です。距離にして約180〜200km、国道6号線をバスやリムジンバン、または自家用車で向かいます。バスやバンはミーディン、イエンギアといったバスターミナルから発着しており、所要時間はおよそ4〜5時間です。",
+      "days": "多くの旅行者は2〜3日ほど滞在します。この日数があれば、町の中心部や周辺の茶畑・展望スポットを巡り、さらに車やバイクでしか行けない郊外の村や滝にも足を延ばすことができます。"
+    },
+    "es": {
+      "blurb": "Moc Chau es una meseta de altura en la provincia de Son La, en Vietnam, situada a unos 1.000 metros sobre el nivel del mar, donde plantaciones de té ondulantes, huertos de ciruelos y melocotones, y pastizales lecheros se extienden sobre un paisaje fresco y envuelto en neblina. Su atractivo más conocido es una colina de té con forma de corazón cerca de Tan Lap, parte de una meseta más amplia que cultiva té comercialmente desde las granjas estatales de finales de los años 50.",
+      "getting": "Moc Chau no cuenta con aeropuerto ni estación de tren, así que los viajeros llegan por tierra desde Hanói, a unos 180-200 km de distancia, en autobús, furgoneta tipo \"limousine\" o coche privado por la Carretera Nacional 6, con salidas de autobuses y furgonetas desde terminales como las estaciones de My Dinh o Yen Nghia. El trayecto por carretera dura aproximadamente entre 4 y 5 horas.",
+      "days": "La mayoría de los visitantes se instalan en Moc Chau durante 2 o 3 días, tiempo suficiente para recorrer el centro del pueblo, las colinas de té y los miradores cercanos, y al menos una aldea o cascada algo más alejada a la que solo se puede llegar en coche o scooter."
+    },
+    "zh": {
+      "blurb": "莫克châu（木州）是越南山萝省的一处高原胜地，海拔约1000米，连绵起伏的茶园、李子园和桃林与牧场交织在一起，笼罩在清凉湿润的雾气之中。这里最负盛名的景点是坦腊普（Tan Lap）附近那片心形茶山，它只是整个高原的一角——自20世纪50年代末国营农场建立以来，这里便开始大规模种茶，延续至今。",
+      "getting": "莫克châu没有机场也没有火车站，游客通常从河内出发，经陆路前往，车程约180至200公里。可以选择长途汽车、豪华商务车（limousine van）或包车，沿6号国道（National Highway 6）行驶，车辆多从美亭（My Dinh）或安义（Yen Nghia）等客运站发车。全程大约需要4到5个小时。",
+      "days": "大多数游客会在莫克châu停留2到3天，这样的时间足以逛遍镇中心、周边的茶山和观景点，还能抽空去一个稍远的村落或瀑布——不过那些地方通常需要租车或骑摩托车才能到达。"
+    }
+  },
+  "Murcia": {
+    "en": {
+      "blurb": "Murcia is the capital of the Region of Murcia in southeastern Spain, a sun-baked city built along the Segura River where a Baroque cathedral and orange-tree-lined plazas sit amid one of Europe's most productive agricultural plains. Known locally as the \"Orchard of Europe\" (Huerta de Murcia), it blends a compact, walkable old town with a university-driven student population and a climate that keeps outdoor life going almost year-round.",
+      "getting": "Most travellers fly into Región de Murcia International Airport (RMU), roughly 25km south of the city, or into Alicante's larger Elche Airport (ALC) further north and continue by road. Murcia del Carmen, the city's main railway station, has AVE high-speed services on the Madrid-Levante line direct to Madrid, as well as regional and commuter connections along the coast.",
+      "days": "This hub covers a single day in the city centre, focused on the areas around Paseo del Teniente Flomesta and the historic core."
+    },
+    "ko": {
+      "blurb": "무르시아는 스페인 남동부 무르시아 지방의 주도로, 세구라 강을 따라 자리 잡은 햇살 가득한 도시다. 바로크 양식의 대성당과 오렌지 나무가 늘어선 광장들이 유럽에서 손꼽히는 비옥한 농업 평야 한가운데 펼쳐져 있다. 현지에서는 \"유럽의 과수원\"(Huerta de Murcia)이라는 애칭으로 불리며, 걸어서 둘러보기 좋은 아담한 구시가지와 대학가 특유의 젊은 활기, 그리고 일 년 내내 야외 생활을 즐길 수 있는 온화한 기후가 어우러진 곳이다.",
+      "getting": "대부분의 여행객은 도심에서 남쪽으로 약 25km 떨어진 레히온 데 무르시아 국제공항(RMU)을 이용하거나, 좀 더 북쪽에 위치한 알리칸테의 엘체 공항(ALC)으로 입국한 뒤 육로로 이동한다. 무르시아의 중심 기차역인 무르시아 델 카르멘 역에서는 마드리드-레반테 노선의 AVE 고속열차가 마드리드까지 직행으로 운행되며, 해안을 따라 지역 열차와 통근 열차도 이어진다.",
+      "days": "이 허브는 파세오 델 테니엔테 플로메스타 주변과 역사적인 구도심을 중심으로, 시내 하루 일정을 다룬다."
+    },
+    "ja": {
+      "blurb": "ムルシアは、スペイン南東部ムルシア州の州都で、セグラ川沿いに広がる太陽の光あふれる街だ。バロック様式の大聖堂やオレンジの木が並ぶ広場が、ヨーロッパ屈指の肥沃な農業地帯のただ中に佇んでいる。地元では「ヨーロッパの果樹園(Huerta de Murcia)」として知られ、歩いて回れるコンパクトな旧市街に大学生らしい活気が加わり、一年を通じて屋外で過ごせる温暖な気候が街の暮らしを支えている。",
+      "getting": "多くの旅行者は、市街地から南へ約25kmに位置するムルシア地方国際空港(RMU)を利用するか、さらに北にあるアリカンテのエルチェ空港(ALC)に到着してから陸路で向かう。市の中心駅であるムルシア・デル・カルメン駅には、マドリード・レバンテ線のAVE高速鉄道が発着し、マドリードまで直通で結ばれているほか、沿岸部を結ぶ地域路線や近郊列車も利用できる。",
+      "days": "このハブでは、パセオ・デル・テニエンテ・フロメスタ周辺と歴史的な旧市街を中心に、市街地での1日分の観光情報を扱う。"
+    },
+    "es": {
+      "blurb": "Murcia es la capital de la Región de Murcia, en el sureste de España, una ciudad bañada por el sol que se extiende a orillas del río Segura, donde una catedral barroca y plazas bordeadas de naranjos conviven con una de las llanuras agrícolas más productivas de Europa. Conocida localmente como la \"Huerta de Europa\" (Huerta de Murcia), combina un casco antiguo compacto y perfecto para callejear con una vida universitaria pujante y un clima que permite disfrutar de la vida al aire libre prácticamente todo el año.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional Región de Murcia (RMU), situado a unos 25 km al sur de la ciudad, o bien al aeropuerto de Elche-Alicante (ALC), algo más grande y más al norte, desde donde continúan por carretera. Murcia del Carmen, la estación principal de ferrocarril de la ciudad, cuenta con servicios de alta velocidad AVE en la línea Madrid-Levante con conexión directa a Madrid, además de trenes regionales y de cercanías a lo largo de la costa.",
+      "days": "Este hub abarca un único día en el centro de la ciudad, centrado en las zonas en torno al Paseo del Teniente Flomesta y el casco histórico."
+    },
+    "zh": {
+      "blurb": "穆尔西亚是西班牙东南部穆尔西亚大区的首府，这座沐浴在阳光中的城市沿塞古拉河而建，巴洛克风格的大教堂与种满橙树的广场点缀其间，周围环绕着欧洲最富庶的农业平原之一。当地人称其为\"欧洲果园\"（Huerta de Murcia），这里既有紧凑宜人、适合步行游览的老城区，又因大学城而充满青春活力，加上近乎全年皆宜的气候，让户外生活从未间断。",
+      "getting": "大多数游客会选择飞往穆尔西亚大区国际机场（RMU），该机场位于市区以南约25公里处；也有人飞往更北边、规模更大的阿利坎特埃尔切机场（ALC），再转乘陆路前往穆尔西亚。市内主要火车站穆尔西亚德尔卡门站（Murcia del Carmen）设有马德里—莱万特线的AVE高铁，可直达马德里，同时还有沿海岸线运行的区域列车和通勤列车。",
+      "days": "本站内容涵盖市中心一日游，主要聚焦于特尼恩特·弗洛梅斯塔大道（Paseo del Teniente Flomesta）周边区域及历史老城区。"
+    }
+  },
+  "Pukekohe": {
+    "en": {
+      "blurb": "Pukekohe is a semi-rural town on the southern fringe of the Auckland Region, sitting between the Manukau Harbour and the Waikato River on the slopes of its namesake volcanic hill. Long known for its rich market-garden soils and motorsport raceway, it retains a country town feel even as it grows into one of greater Auckland's southernmost urban centres.",
+      "getting": "Pukekohe has its own railway station on Auckland's electrified rail network, with direct trains running to the city centre in around 75 minutes. Drivers typically reach it via the Southern Motorway and State Highway 22, roughly 45 minutes from central Auckland depending on traffic.",
+      "days": "A day trip comfortably covers central Pukekohe and its immediate surrounds, while allowing ~2 days gives more time to explore the wider district at an easier pace."
+    },
+    "ko": {
+      "blurb": "푸케코헤(Pukekohe)는 오클랜드 지역 남쪽 끝자락에 자리한 반(半)시골 마을로, 마누카우 항(Manukau Harbour)과 와이카토 강(Waikato River) 사이, 마을 이름의 유래가 된 화산 언덕의 경사면에 위치해 있습니다. 예로부터 비옥한 밭농사 토양과 모터스포츠 경주장으로 잘 알려진 이곳은, 대오클랜드 지역에서 가장 남쪽에 위치한 도시 중심지로 성장하면서도 여전히 소박한 시골 마을의 정취를 간직하고 있습니다.",
+      "getting": "푸케코헤에는 오클랜드 전철망에 속한 자체 기차역이 있어, 시내까지 약 75분 만에 직행 열차로 이동할 수 있습니다. 자동차로 이동할 경우 보통 서던 모터웨이(Southern Motorway)와 국도 22호선(State Highway 22)을 이용하며, 교통 상황에 따라 오클랜드 시내에서 약 45분 정도 걸립니다.",
+      "days": "당일치기 여행으로도 푸케코헤 중심가와 그 인근 지역을 여유롭게 둘러볼 수 있으며, 약 2일 정도 일정을 잡으면 좀 더 느긋하게 주변 일대까지 폭넓게 둘러볼 수 있습니다."
+    },
+    "ja": {
+      "blurb": "パケコヘは、オークランド地域の南端に位置する半農村の町で、マヌカウ港とワイカト川に挟まれ、同名の火山丘陵の裾野に広がっている。豊かな土壌を活かした野菜畑とモータースポーツ用レースウェイで昔から知られ、大オークランド圏最南の都市中心地のひとつへと発展を続ける今も、どこか田舎町らしいのどかな雰囲気を残している。",
+      "getting": "パケコヘにはオークランドの電化鉄道網に属する独自の駅があり、市中心部までは直通列車で約75分。車の場合は、サザン・モーターウェイとステートハイウェイ22号を経由するのが一般的で、オークランド中心部からは交通状況にもよるがおよそ45分の道のりとなる。",
+      "days": "日帰りでもパケコヘ中心部とその周辺は十分に楽しめるが、2日ほど滞在すれば、もう少しゆったりとしたペースで地域全体を広く巡ることができる。"
+    },
+    "es": {
+      "blurb": "Pukekohe es una localidad semirrural situada en el extremo sur de la Región de Auckland, entre el puerto de Manukau y el río Waikato, en las laderas de la colina volcánica que le da nombre. Conocida desde hace tiempo por la riqueza de sus suelos para la horticultura y por su circuito de motorsport, conserva un ambiente de pueblo rural pese a consolidarse como uno de los centros urbanos más meridionales del área metropolitana de Auckland.",
+      "getting": "Pukekohe cuenta con su propia estación de tren dentro de la red ferroviaria electrificada de Auckland, con trenes directos al centro de la ciudad en unos 75 minutos. Quienes viajan en auto suelen llegar por la Southern Motorway y la State Highway 22, a aproximadamente 45 minutos del centro de Auckland según el tráfico.",
+      "days": "Una excursión de un día alcanza para recorrer con comodidad el centro de Pukekohe y sus alrededores inmediatos, mientras que disponer de unos 2 días permite explorar la zona con más calma y a fondo."
+    },
+    "zh": {
+      "blurb": "普科科黑（Pukekohe）是奥克兰地区南缘的一座半乡村小镇，坐落在曼努考港（Manukau Harbour）与怀卡托河（Waikato River）之间，依偎在与其同名的火山丘陵坡地上。这里长期以肥沃的菜园土壤和赛车场闻名，尽管如今已发展为大奥克兰最南端的城镇中心之一，却依然保留着浓厚的乡村小镇气息。",
+      "getting": "普科科黑设有自己的火车站，是奥克兰电气化铁路网的一部分，有直达市中心的列车，车程约75分钟。自驾者通常经由南部高速公路（Southern Motorway）和22号国道（State Highway 22）前往，从奥克兰市中心出发，视路况而定，车程大约45分钟。",
+      "days": "安排一天行程足以游览普科科黑市中心及其周边地区，而若能留出约2天时间，则可以更从容地探索更广阔的区域。"
+    }
+  },
+  "Santa Pola": {
+    "en": {
+      "blurb": "Santa Pola is a working fishing and tourist town on Alicante's Costa Blanca, where a 16th century castle overlooks a harbour still lined with trawlers. Along its coastline, visitors find fine sandy beaches facing south alongside the Cape, the Sierra and the Las Salinas Natural Park, where more than 150 bird species live year round, and from the port, only 4 nautical miles separate the mainland from Tabarca, the Valencian Community's only inhabited island.",
+      "getting": "The nearest airport is Alicante-Elche (ALC), roughly 15km away; travellers typically drive or taxi in around 15 to 20 minutes, or take a direct bus service that runs a few times daily and takes about 40 minutes. Santa Pola has no train station of its own, so rail travellers connect via Alicante or Elche.",
+      "days": "Most guides here cover a single day or a weekend, enough time to take in the castle, the salt flat lagoons and a boat crossing to Tabarca island."
+    },
+    "ko": {
+      "blurb": "산타폴라는 알리칸테의 코스타 블랑카에 자리한, 어업과 관광이 공존하는 활기찬 마을이다. 16세기에 지어진 성이 지금도 트롤선들이 늘어선 항구를 내려다보고 있다. 해안을 따라서는 남향으로 펼쳐진 고운 모래 해변들이 곶(Cape)과 시에라, 그리고 150종이 넘는 새들이 사계절 서식하는 라스 살리나스 자연공원과 나란히 자리한다. 항구에서 배로 불과 4해리 거리에는 발렌시아 지방에서 유일하게 사람이 사는 섬, 타바르카가 있다.",
+      "getting": "가장 가까운 공항은 알리칸테-엘체 공항(ALC)으로, 약 15km 떨어져 있다. 자동차나 택시로는 보통 15~20분 정도 걸리며, 하루 몇 차례 운행하는 직행 버스를 이용하면 약 40분이 소요된다. 산타폴라에는 자체 기차역이 없으므로, 기차로 이동할 경우 알리칸테나 엘체를 거쳐 연결해야 한다.",
+      "days": "대부분의 여행 가이드는 산타폴라를 하루나 주말 코스로 소개하는데, 이 정도면 성과 염전 석호, 그리고 배를 타고 타바르카 섬까지 다녀오기에 충분한 시간이다."
+    },
+    "ja": {
+      "blurb": "サンタ・ポラは、アリカンテのコスタ・ブランカに位置する、漁業と観光業がともに息づく町です。港を見下ろす16世紀の城は今も健在で、その足元にはトロール船が並ぶ漁港が広がっています。海岸沿いには南向きの美しい砂浜が続き、カボ(岬)やシエラ(山地)、そして年間を通じて150種以上の鳥類が生息するラス・サリナス自然公園とともに、変化に富んだ景観を楽しめます。港からはわずか4海里、ヴァレンシア州で唯一人が暮らす島、タバルカ島へと船で渡ることができます。",
+      "getting": "最寄りの空港はアリカンテ＝エルチェ空港（ALC）で、サンタ・ポラまでは約15km。車やタクシーなら15〜20分ほどで到着します。1日数便運行する直通バスを利用する場合は、所要時間は約40分です。サンタ・ポラ自体には鉄道駅がないため、電車を使う場合はアリカンテまたはエルチェで乗り継ぐ必要があります。",
+      "days": "多くのガイドでは、サンタ・ポラは1日観光、あるいは週末旅行として紹介されています。この時間があれば、城を見学し、塩田の広がる湖沼を眺め、さらに船でタバルカ島まで足を延ばすことも十分可能です。"
+    },
+    "es": {
+      "blurb": "Santa Pola es una localidad pesquera y turística de la Costa Blanca alicantina, donde un castillo del siglo XVI domina un puerto que todavía ve faenar a sus barcos de arrastre. A lo largo de su litoral, los visitantes encuentran playas de fina arena orientadas al sur, junto al Cabo, la Sierra y el Parque Natural de Las Salinas, hogar durante todo el año de más de 150 especies de aves. Y desde el puerto, apenas 4 millas náuticas separan la península de Tabarca, la única isla habitada de la Comunidad Valenciana.",
+      "getting": "El aeropuerto más cercano es el de Alicante-Elche (ALC), a unos 15 km de distancia; lo habitual es llegar en coche o taxi en 15-20 minutos, aunque también hay un autobús directo que cubre el trayecto varias veces al día en unos 40 minutos. Santa Pola no cuenta con estación de tren propia, así que quienes viajen en ferrocarril deben hacer transbordo en Alicante o Elche.",
+      "days": "La mayoría de las guías dedican a este destino un solo día o un fin de semana, tiempo suficiente para visitar el castillo, las lagunas de las salinas y cruzar en barco hasta la isla de Tabarca."
+    },
+    "zh": {
+      "blurb": "圣波拉（Santa Pola）是阿利坎特科斯塔布兰卡（Costa Blanca）海岸上一座集渔港与旅游业于一体的小镇，一座16世纪的古城堡俯瞰着至今仍停满拖网渔船的港湾。沿着海岸线，游客可以找到朝南的细沙滩，背靠Cape海角、Sierra山脉以及Las Salinas天然公园——这里常年栖息着150多种鸟类。而从港口出发，只需4海里，就能从大陆抵达塔巴尔卡岛（Tabarca），这是巴伦西亚大区唯一有人居住的岛屿。",
+      "getting": "距离最近的机场是阿利坎特-埃尔切机场（ALC），约15公里，自驾或打车大约需要15到20分钟即可到达。此外，也有每天数班的直达巴士，车程约40分钟。圣波拉本身没有火车站，乘火车前来的游客需要在阿利坎特或埃尔切转乘其他交通方式。",
+      "days": "这里的大多数行程安排为一天或一个周末，足够游览古城堡、盐沼湿地，并乘船前往塔巴尔卡岛游玩。"
+    }
+  },
+  "Tarbes": {
+    "en": {
+      "blurb": "Tarbes is the capital of the Hautes-Pyrénées department in southwest France, spread across a fertile plain on the Adour river with the high peaks of the Pyrenees visible on the horizon. Once an industrial and garrison town, it is known today for the Jardin Massey, its equestrian heritage and the birthplace of Marshal Foch, giving it a character distinct from the pilgrimage town of Lourdes just 20 km away.",
+      "getting": "Most travellers fly into Tarbes-Lourdes-Pyrénées Airport (LDE), a regional airport about 9 km from the city with connections to Paris and a handful of other European cities, then continue by taxi or shuttle. Tarbes also has its own rail station with TGV and intercity links towards Toulouse, Pau, Bayonne and Paris, making the train a reliable alternative from the regional hub.",
+      "days": "Plan on around 1 to 2 days to cover the city's compact historic centre, gardens and museums at a comfortable pace, with extra time if using Tarbes as a base for day trips into the Pyrenees foothills."
+    },
+    "ko": {
+      "blurb": "타르브는 프랑스 남서부 오트피레네 주의 주도로, 아두르 강을 따라 펼쳐진 비옥한 평야 지대에 자리하고 있으며 지평선 너머로 피레네 산맥의 높은 봉우리들이 모습을 드러낸다. 한때 공업과 군사 주둔의 도시였던 이곳은 오늘날 마세 정원과 유서 깊은 승마 전통, 그리고 포슈 원수의 출생지로 더 잘 알려져 있어, 불과 20km 떨어진 순례 도시 루르드와는 또 다른 매력을 지닌다.",
+      "getting": "대부분의 여행객은 타르브에서 약 9km 떨어진 지역 공항인 타르브-루르드-피레네 공항(LDE)을 이용하며, 이 공항은 파리를 비롯한 유럽 내 몇몇 도시와 연결되어 있고, 이후 택시나 셔틀버스로 시내까지 이동한다. 타르브에는 자체 기차역도 있어 TGV와 인터시티 노선을 통해 툴루즈, 포, 바욘, 파리 방면으로 연결되므로, 이 지역 거점에서는 기차도 믿을 만한 대안이 된다.",
+      "days": "아담한 구시가지와 정원, 박물관들을 여유롭게 둘러보려면 1~2일 정도를 계획하면 되며, 타르브를 거점으로 삼아 피레네 산기슭으로 당일치기 여행을 다녀올 계획이라면 추가 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "タルブは、フランス南西部オート・ピレネー県の県都で、アドゥール川が流れる肥沃な平野に広がり、地平線にはピレネー山脈の高峰が望める。かつては工業と駐屯の町として栄えたが、今日ではマッセ庭園や馬術の伝統、フォッシュ元帥の生誕地として知られ、わずか20km先にある巡礼の町ルルドとは一線を画す独自の個性を持つ。",
+      "getting": "多くの旅行者は、市街から約9kmに位置する地方空港、タルブ=ルルド=ピレネー空港（LDE）を利用する。パリをはじめ欧州各都市への便があり、到着後はタクシーやシャトルバスで市内へ向かうのが一般的だ。タルブには鉄道駅もあり、TGVや都市間列車でトゥールーズ、ポー、バイヨンヌ、パリと結ばれているため、この地域の拠点から電車で訪れるのも確実な選択肢となる。",
+      "days": "コンパクトな旧市街や庭園、博物館を無理なく巡るなら1～2日を見ておきたい。タルブを拠点にピレネー山麓への日帰り旅行をするなら、さらに日数を加えるとよい。"
+    },
+    "es": {
+      "blurb": "Tarbes es la capital del departamento de los Altos Pirineos, en el suroeste de Francia, y se extiende por una fértil llanura a orillas del río Adour, con las altas cumbres de los Pirineos recortándose en el horizonte. Antigua ciudad industrial y de guarnición militar, hoy es conocida por el Jardín Massey, su tradición ecuestre y por ser la cuna natal del mariscal Foch, lo que le confiere un carácter muy distinto al de la ciudad de peregrinación de Lourdes, a tan solo 20 km de distancia.",
+      "getting": "La mayoría de los viajeros llega al aeropuerto de Tarbes-Lourdes-Pirineos (LDE), un aeropuerto regional situado a unos 9 km de la ciudad con conexiones a París y a otras ciudades europeas, para después continuar en taxi o en lanzadera. Tarbes cuenta además con su propia estación de tren, con servicios de TGV e intercity hacia Toulouse, Pau, Bayona y París, lo que convierte al tren en una alternativa muy fiable desde este punto neurálgico de la región.",
+      "days": "Conviene reservar entre 1 y 2 días para recorrer con calma el compacto centro histórico, los jardines y los museos de la ciudad, y algo más de tiempo si se utiliza Tarbes como base para excursiones de un día por las estribaciones de los Pirineos."
+    },
+    "zh": {
+      "blurb": "塔尔布是法国西南部上比利牛斯省的首府,坐落在阿杜尔河畔一片肥沃的平原上,远处可以望见比利牛斯山脉的群峰。这里曾是一座工业与驻军城镇,如今则以马西公园、悠久的马术传统以及作为福煦元帅的出生地而闻名,与20公里外的朝圣小镇卢尔德相比,别具一番独特风貌。",
+      "getting": "大多数游客会选择飞往塔尔布-卢尔德-比利牛斯机场(LDE),这是一座距市区约9公里的支线机场,开通往返巴黎及其他几个欧洲城市的航班,抵达后可乘出租车或班车前往市区。塔尔布本身也设有火车站,有TGV高铁及城际列车通往图卢兹、波城、巴约讷和巴黎,从区域枢纽出发时,乘火车也是一个稳妥可靠的选择。",
+      "days": "建议安排1到2天的时间,从容游览这座城市紧凑的历史中心、花园与博物馆;如果打算以塔尔布为据点,前往比利牛斯山麓进行一日游,则需要预留更多时间。"
+    }
   }
 }

@@ -36,6 +36,7 @@ faq:
     a: Pike Place Market is three blocks south. Belltown's restaurants line First and Second Avenues just north of the theatre.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-13'
 ---
 
 ## A Sunday matinee-hour K-pop night

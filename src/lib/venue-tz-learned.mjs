@@ -36,6 +36,10 @@ export default {
     "Elmont": {
       "tz": "America/New_York",
       "province": "New York"
+    },
+    "Columbus": {
+      "tz": "America/New_York",
+      "province": "Ohio"
     }
   },
   "Indonesia": {

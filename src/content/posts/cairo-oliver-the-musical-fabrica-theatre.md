@@ -45,6 +45,7 @@ faq:
     a: Arkan Plaza itself has restaurants and cafés where many theatregoers eat before the show. The Giza Pyramids and the Grand Egyptian Museum lie southeast of Sheikh Zayed, so you can see them in the morning and catch the show in the evening.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-13'
 ---
 
 ## Four nights of Dickens in west Cairo

@@ -45,6 +45,7 @@ faq:
     a: Bandra West is the most popular base, with plenty of restaurants and short rides to BKC. Business hotels inside BKC, such as Trident BKC and Sofitel Mumbai BKC, are the closest to the venue.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-13'
 ---
 
 Four of the band's members exist only as drawings. Gorillaz is the project Damon Albarn and artist Jamie Hewlett started in 1998 around 2-D, Murdoc Niccals, Noodle and Russel Hobbs. On stage, a human band and a long list of guest voices play in front of giant screens where those cartoon characters move.

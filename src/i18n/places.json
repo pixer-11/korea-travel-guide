@@ -701,6 +701,12 @@
     "es": "Capadocia",
     "zh": "卡帕多西亚"
   },
+  "Cappelle-la-Grande": {
+    "ko": "카펠라그랑드",
+    "ja": "カペル=ラ=グランド",
+    "es": "Cappelle-la-Grande",
+    "zh": "大卡佩勒"
+  },
   "Cardiff": {
     "ko": "카디프",
     "ja": "カーディフ",
@@ -730,6 +736,12 @@
     "ja": "セントラル",
     "es": "Central",
     "zh": "中环"
+  },
+  "Cesenatico": {
+    "ko": "체세나티코",
+    "ja": "チェゼナティコ",
+    "es": "Cesenatico",
+    "zh": "切塞纳蒂科"
   },
   "Chamonix": {
     "ko": "샤모니",
@@ -833,6 +845,12 @@
     "es": "Chonburi",
     "zh": "春武里"
   },
+  "Chongqing": {
+    "ko": "충칭",
+    "ja": "重慶",
+    "es": "Chongqing",
+    "zh": "重庆"
+  },
   "Christchurch": {
     "ko": "크라이스트처치",
     "ja": "クライストチャーチ",
@@ -892,6 +910,12 @@
     "ja": "ケルン",
     "es": "Colonia",
     "zh": "科隆"
+  },
+  "Columbus": {
+    "ko": "콜럼버스",
+    "ja": "コロンバス",
+    "es": "Columbus",
+    "zh": "哥伦布"
   },
   "Cordoba": {
     "ko": "코르도바",
@@ -1150,6 +1174,12 @@
     "ja": "エルデネト",
     "es": "Erdenet",
     "zh": "额尔登特"
+  },
+  "Erzurum": {
+    "ko": "에르주룸",
+    "ja": "エルズルム",
+    "es": "Erzurum",
+    "zh": "埃尔祖鲁姆"
   },
   "Fergana": {
     "ko": "페르가나",
@@ -1907,6 +1937,12 @@
     "es": "Katong",
     "zh": "加东"
   },
+  "Kaş": {
+    "ko": "카쉬",
+    "ja": "カシュ",
+    "es": "Kaş",
+    "zh": "卡什"
+  },
   "Kennedy Town": {
     "ko": "케네디타운",
     "ja": "ケネディタウン",
@@ -2225,6 +2261,18 @@
     "es": "Liverpool",
     "zh": "利物浦"
   },
+  "Liwa": {
+    "ko": "리와",
+    "ja": "リワ",
+    "es": "Liwa",
+    "zh": "利瓦"
+  },
+  "Llandudno": {
+    "ko": "란디드노",
+    "ja": "ランディドノ",
+    "es": "Llandudno",
+    "zh": "兰迪德诺"
+  },
   "Lombok": {
     "ko": "롬복",
     "ja": "ロンボク島",
@@ -2447,6 +2495,12 @@
     "es": "Medan",
     "zh": "棉兰"
   },
+  "Mehsana": {
+    "ko": "메사나",
+    "ja": "メサーナ",
+    "es": "Mehsana",
+    "zh": "梅赫萨纳"
+  },
   "Melbourne": {
     "ko": "멜버른",
     "ja": "メルボルン",
@@ -2506,6 +2560,12 @@
     "ja": "ミシサガ",
     "es": "Mississauga",
     "zh": "密西沙加"
+  },
+  "Moc Chau": {
+    "ko": "목쩌우",
+    "ja": "モクチャウ",
+    "es": "Moc Chau",
+    "zh": "莫七"
   },
   "Mong Kok": {
     "ko": "몽콕",
@@ -2590,6 +2650,12 @@
     "ja": "ムンティンルパ",
     "es": "Muntinlupa",
     "zh": "蒙廷卢帕"
+  },
+  "Murcia": {
+    "ko": "무르시아",
+    "ja": "ムルシア",
+    "es": "Murcia",
+    "zh": "穆尔西亚"
   },
   "Murun": {
     "ko": "무릉",
@@ -3203,6 +3269,12 @@
     "es": "Puerto Vallarta",
     "zh": "巴亚尔塔港"
   },
+  "Pukekohe": {
+    "ko": "푸케코헤",
+    "ja": "プケコヘ",
+    "es": "Pukekohe",
+    "zh": "普克科赫"
+  },
   "Pune": {
     "ko": "푸네",
     "ja": "プネー",
@@ -3460,6 +3532,12 @@
     "ja": "サンタ・マリア・デル・マル",
     "es": "Santa María del Mar",
     "zh": "圣玛丽亚德尔马"
+  },
+  "Santa Pola": {
+    "ko": "산타폴라",
+    "ja": "サンタ・ポラ",
+    "es": "Santa Pola",
+    "zh": "圣波拉"
   },
   "Santa Rosa": {
     "ko": "산타로사",
@@ -3868,6 +3946,12 @@
     "ja": "桃園",
     "es": "Taoyuan",
     "zh": "桃园"
+  },
+  "Tarbes": {
+    "ko": "타르브",
+    "ja": "タルブ",
+    "es": "Tarbes",
+    "zh": "塔布"
   },
   "Taroko Gorge": {
     "ko": "타로코 협곡",
