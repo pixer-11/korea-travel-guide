@@ -37,6 +37,7 @@ place:
     - "Friday: Open 24 hours"
     - "Saturday: Open 24 hours"
     - "Sunday: Open 24 hours"
+  phone: '+49 351 491700'
 tags:
   - "dresden"
   - "local market"
