@@ -24,7 +24,7 @@ import StickyBook from './StickyBook.astro';
 import { hotelUrl } from '../lib/hotel-link.mjs';
 import Emoji from './Emoji.astro';
 import { monthKeyUTC, nextMonthUTC, prevMonthUTC } from '../lib/readerMonth';
-import { isEventPast } from '../lib/eventStatus';
+import { isEventPast, isNoindexedPost } from '../lib/eventStatus';
 import { fmtEventLong, isMonthOnlyEvent } from '../lib/eventDates.mjs';
 import { eventSchemaName } from '../lib/eventName';
 import { eventLocation } from '../lib/eventLocation.mjs';
@@ -435,8 +435,13 @@ const distKm = (a: any, b: any) => {
   return 2 * R * Math.asin(Math.sqrt(s));
 };
 const thisCountry = d.country ?? 'South Korea';
+// Finished one-off events never fill these slots (2026-12-13): on a K-Pop
+// event page all four Related cards and the mid-article "Read next" were
+// "Ended" shows — a dead end for the reader and a lost second page view.
+// Same rule as the noindex tag: a past event that recurs stays ("next year").
+const liveNeighbour = (r: any) => !isNoindexedPost({ ...r.data, title: r.data.title });
 const related = (await postsInCountry(thisCountry))
-  .filter((r) => r.id !== post.id)
+  .filter((r) => r.id !== post.id && liveNeighbour(r))
   .map((r) => {
     const km = distKm(d.place, r.data.place);
     const sameCity = r.data.region === d.region;
@@ -480,7 +485,7 @@ const relatedIds = new Set(relatedPosts.map((r) => r.id));
 // related list sat below the newsletter as four lines of text; it is now
 // thumbnail cards above it, plus a fixed pair of neighbours in the same city
 // so there is always a "next" even when the scorer finds little.
-const cityPosts = await cityPostsSorted(d.region, thisCountry);
+const cityPosts = (await cityPostsSorted(d.region, thisCountry)).filter((r) => r.id === post.id || liveNeighbour(r));
 const cityIdx = cityPosts.findIndex((r) => r.id === post.id);
 const prevInCity = cityIdx > 0 ? cityPosts[cityIdx - 1] : null;
 const nextInCity = cityIdx >= 0 && cityIdx < cityPosts.length - 1 ? cityPosts[cityIdx + 1] : null;
@@ -488,7 +493,7 @@ const nextInCity = cityIdx >= 0 && cityIdx < cityPosts.length - 1 ? cityPosts[ci
 // guides" used to be the first six by file name; now it is the six closest,
 // each with its distance, so the line reads as a map rather than a list.
 const nearby = (await postsInRegion(d.region))
-  .filter((r) => r.id !== post.id && !relatedIds.has(r.id))
+  .filter((r) => r.id !== post.id && !relatedIds.has(r.id) && liveNeighbour(r))
   .map((r) => ({ r, km: distKm(d.place, r.data.place) }))
   .sort((a, b) => a.km - b.km || a.r.id.localeCompare(b.r.id))
   .slice(0, 6);
