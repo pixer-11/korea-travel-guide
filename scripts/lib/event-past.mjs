@@ -74,10 +74,13 @@ export function endsTooSoon(item, country, now = new Date()) {
 // 508) were that late: a writer and four translations each for the weakest
 // guides. An event already under way is left to the rules above, and one that
 // runs on for six weeks or more (a long exhibition) still has time to be found.
-export const MIN_LEAD_DAYS = 14;
+// Raised to 21 on 2026-12-13 (owner's choice): over the events published since
+// 08-01 that had ended, a guide published 14-20 days out drew 0.79 views a post
+// in the weekly top pages, against 4.09 for 21-29 days and 2.69 for 30-44 days.
+export const MIN_LEAD_DAYS = 21;
 const LONG_RUN_DAYS = 42;
 
-/** Starts 0-13 days from today at the venue, and its last day is under six weeks away. */
+/** Starts fewer than MIN_LEAD_DAYS days from today at the venue, and its last day is under six weeks away. */
 export function startsTooSoon(item, country, now = new Date()) {
   const start = ISO.test(String(item?.startDate ?? '')) ? item.startDate : '';
   if (!start) return false;
