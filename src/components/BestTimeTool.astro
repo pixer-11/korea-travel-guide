@@ -1199,9 +1199,12 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     .bt-w-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; position: relative; z-index: 1; }
     .bt-w-list a { display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,.09); border-radius: 16px; padding: 8px 10px; text-decoration: none; }
     .bt-w-list img { width: 44px; height: 44px; border-radius: 12px; object-fit: cover; flex: none; }
-    .bt-w-list span { flex: 1; min-width: 0; display: grid; }
+    /* minmax(0, 1fr): an auto track grows to the longest word in the small line (a long city name)
+       even when the row has squeezed this box narrower, and the name above then runs out of it
+       (live check 12-13, /es/tools/best-time at 360px, run 49089536757). */
+    .bt-w-list span { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); }
     .bt-w-list b { font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .bt-w-list small { font-size: .74rem; opacity: .75; }
+    .bt-w-list small { font-size: .74rem; opacity: .75; overflow-wrap: anywhere; }
     .bt-w-list em { font-style: normal; font-size: .74rem; font-weight: 700; background: #e3ecd9; color: #26301f; padding: 4px 10px; border-radius: var(--r-pill); white-space: nowrap; }
     /* On a phone the chip may wrap: its text follows the hour ("tranquilo hasta …"), and at some hours the Spanish chip on one line pushed the row 4px past a 360px screen (live check 12-12, run 48989807678). */
     @media (max-width: 480px) { .bt-w-list em { white-space: normal; min-width: 0; text-align: center; } }
