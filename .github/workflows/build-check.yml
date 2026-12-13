@@ -69,6 +69,9 @@ on:
       - 'Weekly full content audit'
       - 'attach-placeless-photos'
       - 'visual-audit'
+      # The home page's monthly picks rank events by last weeks' views from
+      # data/performance-log.json (2026-12-13), so the Sunday snapshot is site data now.
+      - 'Weekly performance log'
     types: [completed]
   push:
     branches: [main]

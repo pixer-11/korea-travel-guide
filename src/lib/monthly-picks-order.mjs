@@ -56,6 +56,10 @@ export function isLongRun(data) {
  * A sorted copy of the pool: dated events first, then demand (high first),
  * then upcoming before running, upcoming by nearest start and running by most
  * days left, then slug for a stable order.
+ *
+ * @param {any[]} pool
+ * @param {{ anchorMs?: number, demand?: Map<string, number> }} [opts]
+ * @returns {any[]}
  */
 export function orderMonthlyPool(pool, { anchorMs, demand = new Map() } = {}) {
   const anchor = Number.isFinite(anchorMs) ? anchorMs : Date.now();
