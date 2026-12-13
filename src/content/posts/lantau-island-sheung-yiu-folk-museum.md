@@ -1,8 +1,8 @@
 ---
-title: 'Sheung Yiu Folk Museum: Sai Kung Travel Guide (4.0★)'
+title: 'Sheung Yiu Folk Museum: Sai Kung Travel Guide (4.1★)'
 description: >-
   Sheung Yiu Folk Museum sits in Sai Kung Country Park in the New Territories,
-  near Pak Tam Chung. 4.0★ (659 reviews) — what visitors say, hours, and tips.
+  near Pak Tam Chung. 4.1★ (659 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Sai Kung
 category: attraction
@@ -26,7 +26,7 @@ place:
   id: ChIJWeBrw1kFBDQRbw_J94TuETE
   name: Sheung Yiu Folk Museum
   address: 'Sai Kung, New Territories, Hong Kong'
-  rating: 4
+  rating: 4.1
   userRatingsTotal: 659
   googleMapsUrl: >-
     https://maps.google.com/?cid=3535869437322792815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -77,7 +77,7 @@ faq:
       to weekends when nearby hiking trails bring more foot traffic.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 Sheung Yiu Folk Museum is in Sai Kung Country Park, in the New Territories, near the Pak Tam Chung entrance to the park.

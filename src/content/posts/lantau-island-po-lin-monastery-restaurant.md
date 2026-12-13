@@ -3,7 +3,7 @@ title: 'Po Lin Monastery Restaurant: Where to Eat in Lantau Island'
 description: >-
   Po Lin Monastery Restaurant serves an all-vegetarian, mostly set-menu lunch
   inside the monastery grounds at Ngong Ping, right beside the Tian Tan Buddha,
-  daily from 11:30am to 5pm. 4.0★ (840 reviews) — what visitors say, hours, and
+  daily from 11:30am to 5pm. 4.0★ (848 reviews) — what visitors say, hours, and
   tips.
 country: Hong Kong
 region: Lantau Island
@@ -31,7 +31,7 @@ place:
   name: Po Lin Monastery Restaurant
   address: 'Ngong Ping, New Territories, Hong Kong'
   rating: 4
-  userRatingsTotal: 840
+  userRatingsTotal: 848
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=14606901190418306332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -82,7 +82,7 @@ faq:
       Heart Sutra pillars, and browse Ngong Ping Village for casual snacks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why eat at a monastery
 

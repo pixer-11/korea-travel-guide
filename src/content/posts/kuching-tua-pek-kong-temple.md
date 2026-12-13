@@ -3,7 +3,7 @@ title: 'Tua Pek Kong Temple: Kuching Travel Guide (4.5★)'
 description: >-
   Tua Pek Kong Temple sits right on the Kuching waterfront at the foot of the
   old Chinatown grid, open daily 6am–6pm, and takes about 20-30 minutes to see
-  properly. 4.5★ (644 reviews) — what visitors say, hours, and tips.
+  properly. 4.5★ (652 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: attraction
@@ -28,7 +28,7 @@ place:
   name: Tua Pek Kong Temple
   address: 'Jalan Tunku Abdul Rahman, 93100 Kuching, Sarawak, Malaysia'
   rating: 4.5
-  userRatingsTotal: 644
+  userRatingsTotal: 652
   googleMapsUrl: >-
     https://maps.google.com/?cid=11317965807512980647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       courtyard to look at the roof carvings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

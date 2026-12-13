@@ -1,7 +1,7 @@
 {
  "_comment": "Ordinary English words, measured from our own guides (mid-sentence lower case >= threshold). Rebuild with scripts/build-common-words.mjs — do not hand-edit.",
  "threshold": 4,
- "posts": 4596,
+ "posts": 4601,
  "words": [
   "aarti",
   "abalone",
@@ -6675,7 +6675,6 @@
   "meyhanes",
   "mezcal",
   "meze",
-  "mezes",
   "mezzanine",
   "mezze",
   "mic",

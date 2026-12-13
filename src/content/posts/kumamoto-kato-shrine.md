@@ -3,7 +3,7 @@ title: 'Katō Shrine: Kumamoto Travel Guide (4.3★)'
 description: >-
   Katō Shrine sits inside the old castle grounds in central Kumamoto, dedicated
   to the daimyō Katō Kiyomasa, and it delivers one of the best straight-on views
-  of Kumamoto Castle's reconstructed keep. 4.3★ (3,271 reviews) — what visitors
+  of Kumamoto Castle's reconstructed keep. 4.3★ (3,377 reviews) — what visitors
   say, hours, and tips.
 country: Japan
 region: Kumamoto
@@ -23,7 +23,7 @@ place:
   name: Katō Shrine
   address: '2-1 Honmaru, Chuo Ward, Kumamoto, 860-0002, Japan'
   rating: 4.3
-  userRatingsTotal: 3271
+  userRatingsTotal: 3377
   googleMapsUrl: >-
     https://maps.google.com/?cid=18360173129014693037&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       entrance gate before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

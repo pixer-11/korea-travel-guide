@@ -1,9 +1,9 @@
 ---
-srcHash: 'ebfd5441f40a'
+srcHash: '58de93922b1c'
 lang: zh
 slug: labuan-bajo-mimamori-cafe-labuan-bajo
 title: 'MIMAMORI CAFE LABUAN BAJO：拉布安巴焦旅行指南'
-description: 'Mimamori Cafe（MIMAMORI CAFE LABUAN BAJO）是位于拉布安巴焦苏加诺哈达路（Jl. Soekarno Hatta）上的一家悠闲咖啡馆，打车或骑摩托车即可从码头轻松抵达，适合在科莫多岛出海前后来一顿从容的早餐、喝杯浓缩咖啡、享受不错的wifi。4.7★（919条评价）——看看游客怎么说、营业时间及实用小贴士。'
+description: 'Mimamori Cafe（MIMAMORI CAFE LABUAN BAJO）是位于拉布安巴焦苏加诺哈达路（Jl. Soekarno Hatta）上的一家悠闲咖啡馆，打车或骑摩托车即可从码头轻松抵达，适合在科莫多岛出海前后来一顿从容的早餐、喝杯浓缩咖啡、享受不错的wifi。4.7★（999条评价）——看看游客怎么说、营业时间及实用小贴士。'
 quickAnswer: Mimamori Cafe 是一家位于拉布安巴焦 Jl. Soekarno Hatta 路上的悠闲咖啡馆，从港口打车或骑摩托车很快就能到，无论是在科莫多（Komodo）出海行程前后，都很适合来这里享用一顿慢节奏的早餐、点一杯浓缩咖啡基底的饮品，顺便蹭蹭还算不错的 wifi。它在 856 条评价中获得 4.8 分的高评分，建议避开高峰时段前往，才能顺利占到座位，趁人不多时好好享受。
 faq:
   - q: 从港口或机场怎么去 Mimamori Cafe？

@@ -15,8 +15,8 @@ place:
   id: ChIJxf_ZdSYZ2jERWHDSce6Gwow
   name: Chola Cafe - Biryani House - “Best Biryani in Singapore”
   address: '20 Clive St, Singapore 209778'
-  rating: 4.9
-  userRatingsTotal: 500
+  rating: 4.8
+  userRatingsTotal: 580
   googleMapsUrl: >-
     https://maps.google.com/?cid=10142817669461733464&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
 aiGenerated: true
 photoless: true
 draft: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

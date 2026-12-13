@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: lantau-island-big-buddha
-srcHash: '38ec8dcc55f7'
+srcHash: '4275ffa05641'
 title: 'Gran Buda: Guía de viaje de la isla de Lantau (4,8★)'
-description: 'El Gran Buda (Buda de Tian Tan) se alza sobre el monasterio Po Lin, en Ngong Ping, isla de Lantau, al que se llega en el teleférico Ngong Ping 360 desde Tung Chung o en autobús. 4,8★ (219 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Gran Buda (Buda de Tian Tan) se alza sobre el monasterio Po Lin, en Ngong Ping, isla de Lantau, al que se llega en el teleférico Ngong Ping 360 desde Tung Chung o en autobús. 4,8★ (302 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Gran Buda (Buda de Tian Tan) se alza sobre el monasterio Po Lin, en Ngong Ping, isla de Lantau, al que se llega en el teleférico Ngong Ping 360 desde Tung Chung o en autobús. Conviene ir una mañana entre semana y con cielo despejado para disfrutar de las mejores vistas y evitar las aglomeraciones; la visita a la estatua de bronce y la subida de sus 268 escalones son gratuitas. Si se combina con el monasterio y la aldea de Ngong Ping, hay que reservar medio día.
 faq:
   - q: ¿Cómo se llega al Gran Buda en la isla de Lantau?

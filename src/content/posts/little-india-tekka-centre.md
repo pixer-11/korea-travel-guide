@@ -2,7 +2,7 @@
 title: 'Tekka Centre: Where to Eat in Little India (4.2★)'
 description: >-
   Tekka Centre is Little India's wet market and hawker complex on Buffalo Road,
-  a five-minute walk from Little India MRT (Exits A or E). 4.2★ (22,928 reviews)
+  a five-minute walk from Little India MRT (Exits A or E). 4.2★ (23,008 reviews)
   — what visitors say, hours, and tips.
 country: Singapore
 region: Little India
@@ -25,7 +25,7 @@ place:
   name: Tekka Centre
   address: '665 Buffalo Road Zhujiao Centre, Tekka, Market, Singapore 210665'
   rating: 4.2
-  userRatingsTotal: 22928
+  userRatingsTotal: 23008
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=16670539394555039452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -68,7 +68,7 @@ faq:
       Tekka Centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why Tekka Centre matters

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-arashiyama-bamboo-forest
-srcHash: 'f7a046057175'
+srcHash: '92bbf6d32eb1'
 title: 'Bosque de Bambú de Arashiyama: Guía de Viaje de Kioto'
 description: El Bosque de Bambú de Arashiyama (Arashiyama Bamboo Grove) es un sendero al aire libre y gratuito entre bambúes imponentes en el barrio de Ukyo, en el oeste de Kioto — llega antes de las 8 de la mañana para evitar las multitudes, dedica de 15 a 20 minutos a recorrer el sendero principal y luego amplía tu visita al Templo Tenryu-ji y al Puente Togetsukyo, muy cerca de allí.
 quickAnswer: El Bosque de Bambú de Arashiyama (Arashiyama Bamboo Grove) es un sendero al aire libre y gratuito entre bambúes imponentes en el barrio de Ukyo, en el oeste de Kioto — llega antes de las 8 de la mañana para evitar las multitudes, dedica de 15 a 20 minutos a recorrer el sendero principal y luego amplía tu visita al Templo Tenryu-ji y al Puente Togetsukyo, muy cerca de allí. Es más atmosférico al amanecer o en un día ligeramente nublado, y combina de forma natural con una mañana en Arashiyama antes de que la zona se llene de grupos turísticos a media mañana.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Este es uno de los lugares más fotografiados de Kioto, y con razón: un estrecho sendero asciende a través de una densa arboleda de tallos de bambú que pueden alcanzar los 20 metros o más, filtrando la luz del sol en una bruma dorada y verde que susurra incluso con la más ligera brisa. Tiene una calificación de 4.4 sobre más de 23,000 reseñas, lo que refleja tanto su atractivo visual como su capacidad de sorprender incluso con mucha gente.
+Este es uno de los lugares más fotografiados de Kioto, y con razón: un estrecho sendero asciende a través de una densa arboleda de tallos de bambú que pueden alcanzar los 20 metros o más, filtrando la luz del sol en una bruma dorada y verde que susurra incluso con la más ligera brisa. Tiene una calificación de 4.3 sobre más de 23,000 reseñas, lo que refleja tanto su atractivo visual como su capacidad de sorprender incluso con mucha gente.
 
 El bosque se encuentra en la zona de Sagano, dentro del distrito de Ukyo, parte del área más amplia de Arashiyama, que atrae visitantes desde el periodo Heian (794–1185), cuando los aristócratas construían aquí sus villas para escapar de la ciudad.
 

@@ -20,7 +20,7 @@ place:
   name: IMAYA Kyoto &COFFEE
   address: '726-4 Shimomatsuyachō, Nakagyo Ward, Kyoto, 604-0034, Japan'
   rating: 4.8
-  userRatingsTotal: 1265
+  userRatingsTotal: 1372
   googleMapsUrl: >-
     https://maps.google.com/?cid=9110763455418496521&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       Kyoto International Manga Museum are all within easy walking distance in
       the same downtown Nakagyo district.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

@@ -4,7 +4,7 @@ description: >-
   Silvermine Bay Beach (Mui Wo) is a relaxed, sandy stretch on Lantau Island,
   easily reached by ferry from Central Hong Kong, good for a half-day of
   swimming, walking the waterfront promenade, and grabbing a meal in Mui Wo
-  village afterward. 4.1★ (1,678 reviews) — what visitors say, hours, and tips.
+  village afterward. 4.1★ (1,688 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
 category: hidden-gem
@@ -28,7 +28,7 @@ place:
   name: Silvermine Bay Beach
   address: '1號 Tung Wan Tau Rd, Mui Wo, New Territories, Hong Kong'
   rating: 4.1
-  userRatingsTotal: 1678
+  userRatingsTotal: 1688
   googleMapsUrl: >-
     https://maps.google.com/?cid=11555198431452130922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       generally budget-friendly to mid-range.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why Silvermine Bay is worth the ferry ride
 

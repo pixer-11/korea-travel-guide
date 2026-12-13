@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: little-india-super-deluxe-kitchen
-srcHash: '891e7a632723'
+srcHash: 'fd6c59c1e785'
 title: 'Super Deluxe Kitchen: dónde comer en Little India'
 description: Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386) es un restaurante indio muy bien valorado, escondido en las callejuelas de Little India, a poca distancia a pie de las estaciones de MRT Jalan Besar y Farrer Park.
 quickAnswer: 'En las callejuelas de Little India, a poca distancia a pie de las estaciones de MRT Jalan Besar y Farrer Park, se encuentra Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386), un restaurante indio muy bien valorado. Aquí se viene por los clásicos del norte y del sur de la India —biryani, curries y panes recién hechos en el horno tandoor—, así que hay que contar con un comedor realmente concurrido: conviene llegar en horario un poco fuera de pico (almuerzo temprano o después de las 8:30 p.m.) si se quiere mesa sin espera.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Con una calificación de 4.9 sobre más de 2500 reseñas, Super Deluxe Kitchen se ha ganado una clientela fiel gracias a su cocina del norte y del sur de la India, siempre consistente, en pleno corazón de Little India. No se trata de una institución con décadas de historia detrás, sino de una cocina india de nueva generación que ha conquistado su popularidad a base de comida: curries bien especiados, panes tandoor recién hechos y un biryani que hace que los clientes vuelvan una y otra vez.
+Con una calificación de 4.8 sobre más de 2500 reseñas, Super Deluxe Kitchen se ha ganado una clientela fiel gracias a su cocina del norte y del sur de la India, siempre consistente, en pleno corazón de Little India. No se trata de una institución con décadas de historia detrás, sino de una cocina india de nueva generación que ha conquistado su popularidad a base de comida: curries bien especiados, panes tandoor recién hechos y un biryani que hace que los clientes vuelvan una y otra vez.
 
 Al estar en Upper Weld Road, justo al margen de la concurrida Serangoon Road, el restaurante ofrece la energía auténtica del barrio sin necesidad de abrirse paso entre la zona más transitada de las fachadas de Little India.
 

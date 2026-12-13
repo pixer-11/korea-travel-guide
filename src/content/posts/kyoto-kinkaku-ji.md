@@ -25,7 +25,7 @@ place:
   name: Kinkaku-ji
   address: '1 Kinkakujichō, Kita Ward, Kyoto, 603-8361, Japan'
   rating: 4.6
-  userRatingsTotal: 70132
+  userRatingsTotal: 72986
   googleMapsUrl: >-
     https://maps.google.com/?cid=1073025677330113631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -33,14 +33,18 @@ place:
   lng: 135.7292431
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet: [9, 16]
-    weekendQuiet: [9, 16]
+    weekdayQuiet:
+      - 9
+      - 16
+    weekendQuiet:
+      - 9
+      - 16
     weekendBusy:
       - 12
       - 13
       - 14
     venueId: ven_3441356e73434869513258524157416f434377726255764a496843
-  phone: '+81 75-461-0013'
+  phone: +81 75-461-0013
   openingHours:
     - 'Monday: 9:00 AM – 5:00 PM'
     - 'Tuesday: 9:00 AM – 5:00 PM'
@@ -84,7 +88,7 @@ faq:
       taxi ride away, making a good half-day northwest Kyoto temple loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

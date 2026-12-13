@@ -22,14 +22,14 @@ place:
   id: ChIJV5TcMYJltC0R_ptIvG0PLp0
   name: La Moringa Labuan Bajo
   address: >-
-    Jl. Trans Flores, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai Barat, Nusa
-    Tenggara Tim., Indonesia
+    FVRP+JJV, Jl. Trans Flores, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai
+    Barat, Nusa Tenggara Tim., Indonesia
   rating: 4.8
-  userRatingsTotal: 2349
+  userRatingsTotal: 2355
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=11326007076868103166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: -8.508143
   lng: 119.88641849999999
   busyness:
@@ -107,7 +107,8 @@ faq:
       Yes, Komodo Airport (LBJ) is roughly a 15-20 minute drive away, making it
       convenient for a first or last dinner on a Labuan Bajo trip.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
+draft: true
 ---
 ## Why go
 

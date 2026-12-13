@@ -26,7 +26,7 @@ place:
   name: Fushimi Inari Taisha
   address: '68 Fukakusa Yabunouchichō, Fushimi Ward, Kyoto, 612-0882, Japan'
   rating: 4.6
-  userRatingsTotal: 91116
+  userRatingsTotal: 95199
   googleMapsUrl: >-
     https://maps.google.com/?cid=8870624639634301673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,7 +63,7 @@ place:
       - 16
       - 17
     venueId: ven_736e474b7a5264364965365241574150555250753057494a496843
-  phone: '+81 75-641-7331'
+  phone: +81 75-641-7331
   openingHours:
     - 'Monday: Open 24 hours'
     - 'Tuesday: Open 24 hours'
@@ -110,7 +110,7 @@ faq:
       way to the summit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

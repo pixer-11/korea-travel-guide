@@ -21,7 +21,7 @@ place:
     Jl. Ande Bole No.9, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai Barat,
     Nusa Tenggara Tim., Indonesia
   rating: 4.6
-  userRatingsTotal: 5846
+  userRatingsTotal: 6094
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=4230126213935282102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -96,7 +96,7 @@ faq:
       choices; pair with kangkung plecing, rice, and sambal. Ask about the day's
       freshest catch when you arrive.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

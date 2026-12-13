@@ -4,7 +4,7 @@ description: >-
   Mimamori Cafe is a laid-back coffee shop on Jl. Soekarno Hatta in Labuan Bajo,
   a short taxi or scooter ride from the harbor, worth a stop for a slow
   breakfast, an espresso-based drink, and decent wifi before or after a Komodo
-  boat trip. 4.7★ (919 reviews) — what visitors say, hours, and tips.
+  boat trip. 4.7★ (999 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Labuan Bajo
 category: trendy
@@ -25,7 +25,7 @@ place:
     Jl. Soekarno Hatta, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai Barat,
     Nusa Tenggara Tim. 86754, Indonesia
   rating: 4.7
-  userRatingsTotal: 919
+  userRatingsTotal: 999
   googleMapsUrl: >-
     https://maps.google.com/?cid=89029657356416728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       coffee stop before an early boat departure, or a calm spot to recharge
       afterward.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

@@ -21,8 +21,8 @@ place:
   id: ChIJYc48xcMIAWAR40ktwbmWCw8
   name: Kyoto Gion Matsuri Festival Gallery
   address: '551 Gionmachi Minamigawa, Higashiyama Ward, Kyoto, 605-0074, Japan'
-  rating: 4.3
-  userRatingsTotal: 55
+  rating: 4.4
+  userRatingsTotal: 58
   googleMapsUrl: >-
     https://maps.google.com/?cid=1084125859866823139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       visiting.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why visit the Gion Matsuri Festival Gallery

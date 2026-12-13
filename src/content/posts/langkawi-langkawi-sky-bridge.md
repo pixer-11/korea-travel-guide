@@ -3,7 +3,7 @@ title: 'Langkawi Sky Bridge: Travel Guide (4.6★)'
 description: >-
   The Langkawi Sky Bridge is a 125-metre curved suspension bridge at the top of
   Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village.
-  4.6★ (20,554 reviews) — what visitors say, hours, and tips.
+  4.6★ (20,877 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Langkawi
 category: attraction
@@ -32,7 +32,7 @@ place:
   name: Langkawi Sky Bridge
   address: '07000 Langkawi, Kedah, Malaysia'
   rating: 4.6
-  userRatingsTotal: 20554
+  userRatingsTotal: 20877
   googleMapsUrl: >-
     https://maps.google.com/?cid=3959360534559992259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       you're at the top.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

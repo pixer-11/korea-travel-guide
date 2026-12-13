@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: langkawi-kilim-geoforest-park
-srcHash: '465c2027a149'
+srcHash: 'f8803f6e8654'
 title: 'Parque Geoforestal de Kilim: guía de viaje de Langkawi'
 description: El Parque Geoforestal de Kilim es un ecosistema fluvial de manglares y piedra caliza en la costa noreste de Langkawi, que se recorre mejor en un tour en barco de unas dos horas que sale del muelle turístico del río Kilim y que incluye canales de manglar, una granja de peces, una cueva y avistamiento de águilas en la laguna abierta.
 quickAnswer: El Parque Geoforestal de Kilim es un ecosistema fluvial de manglares y piedra caliza en la costa noreste de Langkawi, que se recorre mejor en un tour en barco de unas dos horas que sale del muelle turístico del río Kilim y que incluye canales de manglar, una granja de peces, una cueva y avistamiento de águilas en la laguna abierta. Conviene ir entre las 9 y las 11 de la mañana, cuando el agua está más calmada y hay menos tráfico, y reservar el barco con antelación, ya que es una de las excursiones más visitadas de la isla. Si además se añade kayak o almuerzo en el restaurante flotante, hay que calcular medio día.
@@ -22,7 +22,7 @@ faq:
 
 En cuanto el barco sale del muelle turístico del río Kilim y se adentra bajo los acantilados de piedra caliza, se entiende por qué este tramo del noreste de Langkawi ostenta el estatus de Geoparque Mundial de la UNESCO. Torres de karst gris, salpicadas y veteadas de manchas minerales, se alzan directamente desde los manglares; los cálaos resuenan en lo alto; y el agua bajo el barco pasa de un marrón fangoso a un extraño verde jade allí donde el río se encuentra con el mar de Andamán.
 
-El Parque Geoforestal de Kilim no es un sitio único que se recorre a pie. Es una red de canales de marea, pasarelas entre manglares, cuevas de piedra caliza y lagunas abiertas que se experimenta sobre todo desde un barco, con algunas paradas a pie. Con una calificación de 4.6 sobre casi 6.800 reseñas, figura sin discusión entre los imprescindibles de Langkawi, y se gana esa reputación solo por el paisaje.
+El Parque Geoforestal de Kilim no es un sitio único que se recorre a pie. Es una red de canales de marea, pasarelas entre manglares, cuevas de piedra caliza y lagunas abiertas que se experimenta sobre todo desde un barco, con algunas paradas a pie. Con una calificación de 4.7 sobre casi 6.800 reseñas, figura sin discusión entre los imprescindibles de Langkawi, y se gana esa reputación solo por el paisaje.
 
 ## Cómo llegar
 

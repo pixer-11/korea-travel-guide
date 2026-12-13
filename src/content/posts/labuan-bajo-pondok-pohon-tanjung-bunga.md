@@ -22,7 +22,7 @@ place:
     HV67+4GX, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara,
     Indonesia
   rating: 4.8
-  userRatingsTotal: 191
+  userRatingsTotal: 200
   googleMapsUrl: >-
     https://maps.google.com/?cid=15995558006924644811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,7 +67,7 @@ faq:
       broader scenic loop around the cape, and you can continue back toward
       Labuan Bajo's harbor-front restaurants for dinner afterward.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

@@ -1,9 +1,9 @@
 ---
-srcHash: 'ebfd5441f40a'
+srcHash: '58de93922b1c'
 lang: es
 slug: labuan-bajo-mimamori-cafe-labuan-bajo
 title: 'MIMAMORI CAFE: Guía de viaje de Labuan Bajo'
-description: 'Mimamori Cafe es una cafetería relajada en Jl. Soekarno Hatta, Labuan Bajo, a poca distancia en taxi o scooter del puerto. Ideal para un desayuno tranquilo, un café espresso y buen wifi antes o después de un tour por Komodo. 4.7★ (919 reseñas): opiniones, horarios y consejos.'
+description: 'Mimamori Cafe es una cafetería relajada en Jl. Soekarno Hatta, Labuan Bajo, a poca distancia en taxi o scooter del puerto. Ideal para un desayuno tranquilo, un café espresso y buen wifi antes o después de un tour por Komodo. 4.7★ (999 reseñas): opiniones, horarios y consejos.'
 quickAnswer: Mimamori Cafe es una cafetería tranquila en Jl. Soekarno Hatta en Labuan Bajo, a un corto trayecto en taxi o scooter desde el puerto, que vale la pena visitar para un desayuno sin prisas, una bebida a base de espresso y wifi decente antes o después de una excursión en barco a Komodo. Tiene una calificación de 4.8 sobre 856 reseñas, así que conviene llegar en una hora de menor afluencia para conseguir asiento y disfrutarla mientras aún no está llena.
 faq:
   - q: ¿Cómo llego a Mimamori Cafe desde el puerto o el aeropuerto?

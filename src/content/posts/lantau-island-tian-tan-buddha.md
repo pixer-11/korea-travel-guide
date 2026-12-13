@@ -2,7 +2,7 @@
 title: 'Tian Tan Buddha: Lantau Island Travel Guide (4.6★)'
 description: >-
   Tian Tan Buddha sits atop Ngong Ping Plateau on Lantau Island, reached by
-  cable car or bus from Tung Chung MTR station. 4.6★ (19,637 reviews) — what
+  cable car or bus from Tung Chung MTR station. 4.6★ (19,986 reviews) — what
   visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
@@ -25,7 +25,7 @@ place:
   name: Tian Tan Buddha
   address: 'Ngong Ping Rd, Lantau Island, New Territories, Hong Kong'
   rating: 4.6
-  userRatingsTotal: 19637
+  userRatingsTotal: 19986
   googleMapsUrl: >-
     https://maps.google.com/?cid=5552907718704361584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       all three in one trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

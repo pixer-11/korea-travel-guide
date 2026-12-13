@@ -1,9 +1,9 @@
 ---
-srcHash: 'ebfd5441f40a'
+srcHash: '58de93922b1c'
 lang: ja
 slug: labuan-bajo-mimamori-cafe-labuan-bajo
 title: 'MIMAMORI CAFE(ミマモリ カフェ):ラブアンバジョ旅行ガイド'
-description: 'MIMAMORI CAFEは、ラブアンバジョのJl. Soekarno Hatta沿いにある落ち着いたカフェ。港からタクシーやスクーターで少し行った場所にあり、ゆったり朝食やエスプレッソドリンクを楽しみ、快適なwifiでコモドの船旅の前後に立ち寄るのにおすすめ。4.7★(919件のレビュー)—口コミ、営業時間、訪問のコツを紹介。'
+description: 'MIMAMORI CAFEは、ラブアンバジョのJl. Soekarno Hatta沿いにある落ち着いたカフェ。港からタクシーやスクーターで少し行った場所にあり、ゆったり朝食やエスプレッソドリンクを楽しみ、快適なwifiでコモドの船旅の前後に立ち寄るのにおすすめ。4.7★(999件のレビュー)—口コミ、営業時間、訪問のコツを紹介。'
 quickAnswer: Mimamori Cafeは、ラブアンバジョ(Labuan Bajo)のJl. Soekarno Hatta沿いにある落ち着いた雰囲気のコーヒーショップで、港からタクシーやスクーターで少し行った場所にあります。コモド島(Komodo)のボートツアーの前後に、ゆったりした朝食やエスプレッソベースのドリンク、快適なWi-Fiを楽しむのに立ち寄る価値のある店です。評価は856件のレビューで4.8と高評価なので、混雑を避けて席を確保するにはオフピークの時間帯に訪れるのがおすすめです。
 faq:
   - q: 港や空港からMimamori Cafeへはどうやって行けばいいですか？

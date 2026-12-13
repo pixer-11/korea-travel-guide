@@ -23,7 +23,7 @@ place:
   name: yoichiba
   address: '595-9 Uraderachō, Nakagyo Ward, Kyoto, 604-8041, Japan'
   rating: 4.8
-  userRatingsTotal: 431
+  userRatingsTotal: 454
   googleMapsUrl: >-
     https://maps.google.com/?cid=1923922321145836369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -66,7 +66,7 @@ place:
     - 'Friday: 11:00 AM – 1:00 AM'
     - 'Saturday: 11:00 AM – 1:00 AM'
     - 'Sunday: 11:00 AM – 1:00 AM'
-  priceLevel: 2
+  priceLevel: 1
 tags:
   - kyoto
   - street food
@@ -105,7 +105,7 @@ faq:
       before visiting since small Kyoto restaurants often close between lunch
       and dinner service.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why Yoichiba stands out
 

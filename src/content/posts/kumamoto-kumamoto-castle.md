@@ -3,7 +3,7 @@ title: 'Kumamoto Castle: Travel Guide (4.5★)'
 description: >-
   Kumamoto Castle, in the Chuo Ward of Kumamoto city, is a reconstructed 1607
   hilltop fortress with a history museum inside its main keep — one of Japan's
-  three great castles. 4.5★ (25,543 reviews) — what visitors say, hours, and
+  three great castles. 4.5★ (26,107 reviews) — what visitors say, hours, and
   tips.
 country: Japan
 region: Kumamoto
@@ -30,7 +30,7 @@ place:
   name: Kumamoto Castle
   address: '1-1 Honmaru, Chuo Ward, Kumamoto, 860-0002, Japan'
   rating: 4.5
-  userRatingsTotal: 25543
+  userRatingsTotal: 26107
   googleMapsUrl: >-
     https://maps.google.com/?cid=6812651872500704304&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       base, has local Kumamoto specialties and craft shops.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why Kumamoto Castle still stops people in their tracks
 

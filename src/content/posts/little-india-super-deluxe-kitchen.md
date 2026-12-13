@@ -22,8 +22,8 @@ place:
   id: ChIJq9I-PVUZ2jEREhaR6C5wGeU
   name: Super Deluxe Kitchen
   address: '29 Upper Weld Rd, Singapore 207386'
-  rating: 4.9
-  userRatingsTotal: 2765
+  rating: 4.8
+  userRatingsTotal: 2974
   googleMapsUrl: >-
     https://maps.google.com/?cid=16508349255875892754&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,12 +96,12 @@ faq:
       are both a short walk away, along with the shophouse-lined lanes of Dunlop
       Street and Campbell Lane.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go
 
-With a 4.9 rating across more than 2,500 reviews, Super Deluxe Kitchen has built a loyal following for consistently good North and South Indian cooking in the heart of Little India. It's not a heritage institution with a decades-long backstory. It's a newer-generation Indian kitchen that's earned its popularity through the food itself: well-spiced curries, fresh tandoor breads, and biryani that draws repeat customers.
+With a 4.8 rating across more than 2,500 reviews, Super Deluxe Kitchen has built a loyal following for consistently good North and South Indian cooking in the heart of Little India. It's not a heritage institution with a decades-long backstory. It's a newer-generation Indian kitchen that's earned its popularity through the food itself: well-spiced curries, fresh tandoor breads, and biryani that draws repeat customers.
 
 The Upper Weld Road address puts it just off the main tourist drag of Serangoon Road, so you get the neighborhood's authentic energy without fighting through the busiest stretch of Little India's shopfronts.
 

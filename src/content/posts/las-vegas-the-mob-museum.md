@@ -2,7 +2,7 @@
 title: 'The Mob Museum: Las Vegas Travel Guide (4.7★)'
 description: >-
   The Mob Museum sits in a 1933 former federal courthouse at 300 Stewart Ave in
-  downtown Las Vegas, a short walk from Fremont Street. 4.7★ (20,172 reviews) —
+  downtown Las Vegas, a short walk from Fremont Street. 4.7★ (20,541 reviews) —
   what visitors say, hours, and tips.
 country: United States
 region: Las Vegas
@@ -26,7 +26,7 @@ place:
   name: The Mob Museum
   address: '300 Stewart Ave, Las Vegas, NV 89101, USA'
   rating: 4.7
-  userRatingsTotal: 20172
+  userRatingsTotal: 20541
   googleMapsUrl: >-
     https://maps.google.com/?cid=6140054583531483805&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -34,8 +34,13 @@ place:
   lng: -115.1412395
   busyness:
     updated: 2026-08-05T00:00:00.000Z
-    weekdayQuiet: [9, 10, 20]
-    weekendQuiet: [9, 10]
+    weekdayQuiet:
+      - 9
+      - 10
+      - 20
+    weekendQuiet:
+      - 9
+      - 10
     weekendBusy:
       - 11
       - 12
@@ -46,7 +51,7 @@ place:
       - 17
       - 18
     venueId: ven_55564e627a42776e4c546e5241497944727767775364364a496843
-  phone: '+1 702-229-2734'
+  phone: +1 702-229-2734
   openingHours:
     - 'Monday: 9:00 AM – 9:00 PM'
     - 'Tuesday: 9:00 AM – 9:00 PM'
@@ -94,7 +99,7 @@ faq:
       museum visit with an afternoon or evening downtown.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 You come around the corner from Fremont Street, past the neon and the noise, and suddenly you're standing in front of a squared-off, sand-colored Neoclassical building that looks like it belongs in front of a judge, not a slot machine. That's the point. This was Las Vegas's federal courthouse and post office, built in 1933, and it's the same building where, in 1950, Senator Estes Kefauver's traveling committee held hearings on organized crime, one of fourteen cities visited, but the only one where that history now anchors a museum on the very site it happened.
 

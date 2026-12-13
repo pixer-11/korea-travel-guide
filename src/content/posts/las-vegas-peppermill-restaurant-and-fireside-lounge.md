@@ -26,7 +26,7 @@ place:
   name: Peppermill Restaurant and Fireside Lounge
   address: '2985 Las Vegas Blvd S, Las Vegas, NV 89109, USA'
   rating: 4.5
-  userRatingsTotal: 20420
+  userRatingsTotal: 20852
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=1654429034065460408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -110,7 +110,7 @@ faq:
       booth by the fire pit without a wait.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

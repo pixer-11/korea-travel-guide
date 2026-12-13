@@ -20,7 +20,7 @@ place:
   name: STRAT SkyPod
   address: '2000 S Las Vegas Blvd, Las Vegas, NV 89104, USA'
   rating: 4.5
-  userRatingsTotal: 1105
+  userRatingsTotal: 1143
   googleMapsUrl: >-
     https://maps.google.com/?cid=129587773422986122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 ## Why go

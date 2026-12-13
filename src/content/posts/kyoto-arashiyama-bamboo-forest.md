@@ -27,8 +27,8 @@ place:
   id: ChIJrYtcv-urAWAR3XzWvXv8n_s
   name: Arashiyama Bamboo Forest
   address: 'Sagaogurayama Tabuchiyamacho, Ukyo Ward, Kyoto, 616-8394, Japan'
-  rating: 4.4
-  userRatingsTotal: 24748
+  rating: 4.3
+  userRatingsTotal: 27668
   googleMapsUrl: >-
     https://maps.google.com/?cid=18131488233213033693&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -109,11 +109,11 @@ faq:
       half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why go
 
-This is one of Kyoto's most photographed sights for good reason: a narrow path cuts uphill through a dense stand of bamboo stalks that can reach 20 meters or more, filtering sunlight into a green-gold haze and rustling in even a light breeze. It's rated 4.4 from over 23,000 reviews, which reflects both the visual payoff and how consistently it delivers even when crowded.
+This is one of Kyoto's most photographed sights for good reason: a narrow path cuts uphill through a dense stand of bamboo stalks that can reach 20 meters or more, filtering sunlight into a green-gold haze and rustling in even a light breeze. It's rated 4.3 from over 23,000 reviews, which reflects both the visual payoff and how consistently it delivers even when crowded.
 
 The grove sits in the Sagano area of Ukyo Ward, part of the wider Arashiyama district that has drawn visitors since the Heian period (794–1185), when aristocrats built villas here to escape the city.
 

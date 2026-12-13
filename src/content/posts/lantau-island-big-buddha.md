@@ -3,7 +3,7 @@ title: 'Big buddha: Lantau Island Travel Guide (4.8★)'
 description: >-
   The Big Buddha (Tian Tan Buddha) sits above Po Lin Monastery in Ngong Ping,
   Lantau Island, reached by the Ngong Ping 360 cable car from Tung Chung or by
-  bus. 4.8★ (219 reviews) — what visitors say, hours, and tips.
+  bus. 4.8★ (302 reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
 category: attraction
@@ -30,7 +30,7 @@ place:
   name: Big buddha
   address: 'Po Lin Monastery, Ngong Ping, New Territories, Hong Kong'
   rating: 4.8
-  userRatingsTotal: 219
+  userRatingsTotal: 302
   googleMapsUrl: >-
     https://maps.google.com/?cid=13293090703576149032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       20-30 minute walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 Lantau Island is Hong Kong's largest outlying island, and its highest-profile landmark sits on a plateau 500 metres up: the Tian Tan Buddha, known to almost everyone simply as the Big Buddha. Cast in bronze and seated on a lotus throne, it faces north toward mainland China, visible from the South China Sea on a clear day.
 

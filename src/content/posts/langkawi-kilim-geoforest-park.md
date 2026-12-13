@@ -27,8 +27,8 @@ place:
   address: >-
     Kilim River Tourism Jetty, Mukim Kampung Kilim, 07000 Langkawi, Kedah,
     Malaysia
-  rating: 4.6
-  userRatingsTotal: 6812
+  rating: 4.7
+  userRatingsTotal: 6945
   googleMapsUrl: >-
     https://maps.google.com/?cid=16454873618679485397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,13 +83,13 @@ faq:
       usually the highlights for younger visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why go
 
 The moment your boat noses out of the Kilim River Tourism Jetty and under the limestone bluffs, you understand why this stretch of northeast Langkawi carries UNESCO Global Geopark status. Grey karst towers, pocked and streaked with mineral stains, rise straight out of the mangroves; hornbills clatter overhead; and the water beneath you turns from muddy brown to a strange jade-green where the river meets the Andaman Sea.
 
-Kilim Geoforest Park isn't a single site you walk through. It's a network of tidal channels, mangrove boardwalks, limestone caves, and open lagoons that you experience mostly from a boat, with a few stops on foot. At a 4.6 rating from nearly 6,800 reviews, it's firmly on the Langkawi must-do list, and it earns that reputation on scenery alone.
+Kilim Geoforest Park isn't a single site you walk through. It's a network of tidal channels, mangrove boardwalks, limestone caves, and open lagoons that you experience mostly from a boat, with a few stops on foot. At a 4.7 rating from nearly 6,800 reviews, it's firmly on the Langkawi must-do list, and it earns that reputation on scenery alone.
 
 ## Getting there
 

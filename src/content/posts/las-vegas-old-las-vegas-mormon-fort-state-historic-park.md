@@ -4,7 +4,7 @@ description: >-
   Old Las Vegas Mormon Fort State Historic Park, at 500 E Washington Ave just
   north of downtown, is the oldest non-native structure in Nevada — a chunk of
   1855 adobe wall preserved inside a small visitor center and outdoor museum.
-  4.6★ (834 reviews) — what visitors say, hours, and tips.
+  4.6★ (850 reviews) — what visitors say, hours, and tips.
 country: United States
 region: Las Vegas
 category: attraction
@@ -23,13 +23,13 @@ place:
   name: Old Las Vegas Mormon Fort State Historic Park
   address: '500 E Washington Ave, Las Vegas, NV 89101, USA'
   rating: 4.6
-  userRatingsTotal: 834
+  userRatingsTotal: 850
   googleMapsUrl: >-
     https://maps.google.com/?cid=1447758089002089877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.1806609
   lng: -115.13355100000001
-  phone: '+1 702-486-3511'
+  phone: +1 702-486-3511
   openingHours:
     - 'Monday: Closed'
     - 'Tuesday: 8:00 AM – 4:00 PM'
@@ -51,18 +51,33 @@ quickAnswer: >-
   all-day destination.
 faq:
   - q: How much time should I budget for the Old Las Vegas Mormon Fort?
-    a: About 45 minutes to an hour is enough to see the visitor center exhibits and walk the small outdoor courtyard and adobe wall.
+    a: >-
+      About 45 minutes to an hour is enough to see the visitor center exhibits
+      and walk the small outdoor courtyard and adobe wall.
   - q: How do I get there from the Las Vegas Strip?
-    a: It's roughly a 10-minute drive or rideshare from the Strip. From downtown/Fremont Street it's an easy 15-20 minute walk or a short bus ride up Las Vegas Boulevard.
+    a: >-
+      It's roughly a 10-minute drive or rideshare from the Strip. From
+      downtown/Fremont Street it's an easy 15-20 minute walk or a short bus ride
+      up Las Vegas Boulevard.
   - q: What's the best time of day and year to visit?
-    a: Weekday mornings are quietest and most comfortable. Visit October through April for mild temperatures, or arrive right at opening in summer to avoid the afternoon heat, which regularly tops 100°F (38°C) May through September.
+    a: >-
+      Weekday mornings are quietest and most comfortable. Visit October through
+      April for mild temperatures, or arrive right at opening in summer to avoid
+      the afternoon heat, which regularly tops 100°F (38°C) May through
+      September.
   - q: Is it worth visiting if I'm not a history buff?
-    a: Yes, briefly — it's the site where Las Vegas itself began, thanks to the artesian spring that once flowed here, and the exhibits explain that story clearly in a small, easy-to-digest space even for casual visitors.
+    a: >-
+      Yes, briefly — it's the site where Las Vegas itself began, thanks to the
+      artesian spring that once flowed here, and the exhibits explain that story
+      clearly in a small, easy-to-digest space even for casual visitors.
   - q: What else is nearby?
-    a: The Springs Preserve is about a 10-minute drive away and expands on the same natural-spring history. Downtown's Fremont Street Experience, the Neon Museum, and the Arts District are all a short drive or walk south.
+    a: >-
+      The Springs Preserve is about a 10-minute drive away and expands on the
+      same natural-spring history. Downtown's Fremont Street Experience, the
+      Neon Museum, and the Arts District are all a short drive or walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why this patch of adobe matters
 

@@ -26,7 +26,7 @@ place:
   name: Springs Preserve
   address: '333 S Valley View Blvd, Las Vegas, NV 89107, USA'
   rating: 4.7
-  userRatingsTotal: 5778
+  userRatingsTotal: 5873
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=15785391002966057794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -66,9 +66,9 @@ quickAnswer: >-
   10 minutes from the Strip, built around the actual freshwater springs that
   gave Las Vegas its name. Plan on 3–4 hours to cover the walking trails,
   botanical gardens, and museums, and go right at the 9am opening — it's closed
-  Tuesdays and Wednesdays, and the trails and exhibits stay busy throughout
-  the day on weekends. It's genuinely well-loved and well-visited, so this is
-  less an undiscovered spot and more a well-run one worth timing carefully.
+  Tuesdays and Wednesdays, and the trails and exhibits stay busy throughout the
+  day on weekends. It's genuinely well-loved and well-visited, so this is less
+  an undiscovered spot and more a well-run one worth timing carefully.
 faq:
   - q: How do I get to Springs Preserve from the Strip?
     a: >-
@@ -88,16 +88,17 @@ faq:
       wetlands trail and gardens alone.
   - q: When is the best time to go to avoid crowds?
     a: >-
-      Go right at 9am opening, particularly on Mondays, Thursdays, and Fridays (it's closed Tuesdays and Wednesdays) — foot traffic peaks
-      from 10am to 2pm, so the first hour beats the rush. On weekends the forecast flags no quiet hour, and
-      the whole 9am–4pm window stays busy.
+      Go right at 9am opening, particularly on Mondays, Thursdays, and Fridays
+      (it's closed Tuesdays and Wednesdays) — foot traffic peaks from 10am to
+      2pm, so the first hour beats the rush. On weekends the forecast flags no
+      quiet hour, and the whole 9am–4pm window stays busy.
   - q: Is Springs Preserve good to visit in summer?
     a: >-
       The trails are mostly unshaded, so summer afternoons (often over 100°F)
       can be tough going. Spring and fall, or an early-morning summer visit
       right at opening, make for a far more comfortable walk.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 ## Why go
 

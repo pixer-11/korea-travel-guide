@@ -31,7 +31,7 @@ place:
   name: Dataran Lang
   address: 'Persiaran Putera, Kuah, 07000 Langkawi, Kedah, Malaysia'
   rating: 4.4
-  userRatingsTotal: 18244
+  userRatingsTotal: 18412
   googleMapsUrl: >-
     https://maps.google.com/?cid=15496107226854677641&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       jetty with its waterfront cafes is a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-13'
 ---
 
 The eagle sees you before you see it. Coming along Persiaran Putera in Kuah, the road curves past shopfronts and duty-free warehouses, and then the plaza opens up and there it is: a concrete-and-fibreglass eagle with a 12-metre wingspan, wings thrown back, talons gripping a giant sculpted rock, looking out over the strait toward Thailand. It's the reason Langkawi ("island of the reddish-brown eagle" in old Malay, some say) uses the bird as its emblem, and it's been the island's unofficial welcome sign since the square was built in the 1990s.
