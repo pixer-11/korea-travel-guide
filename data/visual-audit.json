@@ -10807,6 +10807,12 @@
   "reason": "publish gate: Downtown Dubai skyline, water, and bridge match Burj Park area",
   "at": "2026-09-15T08:14:26.075Z"
  },
+ "downtown-dubai-sky-views-observatory\u0001https://fastly.4sqi.net/img/general/original/432944751_ZRfPxIVstlWkqco2aV6qHZWHnIZiAZ0Ni4U8BimBGwE.jpg": {
+  "slug": "downtown-dubai-sky-views-observatory",
+  "verdict": "MATCH",
+  "reason": "publish gate: Observatory view showing Burj Khalifa and Dubai skyline",
+  "at": "2026-12-13T07:40:36.133Z"
+ },
  "downtown-dubai-the-dubai-fountain\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Dubai_Fountain.jpg/1920px-Dubai_Fountain.jpg": {
   "slug": "downtown-dubai-the-dubai-fountain",
   "verdict": "MATCH",
@@ -19871,6 +19877,12 @@
   "reason": "publish gate: Full temple facade shown, representative hero shot",
   "at": "2026-09-20T07:40:41.248Z"
  },
+ "kennedy-town-new-praya-kennedy-town\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/New_Praya%2C_Kennedy_Town_22-09-2021.jpg/1920px-New_Praya%2C_Kennedy_Town_22-09-2021.jpg": {
+  "slug": "kennedy-town-new-praya-kennedy-town",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows New Praya promenade, traffic, skyline, representative evening scene",
+  "at": "2026-12-13T07:40:36.167Z"
+ },
  "kennedy-town-old-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Streets_of_Old_Hong_Kong%2C_Ocean_Park_%28Hong_Kong%29.jpg/3840px-Streets_of_Old_Hong_Kong%2C_Ocean_Park_%28Hong_Kong%29.jpg": {
   "slug": "kennedy-town-old-hong-kong",
   "verdict": "MATCH",
@@ -22908,6 +22920,12 @@
   "reason": "Generic beach sunset, not restaurant interior/exterior",
   "at": "2026-07-25T02:46:03.047Z"
  },
+ "lombok-malimbu-hill\u0001https://fastly.4sqi.net/img/general/original/11565646_glBsmuDwaurDlsr7q2wZYCa9x8C08mLlN8dARYx9cnI.jpg": {
+  "slug": "lombok-malimbu-hill",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic sunset ocean view, plausible Malimbu Hill viewpoint photo",
+  "at": "2026-12-13T07:40:36.077Z"
+ },
  "lombok-motogp-indonesia-pertamina-grand-prix-of-indonesia\u0001https://upload.wikimedia.org/wikipedia/commons/7/78/2021_Suzuki_Gixxer_SF_250_100th_Anniversary_MotoGP_Edition_02.jpg": {
   "slug": "lombok-motogp-indonesia-pertamina-grand-prix-of-indonesia",
   "verdict": "MISMATCH",
@@ -25817,6 +25835,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Hobbiton hillside with hobbit holes and gardens",
   "at": "2026-10-20T14:47:21.915Z"
+ },
+ "matamata-kaimai-mamaku-lookout\u0001https://fastly.4sqi.net/img/general/original/1381049123_h1dqXIyD_40JHshBnHHJhZWVxjHFza63Wv2L2mZ07QI.jpg": {
+  "slug": "matamata-kaimai-mamaku-lookout",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic overlook view with distant mountain, matches lookout subject",
+  "at": "2026-12-13T07:40:36.200Z"
  },
  "matamata-the-green-dragon-inn\u0001https://upload.wikimedia.org/wikipedia/commons/0/03/Leaving_the_Green_Dragon_Inn%2C_Hobbiton_Movie_Set%2C_Matamata%2C_New_Zealand_2016_%2850796601183%29.jpg": {
   "slug": "matamata-the-green-dragon-inn",
@@ -34985,6 +35009,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Nature reserve landscape with rainbow, plausible for Charco del Ingenio",
   "at": "2026-10-04T13:26:52.029Z"
+ },
+ "san-miguel-de-allende-el-mirador\u0001https://fastly.4sqi.net/img/general/original/52070315_rG2D_pH4gOx1TKuQxvdKdjawXXFoj6Zl10DCMAmzrUs.jpg": {
+  "slug": "san-miguel-de-allende-el-mirador",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic overlook showing view from El Mirador in San Miguel",
+  "at": "2026-12-13T07:40:36.231Z"
  },
  "san-miguel-de-allende-museo-historico-casa-de-allende\u0001https://upload.wikimedia.org/wikipedia/commons/8/8c/Museo_Casa_d_Allende_%282%29.JPG": {
   "slug": "san-miguel-de-allende-museo-historico-casa-de-allende",

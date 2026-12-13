@@ -30673,20 +30673,6 @@
   "worst": "周末**上午11点至晚上11点**就别打算来悠闲地坐坐了。",
   "at": "2026-10-05T07:59:44.271Z"
  },
- "ko/adana-world-rak-festival": {
-  "hash": "827cd8723aad",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "비행기는 이제 추쿠로바 국제공항(Çukurova International Airport)에 내립니다.",
-  "at": "2026-10-26T08:17:06.526Z"
- },
- "ko/antalya-international-antalya-piano-festival": {
-  "hash": "a7f67490fc2a",
-  "score": 0,
-  "registerBreak": false,
-  "worst": "",
-  "at": "2026-10-05T07:59:52.232Z"
- },
  "ko/barcelona-chambacu": {
   "hash": "8088819589cb",
   "score": 1,
@@ -31814,26 +31800,12 @@
   "worst": "abre de 7:00 AM a 6:00 PM los lunes, martes, miércoles, jueves, sábados y domingos",
   "at": "2026-11-08T07:53:30.403Z"
  },
- "ja/adana-world-rak-festival": {
-  "hash": "4e6cc47af32b",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "自分のグラスの底を相手よりも少し低い位置で当てましょう。さりげなく敬意を示すしぐさです。",
-  "at": "2026-10-11T00:24:00.931Z"
- },
  "ja/agra-jahangir-palace": {
   "hash": "56716c6750d2",
   "score": 1,
   "registerBreak": false,
   "worst": "開館時間は月・火・水・木・土・日曜日の午前7時〜午後6時で、金曜日は休館と案内されています。",
   "at": "2026-11-08T07:53:39.151Z"
- },
- "zh/adana-world-rak-festival": {
-  "hash": "77d818338609",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "阿达纳本是一座以烤肉闻名的城市，每年却有一个晚上会变成拉克酒之城。",
-  "at": "2026-10-11T00:24:25.759Z"
  },
  "es/jakarta-avenged-sevenfold-jakarta-2026": {
   "hash": "4d7478dbaf64",
@@ -33668,13 +33640,6 @@
   "registerBreak": false,
   "worst": "이 정보들은 여기에 확정된 사실로 적을 수 없고, 새로 연 레스토랑인 만큼 세부 사항이 아직 바뀔 수도",
   "at": "2026-10-12T08:07:30.465Z"
- },
- "ko/ho-chi-minh-city-2026-vietnam-national-games": {
-  "hash": "343b44fe6e4b",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "경기는 호치민시에 이미 갖춰진 스포츠 인프라, 즉 시내와 외곽 여러 구에 흩어진 경기장...에 나뉘어 배치되며",
-  "at": "2026-10-12T08:07:31.973Z"
  },
  "ko/ho-chi-minh-city-independence-palace": {
   "hash": "507c68eee381",
@@ -35699,13 +35664,6 @@
   "worst": "타메르 호스니와 타메르 아슈르의 합동 무대는 첫 소절이 나오기도 전에 가사를 전부 외우고 있는 관객들이 모여드는 조합입니다.",
   "at": "2026-11-23T07:44:00.894Z"
  },
- "ko/abu-dhabi-mariah-carey-s-christmastime": {
-  "hash": "bec9397576cd",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "매진된 아레나 공연이 끝나면 길가에서 차나 택시를 기다리는 시간이 그날 밤 가장 더디게 흘러갑니다.",
-  "at": "2026-11-02T08:10:58.963Z"
- },
  "ko/alicante-atp-challenger-alicante": {
   "hash": "3bdb3f8ce7f7",
   "score": 1,
@@ -37022,13 +36980,6 @@
   "worst": "노스쇼어에서 시내까지 이 다리를 달려서 건너 보고 싶어 참가 신청을 하는 사람이 많은 것도 그래서입니다.",
   "at": "2026-11-02T17:39:59.826Z"
  },
- "ko/auckland-a-ap-rocky-don-t-be-dumb-world-tour": {
-  "hash": "7aeac59063be",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "이곳에서 공연 날 저녁은 보통 브리토마트 지구나 바이어덕트 하버(Viaduct Harbour)에서 시작합니다.",
-  "at": "2026-10-26T08:17:18.970Z"
- },
  "ko/auckland-asb-classic-auckland-tennis-open": {
   "hash": "fe0147540142",
   "score": 1,
@@ -37042,13 +36993,6 @@
   "registerBreak": false,
   "worst": "보컬만큼이나 금관과 기타 연주자가 중요한 공연에서는 이 점이 쓸모 있습니다.",
   "at": "2026-11-02T08:11:03.140Z"
- },
- "ko/auckland-christmas-in-the-park-auckland": {
-  "hash": "ae5d3fc00da7",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "25만 명이 내던 소리가 등 뒤에서 서서히 잦아드는 것을 느끼게 됩니다.",
-  "at": "2026-11-23T07:44:06.029Z"
  },
  "ko/banff-bow-falls": {
   "hash": "77b3c9e2fed1",
@@ -43797,5 +43741,89 @@
   "registerBreak": false,
   "worst": "赛事历史上曾更换过场地类型，恰好适合如今担纲主角的那批重炮发球手。",
   "at": "2026-12-12T23:21:29.821Z"
+ },
+ "es/downtown-dubai-sky-views-observatory": {
+  "hash": "7c129317d985",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Aunque se encuentra a menos altura que en At the Top, la torre aparece en sus fotos.",
+  "at": "2026-12-13T07:43:13.461Z"
+ },
+ "es/kennedy-town-new-praya-kennedy-town": {
+  "hash": "7731e1d0a96d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "así de lleno... Pise con cuidado sobre los tablones.",
+  "at": "2026-12-13T07:43:14.498Z"
+ },
+ "es/lombok-malimbu-hill": {
+  "hash": "b0a424d470e2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Google indica actualmente que el mirador abre las 24 horas, algo lógico en un apartadero",
+  "at": "2026-12-13T07:43:18.071Z"
+ },
+ "ja/downtown-dubai-sky-views-observatory": {
+  "hash": "a7503c32804a",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-13T07:43:18.565Z"
+ },
+ "ja/kennedy-town-new-praya-kennedy-town": {
+  "hash": "0ba44a4ab51f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "摩天楼が見えないことこそが、この場所の魅力です。",
+  "at": "2026-12-13T07:43:19.217Z"
+ },
+ "ja/lombok-malimbu-hill": {
+  "hash": "27a9963d0214",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "後者の時間帯はゴールデンアワーから日没までがすっぽり含まれるため、石垣沿いでゆったり過ご...",
+  "at": "2026-12-13T07:43:20.205Z"
+ },
+ "ko/downtown-dubai-sky-views-observatory": {
+  "hash": "056d04f13d07",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "얻는 것과 잃는 것이 분명하며, 바로 그 점이 이곳의 매력입니다.",
+  "at": "2026-12-13T07:43:26.992Z"
+ },
+ "ko/kennedy-town-new-praya-kennedy-town": {
+  "hash": "af4cccfeb9c1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "판자 위에서는 발밑을 조심하세요.",
+  "at": "2026-12-13T07:43:27.771Z"
+ },
+ "ko/lombok-malimbu-hill": {
+  "hash": "cd047ae35a69",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-13T07:43:28.279Z"
+ },
+ "zh/downtown-dubai-sky-views-observatory": {
+  "hash": "9e2bba085c53",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这里的取舍和卖点都在于此：论高度，它比不上登峰观景台（At the Top），但哈利法塔本身能完整入镜。",
+  "at": "2026-12-13T07:43:29.057Z"
+ },
+ "zh/kennedy-town-new-praya-kennedy-town": {
+  "hash": "30f7e6b0d19b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "香港大多数海港景观都是隔海遥望九龙，而在这里，你面朝西方，望向青洲和往来船只的航道",
+  "at": "2026-12-13T07:43:30.036Z"
+ },
+ "zh/lombok-malimbu-hill": {
+  "hash": "ee8200788c6f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "马林布山其实是圣吉吉以北沿海公路靠悬崖一侧的一块停车空地。",
+  "at": "2026-12-13T07:43:30.967Z"
  }
 }
