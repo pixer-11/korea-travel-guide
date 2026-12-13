@@ -3635,5 +3635,200 @@
         "delta": -31
       }
     ]
+  },
+  {
+    "week": "2026-12-13",
+    "pageviews": 5703,
+    "visits": 5470,
+    "top": [
+      {
+        "path": "/",
+        "views": 97
+      },
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 57
+      },
+      {
+        "path": "/zh/posts/ningbo-jackson-wang-live-ningbo/",
+        "views": 26
+      },
+      {
+        "path": "/zh/regions/austin/",
+        "views": 23
+      },
+      {
+        "path": "/zh/tools/when-to-go/australia/january/",
+        "views": 21
+      },
+      {
+        "path": "/zh/posts/singapore-pgl-major-singapore-2026-playoffs-counter-strike-2/",
+        "views": 21
+      },
+      {
+        "path": "/ko/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 19
+      },
+      {
+        "path": "/ko/",
+        "views": 18
+      },
+      {
+        "path": "/zh/tools/when-to-go/australia/february/",
+        "views": 18
+      },
+      {
+        "path": "/zh/posts/chinatown-chinatown-complex/",
+        "views": 16
+      },
+      {
+        "path": "/zh/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/beijing-world-aquatics-swimming-championships-25m-beijing/",
+        "views": 15
+      },
+      {
+        "path": "/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 15
+      },
+      {
+        "path": "/zh/essentials/united-states/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/kuala-lumpur-bts-world-tour-arirang/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/beijing-dan-chyi-2026-concert-beijing/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/shanghai-ignis-table/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/pattaya-ittf-world-para-table-tennis-championships/",
+        "views": 14
+      },
+      {
+        "path": "/zh/posts/xi-an-2026-xi-an-grand-prix-snooker/",
+        "views": 14
+      },
+      {
+        "path": "/zh/posts/fuzhou-china-national-table-tennis-championships-singles-team-finals/",
+        "views": 14
+      },
+      {
+        "path": "/zh/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "views": 13
+      },
+      {
+        "path": "/zh/essentials/georgia/",
+        "views": 13
+      },
+      {
+        "path": "/zh/posts/macau-macao-international-marathon/",
+        "views": 12
+      },
+      {
+        "path": "/zh/essentials/cambodia/",
+        "views": 12
+      },
+      {
+        "path": "/zh/posts/hangzhou-vct-china-kickoff-valorant/",
+        "views": 12
+      },
+      {
+        "path": "/zh/posts/hanoi-golden-disc-awards-gda/",
+        "views": 12
+      },
+      {
+        "path": "/zh/posts/bangkok-bts-world-tour-arirang-in-bangkok/",
+        "views": 11
+      },
+      {
+        "path": "/zh/essentials/south-korea/",
+        "views": 11
+      },
+      {
+        "path": "/zh/posts/toulouse-basilique-saint-sernin-de-toulouse/",
+        "views": 11
+      },
+      {
+        "path": "/ja/posts/stepantsminda-gigantic-sculptures-by-merab-phiranishvili/",
+        "views": 11
+      }
+    ],
+    "risers": [
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": 29
+      },
+      {
+        "path": "/",
+        "delta": 23
+      },
+      {
+        "path": "/zh/regions/austin/",
+        "delta": 23
+      },
+      {
+        "path": "/zh/tools/when-to-go/australia/january/",
+        "delta": 21
+      },
+      {
+        "path": "/ko/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": 19
+      },
+      {
+        "path": "/ko/",
+        "delta": 18
+      },
+      {
+        "path": "/zh/tools/when-to-go/australia/february/",
+        "delta": 18
+      },
+      {
+        "path": "/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": 15
+      }
+    ],
+    "fallers": [
+      {
+        "path": "/ja/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "delta": -33
+      },
+      {
+        "path": "/zh/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "delta": -28
+      },
+      {
+        "path": "/zh/posts/hong-kong-jason-zhang-future-live-since-1982-concert-tour-in-hong-kong/",
+        "delta": -28
+      },
+      {
+        "path": "/zh/",
+        "delta": -17
+      },
+      {
+        "path": "/zh/essentials/luggage-storage/",
+        "delta": -15
+      },
+      {
+        "path": "/zh/posts/jasper-jasper-national-park/",
+        "delta": -14
+      },
+      {
+        "path": "/zh/posts/paris-prix-de-l-arc-de-triomphe/",
+        "delta": -13
+      },
+      {
+        "path": "/regions/",
+        "delta": -13
+      }
+    ]
   }
 ]
