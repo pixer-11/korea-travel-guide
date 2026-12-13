@@ -22937,9 +22937,9 @@
  },
  "lima-lali-miranda-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/2/2a/Lali_2020.jpg": {
   "slug": "lima-lali-miranda-in-lima",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer portrait, likely promotional photo for the event",
-  "at": "2026-12-13T21:03:21.910Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"lali\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-13T23:09:59.468Z"
  },
  "lima-larco-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Lima_museo_larco.jpg/1920px-Lima_museo_larco.jpg": {
   "slug": "lima-larco-museum",
@@ -42644,9 +42644,9 @@
  },
  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/WKF-Karate-World-Championships_2012_Paris_263.JPG/3840px-WKF-Karate-World-Championships_2012_Paris_263.JPG": {
   "slug": "tbilisi-karate-1-series-a-tbilisi",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Karate competition match, appropriate sport and venue",
-  "at": "2026-12-13T21:31:10.246Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"karate\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-13T23:09:59.636Z"
  },
  "tbilisi-kasta-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/Ew-elektrowerk.jpg": {
   "slug": "tbilisi-kasta-tbilisi-concert",

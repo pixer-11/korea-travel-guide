@@ -16,16 +16,6 @@ eventPerformer:
   name: Lali Espósito and Miranda!
   kind: group
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Lali_2020.jpg
-  credit: 'Photo: Fernando Radl / Wikimedia Commons (CC BY 3.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Lali_2020.jpg
-  focus:
-    x: 54
-    'y': 26
-    top: 20
-    bottom: 32
 gallery: []
 tags:
   - lima
