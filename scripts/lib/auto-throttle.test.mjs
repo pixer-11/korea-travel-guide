@@ -16,9 +16,9 @@ test('well over budget: events are cut too, never below 2', () => {
   assert.equal(decide({ postsPerRun: 3, eventsPerCountry: 2 }, { cost30: 900, visibility: 0 }).eventsPerCountry, 2);
 });
 
-test('new posts mostly unseen by Google: shrink daily posts toward the floor of 3', () => {
+test('new posts mostly unseen by Google: shrink daily posts toward the floor of 2', () => {
   assert.equal(decide(cur, { cost30: 300, visibility: 0.015 }).postsPerRun, 4);
-  assert.equal(decide({ postsPerRun: 3, eventsPerCountry: 4 }, { cost30: 300, visibility: 0 }).postsPerRun, 3);
+  assert.equal(decide({ postsPerRun: 2, eventsPerCountry: 4 }, { cost30: 300, visibility: 0 }).postsPerRun, 2);
 });
 
 test('seen and cheap: grow by one, capped at 10', () => {

@@ -16,7 +16,8 @@
 // only move the site a little before the next one corrects it. Pure: no I/O.
 
 export const BOUNDS = Object.freeze({
-  postsPerRun: { min: 3, max: 10 },
+  // Floor 2: owner decision 2026-12-13 ("하루 2개로"), was 3.
+  postsPerRun: { min: 2, max: 10 },
   eventsPerCountry: { min: 2, max: 4 },
 });
 
