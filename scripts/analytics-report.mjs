@@ -6,6 +6,7 @@
 import { exitIfSlotServed } from './lib/slot-served.mjs';
 import { headlineLines } from './lib/report-headline.mjs';
 import { sendTelegram } from './lib/telegram.mjs';
+import { breakdownLines, isBreakdownDay } from './lib/affiliate-breakdown.mjs';
 
 // The report went out twice on 2026-08-29 (watchdog rescue 12:22, GitHub's
 // 6.8h-late original 15:57) — a late-delivered cron must not re-send it.
@@ -32,7 +33,7 @@ const deslug = (s) => s.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase
 // site's own place table (src/i18n/places.json) for country/city names, and the
 // Korean post translations for article titles, so the report never shows a raw
 // English slug like "South Korea (국가)" or "Hanoi Hanoi Old Quarter".
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { splitFrontmatter } from './lib/frontmatter-edit.mjs';
 import { fileURLToPath } from 'node:url';
@@ -106,6 +107,9 @@ function pageLabel(path) {
 }
 
 async function report(text) {
+  // DRY_RUN=1 (workflow_dispatch input `dry`): print only — for checking a
+  // change to the report without a second message in the owner's Telegram.
+  if (process.env.DRY_RUN === '1') { console.log('DRY_RUN — Telegram not sent.'); return; }
   if (await sendTelegram(text, { disable_web_page_preview: true })) console.log('Telegram sent.');
   else console.log('Telegram secrets missing — skipping send.');
 }
@@ -217,6 +221,18 @@ async function plaPublic(body) {
   return j.results ?? [];
 }
 
+// Slugs of event posts, so the breakdown can tell event pages from places.
+function eventSlugSet() {
+  const dir = new URL('../src/content/posts/', import.meta.url);
+  const set = new Set();
+  for (const f of readdirSync(dir)) {
+    if (!f.endsWith('.md')) continue;
+    const head = readFileSync(new URL(f, dir), 'utf8').slice(0, 1500);
+    if (/^category:\s*["']?event["']?\s*$/m.test(head)) set.add(f.slice(0, -3));
+  }
+  return set;
+}
+
 async function plausibleViaPublicDashboard() {
   // Automated traffic that runs JavaScript lands in Plausible too: on 10-30, 367
   // of the 466 "real visitors" were one combination (CN · Chrome 151 · Windows ·
@@ -258,12 +274,24 @@ async function plausibleViaPublicDashboard() {
     });
     google = { day: gd?.metrics?.[0] ?? 0, d28: g28?.metrics?.[0] ?? 0 };
   } catch (e) { console.log('google-source metric skipped:', e.message); }
+  // Monday: the week's affiliate clicks by placement, partner and page kind
+  // (lib/affiliate-breakdown.mjs). A failed query costs only these lines.
+  let affLines = null;
+  if (isBreakdownDay(new Date(), process.env.AFF_BREAKDOWN === '1')) {
+    try {
+      const week = [`${isoDay(-7).slice(0, 10)}T00:00:00+00:00`, `${dayLabel}T23:59:59+00:00`];
+      const goal = [['is', 'event:goal', ['Affiliate click']]];
+      const dim = (d) => pq({ metrics: ['events'], filters: goal, dimensions: [d], date_range: week, pagination: { limit: 50 } });
+      const [placement, partner, page] = await Promise.all(['placement', 'partner', 'page'].map((k) => dim(`event:props:${k}`)));
+      affLines = breakdownLines({ placement, partner, page }, { eventSlugs: eventSlugSet() });
+    } catch (e) { console.log('affiliate breakdown skipped:', e.message); }
+  }
   const [visitors = 0, pageviews = 0, bounce = 0, dur = 0] = agg?.metrics ?? [];
   // How many the exclusion actually took off the headline — before minus after,
   // not the clusters' own counts summed (one person can span combinations).
   const botRemoved = botClusters.length && typeof rawVisitors === 'number' ? Math.max(0, rawVisitors - visitors) : 0;
   return {
-    visitors, pageviews, bounce, dur: Math.round(dur), clicks, countries, google, botClusters, botRemoved,
+    visitors, pageviews, bounce, dur: Math.round(dur), clicks, affLines, countries, google, botClusters, botRemoved,
     topSrc: sources.map((x) => `${koSource(x.dimensions[0])} ${x.metrics[0]}`).join(' · ') || '—',
     topPages: pages.map((p) => `  • ${pageLabel(p.dimensions[0])} — ${p.metrics[0]}`).join('\n') || '  —',
   };
@@ -388,6 +416,7 @@ async function main() {
   if (plOk) {
     L.push(`⏱️ 평균 체류 ${koDuration(pl.dur)} · ↩️ 이탈률 ${pl.bounce}%`);
     L.push(`🖱️ 제휴 링크 클릭 ${pl.clicks}회`);
+    if (pl.affLines?.length) L.push(...pl.affLines);
   }
 
   // Readers' countries and pages (Plausible); Cloudflare's lists only on a surge

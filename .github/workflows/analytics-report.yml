@@ -10,6 +10,11 @@ on:
                         # scripts/lib/cron-manifest.mjs) and the late original stands down
                         # on the slot guard. Those 30 minutes let yesterday's UTC data settle.
   workflow_dispatch:
+    inputs:
+      dry:
+        description: 'Print the report only (no Telegram) and include the weekly affiliate-click breakdown'
+        type: boolean
+        default: false
 
 # actions:read lets the slot guard (lib/slot-served.mjs) list this workflow's
 # own runs — the report went out twice on 2026-08-29 when a watchdog rescue
@@ -47,4 +52,6 @@ jobs:
           BING_API_KEY: ${{ secrets.BING_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DRY_RUN: ${{ inputs.dry && '1' || '' }}
+          AFF_BREAKDOWN: ${{ inputs.dry && '1' || '' }}
         run: node scripts/analytics-report.mjs
