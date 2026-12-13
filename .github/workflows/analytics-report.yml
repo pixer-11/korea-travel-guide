@@ -37,21 +37,7 @@ jobs:
       # on 10-06 with ERR_MODULE_NOT_FOUND. scripts/workflow-deps.test.mjs now
       # fails CI when an install-free job reaches a package.
       - run: npm ci
-      - name: Send analytics report to Telegram
+      - name: TEMP bing dump (branch only)
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          # Plausible (cookieless) — detailed report incl. affiliate-click events.
-          # PLAUSIBLE_SITE_ID = the domain you added in Plausible (e.g. wanderatlasguides.com).
-          PLAUSIBLE_API_KEY: ${{ secrets.PLAUSIBLE_API_KEY }}
-          PLAUSIBLE_SITE_ID: ${{ secrets.PLAUSIBLE_SITE_ID }}
-          # Bing Webmaster API key (Settings > API access, generated 2026-09-09).
-          # Bing sends this site more search clicks than Google does and none of
-          # it was in any report until now.
           BING_API_KEY: ${{ secrets.BING_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          DRY_RUN: ${{ inputs.dry && '1' || '' }}
-          AFF_BREAKDOWN: ${{ inputs.dry && '1' || '' }}
-        run: node scripts/analytics-report.mjs
+        run: node scripts/tmp-bing-dump.mjs
