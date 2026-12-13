@@ -144,28 +144,31 @@
     "ninh-binh-cuc-phuong-jungle-paths-marathon",
     "bangkok-jason-mraz-bangkok-2026",
     "yas-island-emirates-heritage-village",
-    "singapore-chinese-new-year-river-hongbao-festival-singapore"
+    "singapore-chinese-new-year-river-hongbao-festival-singapore",
+    "hong-kong-standard-chartered-hong-kong-marathon"
   ],
-  "lastSentDay": "2026-12-13",
+  "lastSentDay": "2026-12-14",
   "material": {
-    "day": "2026-12-13",
-    "slug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
-    "title": "Chinese New Year / River Hongbao Festival Singapore: Dates, Tickets & Venue (Singapore)",
+    "day": "2026-12-14",
+    "slug": "hong-kong-standard-chartered-hong-kong-marathon",
+    "title": "Standard Chartered Hong Kong Marathon: Dates, Tickets & Venue (Hong Kong)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-13-singapore-chinese-new-year-river-hongbao-festival-singapore-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-13-singapore-chinese-new-year-river-hongbao-festival-singapore-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-4.jpg"
     ],
-    "igCaption": "Giant lanterns glow over Marina Bay, fireworks light up the countdown, and food stalls line the waterfront for free — Singapore's biggest Chinese New Year party has run since 1987. The 2027 edition welcomes the Year of the Goat around 6–7 February.\n\n#Singapore #events #RiverHongbao #MarinaBaySingapore #ChineseNewYearSG\n📷 Photo: Zarate123 / Wikimedia Commons (CC BY-SA 4.0) (edited)",
-    "thOption": "Countdown night packs the waterfront before fireworks, then empties out fast after the last burst. Would you brave the crowds for the countdown, or sneak in on a quieter weeknight for lantern photos?",
-    "link": "https://wanderatlasguides.com/posts/singapore-chinese-new-year-river-hongbao-festival-singapore/"
+    "igCaption": "Once a year, Nathan Road's neon-lit chaos goes quiet for runners crossing Hong Kong's biggest bridges and diving under the harbour to Victoria Park. 78,000 places, one unforgettable course through a city that never stops moving.\n\n#HongKong #events #HongKongMarathon #TsimShaTsui #VictoriaPark\n📷 Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Geiyuemtamie / Wikimedia Commons (CC BY-SA 3.0) (edited)\n📷 Photo: Drew / Wikimedia Commons (CC BY 2.0) (edited)",
+    "thOption": "Would you brave a marathon that crosses three major suspension bridges exposed to wind, then dips through a tunnel with long climbs at both ends? That's the Hong Kong Marathon's full course.",
+    "link": "https://wanderatlasguides.com/posts/hong-kong-standard-chartered-hong-kong-marathon/"
   },
   "social": {
-    "thDay": "2026-12-13",
-    "thId": "18137059090757441",
-    "igDay": "2026-12-11",
-    "igId": "18138919489764998",
-    "thSlug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
-    "igSlug": "bangkok-jason-mraz-bangkok-2026",
+    "thDay": "2026-12-14",
+    "thId": "18376349656211188",
+    "igDay": "2026-12-14",
+    "igId": "17922222867544831",
+    "thSlug": "hong-kong-standard-chartered-hong-kong-marathon",
+    "igSlug": "hong-kong-standard-chartered-hong-kong-marathon",
     "history": [
       {
         "day": "2026-10-10",
@@ -1257,7 +1260,25 @@
         "day": "2026-12-07",
         "slug": "chiayi-2026-chiayi-city-international-band-festival",
         "thId": "17952056316367690",
-        "igId": "18074493029628576"
+        "igId": "18074493029628576",
+        "insights": {
+          "at": "2026-12-14",
+          "th": {
+            "views": 55,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-08",
@@ -1290,6 +1311,12 @@
         "day": "2026-12-13",
         "slug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
         "thId": "18137059090757441"
+      },
+      {
+        "day": "2026-12-14",
+        "slug": "hong-kong-standard-chartered-hong-kong-marathon",
+        "thId": "18376349656211188",
+        "igId": "17922222867544831"
       }
     ]
   }
