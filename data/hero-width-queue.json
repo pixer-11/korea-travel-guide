@@ -4232,7 +4232,12 @@
   "akhaltsikhe-old-rabati\u0001https://fastly.4sqi.net/img/general/original/40162725_aA_sC8aQpSsTMZPLrW1TS4gyM1nrwY4A_-vxqHgFg3g.jpg": 1920,
   "guanajuato-mirador-de-rayas\u0001https://fastly.4sqi.net/img/general/original/1180883_YiBC7RFafNkqit6Txdh4mFw18Q_P0JhyiRQaTIHM1-0.jpg": 1920,
   "kutaisi-white-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/c/ce/White_bridge._2017.jpg": 3384,
-  "waitomo-ruakuri-bushwalk\u0001https://fastly.4sqi.net/img/general/original/20247720_DKpw5ruk0d6wB4n4t2YLZhGQH3c3tmxZJqa0meC1Htk.jpg": 1920
+  "waitomo-ruakuri-bushwalk\u0001https://fastly.4sqi.net/img/general/original/20247720_DKpw5ruk0d6wB4n4t2YLZhGQH3c3tmxZJqa0meC1Htk.jpg": 1920,
+  "downtown-dubai-sky-views-observatory\u0001https://fastly.4sqi.net/img/general/original/432944751_ZRfPxIVstlWkqco2aV6qHZWHnIZiAZ0Ni4U8BimBGwE.jpg": 1440,
+  "kennedy-town-new-praya-kennedy-town\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/New_Praya%2C_Kennedy_Town_22-09-2021.jpg/1920px-New_Praya%2C_Kennedy_Town_22-09-2021.jpg": 1920,
+  "lombok-malimbu-hill\u0001https://fastly.4sqi.net/img/general/original/11565646_glBsmuDwaurDlsr7q2wZYCa9x8C08mLlN8dARYx9cnI.jpg": 960,
+  "matamata-kaimai-mamaku-lookout\u0001https://fastly.4sqi.net/img/general/original/1381049123_h1dqXIyD_40JHshBnHHJhZWVxjHFza63Wv2L2mZ07QI.jpg": 1920,
+  "san-miguel-de-allende-el-mirador\u0001https://fastly.4sqi.net/img/general/original/52070315_rG2D_pH4gOx1TKuQxvdKdjawXXFoj6Zl10DCMAmzrUs.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4784,7 +4789,13 @@
    "attempts": 0,
    "nextTry": "2026-12-08",
    "flaggedAt": "2026-12-08"
+  },
+  "lombok-malimbu-hill": {
+   "width": 960,
+   "attempts": 0,
+   "nextTry": "2026-12-13",
+   "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-12T23:24:38.760Z"
+ "updated": "2026-12-13T07:52:31.623Z"
 }
