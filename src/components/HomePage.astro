@@ -27,6 +27,8 @@ import countriesData from '../../data/countries.json';
 import countryFacts from '../../data/country-facts.json';
 import refreshCursor from '../../data/refresh-cursor.json';
 import { heroIsWideEnough } from '../lib/ogPhoto.mjs';
+import { orderMonthlyPool, demandBySlug } from '../lib/monthly-picks-order.mjs';
+import performanceLog from '../../data/performance-log.json';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -247,6 +249,7 @@ const holRange = (b: any) => `${holFmt.format(new Date(`${b.start}T12:00:00Z`))}
 // topping /ko/ as the wrong recommendation.
 const monthKeyOf = (d: Date) => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`;
 const PICKS = 3;
+const monthlyDemand = demandBySlug(performanceLog as any, lang, 4);
 function picksFor(anchor: Date, n = PICKS * 2) {
   const pool = posts.filter((p) => {
     if (p.data.category !== 'event' || !p.data.eventStartDate) return false;
@@ -259,9 +262,9 @@ function picksFor(anchor: Date, n = PICKS * 2) {
     return sameMonth || s <= anchor; // starts this month, or already running
   });
   const byRegion = new Map<string, any>();
-  for (const p of [...pool].sort(
-    (a, b) => new Date(a.data.eventStartDate as any).getTime() - new Date(b.data.eventStartDate as any).getTime(),
-  )) {
+  // Dated events before season-long runs, then what this language's readers
+  // opened most, then nearest start (lib/monthly-picks-order.mjs, 2026-12-13).
+  for (const p of orderMonthlyPool(pool, { anchorMs: anchor.getTime(), demand: monthlyDemand })) {
     if (!byRegion.has(p.data.region)) byRegion.set(p.data.region, p);
     if (byRegion.size >= n) break;
   }

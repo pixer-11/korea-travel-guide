@@ -276,7 +276,14 @@ const shownAddress = p ? stripPlusCode(p.address) : '';
 // of a seven-line accordion (competitor audit 2026-08-23: Hyeopjae "24h" vs
 // the official 10:00–19:00).
 const hoursAllDay = Array.isArray(p?.openingHours) && p.openingHours.length === 7 && p.openingHours.every((l: string) => /open 24 hours/i.test(l));
-const mapsSearchUrl =`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([p?.name, (d.tags && d.tags[1]) || d.category, d.region, country].filter(Boolean).join(' '))}`;
+// An event with no Places entry searched Maps for the literal word "event"
+// ("event Hangzhou China", "event Madrid Spain"): a reader planning the trip
+// got a city-wide list of anything called an event. The venue the event is
+// held at is what they want to find; without one, the city alone (2026-12-13).
+const mapsQueryParts = d.category === 'event' && !p?.name
+  ? [d.eventVenue, d.region, country]
+  : [p?.name, (d.tags && d.tags[1]) || d.category, d.region, country];
+const mapsSearchUrl =`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([...new Set(mapsQueryParts.filter(Boolean))].join(' '))}`;
 
 // Strip non-Latin scripts from the Google Places name (e.g. Arabic
 // "مطعم الركن اليمني Yemeni Corner" → "Yemeni Corner"), same rule as titles, so
