@@ -14,6 +14,11 @@ eventOrganizer:
   name: ATP Challenger Tour
   url: https://www.atptour.com/en/atp-challenger-tour
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/San_Diego_Reflecting_Pond.jpg/3840px-San_Diego_Reflecting_Pond.jpg'
+  credit: 'Photo: Rufustelestrat / Wikimedia Commons (CC BY 2.5)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:San_Diego_Reflecting_Pond.jpg'
 gallery: []
 tags:
   - san diego

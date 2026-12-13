@@ -869,6 +869,12 @@
   "reason": "publish gate: Shows Machu Picchu stonework consistent with Temple of the Sun",
   "at": "2026-10-26T15:35:04.981Z"
  },
+ "ahmedabad-arijit-singh-india-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/b/b8/Arijit_Singh_performing_live_at_Miranda_House%27s_Tempest%2714_hosted_by_Bharat_Jain.JPG": {
+  "slug": "ahmedabad-arijit-singh-india-tour-2027",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Live music performance, plausibly Arijit Singh concert",
+  "at": "2026-12-13T21:27:49.183Z"
+ },
  "ahmedabad-diljit-dosanjh-rupay-aura-india-tour-2026-ahmedabad\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/IIFA_2017_Green_Carpet_%2835586493033%29.jpg/3840px-IIFA_2017_Green_Carpet_%2835586493033%29.jpg": {
   "slug": "ahmedabad-diljit-dosanjh-rupay-aura-india-tour-2026-ahmedabad",
   "verdict": "MATCH",
@@ -2334,6 +2340,18 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: Bang Pa-in Summer Palace, 20 km away, not the ruined Ayutthaya royal palace (owner photo review 2026-11-13)",
   "at": "2026-11-12T15:43:29.963Z"
+ },
+ "ayutthaya-ayutthaya-world-heritage-fair\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ayutthaya_Historical_Park_%2844638637840%29.jpg/3840px-Ayutthaya_Historical_Park_%2844638637840%29.jpg": {
+  "slug": "ayutthaya-ayutthaya-world-heritage-fair",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ayutthaya historical ruins, red brick temples",
+  "at": "2026-12-13T21:28:00.442Z"
+ },
+ "ayutthaya-ayutthaya-world-heritage-fair\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Introduction_Ayutthaya%2C_The_World_Heritage_%2832621777938%29.jpg/3840px-Introduction_Ayutthaya%2C_The_World_Heritage_%2832621777938%29.jpg": {
+  "slug": "ayutthaya-ayutthaya-world-heritage-fair",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a text plaque, not the event or venue",
+  "at": "2026-12-13T21:27:58.015Z"
  },
  "ayutthaya-bueng-phra-ram-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Bueng_Phra_Ram.jpg/3840px-Bueng_Phra_Ram.jpg": {
   "slug": "ayutthaya-bueng-phra-ram-park",
@@ -5411,6 +5429,30 @@
   "reason": "patrol reject: Generic skyscraper skyline, not the venue or event",
   "at": "2026-11-18T21:49:04.710Z"
  },
+ "berlin-1verse-2nd-world-tour-europe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/HS-TBA_%2816306141504%29.jpg/3840px-HS-TBA_%2816306141504%29.jpg": {
+  "slug": "berlin-1verse-2nd-world-tour-europe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated subject: a Thai Airways airplane, not event",
+  "at": "2026-12-13T21:28:08.849Z"
+ },
+ "berlin-1verse-2nd-world-tour-europe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/2024-08-29_Village_Tba_1.jpg/3840px-2024-08-29_Village_Tba_1.jpg": {
+  "slug": "berlin-1verse-2nd-world-tour-europe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Residential street scene unrelated to concert tour event",
+  "at": "2026-12-13T21:28:04.947Z"
+ },
+ "berlin-1verse-2nd-world-tour-europe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2024-08-29_Village_Tba_2.jpg/3840px-2024-08-29_Village_Tba_2.jpg": {
+  "slug": "berlin-1verse-2nd-world-tour-europe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural house scene, unrelated to concert tour event",
+  "at": "2026-12-13T21:28:06.140Z"
+ },
+ "berlin-1verse-2nd-world-tour-europe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/2024-08-29_Village_Tba_3.jpg/3840px-2024-08-29_Village_Tba_3.jpg": {
+  "slug": "berlin-1verse-2nd-world-tour-europe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural road landscape, unrelated to music tour event",
+  "at": "2026-12-13T21:28:03.810Z"
+ },
  "berlin-aespa-synk-compl-xity-world-tour-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/20250306_Aespa_Amsterdam_concert_03.jpg/1920px-20250306_Aespa_Amsterdam_concert_03.jpg": {
   "slug": "berlin-aespa-synk-compl-xity-world-tour-berlin",
   "verdict": "MATCH",
@@ -8130,6 +8172,24 @@
   "reasonKo": "젤베 동굴 주거지, 카파도키아 특징",
   "at": "2026-08-18T13:26:42.111Z"
  },
+ "cappelle-la-grande-cappelle-la-grande-international-open-chess\u0001https://upload.wikimedia.org/wikipedia/commons/e/e5/59131-Cappelle-la-Grande-Sols.png": {
+  "slug": "cappelle-la-grande-cappelle-la-grande-international-open-chess",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a map, not a photo of the event",
+  "at": "2026-12-13T21:28:15.816Z"
+ },
+ "cappelle-la-grande-cappelle-la-grande-international-open-chess\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/59131-Cappelle-la-Grande-Hydro.jpeg/3840px-59131-Cappelle-la-Grande-Hydro.jpeg": {
+  "slug": "cappelle-la-grande-cappelle-la-grande-international-open-chess",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a map, not a photo of event or venue",
+  "at": "2026-12-13T21:28:14.518Z"
+ },
+ "cappelle-la-grande-cappelle-la-grande-international-open-chess\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Planetarium_Cappelle_la_Grande.jpg/3840px-Planetarium_Cappelle_la_Grande.jpg": {
+  "slug": "cappelle-la-grande-cappelle-la-grande-international-open-chess",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated building, not the chess event venue",
+  "at": "2026-12-13T21:28:17.005Z"
+ },
  "cardiff-cardiff-castle\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Aerial_view_of_Cardiff_Castle.jpg/1920px-Aerial_view_of_Cardiff_Castle.jpg": {
   "slug": "cardiff-cardiff-castle",
   "verdict": "MATCH",
@@ -8359,6 +8419,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Peak Tower's distinctive architecture, representative hero image",
   "at": "2026-11-22T07:43:51.887Z"
+ },
+ "cesenatico-trofeo-citta-di-cesenatico-atp-challenger\u0001https://upload.wikimedia.org/wikipedia/commons/2/26/Luca_Gonzatto_Trofeo_Pegasus_2025.jpg": {
+  "slug": "cesenatico-trofeo-citta-di-cesenatico-atp-challenger",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated: author with book award, not tennis event",
+  "at": "2026-12-13T21:28:21.138Z"
+ },
+ "cesenatico-trofeo-citta-di-cesenatico-atp-challenger\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Trofeo_del_Tennis_Italia.jpg/1920px-Trofeo_del_Tennis_Italia.jpg": {
+  "slug": "cesenatico-trofeo-citta-di-cesenatico-atp-challenger",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic trophy display, not venue or event photo",
+  "at": "2026-12-13T21:28:22.437Z"
+ },
+ "cesenatico-trofeo-citta-di-cesenatico-atp-challenger\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Trofeo_Serie_A1_2015.jpg/1920px-Trofeo_Serie_A1_2015.jpg": {
+  "slug": "cesenatico-trofeo-citta-di-cesenatico-atp-challenger",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Trophy plaque unrelated to tennis venue, not representative",
+  "at": "2026-12-13T21:28:26.531Z"
+ },
+ "cesenatico-trofeo-citta-di-cesenatico-atp-challenger\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Trofeo_di_Tennis.jpg/1920px-Trofeo_di_Tennis.jpg": {
+  "slug": "cesenatico-trofeo-citta-di-cesenatico-atp-challenger",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated trophy shelf, not this tennis event/venue",
+  "at": "2026-12-13T21:28:23.586Z"
  },
  "chamonix-argentiere-grands-montets\u0001https://fastly.4sqi.net/img/general/original/32553675_wk_ISvs_cvMT_DV04IQ6-letJMkUZJvsOt-mUI2cgGw.jpg": {
   "slug": "chamonix-argentiere-grands-montets",
@@ -9593,6 +9677,12 @@
   "reason": "patrol reject: Watermark present, contradicts accuracy rule for hero photo",
   "at": "2026-11-02T00:41:35.529Z"
  },
+ "chongqing-chongqing-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "chongqing-chongqing-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene unrelated to Chongqing Marathon",
+  "at": "2026-12-13T21:28:31.285Z"
+ },
  "christchurch-air-force-museum-of-new-zealand\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/RNZAFmuseumwigram.jpg/1920px-RNZAFmuseumwigram.jpg": {
   "slug": "christchurch-air-force-museum-of-new-zealand",
   "verdict": "MATCH",
@@ -9634,6 +9724,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Coca-Cola Christmas truck, matches event theme and branding",
   "at": "2026-11-09T01:01:41.129Z"
+ },
+ "christchurch-electric-avenue-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/4d/Electric_Avenue_1.JPG": {
+  "slug": "christchurch-electric-avenue-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: UK street market, unrelated to festival or Hagley Park",
+  "at": "2026-12-13T21:28:35.263Z"
+ },
+ "christchurch-electric-avenue-festival\u0001https://upload.wikimedia.org/wikipedia/commons/6/6f/Electric_Avenue_-_Brixton_-_October_2023.jpg": {
+  "slug": "christchurch-electric-avenue-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Building is UK-based, not Christchurch venue",
+  "at": "2026-12-13T21:28:34.165Z"
+ },
+ "christchurch-electric-avenue-festival\u0001https://upload.wikimedia.org/wikipedia/commons/8/82/Electric_Avenue_2.JPG": {
+  "slug": "christchurch-electric-avenue-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: UK market street, unrelated to Christchurch festival or Hagley Park",
+  "at": "2026-12-13T21:28:36.355Z"
+ },
+ "christchurch-electric-avenue-festival\u0001https://upload.wikimedia.org/wikipedia/commons/c/c9/Electric_Avenue_Market_01.JPG": {
+  "slug": "christchurch-electric-avenue-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: UK market street, not Hagley Park Christchurch festival",
+  "at": "2026-12-13T21:28:37.561Z"
  },
  "christchurch-foo-fighters-nz-tour\u0001https://upload.wikimedia.org/wikipedia/commons/a/aa/Foo_Fighters_Live_29.jpg": {
   "slug": "christchurch-foo-fighters-nz-tour",
@@ -10017,6 +10131,12 @@
   "reason": "hand-reviewed: filename shares only \"darts\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-10T08:33:26.993Z"
  },
+ "columbus-evnne-one-take-tour-columbus\u0001https://upload.wikimedia.org/wikipedia/commons/0/0d/King_of_Clubs._%285409443404%29.jpg": {
+  "slug": "columbus-evnne-one-take-tour-columbus",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Logo/badge image, not the venue or performer",
+  "at": "2026-12-13T21:28:43.943Z"
+ },
  "cordoba-alcazar-de-los-reyes-cristianos\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Cordoba-6_%2848026780817%29.jpg/1920px-Cordoba-6_%2848026780817%29.jpg": {
   "slug": "cordoba-alcazar-de-los-reyes-cristianos",
   "verdict": "MATCH",
@@ -10295,6 +10415,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Da Lat Market building, plaza and crowd at night",
   "at": "2026-09-24T07:39:50.735Z"
+ },
+ "da-lat-vietnam-highlands-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/7/77/The_central_highlands_in_daklak_Vietnam.jpg": {
+  "slug": "da-lat-vietnam-highlands-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic rural road, not Da Lat trail event or venue",
+  "at": "2026-12-13T21:28:47.459Z"
+ },
+ "da-lat-vietnam-highlands-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/7/78/The_central_highlands_in_daklak_Vietnam2.JPG": {
+  "slug": "da-lat-vietnam-highlands-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural houses, unrelated to trail race event or venue",
+  "at": "2026-12-13T21:28:49.929Z"
+ },
+ "da-lat-vietnam-highlands-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/c/cb/The_central_highlands_in_daklak_Vietnam1.jpg": {
+  "slug": "da-lat-vietnam-highlands-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Farm field with cattle, not race event or venue",
+  "at": "2026-12-13T21:28:48.589Z"
+ },
+ "da-lat-vietnam-highlands-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Highlands_coffee_in_Nha_Trang.jpg/3840px-Highlands_coffee_in_Nha_Trang.jpg": {
+  "slug": "da-lat-vietnam-highlands-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Coffee shop storefront, unrelated to trail running event",
+  "at": "2026-12-13T21:28:46.104Z"
  },
  "da-lat-vietnam-jazz-heritage-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/d/db/Jazz_in_2019.jpg": {
   "slug": "da-lat-vietnam-jazz-heritage-festival-2026",
@@ -16401,6 +16545,24 @@
   "reason": "performer upgrade: Concert performers on stage, representative of Westlife event",
   "at": "2026-12-06T21:31:24.389Z"
  },
+ "hong-kong-world-grand-prix-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/World_Grand_Prix_%28snooker%29_views%2C_20_November_2025.jpg": {
+  "slug": "hong-kong-world-grand-prix-snooker",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Screenshot of pageviews data table, not event photo",
+  "at": "2026-12-13T21:28:57.770Z"
+ },
+ "hong-kong-world-grand-prix-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kai_Tak_Arena_19-04-2026%282%29.jpg/3840px-Kai_Tak_Arena_19-04-2026%282%29.jpg": {
+  "slug": "hong-kong-world-grand-prix-snooker",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated cityscape, not snooker venue or event",
+  "at": "2026-12-13T21:29:00.255Z"
+ },
+ "hong-kong-world-grand-prix-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kai_Tak_Arena_19-04-2026%281%29.jpg/3840px-Kai_Tak_Arena_19-04-2026%281%29.jpg": {
+  "slug": "hong-kong-world-grand-prix-snooker",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated cityscape, not snooker event or venue",
+  "at": "2026-12-13T21:28:58.956Z"
+ },
  "hong-kong-wtt-finals\u0001https://upload.wikimedia.org/wikipedia/commons/d/de/WTT_Finals_Fukuoka_2024.jpeg": {
   "slug": "hong-kong-wtt-finals",
   "verdict": "MATCH",
@@ -18118,6 +18280,30 @@
   "reason": "Cityscape skyline, not restaurant interior or exterior",
   "at": "2026-07-25T02:44:37.942Z"
  },
+ "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/U%C4%9Fur_Mumcu%E2%80%93IMG_5364~2.jpg": {
+  "slug": "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a memorial plaque, not the event or venue",
+  "at": "2026-12-13T21:29:02.218Z"
+ },
+ "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu\u0001https://upload.wikimedia.org/wikipedia/commons/f/f2/Car_of_U%C4%9Fur_Mumcu_in_Eskisehir.jpg": {
+  "slug": "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Memorial wreckage display, not the running event or venue",
+  "at": "2026-12-13T21:29:05.966Z"
+ },
+ "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/U%C4%9Fur_Mumcu%E2%80%93IMG_5364~3.jpg/3840px-U%C4%9Fur_Mumcu%E2%80%93IMG_5364~3.jpg": {
+  "slug": "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a memorial plaque, not the event",
+  "at": "2026-12-13T21:29:03.278Z"
+ },
+ "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/U%C4%9Fur_Mumcu_Caddesi%E2%80%93IMG_5364~4.jpg/3840px-U%C4%9Fur_Mumcu_Caddesi%E2%80%93IMG_5364~4.jpg": {
+  "slug": "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street memorial plaques and crates, not the run event",
+  "at": "2026-12-13T21:29:04.748Z"
+ },
  "istanbul-victor-turkiye-international-challenge-badminton\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Victor_Dos_Santos_27_20260826_%284%29.JPG/3840px-Victor_Dos_Santos_27_20260826_%284%29.JPG": {
   "slug": "istanbul-victor-turkiye-international-challenge-badminton",
   "verdict": "MISMATCH",
@@ -19047,6 +19233,18 @@
   "reason": "event-mode back-audit: Concert stage with crowd, valid tour event photo",
   "at": "2026-08-07T13:03:38.784Z"
  },
+ "jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/1/1c/Security_txt.png": {
+  "slug": "jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Screenshot of a security.txt webpage, unrelated subject",
+  "at": "2026-12-13T21:29:19.690Z"
+ },
+ "jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/6/6c/Khalili_Collection_Islamic_Art_txt_0222.1.jpg": {
+  "slug": "jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Repetitive text pattern image, not event or venue photo",
+  "at": "2026-12-13T21:29:20.931Z"
+ },
  "jakarta-vagabond\u0001https://upload.wikimedia.org/wikipedia/commons/e/e7/Vagabond.png": {
   "slug": "jakarta-vagabond",
   "verdict": "MISMATCH",
@@ -19815,6 +20013,30 @@
   "reason": "Dome of Light interior, Kaohsiung metro station",
   "reasonKo": "고雄 돔 오브 라이트 역사",
   "at": "2026-08-03T14:29:04.985Z"
+ },
+ "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Eric_Johnson_Concert_10-01-2025.jpg": {
+  "slug": "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated band performance, not Eric Moo or venue",
+  "at": "2026-12-13T21:29:28.415Z"
+ },
+ "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/2/24/Eric_Clapton_01May2015.jpg": {
+  "slug": "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is Eric Clapton, not Eric Moo",
+  "at": "2026-12-13T21:29:29.735Z"
+ },
+ "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/2/2f/Feuertal_2013_Eric_Fish_003.JPG": {
+  "slug": "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Germany, post says Taiwan",
+  "at": "2026-12-13T21:29:26.856Z"
+ },
+ "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/7/74/Eric_Moo_and_His_Fans.JPG": {
+  "slug": "kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Group photo of fans, not Eric Moo or venue",
+  "at": "2026-12-13T21:29:24.459Z"
  },
  "kaohsiung-fo-guang-shan-buddha-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Fo_Guang_Shan_Buddha_Museum_%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8_.jpg/1920px-Fo_Guang_Shan_Buddha_Museum_%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8_.jpg": {
   "slug": "kaohsiung-fo-guang-shan-buddha-museum",
@@ -26083,6 +26305,18 @@
   "reasonKo": "메단 식민지 저택, 건축양식 일치",
   "at": "2026-08-12T14:03:31.775Z"
  },
+ "mehsana-national-maritime-games-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/EH1211481_National_Maritime_Museum_10_%28cropped%29.JPG/3840px-EH1211481_National_Maritime_Museum_10_%28cropped%29.JPG": {
+  "slug": "mehsana-national-maritime-games-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: UK museum building, unrelated to venue in India",
+  "at": "2026-12-13T21:29:40.205Z"
+ },
+ "mehsana-national-maritime-games-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/EH1211481_National_Maritime_Museum_17.JPG/3840px-EH1211481_National_Maritime_Museum_17.JPG": {
+  "slug": "mehsana-national-maritime-games-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Ship-in-bottle sculpture unrelated to Maritime Games venue",
+  "at": "2026-12-13T21:29:41.346Z"
+ },
  "melbourne-5-seconds-of-summer-everyone-s-a-star-world-tour-melbourne\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/5_Seconds_of_Summer_First_USA_Acoustic_IMG_3805_%2814851939215%29.jpg/3840px-5_Seconds_of_Summer_First_USA_Acoustic_IMG_3805_%2814851939215%29.jpg": {
   "slug": "melbourne-5-seconds-of-summer-everyone-s-a-star-world-tour-melbourne",
   "verdict": "MATCH",
@@ -26160,6 +26394,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Kara group photo, performers at event",
   "at": "2026-12-13T20:59:18.973Z"
+ },
+ "melbourne-katseye-melbourne\u0001https://upload.wikimedia.org/wikipedia/commons/6/68/KATSEYE_performing_Hooti_Frutti.jpg": {
+  "slug": "melbourne-katseye-melbourne",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Performers of KATSEYE performing on stage at concert",
+  "at": "2026-12-13T21:34:19.103Z"
  },
  "melbourne-katseye-melbourne\u0001https://upload.wikimedia.org/wikipedia/commons/8/8f/Rod_Laver_Arena_%288984015851%29.jpg": {
   "slug": "melbourne-katseye-melbourne",
@@ -26622,6 +26862,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer singing on stage at concert event",
   "at": "2026-12-06T21:00:27.265Z"
+ },
+ "mexico-city-la-adictiva-haciendo-historia-tour\u0001https://upload.wikimedia.org/wikipedia/commons/3/35/Adictiva_98_9.png": {
+  "slug": "mexico-city-la-adictiva-haciendo-historia-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Logo graphic, not an event or venue photo",
+  "at": "2026-12-13T21:29:45.219Z"
+ },
+ "mexico-city-la-adictiva-haciendo-historia-tour\u0001https://upload.wikimedia.org/wikipedia/commons/6/66/Auditorio_Nacional_close-up_01.jpg": {
+  "slug": "mexico-city-la-adictiva-haciendo-historia-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic buildings, unrelated to concert tour or venue",
+  "at": "2026-12-13T21:29:49.138Z"
+ },
+ "mexico-city-la-adictiva-haciendo-historia-tour\u0001https://upload.wikimedia.org/wikipedia/commons/8/83/Adictiva_100_3.jpg": {
+  "slug": "mexico-city-la-adictiva-haciendo-historia-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a logo graphic, not an event photo",
+  "at": "2026-12-13T21:29:46.499Z"
+ },
+ "mexico-city-la-adictiva-haciendo-historia-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Auditorio_Nacional_close-up_02.jpg/3840px-Auditorio_Nacional_close-up_02.jpg": {
+  "slug": "mexico-city-la-adictiva-haciendo-historia-tour",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated building exterior, not Auditorio Nacional or performer",
+  "at": "2026-12-13T21:29:47.922Z"
  },
  "mexico-city-mana-concert-estadio-gnp-seguros\u0001https://upload.wikimedia.org/wikipedia/commons/d/d4/Man%C3%A1_2007.06.26_002.jpg": {
   "slug": "mexico-city-mana-concert-estadio-gnp-seguros",
@@ -27286,6 +27550,12 @@
   "reason": "patrol replace: MotoGP motorcycle racing at Misano circuit",
   "at": "2026-08-15T15:11:24.763Z"
  },
+ "moc-chau-vietnam-trail-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Vietnam%2C_Ha_Long_Bay%2C_Trail_from_the_ship_2.jpg/3840px-Vietnam%2C_Ha_Long_Bay%2C_Trail_from_the_ship_2.jpg": {
+  "slug": "moc-chau-vietnam-trail-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Seascape unrelated to marathon trail running event",
+  "at": "2026-12-13T21:29:54.712Z"
+ },
  "mong-kok-618-shanghai-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E4%B8%8A%E6%B5%B7%E8%A1%97_618_Shanghai_Street_%E8%98%87%E5%AA%BD_%E8%98%87%E5%AA%BD%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E8%8C%B6%E9%A4%90%E5%AE%A4_Semua_Semua_Restaurant_November_2025_N13P_01.jpg/3840px-HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E4%B8%8A%E6%B5%B7%E8%A1%97_618_Shanghai_Street_%E8%98%87%E5%AA%BD_%E8%98%87%E5%AA%BD%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E8%8C%B6%E9%A4%90%E5%AE%A4_Semua_Semua_Restaurant_November_2025_N13P_01.jpg": {
   "slug": "mong-kok-618-shanghai-street",
   "verdict": "MATCH",
@@ -27470,6 +27740,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Interior bakery display showing pastries and treats in venue",
   "at": "2026-11-13T07:48:50.895Z"
+ },
+ "montreal-igloofest-montreal\u0001https://upload.wikimedia.org/wikipedia/commons/1/13/Igloofest.2009.II.jpg": {
+  "slug": "montreal-igloofest-montreal",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Outdoor winter event crowd, festive lighting, venue setting",
+  "at": "2026-12-13T21:30:02.984Z"
  },
  "montreal-igloofest-montreal\u0001https://upload.wikimedia.org/wikipedia/commons/a/af/Igloofest.2009.jpg": {
   "slug": "montreal-igloofest-montreal",
@@ -28404,6 +28680,18 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Visible watermark/signature overlaid on photo",
   "at": "2026-12-06T21:26:30.391Z"
+ },
+ "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Enhypen_-_Border_DAY_ONE_%28Cover%29.jpg": {
+  "slug": "nanterre-enhypen-paris-concert-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Abstract album cover graphic, not concert/venue photo",
+  "at": "2026-12-13T21:30:09.702Z"
+ },
+ "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/Enhypen_-_Border_Carnival_%28Cover%29.jpg": {
+  "slug": "nanterre-enhypen-paris-concert-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Album cover graphic, not a photo of event",
+  "at": "2026-12-13T21:30:08.527Z"
  },
  "nanterre-rolex-paris-masters\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Match_entre_Jack_Sock_et_Lucas_Pouille_au_Rolex_Paris_Masters_2017.jpg/3840px-Match_entre_Jack_Sock_et_Lucas_Pouille_au_Rolex_Paris_Masters_2017.jpg": {
   "slug": "nanterre-rolex-paris-masters",
@@ -30964,6 +31252,24 @@
   "reason": "event publish gate: Performer group photo of TREASURE on stage",
   "at": "2026-11-12T04:22:54.264Z"
  },
+ "osaka-txt-world-tour-steal-the-wind-osaka\u0001https://upload.wikimedia.org/wikipedia/commons/1/1c/Security_txt.png": {
+  "slug": "osaka-txt-world-tour-steal-the-wind-osaka",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Screenshot of security.txt webpage, unrelated to event",
+  "at": "2026-12-13T21:30:13.437Z"
+ },
+ "osaka-txt-world-tour-steal-the-wind-osaka\u0001https://upload.wikimedia.org/wikipedia/commons/6/6c/Khalili_Collection_Islamic_Art_txt_0222.1.jpg": {
+  "slug": "osaka-txt-world-tour-steal-the-wind-osaka",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Repetitive text pattern image, not event or venue photo",
+  "at": "2026-12-13T21:30:14.473Z"
+ },
+ "osaka-txt-world-tour-steal-the-wind-osaka\u0001https://upload.wikimedia.org/wikipedia/commons/9/95/Osaka-Dome-Kyocera-Dome_%285376982945%29.jpg": {
+  "slug": "osaka-txt-world-tour-steal-the-wind-osaka",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Kyocera Dome Osaka at night with event lighting",
+  "at": "2026-12-13T21:30:16.804Z"
+ },
  "osaka-umeda-sky-building\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Umeda_Sky_Building_seen_from_Lucua_202508.jpg/3840px-Umeda_Sky_Building_seen_from_Lucua_202508.jpg": {
   "slug": "osaka-umeda-sky-building",
   "verdict": "MATCH",
@@ -31331,6 +31637,30 @@
   "reason": "publish gate: Shows ancient tomb structures representative of Hierapolis necropolis",
   "at": "2026-11-04T07:42:57.181Z"
  },
+ "panaji-goa-marathon\u0001https://live.staticflickr.com/1513/25407048540_0d4b092c95_b.jpg": {
+  "slug": "panaji-goa-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of promotional sign, not the event itself",
+  "at": "2026-12-13T21:30:25.416Z"
+ },
+ "panaji-goa-marathon\u0001https://live.staticflickr.com/1514/25745774625_d3b3633932_b.jpg": {
+  "slug": "panaji-goa-marathon",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Marathon event with participants and stage setup",
+  "at": "2026-12-13T21:30:29.603Z"
+ },
+ "panaji-goa-marathon\u0001https://live.staticflickr.com/1654/25745998605_9132db6100_b.jpg": {
+  "slug": "panaji-goa-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows a car and people, not a marathon event",
+  "at": "2026-12-13T21:30:26.920Z"
+ },
+ "panaji-goa-marathon\u0001https://live.staticflickr.com/8564/16478141130_d2fbedd218_b.jpg": {
+  "slug": "panaji-goa-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible watermark credit overlaid on photo",
+  "at": "2026-12-13T21:30:21.080Z"
+ },
  "panaji-goa-river-marathon-skf-goa-river-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/3/34/Chapora_River_as_seen_from_Vagator_Fort%2C_Goa%2C_India.jpg": {
   "slug": "panaji-goa-river-marathon-skf-goa-river-marathon",
   "verdict": "MISMATCH",
@@ -31564,6 +31894,30 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: audit: Food preparation, not dining venue setting",
   "at": "2026-10-01T23:33:14.347Z"
+ },
+ "paris-hyper-weekend-festival\u0001https://upload.wikimedia.org/wikipedia/commons/2/29/Hyper_Music_Trading_plates_20200913.jpg": {
+  "slug": "paris-hyper-weekend-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of signs, not the event or venue",
+  "at": "2026-12-13T21:30:31.487Z"
+ },
+ "paris-hyper-weekend-festival\u0001https://upload.wikimedia.org/wikipedia/commons/9/97/Hyper_Music_Trading_headquarters_20230805.jpg": {
+  "slug": "paris-hyper-weekend-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Yamaha trumpet shop, unrelated to Paris music festival",
+  "at": "2026-12-13T21:30:38.639Z"
+ },
+ "paris-hyper-weekend-festival\u0001https://upload.wikimedia.org/wikipedia/commons/d/d0/Hyper_music_%289329356016%29.jpg": {
+  "slug": "paris-hyper-weekend-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Explosion, not Paris venue or event",
+  "at": "2026-12-13T21:30:37.464Z"
+ },
+ "paris-hyper-weekend-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Hyper_Music_Trading_headquarters_20200913.jpg/3840px-Hyper_Music_Trading_headquarters_20200913.jpg": {
+  "slug": "paris-hyper-weekend-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated building storefront, not festival or Paris venue",
+  "at": "2026-12-13T21:30:34.333Z"
  },
  "paris-jardin-du-luxembourg\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/LuxembourgMontparnasse.JPG/1920px-LuxembourgMontparnasse.JPG": {
   "slug": "paris-jardin-du-luxembourg",
@@ -34873,6 +35227,12 @@
   "reason": "event-mode back-audit: Jay-Z performing live, valid hero for concert event",
   "at": "2026-09-13T16:21:35.429Z"
  },
+ "saitama-saitama-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "saitama-saitama-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene, unrelated to Saitama Marathon event",
+  "at": "2026-12-13T21:30:46.478Z"
+ },
  "saitama-the-weeknd-after-hours-til-dawn-tour\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Weeknd_Portrait_by_Brian_Ziff.jpg": {
   "slug": "saitama-the-weeknd-after-hours-til-dawn-tour",
   "verdict": "MATCH",
@@ -35088,6 +35448,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior facade of San Diego Natural History Museum with name visible",
   "at": "2026-09-08T14:28:49.564Z"
+ },
+ "san-diego-san-diego-open-atp-challenger\u0001https://upload.wikimedia.org/wikipedia/commons/7/7b/Challenger_1A.jpg": {
+  "slug": "san-diego-san-diego-open-atp-challenger",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Space shuttle launch pad, unrelated to tennis event",
+  "at": "2026-12-13T21:30:52.576Z"
  },
  "san-fernando-giant-lantern-festival-ligligan-parul\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Giant_Lantern_%2846793732%29.jpeg": {
   "slug": "san-fernando-giant-lantern-festival-ligligan-parul",
@@ -40070,6 +40436,18 @@
   "reason": "event publish gate: iKON performer on stage during concert, valid hero",
   "at": "2026-11-02T00:07:32.318Z"
  },
+ "sydney-katseye-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/4/42/2025-12-13_Katseye_Beautiful_Chaos_Tour_06.jpg": {
+  "slug": "sydney-katseye-sydney",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Visible watermark 'TheCwE' overlaid on photo",
+  "at": "2026-12-13T21:31:04.350Z"
+ },
+ "sydney-katseye-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/b/b4/2025-12-13_Katseye_Beautiful_Chaos_Tour_03.jpg": {
+  "slug": "sydney-katseye-sydney",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible watermark overlaid on photo",
+  "at": "2026-12-13T21:31:02.054Z"
+ },
  "sydney-mamamoo-4ward-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/f/f2/20230403_MAMAMOO%2B_%28%EB%A7%88%EB%A7%88%EB%AC%B4%2B%29.jpg": {
   "slug": "sydney-mamamoo-4ward-world-tour",
   "verdict": "MATCH",
@@ -42263,6 +42641,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Ice hockey game in arena, matches event type",
   "at": "2026-12-13T21:02:13.737Z"
+ },
+ "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/WKF-Karate-World-Championships_2012_Paris_263.JPG/3840px-WKF-Karate-World-Championships_2012_Paris_263.JPG": {
+  "slug": "tbilisi-karate-1-series-a-tbilisi",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Karate competition match, appropriate sport and venue",
+  "at": "2026-12-13T21:31:10.246Z"
  },
  "tbilisi-kasta-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/Ew-elektrowerk.jpg": {
   "slug": "tbilisi-kasta-tbilisi-concert",

@@ -11,6 +11,11 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: GMO Arena Saitama (Saitama Super Arena)
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/a/a2/Skyline_of_Saitama_City20230325.jpg'
+  credit: 'Photo: Nryate / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Saitama_City20230325.jpg'
 gallery: []
 tags:
   - saitama

@@ -14,6 +14,14 @@ eventOrganizer:
   name: Radio France
   url: https://www.radiofrance.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/37/GD-FR-Paris-Maison_de_la_Radio.jpg'
+  credit: 'Photo: Wikimedia Commons contributor / Wikimedia Commons (CC BY-SA 2.5)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:GD-FR-Paris-Maison_de_la_Radio.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - paris

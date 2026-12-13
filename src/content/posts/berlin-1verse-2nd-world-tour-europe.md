@@ -14,6 +14,14 @@ eventPerformer:
   name: 1VERSE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/View_from_Park_inn_Berlin_November_2013.jpg/3840px-View_from_Park_inn_Berlin_November_2013.jpg'
+  credit: 'Photo: Arild Vågen / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:View_from_Park_inn_Berlin_November_2013.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - berlin

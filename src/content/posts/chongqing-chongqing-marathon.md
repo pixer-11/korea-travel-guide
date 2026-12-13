@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Nanbin Road and Babin Road (start/finish at Haitang Misty Rain Park), Nan'an District
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Jiefangbei_CBD_31339-Chongqing_%2846298279662%29.jpg/1280px-Jiefangbei_CBD_31339-Chongqing_%2846298279662%29.jpg'
+  credit: 'Photo: xiquinhosilva (CC BY 2.0)'
+  license: wikimedia
+  source: 'File:Jiefangbei CBD 31339-Chongqing (46298279662).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - chongqing

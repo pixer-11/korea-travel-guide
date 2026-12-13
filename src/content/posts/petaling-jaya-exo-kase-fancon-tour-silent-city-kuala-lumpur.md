@@ -14,6 +14,11 @@ eventPerformer:
   name: EXO-KASE (Kai & Sehun)
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Petaling_Jaya_Section_19_%28230611%29_02.jpg/3840px-Petaling_Jaya_Section_19_%28230611%29_02.jpg'
+  credit: 'Photo: *angys* / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Petaling_Jaya_Section_19_(230611)_02.jpg'
 gallery: []
 tags:
   - petaling jaya

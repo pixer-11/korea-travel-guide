@@ -14,6 +14,14 @@ eventPerformer:
   name: Eric Moo
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/bf/Kaohsiung_skyline_2026.jpg'
+  credit: 'Photo: Steffen Flor / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kaohsiung_skyline_2026.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - kaohsiung

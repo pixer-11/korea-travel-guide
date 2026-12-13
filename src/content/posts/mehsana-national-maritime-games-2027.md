@@ -13,6 +13,14 @@ eventVenue: Ganpat University Campus
 eventOffers:
   url: https://www.nationalmaritimegames.org/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Rajmahal_Mehsana_Gujarat_India.jpg/1280px-Rajmahal_Mehsana_Gujarat_India.jpg'
+  credit: 'Photo: Nizil Shah (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Rajmahal Mehsana Gujarat India.jpg'
+  focus:
+    x: 35
+    y: 35
 gallery: []
 tags:
   - mehsana

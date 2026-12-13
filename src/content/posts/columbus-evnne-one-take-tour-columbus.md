@@ -14,6 +14,14 @@ eventPerformer:
   name: EVNNE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Columbus_Bridge-Columbus_MS.jpg/1280px-Columbus_Bridge-Columbus_MS.jpg'
+  credit: 'Photo: rossograph (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Columbus Bridge-Columbus MS.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - columbus

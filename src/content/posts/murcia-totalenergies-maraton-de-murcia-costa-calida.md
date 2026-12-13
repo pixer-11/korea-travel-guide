@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Paseo del Teniente Flomesta / Avenida Teniente Flomesta, Murcia
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Cartagena_City_Hall%2C_Murcia_%28Spain%29.jpg/1280px-Cartagena_City_Hall%2C_Murcia_%28Spain%29.jpg'
+  credit: 'Photo: Enrique Freire (CC BY 2.0)'
+  license: wikimedia
+  source: 'File:Cartagena City Hall, Murcia (Spain).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - murcia

@@ -15,13 +15,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Rod_Laver_Arena_%288984015851%29.jpg
-  credit: 'Photo: Steve Collis from Melbourne, Australia / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/6/68/KATSEYE_performing_Hooti_Frutti.jpg
+  credit: 'Photo: David Lee / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Rod_Laver_Arena_(8984015851).jpg
+  source: https://commons.wikimedia.org/wiki/File:KATSEYE_performing_Hooti_Frutti.jpg
   focus:
-    x: 50
-    'y': 50
+    x: 24
+    'y': 33
+    top: 28
+    bottom: 38
 gallery: []
 tags:
   - melbourne

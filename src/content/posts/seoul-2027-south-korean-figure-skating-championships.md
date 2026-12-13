@@ -13,6 +13,11 @@ eventVenue: Mokdong Ice Rink
 eventOrganizer:
   name: Korean Skating Union
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mokdong_Ice_Rink.jpg/3840px-Mokdong_Ice_Rink.jpg'
+  credit: 'Photo: Jpbarrass / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Mokdong_Ice_Rink.jpg'
 gallery: []
 tags:
   - seoul

@@ -13,6 +13,14 @@ eventOrganizer:
   name: World Table Tennis
   url: https://www.worldtabletennis.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Extensive_rock_skylines_in_Cappadocia.jpg/3840px-Extensive_rock_skylines_in_Cappadocia.jpg'
+  credit: 'Photo: Michael Kam Barngrover / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Extensive_rock_skylines_in_Cappadocia.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - cappadocia

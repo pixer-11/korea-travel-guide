@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://electricavenuefestival.co.nz
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Hagley_Park%2C_Christchurch%2C_New_Zealand_006.jpg/3840px-Hagley_Park%2C_Christchurch%2C_New_Zealand_006.jpg'
+  credit: 'Photo: Michal Klajban / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hagley_Park,_Christchurch,_New_Zealand_006.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - christchurch

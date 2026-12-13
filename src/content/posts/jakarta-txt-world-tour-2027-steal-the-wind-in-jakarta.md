@@ -14,6 +14,14 @@ eventPerformer:
   name: TXT (Tomorrow X Together)
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Jakarta_Indonesia_National-Museum-01.jpg/3840px-Jakarta_Indonesia_National-Museum-01.jpg'
+  credit: 'Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Jakarta_Indonesia_National-Museum-01.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - jakarta

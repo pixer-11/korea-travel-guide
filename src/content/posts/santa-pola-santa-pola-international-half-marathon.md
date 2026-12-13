@@ -11,6 +11,11 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Avenida/Calle Fernando Pérez Ojeda
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Boats_in_the_port_of_Santa_Pola_in_Santa_Pola%2C_Alicante%2C_Spain%2C_2022_January.jpg/1280px-Boats_in_the_port_of_Santa_Pola_in_Santa_Pola%2C_Alicante%2C_Spain%2C_2022_January.jpg'
+  credit: 'Photo: Ximonic (Simo Räsänen) (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Boats in the port of Santa Pola in Santa Pola, Alicante, Spain, 2022 January.jpg'
 gallery: []
 tags:
   - santa pola

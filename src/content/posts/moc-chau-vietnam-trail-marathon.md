@@ -13,6 +13,14 @@ eventOrganizer:
   name: Topas
   url: https://topastravel.vn
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Nha_san_Moc_Chau.jpg/1280px-Nha_san_Moc_Chau.jpg'
+  credit: 'Photo: Viethavvh at vi.wikipedia (Public domain)'
+  license: wikimedia
+  source: 'File:Nha san Moc Chau.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - moc chau

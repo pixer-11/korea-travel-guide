@@ -14,6 +14,14 @@ eventPerformer:
   name: La Adictiva
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/81/Auditorio_Nacional_2.JPG'
+  credit: 'Photo: Aztec1989 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Auditorio_Nacional_2.JPG'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - mexico city

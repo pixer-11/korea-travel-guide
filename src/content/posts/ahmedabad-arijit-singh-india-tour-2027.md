@@ -14,7 +14,6 @@ eventPerformer:
   name: Arijit Singh
   kind: person
 eventFactsAsked: true
-gallery: []
 tags:
   - ahmedabad
   - event
@@ -32,6 +31,14 @@ faq:
     a: Uttarayan, Gujarat's kite festival, is on January 14. In the days before it, kite stalls fill the old city, and the dry, mild January weather is good for exploring the Sabarmati Riverfront and Sabarmati Ashram.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Arijit_Singh_performing_live_at_Miranda_House%27s_Tempest%2714_hosted_by_Bharat_Jain.JPG
+  credit: 'Photo: Itssme.jarvis / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Arijit_Singh_performing_live_at_Miranda_House%27s_Tempest%2714_hosted_by_Bharat_Jain.JPG
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## Opening night in Motera

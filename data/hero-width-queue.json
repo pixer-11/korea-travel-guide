@@ -4279,7 +4279,13 @@
   "tarbes-les-petits-as-u14-tennis-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/Andy_Murray_%26_mascots_%2822630187689%29.jpg": 1831,
   "tbilisi-iihf-ice-hockey-u20-world-championship-division-iv\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/2019_IIHF_ICE_HOCKEY_WORLD_CHAMPIONSHIP_SWE-SUI.jpg": 1245,
   "tokyo-bruno-mars-the-romantic-tour-in-japan-tokyo-dome\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Bruno_Mars_Concert_Houston_4.jpg": 2502,
-  "toronto-toronto-international-boat-show\u0001https://upload.wikimedia.org/wikipedia/commons/a/ae/Sail_Boat_%2824432090326%29.jpg": 1920
+  "toronto-toronto-international-boat-show\u0001https://upload.wikimedia.org/wikipedia/commons/a/ae/Sail_Boat_%2824432090326%29.jpg": 1920,
+  "ayutthaya-ayutthaya-world-heritage-fair\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ayutthaya_Historical_Park_%2844638637840%29.jpg/3840px-Ayutthaya_Historical_Park_%2844638637840%29.jpg": 3840,
+  "ahmedabad-arijit-singh-india-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/b/b8/Arijit_Singh_performing_live_at_Miranda_House%27s_Tempest%2714_hosted_by_Bharat_Jain.JPG": 3140,
+  "montreal-igloofest-montreal\u0001https://upload.wikimedia.org/wikipedia/commons/1/13/Igloofest.2009.II.jpg": 3072,
+  "osaka-txt-world-tour-steal-the-wind-osaka\u0001https://upload.wikimedia.org/wikipedia/commons/9/95/Osaka-Dome-Kyocera-Dome_%285376982945%29.jpg": 3264,
+  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/WKF-Karate-World-Championships_2012_Paris_263.JPG/3840px-WKF-Karate-World-Championships_2012_Paris_263.JPG": 3840,
+  "panaji-goa-marathon\u0001https://live.staticflickr.com/1514/25745774625_d3b3633932_b.jpg": 1024
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4575,8 +4581,8 @@
   },
   "paris-hando-champs-elysees": {
    "width": 1080,
-   "attempts": 6,
-   "nextTry": "2026-12-13",
+   "attempts": 7,
+   "nextTry": "2026-12-20",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4843,7 +4849,13 @@
    "attempts": 0,
    "nextTry": "2026-12-13",
    "flaggedAt": "2026-12-13"
+  },
+  "panaji-goa-marathon": {
+   "width": 1024,
+   "attempts": 0,
+   "nextTry": "2026-12-13",
+   "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-13T21:26:51.949Z"
+ "updated": "2026-12-13T21:31:54.270Z"
 }

@@ -14,7 +14,6 @@ eventOrganizer:
   name: World Karate Federation
   url: https://www.wkf.net
 eventFactsAsked: true
-gallery: []
 tags:
   - tbilisi
   - event
@@ -32,6 +31,16 @@ faq:
     a: The Old Town is the main draw. You can soak in the Abanotubani sulphur baths, take the cable car from Rike Park up to Narikala Fortress, or walk Rustaveli Avenue. Christmas decorations are usually still up, since Orthodox Christmas falls on January 7.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/WKF-Karate-World-Championships_2012_Paris_263.JPG/3840px-WKF-Karate-World-Championships_2012_Paris_263.JPG
+  credit: 'Photo: Claus Michelfelder / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:WKF-Karate-World-Championships_2012_Paris_263.JPG
+  focus:
+    x: 67
+    'y': 21
+    top: 15
+    bottom: 27
 ---
 
 ## Three days on the tatami

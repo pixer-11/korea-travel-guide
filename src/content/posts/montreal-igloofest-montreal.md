@@ -12,14 +12,13 @@ eventRecurring: true
 eventVenue: Jacques-Cartier Pier, Old Port of Montreal
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/a/af/Igloofest.2009.jpg
-  credit: 'Photo: Francis Bourgouin / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/1/13/Igloofest.2009.II.jpg
+  credit: 'Photo: Francis Bourgouin / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Igloofest.2009.jpg
+  source: https://commons.wikimedia.org/wiki/File:Igloofest.2009.II.jpg
   focus:
     x: 50
     'y': 50
-gallery: []
 tags:
   - montreal
   - event
@@ -36,8 +35,6 @@ faq:
   - q: What should I wear to Igloofest?
     a: Dress for several hours outdoors in deep cold beside the river. Thermal base layers, insulated thick-soled boots, mitts, a neck warmer and hand warmers are standard. Many attendees add the festival's signature retro one-piece snowsuit on top.
 aiGenerated: true
-draft: true
-heldReason: wrong-venue-photo
 ---
 
 ## A dance floor at minus twenty

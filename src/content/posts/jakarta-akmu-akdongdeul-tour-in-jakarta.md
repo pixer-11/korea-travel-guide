@@ -14,6 +14,14 @@ eventPerformer:
   name: AKMU
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/7/7b/Jakarta_Skyline_from_Swadarma%2C_Pesanggrahan.jpg'
+  credit: 'Photo: Nanami976 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Jakarta_Skyline_from_Swadarma,_Pesanggrahan.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - jakarta

@@ -16,6 +16,11 @@ eventPerformer:
   name: Kenshi Yonezu
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Singapore_Indoor_Stadium_interior_-_6_Nov_2024.jpg/3840px-Singapore_Indoor_Stadium_interior_-_6_Nov_2024.jpg'
+  credit: 'Photo: TenthAvenueFreezeOut / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Singapore_Indoor_Stadium_interior_-_6_Nov_2024.jpg'
 gallery: []
 tags:
   - singapore

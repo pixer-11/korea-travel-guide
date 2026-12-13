@@ -10,7 +10,6 @@ eventEndDate: '2027-01-31'
 eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventFactsAsked: true
-gallery: []
 tags:
   - panaji
   - event
@@ -28,6 +27,14 @@ faq:
     a: You can walk the Fontainhas Latin Quarter, see the Church of Our Lady of the Immaculate Conception, and stretch on Miramar Beach. In the evening there are river cruises on the Mandovi. Old Goa's churches are about half an hour east.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://live.staticflickr.com/1514/25745774625_d3b3633932_b.jpg
+  credit: 'Photo: joegoauk73 / flickr (BY-SA)'
+  license: openverse-cc
+  source: https://www.flickr.com/photos/95914901@N08/25745774625
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## A Sunday in late January

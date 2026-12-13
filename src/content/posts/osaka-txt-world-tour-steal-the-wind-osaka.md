@@ -14,7 +14,6 @@ eventPerformer:
   name: TOMORROW X TOGETHER
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - osaka
   - event
@@ -32,6 +31,14 @@ faq:
     a: Japanese domes usually use a staggered exit announced block by block, so leaving can take a while, especially from the upper tiers. Many fans then go on to Namba or Shinsaibashi for a late meal.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/9/95/Osaka-Dome-Kyocera-Dome_%285376982945%29.jpg
+  credit: 'Photo: Ai Amo from Japan / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Osaka-Dome-Kyocera-Dome_(5376982945).jpg
+  focus:
+    x: 55
+    'y': 45
 ---
 
 ## Two nights under the silver roof

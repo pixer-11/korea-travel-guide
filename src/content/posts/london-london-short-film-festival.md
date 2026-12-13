@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: BFI Southbank
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/6a/BFI_Southbank_2025-08-21.jpg'
+  credit: 'Photo: Ewan Munro / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - london

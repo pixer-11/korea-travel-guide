@@ -11,7 +11,6 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: true
 eventVenue: Ayutthaya Historical Park
 eventFactsAsked: true
-gallery: []
 tags:
   - ayutthaya
   - event
@@ -29,6 +28,14 @@ faq:
     a: Wat Ratchaburana sits across Naresuan Road from Wat Mahathat, and Wat Phra Si Sanphet is a short walk west. Wat Chaiwatthanaram and its sunset views are across the river to the southwest.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Ayutthaya_Historical_Park_%2844638637840%29.jpg/3840px-Ayutthaya_Historical_Park_%2844638637840%29.jpg
+  credit: 'Photo: Gary Todd from Xinzheng, China / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Ayutthaya_Historical_Park_(44638637840).jpg
+  focus:
+    x: 45
+    'y': 45
 ---
 
 ## Ten nights among the ruins

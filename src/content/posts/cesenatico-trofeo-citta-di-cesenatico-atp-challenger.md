@@ -14,6 +14,14 @@ eventOrganizer:
   name: ATP Tour
   url: https://www.atptour.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Le_statue_dei_Re_Magi_su_una_barca_storica_nel_Canale_Leonardesco%2C_Cesenatico%2C_Italia.jpg/1280px-Le_statue_dei_Re_Magi_su_una_barca_storica_nel_Canale_Leonardesco%2C_Cesenatico%2C_Italia.jpg'
+  credit: 'Photo: Terragio67 (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Le statue dei Re Magi su una barca storica nel Canale Leonardesco, Cesenatico, Italia.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - cesenatico

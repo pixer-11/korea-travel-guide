@@ -14,6 +14,11 @@ eventPerformer:
   name: KATSEYE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/39/Qudos_Bank_Arena_%28Sydney%2C_AUS%29_2016.JPG'
+  credit: 'Photo: Philip Terry Graham / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Qudos_Bank_Arena_(Sydney,_AUS)_2016.JPG'
 gallery: []
 tags:
   - sydney

@@ -14,6 +14,14 @@ eventPerformer:
   name: Enhypen
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/64/Nanterre_-_Parc_des_Anciennes_Mairies_-_Monument_aux_morts.JPG'
+  credit: 'Photo: Jules Sanson / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Nanterre_-_Parc_des_Anciennes_Mairies_-_Monument_aux_morts.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - nanterre

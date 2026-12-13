@@ -14,6 +14,14 @@ eventOrganizer:
   name: K-Play! Fest
   url: https://www.kplayfest.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Los_Angeles_Skyline%3B_August_30%2C_2022.jpg'
+  credit: 'Photo: ItzAPotato2009 / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Los_Angeles_Skyline;_August_30,_2022.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - los angeles

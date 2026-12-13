@@ -14,6 +14,14 @@ eventPerformer:
   name: EXO-KaSe (Kai, Sehun)
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Pathway_of_Taman_Mini_Indonesia_Indah_-_Jakarta_%2827_Feb_2024%29_03.jpg/3840px-Pathway_of_Taman_Mini_Indonesia_Indah_-_Jakarta_%2827_Feb_2024%29_03.jpg'
+  credit: 'Photo: Firzafp / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Pathway_of_Taman_Mini_Indonesia_Indah_-_Jakarta_(27_Feb_2024)_03.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - jakarta

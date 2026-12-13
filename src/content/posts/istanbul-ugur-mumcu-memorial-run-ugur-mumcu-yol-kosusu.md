@@ -14,6 +14,14 @@ eventOrganizer:
   name: PassTiming
   url: https://www.passtiming.org
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Istanbul-skyline-night-reflection.jpg/3840px-Istanbul-skyline-night-reflection.jpg'
+  credit: 'Photo: SeablueTravelOfficial / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Istanbul-skyline-night-reflection.jpg'
+  focus:
+    x: 35
+    y: 35
 gallery: []
 tags:
   - istanbul

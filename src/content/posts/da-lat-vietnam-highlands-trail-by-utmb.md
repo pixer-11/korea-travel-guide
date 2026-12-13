@@ -14,6 +14,14 @@ eventOrganizer:
   name: UTMB World Series
   url: https://utmb.world/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/60/L%C3%A2m_Vi%C3%AAn_%C4%90%C3%A0_L%E1%BA%A1t.JPG'
+  credit: 'Photo: EA / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:L%C3%A2m_Vi%C3%AAn_%C4%90%C3%A0_L%E1%BA%A1t.JPG'
+  focus:
+    x: 65
+    y: 45
 gallery: []
 tags:
   - da lat

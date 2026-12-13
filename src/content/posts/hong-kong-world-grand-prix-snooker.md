@@ -14,6 +14,14 @@ eventOrganizer:
   name: World Snooker Tour
   url: https://www.worldsnooker.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Kai_Tak_Arena_North_Entrance.jpg/3840px-Kai_Tak_Arena_North_Entrance.jpg'
+  credit: 'Photo: Ceeseven / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kai_Tak_Arena_North_Entrance.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - hong kong

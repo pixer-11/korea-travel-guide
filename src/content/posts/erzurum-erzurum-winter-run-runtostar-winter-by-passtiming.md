@@ -13,6 +13,14 @@ eventOrganizer:
   name: PassTiming
   url: https://www.passtiming.org
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/c/c9/Erzurum_Ulu_Camii_d%C4%B1%C5%9F_g%C3%B6r%C3%BCn%C3%BCm.jpg'
+  credit: 'Photo: Eğitmen Mahmut / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Erzurum_Ulu_Camii_d%C4%B1%C5%9F_g%C3%B6r%C3%BCn%C3%BCm.jpg'
+  focus:
+    x: 35
+    y: 40
 gallery: []
 tags:
   - erzurum

@@ -14,6 +14,14 @@ eventPerformer:
   name: EVNNE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Cologne_Germany_Ship-Johanna-01.jpg/3840px-Cologne_Germany_Ship-Johanna-01.jpg'
+  credit: 'Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Cologne_Germany_Ship-Johanna-01.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - cologne
