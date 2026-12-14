@@ -145,29 +145,30 @@
     "bangkok-jason-mraz-bangkok-2026",
     "yas-island-emirates-heritage-village",
     "singapore-chinese-new-year-river-hongbao-festival-singapore",
-    "hong-kong-standard-chartered-hong-kong-marathon"
+    "hong-kong-standard-chartered-hong-kong-marathon",
+    "marina-bay-singapore-skyline-view"
   ],
-  "lastSentDay": "2026-12-14",
+  "lastSentDay": "2026-12-15",
   "material": {
-    "day": "2026-12-14",
-    "slug": "hong-kong-standard-chartered-hong-kong-marathon",
-    "title": "Standard Chartered Hong Kong Marathon: Dates, Tickets & Venue (Hong Kong)",
+    "day": "2026-12-15",
+    "slug": "marina-bay-singapore-skyline-view",
+    "title": "Singapore Skyline View: Marina Bay Travel Guide (4.8★)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-14-hong-kong-standard-chartered-hong-kong-marathon-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-4.jpg"
     ],
-    "igCaption": "Once a year, Nathan Road's neon-lit chaos goes quiet for runners crossing Hong Kong's biggest bridges and diving under the harbour to Victoria Park. 78,000 places, one unforgettable course through a city that never stops moving.\n\n#HongKong #events #HongKongMarathon #TsimShaTsui #VictoriaPark\n📷 Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Geiyuemtamie / Wikimedia Commons (CC BY-SA 3.0) (edited)\n📷 Photo: Drew / Wikimedia Commons (CC BY 2.0) (edited)",
-    "thOption": "Would you brave a marathon that crosses three major suspension bridges exposed to wind, then dips through a tunnel with long climbs at both ends? That's the Hong Kong Marathon's full course.",
-    "link": "https://wanderatlasguides.com/posts/hong-kong-standard-chartered-hong-kong-marathon/"
+    "igCaption": "Free, open 24/7, and the skyline lines up like a postcard — the CBD towers, the Merlion, the \"durian\" domes, all in one frame across Marina Bay. Come at dawn for solitude or at night for the mirror-still reflections.\n\n#SingaporeSkylineView #MarinaBay #Singapore #travelguide #SingaporeSkyline\n📷 Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Benh LIEU SONG (Flickr) / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0) (edited)",
+    "thOption": "Weekend crowds hit hardest 4-5pm and 8-11pm here, but mornings between 7-8am are nearly empty. Would you trade the lit-up night skyline for a quiet sunrise view instead?",
+    "link": "https://wanderatlasguides.com/posts/marina-bay-singapore-skyline-view/"
   },
   "social": {
-    "thDay": "2026-12-14",
-    "thId": "18376349656211188",
+    "thDay": "2026-12-15",
+    "thId": "18183643282450591",
     "igDay": "2026-12-14",
     "igId": "17922222867544831",
-    "thSlug": "hong-kong-standard-chartered-hong-kong-marathon",
+    "thSlug": "marina-bay-singapore-skyline-view",
     "igSlug": "hong-kong-standard-chartered-hong-kong-marathon",
     "history": [
       {
@@ -1283,7 +1284,17 @@
       {
         "day": "2026-12-08",
         "slug": "kalibo-ati-atihan-festival",
-        "thId": "18128582407709630"
+        "thId": "18128582407709630",
+        "insights": {
+          "at": "2026-12-15",
+          "th": {
+            "views": 4,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-09",
@@ -1317,6 +1328,11 @@
         "slug": "hong-kong-standard-chartered-hong-kong-marathon",
         "thId": "18376349656211188",
         "igId": "17922222867544831"
+      },
+      {
+        "day": "2026-12-15",
+        "slug": "marina-bay-singapore-skyline-view",
+        "thId": "18183643282450591"
       }
     ]
   }
