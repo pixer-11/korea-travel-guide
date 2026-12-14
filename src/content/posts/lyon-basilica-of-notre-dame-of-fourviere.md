@@ -28,7 +28,7 @@ place:
   name: Basilica of Notre Dame of Fourvière
   address: '8 Pl. de Fourvière, 69005 Lyon, France'
   rating: 4.8
-  userRatingsTotal: 40942
+  userRatingsTotal: 41803
   googleMapsUrl: >-
     https://maps.google.com/?cid=11320866908848754217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       back down via the funicular or the stairways.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

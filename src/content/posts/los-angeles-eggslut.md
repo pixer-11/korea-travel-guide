@@ -3,7 +3,7 @@ title: 'Eggslut: Where to Eat in Los Angeles (4.4★)'
 description: >-
   Eggslut is the egg-sandwich stall inside Grand Central Market at 317 S
   Broadway in Downtown LA, open daily 8am–2pm only — this is breakfast/brunch,
-  not an all-day option. 4.4★ (4,748 reviews) — what visitors say, hours, and
+  not an all-day option. 4.4★ (4,788 reviews) — what visitors say, hours, and
   tips.
 country: United States
 region: Los Angeles
@@ -23,7 +23,7 @@ place:
   name: Eggslut
   address: '317 S Broadway, Los Angeles, CA 90013, USA'
   rating: 4.4
-  userRatingsTotal: 4748
+  userRatingsTotal: 4788
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=9542565228212065267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -100,7 +100,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why Eggslut is worth the line

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: los-angeles-crossroads-kitchen
-srcHash: '89c7b8ce5dfd'
+srcHash: '44b56e389e16'
 title: 洛杉矶吃什么：Crossroads Kitchen（4.6★）
-description: Crossroads Kitchen坐落在西好莱坞的梅尔罗斯大道（Melrose Avenue），是一家由主厨掌舵的纯素餐厅。这里以偏意式风味的植物基料理和精酿鸡尾酒见长，用餐氛围与其说像健康轻食馆，不如说更像一家高档意式小馆。评分4.6★（2,302条评价），本文汇总食客评价、营业时间和实用贴士。
+description: Crossroads Kitchen坐落在西好莱坞的梅尔罗斯大道（Melrose Avenue），是一家由主厨掌舵的纯素餐厅。这里以偏意式风味的植物基料理和精酿鸡尾酒见长，用餐氛围与其说像健康轻食馆，不如说更像一家高档意式小馆。评分4.6★（2,344条评价），本文汇总食客评价、营业时间和实用贴士。
 quickAnswer: Crossroads Kitchen坐落在西好莱坞的梅尔罗斯大道（Melrose Avenue），是一家由主厨掌舵的纯素餐厅。这里以偏意式风味的植物基料理和精酿鸡尾酒见长，用餐氛围与其说像健康轻食馆，不如说更像一家高档意式小馆。想避开周末的人潮，不妨挑工作日来吃晚餐，而且务必提前订位——这家店名气不小，可不是什么无人知晓的宝藏小店。午餐时段为上午11:30–下午2:30（周六、周日上午10:30起），晚餐多数日子下午5:30开始。
 faq:
   - q: 去Crossroads Kitchen用餐需要订位吗？

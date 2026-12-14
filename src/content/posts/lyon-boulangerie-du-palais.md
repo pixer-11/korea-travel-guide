@@ -2,7 +2,7 @@
 title: 'Boulangerie Du Palais: Lyon Travel Guide (4.3★)'
 description: >-
   Boulangerie Du Palais is a budget-friendly, all-day bakery in Lyon's Vieux
-  Lyon district, on Rue du Palais de Justice, open daily 7am–7pm. 4.3★ (1,713
+  Lyon district, on Rue du Palais de Justice, open daily 7am–7pm. 4.3★ (1,746
   reviews) — what visitors say, hours, and tips.
 country: France
 region: Lyon
@@ -21,7 +21,7 @@ place:
   name: Boulangerie Du Palais
   address: '8 Rue du Palais de Justice, 69005 Lyon, France'
   rating: 4.3
-  userRatingsTotal: 1713
+  userRatingsTotal: 1746
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=15945031493632930636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -86,7 +86,7 @@ faq:
       station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

@@ -20,7 +20,7 @@ place:
   name: Café Joyeux
   address: '13 Rue Ferrandière, 69002 Lyon, France'
   rating: 4.8
-  userRatingsTotal: 2085
+  userRatingsTotal: 2269
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=1458731475094009084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -98,7 +98,7 @@ faq:
       Card and cash are both accepted, as at most Lyon cafés.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 ## Why this café stands out
 

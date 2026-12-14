@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: lyon-librairie-passages
-srcHash: '58d9d5330fe6'
+srcHash: 'ee36056945d0'
 title: Librairie Passages书店：里昂旅行指南（4.8★）
-description: Librairie Passages是一家独立书店，位于里昂第二区Rue de Brest 11号，周二至周六营业，周日和周一休息。4.8★（817条评价）——游客怎么说、营业时间与实用建议，一应俱全。
+description: Librairie Passages是一家独立书店，位于里昂第二区Rue de Brest 11号，周二至周六营业，周日和周一休息。4.8★（838条评价）——游客怎么说、营业时间与实用建议，一应俱全。
 quickAnswer: Librairie Passages是一家独立书店，位于里昂第二区Rue de Brest 11号，周二至周六营业，周日和周一休息。建议选在工作日上午10点开门后不久前往，赶在午餐时段的人流之前，这时店内最为清静，逛起书架来也最舒心。预留30到45分钟即可，若喜欢慢慢淘书，不妨多留一些时间。
 faq:
   - q: 怎么去Librairie Passages书店？

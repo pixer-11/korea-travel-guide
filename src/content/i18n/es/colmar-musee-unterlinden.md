@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: colmar-musee-unterlinden
-srcHash: '5b27a9734a29'
+srcHash: 'cd1a9e2dacb0'
 title: 'Museo Unterlinden: guía de viaje de Colmar (4,6★)'
-description: 'El Museo Unterlinden, en Colmar, es el gran museo de arte e historia de la ciudad, instalado en un convento dominico del siglo XIII muy cerca de la Place des Unterlinden, en pleno centro. 4,6★ (5.330 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo Unterlinden, en Colmar, es el gran museo de arte e historia de la ciudad, instalado en un convento dominico del siglo XIII muy cerca de la Place des Unterlinden, en pleno centro. 4,6★ (5.496 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Unterlinden, en Colmar, es el gran museo de arte e historia de la ciudad, instalado en un convento dominico del siglo XIII muy cerca de la Place des Unterlinden, en pleno centro. Abre todos los días excepto los martes, de 9:00 a 18:00, y es realmente popular, así que conviene aprovechar la franja de 9:00 a 10:00 los fines de semana antes de la avalancha de las 11:00. Hay que reservar al menos dos horas; solo el Retablo de Issenheim ya justifica la visita.
 faq: []
 ---

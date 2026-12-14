@@ -1,51 +1,83 @@
 ---
-title: "Bena Traditional Village (Thatched Roof Village): Labuan Bajo Travel Guide"
-description: "Bena Traditional Village, the thatched-roof village near Bajawa in Ngada regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a multi-day Flores overland trip rather than a day trip. 4.6★ (1,454 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Labuan Bajo"
-category: "attraction"
-pubDate: "2026-09-09T07:44:37.955Z"
+title: 'Bena Traditional Village (Thatched Roof Village): Labuan Bajo Travel Guide'
+description: >-
+  Bena Traditional Village, the thatched-roof village near Bajawa in Ngada
+  regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a
+  multi-day Flores overland trip rather than a day trip. 4.6★ (1,489 reviews) —
+  what visitors say, hours, and tips.
+country: Indonesia
+region: Labuan Bajo
+category: attraction
+pubDate: '2026-09-09T07:44:37.955Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/BTV_-_Thatched_roofs_in_Bena_traditional_village%2C_Flores%2C_Indonesia%2C_2019.jpg/3840px-BTV_-_Thatched_roofs_in_Bena_traditional_village%2C_Flores%2C_Indonesia%2C_2019.jpg"
-  credit: "Photo: Josep M. Gracia / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:BTV_-_Thatched_roofs_in_Bena_traditional_village,_Flores,_Indonesia,_2019.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/BTV_-_Thatched_roofs_in_Bena_traditional_village%2C_Flores%2C_Indonesia%2C_2019.jpg/3840px-BTV_-_Thatched_roofs_in_Bena_traditional_village%2C_Flores%2C_Indonesia%2C_2019.jpg
+  credit: 'Photo: Josep M. Gracia / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:BTV_-_Thatched_roofs_in_Bena_traditional_village,_Flores,_Indonesia,_2019.jpg
+  via: act
   focus:
     x: 60
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/1416257722_zArWuxXQqKmRyquP9kVaFigtFPrTB_qV5bccyeNHyPs.jpg"
-    credit: "Photo: Foursquare user content (Bena Traditional Village)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4e4ce9db149563bcf306edd7"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/1416257722_zArWuxXQqKmRyquP9kVaFigtFPrTB_qV5bccyeNHyPs.jpg
+    credit: 'Photo: Foursquare user content (Bena Traditional Village)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4e4ce9db149563bcf306edd7'
 place:
-  id: "ChIJFS0TtJ_esi0RbpzhZhF9kjc"
-  name: "Bena Traditional Village (Thatched Roof Village)"
-  address: "4XFP+892, Unnamed Rd, Tiworiwu, Kec. Jerebuu, Kabupaten Ngada, Nusa Tenggara Tim., Indonesia"
+  id: ChIJFS0TtJ_esi0RbpzhZhF9kjc
+  name: Bena Traditional Village (Thatched Roof Village)
+  address: >-
+    4XFP+892, Unnamed Rd, Tiworiwu, Kec. Jerebuu, Kabupaten Ngada, Nusa Tenggara
+    Tim., Indonesia
   rating: 4.6
-  userRatingsTotal: 1454
-  googleMapsUrl: "https://maps.google.com/?cid=4004400532379769966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1489
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4004400532379769966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -8.8767439
   lng: 120.98589809999999
 tags:
-  - "labuan bajo"
-  - "historic site"
-quickAnswer: "Bena Traditional Village, the thatched-roof village near Bajawa in Ngada regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a multi-day Flores overland trip rather than a day trip. Go in the morning for clearer views of Gunung Inerie looming behind the stone-roofed houses, and budget an hour to walk the site plus travel time either side. It's a well-known stop, so a weekday morning beats a weekend afternoon for fewer tour groups clustering the central courtyard."
+  - labuan bajo
+  - historic site
+quickAnswer: >-
+  Bena Traditional Village, the thatched-roof village near Bajawa in Ngada
+  regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a
+  multi-day Flores overland trip rather than a day trip. Go in the morning for
+  clearer views of Gunung Inerie looming behind the stone-roofed houses, and
+  budget an hour to walk the site plus travel time either side. It's a
+  well-known stop, so a weekday morning beats a weekend afternoon for fewer tour
+  groups clustering the central courtyard.
 faq:
-  - q: "How far is Bena Village from Labuan Bajo?"
-    a: "About 4-5 hours by road, near Bajawa in Ngada regency. It's usually visited as part of a multi-day Flores overland trip, not a day trip from Labuan Bajo."
-  - q: "Is there an entrance fee?"
-    a: "Expect a small donation or ticket fee collected at a booth near the entrance, payable in cash rupiah. No card facilities are available on site."
-  - q: "Do people actually live in Bena?"
-    a: "Yes. It's an active Ngada clan village, not a museum reconstruction. Residents weave ikat, farm nearby terraces, and maintain the ancestral stone markers themselves."
-  - q: "Best time of day to visit?"
-    a: "Morning, before clouds typically build around Gunung Inerie in the early afternoon and obscure the mountain behind the village."
-  - q: "What else is nearby?"
-    a: "Bajawa town for hot springs and markets, plus other traditional villages like Luba and Belaraghi that see fewer visitors but share Bena's stone-roof layout."
+  - q: How far is Bena Village from Labuan Bajo?
+    a: >-
+      About 4-5 hours by road, near Bajawa in Ngada regency. It's usually
+      visited as part of a multi-day Flores overland trip, not a day trip from
+      Labuan Bajo.
+  - q: Is there an entrance fee?
+    a: >-
+      Expect a small donation or ticket fee collected at a booth near the
+      entrance, payable in cash rupiah. No card facilities are available on
+      site.
+  - q: Do people actually live in Bena?
+    a: >-
+      Yes. It's an active Ngada clan village, not a museum reconstruction.
+      Residents weave ikat, farm nearby terraces, and maintain the ancestral
+      stone markers themselves.
+  - q: Best time of day to visit?
+    a: >-
+      Morning, before clouds typically build around Gunung Inerie in the early
+      afternoon and obscure the mountain behind the village.
+  - q: What else is nearby?
+    a: >-
+      Bajawa town for hot springs and markets, plus other traditional villages
+      like Luba and Belaraghi that see fewer visitors but share Bena's
+      stone-roof layout.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-14'
 ---
 
 ## Getting there from Labuan Bajo

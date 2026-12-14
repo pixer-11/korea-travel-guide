@@ -4,7 +4,7 @@ description: >-
   Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean
   in Vieux Lyon, serving generous homestyle French cooking (quenelles,
   andouillette, gratins) in a rustic yellow-toned dining room with exposed
-  rafters. 4.6★ (3,979 reviews) — what visitors say, hours, and tips.
+  rafters. 4.6★ (4,151 reviews) — what visitors say, hours, and tips.
 country: France
 region: Lyon
 category: restaurant
@@ -28,7 +28,7 @@ place:
   name: Les Ventres Jaunes
   address: '1 Pl. Neuve Saint-Jean, 69005 Lyon, France'
   rating: 4.6
-  userRatingsTotal: 3979
+  userRatingsTotal: 4151
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=11086590419234460221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -89,7 +89,7 @@ faq:
       signature choices, alongside a gratin dauphinois to share.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## First impressions

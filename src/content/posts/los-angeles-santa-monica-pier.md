@@ -26,7 +26,7 @@ place:
   name: Santa Monica Pier
   address: '200 Santa Monica Pier, Santa Monica, CA 90401, USA'
   rating: 4.6
-  userRatingsTotal: 135414
+  userRatingsTotal: 136979
   priceLevel: 0
   googleMapsUrl: >-
     https://maps.google.com/?cid=14815172731025329997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -102,7 +102,7 @@ faq:
       fishing license, so you can cast a line off the end rail for free.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 You smell the pier before you see it, funnel cake and salt air, a faint tang of fish from the bait shops under the deck. The wooden boards give slightly under your feet, worn smooth by more than a century of foot traffic, and somewhere below, the Pacific keeps knocking against the pilings. This is Santa Monica Pier, the spot where Route 66 officially ends, and it has the slightly chaotic, layered feel of a place that's been added to, rebuilt, and reinvented since it first opened in 1909.

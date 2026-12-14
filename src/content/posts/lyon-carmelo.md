@@ -21,7 +21,7 @@ place:
   name: Carmelo
   address: '7 Rue Neuve, 69001 Lyon, France'
   rating: 4.8
-  userRatingsTotal: 40360
+  userRatingsTotal: 42209
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=676278453960698726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -94,7 +94,7 @@ faq:
       finish, ideally shared given the portion sizes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 ## Why Carmelo pulls a crowd
 

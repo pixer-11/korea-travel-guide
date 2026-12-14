@@ -1,51 +1,78 @@
 ---
-title: "Jade Buddha Temple: Shanghai Travel Guide (4.7★)"
-description: "Jade Buddha Temple sits on An Yuan Lu in the Putuo/Jing'an area of Shanghai, a working monastery rather than a museum piece, and it stays under the radar compared to the city's bigger sights. 4.7★ (1,010 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Shanghai"
-category: "attraction"
-pubDate: "2026-09-08T14:29:40.734Z"
+title: 'Jade Buddha Temple: Shanghai Travel Guide (4.7★)'
+description: >-
+  Jade Buddha Temple sits on An Yuan Lu in the Putuo/Jing'an area of Shanghai, a
+  working monastery rather than a museum piece, and it stays under the radar
+  compared to the city's bigger sights. 4.7★ (1,111 reviews) — what visitors
+  say, hours, and tips.
+country: China
+region: Shanghai
+category: attraction
+pubDate: '2026-09-08T14:29:40.734Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/%282024%29_Mahavira_Hall%2C_Jade_Buddha_Temple%2C_Shanghai_-_img_04.jpg/1920px-%282024%29_Mahavira_Hall%2C_Jade_Buddha_Temple%2C_Shanghai_-_img_04.jpg"
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:(2024)_Mahavira_Hall,_Jade_Buddha_Temple,_Shanghai_-_img_04.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/%282024%29_Mahavira_Hall%2C_Jade_Buddha_Temple%2C_Shanghai_-_img_04.jpg/1920px-%282024%29_Mahavira_Hall%2C_Jade_Buddha_Temple%2C_Shanghai_-_img_04.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:(2024)_Mahavira_Hall,_Jade_Buddha_Temple,_Shanghai_-_img_04.jpg
   focus:
     x: 50
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/China-Schanghai-Jade_Buddha-Temple-5176573.jpg/3840px-China-Schanghai-Jade_Buddha-Temple-5176573.jpg"
-    credit: "Photo: ermell / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:China-Schanghai-Jade_Buddha-Temple-5176573.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/China-Schanghai-Jade_Buddha-Temple-5176573.jpg/3840px-China-Schanghai-Jade_Buddha-Temple-5176573.jpg
+    credit: 'Photo: ermell / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:China-Schanghai-Jade_Buddha-Temple-5176573.jpg
 place:
-  id: "ChIJY2v3jN9vsjURmJotCOxoanY"
-  name: "Jade Buddha Temple"
-  address: "170 An Yuan Lu, Jing An Qu, China, 200061"
+  id: ChIJY2v3jN9vsjURmJotCOxoanY
+  name: Jade Buddha Temple
+  address: '170 An Yuan Lu, Jing An Qu, China, 200061'
   rating: 4.7
-  userRatingsTotal: 1010
-  googleMapsUrl: "https://maps.google.com/?cid=8532747806965602968&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1111
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8532747806965602968&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 31.241346499999995
   lng: 121.44512060000001
-  phone: "+86 21 6266 3668"
+  phone: +86 21 6266 3668
 tags:
-  - "shanghai"
-  - "historic site"
-quickAnswer: "Jade Buddha Temple sits on An Yuan Lu in the Putuo/Jing'an area of Shanghai, a working monastery rather than a museum piece, and it stays under the radar compared to the city's bigger sights. Give it 60-90 minutes to see both jade statues, the halls, and the vegetarian restaurant. Weekday mornings right after opening are the calmest time to go."
+  - shanghai
+  - historic site
+quickAnswer: >-
+  Jade Buddha Temple sits on An Yuan Lu in the Putuo/Jing'an area of Shanghai, a
+  working monastery rather than a museum piece, and it stays under the radar
+  compared to the city's bigger sights. Give it 60-90 minutes to see both jade
+  statues, the halls, and the vegetarian restaurant. Weekday mornings right
+  after opening are the calmest time to go.
 faq:
-  - q: "Where exactly is Jade Buddha Temple located?"
-    a: "It's at 170 An Yuan Lu, in the Jing'an/Putuo area of Shanghai, a short walk from Jiangning Road station on metro Line 13."
-  - q: "How much time should I plan for a visit?"
-    a: "Budget 60 to 90 minutes to see the main halls and both jade Buddha statues, longer if you stop to eat at the on-site vegetarian restaurant."
-  - q: "Can I take photos of the jade Buddha statues?"
-    a: "Photography is generally restricted inside the halls housing the jade statues, so plan to view rather than photograph them."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekday mornings shortly after opening tend to be calmest. Weekends and the 1st and 15th days of the lunar month draw more worshippers and are busier."
-  - q: "Is there somewhere to eat nearby?"
-    a: "The temple has its own vegetarian restaurant serving Buddhist-style mock-meat dishes; going just before noon or after 1pm usually means a shorter wait."
+  - q: Where exactly is Jade Buddha Temple located?
+    a: >-
+      It's at 170 An Yuan Lu, in the Jing'an/Putuo area of Shanghai, a short
+      walk from Jiangning Road station on metro Line 13.
+  - q: How much time should I plan for a visit?
+    a: >-
+      Budget 60 to 90 minutes to see the main halls and both jade Buddha
+      statues, longer if you stop to eat at the on-site vegetarian restaurant.
+  - q: Can I take photos of the jade Buddha statues?
+    a: >-
+      Photography is generally restricted inside the halls housing the jade
+      statues, so plan to view rather than photograph them.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekday mornings shortly after opening tend to be calmest. Weekends and
+      the 1st and 15th days of the lunar month draw more worshippers and are
+      busier.
+  - q: Is there somewhere to eat nearby?
+    a: >-
+      The temple has its own vegetarian restaurant serving Buddhist-style
+      mock-meat dishes; going just before noon or after 1pm usually means a
+      shorter wait.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-14'
 ---
 Most visitors expect a quiet backstreet shrine and instead find a full working monastery: shaved-headed monks crossing courtyards, incense smoke curling out of a bronze cauldron, chanting drifting from the main hall. This is still an active place of worship, not a roped-off relic, and that changes how you should move through it.
 

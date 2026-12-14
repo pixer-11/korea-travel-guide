@@ -3,7 +3,7 @@ title: 'Los Angeles County Arboretum & Botanic Garden: Travel Guide'
 description: >-
   The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks
   roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the
-  "Fantasy Island" lagoon. 4.8★ (5,635 reviews) — what visitors say, hours, and
+  "Fantasy Island" lagoon. 4.8★ (5,710 reviews) — what visitors say, hours, and
   tips.
 country: United States
 region: Los Angeles
@@ -30,7 +30,7 @@ place:
   name: Los Angeles County Arboretum & Botanic Garden
   address: '301 N Baldwin Ave, Arcadia, CA 91007, USA'
   rating: 4.8
-  userRatingsTotal: 5635
+  userRatingsTotal: 5710
   googleMapsUrl: >-
     https://maps.google.com/?cid=3586761276285025904&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       restaurants are a short drive away for a meal after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

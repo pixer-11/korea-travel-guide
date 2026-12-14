@@ -8,10 +8,11 @@ region: Lombok
 category: hidden-gem
 pubDate: '2026-07-23T07:20:43.655Z'
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/12732623_mx0L7xCJHbQquCdde81tL0cgKOh9h5wJvSwIOjEUMoo.jpg"
-    credit: "Photo: Foursquare user content (Bukit Meresek)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/55e03552498e7d18077f6f8b"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/12732623_mx0L7xCJHbQquCdde81tL0cgKOh9h5wJvSwIOjEUMoo.jpg
+    credit: 'Photo: Foursquare user content (Bukit Meresek)'
+    license: foursquare
+    source: 'https://foursquare.com/v/55e03552498e7d18077f6f8b'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Merese.jpg/1920px-Merese.jpg
@@ -28,7 +29,7 @@ place:
     Jl. Kuta Lombok, Kuta, Kec. Pujut, Kabupaten Lombok Tengah, Nusa Tenggara
     Bar. 83573, Indonesia
   rating: 4.7
-  userRatingsTotal: 8947
+  userRatingsTotal: 9120
   googleMapsUrl: >-
     https://maps.google.com/?cid=1120541612260231372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +82,7 @@ faq:
       all a short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-14'
 galleryAddedOn: '2026-11-01'
 ---
 

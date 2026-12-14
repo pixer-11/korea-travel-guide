@@ -2,7 +2,7 @@
 title: 'Librairie Passages: Lyon Travel Guide (4.8★)'
 description: >-
   Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd
-  arrondissement, open Tuesday to Saturday, closed Sunday and Monday. 4.8★ (817
+  arrondissement, open Tuesday to Saturday, closed Sunday and Monday. 4.8★ (838
   reviews) — what visitors say, hours, and tips.
 country: France
 region: Lyon
@@ -21,7 +21,7 @@ place:
   name: Librairie Passages
   address: '11 Rue de Brest, 69002 Lyon, France'
   rating: 4.8
-  userRatingsTotal: 817
+  userRatingsTotal: 838
   googleMapsUrl: >-
     https://maps.google.com/?cid=3635519391788785155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       or photography titles.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

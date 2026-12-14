@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lombok-vandal-restaurant-elevated-global-street-food
-srcHash: '8675d258e9f8'
+srcHash: '2ba1c8924b0b'
 title: 'Vandal Restaurant (Kuta, Lombok): carta, horarios y horas tranquilas'
 description: 'Comida callejera de inspiración global en Jl. Raya Kuta, Kuta Lombok: qué pedir, horarios, las horas más tranquilas y cómo llegar desde los alojamientos.'
 quickAnswer: Vandal Restaurant es una cocina de comida callejera de inspiración global situada en Jl. Raya Kuta, en Kuta Lombok, a poca distancia a pie o en moto desde la mayoría de los alojamientos de la zona. Tiene una calificación de 4.7 sobre 243 reseñas y resulta ideal para una cena tranquila antes o después de explorar las playas de Kuta. Lo mejor es ir a primera hora de la tarde en un día de semana, cuando el ambiente es más calmado y la cocina ofrece sus platos más frescos.
@@ -22,7 +22,7 @@ faq:
 
 La escena gastronómica de Kuta Lombok está dominada por warungs de playa y cafés de surfistas con menús de bowls de smoothie y nasi goreng, así que una cocina construida en torno a la idea de "comida callejera global con un toque elevado" destaca por sí sola. Vandal Restaurant se inspira en los puestos hawker, los mercados nocturnos y las parrillas callejeras de Asia y más allá, y luego presenta esos platos con un acabado más refinado: piense en versiones propias de satay, bao, tacos o clásicos de barra de fideos, más que en un menú centrado en una sola cocina nacional.
 
-Con una calificación de 4.7 sobre 243 reseñas, el restaurante se ha ganado una clientela fiel sin convertirse en un destino masivo para turistas, lo que mantiene un ambiente agradable incluso durante los meses de mayor afluencia en la temporada seca de Lombok (aproximadamente de mayo a septiembre).
+Con una calificación de 4.8 sobre 243 reseñas, el restaurante se ha ganado una clientela fiel sin convertirse en un destino masivo para turistas, lo que mantiene un ambiente agradable incluso durante los meses de mayor afluencia en la temporada seca de Lombok (aproximadamente de mayo a septiembre).
 
 ## Cómo llegar
 

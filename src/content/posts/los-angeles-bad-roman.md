@@ -28,8 +28,8 @@ place:
   id: ChIJxZ7z6Y27woARW2zeBgk1QKk
   name: Bad Roman
   address: '267 N Canon Dr, Beverly Hills, CA 90210, USA'
-  rating: 4.4
-  userRatingsTotal: 54
+  rating: 4.3
+  userRatingsTotal: 115
   googleMapsUrl: >-
     https://maps.google.com/?cid=12195806103805520987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       fullest, highest-energy crowd.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why Bad Roman Stands Out

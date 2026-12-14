@@ -34,7 +34,7 @@ place:
     MCV5+G84 Air Terjun Sendang Gile, Jl. Pariwisata, Senaru, Kec. Bayan,
     Kabupaten Lombok Utara, Nusa Tenggara Bar. 83354, Indonesia
   rating: 4.6
-  userRatingsTotal: 2139
+  userRatingsTotal: 2209
   googleMapsUrl: >-
     https://maps.google.com/?cid=2425472839840663091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -84,7 +84,7 @@ faq:
       car or motorbike from Senggigi, the airport, or take a boat to Bangsal
       then arrange onward transport, or join an organized Rinjani-area day tour.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 ## Why go
 

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: los-angeles-el-pueblo-de-los-angeles-historical-monument
-srcHash: '02934181623f'
+srcHash: 'f5bc199695c4'
 title: 洛杉矶王后镇历史古迹（El Pueblo de Los Ángeles Historical Monument）：洛杉矶旅行指南
-description: 洛杉矶王后镇历史古迹占地44英亩，是这座城市的发源地，奥维拉街（Olvera Street）的集市摊位是其核心，距市中心联合车站（Union Station）仅几步之遥。4.5星（1,529条评价）——游客怎么说、开放时间与实用建议，一应俱全。
+description: 洛杉矶王后镇历史古迹占地44英亩，是这座城市的发源地，奥维拉街（Olvera Street）的集市摊位是其核心，距市中心联合车站（Union Station）仅几步之遥。4.5星（1,536条评价）——游客怎么说、开放时间与实用建议，一应俱全。
 quickAnswer: 洛杉矶王后镇历史古迹占地44英亩，是这座城市的发源地，核心是奥维拉街的集市摊位，距市中心联合车站仅几步之遥。这里每天早上8点到晚上10点开放，免费闲逛。建议工作日早上8点到9点前往，届时砖石步道上几乎空无一人；周末中午到傍晚人潮拥挤，最好避开。
 faq:
   - q: 开放时间是几点？

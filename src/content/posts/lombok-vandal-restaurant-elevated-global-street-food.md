@@ -1,6 +1,9 @@
 ---
 title: 'Vandal Restaurant, Kuta Lombok: Menu, Hours and Quiet Times'
-description: 'Globally inspired street food on Jl. Raya Kuta, Kuta Lombok: what to order, opening hours, the quieter hours to walk in, and how to get there from the guesthouses.'
+description: >-
+  Globally inspired street food on Jl. Raya Kuta, Kuta Lombok: what to order,
+  opening hours, the quieter hours to walk in, and how to get there from the
+  guesthouses.
 country: Indonesia
 region: Lombok
 category: restaurant
@@ -12,8 +15,8 @@ place:
   address: >-
     Vandal Restaurant. Jl. Raya Kuta, Kuta, Kec. Pujut, Kabupaten Lombok Tengah,
     Kuta, Kec. Pujut, Lombok, Nusa Tenggara Bar. 83573, Indonesia
-  rating: 4.7
-  userRatingsTotal: 253
+  rating: 4.8
+  userRatingsTotal: 454
   googleMapsUrl: >-
     https://maps.google.com/?cid=4645156415667221947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,14 +97,14 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go
 
 Kuta Lombok's food scene is dominated by beach warungs and surf-cafe menus of smoothie bowls and nasi goreng, so a kitchen built around "elevated global street food" stands out. Vandal Restaurant takes cues from hawker stalls, night markets, and roadside grills across Asia and beyond, then plates them with a bit more polish, think dishes that riff on satay, bao, tacos, or noodle-bar classics rather than a single-cuisine menu.
 
-With a 4.7 rating across 243 reviews, it's built a loyal following without becoming a mass-tourist stop, which keeps the room comfortable even during Lombok's busier dry-season months (roughly May to September).
+With a 4.8 rating across 243 reviews, it's built a loyal following without becoming a mass-tourist stop, which keeps the room comfortable even during Lombok's busier dry-season months (roughly May to September).
 
 ## Getting there
 

@@ -14,7 +14,7 @@ place:
   name: Urth Caffe
   address: '459 S Hewitt St, Los Angeles, CA 90013, USA'
   rating: 4.5
-  userRatingsTotal: 5835
+  userRatingsTotal: 5906
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=6200198368856357791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -68,7 +68,7 @@ faq:
       shops, and murals worth exploring after your coffee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 photoless: true
 ---
 ## Why go

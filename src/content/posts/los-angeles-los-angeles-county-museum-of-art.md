@@ -3,7 +3,7 @@ title: 'Los Angeles County Museum of Art: Travel Guide (4.6★)'
 description: >-
   LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad
   Contemporary Art Museum and the iconic Urban Light lamppost installation out.
-  4.6★ (21,123 reviews) — what visitors say, hours, and tips.
+  4.6★ (21,406 reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -22,7 +22,7 @@ place:
   name: Los Angeles County Museum of Art
   address: '5905 Wilshire Blvd, Los Angeles, CA 90036, USA'
   rating: 4.6
-  userRatingsTotal: 21123
+  userRatingsTotal: 21406
   googleMapsUrl: >-
     https://maps.google.com/?cid=43656234719264311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       No — the lamppost installation sits outside the paid galleries, right
       along Wilshire Boulevard, and is visible and free to walk through anytime.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 You see it before you park: rows of restored cast-iron lampposts glowing amber even at midday, planted in neat grids on a gravel lot. This is Chris Burden's *Urban Light*, and it's the reason half the Instagram photos of Los Angeles exist. It's also free to walk through, visible right from the Wilshire Boulevard sidewalk, no ticket required.

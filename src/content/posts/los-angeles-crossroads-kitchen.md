@@ -4,7 +4,7 @@ description: >-
   Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West
   Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and
   a dining room that feels more like an upscale Italian bistro than a
-  health-food café. 4.6★ (2,302 reviews) — what visitors say, hours, and tips.
+  health-food café. 4.6★ (2,344 reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: restaurant
@@ -22,7 +22,7 @@ place:
   name: Crossroads Kitchen
   address: '8284 Melrose Ave, Los Angeles, CA 90046, USA'
   rating: 4.6
-  userRatingsTotal: 2302
+  userRatingsTotal: 2344
   googleMapsUrl: >-
     https://maps.google.com/?cid=17071589569411199296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -37,6 +37,7 @@ place:
     - 'Friday: 11:30 AM – 2:30 PM, 5:30 – 10:00 PM'
     - 'Saturday: 10:30 AM – 2:30 PM, 5:00 – 10:00 PM'
     - 'Sunday: 10:30 AM – 2:30 PM, 5:00 – 9:00 PM'
+  priceLevel: 3
 tags:
   - los angeles
   - vegetarian
@@ -72,7 +73,7 @@ faq:
       person for shared starters, a pasta main, and a cocktail or glass of wine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why Crossroads Kitchen stands out

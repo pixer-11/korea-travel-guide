@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: lyon-boulangerie-du-palais
-srcHash: 'e9a313908ebd'
+srcHash: '5f3e0909191d'
 title: Boulangerie Du Palais：里昂旅行指南（4.3★）
-description: Boulangerie Du Palais 是里昂老城区（Vieux Lyon）一家亲民实惠、全天营业的面包店，位于法院街（Rue du Palais de Justice），每日 7:00–19:00 营业。4.3★（1,713 条评价）——游客怎么说、营业时间及实用建议，一文看懂。
+description: Boulangerie Du Palais 是里昂老城区（Vieux Lyon）一家亲民实惠、全天营业的面包店，位于法院街（Rue du Palais de Justice），每日 7:00–19:00 营业。4.3★（1,746 条评价）——游客怎么说、营业时间及实用建议，一文看懂。
 quickAnswer: Boulangerie Du Palais 是里昂老城区（Vieux Lyon）一家亲民实惠、全天营业的面包店，位于法院街（Rue du Palais de Justice），每日 7:00–19:00 营业。工作日刚开门时（7点到8点）人最少，周末则建议17点以后再去——务必避开周末10点到16点这段排队高峰。这里有各式糕点、水果挞、面包、披萨饼和三明治，方便带走，坐在河边慢慢享用。
 faq:
   - q: 营业时间是几点到几点？

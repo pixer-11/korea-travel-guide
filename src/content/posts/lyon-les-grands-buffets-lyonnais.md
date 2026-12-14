@@ -3,7 +3,7 @@ title: 'Les Grands Buffets Lyonnais: Where to Eat in Lyon (4.3★)'
 description: >-
   Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling
   all-you-can-eat spread of Lyonnais classics — charcuterie, quenelles, cheese,
-  roasts and desserts — at a set price. 4.3★ (5,098 reviews) — what visitors
+  roasts and desserts — at a set price. 4.3★ (5,825 reviews) — what visitors
   say, hours, and tips.
 country: France
 region: Lyon
@@ -22,8 +22,8 @@ place:
   name: Les Grands Buffets Lyonnais
   address: '22 Rue du Bœuf, 69005 Lyon, France'
   rating: 4.3
-  userRatingsTotal: 5098
-  priceLevel: 3
+  userRatingsTotal: 5825
+  priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=17112452330235956708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       few minutes through the old town streets to Rue du Bœuf.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

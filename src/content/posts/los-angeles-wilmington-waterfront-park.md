@@ -4,7 +4,7 @@ description: >-
   Wilmington Waterfront Park is a 30-acre green space along the Wilmington
   waterfront, open daily 5am–11pm, best visited in the early morning or late
   afternoon when the light softens the industrial skyline and the playgrounds
-  are quieter. 4.4★ (1,577 reviews) — what visitors say, hours, and tips.
+  are quieter. 4.4★ (1,584 reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -22,7 +22,7 @@ place:
   name: Wilmington Waterfront Park
   address: 'W C St, Wilmington, CA 90744, USA'
   rating: 4.4
-  userRatingsTotal: 1577
+  userRatingsTotal: 1584
   googleMapsUrl: >-
     https://maps.google.com/?cid=10400473368098092998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -69,7 +69,7 @@ faq:
       industrial setting, driving or rideshare is more practical for most
       visitors.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

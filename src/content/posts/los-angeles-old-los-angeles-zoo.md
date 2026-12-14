@@ -3,7 +3,7 @@ title: 'Old Los Angeles Zoo: Travel Guide (4.6★)'
 description: >-
   The Old Los Angeles Zoo is a free, open-air ruin site inside Griffith Park
   where you can walk right into the cracked, graffiti-layered concrete grottoes
-  that housed animals from 1912 until the zoo closed in 1966. 4.6★ (1,513
+  that housed animals from 1912 until the zoo closed in 1966. 4.6★ (1,524
   reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
@@ -19,16 +19,20 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Dick%2C_singe_du_zoo_de_Los_Angeles_%28devant_un_standard_t%C3%A9l%C3%A9phonique%29_%28Pacific%29_-_btv1b53207414w.jpg/3840px-Dick%2C_singe_du_zoo_de_Los_Angeles_%28devant_un_standard_t%C3%A9l%C3%A9phonique%29_%28Pacific%29_-_btv1b53207414w.jpg
-    credit: 'Photo: Pacific and Atlantic (Agence photographique). / Wikimedia Commons (Public domain)'
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Dick%2C_singe_du_zoo_de_Los_Angeles_%28devant_un_standard_t%C3%A9l%C3%A9phonique%29_%28Pacific%29_-_btv1b53207414w.jpg/3840px-Dick%2C_singe_du_zoo_de_Los_Angeles_%28devant_un_standard_t%C3%A9l%C3%A9phonique%29_%28Pacific%29_-_btv1b53207414w.jpg
+    credit: >-
+      Photo: Pacific and Atlantic (Agence photographique). / Wikimedia Commons
+      (Public domain)
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Dick,_singe_du_zoo_de_Los_Angeles_(devant_un_standard_t%C3%A9l%C3%A9phonique)_(Pacific)_-_btv1b53207414w.jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Dick,_singe_du_zoo_de_Los_Angeles_(devant_un_standard_t%C3%A9l%C3%A9phonique)_(Pacific)_-_btv1b53207414w.jpg
 place:
   id: ChIJoeH4cobAwoARtbdnxFol0VU
   name: Old Los Angeles Zoo
   address: '4801 Griffith Park Dr, Los Angeles, CA 90027, USA'
   rating: 4.6
-  userRatingsTotal: 1513
+  userRatingsTotal: 1524
   googleMapsUrl: >-
     https://maps.google.com/?cid=6183764835128817589&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +101,7 @@ faq:
       within a short walk or drive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 ## Why go
 

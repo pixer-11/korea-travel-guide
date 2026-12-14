@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: lyon-les-ventres-jaunes
-srcHash: '7e5bf43929e8'
+srcHash: '08e3ea07c508'
 title: 莱旺特茹恩（Les Ventres Jaunes）：里昂美食指南（4.6★）
-description: 莱旺特茹恩（Les Ventres Jaunes）是一家位于里昂老城（Vieux Lyon）新圣让广场（Place Neuve Saint-Jean）的"布匈"（bouchon）风格餐厅，主打分量十足的法式家常菜（如肉丸、安杜耶特香肠、焗烤菜），用餐环境古朴，黄色调墙面配裸露横梁。4.6★（3,979条评价）——看看食客怎么说，附营业时间与实用建议。
+description: 莱旺特茹恩（Les Ventres Jaunes）是一家位于里昂老城（Vieux Lyon）新圣让广场（Place Neuve Saint-Jean）的"布匈"（bouchon）风格餐厅，主打分量十足的法式家常菜（如肉丸、安杜耶特香肠、焗烤菜），用餐环境古朴，黄色调墙面配裸露横梁。4.6★（4,151条评价）——看看食客怎么说，附营业时间与实用建议。
 quickAnswer: 莱旺特茹恩（Les Ventres Jaunes）是一家位于里昂老城（Vieux Lyon）新圣让广场（Place Neuve Saint-Jean）的"布匈"（bouchon）风格餐厅，供应分量十足的法式家常菜（如肉丸、安杜耶特香肠、焗烤菜），室内装潢古朴，黄色调墙面搭配裸露横梁。餐厅每天营业，中午11:30至下午2:30，晚上6:30至10:30，人气很旺，几乎场场爆满，建议提前订位，或是掐着开门时间到店。价位中等，周末从中午到晚上10点几乎座无虚席。
 faq:
   - q: 需要提前订位吗？

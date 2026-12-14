@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: labuan-bajo-bena-traditional-village-thatched-roof-village
-srcHash: 'c4bb3afa1585'
+srcHash: '9ea8659a3fd0'
 title: 'Aldea Tradicional de Bena (la aldea de techos de paja): Guía de Viaje de Labuan Bajo'
-description: 'La Aldea Tradicional de Bena, con sus techos de paja cerca de Bajawa en el distrito de Ngada, se encuentra a unas 4-5 horas por carretera desde Labuan Bajo, por lo que conviene incluirla como parada dentro de un recorrido de varios días por Flores y no como excursión de un día. 4.6★ (1.454 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Aldea Tradicional de Bena, con sus techos de paja cerca de Bajawa en el distrito de Ngada, se encuentra a unas 4-5 horas por carretera desde Labuan Bajo, por lo que conviene incluirla como parada dentro de un recorrido de varios días por Flores y no como excursión de un día. 4.6★ (1.489 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Aldea Tradicional de Bena, con sus techos de paja cerca de Bajawa en el distrito de Ngada, se encuentra a unas 4-5 horas por carretera desde Labuan Bajo, por lo que conviene incluirla como parada dentro de un recorrido de varios días por Flores y no como excursión de un día. Conviene ir por la mañana, cuando las vistas del Gunung Inerie que se alza detrás de las casas de techo de piedra son más claras, y hay que calcular una hora para recorrer el sitio, además del tiempo de traslado de ida y vuelta. Se trata de una parada muy conocida, así que una mañana de entre semana resulta mejor que una tarde de fin de semana, ya que hay menos grupos turísticos concentrados en el patio central.
 faq:
   - q: ¿A qué distancia está la Aldea de Bena desde Labuan Bajo?

@@ -1,45 +1,54 @@
 ---
-title: "Sri Veeramakaliamman Temple: Little India Travel Guide"
-description: "Sri Veeramakaliamman Temple sits on Serangoon Road in Little India, its gopuram tower crowded with painted figures of Kali and her fierce retinue visible from the street. 4.6★ (9,093 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Little India"
-category: "attraction"
-pubDate: "2026-09-09T07:47:14.103Z"
+title: 'Sri Veeramakaliamman Temple: Little India Travel Guide'
+description: >-
+  Sri Veeramakaliamman Temple sits on Serangoon Road in Little India, its
+  gopuram tower crowded with painted figures of Kali and her fierce retinue
+  visible from the street. 4.6★ (9,176 reviews) — what visitors say, hours, and
+  tips.
+country: Singapore
+region: Little India
+category: attraction
+pubDate: '2026-09-09T07:47:14.103Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2813%29.jpg/3840px-2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2813%29.jpg"
-  credit: "Photo: Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Little_India,_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_(13).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2813%29.jpg/3840px-2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2813%29.jpg
+  credit: 'Photo: Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:2016_Singapur,_Little_India,_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_(13).jpg
+  via: act
   focus:
     x: 50
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2824%29.jpg/3840px-2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2824%29.jpg"
-    credit: "Photo: Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Little_India,_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_(24).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2824%29.jpg/3840px-2016_Singapur%2C_Little_India%2C_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_%2824%29.jpg
+    credit: 'Photo: Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:2016_Singapur,_Little_India,_%C5%9Awi%C4%85tynia_Sri_Veeramakaliamman_(24).jpg
 place:
-  id: "ChIJ8zLPY8cZ2jEROE-GeGiS7GQ"
-  name: "Sri Veeramakaliamman Temple"
-  address: "141 Serangoon Rd, Singapore 218042"
+  id: ChIJ8zLPY8cZ2jEROE-GeGiS7GQ
+  name: Sri Veeramakaliamman Temple
+  address: '141 Serangoon Rd, Singapore 218042'
   rating: 4.6
-  userRatingsTotal: 9093
-  googleMapsUrl: "https://maps.google.com/?cid=7272348475692830520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 9176
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7272348475692830520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3078878
   lng: 103.85248
-  phone: "+65 6295 4538"
+  phone: +65 6295 4538
   openingHours:
-    - "Monday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
-    - "Tuesday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
-    - "Wednesday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
-    - "Thursday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
-    - "Friday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
-    - "Saturday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
-    - "Sunday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM"
+    - 'Monday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
+    - 'Tuesday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
+    - 'Wednesday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
+    - 'Thursday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
+    - 'Friday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
+    - 'Saturday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
+    - 'Sunday: 5:30 AM – 12:00 PM, 5:00 – 9:00 PM'
   busyness:
-    updated: 2026-09-09
+    updated: 2026-09-09T00:00:00.000Z
     weekdayBusy:
       - 19
       - 20
@@ -51,24 +60,43 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_51473753694765472d454f52456a325a633859504c7a384a496843"
+    venueId: ven_51473753694765472d454f52456a325a633859504c7a384a496843
 tags:
-  - "little india"
-  - "historic site"
-quickAnswer: "Sri Veeramakaliamman Temple sits on Serangoon Road in Little India, its gopuram tower crowded with painted figures of Kali and her fierce retinue visible from the street. It's open daily 5:30am–12pm and 5–9pm, and weekends between 9am and 9pm draw the heaviest crowds, so a weekday morning entry is your best bet for a slower look. Entry is free, you leave your shoes at the racks by the entrance, and twenty to thirty minutes is enough for a first visit."
+  - little india
+  - historic site
+quickAnswer: >-
+  Sri Veeramakaliamman Temple sits on Serangoon Road in Little India, its
+  gopuram tower crowded with painted figures of Kali and her fierce retinue
+  visible from the street. It's open daily 5:30am–12pm and 5–9pm, and weekends
+  between 9am and 9pm draw the heaviest crowds, so a weekday morning entry is
+  your best bet for a slower look. Entry is free, you leave your shoes at the
+  racks by the entrance, and twenty to thirty minutes is enough for a first
+  visit.
 faq:
-  - q: "Is there an entrance fee for Sri Veeramakaliamman Temple?"
-    a: "No, entry is free. Donation boxes are available near the shrines if you'd like to contribute, but it's optional."
-  - q: "What are the opening hours?"
-    a: "The temple is open daily from 5:30am to 12pm and again from 5pm to 9pm. It's closed to visitors during the midday gap, so plan around it."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekends from 9am to 9pm are the busiest stretch. A weekday morning shortly after opening is your best chance at a quieter visit."
-  - q: "How do I get there?"
-    a: "The temple is at 141 Serangoon Road, a short walk from Little India MRT station, served by the Downtown and North East lines."
-  - q: "What should I wear, and do I need to remove my shoes?"
-    a: "Cover your shoulders and knees, and leave your shoes at the racks by the entrance before entering. Some temples nearby offer loan sarongs if you arrive underdressed, so ask at the counter."
+  - q: Is there an entrance fee for Sri Veeramakaliamman Temple?
+    a: >-
+      No, entry is free. Donation boxes are available near the shrines if you'd
+      like to contribute, but it's optional.
+  - q: What are the opening hours?
+    a: >-
+      The temple is open daily from 5:30am to 12pm and again from 5pm to 9pm.
+      It's closed to visitors during the midday gap, so plan around it.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekends from 9am to 9pm are the busiest stretch. A weekday morning
+      shortly after opening is your best chance at a quieter visit.
+  - q: How do I get there?
+    a: >-
+      The temple is at 141 Serangoon Road, a short walk from Little India MRT
+      station, served by the Downtown and North East lines.
+  - q: 'What should I wear, and do I need to remove my shoes?'
+    a: >-
+      Cover your shoulders and knees, and leave your shoes at the racks by the
+      entrance before entering. Some temples nearby offer loan sarongs if you
+      arrive underdressed, so ask at the counter.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-14'
 ---
 You spot the tower before you spot the street number. The gopuram over the entrance is stacked with tiers of brightly painted figures, Kali at the center flanked by her guardians, repainted often enough that the colors stay saturated rather than faded. It rises straight out of the shophouse line on Serangoon Road, no plaza or setback in front of it, so the scale hits you at close range.
 

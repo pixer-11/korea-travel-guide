@@ -2,7 +2,7 @@
 title: 'The Getty: Los Angeles Travel Guide (4.8★)'
 description: >-
   The Getty Center in Brentwood is free to enter (you only pay for parking),
-  open Tuesday–Sunday, and best tackled in a half to full day. 4.8★ (37,386
+  open Tuesday–Sunday, and best tackled in a half to full day. 4.8★ (38,003
   reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
@@ -19,7 +19,7 @@ place:
   name: The Getty
   address: '1200 Getty Center Dr, Los Angeles, CA 90049, USA'
   rating: 4.8
-  userRatingsTotal: 37386
+  userRatingsTotal: 38003
   googleMapsUrl: >-
     https://maps.google.com/?cid=15742414248244587045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       The Getty Center sits in Brentwood near the 405 Freeway, making it easy to
       pair with stops in Westwood or Santa Monica on the same day.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

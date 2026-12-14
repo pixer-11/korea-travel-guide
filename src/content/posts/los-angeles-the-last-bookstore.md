@@ -3,7 +3,7 @@ title: 'The Last Bookstore: Los Angeles Travel Guide (4.7★)'
 description: >-
   The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring
   St in Downtown LA's Historic Core — come for the spiral book tunnel, the
-  vault-turned-horror-room, and floors of used and new titles. 4.7★ (12,885
+  vault-turned-horror-room, and floors of used and new titles. 4.7★ (13,048
   reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
@@ -28,7 +28,7 @@ place:
   name: The Last Bookstore
   address: '453 S Spring St Ground Floor, Los Angeles, CA 90013, USA'
   rating: 4.7
-  userRatingsTotal: 12885
+  userRatingsTotal: 13048
   googleMapsUrl: >-
     https://maps.google.com/?cid=9624651140695632181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       Broadway's historic theater row are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

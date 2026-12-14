@@ -1,9 +1,9 @@
 ---
-title: 'Hollyhock House: Los Angeles Travel Guide (4.5★)'
+title: 'Hollyhock House: Los Angeles Travel Guide (4.6★)'
 description: >-
   Hollyhock House, Frank Lloyd Wright's 1921 residence for oilwoman Aline
   Barnsdall, sits atop Barnsdall Art Park in East Hollywood and is only open
-  Thursday through Saturday, 11am–4pm. 4.5★ (663 reviews) — what visitors say,
+  Thursday through Saturday, 11am–4pm. 4.6★ (686 reviews) — what visitors say,
   hours, and tips.
 country: United States
 region: Los Angeles
@@ -26,8 +26,8 @@ place:
   id: ChIJlVSJZ6nAwoARgCGyrTbgNbw
   name: Hollyhock House
   address: '4800 Hollywood Blvd, Los Angeles, CA 90027, USA'
-  rating: 4.5
-  userRatingsTotal: 663
+  rating: 4.6
+  userRatingsTotal: 686
   googleMapsUrl: >-
     https://maps.google.com/?cid=13561992378343104896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       combine with a Hollywood or Los Feliz day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

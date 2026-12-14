@@ -30,7 +30,7 @@ place:
   name: Hollywood Walk of Fame
   address: 'Hollywood Boulevard, Vine St, Los Angeles, CA 90028, USA'
   rating: 4
-  userRatingsTotal: 62010
+  userRatingsTotal: 62578
   googleMapsUrl: >-
     https://maps.google.com/?cid=9617251667960198462&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -107,7 +107,7 @@ faq:
       stars with a movie-palace tour or a shaded shopping break.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 The first thing you notice isn't a star. It's the noise. Costumed Spider-Men heckling for tips, a guy with a boombox doing sidewalk spins, tour buses idling exhaust into the marine layer. Somewhere under all that commotion, pink terrazzo squares with brass-rimmed stars stretch for blocks, and it takes a second before your eyes adjust and you start reading names instead of dodging elbows.
 

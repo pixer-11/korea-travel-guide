@@ -3,7 +3,7 @@ title: 'Jardin des Curiosités: Lyon Travel Guide (4.7★)'
 description: >-
   Jardin des Curiosités is a small hilltop garden in Lyon's Fourvière district
   (8 Pl. de l'Abbé Larue, 69005) with sweeping views over the Saône and the
-  city's rooftops. 4.7★ (2,126 reviews) — what visitors say, hours, and tips.
+  city's rooftops. 4.7★ (2,166 reviews) — what visitors say, hours, and tips.
 country: France
 region: Lyon
 category: attraction
@@ -20,7 +20,7 @@ place:
   name: Jardin des Curiosités
   address: '8 Pl. de l''Abbé Larue, 69005 Lyon, France'
   rating: 4.7
-  userRatingsTotal: 2126
+  userRatingsTotal: 2166
   googleMapsUrl: >-
     https://maps.google.com/?cid=15382980180789122899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       It sits right on the slope between Vieux Lyon and the Fourvière basilica,
       making it an easy add-on to a traboules walk or a basilica visit.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

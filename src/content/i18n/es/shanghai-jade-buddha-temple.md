@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: shanghai-jade-buddha-temple
-srcHash: 'dd6f8fd47a6b'
+srcHash: 'e2090d387655'
 title: 'Templo del Buda de Jade: guía de viaje de Shanghái (4,7★)'
-description: 'El Templo del Buda de Jade se encuentra en An Yuan Lu, en la zona de Putuo/Jing''an de Shanghái, y funciona como monasterio activo más que como pieza de museo, por lo que pasa desapercibido frente a las grandes atracciones de la ciudad. 4,7★ (1.010 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Templo del Buda de Jade se encuentra en An Yuan Lu, en la zona de Putuo/Jing''an de Shanghái, y funciona como monasterio activo más que como pieza de museo, por lo que pasa desapercibido frente a las grandes atracciones de la ciudad. 4,7★ (1.111 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo del Buda de Jade se encuentra en An Yuan Lu, en la zona de Putuo/Jing'an de Shanghái, y funciona como monasterio activo más que como pieza de museo, por lo que pasa desapercibido frente a las grandes atracciones de la ciudad. Conviene reservar entre 60 y 90 minutos para ver las dos estatuas de jade, los salones y el restaurante vegetariano. Las mañanas de entre semana, justo tras la apertura, son el momento más tranquilo para visitarlo.
 faq:
   - q: ¿Dónde se encuentra exactamente el Templo del Buda de Jade?

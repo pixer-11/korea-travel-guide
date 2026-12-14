@@ -2,7 +2,7 @@
 title: 'Grand Central Market: Los Angeles Travel Guide (4.5★)'
 description: >-
   Grand Central Market is a 1917 food hall on Broadway in Downtown LA, packed
-  with dozens of vendors from tacos to ramen to fresh oysters. 4.5★ (37,031
+  with dozens of vendors from tacos to ramen to fresh oysters. 4.5★ (37,230
   reviews) — what visitors say, hours, and tips.
 country: United States
 region: Los Angeles
@@ -23,7 +23,7 @@ place:
   name: Grand Central Market
   address: '317 S Broadway, Los Angeles, CA 90013, USA'
   rating: 4.5
-  userRatingsTotal: 37031
+  userRatingsTotal: 37230
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=5232425194551170008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -93,7 +93,7 @@ faq:
       Yes — it's a budget-friendly food hall overall, with most dishes priced
       like casual street food rather than a sit-down restaurant.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-14'
 ---
 
 ## Why go

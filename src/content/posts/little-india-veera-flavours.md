@@ -29,7 +29,7 @@ place:
   name: Veera Flavours
   address: '41 Kerbau Rd, Singapore 219170'
   rating: 4.7
-  userRatingsTotal: 2026
+  userRatingsTotal: 2124
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=1794496954012700813&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -101,7 +101,7 @@ faq:
       Campbell Lane's flower stalls, the Sri Veeramakaliamman Temple, and Tekka
       Centre hawker market are all within a 5-10 minute walk.
 aiGenerated: true
-updatedDate: '2026-09-08'
+updatedDate: '2026-12-14'
 ---
 
 ## Why Veera Flavours

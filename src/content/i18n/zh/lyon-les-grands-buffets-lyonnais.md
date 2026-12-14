@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: lyon-les-grands-buffets-lyonnais
-srcHash: '7e8b88332067'
+srcHash: '71f209363383'
 title: 里昂大餐台（Les Grands Buffets Lyonnais）：里昂美食指南（4.3★）
-description: 里昂大餐台（Les Grands Buffets Lyonnais）位于老里昂（Vieux Lyon）的布夫街（Rue du Bœuf），是一家自助餐厅，汇集熟食冷盘、法式鱼肉丸、奶酪、烤肉和甜点等里昂经典菜式，统一定价。4.3★（5,098条评价）——看看游客怎么说，以及营业时间和实用建议。
+description: 里昂大餐台（Les Grands Buffets Lyonnais）位于老里昂（Vieux Lyon）的布夫街（Rue du Bœuf），是一家自助餐厅，汇集熟食冷盘、法式鱼肉丸、奶酪、烤肉和甜点等里昂经典菜式，统一定价。4.3★（5,825条评价）——看看游客怎么说，以及营业时间和实用建议。
 quickAnswer: 里昂大餐台（Les Grands Buffets Lyonnais）位于老里昂（Vieux Lyon）的布夫街（Rue du Bœuf），是一家分量十足的自助餐厅，网罗了熟食冷盘、法式鱼肉丸、奶酪、烤肉和甜点等里昂经典菜式，统一定价，畅吃畅享。周一、周二不营业，周三至周六午晚两餐都开，周日只供应午餐。周末从中午一直忙到晚上10点，想要清静一些，最好赶在开门那一刻就到。
 faq:
   - q: 需要预订吗？
