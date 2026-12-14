@@ -23708,6 +23708,59 @@
    }
   ]
  },
+ "singapore-pgl-major-singapore-2026-playoffs-counter-strike-2": {
+  "steps": [
+   {
+    "from": "1afd1a7c2b4e",
+    "to": "b3935472ea2c",
+    "at": "2026-12-14T07:55:08.293Z",
+    "removed": [
+     "[DESCRIPTION] The PGL Major Singapore 2026 Playoffs (Counter-Strike 2) run from 10 to 13 December 2026 at the Singapore Indoor Stadium in Kallang.",
+     "[QUICK ANSWER] The PGL Major Singapore 2026 Playoffs (Counter-Strike 2) run from 10 to 13 December 2026 at the Singapore Indoor Stadium in Kallang. The arena sits inside the Singapore Sports Hub, and Stadium MRT on the Circle Line is the closest station. Confirm exact session times and tickets on PGL's official site before you book anything.",
+     "[FAQ 1] Q: When and where are the PGL Major Singapore 2026 Playoffs? A: They run from 10 to 13 December 2026 at the Singapore Indoor Stadium, inside the Singapore Sports Hub in Kallang. Confirm session times on PGL's official site.",
+     "[FAQ 3] Q: How do I buy tickets? A: Buy only through PGL's official ticketing partner, and check ticket categories and prices on the official site. Avoid unofficial resale, because those tickets may not scan at the gate.",
+     "[FAQ 4] Q: How long should I plan to stay at each session? A: Plan for several hours. CS2 playoff matches are multi-map series, and a close series runs long. Arrive early to get through bag checks.",
+     "[FAQ 5] Q: Where can I eat near the venue? A: Kallang Wave Mall, next to the arena, has a food court and restaurants. For hawker food, ride the Circle Line to Dakota MRT and walk to Old Airport Road Food Centre.",
+     "Look up as you walk in. The Singapore Indoor Stadium is the Kenzo Tange building with the sweeping, pagoda-like roof, and it has stood on the edge of the Kallang Basin since 1989. For four days in December 2026, its seated bowl surrounds a single stage built for the PGL Major Singapore 2026 Playoffs.",
+     "This is a Counter-Strike 2 Major, the top tier of the CS2 calendar. The playoffs are the closing stretch, after the earlier stages have cut the field down. Each round eliminates teams until one lifts the trophy. Expect an arena crowd reacting to every clutch round together, which is the reason to come instead of watching the stream at home.",
+     "The playoffs run from 10 to 13 December 2026. Majors usually narrow from more matches on the early days to one deciding series at the end, so the last day tends to be the most sought-after ticket.",
+     "Start times, the match order and the team list are not given here. Confirm the schedule and the bracket on PGL's official channels. Plan for long sessions, because a best-of series in CS2 can easily run several hours.",
+     "December falls in Singapore's northeast monsoon season. Heavy afternoon and evening showers are common. Keep a compact umbrella with you for the walk between the MRT and the arena doors.",
+     "The train beats a taxi on event days. Your options:",
+     "- **Stadium MRT (Circle Line, CC6):** the closest station. Follow the signs for the Sports Hub, and it is a short covered walk to the Indoor Stadium.\n- **Kallang MRT (East-West Line, EW10):** a longer walk along the riverside, handy if you are coming from the city centre or Changi Airport via the green line.\n- **Ride-hailing:** Grab and taxis drop off around the Sports Hub, but expect queues when a session lets out.",
+     "Book only through PGL's official ticketing partner. Resale listings for big esports finals do appear, and buying outside official channels risks a ticket that won't scan. Confirm prices, categories and the entry policy on the official site, as none are listed here.",
+     "Arenas in Singapore run bag checks at the entrance. Check the venue's list of prohibited items before you pack, especially for power banks, large bags and outside food.",
+     "Singapore runs on contactless payment. Tap a Visa or Mastercard bank card or a phone wallet straight on the MRT gates; there is no need to buy a separate ticket. Inside the arena and the mall, cards and mobile payments are the norm.",
+     "- **No eating or drinking on the MRT.** Enforcement is real, so finish your drink on the platform side before you tap in.\n- **Tipping isn't expected.** Sit-down restaurants usually add a service charge to the bill already.\n- **Queue in lines.** Singaporeans queue patiently for food and train doors, and pushing in draws looks.\n- **Bring a layer.** Indoor air conditioning is set cold, a sharp contrast to the humidity outside.",
+     "Plan to arrive early on the final day. It's the session most people want, and getting through security and the merch lines takes time.",
+     "For a proper hawker meal, ride the Circle Line two stops to Dakota MRT (CC8). From there, walk to Old Airport Road Food Centre, one of the city's best-known hawker centres, with rows of stalls under one roof. Order at the stall, pay there, and carry your tray to any free table. A packet of tissues left on a seat means it is taken.",
+     "If you have a free morning, walk along the Kallang Basin waterfront. You get views of the arena roof from outside before you head in for the evening's matches."
+    ],
+    "added": [
+     "[DESCRIPTION] The PGL Major Singapore 2026 Playoffs (Counter-Strike 2) were set for 10 to 13 December 2026 at the Singapore Indoor Stadium in Kallang.",
+     "[QUICK ANSWER] The PGL Major Singapore 2026 Playoffs (Counter-Strike 2) were set for 10 to 13 December 2026 at the Singapore Indoor Stadium in Kallang. The arena sits inside the Singapore Sports Hub, and Stadium MRT on the Circle Line is the closest station. Tickets were sold through PGL's official ticketing partner.",
+     "[FAQ 1] Q: When and where are the PGL Major Singapore 2026 Playoffs? A: They were scheduled for 10 to 13 December 2026 at the Singapore Indoor Stadium, inside the Singapore Sports Hub in Kallang.",
+     "[FAQ 3] Q: How do I buy tickets? A: Tickets were sold through PGL's official ticketing partner. Unofficial resale tickets for big esports finals may not scan at the gate.",
+     "[FAQ 4] Q: How long should I plan to stay at each session? A: Several hours. CS2 playoff matches are multi-map series, and a close series runs long. Bag checks at the entrance also take time.",
+     "[FAQ 5] Q: Where can I eat near the venue? A: Kallang Wave Mall, next to the arena, has a food court and restaurants. For hawker food, the Circle Line goes to Dakota MRT, a walk from Old Airport Road Food Centre.",
+     "The Singapore Indoor Stadium is the Kenzo Tange building with the sweeping, pagoda-like roof, and it has stood on the edge of the Kallang Basin since 1989. For four days in December 2026, its seated bowl was set to surround a single stage built for the PGL Major Singapore 2026 Playoffs.",
+     "A Counter-Strike 2 Major is the top tier of the CS2 calendar. The playoffs are the closing stretch, after the earlier stages have cut the field down. Each round eliminates teams until one lifts the trophy. An arena crowd reacts to every clutch round together, and that shared noise is what sets a live Major apart from the stream at home.",
+     "The playoffs were set for 10 to 13 December 2026. Majors usually narrow from more matches on the early days to one deciding series at the end, so the last day tends to be the most sought-after ticket.",
+     "Sessions at a Major are long, because a best-of series in CS2 can easily last several hours.",
+     "December falls in Singapore's northeast monsoon season. Heavy afternoon and evening showers are common, and a compact umbrella helps on the walk between the MRT and the arena doors.",
+     "The train beats a taxi on event days. The options:",
+     "- **Stadium MRT (Circle Line, CC6):** the closest station. Signs point to the Sports Hub, and it is a short covered walk to the Indoor Stadium.\n- **Kallang MRT (East-West Line, EW10):** a longer walk along the riverside, handy from the city centre or Changi Airport via the green line.\n- **Ride-hailing:** Grab and taxis drop off around the Sports Hub, but queues form when a session lets out.",
+     "Tickets were sold through PGL's official ticketing partner. Resale listings for big esports finals do appear, and tickets bought outside official channels may not scan at the gate.",
+     "Arenas in Singapore run bag checks at the entrance. The venue keeps a list of prohibited items, which often covers power banks, large bags and outside food.",
+     "Singapore runs on contactless payment. A Visa or Mastercard bank card or a phone wallet works straight on the MRT gates; there is no need to buy a separate ticket. Inside the arena and the mall, cards and mobile payments are the norm.",
+     "- **No eating or drinking on the MRT.** Enforcement is real, so drinks get finished before tapping in.\n- **Tipping isn't customary.** Sit-down restaurants usually add a service charge to the bill already.\n- **Queue in lines.** Singaporeans queue patiently for food and train doors, and pushing in draws looks.\n- **Bring a layer.** Indoor air conditioning is set cold, a sharp contrast to the humidity outside.",
+     "The final day of a Major is the session most people want, and security and merch lines usually take longest then.",
+     "For a proper hawker meal, the Circle Line runs two stops to Dakota MRT (CC8). From there it is a walk to Old Airport Road Food Centre, one of the city's best-known hawker centres, with rows of stalls under one roof. You order at the stall, pay there, and carry your tray to any free table. A packet of tissues left on a seat means it is taken.",
+     "With a free morning, the Kallang Basin waterfront makes a good walk, with views of the arena roof from outside before the evening's matches."
+    ]
+   }
+  ]
+ },
  "singapore-plave-world-tour-keep-it-manic": {
   "steps": [
    {

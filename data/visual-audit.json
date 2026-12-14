@@ -38040,6 +38040,12 @@
   "reason": "publish gate: Exterior building shot matches Liang Yi Museum location, Hong Kong",
   "at": "2026-09-03T10:39:14.161Z"
  },
+ "sheung-wan-lugard-road-lookout\u0001https://fastly.4sqi.net/img/general/original/10223070_4iHIpNW-KjNoc3GchQYbjPxyrVgyNLpJ_oeZlHeX7lg.jpg": {
+  "slug": "sheung-wan-lugard-road-lookout",
+  "verdict": "MATCH",
+  "reason": "publish gate: Night skyline view from a Hong Kong peak lookout",
+  "at": "2026-12-14T07:39:36.896Z"
+ },
  "shirakawa-shirakawa-go-winter-light-up\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Shirakawa-go_20170202-4.jpg/3840px-Shirakawa-go_20170202-4.jpg": {
   "slug": "shirakawa-shirakawa-go-winter-light-up",
   "verdict": "MATCH",
@@ -42533,6 +42539,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows waterfall plunging into turquoise water, matches Huka Falls",
   "at": "2026-10-20T14:47:55.224Z"
+ },
+ "taupo-lake-taupo-scenic-lookout\u0001https://fastly.4sqi.net/img/general/original/1373690244_xSqGRczDALgcl4AV3dfL34JTy12SCiXNRltQ8aKftjQ.jpg": {
+  "slug": "taupo-lake-taupo-scenic-lookout",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lake Taupo view with mountains, consistent with scenic lookout",
+  "at": "2026-12-14T07:39:36.969Z"
  },
  "taupo-le-currents-festival\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Riverside_Park_693.jpg": {
   "slug": "taupo-le-currents-festival",

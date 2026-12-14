@@ -2,27 +2,27 @@
 lang: es
 slug: taipei-taipei-junior-international-series-badminton
 srcHash: 'd5962d7d528d'
-title: 'Taipei Junior International Series (bádminton): fechas, entradas y sede (Taipéi)'
-description: Del martes 8 al domingo 13 de diciembre de 2026, Taipéi (Taiwán) acoge el Taipei Junior International Series de bádminton.
-quickAnswer: Del martes 8 al domingo 13 de diciembre de 2026, Taipéi (Taiwán) acoge el Taipei Junior International Series de bádminton. Se trata de un torneo juvenil avalado por la BWF en el que jugadores sub-19 de todo el mundo compiten en cinco modalidades. Las primeras rondas ocupan los días iniciales y las finales se juegan el domingo.
+title: 'Serie Internacional Júnior de Taipéi (bádminton): fechas, entradas y sede'
+description: La Serie Internacional Júnior de Taipéi (Taipei Junior International Series) de bádminton tenía como fechas anunciadas del martes 8 al domingo 13 de diciembre de 2026, en Taipéi (Taiwán).
+quickAnswer: Las fechas anunciadas para la Serie Internacional Júnior de Taipéi (Taipei Junior International Series) de bádminton eran del martes 8 al domingo 13 de diciembre de 2026, en Taipéi (Taiwán). Se trataba de un torneo júnior avalado por la BWF en el que jugadores sub-19 de todo el mundo competían en cinco modalidades. Las primeras rondas ocupaban los días iniciales y las finales se disputaban el domingo.
 faq:
-  - q: ¿Cuándo se celebra el Taipei Junior International Series 2026?
-    a: Tendrá lugar en Taipéi (Taiwán) entre el martes 8 y el domingo 13 de diciembre de 2026. Las finales se disputan el domingo de clausura.
-  - q: ¿Quiénes participan en el torneo?
-    a: Compiten jugadores sub-19 del circuito juvenil de la BWF, que se disputan puntos para el ranking mundial júnior en individual masculino y femenino, dobles masculino y femenino y dobles mixto.
-  - q: ¿Dónde está la sede y cómo se consiguen entradas?
-    a: En el calendario de torneos de la BWF figuran la sede, los cuadros y los resultados de las competiciones avaladas. La política de acceso la fija el organizador. A los torneos juveniles suelen acudir sobre todo entrenadores, familias y jugadores de club, más que aficionados con entrada.
-  - q: ¿Qué día conviene más para verlo?
-    a: En las primeras jornadas se juega en varias pistas a la vez, algo ideal para quien quiera ver muchos partidos. El domingo, en cambio, las finales reúnen a los mejores de cada modalidad en una sola pista, con un partido tras otro.
+  - q: ¿Cuándo era la Serie Internacional Júnior de Taipéi 2026?
+    a: Las fechas anunciadas eran del martes 8 al domingo 13 de diciembre de 2026, en Taipéi (Taiwán). Las finales correspondían al domingo de clausura.
+  - q: ¿Quiénes competían en el torneo?
+    a: Jugadores sub-19 del circuito júnior de la BWF. Se disputaban el individual masculino y femenino, el dobles masculino y femenino y el dobles mixto, con puntos para el ranking mundial júnior en juego.
+  - q: ¿Dónde estaba la sede y cómo se conseguían las entradas?
+    a: El calendario de torneos de la BWF recogía la sede, los cuadros y los resultados de las competiciones avaladas. La política de acceso dependía del organizador. A los torneos júnior suelen acudir más entrenadores, familias y jugadores de club que aficionados con entrada de pago.
+  - q: ¿Qué día era el mejor para verlo?
+    a: En las primeras jornadas había varias pistas en juego a la vez, algo ideal para quien quería ver muchos partidos. El domingo de finales reunía en una sola pista a los mejores de cada modalidad, con un partido tras otro.
   - q: ¿Qué tiempo hace en Taipéi en diciembre?
-    a: Hace fresco y llovizna con frecuencia; durante el día, las temperaturas suelen rondar los 15 °C. Los espectadores acostumbran a llevar una prenda ligera de abrigo, ya que los pabellones pueden ser frescos.
+    a: Fresco y a menudo con llovizna; durante el día las temperaturas suelen rondar los 15 grados. Los espectadores acostumbran a llevar una prenda ligera de abrigo, porque los pabellones son más fríos.
 ---
 
 ## Seis días de bádminton sub-19
 
-El torneo se disputa entre el martes 8 y el domingo 13 de diciembre de 2026. Pertenece al Junior International Series de la Federación Mundial de Bádminton (BWF), el escalón de entrada al circuito juvenil. Aquí los jugadores suman puntos para el ranking mundial júnior y, como es habitual en esta categoría, la bolsa de premios es modesta.
+Las fechas anunciadas eran del martes 8 al domingo 13 de diciembre de 2026. El torneo formaba parte de las Junior International Series de la Federación Mundial de Bádminton, el escalón de entrada al circuito júnior. En él se otorgaban puntos para el ranking mundial júnior y la bolsa de premios era modesta, como es habitual en esta categoría.
 
-El cuadro incluye las cinco modalidades habituales:
+El cuadro abarcaba las cinco modalidades clásicas:
 
 - Individual masculino
 - Individual femenino
@@ -30,32 +30,32 @@ El cuadro incluye las cinco modalidades habituales:
 - Dobles femenino
 - Dobles mixto
 
-En los torneos juveniles de este tipo, las primeras jornadas suelen parecer una cadena de montaje: se juega en varias pistas a la vez y, en cuanto termina un partido, empieza el siguiente. A lo largo de la semana el número de participantes va menguando, y el domingo de clausura las finales se suceden una tras otra en una única pista central.
+En los torneos júnior de este tipo, las primeras jornadas suelen parecer una cadena de montaje: varias pistas funcionan a la vez y, en cuanto termina un partido, empieza el siguiente. A lo largo de la semana el número de participantes se va reduciendo, y el domingo de clausura las finales se juegan una detrás de otra en una única pista central.
 
 ## Sede y entradas
 
-Como no disponemos de datos sobre la sede, preferimos no aventurar ninguna. En el calendario de torneos de la BWF figuran la sede, los cuadros y los resultados de cada competición avalada. Conviene no confundirlo con el Taipei Open, el gran torneo absoluto de la ciudad, que es un evento distinto.
+Nuestros datos no incluían la sede, así que preferimos no aventurar ninguna. El calendario de torneos de la BWF recogía la sede, los cuadros y los resultados de todas las competiciones avaladas. El Abierto de Taipéi (Taipei Open), el gran torneo absoluto de la ciudad, es una competición distinta y no debe confundirse con esta.
 
-Frente al World Tour absoluto, la venta de entradas en los torneos juveniles del International Series suele ser bastante discreta. El público lo forman sobre todo entrenadores, personal de los equipos, padres y jugadores de clubes locales, no aficionados que pagan entrada. Es el organizador quien decide la política de acceso, y esos detalles, junto con el orden de juego, aparecen en la ficha oficial del torneo.
+En las Junior International Series, la venta de entradas suele ser mucho más discreta que en el World Tour absoluto. El público lo forman sobre todo entrenadores, personal de los equipos, padres y jugadores de clubes locales, más que aficionados de pago. La política de acceso dependía del organizador, y la ficha oficial del torneo recogía esos detalles junto con el orden de juego.
 
-## Normas de comportamiento en la grada de un torneo juvenil
+## Normas de comportamiento junto a la pista
 
-Un pabellón de bádminton tiene sus propias reglas, y en un torneo juvenil quienes juegan son adolescentes que se disputan puntos para el ranking. Unas cuantas costumbres le ayudarán a llevarse bien con todo el mundo:
+Un pabellón de bádminton tiene sus propias reglas, y en un torneo júnior quienes juegan son adolescentes que se disputan puntos de ranking. Algunas costumbres ayudaban a mantener una buena convivencia con todos los presentes:
 
-- **No se mueva durante los peloteos.** Solo se recorre la grada o se cambia de asiento entre punto y punto. Los responsables mantienen además las puertas cerradas y la ventilación estable, porque cualquier corriente de aire desvía el volante.
-- **Nada de flash.** Está prohibido fotografiar la pista con flash. El móvil puede usarse siempre que sea sin flash.
-- **Aplauda al terminar el punto, no mientras se juega.** Los banquillos de las selecciones nacionales animan a voz en grito con cánticos, mientras que los espectadores neutrales suelen limitarse a aplaudir el peloteo.
-- **Deje libres las zonas de los entrenadores.** Los entrenadores se sientan justo detrás de la pista, de modo que los asientos contiguos no son para el público.
+- **Quedarse quieto durante los peloteos.** Solo se recorren las gradas o se cambia de asiento entre punto y punto. Los jueces mantienen además las puertas cerradas y la ventilación estable, porque una corriente de aire desvía el volante.
+- **Nada de flash.** Las fotografías con flash están prohibidas en la pista. Los móviles sin flash sí se permiten.
+- **Aplaudir al terminar el punto, no durante él.** Los banquillos de las selecciones nacionales animan a voz en grito con cánticos. Los espectadores neutrales suelen limitarse a aplaudir el peloteo.
+- **Dejar libres los rincones de los entrenadores.** Los técnicos se sientan justo detrás de la pista, de modo que los asientos contiguos no son para el público.
 
-Los recintos taiwaneses son lugares limpios. Como apenas hay papeleras públicas, la gente se lleva su basura. En las tiendas de conveniencia cercanas a cualquier pabellón venden bebidas y onigiri (bolas de arroz) para aguantar las largas jornadas.
+Los recintos taiwaneses son lugares muy limpios. Como apenas hay papeleras públicas, cada cual se lleva su basura. Las tiendas de conveniencia próximas a cualquier pabellón venden bebidas y bolas de arroz onigiri, muy prácticas para las largas jornadas de competición.
 
 ## Cómo moverse por Taipéi en diciembre
 
-En diciembre, Taipéi es una ciudad fresca y húmeda. Durante el día, las temperaturas suelen rondar los 15 °C y la llovizna es frecuente. Como el interior de los pabellones suele estar más fresco de lo que los visitantes esperan, muchos espectadores llevan una prenda ligera de abrigo.
+En diciembre, Taipéi es fresca y húmeda. Durante el día las temperaturas suelen rondar los 15 grados y la llovizna es frecuente. Los pabellones suelen ser más fríos por dentro de lo que el visitante espera, por lo que muchos espectadores llevan una prenda ligera de abrigo.
 
-El MRT llega a la mayoría de las instalaciones deportivas de la ciudad. Con la tarjeta EasyCard se puede viajar en metro, en autobús y en las bicicletas compartidas YouBike, además de pagar en 7-Eleven y FamilyMart. Los taxis se paran con facilidad y resultan baratos para lo que es habitual en la región, algo muy práctico al salir de las sesiones nocturnas.
+El metro (MRT) llega a la mayoría de las instalaciones deportivas de la ciudad. La tarjeta EasyCard sirve para el metro, los autobuses y las bicicletas compartidas YouBike, y también permite pagar en 7-Eleven y FamilyMart. Parar un taxi es fácil y, para lo que es habitual en la región, resulta barato, algo muy útil al terminar las sesiones de tarde.
 
-Muchos visitantes se alojan en la zona de Zhongshan o de Ximending, por la gastronomía y por sus conexiones directas de MRT. Si le queda un día libre antes de las finales, entre sesión y sesión caben algunas visitas:
+Muchos visitantes se alojan en Zhongshan o Ximending por su oferta gastronómica y sus conexiones directas de metro. Un día libre antes de las finales daba para encajar algunas visitas entre sesiones:
 
 - El mercado nocturno de la calle Raohe
 - El templo de Longshan
