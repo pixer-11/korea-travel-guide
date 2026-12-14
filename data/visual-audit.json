@@ -5186,8 +5186,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Iconic dome interior, Belfast cityscape visible",
-  "at": "2026-12-11T19:36:15.119Z"
+  "reason": "patrol replace: Modern dome structure, Belfast cityscape visible",
+  "at": "2026-12-14T19:36:24.786Z"
  },
  "belfast-titanic-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/c/c0/Titanic_Belfast_HDR.jpg": {
   "slug": "belfast-titanic-belfast",
@@ -8532,7 +8532,7 @@
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
   "reason": "patrol replace: Chamonix cable car station with 70 ans banner visible",
-  "at": "2026-12-12T19:36:17.379Z"
+  "at": "2026-12-14T19:36:46.658Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -16389,6 +16389,12 @@
   "reason": "patrol reject: Unrelated clay sculpture, not the restaurant venue",
   "at": "2026-09-10T21:51:30.216Z"
  },
+ "hong-kong-tate\u0001https://live.staticflickr.com/8435/7885333730_059d06f644_b.jpg": {
+  "slug": "hong-kong-tate",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of abstract metal object, not venue",
+  "at": "2026-12-14T19:37:05.565Z"
+ },
  "hong-kong-tate\u0001https://live.staticflickr.com/8450/7885466244_f794d139bb_b.jpg": {
   "slug": "hong-kong-tate",
   "verdict": "MISMATCH",
@@ -22947,6 +22953,12 @@
   "reason": "hand-reviewed: filename shares only \"lali\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-13T23:09:59.468Z"
  },
+ "lima-lali-miranda-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/Lali_Tour_2025%2C_Estadio_V%C3%A9lez_Sarsfield.jpg": {
+  "slug": "lima-lali-miranda-in-lima",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Concert stage with rainbow backdrop, performer visible",
+  "at": "2026-12-14T19:37:26.606Z"
+ },
  "lima-larco-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Lima_museo_larco.jpg/1920px-Lima_museo_larco.jpg": {
   "slug": "lima-larco-museum",
   "verdict": "MATCH",
@@ -28692,6 +28704,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Abstract album cover graphic, not concert/venue photo",
   "at": "2026-12-13T21:30:09.702Z"
+ },
+ "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/ENHYPEN_at_EVERGREEN_ENERGY_2023.png": {
+  "slug": "nanterre-enhypen-paris-concert-2027",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Photo of ENHYPEN group, performers for the event",
+  "at": "2026-12-14T19:41:04.240Z"
  },
  "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/Enhypen_-_Border_Carnival_%28Cover%29.jpg": {
   "slug": "nanterre-enhypen-paris-concert-2027",
@@ -42659,6 +42677,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Ice hockey game in arena, matches event type",
   "at": "2026-12-13T21:02:13.737Z"
+ },
+ "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg": {
+  "slug": "tbilisi-karate-1-series-a-tbilisi",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Karate competition at indoor sports venue",
+  "at": "2026-12-14T19:37:47.006Z"
  },
  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/WKF-Karate-World-Championships_2012_Paris_263.JPG/3840px-WKF-Karate-World-Championships_2012_Paris_263.JPG": {
   "slug": "tbilisi-karate-1-series-a-tbilisi",

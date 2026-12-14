@@ -19,6 +19,9 @@ heroImage:
   credit: 'Photo: *angys* / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Petaling_Jaya_Section_19_(230611)_02.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - petaling jaya

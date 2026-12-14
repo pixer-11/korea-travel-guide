@@ -16,6 +16,9 @@ heroImage:
   credit: 'Photo: Ximonic (Simo Räsänen) (CC BY-SA 4.0)'
   license: wikimedia
   source: 'File:Boats in the port of Santa Pola in Santa Pola, Alicante, Spain, 2022 January.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - santa pola

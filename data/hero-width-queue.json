@@ -4316,48 +4316,52 @@
   "toronto-designto-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg/3840px-Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg": 3840,
   "sydney-katseye-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/3/39/Qudos_Bank_Arena_%28Sydney%2C_AUS%29_2016.JPG": 2623,
   "taupo-lake-taupo-scenic-lookout\u0001https://fastly.4sqi.net/img/general/original/1373690244_xSqGRczDALgcl4AV3dfL34JTy12SCiXNRltQ8aKftjQ.jpg": 1920,
-  "sheung-wan-lugard-road-lookout\u0001https://fastly.4sqi.net/img/general/original/10223070_4iHIpNW-KjNoc3GchQYbjPxyrVgyNLpJ_oeZlHeX7lg.jpg": 1920
+  "sheung-wan-lugard-road-lookout\u0001https://fastly.4sqi.net/img/general/original/10223070_4iHIpNW-KjNoc3GchQYbjPxyrVgyNLpJ_oeZlHeX7lg.jpg": 1920,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920,
+  "lima-lali-miranda-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/Lali_Tour_2025%2C_Estadio_V%C3%A9lez_Sarsfield.jpg": 3060,
+  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
    "width": 1080,
-   "attempts": 19,
-   "nextTry": "2026-12-14",
+   "attempts": 20,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "ajman-souryana-restaurant-and-cafe": {
    "width": 1100,
-   "attempts": 19,
-   "nextTry": "2026-12-14",
+   "attempts": 20,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "hue-maison-trang": {
    "width": 1080,
-   "attempts": 19,
-   "nextTry": "2026-12-14",
+   "attempts": 20,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "jeonju-jeonju-hanok-village-cafe-masirange": {
    "width": 1080,
-   "attempts": 19,
-   "nextTry": "2026-12-14",
+   "attempts": 20,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "phuket-day-night-of-phuket": {
    "width": 1080,
-   "attempts": 19,
-   "nextTry": "2026-12-14",
+   "attempts": 20,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "provence-lavender-sunflower-field": {
    "width": 1080,
-   "attempts": 19,
-   "nextTry": "2026-12-14",
+   "attempts": 20,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
@@ -4370,8 +4374,8 @@
   },
   "el-nido-taraw-cliff": {
    "width": 960,
-   "attempts": 18,
-   "nextTry": "2026-12-14",
+   "attempts": 19,
+   "nextTry": "2026-12-21",
    "flaggedAt": "2026-08-10",
    "lastResult": "no-wider"
   },
@@ -4882,5 +4886,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-14T08:07:01.069Z"
+ "updated": "2026-12-14T19:39:16.773Z"
 }

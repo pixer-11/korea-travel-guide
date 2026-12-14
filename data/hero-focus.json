@@ -9686,5 +9686,61 @@
    "x": 50,
    "y": 50
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Petaling_Jaya_Section_19_%28230611%29_02.jpg/3840px-Petaling_Jaya_Section_19_%28230611%29_02.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/a/a2/Skyline_of_Saitama_City20230325.jpg": {
+  "w": 1620,
+  "h": 1080,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/San_Diego_Reflecting_Pond.jpg/3840px-San_Diego_Reflecting_Pond.jpg": {
+  "w": 3840,
+  "h": 1720,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Boats_in_the_port_of_Santa_Pola_in_Santa_Pola%2C_Alicante%2C_Spain%2C_2022_January.jpg/1280px-Boats_in_the_port_of_Santa_Pola_in_Santa_Pola%2C_Alicante%2C_Spain%2C_2022_January.jpg": {
+  "w": 1280,
+  "h": 849,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mokdong_Ice_Rink.jpg/3840px-Mokdong_Ice_Rink.jpg": {
+  "w": 3840,
+  "h": 1820,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Singapore_Indoor_Stadium_interior_-_6_Nov_2024.jpg/3840px-Singapore_Indoor_Stadium_interior_-_6_Nov_2024.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/3/39/Qudos_Bank_Arena_%28Sydney%2C_AUS%29_2016.JPG": {
+  "w": 2623,
+  "h": 1759,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

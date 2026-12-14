@@ -19,6 +19,9 @@ heroImage:
   credit: 'Photo: Philip Terry Graham / Wikimedia Commons (CC0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Qudos_Bank_Arena_(Sydney,_AUS)_2016.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - sydney

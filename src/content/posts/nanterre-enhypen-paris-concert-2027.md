@@ -15,13 +15,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/6/64/Nanterre_-_Parc_des_Anciennes_Mairies_-_Monument_aux_morts.JPG'
-  credit: 'Photo: Jules Sanson / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a0/ENHYPEN_at_EVERGREEN_ENERGY_2023.png
+  credit: 'Photo: K-POPIT 케이팝잇 / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Nanterre_-_Parc_des_Anciennes_Mairies_-_Monument_aux_morts.JPG'
+  source: https://commons.wikimedia.org/wiki/File:ENHYPEN_at_EVERGREEN_ENERGY_2023.png
   focus:
     x: 50
-    y: 45
+    'y': 14
+    top: 2
+    bottom: 25
 gallery: []
 tags:
   - nanterre

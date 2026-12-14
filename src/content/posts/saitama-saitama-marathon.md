@@ -16,6 +16,9 @@ heroImage:
   credit: 'Photo: Nryate / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Saitama_City20230325.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - saitama

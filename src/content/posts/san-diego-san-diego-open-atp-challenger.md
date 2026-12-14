@@ -19,6 +19,9 @@ heroImage:
   credit: 'Photo: Rufustelestrat / Wikimedia Commons (CC BY 2.5)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:San_Diego_Reflecting_Pond.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - san diego

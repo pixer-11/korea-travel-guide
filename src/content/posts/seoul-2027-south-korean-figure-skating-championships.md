@@ -18,6 +18,9 @@ heroImage:
   credit: 'Photo: Jpbarrass / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Mokdong_Ice_Rink.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - seoul

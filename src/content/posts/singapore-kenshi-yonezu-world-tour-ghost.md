@@ -21,6 +21,9 @@ heroImage:
   credit: 'Photo: TenthAvenueFreezeOut / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Singapore_Indoor_Stadium_interior_-_6_Nov_2024.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - singapore

@@ -394,5 +394,21 @@
  "Los Angeles\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Los_Angeles_Skyline_-_Illustration.jpg/3840px-Los_Angeles_Skyline_-_Illustration.jpg": {
   "reason": "Illustration, not a photo of Los Angeles",
   "at": "2026-12-13T21:35:35.891Z"
+ },
+ "Cappelle-la-Grande\u0001https://upload.wikimedia.org/wikipedia/commons/7/77/Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28B41%29.JPG": {
+  "reason": "Interior exhibit of posters, not a city view",
+  "at": "2026-12-14T19:42:05.981Z"
+ },
+ "Cappelle-la-Grande\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28B43%29.JPG/3840px-Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28B43%29.JPG": {
+  "reason": "Interior exhibit of posters, not a city view",
+  "at": "2026-12-14T19:42:09.875Z"
+ },
+ "Cappelle-la-Grande\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28A68%29.JPG/3840px-Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28A68%29.JPG": {
+  "reason": "Close-up portrait of cyclists, not a place view",
+  "at": "2026-12-14T19:42:13.093Z"
+ },
+ "Cappelle-la-Grande\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28B44%29.JPG/3840px-Cappelle-la-Grande_-_Quatre_jours_de_Dunkerque%2C_%C3%A9tape_5%2C_10_mai_2015%2C_d%C3%A9part_%28B44%29.JPG": {
+  "reason": "Indoor display of archival posters, not a city view",
+  "at": "2026-12-14T19:42:17.175Z"
  }
 }
