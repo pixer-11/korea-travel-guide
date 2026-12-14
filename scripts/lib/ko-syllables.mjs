@@ -52,7 +52,10 @@ export const KO_EXTENDED_OK = new Set([...'웻똠쩻뻄뻭녓얙뻉뜽냣셱췩�
 // 알마슌 (Al-Mashun — Masjid Raya Al-Mashun, the Great Mosque of Medan). The
 // fixer would delete medan-rahmat-international-wildlife-museum-gallery for it
 // and the retranslation would write it again (2026-12-06). Same 슌 as above.
-export const KO_WORDS_OK = ['베르됭', '푈클링겐', '쿠르슌루', '알마슌'];
+// 됭케르크 (Dunkerque — the standard 외래어 표기, same 됭 as 베르됭). The fixer
+// deleted the Cappelle-la-Grande chess translation for it on 12-13 and 12-14
+// and each retranslation wrote it again (evening sweep 2026-12-14).
+export const KO_WORDS_OK = ['베르됭', '푈클링겐', '쿠르슌루', '알마슌', '됭케르크'];
 const okWords = new RegExp(KO_WORDS_OK.join('|'), 'g');
 
 // Every broken syllable in `text`, each with a little context so a human can see

@@ -20,6 +20,11 @@ test('allows 베르됭 (Verdun), the standard spelling the Cologne posts use (10
   assert.deepEqual(koBrokenSyllables('금세공인 베르됭의 니콜라가 1190년에 만들었다'), []);
 });
 
+test('allows 됭케르크 (Dunkerque) — the Cappelle-la-Grande chess post was retranslated over it (12-14)', () => {
+  assert.deepEqual(koBrokenSyllables('대회장은 됭케르크 바로 남쪽의 작은 도시입니다'), []);
+  assert.deepEqual(koBrokenSyllables('됭장찌개'), ['됭 — 됭장찌개']);
+});
+
 test('the write gate reads every field, not just the body', () => {
   const out = {
     title: '깨끗한 제목',
