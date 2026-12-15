@@ -1,23 +1,17 @@
 Places 예산: backfill 몫 25회 (오늘 사용 35/100)
 Priority: 406 itinerary stop(s) queued first
-  – nape-templo-de-kun-iam.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – birmingham-victoria-square.md: nothing new (resting 60d)
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  ✓ dresden-dresdner-striezelmarkt.md +phone
-  – guadalajara-centro-historico-de-guadalajara.md: nothing new (resting 60d)
-  – heidelberg-kornmarkt.md: nothing new (resting 60d)
-  – merida-arco-de-san-juan.md: nothing new (resting 60d)
-  – tulum-templo-del-dios-del-viento.md: nothing new (resting 60d)
-  – downtown-dubai-sky-views-observatory.md: nothing new (resting 60d)
-  – kennedy-town-new-praya-kennedy-town.md: nothing new (resting 60d)
-  – lombok-malimbu-hill.md: nothing new (resting 60d)
-  – matamata-kaimai-mamaku-lookout.md: nothing new (resting 60d)
-  – oaxaca-el-llano.md: nothing new (resting 60d)
+  – guangzhou-shangxiajiu-commercial-pedestrian-street.md: nothing new (resting 60d)
+  – okayama-hayashibara-museum-of-art.md: nothing new (resting 60d)
+  – labuan-bajo-bena-traditional-village-thatched-roof-village.md: nothing new (resting 60d)
+  – oaxaca-templo-de-santo-domingo-de-guzman.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – san-miguel-de-allende-el-mirador.md: nothing new (resting 60d)
+  – shanghai-jade-buddha-temple.md: nothing new (resting 60d)
+  – sheung-wan-lugard-road-lookout.md: nothing new (resting 60d)
+  – taupo-lake-taupo-scenic-lookout.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 1, backlog-updated 1, already-complete 1808, no-new-data 953, no-place 1917, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 16, remaining-askable 3 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1809, no-new-data 955, no-place 1918, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 10, remaining-askable 3 (APPLIED).
