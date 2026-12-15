@@ -31,16 +31,6 @@ faq:
     a: The Old Town is the main draw. You can soak in the Abanotubani sulphur baths, take the cable car from Rike Park up to Narikala Fortress, or walk Rustaveli Avenue. Christmas decorations are usually still up, since Orthodox Christmas falls on January 7.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg
-  credit: 'Photo: Miguel Angel Omaña Rojas / Wikimedia Commons (CC0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Karate_International_tournament.jpg
-  focus:
-    x: 76
-    'y': 29
-    top: 25
-    bottom: 32
 ---
 
 ## Three days on the tatami

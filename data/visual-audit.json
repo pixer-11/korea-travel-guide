@@ -22955,9 +22955,9 @@
  },
  "lima-lali-miranda-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/Lali_Tour_2025%2C_Estadio_V%C3%A9lez_Sarsfield.jpg": {
   "slug": "lima-lali-miranda-in-lima",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Concert stage with rainbow backdrop, performer visible",
-  "at": "2026-12-14T19:37:26.606Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"lali\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-15T04:05:26.134Z"
  },
  "lima-larco-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Lima_museo_larco.jpg/1920px-Lima_museo_larco.jpg": {
   "slug": "lima-larco-museum",
@@ -42680,9 +42680,9 @@
  },
  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg": {
   "slug": "tbilisi-karate-1-series-a-tbilisi",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Karate competition at indoor sports venue",
-  "at": "2026-12-14T19:37:47.006Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"karate\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-15T04:05:26.307Z"
  },
  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/WKF-Karate-World-Championships_2012_Paris_263.JPG/3840px-WKF-Karate-World-Championships_2012_Paris_263.JPG": {
   "slug": "tbilisi-karate-1-series-a-tbilisi",
