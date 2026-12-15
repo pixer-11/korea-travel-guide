@@ -44070,5 +44070,61 @@
   "registerBreak": false,
   "worst": "比起跟着旅行团排队挪步，更喜欢按自己的节奏慢慢探索的人，会觉得这正是它的魅力所在。",
   "at": "2026-12-15T04:01:43.096Z"
+ },
+ "es/ho-chi-minh-city-the-view-rooftop-bar": {
+  "hash": "d99ceb7051e0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Es la franja ideal para escoger cualquier asiento, hacer fotos sin codos ajenos en el encuadre",
+  "at": "2026-12-15T07:45:21.090Z"
+ },
+ "es/jurong-sunken-garden": {
+  "hash": "5dd720355078",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según las previsiones, la hora más tranquila es de 12pm a 1pm, cuando los oficinistas",
+  "at": "2026-12-15T07:42:56.796Z"
+ },
+ "ja/ho-chi-minh-city-the-view-rooftop-bar": {
+  "hash": "3cca142202d0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この落差こそ、通りでも屈指のレビュー数を誇る理由です。",
+  "at": "2026-12-15T07:43:01.618Z"
+ },
+ "ja/jurong-sunken-garden": {
+  "hash": "43b670df4c6d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "週末は少し工夫が必要です。落ち着いているのは午前10時から午後2時までです。",
+  "at": "2026-12-15T07:45:21.845Z"
+ },
+ "ko/ho-chi-minh-city-the-view-rooftop-bar": {
+  "hash": "a50e737cf49a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "다만 숨은 명소를 기대하시면 곤란합니다. 이미 널리 알려져 늘 붐비는 곳이므로, 언제 가느냐가 관건입니다.",
+  "at": "2026-12-15T07:43:03.875Z"
+ },
+ "ko/jurong-sunken-garden": {
+  "hash": "760755a800a1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "예측 자료상 가장 한산한 시간은 정오–오후 1시입니다.",
+  "at": "2026-12-15T07:43:07.898Z"
+ },
+ "zh/ho-chi-minh-city-the-view-rooftop-bar": {
+  "hash": "46646af55358",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这条街不再需要你挤着穿过，而成了脚下的一道风景。",
+  "at": "2026-12-15T07:43:16.140Z"
+ },
+ "zh/jurong-sunken-garden": {
+  "hash": "d0a091d816c4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "预测显示，中午12点–下午1点这一小时人最少：上班族都去吃午饭了，晨跑的人也早已散去。",
+  "at": "2026-12-15T07:43:16.953Z"
  }
 }

@@ -82,13 +82,8 @@ Florence, Italy — 12 qualifying post(s), variants: 3
 Hiroshima, Japan — 12 qualifying post(s), variants: 3
   = Hiroshima 3d — unchanged, skipping
 
-Ho Chi Minh City, Vietnam — 21 qualifying post(s), variants: 3
-  ~ Ho Chi Minh City 3d — minor structure change (0 slug diff), keeping existing prose
-  ⚠ Ho Chi Minh City 3d — validator found 3 prose-fixable issue(s); correcting once
-    · AREA-CLAIM-UNSUPPORTED: ho-chi-minh-city-3-days.md — day 2 names "Bình Thạnh" but no stop of that day attests it
-    · AREA-CLAIM-UNSUPPORTED: ho-chi-minh-city-3-days.md — day 2 names "Saigon Zoo" but no stop of that day attests it
-    · AREA-CLAIM-UNSUPPORTED: ho-chi-minh-city-3-days.md — day 2 names "Botanical Gardens" but no stop of that day attests it
-  ✅ Ho Chi Minh City 3d — updated
+Ho Chi Minh City, Vietnam — 22 qualifying post(s), variants: 3
+  = Ho Chi Minh City 3d — unchanged, skipping
 
 Hobart, Australia — 12 qualifying post(s), variants: 3
   = Hobart 3d — unchanged, skipping
@@ -119,9 +114,11 @@ Paris, France — 14 qualifying post(s), variants: 3
 Siem Reap, Cambodia — 16 qualifying post(s), variants: 3
   = Siem Reap 3d — unchanged, skipping
 
-Singapore, Singapore — 82 qualifying post(s), variants: 3, 5
-  = Singapore 3d — unchanged, skipping
-  = Singapore 5d — unchanged, skipping
+Singapore, Singapore — 83 qualifying post(s), variants: 3, 5
+  ~ Singapore 3d — minor structure change (2 slug diff), keeping existing prose
+  ✅ Singapore 3d — updated
+  ~ Singapore 5d — minor structure change (2 slug diff), keeping existing prose
+  ✅ Singapore 5d — updated
 
 Done.
 

@@ -15279,6 +15279,12 @@
   "reason": "event publish gate: Flower market display, plausible Tet festival/Nguyen Hue setting",
   "at": "2026-11-18T21:13:27.520Z"
  },
+ "ho-chi-minh-city-the-view-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/1402591912_xhPVFhc4Crac_Reo6zuD1WBPvqYNPtuKmMmlJmtUR3U.jpg": {
+  "slug": "ho-chi-minh-city-the-view-rooftop-bar",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows rooftop terrace seating and decor, representative venue view",
+  "at": "2026-12-15T07:40:16.885Z"
+ },
  "ho-chi-minh-city-tonkin-specialty-coffee\u0001https://fastly.4sqi.net/img/general/original/1398311522_312mJ6sWjsRsnVfBTyNOPMpPiZMS4RVCwQuT99cnFxA.jpg": {
   "slug": "ho-chi-minh-city-tonkin-specialty-coffee",
   "verdict": "MATCH",
@@ -19745,6 +19751,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows SDC building across lake, representative exterior view",
   "at": "2026-09-12T07:51:28.579Z"
+ },
+ "jurong-sunken-garden\u0001https://fastly.4sqi.net/img/general/original/11328547_5Bayz0X9K1FOvIiPs5QQ1SYjs8uKPQTUdFpMV4DHIxE.jpg": {
+  "slug": "jurong-sunken-garden",
+  "verdict": "MATCH",
+  "reason": "publish gate: Sunken circular garden pool matches venue's recognizable look",
+  "at": "2026-12-15T07:40:16.941Z"
  },
  "kaikoura-fyffe-house\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Fyffe_House%2C_Kaikoura.jpg/1920px-Fyffe_House%2C_Kaikoura.jpg": {
   "slug": "kaikoura-fyffe-house",

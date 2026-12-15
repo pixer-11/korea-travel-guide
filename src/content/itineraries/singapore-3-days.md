@@ -6,7 +6,7 @@ title: '3-Day Singapore Itinerary: Marina Bay, Jurong Gardens & East Coast'
 description: A 3-day Singapore itinerary moving from Marina Bay's gardens and heritage streets to Jurong's lakes and gardens, then out to the beaches and markets of the east coast.
 quickAnswer: 'This is a 3-day Singapore itinerary: day one covers Marina Bay''s gardens, a Marina Bay Sands dining stop, and Kampong Glam''s Bussorah Street; day two spends the day in Jurong''s gardens and lakes; day three moves along the east coast from a beachfront park to a wet market and a neighborhood park in Katong.'
 pubDate: '2026-08-13T00:35:14.044Z'
-stopsHash: 20cb7ff1524f31599f69fadabd5625ca008c6c23
+stopsHash: 31a4183033f4a75f4f3020723494ec22b15880f8
 packedAvailable: true
 faq:
   - q: How should I get around for this 3-day Singapore itinerary?
@@ -69,13 +69,13 @@ itinerary:
         why: As Singapore's largest park outside the city centre, its wetland boardwalk and lakeside trails are worth a long, unhurried visit.
         dwellMin: 240
         walkToNext:
-          km: 0.7
-          minutes: 9
-          transit: false
-      - slug: jurong-japanese-garden
-        slot: afternoon
-        why: This quiet, traditionally landscaped garden is still under-the-radar, making it a peaceful way to close out the day.
-        dwellMin: 68
+          km: 0.8
+          minutes: null
+          transit: true
+      - slug: jurong-chinese-garden
+        slot: evening
+        why: An attraction rated 4.4 by visitors, included as a stop on this route.
+        dwellMin: 120
         walkToNext: null
     rainSwapSlug: bukit-timah-former-ford-factory
   - label: East coast to Katong
@@ -105,6 +105,6 @@ itinerary:
     rainSwapSlug: kampong-glam-malay-heritage-centre
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16T12:39:42.147Z'
+updatedDate: '2026-12-15T07:45:25.630Z'
 ---
 
