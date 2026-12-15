@@ -16,6 +16,14 @@ eventPerformer:
   name: Lali Espósito and Miranda!
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Skyline_of_Lima%2C_Peru_city_2013.jpg'
+  credit: 'Photo: Tremoro0 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Lima,_Peru_city_2013.jpg'
+  focus:
+    x: 50
+    y: 50
 tags:
   - lima
   - event

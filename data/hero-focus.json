@@ -9742,5 +9742,21 @@
    "x": 50,
    "y": 45
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/f/f5/Skyline_of_Lima%2C_Peru_city_2013.jpg": {
+  "w": 2048,
+  "h": 934,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/6/60/City_skyline%2C_Tbilisi_-_panoramio_%281%29.jpg": {
+  "w": 2592,
+  "h": 1944,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

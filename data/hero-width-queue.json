@@ -4318,7 +4318,8 @@
   "sheung-wan-lugard-road-lookout\u0001https://fastly.4sqi.net/img/general/original/10223070_4iHIpNW-KjNoc3GchQYbjPxyrVgyNLpJ_oeZlHeX7lg.jpg": 1920,
   "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/ENHYPEN_at_EVERGREEN_ENERGY_2023.png": 1305,
   "ho-chi-minh-city-the-view-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/1402591912_xhPVFhc4Crac_Reo6zuD1WBPvqYNPtuKmMmlJmtUR3U.jpg": 1920,
-  "jurong-sunken-garden\u0001https://fastly.4sqi.net/img/general/original/11328547_5Bayz0X9K1FOvIiPs5QQ1SYjs8uKPQTUdFpMV4DHIxE.jpg": 1920
+  "jurong-sunken-garden\u0001https://fastly.4sqi.net/img/general/original/11328547_5Bayz0X9K1FOvIiPs5QQ1SYjs8uKPQTUdFpMV4DHIxE.jpg": 1920,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4365,8 +4366,8 @@
   },
   "surabaya-blue-doors-surabaya": {
    "width": 1080,
-   "attempts": 19,
-   "nextTry": "2026-12-15",
+   "attempts": 20,
+   "nextTry": "2026-12-22",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
@@ -4379,15 +4380,15 @@
   },
   "nha-trang-la-nha": {
    "width": 1102,
-   "attempts": 18,
-   "nextTry": "2026-12-15",
+   "attempts": 19,
+   "nextTry": "2026-12-22",
    "flaggedAt": "2026-08-11",
    "lastResult": "no-wider"
   },
   "phuket-hug-street-food-kata-phuket": {
    "width": 1080,
-   "attempts": 18,
-   "nextTry": "2026-12-15",
+   "attempts": 19,
+   "nextTry": "2026-12-22",
    "flaggedAt": "2026-08-11",
    "lastResult": "no-wider"
   },
@@ -4512,8 +4513,8 @@
   },
   "tashkent-shavi-coffee-roasters": {
    "width": 1103,
-   "attempts": 12,
-   "nextTry": "2026-12-15",
+   "attempts": 13,
+   "nextTry": "2026-12-22",
    "flaggedAt": "2026-09-17",
    "lastResult": "no-wider"
   },
@@ -4882,7 +4883,13 @@
    "attempts": 0,
    "nextTry": "2026-12-13",
    "flaggedAt": "2026-12-13"
+  },
+  "chamonix-telepherique-aiguille-du-midi": {
+   "width": 1080,
+   "attempts": 0,
+   "nextTry": "2026-12-15",
+   "flaggedAt": "2026-12-15"
   }
  },
- "updated": "2026-12-15T07:50:01.924Z"
+ "updated": "2026-12-15T19:37:34.461Z"
 }
