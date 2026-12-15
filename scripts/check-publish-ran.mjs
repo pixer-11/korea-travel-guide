@@ -131,8 +131,15 @@ async function main() {
       method: 'POST',
       body: JSON.stringify({ ref: 'main' }),
     });
-    lines.push('', '▶️ 대신 지금 실행을 걸었습니다 (발행 편수는 스로틀 설정을 따릅니다).');
-    console.log('발행을 수동으로 시작했다.');
+    // A successful rescue sends NO Telegram (2026-12-15). Since 2026-09-09
+    // GitHub delivers the 16:19 cron 4 to 20 hours late every day, so the
+    // social-alarm worker wakes this dog at 16:35 and this dispatch IS how the
+    // day's batch starts. The 🚨 "자동 발행이 실행되지 않았습니다" went out
+    // daily for the normal path, and the owner read it as a fault. A rescue
+    // that then fails is reported by job-failure-alert; only a failure to
+    // rescue is news here.
+    console.log('발행을 수동으로 시작했다 (정상 경로 — 텔레그램 없음).');
+    return;
   } catch (e) {
     lines.push('', `⚠️ 자동 재시작도 실패했습니다: ${e.message.slice(0, 150)}`);
     console.error(e.message);
