@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-srah-srang
-srcHash: 'd3472590e2d9'
+srcHash: '55bafbae90d5'
 title: 'Srah Srang: Guía de viaje de Siem Reap (4,4★)'
-description: 'Srah Srang es un embalse real del siglo XII situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. 4,4★ (863 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Srah Srang es un embalse real del siglo XII situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. 4,4★ (878 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Srah Srang es un embalse real del siglo XII situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. Abre todos los días a las 5:00 de la mañana, que es justo la hora a la que conviene llegar, mucho antes de que los autobuses turísticos alcancen Angkor Wat. Lleve su pase de Angkor y una linterna para el camino de entrada, y prepárese para tener casi toda la terraza flanqueada por nagas solo para usted.
 faq:
   - q: ¿Cómo llego a Srah Srang desde la ciudad de Siem Reap?

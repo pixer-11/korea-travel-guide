@@ -29,7 +29,7 @@ place:
   name: Royal Palace of Madrid
   address: 'Centro, 28071 Madrid, Spain'
   rating: 4.7
-  userRatingsTotal: 133085
+  userRatingsTotal: 136945
   googleMapsUrl: >-
     https://maps.google.com/?cid=3350656655825979473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,8 +71,8 @@ faq:
   - q: What is the best time of day to visit the Royal Palace of Madrid?
     a: >-
       Weekday mornings between 10am and 11am, right at opening, are the quietest
-      window in the forecast. Avoid weekend afternoons from 1pm to 6pm, which are
-      consistently the busiest.
+      window in the forecast. Avoid weekend afternoons from 1pm to 6pm, which
+      are consistently the busiest.
   - q: How long should I plan to spend there?
     a: >-
       Two to three hours if you want to properly see the state rooms, the Royal
@@ -92,7 +92,7 @@ faq:
       timed-entry ticket online avoids a potentially long walk-up line at the
       ticket counter.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 You come up from Calle Bailén and the palace announces itself before you've even reached the gate: a long white-granite and stone façade stretched along a ridge above the Manzanares valley, so vast it takes a moment to register that it's a single building. This is the official residence of the Spanish royal family, though no one actually lives here anymore, it's used only for state ceremonies, which is exactly why you're allowed to wander through nearly fifty rooms of gilded excess without a velvet rope in sight.
 

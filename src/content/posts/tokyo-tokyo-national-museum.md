@@ -1,44 +1,51 @@
 ---
-title: "Tokyo National Museum: Travel Guide (4.5★)"
-description: "Tokyo National Museum sits inside Ueno Park in Taito City, a five-building complex holding Japan's largest collection of Japanese art and antiquities. 4.5★ (31,172 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Tokyo"
-category: "attraction"
-pubDate: "2026-09-09T07:51:36.577Z"
+title: 'Tokyo National Museum: Travel Guide (4.5★)'
+description: >-
+  Tokyo National Museum sits inside Ueno Park in Taito City, a five-building
+  complex holding Japan's largest collection of Japanese art and antiquities.
+  4.5★ (32,410 reviews) — what visitors say, hours, and tips.
+country: Japan
+region: Tokyo
+category: attraction
+pubDate: '2026-09-09T07:51:36.577Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tokyo_National_Museum%2C_Honkan_2010.jpg/1920px-Tokyo_National_Museum%2C_Honkan_2010.jpg"
-  credit: "Photo: Wiiii / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum,_Honkan_2010.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tokyo_National_Museum%2C_Honkan_2010.jpg/1920px-Tokyo_National_Museum%2C_Honkan_2010.jpg
+  credit: 'Photo: Wiiii / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum,_Honkan_2010.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/12375458_OSjAkeTsKm6qZEOFOpHNTnduriiIrgTLfW0IaexTHAM.jpg"
-    credit: "Photo: Foursquare user content (Tokyo National Museum (東京国立博物館))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b556c7ef964a520f5e327e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/12375458_OSjAkeTsKm6qZEOFOpHNTnduriiIrgTLfW0IaexTHAM.jpg
+    credit: 'Photo: Foursquare user content (Tokyo National Museum (東京国立博物館))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b556c7ef964a520f5e327e3'
 place:
-  id: "ChIJEX3XFIOOGGAR3XdJvRjWLyM"
-  name: "Tokyo National Museum"
-  address: "13-9 Uenokōen, Taito City, Tokyo 110-8712, Japan"
+  id: ChIJEX3XFIOOGGAR3XdJvRjWLyM
+  name: Tokyo National Museum
+  address: '13-9 Uenokōen, Taito City, Tokyo 110-8712, Japan'
   rating: 4.5
-  userRatingsTotal: 31172
-  googleMapsUrl: "https://maps.google.com/?cid=2535480516976146397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 32410
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2535480516976146397&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.7188351
   lng: 139.7765215
-  phone: "+81 50-5541-8600"
+  phone: +81 50-5541-8600
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:30 AM – 5:00 PM"
-    - "Wednesday: 9:30 AM – 5:00 PM"
-    - "Thursday: 9:30 AM – 5:00 PM"
-    - "Friday: 9:30 AM – 8:00 PM"
-    - "Saturday: 9:30 AM – 8:00 PM"
-    - "Sunday: 9:30 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:30 AM – 5:00 PM'
+    - 'Wednesday: 9:30 AM – 5:00 PM'
+    - 'Thursday: 9:30 AM – 5:00 PM'
+    - 'Friday: 9:30 AM – 8:00 PM'
+    - 'Saturday: 9:30 AM – 8:00 PM'
+    - 'Sunday: 9:30 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-09
+    updated: 2026-09-09T00:00:00.000Z
     weekdayQuiet:
       - 17
     weekdayBusy:
@@ -57,24 +64,45 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_4d794c576a52764a645833524147474f4f4946583358454a496843"
+    venueId: ven_4d794c576a52764a645833524147474f4f4946583358454a496843
 tags:
-  - "tokyo"
-  - "museum"
-quickAnswer: "Tokyo National Museum sits inside Ueno Park in Taito City, a five-building complex holding Japan's largest collection of Japanese art and antiquities. It's closed Mondays, open until 8pm on Friday and Saturday, and busiest on weekends between 11am and 5pm, so a late Friday visit or the 5-8pm weekend stretch is calmest. Budget at least two to three hours, more if you want to cover all five galleries."
+  - tokyo
+  - museum
+quickAnswer: >-
+  Tokyo National Museum sits inside Ueno Park in Taito City, a five-building
+  complex holding Japan's largest collection of Japanese art and antiquities.
+  It's closed Mondays, open until 8pm on Friday and Saturday, and busiest on
+  weekends between 11am and 5pm, so a late Friday visit or the 5-8pm weekend
+  stretch is calmest. Budget at least two to three hours, more if you want to
+  cover all five galleries.
 faq:
-  - q: "What are the opening hours for Tokyo National Museum?"
-    a: "Closed Mondays. Tuesday, Wednesday, Thursday, and Sunday it's open 9:30am–5pm; Friday and Saturday it stays open until 8pm."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays, the calmest window is 5pm–6pm right before closing. On Friday or Saturday evenings, 5pm–8pm is much quieter than daytime; avoid weekends between 11am and 5pm, which is the busiest stretch."
-  - q: "How do I get to Tokyo National Museum?"
-    a: "Walk about ten minutes north through Ueno Park from Ueno Station's park exit (served by JR lines, Ginza Line, and Hibiya Line), or use Uguisudani Station on the JR Yamanote Line, which is slightly closer."
-  - q: "How long should I spend there?"
-    a: "Plan on two to three hours for the Honkan main gallery alone; add another hour or two if you want to see the Toyokan, Heiseikan, and Horyuji Treasures gallery as well."
-  - q: "Is there anything nearby worth combining with a visit?"
-    a: "The museum sits inside Ueno Park, within walking distance of Ueno Zoo, the Tokyo Metropolitan Art Museum, and Shinobazu Pond, so it pairs easily with a broader Ueno Park day."
+  - q: What are the opening hours for Tokyo National Museum?
+    a: >-
+      Closed Mondays. Tuesday, Wednesday, Thursday, and Sunday it's open
+      9:30am–5pm; Friday and Saturday it stays open until 8pm.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays, the calmest window is 5pm–6pm right before closing. On Friday or
+      Saturday evenings, 5pm–8pm is much quieter than daytime; avoid weekends
+      between 11am and 5pm, which is the busiest stretch.
+  - q: How do I get to Tokyo National Museum?
+    a: >-
+      Walk about ten minutes north through Ueno Park from Ueno Station's park
+      exit (served by JR lines, Ginza Line, and Hibiya Line), or use Uguisudani
+      Station on the JR Yamanote Line, which is slightly closer.
+  - q: How long should I spend there?
+    a: >-
+      Plan on two to three hours for the Honkan main gallery alone; add another
+      hour or two if you want to see the Toyokan, Heiseikan, and Horyuji
+      Treasures gallery as well.
+  - q: Is there anything nearby worth combining with a visit?
+    a: >-
+      The museum sits inside Ueno Park, within walking distance of Ueno Zoo, the
+      Tokyo Metropolitan Art Museum, and Shinobazu Pond, so it pairs easily with
+      a broader Ueno Park day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-15'
 ---
 
 Five separate buildings, one ticket, and more National Treasures under one roof than anywhere else in Japan: that's the basic shape of the Tokyo National Museum. It anchors the northern end of Ueno Park, close enough to the zoo and the other museums that visitors often try to cram it into a single day and end up rushing the best part.

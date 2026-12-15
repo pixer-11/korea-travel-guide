@@ -27,7 +27,7 @@ place:
   name: Plaza Mayor
   address: 'Pl. Mayor, Centro, 28012 Madrid, Spain'
   rating: 4.6
-  userRatingsTotal: 204046
+  userRatingsTotal: 206910
   googleMapsUrl: >-
     https://maps.google.com/?cid=5306995542395525148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -66,7 +66,7 @@ faq:
       Miguel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 
 ## Why go

@@ -3,7 +3,7 @@ title: 'Chocolatería San Ginés: Where to Eat in Madrid (4.3★)'
 description: >-
   Chocolatería San Ginés, tucked in a narrow passageway just off Calle Mayor
   near Puerta del Sol, serves thick hot chocolate and fresh churros 24 hours a
-  day, every day. 4.3★ (72,907 reviews) — what visitors say, hours, and tips.
+  day, every day. 4.3★ (74,826 reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: restaurant
@@ -27,7 +27,7 @@ place:
   name: Chocolatería San Ginés
   address: 'Pasadizo de San Ginés, 5, Centro, 28013 Madrid, Spain'
   rating: 4.3
-  userRatingsTotal: 72907
+  userRatingsTotal: 74826
   googleMapsUrl: >-
     https://maps.google.com/?cid=7536165071040463829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +81,7 @@ faq:
       route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 
 You smell it before you see it (hot oil and scorched sugar drifting out of a narrow, glass-roofed passage that most people would walk straight past. Pasadizo de San Ginés is barely wide enough for two people to pass, wedged between Calle Mayor and Calle del Arenal, and at its far end sits a chocolatería that's been frying churros since 1894. The tiled floor, the marble-topped tables, the brass rails on the counter) none of it has been prettied up for Instagram, and it doesn't need to be.

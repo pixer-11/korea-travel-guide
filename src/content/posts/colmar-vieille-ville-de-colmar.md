@@ -3,7 +3,7 @@ title: 'Vieille ville de Colmar: Travel Guide (4.8★)'
 description: >-
   Vieille ville de Colmar, the old town centered around Rue des Tanneurs and the
   "Petite Venise" canals, is Colmar's main draw and easily worth a half or full
-  day on foot. 4.8★ (2,432 reviews) — what visitors say, hours, and tips.
+  day on foot. 4.8★ (2,819 reviews) — what visitors say, hours, and tips.
 country: France
 region: Colmar
 category: attraction
@@ -14,7 +14,7 @@ place:
   name: Vieille ville de Colmar
   address: 'Rue des Tanneurs, 68000 Colmar, France'
   rating: 4.8
-  userRatingsTotal: 2432
+  userRatingsTotal: 2819
   googleMapsUrl: >-
     https://maps.google.com/?cid=13005861939370640955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,12 +57,13 @@ faq:
       cobblestone streets, so it's best explored entirely on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-15'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Little_Venice_in_Colmar_01.jpg/3840px-Little_Venice_in_Colmar_01.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Little_Venice_in_Colmar_01.jpg/3840px-Little_Venice_in_Colmar_01.jpg
   credit: 'Photo: Krzysztof Golik / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Little_Venice_in_Colmar_01.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Little_Venice_in_Colmar_01.jpg'
   focus:
     x: 50
     'y': 45

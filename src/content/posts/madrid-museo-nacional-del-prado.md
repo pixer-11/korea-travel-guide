@@ -27,7 +27,7 @@ place:
   name: Museo Nacional del Prado
   address: 'Retiro, 28014 Madrid, Spain'
   rating: 4.7
-  userRatingsTotal: 156829
+  userRatingsTotal: 159922
   googleMapsUrl: >-
     https://maps.google.com/?cid=1194844223299225690&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -35,8 +35,11 @@ place:
   lng: -3.6921270999999996
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet: [10]
-    weekendQuiet: [10, 19]
+    weekdayQuiet:
+      - 10
+    weekendQuiet:
+      - 10
+      - 19
     weekendBusy:
       - 12
       - 13
@@ -46,7 +49,7 @@ place:
       - 17
       - 18
     venueId: ven_41426c7733336b74696f57523067516f30705a594c61374a496843
-  phone: '+34 913 30 28 00'
+  phone: +34 913 30 28 00
   openingHours:
     - 'Monday: 10:00 AM – 8:00 PM'
     - 'Tuesday: 10:00 AM – 8:00 PM'
@@ -89,7 +92,7 @@ faq:
       both within a 10-minute walk, and Retiro Park borders the museum for a
       break afterward.
 aiGenerated: true
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 
 ## Why go

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: austin-radha-madhav-dham
-srcHash: '2f6cb3014d35'
+srcHash: '4df930869e6d'
 title: 'Radha Madhav Dham: Guía de Viaje de Austin (4.7★)'
-description: 'Radha Madhav Dham, también conocido como Barsana Dham, se encuentra junto a Barsana Road, en la región de Hill Country al suroeste de Austin, y solo abre durante franjas horarias fijas cada día, no todo el día. 4.7★ (1,460 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Radha Madhav Dham, también conocido como Barsana Dham, se encuentra junto a Barsana Road, en la región de Hill Country al suroeste de Austin, y solo abre durante franjas horarias fijas cada día, no todo el día. 4.7★ (1,486 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Radha Madhav Dham, también conocido como Barsana Dham, se encuentra junto a Barsana Road, en la región de Hill Country al suroeste de Austin, y solo abre durante franjas horarias fijas cada día, no todo el día. Conviene organizar la visita según las franjas de 4:30-5:30pm o 7:30-9pm entre semana, o la franja adicional de 11am-1pm los fines de semana. La entrada es gratuita, y los habitantes de la zona lo consideran un lugar genuinamente tranquilo, a pesar de su calificación de 4.7 estrellas y su gran número de reseñas.
 faq:
   - q: ¿Cuál es el horario de Radha Madhav Dham?

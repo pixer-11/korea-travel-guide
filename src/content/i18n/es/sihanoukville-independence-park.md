@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sihanoukville-independence-park
-srcHash: 'f10b9676d0c1'
+srcHash: '86162f2686f5'
 title: 'Parque de la Independencia: guía de viaje de Sihanoukville (4,3★)'
-description: 'El Parque de la Independencia en Sihanoukville es el parque en la colina que rodea el Monumento a la Independencia en Victory Hill, abierto las 24 horas y de entrada gratuita. 4,3★ (380 opiniones): qué dicen los visitantes, horarios y consejos.'
+description: 'El Parque de la Independencia en Sihanoukville es el parque en la colina que rodea el Monumento a la Independencia en Victory Hill, abierto las 24 horas y de entrada gratuita. 4,3★ (383 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque de la Independencia en Sihanoukville es el parque en la colina que rodea el Monumento a la Independencia en Victory Hill, abierto las 24 horas y de entrada gratuita. Es un lugar tranquilo y poco conocido, alejado del circuito de autobuses turísticos, ideal para visitar al atardecer o temprano por la mañana y disfrutar de las vistas al mar sobre el Golfo de Tailandia. Basta con 20-30 minutos, a menos que se quede a contemplar la vista con calma.
 faq:
   - q: ¿Es gratuita la entrada al Parque de la Independencia en Sihanoukville?

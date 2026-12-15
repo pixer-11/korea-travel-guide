@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: shanghai-fuxing-park
-srcHash: '66884cb70ae3'
+srcHash: '6d2e6f965664'
 title: 'Parque Fuxing: Guía de Viaje de Shanghái (4.5★)'
-description: 'El Parque Fuxing se encuentra en la antigua Concesión Francesa, en Fu Xing Zhong Lu, distrito de Huangpu, Shanghái, a poca distancia a pie de Xintiandi. 4.5★ (387 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Parque Fuxing se encuentra en la antigua Concesión Francesa, en Fu Xing Zhong Lu, distrito de Huangpu, Shanghái, a poca distancia a pie de Xintiandi. 4.5★ (409 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Fuxing se encuentra en la antigua Concesión Francesa, en Fu Xing Zhong Lu, distrito de Huangpu, Shanghái, a poca distancia a pie de Xintiandi. Se trata de un jardín tranquilo de la época colonial francesa, con una fuente central, estanques y paseos arbolados, que pasa bastante desapercibido para el turismo en comparación con las atracciones cercanas. Conviene ir a primera hora de la mañana para ver a los grupos que practican tai chi, o a última hora de la tarde para disfrutar de la luz más suave.
 faq:
   - q: ¿Es gratis visitar el Parque Fuxing?

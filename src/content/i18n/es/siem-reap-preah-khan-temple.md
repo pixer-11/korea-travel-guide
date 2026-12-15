@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-preah-khan-temple
-srcHash: '10b9a65fa604'
+srcHash: '0e8bb838a56a'
 title: 'Templo de Preah Khan: Guía de viaje de Siem Reap (4,8★)'
-description: 'El templo de Preah Khan se encuentra unos 3 km al norte de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:30 a 18:30. 4,8★ (3.605 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El templo de Preah Khan se encuentra unos 3 km al norte de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:30 a 18:30. 4,8★ (3.749 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Preah Khan se encuentra unos 3 km al norte de Angkor Thom, dentro del complejo de templos de Siem Reap, y abre a diario de 7:30 a 18:30. El ambiente es más tranquilo entre semana, en cualquier momento entre las 8:00 y las 18:00, así que conviene saltarse la clásica carrera del amanecer e ir a media mañana. Hay que reservar entre 45 y 75 minutos para recorrer sus largos corredores invadidos por la selva, y evitar el fin de semana entre las 9:00 y las 17:00, cuando los grupos turísticos alcanzan su punto máximo.
 faq:
   - q: ¿Cómo se llega al templo de Preah Khan desde la ciudad de Siem Reap?

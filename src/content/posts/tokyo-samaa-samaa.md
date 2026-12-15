@@ -1,6 +1,8 @@
 ---
 title: 'Samaa (SAMAA_): Tokyo Travel Guide'
-description: 'Samaa (SAMAA_) in Tokyo, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: >-
+  Samaa (SAMAA_) in Tokyo, Japan — a new/trending spot: what it is, where it is,
+  and how to visit.
 country: Japan
 region: Tokyo
 category: hidden-gem
@@ -8,34 +10,59 @@ pubDate: '2026-09-09'
 tags:
   - tokyo
   - new & trending
-quickAnswer: 'Samaa (SAMAA_) is a small Indonesian-Japanese cafe in Sangenjaya, Tokyo, set inside a renovated building that''s been standing for around 70 years. It''s known for two drinks: the Super Milk Brew coffee and the Indonesian Jamu Shot, a turmeric-and-spice tonic rarely seen on a Tokyo cafe menu. Go on a weekday afternoon if you want a seat without waiting, and confirm current hours before you head out since this is a newer, fast-changing opening.'
+quickAnswer: >-
+  Samaa (SAMAA_) is a small Indonesian-Japanese cafe in Sangenjaya, Tokyo, set
+  inside a renovated building that's been standing for around 70 years. It's
+  known for two drinks: the Super Milk Brew coffee and the Indonesian Jamu Shot,
+  a turmeric-and-spice tonic rarely seen on a Tokyo cafe menu. Go on a weekday
+  afternoon if you want a seat without waiting, and confirm current hours before
+  you head out since this is a newer, fast-changing opening.
 faq:
   - q: Where exactly is Samaa (SAMAA_) located?
-    a: It's in Sangenjaya, a neighbourhood in Setagaya, Tokyo, one stop from Shibuya on the Tokyu Den-en-toshi or Tokyu Setagaya Line. It's set back in the area's residential side streets, so look up the exact address before heading out.
+    a: >-
+      It's in Sangenjaya, a neighbourhood in Setagaya, Tokyo, one stop from
+      Shibuya on the Tokyu Den-en-toshi or Tokyu Setagaya Line. It's set back in
+      the area's residential side streets, so look up the exact address before
+      heading out.
   - q: What should I order at Samaa?
-    a: 'The two signature items are the Super Milk Brew coffee and the Indonesian Jamu Shot, a turmeric-ginger-tamarind tonic. Try them together: the coffee for a smooth cold-brew base, the jamu shot as a short, sharp companion pour.'
+    a: >-
+      The two signature items are the Super Milk Brew coffee and the Indonesian
+      Jamu Shot, a turmeric-ginger-tamarind tonic. Try them together: the coffee
+      for a smooth cold-brew base, the jamu shot as a short, sharp companion
+      pour.
   - q: Is Samaa a full restaurant or just a cafe?
-    a: It's primarily a cafe built around its coffee and jamu offerings rather than a full food menu. Confirm current food options directly with the cafe before visiting, since this is a newer opening and details can shift.
+    a: >-
+      It's primarily a cafe built around its coffee and jamu offerings rather
+      than a full food menu. Confirm current food options directly with the cafe
+      before visiting, since this is a newer opening and details can shift.
   - q: Do I need a reservation?
-    a: It's not confirmed whether reservations are required, but seating in Sangenjaya's independent cafes is often limited to a handful of counter seats and small tables. If you're visiting with a group, check ahead.
+    a: >-
+      It's not confirmed whether reservations are required, but seating in
+      Sangenjaya's independent cafes is often limited to a handful of counter
+      seats and small tables. If you're visiting with a group, check ahead.
   - q: What's nearby if I want to make an afternoon of it?
-    a: Sangenjaya's back streets are worth wandering for vintage shops, small izakaya alleys, and independent cafes. It's an easy add-on to a Shibuya visit given the one-stop train connection.
+    a: >-
+      Sangenjaya's back streets are worth wandering for vintage shops, small
+      izakaya alleys, and independent cafes. It's an easy add-on to a Shibuya
+      visit given the one-stop train connection.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/37279248_cAjv8NlBXDk3Ix574gCnEx7-QWD_DdFWkZGidHzn6E4.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/37279248_cAjv8NlBXDk3Ix574gCnEx7-QWD_DdFWkZGidHzn6E4.jpg
   credit: 'Photo: Foursquare user content (SAMAA)'
   license: foursquare
-  source: https://foursquare.com/v/68de4f7f80e52e2c89c6e993
+  source: 'https://foursquare.com/v/68de4f7f80e52e2c89c6e993'
   focus:
     x: 50
     'y': 55
 place:
   id: ChIJO5u-SQ_1GGAR8o9XhMxfyPU
   name: SAMAA_
-  address: 1-chōme-33-7 Kamiuma, Setagaya City, Tokyo 154-0011, Japan
+  address: '1-chōme-33-7 Kamiuma, Setagaya City, Tokyo 154-0011, Japan'
   rating: 4.2
-  userRatingsTotal: 100
-  googleMapsUrl: https://maps.google.com/?cid=17710510866632773618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 112
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17710510866632773618&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.6390552
   lng: 139.6683278
@@ -47,6 +74,8 @@ place:
     - 'Friday: 9:00 AM – 10:00 PM'
     - 'Saturday: 9:00 AM – 10:00 PM'
     - 'Sunday: 9:00 AM – 10:00 PM'
+  priceLevel: 2
+updatedDate: '2026-12-15'
 ---
 
 Sangenjaya doesn't look like a neighbourhood hiding an Indonesian coffee bar. It's mostly narrow lanes, decades-old apartment blocks, and small shopfronts that have belonged to the same family for two generations. Samaa sits inside one of those old buildings, a structure with roughly 70 years behind it, kept standing rather than torn down and rebuilt from scratch.

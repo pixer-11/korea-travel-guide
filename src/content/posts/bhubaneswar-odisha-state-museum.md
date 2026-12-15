@@ -3,7 +3,7 @@ title: 'Odisha State Museum: Bhubaneswar Travel Guide (4.5★)'
 description: >-
   Odisha State Museum in BJB Nagar, Bhubaneswar, holds palm-leaf manuscripts,
   Buddhist and Jain stone sculpture, and a natural history wing across several
-  galleries. 4.5★ (15,549 reviews) — what visitors say, hours, and tips.
+  galleries. 4.5★ (15,765 reviews) — what visitors say, hours, and tips.
 country: India
 region: Bhubaneswar
 category: attraction
@@ -18,16 +18,17 @@ heroImage:
     x: 55
     'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/36248491_AmeZJOnC9XlrHFRlxdsVluhTHxeKLhX-6Ii3nrs-0M0.jpg"
-    credit: "Photo: Foursquare user content (Odisha State Museum)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4f89a1b8e4b0ab0c1b378ca6"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/36248491_AmeZJOnC9XlrHFRlxdsVluhTHxeKLhX-6Ii3nrs-0M0.jpg
+    credit: 'Photo: Foursquare user content (Odisha State Museum)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4f89a1b8e4b0ab0c1b378ca6'
 place:
   id: ChIJk2xMtjenGToRLL1qb6ks-xU
   name: Odisha State Museum
   address: 'Kalpana Square, BJB Nagar, Bhubaneswar, Odisha 751014, India'
   rating: 4.5
-  userRatingsTotal: 15549
+  userRatingsTotal: 15765
   googleMapsUrl: >-
     https://maps.google.com/?cid=1583908800181222700&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +97,7 @@ faq:
       see even on a tight schedule.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-15'
 ---
 
 ## What's actually inside

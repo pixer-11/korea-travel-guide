@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: colmar-parc-saint-francois-xavier
-srcHash: 'f4d8e433d6f1'
+srcHash: '9d097f8b7685'
 title: 'Parc Saint François-Xavier: guía de viaje de Colmar (4,5★)'
-description: 'El Parc Saint François-Xavier es un tranquilo parque de barrio en la Rue de Rueil, a 15-20 minutos a pie al sur del casco antiguo de Colmar, abierto todos los días de 7:30 a 19:30. Valoración de 4,5★ (215 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Parc Saint François-Xavier es un tranquilo parque de barrio en la Rue de Rueil, a 15-20 minutos a pie al sur del casco antiguo de Colmar, abierto todos los días de 7:30 a 19:30. Valoración de 4,5★ (216 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parc Saint François-Xavier es un tranquilo parque de barrio en la Rue de Rueil, a 15-20 minutos a pie al sur del casco antiguo de Colmar, abierto todos los días de 7:30 a 19:30. Es el tipo de espacio verde que frecuentan los vecinos y no los turistas con cámara en mano, así que conviene ir las mañanas de fin de semana, entre las 8:00 y el mediodía, para encontrar los caminos más despejados. Calcule entre 30 y 45 minutos de visita; la entrada es gratuita.
 faq:
   - q: ¿Dónde está exactamente el Parc Saint François-Xavier?

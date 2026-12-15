@@ -3,7 +3,7 @@ title: 'Temple of Debod: Madrid Travel Guide (4.4★)'
 description: >-
   The Temple of Debod is a genuine 2,200-year-old Egyptian temple, gifted to
   Spain in 1968 and rebuilt on a hill in Parque del Oeste, near Príncipe Pío and
-  Plaza de España. 4.4★ (69,746 reviews) — what visitors say, hours, and tips.
+  Plaza de España. 4.4★ (71,664 reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: hidden-gem
@@ -28,7 +28,7 @@ place:
   name: Temple of Debod
   address: 'C. de Ferraz, 1, Moncloa - Aravaca, 28008 Madrid, Spain'
   rating: 4.4
-  userRatingsTotal: 69746
+  userRatingsTotal: 71664
   googleMapsUrl: >-
     https://maps.google.com/?cid=2119746020307306155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       if you go into the small on-site museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 ## Why go
 

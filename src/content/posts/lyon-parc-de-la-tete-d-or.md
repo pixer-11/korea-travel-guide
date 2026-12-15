@@ -21,7 +21,7 @@ place:
   name: Parc de la Tête d'Or
   address: 'Boulevard des Belges, 69006 Lyon, France'
   rating: 4.6
-  userRatingsTotal: 60941
+  userRatingsTotal: 61289
   googleMapsUrl: >-
     https://maps.google.com/?cid=1077885766267851836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       the week — reliable for an early walk or an evening stroll after dinner.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 ## Why go
 

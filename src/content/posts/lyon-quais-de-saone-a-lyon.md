@@ -2,7 +2,7 @@
 title: 'Quais de Saône à Lyon: Travel Guide (4.5★)'
 description: >-
   The Quais de Saône are Lyon's riverside promenade along Quai Fulchiron in the
-  5th arrondissement, open around the clock and free to walk any time. 4.5★ (232
+  5th arrondissement, open around the clock and free to walk any time. 4.5★ (240
   reviews) — what visitors say, hours, and tips.
 country: France
 region: Lyon
@@ -21,7 +21,7 @@ place:
   name: Quais de Saône à Lyon
   address: 'Quai Fulchiron, 69005 Lyon, France'
   rating: 4.5
-  userRatingsTotal: 232
+  userRatingsTotal: 240
   googleMapsUrl: >-
     https://maps.google.com/?cid=3046741929568269478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       Basilica is a short uphill walk or funicular ride from the quay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 
 ## Why go

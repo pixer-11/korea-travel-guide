@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-phnom-bakheng-temple
-srcHash: 'd171a6cdb00a'
+srcHash: '4824870707e7'
 title: 'Templo de Phnom Bakheng: Guía de Viaje de Siem Reap (4,6★)'
-description: 'El templo de Phnom Bakheng es el santuario piramidal situado en lo alto de una colina dentro del Parque Arqueológico de Angkor, en Siem Reap, célebre por ser el mejor mirador de atardeceres del parque. 4,6★ (4.291 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El templo de Phnom Bakheng es el santuario piramidal situado en lo alto de una colina dentro del Parque Arqueológico de Angkor, en Siem Reap, célebre por ser el mejor mirador de atardeceres del parque. 4,6★ (4.481 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Phnom Bakheng es el santuario piramidal situado en lo alto de una colina dentro del Parque Arqueológico de Angkor, en Siem Reap, célebre por ser el mejor mirador de atardeceres del parque. Abre todos los días de 5:00 a 19:00, y el momento más tranquilo para subir es entre la 1pm y las 2pm los días laborables; conviene evitar la avalancha de fin de semana entre las 4pm y las 7pm, salvo que no le importe compartir la cima con una multitud. Calcule entre 45 y 60 minutos para la subida y las vistas, o más si llega temprano para asegurarse un buen sitio.
 faq:
   - q: ¿Cuál es el horario de apertura de Phnom Bakheng?

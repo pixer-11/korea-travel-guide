@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-siem-reap-art-center-night-market
-srcHash: 'e7c4cd4add48'
+srcHash: '71d3bb39a2d0'
 title: 'Mercado Nocturno Art Center de Siem Reap: Guía de viaje (4,2★)'
-description: 'El Mercado Nocturno Art Center de Siem Reap está en Hospital Street, a poca distancia a pie de Pub Street, y abre de 16:00 a 23:00 todas las noches excepto los domingos, día en que permanece cerrado. 4,2★ (6.079 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Mercado Nocturno Art Center de Siem Reap está en Hospital Street, a poca distancia a pie de Pub Street, y abre de 16:00 a 23:00 todas las noches excepto los domingos, día en que permanece cerrado. 4,2★ (6.140 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Nocturno Art Center de Siem Reap está en Hospital Street, a poca distancia a pie de Pub Street, y abre de 16:00 a 23:00 todas las noches excepto los domingos, día en que permanece cerrado. Es una parada muy visitada, con hileras de puestos techados que venden artesanías, joyería, ropa y bocadillos, además de puestos económicos de masaje de pies. Conviene ir justo a la apertura, a las 16:00, o después de las 21:30, para evitar las horas de mayor concurrencia.
 faq:
   - q: ¿Cuál es el horario de apertura?

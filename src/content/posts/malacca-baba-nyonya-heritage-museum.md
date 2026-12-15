@@ -3,7 +3,7 @@ title: 'Baba & Nyonya Heritage Museum: Malacca Travel Guide (4.4★)'
 description: >-
   The Baba & Nyonya Heritage Museum sits on Jalan Tun Tan Cheng Lock in
   Malacca's heritage district, open daily 10am–4:45pm except Tuesdays. 4.4★
-  (2,402 reviews) — what visitors say, hours, and tips.
+  (2,460 reviews) — what visitors say, hours, and tips.
 country: Malaysia
 region: Malacca
 category: attraction
@@ -30,7 +30,7 @@ place:
   name: Baba & Nyonya Heritage Museum
   address: '48-50, Jalan Tun Tan Cheng Lock, 75200 Melaka, Malaysia'
   rating: 4.4
-  userRatingsTotal: 2402
+  userRatingsTotal: 2460
   googleMapsUrl: >-
     https://maps.google.com/?cid=5258731460088374001&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       heritage-district walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 
 ## Why go

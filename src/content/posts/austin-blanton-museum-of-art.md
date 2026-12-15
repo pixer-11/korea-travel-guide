@@ -1,40 +1,47 @@
 ---
-title: "Blanton Museum of Art: Austin Travel Guide (4.7★)"
-description: "The Blanton Museum of Art sits on the University of Texas at Austin campus, right at the corner of Martin Luther King Jr Blvd and Congress Avenue downtown, and it's the state's largest university art museum. 4.7★ (3,749 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Austin"
-category: "attraction"
-pubDate: "2026-09-10T07:46:28.523Z"
+title: 'Blanton Museum of Art: Austin Travel Guide (4.7★)'
+description: >-
+  The Blanton Museum of Art sits on the University of Texas at Austin campus,
+  right at the corner of Martin Luther King Jr Blvd and Congress Avenue
+  downtown, and it's the state's largest university art museum. 4.7★ (3,830
+  reviews) — what visitors say, hours, and tips.
+country: United States
+region: Austin
+category: attraction
+pubDate: '2026-09-10T07:46:28.523Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg/1920px-Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg"
-  credit: "Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Blanton_Museum_of_Art_-_UT_Austin_(54984937578).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg/1920px-Blanton_Museum_of_Art_-_UT_Austin_%2854984937578%29.jpg
+  credit: 'Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Blanton_Museum_of_Art_-_UT_Austin_(54984937578).jpg
   focus:
     x: 45
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJOzfaZJ61RIYRbcc8dXvgz74"
-  name: "Blanton Museum of Art"
-  address: "200 E Martin Luther King Jr Blvd, Austin, TX 78712, USA"
+  id: ChIJOzfaZJ61RIYRbcc8dXvgz74
+  name: Blanton Museum of Art
+  address: '200 E Martin Luther King Jr Blvd, Austin, TX 78712, USA'
   rating: 4.7
-  userRatingsTotal: 3749
-  googleMapsUrl: "https://maps.google.com/?cid=13749455008237930349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3830
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=13749455008237930349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.280810900000002
   lng: -97.7376838
-  phone: "+1 512-471-5482"
+  phone: +1 512-471-5482
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 8:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 8:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-10
+    updated: 2026-09-10T00:00:00.000Z
     weekdayBusy:
       - 12
       - 13
@@ -52,24 +59,43 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_34377a67765864386363625259495231364a5a61667a4f4a496843"
+    venueId: ven_34377a67765864386363625259495231364a5a61667a4f4a496843
 tags:
-  - "austin"
-  - "museum"
-quickAnswer: "The Blanton Museum of Art sits on the University of Texas at Austin campus, right at the corner of Martin Luther King Jr Blvd and Congress Avenue downtown, and it's the state's largest university art museum. At weekends the calmest time is the first hour after the 10am opening; from 11am the galleries stay busy, on Saturdays right through to the 8pm close. Budget two to three hours, closed Mondays, and plan around Ellsworth Kelly's freestanding chapel building, Austin, which is ticketed separately from the main galleries."
+  - austin
+  - museum
+quickAnswer: >-
+  The Blanton Museum of Art sits on the University of Texas at Austin campus,
+  right at the corner of Martin Luther King Jr Blvd and Congress Avenue
+  downtown, and it's the state's largest university art museum. At weekends the
+  calmest time is the first hour after the 10am opening; from 11am the galleries
+  stay busy, on Saturdays right through to the 8pm close. Budget two to three
+  hours, closed Mondays, and plan around Ellsworth Kelly's freestanding chapel
+  building, Austin, which is ticketed separately from the main galleries.
 faq:
-  - q: "How much time should I budget for the Blanton Museum of Art?"
-    a: "Plan on two to three hours for the main galleries and the short walk to the Austin building, longer if a special exhibition is on."
-  - q: "Is the Blanton Museum of Art open on Mondays?"
-    a: "No, it's closed Mondays. Tuesday through Sunday it opens at 10am, closing at 5pm most days and 8pm on Saturdays."
-  - q: "What is the quietest time to visit?"
-    a: "On weekends, the calmest time is the first hour after the 10am opening; from 11am crowds build, and on Saturdays they hold through the 8pm close."
-  - q: "Do I need a separate ticket for the Ellsworth Kelly building, Austin?"
-    a: "Yes, Austin requires its own timed ticket separate from general museum admission, and capacity is limited, so it's worth arranging early in your visit."
-  - q: "Where is the Blanton Museum of Art in relation to downtown Austin?"
-    a: "It sits at 200 E Martin Luther King Jr Blvd on the University of Texas campus, an easy walk from the Texas State Capitol along Congress Avenue."
+  - q: How much time should I budget for the Blanton Museum of Art?
+    a: >-
+      Plan on two to three hours for the main galleries and the short walk to
+      the Austin building, longer if a special exhibition is on.
+  - q: Is the Blanton Museum of Art open on Mondays?
+    a: >-
+      No, it's closed Mondays. Tuesday through Sunday it opens at 10am, closing
+      at 5pm most days and 8pm on Saturdays.
+  - q: What is the quietest time to visit?
+    a: >-
+      On weekends, the calmest time is the first hour after the 10am opening;
+      from 11am crowds build, and on Saturdays they hold through the 8pm close.
+  - q: 'Do I need a separate ticket for the Ellsworth Kelly building, Austin?'
+    a: >-
+      Yes, Austin requires its own timed ticket separate from general museum
+      admission, and capacity is limited, so it's worth arranging early in your
+      visit.
+  - q: Where is the Blanton Museum of Art in relation to downtown Austin?
+    a: >-
+      It sits at 200 E Martin Luther King Jr Blvd on the University of Texas
+      campus, an easy walk from the Texas State Capitol along Congress Avenue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-15'
 ---
 
 Most visitors come for one building and end up spending an afternoon in two. The Blanton is really a pair of sites: the main museum, with its two-building campus of Renaissance, American, Latin American and ancient galleries, and a short walk south to Austin, the standalone Ellsworth Kelly structure that functions as a work of art you walk into rather than a chapel in any religious sense.

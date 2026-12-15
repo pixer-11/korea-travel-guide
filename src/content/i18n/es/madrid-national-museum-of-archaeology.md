@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: madrid-national-museum-of-archaeology
-srcHash: 'de5988da8f33'
+srcHash: 'f39d55a83ff2'
 title: 'Museo Arqueológico Nacional: Guía de viaje de Madrid (4,7★)'
-description: 'El Museo Arqueológico Nacional de Madrid (MAN) se encuentra en la calle de Serrano, en el barrio de Salamanca, junto a la Biblioteca Nacional, y reúne desde esculturas íberas y mosaicos romanos hasta cerámica islámica y una réplica a tamaño real de la cueva de Altamira. 4,7★ (28.801 opiniones): qué dicen los visitantes, horarios y consejos.'
+description: 'El Museo Arqueológico Nacional de Madrid (MAN) se encuentra en la calle de Serrano, en el barrio de Salamanca, junto a la Biblioteca Nacional, y reúne desde esculturas íberas y mosaicos romanos hasta cerámica islámica y una réplica a tamaño real de la cueva de Altamira. 4,7★ (29.282 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Arqueológico Nacional de Madrid (MAN) se encuentra en la calle de Serrano, en el barrio de Salamanca, junto a la Biblioteca Nacional, y reúne desde esculturas íberas y mosaicos romanos hasta cerámica islámica y una réplica a tamaño real de la cueva de Altamira. Conviene reservarle entre dos y tres horas y acudir un día de semana por la tarde, hacia las 18:30-19:30h, cuando hay menos gente, ya que si se llega un fin de semana por la mañana es probable encontrar cola. Se combina fácilmente con el parque del Retiro o con los museos del Triángulo del Arte, todos a poca distancia a pie.
 faq:
   - q: ¿Cuánto tiempo hay que reservar para visitar el Museo Arqueológico Nacional?

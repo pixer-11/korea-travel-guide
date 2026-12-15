@@ -1,47 +1,69 @@
 ---
-title: "Fuxing Park: Shanghai Travel Guide (4.5★)"
-description: "Fuxing Park sits in the former French Concession on Fu Xing Zhong Lu in Huangpu District, Shanghai, a short walk from Xintiandi. 4.5★ (387 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Shanghai"
-category: "attraction"
-pubDate: "2026-09-09T07:46:28.126Z"
+title: 'Fuxing Park: Shanghai Travel Guide (4.5★)'
+description: >-
+  Fuxing Park sits in the former French Concession on Fu Xing Zhong Lu in
+  Huangpu District, Shanghai, a short walk from Xintiandi. 4.5★ (409 reviews) —
+  what visitors say, hours, and tips.
+country: China
+region: Shanghai
+category: attraction
+pubDate: '2026-09-09T07:46:28.126Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Fuxing_Park%2C_Shanghai.JPG/1920px-Fuxing_Park%2C_Shanghai.JPG"
-  credit: "Photo: Jpbowen / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Fuxing_Park,_Shanghai.JPG"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Fuxing_Park%2C_Shanghai.JPG/1920px-Fuxing_Park%2C_Shanghai.JPG
+  credit: 'Photo: Jpbowen / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Fuxing_Park,_Shanghai.JPG'
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery: []
 place:
-  id: "ChIJG66k73RwsjUREw5sPBxvjYw"
-  name: "Fuxing Park"
-  address: "516 Fu Xing Zhong Lu, Huang Pu Qu, Shang Hai Shi, China, 200025"
+  id: ChIJG66k73RwsjUREw5sPBxvjYw
+  name: Fuxing Park
+  address: '516 Fu Xing Zhong Lu, Huang Pu Qu, Shang Hai Shi, China, 200025'
   rating: 4.5
-  userRatingsTotal: 387
-  googleMapsUrl: "https://maps.google.com/?cid=10127873304089595411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 409
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10127873304089595411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 31.216192
   lng: 121.4698992
-  phone: "+86 21 6372 0662"
+  phone: +86 21 6372 0662
 tags:
-  - "shanghai"
-  - "park"
-quickAnswer: "Fuxing Park sits in the former French Concession on Fu Xing Zhong Lu in Huangpu District, Shanghai, a short walk from Xintiandi. It's a quiet, French colonial-era garden with a central fountain, ponds and tree-lined walks, and it stays well under the tourist radar compared to nearby attractions. Go early morning for tai chi crowds or late afternoon for the calmest light."
+  - shanghai
+  - park
+quickAnswer: >-
+  Fuxing Park sits in the former French Concession on Fu Xing Zhong Lu in
+  Huangpu District, Shanghai, a short walk from Xintiandi. It's a quiet, French
+  colonial-era garden with a central fountain, ponds and tree-lined walks, and
+  it stays well under the tourist radar compared to nearby attractions. Go early
+  morning for tai chi crowds or late afternoon for the calmest light.
 faq:
-  - q: "Is Fuxing Park free to visit?"
-    a: "Yes, there's no admission fee and no ticket gate; it's an open municipal park."
-  - q: "How do I get to Fuxing Park by metro?"
-    a: "Take Line 1 or Line 10 to South Shaanxi Road Station and walk about 5 to 8 minutes east to the main gate on Gao'an Lu."
-  - q: "How long should I spend there?"
-    a: "30 to 45 minutes covers the fountain, ponds and rose garden at an easy walking pace."
-  - q: "When is the best time to visit?"
-    a: "Early morning (before 8am) for tai chi and quiet light, or spring and autumn for the mildest weather; avoid midday in summer since shade is limited."
-  - q: "What's nearby?"
-    a: "Xintiandi's shopping and dining lanes are about a 10-minute walk south, and the Sun Yat-sen Former Residence is roughly 10 to 15 minutes on foot."
+  - q: Is Fuxing Park free to visit?
+    a: >-
+      Yes, there's no admission fee and no ticket gate; it's an open municipal
+      park.
+  - q: How do I get to Fuxing Park by metro?
+    a: >-
+      Take Line 1 or Line 10 to South Shaanxi Road Station and walk about 5 to 8
+      minutes east to the main gate on Gao'an Lu.
+  - q: How long should I spend there?
+    a: >-
+      30 to 45 minutes covers the fountain, ponds and rose garden at an easy
+      walking pace.
+  - q: When is the best time to visit?
+    a: >-
+      Early morning (before 8am) for tai chi and quiet light, or spring and
+      autumn for the mildest weather; avoid midday in summer since shade is
+      limited.
+  - q: What's nearby?
+    a: >-
+      Xintiandi's shopping and dining lanes are about a 10-minute walk south,
+      and the Sun Yat-sen Former Residence is roughly 10 to 15 minutes on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-15'
 ---
 
 ## A French Concession leftover most tourists skip

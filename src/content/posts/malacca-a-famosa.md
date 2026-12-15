@@ -21,7 +21,7 @@ place:
   name: A Famosa
   address: 'Jln Kota, Banda Hilir, 75000 Melaka, Malaysia'
   rating: 4.4
-  userRatingsTotal: 19684
+  userRatingsTotal: 19884
   googleMapsUrl: >-
     https://maps.google.com/?cid=14043589766860923829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 
 ## Why go

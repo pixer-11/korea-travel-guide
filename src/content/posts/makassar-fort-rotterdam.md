@@ -20,13 +20,13 @@ place:
   id: ChIJ7zfOEbACvy0RI8-2wSg57Sg
   name: Fort Rotterdam
   address: >-
-    No.Road, Jl. Ujung Pandang, Bulo Gading, Kec. Ujung Pandang, Kota Makassar,
-    Sulawesi Selatan 90171, Indonesia
+    Jl. Ujung Pandang 001, RT./RW/RW.: 003, Bulo Gading, Kec. Ujung Pandang,
+    Kota Makassar, Sulawesi Selatan 90111, Indonesia
   rating: 4.5
-  userRatingsTotal: 14465
+  userRatingsTotal: 14520
   googleMapsUrl: >-
     https://maps.google.com/?cid=2949076178209001251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: -5.1340004
   lng: 119.40563110000001
   openingHours:
@@ -37,7 +37,7 @@ place:
     - 'Friday: 8:00 AM – 6:00 PM'
     - 'Saturday: 8:00 AM – 6:00 PM'
     - 'Sunday: 8:00 AM – 6:00 PM'
-  phone: '+62 812-4488-8686'
+  phone: +62 812-4488-8686
 tags:
   - makassar
   - hidden gem
@@ -72,8 +72,8 @@ faq:
       traditional Bugis schooner port, is a short drive away for a
       maritime-history add-on.
 aiGenerated: true
-draft: false
-updatedDate: '2026-09-09'
+draft: true
+updatedDate: '2026-12-15'
 ---
 ## Why go
 

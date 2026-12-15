@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: malacca-baba-nyonya-heritage-museum
-srcHash: 'bdf8fdc08c41'
+srcHash: '97eb94feee0a'
 title: 娘惹博物馆（Baba & Nyonya Heritage Museum）：马六甲旅行指南（4.4★）
-description: 娘惹博物馆坐落在马六甲古迹区的陈祯禄街（Jalan Tun Tan Cheng Lock）上，每日上午10点至下午4点45分开放，周二休馆。4.4★（2,402条评价）——看看游客怎么说，附开放时间与实用贴士。
+description: 娘惹博物馆坐落在马六甲古迹区的陈祯禄街（Jalan Tun Tan Cheng Lock）上，每日上午10点至下午4点45分开放，周二休馆。4.4★（2,460条评价）——看看游客怎么说，附开放时间与实用贴士。
 quickAnswer: 娘惹博物馆坐落在马六甲古迹区的陈祯禄街（Jalan Tun Tan Cheng Lock）上，每日上午10点至下午4点45分开放，周二休馆。这栋修复完好的19世纪峇峇娘惹（Peranakan）大宅，跟随导览走一圈大约需要45到60分钟。周末从上午10点到下午4点人流都很密集，建议开馆时准时抵达，或者下午3点后再来，避开人潮高峰。
 faq:
   - q: 开放时间是几点?

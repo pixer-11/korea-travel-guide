@@ -1,6 +1,8 @@
 ---
 title: 'Prés de L''AS: Where to Eat in Tokyo'
-description: 'Prés de L''AS in Tokyo, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: >-
+  Prés de L'AS in Tokyo, Japan — a new/trending spot: what it is, where it is,
+  and how to visit.
 country: Japan
 region: Tokyo
 category: restaurant
@@ -8,38 +10,58 @@ pubDate: '2026-09-09'
 tags:
   - tokyo
   - new & trending
-quickAnswer: Prés de L'AS is the newer, more casual Harajuku offshoot of L'AS, the acclaimed modern French restaurant in Tokyo known for its crispy foie gras sandwich. It serves a shorter, relaxed omakase-style course rather than the full tasting menu of the flagship. Book ahead, as tables tied to a name this buzzy fill fast, and confirm current hours before you go.
+quickAnswer: >-
+  Prés de L'AS is the newer, more casual Harajuku offshoot of L'AS, the
+  acclaimed modern French restaurant in Tokyo known for its crispy foie gras
+  sandwich. It serves a shorter, relaxed omakase-style course rather than the
+  full tasting menu of the flagship. Book ahead, as tables tied to a name this
+  buzzy fill fast, and confirm current hours before you go.
 faq:
   - q: What is Prés de L'AS known for?
-    a: It's the relaxed Harajuku offshoot of modern French restaurant L'AS, serving a shorter omakase course that still includes the flagship's famed crispy foie gras sandwich.
+    a: >-
+      It's the relaxed Harajuku offshoot of modern French restaurant L'AS,
+      serving a shorter omakase course that still includes the flagship's famed
+      crispy foie gras sandwich.
   - q: Do I need a reservation?
-    a: Yes. As a trending offshoot of an already acclaimed restaurant, tables get booked quickly; reserve online or by phone well ahead and confirm details close to your visit date.
+    a: >-
+      Yes. As a trending offshoot of an already acclaimed restaurant, tables get
+      booked quickly; reserve online or by phone well ahead and confirm details
+      close to your visit date.
   - q: How is it different from the original L'AS?
-    a: Prés de L'AS is more casual and offers a shorter course format, while the original L'AS runs a fuller, more formal tasting menu.
+    a: >-
+      Prés de L'AS is more casual and offers a shorter course format, while the
+      original L'AS runs a fuller, more formal tasting menu.
   - q: What should I check before going?
-    a: Since it's newly opened, opening days and hours can shift; confirm current times and reservation policy directly with the restaurant the same week you plan to visit.
+    a: >-
+      Since it's newly opened, opening days and hours can shift; confirm current
+      times and reservation policy directly with the restaurant the same week
+      you plan to visit.
   - q: What's nearby if I want to make a day of it?
-    a: It's in Harajuku, so pair a meal here with a walk through Takeshita Street or Yoyogi Park, both an easy stroll away.
+    a: >-
+      It's in Harajuku, so pair a meal here with a walk through Takeshita Street
+      or Yoyogi Park, both an easy stroll away.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/4823834_Q5zIfnGrLAyc2ZIIuV6_24qjT7Kjpct9go7gMg10DYo.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/4823834_Q5zIfnGrLAyc2ZIIuV6_24qjT7Kjpct9go7gMg10DYo.jpg
   credit: 'Photo: Foursquare user content (Près De L''as)'
   license: foursquare
-  source: https://foursquare.com/v/69e8bc08cd08f20583d72a57
+  source: 'https://foursquare.com/v/69e8bc08cd08f20583d72a57'
   focus:
     x: 45
     'y': 45
 place:
   id: ChIJDcvdXACNGGARXYaUEV2ReXw
   name: Prés de L’AS
-  address: Japan, 〒150-0001 Tokyo, Shibuya, Jingūmae, 1-chōme−13−１４ 原宿クエスト 6階
+  address: 'Japan, 〒150-0001 Tokyo, Shibuya, Jingūmae, 1-chōme−13−１４ 原宿クエスト 6階'
   rating: 3.9
-  userRatingsTotal: 75
-  googleMapsUrl: https://maps.google.com/?cid=8969359961797985885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 102
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8969359961797985885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.6696945
   lng: 139.703747
-  phone: '+81 3-6804-3842'
+  phone: +81 3-6804-3842
   openingHours:
     - 'Monday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM'
     - 'Tuesday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM'
@@ -50,6 +72,7 @@ place:
     - 'Sunday: 11:00 AM – 3:00 PM, 5:00 – 10:00 PM'
 draft: true
 heldReason: rating
+updatedDate: '2026-12-15'
 ---
 
 ## What Prés de L'AS actually is

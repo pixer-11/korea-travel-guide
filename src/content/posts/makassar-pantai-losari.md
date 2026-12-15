@@ -3,7 +3,7 @@ title: 'Pantai Losari: Makassar Travel Guide (4.6★)'
 description: >-
   Pantai Losari is Makassar's waterfront promenade on the Makassar Strait, open
   around the clock, and best experienced right before and during sunset. 4.6★
-  (4,924 reviews) — what visitors say, hours, and tips.
+  (4,959 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
 category: attraction
@@ -29,7 +29,7 @@ place:
     Jl. Somba OPU No.57, Maloku, Kec. Ujung Pandang, Kota Makassar, Sulawesi
     Selatan 90111, Indonesia
   rating: 4.6
-  userRatingsTotal: 4924
+  userRatingsTotal: 4959
   googleMapsUrl: >-
     https://maps.google.com/?cid=8825372855740191239&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       or quick becak ride away, and pair well with a Losari sunset stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-09'
+updatedDate: '2026-12-15'
 ---
 ## Why go
 

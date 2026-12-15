@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: lyon-lyon-botanical-garden
-srcHash: '697d368630d6'
+srcHash: 'ff8d38545988'
 title: 'Jardín Botánico de Lyon: Guía de Viaje (4.7★)'
-description: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre de 9:00 a 18:00 todos los días (9:00 a 17:00 los domingos). Con 4.7★ (4,838 reseñas), aquí tienes lo que dicen los visitantes, los horarios y algunos consejos.
+description: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre de 9:00 a 18:00 todos los días (9:00 a 17:00 los domingos). Con 4.7★ (4,886 reseñas), aquí tienes lo que dicen los visitantes, los horarios y algunos consejos.
 quickAnswer: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre de 9:00 a 18:00 todos los días (9:00 a 17:00 los domingos). Para encontrar los invernaderos casi vacíos, conviene ir un día de semana entre las 9:00 y las 10:00, ya que los fines de semana el lugar se llena a partir de la 1 de la tarde. Para recorrer bien tanto los invernaderos como los parterres al aire libre, hay que reservar entre 90 minutos y dos horas.
 faq:
   - q: ¿Es gratuita la entrada al Jardín Botánico de Lyon?

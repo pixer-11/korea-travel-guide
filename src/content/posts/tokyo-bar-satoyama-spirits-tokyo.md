@@ -1,6 +1,8 @@
 ---
 title: 'Bar Satoyama Spirits: Tokyo Travel Guide'
-description: 'Bar Satoyama Spirits Tokyo in Tokyo, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: >-
+  Bar Satoyama Spirits Tokyo in Tokyo, Japan — a new/trending spot: what it is,
+  where it is, and how to visit.
 country: Japan
 region: Tokyo
 category: trendy
@@ -8,30 +10,52 @@ pubDate: '2026-09-09'
 tags:
   - tokyo
   - new & trending
-quickAnswer: 'Bar Satoyama Spirits Tokyo is a 30-seat bar near Ebisu Station that opened in August 2026, built around a partnership with the Japan Botanical Research Institute. Instead of imported gin, whisky or vermouth, drinks run on wild-harvested Japanese forest botanicals, roots, barks and foraged herbs. Book ahead: a room this size and this new fills fast, and hours aren''t fixed publicly yet.'
+quickAnswer: >-
+  Bar Satoyama Spirits Tokyo is a 30-seat bar near Ebisu Station that opened in
+  August 2026, built around a partnership with the Japan Botanical Research
+  Institute. Instead of imported gin, whisky or vermouth, drinks run on
+  wild-harvested Japanese forest botanicals, roots, barks and foraged herbs.
+  Book ahead: a room this size and this new fills fast, and hours aren't fixed
+  publicly yet.
 faq:
   - q: How do I get to Bar Satoyama Spirits?
-    a: It's near Ebisu Station, reachable via the JR Yamanote line, JR Saikyo line, or the Hibiya Metro line. Ebisu Garden Place and the surrounding bar district are a short walk away.
+    a: >-
+      It's near Ebisu Station, reachable via the JR Yamanote line, JR Saikyo
+      line, or the Hibiya Metro line. Ebisu Garden Place and the surrounding bar
+      district are a short walk away.
   - q: What kind of drinks does it serve?
-    a: Cocktails and spirits made from wild-harvested Japanese forest botanicals, roots, barks and herbs sourced through a partnership with the Japan Botanical Research Institute, rather than imported gin, whisky or vermouth.
+    a: >-
+      Cocktails and spirits made from wild-harvested Japanese forest botanicals,
+      roots, barks and herbs sourced through a partnership with the Japan
+      Botanical Research Institute, rather than imported gin, whisky or
+      vermouth.
   - q: Do I need a reservation?
-    a: The bar only seats about 30 people and opened in August 2026 to a lot of interest, so booking ahead is strongly recommended over walking in.
+    a: >-
+      The bar only seats about 30 people and opened in August 2026 to a lot of
+      interest, so booking ahead is strongly recommended over walking in.
   - q: What are the opening hours and prices?
-    a: These weren't widely published at launch and may still be settling. Confirm current hours and any menu pricing directly with the bar before you visit.
+    a: >-
+      These weren't widely published at launch and may still be settling.
+      Confirm current hours and any menu pricing directly with the bar before
+      you visit.
   - q: What else is nearby if I want to make a night of it?
-    a: Ebisu is packed with small bars, yakitori counters and izakayas, so it's easy to pair Satoyama Spirits with a wider bar crawl through the neighborhood.
+    a: >-
+      Ebisu is packed with small bars, yakitori counters and izakayas, so it's
+      easy to pair Satoyama Spirits with a wider bar crawl through the
+      neighborhood.
 aiGenerated: true
 place:
   id: ChIJT2PlwQiLGGARaqMGjRpEHtY
   name: SATOYAMA SPIRITS TOKYO
-  address: Japan, 〒150-0021 Tokyo, Shibuya, Ebisunishi, 1-chōme−13−２ Sanki Bldg., 2F
+  address: 'Japan, 〒150-0021 Tokyo, Shibuya, Ebisunishi, 1-chōme−13−２ Sanki Bldg., 2F'
   rating: 5
-  userRatingsTotal: 38
-  googleMapsUrl: https://maps.google.com/?cid=15428844254243758954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 65
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15428844254243758954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.6475137
   lng: 139.7080107
-  phone: '+81 3-6416-9380'
+  phone: +81 3-6416-9380
   openingHours:
     - 'Monday: 6:00 PM – 2:00 AM'
     - 'Tuesday: 6:00 PM – 2:00 AM'
@@ -40,7 +64,9 @@ place:
     - 'Friday: 6:00 PM – 2:00 AM'
     - 'Saturday: 6:00 PM – 2:00 AM'
     - 'Sunday: Closed'
+  priceLevel: 2
 photoless: true
+updatedDate: '2026-12-15'
 ---
 
 ## What makes this bar different

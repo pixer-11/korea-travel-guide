@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: madrid-national-museum-of-archaeology
-srcHash: 'de5988da8f33'
+srcHash: 'f39d55a83ff2'
 title: 马德里国家考古博物馆旅行指南（4.7★）
-description: 马德里国家考古博物馆（Museo Arqueológico Nacional，简称MAN）位于萨拉曼卡区（Salamanca）塞拉诺街（Calle de Serrano），紧邻国家图书馆，馆藏从伊比利亚雕塑、罗马镶嵌画到伊斯兰陶器，还有一座与原物等大的阿尔塔米拉洞穴复制品，应有尽有。4.7★（28,801条评价）——看看游客怎么说，附开放时间与实用建议。
+description: 马德里国家考古博物馆（Museo Arqueológico Nacional，简称MAN）位于萨拉曼卡区（Salamanca）塞拉诺街（Calle de Serrano），紧邻国家图书馆，馆藏从伊比利亚雕塑、罗马镶嵌画到伊斯兰陶器，还有一座与原物等大的阿尔塔米拉洞穴复制品，应有尽有。4.7★（29,282条评价）——看看游客怎么说，附开放时间与实用建议。
 quickAnswer: 马德里国家考古博物馆（Museo Arqueológico Nacional，简称MAN）位于萨拉曼卡区塞拉诺街，紧邻国家图书馆，馆藏范围极广，从伊比利亚雕塑、罗马镶嵌画，到伊斯兰陶器，再到与原物等大的阿尔塔米拉洞穴复制品，一应俱全。建议预留两到三个小时游览，最好选在工作日晚上6:30至7:30之间前往，这时人最少；如果周末上午到访，则要有排队的准备。这里离丽池公园（Retiro）和"黄金三角"艺术博物馆区都很近，步行即可到达，很适合安排在同一天游览。
 faq:
   - q: 参观国家考古博物馆大概需要多长时间？

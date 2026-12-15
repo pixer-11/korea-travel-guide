@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: lyon-marche-saint-antoine
-srcHash: '50ecb2765d56'
+srcHash: '742c38efd272'
 title: 'Marché Saint-Antoine: guía de viaje de Lyon (4,6★)'
-description: 'El Marché Saint-Antoine es el mercado al aire libre que se extiende junto al río a lo largo del Quai des Célestins, en la Presqu''île de Lyon: un mercado de abastos de verdad, no una atracción turística. 4,6★ (329 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Marché Saint-Antoine es el mercado al aire libre que se extiende junto al río a lo largo del Quai des Célestins, en la Presqu''île de Lyon: un mercado de abastos de verdad, no una atracción turística. 4,6★ (335 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Marché Saint-Antoine es el mercado al aire libre que discurre junto al río por el Quai des Célestins, en la Presqu''île de Lyon: un mercado de abastos de verdad, no una atracción turística. Conviene ir temprano el domingo por la mañana, cuando hay más puestos y la luz sobre el Saona es mejor, y evitar por completo el lunes, el miércoles y el viernes, días en que el mercado cierra. Lleve una bolsa de tela y algo de calderilla, y calcule entre 45 minutos y una hora para recorrerlo antes del desayuno o de un picnic.'
 faq:
   - q: ¿Qué días abre el Marché Saint-Antoine?

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: austin-blanton-museum-of-art
-srcHash: '9696e4bde730'
+srcHash: '74b118f4a0c5'
 title: 'Museo de Arte Blanton: guía de viaje de Austin (4.7★)'
-description: En pleno campus de la Universidad de Texas en Austin, en la esquina de Martin Luther King Jr Blvd con Congress Avenue, se alza el Museo de Arte Blanton, el mayor museo universitario de arte del estado. Con 4.7★ (3,749 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+description: En pleno campus de la Universidad de Texas en Austin, en la esquina de Martin Luther King Jr Blvd con Congress Avenue, se alza el Museo de Arte Blanton, el mayor museo universitario de arte del estado. Con 4.7★ (3,830 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno campus de la Universidad de Texas en Austin, en la esquina de Martin Luther King Jr Blvd con Congress Avenue, en el centro de la ciudad, se alza el Museo de Arte Blanton (Blanton Museum of Art), el mayor museo universitario de arte del estado. Los fines de semana, el momento más tranquilo es la primera hora tras la apertura de las 10am; a partir de las 11am las salas se llenan y, los sábados, siguen concurridas hasta el cierre de las 8pm. Reserve entre dos y tres horas para la visita y tenga en cuenta que cierra los lunes. Organícese también en función de Austin, el edificio exento que Ellsworth Kelly concibió a modo de capilla y que requiere una entrada distinta de la de las salas principales.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Arte Blanton?
