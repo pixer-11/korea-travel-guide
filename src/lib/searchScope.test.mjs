@@ -50,8 +50,10 @@ test('a same-named city in another country is not this one', () => {
 // and the checklist. Its hook attribute must stay its own.
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 test('the site search hook attribute is used by the search box alone', () => {
-  const dir = new URL('../components/', import.meta.url).pathname;
+  // fileURLToPath, not .pathname: on Windows .pathname is /C:/..., which readdirSync reads as C:\\C:\\...
+  const dir = fileURLToPath(new URL('../components/', import.meta.url));
   const users = readdirSync(dir).filter((f) => f.endsWith('.astro') && readFileSync(join(dir, f), 'utf8').includes('data-site-search'));
   assert.deepEqual(users, ['Search.astro']);
 });

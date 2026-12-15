@@ -4397,11 +4397,11 @@
     "es": "Día de la Mujer (observado)",
     "zh": "妇女节(顺延)"
   },
-  "Vietnam|29 of Lunar New Year": {
-    "ko": "설날 전야",
-    "ja": "旧正月の大晦日",
-    "es": "Víspera del Año Nuevo Lunar",
-    "zh": "农历除夕（廿九）"
+  "Vietnam|Lunar New Year Holiday": {
+    "ko": "설 연휴",
+    "ja": "テト（旧正月）休暇",
+    "es": "Vacaciones del Año Nuevo Lunar",
+    "zh": "春节假期"
   },
   "Vietnam|Fifth Day of Lunar New Year": {
     "ko": "설날 연휴 (음력 5일)",

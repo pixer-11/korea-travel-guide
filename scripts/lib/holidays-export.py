@@ -90,6 +90,18 @@ def composed(lo, en_list, base_names, english):
     return lo
 
 
+# Names the package gets wrong for some years, replaced with one that is true
+# every year. Vietnam: when Tết's first day falls on a Saturday, the package
+# moves that day off to the working day before New Year's Eve and always calls
+# it "29 Tết" — the 29th of the last lunar month. That is only true when the
+# month has 30 days. In 2027 it has 29, so 4 February 2027 is the 28th
+# (Ministry of Home Affairs notice 11483/TB-BNV; found 2026-12-15). The day is
+# a Tết day off whatever its lunar number, so it is named that way.
+RELABEL = {
+    ("VN", "29 Tết"): ("Lunar New Year Holiday", "Nghỉ Tết Nguyên Đán"),
+}
+
+
 def main():
     iso2 = sys.argv[1].upper()
     years = [int(y) for y in sys.argv[2:]]
@@ -117,6 +129,7 @@ def main():
                 # With one name that day position is unambiguous; otherwise
                 # keep the local name rather than guess.
                 en = en_list[0] if len(lo_list) == 1 and en_list else lo
+            en, lo = RELABEL.get((iso2, lo), (en, lo))
             rows.append({"date": day.isoformat(), "name": en, "localName": lo})
     sys.stdout.reconfigure(encoding="utf-8")
     json.dump(rows, sys.stdout, ensure_ascii=False)
