@@ -146,30 +146,30 @@
     "yas-island-emirates-heritage-village",
     "singapore-chinese-new-year-river-hongbao-festival-singapore",
     "hong-kong-standard-chartered-hong-kong-marathon",
-    "marina-bay-singapore-skyline-view"
+    "marina-bay-singapore-skyline-view",
+    "jakarta-enhypen-concert-in-jakarta"
   ],
-  "lastSentDay": "2026-12-15",
+  "lastSentDay": "2026-12-16",
   "material": {
-    "day": "2026-12-15",
-    "slug": "marina-bay-singapore-skyline-view",
-    "title": "Singapore Skyline View: Marina Bay Travel Guide (4.8★)",
+    "day": "2026-12-16",
+    "slug": "jakarta-enhypen-concert-in-jakarta",
+    "title": "ENHYPEN Concert in Jakarta: Dates, Tickets & Venue (Jakarta)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-15-marina-bay-singapore-skyline-view-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-16-jakarta-enhypen-concert-in-jakarta-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-16-jakarta-enhypen-concert-in-jakarta-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-16-jakarta-enhypen-concert-in-jakarta-3.jpg"
     ],
-    "igCaption": "Free, open 24/7, and the skyline lines up like a postcard — the CBD towers, the Merlion, the \"durian\" domes, all in one frame across Marina Bay. Come at dawn for solitude or at night for the mirror-still reflections.\n\n#SingaporeSkylineView #MarinaBay #Singapore #travelguide #SingaporeSkyline\n📷 Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Benh LIEU SONG (Flickr) / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0) (edited)",
-    "thOption": "Weekend crowds hit hardest 4-5pm and 8-11pm here, but mornings between 7-8am are nearly empty. Would you trade the lit-up night skyline for a quiet sunrise view instead?",
-    "link": "https://wanderatlasguides.com/posts/marina-bay-singapore-skyline-view/"
+    "igCaption": "ENHYPEN brings ENGENE's fanchants to a full stadium bowl at Jakarta International Stadium on January 23, 2027. Between lightstick waves, wristband swaps, and rainy-season ponchos, this is a concert night with its own rulebook.\n\n#Jakarta #Indonesia #events #ENHYPENJakarta #JakartaInternationalStadium\n📷 Photo: Anthony Quintano / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: RasyaAbhirama13 / wikimedia (BY-SA) (edited)",
+    "thOption": "Indonesian promoters often require swapping your e-ticket for a wristband with ID matching the booking name. Would you double-check your ticket details before flying in for a show like this?",
+    "link": "https://wanderatlasguides.com/posts/jakarta-enhypen-concert-in-jakarta/"
   },
   "social": {
-    "thDay": "2026-12-15",
-    "thId": "18183643282450591",
-    "igDay": "2026-12-14",
-    "igId": "17922222867544831",
-    "thSlug": "marina-bay-singapore-skyline-view",
-    "igSlug": "hong-kong-standard-chartered-hong-kong-marathon",
+    "thDay": "2026-12-16",
+    "thId": "18061088507584607",
+    "igDay": "2026-12-16",
+    "igId": "18145740361624563",
+    "thSlug": "jakarta-enhypen-concert-in-jakarta",
+    "igSlug": "jakarta-enhypen-concert-in-jakarta",
     "history": [
       {
         "day": "2026-10-10",
@@ -1300,7 +1300,25 @@
         "day": "2026-12-09",
         "slug": "macau-taeyeon-concert-f-l-y-in-macau",
         "thId": "17924662263533534",
-        "igId": "18128362231937668"
+        "igId": "18128362231937668",
+        "insights": {
+          "at": "2026-12-16",
+          "th": {
+            "views": 46,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-10",
@@ -1333,6 +1351,12 @@
         "day": "2026-12-15",
         "slug": "marina-bay-singapore-skyline-view",
         "thId": "18183643282450591"
+      },
+      {
+        "day": "2026-12-16",
+        "slug": "jakarta-enhypen-concert-in-jakarta",
+        "thId": "18061088507584607",
+        "igId": "18145740361624563"
       }
     ]
   }
