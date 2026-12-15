@@ -4116,11 +4116,11 @@
   "at": "2026-09-18T13:47:37.509Z"
  },
  "es/los-angeles-hollyhock-house": {
-  "hash": "70a5ad7f338b",
+  "hash": "f8082d0879f7",
   "score": 1,
   "registerBreak": false,
-  "worst": "...tallados con el mismo patrón de malvarrosa, en eco con el friso exterior.",
-  "at": "2026-08-15T03:26:56.597Z"
+  "worst": "solo jueves, viernes y sábados, de 11am a 4pm.",
+  "at": "2026-12-15T04:01:26.697Z"
  },
  "es/los-angeles-hollywood-walk-of-fame": {
   "hash": "867d3e062e6f",
@@ -11396,11 +11396,11 @@
   "at": "2026-09-18T13:47:41.464Z"
  },
  "ja/los-angeles-hollyhock-house": {
-  "hash": "18fad2716641",
+  "hash": "5ab2cdd85fd4",
   "score": 1,
   "registerBreak": false,
-  "worst": "チケット購入で現金を使う人はもう一般的ではありません。",
-  "at": "2026-08-15T02:58:23.725Z"
+  "worst": "現地で支払う場合はカードを使います。ここでは、チケットを現金で買うことはもう一般的ではありません。",
+  "at": "2026-12-15T04:01:34.142Z"
  },
  "ja/los-angeles-hollywood-walk-of-fame": {
   "hash": "99b3b504a1a4",
@@ -18592,11 +18592,11 @@
   "at": "2026-09-18T13:47:48.925Z"
  },
  "ko/los-angeles-hollyhock-house": {
-  "hash": "27257fb101ca",
+  "hash": "97af6c8e5eb0",
   "score": 1,
   "registerBreak": false,
-  "worst": "대부분의 초행자들이 저지르는 실수는 주요 명소이니 당연히 매일 열려 있을 거라 생각하고 일요일이나 월요일에 방문하는 것입니다",
-  "at": "2026-08-15T06:14:12.814Z"
+  "worst": "눌려 있던 압박감이 풀리는 듯한 느낌을 주려고 한 라이트 특유의 기법입니다.",
+  "at": "2026-12-15T04:01:36.638Z"
  },
  "ko/los-angeles-hollywood-walk-of-fame": {
   "hash": "8cf7e0b92209",
@@ -25452,11 +25452,11 @@
   "at": "2026-09-18T13:47:54.216Z"
  },
  "zh/los-angeles-hollyhock-house": {
-  "hash": "bc91e65b4846",
+  "hash": "2c8daec45912",
   "score": 1,
   "registerBreak": false,
-  "worst": "这是赖特的标志性设计手法，旨在营造一种\"压迫感释放\"的空间体验。",
-  "at": "2026-08-15T04:01:50.877Z"
+  "worst": "这是赖特的标志性手法，让人走进房间时有种压力释放的感觉。",
+  "at": "2026-12-15T04:01:44.086Z"
  },
  "zh/los-angeles-hollywood-walk-of-fame": {
   "hash": "20f9b78424ad",
@@ -44035,5 +44035,40 @@
   "registerBreak": false,
   "worst": "공연장 밖에서 비공식 경로로 되파는 티켓은 위조 티켓일 위험이 실제로 있습니다.",
   "at": "2026-12-14T07:50:04.240Z"
+ },
+ "es/lombok-pura-lingsar": {
+  "hash": "8a1f4c195c98",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Precisamente ahí reside parte de su encanto para quien prefiere explorar a su ritmo...",
+  "at": "2026-12-15T04:01:20.503Z"
+ },
+ "es/singapore-pgl-major-singapore-2026-playoffs-counter-strike-2": {
+  "hash": "19bf6f94c61e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "es posible que las entradas compradas fuera de los canales oficiales no se validen",
+  "at": "2026-12-15T04:01:27.812Z"
+ },
+ "ja/lombok-pura-lingsar": {
+  "hash": "3e2332595160",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この寺院はすべてが水を軸に成り立っているのです。",
+  "at": "2026-12-15T04:01:33.177Z"
+ },
+ "ko/lombok-pura-lingsar": {
+  "hash": "068cb8033fe6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "두 안뜰과 연못 주변을 모두 걸어 보려면 45분에서 1시간 정도 잡으시면 됩니다.",
+  "at": "2026-12-15T04:01:35.505Z"
+ },
+ "zh/lombok-pura-lingsar": {
+  "hash": "6aee535c2834",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "比起跟着旅行团排队挪步，更喜欢按自己的节奏慢慢探索的人，会觉得这正是它的魅力所在。",
+  "at": "2026-12-15T04:01:43.096Z"
  }
 }

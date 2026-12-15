@@ -1,64 +1,64 @@
 ---
 lang: es
 slug: los-angeles-hollyhock-house
-srcHash: '4582298f8dc0'
-title: 'Hollyhock House: Guía de viaje de Los Ángeles (4.6★)'
-description: Hollyhock House, la residencia de 1921 que Frank Lloyd Wright diseñó para la petrolera Aline Barnsdall, se alza en lo alto de Barnsdall Art Park, en East Hollywood, y solo abre de jueves a sábado, de 11am a 4pm. 4.6★ (686 reseñas) — qué dicen los visitantes, horarios y consejos.
-quickAnswer: Hollyhock House, la residencia de 1921 que Frank Lloyd Wright diseñó para la petrolera Aline Barnsdall, se alza en lo alto de Barnsdall Art Park, en East Hollywood, y solo abre de jueves a sábado, de 11am a 4pm. Reserva entre 45 y 60 minutos para el recorrido autoguiado por el interior de la casa y luego aprovecha para pasear por los olivares y terrazas circundantes, con vistas al perfil de la ciudad. Todavía recibe pocas visitas en comparación con otros íconos de Los Ángeles, así que un horario temprano de jueves o viernes es tu mejor opción para tener las salas casi para ti solo.
+srcHash: '0b95a3eeda6d'
+title: 'Hollyhock House: guía de viaje de Los Ángeles (4.6★)'
+description: En lo alto del Barnsdall Art Park, en East Hollywood, se alza la Hollyhock House, la residencia que Frank Lloyd Wright terminó en 1921 para la empresaria petrolera Aline Barnsdall; solo abre de jueves a sábado, de 11am a 4pm. Con 4.6★ (686 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: En lo alto del Barnsdall Art Park, en East Hollywood, se encuentra la Hollyhock House, la residencia que Frank Lloyd Wright concluyó en 1921 para la empresaria petrolera Aline Barnsdall. Solo abre de jueves a sábado, de 11am a 4pm. Calcule entre 45 y 60 minutos para recorrer la casa por libre y, después, pasee entre los olivares y las terrazas que la rodean para disfrutar de la vista del perfil urbano. Recibe todavía pocas visitas en comparación con otros monumentos de Los Ángeles, de modo que reservar a primera hora un jueves o un viernes es la mejor manera de tener las estancias casi para usted solo.
 faq:
-  - q: ¿Cuáles son los horarios de Hollyhock House?
-    a: Abre únicamente jueves, viernes y sábado, de 11am a 4pm. Está cerrada de domingo a miércoles, así que revisa el calendario antes de planificar la visita.
-  - q: ¿Cómo llego a Hollyhock House sin auto?
-    a: Toma la línea B (Red) del Metro hasta la estación Vermont/Sunset y luego camina unos 10 minutos cuesta arriba hasta Barnsdall Art Park, en 4800 Hollywood Blvd.
-  - q: ¿Cuánto tiempo debería quedarme?
-    a: Calcula entre 45 minutos y una hora dentro de la casa para el recorrido autoguiado, más otros 20-30 minutos para explorar el parque y las terrazas alrededor.
-  - q: ¿Hollyhock House está muy concurrida?
-    a: Es un lugar poco conocido en comparación con otros íconos de Los Ángeles, por lo que rara vez se siente lleno de gente. Un horario temprano de jueves o viernes te da la mejor oportunidad de encontrar la casa casi vacía.
-  - q: ¿Hay algo más para hacer cerca?
-    a: El propio Barnsdall Art Park es gratuito todos los días e incluye olivares, vistas al perfil de la ciudad y la pequeña galería Barnsdall Art Center, lo que facilita combinarlo con un día en Hollywood o Los Feliz.
+  - q: ¿Cuál es el horario de la Hollyhock House?
+    a: Abre únicamente los jueves, viernes y sábados, de 11am a 4pm. De domingo a miércoles permanece cerrada, así que conviene consultar el calendario antes de organizar la visita.
+  - q: ¿Cómo se llega a la Hollyhock House sin coche?
+    a: Tome la línea B (Roja) del metro hasta la estación Vermont/Sunset. Desde allí hay unos 10 minutos a pie, cuesta arriba, hasta el Barnsdall Art Park, en 4800 Hollywood Blvd.
+  - q: ¿Cuánto tiempo conviene dedicarle?
+    a: El recorrido por libre del interior de la casa lleva entre 45 minutos y una hora. Sume otros 20-30 minutos para pasear por el parque y las terrazas de alrededor.
+  - q: ¿Suele haber mucha gente en la Hollyhock House?
+    a: Al ser mucho menos conocida que otros monumentos de Los Ángeles, rara vez se llena. Reservar a primera hora un jueves o un viernes le da la mejor oportunidad de encontrar la casa casi vacía.
+  - q: ¿Hay algo más que hacer en los alrededores?
+    a: El propio Barnsdall Art Park es gratuito y abre todos los días. Cuenta con olivares, vistas panorámicas de la ciudad y la pequeña galería del Barnsdall Art Center, por lo que resulta fácil incluirlo en una jornada por Hollywood o Los Feliz.
 ---
 
 ## Por qué ir
 
-Este es el único edificio de Frank Lloyd Wright abierto al público en Los Ángeles, y además es Patrimonio de la Humanidad por la UNESCO. Construida entre 1919 y 1921 para la heredera petrolera Aline Barnsdall, la casa estaba pensada como la pieza central de un complejo artístico que nunca llegó a completarse del todo.
+De todos los edificios de Frank Lloyd Wright en Los Ángeles, este es el único abierto al público y, por si fuera poco, figura en la lista del Patrimonio Mundial de la UNESCO. La casa se levantó entre 1919 y 1921 por encargo de Aline Barnsdall, heredera de una fortuna petrolera, y debía ser la pieza central de un complejo artístico que nunca llegó a completarse.
 
-Lo que sí se materializó es extraño y maravilloso: una casa de concreto envuelta en motivos abstractos de flores de malvarrosa (hollyhock), a medio camino entre un templo maya y un bungaló californiano. Wright estaba en pleno apogeo de su carrera y distraído con el Hotel Imperial de Tokio, así que su hijo Lloyd Wright y Rudolph Schindler supervisaron gran parte de la construcción.
+Lo que sí se construyó resulta tan extraño como fascinante. Se trata de una casa de hormigón envuelta en motivos abstractos inspirados en la malvarrosa (*hollyhock*), a medio camino entre un templo maya y un bungalow californiano. Wright, en plena madurez profesional, tenía la cabeza puesta en el Hotel Imperial de Tokio, de modo que buena parte de la obra quedó bajo la supervisión de Rudolph Schindler y de su hijo Lloyd Wright.
 
 ## Cómo llegar
 
-La casa se encuentra dentro de Barnsdall Art Park, en 4800 Hollywood Blvd, justo al este de Vermont Ave. La estación de Metro más cercana es Vermont/Sunset, en la línea B (Red), a unos 10 minutos de caminata cuesta arriba desde ahí.
+La casa se halla dentro del Barnsdall Art Park, en 4800 Hollywood Blvd, muy cerca de Vermont Ave por el este. La parada de metro más próxima es Vermont/Sunset, en la línea B (Roja); desde allí quedan unos 10 minutos a pie, cuesta arriba.
 
-Si prefieres no subir a pie, el parque cuenta con un pequeño estacionamiento gratuito sobre Hollywood Blvd. También se puede estacionar en la calle, sobre Vermont Ave, aunque los lugares escasean rápido los fines de semana.
+Quien prefiera ahorrarse la subida dispone de un pequeño aparcamiento gratuito en el propio parque, con acceso desde Hollywood Blvd. También se puede aparcar en la calle a lo largo de Vermont, aunque los fines de semana las plazas se agotan enseguida.
 
-## Qué verás por dentro
+## Qué verá en el interior
 
-Se ingresa a través de una logia y de inmediato notarás los techos bajos y comprimidos que se abren hacia espacios de estar más altos, un sello característico de Wright pensado para que las habitaciones transmitan una sensación de liberación de presión. La sala de estar central tiene una especie de foso de agua que corre hacia una chimenea tallada con un relieve abstracto de malvarrosa.
+La entrada se hace a través de una logia, y enseguida se percibe cómo los techos bajos y comprimidos dan paso a salas de mayor altura. Es un recurso característico de Wright, pensado para que cada estancia se viva como una liberación de la presión. En el salón principal, una lámina de agua a modo de foso avanza hacia una chimenea decorada con un relieve abstracto de malvarrosas.
 
-Mira hacia arriba en el comedor: los respaldos de las sillas están tallados con el mismo patrón de malvarrosa, en eco con el friso exterior. Los tragaluces y ventanas altas dejan entrar la luz costera que tanto le gustaba a Wright, aunque en realidad visitó muy poco el lugar durante la construcción.
+En el comedor merece la pena fijarse en los respaldos de las sillas: llevan calado el mismo motivo floral que se repite en el friso exterior. Gracias a los lucernarios y a las ventanas altas entra la luz costera que tanto apreciaba Wright, pese a que apenas pisó la obra durante la construcción.
 
-Los recorridos son autoguiados, con dispositivos de audio gratuitos o tu propio teléfono, así que puedes detenerte en los detalles en lugar de seguir el ritmo de un grupo. Calcula entre 45 minutos y una hora, más el tiempo afuera.
+La visita es libre y se realiza con audioguías gratuitas o con el propio teléfono, lo que permite detenerse en los detalles sin tener que seguir el ritmo de un grupo. Reserve entre 45 minutos y una hora, además del tiempo que pase fuera.
 
-## Los jardines y el terreno
+## Los jardines y el recinto
 
-No corras directo al auto al terminar. Barnsdall Art Park se extiende sobre una colina de olivares, y las terrazas del techo de la casa enmarcan una vista despejada hacia el letrero de Hollywood y el perfil del centro de la ciudad.
+Al terminar, no vuelva corriendo al coche. El Barnsdall Art Park ocupa una colina cubierta de olivos, y desde las azoteas de la casa se abre una vista despejada del letrero de Hollywood y de los rascacielos del centro.
 
-También hay una pequeña galería en el terreno, el Barnsdall Art Center, que vale la pena visitar si está abierta. El parque en sí es gratuito y abre todos los días, incluso cuando la casa está cerrada, así que es un buen lugar para un picnic sobre el césped, bajo los olivos.
+En el recinto hay además una pequeña galería, el Barnsdall Art Center, que merece una visita rápida si está abierta. El parque es gratuito y abre todos los días, incluso cuando la casa está cerrada, así que es un lugar estupendo para hacer un pícnic sobre la hierba a la sombra de los olivos.
 
 ## Cuándo ir
 
-Hollyhock House tiene horarios reducidos: solo jueves, viernes y sábado, de 11am a 4pm. Está cerrada de domingo a miércoles, así que organiza tu itinerario en Los Ángeles alrededor de esa ventana tan acotada.
+El horario de la Hollyhock House es reducido: solo jueves, viernes y sábados, de 11am a 4pm. De domingo a miércoles permanece cerrada, de modo que conviene organizar el itinerario por Los Ángeles en torno a esa estrecha franja.
 
-Como todavía no forma parte del circuito turístico masivo, al estilo del Getty o el Observatorio Griffith, las visitas al mediodía rara vez se sienten abarrotadas. La media mañana de un jueves o viernes suele ser el momento más tranquilo.
+Como todavía no forma parte del circuito turístico masivo, a diferencia del Getty o del Observatorio Griffith, rara vez hay aglomeraciones a mediodía. La opción más tranquila suele ser media mañana de un jueves o un viernes.
 
 ## Cómo visitarla como un local
 
-Compra tu entrada con horario asignado en línea con anticipación, en lugar de esperar poder entrar sin reserva: los grupos son pequeños y los turnos autoguiados sí se agotan los sábados. Las entradas son económicas en comparación con la mayoría de las atracciones de Los Ángeles, pero confirma el precio actual en el sitio oficial, ya que puede cambiar.
+Compre por internet y con antelación la entrada con hora asignada, en lugar de confiar en conseguirla en taquilla. Los grupos son reducidos, así que los sábados los turnos de visita libre llegan a agotarse. Las entradas son económicas en comparación con la mayoría de las atracciones de Los Ángeles, pero compruebe el precio vigente en la web oficial, porque puede variar.
 
-- Usa calzado plano: los pisos de concreto y los escalones de las terrazas son irregulares en algunos tramos
-- Lleva agua; hay poca sombra en la caminata de subida desde la estación de Metro
-- Se permite tomar fotografías dentro, pero por lo general no se permiten trípodes
-- Combina la visita con la zona de Hollywood/Los Feliz en lugar de tratarla como una parada aislada
+- Lleve calzado plano, ya que los suelos de hormigón y los escalones de las terrazas son irregulares en algunos tramos
+- Lleve agua, porque en la subida desde la parada de metro apenas hay sombra
+- Se permite hacer fotos en el interior, aunque por lo general no se admiten trípodes
+- En lugar de plantearla como una visita aislada, combínela con un recorrido por la zona de Hollywood y Los Feliz
 
-El pago en el lugar, si lo necesitas, se hace con tarjeta: el efectivo ya no es lo habitual para las entradas aquí. El personal suele estar encantado de señalar detalles que de otro modo pasarías por alto, como el patrón del tragaluz de vidrio artístico, así que anímate a preguntar en lugar de pasar de largo frente a los guías apostados en cada sala.
+Si necesita pagar allí mismo, hágalo con tarjeta: para las entradas, el efectivo ya no es lo habitual. El personal suele señalar con gusto detalles que de otro modo pasarían inadvertidos, como el diseño del lucernario de vidrio artístico. No pase de largo ante los guías apostados en cada sala y aproveche para hacerles preguntas.
 
-El error que más cometen quienes visitan por primera vez es aparecerse un domingo o lunes asumiendo que un ícono tan importante debe abrir todos los días: revisa esos horarios dos veces antes de manejar hasta allí. Complementa la visita con una caminata tranquila por las terrazas de olivos del parque; ahí es donde realmente se aprecian las líneas visuales que Wright diseñó hacia la ciudad.
+El error más frecuente de quienes van por primera vez es presentarse un domingo o un lunes dando por hecho que un monumento tan importante abre a diario. Revise el horario dos veces antes de ponerse en camino. Después de la visita, dé un paseo sin prisas por las terrazas de olivos del parque: es allí donde las perspectivas hacia la ciudad trazadas por Wright cobran todo su sentido.

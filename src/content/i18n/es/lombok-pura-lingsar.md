@@ -1,56 +1,56 @@
 ---
 lang: es
 slug: lombok-pura-lingsar
-srcHash: 'b986a46866aa'
-title: 'Pura Lingsar: Guía de viaje de Lombok (4,3★)'
-description: 'Pura Lingsar, en la aldea de Batu Kumbung, distrito de Lingsar, Lombok Barat, es el templo compartido más antiguo e importante de Lombok, construido en 1741 como lugar de culto tanto para hindúes balineses como para musulmanes sasak wetu telu. 4,2★ (518 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Pura Lingsar, en la aldea de Batu Kumbung, distrito de Lingsar, Lombok Barat, es el templo compartido más antiguo e importante de Lombok, construido en 1741 como lugar de culto tanto para hindúes balineses como para musulmanes sasak wetu telu. Se encuentra a unos 20-30 minutos en coche al noreste de Mataram, y la mayoría de los días permanece lo bastante tranquilo como para recorrer sus dos patios sin aglomeraciones. Lo ideal es ir a media mañana entre semana para disfrutar de la visita más serena, o bien organizar el viaje en torno al festival Pujawali si se prefiere verlo lleno de vida.
+srcHash: '702fa078f602'
+title: 'Pura Lingsar: guía de viaje de Lombok (4.2★)'
+description: Construido en 1741 en la aldea de Batu Kumbung (distrito de Lingsar, Lombok Barat), Pura Lingsar es el templo compartido más antiguo e importante de Lombok, donde rinden culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Con 4.2★ (518 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: En la aldea de Batu Kumbung, dentro del distrito de Lingsar (Lombok Barat), se alza Pura Lingsar, el templo compartido más antiguo e importante de Lombok. Se construyó en 1741 para que en él pudieran rendir culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Desde Mataram se llega en coche en unos 20-30 minutos en dirección noreste, y la mayoría de los días hay tan poca gente que se pueden recorrer sus dos patios con total tranquilidad. Para una visita serena, lo ideal es acudir a media mañana de un día laborable cualquiera; si prefiere verlo lleno de vida, organice el viaje en torno al festival de Pujawali.
 faq:
   - q: ¿Cómo se llega a Pura Lingsar desde Mataram o Senggigi?
-    a: En motoneta alquilada, coche privado o mediante una excursión de un día con conductor; se encuentra a unos 20-30 minutos al noreste de Mataram y no existe un autobús público directo, por lo que hace falta transporte propio o un conductor contratado.
+    a: Puede ir en moto de alquiler, en coche privado o en una excursión de un día con conductor-guía. El templo queda a unos 20-30 minutos al noreste de Mataram y ningún autobús público llega directamente, así que necesitará transporte propio o contratar a un conductor.
   - q: ¿Hay que pagar entrada?
-    a: Se pide una pequeña donación en lugar de un precio de ticket fijo, y en la puerta se proporciona o se exige un sarong; conviene llevar efectivo en rupias.
-  - q: ¿Cuál es el mejor momento para visitarlo con menos gente?
-    a: Las mañanas de días laborables suelen ser las más tranquilas, ya que Pura Lingsar recibe muchos menos visitantes que los grandes templos de Bali en el día a día.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Entre 45 minutos y una hora bastan para recorrer con calma ambos patios, los jardines con estanques de nenúfares y la alberca sagrada de las anguilas.
-  - q: ¿Cuál es la mejor época del año para verlo en plena ceremonia?
-    a: El festival Pujawali, que suele celebrarse hacia noviembre o diciembre según el calendario sasak, trae consigo el ritual de lanzamiento de arroz Perang Topat y reúne a las comunidades balinesa y sasak; conviene comprobar las fechas locales antes de planificar la visita en torno a él.
+    a: No hay un precio fijo, sino un pequeño donativo de entrada. En la puerta se facilita o se exige un sarong. Lleve efectivo en rupias.
+  - q: ¿Cuál es el momento más tranquilo para visitarlo?
+    a: Las últimas horas de la mañana de los días laborables suelen ser las más tranquilas, ya que Pura Lingsar recibe a diario muchos menos visitantes que los grandes templos de Bali.
+  - q: ¿Cuánto tiempo conviene dedicarle?
+    a: Con unos 45 minutos o una hora basta para recorrer sin prisas los dos patios, los jardines con estanques de nenúfares y el estanque sagrado de las anguilas.
+  - q: ¿En qué época del año se puede ver en plena ceremonia?
+    a: Durante el festival de Pujawali, que según el calendario sasak suele caer hacia noviembre o diciembre. Entonces se celebra el ritual del Perang Topat, en el que se lanza arroz, y se reúnen las comunidades balinesa y sasak. Consulte las fechas locales antes de planificar el viaje en función de él.
 ---
 
-La mayoría de los templos de Lombok se decantan por un lado. Pura Lingsar no. Se construyó en 1741 con el propósito específico de que hindúes balineses y musulmanes sasak wetu telu pudieran rendir culto en el mismo terreno, y ese acuerdo se ha mantenido durante casi tres siglos.
+En Lombok, casi todos los templos pertenecen a una sola fe. Pura Lingsar es la excepción. Se levantó en 1741 con el propósito expreso de que hindúes balineses y musulmanes sasak de la corriente wetu telu compartieran un mismo lugar de culto, y ese acuerdo se ha mantenido durante cerca de tres siglos.
 
 ## Dos patios, un solo templo
 
-La distribución lo explica todo antes de leer cualquier cartel. Pura Lingsar se divide en dos patios escalonados sobre una suave pendiente: el superior, Pura Gaduh, es hindú y alberga un santuario a cuadros blancos y negros (poleng) orientado hacia el monte Rinjani. El inferior, Kemaliq, pertenece a la tradición sasak wetu telu y gira en torno a una alberca alimentada por un manantial.
+Antes incluso de leer cualquier cartel, la distribución del recinto ya lo explica todo. Pura Lingsar se divide en dos patios escalonados sobre una suave pendiente. El superior, Pura Gaduh, es hindú y alberga un santuario envuelto en el característico ajedrezado blanco y negro llamado poleng, orientado hacia el Gunung Rinjani. El inferior, Kemaliq, pertenece a la tradición sasak wetu telu y se organiza en torno a un estanque alimentado por un manantial.
 
-Esa alberca inferior es el discreto centro del templo. Alberga una colonia de anguilas sagradas, veneradas por los fieles sasak, y los cuidadores venden huevos cocidos junto al borde para que los visitantes intenten atraer a alguna desde debajo de las rocas. No hay que esperar un espectáculo: las anguilas salen a la superficie cuando quieren.
+Ese estanque es el discreto corazón del templo. En él vive una colonia de anguilas que los fieles sasak consideran sagradas. En la orilla, los cuidadores venden huevos cocidos para que el visitante intente atraer a alguna de debajo de las rocas. No espere ningún espectáculo: las anguilas salen cuando les parece.
 
-Entre los dos patios, unos senderos atraviesan jardines cuidados y pasan junto a estanques de nenúfares alimentados por el mismo manantial natural que abastece la alberca. El agua es la lógica que sostiene todo el conjunto: se trata de una región arrocera, y el manantial de Lingsar se considera desde hace mucho tiempo la fuente que mantiene fértiles los arrozales cercanos.
+Entre ambos patios, los senderos atraviesan jardines bien recortados y bordean estanques de nenúfares que se nutren del mismo manantial natural que abastece el estanque. Todo el lugar gira en torno al agua. Esta es una región arrocera, y desde hace mucho tiempo se considera que el manantial de Lingsar es la fuente que mantiene fértiles los arrozales de los alrededores.
 
 ## Cómo llegar y qué esperar
 
-Pura Lingsar se ubica en la aldea de Batu Kumbung, distrito de Lingsar, sobre Jalan Raya, a unos 20-30 minutos en coche o motoneta al noreste de Mataram. No hay tren ni autobús público que lleve directamente hasta la puerta, así que la mayoría de los visitantes llegan en motoneta alquilada, coche privado o como parte de una excursión de un día con conductor que también incluya el casco antiguo de Mataram o los jardines acuáticos de Narmada, cercanos a la zona.
+Pura Lingsar se encuentra en la aldea de Batu Kumbung, en el distrito de Lingsar, sobre la Jalan Raya. Desde Mataram se tarda entre 20 y 30 minutos en coche o en moto, en dirección noreste. Como ningún tren ni autobús público llega directamente hasta la puerta, la mayoría de los visitantes acude en moto de alquiler o en coche privado. Otros lo incluyen en una excursión de un día con conductor-guía que abarca también el casco antiguo de Mataram o los cercanos jardines acuáticos de Narmada.
 
-Conviene reservar entre 45 minutos y una hora para recorrer con calma ambos patios y la zona de la alberca. La entrada consiste en una pequeña donación en lugar de un precio de ticket fijo, y en la puerta se entrega o se exige un sarong o una faja; hay que llevarlo puesto incluso en el patio sasak, ya que cubrirse las piernas es obligatorio en todo el recinto.
+Para recorrer con calma los dos patios y la zona del estanque, calcule entre 45 minutos y una hora. No hay un precio fijo de entrada, sino un pequeño donativo. En la puerta se facilita o se exige un sarong o un fajín. Llévelo puesto también en el patio sasak, porque en todo el recinto se espera que las piernas vayan cubiertas.
 
-## Visitar fuera de temporada de festivales
+## La visita fuera de la temporada de festivales
 
-En condiciones normales, Pura Lingsar recibe muchas menos visitas de las que se ven en los grandes templos de Bali, y esa es justamente parte de su atractivo para quienes prefieren explorar a su propio ritmo en lugar de seguir a un grupo turístico. A media mañana entre semana suele ser el momento más sencillo para tener los jardines casi en exclusiva.
+En condiciones normales, Pura Lingsar recibe muchísima menos gente que los grandes templos de Bali. Precisamente ahí reside parte de su encanto para quien prefiere explorar a su ritmo en lugar de avanzar a empujones detrás de un grupo organizado. A media mañana de un día laborable suele resultar más fácil tener los jardines prácticamente para uno mismo.
 
-La excepción es el festival Pujawali, que se celebra normalmente hacia noviembre o diciembre según el calendario sasak, coincidiendo con el Purnama Sasih Kepitu (la séptima luna llena). Entonces, las comunidades balinesa y sasak se reúnen para un ritual ceremonial de lanzamiento de arroz y fruta llamado Perang Topat. Quien busque ambiente y ceremonia debería planificar su visita para esas fechas; quien prefiera quietud, mejor evitarlas.
+La excepción es el festival de Pujawali. Suele celebrarse hacia noviembre o diciembre, coincidiendo con el Purnama Sasih Kepitu (la séptima luna llena) del calendario sasak. En esas fechas, las comunidades balinesa y sasak se reúnen para el Perang Topat, un ritual ceremonial en el que se lanzan arroz y fruta. Si busca ambiente y ceremonia, haga coincidir su visita con el festival; si lo que desea es sosiego, evítelo.
 
 ## Cómo interpretar los santuarios sin guía
 
-Antes de entrar conviene conocer algunos detalles, ya que apenas hay señalización en inglés.
+Apenas hay indicaciones en inglés, así que conviene conocer algunos detalles antes de entrar.
 
-- La tela poleng (a cuadros blancos y negros) del santuario superior indica su carácter hindú y representa el equilibrio entre fuerzas opuestas, un motivo habitual en los templos hindúes de Bali y Lombok.
-- El nombre del patio Kemaliq proviene de una palabra sasak que significa aproximadamente "prohibido" o "sagrado", en referencia al manantial y la alberca.
-- Los huevos cocidos que se venden cerca de la alberca son para alimentar a las anguilas, no para comer; los lugareños consideran avistar una anguila un pequeño buen augurio.
-- Por lo general, se puede fotografiar en ambos patios, aunque conviene pedir permiso antes de fotografiar a alguien mientras reza.
+- La tela poleng, con su ajedrezado blanco y negro, identifica como hindú el santuario superior. Simboliza el equilibrio entre fuerzas opuestas y es un motivo habitual en los lugares hindúes de Bali y de Lombok.
+- El nombre del patio Kemaliq procede de una palabra sasak que viene a significar «prohibido» o «sagrado», en alusión al manantial y al estanque.
+- Los huevos cocidos que se venden junto al estanque sirven para alimentar a las anguilas, no para comérselos. Para la gente del lugar, ver una anguila es un pequeño buen augurio.
+- Por lo general se pueden hacer fotos en los dos patios, aunque conviene pedir permiso antes de fotografiar a alguien que esté rezando.
 
-## Normas de comportamiento que de verdad importan aquí
+## Normas de cortesía que de verdad importan
 
-Este es un templo en funcionamiento para dos religiones activas, no un museo, y ambas comunidades siguen utilizándolo para el culto habitual. Hay que moverse con discreción cerca de quienes rezan, mantener la voz baja dentro del patio de Kemaliq y no subir a las plataformas de los santuarios aunque parezcan desatendidas.
+No se trata de un museo, sino de un templo en pleno uso para dos religiones vivas, cuyas comunidades siguen acudiendo a él para su culto habitual. Muévase con discreción cerca de quienes estén rezando y hable en voz baja dentro del patio Kemaliq. Tampoco suba a las plataformas de los santuarios, aunque parezca que no hay nadie vigilando.
 
-No se espera propina, pero el templo depende de la pequeña donación de entrada y de las modestas tarifas por el alquiler de sarongs o por dar de comer a las anguilas, así que conviene llevar algo de efectivo en rupias en lugar de dar por hecho que se puede pagar con tarjeta. Si se combina esta visita con los jardines de Narmada o una parada en la ciudad de Mataram, Lingsar funciona muy bien como etapa de media mañana, antes de que el tráfico en la carretera de circunvalación aumente conforme avanza el día.
+No se esperan propinas. Sin embargo, el templo se sostiene gracias al pequeño donativo de entrada y a las modestas tarifas por alquilar el sarong o dar de comer a las anguilas, así que lleve algo de efectivo en rupias en lugar de dar por hecho que se puede pagar con tarjeta. Si piensa combinar la visita con los jardines de Narmada o con una parada en Mataram, Lingsar encaja bien como etapa de media mañana, antes de que aumente el tráfico en la carretera de circunvalación a lo largo del día.
