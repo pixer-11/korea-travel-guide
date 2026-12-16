@@ -183,3 +183,32 @@ test('publish.yml 의 본 작업은 슬롯 가드 결과에 걸려 있다', asyn
   assert.equal(gen.needs, 'slot');
   assert.match(String(gen.if ?? ''), /needs\.slot\.outputs\.served\s*!=\s*'true'/);
 });
+
+// 2026-12-16: publish is alarmOnly. The alarm's dispatch carries SLOT_GUARD=alarm
+// and must be guarded like the schedule run it replaced; a person's dispatch
+// (and the watchdog's) still is not.
+test('publish: the alarm dispatch stands down on a day already published', async () => {
+  const at1620 = Date.parse('2026-12-16T07:20:30Z'); // 16:20 KST 12-16
+  const manual1500 = { id: 600, conclusion: 'success', created_at: '2026-12-16T06:00:00Z' }; // 15:00 KST, by hand
+  const env = { ...baseEnv, GITHUB_EVENT_NAME: 'workflow_dispatch', SLOT_GUARD: 'alarm' };
+  const v = await slotAlreadyServed('publish.yml', { now: at1620, env, fetchImpl: apiPub([manual1500]) });
+  assert.equal(v.active, true);
+  assert.equal(v.served, true);
+});
+
+test('publish: the alarm dispatch runs when the day has no batch yet', async () => {
+  const at1620 = Date.parse('2026-12-16T07:20:30Z');
+  const yesterday = { id: 601, conclusion: 'success', created_at: '2026-12-15T07:36:00Z' };
+  const env = { ...baseEnv, GITHUB_EVENT_NAME: 'workflow_dispatch', SLOT_GUARD: 'alarm' };
+  const v = await slotAlreadyServed('publish.yml', { now: at1620, env, fetchImpl: apiPub([yesterday]) });
+  assert.equal(v.served, false);
+});
+
+test('publish: a dispatch without the alarm mark is never second-guessed', async () => {
+  const env = { ...baseEnv, GITHUB_EVENT_NAME: 'workflow_dispatch', SLOT_GUARD: '' };
+  const v = await slotAlreadyServed('publish.yml', {
+    now: Date.parse('2026-12-16T07:20:30Z'), env,
+    fetchImpl: async () => { throw new Error('must not be called'); },
+  });
+  assert.deepEqual(v, { active: false, served: false });
+});

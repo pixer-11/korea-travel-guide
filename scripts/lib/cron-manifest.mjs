@@ -37,7 +37,14 @@ export const MANIFEST = [
   // 09-10 판정)은 날짜당 한 배치가 약속이다.
   // workJob: 그날 몫을 "해낸" 실행의 증거는 conclusion 이 아니라 이 작업의 성공이다.
   // 늦게 와서 가드에 멈춘 실행도 success 로 끝나기 때문(코덱스 2026-09-30).
-  { file: 'publish.yml', name: '일일 발행', crons: ['19 7 * * *'], rescue: false, guard: 'kstDay', workJob: 'generate' },
+  // 2026-12-16 alarmOnly: 깃허브가 16:19 예약을 매일 15~20시간 늦게 배달해, 사실상
+  // 16:35 감시견 구조가 발행을 시작하고 늦은 예약은 다음 날 가드에 멈추기만 했다.
+  // 이제 알람이 16:20 에 PAT 로 직접 시작한다. PAT 로 시작한 실행이라 build-check·
+  // backfill-details 의 workflow_run 사슬도 그대로 이어진다(GITHUB_TOKEN 구조
+  // 실행은 사슬을 깨우지 못해 publish.yml 이 build-check 를 따로 불렀다).
+  { file: 'publish.yml', name: '일일 발행', crons: ['19 7 * * *'], rescue: false, guard: 'kstDay', workJob: 'generate', alarmOnly: true,
+    // alarm:'true' 가 하루 한 배치 가드를 켠다(slot-served). 사람·감시견 실행엔 없다.
+    inputsByCron: { '19 7 * * *': { alarm: 'true' } } },
   // 발행 감시견 자신은 크론이 하나뿐인데 아무도 보지 않았다 — 2026-08-30 사고의
   // 뿌리가 여기다(4.6h 지각해 자정을 넘겼고, 아예 증발했다면 발행이 멈춘 것을
   // 알아챌 사람이 없었다). 구조 발화는 안전하다: check-publish-ran 은 슬롯

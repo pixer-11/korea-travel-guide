@@ -110,8 +110,16 @@ test('everything the alarm wakes can be woken, with the inputs it is sent', () =
   }
 });
 
-test('publish itself is never in the table: only its watchdog may start it', () => {
-  assert.ok(!Object.values(SCHEDULE).flat().map(nameOf).includes('publish.yml'));
+// Until 2026-12-16 publish was never in the table: a dispatch skips the
+// one-batch-a-day guard, so only the watchdog (which checks first) could start
+// it. Now the alarm starts it daily, and only with alarm:'true', which turns the
+// guard on (slot-served SLOT_GUARD). Without that input it must never appear.
+test('publish is in the table only with the alarm input that turns its day guard on', () => {
+  const pubs = Object.values(SCHEDULE).flat().filter((t) => nameOf(t) === 'publish.yml');
+  assert.equal(pubs.length, 1);
+  assert.deepEqual(pubs[0].inputs, { alarm: 'true' });
+  const yml = readFileSync(here('../../.github/workflows/publish.yml'), 'utf8');
+  assert.match(yml, /SLOT_GUARD: \$\{\{ inputs\.alarm == 'true' && 'alarm' \|\| '' \}\}/);
 });
 
 test('the manual test endpoint cannot start the whole table', () => {

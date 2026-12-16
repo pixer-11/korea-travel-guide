@@ -6,16 +6,27 @@ name: Auto-generate & publish posts
 # since 2026-08-10, when Cloudflare's build minutes ran out and the deploy
 # moved to GitHub Actions.)
 on:
-  schedule:
-    # 07:19 UTC = 16:19 KST. Google's facts quota resets at midnight Pacific:
-    # 16:00 KST in summer, so this run opens a fresh window; 17:00 KST in winter
-    # (November to March), so it spends the last minutes of the old one. Either
-    # way its share is reserved in scripts/lib/places-budget.mjs, and in winter a
-    # manual run earlier that afternoon draws on the same share. Off the hour
-    # because GitHub drops :00 crons.
-    - cron: '19 7 * * *'
+  # No GitHub cron since 2026-12-16: the social-alarm worker dispatches this at
+  # 16:20 KST (cron-manifest.mjs, alarmOnly). GitHub delivered the cron below 15
+  # to 20 hours late every day. The slot it named is kept for the record:
+  # schedule:
+  #   # 07:19 UTC = 16:19 KST. Google's facts quota resets at midnight Pacific:
+  #   # 16:00 KST in summer, so this run opens a fresh window; 17:00 KST in winter
+  #   # (November to March), so it spends the last minutes of the old one. Either
+  #   # way its share is reserved in scripts/lib/places-budget.mjs, and in winter a
+  #   # manual run earlier that afternoon draws on the same share. Off the hour
+  #   # because GitHub drops :00 crons.
+  #   - cron: '19 7 * * *'
   workflow_dispatch: # lets you run it manually from the Actions tab
     inputs:
+      alarm:
+        # Set only by the social-alarm worker's daily 16:20 dispatch. It turns on
+        # the one-batch-per-KST-day guard (slot job) that a schedule run used to
+        # get, so the alarm can never add a second batch to a day a person or
+        # the watchdog already published. Leave blank when running by hand.
+        description: 'Set by the alarm worker only (turns on the day guard)'
+        required: false
+        default: ''
       count:
         # Blank on purpose. A default here is not a default — GitHub fills it in
         # for every manual run, so `inputs.count || <throttle>` never reaches the
@@ -107,6 +118,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
+          SLOT_GUARD: ${{ inputs.alarm == 'true' && 'alarm' || '' }}
         run: node scripts/slot-served-output.mjs publish.yml
 
   generate:

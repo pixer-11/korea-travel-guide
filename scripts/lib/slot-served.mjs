@@ -24,7 +24,10 @@ export async function slotAlreadyServed(workflowFile, {
   fetchImpl = fetch,
   env = process.env,
 } = {}) {
-  if (env.GITHUB_EVENT_NAME !== 'schedule') return { active: false, served: false };
+  // The alarm worker's dispatch of an alarmOnly workflow is a schedule run in
+  // all but name: it fires on a clock, not a person's intent. It says so with
+  // SLOT_GUARD=alarm (publish.yml, from inputs.alarm, 2026-12-16).
+  if (env.GITHUB_EVENT_NAME !== 'schedule' && env.SLOT_GUARD !== 'alarm') return { active: false, served: false };
   const entry = MANIFEST.find((w) => w.file === workflowFile);
   const token = env.GITHUB_TOKEN;
   if (!entry || !token) return { active: false, served: false };

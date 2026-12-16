@@ -104,13 +104,12 @@ async function main() {
   console.log(`🚨 이번 슬롯(${slotLabel}) 발행이 실행되지 않았다. 마지막 실행: ${lastSeen}`);
 
   const lines = [
-    '🚨 오늘 자동 발행이 실행되지 않았습니다',
+    '🚨 오늘 발행 알람이 울리지 않았습니다',
     '',
     `발행 예정 슬롯: ${slotLabel}`,
     `마지막 실행: ${lastSeen}`,
     '',
-    '워크플로가 꺼진 게 아니라 GitHub이 예약 실행을 건너뛴 경우입니다.',
-    '2026-08-27에 실제로 그랬고, 그날은 아무도 몰랐습니다.',
+    '16:20 에 Cloudflare 알람이 발행을 직접 시작해야 하는데, 16:35 까지 실행이 없었습니다.',
   ];
 
   if (dry) {
@@ -131,15 +130,14 @@ async function main() {
       method: 'POST',
       body: JSON.stringify({ ref: 'main' }),
     });
-    // A successful rescue sends NO Telegram (2026-12-15). Since 2026-09-09
-    // GitHub delivers the 16:19 cron 4 to 20 hours late every day, so the
-    // social-alarm worker wakes this dog at 16:35 and this dispatch IS how the
-    // day's batch starts. The 🚨 "자동 발행이 실행되지 않았습니다" went out
-    // daily for the normal path, and the owner read it as a fault. A rescue
-    // that then fails is reported by job-failure-alert; only a failure to
-    // rescue is news here.
-    console.log('발행을 수동으로 시작했다 (정상 경로 — 텔레그램 없음).');
-    return;
+    // Since 2026-12-16 the alarm worker dispatches publish itself at 16:20
+    // (alarmOnly), so an empty slot at 16:35 means the ALARM failed: its
+    // GH_DISPATCH_TOKEN expired, the worker died, or GitHub refused the
+    // dispatch. That is news. (On 12-15, before the switch, this rescue was the
+    // daily normal path and its 🚨 went out every day for nothing.)
+    lines.push('', '▶️ 감시견이 대신 발행을 시작했습니다. 오늘 발행은 진행됩니다.',
+      '알람(Cloudflare social-alarm)의 GitHub 토큰이 만료됐는지 확인이 필요합니다.');
+    console.log('발행을 수동으로 시작했다.');
   } catch (e) {
     lines.push('', `⚠️ 자동 재시작도 실패했습니다: ${e.message.slice(0, 150)}`);
     console.error(e.message);
