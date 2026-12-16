@@ -1,17 +1,19 @@
 Places 예산: backfill 몫 25회 (오늘 사용 35/100)
 Priority: 406 itinerary stop(s) queued first
+  – jurong-sunken-garden.md: nothing new (resting 60d)
+  – siem-reap-preah-khan-temple.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – guangzhou-shangxiajiu-commercial-pedestrian-street.md: nothing new (resting 60d)
-  – okayama-hayashibara-museum-of-art.md: nothing new (resting 60d)
-  – labuan-bajo-bena-traditional-village-thatched-roof-village.md: nothing new (resting 60d)
-  – oaxaca-templo-de-santo-domingo-de-guzman.md: nothing new (resting 60d)
+  – edinburgh-one-o-clock-gun.md: nothing new (resting 60d)
+  – fussen-fussen-altstadt.md: nothing new (resting 60d)
+  – valencia-el-micalet.md: nothing new (resting 60d)
+  – colmar-parc-saint-francois-xavier.md: nothing new (resting 60d)
+  🚫 kharkhorin-shankh-monastery.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – shanghai-jade-buddha-temple.md: nothing new (resting 60d)
-  – sheung-wan-lugard-road-lookout.md: nothing new (resting 60d)
-  – taupo-lake-taupo-scenic-lookout.md: nothing new (resting 60d)
+  – shanghai-fuxing-park.md: nothing new (resting 60d)
+  – ulaanbaatar-turtle-rock.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1809, no-new-data 955, no-place 1918, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 10, remaining-askable 3 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1810, no-new-data 955, no-place 1918, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 12, remaining-askable 4 (APPLIED).

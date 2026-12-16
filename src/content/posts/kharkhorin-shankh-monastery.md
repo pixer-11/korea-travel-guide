@@ -40,7 +40,7 @@ faq:
   - q: "What else can I combine with a visit?"
     a: "Erdene Zuu Monastery and the Kharkhorin Museum in town, the Khujirt area to the south, and the Orkhon Valley UNESCO landscape. Tövkhön Monastery is a good add-on if you have a longer day."
 aiGenerated: true
-draft: false
+draft: true
 ---
 
 ## The Quieter Twin of Erdene Zuu
