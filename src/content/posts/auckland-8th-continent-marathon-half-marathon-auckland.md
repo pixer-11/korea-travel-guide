@@ -39,6 +39,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: The Y Marathon Club (Auckland YMCA Marathon Club Inc)
+  url: https://ymarathon.club/
 ---
 
 ## Race day on a volcano

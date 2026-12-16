@@ -39,6 +39,9 @@ faq:
     a: Some stay in central Tarbes, near Jardin Massey. Many book in Lourdes, about 20 km away, which has plenty of hotels and is quiet in January.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Les Petits As
+  url: https://www.lespetitsas.com
 ---
 
 ## Eleven days of under-14 tennis

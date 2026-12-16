@@ -42,6 +42,9 @@ faq:
     a: Senayan City, Plaza Senayan and FX Sudirman are all close to GBK for food. Hotels in Senayan and along Sudirman are within walking distance or a short ride, and Blok M is a few MRT stops south.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Karalas Live
+  url: https://nflyingjakarta2027.com/
 ---
 
 ## Two nights in Indonesia, one in the capital

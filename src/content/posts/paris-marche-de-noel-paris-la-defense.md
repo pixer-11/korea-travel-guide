@@ -39,6 +39,9 @@ faq:
     a: The Grande Arche is at the end of the parvis, and the Les 4 Temps shopping centre is right beside the market. Line 1 runs straight back to the Champs-Élysées and Concorde for the Christmas lights.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: 2A Organisation
+  url: https://xmasparisladefense.com
 ---
 
 ## A Christmas village under glass towers

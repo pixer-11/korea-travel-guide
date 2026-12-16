@@ -47,6 +47,9 @@ aiGenerated: true
 draft: false
 galleryAddedOn: '2026-12-05'
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: OCESA
+  url: https://www.ocesa.com.mx
 ---
 
 ## Two December nights with Maná

@@ -41,6 +41,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: The Garden of Morning Calm (아침고요수목원)
+  url: https://www.morningcalm.co.kr/
 ---
 
 ## A valley of trees wired with light

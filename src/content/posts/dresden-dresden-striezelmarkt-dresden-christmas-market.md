@@ -43,6 +43,9 @@ faq:
     a: Most visitors spend one and a half to two hours on the Altmarkt. Many then walk 5 to 15 minutes to the Neumarkt market by the Frauenkirche, the medieval market in the Stallhof or the Augustusmarkt in the Neustadt.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Landeshauptstadt Dresden
+  url: https://striezelmarkt.dresden.de/de/
 ---
 ## Six centuries on one square
 

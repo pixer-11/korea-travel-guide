@@ -39,6 +39,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: APPLEWOOD
+  url: https://applewood.kr/en/
 ---
 
 ## A Saturday Night Under the Dome

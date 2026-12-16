@@ -43,6 +43,9 @@ faq:
     a: Sapporo TV Tower stands at the east end of Odori Park. The Tanuki Koji shopping arcade meets Minami 1-jo, and Susukino is a short walk south through the Pole Town underground mall.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Sapporo White Illumination Executive Committee
+  url: https://white-illumination.jp/
 ---
 
 ## Three sites on one grid

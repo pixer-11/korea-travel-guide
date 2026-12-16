@@ -48,6 +48,9 @@ faq:
     a: Karangahape Road (K Road), at the top of Queen Street, has independent bars and late kitchens. The streets around Aotea Square and Lorne Street have quick casual eateries, and Britomart and the Viaduct offer waterfront dining downhill.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Frontier Touring
+  url: https://www.frontiertouring.com
 ---
 
 ## Saturday night under the clock tower

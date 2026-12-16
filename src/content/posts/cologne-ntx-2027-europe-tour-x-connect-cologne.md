@@ -40,6 +40,9 @@ faq:
     a: Cologne Cathedral and Museum Ludwig sit beside the main station. The Altstadt brewhouses serve Kölsch, and Ehrenfeld and the Belgian Quarter have bars and cafés for the evening before or after the show.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Q:U Entertainment
+  url: https://www.qu-entertainment.com
 ---
 
 ## A club-sized night for NTX in Cologne

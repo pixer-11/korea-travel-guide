@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Farglory Creative (遠雄創藝)
+  url: https://farglorycreative.kktix.cc/
 ---
 
 ## Ten years of a solo voice, two nights in Linkou

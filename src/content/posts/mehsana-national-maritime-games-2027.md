@@ -39,6 +39,9 @@ faq:
     a: The 11th-century Modhera Sun Temple and its stepped tank are west of Mehsana. Patan's Rani ki Vav stepwell, a UNESCO World Heritage Site, and the old town of Vadnagar are to the north. Uttarayan, the kite festival, is on January 14, two days after the Games end.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Directorate General of Maritime Administration (DGMA)
+  url: https://www.nationalmaritimegames.org/
 ---
 
 ## A sea-sector contest on a dry inland plain

@@ -41,6 +41,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Rhythm Group Entertainment
+  url: https://www.rhythmandvines.co.nz
 ---
 Picture a grassy bowl of land with rows of grapevines running up the slopes. Stages and sound towers stand at the bottom. That is Waiohika Estate, a working vineyard on the edge of Gisborne, and for four days at the end of December it hosts one of New Zealand's biggest New Year's Eve music festivals.
 

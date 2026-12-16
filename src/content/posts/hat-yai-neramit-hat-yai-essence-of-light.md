@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Tourism Authority of Thailand (TAT)
+  url: https://www.tat.or.th
 ---
 
 ## Downtown Hat Yai, lit for ten nights

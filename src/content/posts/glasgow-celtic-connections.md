@@ -43,6 +43,9 @@ faq:
     a: The Gallery of Modern Art is a short walk down Buchanan Street, Glasgow Cathedral and the Necropolis are east of the centre, and Kelvingrove Art Gallery and Museum is in the West End, reachable by subway.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Glasgow Life
+  url: https://www.glasgowlife.org.uk
 ---
 
 ## Eighteen nights of folk in a Glasgow winter

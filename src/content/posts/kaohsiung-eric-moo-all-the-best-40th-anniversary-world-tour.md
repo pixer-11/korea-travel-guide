@@ -40,6 +40,9 @@ faq:
     a: Pier-2 Art Center is a short walk away, and the Love River paths start at the music center. Yancheng district's old streets are close by, and Liuhe Night Market is a few MRT stops away near Formosa Boulevard Station.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: 卡司娛樂有限公司 (Casa Entertainment Co., Ltd.)
+  url: https://casagroup.asia/
 ---
 
 ## Forty years of ballads, one harbour night

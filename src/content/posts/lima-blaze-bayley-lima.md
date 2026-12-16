@@ -42,6 +42,9 @@ faq:
     a: January is high summer on the coast, with sunshine, humid heat and mild evenings. A packed indoor hall gets warm, so regulars dress light and skip the leather jacket.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Blaze Bayley Recording Ltd and Dragon Productions
+  url: https://dragon-productions.com
 ---
 
 Five years. Two studio albums. One of the most argued-about stretches in heavy metal history. Blaze Bayley fronted Iron Maiden between Bruce Dickinson's departure and his return, and the songs from that era have since gained the following they were denied at the time. In Lima, the people who defended them all along fill the room.

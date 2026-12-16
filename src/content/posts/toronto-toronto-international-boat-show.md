@@ -41,6 +41,9 @@ faq:
     a: On many larger boats, yes. There's usually a shoe rack or bin at the boarding steps, which is why regulars tend to wear slip-on shoes.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Canadian Boat Shows Inc.
+  url: https://www.torontoboatshow.com
 ---
 
 ## A marina under one roof

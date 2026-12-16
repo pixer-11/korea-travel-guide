@@ -39,6 +39,9 @@ faq:
     a: 'Try the local specialities: Bethmännchen and Brenten (both almond-marzipan sweets), Quetschemännchen prune figures, and Heißer Äppler, which is hot apple wine. Drinks come in ceramic mugs with a refundable deposit (Pfand), or you can keep the mug as a souvenir.'
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Tourismus+Congress GmbH Frankfurt am Main
+  url: https://www.visitfrankfurt.travel
 ---
 Frankfurt has held a Christmas market since 1393, which makes it one of the oldest in Germany. In 2026 it runs from **November 23 to December 22**. It spreads across six squares and streets of the old town and along the river: over 200 stalls in all, with a 26-metre Christmas tree on Römerberg at the centre.
 

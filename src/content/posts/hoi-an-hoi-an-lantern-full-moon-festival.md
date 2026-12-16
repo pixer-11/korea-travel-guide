@@ -44,6 +44,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Hoi An Center for Cultural Heritage Management (Hoi An World Heritage Management and Conservation Centre)
+  url: https://hoianheritage.net
 ---
 
 ## A town that switches itself off

@@ -40,6 +40,9 @@ draft: false
 updatedDate: '2026-12-06'
 eventVerifiedOn: '2026-12-06'
 eventVenue: First Republic Square
+eventOrganizer:
+  name: Tbilisi City Hall
+  url: https://tbilisi.gov.ge
 ---
 
 ## Five weeks that end on Old New Year

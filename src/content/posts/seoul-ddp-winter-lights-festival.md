@@ -39,6 +39,9 @@ heroImage:
     x: 20
     'y': 40
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Seoul Metropolitan Government / Seoul Design Foundation
+  url: https://english.seoul.go.kr/
 ---
 
 ## Light on a Building With No Corners

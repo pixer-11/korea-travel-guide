@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+eventOrganizer:
+  name: Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi)
+  url: https://www.dct.gov.ae
 ---
 
 ## Four weeks of winter evenings

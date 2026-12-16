@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+eventOrganizer:
+  name: Tri-Mountain National Scenic Area Headquarters (Tourism Administration, MOTC)
+  url: https://www.trimt-nsa.gov.tw/en/
 ---
 
 ## A village on a ridge, lit for a month

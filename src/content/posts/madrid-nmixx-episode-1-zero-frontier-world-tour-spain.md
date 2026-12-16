@@ -44,6 +44,9 @@ faq:
     a: Most fans bring the official lightstick and pair it through the app so it syncs with the light show. They also learn the official fan chants and swap freebies or photocards in the queue. NMIXX are known for strong live vocals and songs that change genre mid-track.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: JYP Entertainment and Live Nation
+  url: https://www.livenation.com
 ---
 
 ## Six voices, one capital city

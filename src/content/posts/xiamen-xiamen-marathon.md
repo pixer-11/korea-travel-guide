@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Xiamen Marathon Organizing Committee
+  url: https://www.xmim.org/
 ---
 
 ## Sea on one side, the city on the other

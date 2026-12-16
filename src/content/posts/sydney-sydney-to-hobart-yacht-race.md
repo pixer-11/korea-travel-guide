@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Cruising Yacht Club of Australia (CYCA)
+  url: https://cyca.com.au
 ---
 
 ## Boxing Day on the harbour

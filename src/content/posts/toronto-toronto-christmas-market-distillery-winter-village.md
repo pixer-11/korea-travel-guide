@@ -40,6 +40,9 @@ faq:
     a: St. Lawrence Market is a few blocks west. Corktown Common and the Canary District are to the north-east, and Sugar Beach sits on the waterfront to the south-west.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: The Distillery Restaurants Corp
+  url: https://thedistillerywintervillage.com/
 ---
 
 ## Brick, Cobbles and a Very Tall Tree

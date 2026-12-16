@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: BELIFT LAB · HYBE
+  url: https://www.beliftlab.com
 ---
 
 ## Five December nights on Tokyo Bay

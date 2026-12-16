@@ -39,6 +39,9 @@ faq:
     a: Day-trippers usually spend two to four hours on the market, the Christmas Museum and Plönlein. Many visitors stay overnight to see the square lit up and to join the Night Watchman tour.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Stadt Rothenburg ob der Tauber (Rothenburg Tourismus Service)
+  url: https://www.rothenburg.de
 ---
 
 ## A market named after a ghost rider

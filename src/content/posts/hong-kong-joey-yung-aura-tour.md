@@ -42,6 +42,9 @@ aiGenerated: true
 draft: false
 eventVenue: Kai Tak Stadium
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: EEG (Emperor Entertainment Group)
+  url: https://www.eeg.com/
 ---
 
 ## Five nights on the old runway

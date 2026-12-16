@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Haikou Municipal Tourism, Culture, Radio, Television and Sports Bureau
+  url: https://lwj.haikou.gov.cn/
 ---
 
 ## A winter race on the Qiongzhou Strait

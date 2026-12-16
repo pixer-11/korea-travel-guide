@@ -37,6 +37,9 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: WildMarathon (Geo-Planet Wildmarathon)
+  url: https://wildmarathon.com/mayamarathon/
 ---
 
 ## Five days, one race morning

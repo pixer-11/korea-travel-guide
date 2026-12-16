@@ -46,6 +46,9 @@ faq:
     a: The Museo Nacional de Antropología is across Reforma, Chapultepec Castle and the park's lake are nearby, and Polanco's restaurants around Avenida Presidente Masaryk are within walking distance.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: OCESA
+  url: https://www.ocesa.com.mx/
 ---
 
 ## Four cellos at 2,240 metres

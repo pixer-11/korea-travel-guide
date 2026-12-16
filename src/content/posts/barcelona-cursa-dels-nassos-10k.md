@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Barcelona City Council (in collaboration with La Sansi / Sportlife)
+  url: https://cursadenassos.barcelona
 ---
 
 ## The man with one nose left

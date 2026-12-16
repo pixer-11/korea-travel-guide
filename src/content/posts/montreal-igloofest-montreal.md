@@ -35,6 +35,9 @@ faq:
   - q: What should I wear to Igloofest?
     a: Dress for several hours outdoors in deep cold beside the river. Thermal base layers, insulated thick-soled boots, mitts, a neck warmer and hand warmers are standard. Many attendees add the festival's signature retro one-piece snowsuit on top.
 aiGenerated: true
+eventOrganizer:
+  name: Multicolore
+  url: https://www.multicolore.ca
 ---
 
 ## A dance floor at minus twenty

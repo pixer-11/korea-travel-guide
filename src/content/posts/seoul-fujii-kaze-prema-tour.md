@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: AEG Presents Asia
+  url: https://asia.aegpresents.com/
 ---
 
 ## One night, one dome, one piano

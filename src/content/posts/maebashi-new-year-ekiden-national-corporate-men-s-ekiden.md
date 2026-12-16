@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: 日本実業団陸上競技連合 (Japan Industrial Track and Field Association / Jitsugyodan Athletics Federation)
+  url: http://www.jita-trackfield.jp/
 ---
 
 ## New Year's morning on the Gunma plain

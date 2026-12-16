@@ -35,6 +35,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Denpasar City Government (Pemerintah Kota Denpasar), via its Cultural Affairs Office and Tourism Office
+  url: https://www.denpasarkota.go.id
 ---
 
 ## Midnight on a west-facing coast

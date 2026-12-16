@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: ENVOL PRODUCTION
+  url: https://www.envolprod.com/en
 ---
 
 ## A K-pop show in a back passage at Bastille

@@ -38,6 +38,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Agrupación Deportiva San Silvestre Vallecana
+  url: https://www.sansilvestrevallecana.com/
 ---
 
 ## Ten kilometres to close the year

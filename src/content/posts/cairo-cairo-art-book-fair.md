@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Cairo Art Book Fair (CABF), co-founded and directed by Nour El Safoury and Marwa Benhalim
+  url: https://cairoartbookfair.com/
 ---
 ## Paper under the citadel walls
 

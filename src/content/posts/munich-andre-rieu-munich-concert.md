@@ -42,6 +42,9 @@ faq:
     a: The Olympiaturm observation tower stands beside the hall, and BMW Welt and the BMW Museum are just across Lerchenauer Straße. Schwabing's restaurants are a few U3 stops south.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: André Rieu Productions BV
+  url: https://www.andrerieu.com/
 ---
 
 ## A waltz night in an Olympic arena

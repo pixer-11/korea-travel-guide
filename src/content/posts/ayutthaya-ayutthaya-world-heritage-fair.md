@@ -36,6 +36,9 @@ heroImage:
   focus:
     x: 45
     'y': 45
+eventOrganizer:
+  name: Phra Nakhon Si Ayutthaya Provincial Government (Ayutthaya Province)
+  url: http://www.ayutthaya.go.th/
 ---
 
 ## Ten nights among the ruins

@@ -43,6 +43,9 @@ faq:
     a: Hot drinks come in a ceramic mug, and its deposit is included in the price. Return the mug to any drinks stall to get the deposit back, or keep it as a souvenir. The design changes every year.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Azienda di Soggiorno e Turismo di Bolzano (Verkehrsamt der Stadt Bozen) / Tourist Board Bolzano-Bozen
+  url: https://www.bolzano-bozen.it
 ---
 
 ## Wooden huts under a Gothic spire

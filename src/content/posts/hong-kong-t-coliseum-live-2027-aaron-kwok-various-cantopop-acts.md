@@ -36,6 +36,9 @@ heroImage:
   focus:
     x: 50
     'y': 40
+eventOrganizer:
+  name: Warner Music Hong Kong Limited
+  url: https://www.warnermusichk.com
 ---
 
 ## Not Aaron Kwok: this is Gareth.T's run

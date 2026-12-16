@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation (HK) Limited
+  url: https://www.livenation.hk/
 ---
 
 ## A Saturday Night at the Edge of the Runway

@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Athletics Tasmania
+  url: https://www.tasathletics.org.au/
 ---
 
 ## A start line at a chocolate factory

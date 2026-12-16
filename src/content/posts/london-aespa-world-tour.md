@@ -41,6 +41,9 @@ heroImage:
     top: 15
     bottom: 32
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation
+  url: https://www.livenation.co.uk
 ---
 
 ## One Saturday under the white canopy

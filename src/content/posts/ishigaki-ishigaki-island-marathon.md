@@ -37,6 +37,9 @@ faq:
     a: Kabira Bay is on the northwest coast. Ferries leave Ishigaki port for Taketomi and Iriomote islands. Downtown you'll find Yaeyama soba, Ishigaki beef and Okinawan awamori.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Ishigaki Island Marathon Executive Committee
+  url: https://www.ishigakijima-marathon.jp/
 ---
 
 ## A marathon at the edge of Japan

@@ -36,6 +36,9 @@ faq:
     a: December is in the dry season. Days are warm and there is far less rain than mid-year. Air-conditioned venues can feel cold, so many people bring a light layer.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Garena
+  url: https://www.garena.com
 ---
 
 ## A world final in the game's home crowd

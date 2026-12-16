@@ -41,6 +41,9 @@ heroImage:
     x: 55
     'y': 35
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Indigo Productions
+  url: https://indigo-productions.fr
 ---
 
 ## What the show is

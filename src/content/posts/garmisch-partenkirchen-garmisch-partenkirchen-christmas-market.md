@@ -39,6 +39,9 @@ faq:
     a: Close by are the painted houses of Ludwigstraße in Partenkirchen, the Zugspitze cog railway, the Olympic ski stadium and the Partnachklamm gorge. Many visitors spend the day on the mountain or the slopes and come down to the market in the evening.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Werbegemeinschaft Garmischer Zentrum e.V.
+  url: https://www.garmischer-zentrum.de
 ---
 Look up from the stalls on Richard-Strauss-Platz and the Wetterstein range fills the southern sky. That backdrop is the reason this market is worth the trip. Other Bavarian squares have the wooden huts and the mulled wine. Few of them sit under Germany's highest mountain.
 

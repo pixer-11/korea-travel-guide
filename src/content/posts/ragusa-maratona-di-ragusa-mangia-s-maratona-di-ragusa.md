@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: ASD Atletica No al Doping
+  url: https://maratonadiragusa.com/
 ---
 
 ## A marathon through a rebuilt city

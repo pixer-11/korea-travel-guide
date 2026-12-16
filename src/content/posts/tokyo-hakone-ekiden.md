@@ -43,6 +43,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Kanto Student Athletic Federation (Inter-University Athletic Union of Kanto)
+  url: https://www.kgrr.org/
 ---
 
 ## Two days, ten legs, one sash

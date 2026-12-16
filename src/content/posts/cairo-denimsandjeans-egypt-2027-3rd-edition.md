@@ -40,6 +40,9 @@ faq:
     a: Citystars mall is part of the same complex. Nearby Heliopolis has the Baron Empain Palace and the cafés of the Korba quarter. The Pyramids of Giza and the Grand Egyptian Museum are across the city and usually need a full day.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Denimsandjeans
+  url: https://egypt.denimsandjeans.com
 ---
 
 ## Two days of indigo in Heliopolis

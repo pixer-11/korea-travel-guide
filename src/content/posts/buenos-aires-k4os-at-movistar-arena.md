@@ -39,6 +39,9 @@ heroImage:
     x: 50
     'y': 50
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Move Concerts
+  url: https://moveconcerts.com/
 ---
 ## A home-grown act on a big indoor stage
 

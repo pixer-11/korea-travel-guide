@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Vivo Concerti
+  url: https://www.vivoconcerti.com
 ---
 
 ## A Pezzali night at Unipol Dome

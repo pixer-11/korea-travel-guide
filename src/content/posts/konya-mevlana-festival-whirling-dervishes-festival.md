@@ -38,6 +38,9 @@ heroImage:
     top: 18
     bottom: 25
 eventVerifiedOn: '2026-12-02'
+eventOrganizer:
+  name: Republic of Turkey Ministry of Culture and Tourism
+  url: https://www.ktb.gov.tr
 ---
 
 ## Seven Hundred Years of Turning

@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Lorne Surf Life Saving Club
+  url: https://lornesurfclub.com.au
 ---
 
 ## A town built around one January weekend

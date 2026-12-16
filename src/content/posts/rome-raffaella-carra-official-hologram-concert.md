@@ -38,6 +38,9 @@ heroImage:
     top: 18
     bottom: 35
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Laserman Industries
+  url: https://www.laser-man.it/
 ---
 
 ## A Carrà night in EUR

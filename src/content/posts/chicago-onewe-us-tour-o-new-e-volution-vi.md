@@ -42,6 +42,9 @@ faq:
     a: Wear a full winter coat, hat and gloves. The merch line and the entrance queue face the open wind off Grant Park and Lake Michigan. Many fans also carry hand warmers and a spare phone battery.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Leo Presents
+  url: https://www.leopresents.com/
 ---
 
 ## A band, not a backing track

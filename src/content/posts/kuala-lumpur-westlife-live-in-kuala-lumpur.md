@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Live Nation Malaysia
+  url: https://www.livenation.my
 ---
 
 ## Two nights in Bukit Jalil

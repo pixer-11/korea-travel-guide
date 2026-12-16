@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation Tero
+  url: https://www.livenationtero.co.th/
 ---
 
 ## Two nights in Muang Thong Thani

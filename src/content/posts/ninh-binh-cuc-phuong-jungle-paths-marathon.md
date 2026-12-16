@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Race Jungle (a member of NEW RACE JSC)
+  url: https://racejungle.com
 ---
 
 ## Two days, four distances

@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Sports Donga and WSM (co-hosts), with WSM and StoryPeak Global as co-organizers
+  url: https://d-awards.world
 ---
 
 ## Two nights, three fandoms, one roof

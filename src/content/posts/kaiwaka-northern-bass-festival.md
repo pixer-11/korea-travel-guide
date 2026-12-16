@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Fuzen Entertainment
+  url: https://www.fuzen.co.nz/
 ---
 
 ## A paddock, a sound system, a countdown

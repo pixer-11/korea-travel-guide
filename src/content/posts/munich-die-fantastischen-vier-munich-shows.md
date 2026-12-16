@@ -42,6 +42,9 @@ faq:
     a: Olympiahalle sits inside Olympiapark, beside the Olympiaturm tower, the Olympiaberg hill and the Olympiastadion. BMW Welt and the BMW Museum are just across Lerchenauer Straße.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Semmel Concerts Entertainment GmbH
+  url: https://www.semmel.de
 ---
 
 ## Two Nights, One Last Bus

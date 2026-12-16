@@ -40,6 +40,9 @@ heroImage:
     'y': 45
 updatedDate: '2026-12-01'
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: PK Entertainment
+  url: https://www.pk-ent.com
 ---
 
 ## Two nights of BIGBANG in North Jakarta

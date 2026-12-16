@@ -38,6 +38,9 @@ heroImage:
   focus:
     x: 50
     'y': 45
+eventOrganizer:
+  name: Ministry of Culture and Fine Arts
+  url: https://mcfa.gov.kh/
 ---
 
 ## The king behind the stone faces

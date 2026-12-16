@@ -37,6 +37,9 @@ faq:
     a: Modest clothing, with shoulders and knees covered, suits UAE public events. December evenings cool down after dark, so regulars bring a light jacket for the hours before midnight.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Ras Al Khaimah Tourism Development Authority (RAKTDA)
+  url: https://raktda.com
 ---
 
 Eight hours separate the gates from the countdown. RAKNYE opens at 4 PM on December 31, 2026, while the sun is still well above the Hajar foothills. The moment everyone comes for is the RAK NYE Sky Show at midnight, and the festival fills the whole afternoon and evening in between.

@@ -38,6 +38,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Gameplan Sports Pvt. Ltd.
+  url: https://gameplan.co.in
 ---
 
 ## Four days of fast chess in Kolkata

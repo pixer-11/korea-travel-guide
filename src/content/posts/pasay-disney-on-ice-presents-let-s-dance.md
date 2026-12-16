@@ -36,6 +36,9 @@ faq:
     a: Disney On Ice productions usually last about two hours, including one intermission.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Feld Entertainment
+  url: https://www.feldentertainment.com
 ---
 
 ## Five films on one sheet of ice

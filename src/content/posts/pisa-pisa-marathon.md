@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: TriO Eventi S.S.D. a R.L.
+  url: https://maratonadipisa.com
 ---
 
 Pisa is flat. For anyone weighing up a winter marathon, that one fact counts for a lot. The city sits on the Arno plain a few kilometres from the Tuscan coast, and its old centre has almost no climbs to wear down your legs.

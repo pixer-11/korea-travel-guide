@@ -39,6 +39,9 @@ faq:
     a: The area right around the dome is mostly residential. Visitors usually base themselves in Sindorim or Yeongdeungpo, one or two stops away on Line 1, or in Hongdae on Line 2 for a longer Seoul stay.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Galaxy Corporation
+  url: https://gdragon.ai
 ---
 
 ## A dome beside the Anyangcheon

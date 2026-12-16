@@ -35,6 +35,9 @@ faq:
     a: 'The show was planned to span six decades: 1960s Fluxus-style instruction pieces, participatory installations, film, and objects, all built around Ono''s signature idea that the viewer completes the work.'
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Sakıp Sabancı Museum (Sabancı Üniversitesi Sakıp Sabancı Müzesi)
+  url: https://www.sakipsabancimuzesi.org
 ---
 ## What the show covers
 

@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
+eventOrganizer:
+  name: Phare Ponleu Selpak
+  url: https://phareps.org
 ---
 ## Three days of Khmer arts on the Sangker
 

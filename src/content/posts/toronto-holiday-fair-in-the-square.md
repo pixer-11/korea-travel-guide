@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Epilepsy Toronto
+  url: https://epilepsytoronto.org/
 ---
 
 ## Eleven days at Yonge and Dundas

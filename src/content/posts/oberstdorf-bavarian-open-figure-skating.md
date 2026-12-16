@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Bayerischer Eissport-Verband e.V.
+  url: https://bev-eissport.de
 ---
 
 ## Six days of skating at the end of the line

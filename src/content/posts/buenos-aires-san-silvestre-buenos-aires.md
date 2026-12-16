@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Sportsfacilities
+  url: https://www.sportsfacilities.com.ar
 ---
 
 ## Eight kilometres, then midnight

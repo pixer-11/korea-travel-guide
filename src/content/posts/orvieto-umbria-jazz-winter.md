@@ -38,6 +38,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Fondazione Umbria Jazz (Fondazione di Partecipazione Umbria Jazz)
+  url: https://www.umbriajazz.it
 ---
 
 Orvieto sits on a flat-topped block of volcanic tufa, cliffs on every side, with a Gothic cathedral at its highest point. For five days around New Year, that rock fills up with jazz. Umbria Jazz Winter is the cold-season sibling of the summer festival in Perugia, and it squeezes the music into a town small enough to cross on foot in about 15 minutes.

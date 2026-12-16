@@ -43,6 +43,9 @@ faq:
     a: Most visitors spend at least half a day. The hall and its upper balconies hold a lot of gallery stands, and many people add a meal on Upper Street or a walk through Camden Passage.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Immediate Live
+  url: https://www.immediatelive.com
 ---
 
 ## Upper Street in late January

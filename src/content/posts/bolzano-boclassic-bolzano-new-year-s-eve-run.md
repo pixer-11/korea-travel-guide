@@ -39,6 +39,9 @@ faq:
     a: Bolzano/Bozen station is on the Brenner line. From there, Piazza Walther is about a five-minute walk north along Viale Stazione.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Läufer Club Bozen Raiffeisen
+  url: https://www.boclassic.it
 ---
 
 ## The last race of the year, run past a cathedral

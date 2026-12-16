@@ -35,6 +35,9 @@ faq:
     a: Clothes that cover your shoulders and knees. Shoes come off before you enter ordination halls and viharns.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Bangkok Art Biennale Foundation
+  url: https://bkkartbiennale.com
 ---
 
 ## Five months of art, all over the city

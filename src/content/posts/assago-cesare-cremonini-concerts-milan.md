@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation Italia S.r.l.
+  url: https://www.livenation.it
 ---
 Five December nights, one arena, and a Bologna songwriter whose choruses half of Italy can finish for him. Cesare Cremonini brings a multi-night run to the Unipol Forum in Assago between December 15 and 19, 2026. That makes it one of the larger Italian pop events of the Milan winter.
 

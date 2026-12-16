@@ -39,6 +39,9 @@ faq:
     a: Heinzels Wintermärchen fills Alter Markt and Heumarkt in the old town, and Markt der Engel is at Neumarkt. The harbour market is beside the Chocolate Museum on the Rhine. All are walkable from the cathedral.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: KW Kölner Weihnachtsgesellschaft mbH
+  url: https://www.koelnerweihnachtsmarkt.com/
 ---
 The cathedral's twin spires stand 157 metres high, directly above the stall roofs. Every year this is the first major Christmas market in Germany to open. In 2026 it runs from **November 16 to December 23** on Roncalliplatz, the paved square on the cathedral's south side.
 

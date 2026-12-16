@@ -37,6 +37,9 @@ faq:
     a: Longmenhao Old Street is on Nanbin Road. Across the river are Hongyadong and Chaotianmen, and the Yangtze River Cableway links the two banks. Hotpot is the classic post-race meal.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Chongqing Marathon Organizing Committee
+  url: https://www.cqmarathon.com
 ---
 
 ## A race run under a city of bridges

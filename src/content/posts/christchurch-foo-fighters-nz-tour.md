@@ -46,6 +46,9 @@ faq:
     a: Riverside Market on Cashel Street, New Regent Street and the bars along Oxford Terrace are all a 10–20 minute walk from the stadium.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Frontier Touring
+  url: https://www.frontiertouring.com
 ---
 
 ## A Tuesday in January, under a roof

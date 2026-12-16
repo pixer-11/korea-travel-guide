@@ -35,6 +35,9 @@ heroImage:
   focus:
     x: 60
     'y': 40
+eventOrganizer:
+  name: WeihnachtsZauber Gendarmenmarkt GmbH
+  url: https://www.weihnachtsmarkt-berlin.de
 ---
 
 ## Two domes and a concert hall

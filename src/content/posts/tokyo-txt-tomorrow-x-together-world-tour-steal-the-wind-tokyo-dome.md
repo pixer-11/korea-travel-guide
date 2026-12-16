@@ -42,6 +42,9 @@ faq:
     a: Japanese stadiums commonly use a regulated exit, called kisei taishutsu, where staff release the audience block by block to stop the stations being overwhelmed. Depending on where you sit, it can take twenty minutes or more before your block is called.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: HYBE JAPAN
+  url: https://www.hybejapan-concert.com/statics/txt_steal_the_wind_in_japan
 ---
 
 ## Two January nights under the Big Egg

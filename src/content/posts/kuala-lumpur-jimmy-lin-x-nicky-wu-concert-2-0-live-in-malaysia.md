@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Jazzy Group
+  url: https://www.jazzygroup.com/
 ---
 
 ## Two Taiwanese idols, one mountaintop stage

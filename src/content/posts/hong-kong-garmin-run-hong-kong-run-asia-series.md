@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Garmin Hong Kong
+  url: https://www.garmin.com.hk/event/2026/garmin-run/
 ---
 
 ## A December Sunday on Tolo Harbour

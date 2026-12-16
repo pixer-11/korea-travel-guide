@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Mui Studio (小美工作室)
+  url: https://aaronkwok.com.hk/
 ---
 
 ## A countdown with a Heavenly King

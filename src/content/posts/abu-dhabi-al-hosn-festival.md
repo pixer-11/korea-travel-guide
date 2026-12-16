@@ -37,6 +37,9 @@ faq:
     a: Most visitors spend two to three hours, usually in the evening. That is enough to walk the plazas and craft areas, eat, and look into the fort. A full visit to Qasr Al Hosn's galleries works better on a separate day.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Department of Culture and Tourism – Abu Dhabi (DCT Abu Dhabi)
+  url: https://dct.gov.ae
 ---
 
 A white fort sits among glass office towers, and for a little over two weeks its forecourt fills with Emirati crafts, music and food. That is the Al Hosn Festival: an annual celebration of Emirati heritage, staged around the building where modern Abu Dhabi began.

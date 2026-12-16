@@ -36,6 +36,9 @@ faq:
     a: January nights in Jasper regularly fall well below freezing. Festival-goers wear insulated boots, layers, a hat and gloves for the outdoor street party.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Tourism Jasper
+  url: https://www.jasper.travel
 ---
 
 ## Seventeen days of Jasper in the deep cold

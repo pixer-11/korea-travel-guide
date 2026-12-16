@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation
+  url: https://www.livenation.co.nz
 ---
 
 ## Desert rock on the waterfront

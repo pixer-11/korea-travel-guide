@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Peru Runners
+  url: https://www.perurunners.com
 ---
 
 ## Two distances, one Sunday by the Pacific

@@ -35,6 +35,9 @@ faq:
     a: Popular add-ons include snorkelling or diving at Ras Mohammed National Park and Tiran Island. Many visitors also take an overnight trip to watch sunrise from Mount Sinai and visit St Catherine's Monastery, or spend a day in Dahab up the coast.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Zamna Festival
+  url: https://zamnafestival.com
 ---
 
 Sharm El Sheikh sits at the southern tip of the Sinai Peninsula. Bare, rust-coloured mountains drop straight into the Red Sea, and coral reefs start a few metres off the beach. In December the town is in its high season. Days are warm, nights are cool, and the late-year festival calendar fills up. Zamna Sharm El-Sheikh 2026 returns to this coast in December 2026.

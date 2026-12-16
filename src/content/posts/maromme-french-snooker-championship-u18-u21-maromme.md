@@ -35,6 +35,9 @@ heroImage:
     x: 50
     'y': 55
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Fédération Française de Billard (FFBillard)
+  url: https://www.ffbillard.com
 ---
 
 ## Two days, two age groups

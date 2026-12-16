@@ -39,6 +39,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Sunburn
+  url: https://sunburn.in/
 ---
 
 ## Christmas Eve, Afro house, Mumbai

@@ -36,6 +36,9 @@ heroImage:
     x: 60
     'y': 45
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Trademark Live
+  url: https://www.trademarklive.co.nz/
 ---
 
 ## Two days where the lake becomes a river

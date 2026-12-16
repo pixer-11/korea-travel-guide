@@ -48,6 +48,9 @@ faq:
     a: The Star Vista next door has a food court and restaurants. Holland Village, two stops away on the Circle Line, and Rochester Commons near Buona Vista have more options.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: FriedRice Entertainment
+  url: https://friedrice.live/
 ---
 
 QWER play loud for a band that started on YouTube. Four musicians cover drums, bass, guitar and vocals, and most of the audience knows the chorus before the first bar. The Singapore stop of the "Rockation: Rocket Launch!!" tour puts them in a seated, tiered theatre. Here, unlike an arena, the back row can still read the drummer's sticks.

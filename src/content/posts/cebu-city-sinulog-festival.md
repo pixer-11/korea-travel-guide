@@ -44,6 +44,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Sinulog Foundation Inc.
+  url: https://www.sinulogfoundationinc.com/
 ---
 ## Eleven days for the Santo Niño
 

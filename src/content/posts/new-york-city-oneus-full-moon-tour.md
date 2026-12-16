@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Sean Healy Presents
+  url: https://shptickets.com/
 ---
 
 ## A December night under Broadway

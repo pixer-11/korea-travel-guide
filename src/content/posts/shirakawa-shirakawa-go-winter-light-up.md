@@ -37,6 +37,9 @@ faq:
     a: Boots with good grip and warm layers. The lanes are packed snow and ice, and the valley is below freezing after dark. Gloves and a hat make the two hours far more comfortable.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: 白川郷ライトアップ委員会 (Shirakawa-go Light-Up Committee), within the Shirakawa-go Tourist Association (白川郷観光協会)
+  url: https://shirakawa-go.gr.jp/
 ---
 
 ## Thatch, snow and two hours of light

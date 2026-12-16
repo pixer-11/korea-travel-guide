@@ -36,6 +36,9 @@ heroImage:
     x: 45
     'y': 45
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: JOG&JOY Co., Ltd.
+  url: https://www.chiangmaimarathon.com/
 ---
 
 ## A start line under the old city wall

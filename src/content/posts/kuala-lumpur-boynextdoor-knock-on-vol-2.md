@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: iMe Malaysia
+  url: https://ime.co
 ---
 
 ## A knock on the door, two days after Christmas

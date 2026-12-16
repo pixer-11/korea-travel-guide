@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Vivo Concerti
+  url: https://www.vivoconcerti.com
 ---
 
 ## A Monday-night arena show before Christmas

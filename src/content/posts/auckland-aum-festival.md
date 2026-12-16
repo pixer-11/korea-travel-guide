@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Aum Productions Ltd
+  url: https://www.aum.co.nz
 ---
 
 ## Four days on the Kaipara side of Auckland

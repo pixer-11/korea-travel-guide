@@ -36,6 +36,9 @@ heroImage:
   focus:
     x: 50
     'y': 45
+eventOrganizer:
+  name: Pyeongchang Trout Festival Committee
+  url: https://festival700.or.kr
 ---
 
 ## A month on the frozen Odaecheon

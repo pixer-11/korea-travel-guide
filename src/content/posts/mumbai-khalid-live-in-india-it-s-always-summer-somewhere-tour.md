@@ -39,6 +39,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: SkillBox and Red FM 93.5
+  url: https://www.skillboxes.com/
 ---
 
 ## A first for Indian fans

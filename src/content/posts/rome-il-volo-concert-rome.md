@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Friends & Partners S.p.A.
+  url: https://www.friendsandpartners.it
 ---
 
 Three voices and one ribbed concrete dome. On December 17, 2026, Il Volo plays the Palazzo dello Sport in Rome, a hometown-country show for the trio that took Italian operatic pop around the world. The arena sits on a rise in EUR, the planned district south of the historic centre, and its round roof is visible from across the neighbourhood's wide, straight avenues.

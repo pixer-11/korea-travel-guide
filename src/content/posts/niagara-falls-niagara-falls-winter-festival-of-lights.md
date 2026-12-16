@@ -43,6 +43,9 @@ faq:
     a: Drivers take the QEW, about 90 minutes in normal traffic. GO Transit and VIA Rail serve Niagara Falls station, and a short taxi ride takes you to the river.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Niagara Falls Tourism
+  url: https://www.niagarafallstourism.com
 ---
 
 ## Three million bulbs along the river

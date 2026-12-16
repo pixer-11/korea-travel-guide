@@ -39,6 +39,9 @@ faq:
     a: Berczy Park, the Gooderham Flatiron Building, St. James Cathedral and St. Lawrence Hall are all within a few minutes' walk. The Distillery District, which has its own holiday market, is about 15 minutes east on foot.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: St. Lawrence Market
+  url: https://www.stlawrencemarket.com
 ---
 
 ## Holiday stalls on Front Street

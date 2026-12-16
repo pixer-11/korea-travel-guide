@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Seoul Metropolitan Government
+  url: https://english.seoul.go.kr
 ---
 
 ## A boulevard turned into a canvas

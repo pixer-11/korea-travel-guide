@@ -40,6 +40,9 @@ faq:
     a: The park has the Mongchontoseong earthen fortress walls, the much-photographed Lone Tree, the World Peace Gate and the SOMA Museum of Art. Together they fill a good afternoon before the show.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Dooroodooroo Artist Company
+  url: https://drdr.ac/
 ---
 
 ## Two nights in Songpa, January 16–17, 2027

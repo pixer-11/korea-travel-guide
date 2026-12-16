@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Atlantis Yapım ve Doğulu Music
+  url: https://atlantisyapim.com/
 ---
 
 ## One night, one hall, one date

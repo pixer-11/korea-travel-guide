@@ -39,6 +39,9 @@ faq:
     a: Christmas Eve is a couples' date night in Japan, so December 24 evening tends to be the most crowded of the run. Weeknights in November are usually far calmer.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: クリスマスアドベント実行委員会 (Christmas Advent Executive Committee)
+  url: https://christmas-advent.jp/
 ---
 ## Seven weeks of lights
 

@@ -38,6 +38,9 @@ faq:
     a: SM Mall of Asia is right beside the arena and has food courts and restaurants. Behind the complex there's the Manila Bay seaside promenade, a popular place to watch the sunset, and the MOA Eye Ferris wheel.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: NY Entourage Productions
+  url: http://www.nsyshows.com/
 ---
 
 ## A noontime dance troupe fills an arena

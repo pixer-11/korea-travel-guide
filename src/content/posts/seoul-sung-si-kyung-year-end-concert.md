@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: S27 Co., Ltd. (㈜에스이십칠)
+  url: http://www.s27entertainment.com
 ---
 
 ## Four nights to close the year

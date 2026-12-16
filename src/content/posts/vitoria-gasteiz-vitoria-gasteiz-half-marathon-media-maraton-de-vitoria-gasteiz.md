@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Federación Alavesa de Atletismo
+  url: https://www.mediamaratonvitoriagasteiz.com
 ---
 
 ## A winter road race on the Álava plain

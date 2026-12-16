@@ -44,6 +44,9 @@ faq:
     a: Many use Auckland Transport trains and buses with an AT HOP card, or walk a few blocks away from the venue before calling a rideshare to avoid the post-show queues.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: MG Live, Frontier Touring and Arena Touring
+  url: https://www.frontiertouring.com
 ---
 ## Four nights of Philly harmony
 

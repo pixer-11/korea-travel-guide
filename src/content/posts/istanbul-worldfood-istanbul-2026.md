@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: ICA Events (ICA Fuarcılık A.Ş.)
+  url: https://www.worldfood-istanbul.com
 ---
 
 ## Four days of food business in Yeşilköy

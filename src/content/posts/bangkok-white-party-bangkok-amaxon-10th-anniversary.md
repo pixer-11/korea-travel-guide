@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: White Party Bangkok (produced by Cloud 9 Inc.)
+  url: https://whitepartybangkok.com
 ---
 ## Six nights, one dress code
 

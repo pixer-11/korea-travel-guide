@@ -39,6 +39,9 @@ heroImage:
     x: 48
     'y': 50
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: BIG ART (大鴻藝術)
+  url: https://yk2026.abigart.com/
 ---
 
 ## One night at Taipei Dome

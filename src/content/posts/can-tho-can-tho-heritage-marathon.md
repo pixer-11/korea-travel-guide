@@ -36,6 +36,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: DHA Vietnam (Đức Hương Anh Co., Ltd.)
+  url: https://canthomarathon.com
 ---
 ## A December race on the river
 

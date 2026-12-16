@@ -43,6 +43,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: HLL (HLL JoongAng)
+  url: https://www.hll.kr
 ---
 
 ## Two nights of K-pop in Hanoi

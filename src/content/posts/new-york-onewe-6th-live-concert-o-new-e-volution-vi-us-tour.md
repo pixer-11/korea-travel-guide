@@ -41,6 +41,9 @@ faq:
     a: Fans in the outdoor queue usually wear warm layers, gloves and a hat, because evenings often sit around freezing. Most leave heavy coats at the venue's coat check.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Leo Presents
+  url: https://www.leopresents.com/
 ---
 
 ## Opening night of a 15-city run

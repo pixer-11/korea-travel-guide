@@ -39,6 +39,9 @@ heroImage:
   focus:
     x: 60
     'y': 45
+eventOrganizer:
+  name: Roma Capitale
+  url: https://www.comune.roma.it
 ---
 
 ## A countdown on an ancient racetrack

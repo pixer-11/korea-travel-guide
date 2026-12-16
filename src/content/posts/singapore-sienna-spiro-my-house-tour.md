@@ -48,6 +48,9 @@ faq:
     a: Chijmes has a courtyard of restaurants and bars a short walk away. Raffles City has a basement food hall, and Capitol Singapore itself has places to eat at street level and below.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Lushington Entertainments
+  url: https://lushington.com
 ---
 
 ## One Monday night on Stamford Road

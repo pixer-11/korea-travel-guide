@@ -46,6 +46,9 @@ faq:
     a: Puerto Morelos and its reef are a short drive south, and the Ruta de los Cenotes runs inland from there. Cancún's Hotel Zone, with Playa Delfines and the Museo Maya, is to the north.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: 100x Hospitality
+  url: https://www.100xhospitality.com
 ---
 
 ## Folk-pop at a beach resort

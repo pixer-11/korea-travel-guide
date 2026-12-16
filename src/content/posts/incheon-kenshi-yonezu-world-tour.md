@@ -40,6 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Live Nation Korea Co., Ltd.
+  url: https://www.livenation.kr
 ---
 
 ## Four nights by the airport

@@ -37,6 +37,9 @@ faq:
     a: The Kızıl Kule (Red Tower), the Seljuk shipyard (Tersane), Alanya Castle on the peninsula, Damlataş Cave and Kleopatra Beach are all close together on and around the castle rock. Their hours change through the year.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: European Hockey Federation (EuroHockey)
+  url: https://eurohockey.org
 ---
 
 ## Three days of under-21 indoor hockey

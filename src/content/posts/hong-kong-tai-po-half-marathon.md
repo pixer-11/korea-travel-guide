@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Tai Po Sport Association Limited & Sportsoho Media Limited
+  url: https://tphm.sportsoho.com/en
 ---
 
 ## A race on the edge of Tolo Harbour

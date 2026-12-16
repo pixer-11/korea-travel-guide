@@ -40,6 +40,9 @@ faq:
     a: Many stay in Petaling Jaya itself. SS2 is the city's best-known hawker food area, and malls like 1 Utama and Paradigm Mall have food courts.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: iMe Malaysia
+  url: https://ime.co
 ---
 
 ## One night, two members, one arena

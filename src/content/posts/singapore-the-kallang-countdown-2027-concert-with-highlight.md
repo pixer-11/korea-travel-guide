@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: The Kallang Group
+  url: https://www.thekallang.com.sg
 ---
 
 ## A K-pop New Year at the Kallang waterfront

@@ -41,6 +41,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Sunburn (in collaboration with BookMyShow Live)
+  url: https://sunburn.in
 ---
 
 ## Three nights, three cities, Mumbai first

@@ -39,6 +39,9 @@ faq:
     a: Most visitors spend an afternoon and an evening. They see the market in Piazza Grande in daylight, then walk up through Parco Il Prato to the Fortezza Medicea for the light shows after dark.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Fondazione Arezzo Intour
+  url: https://www.arezzointour.it/
 ---
 
 ## Three venues on one hill
