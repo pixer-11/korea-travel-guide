@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://evosingapore.gg/tickets
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Singapore_Marina-Square-01.jpg/3840px-Singapore_Marina-Square-01.jpg'
+  credit: 'Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Singapore_Marina-Square-01.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - singapore

@@ -14,6 +14,14 @@ eventPerformer:
   name: Aida Garifullina & Murat Karahan
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Istanbul_skyline_ferry_view_1.jpg/3840px-Istanbul_skyline_ferry_view_1.jpg'
+  credit: 'Photo: Jwslubbock / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Istanbul_skyline_ferry_view_1.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - istanbul

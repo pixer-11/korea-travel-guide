@@ -14,6 +14,14 @@ eventPerformer:
   name: NSQK
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/d/d5/Mexico_City_at_Dusk.jpg'
+  credit: 'Photo: PebblePicJay / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Mexico_City_at_Dusk.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - mexico city

@@ -14,6 +14,11 @@ eventOrganizer:
   name: World Professional Billiards and Snooker Association (WPBSA)
   url: https://www.wpbsa.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Corner_of_Simcoe_and_King_Street_West%2C_Toronto%2C_Ontario_%2829968474596%29.jpg/3840px-Corner_of_Simcoe_and_King_Street_West%2C_Toronto%2C_Ontario_%2829968474596%29.jpg'
+  credit: 'Photo: Ken Lund from Reno, Nevada, USA / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Corner_of_Simcoe_and_King_Street_West,_Toronto,_Ontario_(29968474596).jpg'
 gallery: []
 tags:
   - toronto

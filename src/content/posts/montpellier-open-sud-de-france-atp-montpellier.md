@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Sud de France Arena
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Arena_de_Montpellier_2.jpg/3840px-Arena_de_Montpellier_2.jpg'
+  credit: 'Photo: Marianne Casamance / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Arena_de_Montpellier_2.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - montpellier

@@ -14,6 +14,11 @@ eventOrganizer:
   name: Chinese Taipei Road Running Association
   url: https://www.sportsnet.org.tw/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Taipei_-_Skyline_Sunset.jpg/3840px-Taipei_-_Skyline_Sunset.jpg'
+  credit: 'Photo: Jorge Cancela / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Taipei_-_Skyline_Sunset.jpg'
 gallery: []
 tags:
   - taipei

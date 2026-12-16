@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Via dei Fori Imperiali (start) / Circo Massimo (finish)
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/33/Pantheon_in_Rome_%281%29.jpg'
+  credit: 'Photo: Krzysztof Golik / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Pantheon_in_Rome_(1).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - rome

@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Majlis Course, Emirates Golf Club
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Dubai_Skyline_from_Offshore_La_Mer.jpg'
+  credit: 'Photo: In Transit / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dubai_Skyline_from_Offshore_La_Mer.jpg'
+  focus:
+    x: 50
+    y: 35
 gallery: []
 tags:
   - dubai

@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: false
 eventVenue: Trung tâm cung ứng dịch vụ công xã Tân An Hội (Củ Chi Tunnels area)
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Palacio_de_la_Reunificaci%C3%B3n%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_37.JPG/3840px-Palacio_de_la_Reunificaci%C3%B3n%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_37.JPG'
+  credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Palacio_de_la_Reunificaci%C3%B3n,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_37.JPG'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - ho chi minh city

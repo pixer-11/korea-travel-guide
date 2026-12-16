@@ -17,6 +17,11 @@ eventOffers:
   free: true
   currency: AUD
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Sydney_%28AU%29%2C_Darling_Harbour_--_2019_--_3193-5.jpg/3840px-Sydney_%28AU%29%2C_Darling_Harbour_--_2019_--_3193-5.jpg'
+  credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour_--_2019_--_3193-5.jpg'
 gallery: []
 tags:
   - sydney

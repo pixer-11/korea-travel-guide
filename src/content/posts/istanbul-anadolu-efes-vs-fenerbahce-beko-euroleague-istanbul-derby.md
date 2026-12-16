@@ -14,7 +14,6 @@ eventOrganizer:
   name: Euroleague Basketball
   url: https://www.euroleaguebasketball.net
 eventFactsAsked: true
-gallery: []
 tags:
   - istanbul
   - event
@@ -32,6 +31,16 @@ faq:
     a: Yes, the derby is a loud but organised event with thorough security checks at the gates. Neutral visitors usually avoid club colours in home sections and carry ID, since tickets are often linked to the buyer.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Anadolu_Efes_TBSL_20261115_%281%29.JPG/3840px-Anadolu_Efes_TBSL_20261115_%281%29.JPG
+  credit: 'Photo: User:Zafer / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Anadolu_Efes_TBSL_20261115_(1).JPG
+  focus:
+    x: 15
+    'y': 41
+    top: 36
+    bottom: 45
 ---
 
 ## Two Istanbul clubs, one floor

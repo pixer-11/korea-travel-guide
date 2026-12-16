@@ -14,6 +14,14 @@ eventOrganizer:
   name: All India Chess Federation
   url: https://aicf.in/home/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Dabri%2C_New_Delhi.jpg/3840px-Dabri%2C_New_Delhi.jpg'
+  credit: 'Photo: VartamanVarta / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dabri,_New_Delhi.jpg'
+  focus:
+    x: 25
+    y: 35
 gallery: []
 tags:
   - new delhi

@@ -14,6 +14,14 @@ eventOrganizer:
   name: Buriram United International Circuit Co., Ltd.
   url: http://www.burirammarathon.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Panomroong_Castle%2C_Buriram%2C_Thailand.jpg/1280px-Panomroong_Castle%2C_Buriram%2C_Thailand.jpg'
+  credit: 'Photo: Leelaryonkul (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Panomroong Castle, Buriram, Thailand.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - buriram

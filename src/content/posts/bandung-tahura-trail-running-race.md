@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Taman Hutan Raya Ir. H. Djuanda
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/1/1e/East_Bandung_skyline.jpg'
+  credit: 'Photo: Irrational pi (talk) / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:East_Bandung_skyline.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - bandung

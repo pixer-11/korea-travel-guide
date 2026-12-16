@@ -3112,6 +3112,12 @@
   "reason": "event publish gate: BIGBANG group promo photo, valid performer hero image",
   "at": "2026-10-08T00:33:11.002Z"
  },
+ "bangkok-blue-25th-anniversary-tour-bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": {
+  "slug": "bangkok-blue-25th-anniversary-tour-bangkok",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Concert venue interior, blue stage lighting, crowd.",
+  "at": "2026-12-16T21:28:50.908Z"
+ },
  "bangkok-bo-bkk\u0001https://fastly.4sqi.net/img/general/original/12964234_Sd6pweCIEB2wvEXKt87C4c_ZAU9_UXhFxcZ24wIXhp4.jpg": {
   "slug": "bangkok-bo-bkk",
   "verdict": "MISMATCH",
@@ -7228,6 +7234,12 @@
   "reason": "Paella dish at Spanish restaurant, plausible venue food",
   "reasonKo": "스페인 레스토랑의 파에야 요리, 적절함",
   "at": "2026-08-03T12:46:16.352Z"
+ },
+ "buriram-buriram-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "buriram-buriram-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill farm scene, unrelated to marathon in Thailand",
+  "at": "2026-12-16T21:29:07.210Z"
  },
  "bursa-green-tomb\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bursa_Green_Tomb_Exterior_2014_0051.jpg/3840px-Bursa_Green_Tomb_Exterior_2014_0051.jpg": {
   "slug": "bursa-green-tomb",
@@ -15799,6 +15811,12 @@
   "reason": "event publish gate: Performer singing at piano, valid for event hero",
   "at": "2026-10-18T22:51:26.336Z"
  },
+ "hong-kong-do-kyungsoo-concert-tour-day-off-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/d/d2/HK_AsiaWorld_-Expo_Hall_10.jpg": {
+  "slug": "hong-kong-do-kyungsoo-concert-tour-day-off-hong-kong",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Trade fair hallway, unrelated to concert venue/performer",
+  "at": "2026-12-16T21:29:37.903Z"
+ },
  "hong-kong-east-coast-boardwalk\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/East_Coast_Boardwalk_30-12-2025%281%29.jpg/3840px-East_Coast_Boardwalk_30-12-2025%281%29.jpg": {
   "slug": "hong-kong-east-coast-boardwalk",
   "verdict": "MATCH",
@@ -17551,6 +17569,30 @@
   "reason": "patrol reject: Street scene unrelated to theatre festival event",
   "at": "2026-11-22T21:09:51.895Z"
  },
+ "istanbul-aida-garifullina-murat-karahan-new-year-concert\u0001https://upload.wikimedia.org/wikipedia/commons/0/01/Aida-Garifullina_%28light_crop%29.jpg": {
+  "slug": "istanbul-aida-garifullina-murat-karahan-new-year-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unidentified woman in gown, not performer or venue",
+  "at": "2026-12-16T21:29:51.422Z"
+ },
+ "istanbul-aida-garifullina-murat-karahan-new-year-concert\u0001https://upload.wikimedia.org/wikipedia/commons/1/1d/Aida-Garifullina_%28cropped%29.jpg": {
+  "slug": "istanbul-aida-garifullina-murat-karahan-new-year-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unidentified woman, not confirmed performer or venue",
+  "at": "2026-12-16T21:29:50.015Z"
+ },
+ "istanbul-aida-garifullina-murat-karahan-new-year-concert\u0001https://upload.wikimedia.org/wikipedia/commons/2/28/Robbie_Williams_Aida_Garifullina_2018_FIFA_World_Cup.jpg": {
+  "slug": "istanbul-aida-garifullina-murat-karahan-new-year-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Egypt, post says Turkey",
+  "at": "2026-12-16T21:29:48.582Z"
+ },
+ "istanbul-aida-garifullina-murat-karahan-new-year-concert\u0001https://upload.wikimedia.org/wikipedia/commons/d/db/Aida_Garifullina.jpg": {
+  "slug": "istanbul-aida-garifullina-murat-karahan-new-year-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unverified woman, not confirmed performer or venue",
+  "at": "2026-12-16T21:29:44.070Z"
+ },
  "istanbul-akbank-jazz-festival\u0001https://upload.wikimedia.org/wikipedia/commons/c/c3/Akbank_Caz_Festivali_Kolaj.jpg": {
   "slug": "istanbul-akbank-jazz-festival",
   "verdict": "MATCH",
@@ -17574,6 +17616,12 @@
   "verdict": "MATCH",
   "reason": "event-mode back-audit: Photo of the performer Amr Diab, valid for event hero",
   "at": "2026-08-07T13:03:25.432Z"
+ },
+ "istanbul-anadolu-efes-vs-fenerbahce-beko-euroleague-istanbul-derby\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Anadolu_Efes_TBSL_20261115_%281%29.JPG/3840px-Anadolu_Efes_TBSL_20261115_%281%29.JPG": {
+  "slug": "istanbul-anadolu-efes-vs-fenerbahce-beko-euroleague-istanbul-derby",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Basketball game at venue with visible banners",
+  "at": "2026-12-16T21:30:13.399Z"
  },
  "istanbul-araf\u0001https://fastly.4sqi.net/img/general/original/124130462_KDUgFwwdqOBjSV8a7A9Vaqkl_DGGfWi3MKuPsIUcFZM.jpg": {
   "slug": "istanbul-araf",
@@ -17980,6 +18028,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Photo of advertising billboards, not the marathon venue",
   "at": "2026-10-01T23:27:41.729Z"
+ },
+ "istanbul-istanbul-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Istanbul_Half_Marathon_%282%29.jpg": {
+  "slug": "istanbul-istanbul-marathon",
+  "verdict": "MATCH",
+  "reason": "width upgrade: Marathon finish line moment, athlete celebrating, event-appropriate",
+  "at": "2026-12-16T21:35:10.288Z"
  },
  "istanbul-istanbul-museum-of-modern-art\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Istanbul%2C_Turkey_%28November_2023%29_-_611.jpg/1920px-Istanbul%2C_Turkey_%28November_2023%29_-_611.jpg": {
   "slug": "istanbul-istanbul-museum-of-modern-art",
@@ -19331,6 +19385,12 @@
   "reasonKo": "신발 매장, 여행지 아님",
   "at": "2026-08-20T13:30:03.465Z"
  },
+ "jakarta-westlife-25-the-anniversary-world-tour-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/6/68/Westlife2007.JPG": {
+  "slug": "jakarta-westlife-25-the-anniversary-world-tour-jakarta",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Concert stage setup with large screens, lighting",
+  "at": "2026-12-16T21:30:24.046Z"
+ },
  "jasper-jasper-in-january\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Jasper_in_January_%2824088359794%29.jpg/3840px-Jasper_in_January_%2824088359794%29.jpg": {
   "slug": "jasper-jasper-in-january",
   "verdict": "MATCH",
@@ -20220,6 +20280,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer group photo for event, acceptable anywhere",
   "at": "2026-10-21T23:47:08.535Z"
+ },
+ "kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/8/82/Westlife_2011_4.jpg": {
+  "slug": "kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Performers on stage at concert event",
+  "at": "2026-12-16T21:30:28.527Z"
  },
  "kas-kas\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/1920px-View_Kas.jpg": {
   "slug": "kas-kas",
@@ -21496,6 +21562,24 @@
   "verdict": "MATCH",
   "reason": "release check: KL skyline with Petronas Towers, representative of Kuala Lumpur",
   "at": "2026-08-11T04:12:40.197Z"
+ },
+ "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2511w_%289788670546%29.jpg/3840px-Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2511w_%289788670546%29.jpg": {
+  "slug": "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer credit watermark overlaid on image",
+  "at": "2026-12-16T21:30:42.103Z"
+ },
+ "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2577w_%289788669936%29.jpg/3840px-Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2577w_%289788669936%29.jpg": {
+  "slug": "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlaid on image",
+  "at": "2026-12-16T21:30:40.398Z"
+ },
+ "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2597w_%289788727613%29.jpg/3840px-Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2597w_%289788727613%29.jpg": {
+  "slug": "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Visible photographer watermark overlaid on image",
+  "at": "2026-12-16T21:30:43.742Z"
  },
  "kuala-lumpur-jeong-eunji-solo-concert-asia-tour\u0001https://upload.wikimedia.org/wikipedia/commons/1/19/Yoon_Jeong-han_at_25th_Dream_Concert_04.png": {
   "slug": "kuala-lumpur-jeong-eunji-solo-concert-asia-tour",
@@ -26183,12 +26267,30 @@
   "reason": "hand-reviewed: Marina Bay Sands Boardwalk skyline, not PS.Cafe (Foursquare picked another venue on 'sands')",
   "at": "2026-11-29T09:48:05.607Z"
  },
+ "marina-bay-satay-by-the-bay\u0001https://fastly.4sqi.net/img/general/original/1022429_k9Zni2h1lu6YdEo8_QqIjGNKAiCynyL8lCoa99eNGPs.jpg": {
+  "slug": "marina-bay-satay-by-the-bay",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a menu sign, not the venue",
+  "at": "2026-12-16T21:28:27.171Z"
+ },
+ "marina-bay-satay-by-the-bay\u0001https://fastly.4sqi.net/img/general/original/1386671938_QpOLN3vc4PL1P082pZPrnA-YE-esuOtTGTRnHDOyitw.jpg": {
+  "slug": "marina-bay-satay-by-the-bay",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of beer glass, not venue itself",
+  "at": "2026-12-16T21:28:28.843Z"
+ },
  "marina-bay-satay-by-the-bay\u0001https://fastly.4sqi.net/img/general/original/33316225_QOG777IoBjPwytdaPLumkACVIj8qZqpu2zk2srK3hcg.jpg": {
   "slug": "marina-bay-satay-by-the-bay",
   "verdict": "MISMATCH",
   "reason": "Asian noodle dishes, not satay cuisine",
   "reasonKo": "사테이가 아닌 아시안 국수 요리",
   "at": "2026-08-03T14:31:48.941Z"
+ },
+ "marina-bay-satay-by-the-bay\u0001https://fastly.4sqi.net/img/general/original/95394591_hI9tR8SWiAvC74r4FBAQK9jTtk0p13b06oLjfqfhMoA.jpg": {
+  "slug": "marina-bay-satay-by-the-bay",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of beer glass, not the venue",
+  "at": "2026-12-16T21:28:29.965Z"
  },
  "marina-bay-satay-by-the-bay\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Satay_by_the_Bay.jpg/1920px-Satay_by_the_Bay.jpg": {
   "slug": "marina-bay-satay-by-the-bay",
@@ -27903,6 +28005,30 @@
   "reason": "publish gate: Shows Paseo Santa Lucía canal, fountains, and skyline landmark",
   "at": "2026-10-04T13:27:43.709Z"
  },
+ "montpellier-open-sud-de-france-atp-montpellier\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Gare_de_Montpellier_-_Sud_de_France_04.jpg/3840px-Gare_de_Montpellier_-_Sud_de_France_04.jpg": {
+  "slug": "montpellier-open-sud-de-france-atp-montpellier",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Parking lot view from train, unrelated to tennis event",
+  "at": "2026-12-16T21:31:41.956Z"
+ },
+ "montpellier-open-sud-de-france-atp-montpellier\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Gare_de_Montpellier_-_Sud_de_France_03.jpg/3840px-Gare_de_Montpellier_-_Sud_de_France_03.jpg": {
+  "slug": "montpellier-open-sud-de-france-atp-montpellier",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random parking lot/train view, not tennis venue",
+  "at": "2026-12-16T21:31:40.754Z"
+ },
+ "montpellier-open-sud-de-france-atp-montpellier\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/3840px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg": {
+  "slug": "montpellier-open-sud-de-france-atp-montpellier",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Castle unrelated to tennis event or arena",
+  "at": "2026-12-16T21:31:38.333Z"
+ },
+ "montpellier-open-sud-de-france-atp-montpellier\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Vents_du_Sud_-_Le_Grau-du-Roi_04.jpg/3840px-Vents_du_Sud_-_Le_Grau-du-Roi_04.jpg": {
+  "slug": "montpellier-open-sud-de-france-atp-montpellier",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Boat on water, unrelated to tennis event",
+  "at": "2026-12-16T21:31:39.551Z"
+ },
  "montreal-bonsecours-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/March%C3%A9_Bonsecours_in_Old_Montreal.jpg/1920px-March%C3%A9_Bonsecours_in_Old_Montreal.jpg": {
   "slug": "montreal-bonsecours-market",
   "verdict": "MATCH",
@@ -29316,6 +29442,12 @@
   "verdict": "MATCH",
   "reason": "width upgrade: Badminton athlete in action, matches event type, location irrelevant",
   "at": "2026-08-13T21:05:56.596Z"
+ },
+ "new-delhi-delhi-international-open-chess-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/2/23/Chess-0003.png": {
+  "slug": "new-delhi-delhi-international-open-chess-tournament",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Illustration/diagram with labels, not real event photo",
+  "at": "2026-12-16T21:32:02.350Z"
  },
  "new-delhi-diljit-dosanjh-aura-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sonakshi_Sinha_-_IIFA_2017_Green_Carpet_%2835586491213%29.jpg/3840px-Sonakshi_Sinha_-_IIFA_2017_Green_Carpet_%2835586491213%29.jpg": {
   "slug": "new-delhi-diljit-dosanjh-aura-tour",
@@ -32062,6 +32194,30 @@
   "reason": "event publish gate: Lit festive venue with holiday lights, matches event decor",
   "at": "2026-12-06T20:53:00.788Z"
  },
+ "paris-festival-mondial-du-cirque-de-demain\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Mondial_des_M%C3%A9tiers_2020_%281%29.jpg/3840px-Mondial_des_M%C3%A9tiers_2020_%281%29.jpg": {
+  "slug": "paris-festival-mondial-du-cirque-de-demain",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Trade show exhibit hall, unrelated to circus festival venue",
+  "at": "2026-12-16T21:32:15.485Z"
+ },
+ "paris-festival-mondial-du-cirque-de-demain\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Mondial_des_M%C3%A9tiers_2020_%283%29.jpg/3840px-Mondial_des_M%C3%A9tiers_2020_%283%29.jpg": {
+  "slug": "paris-festival-mondial-du-cirque-de-demain",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Trade show food stall, unrelated to circus festival",
+  "at": "2026-12-16T21:32:13.771Z"
+ },
+ "paris-festival-mondial-du-cirque-de-demain\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Mondial_des_M%C3%A9tiers_2020_%289%29.jpg/3840px-Mondial_des_M%C3%A9tiers_2020_%289%29.jpg": {
+  "slug": "paris-festival-mondial-du-cirque-de-demain",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Car exhibition hall, unrelated to circus festival venue",
+  "at": "2026-12-16T21:32:12.578Z"
+ },
+ "paris-festival-mondial-du-cirque-de-demain\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Mondial_des_M%C3%A9tiers_2020_%287%29.jpg/3840px-Mondial_des_M%C3%A9tiers_2020_%287%29.jpg": {
+  "slug": "paris-festival-mondial-du-cirque-de-demain",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated trade show event, not circus festival venue",
+  "at": "2026-12-16T21:32:11.386Z"
+ },
  "paris-fete-des-vendanges-de-montmartre-montmartre-grape-harvest-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/F%C3%AAte_des_vendanges_de_Montmartre_2017.jpg/3840px-F%C3%AAte_des_vendanges_de_Montmartre_2017.jpg": {
   "slug": "paris-fete-des-vendanges-de-montmartre-montmartre-grape-harvest-festival",
   "verdict": "MATCH",
@@ -32283,6 +32439,30 @@
   "reason": "Notre-Dame's iconic west façade with three portals",
   "reasonKo": "노트르담 성당의 상징적 서쪽 정면",
   "at": "2026-08-03T14:35:02.331Z"
+ },
+ "paris-ntx-2027-europe-tour-x-connect-paris\u0001https://upload.wikimedia.org/wikipedia/commons/b/bf/VH-NTX_Beechjet_400_%287358398836%29.jpg": {
+  "slug": "paris-ntx-2027-europe-tour-x-connect-paris",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Private jet, unrelated to NTX tour event",
+  "at": "2026-12-16T21:32:23.430Z"
+ },
+ "paris-ntx-2027-europe-tour-x-connect-paris\u0001https://upload.wikimedia.org/wikipedia/commons/d/d9/Moto_Guzzi_NTX_350.jpg": {
+  "slug": "paris-ntx-2027-europe-tour-x-connect-paris",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated motorcycle photo, not event or venue",
+  "at": "2026-12-16T21:32:22.155Z"
+ },
+ "paris-ntx-2027-europe-tour-x-connect-paris\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/EC-NTX_18-6-22_Schiphol_%2852643731022%29.jpg/3840px-EC-NTX_18-6-22_Schiphol_%2852643731022%29.jpg": {
+  "slug": "paris-ntx-2027-europe-tour-x-connect-paris",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Airplane on tarmac, unrelated to event or venue",
+  "at": "2026-12-16T21:32:28.179Z"
+ },
+ "paris-ntx-2027-europe-tour-x-connect-paris\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/EC-NTX_Schiphol_18-6-22_%2852643730932%29.jpg/3840px-EC-NTX_Schiphol_18-6-22_%2852643730932%29.jpg": {
+  "slug": "paris-ntx-2027-europe-tour-x-connect-paris",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Airplane photo, unrelated to event/venue",
+  "at": "2026-12-16T21:32:26.933Z"
  },
  "paris-palace-of-versailles\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_081_%28cropped%29.jpg/1920px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_081_%28cropped%29.jpg": {
   "slug": "paris-palace-of-versailles",
@@ -37161,6 +37341,12 @@
   "reason": "event publish gate: Event signage and attendees at Korea Grand Sale promotion",
   "at": "2026-12-06T20:51:40.478Z"
  },
+ "seoul-korea-seoul-marathon-for-wildfire-prevention\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "seoul-korea-seoul-marathon-for-wildfire-prevention",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural windmill scene, unrelated to Seoul marathon event",
+  "at": "2026-12-16T21:32:39.495Z"
+ },
  "seoul-korean-esports-league-kel-2026-championship-eternal-return\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/Yongsan_esports_stadium.jpg": {
   "slug": "seoul-korean-esports-league-kel-2026-championship-eternal-return",
   "verdict": "MISMATCH",
@@ -39150,6 +39336,30 @@
   "reason": "hand-reviewed: filename shares only \"eric\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-11T00:34:46.710Z"
  },
+ "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals\u0001https://upload.wikimedia.org/wikipedia/commons/4/44/Evo_9_Singapore_001.jpg": {
+  "slug": "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Parking garage with cars, unrelated to gaming event",
+  "at": "2026-12-16T21:32:52.462Z"
+ },
+ "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals\u0001https://upload.wikimedia.org/wikipedia/commons/6/65/Evo_9_Singapore_008.jpg": {
+  "slug": "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated product sticker, not event or venue related",
+  "at": "2026-12-16T21:32:51.284Z"
+ },
+ "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/Evo_9_Singapore_009.jpg": {
+  "slug": "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of car emblem, unrelated to event",
+  "at": "2026-12-16T21:32:49.223Z"
+ },
+ "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals\u0001https://upload.wikimedia.org/wikipedia/commons/d/de/Evo_9_Singapore_006.jpg": {
+  "slug": "singapore-evo-singapore-2027-with-tekken-world-tour-global-finals",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Car wheel, unrelated to gaming event or venue",
+  "at": "2026-12-16T21:32:53.533Z"
+ },
  "singapore-formula-1-singapore-grand-prix-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg/3840px-Scuderia_Toro_Rosso_Spare_Front_Wings_2018_Singapore_Grand_Prix.jpg": {
   "slug": "singapore-formula-1-singapore-grand-prix-2026",
   "verdict": "MATCH",
@@ -40741,6 +40951,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Group photo plausibly depicts STAYC members",
   "at": "2026-10-08T15:00:54.993Z"
+ },
+ "sydney-sydney-lunar-festival-chinese-new-year\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Lunar_Eclipse_7_September_2025_in_Sydney%2C_Australia.jpg/3840px-Lunar_Eclipse_7_September_2025_in_Sydney%2C_Australia.jpg": {
+  "slug": "sydney-sydney-lunar-festival-chinese-new-year",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Lunar eclipse photo, unrelated to Sydney Lunar Festival venue",
+  "at": "2026-12-16T21:33:04.254Z"
  },
  "sydney-sydney-new-year-s-eve-fireworks\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Fireworks_NYE%2C_2024_%2853433138755%29.png": {
   "slug": "sydney-sydney-new-year-s-eve-fireworks",
@@ -42582,6 +42798,24 @@
   "reason": "patrol reject: Photo shows a car, not the concert or venue",
   "at": "2026-11-15T21:17:32.913Z"
  },
+ "tashkent-skryptonite-tashkent-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/%D0%9F%D0%B0%D0%BD%D0%BD%D0%BE_%D0%B2_Humo_%D0%90%D1%80%D0%B5%D0%BD%D0%B0.jpg/3840px-%D0%9F%D0%B0%D0%BD%D0%BD%D0%BE_%D0%B2_Humo_%D0%90%D1%80%D0%B5%D0%BD%D0%B0.jpg": {
+  "slug": "tashkent-skryptonite-tashkent-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Decorative engraved plate, not concert or venue",
+  "at": "2026-12-16T21:33:32.684Z"
+ },
+ "tashkent-skryptonite-tashkent-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Humo_arena.jpg/3840px-Humo_arena.jpg": {
+  "slug": "tashkent-skryptonite-tashkent-concert",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Humo Arena exterior with distinctive architecture",
+  "at": "2026-12-16T21:33:35.810Z"
+ },
+ "tashkent-skryptonite-tashkent-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/%D0%A7%D0%B0%D0%B9%D0%BA%D0%B0_Humo_Arena.jpg/3840px-%D0%A7%D0%B0%D0%B9%D0%BA%D0%B0_Humo_Arena.jpg": {
+  "slug": "tashkent-skryptonite-tashkent-concert",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo shows a car, unrelated to concert event",
+  "at": "2026-12-16T21:33:31.533Z"
+ },
  "tashkent-socials\u0001https://fastly.4sqi.net/img/general/original/18892600_pekzcUlCRUCctzB96xxb9qcQehJltz0a491C9_bed9c.jpg": {
   "slug": "tashkent-socials",
   "verdict": "MATCH",
@@ -42629,6 +42863,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Upscale restaurant with plants, evening dining ambiance",
   "at": "2026-08-20T20:16:01.559Z"
+ },
+ "tashkent-tamerlano-opera\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/The_favourite_songs_in_the_opera_Tamerlano..._-_btv1b9082004s_%2832_of_54%29.jpg/3840px-The_favourite_songs_in_the_opera_Tamerlano..._-_btv1b9082004s_%2832_of_54%29.jpg": {
+  "slug": "tashkent-tamerlano-opera",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is sheet music, not the venue or performers",
+  "at": "2026-12-16T21:33:41.893Z"
  },
  "tashkent-tashkent-city-park\u0001https://upload.wikimedia.org/wikipedia/commons/1/16/Tashkent_City_Park_at_night_2019.jpg": {
   "slug": "tashkent-tashkent-city-park",
@@ -45992,6 +46232,30 @@
   "verdict": "MATCH",
   "reason": "publish gate: Garden path through native bush, representative of Otari-Wilton's",
   "at": "2026-10-22T14:51:37.032Z"
+ },
+ "wellington-southern-cross-round-the-bays-wellington\u0001https://upload.wikimedia.org/wikipedia/commons/0/0d/Crux_and_Southern_Cross.jpg": {
+  "slug": "wellington-southern-cross-round-the-bays-wellington",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Star chart diagram, unrelated to Wellington running event",
+  "at": "2026-12-16T21:34:23.323Z"
+ },
+ "wellington-southern-cross-round-the-bays-wellington\u0001https://upload.wikimedia.org/wikipedia/commons/2/26/Southern_Cross%2C_Western_Australia.jpg": {
+  "slug": "wellington-southern-cross-round-the-bays-wellington",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random rural street, not Wellington event or venue",
+  "at": "2026-12-16T21:34:22.231Z"
+ },
+ "wellington-southern-cross-round-the-bays-wellington\u0001https://upload.wikimedia.org/wikipedia/commons/5/58/Southern_Cross_with_clouds.jpg": {
+  "slug": "wellington-southern-cross-round-the-bays-wellington",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Astrophotography image, unrelated to running event",
+  "at": "2026-12-16T21:34:24.545Z"
+ },
+ "wellington-southern-cross-round-the-bays-wellington\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Southern_Cross_Suburban.JPG/3840px-Southern_Cross_Suburban.JPG": {
+  "slug": "wellington-southern-cross-round-the-bays-wellington",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Train station interior, unrelated to Wellington fun run event",
+  "at": "2026-12-16T21:34:25.750Z"
  },
  "wellington-space-place-at-carter-observatory\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Space_Place_at_Carter_Observatory.jpg/1920px-Space_Place_at_Carter_Observatory.jpg": {
   "slug": "wellington-space-place-at-carter-observatory",

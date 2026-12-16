@@ -16,6 +16,14 @@ eventPerformer:
   name: JUSTB
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Magazzini_Generali_%283%29.jpg/3840px-Magazzini_Generali_%283%29.jpg'
+  credit: 'Photo: Andrea Bertozzi / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Magazzini_Generali_(3).jpg'
+  focus:
+    x: 35
+    y: 35
 gallery: []
 tags:
   - milan

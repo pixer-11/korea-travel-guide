@@ -14,6 +14,14 @@ eventPerformer:
   name: NTX
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/68/Temple_%28Paris_Metro%29.JPG'
+  credit: 'Photo: Benoît Prieur / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Temple_(Paris_Metro).JPG'
+  focus:
+    x: 25
+    y: 35
 gallery: []
 tags:
   - paris

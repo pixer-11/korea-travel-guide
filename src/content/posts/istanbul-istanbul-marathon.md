@@ -28,13 +28,15 @@ faq:
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://live.staticflickr.com/3814/10940616143_8c0ec2b294_b.jpg
-  credit: 'Photo: canonim / flickr (BY)'
-  license: openverse-cc
-  source: https://www.flickr.com/photos/96705149@N06/10940616143
+  url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Istanbul_Half_Marathon_%282%29.jpg
+  credit: 'Photo: Umut Çolak / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Istanbul_Half_Marathon_(2).jpg
   focus:
-    x: 60
-    'y': 40
+    x: 52
+    'y': 30
+    top: 26
+    bottom: 33
 ---
 ## A race that starts on one continent
 

@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Madonna di Campiglio
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/Madonna_di_Campiglio-4.jpg'
+  credit: 'Photo: Konrad Zieliński / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Madonna_di_Campiglio-4.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - madonna di campiglio

@@ -13,6 +13,14 @@ eventVenue: Anfiteatro del Parque de la Exposición
 eventOffers:
   url: https://compra.teleticket.com.pe/evento/tunantada-lima-fest-parque-de-la-exposicion
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/4b/Lima%2C_Peru_Modern_City_Skyline_2013.jpg'
+  credit: 'Photo: Serious Cat / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Lima,_Peru_Modern_City_Skyline_2013.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - lima

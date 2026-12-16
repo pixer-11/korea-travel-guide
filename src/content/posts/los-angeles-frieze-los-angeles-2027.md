@@ -13,6 +13,14 @@ eventVenue: Santa Monica Airport
 eventOrganizer:
   name: Frieze
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/88/Los_Angeles_Skyline_and_Aerial_-_October_2013.jpg'
+  credit: 'Photo: formulanone / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Los_Angeles_Skyline_and_Aerial_-_October_2013.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - los angeles

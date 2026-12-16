@@ -18,6 +18,14 @@ eventPerformer:
   name: Do Kyungsoo (D.O.)
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Hong_Kong_Skyline_-_Dec_2007_edit1.jpg/3840px-Hong_Kong_Skyline_-_Dec_2007_edit1.jpg'
+  credit: 'Photo: Diliff / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_-_Dec_2007_edit1.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - hong kong

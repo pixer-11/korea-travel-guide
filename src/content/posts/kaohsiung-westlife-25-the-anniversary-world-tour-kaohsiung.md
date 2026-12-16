@@ -14,7 +14,6 @@ eventPerformer:
   name: Westlife
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - kaohsiung
   - event
@@ -32,6 +31,16 @@ faq:
     a: It's the dry season, with mild, often sunny days and cooler evenings, so a light jacket is enough. The concert falls a week before Lunar New Year, when trains and hotels across Taiwan get busier.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/8/82/Westlife_2011_4.jpg
+  credit: 'Photo: Khánh Hmoong from Nha Trang, Vietnam / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Westlife_2011_4.jpg
+  focus:
+    x: 37
+    'y': 36
+    top: 29
+    bottom: 42
 ---
 
 ## Twenty-five years, one Saturday in Zuoying

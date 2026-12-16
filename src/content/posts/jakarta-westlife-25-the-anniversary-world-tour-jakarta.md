@@ -19,7 +19,6 @@ eventPerformer:
   name: Westlife
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - jakarta
   - event
@@ -37,6 +36,14 @@ faq:
     a: Plaza Senayan, Senayan City and FX Sudirman are next to the complex and have plenty of food options. Visitors often stay along the Sudirman–Thamrin corridor or in Blok M, both on the MRT line.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/6/68/Westlife2007.JPG
+  credit: 'Photo: Siztrust / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Westlife2007.JPG
+  focus:
+    x: 50
+    'y': 40
 ---
 
 ## The date, the stadium, the ticket site

@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Velodrom
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/0f/Dussmann_Das_Kulturkaufhaus_in_Berlin_%282026%29.jpg'
+  credit: 'Photo: JoachimKohler-HB / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dussmann_Das_Kulturkaufhaus_in_Berlin_(2026).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - berlin

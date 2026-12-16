@@ -16,6 +16,11 @@ eventOrganizer:
 eventOffers:
   url: https://www.roundthebays.co.nz/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/2/2d/Wellington_Skyline_from_hill.JPG'
+  credit: 'Photo: Gruyere / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Wellington_Skyline_from_hill.JPG'
 gallery: []
 tags:
   - wellington

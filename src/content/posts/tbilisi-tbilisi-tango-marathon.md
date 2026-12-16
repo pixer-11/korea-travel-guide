@@ -10,6 +10,11 @@ eventEndDate: '2027-01-24'
 eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/31/Tbilisi_-_Mtatsminda_Park_%289460953464%29.jpg'
+  credit: 'Photo: Andrzej Wójtowicz from Poznań, Poland / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Tbilisi_-_Mtatsminda_Park_(9460953464).jpg'
 gallery: []
 tags:
   - tbilisi

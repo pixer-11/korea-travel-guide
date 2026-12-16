@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Kinmen-Matsu Joint Services Center plaza
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Kinmen_-_Shuitou_-_Xizisi_-_furnace_-_DSCF9392.JPG'
+  credit: 'Photo: User:Vmenkov / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Kinmen_-_Shuitou_-_Xizisi_-_furnace_-_DSCF9392.JPG'
+  focus:
+    x: 65
+    y: 45
 gallery: []
 tags:
   - kinmen

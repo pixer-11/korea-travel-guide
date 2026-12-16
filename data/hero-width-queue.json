@@ -4351,7 +4351,12 @@
   "tbilisi-instasamka-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/6/65/Instasamka_performs_%22Za_dengi_da%22_%28Jun_2024%3B_2%29.png": 1608,
   "tbilisi-thirty-seconds-to-mars-a-beautiful-lie-vs-this-is-war-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/30_Seconds_to_Mars_-_2009_Buzz_Bake_Sale.jpg": 2592,
   "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Lee_Jun_Ki_K%26C.jpg": 2112,
-  "toronto-kard-2027-world-tour-now-here\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/170719_%EC%B9%B4%EB%93%9C_KARD_-_HOLA_HOLA_FIRST_MINI_ALBUM_DEBUT_SHOWCASE_03.jpg/3840px-170719_%EC%B9%B4%EB%93%9C_KARD_-_HOLA_HOLA_FIRST_MINI_ALBUM_DEBUT_SHOWCASE_03.jpg": 3840
+  "toronto-kard-2027-world-tour-now-here\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/170719_%EC%B9%B4%EB%93%9C_KARD_-_HOLA_HOLA_FIRST_MINI_ALBUM_DEBUT_SHOWCASE_03.jpg/3840px-170719_%EC%B9%B4%EB%93%9C_KARD_-_HOLA_HOLA_FIRST_MINI_ALBUM_DEBUT_SHOWCASE_03.jpg": 3840,
+  "bangkok-blue-25th-anniversary-tour-bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": 3840,
+  "istanbul-anadolu-efes-vs-fenerbahce-beko-euroleague-istanbul-derby\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Anadolu_Efes_TBSL_20261115_%281%29.JPG/3840px-Anadolu_Efes_TBSL_20261115_%281%29.JPG": 3840,
+  "jakarta-westlife-25-the-anniversary-world-tour-jakarta\u0001https://upload.wikimedia.org/wikipedia/commons/6/68/Westlife2007.JPG": 2016,
+  "kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung\u0001https://upload.wikimedia.org/wikipedia/commons/8/82/Westlife_2011_4.jpg": 1960,
+  "tashkent-skryptonite-tashkent-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Humo_arena.jpg/3840px-Humo_arena.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4620,15 +4625,8 @@
   },
   "istanbul-araf": {
    "width": 1080,
-   "attempts": 8,
-   "nextTry": "2026-12-16",
-   "flaggedAt": "2026-10-01",
-   "lastResult": "no-wider"
-  },
-  "istanbul-istanbul-marathon": {
-   "width": 1024,
-   "attempts": 8,
-   "nextTry": "2026-12-16",
+   "attempts": 9,
+   "nextTry": "2026-12-23",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4910,5 +4908,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-16T21:27:30.630Z"
+ "updated": "2026-12-16T21:35:10.311Z"
 }

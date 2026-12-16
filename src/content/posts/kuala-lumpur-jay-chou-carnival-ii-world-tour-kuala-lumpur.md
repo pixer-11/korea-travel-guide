@@ -14,6 +14,14 @@ eventPerformer:
   name: Jay Chou
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/2016_Kuala_Lumpur%2C_Dataran_Merdeka_%2802%29.jpg/3840px-2016_Kuala_Lumpur%2C_Dataran_Merdeka_%2802%29.jpg'
+  credit: 'Photo: Marcin Konsek / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:2016_Kuala_Lumpur,_Dataran_Merdeka_(02).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - kuala lumpur

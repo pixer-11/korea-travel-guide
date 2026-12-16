@@ -14,6 +14,14 @@ eventPerformer:
   name: Zhang Jie
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/7/7a/Interior_of_Mercedes-Benz_Arena%2C_Shanghai.JPG'
+  credit: 'Photo: SSYoung / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Interior_of_Mercedes-Benz_Arena,_Shanghai.JPG'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - shanghai

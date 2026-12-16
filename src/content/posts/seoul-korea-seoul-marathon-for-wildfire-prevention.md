@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Gwangpyeonggyo sports ground
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Seoul_Night_Skyline_2022.jpg'
+  credit: 'Photo: Takipoint123 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Seoul_Night_Skyline_2022.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - seoul

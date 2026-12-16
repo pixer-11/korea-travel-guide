@@ -14,6 +14,11 @@ eventOrganizer:
   name: World Table Tennis (WTT)
   url: https://www.worldtabletennis.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/6e/Jinci_Temple_74094-Taiyuan_%2849222882987%29.jpg'
+  credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Jinci_Temple_74094-Taiyuan_(49222882987).jpg'
 gallery: []
 tags:
   - taiyuan

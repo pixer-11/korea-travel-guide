@@ -14,6 +14,14 @@ eventOrganizer:
   name: IIFA
   url: https://www.iifa.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/e/e3/Abu_Dhabi_skyline_night_%28Nepenthes%29.jpg'
+  credit: 'Photo: Nepenthes / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_skyline_night_(Nepenthes).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - abu dhabi

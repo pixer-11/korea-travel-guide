@@ -14,7 +14,6 @@ eventPerformer:
   name: Skryptonite
   kind: person
 eventFactsAsked: true
-gallery: []
 tags:
   - tashkent
   - event
@@ -32,6 +31,14 @@ faq:
     a: On the promoter's ticket listing and at the Humo Arena box office. Foreign cards don't always work on local ticket sites, so visitors often buy in person at the box office.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Humo_arena.jpg/3840px-Humo_arena.jpg
+  credit: 'Photo: Behruznurullayevv / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Humo_arena.jpg
+  focus:
+    x: 30
+    'y': 35
 ---
 
 ## A Pavlodar voice under hockey-arena lights

@@ -14,6 +14,14 @@ eventOffers:
   free: true
   currency: MOP
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Macau_skyline_%2822747558948%29.jpg/3840px-Macau_skyline_%2822747558948%29.jpg'
+  credit: 'Photo: Joybot / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Macau_skyline_(22747558948).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - macau
