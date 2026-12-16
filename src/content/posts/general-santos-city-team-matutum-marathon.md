@@ -38,6 +38,7 @@ faq:
     a: Eat tuna panga and kinilaw in the city's grill houses, or visit the General Santos Fish Port Complex in Tambler. With an extra day, you can head toward Mount Matutum through Tupi or to the Sarangani Bay coast.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-16'
 ---
 ## Four distances, one Saturday morning
 

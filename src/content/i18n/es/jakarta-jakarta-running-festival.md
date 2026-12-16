@@ -1,66 +1,51 @@
 ---
 lang: es
 slug: jakarta-jakarta-running-festival
-srcHash: 'c7898c242eda'
-title: 'Jakarta Running Festival: fechas, inscripciones y sede (Yakarta)'
-description: El Jakarta Running Festival tenía fechas anunciadas para el 24 y el 25 de octubre de 2026 en Yakarta, con pruebas de 5K, 10K, media maratón y maratón completa.
-quickAnswer: Las fechas anunciadas del Jakarta Running Festival eran el 24 y el 25 de octubre de 2026, en Yakarta, con pruebas de 5K, 10K, media maratón y maratón completa. La maratón estaba programada para el domingo 25 de octubre. Por el calor y la humedad de la ciudad, su tiempo límite era de 5 horas y se aplicaba de forma estricta.
+srcHash: '5fd015354032'
+title: 'Jakarta Running Festival: fechas, entradas y sede (Yakarta)'
+description: Las fechas del Jakarta Running Festival 2027 (myBCA JRF) son del 21 al 24 de octubre de 2027. Su sede es el Complejo Deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
+quickAnswer: Las fechas del Jakarta Running Festival 2027 (myBCA JRF) son del 21 al 24 de octubre de 2027. La sede es el Complejo Deportivo Gelora Bung Karno, situado en Senayan, en Yakarta Central. Los 5K y la media maratón corresponden al sábado 23 de octubre, y los 10K y la maratón, al domingo 24 de octubre. Todas las carreras salen del GBK y terminan allí. El organizador publica las entradas y los detalles de cada prueba en la web oficial del Jakarta Running Festival.
 faq:
-  - q: ¿Cuándo era el Jakarta Running Festival 2026?
-    a: Las fechas anunciadas eran el sábado 24 y el domingo 25 de octubre de 2026. La maratón completa correspondía al domingo 25 de octubre.
-  - q: ¿Qué distancias se ofrecían?
-    a: 'Había cuatro: 5K, 10K, media maratón y maratón completa. Era la organización quien decidía en qué día se disputaba cada una de las distancias más cortas.'
-  - q: ¿Cuál era el tiempo límite de la maratón?
-    a: Cinco horas, y la organización lo aplicaba con rigor. Ese límite protegía a los corredores del calor y la humedad de Yakarta. A quienes solían terminar cerca de esa marca les convenía más la media maratón.
-  - q: ¿Dónde estaba la sede y cómo se llegaba?
-    a: La organización fijó los puntos de salida, de llegada y de recogida de dorsales. En el centro de Yakarta, la forma más rápida de desplazarse a primera hora era la línea Norte–Sur del MRT, que discurre bajo el eje Sudirman–Thamrin. También lo eran los autobuses de TransJakarta y las aplicaciones Gojek y Grab.
-  - q: ¿Cómo era la inscripción?
-    a: La inscripción se hacía exclusivamente a través de la organización, en su propia página de registro. Allí figuraban también las tarifas y las plazas disponibles.
+  - q: ¿Cuándo es el Jakarta Running Festival 2027?
+    a: Sus fechas son del 21 al 24 de octubre de 2027. El sábado 23 de octubre se corren los 5K y la media maratón, y el domingo 24 de octubre, los 10K y la maratón.
+  - q: ¿Dónde están la salida y la meta?
+    a: Todas las categorías salen del Complejo Deportivo Gelora Bung Karno (GBK) y terminan en él. El complejo está en Senayan, en Yakarta Central.
+  - q: ¿Dónde se publican las inscripciones y las entradas?
+    a: El organizador publica en la web oficial del Jakarta Running Festival (myBCA JRF) las inscripciones, los enlaces para comprar entradas y el horario de los días de carrera.
+  - q: ¿Cómo suelen llegar los corredores al GBK la mañana de la carrera?
+    a: La mayoría utiliza la línea Norte-Sur del MRT, que pasa bajo la avenida Jalan Sudirman, o el Corredor 1 de TransJakarta. Otros van a pie desde sus hoteles de Senayan y Sudirman. Con las calles cortadas, desplazarse en coche resulta poco práctico.
+  - q: ¿Dónde suelen alojarse los corredores que vienen de fuera?
+    a: Los hoteles de Senayan y del distrito financiero de Sudirman son los más solicitados, ya que desde ellos se llega andando a la línea de salida del GBK.
 ---
 
-## Dos días, cuatro distancias
+## Cuatro días y dos mañanas de carrera
 
-El programa anunciado reunía cuatro distancias en un mismo fin de semana: el sábado 24 y el domingo 25 de octubre de 2026. Se trata de una de las principales carreras en ruta de Indonesia. Su organización sigue estándares internacionales, con recorridos homologados y un pelotón de nivel.
+Las fechas son del 21 al 24 de octubre de 2027. El programa abarca cuatro días, y las carreras ocupan los dos últimos.
 
-Las distancias:
+- **Sábado 23 de octubre:** 5K y media maratón
+- **Domingo 24 de octubre:** 10K y maratón
 
-- 5K
-- 10K
-- Media maratón
-- Maratón completa (domingo 25 de octubre)
+El festival también se conoce como myBCA JRF por su patrocinador principal, el Bank Central Asia. En la web oficial del Jakarta Running Festival, el organizador publica las inscripciones, los enlaces para comprar entradas y el horario de los días de carrera. Allí figuran también los horarios de salida y los cupos de cada categoría, que esta guía no recoge.
 
-Era la organización quien decidía qué día se corría cada una de las pruebas más cortas.
+## Gelora Bung Karno, salida y meta
 
-## El límite de 5 horas y el calor
+Todas las distancias salen del Complejo Deportivo Gelora Bung Karno y terminan en él. El GBK es el gran recinto deportivo de Yakarta, situado en Senayan y construido para los Juegos Asiáticos de 1962. Su estadio principal está rodeado por una vía de circunvalación a la sombra de los árboles. A su alrededor se reparten campos de entrenamiento, un centro acuático y el pabellón Istora Senayan.
 
-La maratón tenía un tiempo límite de cinco horas, y la organización advirtió que lo haría cumplir. La razón está en el clima de Yakarta, caluroso y húmedo durante todo el año. Además, octubre marca la transición hacia la estación de lluvias. No se trataba de un objetivo orientativo, sino de un corte estricto.
+Los corredores de Yakarta frecuentan el complejo a diario. Su circuito exterior es la ruta de entrenamiento habitual de la ciudad, tanto las tardes entre semana como las mañanas del fin de semana. Quienes compitan en las categorías más cortas reconocerán el entorno: amplios paseos asfaltados, puestos de comida a lo largo del perímetro y, hacia el este, las torres de oficinas de Jalan Sudirman.
 
-A quienes han tardado más de unas cuatro horas y media en sus maratones recientes suele convenirles más la media maratón. La humedad añade minutos incluso a quienes entrenan en climas cálidos. Los corredores que llegan de países más frescos suelen necesitar varios días para que el cuerpo se adapte al ritmo de sudoración.
+## Cómo llegar a Senayan la mañana de la carrera
 
-Con un calor así, los corredores experimentados beben en todos los avituallamientos, incluso en los primeros kilómetros. La mañana de la carrera, las pastillas de sal o una bebida isotónica ya conocida funcionan mejor que cualquier producto nuevo.
+Los días de carrera hay calles cortadas, así que lo más práctico es moverse en transporte público o a pie. La línea Norte-Sur del MRT circula bajo Jalan Sudirman y tiene parada en el extremo del corredor que da a Senayan, a pocos minutos andando de los accesos del GBK. Los autobuses del Corredor 1 de TransJakarta recorren además todo el eje Sudirman–Thamrin.
 
-## Sede, inscripciones y transporte
+Muchos corredores de fuera se alojan en los hoteles de Senayan y Sudirman para poder ir caminando a la salida antes del amanecer. Los que rodean los centros comerciales Plaza Senayan y Senayan City quedan pegados al complejo. Quienes llegan desde el aeropuerto Soekarno-Hatta suelen calcular al menos una hora por carretera, aunque también pueden tomar el tren del aeropuerto hasta Sudirman.
 
-La salida, la meta y el punto de recogida de dorsales los eligió la organización. En una carrera de esta envergadura, la inscripción solo se tramita a través de la organización, y las tarifas figuraban en su página de registro.
+## Así vive Yakarta un fin de semana de carrera
 
-Cómo moverse por el centro de Yakarta:
+Aquí correr es tanto un acontecimiento social como un deporte. Los grupos acuden con la camiseta de su club, y pasada la meta todo se llena de rincones para hacerse fotos, expositores de los patrocinadores y puestos de desayuno. Estas son las costumbres de los corredores locales:
 
-- **MRT Jakarta**: la línea Norte–Sur circula bajo Jalan Sudirman y Jalan Thamrin, el gran eje financiero de la ciudad.
-- **TransJakarta**: sus carriles exclusivos de autobús cubren la mayor parte de la ciudad y enlazan con el MRT.
-- **Gojek y Grab**: los mototaxis sortean el tráfico con más rapidez que los coches, una ventaja notable antes del amanecer.
+- **La vuelta a casa:** en cuanto se levantan los cortes, los mototaxis (*ojek*) de Gojek y Grab esperan en las calles exteriores. Para facilitar la recogida, lo habitual es alejarse unas cuantas manzanas de Sudirman.
+- **El pago:** en puestos y quioscos se acepta de forma generalizada QRIS, el sistema estándar de pago por código QR de Indonesia. Para lo demás bastan billetes pequeños de rupias.
+- **El calor:** Yakarta es cálida y húmeda todo el año, y octubre marca el paso a la estación de lluvias. Los corredores veteranos beben en todos los avituallamientos y moderan el ritmo en las distancias del domingo.
+- **La cortesía:** el ánimo de rigor a lo largo del recorrido es un gesto con la cabeza acompañado de un «*semangat!*» («¡ánimo!»). Se oye gritar a desconocidos hasta la misma línea de meta.
 
-El tráfico de Yakarta es denso casi a cualquier hora. Desde un hotel cercano a una estación del MRT, el trayecto de madrugada hasta la salida de una carrera resulta mucho más sencillo.
-
-## Costumbres de la mañana de carrera en Yakarta
-
-En Yakarta se corre al compás del sol. Los vecinos salen a correr antes del amanecer. Los domingos por la mañana, el eje Sudirman–Thamrin acoge su jornada semanal sin coches (Car Free Day), y la avenida se llena de corredores y ciclistas. La maratón estaba programada en domingo, coincidiendo con esa jornada sin coches.
-
-Algunas costumbres locales que facilitan las cosas:
-
-- **Pago sin efectivo.** Los códigos QRIS están por todas partes, y Gojek y Grab admiten el pago desde la aplicación. Aun así, los billetes pequeños de rupias siguen siendo prácticos con los vendedores ambulantes.
-- **Pedir el vehículo con margen.** Cerca de la salida de las grandes carreras, la demanda de vehículos con conductor se dispara. Lo habitual es solicitarlo unos minutos antes de lo que parecería necesario.
-- **Un desayuno conocido.** Al amanecer, los carritos venden nasi uduk y bubur ayam (gachas de arroz con pollo), aunque sientan mejor como comida de después que como combustible previo.
-- **Modales en los avituallamientos.** Los corredores se apartan a un lado antes de frenar y dejan los vasos allí donde los recogen los voluntarios.
-- **Dos palabras útiles.** Un «terima kasih» (gracias) se agradece mucho entre los voluntarios que pasan horas a pie firme bajo la humedad.
-
-Tras una carrera con este calor, el aire acondicionado y la hidratación van antes que cualquier comida de celebración.
+Las mañanas de domingo, el eje Sudirman–Thamrin suele acoger el Día sin Coches (Car Free Day), y la avenida se llena de ciclistas y paseantes. Por esa costumbre, muchos habitantes de Yakarta viven las carreras del domingo como una salida familiar, y el público se agolpa en los accesos al GBK.

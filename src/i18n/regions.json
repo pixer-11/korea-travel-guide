@@ -18625,5 +18625,221 @@
       "getting": "大多数游客会选择飞往塔尔布-卢尔德-比利牛斯机场(LDE),这是一座距市区约9公里的支线机场,开通往返巴黎及其他几个欧洲城市的航班,抵达后可乘出租车或班车前往市区。塔尔布本身也设有火车站,有TGV高铁及城际列车通往图卢兹、波城、巴约讷和巴黎,从区域枢纽出发时,乘火车也是一个稳妥可靠的选择。",
       "days": "建议安排1到2天的时间,从容游览这座城市紧凑的历史中心、花园与博物馆;如果打算以塔尔布为据点,前往比利牛斯山麓进行一日游,则需要预留更多时间。"
     }
+  },
+  "Buriram": {
+    "en": {
+      "blurb": "Buriram is the capital of Buriram Province in Thailand's Isan region, a city whose Thai name translates to \"city of happiness\" and whose province motto nods to its volcanic hills and silk weaving traditions. Built around a provincial capital otherwise known for Khmer-era stone sanctuaries scattered across the surrounding countryside, it has grown from a quiet agricultural centre into one of Isan's better-connected regional hubs.",
+      "getting": "Buriram has its own airport (BFV) with domestic flights to Bangkok, and Buriram railway station sits on the State Railway of Thailand's Northeastern Line, so most travellers arrive by a short flight or a direct train from the capital. Overland travellers can also reach the city by bus from regional hubs such as Nakhon Ratchasima (Korat).",
+      "days": "Most visits to Buriram run ~2-4 days, enough time to cover the city itself plus day trips to the Khmer temple sites in the surrounding province."
+    },
+    "ko": {
+      "blurb": "부리람은 태국 이산 지역에 위치한 부리람주의 주도로, 태국어 지명 자체가 '행복의 도시'라는 뜻을 담고 있으며, 주의 표어 역시 이곳의 화산 구릉지대와 실크 직조 전통을 기리고 있다. 주변 시골 지역 곳곳에 흩어진 크메르 시대 석조 사원으로 더 잘 알려진 주도를 중심으로 발전해 온 부리람은, 한적한 농업 중심지에서 이산 지역에서 손꼽히는 교통 요지로 성장해 왔다.",
+      "getting": "부리람에는 자체 공항(BFV)이 있어 방콕과 국내선으로 연결되며, 부리람 기차역은 태국철도청의 동북선 노선에 위치해 있어 대부분의 여행자는 짧은 비행이나 수도에서 출발하는 직행 열차를 이용해 이곳에 도착한다. 육로로 이동하는 여행자라면 나콘랏차시마(코랏) 등 주변 거점 도시에서 버스를 타고 올 수도 있다.",
+      "days": "부리람 여행은 보통 2~4일 정도면 충분하며, 도시 자체를 둘러보는 것은 물론 주변 지역의 크메르 사원 유적지로 당일치기 여행을 다녀오기에도 적당한 일정이다."
+    },
+    "ja": {
+      "blurb": "ブリーラムはタイ東北部(イサーン)に位置するブリーラム県の県都です。タイ語での地名は「幸福の都」を意味し、県のモットーには火山丘陵と絹織物の伝統が息づく土地柄がうかがえます。周辺の田園地帯に点在するクメール時代の石造遺跡群で知られるこの県都を中心に、かつては静かな農業の町だった街は、今やイサーン地方でも指折りの交通の要衝へと発展を遂げました。",
+      "getting": "ブリーラムには独自の空港(BFV)があり、バンコクとを結ぶ国内線が就航しています。また、ブリーラム駅はタイ国鉄(SRT)東北線の沿線にあるため、多くの旅行者は短時間のフライトか、首都からの直通列車でアクセスします。陸路の場合は、ナコンラーチャシーマー(コラート)などイサーン地方の主要都市からバスで向かうことも可能です。",
+      "days": "ブリーラム観光の目安は2〜4日程度です。市内観光に加え、県内各地に広がるクメール寺院遺跡への日帰り旅行にも十分な時間を確保できます。"
+    },
+    "es": {
+      "blurb": "Buriram es la capital de la provincia de Buriram, en la región de Isan, en Tailandia, una ciudad cuyo nombre tailandés significa \"la ciudad de la felicidad\" y cuyo lema provincial hace honor a sus colinas de origen volcánico y a su tradición de tejido de seda. Construida en torno a una capital provincial conocida, además, por los santuarios de piedra de la era jemer repartidos por el campo circundante, ha pasado de ser un tranquilo centro agrícola a convertirse en uno de los núcleos regionales mejor comunicados de Isan.",
+      "getting": "Buriram cuenta con su propio aeropuerto (BFV), con vuelos nacionales a Bangkok, y la estación de tren de Buriram se encuentra en la Línea Noreste de los Ferrocarriles Estatales de Tailandia, por lo que la mayoría de los viajeros llegan tras un breve vuelo o en tren directo desde la capital. Quienes viajan por tierra también pueden llegar a la ciudad en autobús desde centros regionales como Nakhon Ratchasima (Korat).",
+      "days": "La mayoría de las visitas a Buriram duran entre 2 y 4 días, tiempo suficiente para recorrer la ciudad y realizar excursiones de un día a los templos jemeres repartidos por la provincia."
+    },
+    "zh": {
+      "blurb": "武里南是泰国依善地区武里南府的首府,其泰文名字意为\"幸福之城\",而该府的格言则呼应了当地的火山丘陵与丝绸纺织传统。这座城市围绕着一个以周边乡间星罗棋布的高棉时期石造圣殿而闻名的省会发展起来,如今已从一个宁静的农业中心,成长为依善地区交通较为便利的区域枢纽之一。",
+      "getting": "武里南拥有自己的机场(BFV),提供飞往曼谷的国内航班;武里南火车站则位于泰国国家铁路东北线上,因此大多数旅客选择乘坐短途航班或从曼谷直达的火车前往。陆路旅客也可以从呵叻(Korat)等区域枢纽乘坐巴士抵达该市。",
+      "days": "大多数人在武里南停留约2到4天,这段时间足以游览市区本身,并前往周边府内的高棉古庙遗址进行一日游。"
+    }
+  },
+  "Daytona Beach": {
+    "en": {
+      "blurb": "Daytona Beach sits on Florida's Atlantic coast in Volusia County, famed for its hard-packed sand that once hosted speed trials and still draws cars, motorcycles and sunbathers onto the beach itself. The city blends old-school seaside resort charm, boardwalk arcades and a wide stretch of shoreline with a deep motorsport heritage centred on its famous speedway.",
+      "getting": "Most travellers fly into Daytona Beach International Airport (DAB), just a few miles from downtown, or connect via Orlando's larger airports and drive in along I-4 and I-95. There is no direct Amtrak train station in town, so rail passengers typically arrive by Thruway bus connection from a nearby Amtrak stop, while regional and long-distance buses also serve the city's central terminal.",
+      "days": "Plan on ~2 to 3 days to cover the beach, boardwalk and speedway grounds at an easy pace."
+    },
+    "ko": {
+      "blurb": "데이토나 비치는 플로리다 대서양 연안, 볼루시아 카운티에 자리한 도시로, 단단하게 다져진 모래사장으로 유명합니다. 한때 이곳에서 자동차 속도 경쟁 대회가 열렸을 정도로 단단한 해변은 지금도 차와 오토바이, 그리고 일광욕을 즐기는 사람들을 그대로 받아들이고 있죠. 고풍스러운 해변 휴양지 특유의 매력과 보드워크의 오락실, 드넓은 해안선이 한데 어우러지며, 여기에 유명한 데이토나 인터내셔널 스피드웨이를 중심으로 한 뿌리 깊은 모터스포츠 전통까지 더해져 독특한 분위기를 자아냅니다.",
+      "getting": "대부분의 여행객은 시내에서 몇 마일 떨어진 데이토나 비치 국제공항(DAB)을 이용하거나, 올랜도의 대형 공항을 거쳐 I-4와 I-95 고속도로를 타고 차로 이동합니다. 시내에는 암트랙 기차역이 따로 없기 때문에, 기차로 오는 여행객은 보통 인근 암트랙 정차역에서 연계되는 스루웨이 버스를 이용해 도착하며, 시내 중앙 버스터미널은 지역 노선과 장거리 노선 버스도 함께 운행합니다.",
+      "days": "해변과 보드워크, 스피드웨이까지 여유롭게 둘러보려면 대략 2~3일 정도를 잡으면 좋습니다."
+    },
+    "ja": {
+      "blurb": "デイトナビーチは、フロリダ大西洋岸のヴォルシア郡に位置し、かつてスピード記録挑戦の舞台となった硬く締まった砂浜で有名です。今でも車やバイク、そして日光浴を楽しむ人々がそのままビーチへ乗り入れることができます。昔ながらの海辺リゾートの趣と、ボードウォークのアーケード、広々とした海岸線、そして名高いスピードウェイを中心としたモータースポーツの伝統が見事に融合した街です。",
+      "getting": "多くの旅行者は、ダウンタウンから数マイルの場所にあるデイトナビーチ国際空港（DAB）を利用するか、より大きなオーランドの空港を経由してI-4号線やI-95号線で車を走らせてやって来ます。市内にアムトラックの直通駅はないため、鉄道利用者は通常、近隣のアムトラック駅からスルーウェイバスに乗り継いで到着します。また、地域路線や長距離バスも市の中心バスターミナルに乗り入れています。",
+      "days": "ビーチ、ボードウォーク、スピードウェイをゆったりと巡るには、2～3日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Daytona Beach se encuentra en la costa atlántica de Florida, dentro del condado de Volusia, famosa por su arena firme y compacta que en su día albergó pruebas de velocidad y que todavía atrae a coches, motocicletas y bañistas directamente sobre la playa. La ciudad combina el encanto clásico de un balneario costero, las salas de juegos de su paseo marítimo (boardwalk) y una extensa franja de litoral con una profunda herencia del motor centrada en su famoso óvalo de carreras.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional de Daytona Beach (DAB), a solo unos kilómetros del centro, o bien conecta a través de los aeropuertos más grandes de Orlando y continúa en coche por las autopistas I-4 e I-95. La ciudad no cuenta con una estación de tren Amtrak propia, por lo que quienes viajan en tren suelen llegar mediante un enlace de autobús Thruway desde la parada de Amtrak más cercana, mientras que los autobuses regionales y de larga distancia también dan servicio a la terminal central de la ciudad.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer con calma la playa, el paseo marítimo y las instalaciones del famoso óvalo de carreras."
+    },
+    "zh": {
+      "blurb": "代托纳海滩位于佛罗里达大西洋沿岸的沃卢西亚县，以其坚实平坦的沙滩闻名——这里曾是赛车测速的赛场，如今依然吸引着汽车、摩托车和日光浴爱好者直接驶上海滩、驻足沙滩。这座城市将老派海滨度假胜地的韵味、木板道游乐场的热闹，以及绵延开阔的海岸线，与以著名赛车场为核心的深厚赛车文化融为一体。",
+      "getting": "大多数游客选择飞往代托纳海滩国际机场（DAB），距市中心仅几英里；也可以先抵达奥兰多的大型机场，再沿I-4和I-95高速公路驱车前往。市内没有美铁（Amtrak）直达车站，因此乘火车出行的旅客通常需要先到附近的美铁车站，再转乘Thruway大巴衔接入城；此外，区域和长途巴士也都停靠市中心的巴士总站。",
+      "days": "建议安排2到3天时间，以轻松的节奏游览海滩、木板道和赛车场。"
+    }
+  },
+  "Kinmen": {
+    "en": {
+      "blurb": "Kinmen is a small group of islands governed by Taiwan yet lying just a few kilometres off the coast of mainland China's Fujian province, closer to Xiamen than to Taiwan itself. Once a Cold War front line scarred by artillery bombardment, it is now known for granite-walled Minnan villages, European-style emigrant houses and a national park built around its wartime tunnels and fortifications.",
+      "getting": "Most travellers fly into Kinmen Airport (KNH) on domestic routes from Taiwan's main island, since no direct public ferries run between Kinmen and Taiwan; a separate ferry service connects Kinmen to Xiamen in mainland China for those with the appropriate entry permissions.",
+      "days": "Plan on ~3-4 days to take in the main island's historic villages, tunnel and battlefield sites, and the national park, with an extra day if you want to cross to the smaller Lieyu (Lesser Kinmen) island."
+    },
+    "ko": {
+      "blurb": "진먼(金門)은 대만이 통치하는 작은 섬들로 이루어져 있지만, 실제로는 중국 본토 푸젠성 해안에서 불과 몇 킬로미터밖에 떨어져 있지 않아 대만 본섬보다 오히려 샤먼에 더 가깝습니다. 한때 냉전의 최전선으로 포격의 상흔을 안고 있던 이곳은 이제 화강암 담장으로 둘러싸인 민난(閩南) 양식 마을과 유럽풍의 화교 저택, 그리고 전쟁 당시 만들어진 땅굴과 요새를 중심으로 조성된 국가공원으로 잘 알려져 있습니다.",
+      "getting": "진먼과 대만 본섬을 직접 잇는 여객선 노선이 없기 때문에, 대부분의 여행자는 대만 본섬에서 국내선을 타고 진먼공항(KNH)으로 입국합니다. 한편, 입국 요건을 충족하는 여행자라면 중국 본토의 샤먼과 진먼을 오가는 별도의 페리 노선을 이용할 수도 있습니다.",
+      "days": "본섬의 역사 마을들과 땅굴·전적지, 그리고 국가공원을 둘러보려면 대략 3~4일 정도를 계획하는 것이 좋으며, 더 작은 섬인 리에위(샤오진먼, 소금문)까지 건너갈 예정이라면 하루 정도 더 여유를 두는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "金門は台湾が統治する小さな島々からなるエリアですが、実際には中国大陸・福建省の沿岸からわずか数キロという至近距離にあり、台湾本島よりも厦門(アモイ)の方がずっと近い場所に位置しています。かつては冷戦の最前線として激しい砲撃にさらされた歴史を持ちますが、現在では花崗岩の壁が特徴的な閩南(ミンナン)様式の集落や、南洋帰りの華僑が建てた洋風建築、そして戦時中のトンネルや要塞群を活かした国家公園で知られる土地となっています。",
+      "getting": "金門とは台湾本島を結ぶ公共の定期フェリーが存在しないため、ほとんどの旅行者は台湾本島からの国内線を利用して金門空港(KNH)へ向かいます。なお、中国大陸への入境条件を満たしている場合は、金門と厦門(アモイ)を結ぶ別のフェリー航路を利用することも可能です。",
+      "days": "本島にある歴史的な集落やトンネル・戦跡、そして国家公園をひと通り巡るには3〜4日程度を見ておくとよいでしょう。さらに小金門(烈嶼)まで足を延ばしたい場合は、もう1日プラスするのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Kinmen es un pequeño archipiélago que, aunque administrado por Taiwán, se encuentra a tan solo unos kilómetros de la costa de la provincia china de Fujian, más cerca de Xiamen que de la propia Taiwán. Antigua línea de frente durante la Guerra Fría y marcada por los bombardeos de artillería, hoy es conocida por sus pueblos minnan de muros de granito, sus casas de estilo europeo construidas por emigrantes y un parque nacional que integra los túneles y fortificaciones de la época bélica.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto de Kinmen (KNH) mediante vuelos domésticos desde la isla principal de Taiwán, ya que no existen ferris públicos directos entre Kinmen y Taiwán; existe, en cambio, un servicio de ferri independiente que conecta Kinmen con Xiamen, en la China continental, para quienes cuenten con los permisos de entrada correspondientes.",
+      "days": "Conviene reservar unos 3-4 días para recorrer los pueblos históricos, los túneles y los campos de batalla de la isla principal, además del parque nacional, y sumar un día extra si se desea cruzar hasta la isla más pequeña de Lieyu (Kinmen Menor)."
+    },
+    "zh": {
+      "blurb": "金门是一个由台湾管辖的小型岛群，与中国大陆福建省海岸近在咫尺，距离厦门反而比距离台湾本岛更近。这里曾是冷战前线，饱经炮火洗礼，如今则以花岗岩砌筑的闽南村落、南洋风情的洋楼，以及依托战时坑道和军事工事建成的国家公园而闻名。",
+      "getting": "由于金门与台湾之间目前没有直达的客运渡轮，大多数游客都是搭乘从台湾本岛出发的国内航班，经金门机场（KNH）进出。另外还有一条渡轮航线连接金门与中国大陆的厦门，供持有相应入境许可的旅客使用。",
+      "days": "建议安排约3-4天时间，游览金门本岛的历史村落、坑道与战地遗迹，以及国家公园；若还想前往较小的烈屿（小金门），则需再多留一天。"
+    }
+  },
+  "Madonna di Campiglio": {
+    "en": {
+      "blurb": "Madonna di Campiglio is a mountain resort in Trentino, Italy, sitting at around 1,550 metres in the Val Rendena, cradled between the jagged peaks of the Brenta Dolomites and the glaciers of the Adamello-Presanella massif. Known as the Pearl of the Dolomites, it has long drawn well-heeled visitors for skiing, mountaineering and alpine scenery within the Adamello Brenta Nature Park.",
+      "getting": "Madonna di Campiglio has no train station of its own: the nearest railway stop is Trento, roughly 70km away, from where buses or taxis complete the journey. The closest airports are Verona and Bolzano, both requiring a transfer by road or rail of ~2 hours or more to reach the resort.",
+      "days": "Allow at least 2-4 days to properly take in the resort and its surrounding ski and hiking terrain."
+    },
+    "ko": {
+      "blurb": "마돈나 디 캄필리오는 이탈리아 트렌티노에 위치한 산악 리조트로, 해발 약 1,550미터의 렌데나 계곡에 자리잡고 있으며, 브렌타 돌로미티의 험준한 봉우리들과 아다멜로-프레사넬라 산군의 빙하 사이에 포근히 안겨 있습니다. '돌로미티의 진주'로 불리는 이곳은 오래전부터 아다멜로 브렌타 자연공원 내의 스키, 등산, 그리고 알프스의 절경을 찾아 부유한 여행객들을 끌어모아 왔습니다.",
+      "getting": "마돈나 디 캄필리오에는 기차역이 따로 없습니다. 가장 가까운 기차역은 약 70km 떨어진 트렌토이며, 이곳에서 버스나 택시로 갈아타야 합니다. 가장 가까운 공항은 베로나와 볼차노이지만, 두 곳 모두 리조트까지 도로나 철도로 2시간 이상 더 이동해야 합니다.",
+      "days": "리조트와 주변의 스키 및 하이킹 지역을 제대로 둘러보려면 최소 2~4일은 잡아두는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "マドンナ・ディ・カンピリオは、イタリア・トレンティーノ地方の山岳リゾートで、標高約1,550メートルのレンデナ渓谷に位置しています。ブレンタ・ドロミテの切り立った峰々と、アダメッロ・プレゼナ山群の氷河に抱かれるようにたたずむこの町は、「ドロミテの真珠」として知られ、アダメッロ・ブレンタ自然公園ならではのスキーや登山、雄大なアルプスの景観を求めて、古くから富裕層の旅行者たちを惹きつけてきました。",
+      "getting": "マドンナ・ディ・カンピリオ自体には鉄道駅がなく、最寄りの駅はおよそ70km離れたトレント駅で、そこからバスやタクシーで向かうことになります。空港はヴェローナとボルツァーノが最も近いものの、いずれもリゾートまで陸路または鉄道でさらに2時間以上の移動が必要です。",
+      "days": "リゾートの魅力と周辺のスキー場・ハイキングコースをじっくり楽しむには、最低でも2〜4日は見ておきたいところです。"
+    },
+    "es": {
+      "blurb": "Madonna di Campiglio es un resort de montaña en el Trentino, Italia, situado a unos 1.550 metros en el Val Rendena, arropado entre los picos escarpados de las Dolomitas de Brenta y los glaciares del macizo Adamello-Presanella. Conocida como la Perla de las Dolomitas, lleva mucho tiempo atrayendo a visitantes distinguidos en busca de esquí, montañismo y paisajes alpinos dentro del Parque Natural Adamello Brenta.",
+      "getting": "Madonna di Campiglio no cuenta con estación de tren propia: la parada ferroviaria más cercana es Trento, a unos 70 km, desde donde autobuses o taxis completan el trayecto. Los aeropuertos más próximos son Verona y Bolzano, y ambos requieren un traslado por carretera o tren de 2 horas o más para llegar al resort.",
+      "days": "Conviene reservar al menos de 2 a 4 días para disfrutar como se merece el resort y el terreno de esquí y senderismo que lo rodea."
+    },
+    "zh": {
+      "blurb": "马多纳迪坎皮利奥（Madonna di Campiglio）坐落于意大利特伦蒂诺大区的伦德纳山谷（Val Rendena），海拔约1,550米，四周被布伦塔多洛米蒂山（Brenta Dolomites）的嶙峋峰峦与阿达梅洛-普雷萨内拉山群（Adamello-Presanella）的冰川环抱，景致壮美。这里素有“多洛米蒂明珠”之称，长久以来吸引着众多追求滑雪、登山与阿尔卑斯风光的上流游客，其周边正是阿达梅洛布伦塔自然公园（Adamello Brenta Nature Park）所在。",
+      "getting": "马多纳迪坎皮利奥本身并没有火车站，最近的火车站是大约70公里外的特伦托（Trento），抵达后需转乘巴士或出租车前往小镇。距离最近的机场分别是维罗纳（Verona）和博尔扎诺（Bolzano），从这两地前往度假小镇均需约2小时以上的陆路或铁路换乘。",
+      "days": "建议至少安排2-4天时间，才能充分领略这座度假小镇以及周边滑雪与徒步区域的魅力。"
+    }
+  },
+  "Monaco": {
+    "en": {
+      "blurb": "Monaco is the tiny sovereign city-state wedged into the French Riviera coastline, bordered on its landward sides by France and overlooking the Mediterranean. Famed for the Monte-Carlo casino, a storied royal family, and one of the highest standards of living anywhere, it packs grand belle-epoque architecture and glittering harbours into barely two square kilometres.",
+      "getting": "Monaco has no airport of its own, so most travellers fly into Nice Côte d'Azur Airport (NCE) and continue by road or rail, with the coastal transfer typically taking under an hour. The principality's own station, Monaco-Monte-Carlo, sits on the SNCF regional rail line linking it directly to Nice and other Riviera towns.",
+      "days": "Plan on 1 to 2 days to cover Monaco's compact highlights, from the old town of Monaco-Ville and the casino quarter to the harbour and surrounding corniche roads."
+    },
+    "ko": {
+      "blurb": "모나코는 프랑스 리비에라 해안선에 자리 잡은 자그마한 주권 도시국가로, 육지 쪽으로는 프랑스에 둘러싸여 있고 지중해를 마주하고 있다. 몬테카를로 카지노와 유서 깊은 왕실, 그리고 세계 최고 수준의 생활 수준으로 유명한 이곳은 불과 2제곱킬로미터 남짓한 면적 안에 웅장한 벨 에포크 양식 건축물과 반짝이는 항구들을 응축해 담고 있다.",
+      "getting": "모나코에는 자체 공항이 없어 대부분의 여행자는 니스 코트다쥐르 공항(NCE)을 이용한 뒤 도로나 철도로 이동하며, 해안을 따라가는 환승은 보통 한 시간이 채 걸리지 않는다. 모나코 공국 자체 역인 모나코-몬테카를로역은 SNCF 지역 철도 노선에 위치해 니스를 비롯한 리비에라 지역 도시들과 직접 연결된다.",
+      "days": "모나코의 아담하면서도 알찬 볼거리를 둘러보려면 1~2일 정도면 충분하다. 구시가지인 모나코빌과 카지노 지구부터 항구와 그 주변의 코르니슈 도로까지 두루 즐길 수 있다."
+    },
+    "ja": {
+      "blurb": "モナコは、フランス領に陸側を囲まれ、地中海を望むフレンチ・リビエラ沿岸にちょこんと収まる小さな主権都市国家です。モンテカルロ・カジノ、由緒ある王室、そして世界屈指の高い生活水準で知られ、わずか2平方キロメートルほどの国土に、豪華なベル・エポック様式の建築ときらめく港が凝縮されています。",
+      "getting": "モナコには自前の空港がないため、ほとんどの旅行者はニース・コートダジュール空港(NCE)に降り立ち、そこから陸路や鉄道で移動します。沿岸沿いの移動は通常1時間弱です。モナコ公国自身の駅であるモナコ・モンテカルロ駅は、SNCFの地域鉄道路線上にあり、ニースをはじめとするリビエラ沿岸の町々と直結しています。",
+      "days": "モナコのコンパクトな見どころを巡るなら、1~2日を見ておくとよいでしょう。旧市街のモナコ・ヴィルやカジノ地区から、港やコルニッシュ(沿岸道路)周辺まで、無理なく回ることができます。"
+    },
+    "es": {
+      "blurb": "Mónaco es el diminuto Estado soberano encajado en la costa de la Riviera francesa, rodeado por tierra por Francia y con vistas al Mediterráneo. Famoso por el casino de Monte Carlo, una legendaria familia real y uno de los niveles de vida más altos del mundo, concentra una grandiosa arquitectura de la Belle Époque y puertos deportivos resplandecientes en apenas dos kilómetros cuadrados.",
+      "getting": "Mónaco no cuenta con aeropuerto propio, así que la mayoría de los viajeros llegan al aeropuerto de Niza Costa Azul (NCE) y continúan por carretera o tren, con un trayecto costero que suele durar menos de una hora. La propia estación del Principado, Monaco-Monte-Carlo, se encuentra en la línea ferroviaria regional de la SNCF, que la conecta directamente con Niza y otras localidades de la Riviera.",
+      "days": "Conviene reservar entre 1 y 2 días para recorrer los principales atractivos de Mónaco, un destino compacto que va desde el casco antiguo de Mónaco-Ville y el barrio del casino hasta el puerto y las carreteras de las corniches que lo rodean."
+    },
+    "zh": {
+      "blurb": "摩纳哥是一个袖珍的主权城邦,嵌在法国南部地中海沿岸,陆地一侧被法国环绕,面朝地中海。这里以蒙特卡洛赌场、传奇的王室家族以及全球数一数二的高生活水准而闻名,在不到两平方公里的土地上,汇聚了恢弘的美好年代建筑与熠熠生辉的港湾。",
+      "getting": "摩纳哥本身没有机场,大多数游客都会选择飞抵尼斯蔚蓝海岸机场(NCE),再转乘陆路或铁路前往,沿海岸线的车程通常不到一小时。摩纳哥自己的火车站——蒙特卡洛站,位于法国国铁(SNCF)的区域铁路线上,可直达尼斯及其他里维埃拉沿岸城镇。",
+      "days": "摩纳哥虽小,但精华景点不少,建议安排1到2天游览,从摩纳哥老城区(Monaco-Ville)、赌场区,到港湾以及周边蜿蜒的滨海山道,都值得细细走访。"
+    }
+  },
+  "Montpellier": {
+    "en": {
+      "blurb": "Montpellier is a sun-drenched city in the Occitanie region of southern France, just inland from the Mediterranean coast. Anchored by one of the world's oldest universities, founded in 1220, it has one of France's youngest and fastest-growing populations, with a historic core of golden stone squares and some of Europe's largest pedestrianised streets.",
+      "getting": "Most travellers fly into Montpellier-Méditerranée Airport (MPL), a few kilometres from the centre, and connect onward by shuttle bus and tram to Montpellier-Saint-Roch, the city's main rail station with frequent high-speed TGV links to Paris, Lyon and other major French cities. Montpellier also has a second, newer station, Montpellier Sud de France, used by some TGV services on the outskirts of town.",
+      "days": "Plan on ~2 to 3 days to take in the old town, cathedral and museums at an easy pace, with extra time if you want to combine the city with the nearby Mediterranean beaches."
+    },
+    "ko": {
+      "blurb": "몽펠리에는 지중해 연안에서 조금 내륙으로 들어간 프랑스 남부 옥시타니 지방에 자리한 햇살 가득한 도시다. 1220년에 설립된 세계 최고(最古) 대학 중 하나를 중심으로 발전해 온 이 도시는 프랑스에서 가장 젊고 빠르게 성장하는 인구를 자랑하며, 황금빛 돌로 이루어진 광장들과 유럽에서 손꼽히게 넓은 보행자 전용 거리로 이루어진 유서 깊은 구시가지를 품고 있다.",
+      "getting": "대부분의 여행자는 시내에서 몇 킬로미터 떨어진 몽펠리에-메디테라네 공항(MPL)으로 입국한 뒤, 셔틀버스와 트램을 이용해 도시의 중심 기차역인 몽펠리에-생로크 역으로 이동한다. 이곳에서는 파리, 리옹을 비롯한 프랑스 주요 도시로 향하는 고속열차 TGV가 자주 운행된다. 몽펠리에에는 시 외곽에 위치한 비교적 새로운 역인 몽펠리에 쉬드 드 프랑스 역도 있으며, 일부 TGV 노선이 이곳을 이용한다.",
+      "days": "구시가지와 대성당, 박물관들을 여유롭게 둘러보려면 2~3일 정도를 잡는 것이 좋으며, 인근 지중해 해변까지 함께 즐기고 싶다면 조금 더 시간을 넉넉히 계획하는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "モンペリエは、地中海沿岸から少し内陸に入った、フランス南部オクシタニー地方に位置する太陽あふれる街です。1220年創立という世界最古級の大学を擁し、フランスでも屈指の若さと高い人口増加率を誇る都市でもあります。黄金色の石造りの広場が点在する歴史地区には、ヨーロッパ屈指の規模を誇る歩行者専用通りが広がっています。",
+      "getting": "多くの旅行者は、中心部から数キロの場所にあるモンペリエ・メディテラネ空港（MPL）に到着し、シャトルバスやトラムを乗り継いでモンペリエ・サン＝ロッシュ駅へ向かいます。ここは市の中心的な鉄道駅で、パリやリヨンをはじめとするフランス主要都市へは高速列車TGVが頻繁に発着しています。モンペリエにはもう一つ、郊外にある比較的新しい駅「モンペリエ・シュド・ド・フランス駅」もあり、一部のTGV便はこちらを利用します。",
+      "days": "旧市街や大聖堂、博物館をゆったり巡るなら、2〜3日ほど見ておくとよいでしょう。近郊の地中海ビーチも合わせて楽しみたい場合は、さらに日程を延ばすのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Montpellier es una ciudad bañada por el sol en la región de Occitania, en el sur de Francia, muy cerca de la costa mediterránea. Con una de las universidades más antiguas del mundo, fundada en 1220, como punto de referencia, la ciudad cuenta con una de las poblaciones más jóvenes y de mayor crecimiento de todo el país, además de un casco histórico de plazas de piedra dorada y algunas de las calles peatonales más extensas de Europa.",
+      "getting": "La mayoría de los viajeros llega por el aeropuerto de Montpellier-Mediterráneo (MPL), situado a pocos kilómetros del centro, desde donde se puede continuar en autobús lanzadera y tranvía hasta Montpellier-Saint-Roch, la principal estación ferroviaria de la ciudad, con frecuentes conexiones de alta velocidad (TGV) a París, Lyon y otras grandes ciudades francesas. Montpellier cuenta también con una segunda estación, más reciente, Montpellier Sud de France, utilizada por algunos servicios TGV y situada en las afueras de la ciudad.",
+      "days": "Calcula entre 2 y 3 días para recorrer con calma el casco antiguo, la catedral y los museos, y suma algo más de tiempo si quieres aprovechar para combinar la visita a la ciudad con las playas mediterráneas cercanas."
+    },
+    "zh": {
+      "blurb": "蒙彼利埃是法国南部奥克西塔尼大区的一座阳光之城，距离地中海海岸不远。这里坐落着世界上历史最悠久的大学之一——创立于1220年的蒙彼利埃大学，使得蒙彼利埃成为法国人口最年轻、增长最快的城市之一。老城区以金色石砌的广场和欧洲数一数二的大片步行街区而闻名。",
+      "getting": "大多数游客会先飞抵距市中心几公里的蒙彼利埃地中海机场（MPL），再转乘机场巴士和有轨电车前往蒙彼利埃的主要火车站——圣罗克站（Montpellier-Saint-Roch），这里有高速TGV列车频繁往返巴黎、里昂及法国其他主要城市。蒙彼利埃还有一座较新的火车站——法兰西南部蒙彼利埃站（Montpellier Sud de France），位于市郊，部分TGV班次会在此停靠。",
+      "days": "建议安排约2到3天时间，从容游览老城区、大教堂和各大博物馆；如果想顺道去附近的地中海海滩，则需预留更多时间。"
+    }
+  },
+  "Predazzo": {
+    "en": {
+      "blurb": "Predazzo is a mountain town in Trentino's Val di Fiemme, set at the meeting point of the Avisio and Travignolo rivers beneath the Dolomites, a UNESCO World Heritage landscape. Known as the \"geological garden of the Alps\" for its exceptional variety of rock formations, it is the valley's largest and most populous settlement, serving as a gateway to the Pale di San Martino and Lagorai ranges.",
+      "getting": "There is no train station in Predazzo itself: travellers typically fly into Verona or Bolzano airports, or take the train to Trento or Ora, then continue by regular bus service into Val di Fiemme. By car, the usual route leaves the A22 Brennero motorway at the Ora-Egna exit, following the SS48 road through the valley to Predazzo.",
+      "days": "Plan on ~3 days to cover the town and its immediate surroundings, including the geological museum, the Sottosassa gorge walk, and access into the nearby Dolomite valleys."
+    },
+    "ko": {
+      "blurb": "프레다초는 트렌티노주 피엠메 계곡(Val di Fiemme)에 자리한 산악 마을로, 유네스코 세계자연유산으로 지정된 돌로미티 산군 아래 아비시오강과 트라비뇰로강이 합류하는 지점에 위치해 있다. 다양하고 독특한 암석 지형 덕분에 \"알프스의 지질 정원\"이라 불리며, 계곡에서 가장 크고 인구가 많은 마을로서 팔레 디 산 마르티노산군과 라고라이산군으로 향하는 관문 역할을 한다.",
+      "getting": "프레다초에는 기차역이 없다. 보통 베로나나 볼차노 공항으로 입국하거나, 기차로 트렌토 또는 오라(Ora)까지 이동한 뒤 정기 버스를 타고 피엠메 계곡으로 들어간다. 자동차로 이동할 경우, 보통 A22 브렌네로 고속도로에서 오라-에냐(Ora-Egna) 출구로 나와 SS48 도로를 따라 계곡을 지나 프레다초까지 간다.",
+      "days": "마을과 주변 지역을 둘러보는 데는 약 3일 정도를 계획하면 된다. 지질학 박물관, 소토사사 협곡 트레킹, 그리고 인근 돌로미티 계곡으로의 접근 등을 포함한 일정이다."
+    },
+    "ja": {
+      "blurb": "プレダッツォは、トレンティーノ州フィエンメ渓谷に位置する山岳の町で、ユネスコ世界遺産にも登録されているドレミテ山群のふもと、アヴィジオ川とトラヴィニョーロ川が合流する地点に広がっています。多彩な岩石層が見られることから「アルプスの地質庭園」として知られ、渓谷内で最大かつ最も人口の多い集落として、パーレ・ディ・サン・マルティーノ山群やラゴライ山群への玄関口の役割を果たしています。",
+      "getting": "プレダッツォ自体には鉄道駅がありません。通常、ヴェローナ空港またはボルツァーノ空港を利用して飛行機で訪れるか、鉄道でトレントまたはオーラまで行き、そこから路線バスに乗り換えてフィエンメ渓谷へ向かいます。車の場合は、A22ブレンネロ高速道路のオーラ・エニャ出口で降り、SS48号線を通って渓谷を進み、プレダッツォへ到達するのが一般的なルートです。",
+      "days": "町とその周辺を巡るには3日程度を目安にするとよいでしょう。地質博物館の見学、ソットサッサ渓谷のウォーキング、そして近隣のドロミテの谷々へのアクセスなどが含まれます。"
+    },
+    "es": {
+      "blurb": "Predazzo es un pueblo de montaña situado en el Val di Fiemme, en el Trentino, en el punto donde confluyen los ríos Avisio y Travignolo, a los pies de las Dolomitas, un paisaje declarado Patrimonio de la Humanidad por la UNESCO. Conocido como el \"jardín geológico de los Alpes\" por su extraordinaria variedad de formaciones rocosas, es la localidad más grande y poblada del valle, y funciona como puerta de entrada a los macizos de las Pale di San Martino y el Lagorai.",
+      "getting": "Predazzo no cuenta con estación de tren propia: lo habitual es volar hasta los aeropuertos de Verona o Bolzano, o bien llegar en tren hasta Trento u Ora, para continuar después en autobús de línea hacia el Val di Fiemme. Si se viaja en coche, la ruta más común consiste en salir de la autopista A22 del Brennero en la salida de Ora-Egna y seguir la carretera SS48, que atraviesa el valle hasta llegar a Predazzo.",
+      "days": "Conviene reservar unos 3 días para recorrer el pueblo y sus alrededores más cercanos, incluyendo el museo geológico, la caminata por la gola de Sottosassa y el acceso a los valles dolomíticos cercanos."
+    },
+    "zh": {
+      "blurb": "普雷达佐（Predazzo）是特伦蒂诺（Trentino）菲耶梅谷（Val di Fiemme）中的一座山城，坐落在阿维西奥河（Avisio）与特拉维尼奥洛河（Travignolo）交汇处，背倚被列入联合国教科文组织世界遗产名录的多洛米蒂山脉（Dolomites）。这里因岩石种类之丰富多样而被誉为“阿尔卑斯山的地质花园”，是菲耶梅谷内规模最大、人口最多的聚居地，也是通往帕莱迪圣马蒂诺山群（Pale di San Martino）和拉戈拉伊山脉（Lagorai）的门户。",
+      "getting": "普雷达佐本地并没有火车站：游客通常是飞抵维罗纳（Verona）或博尔扎诺（Bolzano）机场，或是先乘火车到特伦托（Trento）或奥拉（Ora），再转乘定期巴士前往菲耶梅谷。自驾的话，一般从A22布伦内罗高速公路（Brennero motorway）的奥拉-艾尼亚（Ora-Egna）出口下高速，沿SS48号公路穿过山谷，即可抵达普雷达佐。",
+      "days": "建议安排约3天时间，用来游览小镇及周边地区，包括地质博物馆、索托萨萨峡谷（Sottosassa）徒步路线，以及前往附近多洛米蒂山谷的行程。"
+    }
+  },
+  "Santa María de Punilla": {
+    "en": {
+      "blurb": "Santa María de Punilla is a small town in Córdoba's Punilla Valley, strung along National Route 38 just south of Cosquín and within the Cosquín, Santa María de Punilla and Bialet Massé urban cluster. Its riverside setting on the Cosquín river, surviving early twentieth century sanatorium buildings and colonial era chapels give this quiet sierra town a layered, historic character distinct from its livelier valley neighbours.",
+      "getting": "Most travellers arrive via Córdoba city, roughly 50km to the southeast, reached from Ingeniero Aeronáutico Ambrosio Taravella International Airport (COR); from there, buses and the Tren de las Sierras regional rail line run up the valley through towns including Santa María de Punilla. There is no direct bus or rail link from the airport itself, so travellers typically connect via Córdoba's bus terminal first.",
+      "days": "This hub covers a single weekend, since its guides focus on one two-day event held each year in early February."
+    },
+    "ko": {
+      "blurb": "산타 마리아 데 푸니야는 코르도바주 푸니야 계곡에 자리한 작은 마을로, 코스킨 바로 남쪽에서 국도 38호선을 따라 이어져 있으며 코스킨, 산타 마리아 데 푸니야, 비알렛 마세로 이루어진 도시권에 속해 있다. 코스킨강을 따라 펼쳐진 강변 풍경과 20세기 초에 지어진 요양원 건물들, 그리고 식민지 시대의 예배당들이 어우러져, 이 고즈넉한 시에라 마을만의 켜켜이 쌓인 역사적 정취를 자아내며 활기 넘치는 주변 계곡 마을들과는 또 다른 매력을 보여준다.",
+      "getting": "대부분의 여행자는 남동쪽으로 약 50km 떨어진 코르도바 시를 거쳐 이곳에 도착하며, 코르도바는 잉헤니에로 아에로나우티코 암브로시오 타라베야 국제공항(COR)을 통해 접근할 수 있다. 공항에서는 버스와 트렌 데 라스 시에라스 지역 철도가 계곡을 따라 산타 마리아 데 푸니야를 포함한 여러 마을로 운행된다. 다만 공항에서 바로 연결되는 버스나 철도편은 없으므로, 대개는 먼저 코르도바 버스터미널을 거쳐 이동하게 된다.",
+      "days": "이 허브는 주말 하루 일정만을 다루는데, 수록된 가이드들이 매년 2월 초에 열리는 이틀간의 단일 행사에 초점을 맞추고 있기 때문이다."
+    },
+    "ja": {
+      "blurb": "サンタ・マリア・デ・プニージャは、コルドバ州プニージャ渓谷にある小さな町で、コスキン(Cosquín)のすぐ南、国道38号線沿いに位置し、コスキン、サンタ・マリア・デ・プニージャ、ビアレット・マセ(Bialet Massé)からなる都市圏の一角を成しています。コスキン川沿いという立地に加え、20世紀初頭に建てられたサナトリウムの建物や植民地時代の礼拝堂が今も残り、渓谷内の賑やかな周辺の町とは一線を画す、落ち着いた歴史の重なりを感じさせる山あいの町です。",
+      "getting": "ほとんどの旅行者は、南東へおよそ50kmのコルドバ市を経由して訪れます。コルドバへはインヘニエロ・アエロナウティコ・アンブロシオ・タラベラ国際空港(COR)からアクセスでき、そこからバスやシエラ鉄道(Tren de las Sierras)の近郊路線に乗り換えれば、サンタ・マリア・デ・プニージャを含む渓谷沿いの町々へ北上することができます。空港から直接出ているバスや鉄道の便はないため、通常はまずコルドバのバスターミナルを経由して乗り継ぐことになります。",
+      "days": "このハブが扱うのは週末の1日分のみです。掲載されているガイドは、毎年2月初旬に開催される2日間のイベントに焦点を当てているためです。"
+    },
+    "es": {
+      "blurb": "Santa María de Punilla es un pequeño pueblo en el Valle de Punilla, Córdoba, ubicado a lo largo de la Ruta Nacional 38, justo al sur de Cosquín, y forma parte del conglomerado urbano integrado por Cosquín, Santa María de Punilla y Bialet Massé. Su entorno junto al río Cosquín, los edificios de antiguos sanatorios de principios del siglo XX que aún se conservan y las capillas de la época colonial le dan a este tranquilo pueblo serrano un carácter histórico y con capas de pasado que lo distingue de sus vecinos más bulliciosos del valle.",
+      "getting": "La mayoría de los viajeros llega a través de la ciudad de Córdoba, ubicada a unos 50 km al sudeste, a la que se accede desde el Aeropuerto Internacional Ingeniero Aeronáutico Ambrosio Taravella (COR). Desde allí, colectivos y el Tren de las Sierras —el servicio ferroviario regional— suben por el valle pasando por localidades como Santa María de Punilla. No existe una conexión directa en colectivo o tren desde el aeropuerto, por lo que lo habitual es combinar primero a través de la terminal de ómnibus de Córdoba.",
+      "days": "Este hub abarca un único fin de semana, ya que sus guías se centran en un evento anual de dos días que se celebra a principios de febrero."
+    },
+    "zh": {
+      "blurb": "圣玛丽亚德普尼利亚（Santa María de Punilla）是科尔多瓦省普尼利亚谷地中的一座小镇，沿38号国道分布，就在科斯金（Cosquín）以南，属于科斯金、圣玛丽亚德普尼利亚和比亚莱特马塞（Bialet Massé）城镇群的一部分。小镇依科斯金河而建，保留着二十世纪初的疗养院建筑和殖民时期的教堂，赋予这座宁静的山谷小镇一种与谷地中更热闹的邻镇截然不同的、层次丰富的历史韵味。",
+      "getting": "大多数游客经由科尔多瓦市抵达，该市位于东南方向约50公里处，可通过安布罗西奥·塔拉韦利亚国际机场（COR）前往。从科尔多瓦出发，有公交车和“山区列车”（Tren de las Sierras）区域铁路线沿谷地上行，途经包括圣玛丽亚德普尼利亚在内的多个城镇。机场本身并没有直达的公交或铁路线路，因此游客通常需要先前往科尔多瓦的汽车总站转乘。",
+      "days": "本旅行中心仅涵盖一个周末的内容，因为其攻略主要围绕每年二月初举办的为期两天的活动展开。"
+    }
   }
 }

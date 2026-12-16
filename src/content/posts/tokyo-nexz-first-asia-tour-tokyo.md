@@ -1,0 +1,73 @@
+---
+title: 'NEXZ First Asia Tour – Tokyo: Dates, Tickets & Venue (Tokyo)'
+description: The Tokyo dates of NEXZ First Asia Tour are January 30 and 31, 2027, and the venue is Keiō Arena Tokyo in Chōfu, western Tokyo.
+country: Japan
+region: Tokyo
+category: event
+pubDate: '2026-12-16'
+eventStartDate: '2027-01-30'
+eventEndDate: '2027-01-31'
+eventVerifiedOn: '2026-12-16'
+eventRecurring: false
+eventVenue: Keiō Arena Tokyo
+eventPerformer:
+  name: NEXZ
+  kind: group
+eventFactsAsked: true
+gallery: []
+tags:
+  - tokyo
+  - event
+quickAnswer: The Tokyo dates of NEXZ First Asia Tour are January 30 and 31, 2027, and the venue is Keiō Arena Tokyo in Chōfu, western Tokyo. The nearest station is Tobitakyu on the Keio Line, a short walk from the arena doors. Japanese K-pop tickets are usually sold by lottery through fan club and ticketing platforms, and the organiser's site carries the ticket links.
+faq:
+  - q: When and where is NEXZ playing in Tokyo?
+    a: The Tokyo dates of the NEXZ First Asia Tour are January 30 and 31, 2027, at Keiō Arena Tokyo in Chōfu.
+  - q: What is the nearest station to Keiō Arena Tokyo?
+    a: Tobitakyu Station on the Keio Line, a few minutes' walk away. Limited express trains from Shinjuku skip it, so riders usually change to a local train at Chōfu.
+  - q: How are tickets sold?
+    a: Japanese K-pop arena tickets are usually sold by lottery, with fan club members drawn first and general lotteries after. The organiser's official site carries the ticket links. Tickets are usually digital and name-linked, and ID checks are common.
+  - q: Can I take photos during the show?
+    a: Photography and filming are generally banned at Japanese arena concerts unless staff announce a specific filming segment.
+  - q: What else is near the venue?
+    a: Ajinomoto Stadium is right next door. Jindai-ji temple, with its soba shops, and the Jindai Botanical Gardens are a short bus ride north of Chōfu.
+aiGenerated: true
+draft: false
+---
+
+## Two nights in Chōfu
+
+The Tokyo dates are January 30 and 31, 2027. Both shows are at Keiō Arena Tokyo, one stop on NEXZ's first Asia tour.
+
+NEXZ is the JYP Entertainment boy group formed through Nizi Project Season 2, the audition show JYP runs with Sony Music Japan. Most of the seven members are Japanese. That makes the Tokyo shows a home-market stop rather than a foreign leg, and Japanese fan club demand reflects that.
+
+## Keiō Arena Tokyo and the walk from Tobitakyu
+
+The arena is the main hall of Musashino Forest Sport Plaza. It sits right beside Ajinomoto Stadium, home ground of FC Tokyo, in a flat stretch of sports grounds and parkland in Chōfu.
+
+- **Station:** Tobitakyu, Keio Line, a few minutes' walk south to the arena.
+- **From Shinjuku:** Keio Line westbound. Limited express trains skip Tobitakyu, so riders usually change to a local at Chōfu.
+- **Seiyu side:** the Seibu Tamagawa Line's Tama Station is a longer walk away.
+- **After the show:** expect a slow platform at Tobitakyu, which is a small suburban station built for commuters, not arena crowds.
+
+The arena's lockers are limited, and Tobitakyu has only a handful. Fans carrying large bags often leave them at coin lockers in Shinjuku or Chōfu.
+
+## Tickets, lotteries and ID at the gate
+
+Japanese concert tickets for acts like NEXZ rarely go first-come, first-served. Sales typically open as lotteries: fan club members get the first draw, then general lotteries follow. The organiser lists the ticket links and any remaining sale rounds on its official site.
+
+Most Japanese arena tickets are now digital, tied to one phone and one name. Staff frequently run ID checks at the entrance. Resale outside the official trade system usually voids the ticket, and touts working the station exits are a known risk at K-pop shows.
+
+## How a Japanese arena show runs
+
+The day starts hours before doors. Official goods stalls usually open well ahead of the show, and the merch line is often longer than the entry line. Fans commonly buy the official light stick there or bring their own.
+
+Inside, the etiquette is stricter than at many overseas shows:
+
+- **Photos and video:** generally banned unless staff announce a filming segment.
+- **Standing:** fans stand when the rows ahead stand; tall banners and uchiwa above head height block views and get flagged.
+- **Fan chants:** Japanese fans learn the official fanchant, and the venue gets loud on the call-and-response.
+- **Exit:** staff release blocks row by row, so leaving takes a while.
+
+Japan's arenas run tightly to schedule, and there is little food inside beyond basic snacks. Convenience stores near Tobitakyu fill up with fans before doors. In late January, Chōfu evenings are cold. Queues for goods and entry stand outside, so most attendees dress for an hour in the open air.
+
+If you have spare time, Jindai-ji, Tokyo's second-oldest temple, and its soba stalls sit a short bus ride north of Chōfu. The Jindai Botanical Gardens are next door.

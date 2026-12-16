@@ -40,6 +40,10 @@ export default {
     "Columbus": {
       "tz": "America/New_York",
       "province": "Ohio"
+    },
+    "Daytona Beach": {
+      "tz": "America/New_York",
+      "province": "Florida"
     }
   },
   "Indonesia": {

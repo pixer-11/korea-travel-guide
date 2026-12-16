@@ -36,6 +36,7 @@ faq:
     a: Hotels around KINTEX and Ilsan Lake Park put you within walking distance. For food after the show, the Lafesta and Western Dom streets near Jeongbalsan Station (Line 3) are full of barbecue, chicken and pubs.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-16'
 ---
 
 ## Two days indoors at the coldest point of the year

@@ -39,6 +39,7 @@ faq:
     a: Ngong Ping 360 runs from Tung Chung up to the Tian Tan Buddha and Po Lin Monastery. Tai O fishing village is a bus ride from Tung Chung, and Citygate Outlets sits directly above Tung Chung MTR Station.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-16'
 ---
 
 ## Show jumping beside the runway

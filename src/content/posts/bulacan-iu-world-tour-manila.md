@@ -42,6 +42,7 @@ faq:
     a: Many stay in Quezon City along North EDSA, where they can easily join the NLEX. Others choose Bulacan towns such as Malolos or Meycauayan to be closer to Bocaue.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-16'
 ---
 
 ## Two nights in Bulacan
