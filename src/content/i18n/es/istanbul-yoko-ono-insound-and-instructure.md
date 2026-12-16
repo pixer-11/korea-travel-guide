@@ -1,48 +1,48 @@
 ---
 lang: es
 slug: istanbul-yoko-ono-insound-and-instructure
-srcHash: 'b09824803290'
-title: 'Yoko Ono: Insound and Instructure: Fechas, Entradas y Sede (Estambul)'
-description: 'Yoko Ono: Insound and Instructure en Estambul, Turquía — del 25 de junio al 15 de diciembre de 2026. Qué es, cuándo y dónde se celebra, y cómo organizar la visita.'
-quickAnswer: '"Yoko Ono: Insound and Instructure" se presenta en Estambul del 25 de junio al 15 de diciembre de 2026 con una retrospectiva que abarca su obra desde la década de 1960 hasta la actualidad. Los detalles disponibles no indican la dirección de la sede ni el precio de las entradas, así que conviene confirmar el horario y la compra de entradas en el sitio oficial antes de planear la visita. Dado el alcance de la muestra, que recorre seis décadas de trabajo conceptual y participativo, conviene reservar entre una y dos horas para recorrerla.'
+srcHash: 'c6e3c05dc277'
+title: 'Yoko Ono: Insound and Instructure en Estambul: fechas, entradas y sede'
+description: 'Del 25 de junio al 15 de diciembre de 2026, Estambul (Turquía) acogería «Yoko Ono: Insound and Instructure», una retrospectiva que recorría seis décadas de la obra de la artista.'
+quickAnswer: 'Las fechas anunciadas para «Yoko Ono: Insound and Instructure» en Estambul iban del 25 de junio al 15 de diciembre de 2026. Se trataba de una retrospectiva que abarcaba la obra de la artista desde los años sesenta hasta la actualidad. La información disponible no indicaba ni la dirección de la sede ni el precio de las entradas. La muestra anunciada reunía seis décadas de trabajo conceptual y participativo, y recorrer una retrospectiva de esa envergadura suele llevar una o dos horas.'
 faq:
-  - q: '¿Cuáles son las fechas exactas de Yoko Ono: Insound and Instructure en Estambul?'
-    a: La exposición está fechada del 25 de junio al 15 de diciembre de 2026. Conviene confirmar las fechas exactas de apertura y cierre en el sitio oficial.
-  - q: ¿En qué lugar de Estambul se celebra la exposición?
-    a: Los detalles disponibles no indican la sede específica. Debe confirmarse en el sitio oficial; grandes espacios de arte contemporáneo de Estambul, como Istanbul Modern o el Museo Pera, suelen albergar muestras de esta envergadura.
-  - q: ¿Cuánto cuestan las entradas?
-    a: Los detalles disponibles no indican el precio de las entradas. Conviene confirmar en el sitio oficial las tarifas vigentes y si es necesario reservar con antelación.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Se recomienda reservar entre una y dos horas como mínimo. La obra de Ono es muy participativa, por lo que las piezas interactivas suelen requerir más tiempo que un recorrido estándar por una retrospectiva.
-  - q: ¿Qué tipo de obra incluye la muestra?
-    a: 'Abarca seis décadas: piezas de instrucciones al estilo Fluxus de los años sesenta, instalaciones participativas, cine y objetos, todo construido en torno a la idea característica de Ono según la cual es el espectador quien completa la obra.'
+  - q: '¿Cuáles eran las fechas exactas de «Yoko Ono: Insound and Instructure» en Estambul?'
+    a: La exposición tenía como fechas del 25 de junio al 15 de diciembre de 2026.
+  - q: ¿En qué sede de Estambul se presentaba la exposición?
+    a: La información disponible no mencionaba ninguna sede concreta. Muestras de esta envergadura suelen tener cabida en los grandes centros de arte contemporáneo de la ciudad, como Istanbul Modern o el Museo Pera (Pera Museum).
+  - q: ¿Cuánto costaban las entradas?
+    a: La información disponible no daba precios ni aclaraba si hacía falta comprar la entrada con antelación.
+  - q: ¿Cuánto tiempo requería la visita a la exposición?
+    a: Una retrospectiva de este alcance suele exigir, como mínimo, entre una y dos horas. Dado que la obra de Ono es eminentemente participativa, las piezas interactivas acostumbran a llevar más tiempo que el recorrido habitual de una retrospectiva.
+  - q: ¿Qué tipo de obras incluía la muestra?
+    a: 'La muestra estaba concebida para abarcar seis décadas: piezas de instrucciones de los años sesenta en la estela de Fluxus, instalaciones participativas, cine y objetos. Todo ello giraba en torno a la idea más característica de Ono, según la cual es el espectador quien completa la obra.'
 ---
 
-## Qué incluye la muestra
+## Contenido de la muestra
 
-Esta retrospectiva recorre la carrera de Yoko Ono desde sus primeras piezas de instrucciones, propias del Fluxus de comienzos de los años sesenta, hasta sus trabajos más recientes. Puede esperarse la combinación por la que es conocida: instrucciones basadas en texto, instalaciones participativas, cine y objetos pensados para ser tocados, pisados o completados por el espectador, y no solo observados.
+La retrospectiva se había concebido como un recorrido por la trayectoria de Yoko Ono, desde las piezas de instrucciones de principios de los años sesenta, de la época de Fluxus, hasta su producción más reciente. El conjunto anunciado respondía a la combinación por la que se la conoce: instrucciones escritas, instalaciones participativas, cine y objetos pensados no solo para ser contemplados, sino para que el visitante los toque, los pise o los complete.
 
-El propio título apunta a ese hilo conductor: piezas sonoras e intervenciones estructurales y arquitectónicas que convierten la sala de una galería en un espacio donde se actúa, no simplemente un lugar por el que se pasa. Ono lleva décadas creando obras que solo se completan cuando el visitante hace algo, de modo que conviene llegar dispuesto a participar y no solo a mirar.
+El título ya apuntaba al hilo conductor de la exposición. Por un lado, piezas sonoras; por otro, intervenciones estructurales y arquitectónicas que convierten la sala en un espacio donde se actúa, en lugar de pasar de largo. Ono lleva décadas creando obras que solo se completan cuando el visitante hace algo, y sus exposiciones se articulan en torno a la participación más que a la mera contemplación.
 
 ## Fechas y duración
 
-La exposición se extiende del 25 de junio al 15 de diciembre de 2026, un periodo de aproximadamente seis meses. Esa duración sugiere que la institución la trata como una muestra insignia y no como una exhibición pasajera, lo que da a los visitantes un margen amplio para encajarla entre otros planes en Estambul.
+Las fechas anunciadas eran del 25 de junio al 15 de diciembre de 2026, es decir, unos seis meses de exhibición. Semejante duración indicaba que la institución organizadora la consideraba una muestra de primer orden y no una propuesta efímera.
 
-Los detalles disponibles no precisan el horario de apertura ni la hora de última entrada. Las retrospectivas de esta envergadura suelen requerir entre una y dos horas, más si uno se detiene en las piezas participativas, ante las cuales suele formarse cola para que cada visitante añada su propia contribución.
+La información disponible no precisaba el horario de apertura ni la hora del último acceso. Recorrer una retrospectiva de esta escala suele llevar entre una y dos horas. Quienes se detienen en las piezas participativas necesitan más tiempo, ya que estas suelen formar colas de personas que quieren dejar su propia aportación.
 
 ## Sede y entradas
 
-Ni la sede exacta ni el precio de las entradas figuran en los detalles disponibles. Las grandes instituciones de arte contemporáneo de Estambul, como Istanbul Modern y el Museo Pera (Pera Museum), son el tipo de espacios que suelen albergar retrospectivas de esta magnitud, pero no debe darse por hecho ninguna de las dos opciones sin confirmarlo antes.
+La información disponible no mencionaba ni la sede exacta ni el precio de las entradas. Las grandes instituciones de arte contemporáneo de Estambul, como Istanbul Modern o el Museo Pera (Pera Museum), son el tipo de espacio que acoge retrospectivas de esta escala, aunque ninguna de las dos figuraba como anfitriona.
 
-Antes de viajar o reservar nada en torno a esta muestra, conviene confirmar el horario y las entradas en el sitio oficial. Esto incluye la dirección de la sede, el horario exacto, el precio de las entradas y si es necesario reservar con antelación, datos que no deben darse por supuestos a partir de una descripción general como esta.
+Tampoco constaban la dirección de la sede, el horario exacto ni la necesidad de reservar con antelación. Una descripción general como esta no puede suplir esos datos.
 
-## Cómo aprovechar mejor la visita
+## Cómo aprovechar la visita
 
-Las piezas de instrucciones de Ono premian la lectura pausada. Muchas obras son, literalmente, una instrucción impresa (pintar un trozo de cielo, reparar una taza rota) que el visitante debe llevar a cabo, ya sea mental o físicamente, por lo que recorrerlas con prisa le hace perder el sentido a la obra.
+Las piezas de instrucciones de Ono piden una lectura pausada. Muchas obras consisten literalmente en una instrucción impresa («pinta un trozo de cielo», «repara una taza rota») que el espectador debe llevar a cabo con la mente o con el cuerpo, de modo que recorrerlas con prisa desvirtúa su sentido.
 
-- Leer los textos de sala antes de tocar o actuar sobre una pieza, ya que algunas obras tienen reglas específicas de participación
-- Reservar más tiempo del habitual en una muestra convencional de pintura y escultura, pues las piezas interactivas generan cuellos de botella naturales
-- Llevar un teléfono o una libreta si se desea registrar la propia respuesta a alguna pieza de instrucciones, un hábito que muchas retrospectivas de Ono fomentan
-- Comprobar si está permitido fotografiar específicamente las obras participativas, ya que a veces las normas difieren del resto de la galería
+- Los textos de sala suelen fijar normas concretas de participación, por lo que su lectura precede a cualquier contacto o acción sobre la obra
+- Las piezas interactivas generan inevitablemente aglomeraciones, y por eso estas exposiciones se alargan más que una muestra convencional de pintura y escultura
+- En muchas retrospectivas de Ono se anima al público a dejar constancia de sus respuestas a las piezas de instrucciones en el móvil o en un cuaderno
+- Las normas sobre fotografía en las obras participativas a veces difieren de las que rigen en el resto de la sala
 
-Conviene combinar la visita con el barrio artístico de Estambul donde se encuentre la sede. Tanto Istanbul Modern (en Karaköy) como el Museo Pera (en Beyoğlu) se sitúan cerca de densos conjuntos de galerías, cafés y el paseo marítimo del Bósforo, por lo que resulta fácil construir un itinerario de medio día alrededor de la muestra usando los datos oficiales de la sede.
+Los principales barrios artísticos de Estambul complementan muy bien una exposición de este tipo. Tanto Istanbul Modern, en Karaköy, como el Museo Pera, en Beyoğlu, se encuentran cerca de una gran concentración de galerías, cafés y del paseo a orillas del Bósforo, lo que se presta a dedicar media jornada a un itinerario en torno a la muestra.

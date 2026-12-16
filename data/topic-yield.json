@@ -22,8 +22,8 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 103,
-   "hits": 40
+   "attempts": 105,
+   "hits": 42
   },
   "waterfront": {
    "attempts": 65,
@@ -1418,5 +1418,5 @@
    "hits": 0
   }
  },
- "updated": "2026-12-15T07:40:16.965Z"
+ "updated": "2026-12-16T07:28:15.048Z"
 }

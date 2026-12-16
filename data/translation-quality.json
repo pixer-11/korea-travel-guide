@@ -34244,11 +34244,11 @@
   "at": "2026-10-12T11:43:03.137Z"
  },
  "ko/istanbul-yoko-ono-insound-and-instructure": {
-  "hash": "0a206912335b",
+  "hash": "67cf5d299bd8",
   "score": 1,
   "registerBreak": false,
-  "worst": "소리를 다루는 작업과 구조적, 건축적 개입이 결합되어 갤러리 공간을 그저 지나치는 곳이 아니라 그 안에서 직접 행동하는 공간으로 바꾸어 놓습니다.",
-  "at": "2026-10-12T11:43:04.453Z"
+  "worst": "전시 제목에도 작업 전반을 관통하는 주제가 담겨 있습니다.",
+  "at": "2026-12-16T07:31:10.001Z"
  },
  "ko/izmir-ephesus-ancient-city": {
   "hash": "9b4b173e3433",
@@ -44126,5 +44126,75 @@
   "registerBreak": false,
   "worst": "预测显示，中午12点–下午1点这一小时人最少：上班族都去吃午饭了，晨跑的人也早已散去。",
   "at": "2026-12-15T07:43:16.953Z"
+ },
+ "es/istanbul-yoko-ono-insound-and-instructure": {
+  "hash": "e8338f6859bb",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-16T07:31:04.730Z"
+ },
+ "ja/istanbul-yoko-ono-insound-and-instructure": {
+  "hash": "1990c91817b6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "発表された作品群は、彼女の代名詞ともいえる組み合わせです。",
+  "at": "2026-12-16T07:31:09.054Z"
+ },
+ "es/lake-tekapo-dark-sky-project": {
+  "hash": "3f93953dced4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Las visitas nocturnas deben tratarse como un vuelo: no basta con presentarse sin más.",
+  "at": "2026-12-16T07:31:10.845Z"
+ },
+ "es/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
+  "hash": "0bc3d347f2b2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "la iglesia abre de 7:30am a 12pm, cierra hasta las 3pm y vuelve a abrir hasta las 6pm",
+  "at": "2026-12-16T07:31:15.927Z"
+ },
+ "ja/lake-tekapo-dark-sky-project": {
+  "hash": "9ad45e33d999",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "湖の対岸にそびえるマウント・ジョンの山頂で、カンタベリー大学の天文台が置かれています。",
+  "at": "2026-12-16T07:31:22.493Z"
+ },
+ "ja/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
+  "hash": "d17a819742a8",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-16T07:31:23.908Z"
+ },
+ "ko/lake-tekapo-dark-sky-project": {
+  "hash": "26df892c1e9d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "흰색 손전등 하나만 켜져도 모두의 야간 시력이 처음으로 돌아갑니다.",
+  "at": "2026-12-16T07:31:24.850Z"
+ },
+ "ko/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
+  "hash": "64577471a000",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "문을 연 뒤 처음 90분을 빼면 오전과 오후 운영 시간 전체가 혼잡한 셈입니다.",
+  "at": "2026-12-16T07:31:32.650Z"
+ },
+ "zh/lake-tekapo-dark-sky-project": {
+  "hash": "61fc1095aff7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "夜间团要像订机票一样对待，别指望到场再买。",
+  "at": "2026-12-16T07:31:38.737Z"
+ },
+ "zh/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
+  "hash": "881d43be16b1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "画师采用凸起的贴金工艺，哪怕只有一点光线照进来，也能闪闪发亮。",
+  "at": "2026-12-16T07:31:39.669Z"
  }
 }

@@ -22390,6 +22390,12 @@
   "reason": "publish gate: Mountain pass landscape with lake, consistent with Sentinel Pass",
   "at": "2026-10-21T13:29:32.083Z"
  },
+ "lake-tekapo-dark-sky-project\u0001https://fastly.4sqi.net/img/general/original/79727657_6urkBlzbLK8lYknGT0hgjNwwoXQ6Fl9yGKiBAAqQS4c.jpg": {
+  "slug": "lake-tekapo-dark-sky-project",
+  "verdict": "MATCH",
+  "reason": "publish gate: Night sky with moon, fits dark sky attraction theme",
+  "at": "2026-12-16T07:28:15.017Z"
+ },
  "lake-tekapo-lake-tekapo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LakeTekapoNov242024_05.jpg/1920px-LakeTekapoNov242024_05.jpg": {
   "slug": "lake-tekapo-lake-tekapo",
   "verdict": "MATCH",
@@ -27891,6 +27897,12 @@
   "verdict": "MATCH",
   "reason": "Historic stone bridge in Monza park setting",
   "at": "2026-07-27T12:49:58.037Z"
+ },
+ "monza-parrocchia-di-s-giovanni-battista-duomo-di-monza\u0001https://fastly.4sqi.net/img/general/original/10002319_9-pAgKxi_kNVfU6Db-gmP-wx-N1zke2Xb2SHP_1knQw.jpg": {
+  "slug": "monza-parrocchia-di-s-giovanni-battista-duomo-di-monza",
+  "verdict": "MATCH",
+  "reason": "publish gate: Clear daytime exterior facade of Monza Cathedral.",
+  "at": "2026-12-16T07:28:14.943Z"
  },
  "monza-reggia-di-monza\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Reggia_di_Monza.jpg/1920px-Reggia_di_Monza.jpg": {
   "slug": "monza-reggia-di-monza",
