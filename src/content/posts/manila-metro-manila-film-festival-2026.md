@@ -10,6 +10,7 @@ eventEndDate: '2027-01-07'
 eventRecurring: true
 eventOrganizer:
   name: Metro Manila Development Authority (MMDA)
+  url: https://mmda.gov.ph/
 eventFactsAsked: true
 tags:
   - manila

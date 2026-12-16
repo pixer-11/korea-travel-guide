@@ -12,6 +12,7 @@ eventRecurring: true
 eventVenue: Ellerslie Racecourse
 eventOrganizer:
   name: New Zealand Bloodstock
+  url: https://www.nzb.co.nz/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/9/98/Ellerslie_Racecourse_Main_Stands.jpg

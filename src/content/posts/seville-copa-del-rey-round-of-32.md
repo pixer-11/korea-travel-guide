@@ -10,6 +10,7 @@ eventEndDate: '2026-12-16'
 eventRecurring: true
 eventOrganizer:
   name: Royal Spanish Football Federation
+  url: https://rfef.es/
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Alc%C3%A1zar_Seville_April_2019-11.jpg/3840px-Alc%C3%A1zar_Seville_April_2019-11.jpg'

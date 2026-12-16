@@ -11,6 +11,7 @@ eventRecurring: true
 eventVenue: Queensland Tennis Centre
 eventOrganizer:
   name: Tennis Australia
+  url: https://www.tennis.com.au/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Inside_of_Pat_Rafter_Arena.JPG/3840px-Inside_of_Pat_Rafter_Arena.JPG

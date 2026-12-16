@@ -11,6 +11,7 @@ eventRecurring: true
 eventVenue: Citywide (Jumeirah Beach Residence, Bluewaters, Hatta)
 eventOrganizer:
   name: Dubai Festivals and Retail Establishment (DFRE)
+  url: https://www.visitdubai.com/en/festivals-and-events/dubai-shopping-festival
 eventOffers:
   free: true
   currency: AED

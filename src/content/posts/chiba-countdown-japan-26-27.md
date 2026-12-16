@@ -11,6 +11,7 @@ eventRecurring: true
 eventVenue: Makuhari Messe
 eventOrganizer:
   name: rockin'on
+  url: https://countdownjapan.jp/
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg/3840px-20150422_KCON_2015_Japan_%C3%97_M_COUNTDOWN_06.jpg

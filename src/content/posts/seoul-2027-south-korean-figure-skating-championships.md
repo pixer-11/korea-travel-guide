@@ -12,6 +12,7 @@ eventRecurring: true
 eventVenue: Mokdong Ice Rink
 eventOrganizer:
   name: Korean Skating Union
+  url: https://skating.or.kr/
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mokdong_Ice_Rink.jpg/3840px-Mokdong_Ice_Rink.jpg'
