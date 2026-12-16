@@ -101,6 +101,44 @@ RELABEL = {
     ("VN", "29 Tết"): ("Lunar New Year Holiday", "Nghỉ Tết Nguyên Đán"),
 }
 
+# Taiwan: from 2026 the day before New Year's Eve (小年夜) is a day off too, but
+# the package files it under the eve's own name, so 2026 showed two "農曆除夕"
+# days (15 and 16 February) and called the 20 February day off "農曆除夕（補假）".
+# The DGPA 2026 calendar has 小年夜 on Sunday 15 February with its day off on
+# Friday 20 February and 除夕 on 16 February; for 2027 小年夜 is Thursday
+# 4 February and 除夕 Friday 5 February (holiday 4-10 February). Found
+# 2026-12-16. Both days share one name in the package, so the earlier of two
+# consecutive eves is renamed by date, and each observed eve day goes to the
+# weekend eve it replaces, in date order (the package moves them forward in
+# that order).
+TW_EVE = "農曆除夕"
+TW_EVE_OBSERVED = "農曆除夕（補假）"
+TW_SMALL_EVE = ("Day before Chinese New Year's Eve", "小年夜")
+TW_SMALL_EVE_OBSERVED = ("Day before Chinese New Year's Eve (observed)", "小年夜（補假）")
+
+
+def relabel_taiwan(rows):
+    import datetime as _dt
+    eves = sorted({r["date"] for r in rows if r["localName"] == TW_EVE})
+    small = {d for d in eves
+             if (_dt.date.fromisoformat(d) + _dt.timedelta(days=1)).isoformat() in eves}
+    weekend_eves = {}
+    for d in eves:
+        if _dt.date.fromisoformat(d).weekday() >= 5:
+            weekend_eves.setdefault(d[:4], []).append(d)
+    for r in rows:
+        if r["date"] in small and r["localName"] == TW_EVE:
+            r["name"], r["localName"] = TW_SMALL_EVE
+    seen = {}
+    for r in sorted((r for r in rows if r["localName"] == TW_EVE_OBSERVED), key=lambda r: r["date"]):
+        y = r["date"][:4]
+        i = seen.get(y, 0)
+        seen[y] = i + 1
+        origins = weekend_eves.get(y, [])
+        if i < len(origins) and origins[i] in small:
+            r["name"], r["localName"] = TW_SMALL_EVE_OBSERVED
+    return rows
+
 
 def main():
     iso2 = sys.argv[1].upper()
@@ -131,6 +169,8 @@ def main():
                 en = en_list[0] if len(lo_list) == 1 and en_list else lo
             en, lo = RELABEL.get((iso2, lo), (en, lo))
             rows.append({"date": day.isoformat(), "name": en, "localName": lo})
+    if iso2 == "TW":
+        relabel_taiwan(rows)
     sys.stdout.reconfigure(encoding="utf-8")
     json.dump(rows, sys.stdout, ensure_ascii=False)
 

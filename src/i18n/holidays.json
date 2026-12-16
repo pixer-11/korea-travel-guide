@@ -3239,6 +3239,18 @@
     "es": "Día de la Constitución (observado)",
     "zh": "行宪纪念日"
   },
+  "Taiwan|Day before Chinese New Year's Eve": {
+    "ko": "섣달그믐 전날",
+    "ja": "旧正月大晦日の前日",
+    "es": "Día antes de la Víspera del Año Nuevo Chino",
+    "zh": "小年夜"
+  },
+  "Taiwan|Day before Chinese New Year's Eve (observed)": {
+    "ko": "섣달그믐 전날 대체공휴일",
+    "ja": "旧正月大晦日の前日（振替休日）",
+    "es": "Día antes de la Víspera del Año Nuevo Chino (observado)",
+    "zh": "小年夜补假"
+  },
   "Taiwan|Day off for Children's Day": {
     "ko": "어린이날 연휴",
     "ja": "児童節",
