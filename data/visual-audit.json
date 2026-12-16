@@ -240,6 +240,12 @@
   "reason": "event publish gate: Concert stage setup with piano, mics, blank screen",
   "at": "2026-10-14T23:59:57.749Z"
  },
+ "abu-dhabi-idex-navdex-2027\u0001https://upload.wikimedia.org/wikipedia/commons/e/e4/Produkty_Maskpol_%282%29_na_targach_IDEX_2025.jpg": {
+  "slug": "abu-dhabi-idex-navdex-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Military gear mannequin fits defense expo IDEX/NAVDEX display",
+  "at": "2026-12-16T20:57:06.183Z"
+ },
  "abu-dhabi-isabel-mayfair\u0001https://fastly.4sqi.net/img/general/original/1296389_TTk0I3yd9XSqlrrgKBA_18bIzI-hKfHCmOo-44HylGo.jpg": {
   "slug": "abu-dhabi-isabel-mayfair",
   "verdict": "MATCH",
@@ -4064,6 +4070,12 @@
   "reason": "Generic Bangkok sign, not the venue itself",
   "at": "2026-07-25T02:41:10.959Z"
  },
+ "bangkok-vct-pacific-kickoff-2027\u0001https://upload.wikimedia.org/wikipedia/commons/7/7b/CentralWorld_Bangkok_Thailand.jpg": {
+  "slug": "bangkok-vct-pacific-kickoff-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: CentralWorld area at night, plausible venue exterior",
+  "at": "2026-12-16T20:53:26.498Z"
+ },
  "bangkok-view-rooftop-bangkok\u0001https://live.staticflickr.com/2630/32818284245_5b7b848c21_b.jpg": {
   "slug": "bangkok-view-rooftop-bangkok",
   "verdict": "MATCH",
@@ -5536,6 +5548,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Snooker player at table, valid event image",
   "at": "2026-10-15T00:14:55.572Z"
+ },
+ "berlin-grune-woche-green-week-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/Berlin_Gr%C3%BCne-Woche_0041.jpg": {
+  "slug": "berlin-grune-woche-green-week-berlin",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Messe Berlin venue with Grüne Woche 2006 event banner",
+  "at": "2026-12-16T21:01:55.156Z"
  },
  "berlin-istaf-indoor-berlin\u0001https://upload.wikimedia.org/wikipedia/commons/1/16/Gesa_Felicitas_Krause%2C_ISTAF_Berlin_2019.png": {
   "slug": "berlin-istaf-indoor-berlin",
@@ -7589,6 +7607,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Promotional image featuring Amr Diab, the performer",
   "at": "2026-11-29T20:57:49.392Z"
+ },
+ "cairo-cairo-international-book-fair\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Cairo_International_Book_Fair_%282019%29-01.jpg/3840px-Cairo_International_Book_Fair_%282019%29-01.jpg": {
+  "slug": "cairo-cairo-international-book-fair",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Book fair venue with Egypt signage and crowds",
+  "at": "2026-12-16T21:05:09.361Z"
+ },
+ "cairo-cairo-international-fashion-textile-expo\u0001https://upload.wikimedia.org/wikipedia/commons/f/f2/02024_0990_Fashion_in_2024.jpg": {
+  "slug": "cairo-cairo-international-fashion-textile-expo",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Fashion mannequin lingerie display fits textile/fashion expo theme",
+  "at": "2026-12-16T21:05:19.489Z"
  },
  "cairo-cairo-international-film-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/4f/Youssef_Wahby_at_the_Cairo_International_Film_Festival_45th_edition.jpg": {
   "slug": "cairo-cairo-international-film-festival",
@@ -10817,6 +10847,12 @@
   "reason": "Philippine Eagle at center, native habitat setting",
   "reasonKo": "필리핀독수리, 센터의 자연 서식지",
   "at": "2026-08-03T12:47:23.826Z"
+ },
+ "daytona-beach-daytona-500\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/BJ_McLeod_Daytona_2026.jpg/3840px-BJ_McLeod_Daytona_2026.jpg": {
+  "slug": "daytona-beach-daytona-500",
+  "verdict": "MATCH",
+  "reason": "event publish gate: NASCAR race car at track, event-representative scene",
+  "at": "2026-12-16T20:53:01.785Z"
  },
  "deira-abra-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/Dubai_Creek_from_an_abra_5.jpg": {
   "slug": "deira-abra-dubai",
@@ -15751,6 +15787,12 @@
   "reason": "patrol reject: European building with Alps, not Hong Kong venue",
   "at": "2026-11-29T09:31:33.611Z"
  },
+ "hong-kong-day6-hong-kong-concert\u0001https://upload.wikimedia.org/wikipedia/commons/3/3b/Even_of_day.png": {
+  "slug": "hong-kong-day6-hong-kong-concert",
+  "verdict": "MATCH",
+  "reason": "event publish gate: DAY6 members performing on stage, valid hero",
+  "at": "2026-12-16T21:00:06.828Z"
+ },
  "hong-kong-diana-krall-live-in-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/4/4c/145_Diana_Krall.jpg": {
   "slug": "hong-kong-diana-krall-live-in-hong-kong",
   "verdict": "MATCH",
@@ -17845,6 +17887,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Stage performance of Faust opera production",
   "at": "2026-12-02T21:40:51.843Z"
+ },
+ "istanbul-fenerbahce-beko-vs-real-madrid-euroleague\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Fenerbah%C3%A7e_Beko_2023-2024_Media_Day_20230926_%2838%29.jpg/3840px-Fenerbah%C3%A7e_Beko_2023-2024_Media_Day_20230926_%2838%29.jpg": {
+  "slug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Fenerbahçe Beko team photo, relevant to event",
+  "at": "2026-12-16T20:58:53.481Z"
  },
  "istanbul-fide-world-rapid-and-blitz-chess-championships-2026\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/FIDE_World_FR_Chess_Championship_2019_-_Magnus_Carlsen.jpg": {
   "slug": "istanbul-fide-world-rapid-and-blitz-chess-championships-2026",
@@ -21629,6 +21677,12 @@
   "reason": "event publish gate: Portrait of performer Lee Junho for his concert event",
   "at": "2026-10-08T01:03:30.955Z"
  },
+ "kuala-lumpur-let-s-kiiras-kiiras-1st-kuala-lumpur-fan-concert\u0001https://upload.wikimedia.org/wikipedia/commons/e/ec/Kiiras%2C_2025.jpg": {
+  "slug": "kuala-lumpur-let-s-kiiras-kiiras-1st-kuala-lumpur-fan-concert",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performers from KIIRAS group photo, valid hero",
+  "at": "2026-12-16T20:58:35.517Z"
+ },
  "kuala-lumpur-malaysia-muslim-festival\u0001https://upload.wikimedia.org/wikipedia/commons/7/7e/Muslim_Trio_on_Motorbike_-_George_Town_-_Penang_-_Malaysia_%2834674863403%29.jpg": {
   "slug": "kuala-lumpur-malaysia-muslim-festival",
   "verdict": "MISMATCH",
@@ -24116,6 +24170,12 @@
   "reason": "hand-reviewed 2026-09-11: wrong venue — a jacaranda tree, not the restaurant named Jacaranda at 6623 Melrose Ave",
   "at": "2026-09-11T00:48:11.617Z"
  },
+ "los-angeles-la-art-show-2027\u0001https://upload.wikimedia.org/wikipedia/commons/5/54/Los_Angeles_Convention_Center.JPG": {
+  "slug": "los-angeles-la-art-show-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows Los Angeles Convention Center, the event venue",
+  "at": "2026-12-16T20:53:11.266Z"
+ },
  "los-angeles-le-sserafim-pureflow-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/2/24/%EB%A5%B4%EC%84%B8%EB%9D%BC%ED%95%8C%28LE_SSERAFIM%29_%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC_%EC%B6%9C%EA%B7%BC%EA%B8%B8%2C_%EB%B9%84%EC%A3%BC%EC%96%BC_%ED%8C%8C%EB%9D%BC%EB%8B%A4%EC%9D%B4%EC%8A%A4_LE_SSERAFIM_Music_Bank_%284K%29_03.png": {
   "slug": "los-angeles-le-sserafim-pureflow-world-tour",
   "verdict": "MATCH",
@@ -25708,6 +25768,12 @@
   "reason": "publish gate: Exterior of Manchester Museum building, representative view",
   "at": "2026-09-30T14:00:29.267Z"
  },
+ "manchester-nba-manchester-game-2027\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Clippers_%40_Nuggets%2C_2025_NBA_playoffs%2C_Game_1%2C_Ball_Arena.jpg": {
+  "slug": "manchester-nba-manchester-game-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Live NBA basketball game action, valid event photo",
+  "at": "2026-12-16T21:00:58.636Z"
+ },
  "manchester-people-s-history-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/PeoplesHistoryMuseum.JPG/1920px-PeoplesHistoryMuseum.JPG": {
   "slug": "manchester-people-s-history-museum",
   "verdict": "MATCH",
@@ -26485,6 +26551,12 @@
   "reason": "event publish gate: Rod Laver Arena venue shown in use",
   "at": "2026-12-13T20:59:09.922Z"
  },
+ "melbourne-melbourne-chinatown-lunar-new-year-festival\u0001https://upload.wikimedia.org/wikipedia/commons/0/0e/Chinese_Lunar_New_Year_2014%2C_Melbourne_AU_%2812262325753%29.jpg": {
+  "slug": "melbourne-melbourne-chinatown-lunar-new-year-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Chinatown street festival with dragon dance and crowds",
+  "at": "2026-12-16T21:00:51.851Z"
+ },
  "melbourne-melbourne-cup\u0001https://upload.wikimedia.org/wikipedia/commons/8/88/2013_Melbourne_Cup_%2810705853945%29.jpg": {
   "slug": "melbourne-melbourne-cup",
   "verdict": "MATCH",
@@ -26887,17 +26959,35 @@
   "reason": "patrol reject: Craft figurines, not the parade or venue itself",
   "at": "2026-10-08T14:47:45.761Z"
  },
+ "mexico-city-firstkhaotung-1st-fan-meeting-in-mexico\u0001https://upload.wikimedia.org/wikipedia/commons/4/43/Teatro_Metropolitan.jpg": {
+  "slug": "mexico-city-firstkhaotung-1st-fan-meeting-in-mexico",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows Teatro Metropolitan venue exterior with signage",
+  "at": "2026-12-16T21:02:36.654Z"
+ },
  "mexico-city-formula-1-mexico-city-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/2021_Mexico_City_Grand_Prix_%2851349315666%29.jpg": {
   "slug": "mexico-city-formula-1-mexico-city-grand-prix",
   "verdict": "MATCH",
   "reason": "event publish gate: F1 race car on track at event venue",
   "at": "2026-10-08T01:37:01.699Z"
  },
+ "mexico-city-fuerza-regida-mexico-city-residency\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%281%29.jpeg/3840px-Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%281%29.jpeg": {
+  "slug": "mexico-city-fuerza-regida-mexico-city-residency",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Live concert stage performance, fits event type",
+  "at": "2026-12-16T21:03:11.253Z"
+ },
  "mexico-city-gloria-trevi-mexico-city\u0001https://upload.wikimedia.org/wikipedia/commons/2/2a/Gloria_Trevi%2C_Durango%2C_2009.jpg": {
   "slug": "mexico-city-gloria-trevi-mexico-city",
   "verdict": "MATCH",
   "reason": "event publish gate: Performer singing on stage, valid event hero photo",
   "at": "2026-12-13T21:01:45.193Z"
+ },
+ "mexico-city-hayley-williams-paramore-mexico-city-show\u0001https://upload.wikimedia.org/wikipedia/commons/d/d1/Paramore_live_in_Seattle_2013_4.png": {
+  "slug": "mexico-city-hayley-williams-paramore-mexico-city-show",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Hayley Williams performing live, valid for event hero",
+  "at": "2026-12-16T21:02:46.050Z"
  },
  "mexico-city-hybe-cine-fest-2026\u0001https://upload.wikimedia.org/wikipedia/commons/f/f7/Mexico_City_Reforma_skyline_%28cropped2%29.jpg": {
   "slug": "mexico-city-hybe-cine-fest-2026",
@@ -27633,6 +27723,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Seascape unrelated to marathon trail running event",
   "at": "2026-12-13T21:29:54.712Z"
+ },
+ "monaco-rallye-monte-carlo-wrc\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/21-1-31%2C_rallye_Monte-Carlo%2C_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg/3840px-21-1-31%2C_rallye_Monte-Carlo%2C_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg": {
+  "slug": "monaco-rallye-monte-carlo-wrc",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Vintage cars with crowd in Monaco, plausible rally scene",
+  "at": "2026-12-16T20:54:37.119Z"
  },
  "mong-kok-618-shanghai-street\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E4%B8%8A%E6%B5%B7%E8%A1%97_618_Shanghai_Street_%E8%98%87%E5%AA%BD_%E8%98%87%E5%AA%BD%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E8%8C%B6%E9%A4%90%E5%AE%A4_Semua_Semua_Restaurant_November_2025_N13P_01.jpg/3840px-HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E4%B8%8A%E6%B5%B7%E8%A1%97_618_Shanghai_Street_%E8%98%87%E5%AA%BD_%E8%98%87%E5%AA%BD%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E8%8C%B6%E9%A4%90%E5%AE%A4_Semua_Semua_Restaurant_November_2025_N13P_01.jpg": {
   "slug": "mong-kok-618-shanghai-street",
@@ -28454,6 +28550,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Full facade view of Nymphenburg Palace, representative hero shot",
   "at": "2026-10-02T14:02:01.375Z"
+ },
+ "munich-stray-kids-world-tour-munich\u0001https://upload.wikimedia.org/wikipedia/commons/4/4a/Stray_Kids_at_Incheon_Airport%2C_May_3%2C_2024_%282%29.png": {
+  "slug": "munich-stray-kids-world-tour-munich",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Group photo of performers, valid for tour event",
+  "at": "2026-12-16T21:02:26.100Z"
  },
  "munich-wiener-platz\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Wiener_Platz_in_M%C3%BCnchen-Haidhausen.jpg/3840px-Wiener_Platz_in_M%C3%BCnchen-Haidhausen.jpg": {
   "slug": "munich-wiener-platz",
@@ -33301,6 +33403,12 @@
   "reason": "patrol reject: Old historical photo, not King Sihamoni's coronation",
   "at": "2026-10-01T23:34:34.530Z"
  },
+ "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh\u0001https://upload.wikimedia.org/wikipedia/commons/8/8b/NYC_Lunar_New_Year_parade_%2852182%29.jpg": {
+  "slug": "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer in festive attire represents Lunar New Year celebration event",
+  "at": "2026-12-16T21:00:36.319Z"
+ },
  "phnom-penh-mara-steak-wok-wine\u0001https://fastly.4sqi.net/img/general/original/55184948_ltXeIfCYZNu-aw3A3H9hFORW9GVIUWZIAb27dBUpLJI.jpg": {
   "slug": "phnom-penh-mara-steak-wok-wine",
   "verdict": "MATCH",
@@ -33999,6 +34107,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Mosaic shrine at The Grotto, representative of venue",
   "at": "2026-09-10T07:39:51.754Z"
+ },
+ "predazzo-marcialonga-cross-country-ski-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/b/b9/Marchialonga._Sp%C3%A5ret_inne_i_Moena._%2824778626615%29.jpg": {
+  "slug": "predazzo-marcialonga-cross-country-ski-marathon",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Moena bridge with skiers, Marcialonga banner, correct start venue",
+  "at": "2026-12-16T20:55:29.700Z"
  },
  "provence-abbaye-notre-dame-de-senanque\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Abbaye_Notre-Dame_de_S%C3%A9nanque%2C_2022.jpg/1920px-Abbaye_Notre-Dame_de_S%C3%A9nanque%2C_2022.jpg": {
   "slug": "provence-abbaye-notre-dame-de-senanque",
@@ -35872,6 +35986,12 @@
   "reason": "patrol reject: Unrelated performance scene, not a chess tournament",
   "at": "2026-11-18T21:52:02.355Z"
  },
+ "santa-maria-de-punilla-cosquin-rock-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Cosqu%C3%ADn_Rock.jpg/3840px-Cosqu%C3%ADn_Rock.jpg": {
+  "slug": "santa-maria-de-punilla-cosquin-rock-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Open field near venue with mountains, people gathering",
+  "at": "2026-12-16T21:05:03.989Z"
+ },
  "santiago-de-compostela-casco-historico-de-santiago-de-compostela\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Casco_hist%C3%B3rico_de_Santiago_de_Compostela%2C_avenida_de_Rodrigo_del_Padr%C3%B3n.jpg/3840px-Casco_hist%C3%B3rico_de_Santiago_de_Compostela%2C_avenida_de_Rodrigo_del_Padr%C3%B3n.jpg": {
   "slug": "santiago-de-compostela-casco-historico-de-santiago-de-compostela",
   "verdict": "MATCH",
@@ -35985,6 +36105,12 @@
   "reason": "metadata veto: Commons names Sapa (vision said: European city park, not Vietnam/Sapa)",
   "reasonKo": null,
   "at": "2026-08-14T16:51:10.344Z"
+ },
+ "sapporo-algs-2027-championship-apex-legends\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Sapporo_Dome_%28Daiwa_House_Premist_Dome%29.jpg/3840px-Sapporo_Dome_%28Daiwa_House_Premist_Dome%29.jpg": {
+  "slug": "sapporo-algs-2027-championship-apex-legends",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows venue Daiwa House PREMIST DOME exterior clearly",
+  "at": "2026-12-16T20:52:40.711Z"
  },
  "sapporo-historical-village-of-hokkaido\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/220722_Historical_Village_of_Hokkaido_Sapporo_Hokkaido_Japan25s12.jpg/3840px-220722_Historical_Village_of_Hokkaido_Sapporo_Hokkaido_Japan25s12.jpg": {
   "slug": "sapporo-historical-village-of-hokkaido",
@@ -37730,6 +37856,12 @@
   "reasonKo": "사진이 533px로 너무 작음",
   "at": "2026-10-01T23:40:19.602Z"
  },
+ "shanghai-chen-li-yi-li-10th-anniversary-tour-shanghai\u0001https://upload.wikimedia.org/wikipedia/commons/9/9d/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8_%2813%29.jpg": {
+  "slug": "shanghai-chen-li-yi-li-10th-anniversary-tour-shanghai",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer singing on stage, representative concert tour photo",
+  "at": "2026-12-16T20:56:24.502Z"
+ },
  "shanghai-china-international-import-expo-ciie\u0001https://upload.wikimedia.org/wikipedia/commons/5/5c/Feria_CIIE_Shanghai_%2849033998922%29.jpg": {
   "slug": "shanghai-china-international-import-expo-ciie",
   "verdict": "MATCH",
@@ -37765,6 +37897,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Park garden with skyline, plausible Fuxing Park view",
   "at": "2026-09-09T07:46:18.136Z"
+ },
+ "shanghai-gigi-leung-love-gigi-tour-shanghai\u0001https://upload.wikimedia.org/wikipedia/commons/1/1c/Gigi_Leung_20230401.jpg": {
+  "slug": "shanghai-gigi-leung-love-gigi-tour-shanghai",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer with microphone, likely Gigi Leung at tour event",
+  "at": "2026-12-16T20:55:42.073Z"
  },
  "shanghai-goodbai-cafe\u0001https://fastly.4sqi.net/img/general/original/37314315_FR3VX2uLB5O5ZYSwJF0IpFOJmCu1qJQ5UYBCOCUf7Xg.jpg": {
   "slug": "shanghai-goodbai-cafe",
@@ -39199,6 +39337,12 @@
   "reason": "patrol reject: Random person with clock, not Joji or venue",
   "at": "2026-10-05T17:36:46.496Z"
  },
+ "singapore-katseye-the-wildworld-tour\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Katseye_in_Climate_Pledge_Arena_2026.jpg": {
+  "slug": "singapore-katseye-the-wildworld-tour",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performers on concert stage matches event type",
+  "at": "2026-12-16T20:59:28.950Z"
+ },
  "singapore-lau-pa-sat\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Lau_Pa_Sat_Singapore_2.jpg/1920px-Lau_Pa_Sat_Singapore_2.jpg": {
   "slug": "singapore-lau-pa-sat",
   "verdict": "MATCH",
@@ -40549,6 +40693,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performers holding microphones, concert setting, representative of tour",
   "at": "2026-10-08T01:27:39.332Z"
+ },
+ "sydney-ph-1-live-in-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/PH1_SXSW_2018.jpg/1920px-PH1_SXSW_2018.jpg": {
+  "slug": "sydney-ph-1-live-in-sydney",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer on stage at event, valid hero photo",
+  "at": "2026-12-16T21:00:39.554Z"
  },
  "sydney-royal-botanic-garden-sydney\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg/1920px-Gates_at_Royal_Botanic_Gardens_viewed_from_Art_Gallery_Road.jpg": {
   "slug": "sydney-royal-botanic-garden-sydney",
@@ -42690,6 +42840,12 @@
   "reason": "publish gate: Shows Bridge of Peace illuminated over river at night",
   "at": "2026-10-19T15:41:58.371Z"
  },
+ "tbilisi-bryan-adams-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Bryan_Adams_%28Slush_Puppie_Place%29_2.jpg/3840px-Bryan_Adams_%28Slush_Puppie_Place%29_2.jpg": {
+  "slug": "tbilisi-bryan-adams-tbilisi-concert",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer singing on stage, correct event subject",
+  "at": "2026-12-16T21:03:57.118Z"
+ },
  "tbilisi-china-moses-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/7/7a/China_Moses%2C_Festival_Au_gr%C3%A8s_du_Jazz%2C_La_Petite_Pierre%2C_2023_-_03.jpg": {
   "slug": "tbilisi-china-moses-tbilisi-concert",
   "verdict": "MATCH",
@@ -42743,6 +42899,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Ice hockey game in arena, matches event type",
   "at": "2026-12-13T21:02:13.737Z"
+ },
+ "tbilisi-instasamka-tbilisi-concert\u0001https://upload.wikimedia.org/wikipedia/commons/6/65/Instasamka_performs_%22Za_dengi_da%22_%28Jun_2024%3B_2%29.png": {
+  "slug": "tbilisi-instasamka-tbilisi-concert",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer singing on stage, valid event hero photo",
+  "at": "2026-12-16T21:04:05.987Z"
  },
  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karate_International_tournament.jpg/3840px-Karate_International_tournament.jpg": {
   "slug": "tbilisi-karate-1-series-a-tbilisi",
@@ -42917,6 +43079,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Abstract soap bubble pattern, unrelated to film festival",
   "at": "2026-10-25T23:29:02.397Z"
+ },
+ "tbilisi-thirty-seconds-to-mars-a-beautiful-lie-vs-this-is-war-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/30_Seconds_to_Mars_-_2009_Buzz_Bake_Sale.jpg": {
+  "slug": "tbilisi-thirty-seconds-to-mars-a-beautiful-lie-vs-this-is-war-world-tour",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Jared Leto of Thirty Seconds to Mars with fans",
+  "at": "2026-12-16T21:03:46.948Z"
  },
  "tbilisi-till-lindemann-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/9/98/RichardZK.JPG": {
   "slug": "tbilisi-till-lindemann-tbilisi",
@@ -43384,6 +43552,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Press conference in Bangladesh, not Tokyo venue",
   "at": "2026-10-18T23:14:59.772Z"
+ },
+ "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Lee_Jun_Ki_K%26C.jpg": {
+  "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer holding mic on stage, event hero photo",
+  "at": "2026-12-16T20:52:57.564Z"
  },
  "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/ROSO_-_by_Khalid_AlBusaidi.jpg": {
   "slug": "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo",
@@ -44052,6 +44226,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: IVE performing on stage, valid tour hero image",
   "at": "2026-10-21T23:53:20.986Z"
+ },
+ "toronto-kard-2027-world-tour-now-here\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/170719_%EC%B9%B4%EB%93%9C_KARD_-_HOLA_HOLA_FIRST_MINI_ALBUM_DEBUT_SHOWCASE_03.jpg/3840px-170719_%EC%B9%B4%EB%93%9C_KARD_-_HOLA_HOLA_FIRST_MINI_ALBUM_DEBUT_SHOWCASE_03.jpg": {
+  "slug": "toronto-kard-2027-world-tour-now-here",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage performance photo, valid for event hero",
+  "at": "2026-12-16T21:04:23.837Z"
  },
  "toronto-kenshi-yonezu-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Scotiabank_Arena_summer_2022.jpg/3840px-Scotiabank_Arena_summer_2022.jpg": {
   "slug": "toronto-kenshi-yonezu-world-tour",
