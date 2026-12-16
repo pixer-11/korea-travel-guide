@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: vancouver-granville-island-public-market
-srcHash: 'e37365e05e13'
+srcHash: '170d786f5730'
 title: 温哥华格兰维尔岛公众市场旅行指南
 description: 格兰维尔岛公众市场坐落在温哥华格兰维尔岛上，就在格兰维尔街桥南端的桥下，目前每天上午9点–下午6点营业。4.6★（25,377条评价）。这里汇集了游客评价、营业时间和实用贴士。
 quickAnswer: 格兰维尔岛公众市场位于温哥华格兰维尔岛，就在格兰维尔街桥南端的桥下，目前每天上午9点–下午6点营业。从市中心搭福溪上的小渡轮过来最方便。这里是全市人气最旺的景点之一，建议留出1–2小时；有条件的话，最好挑工作日一早过来。
 faq:
   - q: 从温哥华市中心怎么去格兰维尔岛公众市场？
-    a: 可以在霍恩比街街尾搭Aquabus或False Creek Ferries的小船，船就停在市场正后方。50路公交车在上岛入口附近也有站点。沿海堤步行或骑车过来也很轻松。
+    a: 从市中心到市场旁的码头，有两家不同公司的小渡轮。False Creek Ferries（蓝色小船）从瑟洛街（Thurlow Street）街尾的日落海滩（Sunset Beach）出发，Aquabus从霍恩比街街尾出发。50路公交车在上岛入口附近也有站点。沿海堤步行或骑车过来也很轻松。
   - q: 营业时间是怎样的？
     a: 目前每天上午9点–下午6点营业。节假日的时间可能会有变化，出发前请先上格兰维尔岛官网确认。
   - q: 在那里需要待多长时间？
@@ -31,7 +31,7 @@ faq:
 
 开车来最费劲。岛上车位不多，一到周末很快就停满了。走水路既快又有意思：
 
-- **Aquabus**和**False Creek Ferries**两家公司都有小船开到市场正后方的码头，可以从市中心霍恩比街（Hornby Street）街尾、耶鲁镇（Yaletown）以及福溪沿岸其他站点上船。
+- 两家不同公司的小船都开到市场旁的码头。**False Creek Ferries**（蓝色小船）在市中心的日落海滩（瑟洛街街尾）上船，**Aquabus**在霍恩比街（Hornby Street）街尾上船，去格兰维尔岛约每5分钟一班。两家都停靠David Lam Park、耶鲁镇（Yaletown）、Stamps Landing、Spyglass、Plaza of Nations和奥运村，False Creek Ferries还开往基斯兰奴的海事博物馆。
 - **50路公交车**在安德森街（Anderson Street）的上岛入口附近设有站点。
 - **步行或骑车**的话，可以从基斯兰奴（Kitsilano）或奥运村（Olympic Village）出发，沿海堤一路临水而来。
 

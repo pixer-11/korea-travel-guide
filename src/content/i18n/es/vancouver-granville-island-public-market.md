@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: vancouver-granville-island-public-market
-srcHash: 'e37365e05e13'
+srcHash: '170d786f5730'
 title: 'Mercado Público de Granville Island: guía de viaje de Vancouver'
 description: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público, que actualmente abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (25,377 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público (Granville Island Public Market), que actualmente abre todos los días de la semana de 9am a 6pm. Lo más cómodo es llegar desde el centro en los pequeños transbordadores de False Creek. Calcule entre 1–2 horas para la visita. Al ser uno de los lugares más concurridos de la ciudad, conviene ir temprano y, si es posible, entre semana.
 faq:
   - q: ¿Cómo se llega al Mercado Público de Granville Island desde el centro de Vancouver?
-    a: Desde el final de Hornby Street salen las embarcaciones de Aquabus y False Creek Ferries, que atracan justo detrás del mercado. También puede tomar el autobús 50, que para cerca de la entrada de la isla, o ir por el paseo marítimo, que se recorre fácilmente a pie o en bicicleta.
+    a: Dos compañías distintas llevan pequeñas embarcaciones desde el centro hasta los muelles junto al mercado. False Creek Ferries (los barquitos azules) sale de Sunset Beach, al final de Thurlow Street, y Aquabus sale del final de Hornby Street. También puede tomar el autobús 50, que para cerca de la entrada de la isla, o ir por el paseo marítimo, que se recorre fácilmente a pie o en bicicleta.
   - q: ¿Cuál es el horario?
     a: Actualmente abre todos los días de 9am a 6pm. En días festivos el horario puede cambiar, por lo que conviene consultar la web oficial de Granville Island antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -31,7 +31,7 @@ En el interior, los puestos se apiñan a lo largo de pasillos estrechos. Hay pes
 
 Ir en coche es la opción más complicada, ya que en la isla hay pocas plazas de aparcamiento y los fines de semana se agotan enseguida. Por agua se llega antes y el trayecto resulta más divertido:
 
-- Las pequeñas embarcaciones de **Aquabus** y **False Creek Ferries** atracan en el muelle situado justo detrás del mercado. Salen del final de Hornby Street, en el centro, de Yaletown y de otras paradas repartidas por False Creek.
+- Dos compañías distintas llevan pequeñas embarcaciones hasta los muelles junto al mercado. **False Creek Ferries**, los barquitos azules, recoge pasajeros en el centro en Sunset Beach (al final de Thurlow Street). **Aquabus** sale del final de Hornby Street, con barcos a la isla cada 5 minutos aproximadamente. Ambas paran también en David Lam Park, Yaletown, Stamps Landing, Spyglass, Plaza of Nations y Olympic Village, y False Creek Ferries llega además al Museo Marítimo de Kitsilano.
 - El **autobús 50** para cerca de la entrada de la isla, en Anderson Street.
 - **A pie o en bicicleta** se puede llegar bordeando el agua por el paseo marítimo (seawall) desde Kitsilano o desde Olympic Village.
 

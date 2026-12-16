@@ -40,10 +40,10 @@ place:
 tags:
   - "vancouver"
   - "Granville Island"
-quickAnswer: "Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is currently open 9am–6pm every day of the week. The easiest way to arrive is by the small False Creek ferries from downtown. Give it 1–2 hours, and come early on a weekday if you can, because it is one of the city's busiest attractions."
+quickAnswer: "Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is currently open 9am–6pm every day of the week. The easiest way to arrive is by one of the small ferries that cross False Creek from downtown. Give it 1–2 hours, and come early on a weekday if you can, because it is one of the city's busiest attractions."
 faq:
   - q: "How do I get to Granville Island Public Market from downtown Vancouver?"
-    a: "Take an Aquabus or False Creek Ferries boat from the foot of Hornby Street. They dock right behind the market. Bus 50 also stops near the island entrance, and the seawall is an easy walk or bike ride."
+    a: "Two different companies run small ferries from downtown to docks beside the market. False Creek Ferries (the little blue boats) leave from Sunset Beach at the foot of Thurlow Street, and Aquabus leaves from the foot of Hornby Street. Bus 50 also stops near the island entrance, and the seawall is an easy walk or bike ride."
   - q: "What are the opening hours?"
     a: "At the moment it's open 9am–6pm every day. Holiday hours can be different, so check the official Granville Island site before you go."
   - q: "How long should I spend there?"
@@ -69,7 +69,7 @@ Inside, stalls are packed tight along narrow aisles. You'll find fishmongers wit
 
 Driving here is the hard way. Parking on the island is limited and fills quickly on weekends. The water route is quicker and more fun:
 
-- **Aquabus** and **False Creek Ferries** run small boats to the dock right behind the market, from the foot of Hornby Street downtown, Yaletown and other stops around False Creek.
+- Two different companies run small boats to docks beside the market. **False Creek Ferries**, the little blue boats, pick up downtown at Sunset Beach (the foot of Thurlow Street). **Aquabus** picks up at the foot of Hornby Street, with boats to the island about every 5 minutes. Both also stop at David Lam Park, Yaletown, Stamps Landing, Spyglass, Plaza of Nations and Olympic Village, and False Creek Ferries also runs to the Maritime Museum in Kitsilano.
 - **Bus 50** stops near the island entrance on Anderson Street.
 - **On foot or by bike**, the seawall from Kitsilano or Olympic Village brings you in along the water.
 
