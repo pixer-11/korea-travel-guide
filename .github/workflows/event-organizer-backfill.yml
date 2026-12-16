@@ -1,0 +1,99 @@
+name: Event organizer backfill (manual)
+
+# One-off, on request only. Asks the web who officially runs each UPCOMING
+# live event that has no stored organizer, nearest date first, and keeps the
+# body with its own site only when both are confirmed and the site answers
+# (scripts/backfill-event-organizer.mjs, UPCOMING_ONLY + REQUIRE_URL).
+# GSC flagged 'organizer' missing on Event schema (2026-12-16); a finished
+# event emits no Event schema, so only upcoming ones are worth the spend.
+# MAX_USD is a hard stop on this run's Claude spend.
+#
+# It commits only the cost ledger. The changed posts come back as a patch
+# artifact, which a person (or session) reviews, tests and pushes; that push
+# deploys through build-check.yml.
+# Frontmatter only, so nothing is re-translated.
+#   gh workflow run event-organizer-backfill.yml -f max_usd=20
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_usd:
+        description: 'Stop asking once this run has spent this many USD on Claude'
+        required: false
+        default: '20'
+      limit:
+        description: 'Max events to ask about (nearest date first)'
+        required: false
+        default: '400'
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      - name: Name the Claude cost ledger
+        run: echo "CLAUDE_COST_LEDGER=$GITHUB_WORKSPACE/data/claude-cost.jsonl" >> "$GITHUB_ENV"
+
+      - name: Ask for the official organizer of upcoming events
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          UPCOMING_ONLY: '1'
+          REQUIRE_URL: '1'
+          MAX_USD: ${{ inputs.max_usd }}
+          LIMIT: ${{ inputs.limit }}
+          CONCURRENCY: '3'
+        run: |
+          set -o pipefail
+          node scripts/backfill-event-organizer.mjs 2>&1 | tee /tmp/organizer.log
+
+      - name: Package the changes as a patch
+        if: always()
+        run: |
+          mkdir -p /tmp/out
+          cp /tmp/organizer.log /tmp/out/ 2>/dev/null || true
+          git diff -- src/content/posts > /tmp/out/organizers.patch
+          git diff --stat -- src/content/posts | tail -1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: event-organizers
+          path: /tmp/out
+          retention-days: 7
+
+      # Committed on its own, as in discover-events.yml.
+      - name: Commit the Claude cost ledger
+        if: always()
+        run: |
+          [ -f data/claude-cost.jsonl ] || exit 0
+          git stash push --quiet -- src/content/posts || true
+          git config user.name "content-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/claude-cost.jsonl
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: claude cost ledger ($(date -u +%Y-%m-%d))"
+          bash scripts/git-push-retry.sh
+
+      - name: What the run cost (from the meter)
+        if: always()
+        run: node scripts/claude-cost-report.mjs --run "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" || true
+
+      - name: Tell Telegram only if it failed
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text=⚠️ 이벤트 주최자 채우기(수동 실행) 실패 — ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"

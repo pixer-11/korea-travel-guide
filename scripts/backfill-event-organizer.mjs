@@ -23,6 +23,8 @@ import { join } from 'node:path';
 import matter from 'gray-matter';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
+import { meterTally } from './lib/claude-meter.mjs';
+import { isPastEvent } from './lib/event-past.mjs';
 import { eventSchemaName } from '../src/lib/eventName.mjs';
 import { editFrontmatter } from './lib/frontmatter-edit.mjs';
 
@@ -32,6 +34,10 @@ const POSTS = 'src/content/posts';
 const DRY = process.env.DRY === '1';
 const LIMIT = Number(process.env.LIMIT ?? Infinity);
 const CONCURRENCY = Number(process.env.CONCURRENCY ?? 4);
+const UPCOMING_ONLY = process.env.UPCOMING_ONLY === '1';
+const REQUIRE_URL = process.env.REQUIRE_URL === '1';
+const MAX_USD = Number(process.env.MAX_USD ?? 0);
+const isoDay = (x) => new Date(x).toISOString().slice(0, 10);
 
 const submitTool = {
   name: 'submit_organizer',
@@ -182,17 +188,27 @@ for (const f of files) {
   if (d.category !== 'event') continue;
   if (d.eventOrganizer && typeof d.eventOrganizer.name === 'string') continue; // already answered
   if (d.draft === true) continue; // parked/retired posts get nothing until they come back
+  // UPCOMING_ONLY (2026-12-16): a finished event emits no Event schema at all
+  // (PostArticle), so asking about one is money with nothing to show for it.
+  if (UPCOMING_ONLY && (!d.eventStartDate || isPastEvent({ startDate: isoDay(d.eventStartDate), endDate: d.eventEndDate ? isoDay(d.eventEndDate) : '' }))) continue;
   todo.push({ f, raw, parsed });
 }
+// Nearest edition first: if the budget runs out, it runs out on the events
+// furthest away, which have the most time left to be asked again.
+if (UPCOMING_ONLY) todo.sort((a, b) => isoDay(a.parsed.data.eventStartDate).localeCompare(isoDay(b.parsed.data.eventStartDate)));
 
 console.log(`\n🏛️  Event organizer — ${todo.length} live post(s) with no stored organizer${DRY ? ' (DRY)' : ''}\n`);
 const queue = todo.slice(0, LIMIT);
-let stamped = 0, unsure = 0, failed = 0;
+let stamped = 0, unsure = 0, failed = 0, noUrl = 0, skippedBudget = 0;
+const spentUsd = () => Object.values(meterTally()).reduce((sum, t) => sum + (t.usd || 0), 0);
 
 await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
   for (;;) {
     const item = queue.shift();
     if (!item) return;
+    // MAX_USD: a hard stop on this run's Claude spend (calls already in flight
+    // may carry it a few cents past the line, never further).
+    if (MAX_USD && spentUsd() >= MAX_USD) { skippedBudget++; continue; }
     const { f, raw, parsed } = item;
     const d = parsed.data;
     const name = eventSchemaName(d.title);
@@ -204,14 +220,30 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
         console.log(`  ? ${name} — unsettled${org ? ` (rejected "${org.slice(0, 50)}")` : ''}, storing nothing`);
         continue;
       }
-      const url = typeof a.organizerUrl === 'string' && /^https?:\/\/\S+$/.test(a.organizerUrl.trim()) ? a.organizerUrl.trim() : null;
+      let url = typeof a.organizerUrl === 'string' && /^https?:\/\/\S+$/.test(a.organizerUrl.trim()) ? a.organizerUrl.trim() : null;
+      // REQUIRE_URL (2026-12-16): an organizer with no url is its own GSC
+      // warning, and URL_ONLY only revisits posts from the last 3 days, so a
+      // name without a working site of its own is not stored at all.
+      if (REQUIRE_URL) {
+        // A confident name with no site gets one more, narrower question.
+        if (!url) {
+          const u = await askOrganizerUrl(org, name, d.region, d.country ?? '');
+          if (u.confident && typeof u.url === 'string' && /^https?:\/\/\S+$/.test(u.url.trim())) url = u.url.trim();
+        }
+        let host = '';
+        try { host = new URL(url).hostname.replace(/^www\./, ''); } catch { /* not a url */ }
+        if (!url || !host || NOT_AN_ORG_SITE.test(host) || !(await answers(url))) {
+          noUrl++;
+          console.log(`  ~ ${name}: ${org} has no working official site${url ? ` (${url})` : ''}, storing nothing`);
+          continue;
+        }
+      }
       stamped++;
       console.log(`  ✓ ${name}: ${org}${url ? ` <${url}>` : ''} — ${String(a.basis).slice(0, 70)}`);
       if (DRY) continue;
-      parsed.data.eventOrganizer = { name: org, ...(url && { url }) };
-      let out = matter.stringify(parsed.content, parsed.data);
-      if (raw.includes('\r\n')) out = out.replace(/\r?\n/g, '\r\n'); // keep the file's own line endings
-      await writeFile(join(POSTS, f), out, 'utf8');
+      // lib/frontmatter-edit: only this key's lines change, body byte-identical
+      // (matter.stringify re-serialised the whole file).
+      await writeFile(join(POSTS, f), editFrontmatter(raw, { eventOrganizer: { name: org, ...(url && { url }) } }), 'utf8');
     } catch (e) {
       failed++;
       console.log(`  ⚠️  ${name}: ${String(e.message).slice(0, 80)}`);
@@ -219,4 +251,4 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
   }
 }));
 
-console.log(`\n📦 ${stamped} stamped · ${unsure} unsettled (nothing written) · ${failed} failed${DRY ? ' (DRY — nothing written)' : ''}`);
+console.log(`\n📦 ${stamped} stamped · ${unsure} unsettled (nothing written) · ${noUrl} named, no working site (nothing written) · ${failed} failed · ${skippedBudget} left for budget · $${spentUsd().toFixed(2)} spent${DRY ? ' (DRY — nothing written)' : ''}`);
