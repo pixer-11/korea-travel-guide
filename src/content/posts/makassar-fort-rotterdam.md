@@ -1,31 +1,25 @@
 ---
 title: 'Fort Rotterdam: Makassar Travel Guide (4.5★)'
-description: >-
-  Fort Rotterdam is a 17th-century Dutch-Gowanese fort in central Makassar, open
-  daily 8am–6pm, and easily covered in 1–2 hours. 4.5★ (14,465 reviews) — what
-  visitors say, hours, and tips.
+description: Fort Rotterdam is a 17th-century Dutch-Gowanese fort in central Makassar, open daily 8am–6pm, and easily covered in 1–2 hours. 4.5★ (14,465 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
 category: hidden-gem
 pubDate: '2026-08-14T08:44:20.216Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-02.jpg/1920px-Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-02.jpg
-  credit: 'Photo: Sanko. / Wikimedia Commons (CC BY-SA 3.0)'
-  license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Fort_Rotterdam,_Makassar,_Indonesia_-_20100227-02.jpg
-gallery: []
+  url: https://live.staticflickr.com/2439/5694622247_95f863fb88_b.jpg
+  credit: 'Photo: zhaffsky / flickr (BY-SA)'
+  license: openverse-cc
+  source: https://www.flickr.com/photos/94636189@N00/5694622247
+  focus:
+    x: 65
+    'y': 40
 place:
   id: ChIJ7zfOEbACvy0RI8-2wSg57Sg
   name: Fort Rotterdam
-  address: >-
-    Jl. Ujung Pandang 001, RT./RW/RW.: 003, Bulo Gading, Kec. Ujung Pandang,
-    Kota Makassar, Sulawesi Selatan 90111, Indonesia
+  address: 'Jl. Ujung Pandang 001, RT./RW/RW.: 003, Bulo Gading, Kec. Ujung Pandang, Kota Makassar, Sulawesi Selatan 90111, Indonesia'
   rating: 4.5
   userRatingsTotal: 14520
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2949076178209001251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2949076178209001251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_TEMPORARILY
   lat: -5.1340004
   lng: 119.40563110000001
@@ -41,39 +35,22 @@ place:
 tags:
   - makassar
   - hidden gem
-quickAnswer: >-
-  Fort Rotterdam is a 17th-century Dutch-Gowanese fort in central Makassar, open
-  daily 8am–6pm, and easily covered in 1–2 hours. It's one of the city's
-  most-visited landmarks, so aim for early morning or late afternoon to dodge
-  tour groups and the midday heat. Entry is inexpensive and the fort sits
-  walking distance from Losari Beach and Paotere Harbor.
+quickAnswer: Fort Rotterdam is a 17th-century Dutch-Gowanese fort in central Makassar, open daily 8am–6pm, and easily covered in 1–2 hours. It's one of the city's most-visited landmarks, so aim for early morning or late afternoon to dodge tour groups and the midday heat. Entry is inexpensive and the fort sits walking distance from Losari Beach and Paotere Harbor.
 faq:
   - q: How long should I spend at Fort Rotterdam?
-    a: >-
-      Plan on 1 to 1.5 hours: about 30-40 minutes to walk the ramparts and
-      courtyard, plus 30-45 minutes for the La Galigo Museum if you want to go
-      inside the exhibits.
+    a: 'Plan on 1 to 1.5 hours: about 30-40 minutes to walk the ramparts and courtyard, plus 30-45 minutes for the La Galigo Museum if you want to go inside the exhibits.'
   - q: What are the opening hours?
-    a: >-
-      The fort is open daily from 8:00 AM to 6:00 PM, with no weekly closing
-      day, so you can fit it in any day of your Makassar trip.
+    a: The fort is open daily from 8:00 AM to 6:00 PM, with no weekly closing day, so you can fit it in any day of your Makassar trip.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at 8am opening or in the last two hours before 6pm closing.
-      Midday sees the heaviest foot traffic from tour groups and the strongest
-      heat, since the courtyard has little shade.
+    a: Go right at 8am opening or in the last two hours before 6pm closing. Midday sees the heaviest foot traffic from tour groups and the strongest heat, since the courtyard has little shade.
   - q: How do I get to Fort Rotterdam from central Makassar?
-    a: >-
-      It's a short Grab or GoCar ride from most downtown hotels, or a flat 10-15
-      minute walk from Losari Beach along Jalan Penghibur.
+    a: It's a short Grab or GoCar ride from most downtown hotels, or a flat 10-15 minute walk from Losari Beach along Jalan Penghibur.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      Losari Beach is walkable for sunset views, and Paotere Harbor, a
-      traditional Bugis schooner port, is a short drive away for a
-      maritime-history add-on.
+    a: Losari Beach is walkable for sunset views, and Paotere Harbor, a traditional Bugis schooner port, is a short drive away for a maritime-history add-on.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-15'
+heldReason: closed
 ---
 ## Why go
 

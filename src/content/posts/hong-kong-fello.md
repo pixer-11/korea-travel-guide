@@ -22,13 +22,13 @@ faq:
     a: Early evening on a weeknight is calmer and better for actually tasting the cocktails. Central's Soho area gets busiest from around 9pm Thursday to Saturday.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/84453337_MqwdMfg4AacDfXOq391taN-vGTufYuCw3ZPpK2GqnnY.jpg
+  url: https://fastly.4sqi.net/img/general/original/6056424_yjnytnXr7XDg-LD7dK9thkNfvAooLipPYkg3KoUzmRY.jpg
   credit: 'Photo: Foursquare user content (Fello)'
   license: foursquare
   source: https://foursquare.com/v/6a6c87b3fee4590dbb208c18
   focus:
-    x: 40
-    'y': 65
+    x: 50
+    'y': 55
 ---
 
 ## Why Fello stands out

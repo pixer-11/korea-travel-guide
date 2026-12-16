@@ -4320,7 +4320,9 @@
   "lima-lali-miranda-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/f/f5/Skyline_of_Lima%2C_Peru_city_2013.jpg": 2048,
   "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/6/60/City_skyline%2C_Tbilisi_-_panoramio_%281%29.jpg": 2592,
   "lake-tekapo-dark-sky-project\u0001https://fastly.4sqi.net/img/general/original/79727657_6urkBlzbLK8lYknGT0hgjNwwoXQ6Fl9yGKiBAAqQS4c.jpg": 1440,
-  "monza-parrocchia-di-s-giovanni-battista-duomo-di-monza\u0001https://fastly.4sqi.net/img/general/original/10002319_9-pAgKxi_kNVfU6Db-gmP-wx-N1zke2Xb2SHP_1knQw.jpg": 1440
+  "monza-parrocchia-di-s-giovanni-battista-duomo-di-monza\u0001https://fastly.4sqi.net/img/general/original/10002319_9-pAgKxi_kNVfU6Db-gmP-wx-N1zke2Xb2SHP_1knQw.jpg": 1440,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4451,8 +4453,8 @@
   },
   "nagoya-asian-games-2026": {
    "width": 960,
-   "attempts": 15,
-   "nextTry": "2026-12-16",
+   "attempts": 16,
+   "nextTry": "2026-12-23",
    "flaggedAt": "2026-09-02",
    "lastResult": "no-wider"
   },
@@ -4519,17 +4521,10 @@
    "flaggedAt": "2026-09-17",
    "lastResult": "no-wider"
   },
-  "hong-kong-fello": {
-   "width": 1080,
-   "attempts": 12,
-   "nextTry": "2026-12-16",
-   "flaggedAt": "2026-09-18",
-   "lastResult": "no-wider"
-  },
   "hiroshima-hiroshima-botanical-garden": {
    "width": 800,
-   "attempts": 12,
-   "nextTry": "2026-12-16",
+   "attempts": 13,
+   "nextTry": "2026-12-23",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4563,8 +4558,8 @@
   },
   "barcelona-chambacu": {
    "width": 1103,
-   "attempts": 10,
-   "nextTry": "2026-12-16",
+   "attempts": 11,
+   "nextTry": "2026-12-23",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4886,5 +4881,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-16T08:13:20.093Z"
+ "updated": "2026-12-16T19:37:44.040Z"
 }

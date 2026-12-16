@@ -5174,8 +5174,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Belfast cityscape from elevated indoor venue view",
-  "at": "2026-12-13T19:36:19.062Z"
+  "reason": "patrol replace: Belfast cityscape view from elevated modern venue",
+  "at": "2026-12-16T19:36:15.378Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
@@ -8531,8 +8531,8 @@
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
-  "reason": "patrol replace: Chamonix cable car station with 70 ans banner visible",
-  "at": "2026-12-14T19:36:46.658Z"
+  "reason": "patrol replace: Téléphérique station with Chamonix cable car visible",
+  "at": "2026-12-16T19:36:24.705Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -15835,6 +15835,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Shows sports centre/buildings, not Fa Hui Park",
   "at": "2026-12-09T21:24:27.801Z"
+ },
+ "hong-kong-fello\u0001https://fastly.4sqi.net/img/general/original/6056424_yjnytnXr7XDg-LD7dK9thkNfvAooLipPYkg3KoUzmRY.jpg": {
+  "slug": "hong-kong-fello",
+  "verdict": "MATCH",
+  "reason": "width upgrade: Shows bar counter, wine glasses, menu at venue",
+  "at": "2026-12-16T19:37:39.279Z"
  },
  "hong-kong-fello\u0001https://fastly.4sqi.net/img/general/original/84453337_2kr1qmZ8wrK9P-v4_sbI6u5adAR7oRPBZKcDrQfAfTA.jpg": {
   "slug": "hong-kong-fello",
@@ -25441,6 +25447,42 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior of traditional wooden museum building with signage",
   "at": "2026-09-13T07:53:15.540Z"
+ },
+ "makassar-fort-rotterdam\u0001https://fastly.4sqi.net/img/general/original/19945087_SXa5phfzN_AvfaYdQ6fs0UCUj32uDWoa5cBipMvmDQk.jpg": {
+  "slug": "makassar-fort-rotterdam",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Modern art installation, not Fort Rotterdam",
+  "at": "2026-12-16T19:36:36.909Z"
+ },
+ "makassar-fort-rotterdam\u0001https://fastly.4sqi.net/img/general/original/19945087__lE12681CgX43bjrqKvirghZipfNFxWMN8mojjCjwjo.jpg": {
+  "slug": "makassar-fort-rotterdam",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows horse statue plaza, not Fort Rotterdam itself",
+  "at": "2026-12-16T19:36:38.276Z"
+ },
+ "makassar-fort-rotterdam\u0001https://fastly.4sqi.net/img/general/original/44083177_4UAGTVZMmpdhV21jFzupg7IEFcIn4UWbSqyvF1P0jWU.jpg": {
+  "slug": "makassar-fort-rotterdam",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Isolated ruined pillars, not representative of Fort Rotterdam",
+  "at": "2026-12-16T19:36:34.403Z"
+ },
+ "makassar-fort-rotterdam\u0001https://fastly.4sqi.net/img/general/original/9667588_qAikDnmQUrECUIKBja7YkMWSvSYFu4-URYfhV8ozJEM.jpg": {
+  "slug": "makassar-fort-rotterdam",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Colonial Dutch architecture, not Indonesian fort style",
+  "at": "2026-12-16T19:36:40.771Z"
+ },
+ "makassar-fort-rotterdam\u0001https://live.staticflickr.com/2439/5694622247_95f863fb88_b.jpg": {
+  "slug": "makassar-fort-rotterdam",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Colonial fort architecture matches Fort Rotterdam, Makassar",
+  "at": "2026-12-16T19:36:48.183Z"
+ },
+ "makassar-fort-rotterdam\u0001https://upload.wikimedia.org/wikipedia/commons/4/4c/Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-01.jpg": {
+  "slug": "makassar-fort-rotterdam",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Colonial Dutch architecture, not Indonesian fort",
+  "at": "2026-12-16T19:36:44.032Z"
  },
  "makassar-fort-rotterdam\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-02.jpg/1920px-Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-02.jpg": {
   "slug": "makassar-fort-rotterdam",
