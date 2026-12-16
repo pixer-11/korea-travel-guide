@@ -728,7 +728,6 @@
   "kanchanaburi-erawan-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Erawan_Waterfall%2C_Kanchanaburi_Province%2C_Thailand_-_June_2004.jpg/1920px-Erawan_Waterfall%2C_Kanchanaburi_Province%2C_Thailand_-_June_2004.jpg": 1920,
   "kokand-palace-of-khudayar-khan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Palace_of_Khudayar_Khan.jpg/1920px-Palace_of_Khudayar_Khan.jpg": 1920,
   "komodo-pink-beach\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Pink_Beach_Shore.jpg/3840px-Pink_Beach_Shore.jpg": 3840,
-  "makassar-fort-rotterdam\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-02.jpg/1920px-Fort_Rotterdam%2C_Makassar%2C_Indonesia_-_20100227-02.jpg": 1920,
   "mong-kok-lok-kwan-street-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Archway_of_Lok_Kwan_Street_Park%2C_Tai_Kok_Tsui_in_April_2022.jpg/3840px-Archway_of_Lok_Kwan_Street_Park%2C_Tai_Kok_Tsui_in_April_2022.jpg": 3840,
   "mount-bromo-bromo-tengger-semeru-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg/1920px-Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg": 1920,
   "pattaya-pattaya-international-fireworks-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Skyline_of_Pattaya_city_from_the_Ocean_Lana%2C_Cafe_Ferry.jpg/3840px-Skyline_of_Pattaya_city_from_the_Ocean_Lana%2C_Cafe_Ferry.jpg": 3840,
@@ -2521,7 +2520,6 @@
   "melbourne-old-melbourne-gaol\u0001https://upload.wikimedia.org/wikipedia/commons/7/7e/Old_Melbourne_Gaol%2C_Melbourne_Australia_%284556916251%29.jpg": 1800,
   "puebla-zocalo-de-puebla\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Zocalo_de_Puebla.JPG/1920px-Zocalo_de_Puebla.JPG": 1920,
   "sihanoukville-sea-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/c/c2/Cambodia_-_Sihanoukville.jpg": 3500,
-  "kharkhorin-shankh-monastery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Shankh_Monastery.jpg/1920px-Shankh_Monastery.jpg": 1920,
   "ulaanbaatar-mongol-art-gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Mongol_Art_Gallery.jpg/1920px-Mongol_Art_Gallery.jpg": 1920,
   "ulaanbaatar-turtle-rock\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Turtle_Rock%2C_Terelj_National_Park%2C_Mongolia_%2848810749331%29.jpg/3840px-Turtle_Rock%2C_Terelj_National_Park%2C_Mongolia_%2848810749331%29.jpg": 3840,
   "boulogne-billancourt-k-pop-forever-paris\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/La_Seine_musicale_at_night.jpg/3840px-La_Seine_musicale_at_night.jpg": 3840,
@@ -4319,7 +4317,8 @@
   "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/a/a0/ENHYPEN_at_EVERGREEN_ENERGY_2023.png": 1305,
   "ho-chi-minh-city-the-view-rooftop-bar\u0001https://fastly.4sqi.net/img/general/original/1402591912_xhPVFhc4Crac_Reo6zuD1WBPvqYNPtuKmMmlJmtUR3U.jpg": 1920,
   "jurong-sunken-garden\u0001https://fastly.4sqi.net/img/general/original/11328547_5Bayz0X9K1FOvIiPs5QQ1SYjs8uKPQTUdFpMV4DHIxE.jpg": 1920,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_0bwiBv8vt4ojesQB0agW1esb0T-1_WDhlWt0TFF9yYQ.jpg": 1080
+  "lima-lali-miranda-in-lima\u0001https://upload.wikimedia.org/wikipedia/commons/f/f5/Skyline_of_Lima%2C_Peru_city_2013.jpg": 2048,
+  "tbilisi-karate-1-series-a-tbilisi\u0001https://upload.wikimedia.org/wikipedia/commons/6/60/City_skyline%2C_Tbilisi_-_panoramio_%281%29.jpg": 2592
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4883,13 +4882,7 @@
    "attempts": 0,
    "nextTry": "2026-12-13",
    "flaggedAt": "2026-12-13"
-  },
-  "chamonix-telepherique-aiguille-du-midi": {
-   "width": 1080,
-   "attempts": 0,
-   "nextTry": "2026-12-15",
-   "flaggedAt": "2026-12-15"
   }
  },
- "updated": "2026-12-15T19:37:34.461Z"
+ "updated": "2026-12-16T03:14:57.019Z"
 }
