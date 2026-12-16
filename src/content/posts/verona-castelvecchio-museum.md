@@ -1,44 +1,51 @@
 ---
-title: "Castelvecchio Museum: Verona Travel Guide (4.6★)"
-description: "Castelvecchio Museum sits on Corso Castelvecchio in central Verona, right beside the fortified bridge over the Adige, and it's closed Mondays but open 10am to 6pm every other day of the week. 4.6★ (20,502 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Verona"
-category: "attraction"
-pubDate: "2026-09-10T07:51:23.476Z"
+title: 'Castelvecchio Museum: Verona Travel Guide (4.6★)'
+description: >-
+  Castelvecchio Museum sits on Corso Castelvecchio in central Verona, right
+  beside the fortified bridge over the Adige, and it's closed Mondays but open
+  10am to 6pm every other day of the week. 4.6★ (20,919 reviews) — what visitors
+  say, hours, and tips.
+country: Italy
+region: Verona
+category: attraction
+pubDate: '2026-09-10T07:51:23.476Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Verona%2C_castelvecchio%2C_museo_01.jpg/1920px-Verona%2C_castelvecchio%2C_museo_01.jpg"
-  credit: "Photo: Sailko / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Verona,_castelvecchio,_museo_01.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Verona%2C_castelvecchio%2C_museo_01.jpg/1920px-Verona%2C_castelvecchio%2C_museo_01.jpg
+  credit: 'Photo: Sailko / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Verona,_castelvecchio,_museo_01.jpg'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/48712609_GdtNGfUCDWBhy5oW6ztXMS5d4JeKoj1kCciW2WFZUqU.jpg"
-    credit: "Photo: Foursquare user content (Castelvecchio)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4ba8d6c5f964a52023f339e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/48712609_GdtNGfUCDWBhy5oW6ztXMS5d4JeKoj1kCciW2WFZUqU.jpg
+    credit: 'Photo: Foursquare user content (Castelvecchio)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4ba8d6c5f964a52023f339e3'
 place:
-  id: "ChIJgRfBNEVff0cRpqRSmH_bPXU"
-  name: "Castelvecchio Museum"
-  address: "C.so Castelvècchio, 2, 37121 Verona VR, Italy"
+  id: ChIJgRfBNEVff0cRpqRSmH_bPXU
+  name: Castelvecchio Museum
+  address: 'C.so Castelvècchio, 2, 37121 Verona VR, Italy'
   rating: 4.6
-  userRatingsTotal: 20502
-  googleMapsUrl: "https://maps.google.com/?cid=8448149817079800998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 20919
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8448149817079800998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.4396401
   lng: 10.9882949
-  phone: "+39 045 806 2611"
+  phone: +39 045 806 2611
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-10
+    updated: 2026-09-10T00:00:00.000Z
     weekdayBusy:
       - 13
       - 14
@@ -51,24 +58,45 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_555850625f486d53527170526330666656454e426652674a496843"
+    venueId: ven_555850625f486d53527170526330666656454e426652674a496843
 tags:
-  - "verona"
-  - "museum"
-quickAnswer: "Castelvecchio Museum sits on Corso Castelvecchio in central Verona, right beside the fortified bridge over the Adige, and it's closed Mondays but open 10am to 6pm every other day of the week. It's a genuinely popular stop, so aim to arrive at opening rather than midday on a weekend, when the 11am–6pm stretch fills with tour groups. Budget 90 minutes to two hours for the sculpture halls, painting galleries and the ramparts walk."
+  - verona
+  - museum
+quickAnswer: >-
+  Castelvecchio Museum sits on Corso Castelvecchio in central Verona, right
+  beside the fortified bridge over the Adige, and it's closed Mondays but open
+  10am to 6pm every other day of the week. It's a genuinely popular stop, so aim
+  to arrive at opening rather than midday on a weekend, when the 11am–6pm
+  stretch fills with tour groups. Budget 90 minutes to two hours for the
+  sculpture halls, painting galleries and the ramparts walk.
 faq:
-  - q: "How do I get to Castelvecchio Museum in Verona?"
-    a: "It's on Corso Castelvecchio in central Verona, a 10-15 minute walk from Piazza Bra or the Arena, right next to the Castelvecchio bridge over the Adige. Verona's historic center is walkable, so most visitors arrive on foot from the old town."
-  - q: "What are the opening hours?"
-    a: "Tuesday to Sunday, 10am to 6pm. It's closed all day Monday, so plan around that if Monday is your only free morning in Verona."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekends get busy from 11am to 6pm. Go right at 10am opening, ideally on a weekday, to see the Scarpa-designed rooms and the Cangrande statue without competing with tour groups."
-  - q: "How long should I plan to spend there?"
-    a: "Around 90 minutes for a brisk visit, up to two hours if you want to read labels, walk the full rampart section and pause in the courtyards."
-  - q: "What's nearby if I want to combine this with other sights?"
-    a: "The Ponte Scaligero fortified bridge is attached directly to the museum. Piazza Bra, the Arena, and Verona's old town are a 10-15 minute walk away, making it easy to pair with a half-day loop of the historic center."
+  - q: How do I get to Castelvecchio Museum in Verona?
+    a: >-
+      It's on Corso Castelvecchio in central Verona, a 10-15 minute walk from
+      Piazza Bra or the Arena, right next to the Castelvecchio bridge over the
+      Adige. Verona's historic center is walkable, so most visitors arrive on
+      foot from the old town.
+  - q: What are the opening hours?
+    a: >-
+      Tuesday to Sunday, 10am to 6pm. It's closed all day Monday, so plan around
+      that if Monday is your only free morning in Verona.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekends get busy from 11am to 6pm. Go right at 10am opening, ideally on a
+      weekday, to see the Scarpa-designed rooms and the Cangrande statue without
+      competing with tour groups.
+  - q: How long should I plan to spend there?
+    a: >-
+      Around 90 minutes for a brisk visit, up to two hours if you want to read
+      labels, walk the full rampart section and pause in the courtyards.
+  - q: What's nearby if I want to combine this with other sights?
+    a: >-
+      The Ponte Scaligero fortified bridge is attached directly to the museum.
+      Piazza Bra, the Arena, and Verona's old town are a 10-15 minute walk away,
+      making it easy to pair with a half-day loop of the historic center.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-16'
 ---
 
 This is a fortress first and a museum second, and the building tells you that before you reach a single painting. Cangrande della Scala had it built in the 1350s as a castle and family stronghold, and the crenellated walls, brick courtyards and the attached Ponte Scaligero over the Adige still read as military architecture rather than a purpose-built gallery.

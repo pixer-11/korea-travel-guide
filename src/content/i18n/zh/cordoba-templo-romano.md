@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: cordoba-templo-romano
-srcHash: '37c48273d983'
+srcHash: 'ea90d7d281e4'
 title: 罗马神庙：科尔多瓦旅行指南（4.2星）
-description: 罗马神庙（Templo Romano）位于科尔多瓦老城区（Centro）的卡皮图拉雷斯街（Calle Capitulares），就在市政厅（Ayuntamiento）后面，是一处免费的街景观赏点，而非需要购票参观的古迹。4.2星（9,452条评价）——游客怎么说、开放时间与实用建议。
+description: 罗马神庙（Templo Romano）位于科尔多瓦老城区（Centro）的卡皮图拉雷斯街（Calle Capitulares），就在市政厅（Ayuntamiento）后面，是一处免费的街景观赏点，而非需要购票参观的古迹。4.2星（9,640条评价）——游客怎么说、开放时间与实用建议。
 quickAnswer: 罗马神庙位于科尔多瓦老城区的卡皮图拉雷斯街，就在市政厅后面，是一处免费的街景观赏点，而不是需要购票的古迹。它只在周一到周五的早上7:30到下午3点对外可看，周末不开放，如果你打算周六安排行程，记得提前避开这一点。把它当作从清真寺大教堂（Mezquita）走到坦迪利亚斯广场（Plaza de las Tendillas）途中的一个十分钟小站即可，不必专程前往。
 faq:
   - q: 罗马神庙是免费参观的吗？

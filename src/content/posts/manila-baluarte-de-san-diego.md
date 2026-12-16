@@ -3,7 +3,7 @@ title: 'Baluarte de San Diego: Manila Travel Guide (4.5★)'
 description: >-
   Baluarte de San Diego is a circular stone fort ruin tucked inside Intramuros'
   walls, built in 1586 and now planted with a bonsai collection inside its old
-  gun emplacements. 4.5★ (848 reviews) — what visitors say, hours, and tips.
+  gun emplacements. 4.5★ (868 reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: hidden-gem
@@ -29,7 +29,7 @@ place:
   name: Baluarte de San Diego
   address: 'Sta. Lucia St, Intramuros, Manila, 1002 Metro Manila, Philippines'
   rating: 4.5
-  userRatingsTotal: 848
+  userRatingsTotal: 868
   googleMapsUrl: >-
     https://maps.google.com/?cid=14242554602206813827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       all within easy walking distance inside Intramuros.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

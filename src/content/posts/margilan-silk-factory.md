@@ -1,10 +1,10 @@
 ---
-title: 'Silk factory: Margilan Travel Guide (5.0★)'
+title: 'Silk factory: Margilan Travel Guide (4.9★)'
 description: >-
   The Silk factory in Margilan (on Mustaqillik ko'chasi, on the edge of town) is
   a working ikat silk workshop open daily 9am–6pm, and it's the best place near
   Fergana Valley to watch the whole process — from boiling cocoons to hand-tying
-  and weaving on wooden looms. 5.0★ (121 reviews) — what visitors say, hours,
+  and weaving on wooden looms. 4.9★ (144 reviews) — what visitors say, hours,
   and tips.
 country: Uzbekistan
 region: Margilan
@@ -31,8 +31,8 @@ place:
   id: ChIJjUQMAgB3uzgR9nIE_vNdez4
   name: Silk factory
   address: 'uy, Mustaqillik ko''chasi 379, Marg‘ilon, Farg''ona Viloyati, Uzbekistan'
-  rating: 5
-  userRatingsTotal: 121
+  rating: 4.9
+  userRatingsTotal: 144
   googleMapsUrl: >-
     https://maps.google.com/?cid=4502295555007083254&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       a Thursday or Sunday when Kumtepa market is running.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why Margilan, and why this factory

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: boston-museum-of-fine-arts-boston
-srcHash: 'da900c3dffb9'
+srcHash: '23769261009e'
 title: 'Museo de Bellas Artes de Boston: Guía de Viaje (4.8★)'
-description: 'El Museo de Bellas Artes de Boston se encuentra en 465 Huntington Ave, en el barrio de Fenway, junto al distrito médico de Longwood y a poca distancia de Symphony Hall. 4.8★ (20,037 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Museo de Bellas Artes de Boston se encuentra en 465 Huntington Ave, en el barrio de Fenway, junto al distrito médico de Longwood y a poca distancia de Symphony Hall. 4.8★ (20,402 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Bellas Artes de Boston se encuentra en 465 Huntington Ave, en el barrio de Fenway, junto al distrito médico de Longwood y a poca distancia a pie de Symphony Hall. Abre todos los días excepto los martes, con horario extendido hasta las 10pm los jueves y viernes, el mejor momento para evitar las multitudes del fin de semana. Las visitas después de las 11am en fin de semana se llenan rápido, así que conviene llegar a la apertura o acudir un día entre semana por la tarde.
 faq:
   - q: ¿Cuál es el horario del MFA de Boston?

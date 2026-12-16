@@ -26,7 +26,7 @@ place:
   name: Alcazaba
   address: 'C/ Alcazabilla, 2, Distrito Centro, 29012 Málaga, Spain'
   rating: 4.6
-  userRatingsTotal: 41242
+  userRatingsTotal: 42270
   googleMapsUrl: >-
     https://maps.google.com/?cid=9541330371664720487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       be slick, especially after rain.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

@@ -3,7 +3,7 @@ title: 'Yodgorlik Silk Factory: Margilan Travel Guide (4.2★)'
 description: >-
   Yodgorlik Silk Factory in Margilan runs a hands-on tour showing every stage of
   Uzbek silk-making, from boiling cocoons to hand-looming khan-atlas fabric.
-  4.2★ (220 reviews) — what visitors say, hours, and tips.
+  4.2★ (224 reviews) — what visitors say, hours, and tips.
 country: Uzbekistan
 region: Margilan
 category: attraction
@@ -27,7 +27,7 @@ place:
   name: Yodgorlik Silk Factory
   address: 'FPG9+H45, Ul.zukhro, Margilan, Fergana Region, Uzbekistan'
   rating: 4.2
-  userRatingsTotal: 220
+  userRatingsTotal: 224
   googleMapsUrl: >-
     https://maps.google.com/?cid=16835816509526581486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       unreliable in this area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

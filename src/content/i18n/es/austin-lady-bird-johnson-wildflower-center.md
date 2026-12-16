@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: austin-lady-bird-johnson-wildflower-center
-srcHash: '1299205194fc'
+srcHash: '1379460a592b'
 title: 'Centro de Flores Silvestres Lady Bird Johnson: Guía de viaje de Austin'
-description: 'El Centro de Flores Silvestres Lady Bird Johnson se encuentra en el extremo sur de Austin, en 4801 La Crosse Ave, a unos 20 minutos del centro, y abre todos los días de 9:00 a 16:00. 4.7★ (2826 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Centro de Flores Silvestres Lady Bird Johnson se encuentra en el extremo sur de Austin, en 4801 La Crosse Ave, a unos 20 minutos del centro, y abre todos los días de 9:00 a 16:00. 4.7★ (2912 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Centro de Flores Silvestres Lady Bird Johnson se encuentra en el extremo sur de Austin, en 4801 La Crosse Ave, a unos 20 minutos del centro, y abre todos los días de 9:00 a 16:00. Los días entre semana son los más tranquilos durante toda la jornada; los fines de semana, entre las 10:00 y las 15:00, se concentra la mayor afluencia de público, especialmente durante la temporada de florecimiento de bluebonnets en primavera. Conviene reservar entre dos y tres horas para recorrer los jardines, el edificio del centro de investigación y al menos un sendero.
 faq:
   - q: ¿Dónde se encuentra exactamente el Centro de Flores Silvestres Lady Bird Johnson?

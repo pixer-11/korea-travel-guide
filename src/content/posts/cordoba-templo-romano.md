@@ -3,7 +3,7 @@ title: 'Templo Romano: Cordoba Travel Guide (4.2★)'
 description: >-
   Templo Romano sits on Calle Capitulares in Cordoba's Centro district, right
   behind the Ayuntamiento (city hall), and it's a free, view-from-the-street
-  site rather than a ticketed monument. 4.2★ (9,452 reviews) — what visitors
+  site rather than a ticketed monument. 4.2★ (9,640 reviews) — what visitors
   say, hours, and tips.
 country: Spain
 region: Cordoba
@@ -30,7 +30,7 @@ place:
   name: Templo Romano
   address: 'C. Capitulares, 1, Centro, 14002 Córdoba, Spain'
   rating: 4.2
-  userRatingsTotal: 9452
+  userRatingsTotal: 9640
   googleMapsUrl: >-
     https://maps.google.com/?cid=8816330659980904706&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       site is.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 You come across Templo Romano almost by accident, walking up Calle Capitulares toward the Ayuntamiento, when the modern street front suddenly drops away into a sunken pit of column stumps and pale stone. There's no ticket booth, no entrance gate. The ruins sit below street level, fenced but visible, wedged between office buildings and the back wall of the city hall.

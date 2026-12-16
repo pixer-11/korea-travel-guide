@@ -22,7 +22,7 @@ place:
   name: Menara Taming Sari
   address: 'Jln Merdeka, Banda Hilir, 75000 Melaka, Malaysia'
   rating: 4.4
-  userRatingsTotal: 24167
+  userRatingsTotal: 24402
   googleMapsUrl: >-
     https://maps.google.com/?cid=9201409846724729632&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       River cruise jetties are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

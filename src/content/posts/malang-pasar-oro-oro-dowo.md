@@ -25,7 +25,7 @@ place:
     Jl. Guntur No.20, Oro-oro Dowo, Kec. Klojen, Kota Malang, Jawa Timur 65112,
     Indonesia
   rating: 4.7
-  userRatingsTotal: 13464
+  userRatingsTotal: 13690
   googleMapsUrl: >-
     https://maps.google.com/?cid=7049454795593638154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       notes for produce, snacks and household goods.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

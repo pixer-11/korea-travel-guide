@@ -31,7 +31,7 @@ place:
     Domaine Notre Dame de la Garde, Rue Fort du Sanctuaire, 13006 Marseille,
     France
   rating: 4.8
-  userRatingsTotal: 51766
+  userRatingsTotal: 52959
   googleMapsUrl: >-
     https://maps.google.com/?cid=9882392461755428333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -39,8 +39,13 @@ place:
   lng: 5.3712377
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet: [7, 8, 9]
-    weekendQuiet: [7, 8]
+    weekdayQuiet:
+      - 7
+      - 8
+      - 9
+    weekendQuiet:
+      - 7
+      - 8
     weekendBusy:
       - 10
       - 11
@@ -50,7 +55,7 @@ place:
       - 15
       - 16
     venueId: ven_6b594a50565a747533533752495279416e736434325a394a496843
-  phone: '+33 4 91 13 40 80'
+  phone: +33 4 91 13 40 80
   openingHours:
     - 'Monday: 7:00 AM – 6:00 PM'
     - 'Tuesday: 7:00 AM – 6:00 PM'
@@ -91,7 +96,7 @@ faq:
       Yes—as an active place of worship, visitors are expected to cover
       shoulders and knees when entering the basilica.
 aiGenerated: true
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

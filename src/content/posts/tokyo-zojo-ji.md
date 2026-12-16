@@ -1,44 +1,51 @@
 ---
-title: "Zojo-ji: Tokyo Travel Guide (4.5★)"
-description: "Zojo-ji is the big Jodo-shu Buddhist temple in Shibakoen, Minato City, best known for the photograph of its wooden Sanmon gate framed against Tokyo Tower. 4.5★ (12,700 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Tokyo"
-category: "attraction"
-pubDate: "2026-09-10T07:49:33.480Z"
+title: 'Zojo-ji: Tokyo Travel Guide (4.5★)'
+description: >-
+  Zojo-ji is the big Jodo-shu Buddhist temple in Shibakoen, Minato City, best
+  known for the photograph of its wooden Sanmon gate framed against Tokyo Tower.
+  4.5★ (13,225 reviews) — what visitors say, hours, and tips.
+country: Japan
+region: Tokyo
+category: attraction
+pubDate: '2026-09-10T07:49:33.480Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Z%C5%8Dj%C5%8D-ji_20241021.jpg/1920px-Z%C5%8Dj%C5%8D-ji_20241021.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Z%C5%8Dj%C5%8D-ji_20241021.jpg/1920px-Z%C5%8Dj%C5%8D-ji_20241021.jpg
   credit: 'Photo: Supanut Arunoprayote / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Z%C5%8Dj%C5%8D-ji_20241021.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Z%C5%8Dj%C5%8D-ji_20241021.jpg'
   focus:
     x: 50
     'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/8/84/Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg"
-    credit: "Photo: Ymblanter / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/8/84/Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg
+    credit: 'Photo: Ymblanter / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Tokyo_Z%C5%8Dj%C5%8D-ji_Main_Hall_and_Tokyo_Tower.jpg
 place:
-  id: "ChIJC2xnkb6LGGARJL0d222opIg"
-  name: "Zojo-ji"
-  address: "4-chōme-7-35 Shibakōen, Minato City, Tokyo 105-0011, Japan"
+  id: ChIJC2xnkb6LGGARJL0d222opIg
+  name: Zojo-ji
+  address: '4-chōme-7-35 Shibakōen, Minato City, Tokyo 105-0011, Japan'
   rating: 4.5
-  userRatingsTotal: 12700
-  googleMapsUrl: "https://maps.google.com/?cid=9846179875119807780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 13225
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=9846179875119807780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.657478999999995
   lng: 139.7482928
-  phone: "+81 3-3432-1431"
+  phone: +81 3-3432-1431
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-10
+    updated: 2026-09-10T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -49,24 +56,45 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_6749706f32323264304c4a524147474c36626b6e7832434a496843"
+    venueId: ven_6749706f32323264304c4a524147474c36626b6e7832434a496843
 tags:
-  - "tokyo"
-  - "historic site"
-quickAnswer: "Zojo-ji is the big Jodo-shu Buddhist temple in Shibakoen, Minato City, best known for the photograph of its wooden Sanmon gate framed against Tokyo Tower. It's open daily 9am to 5pm and free to walk the grounds, with the calmest visit on weekdays or weekends between 9am and 10am before the 11am-4pm crowds settle in. Give it 45 minutes to an hour, longer if you linger at the Koshoji rows of jizo statues."
+  - tokyo
+  - historic site
+quickAnswer: >-
+  Zojo-ji is the big Jodo-shu Buddhist temple in Shibakoen, Minato City, best
+  known for the photograph of its wooden Sanmon gate framed against Tokyo Tower.
+  It's open daily 9am to 5pm and free to walk the grounds, with the calmest
+  visit on weekdays or weekends between 9am and 10am before the 11am-4pm crowds
+  settle in. Give it 45 minutes to an hour, longer if you linger at the Koshoji
+  rows of jizo statues.
 faq:
-  - q: "How do I get to Zojo-ji?"
-    a: "Take the Toei subway to Onarimon Station or Shibakoen Station, both a short walk from the compound. It's also an easy 5-10 minute walk from Tokyo Tower if you're combining the two."
-  - q: "Is there an entrance fee?"
-    a: "Walking the main outdoor grounds, including the Sanmon gate, Daiden hall exterior, and jizo rows, is free. Some sub-halls or special displays have occasionally charged small fees, so check posted signage on the day."
-  - q: "When is the quietest time to visit?"
-    a: "Both weekdays and weekends are calmest between 9am and 10am, right at opening. Weekends get busy from 11am to 4pm, which is worth avoiding if you want a clear shot of the Sanmon gate against Tokyo Tower."
-  - q: "How long should I plan for the visit?"
-    a: "Most people need 45 minutes to walk the main compound. Budget up to 90 minutes if you want to photograph the gate thoroughly or spend time at the jizo statues in Koshoji."
-  - q: "What's nearby?"
-    a: "Shiba Park surrounds part of the temple grounds and offers another angle on the gate-and-tower view. Tokyo Tower itself is a short walk north."
+  - q: How do I get to Zojo-ji?
+    a: >-
+      Take the Toei subway to Onarimon Station or Shibakoen Station, both a
+      short walk from the compound. It's also an easy 5-10 minute walk from
+      Tokyo Tower if you're combining the two.
+  - q: Is there an entrance fee?
+    a: >-
+      Walking the main outdoor grounds, including the Sanmon gate, Daiden hall
+      exterior, and jizo rows, is free. Some sub-halls or special displays have
+      occasionally charged small fees, so check posted signage on the day.
+  - q: When is the quietest time to visit?
+    a: >-
+      Both weekdays and weekends are calmest between 9am and 10am, right at
+      opening. Weekends get busy from 11am to 4pm, which is worth avoiding if
+      you want a clear shot of the Sanmon gate against Tokyo Tower.
+  - q: How long should I plan for the visit?
+    a: >-
+      Most people need 45 minutes to walk the main compound. Budget up to 90
+      minutes if you want to photograph the gate thoroughly or spend time at the
+      jizo statues in Koshoji.
+  - q: What's nearby?
+    a: >-
+      Shiba Park surrounds part of the temple grounds and offers another angle
+      on the gate-and-tower view. Tokyo Tower itself is a short walk north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-16'
 ---
 Walk south from Onarimon or Shibakoen subway stations and Zojo-ji arrives as a change of scale: a two-story wooden gate, black-lacquered and heavy-beamed, standing directly in the shot line of Tokyo Tower's red-and-white lattice. That gate, the Sanmon, dates to 1622 and is one of the oldest wooden structures left in central Tokyo, having survived the 1945 firebombing that destroyed most of the rest of the compound.
 

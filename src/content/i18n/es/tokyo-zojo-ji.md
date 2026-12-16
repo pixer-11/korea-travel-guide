@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tokyo-zojo-ji
-srcHash: '4f030dedc01e'
+srcHash: '6f0d71a9b178'
 title: 'Zojo-ji: Guía de viaje de Tokio (4,5★)'
-description: 'Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido sobre todo por la fotografía de su puerta de madera Sanmon enmarcada contra la Torre de Tokio. 4,5★ (12.700 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido sobre todo por la fotografía de su puerta de madera Sanmon enmarcada contra la Torre de Tokio. 4,5★ (13.225 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido sobre todo por la fotografía de su puerta de madera Sanmon enmarcada contra la Torre de Tokio. Abre todos los días de 9:00 a 17:00 y recorrer los terrenos es gratuito; la visita más tranquila es entre semana o el fin de semana, entre las 9:00 y las 10:00, antes de que llegue la afluencia de las 11:00 a las 16:00. Calcule entre 45 minutos y una hora, más si se detiene en las hileras de estatuas jizo de Koshoji.
 faq:
   - q: ¿Cómo se llega a Zojo-ji?

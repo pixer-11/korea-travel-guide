@@ -2,7 +2,7 @@
 title: 'National Museum of Fine Arts: Manila Travel Guide (4.7★)'
 description: >-
   The National Museum of Fine Arts sits in Rizal Park's museum row in Ermita,
-  open daily 9am–6pm, and it's free to enter. 4.7★ (9,597 reviews) — what
+  open daily 9am–6pm, and it's free to enter. 4.7★ (9,855 reviews) — what
   visitors say, hours, and tips.
 country: Philippines
 region: Manila
@@ -26,7 +26,7 @@ place:
     Ground Floor, National Museum of Fine Arts Building, P Padre Burgos Ave,
     Barangay 666, Ermita, Manila, 1000 Metro Manila, Philippines
   rating: 4.7
-  userRatingsTotal: 9597
+  userRatingsTotal: 9855
   googleMapsUrl: >-
     https://maps.google.com/?cid=14971949485996564522&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +92,7 @@ faq:
       than rushing all three in one day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

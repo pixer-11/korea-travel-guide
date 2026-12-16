@@ -2,7 +2,7 @@
 title: 'Legazpi Sunday Market: Manila Travel Guide (4.4★)'
 description: >-
   Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village,
-  Makati — and only on Sundays, so plan around that. 4.4★ (2,191 reviews) — what
+  Makati — and only on Sundays, so plan around that. 4.4★ (2,238 reviews) — what
   visitors say, hours, and tips.
 country: Philippines
 region: Manila
@@ -30,7 +30,7 @@ place:
   name: Legazpi Sunday Market
   address: 'Legazpi St, Village, Makati City, Metro Manila, Philippines'
   rating: 4.4
-  userRatingsTotal: 2191
+  userRatingsTotal: 2238
   googleMapsUrl: >-
     https://maps.google.com/?cid=7641225264433825385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       change helps move things along at busy counters.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 ## Why go
 

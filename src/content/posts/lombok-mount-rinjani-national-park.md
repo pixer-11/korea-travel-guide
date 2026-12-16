@@ -4,7 +4,7 @@ description: >-
   Mount Rinjani National Park in Senaru, North Lombok, is Indonesia's
   second-highest volcano and the island's main multi-day trekking destination,
   best tackled between April and December when trails are dry and open. 4.7★
-  (1,816 reviews) — what visitors say, hours, and tips.
+  (1,834 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Lombok
 category: attraction
@@ -31,7 +31,7 @@ place:
     Semeru, Senaru, Kec. Bayan, Kabupaten Lombok Utara, Nusa Tenggara Bar.
     83354, Indonesia
   rating: 4.7
-  userRatingsTotal: 1816
+  userRatingsTotal: 1834
   googleMapsUrl: >-
     https://maps.google.com/?cid=17901620844121932385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       temperatures despite Lombok's tropical lowlands.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 ## What you're actually climbing
 

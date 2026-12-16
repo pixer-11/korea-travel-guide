@@ -21,7 +21,7 @@ place:
   name: Port Antique
   address: '2 Rue Henri Barbusse, 13001 Marseille, France'
   rating: 4.5
-  userRatingsTotal: 1379
+  userRatingsTotal: 1398
   googleMapsUrl: >-
     https://maps.google.com/?cid=7286201715212098680&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -85,7 +85,7 @@ faq:
       houses the Musée d'Histoire de Marseille), and the Le Panier neighborhood,
       making it easy to fold into a half-day loop of the old city center.
 aiGenerated: true
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 You come down a short flight of steps off Rue Henri Barbusse, past the flank of the Centre Bourse mall, and the traffic noise just drops away. Below you is a sunken lawn scattered with stone: a curved line of massive limestone blocks, the worn ruts of a paved road, the stump of a tower. It doesn't look like much from the railing above, which is exactly why so many people walk past it without noticing.
 

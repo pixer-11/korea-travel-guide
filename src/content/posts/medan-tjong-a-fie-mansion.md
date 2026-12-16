@@ -3,7 +3,7 @@ title: 'Tjong A Fie Mansion: Medan Travel Guide (4.6★)'
 description: >-
   Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's
   old Kesawan district, open daily 9am–5pm with guided walk-throughs of its
-  courtyards, ballroom and family altar. 4.6★ (3,630 reviews) — what visitors
+  courtyards, ballroom and family altar. 4.6★ (3,688 reviews) — what visitors
   say, hours, and tips.
 country: Indonesia
 region: Medan
@@ -24,7 +24,7 @@ place:
     Jl. Jend. Ahmad Yani No.105, Kesawan, Kec. Medan Bar., Kota Medan, Sumatera
     Utara 20111, Indonesia
   rating: 4.6
-  userRatingsTotal: 3630
+  userRatingsTotal: 3688
   googleMapsUrl: >-
     https://maps.google.com/?cid=14748707735201904830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       Medan train station, then finish at Merdeka Walk for food or coffee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

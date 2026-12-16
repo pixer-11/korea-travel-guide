@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: verona-castelvecchio-museum
-srcHash: '4ee03724ee03'
+srcHash: '12235fc03232'
 title: 'Museo de Castelvecchio: Guía de viaje de Verona (4,6★)'
-description: 'El Museo de Castelvecchio se encuentra en Corso Castelvecchio, en el centro de Verona, justo junto al puente fortificado sobre el Adigio. Cierra los lunes y abre de 10:00 a 18:00 el resto de la semana. 4,6★ (20.502 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo de Castelvecchio se encuentra en Corso Castelvecchio, en el centro de Verona, justo junto al puente fortificado sobre el Adigio. Cierra los lunes y abre de 10:00 a 18:00 el resto de la semana. 4,6★ (20.919 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Castelvecchio se encuentra en Corso Castelvecchio, en el centro de Verona, justo junto al puente fortificado sobre el Adigio. Cierra los lunes, pero el resto de la semana abre de 10:00 a 18:00. Es una parada realmente popular, así que conviene llegar a la apertura y no a mediodía en fin de semana, cuando el tramo de 11:00 a 18:00 se llena de grupos turísticos. Reserve entre 90 minutos y dos horas para recorrer las salas de esculturas, las galerías de pintura y el paseo por las murallas.
 faq:
   - q: ¿Cómo se llega al Museo de Castelvecchio en Verona?

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: khiva-nurullaboy-palace
-srcHash: '2abc345edf60'
+srcHash: 'cbbdcc71e7a4'
 title: 努鲁拉博伊宫：希瓦旅行指南（4.3星）
-description: 努鲁拉博伊宫（Nurullaboy Palace）就在希瓦（Khiva）内城伊查拉（Itchan Kala）城墙外，从帕勒万门（Palvan Darvoza）往北走一小段路即到。4.3星（310条评价）——游客怎么说、开放时间及实用建议，一一为你奉上。
+description: 努鲁拉博伊宫（Nurullaboy Palace）就在希瓦（Khiva）内城伊查拉（Itchan Kala）城墙外，从帕勒万门（Palvan Darvoza）往北走一小段路即到。4.3星（340条评价）——游客怎么说、开放时间及实用建议，一一为你奉上。
 quickAnswer: 努鲁拉博伊宫就在希瓦内城伊查拉的城墙外，从帕勒万门往北走一小段路便能到达。这里每天上午9点开到晚上6点，周末也照常清静，售票窗口几乎不用排队。安排45分钟到一小时游览时间比较合适，之后不妨再走回伊查拉城内逛逛，因为大多数旅行团根本不会来这座宫殿。
 faq:
   - q: 努鲁拉博伊宫在希瓦具体位于什么位置？

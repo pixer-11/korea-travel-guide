@@ -1,9 +1,9 @@
 ---
-title: 'Arema Blue Village: Malang Travel Guide (4.5★)'
+title: 'Arema Blue Village: Malang Travel Guide (4.4★)'
 description: >-
   Arema Blue Village is a small painted-alley kampung in central Malang's
   Kiduldalem neighborhood, every wall, staircase and rooftop washed in cobalt
-  blue as a tribute to local football club Arema FC. 4.5★ (948 reviews) — what
+  blue as a tribute to local football club Arema FC. 4.4★ (961 reviews) — what
   visitors say, hours, and tips.
 country: Indonesia
 region: Malang
@@ -26,8 +26,8 @@ place:
   id: ChIJLUnu-D0o1i0RNWRF_2Rx4ck
   name: Arema Blue Village
   address: '2J9Q+F3G, Kiduldalem, Klojen, Malang City, East Java 65119, Indonesia'
-  rating: 4.5
-  userRatingsTotal: 948
+  rating: 4.4
+  userRatingsTotal: 961
   googleMapsUrl: >-
     https://maps.google.com/?cid=14547032949976818741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       to build a half-day walking loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 You smell the difference before you see it, cooking oil and clove cigarettes drifting from open kitchen doors as you duck off the main Klojen street into an alley barely wide enough for two people to pass.
 

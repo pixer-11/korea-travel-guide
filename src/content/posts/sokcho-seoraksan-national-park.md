@@ -1,55 +1,81 @@
 ---
-title: "Seoraksan National Park: Sokcho Travel Guide (4.5★)"
-description: "Seoraksan National Park in Sokcho is Korea's third-highest mountain range, famed for granite peaks, waterfalls and autumn foliage that peaks in mid-to-late October. 4.5★ (1,254 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Sokcho"
-category: "attraction"
-pubDate: "2026-09-10T07:50:39.603Z"
+title: 'Seoraksan National Park: Sokcho Travel Guide (4.5★)'
+description: >-
+  Seoraksan National Park in Sokcho is Korea's third-highest mountain range,
+  famed for granite peaks, waterfalls and autumn foliage that peaks in
+  mid-to-late October. 4.5★ (1,295 reviews) — what visitors say, hours, and
+  tips.
+country: South Korea
+region: Sokcho
+category: attraction
+pubDate: '2026-09-10T07:50:39.603Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Seoraksan_National_Park_panorama_7.jpg/1920px-Seoraksan_National_Park_panorama_7.jpg"
-  credit: "Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_7.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Seoraksan_National_Park_panorama_7.jpg/1920px-Seoraksan_National_Park_panorama_7.jpg
+  credit: 'Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_7.jpg
   focus:
     x: 55
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJ01rMH2ij2F8RftWPpRMs3kc"
-  name: "Seoraksan National Park"
-  address: "South Korea, Gangwon-do, Sokcho-si, Seoraksan-ro, 833 KR"
+  id: ChIJ01rMH2ij2F8RftWPpRMs3kc
+  name: Seoraksan National Park
+  address: 'South Korea, Gangwon-do, Sokcho-si, Seoraksan-ro, 833 KR'
   rating: 4.5
-  userRatingsTotal: 1254
-  googleMapsUrl: "https://maps.google.com/?cid=5178625084416316798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1295
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5178625084416316798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 38.1573652
   lng: 128.43552739999998
-  phone: "+82 33-801-0900"
+  phone: +82 33-801-0900
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
 tags:
-  - "sokcho"
-  - "park"
-quickAnswer: "Seoraksan National Park in Sokcho is Korea's third-highest mountain range, famed for granite peaks, waterfalls and autumn foliage that peaks in mid-to-late October. Gates run 9am to 6pm daily; the cable car to Gwongeumseong Fortress is the easiest way to see the granite crags without a full hike. Come on a weekday morning if you want the trails without the tour-bus crowds."
+  - sokcho
+  - park
+quickAnswer: >-
+  Seoraksan National Park in Sokcho is Korea's third-highest mountain range,
+  famed for granite peaks, waterfalls and autumn foliage that peaks in
+  mid-to-late October. Gates run 9am to 6pm daily; the cable car to
+  Gwongeumseong Fortress is the easiest way to see the granite crags without a
+  full hike. Come on a weekday morning if you want the trails without the
+  tour-bus crowds.
 faq:
-  - q: "How do I get to Seoraksan National Park from Sokcho?"
-    a: "Local buses run from Sokcho Intercity Bus Terminal to the Seoraksan entrance, taking roughly 20-40 minutes depending on traffic and route."
-  - q: "What are the opening hours?"
-    a: "The park operates 9:00 AM to 6:00 PM every day of the week; plan hikes to finish well before closing."
-  - q: "When is the best time to see autumn foliage?"
-    a: "Peak color usually falls in mid-to-late October, which is also the busiest and most crowded stretch of the year."
-  - q: "Do I need to hike to the summit to see the views?"
-    a: "No. The Gwongeumseong cable car reaches a granite ridge near an old fortress site in a few minutes, and the flat Biseondae trail reaches a waterfall in under an hour."
-  - q: "How can I avoid the crowds?"
-    a: "Arrive right at the 9am gate opening; this beats both the Seoul tour buses and the domestic hiking groups that build up by mid-morning, especially on autumn weekends."
+  - q: How do I get to Seoraksan National Park from Sokcho?
+    a: >-
+      Local buses run from Sokcho Intercity Bus Terminal to the Seoraksan
+      entrance, taking roughly 20-40 minutes depending on traffic and route.
+  - q: What are the opening hours?
+    a: >-
+      The park operates 9:00 AM to 6:00 PM every day of the week; plan hikes to
+      finish well before closing.
+  - q: When is the best time to see autumn foliage?
+    a: >-
+      Peak color usually falls in mid-to-late October, which is also the busiest
+      and most crowded stretch of the year.
+  - q: Do I need to hike to the summit to see the views?
+    a: >-
+      No. The Gwongeumseong cable car reaches a granite ridge near an old
+      fortress site in a few minutes, and the flat Biseondae trail reaches a
+      waterfall in under an hour.
+  - q: How can I avoid the crowds?
+    a: >-
+      Arrive right at the 9am gate opening; this beats both the Seoul tour buses
+      and the domestic hiking groups that build up by mid-morning, especially on
+      autumn weekends.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-16'
 ---
 
 Granite spires shoot straight up from forest on the drive into Seorak-dong village, and that's the whole appeal of Seoraksan in one glance. This is Korea's third-highest range, part of the Taebaek mountains, and the national park wraps a huge chunk of Gangwon-do around it.

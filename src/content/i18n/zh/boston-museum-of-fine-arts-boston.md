@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: boston-museum-of-fine-arts-boston
-srcHash: 'da900c3dffb9'
+srcHash: '23769261009e'
 title: 波士顿美术博物馆旅行指南（4.8★）
-description: 波士顿美术博物馆坐落在芬威区（Fenway）465号亨廷顿大道，紧邻朗伍德医疗区，从交响乐厅步行即可到达。4.8★（20,037条评价）——看看游客怎么说，附开放时间与实用建议。
+description: 波士顿美术博物馆坐落在芬威区（Fenway）465号亨廷顿大道，紧邻朗伍德医疗区，从交响乐厅步行即可到达。4.8★（20,402条评价）——看看游客怎么说，附开放时间与实用建议。
 quickAnswer: 波士顿美术博物馆坐落在芬威区（Fenway），地址是465号亨廷顿大道（Huntington Ave），紧邻朗伍德医疗区（Longwood Medical district），从交响乐厅（Symphony Hall）步行不远即到。除周二闭馆外每天开放，周四、周五延长至晚上10点，是躲开周末人潮的最佳时段。周末上午11点后人会迅速多起来，所以最好选在开馆时段或平日晚上前往。
 faq:
   - q: 波士顿美术博物馆的开放时间是怎样的？

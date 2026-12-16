@@ -27,7 +27,7 @@ place:
   name: Gardens by the Bay
   address: '18 Marina Gardens Dr, Singapore 018953'
   rating: 4.7
-  userRatingsTotal: 158854
+  userRatingsTotal: 160112
   googleMapsUrl: >-
     https://maps.google.com/?cid=7064342931399756406&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -102,7 +102,7 @@ faq:
       evening Marina Bay waterfront circuit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

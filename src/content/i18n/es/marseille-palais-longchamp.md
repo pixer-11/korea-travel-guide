@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: marseille-palais-longchamp
-srcHash: 'f1d7abbc3fcb'
+srcHash: '62cc758a53d9'
 title: 'Palais Longchamp: guía de viaje de Marsella (4,6★)'
-description: 'El Palais Longchamp es el monumento decimonónico más majestuoso de Marsella: un castillo de agua con columnata y una cascada central, flanqueado por el Museo de Bellas Artes y el Museo de Historia Natural de la ciudad, todo dentro de un frondoso parque público del distrito 4. 4,6★ (20.513 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Palais Longchamp es el monumento decimonónico más majestuoso de Marsella: un castillo de agua con columnata y una cascada central, flanqueado por el Museo de Bellas Artes y el Museo de Historia Natural de la ciudad, todo dentro de un frondoso parque público del distrito 4. 4,6★ (20.896 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Palais Longchamp es el monumento decimonónico más majestuoso de Marsella: un castillo de agua con columnata y una cascada central rugiente, flanqueado por el Museo de Bellas Artes y el Museo de Historia Natural de la ciudad, todo dentro de un frondoso parque público del distrito 4. Recorrer los jardines y las fuentes es gratuito (los museos cobran una pequeña entrada), y se pueden ver los puntos destacados en menos de una hora o quedarse dos disfrutando de los jardines de alrededor. Conviene ir nada más abrir, hacia las 8h, antes de que la plaza se llene de familias y fotógrafos avanzada la jornada.'
 faq:
   - q: ¿La visita al Palais Longchamp es gratuita?

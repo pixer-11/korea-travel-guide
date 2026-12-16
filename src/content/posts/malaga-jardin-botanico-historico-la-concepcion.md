@@ -22,7 +22,7 @@ place:
   name: Jardín Botánico - Histórico La Concepción
   address: 'Cam. del Jardin Botanico, 3, Cdad. Jardín, 29014 Málaga, Spain'
   rating: 4.6
-  userRatingsTotal: 14720
+  userRatingsTotal: 15090
   googleMapsUrl: >-
     https://maps.google.com/?cid=2527569419136067586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       miradors uncomfortable by early afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 You arrive expecting a garden and instead get a small jungle. La Concepción sits in a bend of the Guadalmedina river valley, just north of central Málaga, and the change in air as you step through the gate is immediate, cooler, damper, thick with the green smell of leaf litter and running water. Founded in 1855 by a local aristocratic couple obsessed with exotic botany, it's one of the oldest subtropical gardens in Europe, and the age shows in the scale of things: ficus trees with root systems like cathedral buttresses, a bamboo corridor that swallows the light overhead, and palms brought back from five continents by ships that took months to arrive.
 

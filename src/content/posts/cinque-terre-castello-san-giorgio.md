@@ -3,7 +3,7 @@ title: 'Castello San Giorgio: Cinque Terre Travel Guide (4.4★)'
 description: >-
   Castello San Giorgio sits above La Spezia, not in one of the five Cinque Terre
   villages themselves, making it an easy add-on day trip via the train line that
-  serves both. 4.4★ (3,308 reviews) — what visitors say, hours, and tips.
+  serves both. 4.4★ (3,397 reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Cinque Terre
 category: attraction
@@ -19,16 +19,17 @@ heroImage:
     x: 50
     'y': 30
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/13575743_oB0ilTW_WaOH6WG4RQ9KhY4naIYgDP2KS2KyPZ0YwFA.jpg"
-    credit: "Photo: Foursquare user content (Castello di San Giorgio)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4d6906e482cba0931d50d5d8"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/13575743_oB0ilTW_WaOH6WG4RQ9KhY4naIYgDP2KS2KyPZ0YwFA.jpg
+    credit: 'Photo: Foursquare user content (Castello di San Giorgio)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4d6906e482cba0931d50d5d8'
 place:
   id: ChIJw6bWSJj81BIRz0506xfO3os
   name: Castello San Giorgio
   address: 'Via XXVII Marzo, 36, 19121 La Spezia SP, Italy'
   rating: 4.4
-  userRatingsTotal: 3308
+  userRatingsTotal: 3397
   googleMapsUrl: >-
     https://maps.google.com/?cid=10078719618231586511&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +78,7 @@ faq:
       Gulf of Poets from the terrace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why bother with a castle outside the villages

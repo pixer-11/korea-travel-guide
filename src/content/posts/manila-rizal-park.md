@@ -26,7 +26,7 @@ place:
   name: Rizal Park
   address: 'Ermita, Manila, 1000 Metro Manila, Philippines'
   rating: 4.5
-  userRatingsTotal: 30587
+  userRatingsTotal: 30836
   googleMapsUrl: >-
     https://maps.google.com/?cid=13198419415449049650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +94,7 @@ faq:
       museum-side entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 ## Why go
 

@@ -27,7 +27,7 @@ place:
   name: Fort Santiago
   address: 'Intramuros, Manila, 1002 Metro Manila, Philippines'
   rating: 4.5
-  userRatingsTotal: 12685
+  userRatingsTotal: 12886
   googleMapsUrl: >-
     https://maps.google.com/?cid=14790681846803574851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       a half-day walking itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 You enter through a stone gate carved with a relief of Santiago Matamoros, St. James the Moor-slayer astride his horse, and the noise of Intramuros' traffic drops away almost immediately. Thick walls of adobe stone, blackened in patches by centuries of tropical rain, rise up on either side. This is Fort Santiago, the citadel the Spanish built in 1571 at the mouth of the Pasig River, and it still carries the weight of everything that happened inside it: colonial rule, Japanese occupation, and the final days of the man Filipinos consider their national hero.
 

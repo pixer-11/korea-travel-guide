@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: boston-museum-of-fine-arts-boston
-srcHash: 'da900c3dffb9'
+srcHash: '23769261009e'
 title: 보스턴 미술관(Museum of Fine Arts) 여행 가이드 (4.8★)
-description: 보스턴 미술관은 펜웨이(Fenway) 지역 465 Huntington Ave에 자리하고 있으며, 롱우드 메디컬 지구(Longwood Medical district) 바로 옆, 심포니 홀(Symphony Hall)에서도 걸어서 금방인 위치입니다. 4.8★(리뷰 20,037건) — 방문객 후기와 운영시간, 그리고 알아두면 좋은 팁을 소개합니다.
+description: 보스턴 미술관은 펜웨이(Fenway) 지역 465 Huntington Ave에 자리하고 있으며, 롱우드 메디컬 지구(Longwood Medical district) 바로 옆, 심포니 홀(Symphony Hall)에서도 걸어서 금방인 위치입니다. 4.8★(리뷰 20,402건) — 방문객 후기와 운영시간, 그리고 알아두면 좋은 팁을 소개합니다.
 quickAnswer: 보스턴 미술관은 펜웨이 지역 465 Huntington Ave에 위치하며, 롱우드 메디컬 지구 바로 옆이자 심포니 홀에서도 도보로 가까운 거리에 있습니다. 화요일을 제외하고 매일 문을 열고, 목요일과 금요일에는 밤 10시까지 야간 개장을 하는데 이때가 주말 인파를 피하기에 가장 좋은 시간대입니다. 주말 오전 11시 이후로는 금세 붐비기 때문에, 개관 시간에 맞추거나 평일 저녁 시간을 노리는 것이 좋습니다.
 faq:
   - q: 보스턴 미술관(MFA)의 운영시간은 어떻게 되나요?

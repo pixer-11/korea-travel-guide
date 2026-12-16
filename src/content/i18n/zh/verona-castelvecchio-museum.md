@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: verona-castelvecchio-museum
-srcHash: '4ee03724ee03'
+srcHash: '12235fc03232'
 title: 古堡博物馆（Castelvecchio Museum）：维罗纳旅行指南（4.6★）
-description: 古堡博物馆位于维罗纳市中心的古堡大道（Corso Castelvecchio）上，紧邻阿迪杰河（Adige）上的那座防御性桥梁，周一闭馆，其余每天上午10点到下午6点开放。4.6★（20,502条评价）——游客评价、开放时间与实用建议。
+description: 古堡博物馆位于维罗纳市中心的古堡大道（Corso Castelvecchio）上，紧邻阿迪杰河（Adige）上的那座防御性桥梁，周一闭馆，其余每天上午10点到下午6点开放。4.6★（20,919条评价）——游客评价、开放时间与实用建议。
 quickAnswer: 古堡博物馆位于维罗纳市中心的古堡大道（Corso Castelvecchio）上，紧邻阿迪杰河（Adige）上的那座防御性桥梁，周一闭馆，其余每天上午10点到下午6点开放。这里人气确实很旺，所以最好赶在开馆时间到达，而不要选周末中午——上午11点到下午6点这段时间常常挤满旅行团。参观雕塑厅、绘画展厅并走一走城墙步道，建议预留90分钟到2小时。
 faq:
   - q: 怎么去维罗纳的古堡博物馆（Castelvecchio Museum）？

@@ -4,7 +4,7 @@ description: >-
   Ayala Triangle Gardens is a triangle-shaped green pocket in the heart of
   Makati's business district, open daily 6am–10pm, best visited early morning
   for jogging paths free of crowds or evening for the tree-lit walkways. 4.6★
-  (11,906 reviews) — what visitors say, hours, and tips.
+  (12,176 reviews) — what visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: attraction
@@ -32,7 +32,7 @@ place:
     Paseo De Roxas St Cor Makati Ave, Cor Ayala Ave, Makati City, 1209 Metro
     Manila, Philippines
   rating: 4.6
-  userRatingsTotal: 11906
+  userRatingsTotal: 12176
   googleMapsUrl: >-
     https://maps.google.com/?cid=15262763863623540139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       night visit around it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-10'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

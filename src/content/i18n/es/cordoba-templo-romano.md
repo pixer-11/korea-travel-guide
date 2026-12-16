@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: cordoba-templo-romano
-srcHash: '37c48273d983'
+srcHash: 'ea90d7d281e4'
 title: 'Templo Romano: Guía de Viaje de Córdoba (4,2★)'
-description: 'El Templo Romano se encuentra en la calle Capitulares, en el distrito Centro de Córdoba, justo detrás del Ayuntamiento. Es un sitio gratuito que se contempla desde la calle, no un monumento con entrada. 4,2★ (9.452 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Templo Romano se encuentra en la calle Capitulares, en el distrito Centro de Córdoba, justo detrás del Ayuntamiento. Es un sitio gratuito que se contempla desde la calle, no un monumento con entrada. 4,2★ (9.640 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo Romano se encuentra en la calle Capitulares, en el distrito Centro de Córdoba, justo detrás del Ayuntamiento. Es un sitio gratuito que se contempla desde la calle, no un monumento con entrada. Solo puede verse de lunes a viernes, de 7:30 a 15:00; permanece cerrado los fines de semana, así que conviene tenerlo en cuenta si se organiza un itinerario para el sábado. Basta con dedicarle diez minutos como parada entre la Mezquita y la Plaza de las Tendillas, no como destino en sí mismo.
 faq:
   - q: ¿Es gratis visitar el Templo Romano?

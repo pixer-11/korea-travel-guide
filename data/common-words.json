@@ -1,7 +1,7 @@
 {
  "_comment": "Ordinary English words, measured from our own guides (mid-sentence lower case >= threshold). Rebuild with scripts/build-common-words.mjs — do not hand-edit.",
  "threshold": 4,
- "posts": 4687,
+ "posts": 4689,
  "words": [
   "aarti",
   "abalone",
@@ -7693,7 +7693,6 @@
   "partial",
   "partially",
   "participants",
-  "participate",
   "participating",
   "participation",
   "participatory",
@@ -9137,6 +9136,7 @@
   "respects",
   "respond",
   "response",
+  "responses",
   "responsibility",
   "responsible",
   "responsibly",

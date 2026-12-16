@@ -29,7 +29,7 @@ place:
     10 Bayfront Avenue, Hotel, Tower 3 Level 56, Marina Bay Sands, Singapore
     018956
   rating: 4.6
-  userRatingsTotal: 13920
+  userRatingsTotal: 14106
   googleMapsUrl: >-
     https://maps.google.com/?cid=588707449624412211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       via Promenade Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

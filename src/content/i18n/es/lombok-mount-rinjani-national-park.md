@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: lombok-mount-rinjani-national-park
-srcHash: '5bd4e385486f'
+srcHash: 'de40e42dd7d5'
 title: 'Parque Nacional Monte Rinjani: Guía de Viaje de Lombok (4,7★)'
-description: 'El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. 4,7★ (1.816 reseñas): esto es lo que dicen los visitantes, además de horarios y consejos.'
+description: 'El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. 4,7★ (1.834 reseñas): esto es lo que dicen los visitantes, además de horarios y consejos.'
 quickAnswer: El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. Las puertas de registro abren de 7:00 a 19:00 todos los días (hasta las 19:30 los lunes), aunque el ascenso final a la cumbre arranca mucho antes del amanecer, sin importar el horario del parque. Conviene reservar entre dos y cuatro días y contratar un guía autorizado, ya que no se permite el trekking en solitario.
 faq:
   - q: ¿Cuánto dura el trekking al Monte Rinjani?

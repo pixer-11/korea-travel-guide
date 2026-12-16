@@ -22,7 +22,7 @@ place:
   name: Le Noir
   address: '2 Bayfront Ave, #01 - 84, Singapore 018972'
   rating: 4.8
-  userRatingsTotal: 3093
+  userRatingsTotal: 3130
   googleMapsUrl: >-
     https://maps.google.com/?cid=7040852529748001207&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +71,7 @@ faq:
       The ArtScience Museum, the Sands SkyPark, and the nightly Spectra light
       show along the waterfront are all within walking distance.
 aiGenerated: true
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-16'
 ---
 
 ## Why go

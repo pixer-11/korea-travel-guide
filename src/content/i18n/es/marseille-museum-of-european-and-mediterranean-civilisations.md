@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: marseille-museum-of-european-and-mediterranean-civilisations
-srcHash: '7e2f9c9a666b'
+srcHash: '94788193b389'
 title: 'Museo de las Civilizaciones de Europa y del Mediterráneo: guía de viaje de Marsella'
-description: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir en el tramo de última hora de la tarde, de 17h a 19h, justo hasta el cierre, que es el momento más tranquilo tanto entre semana como en fin de semana. 4,4★ (24.692 reseñas) — opiniones de los visitantes, horarios y consejos.
+description: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir en el tramo de última hora de la tarde, de 17h a 19h, justo hasta el cierre, que es el momento más tranquilo tanto entre semana como en fin de semana. 4,4★ (24.943 reseñas) — opiniones de los visitantes, horarios y consejos.
 quickAnswer: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir en el tramo de última hora de la tarde, de 17h a 19h, justo hasta el cierre, que es el momento más tranquilo tanto entre semana como en fin de semana. Los fines de semana la afluencia es máxima entre las 11h y las 18h, así que si solo puedes ir en ese horario, llega justo a la apertura. Calcula entre dos y tres horas, más si además cruzas la pasarela hacia el Fort Saint-Jean.
 faq:
   - q: ¿Cómo se llega al MuCEM desde el centro de Marsella?
