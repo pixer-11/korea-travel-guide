@@ -2,10 +2,15 @@ Places 예산: backfill 몫 25회 (오늘 사용 0/100)
 Priority: 406 itinerary stop(s) queued first
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
   🚫 chamonix-telepherique-aiguille-du-midi.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
+  – nashville-grand-ole-opry.md: nothing new (resting 60d)
+  – osaka-hozenji-yokocho.md: nothing new (resting 60d)
+  – segovia-murallas-de-segovia.md: nothing new (resting 60d)
   🚫 kharkhorin-shankh-monastery.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
+  – kuantan-teluk-cempedak-beach.md: nothing new (resting 60d)
+  – osaka-nakanoshima-museum-of-art-osaka-nakka.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1812, no-new-data 955, no-place 1918, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 4, remaining-askable 4 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1813, no-new-data 956, no-place 1989, closed-quarantined 3, quota-429 0, api-error 1 (last: 404), api-calls 9, remaining-askable 4 (APPLIED).
