@@ -3114,9 +3114,9 @@
  },
  "bangkok-blue-25th-anniversary-tour-bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg": {
   "slug": "bangkok-blue-25th-anniversary-tour-bangkok",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Concert venue interior, blue stage lighting, crowd.",
-  "at": "2026-12-16T21:28:50.908Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"blue\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-17T07:44:46.655Z"
  },
  "bangkok-bo-bkk\u0001https://fastly.4sqi.net/img/general/original/12964234_Sd6pweCIEB2wvEXKt87C4c_ZAU9_UXhFxcZ24wIXhp4.jpg": {
   "slug": "bangkok-bo-bkk",
@@ -7628,9 +7628,9 @@
  },
  "cairo-cairo-international-fashion-textile-expo\u0001https://upload.wikimedia.org/wikipedia/commons/f/f2/02024_0990_Fashion_in_2024.jpg": {
   "slug": "cairo-cairo-international-fashion-textile-expo",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Fashion mannequin lingerie display fits textile/fashion expo theme",
-  "at": "2026-12-16T21:05:19.489Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"fashion\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-17T07:44:46.838Z"
  },
  "cairo-cairo-international-film-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/4f/Youssef_Wahby_at_the_Cairo_International_Film_Festival_45th_edition.jpg": {
   "slug": "cairo-cairo-international-film-festival",
@@ -43807,9 +43807,9 @@
  },
  "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Lee_Jun_Ki_K%26C.jpg": {
   "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer holding mic on stage, event hero photo",
-  "at": "2026-12-16T20:52:57.564Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"jun\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-17T07:44:47.031Z"
  },
  "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/ROSO_-_by_Khalid_AlBusaidi.jpg": {
   "slug": "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo",

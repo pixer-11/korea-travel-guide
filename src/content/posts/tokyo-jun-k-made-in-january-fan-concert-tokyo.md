@@ -17,16 +17,6 @@ eventPerformer:
   name: Jun. K
   kind: person
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Lee_Jun_Ki_K%26C.jpg
-  credit: 'Photo: Koshin / Wikimedia Commons (CC BY-SA 3.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Lee_Jun_Ki_K%26C.jpg
-  focus:
-    x: 100
-    'y': 88
-    top: 76
-    bottom: 100
 gallery: []
 tags:
   - tokyo

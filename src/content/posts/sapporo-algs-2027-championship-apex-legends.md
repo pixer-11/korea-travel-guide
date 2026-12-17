@@ -1,6 +1,6 @@
 ---
 title: 'ALGS 2027 Championship (Apex Legends): Dates, Tickets & Venue (Sapporo)'
-description: The ALGS 2027 Championship (Apex Legends) has its dates set for January 28-31, 2027, at the Daiwa House PREMIST DOME in Sapporo, with a $2 million prize pool.
+description: The ALGS 2027 Championship (Apex Legends) has its dates set for January 28-31, 2027, at the Daiwa House PREMIST DOME in Sapporo.
 country: Japan
 region: Sapporo
 category: event
@@ -26,10 +26,10 @@ gallery: []
 tags:
   - sapporo
   - event
-quickAnswer: The ALGS 2027 Championship (Apex Legends) has its dates set for January 28-31, 2027, at the Daiwa House PREMIST DOME in Sapporo, with a $2 million prize pool. Electronic Arts and Respawn Entertainment publish tickets and the daily schedule through the official ALGS channels. Most fans reach the dome on the Toho subway line to Fukuzumi Station, then walk about 10 minutes.
+quickAnswer: The ALGS 2027 Championship (Apex Legends) has its dates set for January 28-31, 2027, at the Daiwa House PREMIST DOME in Sapporo. Electronic Arts and Respawn Entertainment publish tickets and the daily schedule through the official ALGS channels. Most fans reach the dome on the Toho subway line to Fukuzumi Station, then walk about 10 minutes.
 faq:
   - q: When and where is the ALGS 2027 Championship?
-    a: The dates are January 28-31, 2027, and the venue for all four days is the Daiwa House PREMIST DOME in Sapporo's Toyohira ward, Japan. The prize pool is $2 million.
+    a: The dates are January 28-31, 2027, and the venue for all four days is the Daiwa House PREMIST DOME in Sapporo's Toyohira ward, Japan.
   - q: How do I get to the Daiwa House PREMIST DOME?
     a: Take the Toho subway line to Fukuzumi Station, then walk about 10 minutes to the dome. The Toho Line runs direct from Sapporo Station and Odori, and from New Chitose Airport the JR Rapid Airport train reaches Sapporo Station in about 40 minutes.
   - q: Where are tickets and the match schedule published?
@@ -41,10 +41,9 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Four days under the silver dome
 
-The Apex Legends Global Series ends its season here. The ALGS Championship is the year's last and biggest event, where top teams from every region play for a $2 million prize pool. Trios of pro players drop into the same map, again and again, chasing placement and kill points.
+The Apex Legends Global Series ends its season here. The ALGS Championship is the year's last and biggest event, where top teams from every region play for the title. Trios of pro players drop into the same map, again and again, chasing placement and kill points.
 
 The setting is a building better known for football than firefights. The Daiwa House PREMIST DOME is a huge silver-shelled stadium in Sapporo's Toyohira ward. It was built for the 2002 FIFA World Cup. Its party trick is a grass pitch that slides in and out of the bowl on a cushion of air. For esports, that space becomes a broadcast stage under giant screens.
 

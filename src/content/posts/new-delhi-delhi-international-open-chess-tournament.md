@@ -26,7 +26,7 @@ gallery: []
 tags:
   - new delhi
   - event
-quickAnswer: The 22nd Delhi International Open Chess Tournament in New Delhi has its dates set for January 21–28, 2027, and the venue is Indira Gandhi Sports Complex at Inder Prastha Estate, near ITO. It is a rated open with Categories A, B and C and a prize fund of ₹1,32,00,000. For players, getting in means registering with the organisers, not buying a ticket at the door.
+quickAnswer: The 22nd Delhi International Open Chess Tournament in New Delhi has its dates set for January 21–28, 2027, and the venue is Indira Gandhi Sports Complex at Inder Prastha Estate, near ITO. It is a rated open with Categories A, B and C and a prize fund that puts it among the richest opens on the Indian calendar. For players, getting in means registering with the organisers, not buying a ticket at the door.
 faq:
   - q: What are the dates of the Delhi International Open Chess Tournament 2027?
     a: The 22nd edition has its dates set for January 21–28, 2027, with all three categories at Indira Gandhi Sports Complex, New Delhi.
@@ -35,13 +35,12 @@ faq:
   - q: Do I need a ticket?
     a: It is a playing tournament, not a ticketed show. Players register with the organisers for Category A, B or C, and the fees, rating limits and deadlines are set out in the Delhi Chess Association's tournament regulations.
   - q: What is the prize fund?
-    a: The total prize fund is ₹1,32,00,000, shared across Categories A, B and C.
+    a: The prize fund is shared across Categories A, B and C, and puts this event among the richest opens on the Indian calendar.
   - q: What is there to see nearby?
     a: Raj Ghat is next to the complex. Purana Qila is a short ride south, and Delhi Gate, Daryaganj and Old Delhi lie just to the west.
 aiGenerated: true
 draft: false
 ---
-
 ## Eight days, three sections, one hall
 
 Picture rows of tables, each with a clock between two silent players. That is the whole spectacle, repeated for eight days. The 2027 edition is the 22nd Delhi International Open Grandmasters Chess Tournament, and its dates are January 21–28, 2027.
@@ -52,7 +51,7 @@ The field is split into three rating-based sections:
 - **Category B**: the middle band of rated players.
 - **Category C**: the lower-rated and developing players, often the biggest crowd of juniors.
 
-The combined prize fund is ₹1,32,00,000, which puts it among the richest opens on the Indian calendar. The All India Chess Federation is the organiser, and the Delhi Chess Association is the state body behind the event.
+The combined prize fund puts it among the richest opens on the Indian calendar. The All India Chess Federation is the organiser, and the Delhi Chess Association is the state body behind the event.
 
 ## Reaching Indira Gandhi Sports Complex
 

@@ -31,14 +31,6 @@ faq:
     a: Emsphere, Emporium and EmQuartier all have restaurant floors and food halls. The sois off Sukhumvit, such as Soi 33 and Soi 39, are walkable, and Thonglor is one BTS stop east.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Concert_blue_lights.jpg/3840px-Concert_blue_lights.jpg
-  credit: 'Photo: Lemonade2806 / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Concert_blue_lights.jpg
-  focus:
-    x: 50
-    'y': 35
 ---
 
 ## Twenty-five years of "All Rise"

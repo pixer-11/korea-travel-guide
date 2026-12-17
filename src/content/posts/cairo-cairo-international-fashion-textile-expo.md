@@ -11,14 +11,6 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Cairo International Convention Center
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/f/f2/02024_0990_Fashion_in_2024.jpg
-  credit: 'Photo: Silar / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:02024_0990_Fashion_in_2024.jpg
-  focus:
-    x: 50
-    'y': 45
 gallery: []
 tags:
   - cairo
