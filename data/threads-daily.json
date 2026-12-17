@@ -148,30 +148,31 @@
     "hong-kong-standard-chartered-hong-kong-marathon",
     "marina-bay-singapore-skyline-view",
     "jakarta-enhypen-concert-in-jakarta",
-    "niagara-falls-white-water-walk"
+    "niagara-falls-white-water-walk",
+    "santa-maria-de-punilla-cosquin-rock-2027"
   ],
-  "lastSentDay": "2026-12-17",
+  "lastSentDay": "2026-12-18",
   "material": {
-    "day": "2026-12-17",
-    "slug": "niagara-falls-white-water-walk",
-    "title": "White Water Walk: Niagara Falls Travel Guide (4.6★)",
+    "day": "2026-12-18",
+    "slug": "santa-maria-de-punilla-cosquin-rock-2027",
+    "title": "Cosquín Rock 2027: Dates, Tickets & Venue (Santa María de Punilla)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-17-niagara-falls-white-water-walk-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-17-niagara-falls-white-water-walk-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-17-niagara-falls-white-water-walk-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-17-niagara-falls-white-water-walk-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-4.jpg"
     ],
-    "igCaption": "70 metres down through solid rock, then straight out to Niagara's wildest water — the Whirlpool Rapids, moving at 48 km/h and rated Class 6. No boat has ever run them, but you can walk right beside them.\n\n#WhiteWaterWalk #NiagaraFalls #Canada #travelguide #NiagaraParks\n📷 Photo: Robert Linsdell from St. Andrews, Canada / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: Foursquare user content (White Water Walk) (edited)",
-    "thOption": "The rapids here are rated Class 6 — meaning no boat can run them. Would you still want to stand just a few metres above that water?",
-    "link": "https://wanderatlasguides.com/posts/niagara-falls-white-water-walk/"
+    "igCaption": "Two days, one airfield, over 100 artists — Cosquín Rock 2027 hits Santa María de Punilla on February 6-7, with Jack Johnson, Divididos, Babasónicos and Los Fabulosos Cadillacs on the bill. Expect midsummer sun, late-night sets, and fernet con coca at every corner.\n\n#SantaMariadePunilla #Argentina #events #CosquinRock2027 #PunillaValley\n📷 Photo: Arianza1 / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Jmmuguerza / Wikimedia Commons (CC BY-SA 4.0) (edited)",
+    "thOption": "Fernet con coca, sets ending after midnight, and sleeping in Cosquín or Bialet Massé instead of Córdoba city — would you brave the Punilla Valley festival rhythm?",
+    "link": "https://wanderatlasguides.com/posts/santa-maria-de-punilla-cosquin-rock-2027/"
   },
   "social": {
-    "thDay": "2026-12-17",
-    "thId": "18125298623093805",
-    "igDay": "2026-12-16",
-    "igId": "18145740361624563",
-    "thSlug": "niagara-falls-white-water-walk",
-    "igSlug": "jakarta-enhypen-concert-in-jakarta",
+    "thDay": "2026-12-18",
+    "thId": "18117645821201891",
+    "igDay": "2026-12-18",
+    "igId": "17933562036185629",
+    "thSlug": "santa-maria-de-punilla-cosquin-rock-2027",
+    "igSlug": "santa-maria-de-punilla-cosquin-rock-2027",
     "history": [
       {
         "day": "2026-10-10",
@@ -1341,7 +1342,25 @@
         "day": "2026-12-11",
         "slug": "bangkok-jason-mraz-bangkok-2026",
         "thId": "17997021564064859",
-        "igId": "18138919489764998"
+        "igId": "18138919489764998",
+        "insights": {
+          "at": "2026-12-18",
+          "th": {
+            "views": 6,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-12",
@@ -1374,6 +1393,12 @@
         "day": "2026-12-17",
         "slug": "niagara-falls-white-water-walk",
         "thId": "18125298623093805"
+      },
+      {
+        "day": "2026-12-18",
+        "slug": "santa-maria-de-punilla-cosquin-rock-2027",
+        "thId": "18117645821201891",
+        "igId": "17933562036185629"
       }
     ]
   }
