@@ -1,64 +1,64 @@
 ---
 lang: es
 slug: new-delhi-delhi-international-open-chess-tournament
-srcHash: 'a2c364e6f568'
-title: 'Torneo Internacional Abierto de Ajedrez de Delhi: fechas, entradas y sede (Nueva Delhi)'
-description: Las fechas de la 22.ª edición del Torneo Internacional Abierto de Ajedrez de Delhi son del 21 al 28 de enero de 2027. La sede es el complejo deportivo Indira Gandhi, en Inder Prastha Estate, junto a ITO, en Nueva Delhi.
-quickAnswer: 'Las fechas de la 22.ª edición del Torneo Internacional Abierto de Ajedrez de Delhi son del 21 al 28 de enero de 2027. La sede es el complejo deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, junto a ITO, en Nueva Delhi. Se trata de un abierto válido para elo, dividido en las categorías A, B y C y dotado con ₹1,32,00,000 en premios. Los jugadores no compran entrada en taquilla: para participar hay que inscribirse con la organización.'
+srcHash: 'a04b3f228230'
+title: 'Abierto Internacional de Ajedrez de Delhi: fechas, entradas y sede (Nueva Delhi)'
+description: Las fechas de la 22.ª edición del Abierto Internacional de Ajedrez de Delhi son del 21 al 28 de enero de 2027. La sede es el Complejo Deportivo Indira Gandhi, situado en Inder Prastha Estate, cerca de ITO, en Nueva Delhi.
+quickAnswer: 'Las fechas de la 22.ª edición del Abierto Internacional de Ajedrez de Delhi (Delhi International Open Chess Tournament) son del 21 al 28 de enero de 2027. Todas las partidas se juegan en el Complejo Deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, cerca de ITO, en Nueva Delhi. Se trata de un abierto válido para el rating, dividido en las categorías A, B y C, cuya bolsa de premios lo sitúa entre los abiertos mejor dotados del calendario indio. Los jugadores no compran una entrada en la puerta: para participar, se inscriben con los organizadores.'
 faq:
-  - q: ¿Cuáles son las fechas del Torneo Internacional Abierto de Ajedrez de Delhi 2027?
-    a: Las fechas de la 22.ª edición son del 21 al 28 de enero de 2027. Las tres categorías se juegan en el complejo deportivo Indira Gandhi, en Nueva Delhi.
+  - q: ¿Cuáles son las fechas del Abierto Internacional de Ajedrez de Delhi 2027?
+    a: Las fechas de la 22.ª edición son del 21 al 28 de enero de 2027. Las tres categorías se juegan en el Complejo Deportivo Indira Gandhi, en Nueva Delhi.
   - q: ¿Dónde está exactamente la sede y cómo se llega?
-    a: El complejo deportivo Indira Gandhi (IG Stadium) se encuentra en Inder Prastha Estate, cerca de ITO y al lado de Raj Ghat. La parada más próxima es la estación Indraprastha, en la Línea Azul del metro de Delhi, a unos 10–15 minutos a pie. Otra opción es la estación ITO, en la Línea Violeta.
+    a: El Complejo Deportivo Indira Gandhi (IG Stadium) se encuentra en Inder Prastha Estate, cerca de ITO y junto a Raj Ghat. La parada más próxima es la estación de Indraprastha, en la línea Azul (Blue Line) del metro de Delhi, a unos 10–15 minutos a pie. Otra opción es la estación de ITO, en la línea Violeta (Violet Line).
   - q: ¿Hace falta entrada?
-    a: No es un espectáculo con venta de entradas, sino un torneo de competición. Los jugadores se inscriben con la organización en la categoría A, B o C. Las cuotas, los límites de elo y los plazos figuran en el reglamento del torneo publicado por la Asociación de Ajedrez de Delhi.
-  - q: ¿A cuánto asciende la bolsa de premios?
-    a: La bolsa total es de ₹1,32,00,000 y se reparte entre las categorías A, B y C.
+    a: Es un torneo de competición, no un espectáculo con venta de entradas. Los jugadores se inscriben con los organizadores en la categoría A, B o C. Las cuotas, los límites de rating y los plazos figuran en el reglamento del torneo de la Asociación de Ajedrez de Delhi.
+  - q: ¿Cuál es la bolsa de premios?
+    a: La bolsa de premios se reparte entre las categorías A, B y C, y sitúa este torneo entre los abiertos mejor dotados del calendario indio.
   - q: ¿Qué se puede visitar en los alrededores?
-    a: Raj Ghat queda pegado al complejo. Purana Qila está a un breve trayecto hacia el sur y, justo al oeste, se encuentran la Puerta de Delhi, Daryaganj y la Vieja Delhi.
+    a: Raj Ghat está junto al complejo. Purana Qila queda a un corto trayecto hacia el sur, y Delhi Gate, Daryaganj y la Vieja Delhi se encuentran muy cerca, hacia el oeste.
 ---
 
-## Ocho días, tres categorías y una sola sala
+## Ocho días, tres secciones y una sola sala
 
-Imagine hileras de mesas y, en cada una, un reloj entre dos jugadores en silencio. En eso consiste todo el espectáculo, y se repite durante ocho días. La edición de 2027 es la 22.ª del Torneo Internacional Abierto de Grandes Maestros de Delhi, y sus fechas son del 21 al 28 de enero de 2027.
+Imagine hileras de mesas y, en cada una, dos jugadores en silencio con un reloj entre ellos. Ese es todo el espectáculo, y se repite durante ocho días. La edición de 2027 es la 22.ª del Abierto Internacional de Grandes Maestros de Ajedrez de Delhi, y sus fechas son del 21 al 28 de enero de 2027.
 
-Los participantes se reparten en tres categorías según su elo:
+Los participantes se reparten en tres secciones según su rating:
 
-- **Categoría A**: es la de los grandes maestros. En ella, jugadores titulados de la India y del extranjero compiten por normas y por los premios más altos.
-- **Categoría B**: reúne a los jugadores de elo intermedio.
-- **Categoría C**: está pensada para jugadores de elo más bajo o en formación, y suele concentrar el grupo más numeroso de juveniles.
+- **Categoría A**: es la sección de grandes maestros, en la que jugadores titulados de la India y del extranjero se disputan normas y los premios más altos.
+- **Categoría B**: reúne a los jugadores con rating de nivel intermedio.
+- **Categoría C**: agrupa a los jugadores de rating más bajo y en formación; suele ser la sección con más juveniles.
 
-Con una bolsa conjunta de ₹1,32,00,000, figura entre los abiertos mejor dotados del calendario indio. La Federación de Ajedrez de toda la India (All India Chess Federation) organiza la prueba, y la Asociación de Ajedrez de Delhi (Delhi Chess Association) la respalda como organismo estatal.
+Gracias a la suma de sus premios, el torneo figura entre los abiertos mejor dotados del calendario indio. Lo organiza la Federación India de Ajedrez (All India Chess Federation), con el respaldo de la Asociación de Ajedrez de Delhi (Delhi Chess Association) como organismo estatal.
 
-## Cómo llegar al complejo deportivo Indira Gandhi
+## Cómo llegar al Complejo Deportivo Indira Gandhi
 
-La sede es el complejo deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, al que casi todo el mundo llama simplemente IG Stadium. Se construyó para los Juegos Asiáticos de 1982 y volvió a acoger competiciones en los Juegos de la Mancomunidad de 2010. Su pabellón cubierto es uno de los mayores del país.
+La sede es el Complejo Deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, al que casi todo el mundo llama simplemente IG Stadium. Se construyó para los Juegos Asiáticos de 1982 y volvió a acoger competiciones durante los Juegos de la Mancomunidad de 2010. Su pabellón cubierto es uno de los mayores del país.
 
-- **Metro**: la estación más cercana es Indraprastha, en la Línea Azul (ramal de Noida/Vaishali), a unos 10–15 minutos a pie.
-- **Alternativa**: la estación ITO, de la Línea Violeta, queda algo más al oeste.
-- **Carretera**: el complejo se encuentra en el tramo de la Ring Road contiguo a Raj Ghat. El cruce de ITO tiene fama de atascarse en las horas punta.
+- **Metro**: la estación más cercana es Indraprastha, en la línea Azul (Blue Line), ramal de Noida/Vaishali; desde allí hay unos 10–15 minutos a pie.
+- **Alternativa**: algo más al oeste queda la estación de ITO, en la línea Violeta (Violet Line).
+- **Por carretera**: el complejo da al tramo de la Ring Road que bordea Raj Ghat. En hora punta, el cruce de ITO es célebre por sus atascos.
 
 Los jugadores que vienen del extranjero suelen alojarse en zonas céntricas como Connaught Place o Paharganj, a pocas paradas de metro.
 
 ## En silencio junto a los tableros
 
-El público es invitado en una sala de juego en plena actividad, y se comporta como tal. El protocolo sigue las normas de la FIDE. Cerca de la zona de juego los teléfonos permanecen apagados, ya que un aparato que suene puede costarle la partida a un jugador. Los análisis se comentan en voz baja por los pasillos y nunca al lado de un tablero.
+En una sala de torneo en plena competición, el público es un invitado y se comporta como tal. Aquí rige la etiqueta ajedrecística de la FIDE. Cerca de la zona de juego los teléfonos permanecen apagados, ya que un aparato que suena puede costarle la partida a un jugador. Los análisis se hacen en voz baja y en los pasillos, nunca al lado de un tablero.
 
-- Los espectadores guardan distancia con las mesas y no se inclinan sobre una partida en curso.
-- Nadie hace gestos ni comenta una posición, ni siquiera tras un error garrafal.
-- No se permite el flash, y la organización suele limitar las fotos a los primeros minutos de cada ronda.
-- Los primeros tableros de la categoría A atraen al grupo de curiosos más compacto, así que los habituales suelen pasearse entre los tableros inferiores, donde se ve mejor.
+- El público guarda distancia con las mesas y no se inclina sobre las partidas en curso.
+- Nadie hace gestos ni comenta una posición, ni siquiera después de un error garrafal.
+- No se permite el flash; además, los organizadores suelen restringir las fotos a los primeros minutos de cada ronda.
+- Alrededor de los primeros tableros de la categoría A se forma el corrillo más denso, de modo que los habituales prefieren pasearse entre los tableros inferiores, donde se ve mejor.
 
-Una partida clásica puede durar cuatro horas o más. Por eso, la mayoría de los visitantes sigue la apertura y el medio juego, sale un rato y regresa para los apuros de tiempo. Las cuotas, los límites de elo y los plazos de inscripción de cada categoría figuran en el reglamento del torneo que publica la Asociación de Ajedrez de Delhi.
+Una partida clásica puede durar cuatro horas o más. Por eso, la mayoría de los visitantes sigue la apertura y el medio juego, sale un rato y regresa para los apuros de tiempo finales. Las cuotas, los límites de rating y los plazos de inscripción de cada categoría figuran en el reglamento del torneo publicado por la Asociación de Ajedrez de Delhi.
 
-## Aire de enero, niebla y lugares cercanos
+## Clima de enero, niebla y lugares cercanos
 
-A finales de enero, Delhi amanece fría, las tardes son destempladas y la niebla suele ser espesa. Como es habitual que retrase los primeros vuelos y los trenes nocturnos, los jugadores extranjeros suelen reservarse un día de margen al planificar su llegada. En invierno la calidad del aire acostumbra a ser mala, y muchos visitantes habituales llevan mascarilla para el trayecto a pie desde el metro.
+A finales de enero, en Delhi las mañanas son frías, las noches también y la niebla suele ser espesa. Como los vuelos de primera hora y los trenes nocturnos se retrasan con frecuencia por ese motivo, los jugadores extranjeros suelen llegar con un día de margen. En invierno la calidad del aire acostumbra a ser mala, y muchos visitantes habituales llevan mascarilla para el trayecto a pie desde el metro.
 
-Entre ronda y ronda, merece la pena dar un breve paseo por la zona:
+Entre ronda y ronda, merece la pena dar un breve paseo por los alrededores:
 
 - **Raj Ghat**, el memorial de Gandhi a orillas del Yamuna, está justo al lado.
 - **Purana Qila**, el Fuerte Viejo del siglo XVI, queda a pocos minutos al sur en mototaxi.
-- **La Puerta de Delhi y Daryaganj** se encuentran justo al oeste y, más allá, empiezan las callejuelas de la Vieja Delhi.
+- **Delhi Gate y Daryaganj** se encuentran muy cerca, hacia el oeste, y más allá empiezan las callejuelas de la Vieja Delhi.
 
-Los puestos de paratha y los mostradores de té chai que rodean ITO dan de comer a los jugadores que prefieren no pasar por la cantina de la sede. Tras la última ronda, lo habitual es celebrar un buen resultado en las calles gastronómicas de la Vieja Delhi.
+Quienes no comen en la cantina de la sede recurren a los puestos de parathas y de chai que rodean ITO. Tras la última ronda, lo habitual es celebrar un buen resultado en las calles gastronómicas de la Vieja Delhi.

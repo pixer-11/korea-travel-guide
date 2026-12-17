@@ -44252,5 +44252,61 @@
   "registerBreak": false,
   "worst": "行程安排要围绕演出时间表来定。",
   "at": "2026-12-17T07:35:56.079Z"
+ },
+ "es/new-delhi-delhi-international-open-chess-tournament": {
+  "hash": "be2cc1a0cf83",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "En una sala de torneo en plena competición, el público es un invitado y se comp",
+  "at": "2026-12-17T08:26:29.028Z"
+ },
+ "es/sapporo-algs-2027-championship-apex-legends": {
+  "hash": "6e2c09a5a4a2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Colarse o guardar sitio a amigos que llegan más tarde",
+  "at": "2026-12-17T08:26:29.723Z"
+ },
+ "ja/new-delhi-delhi-international-open-chess-tournament": {
+  "hash": "06cfb0509f64",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "観客はあくまで、対局が進む会場にお邪魔している立場であり、皆それをわきまえて振る舞います。",
+  "at": "2026-12-17T08:26:32.976Z"
+ },
+ "ja/sapporo-algs-2027-championship-apex-legends": {
+  "hash": "ec46033fa17c",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-17T08:26:42.668Z"
+ },
+ "ko/new-delhi-delhi-international-open-chess-tournament": {
+  "hash": "ef7f2c4eb219",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "대회장 구내식당을 건너뛰는 선수들은 ITO 주변의 파라타 노점과 짜이 가게에서 끼니를 해결합니다.",
+  "at": "2026-12-17T08:26:43.844Z"
+ },
+ "ko/sapporo-algs-2027-championship-apex-legends": {
+  "hash": "58f1af8bf193",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-17T08:26:44.453Z"
+ },
+ "zh/new-delhi-delhi-international-open-chess-tournament": {
+  "hash": "0de3613456ca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "观众在这里是正在比赛的大厅里的客人，言行举止自然也要守规矩。",
+  "at": "2026-12-17T08:26:45.271Z"
+ },
+ "zh/sapporo-algs-2027-championship-apex-legends": {
+  "hash": "f9dca4b1684a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "有经验的观众通常会带上这些：防滑靴：札幌的人行道一旦结冰，就会一直冻着",
+  "at": "2026-12-17T08:26:46.284Z"
  }
 }
