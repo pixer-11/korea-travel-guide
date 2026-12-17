@@ -44196,5 +44196,61 @@
   "registerBreak": false,
   "worst": "画师采用凸起的贴金工艺，哪怕只有一点光线照进来，也能闪闪发亮。",
   "at": "2026-12-16T07:31:39.669Z"
+ },
+ "es/kuantan-teluk-cempedak-beach": {
+  "hash": "5c67defac0c4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "toma cualquier bolsa de plástico por un almuerzo a domicilio",
+  "at": "2026-12-17T07:35:35.786Z"
+ },
+ "es/marina-bay-spectra-a-light-water-show": {
+  "hash": "0b1d4e9a201e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Conviene organizarse en función del horario, que por ahora es el siguiente:",
+  "at": "2026-12-17T07:35:36.887Z"
+ },
+ "ja/kuantan-teluk-cempedak-beach": {
+  "hash": "b5550b75e3a0",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-17T07:35:37.760Z"
+ },
+ "ja/marina-bay-spectra-a-light-water-show": {
+  "hash": "e6197841d877",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-17T07:35:44.818Z"
+ },
+ "ko/kuantan-teluk-cempedak-beach": {
+  "hash": "6fdcc800a9f9",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-17T07:35:45.453Z"
+ },
+ "ko/marina-bay-spectra-a-light-water-show": {
+  "hash": "36ff98f03168",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "규모가 크고 거리낌 없이 극적인 공연입니다.",
+  "at": "2026-12-17T07:35:51.535Z"
+ },
+ "zh/kuantan-teluk-cempedak-beach": {
+  "hash": "7d804c3ed871",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "走上马路去吃饭时，大多数人会套一件T恤或围上纱笼，把身体遮一遮才是尊重当地的做法。",
+  "at": "2026-12-17T07:35:55.041Z"
+ },
+ "zh/marina-bay-spectra-a-light-water-show": {
+  "hash": "1ada0d60972a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "行程安排要围绕演出时间表来定。",
+  "at": "2026-12-17T07:35:56.079Z"
  }
 }

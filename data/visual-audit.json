@@ -22081,6 +22081,12 @@
   "reason": "publish gate: Museum sign with building visible, representative hero shot",
   "at": "2026-09-19T07:42:52.795Z"
  },
+ "kuantan-teluk-cempedak-beach\u0001https://fastly.4sqi.net/img/general/original/5300637_8VIFznhKdaw4soOUH0BNzgbNV_V1DfPbB3MOVc164p4.jpg": {
+  "slug": "kuantan-teluk-cempedak-beach",
+  "verdict": "MATCH",
+  "reason": "publish gate: Beach sand and forest, plausible representative view",
+  "at": "2026-12-17T07:28:20.870Z"
+ },
  "kuching-borneo-cultures-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Borneo_Cultures_Museum_view_from_the_backyard_garden.jpg/1920px-Borneo_Cultures_Museum_view_from_the_backyard_garden.jpg": {
   "slug": "kuching-borneo-cultures-museum",
   "verdict": "MATCH",
@@ -26322,6 +26328,12 @@
   "verdict": "MATCH",
   "reason": "Infinity pool overlooking Marina Bay skyline",
   "at": "2026-07-25T02:46:33.959Z"
+ },
+ "marina-bay-spectra-a-light-water-show\u0001https://fastly.4sqi.net/img/general/original/42922331_RFIbBViclLTKseAGfEflcfw5_RGc9C-11cl-NQXamnU.jpg": {
+  "slug": "marina-bay-spectra-a-light-water-show",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lit light-and-water show with Marina Bay skyline visible",
+  "at": "2026-12-17T07:28:20.938Z"
  },
  "maromme-french-snooker-championship-u18-u21-maromme\u0001https://upload.wikimedia.org/wikipedia/commons/0/0c/Snooker_Nations_2018-19.png": {
   "slug": "maromme-french-snooker-championship-u18-u21-maromme",
