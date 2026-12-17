@@ -2,7 +2,7 @@
 title: 'Dim Dim Sum: Where to Eat in Mong Kok (4.0★)'
 description: >-
   Dim Dim Sum on Tung Choi Street is a mid-range, all-day dim sum spot in the
-  thick of Mong Kok, open 10am–midnight daily. 4.0★ (3,455 reviews) — what
+  thick of Mong Kok, open 10am–midnight daily. 4.0★ (3,545 reviews) — what
   visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
@@ -30,8 +30,8 @@ place:
   name: Dim Dim Sum Mong Kok
   address: '106號 Tung Choi St, Mong Kok, Kowloon, Hong Kong'
   rating: 4
-  userRatingsTotal: 3455
-  priceLevel: 2
+  userRatingsTotal: 3545
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=11339287955734934584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -104,7 +104,7 @@ faq:
       for sharing among 2-3 people.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 ## Why Dim Dim Sum, and why here

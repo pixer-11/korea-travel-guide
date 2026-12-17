@@ -1,45 +1,53 @@
 ---
-title: "Lingnan Garden: Mong Kok Travel Guide (4.3★)"
-description: "Lingnan Garden sits in Lai Chi Kok, a short ride from central Mong Kok, and it's a public garden built around a lotus pond, pavilions and a small waterfall rather than a temple or market. 4.3★ (2,331 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Mong Kok"
-category: "attraction"
-pubDate: "2026-09-10T07:38:09.401Z"
+title: 'Lingnan Garden: Mong Kok Travel Guide (4.3★)'
+description: >-
+  Lingnan Garden sits in Lai Chi Kok, a short ride from central Mong Kok, and
+  it's a public garden built around a lotus pond, pavilions and a small
+  waterfall rather than a temple or market. 4.3★ (2,347 reviews) — what visitors
+  say, hours, and tips.
+country: Hong Kong
+region: Mong Kok
+category: attraction
+pubDate: '2026-09-10T07:38:09.401Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Lai_Chi_Kok_Park%2C_Lingnan_Garden%2C_Chess_Board_%28Hong_Kong%29.jpg"
-  credit: "Photo: Mk2010 / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Lai_Chi_Kok_Park,_Lingnan_Garden,_Chess_Board_(Hong_Kong).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/9/9d/Lai_Chi_Kok_Park%2C_Lingnan_Garden%2C_Chess_Board_%28Hong_Kong%29.jpg
+  credit: 'Photo: Mk2010 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Lai_Chi_Kok_Park,_Lingnan_Garden,_Chess_Board_(Hong_Kong).jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/6263366_rCxHlcxQSOR5CBr-kq8geoqHqVxVHGF_yi7ZOG0GSjQ.jpg"
-    credit: "Photo: Foursquare user content (Lingnan Garden (嶺南之風))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/50ded5bee4b028f652874509"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/6263366_rCxHlcxQSOR5CBr-kq8geoqHqVxVHGF_yi7ZOG0GSjQ.jpg
+    credit: 'Photo: Foursquare user content (Lingnan Garden (嶺南之風))'
+    license: foursquare
+    source: 'https://foursquare.com/v/50ded5bee4b028f652874509'
 place:
-  id: "ChIJf41i61T_AzQR98vqG688Pf8"
-  name: "Lingnan Garden"
-  address: "Lai Chi Kok, Kowloon, Hong Kong"
+  id: ChIJf41i61T_AzQR98vqG688Pf8
+  name: Lingnan Garden
+  address: 'Lai Chi Kok, Kowloon, Hong Kong'
   rating: 4.3
-  userRatingsTotal: 2331
-  googleMapsUrl: "https://maps.google.com/?cid=18391923176036289527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 2347
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18391923176036289527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.3345144
   lng: 114.13929060000001
-  phone: "+852 2307 0429"
+  phone: +852 2307 0429
   openingHours:
-    - "Monday: 7:00 AM – 11:00 PM"
-    - "Tuesday: 7:00 AM – 11:00 PM"
-    - "Wednesday: 7:00 AM – 11:00 PM"
-    - "Thursday: 7:00 AM – 11:00 PM"
-    - "Friday: 7:00 AM – 11:00 PM"
-    - "Saturday: 7:00 AM – 11:00 PM"
-    - "Sunday: 7:00 AM – 11:00 PM"
+    - 'Monday: 7:00 AM – 11:00 PM'
+    - 'Tuesday: 7:00 AM – 11:00 PM'
+    - 'Wednesday: 7:00 AM – 11:00 PM'
+    - 'Thursday: 7:00 AM – 11:00 PM'
+    - 'Friday: 7:00 AM – 11:00 PM'
+    - 'Saturday: 7:00 AM – 11:00 PM'
+    - 'Sunday: 7:00 AM – 11:00 PM'
   busyness:
-    updated: 2026-09-10
+    updated: 2026-09-10T00:00:00.000Z
     weekdayQuiet:
       - 20
       - 21
@@ -56,24 +64,44 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_386650383836477176383952517a415f543136693134664a496843"
+    venueId: ven_386650383836477176383952517a415f543136693134664a496843
 tags:
-  - "mong kok"
-  - "park"
-quickAnswer: "Lingnan Garden sits in Lai Chi Kok, a short ride from central Mong Kok, and it's a public garden built around a lotus pond, pavilions and a small waterfall rather than a temple or market. It's open daily from 7am to 11pm, and the calmest stretch is 8pm to 11pm on weekdays or 9pm to 11pm on weekends, well after the 11am–7pm crowd. Budget 30 to 45 minutes; it's free to enter."
+  - mong kok
+  - park
+quickAnswer: >-
+  Lingnan Garden sits in Lai Chi Kok, a short ride from central Mong Kok, and
+  it's a public garden built around a lotus pond, pavilions and a small
+  waterfall rather than a temple or market. It's open daily from 7am to 11pm,
+  and the calmest stretch is 8pm to 11pm on weekdays or 9pm to 11pm on weekends,
+  well after the 11am–7pm crowd. Budget 30 to 45 minutes; it's free to enter.
 faq:
-  - q: "Where exactly is Lingnan Garden and how do I get there from central Mong Kok?"
-    a: "It's in Lai Chi Kok, a few MTR stops from Mong Kok on the Tsuen Wan line. Get off at Lai Chi Kok station and walk a short distance toward Lai Chi Kok Park, where the garden sits."
-  - q: "Is there an entrance fee?"
-    a: "No, it's a free public garden with no ticket booth or gate fee, open daily from 7am to 11pm."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays from 8pm to 11pm and weekends from 9pm to 11pm are the calmest windows. Avoid weekends between 11am and 7pm, when it's busiest."
-  - q: "When do the lotus flowers bloom?"
-    a: "Roughly June through September, with flowers open in the morning and closed by early afternoon, so a morning visit in those months shows the best bloom."
-  - q: "How long should I plan for a visit?"
-    a: "About 30 to 45 minutes covers the garden itself; add extra time if you want to walk the connected Lai Chi Kok Park as well."
+  - q: >-
+      Where exactly is Lingnan Garden and how do I get there from central Mong
+      Kok?
+    a: >-
+      It's in Lai Chi Kok, a few MTR stops from Mong Kok on the Tsuen Wan line.
+      Get off at Lai Chi Kok station and walk a short distance toward Lai Chi
+      Kok Park, where the garden sits.
+  - q: Is there an entrance fee?
+    a: >-
+      No, it's a free public garden with no ticket booth or gate fee, open daily
+      from 7am to 11pm.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays from 8pm to 11pm and weekends from 9pm to 11pm are the calmest
+      windows. Avoid weekends between 11am and 7pm, when it's busiest.
+  - q: When do the lotus flowers bloom?
+    a: >-
+      Roughly June through September, with flowers open in the morning and
+      closed by early afternoon, so a morning visit in those months shows the
+      best bloom.
+  - q: How long should I plan for a visit?
+    a: >-
+      About 30 to 45 minutes covers the garden itself; add extra time if you
+      want to walk the connected Lai Chi Kok Park as well.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 
 Lingnan Garden doesn't try to compete with the neon and noise a few MTR stops away in Mong Kok proper. It's a walled municipal garden in Lai Chi Kok, built in the southern Chinese "Lingnan" garden style, with whitewashed pavilions, moon gates and a pond thick with lotus leaves that pokes up out of the surrounding housing blocks like someone pressed pause on the district.

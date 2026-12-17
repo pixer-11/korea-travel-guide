@@ -1,44 +1,52 @@
 ---
-title: "Hamarikyu Gardens: Tokyo Travel Guide (4.5★)"
-description: "Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open daily 9am to 5pm. 4.5★ (12,635 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Tokyo"
-category: "attraction"
-pubDate: "2026-09-11T07:47:36.736Z"
+title: 'Hamarikyu Gardens: Tokyo Travel Guide (4.5★)'
+description: >-
+  Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden
+  on Tokyo Bay, open daily 9am to 5pm. 4.5★ (13,180 reviews) — what visitors
+  say, hours, and tips.
+country: Japan
+region: Tokyo
+category: attraction
+pubDate: '2026-09-11T07:47:36.736Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Hamarikyu_Garden_as_seen_from_Shiodome.jpg/1920px-Hamarikyu_Garden_as_seen_from_Shiodome.jpg"
-  credit: "Photo: Wikimedia Commons contributor / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Hamarikyu_Garden_as_seen_from_Shiodome.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Hamarikyu_Garden_as_seen_from_Shiodome.jpg/1920px-Hamarikyu_Garden_as_seen_from_Shiodome.jpg
+  credit: 'Photo: Wikimedia Commons contributor / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Hamarikyu_Garden_as_seen_from_Shiodome.jpg
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Hamarikyu_Gardens%2C_Tokyo_%286290095832%29.jpg/3840px-Hamarikyu_Gardens%2C_Tokyo_%286290095832%29.jpg"
-    credit: "Photo: Bryan Ledgard / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Hamarikyu_Gardens,_Tokyo_(6290095832).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Hamarikyu_Gardens%2C_Tokyo_%286290095832%29.jpg/3840px-Hamarikyu_Gardens%2C_Tokyo_%286290095832%29.jpg
+    credit: 'Photo: Bryan Ledgard / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Hamarikyu_Gardens,_Tokyo_(6290095832).jpg
 place:
-  id: "ChIJwfegutyLGGARGjiY-L2eSps"
-  name: "Hamarikyu Gardens"
-  address: "1-1 Hamarikyūteien, Chuo City, Tokyo 104-0046, Japan"
+  id: ChIJwfegutyLGGARGjiY-L2eSps
+  name: Hamarikyu Gardens
+  address: '1-1 Hamarikyūteien, Chuo City, Tokyo 104-0046, Japan'
   rating: 4.5
-  userRatingsTotal: 12635
-  googleMapsUrl: "https://maps.google.com/?cid=11189930762912151578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 13180
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11189930762912151578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.6596559
   lng: 139.7634091
-  phone: "+81 3-3541-0200"
+  phone: +81 3-3541-0200
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-11
+    updated: 2026-09-11T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 16
@@ -50,24 +58,41 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_73705365324c2d59696a47524147474c797475676566774a496843"
+    venueId: ven_73705365324c2d59696a47524147474c797475676566774a496843
 tags:
-  - "tokyo"
-  - "park"
-quickAnswer: "Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open daily 9am to 5pm. Weekdays are quiet throughout; on weekends go between 9am and 11am, since 12pm–4pm draws the biggest crowds. Budget 60–90 minutes, more if you stop at the teahouse."
+  - tokyo
+  - park
+quickAnswer: >-
+  Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden
+  on Tokyo Bay, open daily 9am to 5pm. Weekdays are quiet throughout; on
+  weekends go between 9am and 11am, since 12pm–4pm draws the biggest crowds.
+  Budget 60–90 minutes, more if you stop at the teahouse.
 faq:
-  - q: "How do I get to Hamarikyu Gardens?"
-    a: "Walk about 10 minutes from Shiodome or Shimbashi stations (Yurikamome, Ginza, or Toei Asakusa lines), or take the Sumida River water bus from Asakusa, which docks inside the garden."
-  - q: "What is the quietest time to visit?"
-    a: "Weekdays are calm any time during the 9am–5pm opening hours. On weekends, arrive between 9am and 11am; 12pm–4pm is the busiest stretch."
-  - q: "How long should I plan to spend there?"
-    a: "Roughly 60–90 minutes for a full loop of the garden, longer if you stop at the Nakajima teahouse for matcha."
-  - q: "Is there an entrance fee?"
-    a: "Yes, a small entry fee applies since it's managed as a formal garden rather than a free city park; check the current price before you go, as it can change."
-  - q: "What's nearby to combine with the visit?"
-    a: "Tsukiji Outer Market is a short walk north, and the water bus connects onward to Asakusa for a half-day itinerary."
+  - q: How do I get to Hamarikyu Gardens?
+    a: >-
+      Walk about 10 minutes from Shiodome or Shimbashi stations (Yurikamome,
+      Ginza, or Toei Asakusa lines), or take the Sumida River water bus from
+      Asakusa, which docks inside the garden.
+  - q: What is the quietest time to visit?
+    a: >-
+      Weekdays are calm any time during the 9am–5pm opening hours. On weekends,
+      arrive between 9am and 11am; 12pm–4pm is the busiest stretch.
+  - q: How long should I plan to spend there?
+    a: >-
+      Roughly 60–90 minutes for a full loop of the garden, longer if you stop at
+      the Nakajima teahouse for matcha.
+  - q: Is there an entrance fee?
+    a: >-
+      Yes, a small entry fee applies since it's managed as a formal garden
+      rather than a free city park; check the current price before you go, as it
+      can change.
+  - q: What's nearby to combine with the visit?
+    a: >-
+      Tsukiji Outer Market is a short walk north, and the water bus connects
+      onward to Asakusa for a half-day itinerary.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 ## What you're actually looking at
 

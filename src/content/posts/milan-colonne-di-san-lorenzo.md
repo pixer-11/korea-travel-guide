@@ -1,9 +1,9 @@
 ---
-title: 'Colonne di San Lorenzo: Milan Travel Guide (4.5★)'
+title: 'Colonne di San Lorenzo: Milan Travel Guide (4.4★)'
 description: >-
   The Colonne di San Lorenzo are 16 Roman marble columns standing on Corso di
   Porta Ticinese, right in front of the Basilica di San Sant'Eusorgio, open
-  around the clock since they're an open-air street monument. 4.5★ (518 reviews)
+  around the clock since they're an open-air street monument. 4.4★ (738 reviews)
   — what visitors say, hours, and tips.
 country: Italy
 region: Milan
@@ -27,8 +27,8 @@ place:
   id: ChIJpQh7KgDDhkcRMFvvPUBrAF0
   name: Colonne di San Lorenzo
   address: 'Corso di Porta Ticinese, 20123 Milano MI, Italy'
-  rating: 4.5
-  userRatingsTotal: 518
+  rating: 4.4
+  userRatingsTotal: 738
   googleMapsUrl: >-
     https://maps.google.com/?cid=6701474169188473648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       little park, and the Navigli canal district a few minutes' walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 ## Why go

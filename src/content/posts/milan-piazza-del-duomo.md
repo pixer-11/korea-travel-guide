@@ -26,7 +26,7 @@ place:
   name: Piazza del Duomo
   address: 'P.za del Duomo, 20123 Milano MI, Italy'
   rating: 4.8
-  userRatingsTotal: 15557
+  userRatingsTotal: 16578
   googleMapsUrl: >-
     https://maps.google.com/?cid=17563498596655034560&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       La Scala opera house a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 ## Why go

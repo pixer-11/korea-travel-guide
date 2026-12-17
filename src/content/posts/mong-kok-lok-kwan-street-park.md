@@ -3,7 +3,7 @@ title: 'Lok Kwan Street Park: Mong Kok Travel Guide (4.0★)'
 description: >-
   Lok Kwan Street Park is a small, unglamorous neighbourhood park in Tai Kok
   Tsui, a few minutes' walk from Mong Kok proper — good for a 20-30 minute
-  breather between markets, not a headline sight. 4.0★ (346 reviews) — what
+  breather between markets, not a headline sight. 4.0★ (349 reviews) — what
   visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
@@ -22,7 +22,7 @@ place:
   name: Lok Kwan Street Park
   address: '25 Lok Kwan Street Mong Kok, Tai Kok Tsui, Kowloon, Hong Kong'
   rating: 4
-  userRatingsTotal: 346
+  userRatingsTotal: 349
   googleMapsUrl: >-
     https://maps.google.com/?cid=1669971228325301644&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       streets.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 ## Why bother with a park called "Lok Kwan Street"
 

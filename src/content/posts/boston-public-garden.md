@@ -3,7 +3,7 @@ title: 'Public Garden: Boston Travel Guide (4.8★)'
 description: >-
   The Public Garden in Boston's Back Bay/Beacon Hill area is the country's
   oldest public botanical garden, laid out in 1837 next to Boston Common, and
-  it's busiest on weekends from 11am to 8pm. 4.8★ (18,909 reviews) — what
+  it's busiest on weekends from 11am to 8pm. 4.8★ (19,193 reviews) — what
   visitors say, hours, and tips.
 country: United States
 region: Boston
@@ -31,7 +31,7 @@ place:
   name: Public Garden
   address: 'Boston, MA 02116, USA'
   rating: 4.8
-  userRatingsTotal: 18909
+  userRatingsTotal: 19193
   googleMapsUrl: >-
     https://maps.google.com/?cid=14688348396492089089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,7 +100,7 @@ faq:
       visited together as one continuous walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 Cross Charles Street from Boston Common and the ground changes under your feet. Boston Common is trampled grass and open lawn; the Public Garden, laid out in 1837 as the first public botanical garden in the United States, is curving gravel paths, cast-iron fencing and beds that are actually planted on a schedule, tulips in spring, cannas and salvia by midsummer.
 

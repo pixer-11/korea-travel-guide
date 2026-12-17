@@ -1,45 +1,53 @@
 ---
-title: "Catedral de Segovia: Travel Guide (4.7★)"
-description: "The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor, its honey-colored spires visible from most approach roads into the city. 4.7★ (26,246 reviews) — what visitors say, hours, and tips."
-country: "Spain"
-region: "Segovia"
-category: "attraction"
-pubDate: "2026-09-11T07:45:16.265Z"
+title: 'Catedral de Segovia: Travel Guide (4.7★)'
+description: >-
+  The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor,
+  its honey-colored spires visible from most approach roads into the city. 4.7★
+  (27,046 reviews) — what visitors say, hours, and tips.
+country: Spain
+region: Segovia
+category: attraction
+pubDate: '2026-09-11T07:45:16.265Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg/3840px-Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg"
-  credit: "Photo: Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg/3840px-Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg
+  credit: 'Photo: Carlos Delgado / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Catedral_de_Santa_Mar%C3%ADa_de_Segovia_-_01.jpg
+  via: act
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Catedral%2C_Segovia%2C_Espa%C3%B1a%2C_2024-06-14%2C_DD_36-38_HDR.jpg/3840px-Catedral%2C_Segovia%2C_Espa%C3%B1a%2C_2024-06-14%2C_DD_36-38_HDR.jpg"
-    credit: "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Catedral,_Segovia,_Espa%C3%B1a,_2024-06-14,_DD_36-38_HDR.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Catedral%2C_Segovia%2C_Espa%C3%B1a%2C_2024-06-14%2C_DD_36-38_HDR.jpg/3840px-Catedral%2C_Segovia%2C_Espa%C3%B1a%2C_2024-06-14%2C_DD_36-38_HDR.jpg
+    credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Catedral,_Segovia,_Espa%C3%B1a,_2024-06-14,_DD_36-38_HDR.jpg
 place:
-  id: "ChIJWTuwrsY-QQ0RB4jqJkSxspo"
-  name: "Catedral de Segovia"
-  address: "C. Marqués del Arco, 1, 40001 Segovia, Spain"
+  id: ChIJWTuwrsY-QQ0RB4jqJkSxspo
+  name: Catedral de Segovia
+  address: 'C. Marqués del Arco, 1, 40001 Segovia, Spain'
   rating: 4.7
-  userRatingsTotal: 26246
-  googleMapsUrl: "https://maps.google.com/?cid=11147166933964195847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 27046
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11147166933964195847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 40.9502161
   lng: -4.1253059
-  phone: "+34 921 46 22 05"
+  phone: +34 921 46 22 05
   openingHours:
-    - "Monday: 9:00 AM – 9:30 PM"
-    - "Tuesday: 9:00 AM – 9:30 PM"
-    - "Wednesday: 9:00 AM – 9:30 PM"
-    - "Thursday: 9:00 AM – 9:30 PM"
-    - "Friday: 9:00 AM – 9:30 PM"
-    - "Saturday: 9:00 AM – 9:30 PM"
-    - "Sunday: 1:30 – 9:30 PM"
+    - 'Monday: 9:00 AM – 9:30 PM'
+    - 'Tuesday: 9:00 AM – 9:30 PM'
+    - 'Wednesday: 9:00 AM – 9:30 PM'
+    - 'Thursday: 9:00 AM – 9:30 PM'
+    - 'Friday: 9:00 AM – 9:30 PM'
+    - 'Saturday: 9:00 AM – 9:30 PM'
+    - 'Sunday: 1:30 – 9:30 PM'
   busyness:
-    updated: 2026-09-11
+    updated: 2026-09-11T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
@@ -59,24 +67,41 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_6f707378536b4a716a3442523051512d597372777554574a496843"
+    venueId: ven_6f707378536b4a716a3442523051512d597372777554574a496843
 tags:
-  - "segovia"
-  - "historic site"
-quickAnswer: "The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor, its honey-colored spires visible from most approach roads into the city. It's open 9am–9:30pm Monday through Saturday and 1:30–9:30pm Sunday, and weekends get busy from noon onward, so an early or Sunday-afternoon visit is calmer. Budget 45 minutes to an hour for the nave, cloister and chapels."
+  - segovia
+  - historic site
+quickAnswer: >-
+  The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor,
+  its honey-colored spires visible from most approach roads into the city. It's
+  open 9am–9:30pm Monday through Saturday and 1:30–9:30pm Sunday, and weekends
+  get busy from noon onward, so an early or Sunday-afternoon visit is calmer.
+  Budget 45 minutes to an hour for the nave, cloister and chapels.
 faq:
-  - q: "Where exactly is the cathedral and what's the nearest landmark?"
-    a: "It faces Plaza Mayor in Segovia's old town, at C. Marqués del Arco, 1. It's a short walk from the Alcázar at one end of the old town and the Roman aqueduct at the other."
-  - q: "What are the opening hours?"
-    a: "9:00 AM–9:30 PM Monday through Saturday, and 1:30 PM–9:30 PM on Sundays. Confirm hours haven't changed for holidays before visiting."
-  - q: "When is it quietest?"
-    a: "Any time within the 9am–9pm window on weekdays or weekends is relatively calm. Avoid Saturday and Sunday from noon onward, when crowds peak."
-  - q: "How long should I plan for the visit?"
-    a: "45 minutes to an hour covers the nave, chapels, cloister and small museum. Add 30–45 minutes if you also do the tower climb."
-  - q: "Is the tower climb included in the regular ticket?"
-    a: "No, it's typically a separate ticket with timed entry slots. Ask at the ticket booth for current tower schedule and pricing."
+  - q: Where exactly is the cathedral and what's the nearest landmark?
+    a: >-
+      It faces Plaza Mayor in Segovia's old town, at C. Marqués del Arco, 1.
+      It's a short walk from the Alcázar at one end of the old town and the
+      Roman aqueduct at the other.
+  - q: What are the opening hours?
+    a: >-
+      9:00 AM–9:30 PM Monday through Saturday, and 1:30 PM–9:30 PM on Sundays.
+      Confirm hours haven't changed for holidays before visiting.
+  - q: When is it quietest?
+    a: >-
+      Any time within the 9am–9pm window on weekdays or weekends is relatively
+      calm. Avoid Saturday and Sunday from noon onward, when crowds peak.
+  - q: How long should I plan for the visit?
+    a: >-
+      45 minutes to an hour covers the nave, chapels, cloister and small museum.
+      Add 30–45 minutes if you also do the tower climb.
+  - q: Is the tower climb included in the regular ticket?
+    a: >-
+      No, it's typically a separate ticket with timed entry slots. Ask at the
+      ticket booth for current tower schedule and pricing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 ## What you're looking at
 

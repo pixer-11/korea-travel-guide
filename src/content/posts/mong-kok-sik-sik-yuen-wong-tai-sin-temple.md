@@ -3,7 +3,7 @@ title: 'Sik Sik Yuen Wong Tai Sin Temple: Mong Kok Travel Guide'
 description: >-
   Sik Sik Yuen Wong Tai Sin Temple sits not in Mong Kok proper but a few MTR
   stops away in Wong Tai Sin district, Kowloon, reachable directly from Wong Tai
-  Sin Station on the Kwun Tong Line. 4.3★ (6,644 reviews) — what visitors say,
+  Sin Station on the Kwun Tong Line. 4.3★ (6,785 reviews) — what visitors say,
   hours, and tips.
 country: Hong Kong
 region: Mong Kok
@@ -21,16 +21,19 @@ heroImage:
     x: 55
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/7073601_REsbs9a4o86xD3AE-IMPmVDg6UVPYCcR9f30ig2nH3w.jpg"
-    credit: "Photo: Foursquare user content (Sik Sik Yuen Wong Tai Sin Temple (嗇色園黃大仙祠))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b0588d2f964a52092db22e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/7073601_REsbs9a4o86xD3AE-IMPmVDg6UVPYCcR9f30ig2nH3w.jpg
+    credit: >-
+      Photo: Foursquare user content (Sik Sik Yuen Wong Tai Sin Temple
+      (嗇色園黃大仙祠))
+    license: foursquare
+    source: 'https://foursquare.com/v/4b0588d2f964a52092db22e3'
 place:
   id: ChIJPyxIxtgGBDQRzvn_sxhWkTU
   name: Sik Sik Yuen Wong Tai Sin Temple
   address: 'Hong Kong, Kowloon, Chuk Un, 竹園村二號'
   rating: 4.3
-  userRatingsTotal: 6644
+  userRatingsTotal: 6785
   googleMapsUrl: >-
     https://maps.google.com/?cid=3859961019732326862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +96,7 @@ faq:
       before you go, as these can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 Most guides file this temple under Mong Kok because that's the nearest name international visitors recognize, but the address is really Chuk Un, in Wong Tai Sin district, one MTR stop past Mong Kok on the Kwun Tong Line. Exit B2 at Wong Tai Sin Station puts you almost directly under the main gate. You won't mistake it for anywhere else: the roofline is a run of green-gold tiles and red pillars, and the smoke from bundled incense sticks drifts across the forecourt before you're through the entrance.

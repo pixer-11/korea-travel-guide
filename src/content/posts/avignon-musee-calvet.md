@@ -3,7 +3,7 @@ title: 'Musée Calvet: Avignon Travel Guide (4.5★)'
 description: >-
   Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk
   from Place de l'Horloge, and it's one of the city's quieter big-ticket
-  museums. 4.5★ (1,052 reviews) — what visitors say, hours, and tips.
+  museums. 4.5★ (1,060 reviews) — what visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction
@@ -18,16 +18,17 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/1587945_Dx-WfdELsZcearsrvH3pYCiIkV404yUzAq5szlWmYmo.jpg"
-    credit: "Photo: Foursquare user content (Musée Calvet)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4bf4fa6a354e9c7491d52602"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/1587945_Dx-WfdELsZcearsrvH3pYCiIkV404yUzAq5szlWmYmo.jpg
+    credit: 'Photo: Foursquare user content (Musée Calvet)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4bf4fa6a354e9c7491d52602'
 place:
   id: ChIJ0SSHcY_rtRIRw9sCcO5Mmlo
   name: Musée Calvet
   address: '65 Rue Joseph Vernet, 84000 Avignon, France'
   rating: 4.5
-  userRatingsTotal: 1052
+  userRatingsTotal: 1060
   googleMapsUrl: >-
     https://maps.google.com/?cid=6528615196792118211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -92,7 +93,7 @@ faq:
       afternoons feel considerably calmer than Avignon's headline sights.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 You could walk past the entrance on Rue Joseph Vernet without clocking it. There's no queue snaking down the pavement, no ticket touts, just a pale 18th-century mansion with wrought-iron gates and a courtyard that most tourists heading to the Palais des Papes never bother to detour into.
 

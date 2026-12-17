@@ -1,45 +1,51 @@
 ---
-title: "Puy du Fou España: Toledo Travel Guide (4.5★)"
-description: "Puy du Fou España is a historical theme park just outside Toledo, off the CM-40 at exit 13, built around big outdoor stage shows rather than rides. 4.5★ (34,678 reviews) — what visitors say, hours, and tips."
-country: "Spain"
-region: "Toledo"
-category: "attraction"
-pubDate: "2026-09-12T07:42:47.235Z"
+title: 'Puy du Fou España: Toledo Travel Guide (4.5★)'
+description: >-
+  Puy du Fou España is a historical theme park just outside Toledo, off the
+  CM-40 at exit 13, built around big outdoor stage shows rather than rides. 4.5★
+  (35,576 reviews) — what visitors say, hours, and tips.
+country: Spain
+region: Toledo
+category: attraction
+pubDate: '2026-09-12T07:42:47.235Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Puy_du_Fou_Espa%C3%B1a.jpg/3840px-Puy_du_Fou_Espa%C3%B1a.jpg"
-  credit: "Photo: Arturo Francisco Barbero / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Puy_du_Fou_Espa%C3%B1a.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Puy_du_Fou_Espa%C3%B1a.jpg/3840px-Puy_du_Fou_Espa%C3%B1a.jpg
+  credit: 'Photo: Arturo Francisco Barbero / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Puy_du_Fou_Espa%C3%B1a.jpg'
+  via: act
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Puy_du_Fou%2C_Toledo_5.jpg"
-    credit: "Photo: Mentxuwiki / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Puy_du_Fou,_Toledo_5.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/3/3d/Puy_du_Fou%2C_Toledo_5.jpg
+    credit: 'Photo: Mentxuwiki / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Puy_du_Fou,_Toledo_5.jpg'
 place:
-  id: "ChIJ4b7xY0B1ag0RzbrXWjYY96c"
-  name: "Puy du Fou España"
-  address: "CM40 salida 13, 45004 Toledo, Spain"
+  id: ChIJ4b7xY0B1ag0RzbrXWjYY96c
+  name: Puy du Fou España
+  address: 'CM40 salida 13, 45004 Toledo, Spain'
   rating: 4.5
-  userRatingsTotal: 34678
-  googleMapsUrl: "https://maps.google.com/?cid=12103169145312885453&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 35576
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12103169145312885453&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 39.8385756
   lng: -4.0918108
-  phone: "+34 925 63 01 35"
+  phone: +34 925 63 01 35
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: 11:00 AM – 1:00 AM"
-    - "Thursday: 11:00 AM – 1:00 AM"
-    - "Friday: 11:00 AM – 1:00 AM"
-    - "Saturday: 9:30 AM – 1:00 AM"
-    - "Sunday: 11:00 AM – 1:00 AM"
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 11:00 AM – 1:00 AM'
+    - 'Thursday: 11:00 AM – 1:00 AM'
+    - 'Friday: 11:00 AM – 1:00 AM'
+    - 'Saturday: 9:30 AM – 1:00 AM'
+    - 'Sunday: 11:00 AM – 1:00 AM'
   busyness:
-    updated: 2026-09-12
+    updated: 2026-09-12T00:00:00.000Z
     weekdayBusy:
       - 18
       - 19
@@ -58,24 +64,47 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_63363959596a575872627a5230676131423059783762344a496843"
+    venueId: ven_63363959596a575872627a5230676131423059783762344a496843
 tags:
-  - "toledo"
-  - "park"
-quickAnswer: "Puy du Fou España is a historical theme park just outside Toledo, off the CM-40 at exit 13, built around big outdoor stage shows rather than rides. It's closed Monday and Tuesday, open from 11am (9:30am Saturday) into the small hours, and weekends get heaviest from 10am to 11pm, so a Wednesday or Thursday visit buys you shorter queues for the same shows. Budget a full day, ideally two if you're doing the evening spectacle as well."
+  - toledo
+  - park
+quickAnswer: >-
+  Puy du Fou España is a historical theme park just outside Toledo, off the
+  CM-40 at exit 13, built around big outdoor stage shows rather than rides. It's
+  closed Monday and Tuesday, open from 11am (9:30am Saturday) into the small
+  hours, and weekends get heaviest from 10am to 11pm, so a Wednesday or Thursday
+  visit buys you shorter queues for the same shows. Budget a full day, ideally
+  two if you're doing the evening spectacle as well.
 faq:
-  - q: "How do I get to Puy du Fou España from Madrid or Toledo?"
-    a: "By car via the CM-40 motorway, exit 13 (salida 13), which puts you right at the park with on-site parking. It's roughly an hour's drive from Madrid and a short trip from central Toledo."
-  - q: "What days is Puy du Fou España closed?"
-    a: "Monday and Tuesday, every week. The park runs Wednesday through Sunday, with hours stretching from opening until 1am to accommodate the night show."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekends, especially Saturday, are busiest from around 10am to 11pm. Visiting Wednesday or Thursday gives you the same shows with far less competition for seats."
-  - q: "Does Saturday have different opening hours?"
-    a: "Yes, Saturday opens at 9:30am rather than the usual 11am, the earliest gate of the week. That extra 90 minutes is worth using since Saturday is also the busiest day."
-  - q: "How long should I plan to spend at the park?"
-    a: "A full day at minimum, since the schedule is built around timed shows rather than rides you can rush through. If you want to catch the night finale, plan to stay through the evening and treat it as a full day-into-night visit."
+  - q: How do I get to Puy du Fou España from Madrid or Toledo?
+    a: >-
+      By car via the CM-40 motorway, exit 13 (salida 13), which puts you right
+      at the park with on-site parking. It's roughly an hour's drive from Madrid
+      and a short trip from central Toledo.
+  - q: What days is Puy du Fou España closed?
+    a: >-
+      Monday and Tuesday, every week. The park runs Wednesday through Sunday,
+      with hours stretching from opening until 1am to accommodate the night
+      show.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekends, especially Saturday, are busiest from around 10am to 11pm.
+      Visiting Wednesday or Thursday gives you the same shows with far less
+      competition for seats.
+  - q: Does Saturday have different opening hours?
+    a: >-
+      Yes, Saturday opens at 9:30am rather than the usual 11am, the earliest
+      gate of the week. That extra 90 minutes is worth using since Saturday is
+      also the busiest day.
+  - q: How long should I plan to spend at the park?
+    a: >-
+      A full day at minimum, since the schedule is built around timed shows
+      rather than rides you can rush through. If you want to catch the night
+      finale, plan to stay through the evening and treat it as a full
+      day-into-night visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 
 Puy du Fou España doesn't have a single roller coaster. What it has instead is a string of open-air amphitheatres, each one staging a different chapter of Spanish history with live actors, horses, birds of prey and enough pyrotechnics to make you forget you're sitting on a hillside outside Toledo rather than at an actual siege or naval battle.

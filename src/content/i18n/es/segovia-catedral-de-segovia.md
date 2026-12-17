@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: segovia-catedral-de-segovia
-srcHash: '945d1f65e2ba'
+srcHash: 'd3d2f355426a'
 title: 'Catedral de Segovia: Guía de viaje (4.7★)'
-description: 'La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus torres de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. 4.7★ (26.246 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus torres de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. 4.7★ (27.046 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Catedral de Segovia se alza en lo alto del casco antiguo, junto a la Plaza Mayor, y sus torres de tono dorado se ven desde casi cualquier carretera de acceso a la ciudad. Abre de 9:00 a 21:30 de lunes a sábado, y de 13:30 a 21:30 los domingos; los fines de semana se llena a partir del mediodía, así que conviene visitarla temprano o el domingo por la tarde para evitar el gentío. Conviene reservar entre 45 minutos y una hora para recorrer la nave, el claustro y las capillas.
 faq:
   - q: ¿Dónde está exactamente la catedral y cuál es el punto de referencia más cercano?

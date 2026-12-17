@@ -21,7 +21,7 @@ place:
   name: Talkin' Tacos Brickell
   address: '97 SW 8th St, Miami, FL 33130, USA'
   rating: 4.7
-  userRatingsTotal: 4411
+  userRatingsTotal: 4765
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=16819465557587274440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -74,7 +74,7 @@ faq:
       to Brickell City Centre for a post-dinner walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-17'
 ---
 ## Why go
 

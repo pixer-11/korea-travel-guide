@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: toledo-puy-du-fou-espana
-srcHash: '465518048ad1'
+srcHash: 'c7b5e58f09bb'
 title: 'Puy du Fou España: Guía de Viaje de Toledo (4,5★)'
-description: 'Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos al aire libre en lugar de atracciones mecánicas. 4,5★ (34.678 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos al aire libre en lugar de atracciones mecánicas. 4,5★ (35.576 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Puy du Fou España es un parque temático histórico a las afueras de Toledo, junto a la salida 13 de la CM-40, construido en torno a grandes espectáculos escénicos al aire libre en lugar de atracciones mecánicas. Cierra los lunes y martes, abre desde las 11:00 (9:30 los sábados) hasta bien entrada la madrugada, y los fines de semana son los momentos de mayor afluencia, de 10:00 a 23:00, por lo que visitarlo un miércoles o un jueves permite disfrutar de los mismos espectáculos con colas más cortas. Conviene reservar un día completo, o mejor dos si también se quiere ver el espectáculo nocturno.
 faq:
   - q: ¿Cómo se llega a Puy du Fou España desde Madrid o Toledo?

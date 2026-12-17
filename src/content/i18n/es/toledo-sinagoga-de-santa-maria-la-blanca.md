@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: toledo-sinagoga-de-santa-maria-la-blanca
-srcHash: 'af67917416b3'
+srcHash: '370caec18ba9'
 title: 'Sinagoga de Santa María La Blanca: Guía de viaje de Toledo'
-description: 'La Sinagoga de Santa María La Blanca se encuentra en la calle de los Reyes Católicos, en la antigua judería de Toledo, y abre todos los días de 10:00 a 18:45. 4,0★ (7.218 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
+description: 'La Sinagoga de Santa María La Blanca se encuentra en la calle de los Reyes Católicos, en la antigua judería de Toledo, y abre todos los días de 10:00 a 18:45. 4,0★ (7.449 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: La Sinagoga de Santa María La Blanca se encuentra en la calle de los Reyes Católicos, en la antigua judería de Toledo, y abre todos los días de 10:00 a 18:45. Al tratarse de un monumento muy visitado, conviene ir entre las 10:00 y las 11:00 (el momento más tranquilo tanto entre semana como los fines de semana) y evitar la avalancha vespertina de los fines de semana, entre las 13:00 y las 18:00. Con 20 o 30 minutos basta, ya que se trata de una sola sala y no de un complejo con múltiples estancias.
 faq:
   - q: ¿Cuál es el horario de apertura?

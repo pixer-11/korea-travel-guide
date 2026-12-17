@@ -3,7 +3,7 @@ title: 'Singapore Discovery Centre: Jurong Travel Guide (4.7★)'
 description: >-
   Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends
   11am–7pm, and it's calmest on weekday afternoons between 5pm and 6pm or on
-  weekend mornings between 11am and 1pm. 4.7★ (9,120 reviews) — what visitors
+  weekend mornings between 11am and 1pm. 4.7★ (9,214 reviews) — what visitors
   say, hours, and tips.
 country: Singapore
 region: Jurong
@@ -22,16 +22,17 @@ heroImage:
     x: 50
     'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/XBvlJ8hnC2s5SJyiI5RzbgFSv2Occ7jwmJsBwN7WsDo.jpg"
-    credit: "Photo: Foursquare user content (Singapore Discovery Centre)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b058810f964a5206baf22e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/XBvlJ8hnC2s5SJyiI5RzbgFSv2Occ7jwmJsBwN7WsDo.jpg
+    credit: 'Photo: Foursquare user content (Singapore Discovery Centre)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b058810f964a5206baf22e3'
 place:
   id: ChIJq7P-2n4P2jERoflGFhUAEfQ
   name: Singapore Discovery Centre
   address: '510 Upper Jurong Rd, Singapore 638365'
   rating: 4.7
-  userRatingsTotal: 9120
+  userRatingsTotal: 9214
   googleMapsUrl: >-
     https://maps.google.com/?cid=17586838110426560929&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +90,7 @@ faq:
       simulators aimed at children and teens.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 Tucked off Upper Jurong Road near the western edge of the island, Singapore Discovery Centre is built around one big idea: showing how a small, resource-poor country engineered its own survival. The building itself is a hulking, angular structure that looks more like a research facility than a typical museum, which fits its subject matter.

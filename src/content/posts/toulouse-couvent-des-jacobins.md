@@ -1,45 +1,53 @@
 ---
-title: "Couvent des Jacobins: Toulouse Travel Guide (4.6★)"
-description: "Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole, is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but closed Monday and Thursday. 4.6★ (7,771 reviews) — what visitors say, hours, and tips."
-country: "France"
-region: "Toulouse"
-category: "attraction"
-pubDate: "2026-09-12T07:40:14.471Z"
+title: 'Couvent des Jacobins: Toulouse Travel Guide (4.6★)'
+description: >-
+  Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole,
+  is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but
+  closed Monday and Thursday. 4.6★ (7,919 reviews) — what visitors say, hours,
+  and tips.
+country: France
+region: Toulouse
+category: attraction
+pubDate: '2026-09-12T07:40:14.471Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Couvent_des_Jacobins_de_Toulouse.jpg"
-  credit: "Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Couvent_des_Jacobins_de_Toulouse.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/a/ae/Couvent_des_Jacobins_de_Toulouse.jpg
+  credit: 'Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Couvent_des_Jacobins_de_Toulouse.jpg'
+  via: act
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Couvent_des_Jacobins_de_Toulouse_-_Autel_de_St_Thomas_d%27Aquin.jpg/3840px-Couvent_des_Jacobins_de_Toulouse_-_Autel_de_St_Thomas_d%27Aquin.jpg"
-    credit: "Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Couvent_des_Jacobins_de_Toulouse_-_Autel_de_St_Thomas_d%27Aquin.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Couvent_des_Jacobins_de_Toulouse_-_Autel_de_St_Thomas_d%27Aquin.jpg/3840px-Couvent_des_Jacobins_de_Toulouse_-_Autel_de_St_Thomas_d%27Aquin.jpg
+    credit: 'Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Couvent_des_Jacobins_de_Toulouse_-_Autel_de_St_Thomas_d%27Aquin.jpg
 place:
-  id: "ChIJEbQhYGG7rhIRLt4mnjaYTHA"
-  name: "Couvent des Jacobins"
-  address: "Couvent des Jacobins, 10 Pl. des Jacobins, 31000 Toulouse, France"
+  id: ChIJEbQhYGG7rhIRLt4mnjaYTHA
+  name: Couvent des Jacobins
+  address: 'Couvent des Jacobins, 10 Pl. des Jacobins, 31000 Toulouse, France'
   rating: 4.6
-  userRatingsTotal: 7771
-  googleMapsUrl: "https://maps.google.com/?cid=8092009990826941998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 7919
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8092009990826941998&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.603481599999995
   lng: 1.4404850999999999
-  phone: "+33 5 61 22 23 82"
+  phone: +33 5 61 22 23 82
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: Closed"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: Closed'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-12
+    updated: 2026-09-12T00:00:00.000Z
     weekdayBusy:
       - 14
       - 15
@@ -54,24 +62,40 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_41485459616a6e6d34744c5249687237474759685162454a496843"
+    venueId: ven_41485459616a6e6d34744c5249687237474759685162454a496843
 tags:
-  - "toulouse"
-  - "historic site"
-quickAnswer: "Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole, is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but closed Monday and Thursday. Weekends run busy the entire 10am–6pm window, so a weekday slot near opening is your best shot at an empty nave. Budget 45 minutes to an hour for the church, cloister and garden."
+  - toulouse
+  - historic site
+quickAnswer: >-
+  Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole,
+  is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but
+  closed Monday and Thursday. Weekends run busy the entire 10am–6pm window, so a
+  weekday slot near opening is your best shot at an empty nave. Budget 45
+  minutes to an hour for the church, cloister and garden.
 faq:
-  - q: "What are the opening hours for Couvent des Jacobins?"
-    a: "Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm. It's closed Monday and Thursday."
-  - q: "How do I get to Couvent des Jacobins?"
-    a: "Take Metro Line A to Capitole station; it's about a 3-minute walk from there, and 5 minutes from Place du Capitole."
-  - q: "How long should I spend inside?"
-    a: "45 minutes to an hour covers the nave, Aquinas' tomb, the Chapelle Saint-Antonin frescoes and the cloister garden."
-  - q: "When is it least crowded?"
-    a: "Weekends stay busy the entire 10am–6pm opening window. Aim for a weekday, ideally right at 10am opening, to avoid tour groups."
-  - q: "What's the must-see detail inside?"
-    a: "The palmier vault: the last of seven columns in the nave, fanning into 22 ribs and considered the widest vault span in medieval architecture."
+  - q: What are the opening hours for Couvent des Jacobins?
+    a: >-
+      Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm. It's
+      closed Monday and Thursday.
+  - q: How do I get to Couvent des Jacobins?
+    a: >-
+      Take Metro Line A to Capitole station; it's about a 3-minute walk from
+      there, and 5 minutes from Place du Capitole.
+  - q: How long should I spend inside?
+    a: >-
+      45 minutes to an hour covers the nave, Aquinas' tomb, the Chapelle
+      Saint-Antonin frescoes and the cloister garden.
+  - q: When is it least crowded?
+    a: >-
+      Weekends stay busy the entire 10am–6pm opening window. Aim for a weekday,
+      ideally right at 10am opening, to avoid tour groups.
+  - q: What's the must-see detail inside?
+    a: >-
+      The palmier vault: the last of seven columns in the nave, fanning into 22
+      ribs and considered the widest vault span in medieval architecture.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 
 ## Palm-tree vaults, not palm trees

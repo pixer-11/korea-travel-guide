@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: verona-giusti-garden
-srcHash: '382180e4084a'
+srcHash: '4907a7532e1b'
 title: 'Giardino Giusti: Guía de Viaje de Verona (4,5★)'
-description: 'El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. 4,5★ (6.176 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. 4,5★ (6.305 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. Abre todos los días de 9:00 a 19:00, y el momento más tranquilo es entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos hacia el mediodía; los fines de semana se mantiene concurrido de mediodía a las 18:00. Conviene reservar una hora, quizá noventa minutos si se sube hasta el mirador de la parte alta.
 faq:
   - q: ¿Cómo se llega al Giardino Giusti desde el centro de Verona?

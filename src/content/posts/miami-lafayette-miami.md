@@ -23,7 +23,7 @@ place:
   name: Lafayette Miami
   address: '1111 SW 1st Ave, Miami, FL 33130, USA'
   rating: 4.9
-  userRatingsTotal: 855
+  userRatingsTotal: 931
   googleMapsUrl: >-
     https://maps.google.com/?cid=6170399614302908216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       away, along with bars and lounges around South Miami Avenue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-17'
 ---
 
 ## Why Lafayette earns the detour

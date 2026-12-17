@@ -2,7 +2,7 @@
 title: 'Parco Sempione: Milan Travel Guide (4.6★)'
 description: >-
   Parco Sempione sits behind Sforza Castle in central Milan, open daily 6:30am
-  to midnight and free to enter. 4.6★ (85,956 reviews) — what visitors say,
+  to midnight and free to enter. 4.6★ (86,880 reviews) — what visitors say,
   hours, and tips.
 country: Italy
 region: Milan
@@ -29,7 +29,7 @@ place:
   name: Parco Sempione
   address: '20121 Milan, Metropolitan City of Milan, Italy'
   rating: 4.6
-  userRatingsTotal: 85956
+  userRatingsTotal: 86880
   googleMapsUrl: >-
     https://maps.google.com/?cid=13311476257980519350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,9 +83,9 @@ faq:
     a: 'Daily, 6:30am to midnight, with no separate closing day.'
   - q: When is the quietest time to visit?
     a: >-
-      Both weekdays and weekends are calmest from 7am to 9am and from 9pm to 11pm; the crowds
-      concentrate specifically in the 11am-9pm weekend window, so early morning
-      or after 9pm is your best bet for open space.
+      Both weekdays and weekends are calmest from 7am to 9am and from 9pm to
+      11pm; the crowds concentrate specifically in the 11am-9pm weekend window,
+      so early morning or after 9pm is your best bet for open space.
   - q: Is there an entrance fee?
     a: >-
       No, the park itself is free. The Torre Branca, Civic Aquarium, and
@@ -100,7 +100,7 @@ faq:
       stop at the aquarium, Triennale, or climb Torre Branca.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 Parco Sempione is 38.6 hectares of landscaped green wedged between Sforza Castle and the Arco della Pace, laid out by Emilio Alemagna in 1893 on former ducal hunting grounds and parade fields. It's the biggest park in central Milan and one of the most reviewed attractions in the city.

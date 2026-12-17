@@ -2,7 +2,7 @@
 title: 'The Paul Revere House: Boston Travel Guide (4.5★)'
 description: >-
   The Paul Revere House sits at 19 N Square in Boston's North End, on the
-  Freedom Trail a few minutes' walk from Faneuil Hall. 4.5★ (5,006 reviews) —
+  Freedom Trail a few minutes' walk from Faneuil Hall. 4.5★ (5,161 reviews) —
   what visitors say, hours, and tips.
 country: United States
 region: Boston
@@ -19,16 +19,17 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/28083614_EU_yy35e1JP8KzNsFdY3HZyFAEamPZ7D7jvQUmhXbAk.jpg"
-    credit: "Photo: Foursquare user content (Paul Revere House)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4afc5d6af964a520ed2122e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/28083614_EU_yy35e1JP8KzNsFdY3HZyFAEamPZ7D7jvQUmhXbAk.jpg
+    credit: 'Photo: Foursquare user content (Paul Revere House)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4afc5d6af964a520ed2122e3'
 place:
   id: ChIJtT5ZHIlw44kRzCtDBAjPP3A
   name: The Paul Revere House
   address: '19 N Square, Boston, MA 02113, USA'
   rating: 4.5
-  userRatingsTotal: 5006
+  userRatingsTotal: 5161
   googleMapsUrl: >-
     https://maps.google.com/?cid=8088411089118899148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +94,7 @@ faq:
       through the North End.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 The house leans slightly over North Square, its dark clapboard and diamond-pane windows looking nothing like the brick townhouses around it. That's the point: this is Boston's oldest surviving downtown structure, built around 1680, decades before Paul Revere ever owned it. By the time he rode out from here on the night of April 18, 1775, the house was already close to a century old.
 

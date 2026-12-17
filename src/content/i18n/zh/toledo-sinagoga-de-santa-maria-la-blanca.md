@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: toledo-sinagoga-de-santa-maria-la-blanca
-srcHash: 'af67917416b3'
+srcHash: '370caec18ba9'
 title: 圣玛利亚拉布兰卡犹太会堂：托莱多旅行指南
-description: 圣玛利亚拉布兰卡犹太会堂（Sinagoga de Santa María La Blanca）坐落于托莱多老犹太区的国王天主教徒街（Calle de los Reyes Católicos），每天10:00至18:45开放。4.0星（7,218条评价）——游客怎么说、开放时间及游览建议，一文尽览。
+description: 圣玛利亚拉布兰卡犹太会堂（Sinagoga de Santa María La Blanca）坐落于托莱多老犹太区的国王天主教徒街（Calle de los Reyes Católicos），每天10:00至18:45开放。4.0星（7,449条评价）——游客怎么说、开放时间及游览建议，一文尽览。
 quickAnswer: 圣玛利亚拉布兰卡犹太会堂坐落于托莱多老犹太区的国王天主教徒街，每天10:00至18:45开放。这里游客众多，最好选在上午10点到11点这个时间段前往（无论平日还是周末都最为清静），避开周末下午1点到6点的人流高峰。整个参观只需20到30分钟即可，因为这里只是一个单一大厅，并非规模庞大的建筑群。
 faq:
   - q: 开放时间是几点？

@@ -1,6 +1,9 @@
 ---
-title: 'One Dim Sum: Where to Eat in Mong Kok (4.3★)'
-description: One Dim Sum sits on Tung Choi Street between Mong Kok and Prince Edward, dishing out Michelin-recognized dim sum at budget-friendly prices. 4.3★ (7,366 reviews) — what visitors say, hours, and tips.
+title: 'One Dim Sum: Where to Eat in Mong Kok (4.4★)'
+description: >-
+  One Dim Sum sits on Tung Choi Street between Mong Kok and Prince Edward,
+  dishing out Michelin-recognized dim sum at budget-friendly prices. 4.4★ (7,539
+  reviews) — what visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: restaurant
@@ -8,11 +11,12 @@ pubDate: '2026-08-19T07:57:40.239Z'
 place:
   id: ChIJZTOZi8kABDQR6mCupQnajEI
   name: One Dim Sum
-  address: G/F, 209A Tung Choi St, Prince Edward, Kowloon, Hong Kong
-  rating: 4.3
-  userRatingsTotal: 7366
-  priceLevel: 2
-  googleMapsUrl: https://maps.google.com/?cid=4795447438211965162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  address: 'G/F, 209A Tung Choi St, Prince Edward, Kowloon, Hong Kong'
+  rating: 4.4
+  userRatingsTotal: 7539
+  priceLevel: 1
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4795447438211965162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.3254818
   lng: 114.1691477
@@ -46,26 +50,46 @@ place:
 tags:
   - mong kok
   - seafood
-quickAnswer: One Dim Sum sits on Tung Choi Street between Mong Kok and Prince Edward, dishing out Michelin-recognized dim sum at budget-friendly prices. It opens at 9:30am on weekdays and 9am on weekends — go right at opening or after 8pm to skip the queue, since 11am–8pm on weekends is when it's busiest. Expect a paper checklist menu, cash-friendly service, and classics like baked BBQ pork buns and har gow.
+quickAnswer: >-
+  One Dim Sum sits on Tung Choi Street between Mong Kok and Prince Edward,
+  dishing out Michelin-recognized dim sum at budget-friendly prices. It opens at
+  9:30am on weekdays and 9am on weekends — go right at opening or after 8pm to
+  skip the queue, since 11am–8pm on weekends is when it's busiest. Expect a
+  paper checklist menu, cash-friendly service, and classics like baked BBQ pork
+  buns and har gow.
 faq:
   - q: How do I get to One Dim Sum?
-    a: Take the MTR to Prince Edward Station, leave via Exit B2, and walk about five minutes south down Tung Choi Street. It's at street level, G/F 209A.
+    a: >-
+      Take the MTR to Prince Edward Station, leave via Exit B2, and walk about
+      five minutes south down Tung Choi Street. It's at street level, G/F 209A.
   - q: When is the quietest time to visit?
-    a: Weekdays it's manageable from 10am to closing at 11pm. On weekends, the calmest window is right at 9am opening — avoid 11am to 8pm, when queues are longest.
+    a: >-
+      Weekdays it's manageable from 10am to closing at 11pm. On weekends, the
+      calmest window is right at 9am opening — avoid 11am to 8pm, when queues
+      are longest.
   - q: Is One Dim Sum expensive?
-    a: No — it sits in the budget-to-mid-range bracket for Hong Kong dim sum, with small individual plates that make it easy to order several dishes without a big bill.
+    a: >-
+      No — it sits in the budget-to-mid-range bracket for Hong Kong dim sum,
+      with small individual plates that make it easy to order several dishes
+      without a big bill.
   - q: Do I need a reservation?
-    a: It's a walk-in, queue-based system rather than a reservations restaurant. Arriving right at opening or after 8pm is the best way to minimize waiting.
+    a: >-
+      It's a walk-in, queue-based system rather than a reservations restaurant.
+      Arriving right at opening or after 8pm is the best way to minimize
+      waiting.
   - q: What should I order first?
-    a: Start with the baked BBQ pork buns, the shop's signature dish, alongside har gow and siu mai for a classic first round.
+    a: >-
+      Start with the baked BBQ pork buns, the shop's signature dish, alongside
+      har gow and siu mai for a classic first round.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/13916249_a43O8NqV6dLpWvIpTeICe1ekSjzQVHYxeHx78CNndbs.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/13916249_a43O8NqV6dLpWvIpTeICe1ekSjzQVHYxeHx78CNndbs.jpg
   credit: 'Photo: Foursquare user content (One Dim Sum (一點心))'
   license: foursquare
-  source: https://foursquare.com/v/4be6823d2468c928e6760143
+  source: 'https://foursquare.com/v/4be6823d2468c928e6760143'
   focus:
     x: 70
     'y': 40

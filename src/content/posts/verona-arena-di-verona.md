@@ -1,41 +1,55 @@
 ---
 title: 'Arena di Verona: Travel Guide (4.7★)'
-description: "Arena di Verona sits on Piazza Bra in the center of Verona, and it's both a first-century Roman amphitheater and the venue for a summer opera season that draws crowds from across Europe. 4.7★ (170,484 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Verona"
-category: "attraction"
-pubDate: "2026-09-11T07:41:28.171Z"
+description: >-
+  Arena di Verona sits on Piazza Bra in the center of Verona, and it's both a
+  first-century Roman amphitheater and the venue for a summer opera season that
+  draws crowds from across Europe. 4.7★ (173,286 reviews) — what visitors say,
+  hours, and tips.
+country: Italy
+region: Verona
+category: attraction
+pubDate: '2026-09-11T07:41:28.171Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Arena-XE3F2406a.jpg/1920px-Arena-XE3F2406a.jpg"
-  credit: "Photo: Claconvr / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Arena-XE3F2406a.jpg/1920px-Arena-XE3F2406a.jpg
+  credit: 'Photo: Claconvr / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/7/78/The_Verona_Arena_10.08.2012.jpg"
-    credit: "Photo: Bo Ko / Wikimedia Commons (CC BY-SA 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:The_Verona_Arena_10.08.2012.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/7/78/The_Verona_Arena_10.08.2012.jpg
+    credit: 'Photo: Bo Ko / Wikimedia Commons (CC BY-SA 2.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:The_Verona_Arena_10.08.2012.jpg'
 place:
-  id: "ChIJ-6S2dUZff0cR9fOf0ltELZc"
-  name: "Arena di Verona"
-  address: "P.za Bra, 1, 37121 Verona VR, Italy"
+  id: ChIJ-6S2dUZff0cR9fOf0ltELZc
+  name: Arena di Verona
+  address: 'P.za Bra, 1, 37121 Verona VR, Italy'
   rating: 4.7
-  userRatingsTotal: 170484
-  googleMapsUrl: "https://maps.google.com/?cid=10893438234845508597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 173286
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10893438234845508597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.4389958
   lng: 10.9943574
-  phone: "+39 045 800 5151"
+  phone: +39 045 800 5151
 tags:
-  - "verona"
-  - "historic site"
-quickAnswer: "Arena di Verona sits on Piazza Bra in the center of Verona, and it's both a first-century Roman amphitheater and the venue for a summer opera season that draws crowds from across Europe. Go early morning or late afternoon outside opera season for a quiet look at the stonework; in July and August, book opera tickets weeks ahead. It's extremely popular, so plan around the crowds rather than expecting to avoid them."
+  - verona
+  - historic site
+quickAnswer: >-
+  Arena di Verona sits on Piazza Bra in the center of Verona, and it's both a
+  first-century Roman amphitheater and the venue for a summer opera season that
+  draws crowds from across Europe. Go early morning or late afternoon outside
+  opera season for a quiet look at the stonework; in July and August, book opera
+  tickets weeks ahead. It's extremely popular, so plan around the crowds rather
+  than expecting to avoid them.
 faq: []
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 
 Pink-and-white limestone blocks, worn smooth in places by nearly two thousand years of use: that's the first impression of the Arena di Verona, standing at the edge of Piazza Bra like a smaller, better-preserved cousin of the Colosseum. It was built around 30 AD, and unlike Rome's amphitheater, most of its outer ring and all of its elliptical bowl survive intact.

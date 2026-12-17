@@ -27,7 +27,7 @@ place:
   name: Vizcaya Museum & Gardens
   address: '3251 S Miami Ave, Miami, FL 33129, USA'
   rating: 4.7
-  userRatingsTotal: 16373
+  userRatingsTotal: 16616
   googleMapsUrl: >-
     https://maps.google.com/?cid=17897495701867013345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -40,9 +40,14 @@ place:
       - 12
       - 13
       - 14
-    weekendBusy: [11, 12, 13, 14, 15]
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
     venueId: ven_67505974536f44645453345267593232323154716a35454a496843
-  phone: '+1 305-250-9133'
+  phone: +1 305-250-9133
   openingHours:
     - 'Monday: 9:30 AM – 4:30 PM'
     - 'Tuesday: Closed'
@@ -90,7 +95,7 @@ faq:
       Vizcaya, making it easy to combine with a half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-17'
 ---
 
 ## Why go

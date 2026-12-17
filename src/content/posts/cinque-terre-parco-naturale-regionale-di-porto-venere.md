@@ -1,41 +1,48 @@
 ---
-title: "Parco Naturale Regionale di Porto Venere: Cinque Terre Travel Guide"
-description: "Parco Naturale Regionale di Porto Venere covers the headland, coastline and islands around Porto Venere village, just south of the Cinque Terre, and it's open 24 hours every day with no ticket gate at the entrance. 4.7★ (9,795 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Cinque Terre"
-category: "attraction"
-pubDate: "2026-09-12T07:44:17.216Z"
+title: 'Parco Naturale Regionale di Porto Venere: Cinque Terre Travel Guide'
+description: >-
+  Parco Naturale Regionale di Porto Venere covers the headland, coastline and
+  islands around Porto Venere village, just south of the Cinque Terre, and it's
+  open 24 hours every day with no ticket gate at the entrance. 4.7★ (9,824
+  reviews) — what visitors say, hours, and tips.
+country: Italy
+region: Cinque Terre
+category: attraction
+pubDate: '2026-09-12T07:44:17.216Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Parco_naturale_regionale_di_Porto_Venere_04.jpg/3840px-Parco_naturale_regionale_di_Porto_Venere_04.jpg"
-  credit: "Photo: Davide Mauro / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Parco_naturale_regionale_di_Porto_Venere_04.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Parco_naturale_regionale_di_Porto_Venere_04.jpg/3840px-Parco_naturale_regionale_di_Porto_Venere_04.jpg
+  credit: 'Photo: Davide Mauro / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Parco_naturale_regionale_di_Porto_Venere_04.jpg
+  via: act
   focus:
     x: 60
-    y: 50
+    'y': 50
 gallery: []
 place:
-  id: "ChIJwZ70j5_-1BIR7JeYXYyJxs8"
-  name: "Parco Naturale Regionale di Porto Venere"
-  address: "Via Giuseppe Garibaldi, 9, 19025 Porto Venere SP, Italy"
+  id: ChIJwZ70j5_-1BIR7JeYXYyJxs8
+  name: Parco Naturale Regionale di Porto Venere
+  address: 'Via Giuseppe Garibaldi, 9, 19025 Porto Venere SP, Italy'
   rating: 4.7
-  userRatingsTotal: 9795
-  googleMapsUrl: "https://maps.google.com/?cid=14971805247198500844&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 9824
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14971805247198500844&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 44.0430189
   lng: 9.843143699999999
-  phone: "+39 0187 794823"
+  phone: +39 0187 794823
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-12
+    updated: 2026-09-12T00:00:00.000Z
     weekendBusy:
       - 11
       - 12
@@ -45,24 +52,48 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_3873784a79595859654a37524942312d5f356a30375a774a496843"
+    venueId: ven_3873784a79595859654a37524942312d5f356a30375a774a496843
 tags:
-  - "cinque terre"
-  - "park"
-quickAnswer: "Parco Naturale Regionale di Porto Venere covers the headland, coastline and islands around Porto Venere village, just south of the Cinque Terre, and it's open 24 hours every day with no ticket gate at the entrance. It draws heavy crowds, so aim to walk the Byron's Grotto path or climb to the Doria Castle before 11am, since weekends get packed from 11am to 7pm. Give it two to four hours if you also want to poke around the church of San Pietro and the old fort ruins."
+  - cinque terre
+  - park
+quickAnswer: >-
+  Parco Naturale Regionale di Porto Venere covers the headland, coastline and
+  islands around Porto Venere village, just south of the Cinque Terre, and it's
+  open 24 hours every day with no ticket gate at the entrance. It draws heavy
+  crowds, so aim to walk the Byron's Grotto path or climb to the Doria Castle
+  before 11am, since weekends get packed from 11am to 7pm. Give it two to four
+  hours if you also want to poke around the church of San Pietro and the old
+  fort ruins.
 faq:
-  - q: "Do I need a ticket to enter the park?"
-    a: "No. There's no gated entrance or ticket booth; the reserve is the open headland, church grounds and coastal paths around Porto Venere, accessible 24 hours a day."
-  - q: "How long should I plan for a visit?"
-    a: "Two to four hours covers San Pietro, the castle climb and a walk along the harbor. Add a couple more hours, plus ferry time, if you want to reach Palmaria island."
-  - q: "When is it least crowded?"
-    a: "Weekends get heavy between 11am and 7pm as day-trip boats arrive. Coming before 10am, or visiting on a weekday, gives you a much quieter walk to the church and castle."
-  - q: "How do I get to Porto Venere from the Cinque Terre villages?"
-    a: "There's no direct train; take a bus or seasonal ferry from La Spezia, which connects to the Cinque Terre by rail, or catch a summer boat service that links Porto Venere directly with the villages."
-  - q: "Can I visit the islands of Tino and Tinetto?"
-    a: "Palmaria is easily reached by a short ferry and open for walking year-round. Tino is largely restricted and typically opens to the public only on set days around a September religious festival; Tinetto is not generally accessible."
+  - q: Do I need a ticket to enter the park?
+    a: >-
+      No. There's no gated entrance or ticket booth; the reserve is the open
+      headland, church grounds and coastal paths around Porto Venere, accessible
+      24 hours a day.
+  - q: How long should I plan for a visit?
+    a: >-
+      Two to four hours covers San Pietro, the castle climb and a walk along the
+      harbor. Add a couple more hours, plus ferry time, if you want to reach
+      Palmaria island.
+  - q: When is it least crowded?
+    a: >-
+      Weekends get heavy between 11am and 7pm as day-trip boats arrive. Coming
+      before 10am, or visiting on a weekday, gives you a much quieter walk to
+      the church and castle.
+  - q: How do I get to Porto Venere from the Cinque Terre villages?
+    a: >-
+      There's no direct train; take a bus or seasonal ferry from La Spezia,
+      which connects to the Cinque Terre by rail, or catch a summer boat service
+      that links Porto Venere directly with the villages.
+  - q: Can I visit the islands of Tino and Tinetto?
+    a: >-
+      Palmaria is easily reached by a short ferry and open for walking
+      year-round. Tino is largely restricted and typically opens to the public
+      only on set days around a September religious festival; Tinetto is not
+      generally accessible.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 
 Porto Venere itself is a wedge of pastel houses squeezed onto a spit of rock at the western edge of the Gulf of La Spezia, and the park wraps around it: the headland, the cliffs below the church of San Pietro, and the three islands offshore, Palmaria, Tino and Tinetto. There's no single visitor center or turnstile. You just start walking from the harbor and the reserve unfolds around you, part maritime trail, part open-air museum of Ligurian defense architecture.

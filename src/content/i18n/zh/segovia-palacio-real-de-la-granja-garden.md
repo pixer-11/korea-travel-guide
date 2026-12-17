@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: segovia-palacio-real-de-la-granja-garden
-srcHash: 'd3bf8beb5c16'
+srcHash: '7e4d4d2a6f59'
 title: 拉格兰哈皇宫花园游览指南：塞哥维亚旅行攻略
-description: 拉格兰哈皇宫花园（Palacio Real de la Granja Garden）位于圣伊尔德丰索王家庄园（Real Sitio de San Ildefonso），在塞哥维亚市区东南方约11公里处，每日10:00至20:00开放。评分4.6星（1,883条评价）——游客怎么说、开放时间与游览贴士，一次看懂。
+description: 拉格兰哈皇宫花园（Palacio Real de la Granja Garden）位于圣伊尔德丰索王家庄园（Real Sitio de San Ildefonso），在塞哥维亚市区东南方约11公里处，每日10:00至20:00开放。评分4.6星（2,013条评价）——游客怎么说、开放时间与游览贴士，一次看懂。
 quickAnswer: 拉格兰哈皇宫花园位于圣伊尔德丰索王家庄园，在塞哥维亚市区东南方约11公里处，每日10:00至20:00开放。夏季部分下午会安排喷泉表演，是许多人专程前来的理由，游览花坛和林间小径建议预留两到三个小时。表演当天人流较多，若想避开人潮、独享清静小径，最好在开门时间就到场。
 faq:
   - q: 从塞哥维亚怎么去拉格兰哈皇宫花园？

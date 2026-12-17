@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: cinque-terre-parco-naturale-regionale-di-porto-venere
-srcHash: 'a9473cde5646'
+srcHash: 'd54cf2567d28'
 title: '포르토베네레 자연공원: 친퀘테레 여행 가이드'
-description: 포르토베네레 자연공원(Parco Naturale Regionale di Porto Venere)은 친퀘테레 바로 남쪽, 포르토베네레 마을을 둘러싼 곶과 해안, 섬들을 아우르는 곳으로 매표소 없이 하루 24시간 개방됩니다. 4.7★(리뷰 9,795건) 방문객들의 후기와 운영 시간, 팁을 확인해 보세요.
+description: 포르토베네레 자연공원(Parco Naturale Regionale di Porto Venere)은 친퀘테레 바로 남쪽, 포르토베네레 마을을 둘러싼 곶과 해안, 섬들을 아우르는 곳으로 매표소 없이 하루 24시간 개방됩니다. 4.7★(리뷰 9,824건) 방문객들의 후기와 운영 시간, 팁을 확인해 보세요.
 quickAnswer: 포르토베네레 자연공원은 친퀘테레 바로 남쪽 포르토베네레 마을을 둘러싼 곶과 해안선, 섬들을 아우르는 공원으로, 매표소 없이 하루 24시간 개방됩니다. 방문객이 워낙 몰리는 곳이라 바이런 동굴(Byron's Grotto) 산책로를 걷거나 도리아 성(Doria Castle)에 오르려면 오전 11시 이전에 가는 것이 좋습니다. 주말에는 오전 11시부터 오후 7시까지 특히 붐빕니다. 산 피에트로 성당과 옛 요새 유적까지 둘러볼 계획이라면 2~4시간 정도 여유를 두시기 바랍니다.
 faq:
   - q: 공원에 입장할 때 티켓이 필요한가요?

@@ -1,44 +1,53 @@
 ---
-title: "Musée des Augustins: Toulouse Travel Guide (4.4★)"
-description: "The Musée des Augustins in central Toulouse, a short walk from Place du Capitole, is best visited on a weekday afternoon (Monday, Thursday or Friday, noon to 6pm) rather than the weekend, when it opens at 10am and stays busy right through to closing. 4.4★ (3,304 reviews) — what visitors say, hours, and tips."
-country: "France"
-region: "Toulouse"
-category: "attraction"
-pubDate: "2026-09-11T07:45:57.521Z"
+title: 'Musée des Augustins: Toulouse Travel Guide (4.4★)'
+description: >-
+  The Musée des Augustins in central Toulouse, a short walk from Place du
+  Capitole, is best visited on a weekday afternoon (Monday, Thursday or Friday,
+  noon to 6pm) rather than the weekend, when it opens at 10am and stays busy
+  right through to closing. 4.4★ (3,424 reviews) — what visitors say, hours, and
+  tips.
+country: France
+region: Toulouse
+category: attraction
+pubDate: '2026-09-11T07:45:57.521Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mus%C3%A9e_des_Augustin%2C_l%27aile_Darcy_-_Viollet-le-duc.jpg/1920px-Mus%C3%A9e_des_Augustin%2C_l%27aile_Darcy_-_Viollet-le-duc.jpg"
-  credit: "Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_Augustin,_l%27aile_Darcy_-_Viollet-le-duc.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Mus%C3%A9e_des_Augustin%2C_l%27aile_Darcy_-_Viollet-le-duc.jpg/1920px-Mus%C3%A9e_des_Augustin%2C_l%27aile_Darcy_-_Viollet-le-duc.jpg
+  credit: 'Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_Augustin,_l%27aile_Darcy_-_Viollet-le-duc.jpg
   focus:
     x: 55
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/53501134_9jY-6em-w9E1ffJ6h2V3OT31iZzSir4Sm3nYUz4og3k.jpg"
-    credit: "Photo: Foursquare user content (Musée des Augustins)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b96adcbf964a52077dd34e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/53501134_9jY-6em-w9E1ffJ6h2V3OT31iZzSir4Sm3nYUz4og3k.jpg
+    credit: 'Photo: Foursquare user content (Musée des Augustins)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b96adcbf964a52077dd34e3'
 place:
-  id: "ChIJm47EwJy8rhIRtd0DFFUgx7M"
-  name: "Musée des Augustins"
-  address: "21 Rue de Metz, 31000 Toulouse, France"
+  id: ChIJm47EwJy8rhIRtd0DFFUgx7M
+  name: Musée des Augustins
+  address: '21 Rue de Metz, 31000 Toulouse, France'
   rating: 4.4
-  userRatingsTotal: 3304
-  googleMapsUrl: "https://maps.google.com/?cid=12954358402934627765&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3424
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12954358402934627765&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.6007949
   lng: 1.4466789999999998
-  phone: "+33 5 61 22 21 82"
+  phone: +33 5 61 22 21 82
   openingHours:
-    - "Monday: 12:00 – 6:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: 12:00 – 6:00 PM"
-    - "Friday: 12:00 – 6:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+    - 'Monday: 12:00 – 6:00 PM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: Closed'
+    - 'Thursday: 12:00 – 6:00 PM'
+    - 'Friday: 12:00 – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-11
+    updated: 2026-09-11T00:00:00.000Z
     weekdayBusy:
       - 13
       - 14
@@ -54,24 +63,47 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_4d377867554646443064745249687238794a774537346d4a496843"
+    venueId: ven_4d377867554646443064745249687238794a774537346d4a496843
 tags:
-  - "toulouse"
-  - "museum"
-quickAnswer: "The Musée des Augustins in central Toulouse, a short walk from Place du Capitole, is best visited on a weekday afternoon (Monday, Thursday or Friday, noon to 6pm) rather than the weekend, when it opens at 10am and stays busy right through to closing. The building itself, a former Augustinian monastery, is as much the draw as the collection, which centers on Romanesque and Gothic sculpture pulled from Toulouse's demolished medieval churches. Give it 90 minutes to two hours, more if you linger in the cloister garden."
+  - toulouse
+  - museum
+quickAnswer: >-
+  The Musée des Augustins in central Toulouse, a short walk from Place du
+  Capitole, is best visited on a weekday afternoon (Monday, Thursday or Friday,
+  noon to 6pm) rather than the weekend, when it opens at 10am and stays busy
+  right through to closing. The building itself, a former Augustinian monastery,
+  is as much the draw as the collection, which centers on Romanesque and Gothic
+  sculpture pulled from Toulouse's demolished medieval churches. Give it 90
+  minutes to two hours, more if you linger in the cloister garden.
 faq:
-  - q: "How do I get to the Musée des Augustins by metro?"
-    a: "Take Line A to Esquirol station, then walk about 5 minutes to 21 Rue de Metz. It's also a 3-4 minute walk from Place du Capitole."
-  - q: "What are the opening hours?"
-    a: "Monday, Thursday and Friday it's open noon to 6pm; Saturday and Sunday 10am to 6pm. It's closed all day Tuesday and Wednesday, so plan around that."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekends stay busy from the 10am opening straight through to closing. A weekday afternoon, arriving close to the noon opening on Monday, Thursday or Friday, is a calmer option."
-  - q: "How long should I plan for a visit?"
-    a: "Around 90 minutes for a focused look at the cloister and refectory sculpture, up to two hours if you also want to read the panels and see the upstairs painting galleries."
-  - q: "What's the museum actually known for?"
-    a: "Its Romanesque and Gothic sculpture, especially capitals and carved fragments salvaged from Toulouse churches and cloisters demolished after the Revolution. The painting collection upstairs is secondary but worthwhile."
+  - q: How do I get to the Musée des Augustins by metro?
+    a: >-
+      Take Line A to Esquirol station, then walk about 5 minutes to 21 Rue de
+      Metz. It's also a 3-4 minute walk from Place du Capitole.
+  - q: What are the opening hours?
+    a: >-
+      Monday, Thursday and Friday it's open noon to 6pm; Saturday and Sunday
+      10am to 6pm. It's closed all day Tuesday and Wednesday, so plan around
+      that.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekends stay busy from the 10am opening straight through to closing. A
+      weekday afternoon, arriving close to the noon opening on Monday, Thursday
+      or Friday, is a calmer option.
+  - q: How long should I plan for a visit?
+    a: >-
+      Around 90 minutes for a focused look at the cloister and refectory
+      sculpture, up to two hours if you also want to read the panels and see the
+      upstairs painting galleries.
+  - q: What's the museum actually known for?
+    a: >-
+      Its Romanesque and Gothic sculpture, especially capitals and carved
+      fragments salvaged from Toulouse churches and cloisters demolished after
+      the Revolution. The painting collection upstairs is secondary but
+      worthwhile.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 ## What you're actually walking into
 

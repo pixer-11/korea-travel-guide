@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: boston-the-paul-revere-house
-srcHash: '15b57c9cd097'
+srcHash: 'e9619c76e44e'
 title: 保罗·里维尔故居：波士顿旅行指南（4.5星）
-description: 保罗·里维尔故居坐落在波士顿北角（North End）的北广场19号（19 N Square），位于自由之路（Freedom Trail）沿线，距离法尼尔厅（Faneuil Hall）只需几分钟步行路程。4.5星（5,006条点评）——游客评价、开放时间与游览建议。
+description: 保罗·里维尔故居坐落在波士顿北角（North End）的北广场19号（19 N Square），位于自由之路（Freedom Trail）沿线，距离法尼尔厅（Faneuil Hall）只需几分钟步行路程。4.5星（5,161条点评）——游客评价、开放时间与游览建议。
 quickAnswer: 保罗·里维尔故居坐落在波士顿北角（North End）的北广场19号（19 N Square），位于自由之路（Freedom Trail）沿线，距离法尼尔厅（Faneuil Hall）只需几分钟步行路程。每天开放，时间为上午10点到下午5点15分，工作日一开门去最为清静；周末上午11点到下午4点人会变多，如果只能选周六或周日前往，建议卡在上午10点到11点这个时间段。这里是一栋小房子，按房间参观，不是那种逛起来没完没了的大型博物馆，预留20到30分钟就够了。
 faq:
   - q: 保罗·里维尔故居具体在哪里？

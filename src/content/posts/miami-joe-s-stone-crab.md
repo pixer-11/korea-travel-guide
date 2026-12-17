@@ -3,7 +3,7 @@ title: 'Joe''s Stone Crab: Where to Eat in Miami (4.5★)'
 description: >-
   Joe's Stone Crab, at 11 Washington Ave in Miami Beach's South of Fifth
   neighborhood, is the century-old institution where stone crab season (roughly
-  mid-October through mid-May) draws lines out the door. 4.5★ (11,676 reviews) —
+  mid-October through mid-May) draws lines out the door. 4.5★ (11,892 reviews) —
   what visitors say, hours, and tips.
 country: United States
 region: Miami
@@ -21,7 +21,7 @@ place:
   name: Joe's Stone Crab
   address: '11 Washington Ave, Miami Beach, FL 33139, USA'
   rating: 4.5
-  userRatingsTotal: 11676
+  userRatingsTotal: 11892
   priceLevel: 4
   googleMapsUrl: >-
     https://maps.google.com/?cid=8826021461477702891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -92,7 +92,7 @@ faq:
       there's no direct subway line to Miami Beach.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-11'
+updatedDate: '2026-12-17'
 ---
 You smell it before you see it, that briny, buttery haze drifting off Washington Avenue as valets wave cars into a lot that's never quite big enough. Joe's Stone Crab has been doing this since 1913, and the building itself feels like it's absorbed a century of clattering trays and cracked shells: high ceilings, dark wood booths, black-and-white photos of old Miami on the walls, a dining room so large it swallows a Friday-night crowd and still fills back up an hour later.
 

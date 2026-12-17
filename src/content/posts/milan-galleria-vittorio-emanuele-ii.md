@@ -4,7 +4,7 @@ description: >-
   The Galleria Vittorio Emanuele II is Milan's grand 19th-century glass-domed
   arcade linking Piazza del Duomo to Piazza della Scala — free to enter, open 24
   hours, and best seen between 7am and 9am before the tour groups and shoppers
-  arrive. 4.7★ (115,696 reviews) — what visitors say, hours, and tips.
+  arrive. 4.7★ (117,804 reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: hidden-gem
@@ -27,7 +27,7 @@ place:
   name: Galleria Vittorio Emanuele II
   address: '20123 Milan, Metropolitan City of Milan, Italy'
   rating: 4.7
-  userRatingsTotal: 115696
+  userRatingsTotal: 117804
   googleMapsUrl: >-
     https://maps.google.com/?cid=2813514643363451926&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -110,7 +110,7 @@ faq:
       arcade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 ## Why go

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: toulouse-couvent-des-jacobins
-srcHash: '1fc722e96626'
+srcHash: '784a72955c02'
 title: 'Couvent des Jacobins: guía de viaje de Toulouse (4,6★)'
-description: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y permanece cerrado los lunes y jueves. Descubre aquí su valoración de 4,6★ (7.771 reseñas), qué opinan los visitantes, los horarios y algunos consejos prácticos.
+description: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y permanece cerrado los lunes y jueves. Descubre aquí su valoración de 4,6★ (7.919 reseñas), qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y cierra los lunes y jueves. Los fines de semana hay bastante afluencia durante todo el horario de apertura, de 10:00 a 18:00, así que la mejor opción para encontrar la nave vacía es acudir un día entre semana justo a la hora de apertura. Conviene reservar entre 45 minutos y una hora para recorrer la iglesia, el claustro y el jardín.
 faq:
   - q: ¿Cuál es el horario de apertura del Couvent des Jacobins?

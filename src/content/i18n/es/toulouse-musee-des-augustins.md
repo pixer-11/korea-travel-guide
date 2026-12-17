@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: toulouse-musee-des-augustins
-srcHash: '7842b8955a43'
+srcHash: '7eaf1773ab43'
 title: 'Museo de los Agustinos: guía de viaje de Toulouse (4,4★)'
-description: 'El Museo de los Agustinos, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, se disfruta mejor entre semana por la tarde (lunes, jueves o viernes, de 12 a 18 h) que en fin de semana, cuando abre a las 10 h y se mantiene concurrido hasta el cierre. 4,4★ (3.304 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
+description: 'El Museo de los Agustinos, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, se disfruta mejor entre semana por la tarde (lunes, jueves o viernes, de 12 a 18 h) que en fin de semana, cuando abre a las 10 h y se mantiene concurrido hasta el cierre. 4,4★ (3.424 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: El Museo de los Agustinos, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, se disfruta mejor entre semana por la tarde (lunes, jueves o viernes, de 12 a 18 h) que en fin de semana, cuando abre a las 10 h y permanece concurrido hasta el cierre. El propio edificio, un antiguo monasterio agustino, atrae tanto como la colección, centrada en escultura románica y gótica rescatada de las iglesias medievales demolidas de Toulouse. Calcule entre 90 minutos y dos horas, más si se detiene en el jardín del claustro.
 faq:
   - q: ¿Cómo se llega al Museo de los Agustinos en metro?

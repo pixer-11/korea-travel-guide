@@ -1,45 +1,56 @@
 ---
-title: "Kerala Folklore Museum: Kochi Travel Guide (4.3★)"
-description: "Kerala Folklore Museum in Thevara, Kochi, is a privately built three-storey museum assembled from salvaged temple and palace woodwork, packed with antiques, masks and folk art. 4.3★ (12,296 reviews) — what visitors say, hours, and tips."
-country: "India"
-region: "Kochi"
-category: "attraction"
-pubDate: "2026-09-12T07:49:44.118Z"
+title: 'Kerala Folklore Museum: Kochi Travel Guide (4.3★)'
+description: >-
+  Kerala Folklore Museum in Thevara, Kochi, is a privately built three-storey
+  museum assembled from salvaged temple and palace woodwork, packed with
+  antiques, masks and folk art. 4.3★ (12,509 reviews) — what visitors say,
+  hours, and tips.
+country: India
+region: Kochi
+category: attraction
+pubDate: '2026-09-12T07:49:44.118Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/2025_-_Kerala_Folklore_Museum_-_08.jpg/3840px-2025_-_Kerala_Folklore_Museum_-_08.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/2025_-_Kerala_Folklore_Museum_-_08.jpg/3840px-2025_-_Kerala_Folklore_Museum_-_08.jpg
   credit: 'Photo: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2025_-_Kerala_Folklore_Museum_-_08.jpg
+  source: >-
+    https://commons.wikimedia.org/wiki/File:2025_-_Kerala_Folklore_Museum_-_08.jpg
   via: act
   focus:
     x: 45
     'y': 45
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/2025_-_Kerala_Folklore_Museum_-_22.jpg/3840px-2025_-_Kerala_Folklore_Museum_-_22.jpg
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/2025_-_Kerala_Folklore_Museum_-_22.jpg/3840px-2025_-_Kerala_Folklore_Museum_-_22.jpg
     credit: 'Photo: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:2025_-_Kerala_Folklore_Museum_-_22.jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:2025_-_Kerala_Folklore_Museum_-_22.jpg
 place:
-  id: "ChIJhUQZzfVyCDsRcZx34VDFxWE"
-  name: "Kerala Folklore Museum"
-  address: "2059C, 26, Pandit Karuppan Rd, near Thevara Ferry Road, Junction, Thevara, Kochi, Kerala 682013, India"
+  id: ChIJhUQZzfVyCDsRcZx34VDFxWE
+  name: Kerala Folklore Museum
+  address: >-
+    2059C, 26, Pandit Karuppan Rd, near Thevara Ferry Road, Junction, Thevara,
+    Kochi, Keralam 682013, India
   rating: 4.3
-  userRatingsTotal: 12296
-  googleMapsUrl: "https://maps.google.com/?cid=7045254143261777009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 12509
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7045254143261777009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 9.932961599999999
   lng: 76.2990524
-  phone: "+91 70347 77499"
+  phone: +91 70347 77499
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-12
+    updated: 2026-09-12T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -49,24 +60,45 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_4557784644563433785a63527344437956667a5a5155684a496843"
+    venueId: ven_4557784644563433785a63527344437956667a5a5155684a496843
 tags:
-  - "kochi"
-  - "museum"
-quickAnswer: "Kerala Folklore Museum in Thevara, Kochi, is a privately built three-storey museum assembled from salvaged temple and palace woodwork, packed with antiques, masks and folk art. It's open daily 9am–6pm and well worth 60–90 minutes; go right at opening, between 9am and 10am, since weekends fill up from noon to 4pm. Combine it with a walk along nearby Thevara Ferry Road for an easy half-day in south Kochi."
+  - kochi
+  - museum
+quickAnswer: >-
+  Kerala Folklore Museum in Thevara, Kochi, is a privately built three-storey
+  museum assembled from salvaged temple and palace woodwork, packed with
+  antiques, masks and folk art. It's open daily 9am–6pm and well worth 60–90
+  minutes; go right at opening, between 9am and 10am, since weekends fill up
+  from noon to 4pm. Combine it with a walk along nearby Thevara Ferry Road for
+  an easy half-day in south Kochi.
 faq:
-  - q: "How long should I spend at Kerala Folklore Museum?"
-    a: "Plan on 60 to 90 minutes for the galleries and architecture; add extra time if a Kathakali or dance performance happens to be running in the theatre hall."
-  - q: "What are the quietest times to visit?"
-    a: "Both weekdays and weekends are calmest between 9am and 10am, right after the 9am opening. Weekend afternoons from 12pm to 4pm are the busiest window, so avoid arriving then if you can."
-  - q: "How do I get to the museum from Fort Kochi?"
-    a: "The most scenic route is by ferry across to Thevara Ferry jetty, then a short auto-rickshaw or walk to Pandit Karuppan Road. By road it's roughly a 20-30 minute taxi or auto ride depending on traffic."
-  - q: "Is the museum open every day?"
-    a: "Yes, it keeps the same hours daily, 9am to 6pm, with no weekly closure day."
-  - q: "Is there anything to do near the museum afterward?"
-    a: "Thevara is a quiet residential area, so most visitors take the ferry back toward Fort Kochi or Ernakulam and combine the museum with Fort Kochi's churches and colonial architecture the same day."
+  - q: How long should I spend at Kerala Folklore Museum?
+    a: >-
+      Plan on 60 to 90 minutes for the galleries and architecture; add extra
+      time if a Kathakali or dance performance happens to be running in the
+      theatre hall.
+  - q: What are the quietest times to visit?
+    a: >-
+      Both weekdays and weekends are calmest between 9am and 10am, right after
+      the 9am opening. Weekend afternoons from 12pm to 4pm are the busiest
+      window, so avoid arriving then if you can.
+  - q: How do I get to the museum from Fort Kochi?
+    a: >-
+      The most scenic route is by ferry across to Thevara Ferry jetty, then a
+      short auto-rickshaw or walk to Pandit Karuppan Road. By road it's roughly
+      a 20-30 minute taxi or auto ride depending on traffic.
+  - q: Is the museum open every day?
+    a: >-
+      Yes, it keeps the same hours daily, 9am to 6pm, with no weekly closure
+      day.
+  - q: Is there anything to do near the museum afterward?
+    a: >-
+      Thevara is a quiet residential area, so most visitors take the ferry back
+      toward Fort Kochi or Ernakulam and combine the museum with Fort Kochi's
+      churches and colonial architecture the same day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-17'
 ---
 The building itself is the first exhibit. Kerala Folklore Museum in Thevara was built by an antiques collector using pillars, beams and doorways salvaged from old Kerala tharavads, temples and palaces, so the structure rises through three distinct architectural styles as you climb, from a stone-floored Cochin-style ground level to a wood-heavy Malabar-style top floor. You're walking through a physical timeline of regional carpentry before you've even reached a display case.
 

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kochi-kerala-folklore-museum
-srcHash: '13ef6bbbbc54'
+srcHash: '0294381e40be'
 title: 'Museo de Folclore de Kerala: Guía de viaje de Kochi (4.3★)'
-description: 'El Museo de Folclore de Kerala, en Thevara (Kochi), es un museo privado de tres plantas construido con maderas rescatadas de templos y palacios, repleto de antigüedades, máscaras y arte popular. 4.3★ (12.296 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo de Folclore de Kerala, en Thevara (Kochi), es un museo privado de tres plantas construido con maderas rescatadas de templos y palacios, repleto de antigüedades, máscaras y arte popular. 4.3★ (12.509 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Folclore de Kerala, en Thevara (Kochi), es un museo privado de tres plantas construido con maderas rescatadas de templos y palacios, repleto de antigüedades, máscaras y arte popular. Abre todos los días de 9:00 a 18:00 y merece una visita de 60 a 90 minutos; conviene ir justo al abrir, entre las 9:00 y las 10:00, ya que los fines de semana se llena entre el mediodía y las 16:00. Se puede combinar con un paseo por la cercana Thevara Ferry Road para completar una media jornada tranquila en el sur de Kochi.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Folclore de Kerala?

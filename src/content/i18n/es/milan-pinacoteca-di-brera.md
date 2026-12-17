@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: milan-pinacoteca-di-brera
-srcHash: '01c9fd2b4622'
+srcHash: '7c1436999420'
 title: 'Pinacoteca de Brera: Guía de viaje de Milán (4,7★)'
-description: 'La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Montenapoleone o Lanza (línea 2). 4,7★ (35.279 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Montenapoleone o Lanza (línea 2). 4,7★ (36.124 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Montenapoleone o Lanza (línea 2). En unas dos horas se pueden ver el escorzado "Cristo muerto" de Mantegna, el retablo Montefeltro de Piero della Francesca y "Los desposorios de la Virgen" de Rafael. Conviene ir justo a la apertura o después de las 18:00 para evitar la aglomeración de fin de semana que se forma entre las 10:00 y las 18:00.
 faq:
   - q: ¿Cómo se llega a la Pinacoteca de Brera en transporte público?

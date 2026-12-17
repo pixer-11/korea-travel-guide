@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: milan-colonne-di-san-lorenzo
-srcHash: '122a43e46ff7'
-title: 圣洛伦佐柱廊：米兰旅行指南（4.5★）
-description: 圣洛伦佐柱廊（Colonne di San Lorenzo）由16根罗马大理石柱组成，矗立在博尔塔提契内塞大道（Corso di Porta Ticinese）上，正对圣欧斯托焦圣殿（Basilica di Sant'Eustorgio），作为露天街头古迹全天开放。4.5★（518条评价）——看看游客怎么说，附开放时间与游览建议。
+srcHash: 'bfbd0bd43e69'
+title: 圣洛伦佐柱廊：米兰旅行指南（4.4★）
+description: 圣洛伦佐柱廊（Colonne di San Lorenzo）由16根罗马大理石柱组成，矗立在博尔塔提契内塞大道（Corso di Porta Ticinese）上，正对圣欧斯托焦圣殿（Basilica di Sant'Eustorgio），作为露天街头古迹全天开放。4.4★（738条评价）——看看游客怎么说，附开放时间与游览建议。
 quickAnswer: 圣洛伦佐柱廊由16根罗马大理石柱组成，矗立在博尔塔提契内塞大道上，正对圣欧斯托焦圣殿，作为露天街头古迹全天候开放。花15到20分钟看看柱子、拍拍照、读读铭牌就够了，之后可以顺路走进提契内塞（Ticinese）街区，一路逛到纳维利运河区（Navigli）。清晨或工作日下午人最少，那时开胃酒时段的人潮还没占领台阶。
 faq:
   - q: 游览圣洛伦佐柱廊需要预留多少时间？

@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: segovia-palacio-real-de-la-granja-garden
-srcHash: 'd3bf8beb5c16'
+srcHash: '7e4d4d2a6f59'
 title: '라 그란하 왕궁 정원: 세고비아 여행 가이드'
-description: 라 그란하 왕궁 정원(Palacio Real de la Granja Garden)은 세고비아 시내에서 남동쪽으로 약 11km 떨어진 산 일데폰소 왕령지(Real Sitio de San Ildefonso)에 있으며, 매일 오전 10시부터 오후 8시까지 문을 엽니다. 평점 4.6점(리뷰 1,883건)을 기록한 이곳의 방문객 후기와 운영 시간, 방문 팁을 소개합니다.
+description: 라 그란하 왕궁 정원(Palacio Real de la Granja Garden)은 세고비아 시내에서 남동쪽으로 약 11km 떨어진 산 일데폰소 왕령지(Real Sitio de San Ildefonso)에 있으며, 매일 오전 10시부터 오후 8시까지 문을 엽니다. 평점 4.6점(리뷰 2,013건)을 기록한 이곳의 방문객 후기와 운영 시간, 방문 팁을 소개합니다.
 quickAnswer: 라 그란하 왕궁 정원은 세고비아 시내에서 남동쪽으로 약 11km 떨어진 산 일데폰소 왕령지에 자리하고 있으며, 매일 오전 10시부터 오후 8시까지 운영됩니다. 여름철 선택된 오후 시간대에 주로 열리는 분수 쇼를 보러 가는 방문객이 많으니, 화단과 숲길을 둘러보려면 두세 시간 정도 일정을 잡아두시길 권합니다. 쇼가 열리는 날에는 유명세만큼 붐비는 편이니, 한산한 길을 원하신다면 개장 시간에 맞춰 도착하시는 것이 좋습니다.
 faq:
   - q: 세고비아에서 라 그란하 왕궁 정원까지 어떻게 가나요?

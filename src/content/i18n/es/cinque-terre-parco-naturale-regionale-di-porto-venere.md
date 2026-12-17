@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: cinque-terre-parco-naturale-regionale-di-porto-venere
-srcHash: 'a9473cde5646'
+srcHash: 'd54cf2567d28'
 title: 'Parco Naturale Regionale di Porto Venere: guía de viaje de Cinque Terre'
-description: 'El Parco Naturale Regionale di Porto Venere abarca el promontorio, el litoral y las islas que rodean el pueblo de Porto Venere, justo al sur de Cinque Terre, y permanece abierto las 24 horas todos los días, sin entrada ni taquilla. 4.7★ (9.795 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Parco Naturale Regionale di Porto Venere abarca el promontorio, el litoral y las islas que rodean el pueblo de Porto Venere, justo al sur de Cinque Terre, y permanece abierto las 24 horas todos los días, sin entrada ni taquilla. 4.7★ (9.824 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parco Naturale Regionale di Porto Venere abarca el promontorio, el litoral y las islas que rodean el pueblo de Porto Venere, justo al sur de Cinque Terre, y permanece abierto las 24 horas todos los días, sin entrada ni taquilla. Recibe muchísimas visitas, así que conviene recorrer el sendero de la Gruta de Byron o subir al Castillo Doria antes de las 11:00, ya que los fines de semana el lugar se llena entre las 11:00 y las 19:00. Calcule entre dos y cuatro horas si además quiere curiosear por la iglesia de San Pietro y las ruinas del antiguo fuerte.
 faq:
   - q: ¿Hace falta entrada para acceder al parque?

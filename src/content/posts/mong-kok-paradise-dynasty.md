@@ -2,7 +2,7 @@
 title: 'Paradise Dynasty: Where to Eat in Mong Kok (4.8★)'
 description: >-
   Paradise Dynasty in Mong Kok is best known for its rainbow xiao long bao —
-  eight colors, eight flavors, on one steamer tray. 4.8★ (6,404 reviews) — what
+  eight colors, eight flavors, on one steamer tray. 4.8★ (6,863 reviews) — what
   visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
@@ -26,7 +26,7 @@ place:
   name: Paradise Dynasty
   address: 'Hong Kong, Kowloon, Mong Kok, Nathan Rd, 625 & 639號Shop no.203 and 205, 2/F'
   rating: 4.8
-  userRatingsTotal: 6404
+  userRatingsTotal: 6863
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=2569884403623998527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -89,7 +89,7 @@ faq:
       weekend evening groups should expect a queue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-12'
+updatedDate: '2026-12-17'
 ---
 
 ## Why Paradise Dynasty stands out

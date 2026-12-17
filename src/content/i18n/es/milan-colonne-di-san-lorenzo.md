@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: milan-colonne-di-san-lorenzo
-srcHash: '122a43e46ff7'
-title: 'Columnas de San Lorenzo: Guía de Viaje de Milán (4.5★)'
-description: 'Las Columnas de San Lorenzo son 16 columnas romanas de mármol situadas en el Corso di Porta Ticinese, justo frente a la Basílica de San Eustorgio, abiertas las 24 horas por tratarse de un monumento callejero al aire libre. 4.5★ (518 reseñas): lo que opinan los visitantes, horarios y consejos.'
+srcHash: 'bfbd0bd43e69'
+title: 'Columnas de San Lorenzo: Guía de Viaje de Milán (4.4★)'
+description: 'Las Columnas de San Lorenzo son 16 columnas romanas de mármol situadas en el Corso di Porta Ticinese, justo frente a la Basílica de San Eustorgio, abiertas las 24 horas por tratarse de un monumento callejero al aire libre. 4.4★ (738 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: Las Columnas de San Lorenzo son 16 columnas romanas de mármol situadas en el Corso di Porta Ticinese, justo frente a la Basílica de San Eustorgio, abiertas las 24 horas por tratarse de un monumento callejero al aire libre. Basta con dedicarles entre 15 y 20 minutos para contemplarlas, fotografiarlas y leer las placas informativas; después puede continuarse con un paseo por el barrio de Ticinese hasta los canales de Navigli. La afluencia es menor a primera hora de la mañana o entre semana por la tarde, antes de que la multitud del aperitivo tome los escalones.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar a las Columnas de San Lorenzo?
