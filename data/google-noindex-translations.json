@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "startedOn": "2026-12-17",
+  "reviewOn": "2026-12-31",
+  "decidedBy": "owner, 2026-12-17 (2-week trial)",
+  "why": "Google dropped pages site-wide in early December 2026 (crawled - not indexed 932 -> 1,389, indexed 4,972 -> 4,572 between 12-13 and 12-17) and the 12-13 validation failed on 12-15 with no technical fault found (live URL test passes). Google sends ~1 click/week; Bing sends almost all visits and affiliate clicks, mostly to ja/zh pages. Trial: tell Googlebot alone not to index the ko/ja/es/zh pages, so Google judges ~5.5k English URLs instead of ~28k. Bing, Naver and every other engine read the robots meta, which is unchanged; ads, analytics, sitemaps, hreflang and translation publishing are untouched.",
+  "revert": "Set enabled to false (one line), commit, deploy. Pages drop the googlebot meta on the next build; Google re-indexes as it recrawls.",
+  "baseline": {
+    "google": {
+      "source": "Search Console > Pages, 2026-12-17",
+      "indexed": 4572,
+      "notIndexed": 26994,
+      "crawledNotIndexed": 1389,
+      "discoveredNotIndexed": 22162,
+      "coreSetIndexed": "309/410 (data/logs/index-core-set.jsonl, 2026-12-16)",
+      "crawledNotIndexedSampleByLang": { "en": 303, "es": 309, "ja": 265, "ko": 97, "zh": 26 }
+    },
+    "bing": {
+      "source": "Plausible 2026-11-13..12-12 and Bing Webmaster 28d, as recorded 2026-12-13",
+      "searchVisitorsByLang30d": { "zh": 1243, "ja": 983, "en": 427, "ko": 173, "es": 134 },
+      "searchAffiliateClicks30d": 95,
+      "bingClicksPerDay28d": 95,
+      "googleSearchVisitors30d": 7
+    }
+  }
+}

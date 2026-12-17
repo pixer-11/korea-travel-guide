@@ -114,6 +114,11 @@ import ogMirror from '../../data/og-mirror.json';
 import adsData from '../../data/ads.json';
 import siteVerification from '../../data/site-verification.json';
 import { adsEnabled, adsenseLoaderSrc } from '../lib/ads.mjs';
+import googleNoindexConfig from '../../data/google-noindex-translations.json';
+import { googleOnlyNoindex } from '../lib/google-noindex.mjs';
+// Owner trial 2026-12-17: Google alone is told not to index ko/ja/es/zh pages
+// (src/lib/google-noindex.mjs). Not the `noindex` prop: ads stay on.
+const googleNoindex = googleOnlyNoindex({ lang, noindex, isNotFound, config: googleNoindexConfig });
 const mirrored = (u: string) => (ogMirror as Record<string, string | null>)[u] ?? u;
 const ogImage = new URL(mirrored(image || '/og-default.jpg'), Astro.site);
 const usesDefaultOg = !image;
@@ -283,6 +288,7 @@ const orgLd = {
     {localized && <link rel="alternate" hreflang="x-default" href={siteHref(localizePath(canonicalPath, 'en'), Astro.site)} />}
     <!-- Allow large image previews (required for Google Discover cards) -->
     <meta name="robots" content={noindex ? 'noindex, follow, max-image-preview:large' : 'max-image-preview:large'} />
+    {googleNoindex && <meta name="googlebot" content="noindex, follow" />}
     <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
 
     <!-- Open Graph -->
