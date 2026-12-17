@@ -15,6 +15,9 @@ heroImage:
   credit: 'Photo: Andrzej Wójtowicz from Poznań, Poland / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Tbilisi_-_Mtatsminda_Park_(9460953464).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - tbilisi

@@ -14,6 +14,14 @@ eventPerformer:
   name: Blue
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Bangkok_cityscape_under_dark_sky.jpg/3840px-Bangkok_cityscape_under_dark_sky.jpg'
+  credit: 'Photo: Jakob Owens / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Bangkok_cityscape_under_dark_sky.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - bangkok
   - event

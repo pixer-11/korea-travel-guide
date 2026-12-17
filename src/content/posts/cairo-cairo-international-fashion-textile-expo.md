@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Cairo International Convention Center
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Gezira_Tower_-_Cairo%2C_Egypt.jpg/3840px-Gezira_Tower_-_Cairo%2C_Egypt.jpg'
+  credit: 'Photo: David Berkowitz / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Gezira_Tower_-_Cairo,_Egypt.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - cairo

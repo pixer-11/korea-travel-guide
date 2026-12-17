@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventVenue: Dubai Exhibition Centre, Expo City and Dubai World Trade Centre
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Grand_Mosque_of_Bur_Dubai.jpg/3840px-Grand_Mosque_of_Bur_Dubai.jpg'
+  credit: 'Photo: ZI Jony / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Grand_Mosque_of_Bur_Dubai.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - dubai

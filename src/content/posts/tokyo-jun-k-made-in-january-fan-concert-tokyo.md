@@ -17,6 +17,14 @@ eventPerformer:
   name: Jun. K
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg/3840px-Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg'
+  credit: 'Photo: David Kernan / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Minato_City,_Tokyo,_Japan_(Night).jpg'
+  focus:
+    x: 65
+    y: 45
 gallery: []
 tags:
   - tokyo

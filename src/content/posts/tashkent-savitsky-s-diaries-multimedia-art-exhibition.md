@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: false
 eventVenue: Tashkent City Mall
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/View_from_Hotel_Uzbekistan_in_Tashkent_2.jpg/3840px-View_from_Hotel_Uzbekistan_in_Tashkent_2.jpg'
+  credit: 'Photo: Adam Harangozó / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:View_from_Hotel_Uzbekistan_in_Tashkent_2.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - tashkent

@@ -19,6 +19,9 @@ heroImage:
   credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Jinci_Temple_74094-Taiyuan_(49222882987).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - taiyuan

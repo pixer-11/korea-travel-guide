@@ -22,6 +22,9 @@ heroImage:
   credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour_--_2019_--_3193-5.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - sydney

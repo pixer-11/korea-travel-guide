@@ -16,6 +16,14 @@ eventPerformer:
   name: Rayhon
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Center_of_Islamic_Civilization_of_Uzbekistan_Tashkent_2026_001.jpg/3840px-Center_of_Islamic_Civilization_of_Uzbekistan_Tashkent_2026_001.jpg'
+  credit: 'Photo: Зинҳор Насрӣ / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Center_of_Islamic_Civilization_of_Uzbekistan_Tashkent_2026_001.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - tashkent

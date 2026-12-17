@@ -19,6 +19,9 @@ heroImage:
   credit: 'Photo: Jorge Cancela / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Taipei_-_Skyline_Sunset.jpg'
+  focus:
+    x: 25
+    y: 40
 gallery: []
 tags:
   - taipei

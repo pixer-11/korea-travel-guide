@@ -13,6 +13,14 @@ eventVenue: Peoples' Friendship Palace
 eventOffers:
   url: https://iticket.uz/en
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/a/aa/Sacred_Heart_Cathedral%2C_Tashkent_14-03.JPG'
+  credit: 'Photo: Bobyrr / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral,_Tashkent_14-03.JPG'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - tashkent

@@ -21,6 +21,9 @@ heroImage:
   credit: 'Photo: Gruyere / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Wellington_Skyline_from_hill.JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - wellington

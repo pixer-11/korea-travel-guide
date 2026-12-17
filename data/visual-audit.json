@@ -8580,7 +8580,7 @@
   "slug": "chamonix-telepherique-aiguille-du-midi",
   "verdict": "MATCH",
   "reason": "patrol replace: Alpine glaciers and peaks visible from Aiguille du Midi",
-  "at": "2026-12-15T19:36:27.281Z"
+  "at": "2026-12-17T19:36:29.764Z"
  },
  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/443283193_G0DKHdIyCxO5VLR0DUmgrcR0lxO_qZSHcBVqwcr-aMY.jpg": {
   "slug": "chamonix-telepherique-aiguille-du-midi",
@@ -26311,6 +26311,12 @@
   "reason": "Marina Bay skyline, but no restaurant/food content",
   "at": "2026-07-25T02:46:32.623Z"
  },
+ "marina-bay-satay-by-the-bay\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Satay_by_the_Bay_%2814314%29.jpg/3840px-Satay_by_the_Bay_%2814314%29.jpg": {
+  "slug": "marina-bay-satay-by-the-bay",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic food court interior, not Satay by the Bay specifically",
+  "at": "2026-12-17T19:36:10.288Z"
+ },
  "marina-bay-singapore-skyline-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Singapore_%28SG%29%2C_Marina_Bay%2C_Night_View_--_2019_--_4573-81.jpg/3840px-Singapore_%28SG%29%2C_Marina_Bay%2C_Night_View_--_2019_--_4573-81.jpg": {
   "slug": "marina-bay-singapore-skyline-view",
   "verdict": "MISMATCH",
@@ -42720,6 +42726,18 @@
   "reason": "hand-reviewed: the Caravan restaurant in Abu Ghosh, Israel (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:37:52.688Z"
  },
+ "tashkent-savitsky-s-diaries-multimedia-art-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/2/23/Savitsky_G.K.jpg": {
+  "slug": "tashkent-savitsky-s-diaries-multimedia-art-exhibition",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Old unrelated portrait, not venue or event",
+  "at": "2026-12-17T19:36:50.792Z"
+ },
+ "tashkent-savitsky-s-diaries-multimedia-art-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/5/59/Savitsky_Art_Gallery_Penza.jpg": {
+  "slug": "tashkent-savitsky-s-diaries-multimedia-art-exhibition",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Russian building, unrelated to Tashkent City Mall venue",
+  "at": "2026-12-17T19:36:49.613Z"
+ },
  "tashkent-sette-restaurant-and-bar\u0001https://fastly.4sqi.net/img/general/original/27227089_7OLE96W2g6-MOKpxw1BgQRkLgMWFLLf6IILRh64qY-w.jpg": {
   "slug": "tashkent-sette-restaurant-and-bar",
   "verdict": "MATCH",
@@ -43805,11 +43823,35 @@
   "reason": "patrol reject: Press conference in Bangladesh, not Tokyo venue",
   "at": "2026-10-18T23:14:59.772Z"
  },
+ "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/1/1c/Jun_Hyo-seong_in_August_2023_01.png": {
+  "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Woman shown is not Jun. K, wrong person",
+  "at": "2026-12-17T19:37:12.727Z"
+ },
  "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Lee_Jun_Ki_K%26C.jpg": {
   "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"jun\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-17T07:44:47.031Z"
+ },
+ "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Jun_Matsui_2014.07.21_%2814803174590%29.jpg/3840px-Jun_Matsui_2014.07.21_%2814803174590%29.jpg": {
+  "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Baseball player, unrelated to JUN. K concert event",
+  "at": "2026-12-17T19:37:11.168Z"
+ },
+ "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Jun_Matsui_2014.07.21_%2814803291617%29.jpg/3840px-Jun_Matsui_2014.07.21_%2814803291617%29.jpg": {
+  "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated baseball player, not this concert event",
+  "at": "2026-12-17T19:37:06.295Z"
+ },
+ "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Jun_Matsui_2014.07.21_%2814803174200%29.jpg/3840px-Jun_Matsui_2014.07.21_%2814803174200%29.jpg": {
+  "slug": "tokyo-jun-k-made-in-january-fan-concert-tokyo",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Baseball player unrelated to this concert event",
+  "at": "2026-12-17T19:37:09.868Z"
  },
  "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/ROSO_-_by_Khalid_AlBusaidi.jpg": {
   "slug": "tokyo-khalid-it-s-always-summer-somewhere-tour-tokyo",
