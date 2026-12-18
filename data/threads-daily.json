@@ -149,29 +149,28 @@
     "marina-bay-singapore-skyline-view",
     "jakarta-enhypen-concert-in-jakarta",
     "niagara-falls-white-water-walk",
-    "santa-maria-de-punilla-cosquin-rock-2027"
+    "santa-maria-de-punilla-cosquin-rock-2027",
+    "lima-pitbull-in-lima"
   ],
-  "lastSentDay": "2026-12-18",
+  "lastSentDay": "2026-12-19",
   "material": {
-    "day": "2026-12-18",
-    "slug": "santa-maria-de-punilla-cosquin-rock-2027",
-    "title": "Cosquín Rock 2027: Dates, Tickets & Venue (Santa María de Punilla)",
+    "day": "2026-12-19",
+    "slug": "lima-pitbull-in-lima",
+    "title": "Pitbull in Lima: Dates, Tickets & Venue (Lima)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-18-santa-maria-de-punilla-cosquin-rock-2027-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-19-lima-pitbull-in-lima-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-19-lima-pitbull-in-lima-2.jpg"
     ],
-    "igCaption": "Two days, one airfield, over 100 artists — Cosquín Rock 2027 hits Santa María de Punilla on February 6-7, with Jack Johnson, Divididos, Babasónicos and Los Fabulosos Cadillacs on the bill. Expect midsummer sun, late-night sets, and fernet con coca at every corner.\n\n#SantaMariadePunilla #Argentina #events #CosquinRock2027 #PunillaValley\n📷 Photo: Arianza1 / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Jmmuguerza / Wikimedia Commons (CC BY-SA 4.0) (edited)",
-    "thOption": "Fernet con coca, sets ending after midnight, and sleeping in Cosquín or Bialet Massé instead of Córdoba city — would you brave the Punilla Valley festival rhythm?",
-    "link": "https://wanderatlasguides.com/posts/santa-maria-de-punilla-cosquin-rock-2027/"
+    "igCaption": "Mr. Worldwide takes over Lima's Costa Verde for one night only — Tuesday, February 9, 2027, open-air at Multiespacio Costa 21 with the Pacific just steps away. Summer heat, sea breeze, and a whole stadium shouting \"Dale!\" back at him\n\n#Lima #Peru #events #travel #wanderatlas\n📷 Photo: slgckgc / Wikimedia Commons (CC BY 2.0) (edited)",
+    "thOption": "It's a Tuesday night show during Lima's evening rush hour, and getting home means thousands leaving at once down a road hemmed in by cliffs and sea. Would you brave it?",
+    "link": "https://wanderatlasguides.com/posts/lima-pitbull-in-lima/"
   },
   "social": {
-    "thDay": "2026-12-18",
-    "thId": "18117645821201891",
+    "thDay": "2026-12-19",
+    "thId": "17986395534139530",
     "igDay": "2026-12-18",
     "igId": "17933562036185629",
-    "thSlug": "santa-maria-de-punilla-cosquin-rock-2027",
+    "thSlug": "lima-pitbull-in-lima",
     "igSlug": "santa-maria-de-punilla-cosquin-rock-2027",
     "history": [
       {
@@ -1365,7 +1364,17 @@
       {
         "day": "2026-12-12",
         "slug": "yas-island-emirates-heritage-village",
-        "thId": "17916485430488669"
+        "thId": "17916485430488669",
+        "insights": {
+          "at": "2026-12-19",
+          "th": {
+            "views": 7,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-13",
@@ -1399,6 +1408,11 @@
         "slug": "santa-maria-de-punilla-cosquin-rock-2027",
         "thId": "18117645821201891",
         "igId": "17933562036185629"
+      },
+      {
+        "day": "2026-12-19",
+        "slug": "lima-pitbull-in-lima",
+        "thId": "17986395534139530"
       }
     ]
   }
