@@ -16,14 +16,6 @@ eventOrganizer:
 eventOffers:
   url: https://nbaevents.nba.com/manchester
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Clippers_%40_Nuggets%2C_2025_NBA_playoffs%2C_Game_1%2C_Ball_Arena.jpg
-  credit: 'Photo: MhcL947 / Wikimedia Commons (CC BY 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Clippers_@_Nuggets,_2025_NBA_playoffs,_Game_1,_Ball_Arena.jpg
-  focus:
-    x: 50
-    'y': 70
 gallery: []
 tags:
   - manchester

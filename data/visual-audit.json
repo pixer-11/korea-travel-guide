@@ -25860,9 +25860,9 @@
  },
  "manchester-nba-manchester-game-2027\u0001https://upload.wikimedia.org/wikipedia/commons/d/dc/Clippers_%40_Nuggets%2C_2025_NBA_playoffs%2C_Game_1%2C_Ball_Arena.jpg": {
   "slug": "manchester-nba-manchester-game-2027",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Live NBA basketball game action, valid event photo",
-  "at": "2026-12-16T21:00:58.636Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"game\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-18T07:51:33.090Z"
  },
  "manchester-people-s-history-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/PeoplesHistoryMuseum.JPG/1920px-PeoplesHistoryMuseum.JPG": {
   "slug": "manchester-people-s-history-museum",
