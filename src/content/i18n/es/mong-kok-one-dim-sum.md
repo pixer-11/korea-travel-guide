@@ -1,66 +1,68 @@
 ---
 lang: es
 slug: mong-kok-one-dim-sum
-srcHash: 'b9487c655191'
-title: 'One Dim Sum: dónde comer en Mong Kok (4,3★)'
-description: 'One Dim Sum está en Tung Choi Street, entre Mong Kok y Prince Edward, y sirve dim sum reconocido por la Guía Michelin a precios económicos. 4,4★ (7.539 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: One Dim Sum está en Tung Choi Street, entre Mong Kok y Prince Edward, y sirve dim sum reconocido por la Guía Michelin a precios económicos. Abre a las 9:30 de la mañana entre semana y a las 9 los fines de semana; conviene llegar justo a la apertura o después de las 8 de la noche para evitar la cola, ya que el horario de mayor afluencia los fines de semana va de 11 a 20 h. El menú es una lista de casillas en papel, el pago en efectivo es lo más práctico y entre los clásicos destacan los bollos horneados de cerdo asado y el har gow.
+srcHash: '7da33c2863db'
+title: 'One Dim Sum: dónde comer en Mong Kok (4.4★)'
+description: En Tung Choi Street, entre Mong Kok y Prince Edward, One Dim Sum sirve a precios asequibles un dim sum reconocido por Michelin. Tiene 4.4★ (7,539 reseñas); le contamos qué opinan los visitantes, su horario y algunos consejos.
+quickAnswer: Entre Mong Kok y Prince Edward, en Tung Choi Street, se encuentra One Dim Sum, donde se sirve a precios asequibles un dim sum reconocido por Michelin. Abre a las 9:30am entre semana y a las 9am los fines de semana. Para evitar la cola, conviene llegar justo a la hora de apertura o después de las 8pm, ya que los fines de semana la mayor afluencia se concentra entre las 11am y las 8pm. La carta es una hoja de papel en la que se marcan los platos, es preferible pagar en efectivo y no faltan clásicos como los bollos horneados de cerdo a la barbacoa o el har gow.
 faq:
   - q: ¿Cómo se llega a One Dim Sum?
-    a: Toma el metro (MTR) hasta la estación de Prince Edward, sal por la salida B2 y camina unos cinco minutos hacia el sur por Tung Choi Street. El local está a pie de calle, en el G/F 209A.
+    a: En MTR hasta la estación de Prince Edward. Tras salir por la salida B2, basta con caminar unos cinco minutos hacia el sur por Tung Choi Street. El local está a pie de calle, en el G/F 209A.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana la afluencia es manejable desde las 10 de la mañana hasta el cierre, a las 11 de la noche. Los fines de semana, el momento más tranquilo es justo a la apertura, a las 9 de la mañana; conviene evitar la franja de 11 a 20 h, cuando las colas son más largas.
+    a: Entre semana, la afluencia es razonable desde las 10am hasta el cierre, a las 11pm. Los fines de semana, la franja más tranquila coincide con la apertura, a las 9am; conviene evitar el horario de 11am a 8pm, cuando las colas son más largas.
   - q: ¿Es caro One Dim Sum?
-    a: No. Se sitúa en el rango económico a medio para el dim sum de Hong Kong, con platos pequeños e individuales que permiten pedir varias especialidades sin que la cuenta se dispare.
+    a: No. Dentro del dim sum de Hong Kong, sus precios van de económicos a moderados, y gracias a sus platos pequeños e individuales es fácil pedir varios sin que la cuenta se dispare.
   - q: ¿Hace falta reservar?
-    a: Funciona por orden de llegada y con cola, no acepta reservas. La mejor forma de reducir la espera es presentarse justo a la apertura o después de las 8 de la noche.
-  - q: ¿Qué pedir primero?
-    a: Empieza por los bollos horneados de cerdo asado, el plato insignia del local, junto con har gow y siu mai, para una primera ronda clásica.
+    a: 'No se admiten reservas: se entra por orden de llegada haciendo cola. La mejor manera de esperar lo menos posible es presentarse justo a la apertura o después de las 8pm.'
+  - q: ¿Qué conviene pedir primero?
+    a: Para una primera ronda clásica, empiece por los bollos horneados de cerdo a la barbacoa, la especialidad de la casa, y acompáñelos de har gow y siu mai.
 ---
 
 ## Por qué ir
 
-En One Dim Sum se comprueba que el buen dim sum no necesita arañas de cristal. Es un local estrecho, iluminado con tubos fluorescentes, situado en Tung Choi Street, más cerca de Prince Edward que del centro de Mong Kok, y lleva años en el radar de la Guía Michelin precisamente por esta cocina sin pretensiones. El har gow llega con una piel translúcida y unos pliegues muy ajustados.
+One Dim Sum demuestra que un gran dim sum no necesita lámparas de araña. Se trata de un local estrecho, iluminado con fluorescentes, situado en Tung Choi Street, más cerca de Prince Edward que del centro de Mong Kok. Lleva años en el radar de Michelin precisamente por esta cocina sin adornos. El har gow llega a la mesa con una masa translúcida y unos pliegues bien apretados.
 
-Los bollos horneados de cerdo asado salen brillantes por el glaseado, ligeramente dulces y todavía tan calientes que empañan la bolsita de papel en la que los sirven.
+Los bollos horneados de cerdo a la barbacoa salen glaseados y ligeramente dulces, y aún están tan calientes que empañan la bolsita de papel en la que se sirven.
 
 ## Cómo llegar
 
-Toma el metro (MTR) hasta la estación de Prince Edward y sal por la salida B2. Desde ahí hay cinco minutos a pie hacia el sur por Tung Choi Street, la misma calle que, más adelante, se conoce como el "Mercado de los Peces Dorados" por sus hileras de tiendas de acuarios. One Dim Sum está a pie de calle, en el G/F 209A, con un letrero sencillo y una ventana que da a la cocina.
+Tome el MTR hasta la estación de Prince Edward y salga por la salida B2. Desde allí hay cinco minutos a pie hacia el sur por Tung Choi Street; algo más abajo, esta misma calle es conocida como el Mercado de los Peces de Colores (Goldfish Market) por sus hileras de tiendas de acuarios. One Dim Sum está a pie de calle, en el G/F 209A, y se reconoce por su sencillo rótulo y por una ventana que da a la cocina.
 
-Si vienes desde el extremo del Mercado de las Damas (Ladies' Market) en Mong Kok, son entre 10 y 15 minutos caminando hacia el norte.
+Si viene desde el extremo de Mong Kok donde se encuentra el Mercado de las Mujeres (Ladies' Market), tendrá que caminar entre 10 y 15 minutos hacia el norte.
 
 ## Qué comer
 
-El menú es una lista de casillas en papel que se marcan con lápiz, y se pide por plato; la mayoría de los precios se sitúan en el rango económico a medio dentro del dim sum de Hong Kong. No hay que darle muchas vueltas: la reputación de la cocina se sostiene en un puñado de platos.
+La carta es una hoja de papel en la que se marcan los platos con un lápiz. Se pide por raciones, y la mayoría tiene un precio entre económico y moderado para lo que es el dim sum en Hong Kong. No le dé demasiadas vueltas: la fama de la cocina se basa en unos pocos platos.
 
-- Bollos horneados de cerdo asado (char siu bao): el pedido insignia, con glaseado dulce y hojaldrado
-- Har gow (dumplings de gamba): piel fina, rellenos con gambas enteras
-- Siu mai (dumplings de cerdo y gamba): compactos, sabrosos, un buen contraste
+- Bollos horneados de cerdo a la barbacoa (char siu bao): el plato estrella, con un glaseado dulce y una masa hojaldrada
+- Har gow (empanadillas de gamba): de masa fina y rellenas de gambas enteras
+- Siu mai (empanadillas de cerdo y gamba): compactas y sabrosas, ideales para contrastar
 - Rollos de fideos de arroz (cheung fun): sedosos, normalmente con gamba o ternera
-- Pastel de nabo (law bak go): frito en sartén, un buen respiro de textura frente a los platos al vapor
+- Pastel de nabo (law bak go): a la plancha, aporta una textura distinta frente a los platos al vapor
 
-Las raciones son de plato pequeño, así que una mesa de dos o tres personas puede pedir sin problema cinco o seis platos y aún tener sitio para el postre.
+Las raciones son pequeñas, así que una mesa de dos o tres personas puede pedir cinco o seis platos sin problema y aún dejar sitio para el postre.
 
 ## Cuándo ir
 
-La afluencia aquí sigue un patrón predecible que conviene tener en cuenta. Entre semana, el ambiente se mantiene manejable desde las 10 de la mañana hasta el cierre, a las 11 de la noche. Los fines de semana solo hay calma muy temprano, a partir de las 9, antes de que se formen las colas.
+La afluencia de público sigue un patrón previsible que conviene tener en cuenta. Entre semana, el ambiente es llevadero desde las 10am hasta el cierre, a las 11pm. Los fines de semana, en cambio, solo hay calma a primera hora, desde las 9am, antes de que llegue la multitud.
 
-La única franja que conviene evitar por completo es la de sábado o domingo entre las 11 y las 20 h: es el tráfico pico que va del almuerzo a la cena, y el local es tan pequeño que una espera corta puede alargarse bastante. Si tienes decidido ir en fin de semana, preséntate justo a la apertura, a las 9, o espera hasta después de las 8 de la noche.
+La franja que debe evitarse a toda costa es la del sábado o el domingo entre las 11am y las 8pm. Es entonces cuando se encadenan las horas punta del almuerzo y de la cena, y el local es tan pequeño que una espera breve puede alargarse mucho. Si quiere ir en fin de semana sin falta, llegue justo a la apertura, a las 9am, o espere hasta después de las 8pm.
 
 ## El ambiente
 
-El interior es reducido: unas pocas mesas, un mostrador de servicio y una vista abierta hacia la cocina, donde los woks y las vaporeras trabajan sin parar. No es un sitio para alargar el té durante horas; la rotación es rápida, el personal es eficiente más que conversador, y el ambiente se parece más al de un comedor bien gestionado que al de un restaurante para sentarse con calma. Eso forma parte de su encanto: aquí se viene por la comida, que llega caliente y rápido, no por el ambiente.
+El interior es reducido: unas pocas mesas, un mostrador y una cocina a la vista en la que los woks y las vaporeras no paran ni un momento. No es un sitio para quedarse horas tomando té. Las mesas se renuevan con rapidez, el personal es más eficiente que conversador y el ambiente se parece más al de un comedor bien organizado que al de un restaurante tradicional.
 
-## Cómo visitarlo como un local
+En eso reside parte de su encanto: aquí se viene a que la comida llegue caliente y rápido, no a disfrutar del ambiente.
 
-One Dim Sum es un local muy conocido: genera colas largas y aparece con frecuencia en listas de los mejores restaurantes, así que no esperes encontrar un lugar tranquilo y sin descubrir. La estrategia inteligente es adelantarse a la multitud, no esperar evitarla del todo.
+## Cómo ir como un local
 
-- **Elige bien el horario**: las mañanas entre semana desde la apertura, o después de las 8 de la noche cualquier día, son las opciones más tranquilas
-- **Para pedir**: te darán una lista con casillas y un lápiz; marca directamente las cantidades, sin necesidad de llamar varias veces al camarero
-- **Para pagar**: lo más seguro es llevar efectivo, aunque muchos locales de dim sum en Hong Kong ya aceptan tarjeta; no des por hecho que el pago móvil esté disponible en todas partes
-- **Normas de la cola**: si hay fila, el personal suele apuntar el número de personas del grupo y sentarlas a medida que se liberan mesas; no conviene quedarse rondando junto a mesas ocupadas
-- **Propinas**: no se esperan, más allá del cargo por servicio que ya suele incluir la cuenta
-- **El error que hay que evitar**: pedir de más. Los platos llegan rápido y en múltiplos (el siu mai y el har gow suelen venir en raciones de 3 o 4 piezas), así que conviene dosificar los pedidos si el grupo es pequeño
+One Dim Sum es muy conocido: forma largas colas y aparece con frecuencia en las listas de los mejores locales, así que no espere un rincón tranquilo por descubrir. Lo más sensato es adelantarse a la multitud, no confiar en esquivarla por completo.
 
-Calcula entre 30 y 45 minutos para completar una buena ronda de platos: no es un lugar para un brunch pausado, y el ritmo de rotación premia a quienes comen con eficiencia y siguen su camino.
+- **Elija bien el momento**: las mañanas entre semana desde la apertura, o cualquier día después de las 8pm, son las opciones más tranquilas
+- **Cómo pedir**: le darán una hoja y un lápiz para que marque directamente las cantidades, de modo que no tendrá que llamar al camarero una y otra vez
+- **Pago**: lo más seguro es llevar efectivo, aunque hoy muchos locales de dim sum de Hong Kong aceptan tarjeta; no dé por hecho que aquí se acepte siempre el pago con el móvil
+- **Normas de la cola**: si hay fila, el personal suele preguntar cuántos son y les va sentando a medida que se liberan mesas. No se quede rondando junto a las mesas ocupadas
+- **Propinas**: no se esperan, más allá del cargo por servicio que ya pueda figurar en la cuenta
+- **El error que debe evitar**: pedir de más. Los platos llegan enseguida y en varias unidades (el siu mai y el har gow suelen servirse de 3-4 piezas por ración), así que, si son pocos, marque los platos con moderación
+
+Calcule entre 30-45 minutos para una buena ronda de platos. No es un lugar para un brunch pausado, y el ritmo con que se renuevan las mesas favorece a quienes comen sin entretenerse y dejan el sitio libre.

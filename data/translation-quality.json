@@ -4557,11 +4557,11 @@
   "at": "2026-08-15T08:46:01.535Z"
  },
  "es/milan-colonne-di-san-lorenzo": {
-  "hash": "ee9c44cd4f0b",
+  "hash": "ec96b6ab7e06",
   "score": 1,
   "registerBreak": false,
-  "worst": "como si todo urbanista desde la caída de Roma se hubiera olvidado de ellas",
-  "at": "2026-08-15T06:39:21.163Z"
+  "worst": "aparecen de repente en mitad de la acera, como si todos los urbanistas desde la",
+  "at": "2026-12-18T07:38:48.788Z"
  },
  "es/milan-duomo-di-milano": {
   "hash": "6abe6ea1828b",
@@ -11809,11 +11809,11 @@
   "at": "2026-08-15T03:00:36.283Z"
  },
  "ja/milan-colonne-di-san-lorenzo": {
-  "hash": "e59023835705",
+  "hash": "4bda53e5d97d",
   "score": 1,
   "registerBreak": false,
-  "worst": "約2000年近くにわたって使われ続けてきた通りの上で。",
-  "at": "2026-08-15T06:28:23.584Z"
+  "worst": "呼び止める人も、チケットを売る人もいません。",
+  "at": "2026-12-18T07:38:56.659Z"
  },
  "ja/milan-duomo-di-milano": {
   "hash": "f9a1d22a16d6",
@@ -19012,11 +19012,11 @@
   "at": "2026-08-15T09:05:18.108Z"
  },
  "ko/milan-colonne-di-san-lorenzo": {
-  "hash": "39b63eefea38",
+  "hash": "95abf7efe14d",
   "score": 1,
   "registerBreak": false,
-  "worst": "코르소 디 포르타 티치네세를 따라 걷다 모퉁이를 돌면, 로마 제국 멸망 이후 어느 도시계획가에게도 잊힌 듯한 모습으로",
-  "at": "2026-08-15T08:34:58.561Z"
+  "worst": "기둥 위에는 엔타블레이처 한 덩이만 남아 있어 사실상 허공을 떠받치고 있는 셈입니다.",
+  "at": "2026-12-18T07:39:02.813Z"
  },
  "ko/milan-duomo-di-milano": {
   "hash": "17a3dc231348",
@@ -25872,11 +25872,11 @@
   "at": "2026-08-15T04:04:08.970Z"
  },
  "zh/milan-colonne-di-san-lorenzo": {
-  "hash": "7d26db4c0619",
+  "hash": "647c1c659e8c",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于这是一处位于公共街道上的露天古迹，全天24小时、每天都可以参观——没有闸门、售票处，也没有闭馆时间需要顾虑。",
-  "at": "2026-08-16T11:22:58.512Z"
+  "worst": "柱子后方是圣欧斯托焦圣殿（Basilica di Sant'Eustorgio）的红砖立面；柱子前方，电车轨道纵横",
+  "at": "2026-12-18T07:39:06.677Z"
  },
  "zh/milan-duomo-di-milano": {
   "hash": "baf9d9b22849",
@@ -44308,5 +44308,61 @@
   "registerBreak": false,
   "worst": "有经验的观众通常会带上这些：防滑靴：札幌的人行道一旦结冰，就会一直冻着",
   "at": "2026-12-17T08:26:46.284Z"
+ },
+ "es/mong-kok-one-dim-sum": {
+  "hash": "85b4a01389eb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Normas de la cola: si hay fila, el personal sue",
+  "at": "2026-12-18T07:38:49.469Z"
+ },
+ "ja/mong-kok-one-dim-sum": {
+  "hash": "5a6dde926bbc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "豪華なシャンデリアがなくても、点心は十分においしくなります。一點心はそれを実感させてくれる店です。",
+  "at": "2026-12-18T07:38:57.906Z"
+ },
+ "ko/mong-kok-one-dim-sum": {
+  "hash": "cbc07bb32599",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "원딤섬은 G/F 209A의 1층에 있으며, 소박한 간판과 주방이 들여다보이는 창문이 눈에 띕니다.",
+  "at": "2026-12-18T07:39:05.611Z"
+ },
+ "zh/mong-kok-one-dim-sum": {
+  "hash": "0b526b5399fe",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "好点心未必要配水晶吊灯，一点心就是最好的证明。",
+  "at": "2026-12-18T07:39:10.849Z"
+ },
+ "es/salta-salta-mirador": {
+  "hash": "2ea8c7065f77",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-18T07:39:11.417Z"
+ },
+ "ja/salta-salta-mirador": {
+  "hash": "8a299ad339b9",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-18T07:39:11.938Z"
+ },
+ "ko/salta-salta-mirador": {
+  "hash": "0d8885ed1e2b",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-18T07:39:12.410Z"
+ },
+ "zh/salta-salta-mirador": {
+  "hash": "298a6738a673",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "城市背后，安第斯山麓层层叠起。",
+  "at": "2026-12-18T07:39:13.266Z"
  }
 }

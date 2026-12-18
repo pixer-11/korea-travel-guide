@@ -35653,6 +35653,12 @@
   "reason": "publish gate: Shows cathedral exterior with towers, plausible representative view",
   "at": "2026-10-31T07:54:35.615Z"
  },
+ "salta-salta-mirador\u0001https://fastly.4sqi.net/img/general/original/11855720_XMOoRHkhvfnm0iu8juP4al1lAqK3lTb0M7wqHo0Wo2Q.jpg": {
+  "slug": "salta-salta-mirador",
+  "verdict": "MATCH",
+  "reason": "publish gate: View from overlook showing city, consistent with mirador",
+  "at": "2026-12-18T07:28:00.822Z"
+ },
  "salta-san-bernardo-s-hill\u0001https://upload.wikimedia.org/wikipedia/commons/8/82/Salta_Desde_El_Cerro_San_Bernardo_%28242638079%29.jpeg": {
   "slug": "salta-san-bernardo-s-hill",
   "verdict": "MATCH",
@@ -36736,6 +36742,12 @@
   "verdict": "MISMATCH",
   "reason": "This is Merlion Park, not Skyline Luge Sentosa",
   "at": "2026-07-25T02:48:54.268Z"
+ },
+ "sentosa-southernmost-point-of-continental-asia\u0001https://fastly.4sqi.net/img/general/original/33117483_OpgO8xTDQhjW2NiKy44zcdpEcPyFbrYMy0x8tFnQIC0.jpg": {
+  "slug": "sentosa-southernmost-point-of-continental-asia",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows the observation tower viewpoint at Sentosa's point",
+  "at": "2026-12-18T07:28:00.901Z"
  },
  "sentosa-the-coach-coffee-shop-resorts-world-sentosa-weave\u0001https://fastly.4sqi.net/img/general/original/1205674_1gsM98Bbts_G79QY4TRuoSb7GKWtdOKXeu5reNyRts4.jpg": {
   "slug": "sentosa-the-coach-coffee-shop-resorts-world-sentosa-weave",
