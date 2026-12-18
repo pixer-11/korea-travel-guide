@@ -46,6 +46,7 @@ place:
     - 'Friday: 6:00 – 10:00 PM'
     - 'Saturday: 6:00 – 10:00 PM'
     - 'Sunday: 6:00 – 10:00 PM'
+  phone: '+66 84 373 3436'
 tags:
   - pai
   - local market
