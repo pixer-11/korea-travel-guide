@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://nbaevents.nba.com/manchester
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/e/e0/Manchester_Skyline_Evening_2020.png'
+  credit: 'Photo: ChrisClarke88 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Manchester_Skyline_Evening_2020.png'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - manchester

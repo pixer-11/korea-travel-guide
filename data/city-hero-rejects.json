@@ -506,5 +506,9 @@
  "Tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Baland_Mosque%2C_Tashkent.jpg/3840px-Baland_Mosque%2C_Tashkent.jpg": {
   "reason": "Building under construction with scaffolding and rebar visible",
   "at": "2026-12-17T19:39:53.066Z"
+ },
+ "Manchester\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Manchester_Skyline_Night.jpg/3840px-Manchester_Skyline_Night.jpg": {
+  "reason": "This is Manchester, New Hampshire USA, not UK",
+  "at": "2026-12-18T19:38:26.705Z"
  }
 }

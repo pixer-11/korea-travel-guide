@@ -4393,7 +4393,9 @@
   "tashkent-rayhonshow\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Center_of_Islamic_Civilization_of_Uzbekistan_Tashkent_2026_001.jpg/3840px-Center_of_Islamic_Civilization_of_Uzbekistan_Tashkent_2026_001.jpg": 3840,
   "tashkent-savitsky-s-diaries-multimedia-art-exhibition\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/View_from_Hotel_Uzbekistan_in_Tashkent_2.jpg/3840px-View_from_Hotel_Uzbekistan_in_Tashkent_2.jpg": 3840,
   "tashkent-tamerlano-opera\u0001https://upload.wikimedia.org/wikipedia/commons/a/aa/Sacred_Heart_Cathedral%2C_Tashkent_14-03.JPG": 3487,
-  "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg/3840px-Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg": 3840
+  "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg/3840px-Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg": 3840,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4475,8 +4477,8 @@
   },
   "cameron-highlands-sam-poh-temple": {
    "width": 674,
-   "attempts": 17,
-   "nextTry": "2026-12-18",
+   "attempts": 18,
+   "nextTry": "2026-12-25",
    "flaggedAt": "2026-08-20",
    "lastResult": "no-wider"
   },
@@ -4489,15 +4491,15 @@
   },
   "hong-kong-montana": {
    "width": 1080,
-   "attempts": 16,
-   "nextTry": "2026-12-18",
+   "attempts": 17,
+   "nextTry": "2026-12-25",
    "flaggedAt": "2026-08-28",
    "lastResult": "no-wider"
   },
   "lyon-ayla": {
    "width": 1008,
-   "attempts": 16,
-   "nextTry": "2026-12-18",
+   "attempts": 17,
+   "nextTry": "2026-12-25",
    "flaggedAt": "2026-08-28",
    "lastResult": "no-wider"
   },
@@ -4538,8 +4540,8 @@
   },
   "jakarta-erre-urrechu": {
    "width": 1080,
-   "attempts": 15,
-   "nextTry": "2026-12-18",
+   "attempts": 16,
+   "nextTry": "2026-12-25",
    "flaggedAt": "2026-09-03",
    "lastResult": "no-wider"
   },
@@ -4945,5 +4947,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-18T08:32:16.682Z"
+ "updated": "2026-12-18T19:37:28.260Z"
 }

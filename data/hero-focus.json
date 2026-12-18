@@ -10070,5 +10070,13 @@
    "x": 50,
    "y": 45
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/e/e0/Manchester_Skyline_Evening_2020.png": {
+  "w": 1440,
+  "h": 957,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
  }
 }
