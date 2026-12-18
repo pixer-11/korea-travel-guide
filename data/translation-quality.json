@@ -44364,5 +44364,19 @@
   "registerBreak": false,
   "worst": "城市背后，安第斯山麓层层叠起。",
   "at": "2026-12-18T07:39:13.266Z"
+ },
+ "es/konya-mevlana-festival-whirling-dervishes-festival": {
+  "hash": "67d5ffbb1b40",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Entre las figuras que giran avanza despacio un jeque vestido con una capa más oscura.",
+  "at": "2026-12-18T08:29:25.845Z"
+ },
+ "zh/konya-mevlana-festival-whirling-dervishes-festival": {
+  "hash": "a8770d5c04d3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "仪式通常持续约一小时，节奏徐徐推进，与其说是舞台演出，不如说更像一场礼拜。",
+  "at": "2026-12-18T08:29:30.681Z"
  }
 }
