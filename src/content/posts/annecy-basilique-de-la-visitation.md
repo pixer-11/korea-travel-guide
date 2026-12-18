@@ -4,16 +4,17 @@ description: >-
   The Basilique de la Visitation sits on a wooded hill above Annecy's old town,
   a steep 15-20 minute walk from the lakeshore, and its bell tower terrace is
   the reason to come: a free panorama over the rooftops, Lake Annecy and the
-  Bornes mountains. 4.5★ (1,922 reviews) — what visitors say, hours, and tips.
+  Bornes mountains. 4.5★ (1,986 reviews) — what visitors say, hours, and tips.
 country: France
 region: Annecy
 category: attraction
 pubDate: '2026-09-13T07:56:26.171Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Basilique_de_la_Visitation_-_208.jpg/3840px-Basilique_de_la_Visitation_-_208.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Basilique_de_la_Visitation_-_208.jpg/3840px-Basilique_de_la_Visitation_-_208.jpg
   credit: 'Photo: Medium69 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Basilique_de_la_Visitation_-_208.jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Basilique_de_la_Visitation_-_208.jpg'
   via: act
   focus:
     x: 50
@@ -30,7 +31,7 @@ place:
   name: Basilique de la Visitation
   address: '11 Av. de la Visitation, 74000 Annecy, France'
   rating: 4.5
-  userRatingsTotal: 1922
+  userRatingsTotal: 1986
   googleMapsUrl: >-
     https://maps.google.com/?cid=9629203952189376204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -69,7 +70,13 @@ place:
 tags:
   - annecy
   - historic site
-quickAnswer: "The Basilique de la Visitation sits on a wooded hill above Annecy's old town, a steep 15-20 minute walk from the lakeshore, and its bell tower terrace is the reason to come: a free panorama over the rooftops, Lake Annecy and the Bornes mountains. It's open daily (7:15am–6:30pm most days, 9am–5:30pm Sunday), and the quietest window is 8am–11am on weekdays. Avoid weekend afternoons between noon and 6pm, when coach groups and walkers converge."
+quickAnswer: >-
+  The Basilique de la Visitation sits on a wooded hill above Annecy's old town,
+  a steep 15-20 minute walk from the lakeshore, and its bell tower terrace is
+  the reason to come: a free panorama over the rooftops, Lake Annecy and the
+  Bornes mountains. It's open daily (7:15am–6:30pm most days, 9am–5:30pm
+  Sunday), and the quietest window is 8am–11am on weekdays. Avoid weekend
+  afternoons between noon and 6pm, when coach groups and walkers converge.
 faq:
   - q: How do you get to the Basilique de la Visitation from central Annecy?
     a: >-
@@ -94,7 +101,7 @@ faq:
       Allow around two hours total if you're walking up from the old town,
       visiting the nave and tower, and walking back down.
 aiGenerated: true
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 You climb to reach it, and that's the point. The

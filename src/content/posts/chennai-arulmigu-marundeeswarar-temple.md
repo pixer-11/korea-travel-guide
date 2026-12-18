@@ -3,7 +3,7 @@ title: 'Arulmigu Marundeeswarar Temple: Chennai Travel Guide (4.8★)'
 description: >-
   Arulmigu Marundeeswarar Temple in Thiruvanmiyur, south Chennai, is a Shiva
   temple famous for its healing associations, open daily 5:30am–12pm and 4–9pm.
-  4.8★ (14,517 reviews) — what visitors say, hours, and tips.
+  4.8★ (15,268 reviews) — what visitors say, hours, and tips.
 country: India
 region: Chennai
 category: attraction
@@ -24,10 +24,10 @@ place:
   id: ChIJd90JzmFdUjoRrQtJT5aQRI4
   name: Arulmigu Marundeeswarar Temple
   address: >-
-    8, W Tank St, Ambedkar Nagar, Lalitha Nagar, Thiruvanmiyur, Chennai, Tamil
+    Lalitha Garden, 8, W Tank St, Lalitha Nagar, Thiruvanmiyur, Chennai, Tamil
     Nadu 600041, India
   rating: 4.8
-  userRatingsTotal: 14517
+  userRatingsTotal: 15268
   googleMapsUrl: >-
     https://maps.google.com/?cid=10251477627051772845&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -65,9 +65,10 @@ tags:
 quickAnswer: >-
   Arulmigu Marundeeswarar Temple in Thiruvanmiyur, south Chennai, is a Shiva
   temple famous for its healing associations, open daily 5:30am–12pm and 4–9pm.
-  Weekends get busy from 8am–12pm and 5–9pm, so a weekday morning right
-  at opening, well ahead of the weekday 5–9pm busy stretch, is the best way to beat the crowds. Set aside 45 minutes to an hour, more
-  on a Monday evening when the crowd for Shiva worship swells.
+  Weekends get busy from 8am–12pm and 5–9pm, so a weekday morning right at
+  opening, well ahead of the weekday 5–9pm busy stretch, is the best way to beat
+  the crowds. Set aside 45 minutes to an hour, more on a Monday evening when the
+  crowd for Shiva worship swells.
 faq:
   - q: What are the opening hours of Arulmigu Marundeeswarar Temple?
     a: >-
@@ -76,8 +77,8 @@ faq:
       plan an arrival between 12pm and 4pm.
   - q: When is the quietest time to visit?
     a: >-
-      The forecast shows no quiet hours, but weekends stay busy from 8am to 12pm and
-      5pm to 9pm, so a weekday visit, ideally right near the 5:30am opening,
+      The forecast shows no quiet hours, but weekends stay busy from 8am to 12pm
+      and 5pm to 9pm, so a weekday visit, ideally right near the 5:30am opening,
       is the best bet for a calmer visit. Avoid Monday evenings, which draw
       larger Shiva-worship crowds.
   - q: How do I get to the temple?
@@ -97,7 +98,7 @@ faq:
       Nagar areas are also close by for food and shopping.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 You reach Thiruvanmiyur from East Coast Road or from Sardar Patel Road, and the temple's gopuram rises over West Tank Street well before you're close enough to read the carvings on it. This is one of south Chennai's older Shiva temples, built around a shrine associated with medicinal and curative power, which is where the name comes from: Marundeeswarar, roughly "the lord of medicine."

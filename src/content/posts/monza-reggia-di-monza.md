@@ -20,7 +20,7 @@ place:
   name: Reggia di Monza
   address: 'Viale Brianza, 1, 20900 Monza MB, Italy'
   rating: 4.6
-  userRatingsTotal: 7541
+  userRatingsTotal: 7776
   googleMapsUrl: >-
     https://maps.google.com/?cid=4460447389725023741&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       combined visit for motorsport fans.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 ## Why go
 

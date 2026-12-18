@@ -2,7 +2,7 @@
 title: 'Ikuta Shrine: Kobe Travel Guide (4.3★)'
 description: >-
   Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute
-  walk north of Sannomiya Station, Kobe's main downtown hub. 4.3★ (12,453
+  walk north of Sannomiya Station, Kobe's main downtown hub. 4.3★ (12,896
   reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Kobe
@@ -28,7 +28,7 @@ place:
   name: Ikuta Shrine
   address: '1-chōme-2-1 Shimoyamatedōri, Chuo Ward, Kobe, Hyogo 650-0011, Japan'
   rating: 4.3
-  userRatingsTotal: 12453
+  userRatingsTotal: 12896
   googleMapsUrl: >-
     https://maps.google.com/?cid=2755195261077096520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -97,7 +97,7 @@ faq:
       buy an omikuji fortune slip or an ema plaque.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-18'
 ---
 
 Most visitors reach Ikuta Shrine by walking straight up the covered arcade from Sannomiya, and the transition is abrupt: neon and department stores give way, within a couple of blocks, to a vermilion torii gate and a gravel forecourt. That contrast is the whole point of the place. This is claimed to be one of Japan's oldest shrines, with roots traced to the early 3rd century, sitting only a few minutes' walk from Kobe's busiest train station.

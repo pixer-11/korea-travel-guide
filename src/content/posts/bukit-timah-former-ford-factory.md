@@ -1,59 +1,84 @@
 ---
-title: "Former Ford Factory: Bukit Timah Travel Guide (4.5★)"
-description: "Former Ford Factory in Bukit Timah is the art deco building where the British surrendered Singapore to Japan on 15 February 1942, now a compact museum run by the National Archives. 4.5★ (1,478 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Bukit Timah"
-category: "attraction"
-pubDate: "2026-09-13T07:55:45.665Z"
+title: 'Former Ford Factory: Bukit Timah Travel Guide (4.5★)'
+description: >-
+  Former Ford Factory in Bukit Timah is the art deco building where the British
+  surrendered Singapore to Japan on 15 February 1942, now a compact museum run
+  by the National Archives. 4.5★ (1,494 reviews) — what visitors say, hours, and
+  tips.
+country: Singapore
+region: Bukit Timah
+category: attraction
+pubDate: '2026-09-13T07:55:45.665Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Former_Ford_Factory%2C_2025_%283%29.jpg/1920px-Former_Ford_Factory%2C_2025_%283%29.jpg"
-  credit: "Photo: Actuall7 / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Former_Ford_Factory,_2025_(3).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Former_Ford_Factory%2C_2025_%283%29.jpg/1920px-Former_Ford_Factory%2C_2025_%283%29.jpg
+  credit: 'Photo: Actuall7 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Former_Ford_Factory,_2025_(3).jpg'
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/f/ff/Former_Ford_Factory%2C_Upper_Bukit_Timah%2C_October_2025.jpg"
-    credit: "Photo: GoAheadFan95 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Former_Ford_Factory,_Upper_Bukit_Timah,_October_2025.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/f/ff/Former_Ford_Factory%2C_Upper_Bukit_Timah%2C_October_2025.jpg
+    credit: 'Photo: GoAheadFan95 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Former_Ford_Factory,_Upper_Bukit_Timah,_October_2025.jpg
 place:
-  id: "ChIJTcyXK1oQ2jERMjEftNlLGk0"
-  name: "Former Ford Factory"
-  address: "351 Upper Bukit Timah Rd, Singapore 588192"
+  id: ChIJTcyXK1oQ2jERMjEftNlLGk0
+  name: Former Ford Factory
+  address: '351 Upper Bukit Timah Rd, Singapore 588192'
   rating: 4.5
-  userRatingsTotal: 1478
-  googleMapsUrl: "https://maps.google.com/?cid=5555836488716857650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1494
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5555836488716857650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3527255999999999
   lng: 103.7688464
-  phone: "+65 6462 6724"
+  phone: +65 6462 6724
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 5:30 PM"
-    - "Wednesday: 9:00 AM – 5:30 PM"
-    - "Thursday: 9:00 AM – 5:30 PM"
-    - "Friday: 9:00 AM – 5:30 PM"
-    - "Saturday: 9:00 AM – 5:30 PM"
-    - "Sunday: 9:00 AM – 5:30 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 5:30 PM'
+    - 'Wednesday: 9:00 AM – 5:30 PM'
+    - 'Thursday: 9:00 AM – 5:30 PM'
+    - 'Friday: 9:00 AM – 5:30 PM'
+    - 'Saturday: 9:00 AM – 5:30 PM'
+    - 'Sunday: 9:00 AM – 5:30 PM'
 tags:
-  - "bukit timah"
-  - "museum"
-quickAnswer: "Former Ford Factory in Bukit Timah is the art deco building where the British surrendered Singapore to Japan on 15 February 1942, now a compact museum run by the National Archives. It's open Tuesday to Sunday, 9am to 5:30pm, closed Mondays; plan on 45-60 minutes. It stays under the radar compared to Bukit Timah's nature reserve crowds nearby, so weekday mornings are near-empty."
+  - bukit timah
+  - museum
+quickAnswer: >-
+  Former Ford Factory in Bukit Timah is the art deco building where the British
+  surrendered Singapore to Japan on 15 February 1942, now a compact museum run
+  by the National Archives. It's open Tuesday to Sunday, 9am to 5:30pm, closed
+  Mondays; plan on 45-60 minutes. It stays under the radar compared to Bukit
+  Timah's nature reserve crowds nearby, so weekday mornings are near-empty.
 faq:
-  - q: "How do I get to the Former Ford Factory without a car?"
-    a: "Take the Downtown Line to Beauty World MRT, then walk 15-20 minutes along Upper Bukit Timah Road, or catch a connecting bus that stops closer to the entrance."
-  - q: "How long should I plan for a visit?"
-    a: "Most visitors need 45-60 minutes to go through the permanent WWII exhibition at a comfortable pace."
-  - q: "What are the opening hours?"
-    a: "Tuesday to Sunday, 9am to 5:30pm. It's closed every Monday, so check your dates before planning a trip out this way."
-  - q: "Is it busy, and when's the quietest time to go?"
-    a: "It's well-known but far less crowded than the adjacent nature reserve. Weekday mornings shortly after opening tend to be the calmest."
-  - q: "What's nearby if I want to make a half-day of it?"
-    a: "Bukit Timah Nature Reserve is directly across the road for a hike, and hawker stalls along Upper Bukit Timah Road cover food before or after."
+  - q: How do I get to the Former Ford Factory without a car?
+    a: >-
+      Take the Downtown Line to Beauty World MRT, then walk 15-20 minutes along
+      Upper Bukit Timah Road, or catch a connecting bus that stops closer to the
+      entrance.
+  - q: How long should I plan for a visit?
+    a: >-
+      Most visitors need 45-60 minutes to go through the permanent WWII
+      exhibition at a comfortable pace.
+  - q: What are the opening hours?
+    a: >-
+      Tuesday to Sunday, 9am to 5:30pm. It's closed every Monday, so check your
+      dates before planning a trip out this way.
+  - q: 'Is it busy, and when''s the quietest time to go?'
+    a: >-
+      It's well-known but far less crowded than the adjacent nature reserve.
+      Weekday mornings shortly after opening tend to be the calmest.
+  - q: What's nearby if I want to make a half-day of it?
+    a: >-
+      Bukit Timah Nature Reserve is directly across the road for a hike, and
+      hawker stalls along Upper Bukit Timah Road cover food before or after.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 ## What you're looking at

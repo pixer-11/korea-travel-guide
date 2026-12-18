@@ -1,44 +1,51 @@
 ---
-title: "Rifle Range Nature Park: Bukit Timah Travel Guide (4.7★)"
-description: "Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked against the western edge of Bukit Timah Nature Reserve, open daily from 7am to 7pm. 4.7★ (1,067 reviews) — what visitors say, hours, and tips."
-country: "Singapore"
-region: "Bukit Timah"
-category: "attraction"
-pubDate: "2026-09-14T07:47:34.656Z"
+title: 'Rifle Range Nature Park: Bukit Timah Travel Guide (4.7★)'
+description: >-
+  Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked
+  against the western edge of Bukit Timah Nature Reserve, open daily from 7am to
+  7pm. 4.7★ (1,085 reviews) — what visitors say, hours, and tips.
+country: Singapore
+region: Bukit Timah
+category: attraction
+pubDate: '2026-09-14T07:47:34.656Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg/1920px-Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg"
-  credit: "Photo: Actuall7 / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg/1920px-Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg
+  credit: 'Photo: Actuall7 / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg
   focus:
     x: 45
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Rifle_Range_Nature_Park.jpg/3840px-Rifle_Range_Nature_Park.jpg"
-    credit: "Photo: HongSama112 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Rifle_Range_Nature_Park.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Rifle_Range_Nature_Park.jpg/3840px-Rifle_Range_Nature_Park.jpg
+    credit: 'Photo: HongSama112 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Rifle_Range_Nature_Park.jpg'
 place:
-  id: "ChIJR9wDuIwQ2jERp5g9l0m9MQ0"
-  name: "Rifle Range Nature Park"
-  address: "Rifle Range Rd, Singapore 589322"
+  id: ChIJR9wDuIwQ2jERp5g9l0m9MQ0
+  name: Rifle Range Nature Park
+  address: 'Rifle Range Rd, Singapore 589322'
   rating: 4.7
-  userRatingsTotal: 1067
-  googleMapsUrl: "https://maps.google.com/?cid=950749120119543975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1085
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=950749120119543975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3434752
   lng: 103.77940629999999
-  phone: "+65 6471 7808"
+  phone: +65 6471 7808
   openingHours:
-    - "Monday: 7:00 AM – 7:00 PM"
-    - "Tuesday: 7:00 AM – 7:00 PM"
-    - "Wednesday: 7:00 AM – 7:00 PM"
-    - "Thursday: 7:00 AM – 7:00 PM"
-    - "Friday: 7:00 AM – 7:00 PM"
-    - "Saturday: 7:00 AM – 7:00 PM"
-    - "Sunday: 7:00 AM – 7:00 PM"
+    - 'Monday: 7:00 AM – 7:00 PM'
+    - 'Tuesday: 7:00 AM – 7:00 PM'
+    - 'Wednesday: 7:00 AM – 7:00 PM'
+    - 'Thursday: 7:00 AM – 7:00 PM'
+    - 'Friday: 7:00 AM – 7:00 PM'
+    - 'Saturday: 7:00 AM – 7:00 PM'
+    - 'Sunday: 7:00 AM – 7:00 PM'
   busyness:
-    updated: 2026-09-14
+    updated: 2026-09-14T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekendBusy:
@@ -47,24 +54,39 @@ place:
       - 10
       - 11
       - 12
-    venueId: "ven_30514d396d306c3967357052456a3251774975447739524a496843"
+    venueId: ven_30514d396d306c3967357052456a3251774975447739524a496843
 tags:
-  - "bukit timah"
-  - "park"
-quickAnswer: "Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked against the western edge of Bukit Timah Nature Reserve, open daily from 7am to 7pm. It's genuinely quiet by Singapore park standards, calmest on weekdays between 7am and 8am, so go early if you want the boardwalks to yourself. Weekend mornings from 8am to 1pm draw the biggest crowds, mostly runners and families heading to the reserve beyond."
+  - bukit timah
+  - park
+quickAnswer: >-
+  Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked
+  against the western edge of Bukit Timah Nature Reserve, open daily from 7am to
+  7pm. It's genuinely quiet by Singapore park standards, calmest on weekdays
+  between 7am and 8am, so go early if you want the boardwalks to yourself.
+  Weekend mornings from 8am to 1pm draw the biggest crowds, mostly runners and
+  families heading to the reserve beyond.
 faq:
-  - q: "How do I get to Rifle Range Nature Park without a car?"
-    a: "Take the Downtown Line to Hillview MRT, then walk about 15-20 minutes along Hillview Road and Rifle Range Road to the entrance."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays between 7am and 8am are the calmest window. Weekends from 8am to 1pm are the busiest, so avoid that stretch if you want empty trails."
-  - q: "How long should I plan for a visit?"
-    a: "The wetland boardwalk loop alone takes 30-45 minutes. Add another hour or more if you continue into the connected Bukit Timah Nature Reserve trails."
-  - q: "Is there an entrance fee?"
-    a: "No, the park is free to enter and open daily from 7am to 7pm."
-  - q: "Can I combine this with Bukit Timah Nature Reserve?"
-    a: "Yes, the park's trails connect directly to the main reserve, so you can walk straight through without needing separate transport between them."
+  - q: How do I get to Rifle Range Nature Park without a car?
+    a: >-
+      Take the Downtown Line to Hillview MRT, then walk about 15-20 minutes
+      along Hillview Road and Rifle Range Road to the entrance.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays between 7am and 8am are the calmest window. Weekends from 8am to
+      1pm are the busiest, so avoid that stretch if you want empty trails.
+  - q: How long should I plan for a visit?
+    a: >-
+      The wetland boardwalk loop alone takes 30-45 minutes. Add another hour or
+      more if you continue into the connected Bukit Timah Nature Reserve trails.
+  - q: Is there an entrance fee?
+    a: 'No, the park is free to enter and open daily from 7am to 7pm.'
+  - q: Can I combine this with Bukit Timah Nature Reserve?
+    a: >-
+      Yes, the park's trails connect directly to the main reserve, so you can
+      walk straight through without needing separate transport between them.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 Most visitors to Bukit Timah beeline for the main Nature Reserve entrance and its steep summit trail. Rifle Range Nature Park is the quieter cousin next door, a restored patch of secondary forest and old quarry land that used to be a British Army rifle range and later a series of granite quarries before it was rehabilitated into parkland.

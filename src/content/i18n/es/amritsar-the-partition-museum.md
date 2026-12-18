@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: amritsar-the-partition-museum
-srcHash: '653131e81313'
+srcHash: 'af9b11b532e7'
 title: 'Museo de la Partición: guía de viaje de Amritsar (4.6★)'
-description: 'El Museo de la Partición de Amritsar, instalado en el antiguo ayuntamiento (Town Hall) de Hall Rd, cerca del Templo Dorado, cierra los lunes y abre de 10 a 18 h el resto de la semana. 4.6★ (20.871 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Museo de la Partición de Amritsar, instalado en el antiguo ayuntamiento (Town Hall) de Hall Rd, cerca del Templo Dorado, cierra los lunes y abre de 10 a 18 h el resto de la semana. 4.6★ (21.297 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de la Partición de Amritsar, instalado en el antiguo ayuntamiento (Town Hall) de Hall Rd, cerca del Templo Dorado, cierra los lunes y abre de 10 a 18 h el resto de la semana. Los fines de semana, entre las 11 y las 18 h, recibe muchísimas visitas, así que conviene llegar justo a la apertura si se busca recorrer las salas con tranquilidad. Conviene reservar entre hora y media y dos horas, ya que se trata de un museo denso y con mucho material documental, no de una visita rápida.
 faq:
   - q: ¿Cuál es el horario del Museo de la Partición?

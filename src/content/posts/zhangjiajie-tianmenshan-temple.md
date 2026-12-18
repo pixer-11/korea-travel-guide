@@ -1,40 +1,54 @@
 ---
-title: "Tianmenshan Temple: Zhangjiajie Travel Guide (4.4★)"
-description: "Tianmenshan Temple sits just below the summit plateau of Tianmen Mountain in Zhangjiajie, a short walk from the cable car's upper station and the Cliff-Hanging Walkway. 4.4★ (154 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Zhangjiajie"
-category: "attraction"
-pubDate: "2026-09-12T07:48:51.523Z"
+title: 'Tianmenshan Temple: Zhangjiajie Travel Guide (4.4★)'
+description: >-
+  Tianmenshan Temple sits just below the summit plateau of Tianmen Mountain in
+  Zhangjiajie, a short walk from the cable car's upper station and the
+  Cliff-Hanging Walkway. 4.4★ (165 reviews) — what visitors say, hours, and
+  tips.
+country: China
+region: Zhangjiajie
+category: attraction
+pubDate: '2026-09-12T07:48:51.523Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tian_Men_Shan_Temple_2.jpg/1920px-Tian_Men_Shan_Temple_2.jpg"
-  credit: "Photo: huangdan2060 / Wikimedia Commons (Public domain)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Tian_Men_Shan_Temple_2.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Tian_Men_Shan_Temple_2.jpg/1920px-Tian_Men_Shan_Temple_2.jpg
+  credit: 'Photo: huangdan2060 / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Tian_Men_Shan_Temple_2.jpg'
   focus:
     x: 50
-    y: 30
+    'y': 30
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/19493422_T87o38uCW8YLwPaapCDxoqKJBhr6JeuxSszZ02qcimY.jpg"
-    credit: "Photo: Foursquare user content (Tianmen Temple)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/503833c4e4b0df99d5b72af8"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/19493422_T87o38uCW8YLwPaapCDxoqKJBhr6JeuxSszZ02qcimY.jpg
+    credit: 'Photo: Foursquare user content (Tianmen Temple)'
+    license: foursquare
+    source: 'https://foursquare.com/v/503833c4e4b0df99d5b72af8'
 place:
-  id: "ChIJl6UCsPywmzYRzgKScHaAIWk"
-  name: "Tianmenshan Temple"
-  address: "2FRH+8JG, Yongding District, Zhangjiajie, Hunan, China, 427302"
+  id: ChIJl6UCsPywmzYRzgKScHaAIWk
+  name: Tianmenshan Temple
+  address: '2FRH+8JG, Yongding District, Zhangjiajie, Hunan, China, 427302'
   rating: 4.4
-  userRatingsTotal: 154
-  googleMapsUrl: "https://maps.google.com/?cid=7575477294396998350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 165
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7575477294396998350&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 29.040803
   lng: 110.47908799999999
 tags:
-  - "zhangjiajie"
-  - "historic site"
-quickAnswer: "Tianmenshan Temple sits just below the summit plateau of Tianmen Mountain in Zhangjiajie, a short walk from the cable car's upper station and the Cliff-Hanging Walkway. It's a working Buddhist temple, not a ticketed museum, so plan on 30-45 minutes here as part of a full day on the mountain. Go early in the day if you can, since the temple is far less crowded than the glass walkway and Heaven's Gate cave nearby."
+  - zhangjiajie
+  - historic site
+quickAnswer: >-
+  Tianmenshan Temple sits just below the summit plateau of Tianmen Mountain in
+  Zhangjiajie, a short walk from the cable car's upper station and the
+  Cliff-Hanging Walkway. It's a working Buddhist temple, not a ticketed museum,
+  so plan on 30-45 minutes here as part of a full day on the mountain. Go early
+  in the day if you can, since the temple is far less crowded than the glass
+  walkway and Heaven's Gate cave nearby.
 faq: []
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 The temple stands on the plateau of Tianmen Mountain, past the crowds photographing the natural arch at Heaven's Gate, in a spot most visitors walk right by on their way to the cliff walkways. That's the first thing worth knowing: this isn't the mountain's headline attraction, so it keeps a calmer pace than almost everywhere else on the summit.

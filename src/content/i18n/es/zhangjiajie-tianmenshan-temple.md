@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: zhangjiajie-tianmenshan-temple
-srcHash: '08aa4df5a893'
+srcHash: '660000be33c5'
 title: 'Templo de Tianmenshan: Guía de viaje de Zhangjiajie (4.4★)'
-description: 'El templo de Tianmenshan se encuentra justo debajo de la meseta cumbre de la montaña Tianmen, en Zhangjiajie, a un corto paseo de la estación superior del teleférico y del Sendero Colgante. 4.4★ (154 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El templo de Tianmenshan se encuentra justo debajo de la meseta cumbre de la montaña Tianmen, en Zhangjiajie, a un corto paseo de la estación superior del teleférico y del Sendero Colgante. 4.4★ (165 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo de Tianmenshan se encuentra justo debajo de la meseta cumbre de la montaña Tianmen, en Zhangjiajie, a un corto paseo de la estación superior del teleférico y del Sendero Colgante. Se trata de un templo budista en activo, no de un museo con entrada, así que conviene calcular entre 30 y 45 minutos para la visita dentro de un día completo en la montaña. Si es posible, vaya a primera hora, ya que el templo recibe muchas menos visitas que la pasarela de cristal y la cercana cueva de la Puerta del Cielo.
 faq: []
 ---

@@ -1,44 +1,52 @@
 ---
-title: "Porta Soprana: Genoa Travel Guide (4.6★)"
-description: "Porta Soprana is the twin-towered medieval gate standing at the edge of Genoa's old town, a five-minute walk uphill from Piazza De Ferrari. 4.6★ (1,280 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Genoa"
-category: "attraction"
-pubDate: "2026-09-14T07:39:54.655Z"
+title: 'Porta Soprana: Genoa Travel Guide (4.6★)'
+description: >-
+  Porta Soprana is the twin-towered medieval gate standing at the edge of
+  Genoa's old town, a five-minute walk uphill from Piazza De Ferrari. 4.6★
+  (1,324 reviews) — what visitors say, hours, and tips.
+country: Italy
+region: Genoa
+category: attraction
+pubDate: '2026-09-14T07:39:54.655Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg/3840px-Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg/3840px-Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg
   credit: 'Photo: Timothy A / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg
   via: act
   focus:
     x: 50
     'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Porta_Soprana_%28Genoa%29_at_night_01.jpg/3840px-Porta_Soprana_%28Genoa%29_at_night_01.jpg"
-    credit: "Photo: John Samuel / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Porta_Soprana_(Genoa)_at_night_01.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Porta_Soprana_%28Genoa%29_at_night_01.jpg/3840px-Porta_Soprana_%28Genoa%29_at_night_01.jpg
+    credit: 'Photo: John Samuel / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Porta_Soprana_(Genoa)_at_night_01.jpg
 place:
-  id: "ChIJx1G0PN1D0xIRoU0g6OGJkwA"
-  name: "Porta Soprana"
-  address: "Via di Porta Soprana, 16123 Genova GE, Italy"
+  id: ChIJx1G0PN1D0xIRoU0g6OGJkwA
+  name: Porta Soprana
+  address: 'Via di Porta Soprana, 16123 Genova GE, Italy'
   rating: 4.6
-  userRatingsTotal: 1280
-  googleMapsUrl: "https://maps.google.com/?cid=41528424931544481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1324
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=41528424931544481&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 44.4055629
   lng: 8.9345049
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-14
+    updated: 2026-09-14T00:00:00.000Z
     weekendBusy:
       - 17
       - 18
@@ -46,24 +54,40 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_41776b4a474f366730556f5249783044314e50304731784a496843"
+    venueId: ven_41776b4a474f366730556f5249783044314e50304731784a496843
 tags:
-  - "genoa"
-  - "historic site"
-quickAnswer: "Porta Soprana is the twin-towered medieval gate standing at the edge of Genoa's old town, a five-minute walk uphill from Piazza De Ferrari. It's open around the clock and free to walk through, so any time works, though weekend evenings from 5pm to 11pm draw the thickest crowds. Give it 15-20 minutes, then fold in the adjacent Casa di Colombo and the Sant'Andrea cloister."
+  - genoa
+  - historic site
+quickAnswer: >-
+  Porta Soprana is the twin-towered medieval gate standing at the edge of
+  Genoa's old town, a five-minute walk uphill from Piazza De Ferrari. It's open
+  around the clock and free to walk through, so any time works, though weekend
+  evenings from 5pm to 11pm draw the thickest crowds. Give it 15-20 minutes,
+  then fold in the adjacent Casa di Colombo and the Sant'Andrea cloister.
 faq:
-  - q: "Is Porta Soprana free to visit?"
-    a: "Yes. It's an open-air monument on a public street with no ticket booth, open 24 hours every day."
-  - q: "How long should I spend there?"
-    a: "15-20 minutes for the gate itself; add 20-30 minutes if you also walk through the adjacent Casa di Colombo site and Sant'Andrea cloister."
-  - q: "What's the nearest landmark for directions?"
-    a: "Piazza De Ferrari, Genoa's central square, is about a 5-minute walk north via Via Dante."
-  - q: "When is it busiest?"
-    a: "Weekend evenings from 5pm to 11pm, when nearby bars and the steps around Sant'Andrea fill up. Weekday mornings are calmer."
-  - q: "Is Casa di Colombo actually Columbus's house?"
-    a: "It's traditionally marked as his childhood home, though historians debate the exact claim; it's still the accepted local landmark next to the gate."
+  - q: Is Porta Soprana free to visit?
+    a: >-
+      Yes. It's an open-air monument on a public street with no ticket booth,
+      open 24 hours every day.
+  - q: How long should I spend there?
+    a: >-
+      15-20 minutes for the gate itself; add 20-30 minutes if you also walk
+      through the adjacent Casa di Colombo site and Sant'Andrea cloister.
+  - q: What's the nearest landmark for directions?
+    a: >-
+      Piazza De Ferrari, Genoa's central square, is about a 5-minute walk north
+      via Via Dante.
+  - q: When is it busiest?
+    a: >-
+      Weekend evenings from 5pm to 11pm, when nearby bars and the steps around
+      Sant'Andrea fill up. Weekday mornings are calmer.
+  - q: Is Casa di Colombo actually Columbus's house?
+    a: >-
+      It's traditionally marked as his childhood home, though historians debate
+      the exact claim; it's still the accepted local landmark next to the gate.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 ## Two towers, one surviving gate
 

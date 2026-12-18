@@ -3,7 +3,7 @@ title: 'Galata Museo del Mare: Genoa Travel Guide (4.5★)'
 description: >-
   Galata Museo del Mare, in Genoa's old port district, is Italy's largest
   maritime museum: five floors of reconstructed galleys, a moored real
-  submarine, and Genoa's emigration history. 4.5★ (11,063 reviews) — what
+  submarine, and Genoa's emigration history. 4.5★ (11,218 reviews) — what
   visitors say, hours, and tips.
 country: Italy
 region: Genoa
@@ -30,7 +30,7 @@ place:
   name: Galata Museo del Mare
   address: 'Calata Ansaldo De Mari, 1, 16126 Genova GE, Italy'
   rating: 4.5
-  userRatingsTotal: 11063
+  userRatingsTotal: 11218
   googleMapsUrl: >-
     https://maps.google.com/?cid=3181083438353416203&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,8 +77,8 @@ faq:
   - q: When is the quietest time to visit?
     a: >-
       Weekdays are calm across the full 10am–7pm opening window. On weekends,
-      avoid arriving between 12pm and 6pm, the busiest stretch in the forecast; go
-      right at 10am opening or after 6pm instead.
+      avoid arriving between 12pm and 6pm, the busiest stretch in the forecast;
+      go right at 10am opening or after 6pm instead.
   - q: Do I need a separate ticket for the submarine?
     a: >-
       The submarine, the S518 Nazario Sauro, is usually included in a combined
@@ -95,7 +95,7 @@ faq:
       slot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 ## Why this museum, and not another one in Genoa
 

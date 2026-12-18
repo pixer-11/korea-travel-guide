@@ -29,7 +29,7 @@ place:
     159-161, Mahatma Gandhi Road, Lion Gate, Fort, Mumbai, Maharashtra 400001,
     India
   rating: 4.6
-  userRatingsTotal: 39872
+  userRatingsTotal: 40447
   googleMapsUrl: >-
     https://maps.google.com/?cid=4964978965790757459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       half-day South Mumbai heritage walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 You spot the museum before you reach it, a honey-coloured dome rising above the palm trees and monsoon-stained stone of Fort, looking more like a maharaja's palace than a repository of pottery shards and miniature paintings. That's deliberate. The building was designed in the early 1900s in the Indo-Saracenic style, stitching together Mughal arches, Rajput turrets, and British civic grandeur into one confident, slightly showy structure.

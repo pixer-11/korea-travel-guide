@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bukit-timah-murugan-hill-temple
-srcHash: 'd6fa7d683430'
+srcHash: '8b05865760bf'
 title: 马里安圣殿（Murugan Hill Temple）：武吉知马旅行指南（4.7★）
-description: 马里安圣殿坐落在武吉知马（Bukit Timah）地区的武吉知马路上段（Upper Bukit Timah Road），紧贴山脚，靠近自然保护区。4.7★（1,314条评价）——看看游客怎么说、开放时间与实用贴士。
+description: 马里安圣殿坐落在武吉知马（Bukit Timah）地区的武吉知马路上段（Upper Bukit Timah Road），紧贴山脚，靠近自然保护区。4.7★（1,342条评价）——看看游客怎么说、开放时间与实用贴士。
 quickAnswer: 马里安圣殿坐落在武吉知马地区的武吉知马路上段，紧贴山脚，靠近自然保护区。这里每天只在两个时段开放：早上7:00至11:45，以及傍晚6:00至8:45，出行前最好先规划好时间。周末上午9点到晚上8点这段时间人流最多，尤其是临近节庆的日子，因此如果想避开人潮，工作日的早晨是最佳选择。
 faq:
   - q: 马里安圣殿的开放时间是怎样的？

@@ -3,7 +3,7 @@ title: 'Museo Carmen Thyssen Málaga: Malaga Travel Guide (4.6★)'
 description: >-
   Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico,
   inside a restored 16th-century palace just off Plaza de la Merced. 4.6★
-  (10,164 reviews) — what visitors say, hours, and tips.
+  (10,419 reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: attraction
@@ -25,7 +25,7 @@ place:
   name: Museo Carmen Thyssen Málaga
   address: 'Plaza Carmen Thyssen, Calle Compañía, Distrito Centro, 29008 Málaga, Spain'
   rating: 4.6
-  userRatingsTotal: 10164
+  userRatingsTotal: 10419
   googleMapsUrl: >-
     https://maps.google.com/?cid=4568007239589048319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       runs, especially on weekends and cruise-ship days.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 The building itself is worth pausing for before you buy a ticket. The Palacio de Villalón dates to the 1500s, and the museum's renovation kept the original stone courtyard, the wooden ceilings, and the layered brickwork you'd expect from a Renaissance-era Málaga townhouse. Walking in from Calle Compañía, you cross from a narrow pedestrian street into an open patio that immediately resets the pace.

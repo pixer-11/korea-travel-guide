@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bukit-timah-rifle-range-nature-park
-srcHash: '3fb9d03ff20b'
+srcHash: 'ae5bef0305c7'
 title: 'Rifle Range Nature Park: guía de viaje de Bukit Timah (4.7★)'
-description: 'Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. 4.7★ (1,067 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. 4.7★ (1,085 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. Para los estándares de los parques de Singapur, es realmente tranquilo, sobre todo entre semana de 7am a 8am, así que conviene llegar temprano si se quieren las pasarelas sin nadie más alrededor. Las mañanas de fin de semana, de 8am a 1pm, son cuando llega más gente, en su mayoría corredores y familias que se dirigen hacia la reserva.
 faq:
   - q: ¿Cómo llego a Rifle Range Nature Park sin auto?

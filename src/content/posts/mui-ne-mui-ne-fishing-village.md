@@ -3,7 +3,7 @@ title: 'Mui Ne Fishing Village: Travel Guide (4.0★)'
 description: >-
   Mui Ne Fishing Village is a working harbor where hundreds of round, blue
   basket boats bob at anchor and the day's catch gets hauled ashore, sorted, and
-  sold right on the sand. 4.0★ (3,452 reviews) — what visitors say, hours, and
+  sold right on the sand. 4.0★ (3,620 reviews) — what visitors say, hours, and
   tips.
 country: Vietnam
 region: Mui Ne
@@ -21,7 +21,7 @@ place:
   name: Mui Ne Fishing Village
   address: 'Huỳnh Thúc Kháng, Mũi Né, Bình Thuận, Vietnam'
   rating: 4
-  userRatingsTotal: 3452
+  userRatingsTotal: 3620
   googleMapsUrl: >-
     https://maps.google.com/?cid=9127452328949705299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,7 +59,7 @@ faq:
       it easy to combine into one morning outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 ## Why go

@@ -30,7 +30,7 @@ place:
   name: Mont-Saint-Michel Abbey
   address: 'L''Abbaye, 50170 Le Mont-Saint-Michel, France'
   rating: 4.7
-  userRatingsTotal: 15921
+  userRatingsTotal: 16389
   googleMapsUrl: >-
     https://maps.google.com/?cid=3825442657234239969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -102,7 +102,7 @@ faq:
       worst of the queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 ## Why go

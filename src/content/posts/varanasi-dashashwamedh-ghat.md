@@ -1,44 +1,54 @@
 ---
-title: "Dashashwamedh Ghat: Varanasi Travel Guide (4.6★)"
-description: "Dashashwamedh Ghat, the main ghat in Varanasi at the end of Dashashwamedh Ghat Road near Godowlia, is open 24 hours and free to enter. 4.6★ (71,703 reviews) — what visitors say, hours, and tips."
-country: "India"
-region: "Varanasi"
-category: "attraction"
-pubDate: "2026-09-13T07:54:33.383Z"
+title: 'Dashashwamedh Ghat: Varanasi Travel Guide (4.6★)'
+description: >-
+  Dashashwamedh Ghat, the main ghat in Varanasi at the end of Dashashwamedh Ghat
+  Road near Godowlia, is open 24 hours and free to enter. 4.6★ (72,575 reviews)
+  — what visitors say, hours, and tips.
+country: India
+region: Varanasi
+category: attraction
+pubDate: '2026-09-13T07:54:33.383Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Dasaswamedh_ghat-varanasi_india-andres_larin.jpg/1920px-Dasaswamedh_ghat-varanasi_india-andres_larin.jpg"
-  credit: "Photo: Saaremees / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Dasaswamedh_ghat-varanasi_india-andres_larin.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Dasaswamedh_ghat-varanasi_india-andres_larin.jpg/1920px-Dasaswamedh_ghat-varanasi_india-andres_larin.jpg
+  credit: 'Photo: Saaremees / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Dasaswamedh_ghat-varanasi_india-andres_larin.jpg
   focus:
     x: 55
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dashashwamedh_Ghat%27s_View_Varanasi.jpg/3840px-Dashashwamedh_Ghat%27s_View_Varanasi.jpg"
-    credit: "Photo: Maskaravivek / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat%27s_View_Varanasi.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Dashashwamedh_Ghat%27s_View_Varanasi.jpg/3840px-Dashashwamedh_Ghat%27s_View_Varanasi.jpg
+    credit: 'Photo: Maskaravivek / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Dashashwamedh_Ghat%27s_View_Varanasi.jpg
 place:
-  id: "ChIJZx9BBB4ujjkRPMgcoTbvGqY"
-  name: "Dashashwamedh Ghat"
-  address: "Dashashwamedh Ghat Rd, Ghats of Varanasi, Godowlia, Varanasi, Uttar Pradesh 221001, India"
+  id: ChIJZx9BBB4ujjkRPMgcoTbvGqY
+  name: Dashashwamedh Ghat
+  address: >-
+    Dashashwamedh Ghat Rd, Ghats of Varanasi, Godowlia, Varanasi, Uttar Pradesh
+    221001, India
   rating: 4.6
-  userRatingsTotal: 71703
-  googleMapsUrl: "https://maps.google.com/?cid=11969141977600804924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 72575
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11969141977600804924&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 25.306253899999998
   lng: 83.0102193
-  phone: "+91 75658 10415"
+  phone: +91 75658 10415
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-13
+    updated: 2026-09-13T00:00:00.000Z
     weekdayBusy:
       - 17
       - 18
@@ -51,24 +61,43 @@ place:
       - 19
       - 20
       - 21
-    venueId: "ven_5971477662546f63674d50526b6a6a753442424239785a4a496843"
+    venueId: ven_5971477662546f63674d50526b6a6a753442424239785a4a496843
 tags:
-  - "varanasi"
-  - "historic site"
-quickAnswer: "Dashashwamedh Ghat, the main ghat in Varanasi at the end of Dashashwamedh Ghat Road near Godowlia, is open 24 hours and free to enter. Go at dawn for the boat rides and bathing rituals, or in the evening for the Ganga Aarti fire ceremony; avoid 4pm–10pm on weekends if you dislike crowds. Budget 1-2 hours, more if you add a sunrise boat ride."
+  - varanasi
+  - historic site
+quickAnswer: >-
+  Dashashwamedh Ghat, the main ghat in Varanasi at the end of Dashashwamedh Ghat
+  Road near Godowlia, is open 24 hours and free to enter. Go at dawn for the
+  boat rides and bathing rituals, or in the evening for the Ganga Aarti fire
+  ceremony; avoid 4pm–10pm on weekends if you dislike crowds. Budget 1-2 hours,
+  more if you add a sunrise boat ride.
 faq:
-  - q: "Is there an entry fee for Dashashwamedh Ghat?"
-    a: "No, the ghat itself is free and open 24 hours. You only pay for extras like a boat ride, a guided puja, or a spot on the Ganga Aarti viewing platform."
-  - q: "What time is the Ganga Aarti ceremony?"
-    a: "It starts around sunset, so the exact time shifts through the year, typically between 6pm and 7pm. Arrive 30-45 minutes early to get a steps-side seat."
-  - q: "When is the quietest time to visit?"
-    a: "Early morning, before 7am, is calmest and best for photos and boat rides. Try to avoid weekend evenings between 4pm and 10pm, when the ghat is at its busiest."
-  - q: "How do I get to Dashashwamedh Ghat?"
-    a: "Take a rickshaw or taxi to Godowlia crossing, then walk the narrow lane down to the river; vehicles can't reach the ghat itself."
-  - q: "How long should I spend here?"
-    a: "Plan 1-2 hours for the ghat and Aarti, or add a 30-45 minute sunrise boat ride if you want the river view."
+  - q: Is there an entry fee for Dashashwamedh Ghat?
+    a: >-
+      No, the ghat itself is free and open 24 hours. You only pay for extras
+      like a boat ride, a guided puja, or a spot on the Ganga Aarti viewing
+      platform.
+  - q: What time is the Ganga Aarti ceremony?
+    a: >-
+      It starts around sunset, so the exact time shifts through the year,
+      typically between 6pm and 7pm. Arrive 30-45 minutes early to get a
+      steps-side seat.
+  - q: When is the quietest time to visit?
+    a: >-
+      Early morning, before 7am, is calmest and best for photos and boat rides.
+      Try to avoid weekend evenings between 4pm and 10pm, when the ghat is at
+      its busiest.
+  - q: How do I get to Dashashwamedh Ghat?
+    a: >-
+      Take a rickshaw or taxi to Godowlia crossing, then walk the narrow lane
+      down to the river; vehicles can't reach the ghat itself.
+  - q: How long should I spend here?
+    a: >-
+      Plan 1-2 hours for the ghat and Aarti, or add a 30-45 minute sunrise boat
+      ride if you want the river view.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 ## What this ghat actually is

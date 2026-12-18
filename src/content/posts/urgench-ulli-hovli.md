@@ -1,45 +1,51 @@
 ---
-title: "Ulli Hovli: Urgench Travel Guide"
-description: "Ulli Hovli in Urgench is a small traditional Khorezm house-museum in the mahalla (residential quarter) on the edge of town, best visited early on a weekend morning between 7am and 9am when it's calmest."
-country: "Uzbekistan"
-region: "Urgench"
-category: "attraction"
-pubDate: "2026-09-13T14:22:48.840Z"
+title: 'Ulli Hovli: Urgench Travel Guide'
+description: >-
+  Ulli Hovli in Urgench is a small traditional Khorezm house-museum in the
+  mahalla (residential quarter) on the edge of town, best visited early on a
+  weekend morning between 7am and 9am when it's calmest.
+country: Uzbekistan
+region: Urgench
+category: attraction
+pubDate: '2026-09-13T14:22:48.840Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ulli_hovli_majmuasi_21.jpg"
-  credit: "Photo: Khasan azim1 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Ulli_hovli_majmuasi_21.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/7/7d/Ulli_hovli_majmuasi_21.jpg
+  credit: 'Photo: Khasan azim1 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ulli_hovli_majmuasi_21.jpg'
+  via: act
   focus:
     x: 60
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ulli_hovli_majmuasi_1.jpg/3840px-Ulli_hovli_majmuasi_1.jpg"
-    credit: "Photo: Khasan azim1 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Ulli_hovli_majmuasi_1.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Ulli_hovli_majmuasi_1.jpg/3840px-Ulli_hovli_majmuasi_1.jpg
+    credit: 'Photo: Khasan azim1 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Ulli_hovli_majmuasi_1.jpg'
 place:
-  id: "ChIJNU7ZCYm530ERJ5ZmuMvBJ_o"
-  name: "Ulli Hovli"
-  address: "Ургенчский район Ургенч, 220503, махаласси, Xorazm Viloyati, Uzbekistan"
-  rating: 4.7
-  userRatingsTotal: 56
-  googleMapsUrl: "https://maps.google.com/?cid=18025589114289952295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  id: ChIJNU7ZCYm530ERJ5ZmuMvBJ_o
+  name: Ulli Hovli
+  address: 'Ургенчский район Ургенч, 220503, махаласси, Xorazm Viloyati, Uzbekistan'
+  rating: 4.6
+  userRatingsTotal: 68
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18025589114289952295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.4944735
   lng: 60.5717942
-  phone: "+998 97 299 33 77"
+  phone: +998 97 299 33 77
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-13
+    updated: 2026-09-13T00:00:00.000Z
     weekendQuiet:
       - 7
       - 8
@@ -53,24 +59,48 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_6f5f4a42764d756d5a354a52453033356d59435a37554e4a496843"
+    venueId: ven_6f5f4a42764d756d5a354a52453033356d59435a37554e4a496843
 tags:
-  - "urgench"
-  - "night view"
-quickAnswer: "Ulli Hovli in Urgench is a small traditional Khorezm house-museum in the mahalla (residential quarter) on the edge of town, best visited early on a weekend morning between 7am and 9am when it's calmest. It's open around the clock every day, but that's a courtyard-and-caretaker arrangement rather than a staffed attraction with fixed hours, so weekend mornings before 11am are your best bet for having the rooms to yourself. Budget 30-45 minutes; it pairs well with a half-day loop through Khorezm's other clay-walled sites."
+  - urgench
+  - night view
+quickAnswer: >-
+  Ulli Hovli in Urgench is a small traditional Khorezm house-museum in the
+  mahalla (residential quarter) on the edge of town, best visited early on a
+  weekend morning between 7am and 9am when it's calmest. It's open around the
+  clock every day, but that's a courtyard-and-caretaker arrangement rather than
+  a staffed attraction with fixed hours, so weekend mornings before 11am are
+  your best bet for having the rooms to yourself. Budget 30-45 minutes; it pairs
+  well with a half-day loop through Khorezm's other clay-walled sites.
 faq:
-  - q: "What are the opening hours for Ulli Hovli?"
-    a: "It's listed as open 24 hours every day, but this reflects a residential-style compound with a caretaker rather than staffed museum hours. Treat it as a daytime visit rather than something to see after dark."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends the calmest window is 7am to 9am. Crowds build through the day and peak between 11am and 11pm on Saturdays and Sundays, so aim to arrive before 11am if you're coming on a weekend."
-  - q: "How do I get to Ulli Hovli from central Urgench?"
-    a: "There's no direct bus or metro line, so a taxi is the practical option. It's a short ride from downtown Urgench or Urgench International Airport into the residential mahalla where the compound sits."
-  - q: "How much time should I plan for the visit?"
-    a: "Most visitors spend 30 to 45 minutes walking the courtyard and rooms. It's a compact site, easy to combine with other stops in a single morning or afternoon."
-  - q: "What else is nearby worth seeing?"
-    a: "Khiva's walled old town, Ichan Qala, is about 30-35 minutes away and pairs naturally with Ulli Hovli as a contrast between grand civic architecture and traditional domestic building."
+  - q: What are the opening hours for Ulli Hovli?
+    a: >-
+      It's listed as open 24 hours every day, but this reflects a
+      residential-style compound with a caretaker rather than staffed museum
+      hours. Treat it as a daytime visit rather than something to see after
+      dark.
+  - q: When is the quietest time to visit?
+    a: >-
+      On weekends the calmest window is 7am to 9am. Crowds build through the day
+      and peak between 11am and 11pm on Saturdays and Sundays, so aim to arrive
+      before 11am if you're coming on a weekend.
+  - q: How do I get to Ulli Hovli from central Urgench?
+    a: >-
+      There's no direct bus or metro line, so a taxi is the practical option.
+      It's a short ride from downtown Urgench or Urgench International Airport
+      into the residential mahalla where the compound sits.
+  - q: How much time should I plan for the visit?
+    a: >-
+      Most visitors spend 30 to 45 minutes walking the courtyard and rooms. It's
+      a compact site, easy to combine with other stops in a single morning or
+      afternoon.
+  - q: What else is nearby worth seeing?
+    a: >-
+      Khiva's walled old town, Ichan Qala, is about 30-35 minutes away and pairs
+      naturally with Ulli Hovli as a contrast between grand civic architecture
+      and traditional domestic building.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 Ulli Hovli means "big courtyard house" in the local Khorezm dialect, and that's exactly what you find here: a walled family compound built the way homes in this part of Uzbekistan were built for centuries, mud-brick and timber, rooms arranged around a shaded yard instead of facing the street.

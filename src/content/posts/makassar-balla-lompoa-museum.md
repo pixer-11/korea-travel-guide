@@ -2,7 +2,7 @@
 title: 'Balla Lompoa Museum: Makassar Travel Guide (4.5★)'
 description: >-
   Balla Lompoa Museum sits in Sungguminasa, about 30–40 minutes south of central
-  Makassar in Gowa regency, and it's open daily from 8am to 4pm. 4.5★ (2,296
+  Makassar in Gowa regency, and it's open daily from 8am to 4pm. 4.5★ (2,324
   reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
@@ -31,7 +31,7 @@ place:
     Jl. K. H. Wahid Hasyim No.39, Sungguminasa, Kec. Somba Opu, Kabupaten Gowa,
     Sulawesi Selatan 92111, Indonesia
   rating: 4.5
-  userRatingsTotal: 2296
+  userRatingsTotal: 2324
   googleMapsUrl: >-
     https://maps.google.com/?cid=6577475742906126558&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 Balla Lompoa means "big house" in Makassarese, and that's exactly what greets you: a raised wooden palace on stout concrete stilts, painted pale yellow, with a steep tiered roof that marks it as Bugis-Makassar royal architecture rather than a purpose-built museum box. It was the residence of the last kings and queens of Gowa before it was converted into a museum, and the building itself is as much the exhibit as anything inside the cases.

@@ -1,36 +1,46 @@
 ---
-title: "Zhaolin Park: Harbin Travel Guide"
-description: "Zhaolin Park in Harbin's Daoli District is a small lakeside garden best known for its winter ice-lantern displays and, in warmer months, its quiet boating lake and flower beds."
-country: "China"
-region: "Harbin"
-category: "attraction"
-pubDate: "2026-09-13T07:58:24.882Z"
+title: 'Zhaolin Park: Harbin Travel Guide'
+description: >-
+  Zhaolin Park in Harbin's Daoli District is a small lakeside garden best known
+  for its winter ice-lantern displays and, in warmer months, its quiet boating
+  lake and flower beds.
+country: China
+region: Harbin
+category: attraction
+pubDate: '2026-09-13T07:58:24.882Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Zhaolin_Park_27289-Harbin_%2847077810101%29.jpg"
-  credit: "Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Zhaolin_Park_27289-Harbin_(47077810101).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/f/f0/Zhaolin_Park_27289-Harbin_%2847077810101%29.jpg
+  credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Zhaolin_Park_27289-Harbin_(47077810101).jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Zhaolin_Park_27282-Harbin_%2840112997033%29.jpg"
-    credit: "Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Zhaolin_Park_27282-Harbin_(40112997033).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/c/c3/Zhaolin_Park_27282-Harbin_%2840112997033%29.jpg
+    credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Zhaolin_Park_27282-Harbin_(40112997033).jpg
 place:
-  id: "ChIJbyFdXRaAQ14RlDSifHC3768"
-  name: "Zhaolin Park"
-  address: "377 Sen Lin Jie, Dao Li Qu, Ha Er Bin Shi, Hei Long Jiang Sheng, China, 150020"
+  id: ChIJbyFdXRaAQ14RlDSifHC3768
+  name: Zhaolin Park
+  address: >-
+    377 Sen Lin Jie, Dao Li Qu, Ha Er Bin Shi, Hei Long Jiang Sheng, China,
+    150020
   rating: 4.2
-  userRatingsTotal: 75
-  googleMapsUrl: "https://maps.google.com/?cid=12677553169826460820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 76
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12677553169826460820&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.777671
   lng: 126.622982
   busyness:
-    updated: 2026-09-13
+    updated: 2026-09-13T00:00:00.000Z
     weekdayBusy:
       - 10
     weekendQuiet:
@@ -50,24 +60,45 @@ place:
       - 16
       - 17
       - 22
-    venueId: "ven_383637334348666953446c5234315141615258644679624a496843"
+    venueId: ven_383637334348666953446c5234315141615258644679624a496843
 tags:
-  - "harbin"
-  - "park"
-quickAnswer: "Zhaolin Park in Harbin's Daoli District is a small lakeside garden best known for its winter ice-lantern displays and, in warmer months, its quiet boating lake and flower beds. It's an easy add-on to Zhongyang Street or the Flood Control Monument, and it stays genuinely under-the-radar compared to Ice and Snow World. Weekends are calmest from 6pm to 10pm; avoid the 7am–12pm, 2pm–6pm and 10pm–11pm stretches when crowds build."
+  - harbin
+  - park
+quickAnswer: >-
+  Zhaolin Park in Harbin's Daoli District is a small lakeside garden best known
+  for its winter ice-lantern displays and, in warmer months, its quiet boating
+  lake and flower beds. It's an easy add-on to Zhongyang Street or the Flood
+  Control Monument, and it stays genuinely under-the-radar compared to Ice and
+  Snow World. Weekends are calmest from 6pm to 10pm; avoid the 7am–12pm, 2pm–6pm
+  and 10pm–11pm stretches when crowds build.
 faq:
-  - q: "Where exactly is Zhaolin Park?"
-    a: "At 377 Sen Lin Jie in Daoli District, Harbin, a short walk from the southern end of Zhongyang Street's pedestrian shopping area."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends between 6pm and 10pm are calmest. Weekends from 7am to 12pm, 2pm to 6pm and 10pm to 11pm see the heaviest foot traffic, so avoid those windows if you want space to yourself."
-  - q: "Is Zhaolin Park worth it if I'm already visiting Ice and Snow World?"
-    a: "Yes as a shorter add-on. It's smaller in scale with backlit ice lanterns rather than massive ice-block structures, and takes under an hour to walk through."
-  - q: "What's there to do in summer?"
-    a: "The lake used for winter ice lanterns becomes a boating pond with paddleboat and rowboat rentals, plus flower beds and shaded paths good for a short walk."
-  - q: "How much time should I budget?"
-    a: "About 45 minutes to an hour. It works best as a detour between Zhongyang Street and the Flood Control Monument rather than a standalone destination."
+  - q: Where exactly is Zhaolin Park?
+    a: >-
+      At 377 Sen Lin Jie in Daoli District, Harbin, a short walk from the
+      southern end of Zhongyang Street's pedestrian shopping area.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekends between 6pm and 10pm are calmest. Weekends from 7am to 12pm, 2pm
+      to 6pm and 10pm to 11pm see the heaviest foot traffic, so avoid those
+      windows if you want space to yourself.
+  - q: Is Zhaolin Park worth it if I'm already visiting Ice and Snow World?
+    a: >-
+      Yes as a shorter add-on. It's smaller in scale with backlit ice lanterns
+      rather than massive ice-block structures, and takes under an hour to walk
+      through.
+  - q: What's there to do in summer?
+    a: >-
+      The lake used for winter ice lanterns becomes a boating pond with
+      paddleboat and rowboat rentals, plus flower beds and shaded paths good for
+      a short walk.
+  - q: How much time should I budget?
+    a: >-
+      About 45 minutes to an hour. It works best as a detour between Zhongyang
+      Street and the Flood Control Monument rather than a standalone
+      destination.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 Most visitors to Harbin funnel straight to Ice and Snow World and never notice this smaller park a short walk from Zhongyang Street. That's a mistake in winter, because Zhaolin Park was staging ice lantern displays before the giant ice-block megaparks existed, and it does so at a fraction of the scale, crowd, and price.

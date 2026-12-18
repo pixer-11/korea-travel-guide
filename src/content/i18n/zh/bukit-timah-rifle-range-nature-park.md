@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bukit-timah-rifle-range-nature-park
-srcHash: '3fb9d03ff20b'
+srcHash: 'ae5bef0305c7'
 title: 武吉知马靶场自然公园（Rifle Range Nature Park）旅行指南（4.7星）
-description: 靶场自然公园位于武吉知马靶场路（Rifle Range Road）旁，紧挨着武吉知马自然保护区西侧边界，每日7点至19点开放。4.7星（1,067条评价）——看看游客怎么说，以及开放时间和实用贴士。
+description: 靶场自然公园位于武吉知马靶场路（Rifle Range Road）旁，紧挨着武吉知马自然保护区西侧边界，每日7点至19点开放。4.7星（1,085条评价）——看看游客怎么说，以及开放时间和实用贴士。
 quickAnswer: 靶场自然公园位于武吉知马的靶场路（Rifle Range Road）附近，紧挨着武吉知马自然保护区西侧边界，每天7点开到19点。以新加坡公园的标准来说，这里真的很安静，工作日早上7点到8点是人最少的时段，想独享木栈道就得趁早去。周末上午8点到下午1点则是人流最集中的时间段，大多是跑步的人和准备前往保护区的一家人。
 faq:
   - q: 没有车怎么去靶场自然公园？

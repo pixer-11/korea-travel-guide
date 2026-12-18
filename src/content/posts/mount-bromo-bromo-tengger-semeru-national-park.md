@@ -3,7 +3,7 @@ title: 'Bromo Tengger Semeru National Park: Mount Bromo Travel Guide'
 description: >-
   Bromo Tengger Semeru National Park is a highland volcanic landscape in East
   Java where you watch sunrise over Mount Bromo's smoking crater from a
-  viewpoint above a vast grey "Sea of Sand. 4.8★ (47,189 reviews) — what
+  viewpoint above a vast grey "Sea of Sand. 4.8★ (47,374 reviews) — what
   visitors say, hours, and tips.
 country: Indonesia
 region: Mount Bromo
@@ -28,7 +28,7 @@ place:
   name: Bromo Tengger Semeru National Park
   address: 'XXH2+7X4, Ranupani, East Java, Indonesia'
   rating: 4.8
-  userRatingsTotal: 47189
+  userRatingsTotal: 47374
   googleMapsUrl: >-
     https://maps.google.com/?cid=3940297978427314889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       sunrise view with fewer jeeps jostling for space.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 ## Why Bromo pulls people out of bed at 3am

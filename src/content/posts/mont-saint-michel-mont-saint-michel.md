@@ -3,7 +3,7 @@ title: 'Mont Saint-Michel: Travel Guide (4.7★)'
 description: >-
   Mont Saint-Michel's abbey is open daily 9:30am–6:30pm (last entry around an
   hour before close), and the island itself is free to walk at any time. 4.7★
-  (123,870 reviews) — what visitors say, hours, and tips.
+  (124,941 reviews) — what visitors say, hours, and tips.
 country: France
 region: Mont Saint-Michel
 category: attraction
@@ -20,7 +20,7 @@ place:
   name: Mont Saint-Michel
   address: 'L''Abbaye, 50170 Le Mont-Saint-Michel, France'
   rating: 4.7
-  userRatingsTotal: 123870
+  userRatingsTotal: 124941
   googleMapsUrl: >-
     https://maps.google.com/?cid=4268045901867032470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,7 +72,7 @@ faq:
       explore the sand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 ## Why go

@@ -1,45 +1,54 @@
 ---
-title: "Parc Animalier de la Grande Jeanne: Annecy Travel Guide"
-description: "Parc Animalier de la Grande Jeanne sits on the lower slopes of the Semnoz, about 4km above Annecy, and it's free to get in, open around the clock, with no ticket booth to slow you down. 4.2★ (1,327 reviews) — what visitors say, hours, and tips."
-country: "France"
-region: "Annecy"
-category: "attraction"
-pubDate: "2026-09-14T07:38:00.277Z"
+title: 'Parc Animalier de la Grande Jeanne: Annecy Travel Guide'
+description: >-
+  Parc Animalier de la Grande Jeanne sits on the lower slopes of the Semnoz,
+  about 4km above Annecy, and it's free to get in, open around the clock, with
+  no ticket booth to slow you down. 4.2★ (1,349 reviews) — what visitors say,
+  hours, and tips.
+country: France
+region: Annecy
+category: attraction
+pubDate: '2026-09-14T07:38:00.277Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Parc_Animalier_de_la_Grande_Jeanne.jpg/3840px-Parc_Animalier_de_la_Grande_Jeanne.jpg"
-  credit: "Photo: Tiia Monto / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Parc_Animalier_de_la_Grande_Jeanne.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Parc_Animalier_de_la_Grande_Jeanne.jpg/3840px-Parc_Animalier_de_la_Grande_Jeanne.jpg
+  credit: 'Photo: Tiia Monto / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Parc_Animalier_de_la_Grande_Jeanne.jpg
+  via: act
   focus:
     x: 48
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Parc_Animalier_de_la_Grande_Jeanne_%40_Hike_to_Semnoz_%40_From_La_Tambourne_to_Belv%C3%A9d%C3%A8re_du_Cr%C3%AAt_des_Bruy%C3%A8res_%40_Annecy_%2837377050071%29.jpg/3840px-Parc_Animalier_de_la_Grande_Jeanne_%40_Hike_to_Semnoz_%40_From_La_Tambourne_to_Belv%C3%A9d%C3%A8re_du_Cr%C3%AAt_des_Bruy%C3%A8res_%40_Annecy_%2837377050071%29.jpg"
-    credit: "Photo: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Parc_Animalier_de_la_Grande_Jeanne_@_Hike_to_Semnoz_@_From_La_Tambourne_to_Belv%C3%A9d%C3%A8re_du_Cr%C3%AAt_des_Bruy%C3%A8res_@_Annecy_(37377050071).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Parc_Animalier_de_la_Grande_Jeanne_%40_Hike_to_Semnoz_%40_From_La_Tambourne_to_Belv%C3%A9d%C3%A8re_du_Cr%C3%AAt_des_Bruy%C3%A8res_%40_Annecy_%2837377050071%29.jpg/3840px-Parc_Animalier_de_la_Grande_Jeanne_%40_Hike_to_Semnoz_%40_From_La_Tambourne_to_Belv%C3%A9d%C3%A8re_du_Cr%C3%AAt_des_Bruy%C3%A8res_%40_Annecy_%2837377050071%29.jpg
+    credit: 'Photo: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Parc_Animalier_de_la_Grande_Jeanne_@_Hike_to_Semnoz_@_From_La_Tambourne_to_Belv%C3%A9d%C3%A8re_du_Cr%C3%AAt_des_Bruy%C3%A8res_@_Annecy_(37377050071).jpg
 place:
-  id: "ChIJycUEHhuQi0cRzwI9dktm_Wc"
-  name: "Parc Animalier de la Grande Jeanne"
-  address: "14 Rte du Semnoz, 74000 Annecy, France"
+  id: ChIJycUEHhuQi0cRzwI9dktm_Wc
+  name: Parc Animalier de la Grande Jeanne
+  address: '14 Rte du Semnoz, 74000 Annecy, France'
   rating: 4.2
-  userRatingsTotal: 1327
-  googleMapsUrl: "https://maps.google.com/?cid=7493257829306663631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1349
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7493257829306663631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.885126899999996
   lng: 6.130047299999999
-  phone: "+33 4 50 33 88 88"
+  phone: +33 4 50 33 88 88
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-14
+    updated: 2026-09-14T00:00:00.000Z
     weekendQuiet:
       - 7
       - 8
@@ -50,24 +59,41 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_63575f6d746b643949777a5263306951756848455563794a496843"
+    venueId: ven_63575f6d746b643949777a5263306951756848455563794a496843
 tags:
-  - "annecy"
-  - "park"
-quickAnswer: "Parc Animalier de la Grande Jeanne sits on the lower slopes of the Semnoz, about 4km above Annecy, and it's free to get in, open around the clock, with no ticket booth to slow you down. Weekends are calmest between 7am and 9am, and busiest from 11am to 5pm, so an early start beats the crowds. Bring a picnic, comfortable shoes for the gravel paths, and expect wild mountain species like marmots and ibex rather than lions or elephants."
+  - annecy
+  - park
+quickAnswer: >-
+  Parc Animalier de la Grande Jeanne sits on the lower slopes of the Semnoz,
+  about 4km above Annecy, and it's free to get in, open around the clock, with
+  no ticket booth to slow you down. Weekends are calmest between 7am and 9am,
+  and busiest from 11am to 5pm, so an early start beats the crowds. Bring a
+  picnic, comfortable shoes for the gravel paths, and expect wild mountain
+  species like marmots and ibex rather than lions or elephants.
 faq:
-  - q: "Is Parc Animalier de la Grande Jeanne free to visit?"
-    a: "Yes, admission is free and there is no ticket booth or gate staff; you simply park and walk in."
-  - q: "What are the opening hours?"
-    a: "The park has no set opening or closing time and is accessible every day; there is no ticket office to check in with."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends, the calmest window is 7am to 9am. Crowds build steadily and peak between 11am and 5pm, so an early start is worth it."
-  - q: "How do I get there from Annecy?"
-    a: "It's about a 15-minute drive up the Route du Semnoz from central Annecy; it's also a well-known stop for cyclists climbing the Semnoz road."
-  - q: "Is there food available on site?"
-    a: "No, there's no restaurant or café at the park. Bring your own picnic, since grassy terraces near the paddocks are set up for exactly that."
+  - q: Is Parc Animalier de la Grande Jeanne free to visit?
+    a: >-
+      Yes, admission is free and there is no ticket booth or gate staff; you
+      simply park and walk in.
+  - q: What are the opening hours?
+    a: >-
+      The park has no set opening or closing time and is accessible every day;
+      there is no ticket office to check in with.
+  - q: When is the quietest time to visit?
+    a: >-
+      On weekends, the calmest window is 7am to 9am. Crowds build steadily and
+      peak between 11am and 5pm, so an early start is worth it.
+  - q: How do I get there from Annecy?
+    a: >-
+      It's about a 15-minute drive up the Route du Semnoz from central Annecy;
+      it's also a well-known stop for cyclists climbing the Semnoz road.
+  - q: Is there food available on site?
+    a: >-
+      No, there's no restaurant or café at the park. Bring your own picnic,
+      since grassy terraces near the paddocks are set up for exactly that.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-18'
 ---
 
 Most zoos make you queue at a ticket window before you've even decided if you want to be there. This one skips that step entirely: you park along the Route du Semnoz, walk through an open gate, and you're already looking at chamois grazing a slope that was farmland a century ago.

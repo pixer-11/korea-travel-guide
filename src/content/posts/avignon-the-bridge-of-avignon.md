@@ -1,9 +1,9 @@
 ---
-title: 'The Bridge of Avignon: Travel Guide (4.2★)'
+title: 'The Bridge of Avignon: Travel Guide (4.3★)'
 description: >-
   The Bridge of Avignon (Pont Saint-Bénézet) sits on the Rhône just below the
-  Palais des Papes, and today only four of its original arches survive. 4.2★
-  (21,254 reviews) — what visitors say, hours, and tips.
+  Palais des Papes, and today only four of its original arches survive. 4.3★
+  (21,499 reviews) — what visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction
@@ -30,8 +30,8 @@ place:
   id: ChIJUUCoX4LrtRIRdhm8d7jycns
   name: The Bridge of Avignon
   address: 'Bd du Rhône, 84000 Avignon, France'
-  rating: 4.2
-  userRatingsTotal: 21254
+  rating: 4.3
+  userRatingsTotal: 21499
   googleMapsUrl: >-
     https://maps.google.com/?cid=8895439088106871158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       walk or shuttle in.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 You've probably already sung the song about it without knowing what you were picturing. "Sur le pont d'Avignon" is one of France's most exported nursery rhymes, and the bridge behind it is a stub of stone arches jutting into the Rhône, stopping abruptly halfway across the river.
 

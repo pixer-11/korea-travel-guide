@@ -3,7 +3,7 @@ title: 'Sea of Sand Bromo: Mount Bromo Travel Guide (4.8★)'
 description: >-
   The Sea of Sand (Lautan Pasir) is the flat, grey volcanic plain you cross on
   foot or by jeep between the Bromo viewpoint parking area and the crater
-  itself. 4.8★ (11,195 reviews) — what visitors say, hours, and tips.
+  itself. 4.8★ (11,321 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Mount Bromo
 category: attraction
@@ -27,7 +27,7 @@ place:
     Cemorolawang, Ngadisari, Kec. Sukapura, Kabupaten Probolinggo, Jawa Timur
     67254, Indonesia
   rating: 4.8
-  userRatingsTotal: 11195
+  userRatingsTotal: 11321
   googleMapsUrl: >-
     https://maps.google.com/?cid=4810602284499605210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       ash.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 ## What the Sea of Sand actually is

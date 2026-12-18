@@ -3,7 +3,7 @@ title: 'Subhash Bose Park: Kochi Travel Guide (4.5★)'
 description: >-
   Subhash Bose Park sits on Marine Drive in Kochi, right along the Kochi
   backwaters, and it's the easiest lakefront stop for a walk between boat-jetty
-  errands. 4.5★ (29,648 reviews) — what visitors say, hours, and tips.
+  errands. 4.5★ (30,036 reviews) — what visitors say, hours, and tips.
 country: India
 region: Kochi
 category: attraction
@@ -27,9 +27,9 @@ gallery:
 place:
   id: ChIJX_BU_qxyCDsRWsofCsyeJ6c
   name: Subhash Bose Park
-  address: 'Park Ave, Marine Drive, Kochi, Kerala 682011, India'
+  address: 'Park Ave, Marine Drive, Kochi, Keralam 682011, India'
   rating: 4.5
-  userRatingsTotal: 29648
+  userRatingsTotal: 30036
   googleMapsUrl: >-
     https://maps.google.com/?cid=12044770327606053466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       Island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-13'
+updatedDate: '2026-12-18'
 ---
 
 Marine Drive in Kochi is basically a long promenade with the backwaters on one side and a wall of apartment towers and hotels on the other, and Subhash Bose Park is the green pocket where that promenade widens out into actual lawn. It's not a big park by park standards, but it's positioned exactly where you want it: a flat, walkable stretch of grass and paved paths with the water right there, boats moving across it, and benches angled so you're facing the view rather than the traffic behind you.
