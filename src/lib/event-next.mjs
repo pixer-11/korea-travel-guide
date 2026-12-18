@@ -36,6 +36,23 @@ export function eventKind(data) {
 // The content schema coerces event dates to Date; tests and scripts pass strings.
 const day = (x) => (x instanceof Date ? (Number.isNaN(x.getTime()) ? '' : x.toISOString()) : String(x ?? '')).slice(0, 10);
 
+// A whole calendar month (the 1st to the month's last day) is how a guide
+// marks dates the organiser hasn't announced yet ("scheduled for December").
+// As the "next" link it reads as "Dec 1 – Dec 31" and promises nothing, so a
+// guide with real dates comes first and a month-only one is the fallback
+// (2026-12-18: the Hangzhou BWF Finals, the top zh page that week, pointed at
+// a month-only Istanbul challenge instead of the Qingdao championships).
+export function isMonthOnly(data) {
+  const s = day(data?.eventStartDate);
+  const e = day(data?.eventEndDate);
+  if (!s || !e || s === e || s.slice(0, 7) !== e.slice(0, 7) || s.slice(8) !== '01') return false;
+  const [y, m] = s.split('-').map(Number);
+  const last = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  return Number(e.slice(8)) === last;
+}
+
+const firstPreferExact = (list) => list.find((p) => !isMonthOnly(p.data)) ?? list[0];
+
 /**
  * The next event to point a finished event's reader at, or null.
  * @param {{id:string,data:any}} post   the finished event
@@ -53,11 +70,11 @@ export function nextEventFor(post, posts, today) {
       && p.data.eventStartDate && day(p.data.eventEndDate || p.data.eventStartDate) >= today)
     .sort((a, b) => day(a.data.eventStartDate).localeCompare(day(b.data.eventStartDate)) || a.id.localeCompare(b.id));
   if (performer) {
-    const same = ahead.find((p) => String(p.data.eventPerformer?.name ?? '').trim().toLowerCase() === performer);
+    const same = firstPreferExact(ahead.filter((p) => String(p.data.eventPerformer?.name ?? '').trim().toLowerCase() === performer));
     if (same) return { post: same, why: 'performer' };
   }
   if (kind) {
-    const same = ahead.find((p) => eventKind(p.data) === kind);
+    const same = firstPreferExact(ahead.filter((p) => eventKind(p.data) === kind));
     if (same) return { post: same, why: 'kind' };
   }
   return null;

@@ -2,7 +2,7 @@
 //   node --test src/lib/event-next.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { eventKind, nextEventFor } from './event-next.mjs';
+import { eventKind, isMonthOnly, nextEventFor } from './event-next.mjs';
 
 const ev = (id, title, start, end, extra = {}) => ({ id, data: { category: 'event', title, eventStartDate: start, eventEndDate: end, ...extra } });
 
@@ -54,4 +54,26 @@ test('dates as Date objects (what the content schema hands the page)', () => {
   const a = ev('a', 'Rolex Shanghai Masters', D('2026-10-07'), D('2026-10-18'), { eventVenue: 'Qi Zhong Tennis Center' });
   const r = nextEventFor(a, [a, ev('t', 'Nitto ATP Finals', D('2026-11-15'), D('2026-11-22'))], '2026-10-19');
   assert.equal(r?.post.id, 't');
+});
+
+test('a guide with real dates beats a month-only one (2026-12-18, Hangzhou BWF Finals)', () => {
+  const hz = ev('hangzhou', 'BWF World Tour Finals', '2026-12-09', '2026-12-13');
+  const posts = [hz,
+    ev('istanbul', 'Victor Türkiye International Challenge (Badminton)', '2026-12-01', '2026-12-31'),
+    ev('qingdao', 'Badminton Asia Mixed Team Championships 2027', '2027-01-12', '2027-01-17')];
+  assert.equal(nextEventFor(hz, posts, '2026-12-18')?.post.id, 'qingdao');
+  // with nothing better, the month-only guide is still a way on
+  assert.equal(nextEventFor(hz, posts.slice(0, 2), '2026-12-18')?.post.id, 'istanbul');
+});
+
+test('month-only dates', () => {
+  const d = (s, e) => ev('x', 'x', s, e).data;
+  assert.equal(isMonthOnly(d('2026-12-01', '2026-12-31')), true);
+  assert.equal(isMonthOnly(d('2027-02-01', '2027-02-28')), true);
+  assert.equal(isMonthOnly(d('2026-11-01', '2026-11-30')), true);
+  assert.equal(isMonthOnly(d('2026-12-01', '2026-12-30')), false);
+  assert.equal(isMonthOnly(d('2026-12-01', '2026-12-01')), false);
+  assert.equal(isMonthOnly(d('2027-01-12', '2027-01-17')), false);
+  assert.equal(isMonthOnly(d('2026-11-01', '2026-12-31')), false);
+  assert.equal(isMonthOnly(ev('x', 'x', new Date('2026-12-01T00:00:00Z'), new Date('2026-12-31T00:00:00Z')).data), true);
 });
