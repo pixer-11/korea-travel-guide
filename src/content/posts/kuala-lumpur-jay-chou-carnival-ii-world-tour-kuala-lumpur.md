@@ -22,7 +22,11 @@ heroImage:
   focus:
     x: 50
     y: 40
-gallery: []
+gallery:
+  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2577w_%289788669936%29.jpg/3840px-Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2577w_%289788669936%29.jpg"
+    credit: "Photo: Eddie Yip from Groningen, the Netherlands / Wikimedia Commons (CC BY-SA 2.0)"
+    license: "wikimedia"
+    source: "https://commons.wikimedia.org/wiki/File:Jay_Chou_Opus_Tour_Hong_Kong_2013_IMG_2577w_(9788669936).jpg"
 tags:
   - kuala lumpur
   - event
@@ -40,6 +44,7 @@ faq:
     a: Pavilion Bukit Jalil mall is a short walk from the complex and is where many fans eat before the show. Hotels in Bukit Jalil and Sri Petaling are close to the LRT line. Bukit Bintang is the common city-centre base.
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-12-19'
 ---
 
 ## One night, one stadium

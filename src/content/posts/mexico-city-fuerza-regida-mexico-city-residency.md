@@ -22,7 +22,11 @@ heroImage:
   focus:
     x: 45
     'y': 55
-gallery: []
+gallery:
+  - url: "https://upload.wikimedia.org/wikipedia/commons/4/40/Fuerza_Regida_-_Capital_One_Arena_%282024-10-19%29_%284%29.jpeg"
+    credit: "Photo: Floppykart / Wikimedia Commons (CC BY 2.0)"
+    license: "wikimedia"
+    source: "https://commons.wikimedia.org/wiki/File:Fuerza_Regida_-_Capital_One_Arena_(2024-10-19)_(4).jpeg"
 tags:
   - mexico city
   - event
@@ -40,6 +44,7 @@ faq:
     a: The Autódromo Hermanos Rodríguez racetrack shares the sports complex. The Mercado de Jamaica flower and food market is a few stops north on Line 9. The Centro Histórico, with the Zócalo and Templo Mayor, is reachable by changing to Line 2 at Chabacano.
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-12-19'
 ---
 
 ## Ten nights under a copper roof
