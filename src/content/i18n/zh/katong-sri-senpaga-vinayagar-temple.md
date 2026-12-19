@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: katong-sri-senpaga-vinayagar-temple
-srcHash: '3788e8a00fc7'
+srcHash: 'd0d9a8d1e01f'
 title: 斯里森帕加维那雅哈庙：加东（Katong）旅行指南（4.8★）
-description: 斯里森帕加维那雅哈庙位于加东，是一座供奉象头神甘尼萨的印度教庙宇，坐落在锡兰路（Ceylon Road）上，靠近如切（Joo Chiat）与东海岸（East Coast）的店屋街区。4.8★（2,088条评价）——游客怎么说、开放时间与实用小贴士，一并奉上。
+description: 斯里森帕加维那雅哈庙位于加东，是一座供奉象头神甘尼萨的印度教庙宇，坐落在锡兰路（Ceylon Road）上，靠近如切（Joo Chiat）与东海岸（East Coast）的店屋街区。4.8★（2,107条评价）——游客怎么说、开放时间与实用小贴士，一并奉上。
 quickAnswer: 斯里森帕加维那雅哈庙位于加东，是一座供奉象头神甘尼萨的印度教庙宇，坐落在锡兰路（Ceylon Road）上，靠近如切（Joo Chiat）与东海岸（East Coast）的店屋街区。庙宇每日开放时间为早上6:30至正午12点，以及晚上6:30至9点。若想避开人潮、静静欣赏雕工繁复的庙塔（gopuram），工作日上午是最佳时段，因为周末从早上8点到晚上9点都相当热闹。入场免费，参观正殿与庭院大约需要30到45分钟。
 faq:
   - q: 参观斯里森帕加维那雅哈庙需要门票吗？

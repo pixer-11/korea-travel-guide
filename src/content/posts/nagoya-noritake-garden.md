@@ -26,8 +26,8 @@ place:
   id: ChIJkVqv3Op2A2AR0laSdx5UWOA
   name: Noritake Garden
   address: '3-chōme-1-36 Noritakeshinmachi, Nishi Ward, Nagoya, Aichi 451-8501, Japan'
-  rating: 4.1
-  userRatingsTotal: 8076
+  rating: 4.2
+  userRatingsTotal: 8378
   googleMapsUrl: >-
     https://maps.google.com/?cid=16165763352278226642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,14 +82,14 @@ faq:
       or taxi ride away and makes for a natural pairing on an
       industrial-heritage-themed half-day in Nagoya.
 aiGenerated: true
-updatedDate: '2026-09-15'
+updatedDate: '2026-12-19'
 ---
 
 ## Why go
 
 Noritake is one of Japan's best-known tableware and porcelain brands, founded in Nagoya in 1904, and this site is the company's original factory grounds turned public park and cultural complex. Unlike a purpose-built museum, the appeal here is the sense of layered history: red-brick kiln buildings from the early 20th century sit alongside ponds, lawns, and contemporary shop pavilions, so you're walking through actual industrial heritage rather than a reconstruction.
 
-It's a genuine hidden-gem stop for anyone touring Nagoya beyond the usual castle-and-shrine circuit, quiet, walkable, and rarely thick with tour groups, which is reflected in its solid 4.1 rating across nearly 8,000 reviews.
+It's a genuine hidden-gem stop for anyone touring Nagoya beyond the usual castle-and-shrine circuit, quiet, walkable, and rarely thick with tour groups, which is reflected in its solid 4.2 rating across nearly 8,000 reviews.
 
 ## Getting there
 

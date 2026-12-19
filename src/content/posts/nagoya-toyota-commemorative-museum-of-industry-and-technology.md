@@ -3,7 +3,7 @@ title: 'Toyota Commemorative Museum of Industry and Technology: Nagoya Travel Gu
 description: >-
   The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's
   Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station.
-  4.6★ (13,915 reviews) — what visitors say, hours, and tips.
+  4.6★ (14,527 reviews) — what visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: attraction
@@ -31,7 +31,7 @@ place:
     Japan, 〒451-0051 Aichi, Nagoya, Nishi Ward, Noritakeshinmachi, 4-chōme−1−３５
     産業技術記念館内
   rating: 4.6
-  userRatingsTotal: 13915
+  userRatingsTotal: 14527
   googleMapsUrl: >-
     https://maps.google.com/?cid=11805139369241827115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +99,7 @@ faq:
       Nishi Ward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-15'
+updatedDate: '2026-12-19'
 ---
 ## Why go
 

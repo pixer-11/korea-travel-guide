@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siena-palazzo-salimbeni
-srcHash: 'fa8b288a099e'
+srcHash: 'be7e8cb24195'
 title: 'Palazzo Salimbeni: Guía de viaje de Siena (4,6★)'
-description: 'El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. 4,6★ (3.023 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. 4,6★ (3.062 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. No es posible visitar el interior de manera informal, pero la propia plaza está abierta todos los días de 9:00 a 12:30 y merece diez minutos tranquilos para contemplar la fachada y la estatua de Sallustio Bandini. Conviene ir por la mañana, antes de que las tiendas de Banchi di Sopra se llenen de gente, ya que después del almuerzo apenas queda nada que ver, puesto que el horario de apertura de la plaza termina a las 12:30.
 faq:
   - q: ¿Se puede entrar en el Palazzo Salimbeni?

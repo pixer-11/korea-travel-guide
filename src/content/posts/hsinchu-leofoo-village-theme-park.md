@@ -3,7 +3,7 @@ title: 'Leofoo Village Theme Park: Hsinchu Travel Guide (4.6★)'
 description: >-
   Leofoo Village Theme Park in Guanxi Township, Hsinchu County, is Taiwan's
   largest theme park, split into six themed zones from Arabia to the Wild West,
-  with an African Safari drive-through as its signature feature. 4.6★ (57,141
+  with an African Safari drive-through as its signature feature. 4.6★ (58,697
   reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Hsinchu
@@ -30,7 +30,7 @@ place:
   name: Leofoo Village Theme Park
   address: '仁安里拱子溝 60 號, Guanxi Township, Hsinchu County, Taiwan 306'
   rating: 4.6
-  userRatingsTotal: 57141
+  userRatingsTotal: 58697
   googleMapsUrl: >-
     https://maps.google.com/?cid=4720189405911441491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       zebras, viewed by tram or car depending on the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-15'
+updatedDate: '2026-12-19'
 ---
 
 ## What's actually inside

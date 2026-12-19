@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hua-hin-mrigadayavan-palace
-srcHash: '28ea87b86a49'
+srcHash: '9bca9b925625'
 title: 'Palacio Mrigadayavan: Guía de viaje de Hua Hin (4.3★)'
-description: 'El Palacio Mrigadayavan, el "Palacio del Amor y la Esperanza" de teca dorada entre Hua Hin y Cha-am, abre únicamente de viernes a domingo, de 9am a 4pm. 4.3★ (3,973 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
+description: 'El Palacio Mrigadayavan, el "Palacio del Amor y la Esperanza" de teca dorada entre Hua Hin y Cha-am, abre únicamente de viernes a domingo, de 9am a 4pm. 4.3★ (4,037 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: El Palacio Mrigadayavan, el "Palacio del Amor y la Esperanza" de teca dorada situado entre Hua Hin y Cha-am, abre únicamente de viernes a domingo, de 9am a 4pm. Los fines de semana se mantiene concurrido durante todo el horario de apertura, así que conviene llegar justo a las 9am para disfrutar de las galerías vacías y la brisa marina sin grupos turísticos. Reserve entre 1.5 y 2 horas para recorrer las pasarelas elevadas y fotografiar el salón del trono.
 faq: []
 ---

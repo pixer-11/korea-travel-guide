@@ -3,7 +3,7 @@ title: 'Hanging Garden: Mumbai Travel Guide (4.2★)'
 description: >-
   Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill
   in Mumbai, open daily 5am–9pm, and it's best visited early morning or right
-  after sunrise for cool air and clear Arabian Sea views. 4.2★ (37,943 reviews)
+  after sunrise for cool air and clear Arabian Sea views. 4.2★ (38,142 reviews)
   — what visitors say, hours, and tips.
 country: India
 region: Mumbai
@@ -31,7 +31,7 @@ place:
   name: Hanging Garden
   address: 'Ridge Rd, Simla Nagar, Malabar Hill, Mumbai, Maharashtra 400006, India'
   rating: 4.2
-  userRatingsTotal: 37943
+  userRatingsTotal: 38142
   googleMapsUrl: >-
     https://maps.google.com/?cid=10711537058319731610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       Ridge Road, since autorickshaws aren't permitted on this stretch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 ## Why go
 

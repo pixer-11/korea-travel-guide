@@ -1,44 +1,52 @@
 ---
-title: "Jardines de Pedro Luis Alonso: Malaga Travel Guide (4.5★)"
-description: "Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall) in the Distrito Centro, a small, formal garden of clipped hedges, rose beds and a lily pond that's open 24 hours and free to enter. 4.5★ (1,457 reviews) — what visitors say, hours, and tips."
-country: "Spain"
-region: "Malaga"
-category: "attraction"
-pubDate: "2026-09-14T07:46:04.085Z"
+title: 'Jardines de Pedro Luis Alonso: Malaga Travel Guide (4.5★)'
+description: >-
+  Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall)
+  in the Distrito Centro, a small, formal garden of clipped hedges, rose beds
+  and a lily pond that's open 24 hours and free to enter. 4.5★ (1,471 reviews) —
+  what visitors say, hours, and tips.
+country: Spain
+region: Malaga
+category: attraction
+pubDate: '2026-09-14T07:46:04.085Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Jardines_de_Pedro_Luis_Alonso%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_74.jpg/3840px-Jardines_de_Pedro_Luis_Alonso%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_74.jpg"
-  credit: "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Jardines_de_Pedro_Luis_Alonso,_M%C3%A1laga,_Espa%C3%B1a,_2023-05-20,_DD_74.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Jardines_de_Pedro_Luis_Alonso%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_74.jpg/3840px-Jardines_de_Pedro_Luis_Alonso%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_74.jpg
+  credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Jardines_de_Pedro_Luis_Alonso,_M%C3%A1laga,_Espa%C3%B1a,_2023-05-20,_DD_74.jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/1/1d/M%C3%A1laga_Jardines_01.jpg"
-    credit: "Photo: Olaf Tausch / Wikimedia Commons (CC BY 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Jardines_01.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/1/1d/M%C3%A1laga_Jardines_01.jpg
+    credit: 'Photo: Olaf Tausch / Wikimedia Commons (CC BY 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Jardines_01.jpg'
 place:
-  id: "ChIJwcNEFur3cg0R2kAatpckYXs"
-  name: "Jardines de Pedro Luis Alonso"
-  address: "C. Guillén Sotelo, 31, Distrito Centro, 29016 Málaga, Spain"
+  id: ChIJwcNEFur3cg0R2kAatpckYXs
+  name: Jardines de Pedro Luis Alonso
+  address: 'C. Guillén Sotelo, 31, Distrito Centro, 29016 Málaga, Spain'
   rating: 4.5
-  userRatingsTotal: 1457
-  googleMapsUrl: "https://maps.google.com/?cid=8890427373419905242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1471
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8890427373419905242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 36.7206026
   lng: -4.4142592
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-14
+    updated: 2026-09-14T00:00:00.000Z
     weekdayQuiet:
       - 21
       - 22
@@ -57,24 +65,40 @@ place:
       - 18
       - 20
       - 21
-    venueId: "ven_7358596b63707461416b325230676333727546454e63774a496843"
+    venueId: ven_7358596b63707461416b325230676333727546454e63774a496843
 tags:
-  - "malaga"
-  - "park"
-quickAnswer: "Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall) in the Distrito Centro, a small, formal garden of clipped hedges, rose beds and a lily pond that's open 24 hours and free to enter. It's calmest on weekends from 7am to 8am and 1pm to 4pm; weekday evenings from 9pm to 11pm are also quiet. Give it 15-20 minutes on your way to the Alcazaba or the port."
+  - malaga
+  - park
+quickAnswer: >-
+  Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall)
+  in the Distrito Centro, a small, formal garden of clipped hedges, rose beds
+  and a lily pond that's open 24 hours and free to enter. It's calmest on
+  weekends from 7am to 8am and 1pm to 4pm; weekday evenings from 9pm to 11pm are
+  also quiet. Give it 15-20 minutes on your way to the Alcazaba or the port.
 faq:
-  - q: "Is Jardines de Pedro Luis Alonso free to enter?"
-    a: "Yes, it's an open public garden with no ticket or gate, accessible 24 hours a day."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends from 7am to 8am and 1pm to 4pm are calmest; on weekdays, 9pm to 11pm sees the fewest visitors."
-  - q: "How long should I spend here?"
-    a: "15-20 minutes is enough for most visitors; longer if you want to sit by the lily pond."
-  - q: "What's nearby?"
-    a: "The Alcazaba fortress, Málaga Cathedral, Plaza de la Marina and the port are all within a 5-10 minute walk."
-  - q: "Is it stroller and wheelchair accessible?"
-    a: "Yes, the paths are flat gravel and paved, with no steps between the main garden levels."
+  - q: Is Jardines de Pedro Luis Alonso free to enter?
+    a: >-
+      Yes, it's an open public garden with no ticket or gate, accessible 24
+      hours a day.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekends from 7am to 8am and 1pm to 4pm are calmest; on weekdays, 9pm to
+      11pm sees the fewest visitors.
+  - q: How long should I spend here?
+    a: >-
+      15-20 minutes is enough for most visitors; longer if you want to sit by
+      the lily pond.
+  - q: What's nearby?
+    a: >-
+      The Alcazaba fortress, Málaga Cathedral, Plaza de la Marina and the port
+      are all within a 5-10 minute walk.
+  - q: Is it stroller and wheelchair accessible?
+    a: >-
+      Yes, the paths are flat gravel and paved, with no steps between the main
+      garden levels.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 ## What you're looking at

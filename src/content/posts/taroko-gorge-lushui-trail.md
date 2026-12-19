@@ -1,60 +1,83 @@
 ---
-title: "Lushui Trail: Taroko Gorge Travel Guide (4.4★)"
-description: "Lushui Trail is a short cliffside walk in Taroko Gorge, Xiulin Township, Hualien County, following an old Japanese-era police patrol road above the Liwu River. 4.4★ (1,463 reviews) — what visitors say, hours, and tips."
-country: "Taiwan"
-region: "Taroko Gorge"
-category: "attraction"
-pubDate: "2026-09-14T07:40:49.806Z"
+title: 'Lushui Trail: Taroko Gorge Travel Guide (4.4★)'
+description: >-
+  Lushui Trail is a short cliffside walk in Taroko Gorge, Xiulin Township,
+  Hualien County, following an old Japanese-era police patrol road above the
+  Liwu River. 4.4★ (1,482 reviews) — what visitors say, hours, and tips.
+country: Taiwan
+region: Taroko Gorge
+category: attraction
+pubDate: '2026-09-14T07:40:49.806Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/8/81/Lushui_-_Wenshan_trail%2C_Taiwan_%2850653413188%29.jpg"
-  credit: "Photo: Nina R from Africa / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Lushui_-_Wenshan_trail,_Taiwan_(50653413188).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/8/81/Lushui_-_Wenshan_trail%2C_Taiwan_%2850653413188%29.jpg
+  credit: 'Photo: Nina R from Africa / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Lushui_-_Wenshan_trail,_Taiwan_(50653413188).jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/e/ef/Taroko_gorge-Lushui_Trail-Taroko_National_Park.jpg"
-    credit: "Photo: Xavier Berlioux / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Taroko_gorge-Lushui_Trail-Taroko_National_Park.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/e/ef/Taroko_gorge-Lushui_Trail-Taroko_National_Park.jpg
+    credit: 'Photo: Xavier Berlioux / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Taroko_gorge-Lushui_Trail-Taroko_National_Park.jpg
 place:
-  id: "ChIJLaltCYSCaDQRuXA6a_xSqYs"
-  name: "Lushui Trail"
-  address: "Xiulin Township, Hualien County, Taiwan 972"
+  id: ChIJLaltCYSCaDQRuXA6a_xSqYs
+  name: Lushui Trail
+  address: 'Xiulin Township, Hualien County, Taiwan 972'
   rating: 4.4
-  userRatingsTotal: 1463
-  googleMapsUrl: "https://maps.google.com/?cid=10063666086420312249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1482
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10063666086420312249&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 24.1782881
   lng: 121.51277209999999
-  phone: "+886 3 869 1466"
+  phone: +886 3 869 1466
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "taroko gorge"
-  - "park"
-quickAnswer: "Lushui Trail is a short cliffside walk in Taroko Gorge, Xiulin Township, Hualien County, following an old Japanese-era police patrol road above the Liwu River. It's open 24 hours daily and takes most people 40–60 minutes one-way to the Lushui-Wenshan section, so it's an easy add-on to a Taroko day trip. Go early or late afternoon to skip tour-bus groups without needing any special timing data."
+  - taroko gorge
+  - park
+quickAnswer: >-
+  Lushui Trail is a short cliffside walk in Taroko Gorge, Xiulin Township,
+  Hualien County, following an old Japanese-era police patrol road above the
+  Liwu River. It's open 24 hours daily and takes most people 40–60 minutes
+  one-way to the Lushui-Wenshan section, so it's an easy add-on to a Taroko day
+  trip. Go early or late afternoon to skip tour-bus groups without needing any
+  special timing data.
 faq:
-  - q: "How long does Lushui Trail take?"
-    a: "Most people take 40–60 minutes one-way to the Lushui-Wenshan junction, so 1.5–2 hours round trip including photo stops."
-  - q: "Is there an entrance fee?"
-    a: "No, the trail itself is free to walk; it's open 24 hours daily."
-  - q: "How do I get to Lushui Trail without a car?"
-    a: "Take the Taroko shuttle bus from Hualien Train Station or hire a driver for a gorge loop; no regular public bus stops directly at the trailhead."
-  - q: "When is the best time to avoid crowds?"
-    a: "Early morning or the last couple of hours before dusk, before and after the midday tour-bus convoys from Hualien."
-  - q: "What else is nearby?"
-    a: "Swallow Grotto (Yanzikou) and Cimu Bridge are both a short drive away and pair well with a Lushui visit."
+  - q: How long does Lushui Trail take?
+    a: >-
+      Most people take 40–60 minutes one-way to the Lushui-Wenshan junction, so
+      1.5–2 hours round trip including photo stops.
+  - q: Is there an entrance fee?
+    a: 'No, the trail itself is free to walk; it''s open 24 hours daily.'
+  - q: How do I get to Lushui Trail without a car?
+    a: >-
+      Take the Taroko shuttle bus from Hualien Train Station or hire a driver
+      for a gorge loop; no regular public bus stops directly at the trailhead.
+  - q: When is the best time to avoid crowds?
+    a: >-
+      Early morning or the last couple of hours before dusk, before and after
+      the midday tour-bus convoys from Hualien.
+  - q: What else is nearby?
+    a: >-
+      Swallow Grotto (Yanzikou) and Cimu Bridge are both a short drive away and
+      pair well with a Lushui visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 ## Why this trail stands out

@@ -3,7 +3,7 @@ title: 'Leopold Cafe: Mumbai Travel Guide (4.2★)'
 description: >-
   Leopold Cafe is the landmark 1871 bar-restaurant on Colaba Causeway, open
   daily 7:30am–12:30am, serving everything from omelettes to butter chicken to
-  cold beer under slow ceiling fans and mirrored walls. 4.2★ (32,901 reviews) —
+  cold beer under slow ceiling fans and mirrored walls. 4.2★ (33,226 reviews) —
   what visitors say, hours, and tips.
 country: India
 region: Mumbai
@@ -23,8 +23,8 @@ place:
     Shahid Bhagat Singh Road, Police Station, Colaba Causeway, near Colaba,
     Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India
   rating: 4.2
-  userRatingsTotal: 32901
-  priceLevel: 2
+  userRatingsTotal: 33226
+  priceLevel: 3
   googleMapsUrl: >-
     https://maps.google.com/?cid=2075368954937787810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,9 +82,9 @@ faq:
       It's a short walk from the Gateway of India and Taj Mahal Palace hotel.
   - q: When is the quietest time to visit?
     a: >-
-      Between 7:30am and 12pm, whether on a weekday or weekend, based on
-      typical foot-traffic patterns. Avoid weekend afternoons and evenings,
-      roughly 3pm to 11pm, when it's consistently busiest.
+      Between 7:30am and 12pm, whether on a weekday or weekend, based on typical
+      foot-traffic patterns. Avoid weekend afternoons and evenings, roughly 3pm
+      to 11pm, when it's consistently busiest.
   - q: How much time should I plan for a visit?
     a: >-
       Budget 45–90 minutes for a meal or drinks. It works well as a breakfast
@@ -103,7 +103,7 @@ faq:
       hotel restaurant.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 You smell Leopold Cafe before you fully clock its sign (toasted bread, frying batter, the sweetish tang of Kingfisher on tap) drifting out onto Colaba Causeway where taxi horns and tailors touting "good price, sir" compete for your attention. Push through the door and the street noise drops half a register. Inside it's high-ceilinged and cavernous, all wood-paneled booths, ceiling fans turning lazily overhead, and mirrors that have watched three generations of Mumbai regulars, backpackers, and off-duty sailors argue over the check.
 

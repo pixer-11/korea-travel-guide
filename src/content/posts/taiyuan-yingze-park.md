@@ -1,32 +1,36 @@
 ---
-title: "Yingze Park: Taiyuan Travel Guide"
-description: "Yingze Park sits on Yingze Da Jie in Yingze District, Taiyuan, a short taxi or bus ride west of the city center."
-country: "China"
-region: "Taiyuan"
-category: "attraction"
-pubDate: "2026-09-14T07:48:55.915Z"
+title: 'Yingze Park: Taiyuan Travel Guide'
+description: >-
+  Yingze Park sits on Yingze Da Jie in Yingze District, Taiyuan, a short taxi or
+  bus ride west of the city center.
+country: China
+region: Taiyuan
+category: attraction
+pubDate: '2026-09-14T07:48:55.915Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Yingze_Park.JPG/1920px-Yingze_Park.JPG"
-  credit: "Photo: AddisWang / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Yingze_Park.JPG"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Yingze_Park.JPG/1920px-Yingze_Park.JPG
+  credit: 'Photo: AddisWang / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Yingze_Park.JPG'
   focus:
     x: 50
-    y: 30
+    'y': 30
 gallery: []
 place:
-  id: "ChIJ-96abw6pCjYRxG99kiTM3AU"
-  name: "Yingze Park"
-  address: "218 Ying Ze Da Jie, Ying Ze Qu, Tai Yuan Shi, Shan Xi Sheng, China, 030073"
+  id: ChIJ-96abw6pCjYRxG99kiTM3AU
+  name: Yingze Park
+  address: '218 Ying Ze Da Jie, Ying Ze Qu, Tai Yuan Shi, Shan Xi Sheng, China, 030073'
   rating: 4.4
-  userRatingsTotal: 82
-  googleMapsUrl: "https://maps.google.com/?cid=422436922514567108&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 86
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=422436922514567108&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.855033999999996
   lng: 112.56225599999999
-  phone: "+86 351 202 2622"
+  phone: +86 351 202 2622
   busyness:
-    updated: 2026-09-14
+    updated: 2026-09-14T00:00:00.000Z
     weekdayBusy:
       - 17
     weekendQuiet:
@@ -41,24 +45,42 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_5541334d54696b3939477852596a43703677626136392d4a496843"
+    venueId: ven_5541334d54696b3939477852596a43703677626136392d4a496843
 tags:
-  - "taiyuan"
-  - "park"
-quickAnswer: "Yingze Park sits on Yingze Da Jie in Yingze District, Taiyuan, a short taxi or bus ride west of the city center. It's a large public park built around a lake, popular with locals for morning walks rather than a tourist circuit, so you won't fight crowds even on weekends. Weekend visits are calmest anytime from 9am to 8pm outside the 2pm–8pm peak stretch."
+  - taiyuan
+  - park
+quickAnswer: >-
+  Yingze Park sits on Yingze Da Jie in Yingze District, Taiyuan, a short taxi or
+  bus ride west of the city center. It's a large public park built around a
+  lake, popular with locals for morning walks rather than a tourist circuit, so
+  you won't fight crowds even on weekends. Weekend visits are calmest anytime
+  from 9am to 8pm outside the 2pm–8pm peak stretch.
 faq:
-  - q: "How do I get to Yingze Park in Taiyuan?"
-    a: "It's at 218 Ying Ze Da Jie in Yingze District, reachable by taxi, ride-hailing app, or city buses running along Yingze Da Jie."
-  - q: "What is there to do at Yingze Park?"
-    a: "Walk the lake loop path (45 minutes to an hour), watch or join morning tai chi groups, ride a paddle boat on the lake in warmer months, and stroll the rockery gardens."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends are comfortably walkable from 9am to 8pm; try to arrive before 2pm to miss the busiest weekend stretch, which runs from 2pm to 8pm."
-  - q: "Is there an entrance fee?"
-    a: "Public parks of this size in China are typically free to enter, though small fees may apply for paddle boats or special garden sections; confirm current rules on arrival."
-  - q: "How much time should I budget?"
-    a: "One to two hours covers a relaxed lake loop plus time to sit by a pavilion; add more if you plan to rent a paddle boat."
+  - q: How do I get to Yingze Park in Taiyuan?
+    a: >-
+      It's at 218 Ying Ze Da Jie in Yingze District, reachable by taxi,
+      ride-hailing app, or city buses running along Yingze Da Jie.
+  - q: What is there to do at Yingze Park?
+    a: >-
+      Walk the lake loop path (45 minutes to an hour), watch or join morning tai
+      chi groups, ride a paddle boat on the lake in warmer months, and stroll
+      the rockery gardens.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekends are comfortably walkable from 9am to 8pm; try to arrive before
+      2pm to miss the busiest weekend stretch, which runs from 2pm to 8pm.
+  - q: Is there an entrance fee?
+    a: >-
+      Public parks of this size in China are typically free to enter, though
+      small fees may apply for paddle boats or special garden sections; confirm
+      current rules on arrival.
+  - q: How much time should I budget?
+    a: >-
+      One to two hours covers a relaxed lake loop plus time to sit by a
+      pavilion; add more if you plan to rent a paddle boat.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 ## What you'll find inside

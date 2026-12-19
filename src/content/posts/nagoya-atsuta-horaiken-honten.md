@@ -28,7 +28,7 @@ place:
   name: Atsuta Hōraiken Honten
   address: '503 Gōdochō, Atsuta Ward, Nagoya, Aichi 456-0043, Japan'
   rating: 4.5
-  userRatingsTotal: 7787
+  userRatingsTotal: 8036
   priceLevel: 3
   googleMapsUrl: >-
     https://maps.google.com/?cid=16130495074951860438&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -62,20 +62,42 @@ place:
 tags:
   - nagoya
   - local restaurant
-quickAnswer: Atsuta Hōraiken Honten, near Atsuta Jingu shrine in Nagoya, is the birthplace of hitsumabushi — grilled, soy-glazed eel served over rice and eaten three ways. Expect a wait (no reservations for lunch at the honten), a bill on the pricier side for the city, and roughly 45–60 minutes for the full meal. Go hungry, go early, and pair the visit with a stroll through Atsuta Jingu.
+quickAnswer: >-
+  Atsuta Hōraiken Honten, near Atsuta Jingu shrine in Nagoya, is the birthplace
+  of hitsumabushi — grilled, soy-glazed eel served over rice and eaten three
+  ways. Expect a wait (no reservations for lunch at the honten), a bill on the
+  pricier side for the city, and roughly 45–60 minutes for the full meal. Go
+  hungry, go early, and pair the visit with a stroll through Atsuta Jingu.
 faq:
   - q: Do I need a reservation?
-    a: The Atsuta honten typically does not take reservations for lunch, so arrive at or before opening to minimize the wait; dinner may allow reservations depending on the season, so it's worth calling ahead or checking with your accommodation.
+    a: >-
+      The Atsuta honten typically does not take reservations for lunch, so
+      arrive at or before opening to minimize the wait; dinner may allow
+      reservations depending on the season, so it's worth calling ahead or
+      checking with your accommodation.
   - q: How much does a meal cost?
-    a: Plan for a hitsumabushi set with rice, soup, and pickles to sit on the pricier side, given the restaurant's mid-to-upper price level; exact prices vary by portion size and season, so confirm current menu pricing on arrival.
+    a: >-
+      Plan for a hitsumabushi set with rice, soup, and pickles to sit on the
+      pricier side, given the restaurant's mid-to-upper price level; exact
+      prices vary by portion size and season, so confirm current menu pricing on
+      arrival.
   - q: How do I get there without a car?
-    a: Take the Meitetsu Nagoya Main Line to Jingu-mae Station or the Meijo subway line to Jingu Nishi Station, both a short walk from Atsuta Jingu and the restaurant, roughly 10–15 minutes from central Nagoya Station.
+    a: >-
+      Take the Meitetsu Nagoya Main Line to Jingu-mae Station or the Meijo
+      subway line to Jingu Nishi Station, both a short walk from Atsuta Jingu
+      and the restaurant, roughly 10–15 minutes from central Nagoya Station.
   - q: How long should I budget for the visit?
-    a: Expect 30–60 minutes of waiting for a table (longer on weekends), plus 45–60 minutes to eat, so budgeting about two hours total, including a walk through nearby Atsuta Jingu, works well.
+    a: >-
+      Expect 30–60 minutes of waiting for a table (longer on weekends), plus
+      45–60 minutes to eat, so budgeting about two hours total, including a walk
+      through nearby Atsuta Jingu, works well.
   - q: What's the best time of year to visit?
-    a: Spring and autumn tend to have shorter waits; midsummer, especially around the day of the ox in late July, is the traditional eel-eating season and the busiest, priciest time to go.
+    a: >-
+      Spring and autumn tend to have shorter waits; midsummer, especially around
+      the day of the ox in late July, is the traditional eel-eating season and
+      the busiest, priciest time to go.
 aiGenerated: true
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 ## Why go
 

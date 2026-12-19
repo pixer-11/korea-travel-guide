@@ -1,39 +1,44 @@
 ---
-title: "Fort Somba Opu: Makassar Travel Guide (4.3★)"
-description: "Fort Somba Opu sits in Barombong, southwest Makassar, a reconstructed 16th-century fort that was once the seat of the Sultanate of Gowa. 4.3★ (1,009 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Makassar"
-category: "attraction"
-pubDate: "2026-09-14T07:44:58.038Z"
+title: 'Fort Somba Opu: Makassar Travel Guide (4.3★)'
+description: >-
+  Fort Somba Opu sits in Barombong, southwest Makassar, a reconstructed
+  16th-century fort that was once the seat of the Sultanate of Gowa. 4.3★ (1,020
+  reviews) — what visitors say, hours, and tips.
+country: Indonesia
+region: Makassar
+category: attraction
+pubDate: '2026-09-14T07:44:58.038Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Benteng_Somba_Opu.jpg/1920px-Benteng_Somba_Opu.jpg"
-  credit: "Photo: Si Gam / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Benteng_Somba_Opu.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Benteng_Somba_Opu.jpg/1920px-Benteng_Somba_Opu.jpg
+  credit: 'Photo: Si Gam / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Benteng_Somba_Opu.jpg'
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery: []
 place:
-  id: "ChIJpVexH3Tivi0R2gWAvWT_7HI"
-  name: "Fort Somba Opu"
-  address: "Jl. Daeng Tata, Benteng Somba Opu, Kec. Barombong, Kota Makassar, Sulawesi Selatan 90224, Indonesia"
+  id: ChIJpVexH3Tivi0R2gWAvWT_7HI
+  name: Fort Somba Opu
+  address: 'Sapiria, Somba Opu, Gowa Regency, South Sulawesi 90224, Indonesia'
   rating: 4.3
-  userRatingsTotal: 1009
-  googleMapsUrl: "https://maps.google.com/?cid=8281274622968595930&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1020
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8281274622968595930&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -5.189921
   lng: 119.40159340000001
   openingHours:
-    - "Monday: 9:00 AM – 10:00 PM"
-    - "Tuesday: 9:00 AM – 10:00 PM"
-    - "Wednesday: 9:00 AM – 10:00 PM"
-    - "Thursday: 9:00 AM – 10:00 PM"
-    - "Friday: 9:00 AM – 10:00 PM"
-    - "Saturday: 9:00 AM – 12:00 AM"
-    - "Sunday: 9:00 AM – 10:00 PM"
+    - 'Monday: 9:00 AM – 10:00 PM'
+    - 'Tuesday: 9:00 AM – 10:00 PM'
+    - 'Wednesday: 9:00 AM – 10:00 PM'
+    - 'Thursday: 9:00 AM – 10:00 PM'
+    - 'Friday: 9:00 AM – 10:00 PM'
+    - 'Saturday: 9:00 AM – 12:00 AM'
+    - 'Sunday: 9:00 AM – 10:00 PM'
   busyness:
-    updated: 2026-09-14
+    updated: 2026-09-14T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
@@ -49,24 +54,44 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_4948375f545776415767325230697669543348786556704a496843"
+    venueId: ven_4948375f545776415767325230697669543348786556704a496843
 tags:
-  - "makassar"
-  - "historic site"
-quickAnswer: "Fort Somba Opu sits in Barombong, southwest Makassar, a reconstructed 16th-century fort that was once the seat of the Sultanate of Gowa. It's under-the-radar compared to Fort Rotterdam, open daily from 9am (until 10pm most nights, midnight on Saturdays), and quietest on weekday mornings between 9am and noon. Budget an hour to ninety minutes to walk the walls and grounds."
+  - makassar
+  - historic site
+quickAnswer: >-
+  Fort Somba Opu sits in Barombong, southwest Makassar, a reconstructed
+  16th-century fort that was once the seat of the Sultanate of Gowa. It's
+  under-the-radar compared to Fort Rotterdam, open daily from 9am (until 10pm
+  most nights, midnight on Saturdays), and quietest on weekday mornings between
+  9am and noon. Budget an hour to ninety minutes to walk the walls and grounds.
 faq:
-  - q: "Where exactly is Fort Somba Opu located?"
-    a: "It's on Jl. Daeng Tata in Barombong, on the southwestern edge of Makassar, close to Losari Beach and roughly 30-45 minutes from downtown by car or motorbike taxi."
-  - q: "What are the opening hours?"
-    a: "It's open daily from 9am, closing at 10pm most nights and staying open until midnight on Saturdays. Confirm hours before visiting, especially around holidays."
-  - q: "When is the quietest time to visit?"
-    a: "Weekday mornings between 9am and noon are the calmest. Weekends stay fairly quiet too until around 4pm, when local families start arriving for the evening."
-  - q: "How much time should I plan for a visit?"
-    a: "About an hour to ninety minutes covers the ramparts, the stilt houses, and the small museum near the entrance."
-  - q: "Is Fort Somba Opu the same as Fort Rotterdam?"
-    a: "No, they're different sites. Fort Rotterdam is downtown and heavily visited; Fort Somba Opu is in Barombong and sees far fewer tourists despite being the older historical seat of the Gowa Sultanate."
+  - q: Where exactly is Fort Somba Opu located?
+    a: >-
+      It's on Jl. Daeng Tata in Barombong, on the southwestern edge of Makassar,
+      close to Losari Beach and roughly 30-45 minutes from downtown by car or
+      motorbike taxi.
+  - q: What are the opening hours?
+    a: >-
+      It's open daily from 9am, closing at 10pm most nights and staying open
+      until midnight on Saturdays. Confirm hours before visiting, especially
+      around holidays.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekday mornings between 9am and noon are the calmest. Weekends stay
+      fairly quiet too until around 4pm, when local families start arriving for
+      the evening.
+  - q: How much time should I plan for a visit?
+    a: >-
+      About an hour to ninety minutes covers the ramparts, the stilt houses, and
+      the small museum near the entrance.
+  - q: Is Fort Somba Opu the same as Fort Rotterdam?
+    a: >-
+      No, they're different sites. Fort Rotterdam is downtown and heavily
+      visited; Fort Somba Opu is in Barombong and sees far fewer tourists
+      despite being the older historical seat of the Gowa Sultanate.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 Most visitors to Makassar go straight to Fort Rotterdam downtown and never make it out to Barombong, which is exactly why Fort Somba Opu feels different the moment you walk through the brick gateway. There's no ticket queue, no tour buses idling outside, just red laterite-brick walls rebuilt on the footprint of a fort that once controlled the mouth of the Jeneberang River.

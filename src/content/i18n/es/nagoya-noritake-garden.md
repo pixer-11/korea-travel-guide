@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-noritake-garden
-srcHash: '393596809dc8'
+srcHash: 'ae2dca5a58f4'
 title: 'Noritake Garden: Guía de viaje de Nagoya'
 description: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama.
 quickAnswer: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama, con un pequeño museo, una chimenea de horno en funcionamiento, talleres artesanales, jardines y una tienda que vende vajilla Noritake. Calcula entre 1,5 y 2 horas, y ve una mañana entre semana para ver a los artesanos del taller trabajar sin aglomeraciones. La entrada a los jardines en sí suele ser gratuita o de bajo costo, con una pequeña tarifa aparte para el museo/centro de artesanía; confirma los precios vigentes antes de ir.
@@ -22,7 +22,7 @@ faq:
 
 Noritake es una de las marcas de vajilla y porcelana más reconocidas de Japón, fundada en Nagoya en 1904, y este sitio corresponde a los terrenos de la fábrica original de la compañía, convertidos en un parque público y complejo cultural. A diferencia de un museo construido para tal fin, el atractivo aquí radica en la sensación de historia superpuesta: edificios de horno de ladrillo rojo de principios del siglo XX conviven con estanques, céspedes y pabellones comerciales contemporáneos, de modo que caminas por un patrimonio industrial genuino y no por una reconstrucción.
 
-Es una verdadera joya escondida para quienes recorren Nagoya más allá del circuito habitual de castillos y santuarios: tranquilo, fácil de recorrer a pie y rara vez abarrotado de grupos turísticos, lo cual se refleja en su sólida calificación de 4.1 con casi 8.000 reseñas.
+Es una verdadera joya escondida para quienes recorren Nagoya más allá del circuito habitual de castillos y santuarios: tranquilo, fácil de recorrer a pie y rara vez abarrotado de grupos turísticos, lo cual se refleja en su sólida calificación de 4.2 con casi 8.000 reseñas.
 
 ## Cómo llegar
 

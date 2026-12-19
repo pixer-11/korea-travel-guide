@@ -25,7 +25,7 @@ place:
   name: GLITCH COFFEE & ROASTERS Nagoya
   address: '2-chōme-42-2 Meieki, Nakamura Ward, Nagoya, Aichi 450-0002, Japan'
   rating: 4.4
-  userRatingsTotal: 676
+  userRatingsTotal: 752
   googleMapsUrl: >-
     https://maps.google.com/?cid=4301525309746400238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       izakaya-lined side streets, and Midland Square's Sky Promenade observation
       deck, all within easy walking distance.
 aiGenerated: true
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 
 ## Why go

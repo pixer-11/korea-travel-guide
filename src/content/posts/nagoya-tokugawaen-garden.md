@@ -3,7 +3,7 @@ title: 'Tokugawaen Garden: Nagoya Travel Guide (4.3★)'
 description: >-
   Tokugawaen Garden in Higashi Ward, Nagoya, is a landscaped Edo-period style
   garden built around a large pond, stone bridges and tea houses, open every day
-  except Monday from 9:30 AM to 5:30 PM. 4.3★ (6,695 reviews) — what visitors
+  except Monday from 9:30 AM to 5:30 PM. 4.3★ (6,994 reviews) — what visitors
   say, hours, and tips.
 country: Japan
 region: Nagoya
@@ -32,7 +32,7 @@ place:
   name: Tokugawaen Garden
   address: '1001 Tokugawachō, Higashi Ward, Nagoya, Aichi 461-0023, Japan'
   rating: 4.3
-  userRatingsTotal: 6695
+  userRatingsTotal: 6994
   googleMapsUrl: >-
     https://maps.google.com/?cid=1946457785494895523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -101,7 +101,7 @@ faq:
       heaviest local interest of the year.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-15'
+updatedDate: '2026-12-19'
 ---
 Tokugawaen Garden sits in Higashi Ward, a short walk from Nagoya's busier tourist circuits, and it still surprises people with how complete a world it creates in a relatively compact space. You enter through a gate that gives no real hint of what's coming, and within a few steps the traffic noise falls away behind clipped hedges and pine.
 

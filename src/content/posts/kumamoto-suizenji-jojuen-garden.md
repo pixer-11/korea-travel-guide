@@ -1,45 +1,52 @@
 ---
-title: "Suizenji Jojuen Garden: Kumamoto Travel Guide (4.4★)"
-description: "Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's open daily 8:30am to 5pm. 4.4★ (7,526 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Kumamoto"
-category: "attraction"
-pubDate: "2026-09-15T07:45:59.335Z"
+title: 'Suizenji Jojuen Garden: Kumamoto Travel Guide (4.4★)'
+description: >-
+  Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's
+  open daily 8:30am to 5pm. 4.4★ (7,806 reviews) — what visitors say, hours, and
+  tips.
+country: Japan
+region: Kumamoto
+category: attraction
+pubDate: '2026-09-15T07:45:59.335Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Suizenji_Joju_Garden_9.JPG"
-  credit: "Photo: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Suizenji_Joju_Garden_9.JPG"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/f/f4/Suizenji_Joju_Garden_9.JPG
+  credit: 'Photo: そらみみ / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Suizenji_Joju_Garden_9.JPG'
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Kumamoto_Suizenji-jojuen01n4272.jpg/3840px-Kumamoto_Suizenji-jojuen01n4272.jpg"
-    credit: "Photo: 663highland / Wikimedia Commons (CC BY 2.5)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Kumamoto_Suizenji-jojuen01n4272.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Kumamoto_Suizenji-jojuen01n4272.jpg/3840px-Kumamoto_Suizenji-jojuen01n4272.jpg
+    credit: 'Photo: 663highland / Wikimedia Commons (CC BY 2.5)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Kumamoto_Suizenji-jojuen01n4272.jpg
 place:
-  id: "ChIJp9zy8OrzQDUR8yoTLZcF_nQ"
-  name: "Suizenji Jojuen Garden"
-  address: "8-1 Suizenji Kōen, Chuo Ward, Kumamoto, 862-0956, Japan"
+  id: ChIJp9zy8OrzQDUR8yoTLZcF_nQ
+  name: Suizenji Jojuen Garden
+  address: '8-1 Suizenji Kōen, Chuo Ward, Kumamoto, 862-0956, Japan'
   rating: 4.4
-  userRatingsTotal: 7526
-  googleMapsUrl: "https://maps.google.com/?cid=8430181699338578675&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 7806
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8430181699338578675&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 32.7911584
   lng: 130.7333645
-  phone: "+81 96-383-0074"
+  phone: +81 96-383-0074
   openingHours:
-    - "Monday: 8:30 AM – 5:00 PM"
-    - "Tuesday: 8:30 AM – 5:00 PM"
-    - "Wednesday: 8:30 AM – 5:00 PM"
-    - "Thursday: 8:30 AM – 5:00 PM"
-    - "Friday: 8:30 AM – 5:00 PM"
-    - "Saturday: 8:30 AM – 5:00 PM"
-    - "Sunday: 8:30 AM – 5:00 PM"
+    - 'Monday: 8:30 AM – 5:00 PM'
+    - 'Tuesday: 8:30 AM – 5:00 PM'
+    - 'Wednesday: 8:30 AM – 5:00 PM'
+    - 'Thursday: 8:30 AM – 5:00 PM'
+    - 'Friday: 8:30 AM – 5:00 PM'
+    - 'Saturday: 8:30 AM – 5:00 PM'
+    - 'Sunday: 8:30 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-15
+    updated: 2026-09-15T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 16
@@ -50,24 +57,43 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_516e5f46635a4c546f7938525544517a724f38797a39704a496843"
+    venueId: ven_516e5f46635a4c546f7938525544517a724f38797a39704a496843
 tags:
-  - "kumamoto"
-  - "park"
-quickAnswer: "Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's open daily 8:30am to 5pm. Weekdays are calmer than weekends, when the paths around the miniature Mount Fuji fill up between 10am and 4pm; if you're coming on a weekday any time from 9am on tends to stay manageable. Budget 60 to 90 minutes to walk the full loop, longer if you stop for tea at the teahouse overlooking the pond."
+  - kumamoto
+  - park
+quickAnswer: >-
+  Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's
+  open daily 8:30am to 5pm. Weekdays are calmer than weekends, when the paths
+  around the miniature Mount Fuji fill up between 10am and 4pm; if you're coming
+  on a weekday any time from 9am on tends to stay manageable. Budget 60 to 90
+  minutes to walk the full loop, longer if you stop for tea at the teahouse
+  overlooking the pond.
 faq:
-  - q: "What are the opening hours for Suizenji Jojuen Garden?"
-    a: "It's open every day from 8:30am to 5pm, with no listed weekly closing day. Confirm before visiting in case of seasonal changes."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays are calmer throughout the day, from 9am to 5pm. Weekends get busy from 10am to 4pm, especially around the Mount Fuji mound, so aim for early morning or late afternoon if you can only go on a weekend."
-  - q: "How long should I spend at the garden?"
-    a: "Most visitors need 60 to 90 minutes to walk the full pond loop, visit Izumi Shrine, and stop for tea at the teahouse."
-  - q: "How do I get to Suizenji Jojuen from central Kumamoto?"
-    a: "Take the city tram to the Suizenji-Koen stop, then walk a short distance to the entrance. From Kumamoto Station, the whole trip takes around 30 minutes; taxis are also a practical option."
-  - q: "What else is nearby worth combining with this visit?"
-    a: "Kumamoto Castle is the standard pairing, though it's on the opposite side of the city center, so plan it as a separate stop rather than a walk-over."
+  - q: What are the opening hours for Suizenji Jojuen Garden?
+    a: >-
+      It's open every day from 8:30am to 5pm, with no listed weekly closing day.
+      Confirm before visiting in case of seasonal changes.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays are calmer throughout the day, from 9am to 5pm. Weekends get busy
+      from 10am to 4pm, especially around the Mount Fuji mound, so aim for early
+      morning or late afternoon if you can only go on a weekend.
+  - q: How long should I spend at the garden?
+    a: >-
+      Most visitors need 60 to 90 minutes to walk the full pond loop, visit
+      Izumi Shrine, and stop for tea at the teahouse.
+  - q: How do I get to Suizenji Jojuen from central Kumamoto?
+    a: >-
+      Take the city tram to the Suizenji-Koen stop, then walk a short distance
+      to the entrance. From Kumamoto Station, the whole trip takes around 30
+      minutes; taxis are also a practical option.
+  - q: What else is nearby worth combining with this visit?
+    a: >-
+      Kumamoto Castle is the standard pairing, though it's on the opposite side
+      of the city center, so plan it as a separate stop rather than a walk-over.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 Suizenji Jojuen Garden is built around a single joke of scale: a whole miniature version of the Tokaido road, the old highway linking Kyoto and Edo, compressed into a walking loop around a spring-fed pond. The centerpiece is a grass mound shaped, unmistakably, like Mount Fuji, clipped low and cone-shaped so it reads as the mountain from every angle on the path.

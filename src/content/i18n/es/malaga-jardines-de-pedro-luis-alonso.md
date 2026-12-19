@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: malaga-jardines-de-pedro-luis-alonso
-srcHash: 'b4f3a9a43daf'
+srcHash: '5090c9d0fecc'
 title: 'Jardines de Pedro Luis Alonso: Guía de viaje de Málaga (4,5★)'
-description: 'Los Jardines de Pedro Luis Alonso se encuentran junto al Ayuntamiento de Málaga, en el Distrito Centro: un jardín pequeño y formal de setos recortados, rosaledas y un estanque de nenúfares, abierto las 24 horas y de entrada gratuita. 4,5★ (1.457 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Los Jardines de Pedro Luis Alonso se encuentran junto al Ayuntamiento de Málaga, en el Distrito Centro: un jardín pequeño y formal de setos recortados, rosaledas y un estanque de nenúfares, abierto las 24 horas y de entrada gratuita. 4,5★ (1.471 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Los Jardines de Pedro Luis Alonso se encuentran junto al Ayuntamiento de Málaga, en el Distrito Centro: un jardín pequeño y formal de setos recortados, rosaledas y un estanque de nenúfares, abierto las 24 horas y de entrada gratuita. El momento más tranquilo es el fin de semana de 7:00 a 8:00 y de 13:00 a 16:00; entre semana, las noches de 21:00 a 23:00 también son tranquilas. Basta con dedicarle entre 15 y 20 minutos de camino hacia la Alcazaba o el puerto.'
 faq:
   - q: ¿Es gratuita la entrada a los Jardines de Pedro Luis Alonso?

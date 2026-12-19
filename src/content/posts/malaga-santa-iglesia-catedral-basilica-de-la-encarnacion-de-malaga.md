@@ -5,7 +5,7 @@ title: >-
 description: >-
   The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally
   as "La Manquita" (the one-armed lady) because its second tower was never
-  finished, sits on Calle Molina Lario in the Distrito Centro. 4.6★ (36,955
+  finished, sits on Calle Molina Lario in the Distrito Centro. 4.6★ (38,132
   reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Malaga
@@ -34,7 +34,7 @@ place:
   name: Santa Iglesia Catedral Basílica de la Encarnación de Málaga
   address: 'C. Molina Lario, 9, Distrito Centro, 29015 Málaga, Spain'
   rating: 4.6
-  userRatingsTotal: 36955
+  userRatingsTotal: 38132
   googleMapsUrl: >-
     https://maps.google.com/?cid=18213615145923320314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -87,7 +87,7 @@ faq:
       morning of sightseeing in Distrito Centro.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 
 Locals call it La Manquita, "the one-armed woman," because the south tower stops abruptly at the roofline while the north tower rises to over 80 metres. Money meant for finishing it reportedly went to help American colonists fight the British in the 1780s, or so the popular story goes. Either way, the lopsided silhouette is now the thing people photograph from Calle Molina Lario before they've even bought a ticket.

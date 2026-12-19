@@ -1,8 +1,8 @@
 ---
-title: 'Badut Temple: Malang Travel Guide (4.5★)'
+title: 'Badut Temple: Malang Travel Guide (4.6★)'
 description: >-
   Badut Temple sits in Karangwidoro village, Dau district, about 20 minutes west
-  of central Malang, Java. 4.5★ (1,769 reviews) — what visitors say, hours, and
+  of central Malang, Java. 4.6★ (1,787 reviews) — what visitors say, hours, and
   tips.
 country: Indonesia
 region: Malang
@@ -21,18 +21,19 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/65619701_s-LfaUXQ8niIJ2g2-OnzWE1Aw_FBA4vIhTUNpKI22D0.jpg"
-    credit: "Photo: Foursquare user content (Candi Badut)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4c1dd9128b3aa59354409b5f"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/65619701_s-LfaUXQ8niIJ2g2-OnzWE1Aw_FBA4vIhTUNpKI22D0.jpg
+    credit: 'Photo: Foursquare user content (Candi Badut)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4c1dd9128b3aa59354409b5f'
 place:
   id: ChIJXanRI2eCeC4RUU37IEzz_ZU
   name: Badut Temple
   address: >-
     Jl. Raya Candi V No.5D, Doro, Karangwidoro, Kec. Dau, Kabupaten Malang, Jawa
     Timur 65151, Indonesia
-  rating: 4.5
-  userRatingsTotal: 1769
+  rating: 4.6
+  userRatingsTotal: 1787
   googleMapsUrl: >-
     https://maps.google.com/?cid=10808062189055462737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -70,7 +71,7 @@ faq:
       center's Ijen Boulevard, since Badut itself is a short visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-15'
+updatedDate: '2026-12-19'
 ---
 
 ## What you're looking at

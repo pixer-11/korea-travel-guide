@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: malaga-jardines-de-pedro-luis-alonso
-srcHash: 'b4f3a9a43daf'
+srcHash: '5090c9d0fecc'
 title: 佩德罗·路易斯·阿隆索花园（Jardines de Pedro Luis Alonso）：马拉加旅行指南（4.5★）
-description: 佩德罗·路易斯·阿隆索花园就在马拉加市政厅（Ayuntamiento）旁边，位于中央区（Distrito Centro），是一座修剪整齐的小型规整花园，有绿篱、玫瑰花坛和一座百合池，全天24小时开放，免费入内。4.5★（1,457条评价）——看看游客怎么说，附开放时间与实用建议。
+description: 佩德罗·路易斯·阿隆索花园就在马拉加市政厅（Ayuntamiento）旁边，位于中央区（Distrito Centro），是一座修剪整齐的小型规整花园，有绿篱、玫瑰花坛和一座百合池，全天24小时开放，免费入内。4.5★（1,471条评价）——看看游客怎么说，附开放时间与实用建议。
 quickAnswer: 佩德罗·路易斯·阿隆索花园就在马拉加市政厅（Ayuntamiento）旁边，位于中央区（Distrito Centro），是一座修剪整齐的小型规整花园，有绿篱、玫瑰花坛和一座百合池，全天24小时开放，免费入内。周末上午7点到8点以及下午1点到4点这两个时段最为清静，工作日晚上9点到11点也人少。前往阿尔卡萨瓦城堡（Alcazaba）或港口的路上，花15到20分钟逛一逛就够了。
 faq:
   - q: 佩德罗·路易斯·阿隆索花园是免费入内的吗？

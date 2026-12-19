@@ -1,44 +1,54 @@
 ---
-title: "Burj Park: Downtown Dubai Travel Guide (4.5★)"
-description: "Burj Park is the waterfront lawn at the foot of Burj Khalifa in Downtown Dubai, open 24 hours and free to enter. 4.5★ (418 reviews) — what visitors say, hours, and tips."
-country: "United Arab Emirates"
-region: "Downtown Dubai"
-category: "attraction"
-pubDate: "2026-09-15T08:14:27.065Z"
+title: 'Burj Park: Downtown Dubai Travel Guide (4.5★)'
+description: >-
+  Burj Park is the waterfront lawn at the foot of Burj Khalifa in Downtown
+  Dubai, open 24 hours and free to enter. 4.5★ (423 reviews) — what visitors
+  say, hours, and tips.
+country: United Arab Emirates
+region: Downtown Dubai
+category: attraction
+pubDate: '2026-09-15T08:14:27.065Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Burj_Khalifa_Park_-1_%285373761159%29.jpg"
-  credit: "Photo: McKay Savage from Cusco, Peru / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Park_-1_(5373761159).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/1/1b/Burj_Khalifa_Park_-1_%285373761159%29.jpg
+  credit: 'Photo: McKay Savage from Cusco, Peru / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Park_-1_(5373761159).jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/8/8a/Downtown_Burj_Dubai_and_Business_Bay%2C_seen_from_Safa_Park.jpg"
-    credit: "Photo: Robert Luxemburg / Wikimedia Commons (Public domain)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Downtown_Burj_Dubai_and_Business_Bay,_seen_from_Safa_Park.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/8/8a/Downtown_Burj_Dubai_and_Business_Bay%2C_seen_from_Safa_Park.jpg
+    credit: 'Photo: Robert Luxemburg / Wikimedia Commons (Public domain)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Downtown_Burj_Dubai_and_Business_Bay,_seen_from_Safa_Park.jpg
 place:
-  id: "ChIJaW920IFCXz4RlvOpMJ8v1EI"
-  name: "Burj Park"
-  address: "du - Virgin Dubai Mall - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates"
+  id: ChIJaW920IFCXz4RlvOpMJ8v1EI
+  name: Burj Park
+  address: >-
+    du - Virgin Dubai Mall - Burj Khalifa - Downtown Dubai - Dubai - United Arab
+    Emirates
   rating: 4.5
-  userRatingsTotal: 418
-  googleMapsUrl: "https://maps.google.com/?cid=4815526262328652694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 423
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4815526262328652694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 25.198057499999997
   lng: 55.273412099999994
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-15
+    updated: 2026-09-15T00:00:00.000Z
     weekdayBusy:
       - 16
       - 17
@@ -57,24 +67,43 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_49453176384a4d704f766c52347a5843464930323957614a496843"
+    venueId: ven_49453176384a4d704f766c52347a5843464930323957614a496843
 tags:
-  - "downtown dubai"
-  - "park"
-quickAnswer: "Burj Park is the waterfront lawn at the foot of Burj Khalifa in Downtown Dubai, open 24 hours and free to enter. It's the best spot to photograph the tower without paying for an observation deck, and on weekends it's quietest between 11am and noon, before the fountain crowds build through the afternoon and evening. Go for the sightline, not for shade: there's very little of it before sunset."
+  - downtown dubai
+  - park
+quickAnswer: >-
+  Burj Park is the waterfront lawn at the foot of Burj Khalifa in Downtown
+  Dubai, open 24 hours and free to enter. It's the best spot to photograph the
+  tower without paying for an observation deck, and on weekends it's quietest
+  between 11am and noon, before the fountain crowds build through the afternoon
+  and evening. Go for the sightline, not for shade: there's very little of it
+  before sunset.
 faq:
-  - q: "Is Burj Park free to enter?"
-    a: "Yes, there's no ticket or gate. It's an open public park at the base of Burj Khalifa, unlike the paid observation decks inside the tower."
-  - q: "What's the quietest time to visit Burj Park?"
-    a: "On weekends, 11am to noon is the calmest window. Crowds build through the afternoon and the park stays busy from about 3pm to 11pm as fountain-show visitors arrive."
-  - q: "How do I get to Burj Park?"
-    a: "Take the Metro to Burj Khalifa/Dubai Mall Station, then walk through or around the Dubai Mall complex toward the Burj Khalifa Lake waterfront. It's a flat, short walk from the mall's main entrances."
-  - q: "How long should I plan for a visit?"
-    a: "20 to 30 minutes covers photos and a walk along the lawn. Stay an hour or more if you're timing it around a Dubai Fountain show."
-  - q: "Is there shade or shelter in the park?"
-    a: "Very little. Tree cover is minimal, so avoid midday visits between roughly May and September and stick to early morning or evening instead."
+  - q: Is Burj Park free to enter?
+    a: >-
+      Yes, there's no ticket or gate. It's an open public park at the base of
+      Burj Khalifa, unlike the paid observation decks inside the tower.
+  - q: What's the quietest time to visit Burj Park?
+    a: >-
+      On weekends, 11am to noon is the calmest window. Crowds build through the
+      afternoon and the park stays busy from about 3pm to 11pm as fountain-show
+      visitors arrive.
+  - q: How do I get to Burj Park?
+    a: >-
+      Take the Metro to Burj Khalifa/Dubai Mall Station, then walk through or
+      around the Dubai Mall complex toward the Burj Khalifa Lake waterfront.
+      It's a flat, short walk from the mall's main entrances.
+  - q: How long should I plan for a visit?
+    a: >-
+      20 to 30 minutes covers photos and a walk along the lawn. Stay an hour or
+      more if you're timing it around a Dubai Fountain show.
+  - q: Is there shade or shelter in the park?
+    a: >-
+      Very little. Tree cover is minimal, so avoid midday visits between roughly
+      May and September and stick to early morning or evening instead.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 Burj Park is a strip of grass and paved walkway wedged between the Burj Khalifa tower and the Dubai Fountain lake, and it does one job better than almost anywhere else in the city: it gets the whole 828-metre building into a single frame without you paying for a ticket up it. Locals and tour groups alike end up here for exactly that reason, though it stays notably calmer than the mall concourse or the fountain boardwalk a few hundred metres away.
 

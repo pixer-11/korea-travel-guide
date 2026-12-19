@@ -3,7 +3,7 @@ title: 'Jogeshwari Caves: Mumbai Travel Guide (4.4★)'
 description: >-
   Jogeshwari Caves, tucked in Jogeshwari East in Mumbai's northern suburbs, are
   among the oldest rock-cut cave temples in India, dating to the mid-1st
-  century. 4.4★ (3,241 reviews) — what visitors say, hours, and tips.
+  century. 4.4★ (3,297 reviews) — what visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: attraction
@@ -28,7 +28,7 @@ place:
   name: Jogeshwari Caves
   address: 'Gupha Tekdi, Jogeshwari East, Mumbai, Maharashtra 400060, India'
   rating: 4.4
-  userRatingsTotal: 3241
+  userRatingsTotal: 3297
   googleMapsUrl: >-
     https://maps.google.com/?cid=17890721957620120581&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       donation at the shrine. Keep small denomination notes or coins on hand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 You'd walk past the entrance without knowing it's there. Jogeshwari Caves sit below street level, reached down a narrow lane off the main road in Jogeshwari East, hemmed in on all sides by apartment blocks that have crept right up to the cave mouth over the decades.
 

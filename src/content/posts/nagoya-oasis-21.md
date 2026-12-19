@@ -27,7 +27,7 @@ place:
   name: Oasis 21
   address: '1-chōme-11-1 Higashisakura, Higashi Ward, Nagoya, Aichi 461-0005, Japan'
   rating: 4.1
-  userRatingsTotal: 12761
+  userRatingsTotal: 13149
   googleMapsUrl: >-
     https://maps.google.com/?cid=6106570356913046486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,7 +62,7 @@ place:
       - 19
       - 20
     venueId: ven_516c766c4c3274374f6f31524132417752644b696e35544a496843
-  phone: '+81 52-962-1011'
+  phone: +81 52-962-1011
   openingHours:
     - 'Monday: 6:00 AM – 11:00 PM'
     - 'Tuesday: 6:00 AM – 11:00 PM'
@@ -111,7 +111,7 @@ faq:
       the same station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-15'
+updatedDate: '2026-12-19'
 ---
 
 ## Why go

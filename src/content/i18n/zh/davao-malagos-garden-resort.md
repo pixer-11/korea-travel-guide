@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: davao-malagos-garden-resort
-srcHash: '0b33fd4e0d48'
+srcHash: 'ad8b9e7b1eee'
 title: 马拉戈斯花园度假村：达沃旅行指南（4.4★）
-description: 马拉戈斯花园度假村（Malagos Garden Resort）位于卡利南（Calinan）上方山区的巴吉奥区（Baguio District），距达沃市（Davao City）市中心约40分钟到1小时车程，每天早上6点到晚上9点开放。4.4星评分（1,862条评价）——游客怎么说、开放时间及实用建议。
+description: 马拉戈斯花园度假村（Malagos Garden Resort）位于卡利南（Calinan）上方山区的巴吉奥区（Baguio District），距达沃市（Davao City）市中心约40分钟到1小时车程，每天早上6点到晚上9点开放。4.4星评分（1,903条评价）——游客怎么说、开放时间及实用建议。
 quickAnswer: 马拉戈斯花园度假村位于卡利南上方山区的巴吉奥区，距达沃市市中心约40分钟到1小时车程，每天早上6点开放至晚上9点。这里的看点是蝴蝶保护区、迷你动物园、巧克力博物馆，还有山间的清凉空气，建议安排半天或一整天的行程，而不是走马观花式的短暂停留。工作日刚开门的早上时段最为轻松，可以在旅行团和周末家庭游客到来之前，从容逛完各个动物区域。
 faq:
   - q: 马拉戈斯花园度假村距离达沃市中心有多远？

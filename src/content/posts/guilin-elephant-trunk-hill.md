@@ -1,50 +1,77 @@
 ---
-title: "Elephant Trunk Hill: Guilin Travel Guide (4.3★)"
-description: "Elephant Trunk Hill sits where the Li River and Taohua (Peach Blossom) River meet in central Guilin, a short taxi or bike ride from most downtown hotels. 4.3★ (373 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Guilin"
-category: "attraction"
-pubDate: "2026-09-15T07:43:12.372Z"
+title: 'Elephant Trunk Hill: Guilin Travel Guide (4.3★)'
+description: >-
+  Elephant Trunk Hill sits where the Li River and Taohua (Peach Blossom) River
+  meet in central Guilin, a short taxi or bike ride from most downtown hotels.
+  4.3★ (401 reviews) — what visitors say, hours, and tips.
+country: China
+region: Guilin
+category: attraction
+pubDate: '2026-09-15T07:43:12.372Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg/1920px-Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg"
-  credit: "Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Xiangshan_Scenic_Area_89468-Guilin_(31130832628).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg/1920px-Xiangshan_Scenic_Area_89468-Guilin_%2831130832628%29.jpg
+  credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Xiangshan_Scenic_Area_89468-Guilin_(31130832628).jpg
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/9/98/Elephant_Trunk_Hill%2C_Guilin.jpg"
-    credit: "Photo: 螺钉 / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Elephant_Trunk_Hill,_Guilin.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/9/98/Elephant_Trunk_Hill%2C_Guilin.jpg
+    credit: 'Photo: 螺钉 / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Elephant_Trunk_Hill,_Guilin.jpg'
 place:
-  id: "ChIJBx8lic71pDYRDs9lO3l8Q0w"
-  name: "Elephant Trunk Hill"
-  address: "778V+Q8C, Xiangshan District, Guilin, Guilin, Guangxi, China, 541000"
+  id: ChIJBx8lic71pDYRDs9lO3l8Q0w
+  name: Elephant Trunk Hill
+  address: '778V+Q8C, Xiangshan District, Guilin, Guilin, Guangxi, China, 541000'
   rating: 4.3
-  userRatingsTotal: 373
-  googleMapsUrl: "https://maps.google.com/?cid=5495372830451552014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 401
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5495372830451552014&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 25.266947
   lng: 110.293263
 tags:
-  - "guilin"
-  - "historic site"
-quickAnswer: "Elephant Trunk Hill sits where the Li River and Taohua (Peach Blossom) River meet in central Guilin, a short taxi or bike ride from most downtown hotels. It's the limestone hill with the natural arch that looks like an elephant dipping its trunk into the water, best photographed in the early morning or late afternoon when the light rakes across the rock. Plan on 45 minutes to an hour, less if you skip the summit path."
+  - guilin
+  - historic site
+quickAnswer: >-
+  Elephant Trunk Hill sits where the Li River and Taohua (Peach Blossom) River
+  meet in central Guilin, a short taxi or bike ride from most downtown hotels.
+  It's the limestone hill with the natural arch that looks like an elephant
+  dipping its trunk into the water, best photographed in the early morning or
+  late afternoon when the light rakes across the rock. Plan on 45 minutes to an
+  hour, less if you skip the summit path.
 faq:
-  - q: "How do I get to Elephant Trunk Hill from central Guilin?"
-    a: "It's a five to ten minute taxi ride from most downtown hotels near Zhongshan Road, or a flat, easy bike-share ride along the riverside path."
-  - q: "How much time should I plan for a visit?"
-    a: "About 45 minutes for a basic loop of the riverbank and viewing plaza, up to 90 minutes if you climb to Puxian Pagoda and cross to the far bank for photos."
-  - q: "When is the best time of day to see the elephant-shaped arch clearly?"
-    a: "Early morning or the last couple of hours before sunset, when angled light shows the arch's shape and shadow best; midday sun tends to flatten it."
-  - q: "Is Elephant Trunk Hill crowded?"
-    a: "It's a well-known symbol of Guilin, so tour groups pass through mid-morning, but it stays less crowded than sights like Reed Flute Cave. Arriving at opening or in late afternoon usually means a quieter riverbank."
-  - q: "What else is nearby worth combining with this stop?"
-    a: "Fubo Hill and Diecai Hill are both close by on the Li River and pair easily into one riverside walking route."
+  - q: How do I get to Elephant Trunk Hill from central Guilin?
+    a: >-
+      It's a five to ten minute taxi ride from most downtown hotels near
+      Zhongshan Road, or a flat, easy bike-share ride along the riverside path.
+  - q: How much time should I plan for a visit?
+    a: >-
+      About 45 minutes for a basic loop of the riverbank and viewing plaza, up
+      to 90 minutes if you climb to Puxian Pagoda and cross to the far bank for
+      photos.
+  - q: When is the best time of day to see the elephant-shaped arch clearly?
+    a: >-
+      Early morning or the last couple of hours before sunset, when angled light
+      shows the arch's shape and shadow best; midday sun tends to flatten it.
+  - q: Is Elephant Trunk Hill crowded?
+    a: >-
+      It's a well-known symbol of Guilin, so tour groups pass through
+      mid-morning, but it stays less crowded than sights like Reed Flute Cave.
+      Arriving at opening or in late afternoon usually means a quieter
+      riverbank.
+  - q: What else is nearby worth combining with this stop?
+    a: >-
+      Fubo Hill and Diecai Hill are both close by on the Li River and pair
+      easily into one riverside walking route.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 The hill looks exactly like its name promises, which is rarer than you'd think with these things. A karst outcrop rises from the riverbank and curves down into the water in one long grey-white sweep, and where the trunk would dip to drink, the rock has hollowed itself into a genuine arch you can see straight through, called Water-Moon Cave locally because the reflection under a full moon supposedly forms a perfect circle.

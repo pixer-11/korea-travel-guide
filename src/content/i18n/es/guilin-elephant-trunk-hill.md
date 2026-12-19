@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: guilin-elephant-trunk-hill
-srcHash: 'd22f78b0e7f2'
+srcHash: 'e76e2bf84248'
 title: 'Colina de la Trompa de Elefante: Guía de Viaje a Guilin (4,3★)'
-description: 'La Colina de la Trompa de Elefante se encuentra en el centro de Guilin, en el punto donde confluyen el río Li y el río Taohua (Flor de Melocotón), a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. 4,3★ (373 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'La Colina de la Trompa de Elefante se encuentra en el centro de Guilin, en el punto donde confluyen el río Li y el río Taohua (Flor de Melocotón), a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. 4,3★ (401 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: En el centro de Guilin, justo donde el río Taohua (Flor de Melocotón) desemboca en el río Li, se levanta la Colina de la Trompa de Elefante, a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. Se trata de la colina caliza con el arco natural que recuerda a un elefante hundiendo la trompa en el agua, y que mejor se fotografía a primera hora de la mañana o al final de la tarde, cuando la luz incide de lado sobre la roca. Calcule entre 45 minutos y una hora para la visita, menos si prescinde del ascenso hasta la cima.
 faq:
   - q: ¿Cómo se llega a la Colina de la Trompa de Elefante desde el centro de Guilin?

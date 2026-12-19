@@ -1,46 +1,74 @@
 ---
-title: "Ramgarhia Bunga: Amritsar Travel Guide"
-description: "Ramgarhia Bunga sits at the edge of the Golden Temple complex, near Guru Ka Langar in Katra Ahluwalia, Amritsar, and it's one of the few Sikh-era watchtowers still standing largely untouched by souvenir stalls."
-country: "India"
-region: "Amritsar"
-category: "attraction"
-pubDate: "2026-09-15T07:38:57.961Z"
+title: 'Ramgarhia Bunga: Amritsar Travel Guide'
+description: >-
+  Ramgarhia Bunga sits at the edge of the Golden Temple complex, near Guru Ka
+  Langar in Katra Ahluwalia, Amritsar, and it's one of the few Sikh-era
+  watchtowers still standing largely untouched by souvenir stalls.
+country: India
+region: Amritsar
+category: attraction
+pubDate: '2026-09-15T07:38:57.961Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Twin_towers_of_Ramgarhia_Bunga%2C_Golden_Temple%2C_Amritsar%2C_Punjab%2C_India_%282013%29.jpg"
-  credit: "Photo: Paasikivi / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Twin_towers_of_Ramgarhia_Bunga,_Golden_Temple,_Amritsar,_Punjab,_India_(2013).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/2/2a/Twin_towers_of_Ramgarhia_Bunga%2C_Golden_Temple%2C_Amritsar%2C_Punjab%2C_India_%282013%29.jpg
+  credit: 'Photo: Paasikivi / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Twin_towers_of_Ramgarhia_Bunga,_Golden_Temple,_Amritsar,_Punjab,_India_(2013).jpg
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery: []
 place:
-  id: "ChIJNbIbn3V9GTkRHu2pIhBRRz4"
-  name: "Ramgarhia Bunga"
-  address: "Guru Ka Langar, Atta Mandi, Katra Ahluwalia, Amritsar Cantt., Punjab 143006, India"
+  id: ChIJNbIbn3V9GTkRHu2pIhBRRz4
+  name: Ramgarhia Bunga
+  address: >-
+    Guru Ka Langar, Atta Mandi, Katra Ahluwalia, Amritsar Cantt., Punjab 143006,
+    India
   rating: 4.9
-  userRatingsTotal: 54
-  googleMapsUrl: "https://maps.google.com/?cid=4487644683440876830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 57
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4487644683440876830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 31.619848899999994
   lng: 74.8776764
 tags:
-  - "amritsar"
-  - "historic site"
-quickAnswer: "Ramgarhia Bunga sits at the edge of the Golden Temple complex, near Guru Ka Langar in Katra Ahluwalia, Amritsar, and it's one of the few Sikh-era watchtowers still standing largely untouched by souvenir stalls. Go in late afternoon when the light hits the brickwork and the crowds are still inside the main shrine. It costs nothing to see from outside and takes about twenty minutes on foot from the Golden Temple's parikrama."
+  - amritsar
+  - historic site
+quickAnswer: >-
+  Ramgarhia Bunga sits at the edge of the Golden Temple complex, near Guru Ka
+  Langar in Katra Ahluwalia, Amritsar, and it's one of the few Sikh-era
+  watchtowers still standing largely untouched by souvenir stalls. Go in late
+  afternoon when the light hits the brickwork and the crowds are still inside
+  the main shrine. It costs nothing to see from outside and takes about twenty
+  minutes on foot from the Golden Temple's parikrama.
 faq:
-  - q: "Where exactly is Ramgarhia Bunga located?"
-    a: "It's near Guru Ka Langar in Katra Ahluwalia, on the edge of the Golden Temple complex in Amritsar Cantt, about a five to seven minute walk from the main langar hall."
-  - q: "Is there an entry fee?"
-    a: "No, there's no ticket counter or fee to view the towers from outside. Interior access isn't guaranteed, so ask locally if you want to go in."
-  - q: "What's the best time to visit?"
-    a: "Late afternoon, an hour or two before sunset, when the light catches the brick facade and the lanes are less crowded than around midday langar service."
-  - q: "How long should I plan to spend there?"
-    a: "Fifteen to twenty minutes is enough for the exterior and a walk around the immediate lane, more if you linger at Guru Ka Langar next door."
-  - q: "Is it easy to combine with a Golden Temple visit?"
-    a: "Yes. It sits close enough to the complex that you can walk over straight from the parikrama or after eating at the langar, without needing transport."
+  - q: Where exactly is Ramgarhia Bunga located?
+    a: >-
+      It's near Guru Ka Langar in Katra Ahluwalia, on the edge of the Golden
+      Temple complex in Amritsar Cantt, about a five to seven minute walk from
+      the main langar hall.
+  - q: Is there an entry fee?
+    a: >-
+      No, there's no ticket counter or fee to view the towers from outside.
+      Interior access isn't guaranteed, so ask locally if you want to go in.
+  - q: What's the best time to visit?
+    a: >-
+      Late afternoon, an hour or two before sunset, when the light catches the
+      brick facade and the lanes are less crowded than around midday langar
+      service.
+  - q: How long should I plan to spend there?
+    a: >-
+      Fifteen to twenty minutes is enough for the exterior and a walk around the
+      immediate lane, more if you linger at Guru Ka Langar next door.
+  - q: Is it easy to combine with a Golden Temple visit?
+    a: >-
+      Yes. It sits close enough to the complex that you can walk over straight
+      from the parikrama or after eating at the langar, without needing
+      transport.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 ## What you're looking at
 

@@ -20,7 +20,7 @@ place:
   name: Kanheri Caves
   address: 'Mumbai, Maharashtra 400066, India'
   rating: 4.5
-  userRatingsTotal: 9018
+  userRatingsTotal: 9158
   googleMapsUrl: >-
     https://maps.google.com/?cid=17683237372875159903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       caves.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 ## Why go
 

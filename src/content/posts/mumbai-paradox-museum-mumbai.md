@@ -3,7 +3,7 @@ title: 'Paradox Museum: Mumbai Travel Guide (4.7★)'
 description: >-
   Paradox Museum Mumbai sits in the Fort district, tucked behind Bombay Gymkhana
   at Azad Maidan, and it's a well-visited stop for anyone chasing
-  optical-illusion photos on a Mumbai itinerary. 4.7★ (17,348 reviews) — what
+  optical-illusion photos on a Mumbai itinerary. 4.7★ (21,438 reviews) — what
   visitors say, hours, and tips.
 country: India
 region: Mumbai
@@ -32,7 +32,7 @@ place:
     WRPJ+HH9 Shreeniwas House, 27, H Somani Marg, behind Bombay Gymkhana, near
     John Cathedral School, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India
   rating: 4.7
-  userRatingsTotal: 17348
+  userRatingsTotal: 21438
   googleMapsUrl: >-
     https://maps.google.com/?cid=4339085156731931537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       strongly recommended over walking in, especially on weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-14'
+updatedDate: '2026-12-19'
 ---
 ## Why go
 

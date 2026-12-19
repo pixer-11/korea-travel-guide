@@ -1,58 +1,90 @@
 ---
-title: "Palazzo Salimbeni: Siena Travel Guide (4.6★)"
-description: "Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di Siena, the world's oldest surviving bank. 4.6★ (3,023 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Siena"
-category: "attraction"
-pubDate: "2026-09-15T08:13:09.035Z"
+title: 'Palazzo Salimbeni: Siena Travel Guide (4.6★)'
+description: >-
+  Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north
+  of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di
+  Siena, the world's oldest surviving bank. 4.6★ (3,062 reviews) — what visitors
+  say, hours, and tips.
+country: Italy
+region: Siena
+category: attraction
+pubDate: '2026-09-15T08:13:09.035Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Palazzo_Salimbeni%2C_Siena%2C_Headquarters_of_Monte_dei_Paschi_di_Siena%2C_the_worlds_oldest_surviving_bank.jpg/1920px-Palazzo_Salimbeni%2C_Siena%2C_Headquarters_of_Monte_dei_Paschi_di_Siena%2C_the_worlds_oldest_surviving_bank.jpg"
-  credit: "Photo: . Ray in Manila / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Palazzo_Salimbeni,_Siena,_Headquarters_of_Monte_dei_Paschi_di_Siena,_the_worlds_oldest_surviving_bank.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Palazzo_Salimbeni%2C_Siena%2C_Headquarters_of_Monte_dei_Paschi_di_Siena%2C_the_worlds_oldest_surviving_bank.jpg/1920px-Palazzo_Salimbeni%2C_Siena%2C_Headquarters_of_Monte_dei_Paschi_di_Siena%2C_the_worlds_oldest_surviving_bank.jpg
+  credit: 'Photo: . Ray in Manila / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Palazzo_Salimbeni,_Siena,_Headquarters_of_Monte_dei_Paschi_di_Siena,_the_worlds_oldest_surviving_bank.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/4081843_K3AV6Zkru0aTPpKo6Ykt5UfEpzmL6w6r9pJAbJLRlr0.jpg"
-    credit: "Photo: Foursquare user content (Palazzo Salimbeni - Monte dei Paschi di Siena)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/50a6175ae4b00084f2530774"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/4081843_K3AV6Zkru0aTPpKo6Ykt5UfEpzmL6w6r9pJAbJLRlr0.jpg
+    credit: >-
+      Photo: Foursquare user content (Palazzo Salimbeni - Monte dei Paschi di
+      Siena)
+    license: foursquare
+    source: 'https://foursquare.com/v/50a6175ae4b00084f2530774'
 place:
-  id: "ChIJP2MjMbgsKhMRraAEJ52cYBI"
-  name: "Palazzo Salimbeni"
-  address: "Piazza Salimbeni, 1, 53100 Siena SI, Italy"
+  id: ChIJP2MjMbgsKhMRraAEJ52cYBI
+  name: Palazzo Salimbeni
+  address: 'Piazza Salimbeni, 1, 53100 Siena SI, Italy'
   rating: 4.6
-  userRatingsTotal: 3023
-  googleMapsUrl: "https://maps.google.com/?cid=1324230489225339053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3062
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1324230489225339053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.321351199999995
   lng: 11.3309132
   openingHours:
-    - "Monday: 9:00 AM – 12:30 PM"
-    - "Tuesday: 9:00 AM – 12:30 PM"
-    - "Wednesday: 9:00 AM – 12:30 PM"
-    - "Thursday: 9:00 AM – 12:30 PM"
-    - "Friday: 9:00 AM – 12:30 PM"
-    - "Saturday: 9:00 AM – 12:30 PM"
-    - "Sunday: 9:00 AM – 12:30 PM"
+    - 'Monday: 9:00 AM – 12:30 PM'
+    - 'Tuesday: 9:00 AM – 12:30 PM'
+    - 'Wednesday: 9:00 AM – 12:30 PM'
+    - 'Thursday: 9:00 AM – 12:30 PM'
+    - 'Friday: 9:00 AM – 12:30 PM'
+    - 'Saturday: 9:00 AM – 12:30 PM'
+    - 'Sunday: 9:00 AM – 12:30 PM'
 tags:
-  - "siena"
-  - "historic site"
-quickAnswer: "Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di Siena, the world's oldest surviving bank. You can't tour the interior on a casual visit, but the square itself is open daily from 9:00am to 12:30pm and worth ten quiet minutes for the facade and the statue of Sallustio Bandini. Go in the morning before the shops on Banchi di Sopra fill up; there isn't much to see here after lunch since the piazza's open hours end at 12:30pm."
+  - siena
+  - historic site
+quickAnswer: >-
+  Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north
+  of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di
+  Siena, the world's oldest surviving bank. You can't tour the interior on a
+  casual visit, but the square itself is open daily from 9:00am to 12:30pm and
+  worth ten quiet minutes for the facade and the statue of Sallustio Bandini. Go
+  in the morning before the shops on Banchi di Sopra fill up; there isn't much
+  to see here after lunch since the piazza's open hours end at 12:30pm.
 faq:
-  - q: "Can you go inside Palazzo Salimbeni?"
-    a: "No, it's the working headquarters of Monte dei Paschi di Siena bank, not a museum, so there's no general public access to the interior. The visit is to the piazza and facade."
-  - q: "What are Palazzo Salimbeni's opening hours?"
-    a: "The piazza is listed as open daily from 9:00am to 12:30pm, which reflects when the square is at its most active and best lit rather than a ticketed entry time."
-  - q: "How do you get to Palazzo Salimbeni from Piazza del Campo?"
-    a: "It's a flat, easy 5-7 minute walk north along Via Banchi di Sopra, Siena's main pedestrian shopping street, with no hills or stairs involved."
-  - q: "How long should you spend at Palazzo Salimbeni?"
-    a: "Most visitors spend 5-10 minutes here: enough time to look at the facade, photograph the Bandini statue, and read the historical plaques before continuing on to the Duomo or Basilica di San Domenico."
-  - q: "Is Palazzo Salimbeni worth visiting?"
-    a: "Yes as a brief stop on a Banchi di Sopra walk rather than a standalone destination. It's a striking, uncrowded piece of neo-Gothic architecture tied to the world's oldest surviving bank, best seen in the morning."
+  - q: Can you go inside Palazzo Salimbeni?
+    a: >-
+      No, it's the working headquarters of Monte dei Paschi di Siena bank, not a
+      museum, so there's no general public access to the interior. The visit is
+      to the piazza and facade.
+  - q: What are Palazzo Salimbeni's opening hours?
+    a: >-
+      The piazza is listed as open daily from 9:00am to 12:30pm, which reflects
+      when the square is at its most active and best lit rather than a ticketed
+      entry time.
+  - q: How do you get to Palazzo Salimbeni from Piazza del Campo?
+    a: >-
+      It's a flat, easy 5-7 minute walk north along Via Banchi di Sopra, Siena's
+      main pedestrian shopping street, with no hills or stairs involved.
+  - q: How long should you spend at Palazzo Salimbeni?
+    a: >-
+      Most visitors spend 5-10 minutes here: enough time to look at the facade,
+      photograph the Bandini statue, and read the historical plaques before
+      continuing on to the Duomo or Basilica di San Domenico.
+  - q: Is Palazzo Salimbeni worth visiting?
+    a: >-
+      Yes as a brief stop on a Banchi di Sopra walk rather than a standalone
+      destination. It's a striking, uncrowded piece of neo-Gothic architecture
+      tied to the world's oldest surviving bank, best seen in the morning.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 Most people walking Via Banchi di Sopra glance right, catch a wall of dark stone battlements rising above a quiet square, and keep moving toward the Campo. That's the mistake. Palazzo Salimbeni is one of the few places in Siena where you can stand still for a few minutes and feel the medieval banking city rather than just the tourist one.

@@ -1,60 +1,87 @@
 ---
-title: "La Malmaison: Cannes Travel Guide (4.3★)"
-description: "La Malmaison on La Croisette in Cannes is a small municipal art gallery inside a former belle-époque hotel, open Tuesday through Sunday (closed Monday) with a midday break from 1pm to 2pm. 4.3★ (489 reviews) — what visitors say, hours, and tips."
-country: "France"
-region: "Cannes"
-category: "attraction"
-pubDate: "2026-09-15T07:42:35.481Z"
+title: 'La Malmaison: Cannes Travel Guide (4.3★)'
+description: >-
+  La Malmaison on La Croisette in Cannes is a small municipal art gallery inside
+  a former belle-époque hotel, open Tuesday through Sunday (closed Monday) with
+  a midday break from 1pm to 2pm. 4.3★ (505 reviews) — what visitors say, hours,
+  and tips.
+country: France
+region: Cannes
+category: attraction
+pubDate: '2026-09-15T07:42:35.481Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/b/b7/La_Malmaison_%28Cannes%29_en_avril_2023.JPG"
-  credit: "Photo: Benoît Prieur / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:La_Malmaison_(Cannes)_en_avril_2023.JPG"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/b/b7/La_Malmaison_%28Cannes%29_en_avril_2023.JPG
+  credit: 'Photo: Benoît Prieur / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:La_Malmaison_(Cannes)_en_avril_2023.JPG
+  via: act
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/d/da/Cannes_02.jpg"
-    credit: "Photo: Christophe.Finot / Wikimedia Commons (CC BY-SA 2.5)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Cannes_02.jpg"
+  - url: 'https://upload.wikimedia.org/wikipedia/commons/d/da/Cannes_02.jpg'
+    credit: 'Photo: Christophe.Finot / Wikimedia Commons (CC BY-SA 2.5)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Cannes_02.jpg'
 place:
-  id: "ChIJN7gck5aBzhIRF9N-bToxrkw"
-  name: "La Malmaison"
-  address: "47 Bd de la Croisette, 06400 Cannes, France"
+  id: ChIJN7gck5aBzhIRF9N-bToxrkw
+  name: La Malmaison
+  address: '47 Bd de la Croisette, 06400 Cannes, France'
   rating: 4.3
-  userRatingsTotal: 489
-  googleMapsUrl: "https://maps.google.com/?cid=5525407919845069591&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 505
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5525407919845069591&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.5503066
   lng: 7.0248649
-  phone: "+33 4 97 06 45 21"
+  phone: +33 4 97 06 45 21
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM"
-    - "Wednesday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM"
-    - "Thursday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM"
-    - "Friday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM"
-    - "Saturday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM"
-    - "Sunday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
+    - 'Thursday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
+    - 'Friday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
+    - 'Saturday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
+    - 'Sunday: 10:00 AM – 1:00 PM, 2:00 – 6:00 PM'
 tags:
-  - "cannes"
-  - "museum"
-quickAnswer: "La Malmaison on La Croisette in Cannes is a small municipal art gallery inside a former belle-époque hotel, open Tuesday through Sunday (closed Monday) with a midday break from 1pm to 2pm. It's a quiet, air-conditioned stop for a rotating solo exhibition rather than a permanent collection, and most visits run 45 minutes to an hour. Go on a weekday morning right after the 10am opening if you want the rooms close to empty."
+  - cannes
+  - museum
+quickAnswer: >-
+  La Malmaison on La Croisette in Cannes is a small municipal art gallery inside
+  a former belle-époque hotel, open Tuesday through Sunday (closed Monday) with
+  a midday break from 1pm to 2pm. It's a quiet, air-conditioned stop for a
+  rotating solo exhibition rather than a permanent collection, and most visits
+  run 45 minutes to an hour. Go on a weekday morning right after the 10am
+  opening if you want the rooms close to empty.
 faq:
-  - q: "What are La Malmaison's opening hours?"
-    a: "Tuesday through Sunday, 10am–1pm and 2pm–6pm, with the gallery closed all day Monday and again for that one-hour midday break."
-  - q: "Is La Malmaison a permanent museum or a temporary exhibition space?"
-    a: "It hosts a single rotating solo exhibition at a time, usually a 20th- or 21st-century artist, rather than a fixed permanent collection, so what's on view changes every few months."
-  - q: "How long should I plan to spend there?"
-    a: "Most visits run 45 minutes to an hour given the modest size of the former hotel rooms it occupies."
-  - q: "Where exactly is it and how do I get there?"
-    a: "It's at 47 Boulevard de la Croisette, a flat 20-25 minute walk from Cannes-Ville train station, or reachable by taxi; nearby parking is limited, with the Palais des Festivals car park the more reliable option."
-  - q: "Is it crowded compared to other Cannes attractions?"
-    a: "No, it stays well under the radar compared with the Croisette outside, so even in peak season it's rarely busy, though that could shift depending on which exhibition is showing."
+  - q: What are La Malmaison's opening hours?
+    a: >-
+      Tuesday through Sunday, 10am–1pm and 2pm–6pm, with the gallery closed all
+      day Monday and again for that one-hour midday break.
+  - q: Is La Malmaison a permanent museum or a temporary exhibition space?
+    a: >-
+      It hosts a single rotating solo exhibition at a time, usually a 20th- or
+      21st-century artist, rather than a fixed permanent collection, so what's
+      on view changes every few months.
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visits run 45 minutes to an hour given the modest size of the former
+      hotel rooms it occupies.
+  - q: Where exactly is it and how do I get there?
+    a: >-
+      It's at 47 Boulevard de la Croisette, a flat 20-25 minute walk from
+      Cannes-Ville train station, or reachable by taxi; nearby parking is
+      limited, with the Palais des Festivals car park the more reliable option.
+  - q: Is it crowded compared to other Cannes attractions?
+    a: >-
+      No, it stays well under the radar compared with the Croisette outside, so
+      even in peak season it's rarely busy, though that could shift depending on
+      which exhibition is showing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-19'
 ---
 
 La Malmaison sits mid-Croisette, sandwiched between the seafront hotels and the beach clubs, in a building that used to be an actual hotel annex before the town took it over for art. That history shows in the bones of the place: high ceilings, tall shuttered windows facing the Mediterranean, and rooms that were clearly built for guests rather than galleries, which gives the exhibitions an oddly domestic scale.
