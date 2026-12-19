@@ -1448,13 +1448,11 @@
   "bukit-timah-rifle-range-nature-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg/1920px-Quarry_Wetland_at_Rifle_Range_Nature_Park.jpg": 1920,
   "chennai-thiru-vi-ka-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/JatinSanghvi-Thiruvika-Welcome.jpg/1920px-JatinSanghvi-Thiruvika-Welcome.jpg": 1920,
   "genoa-porta-soprana\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg/3840px-Porta_Soprana_Exterior_Close_Genoa_Italy_Sep23_A7C_06588.jpg": 3840,
-  "genoa-villa-durazzo-pallavicini\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Villa_Durazzo_Pallavicini_Genova11.jpg/1920px-Villa_Durazzo_Pallavicini_Genova11.jpg": 1920,
   "bali-seta-coffee-library\u0001https://fastly.4sqi.net/img/general/original/59922063_I7LPuvVFvnu9WUqUPoCT-ysM6WHTVk1MFCX_r_QTPpc.jpg": 1440,
   "kobe-ikuta-shrine\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Ikuta_Shrine_honden.jpg/1920px-Ikuta_Shrine_honden.jpg": 1920,
   "amritsar-the-partition-museum\u0001https://upload.wikimedia.org/wikipedia/commons/5/56/Amritsar%27s_Town_Hall_now_houses_the_Partition_Museum.jpg": 3264,
   "makassar-fort-somba-opu\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Benteng_Somba_Opu.jpg/1920px-Benteng_Somba_Opu.jpg": 1920,
   "malaga-jardines-de-pedro-luis-alonso\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Jardines_de_Pedro_Luis_Alonso%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_74.jpg/3840px-Jardines_de_Pedro_Luis_Alonso%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_74.jpg": 3840,
-  "kobe-kobe-city-museum\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Kobe_city_museum02s3200.jpg": 3450,
   "malaga-santa-iglesia-catedral-basilica-de-la-encarnacion-de-malaga\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/2002-10-26_11-15_Andalusien%2C_Lissabon_016_M%C3%A1laga%2C_Santa_Iglesia_Catedral_Bas%C3%ADlica_de_la_Encarnaci%C3%B3n_%283167856974%29.jpg": 1600,
   "nantes-le-jardin-extraordinaire\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nantes_-_Jardin_Extraordinaire_-_01.jpg/3840px-Nantes_-_Jardin_Extraordinaire_-_01.jpg": 3840,
   "malang-museum-angkut\u0001https://upload.wikimedia.org/wikipedia/commons/a/ad/Museum_angkut.jpg": 1600,
@@ -4395,7 +4393,10 @@
   "tashkent-tamerlano-opera\u0001https://upload.wikimedia.org/wikipedia/commons/a/aa/Sacred_Heart_Cathedral%2C_Tashkent_14-03.JPG": 3487,
   "tokyo-jun-k-made-in-january-fan-concert-tokyo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg/3840px-Minato_City%2C_Tokyo%2C_Japan_%28Night%29.jpg": 3840,
   "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
-  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920
+  "chamonix-telepherique-aiguille-du-midi\u0001https://fastly.4sqi.net/img/general/original/15471905_o4vcavrp0W9jvDcC9iGvzACZhCANoCCFdN98CVeuk-c.jpg": 1920,
+  "dumaguete-rizal-boulevard-extension\u0001https://fastly.4sqi.net/img/general/original/5890389_aBUHAbf-xNecup70Ym_p0IHDqnEKKRA-rNr9saRiWxg.jpg": 1920,
+  "queenstown-lake-wakatipu-viewpoint\u0001https://fastly.4sqi.net/img/general/original/540956709_UU9AAUUadUOyqK70GrYv_KxzB5KcgvZznoyH8WHaIyY.jpg": 1920,
+  "manchester-nba-manchester-game-2027\u0001https://upload.wikimedia.org/wikipedia/commons/e/e0/Manchester_Skyline_Evening_2020.png": 1440
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4947,5 +4948,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-18T19:37:28.260Z"
+ "updated": "2026-12-19T07:50:28.092Z"
 }
