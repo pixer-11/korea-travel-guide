@@ -52,7 +52,6 @@ eventOrganizer:
   name: Frontier Touring
   url: https://www.frontiertouring.com
 ---
-
 ## Saturday night under the clock tower
 
 Three people make this much noise. The Auckland date is Saturday, January 16, 2027, and the venue is the Great Hall inside Auckland Town Hall. That's the Edwardian building with the clock tower on upper Queen Street.
@@ -71,7 +70,7 @@ The band's reputation rests on volume and fuzz. Mascis is known for long, melodi
 
 No setlist is published in advance. On recent tours the band has mixed newer material with a run of those older songs. Expect a sweaty, standing-room kind of energy even in a formal hall.
 
-## Fuzz in a Leipzig-shaped room
+## Fuzz in a Gewandhaus-shaped room
 
 The Great Hall is an odd home for a band this loud. That's a big part of the appeal. Auckland Town Hall opened in 1911, and the Great Hall was modelled on the Gewandhaus concert hall in Leipzig. It's a tall, narrow "shoebox", the classic shape for orchestral acoustics.
 

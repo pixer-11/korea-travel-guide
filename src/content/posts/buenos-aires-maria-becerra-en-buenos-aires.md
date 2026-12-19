@@ -47,12 +47,11 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Two nights on Humboldt Street
 
 There are two nights in this run, both at the same arena. The dates are February 6 and 7, 2027, and both shows are at Movistar Arena in Buenos Aires. They are stops on María Becerra's Quimera Tour.
 
-The February 6 show is a sold-out date. February 7 is the second night, added on top of the original show. If you are travelling in for the concert, the second date is the one with seats to sell.
+February 7 is the second night, added on top of the original show. If you are travelling in for the concert, check the official ticket links to see which date still has seats to sell.
 
 Movistar Arena's own website keeps its event calendar, with the shows it hosts and the ticket links for each one. Seat maps and prices sit there too, so no figure appears in this guide.
 

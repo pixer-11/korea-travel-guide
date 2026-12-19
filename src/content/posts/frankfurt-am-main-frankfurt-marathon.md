@@ -70,7 +70,7 @@ In past years, number pick-up and the race expo have been held at the Messe on t
 
 The 2026 date has a quirk. October 25, 2026 is the last Sunday of October. That is the night Central Europe switches from summer time back to standard time. At 3am, clocks go back to 2am.
 
-For runners, that means a gift: an extra hour in bed before a morning start. It was also a trap. Phones update themselves. A hotel-room alarm clock or an older watch may not.
+For runners, that means a gift: an extra hour in bed before a morning start. It can also cause confusion. Phones update themselves. A hotel-room alarm clock or an older watch may not.
 
 - Phone alarms switch to the new time automatically; bedside clocks often do not.
 - Race start times are given in local time, which after the change is standard time, not summer time.

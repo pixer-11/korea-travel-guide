@@ -67,7 +67,7 @@ Concert layouts usually split into a standing floor and tiered seating on three 
 Rail is the easiest route, and most fans take it.
 
 - **Warschauer Straße:** S-Bahn lines S3, S5, S7 and S9, plus U-Bahn U1 and U3. A walk of roughly ten minutes south across the plaza.
-- **Ostbahnhof:** S-Bahn and regional trains, about ten minutes west along Mühlenstraße.
+- **Ostbahnhof:** S-Bahn and regional trains, a short walk from Mercedes-Platz.
 - **On foot from the river:** the East Side Gallery, the longest surviving stretch of the Berlin Wall, runs along the Spree right beside the arena.
 
 Mercedes-Platz itself is ringed with restaurants, a cinema and a bowling alley. Fans tend to fill these in the hours before the show, so a sit-down meal right outside the arena often means a wait.

@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## One night, one name on the bill
 
 The date is Saturday, January 9, 2027. The night is billed as Meltdown Lullaby, Anyma is the performer and the venue is Cairo Jazz Club 610. The title pairs an image of collapse with a cradle song, and that suits an act known for slow-building melodic techno that tips into huge, cathartic drops.
@@ -79,7 +78,7 @@ A few habits that regulars follow:
 - **Dress smart-casual or darker.** Most of the crowd wears black, which suits an Afterlife-style night. Beachwear and sportswear look out of place.
 - **Carry Egyptian pounds as well as a card.** Cards are common in Cairo venues, but cash is the reliable backup at the bar and for tipping.
 - **Tip bar staff.** Leaving a little extra on top of the bill is standard practice in Egypt.
-- **Dress for the cold.** January nights in Cairo get cold, often down toward 10°C, so people bring a jacket for the queue and the ride home.
+- **Dress for the cold.** January nights in Cairo get cold, so people bring a jacket for the queue and the ride home.
 
 On ticketing, the club's own website and social accounts are where Cairo Jazz Club lists its nights and ticket links. Anyma's own channels also carry his tour dates.
 

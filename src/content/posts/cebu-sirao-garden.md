@@ -83,12 +83,11 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'
 ---
-
 ## Why Sirao Garden is worth the climb
 
 The road up from Busay twists through switchbacks lined with pine and coconut trees, and the temperature drops noticeably as you gain elevation, a welcome shift after the heat of the city below. Sirao Garden itself is a patchwork of flower fields planted across a hillside in Barangay Sirao, part of the Busay uplands that Cebuanos and visitors alike now associate with cooler air and sweeping views back toward the coast.
 
-It earned the nickname "Little Amsterdam" for its rows of celosia (cockscomb), marigolds, and sunflowers, planted in bands of magenta, orange, and yellow that curve along the contours of the slope. With a 4.3 rating across roughly 3,670 reviews, it's firmly on the Cebu tourist circuit, not a secret, but still a genuinely photogenic stop if you go in with the right expectations.
+It earned the nickname "Little Amsterdam" for its rows of celosia (cockscomb), marigolds, and sunflowers, planted in bands of magenta, orange, and yellow that curve along the contours of the slope. With a 4.3 rating across many online reviews, it's firmly on the Cebu tourist circuit, not a secret, but still a genuinely photogenic stop if you go in with the right expectations.
 
 ## Getting there
 

@@ -98,7 +98,7 @@ This isn't a manufactured attraction. It grew up around railway workers who need
 
 ## Getting there
 
-Most visitors arrive via the Alishan Forest Railway, boarding in Chiayi City for a scenic ride of around two and a half hours through switchbacks and spiral loops. Driving is faster, about 90 minutes from Chiayi via Provincial Highway 18 and County Road 169, but the train is the whole point for many.
+Most visitors arrive via the Alishan Forest Railway, boarding in Chiayi City for a scenic ride through switchbacks and spiral loops. Driving is faster, about 90 minutes from Chiayi via Provincial Highway 18 and County Road 169, but the train is the whole point for many.
 
 Once you step off, the old street is immediately in front of the station; there's no further trek involved.
 

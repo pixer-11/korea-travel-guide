@@ -100,11 +100,11 @@ The facade is deceptively plain: brick, Romanesque in bone structure, reworked o
 
 ## Why this basilica matters
 
-Saint Dominic, founder of the Dominican order, died in Bologna in 1221, and his remains rest here in the Arca di San Domenico, the tomb-shrine that is the reason art historians make the detour. It's a genuinely collaborative Renaissance project: Nicola Pisano designed the base in the 1260s, Nicolò dell'Arca added the upper sculptural crown in the 1470s (his name literally comes from this commission), and a young Michelangelo (barely 20 years old, freshly arrived in Bologna) carved three of the figures around 1494, including a kneeling angel holding a candlestick.
+Saint Dominic, founder of the Dominican order, died in Bologna in 1221, and his remains rest here in the Arca di San Domenico, the tomb-shrine that is the reason art historians make the detour. It's a genuinely collaborative Renaissance project: Nicola Pisano designed the base in the 1260s, Nicolò dell'Arca added the upper sculptural crown in the 1470s (his name literally comes from this commission), and a young Michelangelo (barely 20 years old, freshly arrived in Bologna) carved a number of the figures, including a kneeling angel holding a candlestick.
 
 You can find his angel on the right side of the arca; it's smaller and quieter than his later Roman work, but unmistakably his hand.
 
-Beyond the tomb, the church holds a run of side chapels dense with paintings, carved choir stalls with intricate wood inlay in the sacristy area, and a bell tower that has leaned slightly for centuries, one of several tilted towers scattered across Bologna alongside the famous Asinelli and Garisenda.
+Beyond the tomb, the church holds a run of side chapels dense with paintings, carved choir stalls with intricate wood inlay in the sacristy area, and a bell tower that has stood slightly askew for centuries, one of several tilted towers scattered across Bologna alongside the famous Asinelli and Garisenda.
 
 ## Getting there
 

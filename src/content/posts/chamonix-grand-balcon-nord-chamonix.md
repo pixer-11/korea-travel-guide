@@ -67,7 +67,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A shelf cut beneath the Aiguilles
 
 The path runs along a ledge in the mountain. Above you, the granite needles of the Aiguilles de Chamonix rise in a row: the Aiguille du Plan, Blaitière, Grépon and the Charmoz. Below, the valley floor is far enough away that the town looks like a model.
@@ -91,7 +90,7 @@ Moving steadily, most hikers take 2–3 hours. Build in more time for photos and
 
 This is a summer trail. Snow often stays on the north-facing sections into late June, so July to September is the dependable window. The path itself never closes. The lifts at each end have seasonal timetables, and the Compagnie du Mont-Blanc site posts this month's hours.
 
-At weekends, try not to start between 7am and 8am, when the forecast shows the trail at its busiest. The calmest weekend window is 6pm–11pm. By then the lifts and the Montenvers train have normally stopped running, so an evening walk means going down on foot and carrying a headtorch. In good light it is a beautiful walk, but it suits only experienced hikers.
+At weekends, try not to start between 7am and 8am, when the first cable cars unload and the trail is at its busiest. The calmest weekend window is 6pm–11pm. By then the lifts and the Montenvers train have normally stopped running, so an evening walk means going down on foot and carrying a headtorch. In good light it is a beautiful walk, but it suits only experienced hikers.
 
 ## Manners on the ledge
 

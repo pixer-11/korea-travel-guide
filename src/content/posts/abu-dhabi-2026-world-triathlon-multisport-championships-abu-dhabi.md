@@ -66,7 +66,7 @@ Visitors who want to stay close usually pick hotels in Al Bateen, along the Corn
 
 Seasoned triathlon spectators move around rather than staying in one spot. The transition area is where races are won and lost. The run course gives the longest look at each athlete, because most formats use repeated laps that pass the same stretch several times.
 
-- **Payment:** cards and phone wallets work almost everywhere in Abu Dhabi, including taxis. Tipping is not customary, but people often round up.
+- **Payment:** cards and phone wallets work almost everywhere in Abu Dhabi. Tipping is not customary, but people often round up.
 - **Dress:** swimwear is normal on the beach. Elsewhere on the island, modest dress covering shoulders and knees is the norm.
 - **Hydration:** experienced fans carry refillable bottles and wear hats, because the course has little shade.
 - **Alcohol:** drinking is limited to licensed venues, never on the street or along the course.

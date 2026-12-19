@@ -57,12 +57,11 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A plaza boxed in by cloud forest
 
 The green peaks press close on every side. Aguas Calientes sits in a narrow gorge of the Urubamba River at roughly 2,000 metres. Manco Capac Square is the one level, open space in a town otherwise built from steep lanes and staircases.
 
-At the centre stands a large bronze statue of the Inca ruler Pachacútec, arm raised, on a stone base. The plaza is named for Manco Cápac, the legendary founder of the Inca dynasty, which confuses plenty of visitors posing for photos. Benches and flowerbeds circle the statue. Behind them the town's small church and the municipal building face the square.
+At the centre stands a large bronze statue of an Inca ruler, arm raised, on a stone base. The plaza is named for Manco Cápac, the legendary founder of the Inca dynasty, which confuses plenty of visitors posing for photos. Benches and flowerbeds circle the statue. Behind them the town's small church and the municipal building face the square.
 
 Look up from almost any bench and you see forested ridges, including Putucusi, the rock dome across the river. It's a much better view than the street-level clutter suggests.
 

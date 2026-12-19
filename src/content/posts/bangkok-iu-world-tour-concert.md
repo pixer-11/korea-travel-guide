@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Two nights in Hua Mak
 
 IU's 2027 World Tour has two Bangkok dates. They are January 16 and 17, 2027, and both shows are at Rajamangala National Stadium, Thailand's largest stadium. That makes this a stadium show, not an arena one. Expect a crowd in the tens of thousands, a stage at one end of a football pitch and an open sky above it.
@@ -111,4 +110,4 @@ Most international visitors stay somewhere central and travel out to Hua Mak. Ho
 
 If you'd rather be close to the stadium, the area around **Ramkhamhaeng** and **Bang Kapi** has plenty of budget-friendly hotels and serviced apartments. They mainly serve students and local business travellers. The stay is quieter, with more street food and fewer bars.
 
-On show day, the stalls around the complex sell grilled pork skewers, sticky rice, fried chicken and iced Thai tea in plastic bags. For a sit-down meal, **The Mall Bangkapi** has a food court and chain restaurants under air-conditioning, a short ride from the gates.
+On show day, the stalls around the complex sell a range of snacks and drinks for the crowds passing through. For a sit-down meal, **The Mall Bangkapi** has a food court and chain restaurants under air-conditioning, a short ride from the gates.

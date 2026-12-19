@@ -76,7 +76,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A rainforest loop at the edge of town
 
 Minnehaha Walk starts right beside State Highway 6, at the southern end of Fox Glacier village. Within a few steps the motels and cafés are gone. A level, well-formed track loops through damp podocarp forest, with tree ferns overhead and moss covering every trunk and fallen log.
@@ -99,7 +98,7 @@ Glow-worm etiquette is simple, and it matters here because the colonies sit with
 - **Keep voices low** and stand still for a minute or two. The longer you wait, the more appear.
 - **Sandfly repellent:** you'll want it at dusk on the West Coast, so put it on before you get out of the car.
 
-On weekends it's usually quietest between 9pm and 10pm, which suits glow-worm viewing well. Try to avoid 8am–9am, 10am–9pm and 10pm–11pm on weekends. Those are the typical busy windows, and a small group with torches on can wash out a whole bank.
+On weekends it's usually quietest between 9pm and 10pm, which suits glow-worm viewing well. Try to avoid the hours either side of that window on weekends. Those are the typical busy windows, and a small group with torches on can wash out a whole bank.
 
 ## Fitting it into a Fox and Franz Josef trip
 

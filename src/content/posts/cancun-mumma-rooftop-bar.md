@@ -76,7 +76,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Three floors above Avenida Carlos Nader
 
 The address gives you the climb: Piso 3. MUMMA Rooftop Bar sits on the third floor of Nomads Hotel, Hostel & Rooftop Pool, a hostel-hotel on Avenida Carlos Nader in downtown Cancún. You walk past the street-level traffic of El Centro and up to an open-air bar and grill above the flat rooftops of the city's working half.
@@ -93,11 +92,11 @@ Look for the hotel, not a bar sign. The full address is Av Carlos Nader 27, Supe
 
 ## The 11am-to-5pm weekend window
 
-The doors currently open at 11am every day. That makes MUMMA a daytime rooftop as much as a nightspot, which is the quirk worth planning around.
+The doors open at 11am every day. That makes MUMMA a daytime rooftop as much as a nightspot, which is the quirk worth planning around.
 
 On weekends, it's calmest between 11am and 5pm. That is when you are most likely to get a choice of seats and a bartender with time to talk. As the venue type says, it is a bar and grill, so a late lunch with a cold drink up here is a reasonable way to fill a hot downtown afternoon.
 
-It's also a sensible stop on a travel day. Downtown is where the long-distance buses leave from, and a few hours on a roof beats a plastic chair in a terminal. Check the menu on arrival for what the grill is serving that day.
+It's also a sensible stop on a travel day. Downtown is where the long-distance buses leave from, and a few hours on a roof beats a plastic chair in a terminal.
 
 ## When the roof fills up
 

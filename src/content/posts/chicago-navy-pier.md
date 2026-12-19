@@ -75,7 +75,7 @@ updatedDate: '2026-12-01'
 ---
 ## Why go
 
-You feel the shift before you even reach the entrance (the crowd thickens, the lake wind picks up, and the skyline suddenly opens up behind you as Lake Michigan spreads out to the horizon. Navy Pier juts nearly a mile out into the water, and it's less a single attraction than a small self-contained district: fairground rides, a stained-glass museum, formal gardens, restaurants, a marina full of tour boats, and) most evenings from Memorial Day through Labor Day, fireworks that light up over the water.
+You feel the shift before you even reach the entrance: the crowd thickens, the lake wind picks up, and the skyline suddenly opens up behind you as Lake Michigan spreads out to the horizon. Navy Pier juts nearly a mile out into the water, and it's less a single attraction than a small self-contained district: fairground rides, a stained-glass museum, formal gardens, restaurants, a marina full of tour boats, and most evenings from Memorial Day through Labor Day, fireworks that light up over the water.
 
 It was built in 1916 as a shipping and recreation pier, later served as a Navy training site during both World Wars, and that dual identity of utility and leisure is still baked into its bones.
 

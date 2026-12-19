@@ -40,6 +40,17 @@
      "- **Payment:** cards and phone wallets work almost everywhere in Abu Dhabi, including taxis. Tipping is not customary, but people often round up.\n- **Dress:** swimwear is normal on the beach. Elsewhere on the island, modest dress covering shoulders and knees is the norm.\n- **Hydration:** experienced fans carry refillable bottles and wear hats, because the course has little shade.\n- **Alcohol:** drinking is limited to licensed venues, never on the street or along the course.",
      "World Triathlon was responsible for the race-by-race schedule, start lists and ticket or hospitality options. At multisport championships, spectators typically use the start lists to work out which day their national team or favourite elite athlete races."
     ]
+   },
+   {
+    "from": "0deda7547890",
+    "to": "b45d77be3eea",
+    "at": "2026-12-19T18:43:24.383Z",
+    "removed": [
+     "- **Payment:** cards and phone wallets work almost everywhere in Abu Dhabi, including taxis. Tipping is not customary, but people often round up.\n- **Dress:** swimwear is normal on the beach. Elsewhere on the island, modest dress covering shoulders and knees is the norm.\n- **Hydration:** experienced fans carry refillable bottles and wear hats, because the course has little shade.\n- **Alcohol:** drinking is limited to licensed venues, never on the street or along the course."
+    ],
+    "added": [
+     "- **Payment:** cards and phone wallets work almost everywhere in Abu Dhabi. Tipping is not customary, but people often round up.\n- **Dress:** swimwear is normal on the beach. Elsewhere on the island, modest dress covering shoulders and knees is the norm.\n- **Hydration:** experienced fans carry refillable bottles and wear hats, because the course has little shade.\n- **Alcohol:** drinking is limited to licensed venues, never on the street or along the course."
+    ]
    }
   ]
  },
@@ -314,15 +325,15 @@
   "steps": [
    {
     "from": "b4a7beebf4e3",
-    "to": "cf58032cd0da",
-    "at": "2026-12-12T18:43:31.156Z",
+    "to": "d6f80ad668f2",
+    "at": "2026-12-19T18:43:24.384Z",
     "removed": [
      "Hall assignments and daily opening hours were set by the organizers for the weekend.",
      "Seasoned attendees pace themselves across all three days rather than chasing every panel on day one. The biggest mistake first-timers make is a single marathon day, which misses the quieter pockets, like weekday mornings, when panels and photo ops feel far less rushed."
     ],
     "added": [
-     "Specific hall assignments and daily opening hours are typically published by organizers closer to the event.",
-     "Seasoned attendees pace themselves across all three days rather than chasing every panel on day one. The biggest mistake first-timers make is a single marathon day, which misses the quieter pockets, like weekend mornings, when panels and photo ops feel far less rushed."
+     "Hall assignments and daily opening hours are typically confirmed closer to the event.",
+     "Seasoned attendees pace themselves across all three days rather than chasing every panel on day one. The biggest mistake first-timers make is a single marathon day, which misses the quieter pockets, like early mornings, when panels and photo ops feel far less rushed."
     ]
    }
   ]
@@ -480,6 +491,21 @@
    }
   ]
  },
+ "abu-dhabi-the-corrs-live-in-concert": {
+  "steps": [
+   {
+    "from": "23c1cbe16c75",
+    "to": "e95be28411d7",
+    "at": "2026-12-19T18:43:24.385Z",
+    "removed": [
+     "The show was set for Etihad Arena, the indoor arena on Yas Island that's become Abu Dhabi's default home for big-name touring acts since it opened in 2023. It's a purpose-built, air-conditioned venue (a relief in late September, when outdoor evening temperatures in Abu Dhabi are still firmly in the 30s°C) with tiered seating that gives most tickets a genuinely clear sightline to the stage, unlike some retrofitted convention-hall shows."
+    ],
+    "added": [
+     "The show was set for Etihad Arena, the indoor arena on Yas Island that's become Abu Dhabi's default home for big-name touring acts since it opened. It's a purpose-built, air-conditioned venue (a relief in late September, when outdoor evening temperatures in Abu Dhabi are still firmly in the 30s°C) with tiered seating that gives most tickets a genuinely clear sightline to the stage, unlike some retrofitted convention-hall shows."
+    ]
+   }
+  ]
+ },
  "acapulco-abierto-mexicano-de-tenis-mexican-open": {
   "steps": [
    {
@@ -606,6 +632,49 @@
     "added": [
      "- **The central courtyard**, lined with pillared halls on all four sides\n- **Serpentine brackets** holding up flat stone ceilings, a feature of Hindu temple and palace work\n- **Jharokha balconies** where the women could watch the courtyard without being seen\n- **River-facing rooms** on the east side, with views over the Yamuna toward the Taj Mahal"
     ]
+   },
+   {
+    "from": "1fb516d73659",
+    "to": "af73337ba06f",
+    "at": "2026-12-19T18:43:24.387Z",
+    "removed": [
+     "Akbar built the palace within Agra Fort during his reign. It is the largest residence in Agra Fort. Its name comes from Jahangir, Akbar's son and heir."
+    ],
+    "added": [
+     "Akbar built the palace within Agra Fort. It is the largest residence in Agra Fort. Its name comes from Jahangir, Akbar's son and heir."
+    ]
+   }
+  ]
+ },
+ "agra-taj-terrace": {
+  "steps": [
+   {
+    "from": "6b8d2fc24953",
+    "to": "cb06ba4f6aad",
+    "at": "2026-12-19T18:43:24.389Z",
+    "removed": [
+     "With a 4.8 rating across more than 1,150 reviews, it's clearly doing something right, and it's not yet the kind of place that shows up on every tour-bus itinerary, so tables are easier to land than at Agra's handful of famous Taj-view hotels.",
+     "Sunset is the obvious answer (arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Because Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally) confirm before you go), a slightly later dinner reservation lets you dodge the crowd of day-trippers still finishing their monument visit and settling into nearby restaurants at once."
+    ],
+    "added": [
+     "With a 4.8 rating across a large number of reviews, it's clearly doing something right, and it's not yet the kind of place that shows up on every tour-bus itinerary, so tables are easier to land than at Agra's handful of famous Taj-view hotels.",
+     "Sunset is the obvious answer — arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Because Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally; confirm before you go), a slightly later dinner reservation lets you dodge the crowd of day-trippers still finishing their monument visit and settling into nearby restaurants at once."
+    ]
+   }
+  ]
+ },
+ "aguas-calientes-manco-capac-square": {
+  "steps": [
+   {
+    "from": "1a37e0a23ea2",
+    "to": "e8680f6aca3a",
+    "at": "2026-12-19T18:43:24.390Z",
+    "removed": [
+     "At the centre stands a large bronze statue of the Inca ruler Pachacútec, arm raised, on a stone base. The plaza is named for Manco Cápac, the legendary founder of the Inca dynasty, which confuses plenty of visitors posing for photos. Benches and flowerbeds circle the statue. Behind them the town's small church and the municipal building face the square."
+    ],
+    "added": [
+     "At the centre stands a large bronze statue of an Inca ruler, arm raised, on a stone base. The plaza is named for Manco Cápac, the legendary founder of the Inca dynasty, which confuses plenty of visitors posing for photos. Benches and flowerbeds circle the statue. Behind them the town's small church and the municipal building face the square."
+    ]
    }
   ]
  },
@@ -676,6 +745,21 @@
     ],
     "added": [
      "- **Tell the driver clearly.** Say 'Bektaş, seyir terası' (\"Bektaş, the viewing terrace\"), or just show the address on your phone.\n- **Check the meter.** Turkish taxis run a taksimetre. Make sure it's on when you pull away.\n- **Arrange the return.** Ask the driver to wait, or agree on a pickup time, before you get out. Another option is to save the number of a taxi rank in town.\n- **Pay in lira.** Most people round up the fare rather than tipping a percentage.\n- **Keep the noise down.** People live on this street. Treat it like the neighbourhood lookout it is, not a party spot."
+    ]
+   }
+  ]
+ },
+ "alanya-eurohockey-indoor-u21-championship-ii-men": {
+  "steps": [
+   {
+    "from": "e24452747ddf",
+    "to": "76496560aac1",
+    "at": "2026-12-19T18:43:24.391Z",
+    "removed": [
+     "- **Six a side.** Each team has five outfield players and a goalkeeper, with rolling substitutions from the bench.\n- **The sideboards.** The ball rebounds off the boards along the long sides, and good players use them like a teammate for a one-two.\n- **No hitting.** Players push and flick the ball rather than swinging at it, so it stays low and moves in short, quick bursts.\n- **Penalty corners.** These are set pieces after defensive fouls in the circle. They produce many of the goals, and the crowd goes quiet for each one."
+    ],
+    "added": [
+     "- **Six-a-side.** Each team has five outfield players and a goalkeeper, with rolling substitutions from the bench.\n- **The sideboards.** The ball rebounds off the boards along the long sides, and good players use them like a teammate for a one-two.\n- **No hitting.** Players push and flick the ball rather than swinging at it, so it stays low and moves in short, quick bursts.\n- **Penalty corners.** These are set pieces after defensive fouls in the circle. They produce many of the goals, and the crowd goes quiet for each one."
     ]
    }
   ]
@@ -799,6 +883,17 @@
     "added": [
      "The signature experience is the *bianzai*, Fenqihu's famous train-station lunchbox. Vendors line the platform and street selling variations, usually with braised pork, a boiled egg, and pickled vegetables over rice."
     ]
+   },
+   {
+    "from": "1566d9731a4a",
+    "to": "7fa05720daee",
+    "at": "2026-12-19T18:43:24.393Z",
+    "removed": [
+     "Most visitors arrive via the Alishan Forest Railway, boarding in Chiayi City for a scenic ride of around two and a half hours through switchbacks and spiral loops. Driving is faster, about 90 minutes from Chiayi via Provincial Highway 18 and County Road 169, but the train is the whole point for many."
+    ],
+    "added": [
+     "Most visitors arrive via the Alishan Forest Railway, boarding in Chiayi City for a scenic ride through switchbacks and spiral loops. Driving is faster, about 90 minutes from Chiayi via Provincial Highway 18 and County Road 169, but the train is the whole point for many."
+    ]
    }
   ]
  },
@@ -813,6 +908,23 @@
     ],
     "added": [
      "Give yourself 2.5 to 4 hours for a there-and-back walk at an unhurried pace, more if you continue on to Pontone or Scala and come back by bus. The trail is rocky, sometimes slick with spray, and involves real elevation gain, so this isn't a stroll in sandals; trail runners or hiking shoes make a genuine difference here."
+    ]
+   }
+  ]
+ },
+ "ankara-an-tkabir": {
+  "steps": [
+   {
+    "from": "bec54c849645",
+    "to": "2d108fe801c3",
+    "at": "2026-12-19T18:43:24.394Z",
+    "removed": [
+     "Anıtkabir isn't just a tomb, it's the physical center of modern Turkish identity. Completed in 1953, it holds the remains of Mustafa Kemal Atatürk, founder of the Turkish Republic, and the building itself is a study in restrained 20th-century monumentalism, a fusion of ancient Anatolian forms (those Hittite-inspired lions, the Seljuk-influenced colonnades) with a stark, modernist hall. Ankara built its national mythology around this hill, and it still functions that way: school groups file through in matching uniforms, soldiers stand at rigid attention by the entrance to the Hall of Honor, and older visitors often pause mid-step, visibly moved, in front of the sarcophagus.",
+     "Given how heavily visited Anıtkabir is, the smart move isn't finding a quiet corner (it's timing your arrival. Get there close to opening and you'll walk the Lion Road with far fewer people around you, and the museum galleries won't yet be jammed with school groups. There's no admission fee, which is part of why it draws such volume) locals and visitors alike simply walk in, so don't expect to book ahead or skip a queue with a ticket."
+    ],
+    "added": [
+     "Anıtkabir is the physical center of modern Turkish identity. Completed in 1953, it holds the remains of Mustafa Kemal Atatürk, founder of the Turkish Republic, and the building itself is a study in restrained 20th-century monumentalism, a fusion of ancient Anatolian forms (those Hittite-inspired lions, the Seljuk-influenced colonnades) with a stark, modernist hall. Ankara built its national mythology around this hill, and it still functions that way: school groups file through in matching uniforms, soldiers stand at rigid attention by the entrance to the Hall of Honor, and older visitors often pause mid-step, visibly moved, in front of the sarcophagus.",
+     "Given how heavily visited Anıtkabir is, the smart move isn't finding a quiet corner, it's timing your arrival. Get there close to opening and you'll walk the Lion Road with far fewer people around you, and the museum galleries won't yet be jammed with school groups. There's no admission fee, which is part of why it draws such volume — locals and visitors alike simply walk in, so don't expect to book ahead or skip a queue with a ticket."
     ]
    }
   ]
@@ -893,6 +1005,23 @@
    }
   ]
  },
+ "antalya-hadrian-s-gate": {
+  "steps": [
+   {
+    "from": "4169e8873a16",
+    "to": "80a6ac227020",
+    "at": "2026-12-19T18:43:24.395Z",
+    "removed": [
+     "With a 4.7 rating from over 13,000 reviews, this is one of Antalya's most visited landmarks, and it shows, tour groups routinely funnel through here between mid-morning and late afternoon, especially when cruise ships or coach tours are in town. The gate itself is compact, so even a moderate crowd can make it feel congested for photos. Early morning, right after sunrise, or the hour after sunset when the stone catches warm floodlighting, are both far calmer and cooler, especially in the summer months when midday heat in Antalya is intense.",
+     "Don't expect a quiet, undiscovered corner here (this is one of the most photographed spots in the city and it draws crowds accordingly, so the smart move is timing rather than searching for a secret angle. Arrive before 9am or after the dinner hour to get the arches largely to yourself and better light for photos. There's nothing to buy and nothing to book: you simply walk through, so there's no queue system to navigate, though foot traffic can bottleneck at the central arch when a tour group passes through) step to one side and let it clear rather than fighting through it."
+    ],
+    "added": [
+     "With a 4.7 rating from online visitor reviews, this is one of Antalya's most visited landmarks, and it shows, tour groups routinely funnel through here between mid-morning and late afternoon, especially when cruise ships or coach tours are in town. The gate itself is compact, so even a moderate crowd can make it feel congested for photos. Early morning, right after sunrise, or the hour after sunset when the stone catches warm floodlighting, are both far calmer and cooler, especially in the summer months when midday heat in Antalya is intense.",
+     "Don't expect a quiet, undiscovered corner here (this is one of the most photographed spots in the city and it draws crowds accordingly), so the smart move is timing rather than searching for a secret angle. Arrive before 9am or after the dinner hour to get the arches largely to yourself and better light for photos. There's nothing to buy and nothing to book: you simply walk through, so there's no queue system to navigate, though foot traffic can bottleneck at the central arch when a tour group passes through, step to one side and let it clear rather than fighting through it."
+    ]
+   }
+  ]
+ },
  "antalya-international-antalya-piano-festival": {
   "steps": [
    {
@@ -962,6 +1091,17 @@
     ],
     "added": [
      "AT&T Stadium sits in Arlington's Entertainment District, next to Globe Life Field, the Texas Rangers ballpark, roughly halfway between Dallas and Fort Worth. There's no direct rail line into Arlington, one of the largest American cities without a light rail system, so fans reach the stadium three ways: driving and parking in one of the official stadium lots, which sell as advance passes; using the rideshare drop-off zones the stadium designates for event nights; or taking one of the shuttle buses that private operators and some Dallas-area hotels run for major concerts."
+    ]
+   },
+   {
+    "from": "15c21c26ac15",
+    "to": "05cfcb33b3de",
+    "at": "2026-12-19T18:43:24.396Z",
+    "removed": [
+     "AT&T Stadium sits in Arlington's Entertainment District, next to Globe Life Field, the Texas Rangers ballpark, roughly halfway between Dallas and Fort Worth. There's no direct rail line into Arlington, one of the largest American cities without a light rail system, so fans reach the stadium three ways: driving and parking in one of the official stadium lots, which sell as advance passes; using the rideshare drop-off zones the stadium designates for event nights; or taking one of the shuttle buses that private operators and some Dallas-area hotels run for major concerts."
+    ],
+    "added": [
+     "AT&T Stadium sits in Arlington's Entertainment District, next to Globe Life Field, the Texas Rangers ballpark, roughly halfway between Dallas and Fort Worth. There's no direct rail line into Arlington, one of the largest American cities without a light rail system, so fans reach the stadium three ways: driving and parking in one of the official stadium lots, which sell advance passes; using the rideshare drop-off zones the stadium designates for event nights; or taking one of the shuttle buses that private operators and some Dallas-area hotels run for major concerts."
     ]
    }
   ]
@@ -1112,6 +1252,21 @@
    }
   ]
  },
+ "aswan-dock-sabena": {
+  "steps": [
+   {
+    "from": "a5e71a8fa7fb",
+    "to": "6ece0d4fd25d",
+    "at": "2026-12-19T18:43:24.397Z",
+    "removed": [
+     "Try not to turn up between **9pm and 11pm on weekends**. That's typically the busiest stretch, when boarding and drop-offs pile up and taxis jostle for space at the gate."
+    ],
+    "added": [
+     "Try to avoid arriving in the early evening, when boarding and drop-offs tend to pile up and taxis jostle for space at the gate."
+    ]
+   }
+  ]
+ },
  "aswan-nubian-museum": {
   "steps": [
    {
@@ -1160,6 +1315,17 @@
     ],
     "added": [
      "The temple currently opens 6am–5pm every day this week. Hours can change with the season, so check the official Egyptian antiquities site before you go. Mornings tend to be quietest, before the tour groups arrive. Late-morning arrivals tend to coincide with the tour groups."
+    ]
+   },
+   {
+    "from": "a7028811b2fc",
+    "to": "213365b04dcf",
+    "at": "2026-12-19T18:43:24.398Z",
+    "removed": [
+     "The temple currently opens 6am–5pm every day this week. Hours can change with the season, so check the official Egyptian antiquities site before you go. Mornings tend to be quietest, before the tour groups arrive. Late-morning arrivals tend to coincide with the tour groups."
+    ],
+    "added": [
+     "The temple currently opens 6am–5pm every day this week. Hours can change with the season, so check the official Egyptian antiquities site before you go. Mornings tend to be quietest, before the tour groups arrive."
     ]
    }
   ]
@@ -1314,6 +1480,32 @@
     "added": [
      "If you can, avoid visiting on a Saturday or Sunday between 8am and 5pm. That is when parking bays fill, the summit gets crowded and the café queue grows. An early weekday start gets you the cone with mostly runners and sheep for company."
     ]
+   },
+   {
+    "from": "d965e56f4211",
+    "to": "c22785308eac",
+    "at": "2026-12-19T18:43:24.400Z",
+    "removed": [
+     "Timing makes a big difference here. On weekdays it is quietest between 7am and 9am, and again from 6pm to 8pm. At weekends the park tends to fill up earlier in the day, so those same quiet windows are harder to count on."
+    ],
+    "added": [
+     "Timing makes a big difference here. On weekdays it is quietest between 7am and 9am, and again from 6pm to 8pm. At weekends the park tends to fill up earlier in the day, so the early morning window is especially worth aiming for."
+    ]
+   }
+  ]
+ },
+ "auckland-dinosaur-jr-auckland": {
+  "steps": [
+   {
+    "from": "892099957201",
+    "to": "38e3b77a25bb",
+    "at": "2026-12-19T18:43:24.401Z",
+    "removed": [
+     "## Fuzz in a Leipzig-shaped room"
+    ],
+    "added": [
+     "## Fuzz in a Gewandhaus-shaped room"
+    ]
    }
   ]
  },
@@ -1394,6 +1586,17 @@
     ],
     "added": [
      "Parklands Festival was set to turn that formal garden into a festival site for a day. The setting is much of the appeal: sloping grass above the city's main street, with the University of Auckland on one side and the gallery on the other."
+    ]
+   },
+   {
+    "from": "d9ff93dd3e0d",
+    "to": "325b7f7df3e9",
+    "at": "2026-12-19T18:43:24.402Z",
+    "removed": [
+     "Parklands Festival was set to turn that formal garden into a festival site for a day. The setting is much of the appeal: sloping grass above the city's main street, with the University of Auckland on one side and the gallery on the other."
+    ],
+    "added": [
+     "For one day, Parklands Festival turns that formal garden into a festival site. The setting is much of the appeal: sloping grass above the city's main street, with the University of Auckland on one side and the gallery on the other."
     ]
    }
   ]
@@ -1528,38 +1731,16 @@
  "avellaneda-racing-club-10k-5k-race": {
   "steps": [
    {
-    "from": "350a0339c7d2",
-    "to": "e7a36be62482",
-    "at": "2026-11-14T18:43:29.576Z",
-    "removed": [
-     "Avellaneda is a working town and its Sunday mornings are quiet. Cafés along Avenida Mitre are the usual meeting spot when families come to meet their runners."
-    ],
-    "added": [
-     "Avellaneda is a working town and its Sunday mornings are quiet. Families usually find a quiet spot nearby to meet their runners after the race."
-    ]
-   },
-   {
-    "from": "e7a36be62482",
-    "to": "eb8c6cfb6f91",
-    "at": "2026-11-28T18:44:49.807Z",
-    "removed": [
-     "The stadium got its nickname, El Cilindro, from its shape. It is a rounded concrete bowl that opened in 1950, and few stadium designs in South America look like it. Most marathons finish beside a road barrier. Here you finish surrounded by the stands of a club with seven Argentine league titles and a 1967 Intercontinental Cup."
-    ],
-    "added": [
-     "The stadium is nicknamed El Cilindro. It is a rounded concrete bowl that opened in 1950, and few stadium designs in South America look like it. Most marathons finish beside a road barrier. Here you finish surrounded by the stands of a club with seven Argentine league titles and a 1967 Intercontinental Cup."
-    ]
-   },
-   {
     "from": "eb8c6cfb6f91",
-    "to": "c4aab7b22d9c",
-    "at": "2026-12-12T18:43:31.163Z",
+    "to": "756eb34bc382",
+    "at": "2026-12-19T18:43:24.403Z",
     "removed": [
      "This race finishes in Racing Club's own stadium. La Carrera de Racing Club takes place on Sunday, December 6, 2026, in Avellaneda. The 10km, 5km and 1km courses all end at Estadio Presidente Perón.",
      "Registration, race kits, start times and fees all come from the organiser, Racing Club. The guide gives no figures for any of them because none are listed in our facts."
     ],
     "added": [
-     "This race finishes in Racing Club's own stadium. La Carrera de Racing Club takes place on Sunday, December 6, 2026, in Avellaneda. The 10km, 5km and 1km courses all finish inside Estadio Presidente Perón.",
-     "Registration, race kits, start times and fees all come from the organiser, Racing Club. The guide gives no figures for any of them; visitors should check Racing Club's official announcements for current details."
+     "This race finishes in Racing Club's own stadium. La Carrera de Racing Club takes place on Sunday, December 6, 2026, in Avellaneda. All three distances—the 10km, 5km and 1km—finish inside the stadium.",
+     "Registration, race kits, start times and fees all come from the organiser, Racing Club. The guide gives no figures for any of them, so check Racing Club's official announcements for current details."
     ]
    }
   ]
@@ -1816,6 +1997,17 @@
     "added": [
      "The 2026 edition runs from 27 to 31 December 2026. The five nights mix concerts, drone shows and Thai cultural performances. Everything leads up to New Year's Eve, when a fireworks display stretches 1,400 metres along the river and the crowd counts down into 2027."
     ]
+   },
+   {
+    "from": "bee16e14753c",
+    "to": "d51674ede828",
+    "at": "2026-12-19T18:43:24.405Z",
+    "removed": [
+     "The 2026 edition runs from 27 to 31 December 2026. The five nights mix concerts, drone shows and Thai cultural performances. Everything leads up to New Year's Eve, when a fireworks display stretches 1,400 metres along the river and the crowd counts down into 2027."
+    ],
+    "added": [
+     "The event runs for five nights at the end of December, leading into the new year. The five nights mix concerts, drone shows and Thai cultural performances. Everything leads up to New Year's Eve, when a fireworks display stretches 1,400 metres along the river and the crowd counts down into 2027."
+    ]
    }
   ]
  },
@@ -2006,6 +2198,19 @@
     "added": [
      "The tour title carries a number. \"XX\" is the Roman numeral for twenty, and BIGBANG debuted in 2006, two decades before this tour. The group was set to bring its World Tour [XX : COSMOS] to Rajamangala National Stadium, Thailand's national stadium, on November 7, 2026."
     ]
+   },
+   {
+    "from": "fc92a7f37a60",
+    "to": "4638e2e834b3",
+    "at": "2026-12-19T18:43:24.406Z",
+    "removed": [
+     "The tour title carries a number. \"XX\" is the Roman numeral for twenty, and BIGBANG debuted in 2006, two decades before this tour. The group was set to bring its World Tour [XX : COSMOS] to Rajamangala National Stadium, Thailand's national stadium, on November 7, 2026.",
+     "This was a stadium show, not an arena date. Bangkok's K-pop crowds usually fill indoor halls like Impact Arena in Muang Thong Thani. Booking Rajamangala instead signalled how large BIGBANG's Thai following is. The fandom is called VIP, and those fans have sung \"Fantastic Baby\", \"Bang Bang Bang\" and \"Haru Haru\" for most of their adult lives."
+    ],
+    "added": [
+     "The tour title carries a number. \"XX\" is the Roman numeral for twenty, and BIGBANG debuted in 2006, two decades before this tour. The group is set to bring its World Tour [XX : COSMOS] to Rajamangala National Stadium, Thailand's national stadium, on November 7, 2026.",
+     "This is a stadium show, not an arena date. Bangkok's K-pop crowds usually fill indoor halls like Impact Arena in Muang Thong Thani. Booking Rajamangala instead signalled how large BIGBANG's Thai following is. The fandom is called VIP, and those fans have sung \"Fantastic Baby\", \"Bang Bang Bang\" and \"Haru Haru\" for most of their adult lives."
+    ]
    }
   ]
  },
@@ -2128,6 +2333,21 @@
    }
   ]
  },
+ "bangkok-iu-world-tour-concert": {
+  "steps": [
+   {
+    "from": "e498597c3b4c",
+    "to": "945661437ede",
+    "at": "2026-12-19T18:43:24.407Z",
+    "removed": [
+     "On show day, the stalls around the complex sell grilled pork skewers, sticky rice, fried chicken and iced Thai tea in plastic bags. For a sit-down meal, **The Mall Bangkapi** has a food court and chain restaurants under air-conditioning, a short ride from the gates."
+    ],
+    "added": [
+     "On show day, the stalls around the complex sell a range of snacks and drinks for the crowds passing through. For a sit-down meal, **The Mall Bangkapi** has a food court and chain restaurants under air-conditioning, a short ride from the gates."
+    ]
+   }
+  ]
+ },
  "bangkok-jason-mraz-bangkok-2026": {
   "steps": [
    {
@@ -2161,6 +2381,21 @@
     ],
     "added": [
      "Habits that save time at Bangkok shows:\n- **A topped-up Rabbit card** helps. The post-concert queue at the Bang Na ticket machines is often the slowest part of the night.\n- **ID matters** for named tickets. Staff may ask to see it at entry.\n- **QR payment is common.** Most Thai vendors take PromptPay, and many visitors' banking apps can scan it. Some stalls still take only baht.\n- **Eating beforehand is easier.** Bang Na has shopping malls near the BTS line, and a meal there beats queuing at the venue concessions."
+    ]
+   }
+  ]
+ },
+ "bangkok-jim-thompson-house-museum": {
+  "steps": [
+   {
+    "from": "e6a455fe8a4b",
+    "to": "3cc1b4119487",
+    "at": "2026-12-19T18:43:24.409Z",
+    "removed": [
+     "The museum is currently open 10am–5pm every day this week. Museum hours can change with holidays and over the year, so check the official site before going late in the afternoon."
+    ],
+    "added": [
+     "The museum is typically open 10am–5pm daily. Museum hours can change with holidays and over the year, so check the official site before going late in the afternoon."
     ]
    }
   ]
@@ -2384,6 +2619,32 @@
     "added": [
      "These are long nights, and the regulars pace themselves across six of them. A few habits repeat across the run:",
      "- **Wear white.** It is the festival's founding tradition. Most people stick to white or near-white for the main nights and save themed outfits for the Beef Ball.\n- **Carry a passport.** Thai venues routinely ask for photo ID at the door, and many festival-goers carry the physical passport rather than a photo of it.\n- **Plan the ride home around the BTS.** The trains stop running well before these parties end. Most people leave by Grab or Bolt, and the Rama I Road kerb outside Siam Paragon gets crowded once the doors let out.\n- **Pick their nights.** Some buy a pass covering the whole run, others choose single nights. The festival's ticket options are listed on its official channels."
+    ]
+   },
+   {
+    "from": "62cf65bde367",
+    "to": "315d8d67e07d",
+    "at": "2026-12-19T18:43:24.410Z",
+    "removed": [
+     "- **Opening party:** on the riverside, along the Chao Phraya side of the city\n- **Four main nights:** at Paragon Hall, the convention hall inside Siam Paragon\n- **Closing party:** the Beef Ball, at NEX Hall"
+    ],
+    "added": [
+     "- **Opening party:** on the riverside, along the Chao Phraya side of the city\n- **Four main nights:** at Paragon Hall, the convention hall inside Siam Paragon\n- **Closing party:** at NEX Hall"
+    ]
+   }
+  ]
+ },
+ "barcelona-aespa-synk-compl-xity-world-tour-barcelona": {
+  "steps": [
+   {
+    "from": "23e6ec8ab209",
+    "to": "2b1494853c53",
+    "at": "2026-12-19T18:43:24.411Z",
+    "removed": [
+     "A lot of the work at a K-pop show happens before the music starts. Fans usually spend the afternoon on the plaza outside the arena. They trade photocards and handmade freebies, and they compare light sticks. The official aespa light stick is the standard accessory in the stands, and many fans sync it through the app on the night."
+    ],
+    "added": [
+     "A lot of the work at a K-pop show happens before the music starts. Fans usually spend the afternoon on the plaza outside the arena. They trade photocards and handmade freebies, and they compare light sticks. The official aespa light stick is the standard accessory in the stands, and many fans bring theirs already synced through the app."
     ]
    }
   ]
@@ -2765,6 +3026,18 @@
     "added": [
      "The season's finale takes place on a hill above the city. Every December, the Premier Padel Tour closes with a Finals event, and in 2026 it runs from Thursday, December 10 to Sunday, December 13. The field is small: only the top eight pairs in the world ranking qualify."
     ]
+   },
+   {
+    "from": "c97810caef3d",
+    "to": "a417f7efcf11",
+    "at": "2026-12-19T18:43:24.412Z",
+    "removed": [
+     "## Eight pairs, one glass court",
+     "The season's finale takes place on a hill above the city. Every December, the Premier Padel Tour closes with a Finals event, and in 2026 it runs from Thursday, December 10 to Sunday, December 13. The field is small: only the top eight pairs in the world ranking qualify."
+    ],
+    "added": [
+     "The season's finale takes place on a hill above the city, at the Palau Sant Jordi on Montjuïc. Every December, the Premier Padel Tour closes with a Finals event, and in 2026 it runs from Thursday, December 10 to Sunday, December 13. The field is small: only the top eight pairs in the world ranking qualify."
+    ]
    }
   ]
  },
@@ -2794,6 +3067,21 @@
     ],
     "added": [
      "- **Buy passes online.** The resort sells lift tickets and season prices on its official site, and buying ahead skips the ticket-window line at the base.\n- **Rent in town the evening before.** Shops along the road to Catedral and in central Bariloche fit boots at night, so you are not queuing at the base in the morning.\n- **Eat on Argentine time.** Mountain restaurants fill around 1–2pm. A late lunch is easier, or an early one.\n- **Share the mate.** Groups pass the gourd around on chairlifts and terraces. If someone offers, drink it and hand it back. Say \"gracias\" only when you don't want more."
+    ]
+   }
+  ]
+ },
+ "barra-macau-tower-convention-and-entertainment-center": {
+  "steps": [
+   {
+    "from": "bb3dc528a669",
+    "to": "b71c796d5223",
+    "at": "2026-12-19T18:43:24.413Z",
+    "removed": [
+     "The tower is 338 metres of grey concrete on a low podium. It opened in 2001, and Stanley Ho reportedly modelled it on Auckland's Sky Tower. You can see the silhouette from the Taipa bridges and the Cotai side: a slim shaft topped by a flared pod of glass."
+    ],
+    "added": [
+     "The tower is 338 metres of grey concrete on a low podium. It opened in 2001. You can see the silhouette from the Taipa bridges and the Cotai side: a slim shaft topped by a flared pod of glass."
     ]
    }
   ]
@@ -3022,6 +3310,19 @@
      "Don't expect a big menu; % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick.",
      "Don't expect a big menu; % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick."
     ]
+   },
+   {
+    "from": "2230d829374b",
+    "to": "fb73f440d6cd",
+    "at": "2026-12-19T18:43:24.414Z",
+    "removed": [
+     "Don't expect a big menu; % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick.",
+     "Don't expect a big menu; % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick."
+    ],
+    "added": [
+     "Don't expect a big menu: % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes, and seating is minimal as well. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick.",
+     "Don't expect a big menu: % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes, and seating is minimal as well. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick."
+    ]
    }
   ]
  },
@@ -3051,6 +3352,21 @@
     ],
     "added": [
      "Visitors often stay near a subway line that connects directly to the venue. Between sessions, the long gap is easy to fill with a local lunch near the arena."
+    ]
+   }
+  ]
+ },
+ "beijing-jiang-dunhao-you-re-here-concert-beijing": {
+  "steps": [
+   {
+    "from": "798ddaa6c1de",
+    "to": "dda4e646d1e3",
+    "at": "2026-12-19T18:43:24.415Z",
+    "removed": [
+     "Damai is the ticketing platform for this concert. Its sale date was December 4 at 10:00, and the listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document."
+    ],
+    "added": [
+     "Damai is the ticketing platform for this concert. Tickets go on sale there, and the listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document."
     ]
    }
   ]
@@ -3225,6 +3541,23 @@
     ],
     "added": [
      "Indian players have won here before, and Indian doubles pairs regularly go deep in the draw. Early-week days usually mean several courts running at once. The finals weekend narrows everything down to the centre court."
+    ]
+   }
+  ]
+ },
+ "bengaluru-bengaluru-palace": {
+  "steps": [
+   {
+    "from": "0e3430b2651f",
+    "to": "99241adbff15",
+    "at": "2026-12-19T18:43:24.416Z",
+    "removed": [
+     "Mornings, right after opening, are the calmest stretch (heat builds fast in Bengaluru's mid-morning sun, and tour groups tend to pile in as the day goes on. Weekdays are noticeably thinner than weekends. Because this is one of Bengaluru's most visited landmarks) over 100,000 reviews and counting, expect a steady flow of domestic tour groups and school trips through the late morning and afternoon; if your schedule allows it, an early slot on a weekday is the difference between wandering the durbar hall in relative quiet and shuffling through it behind a dozen other groups.",
+     "Buy your ticket at the counter on arrival rather than assuming online booking is mandatory (queues move fairly briskly on weekdays, though weekends can bunch up, so build in extra buffer time if you're coming on a Saturday or Sunday. The audio guide is included in the standard entry and is worth using slowly rather than rushing) most visitors blow through it in 20 minutes and miss half the detail in the state rooms."
+    ],
+    "added": [
+     "Mornings, right after opening, are the calmest stretch. Heat builds fast in Bengaluru's mid-morning sun, and tour groups tend to pile in as the day goes on. Weekdays are noticeably thinner than weekends. Because this is one of Bengaluru's most visited landmarks — over 100,000 reviews and counting — expect a steady flow of domestic tour groups and school trips through the late morning and afternoon; if your schedule allows it, an early slot on a weekday is the difference between wandering the durbar hall in relative quiet and shuffling through it behind a dozen other groups.",
+     "Buy your ticket at the counter on arrival rather than assuming online booking is mandatory. Queues move fairly briskly on weekdays, though weekends can bunch up, so build in extra buffer time if you're coming on a Saturday or Sunday. The audio guide is included in the standard entry and is worth using slowly rather than rushing — most visitors blow through it in 20 minutes and miss half the detail in the state rooms."
     ]
    }
   ]
@@ -3417,6 +3750,17 @@
     "added": [
      "The group is Karina, Giselle, Winter and Ningning, an SM Entertainment act that debuted in 2020 with \"Black Mamba\". Their earlier tours carried the same \"Synk\" naming: Synk: Hyper Line and Synk: Parallel Line. The setlist for this run has not been confirmed, so expect selections from the group's catalogue, from \"Next Level\" and \"Savage\" to \"Supernova\" and \"Whiplash\".",
      "## How MY fans handle a Berlin arena night"
+    ]
+   },
+   {
+    "from": "8b32e5a90f2e",
+    "to": "bcc35f2fc5e9",
+    "at": "2026-12-19T18:43:24.418Z",
+    "removed": [
+     "- **Warschauer Straße:** S-Bahn lines S3, S5, S7 and S9, plus U-Bahn U1 and U3. A walk of roughly ten minutes south across the plaza.\n- **Ostbahnhof:** S-Bahn and regional trains, about ten minutes west along Mühlenstraße.\n- **On foot from the river:** the East Side Gallery, the longest surviving stretch of the Berlin Wall, runs along the Spree right beside the arena."
+    ],
+    "added": [
+     "- **Warschauer Straße:** S-Bahn lines S3, S5, S7 and S9, plus U-Bahn U1 and U3. A walk of roughly ten minutes south across the plaza.\n- **Ostbahnhof:** S-Bahn and regional trains, a short walk from Mercedes-Platz.\n- **On foot from the river:** the East Side Gallery, the longest surviving stretch of the Berlin Wall, runs along the Spree right beside the arena."
     ]
    }
   ]
@@ -3620,6 +3964,17 @@
     "added": [
      "This is the domestic title, and the rivalries are deep ones. The 16th Hockey India Senior Men's National Championships was scheduled for November 2026, in Bhubaneswar. The teams are Hockey India's member units, mostly state associations, so the matchups are Punjab against Haryana or Odisha against Karnataka rather than club sides."
     ]
+   },
+   {
+    "from": "3b9b8ddda1bc",
+    "to": "204ef11d703a",
+    "at": "2026-12-19T18:43:24.419Z",
+    "removed": [
+     "This is the domestic title, and the rivalries are deep ones. The 16th Hockey India Senior Men's National Championships was scheduled for November 2026, in Bhubaneswar. The teams are Hockey India's member units, mostly state associations, so the matchups are Punjab against Haryana or Odisha against Karnataka rather than club sides."
+    ],
+    "added": [
+     "This is the domestic title, and the rivalries are deep ones. The Hockey India Senior Men's National Championships was scheduled for November 2026 in Bhubaneswar. The teams are Hockey India's member units, mostly state associations, so the matchups are Punjab against Haryana or Odisha against Karnataka rather than club sides."
+    ]
    }
   ]
  },
@@ -3651,6 +4006,25 @@
     ],
     "added": [
      "Udayagiri, the larger of the two hills, is where you'll spend most of your time. Cave 1, Rani Gumpha (\"Queen's Cave\"), is the showpiece — a double-storeyed excavation wrapped in relief carvings of battle scenes, elopements, and courtly processions, its pillared verandas still legible after two millennia of wear. Cave 14, Hathi Gumpha (\"Elephant Cave\"), carries a long Prakrit inscription attributed to King Kharavela of the Mahameghavahana dynasty, one of the most important early historical inscriptions in eastern India — even if you can't read the script, a guide or the on-site signage will walk you through what it records."
+    ]
+   }
+  ]
+ },
+ "bilbao-guggenheim-museum-bilbao": {
+  "steps": [
+   {
+    "from": "6e5f5fecd15c",
+    "to": "05c02b4cf665",
+    "at": "2026-12-19T18:43:24.421Z",
+    "removed": [
+     "You see it before you understand it. Walking along the Nervión River, the building unfolds in curved sheets of titanium that catch the light differently every few steps, silver-grey under cloud, almost gold at sunset. Frank Gehry's structure, finished in 1997, isn't just a container for art; it's the reason Bilbao stopped being a rust-belt shipping city and became a destination in its own right.",
+     "Note that many Guggenheim branches, including this one, typically close on Mondays outside peak season. Check the current calendar before you plan around it.",
+     "Buy timed-entry tickets online rather than queuing at the door; the museum sells a set number of walk-up tickets each day and they can run out by midday in high season. Almost everyone pays by card or via the museum's app (cash is accepted but card is faster through the gates. There's no tipping expected inside. If you only want the exterior and sculptures, you don't need a ticket at all) locals and regular visitors often just walk the riverside path in the evening when the building is floodlit, which is free and, some say, more atmospheric than daytime."
+    ],
+    "added": [
+     "You see it before you understand it. Walking along the Nervión River, the building unfolds in curved sheets of titanium that catch the light differently every few steps, silver-grey under cloud, almost gold at sunset. Frank Gehry's structure, finished in 1997, is the reason Bilbao stopped being a rust-belt shipping city and became a destination in its own right.",
+     "Note that opening days can vary by season. Check the current calendar before you plan around it.",
+     "Buy timed-entry tickets online rather than queuing at the door; the museum sells a set number of walk-up tickets each day and they can run out by midday in high season. Almost everyone pays by card or via the museum's app (cash is accepted but card is faster through the gates; there's no tipping expected inside, and if you only want the exterior and sculptures, you don't need a ticket at all). Locals and regular visitors often just walk the riverside path in the evening when the building is floodlit, which is free and, some say, more atmospheric than daytime."
     ]
    }
   ]
@@ -3889,6 +4263,21 @@
    }
   ]
  },
+ "bohol-philippine-tarsier-sanctuary": {
+  "steps": [
+   {
+    "from": "42f9b2c70f8a",
+    "to": "8474f8082c3f",
+    "at": "2026-12-19T18:43:24.422Z",
+    "removed": [
+     "Never use flash photography or try to touch a tarsier, even if a guide seems relaxed about it (the animals can die from acute stress, and the sanctuary's rules exist because of past incidents at less careful facilities elsewhere on the island. The most common tourist mistake is confusing this sanctuary with roadside \"tarsier viewing\" stalls closer to Loboc) if you want the reserve model with genuine forest habitat, confirm you're headed specifically to Corella. Wear closed shoes; the path is dirt and can be uneven or muddy after rain."
+    ],
+    "added": [
+     "Never use flash photography or try to touch a tarsier, even if a guide seems relaxed about it (the animals can die from acute stress, and the sanctuary's rules exist because of past incidents at less careful facilities elsewhere on the island). The most common tourist mistake is confusing this sanctuary with roadside \"tarsier viewing\" stalls closer to Loboc; if you want the reserve model with genuine forest habitat, confirm you're headed specifically to Corella. Wear closed shoes; the path is dirt and can be uneven or muddy after rain."
+    ]
+   }
+  ]
+ },
  "bohol-punta-cruz-watchtower": {
   "steps": [
    {
@@ -3915,6 +4304,23 @@
     ],
     "added": [
      "- Quietest: 2pm–3pm, both weekdays and weekends\n- Busiest: weekends, outside that 2pm–3pm window\n- Best plan: arrive right at 10am opening, or return in the 2pm lull"
+    ]
+   }
+  ]
+ },
+ "bologna-basilica-of-san-domenico": {
+  "steps": [
+   {
+    "from": "669e120d740f",
+    "to": "340daac5672b",
+    "at": "2026-12-19T18:43:24.423Z",
+    "removed": [
+     "Saint Dominic, founder of the Dominican order, died in Bologna in 1221, and his remains rest here in the Arca di San Domenico, the tomb-shrine that is the reason art historians make the detour. It's a genuinely collaborative Renaissance project: Nicola Pisano designed the base in the 1260s, Nicolò dell'Arca added the upper sculptural crown in the 1470s (his name literally comes from this commission), and a young Michelangelo (barely 20 years old, freshly arrived in Bologna) carved three of the figures around 1494, including a kneeling angel holding a candlestick.",
+     "Beyond the tomb, the church holds a run of side chapels dense with paintings, carved choir stalls with intricate wood inlay in the sacristy area, and a bell tower that has leaned slightly for centuries, one of several tilted towers scattered across Bologna alongside the famous Asinelli and Garisenda."
+    ],
+    "added": [
+     "Saint Dominic, founder of the Dominican order, died in Bologna in 1221, and his remains rest here in the Arca di San Domenico, the tomb-shrine that is the reason art historians make the detour. It's a genuinely collaborative Renaissance project: Nicola Pisano designed the base in the 1260s, Nicolò dell'Arca added the upper sculptural crown in the 1470s (his name literally comes from this commission), and a young Michelangelo (barely 20 years old, freshly arrived in Bologna) carved a number of the figures, including a kneeling angel holding a candlestick.",
+     "Beyond the tomb, the church holds a run of side chapels dense with paintings, carved choir stalls with intricate wood inlay in the sacristy area, and a bell tower that has stood slightly askew for centuries, one of several tilted towers scattered across Bologna alongside the famous Asinelli and Garisenda."
     ]
    }
   ]
@@ -3948,6 +4354,36 @@
      "Italy has a strong Davis Cup tradition, and home ties in Italy typically draw full, noisy stands.",
      "The ITF is the organiser of the Davis Cup and of the Finals in Bologna.",
      "Davis Cup Finals tickets are usually sold per session, and one session normally covers one full tie. The 2026 schedule placed the quarterfinals across the early days and the semifinals and final at the weekend. Those weekend seats are typically the most sought after. Fans following one nation often buy a quarterfinal ticket and add later rounds as their team advances."
+    ]
+   }
+  ]
+ },
+ "bolzano-boclassic-bolzano-new-year-s-eve-run": {
+  "steps": [
+   {
+    "from": "607fad2b824c",
+    "to": "9b11ebebe5f3",
+    "at": "2026-12-19T18:43:24.424Z",
+    "removed": [
+     "The 52nd edition is dated December 31, 2026. The start and finish are at Piazza Walther, and the whole route stays inside Bolzano's historic centre."
+    ],
+    "added": [
+     "BOclassic takes place every December 31. The start and finish are at Piazza Walther, and the whole route stays inside Bolzano's historic centre."
+    ]
+   }
+  ]
+ },
+ "boracay-i-love-boracay": {
+  "steps": [
+   {
+    "from": "1440b23b466f",
+    "to": "6f493e280849",
+    "at": "2026-12-19T18:43:24.425Z",
+    "removed": [
+     "The address places it in Malay, Aklan (the municipality on Panay Island that administers Boracay, reachable via Caticlan (Godofredo P. Ramos Airport, code MPH) or the slightly farther Kalibo International Airport. From either airport, it's a short tricycle or van ride to the Caticlan jetty port, then a five-to-ten-minute boat crossing to Boracay's Cagban or Tabon jetty. From the jetty, tricycles are the standard way to get around the island) flag one down or ask your hotel to arrange a ride, since there's no fixed public bus route."
+    ],
+    "added": [
+     "The address places it in Malay, Aklan—the municipality on Panay Island that administers Boracay, reachable via Caticlan (Godofredo P. Ramos Airport, code MPH) or the slightly farther Kalibo International Airport. From either airport, it's a short tricycle or van ride to the Caticlan jetty port, then a five-to-ten-minute boat crossing to Boracay's Cagban or Tabon jetty. From the jetty, tricycles are the standard way to get around the island; flag one down or ask your hotel to arrange a ride, since there's no fixed public bus route."
     ]
    }
   ]
@@ -4279,6 +4715,17 @@
     "added": [
      "The date is Tuesday, December 1, 2026. Ed Sheeran brings a stadium show to Estadio Huracán in Buenos Aires, and FINNEAS opens as the guest act. That's the core lineup for the night."
     ]
+   },
+   {
+    "from": "b135959daa22",
+    "to": "5bf2c73674b6",
+    "at": "2026-12-19T18:43:24.426Z",
+    "removed": [
+     "Film fans may know it already. The long stadium sequence in *El secreto de sus ojos*, the Argentine film that won the Oscar for Best Foreign Language Film, was shot here. Huracán's emblem is a hot-air balloon, which is why the club is nicknamed \"El Globo\". You'll see the balloon painted on walls for blocks around."
+    ],
+    "added": [
+     "Film fans may know it already. The long stadium sequence in *The Secret in Their Eyes*, the Argentine film that won the Oscar for Best Foreign Language Film, was shot here. Huracán's emblem is a hot-air balloon, which is why the club is nicknamed \"El Globo\". You'll see the balloon painted on walls for blocks around."
+    ]
    }
   ]
  },
@@ -4335,6 +4782,17 @@
     "added": [
      "On weekends, aim for 10am–11am, which is the quietest window. Try not to arrive between 2pm and 6pm on Saturday or Sunday. By then families and strollers have filled the main paths and the greenhouse gets crowded. Weekday mornings tend to be quieter too. They follow the city's work rhythm rather than the forecast."
     ]
+   },
+   {
+    "from": "6b8303c46d62",
+    "to": "5e58baf9ceec",
+    "at": "2026-12-19T18:43:24.427Z",
+    "removed": [
+     "On weekends, aim for 10am–11am, which is the quietest window. Try not to arrive between 2pm and 6pm on Saturday or Sunday. By then families and strollers have filled the main paths and the greenhouse gets crowded. Weekday mornings tend to be quieter too. They follow the city's work rhythm rather than the forecast."
+    ],
+    "added": [
+     "On weekends, aim for 10am–11am, which is the quietest window. Try not to arrive between 2pm and 6pm on Saturday or Sunday. By then families and strollers have filled the main paths and the greenhouse gets crowded. Weekday mornings tend to be quieter too, since visitor numbers follow the city's work rhythm rather than the weather."
+    ]
    }
   ]
  },
@@ -4353,6 +4811,21 @@
    }
   ]
  },
+ "buenos-aires-karol-g-tropicoqueta-tour": {
+  "steps": [
+   {
+    "from": "8ce10907e600",
+    "to": "6aaf24c2e8a9",
+    "at": "2026-12-19T18:43:24.428Z",
+    "removed": [
+     "People say \"entrada\" for ticket and \"recital\" for concert. \"¿Por dónde es la puerta…?\" gets you pointed toward your gate by any steward."
+    ],
+    "added": [
+     "People say \"entrada\" for ticket and \"recital\" for concert. Asking \"Where's the gate?\" gets you pointed toward your gate by any steward."
+    ]
+   }
+  ]
+ },
  "buenos-aires-las-guardianas-k-pop-concert": {
   "steps": [
    {
@@ -4364,6 +4837,21 @@
     ],
     "added": [
      "- **Ordering by the slice:** at Güerrín, eating standing at the counter is the quicker option if you're short on time before the show.\n- **Tipping:** in sit-down restaurants, leaving about 10% in cash is normal. Card machines don't always offer a way to add a tip.\n- **Dinner hours:** porteños eat late. Fans often have a quick slice before the show and a proper dinner afterwards."
+    ]
+   }
+  ]
+ },
+ "buenos-aires-maria-becerra-en-buenos-aires": {
+  "steps": [
+   {
+    "from": "a7e6d82b2de5",
+    "to": "1204de3ab4e4",
+    "at": "2026-12-19T18:43:24.429Z",
+    "removed": [
+     "The February 6 show is a sold-out date. February 7 is the second night, added on top of the original show. If you are travelling in for the concert, the second date is the one with seats to sell."
+    ],
+    "added": [
+     "February 7 is the second night, added on top of the original show. If you are travelling in for the concert, check the official ticket links to see which date still has seats to sell."
     ]
    }
   ]
@@ -4437,6 +4925,17 @@
      "Sunday 29 November was also market day in San Telmo. The Feria de San Telmo stretches along Calle Defensa with antiques, leather and street performers. It made an easy morning out before the festival's second day.",
      "Many visitors add a few days in the city on either side of a festival. These sights are close to the main hotel areas:",
      "Each one fills a morning without much travel. That leaves the afternoon free for a nap before a festival's gates open."
+    ]
+   },
+   {
+    "from": "265eaa5a5d4d",
+    "to": "dafbc0779ca9",
+    "at": "2026-12-19T18:43:24.430Z",
+    "removed": [
+     "Here are the core facts for this edition:"
+    ],
+    "added": [
+     "Here are the facts for this edition:"
     ]
    }
   ]
@@ -4829,6 +5328,23 @@
      "During a ceremony or dance, onlookers keep to the edges and leave the front to the people taking part. Asking before photographing performers up close is the polite custom.",
      "Pemuteran is too far for a day trip from the south. Visitors to a multi-day event here usually stay in the village throughout, often adding a day or two for Menjangan. Accommodation ranges from simple homestays on the back lanes to dive resorts on the beach. Lovina offers more choice, though it means a drive each day.",
      "November falls at the start of Bali's wet season. The northwest is generally one of the drier parts of the island, but afternoon showers are possible, and a light rain layer and a dry bag for phones are standard kit here."
+    ]
+   }
+  ]
+ },
+ "bunol-posada-venta-pilar": {
+  "steps": [
+   {
+    "from": "00f61fb75d61",
+    "to": "6d05358997a9",
+    "at": "2026-12-19T18:43:24.431Z",
+    "removed": [
+     "The kitchen leans into Valencian tradition rather than reinventing it. Look for arroz al horno (rice baked in a shallow terracotta dish with chickpeas, potato, and pork, finished with a dome of golden crust) alongside stews built on local game and the cured hams and cheeses that show up on nearly every table as a starter. Portions are generous rather than composed for a photo.",
+     "Book a table if you're coming for lunch on a weekend or anywhere near festival dates. This is a well-known address, not an undiscovered one, and walk-ins can mean a wait. Spanish lunch service runs late by international standards, generally not filling up until 2pm or later, so arriving right at 1pm often gets you a calmer room and quicker attention from staff."
+    ],
+    "added": [
+     "The kitchen leans into Valencian tradition rather than reinventing it. Look for arroz al horno alongside stews built on local game and the cured hams and cheeses that show up on nearly every table as a starter. Portions are generous rather than composed for a photo.",
+     "Book a table if you're coming for lunch on a weekend or anywhere near festival dates. This is a well-known address, not an undiscovered one, and walk-ins can mean a wait. Spanish lunch service runs late by international standards, so arriving earlier can mean a calmer room and quicker attention from staff."
     ]
    }
   ]
@@ -5291,6 +5807,21 @@
    }
   ]
  },
+ "cairo-meltdown-lullaby-anyma-at-cairo-jazz-club": {
+  "steps": [
+   {
+    "from": "8cec15d66e42",
+    "to": "392d18d2fe89",
+    "at": "2026-12-19T18:43:24.432Z",
+    "removed": [
+     "- **Dress smart-casual or darker.** Most of the crowd wears black, which suits an Afterlife-style night. Beachwear and sportswear look out of place.\n- **Carry Egyptian pounds as well as a card.** Cards are common in Cairo venues, but cash is the reliable backup at the bar and for tipping.\n- **Tip bar staff.** Leaving a little extra on top of the bill is standard practice in Egypt.\n- **Dress for the cold.** January nights in Cairo get cold, often down toward 10°C, so people bring a jacket for the queue and the ride home."
+    ],
+    "added": [
+     "- **Dress smart-casual or darker.** Most of the crowd wears black, which suits an Afterlife-style night. Beachwear and sportswear look out of place.\n- **Carry Egyptian pounds as well as a card.** Cards are common in Cairo venues, but cash is the reliable backup at the bar and for tipping.\n- **Tip bar staff.** Leaving a little extra on top of the bill is standard practice in Egypt.\n- **Dress for the cold.** January nights in Cairo get cold, so people bring a jacket for the queue and the ride home."
+    ]
+   }
+  ]
+ },
  "cairo-saladin-citadel": {
   "steps": [
    {
@@ -5444,6 +5975,23 @@
    }
   ]
  },
+ "cancun-mumma-rooftop-bar": {
+  "steps": [
+   {
+    "from": "932ec927209b",
+    "to": "267f72d737d0",
+    "at": "2026-12-19T18:43:24.433Z",
+    "removed": [
+     "The doors currently open at 11am every day. That makes MUMMA a daytime rooftop as much as a nightspot, which is the quirk worth planning around.",
+     "It's also a sensible stop on a travel day. Downtown is where the long-distance buses leave from, and a few hours on a roof beats a plastic chair in a terminal. Check the menu on arrival for what the grill is serving that day."
+    ],
+    "added": [
+     "The doors open at 11am every day. That makes MUMMA a daytime rooftop as much as a nightspot, which is the quirk worth planning around.",
+     "It's also a sensible stop on a travel day. Downtown is where the long-distance buses leave from, and a few hours on a roof beats a plastic chair in a terminal."
+    ]
+   }
+  ]
+ },
  "causeway-bay-east-coast-park-precinct": {
   "steps": [
    {
@@ -5508,6 +6056,32 @@
     "added": [
      "- **Novena masses** fill the basilica's open-air pilgrim centre every day in the run-up to the feast.\n- **The Walk with Jesus**, a pre-dawn foot procession through downtown streets, traditionally opens the main weekend.\n- **The fluvial procession** carries the image by boat across the Mactan Channel on the Saturday before the feast.\n- **The grand parade and ritual showcase** traditionally fall on the festival's final Sunday."
     ]
+   },
+   {
+    "from": "6b1cf12f3738",
+    "to": "194b45b8b598",
+    "at": "2026-12-19T18:43:24.434Z",
+    "removed": [
+     "Downtown is the festival's anchor. The basilica sits next to Magellan's Cross, a short walk from Colon Street and Plaza Independencia. The parade route links that core with the competition venue, which changes from year to year."
+    ],
+    "added": [
+     "Downtown is the festival's anchor. The basilica sits next to Magellan's Cross, a short walk from Colon Street and Plaza Independencia. The parade route links that core with the competition venue."
+    ]
+   }
+  ]
+ },
+ "cebu-sirao-garden": {
+  "steps": [
+   {
+    "from": "b9185797af61",
+    "to": "a9e2b4179fba",
+    "at": "2026-12-19T18:43:24.435Z",
+    "removed": [
+     "It earned the nickname \"Little Amsterdam\" for its rows of celosia (cockscomb), marigolds, and sunflowers, planted in bands of magenta, orange, and yellow that curve along the contours of the slope. With a 4.3 rating across roughly 3,670 reviews, it's firmly on the Cebu tourist circuit, not a secret, but still a genuinely photogenic stop if you go in with the right expectations."
+    ],
+    "added": [
+     "It earned the nickname \"Little Amsterdam\" for its rows of celosia (cockscomb), marigolds, and sunflowers, planted in bands of magenta, orange, and yellow that curve along the contours of the slope. With a 4.3 rating across many online reviews, it's firmly on the Cebu tourist circuit, not a secret, but still a genuinely photogenic stop if you go in with the right expectations."
+    ]
    }
   ]
  },
@@ -5522,6 +6096,36 @@
     ],
     "added": [
      "This is one of Hong Kong's busiest sights, and the queue is the part most visitors complain about. A few things help:"
+    ]
+   }
+  ]
+ },
+ "chamonix-grand-balcon-nord-chamonix": {
+  "steps": [
+   {
+    "from": "652b076f08a2",
+    "to": "d75099c10cd9",
+    "at": "2026-12-19T18:43:24.436Z",
+    "removed": [
+     "At weekends, try not to start between 7am and 8am, when the forecast shows the trail at its busiest. The calmest weekend window is 6pm–11pm. By then the lifts and the Montenvers train have normally stopped running, so an evening walk means going down on foot and carrying a headtorch. In good light it is a beautiful walk, but it suits only experienced hikers."
+    ],
+    "added": [
+     "At weekends, try not to start between 7am and 8am, when the first cable cars unload and the trail is at its busiest. The calmest weekend window is 6pm–11pm. By then the lifts and the Montenvers train have normally stopped running, so an evening walk means going down on foot and carrying a headtorch. In good light it is a beautiful walk, but it suits only experienced hikers."
+    ]
+   }
+  ]
+ },
+ "chandigarh-quick-style-india-tour-2026": {
+  "steps": [
+   {
+    "from": "d38f5e8bbfb6",
+    "to": "e5bc193d54c2",
+    "at": "2026-12-19T18:43:24.436Z",
+    "removed": [
+     "Venue, showtime and ticket price were never made public for the Chandigarh date. Tour dates shift, cities get added or dropped, and ticketing details usually land only a few weeks out. Resale listings for a tour this hyped were a real risk, and tickets were sold only through Quick Style's named authorized ticketing partner."
+    ],
+    "added": [
+     "Venue, showtime and ticket price were never made public for the Chandigarh date. Tour dates shift, cities get added or dropped, and ticketing details usually land only a few weeks out. Resale listings for a tour this hyped were a real risk, and tickets were best bought only through Quick Style's official, authorized ticketing partners."
     ]
    }
   ]
@@ -5708,6 +6312,21 @@
     ],
     "added": [
      "The city has a long record with the sport. The men's ATP Chennai Open was held here every year from 1997 to 2017, then moved to Pune. The women's event arrived later, typically played at the WTA 250 tier, the level where rising players and seasoned regulars often meet in the same draw."
+    ]
+   }
+  ]
+ },
+ "chiang-mai-charming-chiang-mai-flower-festival": {
+  "steps": [
+   {
+    "from": "623b77ae8a39",
+    "to": "38eb4ded35b7",
+    "at": "2026-12-19T18:43:24.437Z",
+    "removed": [
+     "The dates for this edition are November 27, 2026 to January 3, 2027, with the garden open every day of the festival. Daily hours are 7:30am–11pm, which leaves room for both a breakfast-time walk and a late visit after dinner."
+    ],
+    "added": [
+     "The dates for this edition are November 27, 2026 to January 3, 2027, with the garden open every day of the festival. The garden is open daily from morning until late in the evening, which leaves room for both a breakfast-time walk and a late visit after dinner."
     ]
    }
   ]
@@ -5946,6 +6565,21 @@
     ],
     "added": [
      "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself spans 184 acres, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool, worth a look if the weather's decent and you want to extend the visit."
+    ]
+   }
+  ]
+ },
+ "chicago-navy-pier": {
+  "steps": [
+   {
+    "from": "17fc439ce5f1",
+    "to": "1fe5091876a1",
+    "at": "2026-12-19T18:43:24.438Z",
+    "removed": [
+     "You feel the shift before you even reach the entrance (the crowd thickens, the lake wind picks up, and the skyline suddenly opens up behind you as Lake Michigan spreads out to the horizon. Navy Pier juts nearly a mile out into the water, and it's less a single attraction than a small self-contained district: fairground rides, a stained-glass museum, formal gardens, restaurants, a marina full of tour boats, and) most evenings from Memorial Day through Labor Day, fireworks that light up over the water."
+    ],
+    "added": [
+     "You feel the shift before you even reach the entrance: the crowd thickens, the lake wind picks up, and the skyline suddenly opens up behind you as Lake Michigan spreads out to the horizon. Navy Pier juts nearly a mile out into the water, and it's less a single attraction than a small self-contained district: fairground rides, a stained-glass museum, formal gardens, restaurants, a marina full of tour boats, and most evenings from Memorial Day through Labor Day, fireworks that light up over the water."
     ]
    }
   ]
@@ -6607,6 +7241,17 @@
     "added": [
      "The season lasts a little over five weeks, with one gap. The market closes on **Totensonntag (November 22)**, the Protestant day of remembrance for the dead, when German Christmas markets traditionally stay shut. It reopens the following day and keeps trading until December 23."
     ]
+   },
+   {
+    "from": "6592b0ba381d",
+    "to": "0852616a515e",
+    "at": "2026-12-19T18:43:24.439Z",
+    "removed": [
+     "Glühwein comes in a ceramic mug, and you pay a deposit (*Pfand*) on top of the drink. Return the mug to get the deposit back, as is standard practice at German Christmas markets. Or you can keep the mug: each market prints its own design, and many people take one home as a souvenir."
+    ],
+    "added": [
+     "Glühwein comes in a ceramic mug, and you pay a deposit (*Pfand*) on top of the drink. Return the mug to get the deposit back. Or you can keep the mug: each market prints its own design, and many people take one home as a souvenir."
+    ]
    }
   ]
  },
@@ -6875,6 +7520,36 @@
    }
   ]
  },
+ "damyang-juknokwon": {
+  "steps": [
+   {
+    "from": "11f7f5014cc2",
+    "to": "569c43473b7b",
+    "at": "2026-12-19T18:43:24.439Z",
+    "removed": [
+     "You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze. Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths) Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them, that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up."
+    ],
+    "added": [
+     "You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze). Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths — Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them — that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up."
+    ]
+   }
+  ]
+ },
+ "davao-people-s-park": {
+  "steps": [
+   {
+    "from": "23b6448daede",
+    "to": "25b793cb36ad",
+    "at": "2026-12-19T18:43:24.440Z",
+    "removed": [
+     "The park sits in Poblacion District, Davao's old downtown core, close to Rizal Park and San Pedro Cathedral, both walkable in under ten minutes. If you're coming from Davao International Airport, it's roughly a 20-25 minute taxi or Grab ride depending on traffic. From most hotels in the downtown or Bolton Street area, you can simply walk. Jeepneys running through downtown Davao will drop you within a block or two of J."
+    ],
+    "added": [
+     "The park sits in Poblacion District, Davao's old downtown core, close to Rizal Park and San Pedro Cathedral, both within easy walking distance. If you're coming from Davao International Airport, it's roughly a 20-25 minute taxi or Grab ride depending on traffic. From most hotels in the downtown or Bolton Street area, you can simply walk. Jeepneys running through downtown Davao will drop you within a block or two of the park."
+    ]
+   }
+  ]
+ },
  "davao-philippine-eagle-center": {
   "steps": [
    {
@@ -7118,6 +7793,17 @@
     ],
     "added": [
      "Coca-Cola Arena is Dubai's largest indoor, air-conditioned arena, holding up to roughly 17,000 people. For a concert, the floor in front of the stage is usually standing or seated depending on the show's layout. Tiered seating rises around it on the other three sides."
+    ]
+   },
+   {
+    "from": "afb7797b8bc0",
+    "to": "e9415e2ddaf0",
+    "at": "2026-12-19T18:43:24.441Z",
+    "removed": [
+     "Atif Aslam played Coca-Cola Arena on Friday, November 27, 2026. He has performed in Dubai many times before, and his shows here have a reputation for drawing big crowds."
+    ],
+    "added": [
+     "Atif Aslam is set to play Coca-Cola Arena on Friday, November 27, 2026. He has performed in Dubai many times before, and his shows here have a reputation for drawing big crowds."
     ]
    }
   ]
@@ -7489,6 +8175,21 @@
    }
   ]
  },
+ "dusseldorf-wtt-feeder-dusseldorf": {
+  "steps": [
+   {
+    "from": "562bf889607c",
+    "to": "9824c43d1784",
+    "at": "2026-12-19T18:43:24.442Z",
+    "removed": [
+     "February in the Rhineland is cold and grey, with short days and frequent drizzle. The Carnival street parades in 2027 fall in early February, so the city is back to its everyday pace by tournament week."
+    ],
+    "added": [
+     "February in the Rhineland is cold and grey, with short days and frequent drizzle. Carnival season in the region typically wraps up earlier in the month, so the city tends to be back to its everyday pace by tournament week."
+    ]
+   }
+  ]
+ },
  "edinburgh-2026-scottish-open-snooker": {
   "steps": [
    {
@@ -7585,6 +8286,17 @@
     "added": [
      "- **Cafés open on Sunday mornings**, but many shops stay shut, so runners usually buy gels and breakfast supplies on Saturday.\n- **Cards and contactless payment** are accepted almost everywhere, including bars. Tipping is small and optional: rounding up is normal.\n- **Lunch starts late.** Restaurants tend to fill up later in the afternoon rather than at noon.\n- **Don't step into the road** to hand runners things. Supporters stay behind the barriers and leave the course to the official aid stations."
     ]
+   },
+   {
+    "from": "f7d3ba0d1239",
+    "to": "485be6fd49bf",
+    "at": "2026-12-19T18:43:24.442Z",
+    "removed": [
+     "- **Cafés open on Sunday mornings**, but many shops stay shut, so runners usually buy gels and breakfast supplies on Saturday.\n- **Cards and contactless payment** are accepted almost everywhere, including bars. Tipping is small and optional: rounding up is normal.\n- **Lunch starts late.** Restaurants tend to fill up later in the afternoon rather than at noon.\n- **Don't step into the road** to hand runners things. Supporters stay behind the barriers and leave the course to the official aid stations."
+    ],
+    "added": [
+     "- **Many shops stay shut on Sunday mornings**, so runners usually buy gels and breakfast supplies on Saturday.\n- **Cards and contactless payment** are accepted almost everywhere, including bars. Tipping is small and optional: rounding up is normal.\n- **Lunch starts late.** Restaurants tend to fill up later in the afternoon rather than at noon.\n- **Don't step into the road** to hand runners things. Supporters stay behind the barriers and leave the course to the official aid stations."
+    ]
    }
   ]
  },
@@ -7643,6 +8355,19 @@
      "- **One spot is usually best.** Crossing the course is restricted, and the bridges over the Arno turn into bottlenecks.\n- **Lungarno embankments** give long sightlines and more space than the narrow streets.\n- **The finish is the hardest place to see a runner pass.** Piazza Santa Croce is typically the most crowded place on the course, so supporters often watch earlier and then walk over to meet them.",
      "Trattorie near Santa Croce and across the river in Oltrarno serve classic Tuscan dishes and tend to fill with runners on marathon evening. The Uffizi is close by, and its tickets are sold separately and in advance."
     ]
+   },
+   {
+    "from": "d5d4f3ee65d4",
+    "to": "3a5a3aac7803",
+    "at": "2026-12-19T18:43:24.443Z",
+    "removed": [
+     "Florentines don't shout \"go\". They yell **\"Dai!\"** or **\"Vai!\"**, and often add \"forza\" for runners who are visibly fading. Where a race allows names on bibs, strangers will shout them at the runners.",
+     "Coffee works the local way. At a bar you drink espresso standing at the counter, and many places ask you to pay at the cassa (till) first and then hand over the receipt. Sitting at a table can cost more."
+    ],
+    "added": [
+     "Florentines don't shout \"go\". They yell **\"Coraggio!\"** or **\"Vai!\"**, and often add \"forza\" for runners who are visibly fading. Where a race allows names on bibs, strangers will shout them at the runners.",
+     "Coffee works the local way. At a bar you drink espresso standing at the counter, and many places have their own system for paying and ordering, which can take newcomers by surprise. Sitting at a table can cost more."
+    ]
    }
   ]
  },
@@ -7689,6 +8414,17 @@
     "added": [
      "For runners, that means a gift: an extra hour in bed before a morning start. It was also a trap. Phones update themselves. A hotel-room alarm clock or an older watch may not.",
      "For runners, the \"ticket\" was a race entry, sold through the official registration platform. Entries came in different categories, with any relay or shorter-distance options priced separately, and the entry fee is shown on the registration page. Big autumn marathons in Europe can fill up well ahead of race day."
+    ]
+   },
+   {
+    "from": "e04413963d5b",
+    "to": "b58789783005",
+    "at": "2026-12-19T18:43:24.443Z",
+    "removed": [
+     "For runners, that means a gift: an extra hour in bed before a morning start. It was also a trap. Phones update themselves. A hotel-room alarm clock or an older watch may not."
+    ],
+    "added": [
+     "For runners, that means a gift: an extra hour in bed before a morning start. It can also cause confusion. Phones update themselves. A hotel-room alarm clock or an older watch may not."
     ]
    }
   ]
@@ -7842,6 +8578,21 @@
    }
   ]
  },
+ "franz-josef-minnehaha-walk": {
+  "steps": [
+   {
+    "from": "71cc0861485e",
+    "to": "56ce68d61145",
+    "at": "2026-12-19T18:43:35.241Z",
+    "removed": [
+     "On weekends it's usually quietest between 9pm and 10pm, which suits glow-worm viewing well. Try to avoid 8am–9am, 10am–9pm and 10pm–11pm on weekends. Those are the typical busy windows, and a small group with torches on can wash out a whole bank."
+    ],
+    "added": [
+     "On weekends it's usually quietest between 9pm and 10pm, which suits glow-worm viewing well. Try to avoid the hours either side of that window on weekends. Those are the typical busy windows, and a small group with torches on can wash out a whole bank."
+    ]
+   }
+  ]
+ },
  "franz-josef-westland-tai-poutini-national-park": {
   "steps": [
    {
@@ -7864,6 +8615,17 @@
     ],
     "added": [
      "Weekends are calmest from 8am to 9am and from 4pm to 5pm. On Sunday that morning window starts at 8:30. Try not to turn up between 9am and 4pm on a Saturday or Sunday. That is when the valley car parks fill and the tracks get busy. No weekday quiet hours are forecast, but going early is still a sensible default."
+    ]
+   },
+   {
+    "from": "3a70229a4c69",
+    "to": "acb5806618cd",
+    "at": "2026-12-19T18:44:06.484Z",
+    "removed": [
+     "Weekends are calmest from 8am to 9am and from 4pm to 5pm. On Sunday that morning window starts at 8:30. Try not to turn up between 9am and 4pm on a Saturday or Sunday. That is when the valley car parks fill and the tracks get busy. No weekday quiet hours are forecast, but going early is still a sensible default."
+    ],
+    "added": [
+     "Weekends are calmest from 8am to 9am and from 4pm to 5pm. On Sunday that morning window starts at 8:30. Try not to turn up between 9am and 4pm on a Saturday or Sunday, when the valley car parks fill and the tracks get busy. No weekday quiet hours are forecast, but going early is still a sensible default."
     ]
    }
   ]
@@ -7890,6 +8652,17 @@
     ],
     "added": [
      "Weekdays are generally quiet. Weekends are calmer too, outside that 11am to 4pm peak. Opening hours and tour times change with the season, so check the official site before you go."
+    ]
+   },
+   {
+    "from": "a8b107c696d1",
+    "to": "cf10eab44007",
+    "at": "2026-12-19T18:44:21.210Z",
+    "removed": [
+     "Tours are the main way to see the prison, and each one covers a different part of it. The editorial summary mentions interactive exhibits on convict life and a café. Most people come for the guided routes, though:"
+    ],
+    "added": [
+     "Tours are the main way to see the prison, and each one covers a different part of it. Most people come for the guided routes, though:"
     ]
    }
   ]

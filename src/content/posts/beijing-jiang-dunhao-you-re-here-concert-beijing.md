@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Saturday, January 9, at seven
 
 The Beijing date sits in the dead of winter. It is Saturday, January 9, 2027, with a 19:00 start, at the Bloomage Biotech BIOHYALUX ECM Center. The tour carries the Chinese title 你来啦 (nǐ lái la), which is printed on tickets and posters.
@@ -73,7 +72,7 @@ Fans from other cities usually stay along Line 1. Gongzhufen and Military Museum
 
 ## Damai, ID cards and the door
 
-Damai is the ticketing platform for this concert. Its sale date was December 4 at 10:00, and the listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document.
+Damai is the ticketing platform for this concert. Tickets go on sale there, and the listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document.
 
 For a foreign fan, the document is the passport. Visitors without a Chinese ID usually register on Damai with their passport details and bring that same passport to the venue. A screenshot or a photocopy is a risk not worth taking. Resale through unofficial channels is the usual way people end up with a ticket in someone else's name, and that ticket can be refused at the door.
 

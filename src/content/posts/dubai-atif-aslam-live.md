@@ -44,7 +44,7 @@ draft: false
 ---
 ## The night and the voice
 
-Atif Aslam played Coca-Cola Arena on Friday, November 27, 2026. He has performed in Dubai many times before, and his shows here have a reputation for drawing big crowds.
+Atif Aslam is set to play Coca-Cola Arena on Friday, November 27, 2026. He has performed in Dubai many times before, and his shows here have a reputation for drawing big crowds.
 
 Few South Asian singers have that kind of pull in the city. He started with the Jal-era hit "Aadat", then moved on to Bollywood soundtracks: "Tere Bin", "Pehli Nazar Mein", "Jeena Jeena", "Dil Diyan Gallan", "Tera Hone Laga Hoon". His Coke Studio "Tajdar-e-Haram" reached a huge audience of its own. No setlist was announced in advance, but that's the songbook the crowd knows by heart.
 

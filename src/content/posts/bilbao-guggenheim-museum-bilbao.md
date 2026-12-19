@@ -81,10 +81,9 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'
 ---
-
 ## Why go
 
-You see it before you understand it. Walking along the Nervión River, the building unfolds in curved sheets of titanium that catch the light differently every few steps, silver-grey under cloud, almost gold at sunset. Frank Gehry's structure, finished in 1997, isn't just a container for art; it's the reason Bilbao stopped being a rust-belt shipping city and became a destination in its own right.
+You see it before you understand it. Walking along the Nervión River, the building unfolds in curved sheets of titanium that catch the light differently every few steps, silver-grey under cloud, almost gold at sunset. Frank Gehry's structure, finished in 1997, is the reason Bilbao stopped being a rust-belt shipping city and became a destination in its own right.
 
 Locals still call the phenomenon "the Bilbao effect," and standing under the museum's soaring atrium, its glass panes throwing lattices of shadow across the floor, you get why urban planners around the world tried to copy it.
 
@@ -104,10 +103,10 @@ Outside is half the experience. Jeff Koons's "Puppy," a 43-foot West Highland te
 
 As one of the most-visited museums in Spain, the Guggenheim gets genuinely crowded, especially cruise-ship days when Bilbao's port brings in coach groups by mid-morning. Aim for right at opening or the last couple of hours before closing on a weekday, when gallery light is softer and the atrium isn't full of tour groups clustering around guides. Avoid arriving between late morning and early afternoon on weekends if you can. That's when the ticket hall and cloakroom queues stack up.
 
-Note that many Guggenheim branches, including this one, typically close on Mondays outside peak season. Check the current calendar before you plan around it.
+Note that opening days can vary by season. Check the current calendar before you plan around it.
 
 ## How to visit like a local
 
-Buy timed-entry tickets online rather than queuing at the door; the museum sells a set number of walk-up tickets each day and they can run out by midday in high season. Almost everyone pays by card or via the museum's app (cash is accepted but card is faster through the gates. There's no tipping expected inside. If you only want the exterior and sculptures, you don't need a ticket at all) locals and regular visitors often just walk the riverside path in the evening when the building is floodlit, which is free and, some say, more atmospheric than daytime.
+Buy timed-entry tickets online rather than queuing at the door; the museum sells a set number of walk-up tickets each day and they can run out by midday in high season. Almost everyone pays by card or via the museum's app (cash is accepted but card is faster through the gates; there's no tipping expected inside, and if you only want the exterior and sculptures, you don't need a ticket at all). Locals and regular visitors often just walk the riverside path in the evening when the building is floodlit, which is free and, some say, more atmospheric than daytime.
 
 The most common tourist mistake is treating this purely as a foreign-art pilgrimage and skipping the building itself: slow down outside, walk a full loop around the perimeter, and look up at how the titanium panels meet the glass curtain wall before you even go in. Photography is allowed in most permanent galleries but restricted in some temporary exhibitions, so check the signage rather than assuming.

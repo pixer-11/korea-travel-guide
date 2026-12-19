@@ -46,7 +46,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A Sunday night on the Olympic hill
 
 The Barcelona date is Sunday, January 31, 2027. The venue is Palau Sant Jordi, and it is the only Spanish stop on aespa's SYNK: COMPLÆXITY world tour. That makes this arena the meeting point for fans from Madrid, Valencia, Portugal and southern France as well as Catalonia.
@@ -82,7 +81,7 @@ Barcelona is the only Spanish date on the tour, and K-pop arena shows in Spain d
 
 ## How the Barcelona K-pop crowd does it
 
-A lot of the work at a K-pop show happens before the music starts. Fans usually spend the afternoon on the plaza outside the arena. They trade photocards and handmade freebies, and they compare light sticks. The official aespa light stick is the standard accessory in the stands, and many fans sync it through the app on the night.
+A lot of the work at a K-pop show happens before the music starts. Fans usually spend the afternoon on the plaza outside the arena. They trade photocards and handmade freebies, and they compare light sticks. The official aespa light stick is the standard accessory in the stands, and many fans bring theirs already synced through the app.
 
 A few local habits are useful to know:
 

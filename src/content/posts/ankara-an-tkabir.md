@@ -101,7 +101,7 @@ You feel the scale of Anıtkabir before you understand it. From the entrance on 
 
 ## Why it matters
 
-Anıtkabir isn't just a tomb, it's the physical center of modern Turkish identity. Completed in 1953, it holds the remains of Mustafa Kemal Atatürk, founder of the Turkish Republic, and the building itself is a study in restrained 20th-century monumentalism, a fusion of ancient Anatolian forms (those Hittite-inspired lions, the Seljuk-influenced colonnades) with a stark, modernist hall. Ankara built its national mythology around this hill, and it still functions that way: school groups file through in matching uniforms, soldiers stand at rigid attention by the entrance to the Hall of Honor, and older visitors often pause mid-step, visibly moved, in front of the sarcophagus.
+Anıtkabir is the physical center of modern Turkish identity. Completed in 1953, it holds the remains of Mustafa Kemal Atatürk, founder of the Turkish Republic, and the building itself is a study in restrained 20th-century monumentalism, a fusion of ancient Anatolian forms (those Hittite-inspired lions, the Seljuk-influenced colonnades) with a stark, modernist hall. Ankara built its national mythology around this hill, and it still functions that way: school groups file through in matching uniforms, soldiers stand at rigid attention by the entrance to the Hall of Honor, and older visitors often pause mid-step, visibly moved, in front of the sarcophagus.
 
 ## Getting there
 
@@ -123,7 +123,7 @@ Spring and autumn mornings are also the most comfortable weather-wise, Ankara's 
 
 ## How to visit like a local
 
-Given how heavily visited Anıtkabir is, the smart move isn't finding a quiet corner (it's timing your arrival. Get there close to opening and you'll walk the Lion Road with far fewer people around you, and the museum galleries won't yet be jammed with school groups. There's no admission fee, which is part of why it draws such volume) locals and visitors alike simply walk in, so don't expect to book ahead or skip a queue with a ticket.
+Given how heavily visited Anıtkabir is, the smart move isn't finding a quiet corner, it's timing your arrival. Get there close to opening and you'll walk the Lion Road with far fewer people around you, and the museum galleries won't yet be jammed with school groups. There's no admission fee, which is part of why it draws such volume — locals and visitors alike simply walk in, so don't expect to book ahead or skip a queue with a ticket.
 
 Dress matters here more than at most Ankara attractions: this is treated as a solemn national site, so modest clothing (covered shoulders, no shorts for men in some seasons) and quiet, respectful behavior are expected, especially near the Hall of Honor where an honor guard stands watch. Photography is generally fine outdoors but keep your voice down and phones away inside the mausoleum hall itself, locals visiting to pay respects notice, and disrespectful behavior draws real disapproval.
 

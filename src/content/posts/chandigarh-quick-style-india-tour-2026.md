@@ -71,4 +71,4 @@ Light, comfortable clothing is the norm, Chandigarh in late August is hot and hu
 
 ## What wasn't settled
 
-Venue, showtime and ticket price were never made public for the Chandigarh date. Tour dates shift, cities get added or dropped, and ticketing details usually land only a few weeks out. Resale listings for a tour this hyped were a real risk, and tickets were sold only through Quick Style's named authorized ticketing partner.
+Venue, showtime and ticket price were never made public for the Chandigarh date. Tour dates shift, cities get added or dropped, and ticketing details usually land only a few weeks out. Resale listings for a tour this hyped were a real risk, and tickets were best bought only through Quick Style's official, authorized ticketing partners.

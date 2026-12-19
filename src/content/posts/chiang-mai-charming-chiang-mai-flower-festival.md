@@ -43,7 +43,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Flowers by day, lights by night
 
 The same garden changes completely between morning and night. In daylight the Chiang Mai PAO Garden is filled with cool-season flowers, planted for the weeks when northern Thailand's heat finally lets up. After sunset the beds go dim and more than 100,000 illuminated lights come on along the paths.
@@ -52,7 +51,7 @@ That split decides how most people visit. Some come for the colour and walk the 
 
 ## Dates, hours and the free gate
 
-The dates for this edition are November 27, 2026 to January 3, 2027, with the garden open every day of the festival. Daily hours are 7:30am–11pm, which leaves room for both a breakfast-time walk and a late visit after dinner.
+The dates for this edition are November 27, 2026 to January 3, 2027, with the garden open every day of the festival. The garden is open daily from morning until late in the evening, which leaves room for both a breakfast-time walk and a late visit after dinner.
 
 Entry is free. The organiser is the Chiang Mai Provincial Administrative Organization, the provincial government body that also runs the garden. Practical points at a glance:
 

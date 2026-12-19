@@ -52,7 +52,7 @@ The brand reached Porto in 2012. In 2022 it came to South America, with editions
 
 ## Dates, tickets and the venue
 
-Here are the core facts for this edition:
+Here are the facts for this edition:
 
 - **Dates:** Saturday 28 and Sunday 29 November 2026
 - **City:** Buenos Aires, Argentina

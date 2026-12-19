@@ -41,7 +41,6 @@ eventOrganizer:
   name: European Hockey Federation (EuroHockey)
   url: https://eurohockey.org
 ---
-
 ## Three days of under-21 indoor hockey
 
 This is European hockey's second tier for young men. The dates are January 22-24, 2027, and the European Hockey Federation, known as EuroHockey, runs the tournament. Its official announcement places the 2027 edition in Alanya, Türkiye, at the Alanya Atatürk Spor Salonu.
@@ -64,7 +63,7 @@ If you only know field hockey, the indoor game comes as a surprise. It is faster
 
 What to watch for:
 
-- **Six a side.** Each team has five outfield players and a goalkeeper, with rolling substitutions from the bench.
+- **Six-a-side.** Each team has five outfield players and a goalkeeper, with rolling substitutions from the bench.
 - **The sideboards.** The ball rebounds off the boards along the long sides, and good players use them like a teammate for a one-two.
 - **No hitting.** Players push and flick the ball rather than swinging at it, so it stays low and moves in short, quick bursts.
 - **Penalty corners.** These are set pieces after defensive fouls in the circle. They produce many of the goals, and the crowd goes quiet for each one.

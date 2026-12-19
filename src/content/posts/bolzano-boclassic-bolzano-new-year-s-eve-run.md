@@ -43,7 +43,6 @@ eventOrganizer:
   name: Läufer Club Bozen Raiffeisen
   url: https://www.boclassic.it
 ---
-
 ## The last race of the year, run past a cathedral
 
 BOclassic closes the running calendar in South Tyrol. The race goes by two names: Italians call it the Corsa di San Silvestro, and German speakers in this bilingual city say Silvesterlauf. Either way it means the New Year's Eve run, and it has been part of Bolzano's December 31 for decades.
@@ -52,7 +51,7 @@ The course loops through the old town, so the runners pass the same spot again a
 
 ## Dates, start line and the elite field
 
-The 52nd edition is dated December 31, 2026. The start and finish are at Piazza Walther, and the whole route stays inside Bolzano's historic centre.
+BOclassic takes place every December 31. The start and finish are at Piazza Walther, and the whole route stays inside Bolzano's historic centre.
 
 Names in the elite field include:
 

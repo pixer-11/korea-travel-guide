@@ -72,10 +72,9 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A concrete needle over Sai Van Lake
 
-The tower is 338 metres of grey concrete on a low podium. It opened in 2001, and Stanley Ho reportedly modelled it on Auckland's Sky Tower. You can see the silhouette from the Taipa bridges and the Cotai side: a slim shaft topped by a flared pod of glass.
+The tower is 338 metres of grey concrete on a low podium. It opened in 2001. You can see the silhouette from the Taipa bridges and the Cotai side: a slim shaft topped by a flared pod of glass.
 
 The podium is the convention and entertainment centre. Inside are shops, a cinema and several eateries. Lifts from the ground floor take you up to the pod. The main indoor observation deck sits around 223 metres up, and some of its floor panels are glass. Look down through them and you see the lake and the traffic on the causeway.
 

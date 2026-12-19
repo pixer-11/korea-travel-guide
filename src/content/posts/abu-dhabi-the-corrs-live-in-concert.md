@@ -50,7 +50,7 @@ The Corrs (the Dundalk family act who spent the mid-90s and 2000s stitching Celt
 
 ## The venue: Etihad Arena, Yas Island
 
-The show was set for Etihad Arena, the indoor arena on Yas Island that's become Abu Dhabi's default home for big-name touring acts since it opened in 2023. It's a purpose-built, air-conditioned venue (a relief in late September, when outdoor evening temperatures in Abu Dhabi are still firmly in the 30s°C) with tiered seating that gives most tickets a genuinely clear sightline to the stage, unlike some retrofitted convention-hall shows.
+The show was set for Etihad Arena, the indoor arena on Yas Island that's become Abu Dhabi's default home for big-name touring acts since it opened. It's a purpose-built, air-conditioned venue (a relief in late September, when outdoor evening temperatures in Abu Dhabi are still firmly in the 30s°C) with tiered seating that gives most tickets a genuinely clear sightline to the stage, unlike some retrofitted convention-hall shows.
 
 Yas Island itself is Abu Dhabi's entertainment district, so the arena sits within a short drive of Yas Mall, Ferrari World, Warner Bros. World, and a strip of waterfront restaurants and bars that fill up around big shows.
 

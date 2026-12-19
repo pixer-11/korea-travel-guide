@@ -61,7 +61,6 @@ faq:
 aiGenerated: true
 updatedDate: '2026-11-28'
 ---
-
 ## Why go
 
 Boracay's fame rests on four kilometers of White Beach, the powder sand and the sunset crowds at Station 2. "I Love Boracay" is a different kind of stop, a set of oversized wooden letters and a modest lookout point that hasn't been swallowed by the tourist machine the way the main beachfront has. You won't find tour buses idling outside or a queue snaking around the block.
@@ -70,7 +69,7 @@ What you get instead is a slower few minutes: island light bouncing off corrugat
 
 ## Getting there
 
-The address places it in Malay, Aklan (the municipality on Panay Island that administers Boracay, reachable via Caticlan (Godofredo P. Ramos Airport, code MPH) or the slightly farther Kalibo International Airport. From either airport, it's a short tricycle or van ride to the Caticlan jetty port, then a five-to-ten-minute boat crossing to Boracay's Cagban or Tabon jetty. From the jetty, tricycles are the standard way to get around the island) flag one down or ask your hotel to arrange a ride, since there's no fixed public bus route.
+The address places it in Malay, Aklan—the municipality on Panay Island that administers Boracay, reachable via Caticlan (Godofredo P. Ramos Airport, code MPH) or the slightly farther Kalibo International Airport. From either airport, it's a short tricycle or van ride to the Caticlan jetty port, then a five-to-ten-minute boat crossing to Boracay's Cagban or Tabon jetty. From the jetty, tricycles are the standard way to get around the island; flag one down or ask your hotel to arrange a ride, since there's no fixed public bus route.
 
 Most riders quote a fare on the spot; agree on it before you climb in. The spot sits inland from the main beach strip, so budget a short uphill walk or a tricycle drop-off rather than expecting beachfront access.
 

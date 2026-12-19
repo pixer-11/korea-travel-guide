@@ -68,7 +68,7 @@ Entries for 2026 were handled through the official site. That included registrat
 
 ## Cheering like a Florentine
 
-Florentines don't shout "go". They yell **"Dai!"** or **"Vai!"**, and often add "forza" for runners who are visibly fading. Where a race allows names on bibs, strangers will shout them at the runners.
+Florentines don't shout "go". They yell **"Coraggio!"** or **"Vai!"**, and often add "forza" for runners who are visibly fading. Where a race allows names on bibs, strangers will shout them at the runners.
 
 For spectators:
 
@@ -76,6 +76,6 @@ For spectators:
 - **Lungarno embankments** give long sightlines and more space than the narrow streets.
 - **The finish is the hardest place to see a runner pass.** Piazza Santa Croce is typically the most crowded place on the course, so supporters often watch earlier and then walk over to meet them.
 
-Coffee works the local way. At a bar you drink espresso standing at the counter, and many places ask you to pay at the cassa (till) first and then hand over the receipt. Sitting at a table can cost more.
+Coffee works the local way. At a bar you drink espresso standing at the counter, and many places have their own system for paying and ordering, which can take newcomers by surprise. Sitting at a table can cost more.
 
 Trattorie near Santa Croce and across the river in Oltrarno serve classic Tuscan dishes and tend to fill with runners on marathon evening. The Uffizi is close by, and its tickets are sold separately and in advance.

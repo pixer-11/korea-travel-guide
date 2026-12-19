@@ -97,7 +97,7 @@ There's also a koi pond and a splash fountain area that's less "ornamental water
 
 ## Getting there
 
-The park sits in Poblacion District, Davao's old downtown core, close to Rizal Park and San Pedro Cathedral, both walkable in under ten minutes. If you're coming from Davao International Airport, it's roughly a 20-25 minute taxi or Grab ride depending on traffic. From most hotels in the downtown or Bolton Street area, you can simply walk. Jeepneys running through downtown Davao will drop you within a block or two of J.
+The park sits in Poblacion District, Davao's old downtown core, close to Rizal Park and San Pedro Cathedral, both within easy walking distance. If you're coming from Davao International Airport, it's roughly a 20-25 minute taxi or Grab ride depending on traffic. From most hotels in the downtown or Bolton Street area, you can simply walk. Jeepneys running through downtown Davao will drop you within a block or two of the park.
 
 Palma Gil St. Ask for "People's Park" and drivers will know exactly where to let you off, since it's one of the city's most recognized landmarks.
 

@@ -76,7 +76,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'
 ---
-
 ## Why go
 
 You clock the palace long before you reach its gate, grey stone turrets and crenellated parapets rising above the traffic on Palace Road, oddly medieval against Bengaluru's glass office towers. Built in the 1880s for the Wadiyar royal family and consciously modeled on Windsor Castle, it's one of the few places in the city where the 19th-century Mysore court life is still tangible: teak-panelled corridors, faded oil portraits, Belgian glass, and ceilings painted with mythological scenes.
@@ -95,11 +94,11 @@ Outside, the manicured lawns and fort-like perimeter wall are where the palace d
 
 ## When to go
 
-Mornings, right after opening, are the calmest stretch (heat builds fast in Bengaluru's mid-morning sun, and tour groups tend to pile in as the day goes on. Weekdays are noticeably thinner than weekends. Because this is one of Bengaluru's most visited landmarks) over 100,000 reviews and counting, expect a steady flow of domestic tour groups and school trips through the late morning and afternoon; if your schedule allows it, an early slot on a weekday is the difference between wandering the durbar hall in relative quiet and shuffling through it behind a dozen other groups.
+Mornings, right after opening, are the calmest stretch. Heat builds fast in Bengaluru's mid-morning sun, and tour groups tend to pile in as the day goes on. Weekdays are noticeably thinner than weekends. Because this is one of Bengaluru's most visited landmarks — over 100,000 reviews and counting — expect a steady flow of domestic tour groups and school trips through the late morning and afternoon; if your schedule allows it, an early slot on a weekday is the difference between wandering the durbar hall in relative quiet and shuffling through it behind a dozen other groups.
 
 ## How to visit like a local
 
-Buy your ticket at the counter on arrival rather than assuming online booking is mandatory (queues move fairly briskly on weekdays, though weekends can bunch up, so build in extra buffer time if you're coming on a Saturday or Sunday. The audio guide is included in the standard entry and is worth using slowly rather than rushing) most visitors blow through it in 20 minutes and miss half the detail in the state rooms.
+Buy your ticket at the counter on arrival rather than assuming online booking is mandatory. Queues move fairly briskly on weekdays, though weekends can bunch up, so build in extra buffer time if you're coming on a Saturday or Sunday. The audio guide is included in the standard entry and is worth using slowly rather than rushing — most visitors blow through it in 20 minutes and miss half the detail in the state rooms.
 
 Interior photography and video typically carry a separate camera fee charged at the gate, so keep small cash on hand even if you're paying for the main ticket by card. The single biggest mistake tourists make here is treating it as a quick photo-op from the road. The real substance is inside, and the grounds behind the palace (often closed off during private concerts or events) are worth checking about before you go, since access can vary day to day.
 

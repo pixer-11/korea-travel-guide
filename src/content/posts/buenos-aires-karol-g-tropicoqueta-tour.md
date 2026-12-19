@@ -43,7 +43,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A summer night in River's house
 
 Picture the bowl of the Monumental filled to its upper tiers. This is River Plate's home ground, the stadium that hosted the 1978 World Cup final. It sits on the northern edge of Buenos Aires, a few blocks from the Río de la Plata, where Avenida Figueroa Alcorta meets Udaondo.
@@ -95,7 +94,7 @@ Argentine concert crowds have rhythms of their own. Here is what attendees usual
 - **Chants between songs.** Expect football-style chanting in the gaps, and an Argentine flag or two passed toward the stage.
 - **Staying put at the end.** Instead of fighting the exit surge, many fans wait 20–30 minutes in their seats while the streets clear.
 
-People say "entrada" for ticket and "recital" for concert. "¿Por dónde es la puerta…?" gets you pointed toward your gate by any steward.
+People say "entrada" for ticket and "recital" for concert. Asking "Where's the gate?" gets you pointed toward your gate by any steward.
 
 ## Before and after: Núñez, Belgrano and Palermo
 

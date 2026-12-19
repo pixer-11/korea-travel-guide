@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Five days of ping and pock in February
 
 The dates are February 24-28, 2027. Every session of the WTT Feeder Düsseldorf is at the Deutsches Tischtennis-Zentrum, Germany's national table tennis centre. Organiser World Table Tennis (WTT) publishes the event page, draws and results on worldtabletennis.com.
@@ -92,7 +91,7 @@ Spectators often walk between courts during early rounds to follow particular pl
 
 ## Late February in Düsseldorf, between sessions
 
-February in the Rhineland is cold and grey, with short days and frequent drizzle. The Carnival street parades in 2027 fall in early February, so the city is back to its everyday pace by tournament week.
+February in the Rhineland is cold and grey, with short days and frequent drizzle. Carnival season in the region typically wraps up earlier in the month, so the city tends to be back to its everyday pace by tournament week.
 
 For evenings after the last match, the obvious choice is the Altstadt and its Altbier brewpubs. At Uerige, Füchschen and Schumacher, waiters in blue aprons, called Köbes, carry trays of small glasses. They keep putting a fresh one in front of you until you lay your beer mat on top of your glass. The Rheinuferpromenade follows the river from the Altstadt towards the Rheinturm and the MedienHafen, where Frank Gehry's crooked buildings are lit up after dark.
 

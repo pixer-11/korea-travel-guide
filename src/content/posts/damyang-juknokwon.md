@@ -78,10 +78,9 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'
 ---
-
 ## Why go
 
-You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze. Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths) Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them, that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up.
+You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze). Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths — Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them — that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up.
 
 This is the reason Damyang calls itself Korea's bamboo capital, and Juknokwon is the place that claim is built on.
 

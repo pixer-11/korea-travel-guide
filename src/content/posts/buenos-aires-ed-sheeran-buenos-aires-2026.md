@@ -58,7 +58,7 @@ FINNEAS comes at it from the other side. He is best known as the producer and co
 
 You don't need to follow Argentine football to see why locals call this ground "El Palacio". The Estadio Tomás Adolfo Ducó went up in the late 1940s for Club Atlético Huracán, and it still looks like a building from that era. It has long horizontal stands in pale concrete, clean lines and a tall tower that stands over the main entrance like a lighthouse.
 
-Film fans may know it already. The long stadium sequence in *El secreto de sus ojos*, the Argentine film that won the Oscar for Best Foreign Language Film, was shot here. Huracán's emblem is a hot-air balloon, which is why the club is nicknamed "El Globo". You'll see the balloon painted on walls for blocks around.
+Film fans may know it already. The long stadium sequence in *The Secret in Their Eyes*, the Argentine film that won the Oscar for Best Foreign Language Film, was shot here. Huracán's emblem is a hot-air balloon, which is why the club is nicknamed "El Globo". You'll see the balloon painted on walls for blocks around.
 
 ## Parque Patricios on a Tuesday in early summer
 

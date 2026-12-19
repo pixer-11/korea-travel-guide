@@ -92,7 +92,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-14'
 ---
-
 ## Teak walls beside a working canal
 
 You reach it through a narrow lane. Soi Kasem San 2 runs off Rama I Road, and at the end of it is a garden that blocks out the traffic. Inside are raised teak houses with steep red-tiled roofs. They stand on pillars over planting thick enough that you can hardly see the city beyond.
@@ -118,7 +117,7 @@ The BTS Skytrain gets you closest.
 - **Canal boat:** the Khlong Saen Saeb express boat stops at Hua Chang pier, a short walk across the bridge. It's a quick way in from the old town side.
 - **Combine it:** the Bangkok Art and Culture Centre and MBK Center are just across the junction from National Stadium station. Siam Square is one stop east.
 
-The museum is currently open 10am–5pm every day this week. Museum hours can change with holidays and over the year, so check the official site before going late in the afternoon.
+The museum is typically open 10am–5pm daily. Museum hours can change with holidays and over the year, so check the official site before going late in the afternoon.
 
 ## Shoes off, cameras down
 

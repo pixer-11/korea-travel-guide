@@ -73,7 +73,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A working edge of the Nile
 
 Dock Sabena isn't a sight in the usual sense. It's a marina, a stretch of riverbank where boats tie up and passengers step on and off. You come here to board something, meet someone, or watch the river do its daily work.
@@ -99,7 +98,7 @@ Agree the fare before the car moves. That's standard practice in Aswan, and it s
 
 Google lists Dock Sabena as open 24 hours, but the hours that matter are the ones with the fewest people. It's usually calmest between **7am and 10am**, on weekdays and weekends alike. That window is also the coolest part of an Aswan day, which counts for a lot from May to September, when afternoons regularly pass 40°C.
 
-Try not to turn up between **9pm and 11pm on weekends**. That's typically the busiest stretch, when boarding and drop-offs pile up and taxis jostle for space at the gate.
+Try to avoid arriving in the early evening, when boarding and drop-offs tend to pile up and taxis jostle for space at the gate.
 
 Late afternoon has its own reason to come. The sun drops behind the desert hills of the west bank, and the river turns from glare to copper. October to April is the easiest season for lingering outdoors.
 

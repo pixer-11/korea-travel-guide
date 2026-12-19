@@ -80,7 +80,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'
 ---
-
 ## Why this sanctuary, and not the roadside stalls
 
 Drive the inland roads of Bohol and you'll pass several places advertising "tarsier viewing," some of them little more than a shaded pen next to a souvenir stand. The Philippine Tarsier Sanctuary in Corella is different: it's a protected forest reserve run in partnership with the Philippine Tarsier Foundation, set up specifically to give these animals something close to their actual habitat rather than a display case.
@@ -109,7 +108,7 @@ Tarsiers are nocturnal, so daytime visits mean you're watching them sleep, which
 
 Because this sanctuary draws a heavy volume of tour vans in the mid-morning to early-afternoon window, arriving right at opening is the single best way to avoid clustering behind large groups on the narrow boardwalk. Guides work for tips rather than a fixed fee, so bring small peso bills in cash, card payment isn't the norm here. Speak in a low voice on the trail; tarsiers are acutely sound-sensitive, and loud groups are the main reason sightings sometimes go poorly.
 
-Never use flash photography or try to touch a tarsier, even if a guide seems relaxed about it (the animals can die from acute stress, and the sanctuary's rules exist because of past incidents at less careful facilities elsewhere on the island. The most common tourist mistake is confusing this sanctuary with roadside "tarsier viewing" stalls closer to Loboc) if you want the reserve model with genuine forest habitat, confirm you're headed specifically to Corella. Wear closed shoes; the path is dirt and can be uneven or muddy after rain.
+Never use flash photography or try to touch a tarsier, even if a guide seems relaxed about it (the animals can die from acute stress, and the sanctuary's rules exist because of past incidents at less careful facilities elsewhere on the island). The most common tourist mistake is confusing this sanctuary with roadside "tarsier viewing" stalls closer to Loboc; if you want the reserve model with genuine forest habitat, confirm you're headed specifically to Corella. Wear closed shoes; the path is dirt and can be uneven or muddy after rain.
 
 ## Nearby, on the same day
 

@@ -49,7 +49,7 @@ It runs from **December 29, 2026 to January 3, 2027**, and each night has its ow
 
 - **Opening party:** on the riverside, along the Chao Phraya side of the city
 - **Four main nights:** at Paragon Hall, the convention hall inside Siam Paragon
-- **Closing party:** the Beef Ball, at NEX Hall
+- **Closing party:** at NEX Hall
 
 The whole run straddles New Year's Eve. That puts one of the Paragon Hall nights against the countdown that Bangkok's malls and riverbanks mark with fireworks.
 

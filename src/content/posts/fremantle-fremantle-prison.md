@@ -95,7 +95,7 @@ In 2010 it was World Heritage listed as one of the Australian Convict Sites. You
 
 ## Picking a tour
 
-Tours are the main way to see the prison, and each one covers a different part of it. The editorial summary mentions interactive exhibits on convict life and a café. Most people come for the guided routes, though:
+Tours are the main way to see the prison, and each one covers a different part of it. Most people come for the guided routes, though:
 
 - **Doing Time:** the core tour. It covers the cell block, the solitary cells and the gallows, where the state carried out its hangings.
 - **Great Escapes:** the breakouts. The best known is the 1876 Fenian escape, when six Irish prisoners got out to the American whaling ship *Catalpa*.

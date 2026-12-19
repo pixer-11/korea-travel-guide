@@ -72,7 +72,7 @@ Spanish crowds are loud and generous with strangers. You will hear "¡Ánimo!" (
 
 A few habits are worth knowing:
 
-- **Cafés open on Sunday mornings**, but many shops stay shut, so runners usually buy gels and breakfast supplies on Saturday.
+- **Many shops stay shut on Sunday mornings**, so runners usually buy gels and breakfast supplies on Saturday.
 - **Cards and contactless payment** are accepted almost everywhere, including bars. Tipping is small and optional: rounding up is normal.
 - **Lunch starts late.** Restaurants tend to fill up later in the afternoon rather than at noon.
 - **Don't step into the road** to hand runners things. Supporters stay behind the barriers and leave the course to the official aid stations.
