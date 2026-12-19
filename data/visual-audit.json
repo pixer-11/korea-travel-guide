@@ -11624,6 +11624,12 @@
   "reason": "event publish gate: Shows Robinsons Dumaguete venue exterior, correct event location",
   "at": "2026-11-02T00:06:16.058Z"
  },
+ "dumaguete-rizal-boulevard-extension\u0001https://fastly.4sqi.net/img/general/original/5890389_aBUHAbf-xNecup70Ym_p0IHDqnEKKRA-rNr9saRiWxg.jpg": {
+  "slug": "dumaguete-rizal-boulevard-extension",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lit Dumaguete boulevard sign at night, recognizable landmark",
+  "at": "2026-12-19T07:28:30.995Z"
+ },
  "dumaguete-silliman-hall\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Silliman_Hall_2025.jpg/1920px-Silliman_Hall_2025.jpg": {
   "slug": "dumaguete-silliman-hall",
   "verdict": "MATCH",
@@ -34823,6 +34829,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Aviary enclosure matches Kiwi Park wildlife attraction setting",
   "at": "2026-10-24T07:56:57.341Z"
+ },
+ "queenstown-lake-wakatipu-viewpoint\u0001https://fastly.4sqi.net/img/general/original/540956709_UU9AAUUadUOyqK70GrYv_KxzB5KcgvZznoyH8WHaIyY.jpg": {
+  "slug": "queenstown-lake-wakatipu-viewpoint",
+  "verdict": "MATCH",
+  "reason": "publish gate: Scenic lake and mountain view matches Queenstown viewpoint attraction",
+  "at": "2026-12-19T07:28:30.920Z"
  },
  "queenstown-queenstown-gardens\u0001https://upload.wikimedia.org/wikipedia/commons/5/5e/Photograph_of_Queenstown_Gardens_in_New_Zealand.jpg": {
   "slug": "queenstown-queenstown-gardens",

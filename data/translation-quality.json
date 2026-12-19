@@ -15092,11 +15092,11 @@
   "at": "2026-10-19T08:59:45.281Z"
  },
  "ko/avignon-the-bridge-of-avignon": {
-  "hash": "dea5436db9a2",
+  "hash": "e4ffab477148",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 다리가 중요했던 이유는 아비뇽 자체가 중요한 도시였기 때문입니다.",
-  "at": "2026-11-02T08:11:08.281Z"
+  "worst": "노래의 주인공인 이 다리는 론강을 향해 뻗어 나가다 강 한가운데에서 뚝 끊긴, 몇 개의 석조 아치만 남은 모습입니다.",
+  "at": "2026-12-19T07:34:54.509Z"
  },
  "ko/ayutthaya-ayutthaya-historical-park": {
   "hash": "40452bf4ff0f",
@@ -35608,13 +35608,6 @@
   "worst": "실내에서는 바와 도움닫기 주로, 착지 매트가 아래쪽 관중석 바로 앞에 놓입니다.",
   "at": "2026-10-19T08:59:59.965Z"
  },
- "ko/boulogne-billancourt-k-pop-forever-paris": {
-  "hash": "4356783bf0a4",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "그래서 관객들은 보통 공항이나 기차역에서 곧장 호텔로 가 캐리어를 맡긴 뒤 작은 가방만 들고 옵니다.",
-  "at": "2026-10-19T09:00:07.501Z"
- },
  "ko/bremen-bremen-cathedral": {
   "hash": "27c65f3478aa",
   "score": 0,
@@ -44378,5 +44371,82 @@
   "registerBreak": false,
   "worst": "仪式通常持续约一小时，节奏徐徐推进，与其说是舞台演出，不如说更像一场礼拜。",
   "at": "2026-12-18T08:29:30.681Z"
+ },
+ "es/avignon-the-bridge-of-avignon": {
+  "hash": "e4fa11e6f166",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Se crea o no en el milagro, el nombre perduró: Pont Saint-Bénézet.",
+  "at": "2026-12-19T07:34:52.547Z"
+ },
+ "ja/avignon-the-bridge-of-avignon": {
+  "hash": "6c0627fd3653",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-19T07:34:53.348Z"
+ },
+ "zh/avignon-the-bridge-of-avignon": {
+  "hash": "3654fd60d9c9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "信不信这段神迹随你，但这个名字一直流传了下来，桥也因此得名圣贝内泽桥。",
+  "at": "2026-12-19T07:34:55.354Z"
+ },
+ "es/dumaguete-rizal-boulevard-extension": {
+  "hash": "a9096a528600",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El sol no asoma por detrás de los edificios, sino que sale directamente del agua.",
+  "at": "2026-12-19T07:34:56.176Z"
+ },
+ "es/queenstown-lake-wakatipu-viewpoint": {
+  "hash": "477f098ab694",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Un sábado o un domingo, entre las 7am y las 8am, lo normal es tener la vista casi para usted solo.",
+  "at": "2026-12-19T07:35:05.875Z"
+ },
+ "ja/dumaguete-rizal-boulevard-extension": {
+  "hash": "7669b4fdb29f",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-19T07:35:09.385Z"
+ },
+ "ja/queenstown-lake-wakatipu-viewpoint": {
+  "hash": "c34eebb09bcd",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-19T07:35:09.890Z"
+ },
+ "ko/dumaguete-rizal-boulevard-extension": {
+  "hash": "7f45c9f7797e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "확장 구간은 대부분의 여행자가 발길을 멈추는 지점을 지나 이 산책로를 만을 따라 더 멀리 이어 줍니다.",
+  "at": "2026-12-19T07:35:16.535Z"
+ },
+ "ko/queenstown-lake-wakatipu-viewpoint": {
+  "hash": "07d62c9c2508",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "아침에는 호수는 그늘에 잠겨 있는 동안 먼 산봉우리에만 햇살이 닿습니다.",
+  "at": "2026-12-19T07:35:19.082Z"
+ },
+ "zh/dumaguete-rizal-boulevard-extension": {
+  "hash": "07129bb7a11d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "跟司机说“Rizal Boulevard”，剩下的路自己走过去，因为知道延长段名字的司机寥寥无几。",
+  "at": "2026-12-19T07:35:20.044Z"
+ },
+ "zh/queenstown-lake-wakatipu-viewpoint": {
+  "hash": "689de64de4fd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "大家的言行举止，决定了这里能否一直让所有人都舒心。",
+  "at": "2026-12-19T07:35:24.586Z"
  }
 }

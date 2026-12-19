@@ -1,64 +1,64 @@
 ---
 lang: es
 slug: avignon-the-bridge-of-avignon
-srcHash: '9eed1a0c4126'
-title: 'El Puente de Aviñón: Guía de viaje (4.3★)'
-description: 'El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano justo debajo del Palacio de los Papas, y hoy solo sobreviven cuatro de sus arcos originales. 4.3★ (21.499 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano justo debajo del Palacio de los Papas, y hoy solo sobreviven cuatro de sus arcos originales. Abre todos los días de 9:00 a 19:00, y el momento más tranquilo para visitarlo es un día de semana entre las 9:00 y las 11:00, antes de que lleguen los grupos turísticos. Calcule entre 30 y 45 minutos, y si piensa visitar también el Palacio de los Papas, conviene comprar la entrada combinada.
+srcHash: '657a86f51258'
+title: 'El Puente de Aviñón: guía de viaje (4.3★)'
+description: 'El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas, y hoy solo conserva cuatro de sus arcos originales. 4.3★ (21,499 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas (Palais des Papes), y hoy solo conserva cuatro de sus arcos originales. Abre todos los días de 9:00 a 19:00. Para visitarlo con más calma, lo ideal es ir entre semana de 9:00 a 11:00, antes de que lleguen los grupos organizados. Calcule entre 30 y 45 minutos y, si también piensa ver el Palacio de los Papas, compre la entrada combinada.
 faq:
-  - q: ¿Cuánto tiempo se tarda en visitar el Puente de Aviñón?
-    a: La mayoría de los visitantes dedica entre 30 y 45 minutos, incluida la audioguía. Si quiere detenerse a contemplar el río o pasear por las murallas cercanas, conviene sumar algo más de tiempo.
-  - q: ¿Cuál es el momento con menos afluencia para visitarlo?
-    a: Los días de semana entre las 9:00 y las 11:00 son los más tranquilos; los fines de semana, conviene ir entre las 9:00 y el mediodía. Es mejor evitar las tardes de fin de semana, de 14:00 a 19:00, cuando la afluencia alcanza su punto máximo.
-  - q: ¿Se puede cruzar el puente de un extremo a otro?
-    a: No. Solo sobreviven cuatro de los 22 arcos originales, y el puente se interrumpe a medio camino sobre el Ródano. No existe forma de cruzar a pie hasta Villeneuve-lès-Avignon por el puente.
-  - q: ¿Merece la pena combinarlo con la visita al Palacio de los Papas?
-    a: 'Sí: están a poca distancia a pie el uno del otro, y la entrada combinada suele salir más a cuenta que comprarlas por separado. Antes de ir, conviene consultar los precios actuales en la taquilla oficial o en el sitio web.'
+  - q: ¿Cuánto tiempo se necesita para visitar el Puente de Aviñón?
+    a: La mayoría de los visitantes dedica entre 30 y 45 minutos, audioguía incluida. Si desea disfrutar con calma de las vistas del río o recorrer las murallas cercanas, calcule algo más de tiempo.
+  - q: ¿Cuál es el momento más tranquilo para visitarlo?
+    a: Entre semana, la franja más tranquila es de 9:00 a 11:00; los fines de semana, procure ir de 9:00 a 12:00. Evite los fines de semana por la tarde, de 14:00 a 19:00, cuando hay más afluencia.
+  - q: ¿Se puede cruzar el puente de un lado a otro?
+    a: No. De los 22 arcos originales solo quedan cuatro, y el puente se interrumpe a mitad del Ródano. Por tanto, no es posible llegar a pie a Villeneuve-lès-Avignon a través de él.
+  - q: ¿Merece la pena combinar la visita con el Palacio de los Papas?
+    a: Sí. Ambos lugares están a un corto paseo, y la entrada combinada suele salir más a cuenta que comprar las entradas por separado. Antes de la visita, consulte los precios vigentes en la taquilla o en la web oficial.
   - q: ¿Cómo se llega sin coche?
-    a: Se llega caminando entre 10 y 15 minutos desde el centro de la ciudad por el Boulevard du Rhône. Si va en coche, puede aparcar en Île Piot o en el Parking des Italiens, al otro lado del río, y continuar a pie o en lanzadera.
+    a: Desde el centro de la ciudad hay un paseo de 10-15 minutos por el Boulevard du Rhône. Si va en coche, puede aparcar en Île Piot o en el Parking des Italiens, al otro lado del río, y llegar a pie o en el autobús lanzadera.
 ---
 
-Es muy probable que ya haya cantado la canción sin saber exactamente qué imagen tenía en mente. "Sur le pont d'Avignon" es una de las canciones infantiles francesas más conocidas en el mundo, y el puente que le da nombre no es más que un fragmento de arcos de piedra que se adentra en el Ródano y se detiene bruscamente a medio camino.
+Es muy probable que ya haya cantado la canción sin saber muy bien qué se estaba imaginando. «Sur le pont d'Avignon» es una de las canciones infantiles francesas más conocidas fuera del país. El puente que la inspiró es apenas un tramo de arcos de piedra que se adentra en el Ródano y se interrumpe bruscamente a mitad del río.
 
-Ese final abrupto lo explica todo. Lo que se ve hoy es lo que queda de una estructura que llegó a tener 22 arcos y que recorría los 900 metros completos hasta Villeneuve-lès-Avignon, en la orilla opuesta. Las inundaciones se llevaron secciones enteras una y otra vez a lo largo de los siglos, y hacia el siglo XVII se abandonó definitivamente su reconstrucción: el Ródano se quedó, sin más, con los cuatro arcos que perduran.
+Ese final repentino lo explica todo. Lo que hoy se contempla es el resto de una construcción que llegó a tener 22 arcos y que salvaba los 900 metros que la separaban de Villeneuve-lès-Avignon, en la orilla opuesta. A lo largo de los siglos, las crecidas se llevaron una y otra vez distintos tramos. En el siglo XVII se renunció definitivamente a reconstruirlo, y el Ródano se limitó a respetar los cuatro arcos que quedaban en pie.
 
-## Por qué este puente, y por qué aquí
+## Por qué este puente y por qué aquí
 
-El puente data del siglo XII, y la leyenda atribuye su construcción a un pastor llamado Bénézet, que según la tradición recibió una visión divina que lo impulsó a levantarlo. Se crea o no en el milagro, el nombre quedó fijado: Pont Saint-Bénézet.
+El puente data del siglo XII. Según la leyenda, lo construyó un pastor llamado Bénézet, a quien una visión divina habría impulsado a levantarlo. Se crea o no en el milagro, el nombre perduró: Pont Saint-Bénézet.
 
-Su importancia iba de la mano de la de Aviñón. La ciudad se convirtió en un importante punto de paso sobre el Ródano, y más tarde en sede del propio papado durante el llamado Papado de Aviñón, en el siglo XIV. El puente y el Palacio de los Papas que se alza sobre él respondían a un mismo propósito: controlar este tramo del río.
+Su importancia iba ligada a la de Aviñón. La ciudad se convirtió en un paso clave sobre el Ródano y, más tarde, durante el papado de Aviñón en el siglo XIV, en sede del propio pontificado. Tanto el puente como el Palacio de los Papas, que se alza por encima, respondían al mismo propósito: dominar este tramo del río.
 
-A mitad de los arcos que aún se conservan hay una pequeña capilla de dos niveles dedicada a san Nicolás, patrón de los barqueros, un detalle que recuerda que esto fue, ante todo, un paso fluvial en funcionamiento y no un simple monumento.
+Sobre uno de los arcos que se conservan se encuentra una pequeña capilla de dos niveles dedicada a san Nicolás, patrón de los barqueros. Recuerda que esto fue un paso fluvial en uso y no un simple monumento.
 
-## Qué se puede ver y hacer realmente
+## Qué se ve y qué se hace
 
-Ya no existe forma de cruzar al otro lado. Se camina sobre los arcos que sobreviven, se contempla el Ródano corriendo por debajo y, al volver la vista atrás, se distingue la ciudad amurallada con el Palacio de los Papas de fondo. Esa doble vista es, precisamente, lo que atrae a los visitantes.
+Ya no es posible cruzar a la otra orilla. El recorrido consiste en avanzar sobre los arcos supervivientes, contemplar el Ródano que corre por debajo y volver la vista hacia la ciudad amurallada y el Palacio de los Papas. Esa panorámica de ambos es precisamente lo que atrae a los visitantes.
 
-Hay una audioguía que explica la construcción del puente, sus sucesivos derrumbes y reconstrucciones, y su curioso destino como canción popular. Vale la pena escucharla, porque no hay ningún otro elemento en el lugar que explique lo que se está viendo.
+La audioguía explica la construcción del puente, sus derrumbes y reconstrucciones, y su curiosa segunda vida como canción popular. Merece la pena utilizarla, porque en el lugar no hay ninguna otra explicación de lo que se está viendo.
 
-Basta con dedicarle entre 30 y 45 minutos. No es una visita larga, pero la luz sobre el agua y la perspectiva hacia el Palacio de los Papas merecen unos minutos extra de contemplación, en lugar de recorrerlo con prisa.
+Reserve entre 30 y 45 minutos. La visita es breve, pero conviene no ir con prisas: la luz sobre el agua y la perspectiva del Palacio de los Papas bien valen unos minutos más.
 
 ## Cuándo ir
 
-Se trata de uno de los monumentos más visitados de Aviñón, y eso se nota especialmente las tardes de fin de semana.
+Es uno de los lugares más visitados de Aviñón, y se nota, sobre todo los fines de semana por la tarde.
 
-- El momento más tranquilo es entre semana, de 9:00 a 11:00
-- Los fines de semana, la calma relativa se da de 9:00 al mediodía
-- Conviene evitar las tardes de fin de semana, de 14:00 a 19:00, cuando la afluencia es mayor
+- Las horas más tranquilas son entre semana, de 9:00 a 11:00
+- Los fines de semana, la franja más tranquila va de 9:00 a 12:00
+- Evite los fines de semana de 14:00 a 19:00, cuando se concentra más gente
 - El puente abre todos los días del año, de 9:00 a 19:00
 
-Llegar justo a la apertura entre semana es la forma más sencilla de disfrutar de la vista casi en solitario, antes de que los grupos que visitan el Palacio de los Papas, justo al lado, empiecen a llegar.
+La forma más sencilla de disfrutar de las vistas casi en solitario es llegar justo a la hora de apertura un día laborable, antes de que aparezcan los grupos en autocar que visitan el vecino Palacio de los Papas.
 
 ## Cómo llegar y entradas
 
-El puente se encuentra en el Boulevard du Rhône, justo debajo de las murallas, a un paseo de entre 10 y 15 minutos desde el centro de la ciudad y desde el Palacio de los Papas. No hay aparcamiento propio junto al puente; las opciones habituales son el Parking des Italiens o el Parking de l'Île Piot, al otro lado del río, este último con servicio de lanzadera hacia el centro.
+El puente se encuentra en el Boulevard du Rhône, al pie de las murallas, a un agradable paseo de 10-15 minutos del centro y del Palacio de los Papas. No dispone de aparcamiento propio. Las opciones habituales son el Parking des Italiens y el Parking de l'Île Piot, situados al otro lado del río; desde Île Piot sale además un autobús lanzadera hacia el centro.
 
-Las taquillas están en la entrada, en el lado de la ciudad. Si se van a visitar tanto el puente como el Palacio de los Papas, lo más habitual es que la entrada combinada resulte más ventajosa, ya que ambos monumentos están a solo unos minutos de distancia. Los precios y las condiciones de los combinados cambian de un año a otro, así que conviene consultarlos antes de la visita en la web oficial de turismo de Aviñón o en la del Palacio de los Papas.
+Las taquillas están en la entrada, en el lado de la ciudad. Si va a visitar también el Palacio de los Papas, que queda a pocos minutos, la entrada combinada suele salir más a cuenta. Los precios y las ofertas combinadas varían de un año a otro, así que consulte antes la web oficial de turismo de Aviñón o la del Palacio de los Papas.
 
-## Para entender bien las ruinas
+## Cómo entender las ruinas
 
-No hay que esperar un puente que se pueda cruzar de punta a punta: esa es la confusión más habitual entre quienes lo visitan por primera vez, ya que la imagen típica de postal sugiere un puente completo. Lo que realmente se paga por ver son cuatro arcos y la capilla, junto con la historia que narra la audioguía.
+No espere un puente que se pueda cruzar. Es el malentendido más habitual entre quienes lo visitan por primera vez, ya que las postales sugieren un puente completo. Lo que se paga por ver son cuatro arcos y la capilla, además de la historia que relata la audioguía.
 
-Conviene combinar la visita con un paseo por la orilla opuesta del Ródano, en Villeneuve-lès-Avignon, desde donde se ve el extremo truncado del puente al otro lado del agua y se comprende mejor su escala original. Allí, la Tour Philippe le Bel señala aproximadamente el punto donde el puente llegaba a tierra.
+Complete la visita con un paseo por la orilla opuesta del Ródano, en Villeneuve-lès-Avignon. Desde allí se distingue el extremo truncado del puente al otro lado del agua y se comprende su envergadura original. La Torre de Felipe el Hermoso (Tour Philippe le Bel) señala aproximadamente el punto donde desembocaba el puente.
 
-Los fotógrafos prefieren la luz de última hora de la tarde desde los jardines de Rocher des Doms, en lo alto sobre el río, donde se puede encuadrar en una sola imagen el puente, el agua y el Palacio de los Papas, sin necesidad de entrada alguna.
+Los fotógrafos prefieren la luz del final de la tarde desde los jardines del Rocher des Doms, que dominan el río. Desde allí, el puente, el agua y el Palacio de los Papas caben en una misma imagen, sin necesidad de comprar entrada.
