@@ -29,6 +29,14 @@ place:
   lat: 45.9183333
   lng: 6.87
   phone: +33 4 50 53 22 75
+  openingHours:
+    - 'Monday: 8:10 AM – 4:00 PM'
+    - 'Tuesday: 8:10 AM – 4:00 PM'
+    - 'Wednesday: 8:10 AM – 4:00 PM'
+    - 'Thursday: 8:10 AM – 4:00 PM'
+    - 'Friday: 8:10 AM – 4:00 PM'
+    - 'Saturday: 8:10 AM – 4:00 PM'
+    - 'Sunday: 8:10 AM – 4:00 PM'
 tags:
   - chamonix
   - old quarter
