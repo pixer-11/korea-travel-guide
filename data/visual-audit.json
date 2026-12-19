@@ -12957,11 +12957,47 @@
   "reasonKo": "제노바 궁전의 전형적인 안뜰",
   "at": "2026-08-12T14:03:06.604Z"
  },
+ "genoa-villa-durazzo-pallavicini\u0001https://fastly.4sqi.net/img/general/original/10114594_g8Z3fSZ-eLk8qtqKG3lYmfu6XIAr8Z1jjP8a1qoDlEI.jpg": {
+  "slug": "genoa-villa-durazzo-pallavicini",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Shows group tour in garden, not venue's recognisable features",
+  "at": "2026-12-19T19:36:30.690Z"
+ },
+ "genoa-villa-durazzo-pallavicini\u0001https://fastly.4sqi.net/img/general/original/134956374_FXUoIhejYDDI1IhkSyGd_FYzHSZ648FiJmFvrU60ixo.jpg": {
+  "slug": "genoa-villa-durazzo-pallavicini",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic garden path, not showing the villa itself",
+  "at": "2026-12-19T19:36:29.462Z"
+ },
+ "genoa-villa-durazzo-pallavicini\u0001https://fastly.4sqi.net/img/general/original/145149_FnDhoYvolkWh87QbhJbrsII1K_sxDa3Gf3yfHiGU-xM.jpg": {
+  "slug": "genoa-villa-durazzo-pallavicini",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: City skyline view, not Villa Durazzo-Pallavicini itself",
+  "at": "2026-12-19T19:36:28.127Z"
+ },
+ "genoa-villa-durazzo-pallavicini\u0001https://fastly.4sqi.net/img/general/original/34420805_wjJ8eaa8Or8NnmF2vpvmblSVlnziphJ1_Vh8ByY0AQ4.jpg": {
+  "slug": "genoa-villa-durazzo-pallavicini",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: width: 540px < 640",
+  "at": "2026-12-19T19:36:30.805Z"
+ },
+ "genoa-villa-durazzo-pallavicini\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Villa_Durazzo_Pallavicini_Genova3.jpg/3840px-Villa_Durazzo_Pallavicini_Genova3.jpg": {
+  "slug": "genoa-villa-durazzo-pallavicini",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ornate bridge in lush garden setting, typical Italian villa",
+  "at": "2026-12-19T19:36:36.393Z"
+ },
  "genoa-villa-durazzo-pallavicini\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Villa_Durazzo_Pallavicini_Genova11.jpg/1920px-Villa_Durazzo_Pallavicini_Genova11.jpg": {
   "slug": "genoa-villa-durazzo-pallavicini",
   "verdict": "MATCH",
   "reason": "publish gate: Classic garden view with temple and pagoda at Villa Durazzo-Pallavicini",
   "at": "2026-09-14T07:46:32.388Z"
+ },
+ "genoa-villa-durazzo-pallavicini\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Facciata_Villa_Pallavicini.JPG/3840px-Facciata_Villa_Pallavicini.JPG": {
+  "slug": "genoa-villa-durazzo-pallavicini",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: audit: Neo-classical palazzo, not Villa Durazzo-Pallavicini garden ",
+  "at": "2026-12-19T19:36:33.861Z"
  },
  "genting-highlands-chin-swee-caves-temple\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chin_Swee_Caves_Temple_combined.jpg/1920px-Chin_Swee_Caves_Temple_combined.jpg": {
   "slug": "genting-highlands-chin-swee-caves-temple",
@@ -13002,6 +13038,12 @@
   "reason": "Indoor theme park with neon lights, carnival aesthetic",
   "reasonKo": "네온 조명의 실내 테마파크, 카니발 분위기",
   "at": "2026-08-19T13:28:37.099Z"
+ },
+ "george-town-burger-lobster\u0001https://fastly.4sqi.net/img/general/original/29824430_g5-IdETKZ19vjJHK6ZoHrIxpSPc1HKiCUCQIRIAYWM0.jpg": {
+  "slug": "george-town-burger-lobster",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up dish shot, not venue's place or room",
+  "at": "2026-12-19T19:36:39.186Z"
  },
  "george-town-burger-lobster\u0001https://upload.wikimedia.org/wikipedia/commons/2/22/Lobster_burger.jpg": {
   "slug": "george-town-burger-lobster",
@@ -20609,6 +20651,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer singing on concert stage, fits event theme.",
   "at": "2026-12-13T20:53:08.126Z"
+ },
+ "kobe-kobe-city-museum\u0001https://fastly.4sqi.net/img/general/original/41444698_QSwN8JSIT63vhUkaEw9RfMgowy9FMu3ZaQZ-jxGozpw.jpg": {
+  "slug": "kobe-kobe-city-museum",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Museum exterior with exhibition banners, Kobe",
+  "at": "2026-12-19T19:36:43.204Z"
  },
  "kobe-kobe-city-museum\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Kobe_city_museum02s3200.jpg": {
   "slug": "kobe-kobe-city-museum",
@@ -40059,6 +40107,24 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows OCBC Arena venue exterior with signage",
   "at": "2026-11-25T20:56:42.776Z"
+ },
+ "singapore-xava-skybar\u0001https://fastly.4sqi.net/img/general/original/85142592_jxnVITAueKxFeJKh2mP0bWd8P6cPWCUQL6rU5_-wI3s.jpg": {
+  "slug": "singapore-xava-skybar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up dish, not the venue's place/interior",
+  "at": "2026-12-19T19:36:48.880Z"
+ },
+ "singapore-xava-skybar\u0001https://fastly.4sqi.net/img/general/original/85142592_qUFacEdg6B0gpqrb_kNOucGECBKKb-WHDpliZfdlXxc.jpg": {
+  "slug": "singapore-xava-skybar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic city skyline, not showing Xava Skybar venue",
+  "at": "2026-12-19T19:36:46.359Z"
+ },
+ "singapore-xava-skybar\u0001https://fastly.4sqi.net/img/general/original/85142592_vh3c8DlSEC3YO343CGNSe-Vbz8Y4AB4msUhL78iGtcI.jpg": {
+  "slug": "singapore-xava-skybar",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of cocktail, not venue's place or room",
+  "at": "2026-12-19T19:36:47.674Z"
  },
  "singapore-yesung-about-the-things-we-called-ordinary-fan-meeting\u0001https://upload.wikimedia.org/wikipedia/commons/d/de/Yesung_from_%22My_Korean_Teacher%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2832801121644%29.jpg": {
   "slug": "singapore-yesung-about-the-things-we-called-ordinary-fan-meeting",

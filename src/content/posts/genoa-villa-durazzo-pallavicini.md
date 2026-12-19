@@ -1,39 +1,30 @@
 ---
 title: 'Villa Durazzo-Pallavicini: Genoa Travel Guide (4.6★)'
-description: >-
-  Villa Durazzo-Pallavicini in Genoa's Pegli district is a 19th-century romantic
-  park laid out as a theatrical walk through fake ruins, a lake and a small
-  botanical garden, with the villa museum at its heart. 4.6★ (3,271 reviews) —
-  what visitors say, hours, and tips.
+description: Villa Durazzo-Pallavicini in Genoa's Pegli district is a 19th-century romantic park laid out as a theatrical walk through fake ruins, a lake and a small botanical garden, with the villa museum at its heart. 4.6★ (3,271 reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Genoa
 category: attraction
 pubDate: '2026-09-14T07:46:41.376Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Villa_Durazzo_Pallavicini_Genova11.jpg/1920px-Villa_Durazzo_Pallavicini_Genova11.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Villa_Durazzo_Pallavicini_Genova3.jpg/3840px-Villa_Durazzo_Pallavicini_Genova3.jpg
   credit: 'Photo: Isabella.nevoso / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Villa_Durazzo_Pallavicini_Genova11.jpg
+  source: https://commons.wikimedia.org/wiki/File:Villa_Durazzo_Pallavicini_Genova3.jpg
   focus:
-    x: 55
-    'y': 45
+    x: 50
+    'y': 50
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/7/73/L%27altalena_cinese_di_Villa_Durazzo_Pallavicini_a_Genova%2C_aprile_2017.jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/7/73/L%27altalena_cinese_di_Villa_Durazzo_Pallavicini_a_Genova%2C_aprile_2017.jpg
     credit: 'Photo: Angelo G. Valle / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: >-
-      https://commons.wikimedia.org/wiki/File:L%27altalena_cinese_di_Villa_Durazzo_Pallavicini_a_Genova,_aprile_2017.jpg
+    source: https://commons.wikimedia.org/wiki/File:L%27altalena_cinese_di_Villa_Durazzo_Pallavicini_a_Genova,_aprile_2017.jpg
 place:
   id: ChIJ5022gUg_0xIRidja424FINk
   name: Villa Durazzo-Pallavicini
-  address: 'Via Ignazio Pallavicini, 13, 16155 Genova GE, Italy'
+  address: Via Ignazio Pallavicini, 13, 16155 Genova GE, Italy
   rating: 4.6
   userRatingsTotal: 3296
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15645511079312414857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15645511079312414857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_TEMPORARILY
   lat: 44.4258374
   lng: 8.8172476
@@ -67,39 +58,22 @@ place:
 tags:
   - genoa
   - park
-quickAnswer: >-
-  Villa Durazzo-Pallavicini in Genoa's Pegli district is a 19th-century romantic
-  park laid out as a theatrical walk through fake ruins, a lake and a small
-  botanical garden, with the villa museum at its heart. It's open Tuesday to
-  Sunday (closed Mondays), 9:30am-7pm on weekdays and slightly longer on
-  weekends, and weekends from 10am to 7pm are the busiest stretch, so aim for a
-  weekday morning if you can. Budget two to three hours to walk the full garden
-  circuit plus the museum.
+quickAnswer: Villa Durazzo-Pallavicini in Genoa's Pegli district is a 19th-century romantic park laid out as a theatrical walk through fake ruins, a lake and a small botanical garden, with the villa museum at its heart. It's open Tuesday to Sunday (closed Mondays), 9:30am-7pm on weekdays and slightly longer on weekends, and weekends from 10am to 7pm are the busiest stretch, so aim for a weekday morning if you can. Budget two to three hours to walk the full garden circuit plus the museum.
 faq:
   - q: How do I get to Villa Durazzo-Pallavicini from central Genoa?
-    a: >-
-      Take a regional train to Pegli station from Genova Piazza Principe or
-      Genova Brignole (under 30 minutes), then walk a few minutes to the
-      entrance on Via Ignazio Pallavicini.
+    a: Take a regional train to Pegli station from Genova Piazza Principe or Genova Brignole (under 30 minutes), then walk a few minutes to the entrance on Via Ignazio Pallavicini.
   - q: What are the opening hours?
-    a: >-
-      Closed Mondays. Tuesday to Friday 9:30am-7pm, Saturday and Sunday
-      10am-7:30pm. Hours can shift seasonally, so check before you travel.
+    a: Closed Mondays. Tuesday to Friday 9:30am-7pm, Saturday and Sunday 10am-7:30pm. Hours can shift seasonally, so check before you travel.
   - q: When is it least crowded?
-    a: >-
-      Weekends from 10am to 7pm are the busiest window, so a weekday visit,
-      ideally near opening, gives you the quietest walk through the garden.
+    a: Weekends from 10am to 7pm are the busiest window, so a weekday visit, ideally near opening, gives you the quietest walk through the garden.
   - q: How long should I plan for the visit?
-    a: >-
-      Two to three hours covers the full garden circuit plus a stop in the villa
-      museum. The outdoor walk alone is about 90 minutes at an easy pace.
+    a: Two to three hours covers the full garden circuit plus a stop in the villa museum. The outdoor walk alone is about 90 minutes at an easy pace.
   - q: Is there anything else to see nearby?
-    a: >-
-      Pegli's Naval Museum of Genoa is a short distance away and pairs well with
-      a garden visit if you want to make a half-day of the neighborhood.
+    a: Pegli's Naval Museum of Genoa is a short distance away and pairs well with a garden visit if you want to make a half-day of the neighborhood.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-18'
+heldReason: closed
 ---
 
 Genoa isn't a city people associate with landscape gardens, which is exactly why Villa Durazzo-Pallavicini catches visitors off guard. Tucked into the Pegli district on the western edge of the city, this park was built in the 1840s not as a garden but as a piece of theatre: a sequence of follies, grottoes and fake ruins designed to be walked through like a scripted journey.

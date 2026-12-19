@@ -4610,8 +4610,8 @@
   },
   "sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
    "width": 1055,
-   "attempts": 12,
-   "nextTry": "2026-12-19",
+   "attempts": 13,
+   "nextTry": "2026-12-26",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4624,8 +4624,8 @@
   },
   "bali-sana-uluwatu": {
    "width": 1080,
-   "attempts": 11,
-   "nextTry": "2026-12-19",
+   "attempts": 12,
+   "nextTry": "2026-12-26",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4947,5 +4947,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-19T08:34:13.896Z"
+ "updated": "2026-12-19T19:37:33.821Z"
 }
