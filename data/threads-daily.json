@@ -150,27 +150,30 @@
     "jakarta-enhypen-concert-in-jakarta",
     "niagara-falls-white-water-walk",
     "santa-maria-de-punilla-cosquin-rock-2027",
-    "lima-pitbull-in-lima"
+    "lima-pitbull-in-lima",
+    "london-aespa-world-tour"
   ],
-  "lastSentDay": "2026-12-19",
+  "lastSentDay": "2026-12-20",
   "material": {
-    "day": "2026-12-19",
-    "slug": "lima-pitbull-in-lima",
-    "title": "Pitbull in Lima: Dates, Tickets & Venue (Lima)",
+    "day": "2026-12-20",
+    "slug": "london-aespa-world-tour",
+    "title": "aespa World Tour: Dates, Tickets & Venue (London)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-19-lima-pitbull-in-lima-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-19-lima-pitbull-in-lima-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-4.jpg"
     ],
-    "igCaption": "Mr. Worldwide takes over Lima's Costa Verde for one night only — Tuesday, February 9, 2027, open-air at Multiespacio Costa 21 with the Pacific just steps away. Summer heat, sea breeze, and a whole stadium shouting \"Dale!\" back at him\n\n#Lima #Peru #events #travel #wanderatlas\n📷 Photo: slgckgc / Wikimedia Commons (CC BY 2.0) (edited)",
-    "thOption": "It's a Tuesday night show during Lima's evening rush hour, and getting home means thousands leaving at once down a road hemmed in by cliffs and sea. Would you brave it?",
-    "link": "https://wanderatlasguides.com/posts/lima-pitbull-in-lima/"
+    "igCaption": "The O2's white canopy hides a full indoor street — and on 16 January 2027, it fills with aespa's MY fanbase for a night of lightsticks, fanchants and banners under the Greenwich dome.\n\n#London #UnitedKingdom #events #aespa #TheO2\n📷 Photo: plumflower snow / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: davidjlee / Wikimedia Commons (CC BY 4.0) (edited)",
+    "thOption": "At K-pop shows, lightsticks can be Bluetooth-synced so the whole arena turns into one moving picture during the performance. Ever seen a crowd light up like that in person?",
+    "link": "https://wanderatlasguides.com/posts/london-aespa-world-tour/"
   },
   "social": {
-    "thDay": "2026-12-19",
-    "thId": "17986395534139530",
+    "thDay": "2026-12-20",
+    "thId": "17922302793505336",
     "igDay": "2026-12-18",
     "igId": "17933562036185629",
-    "thSlug": "lima-pitbull-in-lima",
+    "thSlug": "london-aespa-world-tour",
     "igSlug": "santa-maria-de-punilla-cosquin-rock-2027",
     "history": [
       {
@@ -1379,7 +1382,17 @@
       {
         "day": "2026-12-13",
         "slug": "singapore-chinese-new-year-river-hongbao-festival-singapore",
-        "thId": "18137059090757441"
+        "thId": "18137059090757441",
+        "insights": {
+          "at": "2026-12-20",
+          "th": {
+            "views": 22,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-14",
@@ -1413,6 +1426,11 @@
         "day": "2026-12-19",
         "slug": "lima-pitbull-in-lima",
         "thId": "17986395534139530"
+      },
+      {
+        "day": "2026-12-20",
+        "slug": "london-aespa-world-tour",
+        "thId": "17922302793505336"
       }
     ]
   }
