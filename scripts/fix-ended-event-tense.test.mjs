@@ -205,6 +205,20 @@ t('own: "earlier"와 "years"가 멀리 떨어지면 역사가 아니다 (사이 
 t('splitSentences: 이어 붙이면 원문 그대로 (CRLF 포함)', () => {
   return splitSentences(PRIMAVERA).join('') === PRIMAVERA ? null : '원문이 복원되지 않음';
 });
+// 12-19: 체인스모커스 멤버 "Drew Taggart"를 동사 drew 로 읽어 맞는 수리를 거부했다.
+t('own/invented: 이름 "Drew Taggart"는 동사 drew 가 아니다', () => {
+  const name = 'The Chainsmokers are the New York duo of Alex Pall and Drew Taggart, known for singalong hits.';
+  const hits = [...ownEditionOutcomes(name, 2026), ...inventedOutcomes('An American duo.', name)];
+  return hits.length ? `오탐: ${JSON.stringify(hits)}` : null;
+});
+t('own/invented: 이름 옆의 진짜 결과 주장은 그대로 잡는다', () => {
+  const got = [
+    ownEditionOutcomes('The show drew Mumbai crowds.', 2026)[0]?.verb,
+    ownEditionOutcomes("Drew Taggart's Mumbai set sold out.", 2026)[0]?.verb,
+    inventedOutcomes('Alex Pall and Drew Taggart headline.', 'Alex Pall and Drew Taggart drew fans.')[0]?.verb,
+  ].join('|');
+  return got === 'drew|sold out|drew' ? null : `놓침: ${got}`;
+});
 
 let fail = 0;
 for (const [name, fn] of cases) {

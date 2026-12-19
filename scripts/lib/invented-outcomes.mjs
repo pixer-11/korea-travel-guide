@@ -62,6 +62,13 @@ export function splitSentences(text) {
 
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const norm = (s) => s.replace(/\s+/g, ' ').trim();
+// "Drew" is also a first name. "the New York duo of Alex Pall and Drew Taggart"
+// read as "drew", so the guard refused a correct rewrite of The Chainsmokers in
+// Mumbai and would have paid Opus for it again on every run (2026-12-19). Only
+// a capital D before another capitalised word is a name; the mask keeps the
+// length, so match positions still point into the sentence, and a real claim
+// later in the same sentence ("Drew Taggart's set sold out") is still found.
+const maskNames = (s) => s.replace(/\bDrew(?=\s+\p{Lu})/gu, '____');
 
 // Which edition is a sentence talking about? Years, and the relative words
 // that stand in for one. "The 2025 edition sold out" and "the 2026 edition
@@ -93,11 +100,11 @@ const sameEdition = (a, b) => {
  * @returns {{ sentence: string, verb: string }[]}  empty when clean
  */
 export function inventedOutcomes(original, rewritten) {
-  const sourceSentences = splitSentences(String(original || '')).map(norm);
+  const sourceSentences = splitSentences(String(original || '')).map((s) => maskNames(norm(s)));
   const hits = [];
   for (const raw of splitSentences(String(rewritten || ''))) {
     const sentence = norm(raw);
-    for (const m of sentence.matchAll(OUTCOME_VERB)) {
+    for (const m of maskNames(sentence).matchAll(OUTCOME_VERB)) {
       const verb = m[0];
       const re = new RegExp(`\\b${escapeRe(norm(verb))}\\b`, 'i');
       if (sourceSentences.some((s) => re.test(s) && sameEdition(s, sentence))) continue;
@@ -136,7 +143,7 @@ export function ownEditionOutcomes(text, eventYear) {
   for (const raw of splitSentences(String(text || ''))) {
     const sentence = norm(raw);
     // exec on a non-global copy: with the g flag, match() drops the index.
-    const m = new RegExp(OWN_EDITION_VERB.source, 'i').exec(sentence);
+    const m = new RegExp(OWN_EDITION_VERB.source, 'i').exec(maskNames(sentence));
     if (!m) continue;
     // The history exemption reads the WHOLE sentence, so one historical clause
     // used to carry an own-edition outcome out with it: "The venue has hosted
