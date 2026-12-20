@@ -14,6 +14,14 @@ eventOffers:
   free: true
   currency: IDR
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Pura_Taman_Ayun_terletak_di_Mengwi%2C_Bali.jpg/1280px-Pura_Taman_Ayun_terletak_di_Mengwi%2C_Bali.jpg'
+  credit: 'Photo: Cindi CGJ (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Pura Taman Ayun terletak di Mengwi, Bali.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - mengwi

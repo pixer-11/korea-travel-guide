@@ -11,7 +11,6 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Kumeū Showgrounds
 eventFactsAsked: true
-gallery: []
 tags:
   - auckland
   - event
@@ -29,6 +28,16 @@ faq:
     a: The Kumeū wine area has cellar doors such as Kumeu River Wines and Soljans Estate along SH16. Muriwai Beach and its gannet colony are about 20 minutes west.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Folk_music_in_Gozo.jpg/3840px-Folk_music_in_Gozo.jpg
+  credit: 'Photo: AntonellaVella / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Folk_music_in_Gozo.jpg
+  focus:
+    x: 34
+    'y': 29
+    top: 15
+    bottom: 42
 ---
 
 Kumeū sits about 25km northwest of central Auckland. The suburbs thin out into vineyards, orchards and lifestyle blocks, and then comes a flat country showground on the edge of the village. For four days at the end of January it fills with acoustic music: guitars, fiddles and voices across open grass in the height of the New Zealand summer.

@@ -4417,7 +4417,10 @@
   "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg/3840px-Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg": 3840,
   "sydney-australian-open-badminton-sathio-group-australian-open\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Friendly_match_between_Australian_and_Indonesian_badminton_players_2016.jpg/3840px-Friendly_match_between_Australian_and_Indonesian_badminton_players_2016.jpg": 3840,
   "westport-buller-gorge-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/BullerGorgeFromPlateau.JPG/3840px-BullerGorgeFromPlateau.JPG": 3840,
-  "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg": 3840
+  "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg": 3840,
+  "auckland-auckland-folk-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Folk_music_in_Gozo.jpg/3840px-Folk_music_in_Gozo.jpg": 3840,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
+  "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/e/ee/Tarawera-0834.jpg": 1200
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4699,8 +4702,8 @@
   },
   "paris-hando-champs-elysees": {
    "width": 1080,
-   "attempts": 7,
-   "nextTry": "2026-12-20",
+   "attempts": 8,
+   "nextTry": "2026-12-27",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -4969,5 +4972,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-20T21:19:30.049Z"
+ "updated": "2026-12-20T21:23:33.336Z"
 }

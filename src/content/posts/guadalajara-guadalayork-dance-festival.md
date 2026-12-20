@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: HMB Hotel Guadalajara
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/8a/Skyline_Guadalajara_Americas_IMG_20211017_145130.jpg'
+  credit: 'Photo: Isacdaavid / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Skyline_Guadalajara_Americas_IMG_20211017_145130.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - guadalajara

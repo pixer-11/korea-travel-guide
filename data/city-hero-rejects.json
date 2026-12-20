@@ -454,5 +454,9 @@
  "Manchester\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Manchester_Skyline_Night.jpg/3840px-Manchester_Skyline_Night.jpg": {
   "reason": "This is Manchester, New Hampshire USA, not UK",
   "at": "2026-12-18T19:38:26.705Z"
+ },
+ "cover:Getafe\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Plaza_del_General_Palacio_-_Getafe_01.jpg/1280px-Plaza_del_General_Palacio_-_Getafe_01.jpg": {
+  "reason": "Photo of an informational plaque, not a city view",
+  "at": "2026-12-20T21:24:09.167Z"
  }
 }

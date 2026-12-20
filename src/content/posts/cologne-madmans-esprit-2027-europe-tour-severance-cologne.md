@@ -14,6 +14,14 @@ eventPerformer:
   name: Madmans Esprit
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/8e/Evening_skyline_-_Cologne%2C_Germany_-_panoramio.jpg'
+  credit: 'Photo: Sergey Ashmarin / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Evening_skyline_-_Cologne,_Germany_-_panoramio.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - cologne

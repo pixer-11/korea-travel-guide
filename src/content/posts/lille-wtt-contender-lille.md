@@ -14,6 +14,14 @@ eventOrganizer:
   name: World Table Tennis (WTT)
   url: https://www.worldtabletennis.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/H%C3%B4tel_Virnot_de_Lamissart%2C_52_fa%C3%A7ade_de_l%27Esplanade%2C_Lille.jpg/1280px-H%C3%B4tel_Virnot_de_Lamissart%2C_52_fa%C3%A7ade_de_l%27Esplanade%2C_Lille.jpg'
+  credit: 'Photo: Pierre André Leclercq (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Hôtel Virnot de Lamissart, 52 façade de l''Esplanade, Lille.jpg'
+  focus:
+    x: 40
+    y: 45
 gallery: []
 tags:
   - lille

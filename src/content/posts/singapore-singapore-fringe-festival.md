@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Esplanade – Theatres on the Bay and multiple venues citywide
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/2/27/Singapore_skyline_2022.jpg'
+  credit: 'Photo: Bruce Poon / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Singapore_skyline_2022.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - singapore

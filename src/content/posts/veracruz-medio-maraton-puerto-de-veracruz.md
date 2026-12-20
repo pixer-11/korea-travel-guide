@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Bulevar Ávila Camacho, frente al Hotel Costa Verde, Boca del Río, Veracruz (start); finish at Universidad Veracruzana at
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg/1280px-Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg'
+  credit: 'Photo: Carlos Valenzuela (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Miguel Aleman Blvd, Veracruz, p1 2019.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - veracruz

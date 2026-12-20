@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: 'Start: Avenida Vila-real; Finish: Parque Ribalta'
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/3a/Desembocadura_del_Rio_Seco_%28Castell%C3%B3n_de_la_Plana%29.JPG'
+  credit: 'Photo: Juan Emilio Prades Bel / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Desembocadura_del_Rio_Seco_(Castell%C3%B3n_de_la_Plana).JPG'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - castellón de la plana

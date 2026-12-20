@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: 'Estadio Juan de la Cierva (start: Avda. Juan de Borbón)'
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/01/Getafe_-_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Magdalena_01.jpg'
+  credit: 'Photo: Zarateman / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Getafe_-_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Magdalena_01.jpg'
+  focus:
+    x: 55
+    y: 45
 gallery: []
 tags:
   - getafe

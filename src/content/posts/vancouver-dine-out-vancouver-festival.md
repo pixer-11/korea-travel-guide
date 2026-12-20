@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Various restaurants across Metro Vancouver
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Vancouver_%28BC%2C_Canada%29%2C_Canada_Place_--_2022_--_2093.jpg/3840px-Vancouver_%28BC%2C_Canada%29%2C_Canada_Place_--_2022_--_2093.jpg'
+  credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Canada_Place_--_2022_--_2093.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - vancouver

@@ -14,6 +14,14 @@ eventPerformer:
   name: 1VERSE
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurt_Bethmannpark.2.20130508.jpg/3840px-Frankfurt_Bethmannpark.2.20130508.jpg'
+  credit: 'Photo: Epizentrum / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Frankfurt_Bethmannpark.2.20130508.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - frankfurt

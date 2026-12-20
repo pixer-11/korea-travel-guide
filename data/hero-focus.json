@@ -10078,5 +10078,93 @@
    "x": 50,
    "y": 40
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/3/3a/Desembocadura_del_Rio_Seco_%28Castell%C3%B3n_de_la_Plana%29.JPG": {
+  "w": 3072,
+  "h": 2304,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/8/8e/Evening_skyline_-_Cologne%2C_Germany_-_panoramio.jpg": {
+  "w": 2418,
+  "h": 1500,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurt_Bethmannpark.2.20130508.jpg/3840px-Frankfurt_Bethmannpark.2.20130508.jpg": {
+  "w": 3840,
+  "h": 2199,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/0/01/Getafe_-_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Magdalena_01.jpg": {
+  "w": 2304,
+  "h": 1536,
+  "focus": {
+   "x": 55,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/8/8a/Skyline_Guadalajara_Americas_IMG_20211017_145130.jpg": {
+  "w": 3264,
+  "h": 1504,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/H%C3%B4tel_Virnot_de_Lamissart%2C_52_fa%C3%A7ade_de_l%27Esplanade%2C_Lille.jpg/1280px-H%C3%B4tel_Virnot_de_Lamissart%2C_52_fa%C3%A7ade_de_l%27Esplanade%2C_Lille.jpg": {
+  "w": 1280,
+  "h": 625,
+  "focus": {
+   "x": 40,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Pura_Taman_Ayun_terletak_di_Mengwi%2C_Bali.jpg/1280px-Pura_Taman_Ayun_terletak_di_Mengwi%2C_Bali.jpg": {
+  "w": 1280,
+  "h": 848,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/2/27/Singapore_skyline_2022.jpg": {
+  "w": 2560,
+  "h": 1707,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/e/e2/Puerta_de_los_Serranos%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_30.JPG": {
+  "w": 3806,
+  "h": 2828,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Vancouver_%28BC%2C_Canada%29%2C_Canada_Place_--_2022_--_2093.jpg/3840px-Vancouver_%28BC%2C_Canada%29%2C_Canada_Place_--_2022_--_2093.jpg": {
+  "w": 3840,
+  "h": 2160,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg/1280px-Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg": {
+  "w": 1280,
+  "h": 850,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
  }
 }

@@ -2030,6 +2030,12 @@
   "reason": "publish gate: Gallery interior with artworks, representative of art gallery",
   "at": "2026-10-21T07:49:46.778Z"
  },
+ "auckland-auckland-folk-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Folk_music_in_Gozo.jpg/3840px-Folk_music_in_Gozo.jpg": {
+  "slug": "auckland-auckland-folk-festival",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Folk musicians performing with percussion instruments",
+  "at": "2026-12-20T21:21:00.365Z"
+ },
  "auckland-auckland-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Auckland_Museum_%E2%80%9CUnder_the_Dome%E2%80%9D.jpg/3840px-Auckland_Museum_%E2%80%9CUnder_the_Dome%E2%80%9D.jpg": {
   "slug": "auckland-auckland-museum",
   "verdict": "MATCH",
@@ -5198,8 +5204,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Belfast cityscape view from elevated modern venue",
-  "at": "2026-12-16T19:36:15.378Z"
+  "reason": "patrol replace: Belfast cityscape from elevated indoor venue",
+  "at": "2026-12-20T21:21:06.677Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
@@ -13122,6 +13128,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"pesta\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-16T08:12:55.857Z"
+ },
+ "getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe\u0001https://upload.wikimedia.org/wikipedia/commons/4/45/Adana_Half_Marathon_-_15th_Start.png": {
+  "slug": "getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Different event: Adana marathon in Turkey, not Getafe",
+  "at": "2026-12-20T21:21:45.161Z"
  },
  "gili-islands-gili-meno-beach\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Beach_on_the_island%2C_Tropical_cyclone%2C_Gili_Meno_Island%2C_Indonesia.jpg/3840px-Beach_on_the_island%2C_Tropical_cyclone%2C_Gili_Meno_Island%2C_Indonesia.jpg": {
   "slug": "gili-islands-gili-meno-beach",
@@ -28305,6 +28317,12 @@
   "reason": "patrol replace: Formula 1 podium ceremony at Monza circuit",
   "at": "2026-08-22T14:37:02.145Z"
  },
+ "monza-palazzo-dell-arengario\u0001https://fastly.4sqi.net/img/general/original/79011956_ArniDfGunKReSgYFzpam5_SbhK1nLOdXFbe3uKpfEPw.jpg": {
+  "slug": "monza-palazzo-dell-arengario",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Iconic medieval brick palace with tower, Monza.",
+  "at": "2026-12-20T21:22:11.722Z"
+ },
  "monza-palazzo-dell-arengario\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Arengario_Milano_Museo_900.jpg/1920px-Arengario_Milano_Museo_900.jpg": {
   "slug": "monza-palazzo-dell-arengario",
   "verdict": "MATCH",
@@ -35700,6 +35718,18 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows redwood treewalk platform and bridge, matches venue",
   "at": "2026-12-20T07:28:07.306Z"
+ },
+ "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/e/ee/Tarawera-0834.jpg": {
+  "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Lake Tarawera and forest, Rotorua venue context",
+  "at": "2026-12-20T21:22:20.028Z"
+ },
+ "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Tarawera_%2832082877964%29.jpg/3840px-Tarawera_%2832082877964%29.jpg": {
+  "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic lake landscape, not race venue or event",
+  "at": "2026-12-20T21:22:17.139Z"
  },
  "ruhpolding-biathlon-world-cup-ruhpolding\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/Sanna-Leena_Perunka_1.jpg": {
   "slug": "ruhpolding-biathlon-world-cup-ruhpolding",
