@@ -3830,5 +3830,200 @@
         "delta": -13
       }
     ]
+  },
+  {
+    "week": "2026-12-20",
+    "pageviews": 10220,
+    "visits": 10030,
+    "top": [
+      {
+        "path": "/zh/posts/beijing-dan-chyi-2026-concert-beijing/",
+        "views": 106
+      },
+      {
+        "path": "/zh/posts/shanghai-wtt-champions-shanghai/",
+        "views": 84
+      },
+      {
+        "path": "/",
+        "views": 76
+      },
+      {
+        "path": "/zh/itinerary/berlin-3-days/",
+        "views": 59
+      },
+      {
+        "path": "/zh/posts/hangzhou-vct-china-kickoff-valorant/",
+        "views": 41
+      },
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "views": 27
+      },
+      {
+        "path": "/posts/shanghai-wtt-champions-shanghai/",
+        "views": 25
+      },
+      {
+        "path": "/zh/posts/macau-f4-meteor-garden-reunion-world-tour-f-forever-macau/",
+        "views": 23
+      },
+      {
+        "path": "/zh/posts/kuala-lumpur-bts-world-tour-arirang/",
+        "views": 22
+      },
+      {
+        "path": "/zh/regions/austin/",
+        "views": 21
+      },
+      {
+        "path": "/zh/posts/macau-2026-iqiyi-scream-night-scream-carnival/",
+        "views": 20
+      },
+      {
+        "path": "/zh/posts/pamukkale-hierapolis-ancient-theater/",
+        "views": 20
+      },
+      {
+        "path": "/zh/posts/phoenix-nba-all-star-game-2027/",
+        "views": 18
+      },
+      {
+        "path": "/zh/",
+        "views": 18
+      },
+      {
+        "path": "/zh/posts/fuzhou-china-national-table-tennis-championships-singles-team-finals/",
+        "views": 18
+      },
+      {
+        "path": "/itinerary/",
+        "views": 18
+      },
+      {
+        "path": "/zh/posts/macau-macao-international-marathon/",
+        "views": 17
+      },
+      {
+        "path": "/zh/posts/milan-galleria-vittorio-emanuele-ii/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/tokyo-bigbang-japan-dome-tour-tokyo/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/singapore-pgl-major-singapore-2026-playoffs-counter-strike-2/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/singapore-bts-arirang-world-tour/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/chinatown-chinatown-complex/",
+        "views": 16
+      },
+      {
+        "path": "/zh/posts/ulaanbaatar-sukhbaatar-square/",
+        "views": 16
+      },
+      {
+        "path": "/ko/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/tokyo-shibuya-crossing/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/bohol-bilar-man-made-forest/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/seoul-melon-music-awards-mma-2026/",
+        "views": 15
+      },
+      {
+        "path": "/zh/posts/kuala-lumpur-visit-malaysia-2026-christmas-celebration/",
+        "views": 14
+      },
+      {
+        "path": "/zh/posts/ulaanbaatar-state-department-store/",
+        "views": 14
+      },
+      {
+        "path": "/zh/posts/shanghai-ignis-table/",
+        "views": 14
+      }
+    ],
+    "risers": [
+      {
+        "path": "/zh/posts/beijing-dan-chyi-2026-concert-beijing/",
+        "delta": 91
+      },
+      {
+        "path": "/zh/posts/shanghai-wtt-champions-shanghai/",
+        "delta": 84
+      },
+      {
+        "path": "/zh/itinerary/berlin-3-days/",
+        "delta": 59
+      },
+      {
+        "path": "/zh/posts/hangzhou-vct-china-kickoff-valorant/",
+        "delta": 29
+      },
+      {
+        "path": "/posts/shanghai-wtt-champions-shanghai/",
+        "delta": 25
+      },
+      {
+        "path": "/zh/posts/macau-f4-meteor-garden-reunion-world-tour-f-forever-macau/",
+        "delta": 23
+      },
+      {
+        "path": "/zh/posts/pamukkale-hierapolis-ancient-theater/",
+        "delta": 20
+      },
+      {
+        "path": "/zh/posts/phoenix-nba-all-star-game-2027/",
+        "delta": 18
+      }
+    ],
+    "fallers": [
+      {
+        "path": "/zh/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": -30
+      },
+      {
+        "path": "/zh/posts/ningbo-jackson-wang-live-ningbo/",
+        "delta": -26
+      },
+      {
+        "path": "/",
+        "delta": -21
+      },
+      {
+        "path": "/zh/tools/when-to-go/australia/january/",
+        "delta": -21
+      },
+      {
+        "path": "/ko/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": -19
+      },
+      {
+        "path": "/zh/tools/when-to-go/australia/february/",
+        "delta": -18
+      },
+      {
+        "path": "/zh/posts/beijing-world-aquatics-swimming-championships-25m-beijing/",
+        "delta": -15
+      },
+      {
+        "path": "/posts/hangzhou-bwf-world-tour-finals/",
+        "delta": -15
+      }
+    ]
   }
 ]
