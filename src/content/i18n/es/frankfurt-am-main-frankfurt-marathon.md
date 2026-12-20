@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-am-main-frankfurt-marathon
-srcHash: 'e04413963d5b'
+srcHash: 'b58789783005'
 title: 'Maratón de Fráncfort: fechas, inscripciones y sede (Fráncfort del Meno)'
 description: El Maratón de Fráncfort 2026 tenía como fecha el 25 de octubre de 2026. La salida y la llegada estaban en el recinto ferial de la Messe, con su célebre meta bajo techo en el interior de la Festhalle.
 quickAnswer: La fecha anunciada para el Maratón de Fráncfort, en Fráncfort del Meno (Frankfurt am Main), era el 25 de octubre de 2026. La salida y la llegada se situaban en torno al recinto ferial de la Messe, y la famosa meta bajo techo estaba dentro de la Festhalle. Como la carrera discurría por vías públicas, seguirla desde el recorrido no costaba nada. Los corredores se inscribían a través del registro oficial de la prueba.
@@ -47,7 +47,7 @@ En años anteriores, la recogida de dorsales y la feria del corredor se celebrar
 
 La fecha de 2026 tiene una particularidad. El 25 de octubre de 2026 es el último domingo de octubre, la noche en que Europa central abandona el horario de verano y vuelve al horario estándar. A las 3:00, los relojes se retrasan hasta las 2:00.
 
-Para los corredores, eso supone un regalo: una hora más de sueño antes de una salida matinal. Pero también una trampa. Los teléfonos se actualizan solos; el despertador de la habitación del hotel o un reloj antiguo, quizá no.
+Para los corredores, eso supone un regalo: una hora más de sueño antes de una salida matinal. Pero también puede causar confusión. Los teléfonos se actualizan solos; el despertador de la habitación del hotel o un reloj antiguo, quizá no.
 
 - Las alarmas del móvil adoptan la nueva hora de forma automática, algo que los despertadores de mesilla a menudo no hacen.
 - Los horarios de salida se expresan en hora local, que tras el cambio corresponde al horario estándar y no al de verano.

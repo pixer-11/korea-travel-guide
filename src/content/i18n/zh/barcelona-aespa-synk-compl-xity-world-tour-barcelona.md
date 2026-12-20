@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-aespa-synk-compl-xity-world-tour-barcelona
-srcHash: '23e6ec8ab209'
+srcHash: '2b1494853c53'
 title: 'aespa SYNK: COMPLÆXITY 世界巡演巴塞罗那站：日期、门票与场馆（巴塞罗那）'
 description: 'aespa SYNK: COMPLÆXITY 世界巡演在西班牙只设巴塞罗那一站，日期为2027年1月31日，场馆是蒙特惠奇山上的圣乔迪宫（Palau Sant Jordi）。'
 quickAnswer: 'aespa SYNK: COMPLÆXITY 世界巡演在西班牙只设巴塞罗那一站，日期为2027年1月31日，场馆是蒙特惠奇山上的圣乔迪宫（Palau Sant Jordi）。主办方SM娱乐通过aespa官方渠道发布门票和巡演信息。大多数粉丝乘地铁到西班牙广场站（Espanya），再步行或搭自动扶梯上山前往场馆。'
@@ -53,7 +53,7 @@ aespa历次主巡演都冠以SYNK之名，此前分别是SYNK: HYPER LINE和SYNK
 
 ## 巴塞罗那K-pop粉丝的观演习惯
 
-K-pop演唱会有不少功课是在开场前做的。粉丝通常整个下午都待在体育馆外的广场上，交换小卡和手工应援物，互相比较手灯。aespa官方手灯是看台上的标配，许多粉丝会在演出当晚通过应用程序同步手灯。
+K-pop演唱会有不少功课是在开场前做的。粉丝通常整个下午都待在体育馆外的广场上，交换小卡和手工应援物，互相比较手灯。aespa官方手灯是看台上的标配，许多粉丝来时手灯已经通过应用程序同步好了。
 
 以下几条当地习惯值得了解：
 

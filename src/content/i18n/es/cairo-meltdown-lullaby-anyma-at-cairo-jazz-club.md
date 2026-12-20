@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-meltdown-lullaby-anyma-at-cairo-jazz-club
-srcHash: '8cec15d66e42'
+srcHash: '392d18d2fe89'
 title: 'Meltdown Lullaby (Anyma) en Cairo Jazz Club: fechas, entradas y recinto (El Cairo)'
 description: Meltdown Lullaby (Anyma) en Cairo Jazz Club es una actuación de Anyma de una sola noche en Cairo Jazz Club 610, con fecha del sábado 9 de enero de 2027.
 quickAnswer: Meltdown Lullaby (Anyma) en Cairo Jazz Club es una actuación de Anyma de una sola noche en Cairo Jazz Club 610, con fecha del sábado 9 de enero de 2027. Las entradas y los detalles de la velada aparecen en la web oficial y en las redes sociales de Cairo Jazz Club. Como el metro no llega hasta allí, la mayoría del público va a 610 en Uber o Careem.
@@ -55,7 +55,7 @@ Estas son algunas costumbres de los habituales:
 - **Vestir casual elegante o en tonos oscuros.** La mayoría del público va de negro, algo muy acorde con una noche de estilo Afterlife. La ropa de playa y la deportiva desentonan.
 - **Llevar libras egipcias además de la tarjeta.** En los locales de El Cairo se acepta tarjeta con frecuencia, pero el efectivo es el recurso seguro en la barra y para las propinas.
 - **Dejar propina al personal de barra.** En Egipto es costumbre añadir un poco más a la cuenta.
-- **Abrigarse.** En enero las noches de El Cairo son frías y a menudo rondan los 10 °C, así que la gente lleva chaqueta para la cola y para el regreso.
+- **Abrigarse.** En enero las noches de El Cairo son frías, así que la gente lleva chaqueta para la cola y para el regreso.
 
 En cuanto a las entradas, Cairo Jazz Club anuncia sus sesiones y los enlaces de venta en su web oficial y en sus redes sociales. Los canales del propio Anyma también recogen las fechas de su gira.
 

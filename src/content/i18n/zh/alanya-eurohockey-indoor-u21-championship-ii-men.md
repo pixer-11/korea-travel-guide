@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alanya-eurohockey-indoor-u21-championship-ii-men
-srcHash: 'e24452747ddf'
+srcHash: '76496560aac1'
 title: 欧洲U21男子室内曲棍球二级锦标赛：日期、门票与场馆（阿兰亚）
 description: 欧洲U21男子室内曲棍球二级锦标赛的日程为2027年1月22日至24日，举办地为土耳其阿兰亚，三天比赛全部在阿兰亚阿塔图尔克体育馆（Alanya Atatürk Spor Salonu）进行。
 quickAnswer: 欧洲U21男子室内曲棍球二级锦标赛的日程为2027年1月22日至24日，举办地为土耳其阿兰亚，三天比赛全部在阿兰亚阿塔图尔克体育馆（Alanya Atatürk Spor Salonu）进行。赛事由欧洲曲棍球联合会（EuroHockey）主办，赛程、赛果以及门票或入场相关信息均发布在eurohockey.org上。大多数观众选择飞抵加齐帕夏-阿兰亚机场或安塔利亚机场，趁着冬季淡季的清静，看球之余再去城堡半岛走走。

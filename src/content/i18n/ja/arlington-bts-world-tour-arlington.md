@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: arlington-bts-world-tour-arlington
-srcHash: '15c21c26ac15'
+srcHash: '05cfcb33b3de'
 title: BTSワールドツアー・アーリントン公演の基本情報（アーリントン）
 description: BTSの4度目となるワールドツアーは、テキサス州アーリントンのAT&Tスタジアム（AT&T Stadium）で2026年8月15日〜16日に予定されていました。メンバー全員が韓国の兵役を終えてから、初めてのスタジアム公演でした。
 quickAnswer: BTSの4度目となるワールドツアーは、テキサス州アーリントンのAT&Tスタジアム（AT&T Stadium）で2026年8月15日〜16日に予定されていました。メンバー全員が韓国の兵役を終えてから、初めてのスタジアム公演でした。チケットの販売窓口は、BTSとBig Hit Musicの公式ツアーチャンネル、そしてチケットマスター（Ticketmaster）およびAT&Tスタジアムの正規ボックスオフィスに限られていました。

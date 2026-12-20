@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-atif-aslam-live
-srcHash: 'afb7797b8bc0'
+srcHash: 'e9415e2ddaf0'
 title: 阿蒂夫·阿斯拉姆迪拜演唱会：日期、门票与场馆
 description: 阿蒂夫·阿斯拉姆迪拜演唱会的日程为2026年11月27日，地点是City Walk的可口可乐竞技场。本文介绍场馆、交通，以及他在迪拜演出的现场氛围。
 quickAnswer: 阿蒂夫·阿斯拉姆（Atif Aslam）迪拜演唱会的日程为2026年11月27日，地点是City Walk的可口可乐竞技场（Coca-Cola Arena）。在此之前，这位巴基斯坦歌手的迪拜演唱会已连续五年门票售罄，这场演出也因此被宣传为他的回归之作。竞技场的演出门票通过其官方网站和售票处发售。

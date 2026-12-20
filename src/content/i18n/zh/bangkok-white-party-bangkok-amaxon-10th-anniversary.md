@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-white-party-bangkok-amaxon-10th-anniversary
-srcHash: '62cf65bde367'
+srcHash: '315d8d67e07d'
 title: 曼谷白色派对（AmaXon十周年）：日期、门票与场地（曼谷）
 description: 曼谷白色派对（White Party Bangkok）AmaXon十周年在曼谷举办，日程为2026年12月29日至2027年1月3日。
 quickAnswer: 曼谷白色派对（White Party Bangkok）AmaXon十周年在曼谷举办，日程为2026年12月29日至2027年1月3日。这是一场为期六天的跨年派对节：先在河畔举行开幕派对，随后在暹罗百丽宫（Siam Paragon）内的百丽宫展厅（Paragon Hall）连办四个大夜场，最后在NEX Hall以Beef Ball闭幕派对收尾。门票、场地信息及每晚的演出阵容，主办方均在曼谷白色派对官方渠道公布。
@@ -26,7 +26,7 @@ faq:
 
 - **开幕派对**：在城市湄南河（昭披耶河）一侧的河畔举行
 - **四个主场夜**：在暹罗百丽宫内的会展厅百丽宫展厅举行
-- **闭幕派对**：即Beef Ball，在NEX Hall举行
+- **闭幕派对**：在NEX Hall举行
 
 整个活动横跨跨年夜，因此百丽宫展厅的其中一晚，恰好赶上曼谷各大商场和河岸燃放烟花迎接新年的倒数时刻。
 

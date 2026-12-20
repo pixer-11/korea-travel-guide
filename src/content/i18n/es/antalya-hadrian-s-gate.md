@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-hadrian-s-gate
-srcHash: '4169e8873a16'
+srcHash: '80a6ac227020'
 title: 'Puerta de Adriano: guía de viaje de Antalya'
 description: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano.'
 quickAnswer: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano. Es gratuita, al aire libre, y basta con 15-20 minutos para verla con calma, aunque merece la pena combinarla con un paseo por las callejuelas de Kaleiçi. Ve a primera hora de la mañana o después del atardecer para evitar los grupos turísticos y el calor del mediodía que llenan la puerta a media mañana.'
@@ -40,7 +40,7 @@ Un breve paseo cuesta abajo te lleva hasta el antiguo puerto, y tanto la Torre d
 
 ## Cuándo ir
 
-Con una valoración de 4,7 basada en más de 13.000 reseñas, este es uno de los lugares más visitados de Antalya, y se nota: los grupos turísticos suelen desfilar por aquí entre media mañana y última hora de la tarde, sobre todo cuando hay cruceros o excursiones en autocar en la ciudad. La puerta en sí es compacta, así que incluso una afluencia moderada puede hacer que resulte complicado tomar fotos.
+Con una valoración de 4,7 según las reseñas de visitantes en internet, este es uno de los lugares más visitados de Antalya, y se nota: los grupos turísticos suelen desfilar por aquí entre media mañana y última hora de la tarde, sobre todo cuando hay cruceros o excursiones en autocar en la ciudad. La puerta en sí es compacta, así que incluso una afluencia moderada puede hacer que resulte complicado tomar fotos.
 
 A primera hora de la mañana, justo después del amanecer, o durante la hora posterior al atardecer, cuando la piedra se ilumina con una luz cálida, hay mucha más calma y menos calor, especialmente en los meses de verano, cuando el calor del mediodía en Antalya es intenso.
 

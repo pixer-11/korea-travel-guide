@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi
-srcHash: '0deda7547890'
+srcHash: 'b45d77be3eea'
 title: 'Campeonato Mundial Multideporte de World Triathlon 2026 en Abu Dabi: fechas, entradas y sede'
 description: El Campeonato Mundial Multideporte de World Triathlon 2026 tenía como fechas anunciadas del 13 al 22 de noviembre de 2026, en la isla de Hudayriyat, y era la primera edición celebrada en Oriente Medio.
 quickAnswer: Las fechas anunciadas para el Campeonato Mundial Multideporte de World Triathlon 2026 en Abu Dabi eran del 13 al 22 de noviembre de 2026, con la isla de Hudayriyat (Hudayriyat Island) como sede. Se presentó como la primera edición del campeonato en Oriente Medio. Según la organización, iban a competir más de 4000 deportistas en seis disciplinas, entre ellas las pruebas WTCS Elite y los títulos mundiales de acuatlón y de triatlón cross.
@@ -45,7 +45,7 @@ Quienes preferían alojarse cerca solían elegir hoteles en Al Bateen, a lo larg
 
 Los aficionados con experiencia en triatlón no se quedaban quietos en un solo sitio, sino que se desplazaban a lo largo del recorrido. En la zona de transición se ganan y se pierden las carreras. El tramo de carrera a pie era el que permitía ver durante más tiempo a cada deportista, ya que en la mayoría de las modalidades se daban varias vueltas que pasaban una y otra vez por el mismo punto.
 
-- **Pago:** en Abu Dabi se aceptan tarjetas y pagos con el móvil prácticamente en todas partes, también en los taxis. La propina no es costumbre, aunque es habitual redondear.
+- **Pago:** en Abu Dabi se aceptan tarjetas y pagos con el móvil prácticamente en todas partes. La propina no es costumbre, aunque es habitual redondear.
 - **Vestimenta:** en la playa el bañador es lo normal. En el resto de la isla se acostumbra a llevar ropa discreta que cubra hombros y rodillas.
 - **Hidratación:** como el recorrido apenas tiene sombra, los aficionados veteranos llevaban botellas rellenables y gorra.
 - **Alcohol:** solo se puede consumir en establecimientos con licencia; nunca en la calle ni a lo largo del recorrido.

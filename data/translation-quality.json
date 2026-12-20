@@ -84,11 +84,11 @@
   "at": "2026-10-18T12:17:59.838Z"
  },
  "es/abu-dhabi-the-corrs-live-in-concert": {
-  "hash": "a5b8f84ae2a1",
+  "hash": "534c8b43e2dc",
   "score": 1,
   "registerBreak": false,
-  "worst": "Quienes acuden a los conciertos del pabellón de la isla de Yas no suelen llegar con prisas",
-  "at": "2026-09-28T15:59:17.428Z"
+  "worst": "con precios escalonados por zonas.",
+  "at": "2026-12-20T07:40:55.763Z"
  },
  "es/abu-dhabi-ufc-fight-night-ankalaev-vs-rountree-jr": {
   "hash": "d43fafe567f5",
@@ -7518,11 +7518,11 @@
   "at": "2026-08-15T02:43:28.235Z"
  },
  "ja/abu-dhabi-the-corrs-live-in-concert": {
-  "hash": "1caa6c510b5f",
+  "hash": "30080e4dac70",
   "score": 1,
   "registerBreak": false,
-  "worst": "アリーナから観客が一斉に出てくると、ヤス島では配車の需要が一気に跳ね上がり、あっという間に車がつかまらなくなるからです。",
-  "at": "2026-09-28T15:59:39.115Z"
+  "worst": "こうした公演に集まるUAEの観客は、あのアルバムを聴いて育った古くからのファンと、母国ではついに生で観られなかったバンドをここで観ようという在住外国人が入り混じるのが普通です。",
+  "at": "2026-12-20T07:41:06.236Z"
  },
  "ja/agra-agra-fort": {
   "hash": "9a288469256c",
@@ -14637,11 +14637,11 @@
   "at": "2026-10-05T07:59:47.012Z"
  },
  "ko/abu-dhabi-the-corrs-live-in-concert": {
-  "hash": "5be2aea8be31",
+  "hash": "740e682c6eb6",
   "score": 1,
   "registerBreak": false,
-  "worst": "틴 휘슬과 보드란, 그리고 누구와도 헷갈릴 수 없는 안드레아 코어의 목소리로 사운드를 쌓아 온 밴드에게 걸프 지역 아레나 무대는",
-  "at": "2026-10-05T07:59:52.769Z"
+  "worst": "틴 휘슬과 보드란, 그리고 누구와도 헷갈릴 수 없는 안드레아 코어의 목소리로 사운드를 쌓아 온 밴드에게 걸프 지역...",
+  "at": "2026-12-20T07:41:11.817Z"
  },
  "ko/abu-dhabi-ufc-fight-night-ankalaev-vs-rountree-jr": {
   "hash": "9c848414b410",
@@ -29351,11 +29351,11 @@
   "at": "2026-09-28T15:59:45.642Z"
  },
  "zh/agra-jahangir-palace": {
-  "hash": "193ffd02aee0",
+  "hash": "d69b17b6f8dc",
   "score": 1,
   "registerBreak": false,
-  "worst": "赶在早上7点开门前后抵达，也就是从德里出发的一日游大巴到来之前，最有机会独享空荡荡的庭院",
-  "at": "2026-11-08T07:55:49.633Z"
+  "worst": "窗阁式阳台（jharokha）：后宫女眷可在此俯瞰庭院而不被人看见",
+  "at": "2026-12-20T07:41:35.848Z"
  },
  "zh/austin-neill-cochran-house-museum": {
   "hash": "e85f49c88e75",
@@ -29379,11 +29379,11 @@
   "at": "2026-11-09T08:15:01.791Z"
  },
  "ko/agra-jahangir-palace": {
-  "hash": "723f0a03bc76",
+  "hash": "6941288cdb3d",
   "score": 1,
   "registerBreak": false,
-  "worst": "낮게 비치는 부드러운 햇살에 물든 사암도 감상할 수 있습니다.",
-  "at": "2026-12-07T08:14:56.613Z"
+  "worst": "안내된 운영 시간은 월요일, 화요일, 수요일, 목요일, 토요일, 일요일 오전 7:00부터 오후 6:00까지이며",
+  "at": "2026-12-20T07:41:26.164Z"
  },
  "ko/bangkok-post-malone-the-big-ass-stadium-world-tour": {
   "hash": "a102af9a309d",
@@ -31717,18 +31717,18 @@
   "at": "2026-10-11T00:23:47.535Z"
  },
  "es/agra-jahangir-palace": {
-  "hash": "308e2f7e5278",
+  "hash": "e6a69b64a64e",
   "score": 1,
   "registerBreak": false,
-  "worst": "abre de 7:00 AM a 6:00 PM los lunes, martes, miércoles, jueves, sábados y domingos",
-  "at": "2026-11-08T07:53:30.403Z"
+  "worst": "Según la información publicada, abre de 7:00 AM a 6:00 PM los lunes, martes...",
+  "at": "2026-12-20T07:40:56.687Z"
  },
  "ja/agra-jahangir-palace": {
-  "hash": "56716c6750d2",
+  "hash": "77c5c8c77b30",
   "score": 1,
   "registerBreak": false,
   "worst": "開館時間は月・火・水・木・土・日曜日の午前7時〜午後6時で、金曜日は休館と案内されています。",
-  "at": "2026-11-08T07:53:39.151Z"
+  "at": "2026-12-20T07:41:07.555Z"
  },
  "es/jakarta-avenged-sevenfold-jakarta-2026": {
   "hash": "4d7478dbaf64",
@@ -36903,13 +36903,6 @@
   "worst": "",
   "at": "2026-10-26T08:17:31.063Z"
  },
- "ko/barcelona-jay-wheeler-concert": {
-  "hash": "e8721adc9e34",
-  "score": 0,
-  "registerBreak": false,
-  "worst": "",
-  "at": "2026-10-26T08:17:31.755Z"
- },
  "ko/bengaluru-infosys-foundation-india-international-challenge-badminton": {
   "hash": "6b3d5590dae2",
   "score": 1,
@@ -38794,11 +38787,11 @@
   "at": "2026-12-06T07:56:06.561Z"
  },
  "ko/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
-  "hash": "5053e8005517",
+  "hash": "e765ac86b100",
   "score": 1,
   "registerBreak": false,
-  "worst": "해협 건너편으로는 본섬의 스카이라인이 보이며, 섬 전체가 평탄합니다.",
-  "at": "2026-11-23T19:36:43.357Z"
+  "worst": "대부분의 종목이 같은 구간을 여러 차례 지나는 순환 코스를 쓰기 때문입니다.",
+  "at": "2026-12-20T07:41:08.414Z"
  },
  "ko/abu-simbel-abu-simbel-temples": {
   "hash": "e68176cf99ad",
@@ -40873,11 +40866,11 @@
   "at": "2026-11-21T15:34:53.584Z"
  },
  "es/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
-  "hash": "fbe5e9046471",
+  "hash": "94ce7e95c6e1",
   "score": 1,
   "registerBreak": false,
   "worst": "...de las listas de salida y de las opciones de entradas u hospitalidad.",
-  "at": "2026-11-23T19:36:13.518Z"
+  "at": "2026-12-20T07:40:55.090Z"
  },
  "es/abu-dhabi-diljit-dosanjh-new-year-s-eve-concert": {
   "hash": "1c41f40f83da",
@@ -40908,11 +40901,11 @@
   "at": "2026-12-06T07:55:48.320Z"
  },
  "zh/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
-  "hash": "a06201b9b371",
+  "hash": "983ab431f916",
   "score": 1,
   "registerBreak": false,
   "worst": "这里由政府开发为体育休闲区，正是这样的规划让它适合承办为期一周的多项赛",
-  "at": "2026-11-23T19:36:53.807Z"
+  "at": "2026-12-20T07:41:27.131Z"
  },
  "zh/abu-dhabi-diljit-dosanjh-new-year-s-eve-concert": {
   "hash": "4bcbfe70b0dd",
@@ -44448,5 +44441,19 @@
   "registerBreak": false,
   "worst": "大家的言行举止，决定了这里能否一直让所有人都舒心。",
   "at": "2026-12-19T07:35:24.586Z"
+ },
+ "ja/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
+  "hash": "c754812bac50",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "政府がスポーツとレジャーの地区として開発した島で、そのつくりこそがマルチスポーツの1週間にうってつけの理由です。",
+  "at": "2026-12-20T07:41:05.102Z"
+ },
+ "zh/abu-dhabi-the-corrs-live-in-concert": {
+  "hash": "290a3b5192eb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这类安排往往既吸引阿联酋本地歌迷，也吸引专程为此安排行程的游客。",
+  "at": "2026-12-20T07:41:28.172Z"
  }
 }

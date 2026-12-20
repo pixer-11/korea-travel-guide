@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-eurohockey-indoor-u21-championship-ii-men
-srcHash: 'e24452747ddf'
+srcHash: '76496560aac1'
 title: 'Campeonato de Europa Sub-21 de Hockey Sala II masculino: fechas, entradas y sede (Alanya)'
 description: Las fechas del Campeonato de Europa Sub-21 de Hockey Sala II masculino (EuroHockey Indoor U21 Championship II Men) son del 22 al 24 de enero de 2027, en Alanya (Turquía). Las tres jornadas se disputan en el pabellón Alanya Atatürk Spor Salonu.
 quickAnswer: Las fechas del Campeonato de Europa Sub-21 de Hockey Sala II masculino (EuroHockey Indoor U21 Championship II Men) son del 22 al 24 de enero de 2027, en Alanya (Turquía), y la sede de las tres jornadas es el pabellón Alanya Atatürk Spor Salonu. El torneo lo organiza la Federación Europea de Hockey (EuroHockey), que publica en eurohockey.org el calendario de partidos, los resultados y, en su caso, la información sobre entradas o acceso. La mayoría de los visitantes llega en avión a los aeropuertos de Gazipaşa-Alanya o de Antalya y aprovecha la tranquilidad del invierno para combinar los partidos con una visita a la península del castillo.

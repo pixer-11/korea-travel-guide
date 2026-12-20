@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-meltdown-lullaby-anyma-at-cairo-jazz-club
-srcHash: '8cec15d66e42'
+srcHash: '392d18d2fe89'
 title: Meltdown Lullaby（Anyma）开罗爵士俱乐部专场：日期、门票与场地（开罗）
 description: Meltdown Lullaby（Anyma）是Anyma在开罗爵士俱乐部610（Cairo Jazz Club 610）的单场演出，日期为2027年1月9日（星期六）。
 quickAnswer: Meltdown Lullaby（Anyma）是Anyma在开罗爵士俱乐部610（Cairo Jazz Club 610）的单场演出，日期为2027年1月9日（星期六）。该场地的门票和当晚演出信息，由开罗爵士俱乐部在其官网和社交账号上发布。地铁不通610，大多数人打Uber或Careem前往。
@@ -55,7 +55,7 @@ Anyma是Matteo Milleri的个人项目。Milleri也是双人组合Tale Of Us的�
 - **穿着精致休闲，或偏深色。** 大部分观众一身黑，与Afterlife风格的夜晚正相配。沙滩装和运动服则显得格格不入。
 - **银行卡之外，再带些埃及镑。** 开罗的场所普遍可以刷卡，但在吧台点单和给小费时，现金是最稳妥的后备。
 - **给吧台员工小费。** 在埃及，结账时多留一点是惯例。
-- **注意保暖。** 开罗一月的夜晚很冷，气温常常降到10°C左右，所以大家会带件外套，排队和回程时穿。
+- **注意保暖。** 开罗一月的夜晚很冷，所以大家会带件外套，排队和回程时穿。
 
 票务方面，开罗爵士俱乐部在自家官网和社交账号上发布每晚的演出安排和购票链接，Anyma本人的平台也会公布巡演日程。
 

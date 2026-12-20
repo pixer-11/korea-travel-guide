@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: abu-dhabi-the-corrs-live-in-concert
-srcHash: '23c1cbe16c75'
+srcHash: 'e95be28411d7'
 title: 'The Corrs en concierto en Abu Dabi: lo esencial'
 description: The Corrs tenían anunciado un único concierto en el Etihad Arena, en la isla de Yas (Abu Dabi), el 27 de septiembre de 2026.
 quickAnswer: The Corrs tenían anunciado un único concierto en el Etihad Arena, en la isla de Yas (Abu Dabi), el 27 de septiembre de 2026.
 faq:
   - q: ¿Dónde era exactamente el concierto?
-    a: En el Etihad Arena de la isla de Yas, en Abu Dabi, el mismo pabellón cubierto que acoge desde 2023 la mayoría de las grandes giras que pasan por la ciudad.
+    a: En el Etihad Arena de la isla de Yas, en Abu Dabi, el mismo pabellón cubierto que acoge desde su apertura la mayoría de las grandes giras que pasan por la ciudad.
   - q: ¿A qué hora abrían las puertas?
     a: No se anunció ninguna hora de apertura. El anuncio solo recogía la fecha, el 27 de septiembre de 2026, y el recinto.
   - q: ¿Cuánto costaban las entradas?
@@ -26,7 +26,7 @@ El grupo no suele pasar por la región, y en los Emiratos el público de este ti
 
 ## El recinto: Etihad Arena, isla de Yas
 
-El escenario elegido era el Etihad Arena, el pabellón cubierto de la isla de Yas (Yas Island) que, desde su apertura en 2023, se ha convertido en la sede habitual de las grandes giras en Abu Dabi. Se trata de un recinto construido expresamente para espectáculos y climatizado, todo un alivio a finales de septiembre, cuando por la noche las temperaturas al aire libre en Abu Dabi siguen superando con holgura los 30 °C.
+El escenario elegido era el Etihad Arena, el pabellón cubierto de la isla de Yas (Yas Island) que, desde su apertura, se ha convertido en la sede habitual de las grandes giras en Abu Dabi. Se trata de un recinto construido expresamente para espectáculos y climatizado, todo un alivio a finales de septiembre, cuando por la noche las temperaturas al aire libre en Abu Dabi siguen superando con holgura los 30 °C.
 
 Gracias a sus gradas escalonadas, la mayoría de las localidades gozan de una visión realmente despejada del escenario, algo que no ocurre en ciertos conciertos montados en antiguas salas de convenciones.
 

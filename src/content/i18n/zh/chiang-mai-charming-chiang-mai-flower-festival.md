@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chiang-mai-charming-chiang-mai-flower-festival
-srcHash: '623b77ae8a39'
+srcHash: '38eb4ded35b7'
 title: 魅力清迈花卉节：日期、门票与场地（清迈）
 description: 魅力清迈花卉节（Charming Chiang Mai Flower Festival）免费入场，举办地点为清迈府行政机构花园（Chiang Mai PAO Garden）。
 quickAnswer: 魅力清迈花卉节（Charming Chiang Mai Flower Festival）免费入场，举办地点为清迈府行政机构花园（Chiang Mai PAO Garden）。本届日程为2026年11月27日至2027年1月3日，花卉节期间每天上午7:30至晚上11点开放。白天适合观赏凉季花卉；入夜后，园内亮起逾100,000盏灯，每晚还有四场水幕声光秀。
@@ -26,7 +26,7 @@ faq:
 
 ## 日期、开放时间与免费入园
 
-本届日程为2026年11月27日至2027年1月3日，花卉节期间花园每天开放。每日开放时间为上午7:30至晚上11点，早餐时分去散步、晚饭后再去逛逛，都来得及。
+本届日程为2026年11月27日至2027年1月3日，花卉节期间花园每天开放。每日从早上一直开放到深夜，早餐时分去散步、晚饭后再去逛逛，都来得及。
 
 入场免费。主办方清迈府行政机构是府级政府部门，花园也由其管理。实用信息一览：
 

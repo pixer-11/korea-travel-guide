@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bolzano-boclassic-bolzano-new-year-s-eve-run
-srcHash: '607fad2b824c'
+srcHash: '9b11ebebe5f3'
 title: BOclassic博尔扎诺跨年长跑：日期、门票与场地（博尔扎诺）
 description: BOclassic博尔扎诺跨年长跑是当地圣西尔维斯特长跑（Corsa di San Silvestro）的第52届赛事，日期为2026年12月31日，起终点均设在老城区的瓦尔特广场（Piazza Walther）。
 quickAnswer: BOclassic博尔扎诺跨年长跑是当地圣西尔维斯特长跑（Corsa di San Silvestro）的第52届赛事，日期为2026年12月31日，起终点均设在老城区的瓦尔特广场（Piazza Walther）。精英组参赛选手包括耶曼·克里帕（Yeman Crippa）和米科尔·马约里（Micol Majori）。各项大众组比赛的赛程与报名信息由主办方发布在boclassic.it上。
@@ -26,7 +26,7 @@ faq:
 
 ## 日期、起点与精英组阵容
 
-第52届赛事的日期为2026年12月31日。起点和终点都在瓦尔特广场，整条线路都在博尔扎诺老城区之内。
+BOclassic每年12月31日举行。起点和终点都在瓦尔特广场，整条线路都在博尔扎诺老城区之内。
 
 精英组参赛选手包括：
 

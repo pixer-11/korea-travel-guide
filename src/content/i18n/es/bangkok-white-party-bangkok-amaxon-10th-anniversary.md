@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-white-party-bangkok-amaxon-10th-anniversary
-srcHash: '62cf65bde367'
+srcHash: '315d8d67e07d'
 title: 'White Party Bangkok (10.º aniversario AmaXon): fechas, entradas y recinto en Bangkok'
 description: La White Party Bangkok (10.º aniversario AmaXon) va del 29 de diciembre de 2026 al 3 de enero de 2027 en Bangkok.
 quickAnswer: La White Party Bangkok (10.º aniversario AmaXon) va del 29 de diciembre de 2026 al 3 de enero de 2027 en Bangkok. Durante seis días, este festival de Año Nuevo encadena una fiesta inaugural junto al río, cuatro grandes noches en el Paragon Hall del centro comercial Siam Paragon y la fiesta de clausura Beef Ball en el NEX Hall. El organizador publica las entradas, los datos de cada recinto y los carteles de cada noche en los canales oficiales de la White Party Bangkok.
@@ -26,7 +26,7 @@ Las fechas de esta edición van **del 29 de diciembre de 2026 al 3 de enero de 2
 
 - **Fiesta inaugural:** junto al río, en la zona de la ciudad que bordea el Chao Phraya
 - **Cuatro noches principales:** en el Paragon Hall, el centro de convenciones situado dentro del Siam Paragon
-- **Fiesta de clausura:** la Beef Ball, en el NEX Hall
+- **Fiesta de clausura:** en el NEX Hall
 
 Como el festival abarca la Nochevieja, una de las noches del Paragon Hall coincide con la cuenta atrás que los centros comerciales y las orillas del río de Bangkok celebran con fuegos artificiales.
 

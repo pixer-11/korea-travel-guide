@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-charming-chiang-mai-flower-festival
-srcHash: '623b77ae8a39'
+srcHash: '38eb4ded35b7'
 title: 'Festival de las Flores Charming Chiang Mai: fechas, entradas y recinto (Chiang Mai)'
 description: La entrada al Festival de las Flores Charming Chiang Mai es gratuita, y su recinto es el Jardín de la PAO de Chiang Mai (Chiang Mai PAO Garden), perteneciente a la Organización Administrativa Provincial.
 quickAnswer: La entrada al Festival de las Flores Charming Chiang Mai es gratuita, y su recinto es el Jardín de la PAO de Chiang Mai (Chiang Mai PAO Garden), perteneciente a la Organización Administrativa Provincial. Las fechas de esta edición van del 27 de noviembre de 2026 al 3 de enero de 2027, con horario de 7:30am–11pm todos los días del festival. De día lucen las flores de la estación fresca; al caer la noche, se encienden más de 100.000 luces y cada velada ofrece cuatro espectáculos de luz y sonido sobre cortinas de agua.
@@ -26,7 +26,7 @@ Esa doble cara determina cómo lo visita la mayoría. Unos acuden por el color y
 
 ## Fechas, horario y acceso gratuito
 
-Las fechas de esta edición van del 27 de noviembre de 2026 al 3 de enero de 2027, y el jardín abre todos los días del festival. El horario diario es de 7:30am–11pm, de modo que caben tanto un paseo a la hora del desayuno como una visita tardía después de cenar.
+Las fechas de esta edición van del 27 de noviembre de 2026 al 3 de enero de 2027, y el jardín abre todos los días del festival. El jardín abre a diario desde la mañana hasta bien entrada la noche, de modo que caben tanto un paseo a la hora del desayuno como una visita tardía después de cenar.
 
 La entrada es libre. Organiza la Organización Administrativa Provincial de Chiang Mai, el organismo del gobierno provincial que también gestiona el jardín. Datos prácticos de un vistazo:
 

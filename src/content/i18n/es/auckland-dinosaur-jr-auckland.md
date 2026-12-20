@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-dinosaur-jr-auckland
-srcHash: '892099957201'
+srcHash: '38e3b77a25bb'
 title: 'Dinosaur Jr. en Auckland: fechas, entradas y recinto (Auckland)'
 description: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en la parte alta de Queen Street, junto a la plaza Aotea.
 quickAnswer: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en la parte alta de Queen Street, junto a la plaza Aotea (Aotea Square). La ficha del evento y las entradas están publicadas en ticketmaster.co.nz. El grupo tiene fama de tocar a un volumen descomunal, de modo que la mayoría de sus seguidores habituales lleva tapones para los oídos.
@@ -36,7 +36,7 @@ La fama del grupo descansa en el volumen y en la distorsión. Mascis es conocido
 
 El repertorio no se publica con antelación. En sus giras recientes, el grupo ha combinado temas nuevos con una tanda de aquellos clásicos. Aunque el salón sea solemne, cabe esperar la energía sudorosa propia de un concierto de pie.
 
-## Distorsión en una sala inspirada en Leipzig
+## Distorsión en una sala inspirada en la Gewandhaus
 
 Que una banda tan ruidosa toque en el Gran Salón resulta curioso, y precisamente ahí reside buena parte de su atractivo. El Auckland Town Hall se inauguró en 1911, y su Gran Salón se diseñó a imagen de la sala de conciertos de la Gewandhaus de Leipzig. Es una sala alta y estrecha, con la clásica forma de caja de zapatos que favorece la acústica orquestal.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-philae-temple
-srcHash: 'a7028811b2fc'
+srcHash: '213365b04dcf'
 title: 'Templo de Filae: guía de viaje de Asuán (4.8★)'
 description: El templo de Filae se alza en la isla de Agilkia, al sur de Asuán y cerca de la Antigua Presa, y se llega en lancha motora desde el embarcadero de Shellal. Con 4.8★ (15,046 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El templo de Filae se alza en la isla de Agilkia, al sur de Asuán y cerca de la Antigua Presa de Asuán. Se llega en lancha motora desde el embarcadero de Shellal. Actualmente abre de 6am–5pm. Por la mañana suele haber más calma, antes de que lleguen los grupos organizados. Calcule unas dos horas en la isla, a las que hay que sumar el trayecto en barca.
@@ -39,7 +39,7 @@ Fíjese en las cruces coptas grabadas sobre los relieves más antiguos y en los 
 
 ## Cómo organizar la barca y evitar las aglomeraciones
 
-Esta semana el templo abre todos los días de 6am–5pm. Como el horario puede cambiar según la temporada, consulte antes de ir la web oficial de antigüedades de Egipto. Las mañanas suelen ser el momento más tranquilo, antes de que lleguen los grupos organizados. Quien llega a media mañana suele coincidir con los grupos organizados.
+Esta semana el templo abre todos los días de 6am–5pm. Como el horario puede cambiar según la temporada, consulte antes de ir la web oficial de antigüedades de Egipto. Las mañanas suelen ser el momento más tranquilo, antes de que lleguen los grupos organizados.
 
 En Asuán conviene madrugar, porque a partir del mediodía los patios de piedra acumulan el calor. Dedique a la isla entre 1.5 y 2 horas. La travesía apenas dura unos minutos, pero el taxi desde el centro de Asuán hasta Shellal alarga el tiempo total. El espectáculo nocturno de luz y sonido es un evento aparte, con entrada propia y fuera de este horario diurno, por lo que debe reservarse por separado.
 

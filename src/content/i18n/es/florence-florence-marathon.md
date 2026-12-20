@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-florence-marathon
-srcHash: 'd5d4f3ee65d4'
+srcHash: '3a5a3aac7803'
 title: 'Maratón de Florencia: fechas, inscripciones y sede (Florencia)'
 description: La edición de 2026 del Maratón de Florencia (Estra Firenze Marathon) estaba prevista para el 29 de noviembre de 2026 en el centro de la ciudad, con meta en Piazza Santa Croce.
 quickAnswer: El Maratón de Florencia (Estra Firenze Marathon) estaba previsto para el 29 de noviembre de 2026 en el centro de Florencia. Según el recorrido anunciado, los corredores pasaban por Piazza del Duomo, Piazza della Signoria y el Ponte Vecchio antes de llegar a la meta, situada en Piazza Santa Croce. Las inscripciones se gestionaban en la web oficial de la carrera, donde también figuraban el cronometraje, la recogida de dorsales y el reglamento de participación.
@@ -46,7 +46,7 @@ Las inscripciones para 2026 se tramitaban en la web oficial. Allí figuraban las
 
 ## Animar como un florentino
 
-En Florencia no se anima en inglés: se grita **«Dai!»** o **«Vai!»**, y a menudo se añade un «forza» para quien da muestras evidentes de flaquear. Cuando la organización permite llevar el nombre en el dorsal, hasta los desconocidos lo corean al paso de los corredores.
+En Florencia no se anima en inglés: se grita **«Coraggio!»** o **«Vai!»**, y a menudo se añade un «forza» para quien da muestras evidentes de flaquear. Cuando la organización permite llevar el nombre en el dorsal, hasta los desconocidos lo corean al paso de los corredores.
 
 Para el público:
 
@@ -54,6 +54,6 @@ Para el público:
 - **Los paseos del Lungarno** ofrecen vistas largas y más espacio que las calles estrechas.
 - **La meta es el lugar más difícil para ver pasar a un corredor.** Piazza Santa Croce suele ser el punto más concurrido de todo el trazado, así que los acompañantes a menudo lo ven antes y luego caminan hasta allí para reunirse con él.
 
-El café sigue la costumbre local. En los bares el espresso se toma de pie en la barra, y en muchos locales primero se paga en la cassa (caja) y después se entrega el tique en el mostrador. Sentarse a una mesa puede salir más caro.
+El café sigue la costumbre local. En los bares el espresso se toma de pie en la barra, y muchos locales tienen su propio sistema para pagar y pedir, que puede sorprender a quien llega por primera vez. Sentarse a una mesa puede salir más caro.
 
 Las trattorias de los alrededores de Santa Croce y las del Oltrarno, al otro lado del río, sirven platos clásicos de la cocina toscana y suelen llenarse de corredores la noche del maratón. Los Uffizi quedan muy cerca; sus entradas se venden aparte y por adelantado.

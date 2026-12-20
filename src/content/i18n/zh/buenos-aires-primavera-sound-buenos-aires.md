@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-primavera-sound-buenos-aires
-srcHash: '265eaa5a5d4d'
+srcHash: 'dafbc0779ca9'
 title: 布宜诺斯艾利斯Primavera Sound音乐节：日期、门票与场地（布宜诺斯艾利斯）
 description: 布宜诺斯艾利斯Primavera Sound音乐节的日期为2026年11月28日至29日。阿根廷本土与国际音乐人在布宜诺斯艾利斯同台演出，为期两天。
 quickAnswer: 布宜诺斯艾利斯Primavera Sound音乐节的日期为2026年11月28日至29日。为期两天的演出由阿根廷本土与国际音乐人共同担纲，地点在阿根廷布宜诺斯艾利斯。主办方Primavera Sound正是巴塞罗那同名音乐节背后的品牌。来这座城市的游客大多住在巴勒莫（Palermo）或雷科莱塔（Recoleta）。深夜散场后，他们一般用网约车软件叫车回住处。
@@ -32,7 +32,7 @@ faq:
 
 ## 日期、门票与场地
 
-本届的基本信息如下：
+本届的信息如下：
 
 - **日期：** 2026年11月28日（周六）和29日（周日）
 - **城市：** 阿根廷布宜诺斯艾利斯

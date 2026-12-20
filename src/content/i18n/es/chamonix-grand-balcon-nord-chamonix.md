@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chamonix-grand-balcon-nord-chamonix
-srcHash: '652b076f08a2'
+srcHash: 'd75099c10cd9'
 title: 'Grand Balcon Nord: guía de viaje de Chamonix'
 description: El Grand Balcon Nord es una travesía de altura en Chamonix que une Plan de l'Aiguille, estación intermedia del teleférico de la Aiguille du Midi, con Montenvers, asomado al Mer de Glace.
 quickAnswer: El Grand Balcon Nord es una travesía de altura en Chamonix que une Plan de l'Aiguille, estación intermedia del teleférico de la Aiguille du Midi, con Montenvers, asomado al Mer de Glace. Una vez arriba, calcule entre 2 y 3 horas de caminata y prográmela entre julio y septiembre, cuando el sendero suele estar libre de nieve. Según las previsiones, los fines de semana hay menos gente de 6pm a 11pm y más de 7am a 8am, así que conviene evitar esa primera franja de la mañana.
@@ -41,7 +41,7 @@ A buen ritmo, la mayoría de los senderistas tarda de 2 a 3 horas. Conviene rese
 
 Es un sendero de verano. En los tramos orientados al norte la nieve suele aguantar hasta finales de junio, por lo que de julio a septiembre es la época más fiable. El camino en sí nunca cierra, pero los remontes de ambos extremos siguen horarios de temporada; la web de la Compagnie du Mont-Blanc publica los de este mes.
 
-Los fines de semana, procure no salir entre las 7am y las 8am, la franja en la que las previsiones señalan más afluencia. La más tranquila es de 6pm a 11pm, aunque a esas horas los remontes y el tren de Montenvers suelen haber dejado de circular: una caminata vespertina implica bajar a pie y llevar frontal. Con buena luz el paseo es precioso, pero solo es apto para senderistas experimentados.
+Los fines de semana, procure no salir entre las 7am y las 8am, cuando llegan los primeros teleféricos y el sendero registra más afluencia. La más tranquila es de 6pm a 11pm, aunque a esas horas los remontes y el tren de Montenvers suelen haber dejado de circular: una caminata vespertina implica bajar a pie y llevar frontal. Con buena luz el paseo es precioso, pero solo es apto para senderistas experimentados.
 
 ## Normas de convivencia en la cornisa
 

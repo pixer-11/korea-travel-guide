@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aguas-calientes-manco-capac-square
-srcHash: '1a37e0a23ea2'
+srcHash: 'e8680f6aca3a'
 title: 'Plaza Manco Cápac: guía de viaje de Aguas Calientes (4.6★)'
 description: La Plaza Manco Cápac (Manco Capac Square) es la plaza principal de Aguas Calientes, cuyo nombre oficial es Machu Picchu Pueblo. Se encuentra en la Calle Collasuyo, a pocos minutos a pie de la estación de tren y de la parada de buses a Machu Picchu. Tiene una valoración de 4.6★ (4,725 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la Calle Collasuyo se encuentra la Plaza Manco Cápac, plaza principal de Aguas Calientes (cuyo nombre oficial es Machu Picchu Pueblo). Desde la estación de tren y desde la parada de buses a Machu Picchu se llega caminando en pocos minutos. Según Google, el horario actual es de 7am–5pm. Bastan 20–30 minutos para ver la estatua y la iglesia y contemplar las montañas, aunque también puede servirle como punto de encuentro antes de subir a las ruinas.
@@ -22,7 +22,7 @@ faq:
 
 Por todos lados se alzan, muy cerca, las cumbres verdes. Aguas Calientes ocupa un estrecho cañón del río Urubamba, a unos 2,000 metros de altitud. En un pueblo hecho casi por completo de callejuelas empinadas y escalinatas, la Plaza Manco Cápac es el único espacio llano y despejado.
 
-En el centro, sobre un pedestal de piedra, se levanta una gran estatua de bronce del gobernante inca Pachacútec con el brazo en alto. Sin embargo, la plaza debe su nombre a Manco Cápac, el legendario fundador de la dinastía inca, algo que desconcierta a más de un visitante mientras posa para la foto. Alrededor de la estatua hay bancas y jardineras, y detrás de ellas dan a la plaza la pequeña iglesia del pueblo y el edificio municipal.
+En el centro, sobre un pedestal de piedra, se levanta una gran estatua de bronce de un gobernante inca con el brazo en alto. Sin embargo, la plaza debe su nombre a Manco Cápac, el legendario fundador de la dinastía inca, algo que desconcierta a más de un visitante mientras posa para la foto. Alrededor de la estatua hay bancas y jardineras, y detrás de ellas dan a la plaza la pequeña iglesia del pueblo y el edificio municipal.
 
 Desde casi cualquier banca basta con levantar la vista para descubrir las crestas cubiertas de bosque. Entre ellas destaca el Putucusi, la cúpula rocosa que se eleva al otro lado del río. El paisaje resulta mucho más hermoso de lo que el desorden a pie de calle haría suponer.
 

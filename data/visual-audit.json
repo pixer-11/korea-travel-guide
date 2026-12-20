@@ -22221,6 +22221,12 @@
   "reason": "publish gate: Chinese temple with dragon mural, roof, and flags visible",
   "at": "2026-08-20T08:09:40.903Z"
  },
+ "kumamoto-hanaokayama-park\u0001https://fastly.4sqi.net/img/general/original/593122666_kdGeOxy96q81L_MwxCyXKniqQqICksBfNNvNl47P40g.jpg": {
+  "slug": "kumamoto-hanaokayama-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Night cityscape view from park overlook, consistent with venue",
+  "at": "2026-12-20T07:28:07.375Z"
+ },
  "kumamoto-kato-shrine\u0001https://fastly.4sqi.net/img/general/original/358657539_4fR9xleraamVW7h1GHyB3JUPsFsQRAgqn8arqtFP2t8.jpg": {
   "slug": "kumamoto-kato-shrine",
   "verdict": "MATCH",
@@ -35586,6 +35592,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Thermal spa pools with people, matches Polynesian Spa Rotorua setting",
   "at": "2026-10-21T13:29:32.376Z"
+ },
+ "rotorua-redwoods-treewalk\u0001https://fastly.4sqi.net/img/general/original/436818887_MclLT_BDpiVG2qYoEbFjSxRx4Lv-C3IHNbvjhZLDAO4.jpg": {
+  "slug": "rotorua-redwoods-treewalk",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows redwood treewalk platform and bridge, matches venue",
+  "at": "2026-12-20T07:28:07.306Z"
  },
  "ruhpolding-biathlon-world-cup-ruhpolding\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/Sanna-Leena_Perunka_1.jpg": {
   "slug": "ruhpolding-biathlon-world-cup-ruhpolding",

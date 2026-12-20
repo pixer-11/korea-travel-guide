@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-karol-g-tropicoqueta-tour
-srcHash: '8ce10907e600'
+srcHash: '6aaf24c2e8a9'
 title: 'Karol G y su Tropicoqueta Tour en Buenos Aires: fecha, entradas y estadio'
 description: La fecha del Tropicoqueta Tour de Karol G en Buenos Aires es el 5 de febrero de 2027, en el Estadio Monumental, la cancha de River Plate en el barrio de Núñez.
 quickAnswer: La fecha del Tropicoqueta Tour de Karol G en Buenos Aires es el 5 de febrero de 2027, y el escenario es el Estadio Monumental, la cancha de River Plate en el barrio de Núñez. Las entradas se venden por los canales oficiales de la productora. En los estadios argentinos, el público suele repartirse entre el campo, de pie sobre el césped, y la platea, con asientos en las tribunas. Para llegar, lo más sencillo es tomar el tren Mitre hasta Lisandro de la Torre o la línea D del Subte hasta Congreso de Tucumán y completar el trayecto a pie.
@@ -69,7 +69,7 @@ Los recitales en Argentina tienen sus propios rituales. Esto es lo que suele hac
 - **Cantos entre tema y tema.** En las pausas se oyen cánticos de cancha, y siempre aparece alguna bandera argentina que pasa de mano en mano hacia el escenario.
 - **Quedarse quieto al final.** En lugar de pelear contra la avalancha de la salida, muchos esperan entre 20 y 30 minutos en su lugar hasta que las calles se despejan.
 
-Aquí se dice "entrada" y "recital". Basta con preguntar "¿Por dónde es la puerta…?" para que cualquier empleado de seguridad le indique su acceso.
+Aquí se dice "entrada" y "recital". Basta con preguntar "¿Dónde está la puerta?" para que cualquier empleado de seguridad le indique su acceso.
 
 ## Antes y después: Núñez, Belgrano y Palermo
 

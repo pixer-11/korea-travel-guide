@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-fremantle-prison
-srcHash: 'a8b107c696d1'
+srcHash: 'cf10eab44007'
 title: 'Prisión de Fremantle: guía de viaje (4.7★)'
 description: En lo alto de la colina que domina el centro de Fremantle, en 1 The Terrace, se alza la antigua prisión de la ciudad. Tiene una valoración de 4.7★ con 4,291 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La prisión de Fremantle (Fremantle Prison) se encuentra en 1 The Terrace, en la colina que domina el centro de Fremantle. Los convictos la levantaron en piedra caliza y hoy es Patrimonio de la Humanidad de la UNESCO. Se recorre con visitas guiadas que pasan por las celdas, el patíbulo y los túneles del subsuelo. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 4pm. Si busca visitas más tranquilas, le conviene ir un día laborable.
@@ -26,7 +26,7 @@ En 2010 fue declarada Patrimonio de la Humanidad dentro del conjunto de Sitios d
 
 ## Cómo elegir la visita
 
-La prisión se conoce sobre todo mediante visitas guiadas, y cada una de ellas se centra en una zona distinta. La reseña editorial destaca las exposiciones interactivas sobre la vida de los convictos y la cafetería, aunque la mayoría del público acude por los recorridos con guía:
+La prisión se conoce sobre todo mediante visitas guiadas, y cada una de ellas se centra en una zona distinta. No obstante, la mayoría del público acude por los recorridos con guía:
 
 - **Doing Time:** es la visita fundamental. Pasa por el bloque de celdas, las celdas de aislamiento y el patíbulo en el que el Estado ejecutaba a los condenados a la horca.
 - **Great Escapes:** dedicada a las fugas. La más célebre es la de los fenianos en 1876, cuando seis presos irlandeses lograron huir a bordo del ballenero estadounidense *Catalpa*.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-primavera-sound-buenos-aires
-srcHash: '265eaa5a5d4d'
+srcHash: 'dafbc0779ca9'
 title: 'Primavera Sound Buenos Aires: fechas, entradas y recinto (Buenos Aires)'
 description: Las fechas anunciadas de Primavera Sound Buenos Aires eran el 28 y el 29 de noviembre de 2026. El festival reunía en dos jornadas a artistas nacionales e internacionales en Buenos Aires, Argentina.
 quickAnswer: Las fechas anunciadas de Primavera Sound Buenos Aires eran el 28 y el 29 de noviembre de 2026. El festival reunía en dos jornadas a artistas nacionales e internacionales en Buenos Aires, Argentina. Detrás de la organización estaba Primavera Sound, la misma marca que creó el festival original de Barcelona. La mayoría de quienes visitan la ciudad se alojan en Palermo o en Recoleta y, tras una noche larga, vuelven al hotel con aplicaciones de transporte.
@@ -32,7 +32,7 @@ La marca desembarcó en Oporto en 2012 y en 2022 llegó a Sudamérica, con edici
 
 ## Fechas, entradas y recinto
 
-Estos eran los datos básicos de la edición:
+Estos eran los datos de la edición:
 
 - **Fechas:** sábado 28 y domingo 29 de noviembre de 2026
 - **Ciudad:** Buenos Aires, Argentina

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-ed-sheeran-buenos-aires-2026
-srcHash: 'b135959daa22'
+srcHash: '5bf2c73674b6'
 title: 'Ed Sheeran en Buenos Aires 2026: fechas, entradas y estadio'
 description: Ed Sheeran ofrece un concierto de estadio en Buenos Aires el martes 1 de diciembre de 2026. El escenario es el Estadio Huracán, en el barrio de Parque Patricios, y FINNEAS es el artista invitado.
 quickAnswer: El concierto de Ed Sheeran en Buenos Aires 2026 es el martes 1 de diciembre de 2026. Se trata de un espectáculo de estadio en el Estadio Huracán, en el barrio de Parque Patricios, con FINNEAS como artista invitado. Las estaciones de Subte más cercanas pertenecen a la línea H. En el sitio web oficial de Ed Sheeran figuran las fechas de su gira y los enlaces autorizados para comprar entradas.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-sirao-garden
-srcHash: 'b9185797af61'
+srcHash: 'a9e2b4179fba'
 title: 'Sirao Garden: Guía de viaje de Cebú'
 description: Sirao Garden ("Little Amsterdam") se encuentra en lo alto de las montañas de Barangay Sirao, a unos 45–60 minutos en auto desde el centro de la ciudad de Cebú (Cebu City), y se visita mejor en la mañana de un día entre semana, cuando los campos de flores acaban de ser regados y aún no han llegado las multitudes.
 quickAnswer: Sirao Garden ("Little Amsterdam") se encuentra en lo alto de las montañas de Barangay Sirao, a unos 45–60 minutos en auto desde el centro de la ciudad de Cebú (Cebu City), y se visita mejor en la mañana de un día entre semana, cuando los campos de flores acaban de ser regados y aún no han llegado las multitudes. Cuenta con una hora a 90 minutos entre hileras de celosia, caléndulas y girasoles, además de pequeñas instalaciones para fotos que se pagan por separado. Hoy en día es una atracción muy conocida y muy visitada, no un lugar por descubrir, así que planificar bien el horario de tu visita importa más que encontrar el sitio en sí.
@@ -22,7 +22,7 @@ faq:
 
 El camino que sube desde Busay serpentea entre curvas cerradas bordeadas de pinos y cocoteros, y la temperatura baja notablemente a medida que se gana altura, un cambio bienvenido tras el calor de la ciudad allá abajo. Sirao Garden en sí es un mosaico de campos de flores plantados en una ladera de Barangay Sirao, dentro de las tierras altas de Busay que tanto los cebuanos como los visitantes ya asocian con aire fresco y vistas panorámicas hacia la costa.
 
-Se ganó el apodo de "Little Amsterdam" por sus hileras de celosia (cresta de gallo), caléndulas y girasoles, plantados en bandas de magenta, naranja y amarillo que siguen las curvas de la pendiente. Con una calificación de 4.3 sobre aproximadamente 3,670 reseñas, es una parada firmemente instalada en el circuito turístico de Cebú: no es un secreto, pero sigue siendo una parada genuinamente fotogénica si vas con las expectativas correctas.
+Se ganó el apodo de "Little Amsterdam" por sus hileras de celosia (cresta de gallo), caléndulas y girasoles, plantados en bandas de magenta, naranja y amarillo que siguen las curvas de la pendiente. Con una calificación de 4.3 en numerosas reseñas en línea, es una parada firmemente instalada en el circuito turístico de Cebú: no es un secreto, pero sigue siendo una parada genuinamente fotogénica si vas con las expectativas correctas.
 
 ## Cómo llegar
 

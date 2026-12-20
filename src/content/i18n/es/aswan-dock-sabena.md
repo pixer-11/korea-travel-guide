@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-dock-sabena
-srcHash: 'a5e71a8fa7fb'
+srcHash: '6ece0d4fd25d'
 title: 'Dock Sabena: guía de viaje de Asuán (4.4★)'
 description: 'En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tiene 4.4★ (159 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 10am. Conviene evitar las noches del fin de semana entre las 9pm y las 11pm, que suelen ser las horas de mayor afluencia.
@@ -43,7 +43,7 @@ Acuerde la tarifa antes de que el coche se ponga en marcha. Es la costumbre habi
 
 Aunque Google indica que Dock Sabena abre las 24 horas, lo que de verdad importa es saber cuándo hay menos gente. La calma suele reinar entre las **7am y las 10am**, igual entre semana que en fin de semana. Además, es la franja más fresca del día en Asuán, algo nada desdeñable entre mayo y septiembre, cuando por la tarde se superan con frecuencia los 40°C.
 
-Procure no presentarse **los fines de semana entre las 9pm y las 11pm**. Es el momento de mayor ajetreo: se acumulan embarques y desembarques, y los taxis se disputan el sitio junto a la entrada.
+Procure no llegar a primera hora de la noche, cuando suelen acumularse embarques y desembarques y los taxis se disputan el sitio junto a la entrada.
 
 El final de la tarde tiene su propio atractivo. El sol se oculta tras las colinas desérticas de la orilla occidental y el río pasa del reflejo cegador a un tono cobrizo. De octubre a abril es la temporada más agradable para quedarse al aire libre.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-maria-becerra-en-buenos-aires
-srcHash: 'a7e6d82b2de5'
+srcHash: '1204de3ab4e4'
 title: 'María Becerra en Buenos Aires: fechas, entradas y estadio (Buenos Aires)'
 description: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027.'
 quickAnswer: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027. El estadio está sobre la avenida Humboldt, a pocos minutos a pie de la línea B del subte. Su calendario de eventos figura en el sitio web oficial del recinto.'
@@ -22,7 +22,7 @@ faq:
 
 Son dos noches, y ambas en el mismo estadio. Las fechas son el 6 y el 7 de febrero de 2027, y los dos conciertos son en el Movistar Arena de Buenos Aires. Ambos forman parte del Quimera Tour de María Becerra.
 
-Las entradas para el 6 de febrero están agotadas. La noche del 7 es una segunda función que se sumó a la fecha original. Para quien viaje expresamente al concierto, esa segunda fecha es la que todavía tiene localidades a la venta.
+La noche del 7 es una segunda función que se sumó a la fecha original. Para quien viaje expresamente al concierto, conviene consultar los enlaces oficiales de venta para comprobar qué fecha todavía tiene localidades disponibles.
 
 En el sitio web oficial del Movistar Arena figura el calendario de eventos, con todos los espectáculos del recinto y el enlace de venta de cada uno. Allí aparecen también los planos de ubicaciones y los precios, por lo que esta guía no incluye ninguna cifra.
 

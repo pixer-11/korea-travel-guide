@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-aespa-synk-compl-xity-world-tour-barcelona
-srcHash: '23e6ec8ab209'
+srcHash: '2b1494853c53'
 title: 'aespa SYNK: COMPLÆXITY World Tour - Barcelona: fechas, entradas y recinto (Barcelona)'
 description: 'Con aespa SYNK: COMPLÆXITY World Tour - Barcelona, el grupo hace su única parada en España dentro de la gira: el 31 de enero de 2027, en el Palau Sant Jordi de la montaña de Montjuïc.'
 quickAnswer: 'Con aespa SYNK: COMPLÆXITY World Tour - Barcelona, el grupo hace su única parada en España dentro de la gira: el 31 de enero de 2027, en el Palau Sant Jordi de la montaña de Montjuïc. Los canales oficiales de aespa publican las entradas y la información de la gira, que organiza SM Entertainment. Para llegar al pabellón, la mayoría de los fans va en metro hasta Espanya y desde allí sube la montaña a pie o por las escaleras mecánicas.'
@@ -53,7 +53,7 @@ Barcelona es la única fecha española de la gira, y los conciertos de K-pop en 
 
 ## Las costumbres del público K-pop en Barcelona
 
-En un concierto de K-pop, buena parte de la experiencia ocurre antes de que empiece la música. Los fans suelen pasar la tarde en la explanada del pabellón, donde intercambian fotocartas y regalitos hechos a mano y comparan sus bastones luminosos. El bastón luminoso oficial de aespa es el accesorio imprescindible en las gradas, y muchos lo sincronizan esa noche mediante la aplicación.
+En un concierto de K-pop, buena parte de la experiencia ocurre antes de que empiece la música. Los fans suelen pasar la tarde en la explanada del pabellón, donde intercambian fotocartas y regalitos hechos a mano y comparan sus bastones luminosos. El bastón luminoso oficial de aespa es el accesorio imprescindible en las gradas, y muchos fans llevan el suyo ya sincronizado mediante la aplicación.
 
 Algunas costumbres locales que conviene conocer:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bunol-posada-venta-pilar
-srcHash: '00f61fb75d61'
+srcHash: '6d05358997a9'
 title: 'Posada Venta Pilar: dónde comer en Buñol'
 description: En la Av. Pérez Galdós, a poca distancia del casco antiguo de Buñol y de la ruta de la famosa Tomatina, la Posada Venta Pilar es una venta de carretera del siglo XVII donde se sirve una contundente cocina casera valenciana en torno a un patio de piedra.
 quickAnswer: En la Av. Pérez Galdós, a poca distancia del casco antiguo de Buñol y de la ruta de la famosa Tomatina, la Posada Venta Pilar es una venta de carretera del siglo XVII donde se sirve una contundente cocina casera valenciana en torno a un patio de piedra. No es ningún secreto, sino un lugar muy conocido, así que conviene reservar los fines de semana y en las fechas cercanas a finales de agosto, cuando la Tomatina llena el pueblo de visitantes. Lo mejor es pedir el arroz al horno o alargar la comida con el menú del día, y después acercarse al barrio del castillo de Buñol.
@@ -30,7 +30,7 @@ Con más de 3.000 reseñas y una valoración que se mantiene sólida, es lo más
 
 ## Qué comer
 
-La cocina apuesta por la tradición valenciana antes que por reinventarla. Hay que fijarse en el arroz al horno —arroz cocido en una cazuela de barro poco honda, con garbanzos, patata y cerdo, rematado con una costra dorada—, además de los guisos de caza local y de los embutidos y quesos curados que aparecen como entrante en casi todas las mesas. Las raciones son generosas más que pensadas para la fotografía.
+La cocina apuesta por la tradición valenciana antes que por reinventarla. Hay que fijarse en el arroz al horno, además de los guisos de caza local y de los embutidos y quesos curados que aparecen como entrante en casi todas las mesas. Las raciones son generosas más que pensadas para la fotografía.
 
 Si ese día hay menú del día, suele ser la mejor opción para probar varios platos sin tener que elegir a ciegas en una carta larga.
 
@@ -46,7 +46,7 @@ Finales de agosto es el mes más ruidoso de Buñol: la Tomatina, el último mié
 
 ## Cómo visitarlo como un local
 
-Conviene reservar mesa si se va a comer un fin de semana o en fechas cercanas a la Tomatina: es una dirección muy conocida, no un descubrimiento reciente, y sin reserva puede tocar esperar. El servicio de comidas en España empieza tarde para los estándares internacionales, y normalmente no se llena hasta las 14:00 o más tarde, así que llegar justo a la 13:00 suele garantizar una sala más tranquila y una atención más rápida por parte del personal.
+Conviene reservar mesa si se va a comer un fin de semana o en fechas cercanas a la Tomatina: es una dirección muy conocida, no un descubrimiento reciente, y sin reserva puede tocar esperar. El servicio de comidas en España empieza tarde para los estándares internacionales, así que llegar más temprano puede suponer una sala más tranquila y una atención más rápida por parte del personal.
 
 Se acepta tanto efectivo como tarjeta; la propina no es obligatoria, y lo habitual entre los locales es redondear la cuenta o dejar algo de calderilla, no un porcentaje fijo. Si se quiere el menú del día, mejor preguntar directamente, porque a veces no aparece en la carta principal. El error que suelen cometer los visitantes es tratar este lugar como una simple parada rápida antes o después de la Tomatina y comer con prisas; conviene dedicarle la hora o dos horas para las que está pensado, y aprovechar después el paseo de vuelta al pueblo para ver el castillo y el puente antiguo sobre el río Buñol, ambos a un corto trecho a pie del restaurante.
 

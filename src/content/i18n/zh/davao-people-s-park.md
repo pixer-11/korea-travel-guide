@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: davao-people-s-park
-srcHash: '23b6448daede'
+srcHash: '25b793cb36ad'
 title: 人民公园：达沃旅行指南
 description: 人民公园（People's Park）是位于达沃市市中心Poblacion区、占地4.39公顷的绿地，坐落于J. Palma Gil街。
 quickAnswer: 人民公园（People's Park）是位于达沃市市中心Poblacion区、占地4.39公顷的绿地，坐落于J. Palma Gil街，最佳游览时间是刚开门的下午1点，或是晚上6点以后，这样既能避开午后的酷热，也能避开人流高峰。公园免费入场，从市中心大多数酒店步行即可到达，游览雕塑、本地植物区和喷泉区大约需要45分钟到1小时。如果时间允许，建议选在工作日前往——周末会有大量家庭游客涌入。
@@ -28,7 +28,7 @@ faq:
 
 ## 如何前往
 
-公园位于Poblacion区，也就是达沃的老城中心，靠近黎刹公园（Rizal Park）和圣佩德罗主教座堂（San Pedro Cathedral），两地步行都不到十分钟。如果从达沃国际机场（Davao International Airport）出发，视路况打车或搭Grab大约需要20-25分钟。从市中心或Bolton Street一带的大多数酒店出发，步行即可到达。穿行达沃市中心的吉普尼（jeepney）会把你放在距J. Palma Gil街一两个街区的地方——只需告诉司机"People's Park"，他们都清楚该在哪里让你下车，因为这是该市最知名的地标之一。
+公园位于Poblacion区，也就是达沃的老城中心，靠近黎刹公园（Rizal Park）和圣佩德罗主教座堂（San Pedro Cathedral），两地步行前往都很方便。如果从达沃国际机场（Davao International Airport）出发，视路况打车或搭Grab大约需要20-25分钟。从市中心或Bolton Street一带的大多数酒店出发，步行即可到达。穿行达沃市中心的吉普尼（jeepney）会把你放在距公园一两个街区的地方——只需告诉司机"People's Park"，他们都清楚该在哪里让你下车，因为这是该市最知名的地标之一。
 
 ## 园内游玩看点
 

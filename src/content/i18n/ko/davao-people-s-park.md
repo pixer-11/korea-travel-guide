@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: davao-people-s-park
-srcHash: '23b6448daede'
+srcHash: '25b793cb36ad'
 title: '피플스 파크(People''s Park): 다바오 여행 가이드'
 description: 피플스 파크는 다바오 시(Davao City) 도심 포블라시온 지구(Poblacion District), J. Palma Gil St에 자리한 4.39헥타르 규모의 녹지 공간입니다.
 quickAnswer: 피플스 파크는 다바오 시(Davao City) 도심 포블라시온 지구(Poblacion District), J. Palma Gil St에 위치한 4.39헥타르 규모의 녹지 공간으로, 오후의 더위와 최대 인파를 모두 피하려면 개장 직후인 오후 1시나 저녁 6시 이후 방문이 가장 좋습니다. 입장은 무료이며 대부분의 도심 호텔에서 걸어갈 수 있는 거리이고, 조각상들과 토종 식물 컬렉션, 분수 구역을 둘러보는 데는 45분에서 1시간 정도가 적당합니다. 가능하다면 평일에 가는 것을 추천합니다 — 주말에는 가족 단위 방문객들로 붐빕니다.
@@ -28,7 +28,7 @@ faq:
 
 ## 가는 방법
 
-공원은 다바오의 옛 도심 중심지인 포블라시온 지구(Poblacion District)에 자리하고 있으며, 리잘 공원(Rizal Park)과 산 페드로 대성당(San Pedro Cathedral)에서 도보 10분 이내 거리에 있습니다. 다바오 국제공항(Davao International Airport)에서 출발한다면 교통 상황에 따라 택시나 그랩(Grab)으로 대략 20\~25분 정도 걸립니다. 도심이나 볼튼 스트리트(Bolton Street) 인근의 대부분 호텔에서는 그냥 걸어서 갈 수 있습니다. 다바오 도심을 지나는 지프니(Jeepney)를 타면 J. Palma Gil St에서 한두 블록 이내에 내려주는데, "피플스 파크"라고 말하면 기사님들이 정확히 알아듣고 내려줄 만큼 이곳은 도시의 대표적인 랜드마크 중 하나입니다.
+공원은 다바오의 옛 도심 중심지인 포블라시온 지구(Poblacion District)에 자리하고 있으며, 리잘 공원(Rizal Park)과 산 페드로 대성당(San Pedro Cathedral)에서 가까워 두 곳 모두 쉽게 걸어갈 수 있습니다. 다바오 국제공항(Davao International Airport)에서 출발한다면 교통 상황에 따라 택시나 그랩(Grab)으로 대략 20\~25분 정도 걸립니다. 도심이나 볼튼 스트리트(Bolton Street) 인근의 대부분 호텔에서는 그냥 걸어서 갈 수 있습니다. 다바오 도심을 지나는 지프니(Jeepney)를 타면 공원에서 한두 블록 이내에 내려주는데, "피플스 파크"라고 말하면 기사님들이 정확히 알아듣고 내려줄 만큼 이곳은 도시의 대표적인 랜드마크 중 하나입니다.
 
 ## 공원 안에서 즐길거리
 

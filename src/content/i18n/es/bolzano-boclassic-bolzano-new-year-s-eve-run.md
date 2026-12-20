@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bolzano-boclassic-bolzano-new-year-s-eve-run
-srcHash: '607fad2b824c'
+srcHash: '9b11ebebe5f3'
 title: 'BOclassic (carrera de Nochevieja de Bolzano): fechas, entradas y lugar (Bolzano)'
 description: La BOclassic, la carrera de Nochevieja de Bolzano, llega a su 52.ª edición con la Corsa di San Silvestro fechada el 31 de diciembre de 2026. La salida y la meta están en la Piazza Walther, en pleno centro histórico.
 quickAnswer: La BOclassic, la carrera de Nochevieja de Bolzano, llega a su 52.ª edición con la Corsa di San Silvestro fechada el 31 de diciembre de 2026. La salida y la meta están en la Piazza Walther, en pleno centro histórico. Entre los atletas de élite inscritos figuran Yeman Crippa y Micol Majori. En boclassic.it, la organización publica el horario y la información de inscripción para las carreras abiertas.
@@ -26,7 +26,7 @@ Como el circuito da vueltas por el casco antiguo, los corredores pasan una y otr
 
 ## Fechas, salida y participantes de élite
 
-La fecha de la 52.ª edición es el 31 de diciembre de 2026. La salida y la meta están en la Piazza Walther, y todo el recorrido transcurre dentro del centro histórico de Bolzano.
+La BOclassic se celebra cada 31 de diciembre. La salida y la meta están en la Piazza Walther, y todo el recorrido transcurre dentro del centro histórico de Bolzano.
 
 Entre los atletas de élite figuran:
 

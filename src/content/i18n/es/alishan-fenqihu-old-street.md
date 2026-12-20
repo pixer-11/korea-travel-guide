@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alishan-fenqihu-old-street
-srcHash: '1566d9731a4a'
+srcHash: '7fa05720daee'
 title: 'Calle Vieja de Fenqihu: Guía de Viaje de Alishan (4,2★)'
 description: 'La Calle Vieja de Fenqihu es un antiguo pueblo ferroviario maderero sobre el Ferrocarril Forestal de Alishan, célebre por su cultura del bianzai (fiambrera) y por su angosta calle-mercado cubierta. 4,2★ (32.562 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Calle Vieja de Fenqihu es un antiguo pueblo ferroviario maderero sobre el Ferrocarril Forestal de Alishan, célebre por su cultura del bianzai (fiambrera) y por su angosta calle-mercado cubierta. Con 31.898 reseñas y una calificación de 4,2, atrae multitudes con rapidez: conviene llegar justo a las 8:00, hora de apertura, los fines de semana, o visitar cualquier día entre semana para evitar la hora punta de 11:00 a 16:00. Calcule entre 1,5 y 2 horas para comer y recorrer los puestos.'
@@ -26,7 +26,7 @@ No se trata de una atracción artificial. Creció alrededor de los trabajadores 
 
 ## Cómo llegar
 
-La mayoría de los visitantes llega en el Ferrocarril Forestal de Alishan, abordando en la ciudad de Chiayi para un trayecto panorámico de alrededor de dos horas y media entre curvas cerradas y bucles en espiral. Conducir es más rápido (unos 90 minutos desde Chiayi por la Autopista Provincial 18 y la Carretera del Condado 169), pero para muchos el tren es, en sí mismo, la razón del viaje.
+La mayoría de los visitantes llega en el Ferrocarril Forestal de Alishan, abordando en la ciudad de Chiayi para un trayecto panorámico entre curvas cerradas y bucles en espiral. Conducir es más rápido (unos 90 minutos desde Chiayi por la Autopista Provincial 18 y la Carretera del Condado 169), pero para muchos el tren es, en sí mismo, la razón del viaje.
 
 Al bajar del tren, la calle vieja aparece justo enfrente de la estación; no hace falta caminar más para llegar hasta ella.
 

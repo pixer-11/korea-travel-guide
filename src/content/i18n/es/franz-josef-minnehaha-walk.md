@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: franz-josef-minnehaha-walk
-srcHash: '71cc0861485e'
+srcHash: '56ce68d61145'
 title: 'Minnehaha Walk: guía de viaje de Franz Josef (4.8★)'
 description: 'A las afueras del pueblo de Fox Glacier, unos 25 minutos en coche al sur de Franz Josef por la State Highway 6, este breve circuito por la selva templada es famoso por los gusanos luminosos que brillan de noche en las orillas de su arroyo. 4.8★ (235 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A las afueras del pueblo de Fox Glacier, unos 25 minutos en coche al sur de Franz Josef por la State Highway 6, el Minnehaha Walk es un breve circuito por la selva templada famoso por los gusanos luminosos que brillan de noche en las orillas de su arroyo. Recorrerlo lleva unos 20 minutos. Los fines de semana, la franja más tranquila suele ser entre las 9pm y las 10pm, que coincide además con el mejor momento para ver los gusanos luminosos.
@@ -40,7 +40,7 @@ Las normas para observar gusanos luminosos son sencillas, y aquí cobran especia
 - **Hable en voz baja** y quédese inmóvil un par de minutos. Cuanto más espere, más gusanos irán apareciendo.
 - **Repelente contra los jejenes:** en la Costa Oeste lo necesitará al anochecer, así que aplíqueselo antes de bajar del coche.
 
-Los fines de semana, la franja más tranquila suele ser entre las 9pm y las 10pm, ideal para contemplar los gusanos. En fin de semana procure evitar las franjas de 8am–9am, de 10am–9pm y de 10pm–11pm, que es cuando suele haber más gente; basta un grupo pequeño con las linternas encendidas para apagar el brillo de todo un talud.
+Los fines de semana, la franja más tranquila suele ser entre las 9pm y las 10pm, ideal para contemplar los gusanos. En fin de semana procure evitar las horas inmediatamente anteriores y posteriores a esa franja, que es cuando suele haber más gente; basta un grupo pequeño con las linternas encendidas para apagar el brillo de todo un talud.
 
 ## Cómo incluirlo en un viaje por Fox y Franz Josef
 

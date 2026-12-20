@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-premier-padel-tour-finals
-srcHash: 'c97810caef3d'
+srcHash: 'a417f7efcf11'
 title: 'Finales del Premier Padel Tour: fechas, entradas y sede (Barcelona)'
 description: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), donde las ocho mejores parejas del ranking mundial se disputan el último título de la temporada.
 quickAnswer: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), y allí las ocho mejores parejas del ranking mundial se disputan el último título de la temporada. Premier Padel, el organizador, publica en su web oficial las entradas y los detalles de cada sesión. La mayoría de los aficionados llega en metro hasta Espanya (L1/L3) y sube la colina por las escaleras mecánicas.
@@ -18,9 +18,7 @@ faq:
     a: En Montjuïc se encuentran el MNAC, la Fundació Joan Miró, el Poble Espanyol y la Fuente Mágica. Para cenar después de una sesión, colina abajo quedan a un paso los bares de pintxos de la calle Blai (Carrer de Blai), en el Poble-sec, y los bares de tapas de Sant Antoni.
 ---
 
-## Ocho parejas y una sola pista de cristal
-
-La temporada se despide en lo alto de una colina sobre la ciudad. Cada mes de diciembre, el Premier Padel Tour pone el broche final con unas Finales, y las fechas de la edición de 2026 van del jueves 10 al domingo 13 de diciembre. El cuadro es reducido, porque solo se clasifican las ocho mejores parejas del ranking mundial.
+La temporada se despide en lo alto de una colina sobre la ciudad, en el Palau Sant Jordi de Montjuïc. Cada mes de diciembre, el Premier Padel Tour pone el broche final con unas Finales, y las fechas de la edición de 2026 van del jueves 10 al domingo 13 de diciembre. El cuadro es reducido, porque solo se clasifican las ocho mejores parejas del ranking mundial.
 
 Por eso esta semana nada tiene que ver con una parada habitual del circuito. Aquí no hay rondas previas contra parejas de la previa ni pistas exteriores. Todos los partidos del programa enfrentan a parejas que han pasado el año cerca de la cima del ranking, y todos se disputan en el mismo pabellón.
 

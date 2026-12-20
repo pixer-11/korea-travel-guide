@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-jim-thompson-house-museum
-srcHash: 'e6a455fe8a4b'
+srcHash: '3cc1b4119487'
 title: 'Museo Casa de Jim Thompson: guía de viaje de Bangkok (4.5★)'
 description: En el soi Kasem San 2, en el distrito bangkokiano de Pathum Wan y a pocos pasos de la estación National Stadium del BTS (salida 1), se alza el Museo Casa de Jim Thompson, un conjunto de casas tradicionales de teca. Con una valoración de 4.5★ (17,765 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
-quickAnswer: En el soi Kasem San 2, dentro del distrito de Pathum Wan, en Bangkok, se encuentra el Museo Casa de Jim Thompson, un conjunto de casas tradicionales de teca situado a un breve paseo de la estación National Stadium del BTS (salida 1). Actualmente abre de 10am a 5pm. Tanto entre semana como los fines de semana, la franja más tranquila suele ser de 10am a 11am. Las casas se recorren en una visita guiada de aproximadamente una hora.
+quickAnswer: En el soi Kasem San 2, dentro del distrito de Pathum Wan, en Bangkok, se encuentra el Museo Casa de Jim Thompson, un conjunto de casas tradicionales de teca situado a un breve paseo de la estación National Stadium del BTS (salida 1). Por lo general abre todos los días de 10am a 5pm. Tanto entre semana como los fines de semana, la franja más tranquila suele ser de 10am a 11am. Las casas se recorren en una visita guiada de aproximadamente una hora.
 faq:
   - q: ¿Cuál es el mejor momento para visitar el Museo Casa de Jim Thompson sin aglomeraciones?
     a: La franja más tranquila suele ser de 10am a 11am, tanto entre semana como los fines de semana. Si llega a la apertura de las 10am, encontrará los grupos más reducidos.
@@ -43,7 +43,7 @@ La opción que le dejará más cerca es el tren elevado BTS.
 - **Barco por el canal:** el barco exprés del Khlong Saen Saeb para en el muelle de Hua Chang, desde donde basta con cruzar el puente y caminar un poco. Si viene desde la zona del casco antiguo, es una forma rápida de llegar.
 - **Para combinar la visita:** el Centro de Arte y Cultura de Bangkok (Bangkok Art and Culture Centre) y el MBK Center están justo al otro lado del cruce, frente a la estación National Stadium. Siam Square queda a una parada en dirección este.
 
-Esta semana el museo abre todos los días de 10am a 5pm. Como el horario puede variar en festivos y a lo largo del año, consulte la web oficial si piensa ir a última hora de la tarde.
+Por lo general, el museo abre todos los días de 10am a 5pm. Como el horario puede variar en festivos y a lo largo del año, consulte la web oficial si piensa ir a última hora de la tarde.
 
 ## Sin zapatos y sin cámaras
 

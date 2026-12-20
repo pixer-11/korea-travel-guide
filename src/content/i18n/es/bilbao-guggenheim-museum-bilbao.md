@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bilbao-guggenheim-museum-bilbao
-srcHash: '6e5f5fecd15c'
+srcHash: '05c02b4cf665'
 title: 'Museo Guggenheim: guía de viaje de Bilbao'
 description: El Museo Guggenheim Bilbao, en el paseo ribereño de Abandoibarra, se disfruta mejor justo a la apertura o a última hora de la tarde entre semana para evitar la avalancha de autobuses turísticos.
 quickAnswer: 'El Museo Guggenheim Bilbao, en el paseo ribereño de Abandoibarra, se disfruta mejor justo a la apertura o a última hora de la tarde entre semana para evitar la avalancha de autobuses turísticos. Calcula entre dos y tres horas para la colección permanente, más el "Puppy" de Jeff Koons y la enorme araña "Maman" de Louise Bourgeois en el exterior. Reserva las entradas con hora asignada por internet con antelación: es uno de los museos más visitados de España y las colas sin reserva al mediodía pueden ser largas.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Lo ves antes de entenderlo. Caminando junto a la ría del Nervión, el edificio se despliega en láminas curvas de titanio que reflejan la luz de forma distinta a cada paso: gris plateado bajo las nubes, casi dorado al atardecer. La estructura de Frank Gehry, terminada en 1997, no es solo un contenedor de arte; es la razón por la que Bilbao dejó de ser una ciudad industrial en declive y se convirtió en un destino por derecho propio.
+Lo ves antes de entenderlo. Caminando junto a la ría del Nervión, el edificio se despliega en láminas curvas de titanio que reflejan la luz de forma distinta a cada paso: gris plateado bajo las nubes, casi dorado al atardecer. La estructura de Frank Gehry, terminada en 1997, es la razón por la que Bilbao dejó de ser una ciudad industrial en declive y se convirtió en un destino por derecho propio.
 
 Los locales todavía llaman al fenómeno "el efecto Bilbao", y al pararte bajo el imponente atrio del museo, con sus paneles de cristal proyectando entramados de sombra sobre el suelo, entiendes por qué urbanistas de todo el mundo intentaron copiarlo.
 
@@ -44,7 +44,7 @@ Ambas se pueden ver gratis sin necesidad de entrada, así que incluso un paseo d
 
 Al ser uno de los museos más visitados de España, el Guggenheim se llena de gente, especialmente los días de cruceros, cuando el puerto de Bilbao trae grupos en autocar desde media mañana. Intenta ir justo a la apertura o en las últimas dos horas antes del cierre entre semana, cuando la luz de las galerías es más suave y el atrio no está lleno de grupos turísticos apiñados en torno a sus guías.
 
-Si puedes, evita llegar entre media mañana y primera hora de la tarde los fines de semana, que es cuando se acumulan las colas en la taquilla y el guardarropa. Ten en cuenta que muchas sedes del Guggenheim, incluida esta, suelen cerrar los lunes fuera de temporada alta: comprueba el calendario vigente antes de planificar tu visita.
+Si puedes, evita llegar entre media mañana y primera hora de la tarde los fines de semana, que es cuando se acumulan las colas en la taquilla y el guardarropa. Ten en cuenta que los días de apertura pueden variar según la temporada: comprueba el calendario vigente antes de planificar tu visita.
 
 ## Cómo visitarlo como un local
 

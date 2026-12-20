@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-taj-terrace
-srcHash: '6b8d2fc24953'
+srcHash: 'cb06ba4f6aad'
 title: 'Taj Terrace: dónde comer en Agra'
 description: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche.
 quickAnswer: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche. Es un local de alta cocina (valorado con 4.8 sobre más de 1,150 reseñas) que se mantiene relativamente tranquilo pese a estar a pocos pasos del monumento más grande de Agra, así que conviene reservar una mesa para la noche y llegar antes de que la oleada de visitantes del Taj, tras la puesta de sol, invada los restaurantes de Tajganj.
@@ -26,7 +26,7 @@ Taj Terrace se encuentra en lo alto del Hotel Taj Resorts, en Tajganj, el antigu
 
 Este lugar es la respuesta de Agra a un problema muy concreto: la ciudad está llena de monumentos, pero escasa de restaurantes que se sientan como un destino en sí mismos. Taj Terrace se presenta como una propuesta elegante, a la luz de las velas y con menú internacional, más que como una parada rápida de thali — el tipo de sitio en torno al cual se organiza una noche, y no donde simplemente se repone energía entre visitas turísticas.
 
-Con una valoración de 4.8 en más de 1,150 reseñas, es evidente que algo están haciendo bien, y todavía no es el tipo de lugar que aparece en todos los itinerarios de los tours en autobús, así que conseguir mesa resulta más fácil que en el puñado de hoteles famosos de Agra con vista al Taj.
+Con una valoración de 4.8 en un gran número de reseñas, es evidente que algo están haciendo bien, y todavía no es el tipo de lugar que aparece en todos los itinerarios de los tours en autobús, así que conseguir mesa resulta más fácil que en el puñado de hoteles famosos de Agra con vista al Taj.
 
 ## Cómo llegar
 

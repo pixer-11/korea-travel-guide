@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '8b32e5a90f2e'
+srcHash: 'bcc35f2fc5e9'
 title: 'aespa“Synk: Complæxity”世界巡演柏林站：日期、门票与场馆（柏林）'
 description: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区的Uber Arena，门票通过场馆官网的活动页面发售。'
 quickAnswer: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区（Friedrichshain）的Uber Arena，门票通过场馆官网的活动页面发售。场馆紧邻东边画廊（East Side Gallery），从城铁和U1线的华沙大街站（Warschauer Straße）步行过去不远。'
@@ -35,7 +35,7 @@ aespa是SM娱乐旗下的女子组合，成员为柳智敏（Karina）、内永�
 乘轨道交通最方便，大多数歌迷也都这么走。
 
 - **华沙大街站（Warschauer Straße）**：城铁S3、S5、S7、S9线以及地铁U1、U3线在此停靠。出站后穿过广场往南，步行约十分钟。
-- **柏林东站（Ostbahnhof）**：城铁和区域列车在此停靠，沿Mühlenstraße往西步行约十分钟。
+- **柏林东站（Ostbahnhof）**：城铁和区域列车在此停靠，从梅赛德斯广场步行过去不远。
 - **沿河步行**：东边画廊（East Side Gallery）是柏林墙现存最长的一段，沿施普雷河延伸，紧挨着场馆。
 
 梅赛德斯广场四周遍布餐厅，还有一家电影院和一家保龄球馆。开演前几个小时，这些地方大多挤满了歌迷，想在场馆门口坐下来吃顿饭，往往得排队等位。

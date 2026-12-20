@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-people-s-park
-srcHash: '23b6448daede'
+srcHash: '25b793cb36ad'
 title: 'Parque People''s Park: guía de viaje de Davao'
 description: People's Park es un espacio verde de 4,39 hectáreas en el distrito de Poblacion, en pleno centro de Davao, sobre la calle J. Palma Gil. Conviene visitarlo justo después de la apertura, a la 1 p. m., o por la noche después de las 6 p. m., para evitar tanto el calor de la tarde como las mayores multitudes.
 quickAnswer: 'People''s Park es un espacio verde de 4,39 hectáreas en el distrito de Poblacion, en pleno centro de Davao, sobre la calle J. Palma Gil. Conviene visitarlo justo después de la apertura, a la 1 p. m., o por la noche después de las 6 p. m., para evitar tanto el calor de la tarde como las mayores multitudes. La entrada es gratuita, se puede llegar caminando desde la mayoría de los hoteles del centro, y conviene reservar entre 45 minutos y una hora para recorrer las esculturas, la colección de plantas nativas y la zona de la fuente. Si puedes, ve un día entre semana: los fines de semana llegan familias en masa.'
@@ -32,9 +32,9 @@ También hay un estanque de koi y una zona de fuente para chapotear que, más qu
 
 ## Cómo llegar
 
-El parque se encuentra en el distrito de Poblacion, el antiguo centro de Davao, a menos de diez minutos a pie tanto del Parque Rizal como de la Catedral de San Pedro. Desde el Aeropuerto Internacional de Davao, el trayecto en taxi o Grab toma entre 20 y 25 minutos, según el tráfico. Desde la mayoría de los hoteles del centro o de la zona de la calle Bolton, se puede llegar simplemente caminando.
+El parque se encuentra en el distrito de Poblacion, el antiguo centro de Davao, cerca del Parque Rizal y de la Catedral de San Pedro, ambos a una distancia cómoda a pie. Desde el Aeropuerto Internacional de Davao, el trayecto en taxi o Grab toma entre 20 y 25 minutos, según el tráfico. Desde la mayoría de los hoteles del centro o de la zona de la calle Bolton, se puede llegar simplemente caminando.
 
-Los jeepneys que circulan por el centro de Davao dejan a los pasajeros a una o dos cuadras de la calle J. Palma Gil: basta con pedir que los dejen en "People's Park", ya que los conductores lo conocen bien por tratarse de uno de los puntos de referencia más reconocidos de la ciudad.
+Los jeepneys que circulan por el centro de Davao dejan a los pasajeros a una o dos cuadras del parque: basta con pedir que los dejen en "People's Park", ya que los conductores lo conocen bien por tratarse de uno de los puntos de referencia más reconocidos de la ciudad.
 
 ## Qué ver y hacer dentro
 

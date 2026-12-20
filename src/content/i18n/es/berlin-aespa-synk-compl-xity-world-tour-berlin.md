@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '8b32e5a90f2e'
+srcHash: 'bcc35f2fc5e9'
 title: 'Gira mundial ''Synk: Complæxity'' de Aespa en Berlín: fechas, entradas y recinto (Berlín)'
 description: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto.'
 quickAnswer: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto. Desde la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1, se llega al pabellón en un corto paseo; junto a él se extiende la East Side Gallery.'
@@ -35,7 +35,7 @@ En los conciertos, la disposición habitual combina una pista de pie con gradas 
 El tren es la opción más sencilla y la que elige la mayoría del público.
 
 - **Warschauer Straße:** líneas de S-Bahn S3, S5, S7 y S9, además de las líneas de U-Bahn U1 y U3. Desde allí hay unos diez minutos a pie hacia el sur, cruzando la plaza.
-- **Ostbahnhof:** con servicio de S-Bahn y trenes regionales, queda a unos diez minutos al oeste por la Mühlenstraße.
+- **Ostbahnhof:** con servicio de S-Bahn y trenes regionales, queda a un corto paseo de la Mercedes-Platz.
 - **A pie desde el río:** justo al lado del pabellón, la East Side Gallery, el tramo más largo que se conserva del Muro de Berlín, recorre la orilla del Spree.
 
 La propia Mercedes-Platz está rodeada de restaurantes, un cine y una bolera. Como el público suele llenarlos en las horas previas al concierto, sentarse a comer justo enfrente del pabellón a menudo supone esperar.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-mumma-rooftop-bar
-srcHash: '932ec927209b'
+srcHash: '267f72d737d0'
 title: 'MUMMA Rooftop Bar: guía de viaje de Cancún (4.6★)'
 description: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, MUMMA Rooftop Bar es un bar y asador en azotea de precio medio situado en el centro de Cancún, lejos de la Zona Hotelera. Con 4.6★ (1,250 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, se encuentra MUMMA Rooftop Bar, un bar y asador en azotea de precio medio. Está en el centro de Cancún, bastante lejos de la Zona Hotelera. Los fines de semana, el momento más tranquilo va de 11am a 5pm y el de mayor afluencia, de 8pm a 11pm. Actualmente cierra a las 2am de domingo a miércoles y a las 3am de jueves a sábado.
@@ -34,11 +34,11 @@ Busque el hotel y no un letrero del bar. La dirección completa es Av Carlos Nad
 
 ## La franja de 11am a 5pm los fines de semana
 
-Actualmente abre sus puertas a las 11am todos los días. MUMMA es, por tanto, tan azotea de día como local nocturno, y esa particularidad merece tenerse en cuenta al planificar la visita.
+Abre sus puertas a las 11am todos los días. MUMMA es, por tanto, tan azotea de día como local nocturno, y esa particularidad merece tenerse en cuenta al planificar la visita.
 
 Los fines de semana, la mayor tranquilidad se da entre las 11am y las 5pm. Es entonces cuando hay más opciones para elegir mesa y cuando el bartender tiene tiempo para conversar. Al tratarse de un bar y asador, una comida tardía con una bebida fría en las alturas es una buena manera de pasar una calurosa tarde en el centro.
 
-También resulta una parada lógica en un día de traslado. Los autobuses de largo recorrido salen del centro, y unas horas en una azotea son mucho mejores que una silla de plástico en la terminal. Al llegar, consulte la carta para ver qué ofrece la parrilla ese día.
+También resulta una parada lógica en un día de traslado. Los autobuses de largo recorrido salen del centro, y unas horas en una azotea son mucho mejores que una silla de plástico en la terminal.
 
 ## Cuando la azotea se llena
 

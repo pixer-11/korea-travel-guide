@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ankara-an-tkabir
-srcHash: 'bec54c849645'
+srcHash: '2d108fe801c3'
 title: 'Anıtkabir: Guía de viaje de Ankara'
 description: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas.
 quickAnswer: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas. Es un lugar extremadamente concurrido (más de 140.000 reseñas y una calificación cercana al máximo), así que lo ideal es ir un día de semana entre las 9:00 y las 17:00 —la franja más tranquila según la previsión— y evitar las multitudes de fin de semana entre las 11:00 y las 16:00.
@@ -22,7 +22,7 @@ Se siente la magnitud de Anıtkabir antes de comprenderla. Desde la entrada, en 
 
 ## Por qué es importante
 
-Anıtkabir no es solo una tumba: es el centro físico de la identidad turca moderna. Terminado en 1953, alberga los restos de Mustafa Kemal Atatürk, fundador de la República de Turquía, y el edificio en sí es un ejercicio de monumentalismo contenido del siglo XX: una fusión de formas anatolias antiguas (esos leones de inspiración hitita, las columnatas con influencia selyúcida) con un salón de líneas modernistas y austeras.
+Anıtkabir es el centro físico de la identidad turca moderna. Terminado en 1953, alberga los restos de Mustafa Kemal Atatürk, fundador de la República de Turquía, y el edificio en sí es un ejercicio de monumentalismo contenido del siglo XX: una fusión de formas anatolias antiguas (esos leones de inspiración hitita, las columnatas con influencia selyúcida) con un salón de líneas modernistas y austeras.
 
 Ankara construyó su mitología nacional alrededor de esta colina, y todavía funciona así: grupos escolares desfilan con uniformes idénticos, los soldados permanecen en rígida posición de firmes junto a la entrada del Salón de Honor, y los visitantes de mayor edad a menudo se detienen a mitad de camino, visiblemente conmovidos, frente al sarcófago.
 
