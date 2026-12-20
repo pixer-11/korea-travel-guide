@@ -26,7 +26,7 @@ place:
   name: Catacombs of San Gennaro
   address: 'Via Capodimonte, 13, 80100 Napoli NA, Italy'
   rating: 4.7
-  userRatingsTotal: 13656
+  userRatingsTotal: 13935
   googleMapsUrl: >-
     https://maps.google.com/?cid=2426936737718357997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       easy to turn the catacombs into a half-day outing on the Capodimonte hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 You feel the temperature drop before your eyes adjust. Stepping off Via Capodimonte and down into the tufo rock, the noise of Neapolitan traffic falls away almost instantly, replaced by the hush of a space that has been receiving the dead, and the devout, since the 2nd century. This is one of the oldest and largest catacomb complexes in southern Italy, carved directly into the volcanic hillside beneath the Capodimonte district, and it predates the more famous catacombs of Rome in parts of its construction.

@@ -1,60 +1,90 @@
 ---
-title: "Mae Fah Luang Garden: Chiang Rai Travel Guide (4.7★)"
-description: "Mae Fah Luang Garden in Chiang Rai's Doi Tung area is a terraced hillside botanical garden best visited in the cool season (November to February) when the flowerbeds are at peak bloom. 4.7★ (1,030 reviews) — what visitors say, hours, and tips."
-country: "Thailand"
-region: "Chiang Rai"
-category: "attraction"
-pubDate: "2026-09-17T07:50:34.332Z"
+title: 'Mae Fah Luang Garden: Chiang Rai Travel Guide (4.7★)'
+description: >-
+  Mae Fah Luang Garden in Chiang Rai's Doi Tung area is a terraced hillside
+  botanical garden best visited in the cool season (November to February) when
+  the flowerbeds are at peak bloom. 4.7★ (1,057 reviews) — what visitors say,
+  hours, and tips.
+country: Thailand
+region: Chiang Rai
+category: attraction
+pubDate: '2026-09-17T07:50:34.332Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%95%E0%B8%B8%E0%B8%87_%2C_%40_Mae_Fah_Luang_Garden_-_panoramio.jpg"
-  credit: "Photo: ::::=UT=:::: / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%95%E0%B8%B8%E0%B8%87_,_@_Mae_Fah_Luang_Garden_-_panoramio.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/e/ea/%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%95%E0%B8%B8%E0%B8%87_%2C_%40_Mae_Fah_Luang_Garden_-_panoramio.jpg
+  credit: 'Photo: ::::=UT=:::: / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%95%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%95%E0%B8%B8%E0%B8%87_,_@_Mae_Fah_Luang_Garden_-_panoramio.jpg
+  via: act
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/10689845_bZOB-7LI8Rh0gKzKu041QrAGPbGC2atEcoxfY5VzSyY.jpg"
-    credit: "Photo: Foursquare user content (Mae Fah Luang Garden (สวนแม่ฟ้าหลวง))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4baee728f964a520b6e03be3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/10689845_bZOB-7LI8Rh0gKzKu041QrAGPbGC2atEcoxfY5VzSyY.jpg
+    credit: 'Photo: Foursquare user content (Mae Fah Luang Garden (สวนแม่ฟ้าหลวง))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4baee728f964a520b6e03be3'
 place:
-  id: "ChIJ-Yfu4NTw1jARmoTGCwY1TZA"
-  name: "Mae Fah Luang Garden สวนแม่ฟ้าหลวง"
-  address: "Mae Fa Luang, Mae Fah Luang District, Chiang Rai 57240, Thailand"
+  id: ChIJ-Yfu4NTw1jARmoTGCwY1TZA
+  name: Mae Fah Luang Garden สวนแม่ฟ้าหลวง
+  address: 'Mae Fa Luang, Mae Fah Luang District, Chiang Rai 57240, Thailand'
   rating: 4.7
-  userRatingsTotal: 1030
-  googleMapsUrl: "https://maps.google.com/?cid=10398025414751978650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1057
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10398025414751978650&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 20.2886495
   lng: 99.81002289999999
   openingHours:
-    - "Monday: 8:00 AM – 5:00 PM"
-    - "Tuesday: 8:00 AM – 5:00 PM"
-    - "Wednesday: 8:00 AM – 5:00 PM"
-    - "Thursday: 8:00 AM – 5:00 PM"
-    - "Friday: 8:00 AM – 5:00 PM"
-    - "Saturday: 8:00 AM – 5:00 PM"
-    - "Sunday: 8:00 AM – 5:00 PM"
-  phone: '+66 2 252 7114'
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
+  phone: +66 2 252 7114
 tags:
-  - "chiang rai"
-  - "park"
-quickAnswer: "Mae Fah Luang Garden in Chiang Rai's Doi Tung area is a terraced hillside botanical garden best visited in the cool season (November to February) when the flowerbeds are at peak bloom. It's open daily 8am to 5pm, and because it still flies under most tourists' radar, even weekend mornings rarely feel crowded. Budget 45 minutes to an hour, and pair it with the nearby Doi Tung Royal Villa since both sit on the same mountain road."
+  - chiang rai
+  - park
+quickAnswer: >-
+  Mae Fah Luang Garden in Chiang Rai's Doi Tung area is a terraced hillside
+  botanical garden best visited in the cool season (November to February) when
+  the flowerbeds are at peak bloom. It's open daily 8am to 5pm, and because it
+  still flies under most tourists' radar, even weekend mornings rarely feel
+  crowded. Budget 45 minutes to an hour, and pair it with the nearby Doi Tung
+  Royal Villa since both sit on the same mountain road.
 faq:
-  - q: "How do I get to Mae Fah Luang Garden from Chiang Rai city?"
-    a: "It's about an hour's drive north on the mountain road toward Mae Sai and Doi Tung. Rented car, motorbike, or a Doi Tung day tour are the usual options; there's no direct public bus to the garden gate."
-  - q: "How long should I spend at the garden?"
-    a: "45 minutes to an hour is enough for most visitors to walk the terraces down to the pond and back up. Add extra time if you're also visiting the neighboring Doi Tung Royal Villa."
-  - q: "What's the best time of year to visit?"
-    a: "November through February, when cool-season temperatures at this 1,200-meter elevation let the flowerbeds hit peak bloom. Visiting in the hot or rainy season means fewer flowers on display."
-  - q: "Is it crowded?"
-    a: "It's still under-the-radar relative to Chiang Rai's temples, so even weekends tend to feel unhurried. Arriving in the morning also avoids the midday heat on the open terraces."
-  - q: "Can I combine it with other Doi Tung sights?"
-    a: "Yes. The garden sits within the same Doi Tung Royal Villa complex, and many visitors also add the nearby Hall of Opium museum to make a full half-day out of the mountain."
+  - q: How do I get to Mae Fah Luang Garden from Chiang Rai city?
+    a: >-
+      It's about an hour's drive north on the mountain road toward Mae Sai and
+      Doi Tung. Rented car, motorbike, or a Doi Tung day tour are the usual
+      options; there's no direct public bus to the garden gate.
+  - q: How long should I spend at the garden?
+    a: >-
+      45 minutes to an hour is enough for most visitors to walk the terraces
+      down to the pond and back up. Add extra time if you're also visiting the
+      neighboring Doi Tung Royal Villa.
+  - q: What's the best time of year to visit?
+    a: >-
+      November through February, when cool-season temperatures at this
+      1,200-meter elevation let the flowerbeds hit peak bloom. Visiting in the
+      hot or rainy season means fewer flowers on display.
+  - q: Is it crowded?
+    a: >-
+      It's still under-the-radar relative to Chiang Rai's temples, so even
+      weekends tend to feel unhurried. Arriving in the morning also avoids the
+      midday heat on the open terraces.
+  - q: Can I combine it with other Doi Tung sights?
+    a: >-
+      Yes. The garden sits within the same Doi Tung Royal Villa complex, and
+      many visitors also add the nearby Hall of Opium museum to make a full
+      half-day out of the mountain.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 
 Most travelers heading up Doi Tung go for the royal villa or the market at Mae Sai, and drive straight past a terraced hillside that the Mae Fah Luang Foundation has been replanting for decades. That's Mae Fah Luang Garden, a sloped botanical garden built into a bowl of the mountain at around 1,200 meters elevation, cool enough that temperate flowers thrive here in a way they can't in lowland Chiang Rai.

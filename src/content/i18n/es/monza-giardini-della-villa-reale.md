@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: monza-giardini-della-villa-reale
-srcHash: '4973d649d4d3'
+srcHash: '00dcc140d8df'
 title: 'Giardini della Villa Reale: guía de viaje de Monza (4,7★)'
-description: 'Los Giardini della Villa Reale de Monza son los jardines formales de la Villa Real, abiertos todos los días de 7:00 a 20:00, de entrada gratuita y más tranquilos los fines de semana si se llega antes de las 9:00. 4,7★ (1.431 reseñas): qué opinan los visitantes, horarios y consejos.'
+description: 'Los Giardini della Villa Reale de Monza son los jardines formales de la Villa Real, abiertos todos los días de 7:00 a 20:00, de entrada gratuita y más tranquilos los fines de semana si se llega antes de las 9:00. 4,7★ (1.486 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: Los Giardini della Villa Reale de Monza son los jardines formales de la Villa Real, abiertos todos los días de 7:00 a 20:00, de entrada gratuita y más tranquilos los fines de semana si se llega antes de las 9:00. Los fines de semana, las multitudes aumentan rápido entre las 11:00 y las 19:00, así que las mañanas temprano o cualquier día de entre semana permiten disfrutar los caminos casi en soledad. Conviene reservar entre 45 minutos y una hora si se combina la visita con la villa o con el Parque de Monza, justo al lado.
 faq:
   - q: ¿La entrada a los Giardini della Villa Reale es gratuita?

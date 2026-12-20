@@ -3,7 +3,7 @@ title: 'Chinese Garden: Jurong Travel Guide (4.4★)'
 description: >-
   Chinese Garden is a large landscaped park off Boon Lay Way in Singapore's
   west, built around Jurong Lake and reachable directly via Chinese Garden MRT
-  station (East-West Line). 4.4★ (3,580 reviews) — what visitors say, hours, and
+  station (East-West Line). 4.4★ (3,630 reviews) — what visitors say, hours, and
   tips.
 country: Singapore
 region: Jurong
@@ -25,7 +25,7 @@ place:
   name: Chinese Garden
   address: 'Boon Lay Way, Singapore 619795'
   rating: 4.4
-  userRatingsTotal: 3580
+  userRatingsTotal: 3630
   googleMapsUrl: >-
     https://maps.google.com/?cid=17444626673450524022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
   - q: Is there an entry fee?
     a: 'No, entry to Chinese Garden is free.'
 aiGenerated: true
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 ## What you're actually visiting

@@ -2,7 +2,7 @@
 title: 'Basilica di San Petronio: Bologna Travel Guide (4.5★)'
 description: >-
   Basilica di San Petronio sits on Piazza Maggiore in central Bologna, open
-  daily 10am–6pm. 4.5★ (6,269 reviews) — what visitors say, hours, and tips.
+  daily 10am–6pm. 4.5★ (6,509 reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Bologna
 category: attraction
@@ -20,16 +20,18 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Bologna_-_Basilica_di_San_Petronio_-_Crocifisso_dell%27Altare_Maggiore_-_HDR_-_GT_04_-_2025-09-27_12-42-25_001.jpg/3840px-Bologna_-_Basilica_di_San_Petronio_-_Crocifisso_dell%27Altare_Maggiore_-_HDR_-_GT_04_-_2025-09-27_12-42-25_001.jpg"
-    credit: "Photo: Terragio67 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Bologna_-_Basilica_di_San_Petronio_-_Crocifisso_dell%27Altare_Maggiore_-_HDR_-_GT_04_-_2025-09-27_12-42-25_001.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Bologna_-_Basilica_di_San_Petronio_-_Crocifisso_dell%27Altare_Maggiore_-_HDR_-_GT_04_-_2025-09-27_12-42-25_001.jpg/3840px-Bologna_-_Basilica_di_San_Petronio_-_Crocifisso_dell%27Altare_Maggiore_-_HDR_-_GT_04_-_2025-09-27_12-42-25_001.jpg
+    credit: 'Photo: Terragio67 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Bologna_-_Basilica_di_San_Petronio_-_Crocifisso_dell%27Altare_Maggiore_-_HDR_-_GT_04_-_2025-09-27_12-42-25_001.jpg
 place:
   id: ChIJt0YDhpXUf0cRpbAGeVhxfaE
   name: Basilica di San Petronio
   address: 'Piazza Maggiore, 1/e, 40124 Bologna BO, Italy'
   rating: 4.5
-  userRatingsTotal: 6269
+  userRatingsTotal: 6509
   googleMapsUrl: >-
     https://maps.google.com/?cid=11636581636996772005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -94,7 +96,7 @@ faq:
       Neptune are both within a two-minute walk, easy to see in the same stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 ## What you're looking at
 

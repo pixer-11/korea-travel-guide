@@ -3,7 +3,7 @@ title: 'Place Royale: Nantes Travel Guide (4.6★)'
 description: >-
   Place Royale is a pedestrian square in central Nantes, a short walk from the
   Bouffay district and Passage Pommeraye, built around a stone fountain that
-  personifies the Loire and its tributaries. 4.6★ (2,695 reviews) — what
+  personifies the Loire and its tributaries. 4.6★ (2,753 reviews) — what
   visitors say, hours, and tips.
 country: France
 region: Nantes
@@ -32,7 +32,7 @@ place:
   name: Place Royale
   address: '5 Pl. Félix Fournier, 44000 Nantes, France'
   rating: 4.6
-  userRatingsTotal: 2695
+  userRatingsTotal: 2753
   googleMapsUrl: >-
     https://maps.google.com/?cid=16458167927495110123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -102,7 +102,7 @@ faq:
       since it's a small square rather than a major sight in itself.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 Place Royale sits at the point where Nantes' medieval core meets its 18th-century rebuild, a flat expanse of pale stone framed by symmetrical facades with wrought-iron balconies. It was laid out under Louis XV and rebuilt after wartime bombing damaged it in 1943, so what you're looking at is a careful postwar restoration of an 18th-century design rather than an untouched original. That doesn't make it feel fake; the proportions and the mansard roofs still read as classic Nantes.

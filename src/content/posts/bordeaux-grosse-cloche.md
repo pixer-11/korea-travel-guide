@@ -2,7 +2,7 @@
 title: 'Grosse Cloche: Bordeaux Travel Guide (4.6★)'
 description: >-
   Grosse Cloche sits on Rue Saint-James in Bordeaux, straddling the street as a
-  twin-turreted gate with a 7.75-ton bell inside. 4.6★ (6,523 reviews) — what
+  twin-turreted gate with a 7.75-ton bell inside. 4.6★ (6,641 reviews) — what
   visitors say, hours, and tips.
 country: France
 region: Bordeaux
@@ -30,7 +30,7 @@ place:
   name: Grosse Cloche
   address: 'Rue Saint-James, 33000 Bordeaux, France'
   rating: 4.6
-  userRatingsTotal: 6523
+  userRatingsTotal: 6641
   googleMapsUrl: >-
     https://maps.google.com/?cid=16427047567024166738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       of the regular visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-20'
 ---
 Grosse Cloche is a gatehouse, not a church tower, though the bell inside makes people assume otherwise. It straddles Rue Saint-James on two round turrets with pointed slate roofs, all that remains of Bordeaux's medieval city wall. Cars and pedestrians pass directly beneath the arch, which is how most visitors first see it, craning their necks from street level.
 

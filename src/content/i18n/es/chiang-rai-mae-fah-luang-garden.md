@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chiang-rai-mae-fah-luang-garden
-srcHash: '288593d85e75'
+srcHash: '0487cdc0918e'
 title: 'Jardín Mae Fah Luang: guía de viaje de Chiang Rai (4,7★)'
-description: 'El Jardín Mae Fah Luang, en la zona de Doi Tung de Chiang Rai, es un jardín botánico escalonado en la ladera de la montaña que conviene visitar en la estación fresca (de noviembre a febrero), cuando los parterres alcanzan su máximo esplendor. 4,7★ (1.030 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Jardín Mae Fah Luang, en la zona de Doi Tung de Chiang Rai, es un jardín botánico escalonado en la ladera de la montaña que conviene visitar en la estación fresca (de noviembre a febrero), cuando los parterres alcanzan su máximo esplendor. 4,7★ (1.057 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Mae Fah Luang, en la zona de Doi Tung de Chiang Rai, es un jardín botánico escalonado en la ladera de la montaña que conviene visitar en la estación fresca (de noviembre a febrero), cuando los parterres están en plena floración. Abre todos los días de 8:00 a 17:00 y, como todavía pasa bastante desapercibido para la mayoría de los turistas, incluso las mañanas de fin de semana rara vez se sienten concurridas. Calcule entre 45 minutos y una hora, y combine la visita con la cercana Villa Real de Doi Tung, ya que ambas se encuentran en la misma carretera de montaña.
 faq:
   - q: ¿Cómo llego al Jardín Mae Fah Luang desde la ciudad de Chiang Rai?

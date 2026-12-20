@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: seattle-ba-bar-green
-srcHash: '956edf586e53'
+srcHash: 'f960baad0e86'
 title: Ba Bar Green：西雅图美食指南（4.6★）
-description: Ba Bar Green位于南湖联合区（South Lake Union）Terry Ave N 500号，地处西雅图生物科技与科技公司聚集的地带，是越南餐厅Ba Bar的全素食衍生品牌。4.6星评分（208条点评）——看看游客怎么说，营业时间与实用贴士。
+description: Ba Bar Green位于南湖联合区（South Lake Union）Terry Ave N 500号，地处西雅图生物科技与科技公司聚集的地带，是越南餐厅Ba Bar的全素食衍生品牌。4.6星评分（219条点评）——看看游客怎么说，营业时间与实用贴士。
 quickAnswer: Ba Bar Green位于西雅图南湖联合区（South Lake Union）Terry Ave N 500号，这一带聚集了不少生物科技和科技公司，餐厅本身是越南餐厅Ba Bar旗下的全素食衍生品牌。如果想不用排队就能有座位，建议工作日下午5点前前往，因为周末5点到8点是最忙的时段。另外要注意，餐厅周日全天不营业，安排行程时需要留意这一点。
 faq:
   - q: Ba Bar Green具体在什么位置？

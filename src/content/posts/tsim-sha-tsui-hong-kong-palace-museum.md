@@ -1,44 +1,50 @@
 ---
-title: "Hong Kong Palace Museum: Tsim Sha Tsui Travel Guide (4.4★)"
-description: "The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station or the Star Ferry pier. 4.4★ (5,151 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Tsim Sha Tsui"
-category: "attraction"
-pubDate: "2026-09-16T07:51:30.985Z"
+title: 'Hong Kong Palace Museum: Tsim Sha Tsui Travel Guide (4.4★)'
+description: >-
+  The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a
+  short walk from Kowloon Station or the Star Ferry pier. 4.4★ (5,356 reviews) —
+  what visitors say, hours, and tips.
+country: Hong Kong
+region: Tsim Sha Tsui
+category: attraction
+pubDate: '2026-09-16T07:51:30.985Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Hong_Kong_Palace_Museum_2022.jpg/1920px-Hong_Kong_Palace_Museum_2022.jpg"
-  credit: "Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Hong_Kong_Palace_Museum_2022.jpg/1920px-Hong_Kong_Palace_Museum_2022.jpg
+  credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/11807627_EZyrpZKNTeaTevlSJXlTLs2ON1VnRY9MVU5l4UOUAzQ.jpg"
-    credit: "Photo: Foursquare user content (Hong Kong Palace Museum (香港故宮文化博物館))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/62c297504abc4e04b46c050e"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/11807627_EZyrpZKNTeaTevlSJXlTLs2ON1VnRY9MVU5l4UOUAzQ.jpg
+    credit: 'Photo: Foursquare user content (Hong Kong Palace Museum (香港故宮文化博物館))'
+    license: foursquare
+    source: 'https://foursquare.com/v/62c297504abc4e04b46c050e'
 place:
-  id: "ChIJQyy8SpABBDQRlYdcShfNKQc"
-  name: "Hong Kong Palace Museum"
-  address: "8 Museum Drive West Kowloon, Tsim Sha Tsui, Kowloon, Hong Kong"
+  id: ChIJQyy8SpABBDQRlYdcShfNKQc
+  name: Hong Kong Palace Museum
+  address: '8 Museum Drive West Kowloon, Tsim Sha Tsui, Kowloon, Hong Kong'
   rating: 4.4
-  userRatingsTotal: 5151
-  googleMapsUrl: "https://maps.google.com/?cid=516169132226152341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 5356
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=516169132226152341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.3017726
   lng: 114.1559898
-  phone: "+852 2200 0217"
+  phone: +852 2200 0217
   openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 8:00 PM"
-    - "Saturday: 10:00 AM – 8:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+    - 'Monday: 10:00 AM – 6:00 PM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 8:00 PM'
+    - 'Saturday: 10:00 AM – 8:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-16
+    updated: 2026-09-16T00:00:00.000Z
     weekdayQuiet:
       - 18
     weekdayBusy:
@@ -54,23 +60,41 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_63514b4e6668536364596c5251444242417053387979514a496843"
+    venueId: ven_63514b4e6668536364596c5251444242417053387979514a496843
 tags:
-  - "tsim sha tsui"
-  - "museum"
-quickAnswer: "The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station or the Star Ferry pier. It's open daily except Tuesday, with late nights until 8pm on Friday and Saturday, and it's genuinely busy, so aim for the 6pm–7pm window on any open day if you want the galleries to yourself. Budget two to three hours, more if you want to see all nine exhibition halls."
+  - tsim sha tsui
+  - museum
+quickAnswer: >-
+  The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a
+  short walk from Kowloon Station or the Star Ferry pier. It's open daily except
+  Tuesday, with late nights until 8pm on Friday and Saturday, and it's genuinely
+  busy, so aim for the 6pm–7pm window on any open day if you want the galleries
+  to yourself. Budget two to three hours, more if you want to see all nine
+  exhibition halls.
 faq:
-  - q: "Where exactly is the Hong Kong Palace Museum?"
-    a: "On Museum Drive in the West Kowloon Cultural District, next to M+, about a 10 to 15 minute walk from Kowloon or Austin MTR stations."
-  - q: "What are the opening hours?"
-    a: "10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and Saturday; 10am to 6pm Monday; closed all day Tuesday."
-  - q: "When is it quietest?"
-    a: "Both weekdays and weekends see the fewest visitors between 6pm and 7pm. Weekends are busiest from noon through 7pm, so avoid that stretch if you can."
-  - q: "How long should I plan to spend there?"
-    a: "Two to three hours covers the nine permanent galleries at a normal pace; add an extra hour if you're also visiting a special exhibition."
-  - q: "How do I get there without a car?"
-    a: "Walk 10 to 15 minutes from Kowloon or Austin MTR stations, or take the Star Ferry from Central or Wan Chai and walk or taxi the rest of the way."
+  - q: Where exactly is the Hong Kong Palace Museum?
+    a: >-
+      On Museum Drive in the West Kowloon Cultural District, next to M+, about a
+      10 to 15 minute walk from Kowloon or Austin MTR stations.
+  - q: What are the opening hours?
+    a: >-
+      10am to 6pm Wednesday, Thursday and Sunday; 10am to 8pm Friday and
+      Saturday; 10am to 6pm Monday; closed all day Tuesday.
+  - q: When is it quietest?
+    a: >-
+      Both weekdays and weekends see the fewest visitors between 6pm and 7pm.
+      Weekends are busiest from noon through 7pm, so avoid that stretch if you
+      can.
+  - q: How long should I plan to spend there?
+    a: >-
+      Two to three hours covers the nine permanent galleries at a normal pace;
+      add an extra hour if you're also visiting a special exhibition.
+  - q: How do I get there without a car?
+    a: >-
+      Walk 10 to 15 minutes from Kowloon or Austin MTR stations, or take the
+      Star Ferry from Central or Wan Chai and walk or taxi the rest of the way.
 aiGenerated: true
+updatedDate: '2026-12-20'
 ---
 
 ## Getting your bearings

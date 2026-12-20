@@ -20,7 +20,7 @@ place:
   name: Archaeological Park of Pompeii
   address: '80045 Pompei, Metropolitan City of Naples, Italy'
   rating: 4.7
-  userRatingsTotal: 86640
+  userRatingsTotal: 88562
   googleMapsUrl: >-
     https://maps.google.com/?cid=8981411861166725941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -28,14 +28,18 @@ place:
   lng: 14.4886761
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet: [17, 18]
+    weekdayQuiet:
+      - 17
+      - 18
     weekdayBusy:
       - 10
       - 11
       - 12
       - 13
       - 14
-    weekendQuiet: [17, 18]
+    weekendQuiet:
+      - 17
+      - 18
     weekendBusy:
       - 10
       - 11
@@ -43,7 +47,7 @@ place:
       - 13
       - 14
     venueId: ven_77487069426f6a53745a4e524d784f3832376852722d674a496843
-  phone: '+39 081 857 5347'
+  phone: +39 081 857 5347
   openingHours:
     - 'Monday: 9:00 AM – 7:00 PM'
     - 'Tuesday: 9:00 AM – 7:00 PM'
@@ -90,7 +94,7 @@ faq:
       pairing them in one day means moving briskly and possibly skipping some
       minor buildings at each.
 aiGenerated: true
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 ## Why go

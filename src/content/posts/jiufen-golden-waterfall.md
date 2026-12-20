@@ -4,7 +4,7 @@ description: >-
   Golden Waterfall (Yin Yang Hai's neighbour on Jinshui Road, Ruifang District)
   is a roadside waterfall near Jiufen where mineral runoff from the old
   Jinguashi mines stains the rocks and water shades of orange and rust. 4.4★
-  (13,733 reviews) — what visitors say, hours, and tips.
+  (13,926 reviews) — what visitors say, hours, and tips.
 country: Taiwan
 region: Jiufen
 category: attraction
@@ -19,16 +19,17 @@ heroImage:
     x: 50
     'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jiufen_Golden_Waterfall_04.jpg/3840px-Jiufen_Golden_Waterfall_04.jpg"
-    credit: "Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Jiufen_Golden_Waterfall_04.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Jiufen_Golden_Waterfall_04.jpg/3840px-Jiufen_Golden_Waterfall_04.jpg
+    credit: 'Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Jiufen_Golden_Waterfall_04.jpg'
 place:
   id: ChIJV6Smh_xEXTQR8GdS0X6lqds
   name: Golden Waterfall
   address: 'Jinshui Rd, Ruifang District, New Taipei City, Taiwan 224'
   rating: 4.4
-  userRatingsTotal: 13733
+  userRatingsTotal: 13926
   googleMapsUrl: >-
     https://maps.google.com/?cid=15828364329466619888&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +82,7 @@ faq:
       look-and-photograph stop rather than a recreational one.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-20'
 ---
 
 ## What's actually turning the water gold

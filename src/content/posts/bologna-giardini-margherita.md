@@ -3,7 +3,7 @@ title: 'Giardini Margherita: Bologna Travel Guide (4.6★)'
 description: >-
   Giardini Margherita is Bologna's largest public park, spread across the
   southeastern edge of the city center near Porta Santo Stefano and Porta
-  Castiglione. 4.6★ (17,908 reviews) — what visitors say, hours, and tips.
+  Castiglione. 4.6★ (18,078 reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Bologna
 category: attraction
@@ -19,16 +19,17 @@ heroImage:
     x: 50
     'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/63799132_bP5zO1GHpsVMynoC6Vv3HdoTJkXj2WDqejIII8egvuk.jpg"
-    credit: "Photo: Foursquare user content (Giardini Margherita)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4baf584df964a52047f93be3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/63799132_bP5zO1GHpsVMynoC6Vv3HdoTJkXj2WDqejIII8egvuk.jpg
+    credit: 'Photo: Foursquare user content (Giardini Margherita)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4baf584df964a52047f93be3'
 place:
   id: ChIJLwKOhMXUf0cRiLrCD6oTfS0
   name: Giardini Margherita
   address: 'Viale Giovanni Gozzadini, 40136 Bologna BO, Italy'
   rating: 4.6
-  userRatingsTotal: 17908
+  userRatingsTotal: 18078
   googleMapsUrl: >-
     https://maps.google.com/?cid=3277797724925377160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +99,7 @@ faq:
       pits near the main entrances, plus open lawns for running around.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 ## What's actually here

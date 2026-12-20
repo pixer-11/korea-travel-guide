@@ -1,30 +1,39 @@
 ---
 title: 'Musée d''Aquitaine: Bordeaux Travel Guide (4.5★)'
-description: Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of the city centre near the botanical garden. 4.5★ (4,835 reviews) — what visitors say, hours, and tips.
+description: >-
+  Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of
+  the city centre near the botanical garden. 4.5★ (4,946 reviews) — what
+  visitors say, hours, and tips.
 country: France
 region: Bordeaux
 category: attraction
 pubDate: '2026-09-17T07:49:58.791Z'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/15387972_3-Ao8Yx3mLmBFEHTi7xH0c3pylgDzar6LpEZUl2YXvE.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/15387972_3-Ao8Yx3mLmBFEHTi7xH0c3pylgDzar6LpEZUl2YXvE.jpg
   credit: 'Photo: Foursquare user content (Musée d''Aquitaine)'
   license: foursquare
-  source: https://foursquare.com/v/4b90d1eef964a520789833e3
+  source: 'https://foursquare.com/v/4b90d1eef964a520789833e3'
   focus:
     x: 50
     'y': 40
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Bordeaux_-_Mus%C3%A9e_d%27Aquitaine_-_C%C3%A9notaphe_de_Montaigne_%28Pierre_Prieur%2C_Jacques_Guillermain%29.jpg/3840px-Bordeaux_-_Mus%C3%A9e_d%27Aquitaine_-_C%C3%A9notaphe_de_Montaigne_%28Pierre_Prieur%2C_Jacques_Guillermain%29.jpg
-    credit: 'Photo: Pierre Prieur, Jacques Guillermain / Wikimedia Commons (Public domain)'
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Bordeaux_-_Mus%C3%A9e_d%27Aquitaine_-_C%C3%A9notaphe_de_Montaigne_%28Pierre_Prieur%2C_Jacques_Guillermain%29.jpg/3840px-Bordeaux_-_Mus%C3%A9e_d%27Aquitaine_-_C%C3%A9notaphe_de_Montaigne_%28Pierre_Prieur%2C_Jacques_Guillermain%29.jpg
+    credit: >-
+      Photo: Pierre Prieur, Jacques Guillermain / Wikimedia Commons (Public
+      domain)
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Bordeaux_-_Mus%C3%A9e_d%27Aquitaine_-_C%C3%A9notaphe_de_Montaigne_(Pierre_Prieur,_Jacques_Guillermain).jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Bordeaux_-_Mus%C3%A9e_d%27Aquitaine_-_C%C3%A9notaphe_de_Montaigne_(Pierre_Prieur,_Jacques_Guillermain).jpg
 place:
   id: ChIJb7Q62MUnVQ0RFJXheSeTNW0
   name: Musée d'Aquitaine
-  address: 20 Cr Pasteur, 33000 Bordeaux, France
+  address: 'Tram ligne B/arrêt musée d’Aquitaine, 20 Cr Pasteur, 33000 Bordeaux, France'
   rating: 4.5
-  userRatingsTotal: 4835
-  googleMapsUrl: https://maps.google.com/?cid=7869357721657644308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 4946
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7869357721657644308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 44.835559200000006
   lng: -0.5749556
@@ -49,20 +58,36 @@ place:
 tags:
   - bordeaux
   - museum
-quickAnswer: Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of the city centre near the botanical garden. It's closed Mondays, open 11am–6pm the rest of the week, and busiest on weekends between 1pm and 6pm, so a weekday morning entry is your best bet. Budget two hours to cover 25,000 years of regional history, from prehistoric tools to the transatlantic slave trade and 18th-century Bordeaux wine wealth.
+quickAnswer: >-
+  Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of
+  the city centre near the botanical garden. It's closed Mondays, open 11am–6pm
+  the rest of the week, and busiest on weekends between 1pm and 6pm, so a
+  weekday morning entry is your best bet. Budget two hours to cover 25,000 years
+  of regional history, from prehistoric tools to the transatlantic slave trade
+  and 18th-century Bordeaux wine wealth.
 faq:
   - q: How do I get to Musée d'Aquitaine?
-    a: It's at 20 Cours Pasteur in central Bordeaux, a short walk from Place de la Victoire, served by tram lines B and C.
+    a: >-
+      It's at 20 Cours Pasteur in central Bordeaux, a short walk from Place de
+      la Victoire, served by tram lines B and C.
   - q: What are the opening hours?
-    a: Tuesday to Sunday, 11am to 6pm. Closed all day Monday.
+    a: 'Tuesday to Sunday, 11am to 6pm. Closed all day Monday.'
   - q: When is it least crowded?
-    a: Weekday mornings shortly after the 11am opening. Weekends get busy from 1pm to 6pm, so arrive at opening if visiting Saturday or Sunday.
+    a: >-
+      Weekday mornings shortly after the 11am opening. Weekends get busy from
+      1pm to 6pm, so arrive at opening if visiting Saturday or Sunday.
   - q: How long should I plan for a visit?
-    a: Around two hours for the main chronological galleries, plus 30 minutes more if you want to see the ethnography wing.
+    a: >-
+      Around two hours for the main chronological galleries, plus 30 minutes
+      more if you want to see the ethnography wing.
   - q: Is the museum family-friendly and accessible?
-    a: It works well for older kids and teens interested in history; the slavery and colonial galleries include frank content worth discussing beforehand with younger visitors.
+    a: >-
+      It works well for older kids and teens interested in history; the slavery
+      and colonial galleries include frank content worth discussing beforehand
+      with younger visitors.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 
 ## What's actually inside

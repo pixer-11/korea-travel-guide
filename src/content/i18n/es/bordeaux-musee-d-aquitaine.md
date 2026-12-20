@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bordeaux-musee-d-aquitaine
-srcHash: 'c39fd27e8342'
+srcHash: '4648b1febc5b'
 title: 'Museo de Aquitania: Guía de viaje de Burdeos (4,5★)'
-description: 'El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. 4,5★ (4.835 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. 4,5★ (4.946 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. Cierra los lunes y el resto de la semana abre de 11:00 a 18:00, con más afluencia los fines de semana entre las 13:00 y las 18:00, así que lo mejor es visitarlo un día de semana por la mañana. Conviene reservar dos horas para recorrer 25.000 años de historia regional, desde las herramientas prehistóricas hasta la trata transatlántica de esclavos y la riqueza vinícola de Burdeos en el siglo XVIII.
 faq:
   - q: ¿Cómo se llega al Museo de Aquitania?

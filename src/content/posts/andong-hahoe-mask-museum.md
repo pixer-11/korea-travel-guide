@@ -1,45 +1,52 @@
 ---
-title: "Hahoe Mask Museum: Andong Travel Guide (4.2★)"
-description: "The Hahoe Mask Museum in Pungcheon-myeon, just outside Andong's Hahoe Folk Village, is open daily 9:30am to 6pm and is best tackled on a weekday, when it stays calm through the whole 10am–6pm stretch. 4.2★ (2,189 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Andong"
-category: "attraction"
-pubDate: "2026-09-17T07:43:58.766Z"
+title: 'Hahoe Mask Museum: Andong Travel Guide (4.2★)'
+description: >-
+  The Hahoe Mask Museum in Pungcheon-myeon, just outside Andong's Hahoe Folk
+  Village, is open daily 9:30am to 6pm and is best tackled on a weekday, when it
+  stays calm through the whole 10am–6pm stretch. 4.2★ (2,228 reviews) — what
+  visitors say, hours, and tips.
+country: South Korea
+region: Andong
+category: attraction
+pubDate: '2026-09-17T07:43:58.766Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/b/b8/Hahoe_World_Mask_Museum_06.jpg"
-  credit: "Photo: Bernard Gagnon / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Hahoe_World_Mask_Museum_06.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/b/b8/Hahoe_World_Mask_Museum_06.jpg
+  credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hahoe_World_Mask_Museum_06.jpg'
+  via: act
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/c/c2/Hahoe_World_Mask_Museum_05.jpg"
-    credit: "Photo: Bernard Gagnon / Wikimedia Commons (CC0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Hahoe_World_Mask_Museum_05.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/c/c2/Hahoe_World_Mask_Museum_05.jpg
+    credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Hahoe_World_Mask_Museum_05.jpg'
 place:
-  id: "ChIJxZX1hVgiZDUR0C1yYTpZURM"
-  name: "Hahoe Mask Museum"
-  address: "206 Jeonseo-ro, Pungcheon-myeon, Andong, Gyeongsangbuk-do, South Korea"
+  id: ChIJxZX1hVgiZDUR0C1yYTpZURM
+  name: Hahoe Mask Museum
+  address: '206 Jeonseo-ro, Pungcheon-myeon, Andong, Gyeongsangbuk-do, South Korea'
   rating: 4.2
-  userRatingsTotal: 2189
-  googleMapsUrl: "https://maps.google.com/?cid=1391991867112041936&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 2228
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1391991867112041936&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 36.5487993
   lng: 128.5276367
-  phone: "+82 54-853-2288"
+  phone: +82 54-853-2288
   openingHours:
-    - "Monday: 9:30 AM – 6:00 PM"
-    - "Tuesday: 9:30 AM – 6:00 PM"
-    - "Wednesday: 9:30 AM – 6:00 PM"
-    - "Thursday: 9:30 AM – 6:00 PM"
-    - "Friday: 9:30 AM – 6:00 PM"
-    - "Saturday: 9:30 AM – 6:00 PM"
-    - "Sunday: 9:30 AM – 6:00 PM"
+    - 'Monday: 9:30 AM – 6:00 PM'
+    - 'Tuesday: 9:30 AM – 6:00 PM'
+    - 'Wednesday: 9:30 AM – 6:00 PM'
+    - 'Thursday: 9:30 AM – 6:00 PM'
+    - 'Friday: 9:30 AM – 6:00 PM'
+    - 'Saturday: 9:30 AM – 6:00 PM'
+    - 'Sunday: 9:30 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-17
+    updated: 2026-09-17T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 17
@@ -51,24 +58,44 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_4d52555a705459793143305255445a6967566831585a784a496843"
+    venueId: ven_4d52555a705459793143305255445a6967566831585a784a496843
 tags:
-  - "andong"
-  - "museum"
-quickAnswer: "The Hahoe Mask Museum in Pungcheon-myeon, just outside Andong's Hahoe Folk Village, is open daily 9:30am to 6pm and is best tackled on a weekday, when it stays calm through the whole 10am–6pm stretch. Weekends get busier from 11am onward, so an early or late visit avoids the crush. Budget 45 minutes to an hour, and pair it with the folk village itself since the museum sits right at its entrance."
+  - andong
+  - museum
+quickAnswer: >-
+  The Hahoe Mask Museum in Pungcheon-myeon, just outside Andong's Hahoe Folk
+  Village, is open daily 9:30am to 6pm and is best tackled on a weekday, when it
+  stays calm through the whole 10am–6pm stretch. Weekends get busier from 11am
+  onward, so an early or late visit avoids the crush. Budget 45 minutes to an
+  hour, and pair it with the folk village itself since the museum sits right at
+  its entrance.
 faq:
-  - q: "What are the opening hours for Hahoe Mask Museum?"
-    a: "It's open daily from 9:30am to 6:00pm, with no listed weekly closing day. Confirm before visiting in case of holiday adjustments."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays are calm throughout the entire 10am–6pm window. On weekends, crowds build from 11am onward, so arriving at the 9:30am opening is the best way to beat the rush."
-  - q: "How long should I spend at the museum?"
-    a: "Around 45 minutes covers the main galleries; add 15 more if you want to read the English-language panels in detail."
-  - q: "Is it worth visiting alongside Hahoe Folk Village?"
-    a: "Yes, the museum sits at the village's entrance and most visitors combine both. Seeing the masks first adds context before the village's own mask-dance performance venue."
-  - q: "How do I get to the museum from central Andong?"
-    a: "It's about 20-25 minutes by car or local bus from downtown Andong, at 206 Jeonseo-ro, Pungcheon-myeon. Buses heading to Hahoe Folk Village stop within walking distance."
+  - q: What are the opening hours for Hahoe Mask Museum?
+    a: >-
+      It's open daily from 9:30am to 6:00pm, with no listed weekly closing day.
+      Confirm before visiting in case of holiday adjustments.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays are calm throughout the entire 10am–6pm window. On weekends,
+      crowds build from 11am onward, so arriving at the 9:30am opening is the
+      best way to beat the rush.
+  - q: How long should I spend at the museum?
+    a: >-
+      Around 45 minutes covers the main galleries; add 15 more if you want to
+      read the English-language panels in detail.
+  - q: Is it worth visiting alongside Hahoe Folk Village?
+    a: >-
+      Yes, the museum sits at the village's entrance and most visitors combine
+      both. Seeing the masks first adds context before the village's own
+      mask-dance performance venue.
+  - q: How do I get to the museum from central Andong?
+    a: >-
+      It's about 20-25 minutes by car or local bus from downtown Andong, at 206
+      Jeonseo-ro, Pungcheon-myeon. Buses heading to Hahoe Folk Village stop
+      within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 
 The building itself gives the theme away before you've bought a ticket: a low, tile-roofed hall shaped to echo a traditional hanok, with oversized mask motifs worked into the exterior facade. This is the entry point most visitors use before or after walking through Hahoe Folk Village, and the museum was built specifically to house the region's mask-making tradition rather than as a general local-history stop.

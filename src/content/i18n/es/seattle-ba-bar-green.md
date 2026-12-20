@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seattle-ba-bar-green
-srcHash: '956edf586e53'
+srcHash: 'f960baad0e86'
 title: 'Ba Bar Green: dónde comer en Seattle (4.6★)'
-description: 'Ba Bar Green está en 500 Terry Ave N, en South Lake Union, el corredor tecnológico y biotecnológico de Seattle, y es la versión totalmente vegana de los restaurantes vietnamitas Ba Bar. 4.6★ (208 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Ba Bar Green está en 500 Terry Ave N, en South Lake Union, el corredor tecnológico y biotecnológico de Seattle, y es la versión totalmente vegana de los restaurantes vietnamitas Ba Bar. 4.6★ (219 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ba Bar Green está en 500 Terry Ave N, en South Lake Union, el corredor tecnológico y biotecnológico de Seattle, y es la versión totalmente vegana de los restaurantes vietnamitas Ba Bar. Conviene ir un día laborable antes de las 5pm si se quiere mesa sin espera, ya que los fines de semana el momento de más ajetreo es entre las 5pm y las 8pm. Los domingos permanece cerrado todo el día, así que conviene tenerlo en cuenta al planificar la visita.
 faq:
   - q: ¿Dónde está exactamente Ba Bar Green?

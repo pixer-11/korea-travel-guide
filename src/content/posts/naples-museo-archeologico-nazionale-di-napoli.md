@@ -3,7 +3,7 @@ title: 'Museo Archeologico Nazionale di Napoli: Naples Travel Guide'
 description: >-
   The Museo Archeologico Nazionale di Napoli (MANN), just north of Naples'
   historic center at Piazza Museo 19, holds the finest collection of art
-  recovered from Pompeii and Herculaneum anywhere in the world. 4.6★ (37,654
+  recovered from Pompeii and Herculaneum anywhere in the world. 4.6★ (38,511
   reviews) — what visitors say, hours, and tips.
 country: Italy
 region: Naples
@@ -25,7 +25,7 @@ place:
   name: Museo Archeologico Nazionale di Napoli
   address: 'Piazza Museo, 19, 80135 Napoli NA, Italy'
   rating: 4.6
-  userRatingsTotal: 37654
+  userRatingsTotal: 38511
   googleMapsUrl: >-
     https://maps.google.com/?cid=13010564064920042648&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       are housed here, not on-site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 ## Why go
 

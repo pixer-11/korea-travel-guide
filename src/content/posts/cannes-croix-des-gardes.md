@@ -1,59 +1,89 @@
 ---
-title: "Croix des gardes: Cannes Travel Guide"
-description: "Croix des Gardes is a wooded hill park on the western edge of Cannes, reached by car or a steep walk up Avenue de la Croix des Gardes, and it stays open around the clock."
-country: "France"
-region: "Cannes"
-category: "attraction"
-pubDate: "2026-09-16T07:44:47.989Z"
+title: 'Croix des gardes: Cannes Travel Guide'
+description: >-
+  Croix des Gardes is a wooded hill park on the western edge of Cannes, reached
+  by car or a steep walk up Avenue de la Croix des Gardes, and it stays open
+  around the clock.
+country: France
+region: Cannes
+category: attraction
+pubDate: '2026-09-16T07:44:47.989Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/0/05/Parc_de_la_Croix-des-Gardes%2C_Cannes_%282014%29.JPG"
-  credit: "Photo: Florian Pépellin / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Parc_de_la_Croix-des-Gardes,_Cannes_(2014).JPG"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/0/05/Parc_de_la_Croix-des-Gardes%2C_Cannes_%282014%29.JPG
+  credit: 'Photo: Florian Pépellin / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Parc_de_la_Croix-des-Gardes,_Cannes_(2014).JPG
+  via: act
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Cannes_croix-des-gardes2.jpg"
-    credit: "Photo: Guy Lebègue / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Cannes_croix-des-gardes2.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/d/d2/Cannes_croix-des-gardes2.jpg
+    credit: 'Photo: Guy Lebègue / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Cannes_croix-des-gardes2.jpg'
 place:
-  id: "ChIJxWwYVACDzhIRC-C560aFuZw"
-  name: "Croix des gardes"
-  address: "56 Av. de la Croix des Gardes, 06400 Cannes, France"
+  id: ChIJxWwYVACDzhIRC-C560aFuZw
+  name: Croix des gardes
+  address: '56 Av. de la Croix des Gardes, 06400 Cannes, France'
   rating: 4.7
-  userRatingsTotal: 65
-  googleMapsUrl: "https://maps.google.com/?cid=11293204080257261579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 71
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11293204080257261579&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.5579001
   lng: 7.001061399999999
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "cannes"
-  - "park"
-quickAnswer: "Croix des Gardes is a wooded hill park on the western edge of Cannes, reached by car or a steep walk up Avenue de la Croix des Gardes, and it stays open around the clock. Go in late afternoon for the best light over the bay and the Estérel massif, and expect to have long stretches of the trails to yourself even in high season. There's no ticket, no gate and no fixed visiting window, so timing is entirely up to you."
+  - cannes
+  - park
+quickAnswer: >-
+  Croix des Gardes is a wooded hill park on the western edge of Cannes, reached
+  by car or a steep walk up Avenue de la Croix des Gardes, and it stays open
+  around the clock. Go in late afternoon for the best light over the bay and the
+  Estérel massif, and expect to have long stretches of the trails to yourself
+  even in high season. There's no ticket, no gate and no fixed visiting window,
+  so timing is entirely up to you.
 faq:
-  - q: "How do I get to Croix des Gardes?"
-    a: "Drive or taxi to 56 Avenue de la Croix des Gardes, on the hill above the Californie district, about a 10-15 minute drive from La Croisette. There's no direct bus stop right at the entrance, so a car, taxi, or a fairly steep uphill walk from central Cannes are the main options."
-  - q: "Is there an entrance fee?"
-    a: "No. Croix des Gardes is a public park with no ticket booth, gate, or fixed hours; it's open 24 hours every day."
-  - q: "How long does the walk to the summit take?"
-    a: "Most people reach the cross at the 164-metre summit in 30 to 45 minutes from the main entrance, depending on pace and how many viewpoints you stop at along the way."
-  - q: "When is the best time to visit for views?"
-    a: "Late afternoon, when low sun lights up the Estérel massif and the Lérins Islands without washing out the colors. It's also one of the quieter times, since most local visitors come at dawn or dusk for exercise rather than views."
-  - q: "What should I bring?"
-    a: "Sturdy shoes for the dirt trails, water since there are no fountains or cafés inside, and a phone with the address saved offline in case signal drops in the denser wooded sections."
+  - q: How do I get to Croix des Gardes?
+    a: >-
+      Drive or taxi to 56 Avenue de la Croix des Gardes, on the hill above the
+      Californie district, about a 10-15 minute drive from La Croisette. There's
+      no direct bus stop right at the entrance, so a car, taxi, or a fairly
+      steep uphill walk from central Cannes are the main options.
+  - q: Is there an entrance fee?
+    a: >-
+      No. Croix des Gardes is a public park with no ticket booth, gate, or fixed
+      hours; it's open 24 hours every day.
+  - q: How long does the walk to the summit take?
+    a: >-
+      Most people reach the cross at the 164-metre summit in 30 to 45 minutes
+      from the main entrance, depending on pace and how many viewpoints you stop
+      at along the way.
+  - q: When is the best time to visit for views?
+    a: >-
+      Late afternoon, when low sun lights up the Estérel massif and the Lérins
+      Islands without washing out the colors. It's also one of the quieter
+      times, since most local visitors come at dawn or dusk for exercise rather
+      than views.
+  - q: What should I bring?
+    a: >-
+      Sturdy shoes for the dirt trails, water since there are no fountains or
+      cafés inside, and a phone with the address saved offline in case signal
+      drops in the denser wooded sections.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 Most visitors to Cannes never make it up here, and that's the point. Croix des Gardes is a 90-hectare hill of umbrella pines and cork oaks rising behind the Californie district, a few minutes' drive from La Croisette but a different world entirely: dirt paths, birdsong, and views that stretch from the Lérins Islands to the Estérel's red rock ridges.
 

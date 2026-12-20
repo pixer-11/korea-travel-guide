@@ -1,45 +1,55 @@
 ---
-title: "Santa Maria della Scala: Siena Travel Guide (4.6★)"
-description: "Santa Maria della Scala in Siena is the former pilgrim hospital on Piazza del Duomo, directly across from the Cathedral, now a sprawling museum of frescoes, archaeology and Renaissance art. 4.6★ (1,788 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Siena"
-category: "attraction"
-pubDate: "2026-09-15T07:44:35.441Z"
+title: 'Santa Maria della Scala: Siena Travel Guide (4.6★)'
+description: >-
+  Santa Maria della Scala in Siena is the former pilgrim hospital on Piazza del
+  Duomo, directly across from the Cathedral, now a sprawling museum of frescoes,
+  archaeology and Renaissance art. 4.6★ (1,850 reviews) — what visitors say,
+  hours, and tips.
+country: Italy
+region: Siena
+category: attraction
+pubDate: '2026-09-15T07:44:35.441Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/3/32/Chapel_of_the_Relics_-_Santa_Maria_della_Scala_-_Siena_2016.jpg"
-  credit: "Photo: José Luiz / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Relics_-_Santa_Maria_della_Scala_-_Siena_2016.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/3/32/Chapel_of_the_Relics_-_Santa_Maria_della_Scala_-_Siena_2016.jpg
+  credit: 'Photo: José Luiz / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Chapel_of_the_Relics_-_Santa_Maria_della_Scala_-_Siena_2016.jpg
+  via: act
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/7936650_Yc2-D2A5QL4GZp8_hy5wv71tW1Qu7ZJOJYLP9HxHmvc.jpg"
-    credit: "Photo: Foursquare user content (Santa Maria della Scala)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4e02f800d4c07481580d551b"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/7936650_Yc2-D2A5QL4GZp8_hy5wv71tW1Qu7ZJOJYLP9HxHmvc.jpg
+    credit: 'Photo: Foursquare user content (Santa Maria della Scala)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4e02f800d4c07481580d551b'
 place:
-  id: "ChIJ_ZZssbssKhMRJaOGlf_gbXM"
-  name: "Santa Maria della Scala"
-  address: "Complesso museale Santa Maria della Scala, Piazza del Duomo, 1, 53100 Siena SI, Italy"
+  id: ChIJ_ZZssbssKhMRJaOGlf_gbXM
+  name: Santa Maria della Scala
+  address: >-
+    Complesso museale Santa Maria della Scala, Piazza del Duomo, 1, 53100 Siena
+    SI, Italy
   rating: 4.6
-  userRatingsTotal: 1788
-  googleMapsUrl: "https://maps.google.com/?cid=8317551475153085221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1850
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8317551475153085221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.3169445
   lng: 11.328767800000001
-  phone: "+39 0577 228744"
+  phone: +39 0577 228744
   openingHours:
-    - "Monday: 10:00 AM – 7:00 PM"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+    - 'Monday: 10:00 AM – 7:00 PM'
+    - 'Tuesday: 10:00 AM – 7:00 PM'
+    - 'Wednesday: 10:00 AM – 7:00 PM'
+    - 'Thursday: 10:00 AM – 7:00 PM'
+    - 'Friday: 10:00 AM – 7:00 PM'
+    - 'Saturday: 10:00 AM – 7:00 PM'
+    - 'Sunday: 10:00 AM – 7:00 PM'
   busyness:
-    updated: 2026-09-15
+    updated: 2026-09-15T00:00:00.000Z
     weekdayBusy:
       - 15
       - 16
@@ -50,24 +60,43 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_4d5862675f666c474f614a524d684b73736273735a5a5f4a496843"
+    venueId: ven_4d5862675f666c474f614a524d684b73736273735a5a5f4a496843
 tags:
-  - "siena"
-  - "museum"
-quickAnswer: "Santa Maria della Scala in Siena is the former pilgrim hospital on Piazza del Duomo, directly across from the Cathedral, now a sprawling museum of frescoes, archaeology and Renaissance art. It's open daily from 10am to 7pm, and on weekends the calmest window to explore its underground halls is between 12pm and 5pm. Budget at least two hours, more if you want to see the crypt and the archaeological museum in the basement."
+  - siena
+  - museum
+quickAnswer: >-
+  Santa Maria della Scala in Siena is the former pilgrim hospital on Piazza del
+  Duomo, directly across from the Cathedral, now a sprawling museum of frescoes,
+  archaeology and Renaissance art. It's open daily from 10am to 7pm, and on
+  weekends the calmest window to explore its underground halls is between 12pm
+  and 5pm. Budget at least two hours, more if you want to see the crypt and the
+  archaeological museum in the basement.
 faq:
-  - q: "Where is Santa Maria della Scala and what's the nearest landmark?"
-    a: "It's on Piazza del Duomo in Siena, directly facing the Cathedral's main entrance, so it's impossible to miss once you're in the square."
-  - q: "How much time should I budget?"
-    a: "Plan on 90 minutes for the main frescoed halls and chapel, closer to two and a half hours if you add the underground archaeological museum."
-  - q: "What are the opening hours?"
-    a: "It's open daily from 10am to 7pm, with no listed weekly closing day, though it's worth confirming before your visit since hours can shift for exhibitions."
-  - q: "When is it least crowded?"
-    a: "On weekends, the calmest window is between 12pm and 5pm. Arriving right at the 10am opening or after 5pm on other days also tends to be quieter."
-  - q: "Can I buy a combined ticket with the Duomo?"
-    a: "Yes, combined tickets covering the Cathedral, Baptistery, Crypt and Piccolomini Library often include Santa Maria della Scala and are usually cheaper than separate admissions."
+  - q: Where is Santa Maria della Scala and what's the nearest landmark?
+    a: >-
+      It's on Piazza del Duomo in Siena, directly facing the Cathedral's main
+      entrance, so it's impossible to miss once you're in the square.
+  - q: How much time should I budget?
+    a: >-
+      Plan on 90 minutes for the main frescoed halls and chapel, closer to two
+      and a half hours if you add the underground archaeological museum.
+  - q: What are the opening hours?
+    a: >-
+      It's open daily from 10am to 7pm, with no listed weekly closing day,
+      though it's worth confirming before your visit since hours can shift for
+      exhibitions.
+  - q: When is it least crowded?
+    a: >-
+      On weekends, the calmest window is between 12pm and 5pm. Arriving right at
+      the 10am opening or after 5pm on other days also tends to be quieter.
+  - q: Can I buy a combined ticket with the Duomo?
+    a: >-
+      Yes, combined tickets covering the Cathedral, Baptistery, Crypt and
+      Piccolomini Library often include Santa Maria della Scala and are usually
+      cheaper than separate admissions.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 
 Most people crossing Piazza del Duomo walk straight past this building, eyes fixed on the Cathedral's striped marble facade. That's a mistake, because the plain stone front opposite hides one of the largest museum complexes in Siena, built up over nine centuries as a hospital for pilgrims, orphans and the sick.

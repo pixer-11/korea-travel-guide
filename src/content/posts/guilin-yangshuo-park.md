@@ -1,45 +1,53 @@
 ---
-title: "Yangshuo Park: Guilin Travel Guide (4.5★)"
-description: "Yangshuo Park sits on Diecui Lu on the edge of Yangshuo town, and it's free and open 24 hours, so there's no ticket line to plan around. 4.5★ (1,207 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Guilin"
-category: "attraction"
-pubDate: "2026-09-16T07:39:13.883Z"
+title: 'Yangshuo Park: Guilin Travel Guide (4.5★)'
+description: >-
+  Yangshuo Park sits on Diecui Lu on the edge of Yangshuo town, and it's free
+  and open 24 hours, so there's no ticket line to plan around. 4.5★ (1,317
+  reviews) — what visitors say, hours, and tips.
+country: China
+region: Guilin
+category: attraction
+pubDate: '2026-09-16T07:39:13.883Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Yangshuo_Park_-_panoramio.jpg"
-  credit: "Photo: Immanuel Giel / Wikimedia Commons (CC BY 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Yangshuo_Park_-_panoramio.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/e/e6/Yangshuo_Park_-_panoramio.jpg
+  credit: 'Photo: Immanuel Giel / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Yangshuo_Park_-_panoramio.jpg'
+  via: act
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yangshuo_Park_-_panoramio_%281%29.jpg"
-    credit: "Photo: Immanuel Giel / Wikimedia Commons (CC BY 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Yangshuo_Park_-_panoramio_(1).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/9/9c/Yangshuo_Park_-_panoramio_%281%29.jpg
+    credit: 'Photo: Immanuel Giel / Wikimedia Commons (CC BY 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Yangshuo_Park_-_panoramio_(1).jpg'
 place:
-  id: "ChIJJcnlCWKlpTYRDeac32Wjsu4"
-  name: "Yangshuo Park"
-  address: "QFGR+56Q, Die Cui Lu, Yang Shuo Xian, Gui Lin Shi, Guang Xi Zhuang Zu Zi Zhi Qu, China, 541900"
+  id: ChIJJcnlCWKlpTYRDeac32Wjsu4
+  name: Yangshuo Park
+  address: >-
+    QFGR+56Q, Die Cui Lu, Yang Shuo Xian, Gui Lin Shi, Guang Xi Zhuang Zu Zi Zhi
+    Qu, China, 541900
   rating: 4.5
-  userRatingsTotal: 1207
-  googleMapsUrl: "https://maps.google.com/?cid=17199989584819971597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1317
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17199989584819971597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 24.775451999999998
   lng: 110.490623
-  phone: "+86 773 882 2481"
+  phone: +86 773 882 2481
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-16
+    updated: 2026-09-16T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -70,26 +78,46 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_3475736a57323363616544525954706c4b57436c6e634a4a496843"
+    venueId: ven_3475736a57323363616544525954706c4b57436c6e634a4a496843
 tags:
-  - "guilin"
-  - "park"
-quickAnswer: "Yangshuo Park sits on Diecui Lu on the edge of Yangshuo town, and it's free and open 24 hours, so there's no ticket line to plan around. Go between 7am and 1pm on any day of the week if you want the paths to yourself; the karst-backed lawns fill up with locals from around 4pm through to 11pm on weekends. Budget 45 minutes to an hour for a loop, longer if you sit and watch the evening crowd gather."
+  - guilin
+  - park
+quickAnswer: >-
+  Yangshuo Park sits on Diecui Lu on the edge of Yangshuo town, and it's free
+  and open 24 hours, so there's no ticket line to plan around. Go between 7am
+  and 1pm on any day of the week if you want the paths to yourself; the
+  karst-backed lawns fill up with locals from around 4pm through to 11pm on
+  weekends. Budget 45 minutes to an hour for a loop, longer if you sit and watch
+  the evening crowd gather.
 faq:
-  - q: "Is there an entrance fee for Yangshuo Park?"
-    a: "No, it's a free public park with no ticket booth, unlike Yangshuo's paid scenic areas such as Moon Hill or the Li River cruise docks."
-  - q: "What are the opening hours?"
-    a: "The park is open 24 hours every day, so you can visit early morning or late evening without worrying about closing times."
-  - q: "When is the quietest time to visit?"
-    a: "Between 7am and 1pm on both weekdays and weekends the park is calmest, with mostly joggers and morning exercisers around."
-  - q: "When should I avoid going if I don't like crowds?"
-    a: "Weekend afternoons and evenings, roughly 4pm to 11pm, get busy with families and the evening square-dancing groups."
-  - q: "How do I get to Yangshuo Park from West Street?"
-    a: "It's about a 15 to 20 minute walk northeast along Diecui Lu, or under 10 minutes by rented bike, which is the most common way to get around Yangshuo."
-  - q: "How much time should I plan for a visit?"
-    a: "Most visitors spend 30 minutes to an hour here, enough for a loop of the jogging path and a look at the monuments and views."
+  - q: Is there an entrance fee for Yangshuo Park?
+    a: >-
+      No, it's a free public park with no ticket booth, unlike Yangshuo's paid
+      scenic areas such as Moon Hill or the Li River cruise docks.
+  - q: What are the opening hours?
+    a: >-
+      The park is open 24 hours every day, so you can visit early morning or
+      late evening without worrying about closing times.
+  - q: When is the quietest time to visit?
+    a: >-
+      Between 7am and 1pm on both weekdays and weekends the park is calmest,
+      with mostly joggers and morning exercisers around.
+  - q: When should I avoid going if I don't like crowds?
+    a: >-
+      Weekend afternoons and evenings, roughly 4pm to 11pm, get busy with
+      families and the evening square-dancing groups.
+  - q: How do I get to Yangshuo Park from West Street?
+    a: >-
+      It's about a 15 to 20 minute walk northeast along Diecui Lu, or under 10
+      minutes by rented bike, which is the most common way to get around
+      Yangshuo.
+  - q: How much time should I plan for a visit?
+    a: >-
+      Most visitors spend 30 minutes to an hour here, enough for a loop of the
+      jogging path and a look at the monuments and views.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 
 Yangshuo Park doesn't try to compete with the limestone towers and river cruises that pull most visitors to this corner of Guangxi. It's a working neighbourhood park, the kind with a jogging loop, a playground, a few stone monuments and open lawns where the karst peaks form a backdrop rather than the main event. That's exactly what makes it worth twenty minutes of your itinerary.

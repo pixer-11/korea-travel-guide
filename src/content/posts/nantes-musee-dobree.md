@@ -3,7 +3,7 @@ title: 'Musée Dobrée: Nantes Travel Guide (4.5★)'
 description: >-
   Musée Dobrée sits on Place Jean V in central Nantes, a granite-walled
   19th-century palace built to house shipowner Thomas Dobrée's private
-  collection of medieval art, manuscripts and coins. 4.5★ (1,030 reviews) — what
+  collection of medieval art, manuscripts and coins. 4.5★ (1,073 reviews) — what
   visitors say, hours, and tips.
 country: France
 region: Nantes
@@ -30,7 +30,7 @@ place:
   name: Musée Dobrée
   address: '1 Pl. Jean V, 44000 Nantes, France'
   rating: 4.5
-  userRatingsTotal: 1030
+  userRatingsTotal: 1073
   googleMapsUrl: >-
     https://maps.google.com/?cid=8574396950027228644&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       collection beforehand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 ## What you're actually walking into

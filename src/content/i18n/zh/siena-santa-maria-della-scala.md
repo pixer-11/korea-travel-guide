@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: siena-santa-maria-della-scala
-srcHash: '3929788dec09'
+srcHash: 'fbeab9c7af90'
 title: 锡耶纳圣母升天医院（Santa Maria della Scala）旅行指南（4.6★）
-description: 锡耶纳的圣母升天医院（Santa Maria della Scala）坐落在主教座堂广场（Piazza del Duomo），正对着大教堂，曾是朝圣者医院，如今已变成一座汇集壁画、考古文物与文艺复兴艺术的大型博物馆。4.6★（1,788条评价）——游客怎么说、开放时间与实用建议一并奉上。
+description: 锡耶纳的圣母升天医院（Santa Maria della Scala）坐落在主教座堂广场（Piazza del Duomo），正对着大教堂，曾是朝圣者医院，如今已变成一座汇集壁画、考古文物与文艺复兴艺术的大型博物馆。4.6★（1,850条评价）——游客怎么说、开放时间与实用建议一并奉上。
 quickAnswer: 锡耶纳的圣母升天医院（Santa Maria della Scala）就在主教座堂广场（Piazza del Duomo）上，正对着大教堂，曾经是一座接待朝圣者的医院，如今已改建成一座规模庞大的博物馆，馆内收藏壁画、考古文物和文艺复兴艺术品。这里每天上午10点开放至晚上7点，周末想安静参观地下展厅的话，中午12点到下午5点之间是最佳时段。建议至少预留两小时游览，如果还想看地下的墓室和考古博物馆，时间要更充裕一些。
 faq:
   - q: 圣母升天医院在哪里？最近的地标是什么？

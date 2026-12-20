@@ -1,58 +1,87 @@
 ---
-title: "Ubud Palace: Travel Guide (4.3★)"
-description: Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's main crossroads, and it's open daily from 7am to 5pm with free entry to the outer courtyards. 4.3★ (20,364 reviews) — what visitors say, hours, and tips.
+title: 'Ubud Palace: Travel Guide (4.3★)'
+description: >-
+  Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's
+  main crossroads, and it's open daily from 7am to 5pm with free entry to the
+  outer courtyards. 4.3★ (21,217 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Ubud
 category: attraction
-pubDate: "2026-09-16T07:52:18.350Z"
+pubDate: '2026-09-16T07:52:18.350Z'
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Ubud_Palace_%282022%29.jpg/1920px-Ubud_Palace_%282022%29.jpg
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY-SA 4.0)"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Ubud_Palace_%282022%29.jpg/1920px-Ubud_Palace_%282022%29.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Ubud_Palace_(2022).jpg
+  source: 'https://commons.wikimedia.org/wiki/File:Ubud_Palace_(2022).jpg'
   focus:
     x: 50
-    "y": 40
+    'y': 40
 gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Ubud_Palace%2C_Bali%2C_Indonesia%2C_20220822_0904_9820.jpg/3840px-Ubud_Palace%2C_Bali%2C_Indonesia%2C_20220822_0904_9820.jpg
-    credit: "Photo: Jakub Hałun / Wikimedia Commons (CC BY-SA 4.0)"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Ubud_Palace%2C_Bali%2C_Indonesia%2C_20220822_0904_9820.jpg/3840px-Ubud_Palace%2C_Bali%2C_Indonesia%2C_20220822_0904_9820.jpg
+    credit: 'Photo: Jakub Hałun / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Ubud_Palace,_Bali,_Indonesia,_20220822_0904_9820.jpg
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Ubud_Palace,_Bali,_Indonesia,_20220822_0904_9820.jpg
 place:
   id: ChIJS7J-82o90i0RMj8cKJr2zUs
   name: Ubud Palace
-  address: F7V7+72R, Jl. Raya Ubud No.8, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia
+  address: >-
+    F7V7+72R, Jl. Raya Ubud No.8, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali
+    80571, Indonesia
   rating: 4.3
-  userRatingsTotal: 20364
-  googleMapsUrl: https://maps.google.com/?cid=5462293065028615986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 21217
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5462293065028615986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -8.5065977
   lng: 115.2625884
   openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
 tags:
   - ubud
   - historic site
-quickAnswer: Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's main crossroads, and it's open daily from 7am to 5pm with free entry to the outer courtyards. It's one of Bali's most-visited sights, so go right at 7am or after 4pm to see the carved gateways without a tour group in every photo. In the late afternoon, ticketed Balinese dance performances take place in the courtyard, usually starting around 4pm.
+quickAnswer: >-
+  Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's
+  main crossroads, and it's open daily from 7am to 5pm with free entry to the
+  outer courtyards. It's one of Bali's most-visited sights, so go right at 7am
+  or after 4pm to see the carved gateways without a tour group in every photo.
+  In the late afternoon, ticketed Balinese dance performances take place in the
+  courtyard, usually starting around 4pm.
 faq:
   - q: What are Ubud Palace's opening hours?
-    a: It's open daily from 7am to 5pm for daytime courtyard visits. Dance performances are a separate ticketed event held in the late afternoon, usually starting around 4pm, before the palace closes at 5pm.
+    a: >-
+      It's open daily from 7am to 5pm for daytime courtyard visits. Dance
+      performances are a separate ticketed event held in the late afternoon,
+      usually starting around 4pm, before the palace closes at 5pm.
   - q: Is there an entrance fee?
-    a: Walking through the outer courtyards during the day is free. Dance performances require a ticket bought at a booth near the entrance shortly before showtime; confirm the current price on arrival.
+    a: >-
+      Walking through the outer courtyards during the day is free. Dance
+      performances require a ticket bought at a booth near the entrance shortly
+      before showtime; confirm the current price on arrival.
   - q: When is the best time to visit to avoid crowds?
-    a: Go right at 7am when it opens or in the last hour before 5pm closing. Midday, roughly 11am to 2pm, is when tour groups pack the courtyard most.
+    a: >-
+      Go right at 7am when it opens or in the last hour before 5pm closing.
+      Midday, roughly 11am to 2pm, is when tour groups pack the courtyard most.
   - q: How long should I spend there?
-    a: Most visitors spend 20 to 30 minutes on a daytime walk-through. If you stay for a dance performance, budget about an hour plus arrival time.
+    a: >-
+      Most visitors spend 20 to 30 minutes on a daytime walk-through. If you
+      stay for a dance performance, budget about an hour plus arrival time.
   - q: What's nearby if I want to combine this with other sights?
-    a: Ubud Market sits directly across the street, and Puri Lukisan Museum is about a 5-minute walk west. Central Ubud's shops and cafes along Jalan Raya Ubud are all within easy walking distance.
+    a: >-
+      Ubud Market sits directly across the street, and Puri Lukisan Museum is
+      about a 5-minute walk west. Central Ubud's shops and cafes along Jalan
+      Raya Ubud are all within easy walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 
 Ubud Palace occupies the corner where Jalan Raya Ubud meets Jalan Suweta, and it functions as both a functioning royal residence and an open courtyard you can walk into for free during the day. The Sukawati royal family, descendants of the Ubud kings, still lives in part of the complex, which is why some inner buildings stay roped off while the front pavilions remain open to anyone who wanders in off the street.

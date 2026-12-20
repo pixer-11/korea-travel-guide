@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tsim-sha-tsui-hong-kong-palace-museum
-srcHash: 'db2edd3d1729'
+srcHash: '057e38c23b3b'
 title: 'Museo del Palacio de Hong Kong: guía de viaje de Tsim Sha Tsui (4,4★)'
-description: 'El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. 4,4★ (5.151 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. 4,4★ (5.356 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo del Palacio de Hong Kong se encuentra en el West Kowloon Cultural District, a poca distancia a pie de la estación de Kowloon o del embarcadero del Star Ferry. Abre todos los días salvo los martes, con horario extendido hasta las 20:00 los viernes y sábados, y suele estar realmente concurrido, así que conviene apuntar a la franja de 18:00 a 19:00 en cualquier día de apertura si se quieren las salas para uno mismo. Conviene reservar entre dos y tres horas, más si se quieren ver las nueve salas de exposición.
 faq:
   - q: ¿Dónde está exactamente el Museo del Palacio de Hong Kong?

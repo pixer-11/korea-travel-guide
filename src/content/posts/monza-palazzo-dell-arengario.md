@@ -1,44 +1,51 @@
 ---
-title: "Palazzo dell'Arengario: Monza Travel Guide (4.4★)"
-description: "Palazzo dell'Arengario is Monza's medieval former town hall on Piazza Roma, right where Via Italia meets the historic centre. 4.4★ (3,130 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Monza"
-category: "attraction"
-pubDate: "2026-09-16T07:48:38.617Z"
+title: 'Palazzo dell''Arengario: Monza Travel Guide (4.4★)'
+description: >-
+  Palazzo dell'Arengario is Monza's medieval former town hall on Piazza Roma,
+  right where Via Italia meets the historic centre. 4.4★ (3,130 reviews) — what
+  visitors say, hours, and tips.
+country: Italy
+region: Monza
+category: attraction
+pubDate: '2026-09-16T07:48:38.617Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Monza_Palazzo_dell%27Arengario_2.jpg/1920px-Monza_Palazzo_dell%27Arengario_2.jpg"
-  credit: "Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Monza_Palazzo_dell%27Arengario_2.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Monza_Palazzo_dell%27Arengario_2.jpg/1920px-Monza_Palazzo_dell%27Arengario_2.jpg
+  credit: 'Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Monza_Palazzo_dell%27Arengario_2.jpg'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Monza_Palazzo_dell%27Arengario_1.jpg/3840px-Monza_Palazzo_dell%27Arengario_1.jpg"
-    credit: "Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Monza_Palazzo_dell%27Arengario_1.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Monza_Palazzo_dell%27Arengario_1.jpg/3840px-Monza_Palazzo_dell%27Arengario_1.jpg
+    credit: 'Photo: Zairon / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Monza_Palazzo_dell%27Arengario_1.jpg
 place:
-  id: "ChIJD7OuVZ-5hkcROsIgUqUSSjA"
-  name: "Palazzo dell'Arengario"
-  address: "Piazza Roma, 20900 Monza MB, Italy"
+  id: ChIJD7OuVZ-5hkcROsIgUqUSSjA
+  name: Palazzo dell'Arengario
+  address: 'Piazza Roma, 20900 Monza MB, Italy'
   rating: 4.4
-  userRatingsTotal: 3130
-  googleMapsUrl: "https://maps.google.com/?cid=3479614163353911866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3147
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3479614163353911866&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: CLOSED_TEMPORARILY
   lat: 45.5844743
   lng: 9.2751691
-  phone: "+39 039 329541"
+  phone: +39 039 329541
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM"
-    - "Wednesday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM"
-    - "Thursday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM"
-    - "Friday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM"
-    - "Saturday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM"
-    - "Sunday: 10:00 AM – 8:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
+    - 'Wednesday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
+    - 'Thursday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
+    - 'Friday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
+    - 'Saturday: 10:00 AM – 1:00 PM, 2:00 – 7:00 PM'
+    - 'Sunday: 10:00 AM – 8:00 PM'
   busyness:
-    updated: 2026-09-16
+    updated: 2026-09-16T00:00:00.000Z
     weekendQuiet:
       - 13
       - 19
@@ -52,24 +59,42 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_416a53535571556749734f52636b68352d5a56754f37444a496843"
+    venueId: ven_416a53535571556749734f52636b68352d5a56754f37444a496843
 tags:
-  - "monza"
-  - "historic site"
-quickAnswer: "Palazzo dell'Arengario is Monza's medieval former town hall on Piazza Roma, right where Via Italia meets the historic centre. It's open Tuesday to Saturday (10am–1pm, 2–7pm) and Sunday 10am–8pm, closed Mondays; weekends stay busy from 11am until closing, with no quiet hour in the forecast, so arrive at the 10am opening. Budget 30–45 minutes, and pair it with a walk through the adjoining medieval streets since the building itself is the main attraction."
+  - monza
+  - historic site
+quickAnswer: >-
+  Palazzo dell'Arengario is Monza's medieval former town hall on Piazza Roma,
+  right where Via Italia meets the historic centre. It's open Tuesday to
+  Saturday (10am–1pm, 2–7pm) and Sunday 10am–8pm, closed Mondays; weekends stay
+  busy from 11am until closing, with no quiet hour in the forecast, so arrive at
+  the 10am opening. Budget 30–45 minutes, and pair it with a walk through the
+  adjoining medieval streets since the building itself is the main attraction.
 faq:
-  - q: "What are the opening hours for Palazzo dell'Arengario?"
-    a: "Tuesday to Saturday it's open 10am–1pm and 2–7pm with a midday closure; Sunday it runs straight through 10am–8pm; it's closed all day Monday."
-  - q: "How long should I plan to spend there?"
-    a: "Most visitors need 30–45 minutes, since the highlight is the medieval brick architecture and loggia rather than an extensive collection inside."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends the forecast flags no quiet hour, and it's busiest from 11am until closing; try to arrive at the 10am opening, before it builds."
-  - q: "Is there an entrance fee?"
-    a: "This depends on whatever exhibition is currently running inside; check current details before visiting rather than assuming free entry."
-  - q: "What else is nearby?"
-    a: "Monza's striped-marble Duomo, home to the Iron Crown, is a short walk away, and Via Italia's pedestrian shopping street runs right past the piazza."
+  - q: What are the opening hours for Palazzo dell'Arengario?
+    a: >-
+      Tuesday to Saturday it's open 10am–1pm and 2–7pm with a midday closure;
+      Sunday it runs straight through 10am–8pm; it's closed all day Monday.
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visitors need 30–45 minutes, since the highlight is the medieval
+      brick architecture and loggia rather than an extensive collection inside.
+  - q: When is the quietest time to visit?
+    a: >-
+      On weekends the forecast flags no quiet hour, and it's busiest from 11am
+      until closing; try to arrive at the 10am opening, before it builds.
+  - q: Is there an entrance fee?
+    a: >-
+      This depends on whatever exhibition is currently running inside; check
+      current details before visiting rather than assuming free entry.
+  - q: What else is nearby?
+    a: >-
+      Monza's striped-marble Duomo, home to the Iron Crown, is a short walk
+      away, and Via Italia's pedestrian shopping street runs right past the
+      piazza.
 aiGenerated: true
-draft: false
+draft: true
+updatedDate: '2026-12-20'
 ---
 
 Piazza Roma opens up almost without warning as you walk down Via Italia, Monza's main pedestrian spine, and there it is: a squat brick block on stilts, arcaded at street level, with a slim crenellated tower rising off one corner. This is Palazzo dell'Arengario, and it has been standing on this spot since the late 1200s, which in a region full of Renaissance and Baroque showpieces makes it feel almost defiantly plain.

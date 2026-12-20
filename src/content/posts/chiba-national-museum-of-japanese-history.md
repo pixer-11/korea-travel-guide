@@ -1,44 +1,54 @@
 ---
-title: "National Museum of Japanese History: Chiba Travel Guide"
-description: "The National Museum of Japanese History in Sakura, Chiba, covers Japanese history from the Jōmon period to the 20th century across six permanent galleries, plus a large botanical garden. 4.4★ (4,021 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Chiba"
-category: "attraction"
-pubDate: "2026-09-16T07:50:52.283Z"
+title: 'National Museum of Japanese History: Chiba Travel Guide'
+description: >-
+  The National Museum of Japanese History in Sakura, Chiba, covers Japanese
+  history from the Jōmon period to the 20th century across six permanent
+  galleries, plus a large botanical garden. 4.4★ (4,118 reviews) — what visitors
+  say, hours, and tips.
+country: Japan
+region: Chiba
+category: attraction
+pubDate: '2026-09-16T07:50:52.283Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/National_Museum_of_Japanese_History_2008.jpg/1920px-National_Museum_of_Japanese_History_2008.jpg"
-  credit: "Photo: Wiiii / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:National_Museum_of_Japanese_History_2008.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/National_Museum_of_Japanese_History_2008.jpg/1920px-National_Museum_of_Japanese_History_2008.jpg
+  credit: 'Photo: Wiiii / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:National_Museum_of_Japanese_History_2008.jpg
   focus:
     x: 60
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/48986812_ysb_6pSoipKFhwEf_1XTK_ncwQB752zdJ2JWkpPi4AM.jpg"
-    credit: "Photo: Foursquare user content (National Museum of Japanese History (国立歴史民俗博物館))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4bdbd4f663c5c9b6ebcd2968"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/48986812_ysb_6pSoipKFhwEf_1XTK_ncwQB752zdJ2JWkpPi4AM.jpg
+    credit: >-
+      Photo: Foursquare user content (National Museum of Japanese History
+      (国立歴史民俗博物館))
+    license: foursquare
+    source: 'https://foursquare.com/v/4bdbd4f663c5c9b6ebcd2968'
 place:
-  id: "ChIJdVT5StGIImAR6tuWjvHyExk"
-  name: "National Museum of Japanese History"
-  address: "117 Jōnaichō, Sakura, Chiba 285-0017, Japan"
+  id: ChIJdVT5StGIImAR6tuWjvHyExk
+  name: National Museum of Japanese History
+  address: '117 Jōnaichō, Sakura, Chiba 285-0017, Japan'
   rating: 4.4
-  userRatingsTotal: 4021
-  googleMapsUrl: "https://maps.google.com/?cid=1807054994798992362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 4118
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1807054994798992362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.724361099999996
   lng: 140.2191306
-  phone: "+81 43-486-0123"
+  phone: +81 43-486-0123
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:30 AM – 5:00 PM"
-    - "Wednesday: 9:30 AM – 5:00 PM"
-    - "Thursday: 9:30 AM – 5:00 PM"
-    - "Friday: 9:30 AM – 5:00 PM"
-    - "Saturday: 9:30 AM – 5:00 PM"
-    - "Sunday: 9:30 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:30 AM – 5:00 PM'
+    - 'Wednesday: 9:30 AM – 5:00 PM'
+    - 'Thursday: 9:30 AM – 5:00 PM'
+    - 'Friday: 9:30 AM – 5:00 PM'
+    - 'Saturday: 9:30 AM – 5:00 PM'
+    - 'Sunday: 9:30 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-16
+    updated: 2026-09-16T00:00:00.000Z
     weekdayBusy:
       - 12
       - 13
@@ -51,14 +61,21 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_6b78457948766a5775743652416d4949477453355456644a496843"
+    venueId: ven_6b78457948766a5775743652416d4949477453355456644a496843
 tags:
-  - "chiba"
-  - "museum"
-quickAnswer: "The National Museum of Japanese History in Sakura, Chiba, covers Japanese history from the Jōmon period to the 20th century across six permanent galleries, plus a large botanical garden. Open Tuesday to Sunday, 9:30am–5:00pm (closed Mondays), with weekend crowds heaviest 10am–5pm. Budget half a day, and combine it with the adjacent Sakura Castle Park ruins for a full outing."
+  - chiba
+  - museum
+quickAnswer: >-
+  The National Museum of Japanese History in Sakura, Chiba, covers Japanese
+  history from the Jōmon period to the 20th century across six permanent
+  galleries, plus a large botanical garden. Open Tuesday to Sunday,
+  9:30am–5:00pm (closed Mondays), with weekend crowds heaviest 10am–5pm. Budget
+  half a day, and combine it with the adjacent Sakura Castle Park ruins for a
+  full outing.
 faq: []
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-20'
 ---
 Most visitors come to Sakura for the castle ruins and end up staying for the museum instead. The National Museum of Japanese History sits on the former grounds of Sakura Castle, and the building itself, a long concrete structure from the early 1980s, was designed to feel like a modern annex to that older site rather than a freestanding attraction.
 

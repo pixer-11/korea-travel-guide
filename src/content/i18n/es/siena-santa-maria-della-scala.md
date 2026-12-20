@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siena-santa-maria-della-scala
-srcHash: '3929788dec09'
+srcHash: 'fbeab9c7af90'
 title: 'Santa Maria della Scala: Guía de viaje de Siena (4.6★)'
-description: 'Santa Maria della Scala, en Siena, fue el antiguo hospital de peregrinos de la Piazza del Duomo, justo enfrente de la Catedral, y hoy es un extenso museo de frescos, arqueología y arte renacentista. 4.6★ (1.788 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Santa Maria della Scala, en Siena, fue el antiguo hospital de peregrinos de la Piazza del Duomo, justo enfrente de la Catedral, y hoy es un extenso museo de frescos, arqueología y arte renacentista. 4.6★ (1.850 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Santa Maria della Scala, en Siena, fue el antiguo hospital de peregrinos de la Piazza del Duomo, justo enfrente de la Catedral, y hoy es un extenso museo de frescos, arqueología y arte renacentista. Abre todos los días de 10:00 a 19:00, y los fines de semana el momento más tranquilo para recorrer sus salas subterráneas es entre las 12:00 y las 17:00. Conviene reservar al menos dos horas, más si se quiere visitar la cripta y el museo arqueológico del sótano.
 faq:
   - q: ¿Dónde está Santa Maria della Scala y cuál es el punto de referencia más cercano?

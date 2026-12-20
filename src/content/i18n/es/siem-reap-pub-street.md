@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-pub-street
-srcHash: 'd66451d6c4af'
+srcHash: '8ce9ec3911ba'
 title: 'Pub Street: guía de viaje de Siem Reap (4,4★)'
-description: 'Pub Street, en Siem Reap, es la calle de neones repleta de bares, discotecas y pizzerías del barrio del Mercado Viejo (Psar Chas), abierta las 24 horas todos los días. 4,4★ (7.299 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Pub Street, en Siem Reap, es la calle de neones repleta de bares, discotecas y pizzerías del barrio del Mercado Viejo (Psar Chas), abierta las 24 horas todos los días. 4,4★ (7.681 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Pub Street, en Siem Reap, es la calle de neones repleta de bares, discotecas y pizzerías del barrio del Mercado Viejo (Psar Chas), abierta las 24 horas todos los días. Es la zona de vida nocturna más animada de Camboya, así que hay que contar con aglomeraciones desde primera hora de la tarde, sobre todo los viernes y sábados por la noche. Conviene ir antes de las 19:00 si se quiere caminar sin tener que abrirse paso entre la gente.
 faq:
   - q: ¿Dónde queda exactamente Pub Street?

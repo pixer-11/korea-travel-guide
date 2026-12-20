@@ -3,7 +3,7 @@ title: 'Le Jardin Extraordinaire: Nantes Travel Guide (4.4★)'
 description: >-
   Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a
   disused quarry with cliff walls, palms, banana trees and a man-made waterfall.
-  4.4★ (4,839 reviews) — what visitors say, hours, and tips.
+  4.4★ (4,908 reviews) — what visitors say, hours, and tips.
 country: France
 region: Nantes
 category: attraction
@@ -31,7 +31,7 @@ place:
   name: Le Jardin Extraordinaire
   address: '1 Rue Joseph Cholet, 44100 Nantes, France'
   rating: 4.4
-  userRatingsTotal: 4839
+  userRatingsTotal: 4908
   googleMapsUrl: >-
     https://maps.google.com/?cid=11371309671040666800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +90,7 @@ faq:
       your trip, or reach it by bike along the riverside paths.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-16'
+updatedDate: '2026-12-20'
 ---
 
 Nantes has plenty of formal gardens, but this one is built inside a hole in the ground. Le Jardin Extraordinaire occupies a former quarry in the Malakoff neighbourhood, and the granite walls that were cut away for building stone now form a natural amphitheatre around the plants.

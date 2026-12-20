@@ -1,32 +1,36 @@
 ---
-title: "Ba Bar Green: Where to Eat in Seattle (4.6★)"
-description: "Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar restaurants. 4.6★ (208 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Seattle"
-category: "restaurant"
-pubDate: "2026-09-16T07:45:40.973Z"
+title: 'Ba Bar Green: Where to Eat in Seattle (4.6★)'
+description: >-
+  Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech
+  and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar
+  restaurants. 4.6★ (219 reviews) — what visitors say, hours, and tips.
+country: United States
+region: Seattle
+category: restaurant
+pubDate: '2026-09-16T07:45:40.973Z'
 gallery: []
 place:
-  id: "ChIJBRUg48wVkFQRsn4jD6_myiE"
-  name: "Ba Bar Green"
-  address: "500 Terry Ave N, Seattle, WA 98109, USA"
+  id: ChIJBRUg48wVkFQRsn4jD6_myiE
+  name: Ba Bar Green
+  address: '500 Terry Ave N, Seattle, WA 98109, USA'
   rating: 4.6
-  userRatingsTotal: 208
-  googleMapsUrl: "https://maps.google.com/?cid=2435012188094824114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 219
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2435012188094824114&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.6233692
   lng: -122.3369207
-  phone: "+1 206-582-2131"
+  phone: +1 206-582-2131
   openingHours:
-    - "Monday: 11:00 AM – 8:30 PM"
-    - "Tuesday: 11:00 AM – 8:30 PM"
-    - "Wednesday: 11:00 AM – 8:30 PM"
-    - "Thursday: 11:00 AM – 8:30 PM"
-    - "Friday: 11:00 AM – 8:30 PM"
-    - "Saturday: 11:00 AM – 8:30 PM"
-    - "Sunday: Closed"
+    - 'Monday: 11:00 AM – 8:30 PM'
+    - 'Tuesday: 11:00 AM – 8:30 PM'
+    - 'Wednesday: 11:00 AM – 8:30 PM'
+    - 'Thursday: 11:00 AM – 8:30 PM'
+    - 'Friday: 11:00 AM – 8:30 PM'
+    - 'Saturday: 11:00 AM – 8:30 PM'
+    - 'Sunday: Closed'
   busyness:
-    updated: 2026-09-16
+    updated: 2026-09-16T00:00:00.000Z
     weekdayBusy:
       - 11
       - 12
@@ -38,25 +42,43 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_4569796d5f36446a346e735251466b56773834675552424a496843"
+    venueId: ven_4569796d5f36446a346e735251466b56773834675552424a496843
+  priceLevel: 2
 tags:
-  - "seattle"
-  - "vegetarian"
-quickAnswer: "Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar restaurants. Go on a weekday before 5pm if you want a table without waiting, since weekends get busiest between 5pm and 8pm. It's closed all day Sunday, so plan around that."
+  - seattle
+  - vegetarian
+quickAnswer: >-
+  Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech
+  and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar
+  restaurants. Go on a weekday before 5pm if you want a table without waiting,
+  since weekends get busiest between 5pm and 8pm. It's closed all day Sunday, so
+  plan around that.
 faq:
-  - q: "Where exactly is Ba Bar Green located?"
-    a: "It's at 500 Terry Ave N in South Lake Union, Seattle, near the South Lake Union Streetcar line and a short walk from Westlake light rail station."
-  - q: "Is Ba Bar Green fully vegan?"
-    a: "Yes, every dish on the menu, including the pho and banh mi, is made without meat, dairy or eggs; it's the vegan sibling restaurant to the Vietnamese Ba Bar spots around Seattle."
-  - q: "What time should I go to avoid a wait?"
-    a: "Weekends get busiest between 5pm and 8pm, so an early dinner or lunchtime visit on a weekday is the more relaxed option."
-  - q: "Is Ba Bar Green open on Sundays?"
-    a: "No, it's closed all day Sunday. It's open Monday through Saturday from 11am to 8:30pm."
-  - q: "Does Ba Bar Green have outdoor seating?"
-    a: "It has a small seasonal patio, typically open in warmer months from spring through early fall, worth requesting on a clear day."
+  - q: Where exactly is Ba Bar Green located?
+    a: >-
+      It's at 500 Terry Ave N in South Lake Union, Seattle, near the South Lake
+      Union Streetcar line and a short walk from Westlake light rail station.
+  - q: Is Ba Bar Green fully vegan?
+    a: >-
+      Yes, every dish on the menu, including the pho and banh mi, is made
+      without meat, dairy or eggs; it's the vegan sibling restaurant to the
+      Vietnamese Ba Bar spots around Seattle.
+  - q: What time should I go to avoid a wait?
+    a: >-
+      Weekends get busiest between 5pm and 8pm, so an early dinner or lunchtime
+      visit on a weekday is the more relaxed option.
+  - q: Is Ba Bar Green open on Sundays?
+    a: >-
+      No, it's closed all day Sunday. It's open Monday through Saturday from
+      11am to 8:30pm.
+  - q: Does Ba Bar Green have outdoor seating?
+    a: >-
+      It has a small seasonal patio, typically open in warmer months from spring
+      through early fall, worth requesting on a clear day.
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2026-12-20'
 ---
 
 Ba Bar Green doesn't look like a destination restaurant from the sidewalk. It occupies a ground-floor corner spot in one of South Lake Union's glassy mid-rise buildings, the kind of block filled with biotech offices and Amazon satellite teams, and the sign is easy to miss if you're not looking for it.
