@@ -38101,6 +38101,12 @@
   "reason": "patrol reject: Desert landscape, unrelated to Shanghai venue",
   "at": "2026-11-29T09:37:37.912Z"
  },
+ "shanghai-atelier-kau-lou\u0001https://fastly.4sqi.net/img/general/original/28996711_Bw7zVA8Qnxc5-LhJK-pEcpXPpBPfU95ERKM3Fi9o5-A.jpg": {
+  "slug": "shanghai-atelier-kau-lou",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of coffee cup, not the venue itself",
+  "at": "2026-12-20T19:36:35.781Z"
+ },
  "shanghai-atelier-kau-lou\u0001https://fastly.4sqi.net/img/general/original/5046951_jwka7HI_3ld3Sf13aaD0C1-r8e3hRqplrq1V2g8vGoc.jpg": {
   "slug": "shanghai-atelier-kau-lou",
   "verdict": "MISMATCH",

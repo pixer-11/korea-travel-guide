@@ -4584,8 +4584,8 @@
   },
   "jakarta-esa": {
    "width": 1080,
-   "attempts": 13,
-   "nextTry": "2026-12-20",
+   "attempts": 14,
+   "nextTry": "2026-12-27",
    "flaggedAt": "2026-09-17",
    "lastResult": "no-wider"
   },
@@ -4619,8 +4619,8 @@
   },
   "istanbul-bosphorus-view-point": {
    "width": 1080,
-   "attempts": 12,
-   "nextTry": "2026-12-20",
+   "attempts": 13,
+   "nextTry": "2026-12-27",
    "flaggedAt": "2026-09-21",
    "lastResult": "no-wider"
   },
@@ -4949,5 +4949,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-20T08:20:03.513Z"
+ "updated": "2026-12-20T19:37:25.318Z"
 }
