@@ -151,30 +151,30 @@
     "niagara-falls-white-water-walk",
     "santa-maria-de-punilla-cosquin-rock-2027",
     "lima-pitbull-in-lima",
-    "london-aespa-world-tour"
+    "london-aespa-world-tour",
+    "sunshine-coast-aussie-world"
   ],
-  "lastSentDay": "2026-12-20",
+  "lastSentDay": "2026-12-21",
   "material": {
-    "day": "2026-12-20",
-    "slug": "london-aespa-world-tour",
-    "title": "aespa World Tour: Dates, Tickets & Venue (London)",
+    "day": "2026-12-21",
+    "slug": "sunshine-coast-aussie-world",
+    "title": "Aussie World: Sunshine Coast Travel Guide (4.3★)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-20-london-aespa-world-tour-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-21-sunshine-coast-aussie-world-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-21-sunshine-coast-aussie-world-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-21-sunshine-coast-aussie-world-3.jpg"
     ],
-    "igCaption": "The O2's white canopy hides a full indoor street — and on 16 January 2027, it fills with aespa's MY fanbase for a night of lightsticks, fanchants and banners under the Greenwich dome.\n\n#London #UnitedKingdom #events #aespa #TheO2\n📷 Photo: plumflower snow / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: davidjlee / Wikimedia Commons (CC BY 4.0) (edited)",
-    "thOption": "At K-pop shows, lightsticks can be Bluetooth-synced so the whole arena turns into one moving picture during the performance. Ever seen a crowd light up like that in person?",
-    "link": "https://wanderatlasguides.com/posts/london-aespa-world-tour/"
+    "igCaption": "A compact, family-scale theme park right off the Bruce Highway at Palmview — short walks between rides, hot chips over sit-down meals, and a 4.3★ rating from nearly 4,000 reviewers. Easy add-on to a Sunshine Coast trip, not a holiday-swallower.\n\n#AussieWorld #SunshineCoast #Australia #travelguide #Palmview\n📷 Photo: Bidgee / Wikimedia Commons (CC BY 3.0) (edited)\n📷 Photo: Foursquare user content (Aussie World) (edited)",
+    "thOption": "Aussie World skews toward kids under twelve with its family and junior rides — would you pair a half-day here with an afternoon at Mooloolaba beach, or push for a full day on-site?",
+    "link": "https://wanderatlasguides.com/posts/sunshine-coast-aussie-world/"
   },
   "social": {
-    "thDay": "2026-12-20",
-    "thId": "17922302793505336",
-    "igDay": "2026-12-18",
-    "igId": "17933562036185629",
-    "thSlug": "london-aespa-world-tour",
-    "igSlug": "santa-maria-de-punilla-cosquin-rock-2027",
+    "thDay": "2026-12-21",
+    "thId": "17972936061018277",
+    "igDay": "2026-12-21",
+    "igId": "18052598102832593",
+    "thSlug": "sunshine-coast-aussie-world",
+    "igSlug": "sunshine-coast-aussie-world",
     "history": [
       {
         "day": "2026-10-10",
@@ -1398,7 +1398,25 @@
         "day": "2026-12-14",
         "slug": "hong-kong-standard-chartered-hong-kong-marathon",
         "thId": "18376349656211188",
-        "igId": "17922222867544831"
+        "igId": "17922222867544831",
+        "insights": {
+          "at": "2026-12-21",
+          "th": {
+            "views": 286,
+            "likes": 1,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-15",
@@ -1431,6 +1449,12 @@
         "day": "2026-12-20",
         "slug": "london-aespa-world-tour",
         "thId": "17922302793505336"
+      },
+      {
+        "day": "2026-12-21",
+        "slug": "sunshine-coast-aussie-world",
+        "thId": "17972936061018277",
+        "igId": "18052598102832593"
       }
     ]
   }
