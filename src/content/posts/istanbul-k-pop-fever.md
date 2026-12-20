@@ -1,0 +1,102 @@
+---
+title: 'K-Pop Fever: Dates, Tickets & Venue (Istanbul)'
+description: K-Pop Fever in Istanbul has one date, January 31, 2027, at Turkcell Sahnesi inside Zorlu PSM, the arts centre in the Zorlu Center complex.
+country: Turkey
+region: Istanbul
+category: event
+pubDate: '2026-12-20'
+eventStartDate: '2027-01-31'
+eventEndDate: '2027-01-31'
+eventVerifiedOn: '2026-12-20'
+eventRecurring: false
+eventVenue: Turkcell Sahnesi, Zorlu PSM
+eventOrganizer:
+  name: Zorlu PSM ve People Entertainment Group
+  url: https://www.zorlupsm.com
+eventOffers:
+  url: https://www.zorlupsm.com/k-pop-fever-31-ocak-2027-de-turkcell-sahnesinde
+eventPerformer:
+  name: K-Pop Fever
+  kind: group
+eventFactsAsked: true
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg
+  credit: 'Photo: 위드태민::WithTaemin随行 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Taemin_at_K-POP_Concert_in_October_2015_02.jpg
+  focus:
+    x: 48
+    'y': 16
+    top: 2
+    bottom: 29
+gallery: []
+tags:
+  - istanbul
+  - event
+quickAnswer: 'K-Pop Fever in Istanbul has one date, January 31, 2027, at Turkcell Sahnesi inside Zorlu PSM, the arts centre in the Zorlu Center complex. It is a tribute show: a cast of 12 singers and dancers performs K-pop hits and choreography. Tickets and show details are on zorlupsm.com.'
+faq:
+  - q: When and where is K-Pop Fever in Istanbul?
+    a: The date is January 31, 2027, and the venue is Turkcell Sahnesi at Zorlu PSM, inside the Zorlu Center complex on Büyükdere Caddesi in Beşiktaş.
+  - q: Is K-Pop Fever a real K-pop group?
+    a: No. It is a tribute show. An international cast of 12 singers and dancers performs hits and choreography from across the K-pop genre.
+  - q: Where are tickets sold?
+    a: Tickets are sold on zorlupsm.com, which has a dedicated event page for the January 31, 2027 show. Prices are shown there.
+  - q: How do I get to Zorlu PSM by public transport?
+    a: Take the M2 metro to Gayrettepe, which is a short walk away, or the Metrobüs to Zincirlikuyu. From Sultanahmet, ride the tram or Marmaray and change to the M2 at Yenikapı or Şişhane.
+  - q: Is there anything to do nearby before the show?
+    a: Zorlu Center has many restaurants and cafés under the same roof. Ortaköy and the Bosphorus waterfront are a short taxi ride away.
+aiGenerated: true
+draft: false
+---
+
+Nobody on this stage is a chart-topping idol flown in from Seoul. That is the whole point. K-Pop Fever is a tribute production with a cast of 12 singers and dancers. They rebuild the genre's hits and its tightly drilled choreography for a theatre audience, so you get the formation changes and the synchronised moves without an arena tour.
+
+## The date and the room
+
+The Istanbul date is January 31, 2027. The venue is Turkcell Sahnesi, the main stage of Zorlu PSM. The show is produced by Zorlu PSM together with People Entertainment Group.
+
+Turkcell Sahnesi is a proper raked theatre auditorium, not a standing-room club. That matters for a dance-led show. The seats step upward, so people further back still see the formations clearly, and that is where much of the appeal of K-pop choreography lies.
+
+## What the show actually is
+
+A tribute show sits somewhere between a concert and a stage revue. The cast of 12 performs songs and dance routines from across the genre. The draw is the choreography: a dozen bodies hitting the same angle on the same beat, the format K-pop fans spend hours learning from practice videos.
+
+The exact setlist is not published here, and neither is the running time. The production describes itself as international, so expect a touring show built to travel, not something made only for Istanbul.
+
+Who goes? Tribute shows like this usually pull in a mix of people:
+
+- teenagers who know every routine
+- parents who came with them
+- curious adults who have heard the songs everywhere and want to see the dancing live
+
+## Reaching Zorlu Center
+
+Zorlu PSM sits inside Zorlu Center, the large mixed-use complex on Büyükdere Caddesi in Beşiktaş district. It is on the city's main business corridor between Levent and Zincirlikuyu.
+
+On a January evening, rail beats a taxi. Istanbul traffic along Büyükdere and the Bosphorus bridge approaches is notoriously slow at rush hour. Your main options:
+
+- **M2 metro:** Gayrettepe station is the nearest stop and a short walk away.
+- **Metrobüs:** the Zincirlikuyu stop sits just south of the complex and links to the Asian side over the 15 Temmuz Şehitler Köprüsü.
+- **From the old city:** ride the tram or Marmaray, then change to the M2 at Yenikapı or Şişhane.
+
+An İstanbulkart covers the metro, Metrobüs, tram and ferries. Most visitors simply tap a contactless bank card at the gates instead.
+
+## Getting through the doors at Zorlu PSM
+
+Getting inside a Turkish complex works a little differently. Zorlu Center, like most large Istanbul complexes, puts bags through an X-ray scanner at its entrances. Showgoers usually allow time for that line on top of finding the theatre inside the building.
+
+The rest of the evening tends to follow a familiar pattern:
+
+- **Tickets:** these are sold through zorlupsm.com, which lists this show on its own event page. Fans typically carry the ticket on their phone.
+- **Seating:** seats are assigned, so most audience members head straight to their row instead of queueing at the doors.
+- **Language:** the songs are sung in Korean and English as recorded. Spoken Turkish is limited to the venue staff, and front-of-house signs are generally bilingual.
+- **Coats:** late January in Istanbul is cold and often wet. Many people arrive in heavy layers and keep them on their laps through the show.
+- **Phones:** photography rules vary from show to show. Audiences usually follow whatever the venue announces before the curtain.
+
+## Before and after the show
+
+The mall downstairs is the obvious place for dinner. Zorlu Center has a long run of restaurants and cafés, so groups often eat there before the show and skip a second trip across the city.
+
+If you have the afternoon free, Ortaköy and the Bosphorus shore are a short taxi ride downhill. In winter, the waterfront and the mosque by the bridge are quieter than in summer.
+
+Staying nearby means Beşiktaş, Şişli or Levent. Each puts you on the M2 line or within a short ride of Zorlu Center. Visitors based in Sultanahmet or Karaköy usually treat the evening as a metro trip and are back across the Golden Horn within the hour.

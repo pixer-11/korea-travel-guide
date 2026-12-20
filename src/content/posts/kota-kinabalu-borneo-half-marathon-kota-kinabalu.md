@@ -43,6 +43,7 @@ faq:
     a: Race day is a Sunday, so the Gaya Street Sunday Market is on a few blocks away. Ferries from Jesselton Point reach the islands of Tunku Abdul Rahman Park for a recovery day.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-20'
 ---
 
 ## Race day at a glance

@@ -1,0 +1,75 @@
+---
+title: 'Madmans Esprit 2027 Europe Tour Severance - Cologne: Dates, Tickets & Venue (Cologne)'
+description: Madmans Esprit 2027 Europe Tour Severance - Cologne is the band's Cologne date on Tuesday, February 2, 2027, at Club Volta in the Mülheim district.
+country: Germany
+region: Cologne
+category: event
+pubDate: '2026-12-20'
+eventStartDate: '2027-02-02'
+eventEndDate: '2027-02-02'
+eventVerifiedOn: '2026-12-20'
+eventRecurring: false
+eventVenue: Club Volta
+eventPerformer:
+  name: Madmans Esprit
+  kind: group
+eventFactsAsked: true
+gallery: []
+tags:
+  - cologne
+  - event
+quickAnswer: Madmans Esprit 2027 Europe Tour Severance - Cologne is the band's Cologne date on Tuesday, February 2, 2027, at Club Volta in the Mülheim district. It is one of 12 cities on the SEVERANCE run, which opens in Helsinki on January 25 and closes in Bucharest on February 14.
+faq:
+  - q: When and where is the Madmans Esprit Cologne show?
+    a: Tuesday, February 2, 2027, at Club Volta on Schanzenstraße in Cologne-Mülheim. It is part of the 12-city SEVERANCE tour.
+  - q: How do I get to Club Volta by public transport?
+    a: Take the S-Bahn (S6 or S11) or a regional train to Köln-Mülheim and walk about 10 minutes. You can also take tram line 4 to Keupstraße, which is closer still.
+  - q: Where are tickets sold?
+    a: The ticket links and door times are on the band's tour announcements and on the Club Volta event listing.
+  - q: Does the date clash with Cologne Carnival?
+    a: Not directly, but it is close. Street carnival starts on Thursday, February 4, 2027, so hotels in the city are usually busier and pricier that week.
+  - q: What other cities are on the SEVERANCE tour?
+    a: The tour covers 12 cities. It starts in Helsinki on January 25, 2027, and finishes in Bucharest on February 14, 2027.
+aiGenerated: true
+draft: false
+---
+
+## Severance reaches the Rhine
+
+The Cologne date is Tuesday, February 2, 2027. The room is Club Volta, a mid-sized club in Cologne-Mülheim on the right bank of the Rhine.
+
+Madmans Esprit are a South Korean band from Seoul, led by singer and guitarist Kyuho. Their sound pulls black metal, post-rock and gothic darkness into one set, so expect shrieked vocals over slow, heavy builds rather than a straight metal show.
+
+SEVERANCE is a 12-city European tour. It opens in Helsinki on January 25 and ends in Bucharest on February 14, which puts Cologne in its first half.
+
+## Club Volta and the Mülheim side
+
+Club Volta sits on Schanzenstraße, in the old Carlswerk industrial quarter. The brick factory halls around it now hold venues and offices, and the Palladium and E-Werk concert halls are close by on the same street.
+
+Ways in:
+
+- **Köln-Mülheim station:** S-Bahn lines S6 and S11 plus regional trains, then roughly a 10-minute walk.
+- **Tram line 4:** get off at Keupstraße, a short walk from the venue.
+- **From the city centre:** the S-Bahn from Köln Hbf to Mülheim takes a few minutes and crosses the Rhine.
+
+Keupstraße is lined with Turkish bakeries, grills and cafés. Many gig-goers eat there before the show.
+
+## Tickets and timing
+
+The band's tour announcements and the Club Volta event listing carry the ticket links and door times for this show. No support acts or set times are given here.
+
+The date falls in the days just before Cologne's street carnival. Weiberfastnacht is Thursday, February 4, 2027, and Rosenmontag is February 8. Hotels in the centre usually fill and get pricier that week. Visitors coming from out of town often stay in Deutz or Mülheim, both a short ride from the venue.
+
+## Doing a Cologne club night properly
+
+German clubs have their own routines.
+
+- **Garderobe:** most clubs run a staffed cloakroom with a small fee. In February most people hand their coats in rather than carry them in the crowd.
+- **Pfand:** drinks often come with a deposit on the cup or bottle. You get it back at the bar when you return the cup.
+- **Kölsch:** the local beer comes in small, narrow glasses. In Cologne it is the default order.
+- **Cash and cards:** card payment is common now, but some smaller counters, such as the cloakroom or a merch table, may still take cash only.
+- **Ears:** a set this loud makes earplugs common in the crowd. Many venues sell them at the bar.
+
+Fans who want a spot near the barrier usually queue on Schanzenstraße before doors. Others drift in from Keupstraße once the room fills.
+
+It's a Tuesday, so trams and S-Bahns keep running after the show ends. Most people take the S-Bahn from Mülheim back over the river.

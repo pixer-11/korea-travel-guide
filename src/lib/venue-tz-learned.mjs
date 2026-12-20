@@ -54,6 +54,14 @@ export default {
     "Toraja": {
       "tz": "Asia/Makassar",
       "province": "South Sulawesi"
+    },
+    "Singkawang": {
+      "tz": "Asia/Jakarta",
+      "province": "West Kalimantan"
+    },
+    "Mengwi": {
+      "tz": "Asia/Makassar",
+      "province": "Bali"
     }
   },
   "Mongolia": {
@@ -94,6 +102,10 @@ export default {
     "Zapopan": {
       "tz": "America/Mexico_City",
       "province": "Jalisco"
+    },
+    "Veracruz": {
+      "tz": "America/Mexico_City",
+      "province": "Veracruz"
     }
   },
   "Canada": {

@@ -719,6 +719,12 @@
     "es": "Cardiff",
     "zh": "卡迪夫"
   },
+  "Castellón de la Plana": {
+    "ko": "카스테욘데라플라나",
+    "ja": "カステリョン・デ・ラ・プラナ",
+    "es": "Castellón de la Plana",
+    "zh": "卡斯特利翁德拉普拉纳"
+  },
   "Causeway Bay": {
     "ko": "코즈웨이베이",
     "ja": "コーズウェイベイ",
@@ -941,6 +947,12 @@
     "es": "Cotai",
     "zh": "路氹"
   },
+  "Cottbus": {
+    "ko": "코트부스",
+    "ja": "コトブス",
+    "es": "Cottbus",
+    "zh": "科特布斯"
+  },
   "Courchevel": {
     "ko": "쿠르슈벨",
     "ja": "クールシュヴェル",
@@ -970,6 +982,12 @@
     "ja": "サイバージャヤ",
     "es": "Cyberjaya",
     "zh": "赛城"
+  },
+  "Cádiz": {
+    "ko": "카디스",
+    "ja": "カディス",
+    "es": "Cádiz",
+    "zh": "加的斯"
   },
   "Da Lat": {
     "ko": "달랏",
@@ -1378,6 +1396,12 @@
     "ja": "ドイツ",
     "es": "Alemania",
     "zh": "德国"
+  },
+  "Getafe": {
+    "ko": "헤타페",
+    "ja": "ヘタフェ",
+    "es": "Getafe",
+    "zh": "赫塔费"
   },
   "Gili Islands": {
     "ko": "길리 제도",
@@ -2453,6 +2477,12 @@
     "es": "Mar del Plata",
     "zh": "马德普拉塔"
   },
+  "Maranello": {
+    "ko": "마라넬로",
+    "ja": "マラネッロ",
+    "es": "Maranello",
+    "zh": "马拉内罗"
+  },
   "Marbella": {
     "ko": "마르베야",
     "ja": "マルベーリャ",
@@ -2536,6 +2566,12 @@
     "ja": "メンドーサ",
     "es": "Mendoza",
     "zh": "门多萨"
+  },
+  "Mengwi": {
+    "ko": "멩위",
+    "ja": "メングウィ",
+    "es": "Mengwi",
+    "zh": "门圭"
   },
   "Merida": {
     "ko": "메리다",
@@ -2824,6 +2860,12 @@
     "ja": "ナスカ",
     "es": "Nazca",
     "zh": "纳斯卡"
+  },
+  "Neuquén": {
+    "ko": "네우켄",
+    "ja": "ネウケン",
+    "es": "Neuquén",
+    "zh": "内乌肯"
   },
   "Nevşehir": {
     "ko": "네브셰히르",
@@ -3767,6 +3809,12 @@
     "es": "Singapur",
     "zh": "新加坡"
   },
+  "Singkawang": {
+    "ko": "싱카왕",
+    "ja": "シンカワン",
+    "es": "Singkawang",
+    "zh": "山口洋"
+  },
   "Sisophon": {
     "ko": "시소폰",
     "ja": "シソポン",
@@ -4325,6 +4373,12 @@
     "es": "Venecia",
     "zh": "威尼斯"
   },
+  "Veracruz": {
+    "ko": "베라크루스",
+    "ja": "ベラクルス",
+    "es": "Veracruz",
+    "zh": "韦拉克鲁斯"
+  },
   "Verona": {
     "ko": "베로나",
     "ja": "ヴェローナ",
@@ -4396,6 +4450,12 @@
     "ja": "ウェリントン",
     "es": "Wellington",
     "zh": "惠灵顿"
+  },
+  "Westport": {
+    "ko": "웨스트포트",
+    "ja": "ウェストポート",
+    "es": "Westport",
+    "zh": "韦斯特波特"
   },
   "Whanganui": {
     "ko": "왕거누이",
@@ -4480,6 +4540,12 @@
     "ja": "ヨーク",
     "es": "York",
     "zh": "约克"
+  },
+  "Yushan": {
+    "ko": "위산",
+    "ja": "玉山",
+    "es": "Yushan",
+    "zh": "玉山"
   },
   "Zamboanga City": {
     "ko": "삼보앙가",

@@ -18841,5 +18841,302 @@
       "getting": "大多数游客经由科尔多瓦市抵达，该市位于东南方向约50公里处，可通过安布罗西奥·塔拉韦利亚国际机场（COR）前往。从科尔多瓦出发，有公交车和“山区列车”（Tren de las Sierras）区域铁路线沿谷地上行，途经包括圣玛丽亚德普尼利亚在内的多个城镇。机场本身并没有直达的公交或铁路线路，因此游客通常需要先前往科尔多瓦的汽车总站转乘。",
       "days": "本旅行中心仅涵盖一个周末的内容，因为其攻略主要围绕每年二月初举办的为期两天的活动展开。"
     }
+  },
+  "Cádiz": {
+    "en": {
+      "blurb": "Cádiz sits on a narrow spit of land jutting into the Atlantic on Spain's Andalusian coast, its old town almost entirely surrounded by sea. Founded by Phoenician traders around 1100 BC, it is widely regarded as the oldest continuously inhabited city in Western Europe, and its labyrinth of narrow streets, sea walls and golden-domed cathedral still reflect over 3,000 years of layered history.",
+      "getting": "Cádiz has no airport of its own; most travellers fly into Jerez Airport (XRY), roughly 35km away, or Seville, then continue by train. Cádiz's railway station sits right at the edge of the old town, with regional and commuter services linking it to Jerez in under an hour and to Seville in around 1.5 hours.",
+      "days": "Most visitors base themselves here for 2-4 days, enough time to wander the old town's historic quarters, walk the sea walls and beaches, and take day trips around the Bay of Cádiz."
+    },
+    "ko": {
+      "blurb": "카디스는 스페인 안달루시아 해안, 대서양을 향해 좁고 길게 뻗은 땅 위에 자리하고 있으며, 구시가지 대부분이 바다로 둘러싸여 있다. 기원전 1100년경 페니키아 상인들이 세운 이 도시는 서유럽에서 가장 오래된, 지금까지도 사람이 계속 살아온 도시로 널리 알려져 있다. 미로처럼 얽힌 좁은 골목길과 성벽, 황금빛 돔이 빛나는 대성당에는 3,000년이 넘는 세월의 켜가 고스란히 담겨 있다.",
+      "getting": "카디스에는 자체 공항이 없어, 대부분의 여행자는 약 35km 떨어진 헤레스 공항(XRY)이나 세비야로 입국한 뒤 기차로 이동한다. 카디스 기차역은 구시가지 바로 끝자락에 위치해 있으며, 지역 열차와 통근 열차를 이용하면 헤레스까지는 1시간 이내, 세비야까지는 약 1시간 30분이면 닿을 수 있다.",
+      "days": "대부분의 여행자는 이곳에서 2~4일 정도 머문다. 구시가지의 유서 깊은 구역들을 둘러보고, 성벽과 해변을 따라 걷고, 카디스만 일대로 당일치기 여행을 다녀오기에 충분한 시간이다."
+    },
+    "ja": {
+      "blurb": "カディスは、スペイン・アンダルシア地方の海岸から大西洋へと細長く突き出た岬の上に築かれた町で、旧市街はほぼ全方位を海に囲まれている。紀元前1100年頃、フェニキア人の交易拠点として誕生したこの町は、西ヨーロッパ最古の居住都市として広く知られており、迷路のように入り組んだ路地、海を隔てる城壁、そして黄金のドームを戴く大聖堂には、3000年を超える歴史の層が今なお息づいている。",
+      "getting": "カディスには空港がなく、多くの旅行者は約35km離れたヘレス空港(XRY)、あるいはセビリアの空港を利用し、そこから鉄道で向かうことになる。カディスの鉄道駅は旧市街のすぐ際にあり、近郊列車や地域列車でヘレスまでは1時間足らず、セビリアまでは約1時間半で結ばれている。",
+      "days": "多くの旅行者はここを拠点に2〜4日ほど滞在する。旧市街の歴史地区を歩き、海沿いの城壁やビーチを散策し、カディス湾一帯への日帰り旅行を楽しむには十分な日数だ。"
+    },
+    "es": {
+      "blurb": "Cádiz se asienta sobre una estrecha lengua de tierra que se adentra en el Atlántico, en la costa andaluza de España, con su casco antiguo rodeado de mar casi en su totalidad. Fundada por comerciantes fenicios hacia el 1100 a.C., está considerada por muchos como la ciudad habitada de forma continua más antigua de Europa Occidental, y su laberinto de callejuelas, murallas frente al mar y catedral de cúpula dorada siguen reflejando más de 3.000 años de historia superpuesta.",
+      "getting": "Cádiz no cuenta con aeropuerto propio; la mayoría de los viajeros llega al Aeropuerto de Jerez (XRY), situado a unos 35 km, o a Sevilla, y continúa el trayecto en tren. La estación de ferrocarril de Cádiz se encuentra justo al borde del casco antiguo, con trenes regionales y de cercanías que la conectan con Jerez en menos de una hora y con Sevilla en aproximadamente 1 hora y media.",
+      "days": "La mayoría de los visitantes se queda entre 2 y 4 días, tiempo suficiente para recorrer los barrios históricos del casco antiguo, pasear por las murallas y playas, y hacer excursiones de un día por la Bahía de Cádiz."
+    },
+    "zh": {
+      "blurb": "加的斯坐落在西班牙安达卢西亚海岸一条深入大西洋的狭长陆地上，老城几乎被大海三面环绕。这座城市由腓尼基商人在公元前1100年左右建立，被普遍认为是西欧持续有人居住历史最悠久的城市。城中迷宫般的狭窄街巷、海墙以及金顶大教堂，至今仍诉说着三千多年层层叠叠的历史。",
+      "getting": "加的斯本身没有机场，大多数旅客会飞抵约35公里外的赫雷斯机场（XRY），或是塞维利亚，再转乘火车前往。加的斯火车站就在老城边缘，区域列车和通勤列车可在一小时内抵达赫雷斯，约1.5小时抵达塞维利亚。",
+      "days": "大多数游客会在这里停留2到4天，足以漫步老城的历史街区、沿着海墙和海滩散步，并安排前往加的斯湾周边的一日游。"
+    }
+  },
+  "Castellón de la Plana": {
+    "en": {
+      "blurb": "Castellón de la Plana is the capital of the province of Castellón in Spain's Valencian Community, a Mediterranean city on the Costa del Azahar between the orange-blossom coastal plain and the Desert de les Palmes mountains. It is also home to the exact point where the Greenwich Meridian crosses the 40th parallel, marked by a monolith in Meridian Park.",
+      "getting": "Most travellers arrive via Valencia Airport (VLC), then take the train to Castelló de la Plana railway station, which sits on the Valencia-Barcelona main line and is served by Cercanías regional trains as well as long-distance AVE and Euromed services. A small regional airport, Castellón-Costa Azahar, lies nearby but has very limited scheduled commercial flights, so the Valencia route remains the reliable option.",
+      "days": "This hub covers two separate days, as its guides are built around two distinct race-day events in the city."
+    },
+    "ko": {
+      "blurb": "카스테욘 데 라 플라나(Castellón de la Plana)는 스페인 발렌시아 지방(Valencian Community) 내 카스테욘 주의 주도로, 오렌지 꽃이 만발한 해안 평야와 데세르트 데 레스 팔메스(Desert de les Palmes) 산맥 사이, 코스타 델 아사아르(Costa del Azahar)에 자리한 지중해 도시입니다. 그리니치 자오선과 북위 40도선이 정확히 교차하는 지점이 이곳에 있으며, 메리디안 공원(Meridian Park)에 세워진 기념비가 그 위치를 표시하고 있습니다.",
+      "getting": "대부분의 여행객은 발렌시아 공항(VLC)을 통해 도착한 뒤, 기차를 타고 카스테요 데 라 플라나(Castelló de la Plana) 기차역으로 이동합니다. 이 역은 발렌시아-바르셀로나 간선 철도에 위치해 있으며, 근교선인 세르카니아스(Cercanías) 열차는 물론 장거리 노선인 AVE와 유로메드(Euromed) 열차도 이용할 수 있습니다. 인근에 카스테욘-코스타 아사아르(Castellón-Costa Azahar)라는 소규모 지역 공항이 있지만 정기 상업 항공편이 매우 제한적이어서, 발렌시아를 경유하는 경로가 여전히 가장 안정적인 선택입니다.",
+      "days": "이 허브는 이 도시에서 열리는 두 개의 서로 다른 레이스 데이 행사를 기준으로 가이드가 구성되어 있어, 두 개의 개별적인 날짜를 다룹니다."
+    },
+    "ja": {
+      "blurb": "カステリョン・デ・ラ・プラナは、スペイン・バレンシア州カステリョン県の県都で、オレンジの花咲く海岸平野とデセルト・デ・レス・パルメス山地の間、コスタ・デル・アサールに面した地中海都市です。また、グリニッジ子午線と北緯40度線が交差するちょうどその地点でもあり、メリディアン公園内のモノリス（石碑）でその場所が示されています。",
+      "getting": "多くの旅行者はバレンシア空港（VLC）を利用し、そこから鉄道でカステリョン・デ・ラ・プラナ駅へ向かいます。同駅はバレンシア～バルセロナを結ぶ幹線上に位置し、近郊列車セルカニアスに加え、長距離列車のAVEやユーロメッドも発着します。近隣には地方空港カステリョン・コスタ・アサール空港もありますが、定期便は非常に限られているため、バレンシア経由のルートが最も確実な選択肢となります。",
+      "days": "このハブは2つの異なる日程を扱っています。これは、市内で開催される2つの異なるレース当日のイベントを軸にガイドが構成されているためです。"
+    },
+    "es": {
+      "blurb": "Castellón de la Plana es la capital de la provincia de Castellón, en la Comunidad Valenciana, una ciudad mediterránea situada en la Costa del Azahar, entre la llanura costera del azahar y las montañas del Desert de les Palmes. Aquí se encuentra además el punto exacto donde el meridiano de Greenwich cruza el paralelo 40, señalado por un monolito en el Parque del Meridiano.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto de Valencia (VLC) y después toma el tren hasta la estación de Castelló de la Plana, ubicada en la línea principal Valencia-Barcelona y con servicio de Cercanías, además de trenes de largo recorrido AVE y Euromed. Cerca de la ciudad existe un pequeño aeropuerto regional, Castellón-Costa Azahar, aunque cuenta con muy pocos vuelos comerciales regulares, por lo que la vía de Valencia sigue siendo la opción más fiable.",
+      "days": "Este hub abarca dos días distintos, ya que sus guías están organizadas en torno a dos jornadas de carrera diferentes que se celebran en la ciudad."
+    },
+    "zh": {
+      "blurb": "卡斯特利翁德拉普拉纳（Castellón de la Plana）是西班牙瓦伦西亚大区卡斯特利翁省的首府，坐落于地中海沿岸的橙花海岸（Costa del Azahar），地处盛产橙花的沿海平原与帕尔梅斯沙漠山脉（Desert de les Palmes）之间。格林尼治本初子午线与北纬40度线的精确交会点也在这里，子午线公园（Meridian Park）内的一座方尖碑标示出了这一位置。",
+      "getting": "大多数旅客会先抵达瓦伦西亚机场（VLC），再转乘火车前往卡斯特利翁德拉普拉纳火车站。该站位于瓦伦西亚—巴塞罗那主干铁路线上，既有Cercanías市郊列车经停，也有AVE高铁和Euromed长途列车服务。附近还有一座小型支线机场——卡斯特利翁橙花海岸机场（Castellón-Costa Azahar），但定期商业航班非常有限，因此经瓦伦西亚中转仍是最可靠的方式。",
+      "days": "本枢纽涵盖两个独立的日期，其攻略分别围绕该市两场不同的比赛日活动展开。"
+    }
+  },
+  "Cottbus": {
+    "en": {
+      "blurb": "Cottbus is the second-largest city in Brandenburg, a riverside hub on the Spree in the Lusatia region where Sorbian language and culture remain visibly alive alongside a history of brown coal mining and wool trading. Its best-known landmark is Branitz Park and Palace, the landscaped estate laid out by Prince Pückler, while the city centre mixes a historic old town with the legacy of its industrial past.",
+      "getting": "The nearest major airport is Berlin Brandenburg (BER), from which direct regional trains run to Cottbus Hauptbahnhof in roughly 1 to 1.5 hours; buses from the regional hub around Berlin also serve the city. Most long-distance visitors arrive via Berlin, connecting onward by rail into Cottbus's main station.",
+      "days": "Plan on 1 to 2 days to cover the historic centre, Branitz Park and the city's Sorbian cultural sites at a comfortable pace."
+    },
+    "ko": {
+      "blurb": "코트부스는 브란덴부르크주에서 두 번째로 큰 도시로, 루사티아(라우지츠) 지역을 흐르는 슈프레강 변에 자리한 교통의 요지입니다. 이곳에서는 소르브족의 언어와 문화가 지금도 뚜렷이 살아 숨 쉬는 한편, 갈탄 채굴과 양모 교역으로 이어져 온 역사도 함께 엿볼 수 있습니다. 도시를 대표하는 명소는 퓌클러 공이 조성한 정원형 영지, 브라니츠 공원과 궁전이며, 시내 중심부는 유서 깊은 구시가지와 산업 역사의 흔적이 어우러진 모습을 보여줍니다.",
+      "getting": "가장 가까운 주요 공항은 베를린 브란덴부르크 공항(BER)으로, 이곳에서 직행 지역 열차를 타면 약 1~1.5시간 만에 코트부스 중앙역(Cottbus Hauptbahnhof)에 도착할 수 있습니다. 베를린 인근 지역 교통 허브에서 출발하는 버스편으로도 코트부스에 갈 수 있습니다. 장거리 여행객 대부분은 베를린을 거쳐 기차로 환승해 코트부스 중앙역으로 들어옵니다.",
+      "days": "구시가지, 브라니츠 공원, 그리고 소르브 문화 유적지를 여유롭게 둘러보려면 1~2일 정도의 일정을 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "コトブスはブランデンブルク州で2番目に大きな都市で、ルサチア地方を流れるシュプレー川沿いに広がる交通の要衝です。この地では褐炭採掘と羊毛取引で栄えた歴史とともに、ソルブ人の言語と文化が今も息づいています。街の代名詞ともいえるのが、プюックラー公が手がけた広大な庭園を擁するブラニッツ公園・宮殿。中心部には歴史ある旧市街と、工業都市としての面影が今も混在しています。",
+      "getting": "最寄りの主要空港はベルリン・ブランデンブルク空港(BER)で、ここから地域直通列車でコトブス中央駅まで約1~1.5時間。ベルリン近郊のバスターミナルからも便があります。多くの長距離旅行者はベルリンを経由し、そこから鉄道でコトブスの中央駅へと乗り継ぐのが一般的です。",
+      "days": "旧市街、ブラニッツ公園、そしてソルブ人文化にまつわる見どころを無理なく巡るなら、1~2日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Cottbus es la segunda ciudad más grande de Brandeburgo, un enclave a orillas del río Spree en la región de Lusacia, donde la lengua y la cultura sorabas siguen muy presentes junto a un pasado marcado por la minería de lignito y el comercio de la lana. Su monumento más emblemático es el Parque y Palacio de Branitz, la finca ajardinada diseñada por el príncipe Pückler, mientras que el centro de la ciudad combina un casco histórico con el legado de su etapa industrial.",
+      "getting": "El aeropuerto principal más cercano es el de Berlín-Brandeburgo (BER), desde donde salen trenes regionales directos hasta la estación central de Cottbus (Cottbus Hauptbahnhof) en aproximadamente 1 a 1,5 horas; también hay autobuses que conectan la ciudad desde el entorno de Berlín. La mayoría de los visitantes de larga distancia llegan a través de Berlín y continúan en tren hasta la estación principal de Cottbus.",
+      "days": "Conviene reservar entre 1 y 2 días para recorrer con calma el centro histórico, el Parque de Branitz y los principales sitios de la cultura soraba de la ciudad."
+    },
+    "zh": {
+      "blurb": "科特布斯是勃兰登堡州第二大城市，坐落在施普雷河畔的卢萨蒂亚地区，这里索布族的语言与文化至今仍清晰可见，同时也承载着褐煤开采与羊毛贸易的历史。城市最著名的地标是布拉尼茨公园与宫殿，由皮克勒侯爵亲自规划设计的庭园式庄园；市中心则将历史悠久的老城区与昔日工业遗产融为一体。",
+      "getting": "距离最近的主要机场是柏林勃兰登堡机场（BER），从那里乘坐直达区域列车前往科特布斯中央车站约需1到1.5小时；此外，从柏林周边的区域枢纽出发的大巴也可到达该市。大多数长途游客都会先抵达柏林，再转乘火车前往科特布斯主站。",
+      "days": "建议安排1到2天时间，从容游览历史老城区、布拉尼茨公园以及城中的索布族文化景点。"
+    }
+  },
+  "Getafe": {
+    "en": {
+      "blurb": "Getafe is a city of around 180,000 people on the southern edge of Madrid, in Spain's Community of Madrid region. Once a small agricultural town, it grew into a major industrial centre over the 20th century and today is home to a historic military air base, the main campus of Charles III University of Madrid, and a top-flight football club.",
+      "getting": "The nearest major airport is Adolfo Suárez Madrid-Barajas (MAD); travellers typically reach Getafe by taking the Madrid Metro or an airport bus into central Madrid and then the Cercanías Renfe line C-4 commuter train to Getafe-Centro station, a journey of roughly 45 minutes to ~1 hour in total depending on connections. Driving from the airport via the M-40 and A-42 motorways takes around 30-40 minutes outside peak traffic.",
+      "days": "A single day is enough to cover Getafe's compact historic centre and main sights, though visitors combining it with Madrid often treat it as a half-day or day trip."
+    },
+    "ko": {
+      "blurb": "헤타페는 스페인 마드리드 자치주, 마드리드 남쪽 끝자락에 자리한 인구 약 18만 명의 도시다. 한때는 작은 농업 마을에 불과했지만 20세기를 거치며 주요 공업 도시로 성장했고, 오늘날에는 유서 깊은 군 공군 기지와 카를로스 3세 마드리드 대학교의 본 캠퍼스, 그리고 1부 리그 축구 클럽의 본거지로도 알려져 있다.",
+      "getting": "가장 가까운 주요 공항은 아돌포 수아레스 마드리드-바라하스 공항(MAD)이다. 여행자들은 보통 마드리드 지하철이나 공항버스를 타고 마드리드 시내로 이동한 뒤, 세르카니아스 렌페(Cercanías Renfe) C-4 통근 열차로 갈아타고 헤타페-센트로(Getafe-Centro) 역까지 가는데, 환승 상황에 따라 총 소요 시간은 대략 45분에서 1시간 정도다. 공항에서 자동차로 이동할 경우 M-40과 A-42 고속도로를 이용하며, 혼잡 시간대를 피하면 약 30~40분이 걸린다.",
+      "days": "헤타페의 아담한 구시가지와 주요 명소를 둘러보는 데는 하루면 충분하지만, 마드리드 여행과 함께 묶어서 반나절 혹은 당일치기 코스로 다녀오는 경우도 많다."
+    },
+    "ja": {
+      "blurb": "ゲタフェは、スペインのマドリード州、マドリード市の南端に位置する人口約18万人の都市です。かつては小さな農業の町でしたが、20世紀を通じて一大工業都市へと発展し、現在では歴史ある軍用空軍基地、マドリード・カルロス3世大学の主要キャンパス、そしてトップリーグのサッカークラブの本拠地として知られています。",
+      "getting": "最寄りの主要空港はアドルフォ・スアレス・マドリード=バラハス空港(MAD)です。通常はマドリード・メトロや空港バスでマドリード中心部へ出た後、セルカニアスRenfeのC-4線に乗り換えてゲタフェ・セントロ駅まで向かいます。乗り継ぎにもよりますが、所要時間はおよそ45分から1時間程度です。空港から車で向かう場合は、M-40号線とA-42号線を利用し、ピーク時間帯を避ければ30〜40分ほどで到着します。",
+      "days": "ゲタフェのコンパクトな歴史地区や主要な見どころを巡るには1日あれば十分です。ただ、マドリード観光と組み合わせて、半日程度の訪問や日帰り旅行として立ち寄る旅行者も多く見られます。"
+    },
+    "es": {
+      "blurb": "Getafe es una ciudad de unos 180.000 habitantes situada en el extremo sur de Madrid, dentro de la Comunidad de Madrid. Lo que antes fue un pequeño pueblo agrícola se convirtió, a lo largo del siglo XX, en un importante centro industrial, y hoy en día alberga una histórica base aérea militar, el campus principal de la Universidad Carlos III de Madrid y un club de fútbol de primera división.",
+      "getting": "El aeropuerto principal más cercano es el Adolfo Suárez Madrid-Barajas (MAD). Lo habitual es llegar a Getafe tomando el Metro de Madrid o un autobús del aeropuerto hasta el centro de Madrid, y desde allí la línea de Cercanías Renfe C-4 hasta la estación de Getafe-Centro, en un trayecto que suele durar entre 45 minutos y 1 hora en total, según las conexiones. Si se va en coche desde el aeropuerto por las autovías M-40 y A-42, el trayecto dura entre 30 y 40 minutos fuera de las horas punta.",
+      "days": "Con un solo día es suficiente para recorrer el compacto casco histórico de Getafe y sus principales lugares de interés, aunque quienes lo combinan con una visita a Madrid suelen dedicarle medio día o una excursión de un día completo."
+    },
+    "zh": {
+      "blurb": "赫塔费是一座约有18万人口的城市,位于西班牙马德里大区首府马德里的南郊。它最初只是一个小小的农业集镇,在20世纪逐渐发展成为重要的工业中心。如今,这里既有一座历史悠久的军用空军基地,也是马德里卡洛斯三世大学主校区所在地,还拥有一支顶级联赛的足球俱乐部。",
+      "getting": "最近的主要机场是阿道弗·苏亚雷斯马德里-巴拉哈斯机场(MAD)。游客通常先乘坐马德里地铁或机场巴士前往马德里市中心,再换乘Cercanías Renfe市郊铁路C-4线前往赫塔费中心站(Getafe-Centro),根据换乘情况,全程大约需要45分钟到1小时。若自驾出行,经M-40和A-42高速公路,在非高峰时段大约需要30到40分钟。",
+      "days": "赫塔费的历史城区紧凑精致,主要景点一天之内即可游览完毕。不过,许多游客会将其与马德里之行结合起来,把这里当作半日游或一日游的目的地。"
+    }
+  },
+  "Maranello": {
+    "en": {
+      "blurb": "Maranello is a small town in Italy's Emilia-Romagna region, in the province of Modena, known worldwide as the home of Ferrari, with the company's factory, the Fiorano test track and the Ferrari Museum all located here. Despite its global motoring fame, it remains a compact, low-key town set against the Apennine foothills south of Modena.",
+      "getting": "There is no railway station in Maranello itself; travellers typically fly into Bologna's Guglielmo Marconi Airport (BLQ) and continue by train to Modena, then by local bus or taxi to Maranello, a journey of around ~1 hour in total. Those already in the region can also reach Maranello by road from Modena in about ~30 minutes.",
+      "days": "Plan on ~1 day to cover Maranello's Ferrari sights, including the museum and factory area, with an extra half-day if pairing the visit with the Enzo Ferrari Museum in nearby Modena."
+    },
+    "ko": {
+      "blurb": "마라넬로는 이탈리아 에밀리아로마냐 주 모데나 현에 위치한 작은 마을로, 페라리의 본고장으로 전 세계에 알려져 있습니다. 페라리 공장, 피오라노 테스트 트랙, 그리고 페라리 박물관이 모두 이곳에 자리하고 있죠. 자동차 업계에서 누리는 세계적인 명성에도 불구하고, 마라넬로는 모데나 남쪽 아펜니노 산기슭에 자리한 아담하고 소박한 마을로 남아 있습니다.",
+      "getting": "마라넬로에는 기차역이 없기 때문에, 보통 볼로냐의 굴리엘모 마르코니 공항(BLQ)으로 입국한 뒤 기차로 모데나까지 이동하고, 다시 현지 버스나 택시로 마라넬로까지 가는 경로를 이용합니다. 전체 소요 시간은 약 1시간 정도입니다. 이미 인근 지역에 있다면 모데나에서 차로 약 30분 거리에 마라넬로가 있습니다.",
+      "days": "박물관과 공장 지역을 포함한 마라넬로의 페라리 명소들을 둘러보는 데는 하루 정도면 충분합니다. 인근 모데나의 엔초 페라리 박물관까지 함께 둘러보고 싶다면 반나절 정도 더 여유를 두는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "マラネッロは、イタリア・エミリア=ロマーニャ州モデナ県に位置する小さな町で、フェラーリの本拠地として世界的に知られています。フェラーリの工場をはじめ、フィオラーノ・テストコースやフェラーリ博物館もこの町に集まっています。モータースポーツファンの間では世界的な名声を誇る一方、実際の町はモデナ南方、アペニン山脈の麓に広がる、こぢんまりとした落ち着いた雰囲気を保っています。",
+      "getting": "マラネッロ自体には鉄道駅がないため、旅行者は通常ボローニャのグリエルモ・マルコーニ空港(BLQ)に到着し、そこから鉄道でモデナへ向かい、さらに路線バスかタクシーでマラネッロへ移動します。全体の所要時間はおよそ1時間ほどです。すでに周辺地域に滞在している場合は、モデナから車で約30分ほどでマラネッロに到着できます。",
+      "days": "博物館やファクトリーエリアを含むマラネッロのフェラーリ関連スポットを巡るには、1日ほど見ておくとよいでしょう。近隣モデナのエンツォ・フェラーリ博物館もあわせて訪れる場合は、半日ほど余分に時間を確保することをおすすめします。"
+    },
+    "es": {
+      "blurb": "Maranello es una pequeña localidad de la región italiana de Emilia-Romaña, en la provincia de Módena, conocida en todo el mundo por ser la cuna de Ferrari, ya que aquí se encuentran la fábrica de la marca, el circuito de pruebas de Fiorano y el Museo Ferrari. A pesar de su fama mundial en el ámbito del motor, sigue siendo un pueblo compacto y tranquilo, enmarcado por las estribaciones de los Apeninos al sur de Módena.",
+      "getting": "Maranello no cuenta con estación de tren propia, por lo que lo habitual es volar al aeropuerto Guglielmo Marconi de Bolonia (BLQ) y continuar en tren hasta Módena, para luego tomar un autobús local o un taxi hasta Maranello; en total, un trayecto de alrededor de 1 hora. Quienes ya se encuentren en la región también pueden llegar a Maranello por carretera desde Módena en unos 30 minutos.",
+      "days": "Conviene reservar alrededor de 1 día para recorrer los principales atractivos ferraristas de Maranello, incluidos el museo y la zona de la fábrica, y sumar medio día más si se combina la visita con el Museo Enzo Ferrari, en la cercana Módena."
+    },
+    "zh": {
+      "blurb": "马拉内罗（Maranello）是意大利艾米利亚-罗马涅大区摩德纳省的一座小镇，因法拉利（Ferrari）而闻名于世——公司的工厂、菲奥拉诺（Fiorano）测试赛道以及法拉利博物馆都坐落于此。尽管在汽车界声名显赫，马拉内罗依然是一座规模不大、低调朴实的小镇，静静依偎在摩德纳以南的亚平宁山麓。",
+      "getting": "马拉内罗本地没有火车站，游客通常先飞抵博洛尼亚的古列尔莫·马可尼机场（BLQ），再乘火车前往摩德纳，然后转乘当地巴士或出租车抵达马拉内罗，全程大约需要1小时左右。如果本来就身处该地区，也可以从摩德纳驱车前往马拉内罗，车程约30分钟。",
+      "days": "游览马拉内罗的法拉利相关景点，包括博物馆和工厂区域，大约需要安排1天时间；如果想顺便参观附近摩德纳的恩佐·法拉利博物馆，建议再多预留半天。"
+    }
+  },
+  "Mengwi": {
+    "en": {
+      "blurb": "Mengwi is a district in Badung Regency, central Bali, best known as the seat of the historic Mengwi kingdom and home to Pura Taman Ayun, the moated royal water temple built for the dynasty's ancestors. Surrounded by rice terraces and quiet village roads, it offers a slower, more traditional counterpoint to Bali's southern beach towns, just inland from the coast.",
+      "getting": "Most travellers fly into Ngurah Rai International Airport (DPS) near Denpasar and continue to Mengwi by car or private transfer, a drive of roughly ~45-60 minutes depending on traffic; there is no rail service on Bali, so road transport is the only practical option.",
+      "days": "Mengwi is typically visited as a half-day to full-day trip, enough time to see Taman Ayun temple and the surrounding villages before continuing on to other parts of Badung or central Bali."
+    },
+    "ko": {
+      "blurb": "멩위는 발리 중부 바둥 지역에 속한 지구로, 역사적인 멩위 왕국의 본거지였으며 왕조 조상들을 기리기 위해 세워진 해자로 둘러싸인 왕실 수상 사원, 푸라 타만 아윤으로 잘 알려져 있습니다. 논밭과 한적한 마을 길로 둘러싸인 이곳은 발리 남부 해변 지역과는 사뭇 다른, 느긋하고 전통적인 분위기를 느낄 수 있는 내륙 지역입니다.",
+      "getting": "대부분의 여행객은 덴파사르 인근 응우라라이 국제공항(DPS)으로 입국한 뒤, 자동차나 프라이빗 транс퍼를 이용해 멩위까지 이동합니다. 교통 상황에 따라 다르지만 보통 45분에서 1시간 정도 소요됩니다. 발리에는 철도가 없기 때문에 도로 이동이 유일한 현실적인 방법입니다.",
+      "days": "멩위는 보통 반나절에서 하루 일정으로 둘러보기 좋은 곳으로, 타만 아윤 사원과 주변 마을을 둘러본 뒤 바둥이나 발리 중부의 다른 지역으로 이동하기에 충분한 시간입니다."
+    },
+    "ja": {
+      "blurb": "メンウィは、バリ島中部のバドゥン県にある地区で、かつてのメンウィ王国の中心地として知られ、王家の祖先を祀るために建立された、堀に囲まれた王室水上寺院プラ・タマン・アユンがあることで有名です。棚田と静かな村道に囲まれたこの地は、バリ南部のビーチリゾート地とは一味違う、よりゆったりとした伝統的な雰囲気を味わえるスポットで、海岸からもほど近い内陸に位置しています。",
+      "getting": "多くの旅行者は、デンパサール近郊のングラ・ライ国際空港(DPS)を利用し、そこから車やプライベート送迎でメンウィへ向かいます。所要時間は交通状況にもよりますが、おおよそ45~60分ほどです。バリ島には鉄道がないため、陸路での移動が唯一の現実的な手段となります。",
+      "days": "メンウィは通常、半日から1日程度の観光に適した場所です。タマン・アユン寺院とその周辺の村々を見て回るにはこれで十分で、その後バドゥン県や バリ島中部の他のエリアへと足を延ばすことができます。"
+    },
+    "es": {
+      "blurb": "Mengwi es un distrito de la regencia de Badung, en el centro de Bali, conocido sobre todo por haber sido la sede del histórico reino de Mengwi y por albergar Pura Taman Ayun, el templo real rodeado de agua construido en honor a los ancestros de la dinastía. Rodeado de terrazas de arroz y tranquilos caminos rurales, ofrece un ritmo de vida más pausado y tradicional, en marcado contraste con las localidades costeras del sur de Bali, a poca distancia tierra adentro desde la costa.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional Ngurah Rai (DPS), cerca de Denpasar, y continúa hacia Mengwi en coche o traslado privado, un trayecto de entre 45 y 60 minutos aproximadamente, según el tráfico. Bali no cuenta con servicio ferroviario, por lo que el transporte por carretera es la única opción viable.",
+      "days": "Mengwi suele visitarse en una excursión de medio día o de un día completo, tiempo suficiente para conocer el templo Taman Ayun y los pueblos cercanos antes de continuar hacia otras zonas de Badung o del centro de Bali."
+    },
+    "zh": {
+      "blurb": "勐威（Mengwi）是巴厘岛中部巴东县（Badung Regency）下辖的一个区，因曾是历史上勐威王国的所在地而闻名，也是塔曼阿云寺（Pura Taman Ayun）的所在地——这座被护城河环绕的皇家水庙，正是为王室祖先而建。勐威四周稻田环绕、村道静谧，与巴厘岛南部喧闹的海滩小镇形成鲜明对比，为游客提供了一处更加悠闲、更具传统风情的内陆去处，且距海岸不远。",
+      "getting": "大多数游客会先飞抵登巴萨附近的伍拉·赖国际机场（DPS），再包车或乘坐私人接送前往勐威，车程约45至60分钟，具体视路况而定。由于巴厘岛没有铁路系统，公路交通是唯一可行的出行方式。",
+      "days": "游览勐威通常安排半天到一天的行程即可，足以参观塔曼阿云寺及周边村落，之后便可继续前往巴东县或巴厘岛中部的其他地区。"
+    }
+  },
+  "Neuquén": {
+    "en": {
+      "blurb": "Neuquén is the capital of Argentina's Neuquén Province, sitting where the Limay and Neuquén rivers meet to form the Río Negro at the edge of the Patagonian steppe. Founded in 1904 as the youngest provincial capital in the country, it has grown into the commercial and administrative hub of the Alto Valle region, known for its fruit orchards, oil and gas industry, and riverside beaches.",
+      "getting": "Most travellers fly into Presidente Perón International Airport (NQN), on the west side of the city, with regular domestic connections to Buenos Aires. Overland arrivals typically follow National Route 22, the main road linking Neuquén with the rest of Argentina.",
+      "days": "Plan on 2 to 3 days to cover the riverside confluence, the city centre and nearby Alto Valle towns at a relaxed pace."
+    },
+    "ko": {
+      "blurb": "네우켄은 아르헨티나 네우켄 주의 주도로, 리마이 강과 네우켄 강이 합류하여 리오 네그로 강을 이루는 지점, 파타고니아 스텝 지대의 가장자리에 자리하고 있다. 1904년에 세워진 네우켄은 아르헨티나에서 가장 역사가 짧은 주도이지만, 지금은 알토 바예 지역의 상업 및 행정 중심지로 성장했다. 과수원과 석유·가스 산업, 그리고 강변 해변으로 잘 알려져 있다.",
+      "getting": "대부분의 여행자는 시 서쪽에 위치한 프레시덴테 페론 국제공항(NQN)을 통해 입국하며, 부에노스아이레스를 오가는 국내선이 정기적으로 운항한다. 육로로 이동할 경우 보통 네우켄과 아르헨티나 각지를 잇는 주요 도로인 국도 22호선을 이용하게 된다.",
+      "days": "강이 합류하는 지점과 시내 중심가, 그리고 인근 알토 바예 지역의 소도시들을 여유롭게 둘러보려면 2~3일 정도를 계획하는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ネウケンは、アルゼンチン・ネウケン州の州都で、リマイ川とネウケン川が合流してリオ・ネグロ川となる地点、パタゴニア草原の縁に位置しています。1904年に建設された、アルゼンチンで最も新しい州都であるこの街は、現在ではアルト・バジェ地方の商業・行政の中心地として発展を遂げ、果樹園や石油・天然ガス産業、川沿いのビーチで知られています。",
+      "getting": "多くの旅行者は、市街地西側にあるプレシデンテ・ペロン国際空港(NQN)を利用して訪れます。ブエノスアイレスとの間には定期的な国内便が運航しています。陸路で訪れる場合は、ネウケンとアルゼンチン各地を結ぶ幹線道路、国道22号線を通るのが一般的です。",
+      "days": "川の合流地点や市街中心部、近郊のアルト・バジェ地方の町々をゆったり巡るなら、2~3日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Neuquén es la capital de la provincia homónima, ubicada en el punto donde los ríos Limay y Neuquén se unen para formar el Río Negro, en el límite de la estepa patagónica. Fundada en 1904 como la capital provincial más joven del país, se ha convertido en el centro comercial y administrativo de la región del Alto Valle, reconocida por sus plantaciones frutales, su industria petrolera y gasífera, y sus playas junto al río.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Internacional Presidente Perón (NQN), ubicado al oeste de la ciudad, que cuenta con vuelos regulares a Buenos Aires. Quienes llegan por tierra suelen hacerlo por la Ruta Nacional 22, la principal vía que conecta Neuquén con el resto de Argentina.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer con calma la confluencia de los ríos, el centro de la ciudad y las localidades cercanas del Alto Valle."
+    },
+    "zh": {
+      "blurb": "内乌肯是阿根廷内乌肯省的首府，坐落于利迈河与内乌肯河交汇形成内格罗河之处，正处于巴塔哥尼亚高原边缘。这座城市始建于1904年，是全国最年轻的省会城市，如今已发展成为阿尔托瓦列地区的商业和行政中心，以果园、石油天然气产业和河畔海滩闻名。",
+      "getting": "大多数旅客会选择飞抵位于市区西侧的佩龙总统国际机场（NQN），该机场与布宜诺斯艾利斯之间有稳定的国内航班往来。陆路抵达者通常会沿22号国道而来，这是连接内乌肯与阿根廷其他地区的主干道路。",
+      "days": "建议安排2到3天时间，以轻松的节奏游览河流交汇处、市中心以及附近的阿尔托瓦列各城镇。"
+    }
+  },
+  "Singkawang": {
+    "en": {
+      "blurb": "Singkawang is a coastal city in Indonesia's West Kalimantan province, on the island of Borneo, known locally as \"Borneo's Little China\" for its unusually large ethnic Chinese population, most of Hakka descent. Hundreds of ornate temples line its streets alongside Malay and Dayak neighbourhoods, giving the city a layered, distinctly oriental character rare elsewhere in Indonesia.",
+      "getting": "Most travellers fly into Supadio International Airport (PNK) in Pontianak, the provincial capital, then continue to Singkawang by bus, shared minibus or private car along the coastal road, a journey of roughly 3 to 4 hours; a small local airport (SKJ) has recently begun limited charter flights but is not yet a reliable main gateway. There is no passenger rail service anywhere in Kalimantan, so all onward travel is by road.",
+      "days": "This hub's guides span a 15-day window in February, covering the build-up and festivities from the first day of Chinese New Year through to the closing Cap Go Meh celebrations."
+    },
+    "ko": {
+      "blurb": "싱카왕은 인도네시아 서칼리만탄 주, 보르네오 섬에 위치한 해안 도시로, 유난히 많은 중국계 주민(대부분 하카 계열)이 거주해 현지에서는 \"보르네오의 작은 중국\"으로 불린다. 화려한 사원 수백 곳이 말레이족과 다약족 거주지와 어우러져 거리를 수놓으며, 인도네시아 다른 지역에서는 보기 드문 다채롭고 독특한 동양적 분위기를 자아낸다.",
+      "getting": "대부분의 여행자는 주도(州都) 폰티아낙에 있는 수파디오 국제공항(PNK)으로 입국한 뒤, 버스나 합승 미니버스, 또는 자가용을 이용해 해안도로를 따라 싱카왕까지 이동한다. 소요 시간은 대략 3~4시간이다. 최근 소규모 지역 공항(SKJ)에서 제한적인 전세기 운항을 시작했지만, 아직 주요 관문으로 삼기에는 신뢰도가 떨어진다. 칼리만탄 전역에는 여객 철도가 없어, 이후의 이동은 모두 도로를 이용해야 한다.",
+      "days": "이 허브의 가이드는 2월 중 15일간의 기간을 다루며, 춘절 첫날부터 시작되는 분위기 고조와 축제, 그리고 마지막 날인 찹고메(Cap Go Meh) 행사까지를 아우른다."
+    },
+    "ja": {
+      "blurb": "シンカワンは、ボルネオ島に位置するインドネシア西カリマンタン州の沿岸都市で、人口の多くを客家系が占める中華系住民の多さから、地元では「ボルネオのリトルチャイナ」として知られています。市内の通りには華麗な寺院が何百と立ち並び、マレー系やダヤック系の居住区と隣り合うことで、インドネシアの他の都市にはあまり見られない、重層的で独特な東洋情緒を醸し出しています。",
+      "getting": "多くの旅行者は、まず州都プロンティアナックにあるスパディオ国際空港(PNK)まで飛行機で向かい、そこからバスや乗合ミニバス、あるいはハイヤーを利用して沿岸道路をシンカワンまで移動します。所要時間はおよそ3〜4時間です。地元の小規模空港(SKJ)でも最近になってチャーター便の運航が始まりましたが、便数が限られており、まだ主要な玄関口とは言えません。カリマンタン島内には旅客鉄道が一切ないため、現地での移動はすべて陸路に頼ることになります。",
+      "days": "このハブのガイドは2月の15日間にわたり、旧正月初日から幕を閉じるチャップゴメ(元宵節)の祝祭まで、盛り上がりと祝典の様子を網羅しています。"
+    },
+    "es": {
+      "blurb": "Singkawang es una ciudad costera en la provincia de Kalimantan Occidental, en la isla de Borneo, Indonesia, conocida localmente como la \"Pequeña China de Borneo\" por su inusualmente numerosa población de origen chino, en su mayoría de ascendencia hakka. Cientos de templos ornamentados bordean sus calles junto a barrios malayos y dayak, lo que le confiere a la ciudad un carácter oriental singular y por capas, poco común en el resto de Indonesia.",
+      "getting": "La mayoría de los viajeros llegan en avión al Aeropuerto Internacional Supadio (PNK) en Pontianak, la capital provincial, y desde allí continúan hacia Singkawang en autobús, minibús compartido o auto privado por la carretera costera, un trayecto de entre 3 y 4 horas aproximadamente. Un pequeño aeropuerto local (SKJ) ha comenzado recientemente a operar vuelos chárter limitados, aunque todavía no es una vía de acceso confiable. En toda la isla de Kalimantan no existe servicio ferroviario de pasajeros, por lo que cualquier desplazamiento adicional debe hacerse por carretera.",
+      "days": "Las guías de este centro abarcan una ventana de 15 días en febrero, que cubre los preparativos y festejos desde el primer día del Año Nuevo Chino hasta las celebraciones de clausura de Cap Go Meh."
+    },
+    "zh": {
+      "blurb": "山口洋是印度尼西亚西加里曼丹省的一座沿海城市，位于婆罗洲岛上，因其华人人口比例异常之高（多为客家后裔）而被当地人称为\"婆罗洲小中国\"。数百座雕饰精美的庙宇与马来人、达雅克人聚居区在城中街道上交错分布，赋予这座城市一种层次丰富、独具东方韵味的气质，这在印尼其他地方十分罕见。",
+      "getting": "大多数旅行者会先飞抵省会坤甸的苏帕迪奥国际机场（PNK），再沿海岸公路搭乘大巴、共乘小巴或包车前往山口洋，车程约3到4小时；当地一个小型机场（SKJ）近期开通了有限的包机航班，但尚未成为可靠的主要门户。整个加里曼丹岛都没有客运铁路，因此后续行程只能依靠陆路交通。",
+      "days": "本专题的攻略涵盖2月份为期15天的时间窗口，内容涉及从农历新年第一天前的筹备工作，一直到闭幕的\"卡普高眉\"（元宵节）庆典的整个过程。"
+    }
+  },
+  "Veracruz": {
+    "en": {
+      "blurb": "Veracruz is Mexico's oldest and busiest Gulf Coast port, founded by Hernán Cortés in 1519 on the site he named Villa Rica de la Vera Cruz. Its mix of colonial fortifications, Afro-Caribbean heritage and son jarocho music gives the city a tropical, salt-air character distinct from Mexico's inland colonial towns.",
+      "getting": "Most travellers fly into General Heriberto Jara International Airport (VER), located a few kilometres from the city centre and served by domestic and limited international routes. Veracruz is also reachable by road from Mexico City and Xalapa via federal highway, a journey of several hours by bus or car.",
+      "days": "Plan on ~2 to 4 days to cover the historic centre, the Malecón waterfront and the San Juan de Ulúa fortress, with extra time if combining a visit with nearby Boca del Río or day trips inland."
+    },
+    "ko": {
+      "blurb": "베라크루스는 멕시코에서 가장 오래되고 분주한 멕시코만 항구 도시로, 1519년 에르난 코르테스가 '비야 리카 데 라 베라 크루스'라는 이름을 붙이고 세운 곳이다. 식민지 시대의 요새들, 아프로-카리브해 문화유산, 그리고 손 하로초 음악이 어우러져 멕시코 내륙의 다른 식민 도시들과는 또 다른 열대의 짠내 나는 독특한 분위기를 자아낸다.",
+      "getting": "대부분의 여행자는 헤네랄 에리베르토 하라 국제공항(VER)을 통해 입국하는데, 시내에서 몇 킬로미터 떨어진 곳에 위치해 있으며 국내선과 소수의 국제선이 운항된다. 베라크루스는 멕시코시티와 할라파에서 연방 고속도로를 이용해 육로로도 갈 수 있으며, 버스나 자동차로 몇 시간 정도 소요된다.",
+      "days": "역사지구, 말레콘 해안 산책로, 산후안데울루아 요새를 둘러보는 데는 대략 2~4일이면 충분하며, 인근 보카델리오를 함께 둘러보거나 내륙으로 당일치기 여행을 더할 경우 일정을 좀 더 여유 있게 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ベラクルスは、メキシコ湾岸で最も古く、最も活気ある港町だ。1519年、エルナン・コルテスがこの地に上陸し、「ビジャ・リカ・デ・ラ・ベラ・クルス」と名付けたのがその始まりとされる。植民地時代の要塞群、アフロ・カリブ文化の影響、そしてソン・ハローチョの音楽が溶け合い、メキシコ内陸部の植民都市とはひと味違う、潮の香り漂うトロピカルな空気をこの街にもたらしている。",
+      "getting": "多くの旅行者は、市街地から数キロの距離にあるヘネラル・エリベルト・ハラ国際空港(VER)を利用して訪れる。国内線が中心で、国際線は限られた路線のみ就航している。メキシコシティやハラパから連邦幹線道路で陸路アクセスすることも可能で、バスや車で数時間の道のりとなる。",
+      "days": "歴史地区、海沿いの遊歩道マレコン、そしてサン・フアン・デ・ウルア要塞を巡るには、2〜4日程度を見ておくとよい。近郊のボカ・デル・リオを組み合わせたり、内陸への日帰り旅行を加えたりする場合は、もう少し日数に余裕を持たせておきたい。"
+    },
+    "es": {
+      "blurb": "Veracruz es el puerto más antiguo y más activo de México en el Golfo, fundado por Hernán Cortés en 1519 en el sitio que bautizó como Villa Rica de la Vera Cruz. Su mezcla de fortificaciones coloniales, herencia afrocaribeña y música de son jarocho le da a la ciudad un carácter tropical y de brisa salina muy distinto al de las ciudades coloniales del interior del país.",
+      "getting": "La mayoría de los viajeros llega por el Aeropuerto Internacional General Heriberto Jara (VER), ubicado a pocos kilómetros del centro de la ciudad y con vuelos nacionales y algunas rutas internacionales limitadas. Veracruz también se puede alcanzar por carretera desde la Ciudad de México y Xalapa a través de la autopista federal, un trayecto de varias horas en autobús o en auto.",
+      "days": "Conviene destinar entre 2 y 4 días para recorrer el centro histórico, el malecón y el fuerte de San Juan de Ulúa, sumando tiempo extra si se combina la visita con Boca del Río o excursiones de un día hacia el interior."
+    },
+    "zh": {
+      "blurb": "韦拉克鲁斯是墨西哥历史最悠久、也最繁忙的墨西哥湾港口城市，由埃尔南·科尔特斯于1519年在他命名为\"维拉克鲁斯富庶之城\"（Villa Rica de la Vera Cruz）的地方创建。这里融合了殖民时期的堡垒建筑、非洲加勒比文化传统以及桑·哈罗乔（son jarocho）音乐，赋予这座城市一种独特的热带海滨气息，与墨西哥内陆的殖民小镇截然不同。",
+      "getting": "大多数游客会选择飞抵赫里韦托·哈拉将军国际机场（VER），该机场距市中心仅几公里，提供国内航班及少量国际航线。此外，也可以通过联邦公路从墨西哥城或哈拉帕驱车或乘坐长途巴士前往韦拉克鲁斯，车程需要数小时。",
+      "days": "建议安排约2至4天时间，游览历史中心、滨海大道（Malecón）以及圣胡安德乌鲁阿要塞（San Juan de Ulúa）；如果计划顺道前往附近的博卡德里奥（Boca del Río）或进行内陆一日游，则需预留更多时间。"
+    }
+  },
+  "Westport": {
+    "en": {
+      "blurb": "Westport sits where the Buller River, New Zealand's largest river by volume, meets the Tasman Sea on the northern edge of the South Island's wild West Coast. It is the oldest European settlement on this coastline and remains the main commercial hub for the sparsely populated Buller district, with coal mining history still shaping its character and rugged beaches at its doorstep.",
+      "getting": "Most travellers drive in on State Highway 6, the main route linking Westport to Greymouth to the south and to Nelson via the dramatic Buller Gorge to the northeast. Westport Airport (WSZ) offers limited scheduled flights to Wellington, otherwise coaches from regional hubs such as Greymouth or Nelson are the reliable way in.",
+      "days": "Plan on 2 to 4 days to cover the town itself, nearby beaches and the Buller Gorge area at an unhurried pace."
+    },
+    "ko": {
+      "blurb": "웨스트포트는 뉴질랜드에서 수량 기준으로 가장 큰 강인 불러 강이 태즈먼 해와 만나는 지점에 자리하고 있으며, 남섬의 거친 서해안 북쪽 끝에 위치해 있다. 이 해안 지역에서 가장 오래된 유럽인 정착지로, 인구가 희박한 불러 지구의 중심 상업 도시 역할을 지금도 이어가고 있다. 탄광업의 역사가 도시의 정체성을 형성해 왔으며, 바로 지척에는 거친 자연 그대로의 해변들이 펼쳐진다.",
+      "getting": "대부분의 여행자는 6번 국도를 이용해 자동차로 웨스트포트에 들어온다. 이 도로는 남쪽의 그레이마우스와 웨스트포트를 이어주고, 북동쪽으로는 장엄한 불러 협곡을 지나 넬슨까지 연결된다. 웨스트포트 공항(WSZ)에서 웰링턴행 정기 항공편이 일부 운항되긴 하지만, 그레이마우스나 넬슨 같은 지역 거점 도시에서 출발하는 장거리 버스를 이용하는 편이 가장 확실한 방법이다.",
+      "days": "서두르지 않고 웨스트포트 시내와 인근 해변, 불러 협곡 지역까지 둘러보려면 2~4일 정도를 계획하는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ウエストポートは、ニュージーランド最大の水量を誇るバラー川がタスマン海に注ぐ場所に位置し、南島の荒々しい西海岸の北端にあります。この海岸線で最も古いヨーロッパ人の入植地であり、人口の少ないバラー地区における商業の中心地としての役割を今も担っています。炭鉱で栄えた歴史が今なお町の個性を形作っており、すぐ目の前には荒々しい浜辺が広がっています。",
+      "getting": "多くの旅行者は、南のグレイマウスと、北東はダイナミックなバラー渓谷を抜けてネルソンへと至るウエストポートの主要道路、国道6号線を車で利用してやってきます。ウエストポート空港(WSZ)からはウェリントン行きの定期便が限られた本数だけ運航しており、それ以外ではグレイマウスやネルソンといった地域の拠点からのバスが確実な行き方となります。",
+      "days": "町そのものに加え、近くのビーチやバラー渓谷エリアをゆったりと巡るなら、2日から4日ほど見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Westport se encuentra en el punto donde el río Buller, el más caudaloso de Nueva Zelanda, desemboca en el mar de Tasmania, en el extremo norte de la salvaje costa oeste de la Isla Sur. Es el asentamiento europeo más antiguo de este litoral y continúa siendo el principal centro comercial del escasamente poblado distrito de Buller, con una historia minera del carbón que todavía marca su carácter y playas agrestes a solo pasos de distancia.",
+      "getting": "La mayoría de los viajeros llega por la autopista estatal 6 (State Highway 6), la ruta principal que conecta Westport con Greymouth hacia el sur y con Nelson a través del espectacular Buller Gorge hacia el noreste. El aeropuerto de Westport (WSZ) ofrece vuelos regulares limitados a Wellington, aunque la opción más confiable para llegar suele ser el autobús desde centros regionales como Greymouth o Nelson.",
+      "days": "Conviene reservar entre 2 y 4 días para recorrer con calma la ciudad, las playas cercanas y la zona del Buller Gorge."
+    },
+    "zh": {
+      "blurb": "韦斯特波特坐落在布勒河与塔斯曼海交汇之处，地处南岛狂野西海岸的北端。布勒河是新西兰流量最大的河流。作为这段海岸线上最古老的欧洲人定居点，韦斯特波特至今仍是人口稀少的布勒地区的主要商业中心，昔日的采煤历史依旧深深影响着这座小镇的气质，而粗犷壮美的海滩就近在咫尺。",
+      "getting": "大多数旅行者选择自驾沿6号国道前往，这条主干道向南连接格雷茅斯，向东北则穿过壮观的布勒峡谷通往尼尔森。韦斯特波特机场（WSZ）提供飞往惠灵顿的少量定期航班，此外，从格雷茅斯、尼尔森等区域枢纽出发的长途巴士也是可靠的进入方式。",
+      "days": "建议安排2到4天时间，从容游览小镇本身、附近的海滩以及布勒峡谷一带。"
+    }
+  },
+  "Yushan": {
+    "en": {
+      "blurb": "Yushan is a county in northeastern Jiangxi province, China, where jade mountain scenery gives the town its name and where eight rivers converge across a historically important crossing point between Jiangxi, Zhejiang and Fujian provinces. Long valued as a transit town rather than a tourist capital, it retains a workaday, unpolished character even as new rail links have drawn more visitors through.",
+      "getting": "Yushan is reached mainly by rail: Yushan South station sits on the Shanghai-Kunming high-speed line, with the older Yushan station serving the conventional Shanghai-Kunming railway, both offering frequent connections toward Shanghai, Hangzhou and Nanchang. There is no airport in the town itself; travellers flying in typically land at a regional airport such as Quzhou and continue by road or rail to Yushan.",
+      "days": "Plan on ~1-2 days, enough to see the town centre and nearby natural sights before moving on to larger hubs in the region."
+    },
+    "ko": {
+      "blurb": "위산(玉山)은 중국 장시성 북동부에 위치한 현으로, 옥빛으로 빛나는 산세가 마을 이름의 유래가 되었으며, 장시·저장·푸젠 세 성을 잇는 역사적인 교통 요충지에서 여덟 개의 강이 만나는 곳이기도 하다. 오래전부터 관광지라기보다 교통의 중심지로 여겨져 온 만큼, 새로운 철도 노선 개통으로 방문객이 늘어난 지금도 꾸밈없고 소박한 지방 소도시의 정취를 그대로 간직하고 있다.",
+      "getting": "위산을 오가는 가장 보편적인 방법은 철도다. 상하이-쿤밍 고속철도 노선에 위치한 위산남(玉山南)역과, 재래선인 상하이-쿤밍 철도가 지나는 기존 위산역이 있어 상하이, 항저우, 난창 방면으로 열차편이 자주 운행된다. 시내에는 공항이 없어 비행기로 이동할 경우 보통 취저우(衢州) 등 인근 지역 공항에 내린 뒤 차량이나 철도를 이용해 위산까지 들어가야 한다.",
+      "days": "1~2일 정도면 읍내 중심가와 인근 자연 명소를 둘러보고 주변의 더 큰 거점 도시로 이동하기에 충분하다."
+    },
+    "ja": {
+      "blurb": "玉山県は中国江西省の北東部に位置する県で、玉のように美しい山々の景観が地名の由来となっている。江西・浙江・福建の三省が交わる歴史的な交通の要衝でもあり、八つの川がこの地で合流する。昔から観光地というよりは通過点の町として知られてきたため、新しい鉄道の開通でより多くの旅行者が訪れるようになった今でも、どこか素朴で飾らない雰囲気が残っている。",
+      "getting": "玉山へは主に鉄道でアクセスする。上海昆明高速鉄道が通る玉山南駅と、在来線の上海昆明鉄道が通る玉山駅の2つの駅があり、どちらも上海、杭州、南昌方面への便が頻発している。町自体に空港はないため、飛行機で訪れる場合は衢州などの近隣空港に降り立ち、そこから陸路または鉄道で玉山へ向かうのが一般的だ。",
+      "days": "滞在日数の目安は1~2日。町の中心部と近郊の自然景観を見て回るには十分な日数で、その後は周辺地域のより大きな都市へ移動するとよいだろう。"
+    },
+    "es": {
+      "blurb": "Yushan es un condado situado en el noreste de la provincia de Jiangxi, China, donde los paisajes de montañas de jade dan nombre a la localidad y donde confluyen ocho ríos en un punto de paso históricamente clave entre las provincias de Jiangxi, Zhejiang y Fujian. Valorada durante mucho tiempo más como ciudad de tránsito que como destino turístico de primer orden, conserva un carácter sencillo y sin pulir, pese a que las nuevas conexiones ferroviarias han traído consigo un mayor número de visitantes.",
+      "getting": "Se llega a Yushan principalmente en tren: la estación de Yushan Sur se encuentra en la línea de alta velocidad Shanghái-Kunming, mientras que la estación de Yushan, más antigua, da servicio a la línea convencional Shanghái-Kunming; ambas ofrecen conexiones frecuentes hacia Shanghái, Hangzhou y Nanchang. La localidad no cuenta con aeropuerto propio; quienes viajan en avión suelen aterrizar en un aeropuerto regional, como el de Quzhou, y continuar por carretera o en tren hasta Yushan.",
+      "days": "Conviene reservar entre 1 y 2 días, tiempo suficiente para recorrer el centro de la ciudad y visitar los parajes naturales cercanos antes de continuar hacia otros destinos más importantes de la región."
+    },
+    "zh": {
+      "blurb": "玉山县位于中国江西省东北部，因境内玉山秀色而得名，自古便是赣、浙、闽三省交界处的重要通道，八水汇流于此。长久以来，这里更多是一座交通中转之城，而非旅游胜地，尽管新通车的铁路线带来了更多过客，它依然保留着质朴、未经雕琢的市井气息。",
+      "getting": "前往玉山主要依靠铁路：玉山南站位于沪昆高铁线上，老式的玉山站则服务于沪昆普速铁路，两站均有班次频繁的列车通往上海、杭州和南昌。县城本身没有机场，若是选择乘飞机，游客通常会降落在衢州等周边机场，再转乘公路或铁路前往玉山。",
+      "days": "建议安排1-2天的行程，足以游览县城中心及周边自然景点，之后便可前往该地区更大的枢纽城市继续行程。"
+    }
   }
 }
