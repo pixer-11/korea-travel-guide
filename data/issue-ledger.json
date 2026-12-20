@@ -1,11 +1,5 @@
 {
-  "validate-content": {
-    "ENDED-EVENT-ADVICE mumbai-the-chainsmokers-india-tour.md": {
-      "since": "2026-12-19",
-      "last": "2026-12-19",
-      "seen": 1
-    }
-  },
+  "validate-content": {},
   "audit-translations": {},
   "audit-hours-claims": {}
 }
