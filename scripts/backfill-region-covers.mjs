@@ -17,7 +17,7 @@ import { join } from 'node:path';
 import './lib/env.mjs';
 import { cleanCommonsUrl, bannerShaped } from './lib/commons.mjs';
 import { verifyHeroImage } from './lib/vision-check.mjs';
-import { REJECTS_FILE, wasRejected, rememberRejection, pruneRejections } from './lib/city-hero-rejects.mjs';
+import { REJECTS_FILE, loadRejections, wasRejected, rememberRejection, pruneRejections } from './lib/city-hero-rejects.mjs';
 
 const OUT = fileURLToPath(new URL('../data/region-covers.json', import.meta.url));
 const API = 'https://commons.wikimedia.org/w/api.php';
@@ -159,7 +159,7 @@ const get = async (params) => {
   return null;
 };
 
-let rejects = {}; try { rejects = JSON.parse(readFileSync(REJECTS_FILE, 'utf8')); } catch {}
+const rejects = loadRejections();
 let rejectsChanged = pruneRejections(rejects);
 const auto = darkRegions();
 if (Object.keys(auto).length) console.log(`auto-discovered dark tile(s): ${Object.keys(auto).join(', ')}`);

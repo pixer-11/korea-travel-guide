@@ -34,7 +34,7 @@ import { identityRejection, isHandRejection, photoFamily } from './lib/photo-ver
 import { isMeasurementFailure } from './lib/audit-verdict.mjs';
 import { isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { verifyHeroImage } from './lib/vision-check.mjs';
-import { REJECTS_FILE, wasRejected, rememberRejection, pruneRejections } from './lib/city-hero-rejects.mjs';
+import { REJECTS_FILE, loadRejections, wasRejected, rememberRejection, pruneRejections } from './lib/city-hero-rejects.mjs';
 
 // A file that names an EVENT is that event's photo, not the city's: "Santander
 // La Mezza di Torino 2017" (a half marathon) went onto the Torino City
@@ -75,7 +75,7 @@ const CITY_VIEW_KIND = `${VIEW_KIND.slice(0, -1)}, not an interior or a ceiling,
 const readJson = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return {}; } };
 const covers = readJson('data/region-covers.json');
 const audit = readJson('data/visual-audit.json');
-const rejects = readJson(REJECTS_FILE);
+const rejects = loadRejections();
 let rejectsChanged = pruneRejections(rejects);
 
 // A person or a patrol has already ruled this photo out for this post.

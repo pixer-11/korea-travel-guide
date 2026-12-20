@@ -1,7 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { wasRejected, rememberRejection, pruneRejections, rejectKey, REJECTS_FILE } from './city-hero-rejects.mjs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { loadRejections, wasRejected, rememberRejection, pruneRejections, rejectKey, REJECTS_FILE } from './city-hero-rejects.mjs';
 
 const URL_A = 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Qasr_Al_Watan.jpg';
 const NOW = Date.parse('2026-11-08T00:00:00Z');
@@ -75,4 +77,30 @@ test('the local patrol commits the rejections it writes (2026-11-19)', async () 
     assert.ok(status.includes(f), `status check misses ${f}`);
     assert.ok(add.includes(f), `git add misses ${f}`);
   }
+});
+
+test('a damaged ledger is an error, never an empty ledger (2026-12-20)', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'rejects-'));
+  try {
+    const f = join(dir, 'r.json');
+    assert.deepEqual(loadRejections(f), {}, 'no file yet');
+    writeFileSync(f, '{"a": {"reason": "no"}}');
+    assert.deepEqual(loadRejections(f), { a: { reason: 'no' } });
+    writeFileSync(f, '{\n<<<<<<< HEAD\n"a": 1\n=======\n>>>>>>> b3f31f12d\n}');
+    assert.throws(() => loadRejections(f), SyntaxError);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+  for (const s of ['../fill-event-city-heroes.mjs', '../backfill-region-covers.mjs']) {
+    assert.match(readFileSync(new URL(s, import.meta.url), 'utf8'), /const rejects = loadRejections\(\)/, s);
+  }
+});
+
+test('the local patrol never writes on a stopped rebase or commits broken JSON (2026-12-20)', () => {
+  const ps1 = readFileSync(new URL('../og-mirror-cron.ps1', import.meta.url), 'utf8');
+  const at = (s) => { const i = ps1.indexOf(s); assert.ok(i >= 0, `missing: ${s}`); return i; };
+  assert.ok(at('git rebase --abort') < at('node scripts\\mirror-og-images.mjs'), 'a conflict is undone before anything is written');
+  assert.ok(at('--is-ancestor origin/main HEAD') < at('node scripts\\mirror-og-images.mjs'), 'a stale base is refused');
+  assert.ok(at('JSON.parse(') < at('git add data/'), 'what is committed is parsed first');
+  assert.ok(!/git pull[^\n]*Out-Null/.test(ps1), 'a failed pull must leave a trace');
 });

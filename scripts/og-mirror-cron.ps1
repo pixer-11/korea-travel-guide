@@ -19,13 +19,41 @@ node scripts\heal-worktree.mjs 2>&1 | Out-File -Encoding utf8 "$env:TEMP\og-mirr
 # Counting stashes proved quantity, not identity: if another session stashed
 # while this run was pulling, an unqualified pop took THEIR entry. Name ours
 # with a marker and pop that entry only, wherever it sits in the list.
+
+# 2026-12-20: the pull below stopped on a conflict, its output went to Out-Null,
+# and this script carried on: it committed data/city-hero-rejects.json with the
+# conflict markers inside and left the shared tree mid-rebase on a detached HEAD,
+# where every later pull and push failed. So: log the pull, never work on top of
+# an unfinished rebase or a stale base, and parse what is about to be committed.
+$log = "$env:TEMP\og-mirror-last.log"
+function Test-Rebasing {
+  foreach ($d in 'rebase-merge', 'rebase-apply') {
+    if (Test-Path -LiteralPath (git rev-parse --git-path $d)) { return $true }
+  }
+  return $false
+}
+function Restore-OwnStash {
+  $mine = git stash list | Select-String -SimpleMatch $marker | Select-Object -First 1
+  if ($mine) {
+    $ref = ($mine.Line -split ':')[0]   # "stash@{N}"
+    git stash pop --quiet $ref 2>&1 | Out-File -Append -Encoding utf8 $log
+  }
+}
+if (Test-Rebasing) {
+  # Not ours to abort: another session may be resolving it right now.
+  "ABORT: a rebase is already in progress in this tree" | Out-File -Append -Encoding utf8 $log
+  exit 1
+}
 $marker = "og-mirror-" + [guid]::NewGuid().ToString('N')
 git stash push --quiet -m $marker 2>&1 | Out-Null
-git pull --rebase origin main 2>&1 | Out-Null
-$mine = git stash list | Select-String -SimpleMatch $marker | Select-Object -First 1
-if ($mine) {
-  $ref = ($mine.Line -split ':')[0]   # "stash@{N}"
-  git stash pop --quiet $ref 2>&1 | Out-Null
+git pull --rebase origin main 2>&1 | Out-File -Append -Encoding utf8 $log
+if (Test-Rebasing) { git rebase --abort 2>&1 | Out-File -Append -Encoding utf8 $log }
+git merge-base --is-ancestor origin/main HEAD
+$current = ($LASTEXITCODE -eq 0)
+Restore-OwnStash
+if (-not $current) {
+  "ABORT: pull did not bring this tree up to origin/main, nothing written" | Out-File -Append -Encoding utf8 $log
+  exit 1
 }
 
 node scripts\mirror-og-images.mjs 2>&1 | Out-File -Append -Encoding utf8 "$env:TEMP\og-mirror-last.log"
@@ -34,6 +62,11 @@ node scripts\backfill-region-covers.mjs 2>&1 | Out-File -Append -Encoding utf8 "
 
 $diff = git status --porcelain data/og-mirror.json data/region-covers.json data/city-hero-rejects.json
 if ($diff) {
+  node -e "for (const f of ['og-mirror', 'region-covers', 'city-hero-rejects']) JSON.parse(require('fs').readFileSync('data/' + f + '.json', 'utf8'))" 2>&1 | Out-File -Append -Encoding utf8 $log
+  if ($LASTEXITCODE -ne 0) {
+    "ABORT: a data file does not parse, refusing to commit" | Out-File -Append -Encoding utf8 $log
+    exit 1
+  }
   git add data/og-mirror.json data/region-covers.json data/city-hero-rejects.json
   # A patrol adds photo records; it never removes files. If a deletion reached
   # the index anyway (a purge the healer could not undo), unstage and stop --
@@ -52,7 +85,9 @@ if ($diff) {
   git push origin main | Out-File -Append -Encoding utf8 "$env:TEMP\og-mirror-last.log"
   if ($LASTEXITCODE -ne 0) {
     "push rejected - rebasing onto origin/main and retrying" | Out-File -Append -Encoding utf8 "$env:TEMP\og-mirror-last.log"
-    git pull --rebase origin main | Out-File -Append -Encoding utf8 "$env:TEMP\og-mirror-last.log"
+    # --autostash: the stash is already back, so a plain pull refuses the dirty tree.
+    git pull --rebase --autostash origin main 2>&1 | Out-File -Append -Encoding utf8 $log
+    if (Test-Rebasing) { git rebase --abort 2>&1 | Out-File -Append -Encoding utf8 $log }
     git push origin main | Out-File -Append -Encoding utf8 "$env:TEMP\og-mirror-last.log"
     if ($LASTEXITCODE -ne 0) {
       "PUSH FAILED TWICE - mirror table is committed locally but not on main" | Out-File -Append -Encoding utf8 "$env:TEMP\og-mirror-last.log"

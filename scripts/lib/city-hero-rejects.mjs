@@ -9,6 +9,7 @@
 // A separate file, not data/visual-audit.json: a row there is read as "this
 // photo is wrong for this post" by the event-photo patrols, and "not a view of
 // the city" says nothing about whether it shows the event.
+import { existsSync, readFileSync } from 'node:fs';
 import { cleanCommonsUrl } from './commons.mjs';
 import { isMeasurementFailure } from './audit-verdict.mjs';
 
@@ -27,6 +28,16 @@ const DAY = 864e5;
 const NOT_A_VERDICT = /^(vision unavailable|vision check failed|no-api-key|image unusable|candidate unusable)/;
 
 export const rejectKey = (region, url) => `${region}\x01${cleanCommonsUrl(url)}`;
+
+/**
+ * Read the ledger. No file yet is an empty ledger; a file that does not parse
+ * throws. Both writers used to read a damaged file as {}, and the next rejection
+ * would have saved over every paid verdict in it (conflict markers, 2026-12-20).
+ */
+export function loadRejections(file = REJECTS_FILE) {
+  if (!existsSync(file)) return {};
+  return JSON.parse(readFileSync(file, 'utf8'));
+}
 
 /** Did vision reject this file for this city within the last 30 days? */
 export function wasRejected(store, region, url, now = Date.now()) {
