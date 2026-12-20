@@ -669,6 +669,12 @@
   "reason": "publish gate: Shows Wahat Al Karama memorial monument, representative view",
   "at": "2026-11-14T07:45:31.834Z"
  },
+ "abu-dhabi-world-future-energy-summit-2027\u0001https://upload.wikimedia.org/wikipedia/commons/7/75/Nasrul_Hamid_keynote_address_The_Future_of_Cities_Power_and_Water_World_Future_Energy_Summit_UAE_2018-01-16_%28PID-0046127%29.jpg": {
+  "slug": "abu-dhabi-world-future-energy-summit-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Event screen showing World Future Energy Summit conference branding",
+  "at": "2026-12-20T20:54:51.286Z"
+ },
  "abu-dhabi-yana\u0001https://images.unsplash.com/photo-1512632578888-169bbbc64f33?ixid=M3wxMDAyOTkyfDB8MXxzZWFyY2h8MXx8QWJ1JTIwRGhhYmklMjBVbml0ZWQlMjBBcmFiJTIwRW1pcmF0ZXN8ZW58MHwwfHx8MTc4NTM2MTk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg&fit=max": {
   "slug": "abu-dhabi-yana",
   "verdict": "MISMATCH",
@@ -6686,6 +6692,12 @@
   "reason": "event publish gate: Performer photo, valid hero for her tour event",
   "at": "2026-12-06T21:02:58.016Z"
  },
+ "buenos-aires-lollapalooza-argentina-2027\u0001https://upload.wikimedia.org/wikipedia/commons/b/b5/Florence_and_the_Machine_Lollapalooza_Argentina_2016_%2825642995270%29.jpg": {
+  "slug": "buenos-aires-lollapalooza-argentina-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Live concert performer on stage, fits festival event",
+  "at": "2026-12-20T20:59:55.937Z"
+ },
  "buenos-aires-love-the-90s-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Love_5.jpg": {
   "slug": "buenos-aires-love-the-90s-argentina",
   "verdict": "MISMATCH",
@@ -7553,6 +7565,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Ocean view from lookout with surfers, consistent with venue type",
   "at": "2026-12-02T07:45:26.363Z"
+ },
+ "cadiz-cadiz-carnival-carnaval-de-cadiz\u0001https://upload.wikimedia.org/wikipedia/commons/b/ba/Coro_carnaval_cadiz_2023.jpg": {
+  "slug": "cadiz-cadiz-carnival-carnaval-de-cadiz",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Crowd with costumed performers, typical Cádiz Carnival scene",
+  "at": "2026-12-20T20:53:54.855Z"
  },
  "cafayate-bodega-vasija-secreta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bodega_Vasija_Secreta%2C_Cafayate_2021.jpg/3840px-Bodega_Vasija_Secreta%2C_Cafayate_2021.jpg": {
   "slug": "cafayate-bodega-vasija-secreta",
@@ -10320,6 +10338,12 @@
   "reason": "publish gate: Shows Wynn Palace exterior with signage and fountain show",
   "at": "2026-10-09T14:29:29.968Z"
  },
+ "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Sunny_at_the_Tencent_K-POP_LIve_Music_in_August_2015.jpg": {
+  "slug": "cottbus-k-pop-live-die-hits-die-moves-die-show",
+  "verdict": "MATCH",
+  "reason": "event publish gate: K-pop performer with mic, fits event theme",
+  "at": "2026-12-20T20:56:32.622Z"
+ },
  "courchevel-courchevel-alpine-ski-world-cup-women-s-slalom\u0001https://upload.wikimedia.org/wikipedia/commons/b/b1/Alpine_002.jpg": {
   "slug": "courchevel-courchevel-alpine-ski-world-cup-women-s-slalom",
   "verdict": "MISMATCH",
@@ -10865,6 +10889,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: NASCAR race car at track, event-representative scene",
   "at": "2026-12-16T20:53:01.785Z"
+ },
+ "daytona-beach-rolex-24-at-daytona\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/2023RolexDaytonaLeMansWinnercaseback_%28cropped%29.jpg": {
+  "slug": "daytona-beach-rolex-24-at-daytona",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Rolex watch commemorating event, relevant to Rolex 24 Daytona",
+  "at": "2026-12-20T20:51:42.346Z"
  },
  "deira-abra-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/Dubai_Creek_from_an_abra_5.jpg": {
   "slug": "deira-abra-dubai",
@@ -14917,6 +14947,12 @@
   "reason": "patrol reject: Storefront building, unrelated to marathon event",
   "at": "2026-10-12T00:32:39.836Z"
  },
+ "harbin-harbin-ice-and-snow-festival\u0001https://upload.wikimedia.org/wikipedia/commons/0/0e/Ew08-01-01-020.jpg": {
+  "slug": "harbin-harbin-ice-and-snow-festival",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Ice sculpture building, representative of Harbin Ice Festival",
+  "at": "2026-12-20T20:53:31.233Z"
+ },
  "harbin-harbin-ice-snow-world\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Snow_and_Ice_World_festival_in_Harbin%2C_China_%283237678193%29.jpg": {
   "slug": "harbin-harbin-ice-snow-world",
   "verdict": "MATCH",
@@ -15997,6 +16033,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Close-up of Garmin watch, not event or venue",
   "at": "2026-11-02T00:50:49.465Z"
+ },
+ "hong-kong-hong-kong-brands-and-products-expo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Entrance_of_Hong_Kong_Brands_and_Products_Expo_2023.jpg/3840px-Entrance_of_Hong_Kong_Brands_and_Products_Expo_2023.jpg": {
+  "slug": "hong-kong-hong-kong-brands-and-products-expo",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows event entrance signage with expo name at venue",
+  "at": "2026-12-20T20:55:59.163Z"
  },
  "hong-kong-hong-kong-cyclothon\u0001https://upload.wikimedia.org/wikipedia/commons/c/c2/Cyclothon.jpg": {
   "slug": "hong-kong-hong-kong-cyclothon",
@@ -18130,6 +18172,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer playing flute, matches Jethro Tull event",
   "at": "2026-10-15T00:06:28.532Z"
+ },
+ "istanbul-k-pop-fever\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
+  "slug": "istanbul-k-pop-fever",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Performer on stage, fits K-Pop event hero",
+  "at": "2026-12-20T20:55:39.712Z"
  },
  "istanbul-k-pop-forever\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
   "slug": "istanbul-k-pop-forever",
@@ -23019,6 +23067,12 @@
   "reason": "event publish gate: Concert stage with performers, matches tour event type",
   "at": "2026-12-13T21:03:25.286Z"
  },
+ "lima-galneryus-lima-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Galneryus_in_Busan_Rock_Festival%2C_2012.jpg/3840px-Galneryus_in_Busan_Rock_Festival%2C_2012.jpg": {
+  "slug": "lima-galneryus-lima-2027",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage photo of band performing, fits event type",
+  "at": "2026-12-20T20:59:35.278Z"
+ },
  "lima-gorillaz-lima-2026\u0001https://upload.wikimedia.org/wikipedia/commons/3/3d/Damon_Albarn_au_Festival_Beauregard_2014_%282%29.JPG": {
   "slug": "lima-gorillaz-lima-2026",
   "verdict": "MATCH",
@@ -23126,6 +23180,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Map diagram of motorcycle record, unrelated to surfing event",
   "at": "2026-11-05T01:46:15.578Z"
+ },
+ "lima-jorge-drexler-en-lima\u0001https://upload.wikimedia.org/wikipedia/commons/d/d8/Jorge_Drexler_2011_1.jpg": {
+  "slug": "lima-jorge-drexler-en-lima",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert stage scene with band performing live",
+  "at": "2026-12-20T20:59:20.991Z"
  },
  "lima-karol-g-tropicoqueta-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/14_06_2019_Abertura_da_Copa_Am%C3%A9rica_Brasil_2019_%2848064507457%29.jpg": {
   "slug": "lima-karol-g-tropicoqueta-world-tour",
@@ -24150,6 +24210,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Coastal road near Lorne, plausible event route/venue area",
   "at": "2026-12-02T20:59:35.657Z"
+ },
+ "los-angeles-128th-golden-dragon-parade-la-chinatown-lunar-new-year-parade\u0001https://upload.wikimedia.org/wikipedia/commons/a/aa/Adam_Schiff_at_L_A_Golden_Dragon_Parade_2023.jpg": {
+  "slug": "los-angeles-128th-golden-dragon-parade-la-chinatown-lunar-new-year-parade",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Parade scene with congressman car, crowds, matches event type",
+  "at": "2026-12-20T20:51:50.715Z"
  },
  "los-angeles-bad-roman\u0001https://fastly.4sqi.net/img/general/original/463594059_7nz7Ts1VXjrzksDpOwFLwPdKlKTK4iz6Y072O7s2wSs.jpg": {
   "slug": "los-angeles-bad-roman",
@@ -25193,6 +25259,12 @@
   "reason": "event publish gate: Performer singing on concert stage, clearly visible",
   "at": "2026-12-02T21:01:00.080Z"
  },
+ "macau-macau-international-kart-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Klara_Kowalczyk_in_the_F1_Academy_DyD_kart.jpg": {
+  "slug": "macau-macau-international-kart-grand-prix",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Kart racer in gear seated in go-kart, event-relevant",
+  "at": "2026-12-20T20:58:00.294Z"
+ },
  "macau-max-changmin-live-session-resonance-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/c/c7/Kpop_World_Festival_112.jpg": {
   "slug": "macau-max-changmin-live-session-resonance-in-macau",
   "verdict": "MATCH",
@@ -25252,6 +25324,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Interior market view with produce stalls, representative of Red Market",
   "at": "2026-10-08T07:46:56.899Z"
+ },
+ "macau-rotax-max-challenge-international-trophy-asia-rmcit-asia-macau\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Rotax_125_Max_%282%29.jpg/3840px-Rotax_125_Max_%282%29.jpg": {
+  "slug": "macau-rotax-max-challenge-international-trophy-asia-rmcit-asia-macau",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Rok-engined kart, event-type subject, valid hero image",
+  "at": "2026-12-20T20:58:24.176Z"
  },
  "macau-super-junior-super-show-10-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/3/33/Super_Junior_performing_at_%27MBC_Korean_Music_Wave_In_Google%27_concert.jpg": {
   "slug": "macau-super-junior-super-show-10-in-macau",
@@ -26204,6 +26282,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Torreón del Monje tower and building in Mar del Plata",
   "at": "2026-10-26T15:35:05.020Z"
+ },
+ "maranello-ferrari-sf-27-launch-fiorano-shakedown\u0001https://upload.wikimedia.org/wikipedia/commons/2/20/Maranello02.jpg": {
+  "slug": "maranello-ferrari-sf-27-launch-fiorano-shakedown",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Ferrari Maranello entrance, plausible venue-adjacent location",
+  "at": "2026-12-20T20:53:22.927Z"
  },
  "margilan-silk-factory\u0001https://upload.wikimedia.org/wikipedia/commons/9/97/Silk_factory_in_Margilan.jpg": {
   "slug": "margilan-silk-factory",
@@ -29478,6 +29562,12 @@
   "reason": "publish gate: Night view of plaza with fountains, benches, trees",
   "at": "2026-10-27T15:23:57.847Z"
  },
+ "neuquen-davis-cup-argentina-vs-slovakia\u0001https://upload.wikimedia.org/wikipedia/commons/2/28/Davis_Cup_Praha_%C4%8CRo_2012-11-28_cropped_1.jpg": {
+  "slug": "neuquen-davis-cup-argentina-vs-slovakia",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Davis Cup trophy itself, representative of the event",
+  "at": "2026-12-20T20:59:49.975Z"
+ },
  "new-delhi-bwf-world-championships-2026\u0001https://upload.wikimedia.org/wikipedia/commons/0/08/Alistair_Casey_-_2007_BWF_World_Championships.jpg": {
   "slug": "new-delhi-bwf-world-championships-2026",
   "verdict": "MISMATCH",
@@ -31891,6 +31981,12 @@
   "reason": "event publish gate: Shows IMPACT Arena venue exterior with signage",
   "at": "2026-11-15T20:46:39.883Z"
  },
+ "pak-kret-katseye-the-wildworld-tour-bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/Katseye_in_Seattle_-_KATSEYE_%2854975091387%29.jpg": {
+  "slug": "pak-kret-katseye-the-wildworld-tour-bangkok",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Concert performers on stage singing with microphones",
+  "at": "2026-12-20T20:52:30.656Z"
+ },
  "pak-kret-stray-kids-world-tour-bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/c/c0/Stray_Kids_in_2026.png": {
   "slug": "pak-kret-stray-kids-world-tour-bangkok",
   "verdict": "MATCH",
@@ -32368,6 +32464,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows Bataclan venue exterior in Paris",
   "at": "2026-12-06T20:53:29.690Z"
+ },
+ "paris-kenshi-yonezu-world-tour-paris\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Accor-arena_%2827225359746%29.jpg/3840px-Accor-arena_%2827225359746%29.jpg": {
+  "slug": "paris-kenshi-yonezu-world-tour-paris",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Shows Accor Arena interior with audience, valid venue photo",
+  "at": "2026-12-20T20:53:03.305Z"
  },
  "paris-khalid-it-s-always-summer-somewhere-tour\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/ROSO_-_by_Khalid_AlBusaidi.jpg": {
   "slug": "paris-khalid-it-s-always-summer-somewhere-tour",
@@ -40156,6 +40258,12 @@
   "reason": "event publish gate: Performer speaking at event, plausible hero shot",
   "at": "2026-12-09T21:00:14.271Z"
  },
+ "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg/3840px-Chinese_New_Year_Celebration_%28Singapore_2014%29.jpg": {
+  "slug": "singkawang-chinese-new-year-celebrations-indonesia-cap-go-meh",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Chinese New Year festival scene with lanterns and fireworks",
+  "at": "2026-12-20T20:55:18.662Z"
+ },
  "sisophon-big-mountain-music-village\u0001https://upload.wikimedia.org/wikipedia/commons/7/70/Big_Mountain1.jpg": {
   "slug": "sisophon-big-mountain-music-village",
   "verdict": "MISMATCH",
@@ -40945,6 +41053,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior of Australian Museum building with visible logo/signage",
   "at": "2026-09-30T14:08:53.735Z"
+ },
+ "sydney-australian-open-badminton-sathio-group-australian-open\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Friendly_match_between_Australian_and_Indonesian_badminton_players_2016.jpg/3840px-Friendly_match_between_Australian_and_Indonesian_badminton_players_2016.jpg": {
+  "slug": "sydney-australian-open-badminton-sathio-group-australian-open",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Badminton athletes posing, representative of event/sport",
+  "at": "2026-12-20T20:56:12.198Z"
  },
  "sydney-babymonster-world-tour-choom\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Ruka_and_Chiquita_20-06-2025.jpg/3840px-Ruka_and_Chiquita_20-06-2025.jpg": {
   "slug": "sydney-babymonster-world-tour-choom",
@@ -46443,6 +46557,12 @@
   "reason": "publish gate: Stained glass window, plausible interior feature of museum",
   "at": "2026-10-20T14:47:55.108Z"
  },
+ "westport-buller-gorge-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/BullerGorgeFromPlateau.JPG/3840px-BullerGorgeFromPlateau.JPG": {
+  "slug": "westport-buller-gorge-marathon",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Buller Gorge river landscape matches marathon's scenic route venue",
+  "at": "2026-12-20T20:58:40.064Z"
+ },
  "whistler-brandywine-falls-provincial-park\u0001https://upload.wikimedia.org/wikipedia/commons/4/49/BrandywineFalls_1200W.jpg": {
   "slug": "whistler-brandywine-falls-provincial-park",
   "verdict": "MATCH",
@@ -47028,6 +47148,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior view of York Minster cathedral, representative hero shot",
   "at": "2026-10-01T14:40:03.676Z"
+ },
+ "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg": {
+  "slug": "yushan-world-open-snooker",
+  "verdict": "MATCH",
+  "reason": "event publish gate: Snooker tournament venue with tables, matches this event type",
+  "at": "2026-12-20T20:53:44.158Z"
  },
  "zamboanga-city-zamboanga-hermosa-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Hermosa_Festival_of_Zamboanga.jpg/3840px-Hermosa_Festival_of_Zamboanga.jpg": {
   "slug": "zamboanga-city-zamboanga-hermosa-festival",
