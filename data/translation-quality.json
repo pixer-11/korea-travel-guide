@@ -4360,13 +4360,6 @@
   "worst": "A España le correspondió este, bloque a bloque, cada uno numerado, y aquí se volvió a montar en 1972.",
   "at": "2026-08-15T06:38:46.159Z"
  },
- "es/makassar-fort-rotterdam": {
-  "hash": "d28248cc3fe1",
-  "score": 0,
-  "registerBreak": false,
-  "worst": "",
-  "at": "2026-08-15T06:38:47.294Z"
- },
  "es/makassar-pantai-losari": {
   "hash": "7c11671fc931",
   "score": 1,
@@ -4471,13 +4464,6 @@
   "registerBreak": false,
   "worst": "El error más común de los visitantes es llegar sin reserva un viernes o sábado por la noche",
   "at": "2026-08-15T03:27:52.256Z"
- },
- "es/marina-bay-satay-by-the-bay": {
-  "hash": "16e6289a1db6",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "Aquí se come al estilo hawker, con autoservicio: primero busca un asiento libre...",
-  "at": "2026-08-15T03:27:53.720Z"
  },
  "es/marina-bay-skypark-observation-deck": {
   "hash": "cf4d01371dec",
@@ -11619,13 +11605,6 @@
   "worst": "混雑は「意外な誤算」ではなく、計画の中心に据えるべき要素です。",
   "at": "2026-08-15T02:59:59.094Z"
  },
- "ja/makassar-fort-rotterdam": {
-  "hash": "68e514f0e294",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "侵略者への抵抗を象徴するゴワ王国の象徴である海亀の形を模して配置されていたためです。",
-  "at": "2026-08-15T02:59:46.664Z"
- },
  "ja/makassar-pantai-losari": {
   "hash": "77d53557d887",
   "score": 1,
@@ -11730,13 +11709,6 @@
   "registerBreak": false,
   "worst": "3,000件を超えるレビューで評価4.8という数字は、この規模の店としては非常に強い実績であり",
   "at": "2026-08-15T03:00:08.252Z"
- },
- "ja/marina-bay-satay-by-the-bay": {
-  "hash": "0a3b9f7c74bb",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "訪問者が最もやりがちな失敗は、テーブルサービスのあるレストランのように振る舞ってしまうことです。",
-  "at": "2026-08-15T03:00:08.451Z"
  },
  "ja/marina-bay-skypark-observation-deck": {
   "hash": "cf223449d074",
@@ -14567,11 +14539,11 @@
   "at": "2026-11-23T07:44:00.892Z"
  },
  "ko/aberdeen-tin-hau-temple-aberdeen": {
-  "hash": "b0eda12a34f2",
+  "hash": "c76b1ad15540",
   "score": 1,
   "registerBreak": false,
-  "worst": "참배를 마친 뒤에는 이 사원이 자리한 입지 자체가 나머지를 채워줍니다.",
-  "at": "2026-09-16T07:58:01.317Z"
+  "worst": "이 사원은 주요 관광 동선에서 벗어나 있는 덕분에 주말 오전 러시아워를 제외하면 전정을 거의 혼자 차지할 수 있을 정도로",
+  "at": "2026-12-21T07:34:50.579Z"
  },
  "ko/abu-dhabi-3fils-abu-dhabi": {
   "hash": "c728423b8bac",
@@ -14679,11 +14651,11 @@
   "at": "2026-11-30T07:51:58.992Z"
  },
  "ko/agra-taj-terrace": {
-  "hash": "0e23be84b4b5",
+  "hash": "08cac2daed16",
   "score": 1,
   "registerBreak": false,
-  "worst": "1,150개가 넘는 리뷰에서 평점 4.8을 기록한 것만 봐도 뭔가 제대로 하고 있다는 걸 알 수 있습니다.",
-  "at": "2026-09-14T08:02:39.601Z"
+  "worst": "수많은 리뷰에서 평점 4.8을 기록한 것만 봐도 뭔가 제대로 하고 있다는 걸 알 수 있습니다.",
+  "at": "2026-12-21T07:34:51.141Z"
  },
  "ko/agra-tomb-of-akbar": {
   "hash": "ad00c9e78f8e",
@@ -14847,11 +14819,11 @@
   "at": "2026-11-30T07:52:08.717Z"
  },
  "ko/alishan-fenqihu-old-street": {
-  "hash": "2dccd9122e06",
+  "hash": "d84a3582c6d7",
   "score": 1,
   "registerBreak": false,
   "worst": "상인들은 중국어를 못하는 외국인 손님에게 익숙해서 오히려 줄이 더 빨리 줄어듭니다",
-  "at": "2026-11-29T07:55:38.336Z"
+  "at": "2026-12-21T07:34:54.931Z"
  },
  "ko/amalfi-coast-amalfi-coast": {
   "hash": "d5c81876faef",
@@ -14896,11 +14868,11 @@
   "at": "2026-11-30T07:52:05.774Z"
  },
  "ko/amritsar-the-partition-museum": {
-  "hash": "8b87293cfc06",
+  "hash": "80bd55005d49",
   "score": 1,
   "registerBreak": false,
-  "worst": "기사들도 타운 홀이라는 이름만 대면 바로 알아듣습니다",
-  "at": "2026-09-14T07:59:59.054Z"
+  "worst": "리뷰 2만 건이 넘는데도 4.6점을 유지하고 있는 만큼, 이곳은 펀자브 지역에서 꾸준히 호평받는 박물관 중 하나이며 그만큼 많은 사람이 찾습니다.",
+  "at": "2026-12-21T07:34:52.410Z"
  },
  "ko/andong-dosan-seowon": {
   "hash": "ff22b686bf7e",
@@ -14917,11 +14889,11 @@
   "at": "2026-09-14T08:03:02.606Z"
  },
  "ko/andong-hahoe-mask-museum": {
-  "hash": "ca58ab80b183",
+  "hash": "716ef20a1f0c",
   "score": 1,
   "registerBreak": false,
-  "worst": "박물관은 낙동강이 휘돌아 나가는 지점에 초가와 기와집이 어우러진 유네스코 등재 마을, 하회마을로 들어가는 길목에",
-  "at": "2026-09-17T07:58:25.974Z"
+  "worst": "박물관은 낙동강이 휘돌아 나가는 지점에 초가와 기와집이 어우러진 유네스코 등재 마을, 하회마을로 들어가는 길목에 자리하고 있어",
+  "at": "2026-12-21T07:34:52.911Z"
  },
  "ko/andong-talbing-go": {
   "hash": "edf65408236e",
@@ -14931,11 +14903,11 @@
   "at": "2026-09-21T03:36:36.196Z"
  },
  "ko/ankara-an-tkabir": {
-  "hash": "b9f29f7a90a4",
+  "hash": "4502a4880a79",
   "score": 1,
   "registerBreak": false,
-  "worst": "아느트카비르가 이렇게 많은 방문객을 끄는 곳인 만큼, 현명한 방법은 조용한 구석을 찾는 것이 아니라 방문 시간을 잘 맞추는 것입니다.",
-  "at": "2026-11-09T08:14:58.080Z"
+  "worst": "넓은 행렬로인 사자의 길(Lion Road, Aslanlı Yol)이 앞으로 뻗어 있고",
+  "at": "2026-12-21T07:34:57.528Z"
  },
  "ko/ankara-ankara-castle": {
   "hash": "598a3897c0ae",
@@ -14973,11 +14945,11 @@
   "at": "2026-09-14T14:14:41.405Z"
  },
  "ko/annecy-basilique-de-la-visitation": {
-  "hash": "4511b59eaccb",
+  "hash": "fc12bdd26a2e",
   "score": 1,
   "registerBreak": false,
-  "worst": "건축가들이 로마네스크 양식과 비잔틴 양식을 참고했기 때문에, 실제 나이보다 훨씬 오래된 듯한 분위기가 내부에 감돕니다.",
-  "at": "2026-09-21T03:36:38.058Z"
+  "worst": "어깨를 가리고 해변 복장을 피하는 등 호수에서 곧장 올라오는 경우라도 단정한 옷차림을 갖추는 것이 좋습니다.",
+  "at": "2026-12-21T07:34:54.035Z"
  },
  "ko/annecy-musee-chateau-d-annecy": {
   "hash": "a4fa245ea6e5",
@@ -14987,11 +14959,11 @@
   "at": "2026-11-30T07:52:07.954Z"
  },
  "ko/annecy-parc-animalier-de-la-grande-jeanne": {
-  "hash": "95804ac473ef",
+  "hash": "4970f5fe1b80",
   "score": 1,
   "registerBreak": false,
-  "worst": "그랑드 잔느는 야외 개방형 구조이다 보니, 피크닉 공간이 기념품 가게 옆에 어쩔 수 없이 딸려 있는 부수적인 시설이 아니라",
-  "at": "2026-11-09T08:14:58.659Z"
+  "worst": "전체적으로 보면 관광지라기보다는 사람들이 지나다닐 수 있게 열어둔, 실제로 운영 중인 알프스 소규모 농장에 가까운 느낌입니다.",
+  "at": "2026-12-21T07:34:54.306Z"
  },
  "ko/annecy-pont-des-amours": {
   "hash": "23e5602d5c57",
@@ -15015,11 +14987,11 @@
   "at": "2026-09-14T08:03:10.972Z"
  },
  "ko/antalya-hadrian-s-gate": {
-  "hash": "d9cbf1b8f808",
+  "hash": "9c9f08b6f878",
   "score": 1,
   "registerBreak": false,
-  "worst": "규모는 작아서 한 시간씩 유적 사이를 걸어 다닐 곳은 아니지만, 이곳은 안탈리아의 옛 성곽",
-  "at": "2026-09-14T08:03:11.251Z"
+  "worst": "문자 그대로의 입구이며, 바로 그 맥락 때문에 택시 창밖으로 흘끗 보고 지나칠 것이 아니라 직접 멈춰 서서 볼 가치가",
+  "at": "2026-12-21T07:34:59.665Z"
  },
  "ko/antalya-lower-duden-waterfalls": {
   "hash": "dc53b1f39c52",
@@ -15043,18 +15015,18 @@
   "at": "2026-10-05T07:59:59.601Z"
  },
  "ko/austin-blanton-museum-of-art": {
-  "hash": "f9691532b752",
+  "hash": "35a78ac96c78",
   "score": 1,
   "registerBreak": false,
-  "worst": "동과 동 사이의 동선을 버려지는 공간으로 두지 않고, 실내 컬렉션 사이사이에 조각과 녹음을 엿볼 수 있도록 설계",
-  "at": "2026-10-12T00:20:18.391Z"
+  "worst": "이 미술관이 전국적으로 독보적인 이유는 바로 라틴아메리카 컬렉션에 있습니다.",
+  "at": "2026-12-21T07:34:59.279Z"
  },
  "ko/austin-lady-bird-johnson-wildflower-center": {
-  "hash": "cbed81c91f34",
+  "hash": "1f57304bf401",
   "score": 1,
   "registerBreak": false,
-  "worst": "레이디 버드 존슨과 자생식물 보호 운동가들은 1982년 이 땅을 따로 보존하며, 텍사스의 풍경이 수입산 잔디나 수입된 물 없이도",
-  "at": "2026-09-13T08:24:58.523Z"
+  "worst": "흙과 종자은행, 그리고 279에이커에 달하는 부지를 중심으로 세워진 곳이기 때문입니다.",
+  "at": "2026-12-21T07:35:04.913Z"
  },
  "ko/austin-museum-of-the-weird": {
   "hash": "a3988be86110",
@@ -15064,11 +15036,11 @@
   "at": "2026-11-30T07:52:13.044Z"
  },
  "ko/austin-radha-madhav-dham": {
-  "hash": "a44dd1398631",
+  "hash": "ec92b56e1619",
   "score": 1,
   "registerBreak": false,
   "worst": "빠르게 사진만 찍고 지나가기보다는 천천히 한 바퀴 돌며 걷도록 조성된 산책로가 있습니다.",
-  "at": "2026-09-21T03:36:41.152Z"
+  "at": "2026-12-21T07:35:04.159Z"
  },
  "ko/austin-texas-capitol": {
   "hash": "63c46242b1d7",
@@ -15085,11 +15057,11 @@
   "at": "2026-11-30T07:52:14.070Z"
  },
  "ko/avignon-musee-calvet": {
-  "hash": "dfe577220da3",
+  "hash": "94e2daf1ddf8",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 종류의 미술관에서는 흔치 않은, 평이 좋은 철제 공예품 컬렉션",
-  "at": "2026-10-19T08:59:45.281Z"
+  "worst": "오를로주 광장 바로 서쪽의 보행자 친화적인 구역에 자리하고 있습니다.",
+  "at": "2026-12-21T07:35:09.785Z"
  },
  "ko/avignon-the-bridge-of-avignon": {
   "hash": "e4ffab477148",
@@ -15659,11 +15631,11 @@
   "at": "2026-11-30T20:39:12.949Z"
  },
  "ko/bengaluru-bengaluru-palace": {
-  "hash": "d2aca59560ad",
+  "hash": "e725b5065c9a",
   "score": 1,
   "registerBreak": false,
-  "worst": "1880년대 와디야르(Wadiyar) 왕실을 위해 지어졌고 윈저성을 의식적으로 본떠 설계된 이 궁전은...",
-  "at": "2026-09-14T15:44:05.665Z"
+  "worst": "1880년대 와디야르 왕실을 위해 지어졌고 윈저성을 의식적으로 본떠 설계된 이 궁전은",
+  "at": "2026-12-21T07:35:18.413Z"
  },
  "ko/bengaluru-lalbagh-botanical-garden": {
   "hash": "0179e9aafdd8",
@@ -15687,11 +15659,11 @@
   "at": "2026-11-30T20:39:21.549Z"
  },
  "ko/bhubaneswar-odisha-state-museum": {
-  "hash": "2da8e4f820cc",
+  "hash": "094b06f4c482",
   "score": 1,
   "registerBreak": false,
   "worst": "평일 오전 10시 개관 시각에 맞춰 도착하면, 나중에 단체 관광객과 학생 무리가 몰리기 전에 한산한 복도를 즐길 수 있는 가장 좋은 기회를 잡을 수 있습니다.",
-  "at": "2026-09-21T03:37:03.467Z"
+  "at": "2026-12-21T07:35:21.746Z"
  },
  "ko/bhubaneswar-regional-museum-of-natural-history": {
   "hash": "7efdabc13e6b",
@@ -15715,11 +15687,11 @@
   "at": "2026-11-30T20:39:23.792Z"
  },
  "ko/bilbao-guggenheim-museum-bilbao": {
-  "hash": "de199415574d",
+  "hash": "0cc3dce022b6",
   "score": 1,
   "registerBreak": false,
-  "worst": "이해하기도 전에 눈에 먼저 들어옵니다.",
-  "at": "2026-09-21T03:37:04.885Z"
+  "worst": "유럽 어느 미술관과 비교해도 손꼽힐 만큼 쾌적한 접근로입니다.",
+  "at": "2026-12-21T07:35:22.413Z"
  },
  "ko/bilbao-itsasmuseum-bilbao": {
   "hash": "43a9479f5881",
@@ -15764,39 +15736,39 @@
   "at": "2026-09-21T03:37:08.438Z"
  },
  "ko/bohol-philippine-tarsier-sanctuary": {
-  "hash": "0fba76472bac",
+  "hash": "bdc68b37aa65",
   "score": 1,
   "registerBreak": false,
   "worst": "안경원숭이는 지구상에서 가장 작은 영장류 중 하나로, 몸통은 주먹만 하고 눈은 두개골에 비해",
-  "at": "2026-09-21T03:37:10.021Z"
+  "at": "2026-12-21T07:35:22.948Z"
  },
  "ko/bologna-basilica-di-san-petronio": {
-  "hash": "36044b58589e",
+  "hash": "07252c1736c9",
   "score": 1,
   "registerBreak": false,
-  "worst": "이슬람 예언자를 지옥에 그려 넣은 이탈리아 최초의 작품 중 하나로, 2002년에는 이로 인해 미수에 그친 테러 계획이 있었고",
-  "at": "2026-11-23T07:44:25.728Z"
+  "worst": "가장 붐비는 시간: 주말, 오후 2시~3시를 제외한 시간대",
+  "at": "2026-12-21T07:35:24.810Z"
  },
  "ko/bologna-basilica-of-san-domenico": {
-  "hash": "38d8d14f07be",
+  "hash": "6626b708f9ed",
   "score": 1,
   "registerBreak": false,
-  "worst": "니콜라 피사노가 1260년대에 기단을 설계했고, 니콜로 델라르카가 1470년대에 상부의 조각 장식을 더했으며...",
-  "at": "2026-11-09T18:04:14.867Z"
+  "worst": "이곳의 방문객 흐름은 주말에 특히 여유로운 편으로, 주말에는 오전 8시부터 10시까지와 오후 7시부터 8시까지가 가장 한산하다.",
+  "at": "2026-12-21T07:35:23.480Z"
  },
  "ko/bologna-giardini-margherita": {
-  "hash": "708a05deb5bb",
+  "hash": "7d5b0b17ab6b",
   "score": 1,
   "registerBreak": false,
   "worst": "평일 오전과 이른 오후 시간대 역시 비교적 한산한 편이지만, 이에 대한 구체적인 자료는 없습니다.",
-  "at": "2026-09-21T03:37:11.606Z"
+  "at": "2026-12-21T07:35:23.983Z"
  },
  "ko/bologna-museo-per-la-memoria-di-ustica": {
-  "hash": "ab71d845fbee",
+  "hash": "0775b9a55dca",
   "score": 1,
   "registerBreak": false,
   "worst": "방문객들은 흔히 이곳을 정보 전달 위주의 여느 박물관과는 달리, 예상치 못한 감정적 경험으로 묘사합니다.",
-  "at": "2026-11-02T17:40:03.071Z"
+  "at": "2026-12-21T07:35:31.105Z"
  },
  "ko/bologna-piazza-maggiore": {
   "hash": "cd3693cfbcac",
@@ -15806,11 +15778,11 @@
   "at": "2026-09-21T04:20:25.823Z"
  },
  "ko/boracay-i-love-boracay": {
-  "hash": "0b5f4cc605f0",
+  "hash": "834b1182e617",
   "score": 1,
   "registerBreak": false,
-  "worst": "대형 나무 글자 조형물과 소박한 전망대로 이루어져 있는데, 메인 해변처럼 관광 산업에 완전히 잠식되지 않았습니다.",
-  "at": "2026-09-21T03:37:13.602Z"
+  "worst": "해변 바의 에어컨 바람이 아니라 나무 사이를 실제로 통과하는 산들바람까지 말입니다.",
+  "at": "2026-12-21T07:35:31.973Z"
  },
  "ko/boracay-willy-s-rock": {
   "hash": "f3c7b104e8eb",
@@ -15827,11 +15799,11 @@
   "at": "2026-09-21T03:37:14.031Z"
  },
  "ko/bordeaux-grosse-cloche": {
-  "hash": "5ad6253fb692",
+  "hash": "7dfeec75db79",
   "score": 1,
-  "registerBreak": false,
-  "worst": "대부분의 방문객도 바로 이 길 위에서 고개를 젖혀 올려다보는 것으로 첫 대면을 하게 됩니다.",
-  "at": "2026-10-19T09:00:35.422Z"
+  "registerBreak": true,
+  "worst": "이곳은 보르도에서 가장 많은 사람이 찾는 기념물 중 하나이다 보니, 짧은 개방 시간대는 금세 마감됩니다.",
+  "at": "2026-12-21T07:35:25.657Z"
  },
  "ko/bordeaux-jardin-public": {
   "hash": "48b16f97b5df",
@@ -15848,11 +15820,11 @@
   "at": "2026-12-14T07:50:01.435Z"
  },
  "ko/bordeaux-musee-d-aquitaine": {
-  "hash": "d7e9e1071df7",
+  "hash": "9fcfe7b5848c",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 유형의 프랑스 시립 박물관은 상설 전시가 전통적으로 무료였으나, 특별전 요금은 방문 전 최신 정보를 확인하시기 바랍니다",
-  "at": "2026-09-17T08:00:12.424Z"
+  "worst": "박물관을 제대로 감상하는 방법",
+  "at": "2026-12-21T07:35:25.396Z"
  },
  "ko/bordeaux-place-de-la-bourse": {
   "hash": "e7d10a22cab7",
@@ -15897,18 +15869,18 @@
   "at": "2026-09-21T04:20:28.632Z"
  },
  "ko/boston-museum-of-fine-arts-boston": {
-  "hash": "b3247b54888b",
+  "hash": "a9412ffc1c16",
   "score": 1,
   "registerBreak": false,
-  "worst": "보스턴 미술관은 조용히 숨겨진 명소가 아니라 보스턴 여행 코스에서 빠지지 않는 인기 명소인 만큼",
-  "at": "2026-09-21T04:20:30.944Z"
+  "worst": "더 좋은 방법은 목요일이나 금요일 밤 10시까지 이어지는 야간 개장 시간을 이용하는 것인데...",
+  "at": "2026-12-21T07:35:25.753Z"
  },
  "ko/boston-public-garden": {
-  "hash": "5afb7eabe9f9",
+  "hash": "27707b69ac56",
   "score": 1,
   "registerBreak": false,
-  "worst": "보스턴 야구 기록보다도 오래된, 보스턴의 전통이라 할 수 있습니다.",
-  "at": "2026-10-19T09:00:05.714Z"
+  "worst": "공원의 매력을 느낄 수 있는 요소는 적극적인 관광보다는 텅 빈 벤치 쪽에 가깝습니다.",
+  "at": "2026-12-21T07:35:29.221Z"
  },
  "ko/boston-the-paul-revere-house": {
   "hash": "6715623d5afc",
@@ -18822,13 +18794,6 @@
   "worst": "오에스테 공원(Parque del Oeste) 서쪽 끝, 나무숲을 지나 올라오면 갑자기 눈앞에 나타나는 광경.",
   "at": "2026-08-15T02:25:50.151Z"
  },
- "ko/makassar-fort-rotterdam": {
-  "hash": "02611941106d",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "젖은 모래 빛깔의 두꺼운 산호석 벽과, 정문 밖 번잡함과는 완전히 동떨어진 듯한 고요한 안뜰이 인상적입니다.",
-  "at": "2026-08-15T02:25:54.584Z"
- },
  "ko/makassar-pantai-losari": {
   "hash": "6236635368b0",
   "score": 1,
@@ -18926,13 +18891,6 @@
   "registerBreak": false,
   "worst": "3,000개가 넘는 리뷰에서 4.8점이라는 평점을 유지하고 있다는 것은 이 정도 규모의 업장으로서는 상당히 인상적인 수치이며",
   "at": "2026-08-15T02:26:10.759Z"
- },
- "ko/marina-bay-satay-by-the-bay": {
-  "hash": "129e7e7e0c44",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "그보다는 은밀함을 찾기보다 타이밍을 맞추는 것이 현명한 전략입니다.",
-  "at": "2026-08-15T02:26:14.332Z"
  },
  "ko/marina-bay-skypark-observation-deck": {
   "hash": "b7265b06c6a7",
@@ -25689,13 +25647,6 @@
   "worst": "这件文物与其说是博物馆里的一件展品，不如说是高哇主权至今仍在延续的象征，因此你会察觉到周围氛围有所不同",
   "at": "2026-09-14T07:59:31.777Z"
  },
- "zh/makassar-fort-rotterdam": {
-  "hash": "4e9f14b3dcfe",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "来这里,你感受到的不仅是历史,还有它独特的形状。",
-  "at": "2026-08-15T12:06:25.793Z"
- },
  "zh/makassar-pantai-losari": {
   "hash": "bd00ea4c1d80",
   "score": 1,
@@ -25793,13 +25744,6 @@
   "registerBreak": false,
   "worst": "以这样规模的场所而言，超过 3,000 条评价、4.8 分的评分是相当有力的信号，反映出的是持续稳定的口碑，而非一时的热度。",
   "at": "2026-08-15T04:03:24.195Z"
- },
- "zh/marina-bay-satay-by-the-bay": {
-  "hash": "df2d8f7fb8a9",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "这里适合多点几样、分而食之——从不同摊位各点几道菜，找一张共用的餐桌，坐在露天环境中一边用餐一边眺望远处的擎天树群。",
-  "at": "2026-08-15T04:03:26.112Z"
  },
  "zh/marina-bay-skypark-observation-deck": {
   "hash": "d2c6125969b7",
@@ -32130,11 +32074,11 @@
   "at": "2026-11-02T08:11:31.783Z"
  },
  "ko/beijing-arabica-baitasi-store": {
-  "hash": "b43b3329cada",
+  "hash": "e551264ee599",
   "score": 1,
   "registerBreak": false,
-  "worst": "이곳을 찾는 이유는 다양한 메뉴가 아닙니다. 중정에서 컵을 손에 쥔 채 오래된 벽돌 위로 햇살이 옮겨 가는 모습을 바라보는",
-  "at": "2026-11-23T07:44:22.543Z"
+  "worst": "최근 몇 년 사이 이 일대는 오래된 건물을 고쳐 쓰는 재생 공간의 작은 전시장으로 조용히 탈바꿈했습니다.",
+  "at": "2026-12-21T07:35:22.408Z"
  },
  "ko/abu-dhabi-lewis-capaldi-and-zara-larsson-abu-dhabi-gp-after-race-concert": {
   "hash": "d7f529f6d979",
@@ -32779,13 +32723,6 @@
   "registerBreak": false,
   "worst": "제노바는 한때 대표적인 해양 공화국이었고, 그 부(富)가 바로 이곳으로 상륙했습니다.",
   "at": "2026-10-12T03:40:50.331Z"
- },
- "ko/genoa-villa-durazzo-pallavicini": {
-  "hash": "56ce496dcf8a",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "특히 사진 촬영을 즐기는 사람들은 이른 시간대를 선호하는데, 인공 호수가 길이 붐비기 전 아침의 평평한 빛을 받아 아름답게 비치기 때문입니다.",
-  "at": "2026-10-12T03:40:51.327Z"
  },
  "ko/genting-highlands-chin-swee-caves-temple": {
   "hash": "909b502b8193",
@@ -33829,13 +33766,6 @@
   "registerBreak": false,
   "worst": "앙코르가 끝난 뒤 역으로 몰리는 첫 인파를 피하는 팬도 많습니다.",
   "at": "2026-10-12T09:17:35.774Z"
- },
- "ko/hong-kong-mirror-12-as-1-live-2026": {
-  "hash": "9c4b20844256",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "그래서 무대가 얼마나 잘 보이는지는 좌석 배치에 크게 좌우되며, 홍콩 콜리세움에서보다 대형 스크린의 비중이 훨씬 큽니다.",
-  "at": "2026-10-12T09:17:36.564Z"
  },
  "ko/hong-kong-prudential-hong-kong-tennis-open": {
   "hash": "110340df048d",
@@ -35230,13 +35160,6 @@
   "worst": "画面阴森，笔触却极为精细，比又一座金碧辉煌的祭坛令人难忘得多。",
   "at": "2026-10-15T10:13:53.824Z"
  },
- "es/kharkhorin-shankh-monastery": {
-  "hash": "197ae1939977",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "Supone muy poco tiempo extra a la ida o a la vuelta de la zona de Khujirt.",
-  "at": "2026-10-15T13:16:07.929Z"
- },
  "es/ulaanbaatar-mongol-art-gallery": {
   "hash": "648cdc5d8924",
   "score": 1,
@@ -35250,13 +35173,6 @@
   "registerBreak": false,
   "worst": "Según las impresiones de quienes conocen la zona, el lugar es más tranquilo de lo que su fama haría pensar",
   "at": "2026-10-15T13:16:10.400Z"
- },
- "ja/kharkhorin-shankh-monastery": {
-  "hash": "53837b5a108a",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "伝承によれば、1640年代にこの寺を創建したのはザナバザルです。",
-  "at": "2026-10-15T13:16:11.622Z"
  },
  "ja/ulaanbaatar-mongol-art-gallery": {
   "hash": "f5dce6deea8f",
@@ -35272,13 +35188,6 @@
   "worst": "交通渋滞に悩まされる首都のすぐ隣に、広大な大地が広がっていることを実感できる場所です。",
   "at": "2026-10-15T13:16:15.072Z"
  },
- "ko/kharkhorin-shankh-monastery": {
-  "hash": "84fa8b6b969c",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "박물관 전시물이 아니라 살아 있는 신앙으로서의 몽골 불교를 보고 싶은 분께 잘 맞는 곳입니다.",
-  "at": "2026-10-15T13:16:26.242Z"
- },
  "ko/ulaanbaatar-mongol-art-gallery": {
   "hash": "c47a367b811f",
   "score": 1,
@@ -35292,13 +35201,6 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-10-15T13:16:37.555Z"
- },
- "zh/kharkhorin-shankh-monastery": {
-  "hash": "ba1f6c70ba12",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "如果你想看的是活生生的蒙古佛教，而不是博物馆里的陈列品，这里再合适不过。",
-  "at": "2026-10-15T13:16:38.791Z"
  },
  "zh/ulaanbaatar-mongol-art-gallery": {
   "hash": "5966f8595117",
@@ -35797,13 +35699,6 @@
   "worst": "그래서 기념품이 정말 그 고장의 것이라고 느껴지는 독일 마켓은 이곳뿐이라고 말하는 독자도 많습니다.",
   "at": "2026-10-19T16:03:47.393Z"
  },
- "ko/edinburgh-2026-scottish-open-snooker": {
-  "hash": "7abfab8b3994",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "선수가 샷 자세를 잡고 있을 때는 아무도 움직이거나 말하지 않으며, 가방을 부스럭거리는 일도 없습니다.",
-  "at": "2026-10-19T16:03:48.687Z"
- },
  "ko/da-lat-11th-da-lat-flower-festival": {
   "hash": "023e0cedcee2",
   "score": 1,
@@ -36120,11 +36015,11 @@
   "at": "2026-10-21T07:54:19.245Z"
  },
  "ko/auckland-cornwall-park": {
-  "hash": "bb3097bab969",
+  "hash": "661089f2dffd",
   "score": 1,
   "registerBreak": false,
-  "worst": "콘월 파크는 지금도 실제로 운영되는 목장이어서 양과 소가 있는 방목지가 마웅아키에키에 / 원트리힐 비탈 위까지 이어집니다.",
-  "at": "2026-12-07T08:14:58.247Z"
+  "worst": "대부분은 공원을 한 바퀴 도는 코스로 둘러봅니다. 꼭 들러 볼 곳은 다음과 같습니다.",
+  "at": "2026-12-21T07:34:57.568Z"
  },
  "zh/auckland-auckland-art-gallery": {
   "hash": "acf660a144f5",
@@ -37126,13 +37021,6 @@
   "registerBreak": false,
   "worst": "가방 속 어떤 물건보다도 작은 접이식 우산과 물웅덩이에도 끄떡없는 신발이 쓸모 있습니다.",
   "at": "2026-11-02T17:40:25.914Z"
- },
- "ko/can-tho-can-tho-heritage-marathon": {
-  "hash": "6c4f8ee2bc62",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "도매상들은 물 위의 손님이 쉽게 알아볼 수 있도록 높은 장대 끝에 파는 농산물 견본을 매달아 둡니다.",
-  "at": "2026-11-02T17:40:22.959Z"
  },
  "ko/chivay-plaza-de-armas-de-chivay": {
   "hash": "5d6418c80680",
@@ -38850,11 +38738,11 @@
   "at": "2026-11-09T08:15:06.047Z"
  },
  "ko/bangkok-bigbang-world-tour-xx-cosmos-in-bangkok": {
-  "hash": "0b581c0bc3d1",
+  "hash": "b53513aaae00",
   "score": 1,
   "registerBreak": false,
-  "worst": "위층 관람석에서는 무대만큼이나 스크린이 중요해서, 그쪽 자리의 팬들은 쌍안경을 챙겨 오는 경우가 많습니다.",
-  "at": "2026-12-07T08:15:03.306Z"
+  "worst": "빅뱅은 이 투어보다 꼭 20년 앞선 2006년에 데뷔했습니다.",
+  "at": "2026-12-21T07:35:09.250Z"
  },
  "ko/barcelona-barcelona-half-marathon": {
   "hash": "812dfd075199",
@@ -38927,11 +38815,11 @@
   "at": "2026-11-09T18:03:52.293Z"
  },
  "ko/aswan-philae-temple": {
-  "hash": "ee9c1e953a55",
+  "hash": "a0842bcf30ac",
   "score": 1,
   "registerBreak": false,
   "worst": "이번 주 신전 운영 시간은 매일 오전 6시~오후 5시입니다.",
-  "at": "2026-12-07T08:14:53.443Z"
+  "at": "2026-12-21T07:35:00.226Z"
  },
  "ko/barcelona-mas-cara-world-tour-bad-gyal-barcelona": {
   "hash": "400fa3613df0",
@@ -39690,11 +39578,11 @@
   "at": "2026-11-15T14:59:56.727Z"
  },
  "ko/auckland-parklands-festival-2026": {
-  "hash": "ac2e3469dd0d",
+  "hash": "dc30ec5785d0",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 이름만으로도 페스티벌의 방향이 드러났습니다. 하우스와 클럽 음악이 중심이었고, 오후에 시작해 저녁까지 이어지는 하루 구성이었습니다.",
-  "at": "2026-12-07T08:14:57.995Z"
+  "worst": "이 이름만으로도 페스티벌의 방향이 드러났습니다.",
+  "at": "2026-12-21T07:34:58.400Z"
  },
  "ko/cairo-egypt-fashion-week": {
   "hash": "d6ad11981912",
@@ -39921,11 +39809,11 @@
   "at": "2026-11-25T18:11:13.839Z"
  },
  "ko/bangkok-jim-thompson-house-museum": {
-  "hash": "28288623b9cb",
+  "hash": "6ff01089778b",
   "score": 1,
   "registerBreak": false,
-  "worst": "현재 이번 주에는 매일 오전 10시~오후 5시에 문을 엽니다.",
-  "at": "2026-11-16T07:46:53.391Z"
+  "worst": "방콕의 소규모 박물관 가운데 손꼽히게 방문객이 많은 곳입니다.",
+  "at": "2026-12-21T07:35:15.526Z"
  },
  "ko/barcelona-cursa-dels-nassos-10k": {
   "hash": "45595e448c0a",
@@ -40019,11 +39907,11 @@
   "at": "2026-12-07T08:15:34.070Z"
  },
  "ko/bhubaneswar-lingaraj-temple": {
-  "hash": "d845cf0057cb",
+  "hash": "2c75170c3fb5",
   "score": 1,
   "registerBreak": false,
-  "worst": "예측상 비교적 한산한 시간은 평일과 주말 모두 오전 7시부터 8시까지입니다.",
-  "at": "2026-11-16T07:47:12.848Z"
+  "worst": "그 대신 경계 담장 바로 바깥에 높직한 전망대가 마련되어 있습니다.",
+  "at": "2026-12-21T07:35:20.413Z"
  },
  "ko/buenos-aires-slayer-buenos-aires-2026": {
   "hash": "eec4632da047",
@@ -41188,18 +41076,18 @@
   "at": "2026-11-23T07:44:15.987Z"
  },
  "ko/bangkok-white-party-bangkok-amaxon-10th-anniversary": {
-  "hash": "7291ddea0be8",
+  "hash": "0b587fe9f6b7",
   "score": 1,
   "registerBreak": false,
   "worst": "전체 일정 한가운데에 12월 31일이 끼어 있습니다.",
-  "at": "2026-11-30T20:38:57.797Z"
+  "at": "2026-12-21T07:35:11.157Z"
  },
  "ko/berlin-aespa-synk-compl-xity-world-tour-berlin": {
-  "hash": "bcd8096b1c29",
+  "hash": "89d0362d279c",
   "score": 1,
   "registerBreak": false,
-  "worst": "앞선 투어에도 'Synk: Hyper Line', 'Synk: Parallel Line'처럼 같은 'Synk'라는 이름이 붙었습니다.",
-  "at": "2026-12-07T08:15:34.462Z"
+  "worst": "티켓 가격도 이 글이 아니라 그곳에서 확인할 수 있습니다.",
+  "at": "2026-12-21T07:35:24.250Z"
  },
  "ko/benidorm-xxiii-torneo-internacional-gran-hotel-bali-chess": {
   "hash": "f9330c4528df",
@@ -41221,13 +41109,6 @@
   "registerBreak": false,
   "worst": "태민만 한 위상의 K팝 솔로 가수에게는 작은 편입니다.",
   "at": "2026-11-23T07:44:27.716Z"
- },
- "ko/bhubaneswar-hockey-india-senior-men-s-national-championships": {
-  "hash": "0e343f2e8954",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "제16회 하키 인디아 시니어 남자 전국선수권대회는 2026년 11월 일정에 부바네스와르가 개최지였습니다.",
-  "at": "2026-12-07T08:15:33.428Z"
  },
  "ko/buenos-aires-formula-1-gran-premio-de-argentina-potential-return": {
   "hash": "23eb391d96a2",
@@ -42217,11 +42098,11 @@
   "at": "2026-11-30T07:52:24.840Z"
  },
  "ko/bangkok-amazing-thailand-countdown-2027": {
-  "hash": "f12b7a4a6bdd",
+  "hash": "00844182be01",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 정도 규모의 카운트다운 행사는 누구나 관람할 수 있는 구역이 있는가 하면, 지정 관람 구역이나...",
-  "at": "2026-12-07T08:15:03.481Z"
+  "worst": "이곳에서 불꽃놀이가 유난히 돋보이는 이유도 바로 이 강변 전면 덕분입니다.",
+  "at": "2026-12-21T07:35:11.302Z"
  },
  "es/batumi-fide-world-cadet-chess-championship-2026": {
   "hash": "e5d202e4fe2a",
@@ -42301,11 +42182,11 @@
   "at": "2026-12-14T07:49:51.432Z"
  },
  "ko/barcelona-premier-padel-tour-finals": {
-  "hash": "90d218236438",
+  "hash": "a4b4212ef59b",
   "score": 1,
   "registerBreak": false,
-  "worst": "낮게 휘어진 지붕은 강철 스페이스 프레임 구조로, 지상에서 먼저 조립한 뒤 들어 올려 자리를 잡았습니다.",
-  "at": "2026-12-07T08:15:20.653Z"
+  "worst": "내부에는 가파른 그릇 모양의 관중석이 경기장 바닥을 에워싸고 있습니다.",
+  "at": "2026-12-21T07:35:12.124Z"
  },
  "ko/bengaluru-bengaluru-open-atp-125": {
   "hash": "59a6c8a8aacb",
@@ -42903,11 +42784,11 @@
   "at": "2026-12-07T08:14:27.251Z"
  },
  "ko/barra-macau-tower-convention-and-entertainment-center": {
-  "hash": "644ab3e435df",
+  "hash": "43b7f294a170",
   "score": 1,
   "registerBreak": false,
-  "worst": "현재 센터에 안내된 이번 주 운영 시간은 매일 오전 10:00~오후 8:00입니다.",
-  "at": "2026-12-07T08:14:34.401Z"
+  "worst": "다음 몇 가지를 알아 두면 도움이 됩니다.",
+  "at": "2026-12-21T07:35:12.018Z"
  },
  "ko/guanajuato-mirador-hacia-el-pipila": {
   "hash": "c0756dd3e3a1",
@@ -42973,11 +42854,11 @@
   "at": "2026-12-07T08:14:57.733Z"
  },
  "ko/bangkok-iu-world-tour-concert": {
-  "hash": "61405c17a01a",
+  "hash": "cd22591d575a",
   "score": 1,
   "registerBreak": false,
   "worst": "플로어 구역은 무대와 가장 가깝습니다. 하지만 무대를 올려다보는 각도라서 스크린의 도움을 많이 받게 됩니다.",
-  "at": "2026-12-07T08:15:05.188Z"
+  "at": "2026-12-21T07:35:07.311Z"
  },
  "ko/bangkok-park-jinyoung-got7-concert": {
   "hash": "97664fab9822",
@@ -43022,11 +42903,11 @@
   "at": "2026-12-07T08:15:27.976Z"
  },
  "ko/beijing-jiang-dunhao-you-re-here-concert-beijing": {
-  "hash": "153717e50af4",
+  "hash": "e49f666162e9",
   "score": 1,
   "registerBreak": false,
-  "worst": "스크린숏이나 사본으로 버티는 것은 굳이 감수할 필요가 없는 위험입니다.",
-  "at": "2026-12-07T08:15:28.845Z"
+  "worst": "이런 분위기는 장둔하오의 공연과 잘 어울립니다. 그는 열성적인 팬층을 거느린 중국의 싱어송라이터이고...",
+  "at": "2026-12-21T07:35:13.144Z"
  },
  "ko/berlin-gendarmenmarkt-christmas-market-berlin": {
   "hash": "c692db080c31",
@@ -43239,18 +43120,18 @@
   "at": "2026-12-09T07:43:43.137Z"
  },
  "ko/aguas-calientes-manco-capac-square": {
-  "hash": "00d09446cfe1",
+  "hash": "a95f5b1fe4a4",
   "score": 1,
   "registerBreak": false,
-  "worst": "광장 가장자리에 늘어선 식당의 차양 말고는 비를 피할 곳이 거의 없으니 가벼운 방수 재킷을 챙기시기 바랍니다.",
-  "at": "2026-12-09T07:43:44.355Z"
+  "worst": "한쪽 팔을 높이 치켜든 모습입니다. 그런데 광장 이름은 잉카 왕조를 세운 전설 속 인물 만코 카팍에게서 따왔습니다.",
+  "at": "2026-12-21T07:34:55.167Z"
  },
  "ko/aswan-dock-sabena": {
-  "hash": "d0b6a1f15965",
+  "hash": "e30ecbbd1996",
   "score": 1,
   "registerBreak": false,
-  "worst": "구글에는 도크 사베나가 24시간 운영한다고 나와 있지만, 정작 중요한 것은 사람이 가장 적은 시간대입니다.",
-  "at": "2026-12-09T07:43:45.553Z"
+  "worst": "이만큼 남쪽에 있다 보니 시내보다 아스완의 주요 명소 몇 곳에 더 가깝습니다.",
+  "at": "2026-12-21T07:34:55.868Z"
  },
  "ko/franz-josef-minnehaha-walk": {
   "hash": "aa11cbe91895",
@@ -43799,11 +43680,11 @@
   "at": "2026-12-14T07:49:32.640Z"
  },
  "ko/alanya-eurohockey-indoor-u21-championship-ii-men": {
-  "hash": "740c2afb567e",
-  "score": 0,
+  "hash": "ed0266189b46",
+  "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-14T07:49:32.960Z"
+  "worst": "히트 금지. 선수들은 스틱을 휘둘러 치지 않고 공을 밀거나 떠 올립니다.",
+  "at": "2026-12-21T07:34:51.632Z"
  },
  "ko/adana-world-rak-festival": {
   "hash": "b6d49868972c",
@@ -43853,13 +43734,6 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-14T07:49:37.462Z"
- },
- "ko/arlington-bts-world-tour-arlington": {
-  "hash": "a6bf431e20ae",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "알링턴 단골들은 AT&T 스타디움 행사가 있는 밤을 미리 풀어 두는 동선 퍼즐처럼 여깁니다.",
-  "at": "2026-12-14T07:49:38.270Z"
  },
  "ko/auckland-christmas-in-the-park-auckland": {
   "hash": "bfbd2ee944db",
@@ -43911,11 +43785,11 @@
   "at": "2026-12-14T07:49:41.219Z"
  },
  "ko/auckland-dinosaur-jr-auckland": {
-  "hash": "30549ec8ad5a",
+  "hash": "270f8d7ada48",
   "score": 1,
   "registerBreak": false,
-  "worst": "입구에서 직원이 스캔하는 티켓과 일치하는 정보는 티켓마스터 공식 페이지에 있는 것입니다.",
-  "at": "2026-12-14T07:49:45.308Z"
+  "worst": "차량 공유 서비스는 광장 안으로 들어가려 애쓰기보다 퀸 스트리트나 웰즐리 스트리트에서 내리는 편이 빨라서, 보통 그렇게 내립니다.",
+  "at": "2026-12-21T07:35:04.283Z"
  },
  "ko/bangkok-view-rooftop-bangkok": {
   "hash": "5555a4e33032",
@@ -43925,11 +43799,11 @@
   "at": "2026-12-14T07:49:45.987Z"
  },
  "ko/barcelona-aespa-synk-compl-xity-world-tour-barcelona": {
-  "hash": "a6d7100dcab2",
+  "hash": "7bd51e311c3e",
   "score": 1,
   "registerBreak": false,
   "worst": "그래서 카탈루냐는 물론 마드리드, 발렌시아, 포르투갈, 프랑스 남부의 팬들까지 모두 이 경기장으로 모여듭니다.",
-  "at": "2026-12-14T07:49:46.486Z"
+  "at": "2026-12-21T07:35:12.037Z"
  },
  "ko/barcelona-la-rambla": {
   "hash": "7b4dd5189c2a",
@@ -43981,11 +43855,11 @@
   "at": "2026-12-14T07:49:59.247Z"
  },
  "ko/bolzano-boclassic-bolzano-new-year-s-eve-run": {
-  "hash": "795322f75278",
+  "hash": "c91e879d74db",
   "score": 0,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-14T07:50:00.739Z"
+  "at": "2026-12-21T07:35:24.704Z"
  },
  "ko/buenos-aires-arteba-2026": {
   "hash": "53c787fe779a",
@@ -44455,5 +44329,145 @@
   "registerBreak": false,
   "worst": "这类安排往往既吸引阿联酋本地歌迷，也吸引专程为此安排行程的游客。",
   "at": "2026-12-20T07:41:28.172Z"
+ },
+ "es/daegu-ayang-railroad": {
+  "hash": "2d889d76e74a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Procure no ir un fin de semana entre 3pm y 11pm.",
+  "at": "2026-12-21T07:34:30.964Z"
+ },
+ "es/naoshima-naoshima-pavilion": {
+  "hash": "8c2dc00494b1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Google indica que el pabellón abre las 24 horas.",
+  "at": "2026-12-21T07:34:35.667Z"
+ },
+ "ja/daegu-ayang-railroad": {
+  "hash": "06111446dc63",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この時間は低い朝日が川面を照らし、観光客よりも川沿いをジョギングする人のほうが多いくらいです。",
+  "at": "2026-12-21T07:34:36.655Z"
+ },
+ "ja/naoshima-naoshima-pavilion": {
+  "hash": "70be72cfb06a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "週末の午後8時〜11時は混み合うことが多いため、ひとりでゆっくり楽しみたい方には向きません。",
+  "at": "2026-12-21T07:34:37.559Z"
+ },
+ "ko/daegu-ayang-railroad": {
+  "hash": "d3f258160acb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "어디까지나 다리를 건너는 산책이니 박물관 같은 볼거리를 기대하지는 마시기 바랍니다.",
+  "at": "2026-12-21T07:34:38.530Z"
+ },
+ "ko/naoshima-naoshima-pavilion": {
+  "hash": "e5d25325cf56",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "페리에서 쏟아져 나온 인파가 바로 근처에서 내리지만, 그중 상당수는 곧장 버스로 향하기 때문입니다.",
+  "at": "2026-12-21T07:34:45.537Z"
+ },
+ "zh/daegu-ayang-railroad": {
+  "hash": "155c06bb6300",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "据谷歌地图目前显示，这座桥24小时开放。",
+  "at": "2026-12-21T07:34:46.329Z"
+ },
+ "zh/naoshima-naoshima-pavilion": {
+  "hash": "03977f50ca1e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周末人最少的时段一般是早上7点至9点和上午11点至下午4点。",
+  "at": "2026-12-21T07:34:47.121Z"
+ },
+ "ko/abu-dhabi-idex-navdex-2027": {
+  "hash": "67d8d569888f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "같은 부지에 서 있는 이 건물은 택시 기사 대부분이 아는 랜드마크입니다.",
+  "at": "2026-12-21T07:34:50.320Z"
+ },
+ "ko/abu-dhabi-iifa-awards-2027": {
+  "hash": "cd76e07fc036",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "출연진과 가격 모두 믿을 만한 출처는 주최 측뿐이므로, 이 가이드에서는 어느 쪽도 다루지 않습니다.",
+  "at": "2026-12-21T07:34:50.560Z"
+ },
+ "ko/abu-dhabi-world-future-energy-summit-2027": {
+  "hash": "6b071d49d6d0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "서밋은 오래전부터 매년 1월 아부다비 지속가능성 주간과 같은 시기에 함께 이어져 왔기 때문에",
+  "at": "2026-12-21T07:34:53.026Z"
+ },
+ "ko/auckland-auckland-folk-festival": {
+  "hash": "fca26e3b56c9",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-21T07:34:56.502Z"
+ },
+ "ko/bangkok-blue-25th-anniversary-tour-bangkok": {
+  "hash": "87b7600d8e03",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "엠 디스트릭트의 세 쇼핑몰마다 레스토랑 층과 푸드홀이 있어 태국, 일본, 서양 체인점을 두루 만날 수 있습니다.",
+  "at": "2026-12-21T07:35:06.237Z"
+ },
+ "ko/bangkok-vct-pacific-kickoff-2027": {
+  "hash": "b3817f6892a7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "방콕 e스포츠 대회를 찾는 팬들은 보통 현지 방식대로 음식값과 굿즈값을 치릅니다.",
+  "at": "2026-12-21T07:35:10.319Z"
+ },
+ "ko/bangkok-vijit-chao-phraya-2026": {
+  "hash": "f2514a1ac112",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "달력을 기준으로 짐작하면 주말 밤에는 평일 밤보다 현지 가족 관람객이 더 많이 몰렸습니다.",
+  "at": "2026-12-21T07:35:10.821Z"
+ },
+ "ko/bandung-tahura-trail-running-race": {
+  "hash": "8ba95a76d412",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "진흙투성이가 된 다리에는 반둥의 한 끼가 제격입니다.",
+  "at": "2026-12-21T07:35:10.982Z"
+ },
+ "ko/barcelona-jay-wheeler-concert": {
+  "hash": "e2c12296ca21",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "제이 휠러의 팔라우 산트 조르디 공연 일정은 2026년 12월 19일 토요일이었습니다.",
+  "at": "2026-12-21T07:35:18.284Z"
+ },
+ "ko/belfast-the-dome": {
+  "hash": "f68b42b70dd6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "사진을 찍을 때는 유리에서 떨어져 서지 말고 바짝 다가서야 반사가 생기지 않습니다.",
+  "at": "2026-12-21T07:35:18.372Z"
+ },
+ "ko/berlin-sixdays-berlin-berlin-six-day-race": {
+  "hash": "b673bd1c1286",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "단골 관중이 흔히 하는 몇 가지를 소개합니다.",
+  "at": "2026-12-21T07:35:19.420Z"
+ },
+ "ko/berlin-grune-woche-green-week-berlin": {
+  "hash": "5c9cb493ff96",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "평일, 특히 주중에는 대체로 여유가 있는 편입니다.",
+  "at": "2026-12-21T07:35:21.278Z"
  }
 }

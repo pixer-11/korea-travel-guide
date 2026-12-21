@@ -2,89 +2,89 @@
 lang: es
 slug: taipei-taipei-marathon
 srcHash: '165f7501b4c0'
-title: 'Maratón de Taipéi: fechas, inscripción y recorrido (Taipéi)'
-description: El Maratón de Taipéi se celebra el 20 de diciembre de 2026. La salida está en la Plaza del Ayuntamiento de Taipéi, en el distrito de Xinyi, y la meta en el Estadio Municipal de Taipéi, en la avenida Nanjing East Road.
-quickAnswer: 'El Maratón de Taipéi se celebra el 20 de diciembre de 2026. La salida está en la Plaza del Ayuntamiento de Taipéi (Taipei City Hall Plaza), en el distrito de Xinyi, y la meta en el Estadio Municipal de Taipéi (Taipei Municipal Stadium), en la avenida Nanjing East Road. La prueba cuenta con la Etiqueta de Oro de World Athletics y ofrece dos distancias: maratón y media maratón. No se venden entradas para el público. Lo que existe es la inscripción de los corredores, que se hace en la web oficial del organizador.'
+title: 'Maratón de Taipéi: fechas, entradas y sede (Taipéi)'
+description: El Maratón de Taipéi tenía como fecha anunciada el 20 de diciembre de 2026. La salida estaba en la Plaza del Ayuntamiento de Taipéi, en el distrito de Xinyi, y la meta, en el Estadio Municipal de Taipéi, sobre la avenida Nanjing Este.
+quickAnswer: 'La fecha anunciada para el Maratón de Taipéi era el 20 de diciembre de 2026. La salida se situaba en la Plaza del Ayuntamiento de Taipéi (Taipei City Hall Plaza), en el distrito de Xinyi, y la llegada, en el Estadio Municipal de Taipéi (Taipei Municipal Stadium), sobre la avenida Nanjing Este (Nanjing East Road). La prueba contaba con la Etiqueta de Oro de World Athletics e incluía un maratón y un medio maratón. No había entradas para el público: la participación se gestionaba mediante la inscripción en el sitio oficial del organizador.'
 faq:
-  - q: ¿Cuándo es el Maratón de Taipéi en 2026?
-    a: La edición de 2026 se celebra el 20 de diciembre de 2026. Los horarios de salida del maratón y de la media maratón se publican en la web oficial del organizador.
-  - q: ¿Dónde están la salida y la meta del Maratón de Taipéi?
-    a: La salida se da en la Plaza del Ayuntamiento de Taipéi, en el distrito de Xinyi, junto a la estación Taipei City Hall de la Línea Azul. La meta está en el Estadio Municipal de Taipéi, en Nanjing East Road, al lado de la estación Taipei Arena de la Línea Verde.
-  - q: ¿Hace falta entrada para ver la carrera?
-    a: No. El público anima desde las aceras a lo largo del recorrido cerrado al tráfico. Solo los corredores tienen que inscribirse, y la inscripción se tramita en la web oficial del Maratón de Taipéi.
-  - q: ¿Qué tiempo suele hacer el día de la carrera?
-    a: En diciembre, Taipéi suele estar fresca y con el cielo a menudo encapotado, y a veces cae llovizna. Son buenas condiciones para correr, pero la espera en la salida puede resultar fría, así que muchos corredores llevan una prenda desechable.
-  - q: ¿Se puede beber agua en el metro después de la carrera?
-    a: No. Está prohibido comer y beber dentro del recinto de pago del metro y en los trenes, y la norma incluye el agua y los geles. Como se multa a quien la incumple, los corredores suelen terminarse la bebida antes de cruzar los tornos.
+  - q: ¿Cuándo era el Maratón de Taipéi de 2026?
+    a: La edición de 2026 tenía como fecha el 20 de diciembre de 2026. Los horarios de salida del maratón y del medio maratón figuraban en el sitio oficial del organizador.
+  - q: ¿Dónde estaban la salida y la meta del Maratón de Taipéi?
+    a: La salida estaba en la Plaza del Ayuntamiento de Taipéi, en el distrito de Xinyi, junto a la estación Taipei City Hall de la Línea Azul. La meta se encontraba en el Estadio Municipal de Taipéi, sobre la avenida Nanjing Este, al lado de la estación Taipei Arena de la Línea Verde.
+  - q: ¿Necesitaba entrada el público para ver la carrera?
+    a: No. Los aficionados seguían la prueba desde los márgenes del recorrido, cerrado al tráfico. Solo los corredores debían inscribirse, y la inscripción se tramitaba a través del sitio oficial del Maratón de Taipéi.
+  - q: ¿Qué tiempo solía hacer el día de la carrera?
+    a: En diciembre, Taipéi suele tener un clima fresco y cielos a menudo cubiertos, a veces con llovizna. Son condiciones generalmente buenas para correr, aunque la espera en la salida puede resultar fría; por eso muchos corredores llevaban una prenda desechable encima.
+  - q: ¿Se podía beber agua en el MRT después de la carrera?
+    a: No. En la zona de pago del MRT y dentro de los trenes está prohibido comer y beber, incluidos el agua y los geles. Como la infracción se sanciona con multa, los corredores solían terminar sus bebidas antes de cruzar los torniquetes.
 ---
 
 ## Dos plazas y una larga mañana
 
-El Maratón de Taipéi tiene la salida y la meta en lugares distintos. Se sale de la Plaza del Ayuntamiento de Taipéi (Taipei City Hall Plaza), la amplia explanada pavimentada que se abre ante la sede del gobierno municipal, en el distrito de Xinyi. Se llega al Estadio Municipal de Taipéi (Taipei Municipal Stadium), la pista de atletismo contigua al Taipei Arena, en el distrito de Songshan.
+El Maratón de Taipéi transcurría de un punto a otro de la ciudad. La salida se daba en la Plaza del Ayuntamiento de Taipéi (Taipei City Hall Plaza), la amplia explanada pavimentada que se extiende ante la sede del gobierno municipal, en el distrito de Xinyi. La meta estaba en el Estadio Municipal de Taipéi (Taipei Municipal Stadium), el recinto de atletismo contiguo al Taipei Arena, en el distrito de Songshan.
 
-La edición de 2026 está prevista para el 20 de diciembre de 2026 y ofrece dos distancias: maratón y media maratón. La prueba cuenta con la Etiqueta de Oro de World Athletics, lo que la sitúa entre las carreras en ruta más destacadas de Asia en cuanto a medición del recorrido, cronometraje y nivel de la élite participante.
+Para la edición de 2026 se había fijado el 20 de diciembre de 2026, con un maratón y un medio maratón en el programa. La carrera ostentaba la Etiqueta de Oro de World Athletics, distintivo que la situaba entre las pruebas en ruta más destacadas de Asia en cuanto a medición del recorrido, cronometraje y nivel del pelotón de élite.
 
-Para el público, el escenario es la ciudad entera. No hay accesos controlados ni entradas. Basta con colocarse en cualquier punto de las calles cortadas al tráfico.
+Para el público, el escenario era la propia ciudad. No había accesos controlados ni entradas: los aficionados se apostaban donde quisieran a lo largo de las calles cortadas.
 
 ## Cómo llegar a la salida en Xinyi
 
-La Plaza del Ayuntamiento queda justo encima del metro. La parada más cercana es la estación Taipei City Hall, en la Línea Azul (Bannan). También se puede bajar en la estación Taipei 101/World Trade Center, de la Línea Roja (Tamsui–Xinyi), que está a poca distancia a pie hacia el sur.
+La Plaza del Ayuntamiento se encuentra justo encima del metro. La parada más cercana es la estación Taipei City Hall, en la Línea Azul (Bannan). Un poco más al sur, a pocos minutos a pie, queda la estación Taipei 101/World Trade Center, de la Línea Roja (Tamsui–Xinyi).
 
-La mañana de la carrera se corta el tráfico en las calles de alrededor, de modo que ni los taxis ni los VTC pueden dejarle en la línea de salida. La mayoría de los corredores llegan en metro o caminando desde los hoteles de Xinyi y de Zhongxiao East Road. Para orientarse basta con mirar al horizonte: el Taipei 101 se alza a pocas manzanas del cajón de salida.
+La mañana de la carrera, las calles de los alrededores se cerraban al tráfico, de modo que ni los taxis ni los vehículos de alquiler con conductor podían acercarse a la línea de salida. La mayoría de los corredores llegaba en MRT o caminando desde los hoteles de Xinyi y de la avenida Zhongxiao Este (Zhongxiao East Road). Orientarse no tenía misterio: el Taipei 101 se alza a pocas manzanas del cajón de salida.
 
-Quienes quieren ir andando a la salida suelen alojarse en Xinyi o en los alrededores de Zhongxiao Dunhua, una zona que la Línea Azul recorre en línea recta.
+Quienes preferían ir andando a la salida solían alojarse en Xinyi o en las inmediaciones de Zhongxiao Dunhua, una zona que la Línea Azul recorre en línea recta.
 
-## La meta en Nanjing East Road
+## La llegada en la avenida Nanjing Este
 
-La meta está dentro del Estadio Municipal de Taipéi, así que el último tramo consiste en dar una vuelta a una auténtica pista de atletismo. A la salida le espera Nanjing East Road, una avenida comercial flanqueada por torres de oficinas, con pequeños restaurantes en las calles laterales.
+La meta se situaba dentro del Estadio Municipal de Taipéi, así que el último tramo consistía en una vuelta a una auténtica pista de atletismo. A la salida del estadio aparece la avenida Nanjing Este, una arteria comercial flanqueada por torres de oficinas y con pequeños locales de comida en las calles laterales.
 
-Marcharse de allí no tiene complicación:
+Marcharse de allí resultaba sencillo:
 
-- **Estación Taipei Arena** (Línea Verde, Songshan–Xindian): se encuentra al lado mismo del estadio.
-- **Estación Nanjing Fuxing** (líneas Verde y Marrón): queda a un corto paseo hacia el oeste y tiene correspondencia con la Línea Wenhu.
-- Desde cualquiera de las dos, Zhongxiao Fuxing está a una parada en la Línea Marrón. Allí se hace transbordo a la Línea Azul para volver hacia Xinyi.
+- **Estación Taipei Arena** (Línea Verde, Songshan–Xindian), pegada al estadio.
+- **Estación Nanjing Fuxing** (líneas Verde y Marrón), a un corto paseo hacia el oeste, con conexión con la Línea Wenhu.
+- Desde cualquiera de las dos, Zhongxiao Fuxing está a una sola parada por la Línea Marrón; allí se hace transbordo a la Línea Azul para volver hacia Xinyi.
 
-Como la salida y la meta están en distritos diferentes, quienes quieren ver ambas suelen desplazarse en metro de una a otra. Las separan apenas unos kilómetros.
+Como la salida y la meta se encontraban en distritos distintos, los aficionados que querían presenciar ambas solían desplazarse en MRT de una a otra. Entre los dos puntos apenas hay unos pocos kilómetros.
 
 ## Correr en el diciembre de Taipéi
 
-Muchos corredores eligen esta prueba precisamente por el clima de diciembre. Frente a los veranos húmedos de la ciudad, el invierno de Taipéi es suave. Los días suelen ser frescos y a menudo nublados, a veces húmedos o con llovizna, pero no hay que preocuparse por la nieve ni por las heladas.
+Para muchos corredores, el clima de diciembre era precisamente el motivo para elegir esta prueba. El invierno de Taipéi es suave si se compara con sus veranos húmedos. Los días suelen ser frescos, a menudo nublados y en ocasiones húmedos o con llovizna, sin nieve ni heladas que tener en cuenta.
 
-La mayoría de los años, eso se traduce en buenas condiciones para un maratón. También significa una espera fría y húmeda en la salida de madrugada. Es habitual presentarse con una prenda desechable o una bolsa de basura encima de la ropa de carrera y quitársela ya en el cajón.
+La mayoría de los años, eso se traduce en buenas condiciones para un maratón, aunque también en una espera fría y húmeda en la salida a primera hora. Era habitual que los corredores llegaran con una prenda desechable o una bolsa de basura sobre la equipación y se deshicieran de ella ya en el cajón.
 
-El público que pasa horas junto al recorrido suele llevar un chubasquero ligero. Si el cielo se pone gris, en cualquier tienda de conveniencia venden paraguas plegables.
+El público que pasaba horas junto al recorrido solía llevar un chubasquero ligero. Y si el cielo se encapotaba, en cualquier tienda de conveniencia se encuentra un paraguas plegable.
 
 ## Inscripciones, dorsales y dónde consultar los detalles
 
-Se trata de un evento de participación, así que aquí hablar de «entradas» equivale a hablar de inscripción. En la web oficial del Maratón de Taipéi figuran la información de inscripción, las categorías y el programa del día de la carrera. Allí se fijan también los horarios de salida, los tiempos de corte y las cuotas. No los reproducimos porque cambian de un año a otro.
+Al tratarse de una prueba de participación, hablar de «entradas» equivalía aquí a hablar de inscripción. El sitio oficial del Maratón de Taipéi recogía la información sobre la inscripción, las categorías y el programa del día de la carrera. Allí se fijaban los horarios de salida, los tiempos de corte y las cuotas, datos que no reproducimos porque varían de un año a otro.
 
-Los participantes internacionales suelen recoger la bolsa del corredor en una feria previa que se celebra los días anteriores a la prueba. Lo normal es que se pida el pasaporte o un documento de identidad. Las condiciones de recogida de cada edición se detallan en la web del organizador.
+Los participantes internacionales solían recoger su bolsa del corredor en una feria previa celebrada los días anteriores a la prueba, y para ello normalmente se exigía pasaporte o documento de identidad. El sitio del organizador detallaba el procedimiento de recogida de cada edición.
 
-Al tener Etiqueta de Oro, la carrera atrae además a corredores de élite. Estos parten en primera línea, de modo que los cabezas de carrera ya llevan un buen trecho recorrido cuando las oleadas populares todavía están cruzando la línea de salida.
+Una carrera con Etiqueta de Oro atrae, además, a un pelotón de élite. Los atletas de élite tomaban la salida en cabeza, por lo que los primeros ya habían avanzado un buen trecho cuando las oleadas populares todavía cruzaban la línea de salida.
 
-## Ánimos desde la acera y la norma del agua en el metro
+## «Jiayou» desde la acera y la norma del agua en el MRT
 
-El público de Taipéi anima en mandarín. La palabra que oirá a lo largo de todo el recorrido es **jiāyóu** (加油), que literalmente significa «echa aceite». Grítesela a cualquier corredor y se sentirá uno más. En chino, la carrera se llama 臺北馬拉松 (Táiběi Mǎlāsōng), algo útil a la hora de preguntar cómo llegar.
+El público de Taipéi anima en mandarín. La palabra que se oía a lo largo de todo el recorrido era **jiāyóu** (加油), que significa literalmente «echa aceite». Gritársela a cualquier corredor bastaba para sumarse al ambiente. En chino, la carrera se llama 臺北馬拉松 (Táiběi Mǎlāsōng), un dato práctico a la hora de pedir indicaciones.
 
-Conviene tener presentes algunas costumbres locales el día de la carrera:
+Algunas costumbres locales tenían importancia el día de la carrera:
 
-- **Prohibido comer y beber en el recinto de pago del metro.** La norma rige desde los tornos hacia dentro y también en los trenes, e incluye el agua, las bebidas isotónicas, los geles y el chicle. Su incumplimiento se multa, por lo que los corredores suelen terminarse la bebida de recuperación antes de cruzar los tornos.
-- **Pague con la EasyCard.** Esta tarjeta recargable sirve para el metro y el autobús, y también se acepta en 7-Eleven y FamilyMart.
-- **Tras la meta, las tiendas de conveniencia hacen de avituallamiento.** En casi todas las manzanas de los alrededores de Nanjing East Road venden huevos cocidos en té calientes, onigiri, leche de soja y bebidas con electrolitos.
-- **No se dejan propinas.** En Taiwán no las esperan ni los restaurantes, ni los taxis, ni las cafeterías.
-- **En las escaleras mecánicas del metro, colóquese a la derecha.** El lado izquierdo se deja libre para quien quiera subir andando, por cansadas que estén las piernas.
+- **Prohibido comer y beber en la zona de pago del MRT.** La norma abarca el agua, las bebidas isotónicas, los geles y el chicle, desde los torniquetes hacia dentro y también en los trenes, y su incumplimiento se multa. Los corredores solían terminar sus bebidas de recuperación antes de cruzar los torniquetes.
+- **Pago con EasyCard.** Esta tarjeta recargable sirve para el MRT y los autobuses, y también se acepta en 7-Eleven y FamilyMart.
+- **Las tiendas de conveniencia, avituallamiento tras la meta.** En casi todas las manzanas en torno a la avenida Nanjing Este se venden huevos cocidos en té calientes, bolas de arroz, leche de soja y bebidas con electrolitos.
+- **Sin propinas.** En Taiwán no se esperan ni en restaurantes ni en taxis ni en cafeterías.
+- **A la derecha en las escaleras mecánicas del MRT.** El lado izquierdo se deja libre para quien camina, aunque se tengan las piernas cansadas.
 
-Cuando las estaciones próximas a la meta se llenan, mucha gente camina unas manzanas hasta la siguiente parada de la línea.
+Cuando las estaciones próximas a la meta se llenaban, mucha gente caminaba unas manzanas hasta la siguiente parada de la línea.
 
 ## Del fin de semana de carrera a un viaje por Taipéi
 
-Desde la zona de salida es fácil hacer turismo sin alejarse mucho. Desde la Plaza del Ayuntamiento se llega a pie a estos lugares:
+La zona de salida queda cerca de numerosos atractivos fáciles de visitar. Desde la Plaza del Ayuntamiento se llega a pie a:
 
-- **El Taipei 101**, con su mirador y el centro comercial que ocupa su base.
-- **La Montaña del Elefante (Xiangshan)**, un sendero de escaleras corto y empinado que ofrece la clásica vista sobre el 101. Solo con las piernas frescas.
-- **El Parque Cultural y Creativo de Songshan**, una antigua fábrica de tabaco reconvertida en espacio de diseño y exposiciones.
-- **El Memorial Sun Yat-sen**, a una parada hacia el oeste en la Línea Azul.
+- **Taipei 101**, con su mirador y el centro comercial que ocupa su base.
+- **Montaña del Elefante (Xiangshan)**, un sendero de escaleras corto y empinado que ofrece la vista clásica sobre el 101. Solo apto para piernas descansadas.
+- **Parque Cultural y Creativo de Songshan**, una antigua fábrica de tabaco reconvertida en espacio de diseño y exposiciones.
+- **Memorial Sun Yat-sen**, a una parada hacia el oeste por la Línea Azul.
 
-En el lado de la meta, el mercado nocturno de Raohe, en Songshan, es la opción evidente para la comida de después de la carrera. Su especialidad más famosa son los bollos de pimienta negra, que se cuecen pegados a las paredes de un horno de barro en la puerta oriental del mercado, junto al templo Ciyou. La estación Songshan, de la Línea Verde, le deja en uno de los extremos del mercado.
+Del lado de la meta, el mercado nocturno de la calle Raohe (Raohe Street Night Market), en Songshan, era la opción evidente para la comida de después de la carrera. Su especialidad más famosa son los bollos de pimienta negra, que se hornean pegados a las paredes de un horno de barro junto a la puerta oriental del mercado, al lado del templo Ciyou. La estación Songshan, de la Línea Verde, desemboca en uno de sus extremos.
 
-Si le sobra un día después de la carrera, tome el metro hasta Beitou. Un baño en sus aguas termales es la recompensa que merecen 42 kilómetros de asfalto taipeiano.
+A quien le sobraba un día después de la carrera, el MRT lo llevaba hasta Beitou, donde un baño en las aguas termales era la recompensa idónea tras 42 kilómetros de asfalto taipeiano.

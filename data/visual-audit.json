@@ -10673,6 +10673,12 @@
   "reason": "Giant hands sculpture, not a coffee venue",
   "at": "2026-07-25T02:42:21.984Z"
  },
+ "daegu-ayang-railroad\u0001https://fastly.4sqi.net/img/general/original/1386782963_i_ExKu0OpI2rx0vW52OpoCIFmp-arcLMSSn4AWmsWws.jpg": {
+  "slug": "daegu-ayang-railroad",
+  "verdict": "MATCH",
+  "reason": "publish gate: Night view of railroad bridge over river in Daegu",
+  "at": "2026-12-21T07:27:48.144Z"
+ },
  "daegu-daegu-83-tower\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Daegu_Banner_Lantern_Festival.jpg/1920px-Daegu_Banner_Lantern_Festival.jpg": {
   "slug": "daegu-daegu-83-tower",
   "verdict": "MATCH",
@@ -29311,6 +29317,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior view of modern concrete museum building, representative",
   "at": "2026-10-12T07:07:46.878Z"
+ },
+ "naoshima-naoshima-pavilion\u0001https://fastly.4sqi.net/img/general/original/11005905_6N3W14w7EnkhxRGt58RKQBPWPnDFUBQzwdeJhY8t50I.jpg": {
+  "slug": "naoshima-naoshima-pavilion",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows mesh pavilion structure with sky and landscape view",
+  "at": "2026-12-21T07:27:48.206Z"
  },
  "nape-flora-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Flora_Garden_03.jpg/1920px-Flora_Garden_03.jpg": {
   "slug": "nape-flora-garden",

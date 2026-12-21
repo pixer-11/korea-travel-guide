@@ -2,55 +2,55 @@
 lang: es
 slug: hanoi-wdsf-asian-dancesport-championship-hanoi
 srcHash: 'edcabf8847a5'
-title: 'Campeonato Asiático de Baile Deportivo WDSF en Hanói: fechas, entradas y sede (Hanói)'
-description: El Campeonato Asiático de Baile Deportivo WDSF se celebrará en Hanói (Vietnam) el sábado 19 y el domingo 20 de diciembre de 2026.
-quickAnswer: Hanói (Vietnam) acogerá el Campeonato Asiático de Baile Deportivo WDSF el sábado 19 y el domingo 20 de diciembre de 2026. El título principal en juego es el Campeonato Asiático WDSF de Latino Senior II, y el programa se completa con varias categorías abiertas de solistas en Estándar y Latino. La información sobre la sede y las entradas procede del organizador local y del calendario de competiciones de la Federación Mundial de Baile Deportivo.
+title: 'Campeonato Asiático de Baile Deportivo WDSF Hanói: fechas, entradas y sede (Hanói)'
+description: Las fechas anunciadas para el Campeonato Asiático de Baile Deportivo WDSF Hanói eran el sábado 19 y el domingo 20 de diciembre de 2026, en Hanói (Vietnam).
+quickAnswer: Las fechas anunciadas para el Campeonato Asiático de Baile Deportivo WDSF Hanói (WDSF Asian Dancesport Championship Hanoi) eran el sábado 19 y el domingo 20 de diciembre de 2026, en Hanói (Vietnam). El título principal en juego era el Campeonato Asiático WDSF Latino Senior II, y el programa incluía además varias categorías abiertas de solistas en Estándar y Latino. La información sobre la sede y las entradas procedía del organizador local y del calendario de competiciones de la Federación Mundial de Baile Deportivo.
 faq:
-  - q: ¿Cuándo se celebra el Campeonato Asiático de Baile Deportivo WDSF en Hanói?
+  - q: ¿Cuándo era el Campeonato Asiático de Baile Deportivo WDSF Hanói?
     a: El sábado 19 y el domingo 20 de diciembre de 2026, en Hanói (Vietnam).
-  - q: ¿Qué títulos se disputan?
-    a: La prueba principal es el Campeonato Asiático WDSF de Latino Senior II. El programa incluye además varias categorías abiertas de solistas en Estándar y Latino.
+  - q: ¿Qué títulos se disputaban?
+    a: La prueba estrella era el Campeonato Asiático WDSF Latino Senior II. El programa contaba también con varias categorías abiertas de solistas en Estándar y Latino.
   - q: ¿Qué es una categoría de solistas en el baile deportivo?
-    a: En ella, los bailarines interpretan las coreografías de Estándar o Latino solos, sin pareja. Los jueces valoran su técnica, su ritmo y su presentación con los mismos criterios que en las pruebas por parejas.
+    a: En ella, cada bailarín interpreta en solitario, sin pareja, las coreografías de Estándar o Latino. Los jueces valoran la técnica, el ritmo y la presentación con los mismos criterios que en las pruebas por parejas.
   - q: ¿Puede el público animar durante los bailes?
-    a: Sí. Es tradición que el público del baile de salón coree el número que las parejas llevan a la espalda y aplauda mientras bailan. Por lo general, se evita usar el flash durante las eliminatorias.
-  - q: ¿Dónde suelen alojarse los visitantes?
-    a: La mayoría se hospeda en los alrededores del lago Hoan Kiem y del Barrio Antiguo. Desde allí se llega en Grab a casi cualquier punto de la ciudad, y el Aeropuerto Internacional de Noi Bai queda a unos 30–45 minutos.
+    a: Sí. En los salones de competición es tradición que el público grite el dorsal de las parejas y aplauda mientras bailan. Lo que suele evitarse es el flash durante las rondas.
+  - q: ¿Dónde solían alojarse los visitantes?
+    a: La mayoría se alojaba en los alrededores del lago Hoan Kiem y del Barrio Antiguo. Desde allí, los trayectos en Grab llegaban a casi cualquier punto de la ciudad, y el Aeropuerto Internacional de Noi Bai quedaba a unos 30–45 minutos.
 ---
 
-## Dos días de baile de salón de campeonato
+## Dos días de campeonato de baile de salón
 
-La competición tendrá lugar el sábado 19 y el domingo 20 de diciembre de 2026. Al frente está la Federación Mundial de Baile Deportivo (WDSF, por sus siglas en inglés), máximo organismo internacional del baile de salón y latino de competición. Todos los torneos que avala se rigen por un mismo reglamento, de modo que las puntuaciones y las normas de vestuario no varían respecto a cualquier otro evento WDSF del mundo.
+Las fechas anunciadas eran el sábado 19 y el domingo 20 de diciembre de 2026. La Federación Mundial de Baile Deportivo (WDSF, por sus siglas en inglés) es el organismo internacional que rige el baile de salón y latino de competición. Todas las pruebas que avala se celebran bajo un mismo reglamento, de modo que la puntuación y las normas de vestuario coinciden con las de cualquier otro evento WDSF del mundo.
 
-La prueba estrella es el **Campeonato Asiático WDSF de Latino Senior II**, un campeonato continental reservado a una de las categorías de edad sénior de la federación; por eso, las parejas que salen a la pista suelen acumular décadas de competición. En torno a ella se disputan varias **categorías abiertas de solistas**, tanto de Estándar como de Latino, en las que cada bailarín actúa y es evaluado sin pareja.
+El título principal era el **Campeonato Asiático WDSF Latino Senior II**, un campeonato continental reservado a una de las categorías de veteranos de la federación. Por eso, las parejas que salían a la pista solían llevar décadas compitiendo. Completaban el programa varias **categorías abiertas de solistas**, tanto en Estándar como en Latino, en las que cada bailarín actúa y es evaluado sin pareja.
 
-## Lo que ocurre en la pista
+## Qué ocurre en la pista
 
-Cada participante lleva un número prendido en la espalda. Los jueces se sitúan alrededor de la pista y deciden quién pasa a la siguiente ronda. Las primeras eliminatorias están abarrotadas, y en cada ronda de selección el grupo se va reduciendo hasta que solo queda una pequeña final que se disputa las medallas.
+Cada competidor lleva un dorsal prendido a la espalda. Los jueces se sitúan alrededor de la pista y anotan quién pasa a la siguiente ronda. Las primeras eliminatorias van muy llenas, y en cada ronda de selección el número de participantes se reduce hasta que solo queda un pequeño grupo finalista que baila por las medallas.
 
 Los dos estilos no se parecen en nada:
 
 - **Latino:** chachachá, samba, rumba, pasodoble y jive. Movimientos de cadera rápidos y precisos, con trajes de flecos y pedrería.
-- **Estándar:** vals inglés, tango, vals vienés, foxtrot lento y quickstep. Amplios desplazamientos alrededor de la pista, con frac y vestidos de gala largos.
+- **Estándar:** vals inglés, tango, vals vienés, foxtrot lento y quickstep. Largos desplazamientos por toda la pista, con frac y vestidos de gala de falda amplia.
 
-En las categorías de solistas se bailan los mismos pasos, pero sin pareja. Cuando en cada espacio de la pista se mueve un solo bailarín, resulta mucho más fácil seguir el juego de pies y el ritmo.
+En las categorías de solistas se bailan los mismos pasos, pero sin pareja. Cuando en cada zona de la pista se mueve un único bailarín, resulta mucho más fácil seguir el juego de pies y el ritmo.
 
-## Desde la barandilla
+## El espectáculo desde la barandilla
 
-El público del baile de salón tiene sus propias costumbres, muy distintas de las que se observan en un teatro.
+El público del baile de salón tiene sus propias costumbres, muy distintas de las del teatro.
 
-- **Gritar números:** durante el baile, los seguidores animan a una pareja coreando el número que lleva a la espalda. Es algo habitual y bien recibido.
-- **Aplausos:** el público aplaude cuando las parejas salen a la pista y con más fuerza al terminar cada baile. Nadie espera en silencio a que acabe la música.
-- **Desplazamientos:** lo normal es ir hasta el asiento entre un baile y otro, nunca durante la actuación, para no tapar la vista a los jueces.
-- **Fotografías:** el flash no suele ser bien visto durante las eliminatorias, porque distrae a los bailarines en mitad de un giro. La mayoría graba sin él.
-- **Finales:** las últimas rondas y las ceremonias de entrega de medallas suelen reunir a la mayor afluencia de la jornada. Las medallas de Senior II son las que más seguidores atraen.
+- **Gritar dorsales:** durante el baile, los seguidores gritan el número de la pareja para darle ánimos. Es algo habitual y bien recibido.
+- **Aplausos:** se aplaude cuando las parejas salen a la pista y la ovación crece al final de cada baile. Nadie espera en silencio a que termine la música.
+- **Desplazamientos:** los espectadores suelen ir a sus asientos entre un baile y otro, nunca en mitad de uno, para no tapar la vista a los jueces.
+- **Fotografías:** el flash no suele estar bien visto durante las rondas, porque distrae a los bailarines en pleno giro. La mayoría graba sin él.
+- **Finales:** las últimas rondas y las ceremonias de entrega de medallas suelen reunir al mayor público de la jornada. Las medallas de Senior II son las que más seguidores atraen.
 
-Los resultados de los eventos WDSF se publican en los registros de competición de la federación, donde participantes y aficionados consultan después las clasificaciones y las puntuaciones.
+Los resultados de las pruebas WDSF se publican en el registro de competiciones de la federación, donde competidores y aficionados consultan después las clasificaciones y las puntuaciones.
 
-## Cómo llegar a Hanói en diciembre
+## Llegar a Hanói en diciembre
 
-Los vuelos internacionales aterrizan en el **Aeropuerto Internacional de Noi Bai**, al norte de la ciudad. El trayecto en coche hasta el centro dura entre 30–45 minutos aproximadamente, según el tráfico. Para moverse entre el aeropuerto, los hoteles y las sedes, lo habitual es recurrir a Grab, la aplicación de transporte con conductor.
+Los vuelos internacionales aterrizan en el **Aeropuerto Internacional de Noi Bai**, al norte de la ciudad. El trayecto en coche hasta el centro dura unos 30–45 minutos, según el tráfico. Para moverse entre el aeropuerto, los hoteles y las sedes, lo habitual era recurrir a Grab, la aplicación de vehículos con conductor.
 
-La mayoría de los visitantes de fuera se aloja en los alrededores del **lago Hoan Kiem** y del Barrio Antiguo, donde se concentran casi todos los hoteles y las calles de comida nocturna. En diciembre Hanói vive su estación fresca: los días son templados y a menudo nublados, y por la noche refresca, así que los bailarines suelen llevar una prenda de abrigo para ponerse sobre el traje entre ronda y ronda.
+La mayoría de los visitantes de fuera se alojaba en los alrededores del **lago Hoan Kiem** y del Barrio Antiguo, donde se concentran casi todos los hoteles y las calles de comida nocturna. Diciembre es la estación fresca en Hanói: los días son templados y a menudo nublados, y las noches refrescan, por lo que los bailarines solían llevar una prenda de abrigo para ponerse sobre el vestuario entre ronda y ronda.
 
-Al tratarse de una competición de fin de semana, las noches quedan libres. En la **calle Ta Hien** abundan los rincones de cerveza con taburetes de plástico, y el **lago Hoan Kiem** queda muy cerca. Quien se quede un día más puede dedicar media jornada al **Templo de la Literatura** o al recinto histórico de la **prisión de Hoa Lo**.
+Al tratarse de una competición de fin de semana, las noches quedaban libres. En la **calle Ta Hien** están los rincones de cerveza con taburetes de plástico, y el **lago Hoan Kiem** queda muy cerca. Para quien se quedara un día más, el **Templo de la Literatura** y el sitio histórico de la **prisión de Hoa Lo** daban, cada uno, para una visita de media jornada.
