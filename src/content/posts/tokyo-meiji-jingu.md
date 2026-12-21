@@ -34,6 +34,14 @@ place:
   lat: 35.6763976
   lng: 139.6993259
   phone: +81 3-3379-5511
+  openingHours:
+    - 'Monday: 6:10 AM – 4:10 PM'
+    - 'Tuesday: 6:10 AM – 4:10 PM'
+    - 'Wednesday: 6:10 AM – 4:10 PM'
+    - 'Thursday: 6:10 AM – 4:10 PM'
+    - 'Friday: 6:10 AM – 4:10 PM'
+    - 'Saturday: 6:10 AM – 4:10 PM'
+    - 'Sunday: 6:10 AM – 4:10 PM'
 tags:
   - tokyo
   - Meiji Shrine
