@@ -152,28 +152,28 @@
     "santa-maria-de-punilla-cosquin-rock-2027",
     "lima-pitbull-in-lima",
     "london-aespa-world-tour",
-    "sunshine-coast-aussie-world"
+    "sunshine-coast-aussie-world",
+    "panaji-goa-marathon"
   ],
-  "lastSentDay": "2026-12-21",
+  "lastSentDay": "2026-12-22",
   "material": {
-    "day": "2026-12-21",
-    "slug": "sunshine-coast-aussie-world",
-    "title": "Aussie World: Sunshine Coast Travel Guide (4.3★)",
+    "day": "2026-12-22",
+    "slug": "panaji-goa-marathon",
+    "title": "Goa Marathon: Dates, Tickets & Venue (Panaji)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-21-sunshine-coast-aussie-world-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-21-sunshine-coast-aussie-world-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-21-sunshine-coast-aussie-world-3.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-22-panaji-goa-marathon-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-22-panaji-goa-marathon-2.jpg"
     ],
-    "igCaption": "A compact, family-scale theme park right off the Bruce Highway at Palmview — short walks between rides, hot chips over sit-down meals, and a 4.3★ rating from nearly 4,000 reviewers. Easy add-on to a Sunshine Coast trip, not a holiday-swallower.\n\n#AussieWorld #SunshineCoast #Australia #travelguide #Palmview\n📷 Photo: Bidgee / Wikimedia Commons (CC BY 3.0) (edited)\n📷 Photo: Foursquare user content (Aussie World) (edited)",
-    "thOption": "Aussie World skews toward kids under twelve with its family and junior rides — would you pair a half-day here with an afternoon at Mooloolaba beach, or push for a full day on-site?",
-    "link": "https://wanderatlasguides.com/posts/sunshine-coast-aussie-world/"
+    "igCaption": "Sunday, 31 January 2027 — Panaji hosts a marathon that's also a fundraiser for Goa's street children, run by El Shaddai Charitable Trust. Dawn starts, sea breeze, and church bells for Sunday Mass set the mood before the heat clim\n\n#Panaji #India #events #travel #wanderatlas\n📷 Photo: joegoauk73 / flickr (BY-SA) (edited)",
+    "thOption": "Would you hold off on celebratory feni until you've properly rehydrated after 26.2 (or however many) miles in Goan heat?",
+    "link": "https://wanderatlasguides.com/posts/panaji-goa-marathon/"
   },
   "social": {
-    "thDay": "2026-12-21",
-    "thId": "17972936061018277",
+    "thDay": "2026-12-22",
+    "thId": "17984509869160969",
     "igDay": "2026-12-21",
     "igId": "18052598102832593",
-    "thSlug": "sunshine-coast-aussie-world",
+    "thSlug": "panaji-goa-marathon",
     "igSlug": "sunshine-coast-aussie-world",
     "history": [
       {
@@ -1421,7 +1421,17 @@
       {
         "day": "2026-12-15",
         "slug": "marina-bay-singapore-skyline-view",
-        "thId": "18183643282450591"
+        "thId": "18183643282450591",
+        "insights": {
+          "at": "2026-12-22",
+          "th": {
+            "views": 236,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-16",
@@ -1455,6 +1465,11 @@
         "slug": "sunshine-coast-aussie-world",
         "thId": "17972936061018277",
         "igId": "18052598102832593"
+      },
+      {
+        "day": "2026-12-22",
+        "slug": "panaji-goa-marathon",
+        "thId": "17984509869160969"
       }
     ]
   }
