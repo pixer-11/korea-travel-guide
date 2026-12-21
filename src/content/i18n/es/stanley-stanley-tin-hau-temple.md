@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: stanley-stanley-tin-hau-temple
-srcHash: 'f826c714a2b0'
+srcHash: 'd1d4c31ea349'
 title: 'Templo de Tin Hau en Stanley: Guía de viaje (4,3★)'
-description: 'El Templo de Tin Hau en Stanley se encuentra al borde del paseo marítimo principal de Stanley, a poca distancia a pie del Mercado de Stanley (Stanley Market) y de Murray House, y abre todos los días de 8:00 a 18:00 sin coste de entrada. 4,3★ (104 reseñas): qué opinan los visitantes, horarios y consejos.'
+description: 'El Templo de Tin Hau en Stanley se encuentra al borde del paseo marítimo principal de Stanley, a poca distancia a pie del Mercado de Stanley (Stanley Market) y de Murray House, y abre todos los días de 8:00 a 18:00 sin coste de entrada. 4,3★ (105 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Tin Hau en Stanley se encuentra al borde del paseo marítimo principal de Stanley, a poca distancia a pie del Mercado de Stanley (Stanley Market) y de Murray House, y abre todos los días de 8:00 a 18:00 sin coste de entrada. Es uno de los templos más antiguos de la Isla de Hong Kong, pero recibe solo una fracción del tráfico de visitantes que el mercado contiguo, así que normalmente se puede recorrer sin aglomeraciones. Basta con dedicarle entre diez y quince minutos de camino hacia el paseo marítimo o de regreso de él.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Templo de Tin Hau en Stanley?

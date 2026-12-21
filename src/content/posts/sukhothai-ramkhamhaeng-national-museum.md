@@ -1,60 +1,86 @@
 ---
-title: "Ramkhamhaeng National Museum: Sukhothai Travel Guide (4.4★)"
-description: "Ramkhamhaeng National Museum sits inside Sukhothai Historical Park in Mueang Kao, open daily 9am to 4pm. 4.4★ (329 reviews) — what visitors say, hours, and tips."
-country: "Thailand"
-region: "Sukhothai"
-category: "attraction"
-pubDate: "2026-09-17T07:41:19.014Z"
+title: 'Ramkhamhaeng National Museum: Sukhothai Travel Guide (4.4★)'
+description: >-
+  Ramkhamhaeng National Museum sits inside Sukhothai Historical Park in Mueang
+  Kao, open daily 9am to 4pm. 4.4★ (344 reviews) — what visitors say, hours, and
+  tips.
+country: Thailand
+region: Sukhothai
+category: attraction
+pubDate: '2026-09-17T07:41:19.014Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Ramkhamhaeng_Museum%2C_Sukhothai_%2846732645695%29.jpg/3840px-Ramkhamhaeng_Museum%2C_Sukhothai_%2846732645695%29.jpg"
-  credit: "Photo: Gary Todd from Xinzheng, China / Wikimedia Commons (Public domain)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Ramkhamhaeng_Museum,_Sukhothai_(46732645695).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Ramkhamhaeng_Museum%2C_Sukhothai_%2846732645695%29.jpg/3840px-Ramkhamhaeng_Museum%2C_Sukhothai_%2846732645695%29.jpg
+  credit: 'Photo: Gary Todd from Xinzheng, China / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Ramkhamhaeng_Museum,_Sukhothai_(46732645695).jpg
+  via: act
   focus:
     x: 45
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/7/73/King_Ramkhamhaeng_National_Museum%2C_Sukhothai%2C_Thailand.JPG"
-    credit: "Photo: User: (WT-shared) Shoestring at wts wikivoyage / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:King_Ramkhamhaeng_National_Museum,_Sukhothai,_Thailand.JPG"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/7/73/King_Ramkhamhaeng_National_Museum%2C_Sukhothai%2C_Thailand.JPG
+    credit: >-
+      Photo: User: (WT-shared) Shoestring at wts wikivoyage / Wikimedia Commons
+      (CC BY-SA 4.0)
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:King_Ramkhamhaeng_National_Museum,_Sukhothai,_Thailand.JPG
 place:
-  id: "ChIJAd3mOkdY3jARHRmbMhAlAE0"
-  name: "Ramkhamhaeng National Museum"
-  address: "Mueang Kao, Mueang Sukhothai District, Sukhothai 64210, Thailand"
+  id: ChIJAd3mOkdY3jARHRmbMhAlAE0
+  name: Ramkhamhaeng National Museum
+  address: 'Mueang Kao, Mueang Sukhothai District, Sukhothai 64210, Thailand'
   rating: 4.4
-  userRatingsTotal: 329
-  googleMapsUrl: "https://maps.google.com/?cid=5548475492419180829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 344
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5548475492419180829&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 17.017804899999998
   lng: 99.7077231
-  phone: "+66 55 697 367"
+  phone: +66 55 697 367
   openingHours:
-    - "Monday: 9:00 AM – 4:00 PM"
-    - "Tuesday: 9:00 AM – 4:00 PM"
-    - "Wednesday: 9:00 AM – 4:00 PM"
-    - "Thursday: 9:00 AM – 4:00 PM"
-    - "Friday: 9:00 AM – 4:00 PM"
-    - "Saturday: 9:00 AM – 4:00 PM"
-    - "Sunday: 9:00 AM – 4:00 PM"
+    - 'Monday: 9:00 AM – 4:00 PM'
+    - 'Tuesday: 9:00 AM – 4:00 PM'
+    - 'Wednesday: 9:00 AM – 4:00 PM'
+    - 'Thursday: 9:00 AM – 4:00 PM'
+    - 'Friday: 9:00 AM – 4:00 PM'
+    - 'Saturday: 9:00 AM – 4:00 PM'
+    - 'Sunday: 9:00 AM – 4:00 PM'
 tags:
-  - "sukhothai"
-  - "museum"
-quickAnswer: "Ramkhamhaeng National Museum sits inside Sukhothai Historical Park in Mueang Kao, open daily 9am to 4pm. It's the best first stop before the ruins: exhibits explain the Sukhothai kingdom's art and script before you see the temples that produced it. Expect a quiet, uncrowded visit, this museum stays under most tourists' radar."
+  - sukhothai
+  - museum
+quickAnswer: >-
+  Ramkhamhaeng National Museum sits inside Sukhothai Historical Park in Mueang
+  Kao, open daily 9am to 4pm. It's the best first stop before the ruins:
+  exhibits explain the Sukhothai kingdom's art and script before you see the
+  temples that produced it. Expect a quiet, uncrowded visit, this museum stays
+  under most tourists' radar.
 faq:
-  - q: "What are the opening hours?"
-    a: "Daily, 9am to 4pm, with no weekly closing day. Confirm before a public holiday visit since hours can shift."
-  - q: "How much time should I budget?"
-    a: "45 minutes to an hour covers both floors; less if you're only checking the ground-floor sculpture."
-  - q: "Is it crowded?"
-    a: "No. It's under-the-radar compared to the historical park itself, so galleries are usually quiet even in peak travel months."
-  - q: "Should I visit before or after the ruins?"
-    a: "Before. The exhibits on Sukhothai-style Buddha images and the Ramkhamhaeng Inscription give context that makes the temple ruins easier to read."
-  - q: "How do I get there from the park entrance?"
-    a: "It's a short walk or a few minutes by bicycle, the standard way visitors move between the museum and the historical park's temple zones."
+  - q: What are the opening hours?
+    a: >-
+      Daily, 9am to 4pm, with no weekly closing day. Confirm before a public
+      holiday visit since hours can shift.
+  - q: How much time should I budget?
+    a: >-
+      45 minutes to an hour covers both floors; less if you're only checking the
+      ground-floor sculpture.
+  - q: Is it crowded?
+    a: >-
+      No. It's under-the-radar compared to the historical park itself, so
+      galleries are usually quiet even in peak travel months.
+  - q: Should I visit before or after the ruins?
+    a: >-
+      Before. The exhibits on Sukhothai-style Buddha images and the Ramkhamhaeng
+      Inscription give context that makes the temple ruins easier to read.
+  - q: How do I get there from the park entrance?
+    a: >-
+      It's a short walk or a few minutes by bicycle, the standard way visitors
+      move between the museum and the historical park's temple zones.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 ## Why start here, not at the ruins

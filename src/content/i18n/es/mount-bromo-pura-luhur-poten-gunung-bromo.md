@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: mount-bromo-pura-luhur-poten-gunung-bromo
-srcHash: 'cecfeabf4f53'
+srcHash: '59526a4363cf'
 title: 'Pura Luhur Poten Gunung Bromo: guía de viaje al monte Bromo'
-description: 'Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. 4.7★ (731 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. 4.7★ (738 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. La mayoría de los viajeros lo incluyen como una parada rápida dentro de su recorrido hacia el mirador del amanecer y el borde del cráter, más que como un destino en sí mismo, por lo que se mantiene tranquilo incluso cuando el volcán está a rebosar. La mejor época para verlo en plena actividad, y no vacío, es durante el festival de Yadnya Kasada, que suele celebrarse en torno a la luna llena del mes tengerés de Kasada (aproximadamente en julio o agosto).
 faq:
   - q: ¿Hace falta entrada para acceder a Pura Luhur Poten?

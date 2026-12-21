@@ -2,7 +2,7 @@
 title: 'Country Music Hall of Fame and Museum: Nashville Travel Guide'
 description: >-
   The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in
-  downtown Nashville, open daily 9am–5pm. 4.6★ (20,494 reviews) — what visitors
+  downtown Nashville, open daily 9am–5pm. 4.6★ (20,963 reviews) — what visitors
   say, hours, and tips.
 country: United States
 region: Nashville
@@ -26,7 +26,7 @@ place:
   name: Country Music Hall of Fame and Museum
   address: '222 Rep. John Lewis Way S, Nashville, TN 37203, USA'
   rating: 4.6
-  userRatingsTotal: 20494
+  userRatingsTotal: 20963
   googleMapsUrl: >-
     https://maps.google.com/?cid=11941312864776359527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +88,7 @@ faq:
       ride included — worth reserving early since slots are limited.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

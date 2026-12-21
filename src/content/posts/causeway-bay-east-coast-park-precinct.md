@@ -1,44 +1,52 @@
 ---
-title: "East Coast Park Precinct: Causeway Bay Travel Guide (4.4★)"
-description: "East Coast Park Precinct in Causeway Bay is a slim waterfront strip along Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter. 4.4★ (791 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Causeway Bay"
-category: "attraction"
-pubDate: "2026-09-18T07:47:03.619Z"
+title: 'East Coast Park Precinct: Causeway Bay Travel Guide (4.4★)'
+description: >-
+  East Coast Park Precinct in Causeway Bay is a slim waterfront strip along
+  Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter.
+  4.4★ (817 reviews) — what visitors say, hours, and tips.
+country: Hong Kong
+region: Causeway Bay
+category: attraction
+pubDate: '2026-09-18T07:47:03.619Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%286%29.jpg/3840px-East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%286%29.jpg"
-  credit: "Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:East_Coast_Park_Precinct,_Fortress_Hill_07-01-2023(6).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%286%29.jpg/3840px-East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%286%29.jpg
+  credit: 'Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:East_Coast_Park_Precinct,_Fortress_Hill_07-01-2023(6).jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%287%29.jpg/3840px-East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%287%29.jpg"
-    credit: "Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:East_Coast_Park_Precinct,_Fortress_Hill_07-01-2023(7).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%287%29.jpg/3840px-East_Coast_Park_Precinct%2C_Fortress_Hill_07-01-2023%287%29.jpg
+    credit: 'Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:East_Coast_Park_Precinct,_Fortress_Hill_07-01-2023(7).jpg
 place:
-  id: "ChIJVz82rkkBBDQRy4AM8Lw6kc4"
-  name: "East Coast Park Precinct"
-  address: "Watson Rd, Causeway Bay, Hong Kong Island, Hong Kong"
+  id: ChIJVz82rkkBBDQRy4AM8Lw6kc4
+  name: East Coast Park Precinct
+  address: 'Watson Rd, Causeway Bay, Hong Kong Island, Hong Kong'
   rating: 4.4
-  userRatingsTotal: 791
-  googleMapsUrl: "https://maps.google.com/?cid=14884742826591813835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 817
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14884742826591813835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.2881124
   lng: 114.18951679999999
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-18
+    updated: 2026-09-18T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -60,24 +68,42 @@ place:
       - 18
       - 19
       - 20
-    venueId: "ven_34636b36774c384d41347952514442426b6b7232387a564a496843"
+    venueId: ven_34636b36774c384d41347952514442426b6b7232387a564a496843
 tags:
-  - "causeway bay"
-  - "park"
-quickAnswer: "East Coast Park Precinct in Causeway Bay is a slim waterfront strip along Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter. It's quietest on weekday and weekend mornings between 7am and 8am, before the 9am–9pm weekend crowd builds. Give it 30–45 minutes if you're passing through, longer if you brought a bike or a picnic."
+  - causeway bay
+  - park
+quickAnswer: >-
+  East Coast Park Precinct in Causeway Bay is a slim waterfront strip along
+  Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter.
+  It's quietest on weekday and weekend mornings between 7am and 8am, before the
+  9am–9pm weekend crowd builds. Give it 30–45 minutes if you're passing through,
+  longer if you brought a bike or a picnic.
 faq:
-  - q: "How do I get to East Coast Park Precinct?"
-    a: "Walk east from Causeway Bay MTR station, Exit A or D, along Watson Rd. Tin Hau station on the Island Line is a similar walking distance from the northern end."
-  - q: "Is there an entrance fee?"
-    a: "No. It's an open promenade with no gate, accessible 24 hours a day, every day."
-  - q: "When is it least crowded?"
-    a: "Between 7am and 8am on both weekdays and weekends. Weekend afternoons and evenings, roughly 9am to 9pm, are the busiest stretch."
-  - q: "How long should I spend there?"
-    a: "30 to 45 minutes covers the promenade at a walking pace. Add time if you're cycling or combining it with Victoria Park or the Noonday Gun nearby."
-  - q: "Is parking available?"
-    a: "Only limited metered street parking along Watson Rd and nearby streets; there's no dedicated car park, so public transport is the easier option."
+  - q: How do I get to East Coast Park Precinct?
+    a: >-
+      Walk east from Causeway Bay MTR station, Exit A or D, along Watson Rd. Tin
+      Hau station on the Island Line is a similar walking distance from the
+      northern end.
+  - q: Is there an entrance fee?
+    a: >-
+      No. It's an open promenade with no gate, accessible 24 hours a day, every
+      day.
+  - q: When is it least crowded?
+    a: >-
+      Between 7am and 8am on both weekdays and weekends. Weekend afternoons and
+      evenings, roughly 9am to 9pm, are the busiest stretch.
+  - q: How long should I spend there?
+    a: >-
+      30 to 45 minutes covers the promenade at a walking pace. Add time if
+      you're cycling or combining it with Victoria Park or the Noonday Gun
+      nearby.
+  - q: Is parking available?
+    a: >-
+      Only limited metered street parking along Watson Rd and nearby streets;
+      there's no dedicated car park, so public transport is the easier option.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 ## What this stretch of coast actually is
 

@@ -26,7 +26,7 @@ place:
   name: sahha halal restaurant
   address: '1071-2 Hōrenchō, Nara, 630-8113, Japan'
   rating: 4.9
-  userRatingsTotal: 693
+  userRatingsTotal: 750
   googleMapsUrl: >-
     https://maps.google.com/?cid=11436424477774872643&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +79,7 @@ faq:
       the morning, then route to Sahha for a late lunch since it's not on the
       main sightseeing path.
 aiGenerated: true
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-21'
 ---
 ## Why Sahha matters in Nara
 

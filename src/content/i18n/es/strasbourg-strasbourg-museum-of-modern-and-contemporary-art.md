@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: strasbourg-strasbourg-museum-of-modern-and-contemporary-art
-srcHash: '2420e8e1d3d2'
+srcHash: '9d6376e3eb1d'
 title: 'Museo de Arte Moderno y Contemporáneo de Estrasburgo: guía de viaje'
-description: 'El Museo de Arte Moderno y Contemporáneo de Estrasburgo (MAMCS) se encuentra en la Place Hans-Jean-Arp, junto al río Ill, frente al barrio antiguo de la Petite France. 4,4★ (5.537 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Museo de Arte Moderno y Contemporáneo de Estrasburgo (MAMCS) se encuentra en la Place Hans-Jean-Arp, junto al río Ill, frente al barrio antiguo de la Petite France. 4,4★ (5.623 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Arte Moderno y Contemporáneo de Estrasburgo (MAMCS) se encuentra en la Place Hans-Jean-Arp, junto al río Ill, frente al barrio antiguo de la Petite France. Abre de martes a domingo, cierra los lunes, y hace una pausa al mediodía entre semana; los fines de semana el horario es continuo, de 10 a 18 h. Las tardes de fin de semana se llenan a partir de las 11 h, así que la opción más tranquila es acudir temprano o tarde en un día laborable.
 faq:
   - q: ¿Cuál es el horario del MAMCS de Estrasburgo?

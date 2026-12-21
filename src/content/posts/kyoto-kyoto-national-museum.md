@@ -1,40 +1,47 @@
 ---
-title: "Kyoto National Museum: Travel Guide (4.3★)"
-description: "Kyoto National Museum sits in Higashiyama Ward, a short walk from Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major collections of Buddhist sculpture, calligraphy and metalwork. 4.3★ (8,304 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Kyoto"
-category: "attraction"
-pubDate: "2026-09-17T07:51:50.150Z"
+title: 'Kyoto National Museum: Travel Guide (4.2★)'
+description: >-
+  Kyoto National Museum sits in Higashiyama Ward, a short walk from
+  Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major
+  collections of Buddhist sculpture, calligraphy and metalwork. 4.2★ (8,526
+  reviews) — what visitors say, hours, and tips.
+country: Japan
+region: Kyoto
+category: attraction
+pubDate: '2026-09-17T07:51:50.150Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg/1920px-260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg"
-  credit: "Photo: 663highland / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg/1920px-260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg
+  credit: 'Photo: 663highland / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:260214_Kyoto_National_Museum_Kyoto_Japan04bs4.jpg
   focus:
     x: 40
-    y: 35
+    'y': 35
 gallery: []
 place:
-  id: "ChIJt1kBRcoIAWAR00msugECEYw"
-  name: "Kyoto National Museum"
-  address: "527 Chayachō, Higashiyama Ward, Kyoto, 605-0931, Japan"
-  rating: 4.3
-  userRatingsTotal: 8304
-  googleMapsUrl: "https://maps.google.com/?cid=10092850446364068307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  id: ChIJt1kBRcoIAWAR00msugECEYw
+  name: Kyoto National Museum
+  address: '527 Chayachō, Higashiyama Ward, Kyoto, 605-0931, Japan'
+  rating: 4.2
+  userRatingsTotal: 8526
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10092850446364068307&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.9899887
   lng: 135.773116
-  phone: "+81 75-525-2473"
+  phone: +81 75-525-2473
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:30 AM – 5:00 PM"
-    - "Wednesday: 9:30 AM – 5:00 PM"
-    - "Thursday: 9:30 AM – 5:00 PM"
-    - "Friday: 9:30 AM – 8:00 PM"
-    - "Saturday: 9:30 AM – 5:00 PM"
-    - "Sunday: 9:30 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:30 AM – 5:00 PM'
+    - 'Wednesday: 9:30 AM – 5:00 PM'
+    - 'Thursday: 9:30 AM – 5:00 PM'
+    - 'Friday: 9:30 AM – 8:00 PM'
+    - 'Saturday: 9:30 AM – 5:00 PM'
+    - 'Sunday: 9:30 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-17
+    updated: 2026-09-17T00:00:00.000Z
     weekdayQuiet:
       - 17
     weekdayBusy:
@@ -50,24 +57,46 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_77594543456775736d303052415741496f6352426b31744a496843"
+    venueId: ven_77594543456775736d303052415741496f6352426b31744a496843
 tags:
-  - "kyoto"
-  - "museum"
-quickAnswer: "Kyoto National Museum sits in Higashiyama Ward, a short walk from Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major collections of Buddhist sculpture, calligraphy and metalwork. It's closed Mondays, open until 8pm on Fridays, and busiest on weekends between 10am and 5pm, so a Friday evening around 5-6pm is your best shot at a quiet visit. Budget two to three hours if you want to see both the permanent galleries and any special exhibition."
+  - kyoto
+  - museum
+quickAnswer: >-
+  Kyoto National Museum sits in Higashiyama Ward, a short walk from
+  Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major
+  collections of Buddhist sculpture, calligraphy and metalwork. It's closed
+  Mondays, open until 8pm on Fridays, and busiest on weekends between 10am and
+  5pm, so a Friday evening around 5-6pm is your best shot at a quiet visit.
+  Budget two to three hours if you want to see both the permanent galleries and
+  any special exhibition.
 faq:
-  - q: "What are the opening hours for Kyoto National Museum?"
-    a: "Tuesday through Sunday 9:30am to 5:00pm, except Friday when it stays open until 8:00pm. It's closed all day Monday."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays between 5pm and 6pm are calmest, which only works on days it's open that late. Friday's extended hours to 8pm are your best bet for an evening visit with fewer crowds."
-  - q: "When should I avoid going?"
-    a: "Weekends between 10am and 5pm see the heaviest crowds, especially during a special exhibition, so try to arrive right at opening or come on a Friday evening instead."
-  - q: "How long should I plan to spend there?"
-    a: "Two to three hours covers the permanent galleries and a special exhibition if one's running. Add extra time if you're also walking the courtyard garden."
-  - q: "What's nearby if I want to combine this with other sights?"
-    a: "Sanjusangendo, with its hall of a thousand Kannon statues, is directly across the street. Kiyomizu-dera is a further uphill walk through the Higashiyama district if you have a full day."
+  - q: What are the opening hours for Kyoto National Museum?
+    a: >-
+      Tuesday through Sunday 9:30am to 5:00pm, except Friday when it stays open
+      until 8:00pm. It's closed all day Monday.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays between 5pm and 6pm are calmest, which only works on days it's
+      open that late. Friday's extended hours to 8pm are your best bet for an
+      evening visit with fewer crowds.
+  - q: When should I avoid going?
+    a: >-
+      Weekends between 10am and 5pm see the heaviest crowds, especially during a
+      special exhibition, so try to arrive right at opening or come on a Friday
+      evening instead.
+  - q: How long should I plan to spend there?
+    a: >-
+      Two to three hours covers the permanent galleries and a special exhibition
+      if one's running. Add extra time if you're also walking the courtyard
+      garden.
+  - q: What's nearby if I want to combine this with other sights?
+    a: >-
+      Sanjusangendo, with its hall of a thousand Kannon statues, is directly
+      across the street. Kiyomizu-dera is a further uphill walk through the
+      Higashiyama district if you have a full day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 Cross the Shichijo-dori intersection in Higashiyama and the museum announces itself with a red-brick facade from 1895, the old Meiji-era building that now serves mostly as an event space, standing beside the newer Heisei Chishinkan Wing where the permanent collection actually lives. The contrast is the first thing worth noticing: French Renaissance-style brick on one side, a low glass-and-stone Yoshio Taniguchi building on the other.

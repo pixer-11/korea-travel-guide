@@ -25,7 +25,7 @@ place:
   name: India Gate
   address: 'Kartavya Path, India Gate, New Delhi, Delhi 110001, India'
   rating: 4.6
-  userRatingsTotal: 287015
+  userRatingsTotal: 287663
   googleMapsUrl: >-
     https://maps.google.com/?cid=511043182630420061&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -69,7 +69,7 @@ faq:
       to avoid the midday heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

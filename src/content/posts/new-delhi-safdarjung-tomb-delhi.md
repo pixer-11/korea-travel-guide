@@ -2,7 +2,7 @@
 title: 'Safdarjung Tomb, Delhi: New Delhi Travel Guide (4.4★)'
 description: >-
   Safdarjung Tomb is a Mughal-era garden mausoleum in south-central Delhi, open
-  daily 9am–7pm. 4.4★ (16,353 reviews) — what visitors say, hours, and tips.
+  daily 9am–7pm. 4.4★ (16,691 reviews) — what visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: attraction
@@ -28,7 +28,7 @@ place:
   name: 'Safdarjung Tomb, Delhi'
   address: 'Airforce Golf Course, Delhi Race Club, New Delhi, Delhi 110003, India'
   rating: 4.4
-  userRatingsTotal: 16353
+  userRatingsTotal: 16691
   googleMapsUrl: >-
     https://maps.google.com/?cid=14774429233225873388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       with a visit here.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

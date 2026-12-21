@@ -3,7 +3,7 @@ title: 'National Museum: New Delhi Travel Guide (4.6★)'
 description: >-
   The National Museum on Janpath is open 10am–6pm every day except Monday, and
   it's worth a full two to three hours to cover the Harappan seals, Central
-  Asian antiquities, and Mughal miniatures without rushing. 4.6★ (21,272
+  Asian antiquities, and Mughal miniatures without rushing. 4.6★ (21,552
   reviews) — what visitors say, hours, and tips.
 country: India
 region: New Delhi
@@ -33,7 +33,7 @@ place:
     Janpath Rd, Central Secretariat, Kartavya Path, New Delhi, Delhi 110011,
     India
   rating: 4.6
-  userRatingsTotal: 21272
+  userRatingsTotal: 21552
   googleMapsUrl: >-
     https://maps.google.com/?cid=2324595356918476495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       for posted signage on entry.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

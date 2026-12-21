@@ -25,8 +25,8 @@ place:
   name: Mizuya Chaya
   address: '30 Kasuganochō, Nara, 630-8212, Japan'
   rating: 4.7
-  userRatingsTotal: 1252
-  priceLevel: 2
+  userRatingsTotal: 1340
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=2813913565015968620&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -53,17 +53,31 @@ quickAnswer: >-
   wandering deer.
 faq:
   - q: How do I get to Mizuya Chaya?
-    a: Walk into Nara Park from Kintetsu Nara Station (about 25–30 minutes) or JR Nara Station (a bit longer), heading toward Kasuga Taisha. The teahouse sits directly on the approach path, among the stone lanterns, just before the shrine itself.
+    a: >-
+      Walk into Nara Park from Kintetsu Nara Station (about 25–30 minutes) or JR
+      Nara Station (a bit longer), heading toward Kasuga Taisha. The teahouse
+      sits directly on the approach path, among the stone lanterns, just before
+      the shrine itself.
   - q: What should I order?
-    a: The warabimochi (bracken-starch mochi with kinako soybean powder and black sugar syrup) is the signature dish. For a fuller meal, go with the udon or somen noodle sets.
+    a: >-
+      The warabimochi (bracken-starch mochi with kinako soybean powder and black
+      sugar syrup) is the signature dish. For a fuller meal, go with the udon or
+      somen noodle sets.
   - q: How much does it cost?
-    a: It's a moderate price level for a light meal or sweets set — inexpensive by Western restaurant standards but a step above a street snack.
+    a: >-
+      It's a moderate price level for a light meal or sweets set — inexpensive
+      by Western restaurant standards but a step above a street snack.
   - q: How long should I plan to stay?
-    a: 30–45 minutes is typical for a tea and sweets break; a bit longer if you order a full noodle set and want to linger over the forest view.
+    a: >-
+      30–45 minutes is typical for a tea and sweets break; a bit longer if you
+      order a full noodle set and want to linger over the forest view.
   - q: What else is nearby?
-    a: Kasuga Taisha is a five-minute walk further up the path, and Todai-ji, Nara Park's deer meadows, and the Nara National Museum are all within a 15–20 minute walk back toward central Nara.
+    a: >-
+      Kasuga Taisha is a five-minute walk further up the path, and Todai-ji,
+      Nara Park's deer meadows, and the Nara National Museum are all within a
+      15–20 minute walk back toward central Nara.
 aiGenerated: true
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-21'
 ---
 ## Why go
 

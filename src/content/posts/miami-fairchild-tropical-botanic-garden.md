@@ -1,44 +1,52 @@
 ---
-title: "Fairchild Tropical Botanic Garden: Miami Travel Guide (4.8★)"
-description: "Fairchild Tropical Botanic Garden in Coral Gables, Miami, is open daily 10am–5pm, and the calmest visit on a weekday falls anywhere in that same 10am–5pm window since crowds stay light throughout. 4.8★ (5,129 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Miami"
-category: "attraction"
-pubDate: "2026-09-18T07:37:39.774Z"
+title: 'Fairchild Tropical Botanic Garden: Miami Travel Guide (4.8★)'
+description: >-
+  Fairchild Tropical Botanic Garden in Coral Gables, Miami, is open daily
+  10am–5pm, and the calmest visit on a weekday falls anywhere in that same
+  10am–5pm window since crowds stay light throughout. 4.8★ (5,258 reviews) —
+  what visitors say, hours, and tips.
+country: United States
+region: Miami
+category: attraction
+pubDate: '2026-09-18T07:37:39.774Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Bailey_Palm_Glade_%285752321428%29.jpg/1920px-Bailey_Palm_Glade_%285752321428%29.jpg"
-  credit: "Photo: Chris M Morris / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Bailey_Palm_Glade_(5752321428).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Bailey_Palm_Glade_%285752321428%29.jpg/1920px-Bailey_Palm_Glade_%285752321428%29.jpg
+  credit: 'Photo: Chris M Morris / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Bailey_Palm_Glade_(5752321428).jpg'
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Fairchild_Tropical_Botanic_Garden_kz09.jpg/3840px-Fairchild_Tropical_Botanic_Garden_kz09.jpg"
-    credit: "Photo: Krzysztof Ziarnek, Kenraiz / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Fairchild_Tropical_Botanic_Garden_kz09.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Fairchild_Tropical_Botanic_Garden_kz09.jpg/3840px-Fairchild_Tropical_Botanic_Garden_kz09.jpg
+    credit: 'Photo: Krzysztof Ziarnek, Kenraiz / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Fairchild_Tropical_Botanic_Garden_kz09.jpg
 place:
-  id: "ChIJu_e4BnTI2YgREAOg3GxMK8g"
-  name: "Fairchild Tropical Botanic Garden"
-  address: "Old Cutler Rd, Coral Gables, FL 33156, USA"
+  id: ChIJu_e4BnTI2YgREAOg3GxMK8g
+  name: Fairchild Tropical Botanic Garden
+  address: 'Old Cutler Rd, Coral Gables, FL 33156, USA'
   rating: 4.8
-  userRatingsTotal: 5129
-  googleMapsUrl: "https://maps.google.com/?cid=14423706262025798416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 5258
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14423706262025798416&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 25.6767893
   lng: -80.2720386
-  phone: "+1 305-667-1651"
+  phone: +1 305-667-1651
   openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+    - 'Monday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-18
+    updated: 2026-09-18T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 16
@@ -49,24 +57,45 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_67384b4d784733674f41455267593249546e4234655f754a496843"
+    venueId: ven_67384b4d784733674f41455267593249546e4234655f754a496843
 tags:
-  - "miami"
-  - "park"
-quickAnswer: "Fairchild Tropical Botanic Garden in Coral Gables, Miami, is open daily 10am–5pm, and the calmest visit on a weekday falls anywhere in that same 10am–5pm window since crowds stay light throughout. Weekends get busy from 11am on, so arrive right at 10am if you're coming Saturday or Sunday. Budget two to three hours for the tram tour, the butterfly exhibit and a slow lap of the lakes."
+  - miami
+  - park
+quickAnswer: >-
+  Fairchild Tropical Botanic Garden in Coral Gables, Miami, is open daily
+  10am–5pm, and the calmest visit on a weekday falls anywhere in that same
+  10am–5pm window since crowds stay light throughout. Weekends get busy from
+  11am on, so arrive right at 10am if you're coming Saturday or Sunday. Budget
+  two to three hours for the tram tour, the butterfly exhibit and a slow lap of
+  the lakes.
 faq:
-  - q: "How do I get to Fairchild Tropical Botanic Garden?"
-    a: "It's on Old Cutler Road in Coral Gables, about a 20-minute drive south of downtown Miami. There's no direct rail link, so a car, rideshare or taxi is the practical option."
-  - q: "When is the quietest time to visit?"
-    a: "Any weekday between 10am and 5pm stays calm. On weekends, arrive before 11am to beat the busiest stretch, which runs from 11am straight through closing at 5pm."
-  - q: "How long should I plan for the visit?"
-    a: "Two to three hours covers the tram tour, the butterfly exhibit and a walk around the lakes. Add more time if you want to sit and sketch or photograph the water lily pools."
-  - q: "Is the tram tour worth doing?"
-    a: "Yes, it's included with admission and gives a 20-25 minute overview of the whole 83-acre property. Ride it first, then double back on foot to whatever interested you."
-  - q: "What's nearby if I want to extend the day?"
-    a: "Coral Gables' Miracle Mile and the Biltmore Hotel area are a short drive north, both worth pairing with a morning at the garden."
+  - q: How do I get to Fairchild Tropical Botanic Garden?
+    a: >-
+      It's on Old Cutler Road in Coral Gables, about a 20-minute drive south of
+      downtown Miami. There's no direct rail link, so a car, rideshare or taxi
+      is the practical option.
+  - q: When is the quietest time to visit?
+    a: >-
+      Any weekday between 10am and 5pm stays calm. On weekends, arrive before
+      11am to beat the busiest stretch, which runs from 11am straight through
+      closing at 5pm.
+  - q: How long should I plan for the visit?
+    a: >-
+      Two to three hours covers the tram tour, the butterfly exhibit and a walk
+      around the lakes. Add more time if you want to sit and sketch or
+      photograph the water lily pools.
+  - q: Is the tram tour worth doing?
+    a: >-
+      Yes, it's included with admission and gives a 20-25 minute overview of the
+      whole 83-acre property. Ride it first, then double back on foot to
+      whatever interested you.
+  - q: What's nearby if I want to extend the day?
+    a: >-
+      Coral Gables' Miracle Mile and the Biltmore Hotel area are a short drive
+      north, both worth pairing with a morning at the garden.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 ## What you're actually walking into

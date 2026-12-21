@@ -2,7 +2,7 @@
 title: 'Jardin public: Bordeaux Travel Guide (4.6★)'
 description: >-
   Jardin public is Bordeaux's grand English-style park at the northern edge of
-  the Chartrons district, open daily 7am–8pm. 4.6★ (14,637 reviews) — what
+  the Chartrons district, open daily 7am–8pm. 4.6★ (14,726 reviews) — what
   visitors say, hours, and tips.
 country: France
 region: Bordeaux
@@ -30,7 +30,7 @@ place:
   name: Jardin public
   address: 'Rue du Jardin public, 33000 Bordeaux, France'
   rating: 4.6
-  userRatingsTotal: 14637
+  userRatingsTotal: 14726
   googleMapsUrl: >-
     https://maps.google.com/?cid=8410034510499436460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       and wine bars, an easy walk from any of the park's entrances.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 Bordeaux laid out this park in 1746 as a formal French garden, then remade it in the 1850s in the English landscape style that survives today: curving gravel paths, a lake with a small island, and lawns instead of parterres. That history is why it feels less like a square and more like a countryside estate dropped into the city.

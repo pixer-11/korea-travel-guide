@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: strasbourg-strasbourg-museum-of-modern-and-contemporary-art
-srcHash: '2420e8e1d3d2'
+srcHash: '9d6376e3eb1d'
 title: 斯特拉斯堡现当代艺术博物馆旅行指南
-description: 斯特拉斯堡现当代艺术博物馆（MAMCS）坐落在汉斯－让－阿尔普广场（Place Hans-Jean-Arp），紧邻伊尔河（Ill），与老城小法国区（Petite France）隔河相望。4.4星（5,537条评价）——游客怎么说、开放时间和实用建议，一并奉上。
+description: 斯特拉斯堡现当代艺术博物馆（MAMCS）坐落在汉斯－让－阿尔普广场（Place Hans-Jean-Arp），紧邻伊尔河（Ill），与老城小法国区（Petite France）隔河相望。4.4星（5,623条评价）——游客怎么说、开放时间和实用建议，一并奉上。
 quickAnswer: 斯特拉斯堡现当代艺术博物馆（MAMCS）就在汉斯－让－阿尔普广场（Place Hans-Jean-Arp）上，紧贴伊尔河（Ill），正对着老城小法国区（Petite France）。开放时间为周二至周日，周一闭馆，工作日中午会有一段休息时间；周末则从上午10点到下午6点连续开放，不设午休。周末下午从11点起人流会明显增多，想清静一些的话，工作日的早间或傍晚时段是更好的选择。
 faq:
   - q: 斯特拉斯堡现当代艺术博物馆（MAMCS）的开放时间是怎样的？

@@ -1,46 +1,55 @@
 ---
-title: "Bali Bird Park: Ubud Travel Guide (4.6★)"
-description: "Bali Bird Park, in Batubulan on the road between Ubud and Denpasar, is a walk-through aviary zoo with over 1,000 birds from Indonesia, Africa and South America, plus a reptile park next door. 4.6★ (14,440 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Ubud"
-category: "attraction"
-pubDate: "2026-09-17T07:37:37.579Z"
+title: 'Bali Bird Park: Ubud Travel Guide (4.6★)'
+description: >-
+  Bali Bird Park, in Batubulan on the road between Ubud and Denpasar, is a
+  walk-through aviary zoo with over 1,000 birds from Indonesia, Africa and South
+  America, plus a reptile park next door. 4.6★ (14,731 reviews) — what visitors
+  say, hours, and tips.
+country: Indonesia
+region: Ubud
+category: attraction
+pubDate: '2026-09-17T07:37:37.579Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Balibirdpark.jpg/1920px-Balibirdpark.jpg"
-  credit: "Photo: Hizkiaal / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Balibirdpark.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Balibirdpark.jpg/1920px-Balibirdpark.jpg
+  credit: 'Photo: Hizkiaal / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Balibirdpark.jpg'
   focus:
     x: 34
-    y: 52
+    'y': 52
     top: 43
     bottom: 60
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/39037031_4sBr-L5QfXQUY-dTrVIY40a92h9mG5TvkJFPeiuUlCs.jpg"
-    credit: "Photo: Foursquare user content (Bali Bird Park)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4bb2c83414cfd13af76e15ab"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/39037031_4sBr-L5QfXQUY-dTrVIY40a92h9mG5TvkJFPeiuUlCs.jpg
+    credit: 'Photo: Foursquare user content (Bali Bird Park)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4bb2c83414cfd13af76e15ab'
 place:
-  id: "ChIJD0zF-k4-0i0RLDhW9qwgiV8"
-  name: "Bali Bird Park"
-  address: "Jl. Serma Cok Ngurah Gambir Singapadu, Jl. Bird Park, Batubulan, Kec. Sukawati, Kabupaten Gianyar, Bali 80582, Indonesia"
+  id: ChIJD0zF-k4-0i0RLDhW9qwgiV8
+  name: Bali Bird Park
+  address: >-
+    Jl. Serma Cok Ngurah Gambir Singapadu, Jl. Bird Park, Batubulan, Kec.
+    Sukawati, Kabupaten Gianyar, Bali 80582, Indonesia
   rating: 4.6
-  userRatingsTotal: 14440
-  googleMapsUrl: "https://maps.google.com/?cid=6884069432651823148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 14731
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6884069432651823148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -8.5996431
   lng: 115.2520569
-  phone: "+62 361 299352"
+  phone: +62 361 299352
   openingHours:
-    - "Monday: 8:30 AM – 5:30 PM"
-    - "Tuesday: 8:30 AM – 5:30 PM"
-    - "Wednesday: 8:30 AM – 5:30 PM"
-    - "Thursday: 8:30 AM – 5:30 PM"
-    - "Friday: 8:30 AM – 5:30 PM"
-    - "Saturday: 8:30 AM – 5:30 PM"
-    - "Sunday: 8:30 AM – 5:30 PM"
+    - 'Monday: 8:30 AM – 5:30 PM'
+    - 'Tuesday: 8:30 AM – 5:30 PM'
+    - 'Wednesday: 8:30 AM – 5:30 PM'
+    - 'Thursday: 8:30 AM – 5:30 PM'
+    - 'Friday: 8:30 AM – 5:30 PM'
+    - 'Saturday: 8:30 AM – 5:30 PM'
+    - 'Sunday: 8:30 AM – 5:30 PM'
   busyness:
-    updated: 2026-09-17
+    updated: 2026-09-17T00:00:00.000Z
     weekdayQuiet:
       - 15
       - 16
@@ -56,24 +65,41 @@ place:
       - 10
       - 11
       - 12
-    venueId: "ven_385669677771395768444c523069302d346b2d467a30444a496843"
+    venueId: ven_385669677771395768444c523069302d346b2d467a30444a496843
 tags:
-  - "ubud"
-  - "park"
-quickAnswer: "Bali Bird Park, in Batubulan on the road between Ubud and Denpasar, is a walk-through aviary zoo with over 1,000 birds from Indonesia, Africa and South America, plus a reptile park next door. It's open daily 8:30am–5:30pm and gets packed with tour groups between 9am and 1pm on weekends, so aim for the 3pm–5pm window if you want the paths to yourself. Budget two to three hours, more if you catch a feeding session or the free-flight show."
+  - ubud
+  - park
+quickAnswer: >-
+  Bali Bird Park, in Batubulan on the road between Ubud and Denpasar, is a
+  walk-through aviary zoo with over 1,000 birds from Indonesia, Africa and South
+  America, plus a reptile park next door. It's open daily 8:30am–5:30pm and gets
+  packed with tour groups between 9am and 1pm on weekends, so aim for the
+  3pm–5pm window if you want the paths to yourself. Budget two to three hours,
+  more if you catch a feeding session or the free-flight show.
 faq:
-  - q: "How long should I spend at Bali Bird Park?"
-    a: "Plan on two to three hours to walk the full loop and catch at least one feeding session or the free-flight show; bird photographers often stay longer."
-  - q: "What's the quietest time to visit?"
-    a: "Both weekdays and weekends are calmest from 3pm to 5pm, right before the 5:30pm close. Weekend mornings from 9am to 1pm see the heaviest tour-bus crowds."
-  - q: "Is Bali Bird Park close to Ubud?"
-    a: "It's about a 30-40 minute drive from central Ubud, in Batubulan on the road toward Denpasar, and is usually grouped with Ubud on itineraries."
-  - q: "Does one ticket cover the reptile park too?"
-    a: "Yes, the adjoining reptile park with Komodo dragons is included in standard Bali Bird Park admission."
-  - q: "What are the opening hours?"
-    a: "Open daily from 8:30am to 5:30pm, with no weekly closing day."
+  - q: How long should I spend at Bali Bird Park?
+    a: >-
+      Plan on two to three hours to walk the full loop and catch at least one
+      feeding session or the free-flight show; bird photographers often stay
+      longer.
+  - q: What's the quietest time to visit?
+    a: >-
+      Both weekdays and weekends are calmest from 3pm to 5pm, right before the
+      5:30pm close. Weekend mornings from 9am to 1pm see the heaviest tour-bus
+      crowds.
+  - q: Is Bali Bird Park close to Ubud?
+    a: >-
+      It's about a 30-40 minute drive from central Ubud, in Batubulan on the
+      road toward Denpasar, and is usually grouped with Ubud on itineraries.
+  - q: Does one ticket cover the reptile park too?
+    a: >-
+      Yes, the adjoining reptile park with Komodo dragons is included in
+      standard Bali Bird Park admission.
+  - q: What are the opening hours?
+    a: 'Open daily from 8:30am to 5:30pm, with no weekly closing day.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 Most people passing through Batubulan are headed to Ubud's rice terraces or the stone-carving workshops along the main road. Bali Bird Park sits just off that route, a series of themed garden zones built around walk-through aviaries rather than a strip of cages, so you spend the visit under net canopies with birds moving at head height and above.

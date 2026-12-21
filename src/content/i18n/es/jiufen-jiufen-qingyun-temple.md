@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jiufen-jiufen-qingyun-temple
-srcHash: '43cc52e92e64'
+srcHash: 'b2dcb48146ce'
 title: 'Templo Qingyun de Jiufen: Guía de viaje (4,7★)'
-description: 'El templo Qingyun se alza sobre el casco antiguo de Jiufen, en la calle Biner (Biner Road), a poca distancia cuesta arriba de la calle comercial principal, Shuqi Road, y permanece abierto todos los días de 7:00 a 17:30. 4,7★ (841 reseñas): qué opinan los visitantes, horarios y consejos.'
+description: 'El templo Qingyun se alza sobre el casco antiguo de Jiufen, en la calle Biner (Biner Road), a poca distancia cuesta arriba de la calle comercial principal, Shuqi Road, y permanece abierto todos los días de 7:00 a 17:30. 4,7★ (879 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El templo Qingyun se alza sobre el casco antiguo de Jiufen, en la calle Biner (Biner Road), a poca distancia cuesta arriba de la calle comercial principal, Shuqi Road, y permanece abierto todos los días de 7:00 a 17:30. Es más tranquilo que las casas de té y los callejones de faroles de Jiufen; las horas de mayor calma son justo a la apertura los fines de semana (7:00-8:00), ya que entre las 9:00 y las 16:00 se llena de visitantes. Calcule entre 20 y 30 minutos, más si se queda a contemplar la vista del puerto.
 faq:
   - q: ¿Cómo se llega al templo Qingyun desde la calle vieja de Jiufen (Jiufen Old Street)?

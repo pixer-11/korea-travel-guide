@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bordeaux-jardin-public
-srcHash: '66e75a2ef9e6'
+srcHash: '454af530afb5'
 title: 波尔多公共公园（Jardin public）旅行指南（4.6★）
-description: 公共公园（Jardin public）是波尔多沙特龙（Chartrons）街区北缘一座英式风格的大型园林，每日7:00–20:00开放。4.6星（14,637条评价）——游客怎么说、开放时间与游览贴士，一并奉上。
+description: 公共公园（Jardin public）是波尔多沙特龙（Chartrons）街区北缘一座英式风格的大型园林，每日7:00–20:00开放。4.6星（14,726条评价）——游客怎么说、开放时间与游览贴士，一并奉上。
 quickAnswer: 公共公园（Jardin public）坐落在波尔多沙特龙（Chartrons）街区北缘，是一座英式风格的大型园林，每日7:00–20:00开放。这里游客不少，所以清晨会比周末下午安静许多。来这儿主要看点是湖泊、树木园小径，以及园内的自然历史博物馆，建议安排一到两个小时游览。
 faq:
   - q: 公共公园（Jardin public）的开放时间是几点到几点？

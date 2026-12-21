@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: miami-perez-art-museum-miami
-srcHash: '8e763bc42f85'
+srcHash: '153e57181230'
 title: 佩雷斯艺术博物馆迈阿密（Pérez Art Museum Miami）旅行指南（4.5★）
-description: 佩雷斯艺术博物馆迈阿密（PAMM）坐落在比斯坎湾（Biscayne Bay）畔，地址为1103 Biscayne Blvd，紧邻迈阿密市中心的博物馆公园（Museum Park）。4.5★（7,952条评价）——看看游客怎么说，附开放时间与实用建议。
+description: 佩雷斯艺术博物馆迈阿密（PAMM）坐落在比斯坎湾（Biscayne Bay）畔，地址为1103 Biscayne Blvd，紧邻迈阿密市中心的博物馆公园（Museum Park）。4.5★（8,060条评价）——看看游客怎么说，附开放时间与实用建议。
 quickAnswer: 佩雷斯艺术博物馆迈阿密（PAMM）坐落在比斯坎湾畔，地址为1103 Biscayne Blvd，紧邻迈阿密市中心的博物馆公园。周二、周三闭馆，周四延长开放至晚上9点，适合傍晚静静参观，周末11点到18点则人流较多。参观展厅和悬挂花园，建议预留90分钟到两小时。
 faq:
   - q: PAMM的开放时间是怎样的？

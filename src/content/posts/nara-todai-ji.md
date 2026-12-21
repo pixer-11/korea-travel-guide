@@ -27,7 +27,7 @@ place:
   name: Tōdai-ji
   address: '406-1 Zōshichō, Nara, 630-8587, Japan'
   rating: 4.7
-  userRatingsTotal: 32034
+  userRatingsTotal: 33367
   googleMapsUrl: >-
     https://maps.google.com/?cid=17911005107283377295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -35,12 +35,15 @@ place:
   lng: 135.8398158
   busyness:
     updated: '2026-07-23'
-    weekdayQuiet: [8, 9]
+    weekdayQuiet:
+      - 8
+      - 9
     weekdayBusy:
       - 12
       - 13
       - 14
-    weekendQuiet: [8]
+    weekendQuiet:
+      - 8
     weekendBusy:
       - 11
       - 12
@@ -48,7 +51,7 @@ place:
       - 14
       - 15
     venueId: ven_67506b732d546e567a7a6a5241574135417065495958334a496843
-  phone: '+81 742-22-5511'
+  phone: +81 742-22-5511
   openingHours:
     - 'Monday: 7:30 AM – 5:30 PM'
     - 'Tuesday: 7:30 AM – 5:30 PM'
@@ -99,7 +102,7 @@ faq:
       three in a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-21'
 ---
 
 ## Why Tōdai-ji matters

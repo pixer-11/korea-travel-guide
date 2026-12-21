@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: andong-dosan-seowon
-srcHash: 'd79458728f31'
+srcHash: '3a9699252fe2'
 title: 'Dosan Seowon: guía de viaje de Andong (4,5★)'
-description: 'Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días de 9:00 a 18:00. 4,5★ (3.716 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días de 9:00 a 18:00. 4,5★ (3.756 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dosan Seowon se alza sobre el río Nakdong en Dosan-myeon, a unos 40 minutos en coche al norte del centro de Andong, y abre todos los días de 9:00 a 18:00. Calcule entre 1,5 y 2 horas para recorrer todo el complejo y el camino junto al río que discurre a sus pies. No es un lugar secreto, sino bastante conocido, así que conviene ir un día de semana por la mañana si se busca disfrutar de los patios en silencio.
 faq:
   - q: ¿Cómo se llega a Dosan Seowon desde Andong sin coche?

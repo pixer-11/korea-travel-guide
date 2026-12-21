@@ -2,7 +2,7 @@
 title: 'The Parthenon: Nashville Travel Guide (4.6★)'
 description: >-
   The Parthenon sits in the middle of Centennial Park just west of downtown
-  Nashville, open daily (9am–4:30pm Mon–Sat, 12:30–4:30pm Sunday). 4.6★ (15,363
+  Nashville, open daily (9am–4:30pm Mon–Sat, 12:30–4:30pm Sunday). 4.6★ (15,719
   reviews) — what visitors say, hours, and tips.
 country: United States
 region: Nashville
@@ -29,7 +29,7 @@ place:
   name: The Parthenon
   address: '2500 West End Ave, Nashville, TN 37203, USA'
   rating: 4.6
-  userRatingsTotal: 15363
+  userRatingsTotal: 15719
   googleMapsUrl: >-
     https://maps.google.com/?cid=8139362955125514662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +77,7 @@ faq:
       sunken garden, and a WWI memorial — easy to combine with your visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

@@ -1,44 +1,50 @@
 ---
-title: "Pérez Art Museum: Miami Travel Guide (4.5★)"
-description: "Pérez Art Museum Miami (PAMM) sits on the Biscayne Bay waterfront at 1103 Biscayne Blvd, next to Museum Park in downtown Miami. 4.5★ (7,952 reviews) — what visitors say, hours, and tips."
-country: "United States"
-region: "Miami"
-category: "attraction"
-pubDate: "2026-09-17T07:42:09.442Z"
+title: 'Pérez Art Museum: Miami Travel Guide (4.5★)'
+description: >-
+  Pérez Art Museum Miami (PAMM) sits on the Biscayne Bay waterfront at 1103
+  Biscayne Blvd, next to Museum Park in downtown Miami. 4.5★ (8,060 reviews) —
+  what visitors say, hours, and tips.
+country: United States
+region: Miami
+category: attraction
+pubDate: '2026-09-17T07:42:09.442Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/PAMM_MRD_27.jpg/1920px-PAMM_MRD_27.jpg"
-  credit: "Photo: Phillip Pessar / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:PAMM_MRD_27.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/PAMM_MRD_27.jpg/1920px-PAMM_MRD_27.jpg
+  credit: 'Photo: Phillip Pessar / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:PAMM_MRD_27.jpg'
   focus:
     x: 60
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/c/ce/Perez_Art_Museum_Miami.jpg"
-    credit: "Photo: B137 / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Perez_Art_Museum_Miami.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/c/ce/Perez_Art_Museum_Miami.jpg
+    credit: 'Photo: B137 / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Perez_Art_Museum_Miami.jpg'
 place:
-  id: "ChIJAUUpLJq22YgRAU604E8-tsM"
-  name: "Pérez Art Museum Miami"
-  address: "1103 Biscayne Blvd, Miami, FL 33132, USA"
+  id: ChIJAUUpLJq22YgRAU604E8-tsM
+  name: Pérez Art Museum Miami
+  address: '1103 Biscayne Blvd, Miami, FL 33132, USA'
   rating: 4.5
-  userRatingsTotal: 7952
-  googleMapsUrl: "https://maps.google.com/?cid=14102527795950538241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 8060
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14102527795950538241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 25.785930699999998
   lng: -80.1861912
-  phone: "+1 305-375-3000"
+  phone: +1 305-375-3000
   openingHours:
-    - "Monday: 11:00 AM – 6:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: 11:00 AM – 9:00 PM"
-    - "Friday: 11:00 AM – 6:00 PM"
-    - "Saturday: 11:00 AM – 6:00 PM"
-    - "Sunday: 11:00 AM – 6:00 PM"
+    - 'Monday: 11:00 AM – 6:00 PM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: Closed'
+    - 'Thursday: 11:00 AM – 9:00 PM'
+    - 'Friday: 11:00 AM – 6:00 PM'
+    - 'Saturday: 11:00 AM – 6:00 PM'
+    - 'Sunday: 11:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-17
+    updated: 2026-09-17T00:00:00.000Z
     weekdayBusy:
       - 12
       - 13
@@ -52,24 +58,41 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_4d73742d384534303655415267593232714a4c705555414a496843"
+    venueId: ven_4d73742d384534303655415267593232714a4c705555414a496843
 tags:
-  - "miami"
-  - "museum"
-quickAnswer: "Pérez Art Museum Miami (PAMM) sits on the Biscayne Bay waterfront at 1103 Biscayne Blvd, next to Museum Park in downtown Miami. It's closed Tuesdays and Wednesdays, open until 9pm Thursdays for a quieter evening visit, and weekends run busy 11am to 6pm. Budget 90 minutes to two hours for the galleries and hanging gardens."
+  - miami
+  - museum
+quickAnswer: >-
+  Pérez Art Museum Miami (PAMM) sits on the Biscayne Bay waterfront at 1103
+  Biscayne Blvd, next to Museum Park in downtown Miami. It's closed Tuesdays and
+  Wednesdays, open until 9pm Thursdays for a quieter evening visit, and weekends
+  run busy 11am to 6pm. Budget 90 minutes to two hours for the galleries and
+  hanging gardens.
 faq:
-  - q: "What are PAMM's hours?"
-    a: "11am–6pm Monday, Friday, Saturday and Sunday; 11am–9pm Thursday; closed Tuesday and Wednesday."
-  - q: "When is the quietest time to visit?"
-    a: "Thursday evening after the initial after-work crowd, since the museum stays open until 9pm. Weekends from 11am to 6pm are consistently the busiest window, so avoid that stretch if you want space in the galleries."
-  - q: "How do I get to Pérez Art Museum Miami without driving?"
-    a: "Take the free Metromover to a downtown stop near Museum Park; the museum is a short walk from there, avoiding downtown parking."
-  - q: "How long should I plan for a visit?"
-    a: "Around 90 minutes to two hours covers the main galleries and the outdoor terraces and hanging gardens."
-  - q: "What's nearby?"
-    a: "The Phillip and Patricia Frost Museum of Science sits in the same Museum Park complex, making the two an easy pairing in one day."
+  - q: What are PAMM's hours?
+    a: >-
+      11am–6pm Monday, Friday, Saturday and Sunday; 11am–9pm Thursday; closed
+      Tuesday and Wednesday.
+  - q: When is the quietest time to visit?
+    a: >-
+      Thursday evening after the initial after-work crowd, since the museum
+      stays open until 9pm. Weekends from 11am to 6pm are consistently the
+      busiest window, so avoid that stretch if you want space in the galleries.
+  - q: How do I get to Pérez Art Museum Miami without driving?
+    a: >-
+      Take the free Metromover to a downtown stop near Museum Park; the museum
+      is a short walk from there, avoiding downtown parking.
+  - q: How long should I plan for a visit?
+    a: >-
+      Around 90 minutes to two hours covers the main galleries and the outdoor
+      terraces and hanging gardens.
+  - q: What's nearby?
+    a: >-
+      The Phillip and Patricia Frost Museum of Science sits in the same Museum
+      Park complex, making the two an easy pairing in one day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 ## What's actually inside
 

@@ -3,7 +3,7 @@ title: 'Yoshikien Garden: Nara Travel Guide (4.6★)'
 description: >-
   Yoshikien Garden is a quiet three-in-one strolling garden right next to Nara
   Park, open daily 9am–5pm, and it's genuinely underrated compared to its famous
-  neighbors Todai-ji and Isuien. 4.6★ (1,221 reviews) — what visitors say,
+  neighbors Todai-ji and Isuien. 4.6★ (1,330 reviews) — what visitors say,
   hours, and tips.
 country: Japan
 region: Nara
@@ -28,7 +28,7 @@ place:
   name: Yoshikien Garden
   address: '60-1 Noboriōjichō, Nara, 630-8213, Japan'
   rating: 4.6
-  userRatingsTotal: 1221
+  userRatingsTotal: 1330
   googleMapsUrl: >-
     https://maps.google.com/?cid=8185466735346067508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -86,7 +86,7 @@ faq:
       spring's fresh greenery and occasional blossoms are also worth seeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-21'
 ---
 You almost walk past the entrance without noticing it. Yoshikien sits tucked beside its more famous neighbor, Isuien Garden, on a quiet lane near Nara Park's northern edge, and there's rarely a crowd at the gate to tip you off.
 

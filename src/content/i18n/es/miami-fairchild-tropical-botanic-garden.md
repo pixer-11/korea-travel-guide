@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: miami-fairchild-tropical-botanic-garden
-srcHash: '4f2e8529c28b'
+srcHash: 'cba7802a95d7'
 title: 'Jardín Botánico Tropical Fairchild: Guía de viaje de Miami (4,8★)'
-description: 'El Jardín Botánico Tropical Fairchild, en Coral Gables, Miami, abre todos los días de 10:00 a 17:00, y como la afluencia se mantiene baja durante toda esa franja, cualquier hora entre semana resulta igual de tranquila. Valoración de 4,8★ (5.129 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Jardín Botánico Tropical Fairchild, en Coral Gables, Miami, abre todos los días de 10:00 a 17:00, y como la afluencia se mantiene baja durante toda esa franja, cualquier hora entre semana resulta igual de tranquila. Valoración de 4,8★ (5.258 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico Tropical Fairchild, en Coral Gables, Miami, abre todos los días de 10:00 a 17:00, y como la afluencia se mantiene baja durante toda esa franja, cualquier momento entre semana resulta igualmente tranquilo. Los fines de semana se llena a partir de las 11:00, así que si vas un sábado o domingo conviene llegar justo a la apertura, a las 10:00. Conviene reservar entre dos y tres horas para el recorrido en tranvía, la exhibición de mariposas y un paseo sin prisa por los lagos.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico Tropical Fairchild?

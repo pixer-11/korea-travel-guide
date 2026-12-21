@@ -1,59 +1,86 @@
 ---
-title: "Dosan Seowon: Andong Travel Guide (4.5★)"
-description: "Dosan Seowon sits above the Nakdong River in Dosan-myeon, about a 40-minute drive north of central Andong, and it's open daily from 9am to 6pm. 4.5★ (3,716 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Andong"
-category: "attraction"
-pubDate: "2026-09-18T07:43:41.898Z"
+title: 'Dosan Seowon: Andong Travel Guide (4.5★)'
+description: >-
+  Dosan Seowon sits above the Nakdong River in Dosan-myeon, about a 40-minute
+  drive north of central Andong, and it's open daily from 9am to 6pm. 4.5★
+  (3,756 reviews) — what visitors say, hours, and tips.
+country: South Korea
+region: Andong
+category: attraction
+pubDate: '2026-09-18T07:43:41.898Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/6/6b/Dosanseowon1.jpg"
-  credit: "Photo: Uriah923 at English Wikipedia / Wikimedia Commons (Public domain)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Dosanseowon1.jpg"
+  url: 'https://upload.wikimedia.org/wikipedia/commons/6/6b/Dosanseowon1.jpg'
+  credit: 'Photo: Uriah923 at English Wikipedia / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dosanseowon1.jpg'
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Korea-andong-Dosan_Seowon_2988-06.JPG"
-    credit: "Photo: Steve46814 / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Korea-andong-Dosan_Seowon_2988-06.JPG"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/d/d9/Korea-andong-Dosan_Seowon_2988-06.JPG
+    credit: 'Photo: Steve46814 / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Korea-andong-Dosan_Seowon_2988-06.JPG
 place:
-  id: "ChIJh2aW5eqyZjURi2oxuq_9dVk"
-  name: "Dosan Seowon"
-  address: "154 Dosanseowon-gil, Dosan-myeon, Andong, Gyeongsangbuk-do, South Korea"
+  id: ChIJh2aW5eqyZjURi2oxuq_9dVk
+  name: Dosan Seowon
+  address: '154 Dosanseowon-gil, Dosan-myeon, Andong, Gyeongsangbuk-do, South Korea'
   rating: 4.5
-  userRatingsTotal: 3716
-  googleMapsUrl: "https://maps.google.com/?cid=6446337372835637899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3756
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6446337372835637899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 36.7271034
   lng: 128.8431979
-  phone: "+82 54-840-6576"
+  phone: +82 54-840-6576
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
 tags:
-  - "andong"
-  - "historic site"
-quickAnswer: "Dosan Seowon sits above the Nakdong River in Dosan-myeon, about a 40-minute drive north of central Andong, and it's open daily from 9am to 6pm. Give it 1.5 to 2 hours to walk the full complex and the riverside path below it. It's well known rather than a secret, so aim for a weekday morning if you want the courtyards quiet."
+  - andong
+  - historic site
+quickAnswer: >-
+  Dosan Seowon sits above the Nakdong River in Dosan-myeon, about a 40-minute
+  drive north of central Andong, and it's open daily from 9am to 6pm. Give it
+  1.5 to 2 hours to walk the full complex and the riverside path below it. It's
+  well known rather than a secret, so aim for a weekday morning if you want the
+  courtyards quiet.
 faq:
-  - q: "How do I get to Dosan Seowon from Andong without a car?"
-    a: "Local buses run from Andong's bus terminal to Dosan-myeon a few times a day, but schedules are limited. A taxi (about 35-45 minutes) is the more reliable option, and drivers will often quote a return fare if you combine it with Hahoe Folk Village."
-  - q: "How much time should I budget for a visit?"
-    a: "Plan on 1.5 to 2 hours to see both the lower study hall and upper lecture/shrine compound, plus the riverside path below the complex."
-  - q: "What's the best time of day and year to visit?"
-    a: "Arrive soon after the 9am opening on a weekday to beat tour groups, especially in autumn when maple foliage draws the largest crowds. Spring cherry blossoms and summer green are also good, but winter is quietest and starkest."
-  - q: "Is Dosan Seowon good to combine with other Andong sights?"
-    a: "Yes. It's often paired with Hahoe Folk Village on the same day since both lie outside central Andong and a single taxi or driver can cover both."
-  - q: "Are there any special events worth timing a visit around?"
-    a: "Every March the site hosts a reenactment of the Joseon-era gwageo civil service exam, with participants in period dress writing in the courtyard. It's a lively contrast to the site's usual quiet."
+  - q: How do I get to Dosan Seowon from Andong without a car?
+    a: >-
+      Local buses run from Andong's bus terminal to Dosan-myeon a few times a
+      day, but schedules are limited. A taxi (about 35-45 minutes) is the more
+      reliable option, and drivers will often quote a return fare if you combine
+      it with Hahoe Folk Village.
+  - q: How much time should I budget for a visit?
+    a: >-
+      Plan on 1.5 to 2 hours to see both the lower study hall and upper
+      lecture/shrine compound, plus the riverside path below the complex.
+  - q: What's the best time of day and year to visit?
+    a: >-
+      Arrive soon after the 9am opening on a weekday to beat tour groups,
+      especially in autumn when maple foliage draws the largest crowds. Spring
+      cherry blossoms and summer green are also good, but winter is quietest and
+      starkest.
+  - q: Is Dosan Seowon good to combine with other Andong sights?
+    a: >-
+      Yes. It's often paired with Hahoe Folk Village on the same day since both
+      lie outside central Andong and a single taxi or driver can cover both.
+  - q: Are there any special events worth timing a visit around?
+    a: >-
+      Every March the site hosts a reenactment of the Joseon-era gwageo civil
+      service exam, with participants in period dress writing in the courtyard.
+      It's a lively contrast to the site's usual quiet.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 Dosan Seowon is a Confucian academy founded in 1574, seven years after the death of the scholar Toegye Yi Hwang, on land where he had built a small study hall. His students and followers expanded it into a full seowon, one of the network of private academies that trained Joseon-era officials and preserved Neo-Confucian teaching. It stands on a wooded slope above a bend in the Nakdong River, roughly 40 minutes by car from downtown Andong.

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: causeway-bay-east-coast-park-precinct
-srcHash: 'd7dcb7063f6f'
+srcHash: 'dfac7a4b9f11'
 title: 'East Coast Park Precinct: guía de viaje de Causeway Bay (4,4★)'
-description: 'East Coast Park Precinct, en Causeway Bay, es una estrecha franja frente al mar a lo largo de Watson Rd, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. 4,4★ (791 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'East Coast Park Precinct, en Causeway Bay, es una estrecha franja frente al mar a lo largo de Watson Rd, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. 4,4★ (817 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: East Coast Park Precinct, en Causeway Bay, es una estrecha franja frente al mar a lo largo de Watson Rd, en la costa norte de la isla de Hong Kong, abierta las 24 horas y de entrada gratuita. Está más tranquilo entre semana y los fines de semana por la mañana, entre las 7:00 y las 8:00, antes de que llegue la afluencia de público de 9:00 a 21:00 los fines de semana. Calcule entre 30 y 45 minutos si solo pasa por allí, o más tiempo si lleva bicicleta o un picnic.
 faq:
   - q: ¿Cómo se llega a East Coast Park Precinct?

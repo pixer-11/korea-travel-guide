@@ -29,7 +29,7 @@ place:
     Hazrat Nizamuddin Aulia Dargah, Mathura Rd, Nizamuddin, Nizamuddin East, New
     Delhi, Delhi 110013, India
   rating: 4.5
-  userRatingsTotal: 51856
+  userRatingsTotal: 53330
   googleMapsUrl: >-
     https://maps.google.com/?cid=13398695069844744205&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,7 +68,7 @@ faq:
       counter, especially given how busy the site gets.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

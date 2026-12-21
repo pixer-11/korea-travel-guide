@@ -25,7 +25,7 @@ place:
   name: 'CHAMI - Specialty Coffee Roaster - Nara, JAPAN'
   address: '6-2 Tsunofurishinyachō, Nara, 630-8223, Japan'
   rating: 4.7
-  userRatingsTotal: 1774
+  userRatingsTotal: 1898
   googleMapsUrl: >-
     https://maps.google.com/?cid=8522278938989994187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       single-origin selection, making it a good spot to pick up a distinctive
       souvenir — bring a bag or tote if you plan to buy some.
 aiGenerated: true
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-21'
 ---
 
 ## Why CHAMI stands out

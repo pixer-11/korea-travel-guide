@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sukhothai-ramkhamhaeng-national-museum
-srcHash: '2b04df42494c'
+srcHash: 'e64a2faef2f8'
 title: 'Museo Nacional Ramkhamhaeng: guía de viaje de Sukhothai (4.4★)'
-description: 'El Museo Nacional Ramkhamhaeng se encuentra dentro del Parque Histórico de Sukhothai, en Mueang Kao, y abre todos los días de 9:00 a 16:00. Valoración de 4.4★ (329 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Museo Nacional Ramkhamhaeng se encuentra dentro del Parque Histórico de Sukhothai, en Mueang Kao, y abre todos los días de 9:00 a 16:00. Valoración de 4.4★ (344 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo Nacional Ramkhamhaeng se encuentra dentro del Parque Histórico de Sukhothai, en Mueang Kao, y abre todos los días de 9:00 a 16:00. Es la mejor primera parada antes de recorrer las ruinas: sus exhibiciones explican el arte y la escritura del reino de Sukhothai antes de ver los templos que los produjeron. La visita suele ser tranquila y con pocos turistas, ya que este museo pasa desapercibido para la mayoría.'
 faq:
   - q: ¿Cuál es el horario de apertura?

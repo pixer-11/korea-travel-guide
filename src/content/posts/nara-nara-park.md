@@ -26,7 +26,7 @@ place:
   name: Nara Park
   address: 'Nara, Japan'
   rating: 4.6
-  userRatingsTotal: 76570
+  userRatingsTotal: 80128
   googleMapsUrl: >-
     https://maps.google.com/?cid=17972930374069941334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,7 +63,7 @@ place:
       - 16
       - 17
     venueId: ven_6b5062734f5f5645526e565241574135595a764d4357594a496843
-  phone: '+81 742-22-0375'
+  phone: +81 742-22-0375
   openingHours:
     - 'Monday: Open 24 hours'
     - 'Tuesday: Open 24 hours'
@@ -75,7 +75,13 @@ place:
 tags:
   - nara
   - top attraction
-quickAnswer: Nara Park is a sprawling public park in central Nara famous for over 1,000 free-roaming, bowing sika deer and the temples that ring its edges — Todai-ji, Kasuga Taisha, and Kofuku-ji. Plan a half-day to full day on foot, buy a stack of shika senbei (deer crackers) which are budget-friendly, and go early morning to avoid tour-bus crowds. It's a 5-minute walk from Kintetsu Nara Station or about 20 minutes from JR Nara Station.
+quickAnswer: >-
+  Nara Park is a sprawling public park in central Nara famous for over 1,000
+  free-roaming, bowing sika deer and the temples that ring its edges — Todai-ji,
+  Kasuga Taisha, and Kofuku-ji. Plan a half-day to full day on foot, buy a stack
+  of shika senbei (deer crackers) which are budget-friendly, and go early
+  morning to avoid tour-bus crowds. It's a 5-minute walk from Kintetsu Nara
+  Station or about 20 minutes from JR Nara Station.
 faq:
   - q: How do I get to Nara Park?
     a: >-
@@ -103,7 +109,7 @@ faq:
       Todai-ji and Kasuga Taisha; late March-early April for cherry blossoms.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-17'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

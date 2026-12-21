@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: miami-fairchild-tropical-botanic-garden
-srcHash: '4f2e8529c28b'
+srcHash: 'cba7802a95d7'
 title: 费尔柴尔德热带植物园：迈阿密旅行指南（4.8★）
-description: 位于迈阿密珊瑚阁（Coral Gables）的费尔柴尔德热带植物园（Fairchild Tropical Botanic Garden）每天上午10点至下午5点开放，工作日全程游客都不多，随时去都是好时机。4.8★（5,129条评价）——看看游客怎么说，附开放时间和实用建议。
+description: 位于迈阿密珊瑚阁（Coral Gables）的费尔柴尔德热带植物园（Fairchild Tropical Botanic Garden）每天上午10点至下午5点开放，工作日全程游客都不多，随时去都是好时机。4.8★（5,258条评价）——看看游客怎么说，附开放时间和实用建议。
 quickAnswer: 位于迈阿密珊瑚阁的费尔柴尔德热带植物园每天上午10点至下午5点开放，工作日这段时间内游客始终不多，什么时候去都合适。周末则从上午11点起开始变得拥挤，所以如果打算周六或周日去，最好10点一开门就到。建议预留两到三小时，用来体验电车观光、参观蝴蝶展馆，再悠闲地绕湖走一圈。
 faq:
   - q: 怎么去费尔柴尔德热带植物园？

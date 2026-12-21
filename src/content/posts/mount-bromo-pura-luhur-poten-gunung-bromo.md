@@ -1,50 +1,82 @@
 ---
-title: "Pura Luhur Poten Gunung Bromo: Mount Bromo Travel Guide"
-description: "Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. 4.7★ (731 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Mount Bromo"
-category: "attraction"
-pubDate: "2026-09-17T07:39:22.165Z"
+title: 'Pura Luhur Poten Gunung Bromo: Mount Bromo Travel Guide'
+description: >-
+  Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of
+  Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. 4.7★
+  (738 reviews) — what visitors say, hours, and tips.
+country: Indonesia
+region: Mount Bromo
+category: attraction
+pubDate: '2026-09-17T07:39:22.165Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Pura_Luhur_Poten_Gunung_Bromo_%28temple_near_Mount_Bromo_East_Java%2C_Indonesia%29_%2850364924231%29.jpg/3840px-Pura_Luhur_Poten_Gunung_Bromo_%28temple_near_Mount_Bromo_East_Java%2C_Indonesia%29_%2850364924231%29.jpg"
-  credit: "Photo: Sasha India from Irpin, Ukraine / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Pura_Luhur_Poten_Gunung_Bromo_(temple_near_Mount_Bromo_East_Java,_Indonesia)_(50364924231).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Pura_Luhur_Poten_Gunung_Bromo_%28temple_near_Mount_Bromo_East_Java%2C_Indonesia%29_%2850364924231%29.jpg/3840px-Pura_Luhur_Poten_Gunung_Bromo_%28temple_near_Mount_Bromo_East_Java%2C_Indonesia%29_%2850364924231%29.jpg
+  credit: 'Photo: Sasha India from Irpin, Ukraine / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Pura_Luhur_Poten_Gunung_Bromo_(temple_near_Mount_Bromo_East_Java,_Indonesia)_(50364924231).jpg
+  via: act
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/9/96/Pony%2C_Mount_Bromo_%28Gunung_Bromo%29_Indonesia%2C_East_Java.jpg"
-    credit: "Photo: flydime / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Pony,_Mount_Bromo_(Gunung_Bromo)_Indonesia,_East_Java.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/9/96/Pony%2C_Mount_Bromo_%28Gunung_Bromo%29_Indonesia%2C_East_Java.jpg
+    credit: 'Photo: flydime / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Pony,_Mount_Bromo_(Gunung_Bromo)_Indonesia,_East_Java.jpg
 place:
-  id: "ChIJX2qJ5Fc21i0RDUZpCdCBiNg"
-  name: "Pura Luhur Poten Gunung Bromo"
-  address: "3X83+MJ3, Cemorolawang, Ngadisari, Kec. Sukapura, Kabupaten Probolinggo, Jawa Timur 67254, Indonesia"
+  id: ChIJX2qJ5Fc21i0RDUZpCdCBiNg
+  name: Pura Luhur Poten Gunung Bromo
+  address: >-
+    3X83+MJ3, Cemorolawang, Ngadisari, Kec. Sukapura, Kabupaten Probolinggo,
+    Jawa Timur 67254, Indonesia
   rating: 4.7
-  userRatingsTotal: 731
-  googleMapsUrl: "https://maps.google.com/?cid=15602863639536158221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 738
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15602863639536158221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -7.9333614
   lng: 112.9540332
 tags:
-  - "mount bromo"
-  - "historic site"
-quickAnswer: "Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. It's a quick stop most travelers tack onto their sunrise-viewpoint and crater-rim trip rather than a destination on its own, so it stays quiet even when the volcano itself is crowded. Best time to see it working rather than empty is during the Yadnya Kasada festival, usually held around the full moon of the Tenggerese month of Kasada (roughly July or August)."
+  - mount bromo
+  - historic site
+quickAnswer: >-
+  Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of
+  Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. It's a
+  quick stop most travelers tack onto their sunrise-viewpoint and crater-rim
+  trip rather than a destination on its own, so it stays quiet even when the
+  volcano itself is crowded. Best time to see it working rather than empty is
+  during the Yadnya Kasada festival, usually held around the full moon of the
+  Tenggerese month of Kasada (roughly July or August).
 faq:
-  - q: "Do you need a ticket to enter Pura Luhur Poten?"
-    a: "There's no separate ticket for the temple itself; it sits on open ground within the Bromo Tengger Semeru National Park, which you'll already have paid an entrance fee for at the park gate."
-  - q: "How long should I spend at the temple?"
-    a: "Most visitors spend 10 to 15 minutes here on the way to Bromo's crater steps, unless visiting during the Yadnya Kasada festival, when people stay through the night."
-  - q: "When is Yadnya Kasada held?"
-    a: "It falls around the full moon of the Tenggerese month of Kasada, usually landing in July or August, but the exact date shifts yearly with the lunar calendar, so confirm locally before planning around it."
-  - q: "Is the temple crowded like the Bromo sunrise viewpoints?"
-    a: "No. Because it's a brief stop rather than the main destination, it stays quiet even on busy sunrise mornings; lingering a few minutes after your group moves on usually gets you the place alone."
-  - q: "What should I wear or bring?"
-    a: "Closed shoes for the loose volcanic sand, a scarf for windblown dust, and your own water, since there's no shade or vendors at the temple itself."
+  - q: Do you need a ticket to enter Pura Luhur Poten?
+    a: >-
+      There's no separate ticket for the temple itself; it sits on open ground
+      within the Bromo Tengger Semeru National Park, which you'll already have
+      paid an entrance fee for at the park gate.
+  - q: How long should I spend at the temple?
+    a: >-
+      Most visitors spend 10 to 15 minutes here on the way to Bromo's crater
+      steps, unless visiting during the Yadnya Kasada festival, when people stay
+      through the night.
+  - q: When is Yadnya Kasada held?
+    a: >-
+      It falls around the full moon of the Tenggerese month of Kasada, usually
+      landing in July or August, but the exact date shifts yearly with the lunar
+      calendar, so confirm locally before planning around it.
+  - q: Is the temple crowded like the Bromo sunrise viewpoints?
+    a: >-
+      No. Because it's a brief stop rather than the main destination, it stays
+      quiet even on busy sunrise mornings; lingering a few minutes after your
+      group moves on usually gets you the place alone.
+  - q: What should I wear or bring?
+    a: >-
+      Closed shoes for the loose volcanic sand, a scarf for windblown dust, and
+      your own water, since there's no shade or vendors at the temple itself.
 aiGenerated: true
+updatedDate: '2026-12-21'
 ---
 
 Most people driving across the Sea of Sand are aiming for the base of Bromo's crater steps, eyes on the volcano, and they barely register the temple until they're almost on top of it. Pura Luhur Poten sits by itself on the grey volcanic plain, walled in black stone, with the cone of Bromo smoking gently behind it. There's no village around it, no row of stalls pressing in. Just sand, wind, and a temple that looks like it grew out of the ash rather than being built on it.

@@ -1,9 +1,9 @@
 ---
-title: 'Lodhi Garden: New Delhi Travel Guide (4.5★)'
+title: 'Lodhi Garden: New Delhi Travel Guide (4.6★)'
 description: >-
   Lodhi Garden is a 90-acre park in central Delhi scattered with 15th and
   16th-century Sayyid and Lodhi-era tombs, best visited right at opening
-  (5am–8am) to beat the heat and the crowds. 4.5★ (58,185 reviews) — what
+  (5am–8am) to beat the heat and the crowds. 4.6★ (59,138 reviews) — what
   visitors say, hours, and tips.
 country: India
 region: New Delhi
@@ -29,8 +29,8 @@ place:
   id: ChIJNS7J7OziDDkR6ksNHEt2wIY
   name: Lodhi Garden
   address: 'Lodhi Rd, Lodhi Gardens, Lodhi Estate, New Delhi, Delhi 110003, India'
-  rating: 4.5
-  userRatingsTotal: 58185
+  rating: 4.6
+  userRatingsTotal: 59138
   googleMapsUrl: >-
     https://maps.google.com/?cid=9709890861576047594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -91,7 +91,7 @@ faq:
       the bonsai section and the lake at an unhurried pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 ## Why go

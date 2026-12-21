@@ -2,7 +2,7 @@
 title: 'El Retiro Park: Madrid Travel Guide (4.8★)'
 description: >-
   El Retiro Park sits in Madrid's Retiro district, a 15-minute walk east of Sol
-  and steps from the Prado. 4.8★ (215,657 reviews) — what visitors say, hours,
+  and steps from the Prado. 4.8★ (218,871 reviews) — what visitors say, hours,
   and tips.
 country: Spain
 region: Madrid
@@ -31,7 +31,7 @@ place:
   name: El Retiro Park
   address: 'Retiro, 28009 Madrid, Spain'
   rating: 4.8
-  userRatingsTotal: 215657
+  userRatingsTotal: 218871
   googleMapsUrl: >-
     https://maps.google.com/?cid=11415542133959205806&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,10 +79,10 @@ tags:
 quickAnswer: >-
   El Retiro Park sits in Madrid's Retiro district, a 15-minute walk east of Sol
   and steps from the Prado. It's open daily from 6am to midnight and free to
-  enter, with the calmest hours running 7am–10am (and again 10pm–11pm) on weekdays and weekends
-  alike, before the 12pm–10pm weekend crush of families, rollerbladers and
-  street musicians sets in. Give it at least two hours, longer if you want to
-  row a boat on the lake.
+  enter, with the calmest hours running 7am–10am (and again 10pm–11pm) on
+  weekdays and weekends alike, before the 12pm–10pm weekend crush of families,
+  rollerbladers and street musicians sets in. Give it at least two hours, longer
+  if you want to row a boat on the lake.
 faq:
   - q: What are El Retiro Park's opening hours?
     a: >-
@@ -90,8 +90,9 @@ faq:
       day.
   - q: When is the quietest time to visit El Retiro?
     a: >-
-      Both weekdays and weekends stay calm from 7am to 10am and 10pm to 11pm; the real crowd
-      surge comes on weekends between 12pm and 10pm, and on weekdays between 5pm and 8pm.
+      Both weekdays and weekends stay calm from 7am to 10am and 10pm to 11pm;
+      the real crowd surge comes on weekends between 12pm and 10pm, and on
+      weekdays between 5pm and 8pm.
   - q: How do I get to El Retiro Park by metro?
     a: >-
       Take Line 2 to Retiro station or Line 9 to Ibiza, both of which put you
@@ -106,7 +107,7 @@ faq:
       occasional ticketed exhibitions at the Palacio de Velázquez carry a cost.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-21'
 ---
 
 Madrid's biggest park doesn't hide from you. It runs for 350 acres along the eastern edge of the old city, bordered by the Prado Museum on one side and a grid of 19th-century apartment blocks on the other, and on any given afternoon it looks like half the city has walked over to sit in it.

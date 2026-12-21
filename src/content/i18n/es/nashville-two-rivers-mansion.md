@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: nashville-two-rivers-mansion
-srcHash: 'c8985b74ee56'
+srcHash: 'd390dfba57bc'
 title: 'Two Rivers Mansion: Guía de Viaje de Nashville (4.7★)'
-description: 'Two Rivers Mansion, una villa de estilo italianizante en la zona de Donelson/McGavock Pike de Nashville, tiene un horario público célebremente reducido: de 9:00 a 12:00 solo los lunes, miércoles y jueves, sin acceso de viernes a domingo ni los martes. 4.7★ (133 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Two Rivers Mansion, una villa de estilo italianizante en la zona de Donelson/McGavock Pike de Nashville, tiene un horario público célebremente reducido: de 9:00 a 12:00 solo los lunes, miércoles y jueves, sin acceso de viernes a domingo ni los martes. 4.7★ (146 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Two Rivers Mansion, una villa de estilo italianizante en la zona de Donelson/McGavock Pike de Nashville, tiene un horario público célebremente reducido: de 9:00 a 12:00 solo los lunes, miércoles y jueves, sin acceso de viernes a domingo ni los martes. Es conocida sobre todo como sede de bodas y eventos, por lo que el interior de la mansión solo puede visitarse con facilidad durante esas tres franjas matutinas entre semana. Conviene reservar entre 30 y 45 minutos para recorrer la casa y los jardines, y es recomendable confirmar de antemano, ya que los eventos pueden cerrarla incluso dentro del horario publicado.'
 faq:
   - q: ¿Cuál es el horario de Two Rivers Mansion?

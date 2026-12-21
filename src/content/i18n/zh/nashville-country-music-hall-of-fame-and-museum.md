@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: nashville-country-music-hall-of-fame-and-museum
-srcHash: 'ab0787d10766'
+srcHash: '19a0fb1df4bb'
 title: 纳什维尔乡村音乐名人堂博物馆旅行指南
-description: 乡村音乐名人堂博物馆位于纳什维尔市中心222 Rep. John Lewis Way S，每天上午9点–下午5点开放。评分4.6★（20,494条评价），游客口碑、开放时间与实用贴士一文看全。
+description: 乡村音乐名人堂博物馆位于纳什维尔市中心222 Rep. John Lewis Way S，每天上午9点–下午5点开放。评分4.6★（20,963条评价），游客口碑、开放时间与实用贴士一文看全。
 quickAnswer: 乡村音乐名人堂博物馆（Country Music Hall of Fame and Museum）坐落在纳什维尔市中心222 Rep. John Lewis Way S，每天上午9点–下午5点开放。参观一般需要两到三个小时；如果加订历史悠久的RCA B录音室（Historic RCA Studio B）导览，还要多留些时间。周末上午9点至10点之间人最少，到了上午11点大厅就会挤满人，一直热闹到下午三四点。
 faq:
   - q: 参观大概需要多长时间？

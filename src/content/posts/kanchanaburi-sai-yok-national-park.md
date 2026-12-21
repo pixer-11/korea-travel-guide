@@ -1,58 +1,85 @@
 ---
-title: "Sai Yok National Park: Kanchanaburi Travel Guide (4.4★)"
-description: "Sai Yok National Park sits about 100km northwest of Kanchanaburi town, along the Khwae Noi River near the Myanmar border. 4.4★ (2,580 reviews) — what visitors say, hours, and tips."
-country: "Thailand"
-region: "Kanchanaburi"
-category: "attraction"
-pubDate: "2026-09-18T07:48:33.734Z"
+title: 'Sai Yok National Park: Kanchanaburi Travel Guide (4.4★)'
+description: >-
+  Sai Yok National Park sits about 100km northwest of Kanchanaburi town, along
+  the Khwae Noi River near the Myanmar border. 4.4★ (2,613 reviews) — what
+  visitors say, hours, and tips.
+country: Thailand
+region: Kanchanaburi
+category: attraction
+pubDate: '2026-09-18T07:48:33.734Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/1/10/River_Khwae_View_-_Sai_Yok_National_Park.jpg"
-  credit: "Photo: Ananda / Wikimedia Commons (Public domain)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:River_Khwae_View_-_Sai_Yok_National_Park.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/1/10/River_Khwae_View_-_Sai_Yok_National_Park.jpg
+  credit: 'Photo: Ananda / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:River_Khwae_View_-_Sai_Yok_National_Park.jpg
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/9/98/Forest_of_Sai_Yok_National_Park.JPG"
-    credit: "Photo: Ananda / Wikimedia Commons (Public domain)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Forest_of_Sai_Yok_National_Park.JPG"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/9/98/Forest_of_Sai_Yok_National_Park.JPG
+    credit: 'Photo: Ananda / Wikimedia Commons (Public domain)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Forest_of_Sai_Yok_National_Park.JPG
 place:
-  id: "ChIJuVqf1aJ75DARTBD6l2mZbSA"
-  name: "Sai Yok National Park"
+  id: ChIJuVqf1aJ75DARTBD6l2mZbSA
+  name: Sai Yok National Park
   rating: 4.4
-  userRatingsTotal: 2580
-  googleMapsUrl: "https://maps.google.com/?cid=2336692460475519052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 2613
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2336692460475519052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 14.437605300000001
   lng: 98.85058839999999
-  phone: "+66 34 686 024"
+  phone: +66 34 686 024
   openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
 tags:
-  - "kanchanaburi"
-  - "park"
-quickAnswer: "Sai Yok National Park sits about 100km northwest of Kanchanaburi town, along the Khwae Noi River near the Myanmar border. It's open daily 7am–5pm, and the main draws are Sai Yok Yai waterfall (which drops straight into the river), Daowadueng Cave, and floating raft houses for overnight stays. Plan a half-day for the waterfall and caves, or overnight on the river to see it without tour-bus crowds."
+  - kanchanaburi
+  - park
+quickAnswer: >-
+  Sai Yok National Park sits about 100km northwest of Kanchanaburi town, along
+  the Khwae Noi River near the Myanmar border. It's open daily 7am–5pm, and the
+  main draws are Sai Yok Yai waterfall (which drops straight into the river),
+  Daowadueng Cave, and floating raft houses for overnight stays. Plan a half-day
+  for the waterfall and caves, or overnight on the river to see it without
+  tour-bus crowds.
 faq:
-  - q: "How do I get to Sai Yok National Park from Kanchanaburi town?"
-    a: "It's about a 2-hour drive northwest on Highway 323. Hiring a car or driver is more practical than the infrequent public songthaews."
-  - q: "What are the opening hours?"
-    a: "The park is open daily from 7am to 5pm; arrive early if you want to see both the waterfall and a cave before closing."
-  - q: "Is it worth staying overnight at the raft houses?"
-    a: "Yes if you want the river at dawn without day-trip crowds. Raft houses are basic wooden bungalows, best booked as a package through a Kanchanaburi operator."
-  - q: "How much time should I budget?"
-    a: "A half-day covers the waterfall and one cave; add an overnight raft stay or a stop at nearby Hellfire Pass Memorial for a fuller day."
-  - q: "Is Sai Yok crowded?"
-    a: "It's a well-known stop on the Kanchanaburi circuit, so weekends and holidays get busy at the main waterfall. Weekday mornings right after opening are calmer."
+  - q: How do I get to Sai Yok National Park from Kanchanaburi town?
+    a: >-
+      It's about a 2-hour drive northwest on Highway 323. Hiring a car or driver
+      is more practical than the infrequent public songthaews.
+  - q: What are the opening hours?
+    a: >-
+      The park is open daily from 7am to 5pm; arrive early if you want to see
+      both the waterfall and a cave before closing.
+  - q: Is it worth staying overnight at the raft houses?
+    a: >-
+      Yes if you want the river at dawn without day-trip crowds. Raft houses are
+      basic wooden bungalows, best booked as a package through a Kanchanaburi
+      operator.
+  - q: How much time should I budget?
+    a: >-
+      A half-day covers the waterfall and one cave; add an overnight raft stay
+      or a stop at nearby Hellfire Pass Memorial for a fuller day.
+  - q: Is Sai Yok crowded?
+    a: >-
+      It's a well-known stop on the Kanchanaburi circuit, so weekends and
+      holidays get busy at the main waterfall. Weekday mornings right after
+      opening are calmer.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 ## What's actually here

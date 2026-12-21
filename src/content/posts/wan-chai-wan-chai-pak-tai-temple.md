@@ -1,44 +1,52 @@
 ---
-title: "Wan Chai Pak Tai Temple: Travel Guide (4.5★)"
-description: "Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes' walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. 4.5★ (401 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Wan Chai"
-category: "attraction"
-pubDate: "2026-09-17T07:40:07.380Z"
+title: 'Wan Chai Pak Tai Temple: Travel Guide (4.5★)'
+description: >-
+  Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes'
+  walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. 4.5★ (421
+  reviews) — what visitors say, hours, and tips.
+country: Hong Kong
+region: Wan Chai
+category: attraction
+pubDate: '2026-09-17T07:40:07.380Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Wan_Chai_Pak_Tai_Temple_in_October_2025.jpg/1920px-Wan_Chai_Pak_Tai_Temple_in_October_2025.jpg"
-  credit: "Photo: 姒姓賢寧 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Wan_Chai_Pak_Tai_Temple_in_October_2025.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Wan_Chai_Pak_Tai_Temple_in_October_2025.jpg/1920px-Wan_Chai_Pak_Tai_Temple_in_October_2025.jpg
+  credit: 'Photo: 姒姓賢寧 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Wan_Chai_Pak_Tai_Temple_in_October_2025.jpg
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Wan_Chai_Pak_Tai_Temple_Sam_Po_Temple_in_October_2025.jpg/3840px-Wan_Chai_Pak_Tai_Temple_Sam_Po_Temple_in_October_2025.jpg"
-    credit: "Photo: 姒姓賢寧 / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Wan_Chai_Pak_Tai_Temple_Sam_Po_Temple_in_October_2025.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Wan_Chai_Pak_Tai_Temple_Sam_Po_Temple_in_October_2025.jpg/3840px-Wan_Chai_Pak_Tai_Temple_Sam_Po_Temple_in_October_2025.jpg
+    credit: 'Photo: 姒姓賢寧 / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Wan_Chai_Pak_Tai_Temple_Sam_Po_Temple_in_October_2025.jpg
 place:
-  id: "ChIJYbOXaGmqBjQR_V8OjzFJPlk"
-  name: "Wan Chai Pak Tai Temple"
-  address: "Lung On St, Wan Chai, Hong Kong Island, Hong Kong"
+  id: ChIJYbOXaGmqBjQR_V8OjzFJPlk
+  name: Wan Chai Pak Tai Temple
+  address: 'Lung On St, Wan Chai, Hong Kong Island, Hong Kong'
   rating: 4.5
-  userRatingsTotal: 401
-  googleMapsUrl: "https://maps.google.com/?cid=6430657795133956093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 421
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6430657795133956093&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.272972499999998
   lng: 114.1738067
-  phone: "+852 2573 2086"
+  phone: +852 2573 2086
   openingHours:
-    - "Monday: 8:00 AM – 5:00 PM"
-    - "Tuesday: 8:00 AM – 5:00 PM"
-    - "Wednesday: 8:00 AM – 5:00 PM"
-    - "Thursday: 8:00 AM – 5:00 PM"
-    - "Friday: 8:00 AM – 5:00 PM"
-    - "Saturday: 8:00 AM – 5:00 PM"
-    - "Sunday: 8:00 AM – 5:00 PM"
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-09-17
+    updated: 2026-09-17T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
@@ -54,24 +62,42 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_6b6c504a467a6a4f38565f52516a42716d4761584f62594a496843"
+    venueId: ven_6b6c504a467a6a4f38565f52516a42716d4761584f62594a496843
 tags:
-  - "wan chai"
-  - "historic site"
-quickAnswer: "Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes' walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. It's quietest between 8am and 10am on both weekdays and weekends, so an early visit gets you the incense smoke and quiet courtyard without the 2pm to 4pm weekday crowds or the 11am to 4pm weekend ones. Plan on 20 to 30 minutes unless you linger to watch the temple keepers at work."
+  - wan chai
+  - historic site
+quickAnswer: >-
+  Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes'
+  walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. It's quietest
+  between 8am and 10am on both weekdays and weekends, so an early visit gets you
+  the incense smoke and quiet courtyard without the 2pm to 4pm weekday crowds or
+  the 11am to 4pm weekend ones. Plan on 20 to 30 minutes unless you linger to
+  watch the temple keepers at work.
 faq:
-  - q: "How do I get to Wan Chai Pak Tai Temple?"
-    a: "It's on Lung On Street, about an 8 to 10 minute walk from Wan Chai MTR station, or a short walk from the Tin Hau tram stop on Queen's Road East."
-  - q: "What are the opening hours?"
-    a: "The temple is open every day from 8am to 5pm, with no variation across the week."
-  - q: "When is the quietest time to visit?"
-    a: "Both weekdays and weekends are calmest between 8am and 10am. Weekend afternoons from 11am to 4pm see the heaviest visitor numbers."
-  - q: "How long should I spend there?"
-    a: "Most visitors spend 20 to 30 minutes taking in the main hall, the Ming dynasty bronze statue and the roof ceramics, longer if you linger in the courtyard."
-  - q: "Is there an entrance fee?"
-    a: "No admission fee; a small donation toward upkeep is welcomed but not required."
+  - q: How do I get to Wan Chai Pak Tai Temple?
+    a: >-
+      It's on Lung On Street, about an 8 to 10 minute walk from Wan Chai MTR
+      station, or a short walk from the Tin Hau tram stop on Queen's Road East.
+  - q: What are the opening hours?
+    a: >-
+      The temple is open every day from 8am to 5pm, with no variation across the
+      week.
+  - q: When is the quietest time to visit?
+    a: >-
+      Both weekdays and weekends are calmest between 8am and 10am. Weekend
+      afternoons from 11am to 4pm see the heaviest visitor numbers.
+  - q: How long should I spend there?
+    a: >-
+      Most visitors spend 20 to 30 minutes taking in the main hall, the Ming
+      dynasty bronze statue and the roof ceramics, longer if you linger in the
+      courtyard.
+  - q: Is there an entrance fee?
+    a: >-
+      No admission fee; a small donation toward upkeep is welcomed but not
+      required.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-21'
 ---
 
 Lung On Street is a short, narrow lane that most visitors to Wan Chai never turn down, which is exactly why the temple at its end feels like a discovery even though it's marked on every map. The building is low and dark-tiled, its roofline heavy with ceramic figures, wedged between residential blocks so you come upon it almost by accident.
