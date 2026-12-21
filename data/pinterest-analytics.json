@@ -282,12 +282,33 @@
    },
    "attempted": 895,
    "failed": 0
+  },
+  {
+   "at": "2026-12-21",
+   "pins": 951,
+   "impressions": 81,
+   "saves": 0,
+   "outboundClicks": 0,
+   "before": {
+    "pins": 237,
+    "impressions": 0,
+    "saves": 0,
+    "outboundClicks": 0
+   },
+   "after": {
+    "pins": 714,
+    "impressions": 81,
+    "saves": 0,
+    "outboundClicks": 0
+   },
+   "attempted": 951,
+   "failed": 0
   }
  ],
- "at": "2026-12-14T00:52:17.819Z",
+ "at": "2026-12-21T00:53:49.597Z",
  "window": {
-  "start": "2026-11-14",
-  "end": "2026-12-14"
+  "start": "2026-11-21",
+  "end": "2026-12-21"
  },
  "pins": [
   {
@@ -6110,7 +6131,7 @@
    "pinId": "1103100502531192370",
    "country": "Philippines",
    "category": "event",
-   "impressions": 10,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6130,7 +6151,7 @@
    "pinId": "1103100502531192373",
    "country": "Georgia",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6170,7 +6191,7 @@
    "pinId": "1103100502531230247",
    "country": "Japan",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6180,7 +6201,7 @@
    "pinId": "1103100502531277200",
    "country": "Spain",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6220,7 +6241,7 @@
    "pinId": "1103100502531314611",
    "country": "Vietnam",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6230,7 +6251,7 @@
    "pinId": "1103100502531314616",
    "country": "Hong Kong",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6240,7 +6261,7 @@
    "pinId": "1103100502531314617",
    "country": "Peru",
    "category": "event",
-   "impressions": 2,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6260,7 +6281,7 @@
    "pinId": "1103100502531363014",
    "country": "Japan",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6270,7 +6291,7 @@
    "pinId": "1103100502531363016",
    "country": "Mexico",
    "category": "event",
-   "impressions": 2,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6520,7 +6541,7 @@
    "pinId": "1103100502531642368",
    "country": "Canada",
    "category": "attraction",
-   "impressions": 3,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6540,7 +6561,7 @@
    "pinId": "1103100502531665256",
    "country": "India",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6560,7 +6581,7 @@
    "pinId": "1103100502531665267",
    "country": "Peru",
    "category": "event",
-   "impressions": 5,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6650,7 +6671,7 @@
    "pinId": "1103100502531793332",
    "country": "Japan",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6660,7 +6681,7 @@
    "pinId": "1103100502531793334",
    "country": "India",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6670,7 +6691,7 @@
    "pinId": "1103100502531793339",
    "country": "France",
    "category": "event",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6740,7 +6761,7 @@
    "pinId": "1103100502531877782",
    "country": "Egypt",
    "category": "hidden-gem",
-   "impressions": 2,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6760,7 +6781,7 @@
    "pinId": "1103100502531877787",
    "country": "Egypt",
    "category": "hidden-gem",
-   "impressions": 1,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6770,7 +6791,7 @@
    "pinId": "1103100502531910872",
    "country": "United Arab Emirates",
    "category": "event",
-   "impressions": 2,
+   "impressions": 0,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -6910,7 +6931,7 @@
    "pinId": "1103100502532040613",
    "country": "India",
    "category": "event",
-   "impressions": 3,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -7060,7 +7081,7 @@
    "pinId": "1103100502532245828",
    "country": "Argentina",
    "category": "event",
-   "impressions": 25,
+   "impressions": 26,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -8420,7 +8441,7 @@
    "pinId": "1103100502533677232",
    "country": "South Korea",
    "category": "event",
-   "impressions": 0,
+   "impressions": 1,
    "saves": 0,
    "pinClicks": 0,
    "outboundClicks": 0
@@ -9229,6 +9250,566 @@
    "slug": "berlin-berlin-fashion-week",
    "pinId": "1103100502534477900",
    "country": "Germany",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "buenos-aires-foo-fighters-take-cover-tour",
+   "pinId": "1103100502534511063",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "buenos-aires-maluma-buenos-aires",
+   "pinId": "1103100502534511064",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "buenos-aires-pitbull-buenos-aires",
+   "pinId": "1103100502534511066",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "buenos-aires-reik-buenos-aires",
+   "pinId": "1103100502534511067",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cappadocia-wtt-feeder-cappadocia",
+   "pinId": "1103100502534556444",
+   "country": "Turkey",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cesenatico-trofeo-citta-di-cesenatico-atp-challenger",
+   "pinId": "1103100502534556446",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "chicago-onewe-us-tour-o-new-e-volution-vi",
+   "pinId": "1103100502534556448",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "christchurch-electric-avenue-festival",
+   "pinId": "1103100502534556460",
+   "country": "New Zealand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "christchurch-foo-fighters-nz-tour",
+   "pinId": "1103100502534586731",
+   "country": "New Zealand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cologne-evnne-fan-concert-one-take",
+   "pinId": "1103100502534586732",
+   "country": "Germany",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cologne-ntx-2027-europe-tour-x-connect-cologne",
+   "pinId": "1103100502534586733",
+   "country": "Germany",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "columbus-evnne-one-take-tour-columbus",
+   "pinId": "1103100502534586736",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "erzurum-erzurum-winter-run-runtostar-winter-by-passtiming",
+   "pinId": "1103100502534629934",
+   "country": "Turkey",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "glasgow-celtic-connections",
+   "pinId": "1103100502534629935",
+   "country": "United Kingdom",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "gudauri-fis-snowboard-world-cup-gudauri-snowboard-cross",
+   "pinId": "1103100502534629936",
+   "country": "Georgia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "hong-kong-world-grand-prix-snooker",
+   "pinId": "1103100502534629937",
+   "country": "Hong Kong",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "incheon-ateez-world-tour-2027-zero-to-all",
+   "pinId": "1103100502534664606",
+   "country": "South Korea",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu",
+   "pinId": "1103100502534664609",
+   "country": "Turkey",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "jakarta-akmu-akdongdeul-tour-in-jakarta",
+   "pinId": "1103100502534664611",
+   "country": "Indonesia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "jakarta-exo-kase-silent-city-in-jakarta",
+   "pinId": "1103100502534664612",
+   "country": "Indonesia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "abu-dhabi-idex-navdex-2027",
+   "pinId": "1103100502534709039",
+   "country": "United Arab Emirates",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "abu-dhabi-iifa-awards-2027",
+   "pinId": "1103100502534709041",
+   "country": "United Arab Emirates",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "bandung-tahura-trail-running-race",
+   "pinId": "1103100502534709042",
+   "country": "Indonesia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "bangkok-blue-25th-anniversary-tour-bangkok",
+   "pinId": "1103100502534709044",
+   "country": "Thailand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "berlin-sixdays-berlin-berlin-six-day-race",
+   "pinId": "1103100502534743074",
+   "country": "Germany",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "buriram-buriram-marathon",
+   "pinId": "1103100502534743076",
+   "country": "Thailand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cairo-cairo-international-book-fair",
+   "pinId": "1103100502534743077",
+   "country": "Egypt",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "daytona-beach-daytona-500",
+   "pinId": "1103100502534743078",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cairo-cairo-international-fashion-textile-expo",
+   "pinId": "1103100502534788808",
+   "country": "Egypt",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "dubai-hero-dubai-desert-classic",
+   "pinId": "1103100502534788809",
+   "country": "United Arab Emirates",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "dubai-whx-dubai-formerly-arab-health",
+   "pinId": "1103100502534788810",
+   "country": "United Arab Emirates",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "ho-chi-minh-city-dat-thep-city-trail",
+   "pinId": "1103100502534788814",
+   "country": "Vietnam",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+   "pinId": "1103100502534820779",
+   "country": "Turkey",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "jakarta-westlife-25-the-anniversary-world-tour-jakarta",
+   "pinId": "1103100502534820781",
+   "country": "Indonesia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung",
+   "pinId": "1103100502534820782",
+   "country": "Taiwan",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur",
+   "pinId": "1103100502534820785",
+   "country": "Malaysia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "los-angeles-frieze-los-angeles-2027",
+   "pinId": "1103100502534869522",
+   "country": "United States",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "madonna-di-campiglio-winter-marathon-madonna-di-campiglio-classic-car-rally",
+   "pinId": "1103100502534869523",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "manchester-nba-manchester-game-2027",
+   "pinId": "1103100502534869526",
+   "country": "United Kingdom",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "melbourne-melbourne-chinatown-lunar-new-year-festival",
+   "pinId": "1103100502534869528",
+   "country": "Australia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "mexico-city-fuerza-regida-mexico-city-residency",
+   "pinId": "1103100502534901572",
+   "country": "Mexico",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "mexico-city-nsqk-mexico-city-concert",
+   "pinId": "1103100502534901586",
+   "country": "Mexico",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "milan-justb-k-pop-rave-europe-tour-milan",
+   "pinId": "1103100502534901590",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "monaco-rallye-monte-carlo-wrc",
+   "pinId": "1103100502534901591",
+   "country": "France",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "montpellier-open-sud-de-france-atp-montpellier",
+   "pinId": "1103100502534950288",
+   "country": "France",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "new-delhi-delhi-international-open-chess-tournament",
+   "pinId": "1103100502534950290",
+   "country": "India",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "paris-festival-mondial-du-cirque-de-demain",
+   "pinId": "1103100502534950292",
+   "country": "France",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "paris-ntx-2027-europe-tour-x-connect-paris",
+   "pinId": "1103100502534950295",
+   "country": "France",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "phnom-penh-lunar-new-year-chinese-new-year-phnom-penh",
+   "pinId": "1103100502534986166",
+   "country": "Cambodia",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "predazzo-marcialonga-cross-country-ski-marathon",
+   "pinId": "1103100502534986171",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "rome-rome-marathon-run-rome-the-marathon",
+   "pinId": "1103100502534986175",
+   "country": "Italy",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "santa-maria-de-punilla-cosquin-rock-2027",
+   "pinId": "1103100502534986176",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "auckland-auckland-folk-festival",
+   "pinId": "1103100502535030933",
+   "country": "New Zealand",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "buenos-aires-lollapalooza-argentina-2027",
+   "pinId": "1103100502535030934",
+   "country": "Argentina",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "cadiz-cadiz-carnival-carnaval-de-cadiz",
+   "pinId": "1103100502535030935",
+   "country": "Spain",
+   "category": "event",
+   "impressions": 0,
+   "saves": 0,
+   "pinClicks": 0,
+   "outboundClicks": 0
+  },
+  {
+   "slug": "castellon-de-la-plana-castellon-marathon-half-marathon",
+   "pinId": "1103100502535030937",
+   "country": "Spain",
    "category": "event",
    "impressions": 0,
    "saves": 0,
