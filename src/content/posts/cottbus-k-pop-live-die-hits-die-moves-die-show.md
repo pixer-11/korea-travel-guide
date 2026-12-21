@@ -16,7 +16,6 @@ eventOrganizer:
 eventOffers:
   url: https://www.berlin.de/en/tickets/rock-pop/k-pop-live-die-hits-die-moves-die-show/2027-01-20-k-pop-live-die-hits-die-moves-die-show-e2807c0e-3d15-428b-ad51-6ba467740d20/
 eventFactsAsked: true
-gallery: []
 tags:
   - cottbus
   - event
@@ -34,6 +33,16 @@ faq:
     a: The Spremberger Straße shopping street and the Altmarkt are a few minutes away on foot. Staatstheater Cottbus is on Schillerplatz, and Branitz Park is on the southeastern edge of town.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg
+  credit: 'Photo: Seo Pretty / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg
+  focus:
+    x: 53
+    'y': 19
+    top: 5
+    bottom: 32
 ---
 
 ## A K-pop tribute, not a K-pop tour

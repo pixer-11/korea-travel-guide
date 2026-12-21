@@ -10166,5 +10166,37 @@
    "x": 50,
    "y": 50
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/b/bb/Auckland_skyline_from_harbour.png": {
+  "w": 2437,
+  "h": 1641,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_21.jpg/3840px-PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_21.jpg": {
+  "w": 3840,
+  "h": 2891,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/View_over_Rotorua_at_night.jpg/3840px-View_over_Rotorua_at_night.jpg": {
+  "w": 3840,
+  "h": 2259,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/5/5d/YuShan_Mt_skyline_9030.jpg": {
+  "w": 2048,
+  "h": 1536,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

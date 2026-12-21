@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Kumeū Showgrounds
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/bb/Auckland_skyline_from_harbour.png'
+  credit: 'Photo: WBPchur / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Auckland_skyline_from_harbour.png'
+  focus:
+    x: 50
+    y: 50
 tags:
   - auckland
   - event

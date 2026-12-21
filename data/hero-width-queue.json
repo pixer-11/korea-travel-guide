@@ -4427,48 +4427,51 @@
   "singapore-singapore-fringe-festival\u0001https://upload.wikimedia.org/wikipedia/commons/2/27/Singapore_skyline_2022.jpg": 2560,
   "valencia-fallas-2027-crida-opening-ceremony\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Puerta_de_los_Serranos%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-29%2C_DD_30.JPG": 3806,
   "vancouver-dine-out-vancouver-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Vancouver_%28BC%2C_Canada%29%2C_Canada_Place_--_2022_--_2093.jpg/3840px-Vancouver_%28BC%2C_Canada%29%2C_Canada_Place_--_2022_--_2093.jpg": 3840,
-  "veracruz-medio-maraton-puerto-de-veracruz\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg/1280px-Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg": 1280
+  "veracruz-medio-maraton-puerto-de-veracruz\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg/1280px-Miguel_Aleman_Blvd%2C_Veracruz%2C_p1_2019.jpg": 1280,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/e/ef/Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg": 1319,
+  "macau-macau-international-kart-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Coloane_Karting_Track_03-11-2024%282%29.jpg/3840px-Coloane_Karting_Track_03-11-2024%282%29.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
    "width": 1080,
-   "attempts": 20,
-   "nextTry": "2026-12-21",
+   "attempts": 21,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "ajman-souryana-restaurant-and-cafe": {
    "width": 1100,
-   "attempts": 20,
-   "nextTry": "2026-12-21",
+   "attempts": 21,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "hue-maison-trang": {
    "width": 1080,
-   "attempts": 20,
-   "nextTry": "2026-12-21",
+   "attempts": 21,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "jeonju-jeonju-hanok-village-cafe-masirange": {
    "width": 1080,
-   "attempts": 20,
-   "nextTry": "2026-12-21",
+   "attempts": 21,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "phuket-day-night-of-phuket": {
    "width": 1080,
-   "attempts": 20,
-   "nextTry": "2026-12-21",
+   "attempts": 21,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
   "provence-lavender-sunflower-field": {
    "width": 1080,
-   "attempts": 20,
-   "nextTry": "2026-12-21",
+   "attempts": 21,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-03",
    "lastResult": "no-wider"
   },
@@ -4481,8 +4484,8 @@
   },
   "el-nido-taraw-cliff": {
    "width": 960,
-   "attempts": 19,
-   "nextTry": "2026-12-21",
+   "attempts": 20,
+   "nextTry": "2026-12-28",
    "flaggedAt": "2026-08-10",
    "lastResult": "no-wider"
   },
@@ -4979,5 +4982,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-21T08:18:30.979Z"
+ "updated": "2026-12-21T19:38:37.815Z"
 }

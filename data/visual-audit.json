@@ -2030,6 +2030,12 @@
   "reason": "publish gate: Gallery interior with artworks, representative of art gallery",
   "at": "2026-10-21T07:49:46.778Z"
  },
+ "auckland-auckland-folk-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Folk_music_on_the_street.jpg/3840px-Folk_music_on_the_street.jpg": {
+  "slug": "auckland-auckland-folk-festival",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random street musicians, no connection to Auckland Folk Festival venue",
+  "at": "2026-12-21T19:36:46.518Z"
+ },
  "auckland-auckland-folk-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Folk_music_in_Gozo.jpg/3840px-Folk_music_in_Gozo.jpg": {
   "slug": "auckland-auckland-folk-festival",
   "verdict": "MISMATCH",
@@ -5210,8 +5216,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Interior dome structure, river view, Belfast landmarks visib",
-  "at": "2026-12-18T19:36:16.158Z"
+  "reason": "patrol replace: Interior of The Dome, Belfast's iconic geodesic structure",
+  "at": "2026-12-21T19:36:52.435Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_07.jpg": {
   "slug": "belfast-the-dome",
@@ -10343,6 +10349,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Wynn Palace exterior with signage and fountain show",
   "at": "2026-10-09T14:29:29.968Z"
+ },
+ "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/e/ef/Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg": {
+  "slug": "cottbus-k-pop-live-die-hits-die-moves-die-show",
+  "verdict": "MATCH",
+  "reason": "patrol replace: K-pop performer on stage with concert backdrop",
+  "at": "2026-12-21T19:36:57.949Z"
  },
  "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Sunny_at_the_Tencent_K-POP_LIve_Music_in_August_2015.jpg": {
   "slug": "cottbus-k-pop-live-die-hits-die-moves-die-show",
@@ -25283,6 +25295,12 @@
   "reason": "hand-reviewed: filename shares only \"kart\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-21T07:45:43.723Z"
  },
+ "macau-macau-international-kart-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Coloane_Karting_Track_03-11-2024%282%29.jpg/3840px-Coloane_Karting_Track_03-11-2024%282%29.jpg": {
+  "slug": "macau-macau-international-kart-grand-prix",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Karting circuit with distinctive white barriers, track desig",
+  "at": "2026-12-21T19:37:15.584Z"
+ },
  "macau-max-changmin-live-session-resonance-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/c/c7/Kpop_World_Festival_112.jpg": {
   "slug": "macau-max-changmin-live-session-resonance-in-macau",
   "verdict": "MATCH",
@@ -35736,6 +35754,18 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"tarawera\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-21T07:45:43.877Z"
+ },
+ "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/f/f3/Tarawera-0865.jpg": {
+  "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Lake with birds, not ultramarathon event or venue",
+  "at": "2026-12-21T19:37:25.312Z"
+ },
+ "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/f/fc/Tarawera-0860.jpg": {
+  "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Lake with swans, unrelated to ultramarathon event",
+  "at": "2026-12-21T19:37:26.627Z"
  },
  "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Tarawera_%2832082877964%29.jpg/3840px-Tarawera_%2832082877964%29.jpg": {
   "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
@@ -47190,6 +47220,18 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior view of York Minster cathedral, representative hero shot",
   "at": "2026-10-01T14:40:03.676Z"
+ },
+ "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/0/0c/Snooker_Nations_2018-19.png": {
+  "slug": "yushan-world-open-snooker",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a map diagram, not the venue or event",
+  "at": "2026-12-21T19:37:43.535Z"
+ },
+ "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/5/56/Snooker_tournaments_2020.png": {
+  "slug": "yushan-world-open-snooker",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: This is a map/diagram, not event or venue photo",
+  "at": "2026-12-21T19:37:44.923Z"
  },
  "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg": {
   "slug": "yushan-world-open-snooker",

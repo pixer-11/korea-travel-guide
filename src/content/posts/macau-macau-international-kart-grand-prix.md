@@ -14,7 +14,6 @@ eventOrganizer:
   name: Automobile General Association of Macau, China
   url: http://www.aamcauto.org.mo
 eventFactsAsked: true
-gallery: []
 tags:
   - macau
   - event
@@ -32,6 +31,14 @@ faq:
     a: Coloane Village is close by, with the Chapel of St Francis Xavier and Lord Stow's Bakery, known for its egg tarts. Hac Sa Beach and its dark sand are a few minutes along the coast.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Coloane_Karting_Track_03-11-2024%282%29.jpg/3840px-Coloane_Karting_Track_03-11-2024%282%29.jpg
+  credit: 'Photo: LN9267 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Coloane_Karting_Track_03-11-2024(2).jpg
+  focus:
+    x: 50
+    'y': 45
 ---
 
 ## Four days of karts in Coloane

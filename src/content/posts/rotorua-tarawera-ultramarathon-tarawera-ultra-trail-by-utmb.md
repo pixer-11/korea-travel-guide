@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-20'
 eventRecurring: true
 eventVenue: Village Green, Lakefront Drive, Rotorua
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/View_over_Rotorua_at_night.jpg/3840px-View_over_Rotorua_at_night.jpg'
+  credit: 'Photo: Pseudopanax at English Wikipedia / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:View_over_Rotorua_at_night.jpg'
+  focus:
+    x: 50
+    y: 50
 tags:
   - rotorua
   - event

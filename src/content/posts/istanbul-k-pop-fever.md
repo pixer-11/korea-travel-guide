@@ -19,6 +19,14 @@ eventPerformer:
   name: K-Pop Fever
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_21.jpg/3840px-PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_21.jpg'
+  credit: 'Photo: Sourabh.biswas003 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:PXL_20241210_132320110_Istanbul_Cityscape_from_Bosphorus_Strait_Cruise_T%C3%BCrkiye_21.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - istanbul
