@@ -28,14 +28,6 @@ faq:
     a: Government Gardens and the Rotorua Museum's Bath House building are a short walk from the Village Green. So is the lakeside village of Ōhinemutu. Te Puia's geysers and the Polynesian Spa's hot pools are popular for recovery days.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Tarawera-0834.jpg
-  credit: 'Photo: QFSE Media / Wikimedia Commons (CC BY-SA 3.0 nz)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Tarawera-0834.jpg
-  focus:
-    x: 50
-    'y': 50
 ---
 
 Lake Rotorua lies flat and pale at the end of Lakefront Drive. Steam drifts up from vents around the town, and black-headed gulls work the shoreline. In mid-February the Village Green beside the water becomes base camp for one of the Southern Hemisphere's best-known trail races. Finish arches, timing mats and crew tents take over a lawn that normally hosts picnics.

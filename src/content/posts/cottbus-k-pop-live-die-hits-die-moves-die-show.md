@@ -16,16 +16,6 @@ eventOrganizer:
 eventOffers:
   url: https://www.berlin.de/en/tickets/rock-pop/k-pop-live-die-hits-die-moves-die-show/2027-01-20-k-pop-live-die-hits-die-moves-die-show-e2807c0e-3d15-428b-ad51-6ba467740d20/
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Sunny_at_the_Tencent_K-POP_LIve_Music_in_August_2015.jpg
-  credit: 'Photo: Seo Pretty / Wikimedia Commons (CC BY 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Sunny_at_the_Tencent_K-POP_LIve_Music_in_August_2015.jpg
-  focus:
-    x: 55
-    'y': 31
-    top: 0
-    bottom: 62
 gallery: []
 tags:
   - cottbus

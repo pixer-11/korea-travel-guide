@@ -14,16 +14,6 @@ eventOrganizer:
   name: Automobile General Association of Macau, China
   url: http://www.aamcauto.org.mo
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/f/fd/Klara_Kowalczyk_in_the_F1_Academy_DyD_kart.jpg
-  credit: 'Photo: Ubik~plwiki / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Klara_Kowalczyk_in_the_F1_Academy_DyD_kart.jpg
-  focus:
-    x: 46
-    'y': 18
-    top: 10
-    bottom: 25
 gallery: []
 tags:
   - macau

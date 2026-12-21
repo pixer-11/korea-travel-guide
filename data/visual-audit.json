@@ -2032,9 +2032,9 @@
  },
  "auckland-auckland-folk-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Folk_music_in_Gozo.jpg/3840px-Folk_music_in_Gozo.jpg": {
   "slug": "auckland-auckland-folk-festival",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Folk musicians performing with percussion instruments",
-  "at": "2026-12-20T21:21:00.365Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"folk\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-21T07:45:43.258Z"
  },
  "auckland-auckland-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Auckland_Museum_%E2%80%9CUnder_the_Dome%E2%80%9D.jpg/3840px-Auckland_Museum_%E2%80%9CUnder_the_Dome%E2%80%9D.jpg": {
   "slug": "auckland-auckland-museum",
@@ -10346,9 +10346,9 @@
  },
  "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Sunny_at_the_Tencent_K-POP_LIve_Music_in_August_2015.jpg": {
   "slug": "cottbus-k-pop-live-die-hits-die-moves-die-show",
-  "verdict": "MATCH",
-  "reason": "event publish gate: K-pop performer with mic, fits event theme",
-  "at": "2026-12-20T20:56:32.622Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-21T07:45:43.414Z"
  },
  "courchevel-courchevel-alpine-ski-world-cup-women-s-slalom\u0001https://upload.wikimedia.org/wikipedia/commons/b/b1/Alpine_002.jpg": {
   "slug": "courchevel-courchevel-alpine-ski-world-cup-women-s-slalom",
@@ -18193,9 +18193,9 @@
  },
  "istanbul-k-pop-fever\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
   "slug": "istanbul-k-pop-fever",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer on stage, fits K-Pop event hero",
-  "at": "2026-12-20T20:55:39.712Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-21T07:45:43.569Z"
  },
  "istanbul-k-pop-forever\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
   "slug": "istanbul-k-pop-forever",
@@ -25279,9 +25279,9 @@
  },
  "macau-macau-international-kart-grand-prix\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Klara_Kowalczyk_in_the_F1_Academy_DyD_kart.jpg": {
   "slug": "macau-macau-international-kart-grand-prix",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Kart racer in gear seated in go-kart, event-relevant",
-  "at": "2026-12-20T20:58:00.294Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"kart\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-21T07:45:43.723Z"
  },
  "macau-max-changmin-live-session-resonance-in-macau\u0001https://upload.wikimedia.org/wikipedia/commons/c/c7/Kpop_World_Festival_112.jpg": {
   "slug": "macau-max-changmin-live-session-resonance-in-macau",
@@ -35733,9 +35733,9 @@
  },
  "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/e/ee/Tarawera-0834.jpg": {
   "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Lake Tarawera and forest, Rotorua venue context",
-  "at": "2026-12-20T21:22:20.028Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"tarawera\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-21T07:45:43.877Z"
  },
  "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Tarawera_%2832082877964%29.jpg/3840px-Tarawera_%2832082877964%29.jpg": {
   "slug": "rotorua-tarawera-ultramarathon-tarawera-ultra-trail-by-utmb",
@@ -47193,9 +47193,9 @@
  },
  "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg": {
   "slug": "yushan-world-open-snooker",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Snooker tournament venue with tables, matches this event type",
-  "at": "2026-12-20T20:53:44.158Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"snooker\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-21T07:45:44.031Z"
  },
  "zamboanga-city-zamboanga-hermosa-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Hermosa_Festival_of_Zamboanga.jpg/3840px-Hermosa_Festival_of_Zamboanga.jpg": {
   "slug": "zamboanga-city-zamboanga-hermosa-festival",

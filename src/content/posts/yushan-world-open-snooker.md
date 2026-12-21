@@ -14,14 +14,6 @@ eventOrganizer:
   name: World Snooker Tour
   url: https://www.wst.tv
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg
-  credit: 'Photo: Bvayb / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:World_Championship_Snooker_2_tables.jpg
-  focus:
-    x: 55
-    'y': 50
 gallery: []
 tags:
   - yushan
