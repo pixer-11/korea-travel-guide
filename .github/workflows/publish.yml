@@ -1040,9 +1040,15 @@ jobs:
       # wake it — about five hours on main and not on the site (found 2026-09-28,
       # same on 09-27; triggering_actor=github-actions[bot] on both).
       # workflow_dispatch is the one event GITHUB_TOKEN may start, so hand off
-      # explicitly — only for a bot-started run. A schedule or human run still gets
-      # its workflow_run, so the two paths never both fire for one publish. When
-      # backfill.yml calls this file, event_name is the caller's, so this skips.
+      # explicitly for a bot-started run. When backfill.yml calls this file,
+      # event_name is the caller's, so this skips.
+      #
+      # And for the alarm (2026-12-22): since 12-16 the social-alarm worker starts
+      # the daily run with the owner's token, so the bot test was false and every
+      # day's posts waited 20-31 minutes behind the audit build again (commit to
+      # live: 35 min on 12-15, 54-66 after). That run does get a workflow_run when
+      # it ends; build-check's gate turns it away, because by then a deploy that
+      # carries everything is already out.
       #
       # Here, not at the end of the job (2026-11-08): the audit build below takes
       # 63-77 minutes, and a hand-off behind it meant the posts went live around
@@ -1055,7 +1061,7 @@ jobs:
       # step may not push and still go on, and its commit would then reach main
       # with the ledgers, behind this deploy, so it gets one more push first.
       - name: Start the deploy (build-check) on main
-        if: github.event_name == 'workflow_dispatch' && github.triggering_actor == 'github-actions[bot]'
+        if: github.event_name == 'workflow_dispatch' && (github.triggering_actor == 'github-actions[bot]' || inputs.alarm == 'true')
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

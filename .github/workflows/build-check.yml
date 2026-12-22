@@ -108,6 +108,8 @@ on:
       # Weekly audit output and the newsletter send log: bookkeeping the build
       # never reads, each worth one pointless deploy per write.
       - '!data/full-audit.json'
+      # Committed by the publish run after it has started its own deploy.
+      - '!data/issue-ledger.json'
       - '!data/newsletter-sent-log.json'
       - '!data/visual-audit.json'
       - '!data/published.json'
@@ -175,7 +177,29 @@ jobs:
           if [ "$n" = "0" ]; then echo "idle=true" >> "$GITHUB_OUTPUT"; echo "nothing new to ship — skipping the deploy"; exit 0; fi
           main=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha) || main=""
           head="${{ github.event.workflow_run.head_sha }}"
-          echo "main=${main:-unknown} producer head=$head"
+          # The daily publish starts a deploy itself, before its long audit build
+          # (publish.yml, 2026-12-22). Then the question is what main gained since
+          # THAT deploy, not since the producer started. It may still be running:
+          # wait for its result (up to 50 minutes), because skipping on a deploy
+          # that then fails would leave the day's posts on main and nowhere else.
+          # Only a success counts, and what it shipped is what the live site says
+          # (build.txt): the run checks out main when it starts, not when it was asked.
+          since="${{ github.event.workflow_run.run_started_at }}"
+          shipped=""
+          for i in $(seq 1 50); do
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/build-check.yml/runs?event=workflow_dispatch&branch=main&per_page=10" \
+                  --jq "[.workflow_runs[] | select(.created_at >= \"$since\")][0] | select(. != null) | \"\(.status) \(.conclusion) \(.head_sha)\"") || run=""
+            case "$run" in
+              '') break ;;
+              'completed success '*)
+                shipped=$(curl -fsS -m 20 "https://wanderatlasguides.com/build.txt?v=$GITHUB_RUN_ID" | grep -oE '^[0-9a-f]{40}') || shipped="${run##* }"
+                break ;;
+              completed*) break ;;
+              *) sleep 60 ;;
+            esac
+          done
+          [ -z "$shipped" ] || head="$shipped"
+          echo "main=${main:-unknown} compared with=$head${shipped:+ (deploy already started)}"
           [ -n "$main" ] || exit 0                       # unreadable → build (fail open)
           if [ "$main" = "$head" ]; then echo "idle=true" >> "$GITHUB_OUTPUT"; echo "the run pushed nothing — skipping the deploy"; exit 0; fi
           # main moved. Ship only if something the SITE is built from changed —
@@ -270,72 +294,6 @@ jobs:
       # NEVER blocks the deploy. A stale site is the worse failure — eight
       # commits sat unshipped on 2026-08-10 and nothing alarmed — so a feed
       # inconsistency reports and the ship still goes out.
-      # The share image of the HOME PAGE and the hubs is picked from among their
-      # children, so one child with a 1024px hero disqualifies the whole hub from
-      # Discover's large card. scan-hero-widths covers posts and runs nightly;
-      # nothing covered the hubs, and this audit sat unwired since 2026-08-06.
-      # 37 audits in scripts/ read the INPUTS — frontmatter, translation JSON,
-      # data files. Three read dist/. So a defect that only exists once the
-      # templates have run is invisible to all of them, and the only thing that
-      # ever finds one is a person opening the live site. That is why an
-      # outside review keeps returning "new" defects that have shipped for
-      # weeks: five of the eight P0 items in the 2026-09-10 diagnosis were this
-      # shape, and every one of them had passed a green CI.
-      #
-      # Runs on every push to main, mine included — the point is to catch what
-      # a change to a template does to the 6,600 pages it renders.
-      - name: Finished pages, not just their ingredients
-        id: rendered
-        continue-on-error: true
-        run: |
-          set -o pipefail
-          node scripts/audit-rendered-pages.mjs 2>&1 | tee /tmp/rendered.log
-
-      - name: Report a defect that only exists after rendering
-        if: steps.rendered.outcome == 'failure'
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
-          {
-            echo "🧾 렌더된 페이지 검사에서 결함이 나왔습니다 (배포는 정상 진행됨)"
-            echo "소스가 아니라 완성된 HTML에서만 보이는 부류입니다 — 미치환 변수·빈 이미지·지난 날짜·h1 이상."
-            echo "대개 템플릿 한 곳이 원인이고, 그 한 곳이 수백 페이지에 퍼집니다."
-            echo "커밋: ${GITHUB_SHA:0:7}"
-            echo
-            tail -c 1400 /tmp/rendered.log
-          } > /tmp/rendered-msg.txt
-          curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
-            --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
-            --data-urlencode "text@/tmp/rendered-msg.txt" >/dev/null || true
-
-      - name: Share-image width on home and hubs
-        id: ogwidth
-        continue-on-error: true
-        run: |
-          set -o pipefail
-          node scripts/audit-og-width.mjs 2>&1 | tee /tmp/og-width.log
-
-      # Wired 2026-09-08 without a voice: it failed on the first full build after
-      # the WebP fix and the only place that said so was the log. Same shape as
-      # the feed and sitemap reports below — report, never block the ship.
-      - name: Report a narrow or unmeasurable share image
-        if: steps.ogwidth.outcome == 'failure'
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
-          {
-            echo "🖼 공유 이미지 폭 검사가 실패했습니다 (배포는 정상 진행됨)"
-            echo "1200px 미만이면 구글 디스커버 큰 카드에서 빠지고, 못 잰 것이 많으면 검사가 아무것도 못 본 것입니다."
-            echo "커밋: ${GITHUB_SHA:0:7}"
-            echo
-            tail -c 1200 /tmp/og-width.log
-          } > /tmp/og-msg.txt
-          curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage"             --data-urlencode chat_id="$TELEGRAM_CHAT_ID"             --data-urlencode "text@/tmp/og-msg.txt" >/dev/null || true
-
       - name: Feed / noindex consistency
         id: feedaudit
         continue-on-error: true
@@ -459,3 +417,71 @@ jobs:
           curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
             --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
             --data-urlencode "text@/tmp/msg.txt" >/dev/null || true
+
+      # Below the deploy since 2026-12-22: these two never block it, and together
+      # they held every deploy back 2.4-3.2 minutes. A failed deploy skips them.
+      # The share image of the HOME PAGE and the hubs is picked from among their
+      # children, so one child with a 1024px hero disqualifies the whole hub from
+      # Discover's large card. scan-hero-widths covers posts and runs nightly;
+      # nothing covered the hubs, and this audit sat unwired since 2026-08-06.
+      # 37 audits in scripts/ read the INPUTS — frontmatter, translation JSON,
+      # data files. Three read dist/. So a defect that only exists once the
+      # templates have run is invisible to all of them, and the only thing that
+      # ever finds one is a person opening the live site. That is why an
+      # outside review keeps returning "new" defects that have shipped for
+      # weeks: five of the eight P0 items in the 2026-09-10 diagnosis were this
+      # shape, and every one of them had passed a green CI.
+      #
+      # Runs on every push to main, mine included — the point is to catch what
+      # a change to a template does to the 6,600 pages it renders.
+      - name: Finished pages, not just their ingredients
+        id: rendered
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          node scripts/audit-rendered-pages.mjs 2>&1 | tee /tmp/rendered.log
+
+      - name: Report a defect that only exists after rendering
+        if: steps.rendered.outcome == 'failure'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
+          {
+            echo "🧾 렌더된 페이지 검사에서 결함이 나왔습니다 (배포는 정상 진행됨)"
+            echo "소스가 아니라 완성된 HTML에서만 보이는 부류입니다 — 미치환 변수·빈 이미지·지난 날짜·h1 이상."
+            echo "대개 템플릿 한 곳이 원인이고, 그 한 곳이 수백 페이지에 퍼집니다."
+            echo "커밋: ${GITHUB_SHA:0:7}"
+            echo
+            tail -c 1400 /tmp/rendered.log
+          } > /tmp/rendered-msg.txt
+          curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+            --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
+            --data-urlencode "text@/tmp/rendered-msg.txt" >/dev/null || true
+
+      - name: Share-image width on home and hubs
+        id: ogwidth
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          node scripts/audit-og-width.mjs 2>&1 | tee /tmp/og-width.log
+
+      # Wired 2026-09-08 without a voice: it failed on the first full build after
+      # the WebP fix and the only place that said so was the log. Same shape as
+      # the feed and sitemap reports below — report, never block the ship.
+      - name: Report a narrow or unmeasurable share image
+        if: steps.ogwidth.outcome == 'failure'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
+          {
+            echo "🖼 공유 이미지 폭 검사가 실패했습니다 (배포는 정상 진행됨)"
+            echo "1200px 미만이면 구글 디스커버 큰 카드에서 빠지고, 못 잰 것이 많으면 검사가 아무것도 못 본 것입니다."
+            echo "커밋: ${GITHUB_SHA:0:7}"
+            echo
+            tail -c 1200 /tmp/og-width.log
+          } > /tmp/og-msg.txt
+          curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage"             --data-urlencode chat_id="$TELEGRAM_CHAT_ID"             --data-urlencode "text@/tmp/og-msg.txt" >/dev/null || true

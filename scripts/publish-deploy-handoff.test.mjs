@@ -9,6 +9,7 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 
 const WF = fileURLToPath(new URL('../.github/workflows/publish.yml', import.meta.url));
+const BC = fileURLToPath(new URL('../.github/workflows/build-check.yml', import.meta.url));
 const load = () => yaml.load(readFileSync(WF, 'utf8'));
 
 const isHandoff = (s) => /^\s*gh workflow run build-check\.yml\b/m.test(s.run ?? '');
@@ -33,6 +34,8 @@ function handoffProblems(doc) {
   // Scan-hero-widths can quarantine a post and its step tolerates a failed push.
   if (!/git-push-retry\.sh[\s\S]*gh workflow run/.test(step.run)) found.push('an unpushed commit would miss this deploy');
   if (!/workflow_dispatch/.test(step.if ?? '') || !/github-actions\[bot\]/.test(step.if ?? '')) found.push('fires for a run that already gets workflow_run');
+  // The alarm worker starts the daily run with a person's token, not the bot's.
+  if (!/inputs\.alarm == 'true'/.test(step.if ?? '')) found.push('the daily alarm run waits behind the audit build');
   for (const [name, job] of Object.entries(doc.jobs)) {
     if (name !== 'generate' && (job.steps ?? []).some(isHandoff)) found.push(`second hand-off in job ${name}`);
   }
@@ -50,6 +53,32 @@ function movedBefore(where) {
 
 test('the real workflow hands off once, after the repairs and before the audit build', () => {
   assert.deepEqual(handoffProblems(load()), []);
+});
+
+test('the daily alarm run hands off too, and its workflow_run is measured from that deploy', () => {
+  const doc = load();
+  const step = doc.jobs.generate.steps.find(isHandoff);
+  step.if = "github.event_name == 'workflow_dispatch' && github.triggering_actor == 'github-actions[bot]'"; // 12-16 to 12-21
+  assert.ok(handoffProblems(doc).includes('the daily alarm run waits behind the audit build'));
+  const gate = yaml.load(readFileSync(BC, 'utf8')).jobs.gate.steps[0].run;
+  assert.match(gate, /build-check\.yml\/runs\?event=workflow_dispatch/);
+  assert.match(gate, /\[ -z "\$shipped" \] \|\| head="\$shipped"/);
+  // a deploy that is still running, or that failed, has not shipped anything
+  assert.match(gate, /'completed success '\*\)\n\s+shipped=/);
+  assert.match(gate, /\*\) sleep 60 ;;/);
+});
+
+test('the ledgers pushed after the hand-off do not ask for a second deploy', () => {
+  const paths = yaml.load(readFileSync(BC, 'utf8'));
+  const list = (paths.on ?? paths[true]).push.paths;
+  for (const f of ['data/issue-ledger.json']) assert.ok(list.includes('!' + f), f);
+});
+
+test('report-only page audits never hold the deploy back', () => {
+  const names = yaml.load(readFileSync(BC, 'utf8')).jobs.build.steps.map((s) => s.name);
+  const deploy = names.indexOf('Deploy to Cloudflare Workers');
+  assert.ok(deploy > 0);
+  for (const n of ['Finished pages, not just their ingredients', 'Share-image width on home and hubs']) assert.ok(names.indexOf(n) > deploy, n);
 });
 
 test('a hand-off behind the audit build is refused', () => {
