@@ -513,5 +513,20 @@
       "If you want a local eSIM rather than a travel one, plan to buy it at a shop after you land and bring your passport. Orange lists tourists as eligible, but its own FAQ also says foreigners need valid residence, so ask at the counter first.",
       "Download offline maps and save your hotel addresses, train tickets and tour pick-up details before the road transfers between Luxor, Aswan and Abu Simbel or a boat day on the Red Sea."
     ]
+  },
+  "kazakhstan": {
+    "name": "Kazakhstan",
+    "carriers": [
+      "Beeline",
+      "Kcell (activ)",
+      "Tele2 / Altel"
+    ],
+    "intro": "Kazakhstan's mobile networks are Beeline, Kcell (which also runs the activ brand) and Tele2 with its sister brand Altel. Beeline and Tele2 sell eSIM lines through their own apps, but a local line brings paperwork with it: every phone used with a Kazakh SIM has to be registered. Beeline says a visitor who roams on a foreign SIM does not have to register the phone. Travel eSIMs from international sellers normally work as roaming, so for a short trip one is usually the simpler choice; ask the seller to confirm it before you buy.",
+    "coverage": "Expect a steady signal in Almaty, Astana, Shymkent and the other large cities. It thins out fast in the steppe and the mountains, and the UK Foreign Office warns that mobile coverage in remote trekking areas is very limited. Plan for gaps on the way to Charyn Canyon, the Kolsai and Kaindy lakes, Altyn-Emel and the Mangystau desert.",
+    "tips": [
+      "If you do buy a local SIM or eSIM, the phone itself needs verifying too. Beeline says a phone the state database does not recognise may use the network for 30 days from the first registration attempt and is then cut off unless its owner has confirmed it was brought in legally. For that, a foreigner needs a local ID number (IIN), a digital signature and a border-crossing certificate from the QazETA app.",
+      "Install a travel eSIM on Wi-Fi before you fly and switch it on after landing. That leaves time to ask the seller which Kazakh network it uses.",
+      "Download offline maps and save your bookings before you leave Almaty for Charyn Canyon, the Kolsai Lakes or Altyn-Emel. These are long drives with few towns on the way."
+    ]
   }
 }

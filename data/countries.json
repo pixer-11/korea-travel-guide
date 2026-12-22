@@ -66,7 +66,15 @@
         "Okayama",
         "Kurashiki"
       ],
-      "continent": "Asia"
+      "continent": "Asia",
+      "pausedRegions": [
+        "Matsuyama",
+        "Takamatsu",
+        "Naoshima",
+        "Teshima",
+        "Okayama",
+        "Kurashiki"
+      ]
     },
     {
       "name": "United States",
@@ -254,7 +262,10 @@
         "Phong Nha",
         "Ha Giang"
       ],
-      "continent": "Asia"
+      "continent": "Asia",
+      "pausedRegions": [
+        "Sapa"
+      ]
     },
     {
       "name": "United Arab Emirates",
@@ -859,6 +870,32 @@
         "Dahab"
       ],
       "continent": "Africa"
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "kz",
+      "priority": 31,
+      "slug": "kazakhstan",
+      "flag": "🇰🇿",
+      "active": true,
+      "blurb": "Almaty sits right under the Tian Shan, with the ski slopes of Shymbulak a gondola ride up the valley, while Astana sets futuristic towers in the middle of the steppe. Beyond the two cities lie the red walls of Charyn Canyon, the sunken forest of Lake Kaindy, the blue-tiled mausoleum of Turkistan and the white cliffs of Mangystau. Distances are huge, so most trips start in Almaty and add one or two regions.",
+      "regions": [
+        "Almaty",
+        "Astana",
+        "Shymkent",
+        "Turkistan",
+        "Saty",
+        "Charyn",
+        "Altyn-Emel",
+        "Burabay",
+        "Mangystau",
+        "Karaganda",
+        "Taraz",
+        "Semey",
+        "Oskemen",
+        "Pavlodar"
+      ],
+      "continent": "Asia"
     }
   ]
 }

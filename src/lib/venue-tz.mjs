@@ -43,6 +43,9 @@ export const COUNTRY_TZ = {
   // so one zone is right for any venue and an unlisted city never falls to null (2026-10-25).
   Argentina: 'America/Argentina/Buenos_Aires',
   Egypt: 'Africa/Cairo', // zone1970.tab: one zone for the whole country; the zone data carries the daylight saving (2026-11-09)
+  // zone1970.tab still lists seven Kazakh zones, but they differ only in history:
+  // the whole country has kept UTC+5 with no daylight saving since 1 March 2024 (2026-12-22).
+  Kazakhstan: 'Asia/Almaty',
 };
 
 const ET = 'America/New_York', CT = 'America/Chicago', PT = 'America/Los_Angeles';

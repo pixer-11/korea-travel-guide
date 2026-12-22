@@ -1859,6 +1859,114 @@
     "zh": "春分之日",
     "es": "Día del Equinoccio de Primavera"
   },
+  "Kazakhstan|Capital Day": {
+    "ko": "수도의 날",
+    "ja": "首都の日",
+    "es": "Día de la Capital",
+    "zh": "首都日"
+  },
+  "Kazakhstan|Constitution Day": {
+    "ko": "헌법의 날",
+    "ja": "憲法記念日",
+    "es": "Día de la Constitución",
+    "zh": "宪法日"
+  },
+  "Kazakhstan|Defender of the Fatherland Day": {
+    "ko": "조국 수호자의 날",
+    "ja": "祖国防衛の日",
+    "es": "Día del Defensor de la Patria",
+    "zh": "祖国保卫者日"
+  },
+  "Kazakhstan|Eid al-Adha (estimated)": {
+    "ko": "이드 알아드하(잠정)",
+    "ja": "イード・アル=アドハー（暫定）",
+    "es": "Eid al-Adha (fecha provisional)",
+    "zh": "宰牲节（暂定）"
+  },
+  "Kazakhstan|Independence Day": {
+    "ko": "독립기념일",
+    "ja": "独立記念日",
+    "es": "Día de la Independencia",
+    "zh": "独立日"
+  },
+  "Kazakhstan|International Women's Day": {
+    "ko": "세계 여성의 날",
+    "ja": "国際女性デー",
+    "es": "Día Internacional de la Mujer",
+    "zh": "国际妇女节"
+  },
+  "Kazakhstan|International Women's Day (observed)": {
+    "ko": "세계 여성의 날 대체 공휴일",
+    "ja": "国際女性デー(振替休日)",
+    "es": "Día Internacional de la Mujer (trasladado)",
+    "zh": "国际妇女节(顺延假期)"
+  },
+  "Kazakhstan|Kazakhstan's People Solidarity Holiday": {
+    "ko": "카자흐스탄 국민 단결의 날",
+    "ja": "カザフスタン国民統一の日",
+    "es": "Día de la Unidad del Pueblo de Kazajistán",
+    "zh": "哈萨克斯坦人民团结日"
+  },
+  "Kazakhstan|Kazakhstan's People Solidarity Holiday (observed)": {
+    "ko": "카자흐스탄 국민 단결의 날 대체 공휴일",
+    "ja": "カザフスタン国民統一の日(振替休日)",
+    "es": "Día de la Unidad del Pueblo de Kazajistán (trasladado)",
+    "zh": "哈萨克斯坦人民团结日(顺延假期)"
+  },
+  "Kazakhstan|New Year's Day": {
+    "ko": "신정",
+    "ja": "元日",
+    "es": "Año Nuevo",
+    "zh": "元旦"
+  },
+  "Kazakhstan|New Year's Day (observed)": {
+    "ko": "신정 대체 공휴일",
+    "ja": "元日(振替休日)",
+    "es": "Año Nuevo (trasladado)",
+    "zh": "元旦(顺延假期)"
+  },
+  "Kazakhstan|Nowruz Holiday": {
+    "ko": "나우르즈",
+    "ja": "ナウルズ",
+    "es": "Nauryz",
+    "zh": "纳吾热孜节"
+  },
+  "Kazakhstan|Nowruz Holiday (observed)": {
+    "ko": "나우르즈 대체 공휴일",
+    "ja": "ナウルズ(振替休日)",
+    "es": "Nauryz (trasladado)",
+    "zh": "纳吾热孜节(顺延假期)"
+  },
+  "Kazakhstan|Orthodox Christmas": {
+    "ko": "정교회 성탄절",
+    "ja": "正教会のクリスマス",
+    "es": "Navidad ortodoxa",
+    "zh": "东正教圣诞节"
+  },
+  "Kazakhstan|Republic Day": {
+    "ko": "공화국의 날",
+    "ja": "共和国の日",
+    "es": "Día de la República",
+    "zh": "共和国日"
+  },
+  "Kazakhstan|Republic Day (observed)": {
+    "ko": "공화국의 날 대체 공휴일",
+    "ja": "共和国の日(振替休日)",
+    "es": "Día de la República (trasladado)",
+    "zh": "共和国日(顺延假期)"
+  },
+  "Kazakhstan|Victory Day": {
+    "ko": "전승기념일",
+    "ja": "戦勝記念日",
+    "es": "Día de la Victoria",
+    "zh": "胜利日"
+  },
+  "Kazakhstan|Victory Day (observed)": {
+    "ko": "전승기념일 대체 공휴일",
+    "ja": "戦勝記念日(振替休日)",
+    "es": "Día de la Victoria (trasladado)",
+    "zh": "胜利日(顺延假期)"
+  },
   "Macau|All Souls' Day": {
     "ko": "위령의 날",
     "ja": "万霊節",
@@ -4409,12 +4517,6 @@
     "es": "Día de la Mujer (observado)",
     "zh": "妇女节(顺延)"
   },
-  "Vietnam|Lunar New Year Holiday": {
-    "ko": "설 연휴",
-    "ja": "テト（旧正月）休暇",
-    "es": "Vacaciones del Año Nuevo Lunar",
-    "zh": "春节假期"
-  },
   "Vietnam|Fifth Day of Lunar New Year": {
     "ko": "설날 연휴 (음력 5일)",
     "ja": "旧正月5日目",
@@ -4468,6 +4570,12 @@
     "ja": "テト",
     "es": "Tet",
     "zh": "春节"
+  },
+  "Vietnam|Lunar New Year Holiday": {
+    "ko": "설 연휴",
+    "ja": "テト（旧正月）休暇",
+    "es": "Vacaciones del Año Nuevo Lunar",
+    "zh": "春节假期"
   },
   "Vietnam|Lunar New Year's Eve": {
     "ko": "설 전날 (뗏)",

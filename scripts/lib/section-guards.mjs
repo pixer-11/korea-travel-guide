@@ -16,7 +16,7 @@
 //  burning an API call or a live fetch — see section-guards.test.mjs.
 // ─────────────────────────────────────────────────────────────
 
-import { CURRENCY_CODES, CURRENCY_WORDS, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES } from './money-claim.mjs';
+import { CURRENCY_CODES, CURRENCY_WORDS_AFTER_ADJECTIVE, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES } from './money-claim.mjs';
 
 // Phrases seen leaking into published sections, plus the ones the review
 // asked to guard against pre-emptively. Checked over the WHOLE text, not
@@ -108,7 +108,7 @@ const CURRENCY_PREFIXED_SYMBOLS = ['HK\\$', 'NT\\$', 'S\\$', 'US\\$'];
 // One bare symbol per remaining active-country currency that isn't already
 // covered by a prefixed or letter marker below (round 3, 2026-09-05 review:
 // ₫, ₹, Rp and UZS were unrecognised and fell through to the loose rule).
-const CURRENCY_BARE_SYMBOLS = ['¥', '\\$', '€', '£', '₩', '฿', '₹', '₺', '₫', '₱', '៛', '₾', '₮', '元'];
+const CURRENCY_BARE_SYMBOLS = ['¥', '\\$', '€', '£', '₩', '฿', '₹', '₺', '₫', '₱', '៛', '₾', '₮', '₸', '元'];
 
 // Letter markers (codes and words) use lookaround instead of \b: a code is
 // routinely glued directly to its digits with no space ("1000JPY",
@@ -120,7 +120,7 @@ const CURRENCY_BARE_SYMBOLS = ['¥', '\\$', '€', '£', '₩', '฿', '₹', '�
 const CURRENCY_LETTER_MARKERS = [
   ...CURRENCY_CODES, 'TL', 'Rs\\.?', ...CURRENCY_WORDS_ALONE,
   // One marker, or the adjective would sit between "700" and "pounds".
-  `(?:${CURRENCY_ADJECTIVES.join('|')})\\s+(?:${CURRENCY_WORDS.join('|')})`,
+  `(?:${CURRENCY_ADJECTIVES.join('|')})\\s+(?:${CURRENCY_WORDS_AFTER_ADJECTIVE.join('|')})`,
 ];
 
 // Words that double as ordinary English (or, for "Rp"/"RM", as a token that

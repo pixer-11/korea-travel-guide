@@ -29,6 +29,8 @@ import yaml from 'js-yaml';
 import { slugify } from './lib/slugify.mjs';
 import { topicKey } from './lib/topic-key.mjs';
 import { loadYield, saveYield, recordOutcome, orderByYield, describeYield } from './lib/topic-yield.mjs';
+import { pausedRegionCheck } from './lib/paused-regions.mjs';
+import { closedVenueReason } from './lib/closed-venues.mjs';
 import { checkPlace, isImageAllowed } from './lib/guardrails.mjs';
 import { heroUrlOf, isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { qualifyingPosts } from '../src/lib/itinerary.mjs';
@@ -75,6 +77,7 @@ let MISFILED = new Map();
 let REGION_POSTS = [];
 // Each country's declared regions (data/countries.json), for declaredRegionInAddress.
 const DECLARED_REGIONS = new Map();
+let IS_PAUSED = () => false; // set in main() from countries.json (lib/paused-regions.mjs)
 // Posts whose in-body photo failed for a TRANSIENT reason this run (Commons
 // 429 after retries, a fetch that threw). Retried once at the end of the run
 // by retryInBodyPhotos(); a miss there is final and the weekly patrol's job.
@@ -296,6 +299,7 @@ async function main() {
   const { targets } = JSON.parse(await readFile(TARGETS_FILE, 'utf8'));
   const { countries } = JSON.parse(await readFile(COUNTRIES_FILE, 'utf8'));
   for (const c of countries ?? []) DECLARED_REGIONS.set(c.name, c.regions ?? []);
+  IS_PAUSED = pausedRegionCheck(countries);
   const onlyCountry = (process.env.COUNTRY || '').trim(); // optional: fill one country
   let activeCountries = (countries ?? []).filter((c) => c.active);
   if (onlyCountry) {
@@ -343,7 +347,7 @@ async function main() {
   const yieldLedger = await loadYield();
   const onlyCity = (process.env.CITY || '').trim(); // optional: fill ONE city (targets carry `region`)
   const queue = buildRotatedQueue(targets, done, activeCountries, seasonal, { capPerCountry, onlyRegion: onlyCity, countryCounts, regionCatCounts, regionQualifyingCounts, itineraryCityStates, yieldLedger });
-  if (onlyCity && !queue.length) console.log(`⚠️  CITY "${onlyCity}" matched no queued target — check data/targets.json regions, or that they are not all already published.`);
+  if (onlyCity && !queue.length) console.log(`⚠️  CITY "${onlyCity}" matched no queued target — check data/targets.json regions, that it is not in pausedRegions (data/countries.json), or that they are not all already published.`);
   // Backfill only: name the pool the queue count refers to (see lib/under-target).
   const underLine = underTargetLine(countryCounts, activeCountries, capPerCountry);
   if (underLine) console.log(underLine);
@@ -690,9 +694,13 @@ export function buildRotatedQueue(targets, done, countries, seasonal = [], opts 
   const seen = new Set();
   const all = [];
   const addedPerCountry = new Map();
+  const isPaused = pausedRegionCheck(countries);
   const add = (t) => {
     if (!t.query || seen.has(t.query) || done.has(t.query)) return;
     const ctry = t.country ?? 'South Korea';
+    // A paused city takes no new place guides in any run: daily, backfill, or a
+    // hand-dispatched CITY run (lib/paused-regions).
+    if (isPaused(ctry, t.region)) return;
     // Stop queueing a country once it reaches the fill cap (published + already
     // queued this run). Keeps backfill from over-filling any one country.
     const projected = (countryCounts.get(ctry) || 0) + (addedPerCountry.get(ctry) || 0);
@@ -1067,6 +1075,9 @@ const COUNTRY_LANG = {
   // Uzbek is unambiguously local; Russian is also widely used by locals but is
   // equally the language of the biggest tourist group, so only 'uz' counts.
   Uzbekistan: 'uz',
+  // Same for Kazakh: Russian is a second everyday language there and also the
+  // language of the largest visitor group, so only 'kk' counts (2026-12-22).
+  Kazakhstan: 'kk',
   // Khmer is unambiguously local — an English review in Siem Reap is a tourist.
   Cambodia: 'km',
 };
@@ -1133,6 +1144,8 @@ async function buildLivePost(target) {
     if (!chk.ok) { dropped.push(`${cand.name}: ${(chk.reasons || ['place check']).join('/')}`); continue; }
     // English-site guard: a name with no Latin letters would make a Hangul slug.
     if (!/[a-z0-9]/i.test(cand.name || '')) { dropped.push(`${cand.name}: no Latin name`); continue; }
+    const shut = closedVenueReason(target.country, cand.name);
+    if (shut) { dropped.push(`${cand.name}: ${shut}`); continue; }
     if (cand.id && RESERVED_PLACES.has(cand.id)) { LAST_SKIP_RESERVED = true; dropped.push(`${cand.name}: being written this run`); continue; }
     if (cand.id && USED_PLACE_IDS.has(cand.id)) { dropped.push(`${cand.name}: used this run`); continue; }
     // The region is the venue's, not the query's. A template search for "best
@@ -1151,6 +1164,10 @@ async function buildLivePost(target) {
       console.log(`  🧭  "${cand.name}" — searched under ${target.region}, but its address/coordinates say ${moved}; filing it there`);
       target = { ...searched, region: moved };
     }
+    // A search under Kyoto can answer with a venue in Kurashiki.
+    // An event target reaching a venue here has no date and is filed as an attraction
+    // below, so it is a place guide too; dated events are written by discover-events.
+    if (IS_PAUSED(target.country, target.region)) { dropped.push(`${cand.name}: ${target.region} takes no new place guides`); continue; }
     // Nothing claimed it, and it is further from this region's guides than any
     // day trip the site carries, or its own guide already said it is not here.
     // Both used to be written, translated and then held (2026-11-06).

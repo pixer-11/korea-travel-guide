@@ -32,6 +32,7 @@
     "Canada": { "v": "120", "hz": "60", "plugs": ["A", "B"], "src": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/canada/" },
     "Peru": { "v": "220", "hz": "60", "plugs": ["A", "C"], "src": "https://www.electricalsafetyfirst.org.uk/guidance/advice-for-you/when-travelling/travel-adaptor-for-peru/" },
     "Argentina": { "v": "230", "hz": "50", "plugs": ["C", "I"], "src": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/argentina/" },
-    "Egypt": { "v": "230", "hz": "50", "plugs": ["C", "F"], "src": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/egypt/" }
+    "Egypt": { "v": "230", "hz": "50", "plugs": ["C", "F"], "src": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/egypt/" },
+    "Kazakhstan": { "v": "230", "hz": "50", "plugs": ["C", "F"], "src": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/kazakhstan/" }
   }
 }

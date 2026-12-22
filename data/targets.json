@@ -3729,6 +3729,279 @@
       "topic": "Blue Hole",
       "category": "attraction",
       "query": "Blue Hole Dahab Egypt"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Shymbulak",
+      "category": "attraction",
+      "query": "Shymbulak ski resort Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Kok-Tobe",
+      "category": "attraction",
+      "query": "Kok-Tobe Hill Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Ascension Cathedral",
+      "category": "attraction",
+      "query": "Ascension Cathedral Panfilov Park Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Green Bazaar",
+      "category": "attraction",
+      "query": "Green Bazaar Zhibek Zholy Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Central State Museum of Kazakhstan",
+      "category": "attraction",
+      "query": "Central State Museum of the Republic of Kazakhstan Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Kasteyev State Museum of Arts",
+      "category": "attraction",
+      "query": "Abilkhan Kasteyev State Museum of Arts Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Kazakh Museum of Folk Musical Instruments",
+      "category": "hidden-gem",
+      "query": "Ykhlas Museum of Folk Musical Instruments Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Almaty Central Mosque",
+      "category": "attraction",
+      "query": "Almaty Central Mosque Pushkin Street Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Main Botanical Garden of Almaty",
+      "category": "hidden-gem",
+      "query": "Main Botanical Garden Timiryazev Street Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Almaty",
+      "topic": "Abay Opera House",
+      "category": "attraction",
+      "query": "Abay Kazakh National Opera and Ballet Theatre Almaty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "Baiterek Tower",
+      "category": "attraction",
+      "query": "Baiterek Tower Astana Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "Khan Shatyr",
+      "category": "attraction",
+      "query": "Khan Shatyr Entertainment Center Astana Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "National Museum of the Republic of Kazakhstan",
+      "category": "attraction",
+      "query": "National Museum of the Republic of Kazakhstan Astana Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "Hazrat Sultan Mosque",
+      "category": "attraction",
+      "query": "Hazrat Sultan Mosque Astana Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "Astana Grand Mosque",
+      "category": "attraction",
+      "query": "Astana Grand Mosque Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "Palace of Peace and Reconciliation",
+      "category": "attraction",
+      "query": "Palace of Peace and Reconciliation Astana Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "Astana Opera",
+      "category": "attraction",
+      "query": "Astana Opera theatre Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Astana",
+      "topic": "ALZHIR Memorial Museum",
+      "category": "hidden-gem",
+      "query": "ALZHIR Museum and Memorial Complex Akmol Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Shymkent",
+      "topic": "Shymkent Citadel",
+      "category": "attraction",
+      "query": "Shymkent Citadel old settlement Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Shymkent",
+      "topic": "Shymkent Arboretum",
+      "category": "hidden-gem",
+      "query": "Shymkent Dendropark arboretum Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Shymkent",
+      "topic": "Shymkent Independence Park",
+      "category": "attraction",
+      "query": "Independence Park Shymkent Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Turkistan",
+      "topic": "Mausoleum of Khoja Ahmed Yasawi",
+      "category": "attraction",
+      "query": "Mausoleum of Khoja Ahmed Yasawi Turkistan Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Turkistan",
+      "topic": "Mausoleum of Rabia Sultan Begum",
+      "category": "hidden-gem",
+      "query": "Rabia Sultan Begum Mausoleum Turkistan Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Saty",
+      "topic": "Lower Kolsai Lake",
+      "category": "attraction",
+      "query": "Kolsai Lakes National Park Saty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Saty",
+      "topic": "Lake Kaindy",
+      "category": "attraction",
+      "query": "Lake Kaindy Saty Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Charyn",
+      "topic": "Charyn Canyon Valley of Castles",
+      "category": "attraction",
+      "query": "Charyn Canyon Valley of Castles Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Altyn-Emel",
+      "topic": "Singing Dune",
+      "category": "attraction",
+      "query": "Singing Dune Altyn-Emel National Park Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Altyn-Emel",
+      "topic": "Aktau Mountains",
+      "category": "hidden-gem",
+      "query": "Aktau Mountains Altyn-Emel National Park Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Burabay",
+      "topic": "Okzhetpes Rock",
+      "category": "attraction",
+      "query": "Okzhetpes Rock Burabay Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Mangystau",
+      "topic": "Bozzhyra",
+      "category": "attraction",
+      "query": "Bozzhyra tract Mangystau Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Mangystau",
+      "topic": "Mount Sherkala",
+      "category": "attraction",
+      "query": "Sherkala Mountain Shetpe Mangystau Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Mangystau",
+      "topic": "Torysh Valley of Balls",
+      "category": "hidden-gem",
+      "query": "Torysh Valley of Balls Mangystau Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Mangystau",
+      "topic": "Shakpak-Ata Underground Mosque",
+      "category": "hidden-gem",
+      "query": "Shakpak-Ata underground mosque Mangystau Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Karaganda",
+      "topic": "Karlag Museum in Dolinka",
+      "category": "hidden-gem",
+      "query": "Museum of Memory of Victims of Political Repression Dolinka Karaganda Region Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Taraz",
+      "topic": "Aisha Bibi Mausoleum",
+      "category": "attraction",
+      "query": "Aisha Bibi Mausoleum Taraz Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Taraz",
+      "topic": "Karakhan Mausoleum",
+      "category": "hidden-gem",
+      "query": "Karakhan Mausoleum Taraz Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Semey",
+      "topic": "Abai Museum",
+      "category": "attraction",
+      "query": "Abai Kunanbayev Museum Semey Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Semey",
+      "topic": "Dostoevsky Museum",
+      "category": "hidden-gem",
+      "query": "Dostoevsky Literary Memorial Museum Semey Kazakhstan"
+    },
+    {
+      "country": "Kazakhstan",
+      "region": "Pavlodar",
+      "topic": "Mashkhur Jusup Mosque",
+      "category": "attraction",
+      "query": "Mashkhur Jusup Mosque Pavlodar Kazakhstan"
     }
   ]
 }

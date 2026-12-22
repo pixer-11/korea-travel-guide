@@ -114,7 +114,7 @@ const COUNTRY_CURRENCY = {
   Turkey: 'TRY', Singapore: 'SGD', 'Hong Kong': 'HKD', Uzbekistan: 'UZS', Cambodia: 'KHR',
   Australia: 'AUD', 'United Kingdom': 'GBP', Germany: 'EUR', Mexico: 'MXN', Macau: 'MOP',
   Mongolia: 'MNT', Georgia: 'GEL', 'New Zealand': 'NZD', Canada: 'CAD', Peru: 'PEN',
-  Argentina: 'ARS', Egypt: 'EGP',
+  Argentina: 'ARS', Egypt: 'EGP', Kazakhstan: 'KZT',
 };
 
 test('글을 내는 나라마다 통화 코드가 등록돼 있다', async () => {
@@ -153,6 +153,7 @@ test('나라 형용사가 끼거나 그 나라 기호·낱말로 적어도 잡�
   for (const c of [
     '500 Turkish lira per person', '2,000 Argentine pesos', '50 Malaysian ringgit', '20 US dollars',
     '35 yuan a bowl', '30 soles', '10 lari', '5,000 tugrik', '20 patacas', '4,000 riels',
+    '2,000 tenge', '2,000 Kazakhstani tenge', '2,000 Kazakh tenge', '₸2,000',
     '₹200', '₺150', '₱100', '₾10', '₮5,000', '៛4,000', 'S/ 20', 'S/.20', 'RM 12', 'Rs 500', '150 TL', 'TL 150',
   ]) assert.equal(moneyClaims(`Expect ${c} at the door`).length, 1, c);
 });
@@ -210,4 +211,14 @@ test('won 은 뒤 낱말이 아니라 앞의 연도 꼴로 가른다 (코덱스,
     'The club in 2019 won a national title.', 'Since 1998 won only twice at home',
     'In 2024 won the title again',
   ]) assert.deepEqual(moneyClaims(c), [], c);
+});
+
+test('뒤에 붙는 통화 기호도 금액이고, 한국이 아닌 형용사 뒤의 won 은 동사다 (12-22)', () => {
+  for (const s of ['Entry costs 2,000 ₸.', 'Entry costs 50.000₫ per person.', 'The ticket is 9,000 Korean won.', 'The ticket is 9,000 South Korean won.']) {
+    assert.equal(moneyClaims(s).length, 1, s);
+  }
+  for (const s of ['In Paris, the No. 2 Kazakh won gold.', 'The 3 Chinese won every set.']) {
+    assert.deepEqual(moneyClaims(s), [], s);
+  }
+  assert.deepEqual(moneyClaims('In 2019 $5 bought lunch.').map((m) => m.amount), ['$5']);
 });

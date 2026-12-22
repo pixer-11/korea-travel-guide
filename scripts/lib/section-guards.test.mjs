@@ -212,6 +212,9 @@ const COUNTRY_CURRENCY_CASES = [
   ['Egypt', 'A locker costs 100 Egyptian pounds per day.', 'Lockers: 100 Egyptian pounds per day.', '100'],
   ['Egypt', 'A locker costs 100 pounds per day.', 'Lockers: 100 pounds per day.', '100'],
   ['Egypt', 'A locker costs LE 100 per day.', 'Lockers: LE 100 per day.', '100'],
+  ['Kazakhstan', 'A locker costs ₸1,500 per day.', 'Lockers: ₸1,500 per day.', '1500'],
+  ['Kazakhstan', 'A locker costs KZT 1,500 per day.', 'Lockers: KZT 1,500 per day.', '1500'],
+  ['Kazakhstan', 'A locker costs 1,500 tenge per day.', 'Lockers: 1,500 tenge per day.', '1500'],
 ];
 
 test('every country the site publishes has a row in this table', () => {

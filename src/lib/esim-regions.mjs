@@ -30,6 +30,7 @@ export const ESIM_REGION_OF = {
   uzbekistan: 'middleCentral',
   georgia: 'middleCentral', // 2026-10-19; the essentials hub files GE here too (countryTime hubRegion)
   egypt: 'middleCentral', // 2026-11-09; the essentials hub files EG here too (countryTime hubRegion)
+  kazakhstan: 'middleCentral', // 2026-12-22; the essentials hub files KZ here too (countryTime hubRegion)
   // Europe & Americas
   france: 'europeAmericas',
   italy: 'europeAmericas',

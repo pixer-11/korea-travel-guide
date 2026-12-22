@@ -209,6 +209,12 @@ flags('an aged Peruvian price', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', bo
 flags('an aged price in soles', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Entry is 20 soles at the gate.' });
 flags('an aged Georgian price', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Entry is ₾10 at the gate.' });
 flags('an aged Mexican price', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Tacos run 80 MXN.' });
+flags('an aged Kazakh price by symbol', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Entry is ₸2,000 at the gate.' });
+flags('an aged Kazakh price by code', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Entry is KZT 2,000 at the gate.' });
+flags('an aged Kazakh price in tenge', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Entry is 2,000 tenge at the gate.' });
+flags('an aged price with the symbol after it', 'STALE-PRICE-CLAIM', { pubDate: '2025-01-01', body: 'Entry is 2,000 ₸ at the gate.' });
+clean('a Kazakh athlete who won is not a price', { pubDate: '2024-01-01', body: 'The No. 2 Kazakh won gold here.' });
+clean('the tenge as a currency is not a price', { pubDate: '2024-01-01', body: 'The tenge is the only currency, and 2 banks sit by the gate.' });
 clean('lowercase pen and gel are not currencies', { pubDate: '2024-01-01', body: 'Bring a pen 2 days ahead and hair gel 3 times over.' });
 clean('a year before LE SSERAFIM is not a price', { pubDate: '2024-01-01', body: 'The 2026 LE SSERAFIM tour stops here.' });
 clean('the Madrid metro station Sol is not a sol', { pubDate: '2024-01-01', body: 'Take Line 1 Sol to the square.' });

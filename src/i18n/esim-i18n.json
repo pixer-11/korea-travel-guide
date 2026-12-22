@@ -1354,5 +1354,44 @@
         "在卢克索、阿斯旺和阿布辛贝之间的陆路换乘，或是在红海乘船出海之前，请提前下载离线地图，并保存好酒店地址、火车票以及旅行社接送信息。"
       ]
     }
+  },
+  "kazakhstan": {
+    "ko": {
+      "intro": "카자흐스탄의 이동통신망은 Beeline, Kcell(activ 브랜드도 함께 운영), 그리고 자매 브랜드 Altel을 둔 Tele2 세 곳이 있다. Beeline과 Tele2는 자체 앱을 통해 eSIM 회선을 판매하지만, 현지 회선을 개통하려면 서류 작업이 따라온다. 카자흐 SIM을 사용하는 모든 휴대폰은 등록을 해야 하기 때문이다. Beeline에 따르면 외국 SIM으로 로밍하는 방문객은 휴대폰을 등록할 필요가 없다고 한다. 해외 판매자가 제공하는 여행용 eSIM은 보통 로밍 방식으로 작동하므로, 단기 여행이라면 이 방법이 대체로 더 간편한 선택이다. 다만 구매 전에 실제로 로밍 방식인지 판매자에게 반드시 확인하자.",
+      "coverage": "알마티, 아스타나, 심켄트를 비롯한 대도시에서는 안정적인 신호를 기대할 수 있다. 하지만 초원 지대와 산악 지역으로 갈수록 신호는 빠르게 약해지며, 영국 외무부는 외딴 트레킹 지역의 모바일 커버리지가 매우 제한적이라고 경고한다. 차른 협곡(Charyn Canyon), 콜사이(Kolsai)와 카인디(Kaindy) 호수, 알틴에멜(Altyn-Emel), 망기스타우(Mangystau) 사막으로 가는 길에는 통신이 끊기는 구간이 있을 것을 예상해야 한다.",
+      "tips": [
+        "현지 SIM이나 eSIM을 구매하는 경우, 휴대폰 단말기 자체도 검증받아야 한다. Beeline에 따르면 국가 데이터베이스에 등록되지 않은 휴대폰은 최초 등록 시도일로부터 30일 동안 네트워크를 사용할 수 있지만, 소유자가 합법적으로 반입했음을 당국에 확인받지 않으면 이후 접속이 차단된다. 이를 위해 외국인은 현지 개인식별번호(IIN), 전자서명, 그리고 QazETA 앱에서 발급받는 국경 통과 증명서가 필요하다.",
+        "비행기를 타기 전 Wi-Fi 환경에서 여행용 eSIM을 미리 설치해두고, 착륙 후에 활성화하자. 이렇게 하면 해당 eSIM이 카자흐스탄의 어느 통신망을 사용하는지 판매자에게 미리 확인할 시간을 벌 수 있다.",
+        "알마티를 떠나 차른 협곡, 콜사이 호수, 또는 알틴에멜로 향하기 전에 오프라인 지도를 다운로드하고 예약 내역을 저장해두자. 이 구간들은 가는 길에 마을이 거의 없는 장거리 이동 구간이다."
+      ]
+    },
+    "ja": {
+      "intro": "カザフスタンの携帯通信網は、Beeline、Kcell(傘下にactivブランドも展開)、そしてAltelを姉妹ブランドとするTele2の3社です。BeelineとTele2は自社アプリを通じてeSIM回線を販売していますが、現地回線を使うには手続きが伴います。カザフスタンのSIMを使用する端末はすべて登録が義務付けられているのです。Beelineによると、海外SIMでローミングする旅行者は端末登録の必要はないとのことです。海外の販売元が提供する旅行者向けeSIMは通常ローミングとして機能するため、短期旅行であればこちらの方が手軽な選択肢となることが多いですが、購入前に販売元にその点を確認しておきましょう。",
+      "coverage": "アルマトイ、アスタナ、シムケントなどの大都市では安定した電波が期待できます。ただしステップ(草原地帯)や山岳地帯に入ると電波は急速に弱まり、英国外務省も遠隔地のトレッキングエリアでは携帯電波の届く範囲が非常に限られていると注意を促しています。チャリン渓谷、コルサイ湖とカインディ湖、アルティン・エメル、マンギスタウ砂漠へ向かう道中は、通信が途切れる区間があることを想定しておきましょう。",
+      "tips": [
+        "現地のSIMカードやeSIMを購入する場合、端末自体の確認手続きも必要です。Beelineによると、国のデータベースに登録されていない端末は、最初の登録試行から30日間はネットワークを利用できますが、その後は所有者が合法的に持ち込まれたことを確認しない限り接続が遮断されます。そのためには、外国人は現地のID番号(IIN)、電子署名、そしてQazETAアプリから取得する国境通過証明書が必要になります。",
+        "旅行用eSIMは出発前にWi-Fi環境でインストールしておき、現地到着後に有効化しましょう。そうすることで、販売元にそのeSIMがカザフスタンのどの通信会社を利用しているか確認する時間的余裕も生まれます。",
+        "アルマトイからチャリン渓谷、コルサイ湖、アルティン・エメルへ向かう前に、オフラインマップをダウンロードし、予約情報を保存しておきましょう。これらは移動距離が長く、道中に町がほとんどない行程です。"
+      ]
+    },
+    "es": {
+      "intro": "Las redes móviles de Kazajistán son Beeline, Kcell (que también opera la marca activ) y Tele2 con su marca hermana Altel. Beeline y Tele2 venden líneas eSIM a través de sus propias aplicaciones, pero una línea local trae consigo trámites burocráticos: todo teléfono que se use con una SIM kazaja debe registrarse. Beeline indica que un visitante que haga roaming con una SIM extranjera no necesita registrar el teléfono. Las eSIM de viaje de proveedores internacionales normalmente funcionan en modo roaming, por lo que para un viaje corto suelen ser la opción más sencilla; pide al vendedor que lo confirme antes de comprar.",
+      "coverage": "Se puede contar con una señal estable en Almaty, Astaná, Shymkent y las demás grandes ciudades. Se debilita rápidamente en la estepa y en las montañas, y el Ministerio de Asuntos Exteriores británico advierte que la cobertura móvil en zonas remotas de senderismo es muy limitada. Prevé cortes de señal en el camino al cañón de Charyn, los lagos Kolsai y Kaindy, Altyn-Emel y el desierto de Mangystau.",
+      "tips": [
+        "Si compras una SIM o eSIM local, el teléfono en sí también debe verificarse. Beeline señala que un teléfono que la base de datos estatal no reconozca puede usar la red durante 30 días desde el primer intento de registro, y después queda desconectado a menos que su propietario haya confirmado que entró legalmente en el país. Para ello, un extranjero necesita un número de identificación local (IIN), una firma digital y un certificado de cruce de frontera emitido por la aplicación QazETA.",
+        "Instala la eSIM de viaje con Wi-Fi antes de volar y actívala después de aterrizar. Así tendrás tiempo de preguntarle al vendedor qué red kazaja utiliza.",
+        "Descarga mapas sin conexión y guarda tus reservas antes de salir de Almaty hacia el cañón de Charyn, los lagos Kolsai o Altyn-Emel. Son trayectos largos con pocos pueblos en el camino."
+      ]
+    },
+    "zh": {
+      "intro": "哈萨克斯坦的移动网络运营商有Beeline、Kcell（旗下还经营activ品牌）以及Tele2（其姊妹品牌为Altel）。Beeline和Tele2都可以通过各自的App购买eSIM套餐，但办理本地号码需要走一些手续：任何使用哈萨克斯坦SIM卡的手机都必须完成注册。不过Beeline表示，如果游客使用的是境外SIM卡漫游，则无需为手机办理注册。国际eSIM卖家提供的旅行eSIM通常是以漫游方式接入当地网络，因此对短期旅行来说，使用eSIM往往更省心——购买前最好先向卖家确认这一点。",
+      "coverage": "在阿拉木图、阿斯塔纳、希姆肯特等大城市，信号通常比较稳定。但一进入草原和山区，信号就会迅速减弱，英国外交部也提醒，偏远徒步地区的手机信号非常有限。前往恰伦峡谷、科尔赛（Kolsai）和卡因迪（Kaindy）湖、阿尔滕-埃梅尔（Altyn-Emel）以及曼吉斯套沙漠的路上，要做好信号中断的心理准备。",
+      "tips": [
+        "如果你确实购买了本地SIM卡或eSIM，手机本身也需要完成核验。Beeline表示，如果手机未被国家数据库识别，自首次注册尝试起可使用网络30天，之后除非机主能证明该手机是合法带入境内，否则将被断网。要证明这一点，外国人需要提供本地身份识别号（IIN）、数字签名，以及通过QazETA App获取的过境证明。",
+        "出发前先在Wi-Fi环境下安装好旅行eSIM，落地后再开启使用。这样你还有时间向卖家确认该eSIM具体对接的是哈萨克斯坦哪家运营商的网络。",
+        "从阿拉木图出发前往恰伦峡谷、科尔赛湖或阿尔滕-埃梅尔之前，记得提前下载离线地图并保存好各类预订信息。这些路程往往很长，沿途小镇稀少。"
+      ]
+    },
+    "_srcHash": "813e3bf7e9ed1053"
   }
 }

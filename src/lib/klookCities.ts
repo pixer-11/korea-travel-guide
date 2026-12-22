@@ -238,6 +238,7 @@ export const KLOOK_CITY: Record<string, KlookCity> = {
   // Exact sitemap slug:
   "Adelaide": { id: 89, slug: 'adelaide', country: "Australia" },
   "Alanya": { id: 32303, slug: 'alanya', country: "Turkey" },
+  "Almaty": { id: 4642, slug: 'almaty', country: "Kazakhstan" }, // 2026-12-22: in the en-US, ko, ja, es and zh-cn city sitemaps; the only Kazakh city there, so the other regions go to search
   "Alice Springs": { id: 20214, slug: 'alice-springs', country: "Australia" },
   "Amritsar": { id: 301, slug: 'amritsar', country: "India" },
   "Auckland": { id: 80, slug: 'auckland', country: "New Zealand" }, // 2026-10-20: in the en-US, ko, ja, es and zh-cn city sitemaps

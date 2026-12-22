@@ -53,6 +53,11 @@ test('a city missing from a Klook locale goes to its English page instead', () =
 
 // 2026-11-09: Klook's sitemap has one Alexandria and it is the American city
 // (c704012), and c531 is 'Luxor Governate', in the en-US sitemap only.
+test('Kazakhstan: Almaty is the city page, the rest search with their country', () => {
+  assert.equal(klookCityDest('Almaty', 'ko', 'Kazakhstan'), 'https://www.klook.com/ko/destination/c4642-almaty/');
+  assert.equal(klookCityDest('Astana', 'en-US', 'Kazakhstan'), 'https://www.klook.com/en-US/search/?query=Astana%20Kazakhstan');
+});
+
 test('Egypt: Alexandria searches with its country, Luxor is the city page', () => {
   assert.equal(klookCityDest('Alexandria', 'en-US', 'Egypt'), 'https://www.klook.com/en-US/search/?query=Alexandria%20Egypt');
   assert.equal(klookCityDest('Luxor', 'ko', 'Egypt'), 'https://www.klook.com/ko/destination/c365435-luxor/');

@@ -41,6 +41,7 @@ import { eventInBodyCandidates, pickFirstPassing } from './lib/inbody-candidates
 import { foreignInFilename, geoTokens, spelledOutInitials } from './lib/event-file-identity.mjs';
 import { loadWorld } from './lib/commons-identity.mjs';
 import { ownCountry } from './lib/country-of-city.mjs';
+import { pausedRegionCheck } from './lib/paused-regions.mjs';
 import { isOverAtVenue, endsTooSoon, startsTooSoon, todaySentence, leadSentence, MIN_LEAD_DAYS } from './lib/event-past.mjs';
 import { learnVenueZone } from './lib/province-tz.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict } from './lib/event-verify.mjs';
@@ -290,6 +291,11 @@ function planDiscovered(item, ctx, log = console.log) {
   const spelled = adoptRegionSpelling(item.city, country, ctx.regionSpellings ?? new Map());
   if (spelled !== item.city) log(`   ${item.city}: filed as "${spelled}", the spelling its guides use`);
   item.city = spelled;
+  // Found by searching the country, so it can land in a paused city. Events may.
+  if (kind !== 'event' && pausedRegionCheck(ctx.countries)(country, item.city)) {
+    log(`    ⏭️  "${item.name}" — ${item.city} takes no new place guides (pausedRegions)`);
+    return null;
+  }
   const cat = kind === 'event' ? 'event'
     : ['restaurant', 'trendy', 'hidden-gem'].includes(item.category) ? item.category : 'trendy';
   const key = `${kind}:${slugify(`${country}-${item.name}`)}`;
