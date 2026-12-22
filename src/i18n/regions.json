@@ -19138,5 +19138,302 @@
       "getting": "前往玉山主要依靠铁路：玉山南站位于沪昆高铁线上，老式的玉山站则服务于沪昆普速铁路，两站均有班次频繁的列车通往上海、杭州和南昌。县城本身没有机场，若是选择乘飞机，游客通常会降落在衢州等周边机场，再转乘公路或铁路前往玉山。",
       "days": "建议安排1-2天的行程，足以游览县城中心及周边自然景点，之后便可前往该地区更大的枢纽城市继续行程。"
     }
+  },
+  "Almaty": {
+    "en": {
+      "blurb": "Almaty is Kazakhstan's largest city and former capital, set in the foothills of the Trans-Ili Alatau mountains in the country's southeast. Its tree-lined streets and Soviet-era boulevards sit beneath a wall of snow-capped peaks, giving the city an alpine backdrop that shapes everything from its parks to its weekend ski trips.",
+      "getting": "Most travellers arrive via Almaty International Airport (ALA), located northeast of the city centre and the country's main international gateway, with taxis and buses running into town from there.",
+      "days": "Allow 2 to 4 days to cover the city's lookout hill and nearby mountain attractions at an easy pace."
+    },
+    "ko": {
+      "blurb": "알마티는 카자흐스탄 최대 도시이자 옛 수도로, 나라 남동쪽 트랜스일리 알라타우 산맥 기슭에 자리하고 있다. 가로수가 늘어선 거리와 소비에트 시절의 대로들이 만년설 봉우리로 둘러싸인 풍경 아래 펼쳐져 있어, 도시 곳곳의 공원부터 주말 스키 여행까지 모든 것이 이 알프스 같은 배경의 영향을 받는다.",
+      "getting": "대부분의 여행객은 알마티 국제공항(ALA)을 통해 입국한다. 시내 북동쪽에 위치한 이 공항은 카자흐스탄의 주요 국제 관문으로, 택시와 버스를 이용해 시내로 이동할 수 있다.",
+      "days": "전망대 언덕과 인근 산악 명소들을 여유롭게 둘러보려면 2~4일 정도 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "アルマトイはカザフスタン最大の都市であり、かつての首都。国の南東部、トランス・イリ・アラタウ山脈の麓に広がっている。緑豊かな並木道とソビエト時代の面影を残す大通りが、雪をいただく山々の壁の下に佇み、公園から週末のスキー旅行まで、街のあらゆる表情にアルプスさながらの風景を添えている。",
+      "getting": "多くの旅行者はアルマトイ国際空港(ALA)から入国する。市中心部の北東に位置し、同国最大の国際玄関口で、空港からはタクシーやバスで市内へアクセスできる。",
+      "days": "市街を見渡す丘や近郊の山岳スポットをのんびり巡るなら、2日から4日ほど見ておくとよい。"
+    },
+    "es": {
+      "blurb": "Almaty es la ciudad más grande de Kazajistán y su antigua capital, situada en las estribaciones de las montañas Trans-Ili Alatau, al sureste del país. Sus calles arboladas y sus bulevares de la era soviética se extienden a los pies de una muralla de picos nevados, lo que le da a la ciudad un marco alpino que define todo, desde sus parques hasta sus escapadas de esquí de fin de semana.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional de Almaty (ALA), ubicado al noreste del centro de la ciudad y principal puerta de entrada internacional del país, desde donde hay taxis y autobuses que llevan hasta el centro.",
+      "days": "Conviene reservar entre 2 y 4 días para recorrer con calma la colina mirador de la ciudad y las atracciones montañosas cercanas."
+    },
+    "zh": {
+      "blurb": "阿拉木图是哈萨克斯坦最大的城市，也是该国前首都，坐落在国家东南部外伊犁阿拉套山脉的山麓地带。城中绿树成荫的街道与苏联时期风格的林荫大道，背靠连绵不绝的雪峰，为整座城市平添了几分高山气息，从市内的公园绿地到周末的滑雪出行，处处都能感受到这份山野气质。",
+      "getting": "大多数旅客通过阿拉木图国际机场（ALA）抵达，该机场位于市中心东北方向，是哈萨克斯坦主要的国际门户，机场设有出租车和巴士可直达市区。",
+      "days": "建议安排2到4天时间，以轻松的节奏游览市内的观景山丘及周边的山区景点。"
+    }
+  },
+  "Altyn-Emel": {
+    "en": {
+      "blurb": "Altyn-Emel is Kazakhstan's largest national park, a vast stretch of desert and steppe in the Almaty Region where the Ili River cuts through folded, wind-sculpted hills. Its signature sights are the banded Aktau mountains, whose clay and sandstone layers run in streaks of white, pink and red, and the towering Singing Dune, which hums when its dry sand shifts underfoot.",
+      "getting": "There is no direct public transport into the park, so most travellers reach it by car or on an organised 4x4 tour from Almaty, driving roughly 250km to the gateway village of Basshi, a trip of around 4-5 hours each way on a mix of highway and unpaved roads. A sturdy vehicle, ideally a 4x4 or high-clearance SUV, is recommended once inside the park, where routes to the Aktau mountains and Singing Dune run on rough dirt tracks.",
+      "days": "Allow ~2-3 days to cover the park properly, since the Aktau mountains, the Singing Dune and other highlights are separated by long internal drives and a rushed single-day trip only allows time for one of them."
+    },
+    "ko": {
+      "blurb": "알틴-에멜은 카자흐스탄 최대 규모의 국립공원으로, 알마티 주에 펼쳐진 광활한 사막과 스텝 지대 사이로 일리 강이 주름진 바람의 언덕을 가로질러 흐릅니다. 이곳의 대표적인 볼거리는 흰색, 분홍색, 붉은색 줄무늬가 층층이 새겨진 점토질 사암 산맥 악타우와, 메마른 모래가 발밑에서 움직일 때마다 낮은 울림소리를 내는 웅장한 노래하는 모래언덕(싱잉 듄)입니다.",
+      "getting": "공원까지 직행하는 대중교통은 없기 때문에, 대부분의 여행자는 자가 차량을 이용하거나 알마티에서 출발하는 4x4 투어를 통해 이곳을 찾습니다. 관문 마을인 바시까지는 약 250km 거리로, 고속도로와 비포장 도로가 섞인 길을 4~5시간가량 달려야 합니다. 공원 내부에서는 악타우 산맥과 싱잉 듄으로 향하는 길이 험한 비포장 트랙으로 이어지므로, 4x4나 지상고가 높은 SUV 등 튼튼한 차량을 이용하는 것이 좋습니다.",
+      "days": "공원을 제대로 둘러보려면 2~3일 정도 일정을 잡는 것이 좋습니다. 악타우 산맥, 싱잉 듄을 비롯한 주요 명소들이 서로 멀리 떨어져 있어 이동에만 상당한 시간이 소요되며, 하루 만에 급하게 돌아보면 그중 한 곳만 겨우 볼 수 있기 때문입니다."
+    },
+    "ja": {
+      "blurb": "アルティン・エメルはカザフスタン最大の国立公園で、アルマティ州に広がる砂漠とステップの大地を、イリ川が複雑に入り組んだ、風に削られた丘陵を縫うように流れています。見どころは、白・ピンク・赤の縞模様が幾重にも重なる粘土と砂岩の地層が美しいアクタウ山脈、そして乾いた砂が足元で崩れるたびに唸るような音を立てる「歌う砂丘」として知られる巨大な砂丘です。",
+      "getting": "公園まで直通の公共交通機関はないため、ほとんどの旅行者は車、あるいはアルマティ発の4WDツアーを利用してアクセスします。玄関口となるバスシ村までは約250km、片道4〜5時間ほどの道のりで、舗装された幹線道路と未舗装路が入り混じっています。公園内に入ってからは、アクタウ山脈や歌う砂丘へ向かうルートが荒れたダート道のため、4WDや車高の高いSUVなど頑丈な車両の利用がおすすめです。",
+      "days": "公園をきちんと楽しむには2〜3日は見ておきましょう。アクタウ山脈や歌う砂丘といった見どころは互いに離れており、移動だけでかなりの時間がかかるため、日帰りの弾丸旅行ではどちらか一方しか回れません。"
+    },
+    "es": {
+      "blurb": "Altyn-Emel es el parque nacional más grande de Kazajistán, una vasta extensión de desierto y estepa en la región de Almaty donde el río Ili atraviesa colinas plegadas y esculpidas por el viento. Sus mayores atractivos son las montañas Aktau, de capas de arcilla y arenisca que forman franjas blancas, rosadas y rojizas, y la imponente Duna Cantora, que emite un zumbido cuando la arena seca se desplaza bajo los pies.",
+      "getting": "No hay transporte público directo hasta el parque, así que la mayoría de los viajeros llegan en coche o mediante un tour organizado en 4x4 desde Almaty, recorriendo unos 250 km hasta la localidad de entrada, Basshi, un trayecto de entre 4 y 5 horas en cada dirección por una combinación de carretera asfaltada y caminos sin pavimentar. Una vez dentro del parque se recomienda un vehículo resistente, idealmente un 4x4 o un SUV con buena altura al suelo, ya que las rutas hacia las montañas Aktau y la Duna Cantora transcurren por pistas de tierra en mal estado.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer el parque como se debe, ya que las montañas Aktau, la Duna Cantora y otros puntos destacados están separados por largos trayectos internos, y una visita apurada de un solo día solo alcanza para conocer uno de ellos."
+    },
+    "zh": {
+      "blurb": "阿尔腾-额莫勒（Altyn-Emel）是哈萨克斯坦最大的国家公园，坐落于阿拉木图州境内，由连绵的荒漠与草原构成，伊犁河（Ili River）蜿蜒穿过被风雕蚀而成的褶皱山丘。公园的标志性景观是色彩斑斓的阿克套山（Aktau mountains），其粘土与砂岩层层叠叠，呈现出白、粉、红交织的纹理；此外还有高耸的鸣沙山（Singing Dune），干燥的沙粒在脚下滑动时会发出低沉的嗡鸣声。",
+      "getting": "目前没有直达公园的公共交通，因此大多数游客选择自驾或从阿拉木图（Almaty）报名参加越野车（4x4）组团游前往。全程约250公里，抵达门户村庄巴什（Basshi），单程约需4-5小时，沿途既有公路也有未铺装的土路。建议进入公园后使用底盘较高的越野车或SUV，因为通往阿克套山和鸣沙山的路线多为崎岖的土路。",
+      "days": "建议安排约2-3天时间才能充分游览公园，因为阿克套山、鸣沙山等主要景点之间路程较远，若只安排一天的行程，往往只能走马观花地看完其中一处。"
+    }
+  },
+  "Astana": {
+    "en": {
+      "blurb": "Astana is Kazakhstan's capital, a once-modest steppe town on the Ishim River that was rebuilt from the late 1990s into a showcase of futuristic architecture, with the city split between an older southern bank and the glass-and-steel Left Bank district. This is the capital city of Kazakhstan, not a smaller town of the same name elsewhere in the country, and its Left Bank is home to landmarks like the Khan Shatyr tent and the green spaces around it.",
+      "getting": "Most travellers arrive via Nursultan Nazarbayev International Airport (NQZ), located a short drive south of the city centre, with taxis and buses providing the typical route into town; some visitors also arrive overland by rail, as Astana sits on a major rail junction in northern Kazakhstan.",
+      "days": "Allow ~2-3 days to take in the Left Bank's landmark architecture and parks alongside the older parts of the city across the river."
+    },
+    "ko": {
+      "blurb": "아스타나는 카자흐스탄의 수도로, 한때는 이심강 변의 소박한 스텝 지역 마을이었으나 1990년대 후반부터 미래지향적 건축의 전시장으로 재탄생했습니다. 도시는 오래된 분위기가 남아 있는 남쪽 강변 지역과 유리와 철강으로 이루어진 좌안(左岸) 지구로 나뉩니다. 여기서 말하는 아스타나는 카자흐스탄의 수도를 가리키며, 같은 이름을 가진 나라 안의 다른 소도시와는 다른 곳입니다. 좌안 지구에는 한 샤티르 텐트와 그 주변의 녹지 공간 같은 명소들이 자리하고 있습니다.",
+      "getting": "대부분의 여행자는 도심에서 차로 멀지 않은 남쪽에 위치한 누르술탄 나자르바예프 국제공항(NQZ)을 통해 도착하며, 택시나 버스를 이용해 시내로 들어가는 것이 일반적인 경로입니다. 아스타나는 카자흐스탄 북부의 주요 철도 교차점에 위치해 있어, 일부 여행자는 기차를 타고 육로로 도착하기도 합니다.",
+      "days": "좌안 지구의 랜드마크 건축물과 공원, 그리고 강 건너편에 자리한 구도심까지 둘러보려면 약 2~3일 정도의 일정을 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "アスタナはカザフスタンの首都であり、かつてはイシム川沿いにひっそりと佇むステップの町にすぎなかったが、1990年代後半から未来的な建築が立ち並ぶ都市へと大変貌を遂げた。街は旧市街が広がる南岸と、ガラスと鋼の近未来的な街並みが特徴のレフトバンク地区とに分かれている。ここでいうアスタナはカザフスタンの首都そのものを指し、同国内にある同名の小さな町とは異なる。レフトバンクには、カン・シャティールのテント型建造物やその周辺に広がる緑地など、象徴的なスポットが点在している。",
+      "getting": "多くの旅行者はヌルスルタン・ナザルバエフ国際空港(NQZ)を利用して到着する。空港は市中心部から車で少し南に下った場所にあり、タクシーやバスが市内へ向かう一般的な交通手段となっている。アスタナは北部カザフスタンの主要な鉄道の結節点に位置しているため、鉄道で陸路から訪れる旅行者も見られる。",
+      "days": "レフトバンクの象徴的な建築群や公園、そして川を挟んだ旧市街を巡るには、2〜3日ほど見ておくとよいだろう。"
+    },
+    "es": {
+      "blurb": "Astaná es la capital de Kazajistán, una ciudad que antes era un modesto asentamiento en la estepa a orillas del río Ishim y que, desde finales de los años 90, fue reconstruida hasta convertirse en un escaparate de arquitectura futurista. La ciudad se divide entre la orilla sur, más antigua, y el distrito de la Ribera Izquierda, de cristal y acero. Se trata de la capital de Kazajistán, no de una localidad homónima más pequeña en otra parte del país, y en su Ribera Izquierda se encuentran emblemas como la carpa Khan Shatyr y las zonas verdes que la rodean.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional Nursultan Nazarbayev (NQZ), ubicado a poca distancia en coche al sur del centro de la ciudad, desde donde taxis y autobuses ofrecen la ruta habitual hacia el centro. Algunos visitantes también llegan por vía terrestre en tren, ya que Astaná se encuentra en un importante nudo ferroviario del norte de Kazajistán.",
+      "days": "Conviene reservar entre 2 y 3 días para disfrutar de la arquitectura emblemática y los parques de la Ribera Izquierda, además de las zonas más antiguas de la ciudad al otro lado del río."
+    },
+    "zh": {
+      "blurb": "阿斯塔纳是哈萨克斯坦的首都，坐落在伊希姆河畔，曾经只是草原上一座并不起眼的小城，自上世纪90年代末开始大规模重建，如今已成为未来主义建筑的展示窗口。城市被分为两部分：河南岸是较为古老的城区，河左岸则是玻璃幕墙与钢结构建筑林立的新区。需要注意的是，这里指的是哈萨克斯坦的首都阿斯塔纳，而非该国其他地方同名的小城镇。左岸云集了众多地标建筑，其中最具代表性的当属可汗沙特尔大帐篷（Khan Shatyr）及其周边的绿地。",
+      "getting": "大多数旅客通过努尔苏丹·纳扎尔巴耶夫国际机场（NQZ）抵达，该机场位于市中心以南不远处，出租车和公交车是进城的常见交通方式；也有部分游客选择陆路乘火车前来，因为阿斯塔纳正处于哈萨克斯坦北部的铁路枢纽地带。",
+      "days": "建议安排2-3天时间，既可游览左岸的地标建筑与公园，也能探索河对岸较为古老的城区。"
+    }
+  },
+  "Burabay": {
+    "en": {
+      "blurb": "Burabay is a lakeside village and resort set among granite hills and pine forest in Kazakhstan's Akmola Region, within Burabay National Park. Its mix of alpine scenery and steppe has long earned it the nickname \"Kazakh Switzerland,\" with Lake Burabay itself forming the heart of the settlement.",
+      "getting": "Most travellers reach Burabay from Astana, the nearest major city, by train to Kurort-Borovoe station near Shchuchinsk followed by a short taxi or minibus ride, or by direct road transport along the A1 highway. The nearest airport is Kokshetau, though flying into Astana and continuing overland is the more common route.",
+      "days": "A single day covers the village's lakeshore and museum, while ~2-3 days allow time for the surrounding national park's hiking trails, viewpoints and rock formations."
+    },
+    "ko": {
+      "blurb": "부라바이는 카자흐스탄 아크몰라주 부라바이 국립공원 안에 자리한 호숫가 마을이자 휴양지로, 화강암 언덕과 소나무 숲으로 둘러싸여 있다. 알프스풍 풍경과 초원이 어우러진 이곳은 오래전부터 \"카자흐의 스위스\"라는 별명으로 불려왔으며, 부라바이 호수가 마을의 중심을 이룬다.",
+      "getting": "대부분의 여행자는 가장 가까운 대도시인 아스타나에서 출발해 부라바이에 도착한다. 기차를 타고 슈추인스크 인근의 쿠로르트-보로보에역까지 간 뒤 택시나 미니버스로 짧게 이동하거나, A1 고속도로를 따라 직접 차로 이동하는 방법이 있다. 가장 가까운 공항은 콕셰타우 공항이지만, 아스타나로 입국해 육로로 이동하는 경로가 더 일반적이다.",
+      "days": "하루면 마을의 호숫가와 박물관을 둘러보기에 충분하며, 2~3일 정도 머물면 주변 국립공원의 하이킹 코스와 전망대, 기암 지형까지 여유롭게 둘러볼 수 있다."
+    },
+    "ja": {
+      "blurb": "ブラバイは、カザフスタンのアクモラ州にあるブラバイ国立公園内に位置する、花崗岩の丘と松林に囲まれた湖畔の村であり、リゾート地です。アルプスを思わせる景観とステップ(草原)が融合した独特の風景から、古くから「カザフのスイス」の愛称で親しまれており、村の中心にはブラバイ湖が静かに広がっています。",
+      "getting": "ブラバイへは、最寄りの主要都市であるアスタナから向かうのが一般的です。列車でシュチンスク近郊のクロート・ボロボエ駅まで行き、そこからタクシーやミニバスで短時間移動する方法のほか、A1ハイウェイを使って直接車で向かう方法もあります。最寄り空港はコクシェタウですが、実際にはアスタナまで空路で入り、そこから陸路で向かうルートの方が一般的です。",
+      "days": "村の湖畔エリアと博物館だけを巡るなら1日で十分ですが、周辺のブラバイ国立公園内にあるハイキングコースや展望スポット、奇岩群までじっくり楽しみたい場合は2~3日ほど滞在するのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Burabay es un pueblo y centro turístico junto a un lago, enclavado entre colinas de granito y bosques de pino en la región de Akmola, Kazajistán, dentro del Parque Nacional Burabay. Su combinación de paisajes alpinos y estepa le ha valido desde hace tiempo el apodo de \"la Suiza kazaja\", con el propio lago Burabay como corazón del asentamiento.",
+      "getting": "La mayoría de los viajeros llegan a Burabay desde Astaná, la ciudad importante más cercana, en tren hasta la estación de Kurort-Borovoe, cerca de Shchuchinsk, seguido de un breve trayecto en taxi o minibús, o bien por carretera directa a través de la autopista A1. El aeropuerto más cercano es el de Kokshetau, aunque lo más habitual es volar hasta Astaná y continuar el viaje por tierra.",
+      "days": "Un solo día basta para recorrer la orilla del lago y el museo del pueblo, mientras que unos 2-3 días permiten explorar con calma las rutas de senderismo, miradores y formaciones rocosas del parque nacional que lo rodea."
+    },
+    "zh": {
+      "blurb": "博拉拜（Burabay）是哈萨克斯坦阿克莫拉州博拉拜国家公园内的一座湖滨村镇和度假胜地，四周环绕着花岗岩丘陵和松林。这里兼具高山美景与草原风光，因此长期被誉为\"哈萨克的瑞士\"，而博拉拜湖正是整个聚落的核心所在。",
+      "getting": "大多数游客从最近的大城市阿斯塔纳（Astana）前往博拉拜：可乘火车抵达舒钦斯克（Shchuchinsk）附近的库罗特-博罗沃耶站（Kurort-Borovoe），再转乘出租车或小巴短途接驳；也可沿A1公路直接乘车前往。附近机场为科克舍陶（Kokshetau），不过大多数人更倾向于先飞抵阿斯塔纳，再经陆路前往。",
+      "days": "只需一天即可游览村镇的湖岸和博物馆；若安排约2-3天，则可深入周边国家公园，探索徒步步道、观景点和奇特岩石地貌。"
+    }
+  },
+  "Charyn": {
+    "en": {
+      "blurb": "Charyn Canyon is a dramatic network of red sandstone formations carved by the Charyn River in Kazakhstan's Almaty Region, its Valley of Castles section rising in narrow corridors and turrets that have earned comparisons to a miniature Grand Canyon. Protected within Charyn National Park, it remains one of the most striking desert landscapes in Central Asia, with trails leading down to the riverbed and basic lodging nearby for those who want more than a few hours among the rock walls.",
+      "getting": "Most travelers fly into Almaty International Airport (ALA), Kazakhstan's main air gateway, then continue by road: there are no scheduled trains or regular public buses direct to the canyon, so the reliable options are a rental car, an organized day tour, or a shared taxi heading toward Kegen with a drop-off at the signposted turn-off. The drive covers roughly 200 km and takes approximately 3 hours each way, with a final unpaved stretch before the park entrance.",
+      "days": "A single day trip of around 4 to 6 hours of combined driving and exploring is enough to cover the main Valley of Castles viewpoints and the walk down to the river, though an overnight stay allows for a more relaxed pace and time to see the canyon at sunrise or sunset."
+    },
+    "ko": {
+      "blurb": "샤린 협곡은 카자흐스탄 알마티 주를 흐르는 샤린 강이 깎아 만든 붉은 사암 지형이 장관을 이루는 곳이다. 그중에서도 '성곽의 계곡' 구간은 좁은 회랑과 탑 모양의 바위들이 솟아 있어 '미니 그랜드 캐니언'이라는 별명으로 불리기도 한다. 샤린 국립공원으로 보호받고 있는 이 지역은 중앙아시아에서도 손꼽히는 독특한 사막 풍경을 자랑하며, 강바닥까지 이어지는 트레일과 함께 바위 절벽 사이에서 몇 시간 이상 머물고 싶은 이들을 위한 간단한 숙박 시설도 마련되어 있다.",
+      "getting": "대부분의 여행자는 카자흐스탄의 주요 관문인 알마티 국제공항(ALA)으로 입국한 뒤 육로로 이동한다. 협곡까지 직행하는 정기 기차나 일반 대중버스는 없기 때문에, 렌터카를 이용하거나 투어 프로그램에 참여하거나 케겐 방면으로 가는 합승 택시를 타고 표지판이 있는 갈림길에서 내리는 방법이 현실적인 선택지다. 이동 거리는 약 200km로, 편도 기준 약 3시간이 소요되며 공원 입구 직전에는 비포장 구간이 나온다.",
+      "days": "운전과 관람을 합쳐 4~6시간 정도면 '성곽의 계곡'의 주요 전망 포인트와 강가로 내려가는 산책로까지 둘러보기에 충분하다. 다만 하룻밤 머물면 좀 더 여유롭게 일정을 즐기고, 일출이나 일몰 무렵의 협곡 풍경도 감상할 수 있다."
+    },
+    "ja": {
+      "blurb": "シャルイン渓谷は、カザフスタンのアルマティ州を流れるシャルイン川が刻んだ、赤い砂岩の地形が劇的に広がる峡谷地帯だ。その中でも「城の谷」と呼ばれるエリアは、狭い通路のような地形と塔のような奇岩がそびえ立ち、ミニチュア版グランドキャニオンとも称される景観を生み出している。シャルイン国立公園として保護されているこの地は、中央アジアでも屈指の迫力ある砂漠景観を誇り、川底まで続くトレイルや、岩壁の間でじっくり時間を過ごしたい旅行者向けの簡素な宿泊施設も近くに点在している。",
+      "getting": "多くの旅行者は、カザフスタン最大の空の玄関口であるアルマティ国際空港(ALA)を利用し、そこから陸路で向かうことになる。渓谷まで直行する定期列車や路線バスはないため、現実的な選択肢はレンタカー、現地発着の日帰りツアー、またはケゲン方面行きの乗り合いタクシーを利用して、看板のある分岐点で降ろしてもらう方法になる。道のりは片道約200km、所要時間はおよそ3時間で、公園の入口手前には未舗装路が続く区間もある。",
+      "days": "運転と観光を合わせて4〜6時間ほどあれば、「城の谷」の主要な展望ポイントと川まで下るコースを一通り楽しむ日帰り旅行が可能だ。ただし、もっとゆったりとしたペースで巡りたい場合や、日の出・日没時の渓谷の表情を楽しみたい場合は、1泊するのがおすすめだ。"
+    },
+    "es": {
+      "blurb": "El Cañón de Charyn es una espectacular red de formaciones de arenisca roja esculpidas por el río Charyn en la región de Almaty, Kazajistán. Su sector conocido como el Valle de los Castillos se eleva en estrechos corredores y torreones que le han valido comparaciones con un Gran Cañón en miniatura. Protegido dentro del Parque Nacional de Charyn, sigue siendo uno de los paisajes desérticos más impactantes de Asia Central, con senderos que descienden hasta el lecho del río y alojamientos sencillos en los alrededores para quienes deseen pasar más de unas pocas horas entre sus paredes de roca.",
+      "getting": "La mayoría de los viajeros llega en avión al Aeropuerto Internacional de Almaty (ALA), la principal puerta de entrada aérea de Kazajistán, y continúa el trayecto por carretera: no existen trenes programados ni autobuses públicos regulares que lleguen directamente al cañón, así que las opciones más fiables son alquilar un auto, contratar un tour organizado de un día o tomar un taxi compartido con destino a Kegen que te deje en el desvío señalizado. El trayecto cubre unos 200 km y toma aproximadamente 3 horas en cada dirección, con un último tramo sin pavimentar antes de llegar a la entrada del parque.",
+      "days": "Una excursión de un solo día, con unas 4 a 6 horas combinadas de trayecto y recorrido, basta para conocer los principales miradores del Valle de los Castillos y bajar caminando hasta el río, aunque pasar la noche permite disfrutar de un ritmo más relajado y contemplar el cañón al amanecer o al atardecer."
+    },
+    "zh": {
+      "blurb": "夏林峡谷是哈萨克斯坦阿拉木图州一片壮观的红砂岩地貌群，由夏林河历经岁月冲刷雕琢而成。其中的\"城堡谷\"地段尤为引人注目，狭窄的岩廊与林立的尖塔式岩柱层层叠起，常被人们拿来与\"缩小版大峡谷\"相提并论。作为夏林国家公园的核心保护区域，这里堪称中亚最震撼的荒漠奇景之一。步道可一路蜿蜒至河床，附近也有简朴的住宿，方便那些想要多花些时间、细细游走于这片赤色岩壁之间的旅行者。",
+      "getting": "大多数游客会先飞抵哈萨克斯坦主要空中门户——阿拉木图国际机场（ALA），再转陆路前往峡谷。由于目前没有直达峡谷的定期火车或公共巴士，比较可靠的方式是租车自驾、参加当地的一日游团，或是搭乘开往科根方向的拼车，在路边有标识的岔路口下车即可。全程约200公里，单程车程大约3小时，临近公园入口前还有一段未铺装的土路。",
+      "days": "安排一天行程、合计4到6小时的车程与游览时间，便足以走遍\"城堡谷\"的主要观景点，并徒步下到河边。不过如果能留宿一晚，节奏会更加从容，还能捕捉到峡谷日出或日落时分的绝美景色。"
+    }
+  },
+  "Karaganda": {
+    "en": {
+      "blurb": "Karaganda, also spelled Karagandy, is a major city in central Kazakhstan and the capital of the Karaganda Region. Built up around coal and copper mining from the 1930s onward, it remains one of the country's largest industrial, academic and cultural centres, with a legacy shaped by Soviet-era settlement and the surrounding steppe landscape.",
+      "getting": "Most travellers reach Karaganda by air via Sary-Arka Airport (KGF), which has domestic and limited international connections, or by rail and road from Astana, roughly 230 kilometres to the northwest. Onward travel around the city and region typically relies on buses and taxis from the central hub.",
+      "days": "Allow around 1 to 2 days to cover the city's main sights at an easy pace, including time for a half-day visit to attractions such as the zoo."
+    },
+    "ko": {
+      "blurb": "카라간다(카라간디로도 표기)는 카자흐스탄 중부에 위치한 주요 도시이자 카라간다주의 주도이다. 1930년대 이후 석탄과 구리 광업을 중심으로 발전해 온 이 도시는 오늘날에도 카자흐스탄 최대 규모의 산업·학술·문화 중심지 중 하나로 꼽히며, 소비에트 시대의 개척 역사와 그 주변을 둘러싼 스텝 초원 지형이 도시의 독특한 정체성을 형성하고 있다.",
+      "getting": "대부분의 여행자는 국내선과 일부 국제선이 운항하는 사리아르카 공항(KGF)을 통해 항공편으로 카라간다에 도착하거나, 북서쪽으로 약 230km 떨어진 아스타나에서 철도나 육로를 이용해 이동한다. 도시 및 주변 지역 내 이동은 주로 중앙 교통 허브에서 출발하는 버스와 택시를 이용하면 된다.",
+      "days": "여유롭게 도시의 주요 명소를 둘러보려면 1~2일 정도가 적당하며, 동물원 같은 볼거리를 반나절 정도 할애해 방문하는 일정도 포함할 수 있다."
+    },
+    "ja": {
+      "blurb": "カラガンダ(「カラガンディ」とも表記される)は、カザフスタン中部に位置する主要都市で、カラガンダ州の州都です。1930年代以降、石炭・銅の採掘を軸に発展してきたこの街は、現在も同国屈指の工業・学術・文化の中心地であり続けており、ソビエト時代の入植の歴史と、周囲に広がる広大なステップ(草原)地帯が、その独特の個性を形作っています。",
+      "getting": "多くの旅行者は、国内線と一部の国際線が発着するサリ・アルカ空港(KGF)を利用して空路でカラガンダを訪れるか、あるいは北西へおよそ230キロメートルの距離にあるアスタナから鉄道や陸路でアクセスします。市内や周辺地域への移動は、中心部の拠点から出るバスやタクシーを利用するのが一般的です。",
+      "days": "市内の主要な見どころをゆったりと巡るなら、1~2日ほど見ておくとよいでしょう。動物園などの観光スポットを半日かけて訪れる時間も含めての目安です。"
+    },
+    "es": {
+      "blurb": "Karagandá, también escrita Karagandy, es una ciudad importante en el centro de Kazajistán y la capital de la Región de Karagandá. Desarrollada en torno a la minería del carbón y el cobre desde la década de 1930, sigue siendo uno de los mayores centros industriales, académicos y culturales del país, con un legado marcado por los asentamientos de la era soviética y el paisaje estepario que la rodea.",
+      "getting": "La mayoría de los viajeros llegan a Karagandá por vía aérea a través del Aeropuerto Sary-Arka (KGF), que cuenta con conexiones nacionales y algunas internacionales limitadas, o bien por tren y carretera desde Astaná, situada a unos 230 kilómetros al noroeste. Para desplazarse por la ciudad y la región, lo habitual es recurrir a autobuses y taxis desde el centro de transporte.",
+      "days": "Conviene reservar entre 1 y 2 días para recorrer con calma los principales atractivos de la ciudad, incluyendo tiempo para una visita de medio día a lugares como el zoológico."
+    },
+    "zh": {
+      "blurb": "卡拉干达（又译作卡拉干迪）是哈萨克斯坦中部的一座重要城市，也是卡拉干达州的首府。自20世纪30年代起，这座城市因煤炭和铜矿开采而逐渐发展壮大，至今仍是哈萨克斯坦规模最大的工业、学术和文化中心之一，其面貌深深打上了苏联时期移民垦殖与周边草原风貌的烙印。",
+      "getting": "大多数游客会选择乘飞机抵达萨雷阿尔卡机场（KGF），该机场提供国内航班及少量国际航线；也可以从西北方向约230公里外的阿斯塔纳搭乘火车或汽车前往。抵达后，在市内及周边地区出行，通常依靠从中心枢纽出发的公共汽车和出租车。",
+      "days": "建议预留1到2天时间，从容游览市内主要景点，其中还可以安排半天时间参观动物园等景点。"
+    }
+  },
+  "Pavlodar": {
+    "en": {
+      "blurb": "Pavlodar is a northeastern Kazakhstan city on the Irtysh River, known for one of the longest river embankments in the country and its role as an industrial and administrative hub of Pavlodar Region. Its skyline and riverside life center on the Irtysh, with the Mashkhur Zhusup Mosque standing as the city's most recognisable landmark in the central district.",
+      "getting": "Pavlodar is served by its own regional airport (PWQ) a short drive from the centre, with onward road and rail links connecting to Astana and other major Kazakh cities; many travellers also arrive by train or long-distance bus from the regional hub. Once in the city, the centre and its main sights are easily reached on foot or by a short taxi ride.",
+      "days": "~2 days is enough to cover the city centre, the Irtysh embankment and the Mashkhur Zhusup Mosque at a relaxed pace."
+    },
+    "ko": {
+      "blurb": "파블로다르는 이르티시 강가에 자리한 카자흐스탄 북동부의 도시로, 카자흐스탄에서 손꼽히는 긴 강변 산책로를 자랑하며 파블로다르주의 산업 및 행정 중심지 역할을 하고 있다. 도시의 스카이라인과 강변 생활은 이르티시 강을 중심으로 펼쳐지며, 중심가에서는 마슈후르 주숩 모스크가 이 도시를 대표하는 랜드마크로 우뚝 서 있다.",
+      "getting": "파블로다르에는 시내에서 멀지 않은 곳에 자체 지역 공항(PWQ)이 있으며, 이곳에서 도로와 철도를 통해 아스타나를 비롯한 카자흐스탄 주요 도시들과 연결된다. 많은 여행자들이 인근 거점 도시에서 기차나 장거리 버스를 이용해 파블로다르에 도착하기도 한다. 일단 시내에 들어서면 중심가와 주요 명소들은 도보나 짧은 택시 이동만으로도 충분히 둘러볼 수 있다.",
+      "days": "도심과 이르티시 강변 산책로, 마슈후르 주숩 모스크까지 여유롭게 둘러보는 데는 약 2일이면 충분하다."
+    },
+    "ja": {
+      "blurb": "パヴロダルは、カザフスタン北東部のイルティシ川沿いに位置する都市で、同国でも屈指の長さを誇る川沿いの遊歩道と、パヴロダル州の産業・行政の中心地としての役割で知られています。街の景観と川辺の暮らしはイルティシ川を中心に広がり、中心部にそびえるマシュフル・ジュスプ・モスクが、この街を象徴する最も目を引くランドマークとなっています。",
+      "getting": "パヴロダルには中心部から車で少しの距離に独自の地方空港(PWQ)があり、そこから道路や鉄道でアスタナをはじめとするカザフスタンの主要都市へとアクセスできます。地方の拠点都市から列車や長距離バスで訪れる旅行者も少なくありません。市内に入ってしまえば、中心部や主要な見どころへは徒歩、あるいは短いタクシー移動で十分に行き来できます。",
+      "days": "市内中心部、イルティシ川沿いの遊歩道、マシュフル・ジュスプ・モスクをゆったりと巡るなら、2日もあれば十分です。"
+    },
+    "es": {
+      "blurb": "Pavlodar es una ciudad del noreste de Kazajistán situada a orillas del río Irtysh, conocida por tener uno de los malecones fluviales más largos del país y por su papel como centro industrial y administrativo de la región de Pavlodar. Su perfil urbano y la vida junto al río giran en torno al Irtysh, con la Mezquita Mashkhur Zhusup como el monumento más emblemático de la ciudad, ubicado en el distrito central.",
+      "getting": "Pavlodar cuenta con su propio aeropuerto regional (PWQ), a poca distancia en coche del centro, además de conexiones por carretera y ferrocarril con Astana y otras grandes ciudades kazajas; muchos viajeros también llegan en tren o en autobús de larga distancia desde el centro regional. Una vez en la ciudad, el centro y sus principales atractivos se recorren fácilmente a pie o con un breve trayecto en taxi.",
+      "days": "Con unos 2 días es suficiente para recorrer con calma el centro de la ciudad, el malecón del Irtysh y la Mezquita Mashkhur Zhusup."
+    },
+    "zh": {
+      "blurb": "帕夫洛达尔是哈萨克斯坦东北部一座坐落在额尔齐斯河畔的城市，以全国最长的河滨步道之一而闻名，同时也是帕夫洛达尔州的工业和行政中心。这座城市的天际线与滨河生活都围绕着额尔齐斯河展开，而马什胡尔·茹苏普清真寺则是市中心区最具标志性的地标建筑。",
+      "getting": "帕夫洛达尔拥有自己的地区机场（PWQ），距市中心车程不远，并通过公路和铁路与阿斯塔纳及哈萨克斯坦其他主要城市相连；不少旅行者也会选择从区域枢纽乘火车或长途巴士抵达。进入市区后，市中心及主要景点步行即可到达，或只需乘坐短途出租车。",
+      "days": "大约两天时间便足以从容游览市中心、额尔齐斯河滨步道以及马什胡尔·茹苏普清真寺。"
+    }
+  },
+  "Saty": {
+    "en": {
+      "blurb": "Saty is a small mountain village in the Kegen district of Kazakhstan's Almaty Region, tucked into the Tian Shan foothills close to the Kyrgyz border. It serves as the gateway and overnight base for the turquoise Kolsai Lakes and the sunken forest of Lake Kaindy, both reached from a short drive above the village.",
+      "getting": "Travellers usually fly into Almaty (ALA) and then drive or join a tour southeast on the paved highway via Shelek and the Kokpek gorge to Saty, a trip of roughly 280km to 300km that takes around 5 to 6 hours. There is no rail line or scheduled public transport serving the village reliably, so a hired car, shared taxi or organised tour from Almaty's Sayakhat bus station is the standard way in.",
+      "days": "Most visitors spend at least one night in Saty, enough time to visit either the Kolsai Lakes or Kaindy Lake at a relaxed pace, while two or three nights allow both sites to be combined comfortably with nearby Charyn Canyon."
+    },
+    "ko": {
+      "blurb": "사티(Saty)는 카자흐스탄 알마티 주 케겐 지구에 위치한 작은 산악 마을로, 키르기스스탄 국경과 가까운 톈산 산맥 기슭에 자리잡고 있다. 마을에서 짧게 차로 오르면 닿을 수 있는 에메랄드빛 콜사이 호수(Kolsai Lakes)와 물에 잠긴 숲으로 유명한 카인디 호수(Lake Kaindy)로 향하는 관문이자 하룻밤 머물기 좋은 거점 역할을 한다.",
+      "getting": "여행자들은 보통 알마티(ALA) 공항으로 입국한 뒤, 셸렉(Shelek)과 콕펙 협곡(Kokpek gorge)을 지나는 포장도로를 따라 남동쪽으로 차를 몰거나 투어에 합류해 사티까지 이동한다. 거리는 약 280~300km로, 소요 시간은 대략 5~6시간이다. 마을까지 안정적으로 운행하는 철도나 정기 대중교통은 없기 때문에, 렌터카나 합승 택시, 혹은 알마티의 사야하트(Sayakhat) 버스 터미널에서 출발하는 단체 투어를 이용하는 것이 일반적인 방법이다.",
+      "days": "대부분의 방문객은 사티에서 최소 하룻밤을 묵으며, 이 정도 시간이면 콜사이 호수나 카인디 호수 중 한 곳을 여유롭게 둘러볼 수 있다. 이틀이나 사흘 정도 머문다면 두 곳을 모두 방문하면서 인근의 차린 협곡(Charyn Canyon)까지 편안하게 일정에 포함시킬 수 있다."
+    },
+    "ja": {
+      "blurb": "サティは、カザフスタン・アルマティ州ケゲン地区にある小さな山岳集落で、キルギスとの国境近く、天山山脈の裾野にひっそりと佇んでいます。村から少し車を走らせた先には、ターコイズブルーの水面が美しいコルサイ湖群と、水没した森で知られるカインディ湖があり、サティはそれらを訪れる玄関口であり、宿泊拠点としての役割を果たしています。",
+      "getting": "通常、旅行者はまずアルマティ(ALA)まで空路で入り、そこから舗装道路を南東へ、シェレクとコクペク渓谷を経由してサティまで車かツアーで移動します。距離にして約280〜300km、所要時間はおよそ5〜6時間です。村まで確実に利用できる鉄道や定期公共交通機関はないため、ハイヤー、乗り合いタクシー、あるいはアルマティのサヤハットバスターミナルから出発する現地ツアーを利用するのが一般的な行き方です。",
+      "days": "多くの旅行者はサティで最低1泊し、コルサイ湖群かカインディ湖のどちらかをゆったりと訪れます。2〜3泊すれば、両方の見どころに加えて近郊のチャリン渓谷も無理なく組み合わせることができます。"
+    },
+    "es": {
+      "blurb": "Saty es un pequeño pueblo de montaña en el distrito de Kegen, en la región de Almaty, Kazajistán, enclavado en las estribaciones del Tian Shan, muy cerca de la frontera con Kirguistán. Funciona como la puerta de entrada y base para pasar la noche antes de visitar los lagos turquesa de Kolsai y el bosque sumergido del lago Kaindy, ambos accesibles tras un breve trayecto en coche desde el pueblo.",
+      "getting": "Los viajeros suelen llegar en avión a Almaty (ALA) y desde allí conducir o unirse a un tour hacia el sureste por la carretera asfaltada que pasa por Shelek y el desfiladero de Kokpek hasta llegar a Saty, un trayecto de entre 280 y 300 km que dura entre 5 y 6 horas. No hay línea de ferrocarril ni transporte público regular que llegue de forma confiable al pueblo, por lo que lo habitual es contratar un coche privado, compartir un taxi o reservar un tour organizado que salga desde la estación de autobuses Sayakhat de Almaty.",
+      "days": "La mayoría de los visitantes pasan al menos una noche en Saty, tiempo suficiente para visitar con calma los lagos Kolsai o el lago Kaindy, mientras que dos o tres noches permiten combinar cómodamente ambos destinos con una visita al cercano cañón de Charyn."
+    },
+    "zh": {
+      "blurb": "萨蒂是哈萨克斯坦阿拉木图州克根区的一个山区小村庄,坐落在天山山麓、毗邻吉尔吉斯斯坦边境。它是前往碧绿的科尔萨伊湖群和\"沉没森林\"卡英迪湖的门户和过夜落脚点,从村子驱车片刻即可抵达这两处景点。",
+      "getting": "游客通常先飞抵阿拉木图(ALA),再租车或参团沿着经谢列克和科克佩克峡谷的柏油公路向东南行驶前往萨蒂,全程约280至300公里,车程大约5到6小时。由于当地没有铁路,也没有可靠的定期公共交通,因此租车自驾、拼车或从阿拉木图萨亚哈特汽车站报团出发,是前往萨蒂的常规方式。",
+      "days": "大多数游客会在萨蒂至少住一晚,这样的时间足以从容游览科尔萨伊湖群或卡英迪湖其中之一;若停留两到三晚,则可以轻松将这两处景点与附近的查伦峡谷一并游览。"
+    }
+  },
+  "Semey": {
+    "en": {
+      "blurb": "Semey is a riverside city on the Irtysh in northeastern Kazakhstan, known for its Soviet-era history, its proximity to the former Semipalatinsk nuclear test site, and its deep literary legacy as the home of poet and philosopher Abai Kunanbayev. A university town with a notably Russian-influenced character, it mixes 19th-century wooden architecture with industrial-age monuments and a suspension bridge spanning the river that divides the city.",
+      "getting": "Most travellers fly into Semey Airport (PLX), a small domestic airport roughly 10km southwest of the city, with connections from hubs like Astana and Almaty; the city is also served by rail, with Semey Railway Station sitting on the line linking Astana to Oskemen (Ust-Kamenogorsk) and other regional destinations.",
+      "days": "Plan on ~2 days to take in the Abai Museum and the city's other historic and riverside sights at an unhurried pace."
+    },
+    "ko": {
+      "blurb": "세메이는 카자흐스탄 북동부, 이르티시강 변에 자리한 도시로 소비에트 시절의 역사와 옛 세미팔라친스크 핵실험장이 가까이 있다는 점, 그리고 시인이자 철학자인 아바이 쿠난바예프의 고향이라는 깊은 문학적 유산으로 잘 알려져 있다. 러시아의 영향이 뚜렷이 느껴지는 대학 도시로, 19세기 목조 건축물과 산업 시대의 기념물들이 뒤섞여 있고, 도시를 둘로 가르는 강 위로는 현수교가 놓여 있다.",
+      "getting": "대부분의 여행자는 세메이 공항(PLX)을 이용해 도착하는데, 이는 시내에서 남서쪽으로 약 10km 떨어진 소규모 국내선 공항으로 아스타나와 알마티 등 주요 허브 도시와 연결된다. 철도편도 있어, 세메이 기차역은 아스타나와 외스케멘(우스티카메노고르스크) 등 주변 지역을 잇는 노선 위에 위치해 있다.",
+      "days": "아바이 박물관을 비롯해 도시의 유서 깊은 명소와 강변 풍경을 여유롭게 둘러보려면 2일 정도를 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "セメイは、カザフスタン北東部を流れるイルティシ川沿いの街で、ソビエト時代の歴史、かつてのセミパラチンスク核実験場に近いこと、そして詩人・思想家アバイ・クナンバエフの故郷としての豊かな文学的遺産で知られています。ロシアの影響を色濃く残す大学都市であり、19世紀の木造建築と工業化時代の記念碑、そして街を二分する川に架かる吊り橋が独特の景観を作り出しています。",
+      "getting": "多くの旅行者は、市街地から南西へ約10kmに位置する小さな国内線空港、セメイ空港(PLX)を利用して訪れます。アスタナやアルマトイなどの主要都市からの便があります。また、鉄道でもアクセス可能で、セメイ駅はアスタナとオスケメン(ウスチカメノゴルスク)を結ぶ路線上にあり、その他の地域都市ともつながっています。",
+      "days": "アバイ博物館をはじめ、街の歴史的名所や川沿いの見どころをゆっくり巡るなら、2日程度を見ておくとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Semey es una ciudad a orillas del río Irtysh, en el noreste de Kazajistán, conocida por su historia de la era soviética, su cercanía al antiguo polígono de pruebas nucleares de Semipalátinsk y su profundo legado literario como ciudad natal del poeta y filósofo Abai Kunanbayev. Es una ciudad universitaria con un marcado carácter de influencia rusa, donde la arquitectura de madera del siglo XIX convive con monumentos de la era industrial y un puente colgante que atraviesa el río que divide la ciudad.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto de Semey (PLX), un pequeño aeropuerto doméstico situado a unos 10 km al suroeste de la ciudad, con conexiones desde centros como Astana y Almaty. La ciudad también cuenta con servicio ferroviario: la Estación de Tren de Semey se encuentra en la línea que une Astana con Oskemen (Ust-Kamenogorsk) y otros destinos regionales.",
+      "days": "Se recomiendan unos 2 días para recorrer con calma el Museo de Abai y los demás atractivos históricos y ribereños de la ciudad."
+    },
+    "zh": {
+      "blurb": "谢米伊（Semey）是哈萨克斯坦东北部一座坐落在额尔齐斯河畔的城市，以其苏联时代的历史印记、与原塞米巴拉金斯克核试验场的毗邻关系，以及作为诗人、哲学家阿拜·库南拜耶夫（Abai Kunanbayev）故乡所承载的深厚文学传统而闻名。这里是一座大学城，带有浓厚的俄罗斯文化色彩，19世纪的木结构建筑与工业时代的纪念碑交相辉映，一座横跨市区分界河流的悬索桥更为城市增添了独特风貌。",
+      "getting": "大多数旅行者选择飞抵谢米伊机场（PLX），这是一座位于市区西南约10公里处的小型国内机场，有来自阿斯塔纳、阿拉木图等枢纽城市的航班。此外，该市也通有铁路，谢米伊火车站位于连接阿斯塔纳与奥斯科门（厄斯克门，Ust-Kamenogorsk）及其他地区目的地的铁路线上。",
+      "days": "建议安排约2天时间，以从容的节奏游览阿拜博物馆以及城市其他历史景点和沿河风光。"
+    }
+  },
+  "Taraz": {
+    "en": {
+      "blurb": "Taraz is the city in Kazakhstan's Jambyl Region, on the Talas River near the Kyrgyz border, that holds some of Central Asia's oldest Silk Road history, including the brick mausoleums of Aisha Bibi and Karakhan that recall its former name, Aulie-Ata. Layers of medieval shrines sit alongside a modern regional capital, making it a quieter alternative to Kazakhstan's bigger cities for travellers tracing the old caravan routes.",
+      "getting": "Taraz has a small domestic airport (DMB) with limited flights to Almaty and Astana, but most travellers arrive by train or bus from Shymkent (~2-4 hours) or Almaty (~8-10 hours, often overnight); Taraz's own railway station and central bus station (avtovokzal) handle these regional connections.",
+      "days": "Plan on ~2 days to cover the city's old mausoleums and museums along with the outlying Aisha Bibi and Karakhan sites."
+    },
+    "ko": {
+      "blurb": "타라즈는 카자흐스탄 잠불주에 위치한 도시로, 키르기스스탄 국경 인근 탈라스강 변에 자리하고 있으며 중앙아시아에서 가장 오래된 실크로드 역사의 흔적을 간직하고 있다. 아이샤 비비와 카라칸의 벽돌 영묘가 대표적인데, 이는 이 도시의 옛 이름인 아울리에아타를 떠올리게 한다. 중세 성지들이 켜켜이 쌓인 흔적은 현대적인 주도(州都)의 모습과 공존하며, 옛 대상(隊商) 길을 따라가는 여행자들에게 카자흐스탄의 대도시들보다 한층 조용한 대안지가 되어준다.",
+      "getting": "타라즈에는 소규모 국내선 공항(DMB)이 있어 알마티와 아스타나행 항공편이 제한적으로 운항되지만, 대부분의 여행자는 심켄트(약 2~4시간)나 알마티(약 8~10시간, 대개 야간 운행)에서 기차나 버스를 이용해 도착한다. 타라즈 자체 기차역과 중앙 버스터미널(아보토크잘)이 이러한 지역 간 연결을 담당한다.",
+      "days": "도시 곳곳의 옛 영묘와 박물관, 그리고 외곽에 위치한 아이샤 비비와 카라칸 유적지까지 둘러보려면 약 2일 정도를 계획하는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "タラズは、カザフスタンのジャンブール州にある都市で、キルギスとの国境近くを流れるタラス川のほとりに位置する。アイシャ・ビビ廟やカラハン廟など、レンガ造りの霊廟群が今も残り、かつての都市名「アウリエ・アタ」の面影を伝える、中央アジアでも屈指の古いシルクロードの歴史を今に伝える街だ。中世の聖廟の数々が、現代的な州都としての顔と隣り合って存在しており、古の隊商路をたどる旅行者にとっては、カザフスタンの大都市よりも落ち着いた雰囲気を味わえる場所となっている。",
+      "getting": "タラズには小さな国内線空港(DMB)があり、アルマトイやアスタナへの便は限られている。そのため多くの旅行者は、シムケントから(約2~4時間)、あるいはアルマトイから(約8~10時間、夜行便を利用することも多い)、鉄道やバスで訪れるのが一般的だ。タラズ駅や中央バスターミナル(アフトヴァクザル)が、こうした近隣都市との移動拠点となっている。",
+      "days": "市内に点在する古い霊廟群や博物館に加え、郊外のアイシャ・ビビ廟やカラハン廟も訪れるなら、滞在日数は2日ほど見ておくとよいだろう。"
+    },
+    "es": {
+      "blurb": "Taraz es la ciudad de la región de Jambyl, en Kazajistán, situada a orillas del río Talas, cerca de la frontera con Kirguistán, y guarda parte de la historia más antigua de la Ruta de la Seda en Asia Central, incluidos los mausoleos de ladrillo de Aisha Bibi y Karakhan, que evocan su antiguo nombre, Aulie-Ata. Aquí conviven capas de santuarios medievales con una moderna capital regional, lo que la convierte en una alternativa más tranquila que las grandes ciudades kazajas para quienes siguen las huellas de las antiguas rutas de caravanas.",
+      "getting": "Taraz cuenta con un pequeño aeropuerto doméstico (DMB) con vuelos limitados a Almaty y Astaná, aunque la mayoría de los viajeros llega en tren o autobús desde Shymkent (unas 2-4 horas) o Almaty (unas 8-10 horas, a menudo en trayecto nocturno); la estación de ferrocarril de Taraz y su estación central de autobuses (avtovokzal) gestionan estas conexiones regionales.",
+      "days": "Conviene reservar unos 2 días para recorrer los antiguos mausoleos y museos de la ciudad, además de los sitios de Aisha Bibi y Karakhan en las afueras."
+    },
+    "zh": {
+      "blurb": "塔拉兹是哈萨克斯坦江布尔州的一座城市，坐落在塔拉斯河畔，靠近吉尔吉斯斯坦边境，保留着中亚最古老的丝绸之路遗迹，其中包括阿伊莎·比比陵和卡拉汗陵这两座砖造陵墓，它们让人联想起这座城市昔日的名字——奥利耶阿塔。层层叠叠的中世纪圣迹与现代化的州府城市交相辉映，使塔拉兹成为那些追寻古商队路线的旅行者避开哈萨克斯坦大城市喧嚣的一个更为宁静的去处。",
+      "getting": "塔拉兹有一座小型国内机场（DMB），往返阿拉木图和阿斯塔纳的航班有限，因此大多数旅行者选择从希姆肯特（约2-4小时）或阿拉木图（约8-10小时，通常为夜班车/夜班火车）乘火车或长途汽车前往。塔拉兹本地的火车站和中央汽车站（avtovokzal）承担着这些区域间的交通联络。",
+      "days": "建议安排约2天时间，游览市内的古老陵墓和博物馆，同时前往城郊的阿伊莎·比比陵和卡拉汗陵等景点。"
+    }
+  },
+  "Turkistan": {
+    "en": {
+      "blurb": "Turkistan is a city in southern Kazakhstan, on the edge of the Syr Darya river plains, built around the sacred memory of a 12th century Sufi mystic. Its skyline is dominated by a vast, unfinished turquoise-domed shrine, a pilgrimage site that has drawn the Turkic and Central Asian faithful for over 600 years.",
+      "getting": "Turkistan has its own small airport (HSA) with domestic connections, though most travellers fly into Shymkent (CIT), the region's main hub, and continue by train or road, a journey of roughly ~2 to 3.5 hours depending on the service.",
+      "days": "Allow ~1 to 2 days: enough time to explore the mausoleum complex and its surrounding museums and old town in depth, with a second day free for nearby archaeological or desert excursions."
+    },
+    "ko": {
+      "blurb": "투르키스탄은 카자흐스탄 남부, 시르다리야 강 유역 평원 끝자락에 자리한 도시로, 12세기 수피 신비주의자에 대한 신성한 기억을 중심으로 형성되었다. 도시의 스카이라인을 지배하는 것은 거대하면서도 미완성으로 남은 터키석빛 돔 지붕의 영묘로, 600년이 넘는 세월 동안 튀르크계 및 중앙아시아 각지의 순례자들을 끌어모아 온 성지다.",
+      "getting": "투르키스탄에는 국내선이 취항하는 소규모 공항(HSA)이 있지만, 대부분의 여행자는 이 지역의 주요 관문인 심켄트(CIT)로 입국한 뒤 기차나 육로로 이동한다. 교통편에 따라 소요 시간은 대략 2~3.5시간 정도다.",
+      "days": "1~2일 정도를 잡으면 된다. 첫날은 영묘 단지와 주변 박물관, 구시가지를 둘러보기에 충분하고, 둘째 날은 인근 고고학 유적지나 사막 투어 등 선택 일정에 활용할 수 있다."
+    },
+    "ja": {
+      "blurb": "トルキスタンは、カザフスタン南部、シル川流域の平原の縁に位置する街で、12世紀のスーフィー神秘主義者への篤い信仰を核として発展してきました。街のスカイラインを支配するのは、未完成のまま残るトルコ石色のドームを持つ壮大な廟です。ここは600年以上にわたり、テュルク系・中央アジア系の信者たちを惹きつけてきた巡礼地となっています。",
+      "getting": "トルキスタンには国内線が発着する小規模な空港(HSA)がありますが、多くの旅行者はこの地域の主要な玄関口であるシムケント(CIT)に飛び、そこから鉄道や陸路で向かいます。所要時間は便によって異なりますが、おおよそ2〜3.5時間ほどです。",
+      "days": "目安として1〜2日見ておきましょう。1日あれば霊廟群とその周辺の博物館、旧市街をじっくり巡るのに十分で、もう1日を近郊の遺跡や砂漠へのエクスカーションに充てることができます。"
+    },
+    "es": {
+      "blurb": "Turkistán es una ciudad en el sur de Kazajistán, al borde de las llanuras del río Syr Daryá, erigida en torno a la memoria sagrada de un místico sufí del siglo XII. Su perfil urbano está dominado por un vasto santuario de cúpula turquesa, inacabado hasta hoy, un lugar de peregrinación que ha congregado a los fieles turcos y de Asia Central durante más de 600 años.",
+      "getting": "Turkistán cuenta con un pequeño aeropuerto propio (HSA) con conexiones nacionales, aunque la mayoría de los viajeros llega por Shymkent (CIT), el principal centro de la región, y continúa en tren o por carretera, un trayecto de entre 2 y 3,5 horas aproximadamente, según el servicio.",
+      "days": "Conviene reservar entre 1 y 2 días: tiempo suficiente para explorar a fondo el complejo del mausoleo, los museos cercanos y el casco antiguo, dejando un segundo día libre para excursiones arqueológicas o al desierto en los alrededores."
+    },
+    "zh": {
+      "blurb": "突厥斯坦（Turkistan）位于哈萨克斯坦南部，坐落在锡尔河（Syr Darya）平原的边缘，整座城市都围绕着一位12世纪苏菲派神秘主义者的神圣记忆而兴建。城市的天际线由一座规模宏大、尚未完工的绿松石色穹顶陵墓所主导，600多年来，这里一直是突厥及中亚各地信众朝圣的圣地。",
+      "getting": "突厥斯坦拥有自己的小型机场（HSA），提供国内航线连接，不过大多数旅行者会选择飞往该地区的主要枢纽——奇姆肯特（Shymkent, CIT），再转乘火车或汽车前往，车程视班次而定，大约需要2到3.5小时。",
+      "days": "建议安排1到2天：第一天足以深入游览陵墓建筑群及其周边的博物馆和老城区，第二天则可以自由安排，前往附近的考古遗址或沙漠地带游览。"
+    }
   }
 }

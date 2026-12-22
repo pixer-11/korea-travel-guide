@@ -1408,6 +1408,24 @@
   "reasonKo": "전통 건축과 꽃이 있는 낡은 거리 풍경",
   "at": "2026-08-13T14:03:40.286Z"
  },
+ "almaty-kok-tobe-hill\u0001https://fastly.4sqi.net/img/general/original/550781571_nPuhy9UcRUq84yxnG6Y9ljBm_sQ_G_OFav-ajAe6sjg.jpg": {
+  "slug": "almaty-kok-tobe-hill",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Kok-Tobe TV tower with Almaty mountain backdrop",
+  "at": "2026-12-22T08:12:14.964Z"
+ },
+ "almaty-shymbulak\u0001https://upload.wikimedia.org/wikipedia/commons/5/56/Shimbulak1.JPG": {
+  "slug": "almaty-shymbulak",
+  "verdict": "MATCH",
+  "reason": "publish gate: Mountain ski resort view matches Shymbulak landscape",
+  "at": "2026-12-22T08:12:15.008Z"
+ },
+ "altyn-emel-aktau-mountains\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Chalk_Mountains._Aktau_Mountains._Altyn-Emel_National_Park._Kazakhstan%2C_April_2025_02.jpg/3840px-Chalk_Mountains._Aktau_Mountains._Altyn-Emel_National_Park._Kazakhstan%2C_April_2025_02.jpg": {
+  "slug": "altyn-emel-aktau-mountains",
+  "verdict": "MATCH",
+  "reason": "publish gate: Striped eroded mountain landscape matches Aktau's distinctive formations",
+  "at": "2026-12-22T08:12:15.117Z"
+ },
  "amalfi-coast-amalfi-coast\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg/1920px-Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg": {
   "slug": "amalfi-coast-amalfi-coast",
   "verdict": "MATCH",
@@ -1897,6 +1915,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Korn performer on stage at concert event",
   "at": "2026-10-29T00:31:05.840Z"
+ },
+ "astana-lovers-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Astana-2021-10_-_3.jpg/1920px-Astana-2021-10_-_3.jpg": {
+  "slug": "astana-lovers-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Lovers Park statue and surroundings in Astana",
+  "at": "2026-12-22T08:12:14.911Z"
  },
  "aswan-aswan-botanical-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Aswan_Botanical_Garden%2C_Aswan%2C_AG%2C_EGY_%2848025604517%29.jpg/3840px-Aswan_Botanical_Garden%2C_Aswan%2C_AG%2C_EGY_%2848025604517%29.jpg": {
   "slug": "aswan-aswan-botanical-garden",
@@ -7259,6 +7283,12 @@
   "reasonKo": "스페인 레스토랑의 파에야 요리, 적절함",
   "at": "2026-08-03T12:46:16.352Z"
  },
+ "burabay-nature-museum\u0001https://fastly.4sqi.net/img/general/original/21945374_BI1aQGp6nbsbcQE7nILL8KDDN7AzqtoDld3hCmYxD1o.jpg": {
+  "slug": "burabay-nature-museum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Museum diorama exhibits with taxidermy animals, representative interior view",
+  "at": "2026-12-22T08:12:14.661Z"
+ },
  "buriram-buriram-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
   "slug": "buriram-buriram-marathon",
   "verdict": "MISMATCH",
@@ -8827,6 +8857,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Painting of historical figures, not singer Zhou Shen",
   "at": "2026-11-02T00:39:14.835Z"
+ },
+ "charyn-charyn-canyon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Charyn_Canyon%2C_Kazakhstan_03.jpg/1920px-Charyn_Canyon%2C_Kazakhstan_03.jpg": {
+  "slug": "charyn-charyn-canyon",
+  "verdict": "MATCH",
+  "reason": "publish gate: Representative canyon landscape with rock formations and path",
+  "at": "2026-12-22T08:12:14.604Z"
  },
  "chengdu-anshun-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg/1920px-Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg": {
   "slug": "chengdu-anshun-bridge",
@@ -20418,6 +20454,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Performers on stage at concert event",
   "at": "2026-12-16T21:30:28.527Z"
+ },
+ "karaganda-karagandy-zoo\u0001https://fastly.4sqi.net/img/general/original/34408156_ESBLxSvtpstzl3Zi2btJeze8HMuNFX-t0tb0QFM8AHI.jpg": {
+  "slug": "karaganda-karagandy-zoo",
+  "verdict": "MATCH",
+  "reason": "publish gate: Bear in zoo enclosure, representative animal exhibit photo",
+  "at": "2026-12-22T08:12:14.536Z"
  },
  "kas-kas\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/1920px-View_Kas.jpg": {
   "slug": "kas-kas",
@@ -33482,6 +33524,12 @@
   "reason": "event publish gate: Festival entrance sign matches Wonderfruit event branding",
   "at": "2026-10-08T00:35:41.761Z"
  },
+ "pavlodar-mashkhur-zhusup-mosque\u0001https://upload.wikimedia.org/wikipedia/commons/6/69/Mashkhur-Zhusup_Mosque.png": {
+  "slug": "pavlodar-mashkhur-zhusup-mosque",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior view of mosque with minarets, matches venue",
+  "at": "2026-12-22T08:12:14.712Z"
+ },
  "penang-botanical-gardens-penang\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Penang_Botanical_Garden_scene.jpg/3840px-Penang_Botanical_Garden_scene.jpg": {
   "slug": "penang-botanical-gardens-penang",
   "verdict": "MATCH",
@@ -36649,6 +36697,12 @@
   "reasonKo": "삿포로 파크의 유럽식 건물 입구",
   "at": "2026-08-03T14:36:53.284Z"
  },
+ "saty-black-canyon\u0001https://fastly.4sqi.net/img/general/original/43699107_7U0uIUPg73pfiY62FH7N7ZY1Cokh5Kcwa-kYZRPcKIo.jpg": {
+  "slug": "saty-black-canyon",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows canyon landscape with river, matches locale",
+  "at": "2026-12-22T08:12:14.861Z"
+ },
  "seattle-ba-bar-green\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Seattle_in_October_2022_-_094.jpg/1920px-Seattle_in_October_2022_-_094.jpg": {
   "slug": "seattle-ba-bar-green",
   "verdict": "MISMATCH",
@@ -36860,6 +36914,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Balai Kota Semarang building exterior, event setup visible",
   "at": "2026-11-12T04:53:15.265Z"
+ },
+ "semey-abai-museum\u0001https://fastly.4sqi.net/img/general/original/34408156_kCqwfTPnMAnhbY2RRU0YKiUGiCdAC_PRSDUq_5pRQg0.jpg": {
+  "slug": "semey-abai-museum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Museum interior with exhibits, representative of Abai Museum",
+  "at": "2026-12-22T08:12:14.763Z"
  },
  "seminyak-32do-bali\u0001https://fastly.4sqi.net/img/general/original/175798956_YXbJ5H1a4OlNZA2RffpsblYGjzFQdxEAEQvbEbw3lRw.jpg": {
   "slug": "seminyak-32do-bali",
@@ -42488,6 +42548,18 @@
   "reason": "patrol replace: K-pop group at event red carpet",
   "at": "2026-11-25T21:22:49.272Z"
  },
+ "taraz-aisha-bibi-mausoleum\u0001https://fastly.4sqi.net/img/general/original/91320197_jvkKvtKHzL82OzGujtlCIJC3zUD-BNwgjWufAtsD8zI.jpg": {
+  "slug": "taraz-aisha-bibi-mausoleum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows mausoleum structures with path, matches venue type",
+  "at": "2026-12-22T08:12:15.061Z"
+ },
+ "taraz-karakhan-mausoleum\u0001https://upload.wikimedia.org/wikipedia/commons/4/49/Karakhan_Mausoleum_%285522290168%29.jpg": {
+  "slug": "taraz-karakhan-mausoleum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows mausoleum exterior with trees, representative hero view",
+  "at": "2026-12-22T08:12:15.165Z"
+ },
  "tarbes-les-petits-as-u14-tennis-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/Andy_Murray_%26_mascots_%2822630187689%29.jpg": {
   "slug": "tarbes-les-petits-as-u14-tennis-tournament",
   "verdict": "MATCH",
@@ -45316,6 +45388,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: TWICE performing on stage at concert event",
   "at": "2026-10-08T15:05:24.596Z"
+ },
+ "turkistan-mausoleum-of-khoja-ahmed-yasawi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/%D0%9C%D0%B0%D1%83%D0%B7%D0%BE%D0%BB%D0%B5%D1%98_%D0%A5%D0%BE%D0%B4%D0%B6%D0%B5_%D0%90%D1%85%D0%BC%D0%B5%D0%B4%D0%B0_%D0%88%D0%B0%D1%81%D0%B0%D0%B2%D0%B8%D1%98%D0%B0_%28%D0%B3%D1%80%D0%B0%D0%B4_%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%29.jpg/1920px-%D0%9C%D0%B0%D1%83%D0%B7%D0%BE%D0%BB%D0%B5%D1%98_%D0%A5%D0%BE%D0%B4%D0%B6%D0%B5_%D0%90%D1%85%D0%BC%D0%B5%D0%B4%D0%B0_%D0%88%D0%B0%D1%81%D0%B0%D0%B2%D0%B8%D1%98%D0%B0_%28%D0%B3%D1%80%D0%B0%D0%B4_%D0%A2%D1%83%D1%80%D0%BA%D0%B5%D1%81%D1%82%D0%B0%D0%BD%2C_%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%29.jpg": {
+  "slug": "turkistan-mausoleum-of-khoja-ahmed-yasawi",
+  "verdict": "MATCH",
+  "reason": "publish gate: Recognizable exterior of the mausoleum with iconic blue dome",
+  "at": "2026-12-22T08:12:14.810Z"
  },
  "ubud-bali-bird-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Balibirdpark.jpg/1920px-Balibirdpark.jpg": {
   "slug": "ubud-bali-bird-park",

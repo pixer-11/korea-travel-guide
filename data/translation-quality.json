@@ -44546,5 +44546,82 @@
   "registerBreak": false,
   "worst": "这片金黄只能维持两周左右，也正是步道上人最多的时候。",
   "at": "2026-12-22T07:33:47.362Z"
+ },
+ "es/almaty-kok-tobe-hill": {
+  "hash": "d1aaa272afc7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Las cabinas del teleférico ascienden en línea recta por encima de los tejados que cubren las faldas",
+  "at": "2026-12-22T08:25:25.268Z"
+ },
+ "es/altyn-emel-aktau-mountains": {
+  "hash": "5b8c17c77458",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Lleve tenges en efectivo** para las pequeñas compras en el pueblo. Por estos",
+  "at": "2026-12-22T08:19:21.277Z"
+ },
+ "ja/almaty-kok-tobe-hill": {
+  "hash": "b36720bcf803",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この空中散歩こそ、ここを訪れる理由の半分といってもいいほどです。",
+  "at": "2026-12-22T08:19:22.146Z"
+ },
+ "ja/almaty-shymbulak": {
+  "hash": "1dd9a73dd7d7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "今週は毎日午前9時に開き、午後5時30分に閉まる予定です。山岳リゾートでは季節によって...",
+  "at": "2026-12-22T08:19:23.042Z"
+ },
+ "ja/altyn-emel-aktau-mountains": {
+  "hash": "33c66417b085",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "夏の丘は、まるで反射式のオーブンのようです。",
+  "at": "2026-12-22T08:19:27.795Z"
+ },
+ "ko/almaty-kok-tobe-hill": {
+  "hash": "b4ef1970c625",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "올라갈 때 표를 사면서 내려오는 표도 함께 살 수 있다면 같이 구입해 두세요.",
+  "at": "2026-12-22T08:19:28.807Z"
+ },
+ "ko/almaty-shymbulak": {
+  "hash": "09c13c41c3dc",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-22T08:19:29.321Z"
+ },
+ "ko/altyn-emel-aktau-mountains": {
+  "hash": "c11988419d05",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "갑상선가젤(제이란): 대개 멀리서 옅은 색 엉덩이가 언뜻 스치는 정도로만 보입니다",
+  "at": "2026-12-22T08:19:30.345Z"
+ },
+ "zh/almaty-kok-tobe-hill": {
+  "hash": "e014c365e56e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周六、周日下午4点至晚上10点尽量别去，这段时间下站排起长队，观景露台也挤满了人。",
+  "at": "2026-12-22T08:19:31.407Z"
+ },
+ "zh/almaty-shymbulak": {
+  "hash": "f13fe71a41c4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "本周滑雪场每天上午9点开门、下午5:30关门。",
+  "at": "2026-12-22T08:25:37.418Z"
+ },
+ "zh/altyn-emel-aktau-mountains": {
+  "hash": "0759e1d33a27",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "阿克套山的清静，源于路途遥远，而不是默默无闻。",
+  "at": "2026-12-22T08:19:43.121Z"
  }
 }

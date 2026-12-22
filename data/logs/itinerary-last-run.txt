@@ -23,8 +23,7 @@ SKIP new city "York" — weekly new-city cap (2/7d) reached
 
 Seoul, South Korea — 28 qualifying post(s), variants: 3, 5
   = Seoul 3d — unchanged, skipping
-  ~ Seoul 5d — minor structure change (2 slug diff), keeping existing prose
-  ✅ Seoul 5d — updated
+  = Seoul 5d — unchanged, skipping
 
 Tokyo, Japan — 24 qualifying post(s), variants: 3, 5
   = Tokyo 3d — unchanged, skipping
@@ -121,7 +120,7 @@ Singapore, Singapore — 84 qualifying post(s), variants: 3, 5
   = Singapore 3d — unchanged, skipping
   = Singapore 5d — unchanged, skipping
 
-Done.
+Done. Nothing changed.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0
