@@ -77,27 +77,36 @@ export function recheckAction({ claim, country = '', recurring = false, verdict,
   return { action: 'stamp' };
 }
 
+/** An end date the reply gave but that cannot be one (before the start): applyVerdict
+ *  would quietly read it as a one-day event, so it corroborates nothing. */
+const saneEnd = (v) => v?.endDate == null || (ISO.test(String(v.endDate)) && String(v.endDate) >= String(v.startDate));
+
 /**
- * A one-off event of a few days whose dates differ by a single day. "Too small
+ * A one-off event of a few days whose dates differ from the source's. "Too small
  * to rewrite for" holds for a festival; for a concert it sends the reader on the
- * wrong night, and 9 of 134 stamped guides carried such a difference in December
- * (2026-12-22). One reply is not enough to change a date on, so the same event
- * is asked about once more WITHOUT its dates (secondLook decides).
+ * wrong night, or hides an added one: 9 of 134 stamped guides carried such a
+ * difference in December, and a guide to one night of an eleven-night run was
+ * stamped too (2026-12-22). One reply is not enough to change a date on, so the
+ * event is asked about once more WITHOUT its dates (secondLook decides).
+ * A source range INSIDE the guide's own is left alone: a report on the opening
+ * night is the usual reason, and dropping a real night is the worse mistake.
  */
-export function needsSecondLook({ claim, recurring = false, applied, act }) {
-  if (act?.action !== 'stamp' || recurring || !applied?.ok) return false;
+export function needsSecondLook({ claim, recurring = false, verdict, applied, act }) {
+  if (act?.action !== 'stamp' || recurring || !applied?.ok || !saneEnd(verdict)) return false;
   const { startDate, endDate } = applied.item ?? {};
   const end = claim?.endDate || claim?.startDate;
-  if (!ISO.test(String(startDate ?? '')) || (startDate === claim.startDate && endDate === end)) return false;
-  return days(claim.startDate, end) <= 3 && days(startDate, endDate) <= 3;
+  if (!ISO.test(String(startDate ?? '')) || (startDate >= claim.startDate && endDate <= end)) return false;
+  return days(claim.startDate, end) <= 3;
 }
 
 /** The second reply agrees on both dates → rewrite; anything else leaves the guide as it is. */
-export function secondLook({ applied, second }) {
+export function secondLook({ claim, applied, second, secondVerdict }) {
   const a = applied?.item ?? {}, b = second?.item ?? {};
-  return second?.ok && a.startDate === b.startDate && a.endDate === b.endDate
-    ? { action: 'rewrite', startDate: a.startDate, endDate: a.endDate, venue: a.venue ?? null }
-    : { action: 'stamp' };
+  if (!second?.ok || !saneEnd(secondVerdict) || a.startDate !== b.startDate || a.endDate !== b.endDate) return { action: 'stamp' };
+  // Agreeing on the dates is not agreeing on the hall.
+  const plain = (x) => String(x ?? '').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  const venue = a.venue && plain(a.venue) === plain(b.venue) ? a.venue : claim?.venue ?? null;
+  return { action: 'rewrite', startDate: a.startDate, endDate: a.endDate, venue };
 }
 
 /** Due for a re-check: never checked, or last checked RECHECK_EVERY_DAYS or more ago. */

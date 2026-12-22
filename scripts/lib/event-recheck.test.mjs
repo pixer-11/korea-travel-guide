@@ -115,16 +115,30 @@ test('a rewrite escapes ~, checks its description, keeps a news source out of of
 });
 
 // 12-22: a concert a day off was stamped as "a difference too small to rewrite for".
-test('a one-off concert a day off is asked about again, and moves only when both replies agree', () => {
-  const claim = { startDate: '2027-02-01', endDate: '2027-02-01' };
-  const ok = (startDate, endDate = startDate) => ({ ok: true, changed: ['dates'], item: { startDate, endDate, venue: 'Hall' } });
-  const stamp = { action: 'stamp' };
-  assert.equal(needsSecondLook({ claim, applied: ok('2027-02-02'), act: stamp }), true);
-  assert.equal(needsSecondLook({ claim, applied: ok('2027-02-01', '2027-02-02'), act: stamp }), true); // a second night
-  assert.equal(needsSecondLook({ claim, applied: ok('2027-02-01'), act: stamp }), false);
-  assert.equal(needsSecondLook({ claim, recurring: true, applied: ok('2027-02-02'), act: stamp }), false);
-  assert.equal(needsSecondLook({ claim: { startDate: '2026-12-01', endDate: '2027-01-05' }, applied: ok('2026-12-02', '2027-01-05'), act: stamp }), false);
-  assert.deepEqual(secondLook({ applied: ok('2027-02-02'), second: ok('2027-02-02') }), { action: 'rewrite', startDate: '2027-02-02', endDate: '2027-02-02', venue: 'Hall' });
-  assert.equal(secondLook({ applied: ok('2027-02-02'), second: ok('2027-02-01') }).action, 'stamp');
-  assert.equal(secondLook({ applied: ok('2027-02-02'), second: null }).action, 'stamp');
+test('a one-off concert on other dates is asked about again, and moves only when both replies agree', () => {
+  const claim = { startDate: '2027-02-01', endDate: '2027-02-01', venue: 'Hall' };
+  const ok = (startDate, endDate = startDate, venue = 'Hall') => ({ ok: true, changed: ['dates'], item: { startDate, endDate, venue } });
+  const act = { action: 'stamp' };
+  const ask = (applied, more = {}) => needsSecondLook({ claim, applied, act, verdict: applied.item, ...more });
+  assert.equal(ask(ok('2027-02-02')), true);
+  assert.equal(ask(ok('2027-02-01', '2027-02-02')), true); // an added night
+  assert.equal(ask(ok('2027-01-31', '2027-02-18')), true); // one night of a long run (Max Pezzali, Milan)
+  assert.equal(ask(ok('2027-02-01')), false);
+  assert.equal(ask(ok('2027-02-02'), { recurring: true }), false);
+  assert.equal(ask(ok('2027-02-02'), { verdict: { startDate: '2027-02-02', endDate: '2027-02-01' } }), false); // reversed range
+  assert.equal(ask(ok('2027-02-01'), { claim: { startDate: '2027-02-01', endDate: '2027-02-04' } }), false); // would drop nights
+  assert.equal(ask(ok('2026-12-02', '2027-01-06'), { claim: { startDate: '2026-12-01', endDate: '2027-01-05' } }), false); // a season
+  const look = (applied, second, v = second?.item) => secondLook({ claim, applied, second, secondVerdict: v });
+  assert.deepEqual(look(ok('2027-02-02'), ok('2027-02-02')), { action: 'rewrite', startDate: '2027-02-02', endDate: '2027-02-02', venue: 'Hall' });
+  assert.equal(look(ok('2027-02-02', undefined, 'Arena B'), ok('2027-02-02', undefined, 'Arena C')).venue, 'Hall'); // dates agree, halls do not
+  assert.equal(look(ok('2027-02-02'), ok('2027-02-01')).action, 'stamp');
+  assert.equal(look(ok('2027-02-02'), null).action, 'stamp');
+  assert.equal(look(ok('2027-02-02'), ok('2027-02-02'), { startDate: '2027-02-02', endDate: '2027-01-30' }).action, 'stamp');
+});
+test('the job hands both replies over, and saves a ticket page only for the dates the guide ends up with', () => {
+  const src = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
+  assert.match(src, /needsSecondLook\(\{ claim: g\.claim, recurring: g\.recurring, verdict: v, applied, act \}\)/);
+  assert.match(src, /secondLook\(\{ claim: g\.claim, applied, second: [^\n]+, secondVerdict: v2 \}\)/);
+  assert.match(src, /const sameDates = /);
+  assert.match(src, /if \(ticketUrl && \(newEdition \|\| !g\.data\.eventOffers\)\) changes\.eventOffers = \{ url: ticketUrl \};/);
 });

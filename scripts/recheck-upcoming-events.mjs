@@ -102,12 +102,12 @@ await Promise.all(Array.from({ length: 6 }, async () => {
     if (!v) { try { v = parseVerdict(textOf(await client.messages.create(params(g)))); } catch { v = null; } }
     const applied = v ? applyVerdict({ ...g.claim }, v, g.data.country) : { ok: false, why: 'no readable verdict' };
     let act = recheckAction({ claim: g.claim, country: g.data.country, recurring: g.recurring, verdict: v, applied, today });
-    if (needsSecondLook({ claim: g.claim, recurring: g.recurring, applied, act })) {
+    if (needsSecondLook({ claim: g.claim, recurring: g.recurring, verdict: v, applied, act })) {
       // Without the dates and without the summary that repeats them.
       const blind = { ...g, claim: { ...g.claim, startDate: null, endDate: null, summary: null } };
       let v2 = null;
       try { v2 = parseVerdict(textOf(await client.messages.create(params(blind)))); } catch { /* one reply only: the guide stays as it is */ }
-      act = secondLook({ applied, second: v2 ? applyVerdict({ ...blind.claim }, v2, g.data.country) : null });
+      act = secondLook({ claim: g.claim, applied, second: v2 ? applyVerdict({ ...blind.claim }, v2, g.data.country) : null, secondVerdict: v2 });
       console.log(`  🔎  ${g.slug} — asked again: ${act.action === 'rewrite' ? 'both say' : 'not agreed on'} ${applied.item.startDate}..${applied.item.endDate}`);
     }
     results[i] = { g, verdict: v, applied, act };
@@ -115,7 +115,7 @@ await Promise.all(Array.from({ length: 6 }, async () => {
 }));
 
 const file = (slug) => join(POSTS, `${slug}.md`);
-async function rewrite({ g, verdict, act }) {
+async function rewrite({ g, verdict, act, applied }) {
   const raw = readFileSync(file(g.slug), 'utf8');
   const title = nextEditionTitle(g.data.title, g.claim.startDate, act.startDate);
   const date = humanDate(act.startDate, act.endDate);
@@ -140,9 +140,13 @@ async function rewrite({ g, verdict, act }) {
   if (act.venue) changes.eventVenue = String(act.venue).slice(0, 120);
   // A move into another year is another edition: last year's ticket page,
   // organiser link and performer do not carry over (as in lib/event-refresh).
-  if (title !== g.data.title || act.startDate.slice(0, 4) !== g.claim.startDate.slice(0, 4)) {
+  const newEdition = title !== g.data.title || act.startDate.slice(0, 4) !== g.claim.startDate.slice(0, 4);
+  if (newEdition) {
     Object.assign(changes, { eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE });
   }
+  // The ticket page this check saw belongs to the dates being written.
+  const ticketUrl = applied?.item?.ticketUrl;
+  if (ticketUrl && (newEdition || !g.data.eventOffers)) changes.eventOffers = { url: ticketUrl };
   let out = editFrontmatter(raw, changes);
   const { body: oldBody } = splitFrontmatter(out);
   const front = out.slice(0, out.length - oldBody.length);
@@ -172,12 +176,17 @@ for (const r of results) {
   if (REPORT_ONLY) { tally[act.action]++; console.log(`  ${act.action === 'hold' ? '⏸' : act.action === 'rewrite' ? '✏️' : '✓'}  ${g.slug} — ${act.action}${act.reason ? ` (${act.reason})` : ''}${act.startDate ? ` → ${act.startDate}..${act.endDate}` : ''}`); continue; }
   try {
     if (act.action === 'stamp') {
+      // A reply about other dates may link that other night's sale: only a
+      // ticket page for the dates the guide keeps is stored.
+      const seen = r.applied?.item;
+      const sameDates = seen?.startDate === g.claim.startDate && seen?.endDate === g.claim.endDate;
+      const ticketUrl = !g.data.eventOffers && sameDates ? seen.ticketUrl : null;
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), {
         eventVerifiedOn: today,
         // Added only where the guide has none; one it already carries is kept.
-        ...(!g.data.eventOffers && r.applied?.item?.ticketUrl && { eventOffers: { url: r.applied.item.ticketUrl } }),
+        ...(ticketUrl && { eventOffers: { url: ticketUrl } }),
       }));
-      if (!g.data.eventOffers && r.applied?.item?.ticketUrl) { tickets++; console.log(`  🎫  ${g.slug} — ${r.applied.item.ticketUrl}`); }
+      if (ticketUrl) { tickets++; console.log(`  🎫  ${g.slug} — ${ticketUrl}`); }
     } else if (act.action === 'hold') {
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { draft: true, heldReason: act.reason, eventVerifiedOn: today }));
       console.log(`  ⏸  ${g.slug} — held (${act.reason}): ${String(r.verdict?.note ?? '').slice(0, 140)}`);

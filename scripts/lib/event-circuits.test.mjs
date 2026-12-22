@@ -99,3 +99,21 @@ test('every calendar row names an active country and carries dates and an offici
     assert.match(e.source, /^https:\/\//); assert.ok(e.city, e.name); assert.equal(typeof e.recurring, 'boolean', e.name);
   }
 });
+
+// A calendar row takes over last year's guide only when city + name make that
+// guide's slug (discover-events planDiscovered). "Hong Kong Open 2027" would
+// have been written as a second guide beside "Hong Kong Open".
+test('a calendar row whose event already has a guide is named so that it refreshes that guide', async () => {
+  const { readdirSync } = await import('node:fs');
+  const { slugify } = await import('./slugify.mjs');
+  const have = new Set(readdirSync(new URL('../../src/content/posts/', import.meta.url)).map((f) => f.replace(/\.md$/, '')));
+  const rows = JSON.parse(readFileSync(new URL('../../data/circuit-calendar.json', import.meta.url), 'utf8'));
+  const wrong = rows.filter((e) => {
+    const bare = slugify(`${e.city}-${e.name.replace(/\b20\d\d\b/g, '')}`);
+    return have.has(bare) && slugify(`${e.city}-${e.name}`) !== bare;
+  }).map((e) => e.name);
+  assert.deepEqual(wrong, []);
+  for (const s of ['hong-kong-hong-kong-open-badminton', 'ho-chi-minh-city-vietnam-open-badminton']) {
+    assert.ok(have.has(s) && rows.some((e) => slugify(`${e.city}-${e.name}`) === s), s);
+  }
+});

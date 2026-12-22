@@ -7,6 +7,7 @@ import { exitIfSlotServed } from './lib/slot-served.mjs';
 import { headlineLines } from './lib/report-headline.mjs';
 import { sendTelegram } from './lib/telegram.mjs';
 import { breakdownLines, isBreakdownDay } from './lib/affiliate-breakdown.mjs';
+import { searchEngineLines } from './lib/search-engine-lines.mjs';
 
 // The report went out twice on 2026-08-29 (watchdog rescue 12:22, GitHub's
 // 6.8h-late original 15:57) — a late-delivered cron must not re-send it.
@@ -276,7 +277,7 @@ async function plausibleViaPublicDashboard() {
   } catch (e) { console.log('google-source metric skipped:', e.message); }
   // Monday: the week's affiliate clicks by page kind and top pages
   // (lib/affiliate-breakdown.mjs). A failed query costs only these lines.
-  let affLines = null;
+  let affLines = null, searchLines = null;
   if (isBreakdownDay(new Date(), process.env.AFF_BREAKDOWN === '1')) {
     try {
       const week = [`${isoDay(-7).slice(0, 10)}T00:00:00+00:00`, `${dayLabel}T23:59:59+00:00`];
@@ -287,13 +288,20 @@ async function plausibleViaPublicDashboard() {
       const page = await pq({ metrics: ['events'], filters: goal, dimensions: ['event:page'], date_range: week, pagination: { limit: 200 } });
       affLines = breakdownLines({ page }, { eventSlugs: eventSlugSet(), pageLabel });
     } catch (e) { console.log('affiliate breakdown skipped:', e.message); }
+    try {
+      const bySource = (from, to) => pq({ metrics: ['visitors'], dimensions: ['visit:source'], date_range: [`${from}T00:00:00+00:00`, `${to}T23:59:59+00:00`], pagination: { limit: 200 } });
+      searchLines = searchEngineLines(
+        await bySource(isoDay(-7).slice(0, 10), dayLabel),
+        await bySource(isoDay(-14).slice(0, 10), isoDay(-8).slice(0, 10)),
+      );
+    } catch (e) { console.log('search engine comparison skipped:', e.message); }
   }
   const [visitors = 0, pageviews = 0, bounce = 0, dur = 0] = agg?.metrics ?? [];
   // How many the exclusion actually took off the headline — before minus after,
   // not the clusters' own counts summed (one person can span combinations).
   const botRemoved = botClusters.length && typeof rawVisitors === 'number' ? Math.max(0, rawVisitors - visitors) : 0;
   return {
-    visitors, pageviews, bounce, dur: Math.round(dur), clicks, affLines, countries, google, botClusters, botRemoved,
+    visitors, pageviews, bounce, dur: Math.round(dur), clicks, affLines, searchLines, countries, google, botClusters, botRemoved,
     topSrc: sources.map((x) => `${koSource(x.dimensions[0])} ${x.metrics[0]}`).join(' · ') || '—',
     topPages: pages.map((p) => `  • ${pageLabel(p.dimensions[0])} — ${p.metrics[0]}`).join('\n') || '  —',
   };
@@ -419,6 +427,7 @@ async function main() {
     L.push(`⏱️ 평균 체류 ${koDuration(pl.dur)} · ↩️ 이탈률 ${pl.bounce}%`);
     L.push(`🖱️ 제휴 링크 클릭 ${pl.clicks}회`);
     if (pl.affLines?.length) L.push(...pl.affLines);
+    if (pl.searchLines?.length) L.push('🔎 검색엔진별 방문자 (최근 7일)', ...pl.searchLines);
   }
 
   // Readers' countries and pages (Plausible); Cloudflare's lists only on a surge
