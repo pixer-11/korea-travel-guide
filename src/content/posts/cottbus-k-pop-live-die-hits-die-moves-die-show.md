@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.berlin.de/en/tickets/rock-pop/k-pop-live-die-hits-die-moves-die-show/2027-01-20-k-pop-live-die-hits-die-moves-die-show-e2807c0e-3d15-428b-ad51-6ba467740d20/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Branitz%2C_Cottbus%2C_Germany%2C_20230812_1208_7630.jpg/1280px-Branitz%2C_Cottbus%2C_Germany%2C_20230812_1208_7630.jpg'
+  credit: 'Photo: Jakub Hałun (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Branitz, Cottbus, Germany, 20230812 1208 7630.jpg'
+  focus:
+    x: 50
+    y: 45
 tags:
   - cottbus
   - event
