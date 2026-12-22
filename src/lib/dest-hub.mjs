@@ -96,6 +96,13 @@ const CAT_RANK = { attraction: 0, 'hidden-gem': 1, trendy: 2, restaurant: 3 };
 // Stock photography is not a photo OF the place, whatever the caption says.
 const NOT_A_PLACE_PHOTO = new Set(['placeholder', 'unsplash']);
 
+// A zoo or an aquarium is much reviewed, so it ranked high, and its photo is an
+// animal behind bars or glass (a nature museum's is a stuffed one): Kazakhstan opened on a bear in a cage the day its
+// first guides went out (2026-12-22). Its own guide keeps the photo; a hub uses
+// it only when there is no other.
+const CAPTIVE_ANIMALS = /\bzoo\b|\bzoolog|\baquarium\b|\bsafari (?:park|world)\b|\bwildlife (?:park|museum)\b|\bwildlife\b.*\bmuseum\b|\bnature museum\b/i;
+export const isCaptiveAnimalVenue = (post) => CAPTIVE_ANIMALS.test(post?.data?.place?.name || post?.data?.title || '');
+
 /**
  * The post whose hero the hub opens with, or null.
  *
@@ -194,13 +201,15 @@ export function pickHubHero(posts, widthOf = () => null) {
  */
 function rankHubHeroes(posts, widthOf) {
   const tier = (w) => (w === null || w === undefined ? 1 : w >= 1200 ? 0 : 2);
-  const eligible = (posts ?? []).filter((p) => {
+  let eligible = (posts ?? []).filter((p) => {
     const h = p?.data?.heroImage;
     if (!h?.url || p.data.category === 'event') return false;
     if (NOT_A_PLACE_PHOTO.has(h.license) || h.url.includes('placeholder')) return false;
     const w = widthOf(p);
     return !(typeof w === 'number' && w < 800);
   });
+  const others = eligible.filter((p) => !isCaptiveAnimalVenue(p));
+  if (others.length) eligible = others;
   const key = (p) => [tier(widthOf(p)), CAT_RANK[p.data.category] ?? 5, -(p.data.place?.userRatingsTotal ?? 0)];
   eligible.sort((a, b) => {
     const ka = key(a);

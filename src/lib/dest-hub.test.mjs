@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { bestMonths, eventCounts, citiesByGuideCount, topVenues, pickHubHero } from './dest-hub.mjs';
+import { bestMonths, eventCounts, citiesByGuideCount, topVenues, pickHubHero, hubHeroCandidates, isCaptiveAnimalVenue } from './dest-hub.mjs';
 import { monthComfort } from './when-to-go.mjs';
 
 const facts = JSON.parse(readFileSync(new URL('../../data/country-facts.json', import.meta.url), 'utf8'));
@@ -130,4 +130,20 @@ test('anyEventHero: the last resort takes any real event photo, never a placehol
   const ph = { id: 'a-ph', data: { category: 'event', heroImage: { url: 'https://x/placeholder.jpg' } } };
   assert.equal(anyEventHero([ph, gig])?.id, 'b-gig');
   assert.equal(anyEventHero([ph]), null);
+});
+
+test('a hub does not open on a caged animal while it has another photo', () => {
+  const guide = (id, name, n) => ({ id, data: { category: 'attraction', title: name, place: { name, userRatingsTotal: n }, heroImage: { url: `https://x/${id}.jpg`, license: 'wikimedia' } } });
+  const zoo = guide('a-zoo', 'Karagandy Zoo', 9000);
+  const canyon = guide('b-canyon', 'Charyn Canyon', 10);
+  assert.deepEqual(hubHeroCandidates([zoo, canyon]).map((p) => p.id), ['b-canyon']);
+  assert.equal(pickHubHero([zoo, canyon]).id, 'b-canyon');
+  // A city whose only guide is its zoo still has a photo.
+  assert.equal(pickHubHero([zoo]).id, 'a-zoo');
+});
+
+test('only zoos, aquariums and stuffed animals count, not places with an animal in the name', () => {
+  const is = (name) => isCaptiveAnimalVenue({ data: { place: { name } } });
+  for (const n of ['Hsinchu Zoo', 'Cairns Aquarium', 'Nature Museum', 'Rahmat International Wildlife Museum & Gallery', 'Dubai Safari Park']) assert.equal(is(n), true, n);
+  for (const n of ['Elephant Trunk Hill', 'Monkey Bay', 'Sacred Monkey Forest Sanctuary', 'Natural History Museum', 'Kok-Tobe Hill']) assert.equal(is(n), false, n);
 });
