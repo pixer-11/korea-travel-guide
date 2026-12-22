@@ -153,28 +153,31 @@
     "lima-pitbull-in-lima",
     "london-aespa-world-tour",
     "sunshine-coast-aussie-world",
-    "panaji-goa-marathon"
+    "panaji-goa-marathon",
+    "paris-aespa-synk-compl-xity-tour"
   ],
-  "lastSentDay": "2026-12-22",
+  "lastSentDay": "2026-12-23",
   "material": {
-    "day": "2026-12-22",
-    "slug": "panaji-goa-marathon",
-    "title": "Goa Marathon: Dates, Tickets & Venue (Panaji)",
+    "day": "2026-12-23",
+    "slug": "paris-aespa-synk-compl-xity-tour",
+    "title": "aespa SYNK: COMPLÆXITY Tour: Dates, Tickets & Venue (Paris)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-22-panaji-goa-marathon-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-22-panaji-goa-marathon-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-4.jpg"
     ],
-    "igCaption": "Sunday, 31 January 2027 — Panaji hosts a marathon that's also a fundraiser for Goa's street children, run by El Shaddai Charitable Trust. Dawn starts, sea breeze, and church bells for Sunday Mass set the mood before the heat clim\n\n#Panaji #India #events #travel #wanderatlas\n📷 Photo: joegoauk73 / flickr (BY-SA) (edited)",
-    "thOption": "Would you hold off on celebratory feni until you've properly rehydrated after 26.2 (or however many) miles in Goan heat?",
-    "link": "https://wanderatlasguides.com/posts/panaji-goa-marathon/"
+    "igCaption": "aespa's SYNK: COMPLÆXITY tour lands at Paris's grass-walled Accor Arena on Feb 2, 2027. Think fosse vs gradins, fanchants echoing through Bercy, and a cold February queue warmed by layers and MY energy.\n\n#Paris #France #events #AccorArena #aespa\n📷 Photo: Robbie Klinkenberg / Wikimedia Commons (CC BY 4.0) (edited)\n📷 Photo: plumflower snow / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: davidjlee / Wikimedia Commons (CC BY 4.0) (edited)",
+    "thOption": "Fosse or gradins — standing floor or numbered seats? That's the first call every aespa fan makes before an Accor Arena show. Which would you pick for MY first Bercy night?",
+    "link": "https://wanderatlasguides.com/posts/paris-aespa-synk-compl-xity-tour/"
   },
   "social": {
-    "thDay": "2026-12-22",
-    "thId": "17984509869160969",
-    "igDay": "2026-12-21",
-    "igId": "18052598102832593",
-    "thSlug": "panaji-goa-marathon",
-    "igSlug": "sunshine-coast-aussie-world",
+    "thDay": "2026-12-23",
+    "thId": "18139230661781675",
+    "igDay": "2026-12-23",
+    "igId": "18662070676039505",
+    "thSlug": "paris-aespa-synk-compl-xity-tour",
+    "igSlug": "paris-aespa-synk-compl-xity-tour",
     "history": [
       {
         "day": "2026-10-10",
@@ -1437,7 +1440,25 @@
         "day": "2026-12-16",
         "slug": "jakarta-enhypen-concert-in-jakarta",
         "thId": "18061088507584607",
-        "igId": "18145740361624563"
+        "igId": "18145740361624563",
+        "insights": {
+          "at": "2026-12-23",
+          "th": {
+            "views": 226,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 1,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-17",
@@ -1470,6 +1491,12 @@
         "day": "2026-12-22",
         "slug": "panaji-goa-marathon",
         "thId": "17984509869160969"
+      },
+      {
+        "day": "2026-12-23",
+        "slug": "paris-aespa-synk-compl-xity-tour",
+        "thId": "18139230661781675",
+        "igId": "18662070676039505"
       }
     ]
   }
