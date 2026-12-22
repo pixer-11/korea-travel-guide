@@ -1,63 +1,67 @@
 ---
 lang: es
 slug: kyoto-kyoto-national-museum
-srcHash: '39cbd1000dbe'
-title: 'Museo Nacional de Kioto: guía de viaje (4,3★)'
-description: 'El Museo Nacional de Kioto se encuentra en el distrito de Higashiyama, a poca distancia a pie de Sanjusangendo y del santuario Toyokuni, y reúne una de las grandes colecciones de escultura budista, caligrafía y metalistería de Japón. 4,2★ (8.526 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de Kioto se encuentra en el distrito de Higashiyama, a poca distancia a pie de Sanjusangendo y del santuario Toyokuni, y reúne una de las grandes colecciones de escultura budista, caligrafía y metalistería de Japón. Cierra los lunes, abre hasta las 20:00 los viernes y registra su mayor afluencia los fines de semana entre las 10:00 y las 17:00, así que un viernes por la tarde-noche, entre las 17:00 y las 18:00, es la mejor opción para visitarlo con tranquilidad. Conviene reservar entre dos y tres horas si se quiere ver tanto las galerías permanentes como alguna exposición especial.
+srcHash: 'a6a6fb1f8aa0'
+title: 'Museo Nacional de Kioto: guía de viaje (4.2★)'
+description: 'A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. 4.2★ (8,526 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. Cierra los lunes y los viernes abre hasta las 8 p. m. Como los fines de semana se llena entre las 10 a. m. y las 5 p. m., la mejor opción para recorrerlo con calma es un viernes hacia las 5-6 p. m. Si quiere ver tanto las salas permanentes como alguna exposición temporal, reserve entre dos y tres horas.
 faq:
   - q: ¿Cuál es el horario del Museo Nacional de Kioto?
-    a: Abre de martes a domingo de 9:30 a 17:00, salvo los viernes, que permanece abierto hasta las 20:00. Los lunes cierra todo el día.
+    a: De martes a domingo abre de 9:30 a. m. a 5:00 p. m., salvo los viernes, cuando el cierre se retrasa hasta las 8:00 p. m. Los lunes permanece cerrado todo el día.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los días laborables entre las 17:00 y las 18:00 son los más tranquilos, aunque esto solo aplica los días en que el museo abre hasta esa hora. El horario ampliado de los viernes, hasta las 20:00, es la mejor opción para una visita vespertina con menos gente.
-  - q: ¿Cuándo conviene evitar la visita?
-    a: Los fines de semana entre las 10:00 y las 17:00 concentran la mayor afluencia, especialmente si hay una exposición especial en curso, así que es mejor llegar justo a la apertura o acudir un viernes por la tarde-noche.
-  - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Entre dos y tres horas bastan para recorrer las galerías permanentes y una exposición especial, si la hay. Conviene sumar tiempo extra si también se va a pasear por el jardín del patio.
-  - q: ¿Qué hay cerca para combinar con otros lugares de interés?
-    a: Sanjusangendo, con su salón de las mil estatuas de Kannon, está justo enfrente. Kiyomizu-dera queda un poco más arriba, tras caminar por el distrito de Higashiyama, si se dispone de un día completo.
+    a: Entre semana, la franja de 5 p. m. a 6 p. m. es la más tranquila, aunque solo sirve los días en que el museo abre hasta tan tarde. Para una visita vespertina con menos gente, lo más recomendable es aprovechar el horario ampliado del viernes, hasta las 8 p. m.
+  - q: ¿Cuándo conviene evitarlo?
+    a: Los fines de semana, entre las 10 a. m. y las 5 p. m., se concentra la mayor afluencia, sobre todo cuando hay una exposición temporal. Procure llegar justo a la hora de apertura o, mejor aún, vaya un viernes por la tarde.
+  - q: ¿Cuánto tiempo hay que dedicarle?
+    a: Con dos o tres horas se recorren las salas permanentes y, si la hay, la exposición temporal. Si además quiere pasear por el jardín del patio, cuente con algo más de tiempo.
+  - q: ¿Qué hay cerca para combinar la visita con otros lugares?
+    a: Justo enfrente, al otro lado de la calle, se encuentra Sanjusangendo, con su sala de mil estatuas de Kannon. Si dispone del día entero, puede seguir cuesta arriba por el barrio de Higashiyama hasta Kiyomizu-dera, algo más alejado.
 ---
 
-Al cruzar el cruce de Shichijo-dori en Higashiyama, el museo se anuncia con una fachada de ladrillo rojo de 1895: el antiguo edificio de la era Meiji, que hoy funciona sobre todo como espacio para eventos, se alza junto al más reciente Pabellón Heisei Chishinkan, donde realmente reside la colección permanente. Lo primero que llama la atención es el contraste entre ambos: ladrillo de estilo renacentista francés por un lado, y por otro un edificio bajo de cristal y piedra obra de Yoshio Taniguchi.
+Nada más cruzar el cruce de Shichijo-dori, en Higashiyama, el museo se deja ver por su fachada de ladrillo rojo de 1895. Ese antiguo edificio de la era Meiji, hoy dedicado sobre todo a acoger eventos, se alza junto al ala Heisei Chishinkan, más moderna, que es donde se expone en realidad la colección permanente. Lo primero que llama la atención es el contraste: a un lado, el ladrillo de estilo renacentista francés; al otro, la construcción baja de vidrio y piedra firmada por Yoshio Taniguchi.
 
-Se compra la entrada, se cruza el patio, y antes de haber visto una sola pieza ya se tienen ante los ojos dos siglos de arquitectura museística japonesa, uno junto al otro.
+Basta con comprar la entrada y atravesar el patio para tener ante los ojos dos siglos de arquitectura museística japonesa, uno junto al otro, antes incluso de haber visto una sola pieza.
 
-Dentro del Pabellón Heisei Chishinkan, la colección se distribuye en tres plantas: escultura budista en la planta baja y, a medida que se sube, cerámica, metalistería, laca, caligrafía y pintura. La sala de esculturas es la que la gente recuerda: estatuas budistas de madera procedentes de templos de toda la región de Kioto, algunas con más de mil años de antigüedad, dispuestas con suficiente espacio alrededor de cada pieza como para poder rodearlas por completo.
+Ya en el ala Heisei Chishinkan, la colección se reparte en tres plantas. La escultura budista ocupa la planta baja y, a medida que se sube, aparecen la cerámica, la orfebrería, las lacas, la caligrafía y la pintura. La sala de escultura es la que más se queda en la memoria: reúne estatuas budistas de madera procedentes de templos de toda la región de Kioto, algunas con más de mil años, dispuestas con tanto espacio alrededor que se puede dar la vuelta completa a cada una.
 
-## La conexión con Sanjusangendo
+## El vínculo con Sanjusangendo
 
-Este museo existe, en parte, gracias a su vecino. Sanjusangendo, el largo salón de las mil estatuas de Kannon, se encuentra justo enfrente, y muchas de las obras budistas del museo proceden de templos del mismo distrito de Higashiyama, reunidas a lo largo de la larga historia del museo desde su apertura en 1897. Conviene combinar ambas visitas: el templo aporta el contexto devocional, mientras que el museo ofrece la vista de cerca y las explicaciones que nunca se encuentran dentro de un templo en funcionamiento. Caminar de uno a otro lleva unos cinco minutos.
+En parte, el museo debe su existencia a su vecino. Al otro lado de la calle se encuentra Sanjusangendo, la larga sala de las mil estatuas de Kannon, y a lo largo de la dilatada historia del museo, abierto en 1897, muchas de sus obras budistas llegaron de templos de ese mismo barrio de Higashiyama. Merece la pena visitar ambos el mismo día.
 
-## Qué se exhibe realmente
+El templo aporta el contexto devocional; el museo, en cambio, permite contemplar las piezas de cerca y leer unas cartelas que nunca encontrará en la sala de un templo en activo. Entre uno y otro hay unos cinco minutos a pie.
 
-La colección permanente rota con más frecuencia que en un museo occidental típico, en parte porque las obras de papel, seda y laca son frágiles y no pueden permanecer expuestas a la luz de forma indefinida. Esto es lo que se puede encontrar de manera habitual:
+## Qué se puede ver realmente
 
-- Escultura budista, sobre todo en madera, de los periodos Heian y Kamakura
-- Caligrafía y rollos manuscritos, algunos vinculados a templos concretos de Kioto
-- Metalistería, incluidas espadas, espejos y campanas de templo
+La colección permanente cambia con más frecuencia que en un museo occidental típico, en parte porque las obras en papel, seda y laca son frágiles y no pueden permanecer iluminadas indefinidamente. Esto es lo que encontrará casi con seguridad:
+
+- Escultura budista de los periodos Heian y Kamakura, en su mayoría de madera
+- Caligrafía y rollos manuscritos, algunos vinculados a determinados templos de Kioto
+- Orfebrería: espadas, espejos y campanas de templo
 - Cerámica, desde piezas para la ceremonia del té hasta porcelana de exportación
-- Una exposición especial rotativa, que suele ser la razón por la que se alargan las colas para las entradas
+- Una exposición temporal, que va cambiando y que suele ser la causa de que se alarguen las colas de las taquillas
 
-Las exposiciones especiales tienen una entrada aparte y más cara, y concentran la mayor parte de la afluencia del fin de semana, así que conviene consultar qué exposición hay en cartel antes de ir, en caso de que el interés esté puesto en un artista o tema concreto.
+Las exposiciones temporales tienen una entrada aparte, más cara, y atraen a la mayor parte del público de fin de semana. Si lo que le interesa es un artista o un tema concreto, consulte la programación antes de ir.
 
-## Leer el patio antes de entrar
+## Una mirada al patio antes de entrar
 
-Conviene dedicar diez minutos al exterior antes de unirse a la cola para las entradas. El jardín situado entre el antiguo edificio de ladrillo y el nuevo pabellón alberga linternas de piedra y elementos escultóricos de temática budista, incluidos antiguos fragmentos de pagoda, repartidos por los senderos. Cerca de la entrada hay una gran figura de bronce en pie y un estanque reflectante que la mayoría de los visitantes pasa por alto de camino a las máquinas expendedoras de entradas. Merece la pena desviarse a verlos a la salida, cuando ya no hay prisa por llegar antes del cierre.
+Antes de ponerse en la cola de las entradas, dedique diez minutos al exterior. En el jardín que separa el antiguo edificio de ladrillo del ala nueva hay faroles de piedra y elementos de cantería de inspiración budista repartidos a lo largo de los senderos, entre ellos fragmentos de antiguas pagodas. Cerca de la entrada se encuentran también una gran figura de bronce en pie y un estanque reflectante, ante los que la mayoría de los visitantes pasa de largo camino de las máquinas expendedoras de entradas. Más vale dar ese rodeo a la salida, cuando no tenga prisa por llegar antes del cierre.
 
-## Cómo organizar la visita para evitar las aglomeraciones
+## Cómo esquivar las aglomeraciones
 
-Esta es una parada muy popular dentro del circuito de templos de Higashiyama, no un rincón tranquilo y poco conocido, y por eso se llena en consecuencia los fines de semana. Los propios patrones de afluencia del museo muestran que la avalancha se concentra entre las 10:00 y las 17:00 los sábados y domingos, justo cuando la mayoría de los grupos turísticos y los visitantes de un día recorren el barrio.
+Lejos de ser un rincón tranquilo escondido en una callejuela, este museo es una de las paradas más populares de la ruta de templos de Higashiyama, y los fines de semana se llena en consecuencia. Según los patrones de afluencia del propio museo, la avalancha se produce los sábados y domingos entre las 10 a. m. y las 5 p. m., justo cuando la mayoría de los grupos organizados y de los excursionistas de un día recorren el barrio.
 
-De lunes a viernes el horario es de 9:30 a 17:00, salvo los viernes, cuando se amplía hasta las 20:00, la mejor franja para una visita más tranquila. En general, entre semana, la hora más tranquila es entre las 17:00 y las 18:00, aunque esto solo se aplica los días en que el museo abre hasta esa hora. Los lunes el museo permanece cerrado todo el día, así que no conviene incluirlo en un itinerario por Higashiyama en lunes.
+Entre semana abre de 9:30 a. m. a 5:00 p. m., salvo los viernes, en que el horario se amplía hasta las 8:00 p. m.: es, sin duda, la mejor ocasión para una visita más sosegada. En general, los días laborables la hora más tranquila es de 5 p. m. a 6 p. m., aunque eso solo vale para los días en que el museo abre hasta esa hora. Los lunes cierra por completo, así que no lo incluya en un itinerario por Higashiyama que caiga en lunes.
 
 ## La cafetería del museo y los bancos del jardín
 
-La cafetería del propio museo es una parada sencilla para tomar un café o una comida ligera entre plantas de las galerías, útil si se combina la visita con un paseo más largo por Higashiyama que incluya Sanjusangendo, el jardín del propio Museo Nacional de Kioto y, más arriba en la colina, quizá Kiyomizu-dera. También hay bancos repartidos por el jardín de piedra al aire libre, por si se prefiere sentarse fuera con una bebida comprada en una máquina expendedora cercana y contemplar la colección de linternas.
+La cafetería del recinto es una parada sencilla para tomar un café o algo ligero entre una planta y otra. Resulta práctica si combina el museo con un paseo más largo por Higashiyama que incluya Sanjusangendo, el propio jardín del Museo Nacional de Kioto y, quizá, Kiyomizu-dera, más arriba en la colina. Si prefiere quedarse al aire libre, en el jardín de piedra hay bancos repartidos donde sentarse con una bebida de alguna máquina expendedora cercana y contemplar la colección de faroles.
 
-## Cómo comprar entradas sin esperar
+## Cómo comprar la entrada sin esperar
 
-Las entradas para el mismo día se venden en máquinas cerca de la entrada, y durante las exposiciones especiales es en esas colas donde se concentra la mayor parte de la espera, no en las puertas de las salas. Las entradas anticipadas para exposiciones especiales suelen venderse por internet o en terminales de tiendas de conveniencia en Japón, algo recomendable si hay una gran muestra en cartel, ya que las colas del mismo día pueden alargarse bastante más allá de la taquilla las tardes de fin de semana.
+Las entradas para el mismo día se venden en unas máquinas situadas cerca de la entrada. Durante las exposiciones temporales, la mayor parte de la espera se produce precisamente en esas colas, y no en las puertas de las salas. Las entradas anticipadas para las exposiciones temporales suelen venderse por internet o en los terminales de las tiendas de conveniencia de Japón.
 
-En las máquinas se aceptan tanto efectivo como tarjetas de transporte IC (Suica, ICOCA). Dentro nadie comprueba de cerca qué tipo de entrada se lleva, así que quien solo quiera ver la colección permanente debe evitar comprar por error, en la máquina, la entrada combinada con la exposición especial; ambas suelen tener precio y venta independientes.
+Vale la pena comprarlas así cuando hay una gran exposición en cartel, porque las tardes de fin de semana las colas del mismo día pueden extenderse mucho más allá de la taquilla.
 
-Llegar hasta allí es sencillo: el museo está a unos siete minutos a pie de la estación de Keihan Shichijo, y los autobuses urbanos que circulan por Shichijo-dori o Higashioji-dori paran a un par de minutos de la puerta. Desde la estación central de Kioto, se llega en un breve trayecto en autobús o taxi, o bien caminando unos veinte minutos por las calles de templos de Higashiyama.
+Las máquinas aceptan tanto efectivo como tarjetas de transporte IC (Suica, ICOCA). Dentro nadie comprueba qué tipo de entrada lleva, así que, si solo le interesa la colección permanente, fíjese bien en la máquina para no comprar por error la entrada combinada con la exposición temporal: ambas suelen tener precios distintos y venderse por separado.
+
+Llegar es fácil. El museo está a unos siete minutos a pie de la estación Keihan Shichijo, y los autobuses urbanos que circulan por Shichijo-dori o Higashioji-dori paran a un par de minutos de la puerta. Desde la estación central de Kioto hay un breve trayecto en autobús o en taxi; también puede ir andando, en unos veinte minutos, por las calles de templos de Higashiyama.

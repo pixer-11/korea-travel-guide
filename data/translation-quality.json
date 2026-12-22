@@ -26131,11 +26131,11 @@
   "at": "2026-08-15T04:05:53.241Z"
  },
  "zh/new-delhi-lodhi-garden": {
-  "hash": "b0bf689595ff",
+  "hash": "9982297c9c74",
   "score": 1,
   "registerBreak": false,
-  "worst": "来的时候穿得适合走路而不是刻意打扮去观光，带上一本书，或者什么都不带，让这个地方本身的节奏，带着你慢慢走。",
-  "at": "2026-09-19T07:57:36.153Z"
+  "worst": "在德里，人们喘口气的地方就是洛迪花园。",
+  "at": "2026-12-22T07:33:33.824Z"
  },
  "zh/new-delhi-national-museum-new-delhi": {
   "hash": "a377dfc86221",
@@ -44469,5 +44469,82 @@
   "registerBreak": false,
   "worst": "평일, 특히 주중에는 대체로 여유가 있는 편입니다.",
   "at": "2026-12-21T07:35:21.278Z"
+ },
+ "es/kyoto-kyoto-national-museum": {
+  "hash": "89814736c579",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según los patrones de afluencia del propio museo, la avalancha se produce los sábados...",
+  "at": "2026-12-22T07:33:01.082Z"
+ },
+ "es/new-delhi-lodhi-garden": {
+  "hash": "4c4324418576",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "A primera hora se está realmente mejor que en ningún otro momento, y no solo por la",
+  "at": "2026-12-22T07:33:06.685Z"
+ },
+ "ja/kyoto-kyoto-national-museum": {
+  "hash": "99113cec6939",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この博物館が生まれた背景には、お隣の存在もあります。",
+  "at": "2026-12-22T07:33:11.178Z"
+ },
+ "ja/new-delhi-lodhi-garden": {
+  "hash": "0d04b5a92dd8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "ひときわ目を引く2つのドーム建築が、バラー・グンバドとシーシュ・グンバドです。",
+  "at": "2026-12-22T07:33:12.210Z"
+ },
+ "ko/kyoto-kyoto-national-museum": {
+  "hash": "5d7a6cdf75c7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "단체 관광객과 당일치기 여행객이 이 일대를 한창 돌아다니는 시간대입니다.",
+  "at": "2026-12-22T07:33:13.184Z"
+ },
+ "ko/new-delhi-lodhi-garden": {
+  "hash": "f2878ae0f2d4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "현지인들은 유적 사이를 바삐 오가려고 오는 것이 아니라, 이른 아침에 걷고 앉아 쉬고 책을 읽고 개의 목줄을",
+  "at": "2026-12-22T07:33:29.085Z"
+ },
+ "zh/kyoto-kyoto-national-museum": {
+  "hash": "1a30ca408d0d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "博物馆自1897年开馆以来历史悠久，馆内不少佛教文物就出自同在东山一带的寺院。",
+  "at": "2026-12-22T07:33:30.033Z"
+ },
+ "es/seoul-eungbongsan-palgakjeong-pavilion": {
+  "hash": "e9bf1f3edec7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Más que un camino suave, le esperan escaleras.",
+  "at": "2026-12-22T07:33:40.793Z"
+ },
+ "ja/seoul-eungbongsan-palgakjeong-pavilion": {
+  "hash": "2628c111e872",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この丘が最も輝くのは、早春と夕暮れの2つのタイミングです。",
+  "at": "2026-12-22T07:33:45.610Z"
+ },
+ "ko/seoul-eungbongsan-palgakjeong-pavilion": {
+  "hash": "bd158c344ad7",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-22T07:33:46.459Z"
+ },
+ "zh/seoul-eungbongsan-palgakjeong-pavilion": {
+  "hash": "52fde9cc10a4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这片金黄只能维持两周左右，也正是步道上人最多的时候。",
+  "at": "2026-12-22T07:33:47.362Z"
  }
 }

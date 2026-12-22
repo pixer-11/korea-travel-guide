@@ -37474,6 +37474,12 @@
   "reason": "Euljiro street market, Seoul tools/hardware shops",
   "at": "2026-07-25T02:49:04.281Z"
  },
+ "seoul-eungbongsan-palgakjeong-pavilion\u0001https://fastly.4sqi.net/img/general/original/996637_RY-1_AEQHvO_f9soX-yifM59IvZJFuiQ-rGgBRM9EXM.jpg": {
+  "slug": "seoul-eungbongsan-palgakjeong-pavilion",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows traditional Korean pavilion roof and railing clearly",
+  "at": "2026-12-22T07:26:48.891Z"
+ },
  "seoul-exo-planet-6-exhorizon-dot-encore-concert\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Chanyeol_during_the_Exo_Planet_5_%E2%80%93_Exploration_concert_on_December_2019_%282%29.jpg": {
   "slug": "seoul-exo-planet-6-exhorizon-dot-encore-concert",
   "verdict": "MATCH",
@@ -40976,6 +40982,12 @@
   "verdict": "MISMATCH",
   "reason": "Restaurant storefront in North America, not Suwon, Korea",
   "at": "2026-07-25T02:50:04.101Z"
+ },
+ "suwon-flying-suwon\u0001https://fastly.4sqi.net/img/general/original/1379825838_K2u4tpIXOkXNF_KiF4juyCIdd2pWVpOAQJSKyBKPO6E.jpg": {
+  "slug": "suwon-flying-suwon",
+  "verdict": "MATCH",
+  "reason": "publish gate: Aerial view of Suwon fortress and cityscape, matches attraction",
+  "at": "2026-12-22T07:26:48.790Z"
  },
  "suwon-gwanggyo-lake-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%283%29.jpg/1920px-%EA%B4%91%EA%B5%90%ED%98%B8%EC%88%98%EA%B3%B5%EC%9B%90_%283%29.jpg": {
   "slug": "suwon-gwanggyo-lake-park",

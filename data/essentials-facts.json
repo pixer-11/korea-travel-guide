@@ -11216,6 +11216,969 @@
         }
       }
     },
+    "Kazakhstan": {
+      "srcHash": "dd4edf0488da",
+      "en": {
+        "summary": [
+          {
+            "key": "entry",
+            "title": "Visa-free 30 days",
+            "sub": "Most Western passports, QazETA from Nov 2026"
+          },
+          {
+            "key": "money",
+            "title": "Tenge cash and card",
+            "sub": "Cities take cards, villages and taxis cash-only"
+          },
+          {
+            "key": "season",
+            "title": "May to mid-June or Sept",
+            "sub": "Warm days, open trails, avoid July heat, Jan cold"
+          },
+          {
+            "key": "transport",
+            "title": "Flights, trains, metro",
+            "sub": "Almaty-Astana train 12-13 hrs, USD 15-35"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "Visa-free entry",
+              "code": "",
+              "who": "Ordinary passports from US, UK, EU/Schengen, Canada, Australia, Japan, among others",
+              "cost": "Free",
+              "stay": "30 days per entry, 90 days per 180 days",
+              "note": "Works at land borders too"
+            },
+            {
+              "name": "Visa-free entry (longer stay)",
+              "code": "",
+              "who": "Turkey and most CIS neighbours",
+              "cost": "Free",
+              "stay": "90 days",
+              "note": ""
+            },
+            {
+              "name": "Visa-free entry (shorter stay)",
+              "code": "",
+              "who": "India and Iran",
+              "cost": "Free",
+              "stay": "14 days",
+              "note": ""
+            },
+            {
+              "name": "Electronic visa",
+              "code": "",
+              "who": "Citizens of 107 countries not visa-exempt",
+              "cost": "",
+              "stay": "",
+              "note": "Valid only at international airports; land border crossing needs visa-free status or consular sticker visa"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "E-visa land border refusal",
+              "text": "Arriving overland with only an e-visa will result in being refused entry."
+            },
+            {
+              "title": "QazETA mandatory 2027",
+              "text": "QazETA launches 1 November 2026 and becomes mandatory on 1 July 2027 for eligible visa-free visitors from 85 countries."
+            },
+            {
+              "title": "Migration notification required",
+              "text": "Your hotel or host must file a migration notification within three working days of arrival."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [
+            {
+              "city": "Almaty",
+              "card": "Onay card",
+              "contactless": ""
+            },
+            {
+              "city": "Astana",
+              "card": "Transcard and Avtobys",
+              "contactless": ""
+            }
+          ],
+          "tips": [
+            {
+              "title": "Use ride-hailing apps",
+              "text": "Yandex Go and inDrive work well in Almaty and Astana, cheaper and more predictable than street taxis."
+            },
+            {
+              "title": "Shared taxis outside cities",
+              "text": "Marshrutkas and private drivers are the norm for day trips to canyons, lakes and mountains."
+            },
+            {
+              "title": "Astana airport transport cards",
+              "text": "Tourists can buy bus cards at Astana International Airport, covering five, 10 or 15 trips, priced from around 1,550 tenge."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "Decline currency conversion",
+              "text": "Always decline dynamic currency conversion at ATMs or card payments as it gives a worse rate."
+            },
+            {
+              "title": "Carry cash for rural areas",
+              "text": "Park entrances, marshrutkas, shared taxis and village homestays are cash-only."
+            },
+            {
+              "title": "Draw cash in cities",
+              "text": "Rural ATMs are scarce and unreliable, so withdraw tenge from bank ATMs in the cities."
+            },
+            {
+              "title": "Buy a prepaid SIM",
+              "text": "Beeline, Kcell and Tele2 sell prepaid tourist SIMs with generous data for around 3,000 to 7,000 tenge."
+            }
+          ]
+        },
+        "season": {
+          "best": [
+            5,
+            6,
+            9
+          ],
+          "rows": [
+            {
+              "label": "High-altitude hiking",
+              "sub": "Alpine lakes",
+              "best": [
+                6,
+                7,
+                8
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "Skiing and winter activities",
+              "sub": "Near Almaty",
+              "best": [
+                1,
+                2
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "Wild tulip blooms",
+              "sub": "Southern regions",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "Unified emergency",
+              "note": "Calls are free"
+            },
+            {
+              "number": "101",
+              "label": "Fire and rescue",
+              "note": ""
+            },
+            {
+              "number": "102",
+              "label": "Police",
+              "note": ""
+            },
+            {
+              "number": "103",
+              "label": "Ambulance",
+              "note": "Reasonable to call directly in Almaty or Astana"
+            }
+          ],
+          "chips": [
+            "Operators may not speak English",
+            "Ambulances unreliable outside cities",
+            "Use hotel or ride app safety help"
+          ]
+        }
+      },
+      "ko": {
+        "summary": [
+          {
+            "title": "무비자 30일",
+            "sub": "대부분의 서구권 여권, 2026년 11월부터 QazETA",
+            "key": "entry"
+          },
+          {
+            "title": "텡게 현금과 카드",
+            "sub": "도시는 카드 가능, 마을과 택시는 현금만",
+            "key": "money"
+          },
+          {
+            "title": "5월~6월 중순 또는 9월",
+            "sub": "따뜻한 날씨, 열린 등산로, 7월 더위와 1월 추위는 피하기",
+            "key": "season"
+          },
+          {
+            "title": "항공편, 기차, 지하철",
+            "sub": "알마티-아스타나 기차 12-13시간, USD 15-35",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "무비자 입국",
+              "code": "",
+              "who": "미국, 영국, EU/솅겐, 캐나다, 호주, 일본 등 일반 여권 소지자",
+              "cost": "무료",
+              "stay": "입국 1회당 30일, 180일 중 90일",
+              "note": "육로 국경에서도 적용"
+            },
+            {
+              "name": "무비자 입국 (장기 체류)",
+              "code": "",
+              "who": "튀르키예 및 대부분의 CIS 인접국",
+              "cost": "무료",
+              "stay": "90일",
+              "note": ""
+            },
+            {
+              "name": "무비자 입국 (단기 체류)",
+              "code": "",
+              "who": "인도 및 이란",
+              "cost": "무료",
+              "stay": "14일",
+              "note": ""
+            },
+            {
+              "name": "전자비자",
+              "code": "",
+              "who": "무비자 대상이 아닌 107개국 국민",
+              "cost": "",
+              "stay": "",
+              "note": "국제공항에서만 유효; 육로 국경 통과에는 무비자 자격 또는 영사관 스티커 비자 필요"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "전자비자 육로 국경 입국 거부",
+              "text": "전자비자만 소지하고 육로로 입국할 경우 입국이 거부됩니다."
+            },
+            {
+              "title": "QazETA 2027년 의무화",
+              "text": "QazETA는 2026년 11월 1일에 출시되며, 85개국의 무비자 대상 방문객에게 2027년 7월 1일부터 의무화됩니다."
+            },
+            {
+              "title": "이주 신고 필요",
+              "text": "호텔이나 호스트는 입국 후 영업일 기준 3일 이내에 이주 신고를 해야 합니다."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [
+            {
+              "city": "알마티",
+              "card": "Onay 카드",
+              "contactless": ""
+            },
+            {
+              "city": "아스타나",
+              "card": "Transcard 및 Avtobys",
+              "contactless": ""
+            }
+          ],
+          "tips": [
+            {
+              "title": "차량 호출 앱 이용",
+              "text": "Yandex Go와 inDrive는 알마티와 아스타나에서 잘 작동하며, 길거리 택시보다 저렴하고 예측 가능합니다."
+            },
+            {
+              "title": "도시 외곽의 합승 택시",
+              "text": "협곡, 호수, 산으로의 당일치기 여행에는 마슈루트카와 개인 운전기사가 일반적입니다."
+            },
+            {
+              "title": "아스타나 공항 교통 카드",
+              "text": "여행객은 아스타나 국제공항에서 5회, 10회 또는 15회 이용 가능한 버스 카드를 약 1,550 텡게부터 구매할 수 있습니다."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "환전 거부하기",
+              "text": "ATM이나 카드 결제 시 동적 통화 변환(DCC)은 환율이 불리하므로 항상 거부하세요."
+            },
+            {
+              "title": "시골 지역을 위한 현금 지참",
+              "text": "공원 입장료, 마슈루트카, 합승 택시, 마을 민박은 현금만 가능합니다."
+            },
+            {
+              "title": "도시에서 현금 인출하기",
+              "text": "시골 지역의 ATM은 드물고 신뢰도가 낮으므로 도시의 은행 ATM에서 텡게를 인출하세요."
+            },
+            {
+              "title": "선불 유심 구매하기",
+              "text": "Beeline, Kcell, Tele2는 약 3,000~7,000 텡게에 넉넉한 데이터가 포함된 선불 관광객용 유심을 판매합니다."
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "고산 하이킹",
+              "sub": "고산 호수",
+              "best": [
+                6,
+                7,
+                8
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "스키 및 겨울 액티비티",
+              "sub": "알마티 인근",
+              "best": [
+                1,
+                2
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "야생 튤립 개화",
+              "sub": "남부 지역",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            5,
+            6,
+            9
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "통합 긴급전화",
+              "note": "통화는 무료입니다"
+            },
+            {
+              "number": "101",
+              "label": "소방 및 구조",
+              "note": ""
+            },
+            {
+              "number": "102",
+              "label": "경찰",
+              "note": ""
+            },
+            {
+              "number": "103",
+              "label": "구급차",
+              "note": "알마티나 아스타나에서는 직접 전화해도 무방합니다"
+            }
+          ],
+          "chips": [
+            "상담원이 영어를 못할 수 있음",
+            "도시 외곽에서는 구급차가 신뢰하기 어려움",
+            "호텔이나 차량 호출 앱의 안전 지원 이용"
+          ]
+        }
+      },
+      "ja": {
+        "summary": [
+          {
+            "title": "ビザなし30日間",
+            "sub": "多くの西側諸国のパスポート、2026年11月からQazETA",
+            "key": "entry"
+          },
+          {
+            "title": "テンゲ現金とカード",
+            "sub": "都市部はカード利用可、村や タクシーは現金のみ",
+            "key": "money"
+          },
+          {
+            "title": "5月から6月中旬、または9月",
+            "sub": "暖かい日々、開いた登山道、7月の暑さと1月の寒さは避ける",
+            "key": "season"
+          },
+          {
+            "title": "飛行機、鉄道、地下鉄",
+            "sub": "アルマティ-アスタナ間の鉄道は12〜13時間、USD 15-35",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "ビザなし入国",
+              "code": "",
+              "who": "米国、英国、EU/シェンゲン、カナダ、オーストラリア、日本などの一般旅券保持者",
+              "cost": "無料",
+              "stay": "入国1回につき30日、180日間で90日まで",
+              "note": "陸路国境でも適用"
+            },
+            {
+              "name": "ビザなし入国（長期滞在）",
+              "code": "",
+              "who": "トルコおよびほとんどのCIS近隣諸国",
+              "cost": "無料",
+              "stay": "90日間",
+              "note": ""
+            },
+            {
+              "name": "ビザなし入国（短期滞在）",
+              "code": "",
+              "who": "インドおよびイラン",
+              "cost": "無料",
+              "stay": "14日間",
+              "note": ""
+            },
+            {
+              "name": "電子ビザ",
+              "code": "",
+              "who": "ビザ免除対象外の107カ国の国民",
+              "cost": "",
+              "stay": "",
+              "note": "国際空港でのみ有効。陸路国境通過にはビザ免除資格または領事館発行のステッカービザが必要"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "電子ビザでの陸路国境入国拒否",
+              "text": "電子ビザのみで陸路から入国しようとすると、入国を拒否されます。"
+            },
+            {
+              "title": "QazETA、2027年に義務化",
+              "text": "QazETAは2026年11月1日に開始され、85カ国の対象となるビザなし渡航者に対して2027年7月1日から義務化されます。"
+            },
+            {
+              "title": "移住届出が必要",
+              "text": "ホテルまたはホストは、到着後3営業日以内に移住届出を提出する必要があります。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [
+            {
+              "city": "アルマティ",
+              "card": "Onayカード",
+              "contactless": ""
+            },
+            {
+              "city": "アスタナ",
+              "card": "TranscardおよびAvtobys",
+              "contactless": ""
+            }
+          ],
+          "tips": [
+            {
+              "title": "配車アプリを利用する",
+              "text": "Yandex GoとinDriveはアルマティとアスタナでよく機能し、流しのタクシーより安く予測しやすいです。"
+            },
+            {
+              "title": "都市部以外での乗り合いタクシー",
+              "text": "峡谷、湖、山への日帰り旅行には、マルシュルートカや個人ドライバーが一般的です。"
+            },
+            {
+              "title": "アスタナ空港の交通カード",
+              "text": "旅行者はアスタナ国際空港で、約1,550テンゲから購入できる5回、10回、15回分のバスカードを購入できます。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "通貨換算を断る",
+              "text": "ATMやカード決済時の動的通貨換算（DCC）はレートが不利になるため、常に断りましょう。"
+            },
+            {
+              "title": "地方では現金を持参する",
+              "text": "公園の入場料、マルシュルートカ、乗り合いタクシー、村の民泊は現金のみです。"
+            },
+            {
+              "title": "都市部で現金を引き出す",
+              "text": "地方のATMは少なく信頼性も低いため、都市部の銀行ATMでテンゲを引き出しましょう。"
+            },
+            {
+              "title": "プリペイドSIMを購入する",
+              "text": "Beeline、Kcell、Tele2は、約3,000〜7,000テンゲで大容量データ付きの観光客向けプリペイドSIMを販売しています。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "高地ハイキング",
+              "sub": "高山湖",
+              "best": [
+                6,
+                7,
+                8
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "スキーと冬のアクティビティ",
+              "sub": "アルマティ近郊",
+              "best": [
+                1,
+                2
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "野生チューリップの開花",
+              "sub": "南部地域",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            5,
+            6,
+            9
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "統一緊急通報",
+              "note": "通話は無料です"
+            },
+            {
+              "number": "101",
+              "label": "消防・救助",
+              "note": ""
+            },
+            {
+              "number": "102",
+              "label": "警察",
+              "note": ""
+            },
+            {
+              "number": "103",
+              "label": "救急車",
+              "note": "アルマティやアスタナでは直接電話しても問題ありません"
+            }
+          ],
+          "chips": [
+            "オペレーターが英語を話せない場合があります",
+            "都市部以外では救急車の信頼性が低いです",
+            "ホテルや配車アプリの安全サポートを利用しましょう"
+          ]
+        }
+      },
+      "es": {
+        "summary": [
+          {
+            "title": "30 días sin visado",
+            "sub": "La mayoría de pasaportes occidentales, QazETA desde noviembre de 2026",
+            "key": "entry"
+          },
+          {
+            "title": "Tenge en efectivo y tarjeta",
+            "sub": "Las ciudades aceptan tarjetas, pueblos y taxis solo efectivo",
+            "key": "money"
+          },
+          {
+            "title": "De mayo a mediados de junio o septiembre",
+            "sub": "Días cálidos, senderos abiertos, evitar el calor de julio y el frío de enero",
+            "key": "season"
+          },
+          {
+            "title": "Vuelos, trenes, metro",
+            "sub": "Tren Almaty-Astana 12-13 horas, USD 15-35",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "Entrada sin visado",
+              "code": "",
+              "who": "Pasaportes ordinarios de EE. UU., Reino Unido, UE/Schengen, Canadá, Australia, Japón, entre otros",
+              "cost": "Gratis",
+              "stay": "30 días por entrada, 90 días cada 180 días",
+              "note": "También válido en fronteras terrestres"
+            },
+            {
+              "name": "Entrada sin visado (estancia más larga)",
+              "code": "",
+              "who": "Turquía y la mayoría de países vecinos de la CEI",
+              "cost": "Gratis",
+              "stay": "90 días",
+              "note": ""
+            },
+            {
+              "name": "Entrada sin visado (estancia más corta)",
+              "code": "",
+              "who": "India e Irán",
+              "cost": "Gratis",
+              "stay": "14 días",
+              "note": ""
+            },
+            {
+              "name": "Visa electrónica",
+              "code": "",
+              "who": "Ciudadanos de 107 países que no están exentos de visado",
+              "cost": "",
+              "stay": "",
+              "note": "Válida solo en aeropuertos internacionales; el cruce por frontera terrestre requiere estatus sin visado o visado consular con sticker"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "Rechazo en frontera terrestre con e-visa",
+              "text": "Llegar por tierra solo con una e-visa resultará en la denegación de entrada."
+            },
+            {
+              "title": "QazETA obligatorio en 2027",
+              "text": "QazETA se lanza el 1 de noviembre de 2026 y se vuelve obligatorio el 1 de julio de 2027 para los visitantes elegibles sin visado de 85 países."
+            },
+            {
+              "title": "Notificación de migración requerida",
+              "text": "Tu hotel o anfitrión debe presentar una notificación de migración dentro de los tres días hábiles posteriores a la llegada."
+            }
+          ]
+        },
+        "transport": {
+          "rows": [
+            {
+              "city": "Almaty",
+              "card": "Tarjeta Onay",
+              "contactless": ""
+            },
+            {
+              "city": "Astana",
+              "card": "Transcard y Avtobys",
+              "contactless": ""
+            }
+          ],
+          "tips": [
+            {
+              "title": "Usa aplicaciones de transporte con chófer",
+              "text": "Yandex Go e inDrive funcionan bien en Almaty y Astana, más baratos y predecibles que los taxis de la calle."
+            },
+            {
+              "title": "Taxis compartidos fuera de las ciudades",
+              "text": "Las marshrutkas y los conductores privados son lo habitual para excursiones de un día a cañones, lagos y montañas."
+            },
+            {
+              "title": "Tarjetas de transporte en el aeropuerto de Astana",
+              "text": "Los turistas pueden comprar tarjetas de autobús en el Aeropuerto Internacional de Astana, con cinco, 10 o 15 viajes, desde unos 1,550 tenge."
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "Rechaza la conversión de divisas",
+              "text": "Rechaza siempre la conversión dinámica de divisas en cajeros automáticos o pagos con tarjeta, ya que ofrece un peor tipo de cambio."
+            },
+            {
+              "title": "Lleva efectivo para zonas rurales",
+              "text": "La entrada a parques, marshrutkas, taxis compartidos y alojamientos en pueblos solo aceptan efectivo."
+            },
+            {
+              "title": "Saca efectivo en las ciudades",
+              "text": "Los cajeros automáticos rurales son escasos y poco fiables, así que retira tenge en cajeros bancarios de las ciudades."
+            },
+            {
+              "title": "Compra una SIM prepago",
+              "text": "Beeline, Kcell y Tele2 venden SIM turísticas prepago con bastante datos por unos 3,000 a 7,000 tenge."
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "Senderismo de alta montaña",
+              "sub": "Lagos alpinos",
+              "best": [
+                6,
+                7,
+                8
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "Esquí y actividades de invierno",
+              "sub": "Cerca de Almaty",
+              "best": [
+                1,
+                2
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "Floración de tulipanes silvestres",
+              "sub": "Regiones del sur",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            5,
+            6,
+            9
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "Emergencia unificada",
+              "note": "Las llamadas son gratuitas"
+            },
+            {
+              "number": "101",
+              "label": "Bomberos y rescate",
+              "note": ""
+            },
+            {
+              "number": "102",
+              "label": "Policía",
+              "note": ""
+            },
+            {
+              "number": "103",
+              "label": "Ambulancia",
+              "note": "Razonable llamar directamente en Almaty o Astana"
+            }
+          ],
+          "chips": [
+            "Los operadores podrían no hablar inglés",
+            "Las ambulancias no son fiables fuera de las ciudades",
+            "Usa la ayuda de seguridad del hotel o la app de transporte"
+          ]
+        }
+      },
+      "zh": {
+        "summary": [
+          {
+            "title": "免签30天",
+            "sub": "大多数西方国家护照，QazETA将于2026年11月起实施",
+            "key": "entry"
+          },
+          {
+            "title": "坚戈现金与银行卡",
+            "sub": "城市可用银行卡，乡村和出租车只收现金",
+            "key": "money"
+          },
+          {
+            "title": "5月至6月中旬或9月",
+            "sub": "天气温暖，步道开放，避开7月酷热和1月严寒",
+            "key": "season"
+          },
+          {
+            "title": "飞机、火车、地铁",
+            "sub": "阿拉木图-阿斯塔纳火车需12-13小时，15-35美元",
+            "key": "transport"
+          }
+        ],
+        "visa": {
+          "cards": [
+            {
+              "name": "免签入境",
+              "code": "",
+              "who": "美国、英国、欧盟/申根区、加拿大、澳大利亚、日本等普通护照持有人",
+              "cost": "免费",
+              "stay": "每次入境30天，180天内最多90天",
+              "note": "陆路边境同样适用"
+            },
+            {
+              "name": "免签入境（较长停留）",
+              "code": "",
+              "who": "土耳其及大多数独联体邻国",
+              "cost": "免费",
+              "stay": "90天",
+              "note": ""
+            },
+            {
+              "name": "免签入境（较短停留）",
+              "code": "",
+              "who": "印度和伊朗",
+              "cost": "免费",
+              "stay": "14天",
+              "note": ""
+            },
+            {
+              "name": "电子签证",
+              "code": "",
+              "who": "107个非免签国家的公民",
+              "cost": "",
+              "stay": "",
+              "note": "仅在国际机场有效；陆路过境需具备免签资格或领事贴纸签证"
+            }
+          ],
+          "warnings": [
+            {
+              "title": "电子签证陆路入境被拒",
+              "text": "仅持电子签证从陆路入境将被拒绝入境。"
+            },
+            {
+              "title": "QazETA将于2027年强制实施",
+              "text": "QazETA将于2026年11月1日上线，并自2027年7月1日起对85个国家的符合条件的免签旅客强制实施。"
+            },
+            {
+              "title": "须进行迁入登记",
+              "text": "您的酒店或接待方必须在抵达后三个工作日内提交迁入登记。"
+            }
+          ]
+        },
+        "transport": {
+          "rows": [
+            {
+              "city": "阿拉木图",
+              "card": "Onay卡",
+              "contactless": ""
+            },
+            {
+              "city": "阿斯塔纳",
+              "card": "Transcard和Avtobys",
+              "contactless": ""
+            }
+          ],
+          "tips": [
+            {
+              "title": "使用打车软件",
+              "text": "Yandex Go和inDrive在阿拉木图和阿斯塔纳运行良好，比街头出租车更便宜、更可预测。"
+            },
+            {
+              "title": "城市之外的拼车",
+              "text": "前往峡谷、湖泊和山区的一日游通常乘坐马什鲁特卡（小巴）和私人司机。"
+            },
+            {
+              "title": "阿斯塔纳机场交通卡",
+              "text": "游客可在阿斯塔纳国际机场购买巴士卡，涵盖5次、10次或15次乘车，价格约从1,550坚戈起。"
+            }
+          ]
+        },
+        "money": {
+          "budget": null,
+          "tips": [
+            {
+              "title": "拒绝货币转换",
+              "text": "在ATM或刷卡支付时，始终拒绝动态货币转换（DCC），因为其汇率更差。"
+            },
+            {
+              "title": "在乡村地区携带现金",
+              "text": "公园门票、马什鲁特卡、拼车和乡村民宿仅收现金。"
+            },
+            {
+              "title": "在城市取现",
+              "text": "乡村地区的ATM稀少且不可靠，请在城市的银行ATM取坚戈现金。"
+            },
+            {
+              "title": "购买预付费SIM卡",
+              "text": "Beeline、Kcell和Tele2出售含大量流量的游客预付费SIM卡，价格约3,000至7,000坚戈。"
+            }
+          ]
+        },
+        "season": {
+          "rows": [
+            {
+              "label": "高海拔徒步",
+              "sub": "高山湖泊",
+              "best": [
+                6,
+                7,
+                8
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "滑雪与冬季活动",
+              "sub": "阿拉木图附近",
+              "best": [
+                1,
+                2
+              ],
+              "busy": [],
+              "avoid": []
+            },
+            {
+              "label": "野生郁金香盛开",
+              "sub": "南部地区",
+              "best": [
+                4,
+                5
+              ],
+              "busy": [],
+              "avoid": []
+            }
+          ],
+          "best": [
+            5,
+            6,
+            9
+          ]
+        },
+        "emergency": {
+          "numbers": [
+            {
+              "number": "112",
+              "label": "统一紧急电话",
+              "note": "通话免费"
+            },
+            {
+              "number": "101",
+              "label": "消防与救援",
+              "note": ""
+            },
+            {
+              "number": "102",
+              "label": "警察",
+              "note": ""
+            },
+            {
+              "number": "103",
+              "label": "救护车",
+              "note": "在阿拉木图或阿斯塔纳可直接拨打"
+            }
+          ],
+          "chips": [
+            "接线员可能不会说英语",
+            "城市之外救护车不太可靠",
+            "可使用酒店或打车软件的安全求助功能"
+          ]
+        }
+      }
+    },
     "Macau": {
       "srcHash": "9c05069fa83e",
       "en": {

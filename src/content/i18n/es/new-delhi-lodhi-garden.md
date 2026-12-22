@@ -1,64 +1,64 @@
 ---
 lang: es
 slug: new-delhi-lodhi-garden
-srcHash: '6ba695467cb7'
-title: 'Jardín de Lodhi: Guía de Viaje de Nueva Delhi (4.6★)'
-description: 'El Jardín de Lodhi es un parque de 90 acres en el centro de Delhi salpicado de tumbas de los siglos XV y XVI de las dinastías Sayyid y Lodhi. Lo mejor es visitarlo justo al abrir (5:00-8:00) para evitar el calor y las multitudes. 4.6★ (59,138 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín de Lodhi es un parque de 90 acres en el centro de Delhi salpicado de tumbas de los siglos XV y XVI de las dinastías Sayyid y Lodhi. Lo mejor es visitarlo justo al abrir (5:00-8:00) para evitar el calor y las multitudes. Abre todos los días de 5:00 a 20:00 y la entrada es gratuita. Entre semana, el momento más tranquilo es de 7:00 a 10:00; los fines de semana el parque se llena rápido después de la 1:00 p.m., así que conviene planear una visita temprana.
+srcHash: '85ffd467550a'
+title: 'Jardín Lodhi: guía de viaje de Nueva Delhi (4.6★)'
+description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 90 acres salpicados de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir (5am–8am), antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 90 acres salpicados de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir (5am–8am), antes de que aprieten el calor y las multitudes. Abre todos los días de 5am a 8pm y la entrada es gratuita. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.
 faq:
-  - q: ¿Hay que pagar entrada para visitar el Jardín de Lodhi?
-    a: No, la entrada es gratuita y el parque está abierto a todos durante su horario.
-  - q: ¿Cuál es el horario del Jardín de Lodhi?
-    a: Abre todos los días de 5:00 a. m. a 8:00 p. m., sin diferencia entre días laborables y fines de semana.
-  - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Entre semana, el horario más tranquilo va de las 7:00 a las 10:00 de la mañana. Los fines de semana esa ventana se reduce a solo una hora, de 7:00 a 8:00, antes de que la afluencia aumente durante la tarde.
-  - q: ¿Cómo se llega al Jardín de Lodhi en metro?
-    a: La estación más cercana es Jorbagh, en la Línea Amarilla, a unos 15-20 minutos a pie. La estación Khan Market, en la Línea Violeta, es otra opción.
+  - q: ¿Hay que pagar entrada para visitar el Jardín Lodhi?
+    a: No. La entrada es gratuita y libre para todo el mundo durante el horario del parque.
+  - q: ¿Cuál es el horario del Jardín Lodhi?
+    a: Abre todos los días de 5:00 AM a 8:00 PM. El horario es el mismo entre semana y los fines de semana.
+  - q: ¿Cuál es el momento más tranquilo para ir?
+    a: Entre semana, la franja más tranquila es de 7am a 10am. Los fines de semana la calma dura menos, solo de 7am a 8am, y a partir de ahí la afluencia no deja de crecer a lo largo de la tarde.
+  - q: ¿Cómo se llega al Jardín Lodhi en metro?
+    a: La estación más cercana es Jorbagh, de la Línea Amarilla, a unos 15-20 minutos a pie. La siguiente opción es la estación de Khan Market, en la Línea Violeta.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Entre 1.5 y 2 horas bastan para ver con calma las tumbas principales, el jardín de rosas, la sección de bonsáis y el lago.
+    a: Con 1,5 a 2 horas hay tiempo de sobra para recorrer sin prisas las tumbas principales, la rosaleda, la zona de bonsáis y el lago.
 ---
 
-## Por qué visitarlo
+## Por qué ir
 
-El Jardín de Lodhi es el lugar donde Delhi respira. Tumbas abovedadas, más antiguas que el Imperio mogol, se alzan directamente sobre céspedes cuidados, sin taquilla ni cordón de terciopelo que separe al visitante de una piedra arenisca de 500 años.
+Cuando Delhi necesita respirar, se va al Jardín Lodhi. Aquí, entre céspedes impecables, se alzan tumbas abovedadas anteriores al Imperio mogol. Para acercarse a esta arenisca de 500 años no hace falta comprar entrada ni hay cordones que le cierren el paso.
 
-No se trata de un secreto tranquilo: es uno de los espacios verdes más visitados de la capital, y desde media mañana sus senderos se llenan de caminantes, grupos de yoga y fotógrafos. Aun así, lo que hace que funcione es la escala: 90 acres dan espacio suficiente para que un corredor, un historiador y una pareja compartiendo un termo de chai encuentren cada uno su propio rincón de hierba.
+No se trata de ningún rincón secreto. Es uno de los espacios verdes más visitados de la capital y, desde media mañana, los senderos se llenan de paseantes, grupos de yoga y fotógrafos. Aun así, el parque funciona gracias a su tamaño: en 90 acres caben de sobra el corredor, el aficionado a la historia y la pareja que comparte un termo de té chai, y cada uno encuentra su propio trozo de césped.
 
-## Qué encontrará realmente
+## Qué verá realmente
 
-Las dos grandes estructuras abovedadas son Bara Gumbad y Sheesh Gumbad, ambas tumbas sin identificar de la época Lodhi, ubicadas muy cerca una de la otra cerca del centro del jardín. Si sigue los senderos sinuosos un poco más, llegará a la Tumba de Muhammad Shah, una construcción octogonal rodeada de chhatris que data de la dinastía Sayyid, en la década de 1440.
+Las dos grandes construcciones abovedadas son el Bara Gumbad y el Sheesh Gumbad. Ambas son tumbas anónimas del periodo lodhi y se encuentran muy cerca una de otra, hacia el centro del jardín. Si sigue avanzando por los senderos sinuosos, llegará a la Tumba de Muhammad Shah. Este edificio octogonal, rodeado de chhatris, data de la dinastía sayyid y se remonta a la década de 1440.
 
-Más allá de los monumentos, el parque ofrece:
-- Un jardín de rosas que florece en invierno (diciembre-febrero)
-- Una colección de bonsáis cerca de la sección del Parque Nacional de Bonsáis
-- Un lago artificial con tortugas y aves acuáticas residentes
-- El puente arqueado de Athpula, de la época de Akbar, en el extremo oriental del jardín
+Además de los monumentos, el parque cuenta con:
+- Una rosaleda que alcanza su máximo esplendor en invierno (diciembre–febrero)
+- Una colección de bonsáis junto a la sección del Parque Nacional del Bonsái (National Bonsai Park)
+- Un lago artificial donde viven tortugas y aves acuáticas
+- El puente de arcos Athpula, de la época de Akbar, en el extremo oriental del jardín
 
-Conviene reservar entre 1.5 y 2 horas si quiere detenerse en cada tumba en lugar de simplemente pasar de largo.
+Si quiere detenerse de verdad ante cada tumba en lugar de pasar de largo, reserve entre 1,5 y 2 horas.
 
 ## Cómo llegar
 
-El parque se encuentra entre Khan Market y la Tumba de Safdarjung, en la zona de Lodhi Estate, en el centro de Delhi. La estación de metro más cercana es Jorbagh, en la Línea Amarilla, a unos 15-20 minutos a pie, o a un breve trayecto en auto-rickshaw desde la salida de la estación.
+El parque se encuentra en la zona de Lodhi Estate, en el centro de Delhi, entre Khan Market y la Tumba de Safdarjung. La estación de metro más cercana es Jorbagh, de la Línea Amarilla. Desde la salida, el paseo dura unos 15-20 minutos, aunque también puede tomar un autorickshaw para un trayecto corto.
 
-La estación de metro Khan Market, también cercana a la Línea Violeta, es otra opción si quiere combinar la visita con un almuerzo o una vuelta por las librerías de Khan Market después. Hay varias puertas de entrada; las de la carretera Lodhi Road y la cercana a Khan Market son las que reciben más tránsito peatonal.
+Otra alternativa es la estación de metro de Khan Market, también próxima a la Línea Violeta. Resulta práctica si después quiere comer o curiosear por las librerías de Khan Market. El jardín tiene varias puertas de acceso, y las de Lodhi Road y las cercanas a Khan Market son las que reciben más gente.
 
 ## Cuándo ir
 
-El jardín abre a las 5:00 a. m. y cierra a las 8:00 p. m. todos los días de la semana, sin horarios distintos para el fin de semana. La mañana temprano es, sin duda, el mejor momento para ir, y no solo por la luz.
+El jardín abre todos los días de la semana de 5am a 8pm, y los fines de semana no tienen un horario distinto. A primera hora se está realmente mejor que en ningún otro momento, y no solo por la luz.
 
-Entre semana, el tránsito peatonal se mantiene más bajo entre las 7:00 y las 10:00 de la mañana. Los fines de semana son aún más exigentes: la ventana tranquila se reduce a solo una hora, de 7:00 a 8:00, antes de que las multitudes aumenten de forma constante, con el momento de mayor afluencia entre la 1:00 p. m. y el cierre.
+Entre semana, la menor afluencia se da entre las 7am y las 10am. Los fines de semana hay que afinar todavía más, porque la calma se reduce a la franja de 7am-8am. A partir de ahí la gente va llegando sin parar, y la mayor aglomeración va de la 1pm hasta el cierre.
 
-Si visita entre abril y septiembre, la mañana también resulta simplemente más soportable: las tardes en Delhi durante esos meses son brutalmente calurosas, y los céspedes ofrecen poca sombra después de las 11:00 a. m.
+Entre abril y septiembre, la mañana es además la única hora soportable. En esa época las tardes de Delhi son de un calor abrasador, y pasadas las 11am el césped apenas ofrece sombra.
 
 ## Cómo visitarlo como un local
 
-La entrada es gratuita y no hay taquilla que gestionar, así que la única decisión real es el horario. Si puede, evite por completo la avalancha del fin de semana entre la 1:00 p. m. y las 8:00 p. m.; apunte en cambio a una mañana entre semana, entre las 7:00 y las 10:00, cuando los senderos pertenecen sobre todo a los caminantes habituales que hacen sus vueltas, no a los grupos turísticos.
+Como la entrada es gratuita y no hay taquillas, lo único que de verdad hay que decidir es la hora. Si puede, olvídese por completo de la avalancha de los fines de semana entre la 1pm y las 8pm. Es mejor ir una mañana entre semana, de 7 a 10am, cuando los senderos son sobre todo de los paseantes habituales que dan vueltas al parque y no de los grupos organizados.
 
-- Use calzado que no le importe manchar de hierba: el interior de algunas tumbas tiene pisos de piedra irregulares y sin iluminación
-- Lleve agua; hay algunas fuentes dentro del parque, pero no siempre funcionan
-- La fotografía es libre en los monumentos, aunque el uso de trípodes y drones suele requerir permiso previo
-- Dentro de las puertas no operan vendedores, así que conviene comer antes o después de la visita, no durante ella
+- Póngase un calzado que pueda mancharse de hierba. En el interior de algunas tumbas el suelo de piedra es irregular y no hay iluminación
+- Lleve agua: dentro hay algunas fuentes, pero no siempre funcionan
+- Fotografiar los monumentos está permitido sin restricciones, aunque para usar trípodes o drones suele hacer falta un permiso previo
+- Dentro del recinto no hay vendedores, así que coma antes o después de la visita, no durante
 
-El error más común de los visitantes es tratar este lugar como una parada fotográfica rápida de 20 minutos entre la Tumba de Humayun y la Tumba de Safdarjung. Las tumbas en sí son compactas, pero lo que realmente importa es el entorno del jardín: los locales vienen a caminar, sentarse, leer y soltar a sus perros temprano en la mañana, no a correr de un monumento a otro.
+El error más habitual es tomarse el jardín como una parada rápida de 20 minutos para hacer fotos entre la Tumba de Humayun y la Tumba de Safdarjung. Las tumbas no son grandes, pero lo que importa de verdad es el entorno del jardín. A primera hora, los vecinos no vienen a ir deprisa de un monumento a otro, sino a pasear, sentarse, leer y soltar a sus perros.
 
-Venga vestido para caminar, no para hacer turismo; traiga un libro o no traiga nada en absoluto, y deje que el ritmo del lugar marque el suyo.
+Vista ropa cómoda para caminar más que para hacer turismo y traiga un libro, o nada en absoluto. Deje que el ritmo del lugar marque el suyo.

@@ -6,7 +6,7 @@ title: 'Seoul in 5 Days: Markets, Palaces, Namsan and Han River Neighborhoods'
 description: A 5-day Seoul itinerary moving through Jung and Jongno District markets and palaces, Yongsan's Namsan and museums, Seongdong-gu's riverside park, Gangnam evenings, and Yeouido and Mapo-gu green spaces.
 quickAnswer: This is a 5-day Seoul itinerary that moves from central Jung and Jongno District markets and palaces, to Yongsan District's Namsan Tower and museums, to Seongdong-gu's riverside park and Gangnam's cafes and bars, to a market-and-architecture crawl through Jongno, Jung and Dongdaemun Districts, and finally to Yeongdeungpo District and Mapo-gu's parks and alleyways.
 pubDate: '2026-09-21T16:09:17.114Z'
-stopsHash: b105eb8dd52d8ab42f86f63b40e5e4391d417225
+stopsHash: 5af15b0d527f5258c21e385ae3428eedec76b7ee
 packedAvailable: true
 faq:
   - q: How much walking does this 5-day Seoul itinerary involve?
@@ -85,7 +85,7 @@ itinerary:
         why: As the day's closing stop by Ichon Station, it rounds out the museum-heavy afternoon with its broad collection.
         dwellMin: 150
         walkToNext: null
-    rainSwapSlug: seoul-london-bagel-museum
+    rainSwapSlug: seoul-kurarie
   - label: Forest mornings, Gangnam evenings
     intro: Day three begins in Seongdong-gu's riverside forest park, then crosses toward Gangnam District for a design-forward dessert cafe and an award-winning cocktail bar. It's a slower morning followed by a stylish, low-key evening.
     stops:
@@ -94,23 +94,23 @@ itinerary:
         why: A free, 24-hour riverside park with a deer enclosure, butterfly park and rose garden, it's an easy, unhurried way to open the day in Seongdong-gu.
         dwellMin: 300
         walkToNext:
-          km: 2.8
+          km: 1
           minutes: null
           transit: true
-      - slug: seoul-kurarie
+      - slug: seoul-eungbongsan-palgakjeong-pavilion
         slot: afternoon
-        why: This newly opened, design-forward dessert cafe on Apgujeong's Eonju-ro offers a leisurely, artistic pause between the park and evening plans.
-        dwellMin: 90
+        why: An attraction rated 4.6 by visitors, included as a stop on this route.
+        dwellMin: 30
         walkToNext:
-          km: 0.8
-          minutes: 11
-          transit: false
+          km: 3.5
+          minutes: null
+          transit: true
       - slug: seoul-zest
         slot: evening
         why: Ranked among Asia's best bars and known for its house-made spirits like the hallabong-based Jeju Garibaldi, it's a fitting stylish close to the day.
         dwellMin: 30
         walkToNext: null
-    rainSwapSlug: null
+    rainSwapSlug: seoul-london-bagel-museum
   - label: Market crawl through old Seoul
     intro: Day four links three of the city's classic markets and design landmarks, starting in Jongno District, moving to Jung District for Dongdaemun Design Plaza, then finishing in Dongdaemun District. It's a day built around food alleys, striking architecture, and herbal-market browsing.
     stops:
@@ -163,5 +163,6 @@ itinerary:
     rainSwapSlug: null
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22T07:36:34.799Z'
 ---
 
