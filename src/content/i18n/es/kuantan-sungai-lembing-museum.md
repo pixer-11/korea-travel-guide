@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kuantan-sungai-lembing-museum
-srcHash: 'a7f1fb716d07'
+srcHash: '9611f688def0'
 title: 'Museo de Sungai Lembing: guía de viaje de Kuantan (4.2★)'
-description: El Museo de Sungai Lembing se encuentra en Jalan Muzium, en la antigua localidad minera de Sungai Lembing, a unos 40 minutos tierra adentro desde Kuantan. Descubre su valoración de 4.2★ (1.441 reseñas), qué opinan los visitantes, el horario y algunos consejos prácticos.
+description: El Museo de Sungai Lembing se encuentra en Jalan Muzium, en la antigua localidad minera de Sungai Lembing, a unos 40 minutos tierra adentro desde Kuantan. Descubre su valoración de 4.2★ (1.461 reseñas), qué opinan los visitantes, el horario y algunos consejos prácticos.
 quickAnswer: El Museo de Sungai Lembing se encuentra en Jalan Muzium, en la antigua localidad minera de Sungai Lembing, a unos 40 minutos tierra adentro desde Kuantan. Abre todos los días de 9:00 a 17:00, y con una hora basta para recorrer todo el edificio. Conviene ir un día laborable por la mañana si se quiere disfrutar de las salas en soledad, ya que se trata de una parada muy popular entre quienes visitan la zona en una excursión de un día desde Kuantan durante el fin de semana.
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Museo de Sungai Lembing?

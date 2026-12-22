@@ -1,44 +1,51 @@
 ---
-title: "Hiroshima Botanical Garden: Travel Guide (4.2★)"
-description: "Hiroshima Botanical Garden in Saeki Ward is a large public garden built around a tropical greenhouse, seasonal flower fields and an orchid collection. 4.2★ (1,803 reviews) — what visitors say, hours, and tips."
-country: "Japan"
-region: "Hiroshima"
-category: "attraction"
-pubDate: "2026-09-19T07:48:50.767Z"
+title: 'Hiroshima Botanical Garden: Travel Guide (4.2★)'
+description: >-
+  Hiroshima Botanical Garden in Saeki Ward is a large public garden built around
+  a tropical greenhouse, seasonal flower fields and an orchid collection. 4.2★
+  (1,830 reviews) — what visitors say, hours, and tips.
+country: Japan
+region: Hiroshima
+category: attraction
+pubDate: '2026-09-19T07:48:50.767Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/5/59/Hiroshima_Botanical_Garden.jpg"
-  credit: "Photo: 大江万里 / Wikimedia Commons (Public domain)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Hiroshima_Botanical_Garden.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/5/59/Hiroshima_Botanical_Garden.jpg
+  credit: 'Photo: 大江万里 / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Hiroshima_Botanical_Garden.jpg'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E5%BA%83%E5%B3%B6%E5%B8%82%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_%28Botanical_garden%29_-_panoramio.jpg"
-    credit: "Photo: OS6 / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:%E5%BA%83%E5%B3%B6%E5%B8%82%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_(Botanical_garden)_-_panoramio.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/a/a2/%E5%BA%83%E5%B3%B6%E5%B8%82%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_%28Botanical_garden%29_-_panoramio.jpg
+    credit: 'Photo: OS6 / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:%E5%BA%83%E5%B3%B6%E5%B8%82%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_(Botanical_garden)_-_panoramio.jpg
 place:
-  id: "ChIJcX8RdWe8WjURgGBAeqHSAPo"
-  name: "Hiroshima Botanical Garden"
-  address: "3-chōme-495 Kurashige, Saeki Ward, Hiroshima, 731-5156, Japan"
+  id: ChIJcX8RdWe8WjURgGBAeqHSAPo
+  name: Hiroshima Botanical Garden
+  address: '3-chōme-495 Kurashige, Saeki Ward, Hiroshima, 731-5156, Japan'
   rating: 4.2
-  userRatingsTotal: 1803
-  googleMapsUrl: "https://maps.google.com/?cid=18014630100464590976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1830
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18014630100464590976&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.390372899999996
   lng: 132.3472182
-  phone: "+81 82-922-3600"
+  phone: +81 82-922-3600
   openingHours:
-    - "Monday: 9:00 AM – 4:30 PM"
-    - "Tuesday: 9:00 AM – 4:30 PM"
-    - "Wednesday: 9:00 AM – 4:30 PM"
-    - "Thursday: 9:00 AM – 4:30 PM"
-    - "Friday: Closed"
-    - "Saturday: 9:00 AM – 4:30 PM"
-    - "Sunday: 9:00 AM – 4:30 PM"
+    - 'Monday: 9:00 AM – 4:30 PM'
+    - 'Tuesday: 9:00 AM – 4:30 PM'
+    - 'Wednesday: 9:00 AM – 4:30 PM'
+    - 'Thursday: 9:00 AM – 4:30 PM'
+    - 'Friday: Closed'
+    - 'Saturday: 9:00 AM – 4:30 PM'
+    - 'Sunday: 9:00 AM – 4:30 PM'
   busyness:
-    updated: 2026-09-19
+    updated: 2026-09-19T00:00:00.000Z
     weekendBusy:
       - 10
       - 11
@@ -46,24 +53,40 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_6f5041534871654142476752556a5738655764523858634a496843"
+    venueId: ven_6f5041534871654142476752556a5738655764523858634a496843
 tags:
-  - "hiroshima"
-  - "park"
-quickAnswer: "Hiroshima Botanical Garden in Saeki Ward is a large public garden built around a tropical greenhouse, seasonal flower fields and an orchid collection. It's open 9:00 AM–4:30 PM daily except Friday, when it's closed. Weekends fill up between 10am and 4pm, so an early morning or a weekday visit gives you the paths without the crowds."
+  - hiroshima
+  - park
+quickAnswer: >-
+  Hiroshima Botanical Garden in Saeki Ward is a large public garden built around
+  a tropical greenhouse, seasonal flower fields and an orchid collection. It's
+  open 9:00 AM–4:30 PM daily except Friday, when it's closed. Weekends fill up
+  between 10am and 4pm, so an early morning or a weekday visit gives you the
+  paths without the crowds.
 faq:
-  - q: "What are the opening hours for Hiroshima Botanical Garden?"
-    a: "9:00 AM to 4:30 PM every day except Friday, when the garden is closed entirely."
-  - q: "When is the best time to avoid crowds?"
-    a: "Weekends from 10am to 4pm are busiest. Arrive right at 9:00 AM opening, or visit on a weekday (Monday–Thursday), for a quieter walk."
-  - q: "How long should I plan for a visit?"
-    a: "Around two hours covers the greenhouse and main flower beds; allow three if you want to explore the full grounds and take photos."
-  - q: "Is the greenhouse worth visiting outside of flower season?"
-    a: "Yes. The tropical greenhouse and orchid exhibit run year-round and stay worthwhile even when outdoor seasonal flowers aren't blooming."
-  - q: "Where is the garden located?"
-    a: "In Saeki Ward on the western side of Hiroshima, near Hatsukaichi; check current bus/rail connections from central Hiroshima before heading out."
+  - q: What are the opening hours for Hiroshima Botanical Garden?
+    a: >-
+      9:00 AM to 4:30 PM every day except Friday, when the garden is closed
+      entirely.
+  - q: When is the best time to avoid crowds?
+    a: >-
+      Weekends from 10am to 4pm are busiest. Arrive right at 9:00 AM opening, or
+      visit on a weekday (Monday–Thursday), for a quieter walk.
+  - q: How long should I plan for a visit?
+    a: >-
+      Around two hours covers the greenhouse and main flower beds; allow three
+      if you want to explore the full grounds and take photos.
+  - q: Is the greenhouse worth visiting outside of flower season?
+    a: >-
+      Yes. The tropical greenhouse and orchid exhibit run year-round and stay
+      worthwhile even when outdoor seasonal flowers aren't blooming.
+  - q: Where is the garden located?
+    a: >-
+      In Saeki Ward on the western side of Hiroshima, near Hatsukaichi; check
+      current bus/rail connections from central Hiroshima before heading out.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 ## Getting there and getting in

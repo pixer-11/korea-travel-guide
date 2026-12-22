@@ -1,59 +1,87 @@
 ---
-title: "Chiayi Botanical Garden: Travel Guide (4.6★)"
-description: "Chiayi Botanical Garden sits on the eastern edge of Chiayi City, in East District near Dongchuan Village, and it's open 24 hours every day with no admission gate to worry about. 4.6★ (1,307 reviews) — what visitors say, hours, and tips."
-country: "Taiwan"
-region: "Chiayi"
-category: "attraction"
-pubDate: "2026-09-19T07:43:45.836Z"
+title: 'Chiayi Botanical Garden: Travel Guide (4.6★)'
+description: >-
+  Chiayi Botanical Garden sits on the eastern edge of Chiayi City, in East
+  District near Dongchuan Village, and it's open 24 hours every day with no
+  admission gate to worry about. 4.6★ (1,343 reviews) — what visitors say,
+  hours, and tips.
+country: Taiwan
+region: Chiayi
+category: attraction
+pubDate: '2026-09-19T07:43:45.836Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Shanzihding_Botanical_Garden_ecology_pond%2C_Chiayi_City_%28Taiwan%29.jpg/1920px-Shanzihding_Botanical_Garden_ecology_pond%2C_Chiayi_City_%28Taiwan%29.jpg"
-  credit: "Photo: Mk2010 / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Shanzihding_Botanical_Garden_ecology_pond,_Chiayi_City_(Taiwan).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Shanzihding_Botanical_Garden_ecology_pond%2C_Chiayi_City_%28Taiwan%29.jpg/1920px-Shanzihding_Botanical_Garden_ecology_pond%2C_Chiayi_City_%28Taiwan%29.jpg
+  credit: 'Photo: Mk2010 / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Shanzihding_Botanical_Garden_ecology_pond,_Chiayi_City_(Taiwan).jpg
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/4492675_32RouW2yNAmJsWaZ8IGhta3iWROpMILvMuUvU4Kn_TI.jpg"
-    credit: "Photo: Foursquare user content (山子頂植物園 Shanzihding Botanical Garden)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/533e5d11498e0f2084992501"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/4492675_32RouW2yNAmJsWaZ8IGhta3iWROpMILvMuUvU4Kn_TI.jpg
+    credit: 'Photo: Foursquare user content (山子頂植物園 Shanzihding Botanical Garden)'
+    license: foursquare
+    source: 'https://foursquare.com/v/533e5d11498e0f2084992501'
 place:
-  id: "ChIJo3zp5bKVbjQRFj-k43VK2Mg"
-  name: "Chiayi Botanical Garden"
-  address: "600, Taiwan, Chiayi City, East District, Dongchuan Village, 王田里山子頂270號"
+  id: ChIJo3zp5bKVbjQRFj-k43VK2Mg
+  name: Chiayi Botanical Garden
+  address: '600, Taiwan, Chiayi City, East District, Dongchuan Village, 王田里山子頂270號'
   rating: 4.6
-  userRatingsTotal: 1307
-  googleMapsUrl: "https://maps.google.com/?cid=14472399272745910038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1343
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14472399272745910038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 23.4839311
   lng: 120.4678016
-  phone: "+886 5 276 4921"
+  phone: +886 5 276 4921
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "chiayi"
-  - "park"
-quickAnswer: "Chiayi Botanical Garden sits on the eastern edge of Chiayi City, in East District near Dongchuan Village, and it's open 24 hours every day with no admission gate to worry about. It's best visited early morning or late afternoon when the mahogany canopy filters the light and the humidity hasn't peaked. Give it 45 minutes to an hour if you're passing through, longer if you plan to walk the full loop toward the adjacent Chiayi Park."
+  - chiayi
+  - park
+quickAnswer: >-
+  Chiayi Botanical Garden sits on the eastern edge of Chiayi City, in East
+  District near Dongchuan Village, and it's open 24 hours every day with no
+  admission gate to worry about. It's best visited early morning or late
+  afternoon when the mahogany canopy filters the light and the humidity hasn't
+  peaked. Give it 45 minutes to an hour if you're passing through, longer if you
+  plan to walk the full loop toward the adjacent Chiayi Park.
 faq:
-  - q: "Is there an entrance fee for Chiayi Botanical Garden?"
-    a: "No, there's no admission charge and no staffed gate. It's open 24 hours daily, free to walk through anytime."
-  - q: "What's the best time of day to visit?"
-    a: "Early morning or a couple of hours before sunset, when low light angles through the mahogany trees. Midday is shaded and cool but visually flatter."
-  - q: "How do I get to the garden without a car?"
-    a: "There's no direct public transit line, so most visitors use a taxi, scooter, or bike from central Chiayi or the train station, a short ride away."
-  - q: "How long should I plan to spend here?"
-    a: "About 45 minutes to an hour for the garden alone. Add another hour or two if you continue into adjacent Chiayi Park, which most visitors do."
-  - q: "Is there a best season to visit?"
-    a: "Late spring into early summer, when fallen mahogany seed pods and spinning winged samaras cover the ground beneath the canopy, a natural cycle rather than a scheduled event."
+  - q: Is there an entrance fee for Chiayi Botanical Garden?
+    a: >-
+      No, there's no admission charge and no staffed gate. It's open 24 hours
+      daily, free to walk through anytime.
+  - q: What's the best time of day to visit?
+    a: >-
+      Early morning or a couple of hours before sunset, when low light angles
+      through the mahogany trees. Midday is shaded and cool but visually
+      flatter.
+  - q: How do I get to the garden without a car?
+    a: >-
+      There's no direct public transit line, so most visitors use a taxi,
+      scooter, or bike from central Chiayi or the train station, a short ride
+      away.
+  - q: How long should I plan to spend here?
+    a: >-
+      About 45 minutes to an hour for the garden alone. Add another hour or two
+      if you continue into adjacent Chiayi Park, which most visitors do.
+  - q: Is there a best season to visit?
+    a: >-
+      Late spring into early summer, when fallen mahogany seed pods and spinning
+      winged samaras cover the ground beneath the canopy, a natural cycle rather
+      than a scheduled event.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 Most visitors expect a manicured municipal garden with labeled flowerbeds. What they find instead is a dense stand of towering mahogany trees, planted during the Japanese colonial era as an experimental forestry plot, now grown into a tunnel of trunks so straight and closely spaced that the whole place reads more like a cathedral nave than a park.

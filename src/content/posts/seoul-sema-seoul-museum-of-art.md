@@ -1,45 +1,51 @@
 ---
-title: "SeMA - Seoul Museum of Art: Travel Guide (4.6★)"
-description: "SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just uphill from Deoksugung Palace's stone wall walkway. 4.6★ (2,204 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Seoul"
-category: "attraction"
-pubDate: "2026-09-18T07:52:48.204Z"
+title: 'SeMA - Seoul Museum of Art: Travel Guide (4.6★)'
+description: >-
+  SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just
+  uphill from Deoksugung Palace's stone wall walkway. 4.6★ (2,280 reviews) —
+  what visitors say, hours, and tips.
+country: South Korea
+region: Seoul
+category: attraction
+pubDate: '2026-09-18T07:52:48.204Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Seoul_Museum_of_Art_%28SeMA%29.jpg/3840px-Seoul_Museum_of_Art_%28SeMA%29.jpg"
-  credit: "Photo: Ollie Palmer / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Seoul_Museum_of_Art_(SeMA).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Seoul_Museum_of_Art_%28SeMA%29.jpg/3840px-Seoul_Museum_of_Art_%28SeMA%29.jpg
+  credit: 'Photo: Ollie Palmer / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Seoul_Museum_of_Art_(SeMA).jpg'
+  via: act
   focus:
     x: 55
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/6/6d/Seoul_Museum_of_Art_%282014%29.jpg"
-    credit: "Photo: Seoul Institute / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Seoul_Museum_of_Art_(2014).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/6/6d/Seoul_Museum_of_Art_%282014%29.jpg
+    credit: 'Photo: Seoul Institute / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Seoul_Museum_of_Art_(2014).jpg'
 place:
-  id: "ChIJ7flynb6jfDURr_2yp5gZwmQ"
-  name: "SeMA - Seoul Museum of Art"
-  address: "61 Deoksugung-gil, Jung District, Seoul, South Korea"
+  id: ChIJ7flynb6jfDURr_2yp5gZwmQ
+  name: SeMA - Seoul Museum of Art
+  address: '61 Deoksugung-gil, Jung District, Seoul, South Korea'
   rating: 4.6
-  userRatingsTotal: 2204
-  googleMapsUrl: "https://maps.google.com/?cid=7260393692713909679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 2280
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7260393692713909679&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.5640625
   lng: 126.9738125
-  phone: "+82 2-2124-8800"
+  phone: +82 2-2124-8800
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 8:00 PM"
-    - "Wednesday: 10:00 AM – 8:00 PM"
-    - "Thursday: 10:00 AM – 8:00 PM"
-    - "Friday: 10:00 AM – 9:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 8:00 PM'
+    - 'Wednesday: 10:00 AM – 8:00 PM'
+    - 'Thursday: 10:00 AM – 8:00 PM'
+    - 'Friday: 10:00 AM – 9:00 PM'
+    - 'Saturday: 10:00 AM – 7:00 PM'
+    - 'Sunday: 10:00 AM – 7:00 PM'
   busyness:
-    updated: 2026-09-18
+    updated: 2026-09-18T00:00:00.000Z
     weekdayQuiet:
       - 20
     weekdayBusy:
@@ -58,24 +64,39 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_516d775a67357079325f72525544666a36626e796c66374a496843"
+    venueId: ven_516d775a67357079325f72525544666a36626e796c66374a496843
 tags:
-  - "seoul"
-  - "museum"
-quickAnswer: "SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just uphill from Deoksugung Palace's stone wall walkway. It's closed Mondays, open until 8pm most weekdays and 9pm on Fridays, and the calmest stretch is weekday evenings from 8 to 9pm. Weekend afternoons between 1pm and 5pm draw the biggest crowds, so aim for a morning slot instead."
+  - seoul
+  - museum
+quickAnswer: >-
+  SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just
+  uphill from Deoksugung Palace's stone wall walkway. It's closed Mondays, open
+  until 8pm most weekdays and 9pm on Fridays, and the calmest stretch is weekday
+  evenings from 8 to 9pm. Weekend afternoons between 1pm and 5pm draw the
+  biggest crowds, so aim for a morning slot instead.
 faq:
-  - q: "What are SeMA's hours and is it open on Mondays?"
-    a: "SeMA is closed every Monday. Tuesday to Thursday it's open 10am–8pm, Friday until 9pm, and weekends 10am–7pm."
-  - q: "How do I get to SeMA by subway?"
-    a: "The nearest stations are City Hall (Line 1 or 2) and Seodaemun (Line 5), both within a short walk of the museum on Deoksugung-gil in Jung District."
-  - q: "When is SeMA least crowded?"
-    a: "Weekday evenings between 8pm and 9pm are quietest. On weekends, avoid 1pm to 5pm, when crowds peak; a morning visit right at 10am opening is calmer."
-  - q: "How long should I plan to spend there?"
-    a: "Most visits run 1.5 to 2 hours, more if a major special exhibition is on."
-  - q: "What else is nearby?"
-    a: "Deoksugung Palace and its stone wall walking path are two minutes downhill, and the Seoul Museum of History and Cheonggyecheon stream are both within walking distance."
+  - q: What are SeMA's hours and is it open on Mondays?
+    a: >-
+      SeMA is closed every Monday. Tuesday to Thursday it's open 10am–8pm,
+      Friday until 9pm, and weekends 10am–7pm.
+  - q: How do I get to SeMA by subway?
+    a: >-
+      The nearest stations are City Hall (Line 1 or 2) and Seodaemun (Line 5),
+      both within a short walk of the museum on Deoksugung-gil in Jung District.
+  - q: When is SeMA least crowded?
+    a: >-
+      Weekday evenings between 8pm and 9pm are quietest. On weekends, avoid 1pm
+      to 5pm, when crowds peak; a morning visit right at 10am opening is calmer.
+  - q: How long should I plan to spend there?
+    a: 'Most visits run 1.5 to 2 hours, more if a major special exhibition is on.'
+  - q: What else is nearby?
+    a: >-
+      Deoksugung Palace and its stone wall walking path are two minutes
+      downhill, and the Seoul Museum of History and Cheonggyecheon stream are
+      both within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 Walk up Deoksugung-gil past the palace's grey stone wall and you'll hit a red-brick building that used to be the Gyeongseong District Court. That colonial-era facade is now the front door to SeMA, Seoul's main city-run art museum, and the contrast between the old courthouse shell and the white-cube galleries inside is part of what makes a visit here different from the private museums a few blocks away.

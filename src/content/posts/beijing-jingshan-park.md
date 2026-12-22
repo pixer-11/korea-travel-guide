@@ -3,7 +3,7 @@ title: 'Jingshan Park: Beijing Travel Guide (4.6★)'
 description: >-
   Jingshan Park sits directly north of the Forbidden City in Xicheng District,
   Beijing, and its central hill is the single best vantage point over the
-  palace's golden roofs. 4.6★ (1,527 reviews) — what visitors say, hours, and
+  palace's golden roofs. 4.6★ (1,631 reviews) — what visitors say, hours, and
   tips.
 country: China
 region: Beijing
@@ -32,7 +32,7 @@ place:
   name: Jingshan Park
   address: '44 Jing Shan Xi Jie, 景山 Xi Cheng Qu, Bei Jing Shi, China, 100009'
   rating: 4.6
-  userRatingsTotal: 1527
+  userRatingsTotal: 1631
   googleMapsUrl: >-
     https://maps.google.com/?cid=10760400281914008411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -108,7 +108,7 @@ faq:
       foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-22'
 ---
 Jingshan Park is an artificial hill built from the earth dug out to create the Forbidden City's moats, piled up directly behind the palace's north gate. That's the whole trick of the place: climb roughly 45 meters and the entire Forbidden City unrolls below in a straight axis of yellow roof tiles.
 

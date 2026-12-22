@@ -22,7 +22,7 @@ place:
   name: Mutianyu Great Wall Scenic Area Ticket Office
   address: 'CHM7+3JC, Mu Tian Yu Lu, Huai Rou Qu, Bei Jing Shi, China, 101406'
   rating: 4.8
-  userRatingsTotal: 1556
+  userRatingsTotal: 1713
   googleMapsUrl: >-
     https://maps.google.com/?cid=300229255227996312&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       once you're further along the wall itself.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 ---
 
 ## Why Mutianyu

@@ -21,7 +21,7 @@ place:
   name: Chill Beach Bar - Hạ Long
   address: 'Kỳ Quan, Bãi tắm, Bãi Cháy, Quảng Ninh 20000, Vietnam'
   rating: 4.9
-  userRatingsTotal: 4255
+  userRatingsTotal: 4279
   googleMapsUrl: >-
     https://maps.google.com/?cid=17628760481800184173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       village depart.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 ---
 
 ## Why Chill Beach Bar Stands Out

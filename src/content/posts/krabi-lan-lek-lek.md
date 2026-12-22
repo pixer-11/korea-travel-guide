@@ -23,7 +23,7 @@ place:
     25 ซอย Maharaj 10 Krabi, Tambon Pak Nam, Amphoe Mueang Krabi, Chang Wat
     Krabi 81000, Thailand
   rating: 4.8
-  userRatingsTotal: 1235
+  userRatingsTotal: 1420
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=13418514661214481673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -76,7 +76,7 @@ faq:
       early dinner around 5:30–6:30 PM.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 ---
 
 ## Why go

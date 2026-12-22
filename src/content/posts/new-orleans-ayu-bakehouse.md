@@ -3,7 +3,7 @@ title: 'Ayu Bakehouse: New Orleans Travel Guide (4.7★)'
 description: >-
   Ayu Bakehouse is a small Vietnamese-French bakery on Frenchmen Street in New
   Orleans, best known for laminated pastries with Southeast Asian twists — think
-  pandan croissants and kouign-amann. 4.7★ (892 reviews) — what visitors say,
+  pandan croissants and kouign-amann. 4.7★ (959 reviews) — what visitors say,
   hours, and tips.
 country: United States
 region: New Orleans
@@ -27,8 +27,8 @@ place:
   name: Ayu Bakehouse
   address: '801 Frenchmen St, New Orleans, LA 70117, USA'
   rating: 4.7
-  userRatingsTotal: 892
-  priceLevel: 2
+  userRatingsTotal: 959
+  priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=11232288343210321477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -89,7 +89,7 @@ faq:
       Both work, but there's limited seating, mostly a few outdoor tables. If
       you want to sit, arrive early on a weekday for the best shot at a spot.
 aiGenerated: true
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-22'
 ---
 
 ## Why Ayu Bakehouse is worth the detour

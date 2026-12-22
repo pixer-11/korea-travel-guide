@@ -1,59 +1,84 @@
 ---
-title: "Lama Temple: Beijing Travel Guide (4.7★)"
-description: "Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng, right by its own subway stop of the same name. 4.7★ (1,207 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Beijing"
-category: "attraction"
-pubDate: "2026-09-19T07:49:59.584Z"
+title: 'Lama Temple: Beijing Travel Guide (4.7★)'
+description: >-
+  Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng,
+  right by its own subway stop of the same name. 4.7★ (1,317 reviews) — what
+  visitors say, hours, and tips.
+country: China
+region: Beijing
+category: attraction
+pubDate: '2026-09-19T07:49:59.584Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/65618-Beijing-Lama-Temple_%2828098480603%29.jpg/1920px-65618-Beijing-Lama-Temple_%2828098480603%29.jpg"
-  credit: "Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:65618-Beijing-Lama-Temple_(28098480603).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/65618-Beijing-Lama-Temple_%2828098480603%29.jpg/1920px-65618-Beijing-Lama-Temple_%2828098480603%29.jpg
+  credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:65618-Beijing-Lama-Temple_(28098480603).jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/e/eb/Beijing%2C_Lama_Temple_%286169821757%29.jpg"
-    credit: "Photo: Arian Zwegers / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Beijing,_Lama_Temple_(6169821757).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/e/eb/Beijing%2C_Lama_Temple_%286169821757%29.jpg
+    credit: 'Photo: Arian Zwegers / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Beijing,_Lama_Temple_(6169821757).jpg
 place:
-  id: "ChIJxUzg_TRT8DUR0MslZbKzbF4"
-  name: "Lama Temple"
-  address: "12 Yong He Gong Da Jie, 国子监 Dong Cheng Qu, China, 100011"
+  id: ChIJxUzg_TRT8DUR0MslZbKzbF4
+  name: Lama Temple
+  address: '12 Yong He Gong Da Jie, 国子监 Dong Cheng Qu, China, 100011'
   rating: 4.7
-  userRatingsTotal: 1207
-  googleMapsUrl: "https://maps.google.com/?cid=6804010715832503248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1317
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6804010715832503248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 39.947671199999995
   lng: 116.4172902
-  phone: "+86 10 8419 1919"
+  phone: +86 10 8419 1919
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
 tags:
-  - "beijing"
-  - "historic site"
-quickAnswer: "Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng, right by its own subway stop of the same name. It's open daily 9am–5pm, and the calmest hours are right at opening or after 3:30pm, well before the closing rush. Budget 90 minutes to two hours to move through all five main halls without feeling rushed."
+  - beijing
+  - historic site
+quickAnswer: >-
+  Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng,
+  right by its own subway stop of the same name. It's open daily 9am–5pm, and
+  the calmest hours are right at opening or after 3:30pm, well before the
+  closing rush. Budget 90 minutes to two hours to move through all five main
+  halls without feeling rushed.
 faq:
-  - q: "How do I get to Lama Temple by subway?"
-    a: "Take Line 2 or Line 5 to Yonghegong Lama Temple station; an exit leads almost directly to the main entrance on Yonghegong Dajie."
-  - q: "How long should I spend at Lama Temple?"
-    a: "Plan on 90 minutes to two hours to walk through all five halls, including time to burn incense and look around the final pavilion."
-  - q: "What is the quietest time to visit?"
-    a: "Right at opening (9am) or after about 3:30pm tend to be calmer than midday, especially on weekends and around Chinese New Year."
-  - q: "What else is nearby worth seeing?"
-    a: "The Confucius Temple and Guozijian imperial academy sit directly across the street on the same hutong, and pair well with a Lama Temple visit."
-  - q: "Do I need to buy my own incense to burn?"
-    a: "No, incense sticks are available to buy near the entrance; visitors typically light three sticks at a time at the designated burners in each courtyard."
+  - q: How do I get to Lama Temple by subway?
+    a: >-
+      Take Line 2 or Line 5 to Yonghegong Lama Temple station; an exit leads
+      almost directly to the main entrance on Yonghegong Dajie.
+  - q: How long should I spend at Lama Temple?
+    a: >-
+      Plan on 90 minutes to two hours to walk through all five halls, including
+      time to burn incense and look around the final pavilion.
+  - q: What is the quietest time to visit?
+    a: >-
+      Right at opening (9am) or after about 3:30pm tend to be calmer than
+      midday, especially on weekends and around Chinese New Year.
+  - q: What else is nearby worth seeing?
+    a: >-
+      The Confucius Temple and Guozijian imperial academy sit directly across
+      the street on the same hutong, and pair well with a Lama Temple visit.
+  - q: Do I need to buy my own incense to burn?
+    a: >-
+      No, incense sticks are available to buy near the entrance; visitors
+      typically light three sticks at a time at the designated burners in each
+      courtyard.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 Yonghegong, known in English as the Lama Temple, is the largest and most complete Tibetan Buddhist monastery outside Tibet proper still functioning inside a major Chinese city. It began in 1694 as a residence for court officials, later became the boyhood home of the Yongzheng Emperor, and was converted to a lamasery in 1744. That imperial pedigree explains the yellow-glazed roof tiles, normally reserved for the palace, and the scale of the halls that follow one after another down a long north-south axis.
 

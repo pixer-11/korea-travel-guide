@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: beijing-lama-temple
-srcHash: '6bd8262184c6'
+srcHash: '40f17f5978cf'
 title: 'Templo de los Lamas: Guía de viaje de Pekín (4,7★)'
-description: 'El Templo de los Lamas (Yonghegong) se encuentra en Yonghegong Dajie, al noreste de Dongcheng, justo junto a la parada de metro que lleva su mismo nombre. 4,7★ (1.207 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Templo de los Lamas (Yonghegong) se encuentra en Yonghegong Dajie, al noreste de Dongcheng, justo junto a la parada de metro que lleva su mismo nombre. 4,7★ (1.317 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de los Lamas (Yonghegong) se encuentra en Yonghegong Dajie, al noreste de Dongcheng, justo junto a la parada de metro que lleva su mismo nombre. Abre todos los días de 9:00 a 17:00, y las horas más tranquilas son justo a la apertura o después de las 15:30, bastante antes de la avalancha del cierre. Conviene reservar entre 90 minutos y dos horas para recorrer los cinco salones principales sin sentirse apresurado.
 faq:
   - q: ¿Cómo se llega al Templo de los Lamas en metro?

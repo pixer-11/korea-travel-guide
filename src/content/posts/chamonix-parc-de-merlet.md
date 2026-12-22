@@ -31,10 +31,10 @@ place:
   name: Parc de Merlet
   address: '2495 Chem. de Merlet, 74310 Les Houches, France'
   rating: 4.6
-  userRatingsTotal: 4101
+  userRatingsTotal: 4134
   googleMapsUrl: >-
     https://maps.google.com/?cid=18100017859614573686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: 45.907368299999995
   lng: 6.8186984
   phone: +33 7 67 22 82 69
@@ -77,8 +77,8 @@ faq:
       Right at the 10am opening or in the last couple of hours before 6pm
       closing, before mid-morning tour groups arrive and after they've left.
 aiGenerated: true
-draft: false
-updatedDate: '2026-09-20'
+draft: true
+updatedDate: '2026-12-22'
 ---
 
 ## What you're actually visiting

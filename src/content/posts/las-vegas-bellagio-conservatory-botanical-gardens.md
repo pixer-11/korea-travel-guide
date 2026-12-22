@@ -4,7 +4,7 @@ description: >-
   The Bellagio Conservatory & Botanical Gardens sits just past the front lobby
   of the Bellagio on the Las Vegas Strip, and it's free and open 24 hours,
   though the display itself is only worth seeing during daylight or evening
-  hours when the skylights and lighting do their work. 4.8★ (41,791 reviews) —
+  hours when the skylights and lighting do their work. 4.8★ (42,531 reviews) —
   what visitors say, hours, and tips.
 country: United States
 region: Las Vegas
@@ -35,7 +35,7 @@ place:
   name: Bellagio Conservatory & Botanical Gardens
   address: 'Bellagio Hotel & Casino, 3600 S Las Vegas Blvd, Las Vegas, NV 89109, USA'
   rating: 4.8
-  userRatingsTotal: 41791
+  userRatingsTotal: 42531
   googleMapsUrl: >-
     https://maps.google.com/?cid=14338453221781181221&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -100,9 +100,9 @@ faq:
       walkway inside the Bellagio hotel, open to anyone passing through.
   - q: When is the quietest time to visit?
     a: >-
-      Between 7am and 9am, on both weekdays and weekends, based on typical
-      crowd patterns. After 11am on weekends it gets noticeably busier and stays
-      that way until around 11pm.
+      Between 7am and 9am, on both weekdays and weekends, based on typical crowd
+      patterns. After 11am on weekends it gets noticeably busier and stays that
+      way until around 11pm.
   - q: How long should I spend there?
     a: >-
       Most people walk through in 15 to 20 minutes. Give it closer to 30 minutes
@@ -120,7 +120,7 @@ faq:
       depends heavily on when you visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 ---
 
 You reach it by walking straight through the Bellagio's main lobby, past the reception desks, and the ceiling opens up into glass overhead as the air turns noticeably more humid. There's no ticket booth, no turnstile, just a wide marble walkway that curves through beds of living plants arranged like a stage set that changes four or five times a year.

@@ -1,45 +1,53 @@
 ---
-title: "Parc de l'Orangerie: Strasbourg Travel Guide (4.6★)"
-description: "Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the northeastern edge of the European quarter near the European Parliament. 4.6★ (19,712 reviews) — what visitors say, hours, and tips."
-country: "France"
-region: "Strasbourg"
-category: "attraction"
-pubDate: "2026-09-18T07:45:04.949Z"
+title: 'Parc de l''Orangerie: Strasbourg Travel Guide (4.6★)'
+description: >-
+  Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the
+  northeastern edge of the European quarter near the European Parliament. 4.6★
+  (19,899 reviews) — what visitors say, hours, and tips.
+country: France
+region: Strasbourg
+category: attraction
+pubDate: '2026-09-18T07:45:04.949Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Strasbourg_%28Bas-Rhin%29_-_Neustadt_-_Parc_de_l%27Orangerie_-_52314133303.jpg/3840px-Strasbourg_%28Bas-Rhin%29_-_Neustadt_-_Parc_de_l%27Orangerie_-_52314133303.jpg"
-  credit: "Photo: Morio60 / Wikimedia Commons (CC BY-SA 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Strasbourg_(Bas-Rhin)_-_Neustadt_-_Parc_de_l%27Orangerie_-_52314133303.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Strasbourg_%28Bas-Rhin%29_-_Neustadt_-_Parc_de_l%27Orangerie_-_52314133303.jpg/3840px-Strasbourg_%28Bas-Rhin%29_-_Neustadt_-_Parc_de_l%27Orangerie_-_52314133303.jpg
+  credit: 'Photo: Morio60 / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Strasbourg_(Bas-Rhin)_-_Neustadt_-_Parc_de_l%27Orangerie_-_52314133303.jpg
+  via: act
   focus:
     x: 50
-    y: 60
+    'y': 60
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Parc_de_l%27Orangerie_%40_Strasbourg_%2843800832460%29.jpg/3840px-Parc_de_l%27Orangerie_%40_Strasbourg_%2843800832460%29.jpg"
-    credit: "Photo: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Parc_de_l%27Orangerie_@_Strasbourg_(43800832460).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Parc_de_l%27Orangerie_%40_Strasbourg_%2843800832460%29.jpg/3840px-Parc_de_l%27Orangerie_%40_Strasbourg_%2843800832460%29.jpg
+    credit: 'Photo: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Parc_de_l%27Orangerie_@_Strasbourg_(43800832460).jpg
 place:
-  id: "ChIJVW-ecu7IlkcRkNNcjr7yPSE"
-  name: "Parc de l'Orangerie"
-  address: "Parc de l'Orangerie, 67000 Strasbourg, France"
+  id: ChIJVW-ecu7IlkcRkNNcjr7yPSE
+  name: Parc de l'Orangerie
+  address: 'Parc de l''Orangerie, 67000 Strasbourg, France'
   rating: 4.6
-  userRatingsTotal: 19712
-  googleMapsUrl: "https://maps.google.com/?cid=2395337477077128080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 19899
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2395337477077128080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 48.5925964
   lng: 7.7748085
-  phone: "+33 3 68 98 51 02"
+  phone: +33 3 68 98 51 02
   openingHours:
-    - "Monday: 7:00 AM – 8:00 PM"
-    - "Tuesday: 7:00 AM – 8:00 PM"
-    - "Wednesday: 7:00 AM – 8:00 PM"
-    - "Thursday: 7:00 AM – 8:00 PM"
-    - "Friday: 7:00 AM – 8:00 PM"
-    - "Saturday: 7:00 AM – 8:00 PM"
-    - "Sunday: 7:00 AM – 8:00 PM"
+    - 'Monday: 7:00 AM – 8:00 PM'
+    - 'Tuesday: 7:00 AM – 8:00 PM'
+    - 'Wednesday: 7:00 AM – 8:00 PM'
+    - 'Thursday: 7:00 AM – 8:00 PM'
+    - 'Friday: 7:00 AM – 8:00 PM'
+    - 'Saturday: 7:00 AM – 8:00 PM'
+    - 'Sunday: 7:00 AM – 8:00 PM'
   busyness:
-    updated: 2026-09-18
+    updated: 2026-09-18T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -57,24 +65,40 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_4553507937726a634e4e6b52636b6c49377563652d57564a496843"
+    venueId: ven_4553507937726a634e4e6b52636b6c49377563652d57564a496843
 tags:
-  - "strasbourg"
-  - "park"
-quickAnswer: "Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the northeastern edge of the European quarter near the European Parliament. It's open daily 7am to 8pm, and the calmest window is 7am–11am on both weekdays and weekends, before the 1pm–7pm weekend crush. Come for the storks, the boating lake, and the 17th-century layout, and budget 90 minutes to half a day."
+  - strasbourg
+  - park
+quickAnswer: >-
+  Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the
+  northeastern edge of the European quarter near the European Parliament. It's
+  open daily 7am to 8pm, and the calmest window is 7am–11am on both weekdays and
+  weekends, before the 1pm–7pm weekend crush. Come for the storks, the boating
+  lake, and the 17th-century layout, and budget 90 minutes to half a day.
 faq:
-  - q: "What are the opening hours for Parc de l'Orangerie?"
-    a: "Daily, 7am to 8pm, with no listed variation by day of the week."
-  - q: "When is the quietest time to visit?"
-    a: "Both weekdays and weekends are calmest from 7am to 11am. Weekend afternoons from 1pm to 7pm are the busiest, so avoid that window if you want space to yourself."
-  - q: "How do I get to Parc de l'Orangerie without a car?"
-    a: "Take Tram E or C to Droits de l'Homme, or Tram E to Parlement Européen. Both stops are a few minutes' walk from park entrances."
-  - q: "How long should I plan for a visit?"
-    a: "A quick loop around the lake takes under 30 minutes. Budget 90 minutes to see the storks, farm, and lake properly, or a half-day if you're combining it with the nearby European Parliament area."
-  - q: "Is there an entry fee?"
-    a: "No, the park itself is free to enter, including the small farm. Boat rentals on the lake and the terrace restaurant are paid extras."
+  - q: What are the opening hours for Parc de l'Orangerie?
+    a: 'Daily, 7am to 8pm, with no listed variation by day of the week.'
+  - q: When is the quietest time to visit?
+    a: >-
+      Both weekdays and weekends are calmest from 7am to 11am. Weekend
+      afternoons from 1pm to 7pm are the busiest, so avoid that window if you
+      want space to yourself.
+  - q: How do I get to Parc de l'Orangerie without a car?
+    a: >-
+      Take Tram E or C to Droits de l'Homme, or Tram E to Parlement Européen.
+      Both stops are a few minutes' walk from park entrances.
+  - q: How long should I plan for a visit?
+    a: >-
+      A quick loop around the lake takes under 30 minutes. Budget 90 minutes to
+      see the storks, farm, and lake properly, or a half-day if you're combining
+      it with the nearby European Parliament area.
+  - q: Is there an entry fee?
+    a: >-
+      No, the park itself is free to enter, including the small farm. Boat
+      rentals on the lake and the terrace restaurant are paid extras.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 ## What you're actually walking into

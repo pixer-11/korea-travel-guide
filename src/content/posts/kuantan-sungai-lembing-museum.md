@@ -1,60 +1,85 @@
 ---
-title: "Sungai Lembing Museum: Kuantan Travel Guide (4.2★)"
-description: "Sungai Lembing Museum sits on Jalan Muzium in the old mining town of Sungai Lembing, about 40 minutes inland from Kuantan. 4.2★ (1,441 reviews) — what visitors say, hours, and tips."
-country: "Malaysia"
-region: "Kuantan"
-category: "attraction"
-pubDate: "2026-09-19T07:42:59.784Z"
+title: 'Sungai Lembing Museum: Kuantan Travel Guide (4.2★)'
+description: >-
+  Sungai Lembing Museum sits on Jalan Muzium in the old mining town of Sungai
+  Lembing, about 40 minutes inland from Kuantan. 4.2★ (1,461 reviews) — what
+  visitors say, hours, and tips.
+country: Malaysia
+region: Kuantan
+category: attraction
+pubDate: '2026-09-19T07:42:59.784Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Sungai_Lembing_1.jpg/3840px-Sungai_Lembing_1.jpg"
-  credit: "Photo: Slleong / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Sungai_Lembing_1.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Sungai_Lembing_1.jpg/3840px-Sungai_Lembing_1.jpg
+  credit: 'Photo: Slleong / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Sungai_Lembing_1.jpg'
+  via: act
   focus:
     x: 50
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Sungai_Lembing_2.jpg/3840px-Sungai_Lembing_2.jpg"
-    credit: "Photo: Slleong / Wikimedia Commons (CC0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Sungai_Lembing_2.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Sungai_Lembing_2.jpg/3840px-Sungai_Lembing_2.jpg
+    credit: 'Photo: Slleong / Wikimedia Commons (CC0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Sungai_Lembing_2.jpg'
 place:
-  id: "ChIJt7ZlVQjDyDER6koKxyPbdp0"
-  name: "Sungai Lembing Museum"
-  address: "Jalan Muzium, Sungai Lembing, 26200 Sungai Lembing, Pahang, Malaysia"
+  id: ChIJt7ZlVQjDyDER6koKxyPbdp0
+  name: Sungai Lembing Museum
+  address: 'Jalan Muzium, Sungai Lembing, 26200 Sungai Lembing, Pahang, Malaysia'
   rating: 4.2
-  userRatingsTotal: 1441
-  googleMapsUrl: "https://maps.google.com/?cid=11346497257916222186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1461
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11346497257916222186&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 3.9138151999999997
   lng: 103.0322441
-  phone: "+60 9-541 2378"
+  phone: +60 9-541 2378
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
 tags:
-  - "kuantan"
-  - "museum"
-quickAnswer: "Sungai Lembing Museum sits on Jalan Muzium in the old mining town of Sungai Lembing, about 40 minutes inland from Kuantan. It's open daily from 9am to 5pm, and an hour is enough to see the whole building. Go on a weekday morning if you want the galleries to yourself, since this is a well-known stop for weekend day-trippers from Kuantan."
+  - kuantan
+  - museum
+quickAnswer: >-
+  Sungai Lembing Museum sits on Jalan Muzium in the old mining town of Sungai
+  Lembing, about 40 minutes inland from Kuantan. It's open daily from 9am to
+  5pm, and an hour is enough to see the whole building. Go on a weekday morning
+  if you want the galleries to yourself, since this is a well-known stop for
+  weekend day-trippers from Kuantan.
 faq:
-  - q: "How much time should I budget for Sungai Lembing Museum?"
-    a: "Around 45 minutes to an hour covers both floors comfortably; it's a compact museum, not a half-day attraction."
-  - q: "What are the opening hours?"
-    a: "It's open daily, including weekends, from 9:00 AM to 5:00 PM, with no midweek closure."
-  - q: "How do I get to Sungai Lembing Museum from Kuantan?"
-    a: "It's about 42km inland from Kuantan city, roughly a 40-50 minute drive. There's no direct rail or scheduled bus, so most visitors drive, rent a scooter, or join a van tour."
-  - q: "When is the quietest time to visit?"
-    a: "Weekday mornings are calmest. As a well-known stop on the Kuantan day-trip circuit, weekends see more bus groups, so arriving right at 9am opening on any day helps you beat the crowds."
-  - q: "What else is nearby worth combining with the museum?"
-    a: "Panorama Hill (best at sunrise, before the museum opens), the Sungai Lembing suspension bridge, and old coffee shops along the main street all sit within easy walking or short driving distance."
+  - q: How much time should I budget for Sungai Lembing Museum?
+    a: >-
+      Around 45 minutes to an hour covers both floors comfortably; it's a
+      compact museum, not a half-day attraction.
+  - q: What are the opening hours?
+    a: >-
+      It's open daily, including weekends, from 9:00 AM to 5:00 PM, with no
+      midweek closure.
+  - q: How do I get to Sungai Lembing Museum from Kuantan?
+    a: >-
+      It's about 42km inland from Kuantan city, roughly a 40-50 minute drive.
+      There's no direct rail or scheduled bus, so most visitors drive, rent a
+      scooter, or join a van tour.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekday mornings are calmest. As a well-known stop on the Kuantan day-trip
+      circuit, weekends see more bus groups, so arriving right at 9am opening on
+      any day helps you beat the crowds.
+  - q: What else is nearby worth combining with the museum?
+    a: >-
+      Panorama Hill (best at sunrise, before the museum opens), the Sungai
+      Lembing suspension bridge, and old coffee shops along the main street all
+      sit within easy walking or short driving distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 Sungai Lembing was once the biggest tin-mining town in the British Empire, and this museum is the reason that fact survives at all. The building itself was the mine's administrative office, a colonial-era timber and brick structure that the state government converted into a museum after the last mine shut down in the 1990s. Walking up to it, you're looking at the physical headquarters of an industry that shaped this entire valley for over a century.

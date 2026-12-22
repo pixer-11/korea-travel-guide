@@ -1,39 +1,47 @@
 ---
-title: "Wan Chai Temporary Promenade: Travel Guide (4.2★)"
-description: "The Wan Chai Temporary Promenade is a waterfront walkway behind the Hong Kong Convention and Exhibition Centre in Wan Chai, open 24 hours with no admission fee. 4.2★ (542 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Wan Chai"
-category: "attraction"
-pubDate: "2026-09-18T07:39:31.439Z"
+title: 'Wan Chai Temporary Promenade: Travel Guide (4.2★)'
+description: >-
+  The Wan Chai Temporary Promenade is a waterfront walkway behind the Hong Kong
+  Convention and Exhibition Centre in Wan Chai, open 24 hours with no admission
+  fee. 4.2★ (548 reviews) — what visitors say, hours, and tips.
+country: Hong Kong
+region: Wan Chai
+category: attraction
+pubDate: '2026-09-18T07:39:31.439Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Wan_Chai_Temporary_Promenade_2009.jpg/1920px-Wan_Chai_Temporary_Promenade_2009.jpg"
-  credit: "Photo: WiNG / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Wan_Chai_Temporary_Promenade_2009.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Wan_Chai_Temporary_Promenade_2009.jpg/1920px-Wan_Chai_Temporary_Promenade_2009.jpg
+  credit: 'Photo: WiNG / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Wan_Chai_Temporary_Promenade_2009.jpg
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 place:
-  id: "ChIJ7UTaLlgABDQRzCVPt5v5gQM"
-  name: "Wan Chai Temporary Promenade"
-  address: "Hong Kong Convention And Exhibition Centre, Expo Dr, Wan Chai, Hong Kong Island, Hong Kong"
+  id: ChIJ7UTaLlgABDQRzCVPt5v5gQM
+  name: Wan Chai Temporary Promenade
+  address: >-
+    Hong Kong Convention And Exhibition Centre, Expo Dr, Wan Chai, Hong Kong
+    Island, Hong Kong
   rating: 4.2
-  userRatingsTotal: 542
-  googleMapsUrl: "https://maps.google.com/?cid=252757501300123084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 548
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=252757501300123084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.282856
   lng: 114.17917999999999
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-18
+    updated: 2026-09-18T00:00:00.000Z
     weekdayQuiet:
       - 7
     weekdayBusy:
@@ -55,24 +63,44 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_4d5167357635745056437a5251444241676c4c615455374a496843"
+    venueId: ven_4d5167357635745056437a5251444241676c4c615455374a496843
 tags:
-  - "wan chai"
-  - "park"
-quickAnswer: "The Wan Chai Temporary Promenade is a waterfront walkway behind the Hong Kong Convention and Exhibition Centre in Wan Chai, open 24 hours with no admission fee. It's quietest on weekdays from 7am to 8am and on weekends from 7am to noon, so aim for a morning walk if you want the harbour views without crowds. Budget 30 to 60 minutes for a stroll, longer if you bring a bike or just want to sit and watch the ferries cross to Kowloon."
+  - wan chai
+  - park
+quickAnswer: >-
+  The Wan Chai Temporary Promenade is a waterfront walkway behind the Hong Kong
+  Convention and Exhibition Centre in Wan Chai, open 24 hours with no admission
+  fee. It's quietest on weekdays from 7am to 8am and on weekends from 7am to
+  noon, so aim for a morning walk if you want the harbour views without crowds.
+  Budget 30 to 60 minutes for a stroll, longer if you bring a bike or just want
+  to sit and watch the ferries cross to Kowloon.
 faq:
-  - q: "Is there an entrance fee for the Wan Chai Temporary Promenade?"
-    a: "No, it's a free public waterfront walkway with no gates or ticket booths, open 24 hours every day."
-  - q: "What's the quietest time to visit?"
-    a: "Weekdays it's calmest from 7am to 8am; on weekends the quiet window runs much longer, from 7am to around noon. Avoid weekend afternoons between 2pm and 6pm, when it's busiest."
-  - q: "How do I get to the promenade by MTR?"
-    a: "Take the Island Line to Wan Chai Station, leave via Exit A5, and follow the elevated walkway system toward the Hong Kong Convention and Exhibition Centre, then down to the waterfront."
-  - q: "How long should I plan to spend here?"
-    a: "Most visitors spend 30 to 60 minutes walking the stretch; longer if you're cycling, watching the evening light show, or continuing on to the Central and Admiralty waterfront."
-  - q: "Is there food or drink available along the promenade?"
-    a: "No vendors or kiosks line the walkway itself, so bring your own water or snacks, especially if you're visiting late at night."
+  - q: Is there an entrance fee for the Wan Chai Temporary Promenade?
+    a: >-
+      No, it's a free public waterfront walkway with no gates or ticket booths,
+      open 24 hours every day.
+  - q: What's the quietest time to visit?
+    a: >-
+      Weekdays it's calmest from 7am to 8am; on weekends the quiet window runs
+      much longer, from 7am to around noon. Avoid weekend afternoons between 2pm
+      and 6pm, when it's busiest.
+  - q: How do I get to the promenade by MTR?
+    a: >-
+      Take the Island Line to Wan Chai Station, leave via Exit A5, and follow
+      the elevated walkway system toward the Hong Kong Convention and Exhibition
+      Centre, then down to the waterfront.
+  - q: How long should I plan to spend here?
+    a: >-
+      Most visitors spend 30 to 60 minutes walking the stretch; longer if you're
+      cycling, watching the evening light show, or continuing on to the Central
+      and Admiralty waterfront.
+  - q: Is there food or drink available along the promenade?
+    a: >-
+      No vendors or kiosks line the walkway itself, so bring your own water or
+      snacks, especially if you're visiting late at night.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 Most visitors to Wan Chai head straight for the Convention Centre's golden bauhinia statue and miss the strip of waterfront directly behind it. That's the Temporary Promenade: a paved harbourside walkway running along the water's edge on the Wan Chai side of Victoria Harbour, built as an interim public space while longer-term waterfront development continues around it.

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: kuantan-sungai-lembing-museum
-srcHash: 'a7f1fb716d07'
+srcHash: '9611f688def0'
 title: 丛林岭矿业博物馆：关丹旅行指南（4.2星）
-description: 丛林岭矿业博物馆坐落于丛林岭（Sungai Lembing）老矿镇的博物馆路（Jalan Muzium）上，从关丹驱车向内陆行驶约40分钟即可到达。4.2星（1,441条评价）——游客怎么说、开放时间与实用建议，一文详解。
+description: 丛林岭矿业博物馆坐落于丛林岭（Sungai Lembing）老矿镇的博物馆路（Jalan Muzium）上，从关丹驱车向内陆行驶约40分钟即可到达。4.2星（1,461条评价）——游客怎么说、开放时间与实用建议，一文详解。
 quickAnswer: 丛林岭矿业博物馆位于丛林岭老矿镇的博物馆路（Jalan Muzium），从关丹向内陆驱车约40分钟可达。博物馆每天9:00至17:00开放，一小时足以逛完整栋建筑。由于这里是关丹周末一日游的热门打卡地，若想独享清净的展厅，建议选平日上午前往。
 faq:
   - q: 参观丛林岭矿业博物馆大概需要多长时间？

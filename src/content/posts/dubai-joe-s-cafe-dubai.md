@@ -23,7 +23,7 @@ place:
     fashion Avenue First Floor, Dubai Mall Star Atrium - Gate 6 - Burj Khalifa -
     Downtown Dubai - Dubai - United Arab Emirates
   rating: 4.9
-  userRatingsTotal: 25554
+  userRatingsTotal: 26074
   googleMapsUrl: >-
     https://maps.google.com/?cid=14552443101330054328&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -106,7 +106,7 @@ faq:
       easy to combine the café with sightseeing.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 ---
 
 ## Why go

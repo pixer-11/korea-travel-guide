@@ -19,7 +19,7 @@ place:
   name: Jongdal Port (Udo Ferry)
   address: '484-7 Jongdal-ri, Gujwa-eup, Cheju, Jeju-do, South Korea'
   rating: 4.2
-  userRatingsTotal: 462
+  userRatingsTotal: 466
   googleMapsUrl: >-
     https://maps.google.com/?cid=4745739473833212870&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -73,7 +73,7 @@ faq:
       delayed or canceled in rough weather, particularly in winter.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 country: South Korea
 ---
 

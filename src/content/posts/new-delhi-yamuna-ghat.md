@@ -3,7 +3,7 @@ title: 'Yamuna Ghat: New Delhi Travel Guide (4.1★)'
 description: >-
   Yamuna Ghat, near Kashmere Gate, is the riverside staircase where Delhi comes
   to feed thousands of migratory seagulls at sunrise and where priests perform
-  daily aarti along the water. 4.1★ (5,874 reviews) — what visitors say, hours,
+  daily aarti along the water. 4.1★ (6,027 reviews) — what visitors say, hours,
   and tips.
 country: India
 region: New Delhi
@@ -24,7 +24,7 @@ place:
   name: Yamuna Ghat
   address: 'Kashmere Gate, New Delhi, Delhi, 110006, India'
   rating: 4.1
-  userRatingsTotal: 5874
+  userRatingsTotal: 6027
   googleMapsUrl: >-
     https://maps.google.com/?cid=3056067622194267448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       seagull spectacle and religious ceremonies, not for the water quality.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-22'
 ---
 ## Why go
 

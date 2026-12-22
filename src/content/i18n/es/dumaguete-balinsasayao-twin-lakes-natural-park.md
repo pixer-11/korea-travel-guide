@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: dumaguete-balinsasayao-twin-lakes-natural-park
-srcHash: '6cdc7c216f9d'
+srcHash: 'f32f2816b35d'
 title: 'Parque Natural de los Lagos Gemelos de Balinsasayao: Guía de Viaje de Dumaguete'
-description: 'El Parque Natural de los Lagos Gemelos de Balinsasayao, en las montañas sobre Sibulan cerca de Dumaguete, abre todos los días de 8:00 a 16:00, y todavía es lo bastante tranquilo como para no tener que pelear por espacio en los miradores. 4.5★ (586 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Parque Natural de los Lagos Gemelos de Balinsasayao, en las montañas sobre Sibulan cerca de Dumaguete, abre todos los días de 8:00 a 16:00, y todavía es lo bastante tranquilo como para no tener que pelear por espacio en los miradores. 4.5★ (603 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque Natural de los Lagos Gemelos de Balinsasayao, en las montañas sobre Sibulan cerca de Dumaguete, abre todos los días de 8:00 a 16:00, y todavía es lo bastante tranquilo como para no tener que pelear por espacio en los miradores. Calcula medio día: la entrada al parque se alcanza tras un trayecto en habal-habal por un camino lleno de baches desde la carretera principal, y después hay que bajar por una pendiente empinada hasta el propio Lago Balinsasayao. Si puedes, ve un día de semana por la mañana, ya que las nubes suelen aparecer a primera hora de la tarde y la subida de vuelta bajo la lluvia no es nada agradable.'
 faq:
   - q: ¿Cómo se llega a los Lagos Gemelos de Balinsasayao desde Dumaguete?

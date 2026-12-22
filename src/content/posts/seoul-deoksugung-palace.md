@@ -1,44 +1,51 @@
 ---
-title: "Deoksugung Palace: Seoul Travel Guide (4.6★)"
-description: "Deoksugung Palace sits on Sejong-daero in Jung District, Seoul, right across from City Hall, and it's open 9am–9pm every day except Monday. 4.6★ (20,420 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Seoul"
-category: "attraction"
-pubDate: "2026-09-19T07:38:03.594Z"
+title: 'Deoksugung Palace: Seoul Travel Guide (4.6★)'
+description: >-
+  Deoksugung Palace sits on Sejong-daero in Jung District, Seoul, right across
+  from City Hall, and it's open 9am–9pm every day except Monday. 4.6★ (20,656
+  reviews) — what visitors say, hours, and tips.
+country: South Korea
+region: Seoul
+category: attraction
+pubDate: '2026-09-19T07:38:03.594Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg/1920px-%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg"
-  credit: "Photo: 문화재청 / Wikimedia Commons (KOGL Type 1)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_(2013).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg/1920px-%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg
+  credit: 'Photo: 문화재청 / Wikimedia Commons (KOGL Type 1)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_(2013).jpg
   focus:
     x: 55
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Deoksugung_Palace_Throne_Room.jpg/3840px-Deoksugung_Palace_Throne_Room.jpg"
-    credit: "Photo: Huntsmanleader / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Deoksugung_Palace_Throne_Room.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Deoksugung_Palace_Throne_Room.jpg/3840px-Deoksugung_Palace_Throne_Room.jpg
+    credit: 'Photo: Huntsmanleader / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Deoksugung_Palace_Throne_Room.jpg'
 place:
-  id: "ChIJMcWZMY2ifDUR2NLv8F3Togc"
-  name: "Deoksugung Palace"
-  address: "South Korea, Seoul, Jung District, Sejong-daero, 99 덕수궁"
+  id: ChIJMcWZMY2ifDUR2NLv8F3Togc
+  name: Deoksugung Palace
+  address: 'South Korea, Seoul, Jung District, Sejong-daero, 99 덕수궁'
   rating: 4.6
-  userRatingsTotal: 20420
-  googleMapsUrl: "https://maps.google.com/?cid=550234504920290008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 20656
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=550234504920290008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.5658862
   lng: 126.97490169999999
-  phone: "+82 2-771-9951"
+  phone: +82 2-771-9951
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 9:00 PM"
-    - "Wednesday: 9:00 AM – 9:00 PM"
-    - "Thursday: 9:00 AM – 9:00 PM"
-    - "Friday: 9:00 AM – 9:00 PM"
-    - "Saturday: 9:00 AM – 9:00 PM"
-    - "Sunday: 9:00 AM – 9:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 9:00 PM'
+    - 'Wednesday: 9:00 AM – 9:00 PM'
+    - 'Thursday: 9:00 AM – 9:00 PM'
+    - 'Friday: 9:00 AM – 9:00 PM'
+    - 'Saturday: 9:00 AM – 9:00 PM'
+    - 'Sunday: 9:00 AM – 9:00 PM'
   busyness:
-    updated: 2026-09-19
+    updated: 2026-09-19T00:00:00.000Z
     weekdayBusy:
       - 13
       - 14
@@ -52,24 +59,38 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_63676f54334638764c4e32525544666932594d5a57634d4a496843"
+    venueId: ven_63676f54334638764c4e32525544666932594d5a57634d4a496843
 tags:
-  - "seoul"
-  - "historic site"
-quickAnswer: "Deoksugung Palace sits on Sejong-daero in Jung District, Seoul, right across from City Hall, and it's open 9am–9pm every day except Monday. Go for the Changing of the Royal Guard ceremony at the Daehanmun Gate, then walk the stone wall path along Deoksugung-gil. Weekends from 11am to 8pm draw the heaviest crowds, so an early weekday visit or a late-afternoon one is calmer."
+  - seoul
+  - historic site
+quickAnswer: >-
+  Deoksugung Palace sits on Sejong-daero in Jung District, Seoul, right across
+  from City Hall, and it's open 9am–9pm every day except Monday. Go for the
+  Changing of the Royal Guard ceremony at the Daehanmun Gate, then walk the
+  stone wall path along Deoksugung-gil. Weekends from 11am to 8pm draw the
+  heaviest crowds, so an early weekday visit or a late-afternoon one is calmer.
 faq:
-  - q: "What are Deoksugung Palace's opening hours?"
-    a: "9am to 9pm Tuesday through Sunday. It's closed all day Monday."
-  - q: "When is the Changing of the Royal Guard ceremony?"
-    a: "It runs multiple times daily at Daehanmun Gate; check the schedule board at the gate since exact times vary by season."
-  - q: "How do I get to Deoksugung Palace?"
-    a: "Take Seoul City Hall Station (Line 1 or 2), Exit 2. The palace entrance faces Seoul City Hall across Sejong-daero."
-  - q: "When should I go to avoid crowds?"
-    a: "Weekends from 11am to 8pm are busiest. Arrive at opening (9am) or after 7pm for a quieter visit."
-  - q: "How long should I plan for the visit?"
-    a: "About two hours covers the main halls, Seokjojeon, and a walk along the Stone Wall Road."
+  - q: What are Deoksugung Palace's opening hours?
+    a: 9am to 9pm Tuesday through Sunday. It's closed all day Monday.
+  - q: When is the Changing of the Royal Guard ceremony?
+    a: >-
+      It runs multiple times daily at Daehanmun Gate; check the schedule board
+      at the gate since exact times vary by season.
+  - q: How do I get to Deoksugung Palace?
+    a: >-
+      Take Seoul City Hall Station (Line 1 or 2), Exit 2. The palace entrance
+      faces Seoul City Hall across Sejong-daero.
+  - q: When should I go to avoid crowds?
+    a: >-
+      Weekends from 11am to 8pm are busiest. Arrive at opening (9am) or after
+      7pm for a quieter visit.
+  - q: How long should I plan for the visit?
+    a: >-
+      About two hours covers the main halls, Seokjojeon, and a walk along the
+      Stone Wall Road.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 ## Why this palace stands out

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seoul-deoksugung-palace
-srcHash: 'e44b1a79a4c4'
+srcHash: 'c98ccde98f82'
 title: 'Palacio Deoksugung: Guía de viaje de Seúl (4.6★)'
-description: 'El Palacio Deoksugung se encuentra en Sejong-daero, en el distrito de Jung, Seúl, justo enfrente del Ayuntamiento, y abre de 9:00 a 21:00 todos los días excepto los lunes. 4.6★ (20.420 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Palacio Deoksugung se encuentra en Sejong-daero, en el distrito de Jung, Seúl, justo enfrente del Ayuntamiento, y abre de 9:00 a 21:00 todos los días excepto los lunes. 4.6★ (20.656 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Deoksugung se encuentra en Sejong-daero, en el distrito de Jung, Seúl, justo enfrente del Ayuntamiento, y abre de 9:00 a 21:00 todos los días excepto los lunes. Conviene acudir a la ceremonia del Cambio de la Guardia Real en la puerta Daehanmun y luego pasear por el camino junto al muro de piedra en Deoksugung-gil. Los fines de semana, entre las 11:00 y las 20:00, se concentra la mayor afluencia, así que una visita temprana entre semana o a última hora de la tarde resulta más tranquila.
 faq:
   - q: ¿Cuál es el horario de apertura del Palacio Deoksugung?

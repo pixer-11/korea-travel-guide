@@ -1,60 +1,93 @@
 ---
-title: "Wat Si Chum: Sukhothai Travel Guide (4.8★)"
-description: "Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the main walled city, and it's open daily from 7:30 AM to 5:00 PM. 4.8★ (5,126 reviews) — what visitors say, hours, and tips."
-country: "Thailand"
-region: "Sukhothai"
-category: "attraction"
-pubDate: "2026-09-18T07:41:03.905Z"
+title: 'Wat Si Chum: Sukhothai Travel Guide (4.8★)'
+description: >-
+  Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the
+  main walled city, and it's open daily from 7:30 AM to 5:00 PM. 4.8★ (5,347
+  reviews) — what visitors say, hours, and tips.
+country: Thailand
+region: Sukhothai
+category: attraction
+pubDate: '2026-09-18T07:41:03.905Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sukhothai_-_Wat_Si_Chum_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2_%282025%29_-_img_06.jpg/3840px-Sukhothai_-_Wat_Si_Chum_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2_%282025%29_-_img_06.jpg"
-  credit: "Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Sukhothai_-_Wat_Si_Chum_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2_(2025)_-_img_06.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sukhothai_-_Wat_Si_Chum_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2_%282025%29_-_img_06.jpg/3840px-Sukhothai_-_Wat_Si_Chum_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2_%282025%29_-_img_06.jpg
+  credit: 'Photo: Chainwit. / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Sukhothai_-_Wat_Si_Chum_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%8A%E0%B8%B8%E0%B8%A1_%E0%B8%AA%E0%B8%B8%E0%B9%82%E0%B8%82%E0%B8%97%E0%B8%B1%E0%B8%A2_(2025)_-_img_06.jpg
+  via: act
   focus:
     x: 65
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wat_Si_Chum_Sukhothai_Thailand_02.jpg/3840px-Wat_Si_Chum_Sukhothai_Thailand_02.jpg"
-    credit: "Photo: Philip Nalangan / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_Sukhothai_Thailand_02.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Wat_Si_Chum_Sukhothai_Thailand_02.jpg/3840px-Wat_Si_Chum_Sukhothai_Thailand_02.jpg
+    credit: 'Photo: Philip Nalangan / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Wat_Si_Chum_Sukhothai_Thailand_02.jpg
 place:
-  id: "ChIJFeIFU0RY3jARj5TF1Vcd-aM"
-  name: "Wat Si Chum"
-  address: "2MGV+R7F, Mueang Kao, Mueang Sukhothai District, Sukhothai 64210, Thailand"
+  id: ChIJFeIFU0RY3jARj5TF1Vcd-aM
+  name: Wat Si Chum
+  address: '2MGV+R7F, Mueang Kao, Mueang Sukhothai District, Sukhothai 64210, Thailand'
   rating: 4.8
-  userRatingsTotal: 5126
-  googleMapsUrl: "https://maps.google.com/?cid=11815507360469062799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 5347
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=11815507360469062799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 17.0268355
   lng: 99.693192
-  phone: "+66 55 697 310"
+  phone: +66 55 697 310
   openingHours:
-    - "Monday: 7:30 AM – 5:00 PM"
-    - "Tuesday: 7:30 AM – 5:00 PM"
-    - "Wednesday: 7:30 AM – 5:00 PM"
-    - "Thursday: 7:30 AM – 5:00 PM"
-    - "Friday: 7:30 AM – 5:00 PM"
-    - "Saturday: 7:30 AM – 5:00 PM"
-    - "Sunday: 7:30 AM – 5:00 PM"
+    - 'Monday: 7:30 AM – 5:00 PM'
+    - 'Tuesday: 7:30 AM – 5:00 PM'
+    - 'Wednesday: 7:30 AM – 5:00 PM'
+    - 'Thursday: 7:30 AM – 5:00 PM'
+    - 'Friday: 7:30 AM – 5:00 PM'
+    - 'Saturday: 7:30 AM – 5:00 PM'
+    - 'Sunday: 7:30 AM – 5:00 PM'
 tags:
-  - "sukhothai"
-  - "historic site"
-quickAnswer: "Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the main walled city, and it's open daily from 7:30 AM to 5:00 PM. Come for the 49-foot seated Buddha, Phra Achana, wedged inside a roofless stone mondop with a narrow slit for viewing its face from outside. Since it's a very popular stop on the park's north loop, aim for early morning or late afternoon to avoid tour groups clustering at midday."
+  - sukhothai
+  - historic site
+quickAnswer: >-
+  Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the
+  main walled city, and it's open daily from 7:30 AM to 5:00 PM. Come for the
+  49-foot seated Buddha, Phra Achana, wedged inside a roofless stone mondop with
+  a narrow slit for viewing its face from outside. Since it's a very popular
+  stop on the park's north loop, aim for early morning or late afternoon to
+  avoid tour groups clustering at midday.
 faq:
-  - q: "What are the opening hours for Wat Si Chum?"
-    a: "Daily from 7:30 AM to 5:00 PM, with no variation by day of the week according to current listed hours. Confirm before visiting since park hours can shift seasonally."
-  - q: "How do I get to Wat Si Chum from the main Sukhothai Historical Park entrance?"
-    a: "It's in the park's north zone, about 15-20 minutes by rented bicycle or via the park's tram loop from the central Wat Mahathat area. A tuk-tuk or taxi round trip covering the north zone temples together is also common."
-  - q: "What is the famous feature inside Wat Si Chum?"
-    a: "A 49-foot seated Buddha, Phra Achana, housed inside a roofless stone mondop. A narrow slot in the front wall frames the statue's face and hands, making it the park's most photographed view."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Arrive close to the 7:30 AM opening, before tour buses reach the north zone. Late afternoon, around 4pm, also thins out as groups shift toward sunset viewing at Wat Mahathat. Midday brings the heaviest bus traffic and flattest light."
-  - q: "How long should I spend at Wat Si Chum?"
-    a: "Twenty to thirty minutes is enough for the site itself, longer if you're waiting for a clear shot through the slot. Pair it with nearby Wat Phra Phai Luang to make the trip to the north zone worthwhile."
+  - q: What are the opening hours for Wat Si Chum?
+    a: >-
+      Daily from 7:30 AM to 5:00 PM, with no variation by day of the week
+      according to current listed hours. Confirm before visiting since park
+      hours can shift seasonally.
+  - q: >-
+      How do I get to Wat Si Chum from the main Sukhothai Historical Park
+      entrance?
+    a: >-
+      It's in the park's north zone, about 15-20 minutes by rented bicycle or
+      via the park's tram loop from the central Wat Mahathat area. A tuk-tuk or
+      taxi round trip covering the north zone temples together is also common.
+  - q: What is the famous feature inside Wat Si Chum?
+    a: >-
+      A 49-foot seated Buddha, Phra Achana, housed inside a roofless stone
+      mondop. A narrow slot in the front wall frames the statue's face and
+      hands, making it the park's most photographed view.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Arrive close to the 7:30 AM opening, before tour buses reach the north
+      zone. Late afternoon, around 4pm, also thins out as groups shift toward
+      sunset viewing at Wat Mahathat. Midday brings the heaviest bus traffic and
+      flattest light.
+  - q: How long should I spend at Wat Si Chum?
+    a: >-
+      Twenty to thirty minutes is enough for the site itself, longer if you're
+      waiting for a clear shot through the slot. Pair it with nearby Wat Phra
+      Phai Luang to make the trip to the north zone worthwhile.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 Most of Sukhothai's temples give you the whole Buddha at once. Wat Si Chum makes you work for it: a slot in a wall, a shaft of light, then gilded fingers and a face that's fifteen stories of stone looking straight back down at you.

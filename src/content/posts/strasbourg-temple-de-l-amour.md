@@ -1,60 +1,87 @@
 ---
-title: "Temple de l'Amour: Strasbourg Travel Guide"
-description: "Temple de l'Amour is a small neoclassical folly tucked inside the Parc de l'Orangerie in Strasbourg, open around the clock with no ticket or gate."
-country: "France"
-region: "Strasbourg"
-category: "attraction"
-pubDate: "2026-09-18T07:42:18.836Z"
+title: 'Temple de l''Amour: Strasbourg Travel Guide'
+description: >-
+  Temple de l'Amour is a small neoclassical folly tucked inside the Parc de
+  l'Orangerie in Strasbourg, open around the clock with no ticket or gate.
+country: France
+region: Strasbourg
+category: attraction
+pubDate: '2026-09-18T07:42:18.836Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Temple_de_l%27amour_de_l%27Orangerie_%2841587313605%29.jpg/3840px-Temple_de_l%27amour_de_l%27Orangerie_%2841587313605%29.jpg"
-  credit: "Photo: Valentin R. from France / Wikimedia Commons (CC0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Temple_de_l%27amour_de_l%27Orangerie_(41587313605).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Temple_de_l%27amour_de_l%27Orangerie_%2841587313605%29.jpg/3840px-Temple_de_l%27amour_de_l%27Orangerie_%2841587313605%29.jpg
+  credit: 'Photo: Valentin R. from France / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Temple_de_l%27amour_de_l%27Orangerie_(41587313605).jpg
+  via: act
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Strasbourg%2C_temple_de_lamour_au_Parc_de_lOrangerie.jpg/3840px-Strasbourg%2C_temple_de_lamour_au_Parc_de_lOrangerie.jpg"
-    credit: "Photo: Nicolas Raynaud / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Strasbourg,_temple_de_lamour_au_Parc_de_lOrangerie.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Strasbourg%2C_temple_de_lamour_au_Parc_de_lOrangerie.jpg/3840px-Strasbourg%2C_temple_de_lamour_au_Parc_de_lOrangerie.jpg
+    credit: 'Photo: Nicolas Raynaud / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Strasbourg,_temple_de_lamour_au_Parc_de_lOrangerie.jpg
 place:
-  id: "ChIJ0VRwdmLJlkcRWaNrp2poSmU"
-  name: "Temple de l'Amour"
-  address: "67000 Strasbourg, France"
+  id: ChIJ0VRwdmLJlkcRWaNrp2poSmU
+  name: Temple de l'Amour
+  address: '67000 Strasbourg, France'
   rating: 4.7
-  userRatingsTotal: 70
-  googleMapsUrl: "https://maps.google.com/?cid=7298760953391981401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 77
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7298760953391981401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 48.5896889
   lng: 7.778905399999999
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
-  phone: '+33 3 68 98 50 00'
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
+  phone: +33 3 68 98 50 00
 tags:
-  - "strasbourg"
-  - "historic site"
-quickAnswer: "Temple de l'Amour is a small neoclassical folly tucked inside the Parc de l'Orangerie in Strasbourg, open around the clock with no ticket or gate. It's an under-the-radar stop best paired with a longer walk through the park rather than a destination on its own, and you can turn up any time of day since there's no set schedule to work around. Give it five to ten quiet minutes, more if you bring a book to the benches nearby."
+  - strasbourg
+  - historic site
+quickAnswer: >-
+  Temple de l'Amour is a small neoclassical folly tucked inside the Parc de
+  l'Orangerie in Strasbourg, open around the clock with no ticket or gate. It's
+  an under-the-radar stop best paired with a longer walk through the park rather
+  than a destination on its own, and you can turn up any time of day since
+  there's no set schedule to work around. Give it five to ten quiet minutes,
+  more if you bring a book to the benches nearby.
 faq:
-  - q: "Is there an entrance fee for the Temple de l'Amour?"
-    a: "No. It sits inside the Parc de l'Orangerie, which is a free public park with no gate or ticket for the temple itself."
-  - q: "What are the opening hours?"
-    a: "The park and the temple are accessible 24 hours a day, every day. In practice, daylight hours are best since the interior paths have no lighting."
-  - q: "How do I get to the Parc de l'Orangerie?"
-    a: "It's northeast of central Strasbourg, reachable by tram or a roughly 20-30 minute walk from the cathedral area. Check current tram routes before you go, as lines change."
-  - q: "How long should I spend at the Temple de l'Amour?"
-    a: "The structure itself takes five to ten minutes, but it's best enjoyed as part of a longer, hour-plus walk through the wider Orangerie park."
-  - q: "Is it easy to find inside the park?"
-    a: "Not immediately. It's away from the main paths near the stork enclosures and lake, so bring a park map or expect to wander a bit through the wooded interior."
+  - q: Is there an entrance fee for the Temple de l'Amour?
+    a: >-
+      No. It sits inside the Parc de l'Orangerie, which is a free public park
+      with no gate or ticket for the temple itself.
+  - q: What are the opening hours?
+    a: >-
+      The park and the temple are accessible 24 hours a day, every day. In
+      practice, daylight hours are best since the interior paths have no
+      lighting.
+  - q: How do I get to the Parc de l'Orangerie?
+    a: >-
+      It's northeast of central Strasbourg, reachable by tram or a roughly 20-30
+      minute walk from the cathedral area. Check current tram routes before you
+      go, as lines change.
+  - q: How long should I spend at the Temple de l'Amour?
+    a: >-
+      The structure itself takes five to ten minutes, but it's best enjoyed as
+      part of a longer, hour-plus walk through the wider Orangerie park.
+  - q: Is it easy to find inside the park?
+    a: >-
+      Not immediately. It's away from the main paths near the stork enclosures
+      and lake, so bring a park map or expect to wander a bit through the wooded
+      interior.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 The Parc de l'Orangerie is Strasbourg's oldest public garden, laid out in the late 1600s and reworked in the early 1800s under Josephine de Beauharnais, and the Temple de l'Amour is one of its quieter architectural leftovers. It's a small round pavilion, columned in the neoclassical style that was fashionable for garden follies across France in that period, set among trees rather than at any grand axis or entrance. You won't find it on the park's main sightlines; it rewards people who wander off the central paths.

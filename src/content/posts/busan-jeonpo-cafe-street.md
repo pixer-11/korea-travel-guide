@@ -20,7 +20,7 @@ place:
   name: Jeonpo Cafe Street
   address: '92 Dongcheon-ro, Busanjin District, Busan, South Korea'
   rating: 4.2
-  userRatingsTotal: 2029
+  userRatingsTotal: 2074
   googleMapsUrl: >-
     https://maps.google.com/?cid=9967300453178756857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -93,7 +93,7 @@ faq:
       Store and underground arcades, is just a short walk from the cafe street.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-19'
+updatedDate: '2026-12-22'
 country: South Korea
 ---
 

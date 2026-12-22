@@ -1,59 +1,88 @@
 ---
-title: "Ramkhamhaeng National Park: Sukhothai Travel Guide (4.7★)"
-description: "Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of Sukhothai's Old City, and it's still quiet enough to count as an under-the-radar day trip. 4.7★ (1,435 reviews) — what visitors say, hours, and tips."
-country: "Thailand"
-region: "Sukhothai"
-category: "attraction"
-pubDate: "2026-09-18T07:45:59.885Z"
+title: 'Ramkhamhaeng National Park: Sukhothai Travel Guide (4.7★)'
+description: >-
+  Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of
+  Sukhothai's Old City, and it's still quiet enough to count as an
+  under-the-radar day trip. 4.7★ (1,476 reviews) — what visitors say, hours, and
+  tips.
+country: Thailand
+region: Sukhothai
+category: attraction
+pubDate: '2026-09-18T07:45:59.885Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Khao_Phra_Mae_Ya_Summit.jpg/1920px-Khao_Phra_Mae_Ya_Summit.jpg"
-  credit: "Photo: Douglas Perkins / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Khao_Phra_Mae_Ya_Summit.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Khao_Phra_Mae_Ya_Summit.jpg/1920px-Khao_Phra_Mae_Ya_Summit.jpg
+  credit: 'Photo: Douglas Perkins / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Khao_Phra_Mae_Ya_Summit.jpg'
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Ramkhamhaeng_National_Park_Statue.jpg/3840px-Ramkhamhaeng_National_Park_Statue.jpg"
-    credit: "Photo: Douglas Perkins / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Ramkhamhaeng_National_Park_Statue.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Ramkhamhaeng_National_Park_Statue.jpg/3840px-Ramkhamhaeng_National_Park_Statue.jpg
+    credit: 'Photo: Douglas Perkins / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Ramkhamhaeng_National_Park_Statue.jpg
 place:
-  id: "ChIJQav4DjBf3jAR63iiJz_qKOE"
-  name: "Ramkhamhaeng National Park"
-  address: "VMGV+X6G, Na Choeng Khiri, Khiri Mat District, Sukhothai 64160, Thailand"
+  id: ChIJQav4DjBf3jAR63iiJz_qKOE
+  name: Ramkhamhaeng National Park
+  address: 'VMGV+X6G, Na Choeng Khiri, Khiri Mat District, Sukhothai 64160, Thailand'
   rating: 4.7
-  userRatingsTotal: 1435
-  googleMapsUrl: "https://maps.google.com/?cid=16224475214571010283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1476
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=16224475214571010283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 16.8774283
   lng: 99.69307189999999
-  phone: "+66 98 883 9297"
+  phone: +66 98 883 9297
   openingHours:
-    - "Monday: 7:00 AM – 2:00 PM"
-    - "Tuesday: 7:00 AM – 2:00 PM"
-    - "Wednesday: 7:00 AM – 2:00 PM"
-    - "Thursday: 7:00 AM – 2:00 PM"
-    - "Friday: 7:00 AM – 2:00 PM"
-    - "Saturday: 6:00 AM – 2:00 PM"
-    - "Sunday: 6:00 AM – 2:00 PM"
+    - 'Monday: 7:00 AM – 2:00 PM'
+    - 'Tuesday: 7:00 AM – 2:00 PM'
+    - 'Wednesday: 7:00 AM – 2:00 PM'
+    - 'Thursday: 7:00 AM – 2:00 PM'
+    - 'Friday: 7:00 AM – 2:00 PM'
+    - 'Saturday: 6:00 AM – 2:00 PM'
+    - 'Sunday: 6:00 AM – 2:00 PM'
 tags:
-  - "sukhothai"
-  - "park"
-quickAnswer: "Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of Sukhothai's Old City, and it's still quiet enough to count as an under-the-radar day trip. Gates open at 7am on weekdays and 6am on weekends, but everything closes by 2pm, so this is a morning outing, not an afternoon one. Bring your own vehicle or arrange a driver, since there's no public transport up the mountain road."
+  - sukhothai
+  - park
+quickAnswer: >-
+  Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of
+  Sukhothai's Old City, and it's still quiet enough to count as an
+  under-the-radar day trip. Gates open at 7am on weekdays and 6am on weekends,
+  but everything closes by 2pm, so this is a morning outing, not an afternoon
+  one. Bring your own vehicle or arrange a driver, since there's no public
+  transport up the mountain road.
 faq:
-  - q: "How do you get to Ramkhamhaeng National Park from Sukhothai?"
-    a: "There's no public bus to the park. Rent a motorbike or car, or hire a driver from Sukhothai's Old City; the drive takes roughly an hour via Khiri Mat District."
-  - q: "What are the opening hours?"
-    a: "7am to 2pm Monday through Friday, and 6am to 2pm on Saturday and Sunday. The park closes firmly at 2pm every day, so plan a morning visit."
-  - q: "What's the main hike inside the park?"
-    a: "The most popular route leads to Tham Phra Ruang, a limestone cave tied to the Sukhothai era, a 30-45 minute round trip with some scrambling. Fitter hikers can continue toward the Khao Luang summit ridge."
-  - q: "When is the best time of year to visit?"
-    a: "Cool season, roughly November to February, offers the clearest views and the most active flowering plants. Avoid the trail right after heavy rain in the June-to-October wet season, when the cave scramble gets slippery."
-  - q: "Is it crowded, and what else is nearby?"
-    a: "It's far less visited than Sukhothai Historical Park, so trails are usually quiet even on weekends. Combine it with a stop in Khiri Mat District town on the way up or down for food and fuel."
+  - q: How do you get to Ramkhamhaeng National Park from Sukhothai?
+    a: >-
+      There's no public bus to the park. Rent a motorbike or car, or hire a
+      driver from Sukhothai's Old City; the drive takes roughly an hour via
+      Khiri Mat District.
+  - q: What are the opening hours?
+    a: >-
+      7am to 2pm Monday through Friday, and 6am to 2pm on Saturday and Sunday.
+      The park closes firmly at 2pm every day, so plan a morning visit.
+  - q: What's the main hike inside the park?
+    a: >-
+      The most popular route leads to Tham Phra Ruang, a limestone cave tied to
+      the Sukhothai era, a 30-45 minute round trip with some scrambling. Fitter
+      hikers can continue toward the Khao Luang summit ridge.
+  - q: When is the best time of year to visit?
+    a: >-
+      Cool season, roughly November to February, offers the clearest views and
+      the most active flowering plants. Avoid the trail right after heavy rain
+      in the June-to-October wet season, when the cave scramble gets slippery.
+  - q: 'Is it crowded, and what else is nearby?'
+    a: >-
+      It's far less visited than Sukhothai Historical Park, so trails are
+      usually quiet even on weekends. Combine it with a stop in Khiri Mat
+      District town on the way up or down for food and fuel.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 Most visitors to Sukhothai never make it past the historical park's brick temples, which is exactly why Ramkhamhaeng National Park feels like a different province entirely. This is Khao Luang, a limestone and sandstone massif that rises abruptly out of the flat central plain, and the park wraps around its upper slopes with a mix of dry evergreen forest, pine stands at altitude, and the eroded rock formations the range is known for.

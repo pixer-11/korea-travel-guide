@@ -2,7 +2,7 @@
 title: 'Shri Laxmi Narayan Temple (Birla Mandir): New Delhi Travel Guide'
 description: >-
   Birla Mandir (Shri Laxmi Narayan Temple) sits on Mandir Marg near Gole Market,
-  open daily 4:30am–9pm with a midday break from 1:30–2:30pm. 4.6★ (18,038
+  open daily 4:30am–9pm with a midday break from 1:30–2:30pm. 4.6★ (18,429
   reviews) — what visitors say, hours, and tips.
 country: India
 region: New Delhi
@@ -29,7 +29,7 @@ place:
   name: Shri Laxmi Narayan Temple (Birla Mandir)
   address: 'Mandir Marg, near Gole Market, Gole Market, New Delhi, Delhi 110001, India'
   rating: 4.6
-  userRatingsTotal: 18038
+  userRatingsTotal: 18429
   googleMapsUrl: >-
     https://maps.google.com/?cid=3255477369421070190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -96,7 +96,7 @@ faq:
       and explore the gardens and side shrines over 90 minutes without crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-18'
+updatedDate: '2026-12-22'
 ---
 
 ## Why go

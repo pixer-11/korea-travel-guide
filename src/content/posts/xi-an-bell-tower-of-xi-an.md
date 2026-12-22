@@ -1,50 +1,78 @@
 ---
-title: "Bell Tower of Xi'an: Travel Guide (4.5★)"
-description: "The Bell Tower of Xi'an sits at the dead center of the old city walls, where Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a pedestrian underpass with exits timed to traffic lights. 4.5★ (744 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Xi'an"
-category: "attraction"
-pubDate: "2026-09-19T07:40:31.119Z"
+title: 'Bell Tower of Xi''an: Travel Guide (4.5★)'
+description: >-
+  The Bell Tower of Xi'an sits at the dead center of the old city walls, where
+  Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a
+  pedestrian underpass with exits timed to traffic lights. 4.5★ (829 reviews) —
+  what visitors say, hours, and tips.
+country: China
+region: Xi'an
+category: attraction
+pubDate: '2026-09-19T07:40:31.119Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Xi%27an_Bell_Tower_2024.10.jpg/1920px-Xi%27an_Bell_Tower_2024.10.jpg"
-  credit: "Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Xi%27an_Bell_Tower_2024.10.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Xi%27an_Bell_Tower_2024.10.jpg/1920px-Xi%27an_Bell_Tower_2024.10.jpg
+  credit: 'Photo: xiquinhosilva / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Xi%27an_Bell_Tower_2024.10.jpg'
   focus:
     x: 55
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Xi%27an_bell_tower.jpg"
-    credit: "Photo: This image was produced by me, David Castor (user:dcastor). / Wikimedia Commons (Public domain)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Xi%27an_bell_tower.jpg"
+  - url: 'https://upload.wikimedia.org/wikipedia/commons/b/b3/Xi%27an_bell_tower.jpg'
+    credit: >-
+      Photo: This image was produced by me, David Castor (user:dcastor). /
+      Wikimedia Commons (Public domain)
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Xi%27an_bell_tower.jpg'
 place:
-  id: "ChIJAQDwCGF6YzYR4Tnyo8XeelI"
-  name: "Bell Tower of Xi'an"
-  address: "7W5W+QRJ, Beilin, Xi'An, Shaanxi, China, 710007"
+  id: ChIJAQDwCGF6YzYR4Tnyo8XeelI
+  name: Bell Tower of Xi'an
+  address: '7W5W+QRJ, Beilin, Xi''An, Shaanxi, China, 710007'
   rating: 4.5
-  userRatingsTotal: 744
-  googleMapsUrl: "https://maps.google.com/?cid=5943307598709275105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 829
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=5943307598709275105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.2594667
   lng: 108.9470197
 tags:
-  - "xi'an"
-  - "historic site"
-quickAnswer: "The Bell Tower of Xi'an sits at the dead center of the old city walls, where Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a pedestrian underpass with exits timed to traffic lights. Built in 1384 under the Ming dynasty, it's smaller in scale than nearby Muslim Quarter crowds suggest and is genuinely under-visited given its location. Give it 30-45 minutes, and pair it with the Drum Tower a five-minute walk northwest."
+  - xi'an
+  - historic site
+quickAnswer: >-
+  The Bell Tower of Xi'an sits at the dead center of the old city walls, where
+  Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a
+  pedestrian underpass with exits timed to traffic lights. Built in 1384 under
+  the Ming dynasty, it's smaller in scale than nearby Muslim Quarter crowds
+  suggest and is genuinely under-visited given its location. Give it 30-45
+  minutes, and pair it with the Drum Tower a five-minute walk northwest.
 faq:
-  - q: "How do you get to the Bell Tower of Xi'an?"
-    a: "Take metro Line 2 to Bell Tower station; exits lead directly into the pedestrian underpass beneath the tower. It's also a 10-minute walk from the city wall's South Gate."
-  - q: "How much time should I budget?"
-    a: "30-45 minutes covers the museum displays and a full loop of the balcony. Add another 20 minutes if you're also doing the Drum Tower nearby."
-  - q: "Is it worth visiting given how central and touristy the area looks?"
-    a: "Yes; despite sitting at the city's literal center, it draws fewer crowds than the Muslim Quarter or Terracotta Army, especially on weekday mornings right after opening."
-  - q: "Can you buy a combined ticket with the Drum Tower?"
-    a: "Usually yes, at the underpass ticket window; it's typically cheaper than buying separately, but confirm current pricing on site since it can change seasonally."
-  - q: "Is there an elevator to the top?"
-    a: "No, only stairs, and they're narrow and steep in places, so wear shoes with good grip."
+  - q: How do you get to the Bell Tower of Xi'an?
+    a: >-
+      Take metro Line 2 to Bell Tower station; exits lead directly into the
+      pedestrian underpass beneath the tower. It's also a 10-minute walk from
+      the city wall's South Gate.
+  - q: How much time should I budget?
+    a: >-
+      30-45 minutes covers the museum displays and a full loop of the balcony.
+      Add another 20 minutes if you're also doing the Drum Tower nearby.
+  - q: Is it worth visiting given how central and touristy the area looks?
+    a: >-
+      Yes; despite sitting at the city's literal center, it draws fewer crowds
+      than the Muslim Quarter or Terracotta Army, especially on weekday mornings
+      right after opening.
+  - q: Can you buy a combined ticket with the Drum Tower?
+    a: >-
+      Usually yes, at the underpass ticket window; it's typically cheaper than
+      buying separately, but confirm current pricing on site since it can change
+      seasonally.
+  - q: Is there an elevator to the top?
+    a: >-
+      No, only stairs, and they're narrow and steep in places, so wear shoes
+      with good grip.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-22'
 ---
 
 ## Finding the entrance
