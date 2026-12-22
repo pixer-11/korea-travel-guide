@@ -23,7 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { readFrontmatter, editFrontmatter, splitFrontmatter, DELETE } from './lib/frontmatter-edit.mjs';
 import { bracketsBalanced, endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict, humanDate } from './lib/event-verify.mjs';
-import { recheckAction, isDue, needsSecondLook, secondLook } from './lib/event-recheck.mjs';
+import { recheckAction, isDue, needsSecondLook, secondLook, ticketToStore } from './lib/event-recheck.mjs';
 import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
 import { nextEditionTitle } from './lib/event-refresh.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
@@ -126,7 +126,8 @@ async function rewrite({ g, verdict, act, applied }) {
   const facts = {
     name: g.claim.name, city: g.data.region, country: g.data.country, date,
     ...(act.venue ? { venue: String(act.venue).slice(0, 120) } : {}),
-    summary: verdict.summary || g.claim.summary,
+    // Two replies that disagreed on the hall: the first one's summary names its own.
+    ...(act.venue && verdict.venue && act.venue !== verdict.venue ? {} : { summary: verdict.summary || g.claim.summary }),
     guidance: EVENT_GUIDANCE,
   };
   const { body, quickAnswer, faq } = await writeArticle({ title, region: g.data.region, country: g.data.country, category: 'event', facts });
@@ -145,8 +146,8 @@ async function rewrite({ g, verdict, act, applied }) {
     Object.assign(changes, { eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE });
   }
   // The ticket page this check saw belongs to the dates being written.
-  const ticketUrl = applied?.item?.ticketUrl;
-  if (ticketUrl && (newEdition || !g.data.eventOffers)) changes.eventOffers = { url: ticketUrl };
+  const ticketUrl = ticketToStore({ applied, startDate: act.startDate, endDate: act.endDate, has: !!g.data.eventOffers, newEdition });
+  if (ticketUrl) changes.eventOffers = { url: ticketUrl };
   let out = editFrontmatter(raw, changes);
   const { body: oldBody } = splitFrontmatter(out);
   const front = out.slice(0, out.length - oldBody.length);
@@ -178,9 +179,7 @@ for (const r of results) {
     if (act.action === 'stamp') {
       // A reply about other dates may link that other night's sale: only a
       // ticket page for the dates the guide keeps is stored.
-      const seen = r.applied?.item;
-      const sameDates = seen?.startDate === g.claim.startDate && seen?.endDate === g.claim.endDate;
-      const ticketUrl = !g.data.eventOffers && sameDates ? seen.ticketUrl : null;
+      const ticketUrl = ticketToStore({ applied: r.applied, startDate: g.claim.startDate, endDate: g.claim.endDate, has: !!g.data.eventOffers });
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), {
         eventVerifiedOn: today,
         // Added only where the guide has none; one it already carries is kept.

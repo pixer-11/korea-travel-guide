@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { recheckAction, isDue, RECHECK_EVERY_DAYS, needsSecondLook, secondLook } from './event-recheck.mjs';
+import { recheckAction, isDue, ticketToStore, RECHECK_EVERY_DAYS, needsSecondLook, secondLook } from './event-recheck.mjs';
 import { applyVerdict } from './event-verify.mjs';
 
 const TODAY = '2026-12-01';
@@ -139,6 +139,20 @@ test('the job hands both replies over, and saves a ticket page only for the date
   const src = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
   assert.match(src, /needsSecondLook\(\{ claim: g\.claim, recurring: g\.recurring, verdict: v, applied, act \}\)/);
   assert.match(src, /secondLook\(\{ claim: g\.claim, applied, second: [^\n]+, secondVerdict: v2 \}\)/);
-  assert.match(src, /const sameDates = /);
-  assert.match(src, /if \(ticketUrl && \(newEdition \|\| !g\.data\.eventOffers\)\) changes\.eventOffers = \{ url: ticketUrl \};/);
+  assert.equal(src.match(/ticketToStore\(\{ applied/g)?.length, 2); // the stamp and the rewrite
+  assert.match(src, /results\[i\] = \{ g, verdict: v, applied, act \};[\s\S]*await rewrite\(r\);/);
+});
+test('a ticket page is stored for the dates the guide ends up with, and for no others', () => {
+  const applied = { ok: true, item: { startDate: '2027-01-19', endDate: '2027-01-19', ticketUrl: 'https://tickets.example.com/19' } };
+  const on = (d, more = {}) => ticketToStore({ applied, startDate: d, endDate: d, ...more });
+  assert.equal(on('2027-01-19'), 'https://tickets.example.com/19'); // rewritten to the 19th
+  assert.equal(on('2027-01-18'), null); // the guide kept the 18th
+  assert.equal(on('2027-01-19', { has: true }), null); // its own page stays
+  assert.equal(on('2027-01-19', { has: true, newEdition: true }), 'https://tickets.example.com/19');
+  assert.equal(ticketToStore({ applied: { ok: false }, startDate: '2027-01-19', endDate: '2027-01-19' }), null);
+});
+test('an empty end date means one day, and still earns the second look', () => {
+  const claim = { startDate: '2027-02-01', endDate: '2027-02-01' };
+  const applied = { ok: true, changed: ['dates'], item: { startDate: '2027-02-02', endDate: '2027-02-02' } };
+  assert.equal(needsSecondLook({ claim, applied, act: { action: 'stamp' }, verdict: { startDate: '2027-02-02', endDate: '' } }), true);
 });

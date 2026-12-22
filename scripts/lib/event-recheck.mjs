@@ -79,7 +79,7 @@ export function recheckAction({ claim, country = '', recurring = false, verdict,
 
 /** An end date the reply gave but that cannot be one (before the start): applyVerdict
  *  would quietly read it as a one-day event, so it corroborates nothing. */
-const saneEnd = (v) => v?.endDate == null || (ISO.test(String(v.endDate)) && String(v.endDate) >= String(v.startDate));
+const saneEnd = (v) => !v?.endDate || (ISO.test(String(v.endDate)) && String(v.endDate) >= String(v.startDate));
 
 /**
  * A one-off event of a few days whose dates differ from the source's. "Too small
@@ -107,6 +107,17 @@ export function secondLook({ claim, applied, second, secondVerdict }) {
   const plain = (x) => String(x ?? '').normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
   const venue = a.venue && plain(a.venue) === plain(b.venue) ? a.venue : claim?.venue ?? null;
   return { action: 'rewrite', startDate: a.startDate, endDate: a.endDate, venue };
+}
+
+/**
+ * The ticket page a check saw, when it may be stored: it was given for the very
+ * dates the guide ends up with (another night's sale is not this guide's), and
+ * the guide has none of its own — or its own belonged to last year's edition.
+ */
+export function ticketToStore({ applied, startDate, endDate, has = false, newEdition = false }) {
+  const seen = applied?.ok ? applied.item : null;
+  if (!seen?.ticketUrl || (has && !newEdition)) return null;
+  return seen.startDate === startDate && seen.endDate === endDate ? seen.ticketUrl : null;
 }
 
 /** Due for a re-check: never checked, or last checked RECHECK_EVERY_DAYS or more ago. */
