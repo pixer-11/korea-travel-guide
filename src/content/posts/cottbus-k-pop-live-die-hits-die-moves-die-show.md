@@ -33,16 +33,6 @@ faq:
     a: The Spremberger Straße shopping street and the Altmarkt are a few minutes away on foot. Staatstheater Cottbus is on Schillerplatz, and Branitz Park is on the southeastern edge of town.
 aiGenerated: true
 draft: false
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/e/ef/Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg
-  credit: 'Photo: Seo Pretty / Wikimedia Commons (CC BY 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg
-  focus:
-    x: 53
-    'y': 19
-    top: 5
-    bottom: 32
 ---
 
 ## A K-pop tribute, not a K-pop tour

@@ -10352,9 +10352,9 @@
  },
  "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/e/ef/Seohyun_at_the_Tencent_K-POP_LIve_Music_in_August_2015_05.jpg": {
   "slug": "cottbus-k-pop-live-die-hits-die-moves-die-show",
-  "verdict": "MATCH",
-  "reason": "patrol replace: K-pop performer on stage with concert backdrop",
-  "at": "2026-12-21T19:36:57.949Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-22T07:40:47.028Z"
  },
  "cottbus-k-pop-live-die-hits-die-moves-die-show\u0001https://upload.wikimedia.org/wikipedia/commons/f/fd/Sunny_at_the_Tencent_K-POP_LIve_Music_in_August_2015.jpg": {
   "slug": "cottbus-k-pop-live-die-hits-die-moves-die-show",
