@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-rockefeller-center-christmas-tree-lighting
-srcHash: '8aef66909596'
+srcHash: 'b2150a206c3b'
 title: 'Encendido del árbol de Navidad del Rockefeller Center: fechas, entradas y ubicación (Nueva York)'
 description: El encendido del árbol de Navidad del Rockefeller Center de 2026 es el miércoles 2 de diciembre de 2026, en el Rockefeller Center, en pleno Midtown Manhattan, Nueva York.
 quickAnswer: El encendido del árbol de Navidad del Rockefeller Center de 2026 es el miércoles 2 de diciembre de 2026, en el Rockefeller Center, en pleno Midtown Manhattan, Nueva York. Verlo desde la calle es gratis y no requiere entrada. El público se sitúa en corrales vigilados por la policía en las avenidas que rodean la plaza. Quien prefiera quedarse a cubierto puede seguir la ceremonia en directo por la cadena NBC.
@@ -30,7 +30,7 @@ La ceremonia de 2026 es el miércoles 2 de diciembre. El escenario es la plaza s
 
 La mayor parte de la noche transcurre como un concierto televisado. El especial de la NBC «Christmas in Rockefeller Center» combina música en directo con la cuenta atrás hasta el instante en que se enciende el árbol. Los artistas actúan en escenarios repartidos por la plaza. El árbol permanece apagado hasta que, casi al final de la emisión, se acciona el interruptor.
 
-La información sobre la ceremonia y sobre la temporada del árbol está en la web oficial del Rockefeller Center. Como el cartel de la emisión y sus horarios no figuran entre los datos disponibles, esta guía no los incluye.
+La información sobre la ceremonia y sobre la temporada del árbol está en la web oficial del Rockefeller Center. Esta guía no incluye el cartel de la emisión ni sus horarios.
 
 ## Entradas, corrales y sitio de pie
 

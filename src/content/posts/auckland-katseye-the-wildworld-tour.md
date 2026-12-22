@@ -53,7 +53,7 @@ draft: false
 
 KATSEYE's Auckland dates are March 5 and 6, 2027. Both are full headline shows at Spark Arena, and they make up the group's first New Zealand stop, part of The Wildworld Tour. Live Nation New Zealand is the promoter.
 
-The group came out of HYBE and Geffen's reality competition, and a Netflix documentary followed the members through it. KATSEYE sings in English with K-pop-style training and choreography behind it. Fans know them for "Touch" and "Gnarly", where the choreography matters as much as the vocals. The setlist and support act are not part of the information here.
+The group came out of HYBE and Geffen's reality competition, and a Netflix documentary followed the members through it. KATSEYE sings in English with K-pop-style training and choreography behind it. Fans know them for "Touch" and "Gnarly", where the choreography matters as much as the vocals. This guide doesn't cover the setlist or support act.
 
 ## Tickets and where they live
 

@@ -76,7 +76,7 @@ A few things are worth knowing about how K-pop tours generally sell:
 - What a package includes varies from tour to tour, so the listing for this date is the only reliable description
 - Resale outside the official route carries the usual risk of invalid or duplicate tickets
 
-There's no price here because none was provided. The figure appears on the official ticket listing.
+There's no price here. The figure appears on the official ticket listing.
 
 ## Lightsticks, chants and the floor
 

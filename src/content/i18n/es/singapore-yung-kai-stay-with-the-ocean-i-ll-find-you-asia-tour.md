@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-yung-kai-stay-with-the-ocean-i-ll-find-you-asia-tour
-srcHash: '47dfbf7bff1c'
+srcHash: '5a63e27e6045'
 title: 'yung kai - stay with the ocean, i''ll find you: asia tour en Singapur: fechas, entradas y recinto'
 description: La gira asiática stay with the ocean, i'll find you de yung kai llega al Capitol Theatre de Singapur el martes 3 de noviembre de 2026. La venta de entradas corre a cargo del organizador de la gira.
 quickAnswer: 'La gira yung kai - stay with the ocean, i''ll find you: asia tour pasa por el Capitol Theatre de Singapur el martes 3 de noviembre de 2026, y es su organizador quien gestiona las entradas. El recinto es un teatro de los años treinta, ya restaurado, situado en Stamford Road, dentro del Distrito Cívico (Civic District) y a pocos pasos de la estación de MRT City Hall. Con menos de mil butacas, se trata de una sala pequeña para un artista que acumula tantas reproducciones.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de MRT más cercana al Capitol Theatre?
     a: La más próxima es City Hall, en las líneas Norte-Sur (North-South Line) y Este-Oeste (East-West Line), a pocos minutos a pie por Stamford Road. Las estaciones de Bras Basah y Esplanade, en la línea Circular (Circle Line), también quedan cerca.
   - q: ¿Dónde se publican las entradas y el horario de apertura de puertas?
-    a: El organizador de la gira difunde los enlaces de venta y el horario de puertas por sus propios canales. En cada entrada figuran los datos de acceso correspondientes a la butaca. Esta guía no recoge precios ni horarios de actuación porque no se nos han facilitado.
+    a: El organizador de la gira difunde los enlaces de venta y el horario de puertas por sus propios canales. En cada entrada figuran los datos de acceso correspondientes a la butaca. Esta guía no recoge precios ni horarios de actuación.
   - q: ¿El Capitol Theatre es un recinto con asientos o de pie?
     a: El Capitol Theatre es un teatro de los años treinta, ya restaurado, con platea y un anfiteatro elevado, y caben en él menos de mil personas. La mayoría del público tiene butaca asignada y ninguna queda lejos del escenario.
   - q: ¿Dónde se puede comer cerca del Capitol Theatre antes o después del concierto?
@@ -30,7 +30,7 @@ yung kai hace un pop independiente alternativo, suave y guiado por la guitarra. 
 
 Fiel a su costumbre, el título de la gira está escrito íntegramente en minúsculas y vuelve a recurrir a las imágenes del agua. Sus canciones son íntimas y tranquilas; por eso le sienta mejor un teatro con butacas que un club de pie. Los seguidores que viajan a estos conciertos suelen cantar en voz baja en lugar de gritar.
 
-En esta página no figuran telonero, duración del concierto ni repertorio, ya que ninguno de esos datos consta entre la información de la que disponemos. El organizador de la gira difunde los enlaces de venta y el horario de puertas por sus propios canales. La propia entrada es la referencia más fiable sobre la hora de acceso de cada butaca.
+En esta página no figuran telonero, duración del concierto ni repertorio. El organizador de la gira difunde los enlaces de venta y el horario de puertas por sus propios canales. La propia entrada es la referencia más fiable sobre la hora de acceso de cada butaca.
 
 ## El interior del Capitol Theatre
 

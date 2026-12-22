@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: 'dbab3aa29a3a'
+srcHash: 'a07d42b61e71'
 title: '디마시 쿠다이베르겐 자카르타 콘서트: 일정, 티켓, 공연장 안내 (자카르타)'
 description: 디마시 쿠다이베르겐 자카르타 콘서트의 일정은 2026년 12월 12일 토요일이었습니다. 공연장은 중부 자카르타 스나얀(Senayan)의 겔로라 붕 카르노(Gelora Bung Karno) 종합운동장 안에 있는 GBK 바스켓 홀(GBK Basket Hall)이었습니다.
 quickAnswer: 디마시 쿠다이베르겐 자카르타 콘서트의 일정은 2026년 12월 12일 토요일이었고, 공연장은 중부 자카르타 스나얀(Senayan)의 겔로라 붕 카르노(Gelora Bung Karno) 종합운동장 안에 있는 GBK 바스켓 홀(GBK Basket Hall)이었습니다. 가장 편하게 가는 방법은 MRT 남북선을 타고 이스토라(Istora)역이나 스나얀역에서 내려 단지 안으로 조금 걸어 들어가는 것입니다. 티켓 판매처는 SNS 재판매상이 아니라 프로모터의 공식 채널이었습니다.
@@ -35,7 +35,7 @@ faq:
 - 전통 의상을 입고 자주 부르는 카자흐 민요 "Daididau"
 - "Love of Tired Swans"와 "Stranger"
 
-자카르타 공연의 전체 세트리스트는 알려진 바가 없었습니다. 따라서 위 목록은 공연곡에 대한 약속이 아니라 그의 대표곡을 소개하는 정도로 보면 됩니다.
+위 목록은 자카르타 공연곡에 대한 약속이 아니라 그의 대표곡을 소개하는 정도로 보면 됩니다.
 
 ## GBK 바스켓 홀과 주변 단지
 

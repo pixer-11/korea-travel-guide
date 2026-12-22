@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: badung-pandawa-beach-festival
-srcHash: 'd17b1045d928'
+srcHash: '2b2fba280501'
 title: 'Festival de la Playa de Pandawa: fechas, entradas y recinto (Badung)'
 description: La fecha del Festival de la Playa de Pandawa (Pandawa Beach Festival) en su edición de 2026 es el 25 de diciembre, en la playa de Pandawa, en la aldea de Kutuh (distrito de Kuta Sur, Badung), en la península de Bukit, al sur de Bali.
 quickAnswer: La fecha del Festival de la Playa de Pandawa (Pandawa Beach Festival) en su edición de 2026 es el 25 de diciembre. El escenario es la playa de Pandawa, en la aldea de Kutuh, dentro del distrito de Kuta Sur (South Kuta), en Badung, en plena península de Bukit, al sur de Bali. Se trata de un programa de fin de año con espectáculos sobre el escenario y actividades culturales, en lo más alto de la temporada vacacional. Como los asistentes suelen aprovechar para darse un baño, la visita ocupa buena parte de la tarde.
@@ -33,7 +33,7 @@ Lo esencial:
 - **Formato:** espectáculos sobre el escenario y actividades culturales en la propia playa y sus alrededores
 - **Temporada:** vacaciones de fin de año en su momento álgido, que coinciden con la estación de lluvias en Bali
 
-En esta guía no figuran artistas, horarios ni precios de entradas, porque ninguno de esos datos aparece en la información de la que parte. A la playa se accede por una barrera gestionada por la aldea en la carretera del acantilado, donde está expuesta la tarifa.
+En esta guía no figuran artistas, horarios ni precios de entradas. A la playa se accede por una barrera gestionada por la aldea en la carretera del acantilado, donde está expuesta la tarifa.
 
 En un día normal, la arena se llena de sombrillas, tumbonas y kayaks de alquiler, y en la parte trasera de la playa los warung sirven marisco a la parrilla y cocos fríos.
 

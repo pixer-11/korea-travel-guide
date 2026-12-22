@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-israel-new-breed-til-the-whole-world-knows-tour
-srcHash: '5041ce187470'
+srcHash: 'f593dc7b0e08'
 title: Israel & New Breed「Til the Whole World Knows」巡演雅加达站：日期、门票与场馆
 description: Israel & New Breed「Til the Whole World Knows」巡演按原定日期于2026年10月15日登陆雅加达，场地是南雅加达特贝特（Tebet）Kota Kasablanka购物中心内的The Kasablanka Hall。
 quickAnswer: Israel & New Breed「Til the Whole World Knows」巡演按原定日期于2026年10月15日登陆雅加达，场地是南雅加达特贝特（Tebet）Kota Kasablanka购物中心内的The Kasablanka Hall。场馆位于商场楼上，观众一般会先在Kota Kasablanka吃晚饭再入场，往返则多用Gojek或Grab叫车，免得在停车场排长队。
@@ -11,7 +11,7 @@ faq:
   - q: 去The Kasablanka Hall一般怎么走？
     a: 大多数人用Gojek或Grab叫车。为了避开Casablanca路（Jalan Casablanca）的晚高峰，不少人会选摩托车（ojek）。离场馆最近的通勤铁路站是KRL Tebet站，出站后通常再叫车坐一小段。商场也有自带停车场，但大型活动散场后出口容易堵。
   - q: 歌迷期待听到哪些歌？
-    a: 具体曲目单我们没有掌握。不过这个乐团的歌迷通常是冲着会众耳熟能详的那几首来的，比如“Friend of God”“Again I Say Rejoice”“Moving Forward”和“You Are Good”。
+    a: 本文没有列出具体曲目单。不过这个乐团的歌迷通常是冲着会众耳熟能详的那几首来的，比如“Friend of God”“Again I Say Rejoice”“Moving Forward”和“You Are Good”。
   - q: 雅加达敬拜音乐会的现场氛围是怎样的？
     a: 观众参与感很强。大家全程站立、举手，每段副歌都跟着唱，歌与歌之间有时还会祷告。穿着以休闲、适合去教会的服装为主。场馆冷气足，最好带件薄外套。
   - q: 场馆附近哪里可以吃饭？
@@ -36,7 +36,7 @@ New Breed由Israel Houghton在1990年代组建，是一支多元文化背景的�
 - **“You Are Good”**：天生就适合全场大合唱
 - **“Jesus at the Center”**：出自乐团后期的现场录音
 
-雅加达当晚的具体曲目单我们并不掌握。以上歌名只是介绍乐团的代表作品，并非演出顺序。
+本文没有列出雅加达当晚的具体曲目单。以上歌名只是介绍乐团的代表作品，并非演出顺序。
 
 ## 走进The Kasablanka Hall
 

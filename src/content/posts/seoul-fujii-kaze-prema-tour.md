@@ -36,7 +36,7 @@ faq:
   - q: Will the January weather affect the concert?
     a: Not the show itself. Gocheok Sky Dome has a fixed roof, so it goes ahead whatever the weather. Seoul is often below freezing in January, though, so fans in the outdoor merch and entry lines dress warmly.
   - q: Is the setlist or opening act known?
-    a: No setlist or support act is part of the public details for this date. Fujii Kaze's official site is where tour information is kept.
+    a: This guide doesn't list a setlist or support act for this date. Fujii Kaze's official site is where tour information is kept.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
@@ -57,7 +57,7 @@ Kaze writes in Japanese and English and sits behind the keys for much of a set. 
 
 *Prema* is a Sanskrit word for love, and it fits his long interest in spiritual themes. The tour takes its name from his album of the same title. Fans who know only the viral hits usually find the catalogue warmer and more groove-driven than those clips suggest.
 
-The setlist and support act are not part of the public record here. Kaze's official site is where tour details and ticketing links live.
+This guide doesn't list the setlist or support act. Kaze's official site is where tour details and ticketing links live.
 
 ## Gocheok Sky Dome: the venue
 

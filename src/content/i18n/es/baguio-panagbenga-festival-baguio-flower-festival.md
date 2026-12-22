@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: baguio-panagbenga-festival-baguio-flower-festival
-srcHash: 'a41cecb553ed'
+srcHash: '6bf27876fe55'
 title: 'Festival Panagbenga (Festival de las Flores de Baguio): fechas, entradas y recorrido (Baguio)'
 description: El Festival Panagbenga, o Festival de las Flores de Baguio, ocupa todo febrero de 2027 en la ciudad de Baguio, y sus desfiles bajan por Session Road hasta Burnham Park.
 quickAnswer: El Festival Panagbenga, o Festival de las Flores de Baguio, ocupa todo febrero de 2027 en la ciudad de Baguio, y sus desfiles bajan por Session Road hasta Burnham Park. Verlo desde la calle no cuesta nada. En ediciones anteriores, solo se pagaba por los asientos de las gradas situadas en Burnham Park, al final del recorrido. Las mayores multitudes se concentran el fin de semana del gran desfile de danza callejera y del desfile de carrozas, que otros años cayó hacia finales de febrero.
@@ -41,7 +41,7 @@ Los fines de semana de desfile la afluencia se dispara y los hoteles de toda la 
 
 ## Entradas y cómo subir a la montaña
 
-Ver el desfile a lo largo del recorrido es gratis. En ediciones anteriores, solo se pagaba por los asientos de las gradas instaladas en el extremo de Burnham Park, desde donde se aprecia por completo la coreografía de cada grupo. Los canales oficiales del Panagbenga y el Ayuntamiento de Baguio publican el horario de los desfiles y la forma de venta de esas plazas. Aquí no figuran precios porque no se facilitó ninguno.
+Ver el desfile a lo largo del recorrido es gratis. En ediciones anteriores, solo se pagaba por los asientos de las gradas instaladas en el extremo de Burnham Park, desde donde se aprecia por completo la coreografía de cada grupo. Los canales oficiales del Panagbenga y el Ayuntamiento de Baguio publican el horario de los desfiles y la forma de venta de esas plazas. Aquí no figuran precios.
 
 Casi todos los visitantes llegan en autobús desde Manila: Victory Liner, Genesis y Joy Bus cubren el trayecto a Baguio con salidas regulares. En coche particular se toma la TPLEX y luego se sube por la Marcos Highway o por la Kennon Road. Como el tráfico en las carreteras de montaña es muy denso los fines de semana del festival, muchos viajeros eligen autobuses nocturnos para llegar al centro antes de los cortes.
 

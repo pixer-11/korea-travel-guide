@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gapyeong-jarasum-jazz-festival
-srcHash: 'f33b9b4a9148'
+srcHash: '2f01e6edf756'
 title: 'Festival de Jazz de Jarasum: fechas, entradas y recinto (Gapyeong)'
 description: Para su edición de 2026, el Festival de Jazz de Jarasum, el más conocido de Corea del Sur, anunció las fechas del 9 al 11 de octubre de 2026 en la isla de Jarasum (Gapyeong-gun, Gyeonggi-do), con un cartel de jazz internacional.
 quickAnswer: Las fechas anunciadas para el Festival de Jazz de Jarasum 2026 eran del 9 al 11 de octubre de 2026, en la isla de Jarasum, en Gapyeong-gun (Gyeonggi-do). Es el festival de jazz más conocido de Corea del Sur y reúne a artistas internacionales. El programa y los enlaces para comprar entradas se publicaban en el sitio oficial de la organización. La mayoría del público viajaba en tren desde Seúl hasta la estación de Gapyeong. Desde allí había unos 20 minutos a pie hasta la isla.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llegaba a Jarasum desde Seúl?
     a: Se tomaba la línea Gyeongchun o el ITX-Cheongchun, que es más rápido, hasta la estación de Gapyeong. Desde allí, el recinto quedaba a unos 20 minutos a pie en dirección al río. En la estación también esperaban taxis.
   - q: ¿Dónde se publicaban el cartel y la información sobre las entradas?
-    a: El programa y los detalles de las entradas aparecían en el sitio web oficial del festival, a cargo de la organización. Como no se nos facilitaron ni artistas ni precios, esta guía no los recoge.
+    a: El programa y los detalles de las entradas aparecían en el sitio web oficial del festival, a cargo de la organización. Esta guía no recoge ni artistas ni precios.
   - q: ¿Había asientos o convenía llevar algo para sentarse?
     a: La zona principal era una explanada de césped al aire libre. El público solía llevar esterillas de pícnic o lonas para el suelo y sillas plegables bajas. También llevaba alguna prenda de abrigo, porque en octubre las noches junto al río son frescas.
   - q: ¿Qué otros lugares hay cerca del recinto?
@@ -28,7 +28,7 @@ El festival se celebra aquí desde 2004. Su fórmula era sencilla: jazz internac
 
 Las fechas anunciadas para la edición de 2026 eran del **9 al 11 de octubre de 2026**: arrancaba el viernes 9 de octubre y se despedía el domingo 11 de octubre. Era un fin de semana completo en la época más agradable del año en Corea, de días despejados y noches frescas junto al agua.
 
-La organización gestionaba un sitio web oficial del festival, donde se publicaban el programa, los tipos de entrada y la información sobre transporte. Como no se nos facilitaron ni artistas ni precios, esta guía no los incluye. El sitio oficial era la única fuente fiable sobre el cartel y sobre lo que incluía cada entrada.
+La organización gestionaba un sitio web oficial del festival, donde se publicaban el programa, los tipos de entrada y la información sobre transporte. Esta guía no incluye ni artistas ni precios. El sitio oficial era la única fuente fiable sobre el cartel y sobre lo que incluía cada entrada.
 
 ## Cómo llegar a Jarasum desde Seúl
 

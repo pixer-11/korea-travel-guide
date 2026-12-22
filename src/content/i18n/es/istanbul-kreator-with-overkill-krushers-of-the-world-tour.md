@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-kreator-with-overkill-krushers-of-the-world-tour
-srcHash: '27ea4a9e217a'
+srcHash: '247d5ab6bd72'
 title: 'Kreator con Overkill - Krushers of the World Tour: fechas, entradas y recinto (Estambul)'
 description: El domingo 15 de noviembre de 2026, la Krushers of the World Tour de Kreator con Overkill llega al JJ Arena de Estambul. Es la única fecha en Turquía de los veteranos del thrash alemán.
 quickAnswer: El domingo 15 de noviembre de 2026, la Krushers of the World Tour de Kreator con Overkill llega al JJ Arena de Estambul. Es la única fecha en Turquía de los veteranos del thrash alemán. Los invitados especiales son los estadounidenses Overkill, de Nueva Jersey, de modo que el cartel reúne a dos de las bandas más longevas del thrash.
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche, dos linajes del thrash
 
-Estambul tiene una sola fecha en esta gira. Kreator encabeza el cartel en el JJ Arena el domingo 15 de noviembre de 2026, con Overkill como invitados especiales. Según la información de la que disponemos, no hay segunda noche ni otra parada en Turquía.
+Estambul tiene una sola fecha en esta gira. Kreator encabeza el cartel en el JJ Arena el domingo 15 de noviembre de 2026, con Overkill como invitados especiales. Esta guía no recoge una segunda noche ni otra parada en Turquía.
 
 Si la combinación funciona es porque ambas bandas crecieron en paralelo. Kreator surgió a principios de los años ochenta en Essen, en la cuenca alemana del Ruhr. Por aquellas mismas fechas se formaba Overkill en Nueva Jersey. Las dos llevan más de cuatro décadas sacando discos y girando sin parar.
 

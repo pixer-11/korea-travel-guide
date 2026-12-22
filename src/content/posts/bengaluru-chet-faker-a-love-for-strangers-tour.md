@@ -32,7 +32,7 @@ faq:
   - q: When is the Chet Faker Bengaluru show?
     a: September 20, 2026, the final date of a three-city Indian run that also includes Delhi NCR (Sept 18) and Mumbai (Sept 19).
   - q: What venue is the Bengaluru show at?
-    a: The specific venue isn't detailed in the available tour information here. The date itself was set for September 20, 2026, closing the three-city run.
+    a: This guide doesn't name a specific venue. The date itself was set for September 20, 2026, closing the three-city run.
   - q: Where can I buy tickets for the Bengaluru date?
     a: Tickets were sold through the single ticketing platform named for the tour. Third-party resale sites carry the usual risks of overpaying or ending up with invalid tickets.
   - q: How do I get to the venue given Bengaluru traffic?
@@ -44,7 +44,7 @@ draft: false
 ---
 ## Venue and timing
 
-The specific venue for the Bengaluru date isn't detailed in the available tour information. Indian tour stops of this scale typically land in one of the city's mid-to-large indoor venues or outdoor grounds equipped for international production. The exact address, doors time and curfew sat with the promoter. Once that location is known, it's what decides which part of the city makes sense as a base.
+This guide doesn't name a specific venue for the Bengaluru date. Indian tour stops of this scale typically land in one of the city's mid-to-large indoor venues or outdoor grounds equipped for international production. The exact address, doors time and curfew sat with the promoter. Once that location is known, it's what decides which part of the city makes sense as a base.
 
 ## Getting tickets without overpaying
 

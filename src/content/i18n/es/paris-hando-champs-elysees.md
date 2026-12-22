@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-hando-champs-elysees
-srcHash: '8847bfb94bb9'
+srcHash: '9a5cc430e07b'
 title: 'Hando Champs-Élysées: guía de viaje de París'
 description: Hando Champs-Élysées es un restaurante japonés situado a pocos pasos de los Campos Elíseos, en el distrito 8 de París.
 quickAnswer: A pocos pasos de los Campos Elíseos (Champs-Élysées), en el distrito 8 de París, se encuentra el restaurante japonés Hando Champs-Élysées. Abrió sus puertas en 2026 y es el local más reciente y ambicioso de la marca Hando. Al frente de la cocina está la chef Chiharu Takada, y el interiorismo lleva la firma de Studio Friedman & Versace. No hemos podido confirmar el horario ni el sistema de reservas, así que le recomendamos consultar los canales oficiales del restaurante y reservar antes de acudir.
@@ -28,7 +28,7 @@ Hando Champs-Élysées apuesta por otro camino. Este restaurante japonés, situa
 
 La cocina está en manos de la chef Chiharu Takada. Su nombre es el principal motivo de la expectación que ha despertado esta apertura, y es ella quien marca el rumbo culinario de este local insignia.
 
-No hemos tenido acceso a la carta y preferimos no hacer conjeturas. Además, es habitual que los platos y los formatos de un restaurante nuevo cambien durante los primeros meses. Antes de reservar, consulte la carta vigente en la web o en las redes sociales del propio restaurante, donde también se publicarán los precios.
+Esta guía no recoge la carta. Además, es habitual que los platos y los formatos de un restaurante nuevo cambien durante los primeros meses. Antes de reservar, consulte la carta vigente en la web o en las redes sociales del propio restaurante, donde también se publicarán los precios.
 
 Al hacer la reserva conviene plantear algunas cuestiones prácticas:
 
@@ -52,7 +52,7 @@ La línea 1 del metro pasa justo por debajo de los Campos Elíseos, por lo que e
 - **Franklin D. Roosevelt** (líneas 1 y 9), en el tramo bajo, junto a la glorieta del Rond-Point
 - **Charles de Gaulle–Étoile** (líneas 1, 2 y 6, además del RER A), junto al Arco del Triunfo
 
-La información de la que disponemos no incluía la dirección exacta. Compruébela antes de salir y elija la estación más próxima. Desde cualquiera de las tres se camina por aceras amplias, sin dificultad incluso con zapatos de vestir.
+Esta guía no indica la dirección exacta. Compruébela antes de salir y elija la estación más próxima. Desde cualquiera de las tres se camina por aceras amplias, sin dificultad incluso con zapatos de vestir.
 
 No es buena idea venir en coche. El tráfico en torno a la plaza de l'Étoile es célebre por su caos, y en el distrito 8 apenas hay aparcamiento. Para volver de madrugada, un taxi o un vehículo con conductor que le deje en la puerta es una opción perfectamente válida.
 

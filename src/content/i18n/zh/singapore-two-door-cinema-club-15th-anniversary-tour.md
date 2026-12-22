@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-two-door-cinema-club-15th-anniversary-tour
-srcHash: '5883225ad568'
+srcHash: '31ac64b99a98'
 title: Two Door Cinema Club 15周年巡演新加坡站：日期、门票与场地
 description: Two Door Cinema Club 15周年巡演新加坡站的演出日期为2026年12月4日，场地是福康宁公园（Fort Canning Park）里的开阔草坪福康宁绿地（Fort Canning Green）。
 quickAnswer: Two Door Cinema Club 15周年巡演新加坡站的演出日期为2026年12月4日，场地是福康宁公园（Fort Canning Park）里的开阔草坪福康宁绿地（Fort Canning Green）。离场地最近的地铁站有多美歌（Dhoby Ghaut）、福康宁（Fort Canning）和克拉码头（Clarke Quay）。购票链接可在主办方的演出页面找到，乐队官网的巡演日程中也有。
@@ -65,6 +65,6 @@ faq:
 
 ## 门票与演出信息
 
-新加坡站的购票链接在演出主办方的页面上，乐队官网则列有完整的15周年巡演日程。我们没有拿到票价和演出时间，因此本文不做列出。票价档位和入场时间由主办方确定，并印在门票上。
+新加坡站的购票链接在演出主办方的页面上，乐队官网则列有完整的15周年巡演日程。本文没有列出票价和演出时间。票价档位和入场时间由主办方确定，并印在门票上。
 
 从本地区其他地方飞来的乐迷，大多住在克拉码头、政府大厦（City Hall）或乌节一带。从这几处到草坪，坐一小段地铁或走路都能到。演出结束时成千上万人同时离场，住得近就显得格外重要。

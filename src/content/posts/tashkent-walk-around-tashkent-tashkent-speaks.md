@@ -56,7 +56,7 @@ The nearest metro stops are **Mustaqillik Maydoni** and **Paxtakor**, both on th
 
 ## Dates and tickets
 
-The announced date is **October 8, 2026**, with repeat walks scheduled through the season. Ticketing and the exact meeting point sit with the event's organiser within the city cultural programme. This page names no price, because none was supplied.
+The announced date is **October 8, 2026**, with repeat walks scheduled through the season. Ticketing and the exact meeting point sit with the event's organiser within the city cultural programme. This page names no price.
 
 October is among Tashkent's most comfortable walking months. Summer heat has broken, days are usually mild and evenings turn cool, so attendees generally bring a light layer. The canal-side plane trees start to colour through the month. A walk along the embankment typically covers a few kilometres at an easy pace on flat paving.
 

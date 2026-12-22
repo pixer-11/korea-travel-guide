@@ -10,8 +10,8 @@ eventEndDate: '2027-01-10'
 eventRecurring: true
 eventVenue: Victoria Park Tennis Stadium
 eventOrganizer:
-  name: ATP Tour
-  url: https://www.atptour.com
+  name: Hong Kong, China Tennis Association
+  url: https://www.hkmenstennisopen.com/en/
 eventFactsAsked: true
 tags:
   - hong kong
@@ -29,18 +29,17 @@ faq:
   - q: What is the weather like for January matches?
     a: January falls in Hong Kong's dry season, with mild, cool days. The stadium court is open-air, and evening sessions can feel chilly, so spectators often bring a light layer.
 aiGenerated: true
-draft: true
+draft: false
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/ATP_Tennis_Finals_at_The_O2.jpg/3840px-ATP_Tennis_Finals_at_The_O2.jpg
-  credit: 'Photo: David Jones / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/8/84/Victoria_Park_Overview_201810_%28cropped%29.jpg
+  credit: 'Photo: Wpcpey / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:ATP_Tennis_Finals_at_The_O2.jpg
+  source: https://commons.wikimedia.org/wiki/File:Victoria_Park_Overview_201810_(cropped).jpg
   focus:
-    x: 50
-    'y': 40
-updatedDate: '2026-12-06'
-eventVerifiedOn: '2026-12-06'
-heldReason: content
+    x: 80
+    'y': 55
+updatedDate: '2026-12-22'
+eventVerifiedOn: '2026-12-22'
 ---
 
 ## Eight days of January tennis in Causeway Bay

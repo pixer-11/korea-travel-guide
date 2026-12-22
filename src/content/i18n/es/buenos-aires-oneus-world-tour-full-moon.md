@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-oneus-world-tour-full-moon
-srcHash: '136c9fcf4f92'
+srcHash: '8e4928e449bf'
 title: 'ONEUS World Tour [Full Moon]: fechas, entradas y recinto (Buenos Aires)'
 description: La fecha de ONEUS World Tour [Full Moon] en Buenos Aires (Argentina) es el 4 de noviembre de 2026. Es una de las paradas sudamericanas de una gira que pasa también por São Paulo y Santiago.
 quickAnswer: La fecha de ONEUS World Tour [Full Moon] en Buenos Aires (Argentina) es el 4 de noviembre de 2026. Es una de las paradas sudamericanas de una gira que pasa también por São Paulo y Santiago. En sus canales oficiales, el organizador publica el recinto, los horarios y los enlaces de venta de entradas. En Buenos Aires, los fans suelen hacer cola durante horas antes de la apertura de puertas y se desplazan en Subte o en colectivo con la tarjeta SUBE.
@@ -28,7 +28,7 @@ En Buenos Aires, noviembre es pleno final de primavera. Las noches son templadas
 
 ## Entradas, recinto y dónde encontrar la información
 
-En sus propios canales, el organizador publica el recinto, el horario de apertura de puertas y los enlaces oficiales de venta de entradas. Esa es la fuente de confianza, por encima de las publicaciones de reventa que circulan en los chats grupales de fans. Como nuestra información no incluye precios, duración del espectáculo ni teloneros, esta guía no menciona ninguno de esos datos.
+En sus propios canales, el organizador publica el recinto, el horario de apertura de puertas y los enlaces oficiales de venta de entradas. Esa es la fuente de confianza, por encima de las publicaciones de reventa que circulan en los chats grupales de fans. Esta guía no menciona precios, duración del espectáculo ni teloneros.
 
 Para un concierto entre semana, en Buenos Aires suele ocurrir lo siguiente:
 

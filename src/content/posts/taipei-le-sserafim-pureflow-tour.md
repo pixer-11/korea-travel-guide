@@ -62,7 +62,7 @@ The building also houses an ice rink, Taipei Arena Ice Land. Don't be surprised 
 
 ## Tickets, seats and where the details live
 
-Ticketing for Taipei Arena concerts runs through the promoter and its ticketing partner, not the arena itself. The ticket listing carries the seat map, the price tiers and the entry rules for each night. That includes ID requirements and what you're allowed to bring inside. This guide prints no prices, because none were supplied.
+Ticketing for Taipei Arena concerts runs through the promoter and its ticketing partner, not the arena itself. The ticket listing carries the seat map, the price tiers and the entry rules for each night. That includes ID requirements and what you're allowed to bring inside. This guide prints no prices.
 
 Some practical points that hold for shows here:
 

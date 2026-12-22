@@ -50,7 +50,7 @@ The date is a single Saturday show. That shapes everything around it.
 
 BoyNextDoor are a six-member group under KOZ Entertainment, a HYBE label, and they debuted in 2023. The members are Sungho, Riwoo, Jaehyun, Taesan, Leehan and Woonhak. Their sound leans bright and conversational: songs written like messages to a friend rather than arena anthems. "Vol.2" in the tour name marks it as the follow-up to an earlier Knock On run.
 
-No setlist, support act or show time is part of what's known here, and this guide doesn't guess at them. What's fixed is the city, the venue and the night.
+This guide doesn't guess at the setlist, support act or show time. What's fixed is the city, the venue and the night.
 
 ## Inside the Indoor Stadium
 

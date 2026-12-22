@@ -15763,6 +15763,12 @@
   "reason": "hand-reviewed: skyline strip wider than 3.3:1, blurry sliver in a 16:9 banner (owner photo review 2026-11-13)",
   "at": "2026-11-12T15:42:46.802Z"
  },
+ "hong-kong-atp-hong-kong-tennis-open\u0001https://upload.wikimedia.org/wikipedia/commons/8/84/Victoria_Park_Overview_201810_%28cropped%29.jpg": {
+  "slug": "hong-kong-atp-hong-kong-tennis-open",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Victoria Park with the tennis stadium, the venue — Aerial view shows tennis courts venue complex in Hong Kong",
+  "at": "2026-12-22T03:01:53.976Z"
+ },
  "hong-kong-atp-hong-kong-tennis-open\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Cincinnati-Tennis-2015-ATP-WTA-98_%2820232731523%29.jpg/3840px-Cincinnati-Tennis-2015-ATP-WTA-98_%2820232731523%29.jpg": {
   "slug": "hong-kong-atp-hong-kong-tennis-open",
   "verdict": "MISMATCH",

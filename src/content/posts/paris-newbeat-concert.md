@@ -69,7 +69,7 @@ Parking near Bastille is scarce and expensive, so most concertgoers take the Met
 
 ## Tickets and the official details
 
-The concert's date and venue are fixed: December 15, 2026, at Café de la Danse. The ticketing partner's page and the organiser's announcements hold the ticket links, door times and age or entry rules. Prices aren't given here because none were supplied with the event details, and a guessed figure would only mislead you.
+The concert's date and venue are fixed: December 15, 2026, at Café de la Danse. The ticketing partner's page and the organiser's announcements hold the ticket links, door times and age or entry rules. Prices aren't given here.
 
 A venue this small sells a limited number of tickets. Fans usually buy through the official ticketing link rather than resale sites. Resold tickets often break venue rules, and named or mobile tickets may not transfer.
 

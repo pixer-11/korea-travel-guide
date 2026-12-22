@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-k-pop-forever-uk-tour
-srcHash: '1ae50d6df980'
+srcHash: 'aec844beaf5a'
 title: 'K-Pop Forever! - UK Tour en Cardiff: fechas, entradas y recinto'
 description: La parada de K-Pop Forever! - UK Tour en Cardiff está fijada para el sábado 12 de diciembre de 2026.
 quickAnswer: La gira K-Pop Forever! - UK Tour tiene fecha en Cardiff el sábado 12 de diciembre de 2026. Se trata de un gran concierto homenaje que repasa éxitos de Blackpink, BTS, Twice y otros grupos, además de canciones de KPop Demon Hunters. El recinto de Cardiff y los enlaces de venta de entradas figuran en los canales oficiales de la gira, y los fans suelen aprovechar para pasar la velada completa en el centro de la ciudad.
@@ -46,7 +46,7 @@ En estos conciertos los fans suelen vestirse para la ocasión. Abundan la ropa d
 
 La fecha de Cardiff es fija: el **12 de diciembre de 2026**, una de las paradas de una gira por todo el Reino Unido. En la web oficial de la gira se reúnen el calendario completo, el recinto de Cardiff y los enlaces de venta de entradas.
 
-Esta guía no indica precios ni horarios de apertura de puertas. Ninguno de esos datos figura en la información de la que disponemos, y una cifra inventada es peor que ninguna. Las categorías de entrada y las posibles restricciones de edad las fijan el recinto y el organizador, y aparecen en la página de venta.
+Esta guía no indica precios ni horarios de apertura de puertas. Las categorías de entrada y las posibles restricciones de edad las fijan el recinto y el organizador, y aparecen en la página de venta.
 
 Además, un sábado de diciembre en Cardiff coincide con un fin de semana de compras y de temporada de rugby. Las habitaciones de hotel del centro pueden agotarse pronto. Los fans que vienen de fuera suelen alojarse cerca de Cardiff Central o en la zona de la bahía, donde hay más oferta.
 

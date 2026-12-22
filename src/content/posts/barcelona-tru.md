@@ -17,7 +17,7 @@ faq:
   - q: Do I need a reservation at Trü?
     a: Booking is strongly advised. It is one of 2026's most talked-about Barcelona openings, so reserve through whichever channel the restaurant lists and confirm the day before.
   - q: What are Trü's opening hours?
-    a: We haven't been given a verified schedule, and new restaurants often change their hours in the first months. Confirm them on the restaurant's own channels before you visit.
+    a: This guide doesn't list opening hours, and new restaurants often change theirs in the first months. Confirm them on the restaurant's own channels before you visit.
   - q: How is Trü different from Aürt?
     a: Aürt is Martínez's starred fine-dining restaurant at the Hilton Diagonal Mar. Trü is the informal version, a more casual meal from the same chef without the format of a long tasting menu.
 aiGenerated: true
@@ -66,7 +66,7 @@ You can still set your expectations. A casual offshoot from a starred chef usual
 Talk about a new opening tends to fill the bookings before most visitors catch up. Plan around that.
 
 - **Book ahead.** Use whichever booking channel the restaurant lists on its official site or social accounts, and confirm the day before.
-- **Confirm the hours yourself.** We haven't been given a verified schedule, and new places often change their days in the first season.
+- **Confirm the hours yourself.** This guide doesn't list them, and new places often change their days in the first season.
 - **Try for a seat at the opening hour.** Rooms are usually easiest to get into before the main service fills up.
 - **Pay by card.** Card and contactless payment are standard in Barcelona restaurants, and nobody will expect cash.
 - **Tip lightly.** Service isn't treated the way it is in the US. People round up or leave a small extra for good service, and that is entirely optional.

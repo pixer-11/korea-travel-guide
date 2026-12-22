@@ -1,6 +1,6 @@
 ---
 title: 'BTS ARIRANG World Tour: Dates, Tickets & Venue (Singapore)'
-description: 'BTS ARIRANG World Tour Singapore dates are 17 to 22 December 2026: six nights at the National Stadium in Kallang, with tickets sold only through official channels.'
+description: 'BTS ARIRANG World Tour Singapore dates are 17, 19, 20 and 22 December 2026: four nights at the National Stadium in Kallang, with tickets sold only through official channels.'
 country: Singapore
 region: Singapore
 category: event
@@ -25,10 +25,10 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: 'BTS ARIRANG World Tour Singapore dates are 17 to 22 December 2026: six nights at the National Stadium in Kallang, with tickets sold only through official channels. Stadium MRT on the Circle Line drops you at the venue. Check the official BTS and promoter announcements for show times and ticketing before you buy anything.'
+quickAnswer: 'BTS ARIRANG World Tour Singapore dates are 17, 19, 20 and 22 December 2026: four nights at the National Stadium in Kallang, with tickets sold only through official channels. Stadium MRT on the Circle Line drops you at the venue. Check the official BTS and promoter announcements for show times and ticketing before you buy anything.'
 faq:
   - q: When and where is the BTS ARIRANG World Tour in Singapore?
-    a: It is announced as six nights, 17 to 22 December 2026, at the National Stadium in Kallang. Confirm exact dates and show times on the official BTS and promoter channels.
+    a: There are four shows, on 17, 19, 20 and 22 December 2026, at the National Stadium in Kallang. There is no show on the 18th or the 21st. Confirm show times on the official BTS and promoter channels.
   - q: Where should I buy tickets?
     a: Only from the ticketing partner named in BTS's official announcements and the Singapore promoter's announcement. Avoid resellers and social-media sellers asking for bank transfers, because scams are common and resold tickets may be refused at the gate. Current prices are listed on the official ticketing page.
   - q: What is the best way to get to the National Stadium?
@@ -45,15 +45,15 @@ eventOrganizer:
   url: https://www.livenation.sg/
 ---
 
-Six nights in a row is a long run, even for a stadium. BTS brings the ARIRANG tour to Singapore's National Stadium from 17 to 22 December 2026, and that makes it the last big K-pop event of the year in Singapore. The tour takes its name from *Arirang*, the best-known Korean folk song. For a week in December, Kallang belongs to ARMY.
+Four nights is a long run, even for a stadium. BTS brings the ARIRANG tour to Singapore's National Stadium on 17, 19, 20 and 22 December 2026, and that makes it the last big K-pop event of the year in Singapore. The tour takes its name from *Arirang*, the best-known Korean folk song. For a week in December, Kallang belongs to ARMY.
 
 This guide covers what is known: the dates, the venue, how to get there and how a stadium night in Singapore works. Confirm timing and tickets on the official site before you book flights or hotels.
 
-## Six nights at the National Stadium
+## Four nights at the National Stadium
 
-The announced run is 17, 18, 19, 20, 21 and 22 December 2026. That is unusual for Singapore. Most international acts here play one to three nights, so six dates suggests the promoter expects heavy demand from around the region.
+The shows are on 17, 19, 20 and 22 December 2026: a Thursday, a Saturday, a Sunday and a Tuesday. There is no show on the 18th or the 21st. A run this long is unusual for Singapore. Most international acts here play one to three nights, so four dates suggests the promoter expected heavy demand from around the region.
 
-Look at the full span before you decide which night to go. Weeknight shows in the middle of the run usually draw fewer people flying in for the weekend. The 19th and 20th fall on a Saturday and Sunday, and Kallang's hotels and MRT trains fill up accordingly. Daily show times are posted with official ticketing, so check them there rather than guessing.
+Look at all four dates before you decide which night to go. Weeknight shows usually draw fewer people flying in for the weekend. The 19th and 20th fall on a Saturday and Sunday, and Kallang's hotels and MRT trains fill up accordingly. Daily show times are posted with official ticketing, so check them there rather than guessing.
 
 ## Getting tickets without getting burned
 

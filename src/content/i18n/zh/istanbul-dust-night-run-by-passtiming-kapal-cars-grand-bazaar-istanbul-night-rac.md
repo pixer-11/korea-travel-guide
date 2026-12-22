@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-dust-night-run-by-passtiming-kapal-cars-grand-bazaar-istanbul-night-rac
-srcHash: '1071966d03dc'
+srcHash: '0c3aa2a78146'
 title: PassTiming主办DUST Night Run（伊斯坦布尔大巴扎夜跑）：日期、报名与场地（伊斯坦布尔）
 description: 由PassTiming主办的DUST Night Run（伊斯坦布尔大巴扎夜跑）本届日期为2026年12月20日，赛区位于伊斯坦布尔法提赫区（Fatih）的切姆贝利塔什广场（Çemberlitaş）和大巴扎（Kapalıçarşı）一带。
 quickAnswer: 由PassTiming主办的DUST Night Run（伊斯坦布尔大巴扎夜跑）本届日期为2026年12月20日，赛区位于伊斯坦布尔法提赫区（Fatih）的切姆贝利塔什广场（Çemberlitaş）和大巴扎（Kapalıçarşı）一带。报名和购票均通过主办方PassTiming办理。离赛区最近的两个车站是T1有轨电车的切姆贝利塔什站和贝亚济特-大巴扎站（Beyazıt-Kapalıçarşı）。
@@ -28,7 +28,7 @@ DUST Night Run以这座广场和大巴扎周边的街道为舞台。这是一场
 
 基本信息很简单：本届日程为**2026年12月20日**，主办方为**PassTiming**，赛事报名也由PassTiming负责。
 
-目前已经核实的信息只有日期、主办方和大致区域，比赛距离、起跑时间、组别和报名费均不在其列。本指南不作猜测，因此略去这些内容。比赛距离、领物安排和价格等信息，跑者可以在主办方的官方渠道查到。
+本指南只介绍日期、主办方和大致区域。比赛距离、起跑时间、组别和报名费不在此列出。比赛距离、领物安排和价格等信息，跑者可以在主办方的官方渠道查到。
 
 ## 大巴扎休市的星期天
 

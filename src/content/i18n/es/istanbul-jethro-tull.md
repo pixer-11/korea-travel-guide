@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-jethro-tull
-srcHash: 'bf0ad25e9b9a'
+srcHash: 'f32ce89f65c9'
 title: 'Jethro Tull en Estambul: fechas, entradas y recinto'
 description: La fecha anunciada para el concierto de Jethro Tull en Estambul era el 14 de noviembre de 2026, en el Turkcell Stage de Zorlu PSM, el centro de artes escénicas de Zorlu Center, en Beşiktaş.
 quickAnswer: La fecha anunciada para el concierto de Jethro Tull en Estambul era el 14 de noviembre de 2026. El escenario era el Turkcell Stage de Zorlu PSM, el centro de artes escénicas situado dentro de Zorlu Center, en Beşiktaş. Las entradas se vendían en la web del propio Zorlu PSM y en su taquilla. El recinto queda a pocos minutos a pie de la estación de metro de Gayrettepe (M2) y del intercambiador de Metrobüs de Zincirlikuyu.
@@ -28,7 +28,7 @@ Lo que la mayoría de los seguidores quiere escuchar son los temas antiguos:
 - Fragmentos de *Thick as a Brick* (1972), concebido en origen como una única pieza que ocupaba todo el álbum
 - «Living in the Past» y «Bourrée»
 
-La fecha de Estambul era el 14 de noviembre de 2026. Ni el repertorio ni los músicos de la gira para este concierto figuran entre los datos conocidos, por lo que esta guía no los menciona.
+La fecha de Estambul era el 14 de noviembre de 2026. Esta guía no recoge el repertorio ni los músicos de la gira para este concierto.
 
 ## El Turkcell Stage de Zorlu PSM por dentro
 

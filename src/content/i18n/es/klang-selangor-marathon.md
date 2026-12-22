@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: klang-selangor-marathon
-srcHash: '370fe78524bb'
+srcHash: '4d634d053f2d'
 title: 'Maratón de Selangor: fechas, inscripciones y sede (Klang)'
 description: El Maratón de Selangor estaba previsto para el domingo 1 de noviembre de 2026 en Klang (Selangor), con distancias que iban desde los 5K hasta el maratón completo.
 quickAnswer: El Maratón de Selangor estaba previsto para el domingo 1 de noviembre de 2026 en Klang (Selangor), con distancias que iban desde los 5K hasta el maratón completo. La inscripción, las cuotas y la entrega de dorsales corrían a cargo de la organización. Como la salida en Klang era antes del amanecer y a esas horas no circulaban trenes, los corredores solían llegar desde Kuala Lumpur en coche o en Grab, o bien pasaban la noche en la ciudad.
@@ -32,7 +32,7 @@ Estos fueron los datos anunciados:
 - **Lugar:** Klang (Selangor), a unos 30km al oeste del centro de Kuala Lumpur
 - **Distancias:** varias categorías, desde los 5K hasta el maratón completo
 
-Las cuotas, los límites por categoría y el punto exacto de salida y meta los fijaba la organización, y la inscripción se hacía a través de su propia página. Aquí no figura ninguna cuota porque no se publicó, y una cifra inventada sería peor que ninguna.
+Las cuotas, los límites por categoría y el punto exacto de salida y meta los fijaba la organización, y la inscripción se hacía a través de su propia página. Aquí no figura ninguna cuota.
 
 ## Por qué se sale de noche
 

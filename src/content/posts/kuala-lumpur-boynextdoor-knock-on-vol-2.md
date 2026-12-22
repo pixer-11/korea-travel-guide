@@ -71,7 +71,7 @@ Rail fares are paid with a Touch 'n Go card or a contactless bank card at the ga
 
 ## Tickets, tiers and the seat map
 
-The tiers and seat plan belong to the show's promoter and its ticketing partner. This guide gives no prices, because none were supplied. Any figure you see quoted elsewhere without a source is a guess.
+The tiers and seat plan belong to the show's promoter and its ticketing partner. This guide gives no prices. Any figure you see quoted elsewhere without a source is a guess.
 
 Here is how the arena layout usually works for seated shows like this one:
 

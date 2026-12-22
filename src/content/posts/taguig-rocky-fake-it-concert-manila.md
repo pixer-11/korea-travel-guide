@@ -71,7 +71,7 @@ Traffic is the real issue in December. Metro Manila roads get much heavier in th
 
 ## Tickets, seats and what the tiers mean
 
-Ticket tiers and prices are set by the concert's organiser. Prices differ by section, and no figure appears here because none was supplied.
+Ticket tiers and prices are set by the concert's organiser. Prices differ by section, and no figure appears here.
 
 At a hall this size, the most-wanted seats are the front sections nearest the stage. K-pop fan concerts often add benefits to higher tiers, such as group photos, send-offs or a sound check. Fans usually go by the tier description for this show rather than assuming a benefit carries over from another one.
 

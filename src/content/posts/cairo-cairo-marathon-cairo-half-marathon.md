@@ -51,7 +51,7 @@ The 14th Cairo Marathon is held on Friday, April 2, 2027. Friday is the start of
 - **10km**: popular with club runners and first-timers moving up
 - **5km**: the family and casual-runner option
 
-Despite the "marathon" in the title, the facts list no full 42.2km distance for this edition. The half is the longest race on the day.
+Despite the "marathon" in the title, this guide lists no full 42.2km distance for this edition. The half is the longest race on the day.
 
 ## Why Heliopolis works for running
 

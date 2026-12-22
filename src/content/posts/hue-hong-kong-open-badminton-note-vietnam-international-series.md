@@ -64,7 +64,7 @@ In the early rounds, several courts run at once on green mats under bright overh
 
 ## Venue and tickets
 
-The verified facts place the tournament in Hue City but do not name the hall. Entry arrangements for International Series events are handled locally by the organiser, so the venue and any ticket details sit with the organiser rather than a global platform. The BWF lists its sanctioned tournaments on its tournament software site. Draws and match results for events at this level are normally posted there.
+This guide places the tournament in Hue City but does not name the hall. Entry arrangements for International Series events are handled locally by the organiser, so the venue and any ticket details sit with the organiser rather than a global platform. The BWF lists its sanctioned tournaments on its tournament software site. Draws and match results for events at this level are normally posted there.
 
 ## Watching from the stands in Hue
 

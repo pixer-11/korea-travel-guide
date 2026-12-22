@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-j-y-park-concert-wet
-srcHash: '1c2621d41c92'
+srcHash: 'f88a6a31eea3'
 title: 'J.Y. Park Concert WET: fechas, entradas y recinto (Seúl)'
 description: Las fechas de J.Y. Park Concert WET son del 24 al 26 de diciembre de 2026, en el Olympic Hall del Parque Olímpico de Seúl. Es el concierto de fin de año del cantante y productor, que abarca Nochebuena, Navidad y el día siguiente.
 quickAnswer: Las fechas de J.Y. Park Concert WET son del 24 al 26 de diciembre de 2026, en el Olympic Hall del Parque Olímpico de Seúl. En estas tres noches de Nochebuena, Navidad y el día siguiente, el cantante y productor ofrece su concierto de fin de año. El recinto se encuentra en Songpa-gu, a pocos minutos a pie de la estación de Olympic Park, en la línea 5 del metro.
@@ -24,7 +24,7 @@ WET es el concierto con el que J.Y. Park despide el año. Las fechas de esta edi
 
 Park fundó JYP Entertainment, la discográfica de TWICE y Stray Kids. Sobre el escenario, sin embargo, actúa como cantante y bailarín en solitario. Su repertorio abarca desde éxitos de los años noventa como "Honey" y "Elevator" hasta "When We Disco", el dúo que grabó con Sunmi en 2020. Cabe esperar sudor, tejidos elásticos y abundante coreografía por parte de un artista que ya ha cumplido los cincuenta.
 
-Ni los horarios ni el repertorio figuran entre los datos publicados, por lo que esta guía no especula sobre ellos.
+Esta guía no recoge ni los horarios ni el repertorio.
 
 ## Olympic Hall, Songpa-gu
 

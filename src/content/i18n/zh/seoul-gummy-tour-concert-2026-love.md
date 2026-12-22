@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-gummy-tour-concert-2026-love
-srcHash: '8afc36cd3bb0'
+srcHash: 'b58660ccfa8d'
 title: 'GUMMY Tour Concert 2026: Love首尔站：日期、门票与场馆'
 description: 'GUMMY Tour Concert 2026: Love首尔站在奖忠体育馆（Jangchung Arena）举行，日程为2026年12月12日至13日。'
 quickAnswer: 'GUMMY Tour Concert 2026: Love首尔站的举办地点为奖忠体育馆（Jangchung Arena），日程为2026年12月12日至13日。场馆位于中区奖忠洞，从地铁3号线东国大学站步行过去用不了几分钟。Gummy是韩国最具知名度的R&B与抒情歌手之一，这两晚她没有选择体育场，而是在一座中型室内场馆开唱。'
@@ -82,4 +82,4 @@ T-money交通卡地铁、公交通用，任何一家便利店都能充值。最�
 
 热门韩国演唱会的非官方转售十分普遍，诈骗同样屡见不鲜，歌迷一般只在官方售票方购票。
 
-本文未列出演出时间和票价，因为这两项不在已核实的信息之内。每晚演出的官方售票页面上都载有这两项信息。
+本文未列出演出时间和票价。每晚演出的官方售票页面上都载有这两项信息。

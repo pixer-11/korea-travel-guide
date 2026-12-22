@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'd1e7e6204aa3'
+srcHash: 'c1f0adc283f2'
 title: '캣츠아이: 더 와일드월드 투어 오클랜드 공연 일정·티켓·공연장 안내'
 description: '캣츠아이: 더 와일드월드 투어의 오클랜드 일정은 2027년 3월 5일과 6일, 이틀입니다. 두 공연 모두 장소는 브리토마트에서 동쪽으로 조금만 걸으면 닿는 마후후 크레센트의 스파크 아레나입니다.'
 quickAnswer: '캣츠아이: 더 와일드월드 투어의 오클랜드 일정은 2027년 3월 5일과 6일, 이틀입니다. 두 공연 모두 장소는 마후후 크레센트(Mahuhu Crescent)에 자리한 스파크 아레나(Spark Arena)이며, 브리토마트(Britomart)에서 동쪽으로 조금만 걸으면 됩니다. 주최사는 라이브 네이션 뉴질랜드입니다. 티켓 판매와 일정 안내는 ticketmaster.co.nz에서 이루어집니다.'

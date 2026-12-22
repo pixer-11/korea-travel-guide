@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-boynextdoor-knock-on-vol-2
-srcHash: '9b8bef4020c3'
+srcHash: '4c2c01841891'
 title: BOYNEXTDOOR KNOCK ON Vol.2吉隆坡站：日期、门票与场馆
 description: BOYNEXTDOOR KNOCK ON Vol.2吉隆坡站的演出日期为2026年12月26日，场地是Unifi Arena。这座室内馆位于市中心以南的武吉加里尔（Bukit Jalil）国家体育中心内。
 quickAnswer: BOYNEXTDOOR KNOCK ON Vol.2吉隆坡站的演出日期为2026年12月26日，场地是Unifi Arena。这座室内馆位于市中心以南的武吉加里尔（Bukit Jalil）国家体育中心内。前往场馆，一般是搭轻快铁大城堡线（Sri Petaling Line）到武吉加里尔站，再步行穿过体育中心园区。票档和座位安排由演出主办方负责，本文不提供票价。
@@ -42,7 +42,7 @@ BOYNEXTDOOR是HYBE旗下厂牌KOZ Entertainment推出的六人男团，成员为
 
 ## 门票、票档与座位图
 
-票档和座位图由演出主办方及其票务合作方负责。由于没有获得任何票价信息，本文不列价格。其他地方流传的数字若没有注明出处，都只是猜测。
+票档和座位图由演出主办方及其票务合作方负责。本文不列价格。其他地方流传的数字若没有注明出处，都只是猜测。
 
 像这样的坐席演出，场馆布局通常如下：
 

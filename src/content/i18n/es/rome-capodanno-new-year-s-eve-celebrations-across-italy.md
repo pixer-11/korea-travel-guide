@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: rome-capodanno-new-year-s-eve-celebrations-across-italy
-srcHash: '0d9197dd2094'
+srcHash: '6356ff6ce795'
 title: 'Capodanno (Nochevieja en toda Italia): fechas, entradas y recinto (Roma)'
 description: En Roma, el Capodanno (la Nochevieja que se festeja en toda Italia) gira en torno al concierto gratuito oficial de la ciudad en el Circo Máximo (Circo Massimo), así que no hacen falta entradas.
-quickAnswer: En Roma, el Capodanno (la Nochevieja que se festeja en toda Italia) gira en torno al concierto gratuito oficial de la ciudad en el Circo Máximo (Circo Massimo), así que no hacen falta entradas. Según el programa del concierto de bienvenida a 2026, el comienzo es a las 9:00/9:30 p. m. del 31 de diciembre de 2025 y la música se prolonga más allá de la medianoche, con Alessandra Amoroso, Fabri Fibra y Tananai en el cartel. El Capodanno cae cada año el 31 de diciembre; la fecha de esta página es el 31 de diciembre de 2026.
+quickAnswer: 'En Roma, el Capodanno (la Nochevieja que se festeja en toda Italia) gira en torno al concierto gratuito oficial de la ciudad en el Circo Máximo (Circo Massimo), así que no hacen falta entradas. El concierto de bienvenida a 2027 es el 31 de diciembre de 2026: empieza a las 21:00 y se prolonga más allá de la medianoche, con Fiorella Mannoia, Mannarino, Noemi y Gigi D''Agostino en el cartel. Otra página municipal indica las 21:30.'
 faq:
   - q: ¿Dónde es el concierto oficial de Nochevieja de Roma?
-    a: El recinto del concierto de bienvenida a 2026 es el Circo Máximo (Circo Massimo), el valle cubierto de hierba que ocupa la antigua pista de carreras de carros entre las colinas del Palatino y el Aventino. En esta edición no es la Plaza del Popolo (Piazza del Popolo).
+    a: El recinto del concierto de bienvenida a 2027 es el Circo Máximo (Circo Massimo), el valle cubierto de hierba que ocupa la antigua pista de carreras de carros entre las colinas del Palatino y el Aventino. No es la Plaza del Popolo (Piazza del Popolo).
   - q: ¿Hacen falta entradas para el Capodanno en el Circo Máximo?
     a: No. El concierto oficial es gratuito y de acceso libre, de modo que no hay entradas ni plazas reservadas. Los sitios junto al escenario son para quienes ya estén allí de pie.
   - q: ¿Quién actúa y a qué hora empieza?
-    a: El cartel del concierto de bienvenida a 2026 lo forman Alessandra Amoroso, Fabri Fibra y Tananai. Según el programa, el comienzo es a las 9:00/9:30 p. m. del 31 de diciembre de 2025, y el concierto continúa pasada la medianoche, ya el 1 de enero de 2026.
+    a: El cartel del concierto de bienvenida a 2027 lo forman Fiorella Mannoia, Mannarino, Noemi y Gigi D'Agostino. Según la web municipal de turismo, empieza a las 21:00 del 31 de diciembre de 2026 y continúa pasada la medianoche, ya el 1 de enero de 2027. Otra página de la misma web indica las 21:30.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La estación Circo Massimo, de la línea B del metro, da directamente al extremo sureste del valle. A una parada está Colosseo (línea B), desde donde se llega en unos 10–15 minutos a pie bajando por la Via di San Gregorio.
   - q: ¿Qué comen los italianos en Nochevieja?
@@ -24,18 +24,19 @@ Roma despide el año sobre una pista de carreras de carros. El Circo Máximo es 
 
 Hoy es un terreno abierto en el que apenas se ha construido nada: una explanada hundida, en ligera pendiente, rodeada por un camino para pasear. A un lado se alzan las ruinas de ladrillo de los palacios imperiales del Palatino. Gracias a esa forma, es el escenario predilecto de Roma para las grandes concentraciones gratuitas, y por él han pasado los Rolling Stones y Bruce Springsteen.
 
-En Nochevieja se monta un escenario en uno de los extremos y todo el valle se convierte en una gran pista para el público de pie. El recinto del concierto oficial de bienvenida a 2026 es el Circo Máximo y no la Plaza del Popolo (Piazza del Popolo), donde ha tenido lugar otros años.
+En Nochevieja se monta un escenario en uno de los extremos y todo el valle se convierte en una gran pista para el público de pie. El recinto del concierto oficial de bienvenida a 2027 es el Circo Máximo y no la Plaza del Popolo (Piazza del Popolo), donde ha tenido lugar otros años.
 
 ## Fechas, cartel y entradas
 
-El Capodanno cae cada año el 31 de diciembre, y la fiesta se alarga hasta el 1 de enero. La fecha de esta página es el 31 de diciembre de 2026.
+El Capodanno cae cada año el 31 de diciembre, y la fiesta se alarga hasta el 1 de enero.
 
-Datos del concierto oficial de Roma para recibir 2026:
+Datos del concierto oficial de Roma para recibir 2027, según la web municipal de turismo, Turismo Roma:
 
 - **Recinto:** Circo Máximo (Circo Massimo)
-- **Fecha:** 31 de diciembre de 2025, con música hasta pasada la medianoche, ya el 1 de enero de 2026
-- **Comienzo:** 9:00/9:30 p. m.
-- **Cartel:** Alessandra Amoroso, Fabri Fibra y Tananai
+- **Fecha:** jueves 31 de diciembre de 2026, con música hasta pasada la medianoche, ya el 1 de enero de 2027
+- **Comienzo:** 21:00 (otra página de la misma web indica las 21:30)
+- **Cartel:** Fiorella Mannoia, Mannarino, Noemi y Gigi D'Agostino
+- **Presentan:** Francesca Romana D'Andrea y Filippo Ferraro, de la emisora RDS
 - **Entradas:** no hay; el acceso es gratuito
 
 Gratuito significa acceso libre, no sitio reservado. Nadie le guardará un hueco, y la zona junto al escenario es para quien llegue primero.

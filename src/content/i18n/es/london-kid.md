@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-kid
-srcHash: 'a7d1b3810ef1'
+srcHash: '6953ceb1436f'
 title: 'KID: guía de viaje de Londres'
 description: En pleno Soho londinense, el chef Sertaç Dirik y el restaurador David Carter han abierto KID, un nuevo restaurante turco que cocina sobre brasas de carbón la gastronomía de Anatolia Central con producto británico.
 quickAnswer: En pleno Soho londinense, el chef Sertaç Dirik y el restaurador David Carter han abierto KID, un nuevo restaurante turco que cocina sobre brasas de carbón la gastronomía de Anatolia Central con producto británico. Abrió sus puertas en septiembre de 2026 y la crítica ya lo señala como un futuro clásico del barrio. Conviene reservar con antelación y consultar el horario y las condiciones de reserva vigentes antes de ir.
@@ -28,7 +28,7 @@ Todo gira en torno a las brasas, y eso lo condiciona todo. Cocinar sobre carbón
 
 Lo más interesante es el maridaje con el producto británico. Durante años, la parrilla turca en Londres se ha apoyado en ingredientes importados y en fórmulas conocidas. Aquí la técnica llega de Anatolia, mientras que la materia prima procede de mucho más cerca.
 
-Como no hemos tenido acceso a la carta, no aventuraremos platos ni precios. Antes de ir, consulte la carta actual en los canales propios del restaurante: una cocina recién inaugurada suele introducir cambios durante sus primeros meses.
+Esta guía no recoge platos ni precios. Antes de ir, consulte la carta actual en los canales propios del restaurante: una cocina recién inaugurada suele introducir cambios durante sus primeros meses.
 
 ## Dos nombres al frente
 
@@ -54,7 +54,7 @@ Nada de esto garantiza que figure en la carta de KID. Se trata del vocabulario r
 Un restaurante tan reciente y tan elogiado por la crítica se llena enseguida. Estas son las mejores formas de asegurarse un sitio:
 
 - **Reserve con antelación.** Hágalo a través del canal oficial de reservas del restaurante y, mientras no sepa lo contrario, dé por hecho que sin reserva es difícil entrar.
-- **Consulte el horario antes de salir.** No disponemos de horarios de apertura confirmados, y los restaurantes nuevos suelen ajustarlos durante su primera temporada.
+- **Consulte el horario antes de salir.** Esta guía no recoge los horarios de apertura, y los restaurantes nuevos suelen ajustarlos durante su primera temporada.
 - **Pregunte si admiten clientes sin reserva.** Algunos restaurantes del Soho guardan plazas en la barra o en el mostrador para quienes llegan sin reservar. Infórmese de la política de KID en lugar de darlo por supuesto.
 - **Vaya en grupo reducido.** En el centro de Londres suele ser más fácil encontrar mesa para dos que para seis.
 - **Pida para compartir.** Las comidas turcas de Anatolia y de parrilla suelen compartirse entre todos los comensales, así que lo mejor es pedir varios platos al centro en lugar de un principal por persona.
@@ -63,7 +63,7 @@ En cuanto al pago, los restaurantes londinenses aceptan tarjeta y pago sin conta
 
 ## Cómo llegar al Soho
 
-El Soho es un barrio pequeño y lo más práctico es llegar a pie desde las estaciones de metro que lo rodean. Como no conocemos la dirección exacta de KID, búsquela en la confirmación de la reserva y planifique desde ahí el último tramo.
+El Soho es un barrio pequeño y lo más práctico es llegar a pie desde las estaciones de metro que lo rodean. Esta guía no indica la dirección exacta de KID, así que búsquela en la confirmación de la reserva y planifique desde ahí el último tramo.
 
 - **Tottenham Court Road** (líneas Elizabeth, Central y Northern) queda en la esquina nororiental, cerca de Soho Square.
 - **Oxford Circus** (líneas Central, Victoria y Bakerloo) se encuentra en el límite noroeste.

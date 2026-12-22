@@ -1,6 +1,6 @@
 ---
 title: 'Golden Disc Awards (GDA): Dates, Tickets & Venue (Hanoi)'
-description: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, at the Vietnam Exposition Center in Dong Anh district, north of the Red River.
+description: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh district, north of the Red River.
 country: Vietnam
 region: Hanoi
 category: event
@@ -28,10 +28,10 @@ gallery:
 tags:
   - hanoi
   - event
-quickAnswer: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, at the Vietnam Exposition Center in Dong Anh district, north of the Red River. Tickets, the lineup for each night and seating plans come from the organiser's official GDA channels, and most visitors stay in central Hanoi and take a car to the venue.
+quickAnswer: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh district, north of the Red River. The announced lineup includes CORTIS, ZEROBASEONE and ALLDAY PROJECT on January 9, and IVE, HWASA and Jay Park on January 10. Tickets and seating plans come from the organiser's official GDA channels, and most visitors stay in central Hanoi and take a car to the venue.
 faq:
   - q: When and where is the 41st Golden Disc Awards held?
-    a: It takes place on January 9-10, 2027, at the Vietnam Exposition Center in Dong Anh district, Hanoi, north of the Red River.
+    a: It takes place on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh district, Hanoi, north of the Red River.
   - q: How do people get to the Vietnam Exposition Center?
     a: Most attendees take Grab or another ride-hailing app from central Hanoi. Evening traffic over the Red River bridges is slow, and getting a car right after the show takes time.
   - q: Where do visitors usually stay for the GDA?
@@ -39,7 +39,7 @@ faq:
   - q: What is the weather like in Hanoi in January?
     a: January is one of Hanoi's coolest months, and evenings are often chilly and damp. Fans waiting outside the venue usually wear layers and a jacket.
   - q: Are both nights the same show?
-    a: No. The Golden Disc Awards gives separate grand prizes for digital songs and albums, and the lineup usually differs between nights. The per-night lineup comes from the organiser's official GDA channels.
+    a: No. The 22 announced acts are split between the nights. January 9 has A2O LITE, AHOF, ALLDAY PROJECT, CORTIS, Hearts2Hearts, HIEUTHUHAI, KiiiKiii, NAZE, SOYEON, YENA and ZEROBASEONE. January 10 has ALPHA DRIVE ONE, AND2BLE, Girls' Generation-HRS, HWASA, IVE, Jay Park, LNGSHOT, P1Harmony, RESCENE, TWS and YEONJUN.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
@@ -54,6 +54,13 @@ The Golden Disc Awards is Korea's longest-running music award show. Ilgan Sports
 
 Moving abroad is now normal for the ceremony. Recent editions went to Jakarta and Fukuoka. Each one is a long evening of performances broken up by award presentations, and the acts are mostly K-pop groups, idols and soloists.
 
+The Hanoi stage is outdoors, on the grounds of the Vietnam Exposition Center. The performers were announced in two rounds, on November 26 and December 7, 2026, and the venue lists 22 acts by night:
+
+- **January 9:** A2O LITE, AHOF, ALLDAY PROJECT, CORTIS, Hearts2Hearts, HIEUTHUHAI, KiiiKiii, NAZE, SOYEON, YENA and ZEROBASEONE
+- **January 10:** ALPHA DRIVE ONE, AND2BLE, Girls' Generation-HRS, HWASA, IVE, Jay Park, LNGSHOT, P1Harmony, RESCENE, TWS and YEONJUN
+
+Singer Sung Si-kyung and actor Mun Ka-young host both nights.
+
 ## Getting to the Vietnam Exposition Center
 
 The Vietnam Exposition Center (Trung tâm Triển lãm Việt Nam) is a new, very large exhibition complex in Dong Anh district. It sits on the north side of the Red River, well away from the Old Quarter and Hoan Kiem Lake. Most visitors base themselves in one of these areas:
@@ -66,7 +73,7 @@ Grab and other ride-hailing apps are the usual way to get there. Expect slow tra
 
 ## January in the capital
 
-January is one of Hanoi's coolest months. Evenings are often chilly and damp, which surprises visitors who come from southern Vietnam or other parts of Southeast Asia. Fans who queue outdoors usually wear a jacket and layers.
+January is one of Hanoi's coolest months. Evenings are often chilly and damp, which surprises visitors who come from southern Vietnam or other parts of Southeast Asia. The stage is outdoors, so a jacket and layers matter during the show as well as in the queue.
 
 Before or after the show, these sights in the centre are easy to reach:
 
@@ -79,8 +86,8 @@ Tết (Lunar New Year) falls in February 2027, a few weeks after the awards. Tha
 
 ## Fan etiquette at a Hanoi GDA night
 
-- **Where the information lives:** dates, ticket links and the per-night lineup come from the organiser's official Golden Disc Awards channels. Resale offers on social media are a common route to scams at overseas K-pop events.
+- **Where the information lives:** dates, ticket links and any lineup changes come from the organiser's official Golden Disc Awards channels. Resale offers on social media are a common route to scams at overseas K-pop events.
 - **Lightsticks and banners:** fans bring official lightsticks and fan-chant during their group's stage. Vietnamese fandoms are known for big, organised banner and slogan campaigns.
 - **Paying in Hanoi:** street vendors and small cafés mostly take cash in Vietnamese đồng or QR bank transfers. Hotels and malls take cards. Tipping isn't expected at casual places.
-- **Two nights, two lineups:** different acts usually perform each night, so many fans pick their night by which artists are on.
+- **Two nights, two lineups:** different acts perform each night, so many fans pick their night by which artists are on.
 - **Language:** a few words of Vietnamese help with drivers. "Cảm ơn" means thank you. Most drivers follow the pin in the app rather than a spoken address.

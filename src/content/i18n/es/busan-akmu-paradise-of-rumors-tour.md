@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-akmu-paradise-of-rumors-tour
-srcHash: 'cc8af8eff5cc'
+srcHash: '64c9f0e0aa41'
 title: 'AKMU Paradise of Rumors Tour en Busan: fechas, entradas y recinto'
 description: Las fechas del AKMU Paradise of Rumors Tour en Busan son el 19 y el 20 de diciembre de 2026, y el escenario es BEXCO, el gran centro de exposiciones y convenciones de Haeundae-gu.
 quickAnswer: Las fechas del AKMU Paradise of Rumors Tour en Busan son el 19 y el 20 de diciembre de 2026, y el escenario es BEXCO, el gran centro de exposiciones y convenciones de Haeundae-gu. La parada de metro más cercana es la estación de Centum City, en la línea 2 del metro de Busan. Para las horas previas y posteriores al concierto, las playas de Haeundae y Gwangalli quedan a pocas paradas.
@@ -24,7 +24,7 @@ Una ciudad, dos noches y un dúo de hermanos cuya carrera se apoya en canciones 
 
 AKMU son Lee Chan-hyuk y Lee Su-hyun, dos hermanos que se dieron a conocer en todo el país al ganar *K-pop Star 2*, de la cadena SBS, en 2013. Chan-hyuk compone y produce las canciones. La voz ligera y nítida de Su-hyun sostiene la mayoría de las melodías, y entre los dos logran unas armonías difíciles de imitar.
 
-El público acude precisamente por ese equilibrio. Su repertorio abarca desde la alegría saltarina de sus primeros tiempos, con «200%» y «Give Love», hasta el desamor pausado de «How can I love the heartbreak, you're the one I love». En él figuran también «Nakka», el dueto con IU, y el sencillo «Love Lee», de 2023. Como no se dispone del repertorio de los conciertos, estos títulos sirven para orientarse en su discografía y no garantizan lo que vaya a sonar.
+El público acude precisamente por ese equilibrio. Su repertorio abarca desde la alegría saltarina de sus primeros tiempos, con «200%» y «Give Love», hasta el desamor pausado de «How can I love the heartbreak, you're the one I love». En él figuran también «Nakka», el dueto con IU, y el sencillo «Love Lee», de 2023. Esta guía no recoge el repertorio de los conciertos: estos títulos sirven para orientarse en su discografía y no garantizan lo que vaya a sonar.
 
 ## BEXCO: qué clase de recinto es
 

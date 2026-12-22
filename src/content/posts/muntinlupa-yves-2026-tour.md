@@ -49,7 +49,7 @@ The Manila stop of Yves's 2026 tour is on November 9, 2026. The venue is The Fil
 
 Yves is Ha Sooyoung, and longtime fans know her from LOONA and its subunit yyxy. Her solo work began with "LOOP" in 2024, and this tour carries that solo career to the Philippines. She is a soloist here, so the whole stage belongs to her.
 
-The tour organiser's official channels and the ticketing partner's page hold the full schedule, seat map and ticket tiers. This guide leaves out prices and times on purpose, because neither appears in the facts we have.
+The tour organiser's official channels and the ticketing partner's page hold the full schedule, seat map and ticket tiers. This guide leaves out prices and times on purpose.
 
 ## Inside The Filinvest Tent
 

@@ -34,7 +34,7 @@ faq:
   - q: What's the easiest way to get to Spark Arena?
     a: Take the train or bus to Britomart (Waitematā) and walk about 10 minutes east. Ferry passengers land at the Downtown Ferry Terminal on Quay Street, a slightly longer walk along the waterfront. Driving is the slowest option on show nights.
   - q: Where are door times, bag rules and ticket details found?
-    a: Spark Arena publishes door times, bag policy and accessibility information for each event on its own website. The guide doesn't list prices or set times because they weren't part of the verified details.
+    a: Spark Arena publishes door times, bag policy and accessibility information for each event on its own website. The guide doesn't list prices or set times.
   - q: Can I pay with cash inside the arena?
     a: New Zealand venues run overwhelmingly on card and contactless payment, and that's how most fans pay at the bars and merch stands. Tipping isn't expected.
   - q: Where do people eat or drink before the show?
@@ -56,7 +56,7 @@ Cole is a different kind of headliner. Born in Germany and raised in Fayettevill
 
 His shows are built around the words. Expect long stretches where he talks to the crowd between verses, and an arena reciting whole songs back at him. The tour title points to *The Fall-Off*, a project he has referenced in his music for years. That gives this run the feel of a career chapter closing rather than a routine album cycle.
 
-The facts we have cover the headliner, the venue and the date. They do not name support acts or set times, and this guide does not guess at them.
+This guide covers the headliner, the venue and the date. It does not name support acts or set times.
 
 ## Reaching Spark Arena from the city
 

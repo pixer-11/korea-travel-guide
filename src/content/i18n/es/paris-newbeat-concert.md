@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-newbeat-concert
-srcHash: '9f44abe1eba8'
+srcHash: 'b3424224d789'
 title: 'Concierto de NEWBEAT en París: fecha, entradas y sala'
 description: NEWBEAT actuará en París el martes 15 de diciembre de 2026 en el Café de la Danse. Se trata de una pequeña sala de conciertos situada en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11.
 quickAnswer: NEWBEAT actuará en París el martes 15 de diciembre de 2026 en el Café de la Danse. Esta pequeña sala de conciertos se encuentra en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11. Las estaciones de Bastille (líneas 1, 5 y 8 del metro) y Ledru-Rollin (línea 8) quedan a pocos minutos a pie. En la página de venta del organizador figuran los enlaces de compra, la hora de apertura de puertas y las condiciones de acceso.
@@ -42,7 +42,7 @@ Aparcar en la zona de la Bastilla es difícil y caro, por lo que la mayoría del
 
 ## Entradas e información oficial
 
-La fecha y la sala ya están confirmadas: el 15 de diciembre de 2026 en el Café de la Danse. Los enlaces de compra, la hora de apertura de puertas y las normas de edad o de acceso pueden consultarse en la página del socio oficial de venta y en los anuncios del organizador. Esta guía no indica precios porque no se facilitaron junto con la información del evento, y una cifra aproximada solo induciría a error.
+La fecha y la sala ya están confirmadas: el 15 de diciembre de 2026 en el Café de la Danse. Los enlaces de compra, la hora de apertura de puertas y las normas de edad o de acceso pueden consultarse en la página del socio oficial de venta y en los anuncios del organizador. Esta guía no indica precios.
 
 Una sala tan pequeña pone a la venta un número limitado de entradas. Lo habitual entre los fans es comprarlas a través del enlace oficial y no en webs de reventa. Las entradas revendidas suelen incumplir las normas de la sala, y es posible que las nominativas o las digitales no puedan transferirse.
 

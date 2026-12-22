@@ -49,7 +49,7 @@ Expect a smaller room, low-key from the street, easy to walk past if you're not 
 
 The kitchen leans into dishes that feel cooked rather than plated for effect: home-style Chinese cooking, the sort you'd get at a family table rather than a restaurant. The wine list is built to go with that food specifically, not bent to fit it as an afterthought.
 
-Because the menu and pricing weren't part of what's confirmed here, don't expect a rundown of dishes or dollar amounts. Check the current menu and price range directly with the restaurant before you go, since a kitchen this newly celebrated tends to adjust both as it settles in.
+This guide doesn't list the menu or prices, so don't expect a rundown of dishes or dollar amounts. Check the current menu and price range directly with the restaurant before you go, since a kitchen this newly celebrated tends to adjust both as it settles in.
 
 ## Booking a table without the frustration
 

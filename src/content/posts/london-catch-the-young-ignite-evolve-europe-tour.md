@@ -95,7 +95,7 @@ London venues run on card. Bars and merch desks here routinely take contactless,
 
 The London date is one stop on CATCH THE YOUNG's 2026 IGNITE EVOLVE Europe Tour. Ticket links for this show are on the tour promoter's and the band's official channels, alongside the rest of the European dates.
 
-This guide does not list prices, door times or set times. None of those were supplied, and guessing them would only send someone to the wrong place at the wrong hour. Resale through unofficial sites is a known risk at small K-pop shows in London. Most fans stick to the official ticket link for that reason.
+This guide does not list prices, door times or set times. Resale through unofficial sites is a known risk at small K-pop shows in London. Most fans stick to the official ticket link for that reason.
 
 ## Around the venue, before or after
 

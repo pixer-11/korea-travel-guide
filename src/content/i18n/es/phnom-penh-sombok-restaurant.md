@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-sombok-restaurant
-srcHash: '2d84df339835'
+srcHash: '0b8fee47f0f6'
 title: 'Sombok Restaurant: dónde comer en Nom Pen'
 description: Sombok Restaurant es un restaurante de alta cocina camboyana abierto hace poco en Nom Pen. Al frente están dos chefs reconocidos que comparten el nombre de Sombok y que proponen una cocina jemer creativa y moderna, con servicio desde primera hora de la mañana hasta bien entrada la noche.
 quickAnswer: Sombok Restaurant es un restaurante de alta cocina camboyana abierto hace poco en Nom Pen. Al frente están dos chefs reconocidos que comparten el nombre de Sombok y que proponen una cocina jemer creativa y moderna, con servicio desde primera hora de la mañana hasta bien entrada la noche. Está vinculado al conocido restaurante Embassy de Siem Reap, así que conviene reservar con antelación. Antes de salir, confirme directamente con el restaurante el horario y la ubicación actuales.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta reservar?
     a: Al tratarse de un restaurante recién abierto y del que se habla mucho, lo prudente es reservar con antelación, sobre todo para cenar o si va en grupo. Confirme la reserva directamente con el restaurante antes de acudir.
   - q: ¿Cuál es el horario?
-    a: Sombok sirve desde primera hora de la mañana hasta bien entrada la noche. No se dispone del horario exacto, que además puede cambiar mientras el restaurante sea nuevo, por lo que conviene consultarlo con el propio local antes de la visita.
+    a: Sombok sirve desde primera hora de la mañana hasta bien entrada la noche. Esta guía no indica el horario exacto, que además puede cambiar mientras el restaurante sea nuevo, por lo que conviene consultarlo con el propio local antes de la visita.
   - q: ¿Cómo se llega?
     a: En Nom Pen, lo más cómodo es recurrir a Grab o PassApp, que ofrecen tanto coches como tuk-tuks. Pida al restaurante la dirección actual y envíe al conductor la ubicación en el mapa.
   - q: ¿Qué tipo de cocina ofrece Sombok?
@@ -30,7 +30,7 @@ Ese vínculo ya dice mucho antes de llegar. Cabe esperar una cocina en la que lo
 
 ## Qué significa aquí «jemer moderno»
 
-No hemos tenido acceso a la carta, y en un restaurante nuevo los platos cambian con rapidez. Por eso, este apartado debe leerse como una introducción a la cocina jemer y no como una lista de lo que se sirve.
+Esta guía no recoge la carta, y en un restaurante nuevo los platos cambian con rapidez. Por eso, este apartado debe leerse como una introducción a la cocina jemer y no como una lista de lo que se sirve.
 
 La cocina jemer descansa sobre unos cuantos pilares que los chefs modernos suelen reinterpretar:
 
@@ -47,7 +47,7 @@ Aquí la jornada empieza temprano y termina tarde. Sombok sirve desde primera ho
 
 El calor de Nom Pen condiciona los hábitos de los vecinos a la hora de comer. En Camboya el desayuno es una comida en toda regla y las primeras horas son las más frescas del día, de modo que una visita matinal tiene todo el sentido. La cena tardía, en cambio, conviene a los viajeros que pasan la tarde en el Palacio Real o en el Museo Nacional y prefieren evitar el sol del mediodía.
 
-No se ha facilitado el horario exacto, que podría variar mientras el restaurante se asienta. Confírmelo directamente con el local antes de ir.
+Esta guía no indica el horario exacto, que podría variar mientras el restaurante se asienta. Confírmelo directamente con el local antes de ir.
 
 ## Reservas, pagos y propinas en la capital
 

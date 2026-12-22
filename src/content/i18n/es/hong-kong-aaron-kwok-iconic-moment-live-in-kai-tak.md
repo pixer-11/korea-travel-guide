@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-aaron-kwok-iconic-moment-live-in-kai-tak
-srcHash: 'ce489011611b'
+srcHash: 'aea90218c7dd'
 title: 'Aaron Kwok - ICONIC MOMENT Live in Kai Tak: fechas, entradas y recinto (Hong Kong)'
 description: Live in Kai Tak es el concierto de cuenta atrás de Año Nuevo de Aaron Kwok en Kai Tak (Hong Kong), que abarca la noche del 31 de diciembre de 2026 al 1 de enero de 2027.
 quickAnswer: Live in Kai Tak es el concierto de cuenta atrás de Año Nuevo de Aaron Kwok en Kai Tak (Hong Kong), que abarca la noche del 31 de diciembre de 2026 al 1 de enero de 2027. La estrella del cantopop encabeza el cartel en el frente marítimo de Kai Tak, donde antes estaba el aeropuerto, en Kowloon. Las entradas y los planos de asientos se venden a través de los canales oficiales del organizador. La parada de tren más cercana es la estación de Kai Tak, en la línea Tuen Ma del MTR.
@@ -28,7 +28,7 @@ Con Live in Kai Tak, ese espectáculo coincide con el cambio de año. El concier
 
 El nombre del recinto remite a Kai Tak, donde se encontraba el antiguo aeropuerto internacional de Hong Kong. Los aviones dejaron de aterrizar aquí en 1998. Desde entonces, en esa larga franja de terreno ganado al mar al este de Kowloon han surgido viviendas, parques y, en el extremo de la pista, una terminal de cruceros. Sobre estos terrenos se levanta el Parque Deportivo de Kai Tak (Kai Tak Sports Park), con el estadio principal, un pabellón cubierto más pequeño y amplios espacios públicos al aire libre.
 
-El recinto exacto, el plano de asientos y los enlaces de venta de entradas se publican en el sitio oficial del organizador. Allí figuran también los horarios de apertura de puertas y las normas de acceso; esta página no recoge ninguno porque no se nos han facilitado.
+El recinto exacto, el plano de asientos y los enlaces de venta de entradas se publican en el sitio oficial del organizador. Allí figuran también los horarios de apertura de puertas y las normas de acceso; esta página no recoge ninguno.
 
 ## Cómo llegar y cómo volver
 

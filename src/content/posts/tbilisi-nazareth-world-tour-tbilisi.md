@@ -38,7 +38,7 @@ faq:
   - q: What songs does Nazareth play?
     a: The set mixes classic hits with new material. The band's best-known songs include "Love Hurts", "Hair of the Dog", "This Flight Tonight" and "Broken Down Angel".
   - q: What time does the concert start?
-    a: Our facts don't give a start time. The door time and entry terms are printed on the ticket.
+    a: This guide doesn't give a start time. The door time and entry terms are printed on the ticket.
   - q: How do people usually get to Electroyard 2?
     a: Most concertgoers use ride-hailing apps such as Bolt or Yandex Go. Fares show in the app, which also makes the late ride home after the show simpler.
   - q: Where do visitors usually stay for the show?
@@ -70,7 +70,7 @@ Nazareth's catalogue has a few songs that audiences sing back, and most of them 
 
 ## Electroyard 2 in winter
 
-Electroyard 2 is a concert space in Tbilisi, run under the Electroyard name. Our facts give the venue but no street address. Most concertgoers reach it by taxi rather than working out the route on foot.
+Electroyard 2 is a concert space in Tbilisi, run under the Electroyard name. This guide gives the venue but no street address. Most concertgoers reach it by taxi rather than working out the route on foot.
 
 December evenings in Tbilisi are cold. Most of the city's music venues have a cloakroom, and gig-goers tend to rely on it rather than carry a heavy coat through a standing crowd. Old Tbilisi, Sololaki and the streets around Rustaveli Avenue have the most hotels, which makes them the usual base for visitors coming for the show. Each is a short ride from most parts of the city.
 

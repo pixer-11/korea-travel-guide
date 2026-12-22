@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-joji-live
-srcHash: 'e72704365179'
+srcHash: 'af6a1d7221f1'
 title: Joji Live奥克兰站：日期、门票与场馆
 description: Joji Live奥克兰站的演出场馆为Spark Arena，日期为2026年11月19日，暖场嘉宾为Tommy Richman。
 quickAnswer: Joji Live奥克兰站的日程为2026年11月19日，场馆为Spark Arena，暖场嘉宾为Tommy Richman。Spark Arena位于市中心东侧的Mahuhu Crescent，从Britomart步行过去约十分钟，因此大多数歌迷都选择乘火车、渡轮或公交前往，很少有人开车。
@@ -34,7 +34,7 @@ Spark Arena于2007年落成，最初名为Vector Arena，满场最多可容纳�
 - 收录于《Nectar》（2020）的《**Sanctuary**》和《**Run**》
 - 收录于《Smithereens》的2022年钢琴抒情曲《**Glimpse of Us**》，也是他至今最火的作品
 
-当晚的曲目单我们并未掌握，以上只是他的代表作，并不代表一定会出现在演出中。来看Joji的观众，往往连那些安静的歌也能一字不差地唱下来。整座场馆对着舞台合唱一首钢琴抒情曲，本就是Joji演出的一大看点。
+本文不列出当晚的曲目单，以上只是他的代表作，并不代表一定会出现在演出中。来看Joji的观众，往往连那些安静的歌也能一字不差地唱下来。整座场馆对着舞台合唱一首钢琴抒情曲，本就是Joji演出的一大看点。
 
 Tommy Richman在2024年凭借《Million Dollar Baby》走红。这首大量运用假声的歌曲当年在短视频平台上刷屏。他的暖场演出是当晚的上半场。
 

@@ -29,16 +29,11 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: >-
-  The Fórmula 1 Gran Premio de Argentina (potential return) would be held at the
-  Autódromo Oscar y Juan Gálvez in Buenos Aires. In November 2026 the city was
-  in advanced talks with Formula 1, and officials expected a decision by March
-  2027. Renovation works were underway at the circuit during the talks, but the
-  facts behind this guide include no race date, ticket link or promoter.
+quickAnswer: The Fórmula 1 Gran Premio de Argentina (potential return) would be held at the Autódromo Oscar y Juan Gálvez in Buenos Aires. In November 2026 the city was in advanced talks with Formula 1, and officials expected a decision by March 2027. Renovation works were underway at the circuit during the talks, and this guide names no race date, ticket link or promoter.
 faq:
   - q: Is there a date for the Formula 1 Argentine Grand Prix in Buenos Aires?
     a: >-
-      The facts behind this guide include no race date. In November 2026,
+      This guide gives no race date. In November 2026,
       negotiations between Buenos Aires and Formula 1 were ongoing, and
       officials expected a decision by March 2027.
   - q: Where would the race be held?
@@ -64,15 +59,17 @@ faq:
       Autódromo, and those meetings show the venue and its crowd culture as
       local fans know them.
 aiGenerated: true
-draft: false
+draft: true
 eventCheckedOn: '2026-12-01'
+heldReason: unconfirmed-date
+heldFinal: no race is on the Formula 1 calendar; the stored date was the deadline of the talks, so event lists showed a race on 2027-03-01. Release when a date is official. Decided 2026-12-22.
 ---
 
 ## Where the talks stand
 
 This is a negotiation, not a calendar entry. In November 2026, Buenos Aires was in advanced talks to bring Formula 1 back to Argentina. Officials expected a decision by March 2027. Renovation works were already underway at the Autódromo Oscar y Juan Gálvez, the circuit that hosted every earlier Argentine Grand Prix.
 
-That is everything verified. The facts behind this guide include no race date, ticket price, promoter or session schedule, so none appear here. What follows sticks to what doesn't change: the circuit, its past, the trip to get there and how Buenos Aires works around a big motorsport weekend.
+That is everything verified. This guide gives no race date, ticket price, promoter or session schedule. What follows sticks to what doesn't change: the circuit, its past, the trip to get there and how Buenos Aires works around a big motorsport weekend.
 
 ## A flat circuit at the city's southern edge
 

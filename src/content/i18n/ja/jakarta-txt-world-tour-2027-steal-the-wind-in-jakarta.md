@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: '4a861178e870'
+srcHash: 'd7544719c14d'
 title: TXT ワールドツアー2027「STEAL THE WIND」ジャカルタ公演：日程・チケット・会場ガイド
 description: TXTのワールドツアー2027「STEAL THE WIND」ジャカルタ公演の日程は2027年3月20日（土）の1日のみです。会場は北ジャカルタ・アンチョールのビーチシティ・インターナショナル・スタジアム（BCIS）です。
 quickAnswer: TXTのワールドツアー2027「STEAL THE WIND」ジャカルタ公演の日程は、2027年3月20日（土）の1日のみです。会場は北ジャカルタ・アンチョール（Ancol）にあるビーチシティ・インターナショナル・スタジアム（Beach City International Stadium、BCIS）です。主催はiME Indonesiaで、この公演のチケット購入リンクと座席図は同社の公式チャンネルに掲載されています。アンチョールへは、GrabやGojekの配車サービスか、終点がアンチョールのトランスジャカルタ5号線で向かうファンが大半です。

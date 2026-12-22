@@ -52,7 +52,7 @@ eventVerifiedOn: '2026-12-02'
 
 Jakarta gets a single date. On Sunday, December 6, 2026, 5 Seconds of Summer play Indonesia Arena as part of their Asia tour. The venue is the indoor arena inside the Gelora Bung Karno sports complex in Senayan, Central Jakarta, the city's main ground for big concerts and sport.
 
-The band formed in Sydney in 2011 and still tours as the original four: Luke Hemmings, Michael Clifford, Calum Hood and Ashton Irwin. The crowd will know every word of "She Looks So Perfect", "Amnesia" and "Youngblood". Our facts don't include the setlist, support act or door times, so this guide doesn't guess at them.
+The band formed in Sydney in 2011 and still tours as the original four: Luke Hemmings, Michael Clifford, Calum Hood and Ashton Irwin. The crowd will know every word of "She Looks So Perfect", "Amnesia" and "Youngblood". This guide doesn't list the setlist, support act or door times.
 
 Ticket links for the Jakarta show sit with the band's official tour channels and the local promoter's authorised seller. Resales on social media are where fake wristbands usually turn up.
 

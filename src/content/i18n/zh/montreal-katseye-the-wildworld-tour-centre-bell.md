@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: montreal-katseye-the-wildworld-tour-centre-bell
-srcHash: 'cd6ee04f5f36'
+srcHash: '17314068afe2'
 title: KATSEYE「The Wildworld Tour」蒙特利尔站（贝尔中心）：日期、门票与场馆
 description: KATSEYE「The Wildworld Tour」蒙特利尔站的日程为2026年10月30日（星期五），地点是位于Avenue des Canadiens-de-Montréal的市中心场馆贝尔中心（Centre Bell）。
 quickAnswer: KATSEYE「The Wildworld Tour」蒙特利尔站的日程为2026年10月30日（星期五），地点是位于Avenue des Canadiens-de-Montréal的市中心场馆贝尔中心（Centre Bell）。场馆夹在地铁橙线博纳旺蒂尔站（Bonaventure）和吕西安-拉利耶站（Lucien-L'Allier）之间，所以大多数歌迷都没有开车，而是穿过地下城直接进场。
@@ -58,7 +58,7 @@ KATSEYE出自HYBE与格芬唱片（Geffen Records）2023年联手打造的选秀
 - **包袋与入场规定**：贝尔中心在官网上公布了现行的包袋规定和入场政策，适用于馆内所有活动。
 - **门票**：当晚的门票通过巡演官方渠道和贝尔中心售票处出售。非官方转售平台上常有重复票和假票，歌迷一般都避开这类渠道。
 
-开门时间和暖场嘉宾由巡演官方渠道公布，目前掌握的这场演出信息中并不包括这些细节。大多数歌迷会给安检排队和走到所在区域留出一些余量。
+开门时间和暖场嘉宾由巡演官方渠道公布，本文没有列出这些细节。大多数歌迷会给安检排队和走到所在区域留出一些余量。
 
 ## 演出前后：场馆周边街区
 

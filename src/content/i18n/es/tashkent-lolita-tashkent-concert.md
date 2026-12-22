@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-lolita-tashkent-concert
-srcHash: '7df3235789ac'
+srcHash: '03a157cf9387'
 title: 'Concierto de Lolita en Taskent: fechas, entradas y recinto (Taskent)'
 description: La cantante rusa de pop Lolita actúa en directo en Taskent, la capital de Uzbekistán, el lunes 7 de diciembre de 2026.
 quickAnswer: La cantante rusa de pop Lolita actúa en directo en Taskent, la capital de Uzbekistán, el lunes 7 de diciembre de 2026. El organizador y sus puntos de venta publican el recinto y los enlaces para comprar entradas. Los conciertos de este tipo suelen ser por la noche. En Taskent, el público acostumbra a pagar las entradas con tarjetas locales o con aplicaciones como Click y Payme.
@@ -36,7 +36,7 @@ Entre sus éxitos en solitario figura «Na Titanike» («En el Titanic»), un se
 
 ## Recinto y entradas en Taskent
 
-La sala y los enlaces de venta de este concierto los publica el organizador, y el evento aparece en las webs locales de venta de entradas. Los datos verificados de que disponemos se limitan a la ciudad y la fecha. Como no mencionan la sala, esta página no aventura ninguna.
+La sala y los enlaces de venta de este concierto los publica el organizador, y el evento aparece en las webs locales de venta de entradas. Esta página indica la ciudad y la fecha. No menciona la sala.
 
 A modo de referencia, las giras rusas que pasan por Taskent suelen recalar en las grandes salas de conciertos de la época soviética y no en espacios al aire libre, algo muy conveniente en diciembre. Desde hace años, el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi Saroyi), junto a la estación de metro Bunyodkor de la línea Chilonzor, es el escenario habitual de las grandes estrellas del pop. Los teatros más pequeños del centro acogen los espectáculos de formato más íntimo.
 

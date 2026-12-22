@@ -38,9 +38,11 @@ faq:
   - q: What is the weather like in Tashkent in late February?
     a: It is cold. Evenings are usually around freezing, and snow or sleet is possible. Attendees typically wear a warm coat and leave it in the cloakroom inside.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-12-01'
 eventVerifiedOn: '2026-12-01'
+heldReason: duplicate
+heldFinal: the same event as tashkent-skryptonite-tashkent-concert, which is live and now receives this address. Decided 2026-12-22.
 ---
 
 ## One night at Humo Arena

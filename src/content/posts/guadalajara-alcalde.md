@@ -41,7 +41,7 @@ The kitchen works from regional Mexican ingredients. That means the cooking poin
 
 Treat it as a planned evening, not a walk-in meal. A Michelin star means demand, and a newly awarded one usually means more demand than before.
 
-We haven't been given a current menu or format, so we won't describe dishes. Before you book, check these with the restaurant:
+This guide doesn't list the current menu or format. Before you book, check these with the restaurant:
 
 - Whether it serves à la carte, a tasting menu, or both
 - Current opening days and service times

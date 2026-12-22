@@ -29,10 +29,10 @@ gallery: []
 tags:
   - melbourne
   - event
-quickAnswer: Australian Open 2027 runs from January 11-31, 2027 at Melbourne Park in Melbourne, and Tennis Australia sells the tickets through the official Australian Open website. Opening Week starts the fortnight, and the singles finals take place on January 30-31. Most fans get there on foot from Flinders Street Station or by tram along Batman Avenue.
+quickAnswer: Australian Open 2027 runs from January 11-31, 2027 at Melbourne Park in Melbourne, and Tennis Australia sells the tickets through the official Australian Open website. Opening Week comes first, the main draw begins on January 17, and the singles finals take place on January 30-31. Most fans get there on foot from Flinders Street Station or by tram along Batman Avenue.
 faq:
   - q: When is the Australian Open 2027?
-    a: It runs from January 11 to January 31, 2027 at Melbourne Park. Opening Week starts the tournament, and the singles finals take place on January 30 and 31.
+    a: It runs from January 11 to January 31, 2027 at Melbourne Park. Opening Week comes first, the main draw begins on Sunday, January 17, and the singles finals take place on January 30 and 31.
   - q: Where do tickets for the Australian Open 2027 come from?
     a: Tennis Australia, the organiser, sells them through the official Australian Open website. The site also lists current prices and what each ticket type covers.
   - q: How do I get to Melbourne Park?
@@ -46,7 +46,7 @@ draft: false
 eventVerifiedOn: '2026-12-01'
 ---
 
-Blue courts, a white roof over Rod Laver Arena, and the Melbourne skyline behind the trees of Birrarung Marr. That's the picture behind the season's first Grand Slam. The Australian Open 2027 runs from January 11 to January 31 at Melbourne Park. It starts with Opening Week and ends with the singles finals on January 30 and 31.
+Blue courts, a white roof over Rod Laver Arena, and the Melbourne skyline behind the trees of Birrarung Marr. That's the picture behind the season's first Grand Slam. The Australian Open 2027 runs from January 11 to January 31 at Melbourne Park. It starts with Opening Week, moves into the main draw on January 17 and ends with the singles finals on January 30 and 31.
 
 The precinct sits on the edge of the city centre. You can walk there from the CBD, and that is a big reason the tournament feels so easy to drop into. Plenty of visitors come for one afternoon session and end up coming back the next day.
 
@@ -54,7 +54,7 @@ The precinct sits on the edge of the city centre. You can walk there from the CB
 
 The tournament has a shape, and knowing it helps you pick your days. Opening Week comes first. The draw is at its widest then, and the outer courts have matches on them from morning onwards.
 
-The main draw takes up the rest of the month. Each round, the field gets smaller and play moves onto fewer courts. The last weekend belongs to the singles finals:
+The main draw begins on Sunday, January 17 and takes up the rest of the month. Each round, the field gets smaller and play moves onto fewer courts. The last weekend belongs to the singles finals:
 
 - **Saturday, January 30:** traditionally the women's singles final
 - **Sunday, January 31:** traditionally the men's singles final

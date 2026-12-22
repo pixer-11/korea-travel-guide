@@ -32,7 +32,7 @@ faq:
   - q: What is the nearest MRT station to Capitol Theatre?
     a: City Hall MRT, on the North-South and East-West Lines, is a few minutes' walk along Stamford Road. Bras Basah and Esplanade stations on the Circle Line are also close.
   - q: Where are tickets and door times published?
-    a: The tour organiser publishes ticket links and door times through its own channels. The ticket itself shows entry details for each seat. This guide lists no prices or set times because none were provided to us.
+    a: The tour organiser publishes ticket links and door times through its own channels. The ticket itself shows entry details for each seat. This guide lists no prices or set times.
   - q: Is Capitol Theatre seated or standing?
     a: Capitol Theatre is a restored 1930s theatre with stalls and a raised circle, seating fewer than a thousand people. Most people have allocated seats, and no seat is far from the stage.
   - q: What is near Capitol Theatre for food before or after the show?
@@ -53,7 +53,7 @@ yung kai makes soft, guitar-led alternative indie-pop. His song "blue" spread ac
 
 The tour title keeps his habit of writing everything in lowercase. It also keeps his water imagery. The songs are quiet and close, which is why a seated theatre suits them better than a standing club. The fans who travel to these shows tend to sing along softly rather than shout.
 
-This page doesn't list a support act, set length or setlist, because none of that is in the facts we have. The tour organiser publishes ticket links and door times through its own channels. The ticket itself is the most reliable record of entry time for each seat.
+This page doesn't list a support act, set length or setlist. The tour organiser publishes ticket links and door times through its own channels. The ticket itself is the most reliable record of entry time for each seat.
 
 ## Inside Capitol Theatre
 

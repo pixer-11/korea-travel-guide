@@ -62,7 +62,7 @@ Thursday night is the start of Egypt's Friday–Saturday weekend. The Ring Road 
 
 ## Tickets, tiers and what's known
 
-The promoter sells the tickets and sets the seating tiers. Egyptian arena shows usually split into standing areas near the stage and seated sections further back, with the top category priced well above the rest. This guide gives no prices or door times because none were provided. The ticket listing has the real figures.
+The promoter sells the tickets and sets the seating tiers. Egyptian arena shows usually split into standing areas near the stage and seated sections further back, with the top category priced well above the rest. This guide gives no prices or door times. The ticket listing has the real figures.
 
 Amr Diab tickets in Egypt sell fast and draw heavy resale activity. Fans who stick to the official seller avoid duplicate or fake e-tickets.
 

@@ -36,7 +36,7 @@ faq:
   - q: When and where is Kenan Doğulu - Symphonity in Istanbul?
     a: It takes place on December 30, 2026 at the Turkcell Stage of Zorlu PSM, inside Zorlu Center on Büyükdere Avenue in Beşiktaş, Istanbul.
   - q: Where are tickets and show times listed?
-    a: Zorlu PSM's official website carries the venue's programme, seating plans and ticket links. Prices and door times are not part of this guide's verified details.
+    a: Zorlu PSM's official website carries the venue's programme, seating plans and ticket links. This guide doesn't list prices or door times.
   - q: What is the best way to get to Zorlu PSM?
     a: Take the M2 metro to Gayrettepe station, a short walk from Zorlu Center. The Zincirlikuyu Metrobüs stop is also close. Taxis and private cars face heavy traffic on Büyükdere Avenue in the evening, especially around December 30.
   - q: Do I need to speak Turkish to enjoy the concert?
@@ -71,7 +71,7 @@ International audiences mostly know him from Eurovision 2007. He represented Tur
 - "Baş Harfi Ben"
 - "Gel Gelinim"
 
-The show's title runs "symphony" into a single word, which hints at a bigger, more orchestral treatment of the songs. The set list and the musicians on stage are not part of the verified details, so this guide does not guess at them.
+The show's title runs "symphony" into a single word, which hints at a bigger, more orchestral treatment of the songs. This guide does not list the set list or the musicians on stage.
 
 ## December 30: the eve of the eve
 

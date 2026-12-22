@@ -82,6 +82,6 @@ Dress for a night out rather than a casual dinner. The banquettes-and-neon styli
 
 ## Getting there and making an evening of it
 
-Specific transit details weren't part of the verified facts here, so check Cherry's listed address against the nearest Métro station before you leave. Paris's central arrondissements are well served by multiple lines, and a trending restaurant like this is very likely to sit within easy walking distance of one.
+This guide doesn't list specific transit details, so check Cherry's listed address against the nearest Métro station before you leave. Paris's central arrondissements are well served by multiple lines, and a trending restaurant like this is very likely to sit within easy walking distance of one.
 
 Build in time before or after for a walk through whichever neighborhood Cherry sits in; a room this styled usually keeps company with other bars and restaurants worth a look on the same street or the next one over. Treat the reservation as the anchor for the evening, not the whole plan.

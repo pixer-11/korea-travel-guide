@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-boynextdoor-knock-on-tour
-srcHash: 'e9016e998bf9'
+srcHash: 'cbe47e8592b4'
 title: 'Gira KNOCK ON de BOYNEXTDOOR en Ciudad de México: fecha, boletos y recinto'
 description: El 24 de noviembre de 2026, la gira KNOCK ON de BOYNEXTDOOR llega a Ciudad de México dentro de 'KNOCK ON Vol. 2', su recorrido por Norteamérica.
 quickAnswer: El 24 de noviembre de 2026, la gira KNOCK ON de BOYNEXTDOOR llega a Ciudad de México dentro de 'KNOCK ON Vol. 2', su recorrido por Norteamérica. Será el primer concierto del grupo en México. El recinto, las fechas y los enlaces de venta aparecen en la página oficial de la gira, que publica el organizador. Como el concierto cae en martes por la noche, el público suele moverse en Metro o en aplicaciones de transporte.
@@ -30,7 +30,7 @@ El concierto forma parte de 'KNOCK ON Vol. 2', la etapa norteamericana de la gir
 
 Lo esencial es sencillo: según el anuncio, la parada en Ciudad de México será el 24 de noviembre de 2026.
 
-En la página oficial de la gira, el organizador publica el recinto, el horario de apertura de puertas y los enlaces de venta. Aquí no indicamos ni el lugar ni la hora de inicio, porque no contamos con esos datos. Preferimos dejar el hueco antes que mandarle al extremo equivocado de una ciudad de más de nueve millones de habitantes.
+En la página oficial de la gira, el organizador publica el recinto, el horario de apertura de puertas y los enlaces de venta. Aquí no indicamos ni el lugar ni la hora de inicio.
 
 A modo de referencia, las grandes noches de K-pop en Ciudad de México suelen celebrarse en unos pocos recintos:
 

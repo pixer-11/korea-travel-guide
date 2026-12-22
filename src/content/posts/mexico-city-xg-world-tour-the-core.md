@@ -58,7 +58,7 @@ The facts are simple. There is one show, at one venue, on November 22, 2026, and
 - **Venue:** Arena CDMX, Azcapotzalco, Mexico City
 - **Tickets:** the organiser publishes the ticket links on its official site
 
-This guide does not list prices, door times or a setlist, because we were not given them. XG's catalogue includes tracks such as "Shooting Star", "Left Right", "Woke Up" and "Mascara". Nobody outside the production knows which songs a given night will include.
+This guide does not list prices, door times or a setlist. XG's catalogue includes tracks such as "Shooting Star", "Left Right", "Woke Up" and "Mascara". Nobody outside the production knows which songs a given night will include.
 
 ## Arena CDMX is not Arena México
 

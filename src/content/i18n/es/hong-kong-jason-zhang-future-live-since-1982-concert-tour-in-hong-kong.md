@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-jason-zhang-future-live-since-1982-concert-tour-in-hong-kong
-srcHash: '6fdab3ad44a7'
+srcHash: '2a413d472541'
 title: 'Jason Zhang en Hong Kong con la gira FUTURE．LIVE: Since 1982: fechas, entradas y recinto (Hong Kong)'
 description: 'La parada en Hong Kong de la gira FUTURE．LIVE: Since 1982 de Jason Zhang es el domingo 20 de diciembre de 2026, el mismo día del cumpleaños del cantante de pop en mandarín.'
 quickAnswer: 'La parada en Hong Kong de la gira FUTURE．LIVE: Since 1982 de Jason Zhang es el domingo 20 de diciembre de 2026, día en que el cantante de pop en mandarín cumple años. El organizador de la gira decide el recinto y la distribución de los asientos y gestiona la venta de entradas; por eso es la fuente oficial para ambas cuestiones. Los anuncios de reventa no lo son.'
@@ -28,7 +28,7 @@ Por eso, la parada de FUTURE．LIVE: Since 1982 en Hong Kong es también un conc
 
 Zhang Jie pertenece a la generación surgida de los concursos de canto de la China continental. Se dio a conocer en todo el país en 2004 gracias al programa de talentos *My Show* (我型我秀) y, a lo largo de dos décadas, ha construido una de las voces más reconocibles del pop en mandarín.
 
-Su fama se basa en su registro. Sus seguidores acuden por los agudos largos y ascendentes de baladas como «仰望» (Yang Wang) y por la energía de estadio de «逆战» (Ni Zhan), el tema que interpretó para un exitoso videojuego en línea. El espectáculo es en mandarín. Como no se conoce el repertorio, nada de lo que sigue garantiza canciones concretas.
+Su fama se basa en su registro. Sus seguidores acuden por los agudos largos y ascendentes de baladas como «仰望» (Yang Wang) y por la energía de estadio de «逆战» (Ni Zhan), el tema que interpretó para un exitoso videojuego en línea. El espectáculo es en mandarín. Esta guía no recoge el repertorio, así que nada de lo que sigue garantiza canciones concretas.
 
 ## Recinto y entradas
 

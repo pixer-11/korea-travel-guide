@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: 'dbab3aa29a3a'
+srcHash: 'a07d42b61e71'
 title: 'Concierto de Dimash Qudaibergen en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: El concierto de Dimash Qudaibergen en Yakarta estaba programado para el sábado 12 de diciembre de 2026 en el GBK Basket Hall, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
 quickAnswer: El concierto de Dimash Qudaibergen en Yakarta estaba programado para el sábado 12 de diciembre de 2026 en el GBK Basket Hall, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central). La forma más sencilla de llegar era la línea Norte–Sur del MRT. Desde las estaciones Istora o Senayan se entraba al complejo tras un breve paseo. Las entradas se vendían a través de los canales oficiales del promotor y no mediante revendedores en redes sociales.
@@ -35,7 +35,7 @@ Su repertorio combina ópera, pop y folclore kazajo. Entre las canciones que mej
 - «Daididau», una canción popular kazaja que a menudo interpreta con traje tradicional
 - «Love of Tired Swans» y «Stranger»
 
-No se conocía el repertorio completo para Yakarta, de modo que esta lista sirve como orientación sobre su discografía y no como garantía de lo que iba a sonar.
+Esta lista sirve como orientación sobre su discografía y no como garantía de lo que iba a sonar en Yakarta.
 
 ## El GBK Basket Hall y el complejo que lo rodea
 

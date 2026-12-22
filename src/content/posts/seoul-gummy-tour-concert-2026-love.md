@@ -112,4 +112,4 @@ The organiser publishes dates, seating and ticket links through the official tou
 
 Resale outside official channels is common for popular Korean concerts and so are scams. Fans generally buy only from the official sellers.
 
-Showtimes and prices are not given here because they were not part of the verified details. Both appear on the official ticket listing for each night.
+Showtimes and prices are not given here. Both appear on the official ticket listing for each night.

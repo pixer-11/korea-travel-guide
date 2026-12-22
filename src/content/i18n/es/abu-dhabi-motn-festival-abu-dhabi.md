@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-motn-festival-abu-dhabi
-srcHash: 'db1e92b753d7'
+srcHash: 'e69e7872e6a9'
 title: 'Festival MOTN de Abu Dabi: fechas, entradas y ubicación (Abu Dabi)'
 description: El Festival MOTN de Abu Dabi se celebra del 10 de diciembre de 2026 al 5 de enero de 2027.
 quickAnswer: El Festival MOTN de Abu Dabi se celebra del 10 de diciembre de 2026 al 5 de enero de 2027. Esta edición prolonga durante todo el invierno el gran festival familiar de la ciudad. La ubicación y las entradas se consultan en la web oficial del organizador. Las últimas ediciones han tenido lugar en la Corniche de Abu Dabi, y la mayoría de los visitantes acude cuando refresca por la noche y pasa allí entre tres y cuatro horas.
@@ -34,7 +34,7 @@ No se trata de un concierto, sino de un festival concebido para la familia. En e
 - talleres de artesanía y actividades participativas
 - detalles del patrimonio emiratí, como la artesanía tradicional, el café y los dátiles
 
-No disponemos de información sobre el cartel, así que no aventuraremos nombres de artistas ni de cabezas de cartel. El programa, las zonas y los horarios se publican en la web oficial del organizador. Más que una sucesión de actuaciones en torno a la cual organizar la velada, el festival es un lugar por el que pasear sin prisa durante la noche.
+Esta guía no menciona nombres de artistas ni de cabezas de cartel. El programa, las zonas y los horarios se publican en la web oficial del organizador. Más que una sucesión de actuaciones en torno a la cual organizar la velada, el festival es un lugar por el que pasear sin prisa durante la noche.
 
 ## La cuestión de la Corniche: dónde se celebra
 
@@ -73,6 +73,6 @@ Como el festival dura cuatro semanas, muchos residentes de Abu Dabi repiten. Pue
 
 ## Entradas e información oficial
 
-La venta de entradas, los precios y los horarios de apertura se fijan por separado para cada edición. Como no disponemos de esos datos, preferimos no publicar ninguna cifra. DCT Abu Dhabi anuncia las fechas, la ubicación, los horarios y los enlaces de venta del MOTN en los canales oficiales del festival, que son la fuente fiable para la edición de este año.
+La venta de entradas, los precios y los horarios de apertura se fijan por separado para cada edición. Por eso esta guía no publica ninguna cifra. DCT Abu Dhabi anuncia las fechas, la ubicación, los horarios y los enlaces de venta del MOTN en los canales oficiales del festival, que son la fuente fiable para la edición de este año.
 
 En ediciones anteriores, algunas atracciones, como determinadas atracciones de feria o los espectáculos de pago, han funcionado con acceso por franjas horarias o por zonas. Muchas familias compran la entrada por internet y la llevan en el móvil para escanearla en el acceso.

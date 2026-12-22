@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-nct-127-neo-city-the-redline
-srcHash: '107710592963'
+srcHash: '746425ef1158'
 title: 'NCT 127 Neo City: The Redline新加坡站：日期、门票与场馆'
 description: 'NCT 127世界巡演Neo City: The Redline新加坡站的日程为2026年10月18日，场馆是加冷的新加坡室内体育馆（Singapore Indoor Stadium）。'
 quickAnswer: 'NCT 127世界巡演Neo City: The Redline新加坡站的日程为2026年10月18日，场馆是加冷的新加坡室内体育馆（Singapore Indoor Stadium）。从环线体育场地铁站（Stadium）沿有顶棚的步道走过去，路程不远。散场人潮拥挤，歌迷通常从体育场站离开，也有不少人步行到加冷站（Kallang）乘车。'
@@ -22,7 +22,7 @@ faq:
 
 新加坡站只有一场，场馆只有一座。SM Entertainment旗下组合NCT 127把*Neo City: The Redline*世界巡演带到了新加坡室内体育馆（Singapore Indoor Stadium），演出日期为2026年10月18日。从首次巡演开始，NCT 127的演唱会巡演就一直沿用“Neo City”这个名称，The Redline是这一系列的最新篇章。
 
-巡演日程和购票链接由SM Entertainment旗下的NCT 127官方频道公布。由于我们没有拿到演出曲目、票价和开演时间等信息，本指南对此均未列出。
+巡演日程和购票链接由SM Entertainment旗下的NCT 127官方频道公布。本指南未列出演出曲目、票价和开演时间。
 
 ## 走进新加坡室内体育馆
 

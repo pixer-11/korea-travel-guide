@@ -27,7 +27,7 @@ The reason to know the name right now is the menu, not just the building. 1932 h
 
 ## What's actually on the table
 
-The headline offering is the set of four tasting menus, each apparently structured around a different angle on Khmer cuisine rather than one fixed degustation. Exact dishes, courses and prices weren't confirmed to us, so treat any specifics you read elsewhere as provisional until you see the current menu yourself.
+The headline offering is the set of four tasting menus, each apparently structured around a different angle on Khmer cuisine rather than one fixed degustation. This guide doesn't list exact dishes, courses or prices, so treat any specifics you read elsewhere as provisional until you see the current menu yourself.
 
 - Ask on booking whether the tasting menus run at both lunch and dinner, or dinner only
 - Ask whether wine or non-alcoholic pairings are offered alongside each menu
@@ -43,7 +43,7 @@ Reserve ahead. A newly-buzzed restaurant inside a top-ranked hotel fills quickly
 - Reconfirm the reservation the same day, since hotel restaurant hours can shift with events or private functions
 - Ask about dress expectations; colonial-era hotel dining rooms in Southeast Asia often prefer smart casual over shorts and flip-flops
 
-Hours were not confirmed to us at time of writing. Check the hotel's own site or call ahead rather than assume a standard lunch-and-dinner schedule.
+This guide doesn't list opening hours. Check the hotel's own site or call ahead rather than assume a standard lunch-and-dinner schedule.
 
 ## Making the most of a visit here
 

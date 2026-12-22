@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-city-oneus-full-moon-tour
-srcHash: '7bcf27c9a782'
+srcHash: '54533e5edeb0'
 title: ONEUS“FULL MOON”巡演纽约站：日期、门票与场馆
 description: ONEUS“FULL MOON”巡演纽约站的日程为2026年12月16日，地点是帕拉丁时代广场（Palladium Times Square）。这座地下音乐厅位于曼哈顿中城百老汇与西44街交汇处。
 quickAnswer: ONEUS“FULL MOON”巡演纽约站的日期为2026年12月16日，演出场地是帕拉丁时代广场（Palladium Times Square）。这座音乐厅位于曼哈顿中城百老汇与西44街交汇处，主体建在街面以下。门票、票价和入场时间均由巡演票务方发售和公布。离场馆最近的地铁站是时代广场-42街站（Times Sq–42 St），出站往北走几步即到。
@@ -30,7 +30,7 @@ ONEUS纽约站的演出日期为2026年12月16日。“FULL MOON”巡演这一�
 
 同年发行的《LIT》把韩国传统乐器和电子音乐融在一起。直到今天，粉丝向朋友介绍这个组合时，最常提起的还是这首歌。ONEUS的粉丝自称To Moon，所以“FULL MOON”这个巡演名既是标题，也是在向粉丝致意。
 
-本文不列出演出曲目，也不说明当晚有哪些成员登台。这两项都不在已公布的信息之内，而且K-pop组合的阵容也时有变动。
+本文不列出演出曲目，也不说明当晚有哪些成员登台。K-pop组合的阵容时有变动。
 
 ## 前往帕拉丁时代广场
 

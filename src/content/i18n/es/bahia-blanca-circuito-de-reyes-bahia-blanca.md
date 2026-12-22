@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bahia-blanca-circuito-de-reyes-bahia-blanca
-srcHash: '6f52aa3b61a5'
+srcHash: '8a495c72c13f'
 title: 'Circuito de Reyes (Bahía Blanca): fechas, entradas y lugar (Bahía Blanca)'
 description: El Circuito de Reyes es una carrera nocturna de Bahía Blanca. Su 69.ª edición corresponde al 5 de enero de 2027, víspera del Día de Reyes en la Argentina.
 quickAnswer: El Circuito de Reyes es una carrera nocturna que recorre las calles de Bahía Blanca. La fecha de su 69.ª edición es el 5 de enero de 2027, víspera del Día de Reyes en la Argentina. No hay una distancia única, sino varias categorías. Se puede correr como participante o mirar gratis desde la vereda, así que no hace falta comprar ninguna entrada.
@@ -49,7 +49,7 @@ Correr bajo el alumbrado público también modifica lo que conviene llevar, tant
 
 Aunque la mayoría de las búsquedas mencionen entradas, no se trata de un espectáculo con boletería. En la Argentina, ver una carrera callejera no cuesta nada: basta con pararse en la vereda y alentar.
 
-Participar es otra cosa. Los corredores se inscriben en una categoría a través del organizador, y de ese trámite dependen el arancel, si lo hay, el lugar de retiro del kit y la fecha de cierre de inscripciones. Aquí no figura ninguna cifra porque no se ha dado a conocer ninguna, y una inventada solo induciría a error. La fuente autorizada sobre costos y plazos es la información de inscripción del propio organizador.
+Participar es otra cosa. Los corredores se inscriben en una categoría a través del organizador, y de ese trámite dependen el arancel, si lo hay, el lugar de retiro del kit y la fecha de cierre de inscripciones. Aquí no figura ninguna cifra. La fuente autorizada sobre costos y plazos es la información de inscripción del propio organizador.
 
 Para los corredores locales, el retiro del kit suele ser parte del evento. Allí se entregan los dorsales y los chips de cronometraje, y allí también se comenta qué calles se cortan y a qué hora.
 

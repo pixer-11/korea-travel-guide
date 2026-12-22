@@ -29,7 +29,7 @@ faq:
   - q: What is leaving the arena after the show like?
     a: Ride-hailing prices surge and pickup points jam as the arena empties. Many fans walk to Senayan City or Plaza Senayan to get a ride, or queue for the MRT at Istora Mandiri. The MRT's last-train time varies by schedule.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Rora_Summer_Sonic_2026.jpg
   credit: 'Photo: Farouk Azim / Wikimedia Commons (CC BY-SA 4.0)'
@@ -40,13 +40,15 @@ heroImage:
     'y': 31
     top: 15
     bottom: 46
+heldReason: duplicate
+heldFinal: the same event as jakarta-babymonster-jakarta-concert, which is live and now receives this address. Decided 2026-12-22.
 ---
 
 ## CHOOM lands in Senayan
 
 Seven members, one arena, one Saturday night. BABYMONSTER, the YG Entertainment girl group that debuted in 2024, brings its 2026-27 world tour CHOOM to Indonesia Arena in Jakarta on 17 October 2026. The tour title is the Korean word for dance, 춤, which tells you what the show is built around.
 
-The group on stage is Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita. Setlist, support acts and showtimes aren't among the facts here, so this guide sticks to what holds for everyone who goes. That means the venue, the route in, and how a Jakarta K-pop crowd handles a night like this.
+The group on stage is Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita. This guide doesn't list the setlist, support acts or showtimes, and sticks to what holds for everyone who goes. That means the venue, the route in, and how a Jakarta K-pop crowd handles a night like this.
 
 ## Indonesia Arena, up close
 

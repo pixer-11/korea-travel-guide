@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tashkent-new-year-s-tree-lighting-and-independence-square-celebrations
-srcHash: 'ee8aea64b6aa'
+srcHash: 'd5e35f7f603a'
 title: 'Encendido del árbol de Año Nuevo y celebraciones en la plaza de la Independencia de Taskent: fechas, entradas y recinto'
 description: El encendido del árbol de Año Nuevo y las celebraciones de la plaza de la Independencia (Mustaqillik Maydoni) de Taskent corresponden a finales de diciembre de 2026. Allí se ilumina el gran árbol navideño de la ciudad.
-quickAnswer: Las fechas del encendido del árbol de Año Nuevo y de las celebraciones en la plaza de la Independencia (Mustaqillik Maydoni) de Taskent son a finales de diciembre de 2026. En esa plaza se ilumina el gran árbol festivo de la ciudad, y después vienen siete noches seguidas de espectáculos de luz y música navideña. Se trata de un espacio público, con acceso desde la estación de metro Mustaqillik Maydoni, y la información de la que disponemos no menciona ninguna entrada de pago.
+quickAnswer: Las fechas del encendido del árbol de Año Nuevo y de las celebraciones en la plaza de la Independencia (Mustaqillik Maydoni) de Taskent son a finales de diciembre de 2026. En esa plaza se ilumina el gran árbol festivo de la ciudad, y después vienen siete noches seguidas de espectáculos de luz y música navideña. Se trata de un espacio público, con acceso desde la estación de metro Mustaqillik Maydoni, y esta guía no recoge ninguna entrada de pago.
 faq:
   - q: ¿Cuáles son las fechas del encendido del árbol de Año Nuevo y de las celebraciones en la plaza de la Independencia de Taskent?
     a: Las fechas de las celebraciones son a finales de diciembre de 2026. El gran árbol se enciende en la plaza de la Independencia, y a continuación llega una semana de espectáculos nocturnos de luz y música navideña.
   - q: ¿Hace falta entrada para ver el árbol de la plaza de la Independencia?
-    a: La plaza de la Independencia es un espacio público abierto, y la información de la que disponemos no menciona ninguna plataforma de venta de entradas para el encendido. Si algún concierto aparte requiere entrada, el precio figura en su propia ficha.
+    a: La plaza de la Independencia es un espacio público abierto, y esta guía no indica ninguna plataforma de venta de entradas para el encendido. Si algún concierto aparte requiere entrada, el precio figura en su propia ficha.
   - q: ¿Cómo se llega en metro a la plaza de la Independencia?
     a: Con la línea Chilonzor hasta la estación Mustaqillik Maydoni, cuya salida da justo al lado de la plaza. Desde la línea Uzbekistán, hay que hacer transbordo en Alisher Navoi/Paxtakor.
   - q: ¿Qué tiempo suele hacer durante las celebraciones de diciembre?
@@ -44,7 +44,7 @@ En Paxtakor, otra estación de la línea Chilonzor, se puede hacer transbordo a 
 
 ## Fechas, entradas y lo que se sabe con certeza
 
-La edición de 2026 corresponde a finales de diciembre. El encendido abre la semana, y después se suceden cada noche los espectáculos de luz y la música navideña. La información de la que disponemos no detalla el programa de actuaciones, los horarios exactos ni una plataforma de venta de entradas, así que aquí no figura ninguno de esos datos.
+La edición de 2026 corresponde a finales de diciembre. El encendido abre la semana, y después se suceden cada noche los espectáculos de luz y la música navideña. Aquí no figuran el programa de actuaciones, los horarios exactos ni una plataforma de venta de entradas.
 
 La plaza de la Independencia es un espacio público abierto que la gente cruza a diario durante todo el año. El encendido del árbol es, por tanto, una fiesta ciudadana a la que cualquiera puede sumarse, y no un concierto con acceso restringido. Si esa semana se organiza algún concierto aparte con entrada, su precio y sus condiciones de acceso aparecen en la ficha de ese mismo concierto.
 

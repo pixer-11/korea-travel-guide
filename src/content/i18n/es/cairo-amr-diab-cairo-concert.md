@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-amr-diab-cairo-concert
-srcHash: 'e3d0cbf92252'
+srcHash: 'd68be89bc474'
 title: 'Concierto de Amr Diab en El Cairo: fechas, entradas y recinto'
 description: La fecha del concierto de Amr Diab en El Cairo es el jueves 3 de diciembre de 2026, en el Al Manara Arena de Nuevo Cairo (New Cairo). Las entradas las vende el promotor del espectáculo.
 quickAnswer: La fecha del concierto de Amr Diab en El Cairo es el jueves 3 de diciembre de 2026, en el Al Manara Arena de Nuevo Cairo (New Cairo), y las entradas las vende el promotor del espectáculo. El recinto queda en los barrios del este, lejos del centro, y la mayoría de los visitantes llega en Uber o Careem. Esta guía no recoge los precios de las entradas ni la hora de apertura de puertas.
@@ -38,7 +38,7 @@ En Egipto el fin de semana es el viernes y el sábado, de modo que la noche del 
 
 ## Entradas, categorías y lo que se sabe
 
-El promotor es quien vende las entradas y fija las categorías de localidades. En los conciertos en pabellones de Egipto suele haber zonas de pie junto al escenario y sectores con asiento más atrás, y la categoría superior cuesta bastante más que las demás. Esta guía no indica precios ni hora de apertura de puertas porque no se han facilitado esos datos. Las cifras reales figuran en la página de venta de entradas.
+El promotor es quien vende las entradas y fija las categorías de localidades. En los conciertos en pabellones de Egipto suele haber zonas de pie junto al escenario y sectores con asiento más atrás, y la categoría superior cuesta bastante más que las demás. Esta guía no indica precios ni hora de apertura de puertas. Las cifras reales figuran en la página de venta de entradas.
 
 Las entradas para ver a Amr Diab en Egipto se agotan rápido y generan mucha reventa. Los seguidores que compran solo en el canal oficial evitan las entradas electrónicas duplicadas o falsas.
 

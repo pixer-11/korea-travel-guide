@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-mia-mia-kuramae
-srcHash: '40d78046a41e'
+srcHash: '6523e8768a41'
 title: 'Mia Mia Kuramae: guía de viaje de Tokio'
 description: En el barrio tokiota de Kuramae, una antigua descascarilladora de arroz de unos 120 años, hoy renovada, alberga Mia Mia Kuramae, que funciona como cafetería de día y como bar de noche.
 quickAnswer: En el barrio tokiota de Kuramae, una antigua descascarilladora de arroz de unos 120 años, hoy renovada, alberga Mia Mia Kuramae, que funciona como cafetería de día y como bar de noche. Es el segundo local de Mia Mia, una cafetería de barrio con vocación comunitaria, y la mayoría de sus clientes acude atraída por el arte latte. Como abrió hace poco, conviene consultar el horario vigente y averiguar si hace falta reservar antes de ir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Mia Mia Kuramae es una cafetería o un bar?
     a: Las dos cosas. De día funciona como cafetería, conocida por su arte latte, y por la noche se convierte en bar. Como abrió hace poco, consulte sus canales oficiales para saber a qué hora se produce actualmente el cambio.
   - q: ¿Hace falta reservar?
-    a: No nos han informado de su política de reservas. Al tratarse de un local nuevo y muy concurrido, revise sus redes sociales oficiales antes de ir, sobre todo si piensa visitar el bar por la noche.
+    a: Esta guía no recoge la política de reservas. Al tratarse de un local nuevo y muy concurrido, revise sus redes sociales oficiales antes de ir, sobre todo si piensa visitar el bar por la noche.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 30 y 45 minutos para tomar algo. Si añade las tiendas de artesanía de Kuramae y un paseo junto al río hasta Asakusa, tendrá un plan cómodo de media jornada.
   - q: ¿Qué más hay cerca de Mia Mia Kuramae?
@@ -43,7 +43,7 @@ Cada línea tiene su propio acceso, a poca distancia el uno del otro, así que c
 
 Elija el momento según lo que le apetezca. Si lo que busca es el arte latte, el principal reclamo de la cafetería, venga con luz de día; además, tendrá buena iluminación para las fotos. Tomar algo sentado lleva entre 30 y 45 minutos, y si le suma un paseo por el barrio, tendrá media jornada sin agobios.
 
-Al caer la noche, el local resulta un buen punto de partida para la velada, antes de cenar o de pasear junto al río. No nos han facilitado la carta ni la lista de bebidas del bar, así que preferimos no especular sobre lo que se sirve. Lo importante es el paso de cafetería a bar. Confirme a qué hora se produce el cambio, ya que los locales nuevos suelen ajustar sus horarios durante los primeros meses.
+Al caer la noche, el local resulta un buen punto de partida para la velada, antes de cenar o de pasear junto al río. Esta guía no recoge la carta ni la lista de bebidas del bar. Lo importante es el paso de cafetería a bar. Confirme a qué hora se produce el cambio, ya que los locales nuevos suelen ajustar sus horarios durante los primeros meses.
 
 ## Normas de cortesía en una cafetería de barrio
 

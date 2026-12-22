@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-1932-raffles-grand-hotel-d-angkor
-srcHash: '906da8b056f1'
+srcHash: '95e7360dbc4a'
 title: '1932 (Raffles Grand Hotel d''Angkor): dónde comer en Siem Reap'
 description: '1932 (Raffles Grand Hotel d''Angkor), en Siem Reap, Camboya, es uno de los locales del momento: qué es, dónde está y cómo visitarlo.'
 quickAnswer: 1932 es el restaurante insignia del Raffles Grand Hotel d'Angkor, a poca distancia a pie del Museo Nacional de Angkor (Angkor National Museum), en pleno centro de Siem Reap, y ahora mismo es el sitio que conviene reservar por sus cuatro nuevos menús de degustación khmer. Conviene ir a cenar si se busca el formato completo de menú de degustación, y reservar con antelación, ya que el hotel acaba de recibir un reconocimiento reciente y las mesas se llenan más rápido de lo habitual. Antes de ir, conviene confirmar directamente con el hotel los horarios actuales, los turnos de mesa y los precios del menú, porque estos detalles pueden variar.
@@ -14,7 +14,7 @@ El motivo para tener este nombre en el radar ahora mismo no es solo el edificio,
 
 ## Qué hay realmente en la mesa
 
-La gran novedad son los cuatro menús de degustación, cada uno construido, al parecer, en torno a un enfoque distinto de la cocina khmer, en lugar de ofrecer una única degustación fija. No se nos confirmaron los platos exactos, el número de tiempos ni los precios, así que conviene tomar cualquier detalle que se lea en otro sitio como provisional hasta consultar la carta vigente en el propio restaurante.
+La gran novedad son los cuatro menús de degustación, cada uno construido, al parecer, en torno a un enfoque distinto de la cocina khmer, en lugar de ofrecer una única degustación fija. Esta guía no recoge los platos exactos, el número de tiempos ni los precios, así que conviene tomar cualquier detalle que se lea en otro sitio como provisional hasta consultar la carta vigente en el propio restaurante.
 
 - Preguntar al reservar si los menús de degustación están disponibles tanto al mediodía como por la noche, o solo en la cena
 - Preguntar si se ofrecen maridajes con vino o con bebidas sin alcohol para cada menú
@@ -30,7 +30,7 @@ Conviene reservar con antelación. Un restaurante que acaba de generar tanto int
 - Reconfirmar la reserva el mismo día, ya que los horarios del restaurante del hotel pueden cambiar por eventos o funciones privadas
 - Preguntar por el código de vestimenta esperado: los comedores de los hoteles de época colonial en el Sudeste Asiático suelen preferir un estilo "smart casual" antes que pantalón corto y chanclas
 
-En el momento de escribir esta guía no se nos confirmaron los horarios. Conviene consultar la propia web del hotel o llamar con antelación, en lugar de dar por hecho un horario estándar de comidas y cenas.
+Esta guía no indica los horarios. Conviene consultar la propia web del hotel o llamar con antelación, en lugar de dar por hecho un horario estándar de comidas y cenas.
 
 ## Cómo aprovechar al máximo la visita
 

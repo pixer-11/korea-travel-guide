@@ -51,7 +51,7 @@ draft: false
 
 The Seoul encore is PLAVE's last stop. KEEP IT MANIC is the virtual K-pop group's debut world tour, and the encore dates are January 22-24, 2027. The venue for all three nights is Gocheok Sky Dome, and the group's agency, VLAST, is the organiser.
 
-Ticket listings and the performance schedule are published on world.nol.com, the international site of the NOL ticketing platform. Seat maps and booking terms sit on the same page. This guide quotes no prices or door times, because neither is given here.
+Ticket listings and the performance schedule are published on world.nol.com, the international site of the NOL ticketing platform. Seat maps and booking terms sit on the same page. This guide quotes no prices or door times.
 
 ## A concert with no bodies on stage
 

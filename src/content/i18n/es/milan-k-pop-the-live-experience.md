@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-k-pop-the-live-experience
-srcHash: '213d64c88359'
+srcHash: 'ff95e038fef9'
 title: 'K-POP The Live Experience en Milán: fechas, entradas y recinto'
 description: K-POP The Live Experience tiene fecha en Milán el 8 de diciembre de 2026, en el Teatro Lirico Giorgio Gaber de la Via Larga, a pocos pasos del Duomo.
 quickAnswer: 'La fecha de K-POP The Live Experience en Milán es el 8 de diciembre de 2026, y el escenario es el Teatro Lirico Giorgio Gaber, en la Via Larga, a pocos pasos del Duomo. No actúan los ídolos originales: se trata de un concierto tributo al K-pop, cuyo atractivo reside en las canciones, las coreografías y una sala llena de fans que corean cada tema. La parada de metro más cercana es Missori, en la línea amarilla M3. Los enlaces de venta y la distribución de los asientos figuran en la web oficial del organizador.'
@@ -32,7 +32,7 @@ No se trata de un club con público de pie, sino de un auténtico teatro con but
 
 ## Entradas y elección de asiento
 
-En su web oficial, el organizador publica la fecha, los datos del recinto y los enlaces de venta, y el teatro también difunde su propia programación. Como entre los datos de que disponemos no figuran el cartel, los precios ni el horario de apertura de puertas, esta guía no los incluye.
+En su web oficial, el organizador publica la fecha, los datos del recinto y los enlaces de venta, y el teatro también difunde su propia programación. Esta guía no incluye el cartel, los precios ni el horario de apertura de puertas.
 
 Los teatros italianos clasifican sus localidades con unos pocos términos habituales:
 

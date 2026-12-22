@@ -62,7 +62,7 @@ The facts are short. The Los Angeles date is January 13, 2027, and the venue is 
 - **Venue:** The Novo, L.A. LIVE, downtown Los Angeles
 - **Where tickets live:** Starship Entertainment's official channels carry the tour schedule and ticket links
 
-Ticket prices, door times and the setlist are not part of the material here. The ticketing page is the place for price tiers and section types. Fans who buy from resale sites outside the official links take a risk that is common at K-pop shows.
+This guide doesn't list ticket prices, door times or the setlist. The ticketing page is the place for price tiers and section types. Fans who buy from resale sites outside the official links take a risk that is common at K-pop shows.
 
 ## Who you're there to see
 

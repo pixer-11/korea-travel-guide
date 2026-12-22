@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-amerimeri-natural-wine-festival
-srcHash: 'f7af0aaabdad'
+srcHash: '3cc6a23e3ec5'
 title: 'Festival de Vino Natural Amerimeri: fechas, entradas y sede (Tskaltubo)'
 description: La fecha de la edición de 2026 del Festival de Vino Natural Amerimeri es el sábado 5 de diciembre de 2026, en Tskaltubo, el antiguo balneario situado a las afueras de Kutaisi, en el oeste de Georgia.
 quickAnswer: La fecha de la edición de 2026 del Festival de Vino Natural Amerimeri es el sábado 5 de diciembre de 2026, y la sede es Tskaltubo, el antiguo balneario situado a las afueras de Kutaisi, en el oeste de Georgia. Se trata de una jornada dedicada al vino natural georgiano. La organización publica en sus canales oficiales el lugar exacto, los horarios y los enlaces para comprar entradas. La mayoría de los visitantes se aloja en Kutaisi y hace el breve trayecto hasta Tskaltubo.
@@ -39,7 +39,7 @@ Diciembre es mes de vinos jóvenes. La vendimia otoñal, el *rtveli*, terminó a
 
 ## Fecha, sede y entradas
 
-La fecha de la edición de 2026 es el 5 de diciembre de 2026, en Tskaltubo. La organización publica el lugar concreto, el horario de apertura y los enlaces de venta de entradas en su web oficial y en sus redes sociales. Esta guía no incluye la lista de productores ni los precios, ya que no se nos facilitaron.
+La fecha de la edición de 2026 es el 5 de diciembre de 2026, en Tskaltubo. La organización publica el lugar concreto, el horario de apertura y los enlaces de venta de entradas en su web oficial y en sus redes sociales. Esta guía no incluye la lista de productores ni los precios.
 
 Tskaltubo es pequeña. Su parque central y la avenida principal, flanqueada por sanatorios y hoteles más recientes, se recorren fácilmente a pie, así que el evento nunca queda lejos del resto de la ciudad, esté donde esté.
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: los-angeles-wonho-world-tour-noche
-srcHash: 'ec5b90ca1bea'
+srcHash: '3971575e424c'
 title: ウォノ ワールドツアー「NOCHE」ロサンゼルス公演：日程・チケット・会場ガイド
 description: ウォノのワールドツアー「NOCHE」ロサンゼルス公演は2027年1月13日の1日のみです。会場はロサンゼルスのダウンタウンにある複合施設L.A. LIVE内の中規模コンサートホール、ザ・ノヴォ（The Novo）です。
 quickAnswer: ウォノのワールドツアー「NOCHE」ロサンゼルス公演は、2027年1月13日の1日のみです。会場は、ロサンゼルスのダウンタウンにある複合施設L.A. LIVE内の中規模コンサートホール、ザ・ノヴォ（The Novo）です。チケットのリンクは、ツアーを主催するスターシップエンターテインメント（Starship Entertainment）が公式チャンネルで公開しています。ファンの多くは、メトロでピコ駅（Pico）まで行くか、L.A. LIVEの駐車場に車を停めて会場へ向かいます。

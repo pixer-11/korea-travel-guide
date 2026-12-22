@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: giza-the-greatest-hits-symphonic-grand-egyptian-museum-concert
-srcHash: '60fb1acc2c09'
+srcHash: '4fd1b2e77a29'
 title: 大埃及博物馆“金曲交响音乐会”（The Greatest Hits Symphonic）：日期、门票与场馆（吉萨）
 description: 大埃及博物馆“金曲交响音乐会”（The Greatest Hits Symphonic）的演出日期为2026年12月11日（星期五），地点位于吉萨的大埃及博物馆，距金字塔约2公里。
 quickAnswer: 大埃及博物馆“金曲交响音乐会”（The Greatest Hits Symphonic）的演出日期为2026年12月11日（星期五），地点是吉萨的大埃及博物馆（Grand Egyptian Museum），距金字塔约2公里。音乐会由现场管弦乐团演奏电影及舞台音乐剧中的经典曲目。演出日期和购票链接均由主办方在官网公布。
@@ -22,7 +22,7 @@ faq:
 
 “金曲交响音乐会”（The Greatest Hits Symphonic）的演出日期为2026年12月11日（星期五），地点是吉萨的大埃及博物馆。现场管弦乐团演奏的都是电影和舞台音乐剧里的歌曲，台下不少观众早已能跟着哼上几句。
 
-演出日期和购票链接由主办方在官网公布。本文只讲有据可查的内容：演出日期、场馆建筑，以及在开罗西郊度过一晚需要了解的实用信息。
+演出日期和购票链接由主办方在官网公布。本文介绍演出日期、场馆建筑，以及在开罗西郊度过一晚需要了解的实用信息。
 
 ## 高原边缘的博物馆
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-iron-maiden-with-megadeth
-srcHash: 'df201cd1c3fa'
+srcHash: 'd6b2a959a5c2'
 title: 'Iron Maiden y Megadeth en Auckland: fechas, entradas y recinto'
 description: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart.
 quickAnswer: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart. Las entradas para ambos conciertos de 2026 se venden a través del promotor del evento y de la cartelera oficial del propio Spark Arena. Desde la estación de Britomart se llega al recinto en unos 10–15 minutos a pie, y la mayoría del público acude en tren o caminando.
@@ -32,7 +32,7 @@ Lo que suele atraer a los seguidores de Megadeth es el trabajo de guitarra: un t
 
 Ambos públicos coinciden en buena medida. Muchos de los asistentes vieron a las dos bandas hace décadas, y no pocos vienen con los hijos a los que criaron escuchándolas. Un cartel doble como este se vive como una larga noche de metal, más que como un cabeza de cartel precedido de un telonero.
 
-Aquí no se conocen ni el orden de actuación ni los horarios ni los repertorios. Esa información corresponde al promotor y al recinto, no a esta guía.
+Esta guía no recoge el orden de actuación, los horarios ni los repertorios. Esa información corresponde al promotor y al recinto.
 
 ## El interior del Spark Arena
 
@@ -75,6 +75,6 @@ Quienes llegan de fuera de Auckland suelen alojarse en el centro (CBD) o en los 
 
 ## Dónde consultar los detalles
 
-La información oficial está en dos fuentes: el promotor de los conciertos de Auckland y la cartelera del Spark Arena. Allí figuran la hora de apertura de puertas, las categorías de entradas y las normas del recinto para las dos noches de 2026. Esta guía omite a propósito precios, horarios y detalles sobre teloneros, ya que ninguno de esos datos se ha podido verificar.
+La información oficial está en dos fuentes: el promotor de los conciertos de Auckland y la cartelera del Spark Arena. Allí figuran la hora de apertura de puertas, las categorías de entradas y las normas del recinto para las dos noches de 2026. Esta guía omite a propósito precios, horarios y detalles sobre teloneros.
 
 Lo que está confirmado: Iron Maiden y Megadeth, Spark Arena, Auckland, 7 y 8 de noviembre de 2026.

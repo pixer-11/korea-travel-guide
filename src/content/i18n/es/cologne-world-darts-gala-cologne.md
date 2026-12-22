@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-world-darts-gala-cologne
-srcHash: '976f9ce6b073'
+srcHash: '512cd5bc7d22'
 title: 'World Darts Gala Cologne: fechas, entradas y recinto (Colonia)'
 description: La World Darts Gala Cologne es el miércoles 2 de diciembre de 2026 en el LANXESS arena, en el barrio colonés de Deutz. Estrellas de la PDC como Luke Littler y Michael van Gerwen juegan en directo.
 quickAnswer: La World Darts Gala Cologne es el miércoles 2 de diciembre de 2026 en el LANXESS arena, situado en el barrio colonés de Deutz. Estrellas de la PDC como Luke Littler y Michael van Gerwen juegan en directo. En su web oficial, el organizador publica la fecha, el recinto y los enlaces para comprar entradas. La mayoría de los aficionados llega al pabellón a pie desde la estación central (Köln Hauptbahnhof), cruzando el puente de Hohenzollern, o en tren hasta Köln Messe/Deutz.
@@ -28,7 +28,7 @@ La propuesta no tiene misterio: jugadores de la PDC compiten en directo ante el 
 
 El cartel lo encabezan dos nombres. Luke Littler es el adolescente inglés cuyo ascenso lo convirtió, casi de la noche a la mañana, en el mayor reclamo de este deporte. El neerlandés Michael van Gerwen, apodado «Mighty Mike», ha sido campeón del mundo en varias ocasiones. Cualquiera que haya seguido la PDC en los últimos quince años reconoce su camiseta verde y su manera de celebrar con el puño en alto.
 
-En su web oficial, el organizador detalla el cartel completo junto con la fecha y los enlaces para comprar entradas. Esta guía se limita a los dos nombres confirmados y no especula sobre el resto de participantes ni sobre el formato de los partidos.
+En su web oficial, el organizador detalla el cartel completo junto con la fecha y los enlaces para comprar entradas. Esta guía se limita a dos nombres y no recoge el resto de participantes ni el formato de los partidos.
 
 ## Bajo el Henkelmännchen
 

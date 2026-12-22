@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: barcelona-cursa-dels-nassos-10k
-srcHash: '2f8590a258dc'
+srcHash: '4138faa9d991'
 title: 'Cursa dels Nassos 10K: fechas, inscripción y lugar (Barcelona)'
 description: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices».'
-quickAnswer: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices». En la web oficial de la prueba, la organización publica el recorrido, la hora de salida y los enlaces de inscripción. Para muchos corredores es una fiesta de disfraces con línea de meta, y después se marchan a comer las uvas a medianoche.'
+quickAnswer: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices». La salida de los 10 kilómetros es a las 17:15, y la organización publica el recorrido y los enlaces de inscripción en la web oficial de la prueba. Para muchos corredores es una fiesta de disfraces con línea de meta, y después se marchan a comer las uvas a medianoche.'
 faq:
   - q: ¿Cuándo es la Cursa dels Nassos 2026?
-    a: La fecha es el miércoles 31 de diciembre de 2026, día de Nochevieja. La hora de salida y el mapa del recorrido figuran en la web oficial de la carrera.
+    a: La fecha es el jueves 31 de diciembre de 2026, día de Nochevieja. La salida de los 10 kilómetros es a las 17:15, y el mapa del recorrido figura en la web oficial de la carrera.
   - q: ¿Dónde está la salida y cómo se llega?
-    a: Las últimas ediciones se han disputado en Sant Martí, en torno al Fòrum y Diagonal Mar, en el extremo oriental de la Avinguda Diagonal. Como se cierran las calles cercanas al recorrido, lo habitual es llegar en la L4 del metro hasta El Maresme | Fòrum o en el tranvía T4. El recorrido exacto de esta edición está en la web oficial de la prueba.
+    a: En 2026, los 10 kilómetros salen de la calle Selva de Mar (Carrer Selva de Mar). Las últimas ediciones se han disputado en Sant Martí, en torno al Fòrum y Diagonal Mar, en el extremo oriental de la Avinguda Diagonal. Como se cierran las calles cercanas al recorrido, lo habitual es llegar en la L4 del metro hasta El Maresme | Fòrum o en el tranvía T4. El recorrido exacto de esta edición está en la web oficial de la prueba.
   - q: ¿Por qué se llama la Carrera de las Narices?
     a: Su nombre viene de l'home dels nassos, una figura del folclore catalán que tiene tantas narices como días le quedan al año. El 31 de diciembre solo le queda una, y por eso muchos corredores llevan narices postizas o van disfrazados de arriba abajo.
   - q: ¿Es un recorrido difícil?
@@ -28,9 +28,9 @@ Por eso abundan tanto las narices postizas en la línea de salida. Las hay de pl
 
 ## Día de la carrera: 31 de diciembre de 2026
 
-La fecha de la edición de 2026 es el miércoles 31 de diciembre de 2026. Se trata de una carrera de 10 kilómetros por calles de la ciudad cerradas al tráfico. Para miles de corredores barceloneses supone el último entrenamiento del año y, además, una cita social por derecho propio.
+La fecha de la edición de 2026 es el jueves 31 de diciembre de 2026. Se trata de una carrera de 10 kilómetros por calles de la ciudad cerradas al tráfico. Para miles de corredores barceloneses supone el último entrenamiento del año y, además, una cita social por derecho propio.
 
-La organización publica en la web oficial de la prueba la hora exacta de salida, el mapa del recorrido y la inscripción. Como estos datos varían de un año a otro, no se reproducen aquí. Por tradición, la carrera se corre con luz de día, de modo que la noche queda libre para la cena y las campanadas.
+Los 10 kilómetros salen a las 17:15 de la calle Selva de Mar (Carrer Selva de Mar). Antes se corre un 5K internacional de élite, con la primera salida a las 16:10 en la Avinguda d'Icària. La organización publica en la web oficial de la prueba el mapa del recorrido y la inscripción. Después de la carrera aún queda tiempo para la cena y las campanadas.
 
 Para lo que se estila en el norte de Europa, el diciembre barcelonés suele ser templado y seco. Aun así, cerca del mar las mañanas y los atardeceres pueden resultar frescos. Es habitual que los corredores lleguen a la salida con una prenda vieja de abrigo y se desprendan de ella antes del pistoletazo.
 

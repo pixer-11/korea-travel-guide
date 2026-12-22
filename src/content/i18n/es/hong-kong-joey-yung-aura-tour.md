@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-joey-yung-aura-tour
-srcHash: '0002f9098cd8'
+srcHash: '39b51e89722e'
 title: 'Joey Yung - AURA TOUR: fechas, entradas y recinto (Hong Kong)'
 description: Las fechas de Joey Yung - AURA TOUR en Hong Kong son el 18, 19, 22, 23 y 24 de enero de 2027, en el Estadio Kai Tak del Parque Deportivo Kai Tak, en Kowloon. Las entradas se venden a través de HK Ticketing.
 quickAnswer: Las fechas de Joey Yung - AURA TOUR en Hong Kong son el 18, 19, 22, 23 y 24 de enero de 2027, en el Estadio Kai Tak (Kai Tak Stadium) del Parque Deportivo Kai Tak (Kai Tak Sports Park), en Kowloon. Las entradas se venden a través de HK Ticketing. Primero se anunciaron tres fechas y después se sumaron otras dos. Así, la serie consta de dos noches entre semana y, a continuación, un fin de semana completo de viernes a domingo. La parada de MTR más cercana es la estación Kai Tak, en la línea Tuen Ma.
@@ -46,7 +46,7 @@ Enero es el corazón del invierno hongkonés, fresco y seco. En un estadio al ai
 
 Solo hay un canal de venta. Las entradas de AURA en Hong Kong se venden a través de HK Ticketing, la plataforma que gestiona muchos de los grandes conciertos de la ciudad. En su página del evento figuran el plano de asientos, las categorías de precio y la disponibilidad de cada una de las cinco fechas.
 
-Aquí no se indican precios porque no nos los han facilitado. HK Ticketing los publica por zonas en el plano de asientos. En Hong Kong, las entradas de conciertos suelen ir asociadas a un comprador nominal y a un asiento concreto. La reventa fuera del canal oficial es un riesgo bien conocido, y en los días previos a un gran concierto el público local tiende a mantenerse alejado de los vendedores no oficiales.
+Aquí no se indican precios. HK Ticketing los publica por zonas en el plano de asientos. En Hong Kong, las entradas de conciertos suelen ir asociadas a un comprador nominal y a un asiento concreto. La reventa fuera del canal oficial es un riesgo bien conocido, y en los días previos a un gran concierto el público local tiende a mantenerse alejado de los vendedores no oficiales.
 
 ## Cómo llegar al Estadio Kai Tak en MTR
 
@@ -64,7 +64,7 @@ Los taxis y los vehículos con conductor de aplicaciones también dan servicio a
 
 La gran diferencia con el Coliseum es la distancia. En Hung Hom, incluso desde las últimas filas el escenario se siente cerca. En un estadio, las gradas superiores dependen de las pantallas gigantes, y la visibilidad varía según el extremo del plano en que se encuentre su sector. Quienes quieren verle bien la cara suelen escoger las gradas inferiores o los asientos próximos al escenario. Quienes prefieren abarcar todo el espectáculo de luces se decantan a menudo por los sectores altos.
 
-No nos han facilitado la escenografía, el repertorio ni los invitados de AURA, de modo que esta guía no especula sobre ellos. Con lo que sí puede contar es con la magnitud del público: decenas de miles de personas cantando en cantonés y un mar de barras luminosas con los colores de la gira extendiéndose por las gradas.
+Esta guía no recoge la escenografía, el repertorio ni los invitados de AURA. Con lo que sí puede contar es con la magnitud del público: decenas de miles de personas cantando en cantonés y un mar de barras luminosas con los colores de la gira extendiéndose por las gradas.
 
 ## La salida después del bis
 

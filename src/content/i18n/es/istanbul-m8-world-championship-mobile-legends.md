@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: istanbul-m8-world-championship-mobile-legends
-srcHash: '43dede2a8c49'
+srcHash: '9eb0c519ea75'
 title: 'Campeonato Mundial M8 (Mobile Legends): fechas, entradas y sede (Estambul)'
-description: El Campeonato Mundial M8 de Mobile Legends reparte sus partidas entre varias sedes de Estambul (Turquía). Las fechas de esta edición son del 17 de diciembre de 2026 al 23 de enero de 2027.
-quickAnswer: 'El Campeonato Mundial M8 de Mobile Legends reparte sus partidas entre varias sedes de Estambul (Turquía). Las fechas de esta edición son del 17 de diciembre de 2026 al 23 de enero de 2027. La serie M está a cargo de Moonton, la editora de Mobile Legends: Bang Bang, que difunde el calendario, la información sobre las sedes y los enlaces de venta de entradas en sus canales oficiales de deportes electrónicos de MLBB. Las fases finales coinciden con el cierre de ese periodo de cinco semanas, en pleno invierno estambulí.'
+description: El Campeonato Mundial M8 de Mobile Legends juega su fase eliminatoria en el ESA Espor Arena de Estambul del 14 al 19 de enero de 2027, y la gran final en el Ora Arena el 23 de enero.
+quickAnswer: 'Las jornadas con entradas a la venta del Campeonato Mundial M8 de Mobile Legends son en Estambul, en enero de 2027: la fase eliminatoria, del 14 al 19 de enero en el ESA Espor Arena, y la gran final, el sábado 23 de enero en el Ora Arena. Las entradas se venden en Biletix. La fase suiza también es en Estambul, a principios de enero, mientras que la ronda de comodines de diciembre corresponde a Bangkok, no a Estambul.'
 faq:
   - q: ¿Cuándo se disputa el Campeonato Mundial M8?
-    a: Las fechas del M8 son del 17 de diciembre de 2026 al 23 de enero de 2027, en Estambul (Turquía). En las ediciones anteriores de la serie M, la gran final se jugó el último día del torneo.
+    a: La fase eliminatoria es del 14 al 19 de enero de 2027 y la gran final, el sábado 23 de enero, todo en Estambul. Antes se juega la fase suiza, también en Estambul, a principios de enero. La ronda de comodines de diciembre es en Bangkok (Tailandia).
   - q: ¿Dónde se juega el M8 en Estambul?
-    a: 'El M8 no se concentra en un único estadio, sino que se reparte entre varias sedes de Estambul. Moonton, la editora de Mobile Legends: Bang Bang, difunde la sede de cada fase en sus canales oficiales de deportes electrónicos de MLBB.'
+    a: La fase eliminatoria es en el ESA Espor Arena, dentro del centro comercial 42 Maslak, en el distrito financiero de Maslak. La gran final es en el Ora Arena, en Bayrampaşa. Los dos están en la orilla europea, pero en distritos diferentes.
   - q: ¿Dónde se venden las entradas del M8?
-    a: Los enlaces de venta de entradas se publican en los canales oficiales de deportes electrónicos de MLBB de Moonton, y los precios vigentes figuran en las páginas oficiales de venta enlazadas desde allí.
+    a: Las entradas se venden en Biletix, con una ficha para cada jornada eliminatoria y otra para la gran final. Moonton, la editora del juego, ofrece acceso anticipado a las entradas de la final a los jugadores verificados mediante su programa Gen-M. Los precios vigentes figuran en las páginas de Biletix.
   - q: ¿Cómo se llega a la ciudad desde los aeropuertos de Estambul?
     a: Desde el Aeropuerto de Estambul (IST) puede tomar la línea M11 de metro o un autobús Havaist. El aeropuerto Sabiha Gökçen (SAW), en la orilla asiática, está conectado por la línea M4 de metro. La tarjeta de transporte Istanbulkart sirve para el metro, el tranvía, el Marmaray y los transbordadores urbanos.
   - q: ¿Qué tiempo hace en Estambul durante el M8?
-    a: A finales de diciembre y en enero el tiempo suele ser fresco, húmedo y gris, con temperaturas que no pasan de un dígito en grados Celsius, lluvias frecuentes y alguna nevada ocasional. Una prenda de abrigo impermeable resulta útil para el transporte público y las travesías en transbordador.
+    a: En enero el tiempo suele ser fresco, húmedo y gris, con temperaturas que no pasan de un dígito en grados Celsius, lluvias frecuentes y alguna nevada ocasional. Una prenda de abrigo impermeable resulta útil para el transporte público y las travesías en transbordador.
 ---
 
 ## Una final mundial muy lejos de casa
@@ -26,35 +26,37 @@ Estambul es otro escenario. El juego reúne a sus aficiones más numerosas en In
 
 El Campeonato Mundial M8 es el torneo internacional de MLBB más importante del año. Los equipos clasificados a través de las ligas regionales se miden en un único cuadro por el título mundial. Las primeras ediciones fueron para conjuntos filipinos e indonesios, y esa rivalidad regional sigue siendo la que más ruido genera en el recinto.
 
-## Fechas: cinco semanas con el Año Nuevo de por medio
+## Fechas: las eliminatorias y, cuatro días después, la final
 
-Las fechas del M8 son del 17 de diciembre de 2026 al 23 de enero de 2027. Para lo habitual en los deportes electrónicos, es un torneo largo, que abarca la Navidad, la Nochevieja y las primeras semanas de enero.
+Las jornadas del M8 con entradas a la venta caben en diez días. La fase eliminatoria se juega a diario del 14 al 19 de enero de 2027. La gran final llega el sábado 23 de enero.
 
-En las ediciones anteriores de la serie M, la competición arrancaba con una ronda de comodines, continuaba con una fase de grupos o de sistema suizo y desembocaba en un cuadro eliminatorio cuya gran final se jugaba el último día. El calendario detallado de cada partida del M8 corresponde a Moonton. La mayoría de los aficionados que viajan eligen un tramo concreto del torneo en lugar de quedarse las cinco semanas:
+Antes se juega la fase suiza, también en Estambul. Los calendarios de deportes electrónicos la sitúan a partir del 3 de enero. El anuncio de entradas de Moonton abarca la fase eliminatoria y la gran final, y no indica el recinto de la fase suiza. La mayoría de los aficionados que viajan eligen un tramo concreto del torneo:
 
-- **Primeras jornadas:** es cuando compite el mayor número de equipos y cada día hay más formaciones en el calendario.
+- **Primeras eliminatorias:** siguen en pie los ocho equipos y es cuando más partidas se pueden ver.
 - **Últimas eliminatorias y gran final:** hay menos partidas, las salas están más animadas que nunca y la demanda de asientos alcanza su máximo.
-- **El periodo de Año Nuevo:** las celebraciones propias de Estambul coinciden con el cuadro.
+- **Los días de descanso:** las jornadas con entradas saltan del 19 al 23 de enero, así que quedan tres días libres para la ciudad.
 
 ## Entradas y sedes
 
-Los datos son sencillos. El M8 no se concentra en un único estadio, sino que se reparte entre varias sedes de Estambul. Moonton difunde la sede de cada fase y los enlaces de venta de entradas en sus canales oficiales de deportes electrónicos de MLBB, que son la fuente de información de referencia.
+- **Fase eliminatoria:** ESA Espor Arena, dentro del centro comercial 42 Maslak, en Maslak, zona de oficinas del distrito de Sarıyer.
+- **Gran final:** Ora Arena, en el distrito de Bayrampaşa.
+- **Entradas:** en Biletix, con una ficha por jornada. Para la gran final, Moonton da acceso anticipado a los jugadores que verifican su cuenta con el programa Gen-M.
 
-Como las partidas cambian de sede, la fase a la que asista determinará dónde alojarse. En anteriores torneos de la serie M, los aficionados solían escoger hoteles bien comunicados por transporte público antes que cercanos a un edificio concreto. En Estambul, eso se traduce en alojarse cerca de una estación de metro o de Marmaray.
+Los dos recintos están en la orilla europea, pero no cerca el uno del otro, de modo que la fase a la que asista determinará dónde alojarse. En anteriores torneos de la serie M, los aficionados solían escoger hoteles bien comunicados por transporte público antes que cercanos a un edificio concreto. En Estambul, eso se traduce en alojarse cerca de una estación de metro o de Marmaray.
 
-Esta guía no recoge precios. Figuran en las páginas oficiales de venta de entradas enlazadas desde los canales de Moonton.
+Esta guía no recoge precios. Figuran en las páginas de Biletix.
 
-## La Nochevieja en mitad del cuadro
+## Cómo funciona el cuadro
 
-Esta es la peculiaridad que distingue al M8. Pocos campeonatos mundiales incluyen en su calendario la noche más multitudinaria del año en una gran ciudad.
+El M8 se reparte entre dos países. En diciembre, diez equipos de la ronda de comodines se juegan en Bangkok las tres últimas plazas de la fase principal. Ninguna de esas partidas es en Estambul, así que los calendarios que dan el 17 de diciembre como inicio cuentan también la etapa tailandesa.
 
-En Nochevieja, el público de Estambul se concentra a orillas del Bósforo y en los alrededores de la plaza de Taksim para ver los fuegos artificiales. Los transbordadores y las estaciones de metro del centro se llenan, y se cortan algunas calles próximas al litoral. Quienes tienen una jornada de partidas en torno al 31 de diciembre suelen prever más tiempo para los desplazamientos y evitan los trayectos junto al agua a última hora de la noche.
+En Estambul, dieciséis equipos disputan la fase suiza. Con tres victorias se avanza, con tres derrotas se queda fuera, y sobreviven ocho.
 
-En Turquía, la Navidad no es festiva, así que la vida cotidiana sigue su curso a finales de diciembre. Comercios, restaurantes y transporte público funcionan con normalidad.
+Esos ocho pasan a una fase eliminatoria de doble eliminación, en la que una derrota no es el final. Las series empiezan al mejor de tres, pasan al mejor de cinco y terminan con una gran final al mejor de siete.
 
 ## Cómo moverse por Estambul en invierno
 
-Estambul se extiende sobre dos continentes, separados por el Bósforo. Que la sede esté en la orilla europea o en la asiática condiciona cada trayecto.
+Estambul se extiende sobre dos continentes, separados por el Bósforo. Los dos recintos del M8 están en la orilla europea, así que un hotel en ese lado ahorra cruzar a diario.
 
 - **Aeropuerto de Estambul (IST):** situado en la orilla europea, se conecta con la ciudad mediante la línea M11 de metro y los autobuses Havaist.
 - **Aeropuerto Sabiha Gökçen (SAW):** situado en la orilla asiática, cuenta con conexión por la línea M4 de metro.

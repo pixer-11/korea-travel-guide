@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-qwer-rockation-tour
-srcHash: 'a586ba189fe2'
+srcHash: 'a5c81ef0ccd8'
 title: QWER「Rockation」巡演新加坡站：日期、门票与场馆
 description: QWER「Rockation」巡演新加坡站共有两场，日期为2027年1月8日和9日，两场均在纬壹科技城（one-north）的新传媒剧院（The Theatre at Mediacorp）举行。
 quickAnswer: QWER「Rockation」巡演新加坡站共有两场，日期为2027年1月8日和9日，场地均为纬壹科技城（one-north）的新传媒剧院（The Theatre at Mediacorp）。门票和演出日程在ticketmaster.sg上公布。从波那维斯达地铁站（Buona Vista，东西线与环线）或纬壹地铁站（one-north，环线）步行到剧院都只需几分钟。
@@ -68,7 +68,7 @@ Ticketmaster Singapore的门票通常以电子形式发放，可通过其App或�
 
 ## 在ticketmaster.sg购票
 
-Ticketmaster Singapore是本次巡演新加坡站的官方售票方，ticketmaster.sg的活动页面上列有座位图、票价分区和购票规则。各档票价都公布在那里；由于没有经过独立核实，本文不列出任何价格。
+Ticketmaster Singapore是本次巡演新加坡站的官方售票方，ticketmaster.sg的活动页面上列有座位图、票价分区和购票规则。各档票价都公布在那里，本文不列出任何价格。
 
 在Ticketmaster Singapore上，人气高的韩国艺人演出通常要通过虚拟排队室购票。购票者一般会在开售前登录已有账户，事先存好付款信息。这类巡演常设歌迷会优先购票，如有安排，详情也会在同一页面公布。
 

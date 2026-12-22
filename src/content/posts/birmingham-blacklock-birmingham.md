@@ -43,7 +43,7 @@ The building is the interesting part. Most chophouses sit in basements or on hig
 
 At Blacklock, the chop is the point. The group takes its name and its style from the old English chophouse, where you come for meat cooked simply over high heat and shared around the table. Its London reputation rests on generous sharing plates and Sunday roasts that people book weeks ahead for.
 
-We don't have the Birmingham menu yet. Check it on the official site before you go, and don't assume every London dish will appear here. Expect the chophouse idea to stay the same, though:
+This guide doesn't list the Birmingham menu. Check it on the official site before you go, and don't assume every London dish will appear here. Expect the chophouse idea to stay the same, though:
 
 - Chops and cuts from named, carefully chosen suppliers
 - Plates built for sharing, not single plated mains

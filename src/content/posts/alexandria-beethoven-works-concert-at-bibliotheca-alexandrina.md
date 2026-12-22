@@ -30,7 +30,7 @@ faq:
   - q: When and where is the Beethoven Works Concert at Bibliotheca Alexandrina?
     a: It takes place on Saturday, December 26, 2026 at 7:00 PM in the Great Hall of the Bibliotheca Alexandrina Conference Center, on the Corniche in Alexandria's Shatby district.
   - q: Who sells tickets for the concert?
-    a: The Bibliotheca Alexandrina runs the venue, its events programme and its box office, so it is the source for tickets, performers and the full programme. This guide names no price because none was supplied.
+    a: The Bibliotheca Alexandrina runs the venue, its events programme and its box office, so it is the source for tickets, performers and the full programme. This guide names no price.
   - q: How do I get to the Bibliotheca Alexandrina?
     a: Most visitors take a taxi, Uber or Careem. Ask for "the Maktaba" or Maktabat al-Iskandariyya. The city tram stops in Shatby a short walk inland, and from Raml Station the walk along the Corniche is easy.
   - q: What should I wear, and what is the weather like in late December?
@@ -57,7 +57,7 @@ The details are short and fixed:
 - **Venue:** Great Hall, Bibliotheca Alexandrina Conference Center
 - **Programme:** works by Ludwig van Beethoven
 
-The facts available here do not name the performers or the individual pieces, so this guide doesn't guess at them. The Bibliotheca Alexandrina runs the venue and its own events programme. That makes the library itself the source for the performers, the running order and ticketing.
+This guide does not name the performers or the individual pieces. The Bibliotheca Alexandrina runs the venue and its own events programme. That makes the library itself the source for the performers, the running order and ticketing.
 
 The Great Hall is the complex's main auditorium, a large tiered room built for conferences and staged events. It works well for orchestral and chamber programmes, where everyone needs a clear line of sight to the stage.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-eros-ramazzotti-una-historia-importante-world-tour
-srcHash: 'a84782c40644'
+srcHash: 'f16bbbfdddd6'
 title: 'Eros Ramazzotti - Una Historia Importante World Tour: fechas, entradas y recinto (Lima)'
 description: El 24 de noviembre de 2026, el Arena 1 de Lima recibe la única noche peruana de Eros Ramazzotti - Una Historia Importante World Tour, la gira mundial del cantante italiano.
 quickAnswer: El 24 de noviembre de 2026, el Arena 1 de Lima recibe la única noche peruana de Eros Ramazzotti - Una Historia Importante World Tour, la gira mundial del cantante italiano. Este recinto al aire libre está en la Costa Verde, en San Miguel. La mayoría del público llega en taxi o con alguna aplicación de transporte por la vía costera.
@@ -32,7 +32,7 @@ Entre las canciones con las que creció su público latinoamericano figuran esta
 - «Otra como tú»
 - «Si bastasen un par de canciones»
 
-La información disponible no incluye repertorio, telonero ni horarios de escenario. Esta guía no hace suposiciones al respecto.
+Esta guía no incluye repertorio, telonero ni horarios de escenario.
 
 ## El Arena 1 y cómo llegar
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-say-sue-me-phnom-penh-concert
-srcHash: '55836796f66d'
+srcHash: '77ccbd204cd1'
 title: 'Concierto de Say Sue Me en Phnom Penh: fecha, entradas y recinto'
 description: La banda de rock independiente de Busan Say Sue Me ofrece un único concierto en Phnom Penh (Camboya) el 12 de diciembre de 2026, en la sala Wayfarer State motodop.
 quickAnswer: La banda de rock independiente de Busan Say Sue Me ofrece un único concierto en Phnom Penh (Camboya) el 12 de diciembre de 2026, en la sala Wayfarer State motodop. En los conciertos de este tamaño en la ciudad, la venta de entradas y el horario de apertura de puertas suelen gestionarse a través de las redes sociales de la sala y del promotor. Casi todo el público llega en Grab, en PassApp o en tuk-tuk.
@@ -45,7 +45,7 @@ Lo esencial cabe en pocas líneas:
 - **Recinto:** Wayfarer State motodop
 - **Artista:** Say Sue Me, rock independiente de Corea del Sur
 
-Esta información no incluye el horario de apertura de puertas, los teloneros ni el precio de las entradas, así que esta guía no especula sobre ellos. En Phnom Penh, la sala y el promotor de los conciertos independientes de este tamaño suelen gestionar las entradas y la información de acceso desde sus propias redes sociales. En algunos conciertos locales también se venden entradas en taquilla.
+Esta guía no especula sobre el horario de apertura de puertas, los teloneros ni el precio de las entradas. En Phnom Penh, la sala y el promotor de los conciertos independientes de este tamaño suelen gestionar las entradas y la información de acceso desde sus propias redes sociales. En algunos conciertos locales también se venden entradas en taquilla.
 
 ## El «motodop» del nombre de la sala
 

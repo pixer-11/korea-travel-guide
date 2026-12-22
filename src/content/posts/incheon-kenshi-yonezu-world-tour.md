@@ -1,6 +1,6 @@
 ---
 title: 'Kenshi Yonezu World Tour: Dates, Tickets & Venue (Incheon)'
-description: The Kenshi Yonezu World Tour plays INSPIRE Arena in Incheon across multiple dates from January 14 to 17, 2027, with tickets sold through the official tour channels.
+description: The Kenshi Yonezu World Tour plays INSPIRE Arena in Incheon on January 14, 16 and 17, 2027, with tickets sold through the official tour channels.
 country: South Korea
 region: Incheon
 category: event
@@ -25,10 +25,10 @@ gallery: []
 tags:
   - incheon
   - event
-quickAnswer: The Kenshi Yonezu World Tour plays INSPIRE Arena in Incheon across multiple dates from January 14 to 17, 2027, with tickets sold through the official tour channels. The arena is part of the INSPIRE resort on Yeongjong Island, a short ride from Incheon International Airport, so most fans come out from Seoul on the AREX airport railway.
+quickAnswer: The Kenshi Yonezu World Tour plays INSPIRE Arena in Incheon on January 14, 16 and 17, 2027, with tickets sold through the official tour channels. The arena is part of the INSPIRE resort on Yeongjong Island, a short ride from Incheon International Airport, so most fans come out from Seoul on the AREX airport railway.
 faq:
   - q: When and where does the Kenshi Yonezu World Tour play in Incheon?
-    a: The tour holds multiple dates at INSPIRE Arena, part of the INSPIRE Entertainment Resort on Yeongjong Island, from January 14 to 17, 2027.
+    a: The tour plays three shows at INSPIRE Arena, part of the INSPIRE Entertainment Resort on Yeongjong Island, on January 14, 16 and 17, 2027. There is no show on the 15th.
   - q: How do I get to INSPIRE Arena from Seoul?
     a: Most people take AREX, the Airport Railroad, from Seoul Station to the Incheon International Airport terminals. From there it is a short resort shuttle bus or taxi ride to the arena. Driving from Seoul means crossing a toll bridge to Yeongjong Island.
   - q: Can I get back to Seoul after the show?
@@ -45,9 +45,9 @@ eventOrganizer:
   url: https://www.livenation.kr
 ---
 
-## Four nights by the airport
+## Three nights by the airport
 
-Incheon gets four January dates. The Kenshi Yonezu World Tour holds multiple shows at INSPIRE Arena from January 14 to 17, 2027. For Korean fans, that is a rare run of chances to see one of Japan's biggest singer-songwriters without flying anywhere.
+Incheon gets three January dates. The Kenshi Yonezu World Tour plays INSPIRE Arena on Thursday, January 14, Saturday, January 16 and Sunday, January 17, 2027. For Korean fans, that is a rare run of chances to see one of Japan's biggest singer-songwriters without flying anywhere.
 
 For visitors, the location works in your favour. The arena sits on Yeongjong Island, the reclaimed land that also holds Incheon International Airport. You can land, take a short transfer and be at the venue doors on the same day.
 

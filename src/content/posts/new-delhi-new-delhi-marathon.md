@@ -1,33 +1,33 @@
 ---
 title: 'New Delhi Marathon: Dates, Tickets & Venue (New Delhi)'
-description: The New Delhi Marathon was set for November 2026, starting and finishing at Jawaharlal Nehru Stadium in New Delhi.
+description: The New Delhi Marathon 2027 is on Sunday, February 28, 2027, based at Jawaharlal Nehru Stadium in New Delhi, with a marathon, half marathon, 10K and 5K.
 country: India
 region: New Delhi
 category: event
 pubDate: '2026-10-15'
-eventStartDate: '2026-11-29'
-eventEndDate: '2026-11-29'
+eventStartDate: '2027-02-28'
+eventEndDate: '2027-02-28'
 eventRecurring: true
 eventVenue: Jawaharlal Nehru Stadium
 eventOrganizer:
-  name: Athletics Federation of India
-  url: https://indianathletics.in
+  name: NEB Sports
+  url: https://nebsports.in/
 eventFactsAsked: true
 tags:
   - new delhi
   - event
-quickAnswer: The New Delhi Marathon was set for November 2026, starting and finishing at Jawaharlal Nehru Stadium in New Delhi. Registration, the race's version of tickets, went through the organiser. The Athletics Federation of India recognises it as the national marathon, World Athletics certifies the course, and it counts as an Asian Games qualifying race.
+quickAnswer: The New Delhi Marathon 2027 is on Sunday, February 28, 2027, based at Jawaharlal Nehru Stadium in New Delhi. It is the 12th edition, with a marathon, half marathon, 10K and 5K. Registration, the race's version of tickets, goes through the MySamay platform linked from newdelhimarathon.com. The Violet Line station JLN Stadium is right beside the venue.
 faq:
-  - q: When is the New Delhi Marathon 2026?
-    a: The race was scheduled for November 2026. The organiser set the exact day, start times and categories.
+  - q: When is the New Delhi Marathon 2027?
+    a: Sunday, February 28, 2027. The official name is the Cognizant New Delhi Marathon, and 2027 is the 12th edition. The organiser publishes start times and the route map on newdelhimarathon.com.
   - q: Where does the New Delhi Marathon start and finish?
-    a: It starts and finishes at Jawaharlal Nehru Stadium, just south of Lodhi Road in New Delhi.
+    a: The race is based at Jawaharlal Nehru Stadium, just south of Lodhi Road in New Delhi. Past editions have started and finished there.
   - q: What is the best way to reach Jawaharlal Nehru Stadium on race day?
     a: The Delhi Metro Violet Line stops at JLN Stadium station, right beside the venue. From central Delhi, the change from the Yellow Line is at Central Secretariat.
-  - q: Is the New Delhi Marathon an official qualifying race?
-    a: Yes. AFI recognises it as India's national marathon, World Athletics certifies it, and it serves as an Asian Games qualifying event.
-  - q: What are conditions like for running in Delhi in November?
-    a: Mornings are cool, usually in the low-to-mid teens Celsius at dawn, but November is peak smog season. Runners commonly follow AQI readings and wear masks before and after the race.
+  - q: Is the New Delhi Marathon the national marathon of India?
+    a: The organiser calls it "The National Marathon", and the race is on the calendar of AIMS, the international association of distance races. That is the organiser's own title. Qualifying standards for elite runners are set by the Athletics Federation of India.
+  - q: What are conditions like for running in Delhi in late February?
+    a: Mornings are cool, usually in the low-to-mid teens Celsius at dawn, and it warms quickly once the sun is up. The worst of the winter smog is usually past by then, but air quality still varies from day to day, so runners commonly follow AQI readings.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,12 +38,16 @@ heroImage:
   focus:
     x: 50
     'y': 50
+eventOffers:
+  url: https://www.newdelhimarathon.com/
+updatedDate: '2026-12-22'
+eventVerifiedOn: '2026-12-22'
 ---
-## A national championship inside a stadium bowl
+## A national marathon based at a stadium bowl
 
-The race begins and ends on a stadium track. Jawaharlal Nehru Stadium is the big concrete bowl south of Lodhi Road. It was built for the 1982 Asian Games and rebuilt for the 2010 Commonwealth Games. The 2026 edition was scheduled for November 2026.
+The race is built around a stadium. Jawaharlal Nehru Stadium is the big concrete bowl south of Lodhi Road. It was built for the 1982 Asian Games and rebuilt for the 2010 Commonwealth Games. The 12th edition is on Sunday, February 28, 2027.
 
-This is more than a city fun run. The Athletics Federation of India (AFI) recognises it as India's national marathon, and World Athletics certifies the course. It is also an Asian Games qualifying event, so elite runners chasing qualifying times share the start with amateur fields.
+This is more than a city fun run. The organiser, NEB Sports, calls it "The National Marathon", and it is listed on the calendar of AIMS, the international association of distance races. Marathon runners share the weekend with half marathon, 10K and 5K fields.
 
 ## Reaching Jawaharlal Nehru Stadium
 
@@ -53,11 +57,11 @@ The Metro stops right at the stadium. JLN Stadium station is on the Violet Line.
 - **From South Delhi:** the Violet Line runs straight through Jangpura and Lajpat Nagar to the stadium.
 - **By car:** Uber and Ola both cover the area. Big Delhi road races usually close the roads around the venue, so drop-offs tend to happen a few blocks out.
 
-## What a Delhi November morning brings
+## What a late-February morning in Delhi brings
 
-November in Delhi is cool, dry and hazy. Dawn temperatures usually sit in the low-to-mid teens Celsius and climb fast once the sun is up. That makes the early miles comfortable and the last ones warmer.
+Late February is the tail end of winter in Delhi. Dawn temperatures usually sit in the low-to-mid teens Celsius and climb fast once the sun is up. That makes the early miles comfortable and the last ones warmer.
 
-Air quality is the bigger issue. November is the worst month for smog in North India, and AQI readings often hit unhealthy levels. Runners from outside the city usually follow AQI apps through race week. Many wear a mask while warming up and after the finish.
+Air quality is the other thing to watch. The heaviest smog in North India usually comes in November and the deep winter weeks, so late February tends to be easier, but hazy days still happen. Runners from outside the city usually follow AQI apps through race week, and some wear a mask while warming up and after the finish.
 
 ## How runners usually handle race weekend
 
@@ -68,4 +72,4 @@ Most runners treat the stadium like a base camp. Here is what they typically do:
 - **Name the stadium in full:** auto drivers know it as "JLN Stadium" or "Nehru Stadium". Pragati Vihar, the neighbouring residential area, is a handy landmark.
 - **Recover nearby:** Lodhi Garden is just north across Lodhi Road, with flat paths between Mughal-era tombs that suit a cool-down walk. Humayun's Tomb is a short ride east, and Khan Market has sit-down breakfast cafés.
 
-The race offered several registration categories, each with its own start time and course map. Elite entry for runners targeting Asian Games qualification was planned through AFI channels, with a public registration for amateurs.
+The race has four categories: marathon, half marathon, 10K and 5K. The minimum age for the marathon and half marathon is 18. The full marathon has a six-hour cut-off, and the first of its loops has to be finished within three hours. The half marathon cut-off is three and a half hours.

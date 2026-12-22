@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: petaling-jaya-wave-to-earth-the-pieces-tour
-srcHash: '497cc05b1b2d'
+srcHash: 'e25b48a975cd'
 title: 'wave to earth - the pieces tour: fechas, entradas y recinto (Petaling Jaya)'
 description: El trío surcoreano de rock independiente wave to earth vuelve a Malasia con the pieces tour, que pasa por el Idea Live Arena de Petaling Jaya el 22 de noviembre de 2026.
 quickAnswer: El trío surcoreano de rock independiente wave to earth vuelve a Malasia con the pieces tour, que pasa por el Idea Live Arena de Petaling Jaya el 22 de noviembre de 2026. El promotor de la gira es quien fija las entradas, las categorías de localidades y la hora de apertura de puertas. En esta página no figuran precios ni horarios de actuación. La mayoría del público llega en Grab o en los trenes del valle del Klang y tiene en cuenta las lluvias que suelen caer por la tarde y la noche a finales de noviembre.
@@ -35,7 +35,7 @@ Lo esencial, de un vistazo:
 - **Recinto:** Idea Live Arena, Petaling Jaya, Selangor
 - **Artista:** wave to earth (Corea del Sur)
 
-Aquí no aparecen teloneros, repertorio ni horarios porque esos datos no figuran en la información de la que disponemos. La apertura de puertas y el orden de las actuaciones dependen del promotor, y quienes tienen entrada suelen recibir esos detalles a través de la plataforma donde la compraron.
+Aquí no aparecen teloneros, repertorio ni horarios. La apertura de puertas y el orden de las actuaciones dependen del promotor, y quienes tienen entrada suelen recibir esos detalles a través de la plataforma donde la compraron.
 
 ## Entradas y localidades
 

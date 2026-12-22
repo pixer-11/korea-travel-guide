@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-fukuoka-christmas-market-christmas-advent
-srcHash: 'c964f7545450'
+srcHash: 'c60c588e1780'
 title: 'Mercado navideño de Fukuoka (Christmas Advent): fechas, entradas y recinto (Fukuoka)'
 description: Las fechas del Mercado navideño de Fukuoka (Christmas Advent) en su edición de 2026 son del 7 de noviembre al 25 de diciembre. Ocupa la ciudad entre la estación de Hakata y Tenjin y combina iluminaciones, mercado navideño y conciertos de música clásica.
 quickAnswer: Las fechas del Mercado navideño de Fukuoka (Christmas Advent) en su edición de 2026 son del 7 de noviembre al 25 de diciembre. Ocupa buena parte de la ciudad, entre la estación de Hakata y Tenjin, y su programa reúne iluminaciones, un mercado navideño y conciertos de música clásica. Solo dos paradas de la línea Kuko del metro separan ambos núcleos, de modo que la mayoría de los visitantes recorre los dos en una misma tarde. Las condiciones de acceso y la información sobre los conciertos figuran en la web oficial del organizador.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el mercado navideño de Fukuoka?
     a: Se extiende por la ciudad desde la estación de Hakata hasta Tenjin. Entre ambos núcleos hay solo dos paradas de la línea Kuko del metro de Fukuoka, con Nakasu-Kawabata en medio, así que resulta sencillo visitar los dos en una misma tarde.
   - q: ¿Hace falta entrada?
-    a: Las condiciones de acceso y los posibles detalles sobre entradas para los conciertos de música clásica figuran en la web oficial del organizador. Esta guía no indica precios porque no se ha facilitado ninguno.
+    a: Las condiciones de acceso y los posibles detalles sobre entradas para los conciertos de música clásica figuran en la web oficial del organizador. Esta guía no indica precios.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: 'La mayoría de los visitantes le dedica entre dos y tres horas: alrededor de una hora en cada núcleo, más el trayecto de uno a otro. Si se hace a pie el recorrido junto al río por Nakasu y se para en los yatai, los puestos callejeros de comida, la visita ocupa la tarde entera.'
   - q: ¿Qué noche hay más gente?
@@ -52,7 +52,7 @@ La gente come de pie y sigue su camino, de modo que el público se renueva sin c
 
 Los conciertos de música clásica distinguen este evento de un simple espectáculo de luces. La música forma parte del programa de la temporada y no es un mero fondo sonoro salido de un altavoz. Encaja con la idea del Adviento: la temporada va creciendo hacia el día de Navidad en vez de alcanzar su punto álgido en la inauguración.
 
-No disponemos de datos sobre intérpretes, recintos ni fechas de los conciertos, así que preferimos no aventurarlos. El calendario de conciertos figura en la web oficial del organizador, junto con las condiciones de aforo o de entrada de cada actuación.
+Esta guía no recoge intérpretes, recintos ni fechas de los conciertos. El calendario de conciertos figura en la web oficial del organizador, junto con las condiciones de aforo o de entrada de cada actuación.
 
 ## Aquí, Nochebuena es noche de pareja
 

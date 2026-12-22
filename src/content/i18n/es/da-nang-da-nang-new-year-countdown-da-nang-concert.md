@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-da-nang-new-year-countdown-da-nang-concert
-srcHash: '4742bd07cd8b'
+srcHash: 'c969eeea7e18'
 title: 'Cuenta atrás de Año Nuevo y Concierto de Da Nang: fechas, entradas y ubicación (Da Nang)'
 description: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang son del 30 de diciembre de 2026 al 3 de enero de 2027. El escenario es la calle peatonal Bach Dang y el puente del Dragón, en el centro de Da Nang.
 quickAnswer: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang (Da Nang New Year Countdown & Da Nang Concert) son del 30 de diciembre de 2026 al 3 de enero de 2027. El escenario es la calle peatonal Bach Dang y el puente del Dragón, en el centro de Da Nang. La cuenta atrás corresponde al 31 de diciembre, y el Concierto de Da Nang, al 1 de enero de 2027. En los canales oficiales del organizador figuran las condiciones de venta de entradas y la lista de artistas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde es?
     a: En la calle peatonal Bach Dang, en la orilla oeste del río Han, y en el puente del Dragón, en pleno centro de Da Nang. El mercado Han queda a una manzana de la ribera, hacia el interior.
   - q: ¿Quién actúa en el Concierto de Da Nang? ¿Hace falta entrada?
-    a: La información en la que se basa esta guía no incluye ni los artistas ni las condiciones de acceso. Ambos datos figuran en los canales oficiales del organizador.
+    a: Esta guía no incluye ni los artistas ni las condiciones de acceso. Ambos datos figuran en los canales oficiales del organizador.
   - q: ¿Cómo se llega desde el aeropuerto?
     a: El Aeropuerto Internacional de Da Nang está a unos 3km de la ribera, un trayecto corto en Grab. Las noches del evento, las restricciones de tráfico en los accesos al puente suelen obligar a bajarse del coche a unas cuantas manzanas.
   - q: ¿Qué se puede visitar cerca en los días posteriores al Año Nuevo?

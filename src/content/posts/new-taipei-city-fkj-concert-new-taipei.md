@@ -48,7 +48,7 @@ Picture a stage that looks more like a cluttered studio than a club set. There's
 
 The date is Tuesday, December 8, 2026. The venue is ZEPP New Taipei, part of the Zepp chain of live halls that grew out of Japan. It sits in Xinzhuang District's Fuduxin area, the newer civic and commercial quarter on the western side of New Taipei City.
 
-The door time, start time and ticket sections are printed on the ticket and on the show's ticketing page. No support act or set length is part of the information here, so this guide makes no guesses about either.
+The door time, start time and ticket sections are printed on the ticket and on the show's ticketing page. This guide makes no guesses about a support act or the set length.
 
 ## The loop station at the centre of the stage
 

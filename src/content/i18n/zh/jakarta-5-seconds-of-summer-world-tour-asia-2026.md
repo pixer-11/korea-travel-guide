@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-5-seconds-of-summer-world-tour-asia-2026
-srcHash: 'a15e6f0e5771'
+srcHash: 'df17daa3aa97'
 title: 5 Seconds of Summer 2026亚洲巡演雅加达站：日期、门票与场馆
 description: 5 Seconds of Summer 2026亚洲巡演雅加达站的日期为2026年12月6日，场馆为塞纳扬（Senayan）朋加诺体育中心（Gelora Bung Karno，GBK）内的印尼体育馆（Indonesia Arena）。
 quickAnswer: 5 Seconds of Summer 2026亚洲巡演雅加达站的日期为2026年12月6日，场馆为塞纳扬（Senayan）朋加诺体育中心（Gelora Bung Karno，GBK）内的印尼体育馆（Indonesia Arena）。门票通过巡演官方渠道及当地主办方的授权售票商发售。前往场馆最便捷的方式是乘坐雅加达地铁南北线，在伊斯托拉曼迪利站（Istora Mandiri）或塞纳扬站（Senayan）下车。
@@ -22,7 +22,7 @@ faq:
 
 雅加达站只有一场。按照亚洲巡演的日程，5 Seconds of Summer于2026年12月6日（周日）登上印尼体育馆（Indonesia Arena）的舞台。这座室内体育馆坐落在雅加达中区塞纳扬（Senayan）的朋加诺体育中心（Gelora Bung Karno）内，那里是全城举办大型演唱会和体育赛事的首选之地。
 
-乐队2011年组建于悉尼，至今仍是原班四人巡演：卢克·海明斯（Luke Hemmings）、迈克尔·克利福德（Michael Clifford）、卡鲁姆·胡德（Calum Hood）和阿什顿·欧文（Ashton Irwin）。《She Looks So Perfect》《Amnesia》《Youngblood》这些歌，台下的歌迷每一句都能跟唱。歌单、暖场嘉宾和开门时间不在我们掌握的信息之内，本文对此不作猜测。
+乐队2011年组建于悉尼，至今仍是原班四人巡演：卢克·海明斯（Luke Hemmings）、迈克尔·克利福德（Michael Clifford）、卡鲁姆·胡德（Calum Hood）和阿什顿·欧文（Ashton Irwin）。《She Looks So Perfect》《Amnesia》《Youngblood》这些歌，台下的歌迷每一句都能跟唱。本文不列出歌单、暖场嘉宾和开门时间。
 
 雅加达站的购票链接由乐队官方巡演渠道和当地主办方的授权售票商提供。假手环通常出自社交媒体上的转售票。
 

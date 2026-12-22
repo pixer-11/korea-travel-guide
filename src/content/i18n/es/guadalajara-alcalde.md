@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-alcalde
-srcHash: '30da16f75e2e'
+srcHash: 'a1cee9d098df'
 title: 'Alcalde: dónde comer en Guadalajara'
 description: Alcalde figura entre los restaurantes de Guadalajara que han obtenido más recientemente una estrella Michelin.
 quickAnswer: Alcalde figura entre los restaurantes de Guadalajara que han obtenido más recientemente una estrella Michelin. La consiguió en 2026, año en que la guía llegó a Jalisco, y su cocina se basa en ingredientes regionales mexicanos. Conviene reservar con antelación y, antes de organizar una velada en torno a él, consultar directamente con el restaurante el horario vigente y las condiciones de reserva.
@@ -28,7 +28,7 @@ Su cocina parte de ingredientes regionales mexicanos. Mira, por tanto, a los pro
 
 No es un sitio para presentarse sin más, sino para una velada planeada. Una estrella Michelin atrae a muchos comensales, y cuando es reciente la demanda suele crecer aún más.
 
-Como no disponemos de la carta ni del formato vigentes, no describiremos ningún plato. Antes de reservar, consulte con el restaurante lo siguiente:
+Esta guía no recoge la carta ni el formato vigentes. Antes de reservar, consulte con el restaurante lo siguiente:
 
 - Si ofrece servicio a la carta, menú degustación o ambas opciones
 - Qué días abre y en qué horarios sirve actualmente

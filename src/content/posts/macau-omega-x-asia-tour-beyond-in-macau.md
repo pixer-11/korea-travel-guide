@@ -73,7 +73,7 @@ The big Cotai resorts have long run free shuttle buses from the ferry terminals 
 
 ## Seats, tickets and the tour page
 
-Tour dates and ticket links live on the tour's official channels. Seat maps and price tiers are posted on the ticketing page for the Macau show. No price appears here because none was supplied, and any figure would be a guess.
+Tour dates and ticket links live on the tour's official channels. Seat maps and price tiers are posted on the ticketing page for the Macau show. No price appears here.
 
 Arena K-pop shows usually split the floor into standing or seated blocks close to the stage, with tiered seating rising behind them. Fans who care most about sightlines tend to compare the seat map against the stage layout before choosing a section. Extended stages and catwalks can make some side seats better than they first look.
 

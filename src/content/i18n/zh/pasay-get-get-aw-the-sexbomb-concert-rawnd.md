@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pasay-get-get-aw-the-sexbomb-concert-rawnd
-srcHash: 'd6bf04f7c565'
+srcHash: '8c0597fe0220'
 title: 'Get, Get, Aw!: The SexBomb Concert (rAWnd)：演出日期、门票与场馆（帕赛市）'
 description: '《Get, Get, Aw!: The SexBomb Concert (rAWnd)》是SexBomb Girls的重聚巡演。此前一轮演出门票售罄后移师亚洲商场体育馆（SM Mall of Asia Arena），帕赛市各场也都在这里举行。'
 quickAnswer: '《Get, Get, Aw!: The SexBomb Concert (rAWnd)》是SexBomb Girls的重聚巡演。此前一轮演出门票售罄，随后移师帕赛市的亚洲商场体育馆（SM Mall of Asia Arena），帕赛各场演出的场地也就定在了这里。2026年全年巡演还有加场。每一轮的日期和购票链接均由主办方和体育馆的票务合作方公布。'
@@ -28,7 +28,7 @@ faq:
 
 这次巡演按"轮次"推进，没有固定在某一天。2026年全年都有加场，每一轮的日期、座位图和购票链接各不相同。
 
-这些信息都由演唱会主办方和体育馆的票务合作方公布。官方并未提供票价和座位分区，因此本文不作列举。各区座位图及当前票价，可以在相应轮次的购票页面上看到。
+这些信息都由演唱会主办方和体育馆的票务合作方公布。本文不列举票价和座位分区。各区座位图及当前票价，可以在相应轮次的购票页面上看到。
 
 ## 海湾边的亚洲商场体育馆
 

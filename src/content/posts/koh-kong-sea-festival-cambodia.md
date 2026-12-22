@@ -58,7 +58,7 @@ That geography is why this edition matters. Kep is known for crab and Kampot for
 
 ## Dates, venue and the question of tickets
 
-Here is what's known. The 2026 Sea Festival runs from December 2 to 14 and is centred in Koh Kong province. Beyond the province, our facts don't name a specific festival ground. They also give no lineup, schedule or ticketing platform.
+Here is what's known. The 2026 Sea Festival runs from December 2 to 14 and is centred in Koh Kong province. This guide doesn't name a specific festival ground beyond the province. It also gives no lineup, schedule or ticketing platform.
 
 Cambodian coastal tourism festivals have generally been public, open-air affairs built around the host town. They are not gated concerts. Treat that as background, not a promise about this edition's entry arrangements.
 

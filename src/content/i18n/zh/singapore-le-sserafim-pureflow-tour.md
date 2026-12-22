@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-le-sserafim-pureflow-tour
-srcHash: '83c2da8e1aca'
+srcHash: '25fc55e56f59'
 title: LE SSERAFIM “PUREFLOW”巡演新加坡站：日期、门票与场馆
 description: LE SSERAFIM “PUREFLOW”巡演新加坡站的日程为2026年11月28日（星期六），场馆是位于新加坡东部、新加坡博览中心（Singapore EXPO）园区内的APEX @ EXPO。
 quickAnswer: LE SSERAFIM “PUREFLOW”巡演新加坡站的日程为2026年11月28日（星期六），演出场馆APEX @ EXPO隶属于新加坡东部的新加坡博览中心（Singapore EXPO）园区。离场馆最近的是博览地铁站（Expo），滨海市区线和东西线樟宜机场支线都在此停靠。从樟宜机场过来只有两站，乘飞机前来的歌迷十分方便。
@@ -22,7 +22,7 @@ faq:
 
 “PUREFLOW”新加坡站的日程为2026年11月28日（星期六）。这一站属于LE SSERAFIM世界巡演的一部分，场馆是樟宜附近新加坡博览中心园区内的APEX @ EXPO。
 
-组合共有五名成员：金采源、宫胁咲良、许允真、中村一叶和洪恩采。她们于2022年在Source Music旗下出道，此后一直是HYBE的代表女团之一。“ANTIFRAGILE”“UNFORGIVEN”“Perfect Night”“EASY”等歌曲撑起了她们的作品版图，粉丝名为FEARNOT。现有资料没有提到歌单、开场时间和嘉宾，本文也就不作猜测。
+组合共有五名成员：金采源、宫胁咲良、许允真、中村一叶和洪恩采。她们于2022年在Source Music旗下出道，此后一直是HYBE的代表女团之一。“ANTIFRAGILE”“UNFORGIVEN”“Perfect Night”“EASY”等歌曲撑起了她们的作品版图，粉丝名为FEARNOT。本文不列出歌单、开场时间和嘉宾。
 
 ## 前往博览中心
 
@@ -37,7 +37,7 @@ faq:
 
 ## 门票去哪儿买
 
-本文所依据的资料里没有票价、座位图和售票平台信息，所以这里一概不列。在新加坡，K-pop体育馆级演出通常由主办方指定的票务合作方发售，座位图和转让规定都以该合作方为准。
+本文不列出票价、座位图和售票平台。在新加坡，K-pop体育馆级演出通常由主办方指定的票务合作方发售，座位图和转让规定都以该合作方为准。
 
 吃亏的歌迷往往是通过社交媒体上的转卖者买票，或者拿到的只是二维码截图。遇上大型K-pop演出，新加坡的主办方常会实行实名购票，或者推迟发放电子票。通过其他渠道到手的票，在入场时风险不小。
 

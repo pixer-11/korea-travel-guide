@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: shanghai-wtt-champions-shanghai
-srcHash: 'bd2b46892d1a'
+srcHash: 'b1c6896cf86f'
 title: 'WTT Champions Shanghai: fechas, entradas y sede (Shanghái)'
 description: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái).
-quickAnswer: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái). World Table Tennis publica en worldtabletennis.com el calendario de partidos y los enlaces de venta de entradas. El pabellón cuenta con su propia parada de metro, la estación Oriental Sports Center, donde confluyen las líneas 6, 8 y 11.
+quickAnswer: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái). Las entradas se venden en Damai y en Maiseat, su web internacional, y la primera venta es el 23 de diciembre de 2026 a las 10:18, hora de China. El pabellón cuenta con su propia parada de metro, la estación Oriental Sports Center, donde confluyen las líneas 6, 8 y 11.
 faq:
   - q: ¿Cuándo y dónde es el WTT Champions Shanghai 2027?
     a: Las fechas son del 19 al 24 de enero de 2027. Durante los seis días, la sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái).
   - q: ¿Cómo se llega en metro al SPD Bank Oriental Sports Center?
     a: Hay que bajarse en la estación Oriental Sports Center, que es un intercambiador de las líneas 6, 8 y 11. Desde allí, el pabellón queda a un breve paseo. La línea 8 enlaza directamente con la Plaza del Pueblo (People's Square), en el centro de Shanghái.
-  - q: ¿Dónde se publican las entradas y el calendario de partidos?
-    a: El organizador, World Table Tennis, publica en worldtabletennis.com el calendario de sesiones y los enlaces de venta. En China, los grandes eventos suelen exigir entradas nominativas, de modo que los aficionados extranjeros se registran con los datos de su pasaporte.
+  - q: ¿Dónde se compran las entradas? ¿Hay abono para todas las sesiones?
+    a: Se venden en la aplicación Damai y en Maiseat, su web internacional. World Table Tennis indica que la venta empieza el 23 de diciembre de 2026 a las 10:18, hora de China. Damai tiene una página para sesiones sueltas y otra aparte para abonos. Las entradas son nominativas y se acepta el pasaporte extranjero.
   - q: ¿Qué jugadores participan en el WTT Champions Shanghai?
     a: Los torneos de categoría Champions reúnen a la élite de la clasificación mundial. En esta edición compiten jugadores de primer nivel de China, Japón y Corea. El cuadro completo aparece en worldtabletennis.com.
   - q: ¿Qué normas de comportamiento rigen en el pabellón durante los partidos de tenis de mesa?
@@ -46,9 +46,16 @@ Al terminar las sesiones de tarde, el público sale en masa y la estación se ll
 
 ## Entradas, pagos y trámites
 
-World Table Tennis publica en worldtabletennis.com el calendario de sesiones y los enlaces de venta. Cada jornada se vende por sesiones independientes, de modo que el pase de día completo no es lo habitual. Muchos aficionados optan por los dos últimos días, cuando el programa se centra en las semifinales y las finales.
+Las entradas se venden en la aplicación Damai (大麦) y en Maiseat, su web internacional. World Table Tennis indica que la venta empieza el 23 de diciembre de 2026 a las 10:18, hora de China, y publica el calendario de partidos en worldtabletennis.com. Damai tiene dos páginas de venta: una para sesiones sueltas y otra aparte para abonos. Muchos aficionados optan por los dos últimos días, cuando el programa se centra en las semifinales y las finales.
 
-En China, los grandes eventos suelen funcionar con entradas nominativas. Los visitantes extranjeros normalmente se registran con los datos de su pasaporte y presentan ese mismo documento en el acceso. En Shanghái apenas se usa efectivo: casi todo se paga con Alipay y WeChat Pay, también la comida y la bebida del pabellón, y ambas aplicaciones aceptan ya muchas tarjetas bancarias extranjeras.
+Estas son las normas de Damai para este torneo:
+
+- **Seis entradas como máximo** por pedido y por cuenta.
+- **Entradas nominativas.** Cada una va unida a un documento, y sirve el pasaporte extranjero. El nombre no se puede cambiar después.
+- **No se elige asiento.** Los de un mismo pedido se asignan juntos siempre que se puede.
+- **Las puertas abren 90 minutos antes** de cada sesión. No se admite a menores de tres años.
+
+Los visitantes extranjeros presentan en el acceso el mismo pasaporte con el que compraron. En Shanghái apenas se usa efectivo: casi todo se paga con Alipay y WeChat Pay, también la comida y la bebida del pabellón, y ambas aplicaciones aceptan ya muchas tarjetas bancarias extranjeras.
 
 ## Animar entre el público chino de tenis de mesa
 

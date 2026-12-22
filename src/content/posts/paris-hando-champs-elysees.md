@@ -41,7 +41,7 @@ Hando Champs-Élysées takes a different approach. It is a Japanese restaurant n
 
 Chef Chiharu Takada runs the kitchen. Her name is the main reason this opening drew attention. She sets the cooking at this flagship.
 
-We have not been given a menu, and we won't guess at one. Dishes and formats at a new restaurant often change in the first months anyway. Look at the current menu on the restaurant's own website or social accounts before you book. That is also where prices will be posted.
+This guide doesn't list a menu. Dishes and formats at a new restaurant often change in the first months anyway. Look at the current menu on the restaurant's own website or social accounts before you book. That is also where prices will be posted.
 
 Some practical questions are worth asking when you reserve:
 
@@ -65,7 +65,7 @@ Métro Line 1 runs right under the Champs-Élysées, so it is the easiest way in
 - **Franklin D. Roosevelt** (Lines 1 and 9), at the lower end near the Rond-Point
 - **Charles de Gaulle–Étoile** (Lines 1, 2 and 6, plus RER A), at the Arc de Triomphe
 
-The exact street address was not in the information we were given. Check it before you set off, then choose the closest station. From any of the three, the walk is on wide pavements, easy to manage even in smart shoes.
+This guide doesn't list the exact street address. Check it before you set off, then choose the closest station. From any of the three, the walk is on wide pavements, easy to manage even in smart shoes.
 
 Driving here is a bad idea. Traffic around the Étoile is famously chaotic, and parking in the 8th arrondissement is scarce. A taxi or ride-hail to the door is fine late at night.
 

@@ -44,7 +44,7 @@ Bars at this level tend to run on precision: bartenders measuring and shaking wi
 
 ## What to drink and expect
 
-We don't have a verified menu to quote, so don't go in expecting a specific named cocktail. What you can expect, given the award pedigree, is a program built around technique, seasonal or house-made ingredients, and a staff that can talk you through the list if you're unsure.
+This guide doesn't quote a menu, so don't go in expecting a specific named cocktail. What you can expect, given the award pedigree, is a program built around technique, seasonal or house-made ingredients, and a staff that can talk you through the list if you're unsure.
 
 - Ask your bartender for a recommendation rather than guessing from the menu
 - Expect a considered, not-cheap price point in line with a top-ranked bar

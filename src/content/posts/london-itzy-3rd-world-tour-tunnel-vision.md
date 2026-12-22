@@ -47,7 +47,7 @@ London gets a single night. The European leg of ITZY's 3rd World Tour <TUNNEL VI
 
 That reunion matters to MIDZY, the group's fandom. Lia sat out a stretch of activity, including part of the previous world tour. A show with all five on one stage carries real weight for UK fans who followed that period.
 
-The tour name, venue and date are the fixed facts this guide stands on. Setlist, support acts and ticket prices are not, so you won't find any of them guessed at here.
+This guide covers the tour name, venue and date. It doesn't list the setlist, support acts or ticket prices.
 
 ## Inside the old Empire Pool
 

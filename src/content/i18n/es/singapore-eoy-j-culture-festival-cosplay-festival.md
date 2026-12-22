@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-eoy-j-culture-festival-cosplay-festival
-srcHash: 'b7d82cb71cf5'
+srcHash: 'a9796cf9a739'
 title: 'EOY J-Culture Festival (Cosplay Festival): fechas, entradas y sede (Singapur)'
 description: Las fechas de la edición de 2026 del EOY J-Culture Festival (Cosplay Festival) son el 25–26 de diciembre de 2026, en el Suntec Singapore Convention and Exhibition Centre, situado en el distrito de Marina Centre, en Singapur.
 quickAnswer: Las fechas de la edición de 2026 del EOY J-Culture Festival (Cosplay Festival) son el 25–26 de diciembre de 2026, y su sede es el Suntec Singapore Convention and Exhibition Centre, en el distrito de Marina Centre de Singapur. El anime, el cosplay y las artes afines son el eje del festival. En la web oficial del organizador figuran los tipos de entrada y sus precios. Un pasaje subterráneo une el recinto con las estaciones de MRT de Esplanade, Promenade y City Hall, de modo que desde el andén se llega sin salir a la calle bajo la lluvia de diciembre.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de MRT más cercana al festival?
     a: La más próxima es Esplanade (CC3), en la línea Circle, comunicada con Suntec City por un pasaje subterráneo. Promenade (CC4/DT15) también conecta con el complejo. Desde City Hall (NS25/EW13) hay unos diez minutos a pie a través de la galería subterránea CityLink Mall.
   - q: ¿Dónde se encuentra la información sobre las entradas?
-    a: En la web oficial del festival, donde el organizador publica los tipos de entrada, los precios y los horarios de acceso. Esta guía no incluye cifras, ya que no se nos facilitó ningún precio.
+    a: En la web oficial del festival, donde el organizador publica los tipos de entrada, los precios y los horarios de acceso. Esta guía no incluye cifras.
   - q: ¿Se puede fotografiar a los cosplayers?
     a: Sí, siempre que se pida permiso antes. Lo habitual es señalar la cámara con un gesto y esperar a que la persona asienta. No debe tocarse un disfraz ni a nadie sin su consentimiento. Las normas sobre accesorios figuran en la web oficial del organizador.
   - q: ¿Qué otros lugares cercanos a Suntec sirven para tomarse un descanso?
@@ -37,7 +37,7 @@ En la calle, la ciudad vive la Navidad a lo grande. Orchard Road luce su ilumina
 
 El propio festival se presenta como una celebración del anime, el cosplay y las artes afines. El cosplay es su corazón: hay quien dedica semanas a confeccionar su disfraz, y los pasillos y los espacios abiertos de Suntec se convierten en el escenario donde lucirlo y posar para las fotos.
 
-En los eventos de cultura pop japonesa de Singapur, esas artes afines suelen ser la ilustración de aficionados, los productos de merchandising y los creadores que venden su obra en persona. La programación de esta edición, con las actividades sobre el escenario y los invitados, figura en la web oficial del organizador. Esta guía no menciona artistas ni expositores, puesto que no se nos facilitó ninguno.
+En los eventos de cultura pop japonesa de Singapur, esas artes afines suelen ser la ilustración de aficionados, los productos de merchandising y los creadores que venden su obra en persona. La programación de esta edición, con las actividades sobre el escenario y los invitados, figura en la web oficial del organizador. Esta guía no menciona artistas ni expositores.
 
 Suntec es un gran recinto concebido para convenciones, con pabellones de exposición repartidos en varias plantas y comunicados por escaleras mecánicas y ascensores. Los grandes eventos bajo techo suelen extenderse por todo el edificio, así que conviene contar con el tiempo necesario para desplazarse de una zona a otra.
 
@@ -69,13 +69,13 @@ En Singapur no existe la costumbre de dejar propina ni en los eventos ni en los 
 
 ## Entradas, fechas y dónde encontrar la información
 
-Datos comprobados de esta edición:
+Datos principales de esta edición:
 
 - **Fechas:** 25–26 de diciembre de 2026
 - **Sede:** Suntec Singapore Convention and Exhibition Centre, Suntec City
 - **Temática:** anime, cosplay y artes afines de la cultura pop japonesa
 
-En su web oficial, el organizador publica los tipos de entrada, los precios, los horarios de acceso y las posibles entradas de un día. Esta guía no incluye importes, ya que no se nos facilitó ninguno y cualquier cifra sería una suposición.
+En su web oficial, el organizador publica los tipos de entrada, los precios, los horarios de acceso y las posibles entradas de un día. Esta guía no incluye importes.
 
 El festival es anual, de modo que, para quien lea esto después de la edición de 2026, la información de la siguiente estará en ese mismo sitio.
 

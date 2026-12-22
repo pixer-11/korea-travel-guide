@@ -26,7 +26,7 @@ gallery: []
 tags:
   - zapopan
   - event
-quickAnswer: The Charros Kórima Run in Zapopan is a 3K/5K charity race on Sunday, January 24, 2027, at Arcos de Zapopan 2a. Sección, a residential district in the north of the city. The organiser is Asdeporte, and registration and race details are published on its platform; no start time or entry price appears here because neither is part of the known race details.
+quickAnswer: The Charros Kórima Run in Zapopan is a 3K/5K charity race on Sunday, January 24, 2027, at Arcos de Zapopan 2a. Sección, a residential district in the north of the city. The organiser is Asdeporte, and registration and race details are published on its platform; no start time or entry price appears here.
 faq:
   - q: When and where is the Charros Kórima Run?
     a: The date is Sunday, January 24, 2027. The venue is Arcos de Zapopan 2a. Sección, a residential district in the north of Zapopan, Jalisco.

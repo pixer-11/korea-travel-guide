@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: avellaneda-racing-club-10k-5k-race
-srcHash: 'eb8c6cfb6f91'
+srcHash: '1066a28bd1a9'
 title: 'Carrera Racing Club 10K/5K: fechas, entradas y sede (Avellaneda)'
 description: La Carrera Racing Club 10K/5K de Avellaneda es el 6 de diciembre de 2026. Todas sus distancias terminan en el Estadio Presidente Perón, la cancha de Racing, a la que todo el mundo llama El Cilindro.
 quickAnswer: 'La Carrera Racing Club 10K/5K de Avellaneda es el 6 de diciembre de 2026. Todas sus distancias terminan en el Estadio Presidente Perón, la cancha de Racing, conocida por todos como El Cilindro. Hay tres recorridos para elegir: 10 km, 5 km o un trote de 1 km. El estadio queda muy cerca del centro de Buenos Aires, al sur, y desde Constitución se llega en un viaje corto por la línea Roca.'
@@ -32,7 +32,7 @@ Cada una de las tres distancias está pensada para un tipo de corredor distinto:
 - **5 km:** para corredores ocasionales; muchos socios del club la hacen con amigos.
 - **1 km:** un trote corto que las familias suelen elegir para los niños y los debutantes.
 
-El organizador, Racing Club, es quien establece las inscripciones, los kits, los horarios de largada y los precios. Esta guía no incluye cifras sobre ninguno de esos puntos porque no figuran entre los datos disponibles.
+El organizador, Racing Club, es quien establece las inscripciones, los kits, los horarios de largada y los precios. Esta guía no incluye cifras sobre ninguno de esos puntos.
 
 En el hemisferio sur, diciembre es el comienzo del verano, y las mañanas porteñas ya pueden ser calurosas y húmedas. Por eso los corredores de la zona suelen incluir la hidratación en su estrategia de carrera.
 

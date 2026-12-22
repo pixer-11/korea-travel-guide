@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-oudh-1722
-srcHash: 'ce730abc1748'
+srcHash: 'b936907ced78'
 title: 'Oudh 1722: dónde comer en Londres'
 description: En el barrio londinense de Borough, Oudh 1722 sirve cocina awadhi, la tradición culinaria de las cortes reales de Lucknow.
 quickAnswer: En el barrio londinense de Borough, Oudh 1722 sirve cocina awadhi, la tradición culinaria de las cortes reales de Lucknow. Abrió sus puertas en mayo de 2026 y es el primer restaurante en Londres de Aktar Islam, cuyo Opheem de Birmingham cuenta con dos estrellas Michelin. Como figura entre las aperturas más comentadas del año, conviene reservar con antelación y consultar el horario vigente en los canales oficiales del restaurante antes de acudir.
@@ -61,7 +61,7 @@ Pocas zonas del centro de Londres tienen tan buenas comunicaciones como Borough.
 - **London Bridge** (líneas Northern y Jubilee, además de trenes de National Rail procedentes de Kent, Sussex y Gatwick)
 - **Borough** (línea Northern, ramal de Bank)
 
-No disponemos de una dirección confirmada, de modo que le recomendamos buscarla en la web del restaurante o en una aplicación de mapas antes de salir. Desde la City, cruzar a pie el propio puente de Londres suele ser más práctico que hacer transbordo, y de paso se disfruta gratis de la vista del Támesis hacia el Tower Bridge.
+Esta guía no indica la dirección, de modo que le recomendamos buscarla en la web del restaurante o en una aplicación de mapas antes de salir. Desde la City, cruzar a pie el propio puente de Londres suele ser más práctico que hacer transbordo, y de paso se disfruta gratis de la vista del Támesis hacia el Tower Bridge.
 
 Por Borough High Street pasan autobuses sin cesar. Ir en coche, en cambio, no es buena idea: esta orilla del río queda dentro de la zona de la tasa de congestión (Congestion Charge) y apenas hay aparcamiento.
 

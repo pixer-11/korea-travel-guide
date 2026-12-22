@@ -49,7 +49,7 @@ draft: false
 
 ## One night, two thrash lineages
 
-This is a single Istanbul date. Kreator headline JJ Arena on Sunday, November 15, 2026, with Overkill as special guests. There is no second night and no other Turkish stop on the facts we hold.
+This is a single Istanbul date. Kreator headline JJ Arena on Sunday, November 15, 2026, with Overkill as special guests. This guide lists no second night and no other Turkish stop.
 
 The pairing works because the two bands grew up in parallel. Kreator came out of Essen in Germany's Ruhr valley in the early 1980s. Overkill formed in New Jersey around the same time. Both have kept releasing records and touring for more than four decades.
 

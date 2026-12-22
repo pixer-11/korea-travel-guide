@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: incheon-kenshi-yonezu-world-tour
-srcHash: 'bd55cffb21c9'
+srcHash: '68c25fcc39ae'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Incheon)'
-description: La gira mundial de Kenshi Yonezu llega al INSPIRE Arena de Incheon con varias fechas entre el 14 y el 17 de enero de 2027. Las entradas se venden por los canales oficiales de la gira.
-quickAnswer: La gira mundial de Kenshi Yonezu tiene varias fechas en el INSPIRE Arena de Incheon, del 14 al 17 de enero de 2027, y las entradas se venden por los canales oficiales de la gira. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.
+description: La gira mundial de Kenshi Yonezu llega al INSPIRE Arena de Incheon los días 14, 16 y 17 de enero de 2027. Las entradas se venden por los canales oficiales de la gira.
+quickAnswer: La gira mundial de Kenshi Yonezu tiene tres fechas en el INSPIRE Arena de Incheon, los días 14, 16 y 17 de enero de 2027, y las entradas se venden por los canales oficiales de la gira. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.
 faq:
   - q: ¿Cuándo y dónde actúa Kenshi Yonezu en Incheon con su gira mundial?
-    a: La gira tiene varias fechas en el INSPIRE Arena, del 14 al 17 de enero de 2027. El recinto pertenece al INSPIRE Entertainment Resort, en la isla de Yeongjong.
+    a: La gira ofrece tres conciertos en el INSPIRE Arena, los días 14, 16 y 17 de enero de 2027. El 15 no hay concierto. El recinto pertenece al INSPIRE Entertainment Resort, en la isla de Yeongjong.
   - q: ¿Cómo se llega al INSPIRE Arena desde Seúl?
     a: Lo más habitual es tomar en la estación de Seúl el AREX, el tren del aeropuerto, hasta las terminales del Aeropuerto Internacional de Incheon. Desde allí, el autobús lanzadera del complejo o un taxi cubren en poco tiempo el tramo final hasta el recinto. Quien vaya en coche desde Seúl tendrá que cruzar un puente de peaje para llegar a la isla de Yeongjong.
   - q: ¿Se puede volver a Seúl después del concierto?
@@ -18,9 +18,9 @@ faq:
     a: Hace frío y sopla mucho viento. La isla de Yeongjong es un terreno llano y despejado junto al mar, y por la noche las temperaturas bajan con frecuencia de cero. El recinto, en cambio, es completamente cubierto.
 ---
 
-## Cuatro noches junto al aeropuerto
+## Tres noches junto al aeropuerto
 
-Incheon cuenta con cuatro fechas en enero. Del 14 al 17 de enero de 2027, la gira mundial de Kenshi Yonezu ofrece varios conciertos en el INSPIRE Arena. Para el público coreano supone una oportunidad poco frecuente: ver a uno de los cantautores más importantes de Japón sin necesidad de subirse a un avión.
+Incheon cuenta con tres fechas en enero. La gira mundial de Kenshi Yonezu llega al INSPIRE Arena el jueves 14, el sábado 16 y el domingo 17 de enero de 2027. Para el público coreano supone una oportunidad poco frecuente: ver a uno de los cantautores más importantes de Japón sin necesidad de subirse a un avión.
 
 A quien viene de fuera, la ubicación le resulta especialmente cómoda. El recinto se encuentra en la isla de Yeongjong, un terreno ganado al mar donde también está el Aeropuerto Internacional de Incheon. Es posible aterrizar, hacer un breve traslado y plantarse ante las puertas del recinto el mismo día.
 

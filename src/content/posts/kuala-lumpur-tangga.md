@@ -65,7 +65,7 @@ Photographing the ladder and the room is clearly normal here. Still, be quick ab
 
 ## Picking your moment
 
-New openings in KL tend to fill up at weekends, when the city's café crowd goes out. If you want room to browse the shelves, a weekday visit is the better bet. So is arriving soon after the doors open, before word-of-mouth visitors turn up. We don't have published hours, so check Tangga's social media or map listing on the day you plan to go.
+New openings in KL tend to fill up at weekends, when the city's café crowd goes out. If you want room to browse the shelves, a weekday visit is the better bet. So is arriving soon after the doors open, before word-of-mouth visitors turn up. This guide doesn't list opening hours, so check Tangga's social media or map listing on the day you plan to go.
 
 Give it about an hour. That's enough time for a drink, a slow look through the books and a proper look at the restored interior. It's longer than the climb deserves if you only want the photo, and shorter than you'll want if you find something good on the shelves.
 

@@ -49,7 +49,7 @@ Jon Batiste's Delhi date was November 24, 2026. It was one stop on a two-city to
 
 He brings a lot of history to that stage. His album *We Are* won Album of the Year at the 2022 Grammys, and he shared the Oscar for the score of Pixar's *Soul*. For years he led Stay Human, the house band on *The Late Show with Stephen Colbert*.
 
-His live sets usually mix things up. Expect solo piano, New Orleans brass-band energy, gospel and pop, often in the same stretch. This guide names no setlist or support act, because the facts it was given include neither.
+His live sets usually mix things up. Expect solo piano, New Orleans brass-band energy, gospel and pop, often in the same stretch. This guide names no setlist or support act.
 
 ## Inside Bharat Mandapam
 

@@ -16,14 +16,14 @@ eventFactsAsked: true
 tags:
   - kuala lumpur
   - event
-quickAnswer: The 2027 Malaysia Open (Petronas Malaysia Open) badminton runs from 21 to 31 January 2027 at Unifi Arena, the Bukit Jalil arena in Kuala Lumpur long known as Axiata Arena. This eleven-day BWF Super 1000 opens the 2027 World Tour, and it is the first event to use the new 3x15 scoring system. The organiser, the Badminton Association of Malaysia (BAM), announces ticket sales on bam.org.my.
+quickAnswer: The 2027 Malaysia Open (Petronas Malaysia Open) badminton runs from 21 to 31 January 2027 at Unifi Arena, the Bukit Jalil arena in Kuala Lumpur long known as Axiata Arena. This eleven-day BWF Super 1000 opens the 2027 World Tour, and it is the first event to use the new 3x15 scoring system. Tickets went on sale on 24 November 2026 at ticket2u.com.my.
 faq:
   - q: When and where is the 2027 Malaysia Open?
     a: The Petronas Malaysia Open runs from 21 to 31 January 2027 at Unifi Arena in Bukit Jalil, Kuala Lumpur. The arena was long known as Axiata Arena and is part of the National Sports Complex.
   - q: How do I get to Unifi Arena by public transport?
     a: Take the LRT Sri Petaling Line to Bukit Jalil station. It sits at the edge of the National Sports Complex, a short walk from the arena. Grab is the usual alternative, though pickups get congested after a session ends.
   - q: Where are tickets sold?
-    a: The Badminton Association of Malaysia (BAM) organises the tournament and announces ticket sales on bam.org.my. For the 2026 edition, tickets were sold through Ticket2U.
+    a: On Ticket2U, at ticket2u.com.my, where sales opened on 24 November 2026. The tournament is organised by the Badminton Association of Malaysia (BAM), whose own site is bam.org.my.
   - q: What is the new 3x15 scoring system?
     a: Matches are best of three games, with each game played to 15 points. The 2027 Malaysia Open is the first event to use this system, which applies to the whole 2027–2028 BWF World Tour calendar.
   - q: What is there to do near the venue between sessions?
@@ -82,7 +82,7 @@ Malaysian badminton crowds are loud and partisan. They know when to go quiet. Th
 
 Some other habits are worth knowing:
 
-- **Tickets:** BAM is the organiser and announces ticket sales on bam.org.my. For the 2026 edition, tickets were sold through Ticket2U, and fans usually keep their e-tickets on their phones at the gates.
+- **Tickets:** Sales opened on 24 November 2026 at ticket2u.com.my, and fans usually keep their e-tickets on their phones at the gates.
 - **Sessions:** Early-round days are long, with matches across several courts. Many fans come for a few hours, while committed ones stay from the first match to the last.
 - **Paying:** Cards and e-wallets such as Touch 'n Go are widely used around the complex. A little cash helps at smaller stalls.
 - **Photography:** Flash is a problem for players tracking a shuttle, so regulars keep it switched off during rallies.
@@ -93,4 +93,4 @@ Bukit Jalil is mostly a sports district, but there is enough nearby to fill a ga
 
 Bukit Jalil Recreational Park is close by, with shaded paths that are pleasant in the cooler early morning. For something more local, Sri Petaling is one LRT stop away. It has a dense spread of Chinese and mamak eateries that stay busy late, which suits a night session.
 
-For dates, ticket links and other tournament details, the organiser's home is bam.org.my.
+Tickets are sold at ticket2u.com.my. For other tournament details, the organiser's home is bam.org.my.

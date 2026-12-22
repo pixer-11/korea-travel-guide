@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-taipei-junior-international-series-badminton
-srcHash: 'd5962d7d528d'
+srcHash: 'ed5bd9d9dcb9'
 title: 'Serie Internacional Júnior de Taipéi (bádminton): fechas, entradas y sede'
 description: La Serie Internacional Júnior de Taipéi (Taipei Junior International Series) de bádminton tenía como fechas anunciadas del martes 8 al domingo 13 de diciembre de 2026, en Taipéi (Taiwán).
 quickAnswer: Las fechas anunciadas para la Serie Internacional Júnior de Taipéi (Taipei Junior International Series) de bádminton eran del martes 8 al domingo 13 de diciembre de 2026, en Taipéi (Taiwán). Se trataba de un torneo júnior avalado por la BWF en el que jugadores sub-19 de todo el mundo competían en cinco modalidades. Las primeras rondas ocupaban los días iniciales y las finales se disputaban el domingo.
@@ -34,7 +34,7 @@ En los torneos júnior de este tipo, las primeras jornadas suelen parecer una ca
 
 ## Sede y entradas
 
-Nuestros datos no incluían la sede, así que preferimos no aventurar ninguna. El calendario de torneos de la BWF recogía la sede, los cuadros y los resultados de todas las competiciones avaladas. El Abierto de Taipéi (Taipei Open), el gran torneo absoluto de la ciudad, es una competición distinta y no debe confundirse con esta.
+Esta guía no indica la sede. El calendario de torneos de la BWF recogía la sede, los cuadros y los resultados de todas las competiciones avaladas. El Abierto de Taipéi (Taipei Open), el gran torneo absoluto de la ciudad, es una competición distinta y no debe confundirse con esta.
 
 En las Junior International Series, la venta de entradas suele ser mucho más discreta que en el World Tour absoluto. El público lo forman sobre todo entrenadores, personal de los equipos, padres y jugadores de clubes locales, más que aficionados de pago. La política de acceso dependía del organizador, y la ficha oficial del torneo recogía esos detalles junto con el orden de juego.
 

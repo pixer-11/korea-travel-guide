@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-lang-lang-young-musicians-concert
-srcHash: '65488dafafe7'
+srcHash: 'f9daf580ea92'
 title: 'Concierto de Lang Lang y jóvenes músicos: fechas, entradas y sede (Estambul)'
 description: El concierto de Lang Lang y jóvenes músicos tiene como fechas el 1 y el 2 de diciembre de 2026, en el Centro Cultural Atatürk (AKM), en plena plaza Taksim, en el distrito estambulí de Beyoğlu.
 quickAnswer: Las fechas del concierto de Lang Lang y jóvenes músicos son el 1 y el 2 de diciembre de 2026, y el escenario es el Centro Cultural Atatürk (AKM), en la plaza Taksim del distrito de Beyoğlu, en Estambul. El AKM vende las entradas de su programación en su web oficial y en su taquilla. Para llegar, lo más cómodo es el metro M2 hasta la estación de Taksim, cuya salida da directamente a la plaza, junto al edificio.
@@ -22,7 +22,7 @@ faq:
 
 No hay en Estambul espacio abierto más concurrido que la plaza Taksim. Todo uno de sus lados lo ocupa el Centro Cultural Atatürk, principal templo de las artes escénicas de la ciudad, al que todo el mundo llama AKM. El 1 y el 2 de diciembre de 2026, el pianista chino Lang Lang comparte allí escenario con jóvenes músicos.
 
-Es una combinación muy propia de él. Desde hace años, Lang Lang apoya a los intérpretes jóvenes, entre otras vías a través de su propia fundación musical, y los conciertos en los que se rodea de una nueva generación de artistas son un formato habitual en su carrera. Como no se conocen ni el programa ni la lista de intérpretes, esta guía se ciñe a las fechas, a la sala y a los aspectos prácticos de la velada.
+Es una combinación muy propia de él. Desde hace años, Lang Lang apoya a los intérpretes jóvenes, entre otras vías a través de su propia fundación musical, y los conciertos en los que se rodea de una nueva generación de artistas son un formato habitual en su carrera. Esta guía se ciñe a las fechas, a la sala y a los aspectos prácticos de la velada, y no recoge ni el programa ni la lista de intérpretes.
 
 ## El pianista protagonista
 

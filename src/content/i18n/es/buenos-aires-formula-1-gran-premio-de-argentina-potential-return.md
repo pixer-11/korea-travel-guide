@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-formula-1-gran-premio-de-argentina-potential-return
-srcHash: 'cc649501f0e0'
+srcHash: 'fddc50d46ccd'
 title: 'Gran Premio de Argentina de Fórmula 1 (posible regreso): fechas, entradas y sede (Buenos Aires)'
 description: El escenario previsto para el posible regreso del Gran Premio de Argentina de Fórmula 1 es el Autódromo Oscar y Juan Gálvez, en Buenos Aires.
-quickAnswer: El escenario previsto para el posible regreso del Gran Premio de Argentina de Fórmula 1 es el Autódromo Oscar y Juan Gálvez, en Buenos Aires. En noviembre de 2026, la ciudad mantenía negociaciones avanzadas con la Fórmula 1 y las autoridades esperaban una decisión para marzo de 2027. Mientras duraban las conversaciones, el circuito estaba en obras de renovación. Aun así, los datos en que se basa esta guía no incluyen fecha de carrera, enlace de venta de entradas ni promotor.
+quickAnswer: El escenario previsto para el posible regreso del Gran Premio de Argentina de Fórmula 1 es el Autódromo Oscar y Juan Gálvez, en Buenos Aires. En noviembre de 2026, la ciudad mantenía negociaciones avanzadas con la Fórmula 1 y las autoridades esperaban una decisión para marzo de 2027. Mientras duraban las conversaciones, el circuito estaba en obras de renovación. Esta guía no indica fecha de carrera, enlace de venta de entradas ni promotor.
 faq:
   - q: ¿Hay fecha para el Gran Premio de Argentina de Fórmula 1 en Buenos Aires?
-    a: Los datos en que se basa esta guía no incluyen ninguna fecha de carrera. En noviembre de 2026 seguían las negociaciones entre Buenos Aires y la Fórmula 1, y las autoridades esperaban una decisión para marzo de 2027.
+    a: Esta guía no indica ninguna fecha de carrera. En noviembre de 2026 seguían las negociaciones entre Buenos Aires y la Fórmula 1, y las autoridades esperaban una decisión para marzo de 2027.
   - q: ¿Dónde se correría la carrera?
     a: En el Autódromo Oscar y Juan Gálvez, situado en Villa Riachuelo, en el extremo sur de Buenos Aires y justo por dentro de la Avenida General Paz. Durante las negociaciones, el circuito estaba en obras de renovación. Allí se disputaron todos los Grandes Premios de Argentina anteriores.
   - q: ¿Cuándo fue la última carrera de Fórmula 1 en Argentina?
@@ -22,7 +22,7 @@ faq:
 
 Lo que hay sobre la mesa es una negociación, no una fecha en el calendario. En noviembre de 2026, Buenos Aires mantenía conversaciones avanzadas para devolver la Fórmula 1 a Argentina, y las autoridades esperaban una decisión para marzo de 2027. Para entonces ya habían comenzado las obras de renovación del Autódromo Oscar y Juan Gálvez, el circuito donde se disputaron todos los Grandes Premios de Argentina anteriores.
 
-Hasta ahí llega lo comprobado. Como los datos en que se basa esta guía no incluyen fecha de carrera, precio de las entradas, promotor ni horario de las sesiones, nada de eso figura aquí. Lo que sigue se ciñe a lo que no cambia: el circuito, su historia, cómo llegar y cómo se organiza Buenos Aires en torno a un gran fin de semana de automovilismo.
+Hasta ahí llega lo comprobado. Aquí no figuran la fecha de carrera, el precio de las entradas, el promotor ni el horario de las sesiones. Lo que sigue se ciñe a lo que no cambia: el circuito, su historia, cómo llegar y cómo se organiza Buenos Aires en torno a un gran fin de semana de automovilismo.
 
 ## Un circuito llano en el extremo sur de la ciudad
 

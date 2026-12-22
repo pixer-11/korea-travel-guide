@@ -58,7 +58,7 @@ The basics, in one place:
 - **Venue:** Idea Live Arena, Petaling Jaya, Selangor
 - **Act:** wave to earth (South Korea)
 
-We list no opening act, setlist or show times here, because none are in the facts we were given. Door times and the running order belong to the promoter, and ticket holders usually get them through the ticketing platform they bought from.
+We list no opening act, setlist or show times here. Door times and the running order belong to the promoter, and ticket holders usually get them through the ticketing platform they bought from.
 
 ## Tickets and seating
 

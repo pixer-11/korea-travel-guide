@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: lima-eros-ramazzotti-una-historia-importante-world-tour
-srcHash: 'a84782c40644'
+srcHash: 'f16bbbfdddd6'
 title: エロス・ラマッツォッティ「Una Historia Importante World Tour」リマ公演：日程・チケット・会場ガイド
 description: エロス・ラマッツォッティのワールドツアー「Una Historia Importante World Tour」のペルー公演は1夜限りです。日程は2026年11月24日、会場はリマのArena 1です。
 quickAnswer: イタリアの人気歌手エロス・ラマッツォッティのワールドツアー「Una Historia Importante World Tour」は、ペルーでは1夜限りの公演です。日程は2026年11月24日、会場はリマのArena 1です。Arena 1はサン・ミゲル（San Miguel）地区のコスタ・ベルデ（Costa Verde）にある屋外会場です。ほとんどのファンは、タクシーか配車アプリを使って海沿いの幹線道路から会場へ向かいます。
@@ -32,7 +32,7 @@ faq:
 - 「Otra como tú」
 - 「Si bastasen un par de canciones」
 
-セットリストや共演アーティスト、出演時間についての情報はありません。そのため、本ガイドでは推測による記載はしていません。
+セットリストや共演アーティスト、出演時間は、本ガイドでは掲載していません。
 
 ## Arena 1と会場へのアクセス
 

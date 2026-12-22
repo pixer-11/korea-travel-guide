@@ -72,7 +72,7 @@ Fans at these shows usually dress for it. You'll see group merch, stage-inspired
 
 The Cardiff date is fixed: **12 December 2026**, one stop on a UK-wide tour. The tour's official site lists the full run of dates, the Cardiff venue and the ticket links in one place.
 
-This guide doesn't quote prices or door times. Neither appears in the information we have, and a guessed figure is worse than none. Ticket tiers and any age policies are set by the venue and the organiser and shown on the ticketing page.
+This guide doesn't quote prices or door times. Ticket tiers and any age policies are set by the venue and the organiser and shown on the ticketing page.
 
 A December Saturday in Cardiff is also a busy shopping and rugby-season weekend. Hotel rooms in the centre can go fast. Out-of-town fans often stay near Cardiff Central or around the Bay, where there are more rooms.
 

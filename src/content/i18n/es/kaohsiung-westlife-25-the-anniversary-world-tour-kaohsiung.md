@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung
-srcHash: '46d541af2cac'
+srcHash: 'd5d9067d0831'
 title: 'Westlife 25: The Anniversary World Tour en Kaohsiung: fecha, entradas y recinto'
 description: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, en el Kaohsiung Arena del distrito de Zuoying.'
-quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. Justo debajo del recinto se encuentra la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. En Taiwán, las entradas para los grandes conciertos en pabellones suelen venderse a través de las principales plataformas locales. En esta página no figura ningún precio, ya que no ha podido verificarse ninguno.'
+quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. Justo debajo del recinto se encuentra la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. En Taiwán, las entradas para los grandes conciertos en pabellones suelen venderse a través de las principales plataformas locales. En esta página no figura ningún precio.'
 faq:
   - q: ¿Cuándo y dónde actúa Westlife en Kaohsiung?
     a: La fecha es el sábado 30 de enero de 2027, y el recinto es el Kaohsiung Arena (高雄巨蛋), en la avenida Bo'ai del distrito de Zuoying. El concierto forma parte de la gira mundial del 25.º aniversario de Westlife.

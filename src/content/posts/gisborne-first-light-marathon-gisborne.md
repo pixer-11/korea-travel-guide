@@ -29,7 +29,7 @@ faq:
   - q: When is the First Light Marathon Gisborne?
     a: This edition takes place on Saturday, January 23, 2027, in Gisborne on New Zealand's east coast.
   - q: Where does the race start?
-    a: Start location, course map and race-day timetable are on the race's official site. This guide doesn't name a start because none was supplied to us.
+    a: Start location, course map and race-day timetable are on the race's official site. This guide doesn't name a start.
   - q: How do I get to Gisborne?
     a: Most visitors fly into Gisborne Airport, which has Air New Zealand flights from Auckland and Wellington. By road, State Highway 2 comes in from Napier via Wairoa (roughly three hours) or from Ōpōtiki through the Waioeka Gorge. There is no passenger train.
   - q: What is the weather like in Gisborne in late January?
@@ -67,7 +67,7 @@ Many runners from Auckland fly in. Visitors who want the scenery usually drive o
 
 ## Entry, course and start line
 
-Entry for the First Light Marathon runs through the race's own official site. That is where the distances, course map, start location and race-day timetable live. This guide doesn't name a start line or give fees, because none was supplied to us and a guess could send you to the wrong place.
+Entry for the First Light Marathon runs through the race's own official site. That is where the distances, course map, start location and race-day timetable live. This guide doesn't name a start line or give fees.
 
 Because the race is named for first light, people tend to assume it starts at dawn. Treat that as a guess until you have seen the official timetable. Runners who travel in usually stay near the beachfront or the city centre, both flat and walkable from most of town.
 

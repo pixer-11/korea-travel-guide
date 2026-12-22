@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-mariah-carey-s-christmastime
-srcHash: 'ab3e2d8fb603'
+srcHash: '78bbd8566c20'
 title: 玛丽亚·凯莉“Christmastime”圣诞演唱会：日期、门票与场馆（阿布扎比）
 description: 玛丽亚·凯莉“Christmastime”圣诞演唱会是Yasalam Classics系列活动的一部分，演出日期为2026年12月12日，地点为阿布扎比亚斯岛的阿提哈德竞技场（Etihad Arena）。
 quickAnswer: 玛丽亚·凯莉“Christmastime”圣诞演唱会是Yasalam Classics系列活动的一部分，演出日期为2026年12月12日，地点为阿布扎比亚斯岛（Yas Island）的阿提哈德竞技场（Etihad Arena）。竞技场坐落在亚斯湾（Yas Bay）滨水区，从阿布扎比市中心驱车前往约需半小时，从迪拜出发则约需一小时一刻钟。
@@ -22,7 +22,7 @@ faq:
 
 这场演出只有一晚，日期没有变动余地。按照日程，玛丽亚·凯莉以Yasalam Classics之名，于2026年12月12日把她的“ChristmasTime”演唱会带到阿提哈德竞技场。Yasalam是亚斯岛一年一度的重磅活动季，这场音乐会恰好落在岛上全年最热闹的时段。
 
-整场演出围绕她1994年的专辑《Merry Christmas》展开。正是这张唱片诞生了《All I Want for Christmas Is You》，这首歌每到十二月都会重新冲上排行榜。她此前的几轮圣诞巡演，都是把节日曲目与自己一长串的经典热门歌曲穿插演唱。关于这一场，目前并没有公布歌单和暖场嘉宾，网上流传的相关说法不宜轻信。
+整场演出围绕她1994年的专辑《Merry Christmas》展开。正是这张唱片诞生了《All I Want for Christmas Is You》，这首歌每到十二月都会重新冲上排行榜。她此前的几轮圣诞巡演，都是把节日曲目与自己一长串的经典热门歌曲穿插演唱。本文没有列出这一场的歌单和暖场嘉宾，网上流传的相关说法不宜轻信。
 
 ## 走进阿提哈德竞技场
 

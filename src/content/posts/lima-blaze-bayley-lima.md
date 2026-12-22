@@ -63,7 +63,7 @@ The Lima date is January 17, 2027, a Sunday. The venue is the Centro de Convenci
 
 That difference matters. Iron Maiden itself fills the Estadio Nacional on its Peruvian tours. A Bayley show is a different scale: a standing floor and a stage, with the crowd close enough to see the singer's face. For a voice built on drama and close-quarters intensity, that suits the material.
 
-Door and stage times are not part of the public details here. They appear on the ticket and the promoter's announcements. A Sunday night show also means a Monday morning for most of the crowd, so the evening tends to end at a sensible hour.
+This guide doesn't list door and stage times. They appear on the ticket and the promoter's announcements. A Sunday night show also means a Monday morning for most of the crowd, so the evening tends to end at a sensible hour.
 
 ## Tickets and where the details live
 

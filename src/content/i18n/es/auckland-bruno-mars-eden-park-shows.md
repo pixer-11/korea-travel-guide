@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-bruno-mars-eden-park-shows
-srcHash: '93a532b4b86f'
+srcHash: 'd4cffbaf195f'
 title: 'Conciertos de Bruno Mars en Eden Park: fechas, entradas y recinto (Auckland)'
 description: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas.
 quickAnswer: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas. El estadio no dispone de aparcamiento para el público general en las noches de evento. Por eso, la mayoría de los asistentes va en tren hasta la estación de Kingsland, en la Western Line, y desde allí camina unos diez minutos hasta los accesos.
@@ -20,7 +20,7 @@ faq:
 
 ## Tres noches en Kingsland
 
-En marzo de 2027, el estadio nacional de Nueva Zelanda, Eden Park, es territorio de Bruno Mars. Sus fechas en Auckland son el 13, 14 y 16 de marzo de 2027. Se trata de tres conciertos en estadio con todas las entradas agotadas. El domingo 15 de marzo no hay actuación.
+En marzo de 2027, el estadio nacional de Nueva Zelanda, Eden Park, es territorio de Bruno Mars. Sus fechas en Auckland son el 13, 14 y 16 de marzo de 2027. Se trata de tres conciertos en estadio con todas las entradas agotadas. El lunes 15 de marzo no hay actuación.
 
 Para quien llega en avión, ese hueco tiene su importancia. Entre las noches del sábado y del martes queda un día libre, de modo que muchos aficionados de fuera alargan el viaje para combinar un concierto con una jornada en la ciudad.
 

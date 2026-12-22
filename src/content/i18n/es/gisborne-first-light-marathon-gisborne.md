@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gisborne-first-light-marathon-gisborne
-srcHash: '75d18b8fb1d0'
+srcHash: '3419d5e1167b'
 title: 'First Light Marathon Gisborne: fechas, inscripciones y sede (Gisborne)'
 description: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027. La carrera se disputa en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda.
 quickAnswer: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027, en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda. Gisborne presume de ser la primera ciudad del mundo en ver amanecer, y de ahí toma su nombre la carrera. La web oficial de la prueba recoge la información sobre inscripciones, recorrido y salida. La mayoría de los visitantes llega en avión al aeropuerto de Gisborne desde Auckland o Wellington.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el First Light Marathon Gisborne?
     a: La fecha de esta edición es el sábado 23 de enero de 2027, en Gisborne, en la costa este de Nueva Zelanda.
   - q: ¿Dónde está la salida de la carrera?
-    a: El lugar de salida, el mapa del recorrido y el horario del día de la carrera figuran en la web oficial de la prueba. Esta guía no indica ningún punto de salida porque no se nos ha facilitado.
+    a: El lugar de salida, el mapa del recorrido y el horario del día de la carrera figuran en la web oficial de la prueba. Esta guía no indica ningún punto de salida.
   - q: ¿Cómo se llega a Gisborne?
     a: La mayoría de los visitantes llega en avión al aeropuerto de Gisborne, con vuelos de Air New Zealand desde Auckland y Wellington. Por carretera, la State Highway 2 llega desde Napier pasando por Wairoa, en unas tres horas, o desde Ōpōtiki atravesando la garganta de Waioeka. No hay tren de pasajeros.
   - q: ¿Qué tiempo hace en Gisborne a finales de enero?
@@ -44,7 +44,7 @@ Muchos corredores procedentes de Auckland llegan en avión. Quienes quieren disf
 
 ## Inscripción, recorrido y salida
 
-Las inscripciones al First Light Marathon se gestionan a través de la web oficial de la carrera, donde figuran también las distancias, el mapa del recorrido, el lugar de salida y el horario del día de la prueba. Esta guía no indica ningún punto de salida ni precios, porque no se nos han facilitado y una suposición podría llevarle al sitio equivocado.
+Las inscripciones al First Light Marathon se gestionan a través de la web oficial de la carrera, donde figuran también las distancias, el mapa del recorrido, el lugar de salida y el horario del día de la prueba. Esta guía no indica ningún punto de salida ni precios.
 
 Como la carrera lleva el nombre de la primera luz del día, mucha gente da por hecho que la salida es al amanecer. No es más que una suposición mientras no se conozca el horario oficial. Los corredores que vienen de fuera suelen alojarse cerca del paseo marítimo o en el centro, dos zonas llanas a las que se llega a pie desde casi cualquier punto de la ciudad.
 

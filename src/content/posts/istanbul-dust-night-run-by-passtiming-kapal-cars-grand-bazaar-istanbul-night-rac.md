@@ -52,7 +52,7 @@ DUST Night Run uses this square and the streets around the Grand Bazaar as its s
 
 The basics are short. This edition takes place on **December 20, 2026**. The organiser is **PassTiming**, and registration for the race is handled by PassTiming.
 
-The verified facts confirm only the date, the organiser and the general area. They do not include distances, start times, entry categories or fees, so this guide leaves those out rather than guess. The organiser's own channels are where runners find race distances, kit collection and pricing.
+This guide covers the date, the organiser and the general area. It leaves out distances, start times, entry categories and fees. The organiser's own channels are where runners find race distances, kit collection and pricing.
 
 ## A Sunday when the bazaar sleeps
 

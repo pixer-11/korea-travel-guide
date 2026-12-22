@@ -103,7 +103,7 @@ Ticketmaster Singapore usually delivers tickets digitally, through its app or by
 
 ## Tickets on ticketmaster.sg
 
-Ticketmaster Singapore is the official seller for this tour stop, and the event page on ticketmaster.sg holds the seating plan, price categories and purchase rules. Prices for each tier appear there; no figure appears in this guide because none has been independently verified.
+Ticketmaster Singapore is the official seller for this tour stop, and the event page on ticketmaster.sg holds the seating plan, price categories and purchase rules. Prices for each tier appear there; no figure appears in this guide.
 
 High-demand Korean acts on Ticketmaster Singapore typically sell through a virtual waiting room. Buyers usually log in to an existing account before the sale opens so payment details are already saved. Fan-club presales are common for this kind of tour and are detailed on the same page when they exist.
 

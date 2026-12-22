@@ -63,7 +63,7 @@ Road closures across the city centre come with a race of this size. Taxis and ri
 
 ## Entries and the two-day format
 
-Entries work as the event's tickets. The race's official site sells them and lists the category distances. This guide gives no prices, because none were supplied for 2026.
+Entries work as the event's tickets. The race's official site sells them and lists the category distances. This guide gives no prices for 2026.
 
 Splitting the race over two days has practical effects:
 

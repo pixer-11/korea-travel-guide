@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: '534b20317a10'
+srcHash: 'c4487b162637'
 title: BOYNEXTDOOR“Knock On Vol.2”巡演新加坡站：日期、门票与场馆
 description: BOYNEXTDOOR“Knock On Vol.2”巡演新加坡站的日期为2027年1月23日（星期六），场地是加冷（Kallang）的新加坡室内体育馆。
 quickAnswer: BOYNEXTDOOR“Knock On Vol.2”巡演新加坡站的日期为2027年1月23日（星期六），场地是加冷（Kallang）的新加坡室内体育馆。场馆位于新加坡体育城（Singapore Sports Hub）内，从环线体育场地铁站（Stadium MRT）出发，沿有顶棚的通道步行一小段即到，所以大多数粉丝都坐地铁往返。
@@ -26,7 +26,7 @@ faq:
 
 BOYNEXTDOOR是HYBE旗下厂牌KOZ Entertainment推出的六人男团，2023年出道，成员有成浩（Sungho）、利宇（Riwoo）、宰铉（Jaehyun）、太山（Taesan）、李韩（Leehan）和云鹤（Woonhak）。他们的音乐明亮轻快，带着聊天般的口吻。与其说是体育馆式的颂歌，这些歌更像写给朋友的留言。巡演名中的“Vol.2”说明，这是此前Knock On巡演的续篇。
 
-歌单、嘉宾和演出时间目前都不在已知信息之列，本文不作猜测。能确定的只有城市、场馆和日期。
+歌单、嘉宾和演出时间，本文不作猜测。能确定的只有城市、场馆和日期。
 
 ## 走进室内体育馆
 

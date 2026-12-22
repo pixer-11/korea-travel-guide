@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-lello
-srcHash: '0e311bf6ffca'
+srcHash: '0d5535042850'
 title: 'Lello: dónde comer en Lyon'
 description: En pleno mercado cubierto de las Halles de Lyon Paul Bocuse, en el Cours Lafayette del 3.er distrito de Lyon, Lello reúne restaurante italiano, servicio de catering y tienda de productos gourmet.
 quickAnswer: Dentro de las Halles de Lyon Paul Bocuse, el mercado cubierto del Cours Lafayette en el 3.er distrito, Lello funciona a la vez como restaurante italiano, servicio de catering y tienda de productos gourmet. Lo dirige el chef lionés Antonello Cabras y abrió sus puertas el 31 de marzo de 2026. Desde entonces figura entre las novedades gastronómicas de Lyon que más interés despiertan. Cuando redactamos esta guía aún no se conocían ni el horario ni la política de reservas, así que conviene confirmar ambos antes de ir.
@@ -42,7 +42,7 @@ Ya dentro, recorra los pasillos sin prisa. Los puestos están muy juntos, y el d
 
 Antes de ir, lo más útil es entender que Lello reúne tres negocios en uno. No es imprescindible sentarse a comer: como también es tienda gourmet, puede entrar simplemente a comprar productos italianos para llevárselos a casa o al hotel.
 
-El servicio de catering está pensado para quienes organizan una reunión en Lyon. Si se aloja en un apartamento o recibe a un grupo, pregunte directamente por él. Como no nos facilitaron ni la carta ni la lista de productos, preferimos no aventurar platos; el propio mostrador le mostrará lo que hay disponible cada día.
+El servicio de catering está pensado para quienes organizan una reunión en Lyon. Si se aloja en un apartamento o recibe a un grupo, pregunte directamente por él. Esta guía no recoge ni la carta ni la lista de productos; el propio mostrador le mostrará lo que hay disponible cada día.
 
 Esta versatilidad encaja muy bien con el espíritu de las Halles. Los lioneses acuden aquí a hacer la compra y a menudo se quedan a tomar un plato con una copa de vino, así que un lugar donde se pueden hacer ambas cosas responde perfectamente a esa costumbre.
 
@@ -82,4 +82,4 @@ Si va a comprar para llevar, deje los productos perecederos para el final. Como 
 
 Lello no abrió hasta la primavera de 2026, y aspectos como el horario, los días de cierre o el sistema de reservas pueden cambiar mientras se asienta. Antes de ir, consulte el horario vigente en la ficha del propio restaurante y en la web de las Halles de Lyon Paul Bocuse.
 
-Lo mismo ocurre con los precios: no nos facilitaron ninguno, así que no publicamos ninguno. Al llegar, eche un vistazo a la carta expuesta en el mostrador o disponible en internet. Para una comida sentado, calcule aproximadamente una hora, y añada otra si quiere recorrer el resto del mercado con calma.
+Lo mismo ocurre con los precios. Al llegar, eche un vistazo a la carta expuesta en el mostrador o disponible en internet. Para una comida sentado, calcule aproximadamente una hora, y añada otra si quiere recorrer el resto del mercado con calma.

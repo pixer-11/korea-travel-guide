@@ -1,6 +1,6 @@
 ---
 title: 'BTS World Tour Arirang: Dates, Tickets & Venue (Melbourne)'
-description: BTS World Tour Arirang plays Marvel Stadium in Melbourne's Docklands from February 10 to 13, 2027, with tickets sold through the organiser's official channels.
+description: BTS World Tour Arirang plays Marvel Stadium in Melbourne's Docklands on February 10, 12 and 13, 2027, with tickets sold through the organiser's official channels.
 country: Australia
 region: Melbourne
 category: event
@@ -31,10 +31,10 @@ gallery:
 tags:
   - melbourne
   - event
-quickAnswer: BTS World Tour Arirang plays Marvel Stadium in Melbourne's Docklands from February 10 to 13, 2027, with tickets sold through the organiser's official channels. The stadium is a short walk from Southern Cross Station and sits inside the city's Free Tram Zone. After Melbourne, the tour moves on to Sydney.
+quickAnswer: BTS World Tour Arirang plays Marvel Stadium in Melbourne's Docklands on February 10, 12 and 13, 2027, with tickets sold through the organiser's official channels. The stadium is a short walk from Southern Cross Station and sits inside the city's Free Tram Zone. After Melbourne, the tour moves on to Sydney.
 faq:
   - q: When does BTS play Melbourne on the Arirang tour?
-    a: BTS World Tour Arirang plays Marvel Stadium in Melbourne from February 10 to 13, 2027. The tour then continues to Sydney.
+    a: BTS World Tour Arirang plays Marvel Stadium in Melbourne on February 10, 12 and 13, 2027. There is no show on the 11th. The tour then continues to Sydney.
   - q: Where is Marvel Stadium and how do I get there?
     a: Marvel Stadium is in Docklands, on the western edge of Melbourne's CBD. It is a few minutes' walk from Southern Cross Station via the Bourke Street pedestrian bridge, and the trams nearby are inside the Free Tram Zone.
   - q: Where are tickets sold?
@@ -52,7 +52,7 @@ eventVerifiedOn: '2026-12-01'
 
 The tour's name is a song older than any stadium. "Arirang" is the Korean folk melody many people call the country's unofficial anthem. Naming a comeback world tour after it is BTS planting a flag.
 
-In Melbourne, that flag goes up at Marvel Stadium. It is the steel-and-glass bowl on the western edge of the CBD, where the city meets Victoria Harbour. The shows run February 10–13, 2027, and the tour then heads north to Sydney.
+In Melbourne, that flag goes up at Marvel Stadium. It is the steel-and-glass bowl on the western edge of the CBD, where the city meets Victoria Harbour. The three shows are on Wednesday, February 10, Friday, February 12 and Saturday, February 13, 2027, and the tour then heads north to Sydney.
 
 The organiser publishes the dates, venue details and ticket links on its official site. That page is the reference point for seat maps and resale rules.
 

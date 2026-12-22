@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-19'
 eventEndDate: '2027-01-24'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-22'
 eventRecurring: true
 eventVenue: SPD Bank Oriental Sports Center
 eventOrganizer:
@@ -26,20 +26,23 @@ gallery: []
 tags:
   - shanghai
   - event
-quickAnswer: WTT Champions Shanghai 2027 has dates of January 19–24, 2027, and its venue is SPD Bank Oriental Sports Center in Pudong, Shanghai. World Table Tennis publishes the match schedule and ticket links on worldtabletennis.com. The arena sits on its own metro stop, Oriental Sports Center Station (Lines 6, 8 and 11).
+quickAnswer: WTT Champions Shanghai 2027 has dates of January 19–24, 2027, and its venue is SPD Bank Oriental Sports Center in Pudong, Shanghai. Tickets are sold on Damai and its international site Maiseat, with the first sale on December 23, 2026 at 10:18 China time. The arena sits on its own metro stop, Oriental Sports Center Station (Lines 6, 8 and 11).
 faq:
   - q: When and where is WTT Champions Shanghai 2027?
     a: The dates are January 19–24, 2027. The venue for all six days is SPD Bank Oriental Sports Center in Pudong, Shanghai.
   - q: How do I get to SPD Bank Oriental Sports Center by metro?
     a: Take the metro to Oriental Sports Center Station, an interchange for Lines 6, 8 and 11. From the station it is a short walk to the arena. Line 8 connects directly to People's Square in central Shanghai.
-  - q: Where are tickets and the match schedule published?
-    a: World Table Tennis, the organiser, publishes the session schedule and ticket links on worldtabletennis.com. Large events in China usually use real-name ticketing, so international fans register with their passport details.
+  - q: Where are tickets sold, and is there a pass for all sessions?
+    a: Tickets are sold in the Damai app and on Maiseat, Damai's international site. World Table Tennis lists December 23, 2026 at 10:18 China time as the start of sales. Damai has one listing for single sessions and a separate one for passes. Purchase is real-name, and foreign passports are accepted.
   - q: Which players compete at WTT Champions Shanghai?
     a: Champions-tier events draw the top of the world rankings. This edition features elite players from China, Japan and Korea. The full draw appears on worldtabletennis.com.
   - q: What is the etiquette for watching table tennis in the arena?
     a: Stay silent during rallies and cheer between points. Move to and from your seat only between points, and never use flash photography. Chinese crowds chant "jiāyóu" (加油) for their players.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://detail.damai.cn/item.htm?id=1104040236234
+updatedDate: '2026-12-22'
 ---
 
 ## Six days of top-level table tennis
@@ -70,9 +73,16 @@ After the evening sessions, crowds leave together and the station gets busy. Rid
 
 ## Tickets, payment and paperwork
 
-World Table Tennis publishes the session schedule and ticket links on worldtabletennis.com. Each day is sold as separate sessions, so a day pass is not the default. Many fans pick the final two days, when the semi-finals and finals fill the schedule.
+Tickets are sold in the Damai app (大麦) and on Maiseat, Damai's international site. World Table Tennis lists December 23, 2026 at 10:18 China time as the start of sales, and it publishes the match schedule on worldtabletennis.com. Damai runs two listings: one for single sessions and a separate one for passes. Many fans pick the final two days, when the semi-finals and finals fill the schedule.
 
-Large events in China usually run on real-name ticketing. International visitors typically register with their passport details and carry the same passport to the gate. Cash is rarely used in Shanghai. Alipay and WeChat Pay handle almost everything, including food and drink at the arena, and both now accept many foreign bank cards.
+Damai's rules for this event are strict on a few points:
+
+- **Six tickets at most** per order and per account.
+- **Real-name purchase.** Each ticket is tied to one ID, and a foreign passport is accepted. The name can't be changed afterwards.
+- **No seat selection.** Seats in one order are kept together where possible.
+- **Doors open 90 minutes before** each session. Children under three are not admitted.
+
+International visitors carry the passport they booked with to the gate. Cash is rarely used in Shanghai. Alipay and WeChat Pay handle almost everything, including food and drink at the arena, and both now accept many foreign bank cards.
 
 ## Cheering in a Chinese table tennis crowd
 

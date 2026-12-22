@@ -59,7 +59,7 @@ Her solo hits include "Na Titanike" ("On the Titanic"), the dance-pop single tha
 
 ## Venue and tickets in Tashkent
 
-The organiser publishes the hall and the ticket links for this concert, and local ticket sites carry the listing. Our verified facts give the city and the date. They do not name the hall, so this page does not guess one.
+The organiser publishes the hall and the ticket links for this concert, and local ticket sites carry the listing. This page gives the city and the date. It does not name the hall.
 
 For context, Russian touring acts in Tashkent most often play the city's large Soviet-era concert halls rather than open-air sites, which suits a December date. The Palace of Friendship of Peoples (Xalqlar Do'stligi Saroyi) near Bunyodkor metro station on the Chilonzor line has long been the default for big-name pop. Smaller theatres in the centre take more intimate shows.
 

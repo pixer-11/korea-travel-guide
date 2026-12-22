@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-le-sserafim-pureflow-tour
-srcHash: '83c2da8e1aca'
+srcHash: '25fc55e56f59'
 title: 'Gira ''PUREFLOW'' de LE SSERAFIM: fechas, entradas y recinto (Singapur)'
 description: La gira 'PUREFLOW' de LE SSERAFIM tenía anunciada su parada en Singapur el sábado 28 de noviembre de 2026, en APEX @ EXPO, dentro del recinto de Singapore EXPO, en el este de la ciudad.
 quickAnswer: La gira 'PUREFLOW' de LE SSERAFIM tenía anunciada su parada en Singapur el sábado 28 de noviembre de 2026, en APEX @ EXPO, que forma parte del recinto de Singapore EXPO, en el este de la ciudad. La estación más cercana es Expo MRT, con servicio tanto de la línea Downtown como del ramal del aeropuerto de Changi de la línea East-West. Para quienes llegaban en avión, el aeropuerto de Changi queda a solo dos paradas.
@@ -22,7 +22,7 @@ faq:
 
 La noche singapurense de PUREFLOW estaba fijada para el sábado 28 de noviembre de 2026. Formaba parte de la gira mundial de LE SSERAFIM y tenía como escenario APEX @ EXPO, en el recinto de Singapore EXPO, junto a Changi.
 
-El grupo lo integran cinco miembros: Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Desde su debut con Source Music en 2022 se han consolidado como uno de los grupos femeninos insignia de HYBE. Su repertorio se ha forjado con canciones como «ANTIFRAGILE», «UNFORGIVEN», «Perfect Night» y «EASY», y a su base de seguidores se la conoce como FEARNOT. Entre los datos disponibles no figuraban ni el repertorio del concierto, ni la hora de inicio, ni los teloneros, así que esta guía no especula sobre ellos.
+El grupo lo integran cinco miembros: Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Desde su debut con Source Music en 2022 se han consolidado como uno de los grupos femeninos insignia de HYBE. Su repertorio se ha forjado con canciones como «ANTIFRAGILE», «UNFORGIVEN», «Perfect Night» y «EASY», y a su base de seguidores se la conoce como FEARNOT. Esta guía no recoge el repertorio del concierto, la hora de inicio ni los teloneros.
 
 ## Cómo llegar a Expo
 
@@ -37,7 +37,7 @@ La estación se reconoce fácilmente por su cubierta metálica de formas curvas.
 
 ## Dónde se vendían las entradas
 
-Los datos en los que se basa esta guía no incluían precios, plano de asientos ni plataforma de venta, por lo que aquí no aparece ninguno de ellos. En Singapur, los conciertos de K-pop en grandes recintos suelen venderse a través de la empresa de venta de entradas designada por el promotor. Es esa empresa la que gestiona el plano de localidades y las posibles normas sobre transferencias.
+Esta guía no incluye precios, plano de asientos ni plataforma de venta. En Singapur, los conciertos de K-pop en grandes recintos suelen venderse a través de la empresa de venta de entradas designada por el promotor. Es esa empresa la que gestiona el plano de localidades y las posibles normas sobre transferencias.
 
 Quienes salen escaldados suelen ser los que compraron a revendedores en redes sociales o pagaron por capturas de pantalla de códigos QR. En las grandes citas de K-pop, los promotores singapurenses a menudo vinculan las entradas al nombre del comprador o emiten las entradas electrónicas a última hora. Una entrada obtenida por cualquier otra vía supone un riesgo real en la puerta.
 

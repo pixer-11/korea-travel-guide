@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-bts-world-tour-arirang-sydney
-srcHash: 'cba73bf096db'
+srcHash: 'ea7ae588746e'
 title: 'BTS World Tour ARIRANG en Sídney: fechas, entradas y recinto (Sídney)'
 description: El BTS World Tour ARIRANG llega a Sídney con dos conciertos en el Accor Stadium de Sydney Olympic Park los días 20 y 21 de febrero de 2027. Las entradas se venden a través de los canales oficiales de la gira.
 quickAnswer: El BTS World Tour ARIRANG llega a Sídney con dos conciertos en el Accor Stadium de Sydney Olympic Park los días 20 y 21 de febrero de 2027. Las entradas se venden a través de los canales oficiales que gestiona el organizador. La mayoría de los fans va en tren hasta la estación Olympic Park, situada a un breve paseo de los accesos del estadio.
@@ -24,7 +24,7 @@ La gira mundial ARIRANG de BTS hace parada en Sídney durante dos noches. Los co
 
 El estadio se encuentra en Sydney Olympic Park, en Homebush, a unos 14km al oeste del centro (CBD). Se construyó como sede principal de los Juegos Olímpicos de 2000. Sus gradas se elevan con fuerte pendiente por los cuatro costados, de modo que incluso desde los niveles superiores se ve el escenario justo debajo.
 
-En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta de entradas. Los horarios y los teloneros no figuran entre los datos disponibles, así que esta guía no los incluye.
+En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta de entradas. Esta guía no incluye los horarios ni los teloneros.
 
 ## Cómo llegar a Sydney Olympic Park
 

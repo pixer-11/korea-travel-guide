@@ -51,7 +51,7 @@ The practical result is simple: more people now want a table. A restaurant that 
 
 The theme is jungle. That's a deliberate contrast in a city where the land outside is saguaro country and summer afternoons are among the hottest in the U.S. Stepping into a jungle-themed room from a Tempe street is part of the fun.
 
-We haven't been given a menu, a décor list or a house specialty, so we won't guess at them. Check the restaurant's own website or social accounts for the current menu. Recent Yelp photos will show you the room as it looks now. Both are better guides than a description that might be out of date by the time you go.
+This guide doesn't list the menu, the décor or a house specialty. Check the restaurant's own website or social accounts for the current menu. Recent Yelp photos will show you the room as it looks now. Both are better guides than a description that might be out of date by the time you go.
 
 ## Getting a Table Without the Scramble
 

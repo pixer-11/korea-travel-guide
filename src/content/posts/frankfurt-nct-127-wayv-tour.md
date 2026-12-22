@@ -51,7 +51,7 @@ Expect lightsticks in every tram carriage heading to the venue. Expect fans who 
 
 NCT 127 and WayV are both units of NCT, the large boy group created by SM Entertainment. NCT 127 is the Seoul-based unit, whose name references the city's line of longitude. WayV is the Chinese-language unit, which performs mostly in Mandarin.
 
-Sharing a bill means two fanbases in one room. NCT 127 fans and WayV fans (often called WayZenNi) overlap heavily, and plenty of people in the crowd follow both. The setlist and running order for this stop are not part of the facts we hold, so this guide does not guess at them.
+Sharing a bill means two fanbases in one room. NCT 127 fans and WayV fans (often called WayZenNi) overlap heavily, and plenty of people in the crowd follow both. This guide does not list the setlist or running order for this stop.
 
 ## Dates, tickets and where the details live
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-fukagawa
-srcHash: '7ba32a51272a'
+srcHash: 'b968b72c739f'
 title: 'Fukagawa: dónde comer en Berlín'
 description: En pleno barrio berlinés de Kreuzberg acaba de abrir Fukagawa, un restaurante japonés de menú degustación. Lo lleva el mismo equipo que está detrás de algunas de las casas de ramen más populares de la ciudad.
 quickAnswer: 'En pleno barrio berlinés de Kreuzberg acaba de abrir Fukagawa, un restaurante japonés de menú degustación. Lo lleva el mismo equipo que está detrás de algunas de las casas de ramen más populares de la ciudad. No espere un cuenco de fideos rápido: aquí se sirve una cena refinada de varios pases con influencia francesa. Antes de ir, compruebe el horario vigente y reserve con antelación.'
@@ -35,7 +35,7 @@ No llegue pensando en pedir de la carta plato a plato: lo que le espera es una p
 - **Apetito:** aunque los pases son pequeños, al final suman. Mejor prescindir del döner previo a la cena.
 - **Bebidas:** pregunte si ofrecen maridaje en lugar de darlo por hecho.
 
-No disponemos de la carta ni de los precios actuales, y es probable que ambos cambien mientras el restaurante siga siendo una novedad. Para saber qué se sirve en este momento, consulte la web o la página de reservas de Fukagawa.
+Esta guía no recoge la carta ni los precios actuales, y es probable que ambos cambien mientras el restaurante siga siendo una novedad. Para saber qué se sirve en este momento, consulte la web o la página de reservas de Fukagawa.
 
 ## Reservas y costumbres berlinesas en la mesa
 

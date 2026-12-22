@@ -87,7 +87,7 @@ How the evening usually runs:
 - **Bags and policies**: Centre Bell posts its current bag rules and entry policies on its own website. They apply to every event in the building.
 - **Tickets**: tickets for the night are sold through the tour's official channels and Centre Bell's box office. Fans generally avoid unofficial resale listings, where duplicate and fake tickets turn up.
 
-The tour's own channels set the timing of doors and support acts, and those details are not part of what we know about this date. Most fans give themselves a buffer for security lines and the walk to their section.
+The tour's own channels set the timing of doors and support acts, and this guide doesn't list those details. Most fans give themselves a buffer for security lines and the walk to their section.
 
 ## Before and after: the blocks around the arena
 

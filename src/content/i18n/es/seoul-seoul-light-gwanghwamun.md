@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seoul-light-gwanghwamun
-srcHash: '17f43319d6fb'
+srcHash: '6e70d733525c'
 title: 'Seoul Light Gwanghwamun: fechas, entradas y ubicación (Seúl)'
 description: Del 11 de diciembre de 2026 al 3 de enero de 2027, Seoul Light Gwanghwamun reparte instalaciones de luz y música por la plaza Gwanghwamun, en pleno centro de Seúl, frente al palacio Gyeongbokgung.
 quickAnswer: Las fechas de Seoul Light Gwanghwamun en esta edición son del 11 de diciembre de 2026 al 3 de enero de 2027. Sus instalaciones de luz y música ocupan la plaza Gwanghwamun, en el centro de Seúl, frente al palacio Gyeongbokgung. Un pasaje subterráneo une la plaza con la estación de Gwanghwamun (línea 5). Como en diciembre anochece pronto, las obras lucen mejor a partir de última hora de la tarde.
@@ -28,7 +28,7 @@ Buena parte del encanto lo pone el propio escenario. Al norte, la puerta de pied
 
 Las fechas de esta edición son del **11 de diciembre de 2026 al 3 de enero de 2027**. Incluyen la Navidad, la última semana del año y los primeros días de enero.
 
-La exposición ocupa una plaza pública al aire libre. En ediciones anteriores el recorrido era gratuito y no había ningún control de acceso en los bordes de la plaza. En sus páginas oficiales de Seoul Light, el organizador publica las fechas, el programa y las actividades que requieren entrada, si las hay. Esta guía no recoge horarios ni precios, ya que no se nos facilitó ninguno.
+La exposición ocupa una plaza pública al aire libre. En ediciones anteriores el recorrido era gratuito y no había ningún control de acceso en los bordes de la plaza. En sus páginas oficiales de Seoul Light, el organizador publica las fechas, el programa y las actividades que requieren entrada, si las hay. Esta guía no recoge horarios ni precios.
 
 ## Cómo llegar a la plaza Gwanghwamun
 

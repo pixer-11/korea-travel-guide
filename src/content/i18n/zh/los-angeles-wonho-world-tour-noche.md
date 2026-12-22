@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-wonho-world-tour-noche
-srcHash: 'ec5b90ca1bea'
+srcHash: '3971575e424c'
 title: 元虎 WONHO 世界巡演“NOCHE”洛杉矶站：日期、门票与场馆
 description: 元虎 WONHO 世界巡演“NOCHE”洛杉矶站只有一场，日期为2027年1月13日，场馆是洛杉矶市中心 L.A. LIVE 娱乐综合体内的中型音乐厅 The Novo。
 quickAnswer: 元虎 WONHO 世界巡演“NOCHE”洛杉矶站只有一场，日期为2027年1月13日，场馆是洛杉矶市中心 L.A. LIVE 娱乐综合体内的中型音乐厅 The Novo。巡演主办方星船娱乐（Starship Entertainment）通过官方渠道发布购票链接。大多数粉丝乘地铁到皮科站（Pico），或把车停在 L.A. LIVE 的停车楼。

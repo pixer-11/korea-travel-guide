@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-lali-miranda-in-lima
-srcHash: '7e3cd5662157'
+srcHash: '7a2c595499c2'
 title: 'Lali + Miranda! en Lima: fecha, entradas y recinto (Lima)'
 description: La fecha de Lali + Miranda! en Lima es el sábado 20 de febrero de 2027, y el escenario elegido es Costa 21 (Multiespacio Costa 21), en San Miguel, Lima.
 quickAnswer: La fecha de Lali + Miranda! en Lima es el sábado 20 de febrero de 2027, y el escenario elegido es Costa 21 (Multiespacio Costa 21), en San Miguel, Lima. Las entradas para el concierto de 2027 se venden en Teleticket, a través de teleticket.com.pe/musica. Dentro de la gira conjunta BOM, es la primera vez que Lali Espósito y Miranda! comparten escenario en el Perú.

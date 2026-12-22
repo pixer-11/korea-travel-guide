@@ -57,7 +57,7 @@ This is a festival built around family, not a concert. Past editions have mixed 
 - craft workshops and hands-on activities
 - Emirati heritage touches, such as traditional crafts, coffee and dates
 
-No lineup is part of the facts we were given, so we won't guess at performers or headline acts. The organiser publishes the programme, zones and schedule on its official site. Think of the festival as a night out you wander through, more than a set list you plan your evening around.
+This guide doesn't name performers or headline acts. The organiser publishes the programme, zones and schedule on its official site. Think of the festival as a night out you wander through, more than a set list you plan your evening around.
 
 ## The Corniche question: where it happens
 
@@ -96,6 +96,6 @@ The festival runs for four weeks, so plenty of Abu Dhabi residents go more than 
 
 ## Tickets and official information
 
-Ticketing, prices and gate times are set separately for each edition, and none of that was in our facts, so we won't print a figure. DCT Abu Dhabi publishes the dates, venue, opening times and ticket links for MOTN on its official festival channels. That is the reliable source for this year's run.
+Ticketing, prices and gate times are set separately for each edition, so this guide doesn't print a figure. DCT Abu Dhabi publishes the dates, venue, opening times and ticket links for MOTN on its official festival channels. That is the reliable source for this year's run.
 
 Past editions have used timed or zoned entry for some attractions, such as particular rides or ticketed shows. It is common for families to buy entry online and keep the ticket on a phone for scanning at the gate.

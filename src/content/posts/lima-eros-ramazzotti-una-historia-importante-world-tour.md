@@ -61,7 +61,7 @@ Songs his Latin American audience grew up with include:
 - "Otra como tú"
 - "Si bastasen un par de canciones"
 
-The facts given here include no setlist, support act or stage times. This guide does not guess at them.
+This guide lists no setlist, support act or stage times.
 
 ## Arena 1 and getting there
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hue-hong-kong-open-badminton-note-vietnam-international-series
-srcHash: '57c939cb5982'
+srcHash: 'aa9ccc9d9590'
 title: 'Hong Kong Open Badminton (nota: Vietnam International Series): fechas, entradas y sede (Hue)'
 description: 'Bajo el nombre de Hong Kong Open Badminton (nota: Vietnam International Series) figura en realidad el FELET Vietnam International Series. Se trata de un torneo de bádminton avalado por la BWF que se disputará en la ciudad de Hue (Vietnam) del 1 al 6 de diciembre de 2026.'
 quickAnswer: 'Bajo el nombre de Hong Kong Open Badminton (nota: Vietnam International Series) figura en realidad el FELET Vietnam International Series. Este torneo de bádminton avalado por la BWF se disputará en la ciudad de Hue (Vietnam) del 1 al 6 de diciembre de 2026. Nada tiene que ver con el Hong Kong Open. Es una competición internacional de seis días en la antigua capital imperial de Vietnam: arranca el martes y termina el domingo, jornada que tradicionalmente se reserva para las finales.'
@@ -40,7 +40,7 @@ En las primeras rondas se juega a la vez en varias pistas de tapiz verde, bajo u
 
 ## Sede y entradas
 
-Según los datos confirmados, el torneo tendrá lugar en la ciudad de Hue, aunque no se ha precisado el pabellón. En las pruebas del International Series, el acceso lo gestiona el organizador local. Por eso la información sobre la sede y las posibles entradas depende de él y no de ninguna plataforma internacional. La BWF recoge sus torneos oficiales en su web de software de torneos, donde suelen publicarse los cuadros y los resultados de las competiciones de esta categoría.
+Esta guía sitúa el torneo en la ciudad de Hue, pero no indica el pabellón. En las pruebas del International Series, el acceso lo gestiona el organizador local. Por eso la información sobre la sede y las posibles entradas depende de él y no de ninguna plataforma internacional. La BWF recoge sus torneos oficiales en su web de software de torneos, donde suelen publicarse los cuadros y los resultados de las competiciones de esta categoría.
 
 ## Desde la grada en Hue
 

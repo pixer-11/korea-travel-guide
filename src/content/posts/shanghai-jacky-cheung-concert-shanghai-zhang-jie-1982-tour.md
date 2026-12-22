@@ -1,11 +1,11 @@
 ---
 title: 'Jacky Cheung Concert Shanghai - Zhang Jie 1982 Tour: Dates, Tickets & Venue (Shanghai)'
-description: 'The Jacky Cheung Concert Shanghai listing is in fact the Zhang Jie 1982 Tour: Mandopop singer Zhang Jie (张杰, also known as Jason Zhang) brings his "1982 Departing to Wei·LIVE" Lunar New Year shows to Mercedes-Benz Arena Shanghai on January 22–24, 2027.'
+description: 'The Jacky Cheung Concert Shanghai listing is in fact the Zhang Jie 1982 Tour: Mandopop singer Zhang Jie (张杰, also known as Jason Zhang) brings his "1982 Departing to Wei·LIVE" Lunar New Year shows to Mercedes-Benz Arena Shanghai on January 14–16 and 22–24, 2027.'
 country: China
 region: Shanghai
 category: event
 pubDate: '2026-12-16'
-eventStartDate: '2027-01-22'
+eventStartDate: '2027-01-14'
 eventEndDate: '2027-01-24'
 eventVerifiedOn: '2026-12-16'
 eventRecurring: false
@@ -26,12 +26,12 @@ gallery: []
 tags:
   - shanghai
   - event
-quickAnswer: 'The Jacky Cheung Concert Shanghai listing is in fact the Zhang Jie 1982 Tour: Mandopop singer Zhang Jie (张杰, also known as Jason Zhang) brings his "1982 Departing to Wei·LIVE" Lunar New Year shows to Mercedes-Benz Arena Shanghai on January 22–24, 2027. The arena is on the Pudong riverfront of the old Expo site, and fans usually reach it on Metro Line 8 or Line 13.'
+quickAnswer: 'The Jacky Cheung Concert Shanghai listing is in fact the Zhang Jie 1982 Tour: Mandopop singer Zhang Jie (张杰, also known as Jason Zhang) brings his "1982 Departing to Wei·LIVE" Lunar New Year shows to Mercedes-Benz Arena Shanghai on January 14–16 and 22–24, 2027. The arena is on the Pudong riverfront of the old Expo site, and fans usually reach it on Metro Line 8 or Line 13.'
 faq:
   - q: Is this actually a Jacky Cheung concert?
     a: No. The performer is Zhang Jie (张杰, also known as Jason Zhang), a Mandopop singer born in 1982 in Chengdu. The Chinese names attached to the listing also include Jacky Cheung (张学友) and Andy Lau (刘德华), but neither is on this bill.
   - q: When and where are the Zhang Jie 1982 Tour shows in Shanghai?
-    a: The dates are January 22, 23 and 24, 2027. The venue for all three nights is Mercedes-Benz Arena Shanghai, on Shibo Avenue in the former Expo Park in Pudong.
+    a: 'There are six: January 14, 15 and 16, then January 22, 23 and 24, 2027. The venue for all six nights is Mercedes-Benz Arena Shanghai, on Shibo Avenue in the former Expo Park in Pudong.'
   - q: Which metro station is closest to Mercedes-Benz Arena?
     a: Expo Avenue station on Line 13 is the closest. Line 8's China Art Museum and Yaohua Road stations are also a short walk away, and Yaohua Road connects to Line 7.
   - q: Can foreigners buy tickets for Chinese concerts?
@@ -52,11 +52,11 @@ If you came looking for Jacky Cheung's "God of Songs" Cantonese repertoire, this
 
 ## The 1982 run: dates and the New Year timing
 
-There are three Shanghai nights. The dates are January 22, 23 and 24, 2027, and the venue for all three is Mercedes-Benz Arena Shanghai. The tour's full title is "1982 Departing to Wei·LIVE", and these are billed as its Lunar New Year shows.
+There are six Shanghai nights, in two blocks: January 14, 15 and 16, then January 22, 23 and 24, 2027. The venue for all six is Mercedes-Benz Arena Shanghai. The tour's full title is "1982 Departing to Wei·LIVE", and these are billed as its Lunar New Year shows.
 
 The timing matters if you are travelling in. Spring Festival 2027 falls on February 6, so these nights sit in the weeks of the build-up. Shanghai's streets fill with red lanterns and mall decorations around then. The national travel rush, chunyun, usually starts around this time too, so trains and flights out of Shanghai fill quickly.
 
-No start times, setlist or support acts are given here. Promoters for mainland arena shows print the show time on each ticket.
+The performance permit from Shanghai's culture and tourism bureau lists a 19:00 start for every night. No setlist or support acts are given here. Promoters for mainland arena shows print the show time on each ticket.
 
 ## The saucer on the Huangpu
 

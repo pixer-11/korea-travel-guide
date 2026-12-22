@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: buenos-aires-slayer-buenos-aires-2026
-srcHash: 'e3a1a3964d9c'
+srcHash: 'b11dbd5b2d47'
 title: Slayer布宜诺斯艾利斯2026演唱会：日期、门票与场馆（布宜诺斯艾利斯）
 description: Slayer布宜诺斯艾利斯2026演唱会的日期为2026年12月14日（星期一），地点是布宜诺斯艾利斯比亚克雷斯波区的Movistar竞技场。
-quickAnswer: Slayer布宜诺斯艾利斯2026演唱会的日期为2026年12月14日（星期一），地点是布宜诺斯艾利斯比亚克雷斯波区（Villa Crespo）的Movistar竞技场（Movistar Arena）。这座室内场馆离地铁B线的多雷戈站（Dorrego）和马拉维亚站（Malabia）都只有一段步行距离。门票和入场时间都列在场馆的活动页面上。我们掌握的信息中，暂无暖场乐队的名单。
+quickAnswer: Slayer布宜诺斯艾利斯2026演唱会的日期为2026年12月14日（星期一），地点是布宜诺斯艾利斯比亚克雷斯波区（Villa Crespo）的Movistar竞技场（Movistar Arena）。这座室内场馆离地铁B线的多雷戈站（Dorrego）和马拉维亚站（Malabia）都只有一段步行距离。门票和入场时间都列在场馆的活动页面上。本文不列出暖场乐队。
 faq:
   - q: Slayer 2026年在布宜诺斯艾利斯的演出是哪天、在哪里？
     a: 演出日期为2026年12月14日（星期一），地点是布宜诺斯艾利斯比亚克雷斯波区的Movistar竞技场。

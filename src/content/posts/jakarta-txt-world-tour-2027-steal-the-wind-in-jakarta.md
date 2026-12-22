@@ -50,7 +50,7 @@ The Jakarta date of TXT's 'STEAL THE WIND' world tour is Saturday, March 20, 202
 
 ## The date, the promoter and the tickets
 
-This show has one fact sheet, and it is short.
+The basics for this show are short.
 
 - **Date:** Saturday, March 20, 2027
 - **Venue:** Beach City International Stadium (BCIS), Ancol, North Jakarta

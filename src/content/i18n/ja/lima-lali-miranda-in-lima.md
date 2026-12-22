@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: lima-lali-miranda-in-lima
-srcHash: '7e3cd5662157'
+srcHash: '7a2c595499c2'
 title: ラリ＋ミランダ！リマ公演：日程・チケット・会場ガイド（リマ）
 description: ラリ＋ミランダ！のリマ公演は2027年2月20日（土）、会場はリマ・サン・ミゲル地区のコスタ21（Multiespacio Costa 21）です。
 quickAnswer: ラリ＋ミランダ！のリマ公演は2027年2月20日（土）、会場はリマ・サン・ミゲル地区のコスタ21（Costa 21／Multiespacio Costa 21）です。2027年公演のチケットはテレチケット（Teleticket）のteleticket.com.pe/musicaで販売されています。ふたりの共同ツアー「BOM」の一環で、ラリ・エスポシトとミランダ！がペルーで同じステージに立つのはこれが初めてです。

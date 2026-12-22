@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-babymonster-choom-world-tour
-srcHash: 'c63c04566e8c'
+srcHash: 'f1e96518cd5b'
 title: 'BABYMONSTER CHOOM World Tour en Auckland: fechas, entradas y recinto'
 description: El martes 8 de diciembre de 2026 era la fecha anunciada para la BABYMONSTER CHOOM World Tour en el Spark Arena de Auckland, la parada neozelandesa de la gira mundial del grupo de K-pop.
 quickAnswer: El martes 8 de diciembre de 2026 era la fecha anunciada para que la BABYMONSTER CHOOM World Tour llegara al Spark Arena de Auckland, única parada en Nueva Zelanda de la gira mundial del grupo de K-pop. El recinto se encuentra en Mahuhu Crescent, en el extremo oriental del centro de la ciudad, a unos diez minutos a pie de la estación de Britomart. Por eso, la mayoría de los fans llegaba en tren, autobús o ferri en lugar de hacerlo en coche.
@@ -28,7 +28,7 @@ En Auckland, diciembre marca el comienzo del verano. Como anochece tarde, quiene
 
 BABYMONSTER es un grupo femenino de siete integrantes de YG Entertainment, la agencia de BLACKPINK y BIGBANG. Lo forman Ruka, Pharita, Asa, Ahyeon, Rami, Rora y Chiquita. Sus miembros proceden de Corea, Japón y Tailandia, algo que refleja el carácter internacional de la formación.
 
-El gran salto llegó en 2024 con «Sheesh», y ese mismo año, algo más tarde, publicaron *Drip*, su primer álbum completo. Ni el repertorio ni el orden de las canciones de esta gira figuran entre los datos conocidos, de modo que esta guía no se aventura a suponerlos.
+El gran salto llegó en 2024 con «Sheesh», y ese mismo año, algo más tarde, publicaron *Drip*, su primer álbum completo. Esta guía no se aventura a suponer el repertorio ni el orden de las canciones de esta gira.
 
 ## El interior del Spark Arena
 

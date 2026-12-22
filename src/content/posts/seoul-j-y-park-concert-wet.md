@@ -51,7 +51,7 @@ WET is J.Y. Park's year-end concert. It runs from December 24 to 26, 2026, so th
 
 Park is the founder of JYP Entertainment, the label behind TWICE and Stray Kids. On stage, though, he is a solo singer and dancer. His back catalogue goes from 1990s hits like "Honey" and "Elevator" to "When We Disco," his 2020 duet with Sunmi. Expect sweat, stretch fabric and a lot of choreography from a performer in his fifties.
 
-Set times and the setlist are not part of the published facts here, so this guide doesn't guess at them.
+This guide doesn't list set times or the setlist.
 
 ## Olympic Hall, Songpa-gu
 

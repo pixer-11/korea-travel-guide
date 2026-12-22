@@ -57,7 +57,7 @@ Happy hour windows at restaurants like this tend to move once a reopening settle
 
 Phnom Penh runs on ride-hailing apps and tuk-tuks. Grab and PassApp both work well here. The app shows the fare before you confirm, so there's no haggling on the kerb. That matters at night, when you want to leave the restaurant without a negotiation.
 
-The verified details we have don't include a street address. So search the restaurant's full name in your maps app, then check the pin against Mara's own listing before you set off. Street numbers in Phnom Penh can be confusing, and many streets have similar numbers. Drivers find a place far faster from a dropped pin than from a spoken address.
+This guide doesn't list a street address. So search the restaurant's full name in your maps app, then check the pin against Mara's own listing before you set off. Street numbers in Phnom Penh can be confusing, and many streets have similar numbers. Drivers find a place far faster from a dropped pin than from a spoken address.
 
 ## Booking, paying and ordering at Mara
 

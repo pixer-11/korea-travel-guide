@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-n-flying-asia-tour-con5-into-rem-in-jakarta
-srcHash: '7024c1791560'
+srcHash: '60e263ddd3da'
 title: 'N.Flying亚洲巡演“&CON5: into REM”雅加达站：日期、门票与场馆（雅加达）'
 description: 'N.Flying亚洲巡演“&CON5: into REM”雅加达站只有一场，日期为2027年1月10日，场馆是塞纳扬（Senayan）格罗拉·蓬·卡诺体育中心内的GBK篮球馆（GBK Basket Hall）。'
 quickAnswer: 'N.Flying亚洲巡演“&CON5: into REM”雅加达站只有一场，日期为2027年1月10日，场馆是塞纳扬（Senayan）格罗拉·蓬·卡诺体育中心内的GBK篮球馆（GBK Basket Hall）。这场2027年演出的门票和入场时间由巡演的当地票务合作方负责，本文不列票价。印尼站另有一场在泗水，日期为2027年1月8日。'
@@ -22,7 +22,7 @@ faq:
 
 雅加达站的日期为2027年1月10日。这场演出的完整名称是“2027 N.Flying LIVE &CON5: into REM”，属于N.Flying亚洲巡演中的一站。印尼的另一场在泗水，日期为2027年1月8日。两场之间隔了两天，因此有些歌迷会两场都去。
 
-N.Flying是FNC Entertainment旗下的韩国乐队，吉他、贝斯和鼓都由成员现场演奏，不靠伴奏带。让他们在韩国真正走红的是《屋塔房》（Rooftop），这首歌发行很久之后才一路逆袭冲上韩国音源榜。&CON是乐队长期举办的系列演唱会。由于官方尚未公布歌单和演出时长，本文也不作列举。
+N.Flying是FNC Entertainment旗下的韩国乐队，吉他、贝斯和鼓都由成员现场演奏，不靠伴奏带。让他们在韩国真正走红的是《屋塔房》（Rooftop），这首歌发行很久之后才一路逆袭冲上韩国音源榜。&CON是乐队长期举办的系列演唱会。本文不列出歌单和演出时长。
 
 ## 塞纳扬GBK篮球馆
 

@@ -74,7 +74,7 @@ Borough is one of the easiest parts of central London to reach. Two Underground 
 - **London Bridge** (Northern and Jubilee lines, plus National Rail services from Kent, Sussex and Gatwick)
 - **Borough** (Northern line, Bank branch)
 
-We weren't given a confirmed street address, so look it up on the restaurant's website or a map app before you set off. From the City, walking across London Bridge itself often beats changing trains, and the view down the Thames toward Tower Bridge comes free.
+This guide doesn't list a street address, so look it up on the restaurant's website or a map app before you set off. From the City, walking across London Bridge itself often beats changing trains, and the view down the Thames toward Tower Bridge comes free.
 
 Buses run up Borough High Street constantly. Driving in is a poor idea: this side of the river sits inside the Congestion Charge zone and parking is scarce.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-jayavarman-vii-festival
-srcHash: '8946aaaaccdb'
+srcHash: 'b620eb461048'
 title: 'Festival de Jayavarman VII: fechas, entradas y ubicación (Siem Reap)'
 description: En diciembre de 2026, Siem Reap celebra el Festival de Jayavarman VII junto al conjunto de Angkor, con espectáculos culturales y danzas tradicionales en homenaje al rey que mandó construir Angkor Thom.
 quickAnswer: En diciembre de 2026, Siem Reap celebra el Festival de Jayavarman VII junto al conjunto de Angkor, con espectáculos culturales y danzas tradicionales en homenaje al rey que mandó construir Angkor Thom. Esta guía no ofrece datos sobre entradas para el festival. Para cualquier visita al Parque Arqueológico de Angkor, en cambio, hace falta el Angkor Pass, que se vende en la taquilla oficial de Siem Reap (Angkor Ticket Office).
@@ -41,7 +41,7 @@ Los visitantes suelen aprovechar el festival para conocer también:
 
 ## Entradas del festival y Angkor Pass
 
-Conviene no confundirlos. No disponemos de información sobre las entradas del festival ni sobre sus precios. Lo que sí es obligatorio para cualquier visita al Parque Arqueológico de Angkor es el Angkor Pass. Lo expide Angkor Enterprise en la taquilla oficial (Angkor Ticket Office) de la calle 60 (Street 60) y a través de su venta oficial por internet.
+Conviene no confundirlos. Esta guía no recoge información sobre las entradas del festival ni sobre sus precios. Lo que sí es obligatorio para cualquier visita al Parque Arqueológico de Angkor es el Angkor Pass. Lo expide Angkor Enterprise en la taquilla oficial (Angkor Ticket Office) de la calle 60 (Street 60) y a través de su venta oficial por internet.
 
 Existen pases de un día y de varios días, y todos llevan la fotografía de su titular. Los precios vigentes se publican en la taquilla y en el sitio web de Angkor Enterprise. Los revisores comprueban los pases a la entrada de los templos, así que es imprescindible llevarlo siempre encima.
 

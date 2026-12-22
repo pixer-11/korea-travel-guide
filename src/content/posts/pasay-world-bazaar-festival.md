@@ -30,7 +30,7 @@ faq:
   - q: When and where is the World Bazaar Festival 2026?
     a: It runs from December 11 to December 20, 2026 at the World Trade Center Metro Manila. The venue is at Sen. Gil Puyat Avenue and Diosdado Macapagal Boulevard in Pasay.
   - q: Where are ticket and opening-hour details published?
-    a: The organiser publishes entry, ticket and daily schedule details on its official site and social pages. This guide gives no times or prices because none were supplied to us.
+    a: The organiser publishes entry, ticket and daily schedule details on its official site and social pages. This guide gives no times or prices.
   - q: How do I get to the World Trade Center Metro Manila by public transport?
     a: The nearest rail stop is Gil Puyat Station on LRT Line 1, a few kilometres east on the same avenue. From there, visitors usually take a short taxi, Grab or jeepney ride west toward the bay.
   - q: How long should I spend at the bazaar?
@@ -54,7 +54,7 @@ Because it is a charity bazaar, every purchase feeds a bigger cause. That is par
 
 The 2026 edition runs from Friday, December 11 to Sunday, December 20. That is ten straight days, with two full weekends in the middle of the Christmas run-up.
 
-The organiser publishes the opening hours, entry details and any ticket links on its official site and social pages. This guide gives no daily times because none were supplied to us.
+The organiser publishes the opening hours, entry details and any ticket links on its official site and social pages. This guide gives no daily times.
 
 ## Two weekends, one payday
 

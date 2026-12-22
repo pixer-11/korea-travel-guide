@@ -58,7 +58,7 @@ On race morning that grass becomes the staging area. It is where runners collect
 
 There are no spectator tickets for this race. The ticket is a race entry, and the organiser publishes the date, venue, distances and entry links on its official site. Championship eligibility for the national title is also set out there, along with the rules on age-group placings.
 
-Start times are not in the facts behind this guide, so we leave them out. The race date is fixed as Sunday, December 6, 2026. December is early summer in New Zealand, and races here usually start in the morning before the day warms up.
+This guide leaves out start times. The race date is fixed as Sunday, December 6, 2026. December is early summer in New Zealand, and races here usually start in the morning before the day warms up.
 
 ## Getting to Whanganui
 

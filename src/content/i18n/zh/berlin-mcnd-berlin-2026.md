@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-mcnd-berlin-2026
-srcHash: 'a225237ec917'
+srcHash: 'a9bf1cb9b8b3'
 title: MCND Berlin 2026柏林演唱会：日期、门票与场馆
 description: MCND Berlin 2026是K-pop男团MCND在柏林新克尔恩区的演唱会，场地为赫尔曼大街（Hermannstraße）上的俱乐部场馆Hole 44，日程为2026年12月6日（星期日）。
 quickAnswer: MCND Berlin 2026是K-pop男团MCND在柏林新克尔恩区（Neukölln）的演唱会，场地为赫尔曼大街（Hermannstraße）上的俱乐部场馆Hole 44，日程为2026年12月6日（星期日）。购票链接和入场时间由主办方发布。从地铁U8线莱讷街站（Leinestraße）步行到场馆只需几分钟。
@@ -28,7 +28,7 @@ faq:
 
 MCND是五人男团，成员为Castle J、BIC、Huijun、Minjae和Win，出自曾推出Teen Top和UP10TION的经纪公司TOP Media。团体以自主创作和高强度舞蹈见长。
 
-主办方没有向我们提供歌单，也没有公布暖场嘉宾，因此本页未作列出。购票链接和演出详情由主办方在自家渠道发布，演出时间和票种也以这些渠道为准。由于我们未获得票价信息，此处不列价格。
+本页没有列出歌单和暖场嘉宾。购票链接和演出详情由主办方在自家渠道发布，演出时间和票种也以这些渠道为准。此处也不列价格。
 
 ## 如何前往Hole 44
 

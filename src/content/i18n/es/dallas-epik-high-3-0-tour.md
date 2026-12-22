@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dallas-epik-high-3-0-tour
-srcHash: 'dbec86a5ce7b'
+srcHash: 'ab5bcd8a335a'
 title: 'Epik High 3.0 Tour en Dallas: fecha, entradas y recinto'
 description: Tras pasar por Boston y Chicago a principios de octubre, el Epik High 3.0 Tour llegará a Dallas (Texas) el martes 13 de octubre de 2026.
 quickAnswer: Tras pasar por Boston y Chicago a principios de octubre, el Epik High 3.0 Tour llegará a Dallas (Texas) el martes 13 de octubre de 2026. Tanto las entradas como el nombre del recinto figuran en la venta oficial de la gira para la fecha de Dallas. Los seguidores de la ciudad suelen acompañar el concierto con una comida coreana en Royal Lane o en la Koreatown de Carrollton.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo actúa el Epik High 3.0 Tour en Dallas?
     a: El concierto de Dallas será el martes 13 de octubre de 2026, después de las paradas de la gira en Boston y Chicago a principios de octubre de 2026.
   - q: ¿Dónde se celebra el concierto de Dallas?
-    a: Los datos de la gira recogidos en esta guía no indican el recinto de Dallas. En la venta de entradas para el 13 de octubre aparecen el nombre del recinto, la hora de apertura de puertas y las normas de acceso.
+    a: Esta guía no indica el recinto de Dallas. En la venta de entradas para el 13 de octubre aparecen el nombre del recinto, la hora de apertura de puertas y las normas de acceso.
   - q: ¿Qué aeropuerto conviene más para el concierto de Dallas?
     a: 'Dallas Love Field está más cerca del centro de la ciudad, mientras que el Aeropuerto Internacional DFW ofrece más vuelos. Ambos se comunican con el centro mediante el tren ligero DART: DFW cuenta con conexión directa a través de la línea naranja (Orange Line), y desde Love Field hay un autobús lanzadera hasta la estación Inwood/Love Field.'
   - q: ¿Dónde comen comida coreana los seguidores antes del concierto?
@@ -41,7 +41,7 @@ El grupo ha tocado dos veces en Coachella, en 2016 y de nuevo en 2022. Quienes v
 
 ## Sobre el recinto de Dallas
 
-Los datos de la gira de que disponemos para Dallas no mencionan ningún recinto, así que esta guía tampoco lo hace. En la venta de entradas para la fecha del 13 de octubre figuran el nombre del recinto, la hora de apertura de puertas y, si la hay, la restricción de edad.
+Esta guía no menciona ningún recinto para la fecha de Dallas. En la venta de entradas para la fecha del 13 de octubre figuran el nombre del recinto, la hora de apertura de puertas y, si la hay, la restricción de edad.
 
 La mayoría de las giras que pasan por Dallas recalan en alguna de estas zonas. En Deep Ellum, al este del centro, se concentran las salas de tamaño medio, mientras que los recintos más grandes se encuentran en el centro y en los alrededores de Fair Park. En el conjunto del área metropolitana también hay conciertos en anfiteatros y pabellones de las afueras, por lo que el nombre de la ciudad en una entrada no siempre significa el centro de Dallas.
 

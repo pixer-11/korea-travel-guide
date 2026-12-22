@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-vienna-strauss-philharmonic-orchestra-tbilisi
-srcHash: 'fc72bb78664d'
+srcHash: '995b51257967'
 title: 'Orquesta Filarmónica Strauss de Viena en Tiflis: fechas, entradas y recinto'
 description: La Orquesta Filarmónica Strauss de Viena ofrece su concierto en Tiflis el sábado 5 de diciembre de 2026. El escenario es el Centro de Música y Cultura Jansug Kakhidze, sede de la Orquesta Sinfónica de Tiflis.
 quickAnswer: La Orquesta Filarmónica Strauss de Viena (Vienna Strauss Philharmonic Orchestra) ofrece su concierto en Tiflis el sábado 5 de diciembre de 2026. El escenario es el Centro de Música y Cultura Jansug Kakhidze de Tiflis (Jansug Kakhidze Tbilisi Music & Cultural Center), sede de la Orquesta Sinfónica de Tiflis. Se trata de una velada clásica dedicada a la tradición del vals vienés. Las entradas se venden a través del organizador y de los canales habituales de venta de conciertos en Georgia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de la Orquesta Filarmónica Strauss de Viena en Tiflis?
     a: El concierto es el sábado 5 de diciembre de 2026, en el Centro de Música y Cultura Jansug Kakhidze de Tiflis, la sala en la que tiene su sede la Orquesta Sinfónica de Tiflis.
   - q: ¿Qué tipo de música interpreta la orquesta?
-    a: 'El repertorio de la orquesta gira en torno a la música vienesa de los Strauss: valses, polcas y marchas al estilo de Johann Strauss II. No disponemos del programa detallado de esta fecha. Las veladas dedicadas a Strauss suelen cerrarse con la Marcha Radetzky, que el público acompaña con palmas.'
+    a: 'El repertorio de la orquesta gira en torno a la música vienesa de los Strauss: valses, polcas y marchas al estilo de Johann Strauss II. Esta guía no recoge el programa detallado de esta fecha. Las veladas dedicadas a Strauss suelen cerrarse con la Marcha Radetzky, que el público acompaña con palmas.'
   - q: ¿Cómo se llega al recinto?
     a: La mayoría de los asistentes pide un coche con Bolt, la aplicación de transporte más habitual para moverse por Tiflis de noche. Al acabar el concierto, la gente suele solicitar el coche desde el vestíbulo para no esperar fuera con el frío de diciembre.
   - q: ¿Cómo conviene vestirse y qué se hace con el abrigo?
@@ -28,7 +28,7 @@ A comienzos de diciembre hace frío en Tiflis. Por la noche las temperaturas ron
 
 El propio nombre de la orquesta deja claro cuál es su repertorio. Fue la familia Strauss, y sobre todo Johann Strauss II, quien compuso los valses, polcas y marchas en los que todos pensamos al hablar de «música vienesa». *El Danubio azul* y *Cuentos de los bosques de Viena* son los ejemplos más conocidos.
 
-En esta guía no figuran ni el programa ni los solistas de la velada. No hemos tenido acceso a ninguna lista confirmada y preferimos no hacer conjeturas. Aun así, los conciertos de esta tradición suelen compartir algunos rasgos:
+En esta guía no figuran ni el programa ni los solistas de la velada. Aun así, los conciertos de esta tradición suelen compartir algunos rasgos:
 
 - **Piezas breves.** La mayoría de los valses y polcas duran apenas unos minutos, así que la velada transcurre con agilidad.
 - **Un tono más ligero.** Las formaciones que recorren el mundo con el repertorio de Strauss suelen realzar el humor de las polcas.
@@ -42,7 +42,7 @@ Por eso la orquesta vienesa toca aquí en un espacio concebido para el sonido si
 
 ## Fechas, entradas y dónde encontrar la información
 
-La fecha es el **5 de diciembre de 2026**, sábado, y el escenario del concierto es el Centro de Música y Cultura Jansug Kakhidze, en Tiflis. La hora de inicio, el plano de la sala y las categorías de entradas son competencia del organizador y del recinto. Como no figuran entre los datos de que disponemos, no los hemos publicado.
+La fecha es el **5 de diciembre de 2026**, sábado, y el escenario del concierto es el Centro de Música y Cultura Jansug Kakhidze, en Tiflis. La hora de inicio, el plano de la sala y las categorías de entradas son competencia del organizador y del recinto. Esta guía no los publica.
 
 En Georgia, las entradas para conciertos de música clásica suelen venderse en plataformas locales de venta en línea y en la taquilla del propio recinto. Los precios aparecen en lari georgianos, tanto en la página de venta como en la taquilla. Quienes vienen del extranjero suelen comprarlas en línea con una tarjeta internacional, que estas plataformas aceptan por lo general.
 

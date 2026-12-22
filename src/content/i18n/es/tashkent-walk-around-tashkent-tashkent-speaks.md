@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-walk-around-tashkent-tashkent-speaks
-srcHash: '16d8048f23b6'
+srcHash: 'f62351e804ff'
 title: 'Paseo por Taskent: «Taskent habla». Fechas, entradas y lugar (Taskent)'
 description: «Taskent habla» era un paseo cultural guiado por el malecón del canal Anhor, en el centro de Taskent. La fecha anunciada era el 8 de octubre de 2026, y habría más salidas a lo largo de la temporada.
 quickAnswer: 'Paseo por Taskent: «Taskent habla» (Walk around Tashkent – "Tashkent Speaks") era un recorrido cultural a pie, con guía, por el malecón del canal Anhor, en pleno centro de Taskent. La fecha anunciada era el 8 de octubre de 2026, y habría más salidas a lo largo de la temporada. Formaba parte del programa permanente de actividades culturales de la ciudad. Las entradas y el punto de encuentro dependían de la entidad organizadora, y en esta página no figura ningún precio.'
@@ -36,7 +36,7 @@ Las paradas de metro más próximas son **Mustaqillik Maydoni** y **Paxtakor**, 
 
 ## Fechas y entradas
 
-La fecha anunciada era el **8 de octubre de 2026**, con nuevas salidas programadas a lo largo de la temporada. La venta de entradas y el punto de encuentro exacto corrían a cargo de la entidad organizadora, dentro del programa cultural municipal. En esta página no figura ningún precio, ya que no se facilitó.
+La fecha anunciada era el **8 de octubre de 2026**, con nuevas salidas programadas a lo largo de la temporada. La venta de entradas y el punto de encuentro exacto corrían a cargo de la entidad organizadora, dentro del programa cultural municipal. En esta página no figura ningún precio.
 
 Octubre es uno de los meses más agradables para caminar por Taskent. Para entonces ya ha remitido el calor del verano; los días suelen ser templados y las noches, frescas, por lo que los asistentes solían llevar una prenda ligera de abrigo. A lo largo del mes, los plátanos de la orilla empiezan a cambiar de color. Un paseo por el malecón abarca por lo general unos pocos kilómetros, a ritmo tranquilo y sobre pavimento llano.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-greenstone-summer-concert-tour-seal-sophie-ellis-bextor-bastille
-srcHash: 'cec73df20c27'
+srcHash: 'a18f11b4d096'
 title: 'Greenstone Summer Concert Tour (Seal, Sophie Ellis-Bextor, Bastille): fechas, entradas y recinto en Taupō'
 description: La Greenstone Summer Concert Tour, con Seal, Sophie Ellis-Bextor y Bastille, llega al Taupo Amphitheatre de Taupō el domingo 31 de enero de 2027. Es la noche siguiente a su concierto del 30 de enero en el Three Parks Outdoor Arena de Wānaka.
 quickAnswer: La fecha de la Greenstone Summer Concert Tour (Seal, Sophie Ellis-Bextor, Bastille) en el Taupo Amphitheatre de Taupō es el domingo 31 de enero de 2027. La víspera, el 30 de enero, la gira actúa en el Three Parks Outdoor Arena de Wānaka. Seal encabeza un cartel al aire libre que completan Sophie Ellis-Bextor y Bastille. Los enlaces para comprar entradas corresponden al promotor de la gira, y en esta guía no figuran precios ni horarios de actuación.
@@ -32,7 +32,7 @@ El cartel abarca tres décadas de éxitos radiofónicos. De cada artista, la may
 - **Sophie Ellis-Bextor** aporta el disco-pop. «Murder on the Dancefloor» es el tema más esperado, y en los últimos años ha conquistado a todo un público nuevo.
 - **Bastille**, la banda londinense de indie-pop, firma «Pompeii», cuyo coro sin letra, ese «eh-eh-oh», le sienta de maravilla a un público al aire libre.
 
-Más allá de que Seal cierra la noche, los datos disponibles no precisan el orden de actuación, la duración de cada concierto ni los horarios. Cualquier horario que aparezca en otras fuentes debe tomarse con cautela, salvo que proceda del promotor.
+Más allá de que Seal cierra la noche, esta guía no indica el orden de actuación, la duración de cada concierto ni los horarios. Cualquier horario que aparezca en otras fuentes debe tomarse con cautela, salvo que proceda del promotor.
 
 ## Dos lagos, dos noches: Wānaka o Taupō
 
@@ -81,4 +81,4 @@ Finales de enero es temporada alta y la ciudad se llena. Los visitantes que no e
 
 ## Dónde consultar los detalles
 
-Los precios, la distribución de las localidades, la hora de apertura de puertas y las restricciones de edad son competencia del promotor de la gira y de su plataforma de venta de entradas. Ninguna de esas cifras aparece aquí: no se nos ha facilitado ninguna, y una cifra aproximada solo induciría a error. Los datos fijos son los ya mencionados: Wānaka el 30 de enero y Taupō el 31 de enero de 2027, con Seal, Sophie Ellis-Bextor y Bastille en el cartel.
+Los precios, la distribución de las localidades, la hora de apertura de puertas y las restricciones de edad son competencia del promotor de la gira y de su plataforma de venta de entradas. Ninguna de esas cifras aparece aquí. Los datos fijos son los ya mencionados: Wānaka el 30 de enero y Taupō el 31 de enero de 2027, con Seal, Sophie Ellis-Bextor y Bastille en el cartel.

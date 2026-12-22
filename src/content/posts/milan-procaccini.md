@@ -54,7 +54,7 @@ Nothing here is a dish you've already seen on a hundred trattoria menus, and tha
 
 A new Michelin star is the quickest way for a Milan restaurant to fill up. Expect evening tables to go first, and weekends before weekdays. If your dates are fixed, book before you fly. Don't plan on walking in.
 
-The restaurant's opening days and hours weren't available to us, so confirm them when you reserve. Check the street address on your confirmation too. The name echoes Via Procaccini, a long street in the city, but go by the address the restaurant gives you, not the name.
+This guide doesn't list the restaurant's opening days and hours, so confirm them when you reserve. Check the street address on your confirmation too. The name echoes Via Procaccini, a long street in the city, but go by the address the restaurant gives you, not the name.
 
 Milan's metro, trams and taxi apps all reach most dining neighbourhoods easily in the evening. Once you have the address, work out your route and leave some spare time. Arriving flustered is a poor start to a meal built around slow listening.
 

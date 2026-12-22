@@ -49,7 +49,7 @@ This is the brand's first full Asian outing. Until now, fans in the region have 
 
 The festival started in Boom in 2005. Brothers Manu and Michiel Beers founded it, and it built its name on two things: big electronic lineups and stage design that looks like theatre sets. Main stages are built around a story that changes from year to year. Fans fly in from more than a hundred countries.
 
-The Thai edition sits on that reputation. Expect a festival that cares about design as much as headliners, and a crowd that travels for it. Nobody has given us the Thailand lineup or the stage list, so we don't print either here.
+The Thai edition sits on that reputation. Expect a festival that cares about design as much as headliners, and a crowd that travels for it. This guide doesn't list the Thailand lineup or the stages.
 
 ## Tickets, dates and where the details live
 

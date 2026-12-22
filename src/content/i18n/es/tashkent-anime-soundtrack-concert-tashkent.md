@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-anime-soundtrack-concert-tashkent
-srcHash: 'c4a92630db8d'
+srcHash: '36b7fcd94826'
 title: 'ANIME Soundtrack Concert Tashkent: fechas, entradas y recinto (Taskent)'
 description: El ANIME Soundtrack Concert Tashkent es el 13 de diciembre de 2026 en la Sala de Conciertos Turkistán (Turkiston Saroyi), en pleno centro de Taskent.
 quickAnswer: El ANIME Soundtrack Concert Tashkent es el 13 de diciembre de 2026 en la Sala de Conciertos Turkistán (Turkiston Saroyi), en pleno centro de Taskent. El programa está dedicado a las bandas sonoras de anime y va dirigido a los aficionados al género. La mayoría del público llega en metro o en un taxi de Yandex Go, y con abrigo, porque las noches de diciembre son frías.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a la Sala de Conciertos Turkistán?
     a: Las paradas de metro más cercanas son Paxtakor (línea Chilonzor) y Alisher Navoi (línea Uzbekistán), que juntas forman un mismo intercambiador. La otra opción habitual son los taxis de Yandex Go, que pueden pagarse con tarjeta desde la aplicación.
   - q: ¿Qué música se interpreta?
-    a: El programa se compone de bandas sonoras de anime. Como los datos disponibles no incluyen el repertorio ni los nombres de los intérpretes, esta guía no los menciona.
+    a: El programa se compone de bandas sonoras de anime. Esta guía no menciona el repertorio ni los nombres de los intérpretes.
   - q: ¿Cómo suelen pagarse las entradas?
     a: Las entradas para los conciertos del Turkiston suelen venderse en las taquillas del propio recinto y a través de plataformas locales de venta en línea. Se aceptan Uzcard y Humo, y con frecuencia también tarjetas internacionales. El precio vigente figura en la ficha de venta de cada entrada.
   - q: ¿Qué tiempo hace en Taskent a mediados de diciembre?
@@ -22,7 +22,7 @@ faq:
 
 La fecha señalada es el 13 de diciembre de 2026. El escenario del ANIME Soundtrack Concert Tashkent es la Sala de Conciertos Turkistán, a la que los vecinos llaman Turkiston Saroyi y que figura entre los principales recintos de la ciudad para giras y grandes conciertos. Toda la velada gira en torno a una misma idea: la música de series y películas de anime, interpretada ante un público que reconoce la escena que acompaña a cada pieza.
 
-Los datos contrastados no incluyen ni el repertorio ni los nombres de los intérpretes, de modo que esta guía no los menciona. Lo seguro es el género, el recinto y la fecha. Las bandas sonoras de anime abarcan desde delicados temas para piano hasta grandiosas canciones de apertura, y en un concierto de este tipo lo normal es que se combinen ambos estilos.
+Esta guía no menciona ni el repertorio ni los nombres de los intérpretes. Lo seguro es el género, el recinto y la fecha. Las bandas sonoras de anime abarcan desde delicados temas para piano hasta grandiosas canciones de apertura, y en un concierto de este tipo lo normal es que se combinen ambos estilos.
 
 ## Cómo llegar a la Sala de Conciertos Turkistán
 

@@ -63,7 +63,7 @@ The building is hard to miss from anywhere on the Thames. It has a pale fabric r
 
 The name fits a group that has worn its vampire mythology since debut. ENHYPEN formed through the 2020 survival show *I-LAND* under BELIFT LAB. From their first releases they built a storyline of blood, thirst and dark romance into the music videos and album concepts.
 
-A tour called 'Blood Saga' leans straight into that lore. Expect the fandom, known as ENGENE, to dress the part. That usually means deep reds, black lace and homemade fan signs. The setlist and staging are not part of the verified facts here, so this guide does not guess at them.
+A tour called 'Blood Saga' leans straight into that lore. Expect the fandom, known as ENGENE, to dress the part. That usually means deep reds, black lace and homemade fan signs. This guide does not list the setlist or staging.
 
 ## Getting to North Greenwich
 

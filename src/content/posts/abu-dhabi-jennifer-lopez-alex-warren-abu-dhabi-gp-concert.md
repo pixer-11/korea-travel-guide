@@ -58,7 +58,7 @@ Two very different careers meet on one stage. Jennifer Lopez brings decades of c
 
 Alex Warren comes from a newer route. He built a huge online following as a creator before his song "Ordinary" became one of the biggest hits of 2025. Pairing him with Lopez gives the night two audiences: fans who grew up with "Jenny from the Block" and a younger crowd who found Warren on their phones.
 
-The facts we have don't give set times, running order or set lengths. We won't guess them here.
+This guide doesn't give set times, running order or set lengths.
 
 ## Etihad Live and the Grand Prix weekend
 

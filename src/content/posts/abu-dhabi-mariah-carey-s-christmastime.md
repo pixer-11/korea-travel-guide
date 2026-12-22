@@ -53,7 +53,7 @@ eventVerifiedOn: '2026-12-01'
 
 The show is a single night, and the date is fixed. Mariah Carey brings her ChristmasTime show to Etihad Arena on December 12, 2026, under the Yasalam Classics banner. Yasalam is Yas Island's season of headline events, so the concert lands in the island's busiest stretch of the year.
 
-The set is built around the 1994 *Merry Christmas* album. That record gave the world "All I Want for Christmas Is You", the song that climbs back up the charts every December. Her earlier Christmas tours mixed that festive material with her own long run of hits. No setlist or support acts are part of what we know about this date, so treat any you see online with caution.
+The set is built around the 1994 *Merry Christmas* album. That record gave the world "All I Want for Christmas Is You", the song that climbs back up the charts every December. Her earlier Christmas tours mixed that festive material with her own long run of hits. This guide lists no setlist or support acts for this date, so treat any you see online with caution.
 
 ## Inside Etihad Arena
 

@@ -53,7 +53,7 @@ eventVerifiedOn: '2026-12-02'
 
 December 5, 2026 is the date. Rap act Friendly Thug 52 NGG plays Tashkent that night, and the show is in Yunusabad, the large residential district north of the city centre.
 
-The facts here cover the act, the date and the district. They do not name the hall, the door time or the support acts. So this guide sticks to what holds true for any concert night in Yunusabad: how to get north, what December feels like, and how Tashkent crowds handle a rap show.
+This guide covers the act, the date and the district. It does not name the hall, the door time or the support acts. So this guide sticks to what holds true for any concert night in Yunusabad: how to get north, what December feels like, and how Tashkent crowds handle a rap show.
 
 ## The 52 in the name
 

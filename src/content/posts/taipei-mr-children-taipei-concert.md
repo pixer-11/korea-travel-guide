@@ -61,7 +61,7 @@ They rank among the best-selling acts in Japanese music history, and their catal
 - "HANABI"
 - "GIFT"
 
-The setlist for these two Taipei nights is not part of what we know. A Mr.Children show usually mixes newer material with the ballads that made their name. Sakurai's voice carries both the stadium choruses and the quiet piano verses.
+This guide doesn't list the setlist for these two Taipei nights. A Mr.Children show usually mixes newer material with the ballads that made their name. Sakurai's voice carries both the stadium choruses and the quiet piano verses.
 
 ## Tickets, venue and the details that matter
 

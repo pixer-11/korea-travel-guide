@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2026-12-31'
 eventEndDate: '2026-12-31'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-22'
 eventRecurring: true
 eventVenue: Circus Maximus (Circo Massimo)
 eventOffers:
@@ -17,14 +17,14 @@ eventFactsAsked: true
 tags:
   - rome
   - event
-quickAnswer: Capodanno (New Year's Eve celebrations across Italy) in Rome centres on the city's official free concert at the Circus Maximus (Circo Massimo), so no tickets are needed. For the concert welcoming 2026, the schedule lists a 9:00/9:30 pm start on 31 December 2025, running past midnight, with Alessandra Amoroso, Fabri Fibra and Tananai on the bill. Capodanno falls on 31 December every year; this page's date is December 31, 2026.
+quickAnswer: Capodanno (New Year's Eve celebrations across Italy) in Rome centres on the city's official free concert at the Circus Maximus (Circo Massimo), so no tickets are needed. The concert welcoming 2027 is on December 31, 2026. It starts at 9 pm and runs past midnight, with Fiorella Mannoia, Mannarino, Noemi and Gigi D'Agostino on the bill. One city page also lists 9:30 pm.
 faq:
   - q: Where is Rome's official New Year's Eve concert?
-    a: The venue for the concert welcoming 2026 is the Circus Maximus (Circo Massimo), the grassy valley of the ancient chariot track between the Palatine and Aventine hills. For this edition it is not Piazza del Popolo.
+    a: The concert welcoming 2027 is at the Circus Maximus (Circo Massimo), the grassy valley of the ancient chariot track between the Palatine and Aventine hills. It is not at Piazza del Popolo.
   - q: Do I need tickets for Capodanno at the Circus Maximus?
     a: No. The official concert is free of charge with open access, so there are no tickets and no reserved spots. Space near the stage goes to whoever is already standing there.
   - q: Who is performing and what time does it start?
-    a: The line-up for the concert welcoming 2026 is Alessandra Amoroso, Fabri Fibra and Tananai. The schedule lists a 9:00/9:30 pm start on 31 December 2025, running past midnight into 1 January 2026.
+    a: The line-up for the concert welcoming 2027 is Fiorella Mannoia, Mannarino, Noemi and Gigi D'Agostino. The city's tourism site gives a 9 pm start on December 31, 2026, running past midnight into January 1, 2027. A second page on the same site lists 9:30 pm.
   - q: What is the nearest metro station?
     a: Circo Massimo station on Metro Line B opens directly onto the valley's southeastern end. Colosseo (Line B) is one stop away, about a 10–15 minute walk down Via di San Gregorio.
   - q: What do Italians eat on New Year's Eve?
@@ -42,6 +42,7 @@ heroImage:
 eventOrganizer:
   name: Roma Capitale
   url: https://www.comune.roma.it
+updatedDate: '2026-12-22'
 ---
 
 ## A countdown on an ancient racetrack
@@ -50,18 +51,19 @@ Rome counts down on a chariot track. The Circus Maximus is a long, grassy oval v
 
 Today it's open ground with almost nothing built on it: a sunken, slightly sloping field ringed by a walking track. The brick ruins of the imperial palaces on the Palatine rise along one side. That shape makes it Rome's go-to stage for huge free crowds, and it has hosted the Rolling Stones and Bruce Springsteen.
 
-For New Year's Eve, a stage goes up at one end and the whole valley becomes standing room. The venue for the city's official concert welcoming 2026 is the Circus Maximus, not Piazza del Popolo, which has hosted it in other years.
+For New Year's Eve, a stage goes up at one end and the whole valley becomes standing room. The venue for the city's official concert welcoming 2027 is the Circus Maximus, not Piazza del Popolo, which has hosted it in other years.
 
 ## Dates, lineup and tickets
 
-Capodanno is held every year on 31 December, and the party spills into 1 January. The date on this page is December 31, 2026.
+Capodanno is held every year on 31 December, and the party spills into 1 January.
 
-The facts for Rome's official concert welcoming 2026:
+The facts for Rome's official concert welcoming 2027, as listed by the city's tourism site, Turismo Roma:
 
 - **Venue:** Circus Maximus (Circo Massimo)
-- **Date:** 31 December 2025, running past midnight into 1 January 2026
-- **Start:** 9:00/9:30 pm
-- **Line-up:** Alessandra Amoroso, Fabri Fibra and Tananai
+- **Date:** Thursday 31 December 2026, running past midnight into 1 January 2027
+- **Start:** 9 pm (a second page on the same site lists 9:30 pm)
+- **Line-up:** Fiorella Mannoia, Mannarino, Noemi and Gigi D'Agostino
+- **Hosts:** Francesca Romana D'Andrea and Filippo Ferraro of the radio station RDS
 - **Tickets:** none; entry is free of charge
 
 Free means open access, not reserved space. Nobody holds a spot for you, and the area near the stage goes to whoever is standing there first.

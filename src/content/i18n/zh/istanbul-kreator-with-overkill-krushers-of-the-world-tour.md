@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-kreator-with-overkill-krushers-of-the-world-tour
-srcHash: '27ea4a9e217a'
+srcHash: '247d5ab6bd72'
 title: Kreator携Overkill“Krushers of the World Tour”伊斯坦布尔站：日期、门票与场馆
 description: 德国老牌鞭挞金属乐队Kreator的“Krushers of the World Tour”巡演伊斯坦布尔站于2026年11月15日（星期日）在JJ Arena举行，也是此轮巡演在土耳其的唯一一场。
 quickAnswer: 德国老牌鞭挞金属乐队Kreator的“Krushers of the World Tour”巡演伊斯坦布尔站于2026年11月15日（星期日）在JJ Arena举行，也是此轮巡演在土耳其的唯一一场。来自新泽西的Overkill担任特邀嘉宾。鞭挞金属界资历最老的两支乐队同台，一晚就能看全。
@@ -20,7 +20,7 @@ faq:
 
 ## 一个夜晚，两条鞭挞金属血脉
 
-伊斯坦布尔只有这一场。演出日期为2026年11月15日（星期日），地点是JJ Arena，Kreator压轴，Overkill担任特邀嘉宾。根据我们掌握的信息，这次既没有加场，土耳其也没有其他站点。
+伊斯坦布尔只有这一场。演出日期为2026年11月15日（星期日），地点是JJ Arena，Kreator压轴，Overkill担任特邀嘉宾。本文介绍的土耳其场次只有这一场。
 
 两支乐队几乎是同步成长起来的，所以这次搭配格外合拍。Kreator于上世纪80年代初诞生在德国鲁尔区的埃森（Essen），Overkill差不多同一时期在新泽西组建。四十多年来，两支乐队都没停下发片和巡演的脚步。
 

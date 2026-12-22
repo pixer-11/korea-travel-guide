@@ -49,7 +49,7 @@ Uzbek kabob grilling happens on a *mangal*, a narrow trough of charcoal with the
 
 The festival takes place on **December 10, 2026**. It is held in the mountains above Parkent, a district town at the foot of the Chatkal range, roughly 50 km east of central Tashkent.
 
-The facts this guide is built on don't include the exact hillside site, a ticket price or a sales channel. Entry is run by the festival's organiser, so those details sit with them. That is also why this page names no fee.
+This guide doesn't list the exact hillside site, a ticket price or a sales channel. Entry is run by the festival's organiser, so those details sit with them. That is also why this page names no fee.
 
 ## The Road Up from Tashkent
 

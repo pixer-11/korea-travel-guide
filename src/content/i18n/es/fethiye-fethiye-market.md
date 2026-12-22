@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fethiye-fethiye-market
-srcHash: '47a1f0dbbc72'
+srcHash: '6992b0ebb449'
 title: 'Fethiye Market: guía de viaje'
 description: Fethiye Market es una tienda de barrio situada en Ölüdeniz Caddesi No:22, en Taşyaka (Fethiye), sobre la carretera principal que sale del pueblo hacia Hisarönü y Ölüdeniz.
 quickAnswer: Fethiye Market es una tienda de barrio situada en Ölüdeniz Caddesi No:22, en Taşyaka (Fethiye), sobre la carretera principal que sale del pueblo hacia Hisarönü y Ölüdeniz. Funciona mejor como parada de abastecimiento para quienes se alojan en apartamentos de esa zona y cocinan por su cuenta. No es el gran bazar semanal de los martes que se celebra en el centro del pueblo, y aquí no se publican horarios de apertura, así que conviene comprobarlos antes de ir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Fethiye Market, en Taşyaka?
     a: 'Toma un dolmuş (minibús compartido) de los que circulan por Ölüdeniz Caddesi entre el centro de Fethiye e Hisarönü u Ölüdeniz, y pide bajarte en Taşyaka. En coche, sigue la carretera de Ölüdeniz desde el centro del pueblo: la tienda está sobre la carretera principal.'
   - q: ¿Cuál es el horario de apertura?
-    a: No disponemos de horarios verificados para esta tienda. Comprueba su ficha de mapa actualizada antes de ir, especialmente si haces un viaje expreso solo para eso.
+    a: Esta guía no indica el horario de esta tienda. Comprueba su ficha de mapa actualizada antes de ir, especialmente si haces un viaje expreso solo para eso.
   - q: ¿Se puede pagar con tarjeta?
     a: El pago con tarjeta y sin contacto está muy extendido en los comercios turcos. Aun así, lleva algo de liras turcas como respaldo, y trae tu propia bolsa, ya que las bolsas de plástico se cobran en caja.
   - q: ¿Qué hay cerca?
@@ -79,6 +79,6 @@ Cuesta arriba, por la misma carretera, están Hisarönü y, un poco más allá, 
 
 ## Antes de ir
 
-No publicamos horarios de apertura para esta tienda porque no disponemos de un horario verificado. Conviene comprobar sus horarios actuales en su ficha de mapa antes de hacer un viaje expreso hasta allí.
+No publicamos horarios de apertura para esta tienda. Conviene comprobar sus horarios actuales en su ficha de mapa antes de hacer un viaje expreso hasta allí.
 
 La primera noche de estancia es un buen momento para ir: conviene llenar la nevera antes de planear cualquier otra cosa, y dejar el bazar de los martes para la compra grande de productos frescos, si tu estancia coincide con ese día.

@@ -25,12 +25,12 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: The New Year's Tree Lighting and Independence Square Celebrations in Tashkent take place in late December 2026 at Independence Square (Mustaqillik Maydoni), where the city's main holiday tree is lit. A week of nightly light shows and seasonal music follows. The square is a public space reached from Mustaqillik Maydoni metro station, and the facts we hold name no ticketed entry.
+quickAnswer: The New Year's Tree Lighting and Independence Square Celebrations in Tashkent take place in late December 2026 at Independence Square (Mustaqillik Maydoni), where the city's main holiday tree is lit. A week of nightly light shows and seasonal music follows. The square is a public space reached from Mustaqillik Maydoni metro station, and this guide lists no ticketed entry.
 faq:
   - q: When are the New Year's Tree Lighting and Independence Square Celebrations in Tashkent?
     a: The celebrations take place in late December 2026. The main tree is lit at Independence Square, and a week of nightly light shows and seasonal music follows.
   - q: Do I need a ticket to see the tree at Independence Square?
-    a: Independence Square is an open public space, and the facts we hold name no ticketing platform for the lighting. If a separate concert has a ticket, its own listing gives the price.
+    a: Independence Square is an open public space, and this guide lists no ticketing platform for the lighting. If a separate concert has a ticket, its own listing gives the price.
   - q: How do I get to Independence Square by metro?
     a: Take the Chilonzor line to Mustaqillik Maydoni station, which lets you out beside the square. From the Uzbekistan line, change at Alisher Navoi/Paxtakor.
   - q: What is the weather like for the December celebrations?
@@ -68,7 +68,7 @@ Paxtakor station, also on the Chilonzor line, connects to Alisher Navoi on the U
 
 ## Dates, tickets and what's actually known
 
-This edition takes place in late December 2026. The lighting opens the week, and nightly light shows and seasonal music follow. The facts we hold do not give a specific performance lineup, exact show times or a ticketing platform, so we don't list any here.
+This edition takes place in late December 2026. The lighting opens the week, and nightly light shows and seasonal music follow. This guide doesn't list the performance lineup, exact show times or a ticketing platform.
 
 Independence Square is an open public space that people walk through all year. A tree-lighting there works as a city celebration you can join, not as a gated concert. If any separate ticketed concert is staged that week, its price and access appear on that concert's own listing.
 

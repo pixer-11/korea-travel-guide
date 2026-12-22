@@ -65,7 +65,7 @@ His repertoire mixes opera, pop and Kazakh folk. The songs international fans us
 - "Daididau", a Kazakh folk song he often sings in traditional dress
 - "Love of Tired Swans" and "Stranger"
 
-The full setlist for Jakarta is not part of what we know, so treat this as a guide to his catalogue, not a promise.
+Treat this as a guide to his catalogue, not a promise of the Jakarta setlist.
 
 ## GBK Basket Hall and the complex around it
 

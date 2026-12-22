@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-skryptonite-tashkent-concert
-srcHash: '59e0e6c3d8e6'
+srcHash: '6c96e4950ce3'
 title: 'Concierto de Skryptonite en Taskent: fechas, entradas y recinto (Taskent)'
 description: El rapero kazajo Skryptonite ofrece en Taskent un concierto en solitario en el Humo Arena, con fecha del 27 de febrero de 2027.
 quickAnswer: El rapero kazajo Skryptonite ofrece en Taskent un concierto en solitario en el Humo Arena, con fecha del 27 de febrero de 2027. Los precios de las localidades, la hora de apertura de puertas y el plano del recinto figuran en la página de venta del promotor y en la taquilla del pabellón. La mayoría del público llega en taxi de Yandex Go y va bien abrigada, como corresponde a una fría noche de febrero.
@@ -52,7 +52,7 @@ El otro gran medio de transporte de la ciudad es el metro de Taskent, célebre p
 
 ## Entradas, apertura de puertas y localidades
 
-En esta guía no figuran ni precios ni hora de inicio, porque ninguno de los dos datos estaba disponible. Los precios de las localidades, el plano del recinto y la hora de apertura de puertas aparecen en la página de venta del promotor y en la taquilla del Humo Arena, donde también se publican las posibles restricciones de edad.
+En esta guía no figuran ni precios ni hora de inicio. Los precios de las localidades, el plano del recinto y la hora de apertura de puertas aparecen en la página de venta del promotor y en la taquilla del Humo Arena, donde también se publican las posibles restricciones de edad.
 
 Conviene que los visitantes extranjeros sepan que las webs locales de venta de entradas suelen aceptar con más facilidad las tarjetas bancarias uzbekas (Uzcard y Humo) que las Visa o Mastercard extranjeras. A muchos viajeros les resulta más sencillo comprar en persona en la taquilla. El acceso se realiza escaneando un código, por lo que la entrada debe llevarse impresa o guardada en el móvil.
 

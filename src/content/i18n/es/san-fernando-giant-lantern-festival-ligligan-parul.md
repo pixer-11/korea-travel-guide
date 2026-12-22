@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-fernando-giant-lantern-festival-ligligan-parul
-srcHash: 'f06efea0c556'
+srcHash: 'e3e43ccaef35'
 title: 'Festival de los Faroles Gigantes (Ligligan Parul): fechas, entradas y sede (San Fernando)'
 description: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga.
 quickAnswer: La noche del concurso de la 118.ª edición del Festival de los Faroles Gigantes (Ligligan Parul), en San Fernando (Pampanga), es el sábado 19 de diciembre de 2026, en Robinsons Starmills Pampanga. La exposición de faroles gigantes abarca del 19 de diciembre de 2026 al 1 de enero de 2027, de modo que quien no pueda asistir al concurso tiene ocasión de contemplarlos durante las fiestas.
@@ -35,7 +35,7 @@ La exposición de faroles gigantes abarca del 19 de diciembre de 2026 al 1 de en
 - **Noche del concurso, 19 de diciembre:** los faroles se iluminan uno tras otro ante el jurado y con todo el público presente.
 - **La quincena de exposición:** los faroles terminados permanecen expuestos hasta el día de Año Nuevo, por lo general con un ambiente más pausado.
 
-El festival lo organiza el Gobierno municipal de San Fernando. De su oficina de turismo dependen el acceso al recinto, la venta de entradas, si la hay, y el programa de cada edición. Esta guía no indica ningún precio porque para esta edición no se ha facilitado ninguno.
+El festival lo organiza el Gobierno municipal de San Fernando. De su oficina de turismo dependen el acceso al recinto, la venta de entradas, si la hay, y el programa de cada edición. Esta guía no indica ningún precio.
 
 ## Cómo un rotor hace bailar una estrella
 

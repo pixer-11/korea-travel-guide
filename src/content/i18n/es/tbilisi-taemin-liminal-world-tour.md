@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-taemin-liminal-world-tour
-srcHash: 'cc1b9c73af22'
+srcHash: 'e7eb813c8a0f'
 title: 'Taemin LiMiNal World Tour: fechas, entradas y recinto (Tiflis)'
 description: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis, el pabellón cubierto de la época soviética.
 quickAnswer: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis (Tbilisi Sports Palace), el pabellón cubierto que la ciudad heredó de la época soviética. Las entradas, el plano de asientos y el horario de apertura de puertas figuran en los canales oficiales del organizador de la gira y en el vendedor autorizado. Esta guía no incluye precios ni horarios de actuación.
@@ -32,7 +32,7 @@ LiMiNal World Tour es su gira en solitario. El título evoca los estados interme
 
 ## Entradas, asientos y dónde consultar los detalles
 
-El plano de asientos de Tiflis, las categorías de entradas y el horario de apertura de puertas figuran en los canales oficiales de la gira y en el vendedor autorizado. Aquí no aparece ninguna cifra porque no se ha facilitado ninguna, y cualquier número publicado en esta página sería una conjetura.
+El plano de asientos de Tiflis, las categorías de entradas y el horario de apertura de puertas figuran en los canales oficiales de la gira y en el vendedor autorizado. Aquí no aparece ninguna cifra.
 
 En los conciertos de K-pop en pabellones como este se repiten algunas pautas:
 

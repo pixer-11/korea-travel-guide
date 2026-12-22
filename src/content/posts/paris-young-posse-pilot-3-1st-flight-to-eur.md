@@ -55,7 +55,7 @@ Here are the core facts in one place:
 - **Tour:** PILOT 3: 1st Flight to EUR, the group's first European run
 - **Tickets:** the organiser publishes ticket links and door details on its official site
 
-No prices or door times appear in this guide, because none were supplied to us. The ticket page and the venue are the sources for those. Paris shows like this commonly use e-tickets scanned at the door, so fans usually carry a charged phone and a photo ID matching the booking name.
+No prices or door times appear in this guide. The ticket page and the venue are the sources for those. Paris shows like this commonly use e-tickets scanned at the door, so fans usually carry a charged phone and a photo ID matching the booking name.
 
 ## Inside the Casino de Paris
 

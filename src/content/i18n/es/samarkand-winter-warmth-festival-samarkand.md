@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-winter-warmth-festival-samarkand
-srcHash: '4598b4f9ddd6'
+srcHash: 'a3fcd6ddc42c'
 title: 'Festival Calor de Invierno de Samarcanda: fechas, entradas y lugar'
 description: La edición de 2026 del Festival Calor de Invierno de Samarcanda corresponde a diciembre de 2026, junto a la plaza de Registán, en el casco antiguo de la ciudad.
 quickAnswer: La edición de 2026 del Festival Calor de Invierno (Winter Warmth Festival) de Samarcanda corresponde a diciembre de 2026, y su escenario son los alrededores de la plaza de Registán, en el casco antiguo de la ciudad. Las fechas concretas varían de un año a otro. Se trata de un festival gastronómico de temporada dedicado a la shurpa, los manty y los kebabs, que se monta cada diciembre haga el tiempo que haga.
@@ -28,7 +28,7 @@ La carta del festival es breve: shurpa, manty y kebabs, los platos a los que rec
 
 Esta edición corresponde a diciembre de 2026. El festival vuelve cada diciembre, pero sus días cambian de un año a otro, así que ninguna fecha se repite de una edición a la siguiente.
 
-El escenario son los alrededores de la plaza de Registán, antiguo centro ceremonial de Samarcanda. Nuestra ficha no recoge información sobre entradas, acceso ni horarios, por lo que esta guía no incluye esos datos. La moneda de Uzbekistán es el som. Aunque el pago con tarjeta se ha extendido por la ciudad, en los puestos de comida el efectivo sigue siendo importante.
+El escenario son los alrededores de la plaza de Registán, antiguo centro ceremonial de Samarcanda. Esta guía no incluye información sobre entradas, acceso ni horarios. La moneda de Uzbekistán es el som. Aunque el pago con tarjeta se ha extendido por la ciudad, en los puestos de comida el efectivo sigue siendo importante.
 
 ## Qué llena los cuencos
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-joji-live
-srcHash: 'e72704365179'
+srcHash: 'af6a1d7221f1'
 title: 'Joji en directo: fechas, entradas y recinto (Auckland)'
 description: El 19 de noviembre de 2026, Joji actuará en el Spark Arena de Auckland con Tommy Richman como telonero.
 quickAnswer: El 19 de noviembre de 2026, Joji actuará en el Spark Arena de Auckland con Tommy Richman como telonero. El recinto se encuentra en Mahuhu Crescent, en el límite oriental del centro de la ciudad, a unos diez minutos a pie de Britomart. Por eso la mayoría del público prefiere llegar en tren, ferri o autobús antes que en coche.
@@ -34,7 +34,7 @@ Entre las canciones que el público suele esperar figuran:
 - **«Sanctuary»** y **«Run»**, de *Nectar* (2020)
 - **«Glimpse of Us»**, la balada de piano de 2022 incluida en *Smithereens*, que se convirtió en su mayor éxito
 
-No disponemos del repertorio de esta noche, de modo que conviene tomar esta lista como un repaso a su discografía y no como una promesa. Lo previsible es un público que se sabe de memoria hasta la última palabra de los temas más íntimos. Buena parte de la magia de un concierto de Joji está en oír a todo un pabellón devolverle al escenario una balada de piano.
+Esta guía no recoge el repertorio de esta noche, de modo que conviene tomar esta lista como un repaso a su discografía y no como una promesa. Lo previsible es un público que se sabe de memoria hasta la última palabra de los temas más íntimos. Buena parte de la magia de un concierto de Joji está en oír a todo un pabellón devolverle al escenario una balada de piano.
 
 Tommy Richman se dio a conocer en 2024 con «Million Dollar Baby», un tema cargado de falsete que ese año arrasó en los vídeos cortos. Su actuación abre la noche.
 

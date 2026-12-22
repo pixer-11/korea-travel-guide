@@ -52,7 +52,7 @@ Each of the three distances suits a different runner:
 - **5km:** for casual runners, and many club members run it with friends.
 - **1km:** a short run that families usually use for children and first-timers.
 
-Registration, race kits, start times and fees all come from the organiser, Racing Club. The guide gives no figures for any of them because none are listed in our facts.
+Registration, race kits, start times and fees all come from the organiser, Racing Club. The guide gives no figures for any of them.
 
 December is early summer in the Southern Hemisphere, and Buenos Aires mornings can already be warm and humid. Runners from the area usually treat hydration as part of the race plan.
 

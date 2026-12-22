@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-artigiano-in-fiera
-srcHash: 'edfb25fa0765'
+srcHash: '8bda1dacbe57'
 title: 'Artigiano in Fiera: fechas, entradas y recinto (Milán)'
 description: Las fechas de Artigiano in Fiera 2026 son del 5 al 13 de diciembre. La feria ocupa Fieramilano Rho-Pero, el recinto ferial del extremo noroeste de Milán, al que se llega con la línea 1 (roja) del metro hasta Rho Fieramilano.
 quickAnswer: Las fechas de Artigiano in Fiera 2026 son del 5 al 13 de diciembre. La sede es Fieramilano Rho-Pero, el recinto ferial situado en el extremo noroeste de Milán, al que se llega en la línea 1 (roja) del metro hasta Rho Fieramilano. Se trata de una enorme feria de artesanía, con productos hechos a mano por expositores de todo el mundo, y la mayoría de los visitantes le dedica el día entero. La web oficial de la feria publica las entradas y los horarios.
@@ -32,7 +32,7 @@ Estos son los datos básicos.
 - **Recinto:** Fieramilano Rho-Pero, en Rho, en el extremo noroeste de Milán.
 - **Entradas y horarios:** la web oficial de la feria publica la información sobre entradas y el horario de cada día.
 
-En esta guía no figuran precios ni horarios porque no se nos facilitaron. La lista de expositores y los planos de los pabellones también están en la web oficial. En las grandes ferias italianas, el horario suele variar entre los días laborables y el fin de semana.
+En esta guía no figuran precios ni horarios. La lista de expositores y los planos de los pabellones también están en la web oficial. En las grandes ferias italianas, el horario suele variar entre los días laborables y el fin de semana.
 
 ## En la línea roja hasta Rho Fieramilano
 

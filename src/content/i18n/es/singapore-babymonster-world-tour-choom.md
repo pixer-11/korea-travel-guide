@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-babymonster-world-tour-choom
-srcHash: '81f5c037e4cb'
+srcHash: '92bdae529ecf'
 title: 'BABYMONSTER World Tour [CHOOM] en Singapur: fechas, entradas y recinto'
 description: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026.
 quickAnswer: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026. El pabellón forma parte del complejo deportivo Singapore Sports Hub y se llega a pie en pocos minutos desde la estación Stadium del metro (MRT), en la línea Circle. Las noches de concierto, la mayor parte del público acude en tren.
@@ -38,7 +38,7 @@ BABYMONSTER es un grupo femenino de YG Entertainment formado por siete integrant
 
 El grupo debutó oficialmente a finales de 2023, y sus seguidores se hacen llamar MONSTIEZ.
 
-En coreano, *choom* (춤) significa sencillamente «baile», lo que deja claro en torno a qué gira todo el espectáculo. Según la información de la que disponemos, los conciertos de Singapur no contaron con teloneros. Tampoco conocemos el repertorio ni los horarios del escenario, de modo que hemos preferido omitirlos antes que especular.
+En coreano, *choom* (춤) significa sencillamente «baile», lo que deja claro en torno a qué gira todo el espectáculo. Esta guía no menciona teloneros para los conciertos de Singapur. Tampoco recoge el repertorio ni los horarios del escenario.
 
 ## Dónde consultar fechas y entradas
 

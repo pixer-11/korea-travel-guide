@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: seoul-gummy-tour-concert-2026-love
-srcHash: '8afc36cd3bb0'
+srcHash: 'b58660ccfa8d'
 title: 'GUMMY Tour Concert 2026: Love｜ソウル公演の日程・チケット・会場'
 description: 'GUMMY Tour Concert 2026: Loveのソウル公演は、2026年12月12日〜13日に奨忠体育館（Jangchung Arena）が会場です。'
 quickAnswer: 'GUMMY Tour Concert 2026: Loveのソウル公演は、2026年12月12日〜13日の2日間で、会場は奨忠体育館（Jangchung Arena）です。体育館は中区の奨忠洞（Jangchung-dong）にあり、地下鉄3号線の東大入口駅（Dongguk University Station）から歩いてすぐです。韓国を代表するR&B・バラード歌手の歌声を、スタジアムではなく中規模の屋内ホールで聴ける2夜です。'
@@ -82,4 +82,4 @@ GUMMYのような歌手にとって、この近さこそが大切です。スタ
 
 人気の韓国コンサートでは公式ルート以外での転売が多く、詐欺も少なくありません。ファンは基本的に公式販売元からしか購入しません。
 
-開演時間と料金は、確認済みの情報に含まれていなかったため、ここには載せていません。どちらも各公演の公式チケットページに掲載されています。
+開演時間と料金は、ここには載せていません。どちらも各公演の公式チケットページに掲載されています。

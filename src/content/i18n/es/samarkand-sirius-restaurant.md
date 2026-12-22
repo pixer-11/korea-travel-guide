@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-sirius-restaurant
-srcHash: '2a3ebac435c0'
+srcHash: '7c5126a2525e'
 title: 'Restaurante Sirius: guía de viaje de Samarcanda'
 description: El restaurante Sirius de Samarcanda (Uzbekistán) es un local nuevo que está ganando fama. Le contamos qué es, dónde se encuentra y cómo visitarlo.
 quickAnswer: El restaurante Sirius ocupa una azotea de Samarcanda y, desde su apertura, se ha forjado con rapidez una sólida reputación gracias sobre todo a su personal que habla inglés y al ambiente de su terraza. Todavía no hay datos publicados sobre cuál es el mejor momento para ir, así que conviene reservar con antelación y pedir mesa en la terraza para la puesta de sol. Al tratarse de un local nuevo, sus horarios aún pueden cambiar; antes de ir, confirme directamente con el restaurante el horario vigente y su política de reservas.
@@ -22,7 +22,7 @@ faq:
 
 Sirius es un restaurante reciente de Samarcanda cuyo eje no es un comedor a pie de calle, sino una terraza en la azotea. Pese a haber abierto hace poco, ya acumula una buena serie de reseñas positivas. Se trata de una rapidez poco habitual en una ciudad donde la mayoría de los restaurantes recomendados llevan funcionando una década o más.
 
-Según la información disponible, su atractivo no reside en un plato llamativo ni en la firma de un chef célebre. Lo que lo distingue es la suma de dos cosas: el marco de la terraza y un personal atento que se expresa en inglés con soltura. En Samarcanda esto tiene su importancia, ya que el idioma puede suponer un verdadero obstáculo para el visitante.
+Su atractivo no reside en un plato llamativo ni en la firma de un chef célebre. Lo que lo distingue es la suma de dos cosas: el marco de la terraza y un personal atento que se expresa en inglés con soltura. En Samarcanda esto tiene su importancia, ya que el idioma puede suponer un verdadero obstáculo para el visitante.
 
 ## La azotea y lo que realmente cabe esperar allí arriba
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-ieb-argentina-open-atp-buenos-aires
-srcHash: '264a66bea76d'
+srcHash: '1a5aeb269a61'
 title: 'IEB+ Argentina Open (ATP de Buenos Aires): fechas, entradas y sede (Buenos Aires)'
 description: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa en febrero de 2027 en el Buenos Aires Lawn Tennis Club, en Palermo. Su pista principal es el Estadio Guillermo Vilas.
 quickAnswer: El IEB+ Argentina Open (ATP de Buenos Aires) es un torneo ATP 250 sobre tierra batida que se disputa en febrero de 2027 en el Buenos Aires Lawn Tennis Club, en el barrio de Palermo. El Estadio Guillermo Vilas es su pista principal. Según diversas informaciones, la de 2027 es la última edición sobre tierra batida, ya que en 2028 el torneo pasa a pista dura. En la web oficial del torneo, la organización publica las fechas, el orden de juego y los enlaces para comprar entradas.
@@ -56,7 +56,7 @@ En los días de torneo cuesta mucho aparcar en la calle cerca del club, por lo q
 
 ## Entradas y sesiones
 
-En la web oficial del torneo, la organización publica los enlaces de venta de entradas y la información de cada sesión. Esta guía no incluye precios porque no se ha podido comprobar ninguno.
+En la web oficial del torneo, la organización publica los enlaces de venta de entradas y la información de cada sesión. Esta guía no incluye precios.
 
 Por lo general, el pase de acceso al recinto y las localidades del estadio se venden por separado. Las entradas más difíciles de conseguir son las de las finales del fin de semana. La fase previa y las primeras rondas suelen atraer a menos público, de modo que son los mejores días para ir de una pista exterior a otra.
 

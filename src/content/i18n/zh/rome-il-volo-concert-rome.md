@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: rome-il-volo-concert-rome
-srcHash: '8893760d5425'
+srcHash: '2aaeef8a9dc0'
 title: Il Volo罗马演唱会：日期、门票与场馆（罗马）
 description: Il Volo罗马演唱会的演出日期为2026年12月17日，场地是罗马EUR区的穹顶场馆罗马体育宫（Palazzo dello Sport）。
 quickAnswer: Il Volo罗马演唱会的演出日期为2026年12月17日，场地是罗马EUR区的穹顶场馆罗马体育宫（Palazzo dello Sport）。离场馆最近的是地铁B线EUR Palasport站。Il Volo官网上列有巡演日程，并附有各授权售票方的链接。
@@ -26,7 +26,7 @@ Il Volo由皮耶罗·巴罗内（Piero Barone）、伊尼亚齐奥·博斯凯托
 
 2015年，他们凭《Grande amore》夺得圣雷莫音乐节冠军，随后又以同一首歌在欧洲歌唱大赛中获得第三名。此后的作品包括向世界三大男高音致敬的专辑，以及一张演绎埃尼奥·莫里康内电影配乐的专辑。在罗马，台下观众对那些意大利经典曲目往往熟得一字不差，常常跟着全场合唱。
 
-这场演出的曲目顺序、暖场嘉宾和入场时间，我们手头没有确切信息，本文也不作猜测。
+本文不列出这场演出的曲目顺序、暖场嘉宾和入场时间。
 
 ## 走进罗马体育宫
 

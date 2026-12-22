@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: petaling-jaya-joji-solaris-asia-tour-kuala-lumpur
-srcHash: 'f96da9b9b58b'
+srcHash: '0f24b6d36f93'
 title: 'Joji Solaris Asia Tour Kuala Lumpur: fechas, entradas y recinto (Petaling Jaya)'
 description: La fecha del Joji Solaris Asia Tour Kuala Lumpur es el 2 de diciembre de 2026, en el Idea Live Arena de Petaling Jaya, la ciudad vecina de KL. Con ese concierto concluye la etapa de Asia-Pacífico de su gira SOLARIS 2026.
 quickAnswer: La fecha del Joji Solaris Asia Tour Kuala Lumpur es el 2 de diciembre de 2026, en el Idea Live Arena de Petaling Jaya, la ciudad vecina de KL. Con ese concierto concluye la etapa de Asia-Pacífico de su gira SOLARIS 2026. Como el día cae en miércoles, la mayoría de los seguidores cuenta con el tráfico de un día laborable y con las lluvias del monzón de diciembre, de modo que prefiere combinar el tren con Grab antes que ir en coche.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo suele llegar el público al recinto?
     a: La mayoría combina el tren con Grab. Tanto la línea LRT Kelana Jaya como la línea MRT Kajang comunican KL Sentral con PJ, y el último tramo suele hacerse en Grab. El tráfico de las tardes laborables en la Federal Highway y la LDP disuade a muchos de ir en coche.
   - q: ¿Qué canciones interpreta Joji?
-    a: Los datos disponibles no incluyen el repertorio. Entre sus canciones figuran «Slow Dancing in the Dark», del álbum Ballads 1, y «Glimpse of Us», de Smithereens. Sus conciertos son conocidos por las baladas íntimas que el público canta a coro.
+    a: Esta guía no recoge el repertorio. Entre sus canciones figuran «Slow Dancing in the Dark», del álbum Ballads 1, y «Glimpse of Us», de Smithereens. Sus conciertos son conocidos por las baladas íntimas que el público canta a coro.
   - q: ¿Qué tiempo hace a principios de diciembre?
     a: Diciembre es temporada del monzón del nordeste en el valle del Klang, y los aguaceros intensos al anochecer son frecuentes. Los asistentes suelen llevar un paraguas plegable o un impermeable ligero, y cuentan con que, si llueve a la salida, los vehículos de Grab tarden más en llegar.
 ---
@@ -41,7 +41,7 @@ Su discografía incluye:
 - **Nectar** (2020)
 - **Smithereens** (2022), donde figura «Glimpse of Us»
 
-Los datos disponibles no mencionan ni el repertorio ni el artista invitado, y esta guía no va a hacer conjeturas sobre ninguno de los dos. Lo que sí conocen quienes asistieron a sus giras anteriores es el ambiente: canciones lentas y melancólicas que miles de personas corean en voz baja, con los móviles en alto durante las grandes baladas.
+Esta guía no recoge ni el repertorio ni el artista invitado. Lo que sí conocen quienes asistieron a sus giras anteriores es el ambiente: canciones lentas y melancólicas que miles de personas corean en voz baja, con los móviles en alto durante las grandes baladas.
 
 ## El Idea Live Arena y Petaling Jaya
 
@@ -59,7 +59,7 @@ Dentro del valle del Klang, lo habitual es lo siguiente:
 - **Grab:** es la aplicación de transporte por excelencia en la zona, y la mayoría de los asistentes la utiliza para cubrir el último tramo entre la estación y el recinto.
 - **Coche:** es una opción, pero el tráfico de los días laborables y el aparcamiento en noches de concierto disuaden a muchos.
 
-Los datos disponibles no indican cuál es la estación más próxima al recinto. Lo normal es marcar el lugar en Google Maps o en Grab y dejar que la aplicación trace la ruta.
+Esta guía no indica cuál es la estación más próxima al recinto. Lo normal es marcar el lugar en Google Maps o en Grab y dejar que la aplicación trace la ruta.
 
 ## Colas, móviles y pago sin efectivo
 

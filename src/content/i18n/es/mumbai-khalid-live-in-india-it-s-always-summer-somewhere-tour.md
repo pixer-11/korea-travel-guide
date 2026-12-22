@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-khalid-live-in-india-it-s-always-summer-somewhere-tour
-srcHash: '9df807d50bb3'
+srcHash: '8339cf6c8e1b'
 title: 'Khalid en concierto en la India (It''s Always Summer Somewhere Tour): fechas, entradas y recinto en Bombay (Mumbai)'
 description: La gira It's Always Summer Somewhere Tour de Khalid llega a Bombay el jueves 17 de diciembre de 2026. El recinto, las entradas y el horario de apertura de puertas figuran en la información oficial del organizador de la gira.
 quickAnswer: La gira It's Always Summer Somewhere Tour de Khalid pasa por Bombay (Mumbai) el jueves 17 de diciembre de 2026. El recinto, las entradas y el horario de apertura de puertas figuran en la información oficial del organizador de la gira. Bombay es una de las tres ciudades indias del recorrido, junto con Delhi NCR y Bangalore (Bengaluru), todas en diciembre de 2026. Es la primera vez que Khalid sale de gira por la India.
@@ -34,7 +34,7 @@ Lo habitual es encontrarse con un público capaz de corear cada estribillo de me
 
 ## Fecha, entradas y dónde encontrar la información
 
-El concierto es el jueves 17 de diciembre de 2026. El organizador de la gira publica en sus canales oficiales el recinto de Bombay, el horario de apertura de puertas y los enlaces de venta de entradas. Solo en esa información aparecen los planos de localidades y las restricciones de edad. Como nuestros datos no recogen ningún telonero ni hora de inicio, esta guía no los menciona.
+El concierto es el jueves 17 de diciembre de 2026. El organizador de la gira publica en sus canales oficiales el recinto de Bombay, el horario de apertura de puertas y los enlaces de venta de entradas. Solo en esa información aparecen los planos de localidades y las restricciones de edad. Esta guía no menciona ningún telonero ni hora de inicio.
 
 Los grandes conciertos internacionales de Bombay suelen repartirse entre unos pocos recintos de gran tamaño:
 

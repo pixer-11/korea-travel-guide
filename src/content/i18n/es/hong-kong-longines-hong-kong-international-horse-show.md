@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hong-kong-longines-hong-kong-international-horse-show
-srcHash: '5624dd007fd3'
+srcHash: 'f30bfed204fb'
 title: 'Longines Hong Kong International Horse Show: fechas, entradas y sede (Hong Kong)'
-description: Las fechas de la edición de 2026 del Longines Hong Kong International Horse Show son del 30 de enero al 1 de febrero de 2026, en el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. Clarion Events, la organizadora, publica las entradas y el programa en clarionevents.com.
-quickAnswer: Las fechas de la edición de 2026 del Longines Hong Kong International Horse Show son del 30 de enero al 1 de febrero de 2026. La sede es el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, y la organizadora, Clarion Events, publica las entradas y el programa en clarionevents.com. Para llegar, lo más rápido es el Airport Express del MTR hasta la estación AsiaWorld-Expo, a una media hora de Central.
+description: Las fechas de la edición de 2027 del Longines Hong Kong International Horse Show son del 29 al 31 de enero de 2027, en el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. Las entradas se venden en HK Ticketing, Klook y 01Space.
+quickAnswer: Las fechas de la edición de 2027 del Longines Hong Kong International Horse Show son del 29 al 31 de enero de 2027. La sede es el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. Las entradas salieron a la venta el 18 de agosto de 2026 en HK Ticketing, el socio oficial de venta, y también en Klook y 01Space. Para llegar, lo más rápido es el Airport Express del MTR hasta la estación AsiaWorld-Expo, a una media hora de Central.
 faq:
   - q: ¿Cuándo es el Longines Hong Kong International Horse Show?
-    a: Las fechas de la edición de 2026 son del 30 de enero al 1 de febrero de 2026. Se trata de una cita anual, y la próxima edición está prevista hacia principios de 2027.
+    a: La edición de 2027 va del viernes 29 al domingo 31 de enero de 2027. Se trata de una cita anual, y esta es su tercera edición.
   - q: ¿Dónde es y cómo se llega?
     a: La sede es el AsiaWorld-Expo, contiguo al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. El Airport Express del MTR para en la estación AsiaWorld-Expo, una parada después de la del aeropuerto y a una media hora de la estación Hong Kong (Hong Kong Station), en Central.
   - q: ¿Dónde se publican las entradas y el programa?
-    a: Clarion Events, la empresa organizadora, publica en clarionevents.com los enlaces de venta, los precios y el programa de sesiones.
+    a: Las entradas salieron a la venta el 18 de agosto de 2026 en HK Ticketing, el socio oficial de venta, y también en Klook y 01Space. El programa se publica en la web del propio concurso, hongkonghorseshow.com.
   - q: ¿Qué puede esperar el espectador?
     a: Saltos ecuestres de nivel internacional sobre una pista de arena instalada dentro de los pabellones de exposiciones. El público guarda silencio mientras cada caballo recorre la pista y aplaude cuando termina. No se usa el flash, porque puede asustar a los animales.
   - q: ¿Qué más hay por la zona?
@@ -20,11 +20,11 @@ faq:
 
 ## Saltos ecuestres junto a la pista de aterrizaje
 
-Dentro de un pabellón de exposiciones se extiende una pista de arena: ese es el escenario. Las fechas del Longines Hong Kong International Horse Show en su edición de 2026 son del 30 de enero al 1 de febrero de 2026, y la sede es el AsiaWorld-Expo, un recinto de congresos situado en Chek Lap Kok, en el límite del Aeropuerto Internacional de Hong Kong.
+Dentro de un pabellón de exposiciones se extiende una pista de arena: ese es el escenario. Las fechas del Longines Hong Kong International Horse Show en su edición de 2027 son del 29 al 31 de enero de 2027, y la sede es el AsiaWorld-Expo, un recinto de congresos situado en Chek Lap Kok, en el límite del Aeropuerto Internacional de Hong Kong.
 
 La organización corre a cargo de Clarion Events, y el patrocinador principal es Longines, la relojera suiza con una larga trayectoria como cronometradora de la hípica.
 
-La disciplina en liza es el salto de obstáculos internacional. Contra el reloj, cada jinete conduce a su caballo por un recorrido de vallas de colores, y suma faltas por cada barra derribada y por cada rehúse. Es una cita anual, y la próxima edición está prevista hacia principios de 2027.
+La disciplina en liza es el salto de obstáculos internacional. Contra el reloj, cada jinete conduce a su caballo por un recorrido de vallas de colores, y suma faltas por cada barra derribada y por cada rehúse. Es una cita anual, y la de 2027 es su tercera edición.
 
 ## En el Airport Express hasta el recinto
 
@@ -47,7 +47,7 @@ Nada tiene que ver el público de una prueba de saltos con el de un partido de f
 
 ## Entradas, programa y el resto de Lantau
 
-En clarionevents.com, Clarion Events publica los enlaces de venta de entradas y el programa de sesiones, junto con los precios.
+Las entradas salieron a la venta el 18 de agosto de 2026. HK Ticketing es el socio oficial de venta, y también las venden Klook y 01Space. El programa se publica en la web del propio concurso, hongkonghorseshow.com.
 
 El concurso se desarrolla en la isla de Lantau, y buena parte de ella queda a mano desde el AsiaWorld-Expo:
 

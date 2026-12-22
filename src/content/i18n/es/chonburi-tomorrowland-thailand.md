@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chonburi-tomorrowland-thailand
-srcHash: '6bc8dab990b9'
+srcHash: 'b09c94d7a706'
 title: 'Tomorrowland Tailandia: fechas, entradas y recinto (Chonburi)'
 description: Las fechas de Tomorrowland Tailandia 2026 son del 11 al 13 de diciembre. El escenario es Wisdom Valley, un recinto construido expresamente para eventos en Chonburi, a unas dos horas al sur de Bangkok.
 quickAnswer: Las fechas de Tomorrowland Tailandia 2026 son del 11 al 13 de diciembre. El escenario es Wisdom Valley, un recinto construido expresamente para eventos en Chonburi, a unas dos horas al sur de Bangkok. Es la primera edición completa en Asia del festival belga. Las entradas, el cartel y los paquetes de viaje de la edición de 2026 los publica el organizador en la web oficial de Tomorrowland.
@@ -28,7 +28,7 @@ Es la primera vez que la marca desembarca en Asia con un formato completo. Hasta
 
 El festival nació en Boom en 2005 de la mano de los hermanos Manu y Michiel Beers. Su fama descansa sobre dos pilares: unos carteles de música electrónica de primer nivel y una escenografía que recuerda a los decorados teatrales. Cada año, los escenarios principales giran en torno a un relato distinto. Al festival acuden asistentes de más de cien países.
 
-La edición tailandesa se apoya en esa reputación. Cabe esperar un festival que cuida el diseño tanto como a sus cabezas de cartel, con un público dispuesto a viajar para vivirlo. Como no disponemos ni del cartel ni de la lista de escenarios de Tailandia, aquí no publicamos ninguno de los dos.
+La edición tailandesa se apoya en esa reputación. Cabe esperar un festival que cuida el diseño tanto como a sus cabezas de cartel, con un público dispuesto a viajar para vivirlo. Aquí no publicamos ni el cartel ni la lista de escenarios de Tailandia.
 
 ## Entradas, fechas y dónde encontrar la información
 

@@ -67,7 +67,7 @@ Many visitors base themselves in District 1, around Nguyễn Huệ Walking Stree
 
 December falls in the dry season. Rain is rare and the evenings stay warm without the heavy afternoon downpours of the wet months. Outdoor stages and night activities make sense at this time of year, and much of the city's social life runs after sunset.
 
-The facts available here give no prices or ticketing system. Programmes like this usually mix free public events with some paid activities. Programme and ticket details sit with the Ho Chi Minh City Department of Tourism, the city authority behind Tourism Week. Wherever an activity charges, the price is posted with that event.
+This guide lists no prices or ticketing system. Programmes like this usually mix free public events with some paid activities. Programme and ticket details sit with the Ho Chi Minh City Department of Tourism, the city authority behind Tourism Week. Wherever an activity charges, the price is posted with that event.
 
 ## Moving through Saigon during the fest
 

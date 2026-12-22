@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-saikindo
-srcHash: 'ddcd46f3e305'
+srcHash: '1114340b83d6'
 title: 'Saikindō: guía de viaje de Abu Dabi'
 description: En el interior del Four Seasons Hotel Abu Dhabi, en la isla de Al Maryah, acaba de abrir Saikindō, un bar de escucha de inspiración japonesa que combina un equipo de sonido para vinilos y cócteles de temática musical con un íntimo comedor de robata.
 quickAnswer: En el interior del Four Seasons Hotel Abu Dhabi, en la isla de Al Maryah, acaba de abrir Saikindō, un bar de escucha de inspiración japonesa que combina un equipo de sonido para vinilos y cócteles de temática musical con un íntimo comedor de robata. Es ideal para una cena tardía o para tomar algo después de cenar. Como la apertura es muy reciente, conviene confirmar el horario y reservar antes del viaje.
@@ -30,7 +30,7 @@ Un bar de escucha no es una discoteca. Aquí el protagonista es el equipo de son
 
 Eso determina el desarrollo de la velada. La gente acude para conversar en voz baja, saborear una bebida bien elaborada y dejar que un disco suene hasta el final. Quien busque una pista de baile se ha equivocado de sitio. En cambio, es el lugar idóneo para tomar una copa mientras se escucha de verdad la música.
 
-La carta de cócteles juega con la temática musical. No hemos tenido acceso a ella, así que le recomendamos pedir al bartender que se la explique. En un bar de este tipo, esa conversación forma parte de la experiencia.
+La carta de cócteles juega con la temática musical. Esta guía no la detalla, así que le recomendamos pedir al bartender que se la explique. En un bar de este tipo, esa conversación forma parte de la experiencia.
 
 ## Cena en la robata
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: mexico-city-xg-world-tour-the-core
-srcHash: '99501dfc896f'
+srcHash: 'fd1e0a212718'
 title: '「XG World Tour: The Core」メキシコシティ公演：日程・チケット・会場ガイド'
 description: '「XG World Tour: The Core」メキシコシティ公演は、2026年11月22日（日）にアスカポツァルコ区のアレナCDMXで行われる予定でした。ツアー北米公演の最終日にあたる公演でした。'
 quickAnswer: '「XG World Tour: The Core」メキシコシティ公演の日程は2026年11月22日（日）で、会場はアスカポツァルコ（Azcapotzalco）区のアレナCDMX（Arena CDMX）でした。ツアー北米公演の締めくくりとなる公演でした。アレナはメトロ6号線フェレリア／アレナ・シウダー・デ・メヒコ（Ferrería/Arena Ciudad de México）駅のすぐそばにあります。チケットのリンクは主催者が公式サイトで公開していました。'
@@ -32,7 +32,7 @@ XGはジュリン、チサ、ヒナタ、ジュリア、マヤ、ハーヴィー
 - **会場：** アレナCDMX（メキシコシティ、アスカポツァルコ区）
 - **チケット：** 主催者が公式サイトでチケットのリンクを公開していました
 
-料金、開場時間、セットリストについては情報の提供がなかったため、本ガイドでは掲載していません。XGの楽曲には「Shooting Star」「Left Right」「Woke Up」「Mascara」などがあります。ただ、当日どの曲が披露されるのかは、制作関係者以外には知られていませんでした。
+料金、開場時間、セットリストは、本ガイドでは掲載していません。XGの楽曲には「Shooting Star」「Left Right」「Woke Up」「Mascara」などがあります。ただ、当日どの曲が披露されるのかは、制作関係者以外には知られていませんでした。
 
 ## アレナCDMXとアレナ・メヒコは別の会場
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-babymonster-world-tour-choom
-srcHash: '81f5c037e4cb'
+srcHash: '92bdae529ecf'
 title: BABYMONSTER世界巡演[CHOOM]新加坡站：日期、门票与场馆
 description: BABYMONSTER世界巡演[CHOOM]新加坡站共两晚，日程为2026年11月28日至29日，场馆是加冷（Kallang）的新加坡室内体育馆。
 quickAnswer: BABYMONSTER世界巡演[CHOOM]新加坡站共两晚，日程为2026年11月28日至29日，场馆是加冷（Kallang）的新加坡室内体育馆（Singapore Indoor Stadium）。场馆位于新加坡体育城（Singapore Sports Hub）内，从环线体育场地铁站（Stadium MRT）步行过去很近。演出当晚，大多数观众都是乘地铁往返的。
@@ -38,7 +38,7 @@ BABYMONSTER是YG娱乐旗下的七人女团，成员为：
 
 她们于2023年末正式出道，粉丝名为MONSTIEZ。
 
-*Choom*在韩语里就是“跳舞”的意思，这场巡演的核心是什么，从名字便一目了然。根据我们掌握的信息，新加坡场没有安排助演嘉宾。歌单和演出时间并不在我们掌握的资料之中，与其凭空猜测，我们选择不写。
+*Choom*在韩语里就是“跳舞”的意思，这场巡演的核心是什么，从名字便一目了然。本文没有列出新加坡场的助演嘉宾。歌单和演出时间也没有写入。
 
 ## 日期与门票信息
 

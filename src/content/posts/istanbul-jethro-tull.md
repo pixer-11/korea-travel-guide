@@ -54,7 +54,7 @@ The songs most fans come for are the older ones:
 - Passages from *Thick as a Brick* (1972), originally one album-length piece
 - "Living in the Past" and "Bourrée"
 
-The Istanbul date is November 14, 2026. The setlist and the touring musicians for this show are not part of what we know, so this guide doesn't name them.
+The Istanbul date is November 14, 2026. This guide doesn't list the setlist or the touring musicians for this show.
 
 ## Inside Zorlu PSM's Turkcell Stage
 

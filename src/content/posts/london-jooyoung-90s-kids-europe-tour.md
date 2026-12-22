@@ -88,6 +88,6 @@ Hoxton Square and the streets running down to Old Street are full of pubs and ba
 
 ## Where London sits on the tour
 
-London is one stop on the "90s Kids" Europe Tour, which takes Jooyoung across several European cities. Ticket sales, door times and any age policy for the Courtyard Theatre show belong to the tour's promoter and the venue. This guide gives no times or prices because none were supplied.
+London is one stop on the "90s Kids" Europe Tour, which takes Jooyoung across several European cities. Ticket sales, door times and any age policy for the Courtyard Theatre show belong to the tour's promoter and the venue. This guide gives no times or prices.
 
 The setting is what makes the London date different. Jooyoung's music is meant for headphones at 2am, and a fringe theatre in Hoxton is about as close as live music gets to that.

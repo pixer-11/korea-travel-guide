@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-queens-of-the-stone-age-auckland
-srcHash: 'ddcbf9bbfe0f'
+srcHash: '6857efc81458'
 title: 石器时代女王乐队奥克兰演唱会：日期、门票与场馆（奥克兰）
 description: 石器时代女王乐队（Queens of the Stone Age）奥克兰站演出日期为2026年12月20日（星期日）晚，地点为Spark Arena。
 quickAnswer: 石器时代女王乐队（Queens of the Stone Age）奥克兰站演出日期为2026年12月20日（星期日）晚，地点为Spark Arena。场馆位于奥克兰中央商务区东缘的帕奈尔（Parnell），地址为Mahuhu Crescent，从布里托马特（Britomart）铁路及公交枢纽步行过去约10分钟。Spark Arena官网列有场馆的全部活动，并注明每场演出的票务合作方。
@@ -29,7 +29,7 @@ faq:
 - 《Little Sister》
 - 《Make It Wit Chu》
 
-曲目单、暖场嘉宾和开门时间都不在我们掌握的信息之内，因此本文不作揣测。
+本文不列出曲目单、暖场嘉宾和开门时间。
 
 ## 走进Spark Arena
 

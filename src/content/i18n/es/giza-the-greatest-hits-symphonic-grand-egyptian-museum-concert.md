@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-the-greatest-hits-symphonic-grand-egyptian-museum-concert
-srcHash: '60fb1acc2c09'
+srcHash: '4fd1b2e77a29'
 title: 'The Greatest Hits Symphonic en el Gran Museo Egipcio: fechas, entradas y recinto (Guiza)'
 description: La fecha del concierto The Greatest Hits Symphonic en el Gran Museo Egipcio (Grand Egyptian Museum) es el viernes 11 de diciembre de 2026, en Guiza, a unos 2 km de las pirámides.
 quickAnswer: La fecha del concierto The Greatest Hits Symphonic en el Gran Museo Egipcio (Grand Egyptian Museum) es el viernes 11 de diciembre de 2026. El museo se encuentra en Guiza, a unos 2 km de las pirámides. En el programa, una orquesta en directo interpreta canciones de películas y de musicales. Las fechas y los enlaces de venta de entradas figuran en la web oficial del organizador.
@@ -22,7 +22,7 @@ faq:
 
 La fecha de The Greatest Hits Symphonic es el viernes 11 de diciembre de 2026, en el Gran Museo Egipcio (Grand Egyptian Museum) de Guiza. Sobre el escenario, una orquesta en directo interpreta canciones de películas y de musicales, melodías que buena parte del público es capaz de tararear de memoria.
 
-Las fechas y los enlaces de venta de entradas aparecen en la web oficial del organizador. Esta guía se limita a lo que respaldan los datos: la fecha, el edificio y los aspectos prácticos de una noche en el extremo occidental de El Cairo.
+Las fechas y los enlaces de venta de entradas aparecen en la web oficial del organizador. Esta guía se centra en la fecha, el edificio y los aspectos prácticos de una noche en el extremo occidental de El Cairo.
 
 ## Un recinto al borde de la meseta
 

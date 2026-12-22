@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: '4a861178e870'
+srcHash: 'd7544719c14d'
 title: TXT 2027世界巡演“STEAL THE WIND”雅加达站：日期、门票与场馆（雅加达）
 description: TXT 2027世界巡演“STEAL THE WIND”雅加达站仅一场，日期为2027年3月20日（星期六），场馆是位于北雅加达安佐尔（Ancol）的Beach City International Stadium（BCIS）。
 quickAnswer: TXT 2027世界巡演“STEAL THE WIND”雅加达站仅一场，日期为2027年3月20日（星期六），场馆是位于北雅加达安佐尔（Ancol）的Beach City International Stadium（BCIS）。本场主办方为iME Indonesia，该场次的购票链接和座位图均在其官方渠道发布。大多数歌迷前往安佐尔时会选择Grab或Gojek，也有人搭乘TransJakarta 5号走廊线，在终点站安佐尔下车。

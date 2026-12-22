@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-skate-berlin-international-figure-skating
-srcHash: '6656dd55c596'
+srcHash: 'b9cb42227bcd'
 title: 'Skate Berlin International (patinaje artístico): fechas, entradas y sede (Berlín)'
 description: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27.
 quickAnswer: Las fechas de Skate Berlin International (patinaje artístico) son del 9 al 13 de febrero de 2027, en Berlín (Alemania), dentro de la temporada internacional de patinaje artístico 2026–27. La sede, el programa y los enlaces de venta de entradas figuran en los canales oficiales del organizador. Lo habitual entre el público es reservar una jornada completa de competición en la pista y abrigarse bien, porque tanto el pabellón como la ciudad son fríos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es Skate Berlin International 2027?
     a: Las fechas son del 9 al 13 de febrero de 2027, en Berlín (Alemania). La competición forma parte del calendario de la temporada de patinaje artístico 2026–27.
   - q: ¿En qué pista se disputa Skate Berlin?
-    a: Los datos verificados indican la ciudad, pero no la pista. Los canales oficiales del organizador recogen la sede junto con el programa y los enlaces de venta de entradas. Todas las pistas de hielo de Berlín cuentan con acceso en transporte público.
+    a: Esta guía indica la ciudad, pero no la pista. Los canales oficiales del organizador recogen la sede junto con el programa y los enlaces de venta de entradas. Todas las pistas de hielo de Berlín cuentan con acceso en transporte público.
   - q: ¿Cuánto tiempo conviene dedicar a la competición?
     a: La mayoría del público no asiste a los cinco días, sino que elige algunas sesiones. Suelen ser los programas libres y las danzas libres, en los que se decide la clasificación final. Contando los calentamientos y las pausas para repasar el hielo, una sola sesión puede prolongarse varias horas.
   - q: ¿Qué ropa llevar para ver patinaje artístico en Berlín en febrero?
@@ -34,7 +34,7 @@ Las notas aparecen en el marcador del pabellón. Se dividen en dos partes: una p
 
 ## Sede y entradas
 
-Los datos verificados recogen la ciudad y las fechas, pero no la pista concreta. La sede, el programa sesión por sesión y los enlaces de venta de entradas están en los canales oficiales del organizador. Allí figura también cualquier información sobre abonos de día o entradas para sesiones sueltas.
+Esta guía recoge la ciudad y las fechas, pero no la pista concreta. La sede, el programa sesión por sesión y los enlaces de venta de entradas están en los canales oficiales del organizador. Allí figura también cualquier información sobre abonos de día o entradas para sesiones sueltas.
 
 Berlín cuenta con varias pistas de hielo consolidadas, repartidas por distritos que van de Wedding a Hohenschönhausen. Sea cual sea la sede, la red de transporte público de la ciudad llega hasta ella, de modo que rara vez hace falta coche.
 

@@ -54,7 +54,7 @@ These are the essentials:
 - **What happens:** an annual ice-climbing festival on the waterfall itself
 - **Season:** the festival opens Mongolia's winter festival season, which runs from early December to March
 
-Entry and ticket arrangements come from the festival organiser. This guide does not carry prices or start times, because none are given in our facts. Many visitors come as part of an organised winter tour, and the operator handles transport, lodging and festival access as one package.
+Entry and ticket arrangements come from the festival organiser. This guide does not carry prices or start times. Many visitors come as part of an organised winter tour, and the operator handles transport, lodging and festival access as one package.
 
 ## The gorge and the climb
 

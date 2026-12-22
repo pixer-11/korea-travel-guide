@@ -4,7 +4,7 @@ slug: singapore-post-malone-big-ass-world-tour
 srcHash: '6cefa6e529ae'
 title: Post Malone“BIG ASS”世界巡演须知（新加坡站）
 description: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，Don Toliver担任暖场嘉宾。
-quickAnswer: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，由Don Toliver担任暖场嘉宾。继2023年新加坡一级方程式大奖赛（F1 Singapore Grand Prix）演唱会周末的嘉宾表演之后，这场演出被宣传为他在新加坡首次真正意义上的个人headline演出。加冷（Kallang）／体育场一带可通过环线（Circle Line）体育场站（Stadium MRT）抵达，门票当时通过新加坡Ticketmaster和新加坡体育城（Singapore Sports Hub）官网发售。
+quickAnswer: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，由Don Toliver担任暖场嘉宾。继2023年新加坡一级方程式大奖赛（F1 Singapore Grand Prix）演唱会周末的嘉宾表演之后，这场演出被宣传为他在新加坡首次真正意义上的个人专场演出。加冷（Kallang）／体育场一带可通过环线（Circle Line）体育场站（Stadium MRT）抵达，门票当时通过新加坡Ticketmaster和新加坡体育城（Singapore Sports Hub）官网发售。
 faq:
   - q: 演唱会具体在哪里举行？
     a: 演出地点是位于加冷新加坡体育城内的新加坡国家体育场，可从环线体育场站（Stadium MRT）直接步行抵达。
@@ -14,13 +14,13 @@ faq:
     a: Don Toliver被宣布为“BIG ASS”世界巡演新加坡站的暖场嘉宾。
   - q: 应该几点到场？
     a: 官方最初公布的信息中并未包含确切的入场及开场时间。对于这种规模的体育场级演出，通常建议比公布的入场时间提前60至90分钟到达，以应对安检和人流疏导。
-  - q: 这是否是Post Malone在新加坡真正意义上的首场headline演出？
-    a: 他此前曾以嘉宾身份，出现在2023年新加坡一级方程式大奖赛演唱会周末的舞台上；而2026年9月25日的这场演出，则被宣传为他在新加坡首次完整的个人headline演唱会。
+  - q: 这是否是Post Malone在新加坡真正意义上的首场个人专场演出？
+    a: 他此前曾以嘉宾身份，出现在2023年新加坡一级方程式大奖赛演唱会周末的舞台上；而2026年9月25日的这场演出，则被宣传为他在新加坡首次完整的个人专场演唱会。
 ---
 
 ## 这场演出为何值得关注
 
-Post Malone此前曾到访新加坡，但那次只是2023年新加坡一级方程式大奖赛周末演唱会系列中的一场惊喜嘉宾表演。而2026年9月25日的这场“BIG ASS”世界巡演则不同：它被宣传为他在新加坡首次正式的个人headline演唱会，场地也从音乐节舞台升级为可容纳55,000人的国家体育场。来自休斯顿说唱／R&B圈、与Post Malone长期合作且同属一家唱片公司的Don Toliver，被宣布为暖场嘉宾。这样的阵容组合，将Post本人跨流派的曲风（流行、说唱、乡村摇滚元素兼具）与Toliver旋律感十足的trap风格结合在了一起。
+Post Malone此前曾到访新加坡，但那次只是2023年新加坡一级方程式大奖赛周末演唱会系列中的一场惊喜嘉宾表演。而2026年9月25日的这场“BIG ASS”世界巡演则不同：它被宣传为他在新加坡首次正式的个人专场演唱会，场地也从音乐节舞台升级为可容纳55,000人的国家体育场。来自休斯顿说唱／R&B圈、与Post Malone长期合作且同属一家唱片公司的Don Toliver，被宣布为暖场嘉宾。这样的阵容组合，将Post本人跨流派的曲风（流行、说唱、乡村摇滚元素兼具）与Toliver旋律感十足的trap风格结合在了一起。
 
 ## 前往国家体育场的交通方式
 

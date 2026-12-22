@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-babymonsta-2026-27-world-tour-choom-in-jakarta
-srcHash: 'dc07d7ca395e'
+srcHash: '483998ab5d4f'
 title: 'BABYMONSTA 2026-27 WORLD TOUR [CHOOM] en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: BABYMONSTA 2026-27 WORLD TOUR [CHOOM] en Yakarta era la parada de la gira de BABYMONSTER en el Indonesia Arena, anunciada para el sábado 17 de octubre de 2026.
 quickAnswer: BABYMONSTA 2026-27 WORLD TOUR [CHOOM] en Yakarta era la parada de la gira de BABYMONSTER en el Indonesia Arena, y la fecha anunciada era el sábado 17 de octubre de 2026. El recinto se encuentra dentro del complejo Gelora Bung Karno, en Senayan, en Yakarta Central. Para llegar, lo más sencillo es el MRT hasta Istora Mandiri o Senayan, el Corredor 1 de TransJakarta o el KRL hasta Palmerah.
@@ -22,7 +22,7 @@ faq:
 
 Siete integrantes, un recinto y una noche de sábado. BABYMONSTER, el grupo femenino de YG Entertainment que debutó en 2024, tenía anunciada en el Indonesia Arena de Yakarta, el 17 de octubre de 2026, una parada de CHOOM, su gira mundial 2026-27. El título procede de la palabra coreana para «baile», 춤, lo que deja claro en torno a qué giraba el espectáculo.
 
-El grupo lo forman Ruka, Pharita, Asa, Ahyeon, Rami, Rora y Chiquita. Como el repertorio, los teloneros y los horarios no figuran entre los datos disponibles, esta guía se ciñe a lo que valía para cualquier asistente: el recinto, la forma de llegar y la manera en que el público del K-pop de Yakarta vive una noche así.
+El grupo lo forman Ruka, Pharita, Asa, Ahyeon, Rami, Rora y Chiquita. Esta guía no recoge el repertorio, los teloneros ni los horarios, y se ciñe a lo que valía para cualquier asistente: el recinto, la forma de llegar y la manera en que el público del K-pop de Yakarta vive una noche así.
 
 ## El Indonesia Arena, de cerca
 

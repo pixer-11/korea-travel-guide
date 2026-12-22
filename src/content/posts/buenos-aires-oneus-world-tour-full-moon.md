@@ -58,7 +58,7 @@ November in Buenos Aires is late spring. Evenings are mild and often humid, and 
 
 ## Tickets, venue and where they live
 
-The organiser publishes the venue, door times and official ticket links on its own channels. That source is the one to trust over resale posts circulating in fan group chats. No price, set length or support act appears in our facts, so this guide names none.
+The organiser publishes the venue, door times and official ticket links on its own channels. That source is the one to trust over resale posts circulating in fan group chats. This guide names no price, set length or support act.
 
 For a weekday show, a few things are typical in Buenos Aires:
 

@@ -54,7 +54,7 @@ Because exact address details and transit stops can shift or weren't confirmed h
 
 Newly opened, heavily discussed restaurants in Milan tend to follow a predictable arc: reservations get hard to come by fast, especially for evening service on weekends, and word-of-mouth plus press coverage compresses the busy window even further in the first months after opening. If you have flexibility, an early evening booking on a weeknight is generally the calmer option at places like this, before the later dinner rush sets in.
 
-Because opening days, service times, and booking policy weren't part of the verified details here, treat any assumption about hours as unreliable, call, check their site, or check a booking platform directly before you plan your evening around it.
+This guide doesn't list opening days, service times or the booking policy, so treat any assumption about hours as unreliable, call, check their site, or check a booking platform directly before you plan your evening around it.
 
 ## What to expect at the table
 

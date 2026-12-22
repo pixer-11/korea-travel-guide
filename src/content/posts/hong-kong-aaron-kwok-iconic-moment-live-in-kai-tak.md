@@ -57,7 +57,7 @@ His Live in Kai Tak concert puts that show on the turn of the year. It spans the
 
 The venue name points to Kai Tak, the site of Hong Kong's old international airport. Planes stopped landing here in 1998, and the long reclaimed strip in East Kowloon has since filled with housing, parks and the cruise terminal at the runway's tip. Kai Tak Sports Park sits on this land, holding the main stadium, a smaller indoor arena and open public space.
 
-The organiser publishes the exact venue, seat map and ticket links on its official site. That is the place for door times and entry rules; this page names none, because none were given to us.
+The organiser publishes the exact venue, seat map and ticket links on its official site. That is the place for door times and entry rules; this page names none.
 
 ## Getting there and away
 

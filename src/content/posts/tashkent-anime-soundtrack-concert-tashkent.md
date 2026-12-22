@@ -29,7 +29,7 @@ faq:
   - q: How do I get to the Turkistan Concert Hall?
     a: The nearest metro stops are Paxtakor (Chilonzor line) and Alisher Navoi (Uzbekistan line), which form one interchange. Yandex Go taxis are the other common choice, and you can pay by card in the app.
   - q: What music is played?
-    a: The programme is anime soundtrack music. The facts available here don't include a setlist or performer names, so this guide doesn't list any.
+    a: The programme is anime soundtrack music. This guide doesn't list the setlist or performer names.
   - q: How are tickets usually paid for?
     a: Tickets for Turkiston concerts are usually sold through local online ticketing services and at the venue box office. Uzcard and Humo are accepted, and international cards often are too. The current price is printed on the ticket listing.
   - q: What is the weather like in Tashkent in mid-December?
@@ -43,7 +43,7 @@ eventVerifiedOn: '2026-12-01'
 
 The date is December 13, 2026. The ANIME Soundtrack Concert Tashkent is held at the Turkistan Concert Hall, known locally as Turkiston Saroyi. It is one of the city's main stages for touring shows and large concerts. The night is built around one idea: music from anime series and films, played to a hall full of people who know the scenes behind every cue.
 
-The verified facts don't include a setlist or performer names, so this guide doesn't list any. What's certain is the genre, the venue and the date. Anime soundtracks run from quiet piano themes to big opening songs, and a concert like this usually mixes the two.
+This guide doesn't list the setlist or performer names. What's certain is the genre, the venue and the date. Anime soundtracks run from quiet piano themes to big opening songs, and a concert like this usually mixes the two.
 
 ## Reaching the Turkistan Concert Hall
 

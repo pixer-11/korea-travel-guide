@@ -75,7 +75,7 @@ January is the cool, dry heart of Hong Kong's winter. Evenings at the harbour ed
 
 There is one ticketing channel. Tickets for AURA in Hong Kong are sold through HK Ticketing, the platform behind many major concerts in the city. Its event page lists the seating plan, price tiers and which of the five dates still has availability.
 
-No prices appear here, because none were supplied to us. HK Ticketing posts them by zone on the seating map. Hong Kong concert tickets are usually tied to a named buyer and a specific seat. Resale outside the official channel is a well-known risk, and fans in the city tend to steer clear of unofficial sellers in the days before a big show.
+No prices appear here. HK Ticketing posts them by zone on the seating map. Hong Kong concert tickets are usually tied to a named buyer and a specific seat. Resale outside the official channel is a well-known risk, and fans in the city tend to steer clear of unofficial sellers in the days before a big show.
 
 ## Reaching Kai Tak Stadium by MTR
 
@@ -93,7 +93,7 @@ Taxis and ride-hailing cars do serve the area. However, the roads around a full 
 
 Distance is the big difference from the Coliseum. In Hung Hom, even the back rows feel close to the stage. In a stadium, the upper tiers rely on the big screens, and the view depends on which end of the seating map your section sits at. Fans who care about seeing her face tend to pick the lower tiers or seats close to the stage. People who want the whole light show often prefer the higher sections.
 
-The staging, setlist and guests for AURA have not been given to us, so this guide does not guess at them. What you can count on is the scale of the crowd. Tens of thousands of people sing along in Cantonese, and a sea of light sticks in the tour's colours stretches across the stands.
+This guide does not list the staging, setlist or guests for AURA. What you can count on is the scale of the crowd. Tens of thousands of people sing along in Cantonese, and a sea of light sticks in the tour's colours stretches across the stands.
 
 ## Getting out after the encore
 

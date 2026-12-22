@@ -89,7 +89,7 @@ Some practical habits that work in the city:
 - **Language:** a few words of Spanish go a long way. *Medio maratón* is the half marathon, and *hidratación* signs mark the water stations.
 - **Bag drop and corrals:** these follow the series' usual system, and the organiser's race-week information covers how they work for this event.
 
-Ticket prices, start times and packet pickup are not in this guide because we have not been given them. The Rock 'n' Roll Running Series handles registration and the official race information.
+Ticket prices, start times and packet pickup are not in this guide. The Rock 'n' Roll Running Series handles registration and the official race information.
 
 ## The concert and the rest of the day
 

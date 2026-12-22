@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-yves-2026-tour-buenos-aires
-srcHash: '816a8951e162'
+srcHash: '745a33227728'
 title: 'Yves en Buenos Aires, gira 2026: fechas, entradas y sala (Buenos Aires)'
 description: El concierto en solitario de Yves, integrante de LOONA, llega a C Art Media, la sala de la avenida Corrientes en Chacarita, como una de las paradas latinoamericanas de su gira de 2026.
 quickAnswer: 'La gira de 2026 de Yves, integrante de LOONA, incluye Buenos Aires entre sus paradas latinoamericanas: su concierto en solitario llega a C Art Media, la sala de la avenida Corrientes en Chacarita. La fecha del concierto y la venta de entradas corren por cuenta de la promotora de la gira y de la propia sala. La línea B del Subte circula bajo Corrientes y deja prácticamente en la puerta.'
@@ -26,7 +26,7 @@ El concierto es en C Art Media, una sala de la avenida Corrientes situada en Cha
 
 ## Fechas, entradas y sala
 
-Los datos disponibles indican el año, 2026, pero no la noche concreta. La fecha, el horario de apertura de puertas y los enlaces de venta están en los canales de la promotora de la gira y de C Art Media. En Argentina, las entradas para conciertos suelen venderse por internet, en pesos, a través de una única plataforma por espectáculo. La otra vía es la boletería de la sala.
+Esta guía indica el año, 2026, pero no la noche concreta. La fecha, el horario de apertura de puertas y los enlaces de venta están en los canales de la promotora de la gira y de C Art Media. En Argentina, las entradas para conciertos suelen venderse por internet, en pesos, a través de una única plataforma por espectáculo. La otra vía es la boletería de la sala.
 
 Esto es lo que el público suele llevar esa noche:
 

@@ -26,7 +26,7 @@ faq:
   - q: When is BERGFESTival 2026?
     a: It runs from Thursday, December 3 to Sunday, December 6, 2026, in Istanbul.
   - q: Where is the venue and how do I get tickets?
-    a: The organiser publishes the venue, lineup and ticket links on its official site. This guide does not name a venue or prices because none were supplied.
+    a: The organiser publishes the venue, lineup and ticket links on its official site. This guide does not name a venue or prices.
   - q: How do I get into the city from the airport?
     a: From Istanbul Airport, the M11 metro runs to Gayrettepe and connects with the M2 toward Taksim. From Sabiha Gökçen, the M4 metro runs to Kadıköy on the Asian side.
   - q: What is the weather like in early December?
@@ -45,7 +45,7 @@ This is the city off-season. Daytime temperatures usually sit in the high single
 
 ## Tickets, venue and programme
 
-All of it comes from the organiser. The organiser publishes the dates, venue, lineup and ticket links on its official site, and that is the source for anything beyond the dates printed here. This guide names no acts, set times or prices, because none were provided to us.
+All of it comes from the organiser. The organiser publishes the dates, venue, lineup and ticket links on its official site, and that is the source for anything beyond the dates printed here. This guide names no acts, set times or prices.
 
 For a four-day event, attendees usually decide between a single night and the full run. Out-of-town visitors who come for the whole festival typically arrive on the Wednesday or Thursday. They tend to leave on the Monday, because the Sunday night ends late.
 

@@ -31,7 +31,7 @@ faq:
   - q: Which MRT station is closest to the festival?
     a: Esplanade (CC3) on the Circle Line is the closest, linked underground to Suntec City. Promenade (CC4/DT15) also connects to the complex, and City Hall (NS25/EW13) is about ten minutes away through the underground CityLink Mall.
   - q: Where are the ticket details?
-    a: The organiser publishes ticket types, prices and entry times on the festival's official site. This guide gives no figures because no price was supplied to us.
+    a: The organiser publishes ticket types, prices and entry times on the festival's official site. This guide gives no figures.
   - q: Can I take photos of cosplayers?
     a: Yes, but ask first. A gesture at your camera and a nod back is the usual way. Don't touch a costume or a person without permission. The organiser's official site sets out the rules on props.
   - q: What else is near Suntec for a break?
@@ -63,7 +63,7 @@ Out on the streets, the city is in full Christmas mode. Orchard Road has its yea
 
 The festival describes itself as a celebration of anime, cosplay and related arts. Cosplay is the core of it. People spend weeks building costumes, and the corridors and open spaces at Suntec become places to show them off and pose for photos.
 
-At Japanese pop-culture events in Singapore, the related arts usually mean fan illustration, merchandise and the creators who sell their work in person. The organiser's official site carries the programme for this edition, including stage events and guests. This guide doesn't name any acts or exhibitors, because none were given to us.
+At Japanese pop-culture events in Singapore, the related arts usually mean fan illustration, merchandise and the creators who sell their work in person. The organiser's official site carries the programme for this edition, including stage events and guests. This guide doesn't name any acts or exhibitors.
 
 Suntec is a large, purpose-built convention venue with exhibition halls spread over several floors. Escalators and lifts move people between levels. Big indoor events here tend to spread out across the building, so allow time to walk between areas.
 
@@ -95,13 +95,13 @@ Singapore has no tipping culture at events or food courts, so don't go looking f
 
 ## Tickets, dates and where the details live
 
-The verified details for this edition:
+The key details for this edition:
 
 - **Dates:** December 25–26, 2026
 - **Venue:** Suntec Singapore Convention and Exhibition Centre, Suntec City
 - **Focus:** anime, cosplay and related Japanese pop-culture arts
 
-The organiser publishes ticket types, prices, entry times and any day-pass options on its official site. This guide gives no amounts, because none were supplied to us and any figure would be a guess.
+The organiser publishes ticket types, prices, entry times and any day-pass options on its official site. This guide gives no amounts.
 
 The festival happens every year, so if you're reading this after the 2026 edition, the next one's details live in the same place.
 

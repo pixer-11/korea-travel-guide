@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-verivery-concert-give-me-five-keep-that-vibe-in-macau
-srcHash: 'b09735d53d2b'
+srcHash: '82815a40699c'
 title: 'Concierto de VERIVERY <GIVE ME FIVE, KEEP THAT VIBE> en Macao: fechas, entradas y recinto'
 description: El concierto de VERIVERY <GIVE ME FIVE, KEEP THAT VIBE> en Macao es el 19 de diciembre de 2026, en el G Box del complejo Galaxy Macau, en la franja de Cotai.
 quickAnswer: El concierto de VERIVERY <GIVE ME FIVE, KEEP THAT VIBE> en Macao es el 19 de diciembre de 2026, en el G Box del complejo Galaxy Macau, en la franja de Cotai. Se trata de una única noche de sábado dentro de la gira que el grupo comparte con VERRER, su comunidad de seguidores. Los listados de entradas, los planos de asientos y los horarios proceden del organizador del espectáculo. Desde Hong Kong, los seguidores suelen llegar a Cotai en ferri o por el puente Hong Kong-Zhuhai-Macao.
@@ -28,7 +28,7 @@ Galaxy Macau no tiene pérdida: sus torres de fachada dorada, coronadas por cúp
 
 VERIVERY es un grupo masculino surcoreano de la agencia Jellyfish Entertainment. Debutó en enero de 2019 con «Ring Ring Ring». Desde el principio se presentó como un grupo que participa en la creación de sus propios vídeos y de su contenido visual, y sus seguidores lo valoran tanto por eso como por su música.
 
-El título de la gira juega con una energía desenfadada, la de chocar los cinco. Como no se conocen ni el repertorio ni el orden de las canciones, esta guía no especula sobre ninguno de los dos. Cabe esperar el formato habitual de un concierto de K-pop, con coreografías, ratos de charla con el público y un bis construido en torno a los cánticos de los seguidores.
+El título de la gira juega con una energía desenfadada, la de chocar los cinco. Esta guía no especula sobre el repertorio ni sobre el orden de las canciones. Cabe esperar el formato habitual de un concierto de K-pop, con coreografías, ratos de charla con el público y un bis construido en torno a los cánticos de los seguidores.
 
 ## Entradas, asientos y horarios
 

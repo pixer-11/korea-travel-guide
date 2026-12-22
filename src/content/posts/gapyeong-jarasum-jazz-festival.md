@@ -29,7 +29,7 @@ faq:
   - q: How do I get to Jarasum from Seoul?
     a: Take the Gyeongchun Line or the faster ITX-Cheongchun to Gapyeong Station. From there the festival site is about a 20-minute walk toward the river. Taxis also wait at the station.
   - q: Where can I find the lineup and ticket information?
-    a: The organiser's official festival website carries the programme and ticket details. This guide doesn't list performers or prices because none were supplied to us.
+    a: The organiser's official festival website carries the programme and ticket details. This guide doesn't list performers or prices.
   - q: Is there seating, or should I bring something to sit on?
     a: The main area is open lawn. Attendees typically bring picnic mats or groundsheets and low folding chairs, plus a warm layer for the cool October evenings by the river.
   - q: What else is near the festival site?
@@ -48,7 +48,7 @@ The festival has run here since 2004. It grew into South Korea's best-known jazz
 
 The 2026 edition runs **October 9-11, 2026**, opening on Friday, October 9 and finishing on Sunday, October 11. That is a full weekend in Korea's most comfortable season, with clear days and cool evenings by the water.
 
-The organiser runs an official festival website, and that is where the programme, ticket types and transport notes live. This guide does not list performers or prices, because none were supplied to us. The organiser's site is the only reliable source for the bill and for what each ticket covers.
+The organiser runs an official festival website, and that is where the programme, ticket types and transport notes live. This guide does not list performers or prices. The organiser's site is the only reliable source for the bill and for what each ticket covers.
 
 ## Getting to Jarasum from Seoul
 

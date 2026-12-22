@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-world-bazaar-festival
-srcHash: 'a481dc6ea37e'
+srcHash: '645cbf14db90'
 title: 'World Bazaar Festival: fechas, entradas y recinto (Pasay)'
 description: Las fechas del World Bazaar Festival 2026 son del 11 al 20 de diciembre, en el World Trade Center Metro Manila de Pasay. El recinto está en el extremo de la avenida Gil Puyat que da a la bahía, cerca de SM Mall of Asia.
 quickAnswer: Las fechas del World Bazaar Festival 2026 son del 11 al 20 de diciembre, en el World Trade Center Metro Manila de Pasay. El recinto está en el extremo de la avenida Gil Puyat que da a la bahía, cerca de SM Mall of Asia. Se presenta como el mayor bazar benéfico navideño anual del país, con más de 600 expositores y espectáculos de temporada. Los organizadores publican la información sobre entradas y acceso en sus canales oficiales.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el World Bazaar Festival 2026?
     a: Las fechas son del 11 al 20 de diciembre de 2026, en el World Trade Center Metro Manila. El recinto se encuentra en el cruce de Sen. Gil Puyat Avenue con Diosdado Macapagal Boulevard, en Pasay.
   - q: ¿Dónde se publica la información sobre entradas y horarios?
-    a: Los organizadores dan a conocer los datos de acceso, las entradas y el horario de cada día en su web oficial y en sus redes sociales. En esta guía no figuran horarios ni precios porque no se nos facilitaron.
+    a: Los organizadores dan a conocer los datos de acceso, las entradas y el horario de cada día en su web oficial y en sus redes sociales. En esta guía no figuran horarios ni precios.
   - q: ¿Cómo se llega al World Trade Center Metro Manila en transporte público?
     a: La parada de tren más próxima es la estación Gil Puyat, de la Línea 1 del LRT, situada unos kilómetros al este por la misma avenida. Desde allí, lo habitual es recorrer en taxi, Grab o jeepney el breve trayecto hacia el oeste, en dirección a la bahía.
   - q: ¿Cuánto tiempo conviene dedicar al bazar?
@@ -30,7 +30,7 @@ Al tratarse de un bazar benéfico, cada compra contribuye a una causa mayor. Esa
 
 Las fechas de la edición de 2026 son del viernes 11 al domingo 20 de diciembre. Son diez días seguidos, con dos fines de semana completos en plena recta final hacia la Navidad.
 
-Los organizadores publican en su web oficial y en sus redes sociales el horario de apertura, las condiciones de acceso y, en su caso, los enlaces para adquirir entradas. En esta guía no figuran horarios diarios porque no se nos facilitaron.
+Los organizadores publican en su web oficial y en sus redes sociales el horario de apertura, las condiciones de acceso y, en su caso, los enlaces para adquirir entradas. En esta guía no figuran horarios diarios.
 
 ## Dos fines de semana y un día de cobro
 

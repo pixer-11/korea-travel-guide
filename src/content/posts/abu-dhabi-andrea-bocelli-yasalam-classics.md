@@ -57,7 +57,7 @@ The booking sits in a deliberate slot. Yasalam Classics is part of the programme
 
 The tour is named for the album that made Bocelli a global name. *Romanza*, released in 1996, gathered his early recordings and carried "Con te partirò". That song reached a far larger audience as "Time to Say Goodbye", his duet with Sarah Brightman.
 
-A thirtieth-anniversary tour is built around that catalogue. The full programme, guest performers and orchestra line-up for the Abu Dhabi date are not part of the facts here, so this guide does not list them. What you can expect is the format Bocelli is known for:
+A thirtieth-anniversary tour is built around that catalogue. This guide does not list the full programme, guest performers or orchestra line-up for the Abu Dhabi date. What you can expect is the format Bocelli is known for:
 
 - a large orchestral sound filling a big indoor hall
 - a mix of operatic arias and his crossover songs

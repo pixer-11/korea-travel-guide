@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-j-cole-the-fall-off-tour
-srcHash: '6a3bd7b1ed71'
+srcHash: 'f16d86ec30d3'
 title: 'J. Cole: The Fall-Off Tour en Auckland: fechas, entradas y recinto'
 description: 'El sábado 5 de diciembre de 2026, J. Cole: The Fall-Off Tour llega al Spark Arena de Auckland.'
 quickAnswer: 'El sábado 5 de diciembre de 2026, J. Cole: The Fall-Off Tour llega al Spark Arena de Auckland. El pabellón se encuentra en Quay Park, en el extremo oriental del centro, a poca distancia a pie de la estación de tren de Britomart. En lugar de ir en coche, la mayoría del público llega en tren, autobús o ferri.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la forma más sencilla de llegar al Spark Arena?
     a: Lo más cómodo es ir en tren o en autobús hasta Britomart (Waitematā) y caminar unos 10 minutos hacia el este. Quienes llegan en ferri desembarcan en la terminal del centro (Downtown Ferry Terminal), en Quay Street, desde donde el paseo junto al puerto es algo más largo. Las noches de concierto, el coche es la opción más lenta.
   - q: ¿Dónde se encuentran los horarios de apertura de puertas, las normas sobre bolsos y la información de las entradas?
-    a: El propio Spark Arena publica en su sitio web, para cada evento, el horario de apertura de puertas, la política de bolsos y la información de accesibilidad. Esta guía no incluye precios ni horarios de actuación porque no figuraban entre los datos verificados.
+    a: El propio Spark Arena publica en su sitio web, para cada evento, el horario de apertura de puertas, la política de bolsos y la información de accesibilidad. Esta guía no incluye precios ni horarios de actuación.
   - q: ¿Se puede pagar en efectivo dentro del pabellón?
     a: En los recintos de Nueva Zelanda se paga casi siempre con tarjeta o sin contacto, y así lo hace la mayoría del público en las barras y en los puestos de productos oficiales. No se acostumbra a dejar propina.
   - q: ¿Dónde suele comer o tomar algo la gente antes del concierto?
@@ -30,7 +30,7 @@ Como cabeza de cartel, Cole es un caso aparte. Nació en Alemania y creció en F
 
 En sus conciertos, la palabra lo es todo. Son habituales los largos ratos en los que conversa con el público entre estrofa y estrofa, así como un pabellón entero recitándole canciones completas. El título de la gira alude a *The Fall-Off*, un proyecto que lleva años mencionando en sus temas. Por eso esta serie de conciertos tiene más aire de cierre de una etapa profesional que de simple promoción de un disco.
 
-Los datos disponibles se limitan al artista principal, el recinto y la fecha. No mencionan teloneros ni horarios de actuación, y esta guía no va a especular sobre ellos.
+Esta guía se centra en el artista principal, el recinto y la fecha. No menciona teloneros ni horarios de actuación.
 
 ## Cómo llegar al Spark Arena desde el centro
 

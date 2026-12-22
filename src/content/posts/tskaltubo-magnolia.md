@@ -78,7 +78,7 @@ This is the schedule Google shows this week, not a promise for every season. Res
 
 ## What to look for on the table
 
-We were not given Magnolia's menu, so treat the dishes below as the regional food to ask about, not a list of what is guaranteed. Tskaltubo sits in Imereti, and Imeretian cooking has its own identity within Georgian food.
+This guide doesn't list Magnolia's menu, so treat the dishes below as the regional food to ask about, not a list of what is guaranteed. Tskaltubo sits in Imereti, and Imeretian cooking has its own identity within Georgian food.
 
 - **Imeruli khachapuri:** the region's namesake cheese bread, a round, closed flatbread filled with brined Imeretian cheese, unlike the boat-shaped Adjarian version
 - **Pkhali:** walnut-and-vegetable pastes, often spinach or beetroot, topped with pomegranate seeds

@@ -34,7 +34,7 @@ faq:
   - q: How do you get there from Munich?
     a: Direct regional trains run from München Hauptbahnhof to Garmisch-Partenkirchen in roughly an hour and a half. By car, the A95 and then the B2 lead into town, and drivers usually leave the car in a public car park and walk to the square.
   - q: Do you need a ticket to enter?
-    a: The verified facts mention no entry ticket. Bavarian markets on public squares are generally open-air spaces you walk into freely, and you pay at each stall for food, drinks and gifts. Each hut shows its prices at the counter.
+    a: This guide lists no entry ticket. Bavarian markets on public squares are generally open-air spaces you walk into freely, and you pay at each stall for food, drinks and gifts. Each hut shows its prices at the counter.
   - q: What else is nearby to combine with a visit?
     a: Close by are the painted houses of Ludwigstraße in Partenkirchen, the Zugspitze cog railway, the Olympic ski stadium and the Partnachklamm gorge. Many visitors spend the day on the mountain or the slopes and come down to the market in the evening.
 aiGenerated: true
@@ -55,7 +55,7 @@ The square takes its name from Richard Strauss. The composer built his villa in 
 
 ## What fills the stalls
 
-Expect the classic Bavarian Christmas market spread rather than a souvenir mall. The verified facts do not list individual vendors, but markets in this region typically serve the following:
+Expect the classic Bavarian Christmas market spread rather than a souvenir mall. This guide does not list individual vendors, but markets in this region typically serve the following:
 
 - **Glühwein**, hot spiced wine, plus fruit punch and children's punch (Kinderpunsch)
 - **Bratwurst** in a bread roll, eaten standing at a high table
@@ -71,7 +71,7 @@ The calendar is the unusual part. Many German Christmas markets pack up in the d
 
 That long tail changes who is there. From late December into early January, the town fills with skiers on their winter break. Some come for the Garmisch-Classic ski area and some for the glacier on the Zugspitze. After a day on the slopes, the square becomes their evening stop. If you are combining a ski holiday with the market, the weeks after Christmas are the obvious window.
 
-Earlier visits, from late November, feel more like a local evening out before the high season begins. In Germany, markets often shorten their hours or close around December 24 and 25. Times for individual days come from the organiser, and the verified facts here do not include them.
+Earlier visits, from late November, feel more like a local evening out before the high season begins. In Germany, markets often shorten their hours or close around December 24 and 25. Times for individual days come from the organiser, and this guide does not list them.
 
 ## Getting to Richard-Strauss-Platz
 
@@ -95,7 +95,7 @@ The busiest evenings at Alpine markets tend to be Fridays and Saturdays, and the
 
 ## Tickets and what it costs
 
-The verified facts do not mention any entry ticket. Bavarian Christmas markets on public squares are generally open-air spaces that you simply walk into, and you pay stall by stall for what you eat, drink or buy. Each hut shows its own prices at the counter. The organiser publishes dates and opening times on its official channels.
+This guide lists no entry ticket. Bavarian Christmas markets on public squares are generally open-air spaces that you simply walk into, and you pay stall by stall for what you eat, drink or buy. Each hut shows its own prices at the counter. The organiser publishes dates and opening times on its official channels.
 
 ## Making a day of it
 

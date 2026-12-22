@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-all-h-ours-1st-world-tour-rise-up
-srcHash: '9bee35ac78a5'
+srcHash: '6c75737e310f'
 title: ALL(H)OURS首次世界巡演RISE UP伦敦站：日期、门票与场馆
 description: ALL(H)OURS首次世界巡演RISE UP伦敦站仅此一场，日期为2026年11月12日，地点是伦敦查令十字（Charing Cross）一带的Heaven。这家夜店藏在维利尔斯街（Villiers Street）的铁路拱洞之下。
 quickAnswer: ALL(H)OURS首次世界巡演RISE UP伦敦站仅此一场，日期为2026年11月12日，地点是伦敦查令十字（Charing Cross）一带的Heaven。这家夜店藏在维利尔斯街（Villiers Street）的铁路拱洞之下。从查令十字站或堤岸站（Embankment）步行过去都只需几分钟。巡演购票链接由主办方发布，不在夜店那边。
@@ -53,7 +53,7 @@ Heaven首先是一家夜店。自1979年开业以来，它一直是伦敦最有�
 - 套票内容因巡演而异，这一场具体包含什么，只有该场次的售票页面说得准
 - 通过非官方渠道购买转售票，常见风险是买到无效票或重复票
 
-本文没有列出票价，因为目前没有相关数据，票价以官方售票页面为准。
+本文没有列出票价，票价以官方售票页面为准。
 
 ## 应援棒、应援口号与站立区
 

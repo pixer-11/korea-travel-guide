@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: '83337f8a32e8'
+srcHash: '9d82efb70e0b'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Toronto)'
 description: El concierto de Kenshi Yonezu en Toronto, dentro de su 2026-2027 World Tour / GHOST, es el 14 de febrero de 2027 en el Scotiabank Arena.
 quickAnswer: El concierto de Kenshi Yonezu en Toronto, dentro de su 2026-2027 World Tour / GHOST, es el 14 de febrero de 2027 en el Scotiabank Arena. El pabellón se encuentra en el extremo sur del centro de la ciudad y comunica con Union Station por un paso cubierto. Los precios y los planos de asientos figuran en la página del evento del pabellón y en la web oficial del artista; los anuncios de reventa no son una fuente fiable.
@@ -20,7 +20,7 @@ faq:
 
 ## 14 de febrero en el Scotiabank Arena
 
-Toronto recibe a Kenshi Yonezu el sábado 14 de febrero de 2027, día de San Valentín, con un único concierto en el Scotiabank Arena incluido en su 2026-2027 World Tour / GHOST.
+Toronto recibe a Kenshi Yonezu el domingo 14 de febrero de 2027, día de San Valentín, con un único concierto en el Scotiabank Arena incluido en su 2026-2027 World Tour / GHOST.
 
 En 40 Bay Street, en pleno centro, se alza el Scotiabank Arena, feudo de los Maple Leafs y de los Raptors. Cuando acoge conciertos, el escenario ocupa uno de los fondos de la pista de hockey. Las gradas inferiores rodean de cerca la pista, mientras que desde el nivel 300, en lo más alto, la vista cae en fuerte pendiente.
 

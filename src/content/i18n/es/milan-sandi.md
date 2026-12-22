@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-sandi
-srcHash: 'e923b28549bb'
+srcHash: '0bc0f815a30a'
 title: 'Sandì: guía de viaje de Milán'
 description: 'Sandì, en Milán (Italia), es uno de los locales nuevos que más está dando de qué hablar: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Sandì es un restaurante familiar instalado en lo que antes fue una panadería de los años sesenta, donde se reinterpretan los clásicos italianos en una sala vestida con granito marino verde y madera oscura que recuerda a los bares milaneses de los noventa. Es una de las aperturas más comentadas de la ciudad de cara a los Juegos Olímpicos de Invierno de 2026, así que conviene reservar con antelación y confirmar el horario vigente antes de ir.
@@ -40,7 +40,7 @@ Como los detalles exactos de la dirección y las paradas de transporte pueden ca
 
 Los restaurantes recién abiertos y muy comentados en Milán suelen seguir un patrón previsible: las reservas se agotan enseguida, especialmente para las cenas de fin de semana, y el boca a boca junto con la cobertura de prensa estrecha aún más la ventana de mayor afluencia durante los primeros meses tras la apertura. Si hay margen de flexibilidad, reservar temprano un día entre semana suele ser la opción más tranquila en sitios como este, antes de que llegue el ajetreo de la hora punta de la cena.
 
-Como los días de apertura, los horarios de servicio y la política de reservas no forman parte de los detalles verificados aquí, conviene tratar cualquier suposición sobre el horario como poco fiable: llamar, consultar la web del restaurante o revisar directamente una plataforma de reservas antes de planear la noche en torno a esto.
+Esta guía no recoge los días de apertura, los horarios de servicio ni la política de reservas, así que conviene tratar cualquier suposición sobre el horario como poco fiable: llamar, consultar la web del restaurante o revisar directamente una plataforma de reservas antes de planear la noche en torno a esto.
 
 ## Qué esperar en la mesa
 

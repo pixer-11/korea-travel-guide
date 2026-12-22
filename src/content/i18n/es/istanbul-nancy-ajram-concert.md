@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-nancy-ajram-concert
-srcHash: '189f1239bbfc'
+srcHash: '80f7b8ca7e99'
 title: 'Concierto de Nancy Ajram en Estambul: fecha, entradas y recinto'
 description: El 30 de diciembre de 2026, la estrella libanesa del pop Nancy Ajram actúa en el Ora Arena de Estambul. Allí repasará sus éxitos en árabe ante un público que corea cada estribillo.
 quickAnswer: El 30 de diciembre de 2026, la estrella libanesa del pop Nancy Ajram actúa en el Ora Arena de Estambul. Allí repasará sus éxitos en árabe ante un público que corea cada estribillo. Las entradas y los planos de asientos se gestionan a través de los canales de venta propios del promotor, por lo que en esta guía no figuran precios. Para muchos asistentes, esta noche marca el arranque de la semana de Año Nuevo en Estambul.
@@ -62,7 +62,7 @@ En los conciertos de pop árabe los móviles no paran de salir, y a nadie le mol
 
 ## Entradas y localidades
 
-Las categorías de entradas, los planos de asientos y los precios dependen del canal de venta del promotor para la fecha del Ora Arena. En esta página no figura ninguna cifra porque no se nos ha facilitado. En los grandes conciertos de Estambul, las ofertas de reventa en redes sociales son una trampa frecuente. Quienes acaban con entradas válidas suelen haberlas comprado al vendedor oficial y no a través del mensaje de un desconocido.
+Las categorías de entradas, los planos de asientos y los precios dependen del canal de venta del promotor para la fecha del Ora Arena. En esta página no figura ninguna cifra. En los grandes conciertos de Estambul, las ofertas de reventa en redes sociales son una trampa frecuente. Quienes acaban con entradas válidas suelen haberlas comprado al vendedor oficial y no a través del mensaje de un desconocido.
 
 En los conciertos de pop árabe, las zonas de pista de pie se llenan enseguida y el ambiente es muy ruidoso. Las gradas con asiento son más adecuadas para las familias, y muchos grupos acuden a ver a Nancy con parientes de varias generaciones.
 

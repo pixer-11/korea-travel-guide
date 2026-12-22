@@ -51,7 +51,7 @@ The festival keeps its menu short: shurpa, manty and kebabs, the dishes Uzbek ho
 
 This edition takes place in December 2026. The festival is held every December, but the days shift each year, so no single date carries over from one edition to the next.
 
-The venue is the area near Registan Square, the old ceremonial centre of Samarkand. Our listing has no ticket or entry information and no event times, so this guide prints none. Uzbekistan's currency is the som. Cash still matters at food stalls, even though card payment has spread in the city.
+The venue is the area near Registan Square, the old ceremonial centre of Samarkand. This guide prints no ticket or entry information and no event times. Uzbekistan's currency is the som. Cash still matters at food stalls, even though card payment has spread in the city.
 
 ## What fills the bowls
 

@@ -44,7 +44,7 @@ draft: false
 
 ## February 14 at Scotiabank Arena
 
-The Toronto date is Saturday, February 14, 2027. It is a single Valentine's Day show at Scotiabank Arena, part of Kenshi Yonezu's 2026-2027 World Tour / GHOST.
+The Toronto date is Sunday, February 14, 2027. It is a single Valentine's Day show at Scotiabank Arena, part of Kenshi Yonezu's 2026-2027 World Tour / GHOST.
 
 Scotiabank Arena is the downtown home of the Maple Leafs and the Raptors, at 40 Bay Street. In concert layout, a stage fills one end of the hockey bowl. The lower bowl wraps close, and the upper 300 level looks down steeply from above.
 

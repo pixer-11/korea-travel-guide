@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: denpasar-denpasar-festival-denfest
-srcHash: 'ef399bb4776f'
+srcHash: '47bb8911b84d'
 title: 'Denpasar Festival (Denfest): fechas, entradas y recinto (Denpasar)'
 description: La edición de 2026 del Denpasar Festival (Denfest) es en diciembre en Jalan Gajah Mada, el antiguo eje comercial del centro de Denpasar (Bali). La calle se llena de conciertos, puestos de mercado y programas culturales.
 quickAnswer: La edición de 2026 del Denpasar Festival (Denfest) es en diciembre. Ocupa Jalan Gajah Mada, el antiguo eje comercial del centro de Denpasar (Bali), y reparte conciertos, puestos de mercado y programas culturales por toda la calle. La organización fija las fechas exactas, el programa y, si la hay, la venta de entradas. Como el recinto es la propia calle, la mayoría de los visitantes llega en Gojek, Grab o taxi y entra a pie desde la estatua de Catur Muka o desde el extremo de Pasar Badung.
@@ -32,7 +32,7 @@ Diciembre cae en plena estación de lluvias en Bali. Los chaparrones fuertes sue
 
 ## Acceso, entradas y programa
 
-El Denfest no es un concierto comercial, sino un festival cultural de carácter cívico. La información sobre el acceso, los horarios de los escenarios y los nombres de los artistas corresponde a los canales oficiales del festival. Esta guía no incluye cartel ni precios porque no nos los han facilitado.
+El Denfest no es un concierto comercial, sino un festival cultural de carácter cívico. La información sobre el acceso, los horarios de los escenarios y los nombres de los artistas corresponde a los canales oficiales del festival. Esta guía no incluye cartel ni precios.
 
 El formato del festival deja claro qué abarca el programa:
 

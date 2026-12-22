@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-bergfestival-2026
-srcHash: '8c1b8ec9f8ef'
+srcHash: '451cc4663898'
 title: 'BERGFESTival 2026: fechas, entradas y recinto (Estambul)'
 description: Del jueves 3 al domingo 6 de diciembre de 2026, Estambul acoge BERGFESTival 2026, un festival de música en directo de varios días.
 quickAnswer: 'Del jueves 3 al domingo 6 de diciembre de 2026, Estambul acoge BERGFESTival 2026, un festival de música en directo de varios días. El recinto, el programa y los enlaces de venta de entradas los publica la organización en su web oficial. Quienes viajan al festival suelen alojarse cerca de alguna línea de metro: en diciembre, las tardes en la ciudad son frías y húmedas, y ya oscurece a media tarde.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo se celebra BERGFESTival 2026?
     a: En Estambul, del jueves 3 al domingo 6 de diciembre de 2026.
   - q: ¿Dónde está el recinto y cómo se consiguen las entradas?
-    a: La organización publica el recinto, el cartel y los enlaces de venta de entradas en su web oficial. Esta guía no indica recinto ni precios porque no se facilitaron esos datos.
+    a: La organización publica el recinto, el cartel y los enlaces de venta de entradas en su web oficial. Esta guía no indica recinto ni precios.
   - q: ¿Cómo se llega a la ciudad desde el aeropuerto?
     a: Desde el Aeropuerto de Estambul, la línea M11 de metro llega hasta Gayrettepe, donde enlaza con la M2 en dirección a Taksim. Desde Sabiha Gökçen, la línea M4 de metro lleva hasta Kadıköy, en la orilla asiática.
   - q: ¿Qué tiempo hace a principios de diciembre?
@@ -26,7 +26,7 @@ En esas fechas la ciudad está en temporada baja. Durante el día, los termómet
 
 ## Entradas, recinto y programa
 
-Toda esta información depende de la organización, que publica en su web oficial las fechas, el recinto, el cartel y los enlaces de venta de entradas. Para cualquier dato que vaya más allá de las fechas aquí indicadas, conviene acudir a esa fuente. En esta guía no figuran artistas, horarios ni precios, ya que no se nos facilitaron.
+Toda esta información depende de la organización, que publica en su web oficial las fechas, el recinto, el cartel y los enlaces de venta de entradas. Para cualquier dato que vaya más allá de las fechas aquí indicadas, conviene acudir a esa fuente. En esta guía no figuran artistas, horarios ni precios.
 
 Al tratarse de un evento de cuatro días, el público suele elegir entre asistir a una sola noche o al festival completo. Los visitantes de fuera que vienen para todas las jornadas acostumbran a llegar el miércoles o el jueves. Como la noche del domingo termina tarde, la mayoría se marcha el lunes.
 

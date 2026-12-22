@@ -58,7 +58,7 @@ Songs a long-time fan tends to know:
 - **"Skyline"**, the warm instrumental that opens many fans' playlists
 - **"Die With A Smile"**, shorter and built around his vocal
 
-The lineup, set times and any support act for this date come only from the official listing. This guide names none, because none were supplied to us.
+The lineup, set times and any support act for this date come only from the official listing. This guide names none of them.
 
 ## The Airport Express run to Lantau
 

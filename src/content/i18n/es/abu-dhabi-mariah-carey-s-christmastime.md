@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-mariah-carey-s-christmastime
-srcHash: 'ab3e2d8fb603'
+srcHash: '78bbd8566c20'
 title: 'Christmastime de Mariah Carey: fechas, entradas y recinto (Abu Dabi)'
 description: El espectáculo Christmastime de Mariah Carey tenía fecha el 12 de diciembre de 2026 en el Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, dentro del programa Yasalam Classics.
 quickAnswer: El espectáculo Christmastime de Mariah Carey tenía fecha el 12 de diciembre de 2026 en el Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, dentro del programa Yasalam Classics. El recinto se encuentra en el paseo marítimo de Yas Bay, a una media hora en coche del centro de Abu Dabi y a cerca de una hora y cuarto de Dubái.
@@ -22,7 +22,7 @@ faq:
 
 Se trataba de una única función con fecha cerrada. Bajo el sello de Yasalam Classics, Mariah Carey llevaba su espectáculo ChristmasTime al Etihad Arena el 12 de diciembre de 2026. Yasalam es la temporada de grandes acontecimientos de la isla de Yas, de modo que el concierto coincidía con las semanas de mayor actividad del año en la isla.
 
-El repertorio giraba en torno al álbum *Merry Christmas*, de 1994. De aquel disco salió «All I Want for Christmas Is You», la canción que cada diciembre vuelve a escalar en las listas de éxitos. En sus giras navideñas anteriores, la cantante había combinado ese material festivo con su larga trayectoria de éxitos propios. Ni el repertorio ni los teloneros formaban parte de lo que se sabía de esta fecha, por lo que cualquier dato al respecto que circulara por internet debía tomarse con cautela.
+El repertorio giraba en torno al álbum *Merry Christmas*, de 1994. De aquel disco salió «All I Want for Christmas Is You», la canción que cada diciembre vuelve a escalar en las listas de éxitos. En sus giras navideñas anteriores, la cantante había combinado ese material festivo con su larga trayectoria de éxitos propios. Esta guía no recoge ni el repertorio ni los teloneros de esta fecha, y cualquier dato al respecto que circulara por internet debía tomarse con cautela.
 
 ## El Etihad Arena por dentro
 

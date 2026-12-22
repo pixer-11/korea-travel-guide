@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-all-h-ours-1st-world-tour-rise-up
-srcHash: '9bee35ac78a5'
+srcHash: '6c75737e310f'
 title: 'ALL(H)OURS 1st World Tour RISE UP en Londres: fechas, entradas y recinto'
 description: 'La gira 1st World Tour RISE UP de ALL(H)OURS tiene una única fecha en Londres: el 12 de noviembre de 2026, en Heaven, la discoteca de Charing Cross situada bajo los arcos ferroviarios de Villiers Street.'
 quickAnswer: 'La gira 1st World Tour RISE UP de ALL(H)OURS tiene una única fecha en Londres: el 12 de noviembre de 2026, en Heaven, la discoteca de Charing Cross situada bajo los arcos ferroviarios de Villiers Street. Las estaciones de Charing Cross y Embankment quedan a pocos minutos a pie. Los enlaces de venta de entradas no dependen de la discoteca, sino del organizador de la gira.'
@@ -53,7 +53,7 @@ Conviene tener presentes algunas pautas generales sobre la venta de entradas de 
 - El contenido de los paquetes cambia de una gira a otra, así que la única descripción fiable es la de la ficha de venta de esta fecha
 - Comprar en la reventa, al margen del canal oficial, conlleva el riesgo habitual de recibir entradas no válidas o duplicadas
 
-Aquí no figura ningún precio porque no se ha facilitado. El importe aparece en la ficha oficial de venta de entradas.
+Aquí no figura ningún precio. El importe aparece en la ficha oficial de venta de entradas.
 
 ## Lightsticks, cánticos y la pista
 

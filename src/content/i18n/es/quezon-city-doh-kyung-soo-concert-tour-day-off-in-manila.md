@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quezon-city-doh-kyung-soo-concert-tour-day-off-in-manila
-srcHash: 'b8f9095e3e5b'
+srcHash: 'dd1292520d63'
 title: 'DOH KYUNG SOO en Manila con su gira [DAY OFF]: fechas, entradas y recinto (Quezon City)'
 description: La fecha del concierto de DOH KYUNG SOO en Manila, dentro de su gira [DAY OFF], es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Cubao (Quezon City).
 quickAnswer: La fecha del concierto de DOH KYUNG SOO en Manila, dentro de su gira [DAY OFF], es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Cubao (Quezon City). El pabellón se encuentra dentro de Araneta City, a pocos minutos a pie de las estaciones Araneta Center-Cubao de las líneas MRT-3 y LRT-2. La mayoría de los fans utiliza ese enlace ferroviario para ir y volver un sábado por la noche.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega en tren al Smart Araneta Coliseum?
     a: Hay que tomar la MRT-3 o la LRT-2 hasta la estación Araneta Center-Cubao. Desde ambas estaciones se llega a pie al Coliseum a través del Gateway Mall, sin sufrir el tráfico de EDSA.
   - q: ¿Dónde se pueden consultar los detalles de las entradas y el plano de asientos?
-    a: El organizador publica las categorías de entradas, el horario de apertura de puertas y el plano de asientos en su web oficial y en sus páginas de venta. Esta guía no incluye precios porque no se facilitaron.
+    a: El organizador publica las categorías de entradas, el horario de apertura de puertas y el plano de asientos en su web oficial y en sus páginas de venta. Esta guía no incluye precios.
   - q: ¿Dónde se puede comer cerca del recinto antes del concierto?
     a: El Gateway Mall y el Ali Mall tienen patios de comidas y cadenas de restaurantes, y en el Farmers Market hay marisco a la parrilla y platos filipinos. Todos están dentro de Araneta City y se puede ir a pie hasta el Coliseum.
   - q: ¿Cómo vuelven a casa los fans después del concierto?
@@ -43,7 +43,7 @@ Lo esencial cabe en pocas líneas:
 - **Fecha:** sábado 23 de enero de 2027
 - **Recinto:** Smart Araneta Coliseum, Araneta City, Cubao, Quezon City
 
-Las categorías de entradas, el horario de apertura de puertas y el plano de asientos los publica el organizador en su web oficial y en sus páginas de venta. Esta guía no recoge precios ni horarios porque no se facilitaron, y una cifra inventada es peor que ninguna.
+Las categorías de entradas, el horario de apertura de puertas y el plano de asientos los publica el organizador en su web oficial y en sus páginas de venta. Esta guía no recoge precios ni horarios.
 
 ## Cómo llegar a Araneta City
 

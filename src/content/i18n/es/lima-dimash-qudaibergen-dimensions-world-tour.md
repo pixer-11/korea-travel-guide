@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-dimash-qudaibergen-dimensions-world-tour
-srcHash: '566d2fe9d5d0'
+srcHash: '5d5ee53a266a'
 title: 'Dimash Qudaibergen Dimensions World Tour: fechas, entradas y recinto (Lima)'
 description: El 1 de diciembre de 2026, la gira Dimensions World Tour de Dimash Qudaibergen llega a Costa 21, en Lima. Es el primer concierto del cantante kazajo en el Perú.
 quickAnswer: El 1 de diciembre de 2026, la gira Dimensions World Tour de Dimash Qudaibergen llega a Costa 21, en Lima. Es el primer concierto del cantante kazajo en el Perú. Costa 21 es una explanada para conciertos al aire libre situada en el litoral de la Costa Verde, en San Miguel, de modo que las entradas de 2026 corresponden a un espectáculo a cielo abierto junto al Pacífico. La mayoría de los visitantes se aloja en Miraflores, Barranco o San Miguel y llega al recinto mediante aplicaciones de transporte.
@@ -28,7 +28,7 @@ Para muchos seguidores sudamericanos, esta es la parada más cercana de toda la 
 
 Dimash Qudaibergen es un cantante kazajo célebre por su registro vocal, que abarca desde un barítono profundo hasta notas en registro de silbido. Fuera de Kazajistán, muchos lo vieron por primera vez en 2017, en el concurso televisivo chino *Singer*. Su interpretación de «SOS d'un terrien en détresse» en aquel programa trascendió con creces las fronteras de China.
 
-En su repertorio conviven la técnica clásica, el pop y el folclore kazajo. No se conoce de antemano qué canciones interpretará en una noche concreta, así que conviene no esperar nada en particular. Sus seguidores se llaman a sí mismos «Dears» y forman una comunidad conocida por su carácter internacional:
+En su repertorio conviven la técnica clásica, el pop y el folclore kazajo. Esta guía no recoge el repertorio de ninguna noche concreta, así que conviene no esperar nada en particular. Sus seguidores se llaman a sí mismos «Dears» y forman una comunidad conocida por su carácter internacional:
 
 - Hay seguidores que viajan desde países vecinos para asistir a una sola fecha.
 - En sus conciertos es habitual ver banderas de distintos países entre el público.

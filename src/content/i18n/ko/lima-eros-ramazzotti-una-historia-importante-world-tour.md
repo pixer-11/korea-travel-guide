@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: lima-eros-ramazzotti-una-historia-importante-world-tour
-srcHash: 'a84782c40644'
+srcHash: 'f16bbbfdddd6'
 title: '에로스 라마조티 ''우나 이스토리아 임포르탄테'' 월드 투어 리마 공연: 일정, 티켓, 공연장 안내'
 description: 에로스 라마조티의 '우나 이스토리아 임포르탄테(Una Historia Importante)' 월드 투어 리마 공연은 2026년 11월 24일 일정이며, 장소는 아레나 1(Arena 1)입니다. 이탈리아 가수의 월드 투어 가운데 페루에서 보내는 단 하룻밤입니다.
 quickAnswer: 에로스 라마조티의 '우나 이스토리아 임포르탄테(Una Historia Importante)' 월드 투어 리마 공연은 2026년 11월 24일 일정이며, 장소는 아레나 1(Arena 1)입니다. 이탈리아 가수의 월드 투어 가운데 페루에서 보내는 단 하룻밤입니다. 아레나 1은 산미겔(San Miguel) 지구의 코스타 베르데(Costa Verde)에 자리한 야외 공연장입니다. 관객 대부분은 택시나 차량 호출 앱을 이용해 해안 도로를 따라 공연장으로 갑니다.
@@ -32,7 +32,7 @@ faq:
 - '오트라 코모 투(Otra como tú)'
 - '시 바스타센 운 파르 데 칸시오네스(Si bastasen un par de canciones)'
 
-세트리스트와 게스트 출연진, 무대 시간에 관한 정보는 공개된 자료에 없습니다. 이 안내서에서도 따로 짐작하지 않습니다.
+세트리스트와 게스트 출연진, 무대 시간은 이 안내서에 싣지 않았습니다.
 
 ## 아레나 1과 찾아가는 길
 

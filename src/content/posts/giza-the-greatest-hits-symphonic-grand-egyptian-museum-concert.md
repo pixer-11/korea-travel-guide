@@ -43,7 +43,7 @@ eventVerifiedOn: '2026-12-01'
 
 The Greatest Hits Symphonic takes place on Friday, December 11, 2026, at the Grand Egyptian Museum in Giza. A live orchestra plays songs from films and stage musicals. These are melodies much of the audience can already hum.
 
-The organiser publishes the dates and ticket links on its official site. This guide covers what the facts support: the date, the building and the practicalities of a night on Cairo's western edge.
+The organiser publishes the dates and ticket links on its official site. This guide covers the date, the building and the practicalities of a night on Cairo's western edge.
 
 ## The venue at the edge of the plateau
 

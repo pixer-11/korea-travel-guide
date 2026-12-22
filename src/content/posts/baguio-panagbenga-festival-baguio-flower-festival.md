@@ -72,7 +72,7 @@ Crowds swell on parade weekends, and hotels across the city usually fill up then
 
 ## Tickets and getting up the mountain
 
-Lining the parade route is free. In past editions, the ticketed part was grandstand seating at the Burnham Park end. Those seats give you a full view of each group's set routine. The official Panagbenga channels and the City of Baguio publish the parade schedule and how seats are sold. No prices appear here because none were provided.
+Lining the parade route is free. In past editions, the ticketed part was grandstand seating at the Burnham Park end. Those seats give you a full view of each group's set routine. The official Panagbenga channels and the City of Baguio publish the parade schedule and how seats are sold. No prices appear here.
 
 Most visitors come by bus from Manila. Victory Liner, Genesis and Joy Bus run regular trips to Baguio. Private cars take TPLEX and climb by Marcos Highway or Kennon Road. Traffic on the mountain roads gets heavy on festival weekends. Travellers often take overnight buses to reach downtown before the roads close.
 

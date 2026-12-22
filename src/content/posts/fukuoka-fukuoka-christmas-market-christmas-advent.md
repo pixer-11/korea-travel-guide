@@ -32,7 +32,7 @@ faq:
   - q: Where is the Fukuoka Christmas market held?
     a: It spreads across the city from Hakata Station to Tenjin. The two hubs are two stops apart on the Fukuoka City Subway Kuko Line, via Nakasu-Kawabata, so they're easy to combine in one evening.
   - q: Do I need tickets?
-    a: Entry terms and any ticket details for the classical concerts are on the organiser's official site. This guide doesn't list prices because none were supplied.
+    a: Entry terms and any ticket details for the classical concerts are on the organiser's official site. This guide doesn't list prices.
   - q: How long should I spend there?
     a: 'Most visitors spend two to three hours: roughly an hour at each hub plus the trip between them. Walking the river route through Nakasu, with a stop at the yatai food stalls, makes it a full evening.'
   - q: Which night is the busiest?
@@ -77,7 +77,7 @@ People eat on their feet and move on, so the crowd shifts all the time. Gloves h
 
 The classical concerts set this event apart from a plain light display. Music is a planned part of the season, not background noise from a speaker. It suits the Advent framing: the run builds towards Christmas Day rather than peaking at the opening.
 
-Performers, venues and concert dates are not part of the facts we have, so we won't guess at them. The concert schedule lives on the organiser's official site, along with any seating or ticket terms for individual performances.
+This guide doesn't list performers, venues or concert dates. The concert schedule lives on the organiser's official site, along with any seating or ticket terms for individual performances.
 
 ## Christmas Eve is date night here
 

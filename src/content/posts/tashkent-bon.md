@@ -41,7 +41,7 @@ Inside, the walls are bare brick. That puts it with the warehouse-style bars spr
 
 The menu mixes European and Central Asian cooking. That's the useful thing to know before you sit down. You get a bar menu that sits halfway between a bistro and a plov house.
 
-We weren't given the exact menu, and a new place changes its dishes often, so we won't list them. Read the menu like this:
+This guide doesn't list the dishes, as a new place changes them often. Read the menu like this:
 
 - **Central Asian side:** look for the familiar Uzbek ingredients, like lamb, flatbread, herbs and dairy, used in new ways.
 - **European side:** bistro-style plates that go with the drinks.

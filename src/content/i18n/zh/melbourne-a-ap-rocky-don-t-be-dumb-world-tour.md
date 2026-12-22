@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: melbourne-a-ap-rocky-don-t-be-dumb-world-tour
-srcHash: '7c3f3ef51220'
+srcHash: 'c9d156907505'
 title: A$AP Rocky「Don't Be Dumb」世界巡演墨尔本站：日期、门票与场馆
 description: A$AP Rocky「Don't Be Dumb」世界巡演墨尔本站在罗德·拉沃尔球场（Rod Laver Arena）连演多晚，日程为2026年12月5日至7日。
 quickAnswer: A$AP Rocky「Don't Be Dumb」世界巡演墨尔本站在罗德·拉沃尔球场（Rod Laver Arena）连演多晚，日程为2026年12月5日至7日。球场位于墨尔本公园（Melbourne Park），从中央商务区的弗林德斯街（Flinders Street）出发，步行或搭电车很快就能到。购票链接可在巡演主办方及球场官方活动页面找到。
@@ -13,7 +13,7 @@ faq:
   - q: 门票在哪里出售？
     a: 每晚的门票均通过巡演主办方和球场官方活动页面发售。无效门票通常出自非官方转售网站。
   - q: A$AP Rocky墨尔本站有哪些暖场嘉宾？
-    a: 现有资料中没有提到暖场嘉宾和演出时间，因此本指南不作列出。这类信息由官方活动页面公布。
+    a: 本指南不列出暖场嘉宾和演出时间。这类信息由官方活动页面公布。
   - q: 场馆是否无现金支付？需要给小费吗？
     a: 在墨尔本的演出场馆，刷卡和手机支付是常态。酒吧和餐饮摊位都不需要给小费。如打算买酒，请随身携带带照片的身份证件。
 ---
@@ -24,7 +24,7 @@ A$AP Rocky在墨尔本不止演一晚。「Don't Be Dumb」世界巡演在罗德
 
 这样一来，选择也就多了。每晚都是单独售票的独立场次。12月初正值圣诞前夕，也是夏天刚开始的时候，墨尔本乐迷常常根据自己的周末安排来挑日子。
 
-这位来自哈莱姆的说唱歌手出身于A$AP Mob团体，作品从混音带*Live.Love.A$AP*一路延续到*Long.Live.A$AP*、*At.Long.Last.A$AP*和*Testing*。现场观众大多能从头到尾跟唱《F**kin' Problems》和《Praise the Lord (Da Shine)》。现有资料中没有提到暖场嘉宾和演出时间，因此这里不作列出。
+这位来自哈莱姆的说唱歌手出身于A$AP Mob团体，作品从混音带*Live.Love.A$AP*一路延续到*Long.Live.A$AP*、*At.Long.Last.A$AP*和*Testing*。现场观众大多能从头到尾跟唱《F**kin' Problems》和《Praise the Lord (Da Shine)》。这里不列出暖场嘉宾和演出时间。
 
 ## 河畔的球场
 

@@ -39,7 +39,9 @@ faq:
   - q: Where can I eat near the arena?
     a: Pavilion Bukit Jalil, the shopping mall next to the sports complex, has food courts and restaurants. Food and drink stalls also usually set up along the approaches to the arena on match days.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the same event as kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton, which is live and now receives this address. Decided 2026-12-22.
 ---
 
 ## A Super 1000 in a badminton country

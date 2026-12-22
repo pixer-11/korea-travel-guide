@@ -91,6 +91,6 @@ At the other end of the park, Dhoby Ghaut leads straight onto Orchard Road. Its 
 
 ## Tickets and where the details live
 
-The concert promoter's listing carries the ticket links for this Singapore date. The band's official website keeps the full 15th Anniversary Tour schedule alongside it. This guide doesn't quote prices or set times, because none were supplied to us. Ticket tiers and door times are set by the promoter and printed on the ticket itself.
+The concert promoter's listing carries the ticket links for this Singapore date. The band's official website keeps the full 15th Anniversary Tour schedule alongside it. This guide doesn't quote prices or set times. Ticket tiers and door times are set by the promoter and printed on the ticket itself.
 
 Most fans flying in from elsewhere in the region stay near Clarke Quay, City Hall or Orchard. Each is a short MRT ride or walk from the lawn, which matters on a night that ends with thousands of people leaving at once.

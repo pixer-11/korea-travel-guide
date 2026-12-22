@@ -50,7 +50,7 @@ draft: false
 
 ## Three nights in Kingsland
 
-Eden Park is New Zealand's national stadium, and in March 2027 it belongs to Bruno Mars. The Auckland dates are March 13, 14 and 16, 2027. All three are stadium shows, and all three are sold out. There is no show on Sunday, March 15.
+Eden Park is New Zealand's national stadium, and in March 2027 it belongs to Bruno Mars. The Auckland dates are March 13, 14 and 16, 2027. All three are stadium shows, and all three are sold out. There is no show on Monday, March 15.
 
 That gap matters if you are flying in. A Saturday ticket and a Tuesday ticket fall either side of a free day, so out-of-town fans often stretch the trip to cover both a show and a day in the city.
 

@@ -70,7 +70,7 @@ A Bib Gourmand is not a star. The Michelin Guide gives it to restaurants where i
 
 The Michelin Guide only began covering Mexico in 2024. Cobarde's Bib Gourmand puts it among the first Mexican restaurants the guide singled out for good value. Treat it as a mid-range table with ambitious cooking, not a luxury blowout.
 
-We haven't been given prices. The current menu and prices will be on Cobarde's official channels or at the restaurant itself.
+This guide doesn't list prices. The current menu and prices will be on Cobarde's official channels or at the restaurant itself.
 
 ## Booking a table at a brand-new opening
 

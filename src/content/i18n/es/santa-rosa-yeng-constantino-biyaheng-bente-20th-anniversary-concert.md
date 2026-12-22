@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santa-rosa-yeng-constantino-biyaheng-bente-20th-anniversary-concert
-srcHash: '3dc40920ddf2'
+srcHash: 'b253e1bad29b'
 title: 'Concierto del 20.º aniversario «Biyaheng Bente» de Yeng Constantino: fechas, entradas y recinto (Santa Rosa)'
 description: El concierto del 20.º aniversario «Biyaheng Bente» de Yeng Constantino ocupa en Santa Rosa (Laguna) el fin de semana del 4 al 6 de diciembre de 2026, de viernes a domingo.
 quickAnswer: El concierto del 20.º aniversario «Biyaheng Bente» de Yeng Constantino ocupa en Santa Rosa (Laguna) el fin de semana del 4 al 6 de diciembre de 2026, de viernes a domingo. Con él se cumplen veinte años de su victoria en la primera temporada de Pinoy Dream Academy, en 2006. El organizador publica en sus canales oficiales tanto el recinto como los enlaces de venta de entradas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué significa «Biyaheng Bente»?
     a: Viene a ser «un viaje de veinte años». El nombre alude a las dos décadas transcurridas desde que Yeng ganó la primera temporada de Pinoy Dream Academy, en 2006.
   - q: ¿Dónde se publica la información sobre entradas y recinto?
-    a: El organizador da a conocer el recinto, los enlaces de venta y las normas de acceso en sus canales oficiales. Esta guía no menciona precios porque no se han facilitado.
+    a: El organizador da a conocer el recinto, los enlaces de venta y las normas de acceso en sus canales oficiales. Esta guía no menciona precios.
   - q: ¿Dónde suelen alojarse los fans que vienen de fuera?
     a: Lo habitual es elegir algún hotel en los alrededores de Nuvali o de Paseo de Santa Rosa. Así se evita volver de madrugada hacia el norte por la SLEX.
 ---
@@ -22,7 +22,7 @@ faq:
 
 El título no deja lugar a dudas: en filipino, *biyahe* significa «viaje» y *bente*, «veinte». En 2006, Yeng Constantino se proclamó ganadora de la primera temporada de Pinoy Dream Academy, el programa de ABS-CBN. Es una de las pocas triunfadoras de un *reality* que acabaron componiendo sus propios éxitos: suyas son «Salamat», «Hawak Kamay», «Jeepney Love Story» e «Ikaw».
 
-Ese repertorio marca el ambiente de la sala. «Hawak Kamay» es un himno para cantar de la mano, mientras que «Ikaw» se ha convertido en un clásico de las bodas filipinas. En sus conciertos, el público suele corear estribillos enteros sin que nadie se lo pida. Como el repertorio no figura entre los datos publicados, no cabe esperar nada concreto, salvo un espectáculo de aniversario construido sobre dos décadas de canciones.
+Ese repertorio marca el ambiente de la sala. «Hawak Kamay» es un himno para cantar de la mano, mientras que «Ikaw» se ha convertido en un clásico de las bodas filipinas. En sus conciertos, el público suele corear estribillos enteros sin que nadie se lo pida. Esta guía no recoge el repertorio, así que no cabe esperar nada concreto, salvo un espectáculo de aniversario construido sobre dos décadas de canciones.
 
 ## Tres noches en Santa Rosa (Laguna)
 

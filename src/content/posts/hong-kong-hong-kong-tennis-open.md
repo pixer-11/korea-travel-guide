@@ -32,7 +32,8 @@ faq:
     a: Tin Hau Temple, the Noonday Gun on the waterfront and the Causeway Bay shopping streets are all within about fifteen minutes on foot. The cha chaan teng diners nearby are good for a quick meal between sessions.
 aiGenerated: true
 draft: true
-heldReason: content
+heldReason: duplicate
+heldFinal: the same ATP 250 as hong-kong-atp-hong-kong-tennis-open, which is live; publishing both would compete with itself. Decided 2026-12-22.
 ---
 
 ## Eight days of January tennis

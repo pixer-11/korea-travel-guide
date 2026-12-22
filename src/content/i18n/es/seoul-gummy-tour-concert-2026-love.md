@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-gummy-tour-concert-2026-love
-srcHash: '8afc36cd3bb0'
+srcHash: 'b58660ccfa8d'
 title: 'GUMMY Tour Concert 2026: Love: fechas, entradas y recinto (Seúl)'
 description: 'Las fechas de GUMMY Tour Concert 2026: Love en Seúl son el 12 y el 13 de diciembre de 2026, en el Jangchung Arena.'
 quickAnswer: 'Las fechas de GUMMY Tour Concert 2026: Love en Seúl son el 12 y el 13 de diciembre de 2026, en el Jangchung Arena. El pabellón se encuentra en Jangchung-dong, en el distrito de Jung-gu, a un corto paseo de la estación Universidad Dongguk (Dongguk University Station, línea 3). En lugar de un estadio, estas dos noches reúnen en una sala cubierta de tamaño medio a una de las voces más conocidas del R&B y la balada coreanos.'
@@ -82,4 +82,4 @@ El organizador publica las fechas, la distribución de asientos y los enlaces de
 
 En los conciertos coreanos más solicitados, la reventa fuera de los canales oficiales es habitual, y las estafas también. Por lo general, los fans compran únicamente a los vendedores oficiales.
 
-Los horarios y los precios no figuran aquí porque no formaban parte de los datos verificados. Ambos aparecen en la ficha oficial de venta de cada noche.
+Los horarios y los precios no figuran aquí. Ambos aparecen en la ficha oficial de venta de cada noche.

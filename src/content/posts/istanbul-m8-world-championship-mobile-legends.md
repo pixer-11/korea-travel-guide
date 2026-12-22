@@ -1,19 +1,19 @@
 ---
 title: 'M8 World Championship (Mobile Legends): Dates, Tickets & Venue (Istanbul)'
-description: The M8 World Championship (Mobile Legends) takes place across venues in Istanbul, Turkey, from December 17, 2026 to January 23, 2027.
+description: The M8 World Championship (Mobile Legends) plays its Knockout Stage at ESA Espor Arena in Istanbul on January 14 to 19, 2027, and its Grand Finals at Ora Arena on January 23.
 country: Turkey
 region: Istanbul
 category: event
 pubDate: '2026-11-22'
-eventStartDate: '2026-12-17'
+eventStartDate: '2027-01-14'
 eventEndDate: '2027-01-23'
 eventRecurring: true
-eventVenue: ESA Arena / Ora Arena
+eventVenue: ESA Espor Arena / Ora Arena
 eventOrganizer:
   name: MOONTON Games
   url: https://en.moonton.com/
 eventOffers:
-  url: https://visitesports.com/locations/tr
+  url: https://www.biletix.com/etkinlik-grup/5658352273/TURKIYE/en/mobile-legends-bang-bang-m8-world-championship-2027
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Istanbul_City_skyline_at_Sunset.jpg/3840px-Istanbul_City_skyline_at_Sunset.jpg'
@@ -27,21 +27,22 @@ gallery: []
 tags:
   - istanbul
   - event
-quickAnswer: 'The M8 World Championship (Mobile Legends) takes place across venues in Istanbul, Turkey, from December 17, 2026 to January 23, 2027. Moonton, the publisher behind Mobile Legends: Bang Bang, runs the M-series and publishes the schedule, venue details and ticket links through its official MLBB esports channels. The final stages fall at the end of that five-week window, in the middle of an Istanbul winter.'
+quickAnswer: 'The M8 World Championship (Mobile Legends) has its ticketed days in Istanbul in January 2027: the Knockout Stage at ESA Espor Arena on January 14 to 19, and the Grand Finals at Ora Arena on Saturday, January 23. Tickets are sold on Biletix. The Swiss Stage is also in Istanbul, earlier in January, while the December Wild Card round belongs to Bangkok, not Istanbul.'
 faq:
   - q: When is the M8 World Championship held?
-    a: M8 runs from December 17, 2026 to January 23, 2027 in Istanbul, Turkey. In earlier M-series editions the grand final was played on the last day of the event.
+    a: The Knockout Stage is on January 14 to 19, 2027, and the Grand Finals are on Saturday, January 23, 2027, all in Istanbul. The Swiss Stage comes first, also in Istanbul in early January. The Wild Card round in December is in Bangkok, Thailand.
   - q: Where is M8 held in Istanbul?
-    a: 'M8 is held across several venues in Istanbul rather than one arena. Moonton, the publisher of Mobile Legends: Bang Bang, publishes the venue for each stage on its official MLBB esports channels.'
+    a: The Knockout Stage is at ESA Espor Arena, inside the 42 Maslak mall in the Maslak business district. The Grand Finals are at Ora Arena in Bayrampaşa. Both are on the European side of the city, in different districts.
   - q: Where are M8 tickets sold?
-    a: Ticket links come through Moonton's official MLBB esports channels, and the current prices are shown on the official ticketing pages linked there.
+    a: Biletix sells the tickets, with a separate listing for each knockout day and for the Grand Finals. Moonton, the game's publisher, gives verified players early access to Grand Finals seats through its Gen-M scheme. Current prices are on the Biletix pages.
   - q: How do I get from Istanbul's airports into the city?
     a: From Istanbul Airport (IST), take the M11 metro or a Havaist bus. Sabiha Gökçen (SAW) on the Asian side is linked by the M4 metro. An Istanbulkart transit card covers the metro, trams, Marmaray and city ferries.
   - q: What is Istanbul's weather like during M8?
-    a: Late December and January are usually cool, damp and grey, with temperatures in single digits Celsius, frequent rain and occasional snow. A warm, waterproof layer is useful for transit and ferry crossings.
+    a: January is usually cool, damp and grey, with temperatures in single digits Celsius, frequent rain and occasional snow. A warm, waterproof layer is useful for transit and ferry crossings.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
+updatedDate: '2026-12-22'
 ---
 
 ## A world final a long way from home
@@ -52,35 +53,37 @@ Istanbul is a different stage. The game's biggest followings sit in Indonesia, t
 
 The M8 World Championship is the top international MLBB tournament of the year. Teams that qualify through regional leagues meet in one bracket for the world title. Philippine and Indonesian sides won the early editions, and that regional rivalry still drives most of the noise in the arena.
 
-## Dates: five weeks across the New Year
+## Dates: knockouts, then a final four days later
 
-M8 runs from December 17, 2026 to January 23, 2027. That is a long event by esports standards, and it straddles Christmas, New Year's Eve and the first weeks of January.
+The part of M8 that sells tickets fits into ten days. The Knockout Stage is on January 14, 15, 16, 17, 18 and 19, 2027. The Grand Finals follow on Saturday, January 23.
 
-Earlier M-series editions built from a wildcard round through group or Swiss-style play into a knockout bracket, with the grand final on the last day. M8's own match-by-match schedule sits with Moonton. Most travelling fans pick a slice of the event rather than all five weeks:
+Before that comes the Swiss Stage, also in Istanbul. Esports calendars list it from January 3. Moonton's ticket announcement covers the Knockout Stage and the Grand Finals, and gives no hall for the Swiss Stage. Most travelling fans pick a slice of the event:
 
-- **Opening days:** the widest field, and the most teams on the schedule each day.
-- **Late knockouts and grand final:** the fewest matches, the loudest rooms, and the heaviest demand for seats.
-- **The New Year stretch:** Istanbul's own celebrations overlap with the bracket.
+- **Early knockout days:** eight teams still in, and the most matches to watch.
+- **Late knockouts and Grand Finals:** the fewest matches, the loudest rooms, and the heaviest demand for seats.
+- **The gap in between:** the ticketed days skip January 20 to 22, which leaves three free days for the city.
 
 ## Tickets and venues
 
-The facts are simple. M8 is held across venues in Istanbul, not one single arena. Moonton publishes the venue for each stage and the ticket links on its official MLBB esports channels, and that is where the authoritative information lives.
+- **Knockout Stage:** ESA Espor Arena, inside the 42 Maslak mall in Maslak, a business district in Sarıyer.
+- **Grand Finals:** Ora Arena, in the Bayrampaşa district.
+- **Tickets:** Biletix, with one listing per day. For the Grand Finals, Moonton gives early access to players who verify their account through its Gen-M scheme.
 
-Because play moves between venues, the stage of the event you attend decides where you sleep. Fans at earlier M-series events typically chose hotels near transit rather than near one building. In Istanbul that means staying close to a metro or Marmaray station.
+Both arenas are on the European side, but they are not close to each other, so the stage you attend decides where you sleep. Fans at earlier M-series events typically chose hotels near transit rather than near one building. In Istanbul that means staying close to a metro or Marmaray station.
 
-Prices are not something this guide prints. They sit on the official ticketing pages linked from Moonton's channels.
+Prices are not something this guide prints. They sit on the Biletix pages.
 
-## New Year's Eve in the middle of a bracket
+## How the bracket works
 
-This is the quirk that sets M8 apart. Few world championships put a major city's biggest night of the year inside the tournament window.
+M8 is split between two countries. In December, ten Wild Card teams play in Bangkok for the last three places in the main stage. No Wild Card match is in Istanbul, so listings that start the event on December 17 are counting the Thai leg.
 
-On New Year's Eve, Istanbul crowds gather along the Bosphorus shoreline and around Taksim Square for fireworks. Ferries and central metro stations get crowded, and some roads near the waterfront close. Visitors planning a match day near December 31 usually leave extra travel time and avoid the waterfront routes late in the evening.
+In Istanbul, sixteen teams enter the Swiss Stage. Three wins send a team through, three losses send it home, and eight survive.
 
-Christmas is not a public holiday in Turkey, so ordinary city life carries on through late December. Shops, restaurants and transit run as normal.
+Those eight play a double-elimination Knockout Stage, so one defeat is not the end. Matches start as best of three, move up to best of five, and finish with a best-of-seven Grand Final.
 
 ## Getting around Istanbul in winter
 
-Istanbul spreads across two continents, and the Bosphorus splits it. Where your venue sits, European side or Asian side, shapes every journey.
+Istanbul spreads across two continents, and the Bosphorus splits it. Both M8 arenas are on the European side, so a hotel there saves a daily crossing.
 
 - **Istanbul Airport (IST):** on the European side, linked to the city by the M11 metro line and Havaist airport buses.
 - **Sabiha Gökçen Airport (SAW):** on the Asian side, linked by the M4 metro line.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-plave-world-tour-keep-it-manic-seoul-encore
-srcHash: '23ecc7b6a940'
+srcHash: 'e3ffa04cb307'
 title: 'PLAVE World Tour: KEEP IT MANIC (Seoul Encore): fechas, entradas y recinto (Seúl)'
 description: 'Las fechas de PLAVE World Tour: KEEP IT MANIC (Seoul Encore) son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Gocheok Sky Dome, en el distrito seulense de Guro.'
 quickAnswer: 'Las fechas de PLAVE World Tour: KEEP IT MANIC (Seoul Encore) son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Gocheok Sky Dome, en el distrito seulense de Guro. Las entradas y el calendario están publicados en world.nol.com, y la gira corre a cargo de la promotora VLAST. Desde la estación de Guil (Guil Station), en la línea 1 del metro de Seúl, se llega al estadio en un paseo corto.'
@@ -22,7 +22,7 @@ faq:
 
 Con el bis de Seúl, PLAVE pone punto final a su gira. KEEP IT MANIC es la primera gira mundial de este grupo virtual de K-pop, y las fechas del bis son del 22 al 24 de enero de 2027. Las tres noches tienen lugar en el Gocheok Sky Dome, y la organización corresponde a VLAST, la agencia del grupo.
 
-La venta de entradas y el calendario de actuaciones están publicados en world.nol.com, el sitio internacional de la plataforma de venta NOL. En esa misma página figuran los planos de asientos y las condiciones de compra. Esta guía no recoge precios ni horarios de apertura de puertas, puesto que ninguno de esos datos se indica aquí.
+La venta de entradas y el calendario de actuaciones están publicados en world.nol.com, el sitio internacional de la plataforma de venta NOL. En esa misma página figuran los planos de asientos y las condiciones de compra. Esta guía no recoge precios ni horarios de apertura de puertas.
 
 ## Un concierto sin cuerpos sobre el escenario
 

@@ -60,7 +60,7 @@ The LiMiNal World Tour is his solo touring run. The title suggests in-between st
 
 ## Tickets, seats and where the details live
 
-The tour's official channels and the authorised ticket seller carry the Tbilisi seating map, the ticket categories and the door times. No figures appear here because none were supplied, and any number printed on this page would be a guess.
+The tour's official channels and the authorised ticket seller carry the Tbilisi seating map, the ticket categories and the door times. No figures appear here.
 
 A few patterns hold for arena K-pop shows like this one:
 

@@ -67,4 +67,4 @@ Because exact hours aren't confirmed here, build in a buffer. Check Sur's curren
 
 A Green Star kitchen usually rewards diners who show up curious rather than in a hurry. If the format allows, ask your server about where a specific ingredient came from or why a dish changed since the last season; this is the kind of place where that question gets a real answer.
 
-Cash versus card, tipping norms and dress expectations aren't confirmed in what's available on Sur, and Taiwan's dining culture varies restaurant to restaurant on all three. Ask when you book, or watch what other diners do if you arrive slightly early. Arriving a few minutes ahead of your reservation, rather than exactly on time, tends to smooth the start of service at smaller, tightly run rooms like this.
+This guide doesn't cover cash versus card, tipping or dress expectations at Sur, and Taiwan's dining culture varies restaurant to restaurant on all three. Ask when you book, or watch what other diners do if you arrive slightly early. Arriving a few minutes ahead of your reservation, rather than exactly on time, tends to smooth the start of service at smaller, tightly run rooms like this.

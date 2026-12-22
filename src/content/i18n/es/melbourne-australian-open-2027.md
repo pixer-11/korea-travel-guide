@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: melbourne-australian-open-2027
-srcHash: '633dd0b200b2'
+srcHash: 'c5175c694d53'
 title: 'Abierto de Australia 2027: fechas, entradas y sede (Melbourne)'
 description: El Abierto de Australia 2027 se disputará del 11 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Las entradas las vende Tennis Australia en la web oficial del torneo.
-quickAnswer: El Abierto de Australia 2027 se disputará del 11 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Las entradas las vende Tennis Australia en la web oficial del torneo. Las dos semanas de competición empiezan con la semana inaugural, y las finales individuales se jugarán los días 30 y 31 de enero. La mayoría del público llega a pie desde la estación de Flinders Street o en el tranvía que recorre Batman Avenue.
+quickAnswer: El Abierto de Australia 2027 se disputará del 11 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Las entradas las vende Tennis Australia en la web oficial del torneo. La semana inaugural abre el torneo, el cuadro principal empieza el 17 de enero y las finales individuales se jugarán los días 30 y 31 de enero. La mayoría del público llega a pie desde la estación de Flinders Street o en el tranvía que recorre Batman Avenue.
 faq:
   - q: ¿Cuándo se celebra el Abierto de Australia 2027?
-    a: Del 11 al 31 de enero de 2027, en Melbourne Park. El torneo arranca con la semana inaugural y las finales individuales se disputan el 30 y el 31 de enero.
+    a: Del 11 al 31 de enero de 2027, en Melbourne Park. El torneo arranca con la semana inaugural, el cuadro principal empieza el domingo 17 de enero y las finales individuales se disputan el 30 y el 31 de enero.
   - q: ¿Dónde se compran las entradas para el Abierto de Australia 2027?
     a: Las vende Tennis Australia, la entidad organizadora, a través de la web oficial del torneo. En ella también se publican los precios vigentes y lo que incluye cada tipo de entrada.
   - q: ¿Cómo se llega a Melbourne Park?
@@ -18,7 +18,7 @@ faq:
     a: La Política de Calor Extremo del torneo permite suspender los partidos en las pistas exteriores y cerrar las cubiertas retráctiles de las tres pistas principales. Lo habitual es llevar sombrero y protector solar, y rellenar la botella en las fuentes de agua potable repartidas por el recinto.
 ---
 
-Pistas azules, la cubierta blanca del Rod Laver Arena y, tras los árboles de Birrarung Marr, el perfil urbano de Melbourne: esa es la estampa del primer Grand Slam de la temporada. El Abierto de Australia 2027 se disputará del 11 al 31 de enero en Melbourne Park. Comenzará con la semana inaugural y terminará con las finales individuales del 30 y el 31 de enero.
+Pistas azules, la cubierta blanca del Rod Laver Arena y, tras los árboles de Birrarung Marr, el perfil urbano de Melbourne: esa es la estampa del primer Grand Slam de la temporada. El Abierto de Australia 2027 se disputará del 11 al 31 de enero en Melbourne Park. Comenzará con la semana inaugural, el 17 de enero dará paso al cuadro principal y terminará con las finales individuales del 30 y el 31 de enero.
 
 El recinto se encuentra en el límite del centro de la ciudad y se puede llegar caminando desde el distrito financiero. Esa cercanía explica en buena parte por qué resulta tan fácil acercarse al torneo sin demasiada planificación. Muchos visitantes acuden a una sola sesión de tarde y acaban repitiendo al día siguiente.
 
@@ -26,7 +26,7 @@ El recinto se encuentra en el límite del centro de la ciudad y se puede llegar 
 
 Conocer cómo se estructura el torneo ayuda a elegir los días. Primero llega la semana inaugural, cuando el cuadro está más abierto que nunca y en las pistas exteriores se juega desde primera hora de la mañana.
 
-El resto del mes lo ocupa el cuadro principal. Con cada ronda quedan menos jugadores y los partidos se concentran en menos pistas. El último fin de semana se reserva para las finales individuales:
+El cuadro principal empieza el domingo 17 de enero y ocupa el resto del mes. Con cada ronda quedan menos jugadores y los partidos se concentran en menos pistas. El último fin de semana se reserva para las finales individuales:
 
 - **Sábado 30 de enero:** tradicionalmente, la final individual femenina
 - **Domingo 31 de enero:** tradicionalmente, la final individual masculina

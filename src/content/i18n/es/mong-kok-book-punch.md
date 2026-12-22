@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-book-punch
-srcHash: '363cb5c7c32b'
+srcHash: '8ee9ea8162c2'
 title: 'Book Punch: guía de viaje de Mong Kok (4.7★)'
 description: En la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, se esconde 一拳書館 Book Punch, una librería independiente del rincón de Tong Mi, en Mong Kok (Kowloon). Tiene una valoración de 4.7★ (216 reseñas). Aquí encontrará qué opinan los visitantes, información sobre el horario y consejos prácticos.
 quickAnswer: En el rincón de Tong Mi, en Mong Kok (Kowloon), la librería independiente 一拳書館 Book Punch ocupa la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street. Se llega en un breve paseo desde la estación de MTR de Prince Edward. Como aquí no figura su horario, conviene consultarlo antes de ir. La visita puede completarse con un paseo por Tai Nan Street en dirección a Sham Shui Po.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de MTR más cercana?
     a: Lo habitual es llegar desde la estación de Prince Edward (líneas Tsuen Wan y Kwun Tong), a unos 10–15 minutos a pie en dirección oeste. Desde el suroeste, la estación de Olympic, en la línea Tung Chung, queda a una distancia parecida.
   - q: ¿Cuál es su horario de apertura?
-    a: No se dispone de un horario verificado. Como las librerías independientes de planta alta pueden abrir de forma irregular, consulte la ficha de Google de la tienda o sus redes sociales el mismo día en que piense ir.
+    a: Esta guía no indica el horario. Como las librerías independientes de planta alta pueden abrir de forma irregular, consulte la ficha de Google de la tienda o sus redes sociales el mismo día en que piense ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para curiosear, entre 30–60 minutos. Encaja mejor como una parada dentro de un paseo de media jornada que incluya el Mercado de las Flores, el Jardín de los Pájaros y Tai Nan Street en dirección a Sham Shui Po.
   - q: ¿Qué más hay cerca?

@@ -21,14 +21,14 @@ gallery: []
 tags:
   - istanbul
   - event
-quickAnswer: '"Yoko Ono: Insound and Instructure" was set for Istanbul from June 25 to December 15, 2026, as a retrospective spanning her work from the 1960s to the present. The available details gave no venue address or ticket price. The announced show covered six decades of conceptual and participatory work, and a retrospective of that scope usually takes an hour or two to see.'
+quickAnswer: '"Yoko Ono: Insound and Instructure" was set for Istanbul from June 25 to December 15, 2026, as a retrospective spanning her work from the 1960s to the present. This guide doesn''t list the venue address or ticket price. The announced show covered six decades of conceptual and participatory work, and a retrospective of that scope usually takes an hour or two to see.'
 faq:
   - q: 'What are the exact dates for Yoko Ono: Insound and Instructure in Istanbul?'
     a: The exhibition was dated June 25 through December 15, 2026.
   - q: Where in Istanbul is the exhibition held?
-    a: The available details named no specific venue. Major Istanbul contemporary art venues such as Istanbul Modern and Pera Museum typically host shows of this scale.
+    a: This guide doesn't name a specific venue. Major Istanbul contemporary art venues such as Istanbul Modern and Pera Museum typically host shows of this scale.
   - q: How much do tickets cost?
-    a: The available details gave no ticket prices and did not say whether advance booking was needed.
+    a: This guide doesn't list ticket prices or say whether advance booking was needed.
   - q: How long should I plan to spend at the exhibition?
     a: Retrospectives of this scope usually take one to two hours at least. Ono's work is heavily participatory, so interactive pieces often take longer than a standard walk-through retrospective.
   - q: What kind of work is in the show?
@@ -49,11 +49,11 @@ The title points to the throughline: sound pieces and structural, architectural 
 
 The exhibition was set for June 25 through December 15, 2026, a run of roughly six months. That length pointed to an institution treating this as a flagship show rather than a quick pop-up.
 
-The available details gave no specific opening hours or last-entry time. Retrospectives of this scale typically take one to two hours, more for visitors who linger over the participatory pieces, which often draw queues of people adding their own contribution.
+This guide doesn't list opening hours or a last-entry time. Retrospectives of this scale typically take one to two hours, more for visitors who linger over the participatory pieces, which often draw queues of people adding their own contribution.
 
 ## Venue and tickets
 
-The available details named neither the exact venue nor ticket prices. Istanbul's major contemporary art institutions, such as Istanbul Modern and Pera Museum, are the kind of spaces that host retrospectives at this scale, though neither was named as the host.
+This guide doesn't name the exact venue or list ticket prices. Istanbul's major contemporary art institutions, such as Istanbul Modern and Pera Museum, are the kind of spaces that host retrospectives at this scale, though this guide doesn't name either as the host.
 
 The details also left out the venue address, exact hours, and whether advance booking was required. A general description like this one cannot fill in those points.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-xg-world-tour-the-core
-srcHash: '99501dfc896f'
+srcHash: 'fd1e0a212718'
 title: 'XG World Tour: The Core en Ciudad de México: fecha, boletos y recinto'
 description: 'El domingo 22 de noviembre de 2026, XG World Tour: The Core llega a la Arena CDMX, en la alcaldía Azcapotzalco de Ciudad de México, con el concierto que cierra la etapa norteamericana de la gira.'
 quickAnswer: 'El domingo 22 de noviembre de 2026, XG World Tour: The Core llega a la Arena CDMX, en la alcaldía Azcapotzalco de Ciudad de México, con el concierto que cierra la etapa norteamericana de la gira. Junto al recinto se encuentra la estación Ferrería/Arena Ciudad de México, de la Línea 6 del Metro. Los enlaces para comprar boletos aparecen en el sitio oficial del organizador.'
@@ -32,7 +32,7 @@ Los datos son sencillos: habrá una sola función, en un único recinto, el 22 d
 - **Recinto:** Arena CDMX, Azcapotzalco, Ciudad de México
 - **Boletos:** los enlaces de venta aparecen en el sitio oficial del organizador
 
-No incluimos aquí precios, horario de apertura de puertas ni lista de canciones, porque no se nos proporcionaron. Entre los temas del repertorio de XG figuran "Shooting Star", "Left Right", "Woke Up" y "Mascara", aunque nadie ajeno a la producción sabe qué canciones sonarán en una noche concreta.
+No incluimos aquí precios, horario de apertura de puertas ni lista de canciones. Entre los temas del repertorio de XG figuran "Shooting Star", "Left Right", "Woke Up" y "Mascara", aunque nadie ajeno a la producción sabe qué canciones sonarán en una noche concreta.
 
 ## La Arena CDMX no es la Arena México
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'd1e7e6204aa3'
+srcHash: 'c1f0adc283f2'
 title: KATSEYE「The Wildworld Tour」オークランド公演：日程・チケット・会場ガイド
 description: KATSEYE「The Wildworld Tour」のオークランド公演は2027年3月5日・6日の2日間です。会場はどちらもマフフ・クレセントにあるスパーク・アリーナで、ブリトマートから東へ歩いてすぐの場所です。
 quickAnswer: KATSEYE「The Wildworld Tour」のオークランド公演は2027年3月5日・6日の2日間です。両日とも会場はスパーク・アリーナ（Spark Arena）です。マフフ・クレセント（Mahuhu Crescent）沿いにあり、ブリトマート（Britomart）から東へ少し歩けば着きます。プロモーターはLive Nation New Zealandです。チケットの販売と公演スケジュールの掲載はticketmaster.co.nzが担っています。

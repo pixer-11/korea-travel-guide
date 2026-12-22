@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-babymonsta-2026-27-world-tour-choom-in-jakarta
-srcHash: 'dc07d7ca395e'
+srcHash: '483998ab5d4f'
 title: BABYMONSTA 2026-27 WORLD TOUR [CHOOM] 雅加达站：日期、门票与场馆（雅加达）
 description: BABYMONSTA 2026-27 WORLD TOUR [CHOOM] 雅加达站是BABYMONSTER世界巡演在印尼的一站，日程为2026年10月17日（星期六），场馆为Indonesia Arena。
 quickAnswer: BABYMONSTA 2026-27 WORLD TOUR [CHOOM] 雅加达站是BABYMONSTER世界巡演在印尼的一站，日程为2026年10月17日（星期六），场馆为Indonesia Arena。场馆位于中雅加达塞纳扬（Senayan）的苏加诺体育园区（Gelora Bung Karno）内。前往场馆最方便的方式有三种：乘MRT到Istora Mandiri站或Senayan站，乘TransJakarta 1号走廊线，或乘KRL通勤列车到Palmerah站。
@@ -22,7 +22,7 @@ faq:
 
 七位成员，一座场馆，一个周六之夜。BABYMONSTER是YG娱乐旗下的女子组合，2024年出道。其2026-27世界巡演CHOOM的雅加达站日程为2026年10月17日，场馆为雅加达的Indonesia Arena。巡演名取自韩语中“舞蹈”一词，整场演出的核心是什么，从名字就能看出来。
 
-登台的成员有Ruka、Pharita、Asa、Ahyeon、Rami、Rora和Chiquita。歌单、嘉宾和演出时间都不在已公布的信息之列，因此本文只讲对所有观众都适用的内容：场馆本身、交通路线，以及雅加达K-pop歌迷如何度过这样一个夜晚。
+登台的成员有Ruka、Pharita、Asa、Ahyeon、Rami、Rora和Chiquita。本文不列出歌单、嘉宾和演出时间，只讲对所有观众都适用的内容：场馆本身、交通路线，以及雅加达K-pop歌迷如何度过这样一个夜晚。
 
 ## 近看Indonesia Arena
 

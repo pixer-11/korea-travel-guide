@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-procaccini
-srcHash: '1156aad7835b'
+srcHash: '7f88e4fdbd9e'
 title: 'Procaccini: dónde comer en Milán'
 description: En Procaccini, un restaurante milanés de reciente apertura y ya con estrella Michelin, el chef Emin Haziri firma una cocina contemporánea y muy personal mientras un pianista toca en directo cada noche.
 quickAnswer: En Procaccini, un restaurante milanés de reciente apertura y ya con estrella Michelin, el chef Emin Haziri firma una cocina contemporánea y muy personal mientras un pianista toca en directo cada noche. Conviene reservar con mucha antelación y confirmar con el propio restaurante la dirección, el horario y las condiciones de la reserva. Más que de una comida rápida, se trata de una cena larga que pide disfrutarse sin prisas.
@@ -41,7 +41,7 @@ Aquí no encontrará ningún plato de los que ya ha visto en cien cartas de trat
 
 Nada llena tan rápido un restaurante milanés como una estrella Michelin recién estrenada. Las mesas de la noche son las primeras en agotarse, y los fines de semana se completan antes que los días laborables. Si sus fechas ya están cerradas, reserve antes de emprender el viaje. No cuente con conseguir mesa sin reserva.
 
-No hemos podido obtener los días ni el horario de apertura, así que confírmelos al hacer la reserva. Compruebe también la dirección que figure en la confirmación. Aunque el nombre del local evoca la Via Procaccini, una larga calle de la ciudad, guíese por la dirección que le facilite el restaurante y no por su nombre.
+Esta guía no indica los días ni el horario de apertura, así que confírmelos al hacer la reserva. Compruebe también la dirección que figure en la confirmación. Aunque el nombre del local evoca la Via Procaccini, una larga calle de la ciudad, guíese por la dirección que le facilite el restaurante y no por su nombre.
 
 Por la noche, el metro, los tranvías y las aplicaciones de taxi de Milán llegan sin dificultad a la mayoría de los barrios con buena oferta gastronómica. Cuando tenga la dirección, planifique el trayecto y deje algo de margen. Llegar con prisas y nervios no es el mejor comienzo para una cena que invita a escuchar con calma.
 

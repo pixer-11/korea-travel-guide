@@ -43,7 +43,7 @@ The Dome has opened straight into that view. It is a Japanese omakase restaurant
 
 Omakase translates roughly as "I leave it to you". You don't order from a list. The chef decides what you eat and in what order, one course at a time, according to the season and the day's best produce.
 
-At The Dome, that chef is Terada-San, and the cooking is his. We haven't been given a menu, so we won't pretend to know which courses arrive or how many. The format does tell you a few things worth knowing before you book:
+At The Dome, that chef is Terada-San, and the cooking is his. This guide doesn't list which courses arrive or how many. The format does tell you a few things worth knowing before you book:
 
 - **The meal is paced by the kitchen.** Courses come when they're ready, so arriving late compresses the experience or holds it up.
 - **Dietary needs belong in the booking.** A set sequence is hard to change on the night, so mention allergies or things you don't eat when you reserve.
@@ -65,7 +65,7 @@ The Bund is easy to reach and hard to drive to. Taxis and ride-hails crawl along
 - **By ride-hail:** DiDi works in English and lets foreign cards link up. Set the drop-off on the Bund itself and expect slow traffic close to the water.
 - **From Pudong:** the Bund Sightseeing Tunnel and the Huangpu ferries both cross from the Lujiazui side.
 
-We haven't been given an exact street address. Confirm it with the restaurant when you book, and save the Chinese address in your phone to show a driver.
+This guide doesn't list the exact street address. Confirm it with the restaurant when you book, and save the Chinese address in your phone to show a driver.
 
 ## Booking, paying and eating omakase properly
 

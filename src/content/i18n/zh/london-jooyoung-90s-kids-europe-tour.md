@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-jooyoung-90s-kids-europe-tour
-srcHash: '99f4795a3b0c'
+srcHash: 'd8b72c314aa7'
 title: JOOYOUNG "90s Kids"欧洲巡演伦敦站：日期、门票与场地
 description: JOOYOUNG "90s Kids"欧洲巡演伦敦站的日期为2026年12月4日（星期五），地点在霍克斯顿的庭院剧院（The Courtyard Theatre）。
 quickAnswer: JOOYOUNG "90s Kids"欧洲巡演伦敦站的日期为2026年12月4日（星期五），地点在霍克斯顿的庭院剧院（The Courtyard Theatre）。这是Pitfield Street上的一座小型边缘剧场，从北线的老街站（Old Street）或伦敦地上铁的霍克斯顿站（Hoxton）步行过去都不远。在伦敦看韩国R&B演出，很难找到比这里离歌手更近的场地了。
@@ -62,6 +62,6 @@ faq:
 
 ## 伦敦站在巡演中的位置
 
-"90s Kids"欧洲巡演会带Jooyoung走过多座欧洲城市，伦敦是其中一站。庭院剧院这场演出的票务、开门时间以及年龄限制，均由巡演主办方和场馆负责。由于没有获得相关信息，本文不提供时间和票价。
+"90s Kids"欧洲巡演会带Jooyoung走过多座欧洲城市，伦敦是其中一站。庭院剧院这场演出的票务、开门时间以及年龄限制，均由巡演主办方和场馆负责。本文不提供时间和票价。
 
 伦敦站的与众不同，在于场地本身。Jooyoung的音乐本该在凌晨两点戴着耳机听，而霍克斯顿的这座边缘剧场，大概是现场演出中最接近那种感觉的地方了。

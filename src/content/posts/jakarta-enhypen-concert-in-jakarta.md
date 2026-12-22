@@ -65,7 +65,7 @@ The ride home is the harder part. Pickup points get mobbed at the end of the nig
 
 ## Tickets and the wristband system
 
-The organiser publishes ticket categories, the seat map and the ticket terms on its official channels and through its ticketing partner. This guide carries no prices, and none were supplied, so the seat map and terms are the place to read them.
+The organiser publishes ticket categories, the seat map and the ticket terms on its official channels and through its ticketing partner. This guide carries no prices, so the seat map and terms are the place to read them.
 
 Indonesian promoters commonly make fans swap an e-ticket for a physical wristband before the show. That usually means showing photo ID that matches the name on the booking. Resold tickets and name mismatches can therefore get you turned away at the gate, a costly mistake that hits visitors from abroad more than anyone.
 

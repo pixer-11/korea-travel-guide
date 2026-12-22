@@ -59,7 +59,7 @@ December is a young-wine month. The autumn harvest, *rtveli*, finished only week
 
 ## Date, venue and tickets
 
-The festival is held in Tskaltubo on December 5, 2026. The organiser publishes the specific venue, opening times and ticket links on its official site and social channels. This guide gives no lineup of producers or prices, because none were supplied to us.
+The festival is held in Tskaltubo on December 5, 2026. The organiser publishes the specific venue, opening times and ticket links on its official site and social channels. This guide gives no lineup of producers or prices.
 
 Tskaltubo is small. Its central park and the main avenue of sanatoriums and newer hotels are compact enough to cross on foot, so wherever the event sits in town, it is never far from the rest.
 

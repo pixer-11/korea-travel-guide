@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: phnom-penh-say-sue-me-phnom-penh-concert
-srcHash: '55836796f66d'
+srcHash: '77ccbd204cd1'
 title: Say Sue Me金边演唱会：日期、门票与场地（金边）
 description: 来自釜山的独立摇滚乐队Say Sue Me金边演唱会日期为2026年12月12日，地点为柬埔寨金边的Wayfarer State motodop，仅演出一晚。
 quickAnswer: 来自釜山的独立摇滚乐队Say Sue Me金边演唱会日期为2026年12月12日，地点为柬埔寨金边的Wayfarer State motodop，仅演出一晚。在金边，这种规模的演出通常由场地和主办方在各自的社交媒体主页上发布售票信息和入场时间。多数乐迷会搭乘Grab、PassApp叫来的车或嘟嘟车前往。
@@ -45,7 +45,7 @@ faq:
 - **场地：** Wayfarer State motodop
 - **演出者：** Say Sue Me（韩国独立摇滚）
 
-本文资料中没有入场时间、暖场嘉宾和票价，因此不作揣测。在金边，这种规模的独立演出通常由场地和主办方在各自的社交媒体主页上处理售票和入场事宜，部分本地演出也在门口现场售票。
+入场时间、暖场嘉宾和票价，本文不作揣测。在金边，这种规模的独立演出通常由场地和主办方在各自的社交媒体主页上处理售票和入场事宜，部分本地演出也在门口现场售票。
 
 ## 场地名里的“motodop”
 

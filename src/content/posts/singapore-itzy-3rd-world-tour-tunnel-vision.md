@@ -28,9 +28,9 @@ faq:
   - q: When exactly is the ITZY TUNNEL VISION concert in Singapore?
     a: September 30, 2026 was the announced date for the Singapore stop on the TUNNEL VISION tour.
   - q: Where can I buy tickets?
-    a: Ticket tiers and the sales platform for the Singapore date were not named in the available announcements.
+    a: This guide doesn't list ticket tiers or the sales platform for the Singapore date.
   - q: What venue will the concert be held at?
-    a: The venue was not named in available sources. Singapore shows of this scale use arenas and expo halls that sit a short walk from an MRT station exit.
+    a: This guide doesn't name the venue. Singapore shows of this scale use arenas and expo halls that sit a short walk from an MRT station exit.
   - q: How early should I arrive on the day?
     a: At Singapore arena shows, merch booths and doors typically open several hours before the listed set time, and fans after merch or a spot near the stage tend to turn up well ahead.
   - q: Is this ITZY's first time performing in Singapore?

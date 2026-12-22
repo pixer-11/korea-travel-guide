@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-itzy-3rd-world-tour-tunnel-vision
-srcHash: 'dd26a711fa30'
+srcHash: '35998e6e91f1'
 title: ITZY第三次世界巡演<TUNNEL VISION>伦敦站：日程、票务与场馆
 description: ITZY第三次世界巡演<TUNNEL VISION>伦敦站的日程为2026年9月11日（星期五），地点是温布利公园的温布利OVO竞技场（OVO Arena Wembley），五名成员全员登台。
 quickAnswer: ITZY第三次世界巡演<TUNNEL VISION>伦敦站的日程为2026年9月11日（星期五），地点是温布利公园的温布利OVO竞技场（OVO Arena Wembley），五名成员全员登台。离场馆最近的是朱比利线和大都会线上的温布利公园站（Wembley Park），出站后沿奥林匹克大道（Olympic Way）步行约十分钟即到竞技场入口。
@@ -24,7 +24,7 @@ faq:
 
 对粉丝团MIDZY来说，这次重聚意义不小。Lia曾有一段时间暂停活动，上一轮世界巡演也有部分场次缺席。对于一路关注那段时期的英国粉丝而言，五人同台的演出分量格外重。
 
-本文依据的确定信息只有巡演名称、场馆和日期三项。曲目单、嘉宾和票价都不在其列，因此文中不作任何猜测。
+本文介绍巡演名称、场馆和日期三项。曲目单、嘉宾和票价不在此列出。
 
 ## 走进昔日的帝国游泳馆
 

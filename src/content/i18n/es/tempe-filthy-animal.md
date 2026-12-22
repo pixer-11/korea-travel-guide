@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tempe-filthy-animal
-srcHash: 'e67ff4fbd0b7'
+srcHash: '4ca4c7da6920'
 title: 'Filthy Animal: guía de viaje de Tempe'
 description: Filthy Animal, en Tempe (Arizona), es un restaurante de temática selvática cuyo nombre procede de una frase de Solo en casa y al que Yelp nombró el mejor restaurante nuevo de Estados Unidos (#1).
 quickAnswer: 'Filthy Animal, en Tempe (Arizona), es un restaurante de temática selvática que debe su nombre a una frase de Solo en casa. Yelp lo situó en el puesto #1 de los mejores restaurantes nuevos de Estados Unidos en 2026, por delante de aperturas muy comentadas de Los Ángeles y Nueva York. Cuente con que la demanda estará a la altura de semejante título. Antes de ir, consulte en sus canales oficiales el horario vigente y su política de reservas, y reserve con toda la antelación que pueda.'
@@ -38,7 +38,7 @@ La consecuencia práctica es sencilla: ahora hay más gente que quiere mesa. Lo 
 
 La temática es la selva, un contraste buscado en una ciudad rodeada de tierra de saguaros y cuyas tardes de verano figuran entre las más calurosas de Estados Unidos. Pasar de una calle de Tempe a un comedor selvático forma parte de la gracia.
 
-No disponemos de la carta, ni de una descripción de la decoración, ni de la especialidad de la casa, así que no vamos a hacer conjeturas. Consulte la carta vigente en la web o en las redes sociales del propio restaurante. Las fotos recientes de Yelp le mostrarán el aspecto actual del local. Ambas fuentes le orientarán mejor que una descripción que podría estar desfasada cuando usted vaya.
+Esta guía no recoge la carta, la decoración ni la especialidad de la casa. Consulte la carta vigente en la web o en las redes sociales del propio restaurante. Las fotos recientes de Yelp le mostrarán el aspecto actual del local. Ambas fuentes le orientarán mejor que una descripción que podría estar desfasada cuando usted vaya.
 
 ## Cómo conseguir mesa sin agobios
 

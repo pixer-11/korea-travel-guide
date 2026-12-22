@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: melbourne-bts-world-tour-arirang
-srcHash: '4ca243a62636'
+srcHash: 'ff6b9ccee3a6'
 title: 'BTS World Tour Arirang en Melbourne: fechas, entradas y estadio'
-description: Del 10 al 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador.
-quickAnswer: Del 10 al 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador. Se llega al estadio dando un breve paseo desde la estación Southern Cross, y además queda dentro de la zona de tranvía gratuito de la ciudad (Free Tram Zone). La siguiente parada de la gira tras Melbourne es Sídney.
+description: Los días 10, 12 y 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador.
+quickAnswer: Los días 10, 12 y 13 de febrero de 2027, la gira BTS World Tour Arirang llega al Marvel Stadium, en el barrio de Docklands (Melbourne). Las entradas se venden a través de los canales oficiales del organizador. Se llega al estadio dando un breve paseo desde la estación Southern Cross, y además queda dentro de la zona de tranvía gratuito de la ciudad (Free Tram Zone). La siguiente parada de la gira tras Melbourne es Sídney.
 faq:
   - q: ¿Cuándo actúa BTS en Melbourne dentro de la gira Arirang?
-    a: La gira BTS World Tour Arirang pasará por el Marvel Stadium de Melbourne del 10 al 13 de febrero de 2027. Después seguirá rumbo a Sídney.
+    a: La gira BTS World Tour Arirang pasará por el Marvel Stadium de Melbourne los días 10, 12 y 13 de febrero de 2027. El 11 no hay concierto. Después seguirá rumbo a Sídney.
   - q: ¿Dónde está el Marvel Stadium y cómo se llega?
     a: El Marvel Stadium se encuentra en Docklands, en el extremo occidental del centro financiero de Melbourne (CBD). Desde la estación Southern Cross se llega a pie en pocos minutos cruzando la pasarela peatonal de Bourke Street, y los tranvías de los alrededores circulan dentro de la Free Tram Zone.
   - q: ¿Dónde se venden las entradas?
@@ -22,7 +22,7 @@ faq:
 
 La gira toma su nombre de una canción mucho más antigua que cualquier estadio. «Arirang» es una melodía popular coreana que muchos consideran el himno oficioso del país. Al bautizar con ella la gira mundial de su regreso, BTS deja clara su declaración de intenciones.
 
-En Melbourne, esa bandera se izará en el Marvel Stadium, un gran recinto de acero y cristal situado en el extremo occidental del CBD, justo donde la ciudad se asoma a Victoria Harbour. Los conciertos tendrán lugar del 10 al 13 de febrero de 2027, y luego la gira pondrá rumbo al norte, hacia Sídney.
+En Melbourne, esa bandera se izará en el Marvel Stadium, un gran recinto de acero y cristal situado en el extremo occidental del CBD, justo donde la ciudad se asoma a Victoria Harbour. Los tres conciertos son el miércoles 10, el viernes 12 y el sábado 13 de febrero de 2027, y luego la gira pondrá rumbo al norte, hacia Sídney.
 
 En su web oficial, el organizador publica las fechas, la información sobre el recinto y los enlaces de venta. Esa página es la referencia para consultar los planos de asientos y las normas de reventa.
 

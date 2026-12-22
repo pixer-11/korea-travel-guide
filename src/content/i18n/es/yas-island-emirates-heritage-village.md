@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yas-island-emirates-heritage-village
-srcHash: '21fff8ab7f36'
+srcHash: '85f6d3819628'
 title: 'Aldea del Patrimonio de los Emiratos (Emirates Heritage Village): guía de viaje de Abu Dabi (4.3★)'
 description: En el rompeolas de la Corniche de Abu Dabi, junto a Marina Mall, se alza la Aldea del Patrimonio de los Emiratos. Tiene una valoración de 4.3★ con 12,689 reseñas. Aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Aldea del Patrimonio de los Emiratos (Emirates Heritage Village) ocupa el rompeolas (Breakwater) contiguo a Marina Mall, en el extremo occidental de la Corniche de Abu Dabi. Esta reconstrucción de un poblado tradicional del desierto acoge exposiciones y eventos, y la visita suele llevar una o dos horas. Abre todos los días de 9am a 4pm, salvo el viernes, cuando lo hace de 7:30am a 12pm y de nuevo de 3pm a 9pm. Conviene ir por la mañana o un viernes por la tarde.
@@ -61,7 +61,7 @@ No se trata de un parque temático, sino de un espacio cultural gestionado por e
 - **Acepte el café si se lo ofrecen.** A veces los anfitriones sirven *gahwa*, un café árabe aromatizado con cardamomo, desde una *dallah* de latón. Tome la tacita con la mano derecha y, cuando no quiera más, agítela suavemente.
 - **Aprenda un saludo.** A un «As-salamu alaykum» le responderán con calidez, y «Shukran» significa gracias.
 
-No disponemos de datos sobre el precio de la entrada, así que consulte la información oficial o pregunte en la puerta. Los dueños de los puestos del zoco fijan sus propios precios, por lo que conviene llevar billetes pequeños para las compras menudas.
+Esta guía no indica el precio de la entrada, así que consulte la información oficial o pregunte en la puerta. Los dueños de los puestos del zoco fijan sus propios precios, por lo que conviene llevar billetes pequeños para las compras menudas.
 
 ## Una visita combinada con el rompeolas
 

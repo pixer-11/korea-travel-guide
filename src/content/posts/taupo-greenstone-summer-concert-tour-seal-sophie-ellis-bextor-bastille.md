@@ -62,7 +62,7 @@ The line-up covers three decades of radio. Each act brings songs most of the cro
 - **Sophie Ellis-Bextor** brings disco-pop. "Murder on the Dancefloor" is the one people wait for, and it found a whole new audience in recent years.
 - **Bastille** are the London indie-pop band behind "Pompeii", whose wordless "eh-eh-oh" chant suits an outdoor crowd.
 
-The facts here give no running order beyond Seal headlining, and no set lengths or stage times. Treat any times you see quoted elsewhere with caution unless they come from the promoter.
+Beyond Seal headlining, this guide gives no running order, set lengths or stage times. Treat any times you see quoted elsewhere with caution unless they come from the promoter.
 
 ## Two Lakes, Two Nights: The Wānaka–Taupō Split
 
@@ -111,4 +111,4 @@ Late January is peak season, so the town fills up. Visitors who can't find a bed
 
 ## Where the Details Live
 
-Prices, seating layouts, door times and age rules belong to the tour's promoter and its ticketing partner. None of those figures appear here, because no figure was supplied to us and a guessed one would only mislead. The fixed facts are the ones above: Wānaka on January 30, Taupō on January 31, 2027, with Seal, Sophie Ellis-Bextor and Bastille on the bill.
+Prices, seating layouts, door times and age rules belong to the tour's promoter and its ticketing partner. None of those figures appear here. The fixed facts are the ones above: Wānaka on January 30, Taupō on January 31, 2027, with Seal, Sophie Ellis-Bextor and Bastille on the bill.

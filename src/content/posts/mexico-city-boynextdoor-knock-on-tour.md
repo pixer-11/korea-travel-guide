@@ -55,7 +55,7 @@ The show belongs to the 'KNOCK ON Vol. 2' tour, the group's North American leg. 
 
 The essentials are simple. The Mexico City stop is on November 24, 2026, as announced.
 
-The organiser publishes the venue, door times and ticket links on its official tour listing. This page doesn't name the hall or the start time, because those specifics are not among the facts we hold. We'd rather leave a gap than send you to the wrong side of a city of over nine million people.
+The organiser publishes the venue, door times and ticket links on its official tour listing. This page doesn't name the hall or the start time.
 
 For context, Mexico City's big K-pop nights usually land in a handful of rooms:
 

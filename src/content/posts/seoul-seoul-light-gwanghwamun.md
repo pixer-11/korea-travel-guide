@@ -55,7 +55,7 @@ The setting does a lot of the work. At the north end, the stone gate of Gwanghwa
 
 This edition runs from **December 11, 2026 to January 3, 2027**. Those dates take in Christmas, the last week of the year and the first days of January.
 
-The exhibition is held outdoors on a public square. Earlier editions were free to walk through, with no gate at the edge of the square. The organiser publishes the dates, programme and any ticketed elements on its official Seoul Light pages. This guide prints no times or prices, because none were given to us.
+The exhibition is held outdoors on a public square. Earlier editions were free to walk through, with no gate at the edge of the square. The organiser publishes the dates, programme and any ticketed elements on its official Seoul Light pages. This guide prints no times or prices.
 
 ## Getting to Gwanghwamun Square
 

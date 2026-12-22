@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: zapopan-charros-korima-run
-srcHash: 'bc26e1cac0b7'
+srcHash: '48f689528a28'
 title: 'Charros Kórima Run: fechas, inscripción y sede (Zapopan)'
 description: La Charros Kórima Run de Zapopan es una carrera benéfica de 3K y 5K. La fecha es el domingo 24 de enero de 2027, en Arcos de Zapopan 2a.
-quickAnswer: La Charros Kórima Run de Zapopan es una carrera benéfica de 3K y 5K. La fecha es el domingo 24 de enero de 2027, y la sede es Arcos de Zapopan 2a. Sección, una zona residencial del norte de la ciudad. El organizador es Asdeporte, que publica en su plataforma la inscripción y los detalles de la carrera. Aquí no figuran ni la hora de salida ni el precio de inscripción, porque ninguno de los dos forma parte de la información conocida de la prueba.
+quickAnswer: La Charros Kórima Run de Zapopan es una carrera benéfica de 3K y 5K. La fecha es el domingo 24 de enero de 2027, y la sede es Arcos de Zapopan 2a. Sección, una zona residencial del norte de la ciudad. El organizador es Asdeporte, que publica en su plataforma la inscripción y los detalles de la carrera. Aquí no figuran ni la hora de salida ni el precio de inscripción.
 faq:
   - q: ¿Cuándo y dónde es la Charros Kórima Run?
     a: La fecha es el domingo 24 de enero de 2027. La sede es Arcos de Zapopan 2a. Sección, una zona residencial del norte de Zapopan, Jalisco.

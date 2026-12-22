@@ -53,7 +53,7 @@ For MOA, the fandom name for TXT followers, a dome show is the top level of a Ja
 
 Japanese legs of K-pop tours follow their own ticketing system. Tickets usually go out by lottery rather than first come, first served. The official Japanese fan club runs the first rounds, and the big Japanese ticket platforms handle general rounds after that.
 
-The organiser publishes the dates, ticket links and entry rules for "Steal the Wind" through TXT's official Japanese channels. No ticket price appears in this guide, because none has been supplied here.
+The organiser publishes the dates, ticket links and entry rules for "Steal the Wind" through TXT's official Japanese channels. No ticket price appears in this guide.
 
 At Japanese dome shows, digital tickets on a smartphone app are now the norm. Seat numbers often appear in the app only a short time before entry, and ID checks at the gate are common. The name on the ticket has to match the person holding it, so resale outside the official trade systems is a real risk.
 

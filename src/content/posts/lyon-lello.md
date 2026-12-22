@@ -57,7 +57,7 @@ Once you're inside, walk the aisles slowly. Stalls are packed closely together, 
 
 Lello's three-in-one setup is the most useful thing to understand before you go. You don't have to come for a full sit-down meal. Because it is also a fine-food shop, you can go in just to buy Italian products and take them home or back to your hotel.
 
-The catering side is aimed at people in Lyon planning a gathering. If you're staying in an apartment or hosting a group, ask about it directly. We weren't given a menu or a product list, so we won't guess at dishes. The counter itself shows you what's available that day.
+The catering side is aimed at people in Lyon planning a gathering. If you're staying in an apartment or hosting a group, ask about it directly. This guide doesn't list the menu or the products. The counter itself shows you what's available that day.
 
 This kind of flexibility fits the Halles well. Lyonnais come here to shop for food, and they often stay for a plate and a glass of wine. A place where you can do both suits that habit.
 
@@ -97,4 +97,4 @@ If you're shopping to take food away, buy the perishable things last. The Halles
 
 Lello has only been open since spring 2026. Details such as hours, closing days and how bookings work may change while it settles in. Check the restaurant's own listing and the Halles de Lyon Paul Bocuse website for current hours before you go.
 
-The same goes for prices. We weren't given any, so we haven't printed any. Look at the menu posted at the counter or online when you arrive. Allow about an hour for a sit-down meal, and add another hour if you want to walk the rest of the market properly.
+The same goes for prices. Look at the menu posted at the counter or online when you arrive. Allow about an hour for a sit-down meal, and add another hour if you want to walk the rest of the market properly.

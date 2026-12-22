@@ -56,7 +56,7 @@ December is early summer in Auckland. The evenings stay light late, so fans head
 
 BABYMONSTER is a seven-member girl group from YG Entertainment, the agency behind BLACKPINK and BIGBANG. The members are Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita. They come from Korea, Japan and Thailand, reflecting the group's international line-up.
 
-The group's breakout came with "Sheesh" in 2024. Their first full album, *Drip*, followed later that year. The setlist and running order for this tour are not part of what we know, so this guide doesn't guess at them.
+The group's breakout came with "Sheesh" in 2024. Their first full album, *Drip*, followed later that year. This guide doesn't guess at the setlist or running order for this tour.
 
 ## Inside Spark Arena
 

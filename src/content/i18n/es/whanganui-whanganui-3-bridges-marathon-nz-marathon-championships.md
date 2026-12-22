@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whanganui-whanganui-3-bridges-marathon-nz-marathon-championships
-srcHash: '71d848dddb1c'
+srcHash: '1aa9403b03bc'
 title: 'Maratón de los 3 Puentes de Whanganui / Campeonato de Nueva Zelanda de Maratón: fechas, inscripciones y sede (Whanganui)'
 description: La fecha del Maratón de los 3 Puentes de Whanganui / Campeonato de Nueva Zelanda de Maratón es el 6 de diciembre de 2026, en Whanganui. El parque Kowhai es la sede de la carrera.
 quickAnswer: 'La fecha del Maratón de los 3 Puentes de Whanganui (Whanganui 3 Bridges Marathon), que es también el Campeonato de Nueva Zelanda de Maratón, es el 6 de diciembre de 2026. La prueba recorre Whanganui y tiene su sede en el parque Kowhai (Kowhai Park). Aquí la «entrada» es la inscripción del corredor, y los datos para inscribirse aparecen en la web oficial del organizador. Para ver la carrera desde la orilla del río no hace falta nada: está abierta a todo el mundo.'
@@ -34,7 +34,7 @@ La mañana de la carrera, ese césped se convierte en la zona de preparación. A
 
 Esta carrera no tiene entradas para el público. La única «entrada» es la inscripción, y en su web oficial el organizador publica la fecha, la sede, las distancias y los enlaces para inscribirse. Allí figuran también los requisitos para optar al título nacional y las normas que rigen las clasificaciones por categorías de edad.
 
-Los horarios de salida no aparecen en la información en la que se basa esta guía, así que no los incluimos. La fecha de la carrera está fijada: el domingo 6 de diciembre de 2026. En Nueva Zelanda, diciembre es el comienzo del verano, y las carreras de esta zona suelen salir por la mañana, antes de que apriete el calor.
+Esta guía no incluye los horarios de salida. La fecha de la carrera está fijada: el domingo 6 de diciembre de 2026. En Nueva Zelanda, diciembre es el comienzo del verano, y las carreras de esta zona suelen salir por la mañana, antes de que apriete el calor.
 
 ## Cómo llegar a Whanganui
 

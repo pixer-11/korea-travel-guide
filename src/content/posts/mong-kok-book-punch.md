@@ -39,7 +39,7 @@ faq:
   - q: "Which MTR station is closest?"
     a: "Prince Edward station (Tsuen Wan and Kwun Tong lines) is the usual approach, about 10–15 minutes' walk west. Olympic station on the Tung Chung line is a similar walk from the south-west."
   - q: "What are the opening hours?"
-    a: "No verified hours are available. Upstairs independent bookshops can keep irregular schedules, so check the shop's Google listing or social pages on the day you plan to go."
+    a: "This guide doesn't list opening hours. Upstairs independent bookshops can keep irregular schedules, so check the shop's Google listing or social pages on the day you plan to go."
   - q: "How long should I spend there?"
     a: "Around 30–60 minutes for a browse. It works best as one stop on a half-day walk with the Flower Market, the Bird Garden and Tai Nan Street toward Sham Shui Po."
   - q: "What else is nearby?"

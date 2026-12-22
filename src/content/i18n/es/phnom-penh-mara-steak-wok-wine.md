@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-mara-steak-wok-wine
-srcHash: 'a2bb29df7f8d'
+srcHash: '05f034ba466e'
 title: 'Mara Steak, Wok & Wine: guía de viaje de Phnom Penh'
 description: Recién renovado, Mara Steak, Wok & Wine es un restaurante de Phnom Penh elegante y de ambiente urbano chic que da mucho que hablar por su nueva carta, sus ostras del Pacífico y su hora feliz de cócteles de autor.
 quickAnswer: Recién renovado, Mara Steak, Wok & Wine es un restaurante de Phnom Penh elegante y de ambiente urbano chic que da mucho que hablar por su nueva carta, sus ostras del Pacífico y su hora feliz de cócteles de autor. Lo ideal es llegar a la hora feliz y quedarse a cenar. Antes de pedir un vehículo, compruebe en los canales oficiales del restaurante el horario vigente, la franja de la hora feliz y la dirección exacta.
@@ -44,7 +44,7 @@ En restaurantes de este tipo, la franja de la hora feliz suele variar cuando la 
 
 En Phnom Penh, la gente se desplaza en tuk-tuk o con aplicaciones de transporte. Tanto Grab como PassApp funcionan bien. Como la aplicación indica la tarifa antes de confirmar, no hace falta regatear en la acera, algo que se agradece por la noche, cuando uno quiere salir del restaurante sin tener que negociar.
 
-Entre los datos que hemos podido verificar no figura la dirección postal. Por eso, busque el nombre completo del restaurante en su aplicación de mapas y, antes de salir, compare la ubicación marcada con la que indica la propia Mara. La numeración de las calles de Phnom Penh puede resultar confusa, y muchas tienen números parecidos. Los conductores llegan mucho antes con una ubicación marcada en el mapa que con una dirección dicha de viva voz.
+Esta guía no recoge la dirección postal. Por eso, busque el nombre completo del restaurante en su aplicación de mapas y, antes de salir, compare la ubicación marcada con la que indica la propia Mara. La numeración de las calles de Phnom Penh puede resultar confusa, y muchas tienen números parecidos. Los conductores llegan mucho antes con una ubicación marcada en el mapa que con una dirección dicha de viva voz.
 
 ## Reservar, pagar y pedir en Mara
 

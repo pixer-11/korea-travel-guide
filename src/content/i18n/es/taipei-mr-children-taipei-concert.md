@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-mr-children-taipei-concert
-srcHash: '19c802e13965'
+srcHash: '4ae5caf53b7c'
 title: 'Concierto de Mr.Children en Taipéi: fechas, entradas y recinto (Taipéi)'
 description: 'Las fechas del concierto de Mr.Children en Taipéi son el 26 y el 27 de diciembre de 2026: dos noches de la banda de rock japonesa en la capital de Taiwán, un sábado y un domingo.'
 quickAnswer: 'Las fechas del concierto de Mr.Children en Taipéi son el 26 y el 27 de diciembre de 2026: dos noches de la banda de rock japonesa en la capital de Taiwán, un sábado y un domingo. En su web oficial, el organizador publica el recinto, los horarios y los enlaces de venta de entradas. Para moverse por Taipéi, la mayoría de los aficionados utiliza el MRT y paga con la tarjeta EasyCard.'
@@ -37,7 +37,7 @@ Figuran entre los artistas que más discos han vendido en la historia de la mús
 - "HANABI"
 - "GIFT"
 
-No se conoce el repertorio de estas dos noches en Taipéi. En sus conciertos, Mr.Children suele combinar temas recientes con las baladas que les dieron fama. La voz de Sakurai sostiene tanto los grandes estribillos de estadio como las estrofas íntimas acompañadas al piano.
+Esta guía no recoge el repertorio de estas dos noches en Taipéi. En sus conciertos, Mr.Children suele combinar temas recientes con las baladas que les dieron fama. La voz de Sakurai sostiene tanto los grandes estribillos de estadio como las estrofas íntimas acompañadas al piano.
 
 ## Entradas, recinto y detalles importantes
 

@@ -38,7 +38,9 @@ faq:
   - q: What is the weather like in December?
     a: December is the dry season in Ho Chi Minh City. Evenings are warm and rain is unlikely, so light clothing works for an outdoor show.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: content
+eventVerifiedOn: '2026-12-22'
 ---
 
 ## A stadium-sized night in Saigon's dry season

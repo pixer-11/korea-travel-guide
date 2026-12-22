@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-dust-night-run-by-passtiming-kapal-cars-grand-bazaar-istanbul-night-rac
-srcHash: '1071966d03dc'
+srcHash: '0c3aa2a78146'
 title: 'DUST Night Run by PassTiming (carrera nocturna del Kapalıçarşı/Gran Bazar de Estambul): fechas, inscripciones y recorrido (Estambul)'
 description: La fecha de la DUST Night Run by PassTiming (carrera nocturna del Kapalıçarşı/Gran Bazar de Estambul) en esta edición es el 20 de diciembre de 2026. El recorrido rodea la plaza de Çemberlitaş y el Gran Bazar, en el distrito estambulí de Fatih.
 quickAnswer: La fecha de la DUST Night Run by PassTiming (carrera nocturna del Kapalıçarşı/Gran Bazar de Estambul) en esta edición es el 20 de diciembre de 2026, y su escenario son la plaza de Çemberlitaş y las calles del Gran Bazar, en el distrito estambulí de Fatih. De las inscripciones y los dorsales se ocupa la organizadora, PassTiming. Las dos estaciones más próximas, Çemberlitaş y Beyazıt-Kapalıçarşı, son paradas del tranvía T1.
@@ -28,7 +28,7 @@ La DUST Night Run toma como escenario esta plaza y las calles que rodean el Gran
 
 Lo esencial se resume en pocas líneas. La fecha de esta edición es el **20 de diciembre de 2026**. La organiza **PassTiming**, que es también quien gestiona las inscripciones.
 
-Los datos contrastados se limitan a la fecha, la organización y la zona general del recorrido. Como no incluyen distancias, horarios de salida, categorías ni precios, esta guía prefiere omitirlos antes que suponerlos. Esa información, junto con la recogida de dorsales, la encuentran los corredores en los canales de la propia organización.
+Esta guía recoge la fecha, la organización y la zona general del recorrido. No incluye distancias, horarios de salida, categorías ni precios. Esa información, junto con la recogida de dorsales, la encuentran los corredores en los canales de la propia organización.
 
 ## Un domingo con el bazar dormido
 

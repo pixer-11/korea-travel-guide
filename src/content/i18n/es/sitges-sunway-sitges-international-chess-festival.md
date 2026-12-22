@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sitges-sunway-sitges-international-chess-festival
-srcHash: 'bd06df6b1e49'
+srcHash: 'b9ea291643a9'
 title: 'Festival Internacional de Ajedrez Sunway Sitges: fechas, inscripción y sede (Sitges)'
 description: Las fechas del Festival Internacional de Ajedrez Sunway Sitges son del 12 al 22 de diciembre de 2026. La sede es Sitges, la localidad costera catalana situada al suroeste de Barcelona.
 quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de Ajedrez Sunway Sitges son del 12 al 22 de diciembre. La sede es Sitges, la localidad costera catalana situada al suroeste de Barcelona. El torneo forma parte del Circuito FIDE 2026-2027 y atrae a jugadores internacionales de primer nivel. En su web oficial, la organización publica la sede, el calendario y las condiciones de inscripción.
@@ -35,7 +35,7 @@ Esto es lo que se encuentra en una sala así:
 - Árbitros que recorren los pasillos
 - Jugadores que salen entre jugada y jugada para estirar las piernas o echar un vistazo a otras partidas
 
-En esta guía, los únicos datos verificados son el nombre del festival y sus fechas. En su web oficial, la organización publica las fechas, la sede, los horarios de las rondas y la información sobre inscripción y asistencia del público. En los torneos FIDE, los calendarios de rondas y los emparejamientos también suelen aparecer en chess-results.com.
+Esta guía recoge únicamente el nombre del festival y sus fechas. En su web oficial, la organización publica las fechas, la sede, los horarios de las rondas y la información sobre inscripción y asistencia del público. En los torneos FIDE, los calendarios de rondas y los emparejamientos también suelen aparecer en chess-results.com.
 
 ## Cómo seguir una ronda sin romper el silencio
 

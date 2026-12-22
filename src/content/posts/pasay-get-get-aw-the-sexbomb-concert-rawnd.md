@@ -53,7 +53,7 @@ A whole generation of Filipinos knows these songs by heart. In the early 2000s t
 
 The tour runs as a series of rounds, not one fixed date. Additional shows continue through 2026. Each round has its own dates, seating plan and ticket link.
 
-All of that comes from the concert organiser and the arena's ticketing partner. This guide doesn't list prices or seat tiers because none were provided. The seat map and current price for each section appear on the ticketing page for the round you want.
+All of that comes from the concert organiser and the arena's ticketing partner. This guide doesn't list prices or seat tiers. The seat map and current price for each section appear on the ticketing page for the round you want.
 
 ## SM Mall of Asia Arena, by the bay
 

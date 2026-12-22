@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-city-oneus-full-moon-tour
-srcHash: '7bcf27c9a782'
+srcHash: '54533e5edeb0'
 title: 'Gira «FULL MOON» de ONEUS: fechas, entradas y recinto (Nueva York)'
 description: La gira «FULL MOON» de ONEUS tenía fecha en Nueva York el 16 de diciembre de 2026. El concierto estaba programado en Palladium Times Square, una sala bajo el nivel de la calle situada en la esquina de Broadway con West 44th Street, en Midtown Manhattan.
 quickAnswer: La gira «FULL MOON» de ONEUS tenía fecha en Nueva York el 16 de diciembre de 2026. El concierto estaba programado en Palladium Times Square, una sala bajo el nivel de la calle situada en la esquina de Broadway con West 44th Street, en Midtown Manhattan. La venta de entradas, los precios y la hora de apertura de puertas corrían a cargo del vendedor oficial de la gira. La estación de metro más cercana era Times Sq–42 St, a poca distancia a pie hacia el sur del recinto.
@@ -30,7 +30,7 @@ ONEUS debutó en enero de 2019 con «Valkyrie», bajo el sello RBW, con sede en 
 
 Ese mismo año publicaron «LIT», un tema que combina instrumentos tradicionales coreanos con producción electrónica. Todavía hoy es la canción que se menciona al presentar el grupo a los amigos. Los fans se llaman a sí mismos To Moon, así que una gira titulada «FULL MOON» es tanto un guiño al fandom como un simple nombre.
 
-Esta guía no recoge el repertorio ni la formación que subiría al escenario esa noche. Ninguno de los dos datos figuraba en lo anunciado, y las formaciones del K-pop cambian.
+Esta guía no recoge el repertorio ni la formación que subiría al escenario esa noche. Las formaciones del K-pop cambian.
 
 ## Cómo llegar a Palladium Times Square
 

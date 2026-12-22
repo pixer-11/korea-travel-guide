@@ -61,7 +61,7 @@ The essentials:
 - **Format:** stage performances plus cultural activities, held on and around the beach
 - **Season:** peak year-end holidays, which is also Bali's wet season
 
-This guide does not name performers, set times or ticket prices. None of those appear in the information it draws on. Entry to the beach itself is through a village-run gate on the cliff road, and the charge is posted there.
+This guide does not name performers, set times or ticket prices. Entry to the beach itself is through a village-run gate on the cliff road, and the charge is posted there.
 
 On a normal day the sand is lined with umbrellas, loungers and kayaks for hire. Warung serve grilled seafood and cold coconuts at the back of the beach.
 

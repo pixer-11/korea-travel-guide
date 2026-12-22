@@ -75,7 +75,7 @@ The Tashkent Metro is the city's other workhorse, known for its ornately decorat
 
 ## Tickets, doors and seating
 
-No price or start time is printed in this guide, because neither was available. Seat prices, the seating plan and door times are on the promoter's ticket listing and at the Humo Arena box office. That is also where any age rules are posted.
+No price or start time is printed in this guide. Seat prices, the seating plan and door times are on the promoter's ticket listing and at the Humo Arena box office. That is also where any age rules are posted.
 
 Visitors from abroad should know that local ticket sites often take Uzbek bank cards (Uzcard and Humo) more smoothly than foreign Visa or Mastercard. Travellers often find buying in person at the box office simpler. Print or save the ticket on your phone, because entry is by scanned code.
 

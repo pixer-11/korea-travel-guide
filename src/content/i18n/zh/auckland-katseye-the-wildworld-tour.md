@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'd1e7e6204aa3'
+srcHash: 'c1f0adc283f2'
 title: KATSEYE「The Wildworld Tour」奥克兰站：日期、门票与场馆
 description: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。
 quickAnswer: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。主办方为Live Nation New Zealand，门票和演出日程统一在ticketmaster.co.nz发售和公布。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-cherry-paris
-srcHash: 'bfb9d54b16f1'
+srcHash: 'ada0c5d683f0'
 title: 'Cherry: guía de viaje de París'
 description: 'Cherry Paris, en París (Francia), es uno de los locales de moda del momento: qué es, dónde está y cómo conseguir mesa.'
 quickAnswer: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino. Vale la pena ir por la pasta fresca, la burrata y los cócteles al estilo neoyorquino, y conviene reservar con antelación porque el local está muy de moda en este momento. Antes de ir, confirma directamente el horario actual y la política de reservas, ya que ambos pueden cambiar a medida que aumenta la demanda.
@@ -69,6 +69,6 @@ Conviene vestirse pensando en una noche de fiesta y no en una cena informal. La 
 
 ## Cómo llegar y aprovechar la velada
 
-Los detalles concretos de transporte no formaban parte de los datos verificados para esta guía, así que conviene comprobar la dirección de Cherry frente a la estación de Metro más cercana antes de salir. Los distritos centrales de París cuentan con muy buena cobertura de varias líneas, y es muy probable que un restaurante tan de moda como este se encuentre a poca distancia a pie de alguna de ellas.
+Esta guía no recoge los detalles concretos de transporte, así que conviene comprobar la dirección de Cherry frente a la estación de Metro más cercana antes de salir. Los distritos centrales de París cuentan con muy buena cobertura de varias líneas, y es muy probable que un restaurante tan de moda como este se encuentre a poca distancia a pie de alguna de ellas.
 
 Conviene reservar tiempo, antes o después, para pasear por el barrio en el que se encuentra Cherry; un local con esta estética suele estar rodeado de otros bares y restaurantes que merece la pena descubrir en la misma calle o en la siguiente. Lo mejor es tratar la reserva como el punto de partida de la velada, no como el plan completo.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-david-byrne-who-is-the-sky-tour
-srcHash: 'c00b71a723aa'
+srcHash: '7e2ddd19d6e0'
 title: 'David Byrne y su gira «Who Is The Sky?» en Singapur: lo esencial'
 description: La gira «Who Is The Sky?» de David Byrne tenía fecha el 7 de agosto de 2026 en The Star Theatre, dentro de The Star Performing Arts Centre, en Sentosa Gateway (Singapur). Byrne iba a actuar con una banda de 13 integrantes entre músicos, cantantes y bailarines.
 quickAnswer: La fecha anunciada para la gira «Who Is The Sky?» de David Byrne era el 7 de agosto de 2026, en The Star Theatre, dentro de The Star Performing Arts Centre, en Sentosa Gateway (Singapur). Byrne iba a actuar acompañado de una banda de 13 integrantes entre músicos, cantantes y bailarines. Las entradas salieron a la venta antes del concierto. El recinto se encuentra junto al centro comercial VivoCity, y en los alrededores hay de sobra para llenar una tarde.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Con cuánta antelación llegaba el público esa noche?
     a: En este recinto, el público suele calcular un margen de 45-60 minutos antes de que se levante el telón, tiempo suficiente para pasar el control de seguridad y encontrar su asiento.
   - q: ¿Cuánto duraba el espectáculo?
-    a: No se indicó una duración exacta. Las giras teatrales comparables de Byrne, como American Utopia, han durado por lo general unos 100-110 minutos, sin telonero.
+    a: Esta guía no indica una duración exacta. Las giras teatrales comparables de Byrne, como American Utopia, han durado por lo general unos 100-110 minutos, sin telonero.
   - q: ¿Qué había cerca para alargar la noche?
     a: 'Justo al lado del recinto está el centro comercial VivoCity, con restaurantes y tiendas. A un corto trayecto quedan las atracciones de la isla de Sentosa: sus playas, Universal Studios Singapore y el teleférico.'
 ---

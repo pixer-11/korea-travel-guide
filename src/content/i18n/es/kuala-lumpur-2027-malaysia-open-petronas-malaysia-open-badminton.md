@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton
-srcHash: '870f8e94651c'
+srcHash: 'bada07037daa'
 title: 'Open de Malasia de bádminton 2027 (Petronas Malaysia Open): fechas, entradas y sede (Kuala Lumpur)'
 description: Las fechas del Open de Malasia de bádminton 2027 (Petronas Malaysia Open) son del 21 al 31 de enero de 2027. La sede es el Unifi Arena, el pabellón de Bukit Jalil, en Kuala Lumpur, conocido durante años como Axiata Arena.
-quickAnswer: Las fechas del Open de Malasia de bádminton 2027 (Petronas Malaysia Open) son del 21 al 31 de enero de 2027. Su sede es el Unifi Arena, el pabellón de Bukit Jalil, en Kuala Lumpur, que durante años se llamó Axiata Arena. Este torneo BWF Super 1000 dura once días y abre el World Tour de 2027. Además, es la primera competición que adopta el nuevo sistema de puntuación 3x15. La Asociación de Bádminton de Malasia (Badminton Association of Malaysia, BAM), entidad organizadora, anuncia la venta de entradas en bam.org.my.
+quickAnswer: Las fechas del Open de Malasia de bádminton 2027 (Petronas Malaysia Open) son del 21 al 31 de enero de 2027. Su sede es el Unifi Arena, el pabellón de Bukit Jalil, en Kuala Lumpur, que durante años se llamó Axiata Arena. Este torneo BWF Super 1000 dura once días y abre el World Tour de 2027. Además, es la primera competición que adopta el nuevo sistema de puntuación 3x15. Las entradas salieron a la venta el 24 de noviembre de 2026 en ticket2u.com.my.
 faq:
   - q: ¿Cuándo y dónde es el Open de Malasia 2027?
     a: Las fechas del Petronas Malaysia Open son del 21 al 31 de enero de 2027, y la sede es el Unifi Arena de Bukit Jalil, en Kuala Lumpur. Este pabellón, que durante años se llamó Axiata Arena, forma parte del Complejo Deportivo Nacional (National Sports Complex).
   - q: ¿Cómo se llega al Unifi Arena en transporte público?
     a: La opción más directa es la línea Sri Petaling del LRT hasta la estación de Bukit Jalil. Esta se encuentra en el límite del Complejo Deportivo Nacional, a pocos minutos a pie del pabellón. La alternativa habitual es Grab, aunque los puntos de recogida se saturan al terminar cada sesión.
   - q: ¿Dónde se venden las entradas?
-    a: La Asociación de Bádminton de Malasia (BAM) organiza el torneo y anuncia la venta de entradas en bam.org.my. En la edición de 2026, las entradas se vendieron a través de Ticket2U.
+    a: En Ticket2U (ticket2u.com.my), donde la venta se abrió el 24 de noviembre de 2026. El torneo lo organiza la Asociación de Bádminton de Malasia (BAM), cuya web es bam.org.my.
   - q: ¿En qué consiste el nuevo sistema de puntuación 3x15?
     a: Los partidos se juegan al mejor de tres juegos, y cada juego termina a los 15 puntos. El Open de Malasia 2027 es la primera competición que emplea este sistema, vigente durante todo el calendario del BWF World Tour 2027–2028.
   - q: ¿Qué se puede hacer cerca de la sede entre sesiones?
@@ -58,7 +58,7 @@ La afición malasia al bádminton es ruidosa y muy entregada a los suyos, pero s
 
 Conviene conocer algunas otras costumbres:
 
-- **Entradas:** la BAM, como entidad organizadora, anuncia la venta de entradas en bam.org.my. En la edición de 2026 se vendieron a través de Ticket2U, y los aficionados suelen llevar las entradas electrónicas en el móvil para mostrarlas en los accesos.
+- **Entradas:** la venta se abrió el 24 de noviembre de 2026 en ticket2u.com.my, y los aficionados suelen llevar las entradas electrónicas en el móvil para mostrarlas en los accesos.
 - **Sesiones:** las jornadas de las primeras rondas son largas, con partidos repartidos entre varias pistas. Muchos aficionados acuden solo unas horas, mientras que los más incondicionales se quedan desde el primer partido hasta el último.
 - **Pagos:** en el entorno del complejo se usan mucho las tarjetas y los monederos electrónicos como Touch 'n Go. Llevar algo de efectivo resulta útil en los puestos más pequeños.
 - **Fotografía:** el flash molesta a los jugadores cuando siguen el volante, así que los habituales lo mantienen apagado durante los peloteos.
@@ -69,4 +69,4 @@ Bukit Jalil es sobre todo un barrio deportivo, pero en sus alrededores hay sufic
 
 Muy cerca queda el Parque Recreativo de Bukit Jalil (Bukit Jalil Recreational Park), cuyos senderos a la sombra resultan agradables a primera hora de la mañana, cuando refresca. Para un ambiente más local, Sri Petaling está a una sola parada de LRT. Allí se concentran numerosos restaurantes chinos y mamak que siguen llenos hasta tarde, algo muy práctico después de una sesión nocturna.
 
-Las fechas, los enlaces de venta de entradas y el resto de la información del torneo están en la web del organizador, bam.org.my.
+Las entradas se venden en ticket2u.com.my. El resto de la información del torneo está en la web del organizador, bam.org.my.

@@ -60,11 +60,11 @@ STAYC is a six-member group from High Up Entertainment that debuted in November 
 - "Teddy Bear"
 - "Bubble"
 
-We don't have the Sydney setlist, so read that list as the catalogue, not a running order.
+Read that list as the catalogue, not a running order for Sydney.
 
 ## Tickets, tiers and the venue
 
-The venue isn't among the verified details we hold. The tour organiser publishes the venue, the seating map and the ticket links on its official channels. That's the authoritative source for the Sydney night, and for prices too: we don't print any.
+This guide doesn't name the venue. The tour organiser publishes the venue, the seating map and the ticket links on its official channels. That's the authoritative source for the Sydney night, and for prices too: we don't print any.
 
 K-pop fan concert tours usually sell tickets in tiers. Some packages add extras such as a group photo or a send-off. Whatever the Sydney tiers include is listed on the official ticketing page. Popular K-pop dates in Australia attract resale listings, some of them fake. Most fans buy only through the ticketing partner the organiser names.
 

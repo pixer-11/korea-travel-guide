@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taguig-rocky-fake-it-concert-manila
-srcHash: '11fce9aa8060'
+srcHash: 'cac99acf0619'
 title: ROCKY“Fake It”马尼拉演唱会：日期、门票与场地（达义）
 description: ROCKY“Fake It”马尼拉演唱会的举办日期为2026年12月20日，地点为达义市博尼法西奥环球城SM Aura商场内的三星厅（Samsung Hall）。
 quickAnswer: ROCKY“Fake It”马尼拉演唱会的举办日期为2026年12月20日，地点为达义市博尼法西奥环球城（Bonifacio Global City）SM Aura商场内的三星厅（Samsung Hall）。这是韩国说唱歌手ROCKY的一场粉丝演唱会。由于没有轨道交通线路在商场停靠，大多数粉丝选择乘坐Grab或BGC巴士前往。
@@ -45,7 +45,7 @@ SM Aura没有直达的MRT或LRT站点，大多数观众会选择以下几种方�
 
 ## 门票、座位与票档说明
 
-票档和票价由演唱会主办方确定。不同分区价格不同，由于没有获得相关数据，这里不列出具体数字。
+票档和票价由演唱会主办方确定。不同分区价格不同，这里不列出具体数字。
 
 在这样规模的大厅里，最抢手的是离舞台最近的前排区域。K-pop粉丝演唱会常为高价票档附加福利，比如合影、送别会或彩排观看。粉丝通常以本场演出的票档说明为准，不会默认其他场次的福利同样适用。
 

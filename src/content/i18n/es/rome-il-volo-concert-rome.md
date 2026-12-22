@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-il-volo-concert-rome
-srcHash: '8893760d5425'
+srcHash: '2aaeef8a9dc0'
 title: 'Concierto de Il Volo en Roma: fechas, entradas y recinto (Roma)'
 description: El concierto de Il Volo en Roma es el 17 de diciembre de 2026, en el Palazzo dello Sport, el pabellón con cúpula del barrio romano del EUR.
 quickAnswer: El concierto de Il Volo en Roma es el 17 de diciembre de 2026, en el Palazzo dello Sport, el pabellón con cúpula del barrio romano del EUR. La parada más cercana es EUR Palasport, en la Línea B del metro. En la web oficial de Il Volo figuran las fechas de la gira y los enlaces a sus vendedores autorizados de entradas.
@@ -26,7 +26,7 @@ Il Volo lo forman Piero Barone, Ignazio Boschetto y Gianluca Ginoble. Se conocie
 
 En 2015 ganaron el Festival de Sanremo con «Grande amore», y con esa misma canción quedaron terceros en Eurovisión. Entre sus proyectos posteriores figuran un homenaje a los Tres Tenores y un disco dedicado a las bandas sonoras de Ennio Morricone. El público romano suele saberse de memoria los clásicos italianos y los canta a coro.
 
-Desconocemos el orden del repertorio, los teloneros y la hora de apertura de puertas de esta fecha, así que no vamos a hacer conjeturas al respecto.
+Esta guía no recoge el orden del repertorio, los teloneros ni la hora de apertura de puertas de esta fecha.
 
 ## El Palazzo dello Sport por dentro
 

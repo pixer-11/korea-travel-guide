@@ -63,7 +63,7 @@ ONEUS debuted in January 2019 under the Seoul label RBW with "Valkyrie." They bu
 
 That same year they released "LIT," a track that mixes traditional Korean instruments with electronic production. It became the song people still name when they explain the group to friends. Fans call themselves To Moon, so a tour named "FULL MOON" is a nod to the fandom as much as a title.
 
-This guide does not name a setlist or who performs on the night. Neither is part of the announced facts, and K-pop rosters change.
+This guide does not name a setlist or who performs on the night. K-pop rosters change.
 
 ## Reaching Palladium Times Square
 

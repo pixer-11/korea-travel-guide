@@ -25,7 +25,7 @@ faq:
   - q: Where are tickets sold?
     a: Tickets for each night are sold through the tour organiser and the arena's official event page. Unofficial resale sites are the usual source of invalid tickets.
   - q: Who is supporting A$AP Rocky in Melbourne?
-    a: The facts we have don't name any support acts or set times, so this guide doesn't list them. They appear with the official event listing.
+    a: This guide doesn't list support acts or set times. They appear with the official event listing.
   - q: Is the venue cashless and is tipping expected?
     a: Card and phone payments are the norm at Melbourne venues. Tipping isn't expected at bars or food stands. Bring photo ID if you plan to buy alcohol.
 aiGenerated: true
@@ -49,7 +49,7 @@ A$AP Rocky stays in Melbourne for more than one night. The Don't Be Dumb World T
 
 That gives you options. Each night is a separate ticketed show. Melbourne fans often pick a date to suit their weekend plans, since early December lands in the run-up to Christmas and the start of summer.
 
-The Harlem rapper came up with the A$AP Mob collective. His catalogue runs from the *Live.Love.A$AP* mixtape through *Long.Live.A$AP*, *At.Long.Last.A$AP* and *Testing*. Expect a crowd that knows every word of "F**kin' Problems" and "Praise the Lord (Da Shine)". No support acts or set times appear in the facts we have, so we don't list any here.
+The Harlem rapper came up with the A$AP Mob collective. His catalogue runs from the *Live.Love.A$AP* mixtape through *Long.Live.A$AP*, *At.Long.Last.A$AP* and *Testing*. Expect a crowd that knows every word of "F**kin' Problems" and "Praise the Lord (Da Shine)". We don't list any support acts or set times here.
 
 ## The room on the river
 

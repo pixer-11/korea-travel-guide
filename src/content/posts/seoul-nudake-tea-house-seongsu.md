@@ -15,7 +15,7 @@ faq:
   - q: Do I need a reservation for NUDAKE Tea House?
     a: It hasn't been confirmed. The tea house moved to its new 5th-floor space in 2026, so check NUDAKE's official Instagram and the Catch Table app for bookings or a waitlist before you go.
   - q: What are the opening hours?
-    a: We haven't been given a confirmed schedule for the new space. Check NUDAKE's official channels on the day you plan to visit.
+    a: This guide doesn't list opening hours for the new space. Check NUDAKE's official channels on the day you plan to visit.
   - q: How long should I spend there?
     a: About an hour at the tea house is enough. Seongsu is worth half a day, so add Seoul Forest, the shoe street and the pop-up stores along Yeonmujang-gil.
   - q: Can I pay by card, and should I tip?
@@ -42,7 +42,7 @@ That height is the point of difference. Most of Seongsu's cafés compete at stre
 
 NUDAKE is the dessert label linked to the Gentle Monster group. It made its name treating pastry like an art installation: dark, sculptural cakes plated with the attention most people give to gallery pieces. The tea house applies that design-first thinking to a calmer format.
 
-We don't have a confirmed menu for the new space, so we won't guess at what's on it. Look at what the brand has posted most recently before you go. Concepts like this change their offerings with the seasons, and a tea house that has just reopened may still be fine-tuning what it serves.
+This guide won't guess at the menu for the new space. Look at what the brand has posted most recently before you go. Concepts like this change their offerings with the seasons, and a tea house that has just reopened may still be fine-tuning what it serves.
 
 ## Getting to Seongsu-dong
 
@@ -81,6 +81,6 @@ Close by:
 
 ## Before you set out
 
-Two things decide whether your visit goes smoothly. The first is opening hours: we haven't been given a confirmed schedule for the new 5th-floor space. The second is whether it takes bookings. Check both on NUDAKE's official channels on the day.
+Two things decide whether your visit goes smoothly. The first is opening hours, which this guide doesn't list for the new 5th-floor space. The second is whether it takes bookings. Check both on NUDAKE's official channels on the day.
 
 Bring a phone with Naver Map or KakaoMap installed. Arrive with some patience as well. A brand that people travel to Seongsu for, in a new room, is unlikely to be quiet on a Saturday.

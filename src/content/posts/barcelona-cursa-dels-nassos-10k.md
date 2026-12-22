@@ -21,12 +21,12 @@ gallery: []
 tags:
   - barcelona
   - event
-quickAnswer: The Cursa dels Nassos 10K takes place in Barcelona on December 31, 2026, a New Year's Eve road race through the city's streets named after the Catalan folk figure "the man with the noses". The organiser publishes the route, start time and registration links on the race's official site. Many runners treat it as a costume party with a finish line, then head off to eat grapes at midnight.
+quickAnswer: The Cursa dels Nassos 10K takes place in Barcelona on December 31, 2026, a New Year's Eve road race through the city's streets named after the Catalan folk figure "the man with the noses". The 10K starts at 17:15, and the organiser publishes the route and registration links on the race's official site. Many runners treat it as a costume party with a finish line, then head off to eat grapes at midnight.
 faq:
   - q: When is the Cursa dels Nassos 2026?
-    a: It takes place on Wednesday, December 31, 2026, New Year's Eve. The start time and route map are on the race's official site.
+    a: It takes place on Thursday, December 31, 2026, New Year's Eve. The 10K starts at 17:15, and the route map is on the race's official site.
   - q: Where does the race start and how do I get there?
-    a: Recent editions have been held in Sant Martí, around the Fòrum and Diagonal Mar at the eastern end of Avinguda Diagonal. Metro L4 to El Maresme | Fòrum or the T4 tram are the usual ways in, because roads near the course close. The exact course for this edition is on the official race site.
+    a: The 2026 10K starts on Carrer Selva de Mar. Recent editions have been held in Sant Martí, around the Fòrum and Diagonal Mar at the eastern end of Avinguda Diagonal. Metro L4 to El Maresme | Fòrum or the T4 tram are the usual ways in, because roads near the course close. The exact course for this edition is on the official race site.
   - q: Why is it called the Race of the Noses?
     a: It is named after l'home dels nassos, a Catalan folk figure with as many noses as there are days left in the year. On December 31 he has only one, so many runners wear fake noses or full costumes.
   - q: Is the course hard?
@@ -51,9 +51,9 @@ That is why the start line has so many fake noses on it. Plastic, foam and paint
 
 ## Race day: December 31, 2026
 
-The 2026 edition takes place on Wednesday, December 31, 2026. It is a 10K road race on closed city streets. For thousands of Barcelona runners it is the last workout of the year and a social date in its own right.
+The 2026 edition takes place on Thursday, December 31, 2026. It is a 10K road race on closed city streets. For thousands of Barcelona runners it is the last workout of the year and a social date in its own right.
 
-The organiser publishes the exact start time, route map and registration on the race's official site. Those details are not repeated here because they change from year to year. The race traditionally runs in daylight, leaving the evening free for dinner and midnight.
+The 10K starts at 17:15 on Carrer Selva de Mar. An international elite 5K goes first, with the opening start at 16:10 on Avinguda d'Icària. The organiser publishes the route map and registration on the race's official site. There is still time after the finish for dinner and midnight.
 
 December in Barcelona is usually mild and dry by northern European standards. Mornings and late afternoons can still be cool near the sea. Runners commonly wear an old layer to the start and drop it before the gun.
 

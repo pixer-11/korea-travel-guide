@@ -52,7 +52,7 @@ Balai Kota Semarang is the city government's headquarters. It faces Jalan Pemuda
 - **Kota Lama**: the restored Dutch quarter around the domed Gereja Blenduk, a short ride east.
 - **Simpang Lima**: the city's main five-way square, with malls, hotels and night food stalls.
 
-The facts we have cover only the start and finish. The organiser sets the course itself, so we don't describe the route here.
+This guide covers only the start and finish. The organiser sets the course itself, so we don't describe the route here.
 
 ## Dates, registration and where details live
 

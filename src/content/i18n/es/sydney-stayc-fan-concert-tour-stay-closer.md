@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-stayc-fan-concert-tour-stay-closer
-srcHash: 'e306887105c0'
+srcHash: 'd1e2a1b84dd9'
 title: 'STAYC Fan Concert Tour: Stay Closer en Sídney: fechas, entradas y recinto'
 description: 'El domingo 18 de octubre de 2026, STAYC Fan Concert Tour: Stay Closer llega a Sídney, última parada australiana de la gira tras Perth (14 de octubre) y Melbourne (16 de octubre).'
 quickAnswer: 'El domingo 18 de octubre de 2026, STAYC Fan Concert Tour: Stay Closer llega a Sídney, última parada australiana de la gira tras Perth (14 de octubre) y Melbourne (16 de octubre). El recinto de Sídney, el plano de asientos y los enlaces de venta los publica el organizador de la gira en sus canales oficiales. La mayoría de los fans compra a través de la ticketera oficial y no en webs de reventa.'
@@ -36,11 +36,11 @@ STAYC es un grupo de seis integrantes de la agencia High Up Entertainment que de
 - "Teddy Bear"
 - "Bubble"
 
-No disponemos del repertorio de Sídney, así que conviene tomar esta lista como una muestra de su discografía y no como el orden del concierto.
+Conviene tomar esta lista como una muestra de su discografía y no como el orden del concierto de Sídney.
 
 ## Entradas, categorías y recinto
 
-Entre los datos que hemos podido verificar no figura el recinto. Es el organizador de la gira quien publica en sus canales oficiales el lugar, el plano de asientos y los enlaces de venta. Esa es la fuente de referencia para la noche de Sídney y también para los precios, que aquí no incluimos.
+Esta guía no indica el recinto. Es el organizador de la gira quien publica en sus canales oficiales el lugar, el plano de asientos y los enlaces de venta. Esa es la fuente de referencia para la noche de Sídney y también para los precios, que aquí no incluimos.
 
 En las giras de conciertos para fans de K-pop, las entradas suelen venderse por categorías. Algunos paquetes incluyen extras, como una foto de grupo o una despedida con las artistas. Lo que incluya cada categoría en Sídney aparecerá detallado en la página oficial de venta. Las fechas de K-pop más populares en Australia atraen anuncios de reventa, y algunos son falsos. Por eso la mayoría de los fans compra únicamente a través de la ticketera que indica el organizador.
 

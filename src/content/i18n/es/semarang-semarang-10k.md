@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: semarang-semarang-10k
-srcHash: 'fdec60d7f163'
+srcHash: '7187233123db'
 title: 'Semarang 10K: fechas, inscripción y lugar de la carrera (Semarang)'
 description: La Semarang 10K es el domingo 13 de diciembre de 2026, con salida y meta en el Ayuntamiento de Semarang (Balai Kota Semarang), situado en la calle Jalan Pemuda, en pleno centro de Semarang (Java Central).
 quickAnswer: La Semarang 10K es el domingo 13 de diciembre de 2026, con salida y meta en el Ayuntamiento de Semarang (Balai Kota Semarang), situado en la calle Jalan Pemuda, en pleno centro de Semarang (Java Central). La organización publica en sus canales oficiales la información sobre la inscripción, los horarios de salida y la recogida de dorsales. Los corredores suelen alojarse cerca de Jalan Pemuda o de Simpang Lima para poder llegar a pie a la línea de salida.
@@ -32,7 +32,7 @@ Balai Kota Semarang es la sede del gobierno municipal. Su fachada da a Jalan Pem
 - **Kota Lama**: este barrio neerlandés restaurado, a poca distancia en coche hacia el este, se extiende en torno a la iglesia de cúpula de Gereja Blenduk.
 - **Simpang Lima**: es la gran plaza de cinco calles de la ciudad, con centros comerciales, hoteles y puestos de comida nocturnos.
 
-Los datos de que disponemos se limitan a la salida y la meta. Como el trazado lo fija la organización, aquí no describimos el recorrido.
+Esta guía se limita a la salida y la meta. Como el trazado lo fija la organización, aquí no describimos el recorrido.
 
 ## Fechas, inscripción y dónde está la información
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-diljit-dosanjh-aura-india-tour
-srcHash: '37b690f969dd'
+srcHash: 'd08fa1365079'
 title: 'Diljit Dosanjh en Bombay con el Aura India Tour: fechas, entradas y recinto'
 description: El Aura India Tour de Diljit Dosanjh pasa por Bombay el 27 de noviembre de 2026, con un concierto en el hipódromo de Mahalaxmi (Mahalaxmi Race Course).
 quickAnswer: El Aura India Tour de Diljit Dosanjh pasa por Bombay el 27 de noviembre de 2026, con un concierto en el hipódromo de Mahalaxmi (Mahalaxmi Race Course). Esta parada forma parte de una gira por varias ciudades indias, entre ellas Delhi-NCR, Indore, Ahmedabad, Bengaluru y Lucknow. El recinto, al aire libre, está junto a la estación de Mahalaxmi, en la línea Western Railway, y la mayoría del público llega en tren de cercanías.
@@ -32,7 +32,7 @@ El hipódromo ocupa un gran óvalo despejado en el centro-sur de Bombay, entre M
 - **Metro:** la Línea 3 (Aqua Line) atraviesa esta zona de la ciudad y enlaza con la red ferroviaria de cercanías.
 - **Carretera:** a Mahalaxmi se llega por Keshavrao Khadye Marg y por el tramo de Haji Ali. En una tarde cualquiera, el tráfico en torno a Haji Ali y Worli ya es denso.
 
-El organizador publica las fechas, el recinto y los enlaces de venta de entradas en los canales oficiales de la gira. Aquí no figuran precios ni horarios porque no se nos facilitaron.
+El organizador publica las fechas, el recinto y los enlaces de venta de entradas en los canales oficiales de la gira. Aquí no figuran precios ni horarios.
 
 ## Noche de concierto en Mahalaxmi
 

@@ -74,4 +74,4 @@ The tournament falls in the run-up to Christmas, so an evening in Rouen fits eas
 
 The Place du Vieux-Marché, where Joan of Arc was executed in 1431, is a few streets further on and lined with brasseries. Traders take payment by card almost everywhere in Rouen, though small market stalls sometimes prefer cash.
 
-The circuit's organisers publish the venue address, draw and spectator information for the French Snooker Masters (TN2). Any ticket or entry price also comes from them, because none is given here.
+The circuit's organisers publish the venue address, draw and spectator information for the French Snooker Masters (TN2). Any ticket or entry price also comes from them.

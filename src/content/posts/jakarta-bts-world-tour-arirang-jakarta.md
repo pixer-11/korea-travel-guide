@@ -1,17 +1,16 @@
 ---
 title: 'BTS World Tour ARIRANG Jakarta: Dates, Tickets & Venue (Jakarta)'
-description: 'BTS World Tour ARIRANG Jakarta takes place on December 26–27, 2026: two concerts in Jakarta, Indonesia, on the group''s first headline tour since all seven members finished military service.'
+description: BTS World Tour ARIRANG Jakarta is three concerts at Gelora Bung Karno Main Stadium on December 26, 27 and 29, 2026, on the group's first headline tour since all seven members finished military service.
 country: Indonesia
 region: Jakarta
 category: event
 pubDate: '2026-10-18'
 eventStartDate: '2026-12-26'
-eventEndDate: '2026-12-27'
+eventEndDate: '2026-12-29'
 eventRecurring: false
 eventVenue: Gelora Bung Karno Main Stadium
 eventOrganizer:
-  name: Live Nation
-  url: https://www.livenation.com
+  name: iMe Indonesia
 eventPerformer:
   name: BTS
   kind: group
@@ -34,26 +33,27 @@ gallery:
 tags:
   - jakarta
   - event
-quickAnswer: 'BTS World Tour ARIRANG Jakarta takes place on December 26–27, 2026: two concerts in Jakarta, Indonesia, on the group''s first headline tour since all seven members finished military service. Tickets and venue details are on BTS''s official channels through BigHit Music and Weverse. Plan for Jakarta''s rainy-season evenings and heavy holiday traffic on both nights.'
+quickAnswer: BTS World Tour ARIRANG Jakarta is three concerts at Gelora Bung Karno Main Stadium in Senayan, on December 26, 27 and 29, 2026. There is no show on December 28. The promoter's schedule puts the start at 7 pm each night, with general doors at 4:30 pm. MRT Jakarta to Istora Mandiri or Senayan station is the easiest way there, and rainy-season evenings plus holiday traffic affect all three nights.
 faq:
   - q: When is BTS World Tour ARIRANG in Jakarta?
-    a: BTS plays two concerts in Jakarta, on December 26 and December 27, 2026, as part of the ARIRANG world tour. It is the group's first headline tour since the members finished military service.
+    a: 'BTS plays three concerts in Jakarta, on December 26, 27 and 29, 2026, as part of the ARIRANG world tour. There is no show on December 28. The promoter''s schedule lists the same times for each day: general doors at 4:30 pm and the show at 7 pm. It is the group''s first headline tour since the members finished military service.'
   - q: Where do I find tickets and venue information?
-    a: BTS tour information comes from BigHit Music under HYBE, and fan announcements go out on Weverse. The ticket itself names the venue. Indonesian promoters usually tie tickets to the buyer's name and ID.
+    a: The concerts are at Gelora Bung Karno Main Stadium in Senayan, Central Jakarta. The promoter is iMe Indonesia, and tickets were sold through tiket.com. Indonesia's official tourism site lists all three nights as sold out. Tour announcements for fans go out on Weverse. Indonesian promoters usually tie tickets to the buyer's name and ID.
   - q: How do people get to the concert in Jakarta?
-    a: For venues in the Gelora Bung Karno complex in Senayan, fans take MRT Jakarta to Istora Mandiri or Senayan station, or TransJakarta Corridor 1 to GBK. For Jakarta International Stadium in North Jakarta, most people use Grab, Gojek or promoter shuttles. Year-end holiday traffic makes every route slower.
+    a: Gelora Bung Karno Main Stadium is in Senayan, so fans take MRT Jakarta to Istora Mandiri or Senayan station, or TransJakarta Corridor 1 to GBK. Grab and Gojek also run there, but pickup points get crowded when the stadium empties. Year-end holiday traffic makes every road route slower.
   - q: What is the weather like for a late-December concert in Jakarta?
     a: December is in Jakarta's wet season, and heavy evening downpours are common. Fans usually bring a poncho instead of an umbrella, a waterproof pouch for their phone and ID, and shoes that can handle wet ground.
   - q: What should I bring to a BTS concert in Jakarta?
     a: Most fans bring the official ARMY Bomb lightstick paired to their seat, the ID that matches their ticket for redemption, a power bank, and often small freebies like photocards to swap. Stalls mostly take QRIS and e-wallet payments.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
+updatedDate: '2026-12-22'
 ---
 
-## Two nights between Christmas and New Year
+## Three nights between Christmas and New Year
 
-BTS plays Jakarta on December 26 and 27, 2026. These are two concerts on the ARIRANG world tour, the group's first headline tour since the members came back together after military service. For many Indonesian fans it is the first chance in years to see all seven on one stage.
+BTS plays Jakarta on December 26, 27 and 29, 2026, a Saturday, a Sunday and a Tuesday, with a night off on the 28th. All three concerts are at Gelora Bung Karno Main Stadium. They belong to the ARIRANG world tour, the group's first headline tour since the members came back together after military service. For many Indonesian fans it is the first chance in years to see all seven on one stage.
 
 The tour takes its name from "Arirang", the Korean folk song that most Koreans can sing from memory. Calling a comeback tour after it tells you the group is leaning into where it comes from. Expect that idea to carry through the show's look and the set.
 
@@ -61,27 +61,27 @@ The timing matters as much as the music. The shows fall on the long Christmas to
 
 ## Where the tickets and dates live
 
-BTS tour information comes from BigHit Music, the group's label under HYBE. Fan-facing announcements usually go out on Weverse, the group's official fan platform. That is where fans normally go for show dates, ticketing partners and entry rules.
+BTS tour information comes from BigHit Music, the group's label under HYBE. Fan-facing announcements usually go out on Weverse, the group's official fan platform. In Jakarta the promoter is iMe Indonesia, which posts the day schedule and entry rules on its own social accounts. Tickets were sold through tiket.com, and Indonesia's official tourism site lists all three nights as sold out.
 
-Some things are not covered here:
+The practical details:
 
 - **Prices:** the official ticketing page carries them, so this guide prints no figures.
-- **Start times and set length:** nothing verified, so none are given.
+- **Times:** the promoter's schedule is the same on all three days. Venue gates and the merchandise area open at 11 am, general doors at 4:30 pm, and the show starts at 7 pm Jakarta time. Set length is not listed.
 - **Resale:** fans often warn each other about fake tickets passed around on social media and in chat groups. Indonesian promoters usually tie tickets to the buyer's name and ID.
 
-## Jakarta's stadium-sized stages
+## The venue: Gelora Bung Karno Main Stadium
 
-Only a handful of Jakarta venues can hold a crowd this size. This guide does not name a stadium for these dates. Here are the venues the city normally uses for stadium-scale concerts, so you can follow the details on the ticket.
+Only a handful of Jakarta venues can hold a crowd this size, and their names are easy to mix up. All three BTS nights are at the main stadium of the Gelora Bung Karno complex, usually shortened to GBK.
 
 - **Gelora Bung Karno Main Stadium (GBK), Senayan, Central Jakarta.** This is the big Soviet-aid bowl built for the 1962 Asian Games. It sits inside a large sports complex with tree-lined walkways and food stalls all round it.
-- **Jakarta International Stadium (JIS), Tanjung Priok, North Jakarta.** A newer stadium near the port, with a roof over the stands and a closed modern shell.
-- **Indonesia Arena, inside the GBK complex.** An indoor arena, smaller than either stadium.
+- **Basketball Hall, inside the GBK complex.** The promoter set the ticket exchange for these concerts here, a separate building from the stadium.
+- **Not these two.** Indonesia Arena is a smaller indoor hall in the same complex. Jakarta International Stadium (JIS) is a different stadium, in Tanjung Priok, North Jakarta.
 
 ## Getting across the city on show night
 
-Your route depends on which part of Jakarta the venue is in. For anything at Senayan, the MRT Jakarta North–South line is the easiest way in. Istora Mandiri and Senayan stations sit along Jalan Sudirman right by the complex, and the TransJakarta busway stops at GBK on Corridor 1.
+The stadium is in Senayan, and the MRT Jakarta North–South line is the easiest way in. Istora Mandiri and Senayan stations sit along Jalan Sudirman right by the complex, and the TransJakarta busway stops at GBK on Corridor 1.
 
-North Jakarta is harder. Concertgoers at JIS mostly use Grab or Gojek, private cars, or shuttles that promoters sometimes run. When a whole stadium leaves at once, ride-hail pickup points get crowded. Many fans walk a few streets away before ordering a car.
+Going by car is harder. When a whole stadium leaves at once, Grab and Gojek pickup points get crowded. Many fans walk a few streets away before ordering a car.
 
 Holiday traffic stacks on top of the concert crowd. Jakarta's evening rush is slow on a normal weekday. During the year-end break, toll roads and the main arteries out of the centre stay busy late into the night.
 
@@ -104,7 +104,7 @@ Indonesia has one of the world's largest BTS fanbases, and its concert habits ar
 
 Some local customs to know:
 
-- **Ticket redemption.** Indonesian promoters often run a step called *penukaran tiket*, where you swap your e-ticket for a wristband or physical ticket. It usually needs the ID that matches the ticket name.
+- **Ticket redemption.** Indonesian promoters often run a step called *penukaran tiket*, where you swap your e-ticket for a wristband or physical ticket. For these shows it is at the Basketball Hall in the GBK complex, and it needs the e-voucher and the original ID that matches the ticket name.
 - **Freebies.** Fans hand out free photocards, stickers and snacks in the queue, often from small tables set up by fan groups. Many attendees bring a small stack of their own to swap.
 - **Fan chants.** The crowd shouts the members' names in a set order during certain songs. Fan accounts share chant guides before tour stops.
 - **Paying.** Food and merch stalls around big venues mostly take QRIS, Indonesia's standard QR payment, as well as e-wallets like GoPay and OVO. Some cash is still useful for street vendors outside the gates.
@@ -113,8 +113,8 @@ Queues for official merchandise often start well before the show, and fans usual
 
 ## Staying and eating around the shows
 
-Where you sleep decides how bad the ride home is. For Senayan, hotels along Sudirman, around Senayan City and Plaza Senayan, or in SCBD are close enough that some fans just walk back. For North Jakarta, places near Kelapa Gading or Ancol are a shorter ride than the central business district.
+Where you sleep decides how bad the ride home is. Hotels along Sudirman, around Senayan City and Plaza Senayan, or in SCBD are close enough to the stadium that some fans just walk back. Farther out, a room near an MRT station on the North–South line keeps you off the holiday roads.
 
 Rooms in late December fill with holiday travellers as well as concertgoers. Fans travelling from other islands usually sort out flights and rooms as soon as they have tickets.
 
-The food around Jakarta venues is quick and cheap. You'll find carts selling *bakso* (meatball soup), *sate*, and sweet iced tea in plastic cups. Senayan's malls also have food courts with air conditioning, which helps on a humid evening.
+The food around the stadium is quick and cheap. You'll find carts selling *bakso* (meatball soup), *sate*, and sweet iced tea in plastic cups. Senayan's malls also have food courts with air conditioning, which helps on a humid evening.

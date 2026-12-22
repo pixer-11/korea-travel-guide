@@ -47,7 +47,7 @@ What that means for you:
 - **Stay later** if you came for the energy the table was built for.
 - **Dress for both.** Shoes you can stand in, and clothes that still work at a dinner table.
 
-We haven't been given a menu, so we won't guess at dishes or a house specialty. The venue's own social pages are the place to see what's being served right now.
+This guide doesn't list dishes or a house specialty. The venue's own social pages are the place to see what's being served right now.
 
 ## Booking, paying and getting home
 

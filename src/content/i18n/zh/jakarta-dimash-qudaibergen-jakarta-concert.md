@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: 'dbab3aa29a3a'
+srcHash: 'a07d42b61e71'
 title: 迪玛希雅加达演唱会：日期、门票与场馆（雅加达）
 description: 迪玛希（Dimash Qudaibergen）雅加达演唱会的日程为2026年12月12日（星期六），场馆是中雅加达塞纳扬（Senayan）格罗拉·本卡诺体育中心（Gelora Bung Karno）内的GBK篮球馆（GBK Basket Hall）。
 quickAnswer: 迪玛希（Dimash Qudaibergen）雅加达演唱会的日程为2026年12月12日（星期六），场馆是中雅加达塞纳扬（Senayan）格罗拉·本卡诺体育中心（Gelora Bung Karno）内的GBK篮球馆（GBK Basket Hall）。前往场馆最方便的方式是乘坐MRT南北线，在Istora站或Senayan站下车，步行不远即可进入体育中心。门票由主办方官方渠道发售，社交媒体上的转卖者并非正规渠道。
@@ -35,7 +35,7 @@ faq:
 - 《Daididau》：一首哈萨克民歌，他常身着民族服装演唱
 - 《疲惫天鹅的爱》（Love of Tired Swans）和《陌生人》（Stranger）
 
-雅加达站的完整曲目单并未公开，以上内容只是对他代表作品的介绍，并不代表演出曲目。
+以上内容只是对他代表作品的介绍，并不代表雅加达站的演出曲目。
 
 ## GBK篮球馆及周边体育中心
 

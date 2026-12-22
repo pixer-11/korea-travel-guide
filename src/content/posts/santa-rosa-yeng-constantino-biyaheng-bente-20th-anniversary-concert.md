@@ -34,7 +34,7 @@ faq:
   - q: What does 'Biyaheng Bente' mean?
     a: Roughly 'twenty-year journey'. It marks two decades since Yeng won the first season of Pinoy Dream Academy in 2006.
   - q: Where are ticket and venue details published?
-    a: The organiser publishes the venue, ticket links and entry rules on its official channels. This guide names no prices because none are supplied.
+    a: The organiser publishes the venue, ticket links and entry rules on its official channels. This guide names no prices.
   - q: Where do out-of-town fans usually stay?
     a: Hotels around Nuvali and Paseo de Santa Rosa are the usual choice. Staying there avoids the late drive back up the SLEX.
 aiGenerated: true
@@ -46,7 +46,7 @@ eventVerifiedOn: '2026-12-01'
 
 The title says it straight: *biyahe* is "journey" and *bente* is "twenty". Yeng Constantino won the first season of ABS-CBN's Pinoy Dream Academy in 2006, and she is one of the rare reality-show winners who went on to write her own hits. "Salamat", "Hawak Kamay", "Jeepney Love Story" and "Ikaw" are all hers.
 
-That songbook shapes the room. "Hawak Kamay" is a hand-holding anthem, while "Ikaw" became a staple at Filipino weddings. Crowds at her shows tend to sing whole choruses back without being prompted. The setlist itself is not part of the published facts, so expect nothing in particular beyond an anniversary show built on two decades of material.
+That songbook shapes the room. "Hawak Kamay" is a hand-holding anthem, while "Ikaw" became a staple at Filipino weddings. Crowds at her shows tend to sing whole choruses back without being prompted. This guide doesn't list a setlist, so expect nothing in particular beyond an anniversary show built on two decades of material.
 
 ## Three nights in Santa Rosa, Laguna
 

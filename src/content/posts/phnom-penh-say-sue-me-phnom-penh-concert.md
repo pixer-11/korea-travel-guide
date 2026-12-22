@@ -71,7 +71,7 @@ The essentials are short:
 - **Venue:** Wayfarer State motodop
 - **Act:** Say Sue Me, South Korean indie rock
 
-Door times, support acts and ticket prices are not part of the information here, so this guide doesn't guess at them. For independent gigs of this size in Phnom Penh, the venue and the promoter usually handle tickets and door details through their own social media pages. Some local shows also sell at the door.
+This guide doesn't guess at door times, support acts or ticket prices. For independent gigs of this size in Phnom Penh, the venue and the promoter usually handle tickets and door details through their own social media pages. Some local shows also sell at the door.
 
 ## The "motodop" in the venue's name
 

@@ -62,7 +62,7 @@ Smith has spent five decades merging rock and poetry. Her 1975 debut *Horses* op
 - "People Have the Power", usually sung as a crowd chant
 - "Dancing Barefoot" and "Pissing in a River"
 
-She is also a National Book Award winner for her memoir *Just Kids*. Her concerts often fold readings and poems between songs. The set list and band for this date are not part of the facts here, so expect her catalogue rather than a guaranteed track.
+She is also a National Book Award winner for her memoir *Just Kids*. Her concerts often fold readings and poems between songs. This guide doesn't list the set list and band for this date, so expect her catalogue rather than a guaranteed track.
 
 ## Reaching Viale Pietro de Coubertin
 

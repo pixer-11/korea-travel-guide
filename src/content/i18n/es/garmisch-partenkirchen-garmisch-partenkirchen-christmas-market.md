@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: garmisch-partenkirchen-garmisch-partenkirchen-christmas-market
-srcHash: '1ec277debe52'
+srcHash: '34b3e49ad4bf'
 title: 'Mercado navideño de Garmisch-Partenkirchen: fechas, entradas y ubicación (Garmisch-Partenkirchen)'
 description: El mercado navideño de Garmisch-Partenkirchen ocupa la Richard-Strauss-Platz, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027.
 quickAnswer: El mercado navideño de Garmisch-Partenkirchen ocupa la Richard-Strauss-Platz, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027. La plaza queda a un corto paseo de la estación de Garmisch-Partenkirchen, a la que llegan trenes regionales directos desde la estación central de Múnich (München Hauptbahnhof), de modo que la excursión de un día resulta sencilla. Sus puestos permanecen abiertos mucho después de Navidad, hasta la víspera del Día de Reyes.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde Múnich?
     a: Desde la estación central de Múnich (München Hauptbahnhof) salen trenes regionales directos que llegan a Garmisch-Partenkirchen en una hora y media, aproximadamente. En coche, se toma la A95 y después la B2 hasta la localidad; quienes conducen suelen dejar el vehículo en un aparcamiento público y continuar a pie hasta la plaza.
   - q: ¿Hace falta entrada para acceder?
-    a: Los datos verificados no mencionan ninguna entrada. Por lo general, los mercados bávaros instalados en plazas públicas son espacios al aire libre de acceso libre, y la comida, la bebida y los regalos se pagan en cada puesto. Cada caseta muestra sus precios en el mostrador.
+    a: Esta guía no recoge ninguna entrada de pago. Por lo general, los mercados bávaros instalados en plazas públicas son espacios al aire libre de acceso libre, y la comida, la bebida y los regalos se pagan en cada puesto. Cada caseta muestra sus precios en el mostrador.
   - q: ¿Qué más hay cerca para completar la visita?
     a: En los alrededores se encuentran las casas pintadas de la Ludwigstraße, en Partenkirchen, el tren de cremallera de la Zugspitze, el estadio olímpico de esquí y la garganta del Partnach (Partnachklamm). Muchos visitantes pasan el día en la montaña o en las pistas y bajan al mercado al anochecer.
 ---
@@ -30,7 +30,7 @@ La plaza debe su nombre a Richard Strauss. El compositor se construyó una villa
 
 ## Qué ofrecen los puestos
 
-Lo que aquí se encuentra es la oferta clásica de un mercado navideño bávaro, no un centro comercial de recuerdos. Los datos verificados no detallan los vendedores, pero esto es lo que suelen servir los mercados de la región:
+Lo que aquí se encuentra es la oferta clásica de un mercado navideño bávaro, no un centro comercial de recuerdos. Esta guía no detalla los vendedores, pero esto es lo que suelen servir los mercados de la región:
 
 - **Glühwein**, vino caliente especiado, además de ponche de frutas y ponche infantil (Kinderpunsch)
 - **Bratwurst** dentro de un panecillo, que se come de pie en una mesa alta
@@ -46,7 +46,7 @@ Lo singular de este mercado es su calendario. Muchos mercados navideños alemane
 
 Esa prolongación cambia el tipo de público. Entre finales de diciembre y principios de enero, la localidad se llena de esquiadores en sus vacaciones de invierno. Unos vienen por la estación de esquí Garmisch-Classic y otros por el glaciar de la Zugspitze. Tras la jornada en las pistas, la plaza se convierte en su parada nocturna. Para quien quiera combinar unas vacaciones de esquí con el mercado, las semanas posteriores a Navidad son el momento evidente.
 
-A finales de noviembre, en cambio, la visita tiene más de salida vespertina entre vecinos, antes de que empiece la temporada alta. En Alemania, los mercados suelen reducir su horario o cerrar en torno al 24 y el 25 de diciembre. El horario de cada día lo fija la organización, y los datos verificados de esta página no lo incluyen.
+A finales de noviembre, en cambio, la visita tiene más de salida vespertina entre vecinos, antes de que empiece la temporada alta. En Alemania, los mercados suelen reducir su horario o cerrar en torno al 24 y el 25 de diciembre. El horario de cada día lo fija la organización, y esta guía no lo incluye.
 
 ## Cómo llegar a la Richard-Strauss-Platz
 
@@ -70,7 +70,7 @@ En los mercados alpinos, las noches de más afluencia suelen ser los viernes y l
 
 ## Entradas y precios
 
-Los datos verificados no mencionan ninguna entrada. Por lo general, los mercados navideños bávaros instalados en plazas públicas son espacios al aire libre en los que se entra sin más, y lo que se come, se bebe o se compra se paga en cada puesto. Cada caseta muestra sus propios precios en el mostrador. La organización publica las fechas y los horarios en sus canales oficiales.
+Esta guía no recoge ninguna entrada de pago. Por lo general, los mercados navideños bávaros instalados en plazas públicas son espacios al aire libre en los que se entra sin más, y lo que se come, se bebe o se compra se paga en cada puesto. Cada caseta muestra sus propios precios en el mostrador. La organización publica las fechas y los horarios en sus canales oficiales.
 
 ## Cómo aprovechar el día
 

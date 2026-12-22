@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-rock-n-roll-mexico-city-half-marathon
-srcHash: 'c1afe14966bd'
+srcHash: '8faa46b35a83'
 title: 'Medio Maratón Rock ''n'' Roll de Ciudad de México: fechas, inscripciones y recorrido (Ciudad de México)'
 description: El domingo 13 de diciembre de 2026, Paseo de la Reforma acoge el Medio Maratón Rock 'n' Roll de Ciudad de México. Habrá medio maratón y 10K, bandas en directo a lo largo del recorrido y un concierto al terminar la carrera.
 quickAnswer: El domingo 13 de diciembre de 2026, Paseo de la Reforma acoge el Medio Maratón Rock 'n' Roll de Ciudad de México (Rock 'n' Roll Mexico City Half Marathon). El programa incluye medio maratón y 10K, con bandas en directo a lo largo del recorrido y un concierto al final. La organizadora, la Rock 'n' Roll Running Series, es quien publica la información sobre inscripciones y el día de la carrera. Como el recorrido está a unos 2,240 metros de altitud, los corredores que vienen de fuera suelen llegar a la ciudad con unos días de antelación para aclimatarse.
@@ -64,7 +64,7 @@ Algunas costumbres prácticas que funcionan en la ciudad:
 - **Idioma:** chapurrear unas palabras en español ayuda mucho. *Medio maratón* es la distancia larga, y los carteles de *hidratación* indican los avituallamientos de agua.
 - **Guardarropa y cajones de salida:** siguen el sistema habitual del circuito, y la información que publica la organización durante la semana de la carrera explica su funcionamiento en esta prueba.
 
-Esta guía no recoge precios de inscripción, horarios de salida ni datos sobre la entrega de dorsales, porque no se nos han facilitado. La Rock 'n' Roll Running Series gestiona las inscripciones y la información oficial de la carrera.
+Esta guía no recoge precios de inscripción, horarios de salida ni datos sobre la entrega de dorsales. La Rock 'n' Roll Running Series gestiona las inscripciones y la información oficial de la carrera.
 
 ## El concierto y el resto del día
 

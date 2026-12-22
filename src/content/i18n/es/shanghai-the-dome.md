@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-the-dome
-srcHash: '68f2383bfdfb'
+srcHash: 'a453c04fc633'
 title: 'The Dome, en Shanghái: guía de viaje'
 description: En pleno Bund de Shanghái acaba de abrir The Dome, restaurante y bar de omakase japonés impulsado por The Fellas Group. Su cocina está a cargo del chef Terada-San.
 quickAnswer: En pleno Bund de Shanghái acaba de abrir The Dome, restaurante y bar de omakase japonés impulsado por The Fellas Group. Su cocina está a cargo del chef Terada-San. Lo ideal es reservarle una noche entera. Para llegar, tome las líneas 2 o 10 del metro hasta la estación de Nanjing Este (East Nanjing Road) y camine hacia el este hasta el paseo fluvial. Como la apertura es muy reciente, conviene reservar con antelación y consultar el horario directamente con el restaurante.
@@ -28,7 +28,7 @@ Justo frente a esa vista ha abierto sus puertas The Dome. Este restaurante y bar
 
 «Omakase» viene a significar «lo dejo en sus manos». Aquí no se pide nada de una carta. El chef decide qué se come y en qué orden, sirviendo un pase cada vez según la temporada y el mejor producto del día.
 
-En The Dome ese chef es Terada-San, y la cocina lleva su firma. Como no hemos recibido ningún menú, no vamos a fingir que sabemos qué platos se sirven ni cuántos. Aun así, el propio formato permite adelantar algunas cosas que conviene saber antes de reservar:
+En The Dome ese chef es Terada-San, y la cocina lleva su firma. Esta guía no detalla qué platos se sirven ni cuántos. Aun así, el propio formato permite adelantar algunas cosas que conviene saber antes de reservar:
 
 - **La cocina marca el ritmo.** Cada pase llega cuando está listo, por lo que un retraso obliga a acortar la experiencia o la detiene.
 - **Las restricciones alimentarias se comunican al reservar.** Una secuencia cerrada es difícil de modificar sobre la marcha, así que indique sus alergias o lo que no come en el momento de hacer la reserva.
@@ -50,7 +50,7 @@ Llegar al Bund es fácil; hacerlo en coche, no tanto. Por la noche, taxis y VTC 
 - **En VTC:** DiDi funciona en inglés y permite vincular tarjetas extranjeras. Fije como punto de destino el propio Bund y cuente con tráfico lento cerca del río.
 - **Desde Pudong:** tanto el Túnel Turístico del Bund (Bund Sightseeing Tunnel) como los transbordadores del Huangpu cruzan desde la orilla de Lujiazui.
 
-No disponemos de la dirección exacta. Confírmela con el restaurante al reservar y guárdela en chino en el móvil para enseñársela al conductor.
+Esta guía no indica la dirección exacta. Confírmela con el restaurante al reservar y guárdela en chino en el móvil para enseñársela al conductor.
 
 ## Reservar, pagar y disfrutar del omakase como es debido
 

@@ -61,7 +61,7 @@ Carrà's appeal never belonged to one generation. Her catalogue includes:
 
 She was a superstar in Spain and Latin America as well as Italy. She is also a long-standing LGBTQ+ icon, and the blonde bob plus sequins are an easy tribute outfit. Expect a mixed audience: grandparents who watched *Canzonissima*, and younger fans who know her through *Ballo ballo* and dance remixes.
 
-The exact running order and support acts are not part of the facts here, so this guide doesn't list them.
+This guide doesn't list the exact running order or support acts.
 
 ## Finding Atlantico
 

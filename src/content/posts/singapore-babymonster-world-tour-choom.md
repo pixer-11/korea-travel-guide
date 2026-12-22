@@ -62,7 +62,7 @@ BABYMONSTER is a YG Entertainment girl group with seven members:
 
 Their full debut came in late 2023, and the fandom goes by MONSTIEZ.
 
-*Choom* (춤) is simply the Korean word for "dance", which tells you what the tour is built around. The Singapore shows had no supporting acts in the information we hold. The setlist and stage timings are not in our facts, so we have left them out rather than guess.
+*Choom* (춤) is simply the Korean word for "dance", which tells you what the tour is built around. This guide lists no supporting acts for the Singapore shows. It also leaves out the setlist and stage timings.
 
 ## Where dates and tickets live
 

@@ -46,9 +46,9 @@ draft: false
 
 ## Late 2026, on the tour map
 
-Here is what is known. BoyNextDoor, the six-member KOZ Entertainment group, has a Knock On Vol.2 Tour running across 2026 and 2027. Hong Kong is on it, dated late 2026.
+Here are the basics. BoyNextDoor, the six-member KOZ Entertainment group, has a Knock On Vol.2 Tour running across 2026 and 2027. Hong Kong is on it, dated late 2026.
 
-The name works like a sequel title. "Vol.2" follows on from the group's first run of Asian arena dates, and the Hong Kong stop carries that story into a city where they have already played. The facts behind this guide give no exact day and no venue for this edition. This page covers the parts that hold true either way: where the group played before, how Hong Kong's big concert rooms work, and what show night usually looks like here.
+The name works like a sequel title. "Vol.2" follows on from the group's first run of Asian arena dates, and the Hong Kong stop carries that story into a city where they have already played. This guide gives no exact day and no venue for this edition. This page covers the parts that hold true either way: where the group played before, how Hong Kong's big concert rooms work, and what show night usually looks like here.
 
 The organiser publishes the dates, the venue and the ticket links on its official tour channels. Those channels are the only source for seat maps and sale rules.
 

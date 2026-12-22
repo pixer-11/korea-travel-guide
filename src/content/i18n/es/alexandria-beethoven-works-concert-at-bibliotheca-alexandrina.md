@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-beethoven-works-concert-at-bibliotheca-alexandrina
-srcHash: '540fc2efc553'
+srcHash: '5eaaca09e42f'
 title: 'Concierto de obras de Beethoven en la Bibliotheca Alexandrina: fechas, entradas y sede (Alejandría)'
 description: El Concierto de obras de Beethoven en la Bibliotheca Alexandrina está programado para el sábado 26 de diciembre de 2026 a las 7:00 PM. La sede es la Gran Sala (Great Hall) del Centro de Conferencias de la Bibliotheca Alexandrina, junto a la Corniche, en el barrio alejandrino de Shatby.
 quickAnswer: El Concierto de obras de Beethoven en la Bibliotheca Alexandrina está programado para el sábado 26 de diciembre de 2026 a las 7:00 PM. La sede es la Gran Sala (Great Hall) del Centro de Conferencias de la Bibliotheca Alexandrina, junto a la Corniche, en el barrio alejandrino de Shatby. De las entradas para el concierto de 2026 se encarga la propia Bibliotheca Alexandrina, que gestiona el recinto, su calendario de actividades y su taquilla. La mayoría del público llega en taxi o en coche con conductor por la Corniche y, ya a pie, pasa junto al inclinado tejado en forma de disco de la biblioteca hasta el edificio de conferencias.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el Concierto de obras de Beethoven en la Bibliotheca Alexandrina?
     a: Está programado para el sábado 26 de diciembre de 2026 a las 7:00 PM, en la Gran Sala (Great Hall) del Centro de Conferencias de la Bibliotheca Alexandrina, junto a la Corniche, en el barrio alejandrino de Shatby.
   - q: ¿Quién vende las entradas del concierto?
-    a: La Bibliotheca Alexandrina gestiona el recinto, su programa de actividades y su taquilla, de modo que es ella la fuente de información sobre entradas, intérpretes y programa completo. Esta guía no indica ningún precio, ya que no se facilitó ninguno.
+    a: La Bibliotheca Alexandrina gestiona el recinto, su programa de actividades y su taquilla, de modo que es ella la fuente de información sobre entradas, intérpretes y programa completo. Esta guía no indica ningún precio.
   - q: ¿Cómo se llega a la Bibliotheca Alexandrina?
     a: La mayoría de los visitantes toma un taxi, un Uber o un Careem. Basta con pedir «la Maktaba» o Maktabat al-Iskandariyya. El tranvía de la ciudad para en Shatby, a pocos pasos tierra adentro, y desde la estación de Raml (Raml Station) el paseo por la Corniche resulta cómodo.
   - q: ¿Qué ropa conviene llevar y qué tiempo hace a finales de diciembre?
@@ -33,7 +33,7 @@ Los datos son pocos y fijos:
 - **Sede:** Gran Sala (Great Hall), Centro de Conferencias de la Bibliotheca Alexandrina
 - **Programa:** obras de Ludwig van Beethoven
 
-Como la información disponible no menciona ni a los intérpretes ni las piezas concretas, esta guía no aventura nombres. La Bibliotheca Alexandrina gestiona el recinto y su propio programa de actividades. Por eso es la propia biblioteca la fuente de información sobre los intérpretes, el orden del programa y la venta de entradas.
+Esta guía no nombra a los intérpretes ni las piezas concretas. La Bibliotheca Alexandrina gestiona el recinto y su propio programa de actividades. Por eso es la propia biblioteca la fuente de información sobre los intérpretes, el orden del programa y la venta de entradas.
 
 La Gran Sala es el auditorio principal del complejo: un amplio espacio de gradas concebido para congresos y espectáculos. Se presta bien a los programas orquestales y de cámara, en los que todo el público necesita ver el escenario sin obstáculos.
 

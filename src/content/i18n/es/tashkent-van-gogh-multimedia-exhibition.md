@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-van-gogh-multimedia-exhibition
-srcHash: '869198843f94'
+srcHash: '0dd621e14ff5'
 title: 'Exposición multimedia de Van Gogh en Taskent: fechas, entradas y sede'
 description: En el Tashkent City Mall se presentó la Exposición multimedia de Van Gogh, un espectáculo inmersivo sobre la vida y la obra de Vincent van Gogh. Según lo anunciado, la temporada terminaba el 9 de junio de 2026.
 quickAnswer: La Exposición multimedia de Van Gogh de Taskent era un espectáculo inmersivo sobre la vida y la obra de Vincent van Gogh, instalado en el Tashkent City Mall. Según lo anunciado, la temporada terminaba el 9 de junio de 2026. El centro comercial se encuentra en el distrito de Tashkent City, a pocos minutos a pie de las estaciones de metro Paxtakor y Alisher Navoiy. Casi todos los visitantes pasaban alrededor de una hora dentro y al salir paseaban por el parque Tashkent City.
@@ -56,7 +56,7 @@ Los taxis resultan baratos en comparación con otros países, y la mayoría de l
 
 Aquí se paga de manera distinta que en muchas capitales europeas o asiáticas, y saberlo ahorra tiempo en taquilla. Uzbekistán funciona con sus propias redes de tarjetas, **Uzcard** y **Humo**, y las aplicaciones de pago locales, como **Payme** y **Click**, están por todas partes. Las tarjetas internacionales Visa y Mastercard se aceptan en muchos centros comerciales y hoteles, aunque no en todos. Por eso los visitantes extranjeros suelen llevar algo de efectivo en som uzbekos como reserva.
 
-En este tipo de exposiciones de centro comercial, las entradas suelen venderse en un mostrador junto a la entrada de la sala y, a menudo, también por internet. No se nos facilitó el precio de las entradas de esta muestra, por lo que no lo publicamos.
+En este tipo de exposiciones de centro comercial, las entradas suelen venderse en un mostrador junto a la entrada de la sala y, a menudo, también por internet. Esta guía no publica el precio de las entradas de esta muestra.
 
 Dentro, algunas costumbres resultaban útiles:
 

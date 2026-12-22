@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-david-byrne-live-in-bangkok
-srcHash: '9473cf81af41'
+srcHash: 'abe7dc703a99'
 title: 'David Byrne en Bangkok: lo que había que saber (Bangkok)'
 description: David Byrne, ex vocalista de Talking Heads, tenía previsto actuar en el UOB Live de Bangkok el lunes 10 de agosto de 2026.
-quickAnswer: 'David Byrne, ex vocalista de Talking Heads, tenía previsto actuar en el UOB Live de Bangkok el lunes 10 de agosto de 2026. Este resumen no incluía horarios de apertura de puertas ni de inicio del concierto: el dato central era la fecha, mientras que los detalles de venta de entradas, el horario exacto y posibles teloneros se publicaban a través de los canales oficiales de UOB Live o de los socios de venta de entradas del propio Byrne.'
+quickAnswer: 'David Byrne, ex vocalista de Talking Heads, tenía previsto actuar en el UOB Live de Bangkok el lunes 10 de agosto de 2026. Esta guía no recoge los horarios de apertura de puertas ni de inicio del concierto: los detalles de venta de entradas, el horario exacto y posibles teloneros se publicaban a través de los canales oficiales de UOB Live o de los socios de venta de entradas del propio Byrne.'
 faq:
   - q: ¿Estaba confirmada la fecha del 10 de agosto de 2026 para David Byrne en Bangkok?
     a: El 10 de agosto de 2026 era la fecha anunciada para el concierto en el UOB Live de Bangkok. Este dato procedía de los canales oficiales del recinto y de los listados oficiales de la gira de David Byrne.

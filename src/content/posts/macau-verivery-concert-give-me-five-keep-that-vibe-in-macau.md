@@ -57,7 +57,7 @@ Galaxy Macau is easy to spot: the gold-faced towers with domed crowns standing o
 
 VERIVERY are a South Korean boy group from Jellyfish Entertainment. They debuted in January 2019 with "Ring Ring Ring." From the start, their pitch was a group that has a hand in its own videos and visual content, and fans followed them for that as much as the music.
 
-The tour title leans into a playful, high-five energy. The setlist and running order are not part of what's known here, so this guide doesn't guess at either. Expect a K-pop concert format: choreographed sets, talk segments with the crowd, and an encore built around fan chants.
+The tour title leans into a playful, high-five energy. This guide doesn't guess at the setlist or running order. Expect a K-pop concert format: choreographed sets, talk segments with the crowd, and an encore built around fan chants.
 
 ## Tickets, seats and show times
 

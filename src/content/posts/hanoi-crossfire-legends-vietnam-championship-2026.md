@@ -54,7 +54,7 @@ A first-time visitor who does not speak Vietnamese can still follow along. In a 
 
 ## Tickets, venue and where the details live
 
-The organiser publishes the venue, ticket links and schedule on its official channels. That page is the one source for entry details. This guide does not name a venue or a price, because neither appears in the information we have.
+The organiser publishes the venue, ticket links and schedule on its official channels. That page is the one source for entry details. This guide does not name a venue or a price.
 
 Vietnamese esports events often reach fans through the game's own social pages and in-game notices rather than through traditional box offices. Regular CrossFire Legends players tend to hear about schedule changes and seating there first.
 

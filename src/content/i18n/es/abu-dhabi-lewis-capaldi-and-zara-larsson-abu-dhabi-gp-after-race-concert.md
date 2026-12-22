@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-lewis-capaldi-and-zara-larsson-abu-dhabi-gp-after-race-concert
-srcHash: '00acbe9fa3a5'
+srcHash: 'b13a8b0d7703'
 title: 'Lewis Capaldi y Zara Larsson en el concierto posterior a la carrera del GP de Abu Dabi: fechas, entradas y recinto (Abu Dabi)'
 description: El 3 de diciembre de 2026, Lewis Capaldi y Zara Larsson ofrecen cada uno su propio concierto en el Etihad Park de la isla de Yas (Abu Dabi), dentro de la programación musical posterior a la carrera del Gran Premio de Abu Dabi.
 quickAnswer: El 3 de diciembre de 2026, Lewis Capaldi y Zara Larsson actúan por separado en el Etihad Park, situado en la isla de Yas (Yas Island), en Abu Dabi. Esa velada inaugura el ciclo de conciertos posteriores a la carrera del Gran Premio de Abu Dabi 2026. El acceso a estos conciertos se vende a través del sistema de venta de entradas del Gran Premio, que gestiona el Yas Marina Circuit.
@@ -28,7 +28,7 @@ El contraste entre ambos artistas es intencionado. Él ha forjado su carrera con
 
 Es de esperar que el ambiente cambie de un concierto a otro. Capaldi es conocido por sus baladas lentas al piano, que suelen acabar coreadas por todo el público.
 
-Larsson se mueve a un ritmo más rápido, con el dance-pop como eje. No disponemos de información verificada sobre el repertorio ni sobre el orden de actuación de ninguno de los dos, por lo que hemos preferido no incluirlos.
+Larsson se mueve a un ritmo más rápido, con el dance-pop como eje. Esta guía no recoge el repertorio ni el orden de actuación de ninguno de los dos.
 
 A Capaldi también se le conoce por las charlas secas y burlonas consigo mismo con las que salpica sus canciones. Hablar forma parte de su espectáculo, y el público suele guardar silencio para escucharle.
 
@@ -42,7 +42,7 @@ Al tratarse de un recinto descubierto, conviene pensar en la comodidad. A princi
 
 Este concierto no forma parte de una gira independiente, sino del calendario del Gran Premio. En ediciones anteriores, las entradas del Gran Premio de Abu Dabi han incluido el acceso a los conciertos posteriores a la carrera en el Etihad Park, y los aficionados han considerado la música parte del paquete del fin de semana de carreras.
 
-Las entradas del Gran Premio y de su ciclo de conciertos se venden a través del sistema oficial del Gran Premio de Abu Dabi, gestionado por el Yas Marina Circuit. No contamos con información verificada sobre precios, categorías de entrada ni posibles opciones solo para los conciertos, así que esta guía no los recoge. Tras esta noche inaugural, el ciclo continúa con otros artistas en las siguientes veladas del fin de semana de carreras.
+Las entradas del Gran Premio y de su ciclo de conciertos se venden a través del sistema oficial del Gran Premio de Abu Dabi, gestionado por el Yas Marina Circuit. Esta guía no recoge precios, categorías de entrada ni posibles opciones solo para los conciertos. Tras esta noche inaugural, el ciclo continúa con otros artistas en las siguientes veladas del fin de semana de carreras.
 
 ## Cómo llegar a la isla de Yas
 

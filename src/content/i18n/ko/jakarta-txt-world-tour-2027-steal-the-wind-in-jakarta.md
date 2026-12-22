@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: '4a861178e870'
+srcHash: 'd7544719c14d'
 title: '투모로우바이투게더(TXT) 월드투어 2027 ''STEAL THE WIND'' 자카르타 공연: 일정, 티켓, 공연장 안내 (자카르타)'
 description: 투모로우바이투게더 월드투어 2027 'STEAL THE WIND' 자카르타 공연의 일정은 2027년 3월 20일 토요일 하루입니다. 공연장은 북자카르타 안촐에 있는 비치 시티 인터내셔널 스타디움(BCIS)입니다.
 quickAnswer: 투모로우바이투게더 월드투어 2027 'STEAL THE WIND' 자카르타 공연의 일정은 2027년 3월 20일 토요일 하루이며, 공연장은 북자카르타 안촐(Ancol)에 있는 비치 시티 인터내셔널 스타디움(Beach City International Stadium, BCIS)입니다. 주최사는 아이엠이 인도네시아(iME Indonesia)로, 이 날짜의 티켓 링크와 좌석 배치도는 주최사 공식 채널에 올라와 있습니다. 대부분의 팬은 그랩(Grab)이나 고젝(Gojek)을 이용하거나, 트랜스자카르타 5번 코리도르를 타고 종점인 안촐까지 이동합니다.

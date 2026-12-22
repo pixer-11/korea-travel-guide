@@ -34,7 +34,7 @@ faq:
   - q: How do I get to Smart Araneta Coliseum by train?
     a: Take MRT-3 or LRT-2 to Araneta Center-Cubao station. Both stations connect on foot through Gateway Mall to the Coliseum, so you avoid the EDSA traffic.
   - q: Where can I find ticket details and the seat plan?
-    a: The organiser publishes ticket tiers, door times and the seat map on its official site and ticketing pages. This guide lists no prices because none were supplied.
+    a: The organiser publishes ticket tiers, door times and the seat map on its official site and ticketing pages. This guide lists no prices.
   - q: Where can I eat near the venue before the show?
     a: Gateway Mall and Ali Mall have food courts and chain restaurants, and Farmers Market has grilled seafood and Filipino dishes. All of them are inside Araneta City, within walking distance of the Coliseum.
   - q: How do fans get home after the concert?
@@ -69,7 +69,7 @@ The key facts are short:
 - **Date:** Saturday, January 23, 2027
 - **Venue:** Smart Araneta Coliseum, Araneta City, Cubao, Quezon City
 
-The organiser publishes ticket tiers, door times and the seat plan on its official site and ticketing pages. This guide lists no prices or times because none were supplied, and a guessed figure is worse than none.
+The organiser publishes ticket tiers, door times and the seat plan on its official site and ticketing pages. This guide lists no prices or times.
 
 ## Getting to Araneta City
 

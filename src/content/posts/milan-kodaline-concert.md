@@ -69,7 +69,7 @@ From the Duomo, the M3 runs straight north to Maciachini with no change. That ma
 
 This is a standing gig, not an arena with numbered seats. The floor fills front to back, and the bar runs along the side of the hall. Sightlines are decent from most of the room because the stage is raised and the space is wide rather than deep.
 
-The setlist and support act for this show are not listed in our facts, so we won't guess. Kodaline's catalogue runs from the 2013 debut *In a Perfect World* onward. Fans usually go in expecting the early hits alongside later material.
+This guide doesn't list the setlist or support act for this show. Kodaline's catalogue runs from the 2013 debut *In a Perfect World* onward. Fans usually go in expecting the early hits alongside later material.
 
 Early December in Milan is cold, often foggy, and dark by late afternoon. Inside, the packed room heats up fast. Fans tend to dress in layers they can peel off and carry.
 

@@ -48,7 +48,7 @@ Arrive expecting a set progression, not a menu you order from line by line. That
 - **Appetite:** the courses are small, but they add up. Skip the pre-dinner Döner.
 - **Drinks:** ask whether a pairing is offered. Don't assume one exists.
 
-We haven't been given the current menu or prices, and both are likely to change while the restaurant is new. Check Fukagawa's own website or booking page for what is being served right now.
+This guide doesn't list the current menu or prices, and both are likely to change while the restaurant is new. Check Fukagawa's own website or booking page for what is being served right now.
 
 ## Booking and the table: Berlin habits
 

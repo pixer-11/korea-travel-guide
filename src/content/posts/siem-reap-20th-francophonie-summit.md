@@ -30,7 +30,7 @@ faq:
   - q: Can the public buy tickets to the summit?
     a: No. It is a meeting of heads of state and government, and only accredited delegations, observers and journalists attend the main sessions. Accreditation goes through the OIF and the Cambodian host government.
   - q: Where in Siem Reap is it held?
-    a: Our facts name Siem Reap as the host city but not a specific venue. Summits of this kind usually bring security cordons and motorcades around the official sites and on the airport road.
+    a: This guide names Siem Reap as the host city but not a specific venue. Summits of this kind usually bring security cordons and motorcades around the official sites and on the airport road.
   - q: How do visitors get to Siem Reap?
     a: Most international travellers fly into Siem Reap–Angkor International Airport. It opened in 2023 and is roughly an hour's drive east of the town centre, a trip usually made by taxi or with a ride-hailing app.
   - q: Can I still visit Angkor Wat during the summit?
@@ -53,7 +53,7 @@ There is no box office. Plenary sessions and closed meetings are open only to ac
 - accredited journalists
 - invited institutional and civil-society guests
 
-Accreditation runs through the OIF and the host government. The OIF keeps summit information on its official site, francophonie.org. The facts we have name Siem Reap as the host city but not a particular hall, so this page does not name one. Summits like this usually have a few side events, cultural programmes or forums, and some of these can be more open than the main sessions.
+Accreditation runs through the OIF and the host government. The OIF keeps summit information on its official site, francophonie.org. This page names Siem Reap as the host city but not a particular hall. Summits like this usually have a few side events, cultural programmes or forums, and some of these can be more open than the main sessions.
 
 ## Siem Reap in mid-November
 

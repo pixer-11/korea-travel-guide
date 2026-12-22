@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-fujii-kaze-prema-tour
-srcHash: '3204f90d9caf'
+srcHash: '0edaef316b63'
 title: 'Gira Prema de Fujii Kaze en Seúl: fecha, entradas y recinto'
 description: La gira Prema de Fujii Kaze llega el 9 de enero de 2027 al Gocheok Sky Dome, en el distrito seulense de Guro-gu. Los enlaces de venta de entradas y el calendario completo de la gira figuran en la web oficial de Fujii Kaze.
 quickAnswer: La gira Prema de Fujii Kaze tiene parada en el Gocheok Sky Dome, en el distrito seulense de Guro-gu, el 9 de enero de 2027. Los enlaces de venta de entradas y el calendario de la gira figuran en la web oficial de Fujii Kaze. El estadio queda a pocos minutos a pie de la estación de Guil (Guil Station), en la línea 1 del metro de Seúl. Como el concierto es bajo techo, el frío de enero solo se nota en las colas del exterior.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Puede afectar al concierto el tiempo de enero?
     a: 'Al espectáculo en sí, no: el Gocheok Sky Dome tiene cubierta fija, así que el concierto sigue adelante haga el tiempo que haga. Aun así, en enero las temperaturas en Seúl bajan a menudo de cero grados, y quienes esperan al aire libre en las colas de entrada o de artículos oficiales van bien abrigados.'
   - q: ¿Se conocen el repertorio o el telonero?
-    a: Ni el repertorio ni el telonero figuran entre los datos públicos de esta fecha. La información de la gira se recoge en la web oficial de Fujii Kaze.
+    a: Esta guía no recoge ni el repertorio ni el telonero de esta fecha. La información de la gira se recoge en la web oficial de Fujii Kaze.
 ---
 
 ## Una noche, un estadio cubierto y un piano
@@ -30,7 +30,7 @@ Kaze compone en japonés y en inglés, y pasa buena parte del concierto sentado 
 
 *Prema* significa «amor» en sánscrito, una elección coherente con su antiguo interés por los temas espirituales. La gira toma el nombre de su álbum homónimo. Quien solo conoce sus éxitos virales suele descubrir un repertorio más cálido y con más groove de lo que dejan intuir esos fragmentos.
 
-El repertorio y el telonero no forman parte de la información pública. Los detalles de la gira y los enlaces de venta de entradas están en la web oficial de Kaze.
+Esta guía no recoge el repertorio ni el telonero. Los detalles de la gira y los enlaces de venta de entradas están en la web oficial de Kaze.
 
 ## El recinto: Gocheok Sky Dome
 

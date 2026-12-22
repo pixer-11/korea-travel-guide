@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-le-sserafim-pureflow-world-tour
-srcHash: '2d56b0feb9c1'
+srcHash: '4521d168fe25'
 title: LE SSERAFIM“Pureflow”世界巡演洛杉矶站：日期、门票与场馆
 description: LE SSERAFIM“Pureflow”世界巡演洛杉矶站的日程为2026年9月16日，当天是星期三。
 quickAnswer: LE SSERAFIM“Pureflow”世界巡演洛杉矶站的日程为2026年9月16日，当天是星期三。演出日期、场馆和购票链接均由主办方在官网发布。洛杉矶站之后的几周里，巡演接着前往芝加哥、华盛顿特区、圣何塞和纽瓦克，继续美国各站的演出。
@@ -22,7 +22,7 @@ faq:
 
 洛杉矶站的日期为2026年9月16日。此后几周，“Pureflow”巡演陆续前往芝加哥、华盛顿特区、圣何塞和纽瓦克。加州境内只有圣何塞另设一站，因此对大多数南加州粉丝来说，洛杉矶就是他们的西海岸之夜。
 
-LE SSERAFIM是韩国五人女子组合，隶属HYBE旗下厂牌Source Music，成员为金采源、宫胁咲良、许允真、中村一叶和洪恩彩。2022年组合以《FEARLESS》出道，此后又陆续推出《ANTIFRAGILE》《UNFORGIVEN》《EASY》等作品。本场演出公布的信息中没有列出歌单，本文也就不作刊载。
+LE SSERAFIM是韩国五人女子组合，隶属HYBE旗下厂牌Source Music，成员为金采源、宫胁咲良、许允真、中村一叶和洪恩彩。2022年组合以《FEARLESS》出道，此后又陆续推出《ANTIFRAGILE》《UNFORGIVEN》《EASY》等作品。本文不刊载本场演出的歌单。
 
 ## 门票、座位与转售
 

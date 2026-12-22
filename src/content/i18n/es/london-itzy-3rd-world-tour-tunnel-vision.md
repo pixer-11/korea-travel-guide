@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-itzy-3rd-world-tour-tunnel-vision
-srcHash: 'dd26a711fa30'
+srcHash: '35998e6e91f1'
 title: 'ITZY 3rd World Tour <TUNNEL VISION>: fechas, entradas y recinto (Londres)'
 description: La fecha londinense de la 3rd World Tour <TUNNEL VISION> de ITZY era el viernes 11 de septiembre de 2026 en el OVO Arena Wembley, en Wembley Park, con las cinco integrantes del grupo sobre el escenario.
 quickAnswer: La fecha londinense de la 3rd World Tour <TUNNEL VISION> de ITZY era el viernes 11 de septiembre de 2026 en el OVO Arena Wembley, en Wembley Park, con las cinco integrantes del grupo sobre el escenario. La estación más cercana es Wembley Park, de las líneas Jubilee y Metropolitan. Desde allí se llega a las puertas del recinto en unos diez minutos bajando a pie por Olympic Way.
@@ -24,7 +24,7 @@ Londres tenía una sola noche. La etapa europea de la 3rd World Tour <TUNNEL VIS
 
 Para MIDZY, como se conoce al fandom del grupo, ese reencuentro tenía mucho peso. Lia se había apartado de las actividades durante una temporada, que incluyó parte de la gira mundial anterior. Por eso, ver a las cinco juntas sobre un mismo escenario significaba mucho para los fans británicos que vivieron de cerca aquella etapa.
 
-Esta guía se apoya en tres datos firmes: el nombre de la gira, el recinto y la fecha. No ocurre lo mismo con el repertorio, los teloneros ni los precios de las entradas, así que aquí no se especula sobre ninguno de ellos.
+Esta guía recoge tres datos: el nombre de la gira, el recinto y la fecha. No incluye el repertorio, los teloneros ni los precios de las entradas.
 
 ## Dentro del antiguo Empire Pool
 

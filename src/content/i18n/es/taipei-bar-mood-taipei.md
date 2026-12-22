@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-bar-mood-taipei
-srcHash: '688f8cf3d2e0'
+srcHash: '44a990879afe'
 title: 'Bar Mood Taipei (吧沐): guía de viaje'
 description: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo.
 quickAnswer: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo. Conviene reservar con antelación. Antes de ir, compruebe en los canales oficiales del bar la dirección, el horario y la política de reservas vigentes, ya que ninguno de esos datos pudo confirmarse para esta guía.
@@ -31,7 +31,7 @@ Quienes describen el bar mencionan una y otra vez dos infusiones:
 
 La carta no gira en torno a los clásicos, sino en torno a ideas. Cada cóctel está vinculado a un ingrediente concreto, y los bartenders saben explicar por qué está ahí. Antes de pedir, pregunte en qué se basa cada bebida: en una carta como esta, el nombre rara vez revela lo que hay en la copa.
 
-No tuvimos acceso a la carta ni a los precios, así que tome con cautela lo que lea de segunda mano. Las redes sociales del propio bar son la fuente más fiable para consultar la carta vigente. También se publican allí los precios, que además figuran en la carta una vez sentado. Visitar un bar después de que aparezca en una lista como Asia's 50 Best supone dedicar la velada a los cócteles; no lo plantee como una parada rápida para tomar una cerveza.
+Esta guía no recoge la carta ni los precios, así que tome con cautela lo que lea de segunda mano. Las redes sociales del propio bar son la fuente más fiable para consultar la carta vigente. También se publican allí los precios, que además figuran en la carta una vez sentado. Visitar un bar después de que aparezca en una lista como Asia's 50 Best supone dedicar la velada a los cócteles; no lo plantee como una parada rápida para tomar una cerveza.
 
 ## Reservas, pago y cuenta
 

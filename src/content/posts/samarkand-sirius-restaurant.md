@@ -35,7 +35,7 @@ heroImage:
 
 Sirius is a newer restaurant in Samarkand built around a rooftop terrace, not a ground-floor dining room. It opened recently and has already collected a run of positive reviews, which is unusual speed for a city where most recommended restaurants have been running for a decade or more.
 
-The draw isn't a gimmick dish or a famous chef name here in the facts available. It's the combination of a terrace setting and staff who speak English fluently and attentively, which matters in Samarkand, where language can otherwise be a real barrier for visitors.
+The draw here isn't a gimmick dish or a famous chef name. It's the combination of a terrace setting and staff who speak English fluently and attentively, which matters in Samarkand, where language can otherwise be a real barrier for visitors.
 
 ## The rooftop, and what to actually expect up there
 

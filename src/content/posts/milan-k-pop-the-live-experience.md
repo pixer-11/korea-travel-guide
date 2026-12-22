@@ -58,7 +58,7 @@ Expect a proper seated theatre rather than a standing club. There are tiers abov
 
 ## Tickets and choosing a seat
 
-The organiser publishes the date, venue details and ticket links on its official site, and the theatre lists its own programme too. No lineup, prices or door times appear in the facts we hold, so this guide prints none of them.
+The organiser publishes the date, venue details and ticket links on its official site, and the theatre lists its own programme too. This guide doesn't print the lineup, prices or door times.
 
 Italian theatres sort seats into a few familiar terms:
 

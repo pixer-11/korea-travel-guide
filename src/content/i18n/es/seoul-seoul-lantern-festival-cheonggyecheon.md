@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seoul-lantern-festival-cheonggyecheon
-srcHash: '548d2884f01e'
+srcHash: '2b88997f8fc3'
 title: 'Festival de Linternas de Seúl (Cheonggyecheon): fechas, entradas y ubicación (Seúl)'
 description: Durante dos semanas de noviembre de 2026, el Festival de Linternas de Seúl ilumina el arroyo Cheonggyecheon, en pleno centro de la ciudad, con más de 50.000 instalaciones de linternas sobre el agua y a lo largo de sus orillas.
 quickAnswer: Durante dos semanas de noviembre de 2026, el Festival de Linternas de Seúl ilumina el arroyo Cheonggyecheon, en pleno centro de la ciudad, con más de 50.000 instalaciones de linternas sobre el agua y a lo largo de sus orillas. El recorrido empieza en la plaza Cheonggye (Cheonggye Plaza), a pocos minutos a pie de las estaciones de City Hall (líneas 1 y 2) y Gwanghwamun (línea 5). Las linternas lucen mejor de noche. En la web oficial del festival, la organización publica los horarios de cada día y las actividades que requieren entrada, si las hay.
@@ -38,7 +38,7 @@ La organización publica en la web oficial del festival las fechas exactas de ap
 
 El Cheonggyecheon es un paseo público. Se baja hasta él por escaleras y rampas abiertas que parten de los puentes y las calles que lo bordean. En ediciones anteriores, para recorrer la ruta de las linternas no se necesitaba una entrada con hora asignada, como ocurre en un concierto.
 
-Las actividades complementarias de pago, como talleres o programas especiales, dependen de la organización y aparecen en la web oficial del festival. Esta guía no indica precios porque no se nos ha facilitado ninguno, y preferimos no hacer conjeturas.
+Las actividades complementarias de pago, como talleres o programas especiales, dependen de la organización y aparecen en la web oficial del festival. Esta guía no indica precios.
 
 ## Cómo llegar a la plaza Cheonggye
 

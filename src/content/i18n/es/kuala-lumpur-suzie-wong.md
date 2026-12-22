@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-suzie-wong
-srcHash: '7fc5c28072b8'
+srcHash: 'a71e645f59d9'
 title: 'Suzie Wong: guía de viaje de Kuala Lumpur'
 description: Del equipo creador del célebre Picaro llega el renacido Suzie Wong, un bar restaurante de Kuala Lumpur concebido en torno a una amplia mesa donde primero se bebe y más tarde se baila.
 quickAnswer: Del equipo creador del célebre Picaro llega el renacido Suzie Wong, un bar restaurante de Kuala Lumpur concebido en torno a una amplia mesa donde primero se bebe y más tarde se baila. Como acaba de reabrir, conviene consultar sus canales oficiales antes de ir para confirmar la dirección, el horario y las reservas. Para volver, es mejor pedir un Grab que confiar en los trenes nocturnos.
@@ -34,7 +34,7 @@ Qué implica esto para usted:
 - **Quédese hasta tarde** si lo que busca es el ambiente para el que se concibió la mesa.
 - **Vístase para ambas cosas.** Lleve un calzado con el que pueda estar de pie y una ropa que siga siendo adecuada para sentarse a cenar.
 
-Como no hemos tenido acceso a la carta, no aventuraremos platos ni especialidades de la casa. Para saber qué se sirve en cada momento, lo mejor es consultar las redes sociales del propio local.
+Esta guía no recoge platos ni especialidades de la casa. Para saber qué se sirve en cada momento, lo mejor es consultar las redes sociales del propio local.
 
 ## Reservas, pagos y regreso
 

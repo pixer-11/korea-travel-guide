@@ -51,7 +51,7 @@ draft: false
 
 One date, one arena. NCT 127, the SM Entertainment group, brings its *Neo City: The Redline* world tour to the Singapore Indoor Stadium on 18 October 2026. The Neo City name has run through the group's concert tours since their first, and The Redline is the newest chapter.
 
-SM Entertainment's official NCT 127 channels carry the tour's itinerary and ticket links. This guide does not list a setlist, prices or show times, because none were supplied to us.
+SM Entertainment's official NCT 127 channels carry the tour's itinerary and ticket links. This guide does not list a setlist, prices or show times.
 
 ## Inside the Singapore Indoor Stadium
 

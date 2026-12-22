@@ -37,7 +37,7 @@ Leith is where Edinburgh comes to eat. The old port sits at the mouth of the Wat
 
 Barry Fish is one of the newer arrivals. It's a smart seafood restaurant right on the shore, so it suits a proper dinner more than a quick bite on the way somewhere else. It's in the right place for it: seafood has been landed and eaten along this stretch of water for centuries.
 
-We aren't printing a menu here because the restaurant hasn't given us one to check. Look at the current dishes on its own channels before you go, since a new kitchen tends to change things often in its first months.
+We aren't printing a menu here. Look at the current dishes on its own channels before you go, since a new kitchen tends to change things often in its first months.
 
 ## Getting to The Shore
 

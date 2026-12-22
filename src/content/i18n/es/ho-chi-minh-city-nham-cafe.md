@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-nham-cafe
-srcHash: '188e9906e6d6'
+srcHash: '11ef34e2a25a'
 title: 'Nhâm Café: guía de viaje de Ciudad Ho Chi Minh'
 description: En Thao Dien, Ciudad Ho Chi Minh, ha abierto Nhâm Café, una cafetería pensada para la fotografía. Sus tres plantas giran en torno a una pared de máquinas de coser, una gran pecera, un fotomatón y una llamativa estantería de libros.
 quickAnswer: En Thao Dien, Ciudad Ho Chi Minh, ha abierto Nhâm Café, una cafetería pensada para la fotografía. Sus tres plantas giran en torno a una pared de máquinas de coser, una gran pecera, un fotomatón y una llamativa estantería de libros. Se anuncia como abierta las 24 horas, aunque al parecer siempre está llena. Antes de cruzar el río, conviene confirmar el horario vigente y si admite reservas. Calcule alrededor de una hora de visita. Desde el Distrito 1 se llega en Grab o en metro.
@@ -39,7 +39,7 @@ Thao Dien, que antes formaba parte del Distrito 2, pertenece hoy a la Ciudad de 
 
 Desde el Distrito 1 basta un trayecto corto en coche o moto de Grab para cruzar el río, aunque su duración real depende del tráfico en los puentes. Otra opción es la línea 1 del metro, que une Ben Thanh con Suoi Tien y para en las estaciones de Thao Dien y An Phu, en la autopista de Hanói (Hanoi Highway). Desde cualquiera de las dos, un Grab le deja en pocos minutos en las calles secundarias.
 
-No disponemos de una dirección confirmada, así que compruebe la ubicación en una aplicación de mapas antes de salir. En Thao Dien es fácil confundir unos callejones con otros.
+Esta guía no indica la dirección, así que compruebe la ubicación en una aplicación de mapas antes de salir. En Thao Dien es fácil confundir unos callejones con otros.
 
 ## Cuándo visitar una cafetería que nunca cierra
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-sur
-srcHash: '19ebd8c18776'
+srcHash: '9db76eb75a1e'
 title: 'Sur: guía de viaje de Taichung'
 description: 'Sur, en Taichung (Taiwán), es un local nuevo y en boga: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Sur es un restaurante de Taichung, Taiwán, centrado en la sostenibilidad, que acaba de recibir una Estrella Verde MICHELIN en la guía 2026 por su enfoque medioambiental de la alta cocina. Se trata de un espacio pequeño en el que reservar es prácticamente obligatorio, así que conviene hacerlo con antelación y confirmar directamente con el restaurante el horario vigente antes de planear el viaje. Lo mejor es reservar una noche entera libre, en lugar de intentar encajar la visita entre otras paradas de Taichung.
@@ -54,6 +54,6 @@ Dado que aquí no se confirman los horarios exactos, conviene dejar un margen. L
 
 Una cocina con Estrella Verde suele recompensar a los comensales que llegan con curiosidad y sin prisas. Si el formato del servicio lo permite, vale la pena preguntar al camarero de dónde viene un ingrediente concreto o por qué ha cambiado un plato desde la temporada anterior; en un lugar así, esa pregunta suele obtener una respuesta genuina.
 
-No se ha confirmado, con la información disponible sobre Sur, si se admite pago en efectivo o con tarjeta, cuáles son las costumbres en cuanto a propinas ni qué código de vestimenta se espera, y en Taiwán estos tres aspectos varían de un restaurante a otro. Lo mejor es preguntarlo al hacer la reserva, u observar lo que hacen otros comensales si se llega con algo de antelación.
+Esta guía no indica si en Sur se admite pago en efectivo o con tarjeta, cuáles son las costumbres en cuanto a propinas ni qué código de vestimenta se espera, y en Taiwán estos tres aspectos varían de un restaurante a otro. Lo mejor es preguntarlo al hacer la reserva, u observar lo que hacen otros comensales si se llega con algo de antelación.
 
 Llegar unos minutos antes de la hora reservada, en lugar de justo a tiempo, suele facilitar el arranque del servicio en salas pequeñas y de funcionamiento tan cuidado como esta.

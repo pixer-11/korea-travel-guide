@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paris-young-posse-pilot-3-1st-flight-to-eur
-srcHash: 'cfabe9dd51a7'
+srcHash: '5a11963a45d3'
 title: 'Young Posse「PILOT 3: 1st Flight to EUR」巴黎站：日期、门票与场馆'
 description: '2026年10月28日（星期三），Young Posse「PILOT 3: 1st Flight to EUR」巡演登陆巴黎，演出场馆为位于第九区克利希街16号（16 rue de Clichy）的巴黎赌场剧院（Casino de Paris）。'
 quickAnswer: '2026年10月28日（星期三），Young Posse「PILOT 3: 1st Flight to EUR」巡演在巴黎赌场剧院（Casino de Paris）上演。剧院位于巴黎第九区克利希街16号（16 rue de Clichy）。这是这支K-pop嘻哈组合首次欧洲巡演中的巴黎站。离场馆最近的地铁站是12号线的三一-埃蒂安·多尔夫站（Trinité–d''Estienne d''Orves）；沿同一条街往上走不远，就是2号线和13号线交会的克利希广场站（Place de Clichy）。'
@@ -33,7 +33,7 @@ faq:
 - **巡演**：PILOT 3: 1st Flight to EUR，组合首次欧洲巡演
 - **门票**：购票链接和入场信息以主办方官网发布为准
 
-我们未获得票价和开门时间，因此本文不作介绍，请以售票页面和场馆公布的信息为准。巴黎同类演出一般使用电子票，入场时扫码验票。歌迷通常会带上电量充足的手机，以及与订票姓名一致的带照片证件。
+本文不介绍票价和开门时间，请以售票页面和场馆公布的信息为准。巴黎同类演出一般使用电子票，入场时扫码验票。歌迷通常会带上电量充足的手机，以及与订票姓名一致的带照片证件。
 
 ## 走进巴黎赌场剧院
 

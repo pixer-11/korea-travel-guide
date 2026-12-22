@@ -51,7 +51,7 @@ eventOrganizer:
 
 The Jakarta date is January 10, 2027. The full title is '2027 N.Flying LIVE &CON5: into REM', and the Jakarta show is a stop on N.Flying's Asia tour. Surabaya gets the other Indonesian date, January 8, 2027. That leaves two days between the shows, so some fans attend both.
 
-N.Flying are a Korean band under FNC Entertainment. They play their own instruments: guitars, bass and drums, not backing tracks. They first broke through at home with "Rooftop", a song that climbed the Korean charts long after its release. The &CON shows are their recurring concert series. This guide doesn't list a setlist or show length, because none has been given.
+N.Flying are a Korean band under FNC Entertainment. They play their own instruments: guitars, bass and drums, not backing tracks. They first broke through at home with "Rooftop", a song that climbed the Korean charts long after its release. The &CON shows are their recurring concert series. This guide doesn't list a setlist or show length.
 
 ## GBK Basket Hall, Senayan
 

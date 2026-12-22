@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-jon-batiste-live-in-delhi
-srcHash: '4c440a949ebc'
+srcHash: 'd26311a89f00'
 title: 'Jon Batiste en concierto en Delhi: fechas, entradas y recinto (Nueva Delhi)'
 description: El concierto de Jon Batiste en Delhi estaba previsto para el 24 de noviembre de 2026 en el Bharat Mandapam de Pragati Maidan, en Nueva Delhi. La capital era una de las dos ciudades de la primera gira por la India del ganador del Grammy.
 quickAnswer: El concierto de Jon Batiste en Delhi estaba previsto para el 24 de noviembre de 2026 en el Bharat Mandapam de Pragati Maidan, en Nueva Delhi. La capital era una de las dos ciudades de la primera gira por la India del ganador del Grammy. Las entradas y las categorías de localidades de esta fecha se consultan en la página oficial de venta del evento; esta guía no recoge precios. La estación de metro más cercana al recinto es Supreme Court, en la Línea Azul.
@@ -24,7 +24,7 @@ Jon Batiste tenía fecha en Delhi el 24 de noviembre de 2026. La ciudad era una 
 
 Batiste llega a ese escenario con una trayectoria considerable. Su disco *We Are* se llevó el Grammy al álbum del año en 2022, y compartió el Óscar a la mejor banda sonora por *Soul*, de Pixar. Durante años dirigió Stay Human, la banda residente de *The Late Show with Stephen Colbert*.
 
-En directo suele combinar estilos muy distintos: piano en solitario, la energía de las bandas de metales de Nueva Orleans, góspel y pop, a menudo dentro de un mismo tramo del concierto. Esta guía no menciona repertorio ni teloneros, ya que la información de la que dispone no incluye ninguno de los dos datos.
+En directo suele combinar estilos muy distintos: piano en solitario, la energía de las bandas de metales de Nueva Orleans, góspel y pop, a menudo dentro de un mismo tramo del concierto. Esta guía no menciona repertorio ni teloneros.
 
 ## El Bharat Mandapam por dentro
 

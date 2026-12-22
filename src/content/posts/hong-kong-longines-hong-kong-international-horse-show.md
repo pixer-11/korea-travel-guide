@@ -1,6 +1,6 @@
 ---
 title: 'Longines Hong Kong International Horse Show: Dates, Tickets & Venue (Hong Kong)'
-description: The Longines Hong Kong International Horse Show runs from January 30 to February 1, 2026, at AsiaWorld-Expo beside Hong Kong International Airport, with tickets and the schedule published by organiser Clarion Events on clarionevents.com.
+description: The Longines Hong Kong International Horse Show runs from January 29 to 31, 2027, at AsiaWorld-Expo beside Hong Kong International Airport, with tickets sold through HK Ticketing, Klook and 01Space.
 country: Hong Kong
 region: Hong Kong
 category: event
@@ -25,14 +25,14 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: The Longines Hong Kong International Horse Show runs from January 30 to February 1, 2026, at AsiaWorld-Expo beside Hong Kong International Airport, with tickets and the schedule published by organiser Clarion Events on clarionevents.com. The fastest way there is the MTR Airport Express to AsiaWorld-Expo Station, about half an hour from Central.
+quickAnswer: The Longines Hong Kong International Horse Show runs from January 29 to 31, 2027, at AsiaWorld-Expo beside Hong Kong International Airport. Tickets went on sale on August 18, 2026 through HK Ticketing, the official ticketing partner, and through Klook and 01Space. The fastest way there is the MTR Airport Express to AsiaWorld-Expo Station, about half an hour from Central.
 faq:
   - q: When is the Longines Hong Kong International Horse Show?
-    a: The 2026 edition runs from January 30 to February 1, 2026. The show is annual, and the next edition falls around early 2027.
+    a: The 2027 edition runs from Friday, January 29 to Sunday, January 31, 2027. The show is annual, and this is its third edition.
   - q: Where is it held and how do I get there?
     a: It is held at AsiaWorld-Expo, next to Hong Kong International Airport on Lantau Island. The MTR Airport Express stops at AsiaWorld-Expo Station, one stop past Airport and roughly half an hour from Hong Kong Station in Central.
   - q: Where are tickets and the schedule published?
-    a: The organiser, Clarion Events, publishes ticket links, prices and the session schedule on clarionevents.com.
+    a: Tickets went on sale on August 18, 2026 through HK Ticketing, the official ticketing partner, and through Klook and 01Space. The schedule is published on the show's own website, hongkonghorseshow.com.
   - q: What should I expect as a spectator?
     a: You'll see international show jumping on a sand arena inside the exhibition halls. Crowds stay quiet while each horse is on course and clap once it finishes. Flash photography is avoided because it can startle the horses.
   - q: What else is nearby?
@@ -44,9 +44,9 @@ eventVerifiedOn: '2026-12-16'
 
 ## Show jumping beside the runway
 
-The arena is a sand floor laid inside an exhibition hall. The Longines Hong Kong International Horse Show runs from January 30 to February 1, 2026, at AsiaWorld-Expo. This convention complex sits at Chek Lap Kok on the edge of Hong Kong International Airport. Clarion Events organises the show, and Longines, the Swiss watchmaker with a long record of timing equestrian sport, is the title sponsor.
+The arena is a sand floor laid inside an exhibition hall. The Longines Hong Kong International Horse Show runs from January 29 to 31, 2027, at AsiaWorld-Expo. This convention complex sits at Chek Lap Kok on the edge of Hong Kong International Airport. Clarion Events organises the show, and Longines, the Swiss watchmaker with a long record of timing equestrian sport, is the title sponsor.
 
-The competition is international show jumping. Riders steer horses over a course of coloured fences against the clock, and they pick up faults for poles knocked down and for refusals. The show is annual, and the next edition falls around early 2027.
+The competition is international show jumping. Riders steer horses over a course of coloured fences against the clock, and they pick up faults for poles knocked down and for refusals. The show is annual, and the 2027 edition is its third.
 
 ## Riding the Airport Express out
 
@@ -69,7 +69,7 @@ A show jumping crowd behaves differently from a football crowd. The quiet during
 
 ## Tickets, schedule and the rest of Lantau
 
-Clarion Events publishes the ticket links and the session schedule on clarionevents.com. Prices are listed there too.
+Tickets went on sale on August 18, 2026. HK Ticketing is the official ticketing partner, and Klook and 01Space sell them too. The schedule is published on the show's own website, hongkonghorseshow.com.
 
 The show sits on Lantau Island, and a lot of the island is easy to reach from AsiaWorld-Expo:
 

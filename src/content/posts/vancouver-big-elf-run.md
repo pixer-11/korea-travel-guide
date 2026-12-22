@@ -28,7 +28,7 @@ faq:
   - q: What distances does the Big Elf Run offer?
     a: 'Four routes: 1K, 5K, 10K and 15K. The 1K suits children and walkers, and the 15K suits runners training through winter.'
   - q: Where does the run start?
-    a: The organiser publishes the start and finish location on its official event page, alongside registration. This guide does not name a venue because it is not part of our verified facts.
+    a: The organiser publishes the start and finish location on its official event page, alongside registration. This guide does not name a venue.
   - q: What is the weather usually like for a December run in Vancouver?
     a: It is usually cool and damp, a few degrees above freezing with frequent drizzle. Local runners typically wear a light waterproof shell, thin gloves and shoes with good grip, and they leave a dry layer in a bag for after the finish.
   - q: How do people get to the run without a car?
@@ -51,7 +51,7 @@ At a steady 6 minutes per kilometre, the 15K takes about 90 minutes. Most entran
 
 ## Registration and the start area
 
-Tickets for this event are entries for one distance. The organiser runs registration and publishes the start and finish location on its official event page. This guide does not name a venue, because none is part of our verified facts.
+Tickets for this event are entries for one distance. The organiser runs registration and publishes the start and finish location on its official event page. This guide does not name a venue.
 
 Families usually register children for the 1K and adults for a longer route, which spreads finishing times across the morning. Groups who run in matching festive outfits tend to register together under one team name, if the entry form allows it.
 

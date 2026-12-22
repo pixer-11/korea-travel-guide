@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-marathon-cairo-half-marathon
-srcHash: 'cc756788aebc'
+srcHash: '7410b0ecf60c'
 title: 'Maratón de El Cairo (Cairo Half Marathon): fechas, inscripciones y sede (El Cairo)'
 description: La fecha del Maratón de El Cairo (Cairo Half Marathon) 2027 es el viernes 2 de abril de 2027, con sede en Merryland Park, en el barrio cairota de Heliópolis.
 quickAnswer: 'La fecha del Maratón de El Cairo (Cairo Half Marathon) 2027 es el viernes 2 de abril de 2027, con sede en Merryland Park, en el barrio cairota de Heliópolis. En esta 14.ª edición hay tres distancias: media maratón, 10km y 5km. Participan más de 8,000 corredores. El organizador publica en su web oficial la información sobre la inscripción y el día de la carrera.'
@@ -26,7 +26,7 @@ La fecha del 14.º Maratón de El Cairo es el viernes 2 de abril de 2027. Como e
 - **10km**: muy solicitada por corredores de club y por quienes debutan y quieren dar un paso más
 - **5km**: la opción para familias y corredores ocasionales
 
-Aunque el nombre hable de «maratón», los datos de esta edición no incluyen ninguna distancia completa de 42.2km. La carrera más larga de la jornada es la media.
+Aunque el nombre hable de «maratón», esta guía no recoge ninguna distancia completa de 42.2km para esta edición. La carrera más larga de la jornada es la media.
 
 ## Por qué Heliópolis es ideal para correr
 

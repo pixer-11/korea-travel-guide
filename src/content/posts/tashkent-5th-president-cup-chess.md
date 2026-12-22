@@ -58,7 +58,7 @@ Classical chess is slow. A single game can run for several hours, with long sile
 
 ## Tickets, the Hall and the Broadcast
 
-Venue, spectator access and any ticketing are handled by the tournament organisers. This guide does not name a hall or a price, because neither appears in the facts we were given.
+Venue, spectator access and any ticketing are handled by the tournament organisers. This guide does not name a hall or a price.
 
 At FIDE events the playing hall is normally separated from the public, sometimes by a barrier and sometimes by a separate viewing room. Commentary and live boards are often shown on screens. For anyone outside Tashkent, live move transmission on the major chess sites is how most of the world follows a Circuit event. Many fans in the city keep a broadcast open on their phone while they watch, so they can follow the engine evaluation.
 

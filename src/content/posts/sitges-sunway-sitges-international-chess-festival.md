@@ -58,7 +58,7 @@ What you'll find in a hall like this:
 - Arbiters walking the aisles
 - Players stepping out between moves to stretch or study other games
 
-The festival's name and timing are the only details given in this guide's verified facts. The organiser publishes the dates, venue, round times and registration or spectator details on its official site. Round schedules and pairings for FIDE events are usually also posted on chess-results.com.
+This guide gives only the festival's name and timing. The organiser publishes the dates, venue, round times and registration or spectator details on its official site. Round schedules and pairings for FIDE events are usually also posted on chess-results.com.
 
 ## Watching a round without breaking the silence
 

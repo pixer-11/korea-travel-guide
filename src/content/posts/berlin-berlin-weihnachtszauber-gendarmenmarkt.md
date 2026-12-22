@@ -35,10 +35,12 @@ faq:
   - q: What else is nearby?
     a: The French and German Cathedrals and the Konzerthaus surround the square itself. Unter den Linden, Friedrichstraße, Brandenburger Tor and Checkpoint Charlie are all within walking distance.
 aiGenerated: true
-draft: false
+draft: true
 eventOrganizer:
   name: WeihnachtsZauber Gendarmenmarkt GmbH
   url: https://www.weihnachtsmarkt-berlin.de/
+heldReason: duplicate
+heldFinal: the same event as berlin-gendarmenmarkt-christmas-market-berlin, which is live and now receives this address. Decided 2026-12-22.
 ---
 
 ## A square built for the occasion

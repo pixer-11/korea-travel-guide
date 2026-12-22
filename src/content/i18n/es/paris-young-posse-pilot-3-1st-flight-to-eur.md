@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-young-posse-pilot-3-1st-flight-to-eur
-srcHash: 'cfabe9dd51a7'
+srcHash: '5a11963a45d3'
 title: 'Young Posse PILOT 3: 1st Flight to EUR en París: fecha, entradas y recinto'
 description: 'El miércoles 28 de octubre de 2026, Young Posse llevó PILOT 3: 1st Flight to EUR a París. El concierto tuvo lugar en el Casino de Paris, situado en el 16 de la rue de Clichy, en el distrito 9.'
 quickAnswer: 'El miércoles 28 de octubre de 2026, Young Posse llevó PILOT 3: 1st Flight to EUR al Casino de Paris, situado en el 16 de la rue de Clichy, en el distrito 9. Fue la cita parisina de la primera gira europea de este grupo de hip-hop del K-pop. La parada de metro más cercana es Trinité–d''Estienne d''Orves (Línea 12). Subiendo por la misma calle, a pocos minutos a pie, se encuentra Place de Clichy (Líneas 2 y 13).'
@@ -33,7 +33,7 @@ Estos son los datos esenciales:
 - **Gira:** PILOT 3: 1st Flight to EUR, la primera gira europea del grupo
 - **Entradas:** el organizador publica en su web oficial los enlaces de venta y la información sobre la apertura de puertas
 
-Esta guía no recoge precios ni horarios de apertura, porque no nos los facilitaron. Para conocerlos hay que consultar la página de venta o el propio recinto. En conciertos parisinos de este tipo suelen usarse entradas electrónicas que se escanean en la puerta. Por eso, el público suele llevar el móvil cargado y un documento de identidad con foto a nombre de quien hizo la reserva.
+Esta guía no recoge precios ni horarios de apertura. Para conocerlos hay que consultar la página de venta o el propio recinto. En conciertos parisinos de este tipo suelen usarse entradas electrónicas que se escanean en la puerta. Por eso, el público suele llevar el móvil cargado y un documento de identidad con foto a nombre de quien hizo la reserva.
 
 ## El interior del Casino de Paris
 

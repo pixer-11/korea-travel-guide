@@ -65,7 +65,7 @@ Their best-known songs make it easy to see why South American audiences took to 
 - **"The Spirit of Radio"** and **"Limelight"**, both crowd sing-alongs
 - **"2112"**, the side-long suite released in 1976
 
-The set for this date isn't part of what we know, so treat this list as the band's history, not a setlist.
+Treat this list as the band's history, not a setlist for this date.
 
 ## Reaching Humboldt street
 

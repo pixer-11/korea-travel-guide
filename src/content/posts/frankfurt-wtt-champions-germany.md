@@ -29,7 +29,7 @@ faq:
   - q: When is WTT Champions Germany held?
     a: The dates were Tuesday, November 3 to Sunday, November 8, 2026, in Frankfurt. The early rounds fell midweek, with the later rounds and finals at the weekend.
   - q: Where are the venue and ticket details?
-    a: The organiser is World Table Tennis, whose official site is worldtabletennis.com. The announced details for this edition did not name the arena.
+    a: The organiser is World Table Tennis, whose official site is worldtabletennis.com. This guide doesn't name the arena for this edition.
   - q: How long should I spend at the event?
     a: At WTT events most fans go to one or two sessions. Midweek sessions with several tables running at once show the most players. A weekend session covers the later rounds on the single show court.
   - q: How do I get to Frankfurt for the tournament?
@@ -47,7 +47,7 @@ Champions is one of the top tiers of the World Table Tennis circuit, below the G
 
 ## Sessions, tables and tickets
 
-World Table Tennis organises the event, and its official site is worldtabletennis.com. The specific arena for this edition was not named in the available details.
+World Table Tennis organises the event, and its official site is worldtabletennis.com. This guide doesn't name the arena for this edition.
 
 WTT events usually follow the same pattern across the week:
 

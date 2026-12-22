@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: new-delhi-new-delhi-marathon
-srcHash: 'dd62552d7aa8'
+srcHash: 'e00f6962edc9'
 title: 'Maratón de Nueva Delhi: fechas, entradas y sede (Nueva Delhi)'
-description: El Maratón de Nueva Delhi estaba programado para noviembre de 2026, con salida y llegada en el Estadio Jawaharlal Nehru de Nueva Delhi.
-quickAnswer: El Maratón de Nueva Delhi estaba programado para noviembre de 2026, con salida y llegada en el Estadio Jawaharlal Nehru (Jawaharlal Nehru Stadium) de Nueva Delhi. En una carrera, la inscripción hace las veces de entrada, y se tramitaba con el organizador. La Federación de Atletismo de la India lo reconoce como maratón nacional y World Athletics homologa su recorrido. Además, es prueba clasificatoria para los Juegos Asiáticos.
+description: El Maratón de Nueva Delhi 2027 es el domingo 28 de febrero de 2027, con base en el Estadio Jawaharlal Nehru de Nueva Delhi y distancias de maratón, media maratón, 10 km y 5 km.
+quickAnswer: El Maratón de Nueva Delhi 2027 es el domingo 28 de febrero de 2027, con base en el Estadio Jawaharlal Nehru (Jawaharlal Nehru Stadium) de Nueva Delhi. Es la 12.ª edición, con maratón, media maratón, 10 km y 5 km. En una carrera, la inscripción hace las veces de entrada, y se tramita en la plataforma MySamay, enlazada desde newdelhimarathon.com. La estación JLN Stadium de la línea Violeta está pegada al recinto.
 faq:
-  - q: ¿Cuándo era el Maratón de Nueva Delhi 2026?
-    a: La carrera estaba programada para noviembre de 2026. El día exacto, los horarios de salida y las categorías los fijaba el organizador.
-  - q: ¿Dónde estaban la salida y la llegada del Maratón de Nueva Delhi?
-    a: Tanto la salida como la llegada estaban en el Estadio Jawaharlal Nehru, situado justo al sur de Lodhi Road, en Nueva Delhi.
-  - q: ¿Cuál era la mejor forma de llegar al Estadio Jawaharlal Nehru el día de la carrera?
+  - q: ¿Cuándo es el Maratón de Nueva Delhi 2027?
+    a: El domingo 28 de febrero de 2027. El nombre oficial es Cognizant New Delhi Marathon, y la de 2027 es la 12.ª edición. La organización publica los horarios de salida y el mapa del recorrido en newdelhimarathon.com.
+  - q: ¿Dónde están la salida y la llegada del Maratón de Nueva Delhi?
+    a: La carrera tiene su base en el Estadio Jawaharlal Nehru, justo al sur de Lodhi Road, en Nueva Delhi. En ediciones anteriores, la salida y la llegada estuvieron allí.
+  - q: ¿Cuál es la mejor forma de llegar al Estadio Jawaharlal Nehru el día de la carrera?
     a: La línea Violeta (Violet Line) del metro de Delhi tiene parada en la estación JLN Stadium, pegada al recinto. Desde el centro de Delhi, el transbordo desde la línea Amarilla (Yellow Line) se hace en Central Secretariat.
-  - q: ¿Es el Maratón de Nueva Delhi una prueba clasificatoria oficial?
-    a: Sí. La AFI lo reconoce como el maratón nacional de la India, World Athletics lo homologa y sirve como prueba clasificatoria para los Juegos Asiáticos.
-  - q: ¿Qué condiciones hay para correr en Delhi en noviembre?
-    a: Las mañanas son frescas, normalmente con entre 10 y 15 grados al amanecer, pero noviembre es la época de mayor contaminación. Es habitual que los corredores sigan los valores del índice de calidad del aire (AQI) y se pongan mascarilla antes y después de la carrera.
+  - q: ¿Es el Maratón de Nueva Delhi el maratón nacional de la India?
+    a: La organización lo llama «The National Marathon», y la carrera figura en el calendario de AIMS, la asociación internacional de maratones y carreras de fondo. Es el título que le da la propia organización; las marcas mínimas para la élite las fija la Federación de Atletismo de la India (AFI).
+  - q: ¿Qué condiciones hay para correr en Delhi a finales de febrero?
+    a: Las mañanas son frescas, normalmente con entre 10 y 15 grados al amanecer, y la temperatura sube deprisa en cuanto sale el sol. Lo peor de la contaminación invernal suele haber pasado, pero la calidad del aire cambia de un día a otro, así que es habitual que los corredores sigan los valores del índice AQI.
 ---
 
-## Un campeonato nacional dentro de un estadio
+## Un maratón nacional con base en un estadio
 
-La carrera empieza y termina sobre la pista de un estadio. El Estadio Jawaharlal Nehru (Jawaharlal Nehru Stadium) es el gran coloso de hormigón que se alza al sur de Lodhi Road. Se construyó para los Juegos Asiáticos de 1982 y se reconstruyó para los Juegos de la Mancomunidad de 2010. La edición de 2026 estaba programada para noviembre de 2026.
+La carrera gira en torno a un estadio. El Estadio Jawaharlal Nehru (Jawaharlal Nehru Stadium) es el gran coloso de hormigón que se alza al sur de Lodhi Road. Se construyó para los Juegos Asiáticos de 1982 y se reconstruyó para los Juegos de la Mancomunidad de 2010. La 12.ª edición es el domingo 28 de febrero de 2027.
 
-No se trata de una simple carrera popular por la ciudad. La Federación de Atletismo de la India (AFI) la reconoce como el maratón nacional del país, y World Athletics homologa el recorrido. Al ser también prueba clasificatoria para los Juegos Asiáticos, en la misma salida coinciden los corredores de élite que persiguen la marca mínima y los participantes aficionados.
+No se trata de una simple carrera popular por la ciudad. La organizadora, NEB Sports, la llama «The National Marathon», y figura en el calendario de AIMS, la asociación internacional de maratones y carreras de fondo. Además de los maratonianos, participan corredores de media maratón, 10 km y 5 km.
 
 ## Cómo llegar al Estadio Jawaharlal Nehru
 
@@ -32,11 +32,11 @@ El metro para justo en el estadio. La estación JLN Stadium pertenece a la líne
 - **Desde el sur de Delhi:** la línea Violeta pasa por Jangpura y Lajpat Nagar y llega directamente al estadio.
 - **En coche:** tanto Uber como Ola dan servicio en la zona. Como en las grandes carreras de Delhi suelen cortarse las calles alrededor del recinto, lo habitual es bajarse a unas cuantas manzanas.
 
-## Cómo es una mañana de noviembre en Delhi
+## Cómo es una mañana de finales de febrero en Delhi
 
-En noviembre, Delhi amanece fresca, seca y con bruma. Al alba los termómetros suelen marcar entre 10 y 15 grados, y la temperatura sube deprisa en cuanto sale el sol. Por eso los primeros kilómetros resultan cómodos y los últimos, más calurosos.
+A finales de febrero, Delhi vive el final del invierno. Al alba los termómetros suelen marcar entre 10 y 15 grados, y la temperatura sube deprisa en cuanto sale el sol. Por eso los primeros kilómetros resultan cómodos y los últimos, más calurosos.
 
-El verdadero problema es la calidad del aire. Noviembre es el peor mes de contaminación en el norte de la India, y el índice de calidad del aire (AQI) alcanza con frecuencia niveles perjudiciales para la salud. Los corredores que vienen de fuera suelen consultar aplicaciones de AQI durante toda la semana de la carrera, y muchos se ponen mascarilla para calentar y al cruzar la meta.
+También hay que vigilar la calidad del aire. La contaminación más densa del norte de la India suele llegar en noviembre y en pleno invierno, de modo que a finales de febrero la situación acostumbra a ser más llevadera, aunque sigue habiendo días de bruma. Los corredores que vienen de fuera suelen consultar aplicaciones de AQI durante toda la semana de la carrera, y algunos se ponen mascarilla para calentar y al cruzar la meta.
 
 ## Cómo suelen organizar los corredores el fin de semana de la carrera
 
@@ -47,4 +47,4 @@ La mayoría usa el estadio como campamento base. Estas son sus costumbres más h
 - **Decir el nombre completo del estadio:** los conductores de mototaxi lo conocen como «JLN Stadium» o «Nehru Stadium». Pragati Vihar, la zona residencial contigua, sirve como punto de referencia.
 - **Recuperarse en las inmediaciones:** justo al norte, al otro lado de Lodhi Road, están los Jardines de Lodhi (Lodhi Garden), cuyos senderos llanos entre tumbas de la época mogol se prestan a un paseo de vuelta a la calma. La Tumba de Humayun queda a poca distancia hacia el este, y en Khan Market hay cafeterías donde desayunar sentado.
 
-La carrera ofrecía varias categorías de inscripción, cada una con su propia hora de salida y su propio mapa del recorrido. Para los corredores de élite que aspiraban a clasificarse para los Juegos Asiáticos, la inscripción estaba prevista a través de los canales de la AFI; los aficionados contaban con una inscripción abierta al público.
+Hay cuatro distancias: maratón, media maratón, 10 km y 5 km. Para el maratón y la media la edad mínima es de 18 años. El maratón tiene un límite de seis horas, y la primera vuelta debe completarse en menos de tres. El límite de la media maratón es de tres horas y media.

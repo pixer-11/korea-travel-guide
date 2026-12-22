@@ -39,7 +39,7 @@ faq:
   - q: "How do I get to Fethiye Market in Taşyaka?"
     a: "Take a dolmuş (shared minibus) running along Ölüdeniz Caddesi between central Fethiye and Hisarönü or Ölüdeniz, and ask to get off in Taşyaka. By car, follow the Ölüdeniz road out of the town centre; the store is on the main road."
   - q: "What are the opening hours?"
-    a: "We don't have verified hours for this store. Check its current map listing before going, especially if you're making a special trip."
+    a: "This guide doesn't list opening hours for this store. Check its current map listing before going, especially if you're making a special trip."
   - q: "Can I pay by card?"
     a: "Card and contactless payment are widely used in Turkish shops. Carry some Turkish lira as a backup, and bring your own bag, because plastic bags are charged for at the till."
   - q: "What's nearby?"
@@ -109,6 +109,6 @@ Uphill along the same road are Hisarönü and, further on, Ölüdeniz with its l
 
 ## Before you go
 
-We don't publish opening hours for this store because we haven't been given a verified schedule. Check its current hours on its map listing before you make a special trip.
+We don't publish opening hours for this store. Check its current hours on its map listing before you make a special trip.
 
 Your first evening is the time to go. Stock the fridge before you plan anything else, then use the Tuesday bazaar for the bigger fresh-food shop if your stay covers a Tuesday.

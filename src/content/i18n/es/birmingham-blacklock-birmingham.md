@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-blacklock-birmingham
-srcHash: '8205c6471caf'
+srcHash: 'feefdf5355d8'
 title: 'Blacklock: dónde comer en Birmingham'
 description: El grupo londinense de asadores Blacklock acaba de abrir restaurante en Birmingham. Ocupa una vicaría victoriana de Cathedral Square, junto a la catedral de San Felipe (St Philip's Cathedral), en pleno Colmore Business District.
 quickAnswer: Blacklock Birmingham es el nuevo restaurante del grupo londinense de asadores de chuletas. Se ha instalado en una vicaría victoriana de Cathedral Square, junto a la catedral de San Felipe (St Philip's Cathedral), en el Colmore Business District del centro de la ciudad. Llega después de la apertura de Mánchester en 2024 y con fama de buen producto, trato cercano y precios razonables. Como acaba de abrir, conviene consultar el horario en la web oficial de Blacklock y reservar mesa antes de ir.
@@ -30,7 +30,7 @@ Lo más llamativo es el edificio. La mayoría de los asadores ocupan sótanos o 
 
 En Blacklock, la chuleta es la protagonista. Tanto el nombre como el estilo del grupo beben de los viejos asadores ingleses, adonde se iba a comer carne hecha sin complicaciones a fuego vivo y a compartirla en la mesa. En Londres debe su fama a sus generosos platos para compartir y a unos asados dominicales que se reservan con semanas de antelación.
 
-Todavía no disponemos de la carta de Birmingham. Consúltela en la web oficial antes de ir y no dé por hecho que encontrará todos los platos de Londres. Eso sí, es de esperar que la esencia del asador se mantenga:
+Esta guía no recoge la carta de Birmingham. Consúltela en la web oficial antes de ir y no dé por hecho que encontrará todos los platos de Londres. Eso sí, es de esperar que la esencia del asador se mantenga:
 
 - Chuletas y cortes de proveedores identificados y seleccionados con cuidado
 - Platos pensados para compartir en lugar de principales individuales

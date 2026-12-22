@@ -66,7 +66,7 @@ Visitors usually combine the festival with:
 
 ## Festival tickets and the Angkor Pass
 
-These are two separate things. We have no festival ticket details, and no prices. If you spend any time inside the Angkor Archaeological Park, you need an Angkor Pass. It is issued by Angkor Enterprise at the Angkor Ticket Office on Street 60, and through its official online sales.
+These are two separate things. This guide lists no festival ticket details or prices. If you spend any time inside the Angkor Archaeological Park, you need an Angkor Pass. It is issued by Angkor Enterprise at the Angkor Ticket Office on Street 60, and through its official online sales.
 
 Passes come in one-day and multi-day versions and carry your photo. The current prices are posted at the ticket office and on Angkor Enterprise's site. Inspectors check passes at temple entrances, so keep yours on you.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-wonho-noche-world-tour
-srcHash: '86c58e8a103b'
+srcHash: '269100b78a49'
 title: 'Gira mundial NOCHE de Wonho en Filadelfia: fecha, entradas y recinto'
 description: La gira mundial NOCHE de Wonho tiene parada en Filadelfia el miércoles 27 de enero de 2027, dentro de un recorrido por varias ciudades de Norteamérica que se extiende hasta enero de 2027.
 quickAnswer: La gira mundial NOCHE de Wonho tiene parada en Filadelfia el miércoles 27 de enero de 2027, por la noche. Es una de las fechas del recorrido del cantante por varias ciudades de Norteamérica, que se extiende hasta enero de 2027. El recinto, la hora de apertura de puertas y el plano de asientos figuran en la página de venta de entradas de la fecha de Filadelfia. Quienes asisten suelen organizarse teniendo en cuenta el frío de una noche de enero y las líneas de metro de SEPTA.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el concierto de la gira mundial NOCHE de Wonho en Filadelfia?
     a: La fecha es el miércoles 27 de enero de 2027. Filadelfia es una de las paradas de un recorrido por varias ciudades de Norteamérica que continúa hasta enero de 2027.
   - q: ¿Dónde se consultan el recinto y la hora de apertura de puertas?
-    a: Ambos datos aparecen en la página de venta de entradas de la fecha de Filadelfia, junto con el plano de asientos. Esta guía no menciona el recinto porque no figuraba entre la información de la que disponemos.
+    a: Ambos datos aparecen en la página de venta de entradas de la fecha de Filadelfia, junto con el plano de asientos. Esta guía no menciona el recinto.
   - q: ¿Cómo se suele llegar a los conciertos en Filadelfia?
     a: La mayoría de los fans utiliza SEPTA. La Broad Street Line llega hasta el complejo deportivo de South Philadelphia (estación NRG Station) y recorre North Broad Street, mientras que la Market-Frankford Line atraviesa Center City hasta Fishtown. Quienes vienen de fuera en tren llegan a 30th Street Station.
   - q: ¿Qué tiempo cabe esperar?
@@ -26,7 +26,7 @@ Wonho es un cantante surcoreano que alcanzó la fama como integrante de MONSTA X
 
 ## Asientos, entradas y dónde encontrar los detalles
 
-El recinto, la hora de apertura de puertas y el plano de asientos de la parada en Filadelfia figuran en su página de venta de entradas. Esta guía no indica ningún recinto, ya que ese dato no figuraba entre nuestra información, y preferimos omitirlo antes que aventurar uno.
+El recinto, la hora de apertura de puertas y el plano de asientos de la parada en Filadelfia figuran en su página de venta de entradas. Esta guía no indica ningún recinto.
 
 En Estados Unidos, las giras en solitario de artistas de K-pop suelen ofrecer varias categorías de entrada:
 

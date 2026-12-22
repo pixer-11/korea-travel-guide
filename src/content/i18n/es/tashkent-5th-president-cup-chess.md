@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-5th-president-cup-chess
-srcHash: 'a4c31ed8151c'
+srcHash: '18d01b1c77b9'
 title: '5.ª Copa del Presidente de ajedrez: fechas, entradas y sede (Taskent)'
 description: La 5.ª Copa del Presidente de ajedrez, torneo del Circuito FIDE con los mejores grandes maestros uzbekos y rivales de otros países, tenía como fechas anunciadas del 28 de noviembre al 6 de diciembre de 2026 en Taskent (Uzbekistán).
 quickAnswer: Las fechas anunciadas para la 5.ª Copa del Presidente de ajedrez eran del 28 de noviembre al 6 de diciembre de 2026, en Taskent (Tashkent), Uzbekistán. Se trataba de un torneo del Circuito FIDE en el que competían los mejores grandes maestros uzbekos junto a jugadores de otros países. La sede y la venta de entradas dependían de la organización del torneo. La mayoría de los aficionados seguía las partidas jugada a jugada por internet y dejaba la visita en persona para las rondas finales, las decisivas.
@@ -36,7 +36,7 @@ El ajedrez clásico avanza despacio. Una sola partida puede durar varias horas, 
 
 ## Entradas, sala de juego y retransmisión
 
-La sede, el acceso del público y la posible venta de entradas corrían a cargo de la organización del torneo. Esta guía no menciona ninguna sala ni ningún precio, ya que ninguno de los dos datos figura en la información de la que disponíamos.
+La sede, el acceso del público y la posible venta de entradas corrían a cargo de la organización del torneo. Esta guía no menciona ninguna sala ni ningún precio.
 
 En las competiciones de la FIDE, la sala de juego suele estar separada del público, ya sea con una barrera o con una sala de espectadores independiente. Los comentarios y los tableros en directo se proyectan a menudo en pantallas. Fuera de Taskent, casi todo el mundo sigue las pruebas del Circuito gracias a la transmisión en directo de las jugadas en los principales portales de ajedrez.
 

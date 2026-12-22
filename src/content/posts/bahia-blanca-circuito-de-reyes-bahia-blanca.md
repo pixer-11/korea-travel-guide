@@ -67,7 +67,7 @@ Running under streetlights also changes the kit list for spectators as much as f
 
 Despite the word in most searches, this isn't a ticketed show. Watching a street race in Argentina costs nothing: you stand on the pavement and cheer.
 
-Taking part is different. Runners register for a category through the organiser, and any entry fee, kit collection point and closing date for entries belong to that process. No figure is given here because none was supplied, and an invented one would only mislead you. The organiser's own registration information is the authoritative source for cost and timing.
+Taking part is different. Runners register for a category through the organiser, and any entry fee, kit collection point and closing date for entries belong to that process. No figure is given here. The organiser's own registration information is the authoritative source for cost and timing.
 
 Local runners usually treat kit pickup as part of the event. It is where bibs and timing chips change hands, and where you will hear which streets close and when.
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: los-angeles-wonho-world-tour-noche
-srcHash: 'ec5b90ca1bea'
+srcHash: '3971575e424c'
 title: '원호 월드투어 ''NOCHE'' 로스앤젤레스 공연: 일정, 티켓, 공연장 총정리'
 description: 원호 월드투어 'NOCHE' 로스앤젤레스 공연 일정은 2027년 1월 13일 하루입니다. 공연장은 LA 다운타운의 엘에이 라이브(L.A. LIVE) 단지에 자리한 중형 공연장 더 노보(The Novo)입니다.
 quickAnswer: 원호 월드투어 'NOCHE' 로스앤젤레스 공연 일정은 2027년 1월 13일 하루입니다. 공연장은 LA 다운타운의 엘에이 라이브(L.A. LIVE) 단지에 자리한 중형 공연장 더 노보(The Novo)입니다. 투어 주최사인 스타쉽엔터테인먼트가 공식 채널을 통해 티켓 링크를 공개합니다. 팬들은 대개 메트로를 타고 피코(Pico)역까지 가거나 엘에이 라이브 주차장에 차를 세웁니다.

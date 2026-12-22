@@ -56,7 +56,7 @@ The basics, as they stand:
 - **Edition:** the seventeenth
 - **Place in the calendar:** part of Turkey's winter road-running season
 
-The organiser publishes the start area, course, entry categories and fees on its official race page. This guide gives no prices or start times, because none were supplied to us.
+The organiser publishes the start area, course, entry categories and fees on its official race page. This guide gives no prices or start times.
 
 ## Why Adana runs in January
 
@@ -68,7 +68,7 @@ Rain is possible in a Mediterranean winter, though it rarely lasts all day. A li
 
 ## Course, start area and entries
 
-The verified facts don't include a start line or route, so this guide won't guess at one. The organiser's official race page carries the course map, start and finish location, and registration details.
+This guide doesn't name a start line or route. The organiser's official race page carries the course map, start and finish location, and registration details.
 
 What is general to Adana: it is flat. The city centre spreads across low ground on both banks of the Seyhan, so road races here tend to be friendly to anyone chasing a time. The riverside promenades, the Stone Bridge (Taşköprü) and the Sabancı Central Mosque are the landmarks most runners use to get their bearings.
 

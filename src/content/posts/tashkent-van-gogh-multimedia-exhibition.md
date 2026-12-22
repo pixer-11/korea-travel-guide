@@ -75,7 +75,7 @@ Taxis are cheap by international standards and most people book them through the
 
 Paying here works differently from many European or Asian capitals, and knowing that saves time at the desk. Uzbekistan runs on its own card networks, **Uzcard** and **Humo**. Local payment apps such as **Payme** and **Click** are everywhere. International Visa and Mastercard work in many malls and hotels, but not everywhere. Visitors from abroad often carry some Uzbek som in cash as a backup.
 
-Tickets for this kind of mall exhibition are usually sold at a desk by the hall entrance, and often online too. We haven't been given a ticket price for this show, so we don't print one.
+Tickets for this kind of mall exhibition are usually sold at a desk by the hall entrance, and often online too. This guide doesn't print a ticket price for this show.
 
 A few habits help inside:
 

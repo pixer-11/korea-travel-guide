@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-katseye-the-wildworld-tour-centre-bell
-srcHash: 'cd6ee04f5f36'
+srcHash: '17314068afe2'
 title: 'KATSEYE The Wildworld Tour (Centre Bell): fechas, entradas y recinto (Montreal)'
 description: 'El viernes 30 de octubre de 2026, KATSEYE presenta The Wildworld Tour (Centre Bell) en el gran pabellón del centro de Montreal: el Centre Bell, en la Avenue des Canadiens-de-Montréal.'
 quickAnswer: 'El viernes 30 de octubre de 2026, KATSEYE presenta The Wildworld Tour (Centre Bell) en el gran pabellón del centro de Montreal: el Centre Bell, en la Avenue des Canadiens-de-Montréal. Como el recinto queda entre las estaciones Bonaventure y Lucien-L''Allier de la Línea Naranja del metro, la mayoría del público prescinde del coche y llega a través de la ciudad subterránea.'
@@ -58,7 +58,7 @@ Así suele transcurrir la velada:
 - **Bolsos y normativa**: el Centre Bell publica en su web las normas vigentes sobre bolsos y acceso, que rigen para todos los eventos del edificio.
 - **Entradas**: las entradas para esa noche se venden por los canales oficiales de la gira y en la taquilla del Centre Bell. Por lo general, el público evita la reventa no oficial, donde aparecen entradas duplicadas y falsas.
 
-Los horarios de apertura de puertas y de los teloneros los fijan los canales oficiales de la gira, y no forman parte de la información disponible sobre esta fecha. La mayoría de los asistentes se reserva un margen para los controles de seguridad y para el trayecto hasta su sección.
+Los horarios de apertura de puertas y de los teloneros los fijan los canales oficiales de la gira, y esta guía no los recoge. La mayoría de los asistentes se reserva un margen para los controles de seguridad y para el trayecto hasta su sección.
 
 ## Antes y después: las manzanas que rodean el pabellón
 

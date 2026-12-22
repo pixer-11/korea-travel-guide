@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-bts-arirang-world-tour
-srcHash: '800fc99f328a'
+srcHash: '7b6328838b7e'
 title: 'Gira mundial ARIRANG de BTS: fechas, entradas y recinto (Singapur)'
-description: La gira mundial ARIRANG de BTS llega a Singapur del 17 al 22 de diciembre de 2026 con seis noches en el Estadio Nacional de Kallang. Las entradas solo se venden por canales oficiales.
-quickAnswer: La gira mundial ARIRANG de BTS llega a Singapur del 17 al 22 de diciembre de 2026 con seis noches en el Estadio Nacional de Kallang, y las entradas solo se venden por canales oficiales. La estación Stadium, en la línea Circle del metro, le deja junto al recinto. Antes de comprar nada, consulte los horarios y la venta de entradas en los comunicados oficiales de BTS y del promotor.
+description: La gira mundial ARIRANG de BTS llega a Singapur los días 17, 19, 20 y 22 de diciembre de 2026, con cuatro noches en el Estadio Nacional de Kallang. Las entradas solo se venden por canales oficiales.
+quickAnswer: La gira mundial ARIRANG de BTS llega a Singapur los días 17, 19, 20 y 22 de diciembre de 2026, con cuatro noches en el Estadio Nacional de Kallang, y las entradas solo se venden por canales oficiales. La estación Stadium, en la línea Circle del metro, le deja junto al recinto. Antes de comprar nada, consulte los horarios y la venta de entradas en los comunicados oficiales de BTS y del promotor.
 faq:
   - q: ¿Cuándo y dónde se celebra la gira mundial ARIRANG de BTS en Singapur?
-    a: Se han anunciado seis noches, del 17 al 22 de diciembre de 2026, en el Estadio Nacional de Kallang. Compruebe las fechas exactas y los horarios en los canales oficiales de BTS y del promotor.
+    a: Son cuatro conciertos, los días 17, 19, 20 y 22 de diciembre de 2026, en el Estadio Nacional de Kallang. El 18 y el 21 no hay concierto. Compruebe los horarios en los canales oficiales de BTS y del promotor.
   - q: ¿Dónde conviene comprar las entradas?
     a: 'Únicamente en la plataforma de venta que figure en los comunicados oficiales de BTS y en el del promotor de Singapur. Evite a los revendedores y a quienes venden por redes sociales pidiendo una transferencia bancaria: las estafas son frecuentes y en la puerta pueden rechazar las entradas revendidas. Los precios vigentes aparecen en la página oficial de venta de entradas.'
   - q: ¿Cuál es la mejor manera de llegar al Estadio Nacional?
@@ -18,15 +18,15 @@ faq:
     a: El centro comercial Kallang Wave Mall forma parte del Sports Hub y está junto al estadio, aunque los días de concierto se llena. El Old Airport Road Food Centre, un conocido mercado de comida callejera, queda a un corto trayecto hacia el este y es una buena opción para comer antes del concierto.
 ---
 
-Ni siquiera para un estadio es habitual acoger seis noches seguidas. Del 17 al 22 de diciembre de 2026, BTS presenta la gira ARIRANG en el Estadio Nacional de Singapur (National Stadium), que se convierte así en el último gran acontecimiento del K-pop del año en la ciudad. La gira debe su nombre a *Arirang*, la canción popular coreana más conocida. Durante una semana de diciembre, Kallang será territorio de ARMY.
+Ni siquiera para un estadio es habitual acoger cuatro noches de una misma gira. Los días 17, 19, 20 y 22 de diciembre de 2026, BTS presenta la gira ARIRANG en el Estadio Nacional de Singapur (National Stadium), que se convierte así en el último gran acontecimiento del K-pop del año en la ciudad. La gira debe su nombre a *Arirang*, la canción popular coreana más conocida. Durante una semana de diciembre, Kallang será territorio de ARMY.
 
 Esta guía reúne lo que se sabe hasta ahora: las fechas, el recinto, cómo llegar y cómo se vive una noche de estadio en Singapur. Antes de reservar vuelos u hotel, compruebe los horarios y las entradas en la web oficial.
 
-## Seis noches en el Estadio Nacional
+## Cuatro noches en el Estadio Nacional
 
-Las fechas anunciadas son el 17, 18, 19, 20, 21 y 22 de diciembre de 2026. Es algo poco frecuente en Singapur, donde la mayoría de los artistas internacionales ofrecen entre una y tres actuaciones. Que haya seis fechas indica que el promotor espera una demanda enorme procedente de toda la región.
+Los conciertos son el jueves 17, el sábado 19, el domingo 20 y el martes 22 de diciembre de 2026. El 18 y el 21 no hay concierto. Una serie tan larga es algo poco frecuente en Singapur, donde la mayoría de los artistas internacionales ofrecen entre una y tres actuaciones. Que haya cuatro fechas indica que el promotor esperaba una demanda enorme procedente de toda la región.
 
-Conviene estudiar el calendario completo antes de elegir noche. Los conciertos entre semana, a mitad de la serie, suelen atraer a menos público llegado en avión para pasar el fin de semana. El 19 y el 20 caen en sábado y domingo, y por eso los hoteles de Kallang y los trenes del metro se llenan esos días. Los horarios de cada jornada se publican junto con la venta oficial de entradas; consúltelos allí en lugar de suponerlos.
+Conviene estudiar el calendario completo antes de elegir noche. Los conciertos entre semana suelen atraer a menos público llegado en avión para pasar el fin de semana. El 19 y el 20 caen en sábado y domingo, y por eso los hoteles de Kallang y los trenes del metro se llenan esos días. Los horarios de cada jornada se publican junto con la venta oficial de entradas; consúltelos allí en lugar de suponerlos.
 
 ## Cómo conseguir entradas sin llevarse un disgusto
 

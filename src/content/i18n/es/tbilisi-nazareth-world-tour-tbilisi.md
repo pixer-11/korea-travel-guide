@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-nazareth-world-tour-tbilisi
-srcHash: 'add9faed439c'
+srcHash: '104a4f890d5c'
 title: 'Nazareth World Tour - Tbilisi: fechas, entradas y recinto (Tiflis)'
 description: La fecha de Nazareth World Tour - Tbilisi es el 16 de diciembre de 2026, en la sala Electroyard 2 de Tiflis (Georgia).
 quickAnswer: La fecha de Nazareth World Tour - Tbilisi es el 16 de diciembre de 2026, en la sala Electroyard 2 de Tiflis (Georgia). Este concierto sustituye a una fecha anterior de la gira mundial de la banda escocesa, cuyo repertorio combina los grandes clásicos con temas nuevos. En la entrada figuran la hora de apertura de puertas y las condiciones de acceso a las localidades.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué canciones toca Nazareth?
     a: El repertorio combina los grandes clásicos con temas nuevos. Entre las canciones más conocidas de la banda figuran "Love Hurts", "Hair of the Dog", "This Flight Tonight" y "Broken Down Angel".
   - q: ¿A qué hora empieza el concierto?
-    a: Los datos de que disponemos no indican la hora de inicio. La hora de apertura de puertas y las condiciones de acceso figuran en la entrada.
+    a: Esta guía no indica la hora de inicio. La hora de apertura de puertas y las condiciones de acceso figuran en la entrada.
   - q: ¿Cómo suele llegar el público a Electroyard 2?
     a: La mayoría de los asistentes recurre a aplicaciones de transporte como Bolt o Yandex Go. La tarifa aparece en la propia aplicación, lo que además facilita la vuelta a casa de madrugada tras el concierto.
   - q: ¿Dónde suelen alojarse quienes viajan para el concierto?
@@ -37,7 +37,7 @@ Nazareth suele reservar "Love Hurts" para el tramo final de sus conciertos. En c
 
 ## Electroyard 2 en invierno
 
-Electroyard 2 es un espacio de conciertos de Tiflis que funciona bajo la marca Electroyard. Los datos de que disponemos mencionan el recinto, pero no su dirección. La mayoría de los asistentes llega en taxi en lugar de buscar el camino a pie.
+Electroyard 2 es un espacio de conciertos de Tiflis que funciona bajo la marca Electroyard. Esta guía menciona el recinto, pero no su dirección. La mayoría de los asistentes llega en taxi en lugar de buscar el camino a pie.
 
 En diciembre, las noches de Tiflis son frías. Casi todas las salas de música de la ciudad cuentan con guardarropa, y el público suele dejar allí el abrigo para no cargar con él entre la multitud de pie. La mayor parte de los hoteles se concentra en el casco antiguo de Tiflis (Old Tbilisi), en Sololaki y en las calles que rodean la avenida Rustaveli, por lo que estas zonas son la base habitual de quienes viajan para el concierto. Desde casi cualquier punto de la ciudad se llega a ellas en un breve trayecto.
 

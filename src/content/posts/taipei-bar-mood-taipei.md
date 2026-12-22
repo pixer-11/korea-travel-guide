@@ -44,7 +44,7 @@ Two infusions come up again and again when people describe the bar:
 
 Expect a drinks list built around ideas, not the classics. Each drink is tied to an ingredient, and the bartenders can explain why it's there. Ask what a drink is built on before you order. On a list like this, the name rarely tells you what's in the glass.
 
-We weren't given a menu or prices, so treat anything you read secondhand with caution. The bar's own social channels are the most reliable place to see the current list. The prices are listed there too, or on the menu once you're seated. Coming here after a list like Asia's 50 Best is a cocktail-led evening, so don't plan it as a quick beer stop.
+This guide doesn't list the menu or prices, so treat anything you read secondhand with caution. The bar's own social channels are the most reliable place to see the current list. The prices are listed there too, or on the menu once you're seated. Coming here after a list like Asia's 50 Best is a cocktail-led evening, so don't plan it as a quick beer stop.
 
 ## Booking, paying and the bill
 

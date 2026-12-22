@@ -58,7 +58,7 @@ December falls in Bali's rainy season. Heavy showers often arrive in the afterno
 
 ## Entry, tickets and the programme
 
-Denfest is a civic cultural festival rather than a commercial concert. The festival's official channels are the place to look for entry arrangements, stage schedules and performer names. This guide doesn't list a lineup or prices, because none were supplied to us.
+Denfest is a civic cultural festival rather than a commercial concert. The festival's official channels are the place to look for entry arrangements, stage schedules and performer names. This guide doesn't list a lineup or prices.
 
 What the programme covers is clear from the festival's format:
 

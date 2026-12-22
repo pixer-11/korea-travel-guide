@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: petaling-jaya-wave-to-earth-the-pieces-tour
-srcHash: '497cc05b1b2d'
+srcHash: 'e25b48a975cd'
 title: wave to earth「the pieces tour」八打灵再也站：日期、门票与场馆
 description: wave to earth「the pieces tour」八打灵再也站的演出日期为2026年11月22日，场馆是Idea Live Arena。这支韩国独立乐队三人组借此重返马来西亚。
 quickAnswer: wave to earth「the pieces tour」八打灵再也（Petaling Jaya）站的演出日期为2026年11月22日，地点为Idea Live Arena，这支韩国独立乐队三人组借此重返马来西亚。门票、座位分区和入场时间均由巡演主办方公布，本页不列票价，也不列演出时间。大多数歌迷搭Grab或巴生谷轨道交通前往，出行时也会考虑到11月下旬傍晚常有的降雨。
@@ -35,7 +35,7 @@ wave to earth的歌都很小巧。这支韩国三人乐队的声音介于波萨�
 - **场馆：** Idea Live Arena，雪兰莪州八打灵再也
 - **艺人：** wave to earth（韩国）
 
-我们手头的资料里没有暖场嘉宾、歌单和演出时间，所以本页一概不列。入场时间和演出流程由主办方决定，购票者通常会通过所购票务平台获知。
+本页不列出暖场嘉宾、歌单和演出时间。入场时间和演出流程由主办方决定，购票者通常会通过所购票务平台获知。
 
 ## 门票与座位
 

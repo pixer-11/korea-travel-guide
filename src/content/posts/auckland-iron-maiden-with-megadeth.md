@@ -58,7 +58,7 @@ Megadeth fans tend to come for the guitar work. That means fast, technical thras
 
 The two crowds overlap a great deal. Many people at Spark Arena saw both bands decades ago, and a fair number bring the kids they raised on them. A double bill like this works as one long night of metal, not a headliner with a warm-up act.
 
-Running order, set times and set lists are not part of what is known here. They sit with the promoter and the venue, not with this guide.
+This guide doesn't list the running order, set times or setlists. Those sit with the promoter and the venue.
 
 ## Inside Spark Arena
 
@@ -101,6 +101,6 @@ Visitors from outside Auckland usually stay in the CBD or around the Viaduct, so
 
 ## Where the details live
 
-Two sources hold the official details: the promoter of the Auckland shows, and Spark Arena's event listings. They carry door times, ticket categories and venue rules for both 2026 nights. Prices, set times and support details are deliberately left out of this guide, because none of them is verified here.
+Two sources hold the official details: the promoter of the Auckland shows, and Spark Arena's event listings. They carry door times, ticket categories and venue rules for both 2026 nights. Prices, set times and support details are deliberately left out of this guide.
 
 What is fixed: Iron Maiden and Megadeth, Spark Arena, Auckland, November 7 and 8, 2026.

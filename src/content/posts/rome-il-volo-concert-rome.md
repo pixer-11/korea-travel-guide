@@ -55,7 +55,7 @@ Il Volo is Piero Barone, Ignazio Boschetto and Gianluca Ginoble. They met as tee
 
 In 2015 they won the Sanremo Festival with "Grande amore", then finished third at Eurovision with the same song. Later projects included a tribute to the Three Tenors and an album of Ennio Morricone's film themes. A Rome crowd usually knows every word of the Italian standards and sings them back.
 
-The running order, support acts and door times for this date are not part of the facts we have. We will not guess them.
+This guide doesn't list the running order, support acts or door times for this date.
 
 ## Inside the Palazzo dello Sport
 

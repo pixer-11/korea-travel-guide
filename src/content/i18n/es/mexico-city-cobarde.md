@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-cobarde
-srcHash: 'e0bac3e5fffb'
+srcHash: '6ff63e6d7a9a'
 title: 'Cobarde: dónde comer en Ciudad de México'
 description: Cobarde, restaurante oaxaqueño reconocido con un Bib Gourmand de la Guía Michelin, acaba de abrir sus puertas en Ciudad de México.
 quickAnswer: Cobarde, restaurante oaxaqueño reconocido con un Bib Gourmand de la Guía Michelin, acaba de abrir sus puertas en Ciudad de México. El chef Pako Cortés propone una alta cocina desenfadada en la que conviven sabores mexicanos, asiáticos, de Oriente Medio y de Europa del Este, acompañada de una cuidada carta de mezcales. Como la sede capitalina es reciente, conviene consultar en los canales oficiales de Cobarde la dirección, el horario y el sistema de reservas vigentes antes de ir.
@@ -57,7 +57,7 @@ Un Bib Gourmand no equivale a una estrella. La Guía Michelin lo concede a los r
 
 La Guía Michelin no empezó a cubrir México hasta 2024, de modo que este Bib Gourmand sitúa a Cobarde entre los primeros restaurantes mexicanos que la guía destacó por su buena relación calidad-precio. Considérelo una mesa de gama media con una cocina ambiciosa, no un derroche de lujo.
 
-No disponemos de precios. La carta y los precios actualizados pueden consultarse en los canales oficiales de Cobarde o en el propio restaurante.
+Esta guía no incluye precios. La carta y los precios actualizados pueden consultarse en los canales oficiales de Cobarde o en el propio restaurante.
 
 ## Cómo reservar en un restaurante recién inaugurado
 

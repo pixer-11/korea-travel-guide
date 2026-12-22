@@ -18,7 +18,7 @@ heroImage:
 tags:
   - bangkok
   - event
-quickAnswer: David Byrne, the former Talking Heads frontman, was set to perform at UOB Live in Bangkok on Monday, August 10, 2026. Doors and set times were not listed in this summary; the date was the anchor fact, with ticketing details, exact showtime and any support acts published via the official UOB Live channels or Byrne's own ticketing partners.
+quickAnswer: David Byrne, the former Talking Heads frontman, was set to perform at UOB Live in Bangkok on Monday, August 10, 2026. This guide doesn't list door or set times, with ticketing details, exact showtime and any support acts published via the official UOB Live channels or Byrne's own ticketing partners.
 faq:
   - q: Is the August 10, 2026 date for David Byrne in Bangkok confirmed?
     a: August 10, 2026 was the announced date for the Bangkok show at UOB Live. It came from the venue's official channels and David Byrne's official tour listings.
