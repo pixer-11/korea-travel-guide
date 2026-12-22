@@ -19,6 +19,7 @@ import { thinkingOff } from './lib/thinking.mjs'; // reasoning off for a mechani
 import './lib/env.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
+import { latinDrops } from './lib/latin-drop.mjs';
 import matter from 'gray-matter';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
@@ -175,6 +176,10 @@ function parseTranslation(msg, en, lang) {
   const stub = /^(placeholder|describes here|<?unknown>?|tbd|n\/a|미정|未定|待定|por (determinar|confirmar))$/i;
   // No length floor: "建议住两晚。" is a whole answer in six characters (Codex review).
   if (want.some((k) => stub.test(String(kept[k]).trim()))) throw new Error(`${lang}: stub translation`);
+  // An English word left standing in the sentence (24 stored intros, 2026-12-22:
+  // 尼诺伊·阿basketball基诺国际机场). The retry around this call asks again.
+  const drops = want.flatMap((k) => latinDrops(kept[k], lang)); // field by field: a URL ending one field hid the next
+  if (drops.length) throw new Error(`${lang}: English left in the text: ${drops.slice(0, 3).join(' · ')}`);
   if (findToolSpill(kept).length) throw new Error(`${lang}: tool spill in ${findToolSpill(kept).join(', ')}`);
   return kept;
 }

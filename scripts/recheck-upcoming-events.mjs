@@ -31,6 +31,7 @@ import { writeArticle } from './lib/writer.mjs';
 import { clip } from './lib/serp.mjs';
 import { eventSchemaName } from '../src/lib/eventName.mjs';
 import { isRecurringEvent } from '../src/lib/eventRecurrence.mjs';
+import { isMonthOnlyEvent } from '../src/lib/eventDates.mjs';
 
 const REPORT_ONLY = process.env.REPORT_ONLY === '1';
 const OUT = process.argv[2] || null;
@@ -55,11 +56,21 @@ const claimOf = (data) => ({
 
 const guides = [];
 for (const f of readdirSync(POSTS).filter((f) => f.endsWith('.md')).sort()) {
-  let data;
-  try { data = readFrontmatter(readFileSync(join(POSTS, f), 'utf8')); } catch { continue; }
+  let data, raw;
+  try { raw = splitFrontmatter(readFileSync(join(POSTS, f), 'utf8')).body; data = readFrontmatter(readFileSync(join(POSTS, f), 'utf8')); } catch { continue; }
   if (data.category !== 'event' || data.draft === true) continue;
   const start = iso(data.eventStartDate);
-  if (!start || start < FROM || start > TO) continue;
+  if (!start || start > TO) continue;
+  // "Sometime in December" is stored as Dec 1..31, so from the 28th of November
+  // its start was already behind FROM and nobody ever asked again: Osaka's
+  // marathon was published as run in November (it is in February) and Istanbul
+  // sent readers to a stage held in Bangkok (2026-12-22, 18 such guides). A
+  // month-only guide stays in the queue until the month is over.
+  // Some are stored as the 1st alone, so the month is over on ITS last day.
+  const end = iso(data.eventEndDate) || start;
+  const monthEnd = new Date(Date.UTC(Number(end.slice(0, 4)), Number(end.slice(5, 7)), 0)).toISOString().slice(0, 10);
+  const monthOnly = start < FROM && monthEnd >= today && isMonthOnlyEvent(data.eventStartDate, data.eventEndDate, raw);
+  if (start < FROM && !monthOnly) continue;
   if (!REPORT_ONLY && process.env.RECHECK_ALL !== '1' && !isDue(data.eventVerifiedOn, today, data.eventCheckedOn)) continue;
   guides.push({ slug: f.replace(/\.md$/, ''), data, claim: claimOf(data), recurring: isRecurringEvent(data) });
 }

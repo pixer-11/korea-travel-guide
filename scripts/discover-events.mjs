@@ -47,7 +47,7 @@ import { verifyPrompt, parseVerdict, applyVerdict } from './lib/event-verify.mjs
 import { listInText } from './lib/json-list.mjs';
 import { refreshableEntry, isNextEdition, nextEditionTitle, refreshChanges } from './lib/event-refresh.mjs';
 import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
-import { apartSentence, circuitLead, routeCircuits, MAX_CIRCUIT_CANDIDATES, CIRCUIT_VERIFY_SPARE } from './lib/event-circuits.mjs';
+import { apartSentence, calendarCandidates, circuitLead, routeCircuits, MAX_CIRCUIT_CANDIDATES, CIRCUIT_VERIFY_SPARE } from './lib/event-circuits.mjs';
 import { editFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
 
 // Place-name tokens for the filename identity audit (a past host city in a
@@ -168,6 +168,7 @@ const PLACE_FIELDS = `"province":"the state / province / first-level region the 
 
 const discoverEvents = (country, activeNames, pre = null) => searchJson(eventsPrompt(country, activeNames), 12000, false, pre);
 const CIRCUIT_SEARCHES = 8;
+const circuitCalendar = JSON.parse(readFileSync(new URL('../data/circuit-calendar.json', import.meta.url), 'utf8'));
 const circuitsPrompt = (activeNames) => circuitLead(activeNames) +
   `Each must START within the next ~12 weeks. ` +
   eventRules(MAX_CIRCUIT_CANDIDATES, `"country":"the country it is held in, exactly as in the list above",`);
@@ -779,8 +780,9 @@ async function main() {
   }
   if (circuitsOn) {
     const found = await attempt('circuit discovery', () => discoverCircuits(activeNames, searched.get(CIRCUIT_ID) ?? null), []);
-    const routed = routeCircuits(found, lists, console.log);
-    console.log(`CIRCUIT_SUMMARY found=${found.length} routed=${routed}`);
+    const known = calendarCandidates(circuitCalendar, new Date().toISOString().slice(0, 10));
+    const routed = routeCircuits([...known, ...found], lists, console.log);
+    console.log(`CIRCUIT_SUMMARY found=${found.length} calendar=${known.length} routed=${routed}`);
   }
   // Circuit finds are counted apart from the per-country cap, across the run;
   // one counter per pass (verify, shadow, real), each starting from zero. A

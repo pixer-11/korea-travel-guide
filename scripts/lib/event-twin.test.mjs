@@ -98,3 +98,20 @@ test('the place in the name still needs the same country and the ten-day window'
   assert.ok(!twin(townshipRace,
     k('Golden Harvest Ohtawara Marathon: Dates, Tickets & Venue (Ohtawara)', 'Ohtawara', 'South Korea', '2026-11-08')));
 });
+
+// 12-22: four pairs were live with the same city, first day and last day.
+const kv = (title, region, country, start, end, venue) => eventKey({ title, region, country, start, end, venue });
+test('the same dates with the same act, market or contest are one event', () => {
+  assert.ok(twin(kv('Skriptonit Tashkent Concert', 'Tashkent', 'Uzbekistan', '2027-02-27', '2027-02-27', 'Humo Arena'),
+    kv('Skryptonite Tashkent Concert', 'Tashkent', 'Uzbekistan', '2027-02-27', '2027-02-27', 'Humo Arena')));
+  assert.ok(twin(kv('Malaysia Open (BWF Super 1000)', 'Kuala Lumpur', 'Malaysia', '2027-01-21', '2027-01-31', 'Unifi Arena'),
+    kv('2027 Malaysia Open (Petronas Malaysia Open) Badminton', 'Kuala Lumpur', 'Malaysia', '2027-01-21', '2027-01-31', 'Axiata Arena, Bukit Jalil')));
+  assert.ok(twin(kv('Berlin WeihnachtsZauber Gendarmenmarkt', 'Berlin', 'Germany', '2026-11-23', '2026-12-31', 'Gendarmenmarkt'),
+    kv('Gendarmenmarkt Christmas Market Berlin', 'Berlin', 'Germany', '2026-11-23', '2026-12-31', 'Gendarmenmarkt')));
+});
+test('two acts at one venue on one day, and two trade fairs in one centre, stay two events', () => {
+  assert.ok(!twin(kv('Hayley Williams Lima', 'Lima', 'Peru', '2026-11-27', '2026-11-27', 'Costa 21'),
+    kv('CA7RIEL & Paco Amoroso Lima 2026', 'Lima', 'Peru', '2026-11-27', '2026-11-27', 'Multiespacio Costa 21')));
+  assert.ok(!twin(kv('KinderExpo Uzbekistan 2026', 'Tashkent', 'Uzbekistan', '2026-12-09', '2026-12-11', 'Uzexpocentre'),
+    kv('BeautyExpo Uzbekistan 2026', 'Tashkent', 'Uzbekistan', '2026-12-09', '2026-12-11', 'Uzexpocentre')));
+});

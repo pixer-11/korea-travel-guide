@@ -49,6 +49,7 @@ export function eventKey({ title, country, region, start, end, venue }) {
     // The city, country and venue are not part of an event's NAME: "Istanbul
     // Marathon" and "WTT Contender Istanbul" share only the city, "PLK Stade
     // de France" and "Jay-Z Stade de France" only the stadium.
+    words: new Set(schemaName.toLowerCase().match(/[a-z]+/g) ?? []),
     toks: new Set(nameTokens(schemaName).filter((t) => !ANCHOR_STOP.has(t) && !/^(19|20)\d{2}$/.test(t)
       && !geo.has(t) && !v.has(t))),
     start: s,
@@ -63,9 +64,41 @@ const sameVenue = (a, b) => {
   return shared >= 2 || (shared === 1 && (a.size === 1 || b.size === 1));
 };
 
+// "Skriptonit" / "Skryptonite", "BABYMONSTA" / "BABYMONSTER": one act, two spellings.
+const oneSpellingOff = (x, y) => {
+  if (Math.min(x.length, y.length) < 7 || x.slice(0, 3) !== y.slice(0, 3)) return false;
+  let row = Array.from({ length: y.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= x.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= y.length; j++) next[j] = Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (x[i - 1] === y[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[y.length] <= 2;
+};
+const CONTEST = ['open', 'masters', 'cup', 'championship', 'championships', 'smash', 'slam', 'classic'];
+
+/**
+ * Two guides with the same city and the same first AND last day (2026-12-22:
+ * four pairs were live). The same dates alone prove little, so also: the same
+ * venue and one act spelled two ways; the same venue for two weeks or more (a
+ * Christmas market under its German and its English name); or a contest of four
+ * days or more under one contest word ("Petronas Malaysia Open" / "Malaysia
+ * Open (BWF Super 1000)", whose arena changed its name).
+ */
+function sameDatesTwin(a, b) {
+  if (!a.region || a.region !== b.region || !a.start || a.start !== b.start || a.end !== b.end) return false;
+  const span = (new Date(a.end) - new Date(a.start)) / 864e5;
+  if (sameVenue(a.venue, b.venue)) {
+    if (span >= 14) return true;
+    if ([...a.toks].some((x) => [...b.toks].some((y) => oneSpellingOff(x, y)))) return true;
+  }
+  return span >= 4 && CONTEST.some((w) => a.words?.has(w) && b.words?.has(w));
+}
+
 /** True when a and b (eventKey shapes) are the same event. */
 export function isEventTwin(a, b) {
   if (a.country !== b.country) return false;
+  if (sameDatesTwin(a, b)) return true;
   const dated = a.start && b.start;
   const days = dated ? Math.abs(new Date(a.start) - new Date(b.start)) / 864e5 : 0;
   const overlap = dated && a.start <= (b.end || b.start) && b.start <= (a.end || a.start);

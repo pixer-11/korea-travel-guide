@@ -32,6 +32,7 @@ import { words as paraWords } from '../src/lib/paragraphs.mjs';
 import { endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE, VENUE_UNCONFIRMED, NAMED_DIRECTIONS } from '../src/lib/ended-event-claims.mjs';
 import { upcomingPastTense } from './lib/invented-outcomes.mjs';
+import { weekdayMismatches } from './lib/weekday-date.mjs';
 import { ratingClaimProblems } from './lib/prose-rating-sync.mjs';
 import { hasBodyDisclosure } from './lib/body-disclosure.mjs';
 import { spellingTwins } from './lib/region-spelling.mjs';
@@ -515,6 +516,13 @@ export function postProblems(p, { today = new Date().toISOString().slice(0, 10),
     const text = [p.description, p.quickAnswer, ...(Array.isArray(p.faq) ? p.faq.map((x) => x?.a ?? '') : []), p.body].join('\n');
     const hit = upcomingPastTense(text, year)[0];
     if (hit) issues.push(`UPCOMING-EVENT-PAST-TENSE: ${p.f} — runs ${isoDay(p.eventEnd)} but says "${hit.sentence.replace(/\s+/g, ' ').slice(0, 120)}"`);
+  }
+
+  // "Saturday, February 14, 2027" is a Sunday (lib/weekday-date, 2026-12-22).
+  if (p.category === 'event') {
+    const text = [p.description, p.quickAnswer, ...(Array.isArray(p.faq) ? p.faq.flatMap((x) => [x?.q ?? '', x?.a ?? '']) : []), p.body].join('\n');
+    const wrong = weekdayMismatches(text, p.eventStart || p.eventEnd)[0];
+    if (wrong) issues.push(`EVENT-WRONG-WEEKDAY: ${p.f} — says "${wrong.quote}" but ${wrong.date} is a ${wrong.is}`);
   }
 
   // An event guide that says it does not know the venue, and then routes the

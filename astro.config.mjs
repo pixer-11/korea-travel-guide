@@ -564,6 +564,14 @@ export function regionRedirects() {
     // older copy said Nov 7, the race was Nov 8. Neither was indexed yet, so
     // the older URL has no ranking to protect and the right date stays.
     ['tianzhong-taiwan-s-rice-heaven-tianzhong-marathon', 'changhua-tianzhong-marathon-rice-heaven-marathon'],
+    // 2026-12-22: same city, first day and last day under two names or two
+    // spellings (the twin rule compares those now). None had a Google
+    // impression in 28 days; the page with the better facts or photo stays.
+    ['kuala-lumpur-malaysia-open-bwf-super-1000', 'kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton'],
+    ['tashkent-skriptonit-tashkent-concert', 'tashkent-skryptonite-tashkent-concert'],
+    ['berlin-berlin-weihnachtszauber-gendarmenmarkt', 'berlin-gendarmenmarkt-christmas-market-berlin'],
+    ['jakarta-babymonsta-2026-27-world-tour-choom-in-jakarta', 'jakarta-babymonster-jakarta-concert'],
+    ['hong-kong-hong-kong-tennis-open', 'hong-kong-atp-hong-kong-tennis-open'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

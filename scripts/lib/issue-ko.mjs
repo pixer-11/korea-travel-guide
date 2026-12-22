@@ -285,6 +285,7 @@ export function koIssueLine(raw) {
     [/ENDED-EVENT-I18N-TENSE/, () => '끝난 행사인데 번역문이 아직 예정처럼 쓰여 있음'],
     [/EVENT-HERO-IDENTITY/, () => '행사 대표사진이 다른 행사 사진일 수 있음 — 파일명 확인 필요'],
     [/HELD-BUT-PUBLISHED/, () => '보류 표시가 붙은 글이 아직 공개돼 있음'],
+    [/EVENT-WRONG-WEEKDAY/, () => '행사 날짜와 요일이 서로 안 맞음(둘 중 하나가 틀림)'],
     [/UPCOMING-EVENT-PAST-TENSE/, () => '아직 안 열린 행사를 이미 끝난 것처럼 과거형으로 씀'],
     [/LINK-DESTINATION/, () => '언어 전환 링크가 안내와 다른 곳으로 감'],
     [/^IMAGE MISMATCH suspect/, () => '대표사진이 주제와 무관해 보임'],

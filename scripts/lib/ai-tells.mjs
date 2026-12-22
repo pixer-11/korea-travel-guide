@@ -44,7 +44,7 @@ export const TELLS = {
   // 118 guides (counted before adding; every sampled context was the brief,
   // not ordinary prose). The rule "do not invent what you were not given" was
   // being obeyed out loud. Omitting the unknown is the honest form.
-  'facts we were given': /\b(?:(?:the|our) (?:tour )?facts (?:we|I) (?:have|hold|were given|got)|(?:in|from|part of|among) (?:our|the) facts\b|facts behind this guide|(?:was|were|is|are) (?:not )?given to us|we (?:were not|weren't|were never|haven't been|have not been) given|none (?:of (?:those|these|them) )?(?:was|were|is|are) given)/gi,
+  'facts we were given': /\b(?:(?:the|our) (?:tour )?facts (?:we|I) (?:have|hold|were given|got)|(?:in|from|part of|among) (?:our|the) facts\b|facts behind this guide|(?:was|were|is|are) (?:not )?given to us|we (?:were not|weren't|were never|haven't been|have not been) given|none (?:of (?:those|these|them) )?(?:was|were|is|are) given|because (?:none|neither) (?:of (?:those|these|them) )?(?:was|were|has been|have been) (?:supplied|provided)|(?:not|aren't|isn't|weren't) (?:confirmed|verified) here|part of (?:what we know|the information here|our verified (?:facts|material)))/gi,
 };
 
 /** Count the tells in one article body. */

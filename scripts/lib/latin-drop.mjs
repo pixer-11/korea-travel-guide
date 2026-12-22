@@ -73,6 +73,14 @@ export const ENGLISH_WORDS = new Set([
   'observation', 'reservation', 'admission', 'discount', 'souvenir', 'viewpoint',
   'lookout', 'waterfall', 'hillside', 'seaside', 'downtown', 'uptown', 'gilded',
   'golded', 'nearby', 'inside', 'outside', 'upstairs', 'downstairs',
+  // 2026-12-22, all 5-language text swept: 尼诺伊·阿basketball基诺, 大多数international旅客,
+  // 軒を connectedいる, 몽골 south 지방 (24 city intros, 27 guides)
+  'international', 'transfer', 'network', 'core', 'built', 'connecting', 'connected', 'land',
+  'north', 'south', 'east', 'west', 'junction', 'citadel', 'basketball', 'business', 'corporate',
+  'individuality', 'environs', 'details', 'simple', 'added', 'above', 'near', 'building', 'slip',
+  'first', 'specific', 'specifically', 'social', 'range', 'collection', 'communal', 'view',
+  'covered', 'food', 'framing', 'group', 'popular', 'famous', 'traditional', 'different',
+  'several', 'various', 'between', 'through', 'under', 'along', 'around', 'surrounding', 'experience',
 ]);
 
 // Words these languages genuinely write in Latin script (kept for the older

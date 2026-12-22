@@ -75,6 +75,26 @@ export function circuitLead(activeNames) {
 }
 
 /**
+ * Big competitions whose dates an organiser has already published
+ * (data/circuit-calendar.json), as candidates once they start inside the search
+ * window. The search finds them only if it happens to think of them: on
+ * 2026-12-22 the All England, WTT Champions Chongqing and VALORANT Masters
+ * Seoul were inside the twelve weeks and had no guide, while a guide to such an
+ * event reached Bing's first five for most Chinese queries. They pass the same
+ * verification and duplicate checks as any find and share the circuit cap.
+ */
+export function calendarCandidates(calendar, today, weeks = 12) {
+  const limit = new Date(Date.parse(today) + weeks * 7 * 864e5).toISOString().slice(0, 10);
+  return (Array.isArray(calendar) ? calendar : [])
+    .filter((e) => e?.startDate > today && e.startDate <= limit)
+    .sort((a, b) => a.startDate.localeCompare(b.startDate))
+    .map(({ source, ...e }) => ({
+      ...e, category: 'event', recurring: true, organizerUrl: source,
+      date: e.startDate === e.endDate ? e.startDate : `${e.startDate} to ${e.endDate}`,
+    }));
+}
+
+/**
  * Circuit finds into the per-country lists, ahead of that country's own finds
  * (they are the better bet) and marked so the caps count them apart. A find
  * whose country is not an active one is dropped and logged.

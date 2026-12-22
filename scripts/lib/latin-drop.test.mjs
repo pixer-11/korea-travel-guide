@@ -60,3 +60,8 @@ test('any domain is a name, not a dropped word — but the bare word still is', 
   assert.deepEqual(latinDrops('チケットはtickets.smb.museumで買えます。', 'ja'), []);
   assert.ok(latinDrops('이 museum에는 유물이 많습니다.', 'ko').length > 0, 'the bare word is still a drop');
 });
+
+test('the words found standing in city intros and guides on 2026-12-22', () => {
+  for (const [t, l] of [['大多数international旅客经浦东入境', 'zh'], ['尼诺伊·阿basketball基诺国际机场', 'zh'], ['軒を connectedいる', 'ja'], ['몽골 south 지방인', 'ko'], ['マランnear郊のバトゥ', 'ja']]) assert.equal(drops(t, l), true, t);
+  for (const [t, l] of [['乘坐marshrutka小巴', 'zh'], ['各式pintxos小吃', 'zh'], ['曲风偏向trap和回响贝斯', 'zh'], ['二十over制', 'zh']]) assert.equal(drops(t, l), false, t);
+});

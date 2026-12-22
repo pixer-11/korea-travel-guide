@@ -9,6 +9,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { findToolSpill } from './lib/tool-spill.mjs';
+import { latinDrops, CJK_LANGS } from './lib/latin-drop.mjs';
 
 const DIR = new URL('../src/i18n/', import.meta.url);
 
@@ -76,4 +77,17 @@ test('regions.json: every language block is a real intro', () => {
     }
   }
   assert.deepEqual(bad.slice(0, 10), [], `${bad.length} stub value(s)`);
+});
+
+// The posts had this gate; the stores under src/i18n did not (2026-12-22: 24
+// city intros, one naming Manila's airport 尼诺伊·阿basketball基诺).
+test('no English word is left standing in a CJK store', () => {
+  const hits = []; let seen = 0;
+  const walk = (v, lang, at) => {
+    if (typeof v === 'string') { if (lang) { seen++; for (const d of latinDrops(v, lang)) hits.push(`${at}: ${d}`); } return; }
+    if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, CJK_LANGS.includes(k) ? k : lang, `${at}.${k}`);
+  };
+  for (const f of readdirSync(DIR).filter((n) => n.endsWith('.json'))) walk(JSON.parse(readFileSync(new URL(f, DIR), 'utf8')), null, f);
+  assert.ok(seen > 1000, `only ${seen} strings read`);
+  assert.deepEqual(hits.slice(0, 10), [], `${hits.length} English word(s) left`);
 });

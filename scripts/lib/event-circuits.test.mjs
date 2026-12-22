@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { searchedApart, apartSentence, routeCircuits, circuitLead, CIRCUITS } from './event-circuits.mjs';
+import { searchedApart, apartSentence, calendarCandidates, routeCircuits, circuitLead, CIRCUITS } from './event-circuits.mjs';
 
 const ACTIVE = ['China', 'Hong Kong', 'Macau', 'Taiwan', 'United Kingdom', 'Malaysia'];
 
@@ -49,7 +49,7 @@ test('discovery wires the lane: own search, apart sentence, separate cap in all 
   assert.match(src, /apartSentence\(country, activeNames\) \+\s*eventRules\(MAX_CANDIDATES\)/);
   assert.match(src, /eventRules\(MAX_CIRCUIT_CANDIDATES, `"country":/);
   assert.match(src, /const circuitsOn = CIRCUIT_PER_RUN > 0 && !only;/);
-  assert.match(src, /routeCircuits\(found, lists, console\.log\)/);
+  assert.match(src, /routeCircuits\(\[\.\.\.known, \.\.\.found\], lists, console\.log\)/);
   // each pass takes a slot before planning, and the old per-country break is gone
   assert.equal((src.match(/const s = slot\(item, /g) || []).length, 3);
   assert.doesNotMatch(src, /if \(n >= EVENTS_PER_COUNTRY(?: \+ VERIFY_SPARE)?\) break;/);
@@ -73,4 +73,26 @@ test('a circuit find past the circuit cap falls back to its country slots (revie
   assert.equal(slot(c, 4, 4, 'real'), null, 'both full');
   assert.equal(slot(own, 3, 4, 'real'), 'country');
   assert.equal(slot(own, 4, 4, 'real'), null);
+});
+
+test('the calendar offers what starts inside the window, soonest first, and nothing else', () => {
+  const cal = [
+    { name: 'Later', country: 'China', city: 'Beijing', startDate: '2027-04-21', endDate: '2027-05-02', source: 'https://x.org' },
+    { name: 'B', country: 'China', city: 'Chongqing', startDate: '2027-03-09', endDate: '2027-03-14', source: 'https://x.org' },
+    { name: 'A', country: 'Japan', city: 'Tokyo', startDate: '2027-03-07', endDate: '2027-03-07', source: 'https://x.org' },
+    { name: 'Past', country: 'Japan', city: 'Tokyo', startDate: '2026-12-01', endDate: '2026-12-01', source: 'https://x.org' },
+  ];
+  const got = calendarCandidates(cal, '2026-12-22');
+  assert.deepEqual(got.map((e) => e.name), ['A', 'B']);
+  assert.equal(got[0].category, 'event');
+  assert.equal(calendarCandidates(undefined, '2026-12-22').length, 0);
+});
+test('every calendar row names an active country and carries dates and an official address', () => {
+  const rows = JSON.parse(readFileSync(new URL('../../data/circuit-calendar.json', import.meta.url), 'utf8'));
+  const active = new Set(JSON.parse(readFileSync(new URL('../../data/countries.json', import.meta.url), 'utf8')).countries.filter((c) => c.active).map((c) => c.name));
+  for (const e of rows) {
+    assert.ok(active.has(e.country), `${e.name}: ${e.country}`);
+    assert.match(e.startDate, /^\d{4}-\d{2}-\d{2}$/); assert.ok(e.endDate >= e.startDate, e.name);
+    assert.match(e.source, /^https:\/\//); assert.ok(e.city, e.name);
+  }
 });
