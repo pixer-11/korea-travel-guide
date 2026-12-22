@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: shanghai-wtt-champions-shanghai
-srcHash: 'b1c6896cf86f'
+srcHash: '94b578b92308'
 title: WTTチャンピオンズ上海：日程・チケット・会場ガイド（上海）
 description: WTTチャンピオンズ上海2027の会期は2027年1月19日〜24日で、会場は上海・浦東の浦発銀行東方体育センター（SPD Bank Oriental Sports Center）です。
 quickAnswer: WTTチャンピオンズ上海2027の会期は2027年1月19日〜24日で、会場は上海・浦東の浦発銀行東方体育センター（SPD Bank Oriental Sports Center）です。チケットは大麦（Damai）と海外向けサイトMaiseatで販売され、最初の発売は中国時間2026年12月23日10時18分です。アリーナには専用の地下鉄駅があり、最寄りは6号線・8号線・11号線が乗り入れる東方体育中心駅（Oriental Sports Center Station）です。

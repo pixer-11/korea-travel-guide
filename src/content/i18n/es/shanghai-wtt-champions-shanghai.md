@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-wtt-champions-shanghai
-srcHash: 'b1c6896cf86f'
+srcHash: '94b578b92308'
 title: 'WTT Champions Shanghai: fechas, entradas y sede (Shanghái)'
 description: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái).
 quickAnswer: Las fechas del WTT Champions Shanghai 2027 son del 19 al 24 de enero de 2027, y su sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái). Las entradas se venden en Damai y en Maiseat, su web internacional, y la primera venta es el 23 de diciembre de 2026 a las 10:18, hora de China. El pabellón cuenta con su propia parada de metro, la estación Oriental Sports Center, donde confluyen las líneas 6, 8 y 11.
@@ -10,7 +10,7 @@ faq:
     a: Las fechas son del 19 al 24 de enero de 2027. Durante los seis días, la sede es el SPD Bank Oriental Sports Center, en el distrito de Pudong (Shanghái).
   - q: ¿Cómo se llega en metro al SPD Bank Oriental Sports Center?
     a: Hay que bajarse en la estación Oriental Sports Center, que es un intercambiador de las líneas 6, 8 y 11. Desde allí, el pabellón queda a un breve paseo. La línea 8 enlaza directamente con la Plaza del Pueblo (People's Square), en el centro de Shanghái.
-  - q: ¿Dónde se compran las entradas? ¿Hay abono para todas las sesiones?
+  - q: ¿Dónde se compran las entradas? ¿Se venden abonos?
     a: Se venden en la aplicación Damai y en Maiseat, su web internacional. World Table Tennis indica que la venta empieza el 23 de diciembre de 2026 a las 10:18, hora de China. Damai tiene una página para sesiones sueltas y otra aparte para abonos. Las entradas son nominativas y se acepta el pasaporte extranjero.
   - q: ¿Qué jugadores participan en el WTT Champions Shanghai?
     a: Los torneos de categoría Champions reúnen a la élite de la clasificación mundial. En esta edición compiten jugadores de primer nivel de China, Japón y Corea. El cuadro completo aparece en worldtabletennis.com.

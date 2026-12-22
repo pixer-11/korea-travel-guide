@@ -85,6 +85,9 @@ test('the calendar offers what starts inside the window, soonest first, and noth
   const got = calendarCandidates(cal, '2026-12-22');
   assert.deepEqual(got.map((e) => e.name), ['A', 'B']);
   assert.equal(got[0].category, 'event');
+  assert.equal(got[0].organizerUrl, undefined); // the page the dates came from is not the organiser's site
+  assert.equal(got[0].source, undefined);
+  assert.equal(got[0].recurring, false);
   assert.equal(calendarCandidates(undefined, '2026-12-22').length, 0);
 });
 test('every calendar row names an active country and carries dates and an official address', () => {
@@ -93,6 +96,6 @@ test('every calendar row names an active country and carries dates and an offici
   for (const e of rows) {
     assert.ok(active.has(e.country), `${e.name}: ${e.country}`);
     assert.match(e.startDate, /^\d{4}-\d{2}-\d{2}$/); assert.ok(e.endDate >= e.startDate, e.name);
-    assert.match(e.source, /^https:\/\//); assert.ok(e.city, e.name);
+    assert.match(e.source, /^https:\/\//); assert.ok(e.city, e.name); assert.equal(typeof e.recurring, 'boolean', e.name);
   }
 });

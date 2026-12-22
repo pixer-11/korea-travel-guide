@@ -88,8 +88,10 @@ export function calendarCandidates(calendar, today, weeks = 12) {
   return (Array.isArray(calendar) ? calendar : [])
     .filter((e) => e?.startDate > today && e.startDate <= limit)
     .sort((a, b) => a.startDate.localeCompare(b.startDate))
-    .map(({ source, ...e }) => ({
-      ...e, category: 'event', recurring: true, organizerUrl: source,
+    // `source` is where the dates were read, often a news page: it stays here.
+    // Handed on as the official site, the guide sends readers there for tickets.
+    .map(({ source, officialSite, ...e }) => ({
+      ...e, category: 'event', recurring: e.recurring === true, ...(officialSite && { organizerUrl: officialSite }),
       date: e.startDate === e.endDate ? e.startDate : `${e.startDate} to ${e.endDate}`,
     }));
 }

@@ -32,7 +32,7 @@ faq:
     a: The dates are January 19–24, 2027. The venue for all six days is SPD Bank Oriental Sports Center in Pudong, Shanghai.
   - q: How do I get to SPD Bank Oriental Sports Center by metro?
     a: Take the metro to Oriental Sports Center Station, an interchange for Lines 6, 8 and 11. From the station it is a short walk to the arena. Line 8 connects directly to People's Square in central Shanghai.
-  - q: Where are tickets sold, and is there a pass for all sessions?
+  - q: Where are tickets sold, and are passes sold?
     a: Tickets are sold in the Damai app and on Maiseat, Damai's international site. World Table Tennis lists December 23, 2026 at 10:18 China time as the start of sales. Damai has one listing for single sessions and a separate one for passes. Purchase is real-name, and foreign passports are accepted.
   - q: Which players compete at WTT Champions Shanghai?
     a: Champions-tier events draw the top of the world rankings. This edition features elite players from China, Japan and Korea. The full draw appears on worldtabletennis.com.

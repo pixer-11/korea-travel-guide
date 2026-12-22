@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tashkent-skryptonite-tashkent-concert
-srcHash: '6c96e4950ce3'
+srcHash: '58181feb8947'
 title: 'Concierto de Skryptonite en Taskent: fechas, entradas y recinto (Taskent)'
 description: El rapero kazajo Skryptonite ofrece en Taskent un concierto en solitario en el Humo Arena, con fecha del 27 de febrero de 2027.
 quickAnswer: El rapero kazajo Skryptonite ofrece en Taskent un concierto en solitario en el Humo Arena, con fecha del 27 de febrero de 2027. Los precios de las localidades, la hora de apertura de puertas y el plano del recinto figuran en la página de venta del promotor y en la taquilla del pabellón. La mayoría del público llega en taxi de Yandex Go y va bien abrigada, como corresponde a una fría noche de febrero.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Skryptonite en Taskent?
-    a: La fecha es el 27 de febrero de 2027 y el recinto es el Humo Arena, el gran pabellón cubierto de hockey sobre hielo de Taskent.
+    a: La fecha es el 27 de febrero de 2027 y el recinto es el Humo Arena, el gran pabellón cubierto de hockey sobre hielo de Taskent. El concierto empieza a las 19:00.
   - q: ¿El concierto será en ruso?
     a: Sí. Skryptonite rapea casi exclusivamente en ruso, un idioma muy extendido en Taskent, de modo que buena parte del público corea las canciones.
   - q: ¿Cómo suele llegar la gente al Humo Arena?

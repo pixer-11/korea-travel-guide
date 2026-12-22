@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: tashkent-skryptonite-tashkent-concert
-srcHash: '6c96e4950ce3'
+srcHash: '58181feb8947'
 title: Skryptonite塔什干演唱会：日期、门票与场馆（塔什干）
 description: Skryptonite塔什干演唱会是这位哈萨克斯坦说唱歌手的个人专场，地点为塔什干Humo体育馆（Humo Arena），日期为2027年2月27日。
 quickAnswer: Skryptonite塔什干演唱会是这位哈萨克斯坦说唱歌手的个人专场，地点为塔什干Humo体育馆（Humo Arena），日期为2027年2月27日。各档票价、入场时间和座位图都以主办方的售票页面和体育馆售票处为准。大多数歌迷用Yandex Go打车前往，并且会穿得足够厚实，应对二月的寒夜。
 faq:
   - q: Skryptonite塔什干演唱会的时间和地点是？
-    a: 日期为2027年2月27日，地点为Humo体育馆。这是塔什干一座大型室内冰球场馆。
+    a: 日期为2027年2月27日，地点为Humo体育馆。这是塔什干一座大型室内冰球场馆。演出19:00开始。
   - q: 演唱会用俄语演唱吗？
     a: 是的。Skryptonite的说唱几乎全用俄语，而俄语在塔什干十分通行，所以大多数观众都会跟着一起唱。
   - q: 大家一般怎么去Humo体育馆？

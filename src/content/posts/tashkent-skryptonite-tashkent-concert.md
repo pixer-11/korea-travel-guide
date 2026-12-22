@@ -20,7 +20,7 @@ tags:
 quickAnswer: The Skryptonite Tashkent Concert is a solo show by the Kazakhstani rapper at Humo Arena in Tashkent, and its date is February 27, 2027. Seat prices, door times and the seating plan sit with the promoter's ticket listing and the arena box office. Most fans reach the arena by Yandex Go taxi and dress for a cold February night.
 faq:
   - q: When and where is the Skryptonite concert in Tashkent?
-    a: The date is February 27, 2027, and the venue is Humo Arena, Tashkent's large indoor ice-hockey arena.
+    a: The date is February 27, 2027, and the venue is Humo Arena, Tashkent's large indoor ice-hockey arena. The show starts at 19:00.
   - q: Will the concert be in Russian?
     a: Yes. Skryptonite raps almost entirely in Russian, which is widely spoken in Tashkent, so most of the crowd sings along.
   - q: How do people usually get to Humo Arena?

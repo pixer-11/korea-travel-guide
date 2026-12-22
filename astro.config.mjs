@@ -565,8 +565,9 @@ export function regionRedirects() {
     // the older URL has no ranking to protect and the right date stays.
     ['tianzhong-taiwan-s-rice-heaven-tianzhong-marathon', 'changhua-tianzhong-marathon-rice-heaven-marathon'],
     // 2026-12-22: same city, first day and last day under two names or two
-    // spellings (the twin rule compares those now). None had a Google
-    // impression in 28 days; the page with the better facts or photo stays.
+    // spellings (the twin rule compares those now). Bing, 17 weeks to
+    // 18 Dec: the kept page has the clicks (Kuala Lumpur 19 to none, Hong Kong
+    // 10 to none, Jakarta 3 to 1); Berlin and Tashkent have no row for either.
     ['kuala-lumpur-malaysia-open-bwf-super-1000', 'kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton'],
     ['tashkent-skriptonit-tashkent-concert', 'tashkent-skryptonite-tashkent-concert'],
     ['berlin-berlin-weihnachtszauber-gendarmenmarkt', 'berlin-gendarmenmarkt-christmas-market-berlin'],
