@@ -534,12 +534,16 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
   .dh-mo { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 2px; }
   .dh-mo i { display: block; width: 100%; height: var(--h); border-radius: 3px 3px 1px 1px; background: #d9d2c4; }
   .dh-mo b { font-size: 0.8125rem; font-weight: 600; color: var(--muted); line-height: 1; }
+  /* Japanese and Chinese pages use whatever font the device has, and some have digits wide enough to make 10, 11 and 12 touch. */
+  .dh-mo b:lang(ja), .dh-mo b:lang(zh) { font-family: Arial, 'Liberation Sans', Roboto, sans-serif; }
   .dh-mo--good i { background: #9cc27e; }
   .dh-mo--fine i { background: #c9d9a8; }
   .dh-mo--fair i { background: #e8c98f; }
   .dh-mo--harsh i { background: #e2a58f; }
   .dh-mo.is-best i { background: #4f7f3a; }
   .dh-mo.is-best b { color: #4f7f3a; font-weight: 800; }
+  /* 700, not 800: Windows turns Arial 800 into Arial Black, which is as wide as the fonts this avoids. */
+  .dh-mo.is-best b:lang(ja), .dh-mo.is-best b:lang(zh) { font-weight: 700; }
   .dh-cell:hover { transform: translateY(-3px); border-color: var(--tone); box-shadow: var(--shadow-lg, var(--shadow-md)); }
   .dh-cell-label { display: flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.03em; color: var(--muted); }
   .dh-cell-label :global(.emoji) { width: 16px; height: 16px; }

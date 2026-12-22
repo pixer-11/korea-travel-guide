@@ -58,6 +58,9 @@ test('the month strip keeps equal columns and labels every other month while the
   assert.match(hub, /\.dh-months \{[^}]*repeat\(12, minmax\(0, 1fr\)\)/);
   assert.doesNotMatch(hub, /\.dh-months \{[^}]*repeat\(12, 1fr\)/);
   assert.match(hub, /\.dh-cell--best \{[^}]*container-type: inline-size/);
+  // 12-22: with a wide device font 10, 11 and 12 touched on the Japanese page; the digits have their own font there.
+  assert.match(hub, /\.dh-mo b:lang\(ja\), \.dh-mo b:lang\(zh\) \{ font-family: Arial/);
+  assert.match(hub, /\.dh-mo\.is-best b:lang\(ja\), \.dh-mo\.is-best b:lang\(zh\) \{ font-weight: 700/);
   assert.match(hub, /@container \(max-width: 189px\) \{ \.dh-mo:nth-child\(even\) b \{ visibility: hidden; \} \}/);
 });
 
