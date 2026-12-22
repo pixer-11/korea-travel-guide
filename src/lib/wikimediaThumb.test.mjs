@@ -69,8 +69,8 @@ const photoCases = [
   ['이미 작은 포스퀘어는 그대로', articlePhoto('https://fastly.4sqi.net/img/general/width960/abc.jpg'),
     'https://fastly.4sqi.net/img/general/width960/abc.jpg'],
   ['자체 사진은 그대로', articlePhoto('https://wanderatlasguides.com/og/abc.webp'), 'https://wanderatlasguides.com/og/abc.webp'],
-  ['thumb 구간 없는 위키미디어 원본은 그대로', articlePhoto('https://upload.wikimedia.org/wikipedia/commons/4/4a/Foo.jpg'),
-    'https://upload.wikimedia.org/wikipedia/commons/4/4a/Foo.jpg'],
+  ['위키미디어 원본은 1280 축소본으로 (실패하면 img 가 저장 주소로 물러난다)', articlePhoto('https://upload.wikimedia.org/wikipedia/commons/4/4a/Foo.jpg'),
+    'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Foo.jpg/1280px-Foo.jpg'],
   ['빈 값도 안전', articlePhoto(undefined), ''],
 ];
 for (const [name, got, want] of photoCases) {
@@ -133,6 +133,11 @@ const tplChecks = [
   // 위키미디어는 라이트박스가 1920으로 올려 주지만, 포스퀘어는 올릴 단이 없어 저장 원본을 쓴다.
   ['라이트박스가 포스퀘어를 저장 원본으로 확대한다', /4sqi\\?\.net.*dataset\.stored/.test(tpl)],
 ];
+const ORIG = 'https://upload.wikimedia.org/wikipedia/commons/0/08/A_B%C3%BC.jpg';
+tplChecks.push(
+  ['원본 주소도 1280 축소본을 요청한다', articlePhoto(ORIG) === 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/A_B%C3%BC.jpg/1280px-A_B%C3%BC.jpg'],
+  ['svg·tif 원본과 다른 주소는 건드리지 않는다', ['https://upload.wikimedia.org/wikipedia/commons/0/08/x.svg', 'https://upload.wikimedia.org/wikipedia/commons/0/08/x.tif', '/og/ab.webp'].every((u) => articlePhoto(u) === u)],
+);
 for (const [name, ok] of tplChecks) {
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
   if (!ok) fail++;

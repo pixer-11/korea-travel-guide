@@ -7,6 +7,7 @@
 // with nothing beside its button read as text that failed to show (owner,
 // 2026-09-30).
 import { getCollection } from 'astro:content';
+import { translatedPosts } from '../../lib/post-index.mjs';
 import { eventCategory } from '../../lib/eventCategory.mjs';
 import { eventShortName } from '../../lib/eventShortName.mjs';
 import { fmtEventRange } from '../../lib/eventDates.mjs';
@@ -35,7 +36,7 @@ const picks = pickEvents(upcoming, today, { distinctCountry });
 const allAnnual = picks.length > 0 && picks.every((p) => p.data.eventRecurring === true);
 
 const qaByPost = lang === 'en' ? new Map<string, string>()
-  : new Map((await getCollection('postI18n', ({ data }) => data.lang === lang)).map((x) => [x.data.slug, x.data.quickAnswer ?? '']));
+  : new Map([...(await translatedPosts(lang))].map(([k, x]) => [k, x.quickAnswer ?? '']));
 const itineraries = (await getCollection('itineraries', ({ data }) => !data.draft)).sort((a, b) => a.data.days - b.data.days);
 const slugOf = new Map(countriesData.countries.map((c) => [c.name, c.slug]));
 const essSlugs = new Set((await getCollection('essentials', ({ data }) => !data.draft)).map((x) => x.id));
@@ -104,7 +105,7 @@ const view = picks.map((p, i) => {
               <p class="evp-blurb">{v.blurb}</p>
               <p class="evp-pills"><span>{whereOf(v.p)}</span>{v.len && <span>{v.len}</span>}</p>
               <div class="evp-cta">
-                <a class="evp-btn" href={card.href(v.p.id)}>{e('ctaGuide')} <span aria-hidden="true">→</span></a>
+                <a class="evp-btn" href={card.href(v.p.id)} aria-label={`${e('ctaGuide')}: ${nameOf(v.p)}`}>{e('ctaGuide')} <span aria-hidden="true">→</span></a>
                 {v.second && <a class="evp-link" href={v.second.href}>{v.second.label}</a>}
               </div>
             </div>
@@ -147,10 +148,10 @@ const view = picks.map((p, i) => {
   .evp-card--cream { background: var(--ev-cream); color: var(--ink); border: 1px solid var(--line-soft); }
   .evp-photo { display: block; }
   .evp-photo img { display: block; width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; background: var(--ev-sand); }
-  .evp-credit { position: absolute; top: .6rem; right: .7rem; font-size: .68rem; padding: .15rem .5rem; border-radius: var(--r-pill); background: rgba(0, 0, 0, .45); color: #fff; text-decoration: none; }
+  .evp-credit { position: absolute; top: .6rem; right: .7rem; font-size: 0.8125rem; padding: .15rem .5rem; border-radius: var(--r-pill); background: rgba(0, 0, 0, .45); color: #fff; text-decoration: none; }
   .evp-body { display: flex; flex-direction: column; gap: .55rem; padding: 1.1rem 1.25rem 1.3rem; flex: 1; }
   .evp-top { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
-  .evp-tag { display: inline-block; padding: .18rem .65rem; border-radius: var(--r-pill); font-size: .75rem; font-weight: 700; background: rgba(255, 255, 255, .16); }
+  .evp-tag { display: inline-block; padding: .18rem .65rem; border-radius: var(--r-pill); font-size: 0.8125rem; font-weight: 700; background: rgba(255, 255, 255, .16); }
   .evp-card--cream .evp-tag { background: var(--ev-sand); color: var(--ink-soft); }
   .evp-dday { font-size: .82rem; font-weight: 800; letter-spacing: .02em; }
   .evp-date { display: flex; align-items: flex-end; gap: .6rem; margin: .1rem 0 0; }
@@ -161,7 +162,7 @@ const view = picks.map((p, i) => {
   .evp-name a:hover { text-decoration: underline; }
   .evp-blurb { margin: 0; font-size: .9rem; line-height: 1.6; opacity: .9; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
   .evp-pills { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 0; }
-  .evp-pills span { font-size: .78rem; font-weight: 700; padding: .3rem .7rem; border-radius: var(--r-pill); background: rgba(255, 255, 255, .12); }
+  .evp-pills span { font-size: 0.8125rem; font-weight: 700; padding: .3rem .7rem; border-radius: var(--r-pill); background: rgba(255, 255, 255, .12); }
   .evp-card--cream .evp-pills span { background: var(--ev-sand); }
   .evp-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: auto; padding-top: .6rem; }
   .evp-btn { display: inline-flex; align-items: center; gap: .4rem; padding: .7rem 1.2rem; border-radius: var(--r-pill); font-weight: 700; text-decoration: none; background: var(--ev-on-dark); color: #262d1b; }
@@ -177,5 +178,5 @@ const view = picks.map((p, i) => {
     .evp-photo img { aspect-ratio: 16 / 9; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .evp-credit { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .evp-credit { font-size: 0.8125rem; } }
 </style>

@@ -13,7 +13,8 @@ import countryFacts from '../../data/country-facts.json';
 import countriesData from '../../data/countries.json';
 import essentialsFacts from '../../data/essentials-facts.json';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
-import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
+import { articlePhoto } from '../lib/wikimediaThumb.mjs';
+import ogMirror from '../../data/og-mirror.json';
 import { bodyHash } from '../../scripts/lib/essentials-facts.mjs';
 import { storageCitiesOf, radicalStorageUrl } from '../lib/radical-storage.mjs';
 import { essTopicStrings } from '../i18n/essentials-topic-strings';
@@ -206,7 +207,9 @@ const itinTitle = (it: any) => itinTranslations.get(it.id)?.title ?? it.data.tit
 const ogPhoto = pickOgPhoto(countryPosts);
 const heroPost = ogPhoto ? countryPosts.find((p) => p.data.heroImage?.url === ogPhoto) : null;
 const hero = heroPost?.data.heroImage ?? null;
-const heroSrc = hero ? wikimediaThumb(hero.url, 1600) : null;
+// The mirrored 1200px copy first: 12 of 32 countries served an original here,
+// Japan's 1.9 MB (2026-12-22).
+const heroSrc = hero ? ((ogMirror as Record<string, string | null>)[hero.url.trim()] || articlePhoto(hero.url)) : null;
 const heroFocus = hero?.focus ? `${hero.focus.x ?? 50}% ${hero.focus.y ?? 50}%` : '50% 50%';
 
 const site = Astro.site?.toString().replace(/\/$/, '') ?? '';
@@ -239,7 +242,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
 <BaseLayout image={ogPhoto} title={title} description={description} jsonLd={jsonLd} localized={true}>
   <div class="ess wrap">
     <header class:list={['ess-hero', { 'has-photo': !!heroSrc }]}>
-      {heroSrc && <img class="ess-hero-img" src={heroSrc} alt="" style={`object-position:${heroFocus}`} fetchpriority="high" decoding="async" />}
+      {heroSrc && <img class="ess-hero-img" src={heroSrc} data-stored={hero?.url} onerror="this.onerror=null;if(this.src!==this.dataset.stored){this.src=this.dataset.stored}" alt="" style={`object-position:${heroFocus}`} fetchpriority="high" decoding="async" />}
       <div class="ess-hero-body">
         <nav class="ess-crumbs" aria-label={t('a11y.breadcrumb')}>
           <a href={localizePath('/', lang)}>{t('post.home')}</a><span aria-hidden="true">·</span>
@@ -622,7 +625,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; }
   .ess-chip { display: inline-flex; align-items: center; padding: 0.42rem 0.9rem; border-radius: 999px; background: rgba(255, 255, 255, 0.18); backdrop-filter: blur(6px); color: #fff; font-size: 0.84rem; font-weight: 600; text-decoration: none; }
   a.ess-chip:hover { background: rgba(255, 255, 255, 0.28); }
-  .ess-credit { position: absolute; right: 1rem; bottom: 0.6rem; z-index: 1; margin: 0; font-size: 0.7rem; opacity: 0.75; max-width: 60%; text-align: right; }
+  .ess-credit { position: absolute; right: 1rem; bottom: 0.6rem; z-index: 1; margin: 0; font-size: 0.8125rem; opacity: 0.75; max-width: 60%; text-align: right; }
   .ess-credit a { color: #fff; }
 
   /* Summary */
@@ -636,7 +639,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-ico { width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--ess-sand); margin-bottom: 0.9rem; }
   .ess-sum.lead .ess-ico { background: rgba(255, 255, 255, 0.14); }
   .ess-ico svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  .ess-sum-label { font-size: 0.8rem; font-weight: 600; opacity: 0.8; }
+  .ess-sum-label { font-size: 0.8125rem; font-weight: 600; opacity: 0.8; }
   .ess-sum-title { font-size: 1.25rem; line-height: 1.3; }
   .ess-sum-sub { font-size: 0.86rem; opacity: 0.82; line-height: 1.45; }
 
@@ -646,13 +649,13 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-dek { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
   .ess-side { position: sticky; top: 5.5rem; display: flex; flex-direction: column; gap: 0.9rem; }
   .ess-toc { background: var(--ess-card); border-radius: 24px; padding: 1.1rem 0.8rem 1rem; box-shadow: var(--shadow-sm); }
-  .ess-toc-title { margin: 0 0 0.5rem 0.6rem; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+  .ess-toc-title { margin: 0 0 0.5rem 0.6rem; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
   .ess-toc ol { list-style: none; margin: 0; padding: 0; }
   .ess-toc a { display: block; padding: 0.45rem 0.7rem; border-radius: 999px; color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; }
   .ess-toc a::before { content: '•'; color: var(--line-strong); margin-right: 0.55rem; }
   .ess-toc a:hover { background: var(--ess-sand); color: var(--ink); }
   .ess-sos { display: flex; flex-direction: column; gap: 0.2rem; padding: 1.1rem 1.3rem 1.2rem; border-radius: 24px; background: var(--ess-peach); color: var(--ink); text-decoration: none; }
-  .ess-sos-label { font-size: 0.8rem; font-weight: 700; }
+  .ess-sos-label { font-size: 0.8125rem; font-weight: 700; }
   .ess-sos strong { font-family: var(--font-display); font-size: 2.3rem; line-height: 1.1; }
   .ess-sos span:last-child { font-size: 0.86rem; color: var(--ink-soft); }
 
@@ -663,12 +666,12 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-sec-dek { color: var(--muted); margin: 0 0 0.9rem; }
   .ess-card { background: var(--ess-card); border-radius: 24px; padding: 1.4rem; box-shadow: var(--shadow-sm); }
   .ess-lede { margin: 0.3rem 0 1rem; color: var(--ink-soft); line-height: 1.75; }
-  .ess-pill { display: inline-block; padding: 0.22rem 0.7rem; border-radius: 999px; background: rgba(255, 255, 255, 0.14); font-size: 0.8rem; font-weight: 600; }
+  .ess-pill { display: inline-block; padding: 0.22rem 0.7rem; border-radius: 999px; background: rgba(255, 255, 255, 0.14); font-size: 0.8125rem; font-weight: 600; }
 
   .ess-quick { background: var(--ess-night); color: var(--ess-on-dark); border-radius: 28px; padding: 1.7rem 1.9rem 1.5rem; margin-bottom: 2.6rem; scroll-margin-top: 5.5rem; }
   .ess-quick-text :global(p) { font-size: 1.08rem; line-height: 1.8; margin: 0.9rem 0 0.6rem; }
   .ess-quick-text :global(strong) { color: #fff; }
-  .ess-quick-note { margin: 0.6rem 0 0; font-size: 0.8rem; opacity: 0.72; }
+  .ess-quick-note { margin: 0.6rem 0 0; font-size: 0.8125rem; opacity: 0.72; }
 
   .ess-legend { display: flex; flex-wrap: wrap; gap: 1.1rem; margin: 0.4rem 0 0.9rem; font-size: 0.84rem; color: var(--ink-soft); }
   .ess-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
@@ -689,10 +692,10 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .ess-mo .hi { color: #f0b184; } }
   .temp-track { position: relative; width: 0.9rem; height: 100%; }
   .temp-bar { position: absolute; left: 0; right: 0; background: var(--ess-rust); border-radius: 999px; }
-  .ess-mo .lo { font-size: 0.8rem; color: var(--muted); }
+  .ess-mo .lo { font-size: 0.8125rem; color: var(--muted); }
   .rain-track { position: relative; width: 1.9rem; height: 100%; display: flex; align-items: flex-end; }
   .rain-bar { width: 100%; background: var(--ess-moss); border-radius: 10px; opacity: 0.85; }
-  .ess-mo .rain { font-size: 0.76rem; color: var(--ink-soft); }
+  .ess-mo .rain { font-size: 0.8125rem; color: var(--ink-soft); }
   .ess-mo .mo { font-weight: 700; font-size: 0.84rem; }
 
   /* Holidays */
@@ -700,11 +703,11 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-hol li { display: flex; align-items: center; gap: 0.9rem; padding: 0.5rem 1rem 0.5rem 0.5rem; background: var(--ess-card); border-radius: 999px; box-shadow: var(--shadow-sm); }
   .ess-hol-date { flex: none; width: 3.3rem; height: 3.3rem; border-radius: 50%; display: grid; place-content: center; text-align: center; background: #8a4a1c; color: #fff; line-height: 1.05; }
   .ess-hol-date.best { background: var(--ess-forest); }
-  .ess-hol-date small { font-size: 0.66rem; font-weight: 600; }
+  .ess-hol-date small { font-size: 0.8125rem; font-weight: 600; }
   .ess-hol-date b { font-size: 1.15rem; }
   .ess-hol-name { display: flex; flex-direction: column; min-width: 0; }
   .ess-hol-name strong { font-size: 0.98rem; }
-  .ess-hol-name small { color: var(--muted); font-size: 0.8rem; }
+  .ess-hol-name small { color: var(--muted); font-size: 0.8125rem; }
 
   /* Visa */
   .ess-visa { display: grid; gap: 0.8rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -717,13 +720,13 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   /* Names like "Visa-free (US/Canada/Australia/NZ/Singapore)" have no space
      to break at and pushed the Hong Kong page sideways on a phone (sweep, 09-30). */
   .ess-visa-card, .ess-sum, .ess-num, .ess-tips > div, .ess-money-tips > div, .ess-warn p, .ess-slabel { overflow-wrap: anywhere; }
-  .ess-code { padding: 0.18rem 0.6rem; border-radius: 999px; background: var(--ess-sand); font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; }
+  .ess-code { padding: 0.18rem 0.6rem; border-radius: 999px; background: var(--ess-sand); font-size: 0.8125rem; color: var(--ink-soft); white-space: nowrap; }
   .ess-visa-card.lead .ess-code { background: rgba(255, 255, 255, 0.16); color: var(--ess-on-dark); }
   .ess-visa-who { margin: 0; font-weight: 600; font-size: 0.92rem; line-height: 1.5; }
   .ess-visa-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
   .ess-visa-stats span { background: var(--ess-sand); border-radius: 16px; padding: 0.6rem 0.75rem; font-weight: 700; font-size: 0.92rem; line-height: 1.4; }
   .ess-visa-card.lead .ess-visa-stats span { background: var(--ess-forest); }
-  .ess-visa-stats small { display: block; font-weight: 600; font-size: 0.72rem; opacity: 0.75; margin-bottom: 0.15rem; }
+  .ess-visa-stats small { display: block; font-weight: 600; font-size: 0.8125rem; opacity: 0.75; margin-bottom: 0.15rem; }
   .ess-visa-note { margin: 0; font-size: 0.88rem; line-height: 1.55; opacity: 0.9; }
   .ess-warn { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.7rem; margin-top: 0.8rem; }
   .ess-warn p { margin: 0; padding: 1rem 1.2rem; border-radius: 22px; background: var(--ess-peach); font-size: 0.92rem; line-height: 1.6; }
@@ -761,10 +764,10 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   /* Season grid */
   .ess-sgrid { display: flex; flex-direction: column; gap: 0.7rem; }
   .ess-shead, .ess-srow { display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr); align-items: center; gap: 0.8rem; }
-  .ess-shead { grid-template-columns: minmax(8rem, 12rem) repeat(12, minmax(0, 1fr)); gap: 0.8rem 0.3rem; font-size: 0.8rem; font-weight: 700; color: var(--ink-soft); text-align: center; }
+  .ess-shead { grid-template-columns: minmax(8rem, 12rem) repeat(12, minmax(0, 1fr)); gap: 0.8rem 0.3rem; font-size: 0.8125rem; font-weight: 700; color: var(--ink-soft); text-align: center; }
   .ess-slabel { margin: 0; }
   .ess-slabel strong { display: block; font-size: 0.95rem; line-height: 1.35; }
-  .ess-slabel small { display: block; color: var(--muted); font-size: 0.76rem; line-height: 1.35; }
+  .ess-slabel small { display: block; color: var(--muted); font-size: 0.8125rem; line-height: 1.35; }
   .ess-sdots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0.3rem; justify-items: center; }
   .ess-dot { display: block; width: min(1.9rem, 100%); aspect-ratio: 1; border-radius: 50%; background: transparent; border: 1.5px dashed var(--line); }
   .ess-dot.best { background: var(--ess-moss); border-color: transparent; }
@@ -787,7 +790,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-rs strong { color: var(--ink); }
   .ess-rs a { color: var(--accent-text); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
   .ess-rs a:hover { text-decoration: underline; }
-  .ess-rs small { flex-basis: 100%; color: var(--muted); font-size: .8rem; }
+  .ess-rs small { flex-basis: 100%; color: var(--muted); font-size: 0.8125rem; }
   .ess-chiprow { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.9rem 0 0; }
   .ess-chiprow span { padding: 0.4rem 0.9rem; border-radius: 999px; background: var(--ess-card); font-size: 0.86rem; box-shadow: var(--shadow-sm); }
 
@@ -812,7 +815,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-onward-head a { color: var(--accent-text); font-weight: 600; text-decoration: none; }
   .ess-bigcities { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.8rem; margin-bottom: 0.8rem; }
   .ess-bigcity { display: flex; flex-direction: column; gap: 0.3rem; padding: 1.3rem 1.4rem; border-radius: 26px; text-decoration: none; min-height: 150px; }
-  .ess-bigcity small { font-size: 0.8rem; font-weight: 600; opacity: 0.85; }
+  .ess-bigcity small { font-size: 0.8125rem; font-weight: 600; opacity: 0.85; }
   .ess-bigcity strong { font-family: var(--font-display); font-size: 1.7rem; line-height: 1.15; }
   .ess-bigcity span { margin-top: auto; font-size: 0.86rem; opacity: 0.9; }
   .tone-green { background: var(--ess-forest); color: var(--ess-on-dark); }
@@ -826,7 +829,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-links li { padding: 0.45rem 0; border-bottom: 1px solid var(--line-soft); }
   .ess-links a { color: var(--ink); text-decoration: none; }
   .ess-links a:hover { color: var(--accent-text); text-decoration: underline; }
-  .ess-count { color: var(--muted); font-size: 0.78rem; margin-left: 0.4rem; }
+  .ess-count { color: var(--muted); font-size: 0.8125rem; margin-left: 0.4rem; }
 
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
@@ -865,5 +868,5 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
     .ess-climate { grid-template-columns: repeat(12, 2.6rem); }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .ess-credit, .ess-hol-date small, .ess-visa-stats small { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .ess-credit, .ess-hol-date small, .ess-visa-stats small { font-size: 0.8125rem; } }
 </style>

@@ -255,6 +255,25 @@ export async function translatedPosts(lang) {
   return (await postDataByLang()).get(lang) ?? EMPTY_POSTS;
 }
 
+const postEntriesByLang = memo(async () => {
+  const m = new Map();
+  for (const e of await allI18n()) {
+    let lang = m.get(e.data.lang);
+    if (!lang) m.set(e.data.lang, (lang = new Map()));
+    lang.set(e.data.slug, e);
+  }
+  return m;
+});
+
+/**
+ * slug to the whole translation ENTRY (data and body), for one language.
+ * @param {string} lang
+ * @returns {Promise<Map<string, any>>}
+ */
+export async function translatedEntries(lang) {
+  return (await postEntriesByLang()).get(lang) ?? EMPTY_POSTS;
+}
+
 const itineraryDataByLang = memo(async () => {
   const m = new Map();
   for (const e of await getCollection('itinerariesI18n')) {

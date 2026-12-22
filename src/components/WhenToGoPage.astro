@@ -159,6 +159,10 @@ const namesItsRegion = (label: string, region?: string | null) => {
     <header class="wtg-hero">
       <div class="hero-say">
         {bandLabel && <span class={`hero-band b-${here.band}`}>{bandLabel}</span>}
+        {/* A country is not one climate: March is "best avoided" in Ho Chi Minh
+            City and fine in Hanoi, so the city stands beside the verdict
+            instead of only in the note at the foot (2026-12-22). */}
+        {bandLabel && data.climateCity && <span class="hero-basis">{fill('wtg.idxBasis', { city: localizePlace(data.climateCity, lang) })}</span>}
         <h1>{title}</h1>
         <p class="dek">{dek}</p>
       </div>
@@ -296,7 +300,7 @@ const namesItsRegion = (label: string, region?: string | null) => {
 </BaseLayout>
 
 <style>
-  .wtg { max-width: var(--wrap); margin: 0 auto; padding: 1.4rem 1rem 0; }
+  .wtg { max-width: var(--max); margin: 0 auto; padding: 1.4rem 1.5rem 0; }
 
   .wtg-crumb { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem;
     font-size: 0.82rem; color: var(--muted); margin: 0 0 0.9rem; }
@@ -314,16 +318,17 @@ const namesItsRegion = (label: string, region?: string | null) => {
   }
   .hero-say h1 { margin: 0 0 0.55rem; line-height: 1.18; color: #fbf7ed; }
   .hero-say .dek { margin: 0; color: #d9d3c2; max-width: 34rem; }
+  .hero-basis { margin-left: 0.55rem; font-size: 0.875rem; color: #c3cdb0; }
   .hero-band {
     display: inline-block; margin: 0 0 0.7rem; padding: 0.28rem 0.8rem;
     border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.22);
-    font-size: 0.76rem; font-weight: 700; letter-spacing: 0.01em;
+    font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.01em;
   }
   .hero-stats {
     display: flex; gap: 1.9rem; margin: 0; padding: 1.05rem 1.5rem;
     background: #3a4d28; border-radius: var(--r-md);
   }
-  .hero-stats dt { color: #c3cdb0; font-size: 0.74rem; margin: 0 0 0.15rem; }
+  .hero-stats dt { color: #c3cdb0; font-size: 0.8125rem; margin: 0 0 0.15rem; }
   .hero-stats dd { margin: 0; font-size: 1.45rem; font-weight: 700; color: #fbf7ed;
     font-variant-numeric: tabular-nums; white-space: nowrap; }
 
@@ -345,8 +350,8 @@ const namesItsRegion = (label: string, region?: string | null) => {
     border: 1px solid transparent; border-radius: 999px;
     text-decoration: none; line-height: 1.15;
   }
-  .chip .mo { font-size: 0.75rem; font-weight: 700; }
-  .chip .hi { font-size: 0.66rem; opacity: 0.8; font-variant-numeric: tabular-nums; }
+  .chip .mo { font-size: 0.8125rem; font-weight: 700; }
+  .chip .hi { font-size: 0.8125rem; opacity: 0.8; font-variant-numeric: tabular-nums; }
   .chip:hover, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   /* The month you are on is not a link to itself. A ring, because on a row of
      twelve filled pills a colour change alone would just read as another band. */
@@ -393,7 +398,7 @@ const namesItsRegion = (label: string, region?: string | null) => {
      written for; inside this two-column card it would push itself off-centre. */
   .wtg-plan :global(.wtg-email) { margin-top: 0; }
 
-  .disclosure { margin: 1.8rem 0 0; color: var(--muted); font-size: 0.8rem; }
+  .disclosure { margin: 1.8rem 0 0; color: var(--muted); font-size: 0.8125rem; }
 
   @media (max-width: 56rem) {
     .wtg-hero { grid-template-columns: minmax(0, 1fr); padding: 1.5rem 1.3rem; }
@@ -420,5 +425,5 @@ const namesItsRegion = (label: string, region?: string | null) => {
     .chip.is-cur { outline-color: #f2ece1; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .hero-stats dt, .chip .hi { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .hero-stats dt, .chip .hi { font-size: 0.8125rem; } }
 </style>

@@ -68,13 +68,14 @@ const onChecklistPage = Astro.url.pathname.includes('/free/trip-checklist');
     display: inline-flex; align-items: center; justify-content: center;
   }
   .nlp-title { font-family: var(--font-display); font-size: 1.12rem; font-weight: 550; margin: 0 1.2rem 0.4rem 0; }
+  .nlp-title :global(svg), .nlp-title :global(img) { margin-right: 0.3rem; }
   .nlp-dek { font-size: 0.9rem; color: var(--muted); line-height: 1.5; margin: 0 0 0.8rem; }
   .nlp-form { display: flex; flex-direction: column; gap: 0.55rem; }
   .nlp-form input[type='email'] {
     border: 1px solid var(--line); border-radius: var(--r-sm, 8px);
     padding: 0.6rem 0.8rem; font-size: 1rem; /* 16px floor — below it iOS Safari zooms in on focus and never zooms back */ background: var(--bg, #fff); color: inherit;
   }
-  .nlp-cta { width: 100%; }
+  .nlp-cta { width: 100%; justify-content: center; }
   .nlp-note { font-size: 0.88rem; margin: 0.5rem 0 0; }
   .nlp-note.ok { color: var(--accent); }
   .nlp-decline {

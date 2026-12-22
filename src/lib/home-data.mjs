@@ -20,6 +20,9 @@ const isWeekend = (t) => { const d = new Date(t).getUTCDay(); return d === 0 || 
 // real holiday inside it.
 const FILLER = /alternative|observed|substitut|preceding|second day|day off|bridge/i;
 
+// The statute's word for the day, which nobody uses when planning a trip.
+const EVERYDAY_NAME = { '기독탄신일': '크리스마스' };
+
 /**
  * Runs of days off that contain at least one public holiday: the holiday dates
  * plus the weekends they touch. "Hangul Day on a Friday" is a three-day weekend
@@ -57,7 +60,7 @@ export function longWeekends(holidays, { fromISO, minDays = 3, limit = 6 } = {})
     const days = Math.round((e - s) / DAY) + 1;
     if (days < minDays || iso(e) < fromISO) continue;
     const main = hols.find((h) => !FILLER.test(h.name)) ?? hols[0];
-    out.push({ start: iso(s), end: iso(e), days, name: main.name, localName: main.localName || main.name });
+    out.push({ start: iso(s), end: iso(e), days, name: main.name, localName: EVERYDAY_NAME[main.localName] || main.localName || main.name });
   }
   return out.slice(0, limit);
 }

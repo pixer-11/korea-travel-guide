@@ -698,7 +698,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
     display: inline-block; align-self: start; justify-self: start;
     padding: .15rem .6rem; border-radius: var(--r-pill);
     background: var(--ev-sand); color: var(--ink-soft);
-    font-size: .75rem; font-weight: 600; letter-spacing: .02em; white-space: nowrap;
+    font-size: 0.8125rem; font-weight: 600; letter-spacing: .02em; white-space: nowrap;
   }
   .ev-tag--concerts { background: var(--ev-peach); color: var(--accent-text); }
   .ev-tag--sports { background: var(--ev-leaf); color: var(--pine); }
@@ -727,7 +727,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
   .ev-bar { display: block; height: 5px; border-radius: var(--r-pill); background: var(--ev-sand); overflow: hidden; margin-top: auto; }
   .ev-end-card .ev-bar { margin-top: .5rem; }
   .ev-bar-fill { display: block; height: 100%; background: var(--ev-rust); border-radius: inherit; }
-  .ev-left { font-size: .8rem; font-weight: 700; color: var(--ev-rust); }
+  .ev-left { font-size: 0.8125rem; font-weight: 700; color: var(--ev-rust); }
   @media (max-width: 959px) { .ev-end-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 559px) {
     /* One swipeable row on a phone, so the month lists are not pushed a
@@ -755,7 +755,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
   .ev-fold[open] > summary .ev-less-t { display: inline; }
   .ev-fold[open] > summary::after { content: ' ↑'; }
   .ev-fold > .ev-rows { margin-top: .5rem; }
-  .ev-badge--now .ev-badge-day { font-size: .8rem; color: var(--ev-rust); }
+  .ev-badge--now .ev-badge-day { font-size: 0.8125rem; color: var(--ev-rust); }
 
   /* Filters: month tabs, category chips */
   .ev-filters { padding: .5rem 0 .25rem; position: relative; }
@@ -796,7 +796,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
     width: 3rem; min-height: 3rem; border-radius: 50%;
     background: var(--ev-sand); color: var(--ink); line-height: 1.05;
   }
-  .ev-badge-top { font-size: .68rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .ev-badge-top { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
   .ev-badge-day { font-size: 1.2rem; font-weight: 800; font-family: var(--font-display); }
   /* A small photo of the guide (픽서님 10-08). No photo, the brand pin on a sand
      tile of the same size — the rows stay aligned and nothing pretends to be the event. */
@@ -843,5 +843,5 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
   .past-events > .ev-rows { margin-top: 1rem; }
   [hidden] { display: none !important; }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .ev-badge-top, .ev-chip-n { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .ev-badge-top, .ev-chip-n { font-size: 0.8125rem; } }
 </style>

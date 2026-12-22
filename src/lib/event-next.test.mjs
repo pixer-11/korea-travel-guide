@@ -77,3 +77,23 @@ test('month-only dates', () => {
   assert.equal(isMonthOnly(d('2026-11-01', '2026-12-31')), false);
   assert.equal(isMonthOnly(ev('x', 'x', new Date('2026-12-01T00:00:00Z'), new Date('2026-12-31T00:00:00Z')).data), true);
 });
+
+test('a guide to an event still ahead offers the next one on the same calendar, after it ends', async () => {
+  const { followingEvent } = await import('./event-next.mjs');
+  const wtt = ev('wtt-shanghai', 'WTT Champions Shanghai', '2027-01-19', '2027-01-24');
+  const posts = [wtt,
+    ev('same-week', 'WTT Youth Contender', '2027-01-20', '2027-01-22'),      // overlaps: not "after"
+    ev('month', 'WTT Contender Somewhere', '2027-02-01', '2027-02-28'),      // no real date yet
+    ev('smash', 'Singapore Smash (Table Tennis)', '2027-02-20', '2027-03-01'),
+    ev('singer', 'A Folk Singer in Shanghai', '2027-02-01', '2027-02-01')];
+  assert.equal(followingEvent(wtt, posts, '2026-12-22')?.post.id, 'smash');
+  assert.equal(followingEvent(wtt, posts.slice(0, 3), '2026-12-22'), null, 'a month-only guide is not worth the swap');
+  assert.equal(followingEvent(posts[4], posts, '2026-12-22'), null, 'no performer, no kind: the city pick stays');
+  // stored as one day, but the guide only ever says "in February 2027"
+  const vague = { ...ev('vague', 'WTT Star Contender', '2027-02-01', '2027-02-01'), body: 'It returns in February 2027.' };
+  assert.equal(followingEvent(wtt, [wtt, vague], '2026-12-22'), null);
+  // the same performer without a date does not hide the dated event of the kind
+  const a = ev('a', 'WTT Champions Macao', '2027-01-10', '2027-01-11', { eventPerformer: { name: 'X' } });
+  const undated = ev('b', 'X live', '2027-02-01', '2027-02-28', { eventPerformer: { name: 'X' } });
+  assert.equal(followingEvent(a, [a, undated, posts[3]], '2026-12-22')?.post.id, 'smash');
+});

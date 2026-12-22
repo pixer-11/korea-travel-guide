@@ -113,7 +113,7 @@ const alternates = localized
 import ogMirror from '../../data/og-mirror.json';
 import adsData from '../../data/ads.json';
 import siteVerification from '../../data/site-verification.json';
-import { adsEnabled, adsenseLoaderSrc } from '../lib/ads.mjs';
+import { adsAllowedOn, adsEnabled, adsenseLoaderSrc } from '../lib/ads.mjs';
 import googleNoindexConfig from '../../data/google-noindex-translations.json';
 import { googleOnlyNoindex } from '../lib/google-noindex.mjs';
 // Owner trial 2026-12-17: Google alone is told not to index ko/ja/es/zh pages
@@ -247,12 +247,12 @@ const orgLd = {
       <>
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&display=swap"
           media="print"
           onload="this.media='all'"
         />
         <noscript>
-          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700;800&display=swap" />
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&display=swap" />
         </noscript>
       </>
     )}
@@ -260,12 +260,12 @@ const orgLd = {
       <>
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&display=swap"
           media="print"
           onload="this.media='all'"
         />
         <noscript>
-          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700;800&display=swap" />
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700&display=swap" />
         </noscript>
       </>
     )}
@@ -359,11 +359,12 @@ const orgLd = {
 
     <!-- Ad network loader (data/ads.json, src/lib/ads.mjs). Renders nothing
          until a publisher id is set there; then AdSense Auto ads on every
-         indexable page, never on noindex pages or the 404. async, so it never
+         indexable page, never on noindex pages, the 404, or policy and form
+         pages (adsAllowedOn). async, so it never
          blocks. Consent defaults above are unchanged: ad storage stays denied,
          so ads serve non-personalised until the owner revisits the privacy
          policy together with that default. -->
-    {!noAnalytics && !noindex && !isNotFound && adsEnabled(adsData) && (
+    {!noAnalytics && !noindex && !isNotFound && adsAllowedOn(Astro.url.pathname) && adsEnabled(adsData) && (
       <script is:inline async src={adsenseLoaderSrc(adsData)} crossorigin="anonymous"></script>
     )}
 

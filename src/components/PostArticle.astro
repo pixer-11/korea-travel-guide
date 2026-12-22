@@ -6,7 +6,8 @@ import {
   postsInCountry, postsInRegion, cityPostsSorted,
   translatedTitles, translationsOf, itinerariesCiting, linkTargetsFor, livePosts,
 } from '../lib/post-index.mjs';
-import { nextEventFor } from '../lib/event-next.mjs';
+import { followingEvent, nextEventFor } from '../lib/event-next.mjs';
+import { chinaMap, mapPoint } from '../lib/china-maps.mjs';
 import { cityHeroForDay } from '../lib/dest-hub.mjs';
 import { heroWidth } from '../lib/ogPhoto.mjs';
 import { regionCoverUrl } from '../lib/repImage';
@@ -42,7 +43,8 @@ import { tileMosaic, zoomFor, TILE_ATTRIBUTION } from '../lib/osmTile.mjs';
 import { stripPlusCode } from '../lib/address.mjs';
 import { linkMentions } from '../lib/body-links.mjs';
 import { tripHoursAndQuiet, tripExtra } from '../lib/tripSave';
-import { shortPlaceLabel } from '../lib/placeLabel.mjs';
+import { cardPlaceLabel, shortPlaceLabel } from '../lib/placeLabel.mjs';
+import { headlineWords } from '../lib/word-breaks.mjs';
 import ogMirror from '../../data/og-mirror.json';
 import { klookCityDest } from '../lib/klookCities';
 import { tiqetsCityUrl, tiqetsVenueUrl } from '../lib/tiqets-link.mjs';
@@ -112,6 +114,7 @@ const tocItems = [...renderedHtml.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h
 const showToc = tocItems.length >= 4;
 const tr = translation?.data;
 const title = tr?.title ?? post.data.title;
+const h1Words = headlineWords(title, lang);
 // "Our editor has traveled this country" under the byline (픽서님 chose option
 // A, 2026-09-30). Country level only — it never claims this venue. Skipped on
 // the Korean page of a Korean guide: a Korean editor saying "대한민국은 제가
@@ -248,7 +251,7 @@ const tiqetsVenue = ticketable ? tiqetsVenueUrl({ postId: post.id, lang, subId: 
 const venueSearchable = d.category === 'attraction' && !!p?.name && !tiqetsTop && (p?.userRatingsTotal ?? 0) >= 5000;
 const venueTickets = !!tiqetsVenue || venueSearchable;
 const klookPlace = tiqetsVenue ?? (venueSearchable
-  ? `/go/klook?to=${encodeURIComponent(`https://www.klook.com/${klookLocale(lang)}/search/?query=${p!.name}`)}`
+  ? `/go/klook?to=${encodeURIComponent(`https://www.klook.com/${klookLocale(lang)}/search/?query=${encodeURIComponent(p!.name)}`)}`
   : klookTop);
 
 // Currency-neutral relative price scale (like Google Maps' $–$$$$ worldwide).
@@ -267,7 +270,8 @@ const updated = d.updatedDate && d.updatedDate.getTime() > d.pubDate.getTime() ?
 // CSS pin, the whole thing a link to Google Maps. Pages that outrank ours
 // show a map; an iframe on every guide would cost LCP/INP (2026-08-23).
 // Zoom is per-country: Korean tiles are placeholders above z13 (see zoomFor).
-const mapMosaic = p && Number.isFinite(p.lat) && Number.isFinite(p.lng) ? tileMosaic(p.lat, p.lng, { z: zoomFor(country) }) : null;
+const mapAt = p && Number.isFinite(p.lat) && Number.isFinite(p.lng) ? mapPoint(country, p.lat, p.lng) : null;
+const mapMosaic = mapAt ? tileMosaic(mapAt.lat, mapAt.lng, { z: zoomFor(country) }) : null;
 // Shown address = Google's minus a leading plus code (lib/address.mjs).
 const shownAddress = p ? stripPlusCode(p.address) : '';
 // Seven identical "Open 24 hours" lines (138 guides, mostly parks, beaches,
@@ -282,7 +286,12 @@ const hoursAllDay = Array.isArray(p?.openingHours) && p.openingHours.length === 
 // held at is what they want to find; without one, the city alone (2026-12-13).
 const mapsQueryParts = d.category === 'event' && !p?.name
   ? [d.eventVenue, d.region, country]
-  : [p?.name, (d.tags && d.tags[1]) || d.category, d.region, country];
+  : p?.name
+    ? [p.name, (d.tags && d.tags[1]) || d.category, d.region, country]
+    // No Places record (183 guides, mostly new openings): the guide's own title
+    // names the place. The tag sent "new & trending Madrid Spain" to Google
+    // Maps from the Mache guide (2026-12-22).
+    : [shortPlaceLabel(post.data.title, defaultLang), d.region, country];
 const mapsSearchUrl =`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([...new Set(mapsQueryParts.filter(Boolean))].join(' '))}`;
 
 // Strip non-Latin scripts from the Google Places name (e.g. Arabic
@@ -371,8 +380,13 @@ const isEvent = d.category === 'event';
 const venueTz = p ? venueTimeZone(country, d.region) : null;
 const priceLabel = typeof p?.priceLevel === 'number' ? priceLabels[p.priceLevel] : null;
 // Maps: the listing when we have it, otherwise a search (nofollow, as before).
-const mapsHref = p?.googleMapsUrl || (d.region ? mapsSearchUrl : null);
-const mapsIsSearch = !p?.googleMapsUrl;
+// The zh page of a mainland-China guide opens a Chinese map: Google Maps is
+// blocked there, and China's events are what most zh readers come for (2026-12-22).
+const inChina = lang === 'zh' && country === 'China';
+const cnMap = inChina ? chinaMap({ lat: p?.lat, lng: p?.lng, name: p?.name, venue: d.eventVenue, city: regionLabel }) : null;
+const mapsHref = inChina ? cnMap?.href ?? null : p?.googleMapsUrl || (d.region ? mapsSearchUrl : null);
+const mapsIsSearch = inChina || !p?.googleMapsUrl;
+const mapsLabel = cnMap ? cnMap.label : mapsIsSearch ? t('post.exploreMaps') : t('post.openMaps');
 // "How to get there" in the sidebar only when the article already has that
 // section: 1,233 English guides carry "## Getting there". A translation's
 // heading ids are in its own language, so the section is found by POSITION —
@@ -466,7 +480,10 @@ const related = (await postsInCountry(thisCountry))
 // at the same heading boundary the gallery uses — but only when the best
 // neighbour is genuinely close (same city or a ≤120km day trip, score ≥60);
 // a same-country-but-800km "next read" mid-article would be noise.
-const midRelated = related[0] && related[0].score >= 60 ? related[0].r : null;
+const following = d.category === 'event' && !isEventPast(d)
+  ? followingEvent(post, await livePosts(), buildToday().toISOString().slice(0, 10))?.post ?? null
+  : null;
+const midRelated = following ?? (related[0] && related[0].score >= 60 ? related[0].r : null);
 const relatedPosts = related.map((x) => x.r);
 
 // More same-city guides beyond the 4 "Related" — strengthens the city cluster with
@@ -703,7 +720,7 @@ const noindexPost = isEventPast(d) && !isRecurringEvent;
 // so they are no longer rewritten into the past tense when it ends; the dated
 // notice at the top is what tells a late reader "this was October 3-4, 2026".
 const fmtEventRange = (start: any, end: any, monthOnly = false) => fmtEventLong(start, end, localeCodes[lang], monthOnly);
-const endedDates = isEventPast(d) && d.eventStartDate ? fmtEventRange(d.eventStartDate, d.eventEndDate) : '';
+const endedDates = isEventPast(d) && d.eventStartDate ? fmtEventRange(d.eventStartDate, d.eventEndDate, isMonthOnlyEvent(d.eventStartDate, d.eventEndDate, post.body)) : '';
 
 // When and where, above the fold (2026-11-08). The only date before the photo
 // was "Published November 5" — on a guide to a race next week that reads as
@@ -727,7 +744,7 @@ const nextEventLine = nextEvent
       href: postHref(nextEvent.post.id),
       text: t('post.nextEvent')
         .replace('{event}', shortPlaceLabel(postTitle(nextEvent.post), lang))
-        .replace('{dates}', fmtEventRange(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate)),
+        .replace('{dates}', () => fmtEventRange(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate, isMonthOnlyEvent(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate, nextEvent.post.body))),
     }
   : null;
 
@@ -738,6 +755,10 @@ const nextEventLine = nextEvent
 // every one of the 49 posts that carry both, and 13 posts have a ticket
 // page with no organizer site at all — those had no button before.
 const ticketHref = d.eventOffers?.url ?? d.eventOrganizer?.url ?? null;
+// "Tickets & official info" only where the link IS a ticket page. For 300
+// upcoming events it is the organizer's home page, and the button says so
+// (2026-12-22).
+const ticketLabel = d.eventOffers?.url ? t('post.officialTickets') : t('post.officialSite');
 // Free entry is a fact readers act on, and it was sitting in the data
 // unseen on 15 posts. Shown as a word, not a price — the currency in the
 // frontmatter exists only to make price 0 valid in schema.
@@ -827,7 +848,7 @@ const saveExtra = tripExtra(post);
         <span class="badge">{t(('cat.' + d.category) as any)}</span>
         <span>{regionLabel}</span>
       </div>
-      <h1>{title}</h1>
+      <h1 class:list={[{ 'h1-words': h1Words }]}>{h1Words ? h1Words.map((w: string) => <>{w}<wbr /></>) : title}</h1>
       {/* Editor line: who, when, and what the facts were checked against. The
           "verified" chip used to ride on the affiliate band under the photo. */}
       <p class="byline post-byline">
@@ -841,6 +862,9 @@ const saveExtra = tripExtra(post);
         ) : null}
       </p>
       {upcomingWhen && <p class="byline-event"><Emoji name="spiral-calendar" />{upcomingWhen}</p>}
+      {/* A finished event says so here too, before the photo and the answer —
+          the notice box comes after both (972 guides, 2026-12-22). */}
+      {isEvent && isEventPast(d) && <p class="byline-event byline-event--ended"><Emoji name="spiral-calendar" />{endedDates ? t('post.eventEndedDates').replace('{dates}', () => endedDates) : t('post.eventEnded')}</p>}
       {traveledLine && <p class="byline-traveled">{traveledLine}</p>}
       {/* The AI/data disclosure, collapsed, beside the byline it qualifies. */}
       <details class="disclosure-details">
@@ -848,7 +872,7 @@ const saveExtra = tripExtra(post);
         {/* An event's facts come from the organiser and the press, not Google
             Places (12-01: every event guide said "hours, ratings and location
             come from Google Places"). */}
-        <p>{t(isEvent ? 'post.disclosureBodyEvent' : 'post.disclosureBody')} <a href={localizePath('/about', lang)}>{t('post.editorialPolicy')}</a></p>
+        <p>{t(isEvent ? 'post.disclosureBodyEvent' : p ? 'post.disclosureBody' : 'post.disclosureBodyNoPlace')} <a href={localizePath('/about', lang)}>{t('post.editorialPolicy')}</a></p>
       </details>
       {/* Photoless posts still need a reachable save — the hero overlay below
           (the primary placement) only exists when there is a hero. */}
@@ -992,13 +1016,16 @@ const saveExtra = tripExtra(post);
           <p class="cta-month-link"><a href={wtgPastEventHref}>{wtgPastEventLabel} →</a></p>
         )}
       </div>
-    ) : (ticketHref || freeEntry || wtgMonthHref) ? (
+    ) : (ticketHref || freeEntry || wtgMonthHref || mapsHref) ? (
       <div class="book-cta">
-        <span class="book-cta-label">{t('post.planningTrip').replace('{region}', regionLabel)}{freeEntry && <>{' '}<span class="free-tag">{t('post.free')}</span></>}</span>
-        {ticketHref && (
+        <span class="book-cta-label">{upcomingWhen || t('post.planningTrip').replace('{region}', regionLabel)}{freeEntry && <>{' '}<span class="free-tag">{t('post.free')}</span></>}</span>
+        {(ticketHref || mapsHref) && (
           <div class="book-cta-btns">
             {/* Plain rel — the organizer's ticket page is not an affiliate. */}
-            <a class="book-btn book-btn-primary" href={ticketHref} target="_blank" rel="noopener"><Emoji name="admission-tickets" /> {t('post.officialTickets')}</a>
+            {ticketHref && <a class="book-btn book-btn-primary" href={ticketHref} target="_blank" rel="noopener"><Emoji name={d.eventOffers?.url ? 'admission-tickets' : 'globe-showing-asia-australia'} /> {ticketLabel}</a>}
+            {/* It stood alone in a card of its own between the answer and the
+                article (2026-12-22). Events with a Places entry keep the map. */}
+            {mapsHref && !p && <a class="book-btn" href={mapsHref} target="_blank" rel="noopener nofollow"><Emoji name="round-pushpin" /> {mapsLabel}</a>}
           </div>
         )}
         {wtgMonthHref && (
@@ -1017,8 +1044,9 @@ const saveExtra = tripExtra(post);
       hoursAllDay={hoursAllDay}
       timeZone={venueTz}
       showStatus={!isEvent}
-      mapsHref={mapsHref}
+      mapsHref={isEvent && !isEventPast(d) && !p ? null : mapsHref}
       mapsIsSearch={mapsIsSearch}
+      mapsLabel={mapsLabel}
       mapMosaic={mapMosaic}
       gettingThereId={gettingThereId}
       tocItems={showToc ? tocItems : []}
@@ -1048,6 +1076,16 @@ const saveExtra = tripExtra(post);
     </PostSidebar>
 
     <div class="post-body">
+    {/* The contents list on a phone: one folded line, so the ticket and
+        transport sections of a ten-screen guide are one tap away. The full
+        list in the side column pushed the first paragraph to 2,850px
+        (2026-09-24) — this one costs about 50px. Desktop keeps the side list. */}
+    {showToc && (
+      <details class="toc-fold">
+        <summary>{t('post.toc')}</summary>
+        <ol>{tocItems.map((h) => <li><a href={`#${h.id}`}>{h.label}</a></li>)}</ol>
+      </details>
+    )}
 
     <div class="prose">
       {proseParts ? (
@@ -1079,8 +1117,8 @@ const saveExtra = tripExtra(post);
           {midRelated && (
             <aside class="read-next">
               <span class="read-next-label">{t('post.readNext')}</span>
-              <a href={postHref(midRelated.id)}>{postTitle(midRelated)}</a>
-              <span class="rel-region">{localizePlace(midRelated.data.region, lang)}</span>
+              <a href={postHref(midRelated.id)}>{cardPlaceLabel(postTitle(midRelated), lang)}</a>
+              <span class="rel-region">{localizePlace(midRelated.data.region, lang)}{following && ` · ${fmtEventRange(following.data.eventStartDate, following.data.eventEndDate)}`}</span>
             </aside>
           )}
           <Fragment set:html={proseParts[1]} />
@@ -1139,12 +1177,15 @@ const saveExtra = tripExtra(post);
     {(relatedPosts.length > 0 || prevInCity || nextInCity || nearby.length > 0) && (
       <section class="related">
         <h2>{t('post.related')}</h2>
+        {/* The name alone: the card already shows the city, the rating and the
+            category, and four "…: Dates, Tickets & Venue (Dubai)" ran to nine
+            lines a card in Spanish (2026-12-22). */}
         {relatedPosts.length > 0 && (
           <div class="grid related-grid">
             {relatedPosts.slice(0, 4).map((r) => (
               <PostCard
                 href={postHref(r.id)}
-                title={postTitle(r)}
+                title={cardPlaceLabel(postTitle(r), lang)}
                 region={r.data.region}
                 category={r.data.category}
                 image={r.data.heroImage?.url}
@@ -1246,6 +1287,10 @@ const saveExtra = tripExtra(post);
       const bigger = (src: string) =>
         src.replace(/\/(\d{2,4})px-/, (m, w) => (Number(w) < 1920 ? '/1920px-' : m));
       document.querySelectorAll<HTMLImageElement>('.article-hero img, .gallery img').forEach((img) => {
+        // Reachable by keyboard too: Enter or Space opens it like a click.
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        img.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); img.click(); } });
         img.addEventListener('click', () => {
           // Foursquare has no /NNNpx- rung to raise: width1200 is what the page
           // shows, so the enlarged view goes back to the stored original.
@@ -1265,5 +1310,5 @@ const saveExtra = tripExtra(post);
     }
   </script>
 
-  <StickyBook city={d.region} country={d.country} place={venueSearchable ? p?.name : undefined} stayFirst={isEvent && !isEventPast(d)} />
+  <StickyBook city={d.region} country={d.country} place={venueSearchable ? p?.name : undefined} stayFirst={isEvent && !isEventPast(d)} venueHref={tiqetsVenue ? tiqetsVenueUrl({ postId: post.id, lang, subId: 'sticky_place' }) : null} ended={isEvent && isEventPast(d)} />
 </BaseLayout>

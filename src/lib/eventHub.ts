@@ -65,13 +65,7 @@ export function annualEndedThisYear(past: any[], today: Date, n = 4) {
     .slice(0, n);
 }
 
-/** Up to `max` characters of whole sentences (Latin and CJK stops). */
-export function firstSentences(text: string, max = 150) {
-  const parts = (text || '').match(/[^.!?。！？]+[.!?。！？]+(?:\s|$)|[^.!?。！？]+$/g) ?? [];
-  let out = '';
-  for (const part of parts) { if (out && (out + part).length > max) break; out += part; }
-  return out.trim();
-}
+export { firstSentences } from './first-sentences.mjs';
 
 /** Country hubs worth linking: ≥2 events (the hub's own build rule), most upcoming first. */
 export function countryLinksOf(all: any[], upcoming: any[], countries: { name: string; slug: string; iso2: string }[], today?: Date) {

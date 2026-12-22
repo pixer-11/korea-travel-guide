@@ -14,7 +14,15 @@
 //  (09-24 Firecrawl 확인: "Hong Kong hotels" → 호텔 5곳, klook.com/hotels/detail/…).
 //  날짜는 Klook 검색이 받지 않으므로 넘기지 않는다 — 날짜 붙은 검색이 필요해지면
 //  Trip.com(Travelpayouts, 5.5%·쿠키 30일) 연결 뒤 여기 한 곳만 바꾸면 된다.
+//
+//  2026-12-22: 클룩 도시 번호를 아는 도시는 검색 대신 그 도시의 호텔 페이지
+//  (/destination/c59-shanghai/3-hotel/)로 간다. 독자 언어의 도시 이름이 채워진
+//  날짜 칸·지도·별점 거르기가 있고, 목록이 전부 호텔이다. 실제 크롬에서 일곱
+//  도시(상하이·교토·바르셀로나·타슈켄트·낭트·경주·카디프)를 열어 확인. 날짜는
+//  여전히 넘길 수 없다. 번호를 모르는 도시와 나라 허브는 예전 검색 그대로.
 // ─────────────────────────────────────────────────────────────
+
+import { klookCityDest } from './klookCities.ts';
 
 /**
  * @param {object} opts
@@ -30,7 +38,8 @@ export function hotelUrl({ submarker, locale, place, country }) {
     // 나라 허브는 place 와 country 가 같다 — "Japan Japan hotels" 가 되지 않게.
     .filter((s, i, a) => a.findIndex((x) => x.toLowerCase() === s.toLowerCase()) === i);
   const query = `${parts.join(' ')} hotels`;
-  const to = `https://www.klook.com/${locale}/search/?query=${encodeURIComponent(query)}`;
+  const city = klookCityDest(String(place ?? '').trim(), locale, String(country ?? '').trim() || undefined);
+  const to = city.includes('/destination/') ? `${city}3-hotel/` : `https://www.klook.com/${locale}/search/?query=${encodeURIComponent(query)}`;
   const sub = `hotel_${String(submarker).toLowerCase().replace(/[^a-z0-9]+/g, '_')}`;
   return `/go/klook?to=${encodeURIComponent(to)}&sub_id=${sub}`;
 }

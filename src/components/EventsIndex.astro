@@ -80,6 +80,7 @@ const ogPhoto = pickOgPhoto([...all].sort((a, b) =>
     dek={e('dek', { n: '{n}', c: countries })} dekN={upcoming.length}
     stats={hubStats(upcoming, today)}
     icsHref="/events.ics"
+    links={[{ label: `${e('byCountryTitle')} ↓`, href: '#by-country' }]}
   />
 
   {upcoming.length === 0 && (

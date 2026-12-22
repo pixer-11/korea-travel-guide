@@ -618,7 +618,7 @@ const clientData = JSON.stringify({
   .ck-cal-nav { width: 2rem; height: 2rem; border-radius: 50%; border: 0; background: var(--ck-row); color: var(--ink); font-size: 1.2rem; line-height: 1; cursor: pointer; }
   .ck-cal-nav:hover { background: var(--ck-sand); }
   .ck-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: .15rem; }
-  .ck-cal-grid :global(.ck-cal-wd) { font-size: .72rem; font-weight: 700; color: var(--muted); text-align: center; padding: .2rem 0 .35rem; }
+  .ck-cal-grid :global(.ck-cal-wd) { font-size: 0.8125rem; font-weight: 700; color: var(--muted); text-align: center; padding: .2rem 0 .35rem; }
   .ck-cal-grid :global(button) { aspect-ratio: 1; border: 0; border-radius: 50%; background: transparent; color: var(--ink); font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }
   .ck-cal-grid :global(button:hover:not(:disabled)) { background: var(--ck-row); }
   .ck-cal-grid :global(button:disabled) { color: var(--muted); opacity: .45; cursor: default; }
@@ -641,11 +641,11 @@ const clientData = JSON.stringify({
   .ck-how > strong { font-size: .9rem; color: var(--ink); }
   .ck-how ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; flex: 1 1 26rem; }
   .ck-how li { display: flex; gap: .5rem; align-items: baseline; font-size: .9rem; color: var(--ink-soft); line-height: 1.5; }
-  .ck-how li span { flex: none; display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: var(--ck-row); color: var(--ink); font-size: .75rem; font-weight: 800; }
+  .ck-how li span { flex: none; display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: var(--ck-row); color: var(--ink); font-size: 0.8125rem; font-weight: 800; }
   .ck-how li.is-done span { background: #6f8a4c; color: #fff; }
   .ck-how li.is-done span::before { content: '✓'; }
   .ck-how li.is-done span { font-size: 0; }
-  .ck-how li.is-done span::before { font-size: .75rem; }
+  .ck-how li.is-done span::before { font-size: 0.8125rem; }
   .ck-shortcuts { background: var(--ck-night); color: var(--ck-on-dark); border-radius: 18px; padding: 1rem 1.2rem; }
   .ck-shortcuts strong { display: block; font-size: .95rem; margin-bottom: .6rem; }
   .ck-shortcut-list { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; }
@@ -664,7 +664,7 @@ const clientData = JSON.stringify({
   .ck-by.is-set.is-late { color: #b3261e; }
   :global(:root[data-theme='dark']) .ck-by.is-set.is-late { color: #ff8a80; }
   .ck-by.is-set { font-weight: 800; color: var(--ck-brown); padding: .05rem .5rem; border-radius: var(--r-pill); background: var(--ck-row); }
-  .ck-count { font-weight: 700; font-size: .78rem; padding: .1rem .55rem; border-radius: var(--r-pill); background: var(--ck-row); }
+  .ck-count { font-weight: 700; font-size: 0.8125rem; padding: .1rem .55rem; border-radius: var(--r-pill); background: var(--ck-row); }
   .ck-stage.is-done .ck-count { background: #d7e4c0; color: #2f4a1b; }
   .ck-items { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
   .ck-items > li { display: grid; gap: .25rem; }
@@ -714,5 +714,5 @@ const clientData = JSON.stringify({
     .ck-band a { text-decoration: none; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .ck-cal-grid :global(.ck-cal-wd) { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .ck-cal-grid :global(.ck-cal-wd) { font-size: 0.8125rem; } }
 </style>

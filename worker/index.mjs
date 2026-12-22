@@ -563,7 +563,7 @@ async function quarantineTarget(env, request, slug) {
 
 // ── router ───────────────────────────────────────────────────
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
     try {
       // Both spellings: the build's trailing-slash pass rewrites every in-page
@@ -575,18 +575,27 @@ export default {
       // wrangler.jsonc, env.OG_IMAGES is undefined and nothing links here
       // (BaseLayout only emits /og/ URLs for mirrored heroes).
       if (pathname.startsWith('/og/') && env.OG_IMAGES) {
+        // The nearest edge keeps a copy: a hero read from R2 took 0.42-0.58 s to
+        // its first byte against 0.19-0.23 s for /wall/ (2026-12-22). The names
+        // are content hashes, except social/*, which is not kept.
+        const edge = request.method === 'GET' && !pathname.startsWith('/og/social/') ? globalThis.caches?.default : null;
+        const key = edge ? new Request(new URL(pathname, request.url)) : null;
+        const kept = edge ? await edge.match(key).catch(() => null) : null;
+        if (kept) return kept;
         const obj = await env.OG_IMAGES.get(pathname.slice(4));
         if (!obj) return new Response('not found', { status: 404 });
         // By extension, not a constant: the bucket now also carries the daily
         // social-card JPEGs (social/*.jpg, 2026-08-27), and Meta's fetcher is
         // told "JPEG only" — serving JPEG bytes labeled image/webp is exactly
         // the kind of mismatch it rejects.
-        return new Response(obj.body, {
+        const image = new Response(obj.body, {
           headers: {
             'content-type': /\.jpe?g$/i.test(pathname) ? 'image/jpeg' : /\.png$/i.test(pathname) ? 'image/png' : 'image/webp',
             'cache-control': 'public, max-age=31536000, immutable',
           },
         });
+        if (edge && ctx?.waitUntil) ctx.waitUntil(edge.put(key, image.clone()).catch(() => {}));
+        return image;
       }
       if (pathname === '/go/klook' || pathname === '/go/klook/') return await handleKlookGo(request);
       if (pathname === '/preferences' || pathname === '/preferences/') return await handlePreferences(request, env);

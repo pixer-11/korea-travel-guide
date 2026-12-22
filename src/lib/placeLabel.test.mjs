@@ -124,3 +124,11 @@ test('장소가 앞에 있는 정상 제목은 건드리지 않는다 (역방향
   // 맛집 가이드는 도시 표시가 아니다
   assert.equal(unreverseGuideTitle('巴厘岛美食指南：SANA Uluwatu餐厅怎么吃', 'zh', regionNamesFor(['巴厘岛'])), null);
 });
+
+test('a card never shows the city where the title was turned round', async () => {
+  const { cardPlaceLabel } = await import('./placeLabel.mjs');
+  assert.equal(cardPlaceLabel('호찌민 여행 가이드: 야키우오 이시카와(Yakiuo Ishikawa)', 'ko'), '호찌민 여행 가이드: 야키우오 이시카와(Yakiuo Ishikawa)');
+  assert.equal(cardPlaceLabel('Guía de viaje: Mercado Central', 'es'), 'Guía de viaje: Mercado Central');
+  assert.equal(cardPlaceLabel('야키우오 이시카와: 호찌민 여행 가이드', 'ko'), '야키우오 이시카와');
+  assert.equal(cardPlaceLabel('WTT Champions Shanghai: Dates, Tickets & Venue (Shanghai)', 'en'), 'WTT Champions Shanghai');
+});

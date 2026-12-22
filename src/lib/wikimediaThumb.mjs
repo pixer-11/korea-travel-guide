@@ -52,8 +52,13 @@ export function wikimediaThumb(url, wantWidth) {
 /**
  * The URL an article <img> asks for: Wikimedia's 1280 rung, Foursquare's width1200.
  * The hero and the body gallery share it so the two cannot drift apart again.
- * Anything else — an R2 mirror, an original-file URL with no thumb segment — passes through.
+ * A Wikimedia ORIGINAL (no thumb segment; 457 gallery photos on 2026-12-22, some
+ * 2 MB) asks for the 1280 rung too. A file narrower than that answers 400, so this
+ * is only for an <img> that falls back to the stored URL — which these do.
+ * Anything else, such as an R2 mirror, passes through.
  */
 export function articlePhoto(url) {
+  const o = String(url ?? '').match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[a-z]+)\/([0-9a-f]\/[0-9a-f]{2})\/([^/?#]+\.(?:jpe?g|png|webp))$/i);
+  if (o) return `${o[1]}/thumb/${o[2]}/${o[3]}/1280px-${o[3]}`;
   return wikimediaThumb(url, 1280).replace(/(fastly\.4sqi\.net\/img\/general\/)original\//, '$1width1200/');
 }

@@ -93,6 +93,8 @@ const LEGEND = [
   { band: 'fair', label: t('wtg.idxFair') },
   { band: 'harsh', label: t('wtg.idxHarsh') },
 ];
+// The colour said it and nothing else did (2026-12-22).
+const verdictOf = (band: string) => LEGEND.find((l) => l.band === band)?.label ?? '';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -153,10 +155,11 @@ const jsonLd = {
                 <a
                   href={path(c.slug, m)}
                   class={`chip b-${x?.band ?? 'none'}`}
-                  title={`${localizePlace(c.country, lang)} · ${monthName(m)}`}
+                  title={`${localizePlace(c.country, lang)} · ${monthName(m)}${x && verdictOf(x.band) ? ` · ${verdictOf(x.band)}` : ''}`}
                 >
                   <span class="mo">{monthShort(m)}</span>
                   {x && <span class="hi">{x.hi}°</span>}
+                  {x && verdictOf(x.band) && <span class="sr-only">{verdictOf(x.band)}</span>}
                 </a>
               </li>
             );
@@ -179,7 +182,9 @@ const jsonLd = {
 </BaseLayout>
 
 <style>
-  .wtgi { max-width: var(--wrap); margin: 0 auto; padding: 2rem 1rem 0; }
+  /* --wrap was never defined, so the page ran edge to edge while the logo sat
+     168px further in (2026-12-22). Same box as .wrap. */
+  .wtgi { max-width: var(--max); margin: 0 auto; padding: 2rem 1.5rem 0; }
   .wtgi-head h1 { margin: 0 0 0.5rem; }
   .dek { color: var(--muted); margin: 0 0 0.6rem; }
   .how { color: var(--ink-soft); margin: 0 0 1rem; font-size: 0.92rem; max-width: 54rem; }
@@ -206,7 +211,7 @@ const jsonLd = {
   .who-text { min-width: 0; }
   .wtgi-photo { flex: none; width: 96px; height: 64px; border-radius: 14px; object-fit: cover; background: var(--surface-2); }
   .wtgi-photo.no-photo { display: block; background: linear-gradient(135deg, var(--surface-2), #dfe8ce); }
-  .meta { margin: 0.15rem 0 0; font-size: 0.76rem; color: var(--muted); }
+  .meta { margin: 0.15rem 0 0; font-size: 0.875rem; color: var(--muted); }
   .meta .sep { margin: 0 0.3rem; }
 
   .months { list-style: none; margin: 0; padding: 0;
@@ -218,8 +223,8 @@ const jsonLd = {
     border: 1px solid transparent; border-radius: 999px;
     text-decoration: none; line-height: 1.15;
   }
-  .chip .mo { font-size: 0.74rem; font-weight: 700; }
-  .chip .hi { font-size: 0.66rem; font-variant-numeric: tabular-nums; }
+  .chip .mo { font-size: 0.8125rem; font-weight: 700; }
+  .chip .hi { font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
   .chip:hover, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
   /* Earth palette, shared with the month page (see WhenToGoPage.astro) so the
@@ -231,13 +236,13 @@ const jsonLd = {
   .b-harsh { background: #7b451d; color: #f6e7d7; border-color: #663810; }
   .b-none  { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
 
-  .best { margin: 0; text-align: right; font-size: 0.7rem; color: var(--muted); white-space: nowrap; }
+  .best { margin: 0; text-align: right; font-size: 0.875rem; color: var(--muted); white-space: nowrap; }
   .best-k { display: block; letter-spacing: 0.02em; }
   .best a { color: #5f7040; font-weight: 800; text-decoration: none;
     font-size: 1.05rem; line-height: 1.3; }
   .best a:hover { text-decoration: underline; }
 
-  .disclosure { margin-top: 2rem; color: var(--muted); font-size: 0.8rem; }
+  .disclosure { margin-top: 2rem; color: var(--muted); font-size: 0.8125rem; }
 
   @media (max-width: 46rem) {
     .wtgi-row { grid-template-columns: minmax(0, 1fr) auto; padding: 0.85rem 0.9rem; }
@@ -262,5 +267,5 @@ const jsonLd = {
     .best a { color: #b7c98f; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .chip .mo, .chip .hi, .best { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .chip .mo, .chip .hi, .best { font-size: 0.8125rem; } }
 </style>

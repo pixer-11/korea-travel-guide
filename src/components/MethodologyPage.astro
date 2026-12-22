@@ -307,7 +307,7 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
   .mt { max-width: var(--max); margin: 0 auto; padding: 18px 20px 64px; display: grid; gap: 28px; --mt-forest: #26301f; --mt-brown: #7a3b1d; --mt-peach: #f6dccb; --mt-cream: #fbf3e8; --mt-sand: #efe4d3; --mt-green: #e3ecd9; --mt-on-green: #34502a; }
   @media (prefers-color-scheme: dark) { .mt { --mt-peach: #3a2a20; --mt-cream: #221d17; --mt-sand: #2a241c; --mt-green: #2b3524; --mt-on-green: #d6e8c4; } }
   .mt :is(div, section, aside, nav) { min-width: 0; }
-  .mt-pill { display: inline-block; font-size: .78rem; font-weight: 600; padding: 4px 12px; border-radius: var(--r-pill); background: var(--mt-green); color: var(--mt-on-green); }
+  .mt-pill { display: inline-block; font-size: 0.8125rem; font-weight: 600; padding: 4px 12px; border-radius: var(--r-pill); background: var(--mt-green); color: var(--mt-on-green); }
   .mt-btn { display: inline-flex; gap: 6px; align-items: center; padding: 10px 16px; border-radius: var(--r-pill); font: inherit; font-weight: 600; text-decoration: none; border: 1px solid transparent; cursor: pointer; }
   .mt-btn-cta { background: var(--cta); color: #fff !important; }
   .mt-btn-ghost { background: var(--surface); border-color: var(--line-strong); color: var(--ink) !important; }
@@ -317,22 +317,22 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
   .mt-hero h1 span, .mt-hero h1 em { display: block; }
   .mt-hero h1 em { font-style: normal; color: var(--cta); }
   .mt-dek :global(p) { color: var(--ink-soft); line-height: 1.7; margin: 0; }
-  .mt-upd { margin: 10px 0 0; font-size: .8rem; color: var(--muted); }
+  .mt-upd { margin: 10px 0 0; font-size: 0.8125rem; color: var(--muted); }
   .mt-ctas { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
   .mt-glance { background: var(--mt-forest); color: #fbf3e8; border-radius: var(--r-lg); padding: 20px; position: relative; overflow: hidden; }
   .mt-glance::after { content: ''; position: absolute; width: 200px; height: 200px; border-radius: 50%; background: rgba(255,255,255,.05); right: -50px; top: -70px; }
-  .mt-glance > p { margin: 0 0 10px; font-size: .8rem; opacity: .85; position: relative; }
+  .mt-glance > p { margin: 0 0 10px; font-size: 0.8125rem; opacity: .85; position: relative; }
   .mt-glance ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; position: relative; z-index: 1; } /* an auto column let the one-line pill push rows past the card, which clips them */
   .mt-glance a { display: flex; gap: 10px; align-items: center; background: rgba(255,255,255,.08); border-radius: 16px; padding: 9px 12px; text-decoration: none; color: inherit; }
   .mt-glance a:hover { background: rgba(255,255,255,.14); }
   .mt-glance i { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.12); display: grid; place-items: center; flex: none; }
   .mt-glance span { flex: 1; min-width: 0; display: grid; }
   .mt-glance b { font-size: .92rem; }
-  .mt-glance small { font-size: .74rem; opacity: .75; }
-  .mt-glance em { font-style: normal; font-size: .72rem; font-weight: 700; background: var(--mt-green); color: var(--mt-on-green); padding: 3px 9px; border-radius: var(--r-pill); white-space: nowrap; }
+  .mt-glance small { font-size: 0.8125rem; opacity: .75; }
+  .mt-glance em { font-style: normal; font-size: 0.8125rem; font-weight: 700; background: var(--mt-green); color: var(--mt-on-green); padding: 3px 9px; border-radius: var(--r-pill); white-space: nowrap; }
   .mt-grid { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 28px; align-items: start; }
   .mt-toc { position: sticky; top: 80px; }
-  .mt-toc p { margin: 0 0 8px; font-size: .78rem; color: var(--muted); }
+  .mt-toc p { margin: 0 0 8px; font-size: 0.8125rem; color: var(--muted); }
   .mt-toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
   .mt-toc a { display: block; font-size: .86rem; color: var(--ink-soft); text-decoration: none; padding: 6px 12px; border-radius: 12px; }
   .mt-toc a::before { content: '•'; margin-right: 8px; color: var(--line-strong); }
@@ -348,7 +348,7 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
   .mt-fit { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px 20px; display: grid; gap: 10px; }
   .mt-fit-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: start; }
   .mt-fit-head b { display: block; font-size: .98rem; }
-  .mt-fit-head small { font-size: .78rem; color: var(--muted); }
+  .mt-fit-head small { font-size: 0.8125rem; color: var(--muted); }
   .mt-seg { display: inline-flex; background: var(--mt-sand); border-radius: var(--r-pill); padding: 3px; }
   .mt-seg button { font: inherit; font-size: .84rem; border: 0; background: none; color: var(--ink); padding: 6px 12px; border-radius: var(--r-pill); cursor: pointer; }
   .mt-seg button.is-on { background: var(--mt-forest); color: #fff; }
@@ -357,14 +357,14 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
   .c-q { background: #8fa77a; } .c-m { background: #ddd3c3; } .c-b { background: #b8632f; }
   .c-x { background: repeating-linear-gradient(45deg, #e8dccb 0 4px, #f6efe4 4px 8px); }
   .mt-cells i.is-pick { outline: 2.5px solid var(--ink); outline-offset: 2px; }
-  .mt-axis { display: flex; justify-content: space-between; font-size: .7rem; color: var(--muted); }
+  .mt-axis { display: flex; justify-content: space-between; font-size: 0.8125rem; color: var(--muted); }
   .mt-shown { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: var(--mt-cream); border-radius: var(--r-pill); padding: 10px 16px; }
   .mt-shown > span { font-size: .82rem; color: var(--muted); }
   .mt-shown b { font-family: var(--font-display); font-size: 1.3rem; }
-  .mt-shown em { font-style: normal; font-size: .78rem; font-weight: 700; display: inline-flex; gap: 5px; align-items: center; padding: 3px 10px; border-radius: var(--r-pill); }
+  .mt-shown em { font-style: normal; font-size: 0.8125rem; font-weight: 700; display: inline-flex; gap: 5px; align-items: center; padding: 3px 10px; border-radius: var(--r-pill); }
   .mt-shown em.is-ok { background: var(--mt-green); color: var(--mt-on-green); } .mt-shown em.is-bad { background: #f8ddd9; color: #8c2a22; }
   @media (prefers-color-scheme: dark) { .mt-shown em.is-bad { background: #4a2420; color: #f6c9c2; } }
-  .mt-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; font-size: .76rem; color: var(--muted); }
+  .mt-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; font-size: 0.8125rem; color: var(--muted); }
   .mt-legend span { display: inline-flex; gap: 6px; align-items: center; }
   .mt-legend i { width: 20px; height: 9px; }
   .mt-rules :global(ul) { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -378,8 +378,8 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
   .mt-photo-row { display: grid; grid-template-columns: 1fr 240px; gap: 20px; align-items: start; }
   .mt-photo { position: relative; display: block; border-radius: 999px 999px 22px 22px; overflow: hidden; text-decoration: none; }
   .mt-photo img { width: 100%; height: 300px; object-fit: cover; display: block; }
-  .mt-photo span { position: absolute; left: 10px; right: 10px; bottom: 30px; background: rgba(255,253,249,.94); color: #201c17; font-size: .76rem; font-weight: 700; text-align: center; padding: 6px 10px; border-radius: var(--r-pill); }
-  .mt-photo small { position: absolute; left: 0; right: 0; bottom: 0; font-size: .62rem; color: #fff; background: rgba(15,12,9,.65); padding: 4px 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mt-photo span { position: absolute; left: 10px; right: 10px; bottom: 30px; background: rgba(255,253,249,.94); color: #201c17; font-size: 0.8125rem; font-weight: 700; text-align: center; padding: 6px 10px; border-radius: var(--r-pill); }
+  .mt-photo small { position: absolute; left: 0; right: 0; bottom: 0; font-size: 0.8125rem; color: #fff; background: rgba(15,12,9,.65); padding: 4px 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .mt-editor { grid-template-columns: auto 1fr auto; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 18px 20px; }
   .mt-editor h2 { font-size: 1.15rem; }
   .mt-editor .prose :global(p) { margin: 4px 0 0; }
@@ -387,16 +387,16 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
   .mt-cite { background: var(--mt-green); border-radius: var(--r-lg); padding: 22px; }
   .mt-cite h2 i { background: var(--mt-cream); }
   .mt-tool { background: var(--mt-cream); border-radius: var(--r-lg); padding: 16px; display: grid; gap: 10px; }
-  .mt-tool label span { display: block; font-size: .8rem; color: var(--muted); margin-bottom: 6px; }
+  .mt-tool label span { display: block; font-size: 0.8125rem; color: var(--muted); margin-bottom: 6px; }
   .mt-tool input { width: 100%; box-sizing: border-box; font: inherit; font-size: .88rem; padding: 9px 14px; border-radius: var(--r-pill); border: 1px solid var(--line-strong); background: var(--mt-sand); color: var(--ink); }
   .mt-tool-row { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
   .mt-tool output { display: block; background: var(--surface); border-radius: 14px; padding: 12px 14px; font-size: .88rem; word-break: break-all; }
-  .mt-tool.is-html output { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .8rem; }
+  .mt-tool.is-html output { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.8125rem; }
   .mt-press { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin: 0; font-size: .88rem; }
   .mt-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
   .mt-more a { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 14px 18px; text-decoration: none; display: grid; gap: 2px; }
   .mt-more b { font-size: .95rem; }
-  .mt-more span { font-size: .8rem; color: var(--muted); }
+  .mt-more span { font-size: 0.8125rem; color: var(--muted); }
   @media (max-width: 900px) {
     .mt-hero, .mt-grid { grid-template-columns: minmax(0, 1fr); }
     .mt-toc { display: none; }
@@ -411,7 +411,7 @@ const pageAbs = (p: string) => new URL(localizePath(p, lang), Astro.site ?? 'htt
     .mt-cells i { height: 24px; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .mt-glance small, .mt-glance em, .mt-axis, .mt-photo small { font-size: 0.78rem; } .mt-photo small { white-space: normal; } } /* at 12px the one-line credit would cut off its licence */
+  @media (max-width: 760px) { .mt-glance small, .mt-glance em, .mt-axis, .mt-photo small { font-size: 0.8125rem; } .mt-photo small { white-space: normal; } } /* at 12px the one-line credit would cut off its licence */
   /* A pill that no longer fits beside its text takes its own line, right-aligned; some Spanish ones are longer than the row. */
   @media (max-width: 760px) { .mt-glance a { flex-wrap: wrap; row-gap: 6px; } .mt-glance span { flex-basis: 8.5rem; } .mt-glance em { margin-left: auto; white-space: normal; } }
 </style>

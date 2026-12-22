@@ -12,6 +12,7 @@ import { siteHref } from '../lib/urls.mjs';
 // A translation is optional and never blocks the build: missing fields fall
 // back to the English source, per stop.
 import { getCollection } from 'astro:content';
+import { translatedEntries } from '../lib/post-index.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ItineraryEmailBox from './ItineraryEmailBox.astro';
 import ItineraryGuideCard from './ItineraryGuideCard.astro';
@@ -92,7 +93,7 @@ function resolveStop(slug: string) {
 const sameLangPosts =
   lang === 'en'
     ? new Map<string, any>()
-    : new Map((await getCollection('postI18n', ({ data }) => data.lang === lang)).map((e) => [e.data.slug, e]));
+    : await translatedEntries(lang);
 const sameLangPostTitles = new Map([...sameLangPosts].map(([k, e]) => [k, e.data.title]));
 // The same map already holds the translated DESCRIPTION, which is what the
 // rain-day line should show. translate-itineraries always writes rainWhys: {}
@@ -936,13 +937,13 @@ const coverImage = mosaic[0]?.src;
 </script>
 
 <style>
-  .itin-trust { font-size: 0.8rem; color: var(--ink-soft); margin: 0.6rem 0 0.4rem; }
+  .itin-trust { font-size: 0.8125rem; color: var(--ink-soft); margin: 0.6rem 0 0.4rem; }
 
   .itin-filters { margin: 1.4rem 0; padding: 0.9rem 1.1rem; background: var(--surface-2); border: 1px solid var(--line-soft); border-radius: var(--r-lg); }
   .itin-filters summary { cursor: pointer; font-weight: 700; color: var(--ink); }
   .itin-filter-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem 1.4rem; margin-top: 0.9rem; }
   .itin-filter-grid fieldset { border: none; padding: 0; margin: 0; }
-  .itin-filter-grid legend { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 0.4rem; }
+  .itin-filter-grid legend { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 0.4rem; }
   .itin-filter-grid label { display: flex; align-items: center; gap: 0.4rem; font-size: 0.92rem; padding: 0.15rem 0; }
   /* The bare date control renders as an OS widget that ignores the site's type
      scale and palette, so it read as an unstyled leftover next to the radios. */
@@ -975,7 +976,7 @@ const coverImage = mosaic[0]?.src;
   .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
   /* IKEA-effect save-plan hint: server-hidden, un-hidden by the script after
-     the first filter interaction (see Step 1's <script>). */
+     the first filter interaction (see Step 1's script). */
   .itin-save-hint { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
   .itin-save-hint a { color: var(--accent-text); font-weight: 700; text-decoration: none; }
   .itin-save-hint a:hover { text-decoration: underline; }
@@ -1013,7 +1014,7 @@ const coverImage = mosaic[0]?.src;
   .itin-stop-dim { opacity: 0.6; }
   .itin-stop-thumb { border-radius: var(--r-md); overflow: hidden; background: var(--surface-2); aspect-ratio: 3/2; }
   .itin-stop-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .itin-stop-meta { display: flex; gap: 0.5rem; align-items: center; font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; margin-bottom: 0.2rem; }
+  .itin-stop-meta { display: flex; gap: 0.5rem; align-items: center; font-size: 0.8125rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; margin-bottom: 0.2rem; }
   .itin-stop-body h3 { margin: 0 0 0.25rem; font-size: 1.15rem; }
   .itin-stop-body h3 a { color: var(--ink); text-decoration: none; }
   .itin-stop-body h3 a:hover { color: var(--accent); }
@@ -1021,7 +1022,7 @@ const coverImage = mosaic[0]?.src;
   .itin-why { margin: 0 0 0.6rem; color: var(--ink-soft); font-size: 0.94rem; }
 
   .itin-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.4rem; }
-  .chip { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.78rem; font-weight: 600; padding: 0.28rem 0.6rem; border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-soft); }
+  .chip { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.8125rem; font-weight: 600; padding: 0.28rem 0.6rem; border-radius: var(--r-pill); border: 1px solid var(--line); background: var(--surface-2); color: var(--ink-soft); }
   .chip[hidden] { display: none; }
   /* Closed-day chip is the feature's headline differentiator — render it loud. */
   .chip-closed { background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 35%, var(--line)); color: var(--accent-text); font-weight: 700; }
@@ -1083,7 +1084,7 @@ const coverImage = mosaic[0]?.src;
   .ith-crumbs { display: flex; flex-wrap: wrap; gap: .45rem; font-size: .85rem; color: var(--muted); margin-bottom: .9rem; }
   .ith-crumbs span[aria-current] { color: var(--ink); font-weight: 700; }
   .ith-badges { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .9rem; }
-  .ith-badge { font-size: .8rem; font-weight: 700; padding: .2rem .7rem; border-radius: var(--r-pill); background: var(--x-peach); color: var(--x-brown-ink); }
+  .ith-badge { font-size: 0.8125rem; font-weight: 700; padding: .2rem .7rem; border-radius: var(--r-pill); background: var(--x-peach); color: var(--x-brown-ink); }
   .ith-badge--leaf { background: var(--x-leaf); color: var(--x-leaf-ink); }
   .ith-h1 { font-family: var(--font-display); font-size: clamp(2rem, 4.6vw, 3.1rem); line-height: 1.14; letter-spacing: -0.02em; margin: 0 0 1rem; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere; }
   .ith-h1 span { display: block; color: var(--x-brown); }
@@ -1092,7 +1093,7 @@ const coverImage = mosaic[0]?.src;
   .ith-dek { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.75; margin: 0 0 1.2rem; }
   .ith-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: .6rem; margin-bottom: .9rem; }
   .ith-stats > div { padding: .8rem .9rem; border-radius: 18px; background: var(--x-card); border: 1px solid var(--line-soft); display: flex; flex-direction: column; gap: .2rem; }
-  .ith-stats small { font-size: .75rem; font-weight: 700; color: var(--muted); }
+  .ith-stats small { font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
   .ith-stats strong { font-size: 1.15rem; color: var(--ink); }
   .ith-stats .ith-stat--peach { background: var(--x-peach); border-color: transparent; }
   .ith-mosaic { display: grid; gap: .6rem; height: 26rem; }
@@ -1111,7 +1112,7 @@ const coverImage = mosaic[0]?.src;
   .ith-bar { background: var(--x-night); color: var(--x-on-dark); border-radius: 26px; padding: 1.1rem 1.3rem; margin: 0 0 1.2rem; }
   .ith-bar-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1rem 1.4rem; align-items: center; }
   .ith-arrival { display: flex; flex-direction: column; gap: .3rem; padding: .6rem 1rem; border-radius: 18px; background: rgba(255, 255, 255, .08); cursor: pointer; }
-  .ith-arrival small { font-size: .75rem; font-weight: 700; opacity: .85; }
+  .ith-arrival small { font-size: 0.8125rem; font-weight: 700; opacity: .85; }
   .ith-arrival input { font: inherit; font-weight: 800; font-size: 1.05rem; color: #fff; background: transparent; border: 0; padding: 0; color-scheme: dark; cursor: pointer; }
   .ith-arrival input:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 4px; }
   .ith-clash { display: flex; gap: .6rem; align-items: flex-start; margin: 0; font-size: .9rem; line-height: 1.55; opacity: .92; }
@@ -1125,7 +1126,7 @@ const coverImage = mosaic[0]?.src;
   .ith-more summary { cursor: pointer; font-size: .88rem; font-weight: 700; opacity: .85; }
   .ith-more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .8rem 1.4rem; margin-top: .8rem; }
   .ith-more fieldset { border: 0; margin: 0; padding: 0; }
-  .ith-more legend { font-size: .75rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; opacity: .7; margin-bottom: .35rem; padding: 0; }
+  .ith-more legend { font-size: 0.8125rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; opacity: .7; margin-bottom: .35rem; padding: 0; }
   .ith-more label { display: flex; align-items: center; gap: .4rem; font-size: .9rem; padding: .12rem 0; }
   .ith-bar .itin-save-hint a { color: #e3ecd0; }
   @media (max-width: 759px) { .ith-bar-row { grid-template-columns: minmax(0, 1fr); } .ith-rain-btn { justify-self: start; } }
@@ -1133,7 +1134,7 @@ const coverImage = mosaic[0]?.src;
   /* Day tabs */
   .itin-page .itin-day-nav { gap: .45rem; align-items: center; border-bottom: 1px solid var(--line); padding: .6rem 0; margin: 0 0 1.4rem; }
   .itin-page .itin-day-nav a { display: inline-flex; align-items: center; gap: .4rem; padding: .5rem 1rem; border-radius: var(--r-pill); border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font-weight: 800; font-size: .9rem; text-decoration: none; }
-  .itin-page .itin-day-nav a small { font-weight: 600; color: var(--muted); font-size: .8rem; }
+  .itin-page .itin-day-nav a small { font-weight: 600; color: var(--muted); font-size: 0.8125rem; }
   .itin-page .itin-day-nav a small:empty { display: none; }
   .itin-page .itin-day-nav a:hover { border-color: var(--x-brown); }
   .ith-tab-dot { width: .5rem; height: .5rem; border-radius: 50%; background: var(--x-rust); }
@@ -1161,14 +1162,14 @@ const coverImage = mosaic[0]?.src;
   .ith-book input:focus-visible + .ith-book-box { outline: 2px solid var(--accent); outline-offset: 2px; }
   .ith-book-text { display: flex; flex-direction: column; min-width: 0; }
   .ith-book-text b { font-size: .9rem; color: var(--ink); overflow-wrap: anywhere; }
-  .ith-book-text small { font-size: .78rem; color: var(--muted); }
-  .ith-book-count { margin: .6rem 0 0; font-size: .78rem; color: var(--muted); text-align: center; }
+  .ith-book-text small { font-size: 0.8125rem; color: var(--muted); }
+  .ith-book-count { margin: .6rem 0 0; font-size: 0.8125rem; color: var(--muted); text-align: center; }
   /* The mock's --x-rust gave white text 3.51:1 in both modes; a brightness hover would take --cta to 4.03, so the hover deepens instead (11-08). */
   .ith-btn { display: block; text-align: center; padding: .65rem 1rem; border-radius: var(--r-pill); background: var(--cta); color: #fff; font-weight: 800; font-size: .9rem; text-decoration: none; }
   .ith-btn--dark { background: var(--x-forest); }
   .ith-btn:hover { background: var(--cta-deep); }
   .ith-btn--dark:hover { background: var(--x-forest); filter: brightness(1.07); }
-  .ith-stay .tp-disclosure { margin: .6rem 0 0; font-size: .72rem; color: var(--x-leaf-sub); }
+  .ith-stay .tp-disclosure { margin: .6rem 0 0; font-size: 0.8125rem; color: var(--x-leaf-sub); }
   .ith-side-actions { display: grid; gap: .5rem; }
   .ith-side .itin-share, .ith-side .itin-share :global(.share) { margin: 0; }
 
@@ -1176,7 +1177,7 @@ const coverImage = mosaic[0]?.src;
   .itin-page .itin-day-title { font-family: var(--font-display); font-size: clamp(1.4rem, 3vw, 1.75rem); }
   .itin-page .itin-stop { border-radius: 24px; background: var(--x-card); border: 1px solid var(--line-soft); }
   .itin-stop-thumb { position: relative; }
-  .itin-slot-badge { position: absolute; top: .55rem; left: .55rem; z-index: 1; font-size: .72rem; font-weight: 800; padding: .15rem .55rem; border-radius: var(--r-pill); background: rgba(255, 255, 255, .92); color: #3a2a1c; }
+  .itin-slot-badge { position: absolute; top: .55rem; left: .55rem; z-index: 1; font-size: 0.8125rem; font-weight: 800; padding: .15rem .55rem; border-radius: var(--r-pill); background: rgba(255, 255, 255, .92); color: #3a2a1c; }
   .itin-page .itin-stop-thumb img { border-radius: 18px; }
   .chip-book { background: var(--x-peach) !important; color: var(--x-brown-ink) !important; }
   .itin-how { margin-top: .5rem; }
@@ -1190,9 +1191,9 @@ const coverImage = mosaic[0]?.src;
   .itin-page.is-rain .itin-stop[data-cats*='nature'] { opacity: .55; }
   .itin-page .faq details { border-radius: 20px; background: var(--x-card); border: 1px solid var(--line-soft); padding: .2rem 1.1rem; margin-bottom: .5rem; }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .ith-stay .tp-disclosure, .itin-slot-badge { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .ith-stay .tp-disclosure, .itin-slot-badge { font-size: 0.8125rem; } }
   /* Phone tap targets, 15-23px tall until 11-08: more height, same words. */
-  @media (max-width: 760px) { .itin-how summary { padding-block: .2rem; } .itin-leg-directions { display: inline-block; padding-block: .2rem; } }
+  @media (max-width: 760px) { .itin-how summary { padding-block: .2rem; } .itin-leg-directions { display: inline-block; padding-block: .45rem; } }
 </style>
 
 <script>

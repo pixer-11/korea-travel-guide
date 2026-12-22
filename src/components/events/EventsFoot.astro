@@ -33,7 +33,7 @@ const nameOf = (p: any) => {
   <section class="section evf">
     <div class="wrap evf-grid">
       {countryLinks.length > 0 && (
-        <div class="evf-box">
+        <div class="evf-box" id="by-country">
           <h2 class="evf-h">{countriesTitle}</h2>
           <p class="evf-dek">{countriesDek}</p>
           <nav class="evf-countries" aria-label={e('countriesLabel')}>
@@ -82,11 +82,11 @@ const nameOf = (p: any) => {
   .evf-countries { display: flex; flex-wrap: wrap; gap: .45rem; }
   .evf-countries a { display: inline-flex; align-items: center; gap: .35rem; padding: .4rem .8rem; border-radius: var(--r-pill); background: var(--ev-sand); color: var(--ink); font-size: .88rem; font-weight: 600; text-decoration: none; }
   .evf-countries a:hover { background: var(--ev-peach); }
-  .evf-n { font-size: .75rem; color: var(--muted); font-weight: 500; }
+  .evf-n { font-size: 0.8125rem; color: var(--muted); font-weight: 500; }
   .evf-again { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
   .evf-again a { display: flex; justify-content: space-between; align-items: center; gap: .3rem 1rem; flex-wrap: wrap; padding: .7rem 1rem; border-radius: 16px; background: var(--ev-sand); color: var(--ink); text-decoration: none; }
   .evf-again a:hover strong { color: var(--accent-text); }
   .evf-again strong { font-size: .95rem; overflow-wrap: anywhere; }
-  .evf-again span { font-size: .8rem; color: var(--muted); }
+  .evf-again span { font-size: 0.8125rem; color: var(--muted); }
   .evf-past { display: inline-block; margin-top: 1rem; font-weight: 700; color: var(--accent-text); font-size: .92rem; }
 </style>

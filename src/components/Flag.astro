@@ -20,7 +20,10 @@ const h = icon?.height ?? flagData.height ?? 512;
 // duplicate those ids, so namespace them per instance.
 let body = icon?.body ?? '';
 if (body) {
-  const uid = Math.random().toString(36).slice(2, 8);
+  // A counter for the page, not a random name: random ids made every page a new
+  // file, so each deploy uploaded all ~33,000 again (2026-12-22).
+  const page = Astro.locals as { svgIds?: number };
+  const uid = `i${(page.svgIds = (page.svgIds ?? 0) + 1)}`;
   const ids = [...body.matchAll(/id="([^"]+)"/g)].map((m) => m[1]);
   for (const id of ids) {
     const nid = `${id}_${uid}`;

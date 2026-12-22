@@ -14,8 +14,10 @@
 // Formula 1, and a bare "Grand Prix" decides nothing (the Macau Grand Prix is
 // F3 and motorcycles).
 
+import { isMonthOnlyEvent } from './eventDates.mjs';
+
 const KINDS = [
-  ['table-tennis', /table tennis|\bITTF\b|ping ?pong/i],
+  ['table-tennis', /table tennis|\bITTF\b|\bWTT\b|ping ?pong/i],
   ['snooker', /snooker/i],
   ['motogp', /moto ?gp/i],
   ['f1', /formula ?(1|one)\b|\bF1\b/i],
@@ -54,12 +56,30 @@ export function isMonthOnly(data) {
 const firstPreferExact = (list) => list.find((p) => !isMonthOnly(p.data)) ?? list[0];
 
 /**
+ * For a guide to an event still ahead: the same tour's or the same sport's next
+ * event after it, with real dates. In the month to 2026-12-21 only 38 of 1,437
+ * readers of event guides came from another page of ours, and "read next"
+ * offered a folk singer under a table-tennis tournament because both were in
+ * Shanghai. Null (keep the same-city pick) when nothing dated follows.
+ */
+export function followingEvent(post, posts, today) {
+  const d = post?.data;
+  const end = day(d?.eventEndDate || d?.eventStartDate);
+  if (!end) return null;
+  // Month-only guides leave the list before the match, not after it: a tour stop
+  // "in February" would otherwise win over a dated one and then be thrown away.
+  const dated = posts.filter((p) => !isMonthOnly(p.data) && !isMonthOnlyEvent(p.data?.eventStartDate, p.data?.eventEndDate, p.body));
+  return nextEventFor(post, dated, today, { after: end });
+}
+
+/**
  * The next event to point a finished event's reader at, or null.
  * @param {{id:string,data:any}} post   the finished event
  * @param {{id:string,data:any}[]} posts live posts
  * @param {string} today                 YYYY-MM-DD (the build day)
+ * @param {{after?: string}} [opts]      only events that START after this day
  */
-export function nextEventFor(post, posts, today) {
+export function nextEventFor(post, posts, today, { after = '' } = {}) {
   const d = post?.data;
   if (!d || d.category !== 'event') return null;
   const performer = String(d.eventPerformer?.name ?? '').trim().toLowerCase();
@@ -67,7 +87,8 @@ export function nextEventFor(post, posts, today) {
   if (!performer && !kind) return null;
   const ahead = posts
     .filter((p) => p.id !== post.id && p.data?.category === 'event' && !p.data.draft
-      && p.data.eventStartDate && day(p.data.eventEndDate || p.data.eventStartDate) >= today)
+      && p.data.eventStartDate && day(p.data.eventEndDate || p.data.eventStartDate) >= today
+      && day(p.data.eventStartDate) > after)
     .sort((a, b) => day(a.data.eventStartDate).localeCompare(day(b.data.eventStartDate)) || a.id.localeCompare(b.id));
   if (performer) {
     const same = firstPreferExact(ahead.filter((p) => String(p.data.eventPerformer?.name ?? '').trim().toLowerCase() === performer));

@@ -40,6 +40,16 @@ export function adsTxtLines(ads) {
   return out;
 }
 
+// Policies, forms and the visitor's own list carry no article for an ad to sit
+// beside; Google counts ads on such screens against a site ("screens without
+// publisher content", 2026-12-22).
+const NO_AD_PATH = /^\/(?:(?:ko|ja|es|zh)\/)?(?:privacy|terms|contact|about|methodology|newsletter|my-trip|free)(?:\/|$)/;
+
+/** False on pages that must not load the ad script. */
+export function adsAllowedOn(pathname) {
+  return !NO_AD_PATH.test(String(pathname ?? ''));
+}
+
 /** The AdSense loader URL for the page head, or '' when off. */
 export function adsenseLoaderSrc(ads) {
   const client = adsenseClient(ads);

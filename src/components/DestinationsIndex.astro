@@ -342,7 +342,7 @@ const [titleA, titleB] = (() => {
   .dx-crumb { display: flex; gap: 8px; font-size: .82rem; color: var(--muted); }
   .dx-crumb a { color: inherit; text-decoration: none; }
   .dx-crumb b { color: var(--ink); font-weight: 600; }
-  .dx-pill { display: inline-block; font-size: .78rem; font-weight: 600; padding: 4px 12px; border-radius: var(--r-pill); background: var(--dx-green); color: var(--dx-on-green); }
+  .dx-pill { display: inline-block; font-size: 0.8125rem; font-weight: 600; padding: 4px 12px; border-radius: var(--r-pill); background: var(--dx-green); color: var(--dx-on-green); }
   .dx-hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 32px; align-items: center; margin-top: -14px; }
   .dx-hero h1 { font-family: var(--font-display); font-size: clamp(2.1rem, 4.8vw, 3.2rem); line-height: 1.15; margin: 12px 0; }
   .dx-hero h1 span, .dx-hero h1 em { display: block; }
@@ -351,7 +351,7 @@ const [titleA, titleB] = (() => {
   .dx-dek { color: var(--ink-soft); line-height: 1.7; margin: 0 0 18px; }
   .dx-stats { display: flex; gap: 8px; flex-wrap: wrap; }
   .dx-stats div { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 12px 16px; min-width: 96px; }
-  .dx-stats small { display: block; font-size: .74rem; color: var(--muted); }
+  .dx-stats small { display: block; font-size: 0.8125rem; color: var(--muted); }
   .dx-stats b { font-family: var(--font-display); font-size: 1.35rem; }
   .dx-ctas { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
   .dx-btn { display: inline-flex; gap: 6px; align-items: center; padding: 10px 16px; border-radius: var(--r-pill); font: inherit; font-size: .9rem; font-weight: 600; text-decoration: none; border: 1px solid transparent; cursor: pointer; }
@@ -359,7 +359,7 @@ const [titleA, titleB] = (() => {
   .dx-btn-ghost { background: var(--surface); border-color: var(--line-strong); color: var(--ink) !important; }
   .dx-widget { background: var(--dx-forest); color: #fbf3e8; border-radius: 28px; padding: 24px; position: relative; overflow: hidden; }
   .dx-widget::after { content: ''; position: absolute; width: 230px; height: 230px; border-radius: 50%; background: rgba(255,255,255,.06); right: -60px; top: -90px; }
-  .dx-w-kicker { margin: 0; font-size: .8rem; opacity: .85; position: relative; }
+  .dx-w-kicker { margin: 0; font-size: 0.8125rem; opacity: .85; position: relative; }
   .dx-w-total { margin: 4px 0 14px; font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; position: relative; }
   .dx-w-bar { display: flex; gap: 4px; height: 16px; margin-bottom: 14px; position: relative; }
   .dx-w-bar i { border-radius: 999px; min-width: 8px; }
@@ -371,7 +371,7 @@ const [titleA, titleB] = (() => {
   .dx-w-faces { display: flex; }
   .dx-w-faces img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; border: 2px solid var(--dx-forest); margin-left: -8px; background: #445; }
   .dx-w-faces img:first-child { margin-left: 0; }
-  .dx-widget small { font-size: .78rem; opacity: .75; white-space: nowrap; }
+  .dx-widget small { font-size: 0.8125rem; opacity: .75; white-space: nowrap; }
   .dx-widget strong { font-size: .86rem; white-space: nowrap; min-width: 56px; text-align: right; }
   .dx-results { display: grid; gap: 18px; scroll-margin-top: 70px; }
   .dx-tools { position: sticky; top: 61px; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(10px); padding: 10px 0; margin: 0 -4px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
@@ -392,9 +392,9 @@ const [titleA, titleB] = (() => {
   .dx-seg button.is-on small { color: rgba(255,255,255,.8); }
   .dx-sort { margin-left: auto; }
   .dx-sort button.is-on { background: var(--dx-sand); color: var(--ink); }
-  .dx-themes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .8rem; color: var(--muted); }
+  .dx-themes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.8125rem; color: var(--muted); }
   .dx-themes span { margin-right: 4px; }
-  .dx-themes button { font: inherit; font-size: .8rem; font-weight: 600; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 5px 11px; border-radius: var(--r-pill); cursor: pointer; }
+  .dx-themes button { font: inherit; font-size: 0.8125rem; font-weight: 600; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 5px 11px; border-radius: var(--r-pill); cursor: pointer; }
   .dx-themes button small { font-weight: 400; color: var(--muted); }
   .dx-themes button.is-on { background: var(--dx-brown); border-color: var(--dx-brown); color: #fff; }
   .dx-themes button.is-on small { color: rgba(255,255,255,.8); }
@@ -403,7 +403,7 @@ const [titleA, titleB] = (() => {
   .dx-group[hidden], .dx-card[hidden] { display: none; }
   .dx-group-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
   .dx-group-head h2 { font-family: var(--font-display); font-size: 1.8rem; margin: 0; }
-  .dx-group-head h2 small { font-family: var(--font-body, inherit); font-size: .8rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
+  .dx-group-head h2 small { font-family: var(--font-body, inherit); font-size: 0.8125rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
   .dx-group-head a { font-size: .88rem; font-weight: 700; color: var(--dx-brown); text-decoration: none; }
   @media (prefers-color-scheme: dark) { .dx-group-head a { color: #eaa57a; } }
   .dx-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
@@ -413,11 +413,11 @@ const [titleA, titleB] = (() => {
   .dx-photo.no-photo { background: linear-gradient(135deg, var(--dx-sand), var(--dx-green)); }
   .dx-flag { position: absolute; left: 14px; bottom: -18px; width: 42px; height: 42px; border-radius: 50%; overflow: hidden; border: 3px solid var(--surface); background: var(--surface); display: grid; place-items: center; }
   .dx-flag :global(svg), .dx-flag :global(img) { width: 100%; height: 100%; object-fit: cover; }
-  .dx-count { position: absolute; right: 12px; top: 12px; font-size: .76rem; font-weight: 700; background: rgba(255,253,249,.94); color: #201c17; padding: 4px 10px; border-radius: var(--r-pill); }
+  .dx-count { position: absolute; right: 12px; top: 12px; font-size: 0.8125rem; font-weight: 700; background: rgba(255,253,249,.94); color: #201c17; padding: 4px 10px; border-radius: var(--r-pill); }
   .dx-body { padding: 26px 18px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
   .dx-body h3 { font-family: var(--font-display); font-size: 1.3rem; margin: 0; }
   .dx-body > p { margin: 0; font-size: .86rem; line-height: 1.6; color: var(--ink-soft); }
-  .dx-body .dx-cities { display: flex; align-items: center; gap: 5px; font-size: .78rem; color: var(--muted); }
+  .dx-body .dx-cities { display: flex; align-items: center; gap: 5px; font-size: 0.8125rem; color: var(--muted); }
   .dx-foot { margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 12px; }
   .dx-meter { flex: 1; height: 6px; border-radius: 999px; background: var(--dx-sand); overflow: hidden; }
   .dx-meter i { display: block; height: 100%; background: var(--dx-moss); border-radius: inherit; }
@@ -425,7 +425,7 @@ const [titleA, titleB] = (() => {
   @media (prefers-color-scheme: dark) { .dx-open { color: #eaa57a; } .dx-meter i { background: #8fa77a; } }
   .dx-card.is-soon { opacity: .75; }
   .dx-card.is-soon .dx-flag { filter: grayscale(1); }
-  .dx-soon { font-size: .78rem; font-weight: 700; padding: 3px 10px; border-radius: var(--r-pill); background: var(--dx-sand); }
+  .dx-soon { font-size: 0.8125rem; font-weight: 700; padding: 3px 10px; border-radius: var(--r-pill); background: var(--dx-sand); }
   .dx-empty { text-align: center; padding: 30px; background: var(--surface); border-radius: var(--r-lg); }
   .dx-empty[hidden] { display: none; }
   .dx-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -453,5 +453,5 @@ const [titleA, titleB] = (() => {
     .dx-w-faces { display: none; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .dx-stats small, .dx-seg button small, .dx-themes button small { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .dx-stats small, .dx-seg button small, .dx-themes button small { font-size: 0.8125rem; } }
 </style>

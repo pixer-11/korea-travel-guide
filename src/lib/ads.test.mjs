@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { adsenseClient, adsEnabled, adsTxtLines, adsenseLoaderSrc } from './ads.mjs';
+import { adsAllowedOn, adsenseClient, adsEnabled, adsTxtLines, adsenseLoaderSrc } from './ads.mjs';
 
 test('an empty data file keeps the site ad-free: no loader, no ads.txt', () => {
   const ads = JSON.parse(readFileSync(new URL('../../data/ads.json', import.meta.url), 'utf8'));
@@ -31,4 +31,9 @@ test('a malformed id is treated as off, never injected into the page', () => {
 test('extra ads.txt lines pass through trimmed, blanks dropped', () => {
   const ads = { adsense: { client: '' }, extraAdsTxt: ['  example.com, 42, RESELLER  ', '', '   '] };
   assert.deepEqual(adsTxtLines(ads), ['example.com, 42, RESELLER']);
+});
+
+test('policy, form and own-list pages carry no ad script; articles and tools do', () => {
+  for (const p of ['/privacy/', '/ko/terms/', '/zh/contact/', '/my-trip/', '/ja/my-trip', '/free/trip-checklist/', '/es/newsletter/confirmed/']) assert.equal(adsAllowedOn(p), false, p);
+  for (const p of ['/', '/ko/', '/posts/privacy-museum/', '/ja/posts/x/', '/tools/when-to-go/peru/', '/regions/free-town/', '/freedom/']) assert.equal(adsAllowedOn(p), true, p);
 });

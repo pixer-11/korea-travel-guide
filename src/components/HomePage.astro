@@ -428,8 +428,10 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
         <div class="hv3-panel" role="tabpanel" id="hv3-p0" aria-labelledby="hv3-t0" data-panel="0">
           <p class="hv3-label">{H('pickMonth')}</p>
           <div class="hv3-months" data-months>
-            {monthNames.map((name, i) => (
-              <button type="button" data-m={i + 1} aria-pressed={i + 1 === buildMonth ? 'true' : 'false'}>{name}</button>
+            {/* From this month on: in December the strip opened on December's
+                far end with January out of sight to the left. */}
+            {monthNames.map((_, k) => (buildMonth - 1 + k) % 12).map((i) => (
+              <button type="button" data-m={i + 1} aria-pressed={i + 1 === buildMonth ? 'true' : 'false'}>{monthNames[i]}</button>
             ))}
           </div>
           <div class="hv3-pills" data-month-pills>
@@ -820,10 +822,14 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
         }
       };
       for (const b of monthBtns) b.addEventListener('click', () => { month = Number(b.dataset.m); drawMonth(); });
+      // The strip runs from the reader's month on (the build may have started it
+      // a month off around New Year).
+      const row = monthBtns[0]?.parentElement;
+      if (row && Number(monthBtns[0].dataset.m) !== month) {
+        const nth = (b: HTMLElement) => (Number(b.dataset.m) - month + 12) % 12;
+        row.append(...[...monthBtns].sort((a, b) => nth(a) - nth(b)));
+      }
       drawMonth();
-      const on = monthBtns.find((b) => b.getAttribute('aria-pressed') === 'true');
-      const row = on?.parentElement;
-      if (on && row && row.scrollWidth > row.clientWidth) row.scrollLeft = on.offsetLeft - row.offsetLeft - 8;
 
       // Tabs 2 and 3 — one country choice, shared, remembered in this browser.
       const KEY = 'wa-home-country';
@@ -963,7 +969,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .wall-tile img { display: block; transition: transform 0.4s ease; }
   .wall-cap { position: absolute; inset: auto 0 0 0; padding: 1.6rem 0.75rem 0.6rem; display: flex; flex-direction: column; gap: 0.1rem; color: #fff; background: linear-gradient(to top, rgba(10,8,5,0.82), transparent); opacity: 0; transform: translateY(6px); transition: opacity 0.2s ease, transform 0.2s ease; }
   .wall-cap b { font-size: 0.92rem; line-height: 1.25; }
-  .wall-cap small { font-size: 0.74rem; opacity: 0.85; }
+  .wall-cap small { font-size: 0.8125rem; opacity: 0.85; }
   .wall-tile:hover .wall-cap, .wall-tile:focus-visible .wall-cap { opacity: 1; transform: none; }
   .wall-tile:hover img { transform: scale(1.04); }
   .wall-rows:hover .wall-row { animation-play-state: paused; }
@@ -981,7 +987,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-tabs button { border: 0; background: transparent; font: inherit; font-size: 0.86rem; font-weight: 600; color: var(--ink-soft); padding: 0.55rem 0.4rem; border-radius: var(--r-pill); cursor: pointer; line-height: 1.25; }
   .hv3-tabs button[aria-selected='true'] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
   .hv3-panel.is-off, .hv3-shortcuts a.is-off { display: none; }
-  .hv3-label { font-size: 0.8rem; font-weight: 700; color: var(--muted); margin: 0 0 0.45rem; }
+  .hv3-label { font-size: 0.8125rem; font-weight: 700; color: var(--muted); margin: 0 0 0.45rem; }
   .hv3-months { display: flex; gap: 0.35rem; overflow-x: auto; padding-bottom: 0.35rem; scrollbar-width: thin; }
   .hv3-months button { flex: none; border: 1px solid var(--line-strong); background: transparent; color: var(--ink); font: inherit; font-size: 0.82rem; padding: 0.32rem 0.7rem; border-radius: var(--r-pill); cursor: pointer; }
   .hv3-months button[aria-pressed='true'] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
@@ -992,27 +998,27 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-pill.b-f { background: var(--bg-tint); order: 1; }
   .hv3-pill.b-a, .hv3-pill.b-h { display: none; }
   .hv3-pill:hover { box-shadow: inset 0 0 0 1.5px var(--pine); }
-  .hv3-foot { display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; flex-wrap: wrap; margin-top: 0.8rem; font-size: 0.8rem; }
+  .hv3-foot { display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; flex-wrap: wrap; margin-top: 0.8rem; font-size: 0.8125rem; }
   .hv3-foot a { font-weight: 700; color: var(--accent-text); text-decoration: none; }
   .hv3-legend { color: var(--muted); display: inline-flex; align-items: center; gap: 0.3rem; }
   .hv3-legend i { width: 0.7rem; height: 0.7rem; border-radius: 50%; display: inline-block; }
   .lg-g { background: #9cc58a; } .lg-f { background: var(--line-strong); margin-left: 0.5rem; }
-  .hv3-basis { font-size: 0.72rem; color: var(--muted); margin: 0.45rem 0 0; }
+  .hv3-basis { font-size: 0.8125rem; color: var(--muted); margin: 0.45rem 0 0; }
   .hv3-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
-  .hv3-selects label { display: grid; gap: 0.25rem; font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+  .hv3-selects label { display: grid; gap: 0.25rem; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
   .hv3-selects select { font: inherit; font-size: 0.95rem; font-weight: 600; color: var(--ink); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-sm); padding: 0.55rem 0.6rem; min-width: 0; }
   .hv3-verdict { display: grid; gap: 0.15rem; margin: 0.8rem 0; padding: 0.7rem 0.85rem; border-radius: var(--r-md); background: var(--bg-tint); border-left: 4px solid var(--line-strong); }
   .hv3-verdict.b-g { background: #e6f0de; border-left-color: #6f9d5c; }
   .hv3-verdict.b-a, .hv3-verdict.b-h { border-left-color: var(--cta); }
   .hv3-verdict b { font-size: 1.02rem; }
-  .hv3-verdict small { color: var(--muted); font-size: 0.8rem; }
+  .hv3-verdict small { color: var(--muted); font-size: 0.8125rem; }
   .hv3-verdict a { font-size: 0.82rem; font-weight: 700; color: var(--accent-text); text-decoration: none; }
   .hv3-now { margin: 0.8rem 0; font-weight: 700; font-size: 0.95rem; }
   .hv3-shortcuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
   .hv3-shortcuts a { display: flex; align-items: center; gap: 0.5rem; padding: 0.65rem 0.75rem; border-radius: var(--r-md); background: var(--bg); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 0.88rem; font-weight: 600; min-width: 0; }
   .hv3-shortcuts a:hover { border-color: var(--cta); }
   .hv3-shortcuts a span { min-width: 0; overflow-wrap: anywhere; }
-  .aff { font-style: normal; font-size: 0.66rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.08rem 0.4rem; border-radius: var(--r-pill); margin-left: auto; white-space: nowrap; }
+  .aff { font-style: normal; font-size: 0.8125rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.08rem 0.4rem; border-radius: var(--r-pill); margin-left: auto; white-space: nowrap; }
   h3 .aff { margin-left: 0.35rem; vertical-align: middle; }
 
   .hv3-stats { background: #201c17; color: #f4ede1; }
@@ -1032,12 +1038,12 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-hol li { background: rgba(255,255,255,0.7); border-radius: var(--r-pill); padding: 0.3rem 0.8rem; font-size: 0.84rem; color: #3b2a20; }
   .hv3-hol li span { color: #6c5546; }
   .hv3-hol li em { font-style: normal; font-weight: 700; margin-left: 0.25rem; }
-  .hv3-hol li em.now { color: #fff; background: var(--cta); padding: 0.05rem 0.45rem; border-radius: var(--r-pill); font-size: 0.74rem; }
+  .hv3-hol li em.now { color: #fff; background: var(--cta); padding: 0.05rem 0.45rem; border-radius: var(--r-pill); font-size: 0.8125rem; }
   .hv3-hol-cta { background: var(--cta); color: #fff; font-weight: 700; font-size: 0.84rem; padding: 0.5rem 0.95rem; border-radius: var(--r-pill); text-decoration: none; }
   .hv3-hol-cta:hover { background: var(--cta-deep); }
 
   .story-thumb { position: relative; }
-  .story-badge { position: absolute; top: 0.6rem; left: 0.6rem; background: rgba(230,240,222,0.95); color: #2c4a22; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: var(--r-pill); }
+  .story-badge { position: absolute; top: 0.6rem; left: 0.6rem; background: rgba(230,240,222,0.95); color: #2c4a22; font-size: 0.8125rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: var(--r-pill); }
 
   .hv3-group { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.8rem 1.2rem; padding: 1rem 0; border-top: 1px solid var(--line-soft); }
   .hv3-group h3 { margin: 0.4rem 0 0; font-size: 0.95rem; }
@@ -1050,8 +1056,8 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-c-main img, .hv3-c-noimg { width: 64px; height: 48px; border-radius: 10px; object-fit: cover; flex: none; background: var(--bg-tint); display: grid; place-items: center; }
   .hv3-c-txt { display: grid; min-width: 0; }
   .hv3-c-txt b { font-size: 0.95rem; overflow-wrap: anywhere; }
-  .hv3-c-txt small { color: var(--muted); font-size: 0.78rem; }
-  .hv3-c-esim { position: absolute; top: 0.45rem; right: 0.45rem; font-size: 0.66rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.1rem 0.42rem; border-radius: var(--r-pill); text-decoration: none; }
+  .hv3-c-txt small { color: var(--muted); font-size: 0.875rem; }
+  .hv3-c-esim { position: absolute; bottom: 0.45rem; right: 0.45rem; font-size: 0.8125rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.1rem 0.42rem; border-radius: var(--r-pill); text-decoration: none; }
   .hv3-c-esim:hover { background: var(--gold); color: #fff; }
 
   .ess-earn { box-shadow: inset 0 0 0 1.5px #e7cf9f; }
@@ -1060,16 +1066,16 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-trust { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .hv3-editor { display: flex; gap: 0.9rem; align-items: flex-start; background: #2b2620; color: #f4ede1; border-radius: var(--r-lg); padding: 1.2rem; text-decoration: none; }
   .hv3-editor > span:last-child { display: grid; gap: 0.2rem; }
-  .hv3-editor small { color: #f1c877; font-size: 0.74rem; font-weight: 700; }
+  .hv3-editor small { color: #f1c877; font-size: 0.8125rem; font-weight: 700; }
   .hv3-editor b { font-family: var(--font-display); font-size: 1.3rem; }
   .hv3-editor span span { font-size: 0.85rem; color: rgba(244,237,225,0.85); }
   .hv3-editor em { font-style: normal; color: #f1a77a; font-weight: 700; font-size: 0.84rem; }
   .hv3-ed-mono { flex: none; width: 3rem; height: 3rem; border-radius: 50%; background: var(--cta); color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; display: grid; place-items: center; }
 
   .crowd-demo-bar :global(i.now) { outline: 2px solid #fff; outline-offset: 1px; }
-  .crowd-now { margin: 0.5rem 0 0; font-size: 0.82rem; font-weight: 700; }
+  .crowd-now { margin: 0.5rem 0 0; font-size: 0.82rem; font-weight: 700; color: #f1c877; } /* the panel is dark in both themes */
   .crowd-day[hidden] { display: none; }
-  .crowd-days { margin: 0 0 0.4rem; font-size: 0.74rem; font-weight: 700; color: #f1c877; }
+  .crowd-days { margin: 0 0 0.4rem; font-size: 0.8125rem; font-weight: 700; color: #f1c877; }
 
   @media (min-width: 1000px) {
     .hv3-inner { grid-template-columns: minmax(0, 580px); }
@@ -1086,16 +1092,16 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     .hv3 .wall-cap { opacity: 1; transform: none; padding: 1rem 0.5rem 0.35rem; }
     /* Venue names are often English-only; on a phone the tile says where. */
     .hv3 .wall-cap b { display: none; }
-    .hv3 .wall-cap small { font-size: 0.78rem; font-weight: 700; opacity: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .hv3 .wall-cap small { font-size: 0.8125rem; font-weight: 700; opacity: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     /* The 12px phone floor (08-22) — v3's new labels sat at 10.6-11.8px, the
        affiliate disclosure smallest of all (2026-11-02 review). Phone only;
        the desktop sizes above are untouched. */
-    .story-badge, .hv3-basis, .aff, .crowd-days, .hv3-editor small, .hv3-hol li em.now { font-size: 0.78rem; }
+    .story-badge, .hv3-basis, .aff, .crowd-days, .hv3-editor small, .hv3-hol li em.now { font-size: 0.8125rem; }
     .hv3 .cover-scrim { display: none; }
     .hv3-inner { padding-top: 1.4rem; }
     .hv3-hint { display: none; }
     .hv3-tabs { border-radius: var(--r-md); }
-    .hv3-tabs button { font-size: 0.78rem; border-radius: var(--r-sm); padding: 0.5rem 0.25rem; }
+    .hv3-tabs button { font-size: 0.8125rem; border-radius: var(--r-sm); padding: 0.5rem 0.25rem; }
     /* Korean wraps between words, not syllables: at 375px "어디 갈지 고민 중"
        left "중" alone on a second line (2026-11-02). Korean only — ja/zh have
        no spaces, and keep-all would make their labels one unbreakable run. */
@@ -1112,7 +1118,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     .hv3-stats dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; width: 100%; }
     .hv3-stats dl div { display: grid; gap: 0.15rem; align-content: start; }
     .hv3-stats dt { font-size: 1.25rem; }
-    .hv3-stats dd { font-size: 0.78rem; }
+    .hv3-stats dd { font-size: 0.8125rem; }
   }
   /* A new country's card says "coming soon" until its first guide, and the
      Spanish word is one long unbreakable "Próximamente": 7px wider than the

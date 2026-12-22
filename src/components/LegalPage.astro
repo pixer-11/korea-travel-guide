@@ -187,7 +187,7 @@ const tones = ['is-green', 'is-green', 'is-peach', 'is-cream'];
   @media (prefers-color-scheme: dark) { .lg { --lg-peach: #3a2a20; --lg-cream: #221d17; --lg-sand: #2a241c; --lg-green: #2b3524; --lg-on-green: #d6e8c4; } }
   .lg :is(div, section, aside, nav, article, details) { min-width: 0; }
   .lg-body :is(p, li, a) { overflow-wrap: anywhere; }
-  .lg-pill { display: inline-block; font-size: .78rem; font-weight: 600; padding: 4px 12px; border-radius: var(--r-pill); background: var(--lg-green); color: var(--lg-on-green); }
+  .lg-pill { display: inline-block; font-size: 0.8125rem; font-weight: 600; padding: 4px 12px; border-radius: var(--r-pill); background: var(--lg-green); color: var(--lg-on-green); }
   .lg-head h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3rem); margin: 10px 0 8px; }
   .lg-date { display: inline-flex; gap: 6px; align-items: center; font-size: .82rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-pill); padding: 4px 12px; margin: 0 0 12px; }
   .lg-intro :global(p) { color: var(--ink-soft); line-height: 1.7; max-width: 48em; margin: 0; }
@@ -198,7 +198,7 @@ const tones = ['is-green', 'is-green', 'is-peach', 'is-cream'];
   .lg-card i { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.6); display: grid; place-items: center; }
   .lg-card h2 { font-size: 1rem; margin: 6px 0 0; font-family: var(--font-display); }
   .lg-card p { margin: 0; font-size: .86rem; line-height: 1.55; color: var(--ink-soft); }
-  .lg-note { font-size: .78rem; color: var(--muted); margin: 8px 0 0; }
+  .lg-note { font-size: 0.8125rem; color: var(--muted); margin: 8px 0 0; }
   .lg-grid { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 22px; align-items: start; }
   .lg-body { display: grid; gap: 12px; }
   .lg-sec { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px 22px; scroll-margin-top: 80px; }
@@ -212,15 +212,15 @@ const tones = ['is-green', 'is-green', 'is-peach', 'is-cream'];
   .lg-sec .prose :global(p), .lg-sec .prose :global(li) { line-height: 1.7; color: var(--ink-soft); }
   .lg-fold summary { cursor: pointer; list-style: none; }
   .lg-fold summary::-webkit-details-marker { display: none; }
-  .lg-fold summary em { margin-left: auto; font-style: normal; font-size: .74rem; font-weight: 600; background: var(--lg-peach); color: var(--brown-text); padding: 3px 10px; border-radius: var(--r-pill); white-space: nowrap; }
+  .lg-fold summary em { margin-left: auto; font-style: normal; font-size: 0.8125rem; font-weight: 600; background: var(--lg-peach); color: var(--brown-text); padding: 3px 10px; border-radius: var(--r-pill); white-space: nowrap; }
   .lg-fold summary::after { content: '+'; width: 26px; height: 26px; border-radius: 50%; background: var(--lg-sand); display: grid; place-items: center; flex: none; }
   .lg-fold[open] summary::after { content: '−'; background: var(--lg-brown); color: #fff; }
   .lg-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
-  .lg-chips span { font-size: .74rem; font-weight: 600; padding: 3px 10px; border-radius: var(--r-pill); background: var(--lg-green); color: var(--lg-on-green); }
+  .lg-chips span { font-size: 0.8125rem; font-weight: 600; padding: 3px 10px; border-radius: var(--r-pill); background: var(--lg-green); color: var(--lg-on-green); }
   @media (prefers-color-scheme: dark) { .lg-chips span, .lg-pill { color: #dfe9d3; } }
   .lg-side { position: sticky; top: 80px; display: grid; gap: 12px; }
   .lg-toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 14px 16px; }
-  .lg-toc p { margin: 0 0 6px; font-size: .78rem; color: var(--muted); }
+  .lg-toc p { margin: 0 0 6px; font-size: 0.8125rem; color: var(--muted); }
   .lg-toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
   .lg-toc a { display: flex; gap: 8px; font-size: .84rem; text-decoration: none; color: var(--ink-soft); padding: 4px 8px; border-radius: 10px; }
   .lg-toc a span { color: var(--brown-text); font-weight: 700; min-width: 1.2em; }
@@ -243,5 +243,5 @@ const tones = ['is-green', 'is-green', 'is-peach', 'is-cream'];
     .lg-toc { display: none; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .lg-fold summary em, .lg-chips span { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .lg-fold summary em, .lg-chips span { font-size: 0.8125rem; } }
 </style>

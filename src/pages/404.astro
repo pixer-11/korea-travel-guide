@@ -10,11 +10,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../siteConfig';
 
 const langs = [
-  { code: '', label: 'English', cta: 'Back to the homepage', search: 'Or search the atlas from the homepage.' },
-  { code: 'ko', label: '한국어', cta: '홈으로 돌아가기', search: '홈 화면에서 검색해 보세요.' },
-  { code: 'ja', label: '日本語', cta: 'ホームへ戻る', search: 'ホームの検索もご利用ください。' },
-  { code: 'es', label: 'Español', cta: 'Volver a la página principal', search: 'O usa el buscador de la página principal.' },
-  { code: 'zh', label: '中文', cta: '返回首页', search: '也可以在首页使用搜索。' },
+  { code: '', label: 'English', dest: 'Destinations', ev: 'Events', cta: 'Back to the homepage', search: 'Or search the atlas from the homepage.' },
+  { code: 'ko', label: '한국어', dest: '여행지', ev: '이벤트', cta: '홈으로 돌아가기', search: '홈 화면에서 검색해 보세요.' },
+  { code: 'ja', label: '日本語', dest: '旅行先', ev: 'イベント', cta: 'ホームへ戻る', search: 'ホームの検索もご利用ください。' },
+  { code: 'es', label: 'Español', dest: 'Destinos', ev: 'Eventos', cta: 'Volver a la página principal', search: 'O usa el buscador de la página principal.' },
+  { code: 'zh', label: '中文', dest: '目的地', ev: '活动', cta: '返回首页', search: '也可以在首页使用搜索。' },
 ];
 ---
 
@@ -26,6 +26,7 @@ const langs = [
       {langs.map((l) => (
         <li>
           <a href={l.code ? `/${l.code}/` : '/'}>{l.label} — {l.cta} →</a>
+          <span class="nf-more"><a href={`${l.code ? `/${l.code}` : ''}/destinations/`}>{l.dest}</a><a href={`${l.code ? `/${l.code}` : ''}/events/`}>{l.ev}</a></span>
           <span class="nf-hint">{l.search}</span>
         </li>
       ))}
@@ -40,5 +41,7 @@ const langs = [
   .nf-langs { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
   .nf-langs a { font-weight: 600; color: var(--accent); text-decoration: none; }
   .nf-langs a:hover { text-decoration: underline; }
+  .nf-more { display: flex; gap: 1.1rem; margin-top: 0.25rem; }
+  .nf-langs .nf-more a { display: inline-flex; align-items: center; min-height: 32px; font-weight: 500; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
   .nf-hint { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 0.15rem; }
 </style>

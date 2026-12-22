@@ -33,6 +33,8 @@ interface Props {
   showStatus?: boolean;
   mapsHref?: string | null;
   mapsIsSearch?: boolean;
+  /** What the map button says: the page decides which map it opens. */
+  mapsLabel: string;
   mapMosaic?: any;
   gettingThereId?: string | null;
   tocItems?: { id: string; label: string }[];
@@ -47,7 +49,7 @@ interface Props {
 }
 const {
   lang, place: p, shownAddress = '', priceLabel, stars, hoursAllDay = false, timeZone, showStatus = false,
-  mapsHref, mapsIsSearch = false, mapMosaic, gettingThereId, tocItems = [], affiliate, wtgHref, wtgLabel, wtgCard,
+  mapsHref, mapsIsSearch = false, mapsLabel, mapMosaic, gettingThereId, tocItems = [], affiliate, wtgHref, wtgLabel, wtgCard,
 } = Astro.props;
 const t = useTranslations(lang);
 const ps = usePostStrings(lang);
@@ -138,7 +140,7 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
         <a class="side-link" href={`#${gettingThereId}`}><Emoji name="round-pushpin" /> {ps('ps.gettingThere')} ↓</a>
       )}
       {mapMosaic && mapsHref && (
-        <a class="map-facade side-map" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'} aria-label={t('post.openMaps')}>
+        <a class="map-facade side-map" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'} aria-label={mapsLabel}>
           <span class="map-tiles" style={`width:${mapMosaic.width}px;height:${mapMosaic.height}px;margin-left:${-Math.round(mapMosaic.px)}px;margin-top:${-Math.round(mapMosaic.py)}px`}>
             {mapMosaic.tiles.map((tl: any) => (
               <img src={tl.url} width="256" height="256" loading="lazy" decoding="async" alt="" style={`left:${tl.dx}px;top:${tl.dy}px`} />
@@ -150,7 +152,7 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
       )}
       <div class="side-actions">
         {mapsHref && (
-          <a class="side-maps" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'}><Emoji name="round-pushpin" /> {mapsIsSearch ? t('post.exploreMaps') : t('post.openMaps')}</a>
+          <a class="side-maps" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'}><Emoji name="round-pushpin" /> {mapsLabel}</a>
         )}
         {p?.website && (
           <a class="map-link" href={p.website} target="_blank" rel="noopener"><Emoji name="globe-showing-asia-australia" /> {t('post.officialSite')}</a>
@@ -161,7 +163,7 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
   )}
 
   {!hasFacts && mapsHref && (
-    <p class="side-box side-actions"><a class="side-maps" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'}><Emoji name="round-pushpin" /> {mapsIsSearch ? t('post.exploreMaps') : t('post.openMaps')}</a></p>
+    <p class="side-box side-actions"><a class="side-maps" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'}><Emoji name="round-pushpin" /> {mapsLabel}</a></p>
   )}
 
   {/* The booking card sits ABOVE the contents list. At the bottom it was at

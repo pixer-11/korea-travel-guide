@@ -18,14 +18,21 @@ test('우리 릴레이(/go/klook)를 지나간다 — 수익 추적이 거기서
   assert.equal(u.pathname, '/go/klook');
   assert.equal(u.searchParams.get('sub_id'), 'hotel_post_top');
   assert.equal(to.hostname, 'www.klook.com');
-  assert.equal(to.pathname, '/en-US/search/');
-  assert.equal(to.searchParams.get('query'), 'Bangkok Thailand hotels');
+  assert.match(to.pathname, /^\/en-US\/destination\/c\d+-bangkok\/3-hotel\/$/);
 });
 
 test('나라가 붙어 동명 도시가 갈린다 (홍콩 애버딘 ≠ 영국 애버딘)', () => {
   const { to } = target(hotelUrl({ submarker: 'hotels_widget', locale: 'ko', place: 'Aberdeen', country: 'Hong Kong' }));
-  assert.equal(to.searchParams.get('query'), 'Aberdeen Hong Kong hotels');
-  assert.equal(to.pathname, '/ko/search/');
+  assert.equal(to.pathname, '/ko/destination/c2-hong-kong/3-hotel/');
+  const uk = target(hotelUrl({ submarker: 'hotels_widget', locale: 'ko', place: 'Aberdeen', country: 'United Kingdom' })).to;
+  assert.equal(uk.pathname, '/ko/search/');
+  assert.equal(uk.searchParams.get('query'), 'Aberdeen United Kingdom hotels');
+});
+
+test('클룩 번호를 모르는 도시는 나라를 붙인 검색으로 남는다', () => {
+  const { to } = target(hotelUrl({ submarker: 'hotels_widget', locale: 'ja', place: 'Nowhereville', country: 'Germany' }));
+  assert.equal(to.pathname, '/ja/search/');
+  assert.equal(to.searchParams.get('query'), 'Nowhereville Germany hotels');
 });
 
 test('나라 허브: place 와 country 가 같아도 두 번 쓰지 않는다', () => {

@@ -107,6 +107,18 @@ export function guideTitleRegion(title, lang) {
   return '';
 }
 
+/**
+ * The name for a card. Same as shortPlaceLabel, except that a title turned
+ * round by its translation keeps its full length: 「호찌민 여행 가이드: 야키우오
+ * 이시카와」 cut at the colon names the city instead of the restaurant.
+ */
+export function cardPlaceLabel(title, lang) {
+  const full = String(title ?? '').trim();
+  const head = full.split(SEPARATORS)[0].trim();
+  const turned = (TRAVEL_GUIDE[lang] ?? []).some((s) => head.endsWith(s)) || (lang === 'es' && /^gu[ií]a\b/i.test(head));
+  return turned && head !== full ? full : shortPlaceLabel(full, lang) || full;
+}
+
 /** Every name a region goes by, lower-cased, for one language. */
 export function regionNamesFor(names) {
   return new Set([...names].filter(Boolean).map((n) => String(n).trim().toLowerCase()).filter(Boolean));

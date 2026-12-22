@@ -20,7 +20,7 @@ import { buildRoundups } from '../lib/roundups.mjs';
 import { pickOgPhoto, heroWidth } from '../lib/ogPhoto.mjs';
 import { cityHeroForDay, anyEventHero } from '../lib/dest-hub.mjs';
 import regionCovers from '../../data/region-covers.json';
-import { buildToday, isNoindexedPost } from '../lib/eventStatus';
+import { buildToday, eventSortValue, isEventPast, isNoindexedPost } from '../lib/eventStatus';
 import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
 import { shortPlaceLabel } from '../lib/placeLabel.mjs';
 import ogMirror from '../../data/og-mirror.json';
@@ -136,8 +136,16 @@ const CATS: [string, string | null][] = [
 const groups = CATS.map(([cat, roundup]) => ({
   label: t(CAT_LABEL_KEY[cat]),
   roundup,
-  items: posts.filter((p) => p.data.category === cat),
-})).filter((g) => g.items.length > 0);
+  // Events: the soonest first, and the finished ones folded below. They printed
+  // in file order, so 78 of 103 cities with both kinds showed an ended event
+  // above one still ahead, and Tokyo opened on two of them (2026-12-22).
+  items: posts
+    .filter((p) => p.data.category === cat && !(cat === 'event' && isEventPast(p.data)))
+    .sort((a, b) => (cat === 'event' ? eventSortValue(a.data) - eventSortValue(b.data) : 0)),
+  ended: cat === 'event'
+    ? posts.filter((p) => p.data.category === cat && isEventPast(p.data)).sort((a, b) => eventSortValue(a.data) - eventSortValue(b.data))
+    : [],
+})).filter((g) => g.items.length > 0 || g.ended.length > 0);
 const ungrouped = posts.filter((p) => !CATS.some(([c]) => c === p.data.category));
 
 const site = Astro.site?.toString().replace(/\/$/, '') ?? '';
@@ -340,10 +348,11 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
         </div>
       )}
 
-      {groups.map((g) => (
+      {groups.map((g, gi) => (
+        <>
         <div class="region-group">
           <h2>{g.label}</h2>
-          <div class="grid">
+          {g.items.length > 0 && <div class="grid">
             {g.items.map((post) => (
               <PostCard
                 href={cardHref(post)}
@@ -357,13 +366,36 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
                 eventEndDate={post.data.eventEndDate}
               />
             ))}
-          </div>
+          </div>}
+          {g.ended.length > 0 && (
+            <details class="rh-ended" open={posts.length === g.ended.length}>
+              <summary>{t('ev.pastEvents')} <span>{g.ended.length}</span></summary>
+              <div class="grid">
+                {g.ended.map((post) => (
+                  <PostCard
+                    href={cardHref(post)}
+                    title={cardTitle(post)}
+                    description={cardDesc(post)}
+                    placeName={post.data.place?.name}
+                    region={post.data.region}
+                    category={post.data.category}
+                    image={post.data.heroImage?.url}
+                    eventEndDate={post.data.eventEndDate}
+                  />
+                ))}
+              </div>
+            </details>
+          )}
           {g.roundup && roundupsHere.has(g.roundup) && (
             <p class="see-all">
               <a href={localizePath(`/regions/${slugifyRegion(region)}/${g.roundup}/`, lang)}>{t('region.seeAll').replace('{n}', String(roundupsHere.get(g.roundup)))}</a>
             </p>
           )}
         </div>
+        {/* Things to book after the first shelf: it came at screen 30 of 34 on
+            the Tokyo page (2026-12-22). Hotels and the rest stay below. */}
+        {gi === 0 && <Tours city={region} country={country} />}
+        </>
       ))}
 
       {ungrouped.length > 0 && (
@@ -389,7 +421,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
 
       {posts.length > 0 && (
         <>
-          <Tours city={region} country={country} />
+          {groups.length === 0 && <Tours city={region} country={country} />}
           <Hotels city={region} country={country} />
           <PlanTrip city={region} country={country} />
           {wtgCountryHref && (
@@ -423,6 +455,10 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
 </BaseLayout>
 
 <style>
+  .rh-ended { margin-top: 1.4rem; border-top: 1px solid var(--line); }
+  .rh-ended summary { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.7rem 0; font-weight: 650; color: var(--ink-soft); cursor: pointer; }
+  .rh-ended summary span { font-weight: 500; color: var(--muted); }
+  .rh-ended .grid { padding-top: 0.6rem; }
   .see-all { margin-top: 1.25rem; }
   /* Pill button — prominent enough to actually get clicked, and >=44px tall so
      it's an easy mobile touch target. */
@@ -466,10 +502,10 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
   .rh-hero-inner { position: relative; z-index: 2; width: 100%; }
   .rh-hero h1 { overflow-wrap: anywhere; }
   .rh-hero--photo .crumbs, .rh-hero--photo .crumbs a, .rh-hero--photo .crumbs span[aria-current] { color: rgba(255, 255, 255, 0.88); }
-  .rh-credit { position: absolute; right: 0.6rem; top: 0.4rem; z-index: 2; margin: 0 !important; max-width: calc(100% - 1.2rem) !important; font-size: 0.68rem !important; color: rgba(255, 255, 255, 0.85) !important; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rh-credit { position: absolute; right: 0.6rem; top: 0.4rem; z-index: 2; margin: 0 !important; max-width: calc(100% - 1.2rem) !important; font-size: 0.8125rem !important; color: rgba(255, 255, 255, 0.85) !important; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .rh-credit a { color: inherit; }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .rh-credit { font-size: 0.78rem !important; white-space: normal; text-align: right; } } /* one line at 12px cut off the licence */
+  @media (max-width: 760px) { .rh-credit { font-size: 0.8125rem !important; white-space: normal; text-align: right; } } /* one line at 12px cut off the licence */
   .rh-intro { text-align: center; padding-top: clamp(1.2rem, 3vw, 1.8rem); }
   .rh-intro > .wrap > p:not(.rh-save) { color: var(--ink-soft); font-size: 1.15rem; max-width: 46ch; margin: 0.8rem auto 0; }
   .rh-intro .rh-save { justify-content: center; }

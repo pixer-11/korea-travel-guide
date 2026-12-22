@@ -120,20 +120,8 @@ const ogPhoto = pickOgPhoto([...placePhotos, ...events]);
 
   <EventsPicks lang={lang} upcoming={upcoming} today={today} card={card} trTitles={tr} distinctCountry={false} />
 
-  <EventsList lang={lang} upcoming={upcoming} past={past} card={card} trTitles={tr} today={today}>
-    <EventsFoot slot="before-past"
-      lang={lang}
-      countryLinks={otherCountries}
-      countriesTitle={e('otherTitle')}
-      countriesDek={e('otherDek')}
-      again={annualEndedThisYear(past, today)}
-      pastCount={past.length}
-      card={card}
-      trTitles={tr}
-    />
-  </EventsList>
-
-  <section class="section">
+  {/* After the picks, not after the archive (screen 7.9 of 9.8, 2026-12-22). */}
+  <section class="section evc-book">
     <div class="wrap">
       <div class="book-cta">
         <span class="book-cta-label">{t('ev.planningAround').replace('{country}', countryLabel)}</span>
@@ -151,6 +139,19 @@ const ogPhoto = pickOgPhoto([...placePhotos, ...events]);
       </div>
     </div>
   </section>
+
+  <EventsList lang={lang} upcoming={upcoming} past={past} card={card} trTitles={tr} today={today}>
+    <EventsFoot slot="before-past"
+      lang={lang}
+      countryLinks={otherCountries}
+      countriesTitle={e('otherTitle')}
+      countriesDek={e('otherDek')}
+      again={annualEndedThisYear(past, today)}
+      pastCount={past.length}
+      card={card}
+      trTitles={tr}
+    />
+  </EventsList>
 
   <Newsletter
     lang={lang}

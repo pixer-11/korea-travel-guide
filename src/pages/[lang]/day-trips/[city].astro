@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { siteHref } from '../../../lib/urls.mjs';
+import { translatedPosts } from '../../../lib/post-index.mjs';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
 import { useTranslations, localizePath, type Lang } from '../../../i18n/utils';
@@ -27,8 +28,7 @@ const cityLabel = localizePlace(hub.city, lang);
 // Share image: one of the neighbouring guides this hub is made of (2026-09-13).
 const ogPhoto = pickOgPhoto(hub.neighbors.flatMap((n: any) => n.posts));
 
-const translations = await getCollection('postI18n', ({ data }) => data.lang === lang);
-const trBySlug = new Map(translations.map((e) => [e.data.slug, e.data]));
+const trBySlug = await translatedPosts(lang);
 const cardTitle = (p: any) => trBySlug.get(p.id)?.title ?? p.data.title;
 const cardDesc = (p: any) => trBySlug.get(p.id)?.description ?? p.data.description;
 const cardHref = (p: any) => (trBySlug.has(p.id) ? `/${lang}/posts/${p.id}/` : `/posts/${p.id}/`);

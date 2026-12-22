@@ -59,7 +59,10 @@ const in14 = new Date(buildToday().getTime() + 13 * 86400000).toISOString().slic
 const saysSomething = (c: string) =>
   holidaysInRange(countryFacts, c, today, in14).length > 0 ||
   closuresInRange(posts, { country: c, fromISO: today, toISO: in14 }).length > 0;
-const initial = countries.find(saysSomething) ?? countries[0] ?? '';
+// The most-read countries are tried first: alphabetical order opened the page on
+// Argentina in every language, Japanese included (2026-12-22).
+const FIRST = ['Japan', 'South Korea', 'China', 'Thailand', 'Vietnam', 'Taiwan'];
+const initial = [...FIRST.filter((c) => countries.includes(c)), ...countries].find(saysSomething) ?? countries[0] ?? '';
 
 // Dictionary, then the translated title, then English — the shared rule in
 // i18n/places.ts (moved there on 2026-10-05 when the home rebuilt this trap).
@@ -111,7 +114,7 @@ const S = {
 const postBase = localizePath('/posts', lang);
 const locale = localeCodes[lang];
 const initialHtml = initial ? renderResults(island[initial], spanOf(today, in14), S, locale, postBase) : '';
-// `<` escaped so no name can close the <script> it rides in.
+// `<` escaped so no name can close the script tag it rides in.
 const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_DAYS }).replace(/</g, '\\u003c');
 ---
 
@@ -220,7 +223,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   .wc { max-width: 64rem; padding-block: clamp(1.75rem, 4vh, 3rem) 4rem; }
   .wc-badge {
     display: inline-block; margin: 0 0 0.9rem; padding: 0.3rem 0.8rem; border-radius: 999px;
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+    font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.02em;
     background: color-mix(in srgb, var(--wc-sage) 22%, var(--surface)); color: var(--wc-sage-ink);
   }
   .wc h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; margin: 0 0 0.7rem; letter-spacing: -0.02em; }
@@ -236,7 +239,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   .wc-field {
     display: flex; flex-direction: column; justify-content: center; gap: 0.1rem;
     padding: 0.55rem 1.1rem; border-radius: 22px; background: var(--surface-2);
-    font-size: 0.72rem; font-weight: 700; color: var(--muted); min-width: 0;
+    font-size: 0.8125rem; font-weight: 700; color: var(--muted); min-width: 0;
   }
   .wc-field select, .wc-field input {
     border: 0; padding: 0; background: transparent; color: var(--ink);
@@ -251,7 +254,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   }
   .wc-go:hover { background: var(--accent-deep); }
   .wc-go:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-  .wc-cap { margin: 0 0 1.4rem 1rem; font-size: 0.78rem; color: var(--muted); }
+  .wc-cap { margin: 0 0 1.4rem 1rem; font-size: 0.8125rem; color: var(--muted); }
 
   .wc-next { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
 
@@ -291,7 +294,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   }
   #wc-results :global(.wcv-panel h2), #wc-results :global(.wcv-plan h2) { font-size: 1.15rem; margin: 0; }
   #wc-results :global(.wcv-panel-head) { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1rem; margin: 0 0 1rem; }
-  #wc-results :global(.wcv-legend) { display: flex; gap: 0.9rem; margin: 0; font-size: 0.8rem; color: var(--ink-soft); }
+  #wc-results :global(.wcv-legend) { display: flex; gap: 0.9rem; margin: 0; font-size: 0.8125rem; color: var(--ink-soft); }
   #wc-results :global(.wcv-legend span) { display: inline-flex; align-items: center; gap: 0.35rem; }
   #wc-results :global(.wcv-legend .wcv-dot) { width: 0.8rem; height: 0.8rem; font-size: 0; }
   #wc-results :global(.wcv-ring) { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--accent); }
@@ -302,7 +305,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   #wc-results :global(.wcv-grid th), #wc-results :global(.wcv-grid td) { padding: 0.3rem 0.15rem; text-align: center; }
   #wc-results :global(.wcv-grid thead th) { font-weight: 700; vertical-align: bottom; padding-bottom: 0.5rem; }
   #wc-results :global(.wcv-grid thead time) { display: flex; flex-direction: column; align-items: center; line-height: 1.25; }
-  #wc-results :global(.wcv-wd) { font-size: 0.72rem; color: var(--muted); font-weight: 600; }
+  #wc-results :global(.wcv-wd) { font-size: 0.8125rem; color: var(--muted); font-weight: 600; }
   #wc-results :global(.wcv-grid thead th.wcv-hol time) {
     border: 2px solid var(--accent); border-radius: 12px; padding: 0.2rem 0.3rem; background: var(--accent-soft);
   }
@@ -313,7 +316,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   }
   #wc-results :global(.wcv-grid tbody th a) { color: var(--ink); text-decoration: none; }
   #wc-results :global(.wcv-grid tbody th a:hover) { text-decoration: underline; }
-  #wc-results :global(.wcv-city) { display: block; font-size: 0.74rem; color: var(--muted); font-weight: 500; }
+  #wc-results :global(.wcv-city) { display: block; font-size: 0.8125rem; color: var(--muted); font-weight: 500; }
   #wc-results :global(.wcv-grid tbody td) { border-top: 1px solid var(--line-soft); }
   #wc-results :global(.wcv-dot) {
     display: inline-flex; align-items: center; justify-content: center;
@@ -322,9 +325,9 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   #wc-results :global(.wcv-open) { background: var(--wc-open); }
   #wc-results :global(.wcv-closed) { background: var(--accent-deep); color: #fff; }
   #wc-results :global(.wcv-foot th), #wc-results :global(.wcv-foot td) { border-top: 1px solid var(--line); font-weight: 700; color: var(--ink-soft); padding-top: 0.6rem; }
-  #wc-results :global(.wcv-foot th) { font-size: 0.8rem; }
+  #wc-results :global(.wcv-foot th) { font-size: 0.8125rem; }
   #wc-results :global(.wcv-more) { margin: 0.8rem 0 0; font-size: 0.86rem; color: var(--ink-soft); line-height: 1.7; }
-  #wc-results :global(.wcv-note) { margin: 0.9rem 0 0; font-size: 0.8rem; color: var(--muted); line-height: 1.55; }
+  #wc-results :global(.wcv-note) { margin: 0.9rem 0 0; font-size: 0.8125rem; color: var(--muted); line-height: 1.55; }
   #wc-results :global(.wcv-empty) { margin: 0.6rem 0 0; color: var(--muted); }
 
   /* Holidays beside the plan — two halves that belong together. */
@@ -337,13 +340,13 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
     flex: none; width: 3rem; height: 3rem; border-radius: 50%; display: flex; flex-direction: column;
     align-items: center; justify-content: center; background: var(--accent-deep); color: #fff; font-weight: 800; font-size: 1.1rem; line-height: 1;
   }
-  #wc-results :global(.wcv-badge small) { font-size: 0.62rem; font-weight: 700; opacity: 0.9; margin-bottom: 0.15rem; }
+  #wc-results :global(.wcv-badge small) { font-size: 0.8125rem; font-weight: 700; opacity: 0.9; margin-bottom: 0.15rem; }
   #wc-results :global(.wcv-hols strong) { display: block; font-size: 0.98rem; }
-  #wc-results :global(.wcv-hols li small) { display: block; font-size: 0.8rem; color: var(--muted); margin-top: 0.1rem; }
+  #wc-results :global(.wcv-hols li small) { display: block; font-size: 0.8125rem; color: var(--muted); margin-top: 0.1rem; }
   /* The month inside the red date badge. The grey rule above also matched it
      (it is a <small> inside the <li>) and put grey text on red — unreadable on
      the live page (2026-09-24 visual check). */
-  #wc-results :global(.wcv-hols .wcv-badge small) { display: block; color: #fff; opacity: 0.9; font-size: 0.62rem; margin: 0 0 0.15rem; }
+  #wc-results :global(.wcv-hols .wcv-badge small) { display: block; color: #fff; opacity: 0.9; font-size: 0.8125rem; margin: 0 0 0.15rem; }
 
   #wc-results :global(.wcv-plan) { padding: 1.3rem 1.4rem; border-radius: var(--r-lg); background: var(--wc-olive); color: #f3efe4; }
   #wc-results :global(.wcv-plan h2) { color: #f3efe4; }
@@ -367,5 +370,5 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
     #wc-results :global(.wcv-grid tbody th) { min-width: 8.5rem; }
   }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .wc-field, #wc-results :global(.wcv-wd), #wc-results :global(.wcv-city), #wc-results :global(.wcv-badge small), #wc-results :global(.wcv-hols .wcv-badge small) { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .wc-field, #wc-results :global(.wcv-wd), #wc-results :global(.wcv-city), #wc-results :global(.wcv-badge small), #wc-results :global(.wcv-hols .wcv-badge small) { font-size: 0.8125rem; } }
 </style>

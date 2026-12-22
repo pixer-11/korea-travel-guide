@@ -26,6 +26,7 @@ test('hubs of only noindexed guides: out of the sitemap and noindex on the page,
 test('event guides carry their own disclosure, in every language', () => {
   const ui = read('../src/i18n/ui.ts');
   assert.equal((ui.match(/'post\.disclosureBodyEvent':/g) || []).length, 5);
+  assert.equal((ui.match(/'post\.disclosureBodyNoPlace':/g) || []).length, 5);
   assert.doesNotMatch(ui.match(/'post\.disclosureBodyEvent': '[^\n]*/)[0], /Google Places/);
-  assert.match(read('../src/components/PostArticle.astro'), /t\(isEvent \? 'post\.disclosureBodyEvent' : 'post\.disclosureBody'\)/);
+  assert.match(read('../src/components/PostArticle.astro'), /t\(isEvent \? 'post\.disclosureBodyEvent' : p \? 'post\.disclosureBody' : 'post\.disclosureBodyNoPlace'\)/);
 });

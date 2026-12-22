@@ -166,7 +166,7 @@ const jsonLd = {
   .ho-peak-bar { display: block; height: 6px; border-radius: 99px; background: var(--line-soft); overflow: hidden; }
   .ho-peak-bar i { display: block; height: 100%; width: calc(var(--heat) * 100%); background: var(--accent); border-radius: inherit; }
   .ho-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
-  .ho-chip { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.22rem 0.55rem 0.22rem 0.3rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--line-soft); font-size: 0.8rem; line-height: 1.2; max-width: 100%; }
+  .ho-chip { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.22rem 0.55rem 0.22rem 0.3rem; border-radius: 99px; background: var(--surface); border: 1px solid var(--line-soft); font-size: 0.8125rem; line-height: 1.2; max-width: 100%; }
   .ho-chip-c { font-weight: 700; white-space: nowrap; }
   .ho-chip-h { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 9rem; }
 
@@ -175,17 +175,17 @@ const jsonLd = {
   .ho-scroll { overflow-x: auto; max-width: 100%; }
   .ho-table { border-collapse: separate; border-spacing: 0; font-size: 0.84rem; min-width: 52rem; width: 100%; font-variant-numeric: tabular-nums; }
   .ho-table th, .ho-table td { padding: 0.32rem 0.3rem; text-align: center; border-bottom: 1px solid var(--line-soft); }
-  .ho-table thead th { font-size: 0.68rem; color: var(--muted); font-weight: 700; vertical-align: bottom; line-height: 1.2; }
+  .ho-table thead th { font-size: 0.8125rem; color: var(--muted); font-weight: 700; vertical-align: bottom; line-height: 1.2; }
   .ho-table thead th :global(svg) { display: block; margin: 0 auto 0.25rem; }
   .ho-table tbody th { position: sticky; left: 0; background: var(--surface); text-align: left; white-space: nowrap; font-weight: 600; z-index: 1; }
   .ho-table tr.ho-on td, .ho-table tr.ho-on th { background: color-mix(in srgb, var(--accent) calc(var(--heat) * 22%), var(--surface)); }
-  .ho-dot { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; font-weight: 800; font-size: 0.78rem; color: #fff; background: color-mix(in srgb, var(--accent) calc(45% + var(--d) * 55%), var(--surface)); }
+  .ho-dot { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; font-weight: 800; font-size: 0.8125rem; color: #fff; background: color-mix(in srgb, var(--accent) calc(45% + var(--d) * 55%), var(--surface)); }
   .ho-n { font-weight: 800; }
   .ho-table tr.ho-now th, .ho-table tr.ho-now td { box-shadow: inset 0 2px 0 var(--ink), inset 0 -2px 0 var(--ink); }
-  .ho-now-tag { display: inline-block; margin-left: 0.4rem; padding: 0.05rem 0.45rem; border-radius: 99px; background: var(--ink); color: var(--surface); font-size: 0.66rem; font-weight: 700; vertical-align: 0.1em; }
+  .ho-now-tag { display: inline-block; margin-left: 0.4rem; padding: 0.05rem 0.45rem; border-radius: 99px; background: var(--ink); color: var(--surface); font-size: 0.8125rem; font-weight: 700; vertical-align: 0.1em; }
   .ho-notes p { margin: 0 0 0.8rem; font-size: 0.92rem; color: var(--ink-soft); line-height: 1.6; }
   .ho-dl { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem !important; }
   .ho-next { margin: 1.25rem 0 0; }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .ho-table thead th, .ho-now-tag { font-size: 0.78rem; } }
+  @media (max-width: 760px) { .ho-table thead th, .ho-now-tag { font-size: 0.8125rem; } }
 </style>
