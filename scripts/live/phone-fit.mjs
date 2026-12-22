@@ -17,7 +17,11 @@ const PATHS = ['', 'destinations', 'destinations/japan', 'destinations/spain', '
   'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/when-to-go/japan/march', 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan',
   'my-trip', 'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul'];
 const LANGS = ['', '/ko', '/ja', '/es', '/zh'];
-const WIDTHS = [360, 390];
+const PHONES = [360, 390];
+// The narrowest two-column desktop, where the side column is tightest: the same Spanish label ran
+// 5.6px out of its cell there, and this check, on phones only, saw 0.8 (2026-12-22).
+const DESKTOP = 1100;
+const WIDTHS = [...PHONES, DESKTOP];
 // The strip's own width jumps where the card grid changes, so these are not evenly spaced.
 const STRIP_WIDTHS = [320, 375, 384, 412, 430, 480, 520, 540, 680, 760];
 
@@ -65,8 +69,10 @@ function collect() {
     if (!node.nodeValue.trim() || !el || ['SCRIPT', 'STYLE', 'NOSCRIPT', 'TEMPLATE', 'OPTION'].includes(el.tagName)) continue;
     // The strip is decoration read below; a screen-reader copy is 1px wide by design.
     if (!shown(el) || offPage(el) || el.closest('[aria-hidden="true"]') || el.getBoundingClientRect().width < 2) continue;
-    let cell = el;
-    while (cell && cell !== document.body && !/grid/.test(getComputedStyle(cell.parentElement).display)) cell = cell.parentElement;
+    let cell = el, inner = el;
+    while (cell && cell !== document.body && !/grid/.test(getComputedStyle(cell.parentElement).display)) { inner = cell; cell = cell.parentElement; }
+    // display:contents has no box of its own; the grid places its child (the /events rows on a desktop).
+    if (cell && cell !== document.body && getComputedStyle(cell).display === 'contents') cell = inner;
     if (!cell || cell === document.body) continue;
     let handled = false;
     for (let x = el; x; x = x.parentElement) {
@@ -121,8 +127,9 @@ async function read(pg, path, width, l) {
   for (const s of p.strips) for (const problem of monthStripProblems(s)) note(`월별 막대 ${problem.split('(')[0].replace(/[0-9.]+px/, '')}`, where, problem);
 }
 
-for (const width of [...WIDTHS, ...STRIP_WIDTHS]) {
-  const ctx = await b.newContext({ viewport: { width, height: 844 }, isMobile: true, hasTouch: true });
+async function sweep(width) {
+  const phone = width !== DESKTOP;
+  const ctx = await b.newContext({ viewport: { width, height: 844 }, isMobile: phone, hasTouch: phone });
   const pg = await ctx.newPage();
   const everyPage = WIDTHS.includes(width);
   for (const l of everyPage ? LANGS : ['']) for (const p of everyPage ? PATHS : ['destinations/japan']) {
@@ -130,8 +137,11 @@ for (const width of [...WIDTHS, ...STRIP_WIDTHS]) {
   }
   await ctx.close();
 }
+// The three full widths side by side: one after another took 4.5 minutes for two.
+await Promise.all(WIDTHS.map(sweep));
+for (const width of STRIP_WIDTHS) await sweep(width);
 await b.close();
 // A page that never loaded is not a clean page.
 if (pages < PATHS.length * LANGS.length * WIDTHS.length) note('읽은 쪽이 모자람', '', `${pages}쪽`);
 for (const [k, where] of found) console.log(`✗ ${k} — ${where}`);
-verdict(`휴대폰 잘림·칸 넘침·출처 잘림: ${found.size ? `${found.size}종` : `없음 (${pages}쪽 · 360/390px × 5개 언어)`}`, found.size > 0);
+verdict(`휴대폰 잘림·칸 넘침·출처 잘림: ${found.size ? `${found.size}종` : `없음 (${pages}쪽 · 360/390/1100px × 5개 언어)`}`, found.size > 0);

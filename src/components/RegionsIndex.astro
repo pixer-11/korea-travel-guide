@@ -610,7 +610,7 @@ const jsonLd = {
   .rg-letter-key { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--rg-peach); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; position: sticky; top: 170px; }
   .rg-letter:not(:has(.rg-letter-key)) { grid-template-columns: minmax(0, 1fr); }
   .rg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 8px; }
-  .rg-card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 10px 10px 10px 12px; display: grid; gap: 6px; align-content: start; }
+  .rg-card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 10px 10px 10px 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; align-content: start; }
   .rg-card.is-deep { background: var(--rg-green); border-color: transparent; }
   .rg-card-link { display: flex; gap: 10px; align-items: center; text-decoration: none; color: var(--ink); padding-right: 34px; }
   .rg-thumb { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; flex: none; background: linear-gradient(135deg, var(--rg-sand), var(--rg-green)); }
@@ -620,7 +620,7 @@ const jsonLd = {
   .rg-card-country { display: none; font-size: 0.8125rem; color: var(--muted); }
   .rg.is-alpha .rg-card-country { display: block; }
   .rg-card-n { display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
-  .rg-card-n i { flex: 1; height: 5px; border-radius: 999px; background: var(--rg-sand); overflow: hidden; min-width: 30px; }
+  .rg-card-n i { flex: 1; height: 5px; border-radius: 999px; background: var(--rg-sand); overflow: hidden; min-width: 14px; }
   .rg-card.is-deep .rg-card-n i { background: rgba(255,255,255,.55); }
   .rg-card-n em { display: block; height: 100%; background: #6f8a52; border-radius: inherit; }
   .rg-card .rg-fav { position: absolute; top: 10px; right: 8px; width: 28px; height: 28px; background: var(--rg-sand); }

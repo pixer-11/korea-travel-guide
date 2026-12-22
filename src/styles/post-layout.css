@@ -189,6 +189,9 @@
 .side-status-note { margin: 0.2rem 0 0; font-size: 0.8125rem; color: var(--muted); line-height: 1.45; }
 
 .side-row { display: grid; grid-template-columns: 5.2rem minmax(0, 1fr); gap: 0.2rem 0.7rem; padding: 0.5rem 0; border-top: 1px solid var(--line-soft); font-size: 0.9rem; }
+/* "VALORACIÓN" is 88.8px at 13px: it left the 83px column on a desktop and the 88px one on a phone
+   (live check, 2026-12-22, the day the label grew from 12px). One width for every screen. */
+html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 .side-k { font-size: 0.8125rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); padding-top: 0.12rem; }
 .side-v { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
 .side-sub { font-weight: 400; color: var(--muted); font-size: 0.84rem; }
@@ -238,7 +241,8 @@
 }
 .wtgc-now:hover { border-color: var(--pine); }
 .wtgc-now-k { display: block; margin-bottom: 0.35rem; font-size: 0.8125rem; font-weight: 700; color: var(--pine); }
-.wtgc-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.3rem; }
+/* Equal thirds, but the last never narrower than its word: "Precipitación" ran 3.6px past it. */
+.wtgc-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(min-content, 1fr); gap: 0.3rem; }
 .wtgc-stats span { display: grid; gap: 0.05rem; }
 .wtgc-stats b { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
 .wtgc-stats b i { font-style: normal; font-size: 0.8125rem; font-weight: 600; margin-left: 1px; }
@@ -314,7 +318,6 @@
   .pcrowd-row-days, .pcrowd-axis, .pcrowd-cell-k, .pcrowd-cell-v b, .pcrowd-legend, .pcrowd-note,
   .side-h, .side-status-note, .side-k, .side-toc a::before, .side-card-k, .side-card-note,
   .wtgc-now-k, .wtgc-stats b i, .wtgc-stats small, .wtgc-city { font-size: 0.8125rem; }
-  html[lang^='es'] .side-row { grid-template-columns: 5.5rem minmax(0, 1fr); } /* "VALORACIÓN" is 85px at 12px, the column 74 */
   /* Tap targets, 20-22px tall until 11-08. */
   .pcrowd-foot .pcrowd-more { display: inline-block; padding-block: 0.2rem; }
   .post-byline a { padding-block: 0.15rem; }

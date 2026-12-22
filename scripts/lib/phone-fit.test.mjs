@@ -73,7 +73,14 @@ test('the methodology rows are held to the card', () => {
 test('long Spanish labels keep a column they fit in', () => {
   assert.match(page('RegionsIndex.astro'), /\.rg-conts button:lang\(es\) \{ grid-template-columns: 94px 1fr 52px; \}/);
   const post = readFileSync(fileURLToPath(new URL('../../src/styles/post-layout.css', import.meta.url)), 'utf8');
-  assert.match(post, /html\[lang\^='es'\] \.side-row \{ grid-template-columns: 5\.5rem minmax\(0, 1fr\); \}/);
+  // "VALORACIÓN" with its letter spacing measures 6.83 times its font size (88.8px at 13px). The label grew
+  // from 12px on 2026-12-22 and this test, holding the old column, stayed green: tie the two together.
+  const label = Number(post.match(/^\.side-k \{ font-size: ([\d.]+)rem/m)[1]);
+  const columns = [...post.matchAll(/html\[lang\^='es'\] \.side-row \{ grid-template-columns: ([\d.]+)rem/g)];
+  assert.equal(columns.length, 1, 'one column width for every screen');
+  assert.ok(Number(columns[0][1]) >= label * 6.83 + 0.1, `${columns[0][1]}rem is too narrow for a ${label}rem label`);
+  const before = post.slice(0, post.search(/html\[lang\^='es'\] \.side-row/)).replace(/\/\*[\s\S]*?\*\//g, '');
+  assert.equal(before.split('{').length, before.split('}').length, 'outside every @media: a desktop needs it too');
 });
 
 // 2026-11-13 실서버 정기 검사 오탐: /zh/events 360px 에서 한 줄짜리 행사 이름 끝의 전각 닫는 따옴표.
