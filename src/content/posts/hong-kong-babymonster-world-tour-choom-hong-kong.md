@@ -1,12 +1,12 @@
 ---
 title: 'BABYMONSTER World Tour: CHOOM (Hong Kong): Dates, Tickets & Venue (Hong Kong)'
-description: 'BABYMONSTER World Tour: CHOOM (Hong Kong) plays AsiaWorld-Arena at AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island, on Saturday, January 9, 2027.'
+description: 'BABYMONSTER World Tour: CHOOM (Hong Kong) plays AsiaWorld-Arena at AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island, on three nights, January 8 to 10, 2027.'
 country: Hong Kong
 region: Hong Kong
 category: event
 pubDate: '2026-11-05'
-eventStartDate: '2027-01-09'
-eventEndDate: '2027-01-09'
+eventStartDate: '2027-01-08'
+eventEndDate: '2027-01-10'
 eventRecurring: false
 eventVenue: AsiaWorld-Arena
 eventPerformer:
@@ -25,29 +25,32 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: 'BABYMONSTER World Tour: CHOOM (Hong Kong) plays AsiaWorld-Arena at AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island, on Saturday, January 9, 2027. The easiest way there is the MTR Airport Express to AsiaWorld-Expo station, which stops at the venue''s door. Most fans base themselves in Tung Chung or the airport hotels so the late ride home is short.'
+quickAnswer: 'BABYMONSTER World Tour: CHOOM (Hong Kong) plays AsiaWorld-Arena at AsiaWorld-Expo, beside Hong Kong International Airport on Lantau Island, on three nights, January 8 to 10, 2027. The easiest way there is the MTR Airport Express to AsiaWorld-Expo station, which stops at the venue''s door. Most fans base themselves in Tung Chung or the airport hotels so the late ride home is short.'
 faq:
   - q: When and where is BABYMONSTER's CHOOM concert in Hong Kong?
-    a: It takes place on Saturday, January 9, 2027, at AsiaWorld-Arena, the largest hall at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport.
+    a: There are three shows at AsiaWorld-Arena, on Friday, January 8, 2027 at 20:00 and on Saturday, January 9 and Sunday, January 10 at 18:00. The arena is the largest hall at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport.
   - q: How do I get to AsiaWorld-Arena?
     a: Take the MTR Airport Express to AsiaWorld-Expo station, the stop right beside the halls, which trains serve on event days. The cheaper option is the Tung Chung Line to Tung Chung, then a short bus or taxi ride to the airport island.
   - q: Where are tickets sold?
-    a: Through the concert promoter's official ticketing platform, which BABYMONSTER's official YG channels link to. Ticket sales and transfers outside that platform are the most common source of scams at Hong Kong arena shows.
+    a: On Cityline, the seller AsiaWorld-Expo names for these shows. Sales opened on September 25, 2026. Ticket sales and transfers outside that platform are the most common source of scams at Hong Kong arena shows.
   - q: Where should I stay for the concert?
     a: Many fans stay at Hong Kong SkyCity Marriott beside AsiaWorld-Expo, the other airport hotels, or in Tung Chung. That keeps the trip home short when the Airport Express queues build after the show.
   - q: What is there to do nearby before the show?
     a: Tung Chung is next door. From there you can ride Ngong Ping 360 up to the Tian Tan Buddha, shop and eat at Citygate Outlets, or take a bus to the stilt-house village of Tai O.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
 eventOrganizer:
   name: Live Nation (HK) Limited
   url: https://www.livenation.hk/
+updatedDate: '2026-12-22'
+eventOffers:
+  url: https://shows.cityline.com/en/2027/babymonsterworldtour.html
 ---
 
-## A Saturday Night at the Edge of the Runway
+## Three Nights at the Edge of the Runway
 
-This show takes place on Saturday, January 9, 2027. BABYMONSTER, the seven-member girl group from YG Entertainment, bring their CHOOM world tour to AsiaWorld-Arena. The arena is the largest hall inside AsiaWorld-Expo, the convention complex on Chek Lap Kok, the island that also holds Hong Kong's airport.
+There are three shows, on January 8, 9 and 10, 2027. BABYMONSTER, the seven-member girl group from YG Entertainment, bring their CHOOM world tour to AsiaWorld-Arena. The arena is the largest hall inside AsiaWorld-Expo, the convention complex on Chek Lap Kok, the island that also holds Hong Kong's airport.
 
 The tour name is itself a hint. *Choom* (춤) is the Korean word for dance, and choreography is the group's calling card. They broke out in 2023 and 2024 with tracks such as "Batter Up" and "Sheesh". Expect an arena show built around big formation dance breaks rather than an acoustic evening.
 
@@ -55,7 +58,7 @@ The tour name is itself a hint. *Choom* (춤) is the Korean word for dance, and 
 
 The arena is a single huge rectangular hall. It has a flat floor and raised seating blocks on the sides, with no upper balconies stacked overhead. That layout shapes your night.
 
-- **Floor tickets** are usually standing zones on the flat floor. Sightlines depend on height and position, so many fans pick a spot near a zone barrier.
+- **Floor tickets** are seats this time. AsiaWorld-Expo lists every ticket for these shows as seated.
 - **Side seats** sit on raked blocks. They give a clear view of the whole formation, which suits a dance-focused group.
 - **The concourse** runs around the hall's outer edge. This is where merchandise, toilets and food stalls cluster.
 
@@ -71,7 +74,7 @@ The cheaper route is the Tung Chung Line to Tung Chung station, then a bus or ta
 
 ## Where the Tickets Live
 
-Tickets for K-pop arena shows in Hong Kong are sold through the concert promoter's official ticketing platform. BABYMONSTER's official YG channels point fans to the authorised seller for each tour stop. Seating plans, zone names and entry rules come from that seller, not from AsiaWorld-Expo itself.
+Tickets for the three Hong Kong shows are sold on Cityline, and sales opened on September 25, 2026. Seating plans, zone names and entry rules come from that seller, not from AsiaWorld-Expo itself.
 
 Resale is where fans most often get burned. Screenshots of QR codes, transfers through social media and "spare" tickets sold outside the venue are the usual scams at Hong Kong arena shows. Fans who pay through the official platform's own resale or transfer system avoid the problem.
 

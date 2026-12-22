@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { recheckAction, isDue, RECHECK_EVERY_DAYS } from './event-recheck.mjs';
+import { recheckAction, isDue, RECHECK_EVERY_DAYS, needsSecondLook, secondLook } from './event-recheck.mjs';
 import { applyVerdict } from './event-verify.mjs';
 
 const TODAY = '2026-12-01';
@@ -112,4 +112,19 @@ test('a rewrite escapes ~, checks its description, keeps a news source out of of
   assert.doesNotMatch(src, /officialSite: verdict\.sourceUrl/);
   assert.match(src, /eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE/);
   assert.match(src, /tally\[act\.action\]\+\+; \/\/ counted once it is done/);
+});
+
+// 12-22: a concert a day off was stamped as "a difference too small to rewrite for".
+test('a one-off concert a day off is asked about again, and moves only when both replies agree', () => {
+  const claim = { startDate: '2027-02-01', endDate: '2027-02-01' };
+  const ok = (startDate, endDate = startDate) => ({ ok: true, changed: ['dates'], item: { startDate, endDate, venue: 'Hall' } });
+  const stamp = { action: 'stamp' };
+  assert.equal(needsSecondLook({ claim, applied: ok('2027-02-02'), act: stamp }), true);
+  assert.equal(needsSecondLook({ claim, applied: ok('2027-02-01', '2027-02-02'), act: stamp }), true); // a second night
+  assert.equal(needsSecondLook({ claim, applied: ok('2027-02-01'), act: stamp }), false);
+  assert.equal(needsSecondLook({ claim, recurring: true, applied: ok('2027-02-02'), act: stamp }), false);
+  assert.equal(needsSecondLook({ claim: { startDate: '2026-12-01', endDate: '2027-01-05' }, applied: ok('2026-12-02', '2027-01-05'), act: stamp }), false);
+  assert.deepEqual(secondLook({ applied: ok('2027-02-02'), second: ok('2027-02-02') }), { action: 'rewrite', startDate: '2027-02-02', endDate: '2027-02-02', venue: 'Hall' });
+  assert.equal(secondLook({ applied: ok('2027-02-02'), second: ok('2027-02-01') }).action, 'stamp');
+  assert.equal(secondLook({ applied: ok('2027-02-02'), second: null }).action, 'stamp');
 });

@@ -40,11 +40,13 @@ faq:
   - q: Where can I eat near the arena before the show?
     a: Santa Giulia has few established restaurants. Most fans eat in Porta Romana or around Corso Lodi, a couple of M3 stops away, or in central Milan, then ride the metro down to Rogoredo.
 aiGenerated: true
-draft: false
+draft: true
 eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Vivo Concerti
   url: https://www.vivoconcerti.com
+heldReason: duplicate
+heldFinal: one night of the eleven-night run covered by milan-max-pezzali-concert, which is live and now receives this address. Decided 2026-12-22.
 ---
 
 ## Ten thousand voices that know every word

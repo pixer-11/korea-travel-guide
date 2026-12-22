@@ -1,13 +1,13 @@
 ---
 title: 'HYUKOH 33 Tour (Seoul): Dates, Tickets & Venue (Seoul)'
-description: HYUKOH 33 Tour (Seoul) is two concerts at Olympic Hall in Olympic Park, Songpa-gu, Seoul, on January 16 and 17, 2027.
+description: HYUKOH 33 Tour (Seoul) is three concerts at Olympic Hall in Olympic Park, Songpa-gu, Seoul, on January 15, 16 and 17, 2027.
 country: South Korea
 region: Seoul
 category: event
 pubDate: '2026-12-09'
-eventStartDate: '2027-01-16'
+eventStartDate: '2027-01-15'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-22'
 eventRecurring: false
 eventVenue: Olympic Hall, Olympic Park
 eventPerformer:
@@ -26,14 +26,14 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: HYUKOH 33 Tour (Seoul) is two concerts at Olympic Hall in Olympic Park, Songpa-gu, Seoul, on January 16 and 17, 2027. These are the opening nights of the HYUKOH [33] world tour, which then continues to Taipei, Tokyo, North America and London. Most fans reach the hall by subway, getting off at Olympic Park Station on Line 5.
+quickAnswer: HYUKOH 33 Tour (Seoul) is three concerts at Olympic Hall in Olympic Park, Songpa-gu, Seoul, on January 15, 16 and 17, 2027. These are the opening nights of the HYUKOH [33] world tour, which then continues to Taipei, Tokyo, North America and London. Most fans reach the hall by subway, getting off at Olympic Park Station on Line 5.
 faq:
   - q: When and where are the HYUKOH 33 Tour shows in Seoul?
-    a: There are two shows, on January 16 and 17, 2027, at Olympic Hall in Olympic Park, Songpa-gu, Seoul. They are the opening dates of the HYUKOH [33] world tour.
+    a: There are three shows at Olympic Hall in Olympic Park, Songpa-gu, Seoul, on Friday, January 15, 2027 at 20:00, Saturday, January 16 at 18:00 and Sunday, January 17 at 17:00. The Friday show was added after the first two sold out. They are the opening dates of the HYUKOH [33] world tour.
   - q: Which subway station is closest to Olympic Hall?
     a: Olympic Park Station on Line 5 is the stop most concertgoers use. Mongchontoseong (Line 8) and Hanseong Baekje (Line 9) are also on the park's edges, but from those you have a longer walk across open parkland.
   - q: Where does the tour go after Seoul?
-    a: After the two Seoul nights, the HYUKOH [33] tour continues to Taipei, Tokyo, North America and London.
+    a: After the three Seoul nights, the HYUKOH [33] tour continues to Taipei, Tokyo, North America and London.
   - q: What is the weather like in Seoul for a January concert?
     a: January is Seoul's coldest month. Daytime temperatures are often below freezing and the park is windy. Fans usually wear long padded coats and carry small bags, because coat storage at the venue is limited.
   - q: What else is there to see in Olympic Park?
@@ -43,11 +43,14 @@ draft: false
 eventOrganizer:
   name: Dooroodooroo Artist Company
   url: https://drdr.ac/
+updatedDate: '2026-12-22'
+eventOffers:
+  url: https://ticket.melon.com/csoon/detail.htm?csoonId=13227
 ---
 
-## Two nights in Songpa, January 16–17, 2027
+## Three nights in Songpa, January 15–17, 2027
 
-The [33] tour starts in Seoul. HYUKOH's world tour opens with two shows at Olympic Hall, inside Olympic Park, on January 16 and 17, 2027. After Seoul, the tour moves on to Taipei, Tokyo, North America and London.
+The [33] tour starts in Seoul. HYUKOH's world tour opens with three shows at Olympic Hall, inside Olympic Park, on January 15, 16 and 17, 2027. The first night was added after the 16th and 17th sold out, and its tickets went on sale on Melon Ticket on December 1. After Seoul, the tour moves on to Taipei, Tokyo, North America and London.
 
 That running order matters to fans. The Seoul crowd hears the show before months of travel have changed it. HYUKOH started out on Seoul's indie circuit before playing to audiences abroad, so opening at home rather than closing there feels deliberate.
 
@@ -89,7 +92,7 @@ Plenty of people still come in daylight for these sights:
 
 Korean concert nights have their own routine. Most tickets for shows like this are sold on Korean ticketing platforms, and several of them run English-language global pages for overseas buyers. International fans who collect tickets at the venue are usually asked to show a passport. The name on the booking has to match it.
 
-The merchandise booth, called the "MD" stand in Korean fan slang, usually opens well before doors. It draws its own long queue, and popular sizes can sell out on the first night. Many fans therefore buy merch on January 16 and come back with lighter bags on the 17th.
+The merchandise booth, called the "MD" stand in Korean fan slang, usually opens well before doors. It draws its own long queue, and popular sizes can sell out on the first night. Many fans therefore buy merch on the first night and come back with lighter bags the next day.
 
 Bag and coat storage is limited at most Seoul venues. Regulars bring a small bag and wear a coat that folds up. The organiser sets the rules on photos and filming, and staff hold up signs about them at the entrance. Korean crowds tend to follow those signs closely.
 
@@ -99,4 +102,4 @@ Once the show starts, the room sings along in Korean, often loudly, without any 
 
 Songpa-gu gives you plenty of options before and after the show. The Bangi-dong food alley is a short ride from the park, near Bangi Station on Line 5. It is a grid of barbecue restaurants and pojangmacha-style bars that stay busy late on weekend nights.
 
-Visitors flying in for both nights usually stay in Jamsil. It is close to Lotte World Tower and Seokchon Lake, and the subway connects it directly to Olympic Park. Hongdae and Mapo are a long ride across the city. They make sense for fans who want to spend the days between shows in the neighbourhoods where Seoul's indie scene began.
+Visitors flying in for more than one night usually stay in Jamsil. It is close to Lotte World Tower and Seokchon Lake, and the subway connects it directly to Olympic Park. Hongdae and Mapo are a long ride across the city. They make sense for fans who want to spend the days between shows in the neighbourhoods where Seoul's indie scene began.

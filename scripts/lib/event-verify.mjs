@@ -17,6 +17,7 @@
 // candidate gets one: confirmed facts go through, corrected ones are used, and
 // one the search cannot tie to a source is not written.
 import { objectInText } from './json-list.mjs';
+import { normalizeOffer } from '../../src/lib/eventOffers.mjs';
 
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const isIso = (s) => ISO.test(String(s ?? '')) && !Number.isNaN(Date.parse(`${s}T00:00:00Z`));
@@ -39,8 +40,8 @@ export function verifyPrompt(item, country) {
     `- "unconfirmed": the event exists but no source states dates for this edition (e.g. next year's dates are not announced yet, only last year's are).\n` +
     `- "not_found": no source shows this event happening in this city around these dates (the act is not playing there, or it was a different city or year).\n` +
     `Respond with ONLY one JSON object, no prose, no code fence: ` +
-    `{"status":"confirmed|corrected|unconfirmed|not_found","startDate":"YYYY-MM-DD or null","endDate":"YYYY-MM-DD or null (last day; same as startDate if one day)","city":"the city it is held in, or null","country":"the country it is held in, or null","inClaimedCity":true if it is held in the claimed city (any spelling or language of the same city) else false,"inClaimedCountry":true or false,"venue":"the named venue as the source names it, or null","sourceUrl":"the page that states the dates, or null","summary":"1-2 factual sentences: what, where, when — using the source's facts","note":"one short line: what differed, or why unconfirmed"}. ` +
-    `For several dates (e.g. concerts on 18, 19 and 22 January) give the first as startDate and the last as endDate and list them in summary. Never guess a date.`
+    `{"status":"confirmed|corrected|unconfirmed|not_found","startDate":"YYYY-MM-DD or null","endDate":"YYYY-MM-DD or null (last day; same as startDate if one day)","city":"the city it is held in, or null","country":"the country it is held in, or null","inClaimedCity":true if it is held in the claimed city (any spelling or language of the same city) else false,"inClaimedCountry":true or false,"venue":"the named venue as the source names it, or null","sourceUrl":"the page that states the dates, or null","ticketUrl":"the page where tickets for THIS edition are sold by the organiser, the venue or the ticket seller a source names as the official one, or null; never a resale site, a listing or a news article, and never a guess","summary":"1-2 factual sentences: what, where, when — using the source's facts","note":"one short line: what differed, or why unconfirmed"}. ` +
+    `For several dates (e.g. concerts on 18, 19 and 22 January) give the first as startDate and the last as endDate and list them in summary. A concert that sells out often gains an extra night weeks after the first announcement, before or after the original ones: look for added shows, and count them. Never guess a date.`
   );
 }
 
@@ -99,6 +100,13 @@ export function applyVerdict(item, verdict, country) {
   // The search's own summary carried the wrong dates in every case above; once
   // anything changed, the source's summary replaces it.
   if (changed.length && typeof verdict.summary === 'string' && verdict.summary.trim().length > 20) out.summary = verdict.summary.trim();
+  // Where tickets are sold, when the same search saw it (2026-12-22: 6 of 61
+  // upcoming competitions had a ticket page, so their button read "official
+  // site" or was missing). normalizeOffer refuses resellers and listings.
+  if (!normalizeOffer({ url: out.ticketUrl })?.url) {
+    const offer = normalizeOffer({ url: verdict.ticketUrl });
+    if (offer?.url) out.ticketUrl = offer.url;
+  }
   out.verifiedSource = verdict.sourceUrl;
   return { ok: true, item: out, changed };
 }

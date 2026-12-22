@@ -24,12 +24,12 @@ gallery: []
 tags:
   - qingdao
   - event
-quickAnswer: The Badminton Asia Mixed Team Championships 2027 takes place in Qingdao, China, from January 12 to 17, 2027. The organiser, Badminton Asia, publishes the venue, session schedule and ticket links on its official site. Fans usually plan around the knockout days at the end of the week, when the strongest East Asian teams meet.
+quickAnswer: The Badminton Asia Mixed Team Championships 2027 takes place in Qingdao, China, from January 12 to 17, 2027, at Qingdao Guoxin Gymnasium (青岛国信体育馆). Tickets have been on sale since December 13, 2026. Matches are played to 15 points, and the four semi-finalists qualify for the 2027 Sudirman Cup. Fans usually plan around the knockout days at the end of the week, when the strongest East Asian teams meet.
 faq:
   - q: When are the Badminton Asia Mixed Team Championships 2027?
     a: The tournament takes place in Qingdao, China, from January 12 to 17, 2027. Group play fills the early days, and the knockout ties land at the end of the week.
   - q: Where are tickets and the venue listed?
-    a: Badminton Asia, the organiser, publishes the venue, session schedule and ticket links on its official site. Ticketed events in China often tie entry to ID, and foreign fans use their passport number.
+    a: The venue is Qingdao Guoxin Gymnasium (青岛国信体育馆). Ticket sales opened on December 13, 2026, with a discount for early buyers. Ticketed events in China often tie entry to ID, and foreign fans use their passport number.
   - q: How do I get to Qingdao for the event?
     a: International visitors usually fly into Qingdao Jiaodong International Airport, which the Qingdao Metro links to the city. High-speed trains from Beijing and Shanghai arrive at Qingdao North Station or the central Qingdao Station.
   - q: What is the weather like in Qingdao in January?
@@ -38,7 +38,9 @@ faq:
     a: Within a short ride of each other you have the Tsingtao Brewery Museum on Dengzhou Road, Zhanqiao Pier, the villa streets of Badaguan and May Fourth Square. Laoshan, east of the city, fills a full rest day with coastal trails and Taoist temples.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
+eventVenue: Qingdao Guoxin Gymnasium
+updatedDate: '2026-12-22'
 ---
 
 ## Six days of team badminton on the Yellow Sea
@@ -57,7 +59,7 @@ The later days narrow down to the knockout rounds. The final weekend of January 
 - **Knockouts:** shorter, louder, the matches most fans travel for
 - **Final day:** the deciding tie, with the trophy presented courtside
 
-Badminton Asia publishes the official draw, the order of play and the venue details on its own site. Ticket links appear there as well.
+This is the first major international event in Asia played under the new scoring, best of three games to 15 points instead of 21. Games are shorter, so the tight finish comes sooner. The championships are also the Asian qualifier for the 2027 Sudirman Cup, and the four semi-finalists earn a place there.
 
 ## Cheering in a Chinese arena
 

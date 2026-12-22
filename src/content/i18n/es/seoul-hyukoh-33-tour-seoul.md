@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: seoul-hyukoh-33-tour-seoul
-srcHash: '98a210116820'
+srcHash: '0a989f4c1546'
 title: 'HYUKOH 33 Tour (Seúl): fechas, entradas y recinto'
-description: El HYUKOH 33 Tour en Seúl consta de dos conciertos en el Olympic Hall del Parque Olímpico (Olympic Park), en el distrito de Songpa-gu, los días 16 y 17 de enero de 2027.
-quickAnswer: El HYUKOH 33 Tour en Seúl consta de dos conciertos en el Olympic Hall del Parque Olímpico (Olympic Park), en el distrito de Songpa-gu, los días 16 y 17 de enero de 2027. Con estas dos noches arranca la gira mundial [33] de HYUKOH, que después sigue por Taipéi, Tokio, Norteamérica y Londres. La mayoría de los seguidores llega en metro y se baja en la estación Olympic Park, de la línea 5.
+description: El HYUKOH 33 Tour en Seúl consta de tres conciertos en el Olympic Hall del Parque Olímpico (Olympic Park), en el distrito de Songpa-gu, los días 15, 16 y 17 de enero de 2027.
+quickAnswer: El HYUKOH 33 Tour en Seúl consta de tres conciertos en el Olympic Hall del Parque Olímpico (Olympic Park), en el distrito de Songpa-gu, los días 15, 16 y 17 de enero de 2027. Con estas tres noches arranca la gira mundial [33] de HYUKOH, que después sigue por Taipéi, Tokio, Norteamérica y Londres. La mayoría de los seguidores llega en metro y se baja en la estación Olympic Park, de la línea 5.
 faq:
   - q: ¿Cuándo y dónde son los conciertos del HYUKOH 33 Tour en Seúl?
-    a: Son dos conciertos, los días 16 y 17 de enero de 2027, en el Olympic Hall del Parque Olímpico, en Songpa-gu (Seúl). Con ellos se inaugura la gira mundial [33] de HYUKOH.
+    a: Son tres conciertos en el Olympic Hall del Parque Olímpico, en Songpa-gu (Seúl), el viernes 15 de enero de 2027 a las 20:00, el sábado 16 a las 18:00 y el domingo 17 a las 17:00. El del viernes se añadió al agotarse los dos primeros. Con ellos se inaugura la gira mundial [33] de HYUKOH.
   - q: ¿Qué estación de metro queda más cerca del Olympic Hall?
     a: La mayoría del público utiliza la estación Olympic Park, de la línea 5. En los límites del parque también se encuentran las estaciones Mongchontoseong (línea 8) y Hanseong Baekje (línea 9), aunque desde ellas hay que recorrer a pie un trecho más largo de parque abierto.
   - q: ¿Adónde va la gira después de Seúl?
-    a: Tras las dos noches de Seúl, la gira [33] de HYUKOH sigue por Taipéi, Tokio, Norteamérica y Londres.
+    a: Tras las tres noches de Seúl, la gira [33] de HYUKOH sigue por Taipéi, Tokio, Norteamérica y Londres.
   - q: ¿Qué tiempo hace en Seúl en enero, el mes de los conciertos?
     a: Enero es el mes más frío en Seúl. Durante el día las temperaturas suelen quedarse bajo cero y en el parque sopla mucho viento. Como el guardarropa del recinto es limitado, los asistentes suelen llevar abrigos largos acolchados y bolsos pequeños.
   - q: ¿Qué más se puede visitar en el Parque Olímpico?
     a: En el parque se encuentran las murallas de tierra de la fortaleza de Mongchontoseong, el célebre Árbol Solitario, tan fotografiado, la Puerta de la Paz Mundial (World Peace Gate) y el Museo de Arte SOMA. Entre todos ellos hay de sobra para llenar una buena tarde antes del concierto.
 ---
 
-## Dos noches en Songpa, del 16 al 17 de enero de 2027
+## Tres noches en Songpa, del 15 al 17 de enero de 2027
 
-Seúl es el punto de partida de la gira [33]. La gira mundial de HYUKOH arranca con dos conciertos en el Olympic Hall, dentro del Parque Olímpico (Olympic Park), los días 16 y 17 de enero de 2027. Después de Seúl, el recorrido continúa por Taipéi, Tokio, Norteamérica y Londres.
+Seúl es el punto de partida de la gira [33]. La gira mundial de HYUKOH arranca con tres conciertos en el Olympic Hall, dentro del Parque Olímpico (Olympic Park), los días 15, 16 y 17 de enero de 2027. La primera noche se añadió cuando se agotaron las del 16 y el 17, y sus entradas salieron a la venta en Melon Ticket el 1 de diciembre. Después de Seúl, el recorrido continúa por Taipéi, Tokio, Norteamérica y Londres.
 
 Para los seguidores, ese orden tiene su importancia. El público de Seúl escucha el espectáculo antes de que meses de carretera lo transformen. HYUKOH se formó en el circuito independiente de Seúl antes de actuar ante públicos de otros países, de modo que empezar en casa, y no terminar allí, parece una decisión meditada.
 
@@ -62,7 +62,7 @@ Aun así, mucha gente se acerca de día para ver estos lugares:
 
 Los conciertos en Corea tienen su propia rutina. La mayoría de las entradas para espectáculos de este tipo se venden en plataformas coreanas, varias de las cuales disponen de páginas internacionales en inglés para compradores extranjeros. A los seguidores de otros países que recogen sus entradas en el recinto se les suele pedir el pasaporte, y el nombre de la reserva tiene que coincidir con el que figura en él.
 
-El puesto de artículos oficiales, al que los aficionados coreanos llaman «MD», suele abrir mucho antes que las puertas. Allí se forma una larga cola propia, y las tallas más solicitadas pueden agotarse la primera noche. Por eso muchos compran los artículos el 16 de enero y vuelven el 17 con el bolso más ligero.
+El puesto de artículos oficiales, al que los aficionados coreanos llaman «MD», suele abrir mucho antes que las puertas. Allí se forma una larga cola propia, y las tallas más solicitadas pueden agotarse la primera noche. Por eso muchos compran los artículos la primera noche y vuelven al día siguiente con el bolso más ligero.
 
 En la mayoría de las salas de Seúl, el espacio para dejar bolsos y abrigos es limitado. Los habituales llevan un bolso pequeño y un abrigo que se pueda doblar. Las normas sobre fotos y grabaciones las fija el organizador, y en la entrada el personal muestra carteles que las recuerdan. El público coreano suele respetarlas al pie de la letra.
 
@@ -72,4 +72,4 @@ Una vez empieza el concierto, la sala canta en coreano, a menudo a pleno pulmón
 
 Songpa-gu ofrece muchas opciones antes y después del concierto. A poca distancia del parque, cerca de la estación Bangi de la línea 5, se encuentra el callejón gastronómico de Bangi-dong: una cuadrícula de restaurantes de barbacoa y bares al estilo de los pojangmacha que siguen llenos hasta tarde las noches de fin de semana.
 
-Quienes llegan en avión para las dos noches suelen alojarse en Jamsil, cerca de la Lotte World Tower y del lago Seokchon, con conexión directa en metro con el Parque Olímpico. Hongdae y Mapo quedan al otro lado de la ciudad, a un largo trayecto, pero tienen sentido para quienes quieran pasar los días entre conciertos en los barrios donde nació la escena independiente de Seúl.
+Quienes llegan en avión para más de una noche suelen alojarse en Jamsil, cerca de la Lotte World Tower y del lago Seokchon, con conexión directa en metro con el Parque Olímpico. Hongdae y Mapo quedan al otro lado de la ciudad, a un largo trayecto, pero tienen sentido para quienes quieran pasar los días entre conciertos en los barrios donde nació la escena independiente de Seúl.

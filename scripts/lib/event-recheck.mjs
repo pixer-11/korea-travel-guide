@@ -77,6 +77,29 @@ export function recheckAction({ claim, country = '', recurring = false, verdict,
   return { action: 'stamp' };
 }
 
+/**
+ * A one-off event of a few days whose dates differ by a single day. "Too small
+ * to rewrite for" holds for a festival; for a concert it sends the reader on the
+ * wrong night, and 9 of 134 stamped guides carried such a difference in December
+ * (2026-12-22). One reply is not enough to change a date on, so the same event
+ * is asked about once more WITHOUT its dates (secondLook decides).
+ */
+export function needsSecondLook({ claim, recurring = false, applied, act }) {
+  if (act?.action !== 'stamp' || recurring || !applied?.ok) return false;
+  const { startDate, endDate } = applied.item ?? {};
+  const end = claim?.endDate || claim?.startDate;
+  if (!ISO.test(String(startDate ?? '')) || (startDate === claim.startDate && endDate === end)) return false;
+  return days(claim.startDate, end) <= 3 && days(startDate, endDate) <= 3;
+}
+
+/** The second reply agrees on both dates → rewrite; anything else leaves the guide as it is. */
+export function secondLook({ applied, second }) {
+  const a = applied?.item ?? {}, b = second?.item ?? {};
+  return second?.ok && a.startDate === b.startDate && a.endDate === b.endDate
+    ? { action: 'rewrite', startDate: a.startDate, endDate: a.endDate, venue: a.venue ?? null }
+    : { action: 'stamp' };
+}
+
 /** Due for a re-check: never checked, or last checked RECHECK_EVERY_DAYS or more ago. */
 export const RECHECK_EVERY_DAYS = 21;
 export function isDue(verifiedOn, today, checkedOn) {

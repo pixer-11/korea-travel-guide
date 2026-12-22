@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: paris-aespa-synk-compl-xity-tour
-srcHash: '035bb36befe4'
+srcHash: '1084e0f88606'
 title: 'aespa SYNK: COMPLÆXITY巡演巴黎站：日期、门票与场馆'
-description: 'aespa SYNK: COMPLÆXITY巡演巴黎站的日程为2027年2月，场馆是巴黎第十二区贝尔西街区的雅高体育馆（Accor Arena）。'
-quickAnswer: 'aespa SYNK: COMPLÆXITY巡演巴黎站的日程为2027年2月，场馆是巴黎第十二区贝尔西（Bercy）街区的雅高体育馆（Accor Arena）。场馆紧挨地铁6号线和14号线的贝尔西站。演出日历和门票销售都在体育馆官网上。'
+description: 'aespa SYNK: COMPLÆXITY巡演巴黎站的日程为2027年2月2日（星期二），场馆是巴黎第十二区贝尔西街区的雅高体育馆（Accor Arena）。'
+quickAnswer: 'aespa SYNK: COMPLÆXITY巡演巴黎站的日程为2027年2月2日（星期二），场馆是巴黎第十二区贝尔西（Bercy）街区的雅高体育馆（Accor Arena）。场馆紧挨地铁6号线和14号线的贝尔西站。演出日历和门票销售都在体育馆官网上。'
 faq:
   - q: 'aespa SYNK: COMPLÆXITY巡演巴黎站在哪里举办？'
     a: 在第十二区的雅高体育馆（Accor Arena），地址为8 Boulevard de Bercy。这座场馆1984年启用时叫“贝尔西”（Bercy），巴黎人至今仍沿用这个老名字。
   - q: 巴黎站演唱会是什么时候？
-    a: 巡演巴黎站的日程为2027年2月，场馆是雅高体育馆。演出日历和门票销售都在体育馆官网上。
+    a: 2027年2月2日（星期二）20:00，场馆是雅高体育馆。官方门票在体育馆自己的售票网站发售。
   - q: 离雅高体育馆最近的地铁站是哪个？
     a: 6号线和14号线的贝尔西站（Bercy），出站就是体育馆前广场。从里昂火车站（Gare de Lyon，RER A线和D线、地铁1号线和14号线）步行过来约10–15分钟。14号线还可直达奥利机场（Orly）。
   - q: 门票上的“fosse”和“gradins”是什么意思？
@@ -20,13 +20,13 @@ faq:
 
 ## 塞纳河畔的“草坡金字塔”
 
-想象一座四壁铺满草坪的金字塔。雅高体育馆（Accor Arena）的斜墙上种着青草，钢架屋顶耸立在巴黎东部的塞纳河右岸。aespa的SYNK: COMPLÆXITY世界巡演巴黎站，日程为2027年2月，就在这座建筑里。
+想象一座四壁铺满草坪的金字塔。雅高体育馆（Accor Arena）的斜墙上种着青草，钢架屋顶耸立在巴黎东部的塞纳河右岸。aespa的SYNK: COMPLÆXITY世界巡演巴黎站，日程为2027年2月2日，就在这座建筑里。
 
 这支SM娱乐旗下的女团共有四名成员：Karina、Giselle、Winter和Ningning。她们于2020年11月凭《Black Mamba》出道，此后陆续推出《Next Level》《Savage》《Supernova》《Armageddon》《Whiplash》等作品。SYNK是她们的演唱会系列名称，此前几轮分别名为HYPER LINE和PARALLEL LINE。
 
 ## 场馆与演出之夜
 
-演出地点为雅高体育馆，地址是8 Boulevard de Bercy，时间为2027年2月。这里是法国规模最大的室内演出场馆之一，1984年以“巴黎贝尔西综合体育馆”（Palais Omnisports de Paris-Bercy）之名落成，巴黎人至今仍习惯叫它“贝尔西”。2015年的大规模翻修重建了大厅和座席。
+演出地点为雅高体育馆，地址是8 Boulevard de Bercy，时间为2027年2月2日（星期二）20:00。这里是法国规模最大的室内演出场馆之一，1984年以“巴黎贝尔西综合体育馆”（Palais Omnisports de Paris-Bercy）之名落成，巴黎人至今仍习惯叫它“贝尔西”。2015年的大规模翻修重建了大厅和座席。
 
 举办演唱会时，场内通常分为两种区域：
 

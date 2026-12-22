@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: qingdao-badminton-asia-mixed-team-championships-2027
-srcHash: 'd3543350d6d6'
+srcHash: 'd4d16599a783'
 title: 'Campeonato Asiático de Bádminton por Equipos Mixtos 2027: fechas, entradas y sede (Qingdao)'
 description: El Campeonato Asiático de Bádminton por Equipos Mixtos 2027 tiene como sede la ciudad china de Qingdao, con fechas del 12 al 17 de enero de 2027.
-quickAnswer: Las fechas del Campeonato Asiático de Bádminton por Equipos Mixtos 2027 son del 12 al 17 de enero de 2027, y la sede es Qingdao (China). Badminton Asia, entidad organizadora, publica en su web oficial la sede, el calendario de sesiones y los enlaces para comprar entradas. Los aficionados suelen organizar el viaje en torno a las eliminatorias de final de semana, que es cuando se enfrentan las selecciones más fuertes de Asia Oriental.
+quickAnswer: Las fechas del Campeonato Asiático de Bádminton por Equipos Mixtos 2027 son del 12 al 17 de enero de 2027, y la sede es el Guoxin Gymnasium de Qingdao (青岛国信体育馆), en China. Las entradas están a la venta desde el 13 de diciembre de 2026. Se juega a 15 puntos, y los cuatro semifinalistas se clasifican para la Sudirman Cup 2027. Los aficionados suelen organizar el viaje en torno a las eliminatorias de final de semana, que es cuando se enfrentan las selecciones más fuertes de Asia Oriental.
 faq:
   - q: ¿Cuáles son las fechas del Campeonato Asiático de Bádminton por Equipos Mixtos 2027?
     a: El torneo se disputa en Qingdao (China) del 12 al 17 de enero de 2027. Los primeros días corresponden a la fase de grupos, y las eliminatorias quedan para el final de la semana.
   - q: ¿Dónde se publican las entradas y la sede?
-    a: La sede, el calendario de sesiones y los enlaces de venta de entradas los publica en su web oficial Badminton Asia, la entidad organizadora. En China es habitual que el acceso a los eventos con entrada vaya ligado a un documento de identidad; los aficionados extranjeros utilizan el número de pasaporte.
+    a: La sede es el Guoxin Gymnasium de Qingdao (青岛国信体育馆). La venta de entradas se abrió el 13 de diciembre de 2026, con descuento por compra anticipada. En China es habitual que el acceso a los eventos con entrada vaya ligado a un documento de identidad; los aficionados extranjeros utilizan el número de pasaporte.
   - q: ¿Cómo se llega a Qingdao para asistir al torneo?
     a: Lo habitual entre los viajeros internacionales es volar al Aeropuerto Internacional de Qingdao Jiaodong (Qingdao Jiaodong International Airport), conectado con la ciudad por el metro de Qingdao. Desde Pekín y Shanghái, los trenes de alta velocidad llegan a la estación de Qingdao Norte (Qingdao North Station) o a la estación central de Qingdao.
   - q: ¿Qué tiempo hace en Qingdao en enero?
@@ -34,7 +34,7 @@ En los últimos días el torneo se reduce a las rondas eliminatorias. Los enfren
 - **Eliminatorias:** sesiones más cortas y ruidosas, con los partidos que motivan el viaje de la mayoría de los aficionados
 - **Jornada final:** la eliminatoria decisiva y la entrega del trofeo a pie de pista
 
-En su propia web, Badminton Asia publica el cuadro oficial, el orden de juego y los datos de la sede. Allí figuran también los enlaces para las entradas.
+Es la primera gran cita internacional en Asia con el nuevo sistema de puntuación, al mejor de tres juegos de 15 puntos en lugar de 21. Los juegos son más cortos y el momento decisivo llega antes. El campeonato es además el clasificatorio asiático para la Sudirman Cup 2027, y los cuatro semifinalistas obtienen plaza.
 
 ## Animar en un pabellón chino
 

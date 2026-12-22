@@ -1,12 +1,12 @@
 ---
 title: 'Max Pezzali Concert: Dates, Tickets & Venue (Milan)'
-description: The Max Pezzali Concert in Milan takes place on Wednesday, December 23, 2026, at Unipol Dome in the Santa Giulia district on the city's south-eastern edge.
+description: The Max Pezzali Concert in Milan is a run of eleven nights, from December 22, 2026 to January 9, 2027, at Unipol Dome in the Santa Giulia district on the city's south-eastern edge.
 country: Italy
 region: Milan
 category: event
 pubDate: '2026-11-12'
-eventStartDate: '2026-12-23'
-eventEndDate: '2026-12-23'
+eventStartDate: '2026-12-22'
+eventEndDate: '2027-01-09'
 eventRecurring: false
 eventVenue: Unipol Dome
 eventPerformer:
@@ -27,29 +27,32 @@ gallery: []
 tags:
   - milan
   - event
-quickAnswer: The Max Pezzali Concert in Milan takes place on Wednesday, December 23, 2026, at Unipol Dome in the Santa Giulia district on the city's south-eastern edge. The easiest way there is the M3 yellow metro line or a train to Rogoredo, then on foot into Santa Giulia. The organiser publishes door times and ticket links on its official site.
+quickAnswer: The Max Pezzali Concert in Milan is a run of eleven nights, from December 22, 2026 to January 9, 2027, at Unipol Dome in the Santa Giulia district on the city's south-eastern edge. The easiest way there is the M3 yellow metro line or a train to Rogoredo, then on foot into Santa Giulia. The organiser publishes door times and ticket links on its official site.
 faq:
   - q: When and where is the Max Pezzali concert in Milan?
-    a: It takes place on Wednesday, December 23, 2026, at Unipol Dome, the indoor arena in the Santa Giulia district on Milan's south-eastern side, near Rogoredo.
+    a: There are eleven nights, on December 22, 23, 26, 27, 29 and 30, 2026 and January 3, 4, 6, 8 and 9, 2027, at Unipol Dome, the indoor arena in the Santa Giulia district on Milan's south-eastern side, near Rogoredo.
   - q: How do I get to Unipol Dome by public transport?
     a: Take the M3 yellow metro line to Rogoredo. It runs direct from Milano Centrale and Duomo. Rogoredo is also a mainline and suburban rail station (S1, S2, S13 plus high-speed trains). From there, concertgoers walk on into Santa Giulia.
   - q: Where are tickets sold?
-    a: The organiser publishes the ticket links and door times on its official site, and Max Pezzali's own channels list his tour dates. Large Italian concerts usually sell named tickets, so the buyer's name may be checked against photo ID at the gate.
+    a: On TicketOne, the seller Unipol Dome links to. The promoter, Vivo Concerti, listed all eleven Milan nights as sold out on December 22, 2026. Large Italian concerts usually sell named tickets, so the buyer's name may be checked against photo ID at the gate.
   - q: What songs does the crowd expect?
     a: 'There is no setlist here. The songs Italian audiences know by heart come from his 883 years and solo career: ''Hanno ucciso l''Uomo Ragno'', ''Come mai'', ''Gli anni'', ''Nord sud ovest est'', ''Sei un mito'' and ''La regola dell''amico''.'
   - q: Where do visitors usually stay for the show?
     a: Usually near Milano Centrale or around Porta Romana. Both are on the M3, which runs direct to Rogoredo with no change. With Christmas travel peaking on December 23–24, many out-of-town fans stay the night rather than catch a late train.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
 eventOrganizer:
   name: Vivo Concerti
   url: https://www.vivoconcerti.com
+updatedDate: '2026-12-22'
+eventOffers:
+  url: https://www.ticketone.it/en/artist/max-pezzali/
 ---
 
 ## A Pezzali night at Unipol Dome
 
-Max Pezzali plays Unipol Dome on December 23, 2026. That is a Wednesday, two days before Christmas, in a city already lit up for the holidays.
+Max Pezzali plays Unipol Dome eleven times between December 22, 2026 and January 9, 2027. The nights are December 22, 23, 26, 27, 29 and 30, then January 3, 4, 6, 8 and 9, in a city lit up for the holidays.
 
 The venue is the newer indoor arena in Santa Giulia, the redevelopment district on Milan's south-eastern side near Rogoredo. Expect a modern bowl with seated tiers rising around the floor, built for big crowds rather than intimacy. For a singer whose songs Italians learned at school discos, that scale suits him.
 
@@ -77,9 +80,9 @@ Rogoredo is also a mainline railway station. High-speed Trenitalia and Italo tra
 
 From Rogoredo, concertgoers continue on foot into the Santa Giulia development towards the arena. On a concert night the walk is easy to follow: thousands of people move the same way. Driving is possible, but the roads around Rogoredo and the eastern ring road get slow when an arena empties. Most people go by rail.
 
-## Two days before Christmas
+## Milan in the holiday weeks
 
-The date shapes the whole evening. December 23 falls in the final stretch of Milan's holiday season, when shops stay busy and the centre fills with people doing last-minute errands.
+The dates shape the evening. The first two nights fall in the last rush before Christmas, when shops stay busy and the centre fills with people doing last-minute errands.
 
 Visitors coming in for the show often make a day of it in town first. The Galleria Vittorio Emanuele II and Piazza del Duomo are the classic pair, and both sit one M3 stop past Missori from the line you'll take to the arena. From Duomo it is a direct ride south to Rogoredo, so nobody has to cross town at rush hour with a change of trains.
 

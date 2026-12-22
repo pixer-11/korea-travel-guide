@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: hong-kong-babymonster-world-tour-choom-hong-kong
-srcHash: 'd1f21dd94a8c'
+srcHash: 'f96f5c24f46f'
 title: 'BABYMONSTER World Tour: CHOOM (Hong Kong): fechas, entradas y recinto (Hong Kong)'
-description: 'El sábado 9 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.'
-quickAnswer: 'El sábado 9 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, lo más cómodo es el Airport Express del MTR hasta la estación AsiaWorld-Expo, que deja al público a las puertas del recinto. La mayoría de los fans se aloja en Tung Chung o en los hoteles del aeropuerto, así el regreso de madrugada es corto.'
+description: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.'
+quickAnswer: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, lo más cómodo es el Airport Express del MTR hasta la estación AsiaWorld-Expo, que deja al público a las puertas del recinto. La mayoría de los fans se aloja en Tung Chung o en los hoteles del aeropuerto, así el regreso de madrugada es corto.'
 faq:
   - q: ¿Cuándo y dónde es el concierto CHOOM de BABYMONSTER en Hong Kong?
-    a: El concierto es el sábado 9 de enero de 2027 en el AsiaWorld-Arena, el pabellón más grande del AsiaWorld-Expo, situado en Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
+    a: Son tres conciertos, el viernes 8 de enero de 2027 a las 20:00, y el sábado 9 y el domingo 10 a las 18:00. Se celebran en el AsiaWorld-Arena, el pabellón más grande del AsiaWorld-Expo, situado en Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
   - q: ¿Cómo se llega al AsiaWorld-Arena?
     a: Con el Airport Express del MTR hasta la estación AsiaWorld-Expo, que está justo al lado de los pabellones y tiene servicio de trenes los días de evento. La opción más económica es la línea Tung Chung hasta la estación de Tung Chung y, desde allí, un breve trayecto en autobús o en taxi hasta la isla del aeropuerto.
   - q: ¿Dónde se venden las entradas?
-    a: En la plataforma oficial de venta del promotor del concierto, a la que remiten los canales oficiales de YG dedicados a BABYMONSTER. La venta y la transferencia de entradas fuera de esa plataforma son la causa más habitual de estafas en los conciertos en grandes recintos de Hong Kong.
+    a: En Cityline, el vendedor que indica AsiaWorld-Expo para estos conciertos. La venta se abrió el 25 de septiembre de 2026. La venta y la transferencia de entradas fuera de esa plataforma son la causa más habitual de estafas en los conciertos en grandes recintos de Hong Kong.
   - q: ¿Dónde conviene alojarse para el concierto?
     a: Muchos fans se hospedan en el Hong Kong SkyCity Marriott, junto al AsiaWorld-Expo, en otros hoteles del aeropuerto o en Tung Chung. Así el regreso es corto cuando, al terminar el concierto, se forman colas para el Airport Express.
   - q: ¿Qué se puede hacer cerca antes del concierto?
     a: Tung Chung está al lado. Desde allí se puede subir en el teleférico Ngong Ping 360 hasta el Buda Tian Tan, comer y hacer compras en Citygate Outlets o tomar un autobús hasta Tai O, el pueblo de casas sobre pilotes.
 ---
 
-## Un sábado por la noche junto a la pista de aterrizaje
+## Tres noches junto a la pista de aterrizaje
 
-La fecha de este concierto es el sábado 9 de enero de 2027. Con su gira mundial CHOOM, BABYMONSTER, el grupo femenino de siete integrantes de YG Entertainment, llega al AsiaWorld-Arena. Se trata del pabellón más grande del AsiaWorld-Expo, el complejo de congresos situado en Chek Lap Kok, la misma isla donde se encuentra el aeropuerto de Hong Kong.
+Son tres conciertos, los días 8, 9 y 10 de enero de 2027. Con su gira mundial CHOOM, BABYMONSTER, el grupo femenino de siete integrantes de YG Entertainment, llega al AsiaWorld-Arena. Se trata del pabellón más grande del AsiaWorld-Expo, el complejo de congresos situado en Chek Lap Kok, la misma isla donde se encuentra el aeropuerto de Hong Kong.
 
 El propio nombre de la gira ya da una pista. En coreano, *choom* (춤) significa «baile», y la coreografía es la gran seña de identidad del grupo, que se dio a conocer entre 2023 y 2024 con temas como «Batter Up» y «Sheesh». Lo que cabe esperar es un espectáculo de gran formato, pensado para los cortes de baile en formación, y no una velada acústica.
 
@@ -28,7 +28,7 @@ El propio nombre de la gira ya da una pista. En coreano, *choom* (춤) significa
 
 El recinto es un único pabellón rectangular de enormes dimensiones. Tiene una pista llana y gradas elevadas en los laterales, sin anfiteatros superpuestos. Esta distribución condiciona mucho la experiencia.
 
-- **Las entradas de pista** suelen corresponder a zonas de pie sobre el suelo llano. Como la visibilidad depende de la estatura y de la ubicación, muchos fans buscan sitio cerca de alguna valla de separación entre zonas.
+- **Las entradas de pista** son aquí con asiento. AsiaWorld-Expo indica que todas las localidades de estos conciertos son de asiento.
 - **Los asientos laterales** están en gradas inclinadas. Desde ahí se aprecia con claridad toda la formación, algo muy adecuado para un grupo centrado en el baile.
 - **El vestíbulo** rodea el perímetro exterior del pabellón. Allí se concentran los puestos de merchandising y de comida, además de los aseos.
 
@@ -44,7 +44,7 @@ La alternativa más económica es tomar la línea Tung Chung hasta la estación 
 
 ## Dónde se venden las entradas
 
-En Hong Kong, las entradas para los conciertos de K-pop en grandes recintos se venden en la plataforma oficial de venta del promotor. Los canales oficiales de YG dedicados a BABYMONSTER remiten a los fans al vendedor autorizado de cada parada de la gira. Es ese vendedor, y no el propio AsiaWorld-Expo, quien publica los planos de asientos, los nombres de las zonas y las normas de acceso.
+Las entradas para los tres conciertos de Hong Kong se venden en Cityline, y la venta se abrió el 25 de septiembre de 2026. Es ese vendedor, y no el propio AsiaWorld-Expo, quien publica los planos de asientos, los nombres de las zonas y las normas de acceso.
 
 La reventa es donde los fans suelen llevarse los peores disgustos. Las capturas de pantalla de códigos QR, las transferencias a través de redes sociales y las supuestas entradas «sobrantes» que se ofrecen a la puerta del recinto son las estafas habituales en los conciertos de Hong Kong. Quienes pagan mediante el sistema de reventa o transferencia de la propia plataforma oficial se ahorran el problema.
 

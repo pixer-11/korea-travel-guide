@@ -573,6 +573,8 @@ export function regionRedirects() {
     ['berlin-berlin-weihnachtszauber-gendarmenmarkt', 'berlin-gendarmenmarkt-christmas-market-berlin'],
     ['jakarta-babymonsta-2026-27-world-tour-choom-in-jakarta', 'jakarta-babymonster-jakarta-concert'],
     ['hong-kong-hong-kong-tennis-open', 'hong-kong-atp-hong-kong-tennis-open'],
+    // One night (Jan 4) of an eleven-night run, and the run (Dec 22 – Jan 9).
+    ['milan-max-pezzali-unipol-dome-milan', 'milan-max-pezzali-concert'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

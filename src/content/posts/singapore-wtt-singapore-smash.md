@@ -13,7 +13,7 @@ eventOrganizer:
   name: World Table Tennis (WTT)
   url: https://worldtabletennis.com/
 eventOffers:
-  url: https://worldtabletennis.com/
+  url: https://www.axs.com/singapore-smash-2027
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/c/c2/Singapore_OCBC_Arena.jpg
@@ -27,21 +27,22 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: WTT Singapore Smash runs from 18 to 28 February 2027 at OCBC Arena, part of the Singapore Sports Hub in Kallang, Singapore. It is a WTT Grand Smash, the top tier of the World Table Tennis circuit, so the world's leading players compete across eleven days. Stadium MRT station on the Circle Line is the closest stop, and World Table Tennis publishes the schedule and ticket links on its official site.
+quickAnswer: WTT Singapore Smash runs from 18 to 28 February 2027 at OCBC Arena, part of the Singapore Sports Hub in Kallang, Singapore. It is a WTT Grand Smash, the top tier of the World Table Tennis circuit, so the world's leading players compete across eleven days. Stadium MRT station on the Circle Line is the closest stop, and tickets have been on general sale on AXS since 20 November 2026.
 faq:
   - q: When and where is WTT Singapore Smash 2027?
     a: It runs from 18 to 28 February 2027 at OCBC Arena, the indoor arena of the Singapore Sports Hub in Kallang.
   - q: Which MRT station is closest to OCBC Arena?
     a: Stadium station (CC6) on the Circle Line, which opens onto the Sports Hub grounds. Kallang station (EW10) on the East-West Line is a longer walk of roughly 10 to 15 minutes.
   - q: Where are the schedule and tickets?
-    a: World Table Tennis, the organiser, publishes the match schedule, session times and ticket links on its official site. Ticket prices are posted there too.
+    a: Tickets are sold on AXS, session by session, and general sale opened on 20 November 2026. One order can hold up to 6 tickets. The numbered sessions on AXS start on Saturday 20 February at 12:00 and 18:00. World Table Tennis publishes the match schedule on its official site.
   - q: Is it better to go early in the event or on the final weekend?
     a: Early days usually have several tables in play at once, so you see more matches in one session. The closing weekend of 27–28 February brings the field down to the title matches on a single table.
   - q: Where can I eat near the venue?
     a: Kallang Wave Mall, connected to the Sports Hub, has a food court and restaurants. For hawker food, Old Airport Road Food Centre is two Circle Line stops away at Dakota (CC8).
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
+updatedDate: '2026-12-22'
 ---
 
 ## Eleven days of table tennis under one roof
@@ -112,4 +113,4 @@ Eleven days leaves room for the rest of the city. Kallang is a few minutes from 
 
 The Kallang Basin itself has a waterfront path linking the Sports Hub toward the city. In the cooler evening it is a pleasant walk after the last match of a session.
 
-World Table Tennis organises the Smash, and its official site carries the match schedule, session times and ticket links.
+World Table Tennis organises the Smash and publishes the match schedule on its official site. Tickets are sold on AXS, up to 6 per order.

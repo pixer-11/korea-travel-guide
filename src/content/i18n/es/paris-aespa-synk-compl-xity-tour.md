@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paris-aespa-synk-compl-xity-tour
-srcHash: '035bb36befe4'
+srcHash: '1084e0f88606'
 title: 'aespa SYNK: COMPLÆXITY Tour en París: fechas, entradas y recinto'
-description: 'La gira SYNK: COMPLÆXITY de aespa llega en febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12).'
-quickAnswer: 'La gira SYNK: COMPLÆXITY de aespa llega en febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12). Junto al pabellón se encuentra la estación de metro Bercy, de las líneas 6 y 14. El calendario de eventos y la venta de entradas están en la web oficial del propio recinto.'
+description: 'La gira SYNK: COMPLÆXITY de aespa llega el martes 2 de febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12).'
+quickAnswer: 'La gira SYNK: COMPLÆXITY de aespa llega el martes 2 de febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12). Junto al pabellón se encuentra la estación de metro Bercy, de las líneas 6 y 14. El calendario de eventos y la venta de entradas están en la web oficial del propio recinto.'
 faq:
   - q: '¿Dónde actúa en París la gira SYNK: COMPLÆXITY de aespa?'
     a: En el Accor Arena, situado en el 8 Boulevard de Bercy, en el distrito 12. Los parisinos siguen llamándolo «Bercy», el nombre con el que se inauguró en 1984.
   - q: ¿Cuándo es el concierto de París?
-    a: La parada parisina de la gira es en febrero de 2027, en el Accor Arena. En la web del recinto figuran su calendario de eventos y la venta de entradas.
+    a: El martes 2 de febrero de 2027 a las 20:00, en el Accor Arena. Las entradas oficiales se venden en la web de venta del propio recinto.
   - q: ¿Cuál es la estación de metro más cercana al Accor Arena?
     a: La estación Bercy, de las líneas 6 y 14, desemboca en la explanada del pabellón. Gare de Lyon (RER A y D, líneas 1 y 14) queda a unos 10–15 minutos a pie, y con la línea 14 se llega directamente al aeropuerto de Orly.
   - q: ¿Qué significan «fosse» y «gradins» en la entrada?
@@ -20,13 +20,13 @@ faq:
 
 ## Una pirámide de paredes verdes a orillas del Sena
 
-Imagine una pirámide con las laderas cubiertas de césped. Así son los muros inclinados del Accor Arena, sobre los que se alza una cubierta de estructura de acero en la Orilla Derecha, al este de París. A este edificio trae aespa su gira mundial SYNK: COMPLÆXITY en febrero de 2027.
+Imagine una pirámide con las laderas cubiertas de césped. Así son los muros inclinados del Accor Arena, sobre los que se alza una cubierta de estructura de acero en la Orilla Derecha, al este de París. A este edificio trae aespa su gira mundial SYNK: COMPLÆXITY el 2 de febrero de 2027.
 
 El grupo de SM Entertainment está formado por cuatro integrantes: Karina, Giselle, Winter y Ningning. Debutaron en noviembre de 2020 con «Black Mamba» y desde entonces han reunido un repertorio en el que figuran «Next Level», «Savage», «Supernova», «Armageddon» y «Whiplash». SYNK es el nombre de su serie de conciertos, cuyas etapas anteriores se titularon HYPER LINE y PARALLEL LINE.
 
 ## El recinto y la noche del concierto
 
-El espectáculo es en febrero de 2027 en el Accor Arena, en el 8 Boulevard de Bercy, uno de los mayores recintos cubiertos de Francia para conciertos. Se inauguró en 1984 con el nombre de Palais Omnisports de Paris-Bercy, y los parisinos todavía lo llaman «Bercy». En 2015, una importante reforma renovó por completo los vestíbulos y el graderío.
+El espectáculo es el martes 2 de febrero de 2027 a las 20:00 en el Accor Arena, en el 8 Boulevard de Bercy, uno de los mayores recintos cubiertos de Francia para conciertos. Se inauguró en 1984 con el nombre de Palais Omnisports de Paris-Bercy, y los parisinos todavía lo llaman «Bercy». En 2015, una importante reforma renovó por completo los vestíbulos y el graderío.
 
 En los conciertos, el espacio suele dividirse en dos zonas:
 

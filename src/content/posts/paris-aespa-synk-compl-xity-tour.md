@@ -1,12 +1,12 @@
 ---
 title: 'aespa SYNK: COMPLÆXITY Tour: Dates, Tickets & Venue (Paris)'
-description: 'The aespa SYNK: COMPLÆXITY Tour plays Accor Arena in Paris''s Bercy district (12th arrondissement) in February 2027.'
+description: 'The aespa SYNK: COMPLÆXITY Tour plays Accor Arena in Paris''s Bercy district (12th arrondissement) on Tuesday, February 2, 2027.'
 country: France
 region: Paris
 category: event
 pubDate: '2026-10-29'
-eventStartDate: '2027-02-01'
-eventEndDate: '2027-02-01'
+eventStartDate: '2027-02-02'
+eventEndDate: '2027-02-02'
 eventRecurring: false
 eventVenue: Accor Arena
 eventPerformer:
@@ -29,12 +29,12 @@ gallery:
 tags:
   - paris
   - event
-quickAnswer: 'The aespa SYNK: COMPLÆXITY Tour plays Accor Arena in Paris''s Bercy district (12th arrondissement) in February 2027. The arena sits right beside Bercy Métro station on Lines 6 and 14. The arena''s own website is home to its event calendar and ticket sales.'
+quickAnswer: 'The aespa SYNK: COMPLÆXITY Tour plays Accor Arena in Paris''s Bercy district (12th arrondissement) on Tuesday, February 2, 2027. The arena sits right beside Bercy Métro station on Lines 6 and 14. The arena''s own website is home to its event calendar and ticket sales.'
 faq:
   - q: 'Where does the aespa SYNK: COMPLÆXITY Tour play in Paris?'
     a: At Accor Arena, 8 Boulevard de Bercy, in the 12th arrondissement. Parisians still call the venue "Bercy", its original name from 1984.
   - q: When is the Paris concert?
-    a: The tour's Paris stop takes place in February 2027 at Accor Arena. The arena's website is home to its event calendar and ticket sales.
+    a: Tuesday, February 2, 2027 at 20:00, at Accor Arena. The arena's own ticket site sells the official tickets.
   - q: What is the closest Métro station to Accor Arena?
     a: Bercy, on Lines 6 and 14, opens onto the arena forecourt. Gare de Lyon (RER A and D, Lines 1 and 14) is about a 10–15 minute walk, and Line 14 runs direct to Orly airport.
   - q: What do "fosse" and "gradins" mean on the ticket?
@@ -43,18 +43,21 @@ faq:
     a: Parc de Bercy is right behind the venue. Bercy Village on Cour Saint-Émilion has restaurants in old wine storehouses, and the Cinémathèque française and the Simone-de-Beauvoir footbridge are a short walk away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-22'
+updatedDate: '2026-12-22'
+eventOffers:
+  url: https://billetterie.accorarena.com/en/manifestation/aespa-live-tour-synk-compl-xity-ticket/idmanif/657789
 ---
 
 ## A grass-walled pyramid on the Seine
 
-Picture a pyramid with lawn on its sides. Accor Arena's sloping walls are planted with grass, and the steel-framed roof rises above the Right Bank in eastern Paris. This is the building where aespa brings the SYNK: COMPLÆXITY world tour in February 2027.
+Picture a pyramid with lawn on its sides. Accor Arena's sloping walls are planted with grass, and the steel-framed roof rises above the Right Bank in eastern Paris. This is the building where aespa brings the SYNK: COMPLÆXITY world tour on February 2, 2027.
 
 The SM Entertainment group has four members: Karina, Giselle, Winter and Ningning. They debuted in November 2020 with "Black Mamba" and built a catalogue that includes "Next Level", "Savage", "Supernova", "Armageddon" and "Whiplash". SYNK is the name of their concert series. Earlier legs ran as HYPER LINE and PARALLEL LINE.
 
 ## The arena and the night
 
-The show is held at Accor Arena, 8 Boulevard de Bercy, in February 2027. It is one of the largest indoor concert venues in France. It opened in 1984 as the Palais Omnisports de Paris-Bercy, and Parisians still call it "Bercy". A major renovation in 2015 rebuilt the concourses and seating.
+The show is held at Accor Arena, 8 Boulevard de Bercy, on Tuesday, February 2, 2027, at 20:00. It is one of the largest indoor concert venues in France. It opened in 1984 as the Palais Omnisports de Paris-Bercy, and Parisians still call it "Bercy". A major renovation in 2015 rebuilt the concourses and seating.
 
 For concerts the room is usually split two ways:
 

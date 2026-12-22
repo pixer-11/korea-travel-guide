@@ -100,3 +100,14 @@ test('discovery ids verify asks by position, retries an unreadable reply, and fa
   assert.match(src, /failures\.push\(`\$\{a\.country\} verify/);
   assert.match(src, /tally\.unreadable \* 2 > tally\.asked\) \{\s*throw new Error/);
 });
+
+// 12-22: the ticket page the check saw is kept, a reseller's is not, and one
+// the guide already had is never replaced.
+test('a confirmed event gains its official ticket page, never a reseller\'s', () => {
+  const item = { name: 'X', city: 'Seoul', startDate: '2027-01-01', endDate: '2027-01-01' };
+  const v = (ticketUrl) => V({ status: 'confirmed', startDate: '2027-01-01', endDate: '2027-01-01', ticketUrl });
+  assert.equal(applyVerdict(item, v('https://tickets.interpark.com/goods/1'), 'South Korea').item.ticketUrl, 'https://tickets.interpark.com/goods/1');
+  assert.equal(applyVerdict(item, v('https://www.viagogo.com/x'), 'South Korea').item.ticketUrl, undefined);
+  assert.equal(applyVerdict(item, v(null), 'South Korea').item.ticketUrl, undefined);
+  assert.equal(applyVerdict({ ...item, ticketUrl: 'https://own.example/t' }, v('https://other.example/t'), 'South Korea').item.ticketUrl, 'https://own.example/t');
+});

@@ -23,7 +23,7 @@ import { fileURLToPath } from 'node:url';
 import { readFrontmatter, editFrontmatter, splitFrontmatter, DELETE } from './lib/frontmatter-edit.mjs';
 import { bracketsBalanced, endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict, humanDate } from './lib/event-verify.mjs';
-import { recheckAction, isDue } from './lib/event-recheck.mjs';
+import { recheckAction, isDue, needsSecondLook, secondLook } from './lib/event-recheck.mjs';
 import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
 import { nextEditionTitle } from './lib/event-refresh.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
@@ -101,7 +101,16 @@ await Promise.all(Array.from({ length: 6 }, async () => {
     let v = parseVerdict(textOf(got.get(g.slug)));
     if (!v) { try { v = parseVerdict(textOf(await client.messages.create(params(g)))); } catch { v = null; } }
     const applied = v ? applyVerdict({ ...g.claim }, v, g.data.country) : { ok: false, why: 'no readable verdict' };
-    results[i] = { g, verdict: v, applied, act: recheckAction({ claim: g.claim, country: g.data.country, recurring: g.recurring, verdict: v, applied, today }) };
+    let act = recheckAction({ claim: g.claim, country: g.data.country, recurring: g.recurring, verdict: v, applied, today });
+    if (needsSecondLook({ claim: g.claim, recurring: g.recurring, applied, act })) {
+      // Without the dates and without the summary that repeats them.
+      const blind = { ...g, claim: { ...g.claim, startDate: null, endDate: null, summary: null } };
+      let v2 = null;
+      try { v2 = parseVerdict(textOf(await client.messages.create(params(blind)))); } catch { /* one reply only: the guide stays as it is */ }
+      act = secondLook({ applied, second: v2 ? applyVerdict({ ...blind.claim }, v2, g.data.country) : null });
+      console.log(`  🔎  ${g.slug} — asked again: ${act.action === 'rewrite' ? 'both say' : 'not agreed on'} ${applied.item.startDate}..${applied.item.endDate}`);
+    }
+    results[i] = { g, verdict: v, applied, act };
   }
 }));
 
@@ -145,6 +154,7 @@ async function rewrite({ g, verdict, act }) {
   writeFileSync(file(g.slug), `${front}${lead}${safeBody.replace(/\r?\n/g, nl)}${nl}`);
 }
 
+let tickets = 0; // guides that gained a ticket page
 const tally = { stamp: 0, hold: 0, rewrite: 0, report: 0, failed: 0 };
 for (const r of results) {
   const { g, act } = r;
@@ -162,7 +172,12 @@ for (const r of results) {
   if (REPORT_ONLY) { tally[act.action]++; console.log(`  ${act.action === 'hold' ? '⏸' : act.action === 'rewrite' ? '✏️' : '✓'}  ${g.slug} — ${act.action}${act.reason ? ` (${act.reason})` : ''}${act.startDate ? ` → ${act.startDate}..${act.endDate}` : ''}`); continue; }
   try {
     if (act.action === 'stamp') {
-      writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { eventVerifiedOn: today }));
+      writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), {
+        eventVerifiedOn: today,
+        // Added only where the guide has none; one it already carries is kept.
+        ...(!g.data.eventOffers && r.applied?.item?.ticketUrl && { eventOffers: { url: r.applied.item.ticketUrl } }),
+      }));
+      if (!g.data.eventOffers && r.applied?.item?.ticketUrl) { tickets++; console.log(`  🎫  ${g.slug} — ${r.applied.item.ticketUrl}`); }
     } else if (act.action === 'hold') {
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { draft: true, heldReason: act.reason, eventVerifiedOn: today }));
       console.log(`  ⏸  ${g.slug} — held (${act.reason}): ${String(r.verdict?.note ?? '').slice(0, 140)}`);
@@ -177,4 +192,4 @@ for (const r of results) {
   }
 }
 if (OUT) writeFileSync(OUT, JSON.stringify({ day: today, from: FROM, to: TO, tally, results: results.map((r) => ({ slug: r.g.slug, claim: r.g.claim, recurring: r.g.recurring, verdict: r.verdict, action: r.act })) }, null, 2));
-console.log(`RECHECK_SUMMARY asked=${asked.length} ${Object.entries(tally).map(([k, v]) => `${k}=${v}`).join(' ')}`);
+console.log(`RECHECK_SUMMARY asked=${asked.length} ${Object.entries(tally).map(([k, v]) => `${k}=${v}`).join(' ')} tickets=${tickets}`);

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-wtt-singapore-smash
-srcHash: '943bb37b3db8'
+srcHash: '0ce9bedc4f9f'
 title: 'WTT Singapore Smash: fechas, entradas y sede (Singapur)'
 description: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena del Singapore Sports Hub, en el barrio de Kallang (Singapur).
-quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena del Singapore Sports Hub, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis, por lo que reúne durante once días a los mejores jugadores del mundo. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). World Table Tennis publica el calendario y los enlaces para comprar entradas en su web oficial.
+quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena del Singapore Sports Hub, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis, por lo que reúne durante once días a los mejores jugadores del mundo. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). Las entradas están a la venta general en AXS desde el 20 de noviembre de 2026.
 faq:
   - q: ¿Cuándo y dónde es el WTT Singapore Smash 2027?
     a: Las fechas son del 18 al 28 de febrero de 2027, en el OCBC Arena, el pabellón cubierto del Singapore Sports Hub, en Kallang.
   - q: ¿Cuál es la estación de MRT más cercana al OCBC Arena?
     a: 'La estación Stadium (CC6), en la línea circular (Circle Line), cuya salida da directamente al recinto del Sports Hub. También se puede llegar desde la estación Kallang (EW10), en la línea este-oeste (East-West Line), aunque desde allí el paseo es más largo: entre 10 y 15 minutos, aproximadamente.'
   - q: ¿Dónde se consultan el calendario y las entradas?
-    a: World Table Tennis, la entidad organizadora, publica en su web oficial el calendario de partidos, los horarios de cada sesión y los enlaces de venta de entradas. Allí figuran también los precios.
+    a: Las entradas se venden en AXS, sesión por sesión, y la venta general se abrió el 20 de noviembre de 2026. Cada pedido admite hasta 6. Las sesiones numeradas de AXS empiezan el sábado 20 de febrero a las 12:00 y a las 18:00. World Table Tennis publica el calendario de partidos en su web oficial.
   - q: ¿Conviene ir en los primeros días o en el último fin de semana?
     a: En las primeras jornadas suele haber varias mesas en juego a la vez, de modo que en una sola sesión se ven más partidos. Durante el último fin de semana, el 27 y el 28 de febrero, el cuadro se reduce a los partidos por el título, que se disputan en una única mesa.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -86,4 +86,4 @@ Once días dan margen para conocer el resto de la ciudad. Kallang está a pocos 
 
 La propia bahía de Kallang cuenta con un sendero junto al agua que une el Sports Hub con el centro. Con el fresco del anochecer, resulta un paseo agradable después del último partido de la sesión.
 
-World Table Tennis organiza el Smash, y en su web oficial figuran el calendario de partidos, los horarios de cada sesión y los enlaces de venta de entradas.
+World Table Tennis organiza el Smash y publica el calendario de partidos en su web oficial. Las entradas se venden en AXS, hasta 6 por pedido.
