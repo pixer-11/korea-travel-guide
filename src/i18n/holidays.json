@@ -1356,7 +1356,7 @@
     "zh": "圣纪节"
   },
   "India|Milad un-Nabi (tentative)": {
-    "ko": "미라주 나비",
+    "ko": "이슬람 예언자 탄신일",
     "ja": "マウリド",
     "es": "Mawlid",
     "zh": "圣纪节"
@@ -1400,7 +1400,7 @@
   "India|Prophet's Birthday": {
     "es": "Mawlid",
     "zh": "先知穆罕默德诞辰",
-    "ja": "predBt生誕祭",
+    "ja": "預言者生誕祭（マウリド）",
     "ko": "마울리드"
   },
   "India|Prophet's Birthday (estimated)": {
@@ -1603,7 +1603,7 @@
   },
   "Indonesia|Prophet's Birthday": {
     "ko": "무함마드 탄신일",
-    "ja": "predかmawlid",
+    "ja": "預言者生誕祭（マウリド）",
     "es": "Mawlid",
     "zh": "先知穆罕默德诞辰"
   },
@@ -2198,7 +2198,7 @@
   "Malaysia|Hari Kebangsaan Malaysia": {
     "ko": "독립기념일",
     "zh": "马来西亚国庆日",
-    "ja": "マレーシア independence",
+    "ja": "マレーシア独立記念日",
     "es": "Día Nacional de Malasia"
   },
   "Malaysia|Hari Keputeraan Seri Paduka Baginda Yang di-Pertuan Agong": {
@@ -2377,14 +2377,14 @@
   },
   "Malaysia|Maulidur Rasul": {
     "ko": "마울리드 (예언자 탄신일)",
-    "ja": "predアウリド・ラスール",
+    "ja": "預言者生誕祭（マウリド）",
     "es": "Mawlid",
     "zh": "圣纪节"
   },
   "Malaysia|Maulidur Rasul (tentatif)": {
     "ko": "마울리드",
     "zh": "圣纪节",
-    "ja": "predawn",
+    "ja": "預言者生誕祭（マウリド）",
     "es": "Mawlid"
   },
   "Malaysia|National Day": {
@@ -2419,14 +2419,14 @@
   },
   "Malaysia|Prophet Muhammad's Birthday": {
     "ko": "마울리드",
-    "ja": "predefinedムハンマド生誕祭",
+    "ja": "預言者生誕祭（マウリド）",
     "es": "Mawlid",
     "zh": "圣纪节"
   },
   "Malaysia|Prophet Muhammad's Birthday (observed)": {
     "es": "Mawlid",
     "zh": "先知穆罕默德诞辰",
-    "ja": "predBt生誕祭",
+    "ja": "預言者生誕祭（マウリド）（振替休日）",
     "ko": "마울리드"
   },
   "Malaysia|Tahun Baru Cina": {
@@ -4243,7 +4243,7 @@
   },
   "United Arab Emirates|Prophet's Birthday (estimated)": {
     "ko": "무함마드 탄신일",
-    "ja": "predislam預言者生誕祭",
+    "ja": "預言者生誕祭",
     "es": "Mawlid",
     "zh": "先知诞辰"
   },

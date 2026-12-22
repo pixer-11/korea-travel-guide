@@ -32,6 +32,7 @@ import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cos
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { findToolSpill } from './lib/tool-spill.mjs';
+import { hasForeignLetters } from '../src/i18n/holiday-provisional.mjs';
 
 const OUT = fileURLToPath(new URL('../src/i18n/holidays.json', import.meta.url));
 const FACTS = fileURLToPath(new URL('../data/country-facts.json', import.meta.url));
@@ -165,6 +166,7 @@ for (const [code, langName] of Object.entries(LANGS)) {
     slice.forEach((w, j) => {
       const v = got[j];
       if (!v) return;
+      if (hasForeignLetters(v, code)) { console.warn(`    ⚠ ${code} "${v}" has letters of another language — dropped, retries next run`); return; }
       (gloss[w.key] ??= {})[code] = v;
       filled++;
     });

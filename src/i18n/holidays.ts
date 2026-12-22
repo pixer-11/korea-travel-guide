@@ -1,5 +1,6 @@
 import holidays from './holidays.json';
 import { defaultLang, type Lang } from './ui';
+import { PROVISIONAL_LABEL, stripFeedMark, withProvisional } from './holiday-provisional.mjs';
 
 // Public-holiday names in the reader's language.
 //
@@ -19,13 +20,7 @@ const TABLE = holidays as Record<string, Partial<Record<Lang, string>>>;
 // sighting). The suffix is part of the English name, so it needs translating
 // too — otherwise the gloss is localized right up to a trailing "(Tentative Date)".
 const TENTATIVE = /\s*\(Tentative Date\)\s*$/i;
-const TENTATIVE_LABEL: Record<Lang, string> = {
-  en: ' (tentative date)',
-  ko: '(잠정)',
-  ja: '（暫定）',
-  zh: '（暂定）',
-  es: ' (fecha provisional)',
-};
+const TENTATIVE_LABEL = PROVISIONAL_LABEL as Record<Lang, string>;
 
 /**
  * The holiday's name in `lang`, or null when the table has no entry.
@@ -44,11 +39,10 @@ export function localizeHoliday(
   if (!n) return null;
   if (lang === defaultLang) return n;
 
-  const tentative = TENTATIVE.test(n);
   const base = n.replace(TENTATIVE, '');
   const hit = TABLE[`${(country ?? '').trim()}|${base}`]?.[lang];
   if (!hit) return null;
-  return tentative ? `${hit}${TENTATIVE_LABEL[lang]}` : hit;
+  return withProvisional(hit, n, lang);
 }
 
 /**
@@ -74,11 +68,13 @@ export function holidayParts(
   const local = rawLocal.replace(TENTATIVE, '').trim();
   const english = rawName.replace(TENTATIVE, '').trim();
   const gloss = localizeHoliday(country, english, lang) ?? (lang === 'en' ? english : null);
-  const primary = gloss ?? (local || english);
+  // No row for it: the local name still has to say the date is not settled.
+  const shown = lang === defaultLang ? local : stripFeedMark(local);
+  const primary = gloss ?? (shown ? (lang === defaultLang ? shown : withProvisional(shown, english, lang)) : english);
   // Underneath: the name as locals say it — never an English gloss on a
   // localized page (the rule holidayLabel keeps). Where the local name IS
   // English (Australia, the US) that is the local name, and it shows.
-  const secondary = local && local !== primary ? local : '';
+  const secondary = shown && shown !== primary ? shown : '';
   return { primary: tentative ? `${primary}${TENTATIVE_LABEL[lang]}` : primary, secondary };
 }
 
@@ -97,12 +93,16 @@ export function holidayLabel(
   const rawName = String(name ?? '');
   const tentative = TENTATIVE.test(rawLocal) || TENTATIVE.test(rawName);
   const local = rawLocal.replace(TENTATIVE, '').trim();
-  const gloss = localizeHoliday(country, rawName.replace(TENTATIVE, ''), lang);
+  const feedName = rawName.replace(TENTATIVE, '');
+  const gloss = localizeHoliday(country, feedName, lang);
+  // The feed's English "(estimated)" stays on English pages only.
+  const shown = lang === defaultLang ? local : stripFeedMark(local);
 
   let label;
-  if (!local) label = gloss ?? rawName.replace(TENTATIVE, '').trim();
-  else if (!gloss || gloss === local) label = local;
-  else label = `${local} · ${gloss}`;
+  if (!shown) label = gloss ?? feedName.trim();
+  else if (!gloss) label = lang === defaultLang ? shown : withProvisional(shown, feedName, lang);
+  else if (gloss === shown) label = shown;
+  else label = `${shown} · ${gloss}`;
 
   return tentative ? `${label}${TENTATIVE_LABEL[lang]}` : label;
 }
