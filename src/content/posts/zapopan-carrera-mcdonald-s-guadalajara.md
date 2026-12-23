@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-31'
 eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-09'
+eventVerifiedOn: '2026-12-23'
 eventRecurring: true
 eventVenue: Circuito Estadio Akron
 eventFactsAsked: true
@@ -36,7 +36,9 @@ faq:
   - q: What is the weather like for a late-January race in Zapopan?
     a: Late January is in the dry season. Mornings start cool and warm up quickly. At about 1,550 metres the altitude can also make the 10 km feel harder for visitors coming from sea level.
 aiGenerated: true
-draft: false
+draft: true
+updatedDate: '2026-12-23'
+heldReason: cancelled
 ---
 
 ## Sunday morning on the stadium ring road

@@ -1,12 +1,12 @@
 ---
 title: 'Maratona di Reggio Emilia: Dates, Tickets & Venue (Reggio Emilia)'
-description: The Maratona di Reggio Emilia takes place in Reggio Emilia, in Italy's Emilia-Romagna region, on January 24, 2027.
+description: The Maratona di Reggio Emilia is on Sunday, December 12, 2027, in Reggio Emilia, in Italy's Emilia-Romagna region.
 country: Italy
 region: Reggio Emilia
 category: event
 pubDate: '2026-11-02'
-eventStartDate: '2027-01-24'
-eventEndDate: '2027-01-24'
+eventStartDate: '2027-12-12'
+eventEndDate: '2027-12-12'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -23,26 +23,31 @@ gallery: []
 tags:
   - reggio emilia
   - event
-quickAnswer: The Maratona di Reggio Emilia takes place in Reggio Emilia, in Italy's Emilia-Romagna region, on January 24, 2027. Runners register through the organiser's official race website, and spectators watch for free from the city's streets. Reggio Emilia AV Mediopadana station puts the city on the Milan–Bologna high-speed line.
+quickAnswer: The 2027 Maratona di Reggio Emilia is on Sunday, December 12, 2027, in Reggio Emilia, in Italy's Emilia-Romagna region. Runners register through the organiser's official race website, and spectators watch for free from the city's streets. Reggio Emilia AV Mediopadana station puts the city on the Milan–Bologna high-speed line.
 faq:
   - q: When is the Maratona di Reggio Emilia 2027?
-    a: It takes place on Sunday, January 24, 2027, in Reggio Emilia. The organiser publishes the race-day timetable and course on the official race website.
+    a: It is on Sunday, December 12, 2027, according to the Italian athletics federation's race calendar. The organiser publishes the race-day timetable and course on the official race website.
   - q: How do I register to run?
     a: Registration for runners goes through the official Maratona di Reggio Emilia website. That is also where the entry fees, deadlines and medical certificate rules are set out. Italian road races normally need a sports medical certificate.
   - q: Do spectators need tickets?
     a: No. The race runs on public roads, so watching is free. Spectators usually gather near the start and finish and along the porticoed streets of the historic centre.
   - q: What is the easiest way to get to Reggio Emilia?
     a: By train. Frecciarossa and Italo high-speed trains stop at Reggio Emilia AV Mediopadana on the Milan–Bologna line, and regional trains use the central station near the old town. Bologna's Guglielmo Marconi airport is about an hour away.
-  - q: What is the weather like for a January marathon there?
-    a: Late January on the Po plain is typically cold and damp, and morning fog is common. Runners usually wear a throwaway layer in the start area, and spectators dress for standing outside for several hours.
+  - q: What is the weather like for a December marathon there?
+    a: December on the Po plain is typically cold and damp, and morning fog is common. Runners usually wear a throwaway layer in the start area, and spectators dress for standing outside for several hours.
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
+updatedDate: '2026-12-23'
+eventVerifiedOn: '2026-12-23'
+eventOrganizer:
+  name: Tricolore Sport Marathon ASD
+  url: https://www.fidal.it/calendario/XXXI%5E-Maratona-di-Reggio-Emilia-Citta-del-Tricolore/COD16062
 ---
 
-## Sunday, 24 January 2027
+## Sunday, 12 December 2027
 
-Reggio Emilia runs its marathon in deep winter. The Maratona di Reggio Emilia is a long-standing Italian road race, and this edition takes place on Sunday, January 24, 2027.
+Reggio Emilia runs its marathon at the start of winter. The Maratona di Reggio Emilia is a long-standing Italian road race, and the Italian athletics federation's calendar lists its 31st edition for Sunday, December 12, 2027.
 
 The city sits on the flat Po plain, halfway along the old Roman Via Emilia between Parma and Modena. Its historic centre is a compact hexagon traced by the line of the former walls. Inside it, porticoed streets link a chain of squares, and Reggio has been known as the Città del Tricolore since the Italian flag was adopted here in 1797.
 
@@ -61,13 +66,13 @@ Most visitors arrive by train. Reggio Emilia has two stations, and they do diffe
 
 Regional trains and local buses link Mediopadana to the centre. Drivers come in on the A1 Autostrada del Sole, which has its own Reggio Emilia exit. Bologna's Guglielmo Marconi airport is the usual gateway for international flyers, about an hour away by road or rail.
 
-## A January marathon on the Po plain
+## A December marathon on the Po plain
 
-The date shapes everything about this race. Late January in the Po Valley is typically cold, damp and still. Morning fog, the famous *nebbia* of the plain, often hangs over the fields and sometimes over the streets of the city itself.
+The date shapes everything about this race. December in the Po Valley is typically cold, damp and still. Morning fog, the famous *nebbia* of the plain, often hangs over the fields and sometimes over the streets of the city itself.
 
 For runners, that usually means cool racing conditions and a flat course with little wind. It can also mean a cold wait in the starting area. Runners commonly turn up in an old layer they shed once the gun goes.
 
-For spectators, standing still for two or three hours in January is the hard part. Locals watching a winter race tend to bring a thermos and wear proper gloves. They also drift between squares rather than holding one spot all morning.
+For spectators, standing still for two or three hours in December is the hard part. Locals watching a winter race tend to bring a thermos and wear proper gloves. They also drift between squares rather than holding one spot all morning.
 
 ## Cheering from under the porticoes
 
@@ -87,7 +92,7 @@ Sunday rhythm matters too. Many shops in Italian cities close on Sunday afternoo
 Reggio's food is reason enough to stay the night. This is Parmigiano Reggiano country: the cheese takes half its name from the province. After 42 kilometres, these are the dishes runners and their supporters usually go looking for:
 
 - **Erbazzone**: a savoury pie of chard or spinach, Parmigiano and lard-enriched pastry. It is sold in slices by bakeries across the centre, and it is the city's signature street food.
-- **Cappelletti in brodo**: small stuffed pasta in hot broth, the classic winter dish of the province and ideal for a cold January afternoon.
+- **Cappelletti in brodo**: small stuffed pasta in hot broth, the classic winter dish of the province and ideal for a cold December afternoon.
 - **Tortelli verdi**: pasta parcels filled with greens and ricotta, dressed in butter and Parmigiano.
 - **Gnocco fritto**: puffed fried dough served with cured meats.
 - **Lambrusco**: the fizzy local red, served cold, usually from the hills around Reggio.

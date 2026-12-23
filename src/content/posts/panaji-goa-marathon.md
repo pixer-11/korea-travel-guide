@@ -1,24 +1,24 @@
 ---
 title: 'Goa Marathon: Dates, Tickets & Venue (Panaji)'
-description: The Goa Marathon 2027 date is Sunday, 31 January 2027, in Goa, and the organiser is El Shaddai Charitable Trust, a Goa-based children's charity.
+description: The Goa Marathon 2027 is on Sunday, 24 January 2027, starting and finishing at SAG Ground in Campal, Panaji. Entries close on 15 January.
 country: India
 region: Panaji
 category: event
 pubDate: '2026-12-13'
-eventStartDate: '2027-01-31'
-eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-13'
+eventStartDate: '2027-01-24'
+eventEndDate: '2027-01-24'
+eventVerifiedOn: '2026-12-23'
 eventRecurring: true
 eventFactsAsked: true
 tags:
   - panaji
   - event
-quickAnswer: The Goa Marathon 2027 date is Sunday, 31 January 2027, in Goa, and the organiser is El Shaddai Charitable Trust, a Goa-based children's charity. The official Goa Marathon website lists the race venue, the categories and how to register. Most runners from outside the state stay in or around Panaji, the capital, and treat the race as the start of a long weekend in Goa's dry season.
+quickAnswer: The Goa Marathon 2027 is on Sunday, 24 January 2027. It starts and finishes at SAG Ground in Campal, Panaji, and entries close on 15 January. The organiser is El Shaddai Charitable Trust, a Goa-based children's charity. Most runners from outside the state stay in or around Panaji and treat the race as the start of a long weekend.
 faq:
   - q: When is the Goa Marathon 2027?
-    a: The date is Sunday, 31 January 2027. The organiser is El Shaddai Charitable Trust.
+    a: It is on Sunday, 24 January 2027. Entries close on 15 January. The organiser is El Shaddai Charitable Trust.
   - q: Where does the Goa Marathon start?
-    a: The organiser lists the race venue and start location on the official Goa Marathon website. Many runners from outside the state stay in Panaji, the capital, because it sits centrally on the coast with easy road links to the rest of Goa.
+    a: The start and finish are at SAG Ground in Campal, Panaji. The Bib Expo is at the same ground from 21 to 23 January.
   - q: Which airport is closest to Panaji?
     a: Goa has two airports. Dabolim (Goa International Airport) lies south of Panaji, and Manohar International Airport at Mopa serves North Goa. If you're coming by train, Karmali on the Konkan Railway is the closest station.
   - q: What is the weather like for the race?
@@ -35,24 +35,31 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-23'
+eventVenue: SAG Ground, Campal
+eventOffers:
+  url: https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg
+eventOrganizer:
+  name: El Shaddai Charitable Trust
+  url: https://goamarathon.org/
 ---
 
 ## A Sunday in late January
 
-Race day is Sunday, 31 January 2027. That puts the run at the tail end of Goa's busiest stretch of the year, after the Christmas and New Year crowds have mostly flown home but while the dry season still holds.
+Race day is Sunday, 24 January 2027. Some earlier listings gave 31 January, and the official website now shows the 24th. That puts the run at the tail end of Goa's busiest stretch of the year, after the Christmas and New Year crowds have mostly flown home but while the dry season still holds.
 
 El Shaddai Charitable Trust organises the race. The trust works with vulnerable and street children in Goa, so the marathon doubles as a fundraiser for that work. Many runners enter for the cause as much as for the time on their watch.
 
-## Where to find the venue, categories and entries
+## Venue, distances and entries
 
-The official Goa Marathon website lists the race venue, the race categories and the registration route. Because the organiser publishes all of this in one place, that site is the reference point for start location, bib collection and race-day logistics.
+The official Goa Marathon website has the race details, and it is the page to check again before you travel. For 2027 it lists:
 
-What is known for certain:
-
-- **Date:** Sunday, 31 January 2027
-- **Region:** Goa, India
+- **Date:** Sunday, 24 January 2027
+- **Start and finish:** SAG Ground, Campal, Panaji
+- **Distances:** 42.2 km, 21.1 km and 10 km, plus a 5K Dream Run
+- **Entries close:** 15 January 2027
+- **Bib Expo:** 21 to 23 January at SAG Ground
 - **Organiser:** El Shaddai Charitable Trust
-- **Where details live:** the official Goa Marathon website
 
 Prices and start times aren't printed here. Runners find them on the organiser's own pages, and those pages are the source to trust.
 
@@ -66,7 +73,7 @@ Sunday morning has its own rhythm in Goa. Church bells ring for early Mass acros
 
 ## Getting to Panaji
 
-Panaji sits on the south bank of the Mandovi River, roughly in the middle of Goa's coastline. It works well as a race-weekend base whatever part of the state the course uses.
+Panaji sits on the south bank of the Mandovi River, roughly in the middle of Goa's coastline. The start at Campal is on the west side of the city, by the river.
 
 - **By air:** Goa has two airports. Dabolim (Goa International Airport) lies south of Panaji across the Zuari River. The newer Manohar International Airport at Mopa serves North Goa.
 - **By rail:** Karmali, on the Konkan Railway, is the station closest to Panaji. Madgaon in South Goa is the bigger junction, with more long-distance trains.
@@ -103,4 +110,4 @@ Food is the real reward. Goan menus are built on fish curry and rice, chicken xa
 
 Most visiting runners stay three or four nights. A day either side of the race covers bib collection and recovery. Any extra time usually goes on the beaches of North or South Goa, or Old Goa's sixteenth-century churches about half an hour east of Panaji.
 
-The organiser keeps the venue details, categories and entry information on the official Goa Marathon website.
+The organiser keeps routes, fees and entry information on the official Goa Marathon website.

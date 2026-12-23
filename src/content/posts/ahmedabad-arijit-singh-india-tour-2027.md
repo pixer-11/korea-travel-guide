@@ -1,13 +1,13 @@
 ---
 title: 'Arijit Singh India Tour 2027: Dates, Tickets & Venue (Ahmedabad)'
-description: The Ahmedabad date of the Arijit Singh India Tour 2027 is January 9, 2027, at Narendra Modi Stadium in Motera, and tickets are sold exclusively through thumpN.
+description: The Ahmedabad date of the Arijit Singh India Tour 2027 has moved to Sunday, January 24, 2027, at Narendra Modi Stadium in Motera. Tickets are sold by thumpN.
 country: India
 region: Ahmedabad
 category: event
 pubDate: '2026-12-13'
-eventStartDate: '2027-01-09'
-eventEndDate: '2027-01-09'
-eventVerifiedOn: '2026-12-13'
+eventStartDate: '2027-01-24'
+eventEndDate: '2027-01-24'
+eventVerifiedOn: '2026-12-23'
 eventRecurring: false
 eventVenue: Narendra Modi Stadium
 eventPerformer:
@@ -17,18 +17,18 @@ eventFactsAsked: true
 tags:
   - ahmedabad
   - event
-quickAnswer: The Ahmedabad date of the Arijit Singh India Tour 2027 is January 9, 2027, at Narendra Modi Stadium in Motera, and tickets are sold exclusively through thumpN. It is the opening night of a nine-city tour whose final listed date is Hyderabad on May 15. Most fans reach the stadium on the Ahmedabad Metro, getting off at Motera Stadium station at the north end of the North–South line.
+quickAnswer: The Ahmedabad date of the Arijit Singh India Tour 2027 is Sunday, January 24, 2027, from 6 pm at Narendra Modi Stadium in Motera, and tickets are sold through thumpN. It was first announced for January 9 and moved because of a clash with the Vibrant Gujarat summit. Most fans reach the stadium on the Ahmedabad Metro, getting off at Motera Stadium station.
 faq:
   - q: When and where is the Arijit Singh India Tour 2027 show in Ahmedabad?
-    a: The Ahmedabad date is January 9, 2027, at Narendra Modi Stadium in Motera. It is the opening night of the nine-city tour, which ends in Hyderabad on May 15.
+    a: It is on Sunday, January 24, 2027, from 6 pm at Narendra Modi Stadium in Motera. The first date announced, January 9, was changed because of the Vibrant Gujarat summit.
   - q: Where are tickets for the Ahmedabad concert sold?
-    a: Only through thumpN. Seat categories, prices and entry rules are on the thumpN listing for the show. Tickets sold anywhere else are not official.
+    a: Only through thumpN. Seat categories, prices and entry rules are on the thumpN listing for the show. Tickets bought for January 9 stay valid for January 24.
   - q: How do I get to Narendra Modi Stadium?
     a: The Ahmedabad Metro's North–South line ends at Motera Stadium station, next to the stadium. Change at Old High Court if you're coming from the East–West line. Autos, Uber, Ola and Rapido also serve Motera, but pickups get congested after the show.
   - q: Can I drink alcohol at the concert?
     a: No. Gujarat is a dry state, so alcohol is not sold at the stadium. Visitors from other states can get a liquor permit through licensed outlets in some hotels.
-  - q: What else is happening in Ahmedabad around January 9?
-    a: Uttarayan, Gujarat's kite festival, is on January 14. In the days before it, kite stalls fill the old city, and the dry, mild January weather is good for exploring the Sabarmati Riverfront and Sabarmati Ashram.
+  - q: What else is happening in Ahmedabad around January 24?
+    a: India's Republic Day follows on Tuesday, January 26, a national holiday when many offices and some sights close. Uttarayan, Gujarat's kite festival on January 14, is already over by the concert. The dry, mild weather is good for the Sabarmati Riverfront and Sabarmati Ashram.
 aiGenerated: true
 draft: false
 heroImage:
@@ -39,11 +39,16 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-23'
+eventOffers:
+  url: https://thumpn.com/event/NDYGDK/arijit-singh-india-tour-ahmedabad
 ---
 
 ## Opening night in Motera
 
-The first night belongs to Ahmedabad. The Arijit Singh India Tour 2027 has nine cities, and the first date is January 9, 2027, at Narendra Modi Stadium. The schedule then moves through the other cities and ends in Hyderabad on May 15.
+Ahmedabad comes first on the Arijit Singh India Tour 2027. The show is on Sunday, January 24, 2027, from 6 pm at Narendra Modi Stadium. Jaipur is next on February 7, and the last listed date is Hyderabad on May 15.
+
+The concert was first announced for January 9. The organisers moved it because that date clashed with the Vibrant Gujarat summit. Older posts and posters still show the first date.
 
 An opening night has its own feel. The crowd is hearing the show for the first time, so nobody in the stands knows what comes next. Arijit Singh made his name on film songs like "Tum Hi Ho", "Channa Mereya", "Agar Tum Saath Ho" and "Kesariya". People come to sing them, and they sing loudly.
 
@@ -52,6 +57,8 @@ An opening night has its own feel. The crowd is hearing the show for the first t
 The rule is simple. Tickets for the Ahmedabad show are sold exclusively through thumpN, and no other platform is an official seller.
 
 That matters for a show this size. Resale offers on social media, WhatsApp forwards and people selling outside the gates are not thumpN, and fake tickets are common at big Indian concerts. Seat categories, prices and entry terms (what you can bring, gate allocation, age rules) are all on the thumpN listing for the show.
+
+Tickets bought for January 9 stay valid for January 24. Anyone who cannot make the new date can ask thumpN for a full refund until December 25, 2026.
 
 ## Inside the biggest cricket ground on earth
 
@@ -77,11 +84,11 @@ Other ways to get there:
 
 Out-of-town visitors usually stay along Ashram Road, near the Sabarmati Riverfront, or on SG Highway. All three are a reasonable ride from the stadium.
 
-## Five days before Uttarayan
+## Two days before Republic Day
 
-The date puts you in kite season. January 9 falls just before Uttarayan, Gujarat's kite festival, which is celebrated every year on January 14 around Makar Sankranti. In the days before it, Ahmedabad gets ready for the festival.
+The new date falls on a Sunday, and Tuesday, January 26 is Republic Day, a national holiday across India. Visitors who take the Monday off can stay on through the holiday. Offices and some sights close on the holiday itself.
 
-Kite and *manja* (glass-coated string) stalls spread through the old city, and the Raipur and Kalupur areas are well known for them. Rooftops fill with people testing kites in the late afternoon. Fans who stay a few extra days often see the festival build up all week.
+Uttarayan, Gujarat's kite festival, is on January 14 every year, so it is over by the time of the show. The Raipur and Kalupur areas of the old city are known for their kite makers all the same.
 
 January is also the dry, mild part of Ahmedabad's year. Days are warm and clear, and evenings get cool enough that people bring a light layer to an open-air stadium. The summer heat is still months away.
 
@@ -104,7 +111,7 @@ Ahmedabad's food is mostly vegetarian, and most of it is Gujarati. A Gujarati th
 
 Food worth knowing:
 
-- **Fafda-jalebi:** the classic Ahmedabad breakfast, especially popular around Uttarayan.
+- **Fafda-jalebi:** the classic Ahmedabad breakfast.
 - **Dhokla and khandvi:** steamed and rolled gram-flour snacks sold all over the city.
 - **Manek Chowk:** the old-city square that turns into a food market after dark, known for pav bhaji, sandwiches and kulfi.
 - **Law Garden:** the street-food strip west of the river that stays busy until late.
