@@ -44672,5 +44672,89 @@
   "registerBreak": false,
   "worst": "轻装出行，查天气预报时关注雾霾而不是下雨。",
   "at": "2026-12-23T07:34:33.087Z"
+ },
+ "es/singapore-bts-arirang-world-tour": {
+  "hash": "4ce7b699f47c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "es decir, en jueves, sábado, domingo y martes",
+  "at": "2026-12-23T08:29:28.987Z"
+ },
+ "ja/singapore-bts-arirang-world-tour": {
+  "hash": "357da40ddedc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "カランへは電車がいちばん便利で、コンサート当日に現実的な交通手段といえるのは電車だけです。",
+  "at": "2026-12-23T08:29:30.136Z"
+ },
+ "es/almaty-ascension-cathedral": {
+  "hash": "3cc5f3757725",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Esa resistencia es la esencia de su historia.",
+  "at": "2026-12-23T08:29:36.167Z"
+ },
+ "es/almaty-auyl": {
+  "hash": "21a1dc3dfec5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Pegue la dirección en cirílico, улица Керей-Жанибек хандар 586, para que la aplicación localic",
+  "at": "2026-12-23T08:29:37.126Z"
+ },
+ "ja/almaty-ascension-cathedral": {
+  "hash": "bfeaa9212839",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-23T08:29:40.470Z"
+ },
+ "ja/almaty-auyl": {
+  "hash": "4437835a8ea6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "そんな名前を街なかのレストランが掲げているのですから、メニューを見る前から、もてなしの心をうたっているといえるでしょう。",
+  "at": "2026-12-23T08:29:41.376Z"
+ },
+ "ko/almaty-ascension-cathedral": {
+  "hash": "e385e9bc9f99",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이 이야기의 핵심이 바로 그 생존입니다.",
+  "at": "2026-12-23T08:29:45.833Z"
+ },
+ "ko/almaty-auyl": {
+  "hash": "257be4b5d47f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "혼잡 시간대 예측은 이례적일 만큼 뚜렷합니다.",
+  "at": "2026-12-23T08:29:50.211Z"
+ },
+ "ko/almaty-central-state-museum-of-the-republic-of-kazakhstan": {
+  "hash": "1dcaf68d919d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "남은 여행 일정을 더 깊이 이해하는 데에도 이만큼 효율적인 곳이 없습니다.",
+  "at": "2026-12-23T08:29:58.178Z"
+ },
+ "zh/almaty-ascension-cathedral": {
+  "hash": "951efc060bbc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周末清晨恰逢礼拜，能亲眼目睹十分难得，只要记得在后面安静站着就好。",
+  "at": "2026-12-23T08:29:59.230Z"
+ },
+ "zh/almaty-auyl": {
+  "hash": "d7cfd54f12db",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "还没等你看到菜单，就已经先许下了热情待客的承诺。",
+  "at": "2026-12-23T08:30:04.593Z"
+ },
+ "zh/almaty-central-state-museum-of-the-republic-of-kazakhstan": {
+  "hash": "8d6e66eb7d10",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "把地址 Samal-1, 44 告诉司机即可。",
+  "at": "2026-12-23T08:30:05.575Z"
  }
 }

@@ -1414,6 +1414,24 @@
   "reason": "publish gate: Shows iconic sculpture at museum with city skyline",
   "at": "2026-12-23T07:26:46.874Z"
  },
+ "almaty-ascension-cathedral\u0001https://fastly.4sqi.net/img/general/original/414391822_b-e-JMIfBD80cbrauwgPWr14z-GKGjb4H19OoE3NDyU.jpg": {
+  "slug": "almaty-ascension-cathedral",
+  "verdict": "MATCH",
+  "reason": "publish gate: Illuminated cathedral at night, recognizable Ascension Cathedral exterior view",
+  "at": "2026-12-23T08:18:01.806Z"
+ },
+ "almaty-auyl\u0001https://fastly.4sqi.net/img/general/original/748188_tMq9Ctr9tERdjWlEU9lA7wViJJCAec4U5pLeZaz8AEA.jpg": {
+  "slug": "almaty-auyl",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lit exterior of restaurant building, representative hero shot",
+  "at": "2026-12-23T08:18:02.082Z"
+ },
+ "almaty-central-state-museum-of-the-republic-of-kazakhstan\u0001https://fastly.4sqi.net/img/general/original/92929197_qLNAin2ImS9FsDQulVy16-1x5Fs6G3lqXwhBGyn_V5g.jpg": {
+  "slug": "almaty-central-state-museum-of-the-republic-of-kazakhstan",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior view of museum building with domes, representative hero",
+  "at": "2026-12-23T08:18:01.750Z"
+ },
  "almaty-kok-tobe-hill\u0001https://fastly.4sqi.net/img/general/original/550781571_nPuhy9UcRUq84yxnG6Y9ljBm_sQ_G_OFav-ajAe6sjg.jpg": {
   "slug": "almaty-kok-tobe-hill",
   "verdict": "MATCH",
@@ -1431,6 +1449,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Striped eroded mountain landscape matches Aktau's distinctive formations",
   "at": "2026-12-22T08:12:15.117Z"
+ },
+ "altyn-emel-the-singing-dune\u0001https://upload.wikimedia.org/wikipedia/commons/4/4f/210723_Altyn_Emel_Singing_Dune_came_2.jpg": {
+  "slug": "altyn-emel-the-singing-dune",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows desert sand dune landscape matching Singing Dune locale",
+  "at": "2026-12-23T08:18:01.687Z"
  },
  "amalfi-coast-amalfi-coast\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg/1920px-Amalfi_Coast_%28Italy%2C_October_2020%29_-_75_%2850558355441%29.jpg": {
   "slug": "amalfi-coast-amalfi-coast",
@@ -26134,6 +26158,12 @@
   "reason": "patrol replace: Modern upscale bar interior, Philippines aesthetic fits",
   "at": "2026-10-25T22:00:04.078Z"
  },
+ "mangystau-sherkala\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sherqala.jpg/1920px-Sherqala.jpg": {
+  "slug": "mangystau-sherkala",
+  "verdict": "MATCH",
+  "reason": "publish gate: Matches Sherkala, distinctive mesa landmark in Mangystau desert",
+  "at": "2026-12-23T08:18:02.029Z"
+ },
  "manila-5sos-everyone-s-a-star-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/5_Seconds_of_Summer_at_Enmore_Theatre%2C_Sydney%2C_30.04.14.jpg/3840px-5_Seconds_of_Summer_at_Enmore_Theatre%2C_Sydney%2C_30.04.14.jpg": {
   "slug": "manila-5sos-everyone-s-a-star-world-tour",
   "verdict": "MATCH",
@@ -31870,6 +31900,12 @@
   "reason": "publish gate: Shows Umeda Sky Building distinctive twin-tower skyline in Osaka",
   "at": "2026-11-12T07:49:27.085Z"
  },
+ "oskemen-shafran\u0001https://fastly.4sqi.net/img/general/original/37656894_MGxTUbBJJwnNLAvvszL98hvQH33vZDRoRrD6NJ90er0.jpg": {
+  "slug": "oskemen-shafran",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows restaurant interior, seating, table setting, and terrace view",
+  "at": "2026-12-23T08:18:01.869Z"
+ },
  "ottawa-byward-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ByWard_Market_Building_in_Ottawa%2C_Ontario.jpg/1920px-ByWard_Market_Building_in_Ottawa%2C_Ontario.jpg": {
   "slug": "ottawa-byward-market",
   "verdict": "MATCH",
@@ -33535,6 +33571,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Festival entrance sign matches Wonderfruit event branding",
   "at": "2026-10-08T00:35:41.761Z"
+ },
+ "pavlodar-alpenhof\u0001https://fastly.4sqi.net/img/general/original/45045083_6Rwab_w2BdbleyP9uki8F69SgbdVzlo0bPIrUjNDshA.jpg": {
+  "slug": "pavlodar-alpenhof",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior of Alpenhof building with visible signage, entrance",
+  "at": "2026-12-23T08:18:01.978Z"
  },
  "pavlodar-mashkhur-zhusup-mosque\u0001https://upload.wikimedia.org/wikipedia/commons/6/69/Mashkhur-Zhusup_Mosque.png": {
   "slug": "pavlodar-mashkhur-zhusup-mosque",
@@ -36715,6 +36757,12 @@
   "reason": "publish gate: Shows canyon landscape with river, matches locale",
   "at": "2026-12-22T08:12:14.861Z"
  },
+ "saty-kaindy\u0001https://upload.wikimedia.org/wikipedia/commons/c/cf/Kaindy_%28144063061%29.jpeg": {
+  "slug": "saty-kaindy",
+  "verdict": "MATCH",
+  "reason": "publish gate: Sunken lake with tree trunks matches Kaindy Lake",
+  "at": "2026-12-23T08:18:02.143Z"
+ },
  "seattle-ba-bar-green\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Seattle_in_October_2022_-_094.jpg/1920px-Seattle_in_October_2022_-_094.jpg": {
   "slug": "seattle-ba-bar-green",
   "verdict": "MISMATCH",
@@ -36932,6 +36980,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Museum interior with exhibits, representative of Abai Museum",
   "at": "2026-12-22T08:12:14.763Z"
+ },
+ "semey-dostoyevsky-house-museum\u0001https://fastly.4sqi.net/img/general/original/34408156_EoV26FsrYAgF7OvfD2aFcm9f74RCI86uqv32CZC0fCw.jpg": {
+  "slug": "semey-dostoyevsky-house-museum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows museum exterior with Dostoyevsky relief, entrance, signage",
+  "at": "2026-12-23T08:18:01.923Z"
  },
  "seminyak-32do-bali\u0001https://fastly.4sqi.net/img/general/original/175798956_YXbJ5H1a4OlNZA2RffpsblYGjzFQdxEAEQvbEbw3lRw.jpg": {
   "slug": "seminyak-32do-bali",

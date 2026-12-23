@@ -2,8 +2,8 @@
  "_note": "Per-topic search→post yield, written by scripts/generate.mjs (scripts/lib/topic-yield.mjs). Seeded 2026-08-23 from the 08-17..23 publish/bulk logs; counts halve past 200 so recent runs weigh more.",
  "topics": {
   "local restaurant": {
-   "attempts": 177,
-   "hits": 18
+   "attempts": 186,
+   "hits": 21
   },
   "historic site": {
    "attempts": 129,
@@ -54,8 +54,8 @@
    "hits": 4
   },
   "hidden gem": {
-   "attempts": 111,
-   "hits": 61
+   "attempts": 119,
+   "hits": 63
   },
   "breakfast": {
    "attempts": 78,
@@ -1480,7 +1480,63 @@
   "Karakhan Mausoleum": {
    "attempts": 1,
    "hits": 1
+  },
+  "Kok-Tobe": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Green Bazaar": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Kasteyev State Museum of Arts": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Almaty Central Mosque": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Abay Opera House": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Shymkent Independence Park": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Main Botanical Garden of Almaty": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Mashkhur Jusup Mosque": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Shakpak-Ata Underground Mosque": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Charyn Canyon Valley of Castles": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Ascension Cathedral": {
+   "attempts": 1,
+   "hits": 1
+  },
+  "Dostoevsky Museum": {
+   "attempts": 1,
+   "hits": 1
+  },
+  "Mount Sherkala": {
+   "attempts": 1,
+   "hits": 1
+  },
+  "Lake Kaindy": {
+   "attempts": 1,
+   "hits": 1
   }
  },
- "updated": "2026-12-23T07:26:46.918Z"
+ "updated": "2026-12-23T08:18:02.175Z"
 }

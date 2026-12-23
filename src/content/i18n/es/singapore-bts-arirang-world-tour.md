@@ -1,84 +1,84 @@
 ---
 lang: es
 slug: singapore-bts-arirang-world-tour
-srcHash: '7b6328838b7e'
-title: 'Gira mundial ARIRANG de BTS: fechas, entradas y recinto (Singapur)'
-description: La gira mundial ARIRANG de BTS llega a Singapur los días 17, 19, 20 y 22 de diciembre de 2026, con cuatro noches en el Estadio Nacional de Kallang. Las entradas solo se venden por canales oficiales.
-quickAnswer: La gira mundial ARIRANG de BTS llega a Singapur los días 17, 19, 20 y 22 de diciembre de 2026, con cuatro noches en el Estadio Nacional de Kallang, y las entradas solo se venden por canales oficiales. La estación Stadium, en la línea Circle del metro, le deja junto al recinto. Antes de comprar nada, consulte los horarios y la venta de entradas en los comunicados oficiales de BTS y del promotor.
+srcHash: 'd26ca83eaf48'
+title: 'Gira mundial ARIRANG de BTS en Singapur: fechas, entradas y recinto'
+description: BTS anunció su gira mundial ARIRANG en Singapur para el 17, el 19, el 20 y el 22 de diciembre de 2026, en el Estadio Nacional (National Stadium) de Kallang. La estación de MRT Stadium (CC6) da servicio al recinto.
+quickAnswer: Las fechas anunciadas para la gira mundial ARIRANG de BTS en Singapur eran el 17, el 19, el 20 y el 22 de diciembre de 2026. Eran cuatro noches en el Estadio Nacional (National Stadium) de Kallang, con entradas a la venta solo por canales oficiales. Los días 18 y 21 no había concierto. La estación de MRT Stadium, en la línea Circle, deja al público en el mismo recinto, y las de Kallang y Mountbatten quedan a pocos minutos a pie.
 faq:
-  - q: ¿Cuándo y dónde se celebra la gira mundial ARIRANG de BTS en Singapur?
-    a: Son cuatro conciertos, los días 17, 19, 20 y 22 de diciembre de 2026, en el Estadio Nacional de Kallang. El 18 y el 21 no hay concierto. Compruebe los horarios en los canales oficiales de BTS y del promotor.
-  - q: ¿Dónde conviene comprar las entradas?
-    a: 'Únicamente en la plataforma de venta que figure en los comunicados oficiales de BTS y en el del promotor de Singapur. Evite a los revendedores y a quienes venden por redes sociales pidiendo una transferencia bancaria: las estafas son frecuentes y en la puerta pueden rechazar las entradas revendidas. Los precios vigentes aparecen en la página oficial de venta de entradas.'
-  - q: ¿Cuál es la mejor manera de llegar al Estadio Nacional?
-    a: En metro. La estación Stadium (CC6), en la línea Circle, está justo al lado del recinto. Las de Kallang (EW10), en la línea Este-Oeste, y Mountbatten (CC7) quedan a poca distancia a pie y están menos concurridas al terminar el concierto.
-  - q: ¿Puede afectar la lluvia al concierto en diciembre?
-    a: Diciembre es temporada de monzón en Singapur y los chaparrones fuertes son frecuentes. El Estadio Nacional dispone de una cubierta retráctil que puede cerrarse sobre las gradas, pero lleve un paraguas plegable o un chubasquero para el trayecto a pie hasta las puertas. Consulte antes la lista de objetos prohibidos del recinto.
-  - q: ¿Dónde se puede comer cerca del estadio?
-    a: El centro comercial Kallang Wave Mall forma parte del Sports Hub y está junto al estadio, aunque los días de concierto se llena. El Old Airport Road Food Centre, un conocido mercado de comida callejera, queda a un corto trayecto hacia el este y es una buena opción para comer antes del concierto.
+  - q: ¿Cuándo y dónde era la gira mundial ARIRANG de BTS en Singapur?
+    a: Los cuatro conciertos se anunciaron para el 17, el 19, el 20 y el 22 de diciembre de 2026, en el Estadio Nacional (National Stadium) de Kallang. En el calendario, los días 18 y 21 quedaban libres.
+  - q: ¿Dónde se vendían las entradas?
+    a: La venta se hizo únicamente a través del distribuidor que figuraba en los anuncios oficiales de BTS y en el comunicado del promotor de Singapur. En los grandes conciertos de K-pop es posible que no se permita el acceso con entradas de reventa. Además, una estafa habitual es la de vendedores en redes sociales que piden el pago por transferencia bancaria.
+  - q: ¿Cuál era la mejor forma de llegar al Estadio Nacional?
+    a: El MRT. La estación Stadium (CC6), de la línea Circle, está junto al recinto. Kallang (EW10), de la línea East-West, y Mountbatten (CC7) quedan a poca distancia a pie y suelen estar menos concurridas al terminar los grandes eventos.
+  - q: ¿Podía afectar la lluvia a los conciertos de diciembre?
+    a: Diciembre es temporada de monzón en Singapur y los chaparrones intensos son frecuentes. El Estadio Nacional tiene una cubierta retráctil capaz de cerrarse sobre las gradas, aunque parte del camino hasta los accesos va al descubierto. Como los paraguas grandes suelen estar en la lista de objetos prohibidos de los estadios, lo habitual es optar por un paraguas plegable o un chubasquero.
+  - q: ¿Dónde se podía comer cerca del estadio?
+    a: El centro comercial Kallang Wave Mall forma parte del propio Sports Hub, junto al estadio, y en los días de evento se llena. Algo más al este, a un breve trayecto, está Old Airport Road Food Centre, un conocido centro de puestos de comida callejera (hawker centre) y un buen sitio para comer.
 ---
 
-Ni siquiera para un estadio es habitual acoger cuatro noches de una misma gira. Los días 17, 19, 20 y 22 de diciembre de 2026, BTS presenta la gira ARIRANG en el Estadio Nacional de Singapur (National Stadium), que se convierte así en el último gran acontecimiento del K-pop del año en la ciudad. La gira debe su nombre a *Arirang*, la canción popular coreana más conocida. Durante una semana de diciembre, Kallang será territorio de ARMY.
+Incluso para un estadio, cuatro noches seguidas son una residencia larga. La gira ARIRANG de BTS tenía fechas en el Estadio Nacional (National Stadium) de Singapur el 17, el 19, el 20 y el 22 de diciembre de 2026, con lo que se convertía en el último gran evento de K-pop del año en la ciudad. El nombre de la gira procede de *Arirang*, la canción popular coreana más conocida.
 
-Esta guía reúne lo que se sabe hasta ahora: las fechas, el recinto, cómo llegar y cómo se vive una noche de estadio en Singapur. Antes de reservar vuelos u hotel, compruebe los horarios y las entradas en la web oficial.
+Con esas cuatro fechas, ARMY tenía en Kallang casi una semana entera de diciembre. A continuación se repasan las fechas, el recinto, cómo llegar y cómo es una noche de estadio en Singapur.
 
 ## Cuatro noches en el Estadio Nacional
 
-Los conciertos son el jueves 17, el sábado 19, el domingo 20 y el martes 22 de diciembre de 2026. El 18 y el 21 no hay concierto. Una serie tan larga es algo poco frecuente en Singapur, donde la mayoría de los artistas internacionales ofrecen entre una y tres actuaciones. Que haya cuatro fechas indica que el promotor esperaba una demanda enorme procedente de toda la región.
+Los conciertos caían el 17, el 19, el 20 y el 22 de diciembre de 2026, es decir, en jueves, sábado, domingo y martes. Los días 18 y 21 no había función. Una serie tan larga es poco común en Singapur, donde la mayoría de los artistas internacionales actúan entre una y tres noches. Cuatro fechas reflejaban, por tanto, una fuerte demanda en toda la región.
 
-Conviene estudiar el calendario completo antes de elegir noche. Los conciertos entre semana suelen atraer a menos público llegado en avión para pasar el fin de semana. El 19 y el 20 caen en sábado y domingo, y por eso los hoteles de Kallang y los trenes del metro se llenan esos días. Los horarios de cada jornada se publican junto con la venta oficial de entradas; consúltelos allí en lugar de suponerlos.
+Entre semana suele haber menos público que viaja en avión para pasar el fin de semana. El 19 y el 20 eran sábado y domingo, días en que los hoteles de Kallang y los trenes del MRT acostumbran a llenarse. Los horarios de cada concierto se publicaron junto con la información oficial de venta de entradas.
 
-## Cómo conseguir entradas sin llevarse un disgusto
+## Entradas sin sustos
 
-Compre únicamente a través de los canales que indiquen las cuentas oficiales de BTS y el promotor de Singapur. BTS publica las novedades de la gira en Weverse y en sus redes sociales oficiales. En el comunicado del promotor figuran la plataforma de venta autorizada, las condiciones de la preventa y el plano de localidades.
+La venta se realizó exclusivamente a través de los canales indicados por las cuentas oficiales de BTS y por el promotor de Singapur. BTS publica las novedades de sus giras en Weverse y en sus redes sociales oficiales. En el comunicado del promotor figuraban el distribuidor autorizado, las condiciones de la preventa y el plano de asientos.
 
-Antes de pagar, compruebe lo siguiente:
+La venta siguió el esquema habitual de las grandes giras de K-pop por estadios:
 
-- **El vendedor.** Si ni BTS ni el promotor lo han mencionado, no lo utilice.
-- **Las normas sobre nombre y documento de identidad.** En las grandes giras de K-pop es habitual que la entrada quede vinculada a la identidad del comprador, y en la puerta pueden rechazar las entradas revendidas.
-- **El plano de localidades.** El Estadio Nacional tiene unas gradas muy profundas, así que fíjese en la ubicación del escenario antes de elegir sector.
-- **La lista de precios vigente.** Se publica en la página oficial de venta de entradas. Fíese de ella y no de las cifras que circulan entre los fans en internet.
+- **El vendedor.** Solo estaban autorizados los que BTS o el promotor habían señalado.
+- **Nombre y documento de identidad.** En las grandes giras de K-pop las entradas suelen ir ligadas a la identidad del comprador, y es posible que no se permita el acceso con entradas revendidas.
+- **El plano de asientos.** El Estadio Nacional tiene unas gradas muy profundas, de modo que la visibilidad de cada sector depende de dónde esté el escenario.
+- **La lista de precios.** Los fijaba el promotor; las cifras que circulaban entre los fans en internet no tenían validez.
 
-Cada vez que se anuncia un concierto de K-pop en un estadio de Singapur, las estafas con entradas se disparan, y la policía advierte de ellas con regularidad. Si un desconocido le ofrece una localidad en las redes sociales y le pide una transferencia bancaria, dé por hecho que se trata de un fraude.
+Cada vez que se anuncia un concierto de K-pop en un estadio de Singapur se disparan las estafas con entradas, y la policía advierte de ellas con regularidad. El caso típico es el de un desconocido en redes sociales que ofrece un asiento a cambio de una transferencia bancaria.
 
 ## El estadio de Kallang y su cubierta
 
-Inaugurado en 2014, el Estadio Nacional tiene capacidad para unas 55.000 personas. Se encuentra en el complejo deportivo Sports Hub, a orillas de la bahía de Kallang (Kallang Basin) y muy cerca del centro de la ciudad. Su elemento más característico es una cúpula retráctil que figura entre las mayores de su tipo en el mundo.
+El Estadio Nacional se inauguró en 2014 y tiene capacidad para unas 55.000 personas. Se encuentra en el complejo Sports Hub, a orillas de la bahía de Kallang (Kallang Basin) y cerca del centro de la ciudad. Su rasgo más característico es una cúpula retráctil, una de las mayores del mundo en su tipo.
 
-En diciembre, esa cubierta resulta decisiva. En esta época del año, el monzón del noreste descarga con frecuencia fuertes aguaceros en Singapur por la tarde y por la noche. Con la cúpula cerrada, el espectáculo continúa y las gradas se mantienen secas. Además, el estadio cuenta con un sistema de refrigeración integrado a la altura de los asientos, de modo que en el interior no se nota tanto calor como sugiere la humedad exterior.
+En diciembre, esa cubierta resulta decisiva. En esta época del año, el monzón del nordeste descarga con regularidad fuertes aguaceros sobre Singapur por la tarde y por la noche. Con la cubierta cerrada, el espectáculo puede continuar y las gradas se mantienen secas. Además, el estadio cuenta con un sistema de refrigeración integrado a la altura de los asientos, por lo que dentro no hace tanto calor como cabría esperar con la humedad exterior.
 
-Otra cosa es el trayecto a pie desde el metro hasta las puertas, ya que el recorrido por el Sports Hub solo está cubierto en parte. Lleve un paraguas plegable o un chubasquero ligero, pero consulte antes la lista de objetos prohibidos del recinto, porque en los estadios suelen vetarse los paraguas grandes.
+El trayecto a pie desde el MRT hasta los accesos es otra historia. Alrededor del Sports Hub, unos tramos están cubiertos y otros no. Lo habitual es llevar un paraguas plegable o un chubasquero ligero, ya que los paraguas grandes suelen estar prohibidos dentro de los estadios.
 
-## Cómo llegar a Kallang en metro
+## Cómo llegar a Kallang en MRT
 
-El tren es la forma más sencilla de llegar y, en noches de concierto, la única razonable. Hay tres estaciones entre las que elegir:
+El tren es la forma más cómoda de llegar y, en noches de concierto, la única razonable. Tres estaciones dan servicio al estadio:
 
-- **Stadium (CC6, línea Circle):** la parada más próxima, justo al lado del estadio. También es la más concurrida al terminar el concierto.
-- **Kallang (EW10, línea Este-Oeste):** a unos 10 o 15 minutos a pie, en parte junto al río. Le conviene si se aloja en el este de la ciudad o se dirige al aeropuerto de Changi.
-- **Mountbatten (CC7, línea Circle):** una parada más al este. Queda a poca distancia andando y permite evitar las colas de Stadium.
+- **Stadium (CC6, línea Circle):** la parada más cercana, junto al propio estadio. Es también la que más se llena al acabar el concierto.
+- **Kallang (EW10, línea East-West):** a unos 10 o 15 minutos a pie, en parte junto al río. Resulta práctica para ir hacia el este de la isla y al aeropuerto de Changi.
+- **Mountbatten (CC7, línea Circle):** una parada más al este. Se llega en un paseo corto y es una buena manera de evitar las colas de Stadium.
 
-Para pagar el metro basta con acercar a los tornos una tarjeta bancaria sin contacto o el móvil con una cartera digital, por lo que el visitante no necesita comprar ninguna tarjeta de transporte específica. Tras el concierto, durante un buen rato apenas hay taxis ni coches de alquiler con conductor por los alrededores del estadio, y las tarifas se encarecen por la alta demanda. Caminar hasta Kallang o Mountbatten suele ser la manera más rápida de volver.
+Los tornos del MRT aceptan tarjetas bancarias sin contacto y pagos con el móvil, así que los visitantes no necesitan una tarjeta de transporte aparte. Durante un buen rato después del concierto escasean los taxis y los vehículos con conductor en los alrededores del estadio, y se aplican tarifas dinámicas. Ir a pie hasta Kallang o Mountbatten suele ser la forma más rápida de volver.
 
-## Noches de concierto a la manera de Singapur
+## Noches de concierto al estilo de Singapur
 
-En Singapur, las noches de estadio transcurren con orden. El público sigue al pie de la letra las indicaciones del personal del metro, y gracias a ello las salidas no se colapsan. Algunas costumbres que le facilitarán las cosas:
+En Singapur, las noches de estadio transcurren con orden. Las multitudes siguen al pie de la letra las indicaciones del personal del MRT, y gracias a eso las salidas no se atascan. Algunas costumbres locales:
 
-- **Pague con tarjeta o con el móvil.** En el Sports Hub, casi todos los puestos de comida, los mostradores de productos oficiales y el transporte funcionan sin efectivo. En ningún sitio se espera propina.
-- **Haga cola pronto para los productos oficiales o, si se ofrece esa opción, acuda un día sin concierto.** En los grandes conciertos de K-pop, las colas para la mercancía oficial de la gira pueden durar horas. Consulte en el anuncio oficial dónde y cuándo abre el puesto.
-- **Lleve un ARMY Bomb oficial.** Por lo general, el bastón luminoso oficial se sincroniza con la iluminación del espectáculo mediante la aplicación oficial. Los no oficiales no participan en ese juego de luces y, si son voluminosos, pueden quedarse en el control de seguridad.
-- **Que los regalos entre fans sean pequeños y no ensucien.** Es habitual que ARMY reparta tarjetas fotográficas y pancartas con lemas cerca del recinto. No hay ningún problema, pero dejar basura en la vía pública puede acarrear una multa en Singapur, así que tírelo todo a la papelera.
-- **Hidrátese también fuera, no solo dentro.** El trayecto a pie y la espera en la cola transcurren bajo el calor tropical, incluso después del anochecer.
+- **Pago con tarjeta o móvil.** En los puestos de comida, los mostradores de merchandising y el transporte del entorno del Sports Hub casi no se usa efectivo. Las propinas no se esperan en ningún sitio.
+- **Colas de merchandising.** En los grandes conciertos de K-pop, las colas para el merchandising oficial de la gira pueden durar horas, y a veces los puestos abren en días sin concierto.
+- **El ARMY Bomb oficial.** La varita de luz oficial suele sincronizarse con la iluminación del espectáculo mediante la aplicación oficial. Las varitas no oficiales no se suman al efecto, y las más voluminosas pueden quedarse en el control de seguridad.
+- **Regalos entre fans.** Es habitual que ARMY reparta photocards y pancartas cerca del recinto. No hay problema en ello, pero en Singapur dejar basura en la vía pública puede acarrear una multa.
+- **Calor.** El camino y la cola transcurren con calor tropical, incluso de noche.
 
-En los trenes y en las estaciones de metro está prohibido comer y beber. La prohibición incluye el té de burbujas que estaba apurando en el andén, y las multas se aplican de verdad.
+En los trenes y en las estaciones del MRT está prohibido comer y beber, también el bubble tea en el andén, y las multas se aplican de verdad.
 
-## Antes del concierto y después del último bis
+## Antes del concierto y después del bis
 
-El centro comercial Kallang Wave Mall está integrado en el propio Sports Hub, junto al estadio. Es el lugar evidente para comer algo, refrescarse con el aire acondicionado y pasar por el baño antes de que abran las puertas. Los días de concierto se llena, así que conviene comer pronto o buscar otro sitio.
+El centro comercial Kallang Wave Mall forma parte del Sports Hub, justo al lado del estadio. Es el lugar evidente para comer algo, refrescarse con el aire acondicionado y usar el baño antes de que abran los accesos. Los días de concierto se llena por completo.
 
-Para una opción más local, el Old Airport Road Food Centre es uno de los mercados de comida callejera más conocidos de Singapur. Está a un corto trayecto al este de Kallang, y cualquier plato de allí supera con creces a los tentempiés del estadio como comida previa al concierto. Si se aloja en el centro, el paseo marítimo de Marina Bay queda cerca. Al terminar el espectáculo, la línea Circle le lleva de vuelta hacia Promenade y la zona de Bayfront.
+Para algo más local, Old Airport Road Food Centre es uno de los hawker centres más conocidos de Singapur. Queda a un breve trayecto al este de Kallang, y cualquier plato de allí supera a los tentempiés del estadio. El paseo marítimo de Marina Bay está cerca, y la línea Circle va desde el estadio hacia Promenade y la zona de Bayfront.
 
-## Cómo organizar un viaje en diciembre en torno a la gira
+## Un viaje en diciembre en torno a los conciertos
 
-Los conciertos ocupan casi toda la semana anterior a Navidad, en plenas vacaciones escolares de Singapur y con Orchard Road ya engalanada con su iluminación navideña. Los vuelos y los hoteles se encarecen y se agotan rápidamente. Alojarse cerca de las líneas Este-Oeste o Circle facilita mucho la vuelta desde el estadio.
+Las cuatro fechas coincidían con la semana anterior a Navidad, en plenas vacaciones escolares de Singapur y con las luces navideñas ya encendidas en Orchard Road. En este periodo, los vuelos y los hoteles suelen ser caros y se agotan pronto. Alojarse cerca de las líneas East-West o Circle facilita mucho la vuelta desde el estadio.
 
-Cuente con lluvia todas las tardes, guarde la confirmación de su entrada en el móvil y prevea tiempo de sobra para el control de seguridad. Compruebe los horarios y las entradas en la web oficial, ya que es el único lugar donde se fijan los detalles de cada día de concierto.
+En diciembre llueve con frecuencia por la tarde, y en los grandes conciertos de estadio los controles de seguridad suelen llevar más tiempo. En los conciertos multitudinarios de Singapur, la confirmación de la entrada se muestra normalmente en el móvil al llegar al acceso.
