@@ -1360,7 +1360,6 @@
   "phnom-penh-central-market\u0001https://upload.wikimedia.org/wikipedia/commons/a/aa/Phnom_Penh_Central_Market_-_January_2020_-_1.jpg": 3578,
   "portland-crystal-springs-rhododendron-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rhody_Garden_Lake.JPG/1920px-Rhody_Garden_Lake.JPG": 1920,
   "phnom-penh-iza-rosewood-phnom-penh\u0001https://fastly.4sqi.net/img/general/original/8638618_ZB3Abytalk1DztcE4X4bOxqg-xNS9TW_n4Hf4dAlIbI.jpg": 1920,
-  "portland-omsi\u0001https://upload.wikimedia.org/wikipedia/commons/1/1f/OMSI_exhibits_sign%2C_Portland%2C_OR.JPG": 3000,
   "santiago-de-compostela-museo-de-historia-natural-usc\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Museo_de_Historia_Natural_%281%29.jpg/3840px-Museo_de_Historia_Natural_%281%29.jpg": 3840,
   "seoul-benson-boone-wanted-man-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Benson_Boone_%28Nov_2024%29.jpg/1920px-Benson_Boone_%28Nov_2024%29.jpg": 1920,
   "seoul-grand-mint-festival-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Olympic_Park_Seoul.jpg/1920px-Olympic_Park_Seoul.jpg": 1920,
@@ -4189,7 +4188,6 @@
   "shanghai-wtt-champions-shanghai\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/Shanghai_Oriental_Sports_Center_11.jpg": 3760,
   "taipei-akmu-asia-tour-akdongdeul-taipei\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Taipei_skyline_at_dusk.jpg/3840px-Taipei_skyline_at_dusk.jpg": 3840,
   "tbilisi-abba-hits-by-mystery-ensemble\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Narikala_fortress%2C_Tbilisi%2C_Georgia.jpg/3840px-Narikala_fortress%2C_Tbilisi%2C_Georgia.jpg": 3840,
-  "zapopan-carrera-mcdonald-s-guadalajara\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Monumento_Las_%C3%81guilas%2C_Zapopan_0825.jpg/1280px-Monumento_Las_%C3%81guilas%2C_Zapopan_0825.jpg": 1280,
   "wellington-race-of-champions-new-zealand\u0001https://upload.wikimedia.org/wikipedia/commons/4/48/Wellington_Westpac_Stadium_in_2010.jpg": 2700,
   "zapopan-charros-korima-run\u0001https://upload.wikimedia.org/wikipedia/commons/9/92/Capilla_de_Zapopan.JPG": 2592,
   "chamonix-grand-balcon-nord-chamonix\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Grand_Balcon_Nord_7.jpg/3840px-Grand_Balcon_Nord_7.jpg": 3840,
@@ -4449,7 +4447,8 @@
   "pavlodar-alpenhof\u0001https://fastly.4sqi.net/img/general/original/45045083_6Rwab_w2BdbleyP9uki8F69SgbdVzlo0bPIrUjNDshA.jpg": 1920,
   "oskemen-shafran\u0001https://fastly.4sqi.net/img/general/original/37656894_MGxTUbBJJwnNLAvvszL98hvQH33vZDRoRrD6NJ90er0.jpg": 1446,
   "semey-dostoyevsky-house-museum\u0001https://fastly.4sqi.net/img/general/original/34408156_EoV26FsrYAgF7OvfD2aFcm9f74RCI86uqv32CZC0fCw.jpg": 1920,
-  "saty-kaindy\u0001https://upload.wikimedia.org/wikipedia/commons/c/cf/Kaindy_%28144063061%29.jpeg": 2048
+  "saty-kaindy\u0001https://upload.wikimedia.org/wikipedia/commons/c/cf/Kaindy_%28144063061%29.jpeg": 2048,
+  "portland-omsi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/OMSI_from_the_river.jpg/3840px-OMSI_from_the_river.jpg": 3840
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4580,8 +4579,8 @@
   },
   "nagoya-asian-games-2026": {
    "width": 960,
-   "attempts": 16,
-   "nextTry": "2026-12-23",
+   "attempts": 17,
+   "nextTry": "2026-12-30",
    "flaggedAt": "2026-09-02",
    "lastResult": "no-wider"
   },
@@ -4650,8 +4649,8 @@
   },
   "hiroshima-hiroshima-botanical-garden": {
    "width": 800,
-   "attempts": 13,
-   "nextTry": "2026-12-23",
+   "attempts": 14,
+   "nextTry": "2026-12-30",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4685,8 +4684,8 @@
   },
   "barcelona-chambacu": {
    "width": 1103,
-   "attempts": 11,
-   "nextTry": "2026-12-23",
+   "attempts": 12,
+   "nextTry": "2026-12-30",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -5001,5 +5000,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-23T08:37:23.943Z"
+ "updated": "2026-12-23T19:37:14.632Z"
 }

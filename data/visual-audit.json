@@ -8654,6 +8654,24 @@
   "reason": "patrol reject: audit: This is a glacier in Himalayas, not Chamonix Alps.",
   "at": "2026-11-26T19:36:52.471Z"
  },
+ "chamonix-parc-de-merlet\u0001https://fastly.4sqi.net/img/general/original/120097280_IowLpwG5K-hRFSMgDp5TlUlrCh19uGwVFEonLD4jwVQ.jpg": {
+  "slug": "chamonix-parc-de-merlet",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Alpine ibex sculpture atop building, snowy mountains backdro",
+  "at": "2026-12-23T19:36:21.903Z"
+ },
+ "chamonix-parc-de-merlet\u0001https://fastly.4sqi.net/img/general/original/28058960_zxLIxsH9EZBTmvsWS6QL8L1pK_WNHiXIDLPDgA9QACw.jpg": {
+  "slug": "chamonix-parc-de-merlet",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Chalet and mountains, not Parc de Merlet wildlife park",
+  "at": "2026-12-23T19:36:18.035Z"
+ },
+ "chamonix-parc-de-merlet\u0001https://fastly.4sqi.net/img/general/original/469540397_jsbkNdRIZNxujBam6twodKmBfAWkC91t-vtGs-JpBYI.jpg": {
+  "slug": "chamonix-parc-de-merlet",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic mountain view, no animals/park visible, unrepresentative of Parc de Merlet",
+  "at": "2026-12-23T19:36:19.438Z"
+ },
  "chamonix-parc-de-merlet\u0001https://upload.wikimedia.org/wikipedia/commons/7/7d/Parc_de_Merlet_et_Massif_du_Mont-Blanc_%28juin_2022%29.JPG": {
   "slug": "chamonix-parc-de-merlet",
   "verdict": "MATCH",

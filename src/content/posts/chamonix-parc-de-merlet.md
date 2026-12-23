@@ -1,39 +1,30 @@
 ---
 title: 'Parc de Merlet: Chamonix Travel Guide (4.6★)'
-description: >-
-  Parc de Merlet is a hillside animal park and hiking reserve above Les Houches,
-  on the Chamonix valley's south side, open Tuesday to Sunday from 10am to 6pm
-  (closed Mondays). 4.6★ (4,101 reviews) — what visitors say, hours, and tips.
+description: Parc de Merlet is a hillside animal park and hiking reserve above Les Houches, on the Chamonix valley's south side, open Tuesday to Sunday from 10am to 6pm (closed Mondays). 4.6★ (4,101 reviews) — what visitors say, hours, and tips.
 country: France
 region: Chamonix
 category: attraction
 pubDate: '2026-09-20T07:50:05.781Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/7/7d/Parc_de_Merlet_et_Massif_du_Mont-Blanc_%28juin_2022%29.JPG
-  credit: 'Photo: Florian Pépellin / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Parc_de_Merlet_et_Massif_du_Mont-Blanc_(juin_2022).JPG
-  via: act
+  url: https://fastly.4sqi.net/img/general/original/120097280_IowLpwG5K-hRFSMgDp5TlUlrCh19uGwVFEonLD4jwVQ.jpg
+  credit: 'Photo: Foursquare user content (Le Parc De Merlet)'
+  license: foursquare
+  source: https://foursquare.com/v/4c0e5a1ab1b676b0b9e2e186
   focus:
-    x: 50
-    'y': 40
+    x: 38
+    'y': 45
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/c/c0/Myosotis_en_fleurs_au_Parc_Merlet_aux_Houches_%28juin_2022%29.JPG
+  - url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Myosotis_en_fleurs_au_Parc_Merlet_aux_Houches_%28juin_2022%29.JPG
     credit: 'Photo: Florian Pépellin / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: >-
-      https://commons.wikimedia.org/wiki/File:Myosotis_en_fleurs_au_Parc_Merlet_aux_Houches_(juin_2022).JPG
+    source: https://commons.wikimedia.org/wiki/File:Myosotis_en_fleurs_au_Parc_Merlet_aux_Houches_(juin_2022).JPG
 place:
   id: ChIJCaYNGsFRiUcRdoSNZlguMPs
   name: Parc de Merlet
-  address: '2495 Chem. de Merlet, 74310 Les Houches, France'
+  address: 2495 Chem. de Merlet, 74310 Les Houches, France
   rating: 4.6
   userRatingsTotal: 4134
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18100017859614573686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18100017859614573686&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_TEMPORARILY
   lat: 45.907368299999995
   lng: 6.8186984
@@ -49,36 +40,22 @@ place:
 tags:
   - chamonix
   - park
-quickAnswer: >-
-  Parc de Merlet is a hillside animal park and hiking reserve above Les Houches,
-  on the Chamonix valley's south side, open Tuesday to Sunday from 10am to 6pm
-  (closed Mondays). Come for semi-free-roaming marmots, chamois and deer against
-  Mont Blanc views, and allow 1.5 to 2.5 hours for the loop trails. Arrive early
-  or late in the opening window to avoid coach groups.
+quickAnswer: Parc de Merlet is a hillside animal park and hiking reserve above Les Houches, on the Chamonix valley's south side, open Tuesday to Sunday from 10am to 6pm (closed Mondays). Come for semi-free-roaming marmots, chamois and deer against Mont Blanc views, and allow 1.5 to 2.5 hours for the loop trails. Arrive early or late in the opening window to avoid coach groups.
 faq:
   - q: Where exactly is Parc de Merlet?
-    a: >-
-      At 2495 Chemin de Merlet, above the village of Les Houches, on the south
-      side of the Chamonix valley facing Mont Blanc.
+    a: At 2495 Chemin de Merlet, above the village of Les Houches, on the south side of the Chamonix valley facing Mont Blanc.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Sunday, 10am to 6pm. Closed all day Monday, with no shortened
-      hours on any other day.
+    a: Tuesday to Sunday, 10am to 6pm. Closed all day Monday, with no shortened hours on any other day.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget 1.5 to 2.5 hours to walk the full trail network through meadow and
-      forest enclosures.
+    a: Budget 1.5 to 2.5 hours to walk the full trail network through meadow and forest enclosures.
   - q: How do I get there without a car?
-    a: >-
-      Take the Mont Blanc Express train to Les Houches station, then a taxi for
-      the final climb up Chemin de Merlet; there's no direct bus to the gate.
+    a: Take the Mont Blanc Express train to Les Houches station, then a taxi for the final climb up Chemin de Merlet; there's no direct bus to the gate.
   - q: When is it quietest?
-    a: >-
-      Right at the 10am opening or in the last couple of hours before 6pm
-      closing, before mid-morning tour groups arrive and after they've left.
+    a: Right at the 10am opening or in the last couple of hours before 6pm closing, before mid-morning tour groups arrive and after they've left.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-22'
+heldReason: closed
 ---
 
 ## What you're actually visiting
