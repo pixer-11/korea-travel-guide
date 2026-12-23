@@ -67,6 +67,11 @@ const LEGEND = ['good', 'fine', 'fair', 'harsh'].map((band) => ({ band, label: t
 // swings between, and what the whole year's rain adds up to.
 const his = (first.climate ?? []).map((c: any) => c.hi);
 const yearHigh = his.length ? `${Math.min(...his)}–${Math.max(...his)}°C` : '';
+// The year table draws every month on one scale: the country's coldest low to its hottest high.
+const yrLo = Math.min(...(first.climate ?? []).map((c: any) => c.lo));
+const yrHi = Math.max(...(first.climate ?? []).map((c: any) => c.hi));
+const yrX = (v: number) => Math.round(((v - yrLo) / Math.max(1, yrHi - yrLo)) * 100);
+const yrRain = Math.max(1, ...(first.climate ?? []).map((c: any) => c.rain));
 const yearRain = (first.climate ?? []).reduce((n: number, c: any) => n + c.rain, 0);
 
 // "When to Go" without the trailing promise, for the crumb — same helper the
@@ -216,7 +221,7 @@ const jsonLd = {
       <div class="wtg-table-wrap">
         <table>
           <thead>
-            <tr><th>{t('wtg.month')}</th><th>{t('wtg.high')}</th><th>{t('wtg.low')}</th><th>{t('wtg.rain')}</th></tr>
+            <tr><th>{t('wtg.month')}</th><th>{t('wtg.low')} – {t('wtg.high')}</th><th>{t('wtg.rain')}</th></tr>
           </thead>
           <tbody>
             {first.climate.map((c: any) => (
@@ -227,7 +232,8 @@ const jsonLd = {
                   <span class={`sw b-${byMonth.get(c.m)?.band ?? 'none'}`} aria-hidden="true"></span>
                   <a href={toolPath(c.m)}>{monthShort(c.m)}</a>
                 </td>
-                <td>{c.hi}°</td><td>{c.lo}°</td><td>{c.rain}mm</td>
+                <td><span class="yr-t"><i>{c.lo}°</i><span class="yr-track" aria-hidden="true"><span style={`left:${yrX(c.lo)}%;right:${100 - yrX(c.hi)}%;--from:${yrX(c.lo)};--to:${yrX(c.hi)}`}></span></span><i>{c.hi}°</i></span></td>
+                <td><span class="yr-r"><span class="yr-rain" aria-hidden="true"><span style={`width:${c.rain ? Math.max(2, Math.round((c.rain / yrRain) * 100)) : 0}%`}></span></span><i>{c.rain}mm</i></span></td>
               </tr>
             ))}
           </tbody>
@@ -366,10 +372,36 @@ const jsonLd = {
     font-size: 0.8125rem; font-weight: 700; }
 
   .wtg-table-wrap { overflow-x: auto; }
-  .mo-cell { display: flex; align-items: center; gap: 0.45rem; }
+  .mo-cell { white-space: nowrap; }
+  .mo-cell .sw { display: inline-block; margin-right: 0.45rem; vertical-align: -0.1em; }
   .wtg table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
   .wtg th, .wtg td { padding: 0.5rem 0.7rem; text-align: left; border-bottom: 1px solid var(--line-soft); }
   .wtg thead th { font-size: 0.8125rem; color: var(--muted); }
+  .wtg-table td:nth-child(2) { width: 58%; }
+  .wtg-table td:nth-child(3) { width: 30%; }
+  .wtg-table i { font-style: normal; font-size: .9rem; white-space: nowrap; }
+  .yr-t { display: grid; grid-template-columns: 2.6em minmax(0, 1fr) 2.4em; align-items: center; gap: .5rem; }
+  .yr-t i:first-child { text-align: right; color: var(--ink-soft); }
+  .yr-t i:last-child { font-weight: 700; }
+  .yr-track { position: relative; height: 10px; border-radius: 5px; background: var(--surface-2); }
+  .yr-track span { position: absolute; inset-block: 0; min-width: 6px; border-radius: 5px; background: linear-gradient(90deg, #3f7f96, #d99b3a 55%, #c4563a) no-repeat; background-size: calc(10000% / (var(--to) - var(--from) + .01)) 100%; background-position: calc(var(--from) * 100% / (100.01 - (var(--to) - var(--from)))) 0; }
+  .yr-r { display: grid; grid-template-columns: minmax(0, 1fr) 4.2em; align-items: center; gap: .5rem; }
+  .yr-rain span { display: block; height: 10px; border-radius: 0 5px 5px 0; background: #3f7f96; }
+  .yr-r i { text-align: right; }
+  /* A phone gives the width to the temperatures; the rain bar moves under its number. */
+  @media (max-width: 40rem) {
+    .wtg .wtg-table table { table-layout: fixed; }
+    .wtg .wtg-table th, .wtg .wtg-table td { padding-inline: .15rem; }
+    .wtg-table th:first-child { width: 4.4em; }
+    .wtg-table th:nth-child(3) { width: 6.9em; }
+    .wtg-table th:nth-child(2) { overflow-wrap: anywhere; }
+    .wtg-table th:nth-child(3) { text-align: right; }
+    .yr-t { grid-template-columns: 2.1em minmax(0, 1fr) 2em; gap: .35rem; }
+    .yr-r { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .yr-r i { order: -1; }
+    .yr-rain { width: 4.4em; margin-left: auto; }
+    .yr-rain span { height: 5px; margin-left: auto; border-radius: 3px; }
+  }
 
   .wtg-quietlist { list-style: none; padding: 0; margin: 0; }
   .wtg-quietlist li { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; padding: 0.5rem 0;

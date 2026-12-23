@@ -762,6 +762,14 @@ main { flex: 1; width: 100%; }
 .article-head h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.08; }
 /* <picture> only chooses the file; the <img> keeps being laid out by its parent. */
 .lead-pic { display: contents; }
+/* Page to page: a short cross-fade, and the tapped card's photo grows into the
+   guide's lead photo. Browsers without it simply open the page as before. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
+  ::view-transition-group(lead) { animation-duration: .32s; animation-timing-function: cubic-bezier(.2, .8, .3, 1); }
+  .article-hero img { view-transition-name: lead; }
+}
 .article-hero { margin: 1.5rem 0; border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-md); }
 /* height:auto is load-bearing: the <img> carries height="675" for layout
    stability, and without this the attribute wins over aspect-ratio — every

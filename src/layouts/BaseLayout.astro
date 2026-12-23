@@ -498,5 +498,28 @@ const orgLd = {
         } catch (_) {}
       }, true);
     </script>
+    <script>
+      // The tapped card's photo grows into the guide's lead photo (global.css, @view-transition).
+      let last: HTMLElement | null = null;
+      let hero: HTMLElement | null = null;
+      const reset = () => {
+        if (last) last.style.viewTransitionName = '';
+        if (hero) hero.style.viewTransitionName = '';
+        last = hero = null;
+      };
+      // Coming back, the photo shrinks into its card first; then the page is as it was.
+      addEventListener('pageshow', (e) => { if (e.persisted) setTimeout(reset, 700); });
+      document.addEventListener('click', (e) => {
+        reset();
+        if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // opens elsewhere, this page stays
+        const a = (e.target as HTMLElement).closest?.('a[href*="/posts/"]');
+        const img = (a?.querySelector('img') ?? a?.closest('article, li')?.querySelector('img')) as HTMLElement | null | undefined;
+        if (!img) return;
+        last = img;
+        const here = document.querySelector<HTMLElement>('.article-hero img');
+        if (here && here !== img) { hero = here; here.style.viewTransitionName = 'none'; }
+        img.style.viewTransitionName = 'lead';
+      }, true);
+    </script>
   </body>
 </html>

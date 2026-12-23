@@ -115,10 +115,10 @@ export function chooseFrame(places) {
   return null;
 }
 
-/** Position on the 1000 × 1100 drawing. */
+/** Position on the 1000 × 1100 drawing (a frame with its own `h` is that tall instead). */
 export function project(frame, lat, lng) {
   const u = VIEW_W / frame.km;
-  return { x: VIEW_W / 2 + (lng - frame.lng) * kmLng(frame.lat) * u, y: VIEW_H / 2 - (lat - frame.lat) * KM_LAT * u };
+  return { x: VIEW_W / 2 + (lng - frame.lng) * kmLng(frame.lat) * u, y: (frame.h ?? VIEW_H) / 2 - (lat - frame.lat) * KM_LAT * u };
 }
 const inFrame = (q) => q.x >= 0 && q.x <= VIEW_W && q.y >= 0 && q.y <= VIEW_H;
 

@@ -63,7 +63,7 @@ export const roadClasses = (level) => [ROADS.flat(), [...ROADS[0], 'secondary', 
 export const zoomFor = (level) => 14 - level;
 
 export function bboxOf(f) {
-  const dLat = (f.km * (VIEW_H / VIEW_W)) / 2 / KM_LAT;
+  const dLat = (f.km * ((f.h ?? VIEW_H) / VIEW_W)) / 2 / KM_LAT;
   const dLng = f.km / 2 / kmLng(f.lat);
   return [f.lat - dLat, f.lng - dLng, f.lat + dLat, f.lng + dLng].map((v) => +v.toFixed(5));
 }
@@ -84,9 +84,10 @@ export function tilesOf(f, level = levelFor(f.km)) {
 const B = 6; // draw a little past the edge so no stroke end shows
 const X0 = -B, Y0 = -B, X1 = VIEW_W + B, Y1 = VIEW_H + B;
 const SHEET = [X0, Y0, X1, Y1];
+const sheetOf = (f) => (f.h ? [X0, Y0, X1, f.h + B] : SHEET);
 
 /** Closed ring cut to the sheet (Sutherland–Hodgman; fine for flat fills). */
-export function clipRing(ring) {
+export function clipRing(ring, [X0, Y0, X1, Y1] = SHEET) {
   let pts = ring;
   const cut = (inside, cross) => {
     const out = [];
@@ -195,6 +196,8 @@ export const COLORS = { land: '#ece0ca', park: '#c3d0a6', water: '#8fbcbf', rail
 
 /** @param tiles [{ x, y, z, layers|null }] — null is a tile the planet file leaves out: open water. */
 export function draw(tiles, f, { tol = 1, minSmall = 14, classes = roadClasses(levelFor(f.km)) } = {}) {
+  const sheet = sheetOf(f);
+  const H = f.h ?? VIEW_H;
   const lines = { r1: [], r2: [], r3: [], rail: [], river: [], under: [] };
   const fills = { water: [], park: [] };
   for (const t of tiles) {
@@ -225,12 +228,12 @@ export function draw(tiles, f, { tol = 1, minSmall = 14, classes = roadClasses(l
   // one path per shape: two that overlap at a tile edge must not cancel out
   const el = (d, c) => (d ? `<path d="${d}" fill="${c}" fill-rule="evenodd"/>` : '');
   const fill = (list, min, c) => list.map((rings) => {
-    const cut = rings.map(clipRing).filter((r) => r.length > 2);
+    const cut = rings.map((r) => clipRing(r, sheet)).filter((r) => r.length > 2);
     if (!cut.length || cut.reduce((m, r) => Math.max(m, Math.abs(area(r))), 0) < min) return '';
     return el(cut.filter((r) => Math.abs(area(r)) > 12).map((r) => ringPath(r, tol)).join(''), c);
   }).join('');
   let drawn = 0;
-  const strokes = (list, min = 0) => join(list).flatMap((l) => clipLine(l)).filter((l) => length(l) >= min).map((l) => { drawn += length(l); return pathOf(simplify(l, tol)); }).join('');
+  const strokes = (list, min = 0) => join(list).flatMap((l) => clipLine(l, sheet)).filter((l) => length(l) >= min).map((l) => { drawn += length(l); return pathOf(simplify(l, tol)); }).join('');
   const S = (d, c, w, o = '') => (d ? `<path d="${d}" stroke="${c}" stroke-width="${w}"${o}/>` : '');
   const wide = f.km > 15 ? 0.72 : f.km > 7 ? 0.85 : 1;
   const w = (n) => +(n * wide).toFixed(1);
@@ -238,7 +241,7 @@ export function draw(tiles, f, { tol = 1, minSmall = 14, classes = roadClasses(l
   const roads = Math.round(drawn); // street length on the sheet, in thousandths of the map's width
   const minFill = f.km > 7 ? 160 : 70;
   const C = COLORS;
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${VIEW_W} ${VIEW_H}" width="${VIEW_W}" height="${VIEW_H}"><path d="M0 0h${VIEW_W}v${VIEW_H}H0z" fill="${C.land}"/>`
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${VIEW_W} ${H}" width="${VIEW_W}" height="${H}"><path d="M0 0h${VIEW_W}v${H}H0z" fill="${C.land}"/>`
     + fill(fills.park, minFill, C.park) + fill(fills.water, minFill, C.water)
     + `<g fill="none" stroke-linecap="round" stroke-linejoin="round">${S(strokes(lines.river, 40), C.water, w(5))}${S(strokes(lines.rail, 30), C.rail, 3, ' stroke-dasharray="9 7"')}${S(strokes(lines.under, 20), C.edge1, 3, ' stroke-dasharray="7 9"')}`
     + `${S(r3, C.small, 3.4)}${S(r2, C.edge2, w(8.5))}${S(r1, C.edge1, w(13))}${S(r2, C.mid, w(5.6))}${S(r1, C.main, w(9.4))}</g></svg>`;
@@ -277,7 +280,7 @@ const saveMeta = (meta) => fs.writeFileSync(META, `${JSON.stringify(Object.fromE
 
 const sleep = (s) => new Promise((r) => setTimeout(r, s * 1000));
 /** The newest daily build; the server keeps about a week of them. */
-async function openPlanet() {
+export async function openPlanet() {
   for (let back = 0; back < 8; back++) {
     const day = process.env.CITY_MAP_BUILD || new Date(Date.now() - back * 86_400_000).toISOString().slice(0, 10).replaceAll('-', '');
     try { return { day, tile: await openArchive(`${BUILDS}/${day}.pmtiles`, HEADERS) }; } catch (e) { if (e.status !== 404 && e.status !== 403) throw e; }
@@ -286,7 +289,7 @@ async function openPlanet() {
   throw new Error('no daily build found in the last week');
 }
 const LAYERS = ['roads', 'water', 'landuse'];
-async function fetchCity(planet, f, gap, level) {
+export async function fetchCity(planet, f, gap, level) {
   fs.mkdirSync(CACHE, { recursive: true });
   const out = [];
   for (const t of tilesOf(f, level)) {

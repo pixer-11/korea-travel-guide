@@ -7,6 +7,7 @@ import cityMaps from '../../data/city-maps.json';
 import { slugifyRegion } from '../lib/slug';
 import { MIN_PINS, mapPlaces, placePins, scaleBar, spread } from '../lib/city-map.mjs';
 import { useTranslations, type Lang } from '../i18n/utils';
+import { thumbOr } from '../lib/wall';
 
 interface Props {
   region: string;
@@ -46,11 +47,11 @@ const off = (dir: number, km: number) => {
 const N = pins.length;
 const d = dist(spread(pins));
 const TXT = {
-  en: { h: `${regionLabel} on a map: the places in our guides`, lead: `All ${N} places are numbered. The two farthest apart inside the map are ${d} from each other in a straight line. Tap a number to open its guide.`, more: `Show ${N - 12} more` },
-  ko: { h: `${regionLabel} 지도로 보기, 소개한 ${N}곳`, lead: `소개한 곳마다 번호를 붙였어요. 지도 안에서 가장 먼 두 곳은 직선거리로 ${d} 떨어져 있어요. 번호를 누르면 그 글이 열립니다.`, more: `${N - 12}곳 더 보기` },
-  ja: { h: `${regionLabel}の地図：紹介している${N}か所`, lead: `紹介している場所に番号をつけました。地図の中でいちばん離れた2か所は、直線距離で${d}です。番号を押すとガイドが開きます。`, more: `あと${N - 12}か所を見る` },
-  es: { h: `${regionLabel} en el mapa: los lugares de nuestras guías`, lead: `Los ${N} lugares están numerados. Los dos más alejados dentro del mapa están a ${d} en línea recta. Toca un número para abrir su guía.`, more: `Ver ${N - 12} más` },
-  zh: { h: `${regionLabel}地图：我们介绍的${N}个地方`, lead: `每个地方都标了编号。地图范围内相距最远的两处，直线距离${d}。点击编号即可打开对应指南。`, more: `再看${N - 12}个` },
+  en: { h: `${regionLabel} on a map: the places in our guides`, lead: `All ${N} places are numbered. The two farthest apart inside the map are ${d} from each other in a straight line. Tap a number to see the place.`, more: `Show ${N - 12} more`, open: 'Open the guide' },
+  ko: { h: `${regionLabel} 지도로 보기, 소개한 ${N}곳`, lead: `소개한 곳마다 번호를 붙였어요. 지도 안에서 가장 먼 두 곳은 직선거리로 ${d} 떨어져 있어요. 번호를 누르면 어떤 곳인지 사진으로 나와요.`, more: `${N - 12}곳 더 보기`, open: '가이드 보기' },
+  ja: { h: `${regionLabel}の地図：紹介している${N}か所`, lead: `紹介している場所に番号をつけました。地図の中でいちばん離れた2か所は、直線距離で${d}です。番号を押すと写真で確かめられます。`, more: `あと${N - 12}か所を見る`, open: 'ガイドを見る' },
+  es: { h: `${regionLabel} en el mapa: los lugares de nuestras guías`, lead: `Los ${N} lugares están numerados. Los dos más alejados dentro del mapa están a ${d} en línea recta. Toca un número para ver el lugar.`, more: `Ver ${N - 12} más`, open: 'Abrir la guía' },
+  zh: { h: `${regionLabel}地图：我们介绍的${N}个地方`, lead: `每个地方都标了编号。地图范围内相距最远的两处，直线距离${d}。点击编号即可看到照片。`, more: `再看${N - 12}个`, open: '查看指南' },
 }[lang];
 const cat = (c: string) => t(`cat.${c}` as any);
 const bar = frame ? scaleBar(frame) : null;
@@ -78,10 +79,11 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
           {/* The list beside the map holds the same links for keyboards and screen readers. */}
           <div aria-hidden="true">
             {pins.map((p) => (
-              <a class:list={['cm-pin', `cm-${p.category}`, { 'cm-far': p.dir != null }]} style={`left:${pct(p.x, 1000)};top:${pct(p.y, 1100)}${p.dir != null ? `;--a:${p.dir * 45}deg` : ''}`} href={href(p.post)} title={name(p.post)} tabindex="-1">{p.n}</a>
+              <a class:list={['cm-pin', `cm-${p.category}`, { 'cm-far': p.dir != null }]} style={`left:${pct(p.x, 1000)};top:${pct(p.y, 1100)}${p.dir != null ? `;--a:${p.dir * 45}deg` : ''}`} href={href(p.post)} title={name(p.post)} tabindex="-1" data-pin={p.n} data-img={thumbOr(p.post.data.heroImage?.url)} data-sub={[cat(p.category), typeof p.post.data.place?.rating === 'number' ? `★ ${p.post.data.place.rating}` : '', p.dir != null ? off(p.dir, p.away) : ''].filter(Boolean).join(' · ')}>{p.n}</a>
             ))}
           </div>
           <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">OpenStreetMap contributors</a></small>
+          <a class="cm-card" data-card hidden href="#"><img alt="" width="96" height="72" decoding="async" /><span><b></b><i></i><em>{TXT.open} →</em></span></a>
         </div>
         <div class="cm-list">
           {lists.map((list, i) => {
@@ -105,6 +107,42 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
   </section>
 )}
 
+<script>
+  for (const box of document.querySelectorAll<HTMLElement>('[data-city-map]')) {
+    const card = box.querySelector<HTMLAnchorElement>('[data-card]');
+    if (!card) continue;
+    const pins = [...box.querySelectorAll<HTMLAnchorElement>('[data-pin]')];
+    const rows = [...box.querySelectorAll<HTMLAnchorElement>('.cm-list li a')];
+    const mark = (n?: string) => pins.forEach((p) => p.classList.toggle('is-on', p.dataset.pin === n));
+    const open = (p: HTMLAnchorElement) => {
+      mark(p.dataset.pin);
+      card.href = p.href;
+      const img = card.querySelector('img')!;
+      img.hidden = !p.dataset.img;
+      if (p.dataset.img) img.src = p.dataset.img;
+      card.querySelector('b')!.textContent = p.title;
+      card.querySelector('i')!.textContent = p.dataset.sub || '';
+      // Away from the number it belongs to: at the top for the lower half.
+      card.classList.toggle('at-top', parseFloat(p.style.top) > 55);
+      card.hidden = false;
+    };
+    pins.forEach((p) => p.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || p.classList.contains('is-on') && !card.hidden) return; // the second tap opens the guide
+      e.preventDefault();
+      open(p);
+    }));
+    box.querySelector('.cm-map')!.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement).closest('a')) return;
+      card.hidden = true;
+      mark();
+    });
+    rows.forEach((r, i) => {
+      r.addEventListener('pointerenter', () => { if (card.hidden) mark(pins[i]?.dataset.pin); });
+      r.addEventListener('pointerleave', () => { if (card.hidden) mark(); });
+    });
+  }
+</script>
+
 <style>
   .cm { padding-top: clamp(1.8rem, 4vw, 2.6rem); }
   .cm h2 { text-wrap: balance; font-size: clamp(1.4rem, 2.6vw, 1.75rem); line-height: 1.25; margin: 0 0 0.35rem; }
@@ -119,7 +157,20 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
   .cm-pin { position: absolute; translate: -50% -50%; width: 26px; height: 26px; border-radius: 50%; background: var(--c, #201c17); color: #fff; font: 800 14px/26px var(--font-body); text-align: center; text-decoration: none; box-shadow: 0 0 0 2.5px #fffdf6, 0 3px 8px rgba(32, 28, 23, 0.4); }
   /* a finger is wider than the pin */
   .cm-pin::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; }
-  .cm-pin:hover { z-index: 2; background: #201c17; color: #fff; }
+  .cm-pin { transition: scale .2s cubic-bezier(.2, .8, .3, 1); }
+  .cm-pin:hover, .cm-pin.is-on { z-index: 2; background: #201c17; color: #fff; }
+  .cm-pin.is-on { scale: 1.3; }
+  .cm-card { position: absolute; z-index: 3; left: 10px; right: 10px; bottom: 34px; display: flex; align-items: center; gap: 12px; max-width: 420px; margin-inline: auto; padding: 8px 12px 8px 8px; border-radius: 14px; background: #fffdf6; color: #201c17; text-decoration: none; box-shadow: 0 8px 24px rgba(32, 28, 23, .28); }
+  .cm-card[hidden] { display: none; }
+  .cm-card.at-top { bottom: auto; top: 10px; }
+  .cm-card img { flex: none; width: 96px; height: 72px; object-fit: cover; border-radius: 8px; }
+  .cm-card img[hidden] { display: none; }
+  .cm-card span { min-width: 0; line-height: 1.35; }
+  .cm-card b { display: block; overflow-wrap: anywhere; }
+  .cm-card i { font-style: normal; font-size: .85rem; color: #5a5247; }
+  .cm-card em { display: block; font-style: normal; font-size: .875rem; font-weight: 700; color: #9a3329; }
+  @media (prefers-reduced-motion: no-preference) { .cm-card:not([hidden]) { animation: cm-up .22s cubic-bezier(.2, .8, .3, 1); } }
+  @keyframes cm-up { from { opacity: 0; translate: 0 8px; } }
   .cm-far::after { content: ''; position: absolute; left: 50%; top: 50%; border: 5px solid transparent; border-top-width: 0; border-bottom: 7px solid #201c17; translate: -50% -50%; rotate: var(--a); transform: translateY(-18px); }
   .cm-bar { position: absolute; left: 10px; bottom: 10px; border-bottom: 3px solid #201c17; color: #201c17; font: 700 13px/1.5 var(--font-body); text-shadow: 0 0 3px #fffdf6, 0 0 3px #fffdf6, 0 0 3px #fffdf6; white-space: nowrap; }
   .cm-map small { position: absolute; right: 0; bottom: 0; padding: 3px 8px; font: 500 13px/1.4 var(--font-body); background: rgba(255, 253, 246, 0.9); color: #4a443c; border-radius: 8px 0 0 0; }

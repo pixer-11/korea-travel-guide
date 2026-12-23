@@ -33,6 +33,7 @@ import { buildToday } from '../lib/buildDay.mjs';
 import venueCalendars from '../../data/venue-calendars.json';
 import countryFacts from '../../data/country-facts.json';
 import SaveButton from './SaveButton.astro';
+import RouteMap from './RouteMap.astro';
 import { hotelUrl } from '../lib/hotel-link.mjs';
 import { itinUi } from '../i18n/itinerary-ui-strings';
 import { recommendsBooking } from '../lib/bookAhead.mjs';
@@ -216,18 +217,21 @@ function interestCatsFor(post: any): string[] {
   return [...cats];
 }
 
+// 1,6 km in Spanish, 1.6 km everywhere else.
+const dec = (n: string) => (lang === 'es' ? n.replace('.', ',') : n);
+
 function formatDwell(min: number): string {
   // "min"/"h" are words, not symbols — they have to follow the page language.
   if (min < 60) return `~${min}${t('itin.unitMin')}`;
   const hours = Math.round((min / 60) * 2) / 2;
-  const hStr = Number.isInteger(hours) ? String(hours) : hours.toFixed(1);
+  const hStr = Number.isInteger(hours) ? String(hours) : dec(hours.toFixed(1));
   return `~${hStr}${t('itin.unitHour')}`;
 }
 
 function legText(leg: { km: number; minutes: number; transit: boolean } | null): string | null {
   if (!leg) return null;
   if (leg.transit) return t('itin.legTransit');
-  return t('itin.legWalk').replace('{min}', String(leg.minutes)).replace('{km}', String(leg.km));
+  return t('itin.legWalk').replace('{min}', String(leg.minutes)).replace('{km}', dec(String(leg.km)));
 }
 
 function directionsUrl(a: any, b: any, transit: boolean): string {
@@ -510,6 +514,10 @@ const coverImage = mosaic[0]?.src;
           <span class="itin-day-date" data-day-date hidden></span> · {day.label}
         </h2>
         <p class="itin-day-intro">{day.intro}</p>
+        <RouteMap id={itinerary.id} day={di + 1} stops={day.stops} lang={lang}
+          names={day.stops.map((s: any) => shortPlaceLabel(postTitleFor(s.post), lang) || s.post.data.place?.name || postTitleFor(s.post))}
+          legs={day.stops.map((s: any, i: number) => (s.walkToNext && day.stops[i + 1] ? legText(s.walkToNext) : null))}
+          dwell={day.stops.map((s: any) => formatDwell(s.dwellMin))} />
 
         <ol class="itin-stops">
           {day.stops.map((stop: any, si: number) => {
@@ -542,6 +550,7 @@ const coverImage = mosaic[0]?.src;
               <>
                 <li
                   class="itin-stop"
+                  id={`day-${di + 1}-stop-${si + 1}`}
                   data-slug={post.id}
                   data-priority={si + 1}
                   data-lat={p.lat}
@@ -1008,6 +1017,8 @@ const coverImage = mosaic[0]?.src;
     transition: opacity .15s, box-shadow .15s;
   }
   .itin-stop[hidden] { display: none; }
+  .itin-stop { scroll-margin-top: calc(65px + 4.5rem); }
+  .itin-stop:target { border-color: var(--ink-soft); }
   /* Interests filter: matches ring, non-matches dim — a stop never disappears
      from an interest mismatch (see the "Interests" behavior in the brief). */
   .itin-stop-match { box-shadow: 0 0 0 2px var(--accent); }
@@ -1261,7 +1272,7 @@ const coverImage = mosaic[0]?.src;
     // never passed through this — see updateDayLegs below.
     function renderLeg(legEl: HTMLElement, leg: Leg, aLat: number, aLng: number, bLat: number, bLng: number) {
       const textEl = legEl.querySelector('.itin-leg-text');
-      if (textEl) textEl.textContent = leg.transit ? tTransit : tWalk.replace('{min}', String(leg.minutes)).replace('{km}', String(leg.km));
+      if (textEl) textEl.textContent = leg.transit ? tTransit : tWalk.replace('{min}', String(leg.minutes)).replace('{km}', document.documentElement.lang.startsWith('es') ? String(leg.km).replace('.', ',') : String(leg.km));
       const walkIcon = legEl.querySelector('[data-icon-walk]') as HTMLElement | null;
       const transitIcon = legEl.querySelector('[data-icon-transit]') as HTMLElement | null;
       if (walkIcon) walkIcon.hidden = leg.transit;

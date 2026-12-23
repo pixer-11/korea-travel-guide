@@ -516,7 +516,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
   .rh-hero h1 { overflow-wrap: anywhere; }
   .rh-hero--photo .crumbs, .rh-hero--photo .crumbs a, .rh-hero--photo .crumbs span[aria-current] { color: rgba(255, 255, 255, 0.88); }
   .rh-credit { position: absolute; right: 0.6rem; top: 0.4rem; z-index: 2; margin: 0 !important; max-width: calc(100% - 1.2rem) !important; font-size: 0.8125rem !important; color: rgba(255, 255, 255, 0.85) !important; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .rh-credit a { color: inherit; }
+  .rh-credit a { color: inherit; padding: .1rem .45rem; border-radius: 6px; background: rgba(20, 16, 12, .7); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
   @media (max-width: 760px) { .rh-credit { font-size: 0.8125rem !important; white-space: normal; text-align: right; } } /* one line at 12px cut off the licence */
   .rh-intro { text-align: center; padding-top: clamp(1.2rem, 3vw, 1.8rem); }
