@@ -22,8 +22,11 @@ export function fmtEventLong(start, end, locale = 'en', monthOnly = false) {
     // ICU writes a ja/zh RANGE numerically ("2026/10/03～2026/10/04") even
     // when asked for the long month; join two long dates instead.
     if (!/\//.test(range)) return range;
-    const a = fmt.format(s), b = fmt.format(e);
-    return a === b ? a : `${a}${locale.startsWith('zh') ? '至' : '～'}${b}`;
+    const first = fmt.format(s), last = fmt.format(e);
+    if (first === last) return first;
+    // The end says only what the start has not: "2027年1月19日～24日".
+    const shared = s.getUTCFullYear() !== e.getUTCFullYear() ? '' : s.getUTCMonth() !== e.getUTCMonth() ? /^\d+年/ : /^\d+年\d+月/;
+    return `${first}${locale.startsWith('zh') ? '至' : '～'}${last.replace(shared, '')}`;
   } catch { return ''; }
 }
 

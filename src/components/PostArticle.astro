@@ -7,6 +7,8 @@ import {
   translatedTitles, translationsOf, itinerariesCiting, linkTargetsFor, livePosts,
 } from '../lib/post-index.mjs';
 import { followingEvent, nextEventFor } from '../lib/event-next.mjs';
+import { distKm, pickRelated } from '../lib/related.mjs';
+import { venueLine } from '../lib/eventVenue.mjs';
 import { chinaMap, mapPoint } from '../lib/china-maps.mjs';
 import { cityHeroForDay } from '../lib/dest-hub.mjs';
 import { heroWidth } from '../lib/ogPhoto.mjs';
@@ -19,6 +21,7 @@ import SaveButton from './SaveButton.astro';
 import countriesData from '../../data/countries.json';
 import { SITE } from '../siteConfig';
 import { wikimediaThumb, articlePhoto } from '../lib/wikimediaThumb.mjs';
+import { wallFor } from '../lib/wall';
 import PlanTrip from './PlanTrip.astro';
 import PostCard from './PostCard.astro';
 import StickyBook from './StickyBook.astro';
@@ -47,6 +50,7 @@ import { cardPlaceLabel, shortPlaceLabel } from '../lib/placeLabel.mjs';
 import { headlineWords } from '../lib/word-breaks.mjs';
 import ogMirror from '../../data/og-mirror.json';
 import PhoneSource from './PhoneSource.astro';
+import BodyPhotos from './BodyPhotos.astro';
 import { klookCityDest } from '../lib/klookCities';
 import { tiqetsCityUrl, tiqetsVenueUrl } from '../lib/tiqets-link.mjs';
 import CrowdBlock from './post/CrowdBlock.astro';
@@ -139,6 +143,10 @@ const faq = (tr?.faq?.length ? tr.faq : post.data.faq) ?? [];
 // English slug; only the visible label changes.
 const regionLabel = localizePlace(post.data.region, lang);
 const p = d.place;
+// Our own copy of the lead photo, '' when there is none (see heroSrc below). The
+// structured data names it too: it is the file this page shows (2026-12-24).
+const ownCopy = (url: string | undefined | null) => (ogMirror as Record<string, string | null>)[String(url ?? '').trim()] || '';
+const heroMirror = ownCopy(d.heroImage?.url);
 
 // Country-aware values (this was a Korea-only template — everything below must
 // derive from the post's country, not hardcode "Korea"/"KR"/"South Korea").
@@ -432,49 +440,15 @@ const fmtDateShort = (x: Date) => x.toLocaleDateString(localeCodes[lang], { year
 const site = Astro.site?.toString().replace(/\/$/, '') ?? '';
 const pageUrl = siteHref(Astro.url.pathname, Astro.site);
 
-// Related guides for internal linking (session depth + crawl equity).
-//
-// The old scoring gave a point for a matching CATEGORY alone, so once a city ran
-// out of its own guides the list filled with whatever shared the category —
-// anywhere on earth. A Mumbai museum was recommending a lake park in Goyang and a
-// pier in Qingdao. Worse, the tie-break was pubDate, so the handful of posts
-// published that morning won every one of those ties and got injected across the
-// whole site: three or four slugs were collecting a hundred-plus inbound links
-// each while real hubs sat lower.
-//
-// Proximity now decides, and it never crosses a border. Same city first, then
-// genuinely nearby (within ~120km — a realistic day trip, computed from the
-// coordinates we already store), then same country. A post with no honest
-// neighbour shows fewer cards, which is a better outcome than a wrong one.
-const NEAR_KM = 120;
-const distKm = (a: any, b: any) => {
-  if (!a?.lat || !a?.lng || !b?.lat || !b?.lng) return Infinity;
-  const R = 6371, toRad = (x: number) => (x * Math.PI) / 180;
-  const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
-  const s =
-    Math.sin(dLat / 2) ** 2 +
-    Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng / 2) ** 2;
-  return 2 * R * Math.asin(Math.sqrt(s));
-};
+// Related guides for internal linking (session depth + crawl equity): which ones,
+// and in what order, is lib/related.mjs.
 const thisCountry = d.country ?? 'South Korea';
 // Finished one-off events never fill these slots (2026-12-13): on a K-Pop
 // event page all four Related cards and the mid-article "Read next" were
 // "Ended" shows — a dead end for the reader and a lost second page view.
 // Same rule as the noindex tag: a past event that recurs stays ("next year").
 const liveNeighbour = (r: any) => !isNoindexedPost({ ...r.data, title: r.data.title });
-const related = (await postsInCountry(thisCountry))
-  .filter((r) => r.id !== post.id && liveNeighbour(r))
-  .map((r) => {
-    const km = distKm(d.place, r.data.place);
-    const sameCity = r.data.region === d.region;
-    // 100 same city · 60 within a day trip · 20 same country. Category only ever
-    // breaks a tie between equally close places — it can no longer summon a
-    // continent-away venue on its own.
-    const proximity = sameCity ? 100 : km <= NEAR_KM ? 60 : 20;
-    return { r, km, score: proximity + (r.data.category === d.category ? 5 : 0) };
-  })
-  .sort((a, b) => b.score - a.score || a.km - b.km || a.r.id.localeCompare(b.r.id))
-  .slice(0, 4);
+const related = pickRelated(post, (await postsInCountry(thisCountry)).filter(liveNeighbour));
 // Mid-prose "read next" (growth research A3, 2026-08-13): readers who click an
 // internal link average 3.7 pages/session vs 1.2 for those who don't, and the
 // end-of-page Related section only reaches people who finish. One inline card
@@ -565,7 +539,7 @@ const graph: Record<string, unknown>[] = [
     description: description,
     datePublished: d.pubDate.toISOString(),
     dateModified: updated.toISOString(),
-    image: d.heroImage?.url ? { '@type': 'ImageObject', url: new URL(d.heroImage.url, Astro.site).toString() } : undefined,
+    image: d.heroImage?.url ? { '@type': 'ImageObject', url: new URL(heroMirror || d.heroImage.url, Astro.site).toString() } : undefined,
     // Author is the editor's disclosed pen name (Person #editor in BaseLayout,
     // 2026-08-08); the org stays publisher. A consistent named author across
     // every article is the E-E-A-T signal an org-only byline can't send.
@@ -637,7 +611,7 @@ if (d.category === 'event' && d.eventStartDate && !isEventPast(d)) {
   // the host city — the city hub's own header photo (a venue guide's hero, a
   // local festival, or the verified cover in data/region-covers.json) — never
   // another event's performer and never the brand logo. None → still absent.
-  let eventImage = d.heroImage?.url ? new URL(d.heroImage.url, Astro.site).toString() : '';
+  let eventImage = d.heroImage?.url ? new URL(heroMirror || d.heroImage.url, Astro.site).toString() : '';
   if (!eventImage) {
     const cityPosts = (await livePosts()).filter((p: any) => p.data.region === d.region && p.id !== post.id);
     const cityHero = cityHeroForDay(cityPosts, heroWidth, buildToday());
@@ -738,16 +712,23 @@ const upcomingWhen = upcomingDates
 // performer's next stop, else the next event of the same kind anywhere — the
 // reader who lands on a played Shanghai Masters is offered the ATP Finals.
 const nextEvent = isEventPast(d)
-  ? nextEventFor(post, await livePosts(), buildToday().toISOString().slice(0, 10))
+  ? nextEventFor(post, await livePosts(), buildToday().toISOString().slice(0, 10), { near: true })
   : null;
 const nextEventLine = nextEvent
   ? {
       href: postHref(nextEvent.post.id),
-      text: t('post.nextEvent')
+      text: t(nextEvent.why === 'city' || nextEvent.why === 'country' ? 'post.nextInPlace' : 'post.nextEvent')
+        .replace('{place}', () => (nextEvent.why === 'city' ? regionLabel : localizePlace(country, lang)))
         .replace('{event}', shortPlaceLabel(postTitle(nextEvent.post), lang))
         .replace('{dates}', () => fmtEventRange(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate, isMonthOnlyEvent(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate, nextEvent.post.body))),
     }
   : null;
+
+// Where it is, right under the date (2026-12-24): the first screen of an event
+// guide said when, and left the hall and the official page a photo and an answer
+// further down.
+const venueText = upcomingDates ? venueLine(d.eventVenue, lang, country) : '';
+const venueShown = venueText && venueText !== d.region && venueText !== regionLabel ? venueText : '';
 
 // Where the ticket button actually goes. The organizer's site was the best
 // we had on 2026-08-23; since 08-25 the discovery/backfill pair stores the
@@ -775,9 +756,10 @@ const freeEntry = d.category === 'event' && d.eventOffers?.free === true;
 // reader "Monday: 8:00 오전". Same helper as the fact box, so they cannot drift.
 // The list thumbnail is 92x68; the stored hero URL is a 1920px original, and
 // saving it as-is meant six saved places downloaded 3.2MB of image into a page
-// of thumbnails. Both hosts render smaller sizes on request — ask for one that
-// Wikimedia actually serves (see wikimediaThumb: the ladder is fixed).
-const saveThumb = wikimediaThumb(String(d.heroImage?.url ?? ''), 500)
+// of thumbnails. The card thumbnail is ours, 640px and cut around the subject
+// (2026-12-24: Wikimedia is blocked in mainland China); until the wall has one,
+// ask for a size Wikimedia actually serves (see wikimediaThumb: the ladder is fixed).
+const saveThumb = wallFor(d.heroImage?.url) || wikimediaThumb(String(d.heroImage?.url ?? ''), 500)
   .replace(/(fastly\.4sqi\.net\/img\/general\/)original\//, '$1width320/');
 // The hero <img> renders at 1200 CSS px but shipped the stored 1920px
 // original — 2.3x the bytes on the page's LCP element (Lighthouse audit,
@@ -796,7 +778,6 @@ const heroDisplay = articlePhoto(d.heroImage?.url);
 // networks that stall upload.wikimedia.org (the owner's, for one) saw a grey
 // box. The mirrored copy is one origin, one hop, and already warm; the
 // Wikimedia rung stays as the fallback, and the stored URL behind that.
-const heroMirror = (ogMirror as Record<string, string | null>)[String(d.heroImage?.url ?? '').trim()] || '';
 const heroSrc = heroMirror || heroDisplay || d.heroImage?.url;
 
 // Hours and quiet windows for the Save button: lib/tripSave, shared with the
@@ -866,6 +847,17 @@ const saveExtra = tripExtra(post);
       {/* A finished event says so here too, before the photo and the answer —
           the notice box comes after both (972 guides, 2026-12-22). */}
       {isEvent && isEventPast(d) && <p class="byline-event byline-event--ended"><Emoji name="spiral-calendar" />{endedDates ? t('post.eventEndedDates').replace('{dates}', () => endedDates) : t('post.eventEnded')}</p>}
+      {upcomingWhen && (venueShown || ticketHref) && (
+        <p class="byline-facts">
+          {venueShown && (mapsHref
+            ? <a href={mapsHref} target="_blank" rel="noopener nofollow" aria-label={`${venueShown} – ${mapsLabel}`}><Emoji name="round-pushpin" />{venueShown}</a>
+            : <span><Emoji name="round-pushpin" />{venueShown}</span>)}
+          {ticketHref && <a href={ticketHref} target="_blank" rel="noopener"><Emoji name={d.eventOffers?.url ? 'admission-tickets' : 'globe-showing-asia-australia'} />{ticketLabel}</a>}
+        </p>
+      )}
+      {/* What is over sends its reader on: 79 in 100 who came from search left
+          after one page (28 days to 2026-12-22). */}
+      {nextEventLine && <p class="byline-facts"><a href={nextEventLine.href}>{nextEventLine.text} →</a></p>}
       {traveledLine && <p class="byline-traveled">{traveledLine}</p>}
       {/* The AI/data disclosure, collapsed, beside the byline it qualifies. */}
       <details class="disclosure-details">
@@ -961,7 +953,7 @@ const saveExtra = tripExtra(post);
           decoding="async"
           style={d.heroImage.focus ? `object-position:${d.heroImage.focus.x}% ${d.heroImage.focus.y}%` : undefined}
           data-focus={d.heroImage.focus ? 'stored' : 'auto'}
-          onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}"
+          onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(!this.dataset.tried&&this.dataset.full!==this.getAttribute('src')){this.dataset.tried=1;this.src=this.dataset.full}else{this.onerror=null;if(this.dataset.stored!==this.getAttribute('src')){this.src=this.dataset.stored}}"
         /></picture>
         {d.heroImage.credit && (
           <figcaption>
@@ -1092,29 +1084,7 @@ const saveExtra = tripExtra(post);
       {proseParts ? (
         <>
           <Fragment set:html={proseParts[0]} />
-          {d.gallery.length > 0 && (
-            <section class="gallery">
-              {/* The stored URL is often a 3840px file: 2MB into a 342px slot on a
-                  phone, the waste the hero lost on 08-10 (1,449 photos, 2026-11-08).
-                  The stored URL stays as a one-shot fallback, so a ladder change
-                  cannot blank a photo and a dead URL cannot loop. */}
-              {d.gallery.map((img: any) => (
-                <figure>
-                  <img
-                    src={articlePhoto(img.url)}
-                    data-stored={img.url}
-                    alt={placeLabel ? photoAlt(placeLabel) : title}
-                    width="1200"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                    onerror="this.onerror=null;if(this.src!==this.dataset.stored){this.src=this.dataset.stored}"
-                  />
-                  {img.credit && <figcaption>{img.credit}</figcaption>}
-                </figure>
-              ))}
-            </section>
-          )}
+          <BodyPhotos photos={d.gallery} alt={placeLabel ? photoAlt(placeLabel) : title} />
           {midRelated && (
             <aside class="read-next">
               <span class="read-next-label">{t('post.readNext')}</span>
@@ -1131,25 +1101,7 @@ const saveExtra = tripExtra(post);
 
     {/* Gallery fallback: when the prose has too few headings to interrupt cleanly,
         the photos still render — right after the prose, before the widgets. */}
-    {d.gallery.length > 0 && !proseParts && (
-      <section class="gallery">
-        {d.gallery.map((img: any) => (
-          <figure>
-            <img
-              src={articlePhoto(img.url)}
-              data-stored={img.url}
-              alt={placeLabel ? photoAlt(placeLabel) : title}
-              width="1200"
-              height="900"
-              loading="lazy"
-              decoding="async"
-              onerror="this.onerror=null;if(this.src!==this.dataset.stored){this.src=this.dataset.stored}"
-            />
-            {img.credit && <figcaption>{img.credit}</figcaption>}
-          </figure>
-        ))}
-      </section>
-    )}
+    {!proseParts && <BodyPhotos photos={d.gallery} alt={placeLabel ? photoAlt(placeLabel) : title} />}
 
     {/* FAQ before the commerce. Three affiliate sections used to follow the
         prose (Tours widget, Where to stay, Plan your trip — ~1,250px on a

@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { isNoindexedPost } from '../lib/eventStatus';
+import ogMirror from '../../data/og-mirror.json';
 
 // Image sitemap — lists each post's hero image against its page URL so Google can
 // surface them in Image search + Discover. The main sitemap (@astrojs/sitemap)
@@ -10,6 +11,10 @@ const esc = (s: string) =>
 // Self-hosted heroes are stored as site-relative paths (/venue-photos/…, /wall/…);
 // image <loc> must be absolute, so prefix those with the site origin.
 const abs = (u: string) => (u.startsWith('http') ? u : SITE + u);
+// The address the page itself shows. This listed the Wikimedia original for every
+// photo while the page served our own copy, so image search was told about files
+// on somebody else's site and never about ours (2026-12-24).
+const shown = (u: string) => (ogMirror as Record<string, string | null>)[u.trim()] || u;
 
 export async function GET() {
   // A sitemap must never submit a page the page itself marks noindex. The main
@@ -27,7 +32,7 @@ export async function GET() {
       const urls = [p.data.heroImage!.url, ...(p.data.gallery ?? []).map((g) => g.url)]
         .filter((u) => u && !u.includes('placeholder'));
       const imgs = [...new Set(urls)]
-        .map((u) => `<image:image><image:loc>${esc(abs(u))}</image:loc></image:image>`)
+        .map((u) => `<image:image><image:loc>${esc(abs(shown(u)))}</image:loc></image:image>`)
         .join('');
       return `  <url>
     <loc>${SITE}/posts/${p.id}/</loc>

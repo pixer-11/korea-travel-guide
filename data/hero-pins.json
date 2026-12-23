@@ -489,6 +489,18 @@
   "why": "El Castillo at Chichen Itza, in colour",
   "at": "2026-11-12T17:15:30.711Z"
  },
+ "portland-omsi": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/OMSI_from_the_river.jpg/3840px-OMSI_from_the_river.jpg",
+  "credit": "Photo: Dmartin969 / Wikimedia Commons (Public domain)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:OMSI_from_the_river.jpg",
+  "focus": {
+   "x": 40,
+   "y": 45
+  },
+  "why": "the old hero lay on its side (EXIF); this one shows the building and its submarine",
+  "at": "2026-12-23T17:56:19.530Z"
+ },
  "quezon-city-izna-manila-debut-concert": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Makati_CBD_skyline_%28Makati%3B_12-31-2019%29.jpg",
   "credit": "Photo: patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)",

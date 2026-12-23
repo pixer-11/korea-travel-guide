@@ -11,6 +11,7 @@ import { COUNTRY_TIME, hubRegion, type HubRegion } from '../lib/countryTime';
 import { COUNTRY_TZ } from '../lib/venue-tz.mjs';
 import { bodyHash } from '../../scripts/lib/essentials-facts.mjs';
 import essentialsFacts from '../../data/essentials-facts.json';
+import ogMirror from '../../data/og-mirror.json';
 import countryPlugs from '../../data/country-plugs.json';
 import countriesData from '../../data/countries.json';
 import esimFacts from '../../data/esim-facts.json';
@@ -118,7 +119,8 @@ const placePosts = (await getCollection('posts', ({ data }) => !data.draft && da
 const ogPhoto = pickOgPhoto(placePosts);
 const heroPost = ogPhoto ? placePosts.find((p) => p.data.heroImage?.url === ogPhoto) : null;
 const hero = heroPost?.data.heroImage ?? null;
-const heroSrc = hero ? wikimediaThumb(hero.url, 960) : null;
+// Our own copy first: Wikimedia is blocked in mainland China (2026-12-24).
+const heroSrc = hero ? ((ogMirror as Record<string, string | null>)[hero.url.trim()] || wikimediaThumb(hero.url, 960)) : null;
 const heroFocus = hero?.focus ? `${hero.focus.x ?? 50}% ${hero.focus.y ?? 50}%` : '50% 50%';
 
 const ICON: Record<string, string> = {

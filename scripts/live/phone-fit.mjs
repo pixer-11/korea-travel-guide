@@ -9,13 +9,13 @@
 // own cell, and photo credits that lost their licence, at 360 and 390px; the
 // country card's month strip at every width where its layout changes.
 // Run: node scripts/live/phone-fit.mjs [base]
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, chosen, eventGuides } from './lib.mjs';
 import { pastBy, wordsPastCell, creditCut, monthStripProblems } from '../lib/phone-fit.mjs';
 
-const PATHS = ['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
+const PATHS = chosen(['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
   'continents/europe', 'posts/seoul-gyeongbokgung-palace', 'itinerary', 'itinerary/tokyo-3-days', 'events', 'events/japan', 'essentials', 'essentials/visa',
   'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/when-to-go/japan/march', 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan',
-  'my-trip', 'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul'];
+  'my-trip', 'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul', ...eventGuides()]);
 const LANGS = ['', '/ko', '/ja', '/es', '/zh'];
 const PHONES = [360, 390];
 // The narrowest two-column desktop, where the side column is tightest: the same Spanish label ran

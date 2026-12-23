@@ -77,6 +77,11 @@
 /* 행사 글에서 독자가 제일 먼저 찾는 것이 날짜라, 회색 발행일보다 진하게 둔다. */
 .byline-event { margin-top: 0.5rem; font-size: 1.08rem; font-weight: 650; line-height: 1.45; color: var(--ink); }
 .byline-event .emoji { vertical-align: -0.12em; margin-right: 0.2rem; }
+.byline-facts { display: flex; flex-wrap: wrap; column-gap: 1.2rem; margin-top: 0.15rem; font-size: 0.95rem; font-weight: 600; color: var(--ink-soft); }
+.byline-facts > * { display: inline-flex; align-items: center; min-height: 2rem; }
+.byline-facts a { color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 0.22em; }
+.byline-facts a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.byline-facts .emoji { margin-right: 0.35rem; flex: none; }
 /* On a phone these two sat 24px further in than the text column (294px of 342),
    which broke "aeropuerto" in Spanish (2026-12-22). */
 @media (max-width: 760px) {

@@ -278,7 +278,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
         fetchpriority="high"
         decoding="async"
         style={heroFocus ? `object-position:${heroFocus.x}% ${heroFocus.y}%` : undefined}
-        onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}else{this.closest('.rh-hero').classList.remove('page-hero--photo','rh-hero--photo');this.remove()}"
+        onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(!this.dataset.tried&&this.dataset.full!==this.getAttribute('src')){this.dataset.tried=1;this.src=this.dataset.full}else if(this.dataset.tried!=2&&this.dataset.stored!==this.getAttribute('src')){this.dataset.tried=2;this.src=this.dataset.stored}else{this.closest('.rh-hero').classList.remove('page-hero--photo','rh-hero--photo');this.remove()}"
       /></picture>
     )}
     <div class="wrap rh-hero-inner">

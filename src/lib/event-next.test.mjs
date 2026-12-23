@@ -49,6 +49,38 @@ test('nothing ahead, drafts and unknown kinds give no link', () => {
   assert.equal(nextEventFor(b, [b, ev('y', 'Lantern Festival 2027', '2027-02-01', '2027-02-01')], '2026-10-19'), null);
 });
 
+test('near: a finished concert leads to what is next in its city, then its country', () => {
+  const at = (region, country, extra = {}) => ({ region, country, ...extra });
+  const done = ev('concert', 'A Concert', '2026-12-18', '2026-12-20', at('Beijing', 'China', { eventPerformer: { name: 'A' } }));
+  const fair = ev('fair', 'Temple Fair', '2026-12-25', '2026-12-26', at('Beijing', 'China'));
+  const show = ev('show', 'B Concert', '2027-01-09', '2027-01-09', at('Beijing', 'China', { eventPerformer: { name: 'B' } }));
+  const away = ev('away', 'C Concert', '2026-12-24', '2026-12-24', at('Shanghai', 'China', { eventPerformer: { name: 'C' } }));
+  const abroad = ev('abroad', 'D Concert', '2026-12-24', '2026-12-24', at('Beijing', 'Elsewhere', { eventPerformer: { name: 'D' } }));
+  const next = (list, opts = { near: true }) => { const r = nextEventFor(done, [done, ...list], '2026-12-24', opts); return r && [r.post.id, r.why]; };
+  assert.deepEqual(next([abroad, away, fair, show]), ['show', 'city']);
+  assert.deepEqual(next([abroad, away, fair]), ['fair', 'city']);
+  assert.deepEqual(next([abroad, away]), ['away', 'country']);
+  assert.equal(next([abroad]), null);
+  // Without the option nothing changes: followingEvent keeps its own pick.
+  assert.equal(next([fair, show], {}), null);
+});
+
+test('a finished race leads to the next one near home; a tour is followed abroad', () => {
+  const at = (region, country) => ({ region, country });
+  const done = ev('akl', 'Auckland Marathon', '2026-11-01', '2026-11-01', at('Auckland', 'New Zealand'));
+  const gold = ev('gold', 'Gold Coast Marathon ballot', '2026-12-28', '2026-12-29', at('Gold Coast', 'Australia'));
+  const chch = ev('chch', 'Christchurch Marathon', '2027-01-10', '2027-01-10', at('Christchurch', 'New Zealand'));
+  const home = ev('home', 'Auckland Coastal Marathon', '2027-01-17', '2027-01-17', at('Auckland', 'New Zealand'));
+  const next = (list) => nextEventFor(done, [done, ...list], '2026-12-24', { near: true })?.post.id;
+  assert.equal(next([gold, chch, home]), 'home');
+  assert.equal(next([gold, chch]), 'chch');
+  assert.equal(next([gold]), 'gold');
+  const masters = ev('sh', 'Rolex Shanghai Masters', '2026-10-07', '2026-10-18', { eventVenue: 'Qi Zhong Tennis Center', ...at('Shanghai', 'China') });
+  const finals = ev('fin', 'Nitto ATP Finals', '2026-11-15', '2026-11-22', at('Turin', 'Italy'));
+  const local = ev('open', 'Shanghai Tennis Open', '2027-09-01', '2027-09-02', at('Shanghai', 'China'));
+  assert.equal(nextEventFor(masters, [masters, local, finals], '2026-10-19', { near: true })?.post.id, 'fin');
+});
+
 test('dates as Date objects (what the content schema hands the page)', () => {
   const D = (s) => new Date(s + 'T00:00:00Z');
   const a = ev('a', 'Rolex Shanghai Masters', D('2026-10-07'), D('2026-10-18'), { eventVenue: 'Qi Zhong Tennis Center' });

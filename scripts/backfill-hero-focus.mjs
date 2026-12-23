@@ -26,6 +26,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import sharp from 'sharp';
+import { upright } from './lib/upright.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { politeFetch } from './lib/polite-fetch.mjs';
@@ -42,13 +43,14 @@ const client = process.env.ANTHROPIC_API_KEY ? new Anthropic({ maxRetries: 6 }) 
 const state = existsSync(STATE) ? JSON.parse(await readFile(STATE, 'utf8')) : {};
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Standing up, as the reader's browser shows it: the focal point is a position on that.
 async function fetchHero(url) {
-  if (url.startsWith('/')) return readFile(join(ROOT, 'public', url.replace(/^\/+/, '')));
+  if (url.startsWith('/')) return upright(await readFile(join(ROOT, 'public', url.replace(/^\/+/, ''))));
   // Commons throttles bursts with 429 — retry the transient codes instead of
   // counting a throttle as a failed hero (64 of 96 'failures' on 08-19 were 429).
   const r = await politeFetch(url, { headers: { 'user-agent': UA }, tries: 3, baseMs: 4000 });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  return Buffer.from(await r.arrayBuffer());
+  return upright(Buffer.from(await r.arrayBuffer()));
 }
 
 async function askFocus(buf, subject) {

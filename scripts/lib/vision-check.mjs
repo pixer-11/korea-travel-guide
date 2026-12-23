@@ -13,6 +13,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import './claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import sharp from 'sharp';
+import { upright } from './upright.mjs';
 import { imageFetch } from './image-fetch.mjs';
 import { HEAD_BOX_ASK, HEAD_BOX_JSON, focusFromReply } from './head-box.mjs';
 import { serializeAuditStore } from './visual-audit-store.mjs';
@@ -69,7 +70,7 @@ async function fetchAsBase64(url) {
     try {
       const local = new URL(`../../public${url}`, import.meta.url);
       const buf = await _rf(local);
-      return (await sharp(buf).resize(1024, 1024, { fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer()).toString('base64');
+      return (await sharp(await upright(buf)).resize(1024, 1024, { fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer()).toString('base64');
     } catch { /* not on disk (a different checkout, or already deployed) — use the URL */ }
   }
   const abs = url.startsWith('/') ? `https://wanderatlasguides.com${url}` : url;
@@ -82,7 +83,7 @@ async function fetchAsBase64(url) {
   const res = await imageFetch(abs, { tries: 3, baseMs: 2500 });
   if (!res.ok) throw new Error(`image fetch ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
-  return (await sharp(buf).resize(1024, 1024, { fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer()).toString('base64');
+  return (await sharp(await upright(buf)).resize(1024, 1024, { fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer()).toString('base64');
 }
 
 // GALLERY CHECK — a second in-body photo has TWO ways to be wrong: it can show

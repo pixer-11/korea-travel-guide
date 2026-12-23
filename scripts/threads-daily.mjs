@@ -12,6 +12,7 @@ import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'fs';
 import { join } from 'path';
 import yaml from 'js-yaml';
 import sharp from 'sharp';
+import { upright } from './lib/upright.mjs';
 import { commonsCandidates } from './lib/commons.mjs';
 import { venuePhotoCandidates } from './lib/photo-sources.mjs';
 import { verifyGalleryImage } from './lib/vision-check.mjs';
@@ -242,7 +243,7 @@ try {
     let res = await imageFetch(bigUrl);
     if (!res.ok && bigUrl !== heroUrl) res = await imageFetch(heroUrl);
     if (!res.ok) throw new Error(`hero fetch ${res.status}`);
-    const heroBuf = Buffer.from(await res.arrayBuffer());
+    const heroBuf = await upright(Buffer.from(await res.arrayBuffer()));
     // 2026-10-18: the owner's reference covers — centred display title, small
     // labels, subject in front of the title, film grade (lib/social-cover).
     // The old bottom-scrim card below stays as the fallback.
@@ -289,7 +290,7 @@ const IG_W = 1080, IG_H = 1350;
 const fetchBuf = async (u) => {
   const r = await fetch(u, { headers: { 'User-Agent': 'WanderAtlasBot/1.0 (https://wanderatlasguides.com)' } });
   if (!r.ok) throw new Error(`fetch ${r.status}`);
-  return Buffer.from(await r.arrayBuffer());
+  return upright(Buffer.from(await r.arrayBuffer()));
 };
 
 // Small corner pin so a reposted slide still carries the brand, without putting

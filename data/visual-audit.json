@@ -34593,6 +34593,12 @@
   "reason": "publish gate: Shows OMSI building exterior with submarine, recognizable venue view",
   "at": "2026-09-09T07:48:27.095Z"
  },
+ "portland-omsi\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/OMSI_from_the_river.jpg/3840px-OMSI_from_the_river.jpg": {
+  "slug": "portland-omsi",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the old hero lay on its side (EXIF); this one shows the building and its submarine — Shows OMSI building, submarine exhibit, and signage",
+  "at": "2026-12-23T17:56:19.558Z"
+ },
  "portland-pittock-mansion\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Rear_of_Pittock_Mansion.jpeg/1920px-Rear_of_Pittock_Mansion.jpeg": {
   "slug": "portland-pittock-mansion",
   "verdict": "MATCH",

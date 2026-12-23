@@ -274,7 +274,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
         fetchpriority="high"
         decoding="async"
         style={heroFocus ? `object-position:${heroFocus.x}% ${heroFocus.y}%` : undefined}
-        onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}"
+        onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(!this.dataset.tried&&this.dataset.full!==this.getAttribute('src')){this.dataset.tried=1;this.src=this.dataset.full}else{this.onerror=null;if(this.dataset.stored!==this.getAttribute('src')){this.src=this.dataset.stored}}"
       /></picture>
     )}
     <div class="wrap dh-hero-inner">

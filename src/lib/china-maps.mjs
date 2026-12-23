@@ -62,6 +62,7 @@ const VENUES_ZH = [
   [/^Harbin Ice and Snow World/i, '哈尔滨冰雪大世界'],
   [/^Guangxi Sports Center/i, '广西体育中心'],
   [/^Ningbo Olympic Sports Center/i, '宁波奥体中心'],
+  [/^Qingdao Guoxin Gymnasium/i, '青岛国信体育馆'],
   [/^Sanya Sports Center/i, '三亚体育中心'],
   [/Oriental Sports Center/i, '东方体育中心'],
   [/^National Exhibition and Convention Center/i, '国家会展中心'],

@@ -21,6 +21,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import matter from 'gray-matter';
 import sharp from 'sharp';
+import { upright } from './lib/upright.mjs';
 import { getAccessToken } from './lib/pinterest-token.mjs';
 import { imageFetch } from './lib/image-fetch.mjs';
 import { dateKey } from './lib/date-key.mjs';
@@ -122,7 +123,7 @@ async function composePin(post) {
   // one. imageFetch walks both rungs so a Flickr-hosted hero still pins.
   const res = await imageFetch(url);
   if (!res.ok) throw new Error(`hero fetch ${res.status}`);
-  const heroBuf = Buffer.from(await res.arrayBuffer());
+  const heroBuf = await upright(Buffer.from(await res.arrayBuffer()));
 
   const W = 1000, H = 1500;
   const base = await sharp(heroBuf).resize(W, H, { fit: 'cover', position: 'attention' }).toBuffer();

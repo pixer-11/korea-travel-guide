@@ -30,8 +30,14 @@ test('the long date keeps its day otherwise, and survives bad input', () => {
   assert.equal(fmtEventLong('2026-12-01', null, 'es'), '1 de diciembre de 2026');
   assert.match(fmtEventLong('2026-10-03', '2026-10-04', 'en'), /^October 3\s*–\s*4, 2026$/);
   // ja/zh: two long dates, never ICU's numeric 2026/10/03.
-  assert.equal(fmtEventLong('2026-10-03', '2026-10-04', 'ja'), '2026年10月3日～2026年10月4日');
-  assert.equal(fmtEventLong('2026-10-03', '2026-10-04', 'zh-Hans'), '2026年10月3日至2026年10月4日');
+  // Said once: nobody writes 2026年10月3日至2026年10月4日.
+  assert.equal(fmtEventLong('2026-10-03', '2026-10-04', 'ja'), '2026年10月3日～4日');
+  assert.equal(fmtEventLong('2026-10-03', '2026-10-04', 'zh-Hans'), '2026年10月3日至4日');
+  assert.equal(fmtEventLong('2026-10-31', '2026-11-04', 'zh-Hans'), '2026年10月31日至11月4日');
+  assert.equal(fmtEventLong('2026-12-30', '2027-01-04', 'ja'), '2026年12月30日～2027年1月4日');
+  assert.equal(fmtEventLong('2026-10-03', '2026-10-03', 'ja'), '2026年10月3日');
+  assert.equal(fmtEventLong('2026-09-01', '2026-12-31', 'zh-Hans', true), '2026年9月至12月');
+  assert.equal(fmtEventLong('2026-09-01', '2026-09-30', 'ja', true), '2026年9月');
   assert.equal(fmtEventLong(undefined, undefined, 'en'), '');
   assert.equal(fmtEventLong('not a date', null, 'en'), '');
 });

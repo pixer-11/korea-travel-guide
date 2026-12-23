@@ -8,12 +8,12 @@
 // page of each template, in a fresh page per colour scheme (toggling a loaded
 // page reads colours mid-transition).
 // Run: node scripts/live/contrast.mjs [base]
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, chosen, eventGuides } from './lib.mjs';
 import { judgeText } from '../lib/contrast.mjs';
 
-const PATHS = ['itinerary/tokyo-3-days', 'itinerary', 'tools/esim/japan', 'about', 'events', 'essentials', 'ko', 'ja',
+const PATHS = chosen(['itinerary/tokyo-3-days', 'itinerary', 'tools/esim/japan', 'about', 'events', 'essentials', 'ko', 'ja',
   'posts/seoul-gyeongbokgung-palace', 'regions/tokyo', 'destinations/japan', 'tools/when-to-go/japan', 'tools/holiday-overlap',
-  'flights', 'tools/best-time', 'essentials/japan', 'essentials/visa', 'methodology', 'my-trip'];
+  'flights', 'tools/best-time', 'essentials/japan', 'essentials/visa', 'methodology', 'my-trip', ...eventGuides()]);
 // Open, not passed: white digits on a heat scale of graded dots (2.67:1 at the
 // pale end). No single colour swap fixes a graded fill; it is a design call.
 const KNOWN_OPEN = /^span\.ho-dot</;

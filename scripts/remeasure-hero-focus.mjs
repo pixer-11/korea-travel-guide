@@ -22,6 +22,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import sharp from 'sharp';
+import { upright } from './lib/upright.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { politeFetch } from './lib/polite-fetch.mjs';
@@ -40,10 +41,10 @@ const state = existsSync(STATE) ? JSON.parse(await readFile(STATE, 'utf8')) : {}
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function fetchHero(url) {
-  if (url.startsWith('/')) return readFile(join(ROOT, 'public', url.replace(/^\/+/, '')));
+  if (url.startsWith('/')) return upright(await readFile(join(ROOT, 'public', url.replace(/^\/+/, ''))));
   const r = await politeFetch(url, { headers: { 'user-agent': UA }, tries: 3, baseMs: 4000 });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  return Buffer.from(await r.arrayBuffer());
+  return upright(Buffer.from(await r.arrayBuffer()));
 }
 
 async function askHeadBox(buf, subject) {

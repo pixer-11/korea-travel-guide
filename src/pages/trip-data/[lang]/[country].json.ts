@@ -5,6 +5,7 @@ import { localizePlace } from '../../../i18n/places';
 import { tripHoursAndQuiet, tripExtra } from '../../../lib/tripSave';
 import { shortPlaceLabel } from '../../../lib/placeLabel.mjs';
 import { wikimediaThumb } from '../../../lib/wikimediaThumb.mjs';
+import { wallFor } from '../../../lib/wall';
 import { venueTimeZone } from '../../../lib/venue-tz.mjs';
 import { slugifyRegion } from '../../../lib/slug';
 import { klookCityDest } from '../../../lib/klookCities';
@@ -62,7 +63,8 @@ export async function GET({ params }: { params: { lang: Lang; country: string } 
       const trTitle = tr.get(post.id)?.title;
       const title = (lang === 'en' ? cleanName(p.name) : shortPlaceLabel(trTitle ?? '', lang) || cleanName(p.name)) || d.title;
       const { hours, quiet } = tripHoursAndQuiet(p, lang, ampm);
-      const image = wikimediaThumb(String(d.heroImage?.url ?? ''), 500)
+      // Our own card thumbnail; Wikimedia is blocked in mainland China (2026-12-24).
+      const image = wallFor(d.heroImage?.url) || wikimediaThumb(String(d.heroImage?.url ?? ''), 500)
         .replace(/(fastly\.4sqi\.net\/img\/general\/)original\//, '$1width320/');
       return {
         slug: post.id, title,

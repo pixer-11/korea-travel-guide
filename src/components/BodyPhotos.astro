@@ -1,0 +1,44 @@
+---
+// The photos inside an article. Ours first: mainland China cannot open
+// upload.wikimedia.org at all, and 1,684 guides showed those readers an empty
+// frame in the middle of the text (2026-12-24). scripts/mirror-og-images.mjs
+// keeps a 1200px copy and a 1000px one for phones on our own domain.
+//
+// Not mirrored (Foursquare, and files narrower than 1200px): Wikimedia's 1280
+// rung or Foursquare's width1200, then the stored address, one step per error —
+// the stored url is often a 3840px file, 2 MB into a 342px slot on a phone
+// (1,449 photos, 2026-11-08). What still does not load gives up its place:
+// lib/absentPhotos.ts.
+import ogMirror from '../../data/og-mirror.json';
+import PhoneSource from './PhoneSource.astro';
+import { articlePhoto } from '../lib/wikimediaThumb.mjs';
+
+interface Props {
+  photos: { url: string; credit?: string }[];
+  alt: string;
+}
+const photos = Astro.props.photos.map((p) => {
+  const own = (ogMirror as Record<string, string | null>)[String(p.url).trim()] || '';
+  return { ...p, own, shown: articlePhoto(p.url) };
+});
+---
+{photos.length > 0 && (
+  <section class="gallery">
+    {photos.map((img) => (
+      <figure>
+        <picture class="lead-pic"><PhoneSource src={img.own} /><img
+          src={img.own || img.shown}
+          data-full={img.shown}
+          data-stored={img.url}
+          alt={Astro.props.alt}
+          width="1200"
+          height="900"
+          loading="lazy"
+          decoding="async"
+          onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(!this.dataset.tried&&this.dataset.full!==this.getAttribute('src')){this.dataset.tried=1;this.src=this.dataset.full}else{this.onerror=null;if(this.dataset.stored!==this.getAttribute('src')){this.src=this.dataset.stored}}"
+        /></picture>
+        {img.credit && <figcaption>{img.credit}</figcaption>}
+      </figure>
+    ))}
+  </section>
+)}

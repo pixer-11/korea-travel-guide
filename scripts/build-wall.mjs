@@ -16,6 +16,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
+import { upright } from './lib/upright.mjs';
 import yaml from 'js-yaml';
 import { cropWindowTop, focusKey } from './lib/head-box.mjs';
 import { imageFetch } from './lib/image-fetch.mjs';
@@ -147,7 +148,7 @@ async function main() {
       // point (it looked at the picture and said where the face is) → for a
       // portrait with no stored point, the top (faces live in the top third)
       // → 'attention' only for landscapes, where it does fine.
-      const img = sharp(buf);
+      const img = sharp(await upright(buf));
       const meta = await img.metadata();
       let pipeline;
       if (focus && meta.width && meta.height) {

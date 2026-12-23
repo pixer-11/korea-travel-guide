@@ -13,6 +13,7 @@
 //   chromium.launch() itself is counted by all three (live-scripts.test.mjs).
 import { chromium } from 'playwright-core';
 import path from 'node:path';
+import { readdirSync, readFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { isAnalyticsRequest, CF_RUM_SOURCE } from '../lib/live-analytics-block.mjs';
@@ -21,6 +22,28 @@ import { isAnalyticsRequest, CF_RUM_SOURCE } from '../lib/live-analytics-block.m
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
 export const BASE = (process.argv[2] || process.env.LIVE_BASE || 'https://wanderatlasguides.com').replace(/\/$/, '');
+
+/** While working on one screen: ONLY=posts/ node scripts/live/phone-fit.mjs http://localhost:4400 */
+export const chosen = (paths) => (process.env.ONLY ? paths.filter((p) => new RegExp(process.env.ONLY).test(p)) : paths);
+
+/**
+ * Two event guides as paths: one still ahead with its venue and ticket page under the
+ * date, one finished with the next event there. They open on lines no other page has
+ * and no check had ever read one (2026-12-24).
+ */
+export function eventGuides(now = Date.now()) {
+  const day = (t) => new Date(t).toISOString().slice(0, 10);
+  const dir = path.join(ROOT, 'src', 'content', 'posts');
+  const rows = readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => {
+    const h = readFileSync(path.join(dir, f), 'utf8').split(/\r?\n---/)[0];
+    const val = (k) => new RegExp(`^${k}:\\s*["']?([^"'\\r\\n]+)`, 'm').exec(h)?.[1].trim() ?? '';
+    return { id: f.slice(0, -3), draft: val('draft') === 'true', on: val('pubDate').slice(0, 10), start: val('eventStartDate').slice(0, 10), end: (val('eventEndDate') || val('eventStartDate')).slice(0, 10), venue: val('eventVenue'), full: /^eventOffers:(?:\r?\n +.*)*?\r?\n +url:/m.test(h), recurring: val('eventRecurring') === 'true' };
+  }).filter((r) => r.start && !r.draft && r.on < day(now - 3 * 86_400_000));
+  // Clear of both ends, so a page built yesterday agrees.
+  const ahead = rows.filter((r) => r.end > day(now + 3 * 86_400_000) && r.venue && r.full).sort((a, b) => b.venue.length - a.venue.length || a.id.localeCompare(b.id))[0];
+  const over = rows.filter((r) => r.end < day(now - 3 * 86_400_000) && r.recurring).sort((a, b) => b.end.localeCompare(a.end) || a.id.localeCompare(b.id))[0];
+  return [ahead, over].filter(Boolean).map((r) => `posts/${r.id}`);
+}
 
 const BLOCK = (url) => isAnalyticsRequest(url.href);
 

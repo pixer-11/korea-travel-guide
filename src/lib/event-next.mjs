@@ -35,6 +35,11 @@ export function eventKind(data) {
   return null;
 }
 
+// A tour is followed around the world; people run the next race near home. The
+// finished Auckland Marathon offered the Gold Coast one's ballot with an Auckland
+// marathon three weeks away (2026-12-24).
+const NEAR_HOME = new Set(['marathon']);
+
 // The content schema coerces event dates to Date; tests and scripts pass strings.
 const day = (x) => (x instanceof Date ? (Number.isNaN(x.getTime()) ? '' : x.toISOString()) : String(x ?? '')).slice(0, 10);
 
@@ -77,14 +82,18 @@ export function followingEvent(post, posts, today) {
  * @param {{id:string,data:any}} post   the finished event
  * @param {{id:string,data:any}[]} posts live posts
  * @param {string} today                 YYYY-MM-DD (the build day)
- * @param {{after?: string}} [opts]      only events that START after this day
+ * @param {{after?: string, near?: boolean}} [opts]
+ *   after: only events that START after this day
+ *   near:  when neither a performer nor a kind leads on, what is next in the city
+ *          (then the country). A concert has no kind, so the page of a finished one
+ *          had nothing to offer but the events index (2026-12-24, 'city'/'country').
  */
-export function nextEventFor(post, posts, today, { after = '' } = {}) {
+export function nextEventFor(post, posts, today, { after = '', near = false } = {}) {
   const d = post?.data;
   if (!d || d.category !== 'event') return null;
   const performer = String(d.eventPerformer?.name ?? '').trim().toLowerCase();
   const kind = eventKind(d);
-  if (!performer && !kind) return null;
+  if (!performer && !kind && !near) return null;
   const ahead = posts
     .filter((p) => p.id !== post.id && p.data?.category === 'event' && !p.data.draft
       && p.data.eventStartDate && day(p.data.eventEndDate || p.data.eventStartDate) >= today
@@ -94,9 +103,22 @@ export function nextEventFor(post, posts, today, { after = '' } = {}) {
     const same = firstPreferExact(ahead.filter((p) => String(p.data.eventPerformer?.name ?? '').trim().toLowerCase() === performer));
     if (same) return { post: same, why: 'performer' };
   }
+  const country = (x) => x.country ?? 'South Korea'; // the oldest Korean guides carry none
+  const AROUND = [['city', (x) => x.region === d.region && country(x) === country(d)], ['country', (x) => country(x) === country(d)]];
   if (kind) {
-    const same = firstPreferExact(ahead.filter((p) => eventKind(p.data) === kind));
+    const alike = ahead.filter((p) => eventKind(p.data) === kind);
+    const home = NEAR_HOME.has(kind) ? AROUND.map(([, here]) => firstPreferExact(alike.filter((p) => here(p.data)))).find(Boolean) : null;
+    const same = home ?? firstPreferExact(alike);
     if (same) return { post: same, why: 'kind' };
+  }
+  if (near) {
+    for (const [why, here] of AROUND) {
+      const list = ahead.filter((p) => here(p.data));
+      // Someone who came for a concert is offered a concert first.
+      const alike = performer ? list.filter((p) => p.data.eventPerformer?.name) : [];
+      const next = firstPreferExact(alike) ?? firstPreferExact(list);
+      if (next) return { post: next, why };
+    }
   }
   return null;
 }

@@ -17,14 +17,13 @@ gallery:
     source: >-
       https://commons.wikimedia.org/wiki/File:Portland_skyline_from_OMSI_-_Portland,_Oregon.JPG
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/1/1f/OMSI_exhibits_sign%2C_Portland%2C_OR.JPG
-  credit: 'Photo: Another Believer / wikimedia (BY-SA)'
-  license: openverse-cc
-  source: 'https://commons.wikimedia.org/w/index.php?curid=18798776'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/OMSI_from_the_river.jpg/3840px-OMSI_from_the_river.jpg
+  credit: 'Photo: Dmartin969 / Wikimedia Commons (Public domain)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:OMSI_from_the_river.jpg
   focus:
-    x: 30
-    'y': 40
+    x: 40
+    'y': 45
 place:
   id: ChIJ0RKx6HIKlVQRTPj6J0hpdNA
   name: OMSI
