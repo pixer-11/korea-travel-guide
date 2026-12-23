@@ -46,6 +46,7 @@ import { tripHoursAndQuiet, tripExtra } from '../lib/tripSave';
 import { cardPlaceLabel, shortPlaceLabel } from '../lib/placeLabel.mjs';
 import { headlineWords } from '../lib/word-breaks.mjs';
 import ogMirror from '../../data/og-mirror.json';
+import PhoneSource from './PhoneSource.astro';
 import { klookCityDest } from '../lib/klookCities';
 import { tiqetsCityUrl, tiqetsVenueUrl } from '../lib/tiqets-link.mjs';
 import CrowdBlock from './post/CrowdBlock.astro';
@@ -948,7 +949,7 @@ const saveExtra = tripExtra(post);
             that is certain to resolve. If the display rung ever 400s (the whole
             site's heroes went blank on 2026-08-10 when an off-ladder width
             shipped), the reader still gets the photo instead of an empty frame. */}
-        <img
+        <picture class="lead-pic"><PhoneSource src={heroMirror} /><img
           src={heroSrc}
           data-full={heroMirror && heroDisplay ? heroDisplay : d.heroImage.url}
           data-stored={d.heroImage.url}
@@ -960,8 +961,8 @@ const saveExtra = tripExtra(post);
           decoding="async"
           style={d.heroImage.focus ? `object-position:${d.heroImage.focus.x}% ${d.heroImage.focus.y}%` : undefined}
           data-focus={d.heroImage.focus ? 'stored' : 'auto'}
-          onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}"
-        />
+          onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}"
+        /></picture>
         {d.heroImage.credit && (
           <figcaption>
             {d.heroImage.source?.startsWith('http') ? (
@@ -1295,7 +1296,8 @@ const saveExtra = tripExtra(post);
           // Foursquare has no /NNNpx- rung to raise: width1200 is what the page
           // shows, so the enlarged view goes back to the stored original.
           const big = /4sqi\.net/.test(img.src) && img.dataset.stored ? img.dataset.stored : bigger(img.src);
-          pic.onerror = () => { if (pic.src !== img.src) pic.src = img.src; };
+          // What is on the page now: on a phone that is the small copy, not img.src.
+          pic.onerror = () => { const shown = img.currentSrc || img.src; if (pic.src !== shown) pic.src = shown; };
           pic.src = big;
           pic.alt = img.alt;
           credit.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent ?? '';

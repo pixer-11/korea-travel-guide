@@ -27,6 +27,7 @@ import { thumbOr } from '../lib/wall';
 import { tileSize, regionCoverUrl } from '../lib/repImage';
 import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
 import ogMirror from '../../data/og-mirror.json';
+import PhoneSource from './PhoneSource.astro';
 import { bestMonths, eventCounts, citiesByGuideCount, topVenues, pickHubHero, hubHeroForDay, cityHeroForDay, anyEventHero } from '../lib/dest-hub.mjs';
 import { destHubT } from '../i18n/dest-hub-strings';
 import { monthKeyUTC, nextMonthUTC, prevMonthUTC } from '../lib/readerMonth';
@@ -93,7 +94,9 @@ const cityPhoto = (region: string, big: boolean) => {
   // Then the verified city photo, then any event hero — the same order as the
   // city hub's header and the regions index (pickRepHeroUrl).
   const list = posts.filter((x) => x.data.region === region);
-  const p = cityHeroForDay(list, heroWidth, now);
+  // Not the photo already at the top of this page, when the city has another
+  // (Japan showed the same tower twice, 2026-12-23).
+  const p = cityHeroForDay(list.filter((x) => x.id !== heroPost?.id), heroWidth, now) ?? cityHeroForDay(list, heroWidth, now);
   const cover = p ? '' : regionCoverUrl(region);
   if (cover) return big ? cover : tileSize(cover);
   const url: string = (p ?? anyEventHero(list))?.data.heroImage?.url ?? '';
@@ -259,7 +262,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
 >
   <section class:list={['dh-hero', { 'dh-hero--photo': heroSrc }]}>
     {heroSrc && (
-      <img
+      <picture class="lead-pic"><PhoneSource src={heroMirror} /><img
         class="dh-hero-img"
         src={heroSrc}
         data-full={heroMirror && heroDisplay ? heroDisplay : heroUrl}
@@ -271,8 +274,8 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
         fetchpriority="high"
         decoding="async"
         style={heroFocus ? `object-position:${heroFocus.x}% ${heroFocus.y}%` : undefined}
-        onerror="if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}"
-      />
+        onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else if(this.dataset.full&&this.src!==this.dataset.full){this.src=this.dataset.full}else if(this.dataset.stored&&this.src!==this.dataset.stored){this.src=this.dataset.stored}"
+      /></picture>
     )}
     <div class="wrap dh-hero-inner">
       {/* The trail was declared in BreadcrumbList and drawn nowhere. */}

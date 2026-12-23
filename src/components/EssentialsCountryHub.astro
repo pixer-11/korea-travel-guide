@@ -15,6 +15,7 @@ import essentialsFacts from '../../data/essentials-facts.json';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
 import { articlePhoto } from '../lib/wikimediaThumb.mjs';
 import ogMirror from '../../data/og-mirror.json';
+import PhoneSource from './PhoneSource.astro';
 import { bodyHash } from '../../scripts/lib/essentials-facts.mjs';
 import { storageCitiesOf, radicalStorageUrl } from '../lib/radical-storage.mjs';
 import { essTopicStrings } from '../i18n/essentials-topic-strings';
@@ -242,7 +243,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
 <BaseLayout image={ogPhoto} title={title} description={description} jsonLd={jsonLd} localized={true}>
   <div class="ess wrap">
     <header class:list={['ess-hero', { 'has-photo': !!heroSrc }]}>
-      {heroSrc && <img class="ess-hero-img" src={heroSrc} data-stored={hero?.url} onerror="this.onerror=null;if(this.src!==this.dataset.stored){this.src=this.dataset.stored}" alt="" style={`object-position:${heroFocus}`} fetchpriority="high" decoding="async" />}
+      {heroSrc && <picture class="lead-pic"><PhoneSource src={heroSrc} /><img class="ess-hero-img" src={heroSrc} data-stored={hero?.url} onerror="if(this.previousElementSibling){this.previousElementSibling.remove()}else {this.onerror=null;if(this.src!==this.dataset.stored){this.src=this.dataset.stored}}" alt="" style={`object-position:${heroFocus}`} fetchpriority="high" decoding="async" /></picture>}
       <div class="ess-hero-body">
         <nav class="ess-crumbs" aria-label={t('a11y.breadcrumb')}>
           <a href={localizePath('/', lang)}>{t('post.home')}</a><span aria-hidden="true">·</span>

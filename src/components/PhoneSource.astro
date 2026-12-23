@@ -1,0 +1,11 @@
+---
+// The <source> that gives phones the 1000px copy of a mirrored lead photo
+// (2026-12-23). Goes first inside <picture class="lead-pic">, right before the
+// <img>. While a <source> matches, changing img.src does nothing, so every
+// such img removes this element on its first error and only then walks its
+// older fallback chain.
+import { phonePhoto, PHONE_MEDIA } from '../lib/phonePhoto.mjs';
+interface Props { src?: string | null }
+const small = phonePhoto(Astro.props.src);
+---
+{small && <source media={PHONE_MEDIA} srcset={small} type="image/webp" />}

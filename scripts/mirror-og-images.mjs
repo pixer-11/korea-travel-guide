@@ -19,7 +19,14 @@
 //   4. Uncomment the r2_buckets binding in wrangler.jsonc (see comment there)
 //      so the worker can serve /og/*.
 //
+//  Every mirrored photo has a phone copy beside it, <hash>-p.webp, 1000px wide
+//  (2026-12-23): city and guide pages sent phones the 1200px file (often 200-300 KB;
+//  Hanoi took 7 s on a slow line). 800px was visibly softer at 3x. It is
+//  uploaded BEFORE the table entry is written, so an entry means both exist;
+//  pages name it through src/lib/phonePhoto.mjs.
+//
 //    node scripts/mirror-og-images.mjs            # mirror new heroes
+//    node scripts/mirror-og-images.mjs --phones   # make missing phone copies of what is already mirrored
 //    node scripts/mirror-og-images.mjs --limit=50 # cap this run
 // ─────────────────────────────────────────────────────────────
 import './lib/env.mjs';
@@ -29,6 +36,7 @@ import { readdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { AwsClient } from 'aws4fetch';
 import { politeFetch } from './lib/polite-fetch.mjs';
+import { phonePhoto, PHONE_W } from '../src/lib/phonePhoto.mjs';
 
 const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const TABLE = fileURLToPath(new URL('../data/og-mirror.json', import.meta.url));
@@ -46,6 +54,43 @@ const aws = new AwsClient({ accessKeyId: R2_ACCESS_KEY_ID, secretAccessKey: R2_S
 const endpoint = `https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com/${BUCKET}`;
 
 const table = existsSync(TABLE) ? JSON.parse(readFileSync(TABLE, 'utf8')) : {};
+
+async function putObject(key, body) {
+  const put = await aws.fetch(`${endpoint}/${key}`, { method: 'PUT', body, headers: { 'content-type': 'image/webp' } });
+  if (!put.ok) throw new Error(`R2 PUT ${put.status}`);
+}
+const phoneCopy = (buf) => sharp(buf).resize({ width: PHONE_W, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer();
+
+if (process.argv.includes('--phones')) {
+  // What the bucket holds, asked of the bucket: a rerun does only what is missing.
+  const have = new Set();
+  for (let token = ''; ;) {
+    const res = await aws.fetch(`${endpoint}?list-type=2${token ? `&continuation-token=${encodeURIComponent(token)}` : ''}`);
+    if (!res.ok) throw new Error(`R2 LIST ${res.status}`);
+    const xml = await res.text();
+    for (const m of xml.matchAll(/<Key>([^<]+)<\/Key>/g)) have.add(m[1]);
+    token = xml.match(/<NextContinuationToken>([^<]+)</)?.[1] ?? '';
+    if (!token) break;
+  }
+  const missing = [...new Set(Object.values(table).filter(Boolean))].map((u) => u.slice(4)).filter((k) => !have.has(phonePhoto(k))).slice(0, limit);
+  console.log(`${have.size} object(s) in the bucket, ${missing.length} phone copies to make`);
+  let made = 0, bad = 0, before = 0, after = 0;
+  await Promise.all(Array.from({ length: 24 }, async () => {
+    for (let key; (key = missing.pop());) {
+      try {
+        const res = await aws.fetch(`${endpoint}/${key}`);
+        if (!res.ok) throw new Error(`R2 GET ${res.status}`);
+        const buf = Buffer.from(await res.arrayBuffer());
+        const out = await phoneCopy(buf);
+        await putObject(phonePhoto(key), out);
+        before += buf.length; after += out.length; made++;
+        if (made % 500 === 0) console.log(`  ${made} made`);
+      } catch (e) { bad++; console.log(`  ✗ ${key} — ${e.message}`); }
+    }
+  }));
+  console.log(`phone copies: ${made} made (${(before / 1e6).toFixed(1)} MB → ${(after / 1e6).toFixed(1)} MB), ${bad} failed`);
+  process.exit(bad ? 1 : 0);
+}
 
 // Every LIVE post's hero (drafts wait until they publish).
 const heroes = [];
@@ -82,8 +127,8 @@ for (const url of todo) {
     if ((meta.width ?? 0) < MIN_W) { table[url] = null; skipped++; continue; }
     const out = await sharp(buf).resize({ width: MIN_W, withoutEnlargement: true }).webp({ quality: 82 }).toBuffer();
     const key = createHash('sha256').update(url).digest('hex').slice(0, 16) + '.webp';
-    const put = await aws.fetch(`${endpoint}/${key}`, { method: 'PUT', body: out, headers: { 'content-type': 'image/webp' } });
-    if (!put.ok) throw new Error(`R2 PUT ${put.status}`);
+    await putObject(phonePhoto(key), await phoneCopy(buf)); // first: a table entry promises both
+    await putObject(key, out);
     table[url] = `/og/${key}`;
     done++;
   } catch (e) {
