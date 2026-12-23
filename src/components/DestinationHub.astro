@@ -513,7 +513,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
   .dh-dek { color: var(--ink-soft); font-size: 1.08rem; max-width: 52ch; margin: 0.8rem auto 0; }
   .dh-hero--photo .dh-dek { color: rgba(255, 255, 255, 0.9); }
   .dh-credit { position: absolute; right: 0.6rem; top: 0.4rem; z-index: 2; margin: 0; max-width: calc(100% - 1.2rem); font-size: 0.8125rem; color: rgba(255, 255, 255, 0.85); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .dh-credit a { color: inherit; padding: .1rem .45rem; border-radius: 6px; background: rgba(20, 16, 12, .7); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .dh-credit a { display: inline-block; box-sizing: border-box; max-width: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: top; color: inherit; padding: .1rem .45rem; border-radius: 6px; background: rgba(20, 16, 12, .7); } /* a box of its own: padding on a wrapped inline link ran past the photo (12-24) */
 
   /* ── Summary cells ── */
   .dh-cells-wrap { position: relative; z-index: 3; margin-top: -1.6rem; }

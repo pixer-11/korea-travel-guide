@@ -50,7 +50,8 @@ function collect() {
       const isRoot = e === document.body || e === document.documentElement;
       // Words on a picture: the background is the photo, which no colour value describes.
       if (!isRoot && (s.backgroundImage !== 'none'
-        || [...e.children].some((c) => c.matches(media) && getComputedStyle(c).position === 'absolute')
+        // A <picture> is display: contents; the photo that lies behind the words is its <img> (12-24).
+        || [...e.children].map((c) => (c.matches('picture') && c.querySelector('img')) || c).some((c) => c.matches(media) && getComputedStyle(c).position === 'absolute')
         || (s.position === 'absolute' && e.parentElement?.querySelector(media) && !e.querySelector(media)))) { photo = true; break; }
       if (s.backgroundColor === 'rgba(0, 0, 0, 0)' || s.backgroundColor === 'transparent') continue;
       layers.push(s.backgroundColor);

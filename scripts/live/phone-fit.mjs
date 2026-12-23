@@ -86,7 +86,8 @@ function collect() {
     paper.cells.push({ what: name(el), text: node.nodeValue.trim(), px: parseFloat(getComputedStyle(el).fontSize), right: Math.max(...[...range.getClientRects()].map((r) => r.right)), edge: cell.getBoundingClientRect().right });
   }
 
-  for (const el of document.querySelectorAll('.dh-credit, .rh-credit')) {
+  // The link inside clips its own words, so both boxes are read.
+  for (const el of document.querySelectorAll('.dh-credit, .rh-credit, .dh-credit a, .rh-credit a')) {
     if (shown(el)) paper.credits.push({ what: name(el), tail: el.textContent.trim().slice(-24), scrollWidth: el.scrollWidth, clientWidth: el.clientWidth });
   }
 
