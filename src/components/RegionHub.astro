@@ -6,6 +6,7 @@ import PostCard from './PostCard.astro';
 import Hotels from './Hotels.astro';
 import Tours from './Tours.astro';
 import PlanTrip from './PlanTrip.astro';
+import CityMap from './CityMap.astro';
 import Newsletter from './Newsletter.astro';
 import StickyBook from './StickyBook.astro';
 import Emoji from './Emoji.astro';
@@ -22,7 +23,7 @@ import { cityHeroForDay, anyEventHero } from '../lib/dest-hub.mjs';
 import regionCovers from '../../data/region-covers.json';
 import { buildToday, eventSortValue, isEventPast, isNoindexedPost } from '../lib/eventStatus';
 import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
-import { shortPlaceLabel } from '../lib/placeLabel.mjs';
+import { shortPlaceLabel, cardPlaceLabel } from '../lib/placeLabel.mjs';
 import ogMirror from '../../data/og-mirror.json';
 import { clip } from '../lib/clip.mjs';
 import countriesData from '../../data/countries.json';
@@ -91,6 +92,15 @@ const itinStopCount = (it: any) => it.data.itinerary.reduce((n: number, day: any
 const trBySlug = lang === 'en' ? new Map<string, any>() : await translatedPosts(lang);
 const cardTitle = (post: any) => trBySlug.get(post.id)?.title ?? post.data.title;
 const cardDesc = (post: any) => trBySlug.get(post.id)?.description ?? post.data.description;
+// The place's own name for the map. A title turned round by its translation
+// (「호찌민 여행 가이드: 야키우오 이시카와」) has it after the colon.
+const mapName = (post: any) => {
+  const title = String(cardTitle(post));
+  const tail = title.split(/[:：]/).slice(1).join(':').trim();
+  const name = cardPlaceLabel(title, lang) === title && tail ? tail : shortPlaceLabel(title, lang) || title;
+  // a long name drops its original-language bracket: the guide itself has it
+  return name.length > 24 ? name.replace(/\s*[(（][^()（）]+[)）]$/u, '') || name : name;
+};
 const cardHref = (post: any) =>
   lang !== 'en' && trBySlug.has(post.id) ? localizePath(`/posts/${post.id}`, lang) : `/posts/${post.id}`;
 
@@ -304,6 +314,8 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
         : <p>{t('region.fallbackBlurb').replace('{region}', regionLabel).replace('{country}', countryLabel)}</p>}
     </div>
   </section>
+
+  <CityMap region={region} regionLabel={regionLabel} posts={posts} lang={lang} href={cardHref} name={mapName} />
 
   <section class="section">
     <div class="wrap">

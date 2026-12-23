@@ -1,0 +1,142 @@
+---
+// The city page's map: a drawn street map (public/city-maps/, made by
+// scripts/build-city-maps.mjs) with a numbered pin for every place we have a
+// guide to (2026-12-23). Pins come from the live posts on every build. Nothing
+// is rendered for a city with no drawing or fewer than five places on it.
+import cityMaps from '../../data/city-maps.json';
+import { slugifyRegion } from '../lib/slug';
+import { MIN_PINS, mapPlaces, placePins, scaleBar, spread } from '../lib/city-map.mjs';
+import { useTranslations, type Lang } from '../i18n/utils';
+
+interface Props {
+  region: string;
+  regionLabel: string;
+  posts: any[];
+  lang: Lang;
+  href: (post: any) => string;
+  name: (post: any) => string;
+}
+const { region, regionLabel, posts, lang, href, name } = Astro.props as Props;
+const t = useTranslations(lang);
+const slug = slugifyRegion(region);
+const frame = (cityMaps as Record<string, { lat: number; lng: number; km: number; v: string | null }>)[slug];
+// v is null when the drawing was looked at and refused (hardly a street on it).
+const pins = frame?.v ? placePins(frame, mapPlaces(posts)) : [];
+const show = pins.filter((p) => p.dir == null).length >= MIN_PINS;
+
+const DIRS: Record<Lang, string[]> = {
+  en: ['north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest'],
+  ko: ['북쪽', '북동쪽', '동쪽', '남동쪽', '남쪽', '남서쪽', '서쪽', '북서쪽'],
+  ja: ['北', '北東', '東', '南東', '南', '南西', '西', '北西'],
+  es: ['al norte', 'al noreste', 'al este', 'al sureste', 'al sur', 'al suroeste', 'al oeste', 'al noroeste'],
+  zh: ['北', '东北', '东', '东南', '南', '西南', '西', '西北'],
+};
+const dist = (km: number) => {
+  const m = km < 0.95;
+  const n = m ? Math.max(50, Math.round((km * 1000) / 50) * 50) : km < 10 ? Math.round(km * 10) / 10 : Math.round(km);
+  const s = lang === 'es' ? String(n).replace('.', ',') : String(n);
+  if (lang === 'zh') return `${s}${m ? '米' : '公里'}`;
+  return `${s}${lang === 'ko' || lang === 'ja' ? '' : '\u00a0'}${m ? 'm' : 'km'}`;
+};
+const off = (dir: number, km: number) => {
+  const d = DIRS[lang][dir];
+  const k = dist(km);
+  return { en: `${k} ${d} of the map's centre`, ko: `지도 중심에서 ${d} ${k}`, ja: `地図の中心から${d}へ${k}`, es: `a ${k} ${d} del centro del mapa`, zh: `地图中心向${d}${k}` }[lang];
+};
+const N = pins.length;
+const d = dist(spread(pins));
+const TXT = {
+  en: { h: `${regionLabel} on a map: the places in our guides`, lead: `All ${N} places are numbered. The two farthest apart inside the map are ${d} from each other in a straight line. Tap a number to open its guide.`, more: `Show ${N - 12} more` },
+  ko: { h: `${regionLabel} 지도로 보기, 소개한 ${N}곳`, lead: `소개한 곳마다 번호를 붙였어요. 지도 안에서 가장 먼 두 곳은 직선거리로 ${d} 떨어져 있어요. 번호를 누르면 그 글이 열립니다.`, more: `${N - 12}곳 더 보기` },
+  ja: { h: `${regionLabel}の地図：紹介している${N}か所`, lead: `紹介している場所に番号をつけました。地図の中でいちばん離れた2か所は、直線距離で${d}です。番号を押すとガイドが開きます。`, more: `あと${N - 12}か所を見る` },
+  es: { h: `${regionLabel} en el mapa: los lugares de nuestras guías`, lead: `Los ${N} lugares están numerados. Los dos más alejados dentro del mapa están a ${d} en línea recta. Toca un número para abrir su guía.`, more: `Ver ${N - 12} más` },
+  zh: { h: `${regionLabel}地图：我们介绍的${N}个地方`, lead: `每个地方都标了编号。地图范围内相距最远的两处，直线距离${d}。点击编号即可打开对应指南。`, more: `再看${N - 12}个` },
+}[lang];
+const cat = (c: string) => t(`cat.${c}` as any);
+const bar = frame ? scaleBar(frame) : null;
+const lists = N > 14 ? [pins.slice(0, 12), pins.slice(12)] : [pins];
+const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
+---
+
+{show && (
+  <section class="cm" data-city-map={slug}>
+    <div class="wrap">
+      <h2>{TXT.h}</h2>
+      <p class="cm-lead">{TXT.lead}</p>
+      <div class="cm-box">
+        <div class="cm-map">
+          <img src={`/city-maps/${slug}.svg?v=${frame.v}`} width="1000" height="1100" alt={TXT.h} loading="lazy" decoding="async" />
+          <svg viewBox="0 0 1000 1100" aria-hidden="true">
+            {pins.filter((p) => p.moved).map((p) => (
+              <>
+                <line x1={p.tx.toFixed(0)} y1={p.ty.toFixed(0)} x2={p.x.toFixed(0)} y2={p.y.toFixed(0)} />
+                <circle cx={p.tx.toFixed(0)} cy={p.ty.toFixed(0)} r="9" />
+              </>
+            ))}
+          </svg>
+          {bar && <span class="cm-bar" style={`width:${bar.pct.toFixed(1)}%`} aria-hidden="true">{dist(bar.km)}</span>}
+          {/* The list beside the map holds the same links for keyboards and screen readers. */}
+          <div aria-hidden="true">
+            {pins.map((p) => (
+              <a class:list={['cm-pin', `cm-${p.category}`, { 'cm-far': p.dir != null }]} style={`left:${pct(p.x, 1000)};top:${pct(p.y, 1100)}${p.dir != null ? `;--a:${p.dir * 45}deg` : ''}`} href={href(p.post)} title={name(p.post)} tabindex="-1">{p.n}</a>
+            ))}
+          </div>
+          <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">OpenStreetMap contributors</a></small>
+        </div>
+        <div class="cm-list">
+          {lists.map((list, i) => {
+            const rows = (
+              <ol start={list[0].n}>
+                {list.map((p) => (
+                  <li>
+                    <a href={href(p.post)}>
+                      <b class={`cm-${p.category}`} aria-hidden="true">{p.n}</b>
+                      <span>{name(p.post)}<i>{cat(p.category)}{p.dir != null && ` · ${off(p.dir, p.away)}`}</i></span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            );
+            return i === 0 ? rows : <details><summary>{TXT.more}</summary>{rows}</details>;
+          })}
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .cm { padding-top: clamp(1.8rem, 4vw, 2.6rem); }
+  .cm h2 { text-wrap: balance; font-size: clamp(1.4rem, 2.6vw, 1.75rem); line-height: 1.25; margin: 0 0 0.35rem; }
+  .cm-lead { margin: 0 0 1rem; color: var(--ink-soft); line-height: 1.6; max-width: 62ch; }
+  .cm-box { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
+  .cm-map { position: relative; overflow: hidden; aspect-ratio: 1000 / 1100; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: #ece0ca; }
+  .cm-map > img, .cm-map > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .cm-map > svg { pointer-events: none; }
+  .cm-map line { stroke: #201c17; stroke-width: 3.5; }
+  .cm-map circle { fill: #201c17; stroke: #fffdf6; stroke-width: 4; }
+  .cm-attraction { --c: #b93b31; } .cm-trendy { --c: #3f5a8a; } .cm-restaurant { --c: #8f5c0e; } .cm-hidden-gem { --c: #1f6f6b; }
+  .cm-pin { position: absolute; translate: -50% -50%; width: 26px; height: 26px; border-radius: 50%; background: var(--c, #201c17); color: #fff; font: 800 14px/26px var(--font-body); text-align: center; text-decoration: none; box-shadow: 0 0 0 2.5px #fffdf6, 0 3px 8px rgba(32, 28, 23, 0.4); }
+  /* a finger is wider than the pin */
+  .cm-pin::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; }
+  .cm-pin:hover { z-index: 2; background: #201c17; color: #fff; }
+  .cm-far::after { content: ''; position: absolute; left: 50%; top: 50%; border: 5px solid transparent; border-top-width: 0; border-bottom: 7px solid #201c17; translate: -50% -50%; rotate: var(--a); transform: translateY(-18px); }
+  .cm-bar { position: absolute; left: 10px; bottom: 10px; border-bottom: 3px solid #201c17; color: #201c17; font: 700 13px/1.5 var(--font-body); text-shadow: 0 0 3px #fffdf6, 0 0 3px #fffdf6, 0 0 3px #fffdf6; white-space: nowrap; }
+  .cm-map small { position: absolute; right: 0; bottom: 0; padding: 3px 8px; font: 500 13px/1.4 var(--font-body); background: rgba(255, 253, 246, 0.9); color: #4a443c; border-radius: 8px 0 0 0; }
+  .cm-map small a { color: inherit; text-decoration: none; }
+  .cm-list ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 148px), 1fr)); gap: 0 14px; }
+  .cm-list li { margin: 0; min-width: 0; }
+  .cm-list li a { display: flex; align-items: center; gap: 9px; height: 100%; min-height: 52px; padding: 7px 0; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; line-height: 1.3; }
+  .cm-list li a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+  .cm-list b { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--c, #201c17); color: #fff; font: 800 13px/24px var(--font-body); text-align: center; }
+  .cm-list span { min-width: 0; overflow-wrap: anywhere; }
+  .cm-list i { display: block; font-style: normal; font-weight: 400; font-size: 0.8125rem; color: var(--muted); }
+  .cm-list i::first-letter { text-transform: uppercase; }
+  .cm-list summary { min-height: 48px; display: flex; align-items: center; font-weight: 700; color: var(--accent-text); cursor: pointer; }
+  @media (max-width: 419px) { .cm-bar { bottom: 36px; } }
+  @media (max-width: 359px) { .cm-pin { width: 22px; height: 22px; font: 800 13px/22px var(--font-body); } }
+  @media (min-width: 820px) {
+    .cm-box { grid-template-columns: minmax(0, 500px) minmax(0, 1fr); gap: 2.4rem; align-items: start; }
+    .cm-list ol { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 0 24px; }
+  }
+</style>

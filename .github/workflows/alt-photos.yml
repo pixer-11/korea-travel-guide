@@ -198,6 +198,18 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/backfill-region-covers.mjs
 
+      # A city page shows a map once five of its guides sit close together
+      # (2026-12-23). The pins follow the guides on every build; the street
+      # drawing behind them is made here, the night a city earns one or its
+      # guides have outgrown the one it has. No key, no AI, about a dozen small
+      # downloads per city, and nothing at all on a night with no such city.
+      # Drawing a map is never worth losing the photo repairs below.
+      - name: Draw maps for cities that have just earned one
+        if: steps.gate.outputs.on == 'true'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: node scripts/build-city-maps.mjs --limit 5 || echo "::warning::city maps could not be drawn tonight — tried again tomorrow"
+
       # New heroes need their self-hosted 640px thumbs or downstream pages
       # (crowd tool cards, region tiles) render BLANK — user caught this live.
       - name: Rebuild photo-wall thumbnails
@@ -358,7 +370,7 @@ jobs:
           # were staged, so every night's counts died with the runner (the clock
           # never advanced in CI) and a firing retirement would have shipped the
           # post deletion WITHOUT its redirect: a 404 where a 301 was promised.
-          git add src/content/posts src/content/i18n public/wall data/wall.json data/visual-audit.json data/photo-retry.json data/performer-category-heroes.json data/performer-upgrade-tried.json $( [ -f data/prose-patches.json ] && echo data/prose-patches.json ) $( [ -f data/city-hero-rejects.json ] && echo data/city-hero-rejects.json ) data/retired-posts.json data/hero-width-queue.json data/hero-focus.json data/region-covers.json
+          git add src/content/posts src/content/i18n public/wall data/wall.json data/visual-audit.json data/photo-retry.json data/performer-category-heroes.json data/performer-upgrade-tried.json $( [ -f data/prose-patches.json ] && echo data/prose-patches.json ) $( [ -f data/city-hero-rejects.json ] && echo data/city-hero-rejects.json ) data/retired-posts.json data/hero-width-queue.json data/hero-focus.json data/region-covers.json public/city-maps data/city-maps.json
           if git diff --staged --quiet; then
             echo "No photo changes."
           else
