@@ -429,9 +429,10 @@ const jsonLd = {
   :global(:root[data-theme='dark']) .exh-h1 span { color: #e8a577; }
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .exh-h1 span { color: #e8a577; } }
   .exh-dek { color: var(--ink-soft); font-size: 1.05rem; line-height: 1.7; margin: 0 0 1.3rem; max-width: 34rem; }
-  .exh-search { position: relative; display: flex; align-items: center; gap: .6rem; max-width: 30rem; padding: .85rem 1.2rem; border-radius: var(--r-pill); background: var(--surface); border: 1px solid var(--line); color: var(--muted); }
+  .exh-search { position: relative; display: flex; align-items: center; gap: .6rem; max-width: 30rem; padding: .85rem 1.2rem; border-radius: var(--r-pill); background: var(--surface); border: 1px solid var(--line-field); color: var(--muted); }
   .exh-search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
   .exh-search input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 1rem; color: var(--ink); outline: none; }
+  .exh-search input:focus-visible { outline: 2px solid transparent; } /* drawn only in forced-colours mode, where the wrapper's ring is not */
   .exh-suggest { position: absolute; left: 0; right: 0; top: calc(100% + .4rem); z-index: 20; list-style: none; margin: 0; padding: .5rem; max-height: 18rem; overflow-y: auto;
     display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 18px 40px rgba(20, 16, 8, .18); }
   .exh-suggest[hidden] { display: none; }

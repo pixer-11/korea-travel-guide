@@ -39,5 +39,7 @@ const href = hotelUrl({ submarker: 'hotels_widget', locale: klookLocale(lang), p
   }
   .hotels-ico { flex: none; }
   .hotels-body { display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; }
+  /* On a phone the icon gutter squeezed the button until only its arrow wrapped. */
+  @media (max-width: 520px) { .hotels-cta { flex-direction: column; padding: 1.1rem; } .hotels-body .btn { padding-inline: 1rem; } }
   .hotels-cta p { margin: 0; color: var(--muted); max-width: 46ch; }
 </style>

@@ -524,9 +524,10 @@ const jsonLd = {
   .rg-hero h1 em { font-style: normal; color: var(--rg-brown); }
   @media (prefers-color-scheme: dark) { .rg-hero h1 em { color: var(--cta); } }
   .rg-dek { color: var(--ink-soft); line-height: 1.7; margin: 0 0 18px; }
-  .rg-search { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-pill); padding: 5px 5px 5px 18px; color: var(--muted); max-width: 470px; }
+  .rg-search { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line-field); border-radius: var(--r-pill); padding: 5px 5px 5px 18px; color: var(--muted); max-width: 470px; }
   .rg-search:focus-within { border-color: var(--cta); }
   .rg-search input { flex: 1; min-width: 0; border: 0; background: transparent; font: inherit; font-size: .92rem; color: var(--ink); padding: 8px 0; outline: none; }
+  .rg-search input:focus-visible { outline: 2px solid transparent; } /* drawn only in forced-colours mode, where the wrapper's ring is not */
   .rg-search button { font: inherit; font-weight: 700; font-size: .88rem; border: 0; border-radius: var(--r-pill); background: var(--cta); color: #fff; padding: 9px 16px; cursor: pointer; }
   .rg-quick { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 14px 0 0; font-size: 0.8125rem; color: var(--muted); }
   .rg-quick span { margin-right: 4px; }

@@ -715,7 +715,9 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-visa.n2, .ess-visa.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ess-visa-card { background: var(--ess-card); border-radius: 24px; padding: 1.3rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 0.7rem; }
   .ess-visa-card.lead { background: var(--ess-night); color: var(--ess-on-dark); }
-  .ess-visa-head { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; margin: 0; }
+  /* wrap: a long rule name takes the full line and its code drops under it. Side by side,
+     the code squeezed the name into five one-word lines. */
+  .ess-visa-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.4rem 0.6rem; margin: 0; }
   .ess-visa-head strong { font-size: 1.2rem; min-width: 0; }
   /* Names like "Visa-free (US/Canada/Australia/NZ/Singapore)" have no space
      to break at and pushed the Hong Kong page sideways on a phone (sweep, 09-30). */

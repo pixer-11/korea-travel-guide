@@ -1186,8 +1186,10 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     .bt-hero h1 span, .bt-hero h1 em { display: block; }
     .bt-hero h1 em { font-style: normal; color: var(--cta); }
     .bt-dek { color: var(--ink-soft); line-height: 1.7; max-width: 36em; }
-    .bt-search { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--r-pill); padding: 6px 6px 6px 16px; margin: 16px 0 10px; box-shadow: var(--shadow-sm); }
+    .bt-search { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line-field); border-radius: var(--r-pill); padding: 6px 6px 6px 16px; margin: 16px 0 10px; box-shadow: var(--shadow-sm); }
+    .bt-search:focus-within { border-color: var(--cta); box-shadow: 0 0 0 3px color-mix(in srgb, var(--cta) 22%, transparent); }
     .bt-search input { flex: 1; border: 0; background: transparent; font: inherit; color: var(--ink); outline: none; min-width: 0; }
+    .bt-search input:focus-visible { outline: 2px solid transparent; } /* drawn only in forced-colours mode, where the wrapper's ring is not */
     .bt-search button { border: 0; background: var(--cta); color: #fff; border-radius: var(--r-pill); padding: 8px 16px; font: inherit; font-weight: 600; cursor: pointer; }
     .bt-popular { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .82rem; color: var(--muted); }
     .bt-tag { font: inherit; font-size: .84rem; padding: 5px 12px; border-radius: var(--r-pill); border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); cursor: pointer; }
@@ -1347,7 +1349,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     .bt-pick[hidden] { display: none; }
     .bt-pick input[type=range] { width: 180px; accent-color: var(--cta); }
     .bt-pick output { font-weight: 700; min-width: 5.5em; }
-    .bt-select { font: inherit; font-size: .86rem; padding: 7px 10px; border-radius: var(--r-pill); border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); }
+    .bt-select { font: inherit; font-size: .86rem; padding: 7px 10px; border-radius: var(--r-pill); border: 1px solid var(--line-field); background: var(--surface); color: var(--ink); }
     .bt-sort { margin-left: auto; }
     .bt-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: center; }
     .bt-count { margin: 0; font-weight: 600; color: var(--ink-soft); font-size: .9rem; }

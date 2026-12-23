@@ -1006,7 +1006,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-basis { font-size: 0.8125rem; color: var(--muted); margin: 0.45rem 0 0; }
   .hv3-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
   .hv3-selects label { display: grid; gap: 0.25rem; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
-  .hv3-selects select { font: inherit; font-size: 0.95rem; font-weight: 600; color: var(--ink); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-sm); padding: 0.55rem 0.6rem; min-width: 0; }
+  .hv3-selects select { font: inherit; font-size: 0.95rem; font-weight: 600; color: var(--ink); background: var(--bg); border: 1px solid var(--line-field); border-radius: var(--r-sm); padding: 0.55rem 0.6rem; min-width: 0; }
   .hv3-verdict { display: grid; gap: 0.15rem; margin: 0.8rem 0; padding: 0.7rem 0.85rem; border-radius: var(--r-md); background: var(--bg-tint); border-left: 4px solid var(--line-strong); }
   .hv3-verdict.b-g { background: #e6f0de; border-left-color: #6f9d5c; }
   .hv3-verdict.b-a, .hv3-verdict.b-h { border-left-color: var(--cta); }
@@ -1030,6 +1030,8 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-stats dt { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; }
   .hv3-stats dd { margin: 0; font-size: 0.82rem; color: rgba(244,237,225,0.78); max-width: 22ch; }
   .hv3-stats a { color: #f1c877; font-weight: 700; font-size: 0.84rem; text-decoration: none; }
+  /* On a wide screen the strip is one line; the last link used to fall alone onto a second. */
+  @media (min-width: 1100px) { .hv3-stats-in { flex-wrap: nowrap; } .hv3-stats dl { flex: 1 1 0; flex-wrap: nowrap; } .hv3-stats a { flex: none; max-width: 18ch; } }
 
   .hv3-hol { background: #fbe3d7; }
   .hv3-hol-in { display: flex; align-items: center; gap: 0.8rem 1.4rem; flex-wrap: wrap; padding-block: 0.9rem; }
@@ -1049,7 +1051,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-group h3 { margin: 0.4rem 0 0; font-size: 0.95rem; }
   .hv3-ctry { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
   .hv3-c { position: relative; }
-  .hv3-c-main { display: flex; align-items: center; gap: 0.7rem; padding: 0.4rem; border-radius: var(--r-md); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--ink); min-width: 0; }
+  .hv3-c-main { height: 100%; display: flex; align-items: center; gap: 0.7rem; padding: 0.4rem; border-radius: var(--r-md); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--ink); min-width: 0; }
   .hv3-c-main:hover { border-color: var(--cta); box-shadow: var(--shadow-sm); }
   .hv3-c-soon { border-style: dashed; color: var(--muted); }
   .hv3-c-soon:hover { border-color: var(--line); box-shadow: none; }
@@ -1111,7 +1113,9 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     .hv3-tabs button { text-wrap: balance; }
     .hv3-group { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
     .hv3-ctry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .hv3-c-main img, .hv3-c-noimg { width: 48px; height: 40px; }
+    .hv3-c-main { gap: 0.5rem; }
+    .hv3-c-main img, .hv3-c-noimg { width: 44px; height: 40px; }
+    .hv3-c-txt b { font-size: 0.9rem; } /* "Kazakhstan" broke before its last letter at 375px */
     .hv3-c-esim { display: none; }
     .hv3-trust { grid-template-columns: minmax(0, 1fr); }
     .hv3-stats-in { gap: 0.7rem; padding-block: 0.9rem; }
@@ -1126,6 +1130,8 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   @media (max-width: 370px) {
     .hv3-c-main img, .hv3-c-noimg { width: 40px; }
   }
+  /* 320px: beside even a small photo, ten-letter names broke mid-word. */
+  @media (max-width: 345px) { .hv3-c-main { padding: 0.5rem 0.7rem; } .hv3-c-main img, .hv3-c-noimg { display: none; } }
 
   /* Dark mode: the light tints above sit behind text that turns light in dark
      mode (var(--ink), var(--gold-text)) — "good this month" pills and the
