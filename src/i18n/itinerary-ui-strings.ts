@@ -1,4 +1,5 @@
 import type { Lang } from './ui';
+import { one } from './one.mjs';
 
 // Strings for the itinerary hub and pages redesign (2026-09-30, owner's "일정
 // 목록 개선안" / "바르셀로나 일정 개선안"). Kept out of ui.ts like the other
@@ -114,6 +115,6 @@ export function itinUi(lang: Lang) {
   return (key: ItinUiKey, vars: Record<string, string | number> = {}): string => {
     let s = table[key] ?? ITIN_UI.en[key];
     for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
-    return s;
+    return one(s, lang);
   };
 }

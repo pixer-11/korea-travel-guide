@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: venice-venice-international-film-festival-mostra-del-cinema
-srcHash: '655dd72bbb46'
+srcHash: 'decae35e525b'
 title: 베네치아 국제 영화제(Mostra del Cinema) 한눈에 보기 (베네치아)
 description: 제83회 베네치아 국제 영화제(Mostra del Cinema)는 리도 디 베네치아(Lido di Venezia)에서 2026년 9월 2~12일 일정으로 황금사자상 경쟁 부문과 함께 마련되었습니다.
 quickAnswer: 제83회 베네치아 국제 영화제(라 모스트라)의 일정은 2026년 9월 2~12일, 장소는 리도 디 베네치아(Lido di Venezia)였습니다. 황금사자상은 매기 질렌할이 이끄는 심사위원단이 결정하기로 되어 있었습니다. 프로그램의 중심은 팔라초 델 시네마(Palazzo del Cinema)와 그 안의 살라 그란데(Sala Grande)였고, 레드카펫 입장은 이른 저녁에 이루어졌습니다. 언론·업계 관계자용 등록 제도와 함께 여러 상영작의 일반 티켓 판매도 있었습니다. 리도는 베네치아 시내에서 바포레토로 15~20분 거리여서 섬과 시내 어느 쪽에 숙소를 잡아도 무리가 없었습니다.

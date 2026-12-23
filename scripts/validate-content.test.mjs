@@ -81,6 +81,8 @@ flags('dangling connector before colon', 'BROKEN TITLE', { title: 'Classical Gar
 // 반대 방향: 악센트 글자 뒤 'on' 은 접속사가 아니다(paris-pantheon, 2026-09-28 오탐).
 clean('accented name ending in a connector-looking syllable', { title: 'Panthéon: Paris Travel Guide (4.6★)' });
 flags('dangling connector after an accented word', 'BROKEN TITLE', { title: 'Musée de: Paris Travel Guide' });
+flags('empty brackets where the local name was', 'BROKEN TITLE', { title: 'Kurarie ( ): Seoul Travel Guide' });
+clean('a tour that spells its name with empty brackets', { title: "wave to earth 'the () pieces tour' Seoul: Dates, Tickets & Venue" });
 flags('filler subtitle regression', 'FILLER', { title: "Bukchon Hanok Village: A Visitor's Guide" });
 
 // ── 프롬프트 서문 유출 (bukhara-bolo-hauz-mosque, 2026-08-31 라이브에서 발견) ──

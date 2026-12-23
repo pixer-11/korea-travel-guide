@@ -4,6 +4,7 @@ import HeadlineText from './HeadlineText.astro';
 import { siteHref } from '../lib/urls.mjs';
 import Newsletter from './Newsletter.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
+import { one } from '../i18n/one.mjs';
 import { localizePlace } from '../i18n/places';
 import { climateSources } from '../i18n/climateSource';
 import { MONTHS, monthSlug, monthComfort, bestMonth } from '../lib/when-to-go.mjs';
@@ -143,7 +144,7 @@ const jsonLd = {
           <p class="meta">
             {c.climateCity && <span>{fill('wtg.idxBasis', { city: localizePlace(c.climateCity, lang) })}</span>}
             {c.climateCity && c.venues > 0 && <span class="sep" aria-hidden="true">·</span>}
-            {c.venues > 0 && <span>{fill('wtg.idxGuides', { n: c.venues })}</span>}
+            {c.venues > 0 && <span>{one(fill('wtg.idxGuides', { n: c.venues }), lang)}</span>}
           </p>
           </div>
         </div>

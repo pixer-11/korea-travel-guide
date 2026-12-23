@@ -1,5 +1,5 @@
 ---
-title: 'Kurarie ( ): Seoul Travel Guide'
+title: 'Kurarie: Seoul Travel Guide'
 description: >-
   Kurarie (쿠라리에) in Seoul, South Korea — a new/trending spot: what it is, where
   it is, and how to visit.

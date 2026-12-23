@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: venice-venice-international-film-festival-mostra-del-cinema
-srcHash: '655dd72bbb46'
+srcHash: 'decae35e525b'
 title: ヴェネツィア国際映画祭（Mostra del Cinema）の基本情報（ヴェネツィア）
 description: 第83回を迎えたヴェネツィア国際映画祭（Mostra del Cinema）の会期は2026年9月2日〜12日、会場はリド島（Lido di Venezia）でした。金獅子賞を競うコンペティション部門も行われる回です。
 quickAnswer: 第83回ヴェネツィア国際映画祭（通称ラ・モストラ）の会期は2026年9月2日〜12日、舞台はリド島（Lido di Venezia）でした。金獅子賞の選考は、マギー・ギレンホールが率いる審査員団が担います。中心となったのはパラッツォ・デル・チネマ（Palazzo del Cinema）と、その中にあるサラ・グランデ（Sala Grande）です。夕方早い時間になると、ここでスターたちのレッドカーペット入場が見られました。報道関係者と業界関係者には公認パス（アクレディテーション）の制度があり、多くの上映では一般向けのチケットも販売されました。リド島はヴェネツィア中心部からヴァポレットで15〜20分ほどなので、島と本島のどちらに泊まっても不便はありません。

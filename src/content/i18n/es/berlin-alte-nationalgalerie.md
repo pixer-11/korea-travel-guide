@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer las tres plantas, calcule entre 1.5 y 2.5 horas. Reserve algo más de tiempo si quiere sentarse en el patio de las columnatas o continuar hasta el vecino Neues Museum.
   - q: ¿Qué obras no hay que perderse?
-    a: La mayoría de los visitantes se dirige primero a *El monje junto al mar* y *Abadía en el robledal*, de Caspar David Friedrich. Entre las demás obras destacadas figuran *El laminador de hierro*, de Menzel; *En el invernadero*, de Manet; *La isla de los muertos*, de Böcklin, y el *Grupo de las princesas*, de Schadow. Pregunte en el mostrador por si alguna obra se ha trasladado o está prestada.
+    a: La mayoría de los visitantes se dirige primero a «El monje junto al mar» y «Abadía en el robledal», de Caspar David Friedrich. Entre las demás obras destacadas figuran «El laminador de hierro», de Menzel; «En el invernadero», de Manet; «La isla de los muertos», de Böcklin, y el «Grupo de las princesas», de Schadow. Pregunte en el mostrador por si alguna obra se ha trasladado o está prestada.
 ---
 
 ## Un templo sobre un pedestal

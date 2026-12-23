@@ -20,6 +20,7 @@ test('a row known only by its month is not on inside that month', () => {
   assert.equal(evState(row('2026-09-01', '2026-12-31', true)), 'on');
   assert.equal(evState(row('2026-11-01', '2026-11-30', true)), 'over');
   assert.equal(evState(row('', '2026-12-31', true)), 'soon', 'known only by its year');
+  assert.equal(evState(row('', '2025-12-31', true)), 'over', 'and that year is over');
 });
 
 test('inside a month it comes after the dated rows, and before the next month', () => {

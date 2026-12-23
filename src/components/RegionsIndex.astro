@@ -13,6 +13,7 @@ import countriesData from '../../data/countries.json';
 import { orderedContinents, continentLabel } from '../lib/continents';
 import { whenToGoCountryPages } from '../lib/when-to-go-paths.mjs';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
+import { one } from '../i18n/one.mjs';
 import { localizePlace } from '../i18n/places';
 
 // Shared /regions index for en + /[lang]/regions — owner's mock-up "전체 지역
@@ -138,7 +139,7 @@ const L = {
     faqH: '常见问题', faqSub: '找不到想去的地方？请通过', faqLink: '联系我们',
     faq: [['为什么城市和街区混在一起？', '香港、新加坡、迪拜这样的地方按街区走更实用，所以分了街区页面。按国家/地区浏览时，街区会收在城市卡片里。'], ['有些地方只有一两篇指南', '这些是刚开始覆盖的地方。指南每天都在增加，这里的数字每次重建网站时自动更新。'], ['可以用英文搜索吗？', '可以。英文名、中文名或所在国家/地区的名称都能找到。'], ['没有我想找的城市', '请通过联系我们告诉我们，我们会参考请求决定接下来覆盖哪些城市。']] },
 }[lang];
-const fill = (s: string, m: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(m[k] ?? ''));
+const fill = (s: string, m: Record<string, string | number>) => one(s.replace(/\{(\w+)\}/g, (_, k) => String(m[k] ?? '')), lang);
 const nGuidesTxt = (n: number) => fill(L.nG, { n: nf.format(n) });
 
 const ICON: Record<string, string> = {
@@ -333,6 +334,7 @@ const jsonLd = {
 
 <script>
   import { readCities, toggleCity, onCitiesChange } from '../lib/saved-cities';
+  import { one } from '../i18n/one.mjs';
   document.querySelectorAll<HTMLElement>('[data-rg]').forEach((root) => {
     const q = root.querySelector<HTMLInputElement>('[data-q]')!;
     const list = root.querySelector<HTMLElement>('[data-list]')!;
@@ -415,7 +417,7 @@ const jsonLd = {
         const shown = mine.filter((c) => !c.hidden || (c.classList.contains('is-child') && !alpha && !words.length && matchOf(c)));
         grp.hidden = !mine.some((c) => !c.hidden);
         const sum = grp.querySelector<HTMLElement>('[data-group-sum]');
-        if (sum) sum.textContent = sum.dataset.tpl!.replace('{r}', nf.format(shown.length)).replace('{g}', nf.format(shown.reduce((s, c) => s + +c.dataset.count!, 0)));
+        if (sum) sum.textContent = one(sum.dataset.tpl!.replace('{r}', nf.format(shown.length)).replace('{g}', nf.format(shown.reduce((s, c) => s + +c.dataset.count!, 0))), lang);
       }
       root.querySelectorAll<HTMLElement>('[data-kid-count]').forEach((a) => { a.hidden = words.length > 0 || (five.checked && +a.dataset.kidCount! < 5); });
       root.querySelectorAll<HTMLElement>('.rg-kids').forEach((k) => { k.hidden = !k.querySelector('a:not([hidden])'); });
@@ -427,7 +429,7 @@ const jsonLd = {
         a.tabIndex = off ? -1 : 0;
         if (off) a.setAttribute('aria-disabled', 'true'); else a.removeAttribute('aria-disabled');
       });
-      showing.textContent = showing.dataset.tpl!.replace('{p}', nf.format(p)).replace('{g}', nf.format(g));
+      showing.textContent = one(showing.dataset.tpl!.replace('{p}', nf.format(p)).replace('{g}', nf.format(g)), lang);
       empty.hidden = p > 0;
     };
 

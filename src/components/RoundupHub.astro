@@ -43,7 +43,7 @@ const jsonLd = {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { name: t('post.home'), item: siteHref(localizePath('/', lang), Astro.site) },
-        { name: countryLabel, item: siteHref(localizePath(`/destinations/${countrySlug}/`, lang), Astro.site) },
+        ...(countryLabel === regionLabel ? [] : [{ name: countryLabel, item: siteHref(localizePath(`/destinations/${countrySlug}/`, lang), Astro.site) }]),
         { name: regionLabel, item: siteHref(localizePath(`/regions/${regionSlug}/`, lang), Astro.site) },
         { name: label, item: pageUrl },
       ].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.item })),
@@ -73,7 +73,7 @@ const ogPhoto = pickOgPhoto(items);
     <div class="wrap">
       <nav class="crumbs" aria-label={t('a11y.breadcrumb')}>
         <a href={localizePath('/', lang)}>{t('post.home')}</a> <span aria-hidden="true">·</span>
-        <a href={localizePath(`/destinations/${countrySlug}/`, lang)}>{countryLabel}</a> <span aria-hidden="true">·</span>
+        {countryLabel !== regionLabel && <><a href={localizePath(`/destinations/${countrySlug}/`, lang)}>{countryLabel}</a> <span aria-hidden="true">·</span></>}
         <a href={localizePath(`/regions/${regionSlug}/`, lang)}>{regionLabel}</a> <span aria-hidden="true">·</span>
         <span aria-current="page">{label}</span>
       </nav>

@@ -8,10 +8,14 @@
 // part a human can use.
 const PLUS_CODE = /^[23456789CFGHJMPQRVWX]{2,8}\+[23456789CFGHJMPQRVWX]{2,}\s*(?:[-–,·]\s*)?/;
 
-/** The address without a leading plus code (and its separator); '' stays ''. */
+// The same code between two commas ("Gergeti,, MJ6G+7HC, Stepantsminda") helps no reader either.
+const INNER_CODE = /[,،]\s*[23456789CFGHJMPQRVWX]{4,8}\+[23456789CFGHJMPQRVWX]{2,3}(?=\s*[,،])/g;
+
+/** The address without plus codes, its commas set as written: "resorts ,Eastern" → "resorts, Eastern". */
 export function stripPlusCode(address) {
   if (typeof address !== 'string') return '';
-  const out = address.replace(PLUS_CODE, '').trim();
+  const out = address.replace(PLUS_CODE, '').replace(INNER_CODE, '')
+    .replace(/(?:\s*[,،])+(\s*[,،])/g, (_, last) => last.trim()).replace(/\s+,/g, ',').replace(/,(?=\p{L})/gu, ', ').trim();
   // If the address WAS only a plus code, there is nothing readable to show.
   return out;
 }

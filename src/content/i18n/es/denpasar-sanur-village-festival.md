@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está exactamente la playa de Mertasari?
     a: En el extremo sur de Sanur, en la costa sudeste de Bali, dentro del distrito de Denpasar Sur. Desde el Aeropuerto Internacional Ngurah Rai suele haber entre 30 y 40 minutos por carretera, y también se llega a pie o en bicicleta por el paseo que bordea la playa de Sanur.
   - q: ¿Qué actividades ofrecía el Sanfest?
-    a: El programa de 2026 giraba en torno al vuelo de cometas balinesas tradicionales, las regatas de *jukung* (canoas con balancín), los espectáculos de danza y gamelán y un bazar gastronómico con puestos de cocina balinesa e indonesia.
+    a: El programa de 2026 giraba en torno al vuelo de cometas balinesas tradicionales, las regatas de jukung (canoas con balancín), los espectáculos de danza y gamelán y un bazar gastronómico con puestos de cocina balinesa e indonesia.
   - q: ¿Qué tiempo hace en noviembre?
     a: En noviembre empieza la estación de lluvias. Las mañanas suelen estar despejadas y por la tarde son frecuentes los chubascos, por lo que los visitantes acostumbran a llevar una prenda ligera para la lluvia.
   - q: ¿Qué más hay cerca del festival?

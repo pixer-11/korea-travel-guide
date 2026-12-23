@@ -7,7 +7,7 @@ description: Las fechas del Festival Nocturno de Chichibu en 2026 son el 2 y el 
 quickAnswer: Las fechas del Festival Nocturno de Chichibu en 2026 son el 2 y el 3 de diciembre, en Chichibu (Saitama). La noche del 3 de diciembre están programados la gran procesión de carrozas iluminadas y los fuegos artificiales de invierno. Casi todo se contempla desde las calles que rodean el santuario de Chichibu y desde la empinada cuesta de Dango-zaka. Desde Ikebukuro, la línea Seibu llega a la ciudad en unas dos horas.
 faq:
   - q: ¿Cuáles son las fechas del Festival Nocturno de Chichibu en 2026?
-    a: Las fechas son el 2 y el 3 de diciembre de 2026. El 2 de diciembre es la víspera (*yoimiya*). El 3 de diciembre es el día principal, con la procesión completa de carrozas, la subida por Dango-zaka y los fuegos artificiales.
+    a: Las fechas son el 2 y el 3 de diciembre de 2026. El 2 de diciembre es la víspera (yoimiya). El 3 de diciembre es el día principal, con la procesión completa de carrozas, la subida por Dango-zaka y los fuegos artificiales.
   - q: ¿Cómo se llega a Chichibu desde Tokio?
     a: La línea Seibu une Ikebukuro con la estación de Seibu-Chichibu en unas dos horas. Las estaciones de Chichibu y de Ohanabatake, del Ferrocarril de Chichibu, también quedan cerca del santuario de Chichibu.
   - q: ¿Hace falta entrada para ver las carrozas?

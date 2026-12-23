@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sokcho-local-restaurant
-srcHash: 'aa225447817a'
+srcHash: '5805c3fb1046'
 title: Restaurantes locales en Sokcho
 description: Para comer como un local en Sokcho, dirígete al mercado Jungang de Sokcho o a los callejones cercanos al puerto de Daepo y la playa de Sokcho, donde pequeños restaurantes familiares
-quickAnswer: 'Para comer como un local en Sokcho, dirígete al mercado Jungang de Sokcho (Sokcho Jungang Market) o a los callejones cercanos al puerto de Daepo (Daepo Port) y la playa de Sokcho (Sokcho Beach), donde pequeños restaurantes familiares se especializan en los platos emblemáticos de la ciudad: ojingeo sundae (calamar relleno de arroz y verduras), *dak-galbi* y *makguksu* (fideos de trigo sarraceno), y pescado crudo fresco del mar del Este. Ve a la hora del almuerzo entre semana para evitar lo peor de las multitudes de turistas, y no esperes menús en inglés en los locales más auténticos: señalar lo que están comiendo los lugareños funciona perfectamente.'
+quickAnswer: 'Para comer como un local en Sokcho, dirígete al mercado Jungang de Sokcho (Sokcho Jungang Market) o a los callejones cercanos al puerto de Daepo (Daepo Port) y la playa de Sokcho (Sokcho Beach), donde pequeños restaurantes familiares se especializan en los platos emblemáticos de la ciudad: ojingeo sundae (calamar relleno de arroz y verduras), dak-galbi y makguksu (fideos de trigo sarraceno), y pescado crudo fresco del mar del Este. Ve a la hora del almuerzo entre semana para evitar lo peor de las multitudes de turistas, y no esperes menús en inglés en los locales más auténticos: señalar lo que están comiendo los lugareños funciona perfectamente.'
 faq:
   - q: ¿Cómo llego a Sokcho desde Seúl sin coche?
     a: Toma un autobús interurbano o exprés desde la Terminal de Autobuses de Dong Seoul (Dong Seoul Bus Terminal) hasta la Terminal de Autobuses Exprés de Sokcho (Sokcho Express Bus Terminal); el trayecto dura entre 2 y 2,5 horas según el tráfico y el tipo de servicio.

@@ -49,16 +49,18 @@ export const sortDay = (el: HTMLElement) =>
   el.dataset.mo === undefined ? dayOf(el.dataset.start) || 0 : nextMonth(dayOf(el.dataset.start)) - 0.5;
 
 /**
- * From data-start, data-end and data-tz. No start date ("date TBA") is still to
- * come; no end date is open-ended and never over; an event known only by its month
+ * From data-start, data-end and data-tz. No start date ("date TBA", or known only by
+ * its year) is still to come until its last day, if it has one, has passed (Codex,
+ * 2026-12-24: on 1 January last year's "2026" show counted as upcoming); no end date
+ * is open-ended and never over; an event known only by its month
  * (data-mo) is not on before that month is over. The build's groups and hubStats
  * treat all three the same way (Codex C2, 10-01; lib/eventGroups).
  */
 export function evState(el: HTMLElement): EvState {
   const s = dayOf(el.dataset.start);
-  if (!Number.isFinite(s)) return 'soon';
   const e = el.dataset.end ? dayOf(el.dataset.end) : Infinity;
   const t = dayIn(el.dataset.tz);
+  if (!Number.isFinite(s)) return e < t ? 'over' : 'soon';
   const opens = el.dataset.mo === undefined ? s : nextMonth(s);
   return e < t ? 'over' : opens > t ? 'soon' : 'on';
 }

@@ -1,5 +1,6 @@
 import type { Lang } from './ui';
 import { withArticle } from './country-article.mjs';
+import { one } from './one.mjs';
 
 // Strings for the events hubs redesign (2026-09-24): filter chips, the "on now"
 // progress cards and the month rows. Kept out of ui.ts on purpose — parallel
@@ -319,6 +320,6 @@ export function evStrings(lang: Lang) {
   return (key: EventsStringKey, vars: Record<string, string | number> = {}): string => {
     let s = table[key] ?? EVENTS_STRINGS.en[key];
     for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
-    return withArticle(s);
+    return one(withArticle(s), lang);
   };
 }

@@ -22,7 +22,8 @@ export function cleanVenueName(name) {
   // ("sugyeongsa / gyeongju restaurant / gyeongju vegan / …"). Keep the first.
   if (s.includes(' / ')) s = s.split(' / ')[0].trim();
   const latin = s.replace(/[^ -ɏḀ-ỿ]/g, ' ').replace(/\s+/g, ' ').trim();
-  if (/[A-Za-z].*[A-Za-z]/.test(latin)) s = latin;
+  // "Jumunjin Lighthouse (주문진등대)" must not leave "( )" behind: five titles did (2026-12-24).
+  if (/[A-Za-z].*[A-Za-z]/.test(latin)) s = latin.replace(/\s*(?:\(\s*\)|\[\s*\])/g, '').trim();
   // Tidy separators left dangling after stripping a bilingual half.
   s = s
     .replace(/\s*[|/·–—-]+\s*$/g, '')

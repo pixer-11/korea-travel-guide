@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué actividades ofrece el festival?
     a: El programa incluye música en directo, un concurso de poutine y una fiesta callejera en el centro de Jasper. Durante el día, los visitantes suelen esquiar en Marmot Basin o apuntarse a una caminata sobre el hielo del cañón Maligne (Maligne Canyon).
   - q: ¿Cómo se llega a Jasper en enero?
-    a: Desde Edmonton hay unas cuatro horas de coche por la autopista 16 (Highway 16); también puede llegarse en el tren *Canadian* de VIA Rail hasta la estación de Jasper. Desde Banff, la Icefields Parkway exige en invierno neumáticos de invierno o cadenas, y en todo el trayecto no hay gasolineras. Los vehículos que se detienen en el parque necesitan un pase de Parks Canada.
+    a: Desde Edmonton hay unas cuatro horas de coche por la autopista 16 (Highway 16); también puede llegarse en el tren Canadian de VIA Rail hasta la estación de Jasper. Desde Banff, la Icefields Parkway exige en invierno neumáticos de invierno o cadenas, y en todo el trayecto no hay gasolineras. Los vehículos que se detienen en el parque necesitan un pase de Parks Canada.
   - q: ¿Qué frío hace y qué ropa conviene llevar?
     a: En enero, las temperaturas nocturnas de Jasper bajan con frecuencia muy por debajo de cero. Para la fiesta callejera al aire libre, los asistentes llevan botas aislantes, varias capas de ropa, gorro y guantes.
 ---

@@ -4,7 +4,7 @@ slug: buenos-aires-don-julio-parrilla
 srcHash: '0a89f2d15085'
 title: Don Julio Parrilla：布宜诺斯艾利斯必吃烤肉馆（4.4★）
 description: Don Julio Parrilla是布宜诺斯艾利斯巴勒莫苏荷区（Palermo Soho）的一家高端牛排馆，坐落在Guatemala 4699，与Gurruchaga街交汇的街角。评分4.4★（20,019条评价），本文汇总食客口碑、营业时间与实用贴士。
-quickAnswer: Don Julio Parrilla是一家高端牛排馆，位于布宜诺斯艾利斯巴勒莫苏荷区（Palermo Soho）Guatemala 4699，地处与Gurruchaga街交汇的街角。建议提前几周在网上订位，点一份长时间熟成的牛排，烤到*a punto*（五分熟）即可。周末下午1点–2点和晚上7点–11点是高峰，最好避开。目前午市营业时间为上午11:30–下午4:00，晚市为晚上7点–凌晨1点。
+quickAnswer: Don Julio Parrilla是一家高端牛排馆，位于布宜诺斯艾利斯巴勒莫苏荷区（Palermo Soho）Guatemala 4699，地处与Gurruchaga街交汇的街角。建议提前几周在网上订位，点一份长时间熟成的牛排，烤到 a punto（五分熟）即可。周末下午1点–2点和晚上7点–11点是高峰，最好避开。目前午市营业时间为上午11:30–下午4:00，晚市为晚上7点–凌晨1点。
 faq:
   - q: 去Don Julio需要订位吗？
     a: 需要，晚餐尤其如此。请通过餐厅官网在线预订，最好提前几周。不订位直接上门的话，得做好在门外久等的准备。
@@ -15,7 +15,7 @@ faq:
   - q: 怎么去？
     a: 地址是Guatemala 4699，位于巴勒莫苏荷区与Gurruchaga街交汇处。乘地铁D线到Scalabrini Ortiz站或意大利广场站（Plaza Italia），下车后步行10–15分钟即到。
   - q: 该点些什么？
-    a: 主菜首选烤到*a punto*（五分熟）的bife de chorizo（西冷）或ojo de bife（肉眼）。再加一份mollejas（烤胸腺）和provoleta（烤波萝伏洛干酪）一起分享，配一杯阿根廷马尔贝克（Malbec）红酒。
+    a: 主菜首选烤到 a punto（五分熟）的bife de chorizo（西冷）或ojo de bife（肉眼）。再加一份mollejas（烤胸腺）和provoleta（烤波萝伏洛干酪）一起分享，配一杯阿根廷马尔贝克（Malbec）红酒。
 ---
 
 ## 巴勒莫苏荷区的街角烤肉馆

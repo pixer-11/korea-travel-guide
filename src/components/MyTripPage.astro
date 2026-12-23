@@ -483,6 +483,7 @@ const CITY_T = {
 <script>
   import { statusAt, venueClock, hhmm } from '../lib/open-now.mjs';
   import { withArticle } from '../i18n/country-article.mjs';
+  import { one } from '../i18n/one.mjs';
 
   const root = document.querySelector<HTMLElement>('[data-mt]');
   if (root) {
@@ -492,9 +493,7 @@ const CITY_T = {
     const S: Record<string, string> = JSON.parse(root.dataset.strings || '{}');
     const LANG = root.dataset.lang || 'en';
     const f = (k: string, v: Record<string, string | number> = {}) =>
-      withArticle(Object.entries(v).reduce((s, [a, b]) => s.split(`{${a}}`).join(String(b)), S[k] ?? k))
-        // en and es: one place, not "1 places"
-        .replace(/\b1 places were\b/, '1 place was').replace(/\b1 (place|stop)s\b/g, '1 $1').replace(/\b1 lugares\b/g, '1 lugar');
+      one(withArticle(Object.entries(v).reduce((s, [a, b]) => s.split(`{${a}}`).join(String(b)), S[k] ?? k)), LANG);
     const $ = <T extends Element = HTMLElement>(sel: string) => root.querySelector<T>(sel as any) as T | null;
     const $$ = <T extends Element = HTMLElement>(sel: string) => [...root.querySelectorAll<T>(sel as any)] as T[];
     const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' } as Record<string, string>)[c]);
@@ -1011,6 +1010,7 @@ const CITY_T = {
   // "Want to go" cities: slugs from src/lib/saved-cities.ts, everything shown
   // from /trip-data/<lang>/saved-cities.json (built from the guides).
   import { readCities, writeCities, onCitiesChange } from '../lib/saved-cities';
+  import { one } from '../i18n/one.mjs';
   const box = document.querySelector<HTMLElement>('[data-cities]');
   if (box) {
     const T = JSON.parse(box.dataset.t!);
@@ -1050,7 +1050,7 @@ const CITY_T = {
           <div class="mt-city-body">
             <p class="mt-city-country">${esc(c.c)}</p>
             <h3><a href="${esc(c.hub)}">${esc(c.n)}</a></h3>
-            <p class="mt-city-n">${esc(T.guides.replace('{n}', c.g))}</p>
+            <p class="mt-city-n">${esc(one(T.guides.replace('{n}', c.g), lang))}</p>
             <p class="mt-city-acts">
               <a href="${esc(c.hub)}">${esc(T.hub)}</a>
               ${c.wtg ? `<a href="${esc(c.wtg)}">${esc(T.when)}</a>` : ''}

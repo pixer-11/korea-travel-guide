@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: venice-venice-international-film-festival-mostra-del-cinema
-srcHash: '655dd72bbb46'
+srcHash: 'decae35e525b'
 title: 'Festival de Cine de Venecia (Mostra del Cinema): lo que hay que saber (Venecia)'
 description: 'El Festival Internacional de Cine de Venecia (Mostra del Cinema) en el Lido di Venezia, del 2 al 12 de septiembre de 2026: la 83.ª edición, con el León de Oro en juego.'
 quickAnswer: El Festival Internacional de Cine de Venecia (la Mostra) estaba previsto para el 2 al 12 de septiembre de 2026 en el Lido di Venezia, en su 83.ª edición, con un jurado presidido por Maggie Gyllenhaal encargado de otorgar el León de Oro. La programación giraba en torno al Palazzo del Cinema y su Sala Grande, donde las llegadas por la alfombra roja tenían lugar a primera hora de la tarde, junto con un sistema de acreditación para prensa e industria y la venta de entradas al público para numerosas proyecciones. El Lido se encuentra a 15-20 minutos en vaporetto desde el centro de Venecia, por lo que tanto la isla como la ciudad funcionan como base de alojamiento.

@@ -34,9 +34,10 @@ const yearOf = (d, locale) => new Intl.DateTimeFormat(locale, { year: 'numeric',
 
 // "October 3 – 4, 2026": the long form an event guide states itself. monthOnly
 // stops at "February 2027" for events that only have a month (isMonthOnlyEvent).
-export function fmtEventLong(start, end, locale = 'en', monthOnly = false) {
+// month 'short' is for a narrow column: "Nov 27, 2026 – Jan 6, 2027".
+export function fmtEventLong(start, end, locale = 'en', monthOnly = false, month = 'long') {
   try {
-    const fmt = new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long', ...(monthOnly ? {} : { day: 'numeric' }), timeZone: 'UTC' });
+    const fmt = new Intl.DateTimeFormat(locale, { year: 'numeric', month, ...(monthOnly ? {} : { day: 'numeric' }), timeZone: 'UTC' });
     const s = new Date(start), e = new Date(end || start);
     if (monthOnly && isWholeYear(s, e)) return yearOf(s, locale);
     const range = fmt.formatRange(s, e);

@@ -29,6 +29,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { fixCjkBold, brokenBoldLine, literalBoldCount } from './lib/cjk-bold.mjs';
+import { unstarFields } from './lib/stray-asterisks.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
 import { reflow } from '../src/lib/paragraphs.mjs';
@@ -748,6 +749,8 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
     : null;
   if (turned) { console.log(`     ⇄ ${langCode}/${srcId} — city was in front of the title, turned round`); out.title = turned; }
   if (Array.isArray(out.faq)) out.faq = out.faq.map((f) => (f && typeof f === 'object' ? { ...f, q: D(f.q), a: D(f.a) } : f));
+  // These fields are printed as plain text: a *title* there shows its stars.
+  Object.assign(out, unstarFields(out, langCode));
   const fm = {
     lang: langCode,
     slug: srcId,

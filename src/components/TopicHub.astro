@@ -79,7 +79,7 @@ const rows = guides.map((g) => {
   // "not me" on Hong Kong — subagent review, 10-01): say so, and list them.
   const vCards: any[] = F.visa?.cards ?? [];
   const entryCard = card('entry') ?? (vCards.length > 1
-    ? { title: s('byPassport'), sub: vCards.map((c: any) => c.name).join(' · ') }
+    ? { title: s('byPassport'), sub: [...new Set(vCards.map((c: any) => c.name))].join(' · ') }
     : visa0 ? { title: visa0.name, sub: [visa0.stay, visa0.cost].filter(Boolean).join(' · ') } : null);
   const moneyCard = card('money') ?? (F.money?.budget ? { title: F.money.budget.amount, sub: F.money.budget.label } : F.money?.tips?.[0] ? { title: F.money.tips[0].title, sub: '' } : null);
   const transportCard = card('transport') ?? (F.transport?.tips?.[0] ? { title: F.transport.tips[0].title, sub: '' } : null);

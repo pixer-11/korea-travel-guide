@@ -374,12 +374,13 @@ const jsonLd = {
 
 <script>
   import { recommend } from '../lib/esim-page.mjs';
+  import { one } from '../i18n/one.mjs';
 
   const root = document.querySelector<HTMLElement>('[data-esim]');
   const raw = root?.querySelector('[data-esim-json]')?.textContent;
   if (root && raw) {
     const D = JSON.parse(raw);
-    const fill = (s: string, v: Record<string, string | number>) => Object.entries(v).reduce((a, [k, x]) => a.split(`{${k}}`).join(String(x)), s);
+    const fill = (s: string, v: Record<string, string | number>) => one(Object.entries(v).reduce((a, [k, x]) => a.split(`{${k}}`).join(String(x)), s), document.documentElement.lang);
     const seg = (box: Element | null, on: (v: string) => void) => {
       if (!box) return;
       const btns = [...box.querySelectorAll<HTMLButtonElement>('button[data-v]')];

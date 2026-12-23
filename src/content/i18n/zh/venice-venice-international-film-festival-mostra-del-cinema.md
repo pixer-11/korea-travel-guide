@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: venice-venice-international-film-festival-mostra-del-cinema
-srcHash: '655dd72bbb46'
+srcHash: 'decae35e525b'
 title: 威尼斯电影节（Mostra del Cinema）须知（威尼斯）
 description: 2026年9月2日至12日，威尼斯电影节（Mostra del Cinema）在威尼斯丽都岛举办第83届，设金狮奖竞赛单元。
 quickAnswer: 威尼斯电影节（La Mostra）第83届的举办日期定在2026年9月2日至12日，地点在威尼斯丽都岛（Lido di Venezia），评审团由玛吉·吉伦哈尔（Maggie Gyllenhaal）领衔，负责评选金狮奖归属。整个节展活动以电影宫（Palazzo del Cinema）及其大厅（Sala Grande）为核心展开，傍晚时分会有红毯环节，同时设有面向媒体和行业人士的认证体系，以及面向公众的多场放映售票。从威尼斯本岛前往丽都岛，乘水上巴士约需15到20分钟，因此无论选择住在岛上还是本岛市区，都是可行的方案。

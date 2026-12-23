@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a la Kunsthalle de Bremen en transporte público?
     a: Tome el tranvía de la línea 2 o 3 hasta la parada Theater am Goetheplatz; desde allí, Am Wall 207 queda a pocos minutos a pie. También puede ir caminando desde la estación central (Hauptbahnhof) a través del parque Wallanlagen, en unos veinte minutos.
   - q: ¿Cuáles son las obras más destacadas de la colección?
-    a: No se pierda las obras de Rubens, Rembrandt, Courbet y Picasso, el retrato *Camille* de Monet ni a los pintores de Worpswede, entre ellos Paula Modersohn-Becker. Tampoco el *Campo de amapolas* de Van Gogh, el cuadro que desencadenó en 1911 la llamada «disputa de los artistas de Bremen» (Bremer Künstlerstreit).
+    a: No se pierda las obras de Rubens, Rembrandt, Courbet y Picasso, el retrato Camille de Monet ni a los pintores de Worpswede, entre ellos Paula Modersohn-Becker. Tampoco el «Campo de amapolas» de Van Gogh, el cuadro que desencadenó en 1911 la llamada «disputa de los artistas de Bremen» (Bremer Künstlerstreit).
   - q: ¿Qué más se puede ver en los alrededores?
     a: Justo al lado se encuentra el museo de escultura Gerhard-Marcks-Haus. La plaza del Mercado (Marktplatz), el Ayuntamiento y la estatua de Rolando están a unos diez minutos a pie, y nada más cruzar hacia el este empiezan los cafés del barrio de Ostertor, conocido como das Viertel.
 ---

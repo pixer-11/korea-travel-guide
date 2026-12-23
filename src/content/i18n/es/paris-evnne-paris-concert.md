@@ -4,7 +4,7 @@ slug: paris-evnne-paris-concert
 srcHash: 'd5a9c17322e6'
 title: 'Concierto de EVNNE en París: fechas, entradas y recinto'
 description: El concierto de EVNNE en París es el domingo 14 de febrero de 2027. El organizador publica las entradas, el recinto y el horario de apertura de puertas en su web oficial de venta.
-quickAnswer: El concierto de EVNNE en París es el domingo 14 de febrero de 2027. El organizador publica las entradas, el recinto y el horario de apertura de puertas en su web oficial de venta. El público suele repartirse entre la pista de pie, que en Francia se llama *fosse*, y las gradas con asiento, conocidas como *gradins*. Para llegar, la mayoría recurre al metro o al RER. Si el concierto acaba tarde, la vuelta a casa se hace en los autobuses nocturnos Noctilien.
+quickAnswer: El concierto de EVNNE en París es el domingo 14 de febrero de 2027. El organizador publica las entradas, el recinto y el horario de apertura de puertas en su web oficial de venta. El público suele repartirse entre la pista de pie, que en Francia se llama fosse, y las gradas con asiento, conocidas como gradins. Para llegar, la mayoría recurre al metro o al RER. Si el concierto acaba tarde, la vuelta a casa se hace en los autobuses nocturnos Noctilien.
 faq:
   - q: ¿Cuándo es el concierto de EVNNE en París?
     a: Es el domingo 14 de febrero de 2027, día de San Valentín. El organizador publica la hora de apertura de puertas y la del espectáculo en su página oficial de venta de entradas.

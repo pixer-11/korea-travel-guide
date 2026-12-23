@@ -141,6 +141,9 @@ test('between two editions a yearly event has no year and no number', () => {
     ['en', 'Argentina Comic Con December 2026', 'Argentina Comic Con'],
     ['en', 'Sturgis Motorcycle Rally (86th Anniversary)', 'Sturgis Motorcycle Rally'],
     ['en', 'XXIII Torneo Internacional Gran Hotel Bali (Chess)', 'Torneo Internacional Gran Hotel Bali (Chess)'],
+    ['en', 'VII Elllobregat Open (Chess)', 'Elllobregat Open (Chess)'],
+    ['es', 'XXIII Torneo Internacional Gran Hotel Bali (ajedrez)', 'Torneo Internacional Gran Hotel Bali (ajedrez)'],
+    ['en', 'LIV Golf Hong Kong 2026', 'LIV Golf Hong Kong'],
     ['en', 'Babylon Soundgarden 2026 featuring Jack White, Wet Leg & The Kills', 'Babylon Soundgarden'],
     ['ko', '제73회 마카오 그랑프리', '마카오 그랑프리'],
     ['ko', "자카르타 '더 사운즈 프로젝트 Vol. 9'", "자카르타 '더 사운즈 프로젝트'"],
@@ -155,6 +158,12 @@ test('between two editions a yearly event has no year and no number', () => {
     ['zh', '韩国电竞联赛（KEL）2026总决赛·永恒轮回', '韩国电竞联赛（KEL）总决赛·永恒轮回'],
   ]) assert.equal(timelessName(name, lang), want, name);
   // Numbers that are the name.
-  for (const [lang, name] of [['en', '4th of July Fireworks'], ['en', '5th Avenue Easter Parade'], ['en', '808 Festival'], ['en', 'Smarang 10K'], ['en', 'Formula 1 Italian Grand Prix'], ['ko', '자야바르만 7세 축제'], ['ja', 'コミックマーケット108(夏コミ)'], ['zh', '劳力士戴托纳24小时耐力赛'], ['es', 'Gira del 25.º aniversario'.replace('25.º ', '')]]) assert.equal(timelessName(name, lang), name);
+  for (const [lang, name] of [['en', '4th of July Fireworks'], ['en', '5th Avenue Easter Parade'], ['en', '808 Festival'], ['en', 'LIV Golf Singapore Open'], ['en', 'VIXX Live in Seoul'], ['en', 'CIX Concert in Tokyo'], ['en', 'CL Live in Bangkok'], ['en', 'Smarang 10K'], ['en', 'Formula 1 Italian Grand Prix'], ['ko', '자야바르만 7세 축제'], ['ja', 'コミックマーケット108(夏コミ)'], ['zh', '劳力士戴托纳24小时耐力赛'], ['es', 'Gira del 25.º aniversario'.replace('25.º ', '')]]) assert.equal(timelessName(name, lang), name);
   assert.equal(timelessName('2026', 'en'), '2026');
+});
+
+test('축제에 나오는 가수 이름은 회차가 아니다', () => {
+  for (const s of ['VIXX at the Seoul Music Festival', 'CL at the Seoul Music Festival', 'CIX Live in Manila', 'LIV Golf Adelaide']) assert.equal(timelessName(s, 'en'), s);
+  assert.equal(timelessName('VII Elllobregat Open (Chess)', 'en'), 'Elllobregat Open (Chess)');
+  assert.equal(timelessName('XXIII Torneo Internacional Gran Hotel Bali (Chess)', 'en'), 'Torneo Internacional Gran Hotel Bali (Chess)');
 });

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gangneung-jumunjin-lighthouse
-srcHash: 'a8714b1c6bac'
+srcHash: '94f0eadf0cf8'
 title: 'Faro de Jumunjin (주문진등대): guía de viaje de Gangneung'
 description: El faro de Jumunjin (주문진등대) es una pequeña torre blanca construida en 1918 sobre una colina que domina el puerto de Jumunjin, en Gangneung, y su mejor momento de visita es al final de la tarde, cuando ofrece vistas de la puesta de sol sobre el mar del Este.
 quickAnswer: El faro de Jumunjin (주문진등대) es una pequeña torre blanca construida en 1918 sobre una colina que domina el puerto de Jumunjin, en Gangneung. Lo mejor es visitarlo al final de la tarde, cuando el atardecer ilumina el mar del Este. Conviene reservar entre 30 y 45 minutos para la colina y aprovechar para combinar la visita con el famoso mercado de pescado de Jumunjin y la playa donde se rodó "Goblin" (Dokkaebi), situada justo debajo. Subir es gratuito, el lugar tiene una valoración de 4.4 sobre 766 reseñas, y la forma más sencilla de llegar es en taxi o coche, ya que el transporte público hasta la colina es limitado.

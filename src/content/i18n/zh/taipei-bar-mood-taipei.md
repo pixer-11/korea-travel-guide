@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taipei-bar-mood-taipei
-srcHash: '44a990879afe'
+srcHash: '0ebba45b02e1'
 title: 台北吧沐（Bar Mood Taipei）旅行指南
 description: 台北鸡尾酒吧吧沐（Bar Mood Taipei）入选2026年亚洲50佳酒吧。这里的酒以台湾风味为根基，黄油洗金酒和菊花威士忌都是招牌。
 quickAnswer: 台北鸡尾酒吧吧沐（Bar Mood Taipei）入选2026年亚洲50佳酒吧。这里的酒以台湾风味为根基，黄油洗金酒和菊花威士忌都是招牌。建议提前订位。本文未能核实酒吧的地址、营业时间和订位规则，出发前请通过酒吧官方渠道确认最新信息。

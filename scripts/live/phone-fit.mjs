@@ -10,11 +10,14 @@
 // country card's month strip at every width where its layout changes.
 // Run: node scripts/live/phone-fit.mjs [base]
 import { launch, BASE, verdict, chosen, eventGuides } from './lib.mjs';
+import { monthSlug } from '../../src/lib/when-to-go.mjs';
 import { pastBy, wordsPastCell, creditCut, monthStripProblems } from '../lib/phone-fit.mjs';
 
+// This month's list is the one that holds two years at once, so its dates are the longest.
+const THIS_MONTH = `tools/when-to-go/italy/${monthSlug(new Date().getUTCMonth() + 1)}`;
 const PATHS = chosen(['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
   'continents/europe', 'posts/seoul-gyeongbokgung-palace', 'itinerary', 'itinerary/tokyo-3-days', 'events', 'events/japan', 'essentials', 'essentials/visa',
-  'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/when-to-go/japan/march', 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan',
+  'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/when-to-go/japan/march', THIS_MONTH, 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan',
   'my-trip', 'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul', ...eventGuides()]);
 const LANGS = ['', '/ko', '/ja', '/es', '/zh'];
 const PHONES = [360, 390];

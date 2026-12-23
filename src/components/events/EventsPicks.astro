@@ -113,6 +113,7 @@ const view = picks.map((p, i) => {
 )}
 
 <script>
+  import { one } from '../../i18n/one.mjs';
   // D-day from the reader's own date (the build's is a day stale by evening).
   const DAY = 86_400_000;
   const n = new Date();
@@ -125,7 +126,7 @@ const view = picks.map((p, i) => {
       const out = cardEl.querySelector('[data-dday]');
       if (!Number.isFinite(s) || !out || !S.d) continue;
       const left = s - today;
-      out.textContent = left <= 0 ? S.today : S.d.split('{n}').join(String(left));
+      out.textContent = left <= 0 ? S.today : one(S.d.split('{n}').join(String(left)), document.documentElement.lang);
     }
   }
 </script>

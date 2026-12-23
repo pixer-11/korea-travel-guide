@@ -1,4 +1,5 @@
 import type { Lang } from './ui';
+import { one } from './one.mjs';
 
 // The home page's v3 redesign strings (2026-10-04, from the owner's "Home v3"
 // mock-up), kept out of the 3,000-line ui.ts the way the country hub's are
@@ -322,6 +323,6 @@ export function homeT(lang: Lang) {
   return (key: HomeKey, vars: Record<string, string | number> = {}): string => {
     const table = (HOME_STRINGS[lang] ?? HOME_STRINGS.en) as Record<string, string>;
     const raw = table[key] ?? HOME_STRINGS.en[key];
-    return Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw);
+    return one(Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw), lang);
   };
 }

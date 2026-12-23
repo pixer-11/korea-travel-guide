@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: playa-del-carmen-xcaret-park
-srcHash: 'd4834b8b79b2'
+srcHash: '9037342bd276'
 title: 'Parque Xcaret: guía de viaje de Playa del Carmen (4.8★)'
 description: Junto a la costa, poco al sur de Playa del Carmen, se encuentra el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Con 4.8★ (118,472 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'Poco al sur de Playa del Carmen, en plena costa, está el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Abre todos los días de 8:30 AM a 10:00 PM y merece la jornada completa: llegue a la hora de apertura, recorra a nado los ríos subterráneos por la mañana y quédese al espectáculo de la noche. Compre la entrada por internet antes de ir y lleve únicamente protector solar biodegradable.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de Xcaret?
     a: El Parque Xcaret abre todos los días de 8:30 AM a 10:00 PM, sin ningún día de cierre semanal.
   - q: ¿Cuánto tiempo conviene dedicarle a Xcaret?
-    a: Lo ideal es reservarle el día entero. La mayoría de los visitantes llega a la hora de apertura y se queda hasta el espectáculo nocturno, *Xcaret México Espectacular*, que es el último gran evento de la jornada en el parque.
+    a: Lo ideal es reservarle el día entero. La mayoría de los visitantes llega a la hora de apertura y se queda hasta el espectáculo nocturno, Xcaret México Espectacular, que es el último gran evento de la jornada en el parque.
   - q: ¿Puedo llevar mi propio protector solar?
     a: Sí, siempre que sea biodegradable. El protector convencional está prohibido en los ríos y en la caleta de esnórquel porque daña el arrecife y los ecosistemas de agua dulce.
   - q: ¿Cómo evitar las aglomeraciones en Xcaret?

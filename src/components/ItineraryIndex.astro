@@ -281,6 +281,7 @@ const features = [
 
 <script>
   import { showReaderMonth } from '../lib/readerMonth';
+  import { one } from '../i18n/one.mjs';
   showReaderMonth();
   for (const root of document.querySelectorAll<HTMLElement>('[data-ixh]')) {
     const form = root.querySelector<HTMLFormElement>('[data-ixh-finder]')!;
@@ -311,7 +312,7 @@ const features = [
           showCourse(card, fits[0].dataset.course!);
         }
       }
-      go.textContent = (root.dataset.fshow || '').replace('{n}', String(courses));
+      go.textContent = one((root.dataset.fshow || '').replace('{n}', String(courses)), document.documentElement.lang);
       none.hidden = courses > 0;
     };
     form.addEventListener('change', apply);

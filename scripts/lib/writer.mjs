@@ -12,6 +12,7 @@ import { reflow } from '../../src/lib/paragraphs.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE } from '../../src/lib/ended-event-claims.mjs';
 import { upcomingPastTense, endedPresentTense, splitSentences } from './invented-outcomes.mjs';
 import { fixWeekdays } from './weekday-date.mjs';
+import { unstar } from './stray-asterisks.mjs';
 
 const MODEL = process.env.WRITER_MODEL || 'claude-opus-5-5';
 
@@ -501,8 +502,8 @@ export async function writeArticle({ apiKey, title, region, country, category, f
     return fixed;
   };
   return {
-    quickAnswer: day(out.quickAnswer ?? ''),
+    quickAnswer: unstar(day(out.quickAnswer ?? '')), // plain text on the page
     body: day(body),
-    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, a: day(x.a) } : x)) : [],
+    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, q: unstar(x.q), a: unstar(day(x.a)) } : x)) : [],
   };
 }

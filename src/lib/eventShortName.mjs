@@ -140,11 +140,14 @@ export function eventShortName(title, lang = 'en') {
 
 // What counts an edition: the year ("2026", "2025/26", "December 2026"), "73rd",
 // "제73회", "第73回", "第73届", "73.ª edición de", a leading "LXXIII", "Vol. 9".
-// "4th of July" and "5th Avenue" are names.
+// "4th of July" and "5th Avenue" are names, and so are LIV Golf, VIXX and CIX: a leading
+// Roman numeral counts an edition only in front of a festival, an open, a congress, two words
+// away at most ("VII Elllobregat Open"): "CL at the Seoul Music Festival" is the singer.
 const YEAR = String.raw`(?:19|20)\d\d`;
+const COUNTED = '[Oo]pen|[Tt]orneo|[Tt]ournament|[Ff]esti\\w+|[Ff]eria|[Ff]air|[Cc]ongres\\w*|[Cc]onferenc\\w+|[Ee]dici[oó]n|[Ee]dition|[Cc]oncurso|[Cc]ertamen|[Cc]ompetition|[Cc]hampionship\\w*|[Cc]ampeonato|[Tt]rofeo|[Tt]rophy|[Mm]emorial|[Mm]uestra|[Ss]al[oó]n|[Jj]ornadas|[Ee]ncuentro\\w*|[Mm]arat\\w+|[Cc]arrera|[Cc]ursa|[Rr]ally|[Bb]iennale|[Bb]ienal|[Gg]ames|[Jj]uegos';
 const EDITION = {
   // Last time's bill goes with it: "featuring Jack White, Wet Leg & The Kills".
-  en: [/\b\d{1,3}(?:st|nd|rd|th)(?! of\b| ave| str)(?:\s(?:annual|edition(?: of)?|anniversary))?/gi, /^[IVXLC]{2,}\s(?=\p{L})/u, /\bvol(?:ume|\.)?\s?\d+/gi, /\s(?:featuring|feat\.|ft\.)\s.*$/i],
+  en: [/\b\d{1,3}(?:st|nd|rd|th)(?! of\b| ave| str)(?:\s(?:annual|edition(?: of)?|anniversary))?/gi, new RegExp(`^(?!LIV Golf)(?=[IVXLC]{2,}\\s)C{0,3}(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\\s(?=(?:(?!(?:at|in|on|x|with|live|and|the)\\s)[\\p{L}\\p{N}&'’.-]+\\s){0,2}(?:${COUNTED})\\b)`, 'u'), /\bvol(?:ume|\.)?\s?\d+/gi, /\s(?:featuring|feat\.|ft\.)\s.*$/i],
   ko: [/제?\s?\d{1,3}회(?:째)?/g],
   ja: [/第\s?\d{1,3}回(?:目)?/g],
   es: [/\b\d{1,3}\.?\s?[ºª°]\s?(?:aniversario|edici[oó]n (?:del?|de la|de los)\b)?/gi],

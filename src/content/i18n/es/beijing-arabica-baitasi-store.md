@@ -18,7 +18,7 @@ faq:
     a: Se puede combinar con una visita al propio Templo de la Estupa Blanca y con un paseo por los callejones del hutong cercano, donde hay además otras tiendas de diseño independientes y cafeterías.
 ---
 
-No hay que esperar una carta amplia ; en todo el mundo, % Arabica mantiene una oferta sencilla, centrada en bebidas a base de espresso como los lattes. Los asientos también son escasos. Aquí el atractivo no está tanto en la variedad como en los tiempo que se pasa con una taza en la mano en ese patio, viendo cómo la luz recorre el ladrillo antiguo.
+No hay que esperar una carta amplia; en todo el mundo, % Arabica mantiene una oferta sencilla, centrada en bebidas a base de espresso como los lattes. Los asientos también son escasos. Aquí el atractivo no está tanto en la variedad como en los tiempo que se pasa con una taza en la mano en ese patio, viendo cómo la luz recorre el ladrillo antiguo.
 
 El barrio se huele antes de verse la cafetería: ladrillo templado por el carbón, polvo de los callejones del hutong y el aroma tenue de incienso que llega desde el patio del Templo de la Estupa Blanca, a pocos minutos a pie. Después se dobla una esquina y el ladrillo gris da paso a un logotipo blanco con el símbolo "%", vidrio y madera clara: la estética característica de % Arabica, instalada de forma casi chocante en uno de los barrios más antiguos que sobreviven en Pekín.
 

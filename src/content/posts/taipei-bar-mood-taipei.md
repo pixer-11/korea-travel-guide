@@ -1,5 +1,5 @@
 ---
-title: 'Bar Mood Taipei ( ): Travel Guide'
+title: 'Bar Mood Taipei: Travel Guide'
 description: Bar Mood Taipei (吧沐) is a cocktail bar in Taipei that was named among Asia's 50 Best Bars in 2026, known for drinks built on Taiwanese ingredients such as butter-washed gin and chrysanthemum whisky.
 country: Taiwan
 region: Taipei

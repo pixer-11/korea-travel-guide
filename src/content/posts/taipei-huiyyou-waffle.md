@@ -1,5 +1,5 @@
 ---
-title: 'Huiyyou Waffle ( ): Taipei Travel Guide'
+title: 'Huiyyou Waffle: Taipei Travel Guide'
 description: 'Huiyyou Waffle (輝葉屋) in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
 country: Taiwan
 region: Taipei

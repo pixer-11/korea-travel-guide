@@ -343,6 +343,7 @@ const clientData = JSON.stringify({
 </BaseLayout>
 
 <script>
+  import { one } from '../i18n/one.mjs';
   // Everything stays in this browser: the departure date, the destination and
   // the ticks go to localStorage (wrapped — private windows and blocked
   // storage throw), never to a server.
@@ -386,7 +387,7 @@ const clientData = JSON.stringify({
       destText.classList.toggle('is-empty', !state.dest);
       if (has) {
         const left = Math.round((t - todayUTC) / DAY);
-        countdown.textContent = left > 0 ? fill(u.countdown, 'n', left) : left === 0 ? u.countdownToday : u.countdownPast;
+        countdown.textContent = left > 0 ? one(fill(u.countdown, 'n', left), document.documentElement.lang) : left === 0 ? u.countdownToday : u.countdownPast;
       }
       countdown.hidden = !has;
       for (const stage of root.querySelectorAll<HTMLElement>('[data-ck-stage]')) {

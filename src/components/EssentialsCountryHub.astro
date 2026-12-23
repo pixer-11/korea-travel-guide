@@ -7,6 +7,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Newsletter from './Newsletter.astro';
 import PlanTrip from './PlanTrip.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
+import { one } from '../i18n/one.mjs';
 import { localizePlace } from '../i18n/places';
 import { withArticle } from '../i18n/country-article.mjs';
 import { climatePeriod, climateSource } from '../i18n/climateSource';
@@ -564,7 +565,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
                 <div class="ess-bigcities">
                   {topCities.slice(0, 3).map(([region, n], i) => (
                     <a class:list={['ess-bigcity', cityTone[i]]} href={localizePath(`/regions/${slugifyRegion(region)}`, lang)}>
-                      <small>{t('ess.guidesN').replace('{n}', String(n))}</small>
+                      <small>{one(t('ess.guidesN').replace('{n}', String(n)), lang)}</small>
                       <strong>{localizePlace(region, lang)}</strong>
                       <span>{t('ess.viewCity')} →</span>
                     </a>
@@ -573,7 +574,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
                 {topCities.length > 3 && (
                   <ul class="ess-cities">
                     {topCities.slice(3).map(([region, n]) => (
-                      <li><a href={localizePath(`/regions/${slugifyRegion(region)}`, lang)}><span>{localizePlace(region, lang)}</span><small>{t('ess.guidesN').replace('{n}', String(n))}</small></a></li>
+                      <li><a href={localizePath(`/regions/${slugifyRegion(region)}`, lang)}><span>{localizePlace(region, lang)}</span><small>{one(t('ess.guidesN').replace('{n}', String(n)), lang)}</small></a></li>
                     ))}
                   </ul>
                 )}

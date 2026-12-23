@@ -20,3 +20,11 @@ test('a bare plus code becomes empty, and non-strings become empty', () => {
   assert.equal(stripPlusCode(undefined), '');
   assert.equal(stripPlusCode(null), '');
 });
+
+test('가운데 낀 위치 코드를 빼고 쉼표를 바로잡는다', () => {
+  assert.equal(stripPlusCode('Gergeti,, MJ6G+7HC, Stepantsminda, Georgia'), 'Gergeti, Stepantsminda, Georgia');
+  assert.equal(stripPlusCode('Avenida da Praia, 5H36+M3J, Macao'), 'Avenida da Praia, Macao');
+  assert.equal(stripPlusCode('Hotel taj resorts ,Eastern gate of tajmahal'), 'Hotel taj resorts, Eastern gate of tajmahal');
+  assert.equal(stripPlusCode('Kompleks Pentadbiran,Bangunan Pavilion, Jalan Kebun Bunga'), 'Kompleks Pentadbiran, Bangunan Pavilion, Jalan Kebun Bunga');
+  for (const ok of ['Rua 1,5 km, Lisboa', '1-2-3 Ginza, Chuo City, Tokyo', '台北市信義區信義路五段7號']) assert.equal(stripPlusCode(ok), ok);
+});

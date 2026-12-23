@@ -49,7 +49,7 @@ The 83rd edition was set for September 2–12, 2026, with the Golden Lion compet
 
 ## Getting there
 
-The Lido is reached only by water. From Piazza San Marco or the train station (Venezia Santa Lucia), vaporetto lines run directly to Lido S.M.E.. The trip from San Marco takes roughly 15–20 minutes, longer from the station. For the festival, extra ACTV boat services and shuttle buses were planned to supplement the regular routes between the Lido waterfront and the festival venues; exact schedules differ from year to year.
+The Lido is reached only by water. From Piazza San Marco or the train station (Venezia Santa Lucia), vaporetto lines run directly to Lido S.M.E. The trip from San Marco takes roughly 15–20 minutes, longer from the station. For the festival, extra ACTV boat services and shuttle buses were planned to supplement the regular routes between the Lido waterfront and the festival venues; exact schedules differ from year to year.
 
 Once on the Lido, the festival hub, the Palazzo del Cinema and its Sala Grande, sits a short walk from the vaporetto stop, along with the Palazzo del Casinò and the Sala Darsena, the venues that were scheduled to host most competition screenings and premieres.
 

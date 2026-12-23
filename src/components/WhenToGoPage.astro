@@ -164,7 +164,7 @@ const guides = (data.eventPosts ?? []).map((p: any) => {
     name: known || !p.over ? name : timelessName(name, own ? lang : 'en'), region: p.region,
     href: own ? localizePath(`/posts/${p.id}/`, lang) : `/posts/${p.id}/`,
     at: !known ? Infinity : new Date(p.start).getUTCMonth() + 1 === data.month ? ms(p.start) : 1e14 + ms(p.end ?? p.start),
-    when: !known ? thisMonth : years.length > 1 ? fmtEventLong(p.start, p.end, localeCodes[lang]) : fmtEventRange(p.start, p.end, localeCodes[lang]),
+    when: !known ? thisMonth : years.length > 1 ? fmtEventLong(p.start, p.end, localeCodes[lang], false, 'short') : fmtEventRange(p.start, p.end, localeCodes[lang]),
   };
 });
 const seeds = data.events
@@ -285,7 +285,7 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
       <section class="card wtg-ev">
         <h2>{fill('wtg.events', { month: thisMonth })}</h2>
         {years.length === 1 && <p class="section-dek">{fill('wtg.eventsYear', { year: years[0] })}</p>}
-        <ul class:list={['wtg-list', { 'is-long': onThisMonth.length > 5 }]}>
+        <ul class:list={['wtg-list', { 'is-long': onThisMonth.length > 5, 'is-years': years.length > 1 }]}>
           {onThisMonth.map((e) => (
             <li>
               <span class="wtg-when">{e.when}</span>
@@ -446,12 +446,14 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
     padding: 0.16rem 0.6rem; font-variant-numeric: tabular-nums;
   }
   .wtg-ev { margin-top: 1rem; }
-  /* Wide enough for a run that crosses the year: "Nov 20 – Mar 14, 2027". */
-  .wtg-ev li { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: 0.1rem 0.9rem; }
+  /* Wide enough for a run that crosses the year, "Nov 20 – Mar 14, 2027", and where a
+     month holds two years, for both of them; past that it wraps, never over the name. */
+  .wtg-ev li { display: grid; grid-template-columns: 11.5rem minmax(0, 1fr); gap: 0.1rem 0.9rem; }
+  .wtg-ev .is-years li { grid-template-columns: 14rem minmax(0, 1fr); }
   @media (min-width: 56rem) { .wtg-ev ul.is-long { columns: 2; column-gap: 2.5rem; } .wtg-ev .is-long li { break-inside: avoid; } }
-  .wtg-when { color: var(--muted); font-size: 0.875rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .wtg-when { color: var(--muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
   .wtg-where { color: var(--muted); font-size: 0.875rem; } /* a space before it, not a margin: a margin indents the city when it wraps */
-  @media (max-width: 30rem) { .wtg-ev li { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 30rem) { .wtg-ev li, .wtg-ev .is-years li { grid-template-columns: minmax(0, 1fr); } }
   .section-more { margin: 0.9rem 0 0; font-size: 0.88rem; }
   .section-more a { color: var(--accent-text); font-weight: 600; text-decoration: none; }
   .section-more a:hover { text-decoration: underline; }

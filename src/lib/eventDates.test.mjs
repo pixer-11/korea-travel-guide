@@ -66,6 +66,9 @@ test('the long date keeps its day otherwise, and survives bad input', () => {
   // ja/zh: two long dates, never ICU's numeric 2026/10/03.
   // Said once: nobody writes 2026年10月3日至2026年10月4日.
   assert.equal(fmtEventLong('2026-10-03', '2026-10-04', 'ja'), '2026年10月3日～4日');
+  // The month page's date column: 317px of "27 de noviembre de 2026 – 6 de enero de 2027" ran over the name beside it (2026-12-24).
+  const short = (l) => fmtEventLong('2026-11-27', '2027-01-06', l, false, 'short').replace(/\s+/g, ' ');
+  assert.deepEqual(['en', 'es', 'ko', 'ja', 'zh-CN'].map(short), ['Nov 27, 2026 – Jan 6, 2027', '27 nov 2026 – 6 ene 2027', '2026년 11월 27일~2027년 1월 6일', '2026年11月27日～2027年1月6日', '2026年11月27日至2027年1月6日']);
   assert.equal(fmtEventLong('2026-10-03', '2026-10-04', 'zh-Hans'), '2026年10月3日至4日');
   assert.equal(fmtEventLong('2026-10-31', '2026-11-04', 'zh-Hans'), '2026年10月31日至11月4日');
   assert.equal(fmtEventLong('2026-12-30', '2027-01-04', 'ja'), '2026年12月30日～2027年1月4日');

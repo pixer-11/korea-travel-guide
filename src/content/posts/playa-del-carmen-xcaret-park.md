@@ -62,7 +62,7 @@ faq:
   - q: How long should I spend at Xcaret?
     a: >-
       Give it the whole day. Most visitors arrive at opening and stay through
-      the evening show, *Xcaret México Espectacular*, which is the park's last
+      the evening show, Xcaret México Espectacular, which is the park's last
       big event of the day.
   - q: Can I bring my own sunscreen?
     a: >-

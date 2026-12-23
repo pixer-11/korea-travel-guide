@@ -97,7 +97,8 @@ function badge(p: any, withMonth = false) {
   const raw = p.data.eventStartDate;
   const d = raw ? new Date(raw) : null;
   if (!d || Number.isNaN(d.getTime())) return null;
-  if (monthOnly(p)) return { top: '', day: monFmt.format(d) };
+  // Known only by its year: "Jan" was never announced. No badge, as in the upcoming list.
+  if (monthOnly(p)) return isWholeYear(p.data.eventStartDate, p.data.eventEndDate) ? null : { top: '', day: monFmt.format(d) };
   return { top: withMonth ? monFmt.format(d) : wdFmt.format(d), day: d.getUTCDate() };
 }
 
@@ -230,7 +231,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
         </div>
         {(
           <details class="ev-fold ev-fold--now" hidden={nowRest.length === 0}>
-            <summary><span class="ev-more-t" data-now-all>{e('allNow', { n: nowItems.length })}</span><span class="ev-less-t">{e('less')}</span></summary>
+            <summary><span class="ev-more-t" data-now-all>{nowItems.length === 1 ? nowLabel : e('allNow', { n: nowItems.length })}</span><span class="ev-less-t">{e('less')}</span></summary>
             <ul class="ev-rows">
               {/* Every event on now has a row, the four on cards hidden: the
                   script may have to show one when its card gives way, and

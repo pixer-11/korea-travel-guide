@@ -69,6 +69,10 @@ const countryLabel = localizePlace(country, lang);
 // missing from the middle. Falls back to no country link if we do not publish
 // that country as a destination, rather than linking a 404.
 const countrySlug = countriesData.countries.find((c: any) => c.name === country)?.slug ?? null;
+// Singapore, Hong Kong, Macau: the country is the city, and the trail read "Home · Singapore · Singapore" (2026-12-24).
+const parent = countryLabel === regionLabel
+  ? { name: t('nav.destinations'), path: localizePath('/destinations/', lang) }
+  : countrySlug ? { name: countryLabel, path: localizePath(`/destinations/${countrySlug}/`, lang) } : null;
 // A crawl path into the when-to-go cluster. 2026-09-18: its country hubs come
 // back from the URL inspector as "URL is unknown to Google" — the only links in
 // were the nav and one 263-link index — while these region hubs ARE crawled.
@@ -186,10 +190,8 @@ const jsonLd = {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: t('post.home'), item: siteHref(localizePath('/', lang), Astro.site) },
-        ...(countrySlug
-          ? [{ '@type': 'ListItem', position: 2, name: countryLabel, item: siteHref(localizePath(`/destinations/${countrySlug}/`, lang), Astro.site) }]
-          : []),
-        { '@type': 'ListItem', position: countrySlug ? 3 : 2, name: regionLabel, item: pageUrl },
+        ...(parent ? [{ '@type': 'ListItem', position: 2, name: parent.name, item: siteHref(parent.path, Astro.site) }] : []),
+        { '@type': 'ListItem', position: parent ? 3 : 2, name: regionLabel, item: pageUrl },
       ],
     },
     ...(posts.length
@@ -297,8 +299,8 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
           district this is before the reader parses anything else (owner, 2026-08-09). */}
       <nav class="crumbs" aria-label={t('a11y.breadcrumb')}>
         <a href={localizePath('/', lang)}>{t('post.home')}</a> <span aria-hidden="true">·</span>
-        {countrySlug && (
-          <><a href={localizePath(`/destinations/${countrySlug}/`, lang)}>{countryLabel}</a> <span aria-hidden="true">·</span></>
+        {parent && (
+          <><a href={parent.path}>{parent.name}</a> <span aria-hidden="true">·</span></>
         )}
         <span aria-current="page">{regionLabel}</span>
       </nav>

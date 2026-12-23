@@ -11,6 +11,7 @@ import { placeCoverUrl, tileSize } from '../lib/repImage';
 import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
 import ogMirror from '../../data/og-mirror.json';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
+import { one } from '../i18n/one.mjs';
 import { localizePlace } from '../i18n/places';
 import { localizeBlurb } from '../i18n/countryBlurbs';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
@@ -102,7 +103,7 @@ const ogPhoto = pickOgPhoto(posts.filter((p) => names.has(p.data.country ?? 'Sou
               <div class="country-body">
                 <h3>{localizePlace(c.name, lang)}</h3>
                 <p>{localizeBlurb(c.slug, c.blurb, lang)}</p>
-                <span class="country-meta">{t('home.guides').replace('{n}', String(c.count))} →</span>
+                <span class="country-meta">{one(t('home.guides').replace('{n}', String(c.count)), lang)} →</span>
               </div>
             </a>
           ) : (

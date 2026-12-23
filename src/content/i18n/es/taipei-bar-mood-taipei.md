@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-bar-mood-taipei
-srcHash: '44a990879afe'
+srcHash: '0ebba45b02e1'
 title: 'Bar Mood Taipei (吧沐): guía de viaje'
 description: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo.
 quickAnswer: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo. Conviene reservar con antelación. Antes de ir, compruebe en los canales oficiales del bar la dirección, el horario y la política de reservas vigentes, ya que ninguno de esos datos pudo confirmarse para esta guía.

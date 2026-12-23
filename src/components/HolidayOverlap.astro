@@ -165,7 +165,7 @@ const jsonLd = {
      bar, and one chip per country (flag, name, short holiday name). */
   .ho-peaks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
   .ho-peak { display: flex; flex-direction: column; gap: 0.55rem; padding: 1rem 1.05rem 1.05rem; border-radius: var(--r-md); background: var(--surface-2); border: 1px solid var(--line-soft); }
-  .ho-peak-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.6rem; }
+  .ho-peak-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.1rem 0.6rem; }
   .ho-peak-head time { font-weight: 800; font-size: 0.98rem; }
   .ho-peak-n { white-space: nowrap; color: var(--accent-text); font-weight: 700; font-size: 0.85rem; }
   .ho-peak-n strong { font-family: var(--font-display); font-size: 1.6rem; line-height: 1; }

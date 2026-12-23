@@ -13,7 +13,7 @@ gallery: []
 tags:
   - sokcho
   - local restaurant
-quickAnswer: 'For genuine local eating in Sokcho, head to Sokcho Jungang Market or the alleys around Daepo Port and Sokcho Beach, where small family-run restaurants specialize in the city''s signature dishes: ojingeo sundae (squid stuffed with rice and vegetables), *dak-galbi* and *makguksu* (buckwheat noodles), and fresh raw fish from the East Sea. Go at lunchtime on a weekday to avoid the worst of the tourist crowds, and expect no English menus at the most authentic spots — pointing at what locals are eating works fine.'
+quickAnswer: 'For genuine local eating in Sokcho, head to Sokcho Jungang Market or the alleys around Daepo Port and Sokcho Beach, where small family-run restaurants specialize in the city''s signature dishes: ojingeo sundae (squid stuffed with rice and vegetables), dak-galbi and makguksu (buckwheat noodles), and fresh raw fish from the East Sea. Go at lunchtime on a weekday to avoid the worst of the tourist crowds, and expect no English menus at the most authentic spots — pointing at what locals are eating works fine.'
 faq:
   - q: How do I get to Sokcho from Seoul without a car?
     a: Take an intercity or express bus from Dong Seoul Bus Terminal to Sokcho Express Bus Terminal; the ride takes about 2 to 2.5 hours depending on traffic and service type.

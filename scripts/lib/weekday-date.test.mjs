@@ -48,7 +48,7 @@ test('two sentences are not one date, and clock times are not days', () => {
 test('the part of the day between the two, and two dates followed by their two days (2026-12-24)', () => {
   assert.deepEqual(says('The 2027 edition is on Saturday night, January 24, 2027.', '2027-01-24'), ['Sunday']);
   assert.deepEqual(weekdayMismatches('It starts on Saturday night, January 23, 2027.', '2027-01-23'), []);
-  assert.deepEqual(says('The dates are January 29 to February 1, 2027, Thursday to Sunday.', '2027-01-29'), ['Friday']);
+  assert.deepEqual(says('The dates are January 29 to February 1, 2027, Thursday to Sunday.', '2027-01-29'), ['Friday', 'Monday']);
   assert.deepEqual(weekdayMismatches('The dates are January 29 to February 1, 2027, Friday to Monday.', '2027-01-29'), []);
   assert.deepEqual(weekdayMismatches('The dates are January 31 to February 6, a Sunday to a Saturday.', '2027-01-31'), []);
   assert.deepEqual(weekdayMismatches('It runs December 31, 2026 to January 2, 2027, Thursday to Saturday.', '2026-12-31'), []);
@@ -57,6 +57,30 @@ test('the part of the day between the two, and two dates followed by their two d
 test('two days for two dates are not a mismatch', () => {
   assert.deepEqual(weekdayMismatches('The dates are February 28 and March 1, 2027, a Sunday and a Monday.', '2027-02-28'), []);
   assert.deepEqual(weekdayMismatches('The dates are 12–13 December 2026, a Saturday and Sunday.', '2026-12-12'), []);
+});
+
+// Codex, 2026-12-24: only the first of the two was read, so the repair wrote
+// "Wednesday and Sunday, March 10 and 11".
+test('both ends of a range are read, and both or neither are put right', () => {
+  const two = { start: '2027-03-10', end: '2027-03-11' }; // a Wednesday and a Thursday
+  assert.deepEqual(says('Saturday and Sunday, March 10 and 11, 2027', two.start), ['Wednesday', 'Thursday']);
+  assert.equal(fixWeekdays('Saturday and Sunday, March 10 and 11, 2027', two), 'Wednesday and Thursday, March 10 and 11, 2027');
+  assert.equal(fixWeekdays('Wednesday and Sunday, March 10 and 11, 2027', two), 'Wednesday and Thursday, March 10 and 11, 2027');
+  assert.equal(fixWeekdays('It is on 10–11 March 2027, a Saturday and Sunday.', two), 'It is on 10–11 March 2027, a Wednesday and Thursday.');
+  assert.equal(fixWeekdays('It is on March 10 and 11, 2027, a Saturday and Sunday.', two), 'It is on March 10 and 11, 2027, a Wednesday and Thursday.');
+  const one = { start: '2027-03-10', end: '2027-03-10' }; // March 11 is not ours to vouch for
+  assert.equal(fixWeekdays('Saturday and Sunday, March 10 and 11, 2027', one), 'Saturday and Sunday, March 10 and 11, 2027');
+  const turn = { start: '2026-12-31', end: '2027-01-01' };
+  assert.equal(fixWeekdays('Friday and Saturday, December 31 and January 1, 2027', turn), 'Thursday and Friday, December 31 and January 1, 2027');
+  for (const ok of [
+    'Wednesday and Thursday, March 10 and 11, 2027',
+    'It runs 10 to 20 March 2027, Monday and Friday evenings only.',
+    'It runs March 10 to 20, 2027, Monday and Friday evenings only.',
+    'It runs 30 January to 2 February 2027 (Saturday to Tuesday).',
+    'Friday, Saturday and Sunday, March 12, 13 and 14, 2027',
+    'Open Tuesday to Sunday, March 10 at 10:00 for the first day.',
+    'The nights are 9, 10 and 11 March 2027 (Tuesday to Thursday).',
+  ]) assert.deepEqual(weekdayMismatches(ok, '2027-03-10'), [], ok);
 });
 
 test('fixWeekdays puts the confirmed days right and touches nothing else', () => {
@@ -75,4 +99,20 @@ test('fixWeekdays leaves a date the event is not confirmed for, right text and n
   for (const t of ['The Paris show is Thursday, March 3, 2027.', 'Friday, March 5, 2027 at 19:30', 'No date here.', '']) assert.equal(fixWeekdays(t, berlin), t);
   assert.equal(fixWeekdays('Thursday, March 5, 2027', {}), 'Thursday, March 5, 2027');
   assert.equal(fixWeekdays('Thursday, March 5, 2027'), 'Thursday, March 5, 2027');
+});
+
+test('개관 요일은 날짜의 요일이 아니다: 일주일 넘는 기간은 간격이 맞을 때만', () => {
+  const run = { start: '2027-03-10', end: '2027-03-20' };
+  for (const s of ['Open March 10 to 20, 2027, Monday to Friday only.', 'Monday to Friday, March 10 to 20, 2027.']) {
+    assert.equal(fixWeekdays(s, run), s);
+    assert.deepEqual(weekdayMismatches(s, run.start), []);
+  }
+  assert.equal(fixWeekdays('March 10 to 20, 2027 (Tuesday to Friday)', run), 'March 10 to 20, 2027 (Wednesday to Saturday)');
+});
+
+test('괄호 안 두 요일은 두 날짜의 것, 앞에 온 두 요일도 읽는다', () => {
+  const two = { start: '2027-03-10', end: '2027-03-11' };
+  assert.equal(fixWeekdays('March 10 to March 11, 2027 (Saturday to Sunday)', two), 'March 10 to March 11, 2027 (Wednesday to Thursday)');
+  assert.equal(fixWeekdays('Saturday and Sunday, 10 and 11 March 2027', two), 'Wednesday and Thursday, 10 and 11 March 2027');
+  assert.equal(fixWeekdays('March 11, 2027 (Saturday)', two), 'March 11, 2027 (Thursday)');
 });

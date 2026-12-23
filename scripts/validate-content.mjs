@@ -365,6 +365,9 @@ export function postProblems(p, { today = new Date().toISOString().slice(0, 10),
   if (new RegExp(String.raw`${CONNECTOR_HEAD}\s*:\s`, 'iu').test(p.title) || /[&@+\-–—/]\s*:\s/.test(p.title)) {
     issues.push(`BROKEN TITLE (dangling connector before ":"): ${p.f} — "${p.title}"`);
   }
+  // What a stripped local name leaves behind: "Kurarie ( ): Seoul Travel Guide". A band
+  // may write "the () pieces tour", so only brackets around a space.
+  if (/\(\s+\)|（\s*）|\[\s+\]/.test(p.title)) issues.push(`BROKEN TITLE (empty brackets): ${p.f} — "${p.title}"`);
 
   // A place.name that is really a leftover search-tag dump ("x / y restaurant / z vegan /")
   // renders in the fact box AND the schema. Length alone is NOT the signal:
