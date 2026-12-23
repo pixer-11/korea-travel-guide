@@ -8,7 +8,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { monthComfort, bestMonth } from './when-to-go.mjs';
+import { monthComfort, bestMonth, monthRuns } from './when-to-go.mjs';
 
 const FACTS = JSON.parse(readFileSync('data/country-facts.json', 'utf8'));
 const countries = FACTS.countries ?? FACTS;
@@ -120,18 +120,18 @@ test('열 벌점은 순위와 무관하다: 모든 달이 38°C 이상이어도 
 
 test('강수 폭이 작은 해에서는 비가 순위를 정하지 않는다', () => {
   // 기온은 같고 비만 0~20mm 로 다른 해. 옛 공식은 20mm 를 강수 축 전체(0.55)로
-  // 늘렸다; 이제 20mm 는 40mm 바닥 폭의 절반만큼만 점수를 올린다.
+  // 늘렸다; 이제 20mm 는 150mm 의 20/150 만큼만 점수를 올린다.
   const dry = Array.from({ length: 12 }, (_, i) => ({ m: i + 1, hi: 22, lo: 14, rain: i === 5 ? 20 : 0 }));
   const mc = monthComfort(dry);
   const gap = mc.find((x) => x.m === 6).score - mc.find((x) => x.m === 1).score;
-  assert.ok(Math.abs(gap - 0.55 * 0.5) < 1e-9, `20mm 가 만든 점수 차 ${gap}`);
+  assert.ok(Math.abs(gap - 0.55 * (20 / 150)) < 1e-9, `20mm 가 만든 점수 차 ${gap}`);
   // 같은 20mm 라도 비가 몇백 mm 오는 나라에선 비중이 그대로 작다 — 폭이 넓으면 손대지 않는다.
-  const wet = dry.map((x) => ({ ...x, rain: x.m === 6 ? 300 : 20 }));
+  const wet = dry.map((x) => ({ ...x, rain: x.m === 6 ? 200 : 20 }));
   const wetMc = monthComfort(wet);
   assert.ok(Math.abs(wetMc.find((x) => x.m === 6).score - wetMc.find((x) => x.m === 1).score - 0.55) < 1e-9, '몬순 폭은 전 비중');
 });
 
-test('역방향: 강수 폭 40mm 이상·최고 32°C 이하인 나라는 점수가 옛 공식 그대로다', () => {
+test('역방향: 강수 폭 150mm 이상·기온 폭 6도 이상·최고 32°C 이하인 나라는, 춥거나 폭우인 달이 아니면 점수가 옛 공식 그대로다', () => {
   const old = (climate) => {
     const rains = climate.map((c) => c.rain);
     const dist = climate.map((c) => Math.abs(c.hi - 22));
@@ -147,27 +147,33 @@ test('역방향: 강수 폭 40mm 이상·최고 32°C 이하인 나라는 점수
     const c = f.climate;
     if (!Array.isArray(c) || c.length !== 12) continue;
     const rains = c.map((x) => x.rain);
-    if (Math.max(...rains) - Math.min(...rains) < 40 || Math.max(...c.map((x) => x.hi)) > 32) continue;
+    const away = c.map((x) => Math.abs(x.hi - 22));
+    if (Math.max(...rains) - Math.min(...rains) < 150 || Math.max(...away) - Math.min(...away) < 6 || Math.max(...c.map((x) => x.hi)) > 32) continue;
     n++;
     const now = monthComfort(c).map((x) => x.score);
-    old(c).forEach((s, i) => assert.ok(Math.abs(s - now[i]) < 1e-9, `${name} ${i + 1}월: ${s} → ${now[i]}`));
+    old(c).forEach((s, i) => assert.ok(Math.abs(s - now[i]) < 1e-9 || c[i].hi < 12 || c[i].rain > 200, `${name} ${i + 1}월: ${s} → ${now[i]}`));
   }
-  // 한국·일본·유럽 등이 여기 들어와야 이 테스트가 뭔가를 지킨다.
-  assert.ok(n >= 8, `옛 공식과 비교한 나라가 ${n}개뿐이다`);
+  // 한국·일본·중국 등 비철이 뚜렷한 나라가 여기 들어와야 이 테스트가 뭔가를 지킨다.
+  assert.ok(n >= 5, `옛 공식과 비교한 나라가 ${n}개뿐이다`);
 });
 
-test('열 벌점: 32°C 까지는 0, 그 위로 1°C 마다 정확히 0.08', () => {
+test('벌점: 32°C 위로 1°C 마다 0.08, 12°C 아래로 1°C 마다 0.03, 한 달 200mm 위로 10mm 마다 0.02', () => {
   // 22°C 에서 같은 거리(10°C, 12°C)인 추운 달과 더운 달을 짝지어, 기온 순위 몫은
-  // 같고 열 벌점만 다르게 만든다. 비는 열두 달 같다.
+  // 같고 열 벌점만 다르게 만든다. 비는 열두 달 같다. 훨씬 추운 달을 하나 넣어
+  // 점수가 상한 1에 닿지 않게 한다(닿으면 벌점이 안 보인다).
   const year = (cold, hot) => Array.from({ length: 12 }, (_, i) => ({
-    m: i + 1, hi: i === 0 ? cold : i === 6 ? hot : 22, lo: 10, rain: 50,
+    m: i + 1, hi: i === 0 ? cold : i === 6 ? hot : i === 1 ? -18 : 22, lo: -20, rain: 50,
   }));
   const at = (cold, hot) => {
     const mc = monthComfort(year(cold, hot));
     return mc[6].score - mc[0].score;
   };
-  assert.ok(Math.abs(at(12, 32)) < 1e-9, '32°C 는 벌점 없음');
-  assert.ok(Math.abs(at(10, 34) - 0.16) < 1e-9, `34°C 는 +0.16 이어야 한다: ${at(10, 34)}`);
+  assert.ok(Math.abs(at(12, 32)) < 1e-9, '12°C 와 32°C 는 벌점 없음');
+  assert.ok(Math.abs(at(10, 34) - (0.16 - 0.06)) < 1e-9, `34°C 는 +0.16, 10°C 는 +0.06 이어야 한다: ${at(10, 34)}`);
+  // 비가 순위를 정하는 해에서 가장 비 많은 달: 순위 몫 0.55 에 상한을 넘은 만큼만 더한다.
+  const wettest = (mm) => monthComfort(Array.from({ length: 12 }, (_, i) => ({ m: i + 1, hi: 22, lo: 14, rain: i === 5 ? mm : 0 })))[5].score;
+  assert.ok(Math.abs(wettest(200) - 0.55) < 1e-9, `200mm 는 벌점 없음: ${wettest(200)}`);
+  assert.ok(Math.abs(wettest(250) - 0.65) < 1e-9, `250mm 는 +0.1 이어야 한다: ${wettest(250)}`);
 });
 
 test('열두 달 강수가 똑같으면 비는 점수에 0을 보탠다 (옛 공식은 일괄 0.5)', () => {
@@ -175,7 +181,58 @@ test('열두 달 강수가 똑같으면 비는 점수에 0을 보탠다 (옛 공
   // 지금 country-facts 에는 이런 나라가 없다; 일부러 바꾼 동작이라 여기 박아 둔다.
   const flat = Array.from({ length: 12 }, (_, i) => ({ m: i + 1, hi: 22, lo: 14, rain: 200 }));
   const mc = monthComfort(flat);
-  assert.ok(mc.every((x) => Math.abs(x.score - 0.225) < 1e-9 && x.band === 'good'), mc.map((x) => x.score).join(','));
+  assert.ok(mc.every((x) => x.score === 0 && x.band === 'good'), mc.map((x) => x.score).join(','));
+});
+
+// 2026-12-24: 비가 일 년 내내 고른 도시에서 비가 순위를 정해 버렸다. 뉴욕은 달마다 81~117mm 인데
+// 10월이 1월과 같은 등급, 12월보다 겨우 나은 달로 나왔다. 관측소 자료의 도시들로 잰다.
+const STATIONS = JSON.parse(readFileSync('data/climate-stations.json', 'utf8')).stations;
+const city = (country, lat, lng) => {
+  const s = [...STATIONS[country]].sort((a, b) => Math.hypot(a.lat - lat, a.lng - lng) - Math.hypot(b.lat - lat, b.lng - lng))[0];
+  return Object.fromEntries(monthComfort(s.m.map(([hi, lo, rain], i) => ({ m: i + 1, hi: Math.round(hi), lo: Math.round(lo), rain: Math.round(rain) }))).map((x) => [x.m, x.band]));
+};
+test('비가 고른 도시는 기온으로 가린다: 뉴욕·런던·파리·베를린·시카고', () => {
+  for (const [name, b, good, poor] of [
+    ['뉴욕', city('United States', 40.78, -73.97), [5, 9, 10], [1, 2, 12]],
+    ['런던', city('United Kingdom', 51.48, -0.45), [6, 7, 8, 9], [1, 2, 12]],
+    ['파리', city('France', 48.82, 2.34), [5, 6, 9], [1, 2, 12]],
+    ['베를린', city('Germany', 52.47, 13.4), [5, 6, 8, 9], [1, 2, 12]],
+    ['시카고', city('United States', 41.96, -87.93), [6, 9], [1, 2, 12]],
+  ]) {
+    assert.ok(good.every((m) => ok(b[m])), `${name} 좋아야 할 달: ${good.map((m) => m + b[m])}`);
+    assert.ok(poor.every((m) => bad(b[m])), `${name} 나빠야 할 달: ${poor.map((m) => m + b[m])}`);
+  }
+});
+test('해마다 가장 나은 달은 있다: 도쿄는 4·5·11월, 하지만 모든 달이 더우면 없다', () => {
+  const tokyo = city('Japan', 35.69, 139.75);
+  assert.deepEqual(Object.keys(tokyo).filter((m) => tokyo[m] === 'good').map(Number), [4, 5, 11]);
+  let n = 0;
+  for (const [name, f] of Object.entries(countries)) {
+    if (!Array.isArray(f.climate) || f.climate.length !== 12) continue;
+    n++;
+    assert.ok(monthComfort(f.climate).some((x) => x.band === 'good'), `${name}: 가기 좋은 달이 하나도 없다`);
+  }
+  assert.ok(n >= 30);
+  // 인도 코치는 가장 나은 달도 33도다.
+  assert.ok(Object.values(city('India', 9.95, 76.27)).every((b) => b !== 'good'));
+});
+test('추위와 폭우는 순위와 무관하게 깎인다: 하얼빈의 마른 3월, 알리산의 403mm', () => {
+  const harbin = city('China', 45.75, 126.63), alishan = city('Taiwan', 23.51, 120.81), kuantan = city('Malaysia', 3.78, 103.21);
+  for (const m of [1, 2, 3, 12]) assert.ok(harbin[m] !== 'good' && harbin[m] !== 'fine', `하얼빈 ${m}월: ${harbin[m]}`);
+  assert.ok(harbin[5] === 'good' && harbin[9] === 'good');
+  assert.notEqual(alishan[9], 'good');
+  assert.notEqual(kuantan[1], 'good');
+});
+test('달 묶음: 해를 넘기면 이어서, 떨어져 있으면 따로', () => {
+  assert.deepEqual(monthRuns([1, 2, 3, 11, 12]), [[11, 3]]);
+  assert.deepEqual(monthRuns([4, 5, 10]), [[4, 5], [10, 10]]);
+  assert.deepEqual(monthRuns([]), []);
+  assert.deepEqual(monthRuns([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]), [[1, 12]]);
+});
+test('기온이 고른 도시는 비로 가린다: 싱가포르의 1도 차이는 계절이 아니다', () => {
+  const b = bandOf('Singapore');
+  assert.ok(ok(b[2]) && ok(b[3]) && ok(b[7]), `2·3·7월: ${b[2]}/${b[3]}/${b[7]}`);
+  assert.ok(!['good'].includes(b[12]), `비가 제일 많은 12월: ${b[12]}`);
 });
 
 // 2026-10-05: 2월 한국 페이지가 이미 지난 2026 설날(2/16~18)과 2027 대체휴일(2/9)을

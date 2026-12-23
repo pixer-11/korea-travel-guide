@@ -21,7 +21,7 @@ Every "best time to visit" chart on this site comes from **forecasts built from 
 
 ## Climate and "when to go" tables
 
-Monthly temperature and rainfall figures are calculated from **ten full years of archived weather data** (NASA POWER, NASA's meteorological reanalysis archive), taken at the coordinates of a real venue in the city we cover most in each country. Each page says which city its figures describe. Public-holiday tables come from national holiday calendars and are updated twice a year to cover the current year and the next.
+Monthly temperature and rainfall figures are **long-term averages measured at weather stations** and published by the World Meteorological Organization, Taiwan's Central Weather Administration and the Japan Meteorological Agency. Most cover 1991–2020; where the source names no years, we call them long-term. A guide quotes a station within 30 km of its city and at a similar height. Cities without one get no figures, and neither do sights far from that station or well above it. Country pages use one of the cities we cover most and name it, with a table of others to compare. We round the numbers, and calling a month easy or hard is our own reading of them, not the weather services'. Public-holiday tables come from national holiday calendars and are updated twice a year to cover the current year and the next.
 
 ## Itineraries
 

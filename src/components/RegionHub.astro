@@ -12,11 +12,15 @@ import StickyBook from './StickyBook.astro';
 import Emoji from './Emoji.astro';
 import { slugifyRegion } from '../lib/slug';
 import { buildDayTrips } from '../lib/dayTrips';
-import { eligibleCountries } from '../lib/when-to-go.mjs';
+import { eligibleCountries, monthComfort } from '../lib/when-to-go.mjs';
+import { cityClimate } from '../lib/city-climate';
+import CityYears from './CityYears.astro';
 import countryFactsData from '../../data/country-facts.json';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
 import { getRegionInfo } from '../i18n/regions';
+import { climateCredit } from '../i18n/climateSource';
+import { monthSpan } from '../i18n/monthSpan';
 import { buildRoundups } from '../lib/roundups.mjs';
 import { pickOgPhoto, heroWidth } from '../lib/ogPhoto.mjs';
 import { cityHeroForDay, anyEventHero } from '../lib/dest-hub.mjs';
@@ -73,6 +77,11 @@ const wtgCountryHref = (countrySlug && eligibleCountries(countryFactsData).inclu
   : null;
 
 const info = getRegionInfo(region, lang);
+
+// When to come, from the city's own weather station: the answer among the facts at
+// the top, the year it comes from further down. No station, neither (2026-12-24).
+const wx = await cityClimate(country, region);
+const easyMonths = wx ? monthSpan((monthComfort(wx.months) ?? []).filter((x: any) => x.band === 'good').map((x: any) => x.m), lang) : '';
 
 // Itinerary flywheel (task 8): surface a matching itinerary prominently at the
 // top of the hub. City/day-count/stop-count are all read from the itinerary
@@ -348,10 +357,11 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
       {/* Same rule as the FAQ above: a labelled row whose value is blank or the
           literal "정보 없음" is worse than no row. Omit the row, and the box
           entirely when neither fact is usable. */}
-      {info && (usableAnswer(info.getting) || usableAnswer(info.days)) && (
+      {(easyMonths || usableAnswer(info?.getting) || usableAnswer(info?.days)) && (
         <div class="region-facts">
-          {usableAnswer(info.getting) && <div><span class="k">{t('region.gettingThere')}</span><span class="v">{info.getting}</span></div>}
-          {usableAnswer(info.days) && <div><span class="k">{t('region.howLong')}</span><span class="v">{info.days}</span></div>}
+          {easyMonths && <div><span class="k">{t('wtg.bestMonths')}</span><span class="v"><a href="#year">{easyMonths}</a></span></div>}
+          {usableAnswer(info?.getting) && <div><span class="k">{t('region.gettingThere')}</span><span class="v">{info!.getting}</span></div>}
+          {usableAnswer(info?.days) && <div><span class="k">{t('region.howLong')}</span><span class="v">{info!.days}</span></div>}
         </div>
       )}
 
@@ -437,6 +447,13 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
           {groups.length === 0 && <Tours city={region} country={country} />}
           <Hotels city={region} country={country} />
           <PlanTrip city={region} country={country} />
+          {wx && (
+            <section class="rh-year" id="year">
+              <h2>{t('wtg.bestTimeCard').replace('{country}', localizePlace(wx.region, lang))}</h2>
+              <CityYears cities={[wx]} lang={lang} names={false} legend />
+              <p class="rh-year-src">{t('wtg.high')}, °C. {climateCredit(wx, lang, (x) => localizePlace(x, lang))}</p>
+            </section>
+          )}
           {wtgCountryHref && (
             <p class="region-wtg-link"><a href={wtgCountryHref}>{t('wtg.countryGuideLink').replace('{country}', countryLabel)} →</a></p>
           )}
@@ -468,6 +485,10 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
 </BaseLayout>
 
 <style>
+  .region-facts a { text-decoration: underline; text-underline-offset: 3px; }
+  .rh-year { margin: 2.75rem 0 0; scroll-margin-top: 5rem; }
+  .rh-year h2 { font-size: clamp(1.4rem, 2.6vw, 1.75rem); margin-bottom: 1rem; }
+  .rh-year-src { margin: .7rem 0 0; font-size: .8125rem; color: var(--muted); }
   .rh-ended { margin-top: 1.4rem; border-top: 1px solid var(--line); }
   .rh-ended summary { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.7rem 0; font-weight: 650; color: var(--ink-soft); cursor: pointer; }
   .rh-ended summary span { font-weight: 500; color: var(--muted); }

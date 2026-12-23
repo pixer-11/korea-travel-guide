@@ -89,7 +89,7 @@ async function main() {
     already_settled: [
       'Retitling / rewriting titles or meta descriptions for CTR: CLOSED 2026-09-21 as unmeasurable (6-post pilot never recrawled). Do not propose title/meta changes.',
       'Related-post blocks (nearby posts in the same city + destination hub link) are automatic on every post. Do not propose adding internal links between posts of one city.',
-      'when-to-go month pages already link all 12 months of their country; climate data is a fixed multi-year average (NASA POWER), so a "refresh" changes nothing.',
+      'when-to-go month pages already link all 12 months of their country; climate data is a fixed long-term average from weather stations, so a "refresh" changes nothing.',
       'Google Business Profiles belong to the venues, not to us. Never propose editing one.',
       'incheon-wolmi-theme-park is about the theme park, not Wolmido Pier; retitling it to "pier" would be false.',
       'The public crowd API (/api/crowd.json) was withdrawn 2026-09-26 at BestTime\'s request. Never propose promoting it.',

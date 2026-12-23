@@ -42,6 +42,9 @@ import { eunNeun } from '../lib/ko-particle.mjs';
 import { formatHourRanges, localizeOpeningLine } from '../lib/hours.mjs';
 import { eligibleCountries, monthSlug as wtgMonthSlug, bestMonth } from '../lib/when-to-go.mjs';
 import countryFactsData from '../../data/country-facts.json';
+import { guideClimate } from '../lib/city-climate';
+import { snowy } from '../lib/climate-stations.mjs';
+import { climateCredit } from '../i18n/climateSource';
 import { tileMosaic, zoomFor, TILE_ATTRIBUTION } from '../lib/osmTile.mjs';
 import { stripPlusCode } from '../lib/address.mjs';
 import { linkMentions } from '../lib/body-links.mjs';
@@ -196,37 +199,39 @@ const wtgCountryLabel = wtgCountryHref
   ? t('wtg.countryGuideLink').replace('{country}', localizePlace(country, lang))
   : null;
 // 사이드바 "언제 갈까" 카드(2026-09-28, 픽서님: 글자 링크 한 줄이라 눈에 안 띄었다).
-// 이번 달 실제 평균값과 가장 수월한 달을 카드에 바로 보여 준다. 기후 기록은 나라가
-// 아니라 한 도시의 것이라(when-to-go.mjs monthComfort 주석) 도시 이름을 함께 싣는다.
-// "이번 달"은 빌드한 날의 달 — 사이트는 매일 빌드되므로 달이 바뀌면 다음 날 따라온다.
+// 이번 달 실제 평균값과 가장 수월한 달을 카드에 바로 보여 준다. "이번 달"은 빌드한
+// 날의 달 — 사이트는 매일 빌드되므로 달이 바뀌면 다음 날 따라온다.
+// 2026-12-24: 값은 그 도시 관측소의 것이다(lib/city-climate). 그전에는 나라마다 한 도시의
+// 값을 모든 글에 실어, 뉴욕 글이 뉴올리언스의 기온을 보여 줬다. 관측소가 없는 도시(약 15%)와
+// 관측소에서 멀거나 훨씬 높은 명소는 카드 대신 글자 링크만 남는다. 다가오는 행사에는 행사가 열리는 달의 값을 싣는다.
+const wx = await guideClimate(country, d.region, post.id, d.place);
 const wtgCard = (() => {
-  if (!wtgCountryHref) return null;
-  const facts = (countryFactsData as any).countries?.[country];
-  const climate = facts?.climate;
-  if (!Array.isArray(climate) || climate.length !== 12) return null;
-  const m = buildToday().getUTCMonth() + 1;
-  const now = climate.find((c: any) => c.m === m);
-  const best = bestMonth(climate);
-  if (!now || !best) return null;
+  if (!wx || !eligibleCountries(countryFactsData).includes(country)) return null;
+  const isEvent = d.category === 'event';
+  if (isEvent && (!d.eventStartDate || isEventPast(d))) return null;
   const monthName = (mm: number) => new Date(Date.UTC(2026, mm - 1, 15)).toLocaleDateString(localeCodes[lang], { month: 'long', timeZone: 'UTC' });
-  // The build's month and the next: the sidebar shows the reader's
-  // (lib/readerMonth — the build still says last month early on the 1st).
+  // Days with rain say more than millimetres; a few services count only the latter.
+  const wetDays = wx.months.every((c) => c.days != null);
+  const month = (key: string, mm: number, nowLabel: string) => {
+    const c = wx.months[mm - 1];
+    return { key, nowLabel, nowHref: localizePath(`/tools/when-to-go/${countrySlug}/${wtgMonthSlug(mm)}/`, lang), hi: c.hi, lo: c.lo, wet: wetDays ? t('wtg.wetDays').replace('{n}', String(c.days)) : `${c.rain} mm`, wetLabel: t(!wetDays ? 'wtg.rain' : snowy(c) ? 'wtg.wetSnow' : 'wtg.wet') };
+  };
+  const cityName = localizePlace(wx.region, lang);
   const buildD = buildToday();
-  const variants = [buildD, prevMonthUTC(buildD), nextMonthUTC(buildD)].map((d) => {
-    const mm = d.getUTCMonth() + 1;
-    const c = climate.find((x: any) => x.m === mm);
-    return c ? { key: monthKeyUTC(d), nowLabel: ps('ps.wtgNow').replace('{month}', monthName(mm)), nowHref: localizePath(`/tools/when-to-go/${countrySlug}/${wtgMonthSlug(mm)}/`, lang), hi: c.hi, lo: c.lo, rain: c.rain } : null;
-  }).filter((v): v is NonNullable<typeof v> => !!v);
+  const labels = { hiLabel: ps('ps.wtgHi'), loLabel: ps('ps.wtgLo'), credit: climateCredit(wx, lang, (x) => localizePlace(x, lang)), cta: ps('ps.wtgCta').replace('{country}', localizePlace(country, lang)) };
+  if (isEvent) {
+    const start = new Date(d.eventStartDate!);
+    const mm = (start > buildD ? start : buildD).getUTCMonth() + 1;
+    return { ...labels, title: t('wtg.weather').replace('{month}', monthName(mm)), variants: [month('', mm, ps('ps.wtgCityNow').replace('{city}', cityName))], best: null };
+  }
+  const best = bestMonth(wx.months);
   return {
-    title: t('wtg.bestTimeCard').replace('{country}', localizePlace(country, lang)),
-    variants,
-    nowLabel: ps('ps.wtgNow').replace('{month}', monthName(m)),
-    nowHref: localizePath(`/tools/when-to-go/${countrySlug}/${wtgMonthSlug(m)}/`, lang),
-    hi: now.hi, lo: now.lo, rain: now.rain,
-    hiLabel: t('wtg.high'), loLabel: t('wtg.low'), rainLabel: t('wtg.rain'),
-    best: ps('ps.wtgBest').replace('{month}', monthName(best.m)),
-    city: ps('ps.wtgCity').replace('{city}', localizePlace(facts.climateCity ?? country, lang)),
-    cta: ps('ps.wtgCta'),
+    ...labels,
+    title: t('wtg.bestTimeCard').replace('{country}', cityName),
+    // The build's month and its neighbours: the sidebar shows the reader's
+    // (lib/readerMonth — the build still says last month early on the 1st).
+    variants: [buildD, prevMonthUTC(buildD), nextMonthUTC(buildD)].map((day) => month(monthKeyUTC(day), day.getUTCMonth() + 1, ps('ps.wtgNow').replace('{month}', monthName(day.getUTCMonth() + 1)))),
+    best: best && ps('ps.wtgBest').replace('{month}', monthName(best.m)),
   };
 })();
 // The finished-event CTA is a different block with its own buttons, so it needs
@@ -1044,7 +1049,7 @@ const saveExtra = tripExtra(post);
       gettingThereId={gettingThereId}
       tocItems={showToc ? tocItems : []}
       affiliate={sideAffiliate}
-      wtgHref={wtgCountryHref}
+      wtgHref={wtgCountryHref ?? wtgPastEventHref}
       wtgLabel={wtgCountryLabel}
       wtgCard={wtgCard}
     >

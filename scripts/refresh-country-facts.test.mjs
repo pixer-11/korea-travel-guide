@@ -2,7 +2,7 @@
 // 다른 좌표를 시도하는 길도, 거절하는 길도 없었다. 네트워크 없이 그 두 길을 잰다.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pickClimate } from './refresh-country-facts.mjs';
+import { pickClimate, stationClimate } from './refresh-country-facts.mjs';
 
 const mk = (his, los) => his.map((hi, i) => ({ m: i + 1, hi, lo: los[i], rain: 100 }));
 const SEA = mk([19, 19, 21, 24, 27, 29, 30, 30, 30, 28, 24, 20],
@@ -52,4 +52,17 @@ test('1순위가 멀쩡하면 거기서 멈춘다 (역방향)', async () => {
   ], async () => { n += 1; return LAND; });
   assert.equal(r.pt.city, 'Hong Kong');
   assert.equal(n, 1);
+});
+
+test('관측소가 있는 도시면 모델 대신 그 관측소의 값을 쓴다', () => {
+  const row = (hi) => Array.from({ length: 12 }, () => [hi, hi - 8, 50, 5]);
+  const stations = { cities: { 'X|Hill': 1500, 'X|Coast': 5, 'X|Village': 5 }, stations: { X: [{ n: 'Valley', src: 'wmo', lat: 10, lng: 10, el: 100, p: [1991, 2020], m: row(30) }, { n: 'Harbour', src: 'wwis', lat: 12, lng: 12, el: 3, m: row(27) }] } };
+  const at = (city, lat, lng, n) => Array.from({ length: n }, () => ({ city, lat, lng }));
+  // 글이 제일 많은 도시가 관측소보다 1,400m 높으면 다음 도시로 간다.
+  const r = stationClimate('X', [...at('Hill', 10.1, 10.1, 10), ...at('Coast', 12, 12.1, 7), ...at('Village', 10, 10, 2)], stations);
+  assert.equal(r.pt.city, 'Coast');
+  assert.deepEqual([r.source, r.period, r.months[0].hi, r.months[0].days], ['wwis', null, 27, 5]);
+  // 글이 훨씬 적은 마을까지 내려가지는 않는다.
+  assert.equal(stationClimate('X', [...at('Hill', 10.1, 10.1, 10), ...at('Village', 10, 10, 2)], stations), null);
+  assert.equal(stationClimate('Y', at('Hill', 10, 10, 3), stations), null);
 });

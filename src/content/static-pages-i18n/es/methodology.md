@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: methodology
-srcHash: '6158eb09d34e'
+srcHash: '9003aefa764e'
 metaTitle: Cómo funcionan nuestros datos — Metodología
 metaDescription: De dónde provienen los gráficos de afluencia, los horarios de apertura, las valoraciones y las tablas climáticas de Wander Atlas, con qué frecuencia los verificamos y cómo citarlos.
 eyebrow: Metodología
@@ -24,7 +24,7 @@ Cada gráfico de "mejor momento para visitar" en este sitio proviene de **previs
 
 ## Tablas de clima y "cuándo ir"
 
-Las cifras mensuales de temperatura y precipitaciones se calculan a partir de **diez años completos de datos meteorológicos archivados** (NASA POWER, el archivo de reanálisis meteorológico de la NASA), tomadas en las coordenadas de un lugar real en la ciudad que más cubrimos en cada país. Cada página indica qué ciudad describen sus cifras. Las tablas de días festivos nacionales provienen de calendarios oficiales de festividades y se actualizan dos veces al año para cubrir el año en curso y el siguiente.
+Las cifras mensuales de temperatura y lluvia son **medias a largo plazo medidas en estaciones meteorológicas** y publicadas por la Organización Meteorológica Mundial, la Administración Central de Meteorología de Taiwán y la Agencia Meteorológica de Japón. La mayoría abarca 1991-2020; si la fuente no indica los años, decimos que son a largo plazo. Cada guía cita una estación a menos de 30 km de su ciudad y a una altitud parecida. Las ciudades sin estación no llevan cifras, y tampoco los lugares alejados de ella o situados mucho más arriba. Las páginas de país usan una de las ciudades que más cubrimos, la nombran y la comparan con otras en una tabla. Redondeamos los números, y decir que un mes es cómodo o duro es una lectura nuestra, no de los servicios meteorológicos. Las tablas de días festivos nacionales provienen de calendarios oficiales de festividades y se actualizan dos veces al año para cubrir el año en curso y el siguiente.
 
 ## Itinerarios
 

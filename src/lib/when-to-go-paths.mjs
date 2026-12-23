@@ -61,12 +61,11 @@ export async function whenToGoCountries() {
         slug: slugOf.get(country) ?? country,
         venues: posts.filter((p) => (p.data.country ?? 'South Korea') === country).length,
         // The index colours each month from these. The CITY travels with them
-        // on purpose: the record for "China" is Guangzhou and for the United
-        // States is New Orleans, so a row showing the colours without naming
+        // on purpose: the record for the United States is New York's, so a row showing the colours without naming
         // the city would be a claim about a country this data cannot make.
         climate: facts.climate ?? null,
         climateCity: facts.climateCity ?? null,
-        climateYears: facts.climateYears ?? null,
+        climateSource: facts.climateSource ?? null,
       };
     })
     .sort((a, b) => b.venues - a.venues || a.country.localeCompare(b.country));

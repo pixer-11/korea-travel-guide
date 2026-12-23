@@ -19,6 +19,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 
 const FACTS = 'data/country-facts.json';
+const STATIONS = 'data/climate-stations.json';
 
 // 위도 |lat| 별로 기대되는 연교차(가장 더운 달 최고 − 가장 추운 달 최고).
 // 넉넉하게 잡았다 — 잡으려는 것은 "미묘하게 다름"이 아니라 "계절이 통째로 없다"다.
@@ -104,11 +105,24 @@ if (isCli) {
   for (const n of names) {
     const c = countries[n];
     if (!c?.climate) continue;
-    issues.push(...climateIssues(n, c.climate, lats[n] == null ? null : Math.abs(lats[n])));
+    // 위도로 재는 것은 모델 격자뿐이다. 관측소 값은 실제로 잰 것이라 계절이 옅어도 사실이다
+    // (칸쿤은 1월과 8월의 최고기온이 6도 차이다).
+    const grid = !c.climateSource || c.climateSource === 'nasa';
+    issues.push(...climateIssues(n, c.climate, grid && lats[n] != null ? Math.abs(lats[n]) : null));
+    if (!c.climateSource) issues.push(`${n}: 누가 잰 값인지(climateSource) 적혀 있지 않다`);
+  }
+  // 도시마다 쓰는 관측소 자료(2026-12-24). 파일이 비면 글 옆의 날씨 카드가 조용히 전부 사라진다.
+  const byCountry = existsSync(STATIONS) ? JSON.parse(readFileSync(STATIONS, 'utf8')).stations ?? {} : {};
+  const bare = names.filter((n) => !byCountry[n]?.length);
+  if (bare.length) issues.push(`관측소가 하나도 없는 나라: ${bare.join(', ')} — node scripts/refresh-climate-stations.mjs 를 돌릴 것`);
+  let measured = 0;
+  for (const list of Object.values(byCountry)) for (const s of list) {
+    measured++;
+    issues.push(...climateIssues(s.n, s.m.map(([hi, lo, rain], i) => ({ m: i + 1, hi, lo, rain })), null));
   }
   // 좌표를 모르면 계절 검사를 못 한다 = 볼 것을 못 본 것이다. 통과를 보고하지 않는다.
   const withLat = Object.keys(lats).length;
-  console.log(`🌡️  ${names.length}개국 기후 수치 검사 (기준 좌표 아는 나라 ${withLat}곳)`);
+  console.log(`🌡️  ${names.length}개국 기후 수치 검사 (기준 좌표 아는 나라 ${withLat}곳) · 관측소 ${measured}곳`);
   if (!withLat) {
     console.log('CLIMATE-CHECK: 어느 나라도 climateLat 을 갖고 있지 않다 — 계절 검사를 한 번도 못 했다. refresh-country-facts 를 새 판으로 한 번 돌릴 것.');
     process.exit(1);

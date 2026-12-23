@@ -11,6 +11,10 @@ import { holidayLabel } from '../i18n/holidays';
 import { MONTHS, monthSlug, monthComfort } from '../lib/when-to-go.mjs';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
 import { isIndexableMonthPage, monthPageSignals } from '../lib/thin-page-policy.mjs';
+import { countryCities } from '../lib/city-climate';
+import { snowy } from '../lib/climate-stations.mjs';
+import { climatePeriod, climateSource, climateSources, climatePeriods } from '../i18n/climateSource';
+import { slugifyRegion } from '../lib/slug';
 
 // One country × month page. Every sentence is assembled from measured values —
 // climate normals, holiday dates, our own foot-traffic records — so these build
@@ -121,6 +125,13 @@ const BAND_KEY: Record<string, string> = {
   good: 'wtg.idxGood', fine: 'wtg.idxFine', fair: 'wtg.idxFair', harsh: 'wtg.idxHarsh',
 };
 const bandLabel = here ? t(BAND_KEY[here.band] as any) : null;
+
+// The same month in the country's other cities: February is ski season in Sapporo
+// and shirt sleeves in Naha, and the figures above are Tokyo's (2026-12-24).
+const cities = (await countryCities(data.country)).map((c) => ({
+  ...c, now: c.months[data.month - 1], band: monthComfort(c.months)?.find((x: any) => x.m === data.month)?.band as string,
+}));
+const wetDays = cities.every((c) => c.now.days != null);
 
 // "When to Go" without the trailing promise, for the crumb. Every language
 // writes the title as "<name><colon><promise>"; if one ever stops, the whole
@@ -267,6 +278,26 @@ const namesItsRegion = (label: string, region?: string | null) => {
       </div>
     </div>
 
+    {cities.length > 1 && (
+      <section class="card wtg-cities">
+        <h2>{fill('wtg.cityMonth', { month: thisMonth })}</h2>
+        <p class="section-dek">{fill('wtg.cityMonthDek', { month: thisMonth, source: climateSources(cities.map((c) => c.source), lang), period: climatePeriods(cities.map((c) => ({ name: localizePlace(c.region, lang), period: c.period })), lang) })}</p>
+        <table>
+          <thead><tr><th scope="col">{t('wtg.city')}</th><th scope="col">{t('wtg.hiLo')}</th><th scope="col" class:list={{ 'cm-mm': wetDays }}>{t('wtg.rain')}</th>{wetDays && <th scope="col">{t(cities.some((c) => snowy(c.now)) ? 'wtg.wetSnow' : 'wtg.wet')}</th>}</tr></thead>
+          <tbody>
+            {cities.map((c) => (
+              <tr>
+                <th scope="row"><a href={localizePath(`/regions/${slugifyRegion(c.region)}/`, lang)}>{localizePlace(c.region, lang)}</a><span class={`cm-pill b-${c.band}`}>{t(BAND_KEY[c.band] as any)}</span></th>
+                <td>{c.now.hi}° / {c.now.lo}°</td>
+                <td class:list={{ 'cm-mm': wetDays }}>{c.now.rain}mm</td>
+                {wetDays && <td>{fill('wtg.wetDays', { n: c.now.days! })}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    )}
+
     {/* Both onward doors and the save-this-page box in one block at the end,
         instead of the email box sitting mid-sentence inside the weather section
         and the two exits trailing off as bare paragraphs.
@@ -286,7 +317,8 @@ const namesItsRegion = (label: string, region?: string | null) => {
 
     <p class="disclosure">{fill('wtg.source', {
       city: localizePlace(data.climateCity ?? countryLabel, lang),
-      years: data.climateYears ?? 10,
+      period: climatePeriod(data.climatePeriod, lang),
+      source: climateSource(data.climateSource, lang),
     })}</p>
   </article>
 
@@ -366,6 +398,20 @@ const namesItsRegion = (label: string, region?: string | null) => {
   .b-none  { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
 
   .wtg-read { margin: 1rem 0 0; color: var(--ink-soft); font-size: 0.92rem; }
+
+  .wtg-cities { margin-top: 1rem; }
+  .wtg-cities table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .wtg-cities th, .wtg-cities td { padding: 0.55rem 0 0.55rem 0.8rem; text-align: right; border-bottom: 1px solid var(--line-soft); }
+  .wtg-cities td { white-space: nowrap; }
+  .wtg-cities th:first-child { padding-left: 0; text-align: left; }
+  .wtg-cities tbody tr:last-child > * { border-bottom: 0; }
+  .wtg-cities thead th { font-size: 0.8125rem; font-weight: 600; color: var(--muted); vertical-align: bottom; }
+  .wtg-cities a { color: var(--ink); text-decoration: none; font-weight: 700; margin-right: 0.7rem; }
+  .wtg-cities a:hover { text-decoration: underline; }
+  /* A phone keeps the wet days and drops the millimetres. */
+  @media (max-width: 40rem) { .wtg-cities .cm-mm { display: none; } }
+  @media (max-width: 30rem) { .wtg-cities th:not(:first-child), .wtg-cities td { padding-left: 0.5rem; } .wtg-cities td { font-size: 0.9375rem; } }
+  .cm-pill { display: inline-block; padding: 0.1rem 0.55rem; border-radius: 999px; font-size: 0.8125rem; font-weight: 600; white-space: nowrap; }
 
   .wtg-list { list-style: none; margin: 0; padding: 0; }
   .wtg-list li { display: flex; gap: 0.7rem; align-items: baseline;

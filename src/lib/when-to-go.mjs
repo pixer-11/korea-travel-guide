@@ -1,6 +1,6 @@
 // "Is March a good time for Japan?" answered from data the site already holds:
-// Ten-year climate normals from NASA POWER, public holidays, and the venues we
-// have published. Nothing here is generated prose — every claim is a computed
+// the official averages of one city's weather station, public holidays, and the
+// venues we have published. Nothing here is generated prose — every claim is a computed
 // fact, so these pages can be built unattended without anyone checking them.
 //
 // The unit of the page is COUNTRY × MONTH rather than city × month, because
@@ -141,7 +141,8 @@ export function whenToGo(country, month, { countryFacts, events = [], posts = []
     climate,
     // Named on the page so the provenance line is checkable.
     climateCity: facts.climateCity ?? null,
-    climateYears: facts.climateYears ?? null,
+    climateSource: facts.climateSource ?? null,
+    climatePeriod: facts.climatePeriod ?? null,
     holidays,
     events: monthEvents,
     eventPosts,
@@ -170,48 +171,58 @@ export function whenToGo(country, month, { countryFacts, events = [], posts = []
  * Rain carries slightly more weight than temperature: a wet month is felt every
  * day of a trip, a warm one is planned around.
  *
- * Two absolute guards on top of the ranking, added 2026-10-05 after the desert
+ * Three absolute guards on top of the ranking, the first two added 2026-10-05 after the desert
  * countries came out backwards. Dubai's whole year spans 1-25mm of rain, yet
  * stretched to 0..1 that 24mm decided the answer, and September (38C, 1mm) was
  * ranked the UAE's third easiest month while the city's real season, Nov-Mar,
  * sat behind it; Uzbekistan listed August at 37C.
- *   - Rain is ranked against a spread of at least RAIN_SPREAD_FLOOR mm, so a
- *     year whose wettest and driest months differ by less than that cannot let
- *     rain dominate. Every monsoon and temperate country spans more than 40mm
- *     and is untouched; today only the UAE (24mm) is damped.
+ *   - Rain carries its full weight only where the wettest and driest months
+ *     differ by RAIN_FULL_MM. Less than that and the difference goes to
+ *     temperature. The first guard was a floor of 40mm, enough for Dubai and not
+ *     for New York: 81 to 117mm a month, and October came out no better than
+ *     January. In the same way temperature needs a spread of TEMP_FULL_C before
+ *     it counts in full: in Singapore 31C against 32C is not a season. Held
+ *     against the months 57 cities are known for, the order is right for 91% of
+ *     pairs instead of 84%, and no monsoon city moved (2026-12-24).
  *   - Each degree of average high above HEAT_LIMIT adds HEAT_PER_DEGREE no
  *     matter how the month ranks, so a 38C month is never "easy" just because
  *     its neighbours are 40C. This also marks the tropical hot season (Bangkok
  *     and Saigon at 37-38C in Mar-Apr) as harsh, which is the honest answer;
  *     their Nov-Feb dry season, at 30-33C, is barely touched.
+ *   - The same for cold and for sheer rain (2026-12-24). Harbin's dry March came
+ *     out easy at 2C, and Alishan's September at 403mm because August has 813.
+ *     A high under COLD_LIMIT and rain past WET_LIMIT_MM now count against a
+ *     month wherever it ranks. Against the 57 cities: 92% of pairs in order.
  *
- * NOT a claim about a whole country. The climate record is one city — China is
- * Guangzhou, the United States is New Orleans — so anything rendering this must
- * name that city beside it.
+ * NOT a claim about a whole country. The climate record is one city's (the United
+ * States is New York), so anything rendering this must name that city beside it.
  */
-const RAIN_SPREAD_FLOOR = 40; // mm between the wettest and driest month
+const RAIN_FULL_MM = 150; // mm between the wettest and driest month
+const TEMP_FULL_C = 6; // C between the months nearest to and furthest from 22C
 const HEAT_LIMIT = 32; // C, average daily high
 const HEAT_PER_DEGREE = 0.08;
+const COLD_LIMIT = 12; // C, average daily high
+const COLD_PER_DEGREE = 0.03;
+const WET_LIMIT_MM = 200; // mm in one month
+const WET_PER_MM = 0.002;
 
 export function monthComfort(climate) {
   if (!Array.isArray(climate) || climate.length !== 12) return null;
   const rains = climate.map((c) => c.rain);
   const his = climate.map((c) => c.hi);
   const yearRain = rains.reduce((a, b) => a + b, 0) || 1;
-  const rainMin = Math.min(...rains);
-  const rainSpread = Math.max(Math.max(...rains) - rainMin, RAIN_SPREAD_FLOOR);
   // Distance from 22C, the middle of what most people walk around in happily.
   const dist = his.map((h) => Math.abs(h - 22));
-  const span = (arr, v) => {
-    const min = Math.min(...arr);
-    const max = Math.max(...arr);
-    return max === min ? 0.5 : (v - min) / (max - min);
-  };
-  return climate.map((c, i) => {
-    const rainPart = (c.rain - rainMin) / rainSpread;
-    const heat = Math.max(0, c.hi - HEAT_LIMIT) * HEAT_PER_DEGREE;
+  const spread = (arr) => Math.max(...arr) - Math.min(...arr);
+  const place = (arr, v) => (spread(arr) ? (v - Math.min(...arr)) / spread(arr) : 0);
+  const rainWeight = 0.55 * Math.min(1, spread(rains) / RAIN_FULL_MM);
+  const heatWeight = (1 - rainWeight) * Math.min(1, spread(dist) / TEMP_FULL_C);
+  const extreme = (c) => Math.max(0, c.hi - HEAT_LIMIT) * HEAT_PER_DEGREE
+    + Math.max(0, COLD_LIMIT - c.hi) * COLD_PER_DEGREE
+    + Math.max(0, c.rain - WET_LIMIT_MM) * WET_PER_MM;
+  const months = climate.map((c, i) => {
     // Capped at 1: pages draw bar heights from 1 - score.
-    const score = Math.min(1, rainPart * 0.55 + span(dist, dist[i]) * 0.45 + heat);
+    const score = Math.min(1, rainWeight * place(rains, c.rain) + heatWeight * place(dist, dist[i]) + extreme(c));
     return {
       m: c.m,
       hi: c.hi,
@@ -219,11 +230,28 @@ export function monthComfort(climate) {
       rain: c.rain,
       share: Math.round((c.rain / yearRain) * 100),
       score,
-      // Four bands because that is as fine as this evidence gets. A country
-      // whose year barely varies (Singapore) lands almost everything in the
-      // middle two, which is the honest answer for Singapore.
-      band: score <= 0.28 ? 'good' : score <= 0.5 ? 'fine' : score <= 0.72 ? 'fair' : 'harsh',
     };
+  });
+  // Every year has a best month, and the ones a hair behind it are as good: rain
+  // spread over Tokyo's year left it without one good month, April and May
+  // included. Not where even the best month is too hot, cold or wet (2026-12-24).
+  const best = months.reduce((a, b) => (b.score < a.score ? b : a));
+  const good = extreme(best) > 0 ? 0.28 : Math.max(0.28, best.score + 0.06);
+  // Four bands because that is as fine as this evidence gets.
+  return months.map((x) => ({ ...x, band: x.score <= good ? 'good' : x.score <= 0.5 ? 'fine' : x.score <= 0.72 ? 'fair' : 'harsh' }));
+}
+
+/**
+ * The easiest months as runs, across New Year where they join: [1,2,3,11,12] is
+ * one run from November to March. [[start, end], …]
+ */
+export function monthRuns(months) {
+  const has = new Set(months);
+  if (has.size === 12) return [[1, 12]];
+  return MONTHS.filter((m) => has.has(m) && !has.has(m === 1 ? 12 : m - 1)).map((start) => {
+    let end = start;
+    while (has.has((end % 12) + 1)) end = (end % 12) + 1;
+    return [start, end];
   });
 }
 

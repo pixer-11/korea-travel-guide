@@ -7,6 +7,7 @@ import Newsletter from './Newsletter.astro';
 import PlanTrip from './PlanTrip.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { climatePeriod, climateSource } from '../i18n/climateSource';
 import { holidayParts } from '../i18n/holidays';
 import { slugifyRegion } from '../lib/slug';
 import countryFacts from '../../data/country-facts.json';
@@ -313,7 +314,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
             {climate.length === 12 && (
               <section id="ess-climate" class="ess-sec">
                 <h2>{t('ess.climateTitle')}</h2>
-                <p class="ess-sec-dek">{t('ess.climateBasis').replace('{city}', localizePlace(facts.climateCity ?? countryLabel, lang)).replace('{n}', String(facts.climateYears ?? 10))}</p>
+                <p class="ess-sec-dek">{t('ess.climateBasis').replace('{city}', localizePlace(facts.climateCity ?? countryLabel, lang)).replace('{period}', climatePeriod(facts.climatePeriod, lang)).replace('{source}', climateSource(facts.climateSource, lang))}</p>
                 <p class="ess-legend">
                   <span><i class="dot temp"></i>{t('ess.legendTemp')}</span>
                   <span><i class="dot rain"></i>{t('ess.legendRain')}</span>

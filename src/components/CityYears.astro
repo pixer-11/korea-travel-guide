@@ -1,0 +1,96 @@
+---
+// One city per row, its twelve months ranked inside that city's own year in the
+// tool's four colours. A country has one record of its own, one city's, and it
+// cannot tell Sapporo from Naha; these rows can (2026-12-24). The country page
+// shows its most-covered cities, a city's own page one row without the name.
+import { monthComfort } from '../lib/when-to-go.mjs';
+import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
+import { localizePlace } from '../i18n/places';
+import { monthSpan } from '../i18n/monthSpan';
+import { slugifyRegion } from '../lib/slug';
+import type { CityClimate } from '../lib/city-climate';
+
+interface Props { cities: CityClimate[]; lang: Lang; names?: boolean; legend?: boolean }
+const { cities, lang, names = true, legend = false } = Astro.props;
+const t = useTranslations(lang);
+const month = (m: number, style: 'long' | 'short' | 'narrow') =>
+  new Intl.DateTimeFormat(localeCodes[lang], { month: style, timeZone: 'UTC' }).format(new Date(Date.UTC(2026, m - 1, 15)));
+// Twelve cells leave 22px each on a phone: a letter where months have one, else the number.
+const tiny = (m: number) => (lang === 'en' || lang === 'es' ? month(m, 'narrow') : String(m));
+const VERDICT: Record<string, string> = { good: t('wtg.idxGood'), fine: t('wtg.idxFine'), fair: t('wtg.idxFair'), harsh: t('wtg.idxHarsh') };
+const rows = cities.map((c) => {
+  const year: any[] = monthComfort(c.months) ?? [];
+  return { ...c, year, easy: monthSpan(year.filter((x) => x.band === 'good').map((x) => x.m), lang) };
+});
+---
+
+<table class:list={['cy', { 'cy--one': !names }]}>
+  <thead>
+    <tr>
+      {names && <td></td>}
+      {rows[0].year.map((x) => <th scope="col">{month(x.m, 'short')}</th>)}
+    </tr>
+  </thead>
+  <tbody>
+    {rows.map((c) => (
+      <tr>
+        {names && (
+          <th scope="row">
+            <a href={localizePath(`/regions/${slugifyRegion(c.region)}/`, lang)}>{localizePlace(c.region, lang)}</a>
+            <small>{c.easy}</small>
+          </th>
+        )}
+        {c.year.map((x) => (
+          <td class={`b-${x.band}`} title={`${month(x.m, 'long')} · ${VERDICT[x.band]}`}><span class="cy-m" aria-hidden="true">{tiny(x.m)}</span><span class="cy-full">{month(x.m, 'long')} </span>{x.hi}<span class="sr-only"> {VERDICT[x.band]}</span></td>
+        ))}
+      </tr>
+    ))}
+  </tbody>
+</table>
+{legend && (
+  <ul class="cy-legend">
+    {Object.entries(VERDICT).map(([band, label]) => <li><span class={`b-${band}`} aria-hidden="true"></span>{label}</li>)}
+  </ul>
+)}
+
+<style>
+  .cy { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 3px; font-variant-numeric: tabular-nums; }
+  .cy thead td, .cy tbody th { width: 9.5rem; }
+  .cy thead th { padding: 0 0 .2rem; font-size: .8125rem; font-weight: 600; color: var(--muted); text-align: center; }
+  .cy tbody th { padding: .3rem .6rem .3rem 0; text-align: left; font-weight: 700; line-height: 1.25; }
+  .cy tbody th a { color: var(--ink); text-decoration: none; }
+  .cy tbody th a:hover { text-decoration: underline; }
+  .cy small { display: block; margin-top: .1rem; font-size: .8125rem; font-weight: 500; color: var(--ink-soft); }
+  .cy tbody td { height: 2.6rem; padding: 0; border-radius: 7px; text-align: center; font-size: .9rem; font-weight: 600; }
+  .cy-m, .cy-full { display: none; }
+  .cy-legend { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: .8rem 0 0; padding: 0; font-size: .8125rem; color: var(--ink-soft); }
+  .cy-legend li { display: flex; align-items: center; gap: .4rem; }
+  .cy-legend span { width: .85rem; height: .85rem; border-radius: 4px; }
+
+  /* The four colours of WhenToGoIndex.astro, light and dark: keep them the same. */
+  .b-good  { background: #8fa06a; color: #1d2812; }
+  .b-fine  { background: #dfe8ce; color: #45573a; }
+  .b-fair  { background: #efab80; color: #63300f; }
+  .b-harsh { background: #7b451d; color: #f6e7d7; }
+  @media (prefers-color-scheme: dark) {
+    .b-good  { background: #5f7340; color: #f0f6e2; }
+    .b-fine  { background: #3f4a35; color: #d3e0c1; }
+    .b-fair  { background: #b4763f; color: #2a1608; }
+    .b-harsh { background: #8c3f16; color: #ffe6d5; }
+  }
+
+  /* A phone gives the whole width to the months: the city stands above its row and
+     every cell names its own month. */
+  @media (max-width: 47.99rem) {
+    .cy, .cy tbody { display: block; }
+    .cy thead { display: none; }
+    .cy tr { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; margin-bottom: 1rem; }
+    .cy tr:last-child { margin-bottom: 0; }
+    .cy tbody th { grid-column: 1 / -1; display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; width: auto; padding: 0 0 .25rem; }
+    .cy small { margin: 0; text-align: right; }
+    .cy tbody td { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 2.75rem; border-radius: 5px; font-size: .8125rem; line-height: 1.25; }
+    .cy-m { display: block; font-weight: 500; }
+    /* The header row is gone here; J is January, June and July. */
+    .cy-full { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  }
+</style>

@@ -248,13 +248,12 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 .wtgc-now-k { display: block; margin-bottom: 0.35rem; font-size: 0.8125rem; font-weight: 700; color: var(--pine); }
 /* Equal thirds, but the last never narrower than its word: "Precipitación" ran 3.6px past it. */
 .wtgc-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(min-content, 1fr); gap: 0.3rem; }
-.wtgc-stats span { display: grid; gap: 0.05rem; }
+.wtgc-stats span { display: grid; align-content: start; gap: 0.05rem; }
 .wtgc-stats b { font-size: 1.15rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
-.wtgc-stats b i { font-style: normal; font-size: 0.8125rem; font-weight: 600; margin-left: 1px; }
 .wtgc-stats small { font-size: 0.8125rem; color: var(--muted); }
 .wtgc-best { margin: 0.6rem 0 0.7rem; font-size: 0.86rem; font-weight: 600; color: var(--ink-soft); }
 .wtgc-cta {
-  display: flex; justify-content: center; padding: 0.55rem 0.8rem; border-radius: var(--r-pill);
+  display: flex; justify-content: center; margin-top: 0.7rem; padding: 0.55rem 0.8rem; border-radius: var(--r-pill);
   background: var(--pine); color: #fff; font-weight: 650; font-size: 0.86rem; text-decoration: none; text-align: center;
 }
 .wtgc-cta:hover { background: color-mix(in srgb, var(--pine) 85%, #000); color: #fff; }
@@ -322,7 +321,7 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 @media (max-width: 760px) {
   .pcrowd-row-days, .pcrowd-axis, .pcrowd-cell-k, .pcrowd-cell-v b, .pcrowd-legend, .pcrowd-note,
   .side-h, .side-status-note, .side-k, .side-toc a::before, .side-card-k, .side-card-note,
-  .wtgc-now-k, .wtgc-stats b i, .wtgc-stats small, .wtgc-city { font-size: 0.8125rem; }
+  .wtgc-now-k, .wtgc-stats small, .wtgc-city { font-size: 0.8125rem; }
   /* Tap targets, 20-22px tall until 11-08. */
   .pcrowd-foot .pcrowd-more { display: inline-block; padding-block: 0.2rem; }
   .post-byline a { padding-block: 0.15rem; }

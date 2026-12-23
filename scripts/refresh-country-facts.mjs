@@ -2,8 +2,10 @@
 // ─────────────────────────────────────────────────────────────
 //  COUNTRY FACTS — monthly climate + public holidays per country.
 //  Free, keyless sources:
-//   • NASA POWER archive (10 complete years, averaged to monthly hi/lo/rain,
-//     sampled at the country's most-covered CITY — see coordsByCountry)
+//   • the official averages of the weather station at the country's most-covered
+//     CITY (data/climate-stations.json, written by refresh-climate-stations.mjs)
+//   • only where no station stands: NASA POWER, ten complete years averaged to
+//     monthly hi/lo/rain at that city — see pickClimate
 //   • public holidays from the MIT-licensed `holidays` package, via
 //     scripts/lib/holidays-export.py (this year + next). It replaced Nager.Date
 //     on 2026-09-24: Nager's terms require sponsorship for commercial use and
@@ -15,6 +17,7 @@
 //  working with zero extra setup (posts appear → facts appear).
 //  Output: data/country-facts.json, rendered on /essentials/<country>.
 //  Usage: node scripts/refresh-country-facts.mjs   (monthly cron + manual)
+//         --climate leaves the holidays as they are
 // ─────────────────────────────────────────────────────────────
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
@@ -22,6 +25,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import matter from 'gray-matter';
 import { climateIssues } from './check-climate-plausible.mjs';
+import { cityPoint, stationFor, stationMonths } from '../src/lib/climate-stations.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -51,6 +55,7 @@ const median = (a) => { const s = [...a].sort((x, y) => x - y); return s[Math.fl
 async function coordsByCountry() {
   const dir = join(ROOT, 'src', 'content', 'posts');
   const map = {};
+  const all = {};
   for (const f of (await readdir(dir)).filter((f) => f.endsWith('.md'))) {
     try {
       const { data } = matter(await readFile(join(dir, f), 'utf8'));
@@ -59,6 +64,7 @@ async function coordsByCountry() {
       // 32 Korean posts carry no `country` field and were being skipped entirely,
       // so South Korea's climate came from barely half its venues.
       const country = data.country ?? 'South Korea';
+      all[`${country}|${data.region}`] = (all[`${country}|${data.region}`] ?? 0) + 1;
       if (typeof place?.lat !== 'number' || typeof place?.lng !== 'number') continue;
       const region = data.region || country;
       (map[country] ??= new Map());
@@ -71,12 +77,33 @@ async function coordsByCountry() {
   return Object.fromEntries(
     Object.entries(map)
       .map(([country, regions]) => [country, [...regions.entries()]
-        .sort((a, b) => b[1].n - a[1].n || a[0].localeCompare(b[0]))
+        // London, York and Brighton had 13 places each and the alphabet chose Brighton:
+        // among equals, the city with more guides of every kind (2026-12-24).
+        .sort((a, b) => b[1].n - a[1].n || (all[`${country}|${b[0]}`] ?? 0) - (all[`${country}|${a[0]}`] ?? 0) || a[0].localeCompare(b[0]))
         // Every venue, not just the region's first: its first may sit in a sea
         // cell while another venue of the same city is on land. The region's
         // first venue still leads, so a country that passes today keeps its point.
-        .flatMap(([city, r]) => r.pts.map((pt) => ({ ...pt, city })))])
+        .flatMap(([city, r]) => r.pts.map((pt) => ({ ...pt, city, guides: all[`${country}|${city}`] ?? 0 })))])
   );
+}
+
+// A station's own averages beat a model's cell wherever a station stands: against them
+// the cells read Almaty 10C too cold in July and Saigon 4C too hot in April (2026-12-24).
+// The city we cover most, a mapped place counting three times an event, among those with
+// nearly as many mapped places as the first: Lyon had one more than Paris and spoke for France, Hobart
+// for Australia. Not on events alone, or Milan's concerts would speak for Italy.
+const ENOUGH = 0.65;
+export function stationClimate(country, candidates, stations) {
+  const cities = new Map();
+  for (const pt of candidates) (cities.get(pt.city) ?? cities.set(pt.city, []).get(pt.city)).push(pt);
+  const most = Math.max(0, ...[...cities.values()].map((l) => l.length));
+  const ranked = [...cities].filter(([, pts]) => pts.length >= most * ENOUGH)
+    .sort((a, b) => 2 * b[1].length + (b[1][0].guides ?? 0) - 2 * a[1].length - (a[1][0].guides ?? 0));
+  for (const [city, pts] of ranked) {
+    const hit = stationFor(stations, { country, region: city, point: cityPoint(pts) });
+    if (hit) return { pt: { city, lat: hit.station.lat, lng: hit.station.lng }, months: stationMonths(hit.station), source: hit.station.src, period: hit.station.p ?? null, tried: [] };
+  }
+  return null;
 }
 
 // POWER's meteorology grid is MERRA-2, 0.5° lat x 0.625° lng: two venues in the
@@ -101,7 +128,7 @@ export async function pickClimate(country, candidates, fetchClimate = climate) {
     seen.add(cell);
     const months = await fetchClimate(pt.lat, pt.lng);
     const issues = climateIssues(country, months, Math.abs(pt.lat));
-    if (!issues.length) return { pt, months, tried };
+    if (!issues.length) { const last = new Date().getUTCFullYear() - 1; return { pt, months, source: 'nasa', period: [last - CLIMATE_YEARS + 1, last], tried }; }
     tried.push({ city: pt.city, lat: pt.lat, lng: pt.lng, issues });
   }
   return { pt: null, months: null, tried };
@@ -205,6 +232,8 @@ async function main() {
   let prev = { countries: {} };
   try { prev = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
   const coords = await coordsByCountry();
+  const stations = JSON.parse(await readFile(join(ROOT, 'data', 'climate-stations.json'), 'utf8'));
+  const climateOnly = process.argv.includes('--climate');
   // A one-country run leaves the file's date alone: the other entries are as
   // old as they were.
   const out = {
@@ -219,7 +248,7 @@ async function main() {
     const candidates = coords[c.name];
     if (candidates?.length) {
       let picked = null;
-      try { picked = await pickClimate(c.name, candidates); }
+      try { picked = stationClimate(c.name, candidates, stations) ?? await pickClimate(c.name, candidates); }
       catch (e) {
         console.log(`  ⚠️  ${c.name} climate: ${e.message} — keeping the previous figures`);
         const old = prev.countries?.[c.name];
@@ -228,7 +257,7 @@ async function main() {
         // The coordinates travel with them, or the checker loses its latitude.
         const oldLat = typeof old?.climateLat === 'number' ? Math.abs(old.climateLat) : null;
         if (old?.climate?.length && !climateIssues(c.name, old.climate, oldLat).length) {
-          for (const k of ['climate', 'climateCity', 'climateLat', 'climateLng', 'climateYears']) entry[k] = old[k];
+          for (const k of ['climate', 'climateCity', 'climateLat', 'climateLng', 'climateSource', 'climatePeriod']) entry[k] = old[k];
         } else if (old?.climateRejected) {
           entry.climateRejected = old.climateRejected;
         }
@@ -257,18 +286,21 @@ async function main() {
         // see that from the file (2026-09-09).
         entry.climateLat = pt.lat;
         entry.climateLng = pt.lng;
-        entry.climateYears = CLIMATE_YEARS;
+        // Who measured it and when: every page that prints a figure prints these.
+        entry.climateSource = picked.source;
+        entry.climatePeriod = picked.period;
       }
     } else {
       console.log(`  ·  ${c.name}: no post coordinates yet — climate skipped`);
     }
-    try { entry.holidays = holidays(c.iso2); }
+    if (climateOnly) entry.holidays = prev.countries?.[c.name]?.holidays ?? [];
+    else try { entry.holidays = holidays(c.iso2); }
     catch (e) {
       console.log(`  ⚠️  ${c.name} holidays: ${String(e.message).split(String.fromCharCode(10))[0]} — keeping the previous list`);
       entry.holidays = prev.countries?.[c.name]?.holidays ?? [];
     }
     out.countries[c.name] = entry;
-    console.log(`  ✅ ${c.name}: climate ${entry.climate ? '12mo' : '—'} · holidays ${entry.holidays?.length ?? 0}`);
+    console.log(`  ✅ ${c.name}: climate ${entry.climate ? `${entry.climateCity} (${entry.climateSource})` : '—'} · holidays ${entry.holidays?.length ?? 0}`);
   }
 
   await writeFile(OUT, JSON.stringify(out, null, 2) + '\n', 'utf8');

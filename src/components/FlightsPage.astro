@@ -6,12 +6,14 @@ import { SITE } from '../siteConfig';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
 import { homeT } from '../i18n/home-strings';
 import { localizePlace } from '../i18n/places';
+import { climatePeriod } from '../i18n/climateSource';
 import { bandString, longWeekends } from '../lib/home-data.mjs';
+import { cityClimate } from '../lib/city-climate';
+import countryFacts from '../../data/country-facts.json';
 import Newsletter from './Newsletter.astro';
 import { MONTH_SLUGS } from '../lib/when-to-go.mjs';
 import { buildToday } from '../lib/buildDay.mjs';
 import countriesData from '../../data/countries.json';
-import countryFacts from '../../data/country-facts.json';
 
 // Shared flights page for /flights (en) + /[lang]/flights.
 //
@@ -25,7 +27,7 @@ import countryFacts from '../../data/country-facts.json';
 // were placeholders, fares change by the minute and this site never prints a
 // price it did not measure; and the fare-alert e-mail, which would promise a
 // mail nothing sends. The month strip is when-to-go's own climate verdict
-// (monthComfort), named with the one city its record comes from.
+// (monthComfort) for the destination city itself, named under it.
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
@@ -41,7 +43,7 @@ const T = {
     checks: ['Same price as the booking site — no markup', 'Compares airlines and agencies in one search', 'You book with the seller directly — we never see your card'],
     destH: 'Good places to go now', destSub: 'Ranked by this month’s weather. Tap one: it goes into the search above and its month guide opens below.',
     nowLabel: 'This month', bestLabel: 'Best months',
-    monthsH: '{country}: which months are pleasant?', basis: 'Weather record: {city} · {years}-year averages. Tap a month for that month’s guide.',
+    monthsH: '{country}: which months are pleasant?', basis: 'Weather record: {city}, {period} averages. Tap a month for that month’s guide.',
     allMonths: 'Full {country} month guide →', pickPrompt: 'Pick a destination above to see its year.',
     tipsH: 'Before you book',
     tips: [
@@ -63,7 +65,7 @@ const T = {
     faq: [
       ['Where does the search take me?', 'To Aviasales (Travelpayouts network), which compares airlines and agencies in real time. You choose a fare and book on the airline’s or agency’s own site; your payment never passes through us.'],
       ['Is it more expensive through Wander Atlas?', 'No. The price is the same as going to the booking site directly. If you book, the site may pay us a commission, which keeps these guides free.'],
-      ['How is a “good month” decided?', 'From recent climate averages (NASA POWER) for one city per country, the city named under the strip: temperature close to comfortable and little rain rank best. It is about weather only, not fares or crowds.'],
+      ['How is a “good month” decided?', 'From the long-term averages of a weather station in or near each city, named under the strip: temperature close to comfortable and little rain rank best. It is about weather only, not fares or crowds.'],
       ['Why are there no prices on this page?', 'Fares change by the minute and differ by date and seat. A number printed here would be wrong by the time you read it, so the live search shows the real fare.'],
     ],
     disclosure: `Some links on this page are affiliate links. If you book through them, ${SITE.name} may earn a commission at no extra cost to you — it helps keep our guides free.`,
@@ -76,7 +78,7 @@ const T = {
     checks: ['예약 사이트와 같은 가격 — 추가 수수료 0원', '항공사·여행사 요금을 한 번에 비교', '결제는 판매처에서 직접 — 카드 정보는 저희가 받지 않아요'],
     destH: '지금 떠나기 좋은 곳', destSub: '이번 달 날씨가 좋은 곳부터 보여 드려요. 누르면 위 검색창에 들어가고, 아래에 월별 안내가 열립니다.',
     nowLabel: '이번 달', bestLabel: '좋은 달',
-    monthsH: '{country}, 몇 월에 가기 좋을까요?', basis: '날씨 기준: {city} · 최근 {years}년 평균. 달을 누르면 그 달 안내로 갑니다.',
+    monthsH: '{country}, 몇 월에 가기 좋을까요?', basis: '날씨 기준: {city} {period} 평균. 달을 누르면 그 달 안내로 갑니다.',
     allMonths: '{country} 월별 안내 전체 →', pickPrompt: '위에서 목적지를 고르면 1년치가 보입니다.',
     tipsH: '예약 전에',
     tips: [
@@ -98,7 +100,7 @@ const T = {
     faq: [
       ['검색하면 어디로 연결되나요?', 'Aviasales(Travelpayouts 네트워크)로 연결되어 항공사와 여행사 요금을 실시간으로 비교합니다. 요금을 고르면 항공사나 여행사 사이트에서 직접 예약하며, 결제 정보는 저희를 거치지 않습니다.'],
       ['Wander Atlas를 거치면 더 비싸지나요?', '아니요. 예약 사이트에 직접 가는 것과 같은 가격입니다. 예약하시면 해당 사이트가 저희에게 수수료를 줄 수 있고, 이 수수료가 무료 가이드 운영에 쓰입니다.'],
-      ['"가기 좋은 달"은 무슨 기준인가요?', '나라마다 도시 한 곳의 최근 기후 평균(NASA POWER)으로 판정합니다. 기준 도시는 달력 아래에 적혀 있습니다. 기온이 쾌적하고 비가 적을수록 좋은 달입니다. 날씨만 본 것이고 항공권 가격이나 혼잡도는 반영하지 않습니다.'],
+      ['"가기 좋은 달"은 무슨 기준인가요?', '도시마다 그 도시나 가까운 관측소에서 잰 장기 평균으로 판정합니다. 기준이 된 도시와 기간은 달력 아래에 적혀 있습니다. 기온이 쾌적하고 비가 적을수록 좋은 달입니다. 날씨만 본 것이고 항공권 가격이나 혼잡도는 반영하지 않습니다.'],
       ['왜 이 페이지에는 가격이 없나요?', '항공권 요금은 분 단위로 바뀌고 날짜·좌석마다 다릅니다. 여기에 숫자를 적어 두면 읽는 순간 이미 틀린 값이 되므로, 실제 요금은 실시간 검색에서 확인하시게 했습니다.'],
     ],
     disclosure: `이 페이지의 일부 링크는 제휴 링크입니다. 이 링크로 예약하시면 추가 비용 없이 ${SITE.name}가 수수료를 받을 수 있으며, 이는 무료 가이드 운영에 도움이 됩니다.`,
@@ -111,7 +113,7 @@ const T = {
     checks: ['予約サイトと同じ価格 — 追加手数料なし', '航空会社と旅行会社をまとめて比較', '支払いは販売元で直接 — カード情報は当サイトに届きません'],
     destH: '今、行きやすい目的地', destSub: '今月の天気が良い順に並べています。タップすると上の検索欄に入り、下に月別ガイドが開きます。',
     nowLabel: '今月', bestLabel: 'おすすめの月',
-    monthsH: '{country}、何月が行きやすい？', basis: '天気の基準：{city}・直近{years}年の平均。月をタップするとその月のガイドへ。',
+    monthsH: '{country}、何月が行きやすい？', basis: '天気の基準：{city}の{period}平均。月をタップするとその月のガイドへ。',
     allMonths: '{country}の月別ガイド一覧 →', pickPrompt: '上で目的地を選ぶと1年分が表示されます。',
     tipsH: '予約の前に',
     tips: [
@@ -133,7 +135,7 @@ const T = {
     faq: [
       ['検索するとどこにつながりますか？', 'Aviasales（Travelpayoutsネットワーク）につながり、航空会社と旅行会社の運賃をリアルタイムで比較します。運賃を選んだら航空会社や旅行会社のサイトで直接予約し、支払い情報は当サイトを通りません。'],
       ['Wander Atlas経由だと高くなりますか？', 'いいえ。予約サイトに直接行くのと同じ価格です。予約されると当サイトに手数料が支払われることがあり、無料ガイドの運営に使われます。'],
-      ['「行きやすい月」は何が基準ですか？', '国ごとに1都市の直近の気候平均（NASA POWER）で判定しています。基準の都市はカレンダーの下に記載しています。気温が快適で雨が少ないほど良い月です。天気だけを見ており、運賃や混雑は反映していません。'],
+      ['「行きやすい月」は何が基準ですか？', '都市ごとに、その都市か近くの観測所の長期平均で判定しています。基準の都市と期間はカレンダーの下に記載しています。気温が快適で雨が少ないほど良い月です。天気だけを見ており、運賃や混雑は反映していません。'],
       ['なぜこのページに価格がないのですか？', '航空券の運賃は分単位で変わり、日付や座席でも異なります。ここに数字を載せると読んだ時点で古くなるため、実際の運賃はリアルタイム検索で確認していただく形にしました。'],
     ],
     disclosure: `このページの一部リンクはアフィリエイトリンクです。このリンクから予約すると、追加料金なしで${SITE.name}が手数料を受け取ることがあり、無料ガイドの運営に役立ちます。`,
@@ -146,7 +148,7 @@ const T = {
     checks: ['El mismo precio que en la web de reserva, sin recargos', 'Compara aerolíneas y agencias en una sola búsqueda', 'Pagas directamente al vendedor: nunca vemos tu tarjeta'],
     destH: 'Buenos destinos para ir ahora', destSub: 'Ordenados por el tiempo de este mes. Toca uno: pasa al buscador de arriba y abajo se abre su guía por meses.',
     nowLabel: 'Este mes', bestLabel: 'Mejores meses',
-    monthsH: '{country}: ¿qué meses son agradables?', basis: 'Tiempo de referencia: {city} · medias de {years} años. Toca un mes para ver su guía.',
+    monthsH: '{country}: ¿qué meses son agradables?', basis: 'Tiempo de referencia: {city}, medias {period}. Toca un mes para ver su guía.',
     allMonths: 'Guía completa por meses de {country} →', pickPrompt: 'Elige un destino arriba para ver su año.',
     tipsH: 'Antes de reservar',
     tips: [
@@ -168,7 +170,7 @@ const T = {
     faq: [
       ['¿Adónde me lleva la búsqueda?', 'A Aviasales (red Travelpayouts), que compara aerolíneas y agencias en tiempo real. Eliges una tarifa y reservas en la web de la aerolínea o agencia; tu pago nunca pasa por nosotros.'],
       ['¿Es más caro a través de Wander Atlas?', 'No. El precio es el mismo que yendo directamente a la web de reserva. Si reservas, esa web puede pagarnos una comisión, que mantiene gratis estas guías.'],
-      ['¿Cómo se decide un “buen mes”?', 'Con medias climáticas recientes (NASA POWER) de una ciudad por país, la que aparece bajo el calendario: temperatura agradable y poca lluvia puntúan mejor. Solo mide el tiempo, no precios ni multitudes.'],
+      ['¿Cómo se decide un “buen mes”?', 'Con las medias a largo plazo de una estación meteorológica de cada ciudad o cercana, indicada bajo el calendario: temperatura agradable y poca lluvia puntúan mejor. Solo mide el tiempo, no precios ni multitudes.'],
       ['¿Por qué no hay precios en esta página?', 'Las tarifas cambian cada minuto y varían según la fecha y el asiento. Una cifra impresa aquí ya estaría mal al leerla, así que el buscador en tiempo real muestra la tarifa real.'],
     ],
     disclosure: `Algunos enlaces de esta página son de afiliados. Si reservas a través de ellos, ${SITE.name} puede ganar una comisión sin coste adicional para ti, y así mantenemos nuestras guías gratis.`,
@@ -181,7 +183,7 @@ const T = {
     checks: ['与预订网站同价——不加价', '一次比较航空公司与代理', '直接向卖家付款——我们不会接触你的银行卡'],
     destH: '现在适合去的地方', destSub: '按本月天气由好到差排列。点一下：它会填入上方搜索框，下方展开月份指南。',
     nowLabel: '本月', bestLabel: '推荐月份',
-    monthsH: '{country}：哪几个月适合去？', basis: '天气依据：{city}·近{years}年平均。点月份可查看该月指南。',
+    monthsH: '{country}：哪几个月适合去？', basis: '天气依据：{city}{period}平均值。点月份可查看该月指南。',
     allMonths: '{country}全年月份指南 →', pickPrompt: '在上方选择目的地即可查看全年。',
     tipsH: '预订之前',
     tips: [
@@ -203,7 +205,7 @@ const T = {
     faq: [
       ['搜索后会跳转到哪里？', '跳转到 Aviasales（Travelpayouts 网络），实时比较航空公司与代理的票价。选好票价后在航空公司或代理网站直接预订，付款信息不会经过我们。'],
       ['通过 Wander Atlas 会更贵吗？', '不会。价格与直接去预订网站相同。你预订后，该网站可能会付给我们佣金，用来维持这些免费指南。'],
-      ['“适合去的月份”依据是什么？', '依据每个国家一座城市的近年气候平均值（NASA POWER），该城市写在月份条下方：气温越舒适、雨越少，排名越靠前。只看天气，不涉及票价或人流。'],
+      ['“适合去的月份”依据是什么？', '依据各城市市内或附近气象站的长期平均值，城市和年份写在月份条下方：气温越舒适、雨越少，排名越靠前。只看天气，不涉及票价或人流。'],
       ['为什么这页没有价格？', '机票价格每分钟都在变，也因日期和座位而异。印在这里的数字等你看到时可能已过时，所以真实票价请以实时搜索为准。'],
     ],
     disclosure: `本页部分链接为联盟链接。通过它们预订，${SITE.name} 可能获得佣金，你无需支付额外费用——这有助于我们保持指南免费。`,
@@ -217,24 +219,26 @@ const ORIGIN: Partial<Record<Lang, string>> = { ko: 'SEL', ja: 'TYO' };
 const origin = ORIGIN[lang] ?? '';
 
 // Destinations, re-ranked every month (owner, 10-09: "does it change with
-// the season?"). The verdict on a chip is the COUNTRY's climate record, which
-// is ONE city (country-facts climateCity) — so the chip city must be that city
-// or one with the same weather. Da Nang was on the first list and read Ho Chi
-// Minh City's record: opposite rainy seasons (Da Nang floods Oct-Dec). Left out
-// for the same reason: the US (record New Orleans), Australia (Hobart),
-// Philippines (Iloilo), India (Kolkata).
+// the season?"). The verdict on a chip is that city's own weather station's
+// (lib/city-climate). Until 2026-12-24 it was the country's one record: Osaka read
+// Tokyo's, and Da Nang, New York, Sydney and Manila were left off the list for it.
 // Shown: the SHOW best for the month — good, then fine — ties by this order.
 const DESTS: { code: string; city: string; country: string }[] = [
   { code: 'TYO', city: 'Tokyo', country: 'Japan' },
   { code: 'OSA', city: 'Osaka', country: 'Japan' },
+  { code: 'FUK', city: 'Fukuoka', country: 'Japan' },
+  { code: 'SPK', city: 'Sapporo', country: 'Japan' },
   { code: 'SEL', city: 'Seoul', country: 'South Korea' },
   { code: 'TPE', city: 'Taipei', country: 'Taiwan' },
   { code: 'HKG', city: 'Hong Kong', country: 'Hong Kong' },
   { code: 'BKK', city: 'Bangkok', country: 'Thailand' },
   { code: 'SGN', city: 'Ho Chi Minh City', country: 'Vietnam' },
+  { code: 'DAD', city: 'Da Nang', country: 'Vietnam' },
+  { code: 'HAN', city: 'Hanoi', country: 'Vietnam' },
   { code: 'SIN', city: 'Singapore', country: 'Singapore' },
   { code: 'DPS', city: 'Bali', country: 'Indonesia' },
   { code: 'KUL', city: 'Kuala Lumpur', country: 'Malaysia' },
+  { code: 'MNL', city: 'Manila', country: 'Philippines' },
   { code: 'SAI', city: 'Siem Reap', country: 'Cambodia' },
   { code: 'BJS', city: 'Beijing', country: 'China' },
   { code: 'DXB', city: 'Dubai', country: 'United Arab Emirates' },
@@ -245,22 +249,23 @@ const DESTS: { code: string; city: string; country: string }[] = [
   { code: 'LON', city: 'London', country: 'United Kingdom' },
   { code: 'BER', city: 'Berlin', country: 'Germany' },
   { code: 'TAS', city: 'Tashkent', country: 'Uzbekistan' },
+  { code: 'NYC', city: 'New York', country: 'United States' },
+  { code: 'SYD', city: 'Sydney', country: 'Australia' },
   { code: 'MEX', city: 'Mexico City', country: 'Mexico' },
 ];
 const SHOW = 10;
 const BAND_RANK: Record<string, number> = { g: 0, f: 1, a: 2, h: 3 };
-const factsBy = (countryFacts as any).countries ?? countryFacts;
 const slugOf = Object.fromEntries((countriesData as any).countries.map((c: any) => [c.name, c.slug]));
 const BAND_KEY: Record<string, 'good' | 'fine' | 'fair' | 'harsh'> = { g: 'good', f: 'fine', a: 'fair', h: 'harsh' };
 const locale = lang === 'zh' ? 'zh-CN' : lang;
 const monthShort = Array.from({ length: 12 }, (_, i) =>
   new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, i, 15))));
 const nowMonth = buildToday().getUTCMonth() + 1;
-const dests = DESTS
+const dests = (await Promise.all(DESTS
   .filter((d) => d.code !== origin)
-  .map((d) => {
-    const f = factsBy[d.country];
-    const bands = bandString(f?.climate);
+  .map(async (d) => {
+    const c = await cityClimate(d.country, d.city);
+    const bands = bandString(c?.months);
     const slug = slugOf[d.country];
     return {
       ...d,
@@ -268,12 +273,12 @@ const dests = DESTS
       name: localizePlace(d.city, lang),
       countryName: localizePlace(d.country, lang),
       bands,
-      climateCity: f?.climateCity ? localizePlace(f.climateCity, lang) : '',
-      years: f?.climateYears ?? 10,
+      climateCity: c ? localizePlace(c.region, lang) : '',
+      period: climatePeriod(c?.period, lang),
       best: bands ? [...bands].map((b, i) => (b === 'g' ? monthShort[i] : '')).filter(Boolean).slice(0, 4) : [],
       now: bands ? BAND_KEY[bands.charAt(nowMonth - 1)] : null,
     };
-  })
+  })))
   .filter((d) => d.bands)
   .map((d, pri) => ({ ...d, pri }))
   .sort((x, y) => BAND_RANK[x.bands.charAt(nowMonth - 1)] - BAND_RANK[y.bands.charAt(nowMonth - 1)] || x.pri - y.pri);
@@ -305,7 +310,7 @@ const TRIP: Record<Lang, { group: string; round: string; one: string }> = {
 };
 const trip = TRIP[lang];
 const holidays = HOL_MARKET[lang]
-  ? longWeekends(factsBy[HOL_MARKET[lang]!]?.holidays ?? [], {
+  ? longWeekends((countryFacts as any).countries[HOL_MARKET[lang]!]?.holidays ?? [], {
       fromISO: new Date(buildToday().getTime() + 86400000).toISOString().slice(0, 10), limit: 6,
     }).filter((h) => h.start > buildToday().toISOString().slice(0, 10)).slice(0, 4) // not one already under way
   : [];
@@ -379,7 +384,7 @@ const jsonLd = {
           <button type="button" class="fl-chip" data-code={d.code} data-slug={d.slug} data-bands={d.bands} data-pri={d.pri} hidden={i >= SHOW} aria-controls="fl-months fl-search">
             <span class="fl-chip-city">{d.name} <small>{d.code}</small></span>
             <span class="fl-chip-country">{d.countryName}</span>
-            {d.now && <span class={`fl-pill b-${d.now}`}>{T.nowLabel}: {H(d.now)}</span>}
+            {d.now && <span class={`fl-pill b-${d.now}`}><span class="sr-only">{T.nowLabel}: </span>{H(d.now)}</span>}
           </button>
         ))}
       </div>
@@ -389,7 +394,7 @@ const jsonLd = {
         <p class="fl-pick" data-empty>{T.pickPrompt}</p>
         {dests.filter((d) => d.bands).map((d) => (
           <div class="fl-year" data-for={d.code} hidden>
-            <h3>{T.monthsH.replace('{country}', d.countryName)}</h3>
+            <h3>{T.monthsH.replace('{country}', d.name)}</h3>
             <ol class="fl-strip">
               {[...d.bands].map((b, i) => (
                 <li>
@@ -402,7 +407,7 @@ const jsonLd = {
             <ul class="fl-legend">
               {(['good', 'fine', 'fair', 'harsh'] as const).map((k) => <li><span class={`sw b-${k}`} aria-hidden="true"></span>{H(k)}</li>)}
             </ul>
-            <p class="fl-basis">{T.basis.replace('{city}', d.climateCity).replace('{years}', String(d.years))}</p>
+            <p class="fl-basis">{T.basis.replace('{city}', d.climateCity).replace('{period}', d.period)}</p>
             {d.best.length > 0 && <p class="fl-best"><strong>{T.bestLabel}:</strong> {d.best.join(' · ')}</p>}
             <a class="fl-all" href={wtg(d.slug)}>{T.allMonths.replace('{country}', d.countryName)}</a>
           </div>
@@ -605,7 +610,7 @@ const jsonLd = {
       const pill = chip.querySelector<HTMLElement>('.fl-pill');
       if (!k || !pill || !labels[k]) return;
       pill.className = `fl-pill b-${k}`;
-      pill.textContent = `${labels.now}: ${labels[k]}`;
+      pill.lastChild!.textContent = labels[k];
     });
     months.querySelectorAll('.fl-strip').forEach((strip) => {
       strip.querySelectorAll('a').forEach((a, i) => a.classList.toggle('is-now', i + 1 === m));
@@ -676,14 +681,14 @@ const jsonLd = {
 
   .fl-dest h2, .fl-tips-sec h2, .fl-next-sec h2, .fl-faq-sec h2 { font-family: var(--font-display); margin: 0 0 0.3rem; }
   .fl-sub { color: var(--muted); margin: 0 0 1rem; font-size: 0.92rem; }
-  .fl-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 0.6rem; }
+  .fl-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(9.25rem, 100%), 1fr)); gap: 0.6rem; }
   .fl-chip[hidden] { display: none; }
-  .fl-chip { display: grid; gap: 0.2rem; text-align: left; padding: 0.75rem 0.85rem; border-radius: var(--r-md);
+  .fl-chip { display: grid; align-content: start; gap: 0.2rem; text-align: left; padding: 0.75rem 0.85rem; border-radius: var(--r-md);
     border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; font: inherit; }
   .fl-chip:hover { border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
   .fl-chip[aria-pressed='true'] { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
   .fl-chip-city { font-weight: 700; }
-  .fl-chip-city small { color: var(--muted); font-weight: 500; font-size: 0.8125rem; margin-left: 0.2rem; }
+  .fl-chip-city small { color: var(--muted); font-weight: 500; font-size: 0.8125rem; }
   .fl-chip-country { color: var(--muted); font-size: 0.82rem; }
   .fl-pill { justify-self: start; font-size: 0.8125rem; font-weight: 600; padding: 0.12rem 0.5rem; border-radius: var(--r-pill); border: 1px solid; margin-top: 0.2rem; }
 

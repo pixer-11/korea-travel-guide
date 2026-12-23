@@ -1,5 +1,4 @@
 ---
-import { buildToday } from '../lib/buildDay.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteHref } from '../lib/urls.mjs';
 import PostCard from './PostCard.astro';
@@ -13,6 +12,9 @@ import { quietDayGroups, dayGroupKind, dayGroupText } from '../lib/busyness.mjs'
 import { loadCardTranslations, cardHelpers } from '../i18n/cards';
 import { MONTHS, monthSlug, monthComfort } from '../lib/when-to-go.mjs';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
+import { countryCities } from '../lib/city-climate';
+import { climatePeriod, climateSource, climateSources, climateSourceUrl, climatePeriods } from '../i18n/climateSource';
+import CityYears from './CityYears.astro';
 import WhenToGoEmailBox from './WhenToGoEmailBox.astro';
 
 // The country page for the when-to-go tool, and the parent the twelve month
@@ -95,6 +97,9 @@ const quietFor = (p: any) => {
   return dayGroupKind(g.days).kind === 'daily' ? hours : `${dayGroupText(g.days, t)} ${hours}`;
 };
 
+// Nothing to compare where every guide reads the same station (Singapore, Macau).
+const cities = await countryCities(first.country);
+
 const quietVenues = first.quietVenues ?? [];
 const topVenues = (first.topVenues ?? []).filter((p: any) => !quietVenues.some((q: any) => q.id === p.id));
 
@@ -121,11 +126,10 @@ const jsonLd = {
       creator: { '@id': `${site}/#org` },
       isAccessibleForFree: true,
       // Search Console flagged the missing license on all 1,020 of these pages
-      // (2026-07-30). CC BY 4.0 is still the right label for our aggregation:
-      // the underlying figures are now NASA POWER, a US government work with no
-      // use restriction, so licensing the derived table under CC BY gives readers
-      // more certainty than the source demands, never less (2026-09-09).
+      // (2026-07-30). CC BY 4.0 covers our own rounded table; the services that
+      // measured it ask for the same thing, their name beside it (2026-12-24).
       license: 'https://creativecommons.org/licenses/by/4.0/',
+      creditText: climateSource(first.climateSource, 'en'),
       // The rest of Google's recommended Dataset fields, so this is the last
       // time this schema generates a warning: what is measured, over which
       // period, and where the numbers come from.
@@ -134,11 +138,9 @@ const jsonLd = {
         { '@type': 'PropertyValue', name: 'Average daily low temperature', unitText: '°C' },
         { '@type': 'PropertyValue', name: 'Monthly precipitation', unitText: 'mm' },
       ],
-      ...(first.climateYears && {
-        temporalCoverage: `${buildToday().getUTCFullYear() - first.climateYears}/${buildToday().getUTCFullYear() - 1}`,
-      }),
+      ...(first.climatePeriod && { temporalCoverage: first.climatePeriod.join('/') }),
       ...(first.climateCity && { spatialCoverage: { '@type': 'Place', name: first.climateCity } }),
-      isBasedOn: 'https://power.larc.nasa.gov/',
+      isBasedOn: climateSourceUrl(first.climateSource),
     },
   ],
 };
@@ -160,15 +162,17 @@ const jsonLd = {
         the tool's own colours (owner's note on the 2026-09-11 mock). */}
     <header class="wtg-hero">
       <div class="hero-say">
-        <p class="eyebrow">{indexShort}</p>
         <h1>{fill('wtg.countryTitle')}</h1>
         <p class="dek">{fill('wtg.countryDek')}</p>
       </div>
+      <div class="hero-box">
       <dl class="hero-stats">
         {best && <div><dt>{t('wtg.idxBest')}</dt><dd>{monthShort(best.m)}</dd></div>}
         <div><dt>{t('wtg.high')}</dt><dd>{yearHigh}</dd></div>
         <div><dt>{t('wtg.rain')}</dt><dd>{yearRain}mm</dd></div>
       </dl>
+      {first.climateCity && <p class="hero-basis">{fill('wtg.idxBasis', { city: localizePlace(first.climateCity, lang) })}</p>}
+      </div>
     </header>
 
     <div class="wtg-cols">
@@ -215,6 +219,14 @@ const jsonLd = {
         </ul>
       </section>
     </div>
+
+    {cities.length > 1 && (
+      <section class="card wtg-cities">
+        <h2>{t('wtg.byCity')}</h2>
+        <p class="section-dek">{fill('wtg.byCityDek', { source: climateSources(cities.map((c) => c.source), lang), period: climatePeriods(cities.map((c) => ({ name: localizePlace(c.region, lang), period: c.period })), lang) })}</p>
+        <CityYears cities={cities} lang={lang} />
+      </section>
+    )}
 
     <section class="card wtg-table">
       <h2>{t('wtg.yearTable')}</h2>
@@ -287,7 +299,8 @@ const jsonLd = {
 
     <p class="disclosure">{fill('wtg.source', {
       city: localizePlace(first.climateCity ?? first.country, lang),
-      years: first.climateYears ?? 10,
+      period: climatePeriod(first.climatePeriod, lang),
+      source: climateSource(first.climateSource, lang),
     })}</p>
   </article>
 
@@ -315,13 +328,11 @@ const jsonLd = {
     align-items: center; padding: 1.9rem 2rem;
     background: #2b3a1e; color: #f4f0e5; border-radius: var(--r-lg);
   }
-  .hero-say .eyebrow { margin: 0 0 0.5rem; color: #c3cdb0; font-size: 0.92rem; }
   .hero-say h1 { margin: 0 0 0.55rem; line-height: 1.18; color: #fbf7ed; }
   .hero-say .dek { margin: 0; color: #d9d3c2; max-width: 38rem; }
-  .hero-stats {
-    display: flex; gap: 1.9rem; margin: 0; padding: 1.05rem 1.5rem;
-    background: #3a4d28; border-radius: var(--r-md);
-  }
+  .hero-box { padding: 1.05rem 1.5rem; background: #3a4d28; border-radius: var(--r-md); }
+  .hero-stats { display: flex; gap: 1.9rem; margin: 0; }
+  .hero-basis { margin: 0.5rem 0 0; color: #c3cdb0; font-size: 0.875rem; }
   .hero-stats dt { color: #c3cdb0; font-size: 0.8125rem; margin: 0 0 0.15rem; }
   .hero-stats dd { margin: 0; font-size: 1.45rem; font-weight: 700; color: #fbf7ed;
     font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -368,6 +379,11 @@ const jsonLd = {
   .wtg-list li:last-child { border-bottom: 0; }
   .wtg-date { min-width: 6rem; font-weight: 700; }
   .wtg-fig { color: var(--ink-soft); font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+  /* One row of three broke onto a second line where its figures were a digit longer. */
+  @media (max-width: 30rem) {
+    .wtg-best li { display: grid; grid-template-columns: 1fr auto; gap: 0.1rem 0.75rem; }
+    .wtg-best .pill { grid-row: 1 / span 2; grid-column: 2; }
+  }
   .pill { padding: 0.18rem 0.6rem; border-radius: 999px; border: 1px solid transparent;
     font-size: 0.8125rem; font-weight: 700; }
 
@@ -413,14 +429,15 @@ const jsonLd = {
 
   @media (max-width: 56rem) {
     .wtg-hero { grid-template-columns: minmax(0, 1fr); padding: 1.4rem 1.3rem; }
-    .hero-stats { gap: 1.2rem; padding: 0.9rem 1.1rem; }
+    .hero-box { padding: 0.9rem 1.1rem; }
+    .hero-stats { gap: 1.2rem; }
     .wtg-cols { grid-template-columns: minmax(0, 1fr); }
   }
   @media (max-width: 30rem) {
     .months { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     /* Three columns rather than a wrapping row: "가장 좋은 달" is two words in
        Korean and it dragged its own number onto a third line. Sized by their words, not in thirds:
-       Spanish "Precipitación" and "1794mm" are wider than a third at 360. */
+       "1794mm" is wider than a third at 360. */
     .hero-stats { display: grid; grid-template-columns: repeat(3, auto); gap: 0.7rem; }
     .hero-stats dt { font-size: 0.8125rem; }
     .hero-stats dd { font-size: 1.05rem; white-space: normal; }

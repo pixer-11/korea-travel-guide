@@ -1,85 +1,101 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-23",
   "countries": {
     "South Korea": {
       "climate": [
         {
           "m": 1,
           "hi": 2,
-          "lo": -6,
-          "rain": 20
+          "lo": -5,
+          "rain": 17,
+          "days": 3
         },
         {
           "m": 2,
-          "hi": 4,
-          "lo": -4,
-          "rain": 27
+          "hi": 5,
+          "lo": -3,
+          "rain": 28,
+          "days": 3
         },
         {
           "m": 3,
           "hi": 11,
-          "lo": 0,
-          "rain": 44
+          "lo": 2,
+          "rain": 37,
+          "days": 5
         },
         {
           "m": 4,
-          "hi": 17,
-          "lo": 6,
-          "rain": 65
+          "hi": 18,
+          "lo": 8,
+          "rain": 73,
+          "days": 7
         },
         {
           "m": 5,
-          "hi": 22,
-          "lo": 11,
-          "rain": 99
+          "hi": 24,
+          "lo": 14,
+          "rain": 104,
+          "days": 7
         },
         {
           "m": 6,
-          "hi": 26,
-          "lo": 17,
-          "rain": 140
+          "hi": 28,
+          "lo": 19,
+          "rain": 130,
+          "days": 8
         },
         {
           "m": 7,
           "hi": 29,
           "lo": 22,
-          "rain": 304
+          "rain": 414,
+          "days": 13
         },
         {
           "m": 8,
-          "hi": 29,
+          "hi": 30,
           "lo": 23,
-          "rain": 262
+          "rain": 348,
+          "days": 12
         },
         {
           "m": 9,
-          "hi": 25,
+          "hi": 26,
           "lo": 18,
-          "rain": 162
+          "rain": 142,
+          "days": 7
         },
         {
           "m": 10,
-          "hi": 19,
-          "lo": 10,
-          "rain": 90
+          "hi": 20,
+          "lo": 11,
+          "rain": 52,
+          "days": 5
         },
         {
           "m": 11,
           "hi": 12,
-          "lo": 3,
-          "rain": 56
+          "lo": 4,
+          "rain": 51,
+          "days": 6
         },
         {
           "m": 12,
-          "hi": 3,
-          "lo": -4,
-          "rain": 30
+          "hi": 4,
+          "lo": -3,
+          "rain": 23,
+          "days": 4
         }
       ],
       "climateCity": "Seoul",
-      "climateLat": 37.523850599999996,
-      "climateLng": 126.98047020000001,
-      "climateYears": 10,
+      "climateLat": 37.571,
+      "climateLng": 126.966,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -319,79 +335,95 @@
           "m": 1,
           "hi": 10,
           "lo": 1,
-          "rain": 57
+          "rain": 60,
+          "days": 5
         },
         {
           "m": 2,
           "hi": 11,
           "lo": 2,
-          "rain": 56
+          "rain": 57,
+          "days": 5
         },
         {
           "m": 3,
           "hi": 14,
           "lo": 5,
-          "rain": 152
+          "rain": 116,
+          "days": 9
         },
         {
           "m": 4,
           "hi": 19,
           "lo": 10,
-          "rain": 149
+          "rain": 134,
+          "days": 10
         },
         {
           "m": 5,
-          "hi": 23,
+          "hi": 24,
           "lo": 15,
-          "rain": 177
+          "rain": 140,
+          "days": 10
         },
         {
           "m": 6,
           "hi": 26,
           "lo": 19,
-          "rain": 219
+          "rain": 168,
+          "days": 12
         },
         {
           "m": 7,
           "hi": 30,
-          "lo": 23,
-          "rain": 181
+          "lo": 22,
+          "rain": 156,
+          "days": 11
         },
         {
           "m": 8,
-          "hi": 32,
-          "lo": 25,
-          "rain": 167
+          "hi": 31,
+          "lo": 24,
+          "rain": 155,
+          "days": 8
         },
         {
           "m": 9,
           "hi": 28,
-          "lo": 22,
-          "rain": 234
+          "lo": 20,
+          "rain": 225,
+          "days": 11
         },
         {
           "m": 10,
           "hi": 22,
           "lo": 15,
-          "rain": 235
+          "rain": 235,
+          "days": 11
         },
         {
           "m": 11,
           "hi": 17,
           "lo": 9,
-          "rain": 105
+          "rain": 96,
+          "days": 7
         },
         {
           "m": 12,
           "hi": 12,
           "lo": 4,
-          "rain": 62
+          "rain": 58,
+          "days": 5
         }
       ],
       "climateCity": "Tokyo",
-      "climateLat": 35.710068199999995,
-      "climateLng": 139.7746009,
-      "climateYears": 10,
+      "climateLat": 35.692,
+      "climateLng": 139.75,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -574,81 +606,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 16,
-          "lo": 8,
-          "rain": 108
+          "hi": 4,
+          "lo": -2,
+          "rain": 93,
+          "days": 9
         },
         {
           "m": 2,
-          "hi": 19,
-          "lo": 12,
-          "rain": 100
+          "hi": 6,
+          "lo": -1,
+          "rain": 81,
+          "days": 8
         },
         {
           "m": 3,
-          "hi": 22,
-          "lo": 15,
-          "rain": 115
+          "hi": 10,
+          "lo": 2,
+          "rain": 109,
+          "days": 9
         },
         {
           "m": 4,
-          "hi": 24,
-          "lo": 18,
-          "rain": 144
+          "hi": 17,
+          "lo": 8,
+          "rain": 104,
+          "days": 9
         },
         {
           "m": 5,
-          "hi": 28,
-          "lo": 22,
-          "rain": 168
+          "hi": 22,
+          "lo": 13,
+          "rain": 101,
+          "days": 10
         },
         {
           "m": 6,
-          "hi": 31,
-          "lo": 26,
-          "rain": 179
+          "hi": 27,
+          "lo": 18,
+          "rain": 115,
+          "days": 9
         },
         {
           "m": 7,
-          "hi": 31,
-          "lo": 27,
-          "rain": 176
+          "hi": 29,
+          "lo": 21,
+          "rain": 117,
+          "days": 8
         },
         {
           "m": 8,
-          "hi": 32,
-          "lo": 27,
-          "rain": 194
+          "hi": 29,
+          "lo": 21,
+          "rain": 116,
+          "days": 8
         },
         {
           "m": 9,
-          "hi": 30,
-          "lo": 25,
-          "rain": 117
+          "hi": 25,
+          "lo": 17,
+          "rain": 110,
+          "days": 7
         },
         {
           "m": 10,
-          "hi": 26,
-          "lo": 20,
-          "rain": 87
+          "hi": 18,
+          "lo": 11,
+          "rain": 111,
+          "days": 7
         },
         {
           "m": 11,
-          "hi": 21,
-          "lo": 14,
-          "rain": 72
+          "hi": 12,
+          "lo": 6,
+          "rain": 91,
+          "days": 7
         },
         {
           "m": 12,
-          "hi": 17,
-          "lo": 11,
-          "rain": 140
+          "hi": 7,
+          "lo": 1,
+          "rain": 111,
+          "days": 9
         }
       ],
-      "climateCity": "New Orleans",
-      "climateLat": 29.9656621,
-      "climateLng": -90.05779969999999,
-      "climateYears": 10,
+      "climateCity": "New York",
+      "climateLat": 40.779,
+      "climateLng": -73.969,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -792,80 +840,96 @@
         {
           "m": 1,
           "hi": 33,
-          "lo": 21,
-          "rain": 17
+          "lo": 23,
+          "rain": 24,
+          "days": 2
         },
         {
           "m": 2,
-          "hi": 36,
-          "lo": 23,
-          "rain": 20
+          "hi": 34,
+          "lo": 25,
+          "rain": 21,
+          "days": 2
         },
         {
           "m": 3,
-          "hi": 38,
-          "lo": 25,
-          "rain": 34
+          "hi": 35,
+          "lo": 26,
+          "rain": 51,
+          "days": 3
         },
         {
           "m": 4,
-          "hi": 37,
+          "hi": 36,
           "lo": 27,
-          "rain": 72
+          "rain": 93,
+          "days": 5
         },
         {
           "m": 5,
-          "hi": 34,
-          "lo": 26,
-          "rain": 187
+          "hi": 35,
+          "lo": 27,
+          "rain": 217,
+          "days": 12
         },
         {
           "m": 6,
-          "hi": 33,
-          "lo": 25,
-          "rain": 159
+          "hi": 34,
+          "lo": 26,
+          "rain": 199,
+          "days": 13
         },
         {
           "m": 7,
-          "hi": 32,
-          "lo": 25,
-          "rain": 214
+          "hi": 34,
+          "lo": 26,
+          "rain": 190,
+          "days": 14
         },
         {
           "m": 8,
-          "hi": 32,
-          "lo": 25,
-          "rain": 211
+          "hi": 33,
+          "lo": 26,
+          "rain": 227,
+          "days": 16
         },
         {
           "m": 9,
-          "hi": 31,
+          "hi": 33,
           "lo": 25,
-          "rain": 310
+          "rain": 336,
+          "days": 18
         },
         {
           "m": 10,
-          "hi": 31,
-          "lo": 24,
-          "rain": 223
+          "hi": 33,
+          "lo": 25,
+          "rain": 289,
+          "days": 14
         },
         {
           "m": 11,
-          "hi": 30,
-          "lo": 22,
-          "rain": 50
+          "hi": 33,
+          "lo": 25,
+          "rain": 45,
+          "days": 4
         },
         {
           "m": 12,
-          "hi": 30,
-          "lo": 20,
-          "rain": 9
+          "hi": 32,
+          "lo": 23,
+          "rain": 12,
+          "days": 1
         }
       ],
       "climateCity": "Bangkok",
-      "climateLat": 13.799781,
-      "climateLng": 100.55042449999999,
-      "climateYears": 10,
+      "climateLat": 13.726,
+      "climateLng": 100.56,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -1163,81 +1227,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 6,
-          "lo": 0,
-          "rain": 64
+          "hi": 8,
+          "lo": 3,
+          "rain": 48,
+          "days": 10
         },
         {
           "m": 2,
-          "hi": 10,
-          "lo": 1,
-          "rain": 42
+          "hi": 9,
+          "lo": 3,
+          "rain": 42,
+          "days": 9
         },
         {
           "m": 3,
           "hi": 13,
-          "lo": 3,
-          "rain": 59
+          "lo": 6,
+          "rain": 45,
+          "days": 10
         },
         {
           "m": 4,
           "hi": 17,
-          "lo": 5,
-          "rain": 61
+          "lo": 8,
+          "rain": 46,
+          "days": 9
         },
         {
           "m": 5,
           "hi": 20,
-          "lo": 9,
-          "rain": 86
+          "lo": 11,
+          "rain": 69,
+          "days": 9
         },
         {
           "m": 6,
-          "hi": 26,
+          "hi": 23,
           "lo": 14,
-          "rain": 90
+          "rain": 51,
+          "days": 8
         },
         {
           "m": 7,
-          "hi": 29,
+          "hi": 26,
           "lo": 16,
-          "rain": 60
+          "rain": 59,
+          "days": 7
         },
         {
           "m": 8,
-          "hi": 29,
+          "hi": 26,
           "lo": 16,
-          "rain": 57
+          "rain": 58,
+          "days": 8
         },
         {
           "m": 9,
-          "hi": 24,
-          "lo": 12,
-          "rain": 71
+          "hi": 22,
+          "lo": 13,
+          "rain": 45,
+          "days": 8
         },
         {
           "m": 10,
-          "hi": 19,
-          "lo": 8,
-          "rain": 99
+          "hi": 17,
+          "lo": 10,
+          "rain": 55,
+          "days": 10
         },
         {
           "m": 11,
           "hi": 11,
-          "lo": 3,
-          "rain": 84
+          "lo": 6,
+          "rain": 54,
+          "days": 10
         },
         {
           "m": 12,
-          "hi": 7,
-          "lo": 1,
-          "rain": 81
+          "hi": 8,
+          "lo": 4,
+          "rain": 62,
+          "days": 11
         }
       ],
-      "climateCity": "Lyon",
-      "climateLat": 45.7622698,
-      "climateLng": 4.822638,
-      "climateYears": 10,
+      "climateCity": "Paris",
+      "climateLat": 48.822,
+      "climateLng": 2.338,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -1355,81 +1435,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 7,
-          "lo": 0,
-          "rain": 52
+          "hi": 12,
+          "lo": 3,
+          "rain": 67,
+          "days": 7
         },
         {
           "m": 2,
-          "hi": 9,
-          "lo": 1,
-          "rain": 66
+          "hi": 13,
+          "lo": 4,
+          "rain": 73,
+          "days": 8
         },
         {
           "m": 3,
-          "hi": 12,
-          "lo": 2,
-          "rain": 57
+          "hi": 15,
+          "lo": 5,
+          "rain": 58,
+          "days": 8
         },
         {
           "m": 4,
-          "hi": 16,
-          "lo": 5,
-          "rain": 51
+          "hi": 18,
+          "lo": 8,
+          "rain": 81,
+          "days": 9
         },
         {
           "m": 5,
-          "hi": 20,
-          "lo": 10,
-          "rain": 68
+          "hi": 23,
+          "lo": 12,
+          "rain": 53,
+          "days": 6
         },
         {
           "m": 6,
           "hi": 27,
-          "lo": 14,
-          "rain": 41
+          "lo": 15,
+          "rain": 34,
+          "days": 4
         },
         {
           "m": 7,
-          "hi": 31,
-          "lo": 17,
-          "rain": 28
+          "hi": 30,
+          "lo": 18,
+          "rain": 19,
+          "days": 2
         },
         {
           "m": 8,
-          "hi": 30,
-          "lo": 17,
-          "rain": 42
+          "hi": 31,
+          "lo": 18,
+          "rain": 37,
+          "days": 3
         },
         {
           "m": 9,
-          "hi": 24,
-          "lo": 13,
-          "rain": 64
+          "hi": 27,
+          "lo": 15,
+          "rain": 73,
+          "days": 6
         },
         {
           "m": 10,
-          "hi": 19,
-          "lo": 9,
-          "rain": 105
+          "hi": 21,
+          "lo": 11,
+          "rain": 113,
+          "days": 8
         },
         {
           "m": 11,
-          "hi": 12,
-          "lo": 5,
-          "rain": 141
+          "hi": 16,
+          "lo": 7,
+          "rain": 115,
+          "days": 10
         },
         {
           "m": 12,
-          "hi": 8,
-          "lo": 2,
-          "rain": 73
+          "hi": 13,
+          "lo": 4,
+          "rain": 81,
+          "days": 8
         }
       ],
-      "climateCity": "Florence",
-      "climateLat": 43.7685683,
-      "climateLng": 11.262267699999999,
-      "climateYears": 10,
+      "climateCity": "Rome",
+      "climateLat": 41.9519,
+      "climateLng": 12.5008,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1971,
+        2000
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -1578,80 +1674,96 @@
         {
           "m": 1,
           "hi": 2,
-          "lo": -10,
-          "rain": 2
+          "lo": -7,
+          "rain": 2,
+          "days": 1
         },
         {
           "m": 2,
           "hi": 6,
-          "lo": -7,
-          "rain": 7
+          "lo": -4,
+          "rain": 6,
+          "days": 1
         },
         {
           "m": 3,
-          "hi": 15,
-          "lo": -1,
-          "rain": 11
+          "hi": 13,
+          "lo": 2,
+          "rain": 9,
+          "days": 2
         },
         {
           "m": 4,
-          "hi": 22,
-          "lo": 6,
-          "rain": 23
+          "hi": 21,
+          "lo": 9,
+          "rain": 22,
+          "days": 3
         },
         {
           "m": 5,
-          "hi": 29,
-          "lo": 13,
-          "rain": 43
+          "hi": 27,
+          "lo": 15,
+          "rain": 36,
+          "days": 4
         },
         {
           "m": 6,
-          "hi": 33,
-          "lo": 19,
-          "rain": 68
+          "hi": 31,
+          "lo": 20,
+          "rain": 72,
+          "days": 7
         },
         {
           "m": 7,
           "hi": 32,
-          "lo": 22,
-          "rain": 236
+          "lo": 23,
+          "rain": 170,
+          "days": 9
         },
         {
           "m": 8,
-          "hi": 30,
-          "lo": 20,
-          "rain": 178
+          "hi": 31,
+          "lo": 22,
+          "rain": 113,
+          "days": 7
         },
         {
           "m": 9,
           "hi": 27,
-          "lo": 15,
-          "rain": 68
+          "lo": 16,
+          "rain": 54,
+          "days": 5
         },
         {
           "m": 10,
           "hi": 19,
-          "lo": 6,
-          "rain": 38
+          "lo": 9,
+          "rain": 29,
+          "days": 3
         },
         {
           "m": 11,
           "hi": 10,
-          "lo": -2,
-          "rain": 19
+          "lo": 1,
+          "rain": 14,
+          "days": 2
         },
         {
           "m": 12,
-          "hi": 3,
-          "lo": -8,
-          "rain": 3
+          "hi": 4,
+          "lo": -5,
+          "rain": 2,
+          "days": 1
         }
       ],
       "climateCity": "Beijing",
-      "climateLat": 39.919565999999996,
-      "climateLng": 116.30631899999999,
-      "climateYears": 10,
+      "climateLat": 39.93,
+      "climateLng": 116.28,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -1864,81 +1976,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 13,
-          "lo": 4,
-          "rain": 37
+          "hi": 14,
+          "lo": 6,
+          "rain": 43,
+          "days": 4
         },
         {
           "m": 2,
           "hi": 15,
-          "lo": 6,
-          "rain": 29
+          "lo": 7,
+          "rain": 33,
+          "days": 4
         },
         {
           "m": 3,
           "hi": 17,
-          "lo": 7,
-          "rain": 57
+          "lo": 9,
+          "rain": 42,
+          "days": 4
         },
         {
           "m": 4,
           "hi": 19,
-          "lo": 9,
-          "rain": 61
+          "lo": 11,
+          "rain": 47,
+          "days": 6
         },
         {
           "m": 5,
-          "hi": 23,
-          "lo": 13,
-          "rain": 48
+          "hi": 22,
+          "lo": 15,
+          "rain": 42,
+          "days": 5
         },
         {
           "m": 6,
-          "hi": 28,
-          "lo": 18,
-          "rain": 38
+          "hi": 26,
+          "lo": 19,
+          "rain": 27,
+          "days": 3
         },
         {
           "m": 7,
-          "hi": 31,
-          "lo": 21,
-          "rain": 33
+          "hi": 29,
+          "lo": 22,
+          "rain": 27,
+          "days": 2
         },
         {
           "m": 8,
-          "hi": 31,
-          "lo": 21,
-          "rain": 41
+          "hi": 30,
+          "lo": 22,
+          "rain": 51,
+          "days": 4
         },
         {
           "m": 9,
           "hi": 27,
-          "lo": 18,
-          "rain": 67
+          "lo": 19,
+          "rain": 86,
+          "days": 6
         },
         {
           "m": 10,
           "hi": 23,
-          "lo": 14,
-          "rain": 77
+          "lo": 15,
+          "rain": 84,
+          "days": 7
         },
         {
           "m": 11,
-          "hi": 17,
-          "lo": 9,
-          "rain": 69
+          "hi": 18,
+          "lo": 10,
+          "rain": 48,
+          "days": 5
         },
         {
           "m": 12,
-          "hi": 14,
-          "lo": 6,
-          "rain": 43
+          "hi": 15,
+          "lo": 7,
+          "rain": 38,
+          "days": 4
         }
       ],
       "climateCity": "Barcelona",
-      "climateLat": 41.4036299,
-      "climateLng": 2.1743558,
-      "climateYears": 10,
+      "climateLat": 41.293,
+      "climateLng": 2.07,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -2032,80 +2160,96 @@
         {
           "m": 1,
           "hi": 32,
-          "lo": 21,
-          "rain": 11
+          "lo": 23,
+          "rain": 12,
+          "days": 2
         },
         {
           "m": 2,
-          "hi": 36,
-          "lo": 22,
-          "rain": 3
+          "hi": 33,
+          "lo": 23,
+          "rain": 8,
+          "days": 1
         },
         {
           "m": 3,
-          "hi": 38,
-          "lo": 24,
-          "rain": 16
+          "hi": 34,
+          "lo": 25,
+          "rain": 18,
+          "days": 1
         },
         {
           "m": 4,
-          "hi": 38,
+          "hi": 35,
           "lo": 26,
-          "rain": 37
+          "rain": 57,
+          "days": 4
         },
         {
           "m": 5,
           "hi": 35,
           "lo": 26,
-          "rain": 174
+          "rain": 202,
+          "days": 13
         },
         {
           "m": 6,
-          "hi": 31,
-          "lo": 25,
-          "rain": 263
+          "hi": 34,
+          "lo": 26,
+          "rain": 224,
+          "days": 16
         },
         {
           "m": 7,
-          "hi": 30,
-          "lo": 24,
-          "rain": 249
+          "hi": 33,
+          "lo": 25,
+          "rain": 231,
+          "days": 19
         },
         {
           "m": 8,
-          "hi": 30,
-          "lo": 24,
-          "rain": 201
+          "hi": 33,
+          "lo": 25,
+          "rain": 219,
+          "days": 17
         },
         {
           "m": 9,
-          "hi": 30,
-          "lo": 24,
-          "rain": 208
+          "hi": 33,
+          "lo": 25,
+          "rain": 273,
+          "days": 18
         },
         {
           "m": 10,
-          "hi": 30,
-          "lo": 24,
-          "rain": 253
+          "hi": 32,
+          "lo": 25,
+          "rain": 240,
+          "days": 16
         },
         {
           "m": 11,
-          "hi": 30,
-          "lo": 23,
-          "rain": 108
+          "hi": 32,
+          "lo": 25,
+          "rain": 128,
+          "days": 9
         },
         {
           "m": 12,
-          "hi": 30,
-          "lo": 22,
-          "rain": 47
+          "hi": 32,
+          "lo": 24,
+          "rain": 41,
+          "days": 5
         }
       ],
       "climateCity": "Ho Chi Minh City",
-      "climateLat": 10.755345,
-      "climateLng": 106.683944,
-      "climateYears": 10,
+      "climateLat": 10.78,
+      "climateLng": 106.7,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -2244,80 +2388,96 @@
         {
           "m": 1,
           "hi": 24,
-          "lo": 18,
-          "rain": 24
+          "lo": 15,
+          "rain": 21,
+          "days": 3
         },
         {
           "m": 2,
-          "hi": 25,
-          "lo": 18,
-          "rain": 23
+          "hi": 26,
+          "lo": 16,
+          "rain": 10,
+          "days": 2
         },
         {
           "m": 3,
-          "hi": 28,
-          "lo": 21,
-          "rain": 25
+          "hi": 29,
+          "lo": 19,
+          "rain": 22,
+          "days": 3
         },
         {
           "m": 4,
-          "hi": 31,
-          "lo": 24,
-          "rain": 18
+          "hi": 34,
+          "lo": 22,
+          "rain": 3,
+          "days": 2
         },
         {
           "m": 5,
-          "hi": 35,
-          "lo": 27,
-          "rain": 10
+          "hi": 38,
+          "lo": 26,
+          "rain": 0,
+          "days": 1
         },
         {
           "m": 6,
-          "hi": 38,
-          "lo": 30,
-          "rain": 3
+          "hi": 40,
+          "lo": 29,
+          "rain": 0,
+          "days": 0
         },
         {
           "m": 7,
-          "hi": 40,
-          "lo": 32,
-          "rain": 4
+          "hi": 42,
+          "lo": 31,
+          "rain": 1,
+          "days": 2
         },
         {
           "m": 8,
-          "hi": 40,
+          "hi": 42,
           "lo": 32,
-          "rain": 17
+          "rain": 0,
+          "days": 0
         },
         {
           "m": 9,
-          "hi": 38,
-          "lo": 31,
-          "rain": 1
+          "hi": 40,
+          "lo": 29,
+          "rain": 0,
+          "days": 1
         },
         {
           "m": 10,
-          "hi": 35,
-          "lo": 28,
-          "rain": 3
+          "hi": 36,
+          "lo": 25,
+          "rain": 2,
+          "days": 2
         },
         {
           "m": 11,
-          "hi": 30,
-          "lo": 25,
-          "rain": 7
+          "hi": 31,
+          "lo": 21,
+          "rain": 6,
+          "days": 2
         },
         {
           "m": 12,
-          "hi": 26,
-          "lo": 21,
-          "rain": 17
+          "hi": 27,
+          "lo": 17,
+          "rain": 15,
+          "days": 3
         }
       ],
       "climateCity": "Dubai",
-      "climateLat": 25.0269209,
-      "climateLng": 55.113197,
-      "climateYears": 10,
+      "climateLat": 25.25,
+      "climateLng": 55.333,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -2445,81 +2605,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 18,
-          "lo": 13,
-          "rain": 104
+          "hi": 19,
+          "lo": 14,
+          "rain": 91,
+          "days": 14
         },
         {
           "m": 2,
-          "hi": 18,
-          "lo": 13,
-          "rain": 88
+          "hi": 20,
+          "lo": 14,
+          "rain": 143,
+          "days": 13
         },
         {
           "m": 3,
-          "hi": 21,
-          "lo": 15,
-          "rain": 149
+          "hi": 23,
+          "lo": 16,
+          "rain": 157,
+          "days": 15
         },
         {
           "m": 4,
-          "hi": 25,
+          "hi": 26,
           "lo": 19,
-          "rain": 131
+          "rain": 153,
+          "days": 14
         },
         {
           "m": 5,
-          "hi": 28,
-          "lo": 22,
-          "rain": 233
+          "hi": 30,
+          "lo": 23,
+          "rain": 240,
+          "days": 15
         },
         {
           "m": 6,
-          "hi": 30,
+          "hi": 33,
           "lo": 25,
-          "rain": 318
+          "rain": 345,
+          "days": 16
         },
         {
           "m": 7,
-          "hi": 31,
-          "lo": 26,
-          "rain": 212
+          "hi": 35,
+          "lo": 27,
+          "rain": 226,
+          "days": 12
         },
         {
           "m": 8,
-          "hi": 30,
+          "hi": 34,
           "lo": 26,
-          "rain": 233
+          "rain": 338,
+          "days": 15
         },
         {
           "m": 9,
-          "hi": 29,
-          "lo": 24,
-          "rain": 179
+          "hi": 32,
+          "lo": 25,
+          "rain": 315,
+          "days": 13
         },
         {
           "m": 10,
-          "hi": 26,
+          "hi": 28,
           "lo": 22,
-          "rain": 171
+          "rain": 150,
+          "days": 13
         },
         {
           "m": 11,
-          "hi": 23,
-          "lo": 19,
-          "rain": 121
+          "hi": 25,
+          "lo": 20,
+          "rain": 83,
+          "days": 12
         },
         {
           "m": 12,
-          "hi": 19,
-          "lo": 15,
-          "rain": 92
+          "hi": 21,
+          "lo": 16,
+          "rain": 89,
+          "days": 13
         }
       ],
       "climateCity": "Taipei",
-      "climateLat": 25.036838,
-      "climateLng": 121.50216479999999,
-      "climateYears": 10,
+      "climateLat": 25.0377,
+      "climateLng": 121.5149,
+      "climateSource": "cwa",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -2757,81 +2933,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 28,
+          "hi": 33,
           "lo": 24,
-          "rain": 317
+          "rain": 345,
+          "days": 27
         },
         {
           "m": 2,
-          "hi": 28,
+          "hi": 33,
           "lo": 24,
-          "rain": 289
+          "rain": 274,
+          "days": 22
         },
         {
           "m": 3,
-          "hi": 28,
+          "hi": 34,
           "lo": 24,
-          "rain": 230
+          "rain": 234,
+          "days": 20
         },
         {
           "m": 4,
-          "hi": 29,
-          "lo": 24,
-          "rain": 119
+          "hi": 34,
+          "lo": 25,
+          "rain": 88,
+          "days": 9
         },
         {
           "m": 5,
-          "hi": 28,
+          "hi": 33,
           "lo": 24,
-          "rain": 71
+          "rain": 93,
+          "days": 8
         },
         {
           "m": 6,
-          "hi": 27,
-          "lo": 23,
-          "rain": 81
+          "hi": 31,
+          "lo": 24,
+          "rain": 53,
+          "days": 6
         },
         {
           "m": 7,
-          "hi": 27,
-          "lo": 22,
-          "rain": 52
+          "hi": 30,
+          "lo": 23,
+          "rain": 55,
+          "days": 4
         },
         {
           "m": 8,
-          "hi": 27,
-          "lo": 22,
-          "rain": 28
+          "hi": 30,
+          "lo": 23,
+          "rain": 25,
+          "days": 4
         },
         {
           "m": 9,
-          "hi": 29,
+          "hi": 31,
           "lo": 23,
-          "rain": 59
+          "rain": 47,
+          "days": 8
         },
         {
           "m": 10,
-          "hi": 30,
+          "hi": 34,
           "lo": 24,
-          "rain": 95
+          "rain": 63,
+          "days": 12
         },
         {
           "m": 11,
-          "hi": 30,
+          "hi": 33,
           "lo": 24,
-          "rain": 204
+          "rain": 179,
+          "days": 16
         },
         {
           "m": 12,
-          "hi": 29,
+          "hi": 33,
           "lo": 24,
-          "rain": 298
+          "rain": 276,
+          "days": 22
         }
       ],
       "climateCity": "Bali",
-      "climateLat": -8.6564332,
-      "climateLng": 115.21248989999998,
-      "climateYears": 10,
+      "climateLat": -8.65,
+      "climateLng": 115.22,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1961,
+        1990
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -3014,81 +3206,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 29,
-          "lo": 22,
-          "rain": 250
+          "hi": 33,
+          "lo": 23,
+          "rain": 190,
+          "days": 11
         },
         {
           "m": 2,
-          "hi": 30,
-          "lo": 22,
-          "rain": 136
+          "hi": 33,
+          "lo": 24,
+          "rain": 210,
+          "days": 12
         },
         {
           "m": 3,
-          "hi": 31,
-          "lo": 22,
-          "rain": 195
+          "hi": 34,
+          "lo": 24,
+          "rain": 274,
+          "days": 16
         },
         {
           "m": 4,
-          "hi": 31,
-          "lo": 23,
-          "rain": 211
+          "hi": 34,
+          "lo": 24,
+          "rain": 299,
+          "days": 16
         },
         {
           "m": 5,
-          "hi": 30,
+          "hi": 33,
           "lo": 24,
-          "rain": 213
+          "rain": 243,
+          "days": 14
         },
         {
           "m": 6,
-          "hi": 29,
-          "lo": 23,
-          "rain": 212
+          "hi": 33,
+          "lo": 24,
+          "rain": 129,
+          "days": 9
         },
         {
           "m": 7,
-          "hi": 29,
-          "lo": 23,
-          "rain": 166
+          "hi": 33,
+          "lo": 24,
+          "rain": 141,
+          "days": 10
         },
         {
           "m": 8,
-          "hi": 29,
-          "lo": 23,
-          "rain": 191
+          "hi": 33,
+          "lo": 24,
+          "rain": 169,
+          "days": 11
         },
         {
           "m": 9,
-          "hi": 29,
-          "lo": 23,
-          "rain": 208
+          "hi": 33,
+          "lo": 24,
+          "rain": 198,
+          "days": 13
         },
         {
           "m": 10,
-          "hi": 29,
-          "lo": 23,
-          "rain": 248
+          "hi": 33,
+          "lo": 24,
+          "rain": 280,
+          "days": 17
         },
         {
           "m": 11,
-          "hi": 29,
-          "lo": 23,
-          "rain": 348
+          "hi": 32,
+          "lo": 24,
+          "rain": 330,
+          "days": 18
         },
         {
           "m": 12,
-          "hi": 29,
-          "lo": 22,
-          "rain": 343
+          "hi": 32,
+          "lo": 23,
+          "rain": 261,
+          "days": 15
         }
       ],
       "climateCity": "Kuala Lumpur",
-      "climateLat": 3.2378844,
-      "climateLng": 101.6840385,
-      "climateYears": 10,
+      "climateLat": 3.07,
+      "climateLng": 101.63,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1971,
+        2000
+      ],
       "holidays": [
         {
           "date": "2026-02-17",
@@ -3251,81 +3459,85 @@
       "climate": [
         {
           "m": 1,
-          "hi": 26,
-          "lo": 12,
-          "rain": 10
+          "hi": 30,
+          "lo": 19,
+          "rain": 1
         },
         {
           "m": 2,
-          "hi": 31,
-          "lo": 16,
-          "rain": 36
+          "hi": 30,
+          "lo": 20,
+          "rain": 0
         },
         {
           "m": 3,
-          "hi": 35,
-          "lo": 21,
-          "rain": 37
+          "hi": 32,
+          "lo": 23,
+          "rain": 1
         },
         {
           "m": 4,
-          "hi": 39,
+          "hi": 33,
           "lo": 25,
-          "rain": 55
+          "rain": 0
         },
         {
           "m": 5,
-          "hi": 36,
-          "lo": 26,
-          "rain": 228
+          "hi": 34,
+          "lo": 27,
+          "rain": 16
         },
         {
           "m": 6,
-          "hi": 33,
+          "hi": 32,
           "lo": 27,
-          "rain": 271
+          "rain": 506
         },
         {
           "m": 7,
-          "hi": 32,
-          "lo": 27,
-          "rain": 444
+          "hi": 30,
+          "lo": 26,
+          "rain": 769
         },
         {
           "m": 8,
-          "hi": 31,
-          "lo": 26,
-          "rain": 429
+          "hi": 30,
+          "lo": 25,
+          "rain": 472
         },
         {
           "m": 9,
           "hi": 31,
-          "lo": 26,
-          "rain": 315
+          "lo": 25,
+          "rain": 356
         },
         {
           "m": 10,
-          "hi": 30,
-          "lo": 24,
-          "rain": 217
+          "hi": 33,
+          "lo": 25,
+          "rain": 82
         },
         {
           "m": 11,
-          "hi": 28,
-          "lo": 17,
-          "rain": 38
+          "hi": 34,
+          "lo": 24,
+          "rain": 9
         },
         {
           "m": 12,
-          "hi": 25,
-          "lo": 13,
-          "rain": 26
+          "hi": 32,
+          "lo": 21,
+          "rain": 3
         }
       ],
-      "climateCity": "Kolkata",
-      "climateLat": 22.5787154,
-      "climateLng": 88.4718362,
-      "climateYears": 10,
+      "climateCity": "Mumbai",
+      "climateLat": 18.9,
+      "climateLng": 72.817,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-26",
@@ -3518,81 +3730,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 29,
-          "lo": 25,
-          "rain": 109
+          "hi": 30,
+          "lo": 24,
+          "rain": 19,
+          "days": 3
         },
         {
           "m": 2,
-          "hi": 29,
-          "lo": 25,
-          "rain": 83
+          "hi": 31,
+          "lo": 24,
+          "rain": 22,
+          "days": 2
         },
         {
           "m": 3,
-          "hi": 31,
+          "hi": 32,
           "lo": 25,
-          "rain": 54
+          "rain": 22,
+          "days": 3
         },
         {
           "m": 4,
-          "hi": 32,
+          "hi": 34,
           "lo": 27,
-          "rain": 80
+          "rain": 23,
+          "days": 3
         },
         {
           "m": 5,
-          "hi": 32,
-          "lo": 28,
-          "rain": 210
+          "hi": 34,
+          "lo": 27,
+          "rain": 159,
+          "days": 9
         },
         {
           "m": 6,
-          "hi": 30,
+          "hi": 33,
           "lo": 27,
-          "rain": 318
+          "rain": 253,
+          "days": 14
         },
         {
           "m": 7,
-          "hi": 29,
-          "lo": 27,
-          "rain": 375
+          "hi": 32,
+          "lo": 26,
+          "rain": 432,
+          "days": 19
         },
         {
           "m": 8,
-          "hi": 29,
-          "lo": 27,
-          "rain": 374
+          "hi": 31,
+          "lo": 26,
+          "rain": 493,
+          "days": 19
         },
         {
           "m": 9,
-          "hi": 29,
-          "lo": 27,
-          "rain": 316
+          "hi": 31,
+          "lo": 26,
+          "rain": 396,
+          "days": 18
         },
         {
           "m": 10,
-          "hi": 29,
-          "lo": 27,
-          "rain": 374
+          "hi": 31,
+          "lo": 26,
+          "rain": 221,
+          "days": 14
         },
         {
           "m": 11,
-          "hi": 29,
-          "lo": 27,
-          "rain": 188
+          "hi": 31,
+          "lo": 25,
+          "rain": 120,
+          "days": 10
         },
         {
           "m": 12,
-          "hi": 29,
-          "lo": 26,
-          "rain": 211
+          "hi": 30,
+          "lo": 25,
+          "rain": 99,
+          "days": 8
         }
       ],
-      "climateCity": "Iloilo",
-      "climateLat": 10.7022163,
-      "climateLng": 122.56024250000002,
-      "climateYears": 10,
+      "climateCity": "Manila",
+      "climateLat": 14.583,
+      "climateLng": 120.967,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -3801,80 +4029,96 @@
         {
           "m": 1,
           "hi": 9,
-          "lo": 4,
-          "rain": 90
+          "lo": 3,
+          "rain": 87,
+          "days": 18
         },
         {
           "m": 2,
-          "hi": 10,
-          "lo": 5,
-          "rain": 65
+          "hi": 9,
+          "lo": 3,
+          "rain": 71,
+          "days": 15
         },
         {
           "m": 3,
-          "hi": 12,
-          "lo": 6,
-          "rain": 55
+          "hi": 11,
+          "lo": 4,
+          "rain": 63,
+          "days": 14
         },
         {
           "m": 4,
           "hi": 17,
-          "lo": 9,
-          "rain": 41
+          "lo": 8,
+          "rain": 45,
+          "days": 10
         },
         {
           "m": 5,
           "hi": 21,
-          "lo": 14,
-          "rain": 46
+          "lo": 12,
+          "rain": 33,
+          "days": 8
         },
         {
           "m": 6,
           "hi": 26,
-          "lo": 19,
-          "rain": 37
+          "lo": 16,
+          "rain": 25,
+          "days": 5
         },
         {
           "m": 7,
-          "hi": 29,
-          "lo": 22,
-          "rain": 29
+          "hi": 28,
+          "lo": 19,
+          "rain": 24,
+          "days": 4
         },
         {
           "m": 8,
-          "hi": 30,
-          "lo": 23,
-          "rain": 17
+          "hi": 29,
+          "lo": 19,
+          "rain": 24,
+          "days": 4
         },
         {
           "m": 9,
-          "hi": 26,
-          "lo": 20,
-          "rain": 37
+          "hi": 25,
+          "lo": 16,
+          "rain": 44,
+          "days": 6
         },
         {
           "m": 10,
-          "hi": 21,
-          "lo": 15,
-          "rain": 49
+          "hi": 20,
+          "lo": 12,
+          "rain": 71,
+          "days": 10
         },
         {
           "m": 11,
-          "hi": 16,
-          "lo": 11,
-          "rain": 73
+          "hi": 15,
+          "lo": 9,
+          "rain": 85,
+          "days": 13
         },
         {
           "m": 12,
-          "hi": 12,
-          "lo": 7,
-          "rain": 82
+          "hi": 11,
+          "lo": 5,
+          "rain": 107,
+          "days": 17
         }
       ],
       "climateCity": "Istanbul",
-      "climateLat": 41.03375,
-      "climateLng": 29.029934,
-      "climateYears": 10,
+      "climateLat": 40.97,
+      "climateLng": 29.08,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1929,
+        2000
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -4022,81 +4266,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 29,
-          "lo": 25,
-          "rain": 373
+          "hi": 31,
+          "lo": 24,
+          "rain": 222,
+          "days": 11
         },
         {
           "m": 2,
-          "hi": 29,
-          "lo": 24,
-          "rain": 242
+          "hi": 32,
+          "lo": 25,
+          "rain": 105,
+          "days": 7
         },
         {
           "m": 3,
-          "hi": 30,
+          "hi": 32,
           "lo": 25,
-          "rain": 337
+          "rain": 151,
+          "days": 9
         },
         {
           "m": 4,
-          "hi": 31,
-          "lo": 26,
-          "rain": 240
+          "hi": 32,
+          "lo": 25,
+          "rain": 164,
+          "days": 11
         },
         {
           "m": 5,
-          "hi": 31,
-          "lo": 27,
-          "rain": 317
+          "hi": 32,
+          "lo": 26,
+          "rain": 164,
+          "days": 11
         },
         {
           "m": 6,
-          "hi": 30,
+          "hi": 32,
           "lo": 26,
-          "rain": 287
+          "rain": 137,
+          "days": 10
         },
         {
           "m": 7,
-          "hi": 30,
-          "lo": 26,
-          "rain": 278
+          "hi": 31,
+          "lo": 25,
+          "rain": 145,
+          "days": 10
         },
         {
           "m": 8,
-          "hi": 30,
-          "lo": 26,
-          "rain": 272
+          "hi": 31,
+          "lo": 25,
+          "rain": 149,
+          "days": 11
         },
         {
           "m": 9,
-          "hi": 30,
-          "lo": 26,
-          "rain": 284
+          "hi": 32,
+          "lo": 25,
+          "rain": 125,
+          "days": 10
         },
         {
           "m": 10,
-          "hi": 30,
-          "lo": 26,
-          "rain": 352
+          "hi": 32,
+          "lo": 25,
+          "rain": 166,
+          "days": 12
         },
         {
           "m": 11,
-          "hi": 29,
-          "lo": 26,
-          "rain": 359
+          "hi": 31,
+          "lo": 25,
+          "rain": 254,
+          "days": 15
         },
         {
           "m": 12,
-          "hi": 29,
-          "lo": 25,
-          "rain": 470
+          "hi": 31,
+          "lo": 24,
+          "rain": 332,
+          "days": 16
         }
       ],
       "climateCity": "Singapore",
-      "climateLat": 1.3014156,
-      "climateLng": 103.7736549,
-      "climateYears": 10,
+      "climateLat": 1.368,
+      "climateLng": 103.982,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -4234,81 +4494,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 20,
-          "lo": 13,
-          "rain": 48
+          "hi": 19,
+          "lo": 15,
+          "rain": 33,
+          "days": 3
         },
         {
           "m": 2,
-          "hi": 21,
-          "lo": 14,
-          "rain": 52
+          "hi": 19,
+          "lo": 15,
+          "rain": 39,
+          "days": 4
         },
         {
           "m": 3,
-          "hi": 24,
+          "hi": 22,
           "lo": 18,
-          "rain": 111
+          "rain": 75,
+          "days": 6
         },
         {
           "m": 4,
-          "hi": 27,
+          "hi": 26,
           "lo": 21,
-          "rain": 140
+          "rain": 153,
+          "days": 8
         },
         {
           "m": 5,
           "hi": 29,
-          "lo": 24,
-          "rain": 256
+          "lo": 25,
+          "rain": 291,
+          "days": 12
         },
         {
           "m": 6,
-          "hi": 30,
+          "hi": 31,
           "lo": 27,
-          "rain": 313
+          "rain": 492,
+          "days": 16
         },
         {
           "m": 7,
-          "hi": 31,
+          "hi": 32,
           "lo": 27,
-          "rain": 216
+          "rain": 386,
+          "days": 16
         },
         {
           "m": 8,
-          "hi": 30,
+          "hi": 31,
           "lo": 27,
-          "rain": 335
+          "rain": 453,
+          "days": 15
         },
         {
           "m": 9,
-          "hi": 30,
+          "hi": 31,
           "lo": 26,
-          "rain": 230
+          "rain": 321,
+          "days": 12
         },
         {
           "m": 10,
           "hi": 28,
-          "lo": 23,
-          "rain": 85
+          "lo": 24,
+          "rain": 120,
+          "days": 5
         },
         {
           "m": 11,
           "hi": 25,
-          "lo": 19,
-          "rain": 56
+          "lo": 20,
+          "rain": 39,
+          "days": 3
         },
         {
           "m": 12,
-          "hi": 21,
-          "lo": 14,
-          "rain": 14
+          "hi": 20,
+          "lo": 16,
+          "rain": 29,
+          "days": 3
         }
       ],
       "climateCity": "Hong Kong",
-      "climateLat": 22.281816,
-      "climateLng": 114.15192599999999,
-      "climateYears": 10,
+      "climateLat": 22.302,
+      "climateLng": 114.174,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -4487,80 +4763,96 @@
         {
           "m": 1,
           "hi": 7,
-          "lo": -3,
-          "rain": 20
+          "lo": -1,
+          "rain": 55,
+          "days": 14
         },
         {
           "m": 2,
           "hi": 10,
-          "lo": -2,
-          "rain": 31
+          "lo": 0,
+          "rain": 72,
+          "days": 14
         },
         {
           "m": 3,
-          "hi": 18,
-          "lo": 4,
-          "rain": 31
+          "hi": 16,
+          "lo": 6,
+          "rain": 66,
+          "days": 14
         },
         {
           "m": 4,
-          "hi": 25,
+          "hi": 22,
           "lo": 10,
-          "rain": 53
+          "rain": 63,
+          "days": 13
         },
         {
           "m": 5,
-          "hi": 32,
-          "lo": 17,
-          "rain": 15
+          "hi": 28,
+          "lo": 14,
+          "rain": 41,
+          "days": 11
         },
         {
           "m": 6,
-          "hi": 38,
-          "lo": 22,
-          "rain": 2
+          "hi": 34,
+          "lo": 19,
+          "rain": 17,
+          "days": 8
         },
         {
           "m": 7,
-          "hi": 40,
-          "lo": 24,
-          "rain": 2
+          "hi": 36,
+          "lo": 20,
+          "rain": 3,
+          "days": 4
         },
         {
           "m": 8,
-          "hi": 37,
-          "lo": 21,
-          "rain": 0
+          "hi": 35,
+          "lo": 18,
+          "rain": 2,
+          "days": 3
         },
         {
           "m": 9,
-          "hi": 31,
-          "lo": 15,
-          "rain": 0
+          "hi": 30,
+          "lo": 13,
+          "rain": 5,
+          "days": 4
         },
         {
           "m": 10,
           "hi": 22,
           "lo": 8,
-          "rain": 9
+          "rain": 24,
+          "days": 8
         },
         {
           "m": 11,
-          "hi": 13,
-          "lo": 1,
-          "rain": 16
+          "hi": 14,
+          "lo": 4,
+          "rain": 51,
+          "days": 11
         },
         {
           "m": 12,
-          "hi": 7,
-          "lo": -3,
-          "rain": 11
+          "hi": 9,
+          "lo": 0,
+          "rain": 58,
+          "days": 13
         }
       ],
-      "climateCity": "Bukhara",
-      "climateLat": 39.7780322,
-      "climateLng": 64.4097633,
-      "climateYears": 10,
+      "climateCity": "Tashkent",
+      "climateLat": 41.333,
+      "climateLng": 69.3,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -4713,81 +5005,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 34,
-          "lo": 22,
-          "rain": 11
+          "hi": 31,
+          "lo": 20,
+          "rain": 4,
+          "days": 3
         },
         {
           "m": 2,
-          "hi": 36,
-          "lo": 23,
-          "rain": 16
+          "hi": 32,
+          "lo": 21,
+          "rain": 4,
+          "days": 6
         },
         {
           "m": 3,
-          "hi": 37,
-          "lo": 26,
-          "rain": 43
+          "hi": 35,
+          "lo": 23,
+          "rain": 41,
+          "days": 8
         },
         {
           "m": 4,
-          "hi": 37,
-          "lo": 26,
-          "rain": 61
+          "hi": 35,
+          "lo": 24,
+          "rain": 48,
+          "days": 11
         },
         {
           "m": 5,
           "hi": 35,
-          "lo": 26,
-          "rain": 127
+          "lo": 25,
+          "rain": 143,
+          "days": 13
         },
         {
           "m": 6,
           "hi": 33,
           "lo": 25,
-          "rain": 154
+          "rain": 195,
+          "days": 20
         },
         {
           "m": 7,
-          "hi": 32,
-          "lo": 25,
-          "rain": 158
+          "hi": 33,
+          "lo": 24,
+          "rain": 170,
+          "days": 25
         },
         {
           "m": 8,
           "hi": 32,
           "lo": 25,
-          "rain": 180
+          "rain": 170,
+          "days": 18
         },
         {
           "m": 9,
-          "hi": 31,
+          "hi": 32,
           "lo": 25,
-          "rain": 229
+          "rain": 305,
+          "days": 27
         },
         {
           "m": 10,
           "hi": 31,
-          "lo": 24,
-          "rain": 142
+          "lo": 22,
+          "rain": 227,
+          "days": 29
         },
         {
           "m": 11,
           "hi": 32,
-          "lo": 23,
-          "rain": 32
+          "lo": 22,
+          "rain": 62,
+          "days": 12
         },
         {
           "m": 12,
-          "hi": 33,
-          "lo": 21,
-          "rain": 6
+          "hi": 31,
+          "lo": 20,
+          "rain": 7,
+          "days": 6
         }
       ],
       "climateCity": "Siem Reap",
-      "climateLat": 13.366446499999999,
-      "climateLng": 103.8601195,
-      "climateYears": 10,
+      "climateLat": 13.37,
+      "climateLng": 103.85,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1982,
+        2024
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -5015,81 +5323,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 28,
-          "lo": 14,
-          "rain": 81
+          "hi": 27,
+          "lo": 20,
+          "rain": 91,
+          "days": 8
         },
         {
           "m": 2,
-          "hi": 27,
-          "lo": 13,
-          "rain": 66
+          "hi": 28,
+          "lo": 20,
+          "rain": 132,
+          "days": 9
         },
         {
           "m": 3,
-          "hi": 24,
-          "lo": 12,
-          "rain": 94
+          "hi": 26,
+          "lo": 18,
+          "rain": 118,
+          "days": 10
         },
         {
           "m": 4,
-          "hi": 20,
-          "lo": 8,
-          "rain": 40
+          "hi": 24,
+          "lo": 15,
+          "rain": 114,
+          "days": 8
         },
         {
           "m": 5,
-          "hi": 15,
-          "lo": 5,
-          "rain": 36
+          "hi": 22,
+          "lo": 12,
+          "rain": 101,
+          "days": 8
         },
         {
           "m": 6,
-          "hi": 11,
-          "lo": 2,
-          "rain": 38
+          "hi": 18,
+          "lo": 10,
+          "rain": 143,
+          "days": 9
         },
         {
           "m": 7,
-          "hi": 11,
-          "lo": 2,
-          "rain": 33
+          "hi": 18,
+          "lo": 9,
+          "rain": 80,
+          "days": 7
         },
         {
           "m": 8,
-          "hi": 13,
-          "lo": 2,
-          "rain": 35
+          "hi": 20,
+          "lo": 10,
+          "rain": 75,
+          "days": 6
         },
         {
           "m": 9,
-          "hi": 16,
-          "lo": 4,
-          "rain": 36
+          "hi": 22,
+          "lo": 12,
+          "rain": 63,
+          "days": 6
         },
         {
           "m": 10,
-          "hi": 20,
-          "lo": 7,
-          "rain": 68
+          "hi": 24,
+          "lo": 15,
+          "rain": 68,
+          "days": 8
         },
         {
           "m": 11,
-          "hi": 23,
-          "lo": 9,
-          "rain": 84
+          "hi": 25,
+          "lo": 17,
+          "rain": 91,
+          "days": 9
         },
         {
           "m": 12,
-          "hi": 26,
-          "lo": 12,
-          "rain": 70
+          "hi": 27,
+          "lo": 18,
+          "rain": 73,
+          "days": 8
         }
       ],
-      "climateCity": "Canberra",
-      "climateLat": -35.2811355,
-      "climateLng": 149.1484327,
-      "climateYears": 10,
+      "climateCity": "Sydney",
+      "climateLat": -33.861,
+      "climateLng": 151.205,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -5167,81 +5491,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 8,
-          "lo": 3,
-          "rain": 81
+          "hi": 9,
+          "lo": 4,
+          "rain": 58,
+          "days": 11
         },
         {
           "m": 2,
           "hi": 9,
           "lo": 4,
-          "rain": 64
+          "rain": 44,
+          "days": 10
         },
         {
           "m": 3,
-          "hi": 10,
-          "lo": 4,
-          "rain": 63
+          "hi": 12,
+          "lo": 5,
+          "rain": 37,
+          "days": 9
         },
         {
           "m": 4,
-          "hi": 13,
-          "lo": 5,
-          "rain": 40
+          "hi": 15,
+          "lo": 7,
+          "rain": 43,
+          "days": 9
         },
         {
           "m": 5,
-          "hi": 17,
-          "lo": 9,
-          "rain": 45
+          "hi": 18,
+          "lo": 10,
+          "rain": 45,
+          "days": 8
         },
         {
           "m": 6,
-          "hi": 20,
-          "lo": 12,
-          "rain": 58
+          "hi": 21,
+          "lo": 13,
+          "rain": 51,
+          "days": 9
         },
         {
           "m": 7,
-          "hi": 22,
-          "lo": 14,
-          "rain": 51
+          "hi": 24,
+          "lo": 15,
+          "rain": 43,
+          "days": 8
         },
         {
           "m": 8,
-          "hi": 22,
-          "lo": 14,
-          "rain": 52
+          "hi": 23,
+          "lo": 15,
+          "rain": 55,
+          "days": 9
         },
         {
           "m": 9,
           "hi": 20,
           "lo": 12,
-          "rain": 62
+          "rain": 50,
+          "days": 9
         },
         {
           "m": 10,
           "hi": 16,
           "lo": 10,
-          "rain": 90
+          "rain": 67,
+          "days": 11
         },
         {
           "m": 11,
-          "hi": 11,
+          "hi": 12,
           "lo": 6,
-          "rain": 91
+          "rain": 66,
+          "days": 11
         },
         {
           "m": 12,
           "hi": 9,
-          "lo": 5,
-          "rain": 90
+          "lo": 4,
+          "rain": 59,
+          "days": 11
         }
       ],
-      "climateCity": "Brighton",
-      "climateLat": 50.821373099999995,
-      "climateLng": -0.1509064,
-      "climateYears": 10,
+      "climateCity": "London",
+      "climateLat": 51.505,
+      "climateLng": -0.131,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -5344,81 +5684,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 3,
-          "lo": -2,
-          "rain": 55
+          "hi": 4,
+          "lo": -1,
+          "rain": 48,
+          "days": 10
         },
         {
           "m": 2,
-          "hi": 6,
+          "hi": 5,
           "lo": -1,
-          "rain": 48
+          "rain": 36,
+          "days": 8
         },
         {
           "m": 3,
-          "hi": 10,
+          "hi": 9,
           "lo": 1,
-          "rain": 40
+          "rain": 41,
+          "days": 9
         },
         {
           "m": 4,
-          "hi": 14,
-          "lo": 4,
-          "rain": 30
+          "hi": 15,
+          "lo": 5,
+          "rain": 29,
+          "days": 7
         },
         {
           "m": 5,
-          "hi": 19,
-          "lo": 8,
-          "rain": 36
+          "hi": 20,
+          "lo": 9,
+          "rain": 52,
+          "days": 8
         },
         {
           "m": 6,
-          "hi": 26,
-          "lo": 14,
-          "rain": 64
+          "hi": 23,
+          "lo": 13,
+          "rain": 58,
+          "days": 9
         },
         {
           "m": 7,
-          "hi": 26,
+          "hi": 25,
           "lo": 15,
-          "rain": 77
+          "rain": 72,
+          "days": 9
         },
         {
           "m": 8,
-          "hi": 26,
+          "hi": 25,
           "lo": 15,
-          "rain": 51
+          "rain": 58,
+          "days": 8
         },
         {
           "m": 9,
-          "hi": 22,
+          "hi": 20,
           "lo": 11,
-          "rain": 38
+          "rain": 47,
+          "days": 8
         },
         {
           "m": 10,
-          "hi": 16,
+          "hi": 14,
           "lo": 7,
-          "rain": 56
+          "rain": 44,
+          "days": 9
         },
         {
           "m": 11,
           "hi": 8,
-          "lo": 2,
-          "rain": 47
+          "lo": 3,
+          "rain": 42,
+          "days": 9
         },
         {
           "m": 12,
           "hi": 4,
           "lo": 0,
-          "rain": 49
+          "rain": 44,
+          "days": 10
         }
       ],
       "climateCity": "Berlin",
-      "climateLat": 52.521981399999994,
-      "climateLng": 13.413305999999999,
-      "climateYears": 10,
+      "climateLat": 52.467,
+      "climateLng": 13.402,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -5516,81 +5872,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 20,
-          "lo": 5,
-          "rain": 8
+          "hi": 21,
+          "lo": 8,
+          "rain": 5,
+          "days": 1
         },
         {
           "m": 2,
           "hi": 23,
-          "lo": 6,
-          "rain": 8
+          "lo": 10,
+          "rain": 5,
+          "days": 2
         },
         {
           "m": 3,
           "hi": 25,
-          "lo": 7,
-          "rain": 14
+          "lo": 11,
+          "rain": 10,
+          "days": 3
         },
         {
           "m": 4,
           "hi": 27,
-          "lo": 9,
-          "rain": 26
+          "lo": 13,
+          "rain": 17,
+          "days": 5
         },
         {
           "m": 5,
           "hi": 27,
-          "lo": 11,
-          "rain": 58
+          "lo": 14,
+          "rain": 46,
+          "days": 9
         },
         {
           "m": 6,
-          "hi": 24,
-          "lo": 11,
-          "rain": 139
+          "hi": 25,
+          "lo": 14,
+          "rain": 109,
+          "days": 14
         },
         {
           "m": 7,
-          "hi": 22,
-          "lo": 11,
-          "rain": 152
+          "hi": 24,
+          "lo": 13,
+          "rain": 133,
+          "days": 17
         },
         {
           "m": 8,
-          "hi": 21,
-          "lo": 11,
-          "rain": 170
+          "hi": 24,
+          "lo": 13,
+          "rain": 132,
+          "days": 17
         },
         {
           "m": 9,
-          "hi": 21,
-          "lo": 10,
-          "rain": 148
+          "hi": 23,
+          "lo": 13,
+          "rain": 124,
+          "days": 14
         },
         {
           "m": 10,
-          "hi": 21,
-          "lo": 8,
-          "rain": 65
+          "hi": 23,
+          "lo": 12,
+          "rain": 57,
+          "days": 9
         },
         {
           "m": 11,
-          "hi": 20,
-          "lo": 6,
-          "rain": 24
+          "hi": 22,
+          "lo": 10,
+          "rain": 15,
+          "days": 3
         },
         {
           "m": 12,
-          "hi": 20,
-          "lo": 5,
-          "rain": 6
+          "hi": 21,
+          "lo": 9,
+          "rain": 2,
+          "days": 1
         }
       ],
       "climateCity": "Mexico City",
-      "climateLat": 19.4847584,
-      "climateLng": -99.1178893,
-      "climateYears": 10,
+      "climateLat": 19.404,
+      "climateLng": -99.197,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -5665,17 +6037,88 @@
       ]
     },
     "Macau": {
-      "climateRejected": {
-        "checked": "2026-12-04",
-        "tried": [
-          {
-            "city": "Macau Peninsula",
-            "lat": 22.19982,
-            "lng": 113.5394888,
-            "issue": "Macau: 하루 일교차가 연평균 1.5도뿐 — 낮과 밤이 같다. 바다 격자를 읽었을 가능성 (마카오 사례 2026-10-07)"
-          }
-        ]
-      },
+      "climate": [
+        {
+          "m": 1,
+          "hi": 19,
+          "lo": 13,
+          "rain": 34
+        },
+        {
+          "m": 2,
+          "hi": 19,
+          "lo": 14,
+          "rain": 44
+        },
+        {
+          "m": 3,
+          "hi": 21,
+          "lo": 17,
+          "rain": 80
+        },
+        {
+          "m": 4,
+          "hi": 25,
+          "lo": 20,
+          "rain": 154
+        },
+        {
+          "m": 5,
+          "hi": 29,
+          "lo": 24,
+          "rain": 286
+        },
+        {
+          "m": 6,
+          "hi": 31,
+          "lo": 26,
+          "rain": 374
+        },
+        {
+          "m": 7,
+          "hi": 31,
+          "lo": 26,
+          "rain": 291
+        },
+        {
+          "m": 8,
+          "hi": 32,
+          "lo": 26,
+          "rain": 331
+        },
+        {
+          "m": 9,
+          "hi": 31,
+          "lo": 25,
+          "rain": 228
+        },
+        {
+          "m": 10,
+          "hi": 29,
+          "lo": 23,
+          "rain": 75
+        },
+        {
+          "m": 11,
+          "hi": 25,
+          "lo": 19,
+          "rain": 39
+        },
+        {
+          "m": 12,
+          "hi": 20,
+          "lo": 14,
+          "rain": 31
+        }
+      ],
+      "climateCity": "Cotai",
+      "climateLat": 22.16,
+      "climateLng": 113.565,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -5884,80 +6327,96 @@
         {
           "m": 1,
           "hi": -15,
-          "lo": -25,
-          "rain": 3
+          "lo": -26,
+          "rain": 3,
+          "days": 8
         },
         {
           "m": 2,
-          "hi": -11,
+          "hi": -10,
           "lo": -22,
-          "rain": 3
+          "rain": 3,
+          "days": 6
         },
         {
           "m": 3,
           "hi": -1,
-          "lo": -13,
-          "rain": 6
+          "lo": -14,
+          "rain": 4,
+          "days": 8
         },
         {
           "m": 4,
-          "hi": 7,
-          "lo": -5,
-          "rain": 12
+          "hi": 10,
+          "lo": -4,
+          "rain": 8,
+          "days": 8
         },
         {
           "m": 5,
-          "hi": 15,
-          "lo": 0,
-          "rain": 25
+          "hi": 18,
+          "lo": 3,
+          "rain": 20,
+          "days": 9
         },
         {
           "m": 6,
-          "hi": 21,
-          "lo": 7,
-          "rain": 61
+          "hi": 23,
+          "lo": 10,
+          "rain": 49,
+          "days": 15
         },
         {
           "m": 7,
-          "hi": 23,
-          "lo": 11,
-          "rain": 92
+          "hi": 25,
+          "lo": 13,
+          "rain": 68,
+          "days": 17
         },
         {
           "m": 8,
-          "hi": 20,
-          "lo": 8,
-          "rain": 97
+          "hi": 22,
+          "lo": 11,
+          "rain": 72,
+          "days": 16
         },
         {
           "m": 9,
-          "hi": 15,
-          "lo": 2,
-          "rain": 40
+          "hi": 17,
+          "lo": 4,
+          "rain": 28,
+          "days": 9
         },
         {
           "m": 10,
-          "hi": 4,
-          "lo": -6,
-          "rain": 12
+          "hi": 8,
+          "lo": -5,
+          "rain": 8,
+          "days": 8
         },
         {
           "m": 11,
-          "hi": -6,
+          "hi": -5,
           "lo": -16,
-          "rain": 10
+          "rain": 5,
+          "days": 9
         },
         {
           "m": 12,
-          "hi": -14,
+          "hi": -13,
           "lo": -23,
-          "rain": 3
+          "rain": 4,
+          "days": 9
         }
       ],
       "climateCity": "Ulaanbaatar",
-      "climateLat": 47.81860400000001,
-      "climateLng": 106.95074210000001,
-      "climateYears": 10,
+      "climateLat": 47.92,
+      "climateLng": 106.87,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1981,
+        2010
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -6125,81 +6584,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 8,
-          "lo": -2,
-          "rain": 14
+          "hi": 7,
+          "lo": 0,
+          "rain": 16,
+          "days": 4
         },
         {
           "m": 2,
-          "hi": 10,
-          "lo": -1,
-          "rain": 15
+          "hi": 9,
+          "lo": 0,
+          "rain": 18,
+          "days": 4
         },
         {
           "m": 3,
           "hi": 14,
-          "lo": 2,
-          "rain": 43
+          "lo": 4,
+          "rain": 29,
+          "days": 5
         },
         {
           "m": 4,
-          "hi": 21,
-          "lo": 7,
-          "rain": 36
+          "hi": 19,
+          "lo": 8,
+          "rain": 64,
+          "days": 9
         },
         {
           "m": 5,
-          "hi": 25,
-          "lo": 11,
-          "rain": 71
+          "hi": 24,
+          "lo": 13,
+          "rain": 83,
+          "days": 10
         },
         {
           "m": 6,
-          "hi": 30,
+          "hi": 29,
           "lo": 17,
-          "rain": 79
+          "rain": 84,
+          "days": 8
         },
         {
           "m": 7,
-          "hi": 33,
-          "lo": 19,
-          "rain": 34
+          "hi": 32,
+          "lo": 20,
+          "rain": 42,
+          "days": 6
         },
         {
           "m": 8,
-          "hi": 33,
-          "lo": 19,
-          "rain": 19
+          "hi": 32,
+          "lo": 20,
+          "rain": 39,
+          "days": 5
         },
         {
           "m": 9,
           "hi": 27,
-          "lo": 15,
-          "rain": 33
+          "lo": 16,
+          "rain": 35,
+          "days": 5
         },
         {
           "m": 10,
-          "hi": 21,
-          "lo": 9,
-          "rain": 37
+          "hi": 20,
+          "lo": 11,
+          "rain": 46,
+          "days": 6
         },
         {
           "m": 11,
-          "hi": 15,
-          "lo": 4,
-          "rain": 23
+          "hi": 13,
+          "lo": 5,
+          "rain": 34,
+          "days": 5
         },
         {
           "m": 12,
-          "hi": 9,
-          "lo": 0,
-          "rain": 17
+          "hi": 8,
+          "lo": 1,
+          "rain": 21,
+          "days": 4
         }
       ],
       "climateCity": "Tbilisi",
-      "climateLat": 41.6876775,
-      "climateLng": 44.810857,
-      "climateYears": 10,
+      "climateLat": 41.75,
+      "climateLng": 44.769,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -6387,81 +6862,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 24,
+          "hi": 23,
           "lo": 12,
-          "rain": 82
+          "rain": 42,
+          "days": 6
         },
         {
           "m": 2,
-          "hi": 24,
+          "hi": 22,
           "lo": 12,
-          "rain": 75
+          "rain": 40,
+          "days": 5
         },
         {
           "m": 3,
-          "hi": 21,
+          "hi": 20,
           "lo": 10,
-          "rain": 74
+          "rain": 45,
+          "days": 6
         },
         {
           "m": 4,
-          "hi": 18,
-          "lo": 8,
-          "rain": 94
+          "hi": 17,
+          "lo": 7,
+          "rain": 58,
+          "days": 8
         },
         {
           "m": 5,
           "hi": 15,
-          "lo": 6,
-          "rain": 97
+          "lo": 4,
+          "rain": 58,
+          "days": 7
         },
         {
           "m": 6,
-          "hi": 11,
-          "lo": 4,
-          "rain": 81
+          "hi": 12,
+          "lo": 1,
+          "rain": 68,
+          "days": 9
         },
         {
           "m": 7,
           "hi": 11,
-          "lo": 3,
-          "rain": 115
+          "lo": 1,
+          "rain": 64,
+          "days": 8
         },
         {
           "m": 8,
-          "hi": 12,
-          "lo": 3,
-          "rain": 80
+          "hi": 13,
+          "lo": 2,
+          "rain": 58,
+          "days": 7
         },
         {
           "m": 9,
-          "hi": 14,
-          "lo": 5,
-          "rain": 71
+          "hi": 15,
+          "lo": 4,
+          "rain": 42,
+          "days": 6
         },
         {
           "m": 10,
           "hi": 17,
           "lo": 6,
-          "rain": 93
+          "rain": 49,
+          "days": 7
         },
         {
           "m": 11,
           "hi": 19,
-          "lo": 9,
-          "rain": 83
+          "lo": 8,
+          "rain": 45,
+          "days": 7
         },
         {
           "m": 12,
-          "hi": 22,
-          "lo": 11,
-          "rain": 95
+          "hi": 21,
+          "lo": 10,
+          "rain": 48,
+          "days": 7
         }
       ],
       "climateCity": "Christchurch",
-      "climateLat": -43.5464991,
-      "climateLng": 172.5476348,
-      "climateYears": 10,
+      "climateLat": -43.489,
+      "climateLng": 172.527,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -6614,81 +7105,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 6,
-          "lo": 3,
-          "rain": 189
+          "hi": -1,
+          "lo": -7,
+          "rain": 61,
+          "days": 15
         },
         {
           "m": 2,
-          "hi": 6,
-          "lo": 2,
-          "rain": 122
+          "hi": 0,
+          "lo": -6,
+          "rain": 51,
+          "days": 12
         },
         {
           "m": 3,
-          "hi": 9,
-          "lo": 4,
-          "rain": 126
+          "hi": 5,
+          "lo": -2,
+          "rain": 66,
+          "days": 13
         },
         {
           "m": 4,
-          "hi": 12,
-          "lo": 7,
-          "rain": 92
+          "hi": 11,
+          "lo": 4,
+          "rain": 70,
+          "days": 12
         },
         {
           "m": 5,
-          "hi": 16,
+          "hi": 19,
           "lo": 10,
-          "rain": 62
+          "rain": 73,
+          "days": 12
         },
         {
           "m": 6,
-          "hi": 18,
-          "lo": 12,
-          "rain": 51
+          "hi": 24,
+          "lo": 15,
+          "rain": 72,
+          "days": 11
         },
         {
           "m": 7,
-          "hi": 22,
-          "lo": 15,
-          "rain": 24
+          "hi": 26,
+          "lo": 18,
+          "rain": 68,
+          "days": 10
         },
         {
           "m": 8,
-          "hi": 22,
-          "lo": 16,
-          "rain": 37
+          "hi": 25,
+          "lo": 17,
+          "rain": 80,
+          "days": 11
         },
         {
           "m": 9,
-          "hi": 18,
+          "hi": 21,
           "lo": 13,
-          "rain": 83
+          "rain": 83,
+          "days": 11
         },
         {
           "m": 10,
-          "hi": 13,
-          "lo": 9,
-          "rain": 158
+          "hi": 14,
+          "lo": 7,
+          "rain": 65,
+          "days": 11
         },
         {
           "m": 11,
-          "hi": 9,
-          "lo": 6,
-          "rain": 213
+          "hi": 7,
+          "lo": 2,
+          "rain": 76,
+          "days": 13
         },
         {
           "m": 12,
-          "hi": 6,
-          "lo": 3,
-          "rain": 204
+          "hi": 2,
+          "lo": -4,
+          "rain": 71,
+          "days": 15
         }
       ],
-      "climateCity": "Vancouver",
-      "climateLat": 49.2420477,
-      "climateLng": -123.11379869999999,
-      "climateYears": 10,
+      "climateCity": "Toronto",
+      "climateLat": 43.67,
+      "climateLng": -79.63,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1971,
+        2000
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -6801,81 +7308,82 @@
       "climate": [
         {
           "m": 1,
-          "hi": 15,
-          "lo": 4,
-          "rain": 98
+          "hi": 19,
+          "lo": 7,
+          "rain": 145
         },
         {
           "m": 2,
-          "hi": 14,
-          "lo": 4,
-          "rain": 187
+          "hi": 19,
+          "lo": 7,
+          "rain": 134
         },
         {
           "m": 3,
-          "hi": 14,
-          "lo": 4,
-          "rain": 100
+          "hi": 19,
+          "lo": 6,
+          "rain": 107
         },
         {
           "m": 4,
-          "hi": 14,
+          "hi": 20,
           "lo": 5,
           "rain": 43
         },
         {
           "m": 5,
-          "hi": 14,
-          "lo": 4,
+          "hi": 20,
+          "lo": 3,
           "rain": 9
         },
         {
           "m": 6,
-          "hi": 15,
-          "lo": 3,
-          "rain": 22
+          "hi": 20,
+          "lo": 0,
+          "rain": 2
         },
         {
           "m": 7,
-          "hi": 15,
-          "lo": 3,
-          "rain": 7
+          "hi": 19,
+          "lo": 0,
+          "rain": 4
         },
         {
           "m": 8,
-          "hi": 16,
-          "lo": 3,
-          "rain": 6
+          "hi": 20,
+          "lo": 2,
+          "rain": 9
         },
         {
           "m": 9,
-          "hi": 16,
+          "hi": 20,
           "lo": 4,
-          "rain": 13
+          "rain": 22
         },
         {
           "m": 10,
-          "hi": 16,
-          "lo": 4,
-          "rain": 55
+          "hi": 21,
+          "lo": 6,
+          "rain": 39
         },
         {
           "m": 11,
-          "hi": 16,
-          "lo": 4,
-          "rain": 93
+          "hi": 21,
+          "lo": 6,
+          "rain": 72
         },
         {
           "m": 12,
-          "hi": 15,
-          "lo": 4,
-          "rain": 129
+          "hi": 19,
+          "lo": 6,
+          "rain": 123
         }
       ],
       "climateCity": "Cusco",
-      "climateLat": -13.5183913,
-      "climateLng": -71.9772042,
-      "climateYears": 10,
+      "climateLat": -13.55,
+      "climateLng": -71.98,
+      "climateSource": "wwis",
+      "climatePeriod": null,
       "holidays": [
         {
           "date": "2026-01-01",
@@ -7054,80 +7562,96 @@
         {
           "m": 1,
           "hi": 28,
-          "lo": 22,
-          "rain": 75
+          "lo": 21,
+          "rain": 118,
+          "days": 7
         },
         {
           "m": 2,
-          "hi": 28,
-          "lo": 22,
-          "rain": 97
+          "hi": 27,
+          "lo": 20,
+          "rain": 112,
+          "days": 6
         },
         {
           "m": 3,
-          "hi": 25,
-          "lo": 20,
-          "rain": 111
+          "hi": 26,
+          "lo": 19,
+          "rain": 112,
+          "days": 6
         },
         {
           "m": 4,
           "hi": 22,
-          "lo": 17,
-          "rain": 96
+          "lo": 15,
+          "rain": 108,
+          "days": 7
         },
         {
           "m": 5,
-          "hi": 17,
-          "lo": 13,
-          "rain": 81
+          "hi": 18,
+          "lo": 12,
+          "rain": 83,
+          "days": 5
         },
         {
           "m": 6,
-          "hi": 14,
-          "lo": 10,
-          "rain": 44
+          "hi": 16,
+          "lo": 9,
+          "rain": 55,
+          "days": 5
         },
         {
           "m": 7,
           "hi": 14,
-          "lo": 9,
-          "rain": 62
+          "lo": 8,
+          "rain": 64,
+          "days": 5
         },
         {
           "m": 8,
-          "hi": 15,
+          "hi": 17,
           "lo": 10,
-          "rain": 69
+          "rain": 62,
+          "days": 5
         },
         {
           "m": 9,
           "hi": 18,
           "lo": 12,
-          "rain": 71
+          "rain": 73,
+          "days": 6
         },
         {
           "m": 10,
           "hi": 21,
-          "lo": 15,
-          "rain": 72
+          "lo": 14,
+          "rain": 105,
+          "days": 8
         },
         {
           "m": 11,
-          "hi": 24,
-          "lo": 18,
-          "rain": 79
+          "hi": 25,
+          "lo": 17,
+          "rain": 103,
+          "days": 7
         },
         {
           "m": 12,
           "hi": 27,
-          "lo": 20,
-          "rain": 84
+          "lo": 19,
+          "rain": 113,
+          "days": 7
         }
       ],
       "climateCity": "Buenos Aires",
-      "climateLat": -34.6086531,
-      "climateLng": -58.3782121,
-      "climateYears": 10,
+      "climateLat": -34.559,
+      "climateLng": -58.42,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",
@@ -7320,81 +7844,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": 22,
-          "lo": 6,
-          "rain": 1
+          "hi": 19,
+          "lo": 10,
+          "rain": 5,
+          "days": 4
         },
         {
           "m": 2,
-          "hi": 24,
-          "lo": 8,
-          "rain": 0
+          "hi": 20,
+          "lo": 10,
+          "rain": 4,
+          "days": 4
         },
         {
           "m": 3,
-          "hi": 29,
+          "hi": 23,
           "lo": 12,
-          "rain": 0
+          "rain": 6,
+          "days": 3
         },
         {
           "m": 4,
-          "hi": 35,
-          "lo": 17,
-          "rain": 0
+          "hi": 28,
+          "lo": 15,
+          "rain": 1,
+          "days": 1
         },
         {
           "m": 5,
-          "hi": 39,
-          "lo": 21,
-          "rain": 0
+          "hi": 32,
+          "lo": 18,
+          "rain": 0,
+          "days": 1
         },
         {
           "m": 6,
-          "hi": 41,
-          "lo": 24,
-          "rain": 0
+          "hi": 35,
+          "lo": 21,
+          "rain": 0,
+          "days": 0
         },
         {
           "m": 7,
-          "hi": 41,
-          "lo": 25,
-          "rain": 0
+          "hi": 35,
+          "lo": 23,
+          "rain": 0,
+          "days": 0
         },
         {
           "m": 8,
-          "hi": 42,
-          "lo": 25,
-          "rain": 1
+          "hi": 35,
+          "lo": 23,
+          "rain": 0,
+          "days": 0
         },
         {
           "m": 9,
-          "hi": 40,
-          "lo": 23,
-          "rain": 0
+          "hi": 33,
+          "lo": 22,
+          "rain": 0,
+          "days": 0
         },
         {
           "m": 10,
-          "hi": 35,
+          "hi": 30,
           "lo": 19,
-          "rain": 0
+          "rain": 0,
+          "days": 1
         },
         {
           "m": 11,
-          "hi": 29,
-          "lo": 14,
-          "rain": 0
+          "hi": 25,
+          "lo": 15,
+          "rain": 4,
+          "days": 2
         },
         {
           "m": 12,
-          "hi": 24,
-          "lo": 9,
-          "rain": 0
+          "hi": 20,
+          "lo": 11,
+          "rain": 5,
+          "days": 3
         }
       ],
-      "climateCity": "Luxor",
-      "climateLat": 25.7193971,
-      "climateLng": 32.6561666,
-      "climateYears": 10,
+      "climateCity": "Cairo",
+      "climateLat": 30.0833,
+      "climateLng": 31.2833,
+      "climateSource": "wwis",
+      "climatePeriod": [
+        1981,
+        2010
+      ],
       "holidays": [
         {
           "date": "2026-01-07",
@@ -7562,81 +8102,97 @@
       "climate": [
         {
           "m": 1,
-          "hi": -6,
-          "lo": -17,
-          "rain": 21
+          "hi": 1,
+          "lo": -8,
+          "rain": 35,
+          "days": 6
         },
         {
           "m": 2,
-          "hi": -4,
-          "lo": -16,
-          "rain": 27
+          "hi": 3,
+          "lo": -6,
+          "rain": 43,
+          "days": 7
         },
         {
           "m": 3,
-          "hi": 2,
-          "lo": -8,
-          "rain": 51
+          "hi": 10,
+          "lo": 0,
+          "rain": 72,
+          "days": 9
         },
         {
           "m": 4,
-          "hi": 8,
-          "lo": -2,
-          "rain": 90
+          "hi": 18,
+          "lo": 7,
+          "rain": 112,
+          "days": 10
         },
         {
           "m": 5,
-          "hi": 13,
-          "lo": 2,
-          "rain": 87
+          "hi": 23,
+          "lo": 12,
+          "rain": 99,
+          "days": 9
         },
         {
           "m": 6,
-          "hi": 16,
-          "lo": 6,
-          "rain": 42
+          "hi": 28,
+          "lo": 16,
+          "rain": 59,
+          "days": 7
         },
         {
           "m": 7,
-          "hi": 20,
-          "lo": 9,
-          "rain": 34
+          "hi": 31,
+          "lo": 19,
+          "rain": 43,
+          "days": 7
         },
         {
           "m": 8,
-          "hi": 19,
-          "lo": 8,
-          "rain": 31
+          "hi": 30,
+          "lo": 17,
+          "rain": 34,
+          "days": 5
         },
         {
           "m": 9,
-          "hi": 15,
-          "lo": 3,
-          "rain": 26
+          "hi": 25,
+          "lo": 12,
+          "rain": 28,
+          "days": 3
         },
         {
           "m": 10,
-          "hi": 7,
-          "lo": -3,
-          "rain": 35
+          "hi": 17,
+          "lo": 5,
+          "rain": 50,
+          "days": 6
         },
         {
           "m": 11,
-          "hi": 1,
-          "lo": -9,
-          "rain": 40
+          "hi": 8,
+          "lo": -1,
+          "rain": 55,
+          "days": 7
         },
         {
           "m": 12,
-          "hi": -4,
-          "lo": -15,
-          "rain": 26
+          "hi": 2,
+          "lo": -6,
+          "rain": 44,
+          "days": 7
         }
       ],
       "climateCity": "Almaty",
-      "climateLat": 43.2340538,
-      "climateLng": 76.9758408,
-      "climateYears": 10,
+      "climateLat": 43.239,
+      "climateLng": 76.933,
+      "climateSource": "wmo",
+      "climatePeriod": [
+        1991,
+        2020
+      ],
       "holidays": [
         {
           "date": "2026-01-01",

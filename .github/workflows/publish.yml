@@ -538,8 +538,8 @@ jobs:
             const ess = fs.existsSync('src/content/essentials')
               ? fs.readdirSync('src/content/essentials').map((f) => f.replace('.md', ''))
               : [];
-            // climateRejected = checked and every venue point read implausible
-            // figures (Macau, a sea cell): not missing, the monthly refresh retries.
+            // climateRejected = no weather station near any of its cities and only
+            // implausible figures elsewhere: not missing, the monthly refresh retries.
             const noClimate = cs.filter((c) => !((cf[c.name] || {}).climate || []).length && !(cf[c.name] || {}).climateRejected);
             const noEssentials = cs.filter((c) => !ess.includes(c.slug));
             console.log(JSON.stringify({
@@ -555,6 +555,7 @@ jobs:
             # Only the missing ones: a full pass here re-asked every country
             # daily for as long as one of them stayed without climate.
             ONLY=$(echo "$MISSING" | node -e "process.stdout.write(JSON.parse(require('fs').readFileSync(0,'utf8')).climate.join(','))")
+            node scripts/refresh-climate-stations.mjs || echo "::warning::weather stations not refreshed"
             node scripts/refresh-country-facts.mjs "--only=$ONLY"
           fi
           if echo "$MISSING" | grep -q '"essentials":\[\]'; then
@@ -887,7 +888,7 @@ jobs:
           # essentials-topics-i18n / static-pages-i18n: their translators joined
           # this workflow on 2026-09-02; unstaged, a re-translation would be
           # produced every night and dropped every night.
-          git add data/places-budget.json data/topic-yield.json data/visual-audit.json data/hero-pins.json data/translation-quality.json $( [ -f data/prose-patches.json ] && echo data/prose-patches.json ) $( [ -f data/hours-fix-failed.json ] && echo data/hours-fix-failed.json ) $( [ -f data/misfiled-places.json ] && echo data/misfiled-places.json ) src/content/posts src/content/i18n data/published.json public/wall data/wall.json src/i18n/places.json src/i18n/country-blurbs.json src/i18n/regions.json src/i18n/holidays.json src/content/itineraries src/content/itineraries-i18n data/itineraries-state.json data/logs/itinerary-last-run.txt data/country-facts.json data/essentials-facts.json src/content/essentials src/content/essentials-i18n src/content/essentials-topics-i18n src/content/static-pages-i18n
+          git add data/places-budget.json data/topic-yield.json data/visual-audit.json data/hero-pins.json data/translation-quality.json $( [ -f data/prose-patches.json ] && echo data/prose-patches.json ) $( [ -f data/hours-fix-failed.json ] && echo data/hours-fix-failed.json ) $( [ -f data/misfiled-places.json ] && echo data/misfiled-places.json ) src/content/posts src/content/i18n data/published.json public/wall data/wall.json src/i18n/places.json src/i18n/country-blurbs.json src/i18n/regions.json src/i18n/holidays.json src/content/itineraries src/content/itineraries-i18n data/itineraries-state.json data/logs/itinerary-last-run.txt data/country-facts.json data/climate-stations.json data/essentials-facts.json src/content/essentials src/content/essentials-i18n src/content/essentials-topics-i18n src/content/static-pages-i18n
           # Count PUBLISHED and HELD separately. The gate flips a defective new
           # post to draft before this commit, and format-post-list already skips
           # drafts — but this count didn't, so the report said "새 글 6개" over

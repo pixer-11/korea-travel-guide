@@ -1,6 +1,6 @@
 name: Refresh country facts (climate + holidays)
 
-# Monthly refresh of data/country-facts.json (NASA POWER climate + public
+# Monthly refresh of data/country-facts.json (weather-station averages + public
 # holidays from the MIT-licensed `holidays` Python package — Nager.Date's terms
 # forbid commercial use without sponsorship, replaced 2026-09-24). Commit → push → the daily builds render the fresh data on
 # /essentials/<country> pages. Countries without post coordinates yet get
@@ -29,6 +29,12 @@ jobs:
       - name: Install the holidays package
         run: python3 -m pip install --quiet -r scripts/requirements-holidays.txt
 
+      # Only what is missing: a new country's stations and the height of cities we
+      # did not have last month. Without it the file from last time still serves.
+      - name: Weather stations for new cities
+        continue-on-error: true
+        run: node scripts/refresh-climate-stations.mjs
+
       - name: Fetch climate + holidays
         run: node scripts/refresh-country-facts.mjs
 
@@ -40,6 +46,7 @@ jobs:
       - name: Are the climate figures plausible for their latitude?
         id: climate
         continue-on-error: true
+        shell: bash # its pipefail: without it tee's success hid every failure
         run: node scripts/check-climate-plausible.mjs 2>&1 | tee /tmp/climate.log
 
       - name: Warn on implausible climate
@@ -61,7 +68,7 @@ jobs:
         run: |
           git config user.name "content-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/country-facts.json
+          git add data/country-facts.json data/climate-stations.json
           if git diff --staged --quiet; then
             echo "No changes."
           else

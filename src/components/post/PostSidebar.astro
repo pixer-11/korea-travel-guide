@@ -42,9 +42,8 @@ interface Props {
   wtgHref?: string | null;
   wtgLabel?: string | null;
   wtgCard?: {
-    title: string; nowLabel: string; nowHref: string; hi: number; lo: number; rain: number;
-    variants?: { key: string; nowLabel: string; nowHref: string; hi: number; lo: number; rain: number }[];
-    hiLabel: string; loLabel: string; rainLabel: string; best: string; city: string; cta: string;
+    title: string; variants: { key: string; nowLabel: string; nowHref: string; hi: number; lo: number; wet: string; wetLabel: string }[];
+    hiLabel: string; loLabel: string; best: string | null; credit: string; cta: string;
   } | null;
 }
 const {
@@ -188,19 +187,19 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
   {wtgCard && wtgHref && (
     <section class="side-box wtgc" aria-label={wtgCard.title}>
       <p class="wtgc-title"><Emoji name="spiral-calendar" /> {wtgCard.title}</p>
-      {(wtgCard.variants?.length ? wtgCard.variants : [{ key: '', nowLabel: wtgCard.nowLabel, nowHref: wtgCard.nowHref, hi: wtgCard.hi, lo: wtgCard.lo, rain: wtgCard.rain }]).map((v, i) => (
+      {wtgCard.variants.map((v, i) => (
         <a class="wtgc-now" href={v.nowHref} data-mv-group={v.key ? 'wtgc-now' : undefined} data-mv={v.key || undefined} hidden={i > 0}>
           <span class="wtgc-now-k">{v.nowLabel} →</span>
           <span class="wtgc-stats">
             <span><b>{v.hi}°</b><small>{wtgCard.hiLabel}</small></span>
             <span><b>{v.lo}°</b><small>{wtgCard.loLabel}</small></span>
-            <span><b>{v.rain}<i>mm</i></b><small>{wtgCard.rainLabel}</small></span>
+            <span><b>{v.wet}</b><small>{v.wetLabel}</small></span>
           </span>
         </a>
       ))}
-      <p class="wtgc-best">{wtgCard.best}</p>
+      {wtgCard.best && <p class="wtgc-best">{wtgCard.best}</p>}
       <a class="wtgc-cta" href={wtgHref}>{wtgCard.cta} →</a>
-      <p class="wtgc-city">{wtgCard.city}</p>
+      <p class="wtgc-city">{wtgCard.credit}</p>
     </section>
   )}
 
@@ -213,7 +212,7 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
     </nav>
   )}
 
-  {wtgHref && (
+  {wtgHref && wtgLabel && (
     <p class:list={['side-wtg', { 'side-wtg--narrow': wtgCard }]}><a href={wtgHref}>{wtgLabel} →</a></p>
   )}
 
