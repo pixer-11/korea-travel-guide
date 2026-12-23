@@ -35790,13 +35790,6 @@
   "worst": "다만 운영 시간은 계절에 따라 달라질 수 있으니, 늦게 가실 계획이라면 시의회 안내를 미리 확인하시기 바랍니다.",
   "at": "2026-10-19T16:04:03.256Z"
  },
- "ko/frankfurt-frankfurt-christmas-market-weihnachtsmarkt": {
-  "hash": "fe8de1fd8e1e",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "서쪽에는 뢰머(Römer)가 계단식 박공 파사드를 드러내고 서 있습니다.",
-  "at": "2026-10-19T16:04:04.776Z"
- },
  "es/shanghai-rolex-shanghai-masters": {
   "hash": "ccbde55b498c",
   "score": 1,
@@ -44623,5 +44616,61 @@
   "registerBreak": false,
   "worst": "阿克套山的清静，源于路途遥远，而不是默默无闻。",
   "at": "2026-12-22T08:19:43.121Z"
+ },
+ "es/almaty-almaty-museum-of-arts": {
+  "hash": "b540ebf8daaa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "...código plus 6WGX+QJV, Al-Farabi Avenue.",
+  "at": "2026-12-23T07:34:07.235Z"
+ },
+ "es/paju-dora-observatory": {
+  "hash": "063dea88783a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Lo que justifica la visita es esa apariencia serena, sabiendo lo que en realidad se tiene delante.",
+  "at": "2026-12-23T07:34:11.863Z"
+ },
+ "ja/almaty-almaty-museum-of-arts": {
+  "hash": "ef6975cabc1d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "ここで訪れるタイミングがもっとも大切です。週末の午後12時〜午後8時は展示室が混み合い、チケット窓口にも列ができやすくなります。",
+  "at": "2026-12-23T07:34:12.880Z"
+ },
+ "ja/paju-dora-observatory": {
+  "hash": "ad95d98a454a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "その場所が何であるかを知りながら、驚くほど穏やかでありふれた景色を眺めること。それこそがここを訪れる理由です。",
+  "at": "2026-12-23T07:34:19.313Z"
+ },
+ "ko/almaty-almaty-museum-of-arts": {
+  "hash": "3de0f7a455a4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "폐관 한두 시간 전에 도착하면 보통 정오부터 오후 8시까지 이어지는 주말 혼잡도 피할 수 있습니다.",
+  "at": "2026-12-23T07:34:20.391Z"
+ },
+ "ko/paju-dora-observatory": {
+  "hash": "4dda47f01e67",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "편집부 요약에서는 이곳을 유료 망원경이 설치된 언덕 위 전망 시설로 소개하는데, 실제로 누구나...",
+  "at": "2026-12-23T07:34:25.464Z"
+ },
+ "zh/almaty-almaty-museum-of-arts": {
+  "hash": "c536e63f84ca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "以上是谷歌目前显示的开放时间，而博物馆在公共假日前后和换季时确实会调整作息，当月时间请以官网为准。",
+  "at": "2026-12-23T07:34:32.160Z"
+ },
+ "zh/paju-dora-observatory": {
+  "hash": "afa55ce32e5e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "轻装出行，查天气预报时关注雾霾而不是下雨。",
+  "at": "2026-12-23T07:34:33.087Z"
  }
 }

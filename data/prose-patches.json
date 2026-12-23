@@ -213,17 +213,6 @@
  "abu-dhabi-hans-zimmer-live-abu-dhabi-festival": {
   "steps": [
    {
-    "from": "eb85efa8e816",
-    "to": "0947182ef422",
-    "at": "2026-11-07T22:17:50.195Z",
-    "removed": [
-     "- **Paying:** cards and phone payments are standard everywhere on Yas Bay, from restaurants to taxis.\n- **Dress:** smart-casual is the norm. The UAE expects shoulders and knees to be covered in public places, and arena air-conditioning runs cold, so a light layer is useful.\n- **Tipping:** around 10% in restaurants is common when service isn't already on the bill. Rounding up the taxi fare is appreciated.\n- **Bags and security:** there is airport-style screening at the arena doors. Fans with small bags get through fastest.\n- **Staying over:** visitors from Dubai or the city centre often book a Yas Island hotel and skip the late drive home."
-    ],
-    "added": [
-     "- **Paying:** cards and phone payments are standard everywhere on Yas Bay, from restaurants to taxis.\n- **Dress:** smart-casual is the norm. The UAE expects shoulders and knees to be covered in public places, and arena air-conditioning runs cold, so bringing a layer is worth it.\n- **Tipping:** around 10% in restaurants is common when service isn't already on the bill. Rounding up the taxi fare is appreciated.\n- **Bags and security:** there is airport-style screening at the arena doors. Fans with small bags get through fastest.\n- **Staying over:** visitors from Dubai or the city centre often book a Yas Island hotel and skip the late drive home."
-    ]
-   },
-   {
     "from": "0947182ef422",
     "to": "2f404e97bc27",
     "at": "2026-11-14T07:59:02.160Z",
@@ -601,17 +590,6 @@
  "agra-jahangir-palace": {
   "steps": [
    {
-    "from": "a2cee08b0261",
-    "to": "1001dc738401",
-    "at": "2026-11-07T22:18:31.371Z",
-    "removed": [
-     "Akbar built the palace in the late 16th century within Agra Fort. It is the largest residence in Agra Fort. Its name comes from Akbar's son and heir."
-    ],
-    "added": [
-     "Akbar built the palace within Agra Fort in the late 16th century. It is the largest residence in Agra Fort. Its name comes from Akbar's son and heir."
-    ]
-   },
-   {
     "from": "1001dc738401",
     "to": "1bb2156d83b3",
     "at": "2026-11-21T18:45:24.686Z",
@@ -719,21 +697,6 @@
    }
   ]
  },
- "akhaltsikhe-the-akhaltsikhe-synagogue": {
-  "steps": [
-   {
-    "from": "405148ace0c8",
-    "to": "0e8bd5c2f5dd",
-    "at": "2026-11-07T22:18:44.153Z",
-    "removed": [
-     "A sensible plan is to see Rabati first, then spend 20–40 minutes at the synagogue. That leaves Vardzia for the afternoon or the next morning."
-    ],
-    "added": [
-     "A sensible plan is to see Rabati first, then make a brief stop at the synagogue. That leaves Vardzia for the afternoon or the next morning."
-    ]
-   }
-  ]
- },
  "alanya-alanya-seyir-terasi": {
   "steps": [
    {
@@ -824,49 +787,6 @@
      "**The words.** *Tartufo bianco* is white truffle; *tartufo nero* is black. A *trifolau* is a truffle hunter, who searches the woods at night with a trained dog.",
      "**Local wine.** Alba sits between the Barolo and Barbaresco areas. A glass of Nebbiolo or Dolcetto d'Alba is the usual match.",
      "Driving gives the most freedom to explore the Langhe villages, such as Barolo, La Morra and Barbaresco. On fair weekends, old-town streets are usually pedestrianised and parking fills up. Many visitors stay in the countryside and come into town by day."
-    ]
-   }
-  ]
- },
- "alicante-atp-challenger-alicante": {
-  "steps": [
-   {
-    "from": "6b4d69c034dd",
-    "to": "c86788ff9fc4",
-    "at": "2026-11-05T00:37:31.771Z",
-    "removed": [
-     "[DESCRIPTION] ATP Challenger Alicante runs October 28 to November 4, 2026 in Alicante, Spain, and is one of the country's 13 ATP Challenger Tour stops each year.",
-     "[QUICK ANSWER] ATP Challenger Alicante runs October 28 to November 4, 2026 in Alicante, Spain, and is one of the country's 13 ATP Challenger Tour stops each year. The organiser publishes the venue, order of play and ticket links on its official site. Most visitors combine a day of tennis with Alicante's seafront, castle and old town.",
-     "[FAQ 1] Q: When is ATP Challenger Alicante 2026? A: The tournament runs from Wednesday October 28 to Wednesday November 4, 2026, in Alicante, Spain. The semi-finals and finals fall at the end of that window.",
-     "[FAQ 2] Q: Where are the venue and tickets listed? A: The organiser publishes the venue, ticket links and the daily order of play (orden de juego) on the tournament's official site. The ATP Tour website carries the draws and live scores.",
-     "[FAQ 5] Q: What else is there to do in Alicante during tournament week? A: Popular options include Castillo de Santa Bárbara on Mount Benacantil, the Explanada de España promenade, the Barrio de Santa Cruz old quarter, the MARQ archaeology museum and Mercado Central. November 1 is All Saints' Day, a national holiday, so some shops close that day.",
-     "Picture a compact show court and a scoreboard with names you half recognise. Players from all over the world are scrapping for ranking points. That is the Challenger Tour, the level just below the ATP Tour proper, and Alicante hosts a stop from **Wednesday October 28 to Wednesday November 4, 2026**.",
-     "Spain stages 13 ATP Challenger events a year, more than most countries manage. Alicante's slot falls in late autumn. By then the main season is winding down, and players near the ranking cut-offs are pushing hard for points before the year ends.",
-     "The stakes at this level are personal. Some players are climbing towards Grand Slam qualifying draws. Others are veterans fighting their way back after injury. The matches are full professional tennis, just played to a few hundred seats rather than a stadium.",
-     "A week at a Challenger usually runs in stages:",
-     "The organiser publishes the venue, ticket links and the daily order of play on the tournament's official site. The ATP Tour's own website lists Challenger draws and live scores. Locally, the schedule is called the *orden de juego*, so that is the phrase to look for on Spanish-language pages.",
-     "- **By train:** AVE high-speed services link Madrid to Alicante-Terminal station\n- **Around town:** the TRAM d'Alacant light-rail network and city buses cover the centre and the beach suburbs north towards San Juan\n- **Where people stay:** the streets behind the Explanada de España and around Mercado Central keep you walkable to the seafront and the old town",
-     "Visitors usually check the venue address against the TRAM map, since several stops serve the outer neighbourhoods.",
-     "The city eats late, which fits a day at the courts well. Evening sessions end in time for a proper Spanish dinner. Spain moves its clocks back on the last Sunday of October, so by tournament week it is dark around 6pm.",
-     "Sunday November 1 is *Todos los Santos*, All Saints' Day, a national holiday. Some shops close that day, while families fill the promenades and restaurants.",
-     "Many visitors spend the early rounds hopping between courts. They save the weekend for the town, then come back for the semi-finals and finals."
-    ],
-    "added": [
-     "[DESCRIPTION] ATP Challenger Alicante was set for October 28 to November 4, 2026 in Alicante, Spain, one of the country's 13 ATP Challenger Tour stops each year.",
-     "[QUICK ANSWER] ATP Challenger Alicante was set for October 28 to November 4, 2026 in Alicante, Spain. It is one of the country's 13 ATP Challenger Tour stops each year. The week built from qualifying and early rounds to the singles and doubles finals. Alicante's seafront, castle and old town sit within easy reach of the tennis.",
-     "[FAQ 1] Q: When is ATP Challenger Alicante 2026? A: The tournament was scheduled from Wednesday October 28 to Wednesday November 4, 2026, in Alicante, Spain. The semi-finals and finals fell at the end of that window.",
-     "[FAQ 2] Q: Where are the venue and tickets listed? A: The ATP Tour website carries draws and live scores for Challenger events, including Alicante. In Spanish, the daily schedule of matches is called the orden de juego.",
-     "[FAQ 5] Q: What else is there to do in Alicante during tournament week? A: Popular options include Castillo de Santa Bárbara on Mount Benacantil, the Explanada de España promenade, the Barrio de Santa Cruz old quarter, the MARQ archaeology museum and Mercado Central. November 1 is All Saints' Day, a national holiday, and some shops close that day.",
-     "Picture a compact show court and a scoreboard with names you half recognise. At this level, players from all over the world scrap for ranking points. That is the Challenger Tour, the level just below the ATP Tour proper, and Alicante's stop was set for **Wednesday October 28 to Wednesday November 4, 2026**.",
-     "Spain stages 13 ATP Challenger events a year, more than most countries manage. Alicante's slot falls in late autumn. By then the main season is winding down, and players near the ranking cut-offs push hard for points before the year ends.",
-     "The stakes at this level are personal. Some players are climbing towards Grand Slam qualifying draws. Others are veterans fighting their way back after injury. Challenger matches are full professional tennis, usually played to a few hundred seats rather than a stadium.",
-     "A week at a Challenger usually unfolds in stages:",
-     "The ATP Tour's own website lists Challenger draws and live scores. Locally, the schedule is called the *orden de juego*, the phrase used on Spanish-language pages.",
-     "- **By train:** AVE high-speed services link Madrid to Alicante-Terminal station\n- **Around town:** the TRAM d'Alacant light-rail network and city buses cover the centre and the beach suburbs north towards San Juan\n- **Where people stay:** the streets behind the Explanada de España and around Mercado Central are walkable to the seafront and the old town",
-     "Several TRAM stops serve the outer neighbourhoods, beyond the walkable centre.",
-     "The city eats late, which fits a day at the courts well. Evening sessions typically end in time for a proper Spanish dinner. Spain moves its clocks back on the last Sunday of October, so by early November it is dark around 6pm.",
-     "Sunday November 1, 2026 fell on *Todos los Santos*, All Saints' Day, a national holiday. Some shops close that day, while families typically fill the promenades and restaurants.",
-     "A common pattern at Challenger weeks is to spend the early rounds hopping between courts, save the weekend for the town, then return for the semi-finals and finals."
     ]
    }
   ]
@@ -1176,17 +1096,6 @@
  "assago-korn-milan-assago-2026": {
   "steps": [
    {
-    "from": "01f7ac71071f",
-    "to": "285401ced617",
-    "at": "2026-11-07T22:19:50.738Z",
-    "removed": [
-     "Inside, cards and contactless payments are standard at the bars and the merchandise stands. At the bar, *una birra* and a pointed finger at the tap get you served."
-    ],
-    "added": [
-     "Inside, cards and contactless payments are standard at the bars and the merchandise stands. At the bar, a few words of Italian like *una birra* are enough to get you served."
-    ]
-   },
-   {
     "from": "285401ced617",
     "to": "3275a67dec50",
     "at": "2026-11-22T07:53:15.637Z",
@@ -1421,17 +1330,6 @@
  "auckland-christmas-in-the-park-auckland": {
   "steps": [
    {
-    "from": "1d40a335df26",
-    "to": "8dc2afd472d6",
-    "at": "2026-11-07T22:20:00.848Z",
-    "removed": [
-     "Mid-December sunsets in Auckland come late, after 8:30pm. So most of the evening happens in daylight, and the lights and fireworks arrive at the very end."
-    ],
-    "added": [
-     "Mid-December evenings in Auckland stay light well into the night. So most of the evening happens in daylight, and the lights and fireworks arrive at the very end."
-    ]
-   },
-   {
     "from": "8dc2afd472d6",
     "to": "9b0d0d2838ea",
     "at": "2026-11-21T18:45:24.691Z",
@@ -1446,19 +1344,6 @@
  },
  "auckland-cornwall-park": {
   "steps": [
-   {
-    "from": "d9443df2c03c",
-    "to": "320b3af78490",
-    "at": "2026-11-07T22:20:14.173Z",
-    "removed": [
-     "Most visits are a loop. Here is what to aim for:",
-     "Timing makes a big difference here. On weekdays it is quietest between 7am and 9am, and again from 6pm to 8pm. At weekends the calm windows are shorter: 7am to 8am and 6pm to 8pm."
-    ],
-    "added": [
-     "Most visits are a loop. The highlights to build it around:",
-     "Timing makes a big difference here. On weekdays it is quietest between 7am and 9am, and again from 6pm to 8pm. At weekends those calm windows shrink further, so mornings and evenings get busy sooner."
-    ]
-   },
    {
     "from": "320b3af78490",
     "to": "c51bdf52b205",
@@ -1711,23 +1596,6 @@
    }
   ]
  },
- "austin-formula-1-united-states-grand-prix": {
-  "steps": [
-   {
-    "from": "fa83f873c326",
-    "to": "e48a37b722c1",
-    "at": "2026-11-07T22:20:27.797Z",
-    "removed": [
-     "There's no other weekend in Austin quite like this one. For three days the city's usual slow drawl gives way to the shriek of twenty V6 hybrid engines, a full-blown music festival bolted onto a race weekend, and a crowd that mixes Texas oil money, European F1 diehards, and curious first-timers. For 2026, the music side featured Maroon 5 and Post Malone as headliners.",
-     "The classic first-timer mistake is underestimating exit time. Leaving before the podium ceremony or the final concert set to \"beat traffic\" is common, but locals who've done it a few times say the shuttle and rideshare lines are just as long whether you leave at lap 50 or after the finish."
-    ],
-    "added": [
-     "There's no other weekend in Austin quite like this one. For three days the city's usual slow drawl gives way to the shriek of twenty V6 hybrid engines, a full-blown music festival bolted onto a race weekend, and a crowd that mixes Texas oil money, European F1 diehards, and curious first-timers. For 2026, the music side featured a lineup of major headliners.",
-     "The classic first-timer mistake is underestimating exit time. Leaving before the podium ceremony or the final concert set to \"beat traffic\" is common, but locals who've done it a few times say the shuttle and rideshare lines are just as long no matter how early you leave."
-    ]
-   }
-  ]
- },
  "avellaneda-racing-club-10k-5k-race": {
   "steps": [
    {
@@ -1786,23 +1654,6 @@
    }
   ]
  },
- "bacolod-masskara-festival": {
-  "steps": [
-   {
-    "from": "4ac7d550cb6d",
-    "to": "f78e8796ece0",
-    "at": "2026-11-07T22:21:42.491Z",
-    "removed": [
-     "MassKara is Bacolod's \"Festival of Smiles,\" a month-long civic celebration built around masked street dancing. The 2026 edition was set for October 1-25, with the street and arena dance competitions, the festival's real spectacle, on October 9-18. The programme put closing ceremonies on October 25.",
-     "On dance competition days, the best free sidewalk spots along the parade route typically fill well before the troupes start moving. Vendors sell local specialties like chicken inasal and piaya along the route, and cash is the default payment at street stalls."
-    ],
-    "added": [
-     "MassKara is Bacolod's \"Festival of Smiles,\" a month-long civic celebration built around masked street dancing. The 2026 edition was set for October 1-25, with street and arena dance competitions held within that period. The programme put closing ceremonies on October 25.",
-     "On dance competition days, the best free sidewalk spots along the parade route typically fill well before the troupes start moving. Street vendors sell food and drinks along the route, and cash is the default payment at street stalls."
-    ]
-   }
-  ]
- },
  "bahia-blanca-circuito-de-reyes-bahia-blanca": {
   "steps": [
    {
@@ -1820,17 +1671,6 @@
  },
  "bandung-playlist-rewind-festival-2026": {
   "steps": [
-   {
-    "from": "6654c47b9d1a",
-    "to": "0d05078bac64",
-    "at": "2026-11-07T22:21:58.456Z",
-    "removed": [
-     "Here is what is set for this edition:"
-    ],
-    "added": [
-     "Confirmed details for this edition:"
-    ]
-   },
    {
     "from": "0d05078bac64",
     "to": "4d30c3b6b677",
@@ -2052,21 +1892,6 @@
      "At the Grand Palace and Wat Pho, the dress code is enforced at the gate. That means covered shoulders and knees, so race singlets and shorts won't do. The temples' opening hours shift through the year.",
      "Across the river sits Wat Arun, the Temple of Dawn, reached by the short cross-river ferry from Tha Tien pier. Its porcelain-studded prang is the landmark in view from the bridge.",
      "For first-time marathoners, the conditions are tougher than the flat profile suggests. Even before dawn, the air is warm and heavy. Experienced runners usually treat it as a race to run steadily, not a personal-best course."
-    ]
-   }
-  ]
- },
- "bangkok-babymonster-world-tour-choom": {
-  "steps": [
-   {
-    "from": "3c2900bbfd4c",
-    "to": "3ccaa0744361",
-    "at": "2026-11-07T22:22:09.183Z",
-    "removed": [
-     "The Bangkok stop runs for two nights, November 7 and 8, 2026. It is the CHOOM tour's stop in Thailand, a market that matters more to BABYMONSTER than most. Two of its seven members, Pharita and Chiquita, are Thai. Their Thai-language moments are what local fans, known with the rest of the fandom as MONSTIEZ, tend to wait for."
-    ],
-    "added": [
-     "The Bangkok stop runs for two nights, November 7 and 8, 2026. It is the CHOOM tour's stop in Thailand, a market that matters more to BABYMONSTER than most. Two of its eight members, Pharita and Chiquita, are Thai. Their Thai-language moments are what local fans, known with the rest of the fandom as MONSTIEZ, tend to wait for."
     ]
    }
   ]
@@ -2318,21 +2143,6 @@
    }
   ]
  },
- "bangkok-fujii-kaze-bangkok": {
-  "steps": [
-   {
-    "from": "ebe7e86afed9",
-    "to": "a8e080d26cdc",
-    "at": "2026-11-07T22:22:23.264Z",
-    "removed": [
-     "- \"Shinunoga E-Wa\", the viral one\n- \"Kirari\", the upbeat single that went out everywhere in 2021\n- \"Matsuri\", built around a festival rhythm\n- \"Nan-Nan\", the early song that first got people talking about him"
-    ],
-    "added": [
-     "- \"Shinunoga E-Wa\", the viral one\n- \"Kirari\", one of his upbeat singles\n- \"Matsuri\", built around a festival rhythm\n- \"Nan-Nan\", the early song that first got people talking about him"
-    ]
-   }
-  ]
- },
  "bangkok-iu-world-tour-concert": {
   "steps": [
    {
@@ -2350,17 +2160,6 @@
  },
  "bangkok-jason-mraz-bangkok-2026": {
   "steps": [
-   {
-    "from": "eb800db5b964",
-    "to": "66f6fd8e3bb7",
-    "at": "2026-11-07T22:22:37.025Z",
-    "removed": [
-     "Jason Mraz was set to return to Bangkok on Thursday, October 29, 2026, at BITEC Live, with a full band rather than a stripped-back solo set. The tour was announced as his first in Asia in seven years, which made it a long-awaited date for Thai fans."
-    ],
-    "added": [
-     "Jason Mraz was set to return to Bangkok on Thursday, October 29, 2026, at BITEC Live, with a full band rather than a smaller-scale show. The tour was announced as his first in Asia in seven years, which made it a long-awaited date for Thai fans."
-    ]
-   },
    {
     "from": "66f6fd8e3bb7",
     "to": "c47468c32dc7",
@@ -2666,17 +2465,6 @@
  },
  "barcelona-guitar-bcn-festival-2026": {
   "steps": [
-   {
-    "from": "404b512cf477",
-    "to": "6b1c546a26bf",
-    "at": "2026-11-07T22:22:52.124Z",
-    "removed": [
-     "The best-known name on this edition is Jorge Drexler. The Uruguayan singer-songwriter won the Academy Award for Best Original Song for \"Al otro lado del río\", from *The Motorcycle Diaries*. He was the first Uruguayan to win an Oscar."
-    ],
-    "added": [
-     "Jorge Drexler is among the names on this edition. The Uruguayan singer-songwriter won the Academy Award for Best Original Song for \"Al otro lado del río\", from *The Motorcycle Diaries*. He was the first Uruguayan to win an Oscar."
-    ]
-   },
    {
     "from": "6b1c546a26bf",
     "to": "cb24284e8339",
@@ -3041,36 +2829,6 @@
    }
   ]
  },
- "bariloche-cerro-campanario": {
-  "steps": [
-   {
-    "from": "63866584fd93",
-    "to": "58b4df26b361",
-    "at": "2026-11-07T22:23:16.855Z",
-    "removed": [
-     "- Buy your chairlift ticket at the base office. The current fare is posted there and on the official site.\n- At the summit confitería, Argentines often order a submarino (hot milk with a bar of chocolate melted in) or coffee with medialunas. You order at the counter and find a window seat.\n- Bariloche runs on pesos and cards. Many visitors pay with a card or Mercado Pago QR, but carry some cash for small purchases.\n- Locals say \"Campanario\" on its own. A taxi driver won't need the \"Cerro\"."
-    ],
-    "added": [
-     "- Buy your chairlift ticket at the base office. The current fare is posted there and on the official site.\n- The summit confitería serves hot and cold drinks and snacks. You order at the counter and find a window seat.\n- Bariloche runs on pesos and cards. Many visitors pay with a card or Mercado Pago QR, but carry some cash for small purchases.\n- Locals say \"Campanario\" on its own. A taxi driver won't need the \"Cerro\"."
-    ]
-   }
-  ]
- },
- "bariloche-cerro-catedral": {
-  "steps": [
-   {
-    "from": "87105cd66ea9",
-    "to": "8d1dc6a1549f",
-    "at": "2026-11-07T22:23:26.899Z",
-    "removed": [
-     "- **Buy passes online.** The resort sells lift tickets and season prices on its official site, and buying ahead skips the ticket-window line at the base.\n- **Rent in town the evening before.** Shops along the road to Catedral and in central Bariloche fit boots at night, so you are not queuing at the base in the morning.\n- **Eat on Argentine time.** Mountain restaurants fill around 1–2pm. A late lunch is easier, or an early one.\n- **Share the mate.** Groups pass the gourd around on chairlifts and terraces. If someone offers, drink it all and hand it back. Say \"gracias\" only when you want no more."
-    ],
-    "added": [
-     "- **Buy passes online.** The resort sells lift tickets and season prices on its official site, and buying ahead skips the ticket-window line at the base.\n- **Rent in town the evening before.** Shops along the road to Catedral and in central Bariloche fit boots at night, so you are not queuing at the base in the morning.\n- **Eat on Argentine time.** Mountain restaurants fill around 1–2pm. A late lunch is easier, or an early one.\n- **Share the mate.** Groups pass the gourd around on chairlifts and terraces. If someone offers, drink it and hand it back. Say \"gracias\" only when you don't want more."
-    ]
-   }
-  ]
- },
  "barra-macau-tower-convention-and-entertainment-center": {
   "steps": [
    {
@@ -3088,17 +2846,6 @@
  },
  "bath-american-museum-gardens": {
   "steps": [
-   {
-    "from": "5cd6fbbe93f0",
-    "to": "a66a289f7603",
-    "at": "2026-11-07T22:23:38.729Z",
-    "removed": [
-     "The museum keeps a season. It is not open all year, and its hours and closed periods shift, with a separate programme around Christmas. Currently it opens 10am–5pm, but the official website has this month's dates. Check it before you plan a trip around a visit."
-    ],
-    "added": [
-     "The museum keeps a season. It is not open all year, and its opening dates vary from year to year, with a separate programme around Christmas. Currently it opens 10am–5pm, but the official website has this month's dates. Check it before you plan a trip around a visit."
-    ]
-   },
    {
     "from": "a66a289f7603",
     "to": "75d548aa6632",
@@ -3286,19 +3033,6 @@
  "beijing-arabica-baitasi-store": {
   "steps": [
    {
-    "from": "9a6d1f418ece",
-    "to": "2466dd0a6b29",
-    "at": "2026-11-07T22:24:06.511Z",
-    "removed": [
-     "Don't expect a big menu or an elaborate food program; % Arabica worldwide keeps things tight: espresso, lattes, little else. Seating is minimal, too. The draw here is less about variety and more about the fifteen minutes you spend holding a cup in that courtyard, watching light move across old brick.",
-     "Don't expect a big menu or an elaborate food program; % Arabica worldwide keeps things tight: espresso, lattes, little else. Seating is minimal, too. The draw here is less about variety and more about the fifteen minutes you spend holding a cup in that courtyard, watching light move across old brick."
-    ],
-    "added": [
-     "Don't expect a big menu or an elaborate food program; % Arabica worldwide keeps things tight: espresso, lattes, little else. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick.",
-     "Don't expect a big menu or an elaborate food program; % Arabica worldwide keeps things tight: espresso, lattes, little else. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick."
-    ]
-   },
-   {
     "from": "2466dd0a6b29",
     "to": "2230d829374b",
     "at": "2026-11-21T18:45:24.697Z",
@@ -3367,21 +3101,6 @@
     ],
     "added": [
      "Damai is the ticketing platform for this concert. Tickets go on sale there, and the listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document."
-    ]
-   }
-  ]
- },
- "beijing-jingshan-park": {
-  "steps": [
-   {
-    "from": "bef7ba5d489a",
-    "to": "a229d1ccfd67",
-    "at": "2026-11-07T22:24:15.364Z",
-    "removed": [
-     "Five peaks run across the ridge, each topped with a pavilion built in the Qing dynasty. Wanchun Pavilion, the central and tallest one, is the photo everyone comes for: Forbidden City in the foreground, CBD skyline behind it, hills faintly visible on clear days. The climb itself is short, a series of stone stairs and switchbacks, but steep enough that it counts as the workout of the visit."
-    ],
-    "added": [
-     "Five peaks run across the ridge, each topped with a pavilion built in the Qing dynasty. Wanchun Pavilion, the central and tallest one, is the photo everyone comes for: Forbidden City in the foreground, CBD skyline behind it, hills faintly visible on clear days. The climb itself is short, a series of stone stairs and switchbacks, steep enough to feel like a bit of a workout."
     ]
    }
   ]
@@ -3697,19 +3416,6 @@
  "bengaluru-lalbagh-botanical-garden": {
   "steps": [
    {
-    "from": "5c549f70c34f",
-    "to": "9606b3916f62",
-    "at": "2026-11-07T22:24:28.130Z",
-    "removed": [
-     "January and August bring the biggest crowds of all, thanks to the flower shows, worth it for the display, but expect queues at the Glass House itself.",
-     "- **Go early.** Regular visitors come for the 5am–8am window to walk laps before the heat and the tour groups arrive.\n- **Pay small entry fees in cash.** There's typically a modest entrance fee and a separate one for the Glass House during flower shows, carry small notes, as change can be slow at the counter.\n- **Skip the main West Gate on weekends.** Locals often use the quieter Siddapura or Double Road gates to avoid the queue.\n- **Wear real walking shoes.** The paths are gravel and uneven in places, and 240 acres adds up fast.\n- **Bring water and a hat.** Shade is generous under the older trees, but the open lawns near the lake get hot by mid-morning."
-    ],
-    "added": [
-     "January and August bring the biggest crowds of all, thanks to the flower shows. Worth it for the display, but expect queues at the Glass House itself.",
-     "- **Go early.** Regular visitors come for the 5am–8am window to walk laps before the heat and the tour groups arrive.\n- **Pay small entry fees in cash.** Entry fees are modest, carry small notes, as change can be slow at the counter.\n- **Skip the main West Gate on weekends.** Locals often use the quieter Siddapura or Double Road gates to avoid the queue.\n- **Wear real walking shoes.** The paths are gravel and uneven in places, and 240 acres adds up fast.\n- **Bring water and a hat.** Shade is generous under the older trees, but the open lawns near the lake get hot by mid-morning."
-    ]
-   },
-   {
     "from": "9606b3916f62",
     "to": "d3316e9fa495",
     "at": "2026-11-28T18:44:49.829Z",
@@ -3718,21 +3424,6 @@
     ],
     "added": [
      "The mistake first-time visitors make is treating this as a quick photo stop. Locals treat it as a proper walk. Budget the time and you'll get far more out of it."
-    ]
-   }
-  ]
- },
- "bengaluru-visvesvaraya-industrial-technological-museum": {
-  "steps": [
-   {
-    "from": "66bafde8905e",
-    "to": "25313dfb1e9e",
-    "at": "2026-11-07T22:24:39.315Z",
-    "removed": [
-     "A common visitor mistake is treating this as a quick 45-minute stop, the layout rewards a slower pace, and rushing means missing the science park exhibits outside, which are easy to skip if you dash straight from the entrance to the gift shop. Combine the visit with a stroll through Cubbon Park afterward; it's a five-minute walk and a good way to decompress after the museum's buzz."
-    ],
-    "added": [
-     "A common visitor mistake is treating this as a quick 45-minute stop, the layout rewards a slower pace, and rushing means missing the science park exhibits outside, which are easy to overlook if you don't plan for them. Combine the visit with a stroll through Cubbon Park afterward; it's a five-minute walk and a good way to decompress after the museum's buzz."
     ]
    }
   ]
@@ -3898,21 +3589,6 @@
     ],
     "added": [
      "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm."
-    ]
-   }
-  ]
- },
- "bhubaneswar-ekamra-haat": {
-  "steps": [
-   {
-    "from": "d12455bc893c",
-    "to": "2d1e1d2e05fa",
-    "at": "2026-11-07T22:24:54.192Z",
-    "removed": [
-     "Timing matters more here than at most markets. The gates open at **11am every day of the week** and close at **9pm**, and the schedule is the same on weekends."
-    ],
-    "added": [
-     "Timing matters more here than at most markets. The gates open at **11am** and close at **9pm**, every day of the week."
     ]
    }
   ]
@@ -4403,21 +4079,6 @@
    }
   ]
  },
- "bordeaux-place-de-la-bourse": {
-  "steps": [
-   {
-    "from": "7a436074cc7d",
-    "to": "c00b49be1b8d",
-    "at": "2026-11-07T22:25:03.438Z",
-    "removed": [
-     "- Watch the mirror effect: the pool alternates between full reflection and a low mist roughly every 15-20 minutes\n- Cross to the river side for the classic shot of the facades doubled in the water\n- Walk the quaysides (Quai Richelieu, Quai de la Douane), this stretch is part of Bordeaux's UNESCO-listed riverfront\n- Look up at the Fontaine des Trois Grâces, easy to miss if you're focused on the water\n- Continue north along the river to Place des Quinconces, one of Europe's largest city squares, about 15 minutes on foot"
-    ],
-    "added": [
-     "- Watch the mirror effect: the pool alternates between full reflection and a low mist over the course of the day\n- Cross to the river side for the classic shot of the facades doubled in the water\n- Walk the quaysides (Quai Richelieu, Quai de la Douane), this stretch is part of Bordeaux's UNESCO-listed riverfront\n- Look up at the Fontaine des Trois Grâces, easy to miss if you're focused on the water\n- Continue north along the river to Place des Quinconces, one of Europe's largest city squares, about 15 minutes on foot"
-    ]
-   }
-  ]
- },
  "boston-brattle-book-shop": {
   "steps": [
    {
@@ -4459,21 +4120,6 @@
     ],
     "added": [
      "The whole outing fits into a relaxed half day. A simple route:"
-    ]
-   }
-  ]
- },
- "brisbane-brisbane-international": {
-  "steps": [
-   {
-    "from": "c20d4e3954db",
-    "to": "8790339065c0",
-    "at": "2026-11-07T22:25:15.864Z",
-    "removed": [
-     "The Brisbane International started in 2009. It combined older Australian summer events into one combined tournament on the new Tennyson site. Since then it has become a regular warm-up stop for leading players. Andy Murray, Serena Williams and Roger Federer are among its past champions, and Federer won his 1,000th tour-level match here in the 2015 final."
-    ],
-    "added": [
-     "The Brisbane International started in 2009. It combined older Australian summer events into one combined tournament on the new Tennyson site. Since then it has become a regular warm-up stop for leading players. Andy Murray, Serena Williams and Roger Federer are among its past champions."
     ]
    }
   ]
@@ -4524,21 +4170,6 @@
      "How a big match day usually runs inside:",
      "- **Payment:** the stadium is cashless, so food and drink are paid for by card or phone wallet.\n- **Bags:** venue bag rules apply to anything bigger than a small bag.\n- **Anthems and war dances:** the Pacific nations traditionally perform the Sipi Tau, the Haka and the Cibi before kick-off. The stadium goes quiet for them, and the crowd is expected to stay silent.\n- **Staying for both:** at double-headers, many fans keep their seats between matches instead of going back out. Re-entry rules vary from event to event.",
      "With a free morning, Brisbane's South Bank parklands and the Queensland Museum are a short ride across the river from Roma Street. They are easy to see before an afternoon at the stadium."
-    ]
-   }
-  ]
- },
- "brisbane-the-collective-markets": {
-  "steps": [
-   {
-    "from": "40f46e58b022",
-    "to": "12b4334dbf67",
-    "at": "2026-11-07T22:25:33.916Z",
-    "removed": [
-     "If you want space to browse and time to talk to stallholders, Friday evening is the only option outside the weekend crowd. That makes it the best bet for a calmer look. If you can only come at the weekend, expect shoulder-to-shoulder footpaths and plan around them."
-    ],
-    "added": [
-     "If you want space to browse and time to talk to stallholders, Friday evening is the best option for avoiding the weekend crowd. That makes it the best bet for a calmer look. If you can only come at the weekend, expect shoulder-to-shoulder footpaths and plan around them."
     ]
    }
   ]
@@ -4677,21 +4308,6 @@
    }
   ]
  },
- "buenos-aires-don-julio-parrilla": {
-  "steps": [
-   {
-    "from": "aac684a480ae",
-    "to": "0a89f2d15085",
-    "at": "2026-11-07T22:25:44.158Z",
-    "removed": [
-     "The editorial line calls it a place for classic steaks, local dishes and a long wine list in an intimate room. It has also topped Latin America's 50 Best Restaurants, which explains the crowds. It's at the top end for price, so read the menu posted on the official site before you go."
-    ],
-    "added": [
-     "The editorial line calls it a place for classic steaks, local dishes and a long wine list in an intimate room. It has also been ranked among Latin America's 50 Best Restaurants, and the crowds show it. It's at the top end for price, so read the menu posted on the official site before you go."
-    ]
-   }
-  ]
- },
  "buenos-aires-ed-sheeran-buenos-aires-2026": {
   "steps": [
    {
@@ -4725,36 +4341,6 @@
     ],
     "added": [
      "Film fans may know it already. The long stadium sequence in *The Secret in Their Eyes*, the Argentine film that won the Oscar for Best Foreign Language Film, was shot here. Huracán's emblem is a hot-air balloon, which is why the club is nicknamed \"El Globo\". You'll see the balloon painted on walls for blocks around."
-    ]
-   }
-  ]
- },
- "buenos-aires-el-ateneo-grand-splendid": {
-  "steps": [
-   {
-    "from": "d1744575d7a8",
-    "to": "b91df3085cea",
-    "at": "2026-11-07T22:25:52.012Z",
-    "removed": [
-     "Buying even one thing is the easy way to thank the place. Good picks are a slim Borges paperback or a tango CD from the music section, which suit the building."
-    ],
-    "added": [
-     "Buying even one thing is the easy way to thank the place. Pick whatever suits you from the shelves, whether that's a book or something from the music section."
-    ]
-   }
-  ]
- },
- "buenos-aires-ieb-argentina-open-atp-buenos-aires": {
-  "steps": [
-   {
-    "from": "62d3eaddc920",
-    "to": "264a66bea76d",
-    "at": "2026-11-07T22:26:06.216Z",
-    "removed": [
-     "- **Move on changeovers only.** Ushers hold people at the stairs while a game is in play, so locals wait for the odd-game break.\n- **Cheer for your player, not against the opponent.** Applause for a good shot from the visiting player is normal here and well received.\n- **Learn a few words.** *Entrada* is a ticket, *platea* is a seated section, *cambio de lado* is the changeover.\n- **Pay digitally.** Cards and QR payments through apps such as Mercado Pago are standard across Buenos Aires. A tip of about 10 percent (*propina*) is customary at restaurants."
-    ],
-    "added": [
-     "- **Move on changeovers only.** Ushers hold people at the stairs while a game is in play, so locals wait for the odd-game break.\n- **Cheer for your player, not against the opponent.** Applause for a good shot from the visiting player is normal here and well received.\n- **Learn a few words.** *Entrada* is a ticket, *platea* is a seated section, *cambio de lado* is the changeover.\n- **Pay digitally.** Cards and QR payments through apps such as Mercado Pago are standard across Buenos Aires."
     ]
    }
   ]
@@ -4852,36 +4438,6 @@
     ],
     "added": [
      "February 7 is the second night, added on top of the original show. If you are travelling in for the concert, check the official ticket links to see which date still has seats to sell."
-    ]
-   }
-  ]
- },
- "buenos-aires-mercado-san-telmo": {
-  "steps": [
-   {
-    "from": "59e9ca523e71",
-    "to": "c33b0bd09ab6",
-    "at": "2026-11-07T22:26:14.717Z",
-    "removed": [
-     "- **Pesos:** carry cash in small notes. Many stalls also take bank transfers or Mercado Pago QR codes. Card acceptance varies, so ask first.\n- **Haggling:** polite bargaining is normal at antique stalls. It is not done at food or produce counters. Ask \"¿Es su mejor precio?\" rather than naming a low number.\n- **Prices:** they're usually chalked or tagged at each stall. If nothing is marked, ask before anyone wraps your purchase.\n- **Pickpockets:** keep your phone and wallet in front of you in the packed aisles, especially on Sundays."
-    ],
-    "added": [
-     "- **Pesos:** carry cash in small notes. Many stalls also take bank transfers or Mercado Pago QR codes. Card acceptance varies, so ask first.\n- **Haggling:** polite bargaining is normal at antique stalls. It is not done at food or produce counters. Ask \"Is this your best price?\" rather than naming a low number.\n- **Prices:** they're usually chalked or tagged at each stall. If nothing is marked, ask before anyone wraps your purchase.\n- **Pickpockets:** keep your phone and wallet in front of you in the packed aisles, especially on Sundays."
-    ]
-   }
-  ]
- },
- "buenos-aires-palacio-barolo": {
-  "steps": [
-   {
-    "from": "9c40db21d90d",
-    "to": "50207125a19c",
-    "at": "2026-11-07T22:26:23.252Z",
-    "removed": [
-     "Afterwards you can walk east along Avenida de Mayo, Buenos Aires's most Parisian boulevard, lined with Belle Époque facades. Café Tortoni, the city's oldest café, is at number 825. Keep going and you reach Plaza de Mayo and the Casa Rosada. Walking west instead brings you to the Congreso building. Doing both gives you a half-day loop on foot."
-    ],
-    "added": [
-     "Afterwards you can walk east along Avenida de Mayo, Buenos Aires's most Parisian boulevard, lined with Belle Époque facades. You'll pass some of the avenue's historic cafés along the way. Keep going and you reach Plaza de Mayo and the Casa Rosada. Walking west instead brings you to the Congreso building. Doing both gives you a half-day loop on foot."
     ]
    }
   ]
@@ -5018,17 +4574,6 @@
  "buenos-aires-san-telmo-fair": {
   "steps": [
    {
-    "from": "62e911480e8a",
-    "to": "32c6a1ab24fa",
-    "at": "2026-11-07T22:26:37.728Z",
-    "removed": [
-     "Arriving soon after opening usually means walking room. Vendors are still unpacking and the day-trippers haven't come yet. By the afternoon, the narrow pavements near Plaza Dorrego slow to a shuffle. Opening hours can change, so check before you go, and remember that the fair is closed on Saturday, when Defensa reverts to a normal street."
-    ],
-    "added": [
-     "Arriving soon after opening usually means walking room. Vendors are still unpacking and the day-trippers haven't come yet. By the afternoon, the narrow pavements near Plaza Dorrego slow to a shuffle. Opening hours can change, so check before you go, and remember that the fair runs only on Sundays, with Defensa reverting to a normal street the rest of the week."
-    ]
-   },
-   {
     "from": "32c6a1ab24fa",
     "to": "a069e73e11a4",
     "at": "2026-11-21T18:45:24.705Z",
@@ -5043,17 +4588,6 @@
  },
  "buenos-aires-semana-del-patrimonio-de-buenos-aires-heritage-week": {
   "steps": [
-   {
-    "from": "b595a8478b39",
-    "to": "9976f94788be",
-    "at": "2026-11-07T22:26:54.987Z",
-    "removed": [
-     "Heritage Week pairs easily with the rest of central Buenos Aires. Plaza de Mayo puts the Casa Rosada, the Metropolitan Cathedral and the Cabildo within one square. Café Tortoni, the city's oldest café, stands on Avenida de Mayo for a mid-route stop."
-    ],
-    "added": [
-     "Heritage Week pairs easily with the rest of central Buenos Aires. Plaza de Mayo puts the Casa Rosada, the Metropolitan Cathedral and the Cabildo within one square. Café Tortoni, a historic café, stands on Avenida de Mayo for a mid-route stop."
-    ]
-   },
    {
     "from": "9976f94788be",
     "to": "8b1b82899036",
@@ -5186,23 +4720,6 @@
    }
   ]
  },
- "bugis-supertree-grove": {
-  "steps": [
-   {
-    "from": "530b516ab846",
-    "to": "128b1940fdb0",
-    "at": "2026-11-07T22:27:06.729Z",
-    "removed": [
-     "Late afternoon, from around 5pm, is the sweet spot: temperatures drop, the light softens for photos, and you're already in place well before the evening show. Avoid arriving right at 7:30pm on weekends, when the lawn areas fill fast and good sightlines get scarce.",
-     "Singaporeans who bring visitors here treat the 7:45pm show as the main event, not an afterthought, and they plan around it."
-    ],
-    "added": [
-     "Late afternoon, from around 5pm, is the sweet spot: temperatures drop, the light softens for photos, and you're already in place well before the evening show. Avoid arriving right before the evening show starts, when the lawn areas fill fast and good sightlines get scarce.",
-     "Singaporeans who bring visitors here treat the evening light show as the main event, not an afterthought, and they plan around it."
-    ]
-   }
-  ]
- },
  "bukhara-bukhara-night-race": {
   "steps": [
    {
@@ -5271,17 +4788,6 @@
  },
  "bukit-mertajam-penang-bridge-international-marathon": {
   "steps": [
-   {
-    "from": "ef9ca57b81c9",
-    "to": "2a9e70035f4c",
-    "at": "2026-11-07T22:27:22.125Z",
-    "removed": [
-     "Bukit Mertajam sits inland in Seberang Perai Tengah, on the mainland side of the Penang Strait. Here is how out-of-town runners usually get in:"
-    ],
-    "added": [
-     "Bukit Mertajam sits inland in Seberang Perai Tengah, on the mainland side of the Penang Strait. Here is how out-of-town runners usually get there:"
-    ]
-   },
    {
     "from": "2a9e70035f4c",
     "to": "55811d872352",
@@ -5539,21 +5045,6 @@
     ],
     "added": [
      "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** The old shopfront rows, built with deep verandahs, still define Byron Street today."
-    ]
-   }
-  ]
- },
- "cafayate-bodega-vasija-secreta": {
-  "steps": [
-   {
-    "from": "319e2ecd19f4",
-    "to": "570ded98c479",
-    "at": "2026-11-07T22:27:55.166Z",
-    "removed": [
-     "- **Bodega El Esteco:** a short way along the highway, with its colonial-style estate at Patios de Cafayate.\n- **Museo de la Vid y el Vino:** in town, a good primer if you want context on valley winemaking before or after the tasting.\n- **The plaza:** a lunch stop between tastings. Try empanadas salteñas with a glass of the Torrontés you just tasted."
-    ],
-    "added": [
-     "- **Bodega El Esteco:** a short way along the highway, with its colonial-style estate at Patios de Cafayate.\n- **Museo de la Vid y el Vino:** in town, a good primer if you want context on valley winemaking before or after the tasting.\n- **The plaza:** a lunch stop between tastings, with regional food on offer around the square."
     ]
    }
   ]
@@ -5926,17 +5417,6 @@
  "cambridge-cambridge-university-botanic-garden": {
   "steps": [
    {
-    "from": "19455d3fffcb",
-    "to": "3927320b9e65",
-    "at": "2026-11-07T22:28:09.025Z",
-    "removed": [
-     "Alternatively, follow Trumpington Road a little further to the Grantchester Meadows footpath. It's a classic Cambridge walk along the river Cam, best in long summer evenings once the garden has shut at 5pm."
-    ],
-    "added": [
-     "Alternatively, follow Trumpington Road a little further to the Grantchester Meadows footpath. It's a classic Cambridge walk along the river Cam, best in long summer evenings after the garden itself has closed for the day."
-    ]
-   },
-   {
     "from": "3927320b9e65",
     "to": "eff2e2f70a13",
     "at": "2026-11-21T18:45:24.712Z",
@@ -5951,17 +5431,6 @@
  },
  "canberra-cockington-green-gardens": {
   "steps": [
-   {
-    "from": "55b99e916b19",
-    "to": "a2d72181e242",
-    "at": "2026-11-07T22:28:43.141Z",
-    "removed": [
-     "Weekends are different. Try not to arrive between 10am and 4pm on a Saturday or Sunday. That's the busy window, with families packing the paths, a queue at the train and people crowding the most photographed models."
-    ],
-    "added": [
-     "Weekends are different. Try to visit before 10am or after 4pm on a Saturday or Sunday. That's the busy window, with families packing the paths, a queue at the train and people crowding the most photographed models."
-    ]
-   },
    {
     "from": "a2d72181e242",
     "to": "cb07fc21888a",
@@ -6024,17 +5493,6 @@
  },
  "cebu-city-sinulog-festival": {
   "steps": [
-   {
-    "from": "ce531ec173b5",
-    "to": "ac5c06c3af10",
-    "at": "2026-11-07T22:28:51.948Z",
-    "removed": [
-     "Downtown is the festival's anchor. The basilica sits next to Magellan's Cross, a short walk from Colon Street and Plaza Independencia. The parade route links that core with the competition venue. In recent editions that venue has moved between the Cebu City Sports Center and the South Road Properties."
-    ],
-    "added": [
-     "Downtown is the festival's anchor. The basilica sits next to Magellan's Cross, a short walk from Colon Street and Plaza Independencia. The parade route links that core with the competition venue, and the exact venue has varied between editions."
-    ]
-   },
    {
     "from": "ac5c06c3af10",
     "to": "d49f21bd4609",
@@ -6249,21 +5707,6 @@
    }
   ]
  },
- "chennai-snow-kingdom": {
-  "steps": [
-   {
-    "from": "ebda6536ffaa",
-    "to": "ec5d50951c4a",
-    "at": "2026-11-07T22:29:02.385Z",
-    "removed": [
-     "Snow Kingdom is built for families with kids, couples looking for a novelty date spot, and anyone in Chennai craving a physical break from the heat. It's less a destination for serious thrill-seekers than a sensory reset, cold air, snow underfoot, and thirty minutes of forgetting you're on the Bay of Bengal coast."
-    ],
-    "added": [
-     "Snow Kingdom is built for families with kids, couples looking for a novelty date spot, and anyone in Chennai craving a physical break from the heat. It's less a destination for serious thrill-seekers than a sensory reset, cold air, snow underfoot, and a brief escape from the Bay of Bengal heat."
-    ]
-   }
-  ]
- },
  "chennai-wta-chennai-open": {
   "steps": [
    {
@@ -6327,21 +5770,6 @@
     ],
     "added": [
      "The dates for this edition are November 27, 2026 to January 3, 2027, with the garden open every day of the festival. The garden is open daily from morning until late in the evening, which leaves room for both a breakfast-time walk and a late visit after dinner."
-    ]
-   }
-  ]
- },
- "chiang-mai-royal-park-rajapruek": {
-  "steps": [
-   {
-    "from": "f8e207dad5a7",
-    "to": "77f560d55c52",
-    "at": "2026-11-07T22:29:10.779Z",
-    "removed": [
-     "Given the very-popular status and the weekend crush lasting all day, this isn't a low-key back road anymore. It draws tour groups and local families in equal number, so treat a weekend visit as a full-crowd event and plan accordingly, or shift to a weekday if your schedule allows it."
-    ],
-    "added": [
-     "Given the very-popular status and the weekend crowds, this isn't a low-key back road anymore. It draws tour groups and local families in equal number, so treat a weekend visit as a full-crowd event and plan accordingly, or shift to a weekday if your schedule allows it."
     ]
    }
   ]
@@ -6466,21 +5894,6 @@
     ],
     "added": [
      "The forecast pattern here is straightforward: the park tends to fill up on weekends between 9am and 6pm, especially families with young children and groups doing the seasonal photo circuit under blossoming trees. If you're after a calmer walk, the quietest stretch on weekdays runs from 9pm to 11pm, and on weekends it narrows to 10pm to 11pm."
-    ]
-   }
-  ]
- },
- "chiba-national-museum-of-japanese-history": {
-  "steps": [
-   {
-    "from": "0c40d7e0746e",
-    "to": "04d4829b65d5",
-    "at": "2026-11-07T22:29:24.559Z",
-    "removed": [
-     "- A walk through the castle park's moat and rampart remains, a 20 to 30 minute loop\n- The on-site restaurant for a lunch break between galleries, useful since a full visit runs long\n- The museum shop, which stocks history-focused books and regional Chiba goods not found in typical souvenir stores"
-    ],
-    "added": [
-     "- A walk through the castle park's moat and rampart remains, a 20 to 30 minute loop\n- A break for food between galleries, useful since a full visit runs long\n- The museum shop, which stocks history-focused books and regional Chiba goods not found in typical souvenir stores"
     ]
    }
   ]
@@ -7041,21 +6454,6 @@
    }
   ]
  },
- "cinque-terre-parco-nazionale-delle-cinque-terre": {
-  "steps": [
-   {
-    "from": "91935ed6cc0a",
-    "to": "728d18285ae9",
-    "at": "2026-11-07T22:29:34.927Z",
-    "removed": [
-     "- **Start early.** Catch the first trains and you'll have Vernazza's harbor or Manarola's viewpoint largely to yourself before the weekend surge arrives.\n- **Buy the park card at the station**, not from a reseller. It's the same price and funds trail upkeep.\n- **Pay by card or contactless** where possible; small trattorias and trail-side stands may prefer cash for quick transactions.\n- **Wear real hiking shoes**, even for short trail sections. The paths are uneven stone and gravel, not paved promenades.\n- **Don't try to see all five villages in one rushed day.** Locals and rangers alike will tell you two or three villages, walked slowly, beats a checklist of five.\n- **Order the local specialty**, trofie al pesto or anchovies from Monterosso, rather than a generic tourist-menu pasta. It's what the coast is actually known for."
-    ],
-    "added": [
-     "- **Start early.** Catch the first trains and you'll have Vernazza's harbor or Manarola's viewpoint largely to yourself before the weekend surge arrives.\n- **Buy the park card at the station**, not from a reseller.\n- **Pay by card or contactless** where possible; small trattorias and trail-side stands may prefer cash for quick transactions.\n- **Wear real hiking shoes**, even for short trail sections. The paths are uneven stone and gravel, not paved promenades.\n- **Don't try to see all five villages in one rushed day.** Locals and rangers alike will tell you two or three villages, walked slowly, beats a checklist of five.\n- **Order the local specialty**, trofie al pesto or anchovies from Monterosso, rather than a generic tourist-menu pasta. It's what the coast is actually known for."
-    ]
-   }
-  ]
- },
  "cinque-terre-punta-mesco": {
   "steps": [
    {
@@ -7093,21 +6491,6 @@
    }
   ]
  },
- "cinque-terre-sentiero-monterosso-vernazza": {
-  "steps": [
-   {
-    "from": "28d2ac7f7514",
-    "to": "924f850d5a35",
-    "at": "2026-11-07T22:29:45.779Z",
-    "removed": [
-     "Weekends get busy from 7am until 11pm, with a steadier flow of hikers all day. On weekdays, though, the crowd thins out noticeably in the late afternoon, a good window if you want the ridge views without a queue at the narrow spots."
-    ],
-    "added": [
-     "Weekends get busy from mid-morning onward, with a steady flow of hikers all day. On weekdays, though, the crowd thins out noticeably in the late afternoon, a good window if you want the ridge views without a queue at the narrow spots."
-    ]
-   }
-  ]
- },
  "clarke-quay-read-bridge": {
   "steps": [
    {
@@ -7119,21 +6502,6 @@
     ],
     "added": [
      "- **Photos:** step to the railing instead of stopping in the middle of the deck, especially in the weekend evening peak.\n- **Drinks:** Singapore restricts drinking alcohol in public places during late-night hours. Finish your drink at the bar before you carry on along the river late at night.\n- **Smoking:** the rules are strict and smoking is only allowed in marked areas. Check the signs along the quay before you light up.\n- **Litter:** there are bins along the promenade. Fines for littering are real and enforced."
-    ]
-   }
-  ]
- },
- "colmar-maison-pfister": {
-  "steps": [
-   {
-    "from": "102372ab64d4",
-    "to": "96776fae7c8c",
-    "at": "2026-11-07T22:30:06.378Z",
-    "removed": [
-     "The house was built for a wealthy local merchant, who got rich enough to commission the most ambitious townhouse on the street. It dates from the early Alsatian Renaissance. You can see that in the way the stone ground floor gives way to timber and paint above. A merchant was advertising his success to everyone heading for the market."
-    ],
-    "added": [
-     "The house was built as the most ambitious townhouse on the street. It dates from the early Alsatian Renaissance. You can see that in the way the stone ground floor gives way to timber and paint above. A merchant was advertising his success to everyone heading for the market."
     ]
    }
   ]
@@ -7153,36 +6521,8 @@
    }
   ]
  },
- "coloane-a-ma-cultural-village": {
-  "steps": [
-   {
-    "from": "86f99c7e7bc4",
-    "to": "41fdcb465628",
-    "at": "2026-11-07T22:30:23.059Z",
-    "removed": [
-     "The nearby A-Ma Statue is a pale stone figure about 20 metres tall. She faces out over the water, and you can see her from much of the hillside. The village itself follows classical Chinese temple design: tiled roofs, red columns and halls arranged up the slope. Expect steps between levels.",
-     "Few visitors make it up here, which is much of the appeal. On weekdays the place stays quiet throughout opening hours, from 9am to 6pm, so you can come whenever you like."
-    ],
-    "added": [
-     "The nearby A-Ma Statue is a tall stone figure. She faces out over the water, and you can see her from much of the hillside. The village itself follows classical Chinese temple design: tiled roofs, red columns and halls arranged up the slope. Expect steps between levels.",
-     "Few visitors make it up here, which is much of the appeal. On weekdays the place stays quiet throughout opening hours, from 9am to 6pm."
-    ]
-   }
-  ]
- },
  "coloane-village-bairro-iao-hon-municipal-market": {
   "steps": [
-   {
-    "from": "49c76d9ac347",
-    "to": "ac99024dd563",
-    "at": "2026-11-07T22:30:31.004Z",
-    "removed": [
-     "The doors open at 7am and close at 8pm every day of the week. On weekdays the market is generally quieter than at weekends, so most hours suit you."
-    ],
-    "added": [
-     "The doors open at 7am and close at 8pm every day of the week. On weekdays the market is generally quieter than at weekends, so you can turn up at most hours without finding it crowded."
-    ]
-   },
    {
     "from": "ac99024dd563",
     "to": "34d73e858dc8",
@@ -7209,17 +6549,6 @@
  },
  "cologne-cologne-cathedral-christmas-market": {
   "steps": [
-   {
-    "from": "c7a88a221596",
-    "to": "c6bb36eaedc8",
-    "at": "2026-11-07T22:30:38.777Z",
-    "removed": [
-     "Glühwein comes in a ceramic mug, and you pay a deposit (*Pfand*) on top of the drink. You get the deposit back when you return the mug to any stall on this market. Or you can keep the mug: each market prints its own design, and many people take one home as a souvenir."
-    ],
-    "added": [
-     "Glühwein comes in a ceramic mug, and you pay a deposit (*Pfand*) on top of the drink. Return the mug to get the deposit back, as is standard practice at German Christmas markets. Or you can keep the mug: each market prints its own design, and many people take one home as a souvenir."
-    ]
-   },
    {
     "from": "c6bb36eaedc8",
     "to": "4c00168537fd",
@@ -7336,34 +6665,8 @@
    }
   ]
  },
- "cotai-the-venetian-macao": {
-  "steps": [
-   {
-    "from": "ed65b76a99b3",
-    "to": "d144e5bbaea4",
-    "at": "2026-11-07T22:30:52.284Z",
-    "removed": [
-     "Once the painted sky starts to wear on you, take a short taxi ride north to Taipa Village. Its narrow lanes centre on Rua do Cunha, lined with bakeries selling almond cookies and Portuguese egg tarts. Pork chop buns turn up on menus all through the village."
-    ],
-    "added": [
-     "Once the painted sky starts to wear on you, take a short taxi ride north to Taipa Village. Its narrow lanes centre on Rua do Cunha, lined with bakeries selling almond cookies and Portuguese egg tarts."
-    ]
-   }
-  ]
- },
  "cotai-wynn-palace": {
   "steps": [
-   {
-    "from": "140d68fc4b3c",
-    "to": "c0d361fd2c28",
-    "at": "2026-11-07T22:30:59.947Z",
-    "removed": [
-     "The resort has a range of restaurants and cafés. Wing Lei Palace serves Cantonese food and Sichuan Moon serves Sichuan cooking; both are on the pricier side, so book ahead. There are also cafés for something lighter, and the spa takes bookings separately."
-    ],
-    "added": [
-     "The resort has a range of restaurants and cafés, including several serving regional Chinese cuisines; many are on the pricier side, so book ahead. There are also cafés for something lighter, and the spa takes bookings separately."
-    ]
-   },
    {
     "from": "c0d361fd2c28",
     "to": "8202c204558e",
@@ -7373,23 +6676,6 @@
     ],
     "added": [
      "- **Shows:** aim for the lakeside after dark, when the lights are on, and take the SkyCab before or after.\n- **Age limit:** you must be 21 to enter the casino floor. Security checks ID, so carry your passport.\n- **Photos:** keep your camera away from the gaming tables. Photography is fine in the lobby and by the lake.\n- **Dress:** smart casual works everywhere. Beachwear and sleeveless vests for men are likely to be turned away at the casino entrance.\n- **Money:** Macau patacas and Hong Kong dollars are both accepted at the tables and widely accepted at outlets. Cards work at the restaurants and shops.\n- **Tipping:** restaurants usually add a service charge, so look at the bill before you leave extra."
-    ]
-   }
-  ]
- },
- "cusco-mirador-de-san-cristobal": {
-  "steps": [
-   {
-    "from": "b86355adb740",
-    "to": "7b8a83586a56",
-    "at": "2026-11-07T22:31:34.652Z",
-    "removed": [
-     "Plug the plus code **F2PC+J52** into your maps app rather than trusting a street name. Several lanes up here are footpaths that taxis cannot drive. If your legs are not ready, a taxi can drop you at the road near the church. Say \"San Cristóbal\" to the driver and walk the last stretch.",
-     "On weekends, try not to arrive between **10am and 11pm**. That long stretch is the busiest, when walking groups and photo-takers fill the front rail. If a Saturday is your only chance, go early. That one hour makes all the difference."
-    ],
-    "added": [
-     "Plug the plus code `F2PC+J52` into your maps app rather than trusting a street name. Several lanes up here are footpaths that taxis cannot drive. If your legs are not ready, a taxi can drop you at the road near the church. Say \"San Cristóbal\" to the driver and walk the last stretch.",
-     "On weekends, try not to arrive during the late morning and early afternoon. That long stretch is the busiest, when walking groups and photo-takers fill the front rail. If a Saturday is your only chance, go early. That one hour makes all the difference."
     ]
    }
   ]
@@ -7584,17 +6870,6 @@
  },
  "dempsey-hill-pasar-geylang-serai": {
   "steps": [
-   {
-    "from": "29f414f2208d",
-    "to": "8d3ee48d7db3",
-    "at": "2026-11-07T22:31:43.833Z",
-    "removed": [
-     "The market sits right by Paya Lebar MRT station (Circle and East-West lines), a short walk from Exit E or the connected Paya Lebar Quarter mall."
-    ],
-    "added": [
-     "The market sits right by Paya Lebar MRT station, a short walk from Exit E or the connected Paya Lebar Quarter mall."
-    ]
-   },
    {
     "from": "8d3ee48d7db3",
     "to": "44ff3c9b1832",
@@ -7808,21 +7083,6 @@
    }
   ]
  },
- "dubai-dubai-marathon-2027": {
-  "steps": [
-   {
-    "from": "c25ed905245a",
-    "to": "a536a5ed54eb",
-    "at": "2026-11-07T22:32:03.439Z",
-    "removed": [
-     "The start is on Umm Suqeim Road. The road runs inland from the Jumeirah coast toward Sheikh Zayed Road and Mall of the Emirates. Expect flat, wide asphalt with almost no gradient. That flatness is why Dubai has a reputation for fast times. Haile Gebrselassie won here three years running, from 2008 to 2010, and Ethiopian runners have dominated the podium for years."
-    ],
-    "added": [
-     "The start is on Umm Suqeim Road. The road runs inland from the Jumeirah coast toward Sheikh Zayed Road and Mall of the Emirates. Expect flat, wide asphalt with almost no gradient. That flatness is why Dubai has a reputation for fast times, and Ethiopian runners have dominated the podium for years."
-    ]
-   }
-  ]
- },
  "dubai-dubai-run": {
   "steps": [
    {
@@ -7880,17 +7140,6 @@
  },
  "dubai-emaar-dubai-premier-padel-p1": {
   "steps": [
-   {
-    "from": "f51f8b898e4f",
-    "to": "f69e279ef115",
-    "at": "2026-11-07T22:32:18.124Z",
-    "removed": [
-     "Eight days is a long event. Sunday the 8th and Sunday the 15th are the bookends. The shape follows the usual pattern of a professional tournament."
-    ],
-    "added": [
-     "Eight days is a long event. The 8th and the 15th are the bookends. The shape follows the usual pattern of a professional tournament."
-    ]
-   },
    {
     "from": "f69e279ef115",
     "to": "20cb994c64de",
@@ -10219,43 +9468,6 @@
    }
   ]
  },
- "hong-kong-jason-mraz-live-in-hong-kong": {
-  "steps": [
-   {
-    "from": "9462e516b5e0",
-    "to": "b01c2eb9b04c",
-    "at": "2026-11-05T00:37:31.775Z",
-    "removed": [
-     "[DESCRIPTION] Jason Mraz Live In Hong Kong is a one-night show at AsiaWorld-Expo, next to Hong Kong International Airport on Lantau Island, on Wednesday, November 4, 2026, as part of his Asia 2026 Tour.",
-     "[QUICK ANSWER] Jason Mraz Live In Hong Kong is a one-night show at AsiaWorld-Expo, next to Hong Kong International Airport on Lantau Island, on Wednesday, November 4, 2026, as part of his Asia 2026 Tour. Buy tickets only through the official promoter's channel, and confirm timing and tickets on the official site. The easiest way there is the MTR Airport Express to AsiaWorld-Expo Station.",
-     "[FAQ 1] Q: When and where is Jason Mraz Live In Hong Kong? A: Wednesday, November 4, 2026, at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport. It is a single show on his Asia 2026 Tour. Confirm timing and tickets on the official site.",
-     "[FAQ 3] Q: How do I get back to the city after the show? A: Most people take the Airport Express back, so expect managed queues at the station. Check the last train time on the MTR website before the show. Taxis are available but the rank fills quickly.",
-     "[FAQ 4] Q: Where should I buy tickets? A: Only through the official ticketing channel linked by the promoter. Resale listings on social media are a common source of fake tickets in Hong Kong. The current price is shown on the official ticketing page.",
-     "The date is Wednesday, November 4, 2026. Jason Mraz plays a single show at AsiaWorld-Expo on his Asia 2026 Tour, and there is no second night to fall back on.",
-     "He won Grammys for \"Make It Mine\" and for \"Lucky\", his duet with Colbie Caillat. Most of the room will also be waiting for \"I'm Yours\" and \"I Won't Give Up\". The facts given name no support act, set length or door time. Confirm timing and tickets on the official site.",
-     "AsiaWorld-Expo sits on Chek Lap Kok, the island that holds Hong Kong International Airport. It is a large exhibition and arena complex, and planes on approach and departure are a normal part of the view. Expect a big indoor hall, not a club. Plan on standing in the queue for security before you get anywhere near the floor.",
-     "Leaving is the part people get wrong. Thousands of people head for one station at once. The queue for the Airport Express platform is managed by staff in snaking lines, so move steadily and keep your ticket or card ready.",
-     "- **Pay with Octopus:** tap an Octopus card or a contactless bank card at the gates rather than buying a single ticket after the show.\n- **Check the last train:** the Airport Express does not run all night. Look up the last departure on the MTR site before the show, not after.\n- **Leaving early:** if you have to catch that last train, leaving during the final song beats the crush.\n- **Taxis:** the rank fills fast after the show, and red taxis heading back to town are most in demand.\n- **Stay nearby:** hotels on the airport island and in Tung Chung avoid the trip back entirely. That makes sense if you fly out the next morning.",
-     "Buy only from the official ticketing channel the promoter links to. Hong Kong concert resale on social media is a well-known route for scams.",
-     "Arena etiquette here is orderly. People stay behind their seats and follow staff directions. Policies on professional cameras and recording are set by the organiser, so check the conditions printed with your ticket."
-    ],
-    "added": [
-     "[DESCRIPTION] Jason Mraz Live In Hong Kong was set for Wednesday, November 4, 2026, at AsiaWorld-Expo by Hong Kong International Airport, on his Asia 2026 Tour.",
-     "[QUICK ANSWER] Jason Mraz Live In Hong Kong was set for Wednesday, November 4, 2026, at AsiaWorld-Expo, next to Hong Kong International Airport on Lantau Island. It was a one-night show on his Asia 2026 Tour. Tickets were sold through the official promoter's channel. The easiest way to the venue is the MTR Airport Express to AsiaWorld-Expo Station.",
-     "[FAQ 1] Q: When and where is Jason Mraz Live In Hong Kong? A: The show was set for Wednesday, November 4, 2026, at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport. The Asia 2026 Tour listed it as a single Hong Kong show.",
-     "[FAQ 3] Q: How do I get back to the city after the show? A: Most people take the Airport Express back, and staff manage the queues at the station. The Airport Express does not run all night. Taxis are available, but the rank fills quickly.",
-     "[FAQ 4] Q: Where should I buy tickets? A: Tickets were sold through the official ticketing channel linked by the promoter. Resale listings on social media are a common source of fake tickets in Hong Kong.",
-     "The show was set for Wednesday, November 4, 2026, at AsiaWorld-Expo. It was the only Hong Kong date on Jason Mraz's Asia 2026 Tour, with no second night.",
-     "He won Grammys for \"Make It Mine\" and for \"Lucky\", his duet with Colbie Caillat. He is also widely known for \"I'm Yours\" and \"I Won't Give Up\". The announcement named no support act, set length or door time.",
-     "AsiaWorld-Expo sits on Chek Lap Kok, the island that holds Hong Kong International Airport. It is a large exhibition and arena complex, and planes on approach and departure are a normal part of the view. It is a big indoor hall, not a club, and concert crowds usually queue for security before reaching the floor.",
-     "Leaving is the hard part of a big show here. Thousands of people head for one station at once. Staff manage the queue for the Airport Express platform in snaking lines, and it moves steadily.",
-     "- **Pay with Octopus:** an Octopus card or a contactless bank card works at the gates, which is quicker than buying a single ticket after a show.\n- **The last train:** the Airport Express does not run all night. The last departure time is on the MTR site.\n- **Leaving early:** people who need that last train often leave during the final song to beat the crush.\n- **Taxis:** the rank fills fast after a show, and red taxis heading back to town are most in demand.\n- **Stay nearby:** hotels on the airport island and in Tung Chung avoid the trip back entirely. They suit anyone flying out the next morning.",
-     "Tickets were sold through the official ticketing channel the promoter linked to. Hong Kong concert resale on social media is a well-known route for scams.",
-     "Arena etiquette here is orderly. People stay behind their seats and follow staff directions. Policies on professional cameras and recording are set by the organiser and printed with the ticket conditions."
-    ]
-   }
-  ]
- },
  "hong-kong-joji-solaris-tour": {
   "steps": [
    {
@@ -10863,45 +10075,6 @@
      "Getting around the city works on the **Istanbulkart**, the reloadable transit card that covers the metro, Marmaray, trams, buses and the Bosphorus ferries. Many fans travel by rail rather than taxi, because Sunday-evening traffic around big venues is slow. Cards are accepted almost everywhere in the city, though Turkish lira in small notes helps at kiosks and with street vendors.",
      "Tickets were sold through the tour's official site and Ora Arena's box office, with seating categories and prices set by the organisers. Buying through official channels avoids the resale markups and fake listings that tend to follow popular K-pop dates.",
      "Late November in Istanbul is cool and often damp, usually somewhere in the low-to-mid teens Celsius, and colder after dark. Concertgoers typically dress in layers they can shed indoors and carry a light rain jacket for the walk home. Visitors from out of town often turn the trip into a weekend, with the Saturday spent in Sultanahmet or Karaköy before a Sunday show."
-    ]
-   }
-  ]
- },
- "istanbul-mix-festival-2026-kelis": {
-  "steps": [
-   {
-    "from": "5b193c619bdd",
-    "to": "9951582e5374",
-    "at": "2026-11-07T07:48:06.170Z",
-    "removed": [
-     "[DESCRIPTION] MIX FESTIVAL 2026 (Kelis) takes place on November 6, 2026 at Zorlu PSM, the performing arts centre inside Zorlu Center in Istanbul's Beşiktaş district.",
-     "[QUICK ANSWER] MIX FESTIVAL 2026 (Kelis) takes place on November 6, 2026 at Zorlu PSM, the performing arts centre inside Zorlu Center in Istanbul's Beşiktaş district. Kelis headlines. The venue sits a short walk from Gayrettepe station on the M2 metro line, and most attendees arrive by metro rather than taxi.",
-     "[FAQ 1] Q: When and where is MIX Festival 2026? A: It takes place on November 6, 2026 at Zorlu PSM, inside Zorlu Center in Istanbul's Beşiktaş district.",
-     "[FAQ 2] Q: Who headlines MIX Festival 2026? A: Kelis, the American singer best known for \"Milkshake\" and \"Caught Out There\". This guide does not list any other acts.",
-     "[FAQ 4] Q: Is the festival indoors? A: Yes. Zorlu PSM's halls are underground beneath the Zorlu Center mall, so November weather does not affect the show.",
-     "MIX Festival 2026 is a one-night event. It takes place on Friday, November 6, 2026, and Kelis tops the bill. That gives the night a clear centre.",
-     "Kelis broke through in 1999 with \"Caught Out There\" from her debut album *Kaleidoscope*, which The Neptunes produced. \"Milkshake\" (2003) made her a global name. Later records such as *Food* (2014) moved her towards soul and funk. Many fans come for the early hits, and her catalogue covers more ground than that.",
-     "Kelis is the only act in our facts. This guide names no supporting acts, set times or ticket prices, because we cannot stand behind any of them. The organiser publishes ticket links and prices through its own channels.",
-     "That layout changes the evening:",
-     "- **Security screening** happens at the mall doors, as at most large Istanbul malls. Bags go through an X-ray.\n- **Food and drink** before the show is easy to find. Zorlu Center's restaurants and cafés are a few floors above the halls.\n- **Weather** is not part of the gig. November in Istanbul is often cool and wet, but the whole night happens indoors.",
-     "Locals plan around the city's Friday rush hour. Many people pay for transit with an **Istanbulkart**, a reloadable card sold and topped up at machines in metro stations. One card can pay for several people on the same ride. That helps a group heading home together after the encore.",
-     "Cards and contactless payment work across Zorlu Center's restaurants and bars, so cash is rarely needed inside. Turkish concert crowds sing along loudly to the hits they know, and \"Milkshake\" is the obvious one. Fans often eat in the mall first, because the halls downstairs have nowhere to sit down for a meal.",
-     "After the show, the crowd heads for Gayrettepe all at once. Some people let the first wave pass over a drink upstairs. Others walk down towards Beşiktaş, where the bars along the waterfront stay open late."
-    ],
-    "added": [
-     "[DESCRIPTION] MIX FESTIVAL 2026 (Kelis) was set for November 6, 2026 at Zorlu PSM, the performing arts centre inside Zorlu Center in Istanbul's Beşiktaş district.",
-     "[QUICK ANSWER] MIX FESTIVAL 2026 (Kelis) was set for November 6, 2026 at Zorlu PSM, the performing arts centre inside Zorlu Center in Istanbul's Beşiktaş district. Kelis was announced as the headliner. The venue sits a short walk from Gayrettepe station on the M2 metro line, and most visitors reach it by metro rather than taxi.",
-     "[FAQ 1] Q: When and where is MIX Festival 2026? A: The festival was set for November 6, 2026 at Zorlu PSM, inside Zorlu Center in Istanbul's Beşiktaş district.",
-     "[FAQ 2] Q: Who headlines MIX Festival 2026? A: Kelis, the American singer best known for \"Milkshake\" and \"Caught Out There\", was the announced headliner.",
-     "[FAQ 4] Q: Is the festival indoors? A: Yes. Zorlu PSM's halls are underground beneath the Zorlu Center mall, so November weather does not affect shows there.",
-     "MIX Festival 2026 was planned as a one-night event on Friday, November 6, 2026, with Kelis at the top of the bill. That gave the night a clear centre.",
-     "Kelis broke through in 1999 with \"Caught Out There\" from her debut album *Kaleidoscope*, which The Neptunes produced. \"Milkshake\" (2003) made her a global name. Later records such as *Food* (2014) moved her towards soul and funk. Many fans know her for the early hits, but her catalogue covers more ground than that.",
-     "The announced bill centred on her. Her mix of early R&B hits and later soul and funk records gave the evening its shape.",
-     "That layout shapes an evening there:",
-     "- **Security screening** happens at the mall doors, as at most large Istanbul malls. Bags go through an X-ray.\n- **Food and drink** before a show is easy to find. Zorlu Center's restaurants and cafés are a few floors above the halls.\n- **Weather** is not part of a gig here. November in Istanbul is often cool and wet, but everything happens indoors.",
-     "Friday rush hour shapes evenings at Zorlu. Many people pay for transit with an **Istanbulkart**, a reloadable card sold and topped up at machines in metro stations. One card can pay for several people on the same ride, which helps a group heading home together after the encore.",
-     "Cards and contactless payment work across Zorlu Center's restaurants and bars, so cash is rarely needed inside. Turkish concert crowds sing along loudly to the hits they know. Fans often eat in the mall first, because the halls downstairs have nowhere to sit down for a meal.",
-     "After shows, crowds head for Gayrettepe all at once. Some people let the first wave pass over a drink upstairs. Others walk down towards Beşiktaş, where the bars along the waterfront stay open late."
     ]
    }
   ]
@@ -11982,48 +11155,6 @@
    }
   ]
  },
- "kuala-lumpur-the-weeknd-after-hours-til-dawn-tour": {
-  "steps": [
-   {
-    "from": "d6945e4a4e65",
-    "to": "bed34af7a9cd",
-    "at": "2026-11-06T00:43:28.370Z",
-    "removed": [
-     "[DESCRIPTION] The Weeknd - After Hours Til Dawn Tour plays Kuala Lumpur for two nights, November 4 and 5, 2026, at TM Stadium Nasional, the national stadium in Bukit Jalil.",
-     "[QUICK ANSWER] The Weeknd - After Hours Til Dawn Tour plays Kuala Lumpur for two nights, November 4 and 5, 2026, at TM Stadium Nasional, the national stadium in Bukit Jalil. Confirm dates, tickets and entry details on the official site and the authorised ticketing channel. Take the LRT Sri Petaling Line to Bukit Jalil station, which is a short walk from the gates.",
-     "[FAQ 1] Q: When and where is The Weeknd playing in Kuala Lumpur? A: November 4 and 5, 2026, at TM Stadium Nasional (Bukit Jalil National Stadium) in Bukit Jalil, KL. Confirm the dates and gate times on the official site.",
-     "[FAQ 3] Q: Is the stadium covered if it rains? A: A roof covers the seated stands, but the pitch is open, so floor ticket holders are under open sky. November evenings in KL often bring rain, so pack a poncho.",
-     "[FAQ 4] Q: Where can I buy tickets safely? A: Buy only through the ticketing partner linked from the official tour site. Unofficial resellers carry a real risk of fake tickets. Ticket categories and prices are listed there too.",
-     "[FAQ 5] Q: What is the best way to leave after the show? A: Use the LRT, but expect queues at Bukit Jalil station. Walking to a nearby station or waiting a while at Pavilion Bukit Jalil helps avoid the crush.",
-     "The tour lands in Kuala Lumpur for two nights, November 4 and 5, 2026. Both shows are at TM Stadium Nasional, the stadium many locals still call Bukit Jalil National Stadium. It was built for the 1998 Commonwealth Games and seats roughly 87,000, which makes it the largest stadium in Southeast Asia.",
-     "A roof ring shades the stands and leaves the pitch open to the sky. If your ticket is on the floor, you are standing under open sky. The After Hours Til Dawn name ties the show to *After Hours* (2020), *Dawn FM* (2022) and *Hurry Up Tomorrow* (2025). Expect a full stadium production, not a club set.",
-     "Confirm the exact dates, gate times and ticket categories on the official site. This guide does not list a support act, set times or prices.",
-     "- **LRT:** take the Sri Petaling Line (the light-green line) to **Bukit Jalil** station. Signed walkways lead from there to the stadium.\n- **From KLCC or Bukit Bintang:** change to the Sri Petaling Line at Masjid Jamek or Hang Tuah.\n- **Ride-hailing:** Grab works, but roads around Bukit Jalil jam on stadium nights. Ask to be dropped a little away from the gates.\n- **Driving:** stadium parking fills early. Rail is faster both ways.",
-     "Pavilion Bukit Jalil mall is close by, so you can eat before doors open without heading back into town.",
-     "A few habits will make the night smoother:",
-     "- **Pay for transit by tap.** Use a Touch 'n Go card or a contactless bank card at the LRT gates, and buy your return before the show. Ticket machines get queues after the encore.\n- **Bring a poncho, not an umbrella.** November is one of KL's wettest months, and evening downpours are common. Most stadiums turn umbrellas away at security, so check the venue's banned-items list.\n- **Pack light.** Bag size limits and security screening are standard at big stadium shows. The official event page lists what you can bring in.\n- **Stay hydrated.** It stays hot and humid in KL after dark, especially on the floor.\n- **Buy tickets from authorised sellers only.** Resale scams spike around sold-out tours. Use only the ticketing partner linked from the official site.",
-     "Leaving takes longer than arriving. Tens of thousands of people head for one LRT station at the same moment, so expect queues at Bukit Jalil. Some people walk on to Sri Petaling or another nearby station to skip the crush. Others wait it out at Pavilion Bukit Jalil.",
-     "Want a quicker escape? Stay in Bukit Jalil, or anywhere along the Sri Petaling Line, and the trip back is short. Book a ride-hailing pickup only once you are clear of the stadium roads, because fares and wait times rise when everyone books at once."
-    ],
-    "added": [
-     "[DESCRIPTION] The Weeknd's After Hours Til Dawn Tour was set for two nights in Kuala Lumpur, November 4 and 5, 2026, at TM Stadium Nasional in Bukit Jalil.",
-     "[QUICK ANSWER] The Weeknd's After Hours Til Dawn Tour was set for two nights in Kuala Lumpur, November 4 and 5, 2026, at TM Stadium Nasional, the national stadium in Bukit Jalil. Tickets were sold through the authorised ticketing partner. Bukit Jalil station on the LRT Sri Petaling Line is a short walk from the gates.",
-     "[FAQ 1] Q: When and where is The Weeknd playing in Kuala Lumpur? A: The two shows were set for November 4 and 5, 2026, at TM Stadium Nasional (Bukit Jalil National Stadium) in Bukit Jalil, KL.",
-     "[FAQ 3] Q: Is the stadium covered if it rains? A: A roof covers the seated stands, but the pitch is open, so the floor sits under open sky. November evenings in KL often bring rain, and ponchos are the usual answer because stadium security commonly turns umbrellas away.",
-     "[FAQ 4] Q: Where can I buy tickets safely? A: Tickets were sold through the authorised ticketing partner, across several ticket categories. Unofficial resellers carry a real risk of fake tickets.",
-     "[FAQ 5] Q: What is the best way to leave after the show? A: The LRT is the main way out, and Bukit Jalil station usually has long queues after stadium shows. Walking on to a nearby station or waiting a while at Pavilion Bukit Jalil avoids the worst of the crush.",
-     "The tour was set for two nights in Kuala Lumpur, November 4 and 5, 2026. Both shows were booked into TM Stadium Nasional, the stadium many locals still call Bukit Jalil National Stadium. It was built for the 1998 Commonwealth Games and seats roughly 87,000, which makes it the largest stadium in Southeast Asia.",
-     "A roof ring shades the stands and leaves the pitch open to the sky, so the floor is standing room under open sky. The After Hours Til Dawn name ties the tour to *After Hours* (2020), *Dawn FM* (2022) and *Hurry Up Tomorrow* (2025). The tour was conceived as a full stadium production, not a club set.",
-     "- **LRT:** the Sri Petaling Line (the light-green line) stops at **Bukit Jalil** station. Signed walkways lead from there to the stadium.\n- **From KLCC or Bukit Bintang:** the change to the Sri Petaling Line is at Masjid Jamek or Hang Tuah.\n- **Ride-hailing:** Grab works, but roads around Bukit Jalil jam on stadium nights. Drop-offs a little away from the gates are quicker.\n- **Driving:** stadium parking fills early. Rail is faster both ways.",
-     "Pavilion Bukit Jalil mall is close by, which makes it easy to eat before a show without heading back into town.",
-     "A few habits make stadium nights in KL smoother:",
-     "- **Pay for transit by tap.** The LRT gates take a Touch 'n Go card or a contactless bank card. Ticket machines get long queues after an encore.\n- **Ponchos, not umbrellas.** November is one of KL's wettest months, and evening downpours are common. Most stadiums turn umbrellas away at security.\n- **Pack light.** Bag size limits and security screening are standard at big stadium shows.\n- **Heat and humidity.** It stays hot and humid in KL after dark, especially on the floor.\n- **Authorised sellers only.** Resale scams spike around big tours. Tickets for these shows were sold through the authorised ticketing partner.",
-     "Leaving takes longer than arriving. Tens of thousands of people head for one LRT station at the same moment, so queues at Bukit Jalil are normal after stadium shows. Some people walk on to Sri Petaling or another nearby station to skip the crush. Others wait it out at Pavilion Bukit Jalil.",
-     "Staying in Bukit Jalil, or anywhere along the Sri Petaling Line, keeps the trip back short. Ride-hailing pickups work best once you are clear of the stadium roads, because fares and wait times rise when everyone books at once."
-    ]
-   }
-  ]
- },
  "las-vegas-f1-las-vegas-grand-prix": {
   "steps": [
    {
@@ -12594,45 +11725,6 @@
      "November 21, 2026 fell on a Saturday, which suited a long Lima weekend around the show. Late November is late spring here, and the grey winter blanket of cloud over the coast usually starts to lift around this time.",
      "Before evening concerts, many fans eat in Miraflores or Barranco. Ceviche is traditionally a lunchtime dish in Lima, so it fits nicely before a night show. The day after, the cliff-top Malecón in Miraflores, the Puente de los Suspiros footbridge in Barranco and the colonial Plaza Mayor in the historic centre all make an easy recovery day.",
      "The stadium's neighbourhood has its own draw. The Parque de la Reserva fountains sit right beside it, and they are a good reason to see Avenida José Díaz in daylight, or on a quieter evening."
-    ]
-   }
-  ]
- },
- "lima-taemin-liminal-world-tour": {
-  "steps": [
-   {
-    "from": "baaa678c3286",
-    "to": "db42697e9948",
-    "at": "2026-11-07T07:48:06.178Z",
-    "removed": [
-     "[DESCRIPTION] The Taemin LiMiNaL World Tour stops in Lima, Peru on November 6, 2026, with the SHINee soloist playing the Arena Monumental.",
-     "[QUICK ANSWER] The Taemin LiMiNaL World Tour stops in Lima, Peru on November 6, 2026, with the SHINee soloist playing the Arena Monumental. It is his first-ever solo concert in Lima and part of his 2026-27 LiMiNaL World Tour. The organiser publishes the dates and ticket links on its official site.",
-     "[FAQ 1] Q: When and where is Taemin's Lima concert? A: Taemin plays the Arena Monumental in Lima, Peru on November 6, 2026. It is his first solo concert in Lima and part of the 2026-27 LiMiNaL World Tour.",
-     "[FAQ 2] Q: Where are tickets found? A: The tour organiser publishes the dates and ticket links on its official site. Resale offers on social media are a common source of fraud at K-pop shows, so fans generally stick to the official sellers.",
-     "[FAQ 3] Q: Where do visitors usually stay for the concert? A: Most international visitors stay in Miraflores, Barranco or San Isidro, then take Uber, Cabify or inDrive to the venue. Lima's evening traffic is heavy, especially on a Friday, so fans usually allow plenty of travel time.",
-     "[FAQ 4] Q: What is the weather like in Lima in November? A: Early November is late spring in Lima. Skies are often overcast and rain is rare. Evenings are cool, so attendees usually bring a light jacket for the trip home.",
-     "Taemin plays Lima on November 6, 2026. It is his first solo concert in the city, and it takes place at the Arena Monumental as one stop on his 2026-27 LiMiNaL World Tour.",
-     "That matters to Peruvian fans more than any date on a poster. Taemin debuted with SHINee in 2008. He has been building a solo career since his 2014 single \"Danger\", so his Lima fans have been waiting more than a decade to see him headline alone.",
-     "No setlist is given here, and none is guessed. What a world tour usually brings is a staged show with dancers and a fixed production that moves from city to city.",
-     "The Lima date is held at the Arena Monumental. For a K-pop show, the area outside a Lima venue tends to fill hours before the music starts. Fans trade handmade freebies such as photocards, stickers and keyrings, and many wear printed fan-project shirts.",
-     "Unofficial merchandise sellers usually set up along the approaches. Official tour goods are sold through the organiser's own stands. If the difference matters to you, it is usually obvious from the packaging and pricing displays.",
-     "Lima's traffic is the real opening act. Major avenues such as Javier Prado jam badly in the evening rush, and a crosstown trip that looks short on a map can take well over an hour on a weekday. November 6, 2026 falls on a Friday, so the evening commute overlaps with arrival.",
-     "Peru has one of Latin America's most organised K-pop fandoms, and its customs shape the night."
-    ],
-    "added": [
-     "[DESCRIPTION] Taemin's LiMiNaL World Tour was set to stop in Lima, Peru on November 6, 2026, with the SHINee soloist at the Arena Monumental.",
-     "[QUICK ANSWER] Taemin's LiMiNaL World Tour was set to stop in Lima, Peru on November 6, 2026, with the SHINee soloist at the Arena Monumental. The show was billed as his first-ever solo concert in Lima and formed part of his 2026-27 LiMiNaL World Tour.",
-     "[FAQ 1] Q: When and where is Taemin's Lima concert? A: The concert was set for November 6, 2026 at the Arena Monumental in Lima, Peru. It was billed as his first solo concert in Lima and part of the 2026-27 LiMiNaL World Tour.",
-     "[FAQ 2] Q: Where are tickets found? A: Tickets were sold through the tour organiser's official ticket links. Resale offers on social media are a common source of fraud at K-pop shows, so fans generally stick to the official sellers.",
-     "[FAQ 3] Q: Where do visitors usually stay for the concert? A: Most international visitors stay in Miraflores, Barranco or San Isidro, then take Uber, Cabify or inDrive to the venue. Lima's evening traffic is heavy, especially on Fridays, and the concert date fell on a Friday.",
-     "[FAQ 4] Q: What is the weather like in Lima in November? A: Early November is late spring in Lima. Skies are often overcast and rain is rare. Evenings are cool, so a light jacket is the usual choice for the trip home.",
-     "Taemin's Lima concert was set for November 6, 2026 at the Arena Monumental. It was billed as his first solo concert in the city and one stop on his 2026-27 LiMiNaL World Tour.",
-     "That mattered to Peruvian fans more than any date on a poster. Taemin debuted with SHINee in 2008. He has been building a solo career since his 2014 single \"Danger\", so his Lima fans had been waiting more than a decade to see him headline alone.",
-     "A world tour usually brings a staged show with dancers and a fixed production that moves from city to city.",
-     "The Lima date was set for the Arena Monumental. For a K-pop show, the area outside a Lima venue tends to fill hours before the music starts. Fans trade handmade freebies such as photocards, stickers and keyrings, and many wear printed fan-project shirts.",
-     "Unofficial merchandise sellers usually set up along the approaches. Official tour goods are typically sold at the organiser's own stands, and the difference is usually obvious from the packaging and pricing displays.",
-     "Lima's traffic is the real opening act. Major avenues such as Javier Prado jam badly in the evening rush, and a crosstown trip that looks short on a map can take well over an hour on a weekday. November 6, 2026 fell on a Friday, so the evening commute overlapped with the hours before the show.",
-     "Peru has one of Latin America's most organised K-pop fandoms, and its customs shape a concert night."
     ]
    }
   ]
@@ -13236,57 +12328,6 @@
      "Each production was its own ticketed event, usually sold through the hosting theatre's own box office or website, sometimes cross-listed on the festival's own page. Prices varied by venue and production, from modest to the pricier end for major international companies, with no flat rate across the festival.",
      "Productions by a well-known director or company tend to draw strong demand. Short runs at mid-sized Madrid theatres can close out earlier than many international visitors assume.",
      "Performances commonly start in the evening, in line with typical Spanish theatre scheduling, which leaves room for a proper dinner first rather than a rushed pre-show bite. Start times varied from production to production rather than following one festival-wide schedule."
-    ]
-   }
-  ]
- },
- "madrid-pitbull-live": {
-  "steps": [
-   {
-    "from": "2af62d4de9dd",
-    "to": "39d631869f3e",
-    "at": "2026-11-06T00:43:28.380Z",
-    "removed": [
-     "[DESCRIPTION] Pitbull Live plays the Movistar Arena in Madrid's Salamanca district on Thursday, November 5, 2026, with Lil Jon and DJ Laz on the bill as part of Pitbull's international tour.",
-     "[QUICK ANSWER] Pitbull Live plays the Movistar Arena in Madrid's Salamanca district on Thursday, November 5, 2026, with Lil Jon and DJ Laz on the bill as part of Pitbull's international tour. The arena sits beside Goya metro station (Lines 2 and 4). Fans usually make a full night of it, with a late Spanish dinner around Calle de Goya before the show.",
-     "[FAQ 1] Q: Where is the Pitbull concert in Madrid held? A: Pitbull Live is held at the Movistar Arena, formerly the WiZink Center and originally the Palacio de Deportes. It stands on Avenida de Felipe II in the Salamanca district.",
-     "[FAQ 2] Q: Which metro station is closest to the Movistar Arena? A: Goya, on Lines 2 and 4, is right beside the arena. O'Donnell (Line 6) is a short walk east and is often less crowded after the show.",
-     "[FAQ 3] Q: Who performs with Pitbull at the Madrid show? A: Lil Jon and DJ Laz perform with Pitbull at the Movistar Arena on November 5, 2026, as part of his international tour.",
-     "[FAQ 5] Q: Where can I eat near the Movistar Arena before the show? A: Calle de Goya and the surrounding Salamanca streets are full of tapas bars. Fans typically have a caña with croquetas or tortilla before the show, or a late dinner afterwards, Madrid style.",
-     "The tour reaches Madrid on a Thursday night. On November 5, 2026, Pitbull plays the Movistar Arena with Lil Jon and DJ Laz beside him. The stop is part of his international tour, and it takes over the big oval building in the Salamanca district for one evening.",
-     "Picture the bowl before the lights go down. The standing floor fills first. The tiers rise steeply on every side, so even the upper rows look straight down onto the stage. A crowd this size answering \"Dale!\" back to the stage is the sound most people come for.",
-     "This is a Miami lineup at heart. Pitbull, born Armando Pérez to Cuban parents, came up through the city's club and mixtape scene before becoming \"Mr. Worldwide\". His catalogue runs from \"I Know You Want Me (Calle Ocho)\" through \"Give Me Everything\", \"Timber\" and \"Fireball\".",
-     "Lil Jon brings the crunk side of the evening. He is the Atlanta producer and hype man behind \"Get Low\", and he shares credit on \"Turn Down for What\" with DJ Snake. His shouted ad-libs are all over early-2000s party rap.",
-     "DJ Laz is the deep cut. He is a veteran of Miami radio and Miami bass, the booming, fast dance style that shaped Pitbull's early sound. Having him on the bill links the arena show back to the South Florida clubs where all of this started.",
-     "- **O'Donnell** (Line 6): a short walk east, useful when Goya's platforms are packed after the show.\n- **Príncipe de Vergara** (Lines 2 and 9): one stop from Goya, a little further on foot.\n- **On foot from Retiro**: the northern edge of El Retiro park is roughly a 15-minute walk away.",
-     "Driving gets little love here. Salamanca's streets are narrow, residential and tightly regulated, so most fans leave the car behind. After the encore, taxis and ride-hailing pickups bunch up along Felipe II. Many people walk a few blocks toward Calle de Alcalá to find one.",
-     "The Spanish clock shapes this night more than anything else. Madrid eats late: dinner at 9pm is ordinary, and even later is common. That makes a Thursday concert awkward for the stomach, so fans usually eat in one of two ways.",
-     "The second is to wait. Plenty of kitchens in Madrid stay open late, so a proper meal after the show is normal here. In other cities it would be a stretch.",
-     "Ticket categories use Spanish terms, so it helps to know them. **Pista** is the standing floor in front of the stage. **Grada** means the seated tiers, sometimes split into lower and upper levels. \"Apertura de puertas\" means doors opening, and \"acceso\" marks the entrance assigned on your ticket.",
-     "Once the show ends, the metro gets crowded fast. Many fans walk to O'Donnell or go for a late drink nearby while the crowd thins.",
-     "The facts are simple. **Pitbull Live** takes place on **Thursday, November 5, 2026**, at the **Movistar Arena, Madrid**. Lil Jon and DJ Laz perform with Pitbull, and the night is a stop on his international tour.",
-     "The Movistar Arena's official website is where the venue keeps its event calendar, ticket links and entry rules for its concerts. Pitbull's own official site carries his tour dates. Ticket prices and set times are not part of this guide; the official ticket page is where those figures live."
-    ],
-    "added": [
-     "[DESCRIPTION] Pitbull Live was set for the Movistar Arena in Madrid's Salamanca district on Thursday, November 5, 2026, with Lil Jon and DJ Laz on the bill.",
-     "[QUICK ANSWER] Pitbull Live was set for the Movistar Arena in Madrid's Salamanca district on Thursday, November 5, 2026, with Lil Jon and DJ Laz on the bill as part of Pitbull's international tour. The arena sits beside Goya metro station (Lines 2 and 4). Fans usually make a full night of a concert here, with a late Spanish dinner around Calle de Goya before the show.",
-     "[FAQ 1] Q: Where is the Pitbull concert in Madrid held? A: The Madrid date of Pitbull Live was set for the Movistar Arena, formerly the WiZink Center and originally the Palacio de Deportes. It stands on Avenida de Felipe II in the Salamanca district.",
-     "[FAQ 2] Q: Which metro station is closest to the Movistar Arena? A: Goya, on Lines 2 and 4, is right beside the arena. O'Donnell (Line 6) is a short walk east and is often less crowded after concerts.",
-     "[FAQ 3] Q: Who performs with Pitbull at the Madrid show? A: Lil Jon and DJ Laz were announced alongside Pitbull for the Movistar Arena date on November 5, 2026, a stop on his international tour.",
-     "[FAQ 5] Q: Where can I eat near the Movistar Arena before the show? A: Calle de Goya and the surrounding Salamanca streets are full of tapas bars. Concertgoers typically have a caña with croquetas or tortilla before a show, or a late dinner afterwards, Madrid style.",
-     "The Madrid stop fell on a Thursday night. Pitbull Live was set for November 5, 2026, at the Movistar Arena, with Lil Jon and DJ Laz beside him. The date was part of his international tour: one evening in the big oval building in the Salamanca district.",
-     "At a full arena show here, the standing floor fills first. The tiers rise steeply on every side, so even the upper rows look straight down onto the stage. A packed bowl shouting \"Dale!\" back at the stage is the sound most Pitbull fans come for.",
-     "The announced lineup was a Miami bill at heart. Pitbull, born Armando Pérez to Cuban parents, came up through the city's club and mixtape scene before becoming \"Mr. Worldwide\". His catalogue runs from \"I Know You Want Me (Calle Ocho)\" through \"Give Me Everything\", \"Timber\" and \"Fireball\".",
-     "Lil Jon was the crunk side of the bill. He is the Atlanta producer and hype man behind \"Get Low\", and he shares credit on \"Turn Down for What\" with DJ Snake. His shouted ad-libs are all over early-2000s party rap.",
-     "DJ Laz was the deep cut. He is a veteran of Miami radio and Miami bass, the booming, fast dance style that shaped Pitbull's early sound. Putting him on the bill linked the arena date back to the South Florida clubs where all of this started.",
-     "- **O'Donnell** (Line 6): a short walk east, useful when Goya's platforms are packed after a concert.\n- **Príncipe de Vergara** (Lines 2 and 9): one stop from Goya, a little further on foot.\n- **On foot from Retiro**: the northern edge of El Retiro park is roughly a 15-minute walk away.",
-     "Driving gets little love here. Salamanca's streets are narrow, residential and tightly regulated, so most fans leave the car behind. After a concert, taxis and ride-hailing pickups bunch up along Felipe II. Many people walk a few blocks toward Calle de Alcalá to find one.",
-     "The Spanish clock shapes a concert night here more than anything else. Madrid eats late: dinner at 9pm is ordinary, and even later is common. That makes a weeknight concert awkward for the stomach, so fans usually eat in one of two ways.",
-     "The second is to wait. Plenty of kitchens in Madrid stay open late, so a proper meal after a show is normal here. In other cities it would be a stretch.",
-     "Ticket categories use Spanish terms. **Pista** is the standing floor in front of the stage. **Grada** means the seated tiers, sometimes split into lower and upper levels. \"Apertura de puertas\" means doors opening, and \"acceso\" marks the entrance assigned on a ticket.",
-     "Once a show ends, the metro gets crowded fast. Many fans walk to O'Donnell or go for a late drink nearby while the crowd thins.",
-     "The announced details were simple. **Pitbull Live**: **Thursday, November 5, 2026**, at the **Movistar Arena, Madrid**. Lil Jon and DJ Laz were on the bill with Pitbull, and the night was a stop on his international tour.",
-     "Seating at the arena follows its usual split: standing pista on the floor and numbered grada seats in the tiers around it."
     ]
    }
   ]
@@ -14356,57 +13397,6 @@
      "The race begins and ends on a stadium track. Jawaharlal Nehru Stadium is the big concrete bowl south of Lodhi Road. It was built for the 1982 Asian Games and rebuilt for the 2010 Commonwealth Games. The 2026 edition was scheduled for November 2026.",
      "- **From Connaught Place or the airport side:** the Yellow Line goes to Central Secretariat, where the Violet Line heads south.\n- **From South Delhi:** the Violet Line runs straight through Jangpura and Lajpat Nagar to the stadium.\n- **By car:** Uber and Ola both cover the area. Big Delhi road races usually close the roads around the venue, so drop-offs tend to happen a few blocks out.",
      "The race offered several registration categories, each with its own start time and course map. Elite entry for runners targeting Asian Games qualification was planned through AFI channels, with a public registration for amateurs."
-    ]
-   }
-  ]
- },
- "new-york-boynextdoor-knock-on-vol-2": {
-  "steps": [
-   {
-    "from": "a402b92fd5e0",
-    "to": "202576174870",
-    "at": "2026-11-06T00:43:28.391Z",
-    "removed": [
-     "[DESCRIPTION] BOYNEXTDOOR Knock On Vol.2 plays the Infosys Theater at Madison Square Garden in New York on Thursday, November 5, 2026, and tickets for Madison Square Garden venues are normally sold through Ticketmaster.",
-     "[QUICK ANSWER] BOYNEXTDOOR Knock On Vol.2 plays the Infosys Theater at Madison Square Garden in New York on Thursday, November 5, 2026, and tickets for Madison Square Garden venues are normally sold through Ticketmaster. The theater is in Midtown Manhattan, directly above Penn Station. The A, C and E trains at 34 St–Penn Station put you closest to it, and Koreatown on West 32nd Street is a short walk east.",
-     "[FAQ 1] Q: When and where is BOYNEXTDOOR Knock On Vol.2 in New York? A: It takes place on Thursday, November 5, 2026, at the Infosys Theater at Madison Square Garden in Midtown Manhattan. The theater is the smaller venue beneath the main arena, above Penn Station.",
-     "[FAQ 5] Q: Should I bring a lightstick? A: If you have BOYNEXTDOOR's official lightstick, yes. At K-pop shows the official lightsticks usually pair with the venue system over Bluetooth, so the production can change their colours during the concert.",
-     "Madison Square Garden is two venues stacked together. The famous round arena sits on top. The Infosys Theater sits underneath it, a single wide room of steeply tiered seats. On November 5, 2026, that lower room is where BOYNEXTDOOR brings its Knock On Vol.2 tour to New York.",
-     "The date falls on a Thursday. Your walk to the doors therefore runs straight into the evening commute through Penn Station, the busiest rail hub in North America, which is directly below your feet. Lightsticks and fan banners end up threading through crowds of commuters with laptop bags heading for trains to Long Island and New Jersey.",
-     "The group's name has a concept behind it: the relatable boys who live next door. The tour title \"Knock On\" plays on that idea. Vol.2 follows the group's first headline tour, Knock On Vol.1. The members write and produce a good share of their own material, which is why the setlist usually leans heavily on the group's own catalogue.",
-     "The specific setlist for this show is not part of what we know, so treat that list as background rather than a promise.",
-     "The theater fills the block between Seventh and Eighth Avenues, from West 31st to West 33rd Street. The Eighth Avenue side is where concertgoers usually gather. Your subway choice decides how far you walk:",
-     "Moynihan Train Hall stands across Eighth Avenue inside the old Farley Post Office building. It has a skylit concourse and a food hall, and you can sit indoors there without a ticket. That makes it a common waiting spot for groups splitting up before the show or meeting up again afterwards.",
-     "New York's Koreatown is unusually close to this venue. It centres on West 32nd Street between Fifth Avenue and Broadway, signposted as Korea Way. From the theater you walk east along 32nd past Herald Square and reach it in under ten minutes.",
-     "The block is dense and vertical. Barbecue restaurants with grills built into the tables share buildings with bakeries, karaoke rooms on the upper floors and late-opening cafés. K-pop concert nights usually show up here first: groups in matching merch fill the barbecue tables before the show, and the noraebang rooms fill up after it.",
-     "**Bring the official lightstick if you have one.** At most K-pop concerts, official lightsticks pair with the venue system over Bluetooth. The production can then change the whole room's colour during the show. Fans usually pair theirs at their seat when the instructions appear on screen.",
-     "**Learn the fan chants.** ONEDOOR chant the members' names and set lines during the songs, and the group's official channels usually post chant guides for its releases. Knowing even the opening chant of a song like \"But Sometimes\" changes how the night feels.",
-     "**Freebies change hands outside.** Before doors, fans along the avenue often hand out small fan-made gifts, such as stickers, printed photo cards and slogans, as a goodwill gesture. Taking one is fine. Bringing a few of your own to swap is how many people make friends in the line.",
-     "**Plan to pay by card.** Madison Square Garden venues run cashless, so food, drink and merch are paid by card or phone.",
-     "Madison Square Garden venues normally sell tickets through Ticketmaster. That is where most fans look first, and where resale through the official channel happens too. The prices are shown there. This guide doesn't list prices because none were given to us.",
-     "The Infosys Theater holds a few thousand people, a fraction of the arena upstairs. The seating rakes steeply away from the stage, and that steepness is what keeps rear sightlines usable. For a six-member group with lots of choreography, the upper rows show the full formations clearly. The front sections are where you go for faces.",
-     "When the house lights come up, several thousand people pour out onto Eighth Avenue at the same moment. The A, C, E platforms at 34th Street get crowded first. Many fans walk the extra few minutes to Herald Square instead, where several more lines leave from one station."
-    ],
-    "added": [
-     "[DESCRIPTION] BOYNEXTDOOR Knock On Vol.2 was set for the Infosys Theater at Madison Square Garden in New York on Thursday, November 5, 2026.",
-     "[QUICK ANSWER] BOYNEXTDOOR Knock On Vol.2 was set for the Infosys Theater at Madison Square Garden in New York on Thursday, November 5, 2026. Madison Square Garden venues normally sell tickets through Ticketmaster. The theater is in Midtown Manhattan, directly above Penn Station. The A, C and E trains at 34 St–Penn Station are the closest to it, and Koreatown on West 32nd Street is a short walk east.",
-     "[FAQ 1] Q: When and where is BOYNEXTDOOR Knock On Vol.2 in New York? A: The show was set for Thursday, November 5, 2026, at the Infosys Theater at Madison Square Garden in Midtown Manhattan. The theater is the smaller venue beneath the main arena, above Penn Station.",
-     "[FAQ 5] Q: Should I bring a lightstick? A: BOYNEXTDOOR has an official lightstick, and it is part of the show. At K-pop concerts, official lightsticks usually pair with the venue system over Bluetooth, so the production can change their colours during the concert.",
-     "Madison Square Garden is two venues stacked together. The famous round arena sits on top. The Infosys Theater sits underneath it, a single wide room of steeply tiered seats. That lower room was where BOYNEXTDOOR's Knock On Vol.2 tour was set to play New York on November 5, 2026.",
-     "The date fell on a Thursday, which put the show in the middle of the evening commute through Penn Station, the busiest rail hub in North America, directly below the theater. On weeknight show dates here, lightsticks and fan banners usually thread through crowds of commuters with laptop bags heading for trains to Long Island and New Jersey.",
-     "The group's name has a concept behind it: the relatable boys who live next door. The tour title \"Knock On\" plays on that idea. Vol.2 follows the group's first headline tour, Knock On Vol.1. The members write and produce a good share of their own material, which is why their setlists usually lean heavily on the group's own catalogue.",
-     "These are the group's best-known songs, not an announced setlist for this show.",
-     "The theater fills the block between Seventh and Eighth Avenues, from West 31st to West 33rd Street. The Eighth Avenue side is where concertgoers usually gather. The subway line decides how far the walk is:",
-     "Moynihan Train Hall stands across Eighth Avenue inside the old Farley Post Office building. It has a skylit concourse and a food hall, and anyone can sit indoors there without a ticket. That makes it a common waiting spot for groups splitting up before a show or meeting up again afterwards.",
-     "New York's Koreatown is unusually close to this venue. It centres on West 32nd Street between Fifth Avenue and Broadway, signposted as Korea Way. From the theater it is a walk east along 32nd past Herald Square, under ten minutes.",
-     "The block is dense and vertical. Barbecue restaurants with grills built into the tables share buildings with bakeries, karaoke rooms on the upper floors and late-opening cafés. K-pop concert nights usually show up here first: groups in matching merch fill the barbecue tables before a show, and the noraebang rooms fill up after it.",
-     "**Official lightsticks light up the room.** At most K-pop concerts, official lightsticks pair with the venue system over Bluetooth. The production can then change the whole room's colour during the show. Fans usually pair theirs at their seat when the instructions appear on screen.",
-     "**Fan chants matter.** ONEDOOR chant the members' names and set lines during the songs, and the group's official channels usually post chant guides for its releases. Knowing even the opening chant of a song like \"But Sometimes\" changes how the night feels.",
-     "**Freebies change hands outside.** Before doors, fans along the avenue often hand out small fan-made gifts, such as stickers, printed photo cards and slogans, as a goodwill gesture. Taking one is fine. Bringing a few to swap is how many people make friends in the line.",
-     "**Payment is by card.** Madison Square Garden venues are cashless, so food, drink and merch are paid by card or phone.",
-     "Madison Square Garden venues normally sell tickets through Ticketmaster. That is where most fans look first, and where official resale happens too. Prices for MSG shows are shown there.",
-     "The Infosys Theater holds a few thousand people, a fraction of the arena upstairs. The seating rakes steeply away from the stage, and that steepness is what keeps rear sightlines usable. For a six-member group with lots of choreography, the upper rows show the full formations clearly. The front sections are where the faces are.",
-     "When the house lights come up after a show here, several thousand people pour out onto Eighth Avenue at the same moment. The A, C, E platforms at 34th Street get crowded first. Many fans walk the extra few minutes to Herald Square instead, where several more lines leave from one station."
     ]
    }
   ]
@@ -15796,51 +14786,6 @@
    }
   ]
  },
- "rome-bob-dylan-rome-2026": {
-  "steps": [
-   {
-    "from": "d22e3b5a0e3f",
-    "to": "06f645f39305",
-    "at": "2026-11-06T09:35:15.276Z",
-    "removed": [
-     "[DESCRIPTION] Bob Dylan Rome 2026 is a single concert on Thursday, November 5, 2026, at the Palazzo dello Sport in Rome's EUR district, and tickets are sold through the official channels listed on Bob Dylan's website.",
-     "[QUICK ANSWER] Bob Dylan Rome 2026 is a single concert on Thursday, November 5, 2026, at the Palazzo dello Sport in Rome's EUR district, and tickets are sold through the official channels listed on Bob Dylan's website. The nearest station is EUR Palasport on Metro Line B. Confirm timing and tickets on the official site before you book travel.",
-     "[FAQ 1] Q: When and where is Bob Dylan playing in Rome in 2026? A: Thursday, November 5, 2026, at the Palazzo dello Sport (PalaEur) in Rome's EUR district. Confirm timing and tickets on the official site.",
-     "[FAQ 2] Q: How do I get to the Palazzo dello Sport? A: Take Metro Line B to EUR Palasport. From there it's a short walk uphill to the arena. EUR Fermi, one stop further, is also close. Line B runs direct from Termini.",
-     "[FAQ 3] Q: Where should I buy tickets? A: Use only the sellers linked from bobdylan.com or the venue's official page. Avoid unofficial resale listings.",
-     "[FAQ 4] Q: Can I use my phone at the concert? A: Recent Dylan tours have been phone-free, with phones locked in sealed pouches at the entrance. Check the terms printed on your ticket.",
-     "[FAQ 5] Q: Are there other Italian dates that week? A: Yes. The same run stops in Milan and Bologna that week, and both cities are easy to reach by train from Rome.",
-     "The Rome date is Thursday, November 5, 2026. It is part of a short Italian run of Dylan's European tour, with Milan and Bologna dates the same week. If one city doesn't suit you, the other two are close by train.",
-     "- **Metro:** Line B to **EUR Palasport**, then a short walk uphill. **EUR Fermi**, one stop on, also works.\n- **From Termini:** Line B runs direct, so you don't need to change trains.\n- **From Trastevere or the Vatican:** take a bus or tram to Piramide and switch to Line B there.\n- **Taxi:** the ranks fill quickly after the show, so walk a few blocks away from the arena before you hail one.",
-     "On a Thursday, the trip back is the tight part of the night. Check the last Line B departure on the ATAC site before you go, and don't assume trains run late.",
-     "Buy only through the sellers linked from bobdylan.com or the venue's official page. Resale listings for Dylan shows are common and often overpriced, and a fake ticket is a cold walk back to the metro.",
-     "The VERIFIED details stop at the date and venue. No support act and no door or stage times are given here, so don't plan around a guessed start. Confirm timing and tickets on the official site, and print or save the confirmation in a format that works offline. Phone signal inside packed arenas is unreliable.",
-     "Recent Dylan tours have been phone-free, with devices locked in sealed pouches at the door. Read the terms on your ticket so the entry check doesn't surprise you.",
-     "Italian concert crowds arrive late and fill the arena in the final half hour, so expect the entrances to bunch up just before the show starts. Arriving early means shorter lines at security and the bag check.",
-     "- **Eat first:** EUR's bars do *aperitivo* from early evening. Order a spritz or a glass of wine and small plates come with it. It's an easy dinner before a weeknight show.\n- **Pay:** most Roman bars take contactless cards. Keep a few coins for kiosks and the metro machines anyway.\n- **Tipping:** it isn't expected. Rounding up at the bar is plenty.\n- **Bags:** pack light. Arenas restrict large bags, and EUR has no convenient luggage storage nearby.\n- **Language:** *biglietto* means ticket, *ingresso* is entrance, *uscita* is exit. *Posto a sedere* is a seat; *parterre* or *prato* is the standing floor.",
-     "If you have the afternoon free, walk EUR first. The Palazzo della Civiltà Italiana, the arched white cube Romans call the Square Colosseum, is a short walk from the arena. So is the lake park below it."
-    ],
-    "added": [
-     "[DESCRIPTION] Bob Dylan's Rome 2026 concert was set for Thursday, November 5, 2026, at the Palazzo dello Sport (PalaEur) in Rome's EUR district.",
-     "[QUICK ANSWER] Bob Dylan's Rome 2026 concert was set for Thursday, November 5, 2026, at the Palazzo dello Sport in Rome's EUR district. Tickets were sold through the sellers linked from bobdylan.com. The nearest station is EUR Palasport on Metro Line B, a short walk from the arena.",
-     "[FAQ 1] Q: When and where is Bob Dylan playing in Rome in 2026? A: The concert was set for Thursday, November 5, 2026, at the Palazzo dello Sport (PalaEur) in Rome's EUR district.",
-     "[FAQ 2] Q: How do I get to the Palazzo dello Sport? A: Metro Line B stops at EUR Palasport, a short walk uphill from the arena. EUR Fermi, one stop further, is also close. Line B runs direct from Termini.",
-     "[FAQ 3] Q: Where should I buy tickets? A: Tickets were sold through the sellers linked from bobdylan.com or the venue's official page. Resale listings for Dylan shows are common and often overpriced.",
-     "[FAQ 4] Q: Can I use my phone at the concert? A: Recent Dylan tours have been phone-free, with phones locked in sealed pouches at the entrance. The terms printed on each ticket covered the phone policy for this date.",
-     "[FAQ 5] Q: Are there other Italian dates that week? A: Yes. The same run included Milan and Bologna dates that week, and both cities are easy to reach by train from Rome.",
-     "The Rome date was set for Thursday, November 5, 2026. It was part of a short Italian run of Dylan's European tour, with Milan and Bologna dates the same week. All three cities are close to each other by train.",
-     "- **Metro:** Line B to **EUR Palasport**, then a short walk uphill. **EUR Fermi**, one stop on, also works.\n- **From Termini:** Line B runs direct, with no change of trains.\n- **From Trastevere or the Vatican:** a bus or tram goes to Piramide, where you switch to Line B.\n- **Taxi:** the ranks fill quickly after shows, and hailing one is easier a few blocks away from the arena.",
-     "On a weeknight, the trip back is the tight part of an evening at the arena. Line B's last departures are posted on the ATAC site, and the metro does not run all night.",
-     "Tickets were sold through the sellers linked from bobdylan.com or the venue's official page. Resale listings for Dylan shows are common and often overpriced, and a fake ticket means a cold walk back to the metro.",
-     "The announced details covered the date and the venue. No support act and no door or stage times were announced. Phone signal inside packed arenas is unreliable, so offline copies of tickets tend to work better than links.",
-     "Recent Dylan tours have been phone-free, with devices locked in sealed pouches at the door. The terms on each ticket for this date set out the entry check.",
-     "Italian concert crowds tend to arrive late and fill arenas in the final half hour, so entrances usually bunch up just before a show starts. Early arrivals face shorter lines at security and the bag check.",
-     "- **Food:** EUR's bars do *aperitivo* from early evening. A spritz or a glass of wine comes with small plates, which makes an easy dinner before a weeknight show.\n- **Pay:** most Roman bars take contactless cards. A few coins help at kiosks and the metro machines.\n- **Tipping:** it isn't expected. Rounding up at the bar is plenty.\n- **Bags:** arenas restrict large bags, and EUR has no convenient luggage storage nearby.\n- **Language:** *biglietto* means ticket, *ingresso* is entrance, *uscita* is exit. *Posto a sedere* is a seat; *parterre* or *prato* is the standing floor.",
-     "With an afternoon free, EUR is worth walking. The Palazzo della Civiltà Italiana, the arched white cube Romans call the Square Colosseum, is a short walk from the arena. So is the lake park below it."
-    ]
-   }
-  ]
- },
  "samarkand-samarkand-marathon": {
   "steps": [
    {
@@ -16739,55 +15684,6 @@
    }
   ]
  },
- "siem-reap-global-crystal-bowl-symposium": {
-  "steps": [
-   {
-    "from": "921553affdc6",
-    "to": "6e1e2ecce20f",
-    "at": "2026-11-07T07:48:06.183Z",
-    "removed": [
-     "[DESCRIPTION] The Global Crystal Bowl Symposium in Siem Reap runs from October 29 to November 6, 2026, at the TUI BLUE Angkor Grace Wellness Resort.",
-     "[QUICK ANSWER] The Global Crystal Bowl Symposium in Siem Reap runs from October 29 to November 6, 2026, at the TUI BLUE Angkor Grace Wellness Resort. This is the fourth edition of the international sound healing gathering. Tickets and passes come from the symposium organiser rather than the resort.",
-     "[FAQ 1] Q: When is the Global Crystal Bowl Symposium 2026? A: It runs from October 29 to November 6, 2026, in Siem Reap, Cambodia. It is the event's fourth edition.",
-     "[FAQ 2] Q: Where is the symposium held? A: At the TUI BLUE Angkor Grace Wellness Resort in Siem Reap. All nine days take place at this one venue, and many attendees stay on site.",
-     "[FAQ 3] Q: How do I get to Siem Reap for the event? A: Most international attendees fly into Siem Reap–Angkor International Airport (SAI). The road transfer into town takes about an hour. Locally, people use tuk-tuks or the PassApp and Grab apps.",
-     "[FAQ 5] Q: Can I visit Angkor Wat during the symposium? A: Yes. Angkor Wat is a few kilometres north of town. Passes are sold at the official Angkor Enterprise ticket centre and on its website. Temple visits require covered shoulders and knees.",
-     "This is the fourth edition. The Global Crystal Bowl Symposium returns to Siem Reap for nine days, from October 29 to November 6, 2026. It is an international meeting of sound healing practitioners and students.",
-     "What this guide does not cover:",
-     "Those details come from the organiser, and nothing here guesses at them.",
-     "The whole symposium takes place at the TUI BLUE Angkor Grace Wellness Resort. A wellness resort as the venue means attendees can sleep, eat and attend sessions on one site, and many choose to.",
-     "Most international attendees fly into Siem Reap–Angkor International Airport (SAI). It opened in 2023 well outside town, and the transfer is roughly an hour by road. In town, people get around by tuk-tuk (*remorque*) or through the PassApp and Grab ride-hailing apps.",
-     "The calendar falls at the tail of the rainy season. Afternoon downpours are still common in late October, and the air dries and cools into November. The moats and reservoirs around the temples are usually full at this time of year, and the rice fields outside town are green.",
-     "The Angkor Archaeological Park is the obvious side trip, because Angkor Wat sits only a few kilometres north of town. A nine-day programme leaves room for some extra visits:",
-     "Angkor passes are sold at the official Angkor Enterprise ticket centre and on its website. In the evenings, attendees tend to drift to Psar Chaa (the Old Market), Pub Street and the riverside paths along the Siem Reap River.",
-     "Siem Reap runs on two currencies. US dollars are the working currency for most transactions, and you get small change back in Cambodian riel. Tuk-tuk drivers and market stalls rarely have change for large dollar bills, so small notes make every ride and purchase easier. Tipping isn't required, but a little extra for drivers and spa staff is common and appreciated.",
-     "A few more customs worth knowing:",
-     "- **Greeting:** the traditional greeting is the *sampeah*, palms pressed together at the chest. Returning one to resort staff or a monk is a courteous gesture.\n- **Monks:** women don't touch monks or hand objects to them directly.\n- **Pagodas:** shoes come off before you step into any shrine room.\n- **Tuk-tuk fares:** fares on PassApp and Grab are fixed in the app, so there is no haggling. Street tuk-tuks usually agree a price before setting off.",
-     "Attendees from colder climates often book a temple morning on a day with no sessions. Sunrise at Angkor Wat means leaving town before dawn, and that sits poorly with an evening sound bath the night before."
-    ],
-    "added": [
-     "[DESCRIPTION] The Global Crystal Bowl Symposium in Siem Reap was set for October 29 to November 6, 2026, at the TUI BLUE Angkor Grace Wellness Resort.",
-     "[QUICK ANSWER] The Global Crystal Bowl Symposium in Siem Reap was set for October 29 to November 6, 2026, at the TUI BLUE Angkor Grace Wellness Resort. The 2026 programme was announced as the fourth edition of the international sound healing gathering. Tickets and passes were sold by the symposium organiser rather than the resort.",
-     "[FAQ 1] Q: When is the Global Crystal Bowl Symposium 2026? A: It was scheduled for October 29 to November 6, 2026, in Siem Reap, Cambodia. The 2026 symposium was announced as the event's fourth edition.",
-     "[FAQ 2] Q: Where is the symposium held? A: At the TUI BLUE Angkor Grace Wellness Resort in Siem Reap. Organisers planned all nine days at this one venue. As a wellness resort, it lets guests stay on site.",
-     "[FAQ 3] Q: How do I get to Siem Reap for the event? A: Most international visitors fly into Siem Reap–Angkor International Airport (SAI). The road transfer into town takes about an hour. Locally, people use tuk-tuks or the PassApp and Grab apps.",
-     "[FAQ 5] Q: Can I visit Angkor Wat during the symposium? A: Angkor Wat is a few kilometres north of town, close enough for a visit alongside a nine-day programme. Passes are sold at the official Angkor Enterprise ticket centre and on its website. Temple visits require covered shoulders and knees.",
-     "The Global Crystal Bowl Symposium was set to return to Siem Reap for nine days, from October 29 to November 6, 2026, for its fourth edition. The symposium is an international meeting of sound healing practitioners and students.",
-     "Three parts of the programme sat with the organiser:",
-     "The resort itself did not sell passes or set the schedule.",
-     "Organisers planned the whole symposium at the TUI BLUE Angkor Grace Wellness Resort. A wellness resort as the venue means guests can sleep, eat and attend sessions on one site.",
-     "Most international visitors fly into Siem Reap–Angkor International Airport (SAI). It opened in 2023 well outside town, and the transfer is roughly an hour by road. In town, people get around by tuk-tuk (*remorque*) or through the PassApp and Grab ride-hailing apps.",
-     "The dates fell at the tail of the rainy season. Afternoon downpours are still common in late October, and the air dries and cools into November. The moats and reservoirs around the temples are usually full at this time of year, and the rice fields outside town are green.",
-     "The Angkor Archaeological Park is the obvious side trip, because Angkor Wat sits only a few kilometres north of town. A nine-day programme left room for some extra visits:",
-     "Angkor passes are sold at the official Angkor Enterprise ticket centre and on its website. In the evenings, visitors tend to drift to Psar Chaa (the Old Market), Pub Street and the riverside paths along the Siem Reap River.",
-     "Siem Reap uses two currencies. US dollars are the working currency for most transactions, and small change comes back in Cambodian riel. Tuk-tuk drivers and market stalls rarely have change for large dollar bills, so small notes make every ride and purchase easier. Tipping isn't required, but a little extra for drivers and spa staff is common and appreciated.",
-     "A few more local customs:",
-     "- **Greeting:** the traditional greeting is the *sampeah*, palms pressed together at the chest. Returning one to resort staff or a monk is a courteous gesture.\n- **Monks:** women don't touch monks or hand objects to them directly.\n- **Pagodas:** shoes come off before stepping into any shrine room.\n- **Tuk-tuk fares:** fares on PassApp and Grab are fixed in the app, so there is no haggling. Street tuk-tuks usually agree a price before setting off.",
-     "Visitors on multi-day retreats often keep a temple morning for a day with no sessions. Sunrise at Angkor Wat means leaving town before dawn, and that sits poorly with an evening sound bath the night before."
-    ]
-   }
-  ]
- },
  "siem-reap-tini-tinou-international-circus-festival": {
   "steps": [
    {
@@ -16866,6 +15762,73 @@
      "Some past editions also bundled premium passes with priority entry or exclusive merchandise. Prices and tiers change with each edition. Many fans pick their days around the stage schedule, since guest appearances are usually tied to one specific day.",
      "Late November falls in Singapore's northeast monsoon season, when heavy afternoon downpours are common. The Suntec halls can be reached from the MRT without stepping outside.",
      "AFA moves at its own pace, and it has its own customs."
+    ]
+   }
+  ]
+ },
+ "singapore-bts-arirang-world-tour": {
+  "steps": [
+   {
+    "from": "7b6328838b7e",
+    "to": "d26ca83eaf48",
+    "at": "2026-12-23T07:36:54.672Z",
+    "removed": [
+     "[DESCRIPTION] BTS ARIRANG World Tour Singapore dates are 17, 19, 20 and 22 December 2026: four nights at the National Stadium in Kallang, with tickets sold only through official channels.",
+     "[QUICK ANSWER] BTS ARIRANG World Tour Singapore dates are 17, 19, 20 and 22 December 2026: four nights at the National Stadium in Kallang, with tickets sold only through official channels. Stadium MRT on the Circle Line drops you at the venue. Check the official BTS and promoter announcements for show times and ticketing before you buy anything.",
+     "[FAQ 1] Q: When and where is the BTS ARIRANG World Tour in Singapore? A: There are four shows, on 17, 19, 20 and 22 December 2026, at the National Stadium in Kallang. There is no show on the 18th or the 21st. Confirm show times on the official BTS and promoter channels.",
+     "[FAQ 2] Q: Where should I buy tickets? A: Only from the ticketing partner named in BTS's official announcements and the Singapore promoter's announcement. Avoid resellers and social-media sellers asking for bank transfers, because scams are common and resold tickets may be refused at the gate. Current prices are listed on the official ticketing page.",
+     "[FAQ 3] Q: What is the best way to get to the National Stadium? A: Take the MRT. Stadium (CC6) on the Circle Line is right at the venue. Kallang (EW10) on the East-West Line and Mountbatten (CC7) are short walks away and are less crowded after the show.",
+     "[FAQ 4] Q: Will rain affect the concert in December? A: December is monsoon season in Singapore, with frequent heavy showers. The National Stadium has a retractable roof that can close over the seating bowl, but bring a compact umbrella or poncho for the walk to the gates. Check the venue's prohibited-items list first.",
+     "[FAQ 5] Q: Where can I eat near the stadium? A: Kallang Wave Mall is built into the Sports Hub next to the stadium, but it gets crowded on show days. Old Airport Road Food Centre, a well-known hawker centre, is a short ride east and makes a good pre-show meal.",
+     "Four nights is a long run, even for a stadium. BTS brings the ARIRANG tour to Singapore's National Stadium on 17, 19, 20 and 22 December 2026, and that makes it the last big K-pop event of the year in Singapore. The tour takes its name from *Arirang*, the best-known Korean folk song. For a week in December, Kallang belongs to ARMY.",
+     "This guide covers what is known: the dates, the venue, how to get there and how a stadium night in Singapore works. Confirm timing and tickets on the official site before you book flights or hotels.",
+     "The shows are on 17, 19, 20 and 22 December 2026: a Thursday, a Saturday, a Sunday and a Tuesday. There is no show on the 18th or the 21st. A run this long is unusual for Singapore. Most international acts here play one to three nights, so four dates suggests the promoter expected heavy demand from around the region.",
+     "Look at all four dates before you decide which night to go. Weeknight shows usually draw fewer people flying in for the weekend. The 19th and 20th fall on a Saturday and Sunday, and Kallang's hotels and MRT trains fill up accordingly. Daily show times are posted with official ticketing, so check them there rather than guessing.",
+     "Only buy through the channels BTS's official accounts and the Singapore promoter name. BTS posts tour news on Weverse and on its official social accounts. The promoter's announcement lists the authorised ticketing partner, the presale rules and the seating map.",
+     "Things to check before you pay:",
+     "- **The seller.** If BTS or the promoter didn't name it, don't use it.\n- **Name and ID rules.** Big K-pop tours often tie tickets to the buyer's identity, and resold tickets can be refused at the gate.\n- **The seat map.** The National Stadium is a deep bowl, so look at where the stage sits before you choose a block.\n- **The current price list.** It is published with the official ticketing page. Rely on that, not on figures quoted by fans online.",
+     "Ticket scams spike whenever a stadium K-pop show is announced in Singapore, and the police regularly warn about them. If a stranger on social media offers a seat and wants a bank transfer, assume it is a scam.",
+     "That roof matters in December. The northeast monsoon brings regular heavy afternoon and evening downpours to Singapore at this time of year. With the roof closed, the show carries on and the seating bowl stays dry. The stadium also has a cooling system built in at seat level, so the inside isn't as hot as the humidity outside.",
+     "The walk from the MRT to the gates is a different matter. Some of the route around the Sports Hub is sheltered and some isn't. Pack a compact umbrella or a light poncho, and check the venue's prohibited-items list first, because large umbrellas are often banned inside stadiums.",
+     "The train is the easiest way in, and on concert nights it is the only sensible one. You have three stations to choose from:",
+     "- **Stadium (CC6, Circle Line):** the closest stop, right at the stadium. It is also the most crowded one after the show.\n- **Kallang (EW10, East-West Line):** about 10 to 15 minutes on foot, partly along the river. Useful if you are staying in the east or heading towards Changi Airport.\n- **Mountbatten (CC7, Circle Line):** one stop further east. A short walk, and a handy way to skip the queues at Stadium.",
+     "You can pay for the MRT by tapping a contactless bank card or a phone wallet at the gates, so visitors don't need to buy a separate travel card. Taxis and ride-hailing cars are scarce around the stadium for a while after a show, and surge pricing kicks in. Walking to Kallang or Mountbatten usually gets you home faster.",
+     "Stadium nights in Singapore are orderly. Big crowds take MRT staff directions seriously, and that is what keeps exits moving. Some habits that help:",
+     "- **Pay by card or phone.** Food outlets, merch counters and transport around the Sports Hub are almost all cashless. Tipping isn't expected anywhere.\n- **Queue for merch early, or on a non-show day if one is offered.** Official tour merch lines at big K-pop shows can take hours, so check the official merch announcement for where and when the booth opens.\n- **Bring an official ARMY Bomb.** The official lightstick usually syncs with the show's lighting through the official app. Unofficial lightsticks won't join in, and if they are bulky they may be stopped at security.\n- **Keep fan freebies small and tidy.** ARMY often hand out photocards and slogans near the venue. That is fine, but leaving rubbish in a public space can get you fined in Singapore, so bin everything.\n- **Hydrate outside, not just inside.** The walk and the queue happen in tropical heat, even after dark.",
+     "Eating and drinking aren't allowed on trains or in MRT stations. That includes the bubble tea you were finishing on the platform, and the fines are real.",
+     "Kallang Wave Mall is built into the Sports Hub, right beside the stadium. It is the obvious place for a meal, air-conditioning and a toilet before the gates open. On a concert day it gets packed, so eat early or eat elsewhere.",
+     "For something more local, Old Airport Road Food Centre is one of Singapore's best-known hawker centres. It is a short ride east of Kallang, and a plate there is a far better pre-show meal than stadium snacks. If you are staying in the city, the Marina Bay waterfront is close by. After the show, the Circle Line runs back towards Promenade and the Bayfront area.",
+     "The run takes up most of the week before Christmas, when Singapore's school holidays are in full swing and Orchard Road has its Christmas lights up. Flights and hotels get expensive and book out fast. Hotels near the East-West or Circle lines make the trip home from the stadium much easier.",
+     "Plan for rain every afternoon, keep your ticket confirmation on your phone and give yourself extra time at security. Confirm timing and tickets on the official site, since that is the only place show-day details are settled."
+    ],
+    "added": [
+     "[DESCRIPTION] BTS's ARIRANG World Tour was set for 17, 19, 20 and 22 December 2026 at the National Stadium in Kallang, Singapore. Stadium MRT (CC6) serves the venue.",
+     "[QUICK ANSWER] BTS's ARIRANG World Tour in Singapore was set for 17, 19, 20 and 22 December 2026: four nights at the National Stadium in Kallang, with tickets sold only through official channels. There were no shows on the 18th or the 21st. Stadium MRT on the Circle Line drops you at the venue, and Kallang and Mountbatten stations are short walks away.",
+     "[FAQ 1] Q: When and where is the BTS ARIRANG World Tour in Singapore? A: The four shows were set for 17, 19, 20 and 22 December 2026, at the National Stadium in Kallang. The schedule left the 18th and the 21st free.",
+     "[FAQ 2] Q: Where should I buy tickets? A: Tickets were sold only through the ticketing partner named in BTS's official announcements and the Singapore promoter's announcement. At big K-pop shows, resold tickets can be refused at the gate, and social-media sellers asking for bank transfers are a common scam.",
+     "[FAQ 3] Q: What is the best way to get to the National Stadium? A: The MRT. Stadium (CC6) on the Circle Line is right at the venue. Kallang (EW10) on the East-West Line and Mountbatten (CC7) are short walks away and are usually less crowded after big events.",
+     "[FAQ 4] Q: Will rain affect the concert in December? A: December is monsoon season in Singapore, with frequent heavy showers. The National Stadium has a retractable roof that can close over the seating bowl, though parts of the walk to the gates are uncovered. Large umbrellas are often on stadium prohibited-items lists, so a compact umbrella or poncho is the usual choice.",
+     "[FAQ 5] Q: Where can I eat near the stadium? A: Kallang Wave Mall is built into the Sports Hub next to the stadium, and it gets crowded on event days. Old Airport Road Food Centre, a well-known hawker centre, is a short ride east and a good spot for a meal.",
+     "Four nights is a long stand, even for a stadium. BTS's ARIRANG tour was set for Singapore's National Stadium on 17, 19, 20 and 22 December 2026, making it the last big K-pop event of the year in Singapore. The tour takes its name from *Arirang*, the best-known Korean folk song.",
+     "The four dates gave ARMY most of a December week in Kallang. What follows covers the dates, the venue, how to get there and how a stadium night in Singapore works.",
+     "The shows fell on 17, 19, 20 and 22 December 2026: a Thursday, a Saturday, a Sunday and a Tuesday. There was no show on the 18th or the 21st. A stand this long is unusual for Singapore. Most international acts here play one to three nights, so four dates pointed to strong demand from around the region.",
+     "Weeknight shows usually draw fewer people flying in for the weekend. The 19th and 20th fell on a Saturday and Sunday, when Kallang's hotels and MRT trains typically fill up. Daily show times came with the official ticketing details.",
+     "Tickets were sold only through the channels named by BTS's official accounts and the Singapore promoter. BTS posts tour news on Weverse and on its official social accounts. The promoter's announcement set out the authorised ticketing partner, the presale rules and the seating map.",
+     "The sale followed the usual pattern for a big K-pop stadium tour:",
+     "- **The seller.** Only sellers named by BTS or the promoter were authorised.\n- **Name and ID rules.** Big K-pop tours often tie tickets to the buyer's identity, and resold tickets can be refused at the gate.\n- **The seat map.** The National Stadium is a deep bowl, so the stage position shapes the view from each block.\n- **The price list.** Prices were set by the promoter, not by the figures quoted by fans online.",
+     "Ticket scams spike whenever a stadium K-pop show is announced in Singapore, and the police regularly warn about them. A stranger on social media offering a seat in exchange for a bank transfer is the classic pattern.",
+     "That roof matters in December. The northeast monsoon brings regular heavy afternoon and evening downpours to Singapore at this time of year. With the roof closed, a show carries on and the seating bowl stays dry. The stadium also has a cooling system built in at seat level, so the inside isn't as hot as the humidity outside.",
+     "The walk from the MRT to the gates is a different matter. Some of the route around the Sports Hub is sheltered and some isn't. Compact umbrellas and light ponchos are the usual answer, since large umbrellas are often banned inside stadiums.",
+     "The train is the easiest way in, and on concert nights it is the only sensible one. Three stations serve the stadium:",
+     "- **Stadium (CC6, Circle Line):** the closest stop, right at the stadium. It is also the most crowded one after a show.\n- **Kallang (EW10, East-West Line):** about 10 to 15 minutes on foot, partly along the river. Handy for the east of the island and for Changi Airport.\n- **Mountbatten (CC7, Circle Line):** one stop further east. A short walk, and a handy way to skip the queues at Stadium.",
+     "The MRT gates accept contactless bank cards and phone wallets, so visitors don't need a separate travel card. Taxis and ride-hailing cars are scarce around the stadium for a while after a show, and surge pricing kicks in. Walking to Kallang or Mountbatten is usually the faster way home.",
+     "Stadium nights in Singapore are orderly. Big crowds take MRT staff directions seriously, and that is what keeps exits moving. A few local norms:",
+     "- **Card and phone payments.** Food outlets, merch counters and transport around the Sports Hub are almost all cashless. Tipping isn't expected anywhere.\n- **Merch queues.** Official tour merch lines at big K-pop shows can take hours, and booths sometimes open on non-show days.\n- **The official ARMY Bomb.** The official lightstick usually syncs with the show's lighting through the official app. Unofficial lightsticks don't join in, and bulky ones may be stopped at security.\n- **Fan freebies.** ARMY often hand out photocards and slogans near the venue. That is fine, but leaving rubbish in a public space can bring a fine in Singapore.\n- **Heat.** The walk and the queue happen in tropical heat, even after dark.",
+     "Eating and drinking aren't allowed on trains or in MRT stations. That includes bubble tea on the platform, and the fines are real.",
+     "Kallang Wave Mall is built into the Sports Hub, right beside the stadium. It is the obvious place for a meal, air-conditioning and a toilet before the gates open. On a concert day it gets packed.",
+     "For something more local, Old Airport Road Food Centre is one of Singapore's best-known hawker centres. It is a short ride east of Kallang, and a plate there beats stadium snacks. The Marina Bay waterfront is close by, and the Circle Line runs from the stadium back towards Promenade and the Bayfront area.",
+     "The four dates fell in the week before Christmas, when Singapore's school holidays are in full swing and Orchard Road has its Christmas lights up. Flights and hotels in this period are typically expensive and book out fast. Hotels near the East-West or Circle lines make the trip home from the stadium much easier.",
+     "Afternoon rain is common in December, and security at big stadium shows usually takes extra time. Ticket confirmations at large Singapore concerts are typically shown on a phone at the gate."
     ]
    }
   ]

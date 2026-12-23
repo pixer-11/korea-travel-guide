@@ -1408,6 +1408,12 @@
   "reasonKo": "전통 건축과 꽃이 있는 낡은 거리 풍경",
   "at": "2026-08-13T14:03:40.286Z"
  },
+ "almaty-almaty-museum-of-arts\u0001https://fastly.4sqi.net/img/general/original/1408427790_Z_NOdvKcp9Gw2cCbF1wJ5A_kzSArm6Xkng2niFOb4Qg.jpg": {
+  "slug": "almaty-almaty-museum-of-arts",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows iconic sculpture at museum with city skyline",
+  "at": "2026-12-23T07:26:46.874Z"
+ },
  "almaty-kok-tobe-hill\u0001https://fastly.4sqi.net/img/general/original/550781571_nPuhy9UcRUq84yxnG6Y9ljBm_sQ_G_OFav-ajAe6sjg.jpg": {
   "slug": "almaty-kok-tobe-hill",
   "verdict": "MATCH",
@@ -32045,6 +32051,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Korean temple with lanterns, matches Bogwangsa attraction",
   "at": "2026-09-20T07:39:59.544Z"
+ },
+ "paju-dora-observatory\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Civil_Dora_Observatory.jpg/1920px-Civil_Dora_Observatory.jpg": {
+  "slug": "paju-dora-observatory",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Dora Observatory building exterior with signage, representative view",
+  "at": "2026-12-23T07:26:46.800Z"
  },
  "paju-heyri-art-village\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Art-Service_Studio%2C_Heyri.jpg/1920px-Art-Service_Studio%2C_Heyri.jpg": {
   "slug": "paju-heyri-art-village",
