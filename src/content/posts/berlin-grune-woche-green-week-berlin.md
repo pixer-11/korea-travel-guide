@@ -37,6 +37,8 @@ faq:
     a: It is open to the general public as well as trade visitors. Families come for the farm animals and flower displays, and most visitors come to taste and buy regional food and drink.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.gruenewoche.de/en/visit/tickets
 ---
 
 ## Ten Days of Eating Indoors

@@ -42,6 +42,9 @@ faq:
     a: The Museo Nacional de Antropología is across Reforma. Museo Tamayo and Chapultepec Castle are in the same park, and Polanco's restaurants are a short walk north.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: OCESA
+  url: https://www.ocesa.com.mx/todos-los-eventos/hayley-williams-boletos-ae1307552
 ---
 
 ## A solo night on Reforma

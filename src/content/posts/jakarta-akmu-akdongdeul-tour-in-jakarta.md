@@ -40,6 +40,8 @@ faq:
     a: No. Jakarta is one of nine cities on the AKMU Asia Tour 2027 [AKDONGDEUL].
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.loket.com/event/akmu-asia-tour-2027-akdongdeul-in-jakarta_wJDg
 ---
 
 ## The Jakarta date

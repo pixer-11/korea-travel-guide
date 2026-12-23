@@ -41,6 +41,9 @@ heroImage:
     'y': 36
     top: 29
     bottom: 42
+eventOrganizer:
+  name: Live Nation Taiwan
+  url: https://www.livenation.com.tw/event/westlife-25-the-anniversary-world-tour-kaohsiung-tickets-edp1686626
 ---
 
 ## Twenty-five years, one Saturday in Zuoying

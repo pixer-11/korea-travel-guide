@@ -37,6 +37,8 @@ faq:
     a: Dubai Marina, JBR and Al Sufouh are the usual bases, all within a few minutes of Emirates Golf Club.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://dubaidesertclassic.com/event-tickets
 ---
 
 ## Four rounds on the Majlis

@@ -40,6 +40,11 @@ faq:
     a: The tour covers 12 cities. It starts in Helsinki on January 25, 2027, and finishes in Bucharest on February 14, 2027.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.eventim.de/event/madmans-esprit-album-tour-feb-2027-club-volta-22291167/?affiliate=SX4&inApp=true
+eventOrganizer:
+  name: concert team
+  url: https://www.concertteam.de/events/madmans-esprit-2027-02-02
 ---
 
 ## Severance reaches the Rhine

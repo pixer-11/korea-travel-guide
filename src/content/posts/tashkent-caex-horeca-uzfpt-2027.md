@@ -37,6 +37,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://caex-foodnhoreca.com/register-to-visit/
 ---
 
 Picture a hall split into aisles of booths. On one side, packaging machinery sits under spotlights. On the other, there are tasting counters and stacks of branded cartons. That is the basic layout of CAEx Horeca & UzFPT 2027. It combines a food products show with a fair for packaging, processing technology and the HoReCa trade (hotels, restaurants, cafés) under one roof in Tashkent.

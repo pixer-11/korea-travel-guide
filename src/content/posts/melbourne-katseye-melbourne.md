@@ -42,6 +42,11 @@ faq:
     a: Swan Street in Richmond, just south of the precinct, has pubs and restaurants within walking distance. Victoria Street in Richmond is known for Vietnamese food, and the CBD laneways around Flinders Lane and Degraves Street are a short walk west.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.livenation.com.au/katseye-tickets-adp1609340
+eventOrganizer:
+  name: Live Nation Australia
+  url: https://www.livenation.com.au/katseye-tickets-adp1609340
 ---
 
 ## Three nights under the Australian Open roof

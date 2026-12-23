@@ -37,6 +37,8 @@ faq:
     a: The Pachacamac archaeological sanctuary sits near the valley mouth. The valley's restaurantes campestres serve pachamanca and chicharrón, and the beaches at Lurín are a short drive away.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.eventrid.pe/eventos/peruxtremaventrura/pacha-wild-trail-by-merrel-summer-season
 ---
 
 The Lurín River cuts a green stripe through bare brown hills. Pachacámac sits along that stripe, the point where Lima's southern sprawl thins into orchards, horse stables and family-run country restaurants. Pacha Wild Trail by Merrell takes runners off that irrigated valley floor and up into the dry slopes above it.

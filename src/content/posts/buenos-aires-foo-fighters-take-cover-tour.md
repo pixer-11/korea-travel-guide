@@ -42,6 +42,11 @@ faq:
     a: Most walk to Avenida Cabildo, Avenida del Libertador or Belgrano C station before looking for a taxi, ride-hailing car or train, because transport right beside the stadium is overwhelmed.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.livenation.lat/event/foo-fighters-take-cover-tour-2027-buenos-aires-tickets-edp1690280
+eventOrganizer:
+  name: DF Entertainment
+  url: https://dfentertainment.com/shows/foo-fighters
 ---
 
 ## One night at River's ground

@@ -46,6 +46,11 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://www.ticketmaster.com.au/artist/2110227
+eventOrganizer:
+  name: Live Nation Australia
+  url: https://www.livenation.com.au/bts-tickets-adp830746
 ---
 
 ## Arirang comes to Docklands

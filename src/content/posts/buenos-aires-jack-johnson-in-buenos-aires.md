@@ -46,6 +46,9 @@ faq:
     a: Most visitors stay in Palermo or Villa Crespo, both close to the arena. Parrillas, cafés and bars run along and around Avenida Corrientes, and dinner in Buenos Aires typically starts late, around 9pm or after.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Move Concerts
+  url: https://moveconcerts.com/es-ar/agenda-2/
 ---
 
 ## A Hawaiian songbook in a porteño summer

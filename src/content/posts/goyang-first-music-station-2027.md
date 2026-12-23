@@ -37,6 +37,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-16'
+eventOffers:
+  url: https://world.nol.com/en/ticket/products/26016908
 ---
 
 ## Two days indoors at the coldest point of the year

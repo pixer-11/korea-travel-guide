@@ -42,6 +42,9 @@ faq:
     a: Many stay in La Défense hotels or anywhere along Metro Line 1. That keeps the trip home short and avoids changing lines late at night.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: AEG Presents France
+  url: https://www.aegpresents.fr/event/enhypen/
 ---
 
 ## One night in Nanterre

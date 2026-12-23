@@ -37,6 +37,8 @@ faq:
     a: Yes. WHX Dubai is the healthcare trade event formerly called Arab Health, now under the World Health Expo name.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.worldhealthexpo.com/events/healthcare/dubai/choose-your-ticket-medica/
 ---
 
 ## A trade show spread across two venues

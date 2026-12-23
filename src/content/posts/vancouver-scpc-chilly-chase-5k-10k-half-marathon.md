@@ -37,6 +37,11 @@ faq:
     a: It is usually cool and damp, a few degrees above freezing, often with drizzle and wind off the water. Most runners race in a light waterproof layer.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://raceroster.com/events/2027/166576/2027-scpc-chilly-chase-5k-10k-half
+eventOrganizer:
+  name: TRY EVENTS
+  url: https://www.tryevents.ca/chilly-chase
 ---
 
 ## A winter race on the waterfront

@@ -40,6 +40,8 @@ draft: false
 updatedDate: '2026-12-01'
 eventVenue: EPG Arena
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://www.koblenz-tennisopen.com/tickets
 ---
 
 ## Eight days of indoor tennis in midwinter

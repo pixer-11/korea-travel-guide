@@ -46,6 +46,8 @@ faq:
     a: Concert tickets in Tbilisi are usually sold as e-tickets through local platforms such as tkt.ge, and the current price is shown on the ticketing page.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://music.sphere.art/music/concerts/instasamka-2027-yerevan-copy-9e2a08
 ---
 
 ## March 24, 2027, Mtatsminda Hall

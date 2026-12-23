@@ -44,6 +44,8 @@ faq:
     a: The CN Tower and Ripley's Aquarium of Canada are a few minutes' walk west. The Hockey Hall of Fame is at Yonge and Front, and St. Lawrence Market is about ten minutes east, though the market is a daytime stop.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.ticketmaster.ca/artist/2763148?venueId=131157
 ---
 
 ## Two February nights on Bay Street

@@ -37,6 +37,8 @@ faq:
     a: The Southbank Centre and the National Theatre are next door. The secondhand book tables under Waterloo Bridge sit right outside the BFI, and the Thames riverside walk runs past the entrance.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.shortfilms.org.uk/programme
 ---
 
 ## Ten days of shorts in the dead of January

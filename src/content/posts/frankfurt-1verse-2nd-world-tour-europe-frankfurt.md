@@ -40,6 +40,8 @@ faq:
     a: The Kleinmarkthalle food hall, Römerberg square and the Main riverfront are all within walking distance. The apple-wine taverns of Alt-Sachsenhausen are just across the Eiserner Steg footbridge.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.moiio.co/event/cmwvvk3g300092un1o3qr3z28
 ---
 
 ## One Friday night on Brönnerstraße

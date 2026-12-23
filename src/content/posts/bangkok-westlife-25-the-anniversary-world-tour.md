@@ -45,6 +45,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation Tero
+  url: https://www.livenationtero.co.th/en/event/westlife-25-the-anniversary-world-tour-bangkok-tickets-edp1686411
 ---
 
 ## A Monday night of key changes

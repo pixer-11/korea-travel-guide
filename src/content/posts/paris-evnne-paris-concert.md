@@ -45,6 +45,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Envol Prod
+  url: https://www.envolprod.com/en/evnne
 ---
 
 ## Valentine's night, K-pop style

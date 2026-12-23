@@ -39,6 +39,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Phillip Island Grand Prix Circuit
+  url: https://www.phillipislandcircuit.com.au/latest-news/worldsbk/worldsbk-phillip-island-2027-tickets-on-sale-now/
 ---
 
 ## A season opener on the edge of Bass Strait

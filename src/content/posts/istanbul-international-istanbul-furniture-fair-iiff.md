@@ -39,6 +39,8 @@ faq:
     a: Beylikdüzü is closest to Tüyap. Yeşilköy and Bakırköy are near İFM and on the metro line back into the historic centre.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.istanbulfurniturefair.com/en/visitor-registration-form
 ---
 
 ## Two halls, one fair

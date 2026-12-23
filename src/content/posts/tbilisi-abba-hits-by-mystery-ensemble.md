@@ -40,6 +40,11 @@ faq:
     a: Sololaki, just uphill, has small wine bars and Georgian restaurants. Kote Afkhazi (Leselidze) Street leads down toward the sulphur-bath district, which has more places serving khinkali and khachapuri.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://redevents.ge/en/event/127-hity-abba-v-ispolnenii-mystery-ensemble.html?date=2027-01-23+20%3A00%3A00
+eventOrganizer:
+  name: RED EVENTS & Distribution Ltd
+  url: https://redevents.ge/en/event/127-hity-abba-v-ispolnenii-mystery-ensemble.html?date=2027-01-23+20%3A00%3A00
 ---
 
 ## The date, the band, the building

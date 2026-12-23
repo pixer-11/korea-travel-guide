@@ -38,6 +38,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: International Fencing Federation (FIE)
+  url: https://fie.org/tournaments/2027/173
 ---
 
 ## Four days of the fastest blade

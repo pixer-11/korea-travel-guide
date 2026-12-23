@@ -37,6 +37,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Hwacheon County Government
+  url: https://www.ihc.go.kr/www/selectBbsNttView.do?bbsNo=11&key=2338&nttNo=187602
 ---
 
 ## A town that fishes through the floor

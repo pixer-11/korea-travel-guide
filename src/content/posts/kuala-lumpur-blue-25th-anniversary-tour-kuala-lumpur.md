@@ -39,6 +39,9 @@ faq:
     a: KL's rail lines close around midnight, so people who miss the last LRT or Monorail usually book a Grab car. Pickups run from the Bukit Bintang City Centre drop-off area.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation Malaysia
+  url: https://www.livenation.my/event/blue-25th-anniversary-tour-kuala-lumpur-tickets-edp1630573
 ---
 
 ## A Sunday night date in January

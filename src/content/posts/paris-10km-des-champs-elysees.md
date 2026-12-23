@@ -36,6 +36,8 @@ faq:
     a: The Petit Palais, the Grand Palais, Place de la Concorde and Pont Alexandre III are all within a few minutes' walk. The Tuileries Garden leads on toward the Louvre.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.klikego.com/inscription/10km-des-champs-elysees-fulfil-2027/course-a-pied-running/1665608501151-7
 ---
 
 ## A winter Sunday on the widest avenue in Paris

@@ -42,6 +42,9 @@ faq:
     a: Most stay in central Milan near Milano Centrale or another M2 stop. That gives a direct metro ride to and from Assago.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: D'Alessandro e Galli
+  url: https://dalessandroegalli.com/events/34470/enhypen/
 ---
 
 ## One night in Assago

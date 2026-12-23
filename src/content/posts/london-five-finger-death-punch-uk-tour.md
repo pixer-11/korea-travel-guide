@@ -42,6 +42,9 @@ faq:
     a: The indoor street inside the dome has bars and chain restaurants outside the arena security lines, and many fans eat there. Greenwich town centre and Canary Wharf have more choice and are a short ride away.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation UK
+  url: https://www.livenation.co.uk/event/five-finger-death-punch-20th-anniversary-world-tour-london-tickets-edp1665538
 ---
 
 ## Twenty years of Las Vegas groove metal under one roof

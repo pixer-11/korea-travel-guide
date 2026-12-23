@@ -36,6 +36,11 @@ heroImage:
     x: 50
     'y': 50
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://raceroster.com/events/2027/165659/exhibition-place-resolution-run
+eventOrganizer:
+  name: Exhibition Place
+  url: https://www.explace.on.ca/community-event/resolution-run-2027/
 ---
 
 ## Five kilometres before the year gets going

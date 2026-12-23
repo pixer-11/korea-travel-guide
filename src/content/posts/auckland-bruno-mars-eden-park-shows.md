@@ -46,6 +46,9 @@ faq:
     a: Visitors usually stay in the central city around Britomart or Viaduct Harbour, which is a few stops from Kingsland on the Western Line. Mount Eden village is the closest base you can walk from.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation New Zealand
+  url: https://www.livenation.co.nz/bruno-mars-tickets-adp147754
 ---
 
 ## Three nights in Kingsland

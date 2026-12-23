@@ -40,6 +40,8 @@ faq:
     a: Most attendees check their winter coats in the Garderobe (cloakroom), and drinks usually come in deposit cups. Fans often queue early for merchandise, and each venue's entry rules include a limit on bag size.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027
 ---
 
 ## A Tuesday in January, mid-tour

@@ -46,6 +46,11 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://www.etihadarena.ae/en/event-booking/ludovico-einaudi-uae-national-orchestra
+eventOrganizer:
+  name: Live Nation Middle East
+  url: https://www.livenation.me/event/ludovico-einaudi-live-in-abu-dhabi-abu-dhabi-tickets-edp1706184
 ---
 
 ## A piano, an orchestra and an arena by the water

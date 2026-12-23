@@ -42,6 +42,9 @@ faq:
     a: Palermo Soho is next to Villa Crespo and has the densest spread of hotels, parrillas and bars within walking distance. Villa Crespo itself has pizzerias, cafés and its outlet shopping streets around Aguirre and Gurruchaga.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation
+  url: https://www.livenation.lat/event/pitbull-i-m-back-buenos-aires-tickets-edp1709098
 ---
 
 ## One Saturday in February

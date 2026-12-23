@@ -42,6 +42,8 @@ faq:
     a: The China Art Museum, which was the 2010 China Pavilion, and the Expo Axis are both within walking distance. Houtan Park lies along the river to the south. The Power Station of Art is across the Huangpu on the Puxi side.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://detail.damai.cn/item.htm?id=1092970698942
 ---
 
 ## Thirty years, one night in Pudong

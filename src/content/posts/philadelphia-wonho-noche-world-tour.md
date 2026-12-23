@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Live Nation
+  url: https://www.livenation.com/event/vv17FZ_4GkHLdzBq/wonho-2027-world-tour-noche
 ---
 
 ## Wonho's night in Philadelphia

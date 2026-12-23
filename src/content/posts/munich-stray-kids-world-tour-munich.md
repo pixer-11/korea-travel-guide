@@ -42,6 +42,11 @@ faq:
     a: Schwabing and Münchner Freiheit are on the U6, so you get a direct ride back with no changes. The Hauptbahnhof area suits people travelling by train. Hotels in Freimann are closest to the stadium but far from the centre.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.ticketmaster.de/artist/stray-kids-tickets/1008241?venueId=36215
+eventOrganizer:
+  name: Live Nation Germany
+  url: https://www.livenation.de/en/stray-kids-tickets-adp1182958
 ---
 
 ## Two summer nights at Fröttmaning

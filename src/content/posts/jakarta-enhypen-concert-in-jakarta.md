@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: PK Entertainment
+  url: https://www.pk-ent.com/whats-on/enhypen-world-tour-blood-saga-in-jakarta
 ---
 
 ## A stadium night on the north coast

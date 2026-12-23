@@ -37,6 +37,8 @@ faq:
     a: Al Hamra Mall and the beaches of Al Marjan Island are a short drive away. The National Museum of Ras Al Khaimah, in a former fort, covers the emirate's pearling history, and Jebel Jais makes a longer day trip inland.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://bookings.rakart.ae/events/MjI1Nw==
 ---
 
 ## A festival inside a ghost town

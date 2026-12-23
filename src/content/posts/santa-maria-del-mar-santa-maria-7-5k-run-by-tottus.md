@@ -39,6 +39,8 @@ faq:
     a: San Bartolo, just south, has a long beach and plenty of restaurants. Punta Hermosa and Punta Negra, to the north, are surf towns. Pucusana, further south, is a fishing cove with boat trips out to see sea lions.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.eventrid.pe/eventos/swimbikerunperu/carrerasantamaria
 ---
 
 ## A race on Lima's summer coast

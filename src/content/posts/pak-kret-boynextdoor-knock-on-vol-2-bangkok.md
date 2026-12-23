@@ -42,6 +42,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://www.fantopia.io/shows/thailand/n0wwcatg.html
 ---
 
 ## One night at IMPACT Arena

@@ -45,6 +45,8 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-12-19'
+eventOffers:
+  url: https://www.ticketmaster.com.mx/fuerza-regida-boletos/artist/2499958
 ---
 
 ## Ten nights under a copper roof

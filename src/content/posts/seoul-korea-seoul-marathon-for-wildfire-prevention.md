@@ -37,6 +37,8 @@ faq:
     a: Garak Market station is one stop south of Suseo on Line 3. The Garak Agricultural and Fisheries Market there has restaurants serving seafood and hot stews. Gangnam is a few stops north on the same line.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://nobulrun.com/?csno=BQ1899&link=csno
 ---
 
 ## Sunday, February 28, 2027, by the Tancheon

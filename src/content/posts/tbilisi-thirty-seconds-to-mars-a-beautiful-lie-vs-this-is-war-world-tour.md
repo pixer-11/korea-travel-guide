@@ -42,6 +42,9 @@ faq:
     a: Eastern Georgia is usually warm by day in late May and cooler after dark. The circuit is open ground with little shade, so fans tend to bring a light layer for the evening.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Park Live World
+  url: https://parklive.world/show/mars-tbilisi
 ---
 
 ## Two albums, one night

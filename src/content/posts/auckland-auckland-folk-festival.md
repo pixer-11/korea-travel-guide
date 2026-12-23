@@ -36,6 +36,8 @@ faq:
     a: The Kumeū wine area has cellar doors such as Kumeu River Wines and Soljans Estate along SH16. Muriwai Beach and its gannet colony are about 20 minutes west.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://moshtix.co.nz/v2/event/auckland-folk-festival-2027/199233?skin=AFF2027
 ---
 
 Kumeū sits about 25km northwest of central Auckland. The suburbs thin out into vineyards, orchards and lifestyle blocks, and then comes a flat country showground on the edge of the village. For four days at the end of January it fills with acoustic music: guitars, fiddles and voices across open grass in the height of the New Zealand summer.

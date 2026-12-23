@@ -42,6 +42,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://coca-cola-arena.com/music/2129/kino-band
 ---
 
 ## A voice from 1990, a band on stage tonight

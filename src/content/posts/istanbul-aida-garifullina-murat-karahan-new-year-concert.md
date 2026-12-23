@@ -40,6 +40,8 @@ faq:
     a: Most use Istanbul's rail network with an İstanbulkart, then take a BiTaksi cab for the last stretch. Friday evening road traffic in Istanbul is heavy, so rail is usually the faster option.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.biletix.com/etkinlik/6PE20/ISTANBUL/tr/aida-garifullina-murat-karahan-yeni-yil-konseri-08-01-2027-istanbul
 ---
 
 ## Two voices, one January night

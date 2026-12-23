@@ -37,6 +37,8 @@ faq:
     a: Murcia del Carmen station is south of the river. Walk north through the El Carmen district and cross the Puente Viejo, and Paseo del Teniente Flomesta is on the far bank.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://inscripciones.chiplevante.com/es/evento/totalenergies-maraton-murcia-costa-calida-2027/
 ---
 
 ## A start line on the riverbank

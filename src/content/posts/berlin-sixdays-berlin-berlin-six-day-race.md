@@ -37,6 +37,8 @@ faq:
     a: It is the Sportpalastwalzer, a waltz linked to the race since its years at Berlin's old Sportpalast. Spectators whistle the melody together, and it is one of the race's best-known traditions.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://sixdaysweekend.vibe-shop.io/de
 ---
 
 ## A wooden oval inside a sunken steel box

@@ -46,6 +46,8 @@ faq:
     a: Sydney Road, a few minutes' walk away, is lined with Lebanese and Turkish bakeries, grill houses and bars. Lygon Street in East Brunswick is a short tram ride or a longer walk east.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.moshtix.com.au/v2/event/kara-foundations-records-uk/201883
 ---
 
 ## A girl group in a band room

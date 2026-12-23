@@ -35,6 +35,11 @@ faq:
     a: Somerset House and its seasonal ice rink are a short walk south on the Strand. Sir John Soane's Museum on Lincoln's Inn Fields and the shops and market halls of Covent Garden are also close by.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://tickets.museumofarchitecture.org/events/museumofarchitecturelondon/2458598
+eventOrganizer:
+  name: Museum of Architecture
+  url: https://tickets.museumofarchitecture.org/events/museumofarchitecturelondon/2458598
 ---
 
 ## A city you could eat

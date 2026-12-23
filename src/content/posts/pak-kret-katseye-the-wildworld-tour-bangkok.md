@@ -42,6 +42,9 @@ faq:
     a: The Novotel Bangkok Impact and ibis Bangkok Impact are on the complex, within walking distance of the arena. Don Mueang Airport is relatively close for departures the next day.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation Tero
+  url: https://www.livenationtero.co.th/en/event/katseye-the-wildworld-tour-bangkok-tickets-edp1708903
 ---
 
 ## One night in Muang Thong Thani

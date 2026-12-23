@@ -46,6 +46,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-13'
+eventOffers:
+  url: https://www.district.in/events/gorillaz-the-mountain-tour-mumbai-2027-buy-tickets
 ---
 
 Four of the band's members exist only as drawings. Gorillaz is the project Damon Albarn and artist Jamie Hewlett started in 1998 around 2-D, Murdoc Niccals, Noodle and Russel Hobbs. On stage, a human band and a long list of guest voices play in front of giant screens where those cartoon characters move.

@@ -42,6 +42,9 @@ faq:
     a: Songshan Airport is a short ride north. Raohe Night Market is a short taxi east. The streets around Minsheng and Fuxing North Road have plenty of late-opening food and drink spots.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: iMe
+  url: https://ime.co/blog/tour/jeonghan-x-joshua-journey-into-dreaming-taipei/
 ---
 
 ## Three nights on Nanjing East Road

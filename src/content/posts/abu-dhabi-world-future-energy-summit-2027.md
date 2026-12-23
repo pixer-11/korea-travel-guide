@@ -37,6 +37,8 @@ faq:
     a: Business formal is the norm. Women usually cover shoulders and knees, and a light jacket helps in the air-conditioned halls.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://register.worldfutureenergysummit.com/reed_shop/WFE--27
 ---
 
 ## Three days at ADNEC

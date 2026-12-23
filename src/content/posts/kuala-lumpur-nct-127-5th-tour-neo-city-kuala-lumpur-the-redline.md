@@ -41,6 +41,9 @@ heroImage:
     top: 10
     bottom: 25
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Star Planet
+  url: https://starplanet.com.my/show/nct127kl2027/
 ---
 
 ## The night NEO CITY reaches Bukit Jalil

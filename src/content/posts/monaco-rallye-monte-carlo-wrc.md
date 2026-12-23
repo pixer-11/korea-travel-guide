@@ -36,6 +36,9 @@ faq:
     a: Many stay in Nice or Menton, where there are more rooms than in Monaco during rally week. Fans focused on the Turini stages often choose mountain villages such as Sospel or La Bollène-Vésubie.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Automobile Club de Monaco
+  url: https://acm.mc/epreuves/rallye-automobile-monte-carlo/
 ---
 
 ## A rally that starts the season on ice

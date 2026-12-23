@@ -39,6 +39,9 @@ faq:
     a: Emsphere, Emporium and EmQuartier all have restaurant floors and food halls. The sois off Sukhumvit, such as Soi 33 and Soi 39, are walkable, and Thonglor is one BTS stop east.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation Tero
+  url: https://www.livenationtero.co.th/en/event/blue-25th-anniversary-tour-bangkok-tickets-edp1701587
 ---
 
 ## Twenty-five years of "All Rise"

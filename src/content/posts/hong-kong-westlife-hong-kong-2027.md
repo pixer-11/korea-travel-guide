@@ -42,6 +42,11 @@ faq:
     a: Tung Chung, a short ride away, has Citygate Outlets and the Ngong Ping 360 cable car up to the Tian Tan Buddha and Po Lin Monastery. Tai O fishing village is a bus ride further west on Lantau.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://shows.cityline.com/en/2026/westlife25worldtour.html
+eventOrganizer:
+  name: Live Nation Hong Kong
+  url: https://www.livenation.hk/en/event/westlife-25-the-anniversary-world-tour-hong-kong-tickets-edp1686589
 ---
 
 ## A Wednesday night at the end of the runway

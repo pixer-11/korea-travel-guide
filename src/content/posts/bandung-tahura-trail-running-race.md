@@ -37,6 +37,8 @@ faq:
     a: Most take Gojek, Grab or a car up Jalan Ir. H. Juanda to Dago Pakar. Visitors from Jakarta usually drive the Cipularang toll road, which takes about three hours depending on traffic, and many stay overnight in Dago.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://trailruntahura.com/?lang=en
 ---
 
 ## A race run under the pines

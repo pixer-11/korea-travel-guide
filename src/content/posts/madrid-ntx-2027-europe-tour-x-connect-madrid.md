@@ -42,6 +42,8 @@ faq:
     a: Popular picks are the Prado and Reina Sofía museums and Retiro Park. On the Sunday of the show, there's the El Rastro flea market in La Latina in the morning.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://bipbipticket.com/home/nxt
 ---
 
 ## One Sunday night for NTX in Madrid

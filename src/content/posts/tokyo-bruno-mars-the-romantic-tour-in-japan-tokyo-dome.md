@@ -46,6 +46,11 @@ faq:
     a: Tokyo Dome City next door has the LaQua mall, restaurants and an amusement park. Koishikawa Korakuen, a 17th-century Edo-period garden, is just to the west. Its hours change with the season and are listed on its official site.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://t.pia.jp/pia/event/event.do?eventBundleCd=b2669339
+eventOrganizer:
+  name: Live Nation H.I.P.
+  url: https://www.livenationhip.co.jp/en/all-events/bruno-mars-tickets-ae147754
 ---
 
 ## Two nights to close the run

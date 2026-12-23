@@ -37,6 +37,11 @@ faq:
     a: The Củ Chi Tunnels at Bến Dược and Bến Đình are the main sight. The local food specialty is bò tơ (young veal), served at restaurants along Highway 22.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://vietnammtbseries.com/en/event/dat-thep-city-trail-2027
+eventOrganizer:
+  name: Vietnam MTB Series
+  url: https://vietnammtbseries.com/en/event/dat-thep-city-trail-2027
 ---
 
 ## Two days on the "Land of Steel"

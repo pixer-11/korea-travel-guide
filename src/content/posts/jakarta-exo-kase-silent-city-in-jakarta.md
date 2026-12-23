@@ -40,6 +40,9 @@ faq:
     a: The Ancol complex also contains Pantai Ancol beach promenade, the Dunia Fantasi theme park and SeaWorld Ancol. Kota Tua, Jakarta's old town, is a short drive south.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: CK Star Entertainment Indonesia
+  url: https://id.ckstarentertainment.com/events/exo-kase-fancon-tour-silent-city-in-jakarta/
 ---
 
 ## Two members, one stage by the bay

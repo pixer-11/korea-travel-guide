@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: OCESA
+  url: https://www.ocesa.com.mx/todos-los-eventos/sombr-boletos-ae1552721
 ---
 
 ## One night on Insurgentes Sur

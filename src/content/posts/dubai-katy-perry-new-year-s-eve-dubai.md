@@ -46,6 +46,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOrganizer:
+  name: Atlantis, The Palm
+  url: https://www.atlantis.com/dubai/atlantis-the-palm/whats-on/celebrations/new-years
 ---
 
 ## A pink arch at the end of the Palm

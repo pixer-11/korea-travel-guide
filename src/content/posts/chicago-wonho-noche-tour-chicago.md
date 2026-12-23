@@ -42,6 +42,9 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+eventOrganizer:
+  name: Auris Presents
+  url: https://aurispresents.com/listing/wonho-2027-world-tour-noche/
 ---
 ## A holiday Monday in deep winter
 

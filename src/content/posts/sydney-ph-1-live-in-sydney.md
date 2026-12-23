@@ -42,6 +42,8 @@ faq:
     a: The Entertainment Quarter has restaurants and bars on site, including along Bent Street. Surry Hills, a short walk or light rail ride away, has many more options, including Korean, Thai and Japanese places.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://moshtix.com.au/v2/event/h1ghr-season-in-australia-2027/202964
 ---
 
 ## One night in Moore Park

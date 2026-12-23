@@ -37,6 +37,8 @@ faq:
     a: The Palais de la Porte Dorée, with the immigration museum and the Aquarium tropical, is beside the Métro exit. Lac Daumesnil and the Parc Zoologique de Paris are both in the Bois de Vincennes, a short walk from the tent.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://agence-billetterie.tickandlive.com/?idwl=13
 ---
 
 Under a circus tent at the edge of the Bois de Vincennes, a teenager from a circus school in Kyiv, Montreal or Beijing may get a few minutes to change their career. That is the point of the Festival Mondial du Cirque de Demain. It is a competition for young circus artists, judged in front of a full house, and agents and directors from established companies are usually in the seats.

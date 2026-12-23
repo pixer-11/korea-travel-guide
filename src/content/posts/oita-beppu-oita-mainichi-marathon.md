@@ -36,6 +36,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?div=1&raceId=397553
 ---
 
 Two cities face each other across Beppu Bay, and on one Sunday in February a road race joins them. The Beppu-Oita Mainichi Marathon takes place on **February 7, 2027**. On the day, Japanese runners and fans just call it "Betsudai," short for its Japanese name, 別府大分毎日マラソン.

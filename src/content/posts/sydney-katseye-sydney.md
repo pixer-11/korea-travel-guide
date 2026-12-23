@@ -40,6 +40,11 @@ faq:
     a: Interstate and overseas fans often choose the Sunday, February 28, so they can travel home on Monday. The March 1 show falls on a weeknight.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.livenation.com.au/event/katseye-the-wildworld-tour-sydney-tickets-edp1709138
+eventOrganizer:
+  name: Live Nation Australia
+  url: https://www.livenation.com.au/katseye-tickets-adp1609340
 ---
 
 ## Two nights at Afterpay Arena

@@ -40,6 +40,9 @@ faq:
     a: Most stay near Union Station or in the Entertainment District along King Street West. Both are a short walk from the arena.
 aiGenerated: true
 draft: false
+eventOrganizer:
+  name: Live Nation
+  url: https://news.livenationentertainment.com/news/kenshi-yonezu-announces-dates-in-north-america-asia-europe-and-the-uk-on-ghost-world-tour
 ---
 
 ## February 14 at Scotiabank Arena

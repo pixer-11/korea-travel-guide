@@ -46,6 +46,8 @@ faq:
     a: Most use Uber, Cabify or inDrive. Many walk a few blocks from the exits first to avoid the surge at the gates. Street taxis have no meters, so passengers agree the fare before getting in.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.ticketmaster.pe/event/jorge-drexler-venta-general
 ---
 
 ## A Uruguayan doctor turned Oscar winner

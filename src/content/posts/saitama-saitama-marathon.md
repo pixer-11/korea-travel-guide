@@ -37,6 +37,8 @@ faq:
     a: Ōmiya is next door. It has Musashi Ichinomiya Hikawa Shrine and its long Hikawa Sandō approach, the Railway Museum one stop away on the New Shuttle, the Ōmiya Bonsai Village, and plenty of izakaya and ramen around the station.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://saitama-marathon.jp/entry/
 ---
 
 ## A start line built for crowds

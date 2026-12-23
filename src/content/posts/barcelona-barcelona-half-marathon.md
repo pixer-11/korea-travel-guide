@@ -39,6 +39,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventOffers:
+  url: https://inscripciones.rpmsports.es/en/event/hyundai-mitja-marato-barcelona-by-brooks-2027
 ---
 
 ## A Valentine's Sunday on the seafront

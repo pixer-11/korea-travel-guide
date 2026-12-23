@@ -40,6 +40,8 @@ faq:
     a: Ajinomoto Stadium is right next door. Jindai-ji temple, with its soba shops, and the Jindai Botanical Gardens are a short bus ride north of Chōfu.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://eplus.jp/nexz/
 ---
 
 ## Two nights in Chōfu
