@@ -1,7 +1,8 @@
 // Live check: city pages that have a drawn map show it whole (2026-12-23), in
 // 5 languages: the picture loads, at least five numbered pins sit on it, no two
 // cover each other, every number is in the list with the same link, the credit
-// line is there, and the page does not scroll sideways at 360 px.
+// line is there, the page does not scroll sideways at 360 px, and a tapped number
+// opens the card with its photo.
 // Cities rotate by day, so the whole set is walked over time.
 // Run: node scripts/live/city-map.mjs [base]
 import fs from 'node:fs';
@@ -42,13 +43,24 @@ for (const l of ['', '/ko', '/ja', '/es', '/zh']) {
         over: document.documentElement.scrollWidth - document.documentElement.clientWidth,
       };
     });
+    // A tap on a number shows that place's photo and name, linked to its guide (12-24).
+    const card = r.none ? null : await pg.evaluate(async () => {
+      const map = document.querySelector('[data-city-map] .cm-map');
+      const pin = map.querySelector('.cm-pin[data-img]');
+      if (!pin) return { none: true };
+      pin.click();
+      const el = map.querySelector('[data-card]');
+      const img = el.querySelector('img');
+      await img?.decode().catch(() => {});
+      return { open: !el.hidden, same: el.pathname === pin.pathname && el.querySelector('b').textContent === pin.title, photo: img?.naturalWidth ?? 0, w: Math.round(img?.getBoundingClientRect().width ?? 0), here: location.pathname.includes('/regions/') };
+    });
     await pg.close();
     // Retired guides can take a city below five; the page then drops the map by design.
     if (r.none) { console.log(`· ${where}: no map (fewer than five places now)`); continue; }
     seen++;
     perLang[l] = (perLang[l] ?? 0) + 1;
-    const ok = r.img > 0 && r.alt > 0 && r.inside >= 5 && r.covered === 0 && r.outside === 0 && r.same && r.credit && r.over <= 0;
-    console.log(`${ok ? '✓' : '✗'} ${where}: ${JSON.stringify(r)}`);
+    const ok = r.img > 0 && r.alt > 0 && r.inside >= 5 && r.covered === 0 && r.outside === 0 && r.same && r.credit && r.over <= 0 && (card.none || (card.open && card.same && card.photo > 0 && card.w === 96 && card.here));
+    console.log(`${ok ? '✓' : '✗'} ${where}: ${JSON.stringify({ ...r, card })}`);
     if (!ok) fails.push(where);
   }
 }

@@ -83,7 +83,7 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
             ))}
           </div>
           <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">OpenStreetMap contributors</a></small>
-          <a class="cm-card" data-card hidden href="#"><img alt="" width="96" height="72" decoding="async" /><span><b></b><i></i><em>{TXT.open} →</em></span></a>
+          <a class="cm-card" data-card hidden href="#"><span><b></b><i></i><em>{TXT.open} →</em></span></a>
         </div>
         <div class="cm-list">
           {lists.map((list, i) => {
@@ -117,9 +117,12 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
     const open = (p: HTMLAnchorElement) => {
       mark(p.dataset.pin);
       card.href = p.href;
-      const img = card.querySelector('img')!;
-      img.hidden = !p.dataset.img;
-      if (p.dataset.img) img.src = p.dataset.img;
+      // Made on the first tap: an <img> with no src in the page is a defect (12-24).
+      card.querySelector('img')?.remove();
+      if (p.dataset.img) {
+        const img = Object.assign(new Image(96, 72), { alt: '', decoding: 'async', src: p.dataset.img });
+        card.prepend(img);
+      }
       card.querySelector('b')!.textContent = p.title;
       card.querySelector('i')!.textContent = p.dataset.sub || '';
       // Away from the number it belongs to: at the top for the lower half.
@@ -163,8 +166,7 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
   .cm-card { position: absolute; z-index: 3; left: 10px; right: 10px; bottom: 34px; display: flex; align-items: center; gap: 12px; max-width: 420px; margin-inline: auto; padding: 8px 12px 8px 8px; border-radius: 14px; background: #fffdf6; color: #201c17; text-decoration: none; box-shadow: 0 8px 24px rgba(32, 28, 23, .28); }
   .cm-card[hidden] { display: none; }
   .cm-card.at-top { bottom: auto; top: 10px; }
-  .cm-card img { flex: none; width: 96px; height: 72px; object-fit: cover; border-radius: 8px; }
-  .cm-card img[hidden] { display: none; }
+  .cm-card :global(img) { flex: none; width: 96px; height: 72px; object-fit: cover; border-radius: 8px; }
   .cm-card span { min-width: 0; line-height: 1.35; }
   .cm-card b { display: block; overflow-wrap: anywhere; }
   .cm-card i { font-style: normal; font-size: .85rem; color: #5a5247; }
