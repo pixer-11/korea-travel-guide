@@ -154,29 +154,30 @@
     "london-aespa-world-tour",
     "sunshine-coast-aussie-world",
     "panaji-goa-marathon",
-    "paris-aespa-synk-compl-xity-tour"
+    "paris-aespa-synk-compl-xity-tour",
+    "lorne-lorne-pier-to-pub-mountain-to-surf-running-events"
   ],
-  "lastSentDay": "2026-12-23",
+  "lastSentDay": "2026-12-24",
   "material": {
-    "day": "2026-12-23",
-    "slug": "paris-aespa-synk-compl-xity-tour",
-    "title": "aespa SYNK: COMPLÆXITY Tour: Dates, Tickets & Venue (Paris)",
+    "day": "2026-12-24",
+    "slug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
+    "title": "Lorne Pier to Pub / Mountain to Surf running events: Dates, Tickets & Venue (Lorne)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-23-paris-aespa-synk-compl-xity-tour-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-4.jpg"
     ],
-    "igCaption": "aespa's SYNK: COMPLÆXITY tour lands at Paris's grass-walled Accor Arena on Feb 2, 2027. Think fosse vs gradins, fanchants echoing through Bercy, and a cold February queue warmed by layers and MY energy.\n\n#Paris #France #events #AccorArena #aespa\n📷 Photo: Robbie Klinkenberg / Wikimedia Commons (CC BY 4.0) (edited)\n📷 Photo: plumflower snow / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: davidjlee / Wikimedia Commons (CC BY 4.0) (edited)",
-    "thOption": "Fosse or gradins — standing floor or numbered seats? That's the first call every aespa fan makes before an Accor Arena show. Which would you pick for MY first Bercy night?",
-    "link": "https://wanderatlasguides.com/posts/paris-aespa-synk-compl-xity-tour/"
+    "igCaption": "Lorne turns into one big race-day party every January — an 8km run from the mountains ending on the same beach where the famous Pier to Pub swimmers finish. Coffee queues, sunscreen, and a packed foreshore included.\n\n#Lorne #Australia #events #LorneMountainToSurf #GreatOceanRoad\n📷 Photo: Bob Tan / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Sheba_Also 43,000 photos / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: Foursquare user content (Lorne Surf Life Saving Club) (edited)",
+    "thOption": "Swim, run, or both? Lots of Lorne families split duties — one swims the Pier to Pub, one runs the Mountain to Surf, kids watch at the finish line.",
+    "link": "https://wanderatlasguides.com/posts/lorne-lorne-pier-to-pub-mountain-to-surf-running-events/"
   },
   "social": {
-    "thDay": "2026-12-23",
-    "thId": "18139230661781675",
+    "thDay": "2026-12-24",
+    "thId": "18134806543873255",
     "igDay": "2026-12-23",
     "igId": "18662070676039505",
-    "thSlug": "paris-aespa-synk-compl-xity-tour",
+    "thSlug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
     "igSlug": "paris-aespa-synk-compl-xity-tour",
     "history": [
       {
@@ -1463,7 +1464,17 @@
       {
         "day": "2026-12-17",
         "slug": "niagara-falls-white-water-walk",
-        "thId": "18125298623093805"
+        "thId": "18125298623093805",
+        "insights": {
+          "at": "2026-12-24",
+          "th": {
+            "views": 9,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-18",
@@ -1497,6 +1508,11 @@
         "slug": "paris-aespa-synk-compl-xity-tour",
         "thId": "18139230661781675",
         "igId": "18662070676039505"
+      },
+      {
+        "day": "2026-12-24",
+        "slug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
+        "thId": "18134806543873255"
       }
     ]
   }
