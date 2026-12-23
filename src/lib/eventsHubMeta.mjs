@@ -1,3 +1,5 @@
+import { withArticle } from '../i18n/country-article.mjs';
+
 // The meta description for /events/<country>. It used to be the TITLE string
 // verbatim — 85 hub pages (17 countries × 5 languages) repeated their own
 // headline in the SERP snippet, found by the 2026-08-31 SEO audit. Both
@@ -9,7 +11,7 @@
 // and the country name vanished from the SERP snippet. ev.summaryCountry now
 // carries {country} too in all five languages; substitute both here.
 export function eventsHubDescription({ t, countryLabel, upcomingCount }) {
-  return upcomingCount > 0
+  return withArticle(upcomingCount > 0
     ? t('ev.summaryCountry').replace('{n}', String(upcomingCount)).replace('{country}', countryLabel)
-    : t('ev.noneCountry').replace('{country}', countryLabel);
+    : t('ev.noneCountry').replace('{country}', countryLabel));
 }

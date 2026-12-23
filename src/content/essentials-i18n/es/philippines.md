@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philippines
-srcHash: f5a1c6ef624b
+srcHash: 72621b368e43
 title: 'Filipinas: lo esencial para viajar — visado, transporte y más'
 description: 'Lo que debes saber antes de viajar a Filipinas: visado y requisitos de entrada vigentes, cómo moverte, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---

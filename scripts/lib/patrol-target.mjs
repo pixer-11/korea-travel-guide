@@ -49,7 +49,7 @@ export function isPhotolessLive({ draft, heroUrl }) {
 // which is why heldFinal (a written-down decision) is now an independent brake
 // in backfill-photos-alt.mjs: a new reason name can be missing from this regex
 // and a decided post still cannot go back up.
-export const NON_PHOTO_HOLD = /(?:^|\+)(hours|content|generic-topic|duplicate|past-event|cancelled|wrong-region|wrong-country|rating|below-rating-floor|closed)(?:\+|$)/;
+export const NON_PHOTO_HOLD = /(?:^|\+)(hours|content|generic-topic|duplicate|past-event|unconfirmed-date|cancelled|wrong-region|wrong-country|rating|below-rating-floor|closed)(?:\+|$)/;
 
 /**
  * @param {object} p

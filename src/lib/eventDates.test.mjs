@@ -1,12 +1,46 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { fmtEventLong, fmtEventRange, isMonthOnlyEvent } from './eventDates.mjs';
+import { fmtEventLong, fmtEventRange, isMonthOnlyEvent, isWholeYear, monthOnly } from './eventDates.mjs';
 
 test('one-day event prints one date; a run prints a range', () => {
   assert.equal(fmtEventRange('2026-08-09', '2026-08-09', 'en'), 'Aug 9');
   assert.equal(fmtEventRange('2026-08-09', null, 'en'), 'Aug 9');
   assert.equal(fmtEventRange('2026-08-09', '2026-09-05', 'en'), 'Aug 9 – Sep 5');
+});
+
+test('within one month the month is said once, as people write it', () => {
+  const of = (l, a, b) => fmtEventRange(a, b, l).replace(/\s/g, ' ');
+  const cases = { en: ['Jan 7 – 8', 'Jan 19 – Mar 14'], ko: ['1월 7일~8일', '1월 19일~3월 14일'], ja: ['1月7日～8日', '1月19日～3月14日'], es: ['7–8 ene', '19 ene – 14 mar'], 'zh-Hans': ['1月7日至8日', '1月19日至3月14日'] };
+  for (const [l, [short, long]] of Object.entries(cases)) {
+    assert.equal(of(l, '2027-01-07', '2027-01-08'), short, l);
+    assert.equal(of(l, new Date('2027-01-19'), new Date('2027-03-14')), long, l);
+    assert.ok(of(l, '2026-01-07', '2027-01-08').match(/1|ene|Jan/g).length > 1, l + ': 해가 다르면 달을 줄이지 않는다');
+  }
+});
+
+test('a run into the next year says the year it ends in', () => {
+  // "Nov 21 – Apr 11" on a January page: which November, which April?
+  const want = { en: 'Nov 21 – Apr 11, 2027', ko: '11월 21일~2027년 4월 11일', ja: '11月21日～2027年4月11日', es: '21 nov – 11 abr 2027', 'zh-Hans': '11月21日至2027年4月11日' };
+  for (const [l, w] of Object.entries(want)) assert.equal(fmtEventRange('2026-11-21', '2027-04-11', l).replace(/\s/g, ' '), w, l);
+  assert.equal(fmtEventRange('2026-11-21', '2026-12-11', 'en'), 'Nov 21 – Dec 11', 'inside one year the year stays off');
+});
+
+test('a short date never invents a day: the month, or only the year', () => {
+  const of = (l, a, b) => fmtEventRange(a, b, l, true).replace(/\s/g, ' ');
+  const cases = { en: ['December', 'September – December', '2026'], ko: ['12월', '9월~12월', '2026년'], ja: ['12月', '9月～12月', '2026年'], es: ['diciembre', 'septiembre – diciembre', '2026'], 'zh-Hans': ['12月', '9月至12月', '2026年'] };
+  for (const [l, [one, run, year]] of Object.entries(cases)) {
+    assert.equal(of(l, '2026-12-01', '2026-12-31'), one, l);
+    assert.equal(of(l, '2026-09-01', '2026-12-31'), run, l);
+    assert.equal(of(l, '2026-01-01', '2026-12-31'), year, l);
+    assert.equal(fmtEventLong('2026-01-01', '2026-12-31', l, true), year, l);
+  }
+  assert.equal(of('en', '2026-12-01', '2027-02-28'), 'December – February 2027');
+  assert.equal(isWholeYear('2026-01-01', '2026-12-31'), true);
+  for (const [a, b] of [['2026-01-01', '2026-01-31'], ['2026-01-01', '2027-12-31'], ['2026-01-02', '2026-12-31'], ['2026-01-01', undefined]]) assert.equal(isWholeYear(a, b), false, a + b);
+  assert.equal(monthOnly({ body: 'in December 2026', data: { eventStartDate: '2026-12-01', eventEndDate: '2026-12-01' } }), true);
+  assert.equal(monthOnly({ body: 'on December 1, 2026', data: { eventStartDate: '2026-12-01', eventEndDate: '2026-12-01' } }), false);
+  assert.equal(monthOnly({ data: {} }), false);
 });
 
 test('follows the locale and survives bad input', () => {

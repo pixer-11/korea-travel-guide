@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: united-states
-srcHash: de5a3e99c2a7
+srcHash: 839661f5afb5
 title: 美国旅行必备指南：签证、交通及更多信息
 description: 赴美前必读——最新签证与入境规定、市内与城际交通、货币与消费、最佳旅行时间以及紧急求助电话，附官方信息来源。
 ---

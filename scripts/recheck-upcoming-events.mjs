@@ -130,7 +130,7 @@ async function rewrite({ g, verdict, act, applied }) {
     ...(act.venue && verdict.venue && act.venue !== verdict.venue ? {} : { summary: verdict.summary || g.claim.summary }),
     guidance: EVENT_GUIDANCE,
   };
-  const { body, quickAnswer, faq } = await writeArticle({ title, region: g.data.region, country: g.data.country, category: 'event', facts });
+  const { body, quickAnswer, faq } = await writeArticle({ title, region: g.data.region, country: g.data.country, category: 'event', facts, dates: { start: act.startDate, end: act.endDate } });
   if (!body || body.length < 300 || !quickAnswer) throw new Error('writer gave nothing');
   // The description passes the checks a new guide's does (discover-events writeRefresh).
   const qaClip = clip(String(quickAnswer).trim().replace(/\s+/g, ' '));

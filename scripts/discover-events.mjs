@@ -439,7 +439,7 @@ async function writeDiscovered(item, ctx) {
   const pw = ctx.prewritten?.get(slug);
   ctx.prewritten?.delete(slug);
   const pre = pw && pw.prompt === writerRequest(args).messages[0].content ? pw.msg : null;
-  const { body, quickAnswer, faq } = await writeArticle({ ...args, pre });
+  const { body, quickAnswer, faq } = await writeArticle({ ...args, pre, dates: cat === 'event' ? { start: item.startDate, end: item.endDate } : null });
   if (!body || body.length < 300) return false;
   if (refresh) {
     await writeRefresh(slug, item, { title, body, quickAnswer, faq, country });

@@ -7,14 +7,12 @@ category: event
 pubDate: '2026-12-23'
 eventStartDate: '2027-02-02'
 eventEndDate: '2027-02-03'
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
 eventRecurring: false
 eventVenue: Yoyogi National Stadium 1st Gymnasium
 eventOrganizer:
   name: KQ Entertainment
-  url: https://kqent.com
-eventOffers:
-  url: https://askjapantickets.com/event/ateez-world-tour/
+  url: https://ateez-official.jp/
 eventPerformer:
   name: ATEEZ
   kind: group
@@ -22,16 +20,16 @@ eventFactsAsked: true
 tags:
   - tokyo
   - event
-quickAnswer: 'ATEEZ World Tour: Zero to All has two Tokyo dates, February 2 and 3, 2027, at Yoyogi National Stadium 1st Gymnasium, a short walk from JR Harajuku Station. Tickets for the Tokyo shows are listed on askjapantickets.com. KQ Entertainment, ATEEZ''s agency, is the organiser.'
+quickAnswer: 'ATEEZ World Tour: Zero to All has two Tokyo dates, February 2 and 3, 2027, at Yoyogi National Stadium 1st Gymnasium, a short walk from JR Harajuku Station. Doors open at 5:30pm and both shows start at 6:30pm. Tickets go by fan club lottery on the group''s official Japanese site, ateez-official.jp, and resold tickets are refused at the gate. KQ Entertainment, ATEEZ''s agency, is the organiser.'
 faq:
   - q: When and where are ATEEZ's Zero to All shows in Tokyo?
     a: The Tokyo dates are February 2 and 3, 2027. Both shows are at Yoyogi National Stadium 1st Gymnasium in Shibuya ward.
   - q: Where are tickets sold?
-    a: Tickets for the Tokyo shows are listed on askjapantickets.com, along with the seat categories and prices. KQ Entertainment is the organiser.
+    a: By lottery, through ATEEZ's official Japanese site, ateez-official.jp. By December 24, 2026 it had announced fan club rounds only, and the second closed on December 13. Sites that offer to buy a ticket for you are proxy or resale services, not the official sale.
   - q: What is the nearest station to the venue?
     a: JR Harajuku Station on the Yamanote Line. From the Omotesando Exit it's a few minutes' walk. Meiji-jingumae 'Harajuku' on the Chiyoda and Fukutoshin lines is also next door, and Shibuya Station is about 15 minutes on foot.
   - q: Do I need ID to get in?
-    a: Japanese arena shows often run name-matched tickets, and staff may ask for photo ID. Overseas fans usually carry their passport.
+    a: Yes, so bring your passport. Staff check original photo ID at the gate, at random for standard tickets and for every upgrade ticket. Only the ticket winner and their registered companion can go in.
   - q: What else is near the venue?
     a: Yoyogi Park, Meiji Jingu shrine, Takeshita Street and Omotesando are all within walking distance. Shibuya's shopping and food streets are just downhill.
 aiGenerated: true
@@ -46,6 +44,7 @@ heroImage:
     'y': 50
     top: 46
     bottom: 54
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights under Tange's roof
@@ -54,15 +53,19 @@ The Tokyo dates are February 2 and 3, 2027. Both nights are at Yoyogi National S
 
 The building is worth seeing before the lights go down. Kenzo Tange designed it for the 1964 Tokyo Olympics. Its suspension roof hangs from two concrete masts and sweeps down toward the street. Inside there are no columns, so the seating bowl rises steeply on all sides. Even the upper rows look down onto the floor rather than across a long hall.
 
-## Tickets and the ticket page
+## Tickets go by fan club lottery
 
-The ticket page for these shows is askjapantickets.com, and that is where the official sales route for the Tokyo dates is listed. Prices and seat categories are given there. Resale outside official channels is a risk in Japan because:
+Tickets are sold through ATEEZ's official Japanese site, ateez-official.jp. By December 24, 2026 it had announced lottery rounds for fan club members only. Applications went through ticket board, a Japanese e-ticket service, and the second round closed on December 13. Any further sale would be announced on the same site.
 
-- tickets are often tied to the buyer's name
-- staff at Japanese arena gates can ask for photo ID
-- digital tickets usually sit in an app and only show seat numbers on the day
+The rules there matter for anyone flying in:
 
-Fans travelling from abroad usually keep their passport with them for exactly this reason.
+- Only the person who won the ticket and the companion they registered can go in.
+- Staff check photo ID at the gate, at random for standard tickets and for every upgrade ticket. A passport counts, but it has to be the original.
+- Passing a ticket on is banned, even for free. A resold ticket is refused at the door with no refund.
+
+Several English-language sites offer to buy a seat for you. They are proxy or resale services, not the official sale, and the same rules apply to their tickets.
+
+If Tokyo doesn't work out, the tour also plays GLION Arena Kobe on February 13 and 14, 2027.
 
 ## Reaching Yoyogi on show night
 

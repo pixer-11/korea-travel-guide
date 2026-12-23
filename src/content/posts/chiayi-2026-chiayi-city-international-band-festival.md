@@ -10,7 +10,7 @@ eventEndDate: '2027-01-01'
 eventRecurring: true
 eventOrganizer:
   name: Chiayi City Government
-  url: https://www.chiayi.gov.tw/en/
+  url: https://www.chiayiband.com.tw/
 eventOffers:
   free: true
   currency: TWD

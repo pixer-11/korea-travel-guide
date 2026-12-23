@@ -14,12 +14,15 @@
 // ─────────────────────────────────────────────────────────────
 
 // Secondary-market sellers. Not the event's own offer, and half of them are
-// dead links or scalper listings a year later.
-const RESELLER = /viagogo|stubhub|seatgeek|vividseats|ticketswap|gigsberg|tickpick/i;
+// dead links or scalper listings a year later. "We buy it for you" services for
+// Japanese shows are the same thing with better manners: the ATEEZ Tokyo guide
+// called one of them the official sales route in five languages (2026-12-24).
+const RESELLER = /viagogo|stubhub|seatgeek|vividseats|ticketswap|gigsberg|tickpick|ticombo|hellotickets|askjapantickets|japanconcerttickets/i;
 // Aggregators, guides and listings — someone else's sales funnel, not the
 // organiser's. (Our own affiliate partners included: an offer must point at
 // the event, not at us.)
-const NOT_AN_OFFER = /tripadvisor|klook|getyourguide|viator|wikipedia|facebook\.com|instagram\.com|wanderatlasguides\.com/i;
+// A race or concert calendar lists the event; it does not sell it.
+const NOT_AN_OFFER = /tripadvisor|klook|getyourguide|viator|wikipedia|facebook\.com|instagram\.com|wanderatlasguides\.com|runningcalendar|bandsintown|songkick|allevents\.in|10times\.com|worldsmarathons|ahotu|raceraves|kpopofficial/i;
 
 /**
  * The stored `eventOffers` object, or null when nothing is verifiable.

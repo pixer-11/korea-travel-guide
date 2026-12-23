@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: auckland-boyz-ii-men-new-zealand-tour
-srcHash: 'ff72f5fa2139'
+srcHash: 4aa0f42b5f3e
 title: 'Gira de Boyz II Men por Nueva Zelanda: fechas, entradas y recinto (Auckland)'
-description: Con cuatro fechas en diciembre de 2026, la gira neozelandesa de Boyz II Men lleva al grupo estadounidense de R&B a Auckland y a otras ciudades del país. Entradas y recinto son lo primero que preguntan casi todos los fans.
-quickAnswer: Con cuatro fechas en diciembre de 2026, la gira neozelandesa de Boyz II Men lleva al grupo estadounidense de R&B a Auckland y a otras ciudades del país. Entradas y recinto son lo primero que preguntan casi todos los fans. Los conciertos coinciden con el comienzo del verano austral, cuando en Auckland anochece tarde y la ciudad se llena de gente durante las fiestas de fin de año.
+description: 'La gira neozelandesa de Boyz II Men tenía una sola fecha: el martes 1 de diciembre de 2026, en el Spark Arena de Auckland, con Salt-N-Pepa y Bell Biv DeVoe.'
+quickAnswer: 'La gira neozelandesa de Boyz II Men tenía una sola fecha: el martes 1 de diciembre de 2026, en el Spark Arena de Auckland. Salt-N-Pepa y Bell Biv DeVoe completaban el cartel. La fecha coincidía con el comienzo del verano austral, cuando en Auckland anochece tarde y la ciudad se llena de gente durante las fiestas de fin de año.'
 faq:
   - q: ¿Cuándo es la gira de Boyz II Men por Nueva Zelanda?
-    a: La gira consta de cuatro fechas en Nueva Zelanda en diciembre de 2026, y Auckland es una de las paradas.
+    a: Tenía una sola fecha, el martes 1 de diciembre de 2026, en el Spark Arena de Auckland. Ninguna otra ciudad de Nueva Zelanda formaba parte de la gira.
   - q: ¿Quiénes forman hoy Boyz II Men?
     a: El grupo sale de gira como trío, con Nathan Morris, Wanya Morris y Shawn Stockman. Michael McCary, miembro fundador, lo dejó a principios de los años 2000.
   - q: ¿Cuáles son las canciones más conocidas de Boyz II Men?
@@ -18,9 +18,9 @@ faq:
     a: Muchos usan los trenes y autobuses de Auckland Transport con la tarjeta AT HOP. Otros se alejan unas manzanas del recinto antes de pedir un vehículo con conductor, para evitar las colas de la salida.
 ---
 
-## Cuatro noches de armonías de Filadelfia
+## Una noche de armonías de Filadelfia
 
-Son cuatro fechas en Nueva Zelanda. Así se articula la gira de Boyz II Men por el país, programada para diciembre de 2026, y Auckland es la parada más importante.
+Nueva Zelanda tenía una sola fecha. El concierto estaba programado para el **martes 1 de diciembre de 2026** en el Spark Arena de Auckland, con Salt-N-Pepa y Bell Biv DeVoe como teloneros. Después venían las fechas de Australia, entre ellas Sídney el 4 de diciembre.
 
 El grupo nació en Filadelfia a mediados de los años ochenta y firmó con Motown. Su primer disco, *Cooleyhighharmony*, de 1991, convirtió los crescendos a cappella a cuatro voces en un sonido de éxito en las listas. Desde que Michael McCary se marchó a principios de los años 2000, salen de gira como trío, formado por Nathan Morris, Wanya Morris y Shawn Stockman.
 

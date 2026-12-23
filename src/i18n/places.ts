@@ -15,6 +15,14 @@ export function localizePlace(name: string | undefined | null, lang: Lang): stri
   return TABLE[n]?.[lang] || n;
 }
 
+/** "Kyoto · Japan", but a city that is its own country is named once: "Hong Kong",
+ *  not "Hong Kong · Hong Kong" (Macau and Singapore too). */
+export function whereLabel(region: string | undefined | null, country: string | undefined | null, lang: Lang): string {
+  const city = localizePlace(region, lang);
+  const land = localizePlace(country || 'South Korea', lang);
+  return !city || city === land ? land : `${city} · ${land}`;
+}
+
 // Venue (attraction) names for UI surfaces that print one outside a translated
 // article — the home's crowd demo showed "Nara Park" in Latin on the ko page
 // because localizePlace only knows regions/countries. Built from the demo

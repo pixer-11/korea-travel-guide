@@ -1,66 +1,60 @@
 ---
 lang: es
 slug: hong-kong-roy-kim-r-o-y-asia-tour-hong-kong-macau-area-fan-events
-srcHash: '3eca42151feb'
-title: 'Roy Kim R:O:Y Asia Tour - Hong Kong / Macau Area Fan Events: fechas, entradas y recinto (Hong Kong)'
-description: Con la gira R:O:Y Asia Tour, el cantautor coreano Roy Kim tenía una parada regional en Hong Kong el 22 de noviembre de 2026.
-quickAnswer: La fecha anunciada para Roy Kim R:O:Y Asia Tour - Hong Kong / Macau Area Fan Events era el 22 de noviembre de 2026, en Hong Kong. Se trataba de una de las paradas regionales de la gira asiática R:O:Y del cantautor coreano, conocido sobre todo por baladas acústicas como «Bom Bom Bom» y «Only Then». Para los seguidores llegados desde Macao o la China continental, un concierto así suele convertirse en un viaje de una o dos noches, con el MTR como eje de los desplazamientos.
+srcHash: ba2acae6aa9e
+title: 'Roy Kim Live Tour [R:O:Y] en Hong Kong: fechas, entradas y recinto (Hong Kong)'
+description: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium de Mong Kok. Entradas en Cityline y Damai.
+quickAnswer: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium (麥花臣場館), en Nelson Street, Mong Kok. Todas las localidades son de asiento. La venta general empezó el 21 de octubre de 2026 en Cityline y en la aplicación de Damai. Se llega a pie desde las estaciones de MTR Mong Kok y Mong Kok East.
 faq:
-  - q: ¿Cuándo era la parada en Hong Kong de la gira R:O:Y Asia Tour de Roy Kim?
-    a: La fecha fijada para la zona de Hong Kong y Macao era el 22 de noviembre de 2026, una de las paradas regionales de su gira asiática R:O:Y.
-  - q: ¿Dónde estaba el recinto y cómo se vendían las entradas?
-    a: La parada se anunció en Hong Kong, con la zona de Macao incluida en la misma cita. En Hong Kong, las entradas para artistas internacionales suelen venderse en línea a través de plataformas locales, y los asientos se asignan por categorías.
-  - q: ¿Cómo llegan los seguidores desde Macao?
-    a: La mayoría toma un ferri de TurboJET desde la Terminal de Ferris del Puerto Exterior de Macao (Macau Outer Harbour Ferry Terminal) hasta la Terminal de Ferris Hong Kong-Macao (Hong Kong-Macau Ferry Terminal), en Sheung Wan; el trayecto dura aproximadamente una hora. Otros cruzan el puente Hong Kong-Zhuhai-Macao en autobús lanzadera y enlazan con el MTR en Tung Chung. En ambos casos, para pasar la frontera hace falta pasaporte o permiso de viaje.
-  - q: ¿Qué tipo de espectáculo era?
-    a: Roy Kim es un cantautor conocido por baladas acústicas como «Bom Bom Bom» y «Only Then». En sus conciertos suelen primar los arreglos despojados y la conversación entre canciones, no las grandes coreografías.
-  - q: ¿Qué tiempo hace en Hong Kong a finales de noviembre?
-    a: 'Es temporada seca: los días suelen ser templados y las noches, más frescas. Como el aire acondicionado de los interiores es muy intenso, es habitual llevar una chaqueta ligera.'
+  - q: ¿Cuándo es el concierto de Roy Kim en Hong Kong?
+    a: El sábado 9 de enero de 2027, a las 18:00. Es la primera parada fuera de Corea de su gira 2026-27 [R:O:Y].
+  - q: ¿Dónde está el recinto?
+    a: El MacPherson Stadium (麥花臣場館) está en el 38 de Nelson Street, Mong Kok, Kowloon. Es una sala cubierta. El Mong Kok Stadium, el campo de fútbol junto al Mercado de las Flores, es otro lugar.
+  - q: ¿Dónde se venden las entradas?
+    a: En Cityline (cityline.com) y en la aplicación de Damai. La venta general empezó el 21 de octubre de 2026. Todas las entradas son de asiento; no hay zona de pie.
+  - q: ¿Cómo se llega en MTR?
+    a: Por la salida E2 de la estación Mong Kok y unos diez minutos a pie, o desde Mong Kok East, en la East Rail Line, a unos cinco minutos. A Mong Kok East llegan trenes directos desde Lo Wu y Lok Ma Chau.
+  - q: ¿Qué otras ciudades tiene la gira asiática?
+    a: Bangkok el 16 de enero (Phenix Grand Ballroom), Taipéi el 30 de enero (Zepp New Taipei) y Tokio el 6 de febrero (Toyosu PIT).
 ---
 
-## Una noche de baladas en Hong Kong
+## Sábado 9 de enero, a las seis de la tarde
 
-Roy Kim canta para quienes prestan atención a las letras. En 2012 ganó el concurso coreano de talentos *Superstar K4* y, la primavera siguiente, publicó «Bom Bom Bom», una canción que cada mes de marzo sigue apareciendo en las listas de reproducción de Corea. Guitarra acústica, un ritmo ligero y apenas artificio de producción: ese sonido continúa siendo el núcleo de su repertorio.
+Roy Kim lleva casi catorce años de carrera y nunca ha dado un concierto en Hong Kong. El primero es el **sábado 9 de enero de 2027**, en el MacPherson Stadium de Mong Kok. Empieza a las 18:00.
 
-Su gira asiática R:O:Y tenía prevista su llegada a la zona de Hong Kong y Macao el **22 de noviembre de 2026**. En paradas como esta suelen coincidir seguidores de todo el delta del río de las Perlas. Los residentes de Macao cruzan el agua y algunos aficionados llegan en avión desde Cantón, Taipéi y Manila. Una fecha de un artista coreano aquí atrae por lo general a un público variado, y en una misma fila es frecuente oír cantonés, mandarín, coreano e inglés.
+Es también la primera parada fuera de Corea de su gira 2026-27, titulada [R:O:Y]. La gira arrancó en Seúl con tres noches en el KSPO DOME, del 20 al 22 de noviembre. Una de ellas se añadió cuando se agotaron las otras dos. Después de Hong Kong vienen Bangkok, Taipéi y Tokio, en cuatro semanas.
 
-## Cómo suena la velada
+## Dónde se venden las entradas
 
-Sus grandes éxitos son canciones lentas. «Only Then» (그때 헤어지면 돼), de 2018, es la que su público suele saberse de memoria, y no es raro que el estribillo en coreano resuene desde las butacas. Los conciertos de un cantautor como Roy Kim suelen apoyarse en:
+Este concierto tiene dos puntos de venta:
 
-- arreglos acústicos y de piano, con Kim a la guitarra en parte del repertorio
-- conversación entre canciones, en parte en inglés para el público internacional
-- pasajes íntimos en los que la sala guarda un silencio absoluto, que es buena parte de su encanto
+- **Cityline**, en línea en cityline.com
+- **Damai** (大麥), en su aplicación
 
-La parada se anunció como una actuación dentro del recorrido de su gira por Asia. No se dio a conocer ni el repertorio ni la duración.
+La venta general empezó el 21 de octubre de 2026, así que conviene mirar qué queda antes de reservar vuelo u hotel. Todas las entradas son de asiento y no hay zona de pie. Una entrada comprada en la reventa puede resultar inválida en la puerta.
 
-## Fechas, entradas y la cuestión del recinto
+## MacPherson Stadium y Mong Kok Stadium son dos sitios distintos
 
-La fecha de Hong Kong era el 22 de noviembre de 2026. La parada se anunció por ciudad y fecha, bajo el nombre «Hong Kong / Macau Area».
+El concierto es en el **MacPherson Stadium** (麥花臣場館), una sala cubierta en el 38 de Nelson Street que gestiona la Hong Kong Playground Association. El Mong Kok Stadium (旺角大球場) es un campo de fútbol al aire libre, más al norte, junto al Mercado de las Flores. Si toma un taxi, enséñele al conductor el nombre en chino.
 
-En Hong Kong, las entradas para artistas internacionales suelen venderse en línea a través de plataformas locales. Los asientos se asignan normalmente por categorías, y las entradas compradas en la reventa pueden resultar no válidas.
+Desde la estación Mong Kok, la salida E2 deja a unos diez minutos a pie. La estación Mong Kok East, de la East Rail Line, está más cerca: unos cinco minutos.
 
-## Costumbres de noche de concierto en Hong Kong
+## Cómo llegar desde Macao o Shenzhen
 
-En Hong Kong, el público de los conciertos se mueve en MTR. Casi todo el mundo pasa por los torniquetes con la tarjeta Octopus o con una tarjeta bancaria sin contacto, de modo que al salir la multitud nadie tiene que hacer cola en las máquinas expendedoras. Los visitantes suelen recargar la tarjeta Octopus al aterrizar, en el mostrador del Airport Express del aeropuerto.
+- **Desde Macao en ferri:** TurboJET une la Terminal del Puerto Exterior con Sheung Wan en aproximadamente una hora. Tome la Island Line hasta Central y cambie a la Tsuen Wan Line para llegar a Mong Kok.
+- **Desde Macao por el puente:** el autobús lanzadera termina en Hong Kong Port. Desde la estación de Tung Chung, vaya hasta Lai King y cambie a la Tsuen Wan Line.
+- **Desde Shenzhen:** la East Rail Line va directa desde Lo Wu y Lok Ma Chau hasta Mong Kok East, la estación más cercana a la sala.
 
-Entre los habituales de los conciertos de artistas coreanos aquí se repiten algunas costumbres:
+En todos los casos se pasa el control de inmigración, así que hace falta pasaporte o permiso de viaje. Como empieza a las 18:00, es posible volver la misma noche. Los trenes hacia la frontera y los últimos ferris terminan antes que las líneas urbanas: consulte el último antes del concierto o busque habitación en Mong Kok o Jordan.
 
-- **Primero, el merchandising.** El puesto oficial de productos suele acumular su cola más larga antes de que se abran las puertas, y los artículos más buscados pueden agotarse antes del bis.
-- **Proyectos de fans.** Los clubes de seguidores reparten a menudo pancartas impresas o tarjetas para alzarlas durante una canción concreta, y filas enteras se suman a la vez.
-- **Móviles abajo en las baladas.** Las normas sobre grabación cambian según el espectáculo y el personal las anuncia en la entrada. Aun cuando se permite grabar, la mayoría del público prefiere ver el escenario y no la pantalla ajena.
-- **La salida.** Tras el bis, los seguidores suelen caminar en una gran marea humana hasta la estación de MTR más cercana. Quienes se quedan a cenar por la zona se libran de lo peor.
+## Las canciones que el público espera
 
-## Desde Macao o desde el otro lado de la frontera
+Kim ganó el concurso coreano *Superstar K4* en 2012. «Bom Bom Bom», publicada la primavera siguiente, vuelve cada marzo a las listas de reproducción coreanas. «Only Then» (그때 헤어지면 돼), de 2018, es la balada que su público se sabe de memoria, y el estribillo suele volver desde las butacas.
 
-La etiqueta «Hong Kong / Macau Area» encaja con la geografía, ya que ambas ciudades están muy próximas. Los ferris de TurboJET unen la Terminal de Ferris del Puerto Exterior de Macao (Macau Outer Harbour Ferry Terminal) con la Terminal de Ferris Hong Kong-Macao (Hong Kong-Macau Ferry Terminal), en Sheung Wan. La travesía dura aproximadamente una hora, y la estación de MTR de Sheung Wan (Island Line) queda a pocos pasos del muelle.
+Sus conciertos se apoyan en la guitarra y el piano, con mucha conversación entre canciones y sin grandes coreografías. Además, el MacPherson Stadium es una sala pequeña para un cantante que acaba de agotar el KSPO DOME, así que incluso las últimas filas quedan cerca.
 
-La alternativa es el puente Hong Kong-Zhuhai-Macao. Desde Macao, unos autobuses lanzadera lo cruzan hasta el puerto fronterizo de Hong Kong, junto a Tung Chung, donde los autobuses locales enlazan con la estación de MTR de Tung Chung, en la Tung Chung Line. Quienes vienen de la China continental entran por lo general por los pasos fronterizos de Shenzhen en Lo Wu o Lok Ma Chau, ambos en la East Rail Line.
+## Una tarde en Mong Kok antes del concierto
 
-Todas las rutas obligan a pasar el control de inmigración, de modo que se necesita pasaporte o permiso de viaje. Por la noche, los ferris y los autobuses del puente pasan con menos frecuencia que durante el día. Por eso muchos seguidores de Macao pasan la noche en Hong Kong en lugar de volver justo después del concierto.
+La sala está entre las calles comerciales de Mong Kok. En Sai Yeung Choi Street South hay tiendas de discos y artículos coreanos, y el Ladies' Market de Tung Choi Street queda a pocos minutos a pie. Después, el mercado nocturno de Temple Street, en Jordan, sigue animado hasta tarde, con puestos de arroz en cazuela de barro.
 
-## Un fin de semana a finales de noviembre
-
-Noviembre es uno de los meses más agradables para visitar Hong Kong. Cae en plena temporada seca, ya pasados los meses de tifones, con días templados y noches más frescas. Una prenda ligera resulta útil, porque el aire acondicionado de las salas y los centros comerciales de Hong Kong tiene fama de ser muy intenso.
-
-Para una mañana libre, el Star Ferry entre Tsim Sha Tsui y Central ofrece una travesía corta y barata, ideal para contemplar el puerto a la luz del día. Por la tarde, muchos seguidores se acercan a Mong Kok, donde las tiendas de Sai Yeung Choi Street South venden álbumes y artículos coreanos. El mercado nocturno de Temple Street, en Jordan, mantiene su bullicio hasta tarde, y sus puestos de arroz en cazuela de barro son una buena opción para cenar después del concierto.
+Enero es fresco y seco. De día se rondan los 19 °C y de noche se baja a unos 15 °C, así que basta con una chaqueta. Si tiene la mañana libre, el Star Ferry entre Tsim Sha Tsui y Central es corto, barato y la mejor forma de ver el puerto de día.

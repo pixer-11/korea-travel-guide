@@ -38,17 +38,29 @@ export const dayOf = (iso?: string) => (iso ? Date.parse(iso) / DAY : NaN);
 
 export type EvState = 'soon' | 'on' | 'over';
 
+/** The first day of the month after this one. */
+const nextMonth = (day: number) => {
+  const d = new Date(day * DAY);
+  return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1) / DAY;
+};
+
+/** Where a row stands in its month's list: known only by its month (data-mo), after the dated ones. */
+export const sortDay = (el: HTMLElement) =>
+  el.dataset.mo === undefined ? dayOf(el.dataset.start) || 0 : nextMonth(dayOf(el.dataset.start)) - 0.5;
+
 /**
- * From data-start, data-end and data-tz. No start date ("date TBA") is still
- * to come; no end date is open-ended and never over — the build's groups and
- * hubStats treat it the same way (Codex C2, 10-01).
+ * From data-start, data-end and data-tz. No start date ("date TBA") is still to
+ * come; no end date is open-ended and never over; an event known only by its month
+ * (data-mo) is not on before that month is over. The build's groups and hubStats
+ * treat all three the same way (Codex C2, 10-01; lib/eventGroups).
  */
 export function evState(el: HTMLElement): EvState {
   const s = dayOf(el.dataset.start);
   if (!Number.isFinite(s)) return 'soon';
   const e = el.dataset.end ? dayOf(el.dataset.end) : Infinity;
   const t = dayIn(el.dataset.tz);
-  return e < t ? 'over' : s > t ? 'soon' : 'on';
+  const opens = el.dataset.mo === undefined ? s : nextMonth(s);
+  return e < t ? 'over' : opens > t ? 'soon' : 'on';
 }
 
 /** Has an event with this last day ended where it happens? No end date: never. */

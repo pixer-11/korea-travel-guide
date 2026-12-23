@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { heroOf, TOOL_OG } from '../lib/toolOgPhoto.mjs';
-import { tileSize, pickRepHeroUrl, regionCoverUrl } from '../lib/repImage';
+import { tileSize, placeCoverUrl, regionCoverUrl } from '../lib/repImage';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Newsletter from './Newsletter.astro';
 import Flag from './Flag.astro';
@@ -29,7 +29,7 @@ const nf = new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang);
 const coll = new Intl.Collator(lang === 'zh' ? 'zh-CN' : lang);
 
 const posts = await getCollection('posts', ({ data }) => !data.draft);
-// pickRepHeroUrl, not "the first post that happens to have a photo": taking
+// placeCoverUrl, not "the first post that happens to have a photo": taking
 // the first one put concert photos on 26 of 174 city tiles (Madrid showed The
 // Weeknd on stage in Milan). One picker for every city/country tile.
 const byRegion = new Map<string, typeof posts>();
@@ -74,7 +74,7 @@ const regions = [...byRegion].map(([name, list]) => {
   for (const p of list) { const c = (p.data.country ?? 'South Korea').trim(); tally.set(c, (tally.get(c) ?? 0) + 1); }
   const countryName = [...tally].sort((a, b) => b[1] - a[1])[0][0];
   const c: any = countryByName.get(countryName) ?? {};
-  const url = pickRepHeroUrl(list) || regionCoverUrl(name);
+  const url = placeCoverUrl('city', name, list, posts) || regionCoverUrl(name);
   const local = localizePlace(name, lang);
   const parent = CITY_STATES.has(countryName) && name !== countryName ? countryName : PARENT[name];
   return {
@@ -107,12 +107,12 @@ const slugOfContinent = (k: string) => k.toLowerCase().replace(/\s+/g, '-');
 const DEEP = 15; // a city with this many guides gets the "well covered" tint
 
 const L = {
-  en: { pill: 'City & region index', accent: '{n} places — where first?', dek: 'Every city and district we cover across {c} countries. Search by name or country, browse by country, and keep the ones you like.', search: 'City, district or country (e.g. Kyoto)', go: 'Search', quick: 'Jump to', byCont: 'By continent', byContHint: 'Tap to filter', sRegions: 'Places', sCountries: 'Countries', sGuides: 'Guides', nPlaces: '{n}', nCountries: '{n}', nGuides: '{n}',
+  en: { pill: 'City & region index', accent: '{n} places. Where first?', dek: 'Every city and district we cover across {c} countries. Search by name or country, browse by country, and keep the ones you like.', search: 'City, district or country (e.g. Kyoto)', go: 'Search', quick: 'Jump to', byCont: 'By continent', byContHint: 'Tap to filter', sRegions: 'Places', sCountries: 'Countries', sGuides: 'Guides', nPlaces: '{n}', nCountries: '{n}', nGuides: '{n}',
     topH: 'Most deeply covered', topSub: 'The more guides a city has, the fuller its routes and timing advice.', topCta: 'Itineraries built on these cities →', guidesBig: 'guides', open: 'Guides →', when: 'When to go',
     browseH: 'Browse every place', browseSub: 'Pick a country, or switch to A–Z. Names that look like something else (Jordan, Central) always show their country.', allCountries: 'All countries', all: 'All', byCountry: 'By country', alpha: 'A–Z', byGuides: 'Most guides', byName: 'Name', fivePlus: '5+ guides only', showing: '{p} places · {g} guides', countryAll: 'All {x} guides →', nG: '{n} guides', regSum: '{r} places · {g} guides', districts: 'Districts', empty: 'Nothing matches that yet.', reset: 'Clear filters', saved: 'Saved cities', openTrip: 'See them in My trip →', save: 'Save', unsave: 'Remove',
-    next: [['calendar', 'When to go', 'Monthly weather and crowds — pick the best month.', 'Open the calendar →', '/tools/when-to-go', 'is-green', ''], ['route', 'Itineraries', 'Day-by-day routes built only from verified places.', 'See itineraries →', '/itinerary', 'is-peach', ''], ['plane', 'Flights', 'Compare fares to the city you picked.', 'Compare prices →', '/flights', '', 'Affiliate link']],
+    next: [['calendar', 'When to go', 'Weather and crowds by month, to pick the best one.', 'Open the calendar →', '/tools/when-to-go', 'is-green', ''], ['route', 'Itineraries', 'Day-by-day routes built only from verified places.', 'See itineraries →', '/itinerary', 'is-peach', ''], ['plane', 'Flights', 'Compare fares to the city you picked.', 'Compare prices →', '/flights', '', 'Affiliate link']],
     faqH: 'Questions', faqSub: "Can't find a place? Tell us via", faqLink: 'Contact',
-    faq: [['Why are cities and districts mixed?', 'Places like Hong Kong, Singapore and Dubai are more useful by district, so they have district pages. In the by-country view the districts sit inside the city card.'], ['Some places have only one or two guides', 'Those are places we have just started covering. New guides are added every day, and the counts here update with every build.'], ['Can I search in English?', 'Yes. Every place can be found by its English name, its name in this language, or its country.'], ["The city I want isn't here", 'Tell us through the contact page — requests help decide which cities we cover next.']] },
+    faq: [['Why are cities and districts mixed?', 'Places like Hong Kong, Singapore and Dubai are more useful by district, so they have district pages. In the by-country view the districts sit inside the city card.'], ['Some places have only one or two guides', 'Those are places we have just started covering. New guides are added every day, and the counts here update with every build.'], ['Can I search in English?', 'Yes. Every place can be found by its English name, its name in this language, or its country.'], ["The city I want isn't here", 'Tell us through the contact page. Requests help decide which cities we cover next.']] },
   ko: { pill: '도시·지역 색인', accent: '{n}곳, 어디부터 갈까요?', dek: '{c}개국의 도시와 동네를 한곳에 모았어요. 이름이나 초성으로 찾고, 나라별로 훑어보고, 마음에 드는 곳은 담아 두세요.', search: '도시·동네·나라 이름, 초성도 돼요 (예: 교토, ㄱㅈ)', go: '찾기', quick: '바로 가기', byCont: '대륙별로 보기', byContHint: '누르면 바로 걸러져요', sRegions: '지역', sCountries: '나라', sGuides: '가이드', nPlaces: '{n}곳', nCountries: '{n}개국', nGuides: '{n}편',
     topH: '가장 깊이 다룬 도시', topSub: '가이드가 많은 곳일수록 동선과 시간대 정보가 촘촘해요.', topCta: '이 도시들로 짠 추천 일정 →', guidesBig: '편의 가이드', open: '가이드 보기 →', when: '언제 갈까',
     browseH: '지역 둘러보기', browseSub: '나라를 고르거나, 가나다순으로 바꿔 보세요. 헷갈리는 이름(조던·센트럴 등)은 항상 나라와 함께 보여 드려요.', allCountries: '전체 나라', all: '전체', byCountry: '나라별', alpha: '가나다순', byGuides: '가이드 많은 순', byName: '이름순', fivePlus: '가이드 5편 이상만', showing: '{p}곳 · 가이드 {g}편', countryAll: '{x} 가이드 전체 →', nG: '가이드 {n}편', regSum: '지역 {r}곳 · 가이드 {g}편', districts: '동네', empty: '조건에 맞는 곳이 아직 없어요.', reset: '필터 초기화', saved: '가고 싶은 도시', openTrip: '내 여행에서 보기 →', save: '담기', unsave: '빼기',
@@ -131,12 +131,12 @@ const L = {
     next: [['calendar', 'Cuándo ir', 'Clima y afluencia por mes: elige el mejor.', 'Abrir el calendario →', '/tools/when-to-go', 'is-green', ''], ['route', 'Itinerarios', 'Rutas día a día hechas solo con lugares verificados.', 'Ver itinerarios →', '/itinerary', 'is-peach', ''], ['plane', 'Vuelos', 'Compara tarifas a la ciudad elegida.', 'Comparar precios →', '/flights', '', 'Enlace de afiliado']],
     faqH: 'Preguntas', faqSub: '¿No encuentras un lugar? Cuéntanoslo en', faqLink: 'Contacto',
     faq: [['¿Por qué se mezclan ciudades y barrios?', 'Lugares como Hong Kong, Singapur o Dubái se recorren mejor por barrios, así que tienen páginas por barrio. En la vista por país, los barrios aparecen dentro de la tarjeta de su ciudad.'], ['Algunos lugares tienen solo una o dos guías', 'Son lugares que acabamos de empezar a cubrir. Cada día se añaden guías y estas cifras se actualizan en cada compilación.'], ['¿Puedo buscar en inglés?', 'Sí. Cualquier lugar se encuentra por su nombre en inglés, en español o por su país.'], ['No está la ciudad que busco', 'Escríbenos desde la página de contacto: las peticiones nos ayudan a decidir qué ciudades cubrir.']] },
-  zh: { pill: '城市与地区索引', accent: '{n} 个地方，从哪里开始？', dek: '{c} 个国家的城市和街区都在这里。按名称或国家查找，按国家浏览，喜欢的先存起来。', search: '城市、街区或国家（如：京都）', go: '查找', quick: '直达', byCont: '按大洲看', byContHint: '点一下即可筛选', sRegions: '地区', sCountries: '国家', sGuides: '指南', nPlaces: '{n} 个', nCountries: '{n} 个', nGuides: '{n} 篇',
+  zh: { pill: '城市与地区索引', accent: '{n} 个地方，从哪里开始？', dek: '{c} 个国家和地区的城市与街区都在这里。可以搜索名称，也可以按国家/地区浏览，喜欢的先存起来。', search: '城市、街区或目的地（如：京都）', go: '查找', quick: '直达', byCont: '按大洲看', byContHint: '点一下即可筛选', sRegions: '城市和街区', sCountries: '国家和地区', sGuides: '指南', nPlaces: '{n} 个', nCountries: '{n} 个', nGuides: '{n} 篇',
     topH: '覆盖最深的城市', topSub: '指南越多的城市，路线和时段信息越细。', topCta: '用这些城市排的推荐行程 →', guidesBig: '篇指南', open: '查看指南 →', when: '何时去',
-    browseH: '浏览所有地区', browseSub: '选一个国家，或切换为按名称排序。容易混淆的名字（佐敦、中环等）始终附上国家。', allCountries: '全部国家', all: '全部', byCountry: '按国家', alpha: '按名称', byGuides: '指南最多', byName: '名称', fivePlus: '仅 5 篇以上', showing: '{p} 个地方 · {g} 篇指南', countryAll: '查看{x}全部指南 →', nG: '{n} 篇指南', regSum: '{r} 个地区 · {g} 篇指南', districts: '街区', empty: '还没有符合条件的地方。', reset: '清除筛选', saved: '想去的城市', openTrip: '在我的行程中查看 →', save: '收藏', unsave: '移除',
+    browseH: '浏览所有地区', browseSub: '选一个国家或地区，或切换为按名称排序。容易混淆的名字（佐敦、中环等）后面都注明所在地。', allCountries: '全部国家/地区', all: '全部', byCountry: '按国家/地区', alpha: '按名称', byGuides: '指南最多', byName: '名称', fivePlus: '仅 5 篇以上', showing: '{p} 个地方 · {g} 篇指南', countryAll: '查看{x}全部指南 →', nG: '{n} 篇指南', regSum: '{r} 个地区 · {g} 篇指南', districts: '街区', empty: '还没有符合条件的地方。', reset: '清除筛选', saved: '想去的城市', openTrip: '在我的行程中查看 →', save: '收藏', unsave: '移除',
     next: [['calendar', '何时去', '按月份的天气与人流，选出最佳月份。', '打开日历 →', '/tools/when-to-go', 'is-green', ''], ['route', '推荐行程', '只用核实过的地点排出的逐日路线。', '查看行程 →', '/itinerary', 'is-peach', ''], ['plane', '机票', '一次比较飞往所选城市的机票价格。', '比较价格 →', '/flights', '', '联盟链接']],
     faqH: '常见问题', faqSub: '找不到想去的地方？请通过', faqLink: '联系我们',
-    faq: [['为什么城市和街区混在一起？', '香港、新加坡、迪拜这样的地方按街区走更实用，所以分了街区页面。按国家浏览时，街区会收在城市卡片里。'], ['有些地方只有一两篇指南', '这些是刚开始覆盖的地方。指南每天都在增加，这里的数字每次重建网站时自动更新。'], ['可以用英文搜索吗？', '可以。英文名、中文名或国家名都能找到。'], ['没有我想找的城市', '请通过联系我们告诉我们，我们会参考请求决定接下来覆盖哪些城市。']] },
+    faq: [['为什么城市和街区混在一起？', '香港、新加坡、迪拜这样的地方按街区走更实用，所以分了街区页面。按国家/地区浏览时，街区会收在城市卡片里。'], ['有些地方只有一两篇指南', '这些是刚开始覆盖的地方。指南每天都在增加，这里的数字每次重建网站时自动更新。'], ['可以用英文搜索吗？', '可以。英文名、中文名或所在国家/地区的名称都能找到。'], ['没有我想找的城市', '请通过联系我们告诉我们，我们会参考请求决定接下来覆盖哪些城市。']] },
 }[lang];
 const fill = (s: string, m: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(m[k] ?? ''));
 const nGuidesTxt = (n: number) => fill(L.nG, { n: nf.format(n) });

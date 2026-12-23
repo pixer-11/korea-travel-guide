@@ -25,7 +25,7 @@ tags:
 quickAnswer: The Khovsgol Ice Festival (Blue Pearl Ice Festival) takes place on 2–3 March 2027 on the frozen surface of Lake Khövsgöl at Khatgal, the village at the lake's southern tip in northern Mongolia. The programme includes ice sculptures, horse-sledding races and tug-of-war on the ice. Most visitors fly from Ulaanbaatar to Mörön and drive on to Khatgal, often on a tour arranged in Ulaanbaatar.
 faq:
   - q: When is the Khovsgol Ice Festival in 2027?
-    a: It runs from 2 to 3 March 2027 on the frozen surface of Lake Khövsgöl near Khatgal.
+    a: It is set for 2 to 3 March 2027 on the frozen surface of Lake Khövsgöl near Khatgal. The organisers confirm the dates closer to the season, so check again before you book a flight.
   - q: How do I get to Khatgal for the festival?
     a: Most visitors fly from Ulaanbaatar to Mörön, then drive about 100 km north to Khatgal. Going overland from Ulaanbaatar takes most of two days in winter. Many people travel on tours arranged in Ulaanbaatar that include transport and lodging.
   - q: What happens at the Blue Pearl Ice Festival?
@@ -37,13 +37,14 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## A festival on a metre of ice
 
 The stage is the lake itself. Lake Khövsgöl runs about 136 km north toward the Russian border and holds most of Mongolia's surface fresh water. That clarity earned it the name "Blue Pearl". By early March, the ice off Khatgal is thick enough to carry horses, sledges and crowds.
 
-The 2027 edition runs from 2 to 3 March, out on the ice near Khatgal. What fills those two days:
+The 2027 edition is set for 2 to 3 March, the festival's usual dates, out on the ice near Khatgal. The organisers confirm them closer to the season, so check again before you book a flight. What fills those two days:
 
 - **Ice sculptures** carved from blocks cut out of the lake
 - **Horse-sledding races**, with Mongolian horses pulling sledges across the frozen surface

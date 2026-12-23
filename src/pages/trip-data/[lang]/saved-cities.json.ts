@@ -3,7 +3,7 @@ import { localizePath, type Lang } from '../../../i18n/utils';
 import { localizePlace } from '../../../i18n/places';
 import { slugifyRegion } from '../../../lib/slug';
 import { canonicalRegion } from '../../../lib/region-alias.mjs';
-import { pickRepHeroUrl, regionCoverUrl, tileSize } from '../../../lib/repImage';
+import { placeCoverUrl, regionCoverUrl, tileSize } from '../../../lib/repImage';
 import { whenToGoCountryPages } from '../../../lib/when-to-go-paths.mjs';
 import countriesData from '../../../../data/countries.json';
 
@@ -38,7 +38,7 @@ export async function GET({ params }: { params: { lang: Lang } }) {
     const country = [...tally].sort((a, b) => b[1] - a[1])[0][0];
     const cs = countriesData.countries.find((c) => c.name === country)?.slug ?? '';
     const slug = slugifyRegion(name);
-    const url = pickRepHeroUrl(list) || regionCoverUrl(name);
+    const url = placeCoverUrl('city', name, list, posts) || regionCoverUrl(name);
     // Shortest course first: the one a first-timer is most likely to follow.
     const itin = itins.filter((i) => i.data.city.toLowerCase() === name.toLowerCase()).sort((a, b) => a.data.days - b.data.days)[0];
     cities[slug] = {

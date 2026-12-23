@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: united-arab-emirates
-srcHash: fcf431f45859
+srcHash: 98c056987c64
 title: 阿联酋旅行指南:签证、交通及其他须知
 description: 出行阿联酋前必读——最新签证与入境规定、市内交通、货币使用、最佳旅行时间及紧急电话,附官方信息来源。
 ---

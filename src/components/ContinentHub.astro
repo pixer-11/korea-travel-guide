@@ -7,11 +7,14 @@ import Newsletter from './Newsletter.astro';
 import Flag from './Flag.astro';
 import Emoji from './Emoji.astro';
 import { SITE } from '../siteConfig';
-import { pickRepHeroUrl, tileSize } from '../lib/repImage';
-import { useTranslations, localizePath, type Lang } from '../i18n/utils';
+import { placeCoverUrl, tileSize } from '../lib/repImage';
+import { wikimediaThumb } from '../lib/wikimediaThumb.mjs';
+import ogMirror from '../../data/og-mirror.json';
+import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
 import { localizeBlurb } from '../i18n/countryBlurbs';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
+import { buildToday } from '../lib/buildDay.mjs';
 
 // Shared continent hub for /continents/<c> (en) + /[lang]/continents/<c>.
 interface Props { continentName: string; countries: any[]; lang: Lang }
@@ -27,14 +30,20 @@ const contIcon = CONTINENT_ICON[continentName] ?? 'world-map';
 const posts = await getCollection('posts', ({ data }) => !data.draft);
 posts.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 const names = new Set(countries.map((c) => c.name));
-const heroPost = posts.find(
-  (p) => names.has(p.data.country ?? 'South Korea') && p.data.heroImage?.url && !p.data.heroImage.url.includes('placeholder')
-);
-const heroImg = heroPost?.data.heroImage?.url ?? '';
-const repImage = (name: string) => tileSize(pickRepHeroUrl(posts.filter((p) => (p.data.country ?? 'South Korea') === name)));
+const coverOf = (name: string) => placeCoverUrl('country', name, posts.filter((p) => (p.data.country ?? 'South Korea') === name), posts);
+const repImage = (name: string) => tileSize(coverOf(name));
+// The header takes the cover of one of the continent's best-covered countries,
+// a different one each day, like the country hubs. It used to be the hero of the
+// NEWEST post, whatever that was (a singer, a bowl of noodles), as the full-size
+// original. Our own mirrored copy first: Wikimedia is blocked in China.
+const headline = countries.filter((c) => c.count > 0).sort((a, b) => b.count - a.count).slice(0, 5).map((c) => coverOf(c.name)).filter(Boolean);
+const heroUrl = headline.length ? headline[Math.floor(buildToday().getTime() / 86400000) % headline.length] : '';
+const heroImg = heroUrl
+  ? (ogMirror as Record<string, string | null>)[heroUrl.trim()] || wikimediaThumb(heroUrl, 1280).replace(/(fastly\.4sqi\.net\/img\/general\/)original\//, '$1width1200/')
+  : '';
 
 const liveText = liveCount > 0
-  ? `${t('cont.countriesLive').replace('{n}', String(liveCount))}${guideTotal ? ` · ${t('home.guides').replace('{n}', String(guideTotal))}` : ''} — ${t('cont.pickToStart')}`
+  ? `${liveCount === 1 ? t('cont.countriesOne') : t('cont.countriesLive').replace('{n}', String(liveCount))}${guideTotal ? ` · ${t('home.guides').replace('{n}', guideTotal.toLocaleString(localeCodes[lang] ?? 'en'))}` : ''}${lang === 'ja' || lang === 'zh' ? '。' : '. '}${t('cont.pickToStart').replace(/^./, (c) => c.toUpperCase())}`
   : t('cont.onTheWay');
 
 const site = Astro.site?.toString().replace(/\/$/, '') ?? '';

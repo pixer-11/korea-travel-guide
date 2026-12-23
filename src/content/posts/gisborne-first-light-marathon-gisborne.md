@@ -8,9 +8,9 @@ pubDate: '2026-11-18'
 eventStartDate: '2027-01-23'
 eventEndDate: '2027-01-23'
 eventRecurring: true
-eventVenue: Gisborne
+eventVenue: Midway Surf Club
 eventOffers:
-  url: https://www.runningcalendar.co.nz/calendar/running/marathons/
+  url: https://first-light-marathon.com/registration
 eventFactsAsked: true
 heroImage:
   url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Timelines_Sculpture%2C_Gisborne%2C_New_Zealand.jpg/3840px-Timelines_Sculpture%2C_Gisborne%2C_New_Zealand.jpg'
@@ -24,12 +24,14 @@ gallery: []
 tags:
   - gisborne
   - event
-quickAnswer: The First Light Marathon Gisborne takes place on Saturday, January 23, 2027 in Gisborne, on the east coast of New Zealand's North Island. The race is named for Gisborne's claim to be the first city in the world to see sunrise. Entry, course and start-line details are on the race's own official site, and most visitors fly into Gisborne Airport from Auckland or Wellington.
+quickAnswer: The First Light Marathon Gisborne takes place on Saturday, January 23, 2027 in Gisborne, on the east coast of New Zealand's North Island. The marathon, half marathon and 6km fun run all start and finish by Midway Surf Club on the beachfront. Runners from abroad can only enter through the organiser's five-day tour package, and the official site gives November 18, 2026 as the last sign-up day. Most visitors fly into Gisborne Airport from Auckland or Wellington.
 faq:
   - q: When is the First Light Marathon Gisborne?
     a: This edition takes place on Saturday, January 23, 2027, in Gisborne on New Zealand's east coast.
   - q: Where does the race start?
-    a: Start location, course map and race-day timetable are on the race's official site. This guide doesn't name a start.
+    a: All three distances start and finish by the boardwalk next to Midway Surf Club, at 40 Centennial Marine Drive.
+  - q: Can runners from abroad enter?
+    a: Only through the organiser's five-day tour package, January 21 to 25, 2027. Race-only entry is for New Zealand residents. The official site gives November 18, 2026 as the last sign-up day, although its home page still says registration is open, so ask the organiser before booking flights.
   - q: How do I get to Gisborne?
     a: Most visitors fly into Gisborne Airport, which has Air New Zealand flights from Auckland and Wellington. By road, State Highway 2 comes in from Napier via Wairoa (roughly three hours) or from Ōpōtiki through the Waioeka Gorge. There is no passenger train.
   - q: What is the weather like in Gisborne in late January?
@@ -38,7 +40,11 @@ faq:
     a: Swim at Waikanae Beach, walk up Titirangi (Kaiti Hill) to the lookout and the Cook landing site, visit Tairāwhiti Museum or a Chardonnay cellar door. With a car you can reach Eastwood Hill Arboretum or the Rere Rockslide.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
+eventOrganizer:
+  name: Albatros Adventure Marathons
+  url: https://first-light-marathon.com/
+updatedDate: '2026-12-24'
 ---
 
 ## A race named for the sunrise
@@ -67,9 +73,17 @@ Many runners from Auckland fly in. Visitors who want the scenery usually drive o
 
 ## Entry, course and start line
 
-Entry for the First Light Marathon runs through the race's own official site. That is where the distances, course map, start location and race-day timetable live. This guide doesn't name a start line or give fees.
+The race is run by Albatros Adventure Marathons. There are three distances: a marathon, a half marathon and a 6km fun run. All of them start and finish by the boardwalk next to Midway Surf Club, at 40 Centennial Marine Drive.
 
-Because the race is named for first light, people tend to assume it starts at dawn. Treat that as a guess until you have seen the official timetable. Runners who travel in usually stay near the beachfront or the city centre, both flat and walkable from most of town.
+It is a trail race more than a road race. The course crosses grassy hills, dirt roads, single-track trails, white sand and pavement. Every distance has an eight-hour limit, and marathon runners have to reach halfway within four hours.
+
+Entry works differently from most city races:
+
+- **Runners from abroad** have to book the organiser's five-day tour package, January 21 to 25.
+- **New Zealand residents** can enter the race on its own. Race packs are handed out at the surf club from 6pm to 8pm on Friday, January 22.
+- **The deadline** on the official site was Wednesday, November 18, 2026. Its home page still says registration is open, so ask the organiser before booking flights.
+
+It is chilly before the sun comes up, and the organiser suggests warm clothes for the wait at the start. Runners who travel in usually stay near the beachfront or the city centre, both flat and walkable from most of town.
 
 ## Race-day manners in Tairāwhiti
 

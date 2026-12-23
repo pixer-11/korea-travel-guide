@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HeadlineText from './HeadlineText.astro';
 import { siteHref } from '../lib/urls.mjs';
 import Newsletter from './Newsletter.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
@@ -121,7 +122,7 @@ const jsonLd = {
 
   <article class="wtgi">
     <header class="wtgi-head">
-      <h1>{title}</h1>
+      <h1><HeadlineText text={title} lang={lang} /></h1>
       <p class="dek">{dek}</p>
       <p class="how">{t('wtg.idxHow')}</p>
       <ul class="legend">

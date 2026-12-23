@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HeadlineText from './HeadlineText.astro';
 import { getCollection } from 'astro:content';
 import { heroOf, TOOL_OG } from '../lib/toolOgPhoto.mjs';
 import { siteHref } from '../lib/urls.mjs';
@@ -60,7 +61,7 @@ const jsonLd = {
 
   <article class="esimi">
     <p class="eyebrow">{t('esim.eyebrow')}</p>
-    <h1>{title}</h1>
+    <h1><HeadlineText text={title} lang={lang} /></h1>
     <p class="dek">{dek}</p>
 
     <section class="esimi-choose" aria-labelledby="esimi-choose-h">

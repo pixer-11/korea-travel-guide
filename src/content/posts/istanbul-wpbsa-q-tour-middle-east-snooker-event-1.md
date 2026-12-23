@@ -29,7 +29,7 @@ tags:
 quickAnswer: 'The WPBSA Q Tour Middle East Snooker Event 1 dates are January 29 to February 1, 2027, and the venue is Frame Snooker Academy in Istanbul. The WPBSA organises the event, and its official site carries the draw, results and entry details. Tickets are not a big-arena affair: this is a professional qualifier in a snooker academy, so expect a small, quiet room close to the tables.'
 faq:
   - q: When is the WPBSA Q Tour Middle East Snooker Event 1?
-    a: The dates are January 29 to February 1, 2027, Thursday to Sunday, with the later rounds on the final weekend.
+    a: The dates are January 29 to February 1, 2027, Friday to Monday, with the later rounds at the end.
   - q: Where is it held?
     a: The venue for all four days is Frame Snooker Academy in Istanbul. It is a snooker academy rather than an arena, so spectators sit close to the tables.
   - q: Who organises it and where are the draw and results?
@@ -40,13 +40,14 @@ faq:
     a: Cold and often wet, with temperatures typically in single digits Celsius. Public transport runs on the Istanbulkart, and both IST and SAW airports serve international flights.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Four days at Frame Snooker Academy
 
 This is a qualifier, not a showpiece. The dates are January 29 to February 1, 2027, and the venue for all four days is Frame Snooker Academy in Istanbul. The organiser is the WPBSA, snooker's world governing body.
 
-The programme covers four days, Thursday, January 29, to Sunday, February 1. Early rounds usually fill several tables at once. The field narrows towards the final weekend. The WPBSA publishes draws and results for Q Tour events on its official site.
+The programme covers four days, Friday, January 29, to Monday, February 1. Early rounds usually fill several tables at once. The field narrows towards the final day. The WPBSA publishes draws and results for Q Tour events on its official site.
 
 ## What the Q Tour is for
 

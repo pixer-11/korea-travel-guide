@@ -40,7 +40,8 @@ faq:
   - q: What else is there to do nearby on race weekend?
     a: The High Roller at the LINQ overlooks the circuit, and the Bellagio Conservatory and fountains are right beside the track. Fremont Street in Downtown is a short ride north. Red Rock Canyon, about 30 minutes west by car, makes a good daytime trip.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
 ---
 ## A Grand Prix on Las Vegas Boulevard
 

@@ -209,11 +209,11 @@ const fill = (key: Parameters<typeof t>[0], vars: Record<string, string | number
 const L = {
   en: {
     crumbTools: 'Travel tools', badge: 'Free tool · no sign-up', h1a: 'When is it not busy?', h1b: 'Find the no-queue hour',
-    dek: (n: number) => `Nobody likes queues. See hour-by-hour crowd forecasts for ${n} places, built from real visit data — and go when it's quiet.`,
+    dek: (n: number) => `Nobody likes queues. See hour-by-hour crowd forecasts for ${n} places, built from real visit data, and go when it's quiet.`,
     searchPh: 'Place or city (e.g. Gwangjang Market, New York)', searchBtn: 'Find', popular: 'Popular cities',
     wNow: 'Each place in its own local time · updates every minute', wPick: (when: string) => `Picked time · ${when}`,
     wTitleNow: (n: number) => `Quiet right now: ${n}`, wTitlePick: (n: number) => `Quiet at that time: ${n}`, wIdle: 'Where is it quiet right now?',
-    wNone: 'Nothing in this filter is quiet at this hour — try another time.', quietUntil: (h: string) => `quiet till ${h}`,
+    wNone: 'Nothing in this filter is quiet at this hour. Try another time.', quietUntil: (h: string) => `quiet till ${h}`,
     sPlaces: 'Places analysed', sCountries: 'Countries', sHours: 'Hours covered',
     listTitle: 'Quiet hours, place by place', all: 'All', cityAll: 'All cities',
     modeNow: 'Now · local time', modePick: 'Pick a time', modeNote: 'Each place is computed in its own current local time',
@@ -224,7 +224,7 @@ const L = {
     guide: 'Read the guide →', add: '+ Add to day plan', added: '✓ In day plan', more: (n: number) => `Show ${n} more ↓`,
     planBar: (n: number) => `Day plan: ${n}`, clear: 'Clear', build: 'Plan by quiet hours →',
     planTitle: 'A day ordered by quiet hours', planNote: 'About an hour per place; travel time between places is not included.',
-    multiCity: 'These places are in different cities — plan each city on its own day.', noQuiet: 'No quiet hour that day', overlap: 'Outside its quiet hours', saveTrip: 'Save all to My trip', saved: 'Saved to My trip ✓',
+    multiCity: 'These places are in different cities, so plan each city on its own day.', noQuiet: 'No quiet hour that day', overlap: 'Outside its quiet hours', saveTrip: 'Save all to My trip', saved: 'Saved to My trip ✓',
     copy: 'Copy plan link', copied: 'Link copied ✓', close: 'Close', myTrip: 'Open My trip →',
     ticketsTitle: 'Still a queue at the quiet hour?', ticketsBody: 'Observation decks and big museums sell timed-entry tickets that do the queuing for you. Book the quiet slot and it is as sure as it gets.',
     ticketsCta: 'Browse tickets →', itinCta: 'Itineraries in quiet order',
@@ -334,7 +334,7 @@ const L = {
     wNow: '按各地点的当地时间计算 · 每分钟更新', wPick: (when: string) => `所选时间 · ${when}`,
     wTitleNow: (n: number) => `现在去不用排队的地方：${n} 处`, wTitlePick: (n: number) => `那个时段空闲的地方：${n} 处`, wIdle: '现在去哪里不用排队？',
     wNone: '在当前条件下没有空闲的地方，换个时间试试。', quietUntil: (h: string) => `空闲至${h}`,
-    sPlaces: '分析的地点', sCountries: '国家', sHours: '时段',
+    sPlaces: '分析的地点', sCountries: '国家和地区', sHours: '时段',
     listTitle: '各地点的空闲时段', all: '全部', cityAll: '所有城市',
     modeNow: '现在 · 当地时间', modePick: '指定时间', modeNote: '每个地点按其当地当前时间计算',
     weekday: '工作日', weekend: '周末', sortQuiet: '最空闲优先', sortRating: '评分最高', sortCity: '按城市',
@@ -348,11 +348,11 @@ const L = {
     copy: '复制行程链接', copied: '链接已复制 ✓', close: '关闭', myTrip: '打开我的行程 →',
     ticketsTitle: '空闲时段也要排长队的地方', ticketsBody: '观景台和热门博物馆有分时段门票，能替你排队。按空闲时段预约最稳妥。',
     ticketsCta: '浏览门票 →', itinCta: '按空闲顺序的路线',
-    whereTitle: "去哪里，看什么", lblCountry: "国家", lblCity: "城市", lblType: "类型", moreCountries: (n: number) => `+${n} 个国家`, fewer: "收起", cityHint: "选择国家后可以按城市筛选", allCities: "全部城市", whenTitle: "什么时候去？", wkGroup: "工作日", weGroup: "周末", todayLbl: "今天", amLbl: "上午", pmLbl: "下午", nowBig: "现在", nowSub: "每个地点按当地时间", nowNote: "无论你在哪里看，都按各地点的当地时间计算拥挤度 · 每分钟更新", hintMorning: (pct: number) => `工作日上午 11 点前 · ${pct}% 的地点最空闲`, hintPeak: (h: string) => `周末${h} · 最常见的拥挤时段`, scopeWorld: "全球", typeAll: "全部类型", basis: (n: number) => `依据 · ${n} 处`, reset: "重置筛选", reportPill: (n: number) => `数据报告 · ${n} 处`, citeBtn: "引用这份数据", c1Label: "工作日", c1Sentence: (pct: number) => `工作日有 ${pct}% 的地点在上午 11 点前最空闲。`, c1Take: "去哪里都是越早越好", c2Label: "周末", c2Sentence: '周末最常见的拥挤时段。', c2Take: "这个时段安排室内行程或提前预约", c3Label: "景点 · 餐厅", c3Sentence: (pct: number) => `${pct}% 的景点在工作日上午最空闲。`, c3Take: (h: string) => `餐厅通常在${h}左右比较宽松`, chartSub: "地点最多的 10 个城市 · 当地时间", bandLegend: "上午 11 点前", sortMany: "地点多的优先", sortEarly: "时间早的优先", evening: "晚上", insightA: (n: number, k: number, r: string) => `${n} 个城市中有 ${k} 个在${r}最空闲。`, insightB: (n: number, k: number, r: string, list: string) => `${n} 个城市中有 ${k} 个在${r}最空闲，晚上最空闲的是${list}。`, clickHint: "点击城市即可应用到上方筛选", placesN: (n: number) => `${n} 处`, srcT: "来源", srcB: "在发布每篇指南时逐个地点获取 BestTime.app 的人流预测。", adjT: "校正", adjB: "按各地点的营业时间和上午 7 点至晚上 10 点的范围整理。", ruleT: "原则", ruleB: "不做臆测。没有可靠预测的地点不收录。", growing: (n: number) => `目前 ${n} 处 · 每篇新指南都会增加`, methodLink: "预测方法详解 →", citeTitle: "引用或嵌入这份数据", citeAsText: "文字", citeAsHtml: "链接 HTML", citeBody: "记者、博主和研究者可以在附上 wanderatlasguides.com 链接的前提下引用这些数字。", citeText: (n: number, url: string) => `来源：Wander Atlas 拥挤度数据（${n} 处），${url}`, linkText: "Wander Atlas 拥挤度数据", copyBtn: "复制", copiedOk: "已复制 ✓", widgetRow: "拥挤度小组件 · 每篇地点指南都可以嵌入", widgetCta: "查看示例 →", apiRow: "开发者原始数据 · 请直接从 BestTime.app API 获取",
+    whereTitle: "去哪里，看什么", lblCountry: "国家/地区", lblCity: "城市", lblType: "类型", moreCountries: (n: number) => `再看 ${n} 个`, fewer: "收起", cityHint: "选择国家/地区后可以按城市筛选", allCities: "全部城市", whenTitle: "什么时候去？", wkGroup: "工作日", weGroup: "周末", todayLbl: "今天", amLbl: "上午", pmLbl: "下午", nowBig: "现在", nowSub: "每个地点按当地时间", nowNote: "无论你在哪里看，都按各地点的当地时间计算拥挤度 · 每分钟更新", hintMorning: (pct: number) => `工作日上午 11 点前 · ${pct}% 的地点最空闲`, hintPeak: (h: string) => `周末${h} · 最常见的拥挤时段`, scopeWorld: "全球", typeAll: "全部类型", basis: (n: number) => `依据 · ${n} 处`, reset: "重置筛选", reportPill: (n: number) => `数据报告 · ${n} 处`, citeBtn: "引用这份数据", c1Label: "工作日", c1Sentence: (pct: number) => `工作日有 ${pct}% 的地点在上午 11 点前最空闲。`, c1Take: "去哪里都是越早越好", c2Label: "周末", c2Sentence: '周末最常见的拥挤时段。', c2Take: "这个时段安排室内行程或提前预约", c3Label: "景点 · 餐厅", c3Sentence: (pct: number) => `${pct}% 的景点在工作日上午最空闲。`, c3Take: (h: string) => `餐厅通常在${h}左右比较宽松`, chartSub: "地点最多的 10 个城市 · 当地时间", bandLegend: "上午 11 点前", sortMany: "地点多的优先", sortEarly: "时间早的优先", evening: "晚上", insightA: (n: number, k: number, r: string) => `${n} 个城市中有 ${k} 个在${r}最空闲。`, insightB: (n: number, k: number, r: string, list: string) => `${n} 个城市中有 ${k} 个在${r}最空闲，晚上最空闲的是${list}。`, clickHint: "点击城市即可应用到上方筛选", placesN: (n: number) => `${n} 处`, srcT: "来源", srcB: "在发布每篇指南时逐个地点获取 BestTime.app 的人流预测。", adjT: "校正", adjB: "按各地点的营业时间和上午 7 点至晚上 10 点的范围整理。", ruleT: "原则", ruleB: "不做臆测。没有可靠预测的地点不收录。", growing: (n: number) => `目前 ${n} 处 · 每篇新指南都会增加`, methodLink: "预测方法详解 →", citeTitle: "引用或嵌入这份数据", citeAsText: "文字", citeAsHtml: "链接 HTML", citeBody: "记者、博主和研究者可以在附上 wanderatlasguides.com 链接的前提下引用这些数字。", citeText: (n: number, url: string) => `来源：Wander Atlas 拥挤度数据（${n} 处），${url}`, linkText: "Wander Atlas 拥挤度数据", copyBtn: "复制", copiedOk: "已复制 ✓", widgetRow: "拥挤度小组件 · 每篇地点指南都可以嵌入", widgetCta: "查看示例 →", apiRow: "开发者原始数据 · 请直接从 BestTime.app API 获取",
     faqTitle: '常见问题', faqDek: '拥挤度如何计算，详见', faqLink: '方法论页面',
     faq: [
       ['拥挤度是怎么算的？', '根据每个地点的分时段人流预测（BestTime.app，基于历史到访规律），在营业时间内逐小时分析，找出一天中最空闲和最拥挤的时段。'],
-      ['时间按哪个国家算？', '始终是该地点的当地时间。"现在"模式会分别计算每个地点的当前时间，首尔的博物馆和纽约的咖啡馆各按自己的时钟判断。'],
+      ['时间按哪里算？', '始终是该地点的当地时间。"现在"模式会分别计算每个地点的当前时间，首尔的博物馆和纽约的咖啡馆各按自己的时钟判断。'],
       ['为什么把工作日和周末分开？', '大多数地方周末拥挤的时段不同。不同日子情况不一样的地方，卡片上会注明空闲时段适用于哪几天。'],
       ['有没有没有数据的地方？', '有。这里只列出有预测数据的地点。节假日和特别活动期间可能与平时不同。'],
     ],
@@ -565,7 +565,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     </div>
     <div class="bt-list">
     <div class="bt-meta">
-      <p class="bt-count" data-count>{t('tool.places').replace('{n}', String(index.length))}</p>
+      <p class="bt-count" data-count>{t('tool.places').replace('{n}', nf.format(index.length))}</p>
       <div class="bt-legend">
         <span><i class="sw-quiet"></i>{t('tool.quiet')} <b data-n-q></b></span>
         <span><i class="sw-mid"></i>{t('tool.normal')} <b data-n-m></b></span>
@@ -586,7 +586,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
             <span class="bt-badge">{catLabel[d.cat] || d.cat}</span>
           </a>
           <div class="bt-body">
-            <div class="bt-top"><span class="bt-where">{d.r} · {d.c}</span>{d.rating > 0 && <span class="bt-rate">★ {d.rating.toFixed(1)}</span>}</div>
+            <div class="bt-top"><span class="bt-where">{d.r === d.c ? d.r : `${d.r} · ${d.c}`}</span>{d.rating > 0 && <span class="bt-rate">★ {d.rating.toFixed(1)}</span>}</div>
             <h3><a href={d.u}>{cardHeading(d.t, lang)}</a></h3>
             <p class="bt-status" data-status></p>
             <div class="bt-barwrap" aria-hidden="true">

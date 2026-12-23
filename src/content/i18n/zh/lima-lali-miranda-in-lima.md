@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: lima-lali-miranda-in-lima
-srcHash: '7a2c595499c2'
+srcHash: 16d49904e26c
 title: Lali + Miranda! 利马演唱会：日期、门票与场地（利马）
 description: Lali + Miranda! 利马演唱会的日期为2027年2月20日（星期六），场地为利马圣米格尔区的Costa 21（Multiespacio Costa 21）。
-quickAnswer: Lali + Miranda! 利马演唱会的日期为2027年2月20日（星期六），场地为利马圣米格尔区的Costa 21（Multiespacio Costa 21）。这场2027年演出的门票在Teleticket发售，网址为teleticket.com.pe/musica。作为两组艺人联合巡演BOM中的一站，这也是拉莉·埃斯波西托（Lali Espósito）与Miranda!首次在秘鲁同台。
+quickAnswer: Lali + Miranda! 利马演唱会的日期为2027年2月20日（星期六），场地为利马圣米格尔区的Costa 21（Multiespacio Costa 21）。这场2027年演出的门票在Teleticket发售，网址为teleticket.com.pe。作为两组艺人联合巡演BOM中的一站，这也是拉莉·埃斯波西托（Lali Espósito）与Miranda!首次在秘鲁同台。
 faq:
   - q: Lali + Miranda! 利马演唱会在什么时间、什么地点举行？
     a: 演出日期为2027年2月20日（星期六），场地为利马圣米格尔区（San Miguel）的Costa 21（Multiespacio Costa 21），紧邻绿色海岸（Costa Verde）一带。
   - q: 门票在哪里购买？
-    a: 官方售票方是Teleticket，购票网址为teleticket.com.pe/musica。各区域及票价均公布在该页面上。社交媒体上转售的门票确有买到假票的风险。
+    a: 官方售票方是Teleticket，购票网址为teleticket.com.pe。各区域及票价均公布在该页面上。社交媒体上转售的门票确有买到假票的风险。
   - q: 怎样前往Costa 21？
     a: 场地附近没有地铁线路，大多数观众会选择Uber、Cabify、InDrive或出租车。从米拉弗洛雷斯（Miraflores）或巴兰科（Barranco）出发，通常沿绿色海岸公路一路向北，或取道马格达莱纳德尔马尔（Magdalena del Mar）。周六傍晚交通拥堵，车程往往会慢上不少。
   - q: 演出当天天气如何？
@@ -54,7 +54,7 @@ Uber、Cabify和InDrive在利马都能使用，看演出的观众用得非常多
 
 ## 在teleticket.com.pe购票
 
-本场演出的官方售票方是Teleticket。活动信息、分区和购票链接都在其音乐频道teleticket.com.pe/musica上。Teleticket是秘鲁主要的演出票务平台之一，各票档包含哪些内容，均以其页面为准。
+本场演出的官方售票方是Teleticket。活动信息、分区和购票链接都在teleticket.com.pe的音乐频道上。Teleticket是秘鲁主要的演出票务平台之一，各票档包含哪些内容，均以其页面为准。
 
 各区域票价已在该页面公布。利马大型演唱会前后，社交媒体上的转票很常见，假票同样屡见不鲜。秘鲁歌迷普遍认为，凡是不在官方渠道买的票，都等于是在赌运气。
 

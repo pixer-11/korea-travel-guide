@@ -4,7 +4,7 @@
 // (lib/eventHub annualEndedThisYear — "this year" is checked, not assumed).
 import Flag from '../Flag.astro';
 import { eventShortName } from '../../lib/eventShortName.mjs';
-import { fmtEventRange } from '../../lib/eventDates.mjs';
+import { fmtEventRange, monthOnly } from '../../lib/eventDates.mjs';
 import { localizePath, localeCodes, type Lang } from '../../i18n/utils';
 import { localizePlace } from '../../i18n/places';
 import { evStrings } from '../../i18n/events-strings';
@@ -49,7 +49,7 @@ const nameOf = (p: any) => {
           <p class="evf-dek">{e('againDek')}</p>
           <ul class="evf-again">
             {again.map((p) => (
-              <li><a href={card.href(p.id)}><strong>{nameOf(p)}</strong><span>{e('againWhen', { date: fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale) })}</span></a></li>
+              <li><a href={card.href(p.id)}><strong>{nameOf(p)}</strong><span>{e('againWhen', { date: fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale, monthOnly(p)) })}</span></a></li>
             ))}
           </ul>
           {pastCount > 0 && <a class="evf-past" href="#past-events">{e('pastAll', { n: pastCount })} →</a>}

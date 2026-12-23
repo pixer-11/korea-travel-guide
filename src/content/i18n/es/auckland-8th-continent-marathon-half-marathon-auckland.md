@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-8th-continent-marathon-half-marathon-auckland
-srcHash: '9c294cdd8131'
+srcHash: c6baec499a2e
 title: 'Maratón y Media Maratón 8th Continent de Auckland: fechas, inscripciones y sede (Auckland)'
 description: La fecha del Maratón y Media Maratón 8th Continent de Auckland es el 17 de enero de 2027. Su sede es el Auckland Domain, el parque más antiguo de la ciudad, situado entre Grafton y Parnell, justo al este del centro.
 quickAnswer: La fecha del Maratón y Media Maratón 8th Continent de Auckland es el 17 de enero de 2027. Su sede es el Auckland Domain, el parque más antiguo de la ciudad, situado entre Grafton y Parnell, justo al este del centro. En los extremos del parque se encuentran las estaciones de tren de Grafton y Parnell, por lo que la mayoría de corredores y aficionados prefieren llegar en tren antes que buscar aparcamiento. Las inscripciones y la información de la prueba figuran en la web oficial del organizador.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Auckland Domain el día de la carrera?
     a: En tren hasta la estación de Grafton o la de Parnell, ambas en el borde del parque. También se puede ir a pie desde el centro en unos 20–30 minutos. Las plazas de aparcamiento dentro del Domain son escasas.
   - q: ¿Dónde se hace la inscripción o se consulta la información de la carrera?
-    a: El organizador publica en la web oficial de la prueba los enlaces de inscripción, las distancias y la logística del día de la carrera.
+    a: El Y Marathon Club, que organiza la prueba, gestiona en su web, ymarathon.club, las inscripciones del maratón y del medio maratón. La inscripción tardía se cierra a medianoche del viernes 15 de enero de 2027.
   - q: ¿Qué tiempo suele hacer en Auckland a mediados de enero?
     a: 'Es pleno verano: el tiempo suele ser cálido, a menudo húmedo y con un sol intenso. Corredores y espectadores suelen llevar protección solar y líquidos de sobra.'
 ---

@@ -7,6 +7,7 @@ import Flag from './Flag.astro';
 import { SITE } from '../siteConfig';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { localizeEsim } from '../i18n/esim';
 import { esimPageT } from '../i18n/esim-page-strings';
 import { homeT } from '../i18n/home-strings';
@@ -48,7 +49,7 @@ const prose = localizeEsim(country.slug, country.facts, lang);
 const locale = localeCodes[lang] ?? 'en';
 
 const fill = (key: string, vars: Record<string, string | number> = { country: countryLabel }) =>
-  Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), t(key as any));
+  withArticle(Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), t(key as any) as string));
 
 const metaTitle = fill('esim.metaTitle');
 const metaDesc = fill('esim.metaDesc');

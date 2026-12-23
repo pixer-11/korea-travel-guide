@@ -44,7 +44,7 @@ eventOrganizer:
   url: https://yk2026.abigart.com/
 updatedDate: '2026-12-23'
 eventOffers:
-  url: https://www.ticketplus.com.tw
+  url: https://ticketplus.com.tw/
 ---
 
 ## Two nights, one first for the Dome

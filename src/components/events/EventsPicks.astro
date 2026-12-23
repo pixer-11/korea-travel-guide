@@ -10,12 +10,12 @@ import { getCollection } from 'astro:content';
 import { translatedPosts } from '../../lib/post-index.mjs';
 import { eventCategory } from '../../lib/eventCategory.mjs';
 import { eventShortName } from '../../lib/eventShortName.mjs';
-import { fmtEventRange } from '../../lib/eventDates.mjs';
+import { fmtEventRange, monthOnly } from '../../lib/eventDates.mjs';
 import { tileSize } from '../../lib/repImage';
 import { pickEvents, startN, endN, todayNumOf, firstSentences } from '../../lib/eventHub';
 import countriesData from '../../../data/countries.json';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../../i18n/utils';
-import { localizePlace } from '../../i18n/places';
+import { localizePlace, whereLabel } from '../../i18n/places';
 import { evStrings } from '../../i18n/events-strings';
 
 interface Props {
@@ -46,11 +46,7 @@ const nameOf = (p: any) => {
   const x = trTitles.get(p.id);
   return x ? eventShortName(x.title, lang) : eventShortName(p.data.title, 'en');
 };
-const whereOf = (p: any) => {
-  const city = localizePlace(p.data.region, lang);
-  const ctry = localizePlace(p.data.country ?? 'South Korea', lang);
-  return !city || city === ctry ? ctry : `${city} · ${ctry}`;
-};
+const whereOf = (p: any) => whereLabel(p.data.region, p.data.country, lang);
 const wd = new Intl.DateTimeFormat(locale, { weekday: 'short', timeZone: 'UTC' });
 const mon = new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'UTC' });
 
@@ -70,7 +66,7 @@ const view = picks.map((p, i) => {
     p, tone: ['brown', 'night', 'cream'][i % 3], cat, catLabel: e(CAT_KEY[cat] ?? 'catOther'),
     start: s.toISOString().slice(0, 10),
     day: s.getUTCDate(), when: `${mon.format(s)} · ${wd.format(s)}`,
-    range: fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale),
+    range: fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale, monthOnly(p)),
     dday: dd <= 0 ? e('dToday') : e('dDay', { n: dd }),
     len: !len ? '' : len === 1 ? e('oneDay') : e('nDays', { n: len }),
     blurb: firstSentences((lang === 'en' ? p.data.quickAnswer : qaByPost.get(p.id)) || '') || card.desc(p.id, p.data.description),

@@ -9,6 +9,7 @@ import eventsData from '../../data/events.json';
 import countriesData from '../../data/countries.json';
 import { MONTHS, monthSlug, eligibleCountries, whenToGo } from './when-to-go.mjs';
 import { buildToday } from './buildDay.mjs';
+import { monthOnly } from './eventDates.mjs';
 
 /** [{ countrySlug, month, data }] for every country with a full climate record. */
 export async function whenToGoPages() {
@@ -24,6 +25,8 @@ export async function whenToGoPages() {
     titlesBySlug.set(e.data.slug, m);
   }
   const slugOf = new Map(countriesData.countries.map((c) => [c.name, c.slug]));
+  const eventCount = new Map();
+  for (const { data: d } of posts) if (d.category === 'event') eventCount.set(d.country ?? 'South Korea', (eventCount.get(d.country ?? 'South Korea') ?? 0) + 1);
   const out = [];
   for (const country of eligibleCountries(countryFacts)) {
     const countrySlug = slugOf.get(country);
@@ -39,8 +42,13 @@ export async function whenToGoPages() {
         id: p.id,
         title: p.data.title,
         region: p.data.region,
+        start: p.data.eventStartDate,
+        end: p.data.eventEndDate,
+        monthOnly: monthOnly(p),
+        over: new Date(p.data.eventEndDate ?? p.data.eventStartDate).toISOString().slice(0, 10) < buildToday().toISOString().slice(0, 10),
         titles: titlesBySlug.get(p.id) ?? {},
       }));
+      data.hasEventsPage = (eventCount.get(country) ?? 0) >= 2; // where pages/events/[country] builds one
       out.push({ countrySlug, month, monthSlug: monthSlug(month), data });
     }
   }

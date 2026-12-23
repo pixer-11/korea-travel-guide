@@ -41,7 +41,8 @@ faq:
   - q: Where do concertgoers usually stay in Edinburgh?
     a: Most stay in the New Town or the West End. Both are within walking distance of Waverley or Haymarket stations, and the trams and Lothian Buses connect them to the rest of the city.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 ## Edinburgh opens the run
 

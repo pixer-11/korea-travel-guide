@@ -23,6 +23,7 @@ import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { editFrontmatter, readFrontmatter } from './lib/frontmatter-edit.mjs';
 import { REQUIRED_H2, carryExtraSections, requiredOnly } from './lib/essentials-sections.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
+import { withArticle } from '../src/i18n/country-article.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -171,7 +172,7 @@ async function main() {
         `---\n` +
         `country: "${esc(c.name)}"\n` +
         `title: "${esc(c.name)} Travel Essentials: Visa, Transport & More"\n` +
-        `description: "Know before you go to ${esc(c.name)} — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."\n` +
+        `description: "${withArticle(`Know before you go to ${esc(c.name)}`)} — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."\n` +
         `lastReviewed: ${today}\n` +
         `draft: false\n` +
         `---\n\n`;

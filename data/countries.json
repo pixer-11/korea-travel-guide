@@ -8,7 +8,7 @@
       "slug": "south-korea",
       "flag": "🇰🇷",
       "active": true,
-      "blurb": "Palaces and K-pop, temple stays and night markets, mountains and beaches — an easy, hyper-connected country to explore.",
+      "blurb": "Palaces and K-pop, temple stays and night markets, mountains and beaches, all in one easy, hyper-connected country.",
       "regions": [
         "Seoul",
         "Busan",
@@ -137,7 +137,7 @@
       "slug": "france",
       "flag": "🇫🇷",
       "active": true,
-      "blurb": "Paris and beyond — vineyards, Riviera beaches, alpine villages, and some of the world's greatest food and art.",
+      "blurb": "Paris, then vineyards, Riviera beaches and alpine villages, with some of the world's greatest food and art along the way.",
       "regions": [
         "Paris",
         "Nice",
@@ -301,7 +301,7 @@
       "slug": "taiwan",
       "flag": "🇹🇼",
       "active": true,
-      "blurb": "Night-market feasts, hot springs and towering peaks, temple towns and Taipei's neon buzz — friendly, compact, and easy to explore.",
+      "blurb": "Night-market feasts, hot springs and towering peaks, temple towns and Taipei's neon buzz, on one friendly island small enough to get around with ease.",
       "regions": [
         "Taipei",
         "New Taipei",
@@ -463,7 +463,7 @@
       "slug": "singapore",
       "flag": "🇸🇬",
       "active": true,
-      "blurb": "A futuristic city-state where hawker-stall feasts, Marina Bay's skyline, lush gardens, and a blend of Malay, Chinese, Indian and Peranakan cultures meet — clean, safe, and effortless to explore.",
+      "blurb": "A futuristic city-state of hawker-stall feasts, lush gardens and the Marina Bay skyline, where Malay, Chinese, Indian and Peranakan cultures meet. Clean, safe and effortless to explore.",
       "regions": [
         "Singapore",
         "Marina Bay",
@@ -490,7 +490,7 @@
       "slug": "hong-kong",
       "flag": "🇭🇰",
       "active": true,
-      "blurb": "A dense vertical city where dim sum halls, neon night markets and mountain trails sit minutes apart — a Special Administrative Region of China with its own entry rules, currency and open internet.",
+      "blurb": "A dense vertical city where dim sum halls, neon night markets and mountain trails sit minutes apart. It is a Special Administrative Region of China with its own entry rules, currency and open internet.",
       "regions": [
         "Hong Kong",
         "Central",
@@ -517,7 +517,7 @@
       "slug": "uzbekistan",
       "flag": "🇺🇿",
       "active": true,
-      "blurb": "Silk Road cities of turquoise domes and tiled madrasas — Samarkand, Bukhara and Khiva without the crowds.",
+      "blurb": "Silk Road cities of turquoise domes and tiled madrasas: Samarkand, Bukhara and Khiva without the crowds.",
       "regions": [
         "Tashkent",
         "Samarkand",
@@ -543,7 +543,7 @@
       "slug": "cambodia",
       "flag": "🇰🇭",
       "active": true,
-      "blurb": "Angkor's temple cities, Mekong river towns and a food scene finding its confidence — beyond the ruins, Cambodia rewards slow travel.",
+      "blurb": "Angkor's temple cities, Mekong river towns and a food scene finding its confidence. Travel slowly here and you see far more than the ruins.",
       "regions": [
         "Siem Reap",
         "Phnom Penh",

@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: false
 eventVenue: Estadio San Marcos
 eventOffers:
-  url: https://teleticket.com.pe/musica
+  url: https://www.teleticket.com.pe/artist/alejandro-sanz/
 eventPerformer:
   name: Alejandro Sanz
   kind: person

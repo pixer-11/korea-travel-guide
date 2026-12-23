@@ -24,6 +24,15 @@ test('an event freshens the events hub and ONLY its own month', () => {
   assert.equal(paths.filter((p) => p.startsWith('/tools/when-to-go/united-states/')).length, 1);
 });
 
+test('an event running for months freshens each of them, and one known only by its year none', () => {
+  const months = (eventStartDate, eventEndDate) => hubPathsFor({ region: 'London', country: 'United Kingdom', category: 'event', eventStartDate, eventEndDate })
+    .filter((p) => p.startsWith('/tools/when-to-go/united-kingdom/')).map((p) => p.split('/').pop());
+  assert.deepEqual(months('2026-11-21', '2027-04-11'), ['november', 'december', 'january', 'february', 'march', 'april']);
+  assert.deepEqual(months('2026-11-21', ''), ['november']);
+  assert.equal(months('2026-06-01', '2028-06-01').length, 12);
+  assert.deepEqual(months('2026-01-01', '2026-12-31'), []);
+});
+
 test('an event with no start date touches no month page', () => {
   const paths = hubPathsFor({ region: 'Austin', country: 'United States', category: 'event', date: '2026-08-30' });
   assert.ok(paths.includes('/events/united-states'));

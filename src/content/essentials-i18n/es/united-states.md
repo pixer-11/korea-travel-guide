@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: united-states
-srcHash: de5a3e99c2a7
+srcHash: 839661f5afb5
 title: 'Lo esencial para viajar a Estados Unidos: visado, transporte y más'
 description: 'Infórmate antes de viajar a Estados Unidos: requisitos actuales de visado y entrada, cómo moverte, dinero, mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---

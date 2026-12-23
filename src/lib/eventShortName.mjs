@@ -18,17 +18,17 @@
 import { eventSchemaName } from './eventName.mjs';
 
 // Separators a title's name/tail split can use.
-const SEPS = ['——', ' — ', ' – ', ' - ', '：', ': ', ':', ', ', '，'];
+const SEPS = ['｜', '——', ' — ', ' – ', ' - ', '：', ': ', ':', ', ', '，'];
 
 // A tail after a separator is cut only when it STARTS like boilerplate.
 const TAIL_START = {
   en: /^(?:what to know|dates\b|tickets\b|circuit location|a visitor|complete guide|ultimate guide|venue\b)/i,
-  ko: /^(?:[^:,]{1,12}\s?(?:공연|경기|행사)\s?(?:일정|날짜|정보)|[^:,]{1,12}\s개최 정보|서킷 위치|미리 알아|알아|이것만은|참고|일정|티켓|날짜|공연 일정|공연 날짜|행사 일정|개최|안내|완벽|완전 정리|총정리|가이드|정보)/,
-  ja: /^(?:事前に知って|知って|日程|開催|会期|公演日|チケット|会場|観戦|公演日程|公演情報|完全ガイド|徹底ガイド|基礎知識|情報)/,
+  ko: /^(?:(?:대회|공연|경기|행사)\s?(?:일정|날짜|정보)|[^:,]{1,12}\s?(?:공연|경기|행사)\s?(?:일정|날짜|정보)|[^:,]{1,12}\s개최 정보|서킷 위치|미리 알아|알아|이것만은|참고|일정|티켓|날짜|공연 일정|공연 날짜|행사 일정|개최|안내|완벽|완전 정리|총정리|가이드|정보)/,
+  ja: /^(?:事前に知って|知って|サーキットの場所|日程|大会日|開催|会期|公演日|チケット|会場|観戦|公演日程|公演情報|完全ガイド|徹底ガイド|基礎知識|情報)/,
   // "con fechas, entradas y recinto" is one tail: without "con" the cut fell on
   // the comma before "entradas" and left "…en España, con fechas" (11-03).
-  es: /^(?:ubicaci[oó]n del circuito|(?:todo )?lo que|(?:con )?(?:fechas|entradas)|recinto|sede|gu[ií]a)/i,
-  zh: /^(?:[^：:，,、]{0,8}?(?:站|场|赛事)?(?:日期|时间|演出日期|你需要|须知|观赛指南|观演指南|场次须知)|赛道位置|赛事须知|日期|时间|门票|场馆|场地|赛程|赛事日期|演出日期|演出时间|举办日期|举办地|展期|场次|名额|观展|观演|观赛|出行|行前|预告|你需要|需要|须知|全攻略|攻略|指南|看点|\d{4}年时间)/,
+  es: /^(?:ubicaci[oó]n del circuito|(?:todo )?lo que|lo esencial\b|(?:con )?(?:fechas?|entradas|boletos)|recinto|sede|gu[ií]a)/i,
+  zh: /^(?:[^：:，,、]{0,8}?(?:站|场|赛事)?(?:日期|时间|展期|演出日期|你需要|须知|观赛指南|观演指南|场次须知)|赛道位置|活动要点|要点一览|赛事须知|赛期|日程|会期|日期|时间|门票|场馆|场地|赛程|赛事日期|演出日期|演出时间|举办日期|举办地|展期|场次|名额|观展|观演|观赛|出行|行前|预告|你需要|需要|须知|全攻略|攻略|指南|看点|\d{4}年时间)/,
 };
 
 // Boilerplate glued to the END of a title with no separator
@@ -37,12 +37,21 @@ const END_PHRASE = {
   en: null,
   // "…스페인 공연 일정·티켓·공연장 안내" — the boilerplate glued with middle dots
   // once the colon inside a quoted tour name is (rightly) not a cut point.
-  ko: /\s*(?:일정\s?[·・,，]\s?티켓\s?[·・,，]\s?(?:공연장|경기장|행사장|개최\s?장소)(?:\s?(?:안내|정보))?|완벽 가이드|완벽 정리|완전 정리|총정리|알아두기|참고 정보|가이드|안내)$/,
+  ko: /\s*(?:일정\s?[·・,，]\s?티켓\s?[·・,，]\s?(?:공연장|경기장|행사장|개최\s?장소)(?:\s?(?:안내|정보))?|완벽 가이드|완벽 정리|완전 정리|핵심 정리|한눈에 보기|총정리|알아두기|참고 정보|가이드|안내)$/,
   // "…の開催日程・チケット・会場", "…の会期・チケット・会場" — the dot-joined form,
   // as in Korean; it reached the home cards whole (11-03).
   ja: /\s*(?:の?(?:開催|公演)?(?:日程|会期)\s?[・、,，]\s?チケット\s?[・、,，]\s?(?:会場|開催地)(?:ガイド|情報|案内|まとめ)?|について知っておきたいこと|で知っておきたいこと|知っておきたいこと|開催情報まとめ|開催情報|情報まとめ|完全ガイド|徹底ガイド|基本ガイド|観戦ガイド|ガイド|基礎知識|まとめ|について|とは)$/,
   es: null,
-  zh: /\s*(?:需要了解的信息|看点全解|预告须知|观演指南|观演须知|观赛指南|出行须知|行前须知|参赛指南|完全指南|攻略指南|全攻略|指南|须知|需知)$/,
+  zh: /\s*(?:(?:日期|时间|展期|会期|赛期)[、与和及]\s?门票[、与和及]\s?(?:场馆|场地|会场|地点)|需要了解的信息|看点全解|看点全知道|(?:活动)?要点一览|预告须知|(?:参观|观赛|观演|观展|参赛|出行|行前)?(?:完全指南|攻略指南|全攻略|指南|须知|需知))$/,
+};
+
+// What is still left standing at the end: a list that opens with the word for
+// "schedule" ("일정·입장권·행사장", "の会期・入場・会場"), that word alone where the
+// comma after it was the cut ("오클랜드 공연 일정"), and "…の基本情報". They stayed
+// on 138 of 1,639 Korean and Japanese rows of the events hubs (2026-12-24).
+const SCHEDULE_END = {
+  ko: [/\s*일정(?:\s?[·・,，]\s?[^·・,，:—]{1,9}){1,3}$/, /\s+일정$/, /\s+(?:(?:기본|여행|관람)\s)?정보$/],
+  ja: [/\s*の?(?:開催日程?|公演日程?|会期|日程)(?:[・、][^・、（(：:]{1,9}){1,3}$/, /(?:の|\s)(?:基本|開催|公演)(?:情報|概要)$/],
 };
 
 // A separator inside quotes or brackets is part of the name, not the start of
@@ -71,7 +80,9 @@ function balanced(head) {
 
 // A trailing "(City)" / "（城市）" — the row prints the city in its own column.
 const TRAILING_PAREN = /\s*[(（][^()（）]*[)）]\s*$/;
-const TRAILING_JUNK = /[\s:：、,，·—–|｜-]+$/;
+// The city after a bar: "…の日程・チケット・会場ガイド｜ホーチミン市".
+const TRAILING_BAR = /\s*｜[^｜]{1,14}$/;
+const TRAILING_JUNK = /[\s:：、,，·・—–|｜-]+$/;
 
 /**
  * @param {string} title  the title in `lang` (English title when lang is 'en')
@@ -86,7 +97,9 @@ export function eventShortName(title, lang = 'en') {
 
   // Only a paren that closes the title AFTER something recognisable is
   // stripped, so try it and keep it only if a boilerplate cut follows.
-  const unparen = s.replace(TRAILING_PAREN, '');
+  const bare = s.replace(TRAILING_PAREN, '');
+  const barless = bare.replace(TRAILING_BAR, '');
+  const unparen = barless !== bare && [END_PHRASE[L], ...(SCHEDULE_END[L] ?? [])].some((re) => re?.test(barless)) ? barless : bare;
   let cut = false;
 
   // Every separator position, left to right; cut at the FIRST whose tail
@@ -100,7 +113,8 @@ export function eventShortName(title, lang = 'en') {
   for (const [i, sep] of positions) {
     if (!balanced(unparen.slice(0, i))) continue;
     const tail = unparen.slice(i + sep.length).trim();
-    if (TAIL_START[L].test(tail)) {
+    // Or the head has already closed with it: "…（VIFF）指南：富国岛不可错过的音乐盛事".
+    if (TAIL_START[L].test(tail) || END_PHRASE[L]?.test(unparen.slice(0, i))) {
       s = unparen.slice(0, i);
       cut = true;
       break;
@@ -116,7 +130,43 @@ export function eventShortName(title, lang = 'en') {
   // After a separator cut the head may itself end in glued boilerplate
   // ("Stray Kids演唱会指南：首尔站…" → "Stray Kids演唱会指南" → "Stray Kids演唱会").
   if (cut && END_PHRASE[L]) s = s.replace(END_PHRASE[L], '');
+  const base = cut ? s : unparen;
+  const rest = (SCHEDULE_END[L] ?? []).reduce((x, re) => x.replace(re, ''), base);
+  if (rest !== base) s = rest;
   s = s.replace(TRAILING_JUNK, '').trim();
   // Never shorter than something a reader can recognise.
   return [...s].length >= 2 ? s : full;
+}
+
+// What counts an edition: the year ("2026", "2025/26", "December 2026"), "73rd",
+// "제73회", "第73回", "第73届", "73.ª edición de", a leading "LXXIII", "Vol. 9".
+// "4th of July" and "5th Avenue" are names.
+const YEAR = String.raw`(?:19|20)\d\d`;
+const EDITION = {
+  // Last time's bill goes with it: "featuring Jack White, Wet Leg & The Kills".
+  en: [/\b\d{1,3}(?:st|nd|rd|th)(?! of\b| ave| str)(?:\s(?:annual|edition(?: of)?|anniversary))?/gi, /^[IVXLC]{2,}\s(?=\p{L})/u, /\bvol(?:ume|\.)?\s?\d+/gi, /\s(?:featuring|feat\.|ft\.)\s.*$/i],
+  ko: [/제?\s?\d{1,3}회(?:째)?/g],
+  ja: [/第\s?\d{1,3}回(?:目)?/g],
+  es: [/\b\d{1,3}\.?\s?[ºª°]\s?(?:aniversario|edici[oó]n (?:del?|de la|de los)\b)?/gi],
+  zh: [/第\s?[\d一二三四五六七八九十百]{1,4}届/g],
+};
+const YEARS = [
+  new RegExp(String.raw`\b(?:January|February|March|April|May|June|July|August|September|October|November|December) (?=${YEAR}\b)`, 'g'),
+  new RegExp(String.raw`(?<!\d)${YEAR}(?:\s?[-–/~～]\s?(?:${YEAR}|\d\d))?(?!\d)(?:\s?(?:年?赛季|年度?の?|년도?))?`, 'g'),
+];
+
+/**
+ * A yearly event's name between two editions. Our guide covered last April's; next
+ * April's page may not call it "MEFCC 2026" or "the 73rd".
+ * @param {string} name  what eventShortName returned
+ */
+export function timelessName(name, lang = 'en') {
+  // \uE000 stands where something was taken out, until the spaces around it are settled.
+  const s = [...YEARS, ...(lang === 'en' ? [] : EDITION[lang] ?? []), ...EDITION.en].reduce((x, re) => x.replace(re, '\uE000'), String(name ?? ''))
+    .replace(/[(（\[][\s\uE000]*[)）\]]/g, '\uE000')
+    .replace(/\s*\uE000+(?=[(（「『《“])|(?<=[\u3000-\u9fff）])\uE000+(?=[\u3000-\u9fff])/g, '')
+    .replace(/[\s\uE000]+/g, ' ')
+    .replace(/ (?=[:：,，、)）」』]|['’”"](?:\s|$))/g, '').replace(/([(（「『]) /g, '$1')
+    .replace(/^[\s:：,，、·・–—|｜-]+/, '').replace(TRAILING_JUNK, '').trim();
+  return [...s].length >= 2 ? s : name;
 }

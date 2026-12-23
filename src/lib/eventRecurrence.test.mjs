@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isRecurringEventTitle, isRecurringEvent } from './eventRecurrence.mjs';
+import { isRecurringEventTitle, isRecurringEvent, comesBackHere } from './eventRecurrence.mjs';
 
 test('genuinely annual events are recurring', () => {
   for (const t of [
@@ -53,4 +53,27 @@ test('non-event posts are never recurring', () => {
   assert.equal(isRecurringEvent({ category: 'attraction', title: 'Annual Festival Park', eventRecurring: true }), false);
   assert.equal(isRecurringEvent(null), false);
   assert.equal(isRecurringEvent(undefined), false);
+});
+
+// Yearly, but somewhere else next year. Real titles, both ways (2026-12-24).
+const yearly = (title) => ({ category: 'event', eventRecurring: true, title });
+test('an event that changes host city is not promised for next year', () => {
+  for (const t of [
+    '2026 UN Climate Change Conference (COP31): Dates, Tickets & Venue (Antalya)', '20th Francophonie Summit: Dates, Tickets & Venue (Siem Reap)',
+    'BWF World Championships 2026: What to Know (New Delhi)', '2026 Asian Table Tennis Championships: Dates, Tickets & Venue (Tashkent)',
+    'CEV EuroVolley Women 2026 Istanbul: Dates, Tickets & Venue', 'Chess Olympiad 2026: Dates, Tickets & Venue (Samarkand)',
+    '113th Grey Cup: Dates, Tickets & Venue (Calgary)', 'Super Bowl LXI: Dates, Tickets & Venue (Inglewood)', '2027 NHL All-Star Game: Dates, Tickets & Venue (Elmont)',
+    'SIGGRAPH Asia 2026: Dates, Tickets & Venue (Kuala Lumpur)', 'Miss World 2026: Dates, Host Cities & Tickets (Vietnam)', 'Golden Disc Awards (GDA): Dates, Tickets & Venue (Hanoi)',
+    'Davis Cup: Argentina vs. Slovakia: Dates, Tickets & Venue (Neuquén)', 'La Vuelta a España 2026: What to Know (Monaco Start, Granada Finale)', 'PUBG Mobile Global Championship 2026: Dates, Tickets & Venue (Istanbul)',
+  ]) { assert.equal(comesBackHere(yearly(t)), false, t); assert.equal(isRecurringEvent(yearly(t)), true, 'still yearly: ' + t); }
+});
+test('one that returns to its own city is', () => {
+  for (const t of [
+    'Antholz Biathlon World Cup: Dates, Tickets & Venue (Antholz)', "Val d'Isère Alpine Ski World Cup (Critérium): Dates, Tickets & Venue (Val-d'Isère)", 'PDC World Darts Championship 2026/27: Dates, Tickets & Venue (London)',
+    "Bol d'Or (FIM Endurance World Championship Finale): What to Know (Le Castellet)", 'DP World Tour Championship: Dates, Tickets & Venue (Dubai)', 'Davis Cup Finals 2026: Dates, Tickets & Venue (Bologna)',
+    'US Open Tennis Championships 2026: What to Know (New York)', 'Formula 1 Singapore Grand Prix 2026: What to Know (Singapore)', '73rd Macau Grand Prix: Dates, Tickets & Venue (Macau)', 'Sapporo Snow Festival: Dates, Tickets & Venue (Sapporo)',
+    'Awa Odori: What to Know (Tokushima)', 'CrossFire Legends Vietnam Championship 2026: Dates, Tickets & Venue (Hanoi)', 'Tour de France 2026 (Final Stages & Paris Finish): What to Know (Paris)', 'Mongolian National Wrestling Championship: Dates, Tickets & Venue (Ulaanbaatar)',
+  ]) assert.equal(comesBackHere(yearly(t)), true, t);
+  assert.equal(comesBackHere({ category: 'event', title: 'Harry Styles Residency', eventRecurring: false }), false);
+  assert.equal(comesBackHere(undefined), false);
 });

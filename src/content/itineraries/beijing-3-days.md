@@ -3,8 +3,8 @@ city: Beijing
 country: China
 days: 3
 title: 'Beijing in 3 days: Forbidden City, Jingshan Park, Summer Palace and more'
-description: A 3-day Beijing itinerary moving through Dong Cheng Qu's imperial sites and old lanes, Xi Cheng Qu's parks and mansions, and out to the Summer Palace and Lama Temple, with a rain-day swap built in for day one.
-quickAnswer: 'This is a 3-day Beijing itinerary: day one covers the Forbidden City, Wangfujing Bookstore and Liulichang in Dong Cheng Qu, day two moves through Jingshan Park, Prince Gong Mansion and the Central Radio & TV Tower around Xi Cheng Qu and Haidian, and day three spans the Summer Palace, Lama Temple and a return to the Forbidden City.'
+description: A 3-day Beijing itinerary moving through Dongcheng's imperial sites and old lanes, Xicheng's parks and mansions, and out to the Summer Palace and Lama Temple, with a rain-day swap built in for day one.
+quickAnswer: 'This is a 3-day Beijing itinerary: day one covers the Forbidden City, Wangfujing Bookstore and Liulichang in Dongcheng, day two moves through Jingshan Park, Prince Gong Mansion and the Central Radio & TV Tower around Xicheng and Haidian, and day three spans the Summer Palace, Lama Temple and a return to the Forbidden City.'
 pubDate: '2026-10-24T10:01:34.509Z'
 stopsHash: 66484ffee788f69f4b5cfe30a8e69d5bcf160633
 packedAvailable: false
@@ -21,7 +21,7 @@ faq:
     a: Yes, timed-entry tickets are recommended in advance for the Forbidden City, since it caps daily visitors and can sell out.
 itinerary:
   - label: Forbidden City to Liulichang's antique lanes
-    intro: Day one opens in Dong Cheng Qu with a long, unhurried pass through the Forbidden City, then shifts to the shelves of Wangfujing Bookstore for a change of pace. The evening winds down among the calligraphy and antique shops of Liulichang in Xicheng District.
+    intro: Day one opens in Dongcheng with a long, unhurried pass through the Forbidden City, then shifts to the shelves of Wangfujing Bookstore for a change of pace. The evening winds down among the calligraphy and antique shops of Liulichang in Xicheng District.
     stops:
       - slug: beijing-the-palace-museum
         slot: morning
@@ -71,7 +71,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: null
   - label: Summer Palace to Lama Temple and back to the Forbidden City
-    intro: Day three begins with a full morning exploring Longevity Hill and Kunming Lake at the Summer Palace, then crosses the city to the five halls of the Lama Temple in Dong Cheng Qu. The day closes back at the Forbidden City, walking its full north-south axis in the evening light.
+    intro: Day three begins with a full morning exploring Longevity Hill and Kunming Lake at the Summer Palace, then crosses the city to the five halls of the Lama Temple in Dongcheng. The day closes back at the Forbidden City, walking its full north-south axis in the evening light.
     stops:
       - slug: beijing-summer-palace
         slot: morning

@@ -19,6 +19,8 @@ import { dirname, join } from 'node:path';
 import yaml from 'js-yaml';
 import { writeArticle } from './lib/writer.mjs';
 
+const isoDay = (v) => (v instanceof Date ? v.toISOString() : String(v ?? '')).slice(0, 10);
+
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const POSTS_DIR = join(__dirname, '..', 'src', 'content', 'posts');
 const DRY = process.env.DRY === '1';
@@ -84,6 +86,7 @@ async function main() {
 
       const { body, quickAnswer, faq } = await writeArticle({
         title: data.title, region: data.region, category: data.category, facts,
+        dates: data.eventStartDate ? { start: isoDay(data.eventStartDate), end: isoDay(data.eventEndDate ?? data.eventStartDate) } : null,
       });
       if (!body || body.length < 300) { console.log(`  ⚠️  ${file} — writer returned too little, kept original`); failed++; continue; }
 

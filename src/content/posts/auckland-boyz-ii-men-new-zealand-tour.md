@@ -1,12 +1,12 @@
 ---
 title: 'Boyz II Men New Zealand Tour: Dates, Tickets & Venue (Auckland)'
-description: The Boyz II Men New Zealand Tour brings the American R&B group to Auckland and other New Zealand cities for four dates in December 2026, the tickets-and-venue question most fans start with.
+description: 'The Boyz II Men New Zealand Tour was set for a single night: Tuesday, December 1, 2026, at Spark Arena in Auckland, with Salt-N-Pepa and Bell Biv DeVoe.'
 country: New Zealand
 region: Auckland
 category: event
 pubDate: '2026-11-05'
 eventStartDate: '2026-12-01'
-eventEndDate: '2026-12-31'
+eventEndDate: '2026-12-01'
 eventRecurring: false
 eventPerformer:
   name: Boyz II Men
@@ -30,29 +30,30 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: The Boyz II Men New Zealand Tour brings the American R&B group to Auckland and other New Zealand cities for four dates in December 2026, the tickets-and-venue question most fans start with. The run lands in early summer, when Auckland evenings stay light late and the city fills up for the festive season.
+quickAnswer: 'The Boyz II Men New Zealand Tour was set for a single night: Tuesday, December 1, 2026, at Spark Arena in Auckland. Salt-N-Pepa and Bell Biv DeVoe were on the same bill. The date falls in early summer, when Auckland evenings stay light late and the city fills up for the festive season.'
 faq:
   - q: When is the Boyz II Men New Zealand Tour?
-    a: The tour runs to four New Zealand dates in December 2026, and Auckland is one of the stops.
+    a: It was set for one date, Tuesday, December 1, 2026, at Spark Arena in Auckland. No other New Zealand city was on the tour.
   - q: Who is in Boyz II Men now?
     a: 'The group tours as a trio: Nathan Morris, Wanya Morris and Shawn Stockman. Founding member Michael McCary left in the early 2000s.'
   - q: What songs are Boyz II Men known for?
-    a: They are best known for "End of the Road", "I'll Make Love to You", "On Bended Knee", "One Sweet Day" with Mariah Carey, and "Motownphilly". No setlist for these New Zealand dates is given here.
+    a: They are best known for "End of the Road", "I'll Make Love to You", "On Bended Knee", "One Sweet Day" with Mariah Carey, and "Motownphilly". No setlist for the Auckland date is given here.
   - q: What is Auckland like in December?
     a: It is early summer, with sunset around 8:30pm and weather that can change quickly. It is also peak season, so hotels in the CBD, Parnell and Ponsonby fill up.
   - q: How do people get home after a concert in Auckland?
     a: Many use Auckland Transport trains and buses with an AT HOP card, or walk a few blocks away from the venue before calling a rideshare to avoid the post-show queues.
 aiGenerated: true
-draft: true
+draft: false
 eventOrganizer:
   name: MG Live, Frontier Touring and Arena Touring
   url: https://www.frontiertouring.com
-heldReason: past-event
 eventVerifiedOn: '2026-12-23'
+eventVenue: Spark Arena
+updatedDate: '2026-12-24'
 ---
-## Four nights of Philly harmony
+## One night of Philly harmony
 
-Four New Zealand dates. That is the shape of the Boyz II Men New Zealand Tour, which takes place in December 2026, with Auckland as the country's biggest stop.
+New Zealand had one date. The Boyz II Men New Zealand Tour was set for **Tuesday, December 1, 2026**, at Spark Arena in Auckland, with Salt-N-Pepa and Bell Biv DeVoe opening. The Australian dates came next, including Sydney on December 4.
 
 The group formed in Philadelphia in the mid-1980s and signed to Motown. Their 1991 debut, *Cooleyhighharmony*, made four-part a cappella swells a chart sound. Since Michael McCary's departure in the early 2000s, they have toured as a trio: Nathan Morris, Wanya Morris and Shawn Stockman.
 
@@ -67,7 +68,7 @@ The catalogue is the draw. Boyz II Men hold some of the longest runs at No. 1 in
 - "Motownphilly", the uptempo debut single
 - "It's So Hard to Say Goodbye to Yesterday"
 
-No setlist for these dates appears here, so treat this as the songs the group is known for, not a promise. Audiences at their shows tend to skew towards people who bought these songs on cassette. A crowd that knows every harmony part tends to sing along loudly at the big ballads.
+No setlist for this date appears here, so treat this as the songs the group is known for, not a promise. Audiences at their shows tend to skew towards people who bought these songs on cassette. A crowd that knows every harmony part tends to sing along loudly at the big ballads.
 
 ## Auckland in December
 

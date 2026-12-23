@@ -21,10 +21,12 @@ gallery: []
 tags:
   - barcelona
   - event
-quickAnswer: The Cursa dels Nassos 10K takes place in Barcelona on December 31, 2026, a New Year's Eve road race through the city's streets named after the Catalan folk figure "the man with the noses". The 10K starts at 17:15, and the organiser publishes the route and registration links on the race's official site. Many runners treat it as a costume party with a finish line, then head off to eat grapes at midnight.
+quickAnswer: The Cursa dels Nassos 10K takes place in Barcelona on December 31, 2026, a New Year's Eve road race through the city's streets named after the Catalan folk figure "the man with the noses". The 10K starts at 17:15. On December 18 the organiser had only 500 of 14,500 bibs left, and by December 24 the registration page had gone from the official site. Many runners treat it as a costume party with a finish line, then head off to eat grapes at midnight.
 faq:
   - q: When is the Cursa dels Nassos 2026?
     a: It takes place on Thursday, December 31, 2026, New Year's Eve. The 10K starts at 17:15, and the route map is on the race's official site.
+  - q: Can I still enter the 2026 race?
+    a: Probably not. On December 18 the organiser said only 500 of 14,500 bibs were left, and by December 24 the registration page had gone from the official site. Spectators can still line the course.
   - q: Where does the race start and how do I get there?
     a: The 2026 10K starts on Carrer Selva de Mar. Recent editions have been held in Sant Martí, around the Fòrum and Diagonal Mar at the eastern end of Avinguda Diagonal. Metro L4 to El Maresme | Fòrum or the T4 tram are the usual ways in, because roads near the course close. The exact course for this edition is on the official race site.
   - q: Why is it called the Race of the Noses?
@@ -35,12 +37,11 @@ faq:
     a: Most runners rest, then go out for a late dinner and eat the twelve grapes at midnight. Barcelona traditionally hosts a big public countdown below Montjuïc's Palau Nacional. Poblenou's Rambla is close to the finish area for a post-race drink.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
 eventOrganizer:
   name: Barcelona City Council (in collaboration with La Sansi / Sportlife)
-  url: https://cursadenassos.barcelona
-eventOffers:
-  url: https://cursadenassos.barcelona/ca/gestio-dinscripcions/inscripcions
+  url: https://cursadenassos.barcelona/en
+updatedDate: '2026-12-24'
 ---
 
 ## The man with one nose left
@@ -55,7 +56,9 @@ That is why the start line has so many fake noses on it. Plastic, foam and paint
 
 The 2026 edition takes place on Thursday, December 31, 2026. It is a 10K road race on closed city streets. For thousands of Barcelona runners it is the last workout of the year and a social date in its own right.
 
-The 10K starts at 17:15 on Carrer Selva de Mar. An international elite 5K goes first, with the opening start at 16:10 on Avinguda d'Icària. The organiser publishes the route map and registration on the race's official site. There is still time after the finish for dinner and midnight.
+The 10K starts at 17:15 on Carrer Selva de Mar. An international elite 5K goes first, with the opening start at 16:10 on Avinguda d'Icària. The organiser publishes the route map on the race's official site. There is still time after the finish for dinner and midnight.
+
+Places are almost certainly gone. On December 18 the organiser said only 500 of the 14,500 bibs were left, a record field, and by December 24 the registration page had disappeared from the official site.
 
 December in Barcelona is usually mild and dry by northern European standards. Mornings and late afternoons can still be cool near the sea. Runners commonly wear an old layer to the start and drop it before the gun.
 
@@ -82,7 +85,7 @@ Trains on L4 fill with runners in costume heading the same way. Locals usually r
 Getting through the start smoothly follows a simple pattern.
 
 - **Registration is online only.** Entry goes through the official race site. Bibs are personal, and swapping one with a friend is against race rules.
-- **Bib pick-up** usually happens in the days before the race at a location named by the organiser. The runner's pack generally includes a timing chip on or attached to the bib.
+- **Bib pick-up** is at the Runner's Expo in Escola Grèvol, Carrer de Provençals 9. It opens from 15:00 to 19:00 on Monday, December 28 and from 10:00 to 19:00 on December 29 and 30. Go in the time slot you booked, with your registration receipt and ID. The runner's pack generally includes a timing chip on or attached to the bib.
 - **Start pens** are ordered by expected finishing time. Runners stand in the pen that matches their bib, which keeps walkers and costumed groups from boxing in the fast runners.
 - **Costumes are welcome.** The usual etiquette is to keep large props and wide outfits toward the back so they don't trip anyone.
 - **Language:** announcements are mostly in Catalan and Spanish. *Sortida* means start and *arribada* means finish. *Avituallament* is the water station.

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: united-states
-srcHash: de5a3e99c2a7
+srcHash: 839661f5afb5
 title: アメリカ旅行の基本情報:ビザ・交通機関ほか
 description: アメリカ渡航前に知っておきたい情報――最新のビザ・入国条件、移動手段、お金のこと、ベストシーズン、緊急連絡先を公式情報源とともにまとめました。
 ---

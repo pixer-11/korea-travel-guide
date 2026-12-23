@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import HeadlineText from './HeadlineText.astro';
 import { siteHref } from '../lib/urls.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Flag from './Flag.astro';
@@ -13,6 +14,7 @@ import { eligibleCountries, monthComfort } from '../lib/when-to-go.mjs';
 import { carrierLine } from '../lib/esim-regions.mjs';
 import countryFactsData from '../../data/country-facts.json';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { localizeEvent } from '../i18n/events';
 import { klookCityDest } from '../lib/klookCities';
 import { tiqetsCityUrl } from '../lib/tiqets-link.mjs';
@@ -22,6 +24,8 @@ import { esimCountries } from '../lib/esim-paths.mjs';
 import { pickOgPhoto, heroWidth } from '../lib/ogPhoto.mjs';
 import { clip } from '../lib/clip.mjs';
 import { eventSchemaName } from '../lib/eventName';
+import { fmtEventRange, isWholeYear, monthOnly } from '../lib/eventDates.mjs';
+import { eventGroupOf } from '../lib/eventGroups.mjs';
 import { shortPlaceLabel } from '../lib/placeLabel.mjs';
 import { thumbOr } from '../lib/wall';
 import { tileSize, regionCoverUrl } from '../lib/repImage';
@@ -175,9 +179,10 @@ const comfortYear = hasWtg ? (monthComfort(facts?.climate) ?? []) : [];
 // one behind six long runs. The build day decides, like the rest of the hub.
 const buildDayIso = buildToday().toISOString().slice(0, 10);
 const startIso = (p: any) => new Date(p.data.eventStartDate).toISOString().slice(0, 10);
-const nextEvent = posts
+const ahead = posts
   .filter((p) => p.data.category === 'event' && p.data.eventStartDate && startIso(p) >= buildDayIso)
-  .sort((a, b) => new Date(a.data.eventStartDate).getTime() - new Date(b.data.eventStartDate).getTime())[0] ?? null;
+  .sort((a, b) => new Date(a.data.eventStartDate).getTime() - new Date(b.data.eventStartDate).getTime());
+const nextEvent = ahead.find((p) => !monthOnly(p)) ?? ahead[0] ?? null;
 const esimCarriers = carrierLine(esimCountries().find((c: any) => c.slug === country.slug)?.facts?.carriers).split(' · ').filter(Boolean).slice(0, 3).join(' · ');
 const entryTags = h('cellEntryValue').split(/\s*[·・]\s*/).filter(Boolean);
 const cells: Cell[] = [];
@@ -285,7 +290,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
         <span aria-current="page">{countryLabel}</span>
       </nav>
       <p class="eyebrow dh-eyebrow"><Flag code={country.iso2} size="1.4em" class="flag-ico" /> {t('dest.eyebrow')}</p>
-      <h1>{h('h1', { country: countryLabel })}</h1>
+      <h1><HeadlineText text={h('h1', { country: countryLabel })} lang={lang} /></h1>
       {posts.length > 0 && (
         <p class="dh-dek">{t('dest.hubMeta').replace('{n}', nf.format(posts.length))}</p>
       )}
@@ -320,7 +325,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
               </span>
             )}
             {c.key === 'events' && nextEvent ? (
-              <span class="dh-cell-sub dh-cell-next">{h('cellEventsNext', { name: eventName(nextEvent) })} · {badgeMonth(new Date(nextEvent.data.eventStartDate))} {badgeDay(new Date(nextEvent.data.eventStartDate))}</span>
+              <span class="dh-cell-sub dh-cell-next">{h('cellEventsNext', { name: eventName(nextEvent) })} · {fmtEventRange(nextEvent.data.eventStartDate, null, locale, monthOnly(nextEvent))}</span>
             ) : c.key === 'esim' && esimCarriers ? (
               <span class="dh-cell-sub">{esimCarriers}</span>
             ) : (
@@ -388,7 +393,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
           {/* Up from the foot of the page, after the choice of city: it was 6.6 of
               8.5 phone screens down (2026-12-22). */}
           <div class="book-cta">
-            <span class="book-cta-label">{t('post.planningTrip').replace('{region}', countryLabel)}</span>
+            <span class="book-cta-label">{withArticle(t('post.planningTrip').replace('{region}', countryLabel))}</span>
             <div class="book-cta-btns">
               <a class="book-btn book-btn-primary" href={klookCountry} target="_blank" rel="sponsored noopener"><Emoji name="admission-tickets" /> {t('post.thingsToDo')}</a>
               <a class="book-btn" href={hotelCountry} target="_blank" rel="sponsored noopener"><Emoji name="hotel" /> {t('post.findHotels')}</a>
@@ -410,7 +415,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
             <div class:list={['dh-duo', { 'dh-duo--single': !(countryItineraries.length > 0 && upcomingEvents.length > 0) }]}>
               {countryItineraries.length > 0 && (
                 <div class="dh-itin">
-                  <h2>{t('itin.forCountry').replace('{country}', countryLabel)}</h2>
+                  <h2>{withArticle(t('itin.forCountry').replace('{country}', countryLabel))}</h2>
                   <ul class="dh-itin-list">
                     {countryItineraries.map((it) => (
                       <li>
@@ -427,23 +432,25 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
               {upcomingEvents.length > 0 && (
                 <div class="dh-events">
                   <div class="dh-events-head">
-                    <h2>{t('dest.whatsOn').replace('{country}', countryLabel)}</h2>
+                    <h2>{withArticle(t('dest.whatsOn').replace('{country}', countryLabel))}</h2>
                     <a href={eventsHref} class="rule-link">{h('all')}</a>
                   </div>
                   <ul class="dh-event-list">
                     {upcomingEvents.map((post) => {
-                      const start = post.data.eventStartDate ? new Date(post.data.eventStartDate) : null;
+                      const { eventStartDate: from, eventEndDate: to } = post.data;
+                      const mo = monthOnly(post); // known only by its month: no day in the badge
+                      const start = from && !(mo && isWholeYear(from, to)) ? new Date(from) : null;
                       return (
                         <li data-ev-end={post.data.eventEndDate ? new Date(post.data.eventEndDate).toISOString().slice(0, 10) : undefined}>
                           <a href={card.href(post.id)}>
                             {start ? (
-                              <span class="dh-date"><span>{badgeMonth(start)}</span><strong>{badgeDay(start)}</strong></span>
+                              <span class="dh-date">{!mo && <span>{badgeMonth(start)}</span>}<strong>{mo ? badgeMonth(start) : badgeDay(start)}</strong></span>
                             ) : (
                               <span class="dh-date dh-date--none" aria-hidden="true"><Emoji name="admission-tickets" /></span>
                             )}
                             <span class="dh-event-name">{eventName(post)}</span>
                             {/* "NOV 3" beside an event that is still on reads as over */}
-                            <span class="dh-event-city">{start && start.getTime() <= Date.now() && <b class="dh-event-now">{t('ev.nowOn')}</b>}{localizePlace(post.data.region, lang)}</span>
+                            <span class="dh-event-city">{eventGroupOf(post.data, buildToday(), mo).kind === 'now' && <b class="dh-event-now">{t('ev.nowOn')}</b>}{localizePlace(post.data.region, lang)}</span>
                           </a>
                         </li>
                       );
@@ -485,7 +492,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
 
   <Newsletter
     lang={lang}
-    heading={t('post.planningTrip').replace('{region}', countryLabel)}
+    heading={withArticle(t('post.planningTrip').replace('{region}', countryLabel))}
     dek={t('dest.newsletterDek').replace('{country}', countryLabel)}
   />
 </BaseLayout>

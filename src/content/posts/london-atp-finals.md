@@ -36,7 +36,8 @@ faq:
   - q: Can I still visit the old London venue?
     a: Yes. The O2 on the Greenwich Peninsula is right by North Greenwich station on the Jubilee line, and the river boat and the cable car across the Thames also stop there.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
 ---
 ## London hosted it until 2020
 

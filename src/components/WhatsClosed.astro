@@ -1,5 +1,6 @@
 ---
 import { buildToday } from '../lib/buildDay.mjs';
+import HeadlineText from './HeadlineText.astro';
 // "WHAT'S CLOSED ON YOUR DATES" — the date-range question, answered from data we
 // already hold: dated public holidays per country and each venue's ordinary weekly
 // hours. Deliberately one page rather than a country x month grid: indexing has
@@ -124,7 +125,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   {/* A div, not <main>: BaseLayout already wraps every page in <main id="main">. */}
   <div class="wc wrap">
     <p class="wc-badge">{t('tool.kicker')} · {t('wc.noSignup')}</p>
-    <h1>{t('wc.title')}</h1>
+    <h1><HeadlineText text={t('wc.title')} lang={lang} /></h1>
     <p class="wc-dek">{t('wc.dek')}</p>
 
     <form class="wc-form" id="wc-form">
@@ -358,7 +359,7 @@ const payload = JSON.stringify({ island, S, locale, postBase, maxDays: MAX_GRID_
   #wc-results :global(.wcv-plan li::before) {
     content: '✓'; position: absolute; left: 0.85rem; top: 0.72rem; font-weight: 800; color: #b9cf98;
   }
-  #wc-results :global(.wcv-plan li strong) { color: #fff; }
+  #wc-results :global(.wcv-plan li strong) { display: block; color: #fff; }
 
   @media (max-width: 52rem) {
     #wc-results :global(.wcv-pair) { grid-template-columns: minmax(0, 1fr); }

@@ -95,7 +95,7 @@ const labels = JSON.stringify({
         .sort((a, b) => (over(a) ? 1 : 0) - (over(b) ? 1 : 0) || scope(a) - scope(b) || starts(a) - starts(b) || rankOf(a) - rankOf(b) || a.t.length - b.t.length)
         .slice(0, 8);
       if (!hits.length) {
-        panel.innerHTML = `<div class="search-empty">${esc(labels.empty || 'No matches — try a country or city.')}</div>`;
+        panel.innerHTML = `<div class="search-empty">${esc(labels.empty || 'No matches. Try a country or city.')}</div>`;
       } else {
         panel.innerHTML = hits
           .map((i) => `<a href="${esc(i.u)}" role="option" data-k="${esc(over(i) ? 'Ended' : i.k)}"${over(i) ? ' class="is-ended"' : ''}><span class="sr-kind">${esc(over(i) && labels.ended ? labels.ended : (labels[i.k] || i.k))}</span><span class="sr-t">${esc(i.t)}</span><span class="sr-s">${esc(i.s)}</span></a>`)

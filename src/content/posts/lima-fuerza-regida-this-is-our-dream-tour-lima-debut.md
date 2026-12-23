@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: false
 eventVenue: Multiespacio Costa 21
 eventOffers:
-  url: https://teleticket.com.pe/musica
+  url: https://www.teleticket.com.pe/campaign/fuerza-regida
 eventPerformer:
   name: Fuerza Regida
   kind: group

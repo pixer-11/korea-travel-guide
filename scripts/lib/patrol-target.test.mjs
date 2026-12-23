@@ -39,6 +39,7 @@ const cases = [
   ['generic-topic 격리도 아님', { draft: true, heroUrl: HERO, heldReason: 'generic-topic' }, false],
   ['duplicate(중복 이벤트 비공개)도 아님 — 사진은 멀쩡, 재공개 금지', { draft: true, heroUrl: HERO, heldReason: 'duplicate' }, false],
   ['past-event(지난 회차를 예정으로 낸 글)도 아님 — 재공개 금지', { draft: true, heroUrl: HERO, heldReason: 'past-event' }, false],
+  ['unconfirmed-date(날짜를 못 찾은 행사)도 아님 — 사진이 좋아져도 날짜는 모른다', { draft: true, heroUrl: HERO, heldReason: 'unconfirmed-date' }, false],
   ['cancelled(주최측 취소)도 아님 — 재공개 금지', { draft: true, heroUrl: HERO, heldReason: 'cancelled' }, false],
   // 2026-09-16 22:17 사진 순찰이 평점 3.9 로 내린 글에 더 나은 히어로를 찾아주고 6시간 만에 다시 공개했다.
   ['below-rating-floor(평점 기준 미달)도 아님 — 사진이 좋아져도 평점은 그대로다', { draft: true, heroUrl: HERO, heldReason: 'below-rating-floor' }, false],

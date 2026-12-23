@@ -1,13 +1,15 @@
 ---
 lang: es
 slug: barcelona-cursa-dels-nassos-10k
-srcHash: '4138faa9d991'
+srcHash: 2bb8d6940ce1
 title: 'Cursa dels Nassos 10K: fechas, inscripción y lugar (Barcelona)'
 description: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices».'
-quickAnswer: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices». La salida de los 10 kilómetros es a las 17:15, y la organización publica el recorrido y los enlaces de inscripción en la web oficial de la prueba. Para muchos corredores es una fiesta de disfraces con línea de meta, y después se marchan a comer las uvas a medianoche.'
+quickAnswer: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices». La salida de los 10 kilómetros es a las 17:15. El 18 de diciembre, la organización solo tenía 500 de los 14.500 dorsales, y el 24 de diciembre la página de inscripción ya no estaba en la web oficial. Para muchos corredores es una fiesta de disfraces con línea de meta, y después se marchan a comer las uvas a medianoche.'
 faq:
   - q: ¿Cuándo es la Cursa dels Nassos 2026?
     a: La fecha es el jueves 31 de diciembre de 2026, día de Nochevieja. La salida de los 10 kilómetros es a las 17:15, y el mapa del recorrido figura en la web oficial de la carrera.
+  - q: ¿Todavía es posible inscribirse en la edición de 2026?
+    a: Probablemente no. El 18 de diciembre, la organización informó de que solo quedaban 500 de los 14.500 dorsales, y el 24 de diciembre la página de inscripción ya no estaba en la web oficial. Animar desde el recorrido sigue siendo libre.
   - q: ¿Dónde está la salida y cómo se llega?
     a: En 2026, los 10 kilómetros salen de la calle Selva de Mar (Carrer Selva de Mar). Las últimas ediciones se han disputado en Sant Martí, en torno al Fòrum y Diagonal Mar, en el extremo oriental de la Avinguda Diagonal. Como se cierran las calles cercanas al recorrido, lo habitual es llegar en la L4 del metro hasta El Maresme | Fòrum o en el tranvía T4. El recorrido exacto de esta edición está en la web oficial de la prueba.
   - q: ¿Por qué se llama la Carrera de las Narices?
@@ -30,7 +32,9 @@ Por eso abundan tanto las narices postizas en la línea de salida. Las hay de pl
 
 La fecha de la edición de 2026 es el jueves 31 de diciembre de 2026. Se trata de una carrera de 10 kilómetros por calles de la ciudad cerradas al tráfico. Para miles de corredores barceloneses supone el último entrenamiento del año y, además, una cita social por derecho propio.
 
-Los 10 kilómetros salen a las 17:15 de la calle Selva de Mar (Carrer Selva de Mar). Antes se corre un 5K internacional de élite, con la primera salida a las 16:10 en la Avinguda d'Icària. La organización publica en la web oficial de la prueba el mapa del recorrido y la inscripción. Después de la carrera aún queda tiempo para la cena y las campanadas.
+Los 10 kilómetros salen a las 17:15 de la calle Selva de Mar (Carrer Selva de Mar). Antes se corre un 5K internacional de élite, con la primera salida a las 16:10 en la Avinguda d'Icària. La organización publica el mapa del recorrido en la web oficial de la prueba. Después de la carrera aún queda tiempo para la cena y las campanadas.
+
+Es casi seguro que ya no quedan plazas. El 18 de diciembre, la organización informó de que solo quedaban 500 de los 14.500 dorsales, una cifra récord, y el 24 de diciembre la página de inscripción había desaparecido de la web oficial.
 
 Para lo que se estila en el norte de Europa, el diciembre barcelonés suele ser templado y seco. Aun así, cerca del mar las mañanas y los atardeceres pueden resultar frescos. Es habitual que los corredores lleguen a la salida con una prenda vieja de abrigo y se desprendan de ella antes del pistoletazo.
 
@@ -57,7 +61,7 @@ Los trenes de la L4 se llenan de corredores disfrazados que van en la misma dire
 Para que la salida transcurra sin contratiempos basta con seguir unas pautas sencillas.
 
 - **La inscripción solo se hace por internet.** Se tramita a través de la web oficial de la carrera. Los dorsales son personales y el reglamento prohíbe cedérselo a un amigo.
-- **La recogida de dorsales** suele hacerse en los días previos a la prueba, en el lugar que indica la organización. La bolsa del corredor incluye por lo general un chip de cronometraje integrado en el dorsal o sujeto a él.
+- **La recogida de dorsales** es en la Runner's Expo, en la Escola Grèvol (Carrer de Provençals, 9). Abre el lunes 28 de diciembre de 15:00 a 19:00, y los días 29 y 30 de 10:00 a 19:00. Hay que ir en la franja horaria reservada, con el resguardo de inscripción y el documento de identidad. La bolsa del corredor incluye por lo general un chip de cronometraje integrado en el dorsal o sujeto a él.
 - **Los cajones de salida** se ordenan según el tiempo previsto de llegada. Cada corredor se coloca en el que corresponde a su dorsal, y así se evita que quienes caminan o los grupos disfrazados encierren a los más rápidos.
 - **Los disfraces son bienvenidos.** Por cortesía, los accesorios grandes y los atuendos voluminosos suelen ir hacia el final del pelotón, para no hacer tropezar a nadie.
 - **Idioma:** los avisos se dan sobre todo en catalán y castellano. *Sortida* significa salida y *arribada*, llegada. El puesto de agua es el *avituallament*.

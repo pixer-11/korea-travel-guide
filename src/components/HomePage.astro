@@ -2,7 +2,7 @@
 import TypesetPlate from './TypesetPlate.astro';
 import { getCollection } from 'astro:content';
 import { busynessDayGroups, dayGroupText } from '../lib/busyness.mjs';
-import { headlineWords } from '../lib/word-breaks.mjs';
+import HeadlineText from './HeadlineText.astro';
 import { pickFeatured } from '../lib/featuredItineraries.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from './PostCard.astro';
@@ -13,10 +13,12 @@ import Search from './Search.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { homeT } from '../i18n/home-strings';
 import { eventShortName } from '../lib/eventShortName.mjs';
+import { fmtEventRange, monthOnly } from '../lib/eventDates.mjs';
 import { editorHasTraveled, EDITOR_VISITED } from '../lib/editorVisited';
-import { localizePlace, localizeVenueOrTitle } from '../i18n/places';
+import { localizePlace, localizeVenueOrTitle, whereLabel } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { loadCardTranslations, cardHelpers } from '../i18n/cards';
-import { pickRepHeroUrl, tileSize } from '../lib/repImage';
+import { placeCoverUrl, tileSize } from '../lib/repImage';
 import { wallFor } from '../lib/wall';
 import { COUNTRY_TIME } from '../lib/countryTime';
 import { buildToday } from '../lib/buildDay.mjs';
@@ -35,7 +37,6 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const H = homeT(lang);
-const h1Words = headlineWords(H('h1'), lang);
 // Localized card titles/descriptions (from postI18n) so the homepage shows
 // translated post titles, not the English source — matches the region/country hubs.
 const tr = await loadCardTranslations(lang);
@@ -113,11 +114,14 @@ const countryOf = (p: any) => p.data.country ?? 'South Korea';
 const countFor = (name: string) => posts.filter((p) => countryOf(p) === name).length;
 const countries = countriesData.countries.map((c) => ({ ...c, count: countFor(c.name) }));
 const live = countries.filter((c) => c.count > 0);
-const repImage = (name: string) => tileSize(pickRepHeroUrl(posts.filter((p) => countryOf(p) === name)));
-// A country card's 64px photo: the best-known non-event place in that country
-// that already has a 640px wall thumbnail, so a 64px slot never pulls a 960px
-// remote original; falls back to the hub's representative image.
+const coverOf = (name: string) => placeCoverUrl('country', name, posts.filter((p) => countryOf(p) === name), posts);
+const repImage = (name: string) => tileSize(coverOf(name));
+// A country card's 64px photo: the same cover as every other country card. If
+// that one has no 640px wall thumbnail yet, the best-known place that does, so a
+// 64px slot never pulls a 960px remote original.
 const repThumb = (name: string) => {
+  const cover = wallFor(coverOf(name));
+  if (cover) return cover;
   const best = posts
     .filter((p) => countryOf(p) === name && p.data.category !== 'event' && p.data.heroImage?.url && wallFor(p.data.heroImage.url))
     .sort((a, b) => (b.data.place?.userRatingsTotal ?? 0) - (a.data.place?.userRatingsTotal ?? 0))[0];
@@ -141,7 +145,7 @@ const wallTiles = roundRobinByCountry(shuffle(wallPool), 14).map((p) => ({
   img: wallFor(p.data.heroImage!.url),
   href: card.href(p.id, true),
   name: localizeVenueOrTitle(p.data.place?.name, card.title(p.id, p.data.title), lang),
-  where: `${localizePlace(p.data.region, lang)} · ${localizePlace(countryOf(p), lang)}`,
+  where: whereLabel(p.data.region, countryOf(p), lang),
 }));
 const wallRow1 = wallTiles.slice(0, 7);
 const wallRow2 = wallTiles.slice(7, 14);
@@ -252,6 +256,7 @@ const holRange = (b: any) => `${holFmt.format(new Date(`${b.start}T12:00:00Z`))}
 const monthKeyOf = (d: Date) => `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`;
 const PICKS = 3;
 const monthlyDemand = demandBySlug(performanceLog as any, lang, 4);
+const guidesBy = posts.reduce((m, p) => m.set(p.data.region ?? '', (m.get(p.data.region ?? '') ?? 0) + 1), new Map<string, number>());
 function picksFor(anchor: Date, n = PICKS * 2) {
   const pool = posts.filter((p) => {
     if (p.data.category !== 'event' || !p.data.eventStartDate) return false;
@@ -264,9 +269,9 @@ function picksFor(anchor: Date, n = PICKS * 2) {
     return sameMonth || s <= anchor; // starts this month, or already running
   });
   const byRegion = new Map<string, any>();
-  // Dated events before season-long runs, then what this language's readers
-  // opened most, then nearest start (lib/monthly-picks-order.mjs, 2026-12-13).
-  for (const p of orderMonthlyPool(pool, { anchorMs: anchor.getTime(), demand: monthlyDemand })) {
+  // Dated events a reader can still reach, then what this language's readers
+  // opened most (lib/monthly-picks-order.mjs, 2026-12-13 and 12-24).
+  for (const p of orderMonthlyPool(pool, { anchorMs: anchor.getTime(), demand: monthlyDemand, guides: guidesBy })) {
     if (!byRegion.has(p.data.region)) byRegion.set(p.data.region, p);
     if (byRegion.size >= n) break;
   }
@@ -278,7 +283,7 @@ const monthFmt = new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long
 const monthSets = [today, prevMonth, nextMonth].map((d, i) => ({ key: monthKeyOf(d), label: monthFmt.format(d), m: d.getUTCMonth() + 1, picks: picksFor(d), current: i === 0 }));
 const monthlyPicks = monthSets[0].picks.slice(0, PICKS);
 const evEndOf = (p: any) => new Date((p.data.eventEndDate ?? p.data.eventStartDate) as any).toISOString().slice(0, 10);
-const guidesIn = (region: string) => posts.filter((p) => p.data.region === region).length;
+const guidesIn = (region: string) => guidesBy.get(region) ?? 0;
 const goodMonthFor = (country: string, m: number) => {
   const c = pickCountries.find((x) => x.en === country);
   return !!c?.bands && bandOf(c, m) === 'g';
@@ -290,12 +295,7 @@ const eventCardName = (p: any) => {
   const tt = card.title(p.id, p.data.title);
   return lang === 'en' || tt === p.data.title ? eventShortName(p.data.title, 'en') : eventShortName(tt, lang);
 };
-const fmtEventDates = (p: any) => {
-  const f = new Intl.DateTimeFormat(locale, { month: 'short', day: 'numeric', timeZone: 'UTC' });
-  const s = new Date(p.data.eventStartDate as any);
-  const e = new Date((p.data.eventEndDate ?? p.data.eventStartDate) as any);
-  return s.getTime() === e.getTime() ? f.format(s) : `${f.format(s)} – ${f.format(e)}`;
-};
+const fmtEventDates = (p: any) => fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale, monthOnly(p));
 
 // ── Crowd demo: ONE real venue's measured hours, rotating weekly ────────────
 const crowdDemoPool = posts
@@ -422,8 +422,8 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     <div class="cover-scrim"></div>
     <div class="cover-inner wrap hv3-inner">
       <div class="hv3-copy">
-        <h1 class:list={[{ 'h1-words': h1Words }]}>{h1Words ? h1Words.map((w: string) => <>{w}<wbr /></>) : H('h1')}</h1>
-        <p class="cover-dek hv3-tag">{H('tag', { c: live.length, n: posts.length.toLocaleString(locale) })}</p>
+        <h1><HeadlineText text={H('h1')} lang={lang} phrases /></h1>
+        <p class="cover-dek hv3-tag">{H('tag', { c: live.length, n: posts.length.toLocaleString(locale) }).split(/(?<=[·・]) /).map((s, i) => <>{i ? ' ' : ''}<span class="h1-phrase">{s}</span></>)}</p>
         {/* The site's only search box — the header has none (Codex, 10-04). */}
         <Search placeholder={t('home.searchPlaceholder')} />
         <p class="hv3-hint">{H('wallHint')} →</p>
@@ -567,10 +567,10 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
               <span class="kicker gold">{fmtEventDates(p)}</span>
               <h3>{eventCardName(p)}</h3>
               <p class="story-meta">
-                {localizePlace(p.data.region, lang)} · {localizePlace(countryOf(p), lang)} · {guidesIn(p.data.region) === 1 ? H('guideOne') : t('home.monthly.guides').replace('{n}', String(guidesIn(p.data.region)))}
+                {whereLabel(p.data.region, countryOf(p), lang)} · {guidesIn(p.data.region) === 1 ? H('guideOne') : t('home.monthly.guides').replace('{n}', String(guidesIn(p.data.region)))}
               </p>
               {editorHasTraveled(p.data.country, p.data.region) && (
-                <p class="story-meta editor-traveled">{t('home.monthly.visited')}</p>
+                <p class="story-meta editor-traveled">{withArticle(t('home.monthly.visited').replace('{country}', localizePlace(countryOf(p), lang)))}</p>
               )}
             </a>
           )))}
@@ -625,7 +625,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
               <div class="crowd-copy">
                 <p class="kicker">{t('home.crowd.kicker')}</p>
                 <h2>{t('home.crowd.title')}</h2>
-                <p class="ess-dek">{t('home.crowd.dek').replace('{n}', String(busynessCount))}</p>
+                <p class="ess-dek">{t('home.crowd.dek').replace('{n}', busynessCount.toLocaleString(locale))}</p>
                 <a class="btn btn-primary" href={P('/tools/best-time/')}>{t('home.crowd.cta')}</a>
               </div>
               {crowdDemo && (
@@ -974,6 +974,11 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-inner { pointer-events: none; display: grid; grid-template-columns: minmax(0, 560px); gap: 1.1rem; padding-top: 3.2rem; }
   .hv3-inner > * { pointer-events: auto; }
   .hv3-copy h1 { margin-top: 0; }
+  /* Three lines at reading size, one phrase to a line, so the search box and the
+     finder below it are on the first screen (it was four lines at 5rem). */
+  html:is([lang^='en'], [lang^='es']) .hv3-copy h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; max-width: none; }
+  /* "Vayas donde vayas," is the longest phrase of the five languages. */
+  html[lang^='es'] .hv3-copy h1 { font-size: clamp(1.9rem, 4.6vw, 3.55rem); }
   .hv3-tag { font-weight: 600; margin: 0; }
   .hv3-hint { margin: 0.4rem 0 0; font-size: 0.82rem; color: rgba(250,245,236,0.78); text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
 
@@ -1046,10 +1051,12 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   @media (min-width: 1100px) { .hv3-stats-in { flex-wrap: nowrap; } .hv3-stats dl { flex: 1 1 0; flex-wrap: nowrap; } .hv3-stats a { flex: none; max-width: 18ch; } }
 
   .hv3-hol { background: #fbe3d7; }
-  .hv3-hol-in { display: flex; align-items: center; gap: 0.8rem 1.4rem; flex-wrap: wrap; padding-block: 0.9rem; }
+  .hv3-hol-in { display: flex; align-items: center; gap: 0.8rem 1rem; flex-wrap: wrap; padding-block: 0.9rem; }
+  /* The button keeps its place at the end of the row; long dates wrap among themselves. */
+  @media (min-width: 60rem) { .hv3-hol-in { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; } }
   .hv3-hol-title { margin: 0; font-weight: 800; display: flex; gap: 0.4rem; align-items: center; }
-  .hv3-hol ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; flex: 1 1 auto; }
-  .hv3-hol li { background: rgba(255,255,255,0.7); border-radius: var(--r-pill); padding: 0.3rem 0.8rem; font-size: 0.84rem; color: #3b2a20; }
+  .hv3-hol ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; flex: 1 1 auto; }
+  .hv3-hol li { background: rgba(255,255,255,0.7); border-radius: var(--r-pill); padding: 0.3rem 0.65rem; font-size: 0.84rem; color: #3b2a20; }
   .hv3-hol li span { color: #6c5546; }
   .hv3-hol li em { font-style: normal; font-weight: 700; margin-left: 0.25rem; }
   .hv3-hol li em.now { color: #fff; background: var(--cta); padding: 0.05rem 0.45rem; border-radius: var(--r-pill); font-size: 0.8125rem; }

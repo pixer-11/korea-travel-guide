@@ -1,4 +1,5 @@
 import type { Lang } from './ui';
+import { withArticle } from './country-article.mjs';
 
 // Strings for the /essentials hub redesign (2026-09-30, owner's "필수정보 허브
 // 개선안"). Kept out of ui.ts for the same reason as events-strings.ts;
@@ -151,10 +152,10 @@ export const ESS_HUB_STRINGS = {
   },
   zh: {
     seoTitle: '各国旅行须知：签证、交通、钱和紧急电话一览',
-    badge: '{n} 个国家 · 已对照官方来源',
+    badge: '{n} 个国家和地区 · 已对照官方来源',
     h1a: '从签证到紧急电话，', h1b: '出发前一次看齐',
-    dek: '入境规定、交通卡、怎么付钱、最佳季节和紧急联系方式。选个国家，先看要点。',
-    searchPh: '要去哪个国家？例如：{ex}', searchLabel: '查找国家', quick: '快速前往',
+    dek: '入境规定、交通卡、怎么付钱、最佳季节和紧急联系方式。选个目的地，先看要点。',
+    searchPh: '要去哪里？例如：{ex}', searchLabel: '查找国家/地区', quick: '快速前往',
     reviewed: '最近一次对照官方来源 · {date}', reviewedSub: '对照各国政府和旅游局资料，每篇指南都注明出处',
     panelKicker: '30 秒要点 · 来自各国指南', panelTitle: '去{c}之前',
     cellEntry: '入境', cellMoney: '钱', cellPlug: '电压与插头', cellEmergency: '紧急', cellTime: '时差', cellTransit: '当地交通',
@@ -162,25 +163,25 @@ export const ESS_HUB_STRINGS = {
     disclaimer: '要点只为帮助理解，规定经常变化。预订前请再到各国官方网站确认。',
     byPassport: '取决于护照国籍',
     ctaEsim: '{c} eSIM 指南', ctaAll: '查看{c}全部须知 →',
-    topicsTitle: '按主题比较', topicsSub: '一个主题，{n} 个国家并排', answers: '回答这些问题',
+    topicsTitle: '按主题比较', topicsSub: '一个主题，{n} 个国家和地区并排', answers: '回答这些问题',
     qVisa: '要不要签证，要提前申请什么', qTransport: '从机场怎么进市区', qLuggage: '退房后行李寄存在哪',
     qMoney: '要换多少现金', qSeason: '什么时候人少又便宜', qEmergency: '紧急时该打给谁',
-    countriesTitle: '各国旅行须知', countriesSub: '{n} 个国家 · 按地区', countN: '{n} 个国家',
+    countriesTitle: '各地旅行须知', countriesSub: '{n} 个国家和地区 · 按大洲', countN: '{n} 个',
     rAsia: '亚洲', rEurope: '欧洲', rMeca: '中东与中亚', rAmOc: '美洲与大洋洲', rAfrica: '非洲',
     toolsKicker: '搭配使用的工具',
     tClosed: '我的日期哪里关门', tClosedDek: '用日历看节假日和固定休息日', tWhen: '什么时候去', tWhenDek: '逐月天气比较',
     tEsim: 'eSIM 指南', tEsimDek: '各国 eSIM 怎么选', tChecklist: '免费清单', tChecklistDek: '从出发前三个月到抵达当天',
-    faqTitle: '常见问题', faqDek: '出发前最容易搞混的几件事。各国不同的部分，在每个国家的页面里有详细说明。',
+    faqTitle: '常见问题', faqDek: '出发前最容易搞混的几件事。各地不同的部分，在每个目的地的页面里有详细说明。',
     faq1q: '哪里可以免签？',
-    faq1a: '取决于你的护照国籍：同一个国家对不同国籍给的免签天数不同，有些地方即使不需要签证也要在出发前申请电子许可（例如美国 ESTA、澳大利亚 ETA）。请在每个国家页面的签证与入境卡片中确认。',
+    faq1a: '取决于你的护照国籍：同一个目的地对不同国籍给的免签天数不同，有些地方即使不需要签证也要在出发前申请电子许可（例如美国 ESTA、澳大利亚 ETA）。请在各目的地页面的签证与入境卡片中确认。',
     faq2q: '护照有效期要剩多久？',
-    faq2a: '各国不同。许多国家要求在入境或停留结束后仍有 6 个月以上有效期，申根国家要求在计划离境日之后至少还有 3 个月。有些国家还要求空白签证页。请在每个国家页面确认。',
+    faq2a: '各国不同。许多国家要求在入境或停留结束后仍有 6 个月以上有效期，申根国家要求在计划离境日之后至少还有 3 个月。有些国家还要求空白签证页。请在各目的地页面确认。',
     faq3q: '要换多少现金？',
-    faq3a: '很多国家几乎处处可以刷卡，不必全部换成现金。准备好第一天的交通和餐费即可，其余用境外手续费低的卡支付通常更划算。现金用得多的国家，会在该国页面的「钱」一节里写明。',
+    faq3a: '很多国家几乎处处可以刷卡，不必全部换成现金。准备好第一天的交通和餐费即可，其余用境外手续费低的卡支付通常更划算。现金用得多的地方，会在对应页面的「钱」一节里写明。',
     faq4q: 'eSIM、随身 Wi-Fi 还是漫游？',
     faq4a: 'eSIM 落地即可联网，也不用归还，但手机必须支持 eSIM。随身 Wi-Fi 适合多人共用，但要随身携带、充电并归还。漫游设置最简单，但通常最贵。',
     faq5q: '在国外急需帮助怎么办？',
-    faq5a: '先拨打当地紧急电话（每个国家页面的「紧急」部分都有）。护照遗失、被捕或发生事故时，可以向本国大使馆或领事馆求助。',
+    faq5a: '先拨打当地紧急电话（各目的地页面的「紧急」部分都有）。护照遗失、被捕或发生事故时，可以向本国大使馆或领事馆求助。',
     nlHeading: '出发前需要的，只发这些', nlDek: '每周一篇真正实用的旅行指南。订阅即可免费获得可打印的旅行准备清单。',
   },
 };
@@ -193,6 +194,6 @@ export function essHubStrings(lang: Lang) {
   return (key: EssHubKey, vars: Record<string, string | number> = {}): string => {
     let s = table[key] ?? ESS_HUB_STRINGS.en[key];
     for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
-    return s;
+    return withArticle(s);
   };
 }

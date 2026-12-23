@@ -39,7 +39,8 @@ faq:
   - q: What is the weather like in Hue in early December?
     a: Early December falls at the end of central Vietnam's rainy season. Expect cool, often overcast days and frequent heavy rain, so visitors usually bring a rain jacket.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
 ---
 
 ## Not Hong Kong: a Vietnam International Series

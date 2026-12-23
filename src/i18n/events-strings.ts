@@ -1,4 +1,5 @@
 import type { Lang } from './ui';
+import { withArticle } from './country-article.mjs';
 
 // Strings for the events hubs redesign (2026-09-24): filter chips, the "on now"
 // progress cards and the month rows. Kept out of ui.ts on purpose — parallel
@@ -9,7 +10,7 @@ import type { Lang } from './ui';
 // Placeholders: {n} a count, {c} a country count, {p} a percentage.
 export const EVENTS_STRINGS = {
   en: {
-    statLine: '{c} countries · concerts, sports, festivals — {n} events',
+    statLine: '{n} events in {c} countries · concerts, sports, festivals',
     subscribe: 'Subscribe in your calendar',
     filterLabel: 'Filter events by type',
     countriesLabel: 'Events by country',
@@ -69,7 +70,7 @@ export const EVENTS_STRINGS = {
     otherDek: 'Every country has its own events page.',
   },
   ko: {
-    statLine: '{c}개국 · 콘서트·스포츠·축제 — 이벤트 {n}건',
+    statLine: '{c}개국 이벤트 {n}건 · 콘서트·스포츠·축제',
     subscribe: '내 캘린더에서 구독하기',
     filterLabel: '이벤트 종류로 거르기',
     countriesLabel: '나라별 이벤트',
@@ -129,7 +130,7 @@ export const EVENTS_STRINGS = {
     otherDek: '나라마다 이벤트 페이지가 따로 있습니다.',
   },
   ja: {
-    statLine: '{c}か国 · コンサート・スポーツ・お祭り — イベント{n}件',
+    statLine: '{c}か国のイベント{n}件 · コンサート・スポーツ・お祭り',
     subscribe: 'カレンダーで購読する',
     filterLabel: 'イベントの種類で絞り込む',
     countriesLabel: '国別のイベント',
@@ -189,7 +190,7 @@ export const EVENTS_STRINGS = {
     otherDek: '国ごとにイベントページがあります。',
   },
   es: {
-    statLine: '{c} países · conciertos, deportes y festivales — {n} eventos',
+    statLine: '{n} eventos en {c} países · conciertos, deportes y festivales',
     subscribe: 'Suscríbete en tu calendario',
     filterLabel: 'Filtrar eventos por tipo',
     countriesLabel: 'Eventos por país',
@@ -249,10 +250,10 @@ export const EVENTS_STRINGS = {
     otherDek: 'Cada país tiene su propia página de eventos.',
   },
   zh: {
-    statLine: '{c} 个国家 · 音乐会、体育、节庆 — 共 {n} 场活动',
+    statLine: '{c} 个国家和地区的 {n} 场活动 · 音乐会、体育、节庆',
     subscribe: '在日历中订阅',
     filterLabel: '按类型筛选活动',
-    countriesLabel: '按国家查看活动',
+    countriesLabel: '按国家/地区查看活动',
     catAll: '全部',
     catConcerts: '音乐会',
     catSports: '体育',
@@ -270,7 +271,7 @@ export const EVENTS_STRINGS = {
     seoTitle: '{y} 海外节庆、演唱会与体育赛事日程',
     h1a: '跟着演唱会、节庆和赛事',
     h1b: '定下你的旅行日期',
-    dek: '{c} 个国家共 {n} 场活动。每场活动都可以继续查看交通方式和附近住宿。',
+    dek: '{c} 个国家和地区共 {n} 场活动。每场活动都可以继续查看交通方式和附近住宿。',
     statNow: '进行中',
     statWeek: '7 天内开始',
     statToday: '今天结束',
@@ -291,8 +292,8 @@ export const EVENTS_STRINGS = {
     flightTitle: '日期定了，先比较机票',
     flightDek: '按活动日期查看机票价格。',
     flightCta: '比较机票',
-    byCountryTitle: '按国家查看',
-    byCountryDek: '每个国家都有自己的活动页面。目的地定了就从这里开始。',
+    byCountryTitle: '按国家/地区查看',
+    byCountryDek: '每个目的地都有自己的活动页面。定了去哪里，就从这里开始。',
     againTitle: '错过了？这些活动每年都有',
     againDek: '今年已结束的年度活动。今年的日期可以作为明年的参考。',
     againWhen: '今年 {date} · 每年举办',
@@ -305,8 +306,8 @@ export const EVENTS_STRINGS = {
     countryH1b: '定下你的旅行日期',
     countryDek: '{country}共有 {n} 场即将举行的活动。每场活动都可以继续查看交通方式和附近住宿。',
     countryDekNone: '{country}目前没有即将举行的活动。下方是往期活动，每场都附有交通方式和住宿信息。',
-    otherTitle: '其他国家的活动',
-    otherDek: '每个国家都有自己的活动页面。',
+    otherTitle: '其他目的地的活动',
+    otherDek: '每个目的地都有自己的活动页面。',
   },
 };
 
@@ -318,6 +319,6 @@ export function evStrings(lang: Lang) {
   return (key: EventsStringKey, vars: Record<string, string | number> = {}): string => {
     let s = table[key] ?? EVENTS_STRINGS.en[key];
     for (const [k, v] of Object.entries(vars)) s = s.split(`{${k}}`).join(String(v));
-    return s;
+    return withArticle(s);
   };
 }

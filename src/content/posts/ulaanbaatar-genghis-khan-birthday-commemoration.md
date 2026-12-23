@@ -38,7 +38,8 @@ faq:
   - q: What else is near Sukhbaatar Square?
     a: The State Academic Theatre of Opera and Ballet is on the east side of the square. Choijin Lama Temple Museum is a few minutes south, and the Zanabazar Museum of Fine Arts is a short walk west. Gandan Monastery is about two kilometres west.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
 ---
 ## Where the city stands in front of its founder
 

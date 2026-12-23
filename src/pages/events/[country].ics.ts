@@ -3,6 +3,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { isEventPast, eventSortValue } from '../../lib/eventStatus';
 import { eventSchemaName } from '../../lib/eventName';
+import { monthOnly } from '../../lib/eventDates.mjs';
 import { buildIcs, type IcsEvent } from '../../lib/ics';
 import { SITE } from '../../siteConfig';
 import countriesData from '../../../data/countries.json';
@@ -32,7 +33,8 @@ export const GET: APIRoute = async ({ site, props }) => {
   const { countryName, posts } = props as { countryName: string; posts: any[] };
 
   const upcoming = posts
-    .filter((p) => !isEventPast(p.data, today) && p.data.eventStartDate)
+    // A calendar entry needs a day: an event known only by its month is not in the feed.
+    .filter((p) => !isEventPast(p.data, today) && p.data.eventStartDate && !monthOnly(p))
     .sort((a, b) => eventSortValue(a.data, today) - eventSortValue(b.data, today));
 
   const events: IcsEvent[] = upcoming.map((p) => {

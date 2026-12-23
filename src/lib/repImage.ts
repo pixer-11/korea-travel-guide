@@ -12,7 +12,15 @@ const CAT_RANK: Record<string, number> = {
   restaurant: 3, // food close-ups — last resort
 };
 
-type HeroPost = { data: { category: string; heroImage?: { url?: string } } };
+type HeroPost = {
+  id?: string;
+  data: {
+    category: string;
+    title?: string;
+    heroImage?: { url?: string; license?: string };
+    place?: { name?: string; userRatingsTotal?: number };
+  };
+};
 
 export function pickRepHeroUrl(posts: HeroPost[]): string {
   const withHero = posts.filter(
@@ -43,6 +51,7 @@ export function pickRepHeroUrl(posts: HeroPost[]): string {
 // readFileSync, not a JSON import: this file is checked as plain TS (no Vite),
 // where a .json import needs resolveJsonModule and failed astro check.
 import { readFileSync } from 'node:fs';
+import { isCaptiveAnimalVenue } from './dest-hub.mjs';
 const regionCovers: Record<string, { url?: string }> = (() => {
   try { return JSON.parse(readFileSync(new URL('../../data/region-covers.json', import.meta.url), 'utf8')); }
   catch { return {}; }
@@ -68,11 +77,17 @@ const isPanorama = (url: string): boolean => {
 };
 
 function pickRank(withHero: HeroPost[]): string {
-  // Stable sort by category rank — ties keep the caller's order (usually newest
-  // first). Panoramas sort after everything with a tile-friendly shape.
+  // Category first, then the best-known place: the sight most people have
+  // reviewed is the one a reader recognises. Ties used to go to the NEWEST
+  // guide, so on 2026-12-24 Japan was a netted greenhouse, Singapore a hedge in
+  // front of a museum and Barcelona a white office block. Panoramas, stock,
+  // zoos and places of remembrance come after everything else.
   const rank = (p: HeroPost) =>
-    (CAT_RANK[p.data.category] ?? 5) + (isPanorama(p.data.heroImage?.url ?? '') ? 10 : 0);
-  withHero.sort((a, b) => rank(a) - rank(b));
+    (CAT_RANK[p.data.category] ?? 5)
+    + (isPanorama(p.data.heroImage?.url ?? '') || p.data.heroImage?.license === 'unsplash' ? 10 : 0)
+    + (isCaptiveAnimalVenue(p) || SOMBRE.test(nameOf(p)) ? 5 : 0);
+  const known = (p: HeroPost) => p.data.place?.userRatingsTotal ?? 0;
+  withHero.sort((a, b) => rank(a) - rank(b) || known(b) - known(a));
   // Returns the RAW stored URL. For one day this returned tileSize(url), and
   // two callers — DestinationHub and RegionsIndex — hashed the return value to
   // derive their /wall/ thumbnail name. Hashing the transformed string produced
@@ -80,6 +95,24 @@ function pickRank(withHero: HeroPost[]): string {
   // went dark. A picker must not transform; the consumer that wants a
   // thumbnail calls tileSize() itself, exactly once.
   return withHero[0].data.heroImage!.url!;
+}
+
+// The cover of a country or city card, picked by eye for the places readers see
+// first (data/place-covers.json, 2026-12-24): a famous sight can still have a
+// dull photo (Vancouver's Stanley Park is a road sign), and no number knows it.
+// A pin is a slug, so the card follows that guide's own checked hero; a pin
+// whose guide is gone falls back to the ranking above.
+type Pins = Record<string, string>;
+const placeCovers: { country: Pins; city: Pins } = (() => {
+  try { return JSON.parse(readFileSync(new URL('../../data/place-covers.json', import.meta.url), 'utf8')); }
+  catch { return { country: {}, city: {} }; }
+})();
+
+/** @param own the place's own guides; @param all every public guide (a pin may live in a district: Burj Khalifa for Dubai). */
+export function placeCoverUrl(kind: 'country' | 'city', name: string, own: HeroPost[], all: HeroPost[] = own): string {
+  const slug = placeCovers[kind]?.[name];
+  const url = slug ? all.find((p) => p.id === slug)?.data.heroImage?.url : '';
+  return url && !url.includes('placeholder') ? url : pickRepHeroUrl(own);
 }
 
 /**
@@ -100,12 +133,13 @@ function pickRank(withHero: HeroPost[]): string {
 // Memorial and Kolkata's Victoria Memorial, which are a country's landmarks
 // (Codex, 10-04); India Gate and Fremantle Prison stay for the same reason.
 // Calibrated against every sight in the guides with such a word in its name.
+const nameOf = (p: HeroPost) => `${p.data.place?.name ?? ''} ${p.data.title ?? ''}`;
 const SOMBRE = /genocide|war remnants|war memorial|killing fields|massacre|concentration camp|holocaust|atomic bomb|peace memorial|hellfire pass|jallianwala|tuol sleng|prison history|ground zero|september 11|9\/11/i;
 
-export function repHeroPool(posts: (HeroPost & { data: { title?: string; place?: { name?: string } } })[], n = 8): string[] {
+export function repHeroPool(posts: HeroPost[], n = 8): string[] {
   const usable = posts.filter(
     (p) =>
-      !SOMBRE.test(`${p.data.place?.name ?? ''} ${p.data.title ?? ''}`) &&
+      !SOMBRE.test(nameOf(p)) &&
       p.data.category !== 'event' &&
       p.data.heroImage?.url &&
       !p.data.heroImage.url.includes('placeholder') &&

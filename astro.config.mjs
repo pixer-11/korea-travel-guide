@@ -152,9 +152,10 @@ export function thinMonthPageSlugs() {
 
     // Same frontmatter-scanning convention as noindexSlugs() above (a config
     // file has no `astro:content` collection to read from), but the DTO shape
-    // whenToGo() needs: category/draft/country/eventStartDate/eventRecurring
-    // (when-to-go.mjs:81-94), not the event-post fields noindexSlugs() reads.
-    /** @type {{ data: { category: string, draft: boolean, country: string | undefined, eventStartDate: string | undefined, eventRecurring: boolean } }[]} */
+    // whenToGo() needs: category/draft/country, the title, the event's dates and
+    // eventRecurring. Not answered stays undefined, as the page reads it: the title
+    // then decides (lib/eventRecurrence).
+    /** @type {{ data: { category: string, title: string, draft: boolean, country: string | undefined, eventStartDate: string | undefined, eventEndDate: string | undefined, eventRecurring?: boolean } }[]} */
     const posts = [];
     const dir = join(__dirname, 'src/content/posts');
     for (const f of readdirSync(dir)) {
@@ -170,10 +171,12 @@ export function thinMonthPageSlugs() {
       posts.push({
         data: {
           category: val('category'),
+          title: val('title'),
           draft: val('draft') === 'true',
           country: val('country') || undefined,
           eventStartDate: val('eventStartDate') || undefined,
-          eventRecurring: stored === 'true',
+          eventEndDate: val('eventEndDate') || undefined,
+          ...(stored === 'true' || stored === 'false' ? { eventRecurring: stored === 'true' } : {}),
         },
       });
     }
@@ -188,7 +191,7 @@ export function thinMonthPageSlugs() {
         // `// @ts-check`. This file does, so the options object is cast
         // rather than reshaping the shared pure function's inferred type for
         // every caller.
-        const data = whenToGo(country, month, /** @type {any} */ ({ countryFacts, events: eventsData, posts }));
+        const data = whenToGo(country, month, /** @type {any} */ ({ countryFacts, events: eventsData, posts, now: Date.parse(`${BUILD_DAY}T12:00:00Z`) }));
         if (!data) continue;
         if (!isIndexableMonthPage(monthPageSignals(data))) {
           out.add(`/tools/when-to-go/${countrySlug}/${monthSlug(month)}`);
@@ -263,6 +266,7 @@ function hubLastmod() {
         country: val('country'),
         category: val('category'),
         eventStartDate: val('eventStartDate'),
+        eventEndDate: val('eventEndDate'),
       })) bump(path, date);
     }
   } catch { /* a partial checkout just means no hub dates */ }
@@ -524,6 +528,19 @@ export function regionRedirects() {
     // days, so the 08-07 rankings rule has nothing to decide with; the data
     // being right decides it instead.
     ['dubai-marina-marina-walk', 'dubai-marina-dubai-marina-walk'],
+    // Eight event pairs found by eye and then by sweep on 2026-12-24. In each the
+    // held copy had a fact wrong: the city (the WTA Finals were in Indian Wells,
+    // the ATP Finals in Turin), the days (Las Vegas ran November 19-21, Zamna
+    // November 20-22, Chinggis Khaan's birthday fell on November 10 by the lunar
+    // calendar, the ice festival copy carried 2025's dates) or the name (Hue).
+    ['paris-wta-finals', 'indian-wells-wta-finals'],
+    ['london-atp-finals', 'turin-nitto-atp-finals'],
+    ['las-vegas-f1-las-vegas-grand-prix', 'las-vegas-formula-1-las-vegas-grand-prix'],
+    ['austin-f1-united-states-grand-prix', 'austin-formula-1-united-states-grand-prix'],
+    ['sharm-el-sheikh-zamna-sharm-el-sheikh-2026', 'sharm-el-sheikh-zamna-south-sinai-khoroum-valley'],
+    ['ulaanbaatar-genghis-khan-birthday-commemoration', 'ulaanbaatar-genghis-khan-s-birthday'],
+    ['khatgal-blue-pearl-ice-festival', 'khatgal-khovsgol-ice-festival-blue-pearl-ice-festival'],
+    ['hue-hong-kong-open-badminton-note-vietnam-international-series', 'hue-felet-vietnam-international-series-2026-badminton'],
     // The four QUARANTINED twins, found the same day by the check that now
     // refuses to release one (scripts/lib/live-twin.mjs). Each was a second
     // write-up of a venue the site already covered, held for an unrelated
@@ -848,10 +865,12 @@ function sitemapSplitIntegration() {
 import rehypeMidCta from './src/lib/rehype-mid-cta.mjs';
 import rehypeLocalizeLinks from './src/lib/rehype-localize-links.mjs';
 import rehypeCjkQuotes from './src/lib/rehype-cjk-quotes.mjs';
+import remarkCjkEmphasis from './src/lib/remark-cjk-emphasis.mjs';
 
 export default defineConfig({
   site: SITE,
   markdown: {
+    remarkPlugins: [remarkCjkEmphasis],
     rehypePlugins: [rehypeMidCta, rehypeLocalizeLinks, rehypeCjkQuotes],
   },
   integrations: [

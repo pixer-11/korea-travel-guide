@@ -175,6 +175,8 @@ h1, h2, h3, h4 {
   letter-spacing: -0.018em;
   font-optical-sizing: auto;
 }
+/* A headline that wraps splits evenly: "699 places. / Where first?", never one word left alone (2026-12-24). */
+h1, h2 { text-wrap: balance; }
 
 .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: 1.5rem; }
 
@@ -247,6 +249,8 @@ h1, h2, h3, h4 {
   .topbar-langs::-webkit-scrollbar { display: none; }
   .topbar-readin { flex: none; }
   .topbar-lang { min-height: 40px; padding: 0.35rem 0.42rem; font-size: 0.8125rem; white-space: nowrap; flex: none; }
+  /* 360px phones cut the last name in half ("中文"): less air between the names, same words. */
+  @media (max-width: 24rem) { .topbar-readin { margin-right: 0.1rem; } .topbar-lang { padding-inline: 0.26rem; } }
 }
 
 /* ============================================================
@@ -889,6 +893,9 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
 .prose blockquote p { margin: 0; }
 .prose img { border-radius: var(--r-md); }
 .prose em { font-style: italic; }
+/* Hangul, kana and Han have no italics: a slanted one is the browser shearing
+   upright letters. There, weight carries the emphasis (2026-12-24). */
+:is(html[lang^='ko'], html[lang^='ja'], html[lang^='zh']) .prose em { font-style: normal; font-weight: 600; color: var(--ink); }
 
 /* Facts box */
 .fact-box {
@@ -1671,8 +1678,10 @@ html[lang^='zh'] .cover-inner h1 {
 .book-cta-label { font-weight: 650; font-size: 0.98rem; }
 .book-cta-btns { display: flex; gap: 0.55rem; flex-wrap: wrap; }
 .book-cta .tp-disclosure { flex-basis: 100%; margin: 0; }
-/* Chinese headline words (lib/word-breaks.mjs): break only at the <wbr>s. */
+/* HeadlineText.astro: Chinese and Japanese break only at the <wbr>s. */
 .h1-words { word-break: keep-all; overflow-wrap: anywhere; }
+.h1-dot { white-space: nowrap; }
+.h1-phrase { display: inline-block; }
 .sec-monthly .ess-dek { margin: 0.45rem 0 1.3rem; }
 /* Free entry, said beside the ask. The fact lived only in the frontmatter on
    15 event posts; a reader deciding whether to click a ticket link is exactly
@@ -1767,13 +1776,16 @@ html[lang^='ko'] {
      같은 브랜드로 읽힌다. 본문은 Pretendard 유지: 명조는 작은 글씨에서 획이 뭉갠다. */
   --font-display: 'Hahmlet', 'Hahmlet Stand-in', 'Hahmlet Stand-in Apple', 'Pretendard Variable', Pretendard, Georgia, serif;
 }
+/* Yu Gothic, MS Gothic and Hiragino draw ° as wide as a kanji, so every temperature
+   read "8 ° C" on Japanese pages (2026-12-24). That one sign comes from a Latin face. */
+@font-face { font-family: 'Narrow Degree'; src: local('Arial'), local('ArialMT'), local('Roboto'), local('Roboto-Regular'); unicode-range: U+B0; }
 html[lang^='ja'] {
   /* Body text is the reader's own Japanese face (2026-12-22). Noto Sans and
      Serif from Google were 2.5 MB of every page and held a phone on 3G-class
      data for 18 seconds; the system faces are what Japanese and Chinese sites
      use. Headings keep the serif: that is the brand. Meiryo and BIZ UDP before
      system-ui, which on Windows is Yu Gothic UI, thin and narrow. */
-  --font-body: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'BIZ UDPGothic', Meiryo, 'Yu Gothic Medium', system-ui, sans-serif;
+  --font-body: 'Narrow Degree', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'BIZ UDPGothic', Meiryo, 'Yu Gothic Medium', system-ui, sans-serif;
   --font-display: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
 }
 html[lang^='zh'] {

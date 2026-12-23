@@ -10,7 +10,7 @@ eventEndDate: '2027-01-17'
 eventRecurring: true
 eventVenue: Auckland Domain
 eventOffers:
-  url: https://www.runningcalendar.co.nz/calendar/running/marathons/
+  url: https://ymarathon.club/purchase-payments/p/8th-continent
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/2022-06-11_Auckland_Domain.jpg/3840px-2022-06-11_Auckland_Domain.jpg
@@ -33,15 +33,16 @@ faq:
   - q: How do I get to Auckland Domain on race day?
     a: Take the train to Grafton Station or Parnell Station, which both sit at the edge of the park. You can also walk from the CBD in about 20–30 minutes. Parking inside the Domain is limited.
   - q: Where do I enter or find race details?
-    a: The organiser publishes entry links, distances and race-day logistics on its official event site.
+    a: The Y Marathon Club sells entries for the marathon and the half marathon on its own site, ymarathon.club. Late entry closes at midnight on Friday, January 15, 2027.
   - q: What is the weather usually like in Auckland in mid-January?
     a: It's high summer, usually warm and often humid, with strong sun. Runners and spectators typically bring sun protection and extra fluids.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
 eventOrganizer:
   name: The Y Marathon Club (Auckland YMCA Marathon Club Inc)
   url: https://ymarathon.club/
+updatedDate: '2026-12-24'
 ---
 
 ## Race day on a volcano

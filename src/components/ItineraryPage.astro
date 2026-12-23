@@ -28,6 +28,7 @@ import { formatHourRanges, openHourSetsByDay } from '../lib/hours.mjs';
 import { klookCityDest } from '../lib/klookCities';
 import { tiqetsCityUrl } from '../lib/tiqets-link.mjs';
 import { closedDaysOf } from '../lib/itinerary.mjs';
+import { itineraryLead } from '../lib/itinerary-lead.mjs';
 import { calendarExceptions, holidaySet } from '../lib/venue-calendar.mjs';
 import { buildToday } from '../lib/buildDay.mjs';
 import venueCalendars from '../../data/venue-calendars.json';
@@ -401,7 +402,7 @@ const coverImage = mosaic[0]?.src;
           {hasRain && <span class="ith-badge ith-badge--leaf">{u('badgeRain')}</span>}
         </p>
         <h1 class="ith-h1">{titleA}{titleB && <span>{titleB}</span>}</h1>
-        {quickAnswer && <p class="ith-dek">{quickAnswer}</p>}
+        {quickAnswer && <p class="ith-dek">{itineraryLead(quickAnswer, lang)}</p>}
         <div class="ith-stats">
           <div><small>{u('statPlaces')}</small><strong>{u('statN', { n: allStopPosts.length })}</strong></div>
           {dwellHours > 0 && <div><small>{u('statDwell')}</small><strong>{u('statDwellV', { h: dwellHours })}</strong></div>}
@@ -652,7 +653,7 @@ const coverImage = mosaic[0]?.src;
                   (2026-09-10). */}
               <a href={postHref(day.rainPost.id)}>{shortPlaceLabel(postTitleFor(day.rainPost), lang) || postTitleFor(day.rainPost)}</a>
               <span class="itin-rain-closed" data-rain-closed-note hidden> {t('itin.rainAlsoClosed')}</span>
-              {day.rainWhy && <span class="itin-rain-why"> — {day.rainWhy}</span>}
+              {day.rainWhy && <span class="itin-rain-why"> · {day.rainWhy}</span>}
             </p>
           )}
           <div class="itin-day-actions">
@@ -851,7 +852,7 @@ const coverImage = mosaic[0]?.src;
       if (clash && clashText) {
         clash.dataset.state = !has ? '' : hits.length ? 'warn' : 'ok';
         clashText.textContent = !has ? hint
-          : hits.length ? `${(P.clashN || '').replace('{n}', String(hits.length))} — ${hits.join(', ')}. ${P.clashTip || ''}`
+          : hits.length ? `${(P.clashN || '').replace('{n}', String(hits.length))}: ${hits.join(', ')}. ${P.clashTip || ''}`
           : P.clashNone || '';
       }
     };
@@ -1103,6 +1104,11 @@ const coverImage = mosaic[0]?.src;
   @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .ith-h1 span { color: #e8a577; } }
   .ith-dek { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.75; margin: 0 0 1.2rem; }
   .ith-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: .6rem; margin-bottom: .9rem; }
+  /* Three to a row on a phone left the fourth alone and cut "약 15.5시간" in two. */
+  @media (max-width: 559px) {
+    .ith-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ith-stats > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
   .ith-stats > div { padding: .8rem .9rem; border-radius: 18px; background: var(--x-card); border: 1px solid var(--line-soft); display: flex; flex-direction: column; gap: .2rem; }
   .ith-stats small { font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
   .ith-stats strong { font-size: 1.15rem; color: var(--ink); }

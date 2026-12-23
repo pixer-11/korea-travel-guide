@@ -5,6 +5,7 @@
 // downloads cannot disagree. One URL, not a week-by-week grid: indexing has
 // been rationed since 2026-07-25, so new template pages would reach nobody.
 import { buildToday } from '../lib/buildDay.mjs';
+import HeadlineText from './HeadlineText.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { heroOf, TOOL_OG } from '../lib/toolOgPhoto.mjs';
@@ -40,14 +41,19 @@ const fmt = (iso: string, opts: Intl.DateTimeFormatOptions) =>
 // The year only when a range crosses into the next year — "12월 21일 – 2026년
 // 12월 27일" wrapped onto two lines on a phone (2026-09-24 visual check).
 // …but only for THIS year: "2월 8일 – 2월 14일" left the reader guessing
-// which February. Next year's ranges carry the year once, at the end.
+// which February. Next year's ranges carry the year once: at the end, and in
+// front where the year leads ("2027년 2월 8일 – 2월 14일", not "2월 8일 – 2027년 …").
 const thisYear = String(buildToday().getUTCFullYear());
 const fmtRange = (a: string, b: string) => {
-  const md = (x: string) => fmt(x, { month: 'short', day: 'numeric' });
+  // A date never splits: on a phone the line breaks after the dash, not at "Dec / 27".
+  const whole = (x: string) => x.replace(/ /g, '\u00a0');
+  const md = (x: string) => whole(fmt(x, { month: 'short', day: 'numeric' }));
+  const full = (x: string) => whole(fmt(x, { month: 'short', day: 'numeric', year: 'numeric' }));
   if (a.slice(0, 4) === b.slice(0, 4)) {
-    return a.slice(0, 4) === thisYear ? `${md(a)} – ${md(b)}` : `${md(a)} – ${fmt(b, { month: 'short', day: 'numeric', year: 'numeric' })}`;
+    if (a.slice(0, 4) === thisYear) return `${md(a)} – ${md(b)}`;
+    return ['ko', 'ja', 'zh'].includes(lang) ? `${full(a)} – ${md(b)}` : `${md(a)} – ${full(b)}`;
   }
-  return `${fmt(a, { month: 'short', day: 'numeric', year: 'numeric' })} – ${fmt(b, { month: 'short', day: 'numeric', year: 'numeric' })}`;
+  return `${full(a)} – ${full(b)}`;
 };
 const label = (c: string, h: any) => holidayLabel(c, h.localName, h.name, lang);
 const uniqueLabels = (c: string, hs: any[]) => [...new Set(hs.map((h) => label(c, h)))].join(', ');
@@ -75,7 +81,7 @@ const jsonLd = {
 <BaseLayout image={heroOf(posts, TOOL_OG.holidayOverlap)} title={t('ho.title')} description={t('ho.dek')} lang={lang} localized={true} jsonLd={jsonLd}>
   <div class="ho wrap">
     <p class="kicker gold">{t('tool.kicker')}</p>
-    <h1>{t('ho.title')}</h1>
+    <h1><HeadlineText text={t('ho.title')} lang={lang} /></h1>
     <p class="ho-dek">{t('ho.dek')}</p>
 
     <section class="ho-section">

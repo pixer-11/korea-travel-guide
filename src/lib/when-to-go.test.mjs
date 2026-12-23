@@ -8,7 +8,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { monthComfort, bestMonth, monthRuns } from './when-to-go.mjs';
+import { monthComfort, bestMonth, monthRuns, yearPlace, whenToGo } from './when-to-go.mjs';
 
 const FACTS = JSON.parse(readFileSync('data/country-facts.json', 'utf8'));
 const countries = FACTS.countries ?? FACTS;
@@ -256,4 +256,71 @@ test('연휴는 다음 회차만: 지난 해와 다음 해가 섞이지 않는�
   assert.deepEqual(dates('2026-02-20T12:00:00Z'), ['2027-02-06', '2027-02-07', '2027-02-08', '2027-02-09']);
   // 그 달이 지났으면 내년 그 달.
   assert.deepEqual(dates('2026-03-01T12:00:00Z'), ['2027-02-06', '2027-02-07', '2027-02-08', '2027-02-09']);
+});
+
+test('달의 순위는 가까운 끝에서 센다: "11번째로 더운 달"은 "두 번째로 추운 달"', () => {
+  const at = (his, rains, m) => yearPlace(whenToGo('X', m, { countryFacts: { X: { climate: his.map((hi, i) => ({ m: i + 1, hi, lo: hi - 8, rain: rains[i] })), holidays: [] } }, posts: [], now: Date.parse('2026-12-24') }));
+  const hi = [8, 9, 13, 17, 20, 23, 26, 25, 22, 16, 11, 7], rain = [20, 25, 49, 52, 130, 50, 120, 53, 47, 61, 51, 58];
+  const heat = (m) => at(hi, rain, m).heat, wet = (m) => at(hi, rain, m).rain;
+  assert.deepEqual(heat(1), ['wtg.coolRank', 2]);
+  assert.deepEqual(heat(12), ['wtg.coolest']);
+  assert.deepEqual(heat(8), ['wtg.heatRank', 2]);
+  assert.deepEqual(wet(5), ['wtg.wettest']);
+  for (let m = 1; m <= 12; m++) for (const [key, n] of Object.values(at(hi, rain, m))) assert.ok(n === undefined || n === 2 || n === 3, `${m}월 ${key} ${n}`);
+  // 네 번째부터는 순위 대신 "다른 달보다 덥다/시원하다"
+  assert.deepEqual([heat(9), heat(5), heat(3), heat(11), heat(4)], [['wtg.warmer'], ['wtg.warmer'], ['wtg.cooler'], ['wtg.cooler'], ['wtg.warmer']]);
+  assert.deepEqual([wet(12), wet(9), wet(3)], [['wtg.wetter'], ['wtg.dryRank', 3], ['wtg.drier']]);
+  // 두 달이 똑같으면 "가장"이라고 하지 않고, 비가 0%인 달에 순위를 매기지 않는다
+  assert.deepEqual(at([8, ...hi.slice(1, 11), 8], rain, 1).heat, ['wtg.coolTie']);
+  assert.deepEqual(at([...hi.slice(0, 6), 26, 26, ...hi.slice(8)], rain, 8).heat, ['wtg.hotTie']);
+  const dry = [0, 0.2, 1, 40, 60, 80, 90, 90, 50, 20, 3, 0.1];
+  assert.deepEqual(at(hi, dry, 7).rain, ['wtg.wetTie']);
+  // 10mm도 안 오는 달은 "가장 건조한 달" 여섯 개가 아니라 "비가 거의 없다"
+  for (const m of [1, 2, 3, 11, 12]) assert.deepEqual(at([18, 19, 23, 27, 30, 33, 36, 35, 32, 26, 21, 17], dry, m).rain, ['wtg.noRain'], `${m}월`);
+  assert.deepEqual(at([0, 3, ...hi.slice(2)], dry, 1).rain, ['wtg.noRainSnow'], '영하인 달');
+});
+test('같은 값이 여럿이면 다 함께 "두 번째"가 되지 않고, 고른 해에는 순위를 매기지 않는다', () => {
+  const at = (his, rains, m) => yearPlace(whenToGo('X', m, { countryFacts: { X: { climate: his.map((hi, i) => ({ m: i + 1, hi, lo: hi - 8, rain: rains[i] })), holidays: [] } }, posts: [], now: Date.parse('2026-12-24') }));
+  const rain = [20, 25, 49, 52, 130, 50, 120, 53, 47, 61, 51, 58];
+  // 방콕: 33도가 다섯 달
+  const bkk = [32, 33, 34, 36, 35, 34, 33, 33, 33, 33, 32, 31];
+  assert.deepEqual(at(bkk, rain, 7).heat, ['wtg.heatMid']);
+  assert.deepEqual(at(bkk, rain, 1).heat, ['wtg.coolTie'], '두 달이 나란히 두 번째');
+  assert.deepEqual(at(bkk, rain, 4).heat, ['wtg.hottest']);
+  // 싱가포르: 가장 더운 달과 시원한 달이 1도 차이
+  const sin = [30, 31, 32, 32, 32, 32, 31, 31, 31, 31, 31, 30];
+  for (let m = 1; m <= 12; m++) assert.deepEqual(at(sin, rain, m).heat, ['wtg.heatFlat']);
+  // 뉴욕: 비가 일 년 내내 비슷하다
+  const nyc = [92, 81, 109, 104, 101, 115, 117, 116, 109, 111, 91, 111];
+  for (let m = 1; m <= 12; m++) assert.deepEqual(at(bkk, nyc, m).rain, ['wtg.rainEven']);
+  // 문구는 다섯 언어에 다 있다
+  const ui = readFileSync(new URL('../i18n/ui.ts', import.meta.url), 'utf8');
+  for (const k of ['hottest', 'hotTie', 'heatRank', 'warmer', 'heatMid', 'cooler', 'coolRank', 'coolTie', 'coolest', 'heatFlat', 'wettest', 'wetTie', 'rainRank', 'wetter', 'rainMid', 'drier', 'dryRank', 'dryTie', 'driest', 'rainEven', 'noRain', 'noRainSnow']) assert.equal(ui.split(`'wtg.${k}':`).length - 1, 5, k);
+});
+
+// 2026-12-24: 11월에 열려 4월에 끝나는 런던 전시를 1월 페이지는 몰랐고, 안탈리아에서
+// 한 번 열린 COP31은 튀르키예 11월 페이지에 해마다 오는 행사처럼 실렸다.
+test('행사는 하고 있는 달마다 실린다', () => {
+  const post = (id, eventStartDate, eventEndDate, more = {}) => ({ id, data: { category: 'event', draft: false, country: 'X', title: id, eventStartDate, eventEndDate, eventRecurring: false, ...more } });
+  const posts = [
+    post('van-eyck', '2026-11-21', '2027-04-11'),
+    post('new-year-show', '2027-01-07', '2027-01-08'),
+    post('last-week', '2026-12-19', '2026-12-20'),
+    post('over', '2026-12-02', '2026-12-05'),
+    post('sakura-festival', '2026-04-01', '2026-05-06', { eventRecurring: true }),
+    post('2026 UN Climate Change Conference (COP31)', '2026-11-09', '2026-11-20', { eventRecurring: true }),
+    post('only-the-year', '2026-01-01', '2026-12-31', { eventRecurring: true }),
+  ];
+  const climate = Array.from({ length: 12 }, (_, i) => ({ m: i + 1, hi: 10 + i, lo: 0, rain: 50 }));
+  const on = (m, now = '2026-12-24T12:00:00Z') => whenToGo('X', m, { countryFacts: { X: { climate, holidays: [] } }, posts, now: Date.parse(now) }).eventPosts.map((p) => p.id);
+  assert.deepEqual(on(12), ['van-eyck', 'last-week']);
+  assert.deepEqual(on(1), ['van-eyck', 'new-year-show']);
+  for (const m of [2, 3]) assert.deepEqual(on(m), ['van-eyck'], `${m}월`);
+  assert.deepEqual(on(4), ['sakura-festival', 'van-eyck']);
+  assert.deepEqual(on(5), ['sakura-festival']);
+  // 다음 11월에는 끝난 전시도, 도시가 바뀐 총회도 없다
+  for (const m of [6, 7, 8, 9, 10, 11]) assert.deepEqual(on(m), [], `${m}월`);
+  // 같은 해 봄에 지으면 4월 페이지는 지금 하는 축제를 안다
+  assert.deepEqual(on(5, '2026-04-20T12:00:00Z'), ['sakura-festival']);
+  assert.deepEqual(on(11, '2026-10-20T12:00:00Z'), ['2026 UN Climate Change Conference (COP31)', 'van-eyck']);
 });

@@ -6,7 +6,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Flag from './Flag.astro';
 import Newsletter from './Newsletter.astro';
 import { SITE } from '../siteConfig';
-import { pickRepHeroUrl, tileSize } from '../lib/repImage';
+import { placeCoverUrl, tileSize } from '../lib/repImage';
 import countriesData from '../../data/countries.json';
 import { orderedContinents, continentLabel } from '../lib/continents';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
@@ -49,7 +49,7 @@ const countries = countriesData.countries.map((c: any) => {
   const byCity = new Map<string, number>();
   for (const p of own) byCity.set(p.data.region, (byCity.get(p.data.region) ?? 0) + 1);
   const cities = [...byCity].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([r]) => localizePlace(r, lang));
-  const rep = pickRepHeroUrl(own);
+  const rep = placeCoverUrl('country', c.name, own, posts);
   const themes = THEMES.filter((th) => th.re.test(`${c.blurb} ${(c.regions ?? []).join(' ')}`)).map((th) => th.k);
   const name = localizePlace(c.name, lang);
   const blurb = localizeBlurb(c.slug, c.blurb, lang);
@@ -84,8 +84,8 @@ const L = {
     more: [['calendar', '行き先が決まらないなら', '出発月を選ぶと、その時期に行きやすい国がわかります。', 'いつ行く →', '/tools/when-to-go', 'is-green'], ['route', 'そのまま使えるコース', '確認済みのスポットだけで組んだ日別プランです。', 'おすすめ日程 →', '/itinerary', 'is-peach'], ['check', '出発前の準備', 'ビザ、交通、両替、緊急情報を国別にまとめました。', '旅の基本情報 →', '/essentials', '']] },
   es: { nConts: '{n}', countries: 'Países', guides: 'Guías', conts: 'Continentes', nCountries: '{n} países', nGuides: '{n} guías', find: 'Buscar país ↓', byMonth: 'Elegir por mes →', widgetKicker: 'Guías por continente', widgetTotal: '{n} guías', search: 'País, ciudad o palabra (p. ej. playas)', all: 'Todos', themes: 'Por tema', byGuides: 'Más guías', byName: 'A–Z', showing: '{c} países · {g} guías', allIn: 'Todo {x} →', topCities: 'Ciudades con más guías', open: 'Ver guías →', soon: 'Próximamente', empty: 'Ningún país coincide todavía.', reset: 'Quitar filtros', clear: 'Borrar búsqueda',
     more: [['calendar', '¿No sabes adónde ir?', 'Elige un mes y te decimos dónde conviene ir entonces.', 'Cuándo ir →', '/tools/when-to-go', 'is-green'], ['route', 'Rutas para seguir', 'Planes día a día hechos solo con lugares verificados.', 'Itinerarios →', '/itinerary', 'is-peach'], ['check', 'Antes de salir', 'Visados, transporte, dinero y emergencias por país.', 'Lo esencial →', '/essentials', '']] },
-  zh: { nConts: '{n} 个', countries: '国家', guides: '指南', conts: '大洲', nCountries: '{n} 个国家', nGuides: '{n} 篇', find: '查找国家 ↓', byMonth: '按出发月份选 →', widgetKicker: '各大洲指南', widgetTotal: '{n} 篇指南', search: '国家、城市或关键词（如：温泉）', all: '全部', themes: '按主题找', byGuides: '指南最多', byName: '按名称', showing: '{c} 个国家 · {g} 篇指南', allIn: '查看{x}全部 →', topCities: '指南最多的城市', open: '查看指南 →', soon: '即将上线', empty: '还没有符合条件的国家。', reset: '清除筛选', clear: '清除搜索',
-    more: [['calendar', '还没决定去哪？', '选个出发月份，告诉你那时适合去哪些国家。', '何时去 →', '/tools/when-to-go', 'is-green'], ['route', '照着走的路线', '只用核实过的地点排出的逐日行程。', '推荐行程 →', '/itinerary', 'is-peach'], ['check', '出发前准备', '按国家整理的签证、交通、货币和紧急信息。', '旅行必备 →', '/essentials', '']] },
+  zh: { nConts: '{n} 个', countries: '国家和地区', guides: '指南', conts: '大洲', nCountries: '{n} 个国家和地区', nGuides: '{n} 篇', find: '查找目的地 ↓', byMonth: '按出发月份选 →', widgetKicker: '各大洲指南', widgetTotal: '{n} 篇指南', search: '目的地、城市或关键词（如：温泉）', all: '全部', themes: '按主题找', byGuides: '指南最多', byName: '按名称', showing: '{c} 个国家和地区 · {g} 篇指南', allIn: '查看{x}全部 →', topCities: '指南最多的城市', open: '查看指南 →', soon: '即将上线', empty: '还没有符合条件的目的地。', reset: '清除筛选', clear: '清除搜索',
+    more: [['calendar', '还没决定去哪？', '选个出发月份，告诉你那时适合去哪里。', '何时去 →', '/tools/when-to-go', 'is-green'], ['route', '照着走的路线', '只用核实过的地点排出的逐日行程。', '推荐行程 →', '/itinerary', 'is-peach'], ['check', '出发前准备', '按目的地整理的签证、交通、货币和紧急信息。', '旅行必备 →', '/essentials', '']] },
 }[lang];
 const fill = (s: string, m: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(m[k] ?? ''));
 
@@ -142,7 +142,7 @@ const [titleA, titleB] = (() => {
         <h1><span>{titleA}</span>{titleB && <em>{titleB}</em>}</h1>
         <p class="dx-dek">{t('dest.indexDek')}</p>
         <div class="dx-stats">
-          <div><small>{L.countries}</small><b>{fill(L.nCountries, { n: nf.format(live.length) })}</b></div>
+          <div><small>{L.countries}</small><b>{fill(lang === 'zh' ? L.nConts : L.nCountries, { n: nf.format(live.length) })}</b></div>
           <div><small>{L.guides}</small><b>{fill(L.nGuides, { n: nf.format(totalGuides) })}</b></div>
           <div><small>{L.conts}</small><b>{fill(L.nConts, { n: nf.format(liveContinents.length) })}</b></div>
         </div>

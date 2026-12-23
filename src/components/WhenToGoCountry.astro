@@ -1,11 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HeadlineText from './HeadlineText.astro';
 import { siteHref } from '../lib/urls.mjs';
 import PostCard from './PostCard.astro';
 import PlanTrip from './PlanTrip.astro';
 import Newsletter from './Newsletter.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { shortPlaceLabel } from '../lib/placeLabel.mjs';
 import { formatHourRanges } from '../lib/hours.mjs';
 import { quietDayGroups, dayGroupKind, dayGroupText } from '../lib/busyness.mjs';
@@ -41,7 +43,7 @@ const monthShort = (m: number) =>
   new Intl.DateTimeFormat(localeCodes[lang], { month: 'short' }).format(new Date(Date.UTC(2026, m - 1, 1)));
 
 const fill = (key: string, vars: Record<string, string | number> = { country: countryLabel }) =>
-  Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), t(key as any));
+  withArticle(Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), t(key as any) as string));
 
 const toolPath = (m: number) => localizePath(`/tools/when-to-go/${countrySlug}/${monthSlug(m)}`, lang);
 
@@ -162,7 +164,7 @@ const jsonLd = {
         the tool's own colours (owner's note on the 2026-09-11 mock). */}
     <header class="wtg-hero">
       <div class="hero-say">
-        <h1>{fill('wtg.countryTitle')}</h1>
+        <h1><HeadlineText text={fill('wtg.countryTitle')} lang={lang} /></h1>
         <p class="dek">{fill('wtg.countryDek')}</p>
       </div>
       <div class="hero-box">

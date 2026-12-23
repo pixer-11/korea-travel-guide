@@ -62,3 +62,22 @@ export function isRecurringEvent(data) {
   if (typeof data.eventRecurring === 'boolean') return data.eventRecurring;
   return isRecurringEventTitle(data.title);
 }
+
+// Held every year, but in another city each time. "Recurring" is the right answer for
+// COP31 and the wrong promise to make on Türkiye's November page, which listed it under
+// "On in November", or in "These come back every year" (2026-12-24). Read off the 865
+// event guides marked recurring; a stage that returns to its own slope or track stays.
+const MOVES = new RegExp([
+  String.raw`\bcop\s?\d+\b|\bclimate change conference\b|\bconference of the parties\b|\bfrancophonie summit\b`,
+  String.raw`\bolympi(?:ad|cs?)\b|\bworld cup\b|\bsuper ?cup\b|\bgrey cup\b|\bsuper bowl\b|\ball-star game\b|\bnba (?:cup|paris)\b`,
+  String.raw`\b(?:world|european|asian?|african|oceania|pan[- ]american|national)\b[^:]*\bchampionships?\b`,
+  String.raw`\beuro(?:volley|hockey|basket)\b|\bworld surfing games\b|\bnational (?:maritime )?games\b|\bnational finals\b`,
+  String.raw`\bfigure skating final\b|\bglobal championship\b|\bpgl major\b|\binternational championship 20\d\d\b`,
+  String.raw`\b(?:asian|sea|commonwealth|pan[- ]american|european|african|world) (?:(?:youth|para|indoor) )*games\b|\bleague final\b|\blibertadores final\b|\beurovision\b`,
+  String.raw`\bsiggraph\b|\bmiss (?:world|universe)\b|\basia artist awards\b|\biifa\b|\bgolden disc\b|\bk-pop forever\b`,
+  String.raw`\bcopa del rey\b|\bdavis cup:|\btour de france femmes\b|\bvuelta a españa\b`,
+].join('|'), 'i');
+const STAYS = /\b(?:ski|biathlon|snowboard|fencing) world cup\b|\bworld darts\b|\bdp world\b|\bsuperbike\b|\bbol d'or\b|\bmongolian national\b|\bmarathon\b/i;
+
+/** Yearly, and next year in the same place: what a page about a place may promise. */
+export const comesBackHere = (data) => isRecurringEvent(data) && !(MOVES.test(data.title ?? '') && !STAYS.test(data.title ?? ''));

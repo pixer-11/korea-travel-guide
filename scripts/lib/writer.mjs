@@ -11,6 +11,7 @@ import { HOUSE_STYLE } from './prose-style.mjs'; // the house rules every reader
 import { reflow } from '../../src/lib/paragraphs.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE } from '../../src/lib/ended-event-claims.mjs';
 import { upcomingPastTense, endedPresentTense, splitSentences } from './invented-outcomes.mjs';
+import { fixWeekdays } from './weekday-date.mjs';
 
 const MODEL = process.env.WRITER_MODEL || 'claude-opus-5-5';
 
@@ -385,8 +386,11 @@ ${JSON.stringify(facts, null, 2)}`;
   };
 }
 
-/** `pre`: the reply to writerRequest(same args) a batch already fetched, or null to ask now. */
-export async function writeArticle({ apiKey, title, region, country, category, facts, pre = null }) {
+/**
+ * `pre`: the reply to writerRequest(same args) a batch already fetched, or null to ask now.
+ * `dates`: { start, end }, the confirmed ISO days of an event. Never part of the prompt.
+ */
+export async function writeArticle({ apiKey, title, region, country, category, facts, pre = null, dates = null }) {
   const client = new Anthropic({ apiKey: apiKey || process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
 
   const first = writerRequest({ title, region, country, category, facts });
@@ -488,9 +492,17 @@ export async function writeArticle({ apiKey, title, region, country, category, f
   // sentence boundaries, changing not one word. Belt and braces, and the braces
   // are the ones that actually hold.
   const { body } = reflow(out.body ?? '');
+  // The weekday next to a confirmed date is arithmetic, not a question to ask
+  // again (lib/weekday-date fixWeekdays). Done here, before anything is
+  // translated, so one wrong "Thursday" is not five.
+  const day = (s) => {
+    const fixed = category === 'event' && dates?.start ? fixWeekdays(s, dates) : s;
+    if (fixed !== s) console.log('  (event draft had the wrong weekday next to its date - put right from the calendar)');
+    return fixed;
+  };
   return {
-    quickAnswer: out.quickAnswer ?? '',
-    body,
-    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6) : [],
+    quickAnswer: day(out.quickAnswer ?? ''),
+    body: day(body),
+    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, a: day(x.a) } : x)) : [],
   };
 }

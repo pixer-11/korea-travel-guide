@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HeadlineText from './HeadlineText.astro';
 import { siteHref } from '../lib/urls.mjs';
 import PostCard from './PostCard.astro';
 import Hotels from './Hotels.astro';
@@ -77,7 +78,7 @@ const ogPhoto = pickOgPhoto(items);
         <span aria-current="page">{label}</span>
       </nav>
       <p class="eyebrow">{regionLabel} · {label}</p>
-      <h1>{title}</h1>
+      <h1><HeadlineText text={title} lang={lang} /></h1>
       <p class="region-blurb">{dek}</p>
     </div>
   </section>

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: philippines
-srcHash: f5a1c6ef624b
+srcHash: 72621b368e43
 title: 菲律宾旅行须知：签证、交通及更多信息
 description: 出行菲律宾前必读——最新签证与入境政策、市内交通、货币与花费、最佳旅行时间以及紧急电话，附官方信息来源。
 ---

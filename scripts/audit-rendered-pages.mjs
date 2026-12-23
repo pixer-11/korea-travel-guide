@@ -29,6 +29,7 @@
 //   node scripts/audit-rendered-pages.mjs --limit 300  (spot check while iterating)
 import { readdirSync, readFileSync, existsSync } from 'fs';
 import { requireExamined } from './lib/examined.mjs';
+import { strayAsterisks } from './lib/stray-asterisks.mjs';
 
 const NL = String.fromCharCode(10);
 const LIMIT = (() => {
@@ -178,6 +179,12 @@ function check(page, html) {
 
   for (const m of text.matchAll(PLACEHOLDER)) record('PLACEHOLDER', page, m[0]);
 
+  // ---- rule 9: emphasis marks printed as asterisks ----
+  // 267 Korean, Japanese and Chinese article files were showing them on
+  // 2026-12-24; every source file was valid markdown, so nothing but the
+  // built page could say so.
+  for (const s of strayAsterisks(html)) record('STRAY-ASTERISK', page, s);
+
   for (const tag of body.match(TAG('img')) ?? []) {
     const src = attr(tag, 'src');
     if (src === null || src.trim() === '') record('IMG-NO-SRC', page, tag.slice(0, 80));
@@ -244,6 +251,7 @@ const LABEL = {
   'OG-DEFAULT': '사진을 공유하기로 한 허브가 브랜드 기본 카드를 공유하고 있다',
   'PAST-MONTH-HEAD': '예정 이벤트 목록에 이미 지나간 달 제목이 붙어 있다',
   'MAIN-COUNT': '한 페이지에 <main> 이 둘 이상 있다',
+  'STRAY-ASTERISK': '강조 표시(*)가 글자로 그대로 보인다',
   'POST-NO-HERO': '가이드가 사진도 활자 표지도 없이 제목 바로 본문으로 시작한다',
 };
 

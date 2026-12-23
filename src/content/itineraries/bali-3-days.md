@@ -4,7 +4,7 @@ country: Indonesia
 days: 3
 title: '3-Day Bali Itinerary: Temples, Markets, and Highland Gardens'
 description: A 3-day Bali itinerary moving from Seminyak cafés and Denpasar's monuments and markets to Tampaksiring's holy spring temple and the highland gardens near Bedugul.
-quickAnswer: 'This is a 3-day Bali itinerary: day one covers Kabupaten Badung and Kota Denpasar with a café, a monument, and a dinner spot; day two moves through Gianyar Regency and Kota Denpasar with a temple, a street-food lunch, and a market; day three is a Tabanan Regency day with a sea temple, a cultural park, and a botanical garden.'
+quickAnswer: 'This is a 3-day Bali itinerary: day one covers Badung and Denpasar with a café, a monument, and a dinner spot; day two moves through Gianyar Regency and Denpasar with a temple, a street-food lunch, and a market; day three is a Tabanan Regency day with a sea temple, a cultural park, and a botanical garden.'
 pubDate: '2026-09-21T08:10:39.501Z'
 stopsHash: 632dd1735bb9ac2dca9db8e1fc3b24f9eab42f75
 packedAvailable: false
@@ -21,7 +21,7 @@ faq:
     a: Yes, a sarong is recommended for Tirta Empul, though one can be rented on-site if needed.
 itinerary:
   - label: Seminyak brunch to Renon calm to Uluwatu bites
-    intro: Day one starts in the Seminyak-Canggu corridor with a leafy, popular café, then heads inland to Kota Denpasar for a quieter monument and park walk in Renon. The day wraps up back near the coast in Uluwatu with a lively new dinner spot in Bingin.
+    intro: Day one starts in the Seminyak-Canggu corridor with a leafy, popular café, then heads inland to Denpasar for a quieter monument and park walk in Renon. The day wraps up back near the coast in Uluwatu with a lively new dinner spot in Bingin.
     stops:
       - slug: bali-livingstone
         slot: morning
@@ -46,7 +46,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: bali-cure-bali
   - label: Holy springs, street chai, and market floors
-    intro: Day two centers on Gianyar Regency, beginning at a famous purification temple in Tampaksiring before a casual Indian street-food lunch in Peliatan, near Ubud. From there it's a transit ride into Kota Denpasar to browse the many floors of Bali's largest traditional market.
+    intro: Day two centers on Gianyar Regency, beginning at a famous purification temple in Tampaksiring before a casual Indian street-food lunch in Peliatan, near Ubud. From there it's a transit ride into Denpasar to browse the many floors of Bali's largest traditional market.
     stops:
       - slug: bali-pura-tirta-empul
         slot: morning

@@ -1,5 +1,6 @@
 ---
 import { buildToday } from '../lib/buildDay.mjs';
+import HeadlineText from './HeadlineText.astro';
 import { getCollection, render } from 'astro:content';
 import { siteHref } from '../lib/urls.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -7,6 +8,7 @@ import Newsletter from './Newsletter.astro';
 import PlanTrip from './PlanTrip.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { climatePeriod, climateSource } from '../i18n/climateSource';
 import { holidayParts } from '../i18n/holidays';
 import { slugifyRegion } from '../lib/slug';
@@ -251,7 +253,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
           <a href={localizePath('/essentials', lang)}>{t('ess.label')}</a><span aria-hidden="true">·</span>
           <strong>{countryLabel}</strong>
         </nav>
-        <h1>{t('ess.knowBeforeYouGo').replace('{country}', countryLabel)}</h1>
+        <h1><HeadlineText text={t('ess.knowBeforeYouGo').replace('{country}', countryLabel)} lang={lang} /></h1>
         <p class="ess-dek">{t('ess.countryDek')}</p>
         <p class="ess-chips">
           <span class="ess-chip">✓ {t('ess.checkedChip').replace('{date}', reviewed)}</span>
@@ -554,7 +556,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
         {topCities.length > 0 && (
           <section class="ess-sec ess-onward">
             <div class="ess-onward-head">
-              <h2>{t('ess.exploreTitle').replace('{country}', countryLabel)}</h2>
+              <h2>{withArticle(t('ess.exploreTitle').replace('{country}', countryLabel))}</h2>
               {countrySlug && <a href={localizePath(`/destinations/${countrySlug}`, lang)}>{t('ess.allGuides').replace('{country}', countryLabel)} →</a>}
             </div>
             {topCities.length > 0 && (
@@ -597,7 +599,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
 
   <Newsletter
     lang={lang}
-    heading={t('post.planningTrip').replace('{region}', countryLabel)}
+    heading={withArticle(t('post.planningTrip').replace('{region}', countryLabel))}
     dek={t('dest.newsletterDek').replace('{country}', countryLabel)}
   />
 </BaseLayout>

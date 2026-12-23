@@ -37,7 +37,8 @@ faq:
   - q: How do people get to the matches?
     a: Most visitors use the Paris Métro and RER rather than taxis, especially for evening sessions that finish late on dark November nights.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
 ---
 ## Eight players, one week, no easy draws
 

@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-23'
 eventRecurring: false
 eventVenue: Uber Arena
 eventOffers:
-  url: https://www.uber-arena.de/en/events/detail/enhypen-berlin/2027-03-05-1930
+  url: https://www.uber-arena.de/en/events/detail/enhypen-berlin/
 eventPerformer:
   name: ENHYPEN
   kind: group
@@ -42,6 +42,7 @@ faq:
     a: The East Side Gallery murals are directly across the road, the Oberbaum Bridge is at its eastern end, and the bars and restaurants around Simon-Dach-Straße are just north of Warschauer Straße station.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights on the Spree
@@ -54,8 +55,8 @@ Picture the bowl going dark and thousands of lightsticks switching on at once. F
 
 There are two dates to know:
 
-- **Thursday, March 5, 2027:** the original Berlin date
-- **Friday, March 6, 2027:** the extra show, listed in German as a *Zusatzshow*, added because of demand
+- **Friday, March 5, 2027:** the original Berlin date
+- **Saturday, March 6, 2027:** the extra show, listed in German as a *Zusatzshow*, added because of demand
 
 Tickets and event information for both nights are published on the arena's official event page at uber-arena.de. That page is the primary source for seating plans, door times and entry rules. Many fans treat resale listings elsewhere with caution and stick to the official links.
 

@@ -53,6 +53,18 @@ test('미치환 템플릿 변수를 잡는다 — /ko/tools/when-to-go 건', () 
   assert.match(r.out, /RENDERED-PAGE-PLACEHOLDER/);
 });
 
+test('글자로 보이는 강조 표시를 잡고, 별표가 원래 든 제목은 통과시킨다', () => {
+  const root = dist({ 'ko/posts/a/index.html': ok('<div class="article-hero"></div><p>*보나 닛(bona nit)*이나</p>') });
+  const r = run(root);
+  rmSync(root, { recursive: true, force: true });
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /RENDERED-PAGE-STRAY-ASTERISK/);
+  const fine = dist({ 'ko/posts/a/index.html': ok("<div class=\"article-hero\"></div><p>F**kin' Problems</p>") });
+  const g = run(fine);
+  rmSync(fine, { recursive: true, force: true });
+  assert.equal(g.code, 0, g.out);
+});
+
 test('JSON-LD 와 인라인 CSS 의 중괄호로는 터지지 않는다', () => {
   const root = dist({
     'index.html': ok(

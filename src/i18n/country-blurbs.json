@@ -1,9 +1,9 @@
 {
  "south-korea": {
-  "ko": "궁궐과 K-팝, 템플스테이와 야시장, 산과 바다까지 — 다니기 쉽고 촘촘히 연결된 나라.",
-  "ja": "宮殿とK-POP、テンプルステイと夜市、山と海 — 移動しやすく、隅々までつながった国。",
+  "ko": "궁궐과 K-팝, 템플스테이와 야시장, 산과 바다가 다 있고 교통과 인터넷이 편한 나라.",
+  "ja": "宮殿とK-POP、テンプルステイと夜市、山と海。移動もネットも快適で、回りやすい国。",
   "es": "Palacios y K-pop, estancias en templos y mercados nocturnos, montañas y playas: un país fácil de recorrer e hiperconectado.",
-  "zh": "宫殿与K-pop、寺庙寄宿与夜市、山峦与海滩——一个交通便利、高度互联的国度。"
+  "zh": "宫殿与K-pop、寺庙寄宿与夜市、山峦与海滩，交通方便、上网顺畅，是个好逛的国家。"
  },
  "japan": {
   "ko": "네온사인의 도시와 고요한 신사, 신칸센과 온천, 노점부터 스시 카운터까지 세계적 수준의 음식.",
@@ -24,10 +24,10 @@
   "zh": "金色寺庙、海岛沙滩、街头美食盛宴，以及这个小巧实惠的国度里闻名的热情好客。"
  },
  "france": {
-  "ko": "파리 그리고 그 너머 — 포도밭, 리비에라 해변, 알프스 마을, 세계 최고 수준의 음식과 예술.",
-  "ja": "パリ、そしてその先へ — ぶどう畑、リビエラのビーチ、アルプスの村、そして世界最高峰の食と芸術。",
+  "ko": "파리에서 포도밭, 리비에라 해변, 알프스 마을까지. 음식과 예술이 세계 최고 수준인 나라.",
+  "ja": "パリから、ぶどう畑、リビエラのビーチ、アルプスの村まで。食と芸術は世界最高峰。",
   "es": "París y más allá: viñedos, playas de la Riviera, pueblos alpinos y algunas de las mejores comidas y arte del mundo.",
-  "zh": "巴黎及其之外——葡萄园、里维埃拉海滩、阿尔卑斯山村，以及世界顶级的美食与艺术。"
+  "zh": "从巴黎到葡萄园、里维埃拉海滩和阿尔卑斯山村，美食与艺术都是世界顶级。"
  },
  "italy": {
   "ko": "고대 로마와 르네상스의 피렌체, 베네치아의 운하, 해안 절벽, 그리고 지역마다 달라지는 음식 문화.",
@@ -60,10 +60,10 @@
   "zh": "未来感的迪拜天际线、沙漠探险、黄金市场与宏伟清真寺，以及从海湾拔地而起、屡破纪录的高塔。"
  },
  "taiwan": {
-  "ko": "야시장의 먹거리, 온천과 우뚝 솟은 봉우리, 사원 마을과 타이베이의 네온사인 — 친근하고 아담해 다니기 쉬운 곳.",
-  "ja": "夜市のグルメ、温泉とそびえ立つ峰々、寺院の町と台北のネオン — 親しみやすく、コンパクトで巡りやすい。",
+  "ko": "야시장 먹거리와 온천, 높은 산, 사원 마을과 타이베이의 네온이 한 섬에. 아담하고 친절해 다니기 쉬운 곳.",
+  "ja": "夜市のグルメ、温泉と高い山々、寺院の町と台北のネオン。親しみやすくコンパクトで、巡りやすい島。",
   "es": "Festines en mercados nocturnos, aguas termales y picos imponentes, pueblos con templos y el bullicio de neón de Taipéi: acogedor, compacto y fácil de explorar.",
-  "zh": "夜市美食、温泉与巍峨山峰、庙宇小镇与台北的霓虹喧闹——亲切、小巧、易于游览。"
+  "zh": "夜市美食、温泉与高山、庙宇小镇与台北的霓虹，都在一座岛上。亲切、小巧、好走。"
  },
  "indonesia": {
   "ko": "발리의 계단식 논과 해변, 화산 위로 뜨는 일출, 코모도 왕도마뱀, 그리고 사원과 서핑, 정글로 가득한 수천 개의 섬.",
@@ -96,31 +96,31 @@
   "zh": "两大洲交汇的伊斯坦布尔、卡帕多西亚满天的热气球、碧绿海岸与古代遗迹，以及传奇般的集市与美食文化。"
  },
  "singapore": {
-  "ko": "호커센터의 먹거리, 마리나베이의 스카이라인, 무성한 정원, 그리고 말레이·중국·인도·페라나칸 문화가 어우러진 미래도시 국가 — 깨끗하고 안전하며 다니기 편한 곳.",
-  "ja": "ホーカーの美食、マリーナベイのスカイライン、緑豊かな庭園、そしてマレー・中華・インド・プラナカン文化が交わる未来的な都市国家 — 清潔で安全、巡るのも簡単。",
+  "ko": "호커센터 먹거리와 마리나베이 스카이라인, 우거진 정원이 있고 말레이·중국·인도·페라나칸 문화가 한 도시에 모인 나라. 깨끗하고 안전해 다니기 편한 곳.",
+  "ja": "ホーカーの美食、マリーナベイのスカイライン、緑豊かな庭園。マレー・中華・インド・プラナカンの文化が一つの街に集まる都市国家。清潔で安全、巡るのも簡単。",
   "es": "Una ciudad-estado futurista donde se encuentran los festines de puestos de hawker, el horizonte de Marina Bay, jardines exuberantes y una mezcla de culturas malaya, china, india y peranakan: limpia, segura y fácil de recorrer.",
-  "zh": "一个未来感的城市国家，小贩中心的美食、滨海湾的天际线、郁郁葱葱的花园，以及马来、华人、印度与土生华人文化的交融——干净、安全、轻松易游。"
+  "zh": "小贩中心的美食、滨海湾的天际线、郁郁葱葱的花园，马来、华人、印度与土生华人文化在同一座城市相遇。干净、安全、轻松易游。"
  },
  "hong-kong": {
-  "ko": "딤섬 식당, 네온 야시장, 산길이 지척에 있는 고밀도 수직 도시 — 독자적인 입국 규정, 화폐, 자유로운 인터넷을 갖춘 중국의 특별행정구.",
-  "ja": "飲茶の店、ネオン輝く夜市、山道が数分圏内に共存する高密度の垂直都市——独自の入境ルール、通貨、自由なインターネットを持つ中国の特別行政区。",
+  "ko": "딤섬집과 네온 야시장, 산길이 몇 분 거리에 붙어 있는 빽빽한 수직 도시. 중국의 특별행정구지만 입국 규정과 화폐가 따로 있고 인터넷도 자유로운 곳.",
+  "ja": "飲茶の店、ネオン輝く夜市、山道が数分の距離に並ぶ高密度の垂直都市。中国の特別行政区で、入境ルールと通貨は独自、インターネットも自由に使える。",
   "es": "Una ciudad vertical y densa donde salones de dim sum, mercados nocturnos de neón y senderos de montaña quedan a minutos entre sí: una Región Administrativa Especial de China con sus propias normas de entrada, moneda e internet sin censura.",
-  "zh": "高密度的垂直城市，茶楼、霓虹夜市与山径近在咫尺——中国的一个特别行政区，拥有独立的入境规定、货币和不受限的互联网。",
-  "_en": "A dense vertical city where dim sum halls, neon night markets and mountain trails sit minutes apart — a Special Administrative Region of China with its own entry rules, currency and open internet."
+  "zh": "茶楼、霓虹夜市与山径只隔几分钟路程的高密度垂直城市。它是中国的特别行政区，入境规定和货币自成一套，互联网不受限。",
+  "_en": "A dense vertical city where dim sum halls, neon night markets and mountain trails sit minutes apart. It is a Special Administrative Region of China with its own entry rules, currency and open internet."
  },
  "uzbekistan": {
-  "ko": "청록빛 돔과 타일 마드라사의 실크로드 도시들 — 사람에 치이지 않는 사마르칸트, 부하라, 히바.",
-  "ja": "ターコイズ色のドームとタイル装飾のマドラサが並ぶシルクロードの都市群——人混みのないサマルカンド、ブハラ、ヒヴァ。",
+  "ko": "청록빛 돔과 타일 마드라사가 늘어선 실크로드 도시들. 사마르칸트, 부하라, 히바를 붐비지 않게 볼 수 있는 곳.",
+  "ja": "ターコイズ色のドームとタイル装飾のマドラサが並ぶシルクロードの都市。サマルカンド、ブハラ、ヒヴァを人混みなしで巡れる。",
   "es": "Ciudades de la Ruta de la Seda con cúpulas turquesa y madrasas de azulejos: Samarcanda, Bujará y Jiva sin las multitudes.",
-  "zh": "丝路古城，绿松石圆顶与瓷砖经学院交相辉映——撒马尔罕、布哈拉与希瓦，无需人挤人。",
-  "_en": "Silk Road cities of turquoise domes and tiled madrasas — Samarkand, Bukhara and Khiva without the crowds."
+  "zh": "绿松石圆顶与瓷砖经学院林立的丝路古城。在撒马尔罕、布哈拉与希瓦，不用人挤人。",
+  "_en": "Silk Road cities of turquoise domes and tiled madrasas: Samarkand, Bukhara and Khiva without the crowds."
  },
  "cambodia": {
-  "ko": "앙코르의 사원 도시, 메콩강의 강변 마을, 그리고 자신감을 찾아가는 미식 문화까지 — 유적 너머, 캄보디아는 느린 여행에 보답한다.",
-  "ja": "アンコールの寺院都市、メコン川沿いの町並み、そして自信をつけ始めた美食文化 — 遺跡だけじゃない、カンボジアはゆっくり巡るほど魅力が増す。",
+  "ko": "앙코르의 사원 도시와 메콩강 강변 마을, 갈수록 좋아지는 음식. 유적만 보고 떠나기엔 아까운, 천천히 다닐수록 좋은 나라.",
+  "ja": "アンコールの寺院都市、メコン川沿いの町、勢いのある食文化。遺跡だけで終わらせるにはもったいない、ゆっくり巡りたい国。",
   "es": "Las ciudades-templo de Angkor, pueblos ribereños del Mekong y una escena gastronómica que gana confianza: más allá de las ruinas, Camboya premia a quien viaja despacio.",
-  "zh": "吴哥的寺庙之城、湄公河畔的小镇，还有渐入佳境的美食风景——废墟之外，柬埔寨值得你放慢脚步细细品味。",
-  "_en": "Angkor's temple cities, Mekong river towns and a food scene finding its confidence — beyond the ruins, Cambodia rewards slow travel."
+  "zh": "吴哥的寺庙之城、湄公河畔的小镇，还有越来越好的美食。别只看完遗址就走，柬埔寨值得放慢脚步。",
+  "_en": "Angkor's temple cities, Mekong river towns and a food scene finding its confidence. Travel slowly here and you see far more than the ruins."
  },
  "australia": {
   "ko": "항구 도시와 그레이트 배리어 리프, 붉은 아웃백 대지, 그리고 사계절 이어지는 세계적 수준의 스포츠와 축제.",
@@ -158,17 +158,17 @@
   "_en": "A compact city where Portuguese tiled squares, Cantonese temples and egg-tart bakeries sit minutes from the Cotai resorts. A Special Administrative Region of China with its own pataca, entry rules and open internet."
  },
  "mongolia": {
-  "ko": "드넓은 초원의 게르 캠프, 불교 사원, 고비의 사막과 얼음 협곡, 맑은 홉스굴 호수까지 — 큰 도시는 울란바토르뿐, 그 너머는 대개 비포장길의 긴 여정이며 서부 끝은 수도보다 한 시간 늦다.",
-  "ja": "広大な草原のゲルキャンプ、仏教寺院、ゴビの砂丘と氷の渓谷、澄んだフブスグル湖――大都市はウランバートルのみで、そこから先は未舗装路の長旅、遠く西部は首都より1時間遅れる。",
+  "ko": "드넓은 초원의 게르 캠프, 불교 사원, 고비의 사막과 얼음 협곡, 맑은 홉스굴 호수가 있는 나라. 큰 도시는 울란바토르뿐이고 그 밖으로는 비포장길을 오래 달려야 하며, 서쪽 끝은 수도보다 한 시간 늦다.",
+  "ja": "広大な草原のゲルキャンプ、仏教寺院、ゴビの砂丘と氷の渓谷、澄んだフブスグル湖。大都市はウランバートルのみで、そこから先は未舗装路の長旅、遠く西部は首都より1時間遅れる。",
   "es": "Campamentos de gers en la estepa abierta, monasterios budistas, las dunas y el cañón de hielo del Gobi y las aguas claras del lago Khuvsgul, con Ulán Bator como única gran ciudad: más allá, largas rutas por caminos sin asfaltar, y el extremo oeste va una hora por detrás de la capital.",
-  "zh": "辽阔草原上的蒙古包营地、藏传佛教寺院、戈壁的沙丘与冰河峡谷，还有清澈的库苏古尔湖——乌兰巴托是唯一的大城市，再往外多是漫长的土路颠簸，最西端的时间比首都还晚一小时。",
+  "zh": "辽阔草原上的蒙古包营地、藏传佛教寺院、戈壁的沙丘与冰河峡谷，还有清澈的库苏古尔湖。乌兰巴托是唯一的大城市，再往外多是漫长的土路颠簸，最西端的时间比首都还晚一小时。",
   "_en": "Ger camps on open steppe, Buddhist monasteries, the dunes and ice canyon of the Gobi and the clear waters of Lake Khuvsgul, with Ulaanbaatar as the one big city. Most travel beyond it means long drives on unpaved tracks, and the far west runs an hour behind the capital."
  },
  "georgia": {
-  "ko": "트빌리시의 유황온천과 발코니 늘어선 구시가, 동굴 수도원과 언덕 위 교회, 카헤티의 와인 마을, 카즈베기와 스바네티의 높은 캅카스 산맥, 그리고 흑해 연안의 바투미까지—지도상 거리는 짧지만 산길은 느리고, 나라 전체가 하나의 시간대를 쓴다.",
-  "ja": "トビリシの硫黄温泉とバルコニーが並ぶ旧市街、洞窟修道院や丘の上の教会、カヘティのワイン村、カズベギとスヴァネティの大カフカス山脈、そして黒海沿岸のバトゥミ——地図上の距離は短くても山道は遅く、国全体がひとつのタイムゾーンを守っている。",
+  "ko": "트빌리시의 유황온천과 발코니 늘어선 구시가, 동굴 수도원과 언덕 위 교회, 카헤티의 와인 마을, 카즈베기와 스바네티의 높은 캅카스 산맥, 그리고 흑해 연안의 바투미까지. 지도에서는 가까워 보여도 산길이라 오래 걸리고, 시간대는 나라 전체가 같다.",
+  "ja": "トビリシの硫黄温泉とバルコニーが並ぶ旧市街、洞窟修道院や丘の上の教会、カヘティのワイン村、カズベギとスヴァネティの大カフカス山脈、そして黒海沿岸のバトゥミ。地図上の距離は短くても山道は時間がかかる。時間帯は全国で同じ。",
   "es": "Los baños de azufre y el casco antiguo de balcones de Tiflis, monasterios rupestres e iglesias en las cumbres, los pueblos vinícolas de Kajetia y el alto Cáucaso en Kazbegui y Svanetia, con Batumi en la costa del mar Negro: en el mapa las distancias son cortas, pero las carreteras de montaña son lentas, y todo el país comparte un solo huso horario.",
-  "zh": "第比利斯的硫磺浴场与阳台老城，洞穴修道院与山顶教堂，卡赫季的葡萄酒村，卡兹别吉与斯瓦涅季的高加索群峰，还有黑海之滨的巴统——地图上距离不远，但山路难行，全国却共用同一个时区。",
+  "zh": "第比利斯的硫磺浴场与阳台老城，洞穴修道院与山顶教堂，卡赫季的葡萄酒村，卡兹别吉与斯瓦涅季的高加索群峰，还有黑海之滨的巴统。地图上距离不远，但山路难行；全国共用同一个时区。",
   "_en": "Tbilisi's sulphur baths and balconied old town, cave monasteries and hilltop churches, Kakheti's wine villages, and the high Caucasus at Kazbegi and Svaneti, with Batumi on the Black Sea coast. Distances are short on the map but mountain roads are slow, and the whole country keeps one time zone."
  },
  "new-zealand": {
@@ -179,11 +179,11 @@
   "zh": "马塔马塔的霍比屯青翠山丘、怀托摩的萤火虫洞、罗托鲁瓦的间歇泉与毛利文化，还有蒂阿瑙之后米尔福德峡湾的峡湾风光，皇后镇与瓦纳卡坐落在湖泊与南阿尔卑斯山之间。两座岛屿高速公路稀少，路途遥远，南部和西部偏远地区常常长时间没有手机信号。"
  },
  "canada": {
-  "ko": "밴프와 루이스 호수의 에메랄드빛 호수, 아이스필즈 파크웨이를 따라 재스퍼까지, 굉음의 나이아가라 폭포, 성벽 도시 퀘벡시티와 프랑스어가 들리는 몬트리올 거리, 처칠의 북극곰과 옐로나이프의 오로라까지—6개 시간대에 걸쳐 있어 명소 간 이동은 시간이 아니라 날로 잰다.",
-  "ja": "バンフとルイーズ湖のターコイズブルーの湖、アイスフィールズ・パークウェイを抜けてジャスパーへ、轟音のナイアガラの滝、城壁都市ケベック・シティとフランス語が響くモントリオールの街角、チャーチルのホッキョクグマとイエローナイフのオーロラ――6つの時間帯にまたがり、名所間の移動は時間でなく日数で測る国。",
+  "ko": "밴프와 루이스 호수의 에메랄드빛 호수, 아이스필즈 파크웨이를 따라 재스퍼까지, 굉음의 나이아가라 폭포, 성벽 도시 퀘벡시티와 프랑스어가 들리는 몬트리올 거리, 처칠의 북극곰과 옐로나이프의 오로라까지. 시간대가 6개에 걸쳐 있어, 명소 사이를 오가는 데 몇 시간이 아니라 며칠이 걸린다.",
+  "ja": "バンフとルイーズ湖のターコイズブルーの湖、アイスフィールズ・パークウェイを抜けてジャスパーへ、轟音のナイアガラの滝、城壁都市ケベック・シティとフランス語が響くモントリオールの街角、チャーチルのホッキョクグマとイエローナイフのオーロラ。6つの時間帯にまたがり、名所間の移動は時間でなく日数で測る国。",
   "es": "Lagos turquesa en Banff y el lago Louise a lo largo de la Icefields Parkway hasta Jasper, el estruendo de las cataratas del Niágara, el casco antiguo amurallado de Quebec y las calles francófonas de Montreal, con osos polares en Churchill y auroras boreales sobre Yellowknife: abarca seis husos horarios, y los trayectos entre sus maravillas se miden en días, no en horas.",
   "_en": "Turquoise lakes at Banff and Lake Louise along the Icefields Parkway to Jasper, the roar of Niagara Falls, Quebec City's walled old town and Montreal's French-speaking streets, with polar bears at Churchill and the northern lights over Yellowknife. It spans six time zones, and the drives between its highlights are measured in days, not hours.",
-  "zh": "班夫与露易丝湖的碧蓝湖水，沿冰原大道直抵贾斯珀，尼亚加拉瀑布的轰鸣，魁北克城的古城墙与蒙特利尔的法语街巷，丘吉尔镇的北极熊与黄刀镇上空的极光——横跨六个时区，景点之间的车程以天计，而非以小时计。"
+  "zh": "班夫与露易丝湖的碧蓝湖水，沿冰原大道直抵贾斯珀，尼亚加拉瀑布的轰鸣，魁北克城的古城墙与蒙特利尔的法语街巷，丘吉尔镇的北极熊与黄刀镇上空的极光。全国横跨六个时区，景点之间的车程以天计，而非以小时计。"
  },
  "peru": {
   "ko": "신성한 계곡 끝 구름숲 위의 마추픽추, 식민 교회 아래 쿠스코의 잉카 성벽, 레인보우 마운틴의 줄무늬 비탈, 콜카 캐니언을 나는 콘도르와 티티카카 호수의 갈대 섬, 그리고 해안에는 와카치나의 사막 모래언덕과 나스카 라인까지. 대부분 해발 3,000미터 위에 있으니 첫날들은 천천히 보내는 것이 좋다.",
@@ -193,11 +193,11 @@
   "zh": "马丘比丘耸立在圣谷尽头的云雾林之上，库斯科的印加石墙承托着殖民教堂，彩虹山条纹斑斓的山坡，秃鹰盘旋的科尔卡大峡谷与的的喀喀湖上的芦苇岛，还有瓦卡奇纳的沙漠沙丘与海岸边的纳斯卡线条。大部分地区海拔超过3000米，头几天最好放慢节奏。"
  },
  "argentina": {
-  "ko": "아열대 숲을 뒤흔드는 이과수 폭포, 라고 아르헨티노로 빙하 조각이 무너져 내리는 페리토 모레노, 엘 찰텐 위로 솟은 화강암 첨봉과 세상의 끝 우수아이아 항구, 부에노스아이레스의 탱고 홀, 안데스 아래 멘도사의 말벡 포도밭, 북부 케브라다 데 우마우아카의 줄무늬 언덕까지—거리가 워낙 멀어 대부분 국내선으로 지역을 연결해 여행한다.",
+  "ko": "아열대 숲을 뒤흔드는 이과수 폭포, 아르헨티노 호수로 빙하 조각이 무너져 내리는 페리토 모레노, 엘 찰텐 위로 솟은 화강암 첨봉과 세상의 끝 우수아이아 항구, 부에노스아이레스의 탱고 홀, 안데스 아래 멘도사의 말벡 포도밭, 북부 케브라다 데 우마우아카의 줄무늬 언덕까지. 거리가 워낙 멀어 지역 사이는 대부분 국내선으로 이동한다.",
   "ja": "亜熱帯の森を轟かせるイグアス滝、ラゴ・アルヘンティーノに氷塊を崩すペリト・モレノ氷河、エル・チャルテンにそびえる花崗岩の尖峰、世界の果ての港ウシュアイア、ブエノスアイレスのタンゴホール、アンデス山麓メンドーサのマルベックぶどう畑、そして北部ウマワカ渓谷の縞模様の丘まで―距離が広大なため、多くの旅程は国内線で各地を結ぶ。",
   "es": "Las cataratas del Iguazú retumbando entre la selva subtropical, el glaciar Perito Moreno desprendiéndose sobre el Lago Argentino, las agujas de granito de El Chaltén y el puerto del fin del mundo en Ushuaia, con salones de tango en Buenos Aires, viñedos de Malbec bajo los Andes en Mendoza y los cerros a rayas de la Quebrada de Humahuaca en el norte: las distancias son enormes, así que la mayoría de los viajes conectan las regiones en vuelos internos.",
   "_en": "Iguazu Falls thundering through the subtropical forest, the Perito Moreno Glacier calving into Lago Argentino, granite spires above El Chalten and the end-of-the-world port of Ushuaia, with tango halls in Buenos Aires, Malbec vineyards under the Andes at Mendoza and the striped hills of the Quebrada de Humahuaca in the north. Distances are huge, so most trips link the regions by domestic flights.",
-  "zh": "伊瓜苏瀑布在亚热带丛林中轰然奔腾，佩里托莫雷诺冰川崩落入阿根廷湖，埃尔查尔顿的花岗岩尖峰与天涯海角乌斯怀亚港遥相呼应，还有布宜诺斯艾利斯的探戈舞厅、安第斯山下门多萨的马尔贝克葡萄园，以及北部乌马瓦卡峡谷的彩色条纹山丘——国土辽阔，多数行程需靠国内航班串联各地。"
+  "zh": "伊瓜苏瀑布在亚热带丛林中轰然奔腾，佩里托莫雷诺冰川崩落入阿根廷湖，埃尔查尔顿的花岗岩尖峰与天涯海角乌斯怀亚港遥相呼应，还有布宜诺斯艾利斯的探戈舞厅、安第斯山下门多萨的马尔贝克葡萄园，以及北部乌马瓦卡峡谷的彩色条纹山丘。国土辽阔，多数行程需靠国内航班串联各地。"
  },
  "egypt": {
   "ko": "카이로 외곽의 기자 피라미드와 대스핑크스, 룩소르의 신전과 왕묘, 에드푸와 콤 옴보를 지나 아스완까지 남쪽으로 흐르는 나일강과 아부심벨의 거대한 신전 파사드, 지중해의 알렉산드리아와 홍해를 따라 펼쳐진 산호초까지. 대부분의 여행은 기차나 비행기, 크루즈로 카이로에서 아스완까지 강을 따라간 뒤 해안에서 며칠을 더한다.",

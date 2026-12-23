@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: auckland-boyz-ii-men-new-zealand-tour
-srcHash: 'ff72f5fa2139'
+srcHash: 4aa0f42b5f3e
 title: 大人小孩合唱团（Boyz II Men）新西兰巡演：日期、门票与场馆（奥克兰）
-description: 美国R&B组合大人小孩合唱团（Boyz II Men）新西兰巡演于2026年12月在奥克兰等新西兰城市连开四场。大多数歌迷最先关心的，正是门票和场馆。
-quickAnswer: 美国R&B组合大人小孩合唱团（Boyz II Men）新西兰巡演共四场，日程为2026年12月，奥克兰等多座新西兰城市都在巡演之列。大多数歌迷最先关心的，正是门票和场馆。巡演赶上初夏，这时的奥克兰天黑得晚，节日季的人潮也纷纷涌入城中。
+description: 大人小孩合唱团（Boyz II Men）新西兰巡演只安排了一场：2026年12月1日（星期二），地点为奥克兰Spark Arena体育馆，同场演出的还有Salt-N-Pepa和Bell Biv DeVoe。
+quickAnswer: 大人小孩合唱团（Boyz II Men）新西兰巡演只安排了一场：2026年12月1日（星期二），地点为奥克兰Spark Arena体育馆。同场阵容还有Salt-N-Pepa和Bell Biv DeVoe。这时正值初夏，奥克兰天黑得晚，节日季的人潮也纷纷涌入城中。
 faq:
   - q: 大人小孩合唱团新西兰巡演在什么时候？
-    a: 巡演在新西兰共有四场，日程为2026年12月，奥克兰是其中一站。
+    a: 只有一场，日期为2026年12月1日（星期二），地点在奥克兰Spark Arena体育馆。新西兰其他城市没有安排场次。
   - q: 大人小孩合唱团现在有哪些成员？
     a: 组合目前以三人阵容巡演，成员是内森·莫里斯（Nathan Morris）、万亚·莫里斯（Wanya Morris）和肖恩·斯托克曼（Shawn Stockman）。创始成员迈克尔·麦卡里（Michael McCary）已于21世纪初离队。
   - q: 大人小孩合唱团有哪些代表作？
@@ -18,9 +18,9 @@ faq:
     a: 不少人刷AT HOP卡搭乘奥克兰交通局的火车和公交；也有人先步行离开场馆几个街区再叫网约车，以免散场后排长队。
 ---
 
-## 四个夜晚的费城和声
+## 一个夜晚的费城和声
 
-新西兰共四场，这就是大人小孩合唱团（Boyz II Men）新西兰巡演的全貌。巡演日程为2026年12月，其中奥克兰是全国规模最大的一站。
+新西兰只有一场。大人小孩合唱团（Boyz II Men）的演出日期为**2026年12月1日（星期二）**，地点在奥克兰Spark Arena体育馆，由Salt-N-Pepa和Bell Biv DeVoe担任开场嘉宾。随后是澳大利亚各场，其中悉尼站在12月4日。
 
 这支组合于上世纪80年代中期在费城成立，后签约摩城唱片（Motown）。1991年的首张专辑*Cooleyhighharmony*让四声部无伴奏和声登上了排行榜，成为主流之声。自21世纪初迈克尔·麦卡里（Michael McCary）离队后，组合便以三人阵容巡演，成员为内森·莫里斯（Nathan Morris）、万亚·莫里斯（Wanya Morris）和肖恩·斯托克曼（Shawn Stockman）。
 

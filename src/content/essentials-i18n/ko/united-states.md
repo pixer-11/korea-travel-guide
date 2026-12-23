@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: united-states
-srcHash: de5a3e99c2a7
+srcHash: 839661f5afb5
 title: '미국 여행 필수 정보: 비자, 교통 수단 및 기타 안내'
 description: 미국 여행 전 꼭 알아야 할 정보 — 최신 비자 및 입국 규정, 현지 교통수단, 환전 및 비용, 여행 적기, 비상 연락처를 공식 출처와 함께 안내합니다.
 ---

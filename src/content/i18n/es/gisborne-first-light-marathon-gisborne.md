@@ -1,15 +1,17 @@
 ---
 lang: es
 slug: gisborne-first-light-marathon-gisborne
-srcHash: '3419d5e1167b'
+srcHash: 280b7f3d99b3
 title: 'First Light Marathon Gisborne: fechas, inscripciones y sede (Gisborne)'
 description: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027. La carrera se disputa en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda.
-quickAnswer: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027, en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda. Gisborne presume de ser la primera ciudad del mundo en ver amanecer, y de ahí toma su nombre la carrera. La web oficial de la prueba recoge la información sobre inscripciones, recorrido y salida. La mayoría de los visitantes llega en avión al aeropuerto de Gisborne desde Auckland o Wellington.
+quickAnswer: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027, en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda. El maratón, el medio maratón y la carrera popular de 6km salen y terminan junto al Midway Surf Club, frente a la playa. Quienes vienen del extranjero solo pueden inscribirse con el paquete turístico de cinco días de la organización, y la web oficial fija el 18 de noviembre de 2026 como último día para apuntarse. La mayoría de los visitantes llega en avión al aeropuerto de Gisborne desde Auckland o Wellington.
 faq:
   - q: ¿Cuándo es el First Light Marathon Gisborne?
     a: La fecha de esta edición es el sábado 23 de enero de 2027, en Gisborne, en la costa este de Nueva Zelanda.
   - q: ¿Dónde está la salida de la carrera?
-    a: El lugar de salida, el mapa del recorrido y el horario del día de la carrera figuran en la web oficial de la prueba. Esta guía no indica ningún punto de salida.
+    a: Las tres distancias salen y terminan en el paseo situado junto al Midway Surf Club, en 40 Centennial Marine Drive.
+  - q: ¿Pueden inscribirse corredores del extranjero?
+    a: Solo con el paquete turístico de cinco días de la organización, del 21 al 25 de enero de 2027. La inscripción sin paquete es para residentes en Nueva Zelanda. La web oficial fija el 18 de noviembre de 2026 como último día, aunque su portada sigue anunciando inscripciones abiertas, así que conviene preguntar a la organización antes de comprar los vuelos.
   - q: ¿Cómo se llega a Gisborne?
     a: La mayoría de los visitantes llega en avión al aeropuerto de Gisborne, con vuelos de Air New Zealand desde Auckland y Wellington. Por carretera, la State Highway 2 llega desde Napier pasando por Wairoa, en unas tres horas, o desde Ōpōtiki atravesando la garganta de Waioeka. No hay tren de pasajeros.
   - q: ¿Qué tiempo hace en Gisborne a finales de enero?
@@ -44,9 +46,17 @@ Muchos corredores procedentes de Auckland llegan en avión. Quienes quieren disf
 
 ## Inscripción, recorrido y salida
 
-Las inscripciones al First Light Marathon se gestionan a través de la web oficial de la carrera, donde figuran también las distancias, el mapa del recorrido, el lugar de salida y el horario del día de la prueba. Esta guía no indica ningún punto de salida ni precios.
+La organiza Albatros Adventure Marathons. Hay tres distancias: maratón, medio maratón y una carrera popular de 6km. Todas salen y terminan en el paseo situado junto al Midway Surf Club, en 40 Centennial Marine Drive.
 
-Como la carrera lleva el nombre de la primera luz del día, mucha gente da por hecho que la salida es al amanecer. No es más que una suposición mientras no se conozca el horario oficial. Los corredores que vienen de fuera suelen alojarse cerca del paseo marítimo o en el centro, dos zonas llanas a las que se llega a pie desde casi cualquier punto de la ciudad.
+Se parece más a una carrera de montaña que a una de asfalto. El recorrido alterna colinas de hierba, pistas de tierra, senderos estrechos, arena blanca y pavimento. Todas las distancias tienen un límite de ocho horas, y en el maratón hay que pasar por la mitad antes de las cuatro horas.
+
+La inscripción funciona de otra manera que en la mayoría de los maratones urbanos:
+
+- **Quienes vienen del extranjero** deben reservar el paquete turístico de cinco días de la organización, del 21 al 25 de enero.
+- **Quienes residen en Nueva Zelanda** pueden inscribirse solo en la carrera. La bolsa del corredor se entrega en el surf club el viernes 22 de enero, de 18:00 a 20:00.
+- **El plazo**, según la web oficial, terminó el miércoles 18 de noviembre de 2026. Su portada sigue anunciando inscripciones abiertas, así que conviene preguntar a la organización antes de comprar los vuelos.
+
+Antes de que salga el sol refresca, y la organización recomienda ropa de abrigo para la espera en la salida. Los corredores que vienen de fuera suelen alojarse cerca del paseo marítimo o en el centro, dos zonas llanas a las que se llega a pie desde casi cualquier punto de la ciudad.
 
 ## Normas de cortesía en Tairāwhiti el día de la carrera
 

@@ -37,7 +37,8 @@ faq:
   - q: What can attendees see nearby?
     a: The Registan, Gur-e-Amir, Bibi-Khanym Mosque with Siyob Bazaar beside it, Shah-i-Zinda and the Ulugh Beg Observatory are all a short taxi ride west of the complex. The Eternal City, a reconstructed old-town quarter, is inside the venue grounds.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
 ---
 
 For twelve days, the rules on global wildlife trade are rewritten in a city once known for its caravan trade. CoP20 is the 20th meeting of the Parties to CITES, the Convention on International Trade in Endangered Species of Wild Fauna and Flora. It runs from November 24 to December 5, 2026, at the Silk Road Samarkand tourism complex.

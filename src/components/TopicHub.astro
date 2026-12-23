@@ -1,5 +1,6 @@
 ---
 import { buildToday } from '../lib/buildDay.mjs';
+import HeadlineText from './HeadlineText.astro';
 import { getCollection, render } from 'astro:content';
 import { siteHref } from '../lib/urls.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -280,7 +281,7 @@ const cellOf = (r: any) => (k === 'Visa' ? r.entry : k === 'Transport' ? r.trans
       <header class="tph-hero">
         <div class="tph-hero-text">
           <p class="tph-kicker">{t('ess.label')} · {d.breadcrumbName}</p>
-          <h1>{d.h1}</h1>
+          <h1><HeadlineText text={d.h1} lang={lang} /></h1>
           <p class="tph-hook">{s(key('hook'))}</p>
           <p class="tph-dek">{d.dek}</p>
           {latestLabel && <p class="tph-checked"><span aria-hidden="true">✓</span> {s('checked', { date: latestLabel, n: rows.length })}</p>}

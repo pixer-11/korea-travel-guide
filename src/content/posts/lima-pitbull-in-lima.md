@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: false
 eventVenue: Multiespacio Costa 21
 eventOffers:
-  url: https://teleticket.com.pe/musica
+  url: https://compra.teleticket.com.pe/pitbull-2027
 eventPerformer:
   name: Pitbull
   kind: person

@@ -37,6 +37,7 @@ import { resolveBusyness } from '../lib/busyness.mjs';
 import { slugifyRegion } from '../lib/slug';
 import { getLangFromUrl, useTranslations, localeCodes, defaultLang, localizePath, klookLocale } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { editorHasTraveled } from '../lib/editorVisited';
 import { eunNeun } from '../lib/ko-particle.mjs';
 import { formatHourRanges, localizeOpeningLine } from '../lib/hours.mjs';
@@ -50,7 +51,7 @@ import { stripPlusCode } from '../lib/address.mjs';
 import { linkMentions } from '../lib/body-links.mjs';
 import { tripHoursAndQuiet, tripExtra } from '../lib/tripSave';
 import { cardPlaceLabel, shortPlaceLabel } from '../lib/placeLabel.mjs';
-import { headlineWords } from '../lib/word-breaks.mjs';
+import HeadlineText from './HeadlineText.astro';
 import ogMirror from '../../data/og-mirror.json';
 import PhoneSource from './PhoneSource.astro';
 import BodyPhotos from './BodyPhotos.astro';
@@ -122,9 +123,10 @@ const tocItems = [...renderedHtml.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h
 const showToc = tocItems.length >= 4;
 const tr = translation?.data;
 const title = tr?.title ?? post.data.title;
-const h1Words = headlineWords(title, lang);
-// "Our editor has traveled this country" under the byline (픽서님 chose option
-// A, 2026-09-30). Country level only — it never claims this venue. Skipped on
+// "Our editor has traveled in …" under the byline (픽서님 chose option A,
+// 2026-09-30). Country level only — it never claims this venue. It names the
+// place and does not call it a country: the Chinese page said "香港是…国家" to
+// the readers who mind that most (2026-12-24). Skipped on
 // the Korean page of a Korean guide: a Korean editor saying "대한민국은 제가
 // 여행한 나라입니다" to Korean readers reads oddly; other languages keep it.
 // The country value alone decides — not the region fallback editorHasTraveled
@@ -135,7 +137,7 @@ const traveledCountry = d.country ?? 'South Korea';
 const traveledLine = editorHasTraveled(traveledCountry) && !(lang === 'ko' && traveledCountry === 'South Korea')
   ? (() => {
       const name = localizePlace(traveledCountry, lang);
-      return t('post.editorTraveled').replace('{country}', name).replace('{eun}', eunNeun(name));
+      return withArticle(t('post.editorTraveled').replace('{country}', name).replace('{eun}', eunNeun(name)));
     })()
   : null;
 const description = tr?.description ?? post.data.description;
@@ -196,7 +198,7 @@ const wtgCountryHref = (!wtgMonthHref && eligibleCountries(countryFactsData).inc
   ? localizePath(`/tools/when-to-go/${countrySlug}/`, lang)
   : null;
 const wtgCountryLabel = wtgCountryHref
-  ? t('wtg.countryGuideLink').replace('{country}', localizePlace(country, lang))
+  ? withArticle(t('wtg.countryGuideLink').replace('{country}', localizePlace(country, lang)))
   : null;
 // 사이드바 "언제 갈까" 카드(2026-09-28, 픽서님: 글자 링크 한 줄이라 눈에 안 띄었다).
 // 이번 달 실제 평균값과 가장 수월한 달을 카드에 바로 보여 준다. "이번 달"은 빌드한
@@ -241,7 +243,7 @@ const wtgPastEventHref = eligibleCountries(countryFactsData).includes(country)
   ? localizePath(`/tools/when-to-go/${countrySlug}/`, lang)
   : null;
 const wtgPastEventLabel = wtgPastEventHref
-  ? t('wtg.countryGuideLink').replace('{country}', localizePlace(country, lang))
+  ? withArticle(t('wtg.countryGuideLink').replace('{country}', localizePlace(country, lang)))
   : null;
 
 // Peak-intent affiliate links for the top "Book this trip" band (city-specific,
@@ -609,7 +611,9 @@ if (faq.length) {
 // edition as an Event with eventStatus EventScheduled — a past date marked
 // "scheduled" on ~345 guides × 5 languages (12-01). Search shows no card for a
 // past event anyway; the ended box on the page carries the dates for readers.
-if (d.category === 'event' && d.eventStartDate && !isEventPast(d)) {
+// An Event node states a day. Of one known only by its month (lib/eventDates) we would
+// be stating one the guide never gave: no node, as with the organizer below.
+if (d.category === 'event' && d.eventStartDate && !isEventPast(d) && !isMonthOnlyEvent(d.eventStartDate, d.eventEndDate, post.body)) {
   const isoDay = (x: string | Date) => new Date(x).toISOString().slice(0, 10);
   // A photoless event (31 of 549 on 2026-10-21) had no image at all, and GSC
   // mailed "'image' 입력란이 누락되었습니다". The answer is a real photograph of
@@ -723,7 +727,7 @@ const nextEventLine = nextEvent
   ? {
       href: postHref(nextEvent.post.id),
       text: t(nextEvent.why === 'city' || nextEvent.why === 'country' ? 'post.nextInPlace' : 'post.nextEvent')
-        .replace('{place}', () => (nextEvent.why === 'city' ? regionLabel : localizePlace(country, lang)))
+        .replace(/\{place\}/, () => (nextEvent.why === 'city' ? regionLabel : withArticle('in ' + localizePlace(country, lang)).slice(3)))
         .replace('{event}', shortPlaceLabel(postTitle(nextEvent.post), lang))
         .replace('{dates}', () => fmtEventRange(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate, isMonthOnlyEvent(nextEvent.post.data.eventStartDate, nextEvent.post.data.eventEndDate, nextEvent.post.body))),
     }
@@ -835,7 +839,7 @@ const saveExtra = tripExtra(post);
         <span class="badge">{t(('cat.' + d.category) as any)}</span>
         <span>{regionLabel}</span>
       </div>
-      <h1 class:list={[{ 'h1-words': h1Words }]}>{h1Words ? h1Words.map((w: string) => <>{w}<wbr /></>) : title}</h1>
+      <h1><HeadlineText text={title} lang={lang} /></h1>
       {/* Editor line: who, when, and what the facts were checked against. The
           "verified" chip used to ride on the affiliate band under the photo. */}
       <p class="byline post-byline">

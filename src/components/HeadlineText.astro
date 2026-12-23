@@ -1,0 +1,12 @@
+---
+// A headline's text with its line breaks decided (lib/word-breaks.mjs): Chinese and
+// Japanese break between words, a Korean "·" never starts a line. No space may slip in
+// between the pieces, hence the one-line template. `phrases` keeps what a comma closes
+// on its own line where it fits ("…whenever you go, / skip the queue.").
+import { headlineWords, dotPieces } from '../lib/word-breaks.mjs';
+interface Props { text: string; lang: string; phrases?: boolean }
+const { text, lang, phrases = false } = Astro.props;
+const words = headlineWords(text, lang);
+const parts = phrases && !words && lang !== 'ko' ? text.split(/(?<=,) /) : [];
+---
+{parts.length > 1 ? parts.map((s: string, i: number) => <>{i ? ' ' : ''}<span class="h1-phrase">{s}</span></>) : words ? <span class="h1-words">{words.map((w: string) => <>{w}<wbr /></>)}</span> : lang === 'ko' && text.includes('·') ? dotPieces(text).map((s: string, i: number) => (i % 2 ? <span class="h1-dot">{s}</span> : s)) : text}

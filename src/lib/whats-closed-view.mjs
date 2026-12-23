@@ -161,7 +161,7 @@ export function renderResults(data, span, S, locale, postBase) {
     const line = !open.length ? S.planNeverOpen
       : open.length <= shut.length ? S.planOpenOn.replace('{dates}', dayList(open, 6))
       : S.planAvoid.replace('{dates}', dayList(shut, 6));
-    return `<li><strong>${esc(r.name)}</strong> — ${esc(line)}</li>`;
+    return `<li><strong>${esc(r.name)}</strong> <span>${esc(line)}</span></li>`;
   }).join('')}</ul>
 </section>` : '';
 

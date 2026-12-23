@@ -18,6 +18,7 @@ import countriesData from '../../data/countries.json';
 import { useTranslations, localizePath, klookLocale, type Lang } from '../i18n/utils';
 import { evStrings } from '../i18n/events-strings';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { loadCardTranslations, cardHelpers } from '../i18n/cards';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
 import { eventsHubDescription } from '../lib/eventsHubMeta.mjs';
@@ -51,7 +52,7 @@ const hasEssentials = (await getCollection('essentials', ({ data }) => !data.dra
 // The editor-traveled line only where the owner has named the country
 // (lib/editorVisited — never inferred), the same line a guide's byline uses.
 const traveled = editorHasTraveled(country.name)
-  ? t('post.editorTraveled').replace('{country}', countryLabel).replace('{eun}', eunNeun(countryLabel))
+  ? withArticle(t('post.editorTraveled').replace('{country}', countryLabel).replace('{eun}', eunNeun(countryLabel)))
   : undefined;
 
 const seoTitle = e('countrySeoTitle', { country: countryLabel, y: today.getUTCFullYear() });
@@ -124,7 +125,7 @@ const ogPhoto = pickOgPhoto([...placePhotos, ...events]);
   <section class="section evc-book">
     <div class="wrap">
       <div class="book-cta">
-        <span class="book-cta-label">{t('ev.planningAround').replace('{country}', countryLabel)}</span>
+        <span class="book-cta-label">{withArticle(t('ev.planningAround').replace('{country}', countryLabel))}</span>
         <div class="book-cta-btns">
           <a class="book-btn book-btn-primary" href={hotelUrl({ submarker: 'events_hub', locale: klookLocale(lang), place: country.name })} target="_blank" rel="sponsored noopener"><Emoji name="hotel" /> {t('post.findHotels')}</a>
           <a class="book-btn" href={localizePath('/flights', lang)} rel="sponsored noopener"><Emoji name="airplane" /> {t('nav.flights')}</a>
@@ -155,7 +156,7 @@ const ogPhoto = pickOgPhoto([...placePhotos, ...events]);
 
   <Newsletter
     lang={lang}
-    heading={t('ev.neverMissCountry').replace('{country}', countryLabel)}
-    dek={t('ev.neverMissDekCountry').replace('{country}', countryLabel)}
+    heading={withArticle(t('ev.neverMissCountry').replace('{country}', countryLabel))}
+    dek={withArticle(t('ev.neverMissDekCountry').replace('{country}', countryLabel))}
   />
 </BaseLayout>

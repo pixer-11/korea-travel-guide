@@ -11,7 +11,7 @@ eventVerifiedOn: '2026-12-13'
 eventRecurring: false
 eventVenue: Costa 21 (Multiespacio Costa 21)
 eventOffers:
-  url: https://teleticket.com.pe/musica
+  url: https://www.teleticket.com.pe/campaign/lali-miranda-tour-2027
 eventPerformer:
   name: Lali Espósito and Miranda!
   kind: group
@@ -27,12 +27,12 @@ heroImage:
 tags:
   - lima
   - event
-quickAnswer: Lali + Miranda! in Lima is dated Saturday, February 20, 2027, and the venue is Costa 21 (Multiespacio Costa 21) in San Miguel, Lima. Tickets for the 2027 show are sold on Teleticket at teleticket.com.pe/musica. It is the first time Lali Espósito and Miranda! share a stage in Peru, as part of their joint BOM tour.
+quickAnswer: Lali + Miranda! in Lima is dated Saturday, February 20, 2027, and the venue is Costa 21 (Multiespacio Costa 21) in San Miguel, Lima. Tickets for the 2027 show are sold on Teleticket at teleticket.com.pe. It is the first time Lali Espósito and Miranda! share a stage in Peru, as part of their joint BOM tour.
 faq:
   - q: When and where is Lali + Miranda! in Lima?
     a: The date is Saturday, February 20, 2027, and the venue is Costa 21 (Multiespacio Costa 21) in the San Miguel district of Lima, near the Costa Verde coastline.
   - q: Where are tickets sold?
-    a: Tickets are sold on Teleticket, the official seller, at teleticket.com.pe/musica. The zones and their prices are posted on that listing. Tickets resold on social media carry a real risk of being fake.
+    a: Tickets are sold on Teleticket, the official seller, at teleticket.com.pe. The zones and their prices are posted on that listing. Tickets resold on social media carry a real risk of being fake.
   - q: How do people get to Costa 21?
     a: No metro line serves the venue, so most people take Uber, Cabify, InDrive or a taxi. From Miraflores or Barranco, the usual route is north along the Costa Verde highway or through Magdalena del Mar. Saturday evening traffic can make the trip much slower.
   - q: What is the weather like at the show?
@@ -79,7 +79,7 @@ Jorge Chávez International Airport is in neighbouring Callao, which makes San M
 
 ## Tickets on teleticket.com.pe
 
-Teleticket is the official ticket seller for this show. The event listing, zones and purchase links are on its music section at teleticket.com.pe/musica. Teleticket is one of Peru's main ticketing platforms for concerts, so its listing is the reference point for what each ticket category includes.
+Teleticket is the official ticket seller for this show. The event listing, zones and purchase links are on its music section at teleticket.com.pe. Teleticket is one of Peru's main ticketing platforms for concerts, so its listing is the reference point for what each ticket category includes.
 
 Prices for each zone are posted on that page. Resale through social media is common around big Lima concerts, and so are fake tickets. Peruvian fans generally treat anything bought outside the official seller as a gamble.
 

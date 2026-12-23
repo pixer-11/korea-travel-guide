@@ -31,7 +31,7 @@ faq:
   - q: What else is there to do in Austin over race weekend?
     a: Sixth Street and Rainey Street for evenings out, South Congress Avenue, the Lady Bird Lake trail, the Congress Avenue Bridge bat flight at dusk, and Central Texas barbecue.
 aiGenerated: true
-draft: false
+draft: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/2002_US_F1_Grand_Prix_-_Circuit_of_the_Americas%2C_Austin%2C_TX_%2854917351063%29.jpg/3840px-2002_US_F1_Grand_Prix_-_Circuit_of_the_Americas%2C_Austin%2C_TX_%2854917351063%29.jpg
   credit: 'Photo: Alan LaRue / Wikimedia Commons (CC BY-SA 4.0)'
@@ -40,6 +40,7 @@ heroImage:
   focus:
     x: 55
     'y': 50
+heldReason: duplicate
 ---
 ## A hill, a hairpin and four days in October
 

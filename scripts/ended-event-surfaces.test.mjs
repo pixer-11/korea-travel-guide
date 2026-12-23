@@ -10,7 +10,8 @@ const read = (p) => readFileSync(new URL(p, import.meta.url), 'utf8');
 
 test('the Event node is emitted only while the edition is ahead or running', () => {
   const s = read('../src/components/PostArticle.astro');
-  assert.match(s, /if \(d\.category === 'event' && d\.eventStartDate && !isEventPast\(d\)\) \{\s*const isoDay/);
+  // …and only when a day is actually known: a month-only event would state one the guide never gave (2026-12-24).
+  assert.match(s, /if \(d\.category === 'event' && d\.eventStartDate && !isEventPast\(d\) && !isMonthOnlyEvent\(d\.eventStartDate, d\.eventEndDate, post\.body\)\) \{\s*const isoDay/);
 });
 
 test('hubs of only noindexed guides: out of the sitemap and noindex on the page, by the same rule', () => {

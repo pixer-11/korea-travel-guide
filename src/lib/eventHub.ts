@@ -3,6 +3,9 @@
 // values out; the components only render. Redesign 2026-09-30.
 import { eventCategory } from './eventCategory.mjs';
 import { venueTimeZone } from './venue-tz.mjs';
+import { monthOnly } from './eventDates.mjs';
+import { eventGroupOf } from './eventGroups.mjs';
+import { comesBackHere } from './eventRecurrence.mjs';
 
 // Event dates are date-only, stored as UTC midnight: the UTC day number IS
 // the event's day.
@@ -17,10 +20,11 @@ export const endN = (p: any) => (p.data.eventEndDate ? dayNum(p.data.eventEndDat
 export function hubStats(upcoming: any[], today: Date) {
   const t = todayNumOf(today);
   return {
-    // No end date counts as still on, as the list's "on now" group treats it.
-    now: upcoming.filter((p) => startN(p) <= t && (!p.data.eventEndDate || endN(p) >= t)).length,
-    week: upcoming.filter((p) => startN(p) >= t && startN(p) <= t + 6).length,
-    today: upcoming.filter((p) => p.data.eventEndDate && endN(p) === t).length,
+    // No end date counts as still on, as the list's "on now" group treats it. An
+    // event known only by its month neither opens this week nor closes today.
+    now: upcoming.filter((p) => eventGroupOf(p.data, today, monthOnly(p)).kind === 'now' && (!p.data.eventEndDate || endN(p) >= t)).length,
+    week: upcoming.filter((p) => !monthOnly(p) && startN(p) >= t && startN(p) <= t + 6).length,
+    today: upcoming.filter((p) => !monthOnly(p) && p.data.eventEndDate && endN(p) === t).length,
   };
 }
 
@@ -40,7 +44,7 @@ export function pickEvents(upcoming: any[], today: Date, { distinctCountry = tru
   const t = todayNumOf(today);
   const ahead = (p: any) => startN(p) - t;
   const pool = upcoming
-    .filter((p) => hasPhoto(p) && ahead(p) >= 5 && ahead(p) <= 60)
+    .filter((p) => hasPhoto(p) && !monthOnly(p) && ahead(p) >= 5 && ahead(p) <= 60)
     .sort((a, b) => Number(b.data.eventRecurring === true) - Number(a.data.eventRecurring === true) || startN(a) - startN(b));
   const picks: any[] = [];
   const clash = (p: any) => picks.some((q) =>
@@ -59,7 +63,7 @@ export function pickEvents(upcoming: any[], today: Date, { distinctCountry = tru
 /** Annual events whose run ended in the current year ("this year" must be true), latest first. */
 export function annualEndedThisYear(past: any[], today: Date, n = 4) {
   return [...past]
-    .filter((p) => p.data.eventRecurring === true && p.data.eventStartDate &&
+    .filter((p) => comesBackHere(p.data) && p.data.eventStartDate &&
       new Date(p.data.eventEndDate ?? p.data.eventStartDate).getUTCFullYear() === today.getUTCFullYear())
     .sort((a, b) => endN(b) - endN(a))
     .slice(0, n);

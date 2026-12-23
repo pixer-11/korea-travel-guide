@@ -19,9 +19,9 @@ import Flag from './Flag.astro';
 import { groupUpcomingEvents } from '../lib/eventGroups.mjs';
 import { eventCategory } from '../lib/eventCategory.mjs';
 import { eventShortName } from '../lib/eventShortName.mjs';
-import { fmtEventRange } from '../lib/eventDates.mjs';
+import { fmtEventRange, isWholeYear, monthOnly } from '../lib/eventDates.mjs';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
-import { localizePlace } from '../i18n/places';
+import { localizePlace, whereLabel } from '../i18n/places';
 import { evStrings } from '../i18n/events-strings';
 import { tileSize } from '../lib/repImage';
 import { venueTimeZone } from '../lib/venue-tz.mjs';
@@ -66,13 +66,8 @@ const nameOf = (p: any) => {
   const tr = trTitles.get(p.id);
   return tr ? eventShortName(tr.title, lang) : eventShortName(p.data.title, 'en');
 };
-// "Singapore · Singapore" / "Hong Kong · Hong Kong" says one place twice.
-const whereOf = (p: any) => {
-  const city = localizePlace(p.data.region, lang);
-  const ctry = localizePlace(p.data.country ?? 'South Korea', lang);
-  return !city || city === ctry ? ctry : `${city} · ${ctry}`;
-};
-const whenOf = (p: any) => fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale);
+const whereOf = (p: any) => whereLabel(p.data.region, p.data.country, lang);
+const whenOf = (p: any) => fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale, monthOnly(p));
 const countLabel = (n: number) => (n === 1 ? e('countOne') : e('count', { n }));
 
 // Day arithmetic on calendar dates. Event dates are stored as date-only ISO
@@ -85,7 +80,7 @@ const iso = (d: any) => (d ? new Date(d).toISOString().slice(0, 10) : '');
 // Build-time progress; the script below recomputes it from the READER's date,
 // since the page is built once a day and read in every time zone.
 function runState(p: any) {
-  if (!p.data.eventStartDate || !p.data.eventEndDate) return null;
+  if (!p.data.eventStartDate || !p.data.eventEndDate || monthOnly(p)) return null;
   const s = dayNum(p.data.eventStartDate);
   const en = dayNum(p.data.eventEndDate);
   if (Number.isNaN(s) || Number.isNaN(en) || en < s) return null;
@@ -102,6 +97,7 @@ function badge(p: any, withMonth = false) {
   const raw = p.data.eventStartDate;
   const d = raw ? new Date(raw) : null;
   if (!d || Number.isNaN(d.getTime())) return null;
+  if (monthOnly(p)) return { top: '', day: monFmt.format(d) };
   return { top: withMonth ? monFmt.format(d) : wdFmt.format(d), day: d.getUTCDate() };
 }
 
@@ -124,7 +120,7 @@ const ENDING = 4;
 // "Ending soon" is only what closes within two weeks (a months-long show with
 // 76 days left is not ending soon, review 2026-09-30); when nothing does, the
 // same four cards stand under the plain "on now" heading instead.
-const closingSoon = nowByEnd.filter((p) => endNum(p) - todayNum <= 14);
+const closingSoon = nowByEnd.filter((p) => !monthOnly(p) && endNum(p) - todayNum <= 14);
 const endingTitle = closingSoon.length ? e('endingTitle') : nowLabel;
 const endingCards = (closingSoon.length ? closingSoon : nowByEnd).slice(0, ENDING);
 const nowRest = nowByEnd.filter((p) => !endingCards.includes(p));
@@ -142,12 +138,20 @@ const spareCards = (closingSoon.length ? closingSoon.slice(ENDING) : nowRest).sl
 // own date in Asia they open before the next build, and one that closes first
 // belongs among the cards, not only in the fold (Codex C3, 10-01).
 const lateCards = monthGroups.flatMap(([, items]) => items)
-  .filter((p) => p.data.eventStartDate && dayNum(p.data.eventStartDate) === todayNum + 1)
+  .filter((p) => p.data.eventStartDate && !monthOnly(p) && dayNum(p.data.eventStartDate) === todayNum + 1)
   .sort((a, b) => endNum(a) - endNum(b))
   .slice(0, ENDING);
 const CAP = 8;
 // Every row and card says whose calendar it runs on (lib/evDay).
 const tzOf = (p: any) => venueTimeZone(p.data.country ?? 'South Korea', p.data.region) ?? undefined;
+// data-mo: known only by its month (lib/eventDates). Known only by its year, it has no start to judge by.
+const daysOf = (p: any) => {
+  const mo = monthOnly(p);
+  return {
+    'data-start': mo && isWholeYear(p.data.eventStartDate, p.data.eventEndDate) ? '' : iso(p.data.eventStartDate),
+    'data-end': iso(p.data.eventEndDate), 'data-tz': tzOf(p), 'data-mo': mo ? '' : undefined,
+  };
+};
 
 // A real photo where the guide has one (the same 640px WebP the home wall
 // serves from our own domain); no photo, no image — never a stand-in.
@@ -205,7 +209,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
             const st = runState(p);
             const ph = photoOf(p);
             return (
-              <a class="ev-end-card" href={card.href(p.id)} hidden={spare} data-spare={spare ? '' : undefined} data-start={iso(p.data.eventStartDate)} data-end={iso(p.data.eventEndDate)} data-tz={tzOf(p)}>
+              <a class="ev-end-card" href={card.href(p.id)} hidden={spare} data-spare={spare ? '' : undefined} {...daysOf(p)}>
                 {ph && <img class="ev-end-img" src={ph.src} alt="" loading="lazy" decoding="async" width="640" height="360" style={`object-position:${ph.pos}`} />}
                 <span class="ev-end-body">
                   <span class="ev-end-top">
@@ -236,7 +240,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
                 const st = runState(p);
                 const b = badge(p);
                 return (
-                  <li hidden={endingCards.includes(p)} data-category={cat} data-start={iso(p.data.eventStartDate)} data-end={iso(p.data.eventEndDate)} data-tz={tzOf(p)} data-bt={b?.top} data-bd={b?.day}>
+                  <li hidden={endingCards.includes(p)} data-category={cat} {...daysOf(p)} data-bt={b?.top} data-bd={b?.day}>
                     <a class="ev-row" href={card.href(p.id)}>
                       <span class="ev-badge ev-badge--now" aria-hidden="true"><span class="ev-badge-day">●</span></span>
                       {((ph) => <span class:list={['ev-thumb', !ph && 'ev-thumb--brand']} aria-hidden="true">{ph ? <img src={ph.src} alt="" loading="lazy" decoding="async" width="160" height="120" style={`object-position:${ph.pos}`} /> : <BrandPin size={26} />}</span>)(photoOf(p))}
@@ -320,10 +324,10 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
     const shown = rows.slice(0, CAP);
     const rest = rows.slice(CAP);
     const li = ({ p, cat, b }: { p: any; cat: Cat; b: any }) => (
-      <li data-category={cat} data-start={iso(p.data.eventStartDate)} data-end={iso(p.data.eventEndDate)} data-tz={tzOf(p)}>
+      <li data-category={cat} {...daysOf(p)}>
         <a class="ev-row" href={card.href(p.id)}>
           <span class="ev-badge" aria-hidden="true">
-            {b ? (<><span class="ev-badge-top">{b.top}</span><span class="ev-badge-day">{b.day}</span></>) : <span class="ev-badge-day">–</span>}
+            {b ? (<>{b.top && <span class="ev-badge-top">{b.top}</span>}<span class="ev-badge-day">{b.day}</span></>) : <span class="ev-badge-day">–</span>}
           </span>
           {((ph) => <span class:list={['ev-thumb', !ph && 'ev-thumb--brand']} aria-hidden="true">{ph ? <img src={ph.src} alt="" loading="lazy" decoding="async" width="160" height="120" style={`object-position:${ph.pos}`} /> : <BrandPin size={26} />}</span>)(photoOf(p))}
           <span class="ev-main">
@@ -396,10 +400,10 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
               // Dated like every other row: an event archived by the build's
               // date may still be on by its venue's (Codex C1, 10-01).
               return (
-                <li data-category={cat} data-start={iso(p.data.eventStartDate)} data-end={iso(p.data.eventEndDate)} data-tz={tzOf(p)}>
+                <li data-category={cat} {...daysOf(p)}>
                   <a class="ev-row" href={card.href(p.id)}>
                     <span class="ev-badge" aria-hidden="true">
-                      {b ? (<><span class="ev-badge-top">{b.top}</span><span class="ev-badge-day">{b.day}</span></>) : <span class="ev-badge-day">–</span>}
+                      {b ? (<>{b.top && <span class="ev-badge-top">{b.top}</span>}<span class="ev-badge-day">{b.day}</span></>) : <span class="ev-badge-day">–</span>}
                     </span>
                     {((ph) => <span class:list={['ev-thumb', !ph && 'ev-thumb--brand']} aria-hidden="true">{ph ? <img src={ph.src} alt="" loading="lazy" decoding="async" width="160" height="120" style={`object-position:${ph.pos}`} /> : <BrandPin size={26} />}</span>)(photoOf(p))}
                     <span class="ev-main">
@@ -422,7 +426,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
 </div>
 
 <script>
-  import { evState, daysLeft, dayIn, dayOf } from '../lib/evDay';
+  import { evState, daysLeft, dayIn, dayOf, sortDay } from '../lib/evDay';
   // Progressive: without this script every event is still a link on the page
   // and the "days left" is as of the morning's build.
   const fill = (s: string, n: number | string, key = 'n') => s.split(`{${key}}`).join(String(n));
@@ -508,8 +512,9 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
             if (b && Number.isFinite(d.getTime())) {
               b.classList.remove('ev-badge--now');
               b.textContent = '';
-              const top = document.createElement('span'); top.className = 'ev-badge-top'; top.textContent = pastMonth.format(d);
-              const day = document.createElement('span'); day.className = 'ev-badge-day'; day.textContent = String(d.getUTCDate());
+              const mo = li.dataset.mo !== undefined;
+              const top = document.createElement('span'); top.className = 'ev-badge-top'; top.textContent = mo ? '' : pastMonth.format(d);
+              const day = document.createElement('span'); day.className = 'ev-badge-day'; day.textContent = mo ? pastMonth.format(d) : String(d.getUTCDate());
               b.append(top, day);
             }
             li.hidden = false;
@@ -575,7 +580,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
         const more = g.querySelector<HTMLDetailsElement>('[data-ev-more]');
         const items = [...g.querySelectorAll<HTMLElement>('li[data-category]')]
           .filter((li) => !li.hasAttribute('data-over'))
-          .sort((a, b) => (dayOf(a.dataset.start) || 0) - (dayOf(b.dataset.start) || 0));
+          .sort((a, b) => sortDay(a) - sortDay(b));
         main.append(...items.slice(0, more ? CAP : items.length));
         const rest = more ? items.slice(CAP) : [];
         if (more) {

@@ -1,4 +1,5 @@
 import type { Lang } from './ui';
+import { withArticle } from './country-article.mjs';
 
 // The eSIM country page's redesign strings (2026-10-05, owner's "UAE eSIM
 // 개선안" mock-up), kept beside the older esim.* keys in ui.ts, which the page
@@ -50,7 +51,7 @@ export const ESIM_PAGE_STRINGS = {
     phTitle: 'Will an eSIM work on my phone?',
     phDek: 'Two things must both be true: the phone supports eSIM, and it is not locked to a carrier. A locked phone can install an eSIM and still never connect.',
     phFast: 'Fastest way',
-    phDial: 'Dial it in your phone app — if an EID appears in the list, the phone supports eSIM.',
+    phDial: 'Dial it in your phone app. If an EID appears in the list, the phone supports eSIM.',
     iosPath: 'Settings → Mobile data (Cellular) → if “Add eSIM” is there, it is supported',
     iosNote: 'Most iPhones from the XS and XR on support eSIM; of those sold in mainland China, only a few recent models do, and inside mainland China an eSIM from abroad cannot be installed. Lock status: Settings → General → About → Carrier Lock should read “No SIM restrictions”.',
     andPath: 'Samsung: Settings → Connections → SIM manager → Add eSIM. Pixel: Settings → Network & internet → SIMs → Add, then “Download a SIM instead?”. If either is there, it is supported',
@@ -150,7 +151,7 @@ export const ESIM_PAGE_STRINGS = {
     stDone: '{n} / 5 완료',
     stSaved: '체크 상태는 이 브라우저에만 저장돼요.',
     monTitle: '{country} 가기 좋은 달은?',
-    monText: '{months} — {country} 필수정보 가이드가 권하는 시기',
+    monText: '{months} ({country} 필수정보 가이드가 권하는 시기)',
     monBtn: '언제 갈까 →',
     guidesLink: '{country} 가이드 {n}편 →',
     ctaTag: '실시간 요금 비교',
@@ -226,7 +227,7 @@ export const ESIM_PAGE_STRINGS = {
     stDone: '{n} / 5 完了',
     stSaved: 'チェックはこのブラウザにだけ保存されます。',
     monTitle: '{country}のベストシーズンは？',
-    monText: '{months} — {country}の基本情報ガイドがすすめる時期',
+    monText: '{months}（{country}の基本情報ガイドがすすめる時期）',
     monBtn: 'いつ行く？ →',
     guidesLink: '{country}のガイド{n}本 →',
     ctaTag: 'リアルタイム料金比較',
@@ -378,7 +379,7 @@ export const ESIM_PAGE_STRINGS = {
     stDone: '已完成 {n} / 5',
     stSaved: '勾选状态只保存在这个浏览器里。',
     monTitle: '{country}什么时候去最好？',
-    monText: '{months}——{country}实用指南推荐的季节',
+    monText: '{months}（{country}实用指南推荐的季节）',
     monBtn: '什么时候去 →',
     guidesLink: '{country}指南{n}篇 →',
     ctaTag: '实时价格比较',
@@ -398,6 +399,6 @@ export function esimPageT(lang: Lang) {
   return (key: EsimPageKey, vars: Record<string, string | number> = {}): string => {
     const table = (ESIM_PAGE_STRINGS[lang] ?? ESIM_PAGE_STRINGS.en) as Record<string, string>;
     const raw = table[key] ?? ESIM_PAGE_STRINGS.en[key];
-    return Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw);
+    return withArticle(Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw));
   };
 }

@@ -59,9 +59,9 @@ const svg = (n: string, s = 18) => `<svg width="${s}" height="${s}" viewBox="0 0
 type Kind = { k: string; icon: string; title: string; hint: string; checks: string[]; tag: string; ph: string; fields: string[]; link?: [string, string] };
 const L: Record<Lang, any> = {
   en: {
-    metaTitle: 'Contact', metaDesc: 'Get in touch with Wander Atlas — corrections, questions, and feedback.',
+    metaTitle: 'Contact', metaDesc: 'Get in touch with Wander Atlas: corrections, questions and feedback.',
     pill: 'Contact', h1: 'Contact us', accent: "We'd love to hear from you",
-    dek: "Spotted something out of date, or have a question about planning a trip? Places close and prices change, and we genuinely want to keep our guides accurate — so corrections, questions and feedback are all welcome.",
+    dek: "Spotted something out of date, or have a question about planning a trip? Places close and prices change, and we want to keep our guides accurate, so corrections, questions and feedback are all welcome.",
     copyAddr: 'Copy address', copied: 'Copied ✓', replyNote: 'We aim to reply to genuine questions and corrections.', social: 'Find us on social', photoTag: 'Photo',
     pickH: 'What is it about?', pickSub: 'Pick one and we will fill in the subject and what to include.',
     howH: 'Writing it like this gets a faster answer', to: 'To', subject: 'Subject', subjectInput: 'Subject detail', bodyLbl: 'Message', open: 'Write in mail app', copyAll: 'Copy text',
@@ -77,7 +77,7 @@ const L: Record<Lang, any> = {
     ] as Kind[],
   },
   ko: {
-    metaTitle: '문의', metaDesc: 'Wander Atlas에 문의하기 — 오류 신고, 질문, 의견을 보내주세요.',
+    metaTitle: '문의', metaDesc: 'Wander Atlas에 문의하기. 오류 신고, 질문, 의견을 보내 주세요.',
     pill: '문의하기', h1: '연락하기', accent: '편하게 들려주세요',
     dek: '오래된 정보를 발견하셨거나 여행 계획에 관해 궁금한 점이 있으신가요? 문을 닫는 곳도 있고 가격도 바뀝니다. 가이드를 정확하게 유지하고 싶으니 오류 신고, 질문, 의견 무엇이든 부담 없이 알려주세요.',
     copyAddr: '주소 복사', copied: '복사했어요 ✓', replyNote: '진지한 질문과 오류 신고에는 답변을 드리려 노력합니다.', social: 'SNS에서도 만나요', photoTag: '사진',
@@ -95,7 +95,7 @@ const L: Record<Lang, any> = {
     ] as Kind[],
   },
   ja: {
-    metaTitle: 'お問い合わせ', metaDesc: 'Wander Atlasへのお問い合わせ — 訂正、ご質問、ご意見をお寄せください。',
+    metaTitle: 'お問い合わせ', metaDesc: 'Wander Atlasへのお問い合わせ。訂正、ご質問、ご意見をお寄せください。',
     pill: 'お問い合わせ', h1: 'お問い合わせ', accent: 'お気軽にお聞かせください',
     dek: '古い情報を見つけた、あるいは旅行の計画について質問がありますか？ お店が閉店したり価格が変わったりします。ガイドを正確に保ちたいので、訂正・ご質問・ご意見、何でもお知らせください。',
     copyAddr: 'アドレスをコピー', copied: 'コピーしました ✓', replyNote: '真摯なご質問や訂正には返信するよう努めています。', social: 'SNSでも会いましょう', photoTag: '写真',
@@ -131,13 +131,13 @@ const L: Record<Lang, any> = {
     ] as Kind[],
   },
   zh: {
-    metaTitle: '联系我们', metaDesc: '联系 Wander Atlas——纠错、提问和反馈。',
+    metaTitle: '联系我们', metaDesc: '联系 Wander Atlas：纠错、提问和反馈。',
     pill: '联系我们', h1: '联系我们', accent: '随时告诉我们',
     dek: '发现了过时的信息，或对行程规划有疑问？店家会关门、价格会变动，我们真心希望让指南保持准确，所以纠错、提问、反馈都欢迎告诉我们。',
     copyAddr: '复制地址', copied: '已复制 ✓', replyNote: '我们会尽力回复真诚的提问与纠错。', social: '社交媒体上见', photoTag: '照片',
     pickH: '想联系我们什么事？', pickSub: '选一项，我们会帮你填好邮件标题和需要写的内容。',
     howH: '这样写能更快得到回复', to: '收件人', subject: '标题', subjectInput: '标题内容', bodyLbl: '正文', open: '用邮件应用撰写', copyAll: '复制内容',
-    sosH: '旅途中遇到紧急情况', sosP: '这是一个信息类旅行网站。遇到紧急情况，请务必拨打所在国家的当地紧急电话。', sosBtn: '各国紧急电话 →',
+    sosH: '旅途中遇到紧急情况', sosP: '这是一个信息类旅行网站。遇到紧急情况，请务必拨打当地的紧急电话。', sosBtn: '各地紧急电话 →',
     beforeH: '发邮件之前',
     before: [['编辑原则 →', 'AI 帮到哪一步，谁来审核', '/about'], ['数据来源与计算 →', '拥挤度、营业时间、气候数字的出处与引用方法', '/methodology'], ['隐私政策 →', '我们如何处理订阅与数据', '/privacy']],
     kinds: [

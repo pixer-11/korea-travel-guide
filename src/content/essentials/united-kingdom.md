@@ -1,7 +1,7 @@
 ---
 country: "United Kingdom"
 title: "United Kingdom Travel Essentials: Visa, Transport & More"
-description: "Know before you go to United Kingdom — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."
+description: "Know before you go to the United Kingdom — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."
 lastReviewed: 2026-12-02
 draft: false
 ---

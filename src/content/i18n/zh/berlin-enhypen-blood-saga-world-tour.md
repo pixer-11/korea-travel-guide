@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-enhypen-blood-saga-world-tour
-srcHash: '30755692fbdd'
+srcHash: a2079e362b31
 title: ENHYPEN BLOOD SAGA世界巡演柏林站：日期、门票与场馆
 description: ENHYPEN BLOOD SAGA世界巡演柏林站共两场，日程为2027年3月5日和6日，地点为弗里德里希斯海因（Friedrichshain）的Uber Arena。
 quickAnswer: ENHYPEN BLOOD SAGA世界巡演柏林站共两场，日程为2027年3月5日和6日，地点为弗里德里希斯海因（Friedrichshain）的Uber Arena。第二场是因需求旺盛而加开的加场（德语称Zusatzshow）。门票和演出详情由场馆在其官网uber-arena.de上发布。
@@ -28,8 +28,8 @@ faq:
 
 需要记住的日期有两个：
 
-- **2027年3月5日（星期四）**：柏林站原定场次
-- **2027年3月6日（星期五）**：因需求旺盛而加开的场次，德语标注为*Zusatzshow*
+- **2027年3月5日（星期五）**：柏林站原定场次
+- **2027年3月6日（星期六）**：因需求旺盛而加开的场次，德语标注为*Zusatzshow*
 
 两场的门票和演出信息均发布在场馆官网uber-arena.de的官方演出页面上。座位图、开门时间和入场规定都以该页面为准。不少粉丝对其他渠道的转售票心存戒备，只认官方链接。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: united-kingdom
-srcHash: 60dedfbca924
+srcHash: fca1dffc47b7
 title: 'Lo esencial para viajar al Reino Unido: visado, transporte y más'
 description: 'Lo que debes saber antes de viajar al Reino Unido: visado y requisitos de entrada vigentes, cómo moverte, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---

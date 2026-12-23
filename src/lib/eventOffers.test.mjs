@@ -16,6 +16,9 @@ test('resellers and aggregators are refused', () => {
     'https://en.wikipedia.org/wiki/x',
     'https://www.facebook.com/events/1234',
     'https://wanderatlasguides.com/posts/x/', // our own page is not the offer
+    'https://askjapantickets.com/event/ateez-world-tour/', // buys a ticket for you; not the sale
+    'https://www.japanconcerttickets.com/event/ateez-in-tokyo-2027-02-02/',
+    'https://www.runningcalendar.co.nz/calendar/running/marathons/', // a list of races
   ]) assert.equal(normalizeOffer({ url }), null, url);
 });
 
@@ -34,6 +37,16 @@ test('free is stored only with a usable currency', () => {
 test('free and a ticket page can coexist', () => {
   assert.deepEqual(normalizeOffer({ url: 'https://example.org/register', free: true, currency: 'JPY' }),
     { url: 'https://example.org/register', free: true, currency: 'JPY' });
+});
+
+test('ordinary sellers with a similar look are kept', () => {
+  for (const url of [
+    'https://ticketplus.com.tw/',
+    'https://www.ticket2u.com.my/event/51414/borneo-half-marathon-2027',
+    'https://t.pia.jp/pia/event/event.do?eventCd=1',
+    'https://feverup.com/m/868870',
+    'https://www.teleticket.com.pe/campaign/fuerza-regida',
+  ]) assert.deepEqual(normalizeOffer({ url }), { url }, url);
 });
 
 // The reverse direction: a rule that refuses everything would pass the tests

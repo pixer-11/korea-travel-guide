@@ -2,15 +2,35 @@
 // wears. The home's monthly picks had this (HomePage.fmtEventDates); the
 // events hubs showed month headers only, so a reader had to open the excerpt
 // to learn when (UX audit 2026-08-23). One helper, both places.
-export function fmtEventRange(start, end, locale = 'en') {
+// A run into the next year says which one it ends in: "Nov 21 – Apr 11, 2027".
+// monthOnly: an event we know only by its month (isMonthOnlyEvent) is "December",
+// never "Dec 1 – 31", and one known only by its year is "2026".
+export function fmtEventRange(start, end, locale = 'en', monthOnly = false) {
   if (!start) return '';
-  const f = new Intl.DateTimeFormat(locale, { month: 'short', day: 'numeric' });
   const s = new Date(start);
-  const e = new Date(end ?? start);
   if (Number.isNaN(s.getTime())) return '';
-  if (Number.isNaN(e.getTime()) || s.getTime() === e.getTime()) return f.format(s);
-  return `${f.format(s)} – ${f.format(e)}`;
+  const e = Number.isNaN(new Date(end ?? start).getTime()) ? s : new Date(end ?? start);
+  if (monthOnly && isWholeYear(s, e)) return yearOf(s, locale);
+  const cjk = { ko: '~', ja: '～', zh: '至' }[locale.slice(0, 2)];
+  const laterYear = s.getUTCFullYear() !== e.getUTCFullYear();
+  const unit = monthOnly ? { month: cjk ? 'short' : 'long' } : { month: 'short', day: 'numeric' };
+  const f = new Intl.DateTimeFormat(locale, { ...unit, timeZone: 'UTC' });
+  const last = laterYear ? new Intl.DateTimeFormat(locale, { ...unit, year: 'numeric', timeZone: 'UTC' }).format(e) : f.format(e);
+  if (f.format(s) === last) return last;
+  // Within one month the month is said once: "Jan 7 – 8", "1월 7일~8일", "7–8 ene".
+  // Joined by hand for ko/ja/zh: ICU writes their short ranges as "01/07～01/08".
+  const oneMonth = s.toISOString().slice(0, 7) === e.toISOString().slice(0, 7);
+  if (!oneMonth || monthOnly) return `${f.format(s)}${cjk ?? ' – '}${last}`;
+  if (cjk) return `${f.format(s)}${cjk}${e.getUTCDate()}${cjk === '~' ? '일' : '日'}`;
+  return f.formatRange(s, e);
 }
+
+/** January 1 to December 31: the announcement gave a year and nothing more. */
+export const isWholeYear = (start, end) => {
+  const s = new Date(start), e = new Date(end ?? start);
+  return s.getUTCMonth() === 0 && s.getUTCDate() === 1 && e.getUTCMonth() === 11 && e.getUTCDate() === 31 && s.getUTCFullYear() === e.getUTCFullYear();
+};
+const yearOf = (d, locale) => new Intl.DateTimeFormat(locale, { year: 'numeric', timeZone: 'UTC' }).format(d);
 
 // "October 3 – 4, 2026": the long form an event guide states itself. monthOnly
 // stops at "February 2027" for events that only have a month (isMonthOnlyEvent).
@@ -18,6 +38,7 @@ export function fmtEventLong(start, end, locale = 'en', monthOnly = false) {
   try {
     const fmt = new Intl.DateTimeFormat(locale, { year: 'numeric', month: 'long', ...(monthOnly ? {} : { day: 'numeric' }), timeZone: 'UTC' });
     const s = new Date(start), e = new Date(end || start);
+    if (monthOnly && isWholeYear(s, e)) return yearOf(s, locale);
     const range = fmt.formatRange(s, e);
     // ICU writes a ja/zh RANGE numerically ("2026/10/03～2026/10/04") even
     // when asked for the long month; join two long dates instead.
@@ -75,3 +96,6 @@ export function isMonthOnlyEvent(start, end, body) {
   if (!Number.isNaN(e.getTime()) && dayAfterEnd.getUTCDate() === 1) return true;
   return !namesFirstOfMonth(String(body ?? ''), s);
 }
+
+/** The same question of a post, English body and all. @param {any} p */
+export const monthOnly = (p) => isMonthOnlyEvent(p?.data?.eventStartDate, p?.data?.eventEndDate, p?.body);

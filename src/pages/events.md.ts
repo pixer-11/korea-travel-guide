@@ -3,6 +3,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { isEventPast, eventSortValue } from '../lib/eventStatus';
 import { eventSchemaName } from '../lib/eventName';
+import { fmtEventLong, monthOnly } from '../lib/eventDates.mjs';
 import { SITE } from '../siteConfig';
 
 // Machine-readable feed of upcoming events for AI assistants / agents. Same data
@@ -29,7 +30,8 @@ export const GET: APIRoute = async ({ site }) => {
     const d = p.data;
     const s = fmt(d.eventStartDate);
     const e = fmt(d.eventEndDate);
-    const dates = s ? (e && e !== s ? `${s} to ${e}` : s) : 'Date to be announced';
+    const dates = !s ? 'Date to be announced' : monthOnly(p) ? `${fmtEventLong(d.eventStartDate, d.eventEndDate, 'en', true)} (days not announced)`
+      : e && e !== s ? `${s} to ${e}` : s;
     return (
       `- **${cleanTitle(d.title)}** — ${d.region}, ${d.country ?? 'South Korea'} · ${dates}\n` +
       `  ${d.description}\n` +

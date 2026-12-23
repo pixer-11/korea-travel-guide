@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: tokyo-ateez-world-tour-zero-to-all
-srcHash: '2564fce13acc'
+srcHash: 09521b63ced4
 title: 'Gira mundial de ATEEZ «Zero to All»: fechas, entradas y recinto (Tokio)'
 description: La gira mundial «Zero to All» de ATEEZ tiene dos fechas en Tokio, el 2 y el 3 de febrero de 2027, en el Primer Gimnasio del Estadio Nacional de Yoyogi, a pocos pasos de la estación JR de Harajuku.
-quickAnswer: 'La gira mundial «Zero to All» de ATEEZ tiene dos fechas en Tokio: el 2 y el 3 de febrero de 2027. Ambos conciertos son en el Primer Gimnasio del Estadio Nacional de Yoyogi (Yoyogi National Stadium 1st Gymnasium), a pocos pasos de la estación JR de Harajuku. Las entradas para Tokio figuran en askjapantickets.com. La organización corre a cargo de KQ Entertainment, la agencia del grupo.'
+quickAnswer: 'La gira mundial «Zero to All» de ATEEZ tiene dos fechas en Tokio: el 2 y el 3 de febrero de 2027. Ambos conciertos son en el Primer Gimnasio del Estadio Nacional de Yoyogi (Yoyogi National Stadium 1st Gymnasium), a pocos pasos de la estación JR de Harajuku. Las puertas abren a las 17:30 y ambos conciertos empiezan a las 18:30. Las entradas se asignan por sorteo entre miembros del club de fans en la web oficial japonesa del grupo, ateez-official.jp, y con una entrada revendida no se permite el acceso. La organización corre a cargo de KQ Entertainment, la agencia del grupo.'
 faq:
   - q: ¿Cuándo y dónde son los conciertos de «Zero to All» de ATEEZ en Tokio?
     a: Las fechas en Tokio son el 2 y el 3 de febrero de 2027. Los dos conciertos son en el Primer Gimnasio del Estadio Nacional de Yoyogi, en el distrito de Shibuya.
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas para Tokio, junto con las categorías de asiento y los precios, figuran en askjapantickets.com. La organizadora es KQ Entertainment.
+    a: Por sorteo, a través de la web oficial japonesa de ATEEZ, ateez-official.jp. Hasta el 24 de diciembre de 2026 solo se habían anunciado rondas para miembros del club de fans, y la segunda se cerró el 13 de diciembre. Las webs que ofrecen comprar la entrada por usted son servicios de compra por encargo o de reventa, no la venta oficial.
   - q: ¿Cuál es la estación más cercana al recinto?
     a: La estación JR de Harajuku, en la línea Yamanote. Desde la salida Omotesando se llega a pie en pocos minutos. Justo al lado está también la estación Meiji-jingumae «Harajuku», de las líneas Chiyoda y Fukutoshin, y la estación de Shibuya queda a unos 15 minutos andando.
   - q: ¿Hace falta identificación para entrar?
-    a: En los conciertos de pabellón en Japón es habitual que las entradas sean nominativas, y el personal puede pedir un documento de identidad con fotografía. Los aficionados extranjeros suelen llevar consigo el pasaporte.
+    a: Sí, así que lleve el pasaporte. En la puerta se comprueba el documento original con fotografía, al azar con las entradas normales y siempre con las de categoría superior. Solo pueden entrar la persona agraciada en el sorteo y el acompañante registrado.
   - q: ¿Qué más hay cerca del recinto?
     a: El parque Yoyogi, el santuario Meiji Jingu, la calle Takeshita y la avenida Omotesando quedan a poca distancia a pie. Bajando la cuesta se llega enseguida a las calles comerciales y de restaurantes de Shibuya.
 ---
@@ -24,15 +24,19 @@ Las fechas en Tokio son el 2 y el 3 de febrero de 2027. ATEEZ actúa ambas noche
 
 Merece la pena contemplar el edificio antes de que se apaguen las luces. Lo diseñó Kenzo Tange para los Juegos Olímpicos de Tokio de 1964. Su cubierta colgante pende de dos mástiles de hormigón y desciende en una amplia curva hacia la calle. Como en el interior no hay columnas, las gradas se elevan con fuerte pendiente por los cuatro costados. Incluso desde las últimas filas se mira hacia abajo, a la pista, y no a lo lejos como en una nave alargada.
 
-## Entradas y página de venta
+## Entradas por sorteo para el club de fans
 
-La página de entradas de estos conciertos es askjapantickets.com, donde figura el canal oficial de venta para las fechas de Tokio. Allí se indican también los precios y las categorías de asiento. En Japón, comprar en la reventa fuera de los canales oficiales entraña riesgos por varios motivos:
+Las entradas se venden a través de la web oficial japonesa de ATEEZ, ateez-official.jp. Hasta el 24 de diciembre de 2026 solo se habían anunciado sorteos para miembros del club de fans. Las solicitudes se hacían en ticket board, un servicio japonés de entradas electrónicas, y la segunda ronda se cerró el 13 de diciembre. Si hay más ventas, se anunciarán en esa misma web.
 
-- las entradas suelen ir vinculadas al nombre del comprador
-- en los accesos de los pabellones japoneses, el personal puede pedir un documento de identidad con fotografía
-- las entradas digitales suelen guardarse en una aplicación y no muestran el número de asiento hasta el mismo día
+A quien viaje desde el extranjero le conviene conocer las normas que figuran allí:
 
-Precisamente por eso, quienes viajan desde el extranjero suelen llevar el pasaporte encima.
+- Solo pueden entrar la persona agraciada en el sorteo y el acompañante que haya registrado.
+- En la puerta se comprueba un documento de identidad con fotografía, al azar con las entradas normales y siempre con las de categoría superior. Vale el pasaporte, pero tiene que ser el original.
+- Está prohibido ceder la entrada, incluso gratis. Si se descubre que una entrada es revendida, se deniega el acceso sin reembolso.
+
+Varias webs en inglés ofrecen comprar la entrada por usted. Son servicios de compra por encargo o de reventa, no la venta oficial, y a sus entradas se les aplican las mismas normas.
+
+Si las fechas de Tokio no encajan, la gira pasa también por el GLION Arena Kobe el 13 y el 14 de febrero de 2027.
 
 ## Cómo llegar a Yoyogi la noche del concierto
 

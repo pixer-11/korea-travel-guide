@@ -13,6 +13,9 @@
 // cannot be exercised outside the build is a module nobody tests. These stay
 // pure functions over data the caller loads.
 
+import { comesBackHere } from './eventRecurrence.mjs';
+import { isWholeYear } from './eventDates.mjs';
+
 export const MONTHS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
 export const MONTH_SLUGS = [
@@ -47,6 +50,7 @@ const tiedAtTop = (values, dir) => {
   const best = dir === 'desc' ? Math.max(...values) : Math.min(...values);
   return values.filter((v) => v === best).length;
 };
+const ties = (values, v) => values.filter((x) => x === v).length;
 
 /**
  * Everything one country-month page needs. Pure: same inputs, same output.
@@ -97,14 +101,28 @@ export function whenToGo(country, month, { countryFacts, events = [], posts = []
   // template, so linking them would point crawlers at pages we told them to
   // ignore — only future one-offs and recurring events qualify. A week of
   // grace keeps a just-finished event linked while its tense repair lands.
+  // An event belongs to every month it is on, not only the one it opens in:
+  // London's Van Eyck show runs from November to April and January's page did
+  // not know it (2026-12-24).
+  const y = month >= thisMonth ? y0 : y0 + 1;
+  const from = Date.UTC(y, month - 1, 1), next = Date.UTC(y, month, 1);
+  const todayMs = Date.parse(todayIso);
+  const inRun = (s, e) => {
+    const a = new Date(s), b = new Date(e);
+    const span = (b.getUTCFullYear() - a.getUTCFullYear()) * 12 + b.getUTCMonth() - a.getUTCMonth();
+    return (month - 1 - a.getUTCMonth() + 12) % 12 <= span;
+  };
   const eventPosts = posts
     .filter((p) => p.data.category === 'event' && !p.data.draft)
     .filter((p) => (p.data.country ?? 'South Korea') === country)
     .filter((p) => {
-      const t = p.data.eventStartDate instanceof Date ? p.data.eventStartDate.getTime() : Date.parse(p.data.eventStartDate);
-      if (!Number.isFinite(t)) return false;
-      if (new Date(t).getUTCMonth() + 1 !== month) return false;
-      return p.data.eventRecurring || t >= now - 7 * 86400e3;
+      const s = new Date(p.data.eventStartDate).getTime();
+      if (!Number.isFinite(s) || isWholeYear(s, p.data.eventEndDate)) return false; // only its year is known
+      const e = Math.max(s, new Date(p.data.eventEndDate ?? p.data.eventStartDate).getTime() || s);
+      const opens = new Date(s).getUTCMonth() + 1 === month;
+      if (e >= todayMs && (opens ? s >= from : s < next && e >= from)) return true;
+      if (opens && s >= now - 7 * 86400e3) return true;
+      return comesBackHere(p.data) && inRun(s, e);
     })
     .sort((a, b) => {
       const ta = a.data.eventStartDate instanceof Date ? a.data.eventStartDate.getTime() : Date.parse(a.data.eventStartDate);
@@ -130,11 +148,19 @@ export function whenToGo(country, month, { countryFacts, events = [], posts = []
     rain: here.rain,
     // Where this month sits in the year — the comparison a traveller is making.
     heatRank: rank(highs, here.hi, 'desc'),
+    coolRank: rank(highs, here.hi, 'asc'),
     rainRank: rank(rains, here.rain, 'desc'),
+    dryRank: rank(rains, here.rain, 'asc'),
     driest: rank(rains, here.rain, 'asc') === 1 && tiedAtTop(rains, 'asc') === 1,
     coolest: rank(highs, here.hi, 'asc') === 1 && tiedAtTop(highs, 'asc') === 1,
     hottest: rank(highs, here.hi, 'desc') === 1 && tiedAtTop(highs, 'desc') === 1,
     wettest: rank(rains, here.rain, 'desc') === 1 && tiedAtTop(rains, 'desc') === 1,
+    heatTies: ties(highs, here.hi),
+    rainTies: ties(rains, here.rain),
+    // Singapore's highs span one degree and New York's rain is much the same all
+    // year: there a rank says nothing (yearPlace).
+    heatFlat: Math.max(...highs) - Math.min(...highs) <= 3,
+    rainEven: Math.min(...rains) > 0 && Math.max(...rains) <= 1.85 * Math.min(...rains),
     // Share of the year's rain that falls this month, rounded — a monsoon month
     // is obvious in this number in a way that millimetres alone are not.
     rainShare: yearRain ? Math.round((here.rain / yearRain) * 100) : 0,
@@ -152,6 +178,28 @@ export function whenToGo(country, month, { countryFacts, events = [], posts = []
   };
 }
 
+
+/**
+ * The month's place in its year, as the string to say it with and the rank inside.
+ * "The 11th warmest month" is arithmetic, and five Thai months cannot all be "the
+ * second-coolest". People name the top three from the nearer end, call the next few
+ * warmer or cooler than most, and say so when the year hardly changes. The rank is 2 or 3.
+ */
+export function yearPlace(d) {
+  const place = (up, down, tied, [top, topTie, nth, above, mid, below, nthLow, lowTie, low]) => {
+    const r = Math.min(up, down), high = up < down;
+    if (r === 1 && tied === 1) return [high ? top : low];
+    if (tied === 1 && r <= 3) return [high ? nth : nthLow, r];
+    if (r <= 3 && r + tied <= 5) return [high ? topTie : lowTie];
+    // Of the other eleven months, more than half on one side of it.
+    return down - 1 >= 6 ? [above] : up - 1 >= 6 ? [below] : [mid];
+  };
+  const heat = d.heatFlat ? ['wtg.heatFlat'] : place(d.heatRank, d.coolRank, d.heatTies,
+    ['wtg.hottest', 'wtg.hotTie', 'wtg.heatRank', 'wtg.warmer', 'wtg.heatMid', 'wtg.cooler', 'wtg.coolRank', 'wtg.coolTie', 'wtg.coolest']);
+  const rain = d.rain < 10 ? [d.lo < 0 ? 'wtg.noRainSnow' : 'wtg.noRain'] : d.rainEven ? ['wtg.rainEven'] : place(d.rainRank, d.dryRank, d.rainTies,
+    ['wtg.wettest', 'wtg.wetTie', 'wtg.rainRank', 'wtg.wetter', 'wtg.rainMid', 'wtg.drier', 'wtg.dryRank', 'wtg.dryTie', 'wtg.driest']);
+  return { heat, rain };
+}
 
 /**
  * How one country's twelve months compare TO EACH OTHER.

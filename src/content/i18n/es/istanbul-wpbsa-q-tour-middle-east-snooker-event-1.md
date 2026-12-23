@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: istanbul-wpbsa-q-tour-middle-east-snooker-event-1
-srcHash: 'd85101db113d'
+srcHash: 45fed53db7bf
 title: 'WPBSA Q Tour Middle East Snooker Event 1: fechas, entradas y sede (Estambul)'
 description: Las fechas del WPBSA Q Tour Middle East Snooker Event 1 son del 29 de enero al 1 de febrero de 2027, y su sede es Frame Snooker Academy, en Estambul.
 quickAnswer: 'Las fechas del WPBSA Q Tour Middle East Snooker Event 1 son del 29 de enero al 1 de febrero de 2027, y su sede es Frame Snooker Academy, en Estambul. La organización corre a cargo de la WPBSA, que publica en su web oficial el cuadro, los resultados y la información sobre las inscripciones. En cuanto a las entradas, no hay que pensar en un gran pabellón: al tratarse de un clasificatorio profesional en una academia de snooker, lo normal es encontrar una sala pequeña y silenciosa con el público muy cerca de las mesas.'
 faq:
   - q: ¿Cuándo es el WPBSA Q Tour Middle East Snooker Event 1?
-    a: Las fechas son del 29 de enero al 1 de febrero de 2027, de jueves a domingo, y las últimas rondas se disputan durante el fin de semana final.
+    a: Las fechas son del 29 de enero al 1 de febrero de 2027, de viernes a lunes, y las últimas rondas se disputan al final.
   - q: ¿Dónde es?
     a: La sede de las cuatro jornadas es Frame Snooker Academy, en Estambul. Al ser una academia de snooker y no un pabellón, el público se sienta muy cerca de las mesas.
   - q: ¿Quién lo organiza y dónde pueden consultarse el cuadro y los resultados?
@@ -22,7 +22,7 @@ faq:
 
 Más que un gran espectáculo, se trata de un torneo clasificatorio. Las fechas son del 29 de enero al 1 de febrero de 2027, y la sede de las cuatro jornadas es Frame Snooker Academy, en Estambul. La organización corre a cargo de la WPBSA, el organismo rector del snooker a nivel mundial.
 
-El programa abarca cuatro días, del jueves 29 de enero al domingo 1 de febrero. En las primeras rondas suele haber varias mesas en juego a la vez, y el cuadro se va reduciendo a medida que se acerca el último fin de semana. La WPBSA publica en su web oficial los cuadros y los resultados de las pruebas del Q Tour.
+El programa abarca cuatro días, del viernes 29 de enero al lunes 1 de febrero. En las primeras rondas suele haber varias mesas en juego a la vez, y el cuadro se va reduciendo a medida que se acerca el último día. La WPBSA publica en su web oficial los cuadros y los resultados de las pruebas del Q Tour.
 
 ## Para qué sirve el Q Tour
 

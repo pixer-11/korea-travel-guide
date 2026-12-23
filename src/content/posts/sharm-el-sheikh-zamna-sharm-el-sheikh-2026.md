@@ -38,7 +38,7 @@ draft: true
 eventOrganizer:
   name: Zamna Festival
   url: https://zamnafestival.com
-heldReason: past-event
+heldReason: duplicate
 eventVerifiedOn: '2026-12-23'
 ---
 

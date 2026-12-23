@@ -21,11 +21,11 @@ const langs = [
 <BaseLayout title={`Page not found · ${SITE.name}`} description="This page does not exist." noindex={true}>
   <section class="nf">
     <h1>404</h1>
-    <p class="nf-sub">This page doesn't exist — but the rest of the atlas does.</p>
+    <p class="nf-sub">This page doesn't exist, but the rest of the atlas does.</p>
     <ul class="nf-langs">
       {langs.map((l) => (
         <li>
-          <a href={l.code ? `/${l.code}/` : '/'}>{l.label} — {l.cta} →</a>
+          <a href={l.code ? `/${l.code}/` : '/'}>{l.label}: {l.cta} →</a>
           <span class="nf-more"><a href={`${l.code ? `/${l.code}` : ''}/destinations/`}>{l.dest}</a><a href={`${l.code ? `/${l.code}` : ''}/events/`}>{l.ev}</a></span>
           <span class="nf-hint">{l.search}</span>
         </li>

@@ -1,4 +1,5 @@
 import type { Lang } from './ui';
+import { withArticle } from './country-article.mjs';
 
 // Strings the 2026-09-24 country-hub redesign added (DestinationHub.astro).
 //
@@ -130,6 +131,6 @@ export function destHubT(lang: Lang) {
   return (key: DestHubKey, vars: Record<string, string | number> = {}): string => {
     const table = (DEST_HUB_STRINGS[lang] ?? DEST_HUB_STRINGS.en) as Record<string, string>;
     const raw = table[key] ?? DEST_HUB_STRINGS.en[key];
-    return Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw);
+    return withArticle(Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), raw));
   };
 }

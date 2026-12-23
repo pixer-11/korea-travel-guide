@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: united-arab-emirates
-srcHash: fcf431f45859
+srcHash: 98c056987c64
 title: '아랍에미리트(UAE) 여행 필수 정보: 비자, 교통 수단 등'
 description: 아랍에미리트(UAE) 여행 전 꼭 알아야 할 정보 — 최신 비자 및 입국 규정, 현지 교통수단 이용법, 화폐 정보, 여행 최적기, 긴급 연락처를 공식 출처와 함께 안내합니다.
 ---

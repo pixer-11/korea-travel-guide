@@ -1,20 +1,25 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HeadlineText from './HeadlineText.astro';
 import { siteHref } from '../lib/urls.mjs';
 import PlanTrip from './PlanTrip.astro';
 import Newsletter from './Newsletter.astro';
 import WhenToGoEmailBox from './WhenToGoEmailBox.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { localizeEvent } from '../i18n/events';
 import { holidayLabel } from '../i18n/holidays';
-import { MONTHS, monthSlug, monthComfort } from '../lib/when-to-go.mjs';
+import { MONTHS, monthSlug, monthComfort, yearPlace } from '../lib/when-to-go.mjs';
 import { pickOgPhoto } from '../lib/ogPhoto.mjs';
 import { isIndexableMonthPage, monthPageSignals } from '../lib/thin-page-policy.mjs';
 import { countryCities } from '../lib/city-climate';
 import { snowy } from '../lib/climate-stations.mjs';
 import { climatePeriod, climateSource, climateSources, climatePeriods } from '../i18n/climateSource';
 import { slugifyRegion } from '../lib/slug';
+import { eventShortName, timelessName } from '../lib/eventShortName.mjs';
+import { fmtEventRange, fmtEventLong } from '../lib/eventDates.mjs';
+import { buildToday } from '../lib/buildDay.mjs';
 
 // One country × month page. Every sentence is assembled from measured values —
 // climate normals, holiday dates, our own foot-traffic records — so these build
@@ -31,31 +36,22 @@ const monthShort = (m: number) =>
 const thisMonth = monthName(data.month);
 
 const fill = (key: string, vars: Record<string, string | number>) =>
-  Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), t(key as any));
+  withArticle(Object.entries(vars).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, String(v)), t(key as any) as string));
 
 const title = fill('wtg.title', { country: countryLabel, month: thisMonth });
 const dek = fill('wtg.dek', { country: countryLabel, month: thisMonth });
 
-// Ordinals stay locale-plain ("3" in ko/ja/zh reads correctly inside their
-// phrasings; English gets 3rd). Intl has no ordinal formatter, and inventing one
-// per language is how "the 1th warmest month" ships.
-const ordinal = (n: number) => {
-  if (lang !== 'en') return String(n);
-  const s = ['th', 'st', 'nd', 'rd'][((n % 100) - 20) % 10] || ['th', 'st', 'nd', 'rd'][n % 100] || 'th';
-  return `${n}${s}`;
-};
-
-const heatLine = data.hottest
-  ? fill('wtg.hottest', { country: countryLabel })
-  : data.coolest
-  ? fill('wtg.coolest', { country: countryLabel })
-  : fill('wtg.heatRank', { country: countryLabel, rank: ordinal(data.heatRank) });
-
-const rainLine = data.wettest
-  ? fill('wtg.wettest', { share: data.rainShare })
-  : data.driest
-  ? t('wtg.driest')
-  : fill('wtg.rainRank', { rank: ordinal(data.rainRank), share: data.rainShare });
+// Ranks as words: "the second-coolest month", never "the 11th warmest" (yearPlace).
+const ORDINALS: Record<string, string[]> = { en: ['second', 'third'], ko: ['두', '세'], ja: ['2', '3'], es: ['segundo', 'tercer'], zh: ['二', '三'] };
+const place = yearPlace(data);
+const say = ([key, rank]: any[]) => fill(key, { country: countryLabel, share: data.rainShare, rank: ORDINALS[lang][(rank ?? 2) - 2] });
+// And the word has to suit the thermometer: a 24 °C July is the warmest month, not
+// the hottest, and one with 5 °C days is the coldest.
+const MILD: Record<string, [RegExp, string]> = { en: [/hottest/, 'warmest'], ko: [/더운/, '따뜻한'], ja: [/暑い/, '暖かい'], es: [/caluroso/, 'cálido'] };
+const COLD: Record<string, [RegExp, string]> = { en: [/cool(?=est|er)/i, 'cold'], es: [/fresco/, 'frío'] };
+const suits = (line: string, [re, word]: [RegExp, string] = [/$/, '']) => line.replace(re, (m) => (/^[A-Z]/.test(m) ? word[0].toUpperCase() + word.slice(1) : word));
+const heatLine = suits(suits(say(place.heat), data.hi < 28 ? MILD[lang] : undefined), data.hi <= 12 ? COLD[lang] : undefined);
+const rainLine = say(place.rain);
 
 // With the year: the list is each holiday's NEXT date (lib/when-to-go), so a
 // page built mid-month can hold this year's remaining days and next year's
@@ -146,6 +142,35 @@ const namesItsRegion = (label: string, region?: string | null) => {
   const l = String(label);
   return l.includes(localizePlace(region, lang)) || l.includes(region);
 };
+
+// Event guides first, as links: the best-performing pages and the most efficient
+// tool pages had no way to each other (2026-08). The localized URL only where the
+// translation exists. The day leads, because a plan starts from it; an event we know
+// only by its month, or a yearly one between two editions, says just the month, and
+// between editions its name drops last time's year. What opens in the month comes
+// first, then what is already running, by its last day. Then the seed list
+// (data/events.json), where no guide covers it.
+const recent = buildToday().getTime() - 40 * 86_400_000;
+const ms = (d: any) => new Date(d).getTime();
+const yearOf = (d: any) => new Date(d).getUTCFullYear();
+const dated = (p: any) => !p.monthOnly && (!p.over || ms(p.start) >= recent);
+// A run into the next year carries its own (fmtEventRange).
+const years = [...new Set<number>((data.eventPosts ?? []).filter((p: any) => dated(p) && yearOf(p.start) === yearOf(p.end ?? p.start)).map((p: any) => yearOf(p.start)))];
+const guides = (data.eventPosts ?? []).map((p: any) => {
+  const own = lang !== 'en' && p.titles[lang];
+  const known = dated(p);
+  const name = eventShortName(own || p.title, own ? lang : 'en');
+  return {
+    name: known || !p.over ? name : timelessName(name, own ? lang : 'en'), region: p.region,
+    href: own ? localizePath(`/posts/${p.id}/`, lang) : `/posts/${p.id}/`,
+    at: !known ? Infinity : new Date(p.start).getUTCMonth() + 1 === data.month ? ms(p.start) : 1e14 + ms(p.end ?? p.start),
+    when: !known ? thisMonth : years.length > 1 ? fmtEventLong(p.start, p.end, localeCodes[lang]) : fmtEventRange(p.start, p.end, localeCodes[lang]),
+  };
+});
+const seeds = data.events
+  .filter((e: any) => !(data.eventPosts ?? []).some((p: any) => (p.title ?? '').toLowerCase().includes(String(e.name ?? '').toLowerCase())))
+  .map((e: any) => ({ name: localizeEvent(e.name, lang), region: e.region, href: '', at: Infinity, when: thisMonth }));
+const onThisMonth: { name: string; region: string; href: string; at: number; when: string }[] = [...guides, ...seeds].sort((a, b) => a.at - b.at || 0);
 ---
 
 <BaseLayout image={ogPhoto} title={title} description={dek} lang={lang} localized={true} suppressPopup={true} noindex={monthNoindex}>
@@ -174,7 +199,7 @@ const namesItsRegion = (label: string, region?: string | null) => {
             City and fine in Hanoi, so the city stands beside the verdict
             instead of only in the note at the foot (2026-12-22). */}
         {bandLabel && data.climateCity && <span class="hero-basis">{fill('wtg.idxBasis', { city: localizePlace(data.climateCity, lang) })}</span>}
-        <h1>{title}</h1>
+        <h1><HeadlineText text={title} lang={lang} /></h1>
         <p class="dek">{dek}</p>
       </div>
       <dl class="hero-stats" aria-label={fill('wtg.weather', { month: thisMonth })}>
@@ -223,7 +248,7 @@ const namesItsRegion = (label: string, region?: string | null) => {
             );
           })}
         </ul>
-        <p class="wtg-read">{heatLine} {rainLine}</p>
+        <p class="wtg-read">{[heatLine, rainLine].join(lang === 'ja' || lang === 'zh' ? '' : ' ')}</p>
       </section>
 
       <div class="wtg-side">
@@ -251,32 +276,26 @@ const namesItsRegion = (label: string, region?: string | null) => {
           </p>
         </section>
 
+      </div>
+    </div>
+
+    {/* Its own row: Japan has nineteen events in January, and in the side column
+        they left a screen and a half of empty card beside them. */}
     {hasEvents && (
       <section class="card wtg-ev">
         <h2>{fill('wtg.events', { month: thisMonth })}</h2>
-        <ul class="wtg-list">
-          {/* Event POSTS first, as links — the 2026-08 audit's island fix: the
-              site's best-performing page class (event guides) and its most
-              efficient tool class (these month pages) had no contextual links
-              in either direction. Localized URL only when the translation
-              exists; otherwise the English post, never a 404. */}
-          {(data.eventPosts ?? []).map((p: any) => (
+        {years.length === 1 && <p class="section-dek">{fill('wtg.eventsYear', { year: years[0] })}</p>}
+        <ul class:list={['wtg-list', { 'is-long': onThisMonth.length > 5 }]}>
+          {onThisMonth.map((e) => (
             <li>
-              <a href={lang !== 'en' && p.titles[lang] ? localizePath(`/posts/${p.id}/`, lang) : `/posts/${p.id}/`}>{p.titles[lang] ?? p.title}</a>
-              {!namesItsRegion(p.titles[lang] ?? p.title, p.region) && <span class="wtg-date">{localizePlace(p.region, lang)}</span>}
+              <span class="wtg-when">{e.when}</span>
+              <span>{e.href ? <a href={e.href}>{e.name}</a> : e.name}{!namesItsRegion(e.name, e.region) && <>{' '}<span class="wtg-where">{localizePlace(e.region, lang)}</span></>}</span>
             </li>
           ))}
-          {/* Seed-list events (data/events.json) that no event post covers yet. */}
-          {data.events
-            .filter((e: any) => !(data.eventPosts ?? []).some((p: any) => (p.title ?? '').toLowerCase().includes(String(e.name ?? '').toLowerCase())))
-            .map((e: any) => (
-              <li><span>{localizeEvent(e.name, lang)}</span>{!namesItsRegion(localizeEvent(e.name, lang), e.region) && <span class="wtg-date">{localizePlace(e.region, lang)}</span>}</li>
-            ))}
         </ul>
+        {data.hasEventsPage && <p class="section-more"><a href={localizePath(`/events/${countrySlug}/`, lang)}>{fill('dest.allEvents', { country: countryLabel })}</a></p>}
       </section>
     )}
-      </div>
-    </div>
 
     {cities.length > 1 && (
       <section class="card wtg-cities">
@@ -426,9 +445,13 @@ const namesItsRegion = (label: string, region?: string | null) => {
     border-radius: 999px; font-weight: 600;
     padding: 0.16rem 0.6rem; font-variant-numeric: tabular-nums;
   }
-  /* Where a region label survives, it is the right-hand column, not a word
-     trailing the title. */
-  .wtg-ev .wtg-date { margin-left: auto; padding-left: 0.6rem; }
+  .wtg-ev { margin-top: 1rem; }
+  /* Wide enough for a run that crosses the year: "Nov 20 – Mar 14, 2027". */
+  .wtg-ev li { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: 0.1rem 0.9rem; }
+  @media (min-width: 56rem) { .wtg-ev ul.is-long { columns: 2; column-gap: 2.5rem; } .wtg-ev .is-long li { break-inside: avoid; } }
+  .wtg-when { color: var(--muted); font-size: 0.875rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .wtg-where { color: var(--muted); font-size: 0.875rem; } /* a space before it, not a margin: a margin indents the city when it wraps */
+  @media (max-width: 30rem) { .wtg-ev li { grid-template-columns: minmax(0, 1fr); } }
   .section-more { margin: 0.9rem 0 0; font-size: 0.88rem; }
   .section-more a { color: var(--accent-text); font-weight: 600; text-decoration: none; }
   .section-more a:hover { text-decoration: underline; }

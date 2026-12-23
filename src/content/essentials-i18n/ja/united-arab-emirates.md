@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: united-arab-emirates
-srcHash: fcf431f45859
+srcHash: 98c056987c64
 title: アラブ首長国連邦(UAE)渡航ガイド:ビザ・交通機関・その他必須情報
 description: UAE渡航前に知っておきたい情報――最新のビザ・入国情報、移動手段、通貨事情、ベストシーズン、緊急連絡先を公式情報源とともにご紹介します。
 ---

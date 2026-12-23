@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: philippines
-srcHash: f5a1c6ef624b
+srcHash: 72621b368e43
 title: '필리핀 여행 필수 정보: 비자, 교통 등'
 description: 필리핀 여행 전 꼭 알아야 할 것들 — 최신 비자 및 입국 정보, 교통수단, 환전, 여행 최적기, 긴급 연락처까지 공식 자료를 바탕으로 정리했습니다.
 ---

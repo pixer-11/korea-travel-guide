@@ -18,6 +18,7 @@ import CityYears from './CityYears.astro';
 import countryFactsData from '../../data/country-facts.json';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import { getRegionInfo } from '../i18n/regions';
 import { climateCredit } from '../i18n/climateSource';
 import { monthSpan } from '../i18n/monthSpan';
@@ -455,7 +456,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
             </section>
           )}
           {wtgCountryHref && (
-            <p class="region-wtg-link"><a href={wtgCountryHref}>{t('wtg.countryGuideLink').replace('{country}', countryLabel)} →</a></p>
+            <p class="region-wtg-link"><a href={wtgCountryHref}>{withArticle(t('wtg.countryGuideLink').replace('{country}', countryLabel))} →</a></p>
           )}
         </>
       )}
@@ -543,6 +544,8 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
   .rh-intro { text-align: center; padding-top: clamp(1.2rem, 3vw, 1.8rem); }
   .rh-intro > .wrap > p:not(.rh-save) { color: var(--ink-soft); font-size: 1.15rem; max-width: 46ch; margin: 0.8rem auto 0; }
   .rh-intro .rh-save { justify-content: center; }
+  /* Eight centred lines on a phone have eight different starts to find. */
+  @media (max-width: 760px) { .rh-intro { text-align: start; } .rh-intro > .wrap > p:not(.rh-save) { margin-inline: 0; } .rh-intro .rh-save { justify-content: flex-start; } }
   .rh-save { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 10px 0 14px; }
   .rh-save button { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .88rem; font-weight: 700; color: var(--ink); background: var(--surface); border: 1.5px solid var(--line-strong); border-radius: 999px; padding: 7px 15px; cursor: pointer; }
   .rh-save button[aria-pressed="true"] { background: #7a3b1d; border-color: #7a3b1d; color: #fff; }

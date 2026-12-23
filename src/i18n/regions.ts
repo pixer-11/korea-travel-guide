@@ -35,13 +35,13 @@ const REGION_INFO_EN: Record<string, RegionInfo> = {
   },
   Jeju: {
     blurb:
-      "A volcanic island off the south coast, Jeju is Korea's beach-and-nature escape — the Hallasan volcano, lava-tube caves, coastal Olle walking trails, and cafés strung along the Aewol coast. It's famous for black pork and its free-diving haenyeo women.",
+      "A volcanic island off the south coast, Jeju is Korea's beach-and-nature escape: the Hallasan volcano, lava-tube caves, coastal Olle walking trails, and cafés strung along the Aewol coast. It's famous for black pork and its free-diving haenyeo women.",
     getting: 'Jeju (CJU) is a short, high-frequency flight from Seoul (Gimpo) and Busan; rent a car, as public transport is limited.',
     days: '3–4 days to split between the east (Seongsan sunrise peak) and west (Aewol cafés, Hallim) coasts.',
   },
   Gyeongju: {
     blurb:
-      'The capital of the Silla kingdom for nearly a thousand years, Gyeongju is often called a "museum without walls" — grassy royal tombs, the UNESCO-listed Bulguksa temple and Seokguram grotto, and the night-lit Donggung Palace and Wolji Pond, all in a walkable, low-rise old town.',
+      'The capital of the Silla kingdom for nearly a thousand years, Gyeongju is often called a "museum without walls": grassy royal tombs, the UNESCO-listed Bulguksa temple and Seokguram grotto, and the night-lit Donggung Palace and Wolji Pond, all in a walkable, low-rise old town.',
     getting: 'KTX to Singyeongju Station (~2 hours from Seoul), then a bus or taxi into town; easy as a stop between Seoul and Busan.',
     days: '1–2 days covers the tombs, Bulguksa, and Wolji Pond after dark.',
   },

@@ -17,6 +17,7 @@
 import { readFileSync } from 'node:fs';
 import { slugify } from '../../scripts/lib/slugify.mjs';
 import { MONTH_SLUGS } from './when-to-go.mjs';
+import { isWholeYear } from './eventDates.mjs';
 
 // The month-slug list used to be re-typed here as `MONTHS` — a second copy of
 // the exact twelve strings when-to-go.mjs already exports as MONTH_SLUGS, and
@@ -41,7 +42,7 @@ try {
   for (const c of raw.countries) if (c.continent) CONTINENT_OF.set(c.name, c.continent);
 } catch { /* a partial checkout just means no continent hubs */ }
 
-/** @param {{region?: string, country?: string, category?: string, eventStartDate?: string}} post */
+/** @param {{region?: string, country?: string, category?: string, eventStartDate?: string, eventEndDate?: string}} post */
 export function hubPathsFor(post) {
   const out = [];
   const country = post.country || 'South Korea';
@@ -60,10 +61,15 @@ export function hubPathsFor(post) {
   // The events hub lists event posts. Nothing else changes it.
   if (post.category === 'event') {
     out.push(`/events/${countrySlug}`);
-    // A month page shows the events falling in THAT month. One month, not twelve.
+    // A month page shows the events on in THAT month (lib/when-to-go): the months
+    // of its run, not twelve.
     if (post.eventStartDate) {
-      const m = new Date(post.eventStartDate).getUTCMonth();
-      if (Number.isInteger(m) && MONTH_SLUGS[m]) out.push(`/tools/when-to-go/${countrySlug}/${MONTH_SLUGS[m]}`);
+      const s = new Date(post.eventStartDate), e = new Date(post.eventEndDate || post.eventStartDate);
+      const run = (e.getUTCFullYear() - s.getUTCFullYear()) * 12 + e.getUTCMonth() - s.getUTCMonth();
+      for (let i = 0; !isWholeYear(s, e) && i <= Math.min(11, Math.max(0, run || 0)); i++) {
+        const slug = MONTH_SLUGS[(s.getUTCMonth() + i) % 12];
+        if (slug) out.push(`/tools/when-to-go/${countrySlug}/${slug}`);
+      }
     }
   }
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-enhypen-blood-saga-world-tour
-srcHash: '30755692fbdd'
+srcHash: a2079e362b31
 title: 'ENHYPEN Blood Saga World Tour en Berlín: fechas, entradas y recinto'
 description: Las entradas de la gira mundial Blood Saga de ENHYPEN en Berlín corresponden a dos noches, el 5 y el 6 de marzo de 2027, en el Uber Arena de Friedrichshain.
 quickAnswer: Las entradas de la gira mundial Blood Saga de ENHYPEN en Berlín corresponden a dos noches, el 5 y el 6 de marzo de 2027, en el Uber Arena de Friedrichshain. La segunda es una función adicional (Zusatzshow) que se añadió por la gran demanda. El propio recinto publica las entradas y los detalles del evento en su web, uber-arena.de.
@@ -28,8 +28,8 @@ Imagine el pabellón a oscuras y miles de barras de luz encendiéndose al mismo 
 
 Conviene tener presentes dos fechas:
 
-- **Jueves 5 de marzo de 2027:** la fecha original en Berlín
-- **Viernes 6 de marzo de 2027:** la función adicional, anunciada en alemán como *Zusatzshow* y añadida por la gran demanda
+- **Viernes 5 de marzo de 2027:** la fecha original en Berlín
+- **Sábado 6 de marzo de 2027:** la función adicional, anunciada en alemán como *Zusatzshow* y añadida por la gran demanda
 
 Las entradas y la información de ambas noches figuran en la página oficial del evento en uber-arena.de. Esa página es la fuente principal para consultar planos de localidades, horarios de apertura de puertas y normas de acceso. Muchos seguidores desconfían de las ofertas de reventa publicadas en otros sitios y se ciñen a los enlaces oficiales.
 

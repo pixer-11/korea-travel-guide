@@ -7,6 +7,7 @@ import { SITE } from '../siteConfig';
 import Emoji from './Emoji.astro';
 import { getLangFromUrl, useTranslations, klookLocale, localizePath } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
+import { withArticle } from '../i18n/country-article.mjs';
 import countriesData from '../../data/countries.json';
 import esimFacts from '../../data/esim-facts.json';
 import { hotelUrl } from '../lib/hotel-link.mjs';
@@ -42,11 +43,11 @@ const klookHref = city
 const esimSlug = country ? countriesData.countries.find((c) => c.name === country)?.slug : undefined;
 const esimGuide = !!esimSlug && !!(esimFacts as Record<string, unknown>)[esimSlug];
 const services: { icon: string; label: string; desc: string; href: string; internal?: boolean; placement?: string }[] = [
-  { icon: 'admission-tickets', label: t('widget.toursLabel'), desc: city ? t('widget.toursDescCity').replace('{city}', cityLabel) : t('widget.toursDesc'), href: klookHref },
+  { icon: 'admission-tickets', label: t('widget.toursLabel'), desc: city ? withArticle(t('widget.toursDescCity').replace('{city}', cityLabel)) : t('widget.toursDesc'), href: klookHref },
   // Same Klook hotel search the standalone Hotels block uses (SubID
   // hotel_hotels_widget); the card keeps that block's placement id so the
   // affiliate report still tells hotel clicks from the rest.
-  ...(hotels && city ? [{ icon: 'hotel', label: t('widget.whereToStay').replace('{city}', cityLabel), desc: t('widget.hotelsDesc').replace('{city}', cityLabel),
+  ...(hotels && city ? [{ icon: 'hotel', label: withArticle(t('widget.whereToStay').replace('{city}', cityLabel)), desc: withArticle(t('widget.hotelsDesc').replace('{city}', cityLabel)),
     href: hotelUrl({ submarker: 'hotels_widget', locale: klookLocale(lang), place: city, country }), placement: 'hotels-widget' }] : []),
   ...(hasCarRental(country) ? [{ icon: 'automobile', label: t('widget.carLabel'), desc: t('widget.carDesc'), href: 'https://localrent.tpx.lv/qivp9ZCc?sub_id=plantrip_car' }] : []),
   // Kiwitaxi shortlink code is yRbl5tIp with a CAPITAL I — it was transcribed as
@@ -72,11 +73,11 @@ const services: { icon: string; label: string; desc: string; href: string; inter
   // ("3 consecutive months of stable traffic" review — same gate as Hotels.com).
   // Restore with a VisitorsCoverage link once the project passes that review.
   // { icon: 'shield', label: t('widget.insuranceLabel'), desc: t('widget.insuranceDesc'), href: '<VisitorsCoverage link after Oct review>' },
-  { icon: 'airplane', label: t('widget.flightsLabel'), desc: city ? t('widget.flightsDescCity').replace('{city}', cityLabel) : t('widget.flightsDesc'), href: localizePath('/flights', lang), internal: true },
+  { icon: 'airplane', label: t('widget.flightsLabel'), desc: city ? withArticle(t('widget.flightsDescCity').replace('{city}', cityLabel)) : t('widget.flightsDesc'), href: localizePath('/flights', lang), internal: true },
 ];
 ---
 <section class="plan-trip" data-affiliate-placement="plan-trip">
-  <div class="rule-head"><h2 class="kicker">{city ? t('widget.planTripCity').replace('{city}', cityLabel) : t('widget.planTrip')}</h2></div>
+  <div class="rule-head"><h2 class="kicker">{city ? withArticle(t('widget.planTripCity').replace('{city}', cityLabel)) : t('widget.planTrip')}</h2></div>
   <div class="plan-grid">
     {services.map((s) => (
       <a

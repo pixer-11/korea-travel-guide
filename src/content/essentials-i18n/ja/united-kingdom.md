@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: united-kingdom
-srcHash: 60dedfbca924
+srcHash: fca1dffc47b7
 title: イギリス旅行の基本情報:ビザ・交通・その他
 description: 渡英前に知っておきたい最新のビザ・入国情報、現地での移動手段、通貨事情、ベストシーズン、緊急連絡先を公式情報源とともに解説します。
 ---

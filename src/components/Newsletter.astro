@@ -79,7 +79,7 @@ const ML_ACTION = '/api/subscribe';
       // Chinese reader who mistyped their address got an English scolding — and
       // watched the button flip to "Subscribing…" mid-submit.
       if (!email || !/.+@.+\..+/.test(email)) { say(form.dataset.msgInvalid || 'Please enter a valid email address.'); return; }
-      if (!action) { say('Newsletter is launching soon — thanks for your interest!', true); return; }
+      if (!action) { say('Newsletter is launching soon. Thanks for your interest!', true); return; }
 
       const data = new FormData();
       data.append('fields[email]', email);
