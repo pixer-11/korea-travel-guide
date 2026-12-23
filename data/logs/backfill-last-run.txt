@@ -1,29 +1,32 @@
 Places 예산: backfill 몫 25회 (오늘 사용 0/100)
 Priority: 407 itinerary stop(s) queued first
-  – abu-dhabi-third-street.md: nothing new (resting 60d)
+  – christchurch-new-zealand-world-peace-bell.md: nothing new (resting 60d)
+  – los-angeles-hollywood-walk-of-fame.md: nothing new (resting 60d)
+  – bangkok-chinatown-night-market.md: nothing new (resting 60d)
+  – altyn-emel-aktau-mountains.md: nothing new (resting 60d)
+  – banff-bow-falls.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – cannes-croix-des-gardes.md: nothing new (resting 60d)
-  – causeway-bay-east-coast-park-precinct.md: nothing new (resting 60d)
-  – franz-josef-franz-josef-glacier.md: nothing new (resting 60d)
-  – gori-stalin-park.md: nothing new (resting 60d)
-  – hua-hin-wat-hua-hin.md: nothing new (resting 60d)
-  – jasper-lac-beauvert.md: nothing new (resting 60d)
+  – cusco-mercado-central-de-san-pedro.md: nothing new (resting 60d)
+  – cusco-plaza-san-blas.md: nothing new (resting 60d)
+  – nazca-acueductos-de-cantalloc.md: nothing new (resting 60d)
+  – taraz-karakhan-mausoleum.md: nothing new (resting 60d)
+  – almaty-almaty-museum-of-arts.md: nothing new (resting 60d)
+  – charyn-charyn-canyon.md: nothing new (resting 60d)
+  – cusco-orellana-pumaqchupan-park.md: nothing new (resting 60d)
+  – cusco-saqsaywaman.md: nothing new (resting 60d)
+  – cusco-vinicunca-rainbow-mountain.md: nothing new (resting 60d)
+  – dumaguete-balinsasayao-twin-lakes-natural-park.md: nothing new (resting 60d)
+  – huaraz-mirador-de-rataquenua.md: nothing new (resting 60d)
   🚫 kharkhorin-shankh-monastery.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – kutaisi-bagrati-cathedral.md: nothing new (resting 60d)
-  – kutaisi-colchis-fountain.md: nothing new (resting 60d)
-  – kvareli-ilia-lake.md: nothing new (resting 60d)
-  – lake-louise-lake-louise.md: nothing new (resting 60d)
-  – lake-louise-mount-temple.md: nothing new (resting 60d)
-  – lake-tekapo-the-church-of-the-good-shepherd.md: nothing new (resting 60d)
-  – lijiang-blue-moon-valley.md: nothing new (resting 60d)
-  – makassar-fort-somba-opu.md: nothing new (resting 60d)
-  – malaga-jardines-de-pedro-luis-alonso.md: nothing new (resting 60d)
-  – matamata-hobbiton-movie-set.md: nothing new (resting 60d)
-  – matamata-hobbitontm-movie-set-tours.md: nothing new (resting 60d)
-  – mount-bromo-pura-luhur-poten-gunung-bromo.md: nothing new (resting 60d)
-  – mtskheta-shiomgvime-monastery.md: nothing new (resting 60d)
-  – mtskheta-svetitskhoveli-cathedral.md: nothing new (resting 60d)
-  – niagara-falls-journey-behind-the-falls.md: nothing new (resting 60d)
-  – niagara-falls-table-rock-welcome-centre.md: nothing new (resting 60d)
+  – lake-louise-moraine-lake.md: nothing new (resting 60d)
+  – lake-tekapo-lake-tekapo.md: nothing new (resting 60d)
+  – nazca-nazca-lines.md: nothing new (resting 60d)
+  – ottawa-parliament-hill.md: nothing new (resting 60d)
+  – pavlodar-mashkhur-zhusup-mosque.md: nothing new (resting 60d)
+  ⚠ Places Details 404 — NOT a quota problem: {
+  "error": {
+    "code": 404,
+    "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
+  – saty-black-canyon.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1476, no-new-data 771, no-place 1445, closed-quarantined 2, quota-429 0, api-error 0, api-calls 25, remaining-askable 12 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1626, no-new-data 859, no-place 1629, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 25, remaining-askable 22 (APPLIED).
