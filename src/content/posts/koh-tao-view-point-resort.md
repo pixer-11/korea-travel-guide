@@ -1,60 +1,88 @@
 ---
-title: "View Point Resort: Koh Tao Travel Guide (4.6★)"
-description: "View Point Resort sits on Koh Tao's coastline in the Chalok Baan Kao area of this small Gulf of Thailand island, and it's still under-the-radar compared to the dive-shop strips further north. 4.6★ (795 reviews) — what visitors say, hours, and tips."
-country: "Thailand"
-region: "Koh Tao"
-category: "attraction"
-pubDate: "2026-09-21T07:38:07.083Z"
+title: 'View Point Resort: Koh Tao Travel Guide (4.6★)'
+description: >-
+  View Point Resort sits on Koh Tao's coastline in the Chalok Baan Kao area of
+  this small Gulf of Thailand island, and it's still under-the-radar compared to
+  the dive-shop strips further north. 4.6★ (816 reviews) — what visitors say,
+  hours, and tips.
+country: Thailand
+region: Koh Tao
+category: attraction
+pubDate: '2026-09-21T07:38:07.083Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/0/0c/View_Point_resort_view_-_panoramio.jpg"
-  credit: "Photo: scottylu / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:View_Point_resort_view_-_panoramio.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/0/0c/View_Point_resort_view_-_panoramio.jpg
+  credit: 'Photo: scottylu / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:View_Point_resort_view_-_panoramio.jpg
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/21856261_UTHFtrMFmS6IlyubnXzj5OtBsDk8bRYrGyki5iyWpGs.jpg"
-    credit: "Photo: Foursquare user content (View Point Restaurant)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4f8ad544e4b0cec3ac7a90c8"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/21856261_UTHFtrMFmS6IlyubnXzj5OtBsDk8bRYrGyki5iyWpGs.jpg
+    credit: 'Photo: Foursquare user content (View Point Restaurant)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4f8ad544e4b0cec3ac7a90c8'
 place:
-  id: "ChIJzRwV6nmhVTARnyLzshzgSsU"
-  name: "View Point Resort"
-  address: "27, Tambon Ko Tao, Amphoe Ko Pha-ngan, Chang Wat Surat Thani 84360, Thailand"
+  id: ChIJzRwV6nmhVTARnyLzshzgSsU
+  name: View Point Resort
+  address: '27, Tambon Ko Tao, Amphoe Ko Pha-ngan, Chang Wat Surat Thani 84360, Thailand'
   rating: 4.6
-  userRatingsTotal: 795
-  googleMapsUrl: "https://maps.google.com/?cid=14216421587614376607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 816
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14216421587614376607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 10.0650461
   lng: 99.8220236
-  phone: "+66 77 456 444"
+  phone: +66 77 456 444
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
-  - "koh tao"
-  - "park"
-quickAnswer: "View Point Resort sits on Koh Tao's coastline in the Chalok Baan Kao area of this small Gulf of Thailand island, and it's still under-the-radar compared to the dive-shop strips further north. It runs an outdoor pool, an open-air restaurant and bar, and a spa, and being a resort it's open around the clock. Go for sunset from the pool deck rather than midday, when the light is flattest."
+  - koh tao
+  - park
+quickAnswer: >-
+  View Point Resort sits on Koh Tao's coastline in the Chalok Baan Kao area of
+  this small Gulf of Thailand island, and it's still under-the-radar compared to
+  the dive-shop strips further north. It runs an outdoor pool, an open-air
+  restaurant and bar, and a spa, and being a resort it's open around the clock.
+  Go for sunset from the pool deck rather than midday, when the light is
+  flattest.
 faq:
-  - q: "Where exactly is View Point Resort on Koh Tao?"
-    a: "It's on the southern, quieter side of the island, away from the dive-shop cluster around Sairee and Mae Haad, in an area where the coast rises above the shoreline rather than sitting flush with the sand."
-  - q: "How do I get to View Point Resort from the mainland?"
-    a: "Koh Tao has no airport, so you take a ferry from Chumphon, Koh Samui, or Koh Phangan to Mae Haad pier, then a taxi or songthaew on to the resort."
-  - q: "Is View Point Resort a hidden gem or well known?"
-    a: "It's still under-the-radar relative to Koh Tao's busier beach resorts, with a smaller but consistently well-rated guest base rather than heavy tourist traffic."
-  - q: "When is the best time to visit for the view?"
-    a: "The hour before sunset is best, when the pool deck's clean sightline over the Gulf of Thailand catches the changing light without a boat or umbrella in the frame."
-  - q: "Can I visit just for the pool or restaurant without staying there?"
-    a: "Call ahead first; access for non-guests isn't guaranteed at a resort like this, so it's worth confirming before you make the trip out."
+  - q: Where exactly is View Point Resort on Koh Tao?
+    a: >-
+      It's on the southern, quieter side of the island, away from the dive-shop
+      cluster around Sairee and Mae Haad, in an area where the coast rises above
+      the shoreline rather than sitting flush with the sand.
+  - q: How do I get to View Point Resort from the mainland?
+    a: >-
+      Koh Tao has no airport, so you take a ferry from Chumphon, Koh Samui, or
+      Koh Phangan to Mae Haad pier, then a taxi or songthaew on to the resort.
+  - q: Is View Point Resort a hidden gem or well known?
+    a: >-
+      It's still under-the-radar relative to Koh Tao's busier beach resorts,
+      with a smaller but consistently well-rated guest base rather than heavy
+      tourist traffic.
+  - q: When is the best time to visit for the view?
+    a: >-
+      The hour before sunset is best, when the pool deck's clean sightline over
+      the Gulf of Thailand catches the changing light without a boat or umbrella
+      in the frame.
+  - q: Can I visit just for the pool or restaurant without staying there?
+    a: >-
+      Call ahead first; access for non-guests isn't guaranteed at a resort like
+      this, so it's worth confirming before you make the trip out.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 Koh Tao is small enough that most visitors sort themselves by bay: the diving crowd clusters around Sairee and Mae Haad, and the quieter half of the island pools further south. View Point Resort sits in that second half, on a stretch of coast where the hillside drops toward the water and the horizon is unbroken sea rather than a row of moored longtail boats.
 

@@ -1,8 +1,8 @@
 ---
-title: 'Boboli Gardens: Florence Travel Guide (4.2★)'
+title: 'Boboli Gardens: Florence Travel Guide (4.1★)'
 description: >-
   Boboli Gardens sits behind the Pitti Palace on the Oltrarno side of Florence,
-  and it's open daily from 8:15am to 7:10pm. 4.2★ (30,913 reviews) — what
+  and it's open daily from 8:15am to 7:10pm. 4.1★ (31,425 reviews) — what
   visitors say, hours, and tips.
 country: Italy
 region: Florence
@@ -28,8 +28,8 @@ place:
   id: ChIJl05zkFZRKhMRstkDO_cCDAQ
   name: Boboli Gardens
   address: '50125 Florence, Metropolitan City of Florence, Italy'
-  rating: 4.2
-  userRatingsTotal: 30913
+  rating: 4.1
+  userRatingsTotal: 31425
   googleMapsUrl: >-
     https://maps.google.com/?cid=291611336742525362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +98,7 @@ faq:
       with Santo Spirito's restaurants and workshops is a short walk downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 
 Cross the Ponte Vecchio, keep walking into the Oltrarno, and the Pitti Palace's stone facade opens onto a hillside of clipped hedges and gravel paths that once served as the Medici family's private backyard. This is Boboli Gardens, laid out in the 16th and 17th centuries and still shaped by the same formal Italian garden logic: axial paths, cypress-lined avenues, statues placed to be seen from specific angles.

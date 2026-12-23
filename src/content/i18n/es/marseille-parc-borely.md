@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: marseille-parc-borely
-srcHash: '7359885527f1'
+srcHash: '8e381264df71'
 title: 'Parc Borély: guía de viaje de Marsella (4,5★)'
-description: 'El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. 4,5★ (14.209 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. 4,5★ (14.300 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. Merece la pena visitarlo por su château del siglo XVIII, su jardín francés clásico con rosaledas y fuentes, y su lago, donde se pueden alquilar botes de remo. Los fines de semana se llena mucho, así que si quiere tener los caminos para usted solo, lo mejor es ir entre las 7:00 y las 9:00.
 faq:
   - q: ¿Es gratis visitar el Parc Borély?

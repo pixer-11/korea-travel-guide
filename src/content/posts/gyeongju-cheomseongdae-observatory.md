@@ -1,44 +1,52 @@
 ---
-title: "Cheomseongdae Observatory: Gyeongju Travel Guide (4.5★)"
-description: "Cheomseongdae Observatory sits in Gyeongju's Wolseong district, inside the flat parkland that connects Tumuli Park to the Donggung Palace and Wolji Pond grounds. 4.5★ (20,585 reviews) — what visitors say, hours, and tips."
-country: "South Korea"
-region: "Gyeongju"
-category: "attraction"
-pubDate: "2026-09-21T07:50:23.249Z"
+title: 'Cheomseongdae Observatory: Gyeongju Travel Guide (4.5★)'
+description: >-
+  Cheomseongdae Observatory sits in Gyeongju's Wolseong district, inside the
+  flat parkland that connects Tumuli Park to the Donggung Palace and Wolji Pond
+  grounds. 4.5★ (20,773 reviews) — what visitors say, hours, and tips.
+country: South Korea
+region: Gyeongju
+category: attraction
+pubDate: '2026-09-21T07:50:23.249Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg/3840px-Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg"
-  credit: "Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg/3840px-Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg
+  credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Cheomseongdae_Observatory_under_blue_sky_in_Gyeongju_South_Korea.jpg
+  via: act
   focus:
     x: 49
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Field_of_Iceland_poppies_in_the_flower_garden_near_Cheomseongdae_Observatory_in_Gyeongju_South_Korea.jpg/3840px-Field_of_Iceland_poppies_in_the_flower_garden_near_Cheomseongdae_Observatory_in_Gyeongju_South_Korea.jpg"
-    credit: "Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Field_of_Iceland_poppies_in_the_flower_garden_near_Cheomseongdae_Observatory_in_Gyeongju_South_Korea.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Field_of_Iceland_poppies_in_the_flower_garden_near_Cheomseongdae_Observatory_in_Gyeongju_South_Korea.jpg/3840px-Field_of_Iceland_poppies_in_the_flower_garden_near_Cheomseongdae_Observatory_in_Gyeongju_South_Korea.jpg
+    credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Field_of_Iceland_poppies_in_the_flower_garden_near_Cheomseongdae_Observatory_in_Gyeongju_South_Korea.jpg
 place:
-  id: "ChIJa4qtrmdOZjURguRnUl7UqSg"
-  name: "Cheomseongdae Observatory"
-  address: "839-1 Inwang-dong, Gyeongju, Gyeongsangbuk-do, South Korea"
+  id: ChIJa4qtrmdOZjURguRnUl7UqSg
+  name: Cheomseongdae Observatory
+  address: '839-1 Inwang-dong, Gyeongju, Gyeongsangbuk-do, South Korea'
   rating: 4.5
-  userRatingsTotal: 20585
-  googleMapsUrl: "https://maps.google.com/?cid=2930106534155773058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 20773
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2930106534155773058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.8347306
   lng: 129.2190014
   openingHours:
-    - "Monday: 9:00 AM – 10:00 PM"
-    - "Tuesday: 9:00 AM – 10:00 PM"
-    - "Wednesday: 9:00 AM – 10:00 PM"
-    - "Thursday: 9:00 AM – 10:00 PM"
-    - "Friday: 9:00 AM – 10:00 PM"
-    - "Saturday: 9:00 AM – 10:00 PM"
-    - "Sunday: 9:00 AM – 10:00 PM"
+    - 'Monday: 9:00 AM – 10:00 PM'
+    - 'Tuesday: 9:00 AM – 10:00 PM'
+    - 'Wednesday: 9:00 AM – 10:00 PM'
+    - 'Thursday: 9:00 AM – 10:00 PM'
+    - 'Friday: 9:00 AM – 10:00 PM'
+    - 'Saturday: 9:00 AM – 10:00 PM'
+    - 'Sunday: 9:00 AM – 10:00 PM'
   busyness:
-    updated: 2026-09-21
+    updated: 2026-09-21T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
@@ -55,24 +63,45 @@ place:
       - 19
       - 20
       - 21
-    venueId: "ven_67537155376c556e52756752556a5a4f646d72747134614a496843"
+    venueId: ven_67537155376c556e52756752556a5a4f646d72747134614a496843
 tags:
-  - "gyeongju"
-  - "viewpoint"
-quickAnswer: "Cheomseongdae Observatory sits in Gyeongju's Wolseong district, inside the flat parkland that connects Tumuli Park to the Donggung Palace and Wolji Pond grounds. It's a squat, bottle-shaped stone tower you view from the outside rather than climb, best seen at opening or right after sunset when the floodlights come on. Weekday mornings between 9am and noon are the quietest window; weekend afternoons after 1pm draw the heaviest crowds."
+  - gyeongju
+  - viewpoint
+quickAnswer: >-
+  Cheomseongdae Observatory sits in Gyeongju's Wolseong district, inside the
+  flat parkland that connects Tumuli Park to the Donggung Palace and Wolji Pond
+  grounds. It's a squat, bottle-shaped stone tower you view from the outside
+  rather than climb, best seen at opening or right after sunset when the
+  floodlights come on. Weekday mornings between 9am and noon are the quietest
+  window; weekend afternoons after 1pm draw the heaviest crowds.
 faq:
-  - q: "Where exactly is Cheomseongdae Observatory located?"
-    a: "It's at 839-1 Inwang-dong in Gyeongju, in the open parkland between Tumuli Park and Donggung Palace / Wolji Pond, easily reached on foot from central Gyeongju."
-  - q: "What is the quietest time to visit?"
-    a: "Weekday mornings between 9am and noon are calmest. On weekends the quiet window is shorter, lasting only from 9am to about 10am before crowds build."
-  - q: "How long should I plan to spend here?"
-    a: "Most people spend ten to fifteen minutes at the tower itself, since it's viewed from the outside only, then continue on to nearby sites like Tumuli Park."
-  - q: "Can you go inside the observatory?"
-    a: "No. Cheomseongdae has no public interior access; visitors walk the surrounding lawn and view the stone structure from ground level."
-  - q: "What else should I see nearby?"
-    a: "Tumuli Park's royal burial mounds, Donggung Palace and Wolji Pond (especially at night), and Gyeongju National Museum are all within easy walking or short-ride distance."
+  - q: Where exactly is Cheomseongdae Observatory located?
+    a: >-
+      It's at 839-1 Inwang-dong in Gyeongju, in the open parkland between Tumuli
+      Park and Donggung Palace / Wolji Pond, easily reached on foot from central
+      Gyeongju.
+  - q: What is the quietest time to visit?
+    a: >-
+      Weekday mornings between 9am and noon are calmest. On weekends the quiet
+      window is shorter, lasting only from 9am to about 10am before crowds
+      build.
+  - q: How long should I plan to spend here?
+    a: >-
+      Most people spend ten to fifteen minutes at the tower itself, since it's
+      viewed from the outside only, then continue on to nearby sites like Tumuli
+      Park.
+  - q: Can you go inside the observatory?
+    a: >-
+      No. Cheomseongdae has no public interior access; visitors walk the
+      surrounding lawn and view the stone structure from ground level.
+  - q: What else should I see nearby?
+    a: >-
+      Tumuli Park's royal burial mounds, Donggung Palace and Wolji Pond
+      (especially at night), and Gyeongju National Museum are all within easy
+      walking or short-ride distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 
 ## What you're actually looking at

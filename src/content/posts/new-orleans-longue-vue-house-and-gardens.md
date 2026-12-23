@@ -2,7 +2,7 @@
 title: 'Longue Vue House and Gardens: New Orleans Travel Guide'
 description: >-
   Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing
-  a decorative-arts mansion with fountains, ponds and formal gardens. 4.7★ (824
+  a decorative-arts mansion with fountains, ponds and formal gardens. 4.7★ (847
   reviews) — what visitors say, hours, and tips.
 country: United States
 region: New Orleans
@@ -20,7 +20,7 @@ place:
   name: Longue Vue House and Gardens
   address: '7 Bamboo Rd, New Orleans, LA 70124, USA'
   rating: 4.7
-  userRatingsTotal: 824
+  userRatingsTotal: 847
   googleMapsUrl: >-
     https://maps.google.com/?cid=812299361134423663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       just minutes away, making Longue Vue an easy add-on to a City Park day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 You turn off a residential street near City Park and the city noise just stops. Live oaks lean over the drive, clipped hedges line up in tidy rows, and there's no line, no ticket-scanning crowd, just a gravel path and the sound of a fountain somewhere ahead.
 

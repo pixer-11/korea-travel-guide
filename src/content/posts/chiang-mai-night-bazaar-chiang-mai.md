@@ -2,7 +2,7 @@
 title: 'Night Bazaar: Chiang Mai Travel Guide (4.3★)'
 description: >-
   Night Bazaar Chiang Mai is the sprawling evening market strip along Changklan
-  Road, open nightly from 5pm to midnight. 4.3★ (27,379 reviews) — what visitors
+  Road, open nightly from 5pm to midnight. 4.3★ (28,261 reviews) — what visitors
   say, hours, and tips.
 country: Thailand
 region: Chiang Mai
@@ -32,7 +32,7 @@ place:
     Changklan Rd, Tambon Chang Moi, Amphoe Mueang Chiang Mai, Chang Wat Chiang
     Mai 50100, Thailand
   rating: 4.3
-  userRatingsTotal: 27379
+  userRatingsTotal: 28261
   googleMapsUrl: >-
     https://maps.google.com/?cid=805850765827944477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -83,7 +83,7 @@ faq:
       widely accepted payment.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-23'
 ---
 
 Night Bazaar runs the length of Changklan Road on the east side of the old city moat, a corridor of covered stalls, side arcades and multi-storey market buildings that only wakes up as the sun goes down. By day it's mostly shuttered metal shutters and parked motorbikes; by 5pm the tables are out, the string lights are on, and the whole strip turns into one continuous aisle of vendors.

@@ -3,7 +3,7 @@ title: 'Marina Bay Sands Singapore: Travel Guide (4.7★)'
 description: >-
   Marina Bay Sands Singapore, in the Marina Bay district, is the three-tower
   hotel topped by the SkyPark and its famous infinity pool, best known from
-  postcard shots of the Singapore skyline. 4.7★ (64,711 reviews) — what visitors
+  postcard shots of the Singapore skyline. 4.7★ (65,732 reviews) — what visitors
   say, hours, and tips.
 country: Singapore
 region: Marina Bay
@@ -32,7 +32,7 @@ place:
   name: Marina Bay Sands Singapore
   address: '10 Bayfront Ave, Singapore 018956'
   rating: 4.7
-  userRatingsTotal: 64711
+  userRatingsTotal: 65732
   googleMapsUrl: >-
     https://maps.google.com/?cid=174684905472875991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,7 +75,7 @@ faq:
       the bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 
 Three curved towers, fifty-seven storeys each, holding up a 340-metre boat-shaped deck: that's the shape everyone recognises before they've ever set foot in Singapore. Marina Bay Sands opened in 2010 and sits at 10 Bayfront Ave, directly across the water from the Merlion and the Gardens by the Bay domes.

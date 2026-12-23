@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: tashkent-amir-temur-xiyoboni
-srcHash: '6522e5fbd131'
+srcHash: '13305ba24be6'
 title: 阿米尔·帖木儿广场：塔什干旅行指南（4.6★）
-description: 阿米尔·帖木儿广场（Amir Timur Square）位于塔什干市中心，坐落在赛尔戈赫大街（Sailgoh Street）、沙拉夫·拉希多夫大街（Sharaf Rashidov Street）与阿米尔·帖木儿大街（Amir Temur Street）的交汇处，从阿米尔·帖木儿广场地铁站步行即可抵达。评分4.6星（197条点评）——游客怎么说、开放时间与实用建议，一并奉上。
+description: 阿米尔·帖木儿广场（Amir Timur Square）位于塔什干市中心，坐落在赛尔戈赫大街（Sailgoh Street）、沙拉夫·拉希多夫大街（Sharaf Rashidov Street）与阿米尔·帖木儿大街（Amir Temur Street）的交汇处，从阿米尔·帖木儿广场地铁站步行即可抵达。评分4.6星（255条点评）——游客怎么说、开放时间与实用建议，一并奉上。
 quickAnswer: 阿米尔·帖木儿广场（Amir Timur Square）位于塔什干市中心，坐落在赛尔戈赫大街、沙拉夫·拉希多夫大街与阿米尔·帖木儿大街的交汇处，从阿米尔·帖木儿广场地铁站步行即可抵达。这是一座绿树成荫的小型广场，中央矗立着阿米尔·帖木儿骑马雕像，清晨或日落前后气温转凉、喷泉开放时来访最为惬意。若只是路过一看，二三十分钟便够；若打算顺道参观对面的帖木儿博物馆或乌兹别克斯坦酒店，可以适当多留些时间。
 faq:
   - q: 阿米尔·帖木儿广场具体在哪里？

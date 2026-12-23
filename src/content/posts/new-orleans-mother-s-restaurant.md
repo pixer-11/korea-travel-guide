@@ -4,7 +4,7 @@ description: >-
   Mother's Restaurant, at 401 Poydras St in the Central Business District, is a
   cafeteria-style institution open daily 7am–10pm, famous for its "Ferdi
   Special" po' boy piled with debris (shredded roast beef and ham) and its baked
-  ham. 4.2★ (17,417 reviews) — what visitors say, hours, and tips.
+  ham. 4.2★ (17,652 reviews) — what visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: restaurant
@@ -28,7 +28,7 @@ place:
   name: Mother's Restaurant
   address: '401 Poydras St, New Orleans, LA 70130, USA'
   rating: 4.2
-  userRatingsTotal: 17417
+  userRatingsTotal: 17652
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=2279995583957645892&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -106,7 +106,7 @@ faq:
       should confirm current menu prices on-site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 ## Why go
 

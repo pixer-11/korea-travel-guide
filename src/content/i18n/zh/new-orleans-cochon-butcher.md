@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: new-orleans-cochon-butcher
-srcHash: '43efe3370a95'
+srcHash: 'd6adf7c7f332'
 title: Cochon Butcher：新奥尔良美食指南（4.8星）
-description: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。4.8星（2,674条评价）——看看游客怎么说，以及营业时间和实用建议。
+description: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。4.8星（2,878条评价）——看看游客怎么说，以及营业时间和实用建议。
 quickAnswer: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。推荐点一份 muffuletta 或猪五花 cubano，在柜台点餐，午餐高峰期要有排队的心理准备。这里每天营业时间为上午11点到晚上10点，如果想避开排队、顺利拿到座位，最佳时段是下午2点到4点。
 faq:
   - q: 怎么去 Cochon Butcher？

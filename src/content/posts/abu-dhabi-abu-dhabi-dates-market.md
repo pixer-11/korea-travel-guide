@@ -3,7 +3,7 @@ title: 'Abu Dhabi Dates Market: Travel Guide (4.4★)'
 description: >-
   The Abu Dhabi Dates Market sits inside Mina Zayed's Mina Market area, right by
   Zayed Port, and it's a small shop packed floor to ceiling with dried fruit,
-  nuts and sweets rather than an open-air souk. 4.4★ (10,741 reviews) — what
+  nuts and sweets rather than an open-air souk. 4.4★ (11,054 reviews) — what
   visitors say, hours, and tips.
 country: United Arab Emirates
 region: Abu Dhabi
@@ -21,10 +21,11 @@ heroImage:
     x: 45
     'y': 55
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/8897478_DTjj8CSGdefPGGLHoES4Ugw70Tf2bbYH9d6vU7OZQos.jpg"
-    credit: "Photo: Foursquare user content (Mina Dates Market)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/501d69e0e4b0442465a25e34"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/8897478_DTjj8CSGdefPGGLHoES4Ugw70Tf2bbYH9d6vU7OZQos.jpg
+    credit: 'Photo: Foursquare user content (Mina Dates Market)'
+    license: foursquare
+    source: 'https://foursquare.com/v/501d69e0e4b0442465a25e34'
 place:
   id: ChIJv1UDjOVmXj4R9SK4YdmuC-U
   name: Abu Dhabi Dates Market
@@ -32,7 +33,7 @@ place:
     Zayed Port, Near Mina Market, Mina Zayed - Zayed Port - Harbour - Abu Dhabi
     - United Arab Emirates
   rating: 4.4
-  userRatingsTotal: 10741
+  userRatingsTotal: 11054
   googleMapsUrl: >-
     https://maps.google.com/?cid=16504477508099908341&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -81,7 +82,7 @@ faq:
       nearby fish and produce markets.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-23'
 ---
 
 ## What you're walking into

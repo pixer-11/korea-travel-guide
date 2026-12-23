@@ -3,7 +3,7 @@ title: 'Jardines del Triunfo: Granada Travel Guide (4.6★)'
 description: >-
   Jardines del Triunfo is a large public park at the edge of Granada's Albaicín,
   where C. Ancha de Capuchinos meets the old Puerta de Elvira gateway. 4.6★
-  (9,328 reviews) — what visitors say, hours, and tips.
+  (9,421 reviews) — what visitors say, hours, and tips.
 country: Spain
 region: Granada
 category: attraction
@@ -30,7 +30,7 @@ place:
   name: Jardines del Triunfo
   address: 'C. Ancha de Capuchinos, s/n, Albaicín, 18012 Granada, Spain'
   rating: 4.6
-  userRatingsTotal: 9328
+  userRatingsTotal: 9421
   googleMapsUrl: >-
     https://maps.google.com/?cid=13365936737771973767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -95,7 +95,7 @@ faq:
       natural starting point before walking up into the Albaicín.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 
 ## What you're actually looking at

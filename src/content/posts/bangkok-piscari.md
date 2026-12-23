@@ -1,6 +1,8 @@
 ---
 title: 'Piscari: Where to Eat in Bangkok'
-description: 'Piscari in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: >-
+  Piscari in Bangkok, Thailand — a new/trending spot: what it is, where it is,
+  and how to visit.
 country: Thailand
 region: Bangkok
 category: restaurant
@@ -8,38 +10,60 @@ pubDate: '2026-09-09'
 tags:
   - bangkok
   - new & trending
-quickAnswer: 'Piscari is the Mediterranean rooftop restaurant and hidden bar on the 23rd floor of Andaz One Bangkok, in the One Bangkok mega-development on Wireless Road/Rama IV. Go for shareable plates like grilled octopus and cured ocean trout while the sky is still pink, then let the room shift into a late-night bar. Book ahead: this is a new, buzzy address inside a flagship hotel, and tables at golden hour go fast.'
+quickAnswer: >-
+  Piscari is the Mediterranean rooftop restaurant and hidden bar on the 23rd
+  floor of Andaz One Bangkok, in the One Bangkok mega-development on Wireless
+  Road/Rama IV. Go for shareable plates like grilled octopus and cured ocean
+  trout while the sky is still pink, then let the room shift into a late-night
+  bar. Book ahead: this is a new, buzzy address inside a flagship hotel, and
+  tables at golden hour go fast.
 faq:
   - q: Where exactly is Piscari located?
-    a: On the 23rd floor of Andaz One Bangkok, inside the One Bangkok development near Wireless Road and Rama IV.
+    a: >-
+      On the 23rd floor of Andaz One Bangkok, inside the One Bangkok development
+      near Wireless Road and Rama IV.
   - q: What should I order at Piscari?
-    a: Start with the grilled octopus and cured ocean trout, the two shareable seafood plates the concept is built around.
+    a: >-
+      Start with the grilled octopus and cured ocean trout, the two shareable
+      seafood plates the concept is built around.
   - q: Do I need a reservation?
-    a: Book ahead through the hotel. As a newly opened, high-profile rooftop spot, sunset tables fill quickly, and hours may still be changing, so confirm before you go.
+    a: >-
+      Book ahead through the hotel. As a newly opened, high-profile rooftop
+      spot, sunset tables fill quickly, and hours may still be changing, so
+      confirm before you go.
   - q: Is Piscari a restaurant or a bar?
-    a: 'Both: it runs as a Mediterranean social-dining restaurant at sunset and shifts into a hidden late-night bar afterward.'
+    a: >-
+      Both: it runs as a Mediterranean social-dining restaurant at sunset and
+      shifts into a hidden late-night bar afterward.
   - q: How do I get to One Bangkok / Andaz One Bangkok?
-    a: Use the BTS/MRT interchange near Lumphini and Sala Daeng as your reference point, then walk or taxi into the complex; confirm current best station access since the development is still new.
+    a: >-
+      Use the BTS/MRT interchange near Lumphini and Sala Daeng as your reference
+      point, then walk or taxi into the complex; confirm current best station
+      access since the development is still new.
 aiGenerated: true
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/6269475_fQZrdG-5ZozyGgb9uxNpLKHAGp5EHeZrU9tuigkDjT0.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/6269475_fQZrdG-5ZozyGgb9uxNpLKHAGp5EHeZrU9tuigkDjT0.jpg
   credit: 'Photo: Foursquare user content (Piscari)'
   license: foursquare
-  source: https://foursquare.com/v/695141463e9d6a3cff158061
+  source: 'https://foursquare.com/v/695141463e9d6a3cff158061'
   focus:
     x: 45
     'y': 40
 place:
   id: ChIJOYctlj6f4jARFlgY9nC_buU
   name: Piscari
-  address: 23rd Floor, Andaz, One Bangkok 201 ถ. วิทยุ แขวงลุมพินี เขตปทุมวัน กรุงเทพมหานคร 10330, Thailand
+  address: >-
+    23rd Floor, Andaz, One Bangkok 201 ถ. วิทยุ แขวงลุมพินี เขตปทุมวัน
+    กรุงเทพมหานคร 10330, Thailand
   rating: 4.8
-  userRatingsTotal: 218
-  googleMapsUrl: https://maps.google.com/?cid=16532361774009702422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 274
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=16532361774009702422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.7275567
   lng: 100.5454584
-  phone: '+66 2 483 1234'
+  phone: +66 2 483 1234
   openingHours:
     - 'Monday: 5:00 PM – 12:00 AM'
     - 'Tuesday: 5:00 PM – 12:00 AM'
@@ -48,6 +72,8 @@ place:
     - 'Friday: 5:00 PM – 12:00 AM'
     - 'Saturday: 5:00 PM – 12:00 AM'
     - 'Sunday: 5:00 PM – 12:00 AM'
+  priceLevel: 4
+updatedDate: '2026-12-23'
 ---
 
 ## What Piscari actually is

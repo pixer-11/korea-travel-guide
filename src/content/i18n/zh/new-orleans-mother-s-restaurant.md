@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: new-orleans-mother-s-restaurant
-srcHash: 'b2c5b397ea4c'
+srcHash: '4cd129e4e0d6'
 title: Mother's Restaurant：新奥尔良美食指南（4.2星）
-description: Mother's Restaurant位于中央商务区Poydras St 401号，是一家自助餐式的老字号餐厅，每天7:00至22:00营业，以堆满“debris”（碎烤牛肉和火腿）的招牌三明治“Ferdi Special”po' boy和烤火腿闻名。4.2星（17,417条评价）——看看食客怎么说，营业时间与实用贴士都在这里。
+description: Mother's Restaurant位于中央商务区Poydras St 401号，是一家自助餐式的老字号餐厅，每天7:00至22:00营业，以堆满“debris”（碎烤牛肉和火腿）的招牌三明治“Ferdi Special”po' boy和烤火腿闻名。4.2星（17,652条评价）——看看食客怎么说，营业时间与实用贴士都在这里。
 quickAnswer: Mother's Restaurant位于中央商务区Poydras St 401号，是一家自助餐式的老字号餐厅，每天7:00至22:00营业，以堆满“debris”（碎烤牛肉和火腿）的招牌三明治“Ferdi Special”po' boy和烤火腿闻名。建议早上7点开门时或午后的空闲时段前往；周末11点到21点这段时间人最多，门口常常排起长队。
 faq:
   - q: Mother's Restaurant以什么闻名？

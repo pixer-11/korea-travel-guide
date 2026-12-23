@@ -20,7 +20,7 @@ place:
   name: Cafe Du Monde
   address: '800 Decatur St, New Orleans, LA 70116, USA'
   rating: 4.5
-  userRatingsTotal: 46110
+  userRatingsTotal: 46779
   priceLevel: 1
   googleMapsUrl: >-
     https://maps.google.com/?cid=966301939576190711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -70,7 +70,7 @@ faq:
       queue during peak hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 ## Why go
 

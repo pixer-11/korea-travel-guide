@@ -1,53 +1,79 @@
 ---
-title: "Taman Cadika Pramuka: Medan Travel Guide (4.4★)"
-description: "Taman Cadika Pramuka is a large public park in Medan Johor, on Jalan Karya Wisata near Pangkalan Masyhur, popular with families for its lake, deer enclosure and picnic lawns. 4.4★ (6,006 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Medan"
-category: "attraction"
-pubDate: "2026-09-20T07:49:22.065Z"
+title: 'Taman Cadika Pramuka: Medan Travel Guide (4.4★)'
+description: >-
+  Taman Cadika Pramuka is a large public park in Medan Johor, on Jalan Karya
+  Wisata near Pangkalan Masyhur, popular with families for its lake, deer
+  enclosure and picnic lawns. 4.4★ (6,042 reviews) — what visitors say, hours,
+  and tips.
+country: Indonesia
+region: Medan
+category: attraction
+pubDate: '2026-09-20T07:49:22.065Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Taman_Hutan_Kota_Cadika_2.jpg/3840px-Taman_Hutan_Kota_Cadika_2.jpg"
-  credit: "Photo: Irnabela / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Taman_Hutan_Kota_Cadika_2.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Taman_Hutan_Kota_Cadika_2.jpg/3840px-Taman_Hutan_Kota_Cadika_2.jpg
+  credit: 'Photo: Irnabela / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Taman_Hutan_Kota_Cadika_2.jpg'
+  via: act
   focus:
     x: 65
-    y: 55
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rusa_di_Taman_Cadika.jpg/3840px-Rusa_di_Taman_Cadika.jpg"
-    credit: "Photo: Irnabela / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Rusa_di_Taman_Cadika.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Rusa_di_Taman_Cadika.jpg/3840px-Rusa_di_Taman_Cadika.jpg
+    credit: 'Photo: Irnabela / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Rusa_di_Taman_Cadika.jpg'
 place:
-  id: "ChIJhSHJh7I6MTARqfd4lT-oTpQ"
-  name: "Taman Cadika Pramuka"
-  address: "Pangkalan Masyhur, Medan Johor, Medan City, North Sumatra 20146, Indonesia"
+  id: ChIJhSHJh7I6MTARqfd4lT-oTpQ
+  name: Taman Cadika Pramuka
+  address: 'Pangkalan Masyhur, Medan Johor, Medan City, North Sumatra 20146, Indonesia'
   rating: 4.4
-  userRatingsTotal: 6006
-  googleMapsUrl: "https://maps.google.com/?cid=10686663956840904617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 6042
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10686663956840904617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 3.5296339999999997
   lng: 98.6618467
 tags:
-  - "medan"
-  - "park"
-quickAnswer: "Taman Cadika Pramuka is a large public park in Medan Johor, on Jalan Karya Wisata near Pangkalan Masyhur, popular with families for its lake, deer enclosure and picnic lawns. There's no single \"best time\" data here, but weekday mornings are calmer than weekend afternoons, when it fills with local families. Entry is free, and it's best treated as a two-hour outdoor break rather than a full-day destination."
+  - medan
+  - park
+quickAnswer: >-
+  Taman Cadika Pramuka is a large public park in Medan Johor, on Jalan Karya
+  Wisata near Pangkalan Masyhur, popular with families for its lake, deer
+  enclosure and picnic lawns. There's no single "best time" data here, but
+  weekday mornings are calmer than weekend afternoons, when it fills with local
+  families. Entry is free, and it's best treated as a two-hour outdoor break
+  rather than a full-day destination.
 faq:
-  - q: "Where exactly is Taman Cadika Pramuka?"
-    a: "It's in Pangkalan Masyhur, Medan Johor district, North Sumatra, roughly 20-30 minutes by car from central Medan, depending on traffic."
-  - q: "How do I get there without a car?"
-    a: "Ride-hailing apps like Grab and Gojek are the most practical option, since Medan has no metro system serving this area."
-  - q: "Is there an entrance fee?"
-    a: "No — the city runs it as a free public park and does not charge admission at the gate."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "Weekday mornings are noticeably calmer; weekend afternoons draw the biggest crowds of local families."
-  - q: "How long should I plan to spend there?"
-    a: "One to two hours is enough for a walk around the ponds and playgrounds, longer if you're settling in for a picnic."
-  - q: "What's nearby if I want to combine it with other stops?"
-    a: "It's most easily combined with other spots in Medan Johor or paired with a drive back toward central Medan landmarks like Merdeka Walk."
+  - q: Where exactly is Taman Cadika Pramuka?
+    a: >-
+      It's in Pangkalan Masyhur, Medan Johor district, North Sumatra, roughly
+      20-30 minutes by car from central Medan, depending on traffic.
+  - q: How do I get there without a car?
+    a: >-
+      Ride-hailing apps like Grab and Gojek are the most practical option, since
+      Medan has no metro system serving this area.
+  - q: Is there an entrance fee?
+    a: >-
+      No — the city runs it as a free public park and does not charge admission
+      at the gate.
+  - q: When is the best time to visit to avoid crowds?
+    a: >-
+      Weekday mornings are noticeably calmer; weekend afternoons draw the
+      biggest crowds of local families.
+  - q: How long should I plan to spend there?
+    a: >-
+      One to two hours is enough for a walk around the ponds and playgrounds,
+      longer if you're settling in for a picnic.
+  - q: What's nearby if I want to combine it with other stops?
+    a: >-
+      It's most easily combined with other spots in Medan Johor or paired with a
+      drive back toward central Medan landmarks like Merdeka Walk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 Taman Cadika Pramuka sits on a stretch of flat, tree-lined land in Medan Johor, a short drive south of downtown Medan. The sign at the gate reads Taman Hutan Kota Cadika, the city-forest name, and locals mostly just say Taman Cadika. It doubles as the camping ground for Medan's scouting branch and as one of the city's largest public green spaces — around 25 hectares, roughly nine of it left as woodland — run by the city's youth and sports agency.
 

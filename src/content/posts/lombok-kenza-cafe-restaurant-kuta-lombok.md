@@ -20,10 +20,10 @@ place:
   id: ChIJjUIwWCuozS0RYMQ5nRsAdjg
   name: Kenza Cafe & Restaurant Kuta Lombok
   address: >-
-    Jl. Raya Kuta No.5B, Kuta, Kec. Pujut, Kabupaten Lombok Tengah, Nusa
-    Tenggara Bar. 83573, Indonesia
+    Jl. Raya Kuta No.5B, Kuta Lombok, Kec. Pujut, Kuta lombok, Nusa Tenggara
+    Bar. 83573, Indonesia
   rating: 4.6
-  userRatingsTotal: 3774
+  userRatingsTotal: 4043
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=4068439431977747552&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -96,7 +96,7 @@ faq:
       easy to combine with a beach day.
 aiGenerated: true
 draft: true
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 
 ## Why go

@@ -1,55 +1,80 @@
 ---
-title: "Giardini Papadopoli: Venice Travel Guide (4.4★)"
-description: "Giardini Papadopoli is a public garden in Santa Croce, right by Piazzale Roma and the bus terminal, open daily from 7am to 8:30pm. 4.4★ (3,500 reviews) — what visitors say, hours, and tips."
-country: "Italy"
-region: "Venice"
-category: "attraction"
-pubDate: "2026-09-20T07:46:21.162Z"
+title: 'Giardini Papadopoli: Venice Travel Guide (4.4★)'
+description: >-
+  Giardini Papadopoli is a public garden in Santa Croce, right by Piazzale Roma
+  and the bus terminal, open daily from 7am to 8:30pm. 4.4★ (3,534 reviews) —
+  what visitors say, hours, and tips.
+country: Italy
+region: Venice
+category: attraction
+pubDate: '2026-09-20T07:46:21.162Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Giardini_Papadopoli_-_Rio_Novo.jpg/1920px-Giardini_Papadopoli_-_Rio_Novo.jpg"
-  credit: "Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Giardini_Papadopoli_-_Rio_Novo.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Giardini_Papadopoli_-_Rio_Novo.jpg/1920px-Giardini_Papadopoli_-_Rio_Novo.jpg
+  credit: 'Photo: Didier Descouens / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Giardini_Papadopoli_-_Rio_Novo.jpg'
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 place:
-  id: "ChIJRf6ilsexfkcR4Rj0vhtVtxI"
-  name: "Giardini Papadopoli"
-  address: "30135 Sestriere Santa Croce, Venezia VE, Italy"
+  id: ChIJRf6ilsexfkcR4Rj0vhtVtxI
+  name: Giardini Papadopoli
+  address: '30135 Sestriere Santa Croce, Venezia VE, Italy'
   rating: 4.4
-  userRatingsTotal: 3500
-  googleMapsUrl: "https://maps.google.com/?cid=1348640191076899041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3534
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1348640191076899041&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.4382983
   lng: 12.3206545
-  phone: "+39 041 274 8111"
+  phone: +39 041 274 8111
   openingHours:
-    - "Monday: 7:00 AM – 8:30 PM"
-    - "Tuesday: 7:00 AM – 8:30 PM"
-    - "Wednesday: 7:00 AM – 8:30 PM"
-    - "Thursday: 7:00 AM – 8:30 PM"
-    - "Friday: 7:00 AM – 8:30 PM"
-    - "Saturday: 7:00 AM – 8:30 PM"
-    - "Sunday: 7:00 AM – 8:30 PM"
+    - 'Monday: 7:00 AM – 8:30 PM'
+    - 'Tuesday: 7:00 AM – 8:30 PM'
+    - 'Wednesday: 7:00 AM – 8:30 PM'
+    - 'Thursday: 7:00 AM – 8:30 PM'
+    - 'Friday: 7:00 AM – 8:30 PM'
+    - 'Saturday: 7:00 AM – 8:30 PM'
+    - 'Sunday: 7:00 AM – 8:30 PM'
 tags:
-  - "venice"
-  - "park"
-quickAnswer: "Giardini Papadopoli is a public garden in Santa Croce, right by Piazzale Roma and the bus terminal, open daily from 7am to 8:30pm. It's the last real patch of green most visitors pass before hauling luggage over the Calatrava bridge or onto a vaporetto, with gravel paths, mature plane trees and a fenced play area for kids. Budget 20-30 minutes here, more if you're waiting out a train or letting children run before a long trip."
+  - venice
+  - park
+quickAnswer: >-
+  Giardini Papadopoli is a public garden in Santa Croce, right by Piazzale Roma
+  and the bus terminal, open daily from 7am to 8:30pm. It's the last real patch
+  of green most visitors pass before hauling luggage over the Calatrava bridge
+  or onto a vaporetto, with gravel paths, mature plane trees and a fenced play
+  area for kids. Budget 20-30 minutes here, more if you're waiting out a train
+  or letting children run before a long trip.
 faq:
-  - q: "Where exactly is Giardini Papadopoli?"
-    a: "In the Santa Croce district of Venice, right beside the Piazzale Roma bus terminal and the Rio Novo canal, about a 5-minute walk from Santa Lucia train station."
-  - q: "What are the opening hours?"
-    a: "It's open every day from 7:00 AM to 8:30 PM. Gates close outside these hours, so don't plan an early-morning or late-night stop."
-  - q: "Is it worth visiting on its own?"
-    a: "Not as a standalone sight. It's best used as a shaded rest stop or a place to let kids play while you're arriving or departing via Piazzale Roma."
-  - q: "Is there anything for children?"
-    a: "Yes, there's a fenced playground with swings and climbing equipment, though it has little shade, so mornings or late afternoon are more comfortable in summer."
-  - q: "When is it quietest?"
-    a: "Early morning tends to be calmer, before day-trip buses and transfers arrive at Piazzale Roma. Late afternoon, when buses unload and local school lets out, is the busiest stretch near the main entrance."
+  - q: Where exactly is Giardini Papadopoli?
+    a: >-
+      In the Santa Croce district of Venice, right beside the Piazzale Roma bus
+      terminal and the Rio Novo canal, about a 5-minute walk from Santa Lucia
+      train station.
+  - q: What are the opening hours?
+    a: >-
+      It's open every day from 7:00 AM to 8:30 PM. Gates close outside these
+      hours, so don't plan an early-morning or late-night stop.
+  - q: Is it worth visiting on its own?
+    a: >-
+      Not as a standalone sight. It's best used as a shaded rest stop or a place
+      to let kids play while you're arriving or departing via Piazzale Roma.
+  - q: Is there anything for children?
+    a: >-
+      Yes, there's a fenced playground with swings and climbing equipment,
+      though it has little shade, so mornings or late afternoon are more
+      comfortable in summer.
+  - q: When is it quietest?
+    a: >-
+      Early morning tends to be calmer, before day-trip buses and transfers
+      arrive at Piazzale Roma. Late afternoon, when buses unload and local
+      school lets out, is the busiest stretch near the main entrance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 
 ## What you're actually looking at

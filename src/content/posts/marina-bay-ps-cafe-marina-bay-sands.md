@@ -1,6 +1,9 @@
 ---
 title: 'PS.Cafe Marina Bay Sands: Travel Guide'
-description: PS.Cafe Marina Bay Sands sits at B2-119-120A inside The Shoppes at Marina Bay Sands (10 Bayfront Ave), a short walk from Bayfront MRT (Circle/Downtown lines, exit directly into the mall).
+description: >-
+  PS.Cafe Marina Bay Sands sits at B2-119-120A inside The Shoppes at Marina Bay
+  Sands (10 Bayfront Ave), a short walk from Bayfront MRT (Circle/Downtown
+  lines, exit directly into the mall).
 country: Singapore
 region: Marina Bay
 category: trendy
@@ -8,11 +11,12 @@ pubDate: '2026-07-23T07:40:04.471Z'
 place:
   id: ChIJkQ3gWyEZ2jERz2KwfC2rA3w
   name: PS.Cafe Marina Bay Sands
-  address: 10 Bayfront Ave, B2-119-120A, Singapore 018956
+  address: '10 Bayfront Ave, B2-119-120A, Singapore 018956'
   rating: 4.4
-  userRatingsTotal: 1067
+  userRatingsTotal: 1139
   priceLevel: 2
-  googleMapsUrl: https://maps.google.com/?cid=8936174297487008463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8936174297487008463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2827307
   lng: 103.8579269
@@ -28,20 +32,42 @@ place:
 tags:
   - marina bay
   - trendy cafe
-quickAnswer: PS.Cafe Marina Bay Sands sits at B2-119-120A inside The Shoppes at Marina Bay Sands (10 Bayfront Ave), a short walk from Bayfront MRT (Circle/Downtown lines, exit directly into the mall). It's the same laid-back, plant-filled Western café concept known from PS.Cafe's Dempsey and Ann Siang branches, but tucked into a quieter basement corridor of the mall — good for a lingering brunch, coffee, or pasta dinner away from the casino-floor crowds. Expect truffle fries, PS.Cafe's signature pastas and salads, and specialty coffee, at the mid-to-upper price point typical of Singapore's upscale casual dining.
+quickAnswer: >-
+  PS.Cafe Marina Bay Sands sits at B2-119-120A inside The Shoppes at Marina Bay
+  Sands (10 Bayfront Ave), a short walk from Bayfront MRT (Circle/Downtown
+  lines, exit directly into the mall). It's the same laid-back, plant-filled
+  Western café concept known from PS.Cafe's Dempsey and Ann Siang branches, but
+  tucked into a quieter basement corridor of the mall — good for a lingering
+  brunch, coffee, or pasta dinner away from the casino-floor crowds. Expect
+  truffle fries, PS.Cafe's signature pastas and salads, and specialty coffee, at
+  the mid-to-upper price point typical of Singapore's upscale casual dining.
 faq:
   - q: How do I get to PS.Cafe Marina Bay Sands by public transport?
-    a: Take the MRT to Bayfront station (Circle or Downtown Line), which connects directly underground into The Shoppes at Marina Bay Sands. Follow signs to basement level B2, unit 119-120A.
+    a: >-
+      Take the MRT to Bayfront station (Circle or Downtown Line), which connects
+      directly underground into The Shoppes at Marina Bay Sands. Follow signs to
+      basement level B2, unit 119-120A.
   - q: How much does a meal cost?
-    a: It sits in the mid-to-upper price bracket for Singapore, in line with PS.Cafe's other outlets. Confirm current menu prices on-site since they can shift.
+    a: >-
+      It sits in the mid-to-upper price bracket for Singapore, in line with
+      PS.Cafe's other outlets. Confirm current menu prices on-site since they
+      can shift.
   - q: Is it busy or a quieter option inside Marina Bay Sands?
-    a: It's considered under-the-radar compared to the mall's headline restaurants, with a calmer basement-corridor location — good for those wanting to avoid the busiest tourist-facing dining spots.
+    a: >-
+      It's considered under-the-radar compared to the mall's headline
+      restaurants, with a calmer basement-corridor location — good for those
+      wanting to avoid the busiest tourist-facing dining spots.
   - q: How long should I plan to spend there?
-    a: A brunch or lunch visit typically runs 1–1.5 hours; it pairs well with a walk to Gardens by the Bay or the Sands SkyPark before or after.
+    a: >-
+      A brunch or lunch visit typically runs 1–1.5 hours; it pairs well with a
+      walk to Gardens by the Bay or the Sands SkyPark before or after.
   - q: What's the best time to visit?
-    a: Weekday lunch or weekend morning before 11am tends to be quietest, before the mall's afternoon and evening crowds build up ahead of the bay's light shows.
+    a: >-
+      Weekday lunch or weekend morning before 11am tends to be quietest, before
+      the mall's afternoon and evening crowds build up ahead of the bay's light
+      shows.
 aiGenerated: true
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 draft: true
 ---
 

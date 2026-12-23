@@ -1,55 +1,79 @@
 ---
-title: "Lo Pan Temple: Kennedy Town Travel Guide (4.2★)"
-description: "Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace dedicated to Lo Pan, the patron saint of builders and carpenters, and it's open daily from 9am to 5pm. 4.2★ (142 reviews) — what visitors say, hours, and tips."
-country: "Hong Kong"
-region: "Kennedy Town"
-category: "attraction"
-pubDate: "2026-09-20T07:40:46.231Z"
+title: 'Lo Pan Temple: Kennedy Town Travel Guide (4.2★)'
+description: >-
+  Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace
+  dedicated to Lo Pan, the patron saint of builders and carpenters, and it's
+  open daily from 9am to 5pm. 4.2★ (150 reviews) — what visitors say, hours, and
+  tips.
+country: Hong Kong
+region: Kennedy Town
+category: attraction
+pubDate: '2026-09-20T07:40:46.231Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Lo_Pan_Temple_-_May_2026.jpg/1920px-Lo_Pan_Temple_-_May_2026.jpg"
-  credit: "Photo: 姒姓賢寧 / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Lo_Pan_Temple_-_May_2026.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Lo_Pan_Temple_-_May_2026.jpg/1920px-Lo_Pan_Temple_-_May_2026.jpg
+  credit: 'Photo: 姒姓賢寧 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Lo_Pan_Temple_-_May_2026.jpg'
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJq0ccy5r_AzQRJsi3FqrAG2I"
-  name: "Lo Pan Temple"
-  address: "15 Ching Lin Terrace, Kennedy Town, Hong Kong Island, Hong Kong"
+  id: ChIJq0ccy5r_AzQRJsi3FqrAG2I
+  name: Lo Pan Temple
+  address: '15 Ching Lin Terrace, Kennedy Town, Hong Kong Island, Hong Kong'
   rating: 4.2
-  userRatingsTotal: 142
-  googleMapsUrl: "https://maps.google.com/?cid=7069455876846241830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 150
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=7069455876846241830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.283061999999997
   lng: 114.1319424
-  phone: "+852 2802 2880"
+  phone: +852 2802 2880
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
 tags:
-  - "kennedy town"
-  - "historic site"
-quickAnswer: "Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace dedicated to Lo Pan, the patron saint of builders and carpenters, and it's open daily from 9am to 5pm. It sits up a quiet staircase above Belcher's Street, well off the usual Hong Kong Island temple circuit, so you'll often have the courtyard to yourself. Budget 20 to 30 minutes, and pair it with a walk down to the Kennedy Town waterfront afterward."
+  - kennedy town
+  - historic site
+quickAnswer: >-
+  Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace
+  dedicated to Lo Pan, the patron saint of builders and carpenters, and it's
+  open daily from 9am to 5pm. It sits up a quiet staircase above Belcher's
+  Street, well off the usual Hong Kong Island temple circuit, so you'll often
+  have the courtyard to yourself. Budget 20 to 30 minutes, and pair it with a
+  walk down to the Kennedy Town waterfront afterward.
 faq:
-  - q: "How do I get to Lo Pan Temple?"
-    a: "Take the MTR Island Line to Kennedy Town Station, use Exit B, then walk uphill about 10-12 minutes to the staircase at Ching Lin Terrace."
-  - q: "What are the opening hours?"
-    a: "The temple is open every day from 9am to 5pm, with no variation by day of the week."
-  - q: "Is there an entrance fee?"
-    a: "No admission is charged, though a small donation box is available near the entrance if you'd like to contribute."
-  - q: "How long should I spend there?"
-    a: "Most visitors are done in 20 to 30 minutes, since it's a small, two-hall temple rather than a large complex."
-  - q: "When is the temple busiest?"
-    a: "It's normally quiet since it sits off the main tourist circuit. The main exception is Lo Pan's birthday, around the thirteenth day of the sixth lunar month (usually July), when tradespeople visit in larger numbers."
+  - q: How do I get to Lo Pan Temple?
+    a: >-
+      Take the MTR Island Line to Kennedy Town Station, use Exit B, then walk
+      uphill about 10-12 minutes to the staircase at Ching Lin Terrace.
+  - q: What are the opening hours?
+    a: >-
+      The temple is open every day from 9am to 5pm, with no variation by day of
+      the week.
+  - q: Is there an entrance fee?
+    a: >-
+      No admission is charged, though a small donation box is available near the
+      entrance if you'd like to contribute.
+  - q: How long should I spend there?
+    a: >-
+      Most visitors are done in 20 to 30 minutes, since it's a small, two-hall
+      temple rather than a large complex.
+  - q: When is the temple busiest?
+    a: >-
+      It's normally quiet since it sits off the main tourist circuit. The main
+      exception is Lo Pan's birthday, around the thirteenth day of the sixth
+      lunar month (usually July), when tradespeople visit in larger numbers.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 
 Most visitors to Hong Kong Island hit Man Mo Temple and never hear of this one. Lo Pan Temple sits a few minutes' walk uphill from Kennedy Town's main streets, on a short flight of steps off Ching Lin Terrace, and it's the only temple in Hong Kong dedicated to Lo Pan, the deity worshipped by builders, carpenters and stonemasons.

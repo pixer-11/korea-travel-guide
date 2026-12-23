@@ -29,7 +29,7 @@ place:
   name: Mardi Gras World
   address: '1380 Port of New Orleans Pl, New Orleans, LA 70130, USA'
   rating: 4.4
-  userRatingsTotal: 5420
+  userRatingsTotal: 5533
   googleMapsUrl: >-
     https://maps.google.com/?cid=5652819941356899726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -82,7 +82,7 @@ faq:
       time you visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 ## Why go
 

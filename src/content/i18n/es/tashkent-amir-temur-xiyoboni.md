@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-amir-temur-xiyoboni
-srcHash: '6522e5fbd131'
+srcHash: '13305ba24be6'
 title: 'Amir Temur Xiyoboni: guía de viaje de Tashkent (4,6★)'
-description: 'Amir Temur Xiyoboni (plaza Amir Timur) se encuentra en el centro de Tashkent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. 4,6★ (197 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Amir Temur Xiyoboni (plaza Amir Timur) se encuentra en el centro de Tashkent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. 4,6★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Tashkent, donde confluyen las calles Sailgoh, Sharaf Rashidov y Amir Temur, se halla Amir Temur Xiyoboni (plaza Amir Timur), a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. Se trata de una plaza pequeña y frondosa construida alrededor de una estatua ecuestre de Amir Timur, ideal para visitar temprano por la mañana o al atardecer, cuando cede el calor y funcionan las fuentes. Basta con veinte o treinta minutos, salvo que se combine con el Museo de Amir Timur o el Hotel Uzbekistan, situado justo enfrente.
 faq:
   - q: ¿Dónde se encuentra exactamente Amir Temur Xiyoboni?

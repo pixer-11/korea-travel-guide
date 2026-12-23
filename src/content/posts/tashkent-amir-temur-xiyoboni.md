@@ -1,51 +1,82 @@
 ---
-title: "Amir Temur Xiyoboni: Tashkent Travel Guide (4.6★)"
-description: "Amir Temur Xiyoboni (Amir Timur Square) sits in central Tashkent where Sailgoh Street, Sharaf Rashidov Street and Amir Temur Street converge, easy walking distance from Amir Temur Xiyoboni metro station. 4.6★ (197 reviews) — what visitors say, hours, and tips."
-country: "Uzbekistan"
-region: "Tashkent"
-category: "hidden-gem"
-pubDate: "2026-09-20T12:33:34.378Z"
+title: 'Amir Temur Xiyoboni: Tashkent Travel Guide (4.6★)'
+description: >-
+  Amir Temur Xiyoboni (Amir Timur Square) sits in central Tashkent where Sailgoh
+  Street, Sharaf Rashidov Street and Amir Temur Street converge, easy walking
+  distance from Amir Temur Xiyoboni metro station. 4.6★ (255 reviews) — what
+  visitors say, hours, and tips.
+country: Uzbekistan
+region: Tashkent
+category: hidden-gem
+pubDate: '2026-09-20T12:33:34.378Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/1/1e/Amir_Temur_statue_%28Tashkent%29_-_blackout.jpg"
-  credit: "Photo: Jamshid Nurkulov / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Amir_Temur_statue_(Tashkent)_-_blackout.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/1/1e/Amir_Temur_statue_%28Tashkent%29_-_blackout.jpg
+  credit: 'Photo: Jamshid Nurkulov / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Amir_Temur_statue_(Tashkent)_-_blackout.jpg
+  via: act
   focus:
     x: 50
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/3/3d/111_O%27zsanoatqurilishbank%2C_Mustaqillik_Shoh_Ko%27chasi_-_Amir_Temur_Xiyoboni_%28Taixkent%29.jpg"
-    credit: "Photo: Enric / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:111_O%27zsanoatqurilishbank,_Mustaqillik_Shoh_Ko%27chasi_-_Amir_Temur_Xiyoboni_(Taixkent).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/3/3d/111_O%27zsanoatqurilishbank%2C_Mustaqillik_Shoh_Ko%27chasi_-_Amir_Temur_Xiyoboni_%28Taixkent%29.jpg
+    credit: 'Photo: Enric / Wikimedia Commons (CC BY 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:111_O%27zsanoatqurilishbank,_Mustaqillik_Shoh_Ko%27chasi_-_Amir_Temur_Xiyoboni_(Taixkent).jpg
 place:
-  id: "ChIJl5waBwCLrjgR4XCPnifcpN0"
-  name: "Amir Temur Xiyoboni"
-  address: "876H+9PJ, Tashkent, Uzbekistan"
+  id: ChIJl5waBwCLrjgR4XCPnifcpN0
+  name: Amir Temur Xiyoboni
+  address: '876H+9PJ, Tashkent, Uzbekistan'
   rating: 4.6
-  userRatingsTotal: 197
-  googleMapsUrl: "https://maps.google.com/?cid=15971132241284657377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 255
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15971132241284657377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.3109548
   lng: 69.2792661
 tags:
-  - "tashkent"
-  - "old quarter"
-quickAnswer: "Amir Temur Xiyoboni (Amir Timur Square) sits in central Tashkent where Sailgoh Street, Sharaf Rashidov Street and Amir Temur Street converge, easy walking distance from Amir Temur Xiyoboni metro station. It's a small, leafy square built around an equestrian statue of Amir Timur, best visited early morning or around sunset when the heat breaks and the fountains are running. Give it twenty to thirty minutes unless you're pairing it with the Amir Timur Museum or Hotel Uzbekistan across the road."
+  - tashkent
+  - old quarter
+quickAnswer: >-
+  Amir Temur Xiyoboni (Amir Timur Square) sits in central Tashkent where Sailgoh
+  Street, Sharaf Rashidov Street and Amir Temur Street converge, easy walking
+  distance from Amir Temur Xiyoboni metro station. It's a small, leafy square
+  built around an equestrian statue of Amir Timur, best visited early morning or
+  around sunset when the heat breaks and the fountains are running. Give it
+  twenty to thirty minutes unless you're pairing it with the Amir Timur Museum
+  or Hotel Uzbekistan across the road.
 faq:
-  - q: "Where exactly is Amir Temur Xiyoboni?"
-    a: "It's in central Tashkent at the junction of Sailgoh Street, Sharaf Rashidov Street and Amir Temur Street, right by Amir Temur Xiyoboni metro station on the Chilonzor line."
-  - q: "Is there an entrance fee?"
-    a: "No, the square is a free public park with open access at all times; there's no ticket booth or gate."
-  - q: "How long should I spend here?"
-    a: "Twenty to thirty minutes is enough to walk the loop, read the statue's plaques and take photos, unless you're combining it with the nearby State Museum of Timurids."
-  - q: "When is the best time to visit?"
-    a: "Early morning or around sunset, when temperatures drop and the square feels like a genuine neighbourhood park rather than a photo stop; the fountains typically run during the day and shut off overnight."
-  - q: "What's nearby if I want to make a half-day of it?"
-    a: "Independence Square is about a fifteen-minute walk west, Hotel Uzbekistan sits right on the square's edge, and the Museum of Applied Arts is a short walk further east."
+  - q: Where exactly is Amir Temur Xiyoboni?
+    a: >-
+      It's in central Tashkent at the junction of Sailgoh Street, Sharaf
+      Rashidov Street and Amir Temur Street, right by Amir Temur Xiyoboni metro
+      station on the Chilonzor line.
+  - q: Is there an entrance fee?
+    a: >-
+      No, the square is a free public park with open access at all times;
+      there's no ticket booth or gate.
+  - q: How long should I spend here?
+    a: >-
+      Twenty to thirty minutes is enough to walk the loop, read the statue's
+      plaques and take photos, unless you're combining it with the nearby State
+      Museum of Timurids.
+  - q: When is the best time to visit?
+    a: >-
+      Early morning or around sunset, when temperatures drop and the square
+      feels like a genuine neighbourhood park rather than a photo stop; the
+      fountains typically run during the day and shut off overnight.
+  - q: What's nearby if I want to make a half-day of it?
+    a: >-
+      Independence Square is about a fifteen-minute walk west, Hotel Uzbekistan
+      sits right on the square's edge, and the Museum of Applied Arts is a short
+      walk further east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 Most visitors walk past this square on the way to somewhere else, which is exactly why it's worth a deliberate stop. Amir Temur Xiyoboni is a compact circular park, ringed by mature plane trees, with the bronze statue of Amir Timur on horseback as its only real landmark. There's no ticket booth, no queue, no gate. You just walk in.
 

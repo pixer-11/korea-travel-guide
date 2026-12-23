@@ -1,51 +1,81 @@
 ---
-title: "Xingqinggong Park: Xi'an Travel Guide (4.6★)"
-description: "Xingqinggong Park sits on the eastern edge of Xi'an's Beilin District, on the site of Tang emperor Xuanzong's former palace grounds, and it stays well below the crowds you'll find at the Terracotta Warriors or the Bell Tower. 4.6★ (101 reviews) — what visitors say, hours, and tips."
-country: "China"
-region: "Xi'an"
-category: "attraction"
-pubDate: "2026-09-20T07:37:54.053Z"
+title: 'Xingqinggong Park: Xi''an Travel Guide (4.6★)'
+description: >-
+  Xingqinggong Park sits on the eastern edge of Xi'an's Beilin District, on the
+  site of Tang emperor Xuanzong's former palace grounds, and it stays well below
+  the crowds you'll find at the Terracotta Warriors or the Bell Tower. 4.6★ (110
+  reviews) — what visitors say, hours, and tips.
+country: China
+region: Xi'an
+category: attraction
+pubDate: '2026-09-20T07:37:54.053Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg/1920px-%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg"
-  credit: "Photo: wanghongliu / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg/1920px-%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg
+  credit: 'Photo: wanghongliu / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:%E5%85%B4%E5%BA%86%E5%AE%AB%E5%85%AC%E5%9B%AD%E4%B8%9C%E9%97%A8_the_east_gate_-_panoramio.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/7/78/Xingqinggong_Park_%2848796027613%29.jpg"
-    credit: "Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Xingqinggong_Park_(48796027613).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/7/78/Xingqinggong_Park_%2848796027613%29.jpg
+    credit: 'Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Xingqinggong_Park_(48796027613).jpg
 place:
-  id: "ChIJC-qDMbl6YzYRUyKzjp-3LDM"
-  name: "Xingqinggong Park"
-  address: "55 Xian Ning Xi Lu, Bei Lin Qu, Xi An Shi, Shan Xi Sheng, China, 710048"
+  id: ChIJC-qDMbl6YzYRUyKzjp-3LDM
+  name: Xingqinggong Park
+  address: '55 Xian Ning Xi Lu, Bei Lin Qu, Xi An Shi, Shan Xi Sheng, China, 710048'
   rating: 4.6
-  userRatingsTotal: 101
-  googleMapsUrl: "https://maps.google.com/?cid=3687524090831381075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 110
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3687524090831381075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.253647
   lng: 108.983844
-  phone: "+86 29 8248 7345"
+  phone: +86 29 8248 7345
 tags:
-  - "xi'an"
-  - "park"
-quickAnswer: "Xingqinggong Park sits on the eastern edge of Xi'an's Beilin District, on the site of Tang emperor Xuanzong's former palace grounds, and it stays well below the crowds you'll find at the Terracotta Warriors or the Bell Tower. Go in the morning for tai chi and ballroom-dancing locals, or in spring when the peonies and cherry blossoms are out. It's an easy add-on if you're near Xi'an Jiaotong University or the Big Wild Goose Pagoda area, and an hour or two covers it comfortably."
+  - xi'an
+  - park
+quickAnswer: >-
+  Xingqinggong Park sits on the eastern edge of Xi'an's Beilin District, on the
+  site of Tang emperor Xuanzong's former palace grounds, and it stays well below
+  the crowds you'll find at the Terracotta Warriors or the Bell Tower. Go in the
+  morning for tai chi and ballroom-dancing locals, or in spring when the peonies
+  and cherry blossoms are out. It's an easy add-on if you're near Xi'an Jiaotong
+  University or the Big Wild Goose Pagoda area, and an hour or two covers it
+  comfortably.
 faq:
-  - q: "Where exactly is Xingqinggong Park located?"
-    a: "It's at 55 Xian Ning Xi Lu in Beilin District, Xi'an, near Xi'an Jiaotong University, roughly 15-20 minutes by taxi from the Bell Tower."
-  - q: "Is there an entrance fee?"
-    a: "It operates as a public city park rather than a ticketed historical site, so there's typically no separate admission gate, but confirm current policy before visiting."
-  - q: "How long should I plan to spend there?"
-    a: "An hour covers a full loop around Longchi Lake; two hours lets you sit, watch the morning tai chi groups, and explore the peony gardens without rushing."
-  - q: "What's the best time of year to visit?"
-    a: "Spring, particularly April, when the peony gardens and cherry blossom trees are in bloom, though early mornings year-round are the most atmospheric time of day."
-  - q: "What else is nearby?"
-    a: "The Big Wild Goose Pagoda and the Bell Tower are both within a short taxi ride, making Xingqinggong an easy pairing for a half-day itinerary."
+  - q: Where exactly is Xingqinggong Park located?
+    a: >-
+      It's at 55 Xian Ning Xi Lu in Beilin District, Xi'an, near Xi'an Jiaotong
+      University, roughly 15-20 minutes by taxi from the Bell Tower.
+  - q: Is there an entrance fee?
+    a: >-
+      It operates as a public city park rather than a ticketed historical site,
+      so there's typically no separate admission gate, but confirm current
+      policy before visiting.
+  - q: How long should I plan to spend there?
+    a: >-
+      An hour covers a full loop around Longchi Lake; two hours lets you sit,
+      watch the morning tai chi groups, and explore the peony gardens without
+      rushing.
+  - q: What's the best time of year to visit?
+    a: >-
+      Spring, particularly April, when the peony gardens and cherry blossom
+      trees are in bloom, though early mornings year-round are the most
+      atmospheric time of day.
+  - q: What else is nearby?
+    a: >-
+      The Big Wild Goose Pagoda and the Bell Tower are both within a short taxi
+      ride, making Xingqinggong an easy pairing for a half-day itinerary.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 
 Most visitors to Xi'an spend their whole trip shuttling between the city wall, the Terracotta Warriors and the Muslim Quarter, and never hear the name Xingqinggong. That's their loss. This park occupies the actual ground where Emperor Xuanzong of the Tang dynasty built his residential palace in the 8th century, and it's one of the few places in the city where you can stand on genuine Tang-era imperial land without buying a ticket to a museum.

@@ -4,7 +4,7 @@ description: >-
   The French Market is a six-block open-air bazaar along N Peters St in the
   French Quarter, open daily 10am–6pm, mixing a covered flea market of jewelry,
   art, and souvenirs with food stalls selling pralines, hot sauce, and
-  muffulettas. 4.5★ (17,227 reviews) — what visitors say, hours, and tips.
+  muffulettas. 4.5★ (17,636 reviews) — what visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: hidden-gem
@@ -27,7 +27,7 @@ place:
   name: French Market
   address: '1008 N Peters St, New Orleans, LA 70116, USA'
   rating: 4.5
-  userRatingsTotal: 17227
+  userRatingsTotal: 17636
   googleMapsUrl: >-
     https://maps.google.com/?cid=11385288474742165633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +78,7 @@ faq:
       at Café du Monde.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 ## Why the French Market still matters
 

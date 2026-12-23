@@ -61,14 +61,14 @@ place:
     25, 1 Anuwong Rd, Khwaeng Chakkrawat, Khet Samphanthawong, Krung Thep Maha
     Nakhon 10100, Thailand
   rating: 4.8
-  userRatingsTotal: 112
+  userRatingsTotal: 138
   googleMapsUrl: >-
     https://maps.google.com/?cid=9320345380403182874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 13.7401804
   lng: 100.50445219999999
   priceLevel: 1
-  phone: '+66 95 447 4638'
+  phone: +66 95 447 4638
   openingHours:
     - 'Monday: 9:00 AM – 5:30 PM'
     - 'Tuesday: 9:00 AM – 5:30 PM'
@@ -77,7 +77,7 @@ place:
     - 'Friday: 9:00 AM – 5:30 PM'
     - 'Saturday: 9:00 AM – 5:30 PM'
     - 'Sunday: 9:00 AM – 5:30 PM'
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-23'
 ---
 
 ## Why Roast8ry is worth the detour

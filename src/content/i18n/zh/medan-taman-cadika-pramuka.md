@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: medan-taman-cadika-pramuka
-srcHash: 'ced9633eadb3'
+srcHash: 'a1f041a4ee0c'
 title: 塔曼查迪卡童子军公园（Taman Cadika Pramuka）棉兰旅行指南（4.4★）
-description: 塔曼查迪卡童子军公园是棉兰佐霍尔区（Medan Johor）一处大型公共公园，位于Jalan Karya Wisata路上，靠近Pangkalan Masyhur，因湖泊、鹿苑和野餐草坪而深受本地家庭喜爱。4.4星评分（6,006条评价）——看看游客怎么说、开放时间及游玩建议。
+description: 塔曼查迪卡童子军公园是棉兰佐霍尔区（Medan Johor）一处大型公共公园，位于Jalan Karya Wisata路上，靠近Pangkalan Masyhur，因湖泊、鹿苑和野餐草坪而深受本地家庭喜爱。4.4星评分（6,042条评价）——看看游客怎么说、开放时间及游玩建议。
 quickAnswer: 塔曼查迪卡童子军公园是棉兰佐霍尔区一处大型公共公园，位于Jalan Karya Wisata路上，靠近Pangkalan Masyhur，因湖泊、鹿苑和野餐草坪而深受本地家庭喜爱。这里并没有明确的“最佳游览时间”数据，不过工作日早晨明显比周末下午安静许多，周末这里会挤满前来游玩的本地家庭。公园免费开放，比起当作全天行程，更适合当作两小时左右的户外小憩。
 faq:
   - q: 塔曼查迪卡童子军公园具体在哪里？

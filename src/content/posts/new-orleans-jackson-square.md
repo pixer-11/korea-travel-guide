@@ -26,7 +26,7 @@ place:
   name: Jackson Square
   address: 'New Orleans, LA 70116, USA'
   rating: 4.7
-  userRatingsTotal: 28544
+  userRatingsTotal: 28675
   googleMapsUrl: >-
     https://maps.google.com/?cid=16068572162069347983&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -80,7 +80,7 @@ faq:
       Street just past the cathedral.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 ## Why go
 

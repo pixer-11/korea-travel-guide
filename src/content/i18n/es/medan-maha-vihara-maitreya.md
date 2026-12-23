@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: medan-maha-vihara-maitreya
-srcHash: '016449a0de6c'
+srcHash: '647080564963'
 title: 'Maha Vihara Maitreya: Guía de viaje de Medan (4,7★)'
-description: 'El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. 4,7★ (4.559 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. 4,7★ (4.582 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. Abre todos los días de 6:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 entre semana o de 7:00 a 10:00 los fines de semana, bastante antes de que se llene de gente entre las 9:00 y las 20:00 los fines de semana. Calcule una hora para recorrer el recinto y el patio, más si además come en la cafetería vegetariana.
 faq:
   - q: ¿Cómo se llega al Maha Vihara Maitreya desde el centro de Medan?

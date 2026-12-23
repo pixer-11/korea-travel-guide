@@ -1,44 +1,52 @@
 ---
-title: "Palacio de las Dueñas: Seville Travel Guide (4.4★)"
-description: "Palacio de las Dueñas is a privately owned 15th-century palace in Seville's Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm. 4.4★ (11,644 reviews) — what visitors say, hours, and tips."
-country: "Spain"
-region: "Seville"
-category: "attraction"
-pubDate: "2026-09-20T07:47:15.404Z"
+title: 'Palacio de las Dueñas: Seville Travel Guide (4.4★)'
+description: >-
+  Palacio de las Dueñas is a privately owned 15th-century palace in Seville's
+  Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm.
+  4.4★ (12,131 reviews) — what visitors say, hours, and tips.
+country: Spain
+region: Seville
+category: attraction
+pubDate: '2026-09-20T07:47:15.404Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Entrada_al_Palacio_de_las_Due%C3%B1as%2C_Sevilla.jpg/1920px-Entrada_al_Palacio_de_las_Due%C3%B1as%2C_Sevilla.jpg"
-  credit: "Photo: Alonso de Mendoza / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Entrada_al_Palacio_de_las_Due%C3%B1as,_Sevilla.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Entrada_al_Palacio_de_las_Due%C3%B1as%2C_Sevilla.jpg/1920px-Entrada_al_Palacio_de_las_Due%C3%B1as%2C_Sevilla.jpg
+  credit: 'Photo: Alonso de Mendoza / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Entrada_al_Palacio_de_las_Due%C3%B1as,_Sevilla.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Patio_principal_del_Palacio_de_las_Due%C3%B1as_%281%29.jpg/3840px-Patio_principal_del_Palacio_de_las_Due%C3%B1as_%281%29.jpg"
-    credit: "Photo: Gzzz / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Patio_principal_del_Palacio_de_las_Due%C3%B1as_(1).jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Patio_principal_del_Palacio_de_las_Due%C3%B1as_%281%29.jpg/3840px-Patio_principal_del_Palacio_de_las_Due%C3%B1as_%281%29.jpg
+    credit: 'Photo: Gzzz / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Patio_principal_del_Palacio_de_las_Due%C3%B1as_(1).jpg
 place:
-  id: "ChIJLYzAbARsEg0RY6dLRhmk4P4"
-  name: "Palacio de las Dueñas"
-  address: "C. Dueñas, 5, Casco Antiguo, 41003 Sevilla, Spain"
+  id: ChIJLYzAbARsEg0RY6dLRhmk4P4
+  name: Palacio de las Dueñas
+  address: 'C. Dueñas, 5, Casco Antiguo, 41003 Sevilla, Spain'
   rating: 4.4
-  userRatingsTotal: 11644
-  googleMapsUrl: "https://maps.google.com/?cid=18365859708877383523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 12131
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18365859708877383523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.394849199999996
   lng: -5.9893635
-  phone: "+34 954 21 48 28"
+  phone: +34 954 21 48 28
   openingHours:
-    - "Monday: 10:00 AM – 7:00 PM"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+    - 'Monday: 10:00 AM – 7:00 PM'
+    - 'Tuesday: 10:00 AM – 7:00 PM'
+    - 'Wednesday: 10:00 AM – 7:00 PM'
+    - 'Thursday: 10:00 AM – 7:00 PM'
+    - 'Friday: 10:00 AM – 7:00 PM'
+    - 'Saturday: 10:00 AM – 7:00 PM'
+    - 'Sunday: 10:00 AM – 7:00 PM'
   busyness:
-    updated: 2026-09-20
+    updated: 2026-09-20T00:00:00.000Z
     weekdayQuiet:
       - 18
     weekendBusy:
@@ -49,24 +57,44 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_3450346b6d68524c6436595230674573524162417a594c4a496843"
+    venueId: ven_3450346b6d68524c6436595230674573524162417a594c4a496843
 tags:
-  - "seville"
-  - "historic site"
-quickAnswer: "Palacio de las Dueñas is a privately owned 15th-century palace in Seville's Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm. It's genuinely popular, so weekends between 11am and 6pm get busy; the calmest slot on weekdays is the last hour before closing, 6pm to 7pm. Plan on 60-90 minutes to see the courtyards, chapel and the rooms tied to poet Antonio Machado."
+  - seville
+  - historic site
+quickAnswer: >-
+  Palacio de las Dueñas is a privately owned 15th-century palace in Seville's
+  Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm.
+  It's genuinely popular, so weekends between 11am and 6pm get busy; the calmest
+  slot on weekdays is the last hour before closing, 6pm to 7pm. Plan on 60-90
+  minutes to see the courtyards, chapel and the rooms tied to poet Antonio
+  Machado.
 faq:
-  - q: "What are the opening hours for Palacio de las Dueñas?"
-    a: "It's open daily, including weekends, from 10am to 7pm, with no midday closure."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays between 6pm and 7pm, right before closing, is calmest. Weekends get busy from 11am to 6pm, so aim for right at opening if you're going on a Saturday or Sunday."
-  - q: "How long should I spend at Palacio de las Dueñas?"
-    a: "Most visitors take 60 to 90 minutes, including the included audio guide, which covers the courtyards, chapel and the Antonio Machado room."
-  - q: "Is there parking near the palace?"
-    a: "No dedicated parking; it sits in Seville's pedestrianized old town (Casco Antiguo), so plan to walk in or take a taxi to the edge of the historic center."
-  - q: "What's nearby if I want to combine the visit with other sights?"
-    a: "The Real Alcázar, Casa de Pilatos and Plaza del Salvador are all within easy walking distance, along with the tapas bars of the Alfalfa neighborhood."
+  - q: What are the opening hours for Palacio de las Dueñas?
+    a: >-
+      It's open daily, including weekends, from 10am to 7pm, with no midday
+      closure.
+  - q: When is the quietest time to visit?
+    a: >-
+      Weekdays between 6pm and 7pm, right before closing, is calmest. Weekends
+      get busy from 11am to 6pm, so aim for right at opening if you're going on
+      a Saturday or Sunday.
+  - q: How long should I spend at Palacio de las Dueñas?
+    a: >-
+      Most visitors take 60 to 90 minutes, including the included audio guide,
+      which covers the courtyards, chapel and the Antonio Machado room.
+  - q: Is there parking near the palace?
+    a: >-
+      No dedicated parking; it sits in Seville's pedestrianized old town (Casco
+      Antiguo), so plan to walk in or take a taxi to the edge of the historic
+      center.
+  - q: What's nearby if I want to combine the visit with other sights?
+    a: >-
+      The Real Alcázar, Casa de Pilatos and Plaza del Salvador are all within
+      easy walking distance, along with the tapas bars of the Alfalfa
+      neighborhood.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 
 Most of Seville's grand houses have been museums for a century or more. Palacio de las Dueñas hasn't: the Alba family still keeps rooms here, and you can feel it in the way the place is arranged, more like a lived-in home with some doors opened to the public than a stage set for tourists.

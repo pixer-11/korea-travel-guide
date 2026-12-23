@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: dubai-waterfront-market
-srcHash: '4aa374d99a6b'
+srcHash: '97e824f6136c'
 title: 迪拜滨海市场（Waterfront Market）旅行指南（4.5★）
-description: 迪拜迪拉区（Deira）阿尔卡雷吉大街（Al Khaleej Street）上的滨海市场，是这座城市有顶棚的鱼类与果蔬市场，隶属于科尼什（Corniche）沿岸的迪拉振兴项目（Deira Enrichment Project）。4.5★（43,040条评价）——游客怎么说、开放时间与实用建议，一并奉上。
+description: 迪拜迪拉区（Deira）阿尔卡雷吉大街（Al Khaleej Street）上的滨海市场，是这座城市有顶棚的鱼类与果蔬市场，隶属于科尼什（Corniche）沿岸的迪拉振兴项目（Deira Enrichment Project）。4.5★（44,015条评价）——游客怎么说、开放时间与实用建议，一并奉上。
 quickAnswer: 迪拜迪拉区阿尔卡雷吉大街上的滨海市场，是这座城市有顶棚的鱼类与果蔬市场，属于科尼什沿岸迪拉振兴项目的一部分。市场全天24小时开放，但要想真正逛得舒心、买得从容，最好选在工作日早上7点到10点，或周末早上7点到8点这段时间前往，赶在人潮涌入市场大厅之前。这里人气很旺，评价数早已超过4万条，所以比起寻找什么隐秘入口，掐准时间去逛才是关键。
 faq:
   - q: 滨海市场具体在哪里？

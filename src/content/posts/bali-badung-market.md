@@ -3,7 +3,7 @@ title: 'Badung Market: Bali Travel Guide (4.5★)'
 description: >-
   Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market,
   open 24 hours every day, spread over several floors along the Badung River in
-  Dauh Puri Kangin. 4.5★ (18,489 reviews) — what visitors say, hours, and tips.
+  Dauh Puri Kangin. 4.5★ (18,581 reviews) — what visitors say, hours, and tips.
 country: Indonesia
 region: Bali
 category: hidden-gem
@@ -19,10 +19,11 @@ heroImage:
     x: 45
     'y': 25
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/5954201_RmO_qBa0JPQXoItOiGwAeHumO5WtscnsbIxiDBTxp3g.jpg"
-    credit: "Photo: Foursquare user content (Pasar Badung)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/525272aa498e146fd6878f4d"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/5954201_RmO_qBa0JPQXoItOiGwAeHumO5WtscnsbIxiDBTxp3g.jpg
+    credit: 'Photo: Foursquare user content (Pasar Badung)'
+    license: foursquare
+    source: 'https://foursquare.com/v/525272aa498e146fd6878f4d'
 place:
   id: ChIJEcsIC6JA0i0RXn4iHsIOYMA
   name: Badung Market
@@ -30,7 +31,7 @@ place:
     Jl. Sulawesi, Dauh Puri Kangin, Kec. Denpasar Bar., Kota Denpasar, Bali
     80112, Indonesia
   rating: 4.5
-  userRatingsTotal: 18489
+  userRatingsTotal: 18581
   googleMapsUrl: >-
     https://maps.google.com/?cid=13862095879938408030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -98,7 +99,7 @@ faq:
       distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-23'
 ---
 
 Three or four floors of concrete stalls, fluorescent light, and stacked produce crates: this is Denpasar's main supply market, not a tourist stage set. Traders here sell to other Balinese, which shapes everything from the piled offering baskets to the sacks of rice and dried chilies.

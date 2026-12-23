@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bali-badung-market
-srcHash: 'c7f816d0ff99'
+srcHash: '2966f7fbf2ba'
 title: 巴东市场：巴厘岛旅行指南（4.5★）
-description: 巴东市场（Pasar Badung）位于登巴萨，是巴厘岛规模最大的传统市场，一周七天、每天24小时营业，沿巴东河（Badung River）在道普里康银（Dauh Puri Kangin）一带占据数层楼面。4.5★（18,489条评价）——看看游客怎么说，附营业时间与实用建议。
+description: 巴东市场（Pasar Badung）位于登巴萨，是巴厘岛规模最大的传统市场，一周七天、每天24小时营业，沿巴东河（Badung River）在道普里康银（Dauh Puri Kangin）一带占据数层楼面。4.5★（18,581条评价）——看看游客怎么说，附营业时间与实用建议。
 quickAnswer: 巴东市场（Pasar Badung）位于登巴萨，是巴厘岛规模最大的传统市场，一周七天、每天24小时营业，沿巴东河（Badung River）在道普里康银（Dauh Puri Kangin）一带铺开数层楼面。周末中午12点到下午2点这段时间人最少，尽量避开下午4点到晚上11点的人潮高峰。逛一逛大约需要45分钟到1小时，不妨顺路把河对岸的库姆巴萨里市场（Kumbasari market）和萨特里亚鸟市（Satria bird market）也一并逛完。
 faq:
   - q: 巴东市场的营业时间是几点到几点？

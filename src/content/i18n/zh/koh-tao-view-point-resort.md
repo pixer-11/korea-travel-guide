@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: koh-tao-view-point-resort
-srcHash: '606f703ea38d'
+srcHash: '88dbaf5464d4'
 title: View Point Resort：涛岛旅行指南（4.6星）
-description: View Point Resort坐落在涛岛（Koh Tao）查洛湾考（Chalok Baan Kao）一带的海岸上，这座泰国湾小岛的这一区域比北边潜水店云集的地段冷门得多。4.6星（795条评价）——看看游客怎么说，营业时间和实用贴士都在这里。
+description: View Point Resort坐落在涛岛（Koh Tao）查洛湾考（Chalok Baan Kao）一带的海岸上，这座泰国湾小岛的这一区域比北边潜水店云集的地段冷门得多。4.6星（816条评价）——看看游客怎么说，营业时间和实用贴士都在这里。
 quickAnswer: View Point Resort坐落在涛岛查洛湾考一带的海岸上，这座泰国湾小岛的这一区域比北边潜水店云集的地段冷门得多。度假村设有室外泳池、露天餐厅酒吧和水疗中心，作为一家度假村，全天二十四小时营业。比起正午时分光线最平淡的时候，更值得挑日落时分从泳池平台望出去。
 faq:
   - q: View Point Resort在涛岛具体位于什么位置？

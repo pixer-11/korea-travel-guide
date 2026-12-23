@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: venice-giardini-papadopoli
-srcHash: 'beb7a1205a99'
+srcHash: '93c30190a548'
 title: 'Giardini Papadopoli: guía de viaje de Venecia (4,4★)'
-description: 'Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, abierto todos los días de 7:00 a 20:30. 4,4★ (3.500 reseñas): qué opinan los visitantes, horarios y consejos.'
+description: 'Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, abierto todos los días de 7:00 a 20:30. 4,4★ (3.534 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, abierto todos los días de 7:00 a 20:30. Con sus senderos de grava, sus plátanos centenarios y un área de juegos vallada para niños, es el último rincón verde de verdad que ven la mayoría de los visitantes antes de arrastrar las maletas por el puente Calatrava o subir a un vaporetto. Conviene reservar entre 20 y 30 minutos, más si se está esperando un tren o dejando que los niños se muevan un poco antes de un viaje largo.
 faq:
   - q: ¿Dónde están exactamente los Giardini Papadopoli?

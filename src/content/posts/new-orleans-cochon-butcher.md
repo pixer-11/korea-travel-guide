@@ -3,7 +3,7 @@ title: 'Cochon Butcher: Where to Eat in New Orleans (4.8★)'
 description: >-
   Cochon Butcher is the casual, sandwich-and-charcuterie sibling of Cochon
   restaurant, tucked in a warehouse-district alley off Tchoupitoulas Street.
-  4.8★ (2,674 reviews) — what visitors say, hours, and tips.
+  4.8★ (2,878 reviews) — what visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: restaurant
@@ -21,7 +21,7 @@ place:
   name: Cochon Butcher
   address: '930 Tchoupitoulas St Ste B, New Orleans, LA 70130, USA'
   rating: 4.8
-  userRatingsTotal: 2674
+  userRatingsTotal: 2878
   priceLevel: 2
   googleMapsUrl: >-
     https://maps.google.com/?cid=9506885422985596749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -71,7 +71,7 @@ faq:
       communal tables and bar make it easy to linger over a plate and a beer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-20'
+updatedDate: '2026-12-23'
 ---
 ## Why Cochon Butcher
 

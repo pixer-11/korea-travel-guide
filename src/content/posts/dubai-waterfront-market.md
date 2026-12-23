@@ -3,7 +3,7 @@ title: 'Waterfront Market: Dubai Travel Guide (4.5★)'
 description: >-
   Waterfront Market in Deira, Dubai, is the city's covered fish and produce
   market on Al Khaleej Street, part of the Deira Enrichment Project on the
-  Corniche. 4.5★ (43,040 reviews) — what visitors say, hours, and tips.
+  Corniche. 4.5★ (44,015 reviews) — what visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: hidden-gem
@@ -18,10 +18,11 @@ heroImage:
     x: 50
     'y': 50
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/7144400_BNKBhiXDTxF27Emo52mfZxhb2eAL4KAypHi-ULbKEaI.jpg"
-    credit: "Photo: Foursquare user content (Waterfront Market)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/59438ce5bd400978c6f8af42"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/7144400_BNKBhiXDTxF27Emo52mfZxhb2eAL4KAypHi-ULbKEaI.jpg
+    credit: 'Photo: Foursquare user content (Waterfront Market)'
+    license: foursquare
+    source: 'https://foursquare.com/v/59438ce5bd400978c6f8af42'
 place:
   id: ChIJxZJBUlhbXz4Rjjx_NKAl8h0
   name: Waterfront Market
@@ -29,7 +30,7 @@ place:
     Deira Enrichment Project - Al Khaleej St - Corniche Deira - Deira - Dubai -
     United Arab Emirates
   rating: 4.5
-  userRatingsTotal: 43040
+  userRatingsTotal: 44015
   googleMapsUrl: >-
     https://maps.google.com/?cid=2157828541469637774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -106,7 +107,7 @@ faq:
       busiest stretch, and go early instead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-23'
 ---
 
 ## What you're walking into

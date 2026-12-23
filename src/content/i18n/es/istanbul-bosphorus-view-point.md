@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-bosphorus-view-point
-srcHash: '0fcdbdcd0426'
+srcHash: 'b34f40ed7e04'
 title: 'Mirador del Bósforo: Guía de viaje de Estambul (4.7★)'
-description: 'El Mirador del Bósforo se encuentra en Kuzguncuk, un tranquilo barrio del lado asiático de Estambul, en la calle Bicanefendi Sokak, justo por encima del paseo marítimo. 4.7★ (145 opiniones): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Mirador del Bósforo se encuentra en Kuzguncuk, un tranquilo barrio del lado asiático de Estambul, en la calle Bicanefendi Sokak, justo por encima del paseo marítimo. 4.7★ (169 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mirador del Bósforo se encuentra en Kuzguncuk, un tranquilo barrio del lado asiático de Estambul, en la calle Bicanefendi Sokak, justo por encima del paseo marítimo. Más que un monumento formal, es un pequeño mirador poco concurrido al que conviene llegar a pie tras callejear por las calles traseras de Kuzguncuk. Lo mejor es ir a última hora de la tarde, cuando la luz sobre el agua es más bonita, y combinarlo con un paseo por la calle principal del barrio, İcadiye Caddesi.
 faq:
   - q: ¿Dónde está exactamente el Mirador del Bósforo?

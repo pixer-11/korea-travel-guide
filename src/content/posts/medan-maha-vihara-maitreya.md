@@ -1,40 +1,47 @@
 ---
-title: "Maha Vihara Maitreya: Medan Travel Guide (4.7★)"
-description: "Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's northeast side, roughly 20-30 minutes from downtown by car or ride-hail app. 4.7★ (4,559 reviews) — what visitors say, hours, and tips."
-country: "Indonesia"
-region: "Medan"
-category: "attraction"
-pubDate: "2026-09-20T07:41:15.548Z"
+title: 'Maha Vihara Maitreya: Medan Travel Guide (4.7★)'
+description: >-
+  Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's
+  northeast side, roughly 20-30 minutes from downtown by car or ride-hail app.
+  4.7★ (4,582 reviews) — what visitors say, hours, and tips.
+country: Indonesia
+region: Medan
+category: attraction
+pubDate: '2026-09-20T07:41:15.548Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Vihara_Maitreya.jpg/1920px-Vihara_Maitreya.jpg"
-  credit: "Photo: Mahardika98 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Vihara_Maitreya.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Vihara_Maitreya.jpg/1920px-Vihara_Maitreya.jpg
+  credit: 'Photo: Mahardika98 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Vihara_Maitreya.jpg'
   focus:
     x: 45
-    y: 40
+    'y': 40
 gallery: []
 place:
-  id: "ChIJXUfj_zQyMTARJ2nhP5FokfI"
-  name: "Maha Vihara Maitreya"
-  address: "Medan, Jl. Cemara Asri Boulevard Raya No.8, Medan Estate, Kec. Percut Sei Tuan, Kabupaten Deli Serdang, Sumatera Utara 20371, Indonesia"
+  id: ChIJXUfj_zQyMTARJ2nhP5FokfI
+  name: Maha Vihara Maitreya
+  address: >-
+    Medan, Jl. Cemara Asri Boulevard Raya No.8, Medan Estate, Kec. Percut Sei
+    Tuan, Kabupaten Deli Serdang, Sumatera Utara 20371, Indonesia
   rating: 4.7
-  userRatingsTotal: 4559
-  googleMapsUrl: "https://maps.google.com/?cid=17478866601852889383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 4582
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=17478866601852889383&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 3.6379312999999995
   lng: 98.7013063
-  phone: "+62 61 6633300"
+  phone: +62 61 6633300
   openingHours:
-    - "Monday: 6:00 AM – 8:00 PM"
-    - "Tuesday: 6:00 AM – 8:00 PM"
-    - "Wednesday: 6:00 AM – 8:00 PM"
-    - "Thursday: 6:00 AM – 8:00 PM"
-    - "Friday: 6:00 AM – 8:00 PM"
-    - "Saturday: 6:00 AM – 8:00 PM"
-    - "Sunday: 6:00 AM – 8:00 PM"
+    - 'Monday: 6:00 AM – 8:00 PM'
+    - 'Tuesday: 6:00 AM – 8:00 PM'
+    - 'Wednesday: 6:00 AM – 8:00 PM'
+    - 'Thursday: 6:00 AM – 8:00 PM'
+    - 'Friday: 6:00 AM – 8:00 PM'
+    - 'Saturday: 6:00 AM – 8:00 PM'
+    - 'Sunday: 6:00 AM – 8:00 PM'
   busyness:
-    updated: 2026-09-20
+    updated: 2026-09-20T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -56,24 +63,39 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_49666b6f463550686e324a5241544d79517a5f6a6655584a496843"
+    venueId: ven_49666b6f463550686e324a5241544d79517a5f6a6655584a496843
 tags:
-  - "medan"
-  - "historic site"
-quickAnswer: "Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's northeast side, roughly 20-30 minutes from downtown by car or ride-hail app. It's open daily 6am-8pm, and the calmest window is 7am-11am on weekdays or 7am-10am on weekends, well before the 9am-8pm weekend crowds build. Budget an hour for the grounds and courtyard, longer if you eat at the vegetarian cafe."
+  - medan
+  - historic site
+quickAnswer: >-
+  Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's
+  northeast side, roughly 20-30 minutes from downtown by car or ride-hail app.
+  It's open daily 6am-8pm, and the calmest window is 7am-11am on weekdays or
+  7am-10am on weekends, well before the 9am-8pm weekend crowds build. Budget an
+  hour for the grounds and courtyard, longer if you eat at the vegetarian cafe.
 faq:
-  - q: "How do I get to Maha Vihara Maitreya from central Medan?"
-    a: "By car or ride-hail app (Gojek/Grab); it's roughly 20-30 minutes from downtown Medan to the Cemara Asri estate, depending on traffic."
-  - q: "What are the opening hours?"
-    a: "Daily, 6:00 AM to 8:00 PM, with no variation across the week."
-  - q: "When is it least crowded?"
-    a: "Weekdays 7am-11am and weekends 7am-10am are the quietest windows. Weekends from 9am to 8pm draw the heaviest crowds, so avoid that stretch if you can."
-  - q: "How long should I plan to spend there?"
-    a: "About an hour to walk the main hall, courtyards and gardens; longer if you eat at the on-site vegetarian cafe."
-  - q: "Is there anywhere to eat nearby?"
-    a: "Yes, the temple has its own vegetarian cafe on the grounds, useful since options directly outside the gates are limited."
+  - q: How do I get to Maha Vihara Maitreya from central Medan?
+    a: >-
+      By car or ride-hail app (Gojek/Grab); it's roughly 20-30 minutes from
+      downtown Medan to the Cemara Asri estate, depending on traffic.
+  - q: What are the opening hours?
+    a: 'Daily, 6:00 AM to 8:00 PM, with no variation across the week.'
+  - q: When is it least crowded?
+    a: >-
+      Weekdays 7am-11am and weekends 7am-10am are the quietest windows. Weekends
+      from 9am to 8pm draw the heaviest crowds, so avoid that stretch if you
+      can.
+  - q: How long should I plan to spend there?
+    a: >-
+      About an hour to walk the main hall, courtyards and gardens; longer if you
+      eat at the on-site vegetarian cafe.
+  - q: Is there anywhere to eat nearby?
+    a: >-
+      Yes, the temple has its own vegetarian cafe on the grounds, useful since
+      options directly outside the gates are limited.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
 ---
 ## What you're looking at
 
