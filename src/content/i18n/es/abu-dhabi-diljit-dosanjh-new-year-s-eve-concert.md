@@ -1,52 +1,56 @@
 ---
 lang: es
 slug: abu-dhabi-diljit-dosanjh-new-year-s-eve-concert
-srcHash: '36cd022ebb2e'
-title: 'Concierto de Nochevieja de Diljit Dosanjh: fechas, entradas y recinto (Abu Dabi)'
-description: Diljit Dosanjh despide el año con un concierto en Etihad Live, en la isla de Yas (Abu Dabi), el 31 de diciembre de 2026.
-quickAnswer: Diljit Dosanjh despide el año con un concierto en Etihad Live, en la isla de Yas (Abu Dabi), el 31 de diciembre de 2026. La isla de Yas está en el extremo nororiental de la ciudad, muy cerca del aeropuerto. Para llegar, la mayoría de los asistentes recurre al taxi o a las aplicaciones de transporte con conductor. Otros prefieren alojarse en alguno de los hoteles de Yas y así librarse del tráfico de Nochevieja.
+srcHash: '72faef4ed6b2'
+title: 'Diljit Dosanjh en directo: fechas, entradas y recinto (Abu Dabi)'
+description: El concierto de Nochevieja de Diljit Dosanjh en Abu Dabi se ha aplazado. La nueva fecha es el sábado 27 de noviembre de 2027, en Etihad Live, en la isla de Yas.
+quickAnswer: El concierto de Diljit Dosanjh en Abu Dabi es el sábado 27 de noviembre de 2027, en Etihad Live, en la isla de Yas (Yas Island). Estaba previsto para el 31 de diciembre de 2026, pero el promotor, Live Nation Middle East, lo aplazó a mediados de diciembre. Las entradas ya compradas siguen siendo válidas para la nueva fecha.
 faq:
-  - q: ¿Cuándo y dónde es el concierto de Nochevieja de Diljit Dosanjh en Abu Dabi?
-    a: La fecha es el 31 de diciembre de 2026, y el escenario, Etihad Live, en la isla de Yas (Abu Dabi).
-  - q: ¿Etihad Live y Etihad Arena son el mismo recinto?
-    a: No. Aunque ambos están en la isla de Yas, son recintos distintos. El Etihad Arena se encuentra en la bahía de Yas, así que al conductor hay que indicarle Etihad Live.
+  - q: ¿Sigue en pie el concierto de Nochevieja de Diljit Dosanjh en Abu Dabi?
+    a: 'No el 31 de diciembre de 2026. Live Nation Middle East lo aplazó al sábado 27 de noviembre de 2027, en el mismo recinto: Etihad Live, en la isla de Yas.'
+  - q: ¿Etihad Live y el Etihad Arena son lo mismo?
+    a: No. Aunque ambos están en la isla de Yas, son recintos distintos. El Etihad Arena se encuentra en Yas Bay, así que al conductor hay que indicarle el nombre Etihad Live.
   - q: ¿Cómo se llega a la isla de Yas desde Dubái?
-    a: En coche se tarda aproximadamente una hora o más por la E11 o la E311. Los taxis, Uber y Careem cubren el trayecto, que se alarga con el tráfico de Nochevieja.
-  - q: ¿Dónde suelen alojarse los asistentes?
-    a: Muchos eligen los hoteles de la isla de Yas, cerca del circuito Yas Marina y del centro comercial Yas Mall, y así evitan cruzar la ciudad de madrugada después de medianoche.
+    a: En coche, por la E11 o la E311, se tarda aproximadamente una hora o algo más. Los taxis, Uber y Careem cubren el trayecto, aunque la noche del concierto el tráfico vespertino hacia la isla alarga el viaje.
+  - q: ¿Qué ocurre con las entradas compradas para el 31 de diciembre?
+    a: Siguen siendo válidas. Según el promotor, pasan automáticamente a la nueva fecha y los compradores las recibirán cuando se acerque el concierto. Para obtener un reembolso, el promotor pidió a los compradores que se dirigieran a la plataforma donde adquirieron la entrada antes del 23 de diciembre de 2026, y advierte que no puede garantizar las solicitudes posteriores.
   - q: ¿Cuál es la edad mínima para consumir alcohol en el concierto?
-    a: En Abu Dabi la edad mínima legal para beber es de 21 años. Los bares con licencia de los recintos piden documento de identidad.
+    a: En Abu Dabi, la edad legal para consumir alcohol es de 21 años. En los bares con licencia de los recintos se pide la identificación.
 ---
 
-## Cuenta atrás punyabí en la isla de Yas
+## De Nochevieja a noviembre de 2027
 
-La noche del 31 de diciembre de 2026, Diljit Dosanjh sube al escenario de Etihad Live, en la isla de Yas, y con su actuación acompaña al público hasta el año nuevo. Este cantante y actor punyabí pasó por Coachella en 2023 y se convirtió en el primer artista punyabí del cartel del festival. Después, con su gira Dil-Luminati, llenó estadios desde Norteamérica hasta la India.
+El concierto de Diljit Dosanjh en Etihad Live, en la isla de Yas (Yas Island), es el sábado 27 de noviembre de 2027. En un principio, la fecha prevista era el 31 de diciembre de 2026. A mediados de diciembre, Live Nation Middle East anunció el aplazamiento y mantuvo el mismo recinto, de modo que esta Nochevieja no hay concierto de Diljit en la isla de Yas.
 
-En Emiratos vive una numerosa comunidad punyabí, a la que se suma el resto de la diáspora del sur de Asia. Por eso Abu Dabi es para él casi un concierto en casa. Entre el público es habitual ver turbantes, dupattas phulkari y banderas de la India, y miles de voces corean cada verso en punyabí. Los temas que mejor conocen sus seguidores van desde clásicos del bhangra-pop como «Proper Patola» hasta canciones más recientes como «G.O.A.T.» y «Born to Shine». El repertorio, en cualquier caso, lo decide el artista.
+Este cantante y actor punyabí actuó en Coachella en 2023 y fue el primer artista punyabí en figurar en su cartel. Después, con su gira Dil-Luminati Tour, llenó estadios desde Norteamérica hasta la India.
+
+Gracias a la numerosa comunidad punyabí y, en general, surasiática de los Emiratos Árabes Unidos, en Abu Dabi juega prácticamente en casa. Entre el público abundan los turbantes, las dupattas phulkari y las banderas de la India, y miles de personas corean con él cada verso en punyabí. Los temas que mejor conocen sus seguidores son éxitos de bhangra-pop ya clásicos, como «Proper Patola», y canciones más recientes, como «G.O.A.T.» y «Born to Shine». El repertorio, en cualquier caso, lo decide el propio artista.
 
 ## Cómo llegar a Etihad Live
 
-Desde el centro de Abu Dabi, el trayecto en coche hasta la isla de Yas dura unos 25–30 minutos. Desde Dubái se tarda aproximadamente una hora o más por la E11 o la E311. El aeropuerto internacional de Abu Dabi queda a pocos minutos en coche, de modo que quien viaja en avión expresamente para la noche puede aterrizar ese mismo día.
+Desde el centro de Abu Dabi, la isla de Yas queda a unos 25–30 minutos en coche. Desde Dubái, el trayecto por la E11 o la E311 dura aproximadamente una hora o algo más. El aeropuerto internacional de Abu Dabi está muy cerca, una ventaja para quienes llegan en avión expresamente para el concierto.
 
-- **Taxi y aplicaciones de transporte:** tanto los taxis con taxímetro de Abu Dabi como Uber y Careem dan servicio en la isla de Yas. Es la opción que elige la mayoría de los asistentes.
-- **En coche propio:** Yas cuenta con grandes aparcamientos, aunque en la tarde de Nochevieja el tráfico se acumula en los puentes de acceso a la isla.
-- **Alojarse en la isla:** desde los hoteles agrupados en torno al circuito Yas Marina y el centro comercial Yas Mall, el recinto queda a un trayecto corto.
+- **Taxi y VTC:** los taxis con taxímetro de Abu Dabi, Uber y Careem dan servicio en la isla de Yas. Es la forma en que llega la mayoría del público.
+- **En coche:** Yas dispone de grandes aparcamientos, aunque en las noches con eventos el tráfico se acumula en los puentes de acceso a la isla.
+- **Alojarse en la isla:** desde el conjunto de hoteles situados en torno al Yas Marina Circuit y al Yas Mall, el recinto queda a un breve trayecto.
 
-En esa misma zona se encuentran Ferrari World, Warner Bros. World y Yas Waterworld, y muchos visitantes aprovechan el día entero antes del concierto.
+En esta misma zona se encuentran Ferrari World, Warner Bros. World y Yas Waterworld. Muchos visitantes dedican el día entero a recorrerlos antes del concierto.
 
 ## Entradas y recinto
 
-Etihad Live es un recinto de la isla de Yas dedicado a los espectáculos en directo. No debe confundirse con el Etihad Arena, situado en la bahía de Yas: es un error frecuente al pedir un taxi. Las entradas se venden a través de los canales oficiales del recinto y del promotor del concierto. Allí figuran las distintas zonas, el horario de apertura de puertas y los precios, que no se recogen en esta guía.
+Etihad Live es un recinto de la isla de Yas destinado exclusivamente a espectáculos en directo. No debe confundirse con el Etihad Arena, situado en Yas Bay, una confusión frecuente al pedir un taxi. Las entradas se venden a través de los canales oficiales del recinto y del promotor del concierto. Allí, y no en esta guía, figuran los tipos de entrada, el horario de apertura de puertas y los precios.
 
-Las entradas de reventa fuera de los canales oficiales conllevan el riesgo habitual de códigos de barras duplicados o no válidos, un riesgo que aumenta en una noche festiva con tanta demanda. Conviene que los asistentes lleven a mano la confirmación de su entrada en el formato que emita el canal oficial, para que el acceso al recinto sea fluido.
+Las entradas adquiridas para la fecha original siguen siendo válidas. Según el promotor, pasan automáticamente al 27 de noviembre de 2027 y los compradores las recibirán cuando se acerque el concierto. Las solicitudes de reembolso se dirigen a la plataforma donde se compró la entrada. El promotor pidió que se presentaran antes del 23 de diciembre de 2026 y advierte que, pasada esa fecha, no puede garantizarse el reembolso.
 
-## Cómo transcurre la noche en Abu Dabi
+Las entradas de reventa ofrecidas fuera de los canales oficiales conllevan el riesgo habitual de códigos de barras duplicados o no válidos. Si una entrada todavía indica el 31 de diciembre, conviene mirarla con detenimiento, ya que solo la plataforma de venta puede confirmar que se ha trasladado a la nueva fecha. Para que el acceso sea fluido, los asistentes deben tener a mano la confirmación de su entrada en el formato que emita el canal oficial.
 
-Nochevieja es la noche de mayor afluencia del año en la isla de Yas. Los asistentes suelen llegar al menos una hora antes de la apertura de puertas para pasar el control de seguridad y ocupar su zona antes del telonero. En los conciertos de Emiratos no se suele permitir el acceso con bolsos grandes, comida del exterior ni cámaras profesionales.
+## Cómo es la noche en Abu Dabi
 
-- **Vestimenta:** lo normal es un estilo elegante informal. Muchos seguidores acuden con trajes tradicionales punyabíes, y conviene alguna prenda ligera por el aire acondicionado del recinto.
-- **Alcohol:** en Abu Dabi la edad mínima legal para beber es de 21 años. Los bares con licencia del recinto piden documento de identidad, y la embriaguez en público constituye un delito.
-- **Salida:** al terminar a medianoche, las tarifas de las aplicaciones de transporte se disparan y se forman largas colas de taxis. Muchos asistentes van a pie hasta el punto de recogida de algún hotel cercano o esperan a que pase la primera avalancha.
-- **Pago:** en casi toda la isla de Yas se aceptan tarjetas, Apple Pay y Google Pay.
+A finales de noviembre se está a gusto al aire libre en Abu Dabi: los días son cálidos y las noches, templadas. Lo habitual es que el público llegue con una hora o más de antelación a la apertura de puertas, para pasar el control de seguridad y ocupar su sector antes de que salga el telonero. En los conciertos de los Emiratos suelen prohibirse los bolsos grandes, la comida del exterior y las cámaras profesionales.
 
-Bailar bhangra en los pasillos forma parte de la fiesta. Eso sí, grabar una canción entera con el móvil en alto tapa la vista a quienes están detrás.
+- **Vestimenta:** lo normal es un estilo informal pero arreglado. Muchos seguidores visten trajes tradicionales punyabíes, y una prenda ligera de abrigo resulta útil por el aire acondicionado del recinto.
+- **Alcohol:** en Abu Dabi, la edad legal para consumir alcohol es de 21 años. En los bares con licencia del recinto se pide la identificación, y la embriaguez en público constituye un delito.
+- **A la salida:** al terminar el concierto, las tarifas de las aplicaciones de VTC se disparan y se forman largas colas de taxis. Muchos asistentes van a pie hasta algún punto de recogida de un hotel cercano o esperan a que pase la primera avalancha.
+- **Pago:** las tarjetas, así como Apple Pay y Google Pay, se aceptan en casi todos los establecimientos de Yas.
+
+Bailar bhangra en los pasillos forma parte de la experiencia. Eso sí, grabar una canción entera con el móvil en alto tapa la vista a quienes están detrás.

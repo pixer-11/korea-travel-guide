@@ -1,79 +1,81 @@
 ---
 lang: es
 slug: dalanzadgad-thousand-camel-festival
-srcHash: 'daa78391940c'
+srcHash: '13758165b120'
 title: 'Festival de los Mil Camellos: fechas, entradas y sede (Dalanzadgad)'
-description: Del 29 al 31 de enero de 2027, Dalanzadgad, capital de la provincia mongola de Gobi Meridional (Ömnögovi), acoge el Festival de los Mil Camellos, con carreras de camellos y ceremonias tradicionales inspiradas en la vida de los pastores nómadas.
-quickAnswer: Del 29 al 31 de enero de 2027, Dalanzadgad, capital de la provincia mongola de Gobi Meridional (Ömnögovi), acoge el Festival de los Mil Camellos, con carreras de camellos y ceremonias tradicionales inspiradas en la vida de los pastores nómadas. La mayoría de los visitantes extranjeros llega en avión desde Ulán Bator o recorre en coche la larga carretera asfaltada que baja hacia el sur. Muchos acuden dentro de un circuito invernal por el Gobi que incluye el transporte, el alojamiento en ger y el acceso al festival.
+description: El Festival de los Mil Camellos, en Dalanzadgad (Gobi meridional, Mongolia), se ha adelantado al 24 y el 25 de enero de 2027. Inicialmente estaba previsto del 29 al 31 de enero.
+quickAnswer: Las fechas de la edición de 2027 del Festival de los Mil Camellos son el 24 y el 25 de enero, en Dalanzadgad, capital de la provincia mongola de Ömnögovi (Gobi meridional). Estaba previsto del 29 al 31 de enero, pero a mediados de diciembre se adelantó. La mayoría de los visitantes extranjeros llegan en avión desde Ulán Bator o recorren por carretera asfaltada el largo trayecto hacia el sur, a menudo dentro de un circuito invernal por el Gobi.
 faq:
-  - q: ¿Cuándo se celebra el Festival de los Mil Camellos en 2027?
-    a: Se celebra durante tres días, del 29 al 31 de enero de 2027, en Dalanzadgad y sus alrededores, en la provincia mongola de Ömnögovi (Gobi Meridional).
+  - q: ¿Cuáles son las fechas del Festival de los Mil Camellos en 2027?
+    a: Las fechas de la edición de 2027 son el 24 y el 25 de enero, en Dalanzadgad y sus alrededores, en la provincia mongola de Ömnögovi (Gobi meridional). A mediados de diciembre se modificó el calendario inicial, que lo situaba del 29 al 31 de enero.
   - q: ¿Cómo se llega a Dalanzadgad desde Ulán Bator?
-    a: Hay vuelos nacionales desde el Aeropuerto Internacional Gengis Kan (Chinggis Khaan) hasta Dalanzadgad. También puede tomarse la carretera asfaltada que recorre unos 550 km hacia el sur, un trayecto que ocupa casi toda una jornada al volante. En invierno, la mayoría de los visitantes viaja con un conductor local o en un circuito organizado.
-  - q: ¿Cómo suelen gestionar los visitantes el acceso al festival y el alojamiento?
-    a: Muchos visitantes extranjeros recurren a agencias de Ulán Bator especializadas en el Gobi, cuyos paquetes de invierno reúnen el transporte, las noches en campamentos de ger y el festival. Quienes viajan por su cuenta disponen además de pequeños hoteles en Dalanzadgad.
-  - q: ¿Qué frío hace durante el festival?
-    a: A finales de enero se vive una de las épocas más frías del año en el Gobi. Por la noche las temperaturas caen muy por debajo de cero y en el recinto abierto de las carreras sopla el viento. El público se protege con parkas de plumón, capas térmicas, botas aislantes y prendas que cubren el rostro.
+    a: Hay vuelos nacionales desde el Aeropuerto Internacional Gengis Kan (Chinggis Khaan International Airport) hasta Dalanzadgad. También puede recorrer por carretera asfaltada los unos 550 km que separan ambas ciudades, lo que supone casi una jornada entera al volante. En invierno, la mayoría de los visitantes viajan con un conductor local o dentro de un circuito organizado.
+  - q: ¿Cómo suelen organizar los visitantes el acceso al festival y el alojamiento?
+    a: Muchos visitantes extranjeros recurren a agencias de Ulán Bator especializadas en el Gobi. Sus paquetes de invierno reúnen el transporte, las noches en campamentos de gers y la asistencia al festival. Quien viaje por su cuenta dispone además de pequeños hoteles en Dalanzadgad.
+  - q: ¿Qué temperaturas hace durante el festival?
+    a: La segunda quincena de enero es una de las épocas más frías del año en el Gobi. Por la noche, el termómetro baja muy por debajo de cero, y en el recinto de las carreras, totalmente abierto, sopla el viento. El público se abriga con parkas de plumas, capas térmicas, botas aislantes y prendas que cubren el rostro.
   - q: ¿Qué más se puede visitar cerca de Dalanzadgad?
-    a: El Parque Nacional Gobi Gurvan Saikhan comienza muy cerca de la ciudad. En él se encuentran el desfiladero helado de Yolyn Am, los Acantilados Llameantes de Bayanzag y, más al oeste, las dunas de Khongoryn Els.
+    a: Muy cerca de la ciudad comienza el Parque Nacional Gobi Gurvan Saikhan. Dentro de él se encuentran el desfiladero helado de Yolyn Am, los acantilados de Bayanzag (los Acantilados Llameantes) y, más al oeste, las dunas de Khongoryn Els.
 ---
 
-## Tres días de carreras a lomos de dos jorobas
+## Dos días de carreras de camellos bactrianos
 
-Imagine el Gobi en pleno invierno: un suelo pálido y helado, un cielo inmenso y, en la línea de salida, una fila de camellos envueltos en su espeso pelaje invernal. Del 29 al 31 de enero de 2027, el Festival de los Mil Camellos se celebra en Dalanzadgad, capital provincial de Ömnögovi, y en sus alrededores.
+Imagine el Gobi en pleno invierno: la tierra helada y pálida, un cielo inmenso y, en la línea de salida, una hilera de camellos cubiertos con su espeso pelaje invernal. Las fechas de la edición de 2027 del Festival de los Mil Camellos son el 24 y el 25 de enero, en Dalanzadgad, capital de la provincia de Ömnögovi, y en sus alrededores.
 
-Todos los animales que participan son camellos bactrianos, la raza de dos jorobas de la que dependen desde hace generaciones las familias de pastores del Gobi Meridional. El festival nació a finales de la década de 1990 con el propósito de preservar tanto esa cultura pastoril como a los propios camellos. Su nombre ya anticipa la magnitud a la que aspira: toda una estepa de animales y jinetes reunida en un mismo lugar.
+El cambio de fechas llegó tarde. El calendario oficial situaba el festival del 29 al 31 de enero, pero el 14 de diciembre se anunció que la Oficina del Presidente lo había adelantado para hacerlo coincidir con el Día del Camello Mongol, propuesto para el 24 de enero. Según The UB Post, las agencias de viajes locales han protestado por la decisión. Si reservó un circuito para las fechas anteriores, pida al operador que se lo confirme antes de viajar.
+
+Todos los animales que participan son camellos bactrianos, la raza de dos jorobas de la que han dependido durante generaciones las familias de pastores del Gobi meridional. El festival nació a finales de los años noventa con el propósito de preservar tanto esa cultura pastoril como a los propios camellos. Su nombre ya da una idea de la magnitud a la que aspira: toda una estepa de animales y jinetes reunida en un mismo lugar.
 
 ## Qué se ve en el recinto del festival
 
-Las carreras son el plato fuerte. Los jinetes, a menudo jóvenes pastores, conducen a los camellos por un largo circuito a campo abierto, y es en la meta donde se agolpa el público. El resto del programa lo ocupan ceremonias tradicionales que, lejos de reducir al camello a una mera atracción, lo sitúan en el centro de la vida nómada.
+Las carreras son el plato fuerte. Los jinetes, a menudo jóvenes pastores, conducen a los camellos por un largo recorrido a campo abierto, y el público se agolpa en la línea de meta. El resto del programa lo ocupan ceremonias tradicionales que, lejos de tratar al camello como una simple atracción, lo sitúan en el centro de la vida nómada.
 
 En ediciones anteriores también hubo:
 
-- Polo en camello, que se juega desde la silla con mazos largos
-- Concursos al camello y al jinete mejor ataviados, con sillas y mantas profusamente decoradas
-- Música y danzas folclóricas entre una prueba y otra
+- Polo sobre camello, con largos mazos y desde la silla
+- Concursos para premiar al camello y al jinete mejor ataviados, con sillas y mantas profusamente adornadas
+- Música y danzas populares entre una prueba y otra
 - Muestras de artesanía en lana de camello y de aperos de pastoreo
 
-Jinetes y familias suelen vestir el deel, la larga túnica mongola ceñida con un cinturón. La versión de invierno, acolchada y forrada, cumple una función mucho más importante que lucir bien en las fotos.
+Jinetes y familias suelen vestir el deel, la larga túnica mongola ceñida con fajín. La versión de invierno, acolchada y forrada, cumple una función que va mucho más allá de lucir bien en las fotos.
 
-## Cómo llegar a Dalanzadgad y acceder al festival
+## Cómo llegar a Dalanzadgad y cómo asistir
 
-Dalanzadgad se encuentra a unos 550 km al sur de Ulán Bator. Desde el Aeropuerto Internacional Gengis Kan (Chinggis Khaan), los vuelos nacionales reducen el viaje a un breve salto. Por la carretera asfaltada que baja hacia el sur se tarda casi una jornada entera en coche, y en invierno los visitantes casi siempre prefieren viajar con un conductor local antes que ponerse ellos mismos al volante.
+Dalanzadgad está a unos 550 km al sur de Ulán Bator. Desde el Aeropuerto Internacional Gengis Kan (Chinggis Khaan International Airport) salen vuelos nacionales que reducen el viaje a un trayecto corto. En coche, la carretera asfaltada hacia el sur exige casi una jornada entera, y en invierno los visitantes prácticamente siempre viajan con un conductor local en lugar de ponerse ellos mismos al volante.
 
-Esta guía no recoge precios de entradas. Muchos visitantes extranjeros asisten a través de agencias de Ulán Bator especializadas en el Gobi, cuyos paquetes de invierno suelen incluir los vuelos o el transporte por carretera, las noches en campamentos turísticos de ger y una plaza en el festival. Para quien prefiera alojarse en la ciudad, Dalanzadgad cuenta también con pequeños hoteles.
+Esta guía no recoge precios de entradas. Muchos visitantes extranjeros acuden a través de agencias de Ulán Bator especializadas en el Gobi, cuyos paquetes de invierno suelen incluir los vuelos o el transporte por carretera, el alojamiento en campamentos turísticos de gers y la plaza en el festival. Para quien prefiera alojarse en la ciudad, Dalanzadgad cuenta además con pequeños hoteles.
 
 ## Cómo vestirse para el Gobi en enero
 
-Finales de enero es uno de los periodos más fríos del año en el Gobi. Por la noche las temperaturas caen muy por debajo de cero, y durante el día el viento que barre el recinto abierto de las carreras acentúa aún más la sensación de frío. Como el público pasa horas a la intemperie, los asistentes suelen equiparse como si partieran de expedición.
+La segunda quincena de enero es uno de los periodos más fríos del año en el Gobi. Por la noche las temperaturas caen muy por debajo de cero, y durante el día el viento que barre el recinto de las carreras aumenta todavía más la sensación de frío. Como el público pasa horas a la intemperie, lo habitual es equiparse como para una expedición.
 
-Esto es lo que llevan en la maleta quienes ya conocen el invierno del Gobi:
+Esto es lo que llevan en la maleta los visitantes con experiencia invernal:
 
-- Una parka de plumón con capucha que cubra el rostro
-- Capas térmicas interiores, tanto superiores como inferiores
-- Botas aislantes con espacio para calcetines gruesos de lana
-- Manoplas y, además, guantes finos para manejar la cámara
+- Una parka de plumas con capucha que proteja la cara
+- Ropa interior térmica, tanto arriba como abajo
+- Botas aislantes con holgura para calcetines gruesos de lana
+- Manoplas y, además, unos guantes finos para manejar la cámara
 - Un pasamontañas o un braga de cuello
-- Baterías de repuesto guardadas en un bolsillo interior para mantenerlas calientes, ya que el frío las agota enseguida
+- Baterías de repuesto guardadas en un bolsillo interior, ya que el frío las agota enseguida
 
-La recompensa es la luz. El sol bajo del invierno sobre las llanuras de grava salpicadas de nieve dota a las carreras de una nitidez que la bruma del verano nunca permite.
+La recompensa es la luz. El sol bajo del invierno sobre las llanuras de grava salpicadas de nieve dota a las carreras de una nitidez que la calima del verano nunca permite.
 
-## Asistir a las carreras como los pastores
+## Cómo disfrutar de las carreras a la manera de los pastores
 
-En esencia, se trata de un encuentro de una comunidad de pastores, y unas pocas normas de cortesía se agradecen mucho.
+En el fondo, se trata de un encuentro de una comunidad de pastores, y unas nociones básicas de cortesía se agradecen mucho.
 
-- **Deje espacio al circuito.** Los camellos de carreras son veloces y difíciles de dirigir. Aunque la multitud se abalance, los lugareños se mantienen a buena distancia de la pista y de la meta.
-- **Pida permiso antes de hacer retratos de cerca.** Basta con señalar la cámara, y la mayoría de los pastores posa encantada junto a un camello engalanado.
-- **Utilice la mano derecha.** Cuando le ofrezcan té con leche (süütei tsai) o algo de comer, acéptelo con la mano derecha mientras la izquierda sostiene el codo o la taza.
+- **Deje espacio al recorrido.** Los camellos de carreras son rápidos y difíciles de dirigir. Los lugareños se mantienen bien alejados de la pista y de la meta, incluso cuando el público empuja hacia delante.
+- **Pida permiso antes de hacer retratos de cerca.** Basta con señalar la cámara, y la mayoría de los pastores posan encantados junto a un camello engalanado.
+- **Utilice la mano derecha.** Si le ofrecen té con leche (süütei tsai) o algo de comer, acéptelo con la mano derecha, apoyando la izquierda en el codo o sujetando la taza.
 - **Lleve tögrög en billetes pequeños.** En los recintos rurales apenas hay datáfonos, y los puestos de comida o de artículos de lana de camello funcionan casi siempre en efectivo.
-- **No pise las trabas ni las cuerdas.** Los camellos atados pueden cocear, por lo que los pastores guían a los visitantes lejos de las patas traseras de los animales.
+- **No pise las trabas ni las cuerdas.** Los camellos atados pueden dar coces, por lo que los pastores guían a los visitantes para que no pasen junto a sus patas traseras.
 
-## Más allá del recinto de las carreras
+## Más allá del recinto de carreras
 
-Dalanzadgad es la puerta de entrada al Parque Nacional Gobi Gurvan Saikhan, al que la mayoría de los asistentes al festival dedica al menos uno o dos días. En invierno, sus paisajes están casi libres de turistas.
+Dalanzadgad es la puerta de entrada al Parque Nacional Gobi Gurvan Saikhan. La mayoría de los asistentes al festival dedican al menos uno o dos días más a recorrerlo, y en invierno sus paisajes están casi vacíos de turistas.
 
-- **Yolyn Am (Boca del Buitre):** un estrecho desfiladero al oeste de la ciudad, célebre por un campo de hielo que perdura hasta bien avanzado el año
-- **Bayanzag (Acantilados Llameantes):** acantilados de arenisca roja donde Roy Chapman Andrews halló en la década de 1920 los primeros huevos de dinosaurio reconocidos por la ciencia
-- **Khongoryn Els:** las «dunas cantoras», situadas más al oeste, a una larga jornada en coche, por lo que desde Dalanzadgad suelen visitarse con noche incluida
+- **Yolyn Am (Boca del Buitre):** un estrecho desfiladero al oeste de la ciudad, conocido por un campo de hielo que perdura hasta bien avanzado el año
+- **Bayanzag (Acantilados Llameantes):** acantilados de arenisca roja donde Roy Chapman Andrews descubrió en los años veinte los primeros huevos de dinosaurio reconocidos por la ciencia
+- **Khongoryn Els:** las «dunas cantoras», situadas más al oeste, a una larga jornada en coche; desde Dalanzadgad la visita suele requerir pasar allí la noche
 
-Los visitantes suelen reservar entre 4 y 6 días en total: el viaje de ida y vuelta desde Ulán Bator, los tres días del festival y una o dos jornadas para recorrer el Gobi.
+En total, los visitantes suelen reservar entre 4 y 6 días: el viaje de ida y vuelta desde Ulán Bator, las dos jornadas del festival y uno o dos días para explorar el Gobi.
