@@ -24,6 +24,7 @@ import { resolveBusyness, quietDayGroups, perDayBusyness, dayGroupKind, dayGroup
 import { formatHour, formatHourRanges } from '../lib/hours.mjs';
 import { parseWeek } from '../lib/open-now.mjs';
 import { venueTimeZone } from '../lib/venue-tz.mjs';
+import { cardHeading } from '../lib/placeLabel.mjs';
 import { slugifyRegion } from '../lib/slug';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
@@ -586,7 +587,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
           </a>
           <div class="bt-body">
             <div class="bt-top"><span class="bt-where">{d.r} · {d.c}</span>{d.rating > 0 && <span class="bt-rate">★ {d.rating.toFixed(1)}</span>}</div>
-            <h3><a href={d.u}>{d.t}</a></h3>
+            <h3><a href={d.u}>{cardHeading(d.t, lang)}</a></h3>
             <p class="bt-status" data-status></p>
             <div class="bt-barwrap" aria-hidden="true">
               <div class="bt-bar">{d.cells.map((c) => <i class={cellCls[c as keyof typeof cellCls]}></i>)}</div>

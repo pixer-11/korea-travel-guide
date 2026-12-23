@@ -316,7 +316,17 @@ const demoAffinity: Record<string, string[]> = {
   es: ['Spain', 'Japan', 'Thailand'],
 };
 const affinityPool = crowdDemoPool.filter((p) => (demoAffinity[lang] ?? []).includes(p.data.country ?? ''));
-const demoPickPool = affinityPool.length ? affinityPool : crowdDemoPool;
+// A demo has to show something: a venue whose hours are nearly all alike drew a
+// flat strip (2026-12-23). Every day group needs three quiet hours and three
+// busy ones; with no such venue in the pool, any of them will do.
+const showsContrast = (p: any) => {
+  const groups = busynessDayGroups(p.data.place.busyness, p.data.place.openingHours) ?? [];
+  const day = (hs: number[]) => hs.filter((h) => h >= 7 && h <= 22).length;
+  return groups.length > 0 && groups.every((g: any) => day([...g.quiet]) >= 3 && day([...g.busy]) >= 3);
+};
+const demoBase = affinityPool.length ? affinityPool : crowdDemoPool;
+const demoClear = demoBase.filter(showsContrast);
+const demoPickPool = demoClear.length >= 4 ? demoClear : demoBase;
 const crowdDemo = demoPickPool.length ? demoPickPool[isoWeek(today) % demoPickPool.length] : null;
 const demoHours = Array.from({ length: 16 }, (_, i) => i + 7);
 // One bar per group of days that agree on EVERY cell (busynessDayGroups — the
