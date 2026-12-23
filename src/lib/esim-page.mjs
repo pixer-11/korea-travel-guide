@@ -6,13 +6,14 @@
  * Which option suits a trip — the mock's rule of thumb, stated on the page as a
  * rule of thumb: several people sharing one connection → pocket WiFi; a short
  * trip where convenience beats cost → carrier roaming; otherwise a travel eSIM.
- * @param {{ people: 'solo' | 'small' | 'group', days: number, prio: 'cost' | 'share' | 'ease' }} q
+ * A phone that cannot take an eSIM (no EID, or carrier-locked) never gets one.
+ * @param {{ people: 'solo' | 'small' | 'group', days: number, prio: 'cost' | 'share' | 'ease', noEsim?: boolean }} q
  * @returns {'esim' | 'wifi' | 'roam'}
  */
-export function recommend({ people, days, prio }) {
+export function recommend({ people, days, prio, noEsim = false }) {
   if (people === 'group' || (people === 'small' && prio === 'share')) return 'wifi';
   if (Number(days) <= 3 && prio === 'ease') return 'roam';
-  return 'esim';
+  return noEsim ? 'wifi' : 'esim';
 }
 
 /**

@@ -33,7 +33,7 @@ const cityLabel = localizePlace(city, lang);
 // setup. A mapped city lands on its curated destination page (search is
 // robots-disallowed and converts worse); unmapped falls back to search.
 const klookHref = city
-  ? tiqetsCityUrl({ city, country, lang, subId: 'plantrip_tours' }) ?? `/go/klook?to=${encodeURIComponent(klookCityDest(city, klookLocale(lang), country))}`
+  ? tiqetsCityUrl({ city, country, lang, subId: 'plantrip_tours' }) ?? `/go/klook?to=${encodeURIComponent(klookCityDest(city, klookLocale(lang), country))}&sub_id=plantrip_tours`
   // No city (when-to-go country pages): Klook's home in the reader's language,
   // through our relay so the click carries a SubID. The raw short link sent
   // every reader to the English home with no SubID (2026-10-05 audit).

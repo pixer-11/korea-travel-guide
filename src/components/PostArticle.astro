@@ -236,7 +236,7 @@ const wtgPastEventLabel = wtgPastEventHref
 // search link — places have no destination page.
 // Europe / US / Middle East: Tiqets city page (src/lib/tiqets-link.mjs).
 const tiqetsTop = tiqetsCityUrl({ city: d.region, country: d.country, lang, subId: 'post_tours' });
-const klookTop = tiqetsTop ?? `/go/klook?to=${encodeURIComponent(klookCityDest(d.region, klookLocale(lang), d.country))}`;
+const klookTop = tiqetsTop ?? `/go/klook?to=${encodeURIComponent(klookCityDest(d.region, klookLocale(lang), d.country))}&sub_id=post_tours`;
 // Place-specific "get tickets" link (the sidebar card) — only for ticketable
 // categories, keyed to the venue name itself.
 const ticketable = ['attraction', 'trendy', 'hidden-gem'].includes(d.category);
@@ -251,7 +251,7 @@ const tiqetsVenue = ticketable ? tiqetsVenueUrl({ postId: post.id, lang, subId: 
 const venueSearchable = d.category === 'attraction' && !!p?.name && !tiqetsTop && (p?.userRatingsTotal ?? 0) >= 5000;
 const venueTickets = !!tiqetsVenue || venueSearchable;
 const klookPlace = tiqetsVenue ?? (venueSearchable
-  ? `/go/klook?to=${encodeURIComponent(`https://www.klook.com/${klookLocale(lang)}/search/?query=${encodeURIComponent(p!.name)}`)}`
+  ? `/go/klook?to=${encodeURIComponent(`https://www.klook.com/${klookLocale(lang)}/search/?query=${encodeURIComponent(p!.name)}`)}&sub_id=post_place`
   : klookTop);
 
 // Currency-neutral relative price scale (like Google Maps' $–$$$$ worldwide).

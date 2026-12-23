@@ -63,7 +63,7 @@ t('단축 링크 호출에 User-Agent 를 싣는다', () => {
 // ── SubID: 어느 페이지가 이 클릭을 만들었는가 ────────────────
 // 클릭 94건 / 예약 0건인데 어느 페이지 몫인지 알 길이 없었다. Referer 로
 // 출처를 알아내 sub_id 로 넘긴다 — 헤더는 조작 가능하므로 정규화가 방어선이다.
-const { subIdFromReferer, relayUserAgent } = await import('./index.mjs');
+const { subIdFromReferer, joinSubId, relayUserAgent } = await import('./index.mjs');
 
 t('독자의 UA 를 그대로 싣고, 없을 때만 우리 UA', () => {
   const req = (ua) => ({ headers: new Headers(ua ? { 'user-agent': ua } : {}) });
@@ -187,10 +187,11 @@ t('독자가 아니면 TP 단축 링크를 부르기 전에 돌려보낸다', ()
 t('명시적 sub_id 를 읽는다', () =>
   /searchParams\.get\('sub_id'\)/.test(src) ? null : 'handleKlookGo 가 ?sub_id= 를 읽지 않는다');
 
-t('명시적 sub_id 가 Referer 보다 우선한다', () =>
-  /explicitSubId\(reqUrl\)\s*\?\?\s*subIdFromReferer/.test(src)
-    ? null
-    : 'Referer 가 명시적 값을 덮어쓰거나 순서가 뒤바뀌었다');
+t('블록(sub_id)이 앞, 페이지(Referer)가 뒤 — 둘 다 남는다', () => {
+  if (!/joinSubId\(explicitSubId\(reqUrl\), subIdFromReferer\(/.test(src)) return '블록과 페이지를 함께 보내지 않거나 순서가 뒤바뀌었다';
+  const got = [joinSubId('sticky_bar', 'zh_posts_x'), joinSubId('sticky_bar', null), joinSubId(null, 'zh_posts_x'), joinSubId(null, null)];
+  return JSON.stringify(got) === JSON.stringify(['sticky_bar__zh_posts_x', 'sticky_bar', 'zh_posts_x', null]) ? null : `got ${JSON.stringify(got)}`;
+});
 
 t('명시적 sub_id 도 [a-z0-9_] 로 걸러진다', () => {
   // String.raw — 이 줄을 heredoc 으로 쓰다가 \n 이 실제 개행이 되어 정규식이

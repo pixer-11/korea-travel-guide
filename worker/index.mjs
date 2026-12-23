@@ -445,6 +445,13 @@ function explicitSubId(url) {
   return clean || null;
 }
 
+// Block first, then page: "sticky_bar__zh_posts_hangzhou_…". Either alone lost
+// half the answer — an explicit id hid the page, the Referer hid the block, and
+// the tours links carried no block at all (2026-12-23).
+export function joinSubId(block, page) {
+  return block && page ? `${block}__${page}` : block ?? page;
+}
+
 // Is this a reader who clicked a button on one of our pages?
 //
 // 2026-10-18: Travelpayouts wrote, on Klook's behalf, about "an unusual spike"
@@ -513,7 +520,7 @@ async function handleKlookGo(request) {
   const ctry = request.cf?.country || request.headers.get('cf-ipcountry') || '';
   const trad = ctry === 'TW' ? 'zh-TW' : ctry === 'HK' || ctry === 'MO' ? 'zh-HK' : '';
   if (trad) dest = dest.replace(/^(https:\/\/(?:www\.)?klook\.com)\/zh-CN\//, `$1/${trad}/`);
-  const subId = explicitSubId(reqUrl) ?? subIdFromReferer(request.headers.get('referer'));
+  const subId = joinSubId(explicitSubId(reqUrl), subIdFromReferer(request.headers.get('referer')));
   const fallback = `https://affiliate.klook.com/redirect?aid=api%7C13694%7C-754088%7Cpid%7C754088&k_site=${encodeURIComponent(dest)}`;
   // Not a reader: straight to Klook, no affiliate redirect, no click minted.
   if (!isReaderClick(request)) return Response.redirect(dest, 302);

@@ -158,7 +158,7 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} lang={lang} localized={true}>
+<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} lang={lang} localized={true} suppressPopup={true}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
   <article class="es" data-esim={country.slug}>
@@ -224,12 +224,11 @@ const jsonLd = {
       <p class="es-rule"><Emoji name="compass" /> {E('recRule')}</p>
     </section>
 
-    <section class="es-sec es-duo">
+    <section class="es-sec es-duo es-net">
       <div class="es-card">
         <h2><span class="es-h-ico"><Emoji name="antenna-bars" /></span>{fill('esim.netH')}</h2>
         <p class="es-chips">{country.facts.carriers.map((c: string) => <span>{c}</span>)}</p>
-        <p>{prose.intro}</p>
-        <p>{prose.coverage}</p>
+        <div class="es-net-text"><p>{prose.intro}</p><p>{prose.coverage}</p></div>
       </div>
       {alertTip && (
         <div class="es-card es-alert">
@@ -390,14 +389,17 @@ const jsonLd = {
     };
 
     // ── Recommender: answers → one option, the card it points at, the bar ──
-    const state = { people: 'solo', days: 5, prio: 'cost' };
+    // blocked: the phone check below said this phone cannot use an eSIM. The
+    // recommender must agree with it, and stop selling one (12-23).
+    const state = { people: 'solo', days: 5, prio: 'cost', blocked: '' };
     const draw = () => {
-      const pick = recommend(state as any);
+      const pick = recommend({ ...state, noEsim: !!state.blocked } as any);
+      const swapped = !!state.blocked && recommend(state as any) === 'esim';
       const name = D.optNames[pick];
       root.querySelector('[data-rec-name]')!.textContent = name;
-      root.querySelector('[data-rec-why]')!.textContent = fill(D.why[pick], { people: D.people[state.people], n: state.days });
+      root.querySelector('[data-rec-why]')!.textContent = swapped ? D.verdict[state.blocked][1] : fill(D.why[pick], { people: D.people[state.people], n: state.days });
       (root.querySelector('[data-rec-btn]') as HTMLElement).hidden = pick !== 'esim';
-      (root.querySelector('[data-rec-other]') as HTMLElement).hidden = pick === 'esim';
+      (root.querySelector('[data-rec-other]') as HTMLElement).hidden = pick === 'esim' || !!state.blocked;
       for (const c of root.querySelectorAll<HTMLElement>('[data-opt]')) c.classList.toggle('is-pick', c.dataset.opt === pick);
       root.querySelector('[data-days-label]')!.textContent = fill(D.days, { n: state.days });
       const dayWord = fill(D.days, { n: state.days }).split('·').pop()!.trim();
@@ -407,6 +409,7 @@ const jsonLd = {
       // The bar always opens the eSIM store: when the pick is something else it
       // says "compare eSIM prices" rather than "live prices" (Codex, 10-05).
       root.querySelector('[data-bar-btn]')!.textContent = pick === 'esim' ? D.barBtn : D.barBtnOther;
+      (root.querySelector('[data-bar-btn]')!.closest('a') as HTMLElement).hidden = !!state.blocked;
     };
     seg(root.querySelector('[data-q="people"]'), (v) => { state.people = v; draw(); });
     seg(root.querySelector('[data-q="prio"]'), (v) => { state.prio = v; draw(); });
@@ -428,6 +431,8 @@ const jsonLd = {
       out.className = `es-verdict v-${key}`;
       out.querySelector('b')!.textContent = D.verdict[key][0];
       out.querySelector('span')!.textContent = D.verdict[key][1];
+      state.blocked = key === 'noEid' || key === 'locked' ? key : '';
+      draw();
     };
     for (const q of root.querySelectorAll<HTMLElement>('[data-check]')) seg(q, (v) => { ans[q.dataset.check || ''] = v; verdict(); });
 
@@ -532,6 +537,10 @@ const jsonLd = {
   .es-rule { display: flex; gap: 0.5rem; align-items: center; margin: 0.8rem 0 0; padding: 0.7rem 1rem; border-radius: var(--r-pill); background: var(--surface); font-size: 0.86rem; font-weight: 600; }
 
   .es-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; align-items: start; }
+  /* The network text is three times as long as the tip: side by side they left a
+     blank half column on every country page (12-23). */
+  .es-duo.es-net { grid-template-columns: minmax(0, 1fr); }
+  .es-net-text { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 0 2rem; }
   .es-card { background: var(--surface); border-radius: var(--r-lg); padding: 1.3rem; }
   .es-card h2 { font-size: 1.25rem; display: flex; align-items: center; gap: 0.55rem; margin-bottom: 0.8rem; }
   .es-card p { line-height: 1.65; color: var(--ink-soft); margin: 0 0 0.7rem; font-size: 0.93rem; }

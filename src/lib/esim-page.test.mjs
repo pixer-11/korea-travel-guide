@@ -16,6 +16,13 @@ test('the rule of thumb', () => {
   assert.equal(recommend({ people: 'group', days: 2, prio: 'ease' }), 'wifi');
 });
 
+test('a phone that cannot take an eSIM is never told to buy one', () => {
+  for (const people of ['solo', 'small', 'group']) for (const prio of ['cost', 'share', 'ease']) for (const days of [1, 3, 4, 30]) {
+    assert.notEqual(recommend({ people, days, prio, noEsim: true }), 'esim', `${people}/${prio}/${days}`);
+    if (recommend({ people, days, prio }) !== 'esim') assert.equal(recommend({ people, days, prio, noEsim: true }), recommend({ people, days, prio }));
+  }
+});
+
 test('every option has a mark on every row', () => {
   for (const o of ['esim', 'wifi', 'roam']) {
     assert.deepEqual(Object.keys(CMP_MARKS[o]).sort(), ['Battery', 'Cost', 'Risk', 'Setup', 'Share']);

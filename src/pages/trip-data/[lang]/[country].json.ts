@@ -105,7 +105,7 @@ export async function GET({ params }: { params: { lang: Lang; country: string } 
         // Same routing as the region's own pages: Tiqets where it has the city,
         // Klook otherwise (2026-10-05 audit — this link alone skipped Tiqets).
         tickets: tiqetsCityUrl({ city: regionEn, country: countryEn, lang, subId: 'mytrip_tickets' })
-          ?? `/go/klook?to=${encodeURIComponent(klookCityDest(regionEn, klookLocale(lang), countryEn))}`,
+          ?? `/go/klook?to=${encodeURIComponent(klookCityDest(regionEn, klookLocale(lang), countryEn))}&sub_id=mytrip_tickets`,
         esim: esimHref,
         pickup: 'https://kiwitaxi.tpx.lv/yRbl5tIp?sub_id=mytrip_pickup',
         hotel: hotelUrl({ submarker: 'mytrip', locale: klookLocale(lang), place: regionEn, country: countryEn }),

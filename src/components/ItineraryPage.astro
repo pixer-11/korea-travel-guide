@@ -244,8 +244,8 @@ function dayRouteUrl(posts: any[]): string | null {
 
 // Same Klook affiliate builder as PlanTrip.astro — mapped city → curated
 // destination page, unmapped → search fallback.
-const klookDayHref = tiqetsCityUrl({ city: d.city, country: d.country, lang, subId: 'itinerary_tours' })
-  ?? `/go/klook?to=${encodeURIComponent(klookCityDest(d.city, klookLocale(lang), d.country))}`;
+const klookHref = (block: string) => tiqetsCityUrl({ city: d.city, country: d.country, lang, subId: block })
+  ?? `/go/klook?to=${encodeURIComponent(klookCityDest(d.city, klookLocale(lang), d.country))}&sub_id=${block}`;
 
 // ---- Resolve every day's stops once, up front (throws loudly on any gap). ----
 const days = d.itinerary.map((day: any, di: number) => {
@@ -658,7 +658,7 @@ const coverImage = mosaic[0]?.src;
             <a class="itin-day-route itin-ics-link" data-ics-link download hidden href="#">
               <Emoji name="spiral-calendar" /> {t('itin.addToCalendar').replace('{n}', String(di + 1))}
             </a>
-            <a class="book-btn book-btn-primary" href={klookDayHref} target="_blank" rel="sponsored noopener">
+            <a class="book-btn book-btn-primary" href={klookHref('itinerary_tours')} target="_blank" rel="sponsored noopener">
               <Emoji name="admission-tickets" /> {t('itin.bookDay').replace('{n}', String(di + 1))}
             </a>
           </div>
@@ -707,7 +707,7 @@ const coverImage = mosaic[0]?.src;
               </li>
             ))}
           </ul>
-          <a class="ith-btn" href={klookDayHref} target="_blank" rel="sponsored noopener">{u('bookCta')}</a>
+          <a class="ith-btn" href={klookHref('itinerary_side')} target="_blank" rel="sponsored noopener">{u('bookCta')}</a>
           <p class="ith-book-count" data-book-count-text>{u('bookCount', { d: 0, n: bookAhead.length })}</p>
         </section>
       )}
@@ -1577,7 +1577,9 @@ const coverImage = mosaic[0]?.src;
     addEventListener('hashchange', () => {
       // Only a plan link ("#p=…&d=…") resets the form; the day tabs and other
       // in-page anchors ("#day-2") are just a place to scroll to (Codex, 10-01).
-      if (!/[#&](?:p|pa|i|d)=/.test(location.hash)) return;
+      // The jump has happened by now, so put the reader's choices back in the
+      // address: Share after "Day 2" copied a link without them (12-23).
+      if (!/[#&](?:p|pa|i|d)=/.test(location.hash)) { if (serializeHash()) updateHash(); return; }
       form!.reset();
       applyHash();
       applyFilters();

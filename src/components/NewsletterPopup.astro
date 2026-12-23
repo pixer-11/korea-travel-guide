@@ -148,7 +148,8 @@ const onChecklistPage = Astro.url.pathname.includes('/free/trip-checklist');
         const res = await fetch(form.dataset.mlAction!, { method: 'POST', body: data });
         const json = await res.json().catch(() => ({}) as any);
         if (json && json.success) {
-          localStorage.setItem(KEY_DONE, '1');
+          // A full or blocked store must not turn a signup into an error message.
+          try { localStorage.setItem(KEY_DONE, '1'); } catch {}
           if ((window as any).plausible) (window as any).plausible('Newsletter signup', { props: { via: 'popup' } });
           if (note) {
             note.hidden = false;

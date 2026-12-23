@@ -499,7 +499,7 @@ const CITY_T = {
     const esc = (s: unknown) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' } as Record<string, string>)[c]);
     const store = {
       get(k: string) { try { return localStorage.getItem(k); } catch { return null; } },
-      set(k: string, v: string) { try { localStorage.setItem(k, v); } catch { /* private mode */ } },
+      set(k: string, v: string) { try { localStorage.setItem(k, v); return true; } catch { return false; /* private mode */ } },
     };
     // "See an example trip": the same page over a list held in memory only —
     // every control works, nothing is stored until the reader saves it.
@@ -510,9 +510,10 @@ const CITY_T = {
     const write = (v: any[]) => {
       // An emptied example is over: the first-visit page comes back and its
       // hearts save for real — not into a hidden empty example (Codex review).
-      if (demo) { demo = v.length ? v : null; demoDays = 0; render(); return; }
-      store.set(KEY, JSON.stringify(v));
+      if (demo) { demo = v.length ? v : null; demoDays = 0; render(); return true; }
+      if (!store.set(KEY, JSON.stringify(v))) return false;
       window.dispatchEvent(new CustomEvent('wa-trip-change', { detail: { count: v.length } }));
+      return true;
     };
 
     let view = store.get(VIEW_KEY) === 'days' ? 'days' : 'list';
@@ -896,10 +897,16 @@ const CITY_T = {
       }
       // "Replace" only when every shared place came through: a failed fetch
       // must not wipe the reader's own list (Codex review). Otherwise it adds.
-      const mine = replace && got.length === shared.length ? [] : read();
+      // Nothing came through (offline): keep the banner and its link.
+      if (!got.length) return;
+      // Into the reader's own list, never the in-memory example.
+      const example = demo;
+      demo = null;
+      const mine = replace && got.length === shared.length ? [] : readStore();
       const have = new Set(mine.map((i) => i.slug));
-      write([...mine, ...got.filter((g) => !have.has(g.slug) && have.add(g.slug))]);
-      dismissShared();
+      // Storage refused: keep the banner, the shared places are not saved yet.
+      if (write([...mine, ...got.filter((g) => !have.has(g.slug) && have.add(g.slug))])) dismissShared();
+      else demo = example;
     };
     const dismissShared = () => {
       shared = [];

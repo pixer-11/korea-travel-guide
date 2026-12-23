@@ -2,6 +2,7 @@
 import TypesetPlate from './TypesetPlate.astro';
 import { getCollection } from 'astro:content';
 import { busynessDayGroups, dayGroupText } from '../lib/busyness.mjs';
+import { headlineWords } from '../lib/word-breaks.mjs';
 import { pickFeatured } from '../lib/featuredItineraries.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from './PostCard.astro';
@@ -34,6 +35,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const H = homeT(lang);
+const h1Words = headlineWords(H('h1'), lang);
 // Localized card titles/descriptions (from postI18n) so the homepage shows
 // translated post titles, not the English source — matches the region/country hubs.
 const tr = await loadCardTranslations(lang);
@@ -410,7 +412,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     <div class="cover-scrim"></div>
     <div class="cover-inner wrap hv3-inner">
       <div class="hv3-copy">
-        <h1>{H('h1')}</h1>
+        <h1 class:list={[{ 'h1-words': h1Words }]}>{h1Words ? h1Words.map((w: string) => <>{w}<wbr /></>) : H('h1')}</h1>
         <p class="cover-dek hv3-tag">{H('tag', { c: live.length, n: posts.length.toLocaleString(locale) })}</p>
         {/* The site's only search box — the header has none (Codex, 10-04). */}
         <Search placeholder={t('home.searchPlaceholder')} />

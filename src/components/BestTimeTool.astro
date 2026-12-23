@@ -364,7 +364,7 @@ const catLabel: Record<string, string> = {
 const nf = new Intl.NumberFormat(lang === 'zh' ? 'zh-CN' : lang);
 const STR = {
   stNow: T.stNow, stAt: T.stAt, local: T.local, weekday: T.weekday, weekend: T.weekend, whenNow: T.whenNow, noHours: T.noHours,
-  add: T.add, added: T.added, saved: T.saved, copied: T.copied, noQuiet: T.noQuiet, multiCity: T.multiCity, overlap: T.overlap,
+  add: T.add, added: T.added, saveTrip: T.saveTrip, saved: T.saved, copied: T.copied, noQuiet: T.noQuiet, multiCity: T.multiCity, overlap: T.overlap,
   wNone: T.wNone, guide: T.guide,
   am: AMPM.am, pm: AMPM.pm, lang,
 };
@@ -1096,6 +1096,11 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       });
       items.sort((a, b) => (a.start ?? 99) - (b.start ?? 99));
       planOrder = items.map((it) => it.c.el.dataset.s!);
+      // "Saved ✓" only while every place in the plan is in My Trip.
+      let kept: any[] = [];
+      try { kept = JSON.parse(localStorage.getItem('wa_trip_v1') || '[]'); } catch { /* storage blocked */ }
+      const allKept = planOrder.length > 0 && planOrder.every((s) => Array.isArray(kept) && kept.some((x: any) => x?.slug === s));
+      dialog.querySelector('[data-plan-save]')!.textContent = allKept ? S.saved : S.saveTrip;
       const warn = dialog.querySelector<HTMLElement>('[data-plan-warn]')!;
       warn.hidden = new Set(items.map((it) => it.c.el.dataset.r)).size < 2;
       warn.textContent = S.multiCity;
