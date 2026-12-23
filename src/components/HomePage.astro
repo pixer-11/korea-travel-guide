@@ -1007,9 +1007,9 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-selects { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
   .hv3-selects label { display: grid; gap: 0.25rem; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
   .hv3-selects select { font: inherit; font-size: 0.95rem; font-weight: 600; color: var(--ink); background: var(--bg); border: 1px solid var(--line-field); border-radius: var(--r-sm); padding: 0.55rem 0.6rem; min-width: 0; }
-  .hv3-verdict { display: grid; gap: 0.15rem; margin: 0.8rem 0; padding: 0.7rem 0.85rem; border-radius: var(--r-md); background: var(--bg-tint); border-left: 4px solid var(--line-strong); }
-  .hv3-verdict.b-g { background: #e6f0de; border-left-color: #6f9d5c; }
-  .hv3-verdict.b-a, .hv3-verdict.b-h { border-left-color: var(--cta); }
+  .hv3-verdict { display: grid; gap: 0.15rem; margin: 0.8rem 0; padding: 0.7rem 0.85rem; border-radius: var(--r-md); background: var(--bg-tint); border: 1.5px solid var(--line-strong); }
+  .hv3-verdict.b-g { background: #e6f0de; border-color: #6f9d5c; }
+  .hv3-verdict.b-a, .hv3-verdict.b-h { border-color: var(--cta); }
   .hv3-verdict b { font-size: 1.02rem; }
   .hv3-verdict small { color: var(--muted); font-size: 0.8125rem; }
   .hv3-verdict a { font-size: 0.82rem; font-weight: 700; color: var(--accent-text); text-decoration: none; }

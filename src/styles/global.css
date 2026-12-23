@@ -198,9 +198,7 @@ h1, h2, h3, h4 {
 
 .eyebrow {
   font-family: var(--font-body);
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 0.8125rem;
+  font-size: 0.92rem;
   font-weight: 700;
   color: var(--accent-text); /* --accent is 4.37:1 as words on paper */
 }
@@ -210,8 +208,6 @@ h1, h2, h3, h4 {
   align-items: center;
   gap: 0.35rem;
   font-size: 0.8125rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
   font-weight: 700;
   color: var(--pine);
   background: color-mix(in srgb, var(--pine) 10%, transparent);
@@ -309,7 +305,7 @@ h1, h2, h3, h4 {
 .nav-dd-menu::before { content: ""; position: absolute; top: -10px; left: 0; right: 0; height: 10px; }
 .nav-dd:hover .nav-dd-menu, .nav-dd:focus-within .nav-dd-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0); transition: opacity 0.16s ease, transform 0.16s ease, visibility 0s; }
 .nav-dd-menu a { display: block; white-space: nowrap; }
-.nav-dd-head { display: block; padding: 0.4rem 0.7rem 0.15rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.nav-dd-head { display: block; padding: 0.4rem 0.7rem 0.15rem; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
 .nav-dd-head:not(:first-child) { margin-top: 0.25rem; border-top: 1px solid var(--line-soft); padding-top: 0.5rem; }
 .nav-dd-all { margin-top: 0.35rem; font-weight: 600; color: var(--accent); }
 .nav-dd-head-link { cursor: pointer; transition: color 0.15s; }
@@ -804,12 +800,11 @@ img[data-portrait] { object-position: 50% 20%; }
 .typeset-brand { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; color: var(--ink-soft); }
 .typeset-wordmark { font-family: var(--font-display, inherit); font-weight: 700; font-size: 1rem; letter-spacing: 0.01em; }
 .typeset--card .typeset-wordmark { font-size: 0.8125rem; }
-.typeset-kicker { font-size: 0.8125rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.typeset-kicker { font-size: 0.8125rem; color: var(--muted); }
 .typeset-name { font-family: var(--font-display, inherit); font-size: clamp(1.9rem, 5.4vw, 3rem);
   line-height: 1.15; color: var(--ink); font-weight: 700; overflow-wrap: anywhere; }
 .typeset-meta { font-size: 1.05rem; color: var(--ink-soft); }
 .typeset--card .typeset-plate { gap: 0.25rem; max-width: 22ch; }
-.typeset--card .typeset-kicker { font-size: 0.8125rem; letter-spacing: 0.12em; }
 .typeset--card .typeset-name { font-size: 1.05rem; line-height: 1.22;
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .typeset--card .typeset-meta { font-size: 0.8125rem; }
@@ -857,9 +852,8 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
 .prose .mid-cta {
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.9rem;
   margin: 2.2rem 0; padding: 1rem 1.2rem;
-  border-left: 3px solid var(--accent);
-  background: color-mix(in srgb, var(--accent) 5%, transparent);
-  border-radius: 0 10px 10px 0;
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  border-radius: var(--r-md);
 }
 .prose .mid-cta-lead { font-weight: 650; color: var(--ink); }
 .prose .mid-cta-link { font-weight: 600; white-space: nowrap; }
@@ -876,10 +870,9 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
 .prose li + li { margin-top: 0.4rem; }
 .prose strong { color: var(--ink); font-weight: 650; }
 .prose blockquote {
-  border-left: 3px solid var(--accent);
   background: var(--accent-soft);
   padding: 1rem 1.3rem;
-  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  border-radius: var(--r-md);
   color: var(--ink-soft);
   font-size: 0.98rem;
 }
@@ -896,17 +889,17 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
   box-shadow: var(--shadow-sm);
   margin: 1.8rem 0;
 }
-.fact-box h4, .fact-box h2 { font-family: var(--font-body); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.8125rem; color: var(--muted); margin-bottom: 0.9rem; }
+.fact-box h4, .fact-box h2 { font-family: var(--font-body); font-size: 0.95rem; color: var(--ink); margin-bottom: 0.9rem; }
 .fact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.9rem 1.4rem; }
 .fact { display: flex; flex-direction: column; gap: 0.15rem; }
-.fact .k { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.fact .k { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .fact .v { font-weight: 600; color: var(--ink); }
 .fact .phone-link { color: var(--accent-text); text-decoration: none; }
 .fact .phone-link:hover { text-decoration: underline; }
 .stars { color: var(--gold-text); }
 
 .fact-box .hours { margin-top: 1.1rem; border-top: 1px solid var(--line); padding-top: 0.9rem; }
-.fact-box .hours > summary { display: flex; align-items: center; gap: 0.4rem; cursor: pointer; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); list-style: none; }
+.fact-box .hours > summary { display: flex; align-items: center; gap: 0.4rem; cursor: pointer; font-size: 0.8125rem; font-weight: 600; color: var(--muted); list-style: none; }
 .fact-box .hours > summary::-webkit-details-marker { display: none; }
 .fact-box .hours > summary::after { content: '▾'; margin-left: auto; transition: transform .18s ease; }
 .fact-box .hours[open] > summary::after { transform: rotate(180deg); }
@@ -914,11 +907,11 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
 .fact-box .hours li { font-size: 0.9rem; color: var(--ink); }
 
 .fact-box .busyness { margin-top: 1.1rem; border-top: 1px solid var(--line); padding-top: 0.9rem; display: grid; gap: 0.5rem; }
-.fact-box .bz-title { display: flex; align-items: center; gap: 0.4rem; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.fact-box .bz-title { display: flex; align-items: center; gap: 0.4rem; font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .fact-box .bz-row { display: flex; gap: 0.6rem; align-items: baseline; font-size: 0.92rem; }
 .fact-box .bz-k { flex: 0 0 4.6rem; font-weight: 600; color: var(--ink); }
 .fact-box .bz-v { color: var(--ink); line-height: 1.5; }
-.fact-box .bz-v b { font-weight: 600; color: var(--muted); font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.03em; margin-right: 0.15rem; }
+.fact-box .bz-v b { font-weight: 600; color: var(--muted); font-size: 0.8125rem; margin-right: 0.15rem; }
 /* The hour bar on the guide. Same colours and the same 7am–10pm window as
    /tools/best-time/ — two drawings of one measurement that disagreed is how a
    card read "quiet 9am-5pm" over red cells in August 2026. The "normal" cells
@@ -974,10 +967,10 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
 .cover-scale { margin-top: 1rem; font-size: 0.85rem; font-weight: 500; color: rgba(255,255,255,0.8); letter-spacing: 0.01em; }
 .region-facts { display: grid; gap: 0.9rem; margin-bottom: 2.5rem; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: 12px; background: var(--card, transparent); }
 .region-facts > div { display: grid; gap: 0.15rem; }
-.region-facts .k { font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.region-facts .k { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .region-facts .v { color: var(--ink); line-height: 1.5; }
 .region-group { margin-bottom: 2.75rem; }
-.region-group h2 { font-size: 1.3rem; margin-bottom: 1.1rem; }
+.region-group h2 { font-size: clamp(1.4rem, 2.6vw, 1.75rem); margin-bottom: 1.1rem; }
 /* City sections hold one to a handful of guides. Three fixed columns left four as
    3 + 1 and one or two guides beside empty columns (2026-12-23): four and two
    share the row, one lies on its side and fills it. */
@@ -1024,7 +1017,10 @@ body:has(#img-lightbox[open]) { overflow: hidden; }
    class overrides every heading default except line-height — h1–h4 set 1.15,
    spans inherited the body's — so it is pinned here or the labels would shift
    a few pixels on promotion. `inherit` keeps existing span/p kickers identical. */
-.kicker { font-family: var(--font-body); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); line-height: inherit; }
+.kicker { font-family: var(--font-body); font-size: 0.92rem; font-weight: 600; color: var(--muted); line-height: inherit; }
+/* A section title is a title. These were small grey capitals, spaced wide: the look every
+   generated page has, and hard to read (sample shown and decided 2026-12-23). */
+h2.kicker { font-family: var(--font-display); font-size: clamp(1.35rem, 2.6vw, 1.7rem); font-weight: 700; line-height: 1.2; color: var(--ink); }
 .kicker a { color: inherit; text-decoration: none; }
 .kicker a:hover { color: var(--accent); }
 .kicker.gold { color: var(--gold-text); }
@@ -1129,7 +1125,7 @@ html[lang^='zh'] .cover-inner h1 {
 .search-results a.is-ended .sr-t { color: var(--muted); }
 /* 0.75rem / --accent-text: the kind label was 10.2px at 3.91:1 (under AA and
    the 12px phone floor) — painted after typing, so pa11y never saw it. */
-.sr-kind { font-size: 0.8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent-text); background: var(--accent-soft, #f4e3df); padding: 0.16rem 0.45rem; border-radius: var(--r-pill); }
+.sr-kind { font-size: 0.8125rem; font-weight: 700; color: var(--accent-text); background: var(--accent-soft, #f4e3df); padding: 0.16rem 0.45rem; border-radius: var(--r-pill); }
 .sr-t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sr-s { font-size: 0.8125rem; color: var(--muted); white-space: nowrap; }
 .search-empty { padding: 0.9rem 1rem; color: var(--muted); font-size: 0.9rem; }
@@ -1288,7 +1284,7 @@ html[lang^='zh'] .cover-inner h1 {
 .dest-feat .dest-tile-inner h3 { font-size: 1.7rem; }
 .dest-live .dest-tile-inner p { color: rgba(255,255,255,0.9); }
 .dest-flag { font-size: 1.6rem; }
-.dest-ribbon { position: absolute; top: 0.9rem; left: 0.9rem; z-index: 2; background: var(--accent-fill); color: #fff; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 0.28rem 0.6rem; border-radius: var(--r-pill); }
+.dest-ribbon { position: absolute; top: 0.9rem; left: 0.9rem; z-index: 2; background: var(--accent-fill); color: #fff; font-size: 0.8125rem; font-weight: 700; padding: 0.28rem 0.6rem; border-radius: var(--r-pill); }
 .dest-live:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
 /* Phone-only "+{n} more countries" marker tile. Desktop shows all twenty tiles,
    so there it is nothing; on the phone it fills the odd cell left by the seven
@@ -1324,7 +1320,7 @@ html[lang^='zh'] .cover-inner h1 {
 }
 /* On the vermilion band the gold kicker measured 2.43:1 and the dek 2.99:1 —
    the band is the one place the reader has just been asked for an email. */
-.nl-inner .kicker.gold { color: #e9c9a8; letter-spacing: 0.12em; }
+.nl-inner .kicker.gold { color: #e9c9a8; }
 .nl-inner .nl-dek { color: rgba(247,239,230,0.86); }
 /* ── 위젯 ────────────────────────────────────────────────────────────────
    페이지 폭을 가로지르는 색 띠 대신, 본문 폭 안에 얹히는 카드형 블록.
@@ -1425,7 +1421,7 @@ html[lang^='zh'] .cover-inner h1 {
    left the article. It now lives with the pager inside the related block and
    reads as a row of tappable chips. */
 .nearby-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 0.7rem; margin-top: 1.1rem; }
-.nearby-label { font-size: 0.8125rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.nearby-label { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .nearby-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .nearby-chip { display: inline-flex; align-items: baseline; gap: 0.35rem; padding: 0.4rem 0.7rem;
                border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
@@ -1451,7 +1447,7 @@ html[lang^='zh'] .cover-inner h1 {
    left-to-right like everything else. */
 .related-nav--one { grid-template-columns: minmax(0, 1fr); }
 .related-nav--one .related-nav-next { text-align: left; align-items: flex-start; }
-.related-nav-k { font-size: 0.8125rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.related-nav-k { font-size: 0.8125rem; font-weight: 600; color: var(--muted); }
 .related-nav-t { font-weight: 650; font-size: 0.95rem; line-height: 1.3; }
 @media (max-width: 520px) {
   .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
@@ -1493,7 +1489,7 @@ html[lang^='zh'] .cover-inner h1 {
 .itin-hub-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .itin-hub-card-ico { line-height: 1; flex: none; }
 .itin-hub-card-body { flex: 1; min-width: 200px; }
-.itin-hub-card-badge { display: inline-block; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 0.25rem; }
+.itin-hub-card-badge { display: inline-block; font-size: 0.8125rem; font-weight: 700; color: var(--accent-text); margin-bottom: 0.25rem; }
 .itin-hub-card-body h2, .itin-hub-card-body h3 { font-size: 1.2rem; margin: 0 0 0.25rem; }
 .itin-hub-card-body p { margin: 0; font-size: 0.85rem; color: var(--ink-soft); }
 .itin-hub-card-cta { font-weight: 600; color: var(--accent-text); white-space: nowrap; }
@@ -1526,8 +1522,6 @@ html[lang^='zh'] .cover-inner h1 {
 .quick-answer .qa-label {
   display: inline-block;
   font-family: var(--font-body);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
   font-size: 0.8125rem;
   font-weight: 700;
   color: var(--pine);
@@ -1943,8 +1937,8 @@ main:focus { outline: none; }
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg);
 }
 .post-toc-label {
-  font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.04em;
-  text-transform: uppercase; color: var(--muted); margin-right: 0.2rem;
+  font-size: 0.8125rem; font-weight: 650;
+  color: var(--muted); margin-right: 0.2rem;
 }
 .post-toc a {
   font-size: 0.85rem; text-decoration: none; color: var(--ink-soft);
@@ -1961,11 +1955,11 @@ main:focus { outline: none; }
   display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem;
   margin: 1.8rem 0; padding: 0.9rem 1.1rem;
   background: var(--surface); border: 1px solid var(--line);
-  border-left: 3px solid var(--accent); border-radius: var(--r-md);
+  border-radius: var(--r-md);
 }
 .read-next-label {
-  font-size: 0.8125rem; font-weight: 650; letter-spacing: 0.05em;
-  text-transform: uppercase; color: var(--muted);
+  font-size: 0.8125rem; font-weight: 650;
+  color: var(--muted);
 }
 .read-next a { font-weight: 650; text-decoration: none; color: var(--ink); }
 .read-next a:hover { color: var(--accent-text); text-decoration: underline; }

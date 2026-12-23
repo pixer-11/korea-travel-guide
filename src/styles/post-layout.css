@@ -140,7 +140,7 @@
 }
 .pcrowd-toggle button[aria-pressed='true'] { background: var(--cw-ink); color: var(--cw-bg); }
 .pcrowd-toggle button:focus-visible { outline: 2px solid var(--cw-ink); outline-offset: 2px; }
-.pcrowd-only { margin: 0 0 0.4rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.85; }
+.pcrowd-only { margin: 0 0 0.4rem; font-size: 0.8125rem; font-weight: 700; opacity: 0.85; }
 
 .pcrowd-charts { display: grid; gap: 0.9rem; }
 .pcrowd-row-days { display: block; margin-bottom: 0.3rem; font-size: 0.8125rem; font-weight: 700; opacity: 0.9; }
@@ -154,7 +154,7 @@
 
 .pcrowd-cells { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; margin-top: 0.95rem; }
 .pcrowd-cell { display: grid; gap: 0.2rem; padding: 0.7rem 0.8rem; border-radius: var(--r-md); background: color-mix(in srgb, var(--cw-ink) 9%, transparent); }
-.pcrowd-cell-k { display: flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; opacity: 0.85; }
+.pcrowd-cell-k { display: flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; opacity: 0.85; }
 .pcrowd-cell-k::before { content: ''; width: 0.6rem; height: 0.6rem; border-radius: 2px; flex: none; }
 .pcrowd-cell--quiet .pcrowd-cell-k::before { background: var(--cw-quiet); }
 .pcrowd-cell--busy .pcrowd-cell-k::before { background: var(--cw-busy); }
@@ -179,7 +179,7 @@
 /* ── Side column ── */
 .post-side { margin: 0.4rem 0 1.4rem; }
 .side-box { margin: 0 0 1rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); }
-.side-h { margin: 0 0 0.55rem; font-family: var(--font-body); font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.side-h { margin: 0 0 0.55rem; font-family: var(--font-body); font-size: 0.95rem; font-weight: 700; color: var(--ink); }
 
 .side-status { margin: 0 0 0.5rem; }
 .side-status-line { display: flex; align-items: center; gap: 0.45rem; margin: 0; font-weight: 700; color: var(--ink); }
@@ -192,7 +192,7 @@
 /* "VALORACIÓN" is 88.8px at 13px: it left the 83px column on a desktop and the 88px one on a phone
    (live check, 2026-12-22, the day the label grew from 12px). One width for every screen. */
 html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
-.side-k { font-size: 0.8125rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); padding-top: 0.12rem; }
+.side-k { font-size: 0.8125rem; font-weight: 600; color: var(--muted); padding-top: 0.12rem; }
 .side-v { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
 .side-sub { font-weight: 400; color: var(--muted); font-size: 0.84rem; }
 .side-addr { font-weight: 500; font-size: 0.86rem; line-height: 1.45; }
@@ -264,7 +264,7 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 @media (min-width: 1100px) { .side-wtg--narrow { display: none; } }
 
 .side-card { background: color-mix(in srgb, var(--accent) 6%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 22%, var(--line)); }
-.side-card-k { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.side-card-k { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; color: var(--muted); }
 .side-card-t { margin: 0.35rem 0 0.7rem; font-weight: 700; color: var(--ink); line-height: 1.35; }
 .side-card-btn {
   display: flex; justify-content: center; padding: 0.6rem 0.9rem; border-radius: var(--r-pill);

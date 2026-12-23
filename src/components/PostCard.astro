@@ -3,6 +3,7 @@ import { isEventPast } from '../lib/eventStatus';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
 import { thumbOr } from '../lib/wall';
+import { cardHeading } from '../lib/placeLabel.mjs';
 import TypesetPlate from './TypesetPlate.astro';
 interface Props {
   href: string;
@@ -73,7 +74,7 @@ const ended = isEventPast({ category, eventEndDate });
   </div>
   <div class="card-body">
     <span class="region-label">{regionLabel}{rating ? ` · ★ ${rating.toFixed(1)}` : ''}</span>
-    <h3>{title}</h3>
+    <h3>{cardHeading(title, lang)}</h3>
     {description && <p>{description}</p>}
   </div>
 </a>

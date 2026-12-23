@@ -562,11 +562,11 @@ const jsonLd = {
   .es-seg-mini { background: var(--bg-tint); color: var(--ink); grid-auto-columns: max-content; }
   .es-seg-mini button { font-size: 0.8125rem; padding: 0.3rem 0.65rem; }
   .es-seg-mini button[aria-pressed='true'] { background: var(--es-dark); color: #fff; }
-  .es-verdict { display: grid; gap: 0.2rem; margin: 0; background: var(--surface); border-left: 4px solid var(--line-strong); border-radius: var(--r-md); padding: 0.8rem 1rem; }
+  .es-verdict { display: grid; gap: 0.2rem; margin: 0; background: var(--surface); border: 1.5px solid var(--line-strong); border-radius: var(--r-md); padding: 0.8rem 1rem; }
   .es-verdict span { font-size: 0.85rem; color: var(--ink-soft); }
-  .es-verdict.v-ok { border-left-color: #6f9d5c; background: var(--es-ok); }
-  .es-verdict.v-noEid, .es-verdict.v-locked { border-left-color: #c8443a; background: var(--es-bad); }
-  .es-verdict.v-unknown { border-left-color: var(--cta); }
+  .es-verdict.v-ok { border-color: #6f9d5c; background: var(--es-ok); }
+  .es-verdict.v-noEid, .es-verdict.v-locked { border-color: #c8443a; background: var(--es-bad); }
+  .es-verdict.v-unknown { border-color: var(--cta); }
 
   .es-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
   .es-steps label { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0.9rem; align-items: center; background: var(--surface); border-radius: var(--r-md); padding: 0.85rem 1rem; cursor: pointer; }

@@ -68,7 +68,7 @@ const jsonLd = {
       <p class="esimi-sub">{ti('chooseDek')}</p>
       <div class="esimi-opts">
         {options.map((o) => (
-          <div class={`esimi-opt esimi-opt--${o.id}`}>
+          <div class="esimi-opt">
             <h3>{o.name}</h3>
             <p class="esimi-who">{o.who}</p>
             <ul>
@@ -111,7 +111,7 @@ const jsonLd = {
 
 <style>
   .esimi { max-width: var(--max); margin: 0 auto; padding: 2rem 1rem 0; }
-  .eyebrow { color: var(--muted); font-size: 0.8125rem; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 0.4rem; }
+  .eyebrow { color: var(--muted); font-size: 0.92rem; margin: 0 0 0.4rem; }
   .esimi h1 { margin: 0 0 0.5rem; }
   .dek { color: var(--muted); margin: 0 0 2rem; }
   .esimi h2 { margin: 0 0 0.35rem; }
@@ -122,10 +122,8 @@ const jsonLd = {
   .esimi-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 0.9rem; }
   .esimi-opt {
     padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: var(--r-md);
-    background: var(--surface); border-top: 3px solid var(--accent);
+    background: var(--surface);
   }
-  .esimi-opt--wifi { border-top-color: var(--pine); }
-  .esimi-opt--roam { border-top-color: var(--gold); }
   .esimi-opt h3 { margin: 0 0 0.25rem; font-size: 1.15rem; }
   .esimi-who { margin: 0 0 0.7rem; color: var(--ink-soft); font-weight: 600; font-size: 0.92rem; }
   .esimi-opt ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.45rem; }
@@ -137,7 +135,7 @@ const jsonLd = {
   /* Countries by region */
   .esimi-region { margin: 1.1rem 0 1.6rem; }
   .esimi-region h3 {
-    margin: 0 0 0.6rem; font-size: 0.8125rem; letter-spacing: 0.06em; text-transform: uppercase;
+    margin: 0 0 0.6rem; font-size: 1rem;
     color: var(--muted); font-family: var(--font-body);
   }
   .esimi-pills {

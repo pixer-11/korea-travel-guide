@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { shortPlaceLabel } from './placeLabel.mjs';
+import { cardHeading, shortPlaceLabel } from './placeLabel.mjs';
 
 test('구분자 없이 붙은 접미사를 뗀다', () => {
   assert.equal(shortPlaceLabel('東京タワー旅行ガイド', 'ja'), '東京タワー');
@@ -131,4 +131,25 @@ test('a card never shows the city where the title was turned round', async () =>
   assert.equal(cardPlaceLabel('Guía de viaje: Mercado Central', 'es'), 'Guía de viaje: Mercado Central');
   assert.equal(cardPlaceLabel('야키우오 이시카와: 호찌민 여행 가이드', 'ko'), '야키우오 이시카와');
   assert.equal(cardPlaceLabel('WTT Champions Shanghai: Dates, Tickets & Venue (Shanghai)', 'en'), 'WTT Champions Shanghai');
+});
+
+test('a card says the name once and keeps names that carry a dash or a colon', () => {
+  const same = (t, lang = 'en') => assert.equal(cardHeading(t, lang), t);
+  assert.equal(cardHeading('Temple Of Literature: Hanoi Travel Guide (4.6★)', 'en'), 'Temple Of Literature');
+  assert.equal(cardHeading('CIPUTRA HANOI – YONEX SUNRISE Vietnam International Challenge: Dates, Tickets & Venue (Hanoi)', 'en'), 'CIPUTRA HANOI – YONEX SUNRISE Vietnam International Challenge');
+  assert.equal(cardHeading('Westlife 25: The Anniversary World Tour: Dates, Tickets & Venue', 'en'), 'Westlife 25: The Anniversary World Tour');
+  assert.equal(cardHeading('문묘: 하노이 여행 가이드 (4.6★)', 'ko'), '문묘');
+  assert.equal(cardHeading('芦笛岩:桂林旅行ガイド', 'ja'), '芦笛岩');
+  assert.equal(cardHeading('PMQ: guía de viaje de Central (4.2★)', 'es'), 'PMQ');
+  assert.equal(cardHeading('独立宫：费城旅行指南（4.7星）', 'zh'), '独立宫');
+  same('Smash Street Singapore: Burgers, Hours & Walk-In Tips');
+  same('호찌민 여행 가이드: 야키우오 이시카와', 'ko');
+  same('웨스트라이프 25: 더 애니버서리 월드 투어 방콕 공연 일정, 티켓, 공연장 안내', 'ko');
+  same("엔믹스 월드 투어 '에피소드 1: 제로 프론티어' 스페인 공연 일정·티켓·공연장 안내", 'ko');
+  same('오노 요코: 인사운드 앤드 인스트럭처, 일정·티켓·장소 안내', 'ko');
+  same('NMIXX en Madrid: la gira mundial Episode 1: Zero Frontier en España, con fechas, entradas y recinto', 'es');
+  assert.equal(cardHeading("Sen'den: Istanbul Travel Guide", 'en'), "Sen'den");
+  same('밀리: 스카이 다이닝 & 바 싱가포르 여행 가이드', 'ko');
+  same('NTX 2027 Europe Tour X:CONNECT ケルン公演の日程・チケット・会場ガイド（ケルン）', 'ja');
+  same('NMIXX「Episode 1: Zero Frontier World Tour - Spain」マドリード公演の日程・チケット・会場ガイド', 'ja');
 });

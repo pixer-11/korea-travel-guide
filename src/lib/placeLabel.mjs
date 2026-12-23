@@ -119,6 +119,67 @@ export function cardPlaceLabel(title, lang) {
   return turned && head !== full ? full : shortPlaceLabel(full, lang) || full;
 }
 
+// The half of a title that says "this is a guide", in each language. Matched on
+// the text after the last colon, with its "(City)" and rating taken off.
+const STOCK_TAIL = {
+  en: /(?:travel guide|\bguide|tickets?(?: & |, | and )venue|where to eat(?: in .+)?|what to know(?: .+)?)$/i,
+  ko: /(?:가이드|안내|일정|티켓|입장권|공연장|경기장|장소|개최지|맛집|식사할 곳|먹을 곳|알아둘 (?:것|점|사항)|총정리|탐방|(?:알아 ?두면 좋은|알아야 할) .{1,6})$/,
+  ja: /(?:ガイド|案内|まとめ|日程|チケット|会場|開催地|情報|グルメ|レストラン|食べる|知っておきたいこと)$/,
+  zh: /(?:指南|攻略|场地|场馆|会场|起点|门票|地点|须知|信息(?:一览)?|哪里吃|餐厅推荐|美食推荐)$/,
+  es: /(?:^\s*gu[ií]a\b.*|entradas y (?:recinto|sede|lugar)|(?:sedes?|recinto|lugar|circuito|sala|estadio)|d[oó]nde comer(?: en .+)?|lo esencial|lo que (?:hay|hab[ií]a|conviene|debes|necesitas) .+)$/i,
+};
+// Everything a stock tail says besides the city. What is left once these are gone is
+// the city, or part of the guide's own name: 「밀리: 스카이 다이닝 & 바 싱가포르 여행 가이드」.
+const STOCK_WORDS = {
+  en: /travel guide|\bguide\b|dates|tickets?|venue|registration|where to eat|what to know|\bin\b|\band\b|[&,]/gi,
+  ko: /여행|완전|맛집|가이드|안내|일정|날짜|티켓|입장권|예매|참가 ?신청|공연장?|경기장|행사장|장소|개최지?|식사할 곳|먹을 곳|알아둘 (?:것|점|사항)|알아 ?두면 좋은.*|알아야 할.*|총정리|정보|탐방|에서|및|[·,&]/g,
+  ja: /旅行|完全|グルメ|ガイド|案内|まとめ|開催|日程|日時|チケット|会場|開催地|情報|参加方法|申込み?|エントリー|公演|レストラン|食べる|基本|知っておきたいこと|で|の|と|[・、,＆&]/g,
+  zh: /旅行|旅游|美食|完全|完整|餐厅|推荐|指南|攻略|日期|赛期|时间|日程|报名|门票|场地|场馆|会场|地点|赛事|起点|须知|信息|一览|哪里吃|与|和|及|、|[,，&]/g,
+  es: /gu[ií]a(?: de viaje| gastron[oó]mica| completa)?|fechas|entradas|inscripci[oó]n|sedes?|recinto|lugar|circuito|sala|estadio|d[oó]nde comer|lo esencial|lo que .*|\b(?:de|del|en|y)\b|[,&]/gi,
+};
+const onlyACity = (tail, lang, head) => {
+  const left = tail.replace(STOCK_WORDS[lang], ' ').replace(/\s+/g, ' ').trim();
+  if (/[A-Za-z]/.test(left) && !['en', 'es'].includes(lang)) return false;
+  if (/[^\p{L}\p{M}\s'’.\-－ー=＝・]/u.test(left)) return false;
+  // A name with a colon of its own may run past the last one: "… Episode 1: Zero Frontier en España".
+  if (left && /[:\uff1a]/.test(head)) return false;
+  const words = left ? left.split(' ').length : 0;
+  // A dates-and-tickets tail names one city at most; more words are the show's own subtitle.
+  const event = /일정|티켓|공연|dates|tickets|fechas|entradas/i.test(tail);
+  if (/\bgira\b|\btour\b/i.test(tail)) return false;
+  if (lang === 'ko' && event) return words <= 1;
+  return lang === 'ja' || lang === 'zh' ? left.length <= 10 : words <= (lang === 'ko' ? 3 : 5);
+};
+const LAST_COLON = /^(.*\S)\s*[:\uff1a](?!.*[:\uff1a])\s*(.+)$/su;
+
+/**
+ * What a card calls its guide. The page's own title is written for a search
+ * result ("Temple Of Literature: Hanoi Travel Guide (4.6★)"); under a photo,
+ * beside the city and the rating, half of it is said twice (2026-12-23).
+ * Unlike shortPlaceLabel it never cuts at a dash or an earlier colon, so
+ * 「CIPUTRA HANOI – YONEX SUNRISE …」 and 「UFC Fight Night: A vs B」 stay whole,
+ * and a tail that says something of its own stays too.
+ */
+export function cardHeading(title, lang) {
+  const full = String(title ?? '').trim();
+  const plain = full.replace(TRAILING_RATING, '').trim() || full;
+  const m = plain.match(LAST_COLON);
+  if (!m) {
+    const bare = plain.replace(TRAILING_PAREN, '').trim();
+    const base = (SUFFIXES[lang] ?? []).some((s) => bare.endsWith(s)) ? bare : plain;
+    const suffix = (SUFFIXES[lang] ?? []).find((s) => base.endsWith(s) && base.length > s.length);
+    return (suffix && base.slice(0, -suffix.length).trim()) || plain;
+  }
+  const [, head, rest] = m;
+  const tail = rest.replace(TRAILING_PAREN, '').trim() || rest;
+  const turned = (TRAVEL_GUIDE[lang] ?? []).some((s) => head.endsWith(s)) || (lang === 'es' && /^gu[ií]a\b/i.test(head));
+  const lopsided = [/[(（]/g, /[)）]/g, /[[［「『《“]/g, /[\]］」』》”]/g].map((r) => (head.match(r) ?? []).length);
+  const open = lopsided[0] !== lopsided[1] || lopsided[2] !== lopsided[3] || (head.match(/"/g) ?? []).length % 2 === 1 || (head.match(/(?<![\p{L}\p{N}])'/gu) ?? []).length > (head.match(/'(?![\p{L}\p{N}])|'(?=[가-힣])/gu) ?? []).length;
+  if (turned || open || !STOCK_TAIL[lang]?.test(tail) || !onlyACity(tail, lang, head)) return plain;
+  const suffix = (SUFFIXES[lang] ?? []).find((s) => head.endsWith(s) && head.length > s.length);
+  return (suffix && head.slice(0, -suffix.length).trim()) || head;
+}
+
 /** Every name a region goes by, lower-cased, for one language. */
 export function regionNamesFor(names) {
   return new Set([...names].filter(Boolean).map((n) => String(n).trim().toLowerCase()).filter(Boolean));
