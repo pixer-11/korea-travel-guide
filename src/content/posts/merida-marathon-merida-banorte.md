@@ -2,7 +2,7 @@
 title: 'Marathon Mérida Banorte: Dates, Tickets & Venue (Mérida)'
 description: Marathon Mérida Banorte 2027 is on Sunday, January 10, 2027, in Mérida, Yucatán, and the venue for both start and finish is the Monumento a la Patria on Paseo de Montejo.
 country: Mexico
-region: Mérida
+region: Merida
 category: event
 pubDate: '2026-12-09'
 eventStartDate: '2027-01-10'

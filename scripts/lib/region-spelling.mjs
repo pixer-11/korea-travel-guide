@@ -10,16 +10,22 @@
 // Both sides now use this file: discovery adopts an existing spelling before
 // the slug and title exist, and the validator names the spelling most live
 // guides already carry.
+import { slugify } from './slugify.mjs';
 
 // Case, spacing and a trailing "City" are what has split hubs so far. Except
 // where "X City" and "X" are different places: a city and the province or
 // country it shares a name with (Quezon City is in Metro Manila, Quezon
 // province is not; Codex, 11-12). Those keep "city" in the key, so discovery
 // never moves one onto the other and the validator never calls them twins.
-const DISTINCT_CITY = new Set(['quezon city', 'mexico city', 'panama city', 'kuwait city', 'guatemala city', 'vatican city', 'belize city']);
+//
+// The key is the hub's own URL slug (2026-12-23). It used to compare letters
+// as written, so "Mérida" next to "Merida" passed as two cities while both
+// built /regions/merida/: the later page won and hid the other's guides
+// (8 in Merida, 6 in Taupo, 2 in Cancun, 1 in Kas).
+const DISTINCT_CITY = new Set(['quezon-city', 'mexico-city', 'panama-city', 'kuwait-city', 'guatemala-city', 'vatican-city', 'belize-city']);
 export const regionSpellingKey = (r) => {
-  const s = String(r ?? '').toLowerCase().replace(/\s+/g, ' ').trim();
-  return DISTINCT_CITY.has(s) ? s : s.replace(/ city$/, '');
+  const s = slugify(String(r ?? '')) || String(r ?? '').trim(); // no Latin letters: compare as written
+  return DISTINCT_CITY.has(s) ? s : s.replace(/-city$/, '');
 };
 
 /**

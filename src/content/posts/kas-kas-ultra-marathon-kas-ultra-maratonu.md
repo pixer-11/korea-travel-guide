@@ -2,7 +2,7 @@
 title: 'Kaş Ultra Marathon (Kaş Ultra Maratonu): Dates, Tickets & Venue (Kaş)'
 description: The Kaş Ultra Marathon (Kaş Ultra Maratonu) date is January 30, 2027, and the venue is Kaş Cumhuriyet Meydanı, the harbour square in Kaş, Antalya.
 country: Turkey
-region: Kaş
+region: Kas
 category: event
 pubDate: '2026-12-13'
 eventStartDate: '2027-01-30'

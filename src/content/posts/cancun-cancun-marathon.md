@@ -2,7 +2,7 @@
 title: 'Cancún Marathon: Dates, Tickets & Venue (Cancún)'
 description: The Cancún Marathon is a night race through Cancún's Hotel Zone on Saturday, December 5, 2026, with marathon, half-marathon and shorter distances.
 country: Mexico
-region: Cancún
+region: Cancun
 category: event
 pubDate: '2026-11-29'
 eventStartDate: '2026-12-05'

@@ -37,3 +37,14 @@ test('a city that shares its name with a province or country stays its own place
 test('on a tie the spelling met first wins, so the verdict is stable', () => {
   assert.deepEqual(spellingTwins([ph('Cebu', 'a'), ph('Cebu City', 'b')]).map((t) => t.post.f), ['b']);
 });
+
+test('accents do not make a second city: both spellings share one hub URL (12-23, Merida)', () => {
+  const mx = (region, f) => ({ country: 'Mexico', region, f });
+  const live = [mx('Merida', 'a'), mx('Merida', 'b'), mx("Xi'an", 'x')];
+  const s = regionSpellings(live);
+  assert.equal(adoptRegionSpelling('Mérida', 'Mexico', s), 'Merida');
+  assert.equal(adoptRegionSpelling('Xi’an', 'Mexico', s), "Xi'an");
+  assert.deepEqual(spellingTwins([...live, mx('Mérida', 'c')]).map((t) => [t.post.f, t.canonical]), [['c', 'Merida']]);
+  assert.equal(adoptRegionSpelling('Ciudad de México', 'Mexico', regionSpellings([mx('Mexico City', 'm')])), 'Ciudad de México');
+  assert.deepEqual(spellingTwins([mx('東京', 'a'), mx('大阪', 'b')]), []);
+});

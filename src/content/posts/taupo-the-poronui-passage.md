@@ -2,7 +2,7 @@
 title: 'The Poronui Passage: Dates, Tickets & Venue (Taupō)'
 description: The Poronui Passage was set for November 21, 2026, a trail run near Taupō on New Zealand's Central Plateau over 12km, half marathon and marathon distances.
 country: New Zealand
-region: Taupō
+region: Taupo
 category: event
 pubDate: '2026-11-12'
 eventStartDate: '2026-11-21'

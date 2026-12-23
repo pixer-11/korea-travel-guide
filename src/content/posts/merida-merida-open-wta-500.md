@@ -2,7 +2,7 @@
 title: 'Mérida Open (WTA 500): Dates, Tickets & Venue (Mérida)'
 description: The Mérida Open (WTA 500) runs February 22-28, 2027 at the Yucatán Country Club on the northern edge of Mérida, Mexico, and is the fifth edition of the women's tournament.
 country: Mexico
-region: Mérida
+region: Merida
 category: event
 pubDate: '2026-12-02'
 eventStartDate: '2027-02-22'

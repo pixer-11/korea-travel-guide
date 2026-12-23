@@ -702,7 +702,9 @@ async function main() {
   // Normalized topic keys of existing posts → generation-time near-dup prevention
   // (same rule validate-content uses to detect them after the fact).
   const existingTopics = new Set();
-  const regionRows = [];
+  // Our own city list first: a city with no guide yet is filed as the list
+  // spells it, not as the first event found there does (12-23, Mérida/Merida).
+  const regionRows = countries.flatMap((c) => (c.regions ?? []).map((region) => ({ country: c.name, region })));
   for (const f of (await readdir(POSTS_DIR)).filter((f) => f.endsWith('.md'))) {
     try {
       const { data } = matter(await readFile(join(POSTS_DIR, f), 'utf8'));

@@ -2,7 +2,7 @@
 title: 'Le Currents Festival: Dates, Tickets & Venue (Taupō)'
 description: Le Currents Festival takes place at Riverside Park in Taupō, New Zealand, on December 27-28, 2026.
 country: New Zealand
-region: Taupō
+region: Taupo
 category: event
 pubDate: '2026-12-02'
 eventStartDate: '2026-12-27'

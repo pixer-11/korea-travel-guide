@@ -2,7 +2,7 @@
 title: 'Out of the Blue Festival (Noah Kahan): Dates, Tickets & Venue (Cancún)'
 description: Out of the Blue Festival (Noah Kahan) is a destination music festival in Cancún, with dates of January 7-10, 2027, and Moon Palace Cancun as the venue.
 country: Mexico
-region: Cancún
+region: Cancun
 category: event
 pubDate: '2026-12-13'
 eventStartDate: '2027-01-07'
