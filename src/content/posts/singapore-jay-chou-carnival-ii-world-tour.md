@@ -39,7 +39,9 @@ faq:
     a: Kallang Wave Mall is part of the Sports Hub and has food courts and restaurants. Old Airport Road Food Centre, a well-known hawker centre, is a short walk or one MRT stop away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
+eventOffers:
+  url: https://ticketmaster.sg/
 ---
 
 ## Three nights under the Kallang dome

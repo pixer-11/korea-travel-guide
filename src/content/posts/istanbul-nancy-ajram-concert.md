@@ -41,7 +41,9 @@ faq:
     a: It is cold, damp and windy, and the city is very busy with New Year visitors. Hotels fill up, and the areas around Taksim and the Bosphorus get crowded on December 31.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
+eventOffers:
+  url: https://www.biletix.com/etkinlik/5SOB0/TURKIYE/en/music-nancy-ajram-live-in-istanbul-30-12-2026-istanbul
 ---
 
 ## A Beirut voice, one night before New Year

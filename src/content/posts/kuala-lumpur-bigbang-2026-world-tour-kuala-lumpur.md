@@ -1,12 +1,12 @@
 ---
 title: 'BIGBANG 2026 World Tour - Kuala Lumpur: Dates, Tickets & Venue (Kuala Lumpur)'
-description: BIGBANG 2026 World Tour - Kuala Lumpur takes place on January 9, 2027 at TM Stadium Nasional in Bukit Jalil, Kuala Lumpur.
+description: The BIGBANG 2026 World Tour - Kuala Lumpur dates are January 9 and 10, 2027, and the venue for both shows is TM Stadium Nasional in Bukit Jalil.
 country: Malaysia
 region: Kuala Lumpur
 category: event
 pubDate: '2026-11-29'
 eventStartDate: '2027-01-09'
-eventEndDate: '2027-01-09'
+eventEndDate: '2027-01-10'
 eventRecurring: false
 eventVenue: TM Stadium Nasional, Bukit Jalil
 eventPerformer:
@@ -27,81 +27,73 @@ gallery: []
 tags:
   - kuala lumpur
   - event
-quickAnswer: BIGBANG 2026 World Tour - Kuala Lumpur takes place on January 9, 2027 at TM Stadium Nasional in Bukit Jalil, Kuala Lumpur. Tickets, seat maps and entry rules come from the tour's promoter and its official ticketing partner, not from the stadium. The easiest way there is the LRT Sri Petaling Line to Bukit Jalil station, a short walk from the stadium gates.
+quickAnswer: The BIGBANG 2026 World Tour - Kuala Lumpur dates are January 9 and 10, 2027, and the venue for both shows is TM Stadium Nasional in Bukit Jalil. January 9 is the original show and January 10 is the extra date added for demand; tickets for both are sold through the tour organiser and its authorised ticketing partner. Most fans reach the stadium on the LRT Sri Petaling Line to Bukit Jalil station.
 faq:
-  - q: When and where is BIGBANG's Kuala Lumpur concert?
-    a: BIGBANG plays TM Stadium Nasional in Bukit Jalil, Kuala Lumpur, on January 9, 2027, as part of the group's 2026 World Tour.
-  - q: Where are tickets sold for the Kuala Lumpur show?
-    a: The tour's promoter and its official ticketing partner handle tickets, prices, seat maps and entry rules, not the stadium box office. Unofficial resale tickets come with no guarantee of entry.
-  - q: How do I get to TM Stadium Nasional by public transport?
-    a: Take the LRT Sri Petaling Line (line 4) to Bukit Jalil station, a short walk from the stadium. From the city centre you can board at Masjid Jamek, Plaza Rakyat or Hang Tuah. From KL Sentral, take the Kelana Jaya Line to Masjid Jamek and change there.
-  - q: Is the stadium covered if it rains?
-    a: The roof covers the tiered stands, but the pitch is open to the sky. Floor-zone fans usually bring a light poncho, since Kuala Lumpur gets heavy showers in any month.
-  - q: Where do fans usually stay for the concert?
-    a: Some stay in Bukit Jalil to walk to and from the stadium. Many international visitors stay in Bukit Bintang and travel by monorail to Hang Tuah, then take the Sri Petaling Line to Bukit Jalil.
+  - q: What are the dates of BIGBANG's Kuala Lumpur shows?
+    a: 'There are two shows on the World Tour XX: COSMOS: January 9, 2027 (the original date) and January 10, 2027 (added because of demand). Both are at TM Stadium Nasional, Bukit Jalil.'
+  - q: How do I get to TM Stadium Nasional, Bukit Jalil?
+    a: Take the LRT Sri Petaling Line to Bukit Jalil station, where a covered walkway leads toward the stadium. From the city centre, riders usually change onto the line at Hang Tuah or Plaza Rakyat. Grab works too, but pickups near the stadium are congested after the show.
+  - q: Where are tickets sold?
+    a: Only through the tour organiser and its authorised ticketing partner. The seat map, ticket categories, prices and entry rules are on the official ticketing page. Unofficial resale tickets may be refused at the gate if names are checked.
+  - q: What is the weather like for a January concert in Kuala Lumpur?
+    a: It is hot and humid, and heavy afternoon or evening rain is common during the northeast monsoon. Fans often carry a light poncho, since umbrellas are generally not allowed into stadium shows.
+  - q: Where do fans usually stay for the Bukit Jalil shows?
+    a: Some stay in Bukit Jalil or Sri Petaling so they can walk back after the show. Others stay in Bukit Bintang or near KL Sentral and use the LRT, which takes longer at night but keeps them close to central Kuala Lumpur.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: iMe Malaysia
   url: https://ime.co
+updatedDate: '2026-12-23'
+eventOffers:
+  url: https://www.fantopia.io/events-tickets?eventsKey=0peucdui
 ---
 
-## Crowns in the dark at Bukit Jalil
+## Two nights in Bukit Jalil
 
-BIGBANG plays TM Stadium Nasional on January 9, 2027. The Kuala Lumpur date sits on the group's 2026 World Tour, which runs on into the new year. The venue is Malaysia's national stadium, the biggest in the country, in the Bukit Jalil sports complex south of the city centre.
+There are two nights, and one stadium. BIGBANG's World Tour XX: COSMOS has two Kuala Lumpur dates: January 9 and January 10, 2027. Both shows are at TM Stadium Nasional, Bukit Jalil, the national football stadium in the southern part of the city.
 
-The bowl does most of the work. Steep tiers of seating rise on every side under a ring of roof, and the football pitch is floored over for standing zones. After dark the stands fill with BIGBANG's crown-topped lightsticks, the shape fans have carried since the group's early years.
+January 9 is the original date. January 10 was added because demand outran the first night. The tour name carries the group's milestone: BIGBANG debuted in 2006, so this run lands on their twentieth anniversary. Fans in Malaysia, who are called VIPs like BIGBANG fans everywhere, get a stadium-sized way to mark it.
 
-## Twenty years of VIPs
+## The stadium itself
 
-BIGBANG debuted in 2006 under YG Entertainment, so this tour falls in the group's twentieth year. Their fans call themselves VIPs. The catalogue a stadium crowd sings back is long:
+This is the country's biggest stadium. It was built for the 1998 Commonwealth Games, and from the stands it is a steep bowl of seating under a roof that hangs over the tiers.
 
-- "Haru Haru"
-- "Lies"
-- "Fantastic Baby"
-- "Bang Bang Bang"
-- "Loser"
+For concerts, the stage usually goes up at one end of the pitch. Standing or seated floor areas fill the grass, and the upper tiers rise high enough that the seats at the top look down on the stage from a long way off. That is why the big screens matter so much here.
 
-Many Malaysian fans first heard these songs as teenagers. That makes the crowd mixed: longtime VIPs in their thirties sit next to younger fans who found the group through streaming.
+It sits inside the National Sports Complex, which also holds an indoor arena and several training grounds. On concert nights the walkways between them carry thousands of people at once, and the lightsticks show the way:
 
-## Riding the LRT to the stadium
+- The crown-shaped BIGBANG lightstick is the one you will see most
+- Fan-made banners and slogan towels come out during the encores
+- Merchandise queues form on the stadium concourse and the surrounding plaza
 
-The train beats the road. Bukit Jalil station on the LRT Sri Petaling Line (line 4) sits right beside the sports complex, and the walk to the stadium gates is short and signposted.
+## Getting to Bukit Jalil and home again
 
-From the city centre, the Sri Petaling Line stops at Masjid Jamek, Plaza Rakyat and Hang Tuah. Visitors coming from KL Sentral usually take the Kelana Jaya Line to Masjid Jamek and change there. KL Sentral is also where the KLIA Ekspres from Kuala Lumpur International Airport arrives.
+Rail is the easy answer. Bukit Jalil station is on the LRT Sri Petaling Line, and a covered walkway leads from the platform toward the stadium. From central Kuala Lumpur, riders usually change onto the Sri Petaling Line at Hang Tuah or Plaza Rakyat.
 
-Driving is possible, but roads around Bukit Jalil clog on stadium nights. Car parks inside the complex fill with tens of thousands of people all trying to leave at once. Pavilion Bukit Jalil, the large mall next to the complex, is where many concertgoers eat before the show.
+Leaving is the hard part. After a full-stadium show, the platform at Bukit Jalil fills fast and station staff often hold people back in waves. Many fans walk on to the next station or wait out the first surge at the shopping mall near the complex, Pavilion Bukit Jalil.
 
-## Tickets, seats and the fine print
+Grab is the main ride-hailing app in Malaysia. Pickups right outside the stadium get jammed after the encore, so riders often walk a few streets away and request their car from there. A Touch 'n Go card or a contactless bank card works at the LRT gates.
 
-Prices, seat categories and the seat map come from the tour's promoter and its official ticketing partner. The stadium box office doesn't handle them. The same sources set the entry rules for this show: bag sizes, permitted items and whether lightsticks need batteries removed for screening.
+## Tickets and the second date
 
-Tickets from unofficial resellers and social media sellers come with no guarantee of entry. At large K-pop shows in Kuala Lumpur, scanned duplicates and fake e-tickets turn up at the gates.
+Tickets for both nights are sold by the tour organiser and its authorised ticketing partner. Those are the only official sources. Seat maps, ticket categories and prices for the Kuala Lumpur shows are on the official ticketing page, not on resale posts.
 
-Where you sit changes the night:
+Malaysian stadium shows usually come with written entry rules covering ticket transfer, ID checks, bag sizes and what can be brought in. Fans who bought from unofficial resellers sometimes find that a ticket in someone else's name will not get through the gate. The official ticket page sets out the rules for each show.
 
-- **Covered stands:** the roof shelters the tiered seats, which also give the clearest view of the full stage design.
-- **Floor standing zones:** open to the sky, closest to the stage, on your feet for hours.
-- **Upper tiers:** distant, but the best place to see the whole stadium's lightsticks.
+## Concert night, Bukit Jalil style
 
-## Show night in Bukit Jalil
+January is northeast monsoon season. Kuala Lumpur afternoons are humid and often end in heavy rain, and plenty of fans carry a light poncho because stadium security generally does not allow umbrellas. On these warm nights a water bottle tends to be emptied before the opening song.
 
-Bukit Jalil runs on transit cards and e-hailing. A Touch 'n Go card works at the LRT gates and saves queueing at the token machines on the way back. The same card covers the monorail and most RapidKL buses, so most visitors pick one up when they arrive in the city.
+Pre-show gatherings run long in the plaza. Fans swap photocards and freebies, a habit that comes straight from Korean concert culture: small handmade gifts, stickers or keychains passed between strangers. Bringing a pocketful to give away is common, and accepting with a thank-you is normal.
 
-Leaving is the slow part. Thousands walk from the stadium to Bukit Jalil station together, and platform queues are normal for a while after the encore. Grab is the main ride-hailing app in Malaysia, and prices surge as the stadium empties. Many fans walk to Pavilion Bukit Jalil or a quieter street first, then order a car from there.
+Inside, the floor sections usually fill first. People in the upper tiers settle in later, often after eating at the mall. Fanchants for older songs are sung loudly by people who have known them for nearly two decades, and many fans in the stands know every word.
 
-A few other habits are common:
+Prayer rooms (surau) are standard at Malaysian venues and malls. Halal food is widely available around the complex, which matters to many Malaysian fans.
 
-- Tipping isn't expected in Malaysia, whether in taxis, Grab cars or casual restaurants.
-- Fan-run freebies are a big part of K-pop shows here: photocards, stickers and banners handed out near the gates. Fans often bring small items to swap.
-- Official merchandise booths draw long lines, which is why many VIPs head to them hours before the show.
-- Kuala Lumpur gets heavy showers in any month. Floor-zone fans tend to bring a light poncho, since the pitch has no roof.
+## Staying and eating nearby
 
-## Staying and eating around the show
+Most out-of-town fans choose between two bases. Some stay in Bukit Jalil or Sri Petaling for the short walk back after the show. Others stay in Bukit Bintang or around KL Sentral and ride the train back, which takes longer at night but puts the rest of the trip in the city centre.
 
-Hotels in Bukit Jalil put the stadium within walking distance. That matters most for the post-show crush, when walking home beats any train or car. The area is quieter than central Kuala Lumpur, with fewer things to do once the concert is over.
-
-Many international fans stay in Bukit Bintang instead, for its malls, street food and nightlife along Jalan Alor. From there, the monorail runs to Hang Tuah, where you switch to the Sri Petaling Line for Bukit Jalil.
-
-Late-night food is easy. Mamak restaurants, the Indian-Muslim eateries found all over Kuala Lumpur, often stay open into the small hours. Roti canai and a glass of teh tarik are the standard post-concert meal for fans still talking about the setlist.
+Sri Petaling, one stop up the line, has plenty of late-opening mamak restaurants and Chinese coffee shops. After the show, roti canai, teh tarik and noodles keep coming well past midnight. Pavilion Bukit Jalil's food court is the closest sit-down option for a meal before the show.

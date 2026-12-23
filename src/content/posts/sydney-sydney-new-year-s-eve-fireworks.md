@@ -46,7 +46,7 @@ faq:
     a: At the popular free headlands, many people arrive in the morning or around midday and stay until midnight. Gates close once an area reaches capacity, so the most sought-after spots fill hours before dark.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 ---
 
 ## A city facing its harbour

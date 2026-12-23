@@ -34,7 +34,9 @@ faq:
   - q: Does the Biennale overlap with the Fête des Lumières?
     a: It can. The Fête des Lumières is traditionally held around December 8, and this Biennale edition runs until December 13. You can combine the two, but hotels fill up and the city centre gets very crowded at night during the festival.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
+eventVerifiedOn: '2026-12-23'
 ---
 
 Lyon doesn't put its contemporary art biennale in one convention hall. It spreads the work across the city: old industrial sheds, a riverside warehouse, a contemporary art museum near a park, plus smaller sites further out. Seeing it means crossing Lyon, and that crossing is half of what the event is.

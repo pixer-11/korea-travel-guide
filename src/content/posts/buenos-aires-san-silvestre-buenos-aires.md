@@ -35,10 +35,12 @@ faq:
     a: Most runners head home or to their hotel for the late Argentine New Year's Eve dinner. Then comes a midnight toast and fireworks across the city. Visitors usually stay near the centre so they don't have to cross the city that night.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Sportsfacilities
   url: https://www.sportsfacilities.com.ar
+eventOffers:
+  url: https://sansilvestrebuenosaires.com/2026/
 ---
 
 ## Eight kilometres, then midnight

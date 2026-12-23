@@ -39,6 +39,9 @@ faq:
     a: The Hockey Hall of Fame at Front and Yonge is about a ten-minute walk away. In December, the rink at Nathan Phillips Square and the Distillery District's winter market are also usually running.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-23'
+eventOffers:
+  url: https://www.ticketmaster.ca/toronto-maple-leafs-tickets/artist/806033
 ---
 
 ## December on Bay Street

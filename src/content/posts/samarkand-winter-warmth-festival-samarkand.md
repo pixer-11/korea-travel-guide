@@ -39,6 +39,7 @@ faq:
     a: The Afrosiyob high-speed train runs from Tashkent to Samarkand in a little over two hours. From Samarkand station, it is a short taxi or Yandex Go ride to Registan.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-23'
 ---
 
 ## Soup weather on the Registan

@@ -37,6 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventCheckedOn: '2026-12-23'
 ---
 ## A stadium built for 80,000 voices
 

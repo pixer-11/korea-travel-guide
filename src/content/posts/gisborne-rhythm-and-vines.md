@@ -40,10 +40,12 @@ faq:
     a: You can swim or surf at Wainui Beach or Midway Beach, walk up Titirangi (Kaiti Hill) for the view over Poverty Bay, visit Tairāwhiti Museum, or spend a quiet afternoon at Eastwood Hill Arboretum.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Rhythm Group Entertainment
   url: https://www.rhythmandvines.co.nz
+eventOffers:
+  url: https://www.moshtix.co.nz/v2/event/rhythm-and-vines-2026/195868
 ---
 Picture a grassy bowl of land with rows of grapevines running up the slopes. Stages and sound towers stand at the bottom. That is Waiohika Estate, a working vineyard on the edge of Gisborne, and for four days at the end of December it hosts one of New Zealand's biggest New Year's Eve music festivals.
 

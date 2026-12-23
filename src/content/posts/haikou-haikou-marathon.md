@@ -35,10 +35,12 @@ faq:
     a: Finishers often walk Qilou Old Street and its arcaded shophouses or visit the Wugong Ci memorial temple. Some head to Holiday Beach on the western seafront. Then they eat Hainan fen noodles or Wenchang chicken.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Haikou Municipal Tourism, Culture, Radio, Television and Sports Bureau
   url: https://lwj.haikou.gov.cn/
+eventOffers:
+  url: https://reg.zuicool.com/95531
 ---
 
 ## A winter race on the Qiongzhou Strait

@@ -41,9 +41,11 @@ faq:
     a: AEON Mall Nagoya Dome-mae is right next to the dome for food and shopping. The Tokugawa Art Museum and Tokugawa Garden are a short ride away in Higashi-ku, and Osu and Nagoya Castle are easy to reach by subway.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: HYBE JAPAN
+  url: https://www.hybejapan-concert.com/
+eventOffers:
   url: https://www.hybejapan-concert.com/
 ---
 

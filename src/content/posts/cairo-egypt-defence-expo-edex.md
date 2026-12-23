@@ -39,6 +39,7 @@ faq:
     a: Business attire is standard. Attendees bring the passport they registered with for badge collection, and a light jacket for cool December evenings. They keep bags small because security screening is thorough.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-23'
 ---
 ## A defence fair on the desert edge
 

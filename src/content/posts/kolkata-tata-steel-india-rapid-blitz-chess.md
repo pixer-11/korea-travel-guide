@@ -37,7 +37,7 @@ faq:
     a: Alipore Zoological Garden, Kalighat Kali Temple, Victoria Memorial and Park Street's restaurants are all a short taxi or Metro ride from Alipore.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Gameplan Sports Pvt. Ltd.
   url: https://gameplan.co.in

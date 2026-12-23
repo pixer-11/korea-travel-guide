@@ -42,10 +42,12 @@ faq:
     a: No. The 22 announced acts are split between the nights. January 9 has A2O LITE, AHOF, ALLDAY PROJECT, CORTIS, Hearts2Hearts, HIEUTHUHAI, KiiiKiii, NAZE, SOYEON, YENA and ZEROBASEONE. January 10 has ALPHA DRIVE ONE, AND2BLE, Girls' Generation-HRS, HWASA, IVE, Jay Park, LNGSHOT, P1Harmony, RESCENE, TWS and YEONJUN.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: HLL (HLL JoongAng)
   url: https://www.hll.kr
+eventOffers:
+  url: https://www.maiseat.com
 ---
 
 ## Two nights of K-pop in Hanoi

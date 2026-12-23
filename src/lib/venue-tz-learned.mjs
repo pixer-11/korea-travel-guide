@@ -44,6 +44,14 @@ export default {
     "Daytona Beach": {
       "tz": "America/New_York",
       "province": "Florida"
+    },
+    "Houston": {
+      "tz": "America/Chicago",
+      "province": "Texas"
+    },
+    "Santa Clara": {
+      "tz": "America/Los_Angeles",
+      "province": "California"
     }
   },
   "Indonesia": {

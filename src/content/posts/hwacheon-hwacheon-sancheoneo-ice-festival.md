@@ -36,10 +36,12 @@ faq:
     a: 'Most visitors spend a full day: two or three hours fishing, lunch at the grill zones, the ice sculpture plaza, and the lantern street after dark. Many stay overnight in Chuncheon, which has more hotels.'
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Hwacheon County Government
   url: https://www.ihc.go.kr/www/selectBbsNttView.do?bbsNo=11&key=2338&nttNo=187602
+eventOffers:
+  url: https://www.narafestival.com/01_icenara/?wr_id=15
 ---
 
 ## A town that fishes through the floor

@@ -35,7 +35,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://raceroster.com/events/2027/165659/exhibition-place-resolution-run
 eventOrganizer:

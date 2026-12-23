@@ -1,84 +1,88 @@
 ---
 lang: es
 slug: denpasar-denpasar-festival-denfest
-srcHash: '47bb8911b84d'
-title: 'Denpasar Festival (Denfest): fechas, entradas y recinto (Denpasar)'
-description: La edición de 2026 del Denpasar Festival (Denfest) es en diciembre en Jalan Gajah Mada, el antiguo eje comercial del centro de Denpasar (Bali). La calle se llena de conciertos, puestos de mercado y programas culturales.
-quickAnswer: La edición de 2026 del Denpasar Festival (Denfest) es en diciembre. Ocupa Jalan Gajah Mada, el antiguo eje comercial del centro de Denpasar (Bali), y reparte conciertos, puestos de mercado y programas culturales por toda la calle. La organización fija las fechas exactas, el programa y, si la hay, la venta de entradas. Como el recinto es la propia calle, la mayoría de los visitantes llega en Gojek, Grab o taxi y entra a pie desde la estatua de Catur Muka o desde el extremo de Pasar Badung.
+srcHash: 'b5a2ed295e6f'
+title: 'Festival de Denpasar (Denfest): fechas, entradas y sede (Denpasar)'
+description: Las fechas del Festival de Denpasar (Denfest) 2026 son del 28 al 31 de diciembre. Su sede es la zona de Catur Muka y la plaza Puputan Badung, en el centro de Denpasar, y Jalan Gajah Mada es uno de los espacios del festival, dedicado a la gastronomía tradicional y al café.
+quickAnswer: 'Las fechas del Festival de Denpasar (Denfest) 2026 son del 28 al 31 de diciembre. Su sede es la zona de Catur Muka y la plaza Puputan Badung, en el centro de Denpasar, y uno de sus espacios, Jalan Gajah Mada, está dedicado a la gastronomía tradicional y al café. Se trata de la 19.ª edición y su lema es «Tata Titi: Merajut Harmoni». Las ediciones anteriores fueron festivales callejeros al aire libre en los que bastaba con entrar paseando. Su última noche coincide con Nochevieja.'
 faq:
-  - q: ¿Dónde es el Denfest?
-    a: En Jalan Gajah Mada, en el centro de Denpasar. La calle parte de la estatua de Catur Muka y avanza hacia el oeste, en dirección al río Tukad Badung y al mercado de Pasar Badung, justo al lado de Lapangan Puputan Badung.
-  - q: ¿Cuándo es el Denpasar Festival?
-    a: La edición de 2026 es en diciembre, fiel a su papel de festival anual de fin de año de Denpasar. La organización fija las fechas exactas.
-  - q: ¿Cómo se llega desde Kuta, Seminyak o Sanur?
-    a: La mayoría de los visitantes recurre a Gojek, Grab o los taxis de Bluebird, ya que en Denpasar no hay tren ni metro. El tráfico de las vacaciones puede alargar el trayecto, y los conductores suelen dejar a los pasajeros en los bordes de la zona del festival, cerca de Catur Muka.
-  - q: ¿Cuánto tiempo conviene dedicar al Denfest?
-    a: Con dos a cuatro horas da tiempo a recorrer toda la franja, comer en los puestos del mercado y ver una o dos actuaciones. Algunos visitantes vuelven otra noche para disfrutar de un programa distinto.
-  - q: ¿Qué más hay cerca?
-    a: Lapangan Puputan Badung, el Museo de Bali y el templo estatal Pura Jagatnatha quedan a un corto paseo de Catur Muka. Pasar Badung y Pasar Kumbasari se encuentran en el extremo oeste de Jalan Gajah Mada.
+  - q: ¿Cuáles son las fechas del Festival de Denpasar 2026?
+    a: Las fechas del 19.º Festival de Denpasar (Denfest) son del 28 al 31 de diciembre de 2026. La última noche coincide con Nochevieja.
+  - q: ¿Cuál es la sede del Denfest?
+    a: La sede es la zona de Catur Muka y la plaza Puputan Badung, en el centro de Denpasar. Jalan Gajah Mada es una de las diversas zonas del festival y está dedicada a la gastronomía tradicional y al café.
+  - q: ¿Hace falta entrada para el Denfest?
+    a: Las ediciones anteriores funcionaron como festivales callejeros abiertos al público, sin accesos controlados en las zonas principales. El Ayuntamiento de Denpasar organiza el festival, y el programa oficial procede de sus canales.
+  - q: ¿Cómo llegan los visitantes al Denfest desde Kuta, Seminyak o Sanur?
+    a: La mayoría utiliza Grab o Gojek. Como las calles que rodean Catur Muka se destinan a zonas del festival, los conductores suelen dejar a los pasajeros en una calle lateral, a poca distancia a pie. Por la tarde y la noche, el tráfico de fin de año ralentiza el trayecto desde Kuta y Seminyak.
+  - q: ¿Qué más hay cerca del recinto del festival?
+    a: En el lado este de la plaza Puputan Badung se encuentran el Museo de Bali y el templo Pura Jagatnatha. Los mercados de Pasar Badung y Pasar Kumbasari están en el extremo occidental de Jalan Gajah Mada, junto al río Badung.
 ---
 
-## Una calle comercial convertida en escenario
+## Cuatro días bajo la estatua de los cuatro rostros
 
-En el Denfest no hay puertas, pabellones ni estadios. Denpasar cede al festival una de sus calles más antiguas. Jalan Gajah Mada es la histórica vía comercial de la ciudad, con fachadas bajas de casas tienda, joyeros que venden oro y comercios de tejidos a ambos lados. Cada diciembre, el festival anual la llena de escenarios de conciertos, puestos de mercado y programas culturales.
+El Denfest pertenece al casco antiguo de Denpasar. En el cruce de Catur Muka se alza un Brahma de piedra cuyos cuatro rostros vigilan otras tantas calles principales de la ciudad. Durante los últimos días de diciembre, todo el espacio que lo rodea se convierte en recinto festivo.
 
-Este escenario define toda la visita. En lugar de deambular por un recinto ferial, se recorre una franja larga y estrecha. El humo de los puestos de comida, la música y el público se reparten unos pocos carriles de asfalto. Se tiene la sensación de estar ante una ciudad que despide el año en su propio centro, y casi nada está pensado para los huéspedes de los complejos turísticos.
+Es la capital de Bali en su faceta más cívica, muy lejos de los clubes de playa de Seminyak o Canggu. Las familias llegan en moto, los grupos escolares suben al escenario y el aroma del satay a la brasa flota sobre una plaza que la mayoría de los visitantes solo ve de pasada camino del aeropuerto.
 
-## Diciembre en Gajah Mada: fechas y clima
+## Fechas, entradas y el lema Tata Titi
 
-La edición de 2026 es en diciembre, al final del año, como siempre. La organización fija los días exactos. Desde hace tiempo, el Denfest es el gran acontecimiento de fin de año de la ciudad, de modo que coincide con la temporada alta de vacaciones, cuando los viajeros nacionales llegan en masa a Bali.
+La edición de 2026 es la 19.ª del Festival de Denpasar. Sus fechas son del 28 al 31 de diciembre de 2026: un programa de cuatro días que culmina en Nochevieja.
 
-Diciembre cae en plena estación de lluvias en Bali. Los chaparrones fuertes suelen llegar por la tarde o al anochecer y luego pasan. Por eso, quienes acuden al festival suelen llevar un impermeable ligero o un chubasquero barato comprado en cualquier minimercado. Con una multitud tan densa, los paraguas resultan incómodos. Las noches siguen siendo cálidas y húmedas, así que la ropa ligera sirve también después de que oscurezca.
+El lema es «Tata Titi: Merajut Harmoni». *Tata titi* es una expresión balinesa que alude al orden y al procedimiento correcto, mientras que *merajut harmoni* significa «tejer la armonía». Es de esperar que la escenografía, la decoración y los espectáculos giren en torno a esa idea de una ciudad cohesionada por la costumbre.
 
-## Acceso, entradas y programa
+En cuanto a las entradas, las ediciones anteriores del Denfest funcionaron como festivales callejeros abiertos al público, sin accesos controlados en las zonas principales. El Ayuntamiento de Denpasar organiza el festival, y el programa de escenarios y artistas procede de sus canales oficiales. Los espectáculos con entrada, si los hay, son la excepción y no la norma.
 
-El Denfest no es un concierto comercial, sino un festival cultural de carácter cívico. La información sobre el acceso, los horarios de los escenarios y los nombres de los artistas corresponde a los canales oficiales del festival. Esta guía no incluye cartel ni precios.
+## La plaza Puputan Badung y el cruce de Catur Muka
 
-El formato del festival deja claro qué abarca el programa:
+El corazón del festival es la plaza Puputan Badung, a la que los vecinos llaman Lapangan Puputan. Se trata de una amplia explanada de césped presidida en su lado norte por un monumento de bronce. Este recuerda el *puputan* de 1906, cuando la corte real de Badung prefirió avanzar hacia los fusiles neerlandeses antes que rendirse.
 
-- **Conciertos** en escenarios montados a lo largo de la calle
-- **Mercados** de comida, artesanía y productos locales de negocios de Denpasar
-- **Programas culturales**, que en Bali suelen consistir en danza tradicional, música de gamelán y actuaciones de grupos locales
+Catur Muka ocupa la esquina noroeste de la plaza. Desde allí parten Jalan Gajah Mada hacia el oeste, Jalan Veteran hacia el norte y Jalan Surapati hacia el este, mientras que Jalan Udayana bordea la plaza en dirección sur. Durante el Denfest, estas calles no forman un único espacio escénico, sino varias zonas conectadas entre sí.
 
-La mayoría de la gente pasa allí una velada de dos a cuatro horas. Muchos vuelven una segunda noche para ver otro programa de escenarios.
+El escenario no es un detalle menor. Se come y se escucha música en el mismo suelo donde llegó a su fin el reino de Badung, algo que la mayoría de los asistentes balineses conoce bien.
 
-## De Catur Muka al río: recorrer la franja
+## Café tradicional y fachadas antiguas en Jalan Gajah Mada
 
-Recorrer la calle a pie es la mejor manera de disfrutar del festival. Jalan Gajah Mada parte hacia el oeste desde la estatua de **Catur Muka**, una figura de Brahma con cuatro rostros que se alza en el cruce de Jalan Udayana, Jalan Veteran y Jalan Surapati. Ese cruce señala el centro de la ciudad y es un punto de referencia cómodo para quedar con los amigos.
+Jalan Gajah Mada es la calle gastronómica del festival. En 2026 constituye una de sus diversas zonas, dedicada en este caso a la cocina tradicional y al café.
 
-Hacia el oeste, la calle deja atrás hileras de viejos escaparates, muchos de ellos negocios familiares de origen chino-indonesio. Cerca de su extremo llega al río **Tukad Badung**. En una orilla está **Pasar Badung**, el principal mercado tradicional de Denpasar, y en la otra, **Pasar Kumbasari**, con sus tejidos y su artesanía.
+La calle se presta a ello. Es el antiguo eje comercial de Denpasar, flanqueado por comercios de dos plantas. Muchos los levantaron comerciantes indonesios de origen chino y, por encima de los rótulos modernos, aún conservan sus fachadas originales. En su extremo occidental, la calle cruza el río Badung junto a Pasar Badung, el principal mercado tradicional de la ciudad.
 
-Si se recorre de punta a punta, se ven todos los escenarios y puestos, y cada extremo cuenta con su propio punto de referencia. Quien se separa de su grupo suele reencontrarlo en uno de esos dos extremos.
+En los festivales gastronómicos de Bali, los asistentes suelen buscar:
+
+- **Babi guling**: cerdo asado al espetón con la piel especiada, todo un clásico de Denpasar
+- **Lawar**: carne picada y verduras mezcladas con coco rallado y pasta de especias
+- **Sate lilit**: pescado o carne picados y enrollados en tallos de citronela
+- **Kopi Bali**: café intenso de molido muy fino que se sirve con el poso asentándose en la taza
+- **Jaja Bali**: dulces de harina de arroz de colores, con azúcar de palma y coco
+
+Los puestos y vendedores concretos varían de una edición a otra, así que esta lista refleja lo habitual en este tipo de eventos y no debe leerse como un menú.
 
 ## Cómo llegar al centro de Denpasar
 
-En Denpasar no hay metro ni tren. Casi todo el transporte depende de las aplicaciones de vehículos con conductor:
+Denpasar no tiene metro, de modo que el público llega en coche, en moto o mediante aplicaciones de transporte. Tanto Grab como Gojek operan en toda la ciudad y son la opción habitual de quienes vienen desde Kuta, Sanur o Seminyak.
 
-- **Gojek y Grab** ofrecen coches y mototaxis; es la forma habitual de llegar desde Kuta, Seminyak, Sanur o Canggu
-- Los taxis con taxímetro de **Bluebird** gozan de mucha confianza en toda la isla
-- En **scooter**, si ya se tiene costumbre de conducirlo; hay sitio para aparcar en las calles laterales que salen de la franja del festival
+De todas las zonas turísticas, Sanur es la más próxima, a un breve trayecto en coche hacia el este. Kuta y Seminyak quedan más lejos, y el tráfico de fin de año en las principales vías de acceso a la ciudad hace que esos desplazamientos sean lentos, sobre todo por la tarde y la noche.
 
-En el mapa, el trayecto desde las playas del sur parece corto, pero el tráfico de la temporada de vacaciones suele hacerlo lento. Los conductores suelen dejar a los pasajeros en el borde de la zona del festival, cerca de Catur Muka o de Jalan Veteran, y el resto del camino se hace a pie. Al terminar la noche, las recogidas de las aplicaciones se concentran en esos mismos bordes, y muchas personas se alejan una o dos manzanas de la calle principal para encontrar antes a su conductor.
+Como las calles que rodean Catur Muka se destinan a zonas del festival, los coches no pueden llegar hasta la misma plaza. Los conductores suelen dejar a los pasajeros en una calle lateral, a pocos minutos a pie. La recogida al final de la noche funciona igual: la mayoría sale andando de la zona hasta una esquina más accesible y pide el vehículo desde allí.
 
-## Moverse entre la multitud al estilo balinés
+## Por la plaza al caer la noche
 
-El público del Denfest es sobre todo local y nacional. Algunas costumbres ayudan a integrarse.
+El público del Denfest es sobre todo local y se rige por las costumbres del lugar. Algunos detalles ayudan a que la velada transcurra sin contratiempos:
 
-- **Mire dónde pisa.** Todos los días se colocan pequeñas ofrendas de hoja de palma, llamadas *canang sari*, en las aceras y en los umbrales de las tiendas. La gente las rodea y nunca las pisa.
-- **Pague como esperan los vendedores.** Los billetes pequeños de rupias valen en casi todos los puestos. Muchos vendedores muestran además un código QRIS, el estándar nacional de pago por QR que pueden leer la mayoría de las aplicaciones bancarias y monederos electrónicos de Indonesia.
-- **Olvídese de la propina.** En un puesto de mercado nadie la espera. Lo normal es sonreír y decir *terima kasih* (gracias).
-- **Pregunte con sencillez.** *Berapa?* significa «¿cuánto cuesta?». En los puestos de comida es de lo más normal señalar lo que se quiere.
-- **Deje espacio a los artistas.** Durante las actuaciones de danza y gamelán, el público suele guardar silencio y mantener libre la parte delantera. Se levantan los móviles, pero nadie empuja hacia delante.
+- **Pagos:** los puestos pequeños aceptan efectivo en rupias. Muchos vendedores indonesios muestran además un código QRIS, que admite pagos con monederos electrónicos y aplicaciones bancarias locales. Las tarjetas extranjeras rara vez funcionan en los puestos de comida.
+- **Aparcamiento:** las motos se dejan en filas bajo la vigilancia de los *juru parkir*, aparcacoches que cobran una pequeña tarifa a la salida. Entregan un tique de papel que conviene conservar.
+- **Comidas:** es frecuente compartir mesas bajas o comer de pie. No siempre hay agua para lavarse ni pañuelos de papel, por lo que los habituales llevan sus propias toallitas.
+- **Normas en los templos:** junto a la plaza se encuentra Pura Jagatnatha. Para entrar en el recinto de cualquier templo hay que cubrirse las piernas con un sarong y una faja, y, por tradición, las mujeres que están menstruando permanecen fuera.
+- **Ofrendas:** en aceras y umbrales se ven pequeñas bandejas de hoja de palma llamadas *canang*. Los vecinos las esquivan al pasar, y se espera que los visitantes hagan lo mismo.
 
-Conviene vestirse para una calle de ciudad, no para un club de playa. Aquí resulta cómodo llevar los hombros cubiertos y pantalones cortos hasta la rodilla, algo que además importa si se entra en algún templo cercano.
+La última noche es la más concurrida. El 31 de diciembre coinciden la clausura del festival y la Nochevieja, así que, una vez oscurece, las calles que rodean la plaza alcanzan su máxima afluencia. Por eso, las familias con niños pequeños suelen acudir en las noches anteriores.
 
-## A pocos minutos a pie del festival
+## La plaza a la luz del día
 
-Varios de los principales atractivos de Denpasar se agrupan justo al lado de la zona del festival, así que un paseo de día combina bien con una noche en el Denfest:
+El recinto del festival abarca también los lugares más conocidos de Denpasar, que abren durante el día. Muchos visitantes los combinan con una velada en el Denfest.
 
-- **Lapangan Puputan Badung**: esta gran plaza junto a Catur Muka conmemora el *puputan* de 1906, cuando la corte real de Badung prefirió avanzar contra el fuego holandés antes que rendirse
-- **Museo de Bali**: en el lado este de la plaza, sus pabellones siguen el estilo de los palacios y templos balineses
-- **Pura Jagatnatha**: el templo estatal, contiguo al museo, está coronado por un trono vacío dedicado al dios supremo Sang Hyang Widhi Wasa; para entrar es obligatorio llevar sarong y fajín
-- **Pasar Badung**: en el extremo oeste de la calle, alcanza su mayor animación por la mañana, cuando los vecinos de Denpasar hacen la compra de productos frescos
+- **Museo de Bali**, en el lado este de la plaza: sus pabellones balineses tradicionales albergan máscaras, tejidos y objetos rituales
+- **Pura Jagatnatha**, junto al museo: templo estatal con un alto santuario de piedra blanca consagrado al dios supremo Sang Hyang Widhi
+- **Pasar Badung**, en el extremo de Jalan Gajah Mada: el principal mercado de la ciudad, con más ajetreo por la mañana, donde se venden productos frescos, especias y materiales para ofrendas
+- **Pasar Kumbasari**, al otro lado del río frente a Pasar Badung: tejidos, sarongs y artesanía
 
-La plaza, el museo y el templo ocupan una misma manzana y se recorren en una hora. Con el Denfest a la puerta, es una de las pocas épocas del año en que el centro de Denpasar da para una excursión de un día entero, y no solo para una parada de camino a otro lugar.
+Los horarios del museo y de los mercados cambian a lo largo del año y en torno a los días festivos; los vigentes figuran en sus propios canales. Una mañana en el mercado, una tarde en el museo y una noche en Jalan Gajah Mada componen una jornada completa en una ciudad que la mayoría de los viajeros solo atraviesa en coche.

@@ -38,7 +38,9 @@ faq:
     a: Late December in northern Vietnam is typically cool, overcast and damp, often with light drizzle. That suits running, but runners usually bring a light layer for the wait at the start.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
+eventOffers:
+  url: https://vm.vnexpress.net/hai-phong-2026
 ---
 
 ## December 27, a port city on foot

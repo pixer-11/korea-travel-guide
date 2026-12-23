@@ -35,7 +35,7 @@ faq:
     a: Wear warm layers, gloves and a hat. Gunma in January is cold and often windy because of the dry karakkaze wind. Disposable hand warmers from convenience stores are a common sight at the roadside.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: 日本実業団陸上競技連合 (Japan Industrial Track and Field Association / Jitsugyodan Athletics Federation)
   url: http://www.jita-trackfield.jp/

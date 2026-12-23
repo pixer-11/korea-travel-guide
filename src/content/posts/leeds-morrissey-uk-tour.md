@@ -43,7 +43,9 @@ faq:
   - q: Is there food inside the venue?
     a: Arena bars and food stands sell drinks and snacks. Morrissey has asked venues in the past to stop selling meat during his shows, so many fans eat in the city centre beforehand.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
+eventVerifiedOn: '2026-12-23'
 ---
 
 ## Five arenas, one December run

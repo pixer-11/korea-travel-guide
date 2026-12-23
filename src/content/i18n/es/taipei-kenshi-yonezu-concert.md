@@ -1,54 +1,58 @@
 ---
 lang: es
 slug: taipei-kenshi-yonezu-concert
-srcHash: '1a53cd9ac264'
-title: 'Concierto de Kenshi Yonezu en Taipéi: fecha, entradas y recinto'
-description: La fecha del concierto de Kenshi Yonezu en Taipéi es el domingo 27 de diciembre de 2026, en el Taipei Dome del distrito de Xinyi.
-quickAnswer: La fecha del concierto de Kenshi Yonezu en Taipéi es el domingo 27 de diciembre de 2026, y el escenario es el Taipei Dome, en el distrito de Xinyi. Desde la estación Sun Yat-sen Memorial Hall, en la línea Bannan (azul) del metro, se llega al recinto con un breve paseo. Para ir y volver, la mayoría del público utiliza el metro.
+srcHash: 'dac6e2eb0816'
+title: 'Concierto de Kenshi Yonezu en Taipéi: fechas, entradas y recinto'
+description: Kenshi Yonezu actúa dos noches en Taipéi, el 26 y el 27 de diciembre de 2026, en el Taipei Dome, situado en el distrito de Xinyi.
+quickAnswer: Kenshi Yonezu tiene dos noches programadas en Taipéi, el 26 y el 27 de diciembre de 2026, en el Taipei Dome del distrito de Xinyi. Ambos conciertos forman parte de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST, y con ellos se convierte en el primer solista japonés que encabeza un cartel en este recinto. La parada más cercana es la estación Memorial de Sun Yat-sen (Sun Yat-sen Memorial Hall Station), en la línea azul del metro.
 faq:
-  - q: ¿Cuándo y dónde es el concierto de Kenshi Yonezu en Taipéi?
-    a: La fecha es el domingo 27 de diciembre de 2026, en el Taipei Dome, situado en la avenida Zhongxiao Este del distrito de Xinyi.
-  - q: ¿Cuál es la estación de metro más cercana al Taipei Dome?
-    a: La más próxima es Sun Yat-sen Memorial Hall, en la línea Bannan (azul). También se puede ir a pie desde la estación Ayuntamiento de Taipéi (Taipei City Hall), una parada más al este, que suele estar menos concurrida al terminar el concierto.
-  - q: ¿Por qué canciones es más conocido Kenshi Yonezu?
-    a: Entre sus temas más famosos figuran «Lemon», «Kick Back» (Chainsaw Man) y «Peace Sign» (My Hero Academia). Antes de firmar con su propio nombre, compuso canciones de Vocaloid como «Hachi», entre ellas «Matryoshka».
-  - q: ¿Dónde suele alojarse el público del concierto?
-    a: Normalmente en el propio Xinyi o cerca de estaciones de la línea Bannan, como Zhongxiao Fuxing o la estación Central de Taipéi, para volver tras el concierto con un solo tren.
-  - q: ¿Qué se puede hacer cerca del Taipei Dome antes del concierto?
-    a: El Parque Cultural y Creativo de Songshan está justo al lado; el Memorial Sun Yat-sen, al otro lado de la calle, y el Taipei 101, a unos 20 minutos a pie hacia el sur.
+  - q: ¿Cuáles son las fechas y el recinto de Kenshi Yonezu en Taipéi?
+    a: Las fechas son el 26 y el 27 de diciembre de 2026, y el recinto es el Taipei Dome, en el distrito de Xinyi. Ambos conciertos pertenecen a la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
+  - q: ¿Qué estación de metro queda más cerca del Taipei Dome?
+    a: La más cercana es la estación Memorial de Sun Yat-sen, en la línea Bannan (azul); su salida 5 conduce hacia el recinto. Desde las estaciones de Taipei City Hall y Zhongxiao Dunhua se tarda entre 10 y 15 minutos a pie.
+  - q: ¿Cómo funciona la venta de entradas?
+    a: Las entradas se venden a través de la ticketera oficial de la gira, que también publica los precios y la distribución de los asientos. En los grandes conciertos de Taipéi es frecuente que las entradas sean nominativas, por lo que el público suele llevar un documento de identidad que coincida con el nombre de la compra.
+  - q: ¿Tienen estos conciertos un carácter histórico para el recinto?
+    a: Sí. Kenshi Yonezu es el primer solista japonés que encabeza un cartel en el Taipei Dome.
+  - q: ¿Qué se puede hacer cerca del Taipei Dome antes o después del concierto?
+    a: Justo al lado se encuentra el Parque Cultural y Creativo de Songshan, y el Memorial de Sun Yat-sen queda a un breve paseo. El Taipei 101 está a una parada de metro hacia el este. Para cenar tarde, el mercado nocturno de la calle Raohe se halla junto a la estación de Songshan, en la línea verde.
 ---
 
-## Una noche en el Taipei Dome
+## Dos noches y un hito para el Dome
 
-El domingo 27 de diciembre de 2026, Kenshi Yonezu actúa en el Taipei Dome. En Taiwán se le conoce por su nombre japonés escrito en caracteres, 米津玄師, que es el que aparece en los carteles y en los chats de fans.
+En Taipéi, las fechas son el 26 y el 27 de diciembre de 2026, y el recinto elegido es el Taipei Dome. Ambos conciertos forman parte de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST. Antes que él, ningún solista japonés había encabezado un cartel en el Dome.
 
-Sus comienzos fueron como productor de Vocaloid bajo el seudónimo de «Hachi», con temas como «Matryoshka» y «Sand Planet». Ya con su propio nombre publicó «Lemon», uno de los mayores éxitos japoneses de la era del *streaming*. Sus canciones para series de anime, entre ellas «Peace Sign» para *My Hero Academia* y «Kick Back» para *Chainsaw Man*, explican en buena medida por qué cuenta con tantos seguidores en Taiwán.
+Su repertorio es inmenso. El público taiwanés conoce bien "Lemon" y "Uchiage Hanabi", así como "KICK BACK", tema de apertura de *Chainsaw Man*, y "Spinning Globe", de *El chico y la garza*. Los seguidores más veteranos recuerdan además su etapa como hachi, cuando componía con Vocaloid temas como "Matryoshka". La lista de canciones de cada noche no se conoce hasta que él la interpreta sobre el escenario.
 
-## El recinto y cómo llegar
+Los precios de las entradas y los planos de los asientos están en manos de la ticketera oficial de la gira. Las reventas anunciadas en redes sociales son, con diferencia, donde más estafas sufren los asistentes a conciertos en Taipéi.
 
-Inaugurado en 2023, el Taipei Dome es el mayor estadio cubierto de la ciudad. Su silueta ovalada, de tono claro y con nervaduras, se alza junto a la avenida Zhongxiao Este (Zhongxiao East Road). Un concierto de estadio en este lugar reúne bajo un mismo techo a decenas de miles de personas, con gradas escalonadas que se elevan desde la pista.
+## Cómo llegar al Taipei Dome
 
-Cómo llegar:
+El Dome se encuentra en el distrito de Xinyi, en la esquina de la avenida Zhongxiao Este (Zhongxiao East Road) con la calle Guangfu Sur (Guangfu South Road), junto al Parque Cultural y Creativo de Songshan (Songshan Cultural and Creative Park).
 
-- **Metro:** la parada más cercana es la estación Sun Yat-sen Memorial Hall (línea Bannan/azul). La estación Ayuntamiento de Taipéi (Taipei City Hall), una parada más al este, queda a un paseo algo más largo.
-- **Pago:** la tarjeta EasyCard (悠遊卡) sirve para el metro, los autobuses y las bicicletas YouBike. Puede recargarse en las máquinas de cualquier estación o en las tiendas de conveniencia.
-- **Taxis:** tras los grandes eventos se forman atascos de taxis a lo largo de la avenida Zhongxiao Este, por lo que la mayoría del público opta por el tren.
+- **Metro:** estación Memorial de Sun Yat-sen (Sun Yat-sen Memorial Hall Station), en la línea Bannan (azul). La salida 5 lleva hacia el complejo del Dome.
+- **Otras opciones:** desde la estación de Taipei City Hall, una parada al este, o desde la de Zhongxiao Dunhua, una parada al oeste, el trayecto a pie es de 10 a 15 minutos.
+- **Desde el aeropuerto de Taoyuan:** el metro del aeropuerto llega hasta la estación Principal de Taipéi (Taipei Main Station), donde se hace transbordo a la línea azul en dirección este.
 
-## Moverse entre la multitud
+La mayoría de los seguidores que vienen de fuera se alojan en Xinyi o en Da'an, lo que les permite volver andando al hotel después del bis.
 
-Durante la noche de un concierto en el Dome, esta zona de Xinyi funciona de otra manera. El público suele llegar y marcharse a pie, repartido entre las estaciones Sun Yat-sen Memorial Hall y Ayuntamiento de Taipéi; esta última suele despejarse antes después del bis. Para gestionar las grandes aglomeraciones de salida, el personal del metro de Taipéi suele recurrir a vallas y a un acceso escalonado a los andenes. Las colas son largas, pero ordenadas.
+## Así son las noches de concierto en Taipéi
 
-En las escaleras mecánicas del metro, lo habitual es colocarse a la izquierda y dejar libre la derecha para quien camina. Más allá de los torniquetes está prohibido comer y beber, y las multas se aplican de verdad. Quienes quieren comprar productos oficiales suelen llegar con bastante antelación al concierto. Según la ubicación, muchos asistentes de las gradas superiores llevan prismáticos o unos pequeños gemelos de teatro.
+Taiwán combate con firmeza la reventa. En los grandes conciertos es habitual que las entradas sean nominativas, de modo que el público suele llevar el documento de identidad que coincide con su compra. Para pagar el metro, los vecinos utilizan la tarjeta EasyCard; recargarla antes del concierto ahorra las aglomeraciones que se forman después frente a las máquinas.
 
-El público taiwanés tiene fama de aclamar con fuerza entre canción y canción y de guardar silencio durante las baladas. Cabe esperar un silencio absoluto en temas como «Lemon» y todo el recinto cantando a coro «Kick Back».
+En las giras japonesas, las colas para comprar productos oficiales suelen formarse horas antes de la apertura de puertas. Hay seguidores que reservan la tarde entera solo para esa fila.
 
-## Qué hacer en Xinyi antes y después
+Al terminar el concierto, decenas de miles de personas se dirigen a la vez hacia la estación Memorial de Sun Yat-sen. Muchos taipeinos prefieren seguir caminando hasta la estación de Taipei City Hall y subir allí al metro.
 
-El Dome se encuentra en una parte de la ciudad cómoda para recorrer a pie, así que resulta fácil aprovechar las horas previas y posteriores al concierto:
+A finales de diciembre, las noches en Taipéi suelen ser frescas y húmedas, con temperaturas que rondan los quince grados, así que lo normal es llevar una chaqueta ligera para el paseo.
 
-- **Parque Cultural y Creativo de Songshan:** está justo al lado del Dome. Esta antigua fábrica de tabaco acoge exposiciones, tiendas de diseño y cafeterías.
-- **Memorial Sun Yat-sen (Sun Yat-sen Memorial Hall):** al otro lado de la calle, con amplias explanadas y cambio de guardia.
-- **Taipei 101** y los grandes almacenes de Xinyi: a unos 20 minutos a pie hacia el sur, o a una parada de metro entre Ayuntamiento de Taipéi y Taipei 101/World Trade Center.
-- **Mercado nocturno de Raohe:** a un corto trayecto en taxi hacia el este, ideal para picar algo tarde después del bis.
+## Comer y pasear por Xinyi
 
-Los visitantes extranjeros suelen alojarse en Xinyi o a lo largo de la línea Bannan, en torno a Zhongxiao Fuxing o la estación Central de Taipéi (Taipei Main Station), de modo que la vuelta se hace en un solo tren. A finales de diciembre, Taipéi es fresca y a menudo húmeda, por lo que conviene llevar en la maleta una chaqueta ligera para la salida.
+El Dome forma parte de un complejo más amplio que incluye un centro comercial. En las calles que llevan hacia la avenida Zhongxiao Este abundan las casas de fideos y las tiendas de conveniencia que abren hasta tarde.
+
+- **Parque Cultural y Creativo de Songshan:** antigua fábrica de tabaco situada justo al lado, cuyos edificios de ladrillo albergan tiendas de diseño y cafeterías.
+- **Memorial de Sun Yat-sen:** a un breve paseo hacia el sur; desde su explanada se disfruta de una vista despejada del Taipei 101.
+- **Mercado nocturno de la calle Raohe:** se llega en la línea verde hasta la estación de Songshan. Famoso por los bollos de pimienta que se venden junto a la entrada, mantiene el bullicio hasta bien entrada la noche.
+- **Taipei 101 y los centros comerciales de Xinyi:** a una parada de metro hacia el este, o a unos 15 minutos a pie.
+
+Como hay dos noches en el calendario, muchos viajeros aprovechan el día intermedio para visitar Jiufen o las aguas termales de Beitou, dos excursiones sencillas desde el centro de Taipéi.

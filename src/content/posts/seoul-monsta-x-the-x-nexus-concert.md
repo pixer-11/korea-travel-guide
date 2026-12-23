@@ -40,7 +40,9 @@ faq:
   - q: Where do visiting fans usually stay?
     a: Jamsil and the Olympic Park area are the usual picks. They are a short subway ride or a walk from KSPO Dome, and Jamsil is also close to Lotte World Tower and Seokchon Lake.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
+eventVerifiedOn: '2026-12-23'
 ---
 ## A Seoul arena built for this
 

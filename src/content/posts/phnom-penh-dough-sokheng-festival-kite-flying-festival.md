@@ -38,6 +38,7 @@ faq:
     a: The Royal Palace and Silver Pagoda, the National Museum of Cambodia, Tuol Sleng Genocide Museum and the Sisowath Quay riverfront all pair well with the festival in the cooler dry-season weather.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-23'
 ---
 ## A sky that hums
 

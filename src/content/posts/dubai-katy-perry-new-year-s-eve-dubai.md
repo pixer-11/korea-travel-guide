@@ -45,10 +45,12 @@ faq:
     a: Drinking is legal only in licensed venues such as the resort. Public drunkenness can lead to fines or arrest, and the UAE has zero tolerance for drink-driving. Guests usually carry a passport or Emirates ID for age checks.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Atlantis, The Palm
   url: https://www.atlantis.com/dubai/atlantis-the-palm/whats-on/celebrations/new-years
+eventOffers:
+  url: https://dubai.platinumlist.net/event-tickets/108316/new-years-eve-under-the-stars-gala-dinner-featuring-katy-perry-in-dubai
 ---
 
 ## A pink arch at the end of the Palm

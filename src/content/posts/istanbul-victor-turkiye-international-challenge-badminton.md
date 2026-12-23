@@ -37,7 +37,9 @@ faq:
   - q: What can I see nearby between sessions?
     a: Winter-friendly choices include Hagia Sophia, the Blue Mosque and the Basilica Cistern in Sultanahmet, the covered Grand Bazaar, a Bosphorus ferry from Eminönü or Karaköy, and the food streets of Kadıköy on the Asian side.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: past-event
+eventVerifiedOn: '2026-12-23'
 ---
 
 ## Shuttles at full speed, a few rows away

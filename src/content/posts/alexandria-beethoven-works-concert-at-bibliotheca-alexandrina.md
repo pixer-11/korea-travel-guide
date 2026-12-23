@@ -39,7 +39,9 @@ faq:
     a: Walk around the main library's granite wall and the planetarium sphere on the plaza. Then follow the Corniche west toward Raml Station's cafés, the seafood restaurants of Anfushi and the Qaitbay Citadel at the tip of the Eastern Harbour.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
+eventOffers:
+  url: https://onlineticketing.bibalex.org/AllEvents
 ---
 
 ## Beethoven, a Saturday night and the sea across the road

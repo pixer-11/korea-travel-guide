@@ -35,6 +35,7 @@ faq:
     a: Around Sol, Gran Vía or Malasaña, which have direct Metro links to most venues. Fans arriving by train come into Atocha or Chamartín, and those flying in use Barajas airport, linked by Metro Line 8.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-23'
 ---
 
 ## What the Madrid announcement says

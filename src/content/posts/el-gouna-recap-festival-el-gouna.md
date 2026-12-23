@@ -35,7 +35,7 @@ faq:
     a: More than 30 artists are on the program. The organiser publishes the lineup and ticket links on its official festival channels.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://feverup.com/m/810679
 ---

@@ -39,6 +39,7 @@ draft: false
 eventOrganizer:
   name: Feld Entertainment
   url: https://www.feldentertainment.com
+eventCheckedOn: '2026-12-23'
 ---
 
 ## Five films on one sheet of ice

@@ -41,7 +41,7 @@ faq:
     a: Inside Olympic Park, you can walk the earthen walls of Mongchontoseong fortress and see the Peace Gate. For food, the Bangi-dong food alley is beside Bangi Station. Seokchon Lake and Lotte World Tower in Jamsil are a stop or two away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: S27 Co., Ltd. (㈜에스이십칠)
   url: http://www.s27entertainment.com

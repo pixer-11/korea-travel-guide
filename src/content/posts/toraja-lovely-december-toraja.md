@@ -35,6 +35,7 @@ faq:
     a: Often yes, as guests. Visitors usually go with a local guide, bring a gift such as sugar or cigarettes for the family, dress in dark, modest clothes, and expect animal sacrifices during the ceremony.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-23'
 ---
 
 ## A month, not a weekend

@@ -34,7 +34,7 @@ faq:
     a: No. The Balinese Hindu New Year is Nyepi, a day of silence usually in March, when the whole island including the airport shuts down for 24 hours. The December 31 party is the international calendar celebration.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Denpasar City Government (Pemerintah Kota Denpasar), via its Cultural Affairs Office and Tourism Office
   url: https://www.denpasarkota.go.id

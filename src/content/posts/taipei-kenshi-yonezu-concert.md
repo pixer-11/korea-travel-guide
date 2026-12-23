@@ -1,11 +1,11 @@
 ---
 title: 'Kenshi Yonezu Concert: Dates, Tickets & Venue (Taipei)'
-description: The Kenshi Yonezu Concert in Taipei takes place on Sunday, December 27, 2026, at Taipei Dome in the city's Xinyi District.
+description: The Kenshi Yonezu Concert in Taipei covers two nights, December 26 and 27, 2026, at Taipei Dome in the Xinyi District.
 country: Taiwan
 region: Taipei
 category: event
 pubDate: '2026-11-02'
-eventStartDate: '2026-12-27'
+eventStartDate: '2026-12-26'
 eventEndDate: '2026-12-27'
 eventRecurring: false
 eventVenue: Taipei Dome
@@ -16,18 +16,18 @@ eventFactsAsked: true
 tags:
   - taipei
   - event
-quickAnswer: The Kenshi Yonezu Concert in Taipei takes place on Sunday, December 27, 2026, at Taipei Dome in the city's Xinyi District. The venue is a short walk from Sun Yat-sen Memorial Hall Station on the MRT Bannan (Blue) Line, and most fans travel in and out by metro.
+quickAnswer: The Kenshi Yonezu Concert in Taipei covers two nights, December 26 and 27, 2026, at Taipei Dome in the Xinyi District. The shows are part of the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST, and he is the first Japanese solo artist to headline the venue. Sun Yat-sen Memorial Hall Station on the MRT Blue Line is the closest stop.
 faq:
-  - q: When and where is the Kenshi Yonezu concert in Taipei?
-    a: It takes place on Sunday, December 27, 2026, at Taipei Dome in Xinyi District, on Zhongxiao East Road.
-  - q: What is the nearest MRT station to Taipei Dome?
-    a: Sun Yat-sen Memorial Hall Station on the Bannan (Blue) Line is closest. Taipei City Hall Station, one stop east, is also walkable and often less crowded after the show.
-  - q: Which songs is Kenshi Yonezu best known for?
-    a: His best-known songs include "Lemon", "Kick Back" (Chainsaw Man) and "Peace Sign" (My Hero Academia). Before using his own name he wrote Vocaloid songs as "Hachi", such as "Matryoshka".
-  - q: Where do concert-goers usually stay?
-    a: Usually in Xinyi itself, or near Bannan Line stations like Zhongxiao Fuxing and Taipei Main Station, so getting back after the show takes one train.
-  - q: What is there to do near Taipei Dome before the show?
-    a: Songshan Cultural and Creative Park is right next door, Sun Yat-sen Memorial Hall is across the road, and Taipei 101 is about a 20-minute walk south.
+  - q: What are the dates and venue for Kenshi Yonezu in Taipei?
+    a: The dates are December 26 and 27, 2026, and the venue is Taipei Dome in Xinyi District. Both shows are part of the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST.
+  - q: Which MRT station is closest to Taipei Dome?
+    a: Sun Yat-sen Memorial Hall Station on the Bannan (Blue) Line is closest, and Exit 5 leads toward the Dome. Taipei City Hall and Zhongxiao Dunhua stations are both 10–15 minutes away on foot.
+  - q: How do tickets work?
+    a: Tickets come through the tour's official ticket seller, which also lists prices and seating. Large Taipei concerts often use real-name ticketing, so fans usually carry ID that matches the booking.
+  - q: Is this a historic show for the venue?
+    a: Yes. He is the first Japanese solo artist to headline Taipei Dome.
+  - q: What is there to do near Taipei Dome before or after the show?
+    a: Songshan Cultural and Creative Park is next door, and Sun Yat-sen Memorial Hall is a short walk away. Taipei 101 is one MRT stop east. For late food, Raohe Street Night Market is at Songshan Station on the Green Line.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,43 +38,50 @@ heroImage:
   focus:
     x: 48
     'y': 50
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: BIG ART (大鴻藝術)
   url: https://yk2026.abigart.com/
+updatedDate: '2026-12-23'
+eventOffers:
+  url: https://www.ticketplus.com.tw
 ---
 
-## One night at Taipei Dome
+## Two nights, one first for the Dome
 
-Kenshi Yonezu plays Taipei Dome on Sunday, December 27, 2026. In Taiwan he goes by his Japanese name written in characters, 米津玄師, which is the name you'll see on posters and fan chats.
+The Taipei dates are December 26 and 27, 2026, and the venue is Taipei Dome. Both shows belong to the KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST. No Japanese solo artist had headlined the Dome before him.
 
-He started out as the Vocaloid producer "Hachi", writing tracks like "Matryoshka" and "Sand Planet". Under his own name he released "Lemon", one of the biggest Japanese singles of the streaming era. His anime themes include "Peace Sign" for *My Hero Academia* and "Kick Back" for *Chainsaw Man*, and they are a large part of why he has so many fans in Taiwan.
+The catalogue is huge. Taiwanese audiences know "Lemon" and "Uchiage Hanabi", along with "KICK BACK" from the *Chainsaw Man* opening and "Spinning Globe" from *The Boy and the Heron*. Older fans remember his Vocaloid work as hachi, including "Matryoshka". The setlist for each night stays private until he performs it.
 
-## The venue and the ride in
+Ticket prices and seating maps are held by the official ticket seller for the tour. Resale listings on social media are where Taipei concertgoers most often get scammed.
 
-Taipei Dome opened in 2023. It is the city's largest indoor stadium, a pale, ribbed oval that sits on Zhongxiao East Road. A stadium show here means tens of thousands of people under one roof, with seats rising in tiers from the arena floor.
+## Reaching Taipei Dome
 
-Getting there:
+The Dome is in Xinyi District, at the corner of Zhongxiao East Road and Guangfu South Road. It sits beside Songshan Cultural and Creative Park.
 
-- **MRT:** Sun Yat-sen Memorial Hall Station (Bannan/Blue Line) is the closest stop. Taipei City Hall Station, one stop east, is a slightly longer walk.
-- **Paying:** an EasyCard (悠遊卡) works on the MRT, buses and YouBike, and you can top it up at any station kiosk or convenience store.
-- **Taxis:** taxis back up along Zhongxiao East Road after big events, so most attendees take the train.
+- **MRT:** Sun Yat-sen Memorial Hall Station on the Bannan (Blue) Line. Exit 5 leads toward the Dome complex.
+- **Alternatives:** Taipei City Hall Station, one stop east, and Zhongxiao Dunhua Station, one stop west, are both a 10–15 minute walk away.
+- **From Taoyuan Airport:** take the Airport MRT to Taipei Main Station, then change to the Blue Line heading east.
 
-## Moving with the crowd
+Most visiting fans stay in Xinyi or Da'an, so they can walk back after the encore.
 
-A Dome show changes how this part of Xinyi works for the evening. Attendees often walk both ways from the venue, splitting between Sun Yat-sen Memorial Hall and Taipei City Hall stations, and the second option tends to move faster after the encore. Station staff in Taipei usually manage big post-show crowds with barriers and staged entry to the platforms. The queues are long but orderly.
+## How Taipei concert nights work
 
-Fans usually line up on the left of MRT escalators and leave the right side free for walkers. Eating and drinking are banned past the MRT fare gates, and the fines are real. Fans with merchandise in mind tend to come well before the show. Depending on your seat, binoculars or a small opera glass are a common choice for the upper tiers.
+Taiwan works hard against ticket touting. Big shows often use real-name ticketing, so fans usually bring the ID that matches their booking. Locals pay for the MRT with an EasyCard, and topping it up before the show avoids a crowd at the ticket machines afterwards.
 
-Taiwanese concert audiences are known for cheering loudly between songs and staying quiet during the ballads. Expect a hush for something like "Lemon" and the full room singing along to "Kick Back".
+Merchandise queues at Japanese tours tend to form hours before doors open. Some fans keep a late afternoon free just for the merch line.
 
-## Around Xinyi before and after
+When the show ends, tens of thousands of people head for Sun Yat-sen Memorial Hall Station together. Plenty of locals walk on to City Hall Station instead and board there.
 
-The Dome sits in a walkable part of the city, so it's easy to fill the hours before and after the show:
+Late December evenings in Taipei are usually cool and damp, around the mid-teens Celsius, so a light jacket is normal for the walk.
 
-- **Songshan Cultural and Creative Park** is right next to the Dome. It's a former tobacco factory with exhibitions, design shops and cafés.
-- **Sun Yat-sen Memorial Hall** is across the road, with open plazas and a changing of the guard.
-- **Taipei 101** and the Xinyi department stores are roughly a 20-minute walk south, or one MRT stop from City Hall to Taipei 101/World Trade Center.
-- **Raohe Night Market** is a short taxi ride east, for a late bite after the encore.
+## Eating and lingering around Xinyi
 
-Visitors from abroad usually stay in Xinyi or along the Bannan Line, around Zhongxiao Fuxing or Taipei Main Station. That way the trip home is a single train. Taipei in late December is cool and often damp, so a light jacket for the walk out is worth packing.
+The Dome sits inside a larger complex with a shopping mall. The streets toward Zhongxiao East Road are lined with noodle shops and convenience stores that stay open late.
+
+- **Songshan Cultural and Creative Park:** a former tobacco factory next door, with design shops and cafés in its brick buildings.
+- **Sun Yat-sen Memorial Hall:** a short walk south, and its square gives a clear view of Taipei 101.
+- **Raohe Street Night Market:** take the Green Line to Songshan Station. Known for its pepper buns at the gate, it stays busy well into the night.
+- **Taipei 101 and Xinyi's malls:** one MRT stop east, about 15 minutes on foot.
+
+With two nights on the calendar, many travellers spend the day in between at Jiufen or Beitou hot springs. Both are easy trips from central Taipei.

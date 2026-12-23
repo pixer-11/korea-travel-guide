@@ -41,10 +41,12 @@ faq:
     a: Kowloon City, a short walk inland, is known for its Thai restaurants and for Kowloon Walled City Park. The Kai Tak Cruise Terminal sits at the tip of the old runway.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Mui Studio (小美工作室)
   url: https://aaronkwok.com.hk/
+eventOffers:
+  url: https://www.kaitaksportspark.com.hk/events-tickets/fwd-insurance-presents-aaron-kwok-iconic-moment-live-in-kai-tak-26-27
 ---
 
 ## A countdown with a Heavenly King

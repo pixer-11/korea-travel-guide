@@ -36,9 +36,11 @@ faq:
     a: Within walking distance of Tai Po Market station you have the Hong Kong Railway Museum in the 1913 station building, Man Mo Temple on Fu Shin Street, the cooked food centre in Tai Po Hui Market and Tai Po Waterfront Park on Tolo Harbour.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Tai Po Sport Association Limited & Sportsoho Media Limited
+  url: https://tphm.sportsoho.com/en
+eventOffers:
   url: https://tphm.sportsoho.com/en
 ---
 

@@ -36,10 +36,12 @@ faq:
     a: The BTS stops running around midnight, so most attendees use Grab or Bolt after the parties end. Many also carry their physical passport, because Bangkok venues often ask for photo ID at the door.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: White Party Bangkok (produced by Cloud 9 Inc.)
   url: https://whitepartybangkok.com
+eventOffers:
+  url: https://www.eventpop.me/e/159292/wpbkk2027amaxon
 ---
 ## Six nights, one dress code
 

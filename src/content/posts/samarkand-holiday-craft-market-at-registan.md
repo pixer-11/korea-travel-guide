@@ -39,6 +39,7 @@ faq:
     a: Tashkent Street leads from Registan to Bibi-Khanym Mosque and Siyob Bazaar. Gur-e-Amir, Timur's mausoleum, is a short walk southwest of the square.
 aiGenerated: true
 draft: false
+eventCheckedOn: '2026-12-23'
 ---
 
 ## Stalls Beneath Three Madrasas

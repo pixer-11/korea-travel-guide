@@ -19489,5 +19489,248 @@
       "getting": "大多数旅行者会选择飞抵里海之滨的区域首府阿克套（Aktau），其机场（代码SCO）是进入该地区的主要空中门户。从阿克套出发，前往各处沙漠景点通常需要租用四驱越野车或参加当地旅行团，因为公共交通并不直达这些景点。此外，也有铁路连接阿克套地区与谢特佩镇，后者是前往周边草原进一步自驾游览的常见出发点。",
       "days": "建议安排3至5天时间，从容游览曼格斯套的主要沙漠景点，其中包括从阿克套出发的交通时间，以及至少一天留在谢特佩周边，用于探访舍尔卡拉山等景点。"
     }
+  },
+  "Changchun": {
+    "en": {
+      "blurb": "Changchun is the capital of Jilin province in Northeast China, a sprawling industrial city best known as the historic heart of China's automobile industry, sometimes nicknamed the \"Detroit of China\". Once the capital of the Japanese puppet state of Manchukuo, it retains striking early 20th century architecture alongside wide boulevards, major universities and a reputation for bitterly cold, snowy winters.",
+      "getting": "Most travellers arrive via Changchun Longjia International Airport (CGQ), which has domestic and some international connections and is linked to the city by a high-speed rail station nearby. Long distance and high-speed trains also connect Changchun to other major Northeast Chinese cities such as Shenyang and Harbin, with onward travel from the regional rail and bus hubs in the city centre.",
+      "days": "Plan on ~2-4 days to cover the city's historical sites, museums and automotive heritage without rushing, with extra time if combining a visit with nearby ski or winter attractions in the region."
+    },
+    "ko": {
+      "blurb": "창춘(长春)은 중국 동북부 지린성(吉林省)의 성도로, 중국 자동차 산업의 발상지로 널리 알려진 대규모 공업 도시입니다. 이 때문에 종종 \"중국의 디트로이트\"라는 별명으로 불리기도 합니다. 한때 일본의 괴뢰국이었던 만주국의 수도였던 역사를 지닌 창춘은 20세기 초반의 인상적인 건축물들을 곳곳에 간직하고 있으며, 넓은 대로와 유수의 대학들이 자리하고 있습니다. 또한 매섭게 춥고 눈이 많이 내리는 겨울로도 유명합니다.",
+      "getting": "대부분의 여행객은 창춘 룽자 국제공항(CGQ)을 통해 도착합니다. 이 공항은 국내선과 일부 국제선 노선을 운항하며, 인근의 고속철도역과 연결되어 시내로 쉽게 이동할 수 있습니다. 또한 장거리 열차와 고속철도를 이용하면 선양(瀋陽), 하얼빈(哈爾濱) 등 동북 지역의 주요 도시들과도 연결되며, 시내 중심에 위치한 철도 및 버스 터미널을 통해 다른 목적지로의 이동도 편리합니다.",
+      "days": "역사 유적지, 박물관, 자동차 산업 유산 등을 여유 있게 둘러보려면 대략 2~4일 정도가 적당합니다. 인근 지역의 스키장이나 겨울철 명소까지 함께 둘러볼 계획이라면 일정을 좀 더 넉넉히 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "長春は中国東北部・吉林省の省都であり、広大な工業都市として知られています。中国自動車産業発祥の地として有名で、「中国のデトロイト」と呼ばれることもあります。かつて日本の傀儡国家・満州国の首都であったこともあり、20世紀初頭を感じさせる印象的な建築群が今も残るほか、広々とした大通り、有力大学が点在し、冬は厳しい寒さと雪に見舞われることでも知られています。",
+      "getting": "多くの旅行者は長春龍嘉国際空港(CGQ)を利用して訪れます。国内線のほか一部国際線も就航しており、空港近くには高速鉄道の駅があって市内へのアクセスも便利です。また、長距離列車や高速鉄道で瀋陽やハルビンといった東北地方の主要都市とも結ばれており、市内中心部の鉄道・バスターミナルからさらに各地へ移動することができます。",
+      "days": "市内の史跡や博物館、自動車産業にまつわる見どころをゆったり巡るには、2~4日ほど見ておくとよいでしょう。近郊のスキー場や冬の観光スポットも合わせて訪れる場合は、もう少し日程に余裕を持たせるのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Changchun es la capital de la provincia de Jilin, en el noreste de China, una extensa ciudad industrial conocida sobre todo por ser el corazón histórico de la industria automotriz del país, por lo que a veces se la apoda la \"Detroit de China\". Antigua capital del estado títere japonés de Manchukuo, conserva una llamativa arquitectura de principios del siglo XX junto a amplias avenidas, importantes universidades y fama de inviernos crudos, fríos y muy nevados.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto Internacional Changchun Longjia (CGQ), que cuenta con conexiones nacionales y algunas internacionales, y está comunicado con la ciudad mediante una estación de tren de alta velocidad cercana. Los trenes de larga distancia y de alta velocidad también enlazan Changchun con otras grandes ciudades del noreste de China, como Shenyang y Harbin, con posibilidad de continuar el viaje desde las terminales regionales de tren y autobús del centro de la ciudad.",
+      "days": "Conviene reservar entre 2 y 4 días para recorrer con calma los sitios históricos, los museos y el patrimonio automotriz de la ciudad, sumando algo más de tiempo si se combina la visita con estaciones de esquí u otras atracciones invernales cercanas de la región."
+    },
+    "zh": {
+      "blurb": "长春是中国东北吉林省的省会，是一座规模庞大的工业城市，作为中国汽车工业的发源地而闻名，因此有\"中国底特律\"之称。长春曾是日本扶植的伪满洲国的\"首都\"，至今仍保留着不少极具特色的20世纪初建筑，与宽阔的林荫大道、知名高校交相辉映，同时也以冬季严寒多雪而著称。",
+      "getting": "大多数旅客通过长春龙嘉国际机场（CGQ）抵达，该机场有国内及部分国际航线，并通过附近的高铁站与市区相连。长途列车和高铁也将长春与沈阳、哈尔滨等东北主要城市连接起来，游客可从市中心的区域铁路和汽车客运枢纽继续转乘前往其他目的地。",
+      "days": "建议安排2至4天时间，从容游览长春的历史遗迹、各类博物馆及汽车工业相关景点；若计划顺道前往周边的滑雪场或冬季景点，则需预留更多时间。"
+    }
+  },
+  "Clermont-Ferrand": {
+    "en": {
+      "blurb": "Clermont-Ferrand is the volcanic-rock heart of France's Auvergne region, built largely from dark Volvic stone and overlooked by the Chaîne des Puys chain of dormant volcanoes just to its west. It is also the historic home of the Michelin tyre company, whose headquarters and legacy still shape the city's industrial identity.",
+      "getting": "The city is served by Clermont-Ferrand Auvergne Airport (CFE), a small regional airport with a limited range of domestic and European routes. Clermont-Ferrand station connects to Paris by direct Intercités and TGV services in around 3 to 4 hours, making rail from the regional hub the most practical option for most travellers.",
+      "days": "Plan on ~2 to 3 days to take in the cathedral, old town and volcanic scenery around the city."
+    },
+    "ko": {
+      "blurb": "클레르몽페랑은 프랑스 오베르뉴 지방의 중심 도시로, 검은 화산암 볼빅석으로 지어진 건물들이 도시 곳곳에 자리하고 있으며, 서쪽으로는 휴화산들이 늘어선 셴 데 퓌 산맥이 도시를 굽어보고 있다. 또한 이곳은 타이어 제조사 미쉐린의 발상지로, 본사와 그 유산이 지금도 이 도시의 산업적 정체성을 형성하고 있다.",
+      "getting": "클레르몽페랑에는 클레르몽페랑 오베르뉴 공항(CFE)이 있지만, 국내선과 유럽 노선 몇 개만 운항하는 소규모 지방 공항이다. 클레르몽페랑 역에서는 앵테르시테(Intercités)와 테제베(TGV) 직행 열차로 약 3~4시간이면 파리까지 갈 수 있어, 대부분의 여행자에게는 이 지역 거점에서 기차를 이용하는 편이 가장 현실적인 선택이다.",
+      "days": "대성당과 구시가지, 그리고 도시 주변의 화산 경관을 둘러보려면 2~3일 정도 일정을 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "クレルモン=フェランは、フランス・オーヴェルニュ地方の中心都市で、黒々としたヴォルヴィック産の溶岩石で築かれた「火山の街」です。街のすぐ西には休火山群シェーヌ・デ・ピュイがそびえ、独特の景観を生み出しています。また、ここはタイヤメーカー、ミシュランの発祥の地としても知られ、本社の存在とその歴史は今も街の産業的な顔立ちを形づくっています。",
+      "getting": "クレルモン=フェランへの空の玄関口はクレルモン=フェラン・オーヴェルニュ空港(CFE)ですが、国内線・欧州線ともに便数が限られる小規模な地方空港です。一方、クレルモン=フェラン駅からはIntercitésやTGVの直通列車でパリまで約3〜4時間で結ばれており、ほとんどの旅行者にとってはこの鉄道ルートが最も現実的なアクセス方法と言えるでしょう。",
+      "days": "大聖堂や旧市街、街を取り囲む火山の風景を存分に楽しむなら、2〜3日程度の滞在がおすすめです。"
+    },
+    "es": {
+      "blurb": "Clermont-Ferrand es el corazón de roca volcánica de la región francesa de Auvernia, construida en gran parte con la oscura piedra de Volvic y dominada por la cadena de volcanes dormidos de la Chaîne des Puys, justo al oeste de la ciudad. Es también la cuna histórica de la empresa de neumáticos Michelin, cuya sede y legado siguen marcando la identidad industrial de la ciudad.",
+      "getting": "La ciudad cuenta con el aeropuerto de Clermont-Ferrand Auvernia (CFE), un pequeño aeropuerto regional con una oferta limitada de vuelos nacionales y europeos. La estación de Clermont-Ferrand conecta con París mediante servicios directos de Intercités y TGV en unas 3 a 4 horas, por lo que el tren desde este núcleo regional es la opción más práctica para la mayoría de los viajeros.",
+      "days": "Conviene reservar entre 2 y 3 días para disfrutar de la catedral, el casco antiguo y los paisajes volcánicos que rodean la ciudad."
+    },
+    "zh": {
+      "blurb": "克莱蒙费朗（Clermont-Ferrand）是法国奥弗涅（Auvergne）大区的火山岩之心，城内建筑多取材于黑色的沃尔维克（Volvic）石材，西侧则矗立着多姆山链（Chaîne des Puys）那一片沉睡的火山群。这里还是米其林轮胎公司的发源地，其总部及深厚底蕴至今仍塑造着这座城市的工业气质。",
+      "getting": "克莱蒙费朗奥弗涅机场（CFE）是一座规模不大的地区性机场，仅提供有限的国内及欧洲航线。克莱蒙费朗火车站有直达巴黎的城际列车（Intercités）和高铁（TGV），车程约3到4小时，对大多数旅客来说，从这一区域枢纽乘火车出行是最便捷的选择。",
+      "days": "建议安排约2到3天时间，游览大教堂、老城区以及城郊的火山地貌。"
+    }
+  },
+  "Cosquín": {
+    "en": {
+      "blurb": "Cosquín is a small town in Córdoba province, Argentina, set in the Punilla Valley at the foot of Cerro Pan de Azúcar and on the banks of the Cosquín River. It is the oldest town in this scenic valley and serves as the head town of the Punilla Department, with a mountain backdrop of the Sierras Chicas on one side and valley towns like Santa María de Punilla and Villa Carlos Paz nearby.",
+      "getting": "Most travellers fly into Córdoba's Ingeniero Aeronáutico Ambrosio Taravella Airport (COR), then continue by road: there is no direct bus from the airport, so the usual route is a transfer via Córdoba's bus terminal onto a regional Punilla Valley service, a journey of roughly 2 to 2.5 hours in total, or about an hour by car or taxi covering the ~52km to Cosquín. From Córdoba city itself, frequent intercity buses (around 1.5 to 2 hours) run directly to the Cosquín bus terminal, and the Tren de las Sierras regional rail line also serves the valley as an alternative.",
+      "days": "These guides cover roughly 9 days in Cosquín, spanning a late January festival period held nightly in the town's main plaza."
+    },
+    "ko": {
+      "blurb": "코스킨(Cosquín)은 아르헨티나 코르도바 주에 위치한 작은 마을로, 푸니야 계곡(Punilla Valley)의 세로 판 데 아수카르(Cerro Pan de Azúcar) 기슭, 코스킨 강변에 자리하고 있다. 이 아름다운 계곡에서 가장 오래된 마을인 코스킨은 푸니야 주(Punilla Department)의 중심 도시 역할을 하며, 한쪽으로는 시에라스 치카스(Sierras Chicas) 산맥이 병풍처럼 펼쳐져 있고, 주변에는 산타 마리아 데 푸니야(Santa María de Punilla)와 비야 카를로스 파스(Villa Carlos Paz) 같은 계곡 마을들이 자리하고 있다.",
+      "getting": "대부분의 여행자는 코르도바의 잉헤니에로 아에로나우티코 암브로시오 타라베야 공항(COR)으로 입국한 뒤 육로로 이동한다. 공항에서 코스킨까지 직행 버스는 없기 때문에, 보통 코르도바 버스 터미널까지 이동한 후 푸니야 계곡행 지역 버스로 환승하는 방법을 이용하며, 전체 소요 시간은 약 2~2.5시간 정도다. 자동차나 택시를 이용하면 약 52km 거리를 한 시간 정도면 갈 수 있다. 코르도바 시내에서 출발할 경우에는 코스킨 버스 터미널까지 직행하는 시외버스가 자주 운행되며 소요 시간은 약 1.5~2시간이다. 또한 지역 철도인 트렌 데 라스 시에라스(Tren de las Sierras)도 이 계곡을 운행하는 대안 교통수단으로 이용할 수 있다.",
+      "days": "이 가이드는 코스킨에서의 약 9일간의 일정을 다루며, 매년 1월 말 마을 중앙 광장에서 밤마다 열리는 축제 기간을 포함한다."
+    },
+    "ja": {
+      "blurb": "コスキンは、アルゼンチン・コルドバ州のプニージャ渓谷に位置する小さな町で、セロ・パン・デ・アスカルの麓、コスキン川のほとりに広がっている。この風光明媚な渓谷では最も古い歴史を持つ町であり、プニージャ県の県都としての役割も担っている。片側には山並みシエラス・チカスを背景に望み、近隣にはサンタ・マリア・デ・プニージャやビジャ・カルロス・パスといった渓谷の町々が点在している。",
+      "getting": "多くの旅行者は、まずコルドバのインヘニエロ・アエロナウティコ・アンブロシオ・タラベジャ空港(COR)に到着する。空港からは直行バスがないため、通常はコルドバのバスターミナルまで移動し、そこからプニージャ渓谷行きの地方バスに乗り継ぐルートとなり、所要時間は合計でおよそ2〜2.5時間。車やタクシーを利用すれば、約52kmの道のりを1時間ほどでコスキンまで行くことができる。コルドバ市内からは、コスキンのバスターミナルへ直行する都市間バスが頻発しており(所要約1.5〜2時間)、また地域鉄道のトレン・デ・ラス・シエラスもこの渓谷を結ぶ移動手段として利用できる。",
+      "days": "このガイドでは、コスキンでの滞在期間としておよそ9日間を取り上げる。これは1月下旬に町の中央広場で毎晩開催されるフェスティバルの期間に合わせたものだ。"
+    },
+    "es": {
+      "blurb": "Cosquín es un pequeño pueblo de la provincia de Córdoba, Argentina, ubicado en el Valle de Punilla, al pie del Cerro Pan de Azúcar y a orillas del río Cosquín. Es la localidad más antigua de este pintoresco valle y actúa como cabecera del Departamento Punilla, con las Sierras Chicas como telón de fondo montañoso de un lado, y localidades vecinas del valle como Santa María de Punilla y Villa Carlos Paz muy cerca.",
+      "getting": "La mayoría de los viajeros llega en avión al Aeropuerto Ingeniero Aeronáutico Ambrosio Taravella de Córdoba (COR), y desde allí continúa por tierra: no hay colectivo directo desde el aeropuerto, así que lo habitual es trasladarse primero hasta la terminal de ómnibus de Córdoba y desde ahí tomar un servicio regional hacia el Valle de Punilla, en un viaje total de entre 2 y 2,5 horas aproximadamente, o bien unos 45 minutos a una hora en auto o remís para cubrir los cerca de 52 km hasta Cosquín. Desde la ciudad de Córdoba, hay colectivos interurbanos frecuentes (entre 1,5 y 2 horas) que van directo a la terminal de ómnibus de Cosquín, y también se puede optar por el Tren de las Sierras, el ramal ferroviario regional que recorre el valle.",
+      "days": "Estas guías abarcan unos 9 días en Cosquín, durante un período festivo de fines de enero que se celebra todas las noches en la plaza principal del pueblo."
+    },
+    "zh": {
+      "blurb": "科斯金（Cosquín）是阿根廷科尔多瓦省的一座小镇，坐落于普尼拉山谷（Punilla Valley），背靠帕恩德阿苏卡尔山（Cerro Pan de Azúcar），傍科斯金河而建。作为这片风景如画的山谷中历史最悠久的城镇，科斯金同时也是普尼拉省（Punilla Department）的首府，一侧是奇卡斯山脉（Sierras Chicas）的群山作为背景，周边还分布着圣玛丽亚德普尼拉（Santa María de Punilla）、卡洛斯帕斯镇（Villa Carlos Paz）等山谷小镇。",
+      "getting": "大多数游客会先飞抵科尔多瓦的安布罗西奥·塔拉维拉机场（COR），再转陆路前往目的地：由于机场没有直达班车，通常需要先转乘至科尔多瓦市内的长途汽车站，再换乘前往普尼拉山谷的区域班车，全程大约需要2到2.5小时；如果选择乘车或打车，走大约52公里的路程前往科斯金，则大约只需1小时左右。如果是从科尔多瓦市区出发，也有班次频繁的城际巴士（车程约1.5到2小时）可以直达科斯金汽车站，此外，连接山谷各地的\"山脉列车\"（Tren de las Sierras）区域铁路线也是另一种不错的出行选择。",
+      "days": "本系列指南涵盖了科斯金大约9天的行程，时间正值一月下旬的节庆期间，届时小镇的主广场每晚都会举办庆典活动。"
+    }
+  },
+  "Gérardmer": {
+    "en": {
+      "blurb": "Gérardmer is a mountain resort town in the Vosges department of northeastern France, built around the largest natural lake in the Vosges range and nicknamed \"La Perle des Vosges\" (the Pearl of the Vosges). Set between forested hills and glacial water at an altitude of around 670 metres, it has long served as a four-season base for hiking, watersports and skiing in the Hautes-Vosges.",
+      "getting": "There is no train station or airport directly in Gérardmer: travellers typically fly into Strasbourg or Basel-Mulhouse airports or take the TGV to a regional hub such as Colmar, Épinal or Saint-Dié-des-Vosges, then continue by onward train, bus or taxi for the final leg into town. From Colmar or Épinal, the final approach into Gérardmer takes roughly an hour by road.",
+      "days": "Allow 2 to 4 days to cover the lake, old town and surrounding forest trails at a relaxed pace, with extra time if you plan to venture further into the Hautes-Vosges for hiking or skiing."
+    },
+    "ko": {
+      "blurb": "제라르메는 프랑스 북동부 보주(Vosges) 지역에 위치한 산악 휴양 도시로, 보주 산맥에서 가장 큰 천연호수를 중심으로 발달했으며 \"라 페를 데 보주(La Perle des Vosges, 보주의 진주)\"라는 애칭으로 불린다. 해발 약 670미터, 울창한 숲으로 둘러싸인 언덕과 빙하호 사이에 자리한 이곳은 오트보주(Hautes-Vosges) 지역에서 하이킹, 수상 스포츠, 스키를 즐길 수 있는 사계절 거점 도시로 오랫동안 사랑받아 왔다.",
+      "getting": "제라르메에는 기차역이나 공항이 없다. 여행자들은 보통 스트라스부르나 바젤-뮐루즈 공항으로 입국하거나, TGV를 타고 콜마르, 에피날, 생디에데보주 같은 인근 거점 도시까지 이동한 뒤, 기차나 버스, 택시로 환승해 최종 목적지인 제라르메로 들어간다. 콜마르나 에피날에서 출발할 경우, 제라르메까지 차로 약 1시간 정도 더 걸린다.",
+      "days": "호수와 구시가지, 주변 숲길을 여유롭게 둘러보려면 2~4일 정도가 적당하며, 오트보주 지역 안쪽까지 들어가 하이킹이나 스키를 즐길 계획이라면 일정을 좀 더 늘리는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ジェラルメは、フランス北東部ヴォージュ県にある山あいの保養地で、ヴォージュ山脈最大の天然湖を中心に広がり、「ヴォージュの真珠(La Perle des Vosges)」の愛称で親しまれています。標高およそ670メートルの地に位置し、森に覆われた丘と氷河期由来の湖水に囲まれたこの町は、オート=ヴォージュ地方でのハイキング、ウォータースポーツ、スキーの拠点として、一年を通して多くの旅行者を迎えてきました。",
+      "getting": "ジェラルメには鉄道駅も空港もありません。旅行者はまずストラスブールやバーゼル=ミュルーズの空港を利用するか、TGVでコルマール、エピナル、サン=ディエ=デ=ヴォージュといった拠点都市まで移動し、そこから鉄道やバス、タクシーを乗り継いで町へ向かうのが一般的です。コルマールやエピナルからは、車でおよそ1時間ほどでジェラルメに到着します。",
+      "days": "湖畔や旧市街、周辺の森の遊歩道をのんびり巡るなら2〜4日が目安です。オート=ヴォージュ地方の奥深くまでハイキングやスキーに出かける予定があれば、さらに日程に余裕を持たせるとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Gérardmer es una localidad de montaña situada en el departamento de los Vosgos, en el noreste de Francia, construida alrededor del lago natural más grande del macizo de los Vosgos y apodada \"La Perle des Vosges\" (la Perla de los Vosgos). Rodeada de colinas boscosas y aguas de origen glaciar, a unos 670 metros de altitud, lleva mucho tiempo siendo un punto de partida ideal durante todo el año para practicar senderismo, deportes acuáticos y esquí en los Altos Vosgos.",
+      "getting": "Gérardmer no cuenta con estación de tren ni aeropuerto propios: lo habitual es volar hasta los aeropuertos de Estrasburgo o Basilea-Mulhouse, o bien tomar el TGV hasta alguna estación regional como Colmar, Épinal o Saint-Dié-des-Vosges, y continuar después en tren regional, autobús o taxi para completar el trayecto hasta la localidad. Desde Colmar o Épinal, el último tramo hasta Gérardmer dura aproximadamente una hora por carretera.",
+      "days": "Conviene reservar entre 2 y 4 días para recorrer con calma el lago, el casco antiguo y los senderos del bosque circundante, añadiendo tiempo extra si se piensa explorar más a fondo los Altos Vosgos para hacer senderismo o esquiar."
+    },
+    "zh": {
+      "blurb": "热拉尔梅是法国东北部孚日省的一座山地度假小镇,依傍着孚日山脉中最大的天然湖泊而建,素有\"孚日明珠\"之美誉。小镇坐落在海拔约670米处,四周群山环抱、森林密布,湖水则源自远古冰川,长久以来一直是人们前往上孚日地区徒步、玩水上运动和滑雪的四季理想据点。",
+      "getting": "热拉尔梅本地并没有火车站或机场,游客通常先飞抵斯特拉斯堡或巴塞尔-米卢斯机场,或乘坐高铁(TGV)抵达科尔马、埃皮纳勒或圣迪耶代沃日等周边枢纽城市,再转乘火车、巴士或出租车前往小镇。从科尔马或埃皮纳勒出发,最后一段车程大约需要一小时左右才能抵达热拉尔梅。",
+      "days": "想要悠闲地游览湖区、老城以及周边的森林步道,建议安排2到4天时间；如果还计划深入上孚日地区徒步或滑雪,则需预留更多时间。"
+    }
+  },
+  "Houston": {
+    "en": {
+      "blurb": "Houston is Texas's largest city and a sprawling energy and space-industry hub on the Gulf Coast, known for NASA's Johnson Space Center, a world-class Museum District and some of the most diverse, flavour-rich food scenes in the country. Its downtown sits inland from the coast along Buffalo Bayou, a compact grid of skyscrapers, convention halls and sports venues surrounded by a vast, highway-laced metropolitan area.",
+      "getting": "Most travellers fly into George Bush Intercontinental Airport (IAH), Houston's main international gateway, roughly 20 miles north of downtown, though some domestic flights use the closer William P. Hobby Airport (HOU). From either airport, METRO bus routes such as the Downtown Direct connect to downtown, where riders can transfer onto the METRORail light rail network; there is no direct rail link from the airports themselves.",
+      "days": "Allow at least 2 to 4 days to take in downtown's sights, museums and convention-area venues, with extra time if you want to explore the wider metro area's space center and bayou parks."
+    },
+    "ko": {
+      "blurb": "휴스턴은 텍사스에서 가장 큰 도시로, 걸프 해안에 자리한 광활한 에너지·우주 산업의 중심지입니다. NASA 존슨 우주센터와 세계적 수준의 뮤지엄 디스트릭트, 그리고 미국 내에서도 손꼽히게 다채롭고 풍미 가득한 음식 문화로 유명합니다. 다운타운은 해안에서 조금 떨어진 버팔로 바이유(Buffalo Bayou)를 따라 자리하고 있으며, 고층 빌딩과 컨벤션 센터, 스포츠 경기장이 촘촘히 들어선 구역 주변으로 고속도로가 거미줄처럼 뻗은 광대한 대도시권이 펼쳐집니다.",
+      "getting": "대부분의 여행객은 휴스턴의 주요 국제 관문인 조지 부시 인터컨티넨탈 공항(IAH)을 이용하며, 다운타운에서 북쪽으로 약 20마일(32km) 떨어져 있습니다. 일부 국내선은 다운타운에서 더 가까운 윌리엄 P. 홉비 공항(HOU)을 이용하기도 합니다. 두 공항 모두에서 다운타운 다이렉트(Downtown Direct) 같은 METRO 버스 노선을 통해 다운타운으로 이동할 수 있으며, 다운타운에서는 METRORail 경전철로 환승할 수 있습니다. 다만 공항에서 바로 연결되는 철도 노선은 없습니다.",
+      "days": "다운타운의 주요 명소와 박물관, 컨벤션 지구를 둘러보려면 최소 2~4일 정도는 여유를 두는 것이 좋습니다. 우주센터나 바이유 인근 공원 등 더 넓은 광역권까지 둘러보고 싶다면 며칠 더 일정을 잡는 것을 추천합니다."
+    },
+    "ja": {
+      "blurb": "ヒューストンはテキサス州最大の都市で、メキシコ湾岸に広がるエネルギー産業と宇宙産業の一大拠点です。NASAのジョンソン宇宙センターや世界クラスのミュージアム・ディストリクト、そして全米屈指の多彩で奥深い食文化で知られています。ダウンタウンは海岸から少し内陸に入ったバッファロー・バイユー沿いに位置し、高層ビルやコンベンションホール、スポーツ施設がコンパクトに集まる一方、その周囲には高速道路が張り巡らされた広大な都市圏が広がっています。",
+      "getting": "多くの旅行者は、ダウンタウンから北へ約20マイルの場所にあるジョージ・ブッシュ・インターコンチネンタル空港(IAH)を利用します。ここがヒューストンの主要な国際ゲートウェイです。一方、国内線の一部はダウンタウンにより近いウィリアム・P・ホビー空港(HOU)を発着します。どちらの空港からも、METROバスの「ダウンタウン・ダイレクト」などの路線でダウンタウンへアクセスでき、そこからMETRORailのライトレールに乗り換えることができます。なお、空港から直接つながる鉄道路線はありません。",
+      "days": "ダウンタウンの見どころや博物館、コンベンションエリアの施設を巡るには、最低でも2〜4日は見ておきましょう。さらに広域のメトロポリタンエリアにある宇宙センターやバイユー沿いの公園まで足を延ばしたい場合は、もう少し日数を加えるのがおすすめです。"
+    },
+    "es": {
+      "blurb": "Houston es la ciudad más grande de Texas y un extenso centro de la industria energética y espacial en la Costa del Golfo, conocida por el Centro Espacial Johnson de la NASA, un Distrito de Museos de primer nivel mundial y algunas de las escenas gastronómicas más diversas y llenas de sabor del país. Su centro se ubica tierra adentro, a lo largo del Buffalo Bayou, con una cuadrícula compacta de rascacielos, salones de convenciones y recintos deportivos, rodeada por un área metropolitana vastísima surcada de autopistas.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional George Bush (IAH), la principal puerta de entrada internacional de Houston, ubicado a unas 20 millas al norte del centro, aunque algunos vuelos domésticos utilizan el más cercano Aeropuerto William P. Hobby (HOU). Desde cualquiera de los dos aeropuertos, las rutas de autobús de METRO, como la Downtown Direct, conectan con el centro de la ciudad, donde los pasajeros pueden hacer transbordo a la red de tren ligero METRORail; no existe conexión ferroviaria directa desde los aeropuertos.",
+      "days": "Se recomienda dedicar al menos de 2 a 4 días para recorrer las atracciones del centro, sus museos y los recintos de la zona de convenciones, con tiempo adicional si se desea explorar el centro espacial y los parques junto al bayou en el área metropolitana más amplia."
+    },
+    "zh": {
+      "blurb": "休斯顿是得克萨斯州最大的城市,也是墨西哥湾沿岸一个规模庞大的能源与航天产业中心,以美国宇航局(NASA)约翰逊航天中心、世界一流的博物馆区,以及全美最具多元风味的美食场景而闻名。市中心坐落在海岸内陆的布法罗河(Buffalo Bayou)沿岸,由摩天大楼、会展中心和体育场馆组成紧凑的网格区域,外围则被高速公路纵横交织的广阔都会区所环绕。",
+      "getting": "大多数旅客会飞抵乔治·布什洲际机场(IAH),这是休斯顿主要的国际门户机场,位于市中心以北约20英里处;不过也有一些国内航班使用距市区更近的威廉·P·霍比机场(HOU)。从这两座机场出发,可搭乘METRO公交路线(例如Downtown Direct直达线)前往市中心,到达后可换乘METRORail轻轨网络继续出行;两座机场均没有直达市区的轻轨线路。",
+      "days": "建议至少安排2到4天时间,游览市中心的景点、博物馆及会展区场馆;如果还想探索都会区更远处的航天中心和河畔公园,则需要预留额外时间。"
+    }
+  },
+  "Las Palmas de Gran Canaria": {
+    "en": {
+      "blurb": "Las Palmas de Gran Canaria is the capital of Gran Canaria and the largest city in the Canary Islands, a sunwashed port metropolis where Atlantic trade winds meet one of Spain's longest urban beaches. Its old quarter of Vegueta, with colonial-era streets and a historic cathedral, sits only minutes from modern high-rises, working docks and a long sweep of golden sand.",
+      "getting": "Most travellers arrive via Gran Canaria Airport (LPA), located roughly 19km south of the city along the GC-1 highway, with buses and taxis providing the main onward link into town. There is no rail service on the island, so road transport, whether bus, taxi or hire car, is the standard way in from the airport.",
+      "days": "Allow ~2-3 days to take in the old town, waterfront and beach at a relaxed pace, with extra time if you plan to use the city as a base for exploring the rest of Gran Canaria."
+    },
+    "ko": {
+      "blurb": "라스팔마스 데 그란 카나리아는 그란 카나리아의 주도이자 카나리아 제도 최대의 도시로, 대서양 무역풍이 스페인에서 손꼽히게 긴 도심 해변과 만나는 햇살 가득한 항구 도시다. 식민지 시대 거리와 유서 깊은 대성당이 자리한 구시가지 베게타는 현대적인 고층 건물과 분주한 항구, 길게 뻗은 황금빛 모래사장에서 불과 몇 분 거리에 있다.",
+      "getting": "대부분의 여행자는 시내 남쪽으로 약 19km 떨어진 GC-1 고속도로변에 위치한 그란 카나리아 공항(LPA)을 통해 도착하며, 시내로 이동할 때는 주로 버스나 택시를 이용한다. 섬에는 철도가 없기 때문에 공항에서 시내로 들어가려면 버스, 택시, 렌터카 등 도로 교통수단이 일반적인 방법이다.",
+      "days": "구시가지와 해안가, 해변을 여유롭게 둘러보려면 약 2~3일이면 충분하며, 이 도시를 그란 카나리아 섬 전체를 탐방하는 거점으로 삼을 계획이라면 추가로 시간을 더 두는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ラス・パルマス・デ・グラン・カナリアは、グラン・カナリア島の州都であり、カナリア諸島最大の都市です。大西洋の貿易風が吹き抜けるこの港町には、スペイン屈指の長さを誇る都市型ビーチが広がっています。植民地時代の面影を残す旧市街ベゲタには歴史あるカテドラルが佇み、そこからわずか数分の距離に、近代的な高層ビル群や稼働中の港湾施設、そして延々と続く黄金色の砂浜が共存しています。",
+      "getting": "多くの旅行者は、市街地から南へ約19km、GC-1号線沿いに位置するグラン・カナリア空港(LPA)を利用して到着します。空港から市内へは、バスやタクシーが主な交通手段です。島内に鉄道はないため、バス・タクシー・レンタカーといった道路交通が、空港からのアクセス手段の基本となります。",
+      "days": "旧市街や海沿い、ビーチをゆったり楽しむなら2〜3日ほど見ておくとよいでしょう。この街を拠点にグラン・カナリア島の他のエリアも巡る予定なら、さらに日数を加えることをおすすめします。"
+    },
+    "es": {
+      "blurb": "Las Palmas de Gran Canaria es la capital de Gran Canaria y la ciudad más grande de las Islas Canarias, una metrópolis portuaria bañada por el sol donde los vientos alisios del Atlántico se encuentran con una de las playas urbanas más largas de España. Su casco antiguo de Vegueta, con calles de época colonial y una catedral histórica, se encuentra a solo minutos de modernos rascacielos, muelles en activo y una extensa franja de arena dorada.",
+      "getting": "La mayoría de los viajeros llega a través del Aeropuerto de Gran Canaria (LPA), situado a unos 19 km al sur de la ciudad por la autopista GC-1, desde donde autobuses y taxis ofrecen el principal enlace hacia el centro. La isla no cuenta con servicio ferroviario, por lo que el transporte por carretera —ya sea en autobús, taxi o coche de alquiler— es la forma habitual de llegar desde el aeropuerto.",
+      "days": "Conviene reservar entre 2 y 3 días para recorrer con calma el casco antiguo, el paseo marítimo y la playa, y algo más de tiempo si se piensa usar la ciudad como base para explorar el resto de Gran Canaria."
+    },
+    "zh": {
+      "blurb": "拉斯帕尔马斯·德·大加那利亚是大加那利岛的首府,也是加那利群岛中最大的城市。这座阳光普照的港口都会,正是大西洋信风与西班牙最长的城市海滩之一交汇之地。老城维格塔区保留着殖民时期的街巷和一座历史悠久的主教座堂,距离现代高楼、繁忙码头和绵延的金色沙滩都仅有几分钟路程。",
+      "getting": "大多数游客经大加那利机场(LPA)抵达,机场沿GC-1公路位于市区以南约19公里处,主要依靠巴士和出租车前往市区。岛上没有铁路服务,因此无论是乘巴士、打车还是租车,陆路交通都是从机场进城的标准方式。",
+      "days": "建议安排2-3天时间,以轻松的节奏游览老城、海滨和沙滩;如果打算以此为据点探索大加那利岛其他地区,则需预留更多时间。"
+    }
+  },
+  "Olavarría": {
+    "en": {
+      "blurb": "Olavarría sits in the rolling, limestone-rich heart of Buenos Aires province, where quarries feed one of Argentina's largest cement industries and have earned the city the nickname \"la ciudad del cemento\". Surrounded by pampas farmland and low sierras, it blends an industrial backbone with a strong rural gaucho culture typical of the province's interior.",
+      "getting": "Olavarría has no commercial airport of its own, so most travellers fly into Buenos Aires and connect by long-distance bus (around 6 to 8 hours) to the city's bus terminal, with Bahía Blanca's airport serving as the nearest regional alternative. The city is also reachable by bus from other interior hubs such as Córdoba, Mar del Plata and Bahía Blanca.",
+      "days": "Plan on ~2 to 3 days to take in the city's cement-industry heritage, sierra scenery and rural traditions at an easy pace."
+    },
+    "ko": {
+      "blurb": "올라바리아는 부에노스아이레스 주 중심부, 완만한 구릉과 석회암이 풍부한 지대에 자리하고 있습니다. 이곳의 채석장은 아르헨티나 최대 규모의 시멘트 산업을 뒷받침하며, 그 덕분에 \"시멘트의 도시(la ciudad del cemento)\"라는 별명을 얻었습니다. 팜파스 농경지와 나지막한 시에라로 둘러싸인 올라바리아는 산업 도시로서의 면모와 주 내륙 지역 특유의 강한 가우초 전통 문화가 공존하는 곳입니다.",
+      "getting": "올라바리아에는 자체 상업 공항이 없어, 대부분의 여행자는 부에노스아이레스로 입국한 뒤 장거리 버스(약 6~8시간 소요)를 이용해 시내 버스 터미널까지 이동합니다. 가장 가까운 대체 공항으로는 바이아블랑카 공항이 있습니다. 이 외에도 코르도바, 마르델플라타, 바이아블랑카 등 내륙 주요 도시에서도 버스로 올라바리아에 갈 수 있습니다.",
+      "days": "시멘트 산업의 유산과 시에라의 풍경, 그리고 시골 전통 문화를 여유롭게 둘러보려면 2~3일 정도의 일정을 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "オラバリアは、ブエノスアイレス州内陸部に広がる、なだらかな丘陵と石灰岩資源に恵まれた地域の中心に位置しています。この地の採石場はアルゼンチン最大級のセメント産業を支えており、そのため街は「セメントの街(ラ・シウダ・デル・セメント)」という愛称で呼ばれています。周囲をパンパの農地と低い山並みに囲まれたオラバリアでは、産業都市としての顔と、同州内陸部に根付く力強いガウチョ文化とが見事に融合しています。",
+      "getting": "オラバリアには自前の商業空港がないため、多くの旅行者はブエノスアイレスに空路で入り、そこから長距離バス(所要約6~8時間)に乗り継いで市のバスターミナルへ向かいます。最寄りの地域空港としてはバイア・ブランカ空港が代替手段となります。また、コルドバやマル・デル・プラタ、バイア・ブランカなど内陸部の主要都市からもバスでアクセス可能です。",
+      "days": "セメント産業の歴史や山並みの景観、地元の農村文化をゆったり楽しむなら、滞在日数の目安は2~3日程度です。"
+    },
+    "es": {
+      "blurb": "Olavarría se asienta en el corazón ondulado y rico en piedra caliza de la provincia de Buenos Aires, donde las canteras abastecen a una de las industrias cementeras más grandes de Argentina y le han valido a la ciudad el apodo de \"la ciudad del cemento\". Rodeada de campos pampeanos y sierras bajas, combina una fuerte base industrial con una arraigada cultura rural gaucha, típica del interior bonaerense.",
+      "getting": "Olavarría no cuenta con aeropuerto comercial propio, por lo que la mayoría de los viajeros llega en avión a Buenos Aires y luego continúa en micro de larga distancia (unas 6 a 8 horas) hasta la terminal de ómnibus de la ciudad, siendo el aeropuerto de Bahía Blanca la alternativa regional más cercana. La ciudad también se puede alcanzar en micro desde otros centros del interior, como Córdoba, Mar del Plata y Bahía Blanca.",
+      "days": "Conviene destinar entre 2 y 3 días para recorrer con calma el legado de la industria cementera, el paisaje serrano y las tradiciones rurales de la ciudad."
+    },
+    "zh": {
+      "blurb": "奥拉瓦里亚坐落在布宜诺斯艾利斯省富含石灰岩的丘陵腹地，当地采石场支撑着阿根廷最大的水泥产业之一，因此这座城市也被称为\"水泥之城\"。它四周环绕着潘帕斯农田和低矮的山丘，将工业底蕴与该省内陆地区浓厚的乡村高乔文化融为一体。",
+      "getting": "奥拉瓦里亚本身没有商业机场，因此大多数旅行者会先飞往布宜诺斯艾利斯，再搭乘长途巴士（约6到8小时）前往市内的巴士总站；巴伊亚布兰卡机场则是距离最近的地区性替代选择。此外，从科尔多瓦、马德普拉塔和巴伊亚布兰卡等内陆枢纽城市也都有巴士可以抵达奥拉瓦里亚。",
+      "days": "建议安排2到3天时间，以轻松的节奏领略这座城市的水泥产业历史、山丘风光以及乡村传统风情。"
+    }
+  },
+  "Santa Clara": {
+    "en": {
+      "blurb": "Santa Clara is a Silicon Valley city in the San Francisco Bay Area, sitting just west of San Jose at the heart of California's tech corridor. It blends a historic Spanish mission core and Santa Clara University with the modern footprint of major tech campuses and Levi's Stadium, home of the San Francisco 49ers.",
+      "getting": "Most travellers fly into Norman Y. Mineta San José International Airport (SJC), the closest major airport, with San Francisco International (SFO) and Oakland International (OAK) as alternatives roughly 30 to 40 miles away. From the regional hub, VTA light rail and buses, along with Caltrain service into the Santa Clara Transit Center, provide the typical route into the city.",
+      "days": "Most visits to Santa Clara run ~1 to 2 days, enough time to cover the city's main sights and a stadium event without rushing."
+    },
+    "ko": {
+      "blurb": "산타클라라는 실리콘밸리에 자리한 샌프란시스코 베이 에어리어의 도시로, 캘리포니아 테크 산업의 중심지인 산호세 바로 서쪽에 위치해 있다. 유서 깊은 스페인 선교 지구와 산타클라라 대학교가 자아내는 전통적인 분위기와, 대형 테크 기업 캠퍼스들 그리고 샌프란시스코 포티나이너스의 홈구장인 리바이스 스타디움으로 대표되는 현대적인 모습이 공존하는 곳이다.",
+      "getting": "대부분의 여행객은 가장 가까운 주요 공항인 노먼 Y. 미네타 산호세 국제공항(SJC)을 이용하며, 약 30~40마일 떨어진 샌프란시스코 국제공항(SFO)이나 오클랜드 국제공항(OAK)도 대안이 될 수 있다. 공항에서 시내로 이동할 때는 VTA 경전철과 버스, 그리고 칼트레인을 이용해 산타클라라 트랜짓 센터까지 가는 것이 일반적인 경로다.",
+      "days": "산타클라라 여행은 보통 1~2일 정도면 충분하며, 이 정도 일정이면 도시의 주요 명소와 스타디움 이벤트까지 여유롭게 둘러볼 수 있다."
+    },
+    "ja": {
+      "blurb": "サンタクララは、サンフランシスコ・ベイエリアに位置するシリコンバレーの都市で、サンノゼのすぐ西、カリフォルニアのハイテク産業の中心地に広がっています。スペイン統治時代のミッションを起源とする歴史地区やサンタクララ大学と、名だたるハイテク企業のキャンパスやサンフランシスコ・フォーティナイナーズの本拠地であるリーバイス・スタジアムといった現代的な顔を併せ持つ街です。",
+      "getting": "多くの旅行者は、最寄りの主要空港であるノーマン・Y・ミネタ・サンノゼ国際空港(SJC)を利用します。サンフランシスコ国際空港(SFO)やオークランド国際空港(OAK)も、30〜40マイルほど離れた場所にある選択肢です。これらの空港からは、VTAライトレールやバス、そしてカルトレインを利用してサンタクララ・トランジットセンターへ向かうのが一般的なアクセス方法です。",
+      "days": "サンタクララの滞在期間は1〜2日程度が一般的で、主要な見どころとスタジアムでのイベント観戦を、慌ただしくなることなく楽しむのに十分な長さです。"
+    },
+    "es": {
+      "blurb": "Santa Clara es una ciudad de Silicon Valley ubicada en el Área de la Bahía de San Francisco, justo al oeste de San José, en pleno corazón del corredor tecnológico de California. Combina el histórico núcleo de misión española y la Universidad de Santa Clara con la huella moderna de los grandes campus tecnológicos y el Levi's Stadium, hogar de los San Francisco 49ers.",
+      "getting": "La mayoría de los viajeros llega al Aeropuerto Internacional Norman Y. Mineta de San José (SJC), el más cercano, aunque también son opciones el Aeropuerto Internacional de San Francisco (SFO) y el de Oakland (OAK), ambos a unas 30-40 millas de distancia. Desde el centro regional de transporte, el tren ligero VTA y los autobuses, junto con el servicio de Caltrain hasta el Santa Clara Transit Center, ofrecen la ruta habitual para llegar a la ciudad.",
+      "days": "La mayoría de las visitas a Santa Clara duran entre 1 y 2 días, tiempo suficiente para recorrer los principales atractivos de la ciudad y asistir a un evento en el estadio sin prisas."
+    },
+    "zh": {
+      "blurb": "圣克拉拉是旧金山湾区的一座硅谷城市,坐落于圣何塞以西,正处在加州科技走廊的核心地带。这里既保留着西班牙传教站的历史底蕴和圣克拉拉大学的校园风貌,又汇聚了众多科技巨头园区以及旧金山49人队主场——李维斯体育场——的现代气息,古今交融,科技与历史并存。",
+      "getting": "大多数游客会选择飞往离市区最近的诺曼·峰田圣何塞国际机场(SJC),此外旧金山国际机场(SFO)和奥克兰国际机场(OAK)也是不错的备选,两者距离圣克拉拉约30至40英里。从这些枢纽机场出发,乘坐VTA轻轨和公交,再搭配开往圣克拉拉交通中心的Caltrain列车,是进城的常见方式。",
+      "days": "游览圣克拉拉一般安排1到2天即可,时间足够从容地逛遍城市主要景点,再去体育场看一场赛事或演出。"
+    }
+  },
+  "Villa María": {
+    "en": {
+      "blurb": "Villa María is a city in Argentina's Córdoba Province, set on the Tercero River near the geographic heart of the country, at the crossing of National Routes 9 and 158 alongside the Córdoba-Buenos Aires highway corridor. As the head town of the General San Martín Department, it has grown into one of the province's larger urban centres while retaining the feel of a provincial railway and farming hub.",
+      "getting": "Most travellers fly into Córdoba's main international airport (COR), then continue to Villa María by bus or train, a journey of roughly ~2.5 to 4 hours depending on service and route. A smaller regional airport (VMR) lies just north of the city, but onward connections from Córdoba remain the more dependable option for most visitors.",
+      "days": "Plan on 2 to 3 days to take in the city's riverside setting, historic railway heritage and central plazas at an easy pace."
+    },
+    "ko": {
+      "blurb": "비야마리아는 아르헨티나 코르도바 주에 위치한 도시로, 테르세로 강을 끼고 국토의 지리적 중심부 가까이에 자리하고 있다. 국도 9호선과 158호선이 교차하며 코르도바-부에노스아이레스를 잇는 주요 간선도로축과도 맞닿아 있다. 헤네랄 산 마르틴 주의 주도로서 주 내에서도 손꼽히는 대도시로 성장했지만, 철도와 농업을 기반으로 발전해 온 지방 도시 특유의 정취는 여전히 살아 있다.",
+      "getting": "대부분의 여행자는 코르도바의 주요 국제공항(COR)으로 입국한 뒤, 버스나 기차를 이용해 비야마리아까지 이동한다. 소요 시간은 운행편과 경로에 따라 대략 2시간 30분에서 4시간 정도다. 도시 북쪽에는 소규모 지역 공항(VMR)이 있지만, 대다수 방문객에게는 코르도바를 경유하는 편이 여전히 더 안정적인 선택이다.",
+      "days": "강변 풍경과 유서 깊은 철도 유산, 중심가의 광장들을 여유롭게 둘러보려면 2~3일 정도를 잡는 것이 좋다."
+    },
+    "ja": {
+      "blurb": "ビジャ・マリアは、アルゼンチン・コルドバ州の都市で、国土のほぼ中央、テルセロ川のほとりに位置している。国道9号線と158号線が交わる地点にあり、コルドバとブエノスアイレスを結ぶ幹線道路の沿線にも位置する。ヘネラル・サン・マルティン郡の郡都として発展を遂げ、今では州内でも有数の都市規模を誇るが、それでいて鉄道と農業で栄えた地方都市らしい素朴な雰囲気も残している。",
+      "getting": "多くの旅行者は、まずコルドバの主要国際空港(COR)へ到着し、そこからバスや鉄道でビジャ・マリアへ向かう。所要時間は便や経路によって異なるが、おおむね2.5~4時間程度だ。市の北側には小規模な地方空港(VMR)もあるが、ほとんどの旅行者にとっては、コルドバ経由で陸路を利用する方が確実な選択肢となる。",
+      "days": "川沿いの街並みや歴史ある鉄道遺産、中心部の広場をゆったりと巡るなら、2~3日ほど見ておくとよいだろう。"
+    },
+    "es": {
+      "blurb": "Villa María es una ciudad de la provincia argentina de Córdoba, situada a orillas del río Tercero, cerca del corazón geográfico del país, en el cruce de las Rutas Nacionales 9 y 158 y sobre el corredor vial que une Córdoba con Buenos Aires. Cabecera del Departamento General San Martín, se ha convertido en uno de los centros urbanos más importantes de la provincia, sin perder por eso su carácter de ciudad ferroviaria y agrícola del interior.",
+      "getting": "La mayoría de los viajeros llega por el aeropuerto internacional de Córdoba (COR) y desde allí continúa hacia Villa María en ómnibus o en tren, un trayecto de entre 2,5 y 4 horas aproximadamente, según el servicio y la ruta elegida. Al norte de la ciudad hay un pequeño aeropuerto regional (VMR), aunque para la mayoría de los visitantes las conexiones desde Córdoba siguen siendo la opción más segura.",
+      "days": "Conviene reservar entre 2 y 3 días para disfrutar con calma del entorno junto al río, el patrimonio ferroviario de la ciudad y sus plazas céntricas."
+    },
+    "zh": {
+      "blurb": "比亚马利亚（Villa María）是阿根廷科尔多瓦省的一座城市，坐落于特尔塞罗河（Tercero River）畔，靠近全国地理中心地带，恰好处于9号和158号国道与科尔多瓦—布宜诺斯艾利斯高速公路走廊的交汇点上。作为圣马丁将军区（General San Martín Department）的首府，它已发展成为该省较大的城市中心之一，同时依然保留着一座省级铁路与农业重镇的质朴气息。",
+      "getting": "大多数旅行者会先飞抵科尔多瓦主要国际机场（COR），再转乘大巴或火车前往比亚马利亚，车程根据班次和路线不同，大约需要2.5到4小时。市区以北还有一座规模较小的支线机场（VMR），但对大多数游客而言，从科尔多瓦转乘陆路交通依然是更可靠的选择。",
+      "days": "建议安排2到3天时间，以轻松的节奏游览这座城市沿河而建的风光、悠久的铁路历史，以及市中心的各个广场。"
+    }
   }
 }

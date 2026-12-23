@@ -36,10 +36,12 @@ faq:
     a: Vieux Lyon's traboules, the funicular up to Fourvière basilica and the Roman theatres, the Les Halles de Lyon Paul Bocuse food market and a meal in a traditional bouchon all fit easily into the day before an evening at the arena.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Indigo Productions
   url: https://indigo-productions.fr/
+eventOffers:
+  url: https://www.fnacspectacles.com/event/k-pop-forever-tournee-ldlc-arena-21060591/
 ---
 
 ## Lightsticks on the tram to Décines

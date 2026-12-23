@@ -36,10 +36,12 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Kumbre
   url: https://crucetandilia.com.ar
+eventOffers:
+  url: https://crucetandilia.com.ar/inscripciones
 ---
 
 ## Running the oldest hills in Argentina

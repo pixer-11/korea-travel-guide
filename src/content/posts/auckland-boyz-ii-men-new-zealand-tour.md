@@ -43,10 +43,12 @@ faq:
   - q: How do people get home after a concert in Auckland?
     a: Many use Auckland Transport trains and buses with an AT HOP card, or walk a few blocks away from the venue before calling a rideshare to avoid the post-show queues.
 aiGenerated: true
-draft: false
+draft: true
 eventOrganizer:
   name: MG Live, Frontier Touring and Arena Touring
   url: https://www.frontiertouring.com
+heldReason: past-event
+eventVerifiedOn: '2026-12-23'
 ---
 ## Four nights of Philly harmony
 

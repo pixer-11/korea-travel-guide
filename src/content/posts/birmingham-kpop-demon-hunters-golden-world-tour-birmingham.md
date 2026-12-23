@@ -1,19 +1,16 @@
 ---
 title: 'KPop Demon Hunters Golden World Tour - Birmingham: Dates, Tickets & Venue (Birmingham)'
-description: KPop Demon Hunters Golden World Tour - Birmingham was set for 2026 at Utilita Arena Birmingham, a live concert experience built on the Netflix film.
+description: The KPop Demon Hunters Golden World Tour - Birmingham date is Saturday 16 October 2027 at Utilita Arena Birmingham, the canal-side arena next to Brindleyplace in Birmingham city centre.
 country: United Kingdom
 region: Birmingham
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2026-12-01'
-eventEndDate: '2026-12-01'
+eventStartDate: '2027-10-16'
+eventEndDate: '2027-10-16'
 eventRecurring: false
 eventVenue: Utilita Arena Birmingham
 eventOffers:
-  url: https://www.ticketmaster.co.uk/search?q=kpop
-eventPerformer:
-  name: KPop Demon Hunters
-  kind: group
+  url: https://www.ticketmaster.co.uk/kpop-demon-hunters-golden-world-tour-birmingham-16-10-2027/event/2300656DC49610E0
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Arena_from_Library_of_Birmingham_2024-07-19.jpg
@@ -27,77 +24,74 @@ gallery: []
 tags:
   - birmingham
   - event
-quickAnswer: KPop Demon Hunters Golden World Tour - Birmingham was set for 2026 at Utilita Arena Birmingham, the canal-side arena beside Brindleyplace. The show was billed as a live concert experience built on the hit Netflix animated film. Most fans reach the arena on foot from Birmingham New Street or by tram to the Library stop.
+quickAnswer: 'The KPop Demon Hunters Golden World Tour - Birmingham date is Saturday 16 October 2027 at Utilita Arena Birmingham, the canal-side arena next to Brindleyplace in Birmingham city centre. There are two performances that day: a matinee listed at 12:00/1:30pm and an evening show listed at 6:00/7:30pm. Birmingham New Street station is roughly a 15–20 minute walk away.'
 faq:
-  - q: Where is the KPop Demon Hunters Golden World Tour held in Birmingham?
-    a: The Birmingham stop was booked into Utilita Arena Birmingham on King Edward's Road. The arena sits beside the canal, opposite Brindleyplace, on the western edge of the city centre. Locals still often call it the NIA, its original name.
-  - q: When is the Birmingham show?
-    a: The Birmingham stop was set for 2026 at Utilita Arena Birmingham, as part of the Golden World Tour.
-  - q: What is the easiest way to get to Utilita Arena Birmingham?
-    a: Walk about 15–20 minutes from Birmingham New Street through Centenary Square and Brindleyplace. You can also take the West Midlands Metro tram to the Library stop and walk about 10 minutes. Five Ways station is around 15 minutes away on foot.
-  - q: What kind of show is it?
-    a: It was billed as a live concert experience inspired by the Netflix animated film KPop Demon Hunters, whose soundtrack includes "Golden", "How It's Done" and "Soda Pop". The film has a big following among families and younger fans.
-  - q: What is there to do near the arena before or after the show?
-    a: Brindleyplace, just over the footbridge, has a cluster of restaurants, and Broad Street has the bars. Gas Street Basin, The Mailbox and the Library of Birmingham's roof garden are all within about a 10-minute walk.
+  - q: When is the KPop Demon Hunters Golden World Tour in Birmingham?
+    a: The Birmingham date is Saturday 16 October 2027 at Utilita Arena Birmingham. There's a matinee listed at 12:00/1:30pm and an evening performance listed at 6:00/7:30pm.
+  - q: Where are tickets sold?
+    a: Arena shows are sold through Utilita Arena Birmingham's box office website and its authorised ticketing partners. Prices for each performance are shown there.
+  - q: How do I get to Utilita Arena Birmingham?
+    a: From Birmingham New Street it's about a 15–20 minute walk, via Broad Street or along the canal from Gas Street Basin. The Library tram stop in Centenary Square is about 10 minutes away on foot, and Five Ways station is about 15 minutes away.
+  - q: Should children go to the matinee or the evening show?
+    a: The matinee audience is mostly families, and the earlier time suits younger children. The evening show tends to draw older fans and groups of friends.
+  - q: What is there to do near the arena?
+    a: Brindleyplace is just across the canal footbridge, with restaurants and the National SEA LIFE Centre Birmingham. Gas Street Basin, the Library of Birmingham and Symphony Hall are all within a short walk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-23'
+eventVerifiedOn: '2026-12-23'
 ---
-## A cartoon girl group, brought to a real stage
+## Two shows on one Saturday
 
-The film started this tour. KPop Demon Hunters is the Netflix animated feature about HUNTR/X, a K-pop trio of Rumi, Mira and Zoey who fight demons with their voices. The Golden World Tour turned that story into a live concert experience, and its Birmingham stop was set for Utilita Arena Birmingham in 2026.
+Birmingham gets a matinee and an evening show. The KPop Demon Hunters Golden World Tour has Utilita Arena Birmingham on its schedule for Saturday 16 October 2027. The matinee is listed at 12:00/1:30pm and the evening performance at 6:00/7:30pm.
 
-The tour took its name from "Golden", the film's breakout song. The soundtrack also includes "How It's Done", "Soda Pop" and "Your Idol", the last two sung by the rival demon boy band, the Saja Boys.
+UK arena listings usually give two times like this: doors first, then the start of the show. The afternoon slot matters for this tour because a large share of the film's audience is still at primary school.
 
-## The arena on the canal
+## The film behind the tour
 
-Utilita Arena Birmingham is a big indoor bowl on King Edward's Road, on the western edge of the city centre. It opened in 1991 as the National Indoor Arena, and plenty of Brummies still call it the NIA. The NEC Group runs it, along with the city's other large venues.
+The tour is named after Netflix's animated film *KPop Demon Hunters*, made by Sony Pictures Animation. Its heroines are HUNTR/X, a K-pop trio made up of Rumi, Mira and Zoey. Their singing holds up the Honmoon, a barrier that keeps the demon king Gwi-Ma out of the human world.
 
-Inside, it works like most UK arenas:
+Their rivals are the Saja Boys, a boy band of demons in disguise. "Golden" broke out of the film to become a chart hit, with "Soda Pop" and "Your Idol" close behind. The tour takes its name from that song, and those are the tracks the audience arrives knowing.
 
-- **Standing floor** in front of the stage
-- **Tiered seating** wrapping around three sides
-- **Concourses** behind the seats with bars, food counters and merchandise stands
+## Utilita Arena Birmingham, beside the canal
 
-The back of the building faces the Birmingham Canal Navigations. A short footbridge links it to the bars and restaurants of Brindleyplace, so many people arrive along the water rather than from the road.
+The arena is on King Edwards Road. It sits on the western edge of the city centre and backs onto the Birmingham Canal Navigations main line. It opened in 1991 as the National Indoor Arena, and plenty of Brummies still call it "the NIA."
 
-## Getting to King Edward's Road
+The building is an indoor bowl with tiered seating rising on all sides of the floor. Its main frontage faces the water. A footbridge crosses the canal to Brindleyplace, so most people approaching from the city centre end up walking along a towpath of brick warehouses and moored narrowboats.
 
-Almost everyone walks the last stretch. From **Birmingham New Street** station, the route goes through Victoria Square and Centenary Square, then across Broad Street and down to the canal at Brindleyplace. It takes roughly 15–20 minutes at an unhurried pace.
+## Getting to King Edwards Road
 
-Other options:
+The arena is easy to walk to from the centre. Most attendees use one of these routes:
 
-- **West Midlands Metro tram** to the **Library** stop in Centenary Square, then about a 10-minute walk.
-- **Five Ways** station on the Cross-City line, around 15 minutes on foot.
-- **Moor Street** and **Snow Hill** stations, a longer walk but useful for Chiltern and some local services.
+- **Birmingham New Street:** about 15–20 minutes on foot, along Broad Street through Centenary Square or down to the canal at Gas Street Basin.
+- **West Midlands Metro:** trams stop at Library in Centenary Square, about 10 minutes' walk from the arena.
+- **Five Ways station:** on the Cross-City line, about 15 minutes' walk away through Ladywood.
+- **By car:** there are multi-storey car parks around the arena and Brindleyplace. Saturday traffic on Broad Street is slow, and on a two-show day it gets slower around changeover.
 
-The arena has car parks of its own. Broad Street and the roads around it slow to a crawl when a full house leaves, so drivers often take a while to get out. Trains from New Street fill up after big shows as well.
+Most families coming from outside the city arrive by train at New Street. They walk the canal route because it's flat, signposted and away from the buses.
 
-## Doors, merch lines and the walk out
+## How a double-show arena Saturday works
 
-The rhythm of an arena night here is predictable. Fans typically arrive an hour or so before doors. The merchandise stands usually have the longest queues just after doors open and again in the interval or straight after the encore. Standing-floor ticket holders tend to queue first, because the spot they end up in depends on when they get in.
+On a day like this, the matinee crowd is mostly families. There are lots of children in HUNTR/X outfits: Rumi's long purple braid, Zoey's and Mira's stage looks, and some Saja Boys jackets. The evening crowd tends to be older fans and groups of friends, though plenty of children go to that one too.
 
-A few things shape a typical night at the arena:
+A few things are true of most nights at this arena:
 
-- **Tickets** are mostly mobile at UK arenas, so a charged phone matters more than a printout.
-- **Payment** is by contactless card or phone almost everywhere in central Birmingham, the arena concourses included.
-- **Bags** go through a security search at the entrance, and UK arenas usually set size limits.
-- **Age rules** for under-16s are set by the venue and the ticket type, and they are printed with the ticket terms.
+- **Bag checks at the doors.** UK arenas limit bag sizes and search bags on entry. The arena publishes its current bag policy on its own website.
+- **Card, not cash.** Bars, food counters and merchandise stands in UK arenas are almost entirely contactless.
+- **Merch queues build at doors.** Parents with younger children usually head for the merchandise stand as soon as they're inside, before the bowl fills.
+- **Tickets.** Arena shows here are sold through Utilita Arena Birmingham's box office website and its authorised ticketing partners. That's also where prices for each performance are shown.
 
-The film has a big following among children and teenagers, and shows built around it draw plenty of families. Some fans dress as their favourite character, which suits a story about stage outfits. When an arena show ends, the canal-side exit towards Brindleyplace gets busy fast. Groups usually agree on a meeting point, such as the footbridge or Centenary Square, before the lights go up.
+The gap between the two shows means the matinee audience is heading out around the time evening ticket holders start gathering by the canal. The footbridge and the Brindleyplace side get crowded in late afternoon.
 
-## Before and after on the waterside
+## Before and after: Brindleyplace and the canals
 
-The arena sits in one of the busiest eating areas of the city centre. **Brindleyplace**, just over the footbridge, has a cluster of chain and independent restaurants around its squares. **Broad Street** has the bars and late-opening places.
+The area around the arena makes it easy to spend the whole day nearby. Across the footbridge, Brindleyplace has chain and independent restaurants around its squares. Its waterside terraces fill up on show days.
 
-Short walks from the arena:
+Places within a short walk:
 
-- **Gas Street Basin**, where narrowboats tie up among old canal warehouses, about 10 minutes along the towpath.
-- **The Mailbox**, a former Royal Mail sorting office now full of shops and restaurants, further along the same canal.
-- **Library of Birmingham**, the building wrapped in metal rings on Centenary Square, with a free roof garden.
-- **Symphony Hall** and **The ICC**, directly across the canal.
+- **National SEA LIFE Centre Birmingham:** at Brindleyplace, a natural add-on for anyone at the matinee.
+- **Gas Street Basin:** the junction of the city's canals, lined with narrowboats and canal-side pubs.
+- **Library of Birmingham:** in Centenary Square, recognisable from its metal filigree facade. It has outdoor terraces on its upper floors.
+- **Symphony Hall and the ICC:** on Broad Street, linked to Brindleyplace by the same pedestrian routes.
 
-## Making a day of Birmingham
-
-Fans travelling from further away often make a weekend of an arena show here. Hotels cluster around Broad Street, Brindleyplace and the streets near New Street, all close enough to walk back after a concert.
-
-During the day, the **Jewellery Quarter** is a 20-minute walk north. It has working workshops and the Museum of the Jewellery Quarter. **Birmingham Museum and Art Gallery** on Chamberlain Square is known for its Pre-Raphaelite collection. South of the centre, the **Balti Triangle** around Ladypool Road is where the city's own style of curry grew up, and it makes a better Birmingham dinner than a quick bite near the arena.
+Families who come for the matinee often make a day of it: the aquarium in the morning, the show in the afternoon and dinner by the water afterwards. Evening fans usually eat around Brindleyplace before the show, then walk back to New Street along Broad Street, which is well lit late at night.

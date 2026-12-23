@@ -35,10 +35,12 @@ faq:
     a: Most runners rest, then go out for a late dinner and eat the twelve grapes at midnight. Barcelona traditionally hosts a big public countdown below Montjuïc's Palau Nacional. Poblenou's Rambla is close to the finish area for a post-race drink.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Barcelona City Council (in collaboration with La Sansi / Sportlife)
   url: https://cursadenassos.barcelona
+eventOffers:
+  url: https://cursadenassos.barcelona/ca/gestio-dinscripcions/inscripcions
 ---
 
 ## The man with one nose left

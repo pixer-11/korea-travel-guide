@@ -37,10 +37,12 @@ faq:
     a: Most people take Metro Line 1 back to the centre. At midnight they gather at Puerta del Sol for the bells and eat the traditional twelve grapes.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Agrupación Deportiva San Silvestre Vallecana
   url: https://www.sansilvestrevallecana.com/
+eventOffers:
+  url: https://www.sansilvestrevallecana.com
 ---
 
 ## Ten kilometres to close the year

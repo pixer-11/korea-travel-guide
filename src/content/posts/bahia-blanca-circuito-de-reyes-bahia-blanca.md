@@ -34,7 +34,9 @@ faq:
     a: Monte Hermoso, about 100 km east, is the region's classic summer beach. Sierra de la Ventana and Parque Provincial Ernesto Tornquist, a little over 100 km north, offer hill hikes. In the city, the Museo del Puerto in Ingeniero White covers the port's history.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
+eventOffers:
+  url: https://inscripciones.bahiacorre.com.ar/V5/
 ---
 ## A race timed to the night before the Kings
 

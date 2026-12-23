@@ -41,6 +41,7 @@ heroImage:
 eventOrganizer:
   name: Ministry of Culture and Fine Arts
   url: https://mcfa.gov.kh/
+eventCheckedOn: '2026-12-23'
 ---
 
 ## The king behind the stone faces

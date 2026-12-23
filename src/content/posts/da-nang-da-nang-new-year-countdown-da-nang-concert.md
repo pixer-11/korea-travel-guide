@@ -39,7 +39,7 @@ faq:
     a: Son Tra Peninsula and the Lady Buddha at Linh Ung Pagoda are a short drive northeast. My Khe Beach is just across Dragon Bridge.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 ---
 ## Five days on the Han River
 

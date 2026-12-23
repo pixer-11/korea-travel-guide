@@ -37,10 +37,12 @@ heroImage:
     'y': 27
     top: 18
     bottom: 35
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Laserman Industries
   url: https://www.laser-man.it/
+eventOffers:
+  url: https://www.vivaticket.com/it/ticket/raffaella-carra-official-hologram-concert/320642
 ---
 
 ## A Carrà night in EUR

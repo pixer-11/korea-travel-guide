@@ -791,6 +791,12 @@
     "es": "Chandigarh",
     "zh": "昌迪加尔"
   },
+  "Changchun": {
+    "ko": "창춘",
+    "ja": "長春",
+    "es": "Changchun",
+    "zh": "长春"
+  },
   "Changhua": {
     "ko": "장화",
     "ja": "彰化",
@@ -929,6 +935,12 @@
     "es": "Clarke Quay",
     "zh": "克拉码头"
   },
+  "Clermont-Ferrand": {
+    "ko": "클레르몽페랑",
+    "ja": "クレルモン＝フェラン",
+    "es": "Clermont-Ferrand",
+    "zh": "克莱蒙费朗"
+  },
   "Colmar": {
     "ko": "콜마르",
     "ja": "コルマール",
@@ -970,6 +982,12 @@
     "ja": "コロン",
     "es": "Coron",
     "zh": "科隆"
+  },
+  "Cosquín": {
+    "ko": "코스킨",
+    "ja": "コスキン",
+    "es": "Cosquín",
+    "zh": "科斯金"
   },
   "Cotai": {
     "ko": "코타이",
@@ -1565,6 +1583,12 @@
     "es": "Gyeongju",
     "zh": "庆州"
   },
+  "Gérardmer": {
+    "ko": "제라르메",
+    "ja": "ジェラルメ",
+    "es": "Gérardmer",
+    "zh": "热拉尔梅"
+  },
   "Göreme": {
     "ko": "괴레메",
     "ja": "ギョレメ",
@@ -1696,6 +1720,12 @@
     "ja": "ホノルル",
     "es": "Honolulu",
     "zh": "檀香山"
+  },
+  "Houston": {
+    "ko": "휴스턴",
+    "ja": "ヒューストン",
+    "es": "Houston",
+    "zh": "休斯顿"
   },
   "Hsinchu": {
     "ko": "신주",
@@ -2284,6 +2314,12 @@
     "ja": "ランタオ島",
     "es": "Isla de Lantau",
     "zh": "大屿山"
+  },
+  "Las Palmas de Gran Canaria": {
+    "ko": "라스팔마스데그란카나리아",
+    "ja": "ラス・パルマス・デ・グラン・カナリア",
+    "es": "Las Palmas de Gran Canaria",
+    "zh": "拉斯帕尔马斯"
   },
   "Las Vegas": {
     "ko": "라스베이거스",
@@ -3071,6 +3107,12 @@
     "es": "Okinawa",
     "zh": "冲绳"
   },
+  "Olavarría": {
+    "ko": "올라바리아",
+    "ja": "オラバリア",
+    "es": "Olavarría",
+    "zh": "奥拉瓦里亚"
+  },
   "Olgii": {
     "ko": "울기",
     "ja": "ウルギー",
@@ -3664,6 +3706,12 @@
     "ja": "サン・バイ・デ・リョブレガート",
     "es": "Sant Boi de Llobregat",
     "zh": "略布雷加特河畔圣博伊"
+  },
+  "Santa Clara": {
+    "ko": "산타클라라",
+    "ja": "サンタクララ",
+    "es": "Santa Clara",
+    "zh": "圣克拉拉"
   },
   "Santa Margherita Ligure": {
     "ko": "산타 마르게리타 리구레",
@@ -4492,6 +4540,12 @@
     "ja": "ビガン",
     "es": "Vigan",
     "zh": "维甘"
+  },
+  "Villa María": {
+    "ko": "비야마리아",
+    "ja": "ビジャ・マリア",
+    "es": "Villa María",
+    "zh": "比利亚玛丽亚"
   },
   "Vinicunca": {
     "ko": "비니쿤카",

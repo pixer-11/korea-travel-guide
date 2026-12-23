@@ -34,10 +34,12 @@ faq:
   - q: What kind of shows are on the programme?
     a: Around 50 avant-garde productions in theatre, dance, music, visual art and film, many of them new commissions or French premieres. The festival often builds part of its season around a Portrait, a series of works by one artist.
 aiGenerated: true
-draft: false
+draft: true
 eventOrganizer:
   name: Festival d'Automne à Paris
   url: https://www.festival-automne.com
+heldReason: past-event
+eventVerifiedOn: '2026-12-23'
 ---
 
 ## A season instead of a weekend

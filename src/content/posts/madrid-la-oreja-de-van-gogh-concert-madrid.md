@@ -46,10 +46,12 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Get In Producciones
   url: https://www.getin.es
+eventOffers:
+  url: https://www.movistararena.es/en/programacion/evento/la-oreja-de-van-gogh-tantas-cosas-que-contar-tour-2026/30-12-2026/20:30/informacion
 ---
 
 ## Twenty-odd years of choruses, one night before New Year
