@@ -13,6 +13,14 @@ eventVenue: Dubai Opera
 eventOffers:
   url: https://www.dubaiopera.com/en/events/ballet/swan-lake-on-ice
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/5/53/Dubai_Souk_Al_Bahar.jpg'
+  credit: 'Photo: Raiberg / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Dubai_Souk_Al_Bahar.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - dubai

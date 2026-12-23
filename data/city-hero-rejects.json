@@ -442,5 +442,33 @@
  "Rotorua\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Rotorua_Skyline_-_Fairy_Springs%2C_Rotorua_New_Zealand_%2825727788947%29.jpg/3840px-Rotorua_Skyline_-_Fairy_Springs%2C_Rotorua_New_Zealand_%2825727788947%29.jpg": {
   "reason": "Visible watermark/credit overlaid on photo",
   "at": "2026-12-21T19:40:05.117Z"
+ },
+ "cover:Houston\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Hidalgo_Park_Quiosco_in_Houston.jpg/1280px-Hidalgo_Park_Quiosco_in_Houston.jpg": {
+  "reason": "Generic park gazebo, not identifiable as Houston landmark",
+  "at": "2026-12-23T21:35:30.014Z"
+ },
+ "Almaty\u0001https://upload.wikimedia.org/wikipedia/commons/8/86/Almaty_Circus%2C_2002_New_Year%27s.jpg": {
+  "reason": "Circus performer with dog, not a city view",
+  "at": "2026-12-23T21:36:50.025Z"
+ },
+ "Berlin\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Bahnhof_Berlin_Alexanderplatz_November_2013.jpg/3840px-Bahnhof_Berlin_Alexanderplatz_November_2013.jpg": {
+  "reason": "Interior train station view, excluded subject type",
+  "at": "2026-12-23T21:37:13.144Z"
+ },
+ "Dubai\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Cityscape_of_Dubai_Creek.jpg/3840px-Cityscape_of_Dubai_Creek.jpg": {
+  "reason": "Not Dubai; appears to be Baghdad/Tigris river skyline",
+  "at": "2026-12-23T21:37:39.041Z"
+ },
+ "Seoul\u0001https://upload.wikimedia.org/wikipedia/commons/a/ad/Seoul_View_2017.jpg": {
+  "reason": "Visible watermark/credit overlay on photo",
+  "at": "2026-12-23T21:37:59.827Z"
+ },
+ "Tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/VAZ-2102_at_Chilonzor-6_square._Tashkent%2C_Uzbekistan.jpg/3840px-VAZ-2102_at_Chilonzor-6_square._Tashkent%2C_Uzbekistan.jpg": {
+  "reason": "Main subject is a parked vehicle, not cityscape",
+  "at": "2026-12-23T21:38:13.181Z"
+ },
+ "Tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/8/8d/Tashkent_Square_trams.jpg": {
+  "reason": "Historical archival photo, not present-day view",
+  "at": "2026-12-23T21:38:14.358Z"
  }
 }

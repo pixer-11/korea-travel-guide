@@ -13,6 +13,14 @@ eventVenue: Anfiteatro Municipal Centenario
 eventOffers:
   url: https://feverup.com/m/868870
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/2011.10.19.134419_Avenida_Buenos_Aires_Villa_Mar%C3%ADa_Argentina.jpg/1280px-2011.10.19.134419_Avenida_Buenos_Aires_Villa_Mar%C3%ADa_Argentina.jpg'
+  credit: 'Photo: Hermann Luyken (CC0)'
+  license: wikimedia
+  source: 'File:2011.10.19.134419 Avenida Buenos Aires Villa María Argentina.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - villa maría

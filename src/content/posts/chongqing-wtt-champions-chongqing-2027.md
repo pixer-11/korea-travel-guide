@@ -13,6 +13,14 @@ eventVenue: Bloomage Biotech Biohyalux ECM Arena
 eventOffers:
   url: https://www.koobit.com/wtt-champions-chongqing-e39091
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chongqing_Skyline_At_Night.png/3840px-Chongqing_Skyline_At_Night.png'
+  credit: 'Photo: Maple Doctor / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Chongqing_Skyline_At_Night.png'
+  focus:
+    x: 35
+    y: 45
 gallery: []
 tags:
   - chongqing

@@ -16,7 +16,6 @@ eventOrganizer:
 eventOffers:
   url: https://www.prixdameriqueraces.com/billetterie-tous-les-billets/
 eventFactsAsked: true
-gallery: []
 tags:
   - paris
   - event
@@ -34,6 +33,14 @@ faq:
     a: The Château de Vincennes and the Parc Floral are both in the Bois de Vincennes, close to the track. Visitors often see one of them on race-day morning.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Prix_d%27Am%C3%A9rique_2014_001.jpg/3840px-Prix_d%27Am%C3%A9rique_2014_001.jpg
+  credit: 'Photo: Lars Jakobsson / Kanal 75 / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Prix_d%27Am%C3%A9rique_2014_001.jpg
+  focus:
+    x: 55
+    'y': 55
 ---
 
 ## Three days, one Sunday race

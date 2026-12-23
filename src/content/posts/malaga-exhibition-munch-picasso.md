@@ -13,7 +13,6 @@ eventVenue: Museo Picasso Málaga (Palacio de Buenavista)
 eventOffers:
   url: https://www.museopicassomalaga.org/exposiciones/munch-picasso
 eventFactsAsked: true
-gallery: []
 tags:
   - malaga
   - event
@@ -31,6 +30,14 @@ faq:
     a: Picasso's birthplace (Museo Casa Natal) on Plaza de la Merced, Málaga Cathedral, the Roman Theatre and the Alcazaba are all within a few minutes' walk.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg/3840px-Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg
+  credit: 'Photo: Armineaghayan / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## Two painters, one Andalusian palace

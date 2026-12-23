@@ -19,7 +19,6 @@ eventPerformer:
   name: ATEEZ
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - tokyo
   - event
@@ -37,6 +36,16 @@ faq:
     a: Yoyogi Park, Meiji Jingu shrine, Takeshita Street and Omotesando are all within walking distance. Shibuya's shopping and food streets are just downhill.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/240803-ateez-nyc-9.jpg/3840px-240803-ateez-nyc-9.jpg
+  credit: 'Photo: pinkllamanade / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:240803-ateez-nyc-9.jpg
+  focus:
+    x: 52
+    'y': 50
+    top: 46
+    bottom: 54
 ---
 
 ## Two nights under Tange's roof

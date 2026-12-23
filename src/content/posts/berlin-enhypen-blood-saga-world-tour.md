@@ -16,6 +16,14 @@ eventPerformer:
   name: ENHYPEN
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/9/9e/Berlin_Alexanderplatz_BW_4.jpg'
+  credit: 'Photo: Berthold Werner / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Berlin_Alexanderplatz_BW_4.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - berlin

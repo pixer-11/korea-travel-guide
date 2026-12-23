@@ -13,6 +13,14 @@ eventVenue: Fira Barcelona Gran Via
 eventOffers:
   url: https://www.icegaming.com/ticket-type
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Fira_de_Barcelona_%28Gran_Via%29.jpg/3840px-Fira_de_Barcelona_%28Gran_Via%29.jpg'
+  credit: 'Photo: Kent Wang / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Fira_de_Barcelona_(Gran_Via).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - barcelona

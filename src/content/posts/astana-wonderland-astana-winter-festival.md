@@ -14,7 +14,6 @@ eventOrganizer:
   name: Astana City Administration, Department of Culture of the city Astana
   url: https://madeniet-sport-astana.kz
 eventFactsAsked: true
-gallery: []
 tags:
   - astana
   - event
@@ -32,6 +31,16 @@ faq:
     a: Khan Shatyr shopping centre is up Turan Avenue and is a good place to warm up. Bayterek tower and Nurzhol Boulevard are a short taxi ride away along the Left Bank's central axis.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg/3840px-Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg
+  credit: 'Photo: Alice Široká, Alice Stejskalová, Daniel Hilský, Natálie / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg
+  focus:
+    x: 80
+    'y': 15
+    top: 7
+    bottom: 23
 ---
 
 ## An ice rink under a stadium wall

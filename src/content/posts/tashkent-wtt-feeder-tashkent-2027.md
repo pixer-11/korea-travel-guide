@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.worldtabletennis.com/eventInfo?eventId=3615
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Tashkent_City_from_Hotel_Shodlik_Palace_%28cropped%29.jpg/3840px-Tashkent_City_from_Hotel_Shodlik_Palace_%28cropped%29.jpg'
+  credit: 'Photo: Carl Ha / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Tashkent_City_from_Hotel_Shodlik_Palace_(cropped).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - tashkent

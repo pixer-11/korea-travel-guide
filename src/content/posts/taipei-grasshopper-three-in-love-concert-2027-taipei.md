@@ -16,6 +16,14 @@ eventPerformer:
   name: Grasshopper (草蜢)
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Nangang%2C_Taipei_Skyline_20250928.jpg/3840px-Nangang%2C_Taipei_Skyline_20250928.jpg'
+  credit: 'Photo: brian25_tw / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Nangang,_Taipei_Skyline_20250928.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - taipei

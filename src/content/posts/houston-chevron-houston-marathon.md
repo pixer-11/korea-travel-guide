@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.chevronhoustonmarathon.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Farnsworth_%26_Chambers_Building_Houston_NASA_HQ.jpg/1280px-Farnsworth_%26_Chambers_Building_Houston_NASA_HQ.jpg'
+  credit: 'Photo: Ed Uthman, Houston, Texas, USA (CC BY 3.0)'
+  license: wikimedia
+  source: 'File:Farnsworth & Chambers Building Houston NASA HQ.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - houston

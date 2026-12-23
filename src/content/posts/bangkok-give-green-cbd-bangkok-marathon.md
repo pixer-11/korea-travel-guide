@@ -13,6 +13,14 @@ eventVenue: The Empire, Sathorn
 eventOffers:
   url: https://www.runclubbangkok.com/en/events/manual-givegreencbdbangkokmarathon2027
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/4/46/Grand_Palace%2C_Bangkok_4.jpg'
+  credit: 'Photo: Slyronit / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Grand_Palace,_Bangkok_4.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - bangkok

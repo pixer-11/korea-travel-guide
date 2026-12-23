@@ -16,7 +16,6 @@ eventPerformer:
   name: Stray Kids
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - santa clara
   - event
@@ -34,6 +33,16 @@ faq:
     a: Hotels line Tasman Drive and Great America Parkway near the stadium. For food, fans usually take the light rail to Castro Street in Mountain View or to downtown San Jose.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/2/21/190424_Stray_Kids_The_Fact_Music_Awards_%28derived%29.jpg
+  credit: 'Photo: 뉴스인스타 (News In Star) / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:190424_Stray_Kids_The_Fact_Music_Awards_(derived).jpg
+  focus:
+    x: 52
+    'y': 18
+    top: 10
+    bottom: 25
 ---
 
 ## Eight members, one open-air bowl

@@ -13,6 +13,14 @@ eventVenue: Gukchae-bosang Campaign (National Debt Redemption Movement) Memorial
 eventOffers:
   url: https://daegumarathon.daegu.go.kr/korAply/index.do
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/b4/Daegu_jungu_Gwaneumsa.jpg'
+  credit: 'Photo: 책읽는달팽 / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Daegu_jungu_Gwaneumsa.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - daegu

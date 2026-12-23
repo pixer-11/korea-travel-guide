@@ -13,6 +13,14 @@ eventOrganizer:
   name: Badminton Confederation of Africa
   url: https://badmintonafrica.com
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Cairo_skyline_at_sunrise_%2814794897072%29.jpg/3840px-Cairo_skyline_at_sunrise_%2814794897072%29.jpg'
+  credit: 'Photo: Jorge Láscar from Melbourne, Australia / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Cairo_skyline_at_sunrise_(14794897072).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - cairo

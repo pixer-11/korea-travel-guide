@@ -16,6 +16,14 @@ eventPerformer:
   name: ENHYPEN
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Abu_Dhabi_skyline_-_corniche_2.jpg/3840px-Abu_Dhabi_skyline_-_corniche_2.jpg'
+  credit: 'Photo: Sabithnav / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Abu_Dhabi_skyline_-_corniche_2.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - abu dhabi

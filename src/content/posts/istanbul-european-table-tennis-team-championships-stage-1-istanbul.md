@@ -14,7 +14,6 @@ eventOrganizer:
   name: ETTU
   url: https://www.ettu.org/
 eventFactsAsked: true
-gallery: []
 tags:
   - istanbul
   - event
@@ -32,6 +31,14 @@ faq:
     a: It is usually cold and often wet, with occasional snow. A waterproof layer is the norm for getting to and from the venue.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Table_Tennis_European_Championships_2012_Herning.jpg
+  credit: 'Photo: Kristian Strobech / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Table_Tennis_European_Championships_2012_Herning.jpg
+  focus:
+    x: 60
+    'y': 25
 ---
 
 ## Five days, twelve places in Porto

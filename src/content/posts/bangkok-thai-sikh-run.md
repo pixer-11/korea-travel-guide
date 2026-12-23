@@ -13,6 +13,14 @@ eventVenue: The Old Siam Plaza, Burapha Road
 eventOffers:
   url: https://www.runlah.com/en/tsr2027/register
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/b/b8/Temple_of_the_Emerald_Buddha%2C_Grand_Palace%2C_Bangkok_5.jpg'
+  credit: 'Photo: Slyronit / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha,_Grand_Palace,_Bangkok_5.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - bangkok

@@ -14,6 +14,14 @@ eventOrganizer:
   name: FISU (International University Sports Federation)
   url: https://www.fisu.net/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Site_of_the_Office_of_Jilin_Changchun_Circuit_Intendant_%2820230725114108%29.jpg/1280px-Site_of_the_Office_of_Jilin_Changchun_Circuit_Intendant_%2820230725114108%29.jpg'
+  credit: 'Photo: N509FZ (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'File:Site of the Office of Jilin Changchun Circuit Intendant (20230725114108).jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - changchun

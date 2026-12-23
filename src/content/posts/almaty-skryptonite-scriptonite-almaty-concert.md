@@ -16,6 +16,14 @@ eventPerformer:
   name: Skryptonite
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/8/87/Cityscape_of_Almaty.jpg'
+  credit: 'Photo: Factchecker2k / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Cityscape_of_Almaty.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - almaty

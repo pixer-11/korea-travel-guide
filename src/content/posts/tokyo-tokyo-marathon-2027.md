@@ -13,7 +13,6 @@ eventVenue: Tokyo Metropolitan Government Building (start), Tokyo Station area (
 eventOffers:
   url: https://www.marathon.tokyo/en/participants/
 eventFactsAsked: true
-gallery: []
 tags:
   - tokyo
   - event
@@ -31,6 +30,16 @@ faq:
     a: Asakusa near Kaminarimon and the Ginza boulevard draw the biggest crowds. Many spectators watch at one point, such as Kanda or Nihonbashi, and then take the subway to see their runner again further along. Spectators cross the course only at marked crossing points.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Tokyo_Marathon_2019_Runner_%2847211782452%29_%28cropped%29.jpg
+  credit: 'Photo: nakashi from Chofu, Tokyo, JAPAN / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Tokyo_Marathon_2019_Runner_(47211782452)_(cropped).jpg
+  focus:
+    x: 85
+    'y': 20
+    top: 15
+    bottom: 25
 ---
 
 Two grey granite towers rise over Shinjuku's west side, and on race morning the avenue beneath them fills with runners. The Tokyo Metropolitan Government Building, known locally as Tochō, is where the Tokyo Marathon starts. Kenzo Tange designed it, and its twin-spired silhouette is the backdrop to every start-line photo.

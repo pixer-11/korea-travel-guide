@@ -13,6 +13,14 @@ eventVenue: Alfredo Kraus Auditorium
 eventOffers:
   url: https://auditorioalfredokraus.es/ciclos/festival-internacional-de-musica-de-canarias
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Auditorio_alfredo_kraus_las_palmas_de_gran_canaria.jpg'
+  credit: 'Photo: Pepelopex / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Auditorio_alfredo_kraus_las_palmas_de_gran_canaria.jpg'
+  focus:
+    x: 35
+    y: 40
 gallery: []
 tags:
   - las palmas de gran canaria

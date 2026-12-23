@@ -11,6 +11,14 @@ eventVerifiedOn: '2026-12-23'
 eventRecurring: true
 eventVenue: Track & Field complex QAZAQSTAN
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Astana-2021-10_-_41.jpg/3840px-Astana-2021-10_-_41.jpg'
+  credit: 'Photo: Vyacheslav Bukharov / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Astana-2021-10_-_41.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - astana

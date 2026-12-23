@@ -4468,7 +4468,17 @@
   "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/Doma_2.jpg": 1956,
   "perth-bruno-mars-perth\u0001https://upload.wikimedia.org/wikipedia/commons/6/6c/Bruno_Mars_performs_APT_at_SoFi_Stadium_02.png": 2160,
   "shanghai-st-vincent-shanghai-concert\u0001https://upload.wikimedia.org/wikipedia/commons/e/e6/Flickr_-_moses_namkung_-_St._Vincent_1.jpg": 2848,
-  "wanaka-summer-concert-tour-seal-bastille-nz\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Seal_%28Z%C3%A9nith-2012%29-1.JPG/3840px-Seal_%28Z%C3%A9nith-2012%29-1.JPG": 3840
+  "wanaka-summer-concert-tour-seal-bastille-nz\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Seal_%28Z%C3%A9nith-2012%29-1.JPG/3840px-Seal_%28Z%C3%A9nith-2012%29-1.JPG": 3840,
+  "astana-wonderland-astana-winter-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg/3840px-Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg": 3840,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
+  "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Levitation_Room_at_Urban_Lounge_2026.jpg/3840px-Levitation_Room_at_Urban_Lounge_2026.jpg": 3840,
+  "malaga-exhibition-munch-picasso\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg/3840px-Bronze_Age_of_Benik_Petrosyan_retrospective_exhibition.jpg": 3840,
+  "paris-prix-d-amerique-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Prix_d%27Am%C3%A9rique_2014_001.jpg/3840px-Prix_d%27Am%C3%A9rique_2014_001.jpg": 3840,
+  "istanbul-european-table-tennis-team-championships-stage-1-istanbul\u0001https://upload.wikimedia.org/wikipedia/commons/e/ee/Table_Tennis_European_Championships_2012_Herning.jpg": 3264,
+  "santa-clara-stray-kids-world-tour-run-it-santa-clara\u0001https://upload.wikimedia.org/wikipedia/commons/2/21/190424_Stray_Kids_The_Fact_Music_Awards_%28derived%29.jpg": 3840,
+  "london-six-nations-rugby-england-vs-france\u0001https://upload.wikimedia.org/wikipedia/commons/9/9f/Italy_vs_Wales_Six_Nations_rugby.jpg": 3072,
+  "tokyo-ateez-world-tour-zero-to-all\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/240803-ateez-nyc-9.jpg/3840px-240803-ateez-nyc-9.jpg": 3840,
+  "tokyo-tokyo-marathon-2027\u0001https://upload.wikimedia.org/wikipedia/commons/8/8e/Tokyo_Marathon_2019_Runner_%2847211782452%29_%28cropped%29.jpg": 3759
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4737,8 +4747,8 @@
   },
   "istanbul-araf": {
    "width": 1080,
-   "attempts": 9,
-   "nextTry": "2026-12-23",
+   "attempts": 10,
+   "nextTry": "2026-12-30",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -5020,5 +5030,5 @@
    "flaggedAt": "2026-12-13"
   }
  },
- "updated": "2026-12-23T21:27:52.858Z"
+ "updated": "2026-12-23T21:35:04.065Z"
 }

@@ -15,6 +15,14 @@ eventOrganizer:
 eventOffers:
   url: https://swallowdontspitwine.com/product/adventure-division/georgia/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/a/a4/232_Gudauri_mineral_spring_%281541503792%29.jpg'
+  credit: 'Photo: DAVID HOLT from London, England / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:232_Gudauri_mineral_spring_(1541503792).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - gudauri

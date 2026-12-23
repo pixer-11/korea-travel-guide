@@ -15,6 +15,14 @@ eventOffers:
   free: true
   currency: SGD
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Share_the_Hope_fa%C3%A7ade_show%2C_National_Gallery_Singapore_-_20151127-08.jpg/3840px-Share_the_Hope_fa%C3%A7ade_show%2C_National_Gallery_Singapore_-_20151127-08.jpg'
+  credit: 'Photo: Jacklee. / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Share_the_Hope_fa%C3%A7ade_show,_National_Gallery_Singapore_-_20151127-08.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - singapore

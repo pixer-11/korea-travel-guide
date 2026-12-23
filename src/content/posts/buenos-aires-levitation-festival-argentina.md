@@ -13,7 +13,6 @@ eventVenue: Ciudad Cultural Konex
 eventOffers:
   url: https://venti.live/evento/levitation-festarg-2027
 eventFactsAsked: true
-gallery: []
 tags:
   - buenos aires
   - event
@@ -31,6 +30,16 @@ faq:
     a: 'It is midsummer: hot, often humid, with warm evenings and the chance of sudden storms. That matters at Konex because its main patio is open-air.'
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Levitation_Room_at_Urban_Lounge_2026.jpg/3840px-Levitation_Room_at_Urban_Lounge_2026.jpg
+  credit: 'Photo: SpookyKabooky / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Levitation_Room_at_Urban_Lounge_2026.jpg
+  focus:
+    x: 62
+    'y': 37
+    top: 32
+    bottom: 41
 ---
 
 ## Austin's psych festival lands in Abasto

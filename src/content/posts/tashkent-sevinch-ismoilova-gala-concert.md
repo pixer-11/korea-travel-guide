@@ -16,6 +16,14 @@ eventPerformer:
   name: Sevinch Ismoilova
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Square_with_fountain_in_Tashkent.jpg/3840px-Square_with_fountain_in_Tashkent.jpg'
+  credit: 'Photo: Adam Harangozó / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Square_with_fountain_in_Tashkent.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - tashkent

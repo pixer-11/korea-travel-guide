@@ -17,6 +17,14 @@ eventOffers:
   free: true
   currency: KRW
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/36/Seoul_City_Montage.png'
+  credit: 'Photo: Pixabay: @heecheol890102; Pixabay: @USAGI_POST; Pixabay: / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Seoul_City_Montage.png'
+  focus:
+    x: 50
+    y: 35
 gallery: []
 tags:
   - seoul

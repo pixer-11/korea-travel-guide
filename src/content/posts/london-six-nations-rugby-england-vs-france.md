@@ -17,14 +17,15 @@ eventOffers:
   url: https://www.eticketing.co.uk/rfu
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/e/ed/07-01_France-Angleterre_02-03-2002.jpg
-  credit: 'Photo: Lazz06 / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Italy_vs_Wales_Six_Nations_rugby.jpg
+  credit: 'Photo: ezioman / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:07-01_France-Angleterre_02-03-2002.jpg
+  source: https://commons.wikimedia.org/wiki/File:Italy_vs_Wales_Six_Nations_rugby.jpg
   focus:
-    x: 50
-    'y': 45
-gallery: []
+    x: 38
+    'y': 36
+    top: 32
+    bottom: 40
 tags:
   - london
   - event
@@ -41,8 +42,6 @@ faq:
   - q: What is there to do nearby on matchday?
     a: Fans gather in the pubs on Church Street and London Road in Twickenham, or around Richmond Green. The car parks host car-boot picnics, and the World Rugby Museum is inside the stadium.
 aiGenerated: true
-draft: true
-heldReason: wrong-venue-photo
 ---
 
 ## Le Crunch on Valentine's Day

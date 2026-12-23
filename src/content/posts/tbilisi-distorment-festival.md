@@ -13,6 +13,14 @@ eventVenue: Junkyard
 eventOffers:
   url: https://biletebi.ge/en/concerts
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/5/50/Old_Tbilisi_skyline.jpg'
+  credit: 'Photo: Ishai Parasol / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Old_Tbilisi_skyline.jpg'
+  focus:
+    x: 45
+    y: 35
 gallery: []
 tags:
   - tbilisi
