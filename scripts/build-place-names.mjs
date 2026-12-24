@@ -14,7 +14,7 @@ import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cos
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { splitFrontmatter } from './lib/frontmatter-edit.mjs';
+import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 import { wrongScript } from './lib/place-name-script.mjs';
 import { fileURLToPath } from 'node:url';
 
@@ -70,9 +70,11 @@ for (const c of JSON.parse(await readFile(COUNTRIES, 'utf8')).countries) {
   for (const r of c.regions ?? []) if (r) names.add(r);
 }
 for (const f of (await readdir(POSTS)).filter((x) => x.endsWith('.md'))) {
-  const { fm } = splitFrontmatter(await readFile(join(POSTS, f), 'utf8'));
+  // Read as YAML, not by a pattern that stopped at the first apostrophe: it asked for
+  // the name of "Val d" and "Xi", and Val d'Isère stayed English (2026-12-25).
+  const fm = readFrontmatter(await readFile(join(POSTS, f), 'utf8'));
   for (const key of ['country', 'region']) {
-    const v = new RegExp(`(?:^|\\n)${key}:\\s*['"]?([^'"\\n]+)`).exec(fm)?.[1]?.trim();
+    const v = String(fm?.[key] ?? '').trim();
     if (v && !v.includes('/')) names.add(v);
   }
 }

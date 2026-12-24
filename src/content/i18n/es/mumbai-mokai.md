@@ -2,12 +2,12 @@
 lang: es
 slug: mumbai-mokai
 srcHash: 'f9baa6169d43'
-title: 'Mokai: guía de viaje de Mumbai'
-description: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Mumbai, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India.
-quickAnswer: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Mumbai, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India. Se ha convertido en una de las aperturas más fotografiadas de la ciudad, así que las mañanas entre semana o las primeras horas de la tarde son el mejor momento para visitarlo con más tranquilidad. Al tratarse de una apertura reciente, conviene llamar antes o consultar sus redes sociales para confirmar el horario actual y si hace falta reservar mesa.
+title: 'Mokai: guía de viaje de Bombay'
+description: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Bombay, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India.
+quickAnswer: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Bombay, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India. Se ha convertido en una de las aperturas más fotografiadas de la ciudad, así que las mañanas entre semana o las primeras horas de la tarde son el mejor momento para visitarlo con más tranquilidad. Al tratarse de una apertura reciente, conviene llamar antes o consultar sus redes sociales para confirmar el horario actual y si hace falta reservar mesa.
 faq:
   - q: ¿Dónde está exactamente Mokai?
-    a: Mokai se encuentra en Pali Hill, Mumbai, un barrio con mucha conciencia de diseño cerca de Bandra West, conocido por sus cafeterías de autor y sus tiendas conceptuales.
+    a: Mokai se encuentra en Pali Hill, Bombay, un barrio con mucha conciencia de diseño cerca de Bandra West, conocido por sus cafeterías de autor y sus tiendas conceptuales.
   - q: ¿Por qué es conocido Mokai?
     a: Destaca por una instalación de origami con forma de ola de casi tres metros que cuelga sobre la zona de mesas, y por el primer bar de matcha flotante de India, una combinación de cafetería y arte de estilo galería.
   - q: ¿Hace falta reservar?
@@ -26,7 +26,7 @@ Nada más entrar, la sala se anuncia con una ola de origami de casi tres metros,
 
 El otro motivo por el que Mokai está dando de qué hablar es su bar de matcha, descrito como el primero de su tipo en India con un diseño "flotante". En lugar de una barra convencional, la estructura parece suspendida en el aire, lo que convierte el ritual de batir el matcha en algo más cercano a una performance que a la simple preparación de una bebida.
 
-Los bares de matcha se han convertido en un género propio en ciudades como Tokio o Seúl, y Mokai importa esa idea dándole un giro escultórico muy propio de Instagram, pensado para Mumbai. La barra en sí promete ser tan atractiva como lo que termine sirviéndose en la taza.
+Los bares de matcha se han convertido en un género propio en ciudades como Tokio o Seúl, y Mokai importa esa idea dándole un giro escultórico muy propio de Instagram, pensado para Bombay. La barra en sí promete ser tan atractiva como lo que termine sirviéndose en la taza.
 
 ## El concepto detrás del local
 
@@ -36,7 +36,7 @@ No se trata de una cafetería con algo de arte en las paredes: está concebida b
 
 ## Cómo encontrarlo en Pali Hill
 
-Pali Hill es uno de los barrios de Mumbai con más sensibilidad por el diseño, encajado entre las calles comerciales de Bandra West y las calles más antiguas de bungalows que le dan a la zona su carácter más tranquilo y frondoso. Mokai encaja a la perfección en esa tendencia de aperturas de autor que convierten el propio espacio en la atracción principal.
+Pali Hill es uno de los barrios de Bombay con más sensibilidad por el diseño, encajado entre las calles comerciales de Bandra West y las calles más antiguas de bungalows que le dan a la zona su carácter más tranquilo y frondoso. Mokai encaja a la perfección en esa tendencia de aperturas de autor que convierten el propio espacio en la atracción principal.
 
 Como el local acaba de abrir, conviene consultar el horario y preguntar si hace falta reservar. Antes de ir:
 

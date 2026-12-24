@@ -2,9 +2,9 @@
 lang: zh
 slug: santiago-de-compostela-mosteiro-de-san-martino-pinario
 srcHash: 'a0ff13ad043f'
-title: 圣马丁修道院（Mosteiro de San Martiño Pinario）：圣地亚哥－德孔波斯特拉旅行指南
+title: 圣马丁修道院（Mosteiro de San Martiño Pinario）：圣地亚哥-德孔波斯特拉旅行指南
 description: 圣马丁修道院（San Martiño Pinario）正对圣地亚哥大教堂北侧，是一座规模庞大的本笃会修道院。2026年1月起，教区博物馆设在这里，一张票就能参观博物馆、巴洛克教堂和回廊。
-quickAnswer: 圣马丁修道院（San Martiño Pinario）是正对圣地亚哥－德孔波斯特拉大教堂北侧的一座庞大的本笃会修道院。一张票可以参观2026年1月开放的教区博物馆、巴洛克教堂和回廊。开放时间为周二至周六上午10点到下午2点、下午4点到7点，周日、周一和公共假日闭馆。入口在Praza da Inmaculada 5号，参观约需一小时。背包和登山杖不能带入。
+quickAnswer: 圣马丁修道院（San Martiño Pinario）是正对圣地亚哥-德孔波斯特拉大教堂北侧的一座庞大的本笃会修道院。一张票可以参观2026年1月开放的教区博物馆、巴洛克教堂和回廊。开放时间为周二至周六上午10点到下午2点、下午4点到7点，周日、周一和公共假日闭馆。入口在Praza da Inmaculada 5号，参观约需一小时。背包和登山杖不能带入。
 faq:
   - q: 圣马丁修道院的开放时间是？
     a: 周二至周六上午10点到下午2点、下午4点到7点，闭馆前30分钟停止入场。周日、周一和公共假日闭馆。12月24日和31日最后入场时间为下午1点。

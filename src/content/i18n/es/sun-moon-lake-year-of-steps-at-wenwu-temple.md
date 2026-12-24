@@ -2,11 +2,11 @@
 lang: es
 slug: sun-moon-lake-year-of-steps-at-wenwu-temple
 srcHash: '3d19619a4057'
-title: 'Un año de escalones en el Templo Wenwu: guía de viaje del Lago Sol y Luna'
-description: 'El Templo Wenwu se alza sobre un promontorio en la orilla norte del Lago Sol y Luna, con sus puertas rojas y doradas escalonadas sobre un largo tramo de escalones desde el que se ve el lago durante toda la subida. 4.5★ (3.640 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Templo Wenwu se alza sobre un promontorio en la orilla norte del Lago Sol y Luna, con sus puertas rojas y doradas escalonadas sobre un largo tramo de escalones desde el que se ve el lago durante toda la subida. Está abierto las 24 horas. Entre semana suele haber menos gente de 7:00 a 8:00. Los fines de semana, llegue antes de las 9:00, ya que de 9:00 a 18:00 suele haber mucha gente. Calcula entre 45 y 60 minutos, e combínalo con un paseo en bicicleta o una parada en barco cerca de allí.
+title: 'Un año de escalones en el Templo Wenwu: guía de viaje del Lago del Sol y la Luna'
+description: 'El Templo Wenwu se alza sobre un promontorio en la orilla norte del Lago del Sol y la Luna, con sus puertas rojas y doradas escalonadas sobre un largo tramo de escalones desde el que se ve el lago durante toda la subida. 4.5★ (3.640 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Templo Wenwu se alza sobre un promontorio en la orilla norte del Lago del Sol y la Luna, con sus puertas rojas y doradas escalonadas sobre un largo tramo de escalones desde el que se ve el lago durante toda la subida. Está abierto las 24 horas. Entre semana suele haber menos gente de 7:00 a 8:00. Los fines de semana, llegue antes de las 9:00, ya que de 9:00 a 18:00 suele haber mucha gente. Calcula entre 45 y 60 minutos, e combínalo con un paseo en bicicleta o una parada en barco cerca de allí.
 faq:
-  - q: ¿Cómo se llega al Templo Wenwu, en el Lago Sol y Luna?
+  - q: ¿Cómo se llega al Templo Wenwu, en el Lago del Sol y la Luna?
     a: Toma el autobús lanzadera que rodea el lago o el carril bici hasta la aldea de Shuishe (Shuishe Village), y desde allí sube caminando o en un breve trayecto de autobús local por Zhongzheng Road. Muchos visitantes también llegan en barco hasta el embarcadero cercano y suben a pie desde allí.
   - q: ¿Hay que pagar entrada?
     a: No, la entrada es gratuita. El templo está abierto las 24 horas todos los días y no hay taquilla, solo cajas de donativos por si quieres dejar una ofrenda.
@@ -22,7 +22,7 @@ faq:
 
 Lo ves antes de llegar: un muro de columnas bermellón y tejas amarillas recortado contra la ladera, que se refleja en el lago las mañanas en calma. El Templo Wenwu no es discreto. Es grandioso a propósito, construido para ser visto desde el agua, y el efecto funciona.
 
-El templo rinde homenaje a Confucio y a Guan Gong, el dios de la guerra y la lealtad, alojados en dos salones gemelos conectados por patios. Leones de piedra y balaustradas talladas con dragones flanquean cada descansillo. Es una de las siluetas más reconocibles del Lago Sol y Luna (Sun Moon Lake).
+El templo rinde homenaje a Confucio y a Guan Gong, el dios de la guerra y la lealtad, alojados en dos salones gemelos conectados por patios. Leones de piedra y balaustradas talladas con dragones flanquean cada descansillo. Es una de las siluetas más reconocibles del Lago del Sol y la Luna (Sun Moon Lake).
 
 ## Cómo llegar y cómo subir
 

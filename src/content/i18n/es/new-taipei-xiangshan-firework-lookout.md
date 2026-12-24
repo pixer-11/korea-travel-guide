@@ -1,8 +1,8 @@
 ---
 lang: es
 slug: new-taipei-xiangshan-firework-lookout
-srcHash: 'd5522e544cac'
-title: 'Mirador de fuegos artificiales de Xiangshan: guía de viaje de Nuevo Taipéi (4.7★)'
+srcHash: '691cfbd4f950'
+title: 'Mirador de fuegos artificiales de Xiangshan: guía de viaje de Taipéi (4.7★)'
 description: En la colina de Xiangshan (montaña del Elefante), en el distrito de Xinyi de Taipéi, este mirador al aire libre se asoma directamente al Taipei 101. Tiene una valoración de 4.7★ (262 reseñas). Le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: En la colina de Xiangshan, conocida como montaña del Elefante, en el distrito de Xinyi de Taipéi, se encuentra el mirador de fuegos artificiales de Xiangshan (Xiangshan Firework Lookout). Este mirador al aire libre tiene el Taipei 101 justo enfrente. Para llegar, tome la Línea Roja hasta la estación Xiangshan y suba después por el sendero. Los fines de semana, el mirador suele estar más tranquilo de 11am a 5pm y más concurrido de 8am a 9am.
 faq:
@@ -24,7 +24,7 @@ Su nombre ya revela su razón de ser: contemplar desde lo alto los mayores fuego
 
 ## Una cornisa sobre el horizonte urbano
 
-No se trata de un edificio, sino de un mirador en plena ladera. Aquí no hay cristaleras ni tornos. Solo encontrará la pendiente, los árboles y, al norte y al oeste, la ciudad desplegada ante usted. Oficialmente se sitúa en la autovía de Xinyi, dentro del distrito del mismo nombre de la ciudad de Taipéi. Aunque suele incluirse en las excursiones por Nuevo Taipéi, en rigor se encuentra en el propio Taipéi.
+No se trata de un edificio, sino de un mirador en plena ladera. Aquí no hay cristaleras ni tornos. Solo encontrará la pendiente, los árboles y, al norte y al oeste, la ciudad desplegada ante usted. Está en el distrito de Xinyi, el mismo de Taipei 101.
 
 Las valoraciones son buenas de manera constante, pero recibe muchas menos reseñas que las plataformas principales de la montaña del Elefante, y de ahí su ambiente más sosegado. Quienes llegan hasta aquí suelen quedarse un buen rato. Se sientan con algo de beber y ven cómo la torre cambia de color a medida que cae la luz.
 

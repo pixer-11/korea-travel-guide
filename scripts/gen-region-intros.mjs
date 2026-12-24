@@ -19,6 +19,7 @@ import { thinkingOff } from './lib/thinking.mjs'; // reasoning off for a mechani
 import './lib/env.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { latinDrops } from './lib/latin-drop.mjs';
 import matter from 'gray-matter';
 import Anthropic from '@anthropic-ai/sdk';
@@ -41,6 +42,9 @@ const CURATED = new Set(['Seoul', 'Busan', 'Jeju', 'Gyeongju', 'Incheon', 'Jeonj
 // Every language a hub renders in. getRegionInfo() falls back to English per
 // language, so a gap here is an English paragraph on a localized page.
 const LANGS = ['ko', 'ja', 'es', 'zh'];
+// The site's own name for the city in each language, handed to the translator: left to
+// itself it named another town in several Chinese intros (Magelang as Malang, 2026-12-25).
+const PLACE_NAMES = JSON.parse(readFileSync('src/i18n/places.json', 'utf8'));
 
 // Forced-tool pattern → the API guarantees schema-valid JSON args (free-text
 // JSON kept breaking on unescaped quotes inside values: 68/126 parse failures).
@@ -160,6 +164,7 @@ function translationParams(region, en, lang) {
       content:
         `Translate this travel-hub intro for ${region} into ${LANG_NAMES[lang]}. ` +
         `Native-quality (not literal); keep airport codes/proper nouns. ${registerRule(LANG_NAMES[lang])} ` +
+        (PLACE_NAMES[region]?.[lang] ? `This site calls ${region} "${PLACE_NAMES[region][lang]}" in ${LANG_NAMES[lang]}: use exactly that name for the city. ` : '') +
         `Put each section in its own field of submit_translation (blurb, getting, days) as plain text.\n\n` +
         // Labelled sections, not JSON.stringify(en): shown JSON, the model wrote
         // JSON back INTO the blurb field — 6 of 9 Korean replies for Leipzig,

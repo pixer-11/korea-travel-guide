@@ -15,6 +15,7 @@
 import { dashLine } from './dash-prose.mjs';
 import { fixPunctuation, BODY_MARKS } from './cjk-punctuation.mjs';
 import { rudeSentences } from './register.mjs';
+import { translatorTalk } from './translator-talk.mjs';
 
 const WORD = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
 const small = (n) => /^\d+$/.test(n) && Number(n) >= 1 && Number(n) <= 10;
@@ -129,6 +130,8 @@ export function introFaults(text, lang) {
   if (junk) out.push(`leftover "${junk[0]}"`);
   const self = SELF[lang]?.exec(s);
   if (self) out.push(`talks about itself: "${self[0]}"`);
+  const talk = translatorTalk(s, lang);
+  if (talk.length) out.push(`argues with itself: "${talk[0]}"`);
   const rude = rudeSentences(s, lang);
   if (rude.length) out.push(`plain style: "${rude[0].slice(-40)}"`);
   if (s.includes('~') && (lang === 'en' || lang === 'es')) out.push('"~" before a number');

@@ -2,7 +2,7 @@
 lang: es
 slug: taipa-village-rua-do-cunha
 srcHash: 'c0fb72ac3a1a'
-title: 'Rua do Cunha: guía de viaje del pueblo de Taipa (4.2★)'
+title: 'Rua do Cunha: guía de viaje de Taipa Village (4.2★)'
 description: En el pueblo de Taipa, en Macao, se encuentra la Rua do Cunha, una estrecha calle peatonal de tentempiés. Con una valoración de 4.2★ (940 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno pueblo de Taipa (Taipa Village), en Macao, la Rua do Cunha es una estrecha calle peatonal dedicada a los tentempiés. Merece la visita por sus galletas de almendra, sus bocadillos de chuleta de cerdo, la serradura y las tartaletas de huevo. A pocos minutos a pie quedan las Casas-Museo de Taipa. La calle está abierta a todas horas, aunque cada tienda tiene su propio horario. Para recorrerla picoteando sin prisa, basta con una o dos horas.
 faq:

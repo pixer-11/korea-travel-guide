@@ -2,15 +2,15 @@
 lang: es
 slug: iloilo-jaro-metropolitan-cathedral-of-st-elizabeth-of-hungary-national-shrine-of
 srcHash: 'b8e9aad659d4'
-title: 'Catedral Metropolitana de Jaro de Santa Isabel de Hungría y Santuario Nacional de Nuestra Señora de las Candelas: Guía de viaje de Ilóilo'
-description: 'La Catedral Metropolitana de Jaro se ubica en la plaza de Jaro, en la ciudad de Ilóilo, y su entrada es gratuita. 4.7★ (1807 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Catedral Metropolitana de Jaro se ubica en la plaza de Jaro, en la ciudad de Ilóilo, y su entrada es gratuita. Puede visitarla de martes a sábado, de 8:00 a 12:00 o de 13:30 a 17:30 (los domingos solo por la mañana, y los lunes permanece cerrada); lo ideal es ir a media mañana en día de semana, cuando ya ha pasado el ajetreo de las misas pero la luz todavía entra con fuerza por las ventanas.
+title: 'Catedral Metropolitana de Jaro de Santa Isabel de Hungría y Santuario Nacional de Nuestra Señora de las Candelas: Guía de viaje de Iloilo'
+description: 'La Catedral Metropolitana de Jaro se ubica en la plaza de Jaro, en la ciudad de Iloilo, y su entrada es gratuita. 4.7★ (1807 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Catedral Metropolitana de Jaro se ubica en la plaza de Jaro, en la ciudad de Iloilo, y su entrada es gratuita. Puede visitarla de martes a sábado, de 8:00 a 12:00 o de 13:30 a 17:30 (los domingos solo por la mañana, y los lunes permanece cerrada); lo ideal es ir a media mañana en día de semana, cuando ya ha pasado el ajetreo de las misas pero la luz todavía entra con fuerza por las ventanas.
 faq:
   - q: ¿Hay que pagar entrada?
     a: No, el ingreso a la Catedral Metropolitana de Jaro es gratuito. Cerca de los altares laterales hay pequeñas cajas de donativos por si desea colaborar.
   - q: ¿Cuál es el horario de atención?
     a: De martes a sábado abre de 8:00 a 12:00 y de 13:30 a 17:30. Los domingos solo funciona en horario matutino, de 8:00 a 12:00, y los lunes permanece cerrada por completo.
-  - q: ¿Cómo se llega a la Catedral de Jaro desde el centro de la ciudad de Ilóilo?
+  - q: ¿Cómo se llega a la Catedral de Jaro desde el centro de la ciudad de Iloilo?
     a: El trayecto en taxi, Grab o jeepney con destino a la plaza de Jaro, frente a la catedral, toma entre 20 y 25 minutos aproximadamente.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes necesita entre 20 y 30 minutos para recorrer la catedral y el campanario, más tiempo si además se explora la plaza de Jaro y las casas antiguas de los alrededores.
@@ -20,17 +20,17 @@ faq:
 
 Antes de ver la iglesia, se ve el campanario. Se levanta al otro lado de la calle, frente a la fachada principal, sin estar unido a ella; un detalle que sorprende a casi todos los que visitan Jaro por primera vez.
 
-Esa separación no es un capricho arquitectónico. Esta zona de Ilóilo ha sufrido varios terremotos a lo largo de su historia, y tras uno de gran magnitud en 1948 que dañó la estructura original, el campanario quedó como un monumento independiente. Los lugareños a veces lo llaman la "atalaya" ("watchtower"), y todavía funciona como un discreto contrapunto a la mole color crema y blanco de la catedral.
+Esa separación no es un capricho arquitectónico. Esta zona de Iloilo ha sufrido varios terremotos a lo largo de su historia, y tras uno de gran magnitud en 1948 que dañó la estructura original, el campanario quedó como un monumento independiente. Los lugareños a veces lo llaman la "atalaya" ("watchtower"), y todavía funciona como un discreto contrapunto a la mole color crema y blanco de la catedral.
 
 ## Por qué importa esta catedral
 
 Esta es la sede de la Arquidiócesis de Jaro y un Santuario Nacional dedicado a Nuestra Señora de las Candelas, uno de los santuarios marianos más visitados de las Visayas. La imagen de la Virgen, coronada y vestida con la colección de mantos enjoyados de la catedral, ocupa un nicho sobre el altar mayor, visible incluso desde la plaza exterior.
 
-Al levantar la vista hacia la fachada, se nota la escalera externa, un rasgo arquitectónico poco común que permite subir parte del frente del edificio. Es uno de esos pequeños detalles que distingue a esta catedral de las decenas de iglesias de época colonial española repartidas por Ilóilo y Panay.
+Al levantar la vista hacia la fachada, se nota la escalera externa, un rasgo arquitectónico poco común que permite subir parte del frente del edificio. Es uno de esos pequeños detalles que distingue a esta catedral de las decenas de iglesias de época colonial española repartidas por Iloilo y Panay.
 
 ## Cómo llegar
 
-Jaro es un distrito de la ciudad de Ilóilo, situado a unos 20 o 25 minutos en jeepney o taxi hacia el norte del centro, según el tráfico. La opción más sencilla para quienes no conocen las rutas de jeepney es tomar un Grab o un taxi con taxímetro desde el centro de Ilóilo.
+Jaro es un distrito de la ciudad de Iloilo, situado a unos 20 o 25 minutos en jeepney o taxi hacia el norte del centro, según el tráfico. La opción más sencilla para quienes no conocen las rutas de jeepney es tomar un Grab o un taxi con taxímetro desde el centro de Iloilo.
 
 La catedral da a la plaza de Jaro, así que basta con pedirle al conductor que lo lleve a "Jaro Plaza" o a "Jaro Cathedral"; cualquiera de las dos indicaciones funciona. Una vez en la plaza, es imposible no ver la catedral y su campanario independiente.
 

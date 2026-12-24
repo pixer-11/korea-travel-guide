@@ -2,11 +2,11 @@
 lang: es
 slug: luxor-valley-of-the-queens
 srcHash: '4fb4637c7a1c'
-title: 'Valle de las Reinas: guía de viaje de Lúxor (4.5★)'
-description: 'En la orilla occidental de Lúxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Valoración de 4.5★ (2,414 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En la orilla occidental de Lúxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La joya del conjunto es la tumba de Nefertari, para la que se necesita una entrada aparte. Conviene madrugar: actualmente abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
+title: 'Valle de las Reinas: guía de viaje de Luxor (4.5★)'
+description: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Valoración de 4.5★ (2,414 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La joya del conjunto es la tumba de Nefertari, para la que se necesita una entrada aparte. Conviene madrugar: actualmente abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
 faq:
-  - q: ¿Cómo se llega al Valle de las Reinas desde Lúxor?
+  - q: ¿Cómo se llega al Valle de las Reinas desde Luxor?
     a: Para pasar a la orilla occidental, puede cruzar en taxi el puente situado al sur de la ciudad o tomar el transbordador público en el paseo ribereño de la orilla oriental y buscar allí un taxi. El valle queda a pocos minutos de los Colosos de Memnón. Como no hay transporte público hasta el uadi, acuerde con su conductor que le espere.
   - q: ¿Está incluida la tumba de Nefertari en la entrada estándar?
     a: No. Para la tumba de Nefertari (QV66) se necesita una entrada especial aparte, y el tiempo en el interior está estrictamente limitado. Los precios vigentes se publican en la taquilla y en la web oficial de venta de entradas de las antigüedades egipcias.
@@ -52,7 +52,7 @@ Para organizarse:
 
 ## Cómo llegar desde la orilla oriental
 
-El valle está en la orilla occidental, al otro lado del Nilo respecto a la ciudad de Lúxor y Karnak. Lo habitual es cruzar en taxi o con un conductor contratado por el puente que hay al sur de la ciudad. También puede tomar el transbordador público local en el paseo ribereño de la orilla oriental, junto al Templo de Lúxor, y buscar un taxi al otro lado.
+El valle está en la orilla occidental, al otro lado del Nilo respecto a la ciudad de Luxor y Karnak. Lo habitual es cruzar en taxi o con un conductor contratado por el puente que hay al sur de la ciudad. También puede tomar el transbordador público local en el paseo ribereño de la orilla oriental, junto al Templo de Luxor, y buscar un taxi al otro lado.
 
 Desde el embarcadero de la orilla occidental, la carretera se adentra entre campos de caña de azúcar y pasa junto a los Colosos de Memnón. Unos minutos más allá, al pie de las colinas tebanas, se encuentra el Valle de las Reinas. Como no hay transporte público que merezca la pena hasta el propio uadi, acuerde con su conductor que le espere.
 

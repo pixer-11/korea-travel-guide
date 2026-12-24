@@ -2,7 +2,7 @@
 lang: es
 slug: taipa-village-casa-de-nostalgia
 srcHash: 'b21a82960d61'
-title: 'Casa de Nostalgia: guía de viaje del pueblo de Taipa'
+title: 'Casa de Nostalgia: guía de viaje de Taipa Village'
 description: En la hilera de casas coloniales de color verde menta que bordea la Avenida da Praia, en el pueblo de Taipa (Taipa Village), en Macao, se encuentra la Casa de Nostalgia, una de sus pequeñas casas-museo.
 quickAnswer: En la hilera de casas coloniales de color verde menta de la Avenida da Praia, en el pueblo de Taipa (Taipa Village), en Macao, se encuentra la Casa de Nostalgia, una de sus pequeñas casas-museo. Abre de martes a domingo, de 10am a 7pm, y cierra los lunes. La visita a la casa lleva entre 20 y 40 minutos. Después puede completarse con el resto de las Casas-Museo de Taipa, la iglesia de Nuestra Señora del Carmen y las tiendas de tentempiés de la Rua do Cunha.
 faq:

@@ -11,8 +11,9 @@
 // run `node scripts/build-place-names.mjs` in the same commit or CI goes red.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 
 const read = (p) => JSON.parse(readFileSync(fileURLToPath(new URL(p, import.meta.url)), 'utf8'));
 const { countries } = read('../data/countries.json');
@@ -29,4 +30,24 @@ test('every active country and region has a localized display name', () => {
     }
   }
   assert.deepEqual(missing, [], `places.json is missing display names for: ${missing.join(', ')} — run \`node scripts/build-place-names.mjs\` and commit the result`);
+});
+
+// A guide can bring a city that countries.json does not list (every event can), and the
+// table's builder read `region: "Val d'Isère"` up to the apostrophe: it asked for "Val d",
+// and the city stayed English in four languages (2026-12-25).
+test('every city of a public guide has a localized display name', () => {
+  const dir = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
+  const missing = new Map();
+  let read = 0;
+  for (const f of readdirSync(dir)) {
+    if (!f.endsWith('.md')) continue;
+    const fm = readFrontmatter(readFileSync(`${dir}/${f}`, 'utf8'));
+    if (!fm || fm.draft === true) continue;
+    read++;
+    const region = String(fm.region ?? '').trim();
+    if (!region || LANGS.every((l) => String(places[region]?.[l] ?? '').trim())) continue;
+    missing.set(region, f);
+  }
+  assert.ok(read > 0, 'no guide was read');
+  assert.deepEqual([...missing], [], 'places.json lacks these cities — run `node scripts/build-place-names.mjs`');
 });

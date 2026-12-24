@@ -2,14 +2,14 @@
 lang: es
 slug: tashkent-magic-city-park
 srcHash: 'c755839e45c5'
-title: 'Magic City Park: Guía de Viaje de Tashkent (4.6★)'
-description: 'Magic City Park es el parque de atracciones de temática de cuento de hadas de Tashkent en la calle Bobur (Bobur Street): un pueblo de fantasía con edificios de colores pastel, un castillo iluminado, atracciones y cafeterías, abierto todos los días de 10:00 a 23:00. 4.6★ (7,864 reseñas). Lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Magic City Park es el parque de atracciones de temática de cuento de hadas de Tashkent en la calle Bobur (Bobur Street): un pueblo de fantasía con edificios de colores pastel, un castillo iluminado, atracciones y cafeterías, abierto todos los días de 10:00 a 23:00. Es realmente popular entre las familias, así que lo mejor es ir un día entre semana por la tarde, antes de la hora de la cena, para evitar las peores aglomeraciones. Calcula entre dos y tres horas, y ve al menos una vez después del atardecer para ver cómo se encienden las luces.'
+title: 'Magic City Park: Guía de Viaje de Taskent (4.6★)'
+description: 'Magic City Park es el parque de atracciones de temática de cuento de hadas de Taskent en la calle Bobur (Bobur Street): un pueblo de fantasía con edificios de colores pastel, un castillo iluminado, atracciones y cafeterías, abierto todos los días de 10:00 a 23:00. 4.6★ (7,864 reseñas). Lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'Magic City Park es el parque de atracciones de temática de cuento de hadas de Taskent en la calle Bobur (Bobur Street): un pueblo de fantasía con edificios de colores pastel, un castillo iluminado, atracciones y cafeterías, abierto todos los días de 10:00 a 23:00. Es realmente popular entre las familias, así que lo mejor es ir un día entre semana por la tarde, antes de la hora de la cena, para evitar las peores aglomeraciones. Calcula entre dos y tres horas, y ve al menos una vez después del atardecer para ver cómo se encienden las luces.'
 faq:
   - q: ¿Cuál es el horario de Magic City Park?
     a: Está abierto todos los días de la semana de 10:00 a 23:00, sin horarios reducidos indicados por el momento.
-  - q: ¿Cómo se llega a Magic City Park en Tashkent?
-    a: Está ubicado en la calle Bobur (Bobur Street). Un taxi o una app de transporte con conductor es la forma más fácil de llegar desde el centro de Tashkent; también circulan autobuses públicos por la calle Bobur.
+  - q: ¿Cómo se llega a Magic City Park en Taskent?
+    a: Está ubicado en la calle Bobur (Bobur Street). Un taxi o una app de transporte con conductor es la forma más fácil de llegar desde el centro de Taskent; también circulan autobuses públicos por la calle Bobur.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Entre dos y tres horas alcanzan para subir a algunas atracciones y recorrer el pueblo de casas de colores; añade más tiempo si viajas con niños pequeños que quieran repetir las atracciones.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Se viene a Magic City Park por el perfil que dibuja al caer la noche. Las torres con almenas brillan en rosa y dorado contra la noche de Tashkent, y durante un par de horas se puede sentir que uno está en un cuento de hadas en lugar de en el centro de una capital moderna.
+Se viene a Magic City Park por el perfil que dibuja al caer la noche. Las torres con almenas brillan en rosa y dorado contra la noche de Taskent, y durante un par de horas se puede sentir que uno está en un cuento de hadas en lugar de en el centro de una capital moderna.
 
 De día es un parque de atracciones como cualquier otro, con juegos y filas. Por la noche se transforma en algo más extraño y fotogénico: un pueblo de fantasía en miniatura donde cada fachada tiene un color de caramelo distinto.
 
@@ -39,9 +39,9 @@ Nada de esto es sutil, y esa es la gracia. Los niños corren de una atracción a
 
 ## Cómo llegar
 
-El parque está en la calle Bobur (Bobur Street) en Tashkent, de fácil acceso en taxi o con una app de transporte con conductor desde la mayoría de los distritos céntricos. Si vienes desde el casco antiguo o la zona de Chorsu, un breve trayecto en taxi es la opción más sencilla; el tráfico en la calle Bobur puede complicarse a primera hora de la tarde, cuando llegan las familias.
+El parque está en la calle Bobur (Bobur Street) en Taskent, de fácil acceso en taxi o con una app de transporte con conductor desde la mayoría de los distritos céntricos. Si vienes desde el casco antiguo o la zona de Chorsu, un breve trayecto en taxi es la opción más sencilla; el tráfico en la calle Bobur puede complicarse a primera hora de la tarde, cuando llegan las familias.
 
-También circulan autobuses públicos por la calle Bobur, aunque un taxi resulta mucho más cómodo si viajas con niños o de noche. Las apps de transporte con conductor están muy extendidas en Tashkent y suelen ser la opción más económica y previsible para llegar.
+También circulan autobuses públicos por la calle Bobur, aunque un taxi resulta mucho más cómodo si viajas con niños o de noche. Las apps de transporte con conductor están muy extendidas en Taskent y suelen ser la opción más económica y previsible para llegar.
 
 ## Cuándo ir
 
@@ -56,7 +56,7 @@ Calcula entre dos y tres horas si quieres subir a algunas atracciones y aun así
 Como Magic City Park está firmemente en la lista de lugares muy visitados y no es precisamente un hallazgo tranquilo, la estrategia inteligente pasa por gestionar las multitudes, no por buscar el secretismo.
 
 - **Elige bien el momento**: llega a última hora de la tarde entre semana y quédate hasta el anochecer para ver las luces sin la peor afluencia del fin de semana.
-- **Paga con tarjeta o app**: la mayoría de los puestos de comida y las taquillas de los grandes recintos de Tashkent ya aceptan tarjeta, pero conviene llevar algo de efectivo para los vendedores más pequeños, por si acaso.
+- **Paga con tarjeta o app**: la mayoría de los puestos de comida y las taquillas de los grandes recintos de Taskent ya aceptan tarjeta, pero conviene llevar algo de efectivo para los vendedores más pequeños, por si acaso.
 - **Evita el amontonamiento en la entrada principal**: las filas del fin de semana crecen rápido después de las 18:00; comprar las entradas por internet o llegar justo a la apertura evita lo peor.
 - **Vístete para un parque, no para un museo**: los caminos son al aire libre y pueden llenarse de polvo o calentarse mucho en verano, así que el calzado cómodo importa más que la moda.
 - **El error de novato**: presentarse justo al atardecer esperando encontrar el parque vacío, cuando es justo el momento en que todos los demás también llegan. Ve antes y quédate para ver las luces.

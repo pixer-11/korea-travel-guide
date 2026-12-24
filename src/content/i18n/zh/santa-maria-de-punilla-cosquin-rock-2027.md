@@ -2,17 +2,17 @@
 lang: zh
 slug: santa-maria-de-punilla-cosquin-rock-2027
 srcHash: 'ec9f7dd782c2'
-title: 2027科斯金摇滚音乐节（Cosquín Rock）：日期、门票与场地（圣玛丽亚-德普尼利亚）
-description: 2027科斯金摇滚音乐节的日程为2027年2月6日至7日，场地是阿根廷科尔多瓦省普尼利亚谷圣玛丽亚-德普尼利亚的圣玛丽亚-德普尼利亚机场（Aeródromo Santa María de Punilla）。
-quickAnswer: 2027科斯金摇滚音乐节（Cosquín Rock）的日程为2027年2月6日至7日，举办地是科尔多瓦省普尼利亚谷（Punilla Valley）小镇圣玛丽亚-德普尼利亚（Santa María de Punilla）的圣玛丽亚-德普尼利亚机场（Aeródromo Santa María de Punilla）。门票和演出阵容均在 cosquinrock.net 发布。参演艺人超过100组，杰克·约翰逊（Jack Johnson）、Divididos、Babasónicos和Los Fabulosos Cadillacs都在其列。
+title: 2027科斯金摇滚音乐节（Cosquín Rock）：日期、门票与场地（圣玛丽亚德普尼利亚）
+description: 2027科斯金摇滚音乐节的日程为2027年2月6日至7日，场地是阿根廷科尔多瓦省普尼利亚谷圣玛丽亚德普尼利亚的圣玛丽亚德普尼利亚机场（Aeródromo Santa María de Punilla）。
+quickAnswer: 2027科斯金摇滚音乐节（Cosquín Rock）的日程为2027年2月6日至7日，举办地是科尔多瓦省普尼利亚谷（Punilla Valley）小镇圣玛丽亚德普尼利亚（Santa María de Punilla）的圣玛丽亚德普尼利亚机场（Aeródromo Santa María de Punilla）。门票和演出阵容均在 cosquinrock.net 发布。参演艺人超过100组，杰克·约翰逊（Jack Johnson）、Divididos、Babasónicos和Los Fabulosos Cadillacs都在其列。
 faq:
   - q: 2027科斯金摇滚音乐节的时间和地点？
-    a: 日程为2027年2月6日至7日。两天的演出都在圣玛丽亚-德普尼利亚机场进行，地点位于阿根廷科尔多瓦省普尼利亚谷的圣玛丽亚-德普尼利亚。
+    a: 日程为2027年2月6日至7日。两天的演出都在圣玛丽亚德普尼利亚机场进行，地点位于阿根廷科尔多瓦省普尼利亚谷的圣玛丽亚德普尼利亚。
   - q: 2027科斯金摇滚音乐节有哪些艺人参演？
     a: 阵容中共有100多组国内外艺人，包括杰克·约翰逊、Divididos、Babasónicos和Los Fabulosos Cadillacs。每天的完整阵容可在 cosquinrock.net 查看。
   - q: 门票在哪里购买？
     a: 门票通过官网 cosquinrock.net 发售，各类票种及现行票价也一并列在官网上。
-  - q: 从科尔多瓦怎样前往圣玛丽亚-德普尼利亚？
+  - q: 从科尔多瓦怎样前往圣玛丽亚德普尼利亚？
     a: 自驾的话，从科尔多瓦市区出发，经卡洛斯帕斯镇（Villa Carlos Paz）转RN 38国道，车程约一小时。科尔多瓦长途汽车总站也有开往普尼利亚谷的区域大巴。
   - q: 乐迷一般住在哪里？
     a: 多数人住在附近的科斯金（Cosquín）或比亚莱马塞（Bialet Massé），也有人选择规模更大的卡洛斯帕斯镇和拉法尔达（La Falda）。还有一些人住在山谷沿线的露营地。
@@ -20,7 +20,7 @@ faq:
 
 ## 机场上的两天狂欢
 
-音乐节为期两天，舞台就搭在一座机场上。日程为2027年2月6日至7日，两天都在圣玛丽亚-德普尼利亚机场（Aeródromo Santa María de Punilla）举行。这座小型机场紧挨着38号国道（Ruta Nacional 38），坐落在普尼利亚谷中，两侧是科尔多瓦山脉（Sierras de Córdoba）的群峰。
+音乐节为期两天，舞台就搭在一座机场上。日程为2027年2月6日至7日，两天都在圣玛丽亚德普尼利亚机场（Aeródromo Santa María de Punilla）举行。这座小型机场紧挨着38号国道（Ruta Nacional 38），坐落在普尼利亚谷中，两侧是科尔多瓦山脉（Sierras de Córdoba）的群峰。
 
 本届阵容汇集了100多组国内外艺人，其中有杰克·约翰逊（Jack Johnson）、Divididos、Babasónicos和Los Fabulosos Cadillacs。阿根廷本土摇滚（*rock nacional*）的老将与外国头牌同台，正是科斯金摇滚音乐节一贯的风格。
 
@@ -37,7 +37,7 @@ faq:
 多数游客取道科尔多瓦市。市区位于东南方向，开车大约一小时。
 
 - **航空**：离这里最近的民用机场是科尔多瓦的塔拉韦利亚工程师国际机场（Ingeniero Ambrosio Taravella International Airport）。
-- **自驾**：常规路线是先向西开到卡洛斯帕斯镇（Villa Carlos Paz），再沿RN 38国道北上，途经比亚莱马塞（Bialet Massé），抵达圣玛丽亚-德普尼利亚。
+- **自驾**：常规路线是先向西开到卡洛斯帕斯镇（Villa Carlos Paz），再沿RN 38国道北上，途经比亚莱马塞（Bialet Massé），抵达圣玛丽亚德普尼利亚。
 - **大巴**：区域大巴从科尔多瓦长途汽车总站发车，沿山谷北上，沿途停靠卡洛斯帕斯、比亚莱马塞、圣玛丽亚和科斯金。
 - **住宿**：离场地最近的是科斯金和比亚莱马塞两个小镇。卡洛斯帕斯镇和拉法尔达（La Falda）床位更多，山谷沿线还有不少露营地。
 

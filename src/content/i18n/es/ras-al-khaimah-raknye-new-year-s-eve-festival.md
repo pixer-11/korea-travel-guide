@@ -2,18 +2,18 @@
 lang: es
 slug: ras-al-khaimah-raknye-new-year-s-eve-festival
 srcHash: '6929b3202ec4'
-title: 'Festival de Nochevieja RAKNYE: fechas, entradas y recinto (Ras al Jaima)'
-description: El festival de Nochevieja RAKNYE de Ras al Jaima es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground.
-quickAnswer: El festival de Nochevieja RAKNYE de Ras al Jaima (Ras Al Khaimah) es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground. Las puertas abren a las 4 p. m., y a medianoche comienza el RAK NYE Sky Show, un espectáculo de fuegos artificiales y drones. Los visitantes suelen dedicarle toda la tarde y la noche. El autobús al festival sale del aparcamiento de la salida 122.
+title: 'Festival de Nochevieja RAKNYE: fechas, entradas y recinto (Ras Al Khaimah)'
+description: El festival de Nochevieja RAKNYE de Ras Al Khaimah es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground.
+quickAnswer: El festival de Nochevieja RAKNYE de Ras Al Khaimah es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground. Las puertas abren a las 4 p. m., y a medianoche comienza el RAK NYE Sky Show, un espectáculo de fuegos artificiales y drones. Los visitantes suelen dedicarle toda la tarde y la noche. El autobús al festival sale del aparcamiento de la salida 122.
 faq:
   - q: ¿Cuándo y dónde es RAKNYE 2026?
-    a: La fecha es el 31 de diciembre de 2026 y el recinto es el Jais Festival Ground, en Ras al Jaima. El festival abre a las 4 p. m. y el RAK NYE Sky Show empieza a medianoche.
+    a: La fecha es el 31 de diciembre de 2026 y el recinto es el Jais Festival Ground, en Ras Al Khaimah. El festival abre a las 4 p. m. y el RAK NYE Sky Show empieza a medianoche.
   - q: ¿Hace falta entrada para RAKNYE?
     a: No necesita entrada, pero todos los asistentes, incluidos los niños, deben registrarse previamente. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
   - q: ¿Qué es el RAK NYE Sky Show?
     a: Es el gran final de medianoche, en el que se combinan fuegos artificiales y un espectáculo de drones. Los drones iluminados vuelan en formación para dibujar figuras e imágenes mientras la pirotecnia estalla a su alrededor.
-  - q: ¿Cómo se llega a Ras al Jaima desde Dubái en Nochevieja?
-    a: Vaya en coche o en taxi por la E311 hasta el aparcamiento de la salida 122 y tome allí el autobús al festival. En Nochevieja, reserve tiempo de sobra para los atascos. Como el 1 de enero es festivo en los Emiratos Árabes Unidos, muchos visitantes pasan la noche en Ras al Jaima.
+  - q: ¿Cómo se llega a Ras Al Khaimah desde Dubái en Nochevieja?
+    a: Vaya en coche o en taxi por la E311 hasta el aparcamiento de la salida 122 y tome allí el autobús al festival. En Nochevieja, reserve tiempo de sobra para los atascos. Como el 1 de enero es festivo en los Emiratos Árabes Unidos, muchos visitantes pasan la noche en Ras Al Khaimah.
   - q: ¿Qué ropa conviene llevar a RAKNYE?
     a: En los actos públicos de los Emiratos Árabes Unidos lo adecuado es una vestimenta discreta, con hombros y rodillas cubiertos. Las noches de diciembre refrescan al oscurecer, así que los asistentes habituales llevan una chaqueta ligera para las horas previas a la medianoche.
 ---
@@ -35,28 +35,28 @@ Diciembre es la estación templada en los Emiratos. Los días son cálidos, pero
 Los datos esenciales de esta edición son los siguientes:
 
 - **Fecha:** 31 de diciembre de 2026 (jueves)
-- **Recinto:** Jais Festival Ground, Ras al Jaima (Ras Al Khaimah)
+- **Recinto:** Jais Festival Ground, Ras Al Khaimah
 - **Apertura del festival:** 4 p. m.
 - **RAK NYE Sky Show (fuegos artificiales y drones):** medianoche
 - **Entrada:** gratuita
 
-El recinto debe su nombre al Jebel Jais, la montaña más alta de los Emiratos Árabes Unidos, que se alza tierra adentro desde la ciudad de Ras al Jaima. Buena parte del turismo al aire libre del emirato gira en torno a esta cumbre. Toda la velada se concentra en el recinto del festival, donde se encuentran los puestos, los escenarios y la zona principal para contemplar el Sky Show.
+El recinto debe su nombre al Jebel Jais, la montaña más alta de los Emiratos Árabes Unidos, que se alza tierra adentro desde la ciudad de Ras Al Khaimah. Buena parte del turismo al aire libre del emirato gira en torno a esta cumbre. Toda la velada se concentra en el recinto del festival, donde se encuentran los puestos, los escenarios y la zona principal para contemplar el Sky Show.
 
 ## Entrada libre, multitudes reales
 
-Asistir a RAKNYE no cuesta nada, de modo que no hay que reservar presupuesto para la entrada. Ese carácter abierto también atrae a multitudes enormes. Desde hace años, los fuegos artificiales de Año Nuevo de Ras al Jaima reúnen a visitantes de todos los Emiratos, y en ediciones anteriores el espectáculo ha perseguido varios récords Guinness.
+Asistir a RAKNYE no cuesta nada, de modo que no hay que reservar presupuesto para la entrada. Ese carácter abierto también atrae a multitudes enormes. Desde hace años, los fuegos artificiales de Año Nuevo de Ras Al Khaimah reúnen a visitantes de todos los Emiratos, y en ediciones anteriores el espectáculo ha perseguido varios récords Guinness.
 
 Todos los asistentes necesitan su código QR de registro para acceder al aparcamiento, subir al autobús y entrar en el festival. Quienes buscan una buena vista para la medianoche suelen instalarse en algún momento de la noche, en lugar de llegar a las 11:30 p. m. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
 
-## Cómo llegar a Ras al Jaima la última noche del año
+## Cómo llegar a Ras Al Khaimah la última noche del año
 
-Ras al Jaima no tiene metro, así que la mayoría de la gente llega en coche o en taxi. Desde Dubái, tome la salida 119 de la E311 y siga por Al Shuhada Road hacia el aparcamiento de la salida 122, donde sale el autobús al festival. En Nochevieja, conviene salir con tiempo por los atascos.
+Ras Al Khaimah no tiene metro, así que la mayoría de la gente llega en coche o en taxi. Desde Dubái, tome la salida 119 de la E311 y siga por Al Shuhada Road hacia el aparcamiento de la salida 122, donde sale el autobús al festival. En Nochevieja, conviene salir con tiempo por los atascos.
 
 Estas son las opciones más habituales:
 
 - **Conducir uno mismo:** es la alternativa más flexible, aunque en las horas previas a la medianoche la circulación suele volverse lenta en los alrededores del recinto, y después se forman colas aún mayores.
 - **Taxi o vehículo con conductor por aplicación:** llegar resulta fácil; volver, bastante menos, porque pasada la medianoche la demanda se dispara en todo el emirato.
-- **Pernoctar en Ras al Jaima:** es lo que hacen muchos visitantes, y así se evitan por completo el regreso nocturno a Dubái.
+- **Pernoctar en Ras Al Khaimah:** es lo que hacen muchos visitantes, y así se evitan por completo el regreso nocturno a Dubái.
 
 El día de Año Nuevo es festivo en los Emiratos Árabes Unidos. Por eso tanta gente alarga la celebración y vuelve a casa en coche el 1 de enero.
 
@@ -84,4 +84,4 @@ Los grupos suelen acordar un punto de encuentro antes de la medianoche. Cuando t
 
 El último gran reto del festival es marcharse. Miles de personas se dirigen a las mismas carreteras en el mismo momento. Muchos asistentes optan a propósito por quedarse en el recinto media hora o más tras el Sky Show, hasta que se despeja la primera oleada de coches.
 
-Quienes se alojan en Ras al Jaima suelen elegir hoteles de la costa, entre ellos los complejos turísticos de la isla de Al Marjan (Al Marjan Island), y se toman el 1 de enero con calma. Subir en coche al Jebel Jais, la montaña que da nombre al recinto, o pasar la tarde en la playa son formas habituales de disfrutar del festivo antes de volver a casa.
+Quienes se alojan en Ras Al Khaimah suelen elegir hoteles de la costa, entre ellos los complejos turísticos de la isla de Al Marjan (Al Marjan Island), y se toman el 1 de enero con calma. Subir en coche al Jebel Jais, la montaña que da nombre al recinto, o pasar la tarde en la playa son formas habituales de disfrutar del festivo antes de volver a casa.

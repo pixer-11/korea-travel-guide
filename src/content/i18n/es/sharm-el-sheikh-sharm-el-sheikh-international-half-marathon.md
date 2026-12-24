@@ -2,16 +2,16 @@
 lang: es
 slug: sharm-el-sheikh-sharm-el-sheikh-international-half-marathon
 srcHash: 'b810a0eef242'
-title: 'Medio Maratón Internacional de Sharm El Sheikh: fechas, inscripciones y sede (Sharm El Sheikh)'
-description: El Medio Maratón Internacional de Sharm El Sheikh, que incluía medio maratón y 10K en esta ciudad turística egipcia del mar Rojo, tenía como fechas anunciadas del 21 al 28 de noviembre de 2026.
-quickAnswer: El Medio Maratón Internacional de Sharm El Sheikh es una carrera en ruta con medio maratón y 10K que se disputa en Sharm El Sheikh, la ciudad turística egipcia a orillas del mar Rojo. Para la edición de 2026, el periodo anunciado iba del 21 al 28 de noviembre de 2026. La inscripción hacía las veces de entrada para el corredor y se tramitaba a través del organizador. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Sharm El Sheikh y se aloja en la bahía de Naama (Naama Bay) o en algún punto cercano de la costa.
+title: 'Medio Maratón Internacional de Sharm el-Sheij: fechas, inscripciones y sede (Sharm el-Sheij)'
+description: El Medio Maratón Internacional de Sharm el-Sheij, que incluía medio maratón y 10K en esta ciudad turística egipcia del mar Rojo, tenía como fechas anunciadas del 21 al 28 de noviembre de 2026.
+quickAnswer: El Medio Maratón Internacional de Sharm el-Sheij es una carrera en ruta con medio maratón y 10K que se disputa en Sharm el-Sheij, la ciudad turística egipcia a orillas del mar Rojo. Para la edición de 2026, el periodo anunciado iba del 21 al 28 de noviembre de 2026. La inscripción hacía las veces de entrada para el corredor y se tramitaba a través del organizador. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Sharm el-Sheij y se aloja en la bahía de Naama (Naama Bay) o en algún punto cercano de la costa.
 faq:
-  - q: ¿Qué fechas tenía el Medio Maratón Internacional de Sharm El Sheikh en 2026?
+  - q: ¿Qué fechas tenía el Medio Maratón Internacional de Sharm el-Sheij en 2026?
     a: El periodo anunciado iba del 21 al 28 de noviembre de 2026. Los corredores suelen tomarse una semana de carrera como esta a modo de vacaciones, con la prueba en medio y varios días de playa o de arrecife alrededor.
   - q: ¿Qué distancias se podían correr?
     a: El programa incluía un medio maratón (21.1 km) y una carrera en ruta de 10K. La inscripción se tramitaba a través del organizador, que también facilitaba la ubicación oficial de salida y meta.
-  - q: ¿Cómo se llegaba a Sharm El Sheikh para la carrera?
-    a: El Aeropuerto Internacional de Sharm El Sheikh (SSH) está justo al norte de la ciudad, cerca de la bahía de Nabq. Naama Bay queda a un corto trayecto por la carretera de la Paz (Peace Road), y la mayoría de los hoteles organiza traslados.
+  - q: ¿Cómo se llegaba a Sharm el-Sheij para la carrera?
+    a: El Aeropuerto Internacional de Sharm el-Sheij (SSH) está justo al norte de la ciudad, cerca de la bahía de Nabq. Naama Bay queda a un corto trayecto por la carretera de la Paz (Peace Road), y la mayoría de los hoteles organiza traslados.
   - q: ¿Qué tiempo hace para correr a finales de noviembre?
     a: 'El tiempo es seco y soleado, con días cálidos: fresco al amanecer y caluroso ya a media mañana. Además, las carreteras apenas tienen sombra. Los corredores suelen llevar gorra, protector solar y electrolitos.'
   - q: ¿Qué se puede hacer en los alrededores después de la carrera?
@@ -20,9 +20,9 @@ faq:
 
 ## Una carrera en ruta en el extremo sur del Sinaí
 
-Imagine la línea de salida: a un lado, el mar Rojo; al otro, montañas de granito de un tono pardo rojizo. Sharm El Sheikh ocupa el extremo meridional de la península del Sinaí. Es una ciudad que gira en torno a los hoteles, los barcos de buceo y las largas carreteras costeras, de modo que correr aquí tiene poco que ver con un maratón urbano.
+Imagine la línea de salida: a un lado, el mar Rojo; al otro, montañas de granito de un tono pardo rojizo. Sharm el-Sheij ocupa el extremo meridional de la península del Sinaí. Es una ciudad que gira en torno a los hoteles, los barcos de buceo y las largas carreteras costeras, de modo que correr aquí tiene poco que ver con un maratón urbano.
 
-El programa de 2026 del Medio Maratón Internacional de Sharm El Sheikh recogía dos distancias:
+El programa de 2026 del Medio Maratón Internacional de Sharm el-Sheij recogía dos distancias:
 
 - **Medio maratón:** 21.1 km
 - **10K:** una carrera en ruta más corta, pensada para quienes empiezan o para el familiar que también quiere su medalla
@@ -66,7 +66,7 @@ Muchos se toman la carrera como un rodaje a ritmo controlado en lugar de persegu
 
 ## Llegar en avión y moverse por la ciudad
 
-El Aeropuerto Internacional de Sharm El Sheikh (SSH) se encuentra justo al norte de la ciudad, cerca de la bahía de Nabq. Muchas ciudades europeas tienen vuelos directos, sobre todo durante la temporada de sol invernal. Desde el aeropuerto, Naama Bay queda a un corto trayecto por la carretera de la Paz.
+El Aeropuerto Internacional de Sharm el-Sheij (SSH) se encuentra justo al norte de la ciudad, cerca de la bahía de Nabq. Muchas ciudades europeas tienen vuelos directos, sobre todo durante la temporada de sol invernal. Desde el aeropuerto, Naama Bay queda a un corto trayecto por la carretera de la Paz.
 
 La mayoría de los hoteles ofrece traslados al aeropuerto, y muchos disponen también de lanzaderas hasta Naama Bay o el Mercado Viejo. Para lo demás están los taxis. Aunque Naama Bay se recorre fácilmente a pie, las distancias entre zonas son demasiado largas, y el calor demasiado intenso, para hacerlas andando.
 

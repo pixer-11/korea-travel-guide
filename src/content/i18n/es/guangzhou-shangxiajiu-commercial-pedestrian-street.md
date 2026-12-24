@@ -2,9 +2,9 @@
 lang: es
 slug: guangzhou-shangxiajiu-commercial-pedestrian-street
 srcHash: '268d33c758c6'
-title: 'Calle peatonal comercial de Shangxiajiu: guía de viaje de Cantón'
-description: 'En el antiguo distrito de Liwan, en Cantón, la calle peatonal de Shangxiajiu reúne edificios porticados de tipo qilou, tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales, todo ello sin coches. 4.3★ (709 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno casco antiguo de Cantón, dentro del distrito de Liwan, la calle de Shangxiajiu es una vía comercial cerrada al tráfico. A lo largo de sus soportales qilou se suceden tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales. Para llegar, tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. Conviene reservarle entre dos y tres horas y, a ser posible, combinar la visita con la isla de Shamian o con los callejones de Xiguan que rodean la calle Enning (Enning Road).
+title: 'Calle peatonal comercial de Shangxiajiu: guía de viaje de Guangzhou'
+description: 'En el antiguo distrito de Liwan, en Guangzhou, la calle peatonal de Shangxiajiu reúne edificios porticados de tipo qilou, tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales, todo ello sin coches. 4.3★ (709 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno casco antiguo de Guangzhou, dentro del distrito de Liwan, la calle de Shangxiajiu es una vía comercial cerrada al tráfico. A lo largo de sus soportales qilou se suceden tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales. Para llegar, tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. Conviene reservarle entre dos y tres horas y, a ser posible, combinar la visita con la isla de Shamian o con los callejones de Xiguan que rodean la calle Enning (Enning Road).
 faq:
   - q: ¿Cómo se llega en metro a la calle peatonal de Shangxiajiu?
     a: Tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. También puede bajarse en la estación Huangsha (líneas 1 y 6), muy práctica si piensa combinar la visita con la isla de Shamian.
@@ -18,7 +18,7 @@ faq:
     a: La isla de Shamian queda a un corto paseo hacia el sur. En la zona de Xiguan, muy cerca, se encuentran la calle Enning con el Museo de Arte de la Ópera Cantonesa, el parque del Lago Liwan, la bahía de los Lichis y el mercado de jade del templo Hualin.
 ---
 
-Antes de fijarse en los escaparates, levante la vista. Por encima de los rótulos de neón y de los percheros con zapatillas rebajadas se extiende una hilera ininterrumpida de qilou: casas-tienda cuyas plantas superiores, apoyadas en columnas, avanzan sobre la acera y forman un largo soportal. Se construyeron así para que la gente pudiera seguir comprando bajo los aguaceros y el calor de mediodía de Cantón, y hoy cumplen esa función exactamente igual que entonces.
+Antes de fijarse en los escaparates, levante la vista. Por encima de los rótulos de neón y de los percheros con zapatillas rebajadas se extiende una hilera ininterrumpida de qilou: casas-tienda cuyas plantas superiores, apoyadas en columnas, avanzan sobre la acera y forman un largo soportal. Se construyeron así para que la gente pudiera seguir comprando bajo los aguaceros y el calor de mediodía de Guangzhou, y hoy cumplen esa función exactamente igual que entonces.
 
 Estamos en Xiguan, el barrio del «Paso Occidental», situado en el distrito de Liwan, que en otros tiempos fue el corazón mercantil de la ciudad. Oficialmente, la calle es la suma de tres vías encadenadas, Shangjiu Road, Xiajiu Road y Dishifu Road, y de ahí procede su nombre. Hoy es a la vez bazar de moda, ruta de picoteo y lección de arquitectura.
 
@@ -33,14 +33,14 @@ Lo que justifica dedicarle una tarde es el escenario. Los soportales marcan un r
 La verdadera exposición son los propios soportales. Si recorre la calle de punta a punta, verá cómo las fachadas van cambiando:
 
 - **Las columnas a pie de calle** sostienen las plantas superiores y crean el paseo cubierto.
-- **En los pisos altos** conviven yeserías de influencia occidental y detalles del estilo de Lingnan, una mezcla nacida del largo contacto comercial de Cantón con el exterior.
+- **En los pisos altos** conviven yeserías de influencia occidental y detalles del estilo de Lingnan, una mezcla nacida del largo contacto comercial de Guangzhou con el exterior.
 - **Las callejuelas laterales** se desprenden de la vía principal y dan paso a estrechos callejones residenciales, donde sobrevive la arquitectura doméstica más antigua de la ciudad.
 
 Para apreciar bien una fachada, salga al centro de la calle, porque desde el soportal solo se ven los escaparates.
 
 ## De ruta gastronómica por Dishifu Road
 
-La comida es el mejor motivo para llegar con hambre. En el tramo de Dishifu Road llevan mucho tiempo instaladas algunas de las casas más veteranas y conocidas de Cantón. Lianxianglou es famosa por su pasta de semillas de loto y sus pasteles de luna, mientras que Taotaoju es una clásica casa de té de dim sum. Ambas funcionan en Xiguan desde hace generaciones.
+La comida es el mejor motivo para llegar con hambre. En el tramo de Dishifu Road llevan mucho tiempo instaladas algunas de las casas más veteranas y conocidas de Guangzhou. Lianxianglou es famosa por su pasta de semillas de loto y sus pasteles de luna, mientras que Taotaoju es una clásica casa de té de dim sum. Ambas funcionan en Xiguan desde hace generaciones.
 
 La gran especialidad local son los postres. Busque los establecimientos que sirven los dos pudines de leche cantoneses:
 
@@ -69,7 +69,7 @@ Algunas costumbres le serán útiles:
 
 En esta calle se paga con el móvil. WeChat Pay y Alipay se usan en todas partes, desde los centros comerciales hasta las ventanillas de comida, y ambas aplicaciones permiten ya a los visitantes extranjeros vincular una tarjeta internacional. Configúrelas antes de llegar, ya que algunos puestos pequeños quizá no acepten tarjetas extranjeras. Lleve también algo de efectivo por si acaso.
 
-En los restaurantes y comercios de Cantón no se acostumbra a dejar propina. Algunas casas de té cobran un suplemento por servicio o por el té, que figura en la carta. En los puestos de ropa independientes es normal regatear un poco, pero no en los centros comerciales ni en las cadenas. Una aplicación de traducción con modo cámara le facilitará leer cartas y etiquetas de precios.
+En los restaurantes y comercios de Guangzhou no se acostumbra a dejar propina. Algunas casas de té cobran un suplemento por servicio o por el té, que figura en la carta. En los puestos de ropa independientes es normal regatear un poco, pero no en los centros comerciales ni en las cadenas. Una aplicación de traducción con modo cámara le facilitará leer cartas y etiquetas de precios.
 
 Los fines de semana acuden más compradores locales que entre semana. Si quiere espacio para detenerse a fotografiar las fachadas, lo más sencillo es ir un día laborable. Los horarios varían de una tienda a otra, así que consulte los de cada restaurante antes de salir.
 

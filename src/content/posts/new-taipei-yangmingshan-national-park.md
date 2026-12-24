@@ -1,12 +1,12 @@
 ---
-title: 'Yangmingshan National Park: New Taipei Travel Guide'
+title: 'Yangmingshan National Park: Taipei Travel Guide'
 description: >-
   Yangmingshan National Park sits just north of central Taipei, reachable by bus
   in under an hour, and is best visited on a weekday morning when the sulfur
   vents at Xiaoyoukeng are still wreathed in mist and the crowds haven't
   arrived.
 country: Taiwan
-region: New Taipei
+region: Taipei
 category: attraction
 pubDate: '2026-07-26T07:08:02.019Z'
 heroImage:
@@ -29,7 +29,7 @@ place:
   lng: 121.5609363
   phone: +886 2 2861 3601
 tags:
-  - new taipei
+  - taipei
   - top attraction
 quickAnswer: Yangmingshan National Park sits just north of central Taipei, reachable by bus in under an hour, and is best visited on a weekday morning when the sulfur vents at Xiaoyoukeng are still wreathed in mist and the crowds haven't arrived. Come for the dormant volcano crater at Qixing Mountain, the steaming fumaroles, and (in season) hot springs and cherry blossoms. Plan on a half or full day. Weekends and the spring flower season pack the shuttle buses and viewing platforms, so go early or midweek if you can.
 faq:
@@ -45,7 +45,7 @@ faq:
     a: Beitou's hot spring district sits just south of the park and is easily combined with a hike, along with the Beitou Thermal Valley and hot spring museum a short walk from Xin Beitou Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go

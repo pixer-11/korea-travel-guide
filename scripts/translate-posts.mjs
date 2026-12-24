@@ -22,6 +22,8 @@ import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { latinDrops } from './lib/latin-drop.mjs';
+import { translatorTalk } from './lib/translator-talk.mjs';
+import { strangeLetters } from './lib/odd-letters.mjs';
 import { upcomingHits, upcomingClauses, stackedSchedule } from './lib/ended-event-tense.mjs';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { srcHashOfPostFile, storedHashIn } from './lib/src-hash.mjs';
@@ -164,7 +166,7 @@ const TOOL = {
 // sentence reads as a plan that fell through. 픽서님 took the Verona opera
 // festival, which ran to its closing night, for a cancelled one.
 const ENDED_SCHEDULE = {
-  Korean: 'Give the dates once as the schedule — "일정은 2026년 9월 20~24일이었습니다", or "2026년 9월 20~24일 일정의 (event)". Any other date is a plain fact about that schedule ("결승 일정은 9월 5일, 장소는 호찌민시였습니다"). Use 예정 at most once in a title, description, answer or paragraph, and never the form "열릴 예정이었던": Korean reads that as an event that was called off. For this edition never the present (열립니다, 진행됩니다, 개최됩니다) and never the outcome (열렸습니다, 진행되었습니다, 개최되었습니다). An always-true fact about the venue avoids those verbs too ("입장은 보통 공연 두 시간 전부터입니다").',
+  Korean: 'Give the dates once as the schedule — "일정은 2026년 9월 20~24일이었습니다", or "2026년 9월 20~24일 일정의 (event)". Any other date is a plain fact about that schedule ("결승 일정은 9월 5일, 장소는 호치민시였습니다"). Use 예정 at most once in a title, description, answer or paragraph, and never the form "열릴 예정이었던": Korean reads that as an event that was called off. For this edition never the present (열립니다, 진행됩니다, 개최됩니다) and never the outcome (열렸습니다, 진행되었습니다, 개최되었습니다). An always-true fact about the venue avoids those verbs too ("입장은 보통 공연 두 시간 전부터입니다").',
   Japanese: 'Give the dates once as the schedule — "会期は2026年9月20日〜24日でした". Any other date is a plain fact about that schedule ("決勝は9月5日、会場はホーチミン市でした"). Use 予定 at most once in a title, description, answer or paragraph. For this edition never the present (行われます, 開催されます) and never the outcome (行われました, 開催されました).',
   'Simplified Chinese': 'Give the dates once as the schedule — "日程为2026年9月20日至24日". Any other date is a plain fact about that schedule ("决赛日期为9月5日，地点为胡志明市"). Do not write 原定: it tells a Chinese reader the plan was changed. Never write 定于, 将于 or 将在.',
   Spanish: 'Give the dates once as the schedule — "Las fechas anunciadas eran del 20 al 24 de septiembre de 2026". Any other date is a plain fact about that schedule ("la final era el 5 de septiembre, en Ciudad Ho Chi Minh"). Use prevista/programada at most once in a title, description, answer or paragraph.',
@@ -178,13 +180,18 @@ const ENDED_SCHEDULE = {
 // one had to be re-translated (82 the weekend of 10-25, 24 a run). A schedule
 // stated as a fact about this edition reads as naturally before as after.
 const EVENT_TIMELESS = {
-  Korean: 'State the dates as the schedule of this edition: "일정은 2026년 9월 20~24일입니다", "2026년 9월 20~24일 일정의 (event)", "결승 일정은 9월 5일, 장소는 호찌민시입니다". Never 열립니다, 진행됩니다, 개최됩니다, 열릴 예정입니다/예정이며, 진행될 예정 — those turn wrong the day after it ends.',
+  Korean: 'State the dates as the schedule of this edition: "일정은 2026년 9월 20~24일입니다", "2026년 9월 20~24일 일정의 (event)", "결승 일정은 9월 5일, 장소는 호치민시입니다". Never 열립니다, 진행됩니다, 개최됩니다, 열릴 예정입니다/예정이며, 진행될 예정 — those turn wrong the day after it ends.',
   Japanese: 'State the dates as the schedule of this edition: "会期は2026年9月20日〜24日です", "決勝は9月5日、会場はホーチミン市です". Never 開催されます, 行われます, 予定です, 開催予定です.',
   'Simplified Chinese': 'State the dates as the schedule of this edition: "日程为2026年9月20日至24日", "决赛日期为9月5日，地点为胡志明市". Never 将于, 将在, 即将, 定于.',
   Spanish: 'State the dates as the schedule of this edition: "Las fechas de la edición de 2026 son del 20 al 24 de septiembre", "la final es el 5 de septiembre, en Ciudad Ho Chi Minh". Never se celebrará, tendrá lugar, se llevará a cabo, se celebra el / se celebra del.',
 };
 
-function prompt(langName, data) {
+// `cityName`: what the place table calls the guide's city in this language. The model
+// was never told, so one city went by two names across its own guides (호찌민 / 호치민), and
+// 163 of the table's own entries were names no guide used (2026-12-25).
+// It stands after the rules, not in them: the rules are cached and must stay the same
+// for every guide of a language.
+function prompt(langName, data, cityName = '') {
   return `Rewrite this English travel guide in ${langName}, as if a native ${langName} travel editor had written it from scratch. Every word of your output must be in ${langName}.
 
 RULES
@@ -206,7 +213,10 @@ RULES
 - Preserve markdown structure exactly: the same "##" headings (translated text), lists, bold, and links with unchanged URLs.
 - Keep the same number of FAQ items, in the same order.
 - Do not add, remove, or embellish facts. Do not add a translator's note.
-${data.ended ? `- This event has ALREADY TAKEN PLACE. The source is written as a record of what was announced; keep it that way.
+${cityName ? `- This site calls ${data.region} "${cityName}" in ${langName}: use exactly that name for the place, in the title too. A station, company or festival that has the name in it keeps its own official form.
+` : ''}${data.oddLetters?.length ? `- A previous attempt wrote ${data.oddLetters.map((o) => `"${o.letter}" (in "${o.around}")`).join(', ')}, which ${langName} does not normally use. Where it is a slip for another letter, or a letter of the other script, write the right one; keep it only where it really is part of a name.
+` : ''}${data.talkFeedback?.length ? `- A previous attempt argued with itself on the page (${data.talkFeedback.map((q) => `"${q}"`).join(', ')}). Settle it first and write only the final wording: no correction, no "the original says", no note.
+` : ''}${data.ended ? `- This event has ALREADY TAKEN PLACE. The source is written as a record of what was announced; keep it that way.
   · TENSE: English can state a date without a tense ("The dates are September 3 and 4"), but Korean, Japanese and Chinese must choose one, and choosing the present makes a finished event read as upcoming. Write it as a record of what was announced, in the past — but say "scheduled" ONCE. Repeated ("was scheduled… was to be held… was planned…") it reads as a plan that fell through, and nothing says this one did.${ENDED_SCHEDULE[langName] ? `\n  · ${langName}: ${ENDED_SCHEDULE[langName]}` : ''}
   · But do NOT claim the event actually happened. "the schedule was" is right; "was held", "took place", "went ahead" are outcomes the source does not state.${data.tenseFeedback?.length ? `
   · A previous attempt wrote ${data.tenseFeedback.map((q) => `"${q}"`).join(', ')}. That reads as still to come, even for a holiday that recurs every year: this page is about THIS dated edition, which is over. Put every such sentence in the past as the announced schedule ("was set for", "the dates were") — not as "was held" or "took place", which claim it happened.` : ''}${data.outcomeFeedback?.length ? `
@@ -333,7 +343,7 @@ function translateParams(langCode, data) {
     max_tokens: NO_FORCED_TOOL ? 24000 : 16000,
     tools: [TOOL],
     tool_choice: toolChoice('submit_translation'),
-    messages: [{ role: 'user', content: cachedRules(prompt(LANGS[langCode], data) + toolOnly('submit_translation')) }],
+    messages: [{ role: 'user', content: cachedRules(prompt(LANGS[langCode], data, PLACE_NAMES[data.region]?.[langCode]) + toolOnly('submit_translation')) }],
   };
 }
 
@@ -529,6 +539,29 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
       return translateOne(langCode, srcId, data, hash, attempt + 1);
     }
     console.log(`     ⚠ ${langCode}/${srcId} — still has Korean glued in after ${attempt} attempts: ${glue.slice(0, 3).join(', ')} (written)`);
+  }
+
+  // The model correcting itself in the text (lib/translator-talk). Kept and logged on
+  // the third attempt: audit-translations then drops the file and the next step refills it.
+  const talk = translatorTalk(glueText, langCode);
+  if (talk.length) {
+    if (attempt < 3) {
+      console.log(`     ↻ ${langCode}/${srcId} — argues with itself on the page (${talk[0].slice(0, 60)}), retrying (attempt ${attempt + 1})`);
+      return translateOne(langCode, srcId, { ...data, talkFeedback: talk.slice(0, 3) }, hash, attempt + 1);
+    }
+    console.log(`     ⚠ ${langCode}/${srcId} — still argues with itself after ${attempt} attempts: ${talk[0].slice(0, 80)} (written)`);
+  }
+
+  // A letter Chinese or Japanese does not write (lib/odd-letters): asked about ONCE, by
+  // name, because it can be right — a singer's name, a sign quoted in its own writing. A
+  // patch is not asked: its other paragraphs were looked at when they were written.
+  const strange = msg.patched ? [] : strangeLetters(glueText, langCode, `${data.title}\n${docOf(data)}`);
+  if (strange.length) {
+    if (!data.oddLetters && attempt < 3) {
+      console.log(`     ↻ ${langCode}/${srcId} — unusual letter ${strange.slice(0, 3).map((o) => `${o.letter} (${o.around})`).join(', ')}, asking once more (attempt ${attempt + 1})`);
+      return translateOne(langCode, srcId, { ...data, oddLetters: strange.slice(0, 6) }, hash, attempt + 1);
+    }
+    console.log(`     · ${langCode}/${srcId} — unusual letter kept: ${strange.slice(0, 4).map((o) => `${o.letter} (${o.around})`).join(', ')}`);
   }
 
   // A ** that does not render. fixCjkBold (at write time, below) repairs the
@@ -809,7 +842,7 @@ for (const f of files) {
   const endedRaw = fm.eventEndDate || fm.eventStartDate;
   const endedDay = endedRaw instanceof Date ? endedRaw.toISOString().slice(0, 10) : String(endedRaw || '').slice(0, 10);
   const ended = fm.category === 'event' && !!endedDay && endedDay < new Date().toISOString().slice(0, 10);
-  const data = { title: fm.title, description: fm.description, quickAnswer: fm.quickAnswer, faq: fm.faq, body, ended, event: fm.category === 'event' };
+  const data = { title: fm.title, description: fm.description, quickAnswer: fm.quickAnswer, faq: fm.faq, body, ended, event: fm.category === 'event', region: String(fm.region ?? '') };
   REGION_OF.set(id, String(fm.region ?? ''));
   // Through the shared reader, so a tool that re-stamps a translation's hash
   // (resync-rating-badges, resync-prose-ratings) computes the identical value.

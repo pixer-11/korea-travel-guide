@@ -37,7 +37,7 @@ faq:
 散策の際にぜひ組み込みたいポイントをいくつかご紹介します:
 
 - 内陸に数歩入ったところにある、ヴュー・リヨン(Vieux Lyon)のトラブール(traboules、小路)と古い建物群
-- 両岸の川景色を楽しめる歩行者専用橋、パスレル・サン=ジョルジュ(Passerelle Saint-Georges)とパスレル・デュ・パレ・ド・ジュスティス(Passerelle du Palais de Justice)
+- 両岸の川景色を楽しめる歩行者専用橋、パスレル・サン＝ジョルジュ(Passerelle Saint-Georges)とパスレル・デュ・パレ・ド・ジュスティス(Passerelle du Palais de Justice)
 - ケ・フュルシロン(Quai Fulchiron)付近にある川辺のベンチや芝生スペース。暖かい夕方にはピクニックの人気スポットに
 - 時折河岸に出現する古本商(bouquinistes)や小さな屋台
 

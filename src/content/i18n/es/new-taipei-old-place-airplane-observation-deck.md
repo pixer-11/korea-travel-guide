@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-taipei-old-place-airplane-observation-deck
-srcHash: '4e4b0f130ff3'
-title: 'Mirador de Aviones Old Place: Guía de Viaje de Nueva Taipéi'
-description: 'El Mirador de Aviones Old Place (老地方看飛機觀景台) se alza sobre Jiantan, en la Ruta de Senderismo de Jiantanshan, dentro del distrito de Zhongshan en Taipéi. Aunque técnicamente queda fuera del centro de Nueva Taipéi, combina de forma natural con una excursión de un día. 4.6★ (4.741 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mirador de Aviones Old Place (老地方看飛機觀景台) se alza sobre Jiantan, en la Ruta de Senderismo de Jiantanshan, dentro del distrito de Zhongshan en Taipéi. Aunque técnicamente queda fuera del centro de Nueva Taipéi, combina de forma natural con una excursión de un día. Está abierto las 24 horas, pero el mejor momento para disfrutarlo —cuando los aviones descienden hacia el Aeropuerto de Songshan con la Torre Taipéi 101 iluminada de fondo— es durante la hora dorada o después del anochecer. Los fines de semana, de 7 a.m. a 6 p.m., el lugar se llena, así que conviene subir un día entre semana por la tarde-noche.
+srcHash: '1634a31f0898'
+title: 'Mirador de Aviones Old Place: Guía de Viaje de Taipéi'
+description: 'El Mirador de Aviones Old Place (老地方看飛機觀景台) es una plataforma en la ladera, en la Ruta de Senderismo de Jiantanshan (distrito de Zhongshan, Taipéi), desde la que se ven bajar los aviones hacia el aeropuerto de Songshan. 4.6★ (4.741 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Mirador de Aviones Old Place (老地方看飛機觀景台) se alza sobre Jiantan, en la Ruta de Senderismo de Jiantanshan, dentro del distrito de Zhongshan en Taipéi. Se sube a pie en 20 o 30 minutos por escalones de piedra. Está abierto las 24 horas, pero el mejor momento para disfrutarlo —cuando los aviones descienden hacia el Aeropuerto de Songshan con la Torre Taipéi 101 iluminada de fondo— es durante la hora dorada o después del anochecer. Los fines de semana, de 7 a.m. a 6 p.m., el lugar se llena, así que conviene subir un día entre semana por la tarde-noche.
 faq:
   - q: ¿Cómo se llega al Mirador de Aviones Old Place?
     a: Hay que tomar el MRT (Línea Roja) hasta la Estación Jiantan y caminar hasta la entrada de la Ruta de Senderismo de Jiantanshan, cerca del Callejón 165 de la calle Tongbei. La subida por escalones de piedra toma entre 20 y 30 minutos.
@@ -24,7 +24,7 @@ Ese hueco en el follaje es el Mirador de Aviones Old Place, una plataforma senci
 
 ## Por qué la gente sube hasta aquí
 
-Los aviones llegan bajos, tan cerca que se puede leer el logotipo de la aerolínea, y luego vuelven a inclinarse y desaparecen tras las colinas. Los fotógrafos instalan sus trípodes una hora antes del atardecer para no perderse justo ese instante. La calificación del lugar —un casi perfecto 4.6 entre miles de reseñas— no es exageración: se la ha ganado gracias a esos diez segundos en que un avión se desliza junto a las luces de la torre.
+Los aviones llegan bajos, tan cerca que se puede leer el logotipo de la aerolínea, y luego vuelven a inclinarse y desaparecen tras las colinas. Los fotógrafos instalan sus trípodes una hora antes del atardecer para no perderse justo ese instante. Son unos diez segundos, los que tarda el avión en deslizarse junto a las luces de la torre.
 
 No es ningún secreto. Es normal encontrarse con otros excursionistas, otros trípodes y otras personas esperando la misma toma.
 

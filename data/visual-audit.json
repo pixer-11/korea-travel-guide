@@ -9618,6 +9618,12 @@
   "reason": "event publish gate: Performer with M Countdown mic, event-related photo",
   "at": "2026-11-15T20:46:10.969Z"
  },
+ "chiba-hiyodori-zaka\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg/3840px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg": {
+  "slug": "chiba-hiyodori-zaka",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the bamboo path itself, not the signs at its entrance — Bamboo grove path matches hidden-gem nature walk venue",
+  "at": "2026-12-24T22:10:26.344Z"
+ },
  "chiba-hiyodori-zaka\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_01.jpg/1920px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_01.jpg": {
   "slug": "chiba-hiyodori-zaka",
   "verdict": "MATCH",

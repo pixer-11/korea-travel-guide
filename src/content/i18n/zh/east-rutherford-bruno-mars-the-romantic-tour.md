@@ -2,9 +2,9 @@
 lang: zh
 slug: east-rutherford-bruno-mars-the-romantic-tour
 srcHash: 'b472b0f9e16c'
-title: 布鲁诺·马尔斯“浪漫巡回演唱会”（The Romantic Tour）东卢瑟福站演出要点
-description: 布鲁诺·马尔斯“浪漫巡回演唱会”（The Romantic Tour）在新泽西州东卢瑟福（East Rutherford）大都会人寿体育场（MetLife Stadium）连演六晚，日程为2026年8月21日至26日。
-quickAnswer: 布鲁诺·马尔斯“浪漫巡回演唱会”（The Romantic Tour）在新泽西州东卢瑟福（East Rutherford）大都会人寿体育场（MetLife Stadium）连演六晚，日程为2026年8月21日至26日。这轮巡演主打体育场级别的舞台制作，曲目围绕“Die with a Smile”和“APT.”等近年热门单曲展开。门票通过Ticketmaster发售。新泽西公共交通（NJ Transit）的梅多兰兹铁路线（Meadowlands Rail Line）直通体育场；在场馆区停车需持提前购买的停车证。
+title: 布鲁诺·马尔斯“浪漫巡回演唱会”（The Romantic Tour）东拉瑟福德站演出要点
+description: 布鲁诺·马尔斯“浪漫巡回演唱会”（The Romantic Tour）在新泽西州东拉瑟福德（East Rutherford）大都会人寿体育场（MetLife Stadium）连演六晚，日程为2026年8月21日至26日。
+quickAnswer: 布鲁诺·马尔斯“浪漫巡回演唱会”（The Romantic Tour）在新泽西州东拉瑟福德（East Rutherford）大都会人寿体育场（MetLife Stadium）连演六晚，日程为2026年8月21日至26日。这轮巡演主打体育场级别的舞台制作，曲目围绕“Die with a Smile”和“APT.”等近年热门单曲展开。门票通过Ticketmaster发售。新泽西公共交通（NJ Transit）的梅多兰兹铁路线（Meadowlands Rail Line）直通体育场；在场馆区停车需持提前购买的停车证。
 faq:
   - q: 布鲁诺·马尔斯在大都会人寿体育场的演出具体是哪几天？
     a: 公布的演出日期为2026年8月21日至26日，共六晚。具体场次以各张门票上标注的日期为准，因为体育场连演的各场细节往往不尽相同。
@@ -26,7 +26,7 @@ faq:
 
 ## 前往大都会人寿体育场
 
-大都会人寿体育场位于新泽西州东卢瑟福（East Rutherford）的梅多兰兹体育中心（Meadowlands Sports Complex），在曼哈顿以西约8英里处。对乐迷来说，最稳妥的方式是乘坐新泽西公共交通（NJ Transit）的梅多兰兹铁路线（Meadowlands Rail Line）：活动日会从纽约宾夕法尼亚车站（New York Penn Station）和锡考克斯枢纽站（Secaucus Junction）开出专列，直达体育场，列车标示为“Meadowlands Rail Service”。活动日另有巴士从曼哈顿的港务局巴士总站（Port Authority Bus Terminal）发车。
+大都会人寿体育场位于新泽西州东拉瑟福德（East Rutherford）的梅多兰兹体育中心（Meadowlands Sports Complex），在曼哈顿以西约8英里处。对乐迷来说，最稳妥的方式是乘坐新泽西公共交通（NJ Transit）的梅多兰兹铁路线（Meadowlands Rail Line）：活动日会从纽约宾夕法尼亚车站（New York Penn Station）和锡考克斯枢纽站（Secaucus Junction）开出专列，直达体育场，列车标示为“Meadowlands Rail Service”。活动日另有巴士从曼哈顿的港务局巴士总站（Port Authority Bus Terminal）发车。
 
 自驾方面，体育场四周虽然遍布停车场，但车位很快就会停满，而且通常需持提前购买的停车证。拼车前往，或乘网约车在指定停车场下车，都比现场找车位省时。如此规模的体育场演出，到场一般要预留90分钟。
 
@@ -38,7 +38,7 @@ faq:
 
 ## 演出日程一览
 
-六场演出中包括8月21日至22日前后的工作日夜场。与周末场相比，工作日场次通常余票更多，排队也更短。每逢大都会人寿体育场有连演，东卢瑟福及邻近锡考克斯（Secaucus）的酒店价格往往会上涨。
+六场演出中包括8月21日至22日前后的工作日夜场。与周末场相比，工作日场次通常余票更多，排队也更短。每逢大都会人寿体育场有连演，东拉瑟福德及邻近锡考克斯（Secaucus）的酒店价格往往会上涨。
 
 ## 周边餐饮与住宿
 

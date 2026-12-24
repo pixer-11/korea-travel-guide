@@ -252,6 +252,16 @@ jobs:
             --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
             --data-urlencode "text=$TXT" >/dev/null || true
 
+      # A new city's name in ko/ja/es/zh before its first guide is translated: the
+      # translator is told what the site calls the city (2026-12-25). Asks the model
+      # only for names the table lacks, so a normal day costs nothing. The step
+      # further down stays for a name that failed here.
+      - name: Name new cities first (ko/ja/es/zh)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/build-place-names.mjs || true
+
       # Translate the newly-generated posts into ko/ja/es/zh BEFORE committing, so
       # every post ships with its translations in the same push (no English-only
       # window). Resumable: only untranslated posts are done. continue-on-error so

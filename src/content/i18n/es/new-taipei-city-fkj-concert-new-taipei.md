@@ -2,12 +2,12 @@
 lang: es
 slug: new-taipei-city-fkj-concert-new-taipei
 srcHash: 'df1b13d69d40'
-title: 'Concierto de FKJ en Nueva Taipéi: fechas, entradas y recinto (Nueva Taipéi)'
-description: El concierto de FKJ en Nueva Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en Xinzhuang.
-quickAnswer: El concierto de FKJ en Nueva Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en el distrito de Xinzhuang. La parada de metro más próxima es la estación Xinzhuang Fuduxin, en la línea Circular. Las entradas, la hora de apertura de puertas y las zonas de acceso figuran en la propia entrada y en la página de venta del concierto.
+title: 'Concierto de FKJ en Nuevo Taipéi: fechas, entradas y recinto (Nuevo Taipéi)'
+description: El concierto de FKJ en Nuevo Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en Xinzhuang.
+quickAnswer: El concierto de FKJ en Nuevo Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en el distrito de Xinzhuang. La parada de metro más próxima es la estación Xinzhuang Fuduxin, en la línea Circular. Las entradas, la hora de apertura de puertas y las zonas de acceso figuran en la propia entrada y en la página de venta del concierto.
 faq:
-  - q: ¿Cuándo y dónde actúa FKJ en Nueva Taipéi?
-    a: FKJ toca el 8 de diciembre de 2026 en ZEPP New Taipei, en el distrito de Xinzhuang de Nueva Taipéi.
+  - q: ¿Cuándo y dónde actúa FKJ en Nuevo Taipéi?
+    a: FKJ toca el 8 de diciembre de 2026 en ZEPP New Taipei, en el distrito de Xinzhuang de Nuevo Taipéi.
   - q: ¿Cómo se llega a ZEPP New Taipei en transporte público?
     a: La parada más cercana es la estación Xinzhuang Fuduxin, en la línea Circular. Al distrito también llegan las paradas de Xinzhuang de la línea Naranja y el metro del aeropuerto de Taoyuan. Con una tarjeta EasyCard se puede viajar en todas estas líneas.
   - q: ¿Cómo funciona el acceso a un concierto de pie en una sala Zepp de Taiwán?
@@ -22,7 +22,7 @@ Imagine un escenario que se parece más a un estudio abarrotado que a un montaje
 
 ## Una noche en Xinzhuang
 
-La cita es el martes 8 de diciembre de 2026 en ZEPP New Taipei, una de las salas de la cadena Zepp, nacida en Japón. El recinto se encuentra en Fuduxin, el barrio administrativo y comercial más reciente del distrito de Xinzhuang, en el oeste de Nueva Taipéi.
+La cita es el martes 8 de diciembre de 2026 en ZEPP New Taipei, una de las salas de la cadena Zepp, nacida en Japón. El recinto se encuentra en Fuduxin, el barrio administrativo y comercial más reciente del distrito de Xinzhuang, en el oeste de Nuevo Taipéi.
 
 La hora de apertura de puertas, la de inicio y las zonas de entrada figuran en la propia entrada y en la página de venta del concierto.
 
@@ -53,7 +53,7 @@ Las salas Zepp están pensadas justamente para este tipo de conciertos. La pista
 
 La visibilidad le sienta bien a FKJ. Desde las primeras filas de la pista se puede seguir qué instrumento toma en cada momento y cuándo pisa el pedal de bucles. Más atrás, los niveles elevados ofrecen una vista más despejada por encima de las cabezas, y muchos seguidores que repiten eligen ese sitio para los repertorios cargados de bucles.
 
-En diciembre, las noches de Nueva Taipéi son frescas y a menudo húmedas. Dentro, en cambio, una pista llena de gente de pie se calienta enseguida. Por eso la mayoría prefiere una prenda ligera, fácil de quitar y llevar en la mano, antes que un abrigo grueso.
+En diciembre, las noches de Nuevo Taipéi son frescas y a menudo húmedas. Dentro, en cambio, una pista llena de gente de pie se calienta enseguida. Por eso la mayoría prefiere una prenda ligera, fácil de quitar y llevar en la mano, antes que un abrigo grueso.
 
 ## El acceso por número de entrada
 
@@ -74,4 +74,4 @@ La zona de Fuduxin es mayoritariamente nueva: edificios gubernamentales, centros
 
 Si dispone de una tarde libre, el Xinzhuang antiguo queda a un corto trayecto. La **calle antigua de Xinzhuang (Xinzhuang Old Street)** y los callejones del templo que la rodean figuran entre las calles más antiguas del distrito. En esa misma zona se alinean los puestos de tentempiés del mercado nocturno de la calle del templo, una opción más barata y con un ambiente más local que las plantas de los centros comerciales.
 
-Muchos visitantes extranjeros se alojan en el centro de Taipéi en lugar de en Nueva Taipéi y simplemente se desplazan en metro para la noche del concierto. Para quien sale en avión desde Taoyuan, dormir en Xinzhuang también resulta práctico, ya que el metro del aeropuerto deja las terminales a un paso a la mañana siguiente.
+Muchos visitantes extranjeros se alojan en el centro de Taipéi en lugar de en Nuevo Taipéi y simplemente se desplazan en metro para la noche del concierto. Para quien sale en avión desde Taoyuan, dormir en Xinzhuang también resulta práctico, ya que el metro del aeropuerto deja las terminales a un paso a la mañana siguiente.

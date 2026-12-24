@@ -2,9 +2,9 @@
 lang: es
 slug: downtown-dubai-the-dubai-fountain
 srcHash: '69b9211f605c'
-title: 'La Fuente de Dubái: Guía de viaje de Downtown Dubái (4,8★)'
+title: 'La Fuente de Dubái: Guía de viaje de Downtown Dubai (4,8★)'
 description: La Fuente de Dubái (The Dubai Fountain) actúa en el lago artificial a los pies del Burj Khalifa, con chorros que alcanzan hasta 140 metros al ritmo de la música y las luces de colores. 4,8★ (139.098 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: 'La Fuente de Dubái actúa en el lago artificial a los pies del Burj Khalifa, con chorros que alcanzan hasta 140 metros al ritmo de la música y las luces de colores. Los espectáculos nocturnos son cada 30 minutos, de 18:00 a 23:00, hay otros dos a primera hora de la tarde y verlos desde el paseo marítimo es gratis: llega al menos 20 minutos antes para conseguir un buen sitio junto a la barandilla. Es una de las atracciones más concurridas de Downtown Dubái, así que conviene planificar la visita teniendo en cuenta las multitudes en lugar de esperar tranquilidad.'
+quickAnswer: 'La Fuente de Dubái actúa en el lago artificial a los pies del Burj Khalifa, con chorros que alcanzan hasta 140 metros al ritmo de la música y las luces de colores. Los espectáculos nocturnos son cada 30 minutos, de 18:00 a 23:00, hay otros dos a primera hora de la tarde y verlos desde el paseo marítimo es gratis: llega al menos 20 minutos antes para conseguir un buen sitio junto a la barandilla. Es una de las atracciones más concurridas de Downtown Dubai, así que conviene planificar la visita teniendo en cuenta las multitudes en lugar de esperar tranquilidad.'
 faq:
   - q: ¿Cuánto cuesta ver La Fuente de Dubái?
     a: Verla desde el paseo marítimo es gratis. Existen opciones de pago si quieres asiento garantizado, como una mesa en un restaurante frente al agua o un paseo en barco por la fuente, pero no se necesita entrada para simplemente colocarte junto a la barandilla.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego a La Fuente de Dubái en metro?
     a: Toma la Línea Roja (Red Line) hasta la estación Burj Khalifa/Dubai Mall Station, luego sigue la pasarela peatonal hacia el interior del Dubai Mall y toma la salida en dirección al paseo de la fuente.
   - q: ¿Hay mucha gente?
-    a: 'Sí: es una de las atracciones más visitadas de Downtown Dubái. Las noches entre semana son más tranquilas que los fines de semana, y llegar 20 minutos antes del horario del espectáculo ayuda a conseguir un buen lugar junto a la barandilla.'
+    a: 'Sí: es una de las atracciones más visitadas de Downtown Dubai. Las noches entre semana son más tranquilas que los fines de semana, y llegar 20 minutos antes del horario del espectáculo ayuda a conseguir un buen lugar junto a la barandilla.'
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Es un espectáculo genuinamente bien valorado, y uno de los shows gratuitos más
 
 ## Cómo llegar
 
-La fuente se encuentra justo a las afueras del Dubai Mall, a los pies del Burj Khalifa, en pleno corazón de Downtown Dubái. La estación de metro más cercana es Burj Khalifa/Dubai Mall Station, en la Línea Roja (Red Line), conectada al centro comercial mediante una pasarela con aire acondicionado.
+La fuente se encuentra justo a las afueras del Dubai Mall, a los pies del Burj Khalifa, en pleno corazón de Downtown Dubai. La estación de metro más cercana es Burj Khalifa/Dubai Mall Station, en la Línea Roja (Red Line), conectada al centro comercial mediante una pasarela con aire acondicionado.
 
 Desde allí, camina a través del Dubai Mall hacia la sección de la Cascada (Waterfall)/Souk, siguiendo las señales que indican la salida hacia la fuente en el paseo marítimo. En los meses más frescos, muchos visitantes prefieren caminar por el sendero exterior a lo largo del Mohammed Bin Rashid Boulevard, que ofrece vistas del Burj Khalifa durante todo el trayecto.
 

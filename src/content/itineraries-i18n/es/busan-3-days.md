@@ -2,7 +2,7 @@
 lang: es
 slug: busan-3-days
 sourceHash: e80d25e44719feb98e661173eee40cbe842dae40
-sourceText: 2da61493271b35346e11a833bd98c089e8545695
+sourceText: 6373858ea078f8ff3aa0ebe4d59efb7a274aec2e
 title: 'Itinerario de 3 días por Busan: mercados, costa y aldeas de montaña'
 description: Contemple el puerto de Busan, recorra el Mercado Gukje y suba por los callejones de Gamcheon Culture Village. Siga la costa hasta Haeundae y dedique el último día al templo sobre los acantilados, el puerto pesquero de Cheongsapo y el Mercado Tradicional de Haeundae.
 quickAnswer: Empiece en la Torre de Busan y el Parque Yongdusan y pase la tarde en el Mercado Gukje y Gamcheon Culture Village. El segundo día camine sobre el mar en el Mirador Oryukdo Skywalk, vea arte contemporáneo en MUSEUM 1 y pase la tarde-noche en la playa de Haeundae. El tercero visite el Templo Haedong Yonggungsa, recorra Cheongsapo por la tarde y cene en el Mercado Tradicional de Haeundae.
@@ -33,7 +33,7 @@ whys:
   busan-museum-1: Dedique la tarde a descubrir la colección de arte y diseño contemporáneos en Centum City. Entre semana encontrará menos gente en las salas que las tardes de fin de semana.
   busan-haeundae: Pasee por la playa de 1,5 km y siga el sendero costero de la Isla Dongbaek. En verano, vaya al atardecer para evitar las horas de más calor y las aglomeraciones.
   busan-haedong-yonggungsa-temple: Desde el templo, en los acantilados de roca volcánica de Gijang, observe cómo rompen las olas contra las rocas. Vaya temprano por la mañana, sobre todo los fines de semana, cuando se llena de gente.
-  busan-cheongsapo: Dedique dos horas y media de la tarde a buscar el faro a rayas, ver los viveros de peces del puerto y caminar sobre el agua por la pasarela Daritdol Skywalk. Después, vuelva a Haeundae para cenar.
+  busan-cheongsapo: Dedique dos horas y media de la tarde a ver los dos faros de la bocana, uno rojo y otro blanco, los viveros de peces del puerto y el mar bajo los pies en la pasarela Daritdol Skywalk. Después, vuelva a Haeundae para cenar.
   busan-haeundae-traditional-market: Llegue con hambre y dedique una hora a cenar de puesto en puesto en este callejón cubierto detrás de la playa de Haeundae. Lleve efectivo para los puestos pequeños y cuente con más gente los fines de semana.
 rainWhys: {}
 ---

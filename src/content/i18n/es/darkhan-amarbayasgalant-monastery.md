@@ -2,11 +2,11 @@
 lang: es
 slug: darkhan-amarbayasgalant-monastery
 srcHash: '526940fc5676'
-title: 'Monasterio de Amarbayasgalant: guía de viaje desde Darjan (4.6★)'
-description: 'Fundado en 1727, en plena dinastía Qing, el monasterio budista de Amarbayasgalant se alza en el remoto valle del Iven, en la provincia de Selenge, y se suele llegar a él por carretera desde Darjan (Darkhan). 4.6★ (296 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Fundado en 1727, en plena dinastía Qing, el monasterio budista de Amarbayasgalant se alza en el remoto valle del Iven, en la provincia de Selenge, y lo habitual es llegar por carretera desde Darjan (Darkhan). Conviene reservarle un día entero o incluso pasar allí la noche, ya que el último tramo del camino no está asfaltado y los patios se encuentran más vacíos a primera y a última hora. Aquí no figura ningún horario de apertura ni de ceremonias, así que infórmese sobre el terreno antes de ir.
+title: 'Monasterio de Amarbayasgalant: guía de viaje desde Darkhan (4.6★)'
+description: 'Fundado en 1727, en plena dinastía Qing, el monasterio budista de Amarbayasgalant se alza en el remoto valle del Iven, en la provincia de Selenge, y se suele llegar a él por carretera desde Darkhan. 4.6★ (296 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Fundado en 1727, en plena dinastía Qing, el monasterio budista de Amarbayasgalant se alza en el remoto valle del Iven, en la provincia de Selenge, y lo habitual es llegar por carretera desde Darkhan. Conviene reservarle un día entero o incluso pasar allí la noche, ya que el último tramo del camino no está asfaltado y los patios se encuentran más vacíos a primera y a última hora. Aquí no figura ningún horario de apertura ni de ceremonias, así que infórmese sobre el terreno antes de ir.
 faq:
-  - q: ¿Cómo se llega al monasterio de Amarbayasgalant desde Darjan?
+  - q: ¿Cómo se llega al monasterio de Amarbayasgalant desde Darkhan?
     a: Por carretera, con un conductor contratado y, a ser posible, en todoterreno. Parte del recorrido discurre por carretera asfaltada, pero la aproximación final a través del valle del Iven es una larga pista sin asfaltar y casi sin señalizar.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Reserve entre dos y tres horas para los templos y la subida a la estupa de la colina, sin olvidar el tiempo de viaje por caminos en mal estado. Muchos visitantes prefieren pasar la noche en un campamento de yurtas cercano en lugar de volver con prisas.
@@ -34,9 +34,9 @@ El plano responde al modelo imperial chino. Un eje central avanza hacia el norte
 
 Calcule entre dos y tres horas para los templos y la colina. Como en el monasterio viven y estudian monjes, algunas puertas permanecen cerradas mientras se celebran los rituales.
 
-## Cómo llegar desde Darjan
+## Cómo llegar desde Darkhan
 
-La mayoría de los visitantes llega por carretera, bien con un desvío desde Darjan, bien de camino entre Ulán Bator y Erdenet. La carretera asfaltada solo cubre una parte del trayecto. Para la aproximación final hay que recorrer una larga pista de tierra y grava que cruza el valle y que, cuando llueve, se llena de surcos.
+La mayoría de los visitantes llega por carretera, bien con un desvío desde Darkhan, bien de camino entre Ulán Bator y Erdenet. La carretera asfaltada solo cubre una parte del trayecto. Para la aproximación final hay que recorrer una larga pista de tierra y grava que cruza el valle y que, cuando llueve, se llena de surcos.
 
 - Contrate a un conductor con un todoterreno que conozca bien el desvío, ya que apenas hay señalización.
 - Lleve agua y algo de comer, porque cerca del monasterio hay pocas opciones para alimentarse.

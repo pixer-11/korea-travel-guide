@@ -38,7 +38,7 @@
     "ko": "아리산 국가삼림유락구",
     "ja": "阿里山国家森林遊楽区",
     "es": "Área Recreativa Forestal Nacional de Alishan",
-    "zh": "阿里山國家森林遊樂區"
+    "zh": "阿里山国家森林游乐区"
   },
   "American Museum of Natural History": {
     "ko": "미국 자연사 박물관",
@@ -256,7 +256,7 @@
   "Chiayi Performing Arts Center": {
     "ko": "자이 공연예술센터",
     "ja": "嘉義県表演芸術センター",
-    "zh": "嘉義縣表演藝術中心"
+    "zh": "嘉义县表演艺术中心"
   },
   "Chin Swee Caves Temple": {
     "ko": "친수이 동굴사원",
@@ -347,7 +347,7 @@
     "ko": "어롼비 등대",
     "ja": "鵝鑾鼻灯台",
     "es": "Faro de Eluanbi",
-    "zh": "鵝鑾鼻燈塔"
+    "zh": "鹅銮鼻灯塔"
   },
   "Erawan National Park": {
     "ko": "에라완 국립공원",
@@ -400,7 +400,7 @@
   "Fushan Botanical Garden": {
     "ko": "푸산 식물원",
     "ja": "福山植物園",
-    "zh": "福山植物園"
+    "zh": "福山植物园"
   },
   "Fushimi Inari Taisha": {
     "ko": "후시미 이나리 타이샤",
@@ -513,7 +513,7 @@
     "ko": "홋카이도 신궁",
     "ja": "北海道神宮",
     "es": "Santuario Hokkaidō",
-    "zh": "北海道神宮"
+    "zh": "北海道神宫"
   },
   "Hollyhock House": {
     "ko": "홀리혹 하우스",
@@ -531,13 +531,13 @@
     "ko": "홍콩역사박물관",
     "ja": "香港文化博物館",
     "es": "Museo del Patrimonio de Hong Kong",
-    "zh": "香港文化博物館"
+    "zh": "香港文化博物馆"
   },
   "Hong Kong Museum of Art": {
     "ko": "홍콩예술관",
     "ja": "香港芸術館",
     "es": "Museo de Arte de Hong Kong",
-    "zh": "香港藝術館"
+    "zh": "香港艺术馆"
   },
   "Hong Kong Museum of History": {
     "ko": "홍콩 역사박물관",
@@ -555,13 +555,13 @@
     "ko": "홍콩과학관",
     "ja": "香港科学館",
     "es": "Museo de Ciencias de Hong Kong",
-    "zh": "香港科學館"
+    "zh": "香港科学馆"
   },
   "Hong Kong Space Museum": {
     "ko": "홍콩우주박물관",
     "ja": "香港太空館",
     "es": "Museo Espacial de Hong Kong",
-    "zh": "香港太空館"
+    "zh": "香港太空馆"
   },
   "Howrah Bridge": {
     "ko": "하우라 대교",
@@ -572,7 +572,7 @@
   "Hsinchu Zoo": {
     "ko": "신주 동물원",
     "ja": "新竹市立動物園",
-    "zh": "新竹市立動物園"
+    "zh": "新竹市立动物园"
   },
   "Hualien Cultural and Creative Industries Park": {
     "ko": "화롄 문화창의산업원구",
@@ -746,7 +746,7 @@
     "zh": "科莫多国家公园"
   },
   "Konya Tropical Butterfly Garden": {
-    "ko": "코니아 열대나비정원",
+    "ko": "콘야 열대나비정원",
     "ja": "コンヤ熱帯蝶園",
     "es": "Jardín Tropical de Mariposas de Konya",
     "zh": "科尼亚热带蝴蝶园"
@@ -765,7 +765,7 @@
   "Kushida Shrine": {
     "ko": "구시다 신사",
     "ja": "櫛田神社",
-    "zh": "檛田神社"
+    "zh": "栉田神社"
   },
   "Lafayette Miami": {},
   "Lalbagh Botanical Garden": {
@@ -784,12 +784,12 @@
     "ko": "란양 박물관",
     "ja": "蘭陽博物館",
     "es": "Museo Lanyang",
-    "zh": "蘭陽博物館"
+    "zh": "兰阳博物馆"
   },
   "Lavender Garden (Cameron Lavender)": {
     "ko": "카메론 라벤더 가든",
     "ja": "キャメロン・ラベンダー・ガーデン",
-    "zh": "金馬崙薰衣草花園"
+    "zh": "金马仑薰衣草花园"
   },
   "Lee Kong Chian Natural History Museum, Singapore": {
     "ko": "리콩치안 자연사 박물관",
@@ -850,7 +850,7 @@
   "Man Mo Temple": {
     "ko": "문무 사원",
     "ja": "文武廟",
-    "zh": "文武廟"
+    "zh": "文武庙"
   },
   "Manchinro": {
     "ko": "만친로",
@@ -1327,7 +1327,7 @@
   "Sheung Yiu Folk Museum": {
     "ko": "샹유 민속 박물관",
     "ja": "上窰民俗文物館",
-    "zh": "上窰民俗文物館"
+    "zh": "上窑民俗文物馆"
   },
   "Shifen Waterfall": {
     "ko": "십분 폭포",
@@ -1377,7 +1377,7 @@
   "Souk Deira": {
     "ko": "데이라 수크",
     "ja": "デイラ・スーク",
-    "zh": "迪拉市场"
+    "zh": "德拉市场"
   },
   "Southern Branch of the National Palace Museum": {
     "ko": "국립고궁박물원 남부원구",
@@ -1464,7 +1464,7 @@
     "ko": "타로코 국립공원",
     "ja": "太魯閣国家公園",
     "es": "Parque Nacional de Taroko",
-    "zh": "太魯閣國家公園"
+    "zh": "太鲁阁国家公园"
   },
   "Temple du Change": {
     "ko": "탕플 뒤 샹주",

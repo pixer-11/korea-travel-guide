@@ -2,9 +2,9 @@
 lang: es
 slug: sun-moon-lake-formosan-aboriginal-culture-village
 srcHash: '0c37fb549631'
-title: 'Formosan Aboriginal Culture Village: guía de viaje del lago Sun Moon'
-description: 'Formosan Aboriginal Culture Village es un parque temático en la ladera de la orilla sur del lago Sun Moon que combina un recorrido en teleférico, espectáculos de danza indígena y atracciones. 4.4★ (32,860 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Formosan Aboriginal Culture Village es un parque temático en la ladera de la orilla sur del lago Sun Moon que combina un recorrido en teleférico, espectáculos de danza indígena y atracciones. Dedícale entre 4 y 6 horas, sube en el teleférico Sun Moon Lake Ropeway desde la entrada junto al lago y organiza tu horario según el tablón de espectáculos de la entrada. Los días laborables de 10:00 a 17:00 son los más tranquilos; los fines de semana se llena a partir de las 11:00, así que conviene llegar a la apertura.
+title: 'Formosan Aboriginal Culture Village: guía de viaje del Lago del Sol y la Luna'
+description: 'Formosan Aboriginal Culture Village es un parque temático en la ladera de la orilla sur del Lago del Sol y la Luna que combina un recorrido en teleférico, espectáculos de danza indígena y atracciones. 4.4★ (32,860 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Formosan Aboriginal Culture Village es un parque temático en la ladera de la orilla sur del Lago del Sol y la Luna que combina un recorrido en teleférico, espectáculos de danza indígena y atracciones. Dedícale entre 4 y 6 horas, sube en el teleférico Sun Moon Lake Ropeway desde la entrada junto al lago y organiza tu horario según el tablón de espectáculos de la entrada. Los días laborables de 10:00 a 17:00 son los más tranquilos; los fines de semana se llena a partir de las 11:00, así que conviene llegar a la apertura.
 faq:
   - q: ¿Cómo se llega a Formosan Aboriginal Culture Village?
     a: 'Se puede tomar el teleférico Sun Moon Lake Ropeway desde la estación junto al lago, cerca del pueblo de Ita Thao: es un recorrido panorámico de 15 a 20 minutos que lleva directamente al interior del parque. También se puede ir en coche o en autobús lanzadera hasta la entrada por carretera.'
@@ -28,7 +28,7 @@ Es un lugar extraño y con muchas capas: mitad parque de atracciones, mitad muse
 
 La mayoría de los visitantes llega en el teleférico Sun Moon Lake Ropeway, un recorrido de 1.87 km que conecta la entrada del parque junto al lago, cerca del pueblo de Ita Thao, con la zona cultural situada en lo alto de la colina. Solo el trayecto dura entre 15 y 20 minutos en cada sentido y ofrece una vista aérea de las aguas turquesas del lago y de las colinas boscosas.
 
-También existe una entrada por carretera para quienes lleguen en coche o en autobús lanzadera desde Shuili o Ita Thao. En cualquier caso, conviene contar el cruce en teleférico como parte de la visita en sí misma, y no solo como transporte: es una de las mejores vistas del lago Sun Moon que se pueden conseguir sin necesidad de caminar.
+También existe una entrada por carretera para quienes lleguen en coche o en autobús lanzadera desde Shuili o Ita Thao. En cualquier caso, conviene contar el cruce en teleférico como parte de la visita en sí misma, y no solo como transporte: es una de las mejores vistas del Lago del Sol y la Luna que se pueden conseguir sin necesidad de caminar.
 
 ## Qué ver y hacer
 
@@ -53,7 +53,7 @@ Los fines de semana el parque se llena rápido a partir de las 11:00 y sigue as�
 
 ## Cómo visitarlo como un local
 
-Se trata de una de las atracciones más visitadas de la región del lago Sun Moon, por lo que evitar las aglomeraciones debería ser la estrategia principal, más que confiar en encontrar un rincón tranquilo. Recibe un tráfico intenso de turismo tanto nacional como internacional, así que no hay que esperar un lugar poco concurrido.
+Se trata de una de las atracciones más visitadas de la región del Lago del Sol y la Luna, por lo que evitar las aglomeraciones debería ser la estrategia principal, más que confiar en encontrar un rincón tranquilo. Recibe un tráfico intenso de turismo tanto nacional como internacional, así que no hay que esperar un lugar poco concurrido.
 
 - Es mejor comprar el combo de entradas (acceso al parque más teleférico) en la estación del teleférico junto al lago, en lugar de esperar a estar ya dentro
 - Conviene dirigirse directamente al primer espectáculo indígena del día antes de que se llene el anfiteatro: los horarios se publican en la entrada y el espacio se ocupa rápido en cuanto llegan los autobuses turísticos

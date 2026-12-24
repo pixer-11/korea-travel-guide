@@ -1,6 +1,6 @@
 ---
 title: Haeundae in Busan
-description: Haeundae Beach sits at the end of Busan Metro Line 2 (Haeundae Station, Exit 3 or 5, then a 10–15 minute walk down Guemgangno or Haeundaehaebyeon-ro), with the 1.5 km sand strip, the Dongbaek Island coastal walk, and the Sea Life Busan Aquarium all within a 20-minute walk of each other.
+description: 'Haeundae is Busan''s best-known beach: 1.5 km of sand between the pine-covered headland of Dongbaekseom in the west and Mipo, where the coastal train starts, in the east. Haeundae Station (Line 2, Exit 3 or 5) is five to ten minutes away on foot.'
 region: Busan
 country: South Korea
 category: attraction
@@ -16,57 +16,69 @@ gallery:
     license: wikimedia
     source: https://commons.wikimedia.org/wiki/File:U-dong,_Haeundae-gu,_Busan,_South_Korea_-_panoramio.jpg
 place:
-  id: ChIJFaft2p-NaDURpWUIUUDNxCE
-  name: Haeundae-gu
-  address: Haeundae-gu, Busan, South Korea
-  googleMapsUrl: https://maps.google.com/?cid=2433295374808016293&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  lat: 35.1719465
-  lng: 129.17410379999998
+  id: ChIJ4ewXD1yNaDURiE_HxWA8H8Q
+  name: Haeundae Beach
+  address: 264 Haeundaehaebyeon-ro, Haeundae-gu, Busan, South Korea
+  googleMapsUrl: https://maps.google.com/?cid=14132080542044606344
+  lat: 35.1586975
+  lng: 129.1603842
 tags:
   - busan
   - Haeundae
-quickAnswer: Haeundae Beach sits at the end of Busan Metro Line 2 (Haeundae Station, Exit 3 or 5, then a 10–15 minute walk down Guemgangno or Haeundaehaebyeon-ro), with the 1.5 km sand strip, the Dongbaek Island coastal walk, and the Sea Life Busan Aquarium all within a 20-minute walk of each other. Plan a half-day for the beach and boardwalk, add a couple more hours if you extend east to Cheongsapo or Dalmaji-gil, and go at sunrise or after 5pm in summer to skip the worst heat and crowds.
+quickAnswer: 'Take Busan Metro Line 2 to Haeundae Station and leave by Exit 3 or 5: Gunam-ro runs straight to the sand, five to ten minutes on foot. The beach is 1.5 km long, with Dongbaekseom''s coastal path at the western end and Mipo at the eastern end, where the Blueline Park beach train leaves for Cheongsapo and Songjeong. Half a day covers the beach, the headland and lunch at the market; add two or three hours for the train. In summer come at sunrise or after 5pm to miss the worst of the heat and the crowds.'
 faq:
   - q: What's the nearest subway station to Haeundae Beach?
-    a: Haeundae Station on Busan Metro Line 2. Take Exit 3 or Exit 5 and walk about 10–15 minutes straight down toward the coast.
+    a: Haeundae Station on Busan Metro Line 2. Leave by Exit 3 or 5 and walk straight down Gunam-ro; the sand is five to ten minutes away. If you want to start with Dongbaekseom and are coming from Seomyeon, get off one stop earlier, at Dongbaek Station.
   - q: How long should I spend at Haeundae?
-    a: A half-day covers the beach, boardwalk, and Dongbaek Island loop. Add 2–3 hours if you want to extend east to Cheongsapo or walk the Dalmaji-gil coastal road.
+    a: Half a day covers the beach, the loop around Dongbaekseom and a meal. Add two or three hours if you take the beach train to Cheongsapo or walk part of the way back.
   - q: When is the best time to visit Haeundae Beach?
-    a: Late May–June and September–October offer mild weather with fewer crowds. Summer (July–August) is peak season with a marked swim zone but very dense crowds; winter is quiet and good for walking, especially around the New Year sunrise.
+    a: Late May, June, September and October are mild and less crowded. In 2026 the official swimming season ran from 26 June to mid-September, with lifeguards on duty. July and August are the busiest months of the year. Winter is usually quiet and clear, though the light festival draws evening visitors and the beach fills before sunrise on 1 January.
   - q: Is Haeundae good for a day trip from Nampo-dong or Seomyeon?
-    a: Yes, it's a straightforward Line 2 subway ride of roughly 30–50 minutes from central Busan, making it an easy half- or full-day add-on to a Busan itinerary.
+    a: Yes. From Seomyeon, Line 2 runs there without a change in a little over half an hour. From Nampo-dong, take Line 1 to Seomyeon and change; allow about an hour.
   - q: What food is Haeundae known for?
-    a: Fresh seafood (grilled fish, hoe raw fish platters) at restaurants just off the beach, plus street snacks like ssiat hotteok (seed-stuffed sweet pancakes) sold from carts near the beach entrance.
+    a: Raw fish (hoe) and grilled fish near the sand, and the stalls of Haeundae Traditional Market, an alley off Gunam-ro, for tteokbokki, fishcake and grilled hagfish. Ssiat hotteok, a sweet pancake filled with seeds, is the Busan snack to try.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Why Haeundae Is Busan's Signature Beach
 
-Haeundae is Korea's most famous urban beach, a wide crescent of pale sand backed by a dense wall of high-rise hotels and apartment towers, including the LCT Landmark Tower, one of the tallest residential buildings in the country. The name comes from Choi Chi-won, a Silla-dynasty scholar whose pen name "Haeun" is said to be carved into rocks at nearby Dongbaekseom.
+Haeundae is Korea's most famous city beach: a wide crescent of pale sand with hotels and apartment towers standing right behind it. The tallest of them, the LCT Landmark Tower at the Mipo end, has an observation deck, Busan X the Sky, on floors 98 to 100. The name comes from Choi Chi-won, a scholar of the Silla dynasty whose pen name was Haeun. The characters for "Haeundae" carved on a rock at Dongbaekseom are said to be his.
 
-Unlike Busan's quieter beaches, Haeundae functions as a full neighborhood: a functioning city district with a beach at its doorstep, which is why it draws both sunbathers and travelers who just want a walkable coastal base with restaurants, cafes, and nightlife layered around it.
+Behind the beach lies one of Busan's liveliest neighbourhoods. You can swim, eat, shop and go out at night without using transport, which makes it the easiest base on the Busan coast.
 
 ## Getting There
 
-Take Busan Metro Line 2 to Haeundae Station. Exit 3 or Exit 5 leads onto Guemgangno, a straight shot toward the sand that takes about 10–15 minutes on foot, passing convenience stores, motels, and street food carts along the way. If arriving from Seomyeon or Nampo-dong, the Line 2 ride runs roughly 40–50 minutes depending on transfers, so budget travel time accordingly.
+Take Busan Metro Line 2 to Haeundae Station and leave by Exit 3 or 5. Gunam-ro, a wide avenue with a pedestrian strip down the middle, leads straight to the beach in five to ten minutes, past cafes, convenience stores and street-food stalls.
 
-Taxis from Busan Station or Nampo-dong take 25–35 minutes without traffic, longer on summer weekends when coastal roads clog up. For those coming from Gimhae International Airport, the Airport Limousine bus to Haeundae is often more comfortable than transferring metro lines with luggage.
+- **From Seomyeon:** Line 2, no change, a little over half an hour.
+- **From Busan Station or Nampo-dong:** Line 1 to Seomyeon, then Line 2. Allow about an hour. A taxi from Busan Station takes 25 to 35 minutes when the roads are clear, and longer on summer weekends.
+- **From Gimhae Airport:** the light rail to Sasang, then Line 2 all the way. Allow an hour and a quarter.
 
 ## What to See and Do
 
-The beach itself is the headline: roughly 1.5 km of sand, popular for swimming from about June through August when a lifeguard-monitored swim zone is marked with buoys. Just east of the main sand, Dongbaekseom (Dongbaek Island) is a small pine-covered headland with a paved coastal walking path circling it, about a 30–40 minute loop, leading to the Nurimaru APEC House, a glass-domed hall built for the 2005 APEC summit.
+**The beach.** About 1.5 km of sand. In 2026 the official swimming season ran from 26 June to mid-September, with lifeguards and a marked swim zone from 9am to 6pm. Outside the season people come here to walk, not to swim.
 
-West along the shore, the Haeundae SeaWalk is a raised platform stretching out over the water toward Dongbaek Island, good for photos at sunrise or sunset.
+**Dongbaekseom (Dongbaek Island).** This is the pine-covered headland at the western end, to your right as you face the sea. A paved path and a boardwalk circle it in about half an hour. They pass Nurimaru APEC House, the round glass hall built for the 2005 APEC summit, with Gwangan Bridge behind it. Admission is free, with last entry at 5pm. The hall closes on the first Monday of each month.
 
-For families, the Sea Life Busan Aquarium sits right on the beachfront near the western end, an easy stop before or after a swim. Food-wise, the streets one block back from the sand are packed with seafood restaurants serving grilled mackerel and hoe (raw fish platters), alongside Busan specialties like ssiat hotteok (seed-filled sweet pancakes) sold from carts near the beach entrance.
+**Mipo and the Blueline Park.** At the other end, to your left, the old coastal railway has become the Haeundae Blueline Park. A beach train runs 4.8 km from Mipo by way of Cheongsapo to Songjeong. Small sky capsules for up to four people creep along a raised track as far as Cheongsapo, about half an hour one way. Capsules at weekends and before sunset sell out easily, so book ahead. In winter both finish by early evening.
 
-Nearby Mipo, just past Dongbaekseom, marks the start of the Dalmaji-gil coastal road, a hillside route lined with cafes overlooking the sea, good for a slower, less crowded walk than the main beach strip.
+**SEA LIFE Busan Aquarium.** It stands on the beachfront, close to where Gunam-ro meets the sand, and is a good plan for a hot or rainy hour with children.
+
+**Dalmaji-gil.** This hillside road climbs from Mipo, lined with cherry trees and cafes above the sea. It is a slower walk than the beach, and at its best in late March and early April, when the trees bloom.
+
+## Where to Eat
+
+The streets one block behind the sand are full of seafood restaurants with grilled fish and hoe (sliced raw fish). For something quicker, Haeundae Traditional Market is an alley off Gunam-ro with tteokbokki, fishcake and grilled hagfish, and it stays lively into the evening. Look for ssiat hotteok too, the Busan version of the sweet pancake, filled with seeds and nuts.
 
 ## When to Go
 
-Late spring (May) and early autumn (September–October) bring mild weather and thinner crowds than peak summer, when the beach becomes extremely dense with visitors and the Busan Sea Festival adds concerts and fireworks in late July or August. Winter is genuinely quiet. The sand is walkable and photogenic, and the annual Haeundae Sunrise Festival draws crowds to the beach on January 1st for the year's first sunrise. Early morning, before 8am, is the best window year-round for a peaceful walk before tour groups and beachgoers arrive.
+Late spring and early autumn are the easiest: mild days and room on the sand. July and August are the opposite, and if you come then, be there before 9am or after 5pm. Winter is quiet and often clear, with two exceptions. The Haeundae Light Festival lights up Gunam-ro and the beach from late autumn into January, and on 1 January the beach fills before dawn for the first sunrise of the year.
 
 ## Nearby and Practical Tips
 
-Haeundae connects easily to other coastal spots: Gwangalli Beach with its Gwangan Bridge view is about 20 minutes away by taxi, and the fishing village of Cheongsapo, with its red-and-white lighthouse and raw seafood stalls, is a short bus or taxi ride further east along the coast. Songjeong Beach, quieter and popular with surfers, sits just beyond Cheongsapo. Coin lockers and public showers are typically available near the main beach entrance during summer season, useful since many visitors combine a swim with a same-day trip elsewhere in the city. Confirm current swim-zone dates and any festival schedules locally, as these shift year to year.
+- **Gwangalli Beach:** six stops back on Line 2 (Gwangan Station), for the view of Gwangan Bridge at night.
+- **Cheongsapo:** a fishing village with twin lighthouses, one red and one white, and grilled-shellfish restaurants. The beach train stops there.
+- **Songjeong Beach:** the end of the beach train, quieter and popular with surfers.
+- **Lockers and showers:** these open near the main entrance in the swimming season, handy if you are carrying on elsewhere the same day.

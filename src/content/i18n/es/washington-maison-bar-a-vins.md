@@ -36,7 +36,7 @@ El rasgo que define a Maison Bar à Vins es su carta: más de 1.000 botellas, to
 
 ## Matt Conroy y The Popal Group, detrás del local
 
-El chef Matt Conroy desarrolló el concepto junto con The Popal Group, una alianza relevante para situar este bar dentro del panorama gastronómico más amplio de Washington D.C. Esto indica una cocina con una intención culinaria real detrás de cada copa servida, y no simplemente una tienda de botellas con asientos.
+El chef Matt Conroy desarrolló el concepto junto con The Popal Group, una alianza relevante para situar este bar dentro del panorama gastronómico más amplio de Washington DC Esto indica una cocina con una intención culinaria real detrás de cada copa servida, y no simplemente una tienda de botellas con asientos.
 
 Esa combinación de comida con firma de autor y una carta centrada en el vino explica en parte por qué el bar transmite una ambición mayor que la de un local de vinos de barrio típico.
 

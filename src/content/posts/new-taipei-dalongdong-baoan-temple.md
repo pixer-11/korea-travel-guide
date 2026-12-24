@@ -1,8 +1,8 @@
 ---
-title: 'Dalongdong Baoan Temple: New Taipei Travel Guide (4.7★)'
+title: 'Dalongdong Baoan Temple: Taipei Travel Guide (4.7★)'
 description: Dalongdong Baoan Temple is a Qing-dynasty landmark in Taipei's Datong District, dedicated to the medicine god Baosheng Dadi and famous for its 1804 stone dragon column and intricate jiaozhi ceramic roofwork. 4.7★ (4,698 reviews). What visitors say, hours, and tips.
 country: Taiwan
-region: New Taipei
+region: Taipei
 category: attraction
 pubDate: '2026-08-22T07:59:47.961Z'
 gallery:
@@ -60,7 +60,7 @@ place:
       - 19
     venueId: ven_55593356466e37546f4f5052516a517071324c4346576f4a496843
 tags:
-  - new taipei
+  - taipei
   - historic site
 quickAnswer: >-
   Dalongdong Baoan Temple is a Qing-dynasty landmark in Taipei's Datong
@@ -93,7 +93,7 @@ faq:
       if you visit the neighboring Confucius Temple too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 

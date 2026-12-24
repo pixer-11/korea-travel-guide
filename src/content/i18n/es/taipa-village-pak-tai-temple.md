@@ -2,7 +2,7 @@
 lang: es
 slug: taipa-village-pak-tai-temple
 srcHash: 'e3ec2a354d6c'
-title: 'Templo de Pak Tai: guía de viaje por la Villa de Taipa'
+title: 'Templo de Pak Tai: guía de viaje de Taipa Village'
 description: En la Villa de Taipa (Macao), a pocos minutos a pie de las tiendas de dulces y aperitivos de la Rua do Cunha, se encuentra el Templo de Pak Tai.
 quickAnswer: A pocos minutos a pie de las tiendas de dulces y aperitivos de la Rua do Cunha, en la Villa de Taipa (Macao), se alza el Templo de Pak Tai. Este pequeño y tranquilo santuario, construido en la década de 1840, está dedicado a Pak Tai, dios del norte. Para recorrer su interior bastan entre 15 y 20 minutos. Si lo combina con la Rua do Cunha y las Casas-Museo de Taipa, tendrá plan para media jornada.
 faq:

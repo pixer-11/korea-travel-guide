@@ -2,12 +2,12 @@
 lang: zh
 slug: pak-kret-katseye-the-wildworld-tour-bangkok
 srcHash: 'a9cb0fa7aa97'
-title: KATSEYE The Wildworld Tour曼谷站：日期、门票与场馆（北革）
-description: KATSEYE The Wildworld Tour曼谷站的日期为2027年2月12日，场馆是Impact Arena。场馆位于曼谷以北暖武里府北革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。
-quickAnswer: KATSEYE The Wildworld Tour曼谷站的日期为2027年2月12日，场馆是Impact Arena。场馆位于曼谷以北暖武里府北革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。门票由巡演授权的泰国票务方发售，通过其他渠道购买转售票仍有常见风险。大多数歌迷乘坐MRT粉线或用网约车软件前往，散场后离开会很慢。
+title: KATSEYE The Wildworld Tour曼谷站：日期、门票与场馆（巴革）
+description: KATSEYE The Wildworld Tour曼谷站的日期为2027年2月12日，场馆是Impact Arena。场馆位于曼谷以北暖武里府巴革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。
+quickAnswer: KATSEYE The Wildworld Tour曼谷站的日期为2027年2月12日，场馆是Impact Arena。场馆位于曼谷以北暖武里府巴革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。门票由巡演授权的泰国票务方发售，通过其他渠道购买转售票仍有常见风险。大多数歌迷乘坐MRT粉线或用网约车软件前往，散场后离开会很慢。
 faq:
   - q: KATSEYE The Wildworld Tour曼谷站的时间和地点是什么？
-    a: 演出日期为2027年2月12日，场馆是Impact Arena，位于曼谷以北暖武里府北革县的蒙通他尼。
+    a: 演出日期为2027年2月12日，场馆是Impact Arena，位于曼谷以北暖武里府巴革县的蒙通他尼。
   - q: 乘公共交通怎么去Impact Arena？
     a: 乘MRT粉线到蒙通他尼站（Muang Thong Thani，PK10），换乘支线到IMPACT蒙通他尼站（MT01）下车。粉线在Wat Phra Sri Mahathat站与BTS素坤逸线换乘，在Lak Si站与SRT红线换乘，在Nonthaburi Civic Center站与MRT紫线换乘。也有不少游客改用Grab或Bolt打车。
   - q: 门票在哪里购买？
@@ -20,7 +20,7 @@ faq:
 
 ## 蒙通他尼的一夜
 
-曼谷站的日期为2027年2月12日，场馆是Impact Arena。Impact是蒙通他尼（Muang Thong Thani）一处大型会展及活动园区，场馆就在其中。这里属于暖武里府北革县（Pak Kret），已在曼谷北部边界之外，离廊曼机场比离素坤逸（Sukhumvit）还近。
+曼谷站的日期为2027年2月12日，场馆是Impact Arena。Impact是蒙通他尼（Muang Thong Thani）一处大型会展及活动园区，场馆就在其中。这里属于暖武里府巴革县（Pak Kret），已在曼谷北部边界之外，离廊曼机场比离素坤逸（Sukhumvit）还近。
 
 来泰国巡演的国际艺人，大多会在这里开唱。场馆为1998年亚运会而建，平坦的内场四周是陡峭升起的看台，即便坐在高层，也感觉离舞台很近。门票由巡演授权的泰国票务合作方发售，购票页面上就能看到座位图和分区。
 
@@ -62,7 +62,7 @@ Impact Arena是一座封闭的室内场馆，配有空调。这一点在2月份�
 - **横幅与标语。** 全场在同一时刻举起卡片的统一应援活动，由粉丝社交账号组织，现场任何人都可以参与。
 - **手机。** 场内能否拍摄由主办方规定。内场区域的泰国观众一般会把手机举低，免得挡住后面的人。
 
-## 从北革回程的漫漫长路
+## 从巴革回程的漫漫长路
 
 这一段最容易让游客措手不及。满座的场馆一下子散场，成千上万人涌向同样几个出口，Chaeng Watthana路上挤满了出租车、私家车和网约车。Grab和Bolt加价很常见，园区周围的上车点人多又混乱。
 

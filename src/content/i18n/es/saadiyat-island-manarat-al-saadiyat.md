@@ -2,9 +2,9 @@
 lang: es
 slug: saadiyat-island-manarat-al-saadiyat
 srcHash: '6e52ba7df921'
-title: 'Manarat Al Saadiyat: guía de viaje de la isla Saadiyat (4.6★)'
-description: 'Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un cine/teatro y muestras sobre los proyectos museísticos de Abu Dabi. 4.6★ (3,531 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un cine/teatro y muestras sobre los proyectos museísticos de Abu Dabi. Calcula entre 1 y 1.5 horas, más si hay alguna exposición importante en curso. Las mañanas de fin de semana entre las 10:00 y las 13:00 son las más tranquilas; evita la avalancha de las 16:00 a las 20:00, cuando llegan familias y aficionados a las galerías.
+title: 'Manarat Al Saadiyat: guía de viaje de la isla de Saadiyat (4.6★)'
+description: 'Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un cine/teatro y muestras sobre los proyectos museísticos de Abu Dabi. 4.6★ (3,531 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un cine/teatro y muestras sobre los proyectos museísticos de Abu Dabi. Calcula entre 1 y 1.5 horas, más si hay alguna exposición importante en curso. Las mañanas de fin de semana entre las 10:00 y las 13:00 son las más tranquilas; evita la avalancha de las 16:00 a las 20:00, cuando llegan familias y aficionados a las galerías.
 faq:
   - q: ¿Cuánto tiempo debería pasar en Manarat Al Saadiyat?
     a: Calcula entre 1 y 1.5 horas para las exhibiciones arquitectónicas permanentes más una muestra actual. Añade tiempo extra si hay una exposición itinerante importante o una proyección de cine.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana entre las 10:00 y las 13:00 son la franja más tranquila. Trata de evitar el horario de 16:00 a 20:00 los fines de semana, cuando hay más movimiento de familias y visitantes.
   - q: ¿Cómo llego a Manarat Al Saadiyat?
-    a: Se encuentra en la autopista Sheikh Khalifa Bin Zayed Al Nahyan (Sheikh Khalifa Bin Zayed Al Nahyan Highway), en el Distrito Cultural de la isla Saadiyat, a unos 20-25 minutos en auto o taxi desde el centro de Abu Dabi. No hay conexión de metro, pero hay estacionamiento en el lugar.
+    a: Se encuentra en la autopista Sheikh Khalifa Bin Zayed Al Nahyan (Sheikh Khalifa Bin Zayed Al Nahyan Highway), en el Distrito Cultural de la isla de Saadiyat, a unos 20-25 minutos en auto o taxi desde el centro de Abu Dabi. No hay conexión de metro, pero hay estacionamiento en el lugar.
   - q: ¿Qué hay cerca si quiero combinar mi visita?
     a: El Louvre Abu Dabi está a pocos minutos en auto y combina de forma natural con una visita a Manarat, igual que la playa pública de Saadiyat para después.
 ---
@@ -39,9 +39,9 @@ Como la programación cambia constantemente, conviene revisar qué hay disponibl
 
 ## Cómo llegar y entrar
 
-Manarat Al Saadiyat se encuentra directamente sobre la autopista Sheikh Khalifa Bin Zayed Al Nahyan (Sheikh Khalifa Bin Zayed Al Nahyan Highway), en el Distrito Cultural de la isla Saadiyat, a poca distancia en auto del centro de Abu Dabi: calcula entre 20 y 25 minutos desde el centro en auto o taxi, más en horas de tráfico intenso.
+Manarat Al Saadiyat se encuentra directamente sobre la autopista Sheikh Khalifa Bin Zayed Al Nahyan (Sheikh Khalifa Bin Zayed Al Nahyan Highway), en el Distrito Cultural de la isla de Saadiyat, a poca distancia en auto del centro de Abu Dabi: calcula entre 20 y 25 minutos desde el centro en auto o taxi, más en horas de tráfico intenso.
 
-No hay metro en la isla Saadiyat, así que la mayoría de los visitantes llega en taxi, aplicación de transporte privado o auto de alquiler; hay estacionamiento en el lugar. Combina fácilmente con una visita al Louvre Abu Dabi, que está a pocos minutos en auto, y con la playa pública de Saadiyat si quieres cerrar el día de cultura con algo de playa.
+No hay metro en la isla de Saadiyat, así que la mayoría de los visitantes llega en taxi, aplicación de transporte privado o auto de alquiler; hay estacionamiento en el lugar. Combina fácilmente con una visita al Louvre Abu Dabi, que está a pocos minutos en auto, y con la playa pública de Saadiyat si quieres cerrar el día de cultura con algo de playa.
 
 Las puertas abren todos los días a las 10:00 y cierran a las 20:00, los siete días de la semana, sin día de cierre entre semana que deba planificarse.
 

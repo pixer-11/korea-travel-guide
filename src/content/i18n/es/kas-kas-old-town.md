@@ -2,7 +2,7 @@
 lang: es
 slug: kas-kas-old-town
 srcHash: '94bcbaa521f2'
-title: 'Casco Antiguo de Kaş: Guía de viaje de Kas (4,8★)'
+title: 'Casco Antiguo de Kaş: Guía de viaje de Kaş (4,8★)'
 description: 'El Casco Antiguo de Kaş es el entramado de callejuelas encaladas y cubiertas de buganvillas que rodea la calle İbrahim Serin Caddesi, en el centro de Kaş, abierto las 24 horas y sin necesidad de entrada. 4,8★ (270 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El Casco Antiguo de Kaş es el entramado de callejuelas encaladas y cubiertas de buganvillas que rodea la calle İbrahim Serin Caddesi, en el centro de Kaş, abierto las 24 horas y sin necesidad de entrada. Conviene ir temprano —las mañanas de entre semana, entre las 8 y las 9, son las más tranquilas— y reservarse una hora o dos para pasear, curiosear y detenerse a tomar un té antes de que lleguen los grupos de excursionistas. Es una visita perfecta para combinar, en medio día, con el puerto y el teatro helenístico situado justo encima del pueblo.
 faq:

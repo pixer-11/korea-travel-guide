@@ -40,7 +40,7 @@ faq:
 
 - **雅加达地铁（MRT Jakarta）南北线：**在**Istora Mandiri**站下车。这是距离GBK园区最近的一站，出站后步行穿过园区即可。往南一站的**Senayan**站同样可以到达。
 - **雅加达快速公交（TransJakarta）1号走廊**：沿苏迪曼大道行驶，在Gelora Bung Karno站停靠。
-- **通勤铁路（KRL Commuter Line）**：**Palmerah**站位于GBK西侧边缘，从唐格朗（Tangerang）或西南郊区过来的观众乘坐很方便。
+- **通勤铁路（KRL Commuter Line）**：**Palmerah**站位于GBK西侧边缘，从丹格朗（Tangerang）或西南郊区过来的观众乘坐很方便。
 
 网约车也能用，Gojek和Grab尤其普及。遇上车流停滞，摩托车服务（*GoRide*或*GrabBike*）穿行最快。由于司机容易被人群和封路困住，上车点选在场馆周边以外会更顺利。
 

@@ -1,8 +1,8 @@
 ---
-title: "Xiangshan Firework Lookout: New Taipei Travel Guide (4.7★)"
+title: 'Xiangshan Firework Lookout: Taipei Travel Guide (4.7★)'
 description: Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. 4.7★ (262 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
-region: "New Taipei"
+region: Taipei
 category: "attraction"
 pubDate: "2026-12-10T07:40:54.582Z"
 heroImage:
@@ -55,8 +55,8 @@ place:
       - 8
     venueId: "ven_305141794679455950644d52516a5172327177626c65784a496843"
 tags:
-  - "new taipei"
-  - "night view"
+  - taipei
+  - night view
 quickAnswer: Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. Take the Red Line to Xiangshan Station and climb the trail. On weekends the lookout is usually quietest from 11am–5pm and busiest from 8am–9am.
 faq:
   - q: How do I get to Xiangshan Firework Lookout?
@@ -71,14 +71,14 @@ faq:
     a: The Elephant Mountain trail is mostly steep stone steps with handrails. It's short but sweaty in Taipei's humidity. Take water and go at your own pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 Taipei 101 fills the view here. It rises from the grid of Xinyi District below you, so close that you can count its stacked segments. Xiangshan Firework Lookout is one of the open viewing spots on Xiangshan, the hill English speakers call Elephant Mountain. The name tells you what it's for: watching the city's biggest fireworks from above, without a ticket or a rooftop bar.
 
 ## A ledge above the skyline
 
-The lookout is a hillside viewpoint, not a building. You get no glass and no turnstile, just the slope, the trees and the city laid out to the north and west. The address is on the Xinyi Expressway in Taipei City's Xinyi District. It's often grouped with New Taipei trips, but you're technically inside Taipei proper.
+The lookout is a hillside viewpoint, not a building. You get no glass and no turnstile, just the slope, the trees and the city laid out to the north and west. It is in Xinyi District, on the same side of the city as Taipei 101.
 
 It's consistently well rated, but it hasn't been reviewed anywhere near as often as the main Elephant Mountain platforms. That gives it a quieter feel. People who make it this far tend to stay a while, sitting with a drink and watching the tower change colour as the light goes.
 

@@ -113,6 +113,23 @@ export function mentions(text, name) {
 }
 
 /**
+ * `text` without the longer region names that contain `name`: "New Taipei City"
+ * does not mention Taipei. Read as a mention, it taught the check that Taipei is
+ * the parent of Jiufen and Pingxi, so Taipei counted as a catch-all label and
+ * was never evidence — and a lookout in "Xinyi District, Taipei City" went out
+ * under New Taipei, telling readers it was "technically inside Taipei proper"
+ * (2026-12-10; four live guides, moved 2026-12-25).
+ */
+export function withoutLongerNames(text, name, regions) {
+  let t = String(text ?? '');
+  for (const r of regions) {
+    if (r === name || r.length <= name.length || !mentions(r, name)) continue;
+    t = t.replace(new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(r)}(?![\\p{L}\\p{N}])`, 'giu'), '·');
+  }
+  return t;
+}
+
+/**
  * (b-1) Which OTHER live region of the country does the address name?
  * Longest name first, so "Palm Jumeirah" is read before "Jumeirah". An address
  * that names the post's OWN region is a confirmation, not evidence — null.
@@ -120,11 +137,11 @@ export function mentions(text, name) {
  */
 export function addressNamesOtherRegion(address, ownRegion, liveRegions, exclude = new Set()) {
   if (!address) return null;
-  if (mentions(address, ownRegion)) return null;
+  if (mentions(withoutLongerNames(address, ownRegion, liveRegions), ownRegion)) return null;
   const candidates = [...liveRegions]
     .filter((r) => r !== ownRegion && !exclude.has(r))
     .sort((a, b) => b.length - a.length);
-  for (const r of candidates) if (mentions(address, r)) return r;
+  for (const r of candidates) if (mentions(withoutLongerNames(address, r, liveRegions), r)) return r;
   return null;
 }
 
@@ -156,7 +173,7 @@ export function regionParents(livePosts) {
       const set = new Set();
       for (const cand of regions) {
         if (cand === r) continue;
-        const m = addressed.filter((p) => mentions(p.address, cand)).length;
+        const m = addressed.filter((p) => mentions(withoutLongerNames(p.address, cand, regions), cand)).length;
         if (addressed.length && m * 2 > addressed.length) set.add(cand); // strict majority
       }
       parents.set(r, set);
@@ -220,11 +237,21 @@ export function findRegionOutliers(posts, opts = {}) {
   for (const p of posts) {
     if (!p.country || !p.region) continue;
     const catchAll = catchAlls.get(p.country) ?? new Set([p.country]);
-    if (catchAll.has(p.region)) continue; // a city label legitimately holds all its districts
     const live = liveByCountry.get(p.country) ?? new Set();
     // Not evidence: catch-alls, the own region's parents (Nantou for Sun Moon
     // Lake), and its children (George Town for Penang) — same place, other level.
     const tree = parents.get(p.country) ?? new Map();
+    if (catchAll.has(p.region)) {
+      // A city label legitimately holds all its districts — but not the city next
+      // door: an address that names another city, is no district of this one and
+      // never names this one ("Xinyi District, Taipei City" under New Taipei).
+      if (p.region === p.country) continue;
+      const own = new Set([p.country, ...(tree.get(p.region) ?? [])]);
+      for (const [r, ps] of tree) if (ps.has(p.region)) own.add(r);
+      const other = addressNamesOtherRegion(p.address, p.region, live, own);
+      if (other) out.push({ post: p, distanceKm: null, spreadKm: null, peers: 0, evidence: { kind: 'address', region: other } });
+      continue;
+    }
     const related = new Set([...catchAll, ...(tree.get(p.region) ?? [])]);
     for (const [r, ps] of tree) if (ps.has(p.region)) related.add(r);
     const peers = (groups.get(`${p.country}|${p.region}`) ?? []).filter((q) => q !== p);

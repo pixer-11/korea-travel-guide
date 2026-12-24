@@ -38,7 +38,7 @@ GBK园区占地极广。主体育场、水上运动中心、Istora Senayan和Ind
 
 - **MRT南北线**：Istora Mandiri站位于苏迪曼大道上、GBK园区东缘。往南一站是Senayan站，同样通往园区东侧。
 - **TransJakarta 1号走廊线（Blok M–Kota）**：这条线沿苏迪曼大道中央行驶，设有Gelora Bung Karno站。
-- **KRL通勤线**：Palmerah站属于Rangkasbitung线，位于园区西侧，从唐格朗（Tangerang）方向过来很方便。
+- **KRL通勤线**：Palmerah站属于Rangkasbitung线，位于园区西侧，从丹格朗（Tangerang）方向过来很方便。
 - **Gojek和Grab**：两家平台都提供汽车和摩的（ojek）服务，司机会按GBK的大门编号寻找上车点。
 
 MRT和TransJakarta都支持刷银行发行的电子钱包卡，例如Mandiri e-money、BCA Flazz、BRI Brizzi和BNI TapCash。MRT还可以通过官方应用购买二维码车票。无论从哪个门进园，穿过园区走到场馆所需的时间都比地图上看起来要长。

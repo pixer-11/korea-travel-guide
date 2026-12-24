@@ -7,7 +7,7 @@ description: 'La Cascada Dorada (vecina del Mar Yin Yang, en la carretera Jinshu
 quickAnswer: La Cascada Dorada (vecina del Mar Yin Yang, en la carretera Jinshui, distrito de Ruifang) es una cascada junto a la carretera, cerca de Jiufen, donde los residuos minerales de las antiguas minas de Jinguashi tiñen las rocas y el agua de tonos naranjas y óxido. Está abierta las 24 horas y se puede ver gratis desde la carretera, así que la mejor estrategia no es preocuparse por el horario, sino elegir bien el momento para evitar la avalancha de autobuses turísticos. Combínala con el cercano Mar Yin Yang y las ruinas de la fundición de Shuinandong para completar una excursión de medio día por la costa.
 faq:
   - q: ¿Dónde está exactamente la Cascada Dorada y cómo llego desde Taipéi?
-    a: Se encuentra en la carretera Jinshui, en el distrito de Ruifang, Nueva Taipéi, entre Jiufen y la localidad costera de Shuinandong. Desde Taipéi, toma un tren o autobús hasta la estación de Ruifang y luego un autobús Keelung en dirección a Jinguashi/Jiufen; también es una parada habitual en los tours compartidos de un día por Jiufen y la Costa Noreste.
+    a: Se encuentra en la carretera Jinshui, en el distrito de Ruifang, Nuevo Taipéi, entre Jiufen y la localidad costera de Shuinandong. Desde Taipéi, toma un tren o autobús hasta la estación de Ruifang y luego un autobús Keelung en dirección a Jinguashi/Jiufen; también es una parada habitual en los tours compartidos de un día por Jiufen y la Costa Noreste.
   - q: ¿Hay que pagar entrada?
     a: No, es un elemento natural junto a la carretera con acceso público gratuito a través de un breve sendero, abierto las 24 horas, ya que no tiene puerta ni taquilla.
   - q: ¿Cuánto tiempo conviene dedicarle?

@@ -2,12 +2,12 @@
 lang: zh
 slug: pak-kret-boynextdoor-knock-on-vol-2-bangkok
 srcHash: 'b5edc9182be8'
-title: BOYNEXTDOOR Knock On Vol.2曼谷站：日期、门票与场馆（北革）
-description: BOYNEXTDOOR Knock On Vol.2曼谷站的演出日期为2027年1月30日，场馆为北革（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。这座大型会展演出综合体位于曼谷以北的暖武里府。
-quickAnswer: BOYNEXTDOOR Knock On Vol.2曼谷站的演出日期为2027年1月30日，场馆为北革（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。这座大型会展演出综合体位于曼谷以北的暖武里府。大多数粉丝从市区搭MRT粉红线或打车前往。为了避开散场后的拥堵，不少人干脆住在园区内的酒店或廊曼机场附近。
+title: BOYNEXTDOOR Knock On Vol.2曼谷站：日期、门票与场馆（巴革）
+description: BOYNEXTDOOR Knock On Vol.2曼谷站的演出日期为2027年1月30日，场馆为巴革（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。这座大型会展演出综合体位于曼谷以北的暖武里府。
+quickAnswer: BOYNEXTDOOR Knock On Vol.2曼谷站的演出日期为2027年1月30日，场馆为巴革（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。这座大型会展演出综合体位于曼谷以北的暖武里府。大多数粉丝从市区搭MRT粉红线或打车前往。为了避开散场后的拥堵，不少人干脆住在园区内的酒店或廊曼机场附近。
 faq:
   - q: BOYNEXTDOOR Knock On Vol.2曼谷站的时间和地点是？
-    a: 演出日期为2027年1月30日，地点为IMPACT Arena。场馆位于曼谷以北，隶属暖武里府北革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。
+    a: 演出日期为2027年1月30日，地点为IMPACT Arena。场馆位于曼谷以北，隶属暖武里府巴革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。
   - q: 从曼谷市中心怎么去IMPACT Arena？
     a: MRT粉红线沿昌瓦塔那路（Chaeng Watthana Road）运行，在蒙通他尼设有站点。乘客可在帕希玛哈泰寺站（Wat Phra Sri Mahathat）换乘BTS素坤逸线，或在暖武里市政中心站（Nonthaburi Civic Center）换乘MRT紫线。出租车和Grab也能直达，但大型活动前后交通十分拥堵。
   - q: 离场馆最近的机场是哪个？
@@ -20,7 +20,7 @@ faq:
 
 ## IMPACT Arena之夜
 
-Knock On Vol.2巡演在曼谷近郊设有一站。演出日期为2027年1月30日，场馆为IMPACT Arena，登台的是HYBE旗下KOZ Entertainment的K-pop男团BOYNEXTDOOR。严格来说，这座场馆并不在首都境内，而是位于暖武里府北革县（Pak Kret）的规划新区蒙通他尼（Muang Thong Thani）。
+Knock On Vol.2巡演在曼谷近郊设有一站。演出日期为2027年1月30日，场馆为IMPACT Arena，登台的是HYBE旗下KOZ Entertainment的K-pop男团BOYNEXTDOOR。严格来说，这座场馆并不在首都境内，而是位于暖武里府巴革县（Pak Kret）的规划新区蒙通他尼（Muang Thong Thani）。
 
 这个地址比看上去更有讲究。IMPACT并非一座单独的场馆，而是一整片园区：展馆、Thunder Dome、酒店和一片湖泊同处一地。演唱会当晚，体育馆是全园区最热闹的地方，但园区里通常不止这一场活动。
 

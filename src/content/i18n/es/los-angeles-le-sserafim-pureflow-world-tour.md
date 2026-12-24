@@ -4,14 +4,14 @@ slug: los-angeles-le-sserafim-pureflow-world-tour
 srcHash: '562e829093b5'
 title: 'Gira mundial Pureflow de Le Sserafim: fechas, entradas y recinto (Los Ángeles)'
 description: La fecha anunciada para el concierto de Le Sserafim en Los Ángeles dentro de la gira mundial Pureflow era el miércoles 16 de septiembre de 2026.
-quickAnswer: La fecha anunciada para el concierto de Los Ángeles de la gira mundial Pureflow de Le Sserafim era el miércoles 16 de septiembre de 2026. El organizador publicó en su web oficial las fechas, el recinto y los enlaces de venta de entradas. En las semanas siguientes, la gira continuaba por Estados Unidos con paradas en Chicago, Washington D. C., San José y Newark.
+quickAnswer: La fecha anunciada para el concierto de Los Ángeles de la gira mundial Pureflow de Le Sserafim era el miércoles 16 de septiembre de 2026. El organizador publicó en su web oficial las fechas, el recinto y los enlaces de venta de entradas. En las semanas siguientes, la gira continuaba por Estados Unidos con paradas en Chicago, Washington DC, San José y Newark.
 faq:
   - q: ¿Cuándo era el concierto de Pureflow de Le Sserafim en Los Ángeles?
     a: La fecha anunciada era el miércoles 16 de septiembre de 2026.
   - q: ¿Dónde se publicaron los datos del recinto y de las entradas para la fecha de Los Ángeles?
     a: El organizador publicó en su web oficial las fechas, el recinto y los enlaces de venta de entradas. Los fans solían comprar a través de esos enlaces y del mercado oficial de reventa, no a vendedores de redes sociales.
   - q: ¿Qué otras ciudades de Estados Unidos incluía la gira Pureflow?
-    a: En las semanas posteriores a Los Ángeles, la gira pasaba por Chicago, Washington D. C., San José y Newark. San José era la otra fecha en California.
+    a: En las semanas posteriores a Los Ángeles, la gira pasaba por Chicago, Washington DC, San José y Newark. San José era la otra fecha en California.
   - q: ¿Cómo solían llegar los fans a un concierto entre semana en Los Ángeles?
     a: Muchos recurrían al tren de LA Metro o a los VTC, porque en hora punta de los días laborables el tráfico de las autopistas 405, 101, 110 y 10 es muy denso. Al terminar el concierto, era frecuente que los fans se alejaran de la zona de recogida del recinto antes de pedir el coche.
   - q: ¿Hacía falta llevar lightstick?
@@ -20,7 +20,7 @@ faq:
 
 ## Los Ángeles abría un recorrido por cinco ciudades de Estados Unidos
 
-La cita de Los Ángeles era el 16 de septiembre de 2026. En las semanas posteriores, la gira Pureflow seguía hacia Chicago, Washington D. C., San José y Newark. Para la mayoría de los fans del sur de California, aquella era por tanto la noche de la Costa Oeste. La única otra parada en el estado era San José.
+La cita de Los Ángeles era el 16 de septiembre de 2026. En las semanas posteriores, la gira Pureflow seguía hacia Chicago, Washington DC, San José y Newark. Para la mayoría de los fans del sur de California, aquella era por tanto la noche de la Costa Oeste. La única otra parada en el estado era San José.
 
 Le Sserafim es un grupo surcoreano de cinco integrantes que pertenece a Source Music, un sello de HYBE. Lo forman Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Debutaron en 2022 con «Fearless» y desde entonces su repertorio fue sumando títulos como «Antifragile», «Unforgiven» y «Easy».
 

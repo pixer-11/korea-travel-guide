@@ -14,7 +14,7 @@ faq:
     a: Conviene ir a última hora de la tarde y quedarse después de la puesta de sol, cuando las fuentes, las esculturas y los juegos de luz cobran vida tras el anochecer.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Conviene reservar entre 1,5 y 2 horas para el paseo y el espectáculo de las fuentes, o más tiempo si se decide comer en alguno de los restaurantes del parque.
-  - q: ¿Cómo se llega desde el centro de Tashkent?
+  - q: ¿Cómo se llega desde el centro de Taskent?
     a: El taxi o una aplicación de transporte como Yandex Go es la opción más rápida y económica desde el centro; también se puede llegar a pie (unos 20-25 minutos) desde la Plaza Amir Timur.
 ---
 
@@ -22,13 +22,13 @@ faq:
 
 El Parque Tashkent City es el pulmón verde más nuevo de una ciudad más conocida por sus avenidas de la era soviética y sus estaciones de metro decoradas con mosaicos. Se trata de una extensión ajardinada de césped, senderos peatonales y escultura contemporánea, enmarcada por las torres de cristal del distrito empresarial de Tashkent City. De día resulta agradable. De noche, cuando se encienden las fuentes y las instalaciones de luz, se transforma por completo.
 
-El cambio de escala se percibe desde la entrada. Amplios caminos pavimentados desembocan en extensiones de césped salpicadas de piezas de arte contemporáneo, mientras las fachadas de cristal de las torres circundantes recogen los últimos destellos anaranjados del atardecer. No se parece al resto de Tashkent: transmite una modernidad deliberada, casi provocadora.
+El cambio de escala se percibe desde la entrada. Amplios caminos pavimentados desembocan en extensiones de césped salpicadas de piezas de arte contemporáneo, mientras las fachadas de cristal de las torres circundantes recogen los últimos destellos anaranjados del atardecer. No se parece al resto de Taskent: transmite una modernidad deliberada, casi provocadora.
 
 ## Cómo llegar
 
 El parque está en el distrito de Shayxontoxur, cerca del centro de la ciudad y del centro comercial y complejo empresarial Tashkent City.
 
-- El taxi o las aplicaciones de transporte (Yandex Go es la más utilizada) son la opción más sencilla: desde el centro de Tashkent los trayectos son cortos y económicos.
+- El taxi o las aplicaciones de transporte (Yandex Go es la más utilizada) son la opción más sencilla: desde el centro de Taskent los trayectos son cortos y económicos.
 - Varias estaciones de metro dan servicio a la zona céntrica; conviene preguntar en el hotel cuál es la parada más cercana, ya que en los últimos años se han abierto nuevas líneas.
 - También se puede llegar caminando desde la Plaza Amir Timur y el barrio hotelero cercano, con un paseo de 20 a 25 minutos.
 
@@ -44,7 +44,7 @@ La comida forma parte de la experiencia. El parque está rodeado y salpicado de 
 
 El parque abre todos los días de 11:00 a 23:00, así que no hay que preocuparse por horarios de apertura matutina. Lo ideal es llegar a última hora de la tarde y quedarse hasta después del atardecer, momento en que baja la temperatura, la luz se vuelve más suave y comienzan las iluminaciones de las fuentes y las esculturas.
 
-La primavera y el otoño son las estaciones más agradables, ya que los veranos en Tashkent son extremadamente calurosos durante las horas centrales del día. Quien visite la ciudad en julio o agosto encontrará que las noches son, en realidad, la única franja horaria razonable.
+La primavera y el otoño son las estaciones más agradables, ya que los veranos en Taskent son extremadamente calurosos durante las horas centrales del día. Quien visite la ciudad en julio o agosto encontrará que las noches son, en realidad, la única franja horaria razonable.
 
 Los fines de semana atraen multitudes notablemente mayores, sobre todo familias que acuden a ver el espectáculo de las fuentes, por lo que una tarde de entre semana ofrece más tranquilidad en los senderos y bancos.
 

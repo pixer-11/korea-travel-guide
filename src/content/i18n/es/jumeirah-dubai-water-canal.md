@@ -7,7 +7,7 @@ description: 'El Canal de Agua de Dubái es una vía navegable artificial de 3,2
 quickAnswer: El Canal de Agua de Dubái es una vía navegable artificial de 3,2 km que serpentea entre Al Safa y Jumeirah, flanqueada por paseos, puentes y el Dubai Water Canal Mall; se puede recorrer gratis a cualquier hora, ya que permanece abierto las 24 horas. Conviene ir temprano por la mañana para disfrutar del aire más fresco y la luz más suave; los fines de semana, el tramo más tranquilo va de 7:00 a 9:00, mientras que el más concurrido es de 9:00 a 23:00. Para un paseo basta con reservar entre 1 y 2 horas, más si se recorre en bicicleta todo el circuito.
 faq:
   - q: ¿Cómo se llega al Canal de Agua de Dubái?
-    a: 'Lo más sencillo es tomar un taxi o una aplicación de transporte, sobre todo para llegar al tramo de Al Safa/Jumeira Second, cerca del centro comercial: en esta sección no hay ninguna estación de metro directa, y el trayecto desde Downtown Dubái dura entre 15 y 20 minutos aproximadamente.'
+    a: 'Lo más sencillo es tomar un taxi o una aplicación de transporte, sobre todo para llegar al tramo de Al Safa/Jumeira Second, cerca del centro comercial: en esta sección no hay ninguna estación de metro directa, y el trayecto desde Downtown Dubai dura entre 15 y 20 minutos aproximadamente.'
   - q: ¿Se cobra entrada?
     a: No. El canal, sus paseos y sus puentes son de acceso público y gratuito las 24 horas del día, todos los días.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -28,7 +28,7 @@ Más que un monumento concreto, lo que atrae aquí es el paseo en sí. Los corre
 
 Para la mayoría de los visitantes, el tramo de Al Safa, cerca de la dirección en Jumeira Second, es el punto de acceso más sencillo. Los taxis y las aplicaciones de transporte son la manera más fácil de llegar, ya que este tramo del canal no cuenta con una estación de metro directa.
 
-Desde Downtown Dubái, un taxi tarda entre 15 y 20 minutos aproximadamente, según el tráfico. Quienes conduzcan su propio vehículo encontrarán estacionamiento cerca de Safa Park y del Dubai Water Canal Mall.
+Desde Downtown Dubai, un taxi tarda entre 15 y 20 minutos aproximadamente, según el tráfico. Quienes conduzcan su propio vehículo encontrarán estacionamiento cerca de Safa Park y del Dubai Water Canal Mall.
 
 ## Qué ver y hacer
 

@@ -41,7 +41,7 @@ faq:
 
 - **雅加达地铁（南北线）**：伊斯托拉曼迪利站（Istora Mandiri）和塞纳延站（Senayan）都在苏迪曼大道上，步行到综合区只需片刻。这条线向南通往Blok M和勒巴布鲁斯（Lebak Bulus），向北通往Bundaran HI。
 - **TransJakarta快速公交1号走廊**：Blok M–Kota专用道沿苏迪曼大道行驶，在综合区旁设有站点。
-- **KRL通勤铁路**：朗卡斯比通线（Rangkasbitung）上的帕尔梅拉站（Palmerah）位于综合区西侧，住在唐格朗（Tangerang）方向的人用起来很方便。
+- **KRL通勤铁路**：朗卡斯比通线（Rangkasbitung）上的帕尔梅拉站（Palmerah）位于综合区西侧，住在丹格朗（Tangerang）方向的人用起来很方便。
 - **网约车**：Gojek和Grab的汽车及摩的会在综合区边缘下客，活动当天区内道路常常封闭。
 
 从坦林（Thamrin）、库宁安（Kuningan）或Blok M一带的酒店出发，坐地铁到塞纳延远不用半小时。

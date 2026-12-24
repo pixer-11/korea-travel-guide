@@ -28,7 +28,7 @@ Conviene conocer el lugar antes de imaginar la velada. El gimnasio lo forman tre
 
 Nacido en Hong Kong, Jackson Wang es cantante, rapero y productor. Saltó a la fama como integrante del grupo de K-pop GOT7. Antes de dedicarse a la música compitió en esgrima representando a Hong Kong, y el público todavía percibe esa presencia física de deportista en su manera de moverse sobre el escenario.
 
-Desde que emprendió su carrera en solitario ha trabajado sobre todo a través de su propio sello, Team Wang. Alterna el inglés, el mandarín, el cantonés y el coreano, algo nada menor en Guangzhou: la ciudad es de habla cantonesa, y en Cantón unas cuantas frases en el idioma local suelen recibirse con entusiasmo. El nombre MAGICMAN retoma el título de su álbum de 2022, *MAGIC MAN*.
+Desde que emprendió su carrera en solitario ha trabajado sobre todo a través de su propio sello, Team Wang. Alterna el inglés, el mandarín, el cantonés y el coreano, algo nada menor en Guangzhou: la ciudad es de habla cantonesa, y en Guangzhou unas cuantas frases en el idioma local suelen recibirse con entusiasmo. El nombre MAGICMAN retoma el título de su álbum de 2022, *MAGIC MAN*.
 
 ## La avenida Baiyun en noche de concierto
 

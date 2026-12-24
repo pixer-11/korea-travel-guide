@@ -2,9 +2,9 @@
 lang: es
 slug: selcuk-basilica-of-saint-john
 srcHash: 'eca26c8ea93b'
-title: 'Basílica de San Juan: Guía de Viaje de Selcuk (4,7★)'
-description: 'La Basílica de San Juan en Selcuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario de 8:00 a 18:00. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: La Basílica de San Juan en Selcuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario de 8:00 a 18:00. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
+title: 'Basílica de San Juan: Guía de Viaje de Selçuk (4,7★)'
+description: 'La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario de 8:00 a 18:00. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
+quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario de 8:00 a 18:00. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
 faq:
   - q: ¿Cuánto tiempo necesito para visitar la Basílica de San Juan?
     a: Calcule entre 45 y 60 minutos, o más si además sube hasta las murallas de la fortaleza sobre la nave.
@@ -14,7 +14,7 @@ faq:
     a: Sí, se encuentra a unos 15 minutos en taxi o dolmuş desde Éfeso, o aproximadamente a 20 minutos a pie.
   - q: ¿Cuál es el mejor momento del día para visitarla?
     a: Justo después de la apertura, a las 8:00, es cuando hay menos gente y hace más fresco; el sol de mediodía sobre la colina, totalmente expuesta, aprieta bastante, sobre todo en verano.
-  - q: ¿Puedo combinarla con otros lugares de interés en Selcuk?
+  - q: ¿Puedo combinarla con otros lugares de interés en Selçuk?
     a: 'Sí: está a poca distancia a pie de la Mezquita de Isa Bey y con vistas a las ruinas del Templo de Artemisa, dos lugares fáciles de sumar a la misma visita.'
 ---
 
@@ -28,9 +28,9 @@ Conviene fijarse en los fragmentos de frescos desvaídos de una capilla lateral 
 
 ## Cómo llegar
 
-El sitio se encuentra en pleno Selcuk, a cinco minutos cuesta arriba desde la estación de trenes y autobuses del pueblo, en la calle St. Jean Caddesi, en el distrito de Atatürk. La mayoría de los visitantes llega a pie desde el centro, pasando junto a la Mezquita de Isa Bey durante el ascenso.
+El sitio se encuentra en pleno Selçuk, a cinco minutos cuesta arriba desde la estación de trenes y autobuses del pueblo, en la calle St. Jean Caddesi, en el distrito de Atatürk. La mayoría de los visitantes llega a pie desde el centro, pasando junto a la Mezquita de Isa Bey durante el ascenso.
 
-Desde Éfeso, el trayecto en taxi o dolmuş dura unos 15 minutos, o unos 20 minutos a pie si no importa un tramo final en suave subida. La estación de trenes de Selcuk conecta con İzmir, lo que facilita una excursión de un día desde la ciudad.
+Desde Éfeso, el trayecto en taxi o dolmuş dura unos 15 minutos, o unos 20 minutos a pie si no importa un tramo final en suave subida. La estación de trenes de Selçuk conecta con İzmir, lo que facilita una excursión de un día desde la ciudad.
 
 ## Qué ver dentro del recinto
 
@@ -39,7 +39,7 @@ Conviene dedicarle al menos 45 minutos, más si le gustan las ruinas y las inscr
 - La nave y el transepto, donde mejor se aprecia la escala original de la iglesia
 - Las columnas reconstruidas que marcan el lugar de la tumba, el rincón más fotografiado de la colina
 - El baptisterio, algo apartado y a menudo más tranquilo que la nave principal
-- Las murallas bizantinas de la fortaleza, a las que se llega tras una breve subida y desde donde se domina Selcuk y, en días despejados, se vislumbra el Egeo
+- Las murallas bizantinas de la fortaleza, a las que se llega tras una breve subida y desde donde se domina Selçuk y, en días despejados, se vislumbra el Egeo
 
 Al estar en lo alto de la colina, también se obtiene una vista panorámica de las ruinas del Templo de Artemisa, más abajo, y de las llanuras que se extienden hacia Éfeso, una buena forma de situar mentalmente la región antigua antes o después de visitar el yacimiento principal.
 
@@ -53,7 +53,7 @@ La primavera y el otoño son las estaciones más benévolas en cuanto al clima. 
 
 Se trata de una parada muy conocida en el circuito de Éfeso, no de un secreto tranquilo, así que conviene organizar la visita en torno a las multitudes en lugar de esperar evitarlas por completo.
 
-- Compre las entradas en el propio sitio o con el pase regional de museos si va a combinar varios lugares de Selcuk en un mismo día
+- Compre las entradas en el propio sitio o con el pase regional de museos si va a combinar varios lugares de Selçuk en un mismo día
 - Use calzado adecuado: el terreno es de grava irregular y piedra rota, no hay caminos pavimentados
 - Lleve agua y un sombrero, ya que apenas hay sombra en toda la colina
 - Pague con tarjeta si es posible, pero guarde algo de efectivo para los pequeños vendedores cerca de la entrada

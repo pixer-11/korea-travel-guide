@@ -2,12 +2,12 @@
 lang: zh
 slug: tangerang-boynextdoor-indonesia
 srcHash: 'a3f5c152e4a5'
-title: BOYNEXTDOOR印尼站：日期、门票与场馆（唐格朗）
-description: BOYNEXTDOOR“KNOCK ON Vol.2”巡演印尼站的日程为2026年12月5日，地点为唐格朗BSD City的印尼会议展览中心（Indonesia Convention Exhibition，简称ICE）。
-quickAnswer: BOYNEXTDOOR“KNOCK ON Vol.2”巡演印尼站的日程为2026年12月5日，地点为唐格朗BSD City的印尼会议展览中心（Indonesia Convention Exhibition，简称ICE）。ICE位于大雅加达地区的西南边缘。多数粉丝乘KRL通勤铁路到Cisauk站或Rawa Buntu站，也有不少人通过Gojek或Grab叫车，走雅加达—Serpong收费公路前往。
+title: BOYNEXTDOOR印尼站：日期、门票与场馆（丹格朗）
+description: BOYNEXTDOOR“KNOCK ON Vol.2”巡演印尼站的日程为2026年12月5日，地点为丹格朗BSD City的印尼会议展览中心（Indonesia Convention Exhibition，简称ICE）。
+quickAnswer: BOYNEXTDOOR“KNOCK ON Vol.2”巡演印尼站的日程为2026年12月5日，地点为丹格朗BSD City的印尼会议展览中心（Indonesia Convention Exhibition，简称ICE）。ICE位于大雅加达地区的西南边缘。多数粉丝乘KRL通勤铁路到Cisauk站或Rawa Buntu站，也有不少人通过Gojek或Grab叫车，走雅加达—Serpong收费公路前往。
 faq:
   - q: BOYNEXTDOOR印尼演唱会的时间和地点是什么？
-    a: 日期为2026年12月5日，地点为唐格朗BSD City的印尼会议展览中心（ICE）。这场演出属于“KNOCK ON Vol.2”巡演。
+    a: 日期为2026年12月5日，地点为丹格朗BSD City的印尼会议展览中心（ICE）。这场演出属于“KNOCK ON Vol.2”巡演。
   - q: 离ICE BSD最近的火车站是哪个？
     a: Cisauk站和Rawa Buntu站。两站都在KRL通勤铁路从丹那阿邦（Tanah Abang）发车的Rangkasbitung线上。Cisauk站与BSD Intermoda交通枢纽相连，从那里到ICE只剩一小段路。
   - q: 粉丝通常住在哪里？
@@ -20,7 +20,7 @@ faq:
 
 ## KNOCK ON Vol.2巡演来到BSD
 
-演出日期为2026年12月5日。BOYNEXTDOOR是HYBE旗下KOZ Entertainment推出的六人男团，这次作为“KNOCK ON Vol.2”巡演的一站，登上唐格朗的印尼会议展览中心（Indonesia Convention Exhibition）。成员为Sungho、Riwoo、Jaehyun、Taesan、Leehan和Woonhak。
+演出日期为2026年12月5日。BOYNEXTDOOR是HYBE旗下KOZ Entertainment推出的六人男团，这次作为“KNOCK ON Vol.2”巡演的一站，登上丹格朗的印尼会议展览中心（Indonesia Convention Exhibition）。成员为Sungho、Riwoo、Jaehyun、Taesan、Leehan和Woonhak。
 
 组合于2023年出道，凭借《But Sometimes》《Earth, Wind & Fire》《Nice Guy》等歌曲走红。在此之前，他们已经办过第一轮KNOCK ON巡演。第二季延续了同样的形式，场地也没有选体育场，而是一座为贸易展会而建的展馆。
 

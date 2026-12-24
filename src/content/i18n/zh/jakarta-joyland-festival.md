@@ -40,7 +40,7 @@ GBK 是一座占地庞大的政府体育园区，位于雅加达中南部的塞�
 
 - **MRT 南北线：** Istora Mandiri 站位于 GBK 东侧的苏迪曼大道上；往北一站是 Senayan 站，离 FX Sudirman 和 Plaza Senayan 都很近。
 - **TransJakarta 1号走廊**（Blok M–Kota）沿苏迪曼大道行驶，在体育中心旁设有站点。
-- **KRL 通勤线：** Rangkasbitung 线上的 Palmerah 站紧挨 GBK 西侧，从唐格朗（Tangerang）或西南方向过来的人坐这条线很方便。
+- **KRL 通勤线：** Rangkasbitung 线上的 Palmerah 站紧挨 GBK 西侧，从丹格朗（Tangerang）或西南方向过来的人坐这条线很方便。
 
 Gojek 和 Grab 都能叫到车，但最后一场演出结束后，GBK 周围的上车点会挤满人。不少人会先步行几分钟离开大门，往 Senayan City 或苏迪曼大道那边走，再从那里叫车。
 

@@ -1,38 +1,34 @@
 ---
 title: 'Hiyodori-Zaka: Chiba Travel Guide'
-description: >-
-  Hiyodori-Zaka is a narrow, hedge-lined samurai-era slope in the old castle
-  town of Sakura, Chiba — about a 15-minute walk from Keisei-Sakura Station.
+description: Hiyodori-Zaka is a short path through a bamboo grove in the old castle town of Sakura, Chiba, a few minutes from three historic samurai houses.
 country: Japan
 region: Chiba
 category: hidden-gem
 pubDate: '2026-07-27T10:57:53.296Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_01.jpg/1920px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_01.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg/3840px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg
   credit: 'Photo: Higa4 / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Hiyodori-zaka_(J%C5%8Dnai-ch%C5%8D,_Sakura)_01.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hiyodori-zaka_(J%C5%8Dnai-ch%C5%8D,_Sakura)_03.jpg
+  focus:
+    x: 50
+    'y': 50
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg/1920px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_03.jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_01.jpg/1920px-Hiyodori-zaka_%28J%C5%8Dnai-ch%C5%8D%2C_Sakura%29_01.jpg
     credit: 'Photo: Higa4 / Wikimedia Commons (CC0)'
     license: wikimedia
-    source: >-
-      https://commons.wikimedia.org/wiki/File:Hiyodori-zaka_(J%C5%8Dnai-ch%C5%8D,_Sakura)_03.jpg
+    source: https://commons.wikimedia.org/wiki/File:Hiyodori-zaka_(J%C5%8Dnai-ch%C5%8D,_Sakura)_01.jpg
 place:
   id: ChIJ_ZcESiqPImARMFs8nPxrVUc
   name: Hiyodori-Zaka
-  address: '5-23 Jōnaichō, Sakura, Chiba 285-0017, Japan'
+  address: 5-23 Jōnaichō, Sakura, Chiba 285-0017, Japan
   rating: 4.2
   userRatingsTotal: 801
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5140133282410421040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5140133282410421040&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.7167628
   lng: 140.2221667
-  phone: +81 43-486-6000
+  phone: +81 43-484-6146
   openingHours:
     - 'Monday: Open 24 hours'
     - 'Tuesday: Open 24 hours'
@@ -44,71 +40,61 @@ place:
 tags:
   - chiba
   - hidden gem
-quickAnswer: >-
-  Hiyodori-Zaka is a narrow, hedge-lined samurai-era slope in the old castle
-  town of Sakura, Chiba — about a 15-minute walk from Keisei-Sakura Station. It
-  takes only 20-30 minutes to walk and photograph, so pair it with the nearby
-  former samurai houses and Sakura Castle Ruins Park for a half-day outing. Go
-  on a weekday morning if you want the lane completely to yourself.
+quickAnswer: Hiyodori-Zaka is a short path through a bamboo grove in Sakura, Chiba, that has hardly changed since the samurai of the castle town used it. It is free and always open, and 15 minutes is enough, so combine it with the three samurai houses at the top of the slope and the National Museum of Japanese History. It is a walk of 15 to 20 minutes from either JR Sakura or Keisei-Sakura Station. Avoid Mondays, when the houses and the museum are normally closed.
 faq:
   - q: How do I get to Hiyodori-Zaka from Tokyo?
-    a: >-
-      Take the Keisei Main Line to Keisei-Sakura Station (about 70-75 minutes
-      from Keisei-Ueno), then walk roughly 15 minutes uphill into the Jōnaichō
-      district. It's also about 20-30 minutes by train from Narita Airport,
-      making it an easy stopover.
+    a: The simplest way is the Shiosai limited express from Tokyo Station to JR Sakura Station, about an hour with no change, then 15 to 20 minutes on foot. The Keisei Main Line from Keisei-Ueno stops at Keisei-Sakura Station, about 20 minutes on foot from the path. The same line serves Narita Airport, so you can stop off on the day you fly.
   - q: How much time should I budget?
-    a: >-
-      The lane itself takes 20-30 minutes to walk and photograph, but plan a
-      half-day if you combine it with the nearby preserved samurai houses and
-      Sakura Castle Ruins Park.
+    a: About 15 minutes for the path itself and half an hour for the samurai houses. With the castle park, the National Museum of Japanese History and the former Hotta residence, allow about five hours from JR Sakura Station and back.
   - q: Is there an admission fee?
-    a: >-
-      No, Hiyodori-Zaka is a public street with no entry fee. The nearby former
-      samurai residences do charge a small admission, typically payable in cash.
+    a: No. Hiyodori-Zaka is a public path with no gate and no closing time. The samurai houses charge a small entry fee, and a combined ticket adds the former Hotta residence and the Sakura Juntendo memorial hall.
   - q: When is the best and quietest time to visit?
-    a: >-
-      Go on a weekday morning for the emptiest lane and best light. Spring and
-      early autumn are the most comfortable seasons; avoid midday in peak summer
-      since the path is unshaded.
+    a: A weekday morning, except Monday if you also want to go into the samurai houses or the museum. Both normally close on Mondays. When Monday is a public holiday, the houses close on Tuesday and the museum on the next weekday that is not a holiday. The bamboo is green all year and shades the path in summer.
   - q: What else is nearby worth seeing?
-    a: >-
-      The Kyu-Kawara, Kyu-Takahashi, and Kyu-Tashiro samurai houses are a short
-      walk away, along with the National Museum of Japanese History inside
-      Sakura Castle Ruins Park.
+    a: Three samurai houses, the former Kawara, Tajima and Takei residences, stand close to the upper end of the path. The National Museum of Japanese History and Sakura Castle Park are about 15 minutes away on foot, and the former Hotta residence, home of the last lord of Sakura, is about 20 minutes from the houses.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 
-## Why Hiyodori-Zaka is worth the detour
+Sakura was a castle town, and close to its samurai houses one short path still looks much as it did in the Edo period. Hiyodori-Zaka winds through a bamboo grove, with a low bamboo fence on either side and shallow log steps underfoot. The sign at the top calls it the Old Samurai Road, because the retainers of the lord of Sakura are thought to have walked this way between the castle and their lodgings. A few metres in, the town is out of sight.
 
-Sakura sits about an hour east of central Tokyo, and most visitors to Chiba blow straight past it on the way to Narita Airport. That's the reason Hiyodori-Zaka still feels so undisturbed. This is a sunken lane, cut between two earthen embankments and topped with clipped hedges (*ikegaki*), that once connected the homes of mid-ranking samurai serving the Sakura Domain.
+## What you will see
 
-Walk it today and the modern town disappears almost entirely, no vending machines, no power lines in view, just packed earth, moss-stained stone, and a canopy of leaves that filters the light into a soft green wash. It's the kind of place that rewards patience rather than a checklist mentality: there's no single "sight" to photograph, just the accumulated texture of a 19th-century street that never got paved over.
+The bamboo grows tall on both sides, so the light is soft and green even at midday. Big tree roots run down one of the banks. Halfway along there is a bench where you can sit for a while.
+
+It takes only a few minutes from end to end, so walk it both ways: the path bends, and the view uphill is different from the one going down. It has become a popular photo spot. If you want a picture without people in it, come on a weekday morning.
 
 ## Getting there
 
-Take the Keisei Main Line to Keisei-Sakura Station (about 70-75 minutes from Keisei-Ueno, or transfer from Narita Airport in roughly 20-30 minutes, making this a genuinely easy stopover before or after a flight). From the station it's a walk of around 15 minutes, mostly uphill through quiet residential streets, toward the Jōnaichō district where the old samurai quarter survives. If you'd rather not walk, local buses run from the station toward the castle park area, but the on-foot approach lets you pass the moat remnants of Sakura Castle before you reach the lane itself.
+- **From JR Sakura Station:** 15 to 20 minutes on foot. The Shiosai limited express from Tokyo Station takes about an hour, with no change.
+- **From Keisei-Sakura Station:** about 20 minutes on foot. The Keisei Main Line connects it with Keisei-Ueno and with Narita Airport, which makes Sakura an easy stop on the day you fly.
+- **By bus:** get off at Miyakōji-chō (宮小路町), about five minutes' walk from the samurai houses. From JR Sakura Station take a bus for Tamachi Shako (田町車庫); from Keisei-Sakura take one for JR Sakura Station.
+- **By car:** about 20 minutes from the Sakura interchange. Parking is free at the site of the castle's Ōtemon gate. The small car park at the samurai houses is available only while the houses are open.
 
-## What you'll actually see
+The two stations are on opposite sides of the old town, so check which one your train uses.
 
-Hiyodori-Zaka is short, you can walk its length in a few minutes, but the point is to slow down. The path is flanked by tall clipped hedges and earthen banks (*dorui*) that were originally built for both privacy and low-level defense, a design detail that distinguishes samurai-district lanes like this one from an ordinary alley. Bring a wide-angle lens or just your phone held low; the slope's compressed perspective is what makes it a favorite for photographers who know it's here.
+## The samurai houses at the top of the slope
 
-Because the lane sits inside a residential neighborhood, houses still stand along parts of it, so keep voices down and stay on the path.
+The former Kawara, Tajima and Takei residences stand on a street lined with earth banks and hedges and date from the late Edo period. Kawara is normally viewed from outside, and Tajima is closed for roof repairs from 10 December 2026 through 20 March 2027. The samurai did not own them. The houses belonged to the clan, which lent them out according to rank, and you can see the differences in the size of the rooms, the entrances and even the tatami. The front entrance was kept for the head of the family and his guests; everyone else came in by a dark, narrow side door. If you smell wood smoke, it is from the kitchen stoves, which are lit to keep insects out of the thatched roofs.
 
-Budget 20-30 minutes for the lane itself, then extend your visit: Sakura is also home to three preserved samurai residences (the Kyu-Kawara, Kyu-Takahashi, and Kyu-Tashiro houses), a short walk further into Jōnaichō, where you can step inside a real Edo-period home for a modest admission fee. The National Museum of Japanese History, built on the former castle grounds within Sakura Castle Ruins Park, is another 10-15 minutes on foot and easily fills the rest of a half-day.
+The houses open from 9am to 5pm, last entry 4:30pm. They close on Mondays (on Tuesday if Monday is a public holiday) and from 28 December to 4 January, and they take cash only. A full tour in English is possible if you book ahead.
 
-## When to go
+## How to plan the day
 
-Spring and early autumn are the most comfortable seasons. The hedges are green and full, and the earthen walls hold moisture that makes the air noticeably cooler than the open street outside. Rainy season (June) actually suits the lane well, since the moss along the banks deepens in color, though the path can get muddy underfoot. Because Hiyodori-Zaka is unshaded by any building, avoid the midday hours in high summer if you're sensitive to heat.
+This order works well on foot and takes about five hours from JR Sakura Station and back:
 
-## How to visit like a local
+1. Sakura Castle Park, for the dry moats and the site of the main bailey (45 minutes)
+2. National Museum of Japanese History, next to the park (an hour and a half at least)
+3. Hiyodori-Zaka, about 15 minutes' walk from the museum (15 minutes)
+4. The samurai houses (30 minutes)
+5. The former Hotta residence, built in 1890 for the last lord of Sakura, about 20 minutes' walk from the samurai houses (30 minutes, last entry 4pm)
 
-There's no ticket, no gate, and no set hours. It's a public lane through a residential area, so the etiquette is simple: keep noise down, don't linger outside private homes, and don't block the narrow path if someone lives there and is trying to get through. Weekday mornings are the quietest stretch, since most visitors who do come tend to arrive on weekend afternoons alongside trips to the samurai houses.
+If you have only an hour and a half between trains, do the path and the samurai houses and leave the rest.
 
-There's nothing to pay or tip here. The only spending you'll do is the small entry fee at the samurai residences nearby, and those typically accept cash only, so carry some coins and small bills. The biggest mistake visitors make is treating this as a five-minute photo stop and skipping everything else in Jōnaichō; the lane is really the atmospheric prelude to the wider preserved samurai quarter, and seeing it in isolation undersells the whole district. If you want the classic shot down the length of the hedge with nobody in frame, arrive before mid-morning.
+## Before you go
 
-## Nearby to combine
-
-Beyond the samurai houses and history museum, Sakura's old town has a handful of small local shops and a preserved merchant streetscape worth a slow wander. Because the town is compact and flat once you're past the initial slope, you can comfortably see Hiyodori-Zaka, the samurai residences, and the castle park grounds in a single unhurried half-day trip from Tokyo or Narita.
+- There are steps on the path. With a wheelchair or a pushchair, go up to the samurai houses by Kurayami-zaka (くらやみ坂), the next lane, which has none.
+- Fallen leaves cover the ground and can be slippery after rain. Wear shoes with some grip.
+- People live close by. Keep your voice down, and stay on the path instead of climbing the banks for a photo.
+- On the Samurai Sanpo (サムライ散歩), a guided walk you have to book in advance, you see the path and the houses in samurai costume and can try handling a sword.

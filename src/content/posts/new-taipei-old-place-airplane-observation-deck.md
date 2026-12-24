@@ -1,8 +1,8 @@
 ---
-title: 'Old Place Airplane Observation Deck: New Taipei Travel Guide'
-description: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, technically outside central New Taipei but a natural day-trip pairing with it. 4.6★ (4,741 reviews). What visitors say, hours, and tips.
+title: 'Old Place Airplane Observation Deck: Taipei Travel Guide'
+description: The Old Place Airplane Observation Deck (老地方看飛機觀景台) is a hillside platform on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, where planes come down over the city towards Songshan Airport. 4.6★ (4,741 reviews). What visitors say, hours, and tips.
 country: Taiwan
-region: New Taipei
+region: Taipei
 category: attraction
 pubDate: '2026-08-23T08:02:25.280Z'
 heroImage:
@@ -60,9 +60,9 @@ place:
       - 17
     venueId: ven_3847596d687a2d764b664752516a5175654b577935304f4a496843
 tags:
-  - new taipei
+  - taipei
   - viewpoint
-quickAnswer: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, technically outside central New Taipei but a natural day-trip pairing with it. It's open 24 hours, but the payoff (planes descending toward Songshan Airport with Taipei 101 glowing behind them) is best at golden hour or after dark. Weekends get packed from 7am to 6pm, so aim for a weekday evening climb instead.
+quickAnswer: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, 20–30 minutes on foot up stone steps. It's open 24 hours, but the payoff (planes descending toward Songshan Airport with Taipei 101 glowing behind them) is best at golden hour or after dark. Weekends get packed from 7am to 6pm, so aim for a weekday evening climb instead.
 faq:
   - q: How do I get to the Old Place Airplane Observation Deck?
     a: >-
@@ -87,7 +87,7 @@ faq:
       watch a few flights, and the descent back to Jiantan Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 
 You smell the deck before you see it: damp earth, crushed leaves, the mineral tang of a hillside forest that never quite dries out. The Jiantanshan trail climbs through it in switchbacks, cicadas droning overhead, until the trees suddenly break and the whole Taipei basin drops open in front of you.
@@ -96,7 +96,7 @@ That gap in the canopy is the Old Place Airplane Observation Deck, a simple plat
 
 ## Why people climb up here
 
-Planes come in low, close enough that you can read the airline livery, then bank and vanish behind the hills. Photographers set up tripods a good hour before sunset for this exact moment. The rating here, a near-perfect 4.6 across thousands of reviews, isn't hype; it's earned by that ten-second window when a jet slides past the tower lights.
+Planes come in low, close enough that you can read the airline livery, then bank and vanish behind the hills. Photographers set up tripods a good hour before sunset for this exact moment. You get about ten seconds as a jet slides past the lights of the tower.
 
 It's not a secret. Expect other hikers, other tripods, other people waiting for the same shot.
 

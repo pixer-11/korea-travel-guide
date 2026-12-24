@@ -68,7 +68,7 @@ itinerary:
         why: Spend the afternoon exploring the contemporary art and design collection in Centum City. The galleries are quieter on weekdays than on weekend afternoons.
         dwellMin: 105
         walkToNext:
-          km: 5.3
+          km: 4.1
           minutes: null
           transit: true
       - slug: busan-haeundae
@@ -90,7 +90,7 @@ itinerary:
           transit: true
       - slug: busan-cheongsapo
         slot: afternoon
-        why: Spend two and a half hours in the afternoon looking for the striped lighthouse, browsing the harbour's live-fish tanks and walking out over the water on the Daritdol Skywalk. Afterwards, head back to Haeundae for dinner.
+        why: Spend two and a half hours in the afternoon on the pair of lighthouses at the harbour mouth, one red and one white, the live-fish tanks along the quay and the glass floor of the Daritdol Skywalk. Afterwards, head back to Haeundae for dinner.
         dwellMin: 150
         walkToNext:
           km: 3.2

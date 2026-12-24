@@ -2,11 +2,11 @@
 lang: es
 slug: istanbul-istanbul-archaeological-museums
 srcHash: 'fbfb8b21917c'
-title: 'Museos Arqueológicos de Istanbul: Guía de Viaje (4.6★)'
-description: 'Los Museos Arqueológicos de Istanbul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Museos Arqueológicos de Istanbul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana o al final de la tarde. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
+title: 'Museos Arqueológicos de Estambul: Guía de Viaje (4.6★)'
+description: 'Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana o al final de la tarde. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
 faq:
-  - q: ¿Cómo se llega a los Museos Arqueológicos de Istanbul?
+  - q: ¿Cómo se llega a los Museos Arqueológicos de Estambul?
     a: Se encuentran en Cankurtaran, Fatih, justo dentro de los jardines exteriores bajo el Palacio de Topkapı. La parada de tranvía más cercana es Gülhane, en la línea T1, a unos 5-10 minutos caminando por el Parque Gülhane.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre dos y tres horas alcanzan para ver el edificio principal, el Pabellón de las Baldosas y el Museo del Oriente Antiguo. Si el tiempo es limitado, conviene priorizar la sala del Sarcófago de Alejandro en el edificio principal.
@@ -18,7 +18,7 @@ faq:
     a: Normalmente no es necesario, dado el tamaño del museo en relación con la afluencia de público, pero es mejor comprarlas por canales oficiales, como e-Devlet o la taquilla del propio museo, para evitar los precios inflados de los vendedores ambulantes de la zona.
 ---
 
-Uno llega a los Museos Arqueológicos de Istanbul esperando un solo edificio y se encuentra con tres, además de un jardín salpicado de capiteles y leones de piedra que parece un cementerio de lápidas. El complejo se ubica justo debajo de las murallas exteriores del Palacio de Topkapı, en Cankurtaran, y la mayoría de los visitantes lo descubre casi por casualidad, a medio camino entre el palacio y el Parque Gülhane.
+Uno llega a los Museos Arqueológicos de Estambul esperando un solo edificio y se encuentra con tres, además de un jardín salpicado de capiteles y leones de piedra que parece un cementerio de lápidas. El complejo se ubica justo debajo de las murallas exteriores del Palacio de Topkapı, en Cankurtaran, y la mayoría de los visitantes lo descubre casi por casualidad, a medio camino entre el palacio y el Parque Gülhane.
 
 Vale la pena dejarse llevar por esa casualidad. Se trata de una de las grandes colecciones arqueológicas del mundo, formada con hallazgos de todos los antiguos territorios del Imperio Otomano, y rara vez recibe las multitudes que abarrotan Topkapı o la cercana Mezquita Azul.
 
@@ -36,7 +36,7 @@ Dedícale tiempo de verdad a esta sala. Las habitaciones contiguas guardan sarc�
 
 - Sarcófago de Alejandro y hallazgos de la necrópolis de Sidón
 - Salas de estatuaria de Éfeso y Afrodisias
-- Exposición "Istanbul a través de los tiempos" en la planta baja
+- Exposición "Estambul a través de los tiempos" en la planta baja
 - Pabellón de las Baldosas (Çinili Köşk), el edificio de cerámica otomana
 - Museo del Oriente Antiguo, con relieves babilónicos de ladrillo esmaltado
 
@@ -60,4 +60,4 @@ Aquí no hay código de vestimenta, a diferencia de las mezquitas cercanas, así
 
 Cruza igualmente. Está incluido en la misma entrada y es uno de los puntos más destacados, no un simple añadido.
 
-El museo permanece abierto hasta las 21:00 todos los días, un horario más amplio que el de la mayoría de los museos de Istanbul y que conviene aprovechar. Una visita por la tarde, una vez que se han ido los autobuses de turistas de Topkapı, permite disfrutar la sala del sarcófago casi en soledad, con una luz más suave entrando por los grandes ventanales.
+El museo permanece abierto hasta las 21:00 todos los días, un horario más amplio que el de la mayoría de los museos de Estambul y que conviene aprovechar. Una visita por la tarde, una vez que se han ido los autobuses de turistas de Topkapı, permite disfrutar la sala del sarcófago casi en soledad, con una luz más suave entrando por los grandes ventanales.

@@ -2,14 +2,14 @@
 lang: es
 slug: sun-moon-lake-shuishe-pier
 srcHash: '0ac6023eeef5'
-title: 'Muelle de Shuishe: guía de viaje del lago Sun Moon (4,4★)'
-description: 'El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del lago Sun Moon. 4,4★ (15.023 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del lago Sun Moon. Desde aquí la mayoría de los visitantes inicia el recorrido en barco hacia los muelles de Xuanguang e Ita Thao, y cerca de aquí empieza también la ruta ciclista de Xiangshan. El muelle en sí permanece abierto las 24 horas, y la mañana temprano es el mejor momento para ver el lago antes de que lleguen los autobuses de excursionistas de un día.
+title: 'Muelle de Shuishe: guía de viaje del Lago del Sol y la Luna (4,4★)'
+description: 'El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del Lago del Sol y la Luna. 4,4★ (15.023 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del Lago del Sol y la Luna. Desde aquí la mayoría de los visitantes inicia el recorrido en barco hacia los muelles de Xuanguang e Ita Thao, y cerca de aquí empieza también la ruta ciclista de Xiangshan. El muelle en sí permanece abierto las 24 horas, y la mañana temprano es el mejor momento para ver el lago antes de que lleguen los autobuses de excursionistas de un día.
 faq:
   - q: ¿Cómo se llega al muelle de Shuishe desde Taichung?
-    a: Hay que tomar un autobús de Nantou Bus desde la estación de tren de alta velocidad de Taichung (Taichung High Speed Rail Station) o desde la propia ciudad de Taichung hasta el lago Sun Moon. El trayecto termina en el pueblo de Shuishe, a poca distancia a pie del muelle, en la calle Mingsheng (Mingsheng Street). La mayoría de estos autobuses aceptan tarjeta EasyCard.
+    a: Hay que tomar un autobús de Nantou Bus desde la estación de tren de alta velocidad de Taichung (Taichung High Speed Rail Station) o desde la propia ciudad de Taichung hasta el Lago del Sol y la Luna. El trayecto termina en el pueblo de Shuishe, a poca distancia a pie del muelle, en la calle Mingsheng (Mingsheng Street). La mayoría de estos autobuses aceptan tarjeta EasyCard.
   - q: ¿Adónde van los ferris que salen del muelle de Shuishe?
-    a: Hacen un recorrido circular que pasa por el muelle de Xuanguang, punto de acceso al templo de Xuanguang y a sus famosos huevos de té, y por el muelle de Ita Thao, donde se encuentran el poblado del pueblo Thao y el teleférico del lago Sun Moon (Sun Moon Lake Ropeway). Por lo general, los billetes del circuito permiten subir y bajar cuantas veces se quiera con la misma compañía en la que se compraron.
+    a: Hacen un recorrido circular que pasa por el muelle de Xuanguang, punto de acceso al templo de Xuanguang y a sus famosos huevos de té, y por el muelle de Ita Thao, donde se encuentran el poblado del pueblo Thao y el teleférico del Lago del Sol y la Luna (Sun Moon Lake Ropeway). Por lo general, los billetes del circuito permiten subir y bajar cuantas veces se quiera con la misma compañía en la que se compraron.
   - q: ¿Está abierto el muelle de Shuishe por la noche?
     a: El muelle permanece abierto las 24 horas, y el bar frente al lago junto con los restaurantes de la orilla mantienen ambiente animado por la noche. Sin embargo, los ferris no operan todo el día, así que conviene consultar los primeros y últimos horarios de salida en las taquillas.
   - q: ¿Cuál es el mejor momento para visitar el muelle de Shuishe?
@@ -20,7 +20,7 @@ faq:
 
 ## Un muelle que funciona como la puerta de entrada al lago
 
-Para la mayoría de los visitantes, el lago Sun Moon empieza en el muelle de Shuishe. Se encuentra en la calle Mingsheng, en el pueblo de Shuishe, sobre la orilla occidental del lago. Desde la orilla salen pasarelas flotantes que llevan hasta una hilera de embarcaciones de pasajeros amarradas. Al otro lado del agua, crestas boscosas se levantan directamente desde el lago y se pliegan hacia las montañas del condado de Nantou.
+Para la mayoría de los visitantes, el Lago del Sol y la Luna empieza en el muelle de Shuishe. Se encuentra en la calle Mingsheng, en el pueblo de Shuishe, sobre la orilla occidental del lago. Desde la orilla salen pasarelas flotantes que llevan hasta una hilera de embarcaciones de pasajeros amarradas. Al otro lado del agua, crestas boscosas se levantan directamente desde el lago y se pliegan hacia las montañas del condado de Nantou.
 
 No se trata de un rincón tranquilo. Es uno de los lugares con más reseñas de todo el lago, y su valoración se mantiene consistentemente alta. Aquí descargan los autobuses, las calles de detrás están llenas de tiendas de alquiler de bicicletas, y frente al agua se alinean restaurantes y un bar con vistas al lago. Se viene por los barcos y las vistas, así que conviene organizar los horarios pensando en que todos los demás vienen por lo mismo.
 
@@ -30,17 +30,17 @@ Este circuito es la razón de ser del muelle. Los ferris que salen de Shuishe cr
 
 - **Muelle de Shuishe**: el centro del pueblo, con hoteles, restaurantes y la terminal de autobuses.
 - **Muelle de Xuanguang**: desde aquí una breve subida lleva hasta el templo de Xuanguang. Vale la pena echar un vistazo a los puestos de comida cercanos al embarcadero durante el ascenso.
-- **Muelle de Ita Thao**: el poblado de la comunidad Thao, en la orilla este, con una calle peatonal de puestos de aperitivos y la estación baja del teleférico del lago Sun Moon.
+- **Muelle de Ita Thao**: el poblado de la comunidad Thao, en la orilla este, con una calle peatonal de puestos de aperitivos y la estación baja del teleférico del Lago del Sol y la Luna.
 
 Cada trayecto es corto. Desde la cubierta se obtiene la vista más clara de la isla Lalu, el pequeño islote sagrado del pueblo Thao que asoma apenas sobre el agua entre los muelles. La mayoría de los visitantes recorre el circuito completo y dedica entre una y dos horas a cada parada. Si se quiere subir al templo y montar en el teleférico, conviene calcular medio día.
 
 ## Cómo llegar a Shuishe
 
-Los autobuses hacen la mayor parte del trabajo. Nantou Bus opera servicios desde la estación de tren de alta velocidad de Taichung y desde la ciudad de Taichung hasta el lago Sun Moon, con parada final en Shuishe, a poca distancia a pie del muelle. Desde Taipéi, los autocares directos de Kuo-Kuang hacen el trayecto en pocas horas, y buena parte del recorrido transcurre por carretera de montaña.
+Los autobuses hacen la mayor parte del trabajo. Nantou Bus opera servicios desde la estación de tren de alta velocidad de Taichung y desde la ciudad de Taichung hasta el Lago del Sol y la Luna, con parada final en Shuishe, a poca distancia a pie del muelle. Desde Taipéi, los autocares directos de Kuo-Kuang hacen el trayecto en pocas horas, y buena parte del recorrido transcurre por carretera de montaña.
 
 La mayoría de estos autobuses aceptan la tarjeta EasyCard, así que se puede pagar simplemente pasándola por el lector, sin necesidad de contar monedas. Para quienes viajan en coche, Shuishe cuenta con aparcamientos públicos cerca del pueblo. Se llenan rápido los fines de semana y días festivos, por lo que conviene llegar temprano o prever caminar desde un aparcamiento algo más alejado.
 
-Algunas compañías de autobuses y ferris venden pases combinados que incluyen el circuito en barco junto con el transporte. Antes de comprar, conviene consultar las opciones vigentes en el mostrador de autobuses de la estación de alta velocidad de Taichung o en el sitio oficial de turismo del lago Sun Moon.
+Algunas compañías de autobuses y ferris venden pases combinados que incluyen el circuito en barco junto con el transporte. Antes de comprar, conviene consultar las opciones vigentes en el mostrador de autobuses de la estación de alta velocidad de Taichung o en el sitio oficial de turismo del Lago del Sol y la Luna.
 
 ## Hacia el sur por el carril bici de Xiangshan
 

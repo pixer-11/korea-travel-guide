@@ -30,7 +30,7 @@ Si ya tienes una tarjeta **iPASS (一卡通)** de la competencia por un viaje al
 
 El Sistema de Transporte Rápido Masivo de Taipéi (MRT) es la columna vertebral para moverse por la capital: es rápido, con aire acondicionado, impecablemente limpio y cubre prácticamente todas las zonas turísticas importantes de la ciudad. Una mejora reciente facilita aún más viajar sin efectivo, ya que las tarifas comienzan en NT$20, la señalización de las estaciones está disponible en inglés, y los viajeros pueden pagar con EasyCard, tarjetas bancarias sin contacto, Apple Pay, Google Pay y Samsung Pay.
 
-Para quienes buscan viajes ilimitados, existen pases exclusivos para turistas, como el Taipei Fun Pass, junto al sistema EasyCard; estos ofrecen un pase especial solo para turistas, válido por 1, 2 o 3 días según la opción elegida, con viajes ilimitados en MRT y autobús en Taipéi, Nueva Taipéi y Keelung. Vale la pena conocer algunas normas de comportamiento en el MRT antes de subir: comer, beber y mascar chicle no están permitidos dentro del área de pago del MRT, así que termina tu bebida antes de pasar por los tornos.
+Para quienes buscan viajes ilimitados, existen pases exclusivos para turistas, como el Taipei Fun Pass, junto al sistema EasyCard; estos ofrecen un pase especial solo para turistas, válido por 1, 2 o 3 días según la opción elegida, con viajes ilimitados en MRT y autobús en Taipéi, Nuevo Taipéi y Keelung. Vale la pena conocer algunas normas de comportamiento en el MRT antes de subir: comer, beber y mascar chicle no están permitidos dentro del área de pago del MRT, así que termina tu bebida antes de pasar por los tornos.
 
 ## Dinero y costos
 

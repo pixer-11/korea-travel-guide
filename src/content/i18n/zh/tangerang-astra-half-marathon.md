@@ -2,12 +2,12 @@
 lang: zh
 slug: tangerang-astra-half-marathon
 srcHash: '6a23de33e5b0'
-title: 阿斯特拉半程马拉松：日期、报名与场地（唐格朗）
-description: 2026年阿斯特拉半程马拉松在唐格朗举办，日程为2026年11月29日，起终点均设在BSD City的Astra Biz Center。
-quickAnswer: 唐格朗（Tangerang）阿斯特拉半程马拉松（Astra Half Marathon）的日程为2026年11月29日，起点和终点都在BSD City的Astra Biz Center。赛事设有5K、10K和半程马拉松三个距离。报名由赛事主办方统一负责，现场不办理。从雅加达前往BSD City，可走雅加达—塞尔彭（Jakarta–Serpong）收费公路，也可乘坐KRL通勤线。
+title: 阿斯特拉半程马拉松：日期、报名与场地（丹格朗）
+description: 2026年阿斯特拉半程马拉松在丹格朗举办，日程为2026年11月29日，起终点均设在BSD City的Astra Biz Center。
+quickAnswer: 丹格朗（Tangerang）阿斯特拉半程马拉松（Astra Half Marathon）的日程为2026年11月29日，起点和终点都在BSD City的Astra Biz Center。赛事设有5K、10K和半程马拉松三个距离。报名由赛事主办方统一负责，现场不办理。从雅加达前往BSD City，可走雅加达—塞尔彭（Jakarta–Serpong）收费公路，也可乘坐KRL通勤线。
 faq:
   - q: 2026年阿斯特拉半程马拉松的时间和地点是？
-    a: 2026年赛事的日程为2026年11月29日，地点在印度尼西亚唐格朗BSD City的Astra Biz Center。
+    a: 2026年赛事的日程为2026年11月29日，地点在印度尼西亚丹格朗BSD City的Astra Biz Center。
   - q: 比赛设有哪些距离？
     a: 2026年赛事共设三个组别：5K、10K和半程马拉松（21.1K）。各组别的赛道图、鸣枪时间和关门时间均由赛事主办方制定。
   - q: 跑者如何从雅加达前往BSD City？

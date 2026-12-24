@@ -460,3 +460,46 @@ test('declaredRegionInAddress: a street named after the searched region does not
   assert.equal(declaredRegionInAddress('12 Ulaanbaatar Rd, Erdenet, Mongolia', declared, 'Ulaanbaatar', { country: 'Mongolia' }), 'Erdenet');
   assert.equal(declaredRegionInAddress('Peace Ave, Ulaanbaatar, Mongolia', declared, 'Ulaanbaatar', { country: 'Mongolia' }), null);
 });
+
+// 2026-12-25: 「Taipei」 is inside the name 「New Taipei」. The check read every
+// "New Taipei City" address as naming Taipei, learned Taipei as the parent of Jiufen
+// and Pingxi, and so never used it as evidence: four sights in Taipei City were live
+// under New Taipei, the last one published on 12-10.
+const TAIWAN = [
+  ...[[25.034, 121.5645], [25.0478, 121.517], [25.0421, 121.5077]].map(([lat, lng], i) => ({ file: `taipei-${i}.md`, country: 'Taiwan', region: 'Taipei', lat, lng, address: `No. ${i}, Zhongzheng District, Taipei City, Taiwan 100` })),
+  ...[[25.1099, 121.8452], [25.1095, 121.8441]].map(([lat, lng], i) => ({ file: `jiufen-${i}.md`, country: 'Taiwan', region: 'Jiufen', lat, lng, address: `Jishan St, Ruifang District, New Taipei City, Taiwan 224` })),
+  ...[[25.0251, 121.7382], [25.0258, 121.7391]].map(([lat, lng], i) => ({ file: `pingxi-${i}.md`, country: 'Taiwan', region: 'Pingxi', lat, lng, address: `Pingxi District, New Taipei City, Taiwan 226` })),
+  { file: 'new-taipei-0.md', country: 'Taiwan', region: 'New Taipei', lat: 25.0126, lng: 121.4637, address: 'Banqiao District, New Taipei City, Taiwan 220' },
+];
+
+test('"New Taipei City" does not name Taipei: neither parent, nor catch-all, nor confirmation', async () => {
+  const { withoutLongerNames } = await import('./region-outlier.mjs');
+  const live = ['Taipei', 'New Taipei', 'Jiufen'];
+  assert.equal(mentions(withoutLongerNames('Ruifang District, New Taipei City', 'Taipei', live), 'Taipei'), false);
+  assert.equal(mentions(withoutLongerNames('Xinyi District, Taipei City', 'Taipei', live), 'Taipei'), true);
+  assert.equal(mentions(withoutLongerNames('Ruifang District, New Taipei City', 'New Taipei', live), 'New Taipei'), true);
+  const parents = regionParents(TAIWAN).get('Taiwan');
+  assert.deepEqual([...parents.get('Jiufen')], ['New Taipei']);
+  assert.equal(catchAllRegions(TAIWAN).get('Taiwan').has('Taipei'), false);
+  assert.equal(addressNamesOtherRegion('Banqiao District, New Taipei City', 'Taipei', live), 'New Taipei');
+});
+
+test('a sight in Taipei City searched for under New Taipei is born under Taipei, and a real New Taipei one stays', async () => {
+  const { regionAtBirth } = await import('./region-outlier.mjs');
+  const at = (address, lat, lng, region) => regionAtBirth({ address, lat, lng }, { country: 'Taiwan', region }, TAIWAN);
+  assert.equal(at('Xinyi Expy, Xinyi District, Taipei City, Taiwan 110', 25.0288, 121.5728, 'New Taipei'), 'Taipei');
+  assert.equal(at('Datong District, Taipei City, Taiwan 103', 25.0731, 121.5155, 'New Taipei'), 'Taipei');
+  assert.equal(at('Zhongshan Rd, Banqiao District, New Taipei City, Taiwan 220', 25.0143, 121.4672, 'New Taipei'), null);
+  assert.equal(at('Jishan St, Ruifang District, New Taipei City, Taiwan 224', 25.1099, 121.8452, 'New Taipei'), null, 'its own district');
+  assert.equal(at('Jishan St, Ruifang District, New Taipei City, Taiwan 224', 25.1099, 121.8452, 'Jiufen'), null);
+});
+
+test('a city label still holds its own districts, whatever the address calls them', () => {
+  const uae = [
+    ...[0, 1].map((i) => ({ file: `deira-${i}.md`, country: 'United Arab Emirates', region: 'Deira', lat: 25.27, lng: 55.31, address: 'Al Ras, Deira - Dubai - United Arab Emirates' })),
+    ...[0, 1].map((i) => ({ file: `jumeirah-${i}.md`, country: 'United Arab Emirates', region: 'Jumeirah', lat: 25.2, lng: 55.24, address: 'Jumeirah St - Dubai - United Arab Emirates' })),
+    { file: 'dubai-0.md', country: 'United Arab Emirates', region: 'Dubai', lat: 25.2697, lng: 55.2963, address: 'Al Ras, Deira - Dubai - United Arab Emirates' },
+    { file: 'dubai-1.md', country: 'United Arab Emirates', region: 'Dubai', lat: 25.2699, lng: 55.2961, address: 'Old Souk, Deira, United Arab Emirates' },
+  ];
+  assert.deepEqual(findRegionOutliers(uae), []);
+});

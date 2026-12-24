@@ -70,6 +70,15 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/recheck-upcoming-events.mjs
 
+      # A new city's name in ko/ja/es/zh BEFORE the guides are translated: the
+      # translator is told what the site calls the city (2026-12-25). Asks the
+      # model only for names the table lacks, so most runs cost nothing.
+      - name: Name new cities first (ko/ja/es/zh)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/build-place-names.mjs
+
       # Translate the new event guides into ko/ja/es/zh before committing (events
       # are posts too). Resumable + continue-on-error — see publish.yml.
       - name: Translate new events (ko/ja/es/zh)
@@ -133,14 +142,8 @@ jobs:
       # A city's FIRST post can arrive through this workflow (Zaragoza, Sitges,
       # Frankfurt am Main on 10-05), and only publish.yml filled in its localized
       # name and intro — so for 6–11 hours /ko/ pages said "Zaragoza 숙소 찾기"
-      # and "Frankfurt am Mainの宿泊先" (2026-10-05 audit). Same two steps as
-      # publish.yml; both skip what is already covered, so most runs cost nothing.
-      - name: Translate new place names (ko/ja/es/zh)
-        continue-on-error: true
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: node scripts/build-place-names.mjs
-
+      # and "Frankfurt am Mainの宿泊先" (2026-10-05 audit). The name is made before
+      # the translation above, the intro here; both skip what is already covered.
       - name: Generate region intros for new cities
         continue-on-error: true
         env:

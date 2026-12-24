@@ -26,7 +26,7 @@ Luego notas las vías. Una sola línea ferroviaria atraviesa el centro de la cal
 
 ## Cómo llegar
 
-Shifen se encuentra en la línea Pingxi (Pingxi Line), un ramal ferroviario lento que recorre las antiguas colinas mineras de carbón de la ciudad de Nueva Taipéi (New Taipei City). Desde Taipéi, toma el TRA hasta la estación de Ruifang (Ruifang Station), luego transfiere al tren de la línea Pingxi con destino a Jingtong.
+Shifen se encuentra en la línea Pingxi (Pingxi Line), un ramal ferroviario lento que recorre las antiguas colinas mineras de carbón de la ciudad de Nuevo Taipéi (New Taipei City). Desde Taipéi, toma el TRA hasta la estación de Ruifang (Ruifang Station), luego transfiere al tren de la línea Pingxi con destino a Jingtong.
 
 La estación de Shifen está a unas seis paradas, aproximadamente 40 minutos desde Ruifang. La calle antigua comienza en el momento en que bajas del andén; no hay que caminar ni buscar señalización.
 

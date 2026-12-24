@@ -2,27 +2,27 @@
 lang: zh
 slug: phoenix-nba-all-star-game-2027
 srcHash: 'd2b49f66c699'
-title: 2027年NBA全明星赛：日程、门票与场馆（菲尼克斯）
-description: 2027年NBA全明星周末在菲尼克斯举行，日程为2027年2月19日至21日。第76届全明星正赛安排在2月21日（周日），地点为菲尼克斯市中心的Mortgage Matchup Center球馆。
-quickAnswer: 2027年NBA全明星周末在菲尼克斯举行，日程为2027年2月19日至21日。第76届全明星正赛安排在2月21日（周日），地点为菲尼克斯市中心的Mortgage Matchup Center球馆。门票、周末完整赛程和各项活动详情均由美国职业篮球联赛（NBA）在nba.com上公布。大多数游客选择住在市中心或Valley Metro轻轨沿线，轻轨站离球馆只有几分钟步行路程。
+title: 2027年NBA全明星赛：日程、门票与场馆（凤凰城）
+description: 2027年NBA全明星周末在凤凰城举行，日程为2027年2月19日至21日。第76届全明星正赛安排在2月21日（周日），地点为凤凰城市中心的Mortgage Matchup Center球馆。
+quickAnswer: 2027年NBA全明星周末在凤凰城举行，日程为2027年2月19日至21日。第76届全明星正赛安排在2月21日（周日），地点为凤凰城市中心的Mortgage Matchup Center球馆。门票、周末完整赛程和各项活动详情均由美国职业篮球联赛（NBA）在nba.com上公布。大多数游客选择住在市中心或Valley Metro轻轨沿线，轻轨站离球馆只有几分钟步行路程。
 faq:
-  - q: 2027年菲尼克斯NBA全明星赛是什么时候？
+  - q: 2027年凤凰城NBA全明星赛是什么时候？
     a: 全明星周末的日程为2027年2月19日至21日，第76届NBA全明星正赛安排在2月21日（周日）。
   - q: 比赛场馆在哪里？
-    a: 比赛在菲尼克斯市中心的Mortgage Matchup Center球馆举行，地址为201 East Jefferson Street。这里是菲尼克斯太阳队的主场，往东走过两个街区就是大通球场（Chase Field）。
+    a: 比赛在凤凰城市中心的Mortgage Matchup Center球馆举行，地址为201 East Jefferson Street。这里是凤凰城太阳队的主场，往东走过两个街区就是大通球场（Chase Field）。
   - q: 门票和赛程在哪里公布？
     a: 周末赛程和官方授权的购票链接都由NBA在nba.com上公布。票价以官网为准，本文不作列出。
   - q: 从机场怎么去球馆？
-    a: 在菲尼克斯天港国际机场（Phoenix Sky Harbor）乘坐PHX Sky Train，可到44th Street/Washington站换乘Valley Metro轻轨。乘西行轻轨到3rd Street/Washington站下车，步行不远即到球馆，返程时在3rd Street/Jefferson站乘东行轻轨。
-  - q: 菲尼克斯2月份天气怎么样？
+    a: 在凤凰城天港国际机场（Phoenix Sky Harbor）乘坐PHX Sky Train，可到44th Street/Washington站换乘Valley Metro轻轨。乘西行轻轨到3rd Street/Washington站下车，步行不远即到球馆，返程时在3rd Street/Jefferson站乘东行轻轨。
+  - q: 凤凰城2月份天气怎么样？
     a: 白天通常温和晴朗，最高气温在华氏60多度到70度出头之间。入夜后气温很快降到华氏40多度，所以大多数球迷会带一件薄外套，散场后穿。
 ---
 
 ## 2月21日周日，相约杰斐逊街
 
-NBA赛季中段最受瞩目的盛会，这次落户菲尼克斯。全明星周末的日程为2027年2月19日至21日，第76届NBA全明星正赛安排在2月21日（周日），地点是菲尼克斯太阳队的主场——位于市中心的Mortgage Matchup Center球馆。
+NBA赛季中段最受瞩目的盛会，这次落户凤凰城。全明星周末的日程为2027年2月19日至21日，第76届NBA全明星正赛安排在2月21日（周日），地点是凤凰城太阳队的主场——位于市中心的Mortgage Matchup Center球馆。
 
-对于办全明星赛，这座城市早已驾轻就熟。菲尼克斯曾在1975年、1995年和2009年三度承办，2027年已是第四次，也是时隔近二十年后再度迎来这项赛事。
+对于办全明星赛，这座城市早已驾轻就熟。凤凰城曾在1975年、1995年和2009年三度承办，2027年已是第四次，也是时隔近二十年后再度迎来这项赛事。
 
 整个周末的活动由NBA主办，赛程和购票链接都公布在nba.com上。
 
@@ -48,7 +48,7 @@ Mortgage Matchup Center占据了201 East Jefferson Street整整一个街区。�
 
 ## 索诺兰沙漠的二月
 
-菲尼克斯与大多数主办城市最大的不同在于：二月恰恰是这里一年中最舒服的月份之一。
+凤凰城与大多数主办城市最大的不同在于：二月恰恰是这里一年中最舒服的月份之一。
 
 山谷地区白天最高气温通常在华氏60多度到70度出头之间，空气干爽，阳光充足。整个下午，露天酒吧和屋顶平台都坐得满满当当。换作北方城市的二月全明星，大家就只能待在室内找乐子了。
 
@@ -56,7 +56,7 @@ Mortgage Matchup Center占据了201 East Jefferson Street整整一个街区。�
 
 ## 搭Valley Metro轻轨去看开场
 
-菲尼克斯天港国际机场（Phoenix Sky Harbor International Airport）离市中心只有几英里，位于城区东侧。PHX Sky Train连接各航站楼与44th Street/Washington轻轨站，从那里换乘Valley Metro轻轨向西即可进入市中心。
+凤凰城天港国际机场（Phoenix Sky Harbor International Airport）离市中心只有几英里，位于城区东侧。PHX Sky Train连接各航站楼与44th Street/Washington轻轨站，从那里换乘Valley Metro轻轨向西即可进入市中心。
 
 离球馆最近的是3rd Street/Washington站和3rd Street/Jefferson站。轻轨在市中心分成两路，分别沿这两条平行街道运行，每个方向各设一站。无论从哪一站下车，走几分钟就到球馆门口。
 
@@ -64,7 +64,7 @@ Mortgage Matchup Center占据了201 East Jefferson Street整整一个街区。�
 
 ## 本地球迷怎么过全明星周末
 
-大多数游客把这个周末当作一场市中心的活动来安排，开不开车都无所谓。参加活动的人通常会挑选步行可达球馆的酒店，或是位于轻轨沿线、坦佩（Tempe）和菲尼克斯中城一带的住处。
+大多数游客把这个周末当作一场市中心的活动来安排，开不开车都无所谓。参加活动的人通常会挑选步行可达球馆的酒店，或是位于轻轨沿线、坦佩（Tempe）和凤凰城中城一带的住处。
 
 以下几个习惯能让这三天过得更顺：
 
@@ -77,11 +77,11 @@ Mortgage Matchup Center占据了201 East Jefferson Street整整一个街区。�
 
 ## 终场哨响后，球馆周边去哪儿
 
-菲尼克斯市中心不大，球迷在比赛间隙常去的地方，大多步行15分钟以内就能到。
+凤凰城市中心不大，球迷在比赛间隙常去的地方，大多步行15分钟以内就能到。
 
 - **CityScape**：华盛顿街上集购物和餐饮于一体的街区，离球馆只隔一个街区，赛前人群多在这里聚集
 - **罗斯福街区（Roosevelt Row）**：市中心以北的艺术区，罗斯福街沿线的壁画、画廊和小酒吧颇有名气
 - **遗产广场（Heritage Square）**：门罗街上一片修复过的19世纪末老宅，其中包括罗森故居（Rosson House）
 - **亚利桑那科学中心（Arizona Science Center）**：紧挨着遗产广场，适合趁周末来玩的一家人顺道参观
 
-菲尼克斯一带的棒球春训从2月下旬一直持续到3月，南山（South Mountain）和骆驼背山（Camelback）的沙漠步道起点开车不远即到。多留一两天的游客，往往不再接着看球，而是去爬山看日出。
+凤凰城一带的棒球春训从2月下旬一直持续到3月，南山（South Mountain）和骆驼背山（Camelback）的沙漠步道起点开车不远即到。多留一两天的游客，往往不再接着看球，而是去爬山看日出。

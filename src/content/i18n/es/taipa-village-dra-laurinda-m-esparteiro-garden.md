@@ -2,7 +2,7 @@
 lang: es
 slug: taipa-village-dra-laurinda-m-esparteiro-garden
 srcHash: '936dbe48875e'
-title: 'Jardín Dra. Laurinda M. Esparteiro: guía de viaje de la Vila de Taipa'
+title: 'Jardín Dra. Laurinda M. Esparteiro: guía de viaje de Taipa Village'
 description: En la Vila de Taipa, en Macao, el Jardín Dra. Laurinda M. Esparteiro es un pequeño parque público que abre las 24 horas todos los días de la semana.
 quickAnswer: En la Vila de Taipa (Taipa Village), en Macao, el Jardín Dra. Laurinda M. Esparteiro es un pequeño parque público que abre las 24 horas todos los días de la semana. Poco conocido, resulta ideal para sentarse un rato con calma entre las tiendas de la Rua do Cunha y las casas coloniales de la Avenida da Praia. Bastan de 15 a 30 minutos para recorrerlo. Para llegar, introduzca el código plus 5H35+CJF en Google Maps.
 faq:

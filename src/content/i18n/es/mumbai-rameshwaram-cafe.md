@@ -2,11 +2,11 @@
 lang: es
 slug: mumbai-rameshwaram-cafe
 srcHash: '7cff603e2830'
-title: 'Rameshwaram Cafe: guía de viaje de Mumbai'
-description: Rameshwaram Cafe, la cadena surindia nacida en Bengaluru y famosa por sus dosas de benne (mantequilla), ha abierto un local en Mumbai que ya genera colas considerables.
-quickAnswer: Rameshwaram Cafe, la cadena surindia nacida en Bengaluru y famosa por sus dosas de benne (mantequilla), ha abierto un local en Mumbai que ya genera colas considerables. Conviene ir temprano en un día de semana o estar preparado para esperar; antes de acercarse, confirme la dirección exacta, el horario y si se pueden hacer reservas, ya que los datos de un local recién abierto pueden cambiar durante los primeros meses.
+title: 'Rameshwaram Cafe: guía de viaje de Bombay'
+description: Rameshwaram Cafe, la cadena surindia nacida en Bengaluru y famosa por sus dosas de benne (mantequilla), ha abierto un local en Bombay que ya genera colas considerables.
+quickAnswer: Rameshwaram Cafe, la cadena surindia nacida en Bengaluru y famosa por sus dosas de benne (mantequilla), ha abierto un local en Bombay que ya genera colas considerables. Conviene ir temprano en un día de semana o estar preparado para esperar; antes de acercarse, confirme la dirección exacta, el horario y si se pueden hacer reservas, ya que los datos de un local recién abierto pueden cambiar durante los primeros meses.
 faq:
-  - q: ¿Dónde está exactamente Rameshwaram Cafe en Mumbai?
+  - q: ¿Dónde está exactamente Rameshwaram Cafe en Bombay?
     a: La dirección exacta puede variar según la fuente, ya que se trata de un local recién inaugurado. Lo mejor es consultar una aplicación de reparto de comida o buscar el nombre junto con 'Mumbai' justo antes de ir, para obtener la ubicación más actualizada.
   - q: ¿Cuál es el mejor momento para evitar la cola?
     a: A juzgar por el patrón que sigue la cadena en Bengaluru, llegar justo a la hora de apertura en un día de semana ofrece la mejor probabilidad de una espera corta; las mañanas de fin de semana suelen ser las más concurridas.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué todo el mundo habla de este sitio
 
-Es probable que lo hayas visto en tus redes incluso antes de aterrizar en Mumbai. Rameshwaram Cafe se ganó un séquito de seguidores fieles en Bengaluru gracias a sus colas previas al amanecer, que rodeaban la manzana entera, todo por una dosa dorada en mantequilla hasta que sus bordes quedan finos como encaje.
+Es probable que lo hayas visto en tus redes incluso antes de aterrizar en Bombay. Rameshwaram Cafe se ganó un séquito de seguidores fieles en Bengaluru gracias a sus colas previas al amanecer, que rodeaban la manzana entera, todo por una dosa dorada en mantequilla hasta que sus bordes quedan finos como encaje.
 
-La apertura en Mumbai es la apuesta de la cadena por demostrar que su reputación viaja bien. Para los amantes de la comida surindia en la ciudad, es el local más comentado en mucho tiempo.
+La apertura en Bombay es la apuesta de la cadena por demostrar que su reputación viaja bien. Para los amantes de la comida surindia en la ciudad, es el local más comentado en mucho tiempo.
 
 ## De qué va todo el revuelo
 
@@ -32,19 +32,19 @@ El resto de la carta seguirá probablemente la línea de los clásicos desayunos
 
 ## Cómo llegar
 
-La escena gastronómica surindia de Mumbai ya es densa de por sí, desde los locales tradicionales tipo udupi de Matunga hasta los cafés iraníes repartidos por toda la ciudad isla. Rameshwaram Cafe se suma a ese panorama como el nombre nuevo y viral que todos quieren probar primero.
+La escena gastronómica surindia de Bombay ya es densa de por sí, desde los locales tradicionales tipo udupi de Matunga hasta los cafés iraníes repartidos por toda la ciudad isla. Rameshwaram Cafe se suma a ese panorama como el nombre nuevo y viral que todos quieren probar primero.
 
 Dado que las ubicaciones y direcciones de los locales pueden cambiar mientras la marca se expande rápidamente, no conviene fiarse de publicaciones de terceros para conocer la dirección exacta. Lo mejor es buscar el nombre junto con "Mumbai" justo antes de ir, o consultar aplicaciones de reparto de comida, que suelen actualizar la ubicación más rápido que los sitios de reseñas.
 
 ## Multitudes y mejores horarios
 
-Esta es una cadena cuya historia de origen está construida enteramente alrededor de las colas. El local insignia de Bengaluru se hizo conocido por filas que se formaban antes del amanecer, y los comensales de Mumbai llegan con el mismo apetito por presumir de la experiencia que por desayunar.
+Esta es una cadena cuya historia de origen está construida enteramente alrededor de las colas. El local insignia de Bengaluru se hizo conocido por filas que se formaban antes del amanecer, y los comensales de Bombay llegan con el mismo apetito por presumir de la experiencia que por desayunar.
 
-Si el local de Mumbai sigue el patrón de sus hermanos, las mañanas —sobre todo las de fin de semana— serán el momento de mayor aglomeración. Llegar bastante antes de la hora habitual del desayuno, o acudir un día de semana en lugar de sábado o domingo, es la mejor apuesta para una espera más corta.
+Si el local de Bombay sigue el patrón de sus hermanos, las mañanas —sobre todo las de fin de semana— serán el momento de mayor aglomeración. Llegar bastante antes de la hora habitual del desayuno, o acudir un día de semana en lugar de sábado o domingo, es la mejor apuesta para una espera más corta.
 
 ## Cómo visitarlo como un local
 
-Los habitantes de Mumbai que ya han perseguido otras aperturas gastronómicas virales en la ciudad conocen bien la rutina, y aquí se aplica igual.
+Los habitantes de Bombay que ya han perseguido otras aperturas gastronómicas virales en la ciudad conocen bien la rutina, y aquí se aplica igual.
 
 - **Ve temprano.** Los locales de desayuno surindio suelen tener su mejor momento antes de las 10 de la mañana; llegar cerca de la apertura ayuda a evitar lo peor de la cola.
 - **Prepárate para hacer fila de pie.** Los cafés construidos alrededor de una sola plancha caliente solo pueden servir dosas al ritmo que un cocinero logre emplatarlas, sin importar cuántos empleados haya en el salón.
@@ -55,6 +55,6 @@ Los habitantes de Mumbai que ya han perseguido otras aperturas gastronómicas vi
 
 ## ¿Merece la pena tanto revuelo?
 
-Si nunca has probado una dosa de benne como se debe, la respuesta es casi con toda seguridad que sí: la técnica de dorarla en mantequilla resulta realmente distintiva frente a las dosas habituales de Mumbai. Solo hay que ir con expectativas realistas sobre la espera y vivir la visita tanto como un momento cultural como una comida en sí.
+Si nunca has probado una dosa de benne como se debe, la respuesta es casi con toda seguridad que sí: la técnica de dorarla en mantequilla resulta realmente distintiva frente a las dosas habituales de Bombay. Solo hay que ir con expectativas realistas sobre la espera y vivir la visita tanto como un momento cultural como una comida en sí.
 
-Ve con un amigo, con paciencia y con hambre. Esta es, por ahora, una de las pocas colas de la escena gastronómica de Mumbai que realmente vale la pena hacer.
+Ve con un amigo, con paciencia y con hambre. Esta es, por ahora, una de las pocas colas de la escena gastronómica de Bombay que realmente vale la pena hacer.

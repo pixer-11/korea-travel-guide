@@ -43,7 +43,7 @@ test('the translator sends Opus 5.5 an auto tool_choice and the tool-only line',
   // through the helper.
   assert.equal((src.match(/tool_choice: toolChoice\('/g) || []).length, 3);
   assert.equal((src.match(/tool_choice:/g) || []).length, 3, 'a request that bypasses the helper');
-  assert.match(src, /prompt\(LANGS\[langCode\], data\) \+ toolOnly\('submit_translation'\)/);
+  assert.match(src, /prompt\(LANGS\[langCode\], data, [^)]*\) \+ toolOnly\('submit_translation'\)/);
   // And the helper itself has to return the right thing: counting calls alone
   // passed with a helper that forced the tool for every model (Codex, 09-28).
   // The script runs on import, so its three helper lines are evaluated here.

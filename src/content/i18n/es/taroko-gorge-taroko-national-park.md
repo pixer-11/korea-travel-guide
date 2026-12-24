@@ -2,11 +2,11 @@
 lang: es
 slug: taroko-gorge-taroko-national-park
 srcHash: '12bced1c24e0'
-title: 'Parque Nacional de Taroko: Guía de viaje del Desfiladero de Taroko (4.6★)'
-description: 'El Desfiladero de Taroko (Taroko Gorge), en el Parque Nacional de Taroko, en la costa este de Taiwán cerca de Hualien, es un cañón de mármol tallado por el río Liwu con senderos, templos y puentes colgantes. 4.6★ (24.797 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Desfiladero de Taroko (Taroko Gorge) es un cañón de mármol tallado por el río Liwu en el Parque Nacional de Taroko, cerca de Hualien, en la costa este de Taiwán. El terremoto del 3 de abril de 2024 cerró buena parte. En diciembre de 2026 puedes visitar el sendero de la terraza de Taroko, los miradores de Chongde sobre los acantilados de Qingshui, y Tianxiang, con el templo Xiangde y el sendero Tabido. La Gruta de las Golondrinas, Shakadang, el Santuario de la Primavera Eterna y Baiyang siguen cerrados. La Ruta 8 a Tianxiang abre cinco veces al día a horas fijas y está cerrada de 18:30 a 6:30, así que consulta el aviso de carreteras y senderos del parque antes de salir.
+title: 'Parque Nacional de Taroko: Guía de viaje de la Garganta de Taroko (4.6★)'
+description: 'La Garganta de Taroko (Taroko Gorge), en el Parque Nacional de Taroko, en la costa este de Taiwán cerca de Hualien, es un cañón de mármol tallado por el río Liwu con senderos, templos y puentes colgantes. 4.6★ (24.797 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Garganta de Taroko (Taroko Gorge) es un cañón de mármol tallado por el río Liwu en el Parque Nacional de Taroko, cerca de Hualien, en la costa este de Taiwán. El terremoto del 3 de abril de 2024 cerró buena parte. En diciembre de 2026 puedes visitar el sendero de la terraza de Taroko, los miradores de Chongde sobre los acantilados de Qingshui, y Tianxiang, con el templo Xiangde y el sendero Tabido. La Gruta de las Golondrinas, Shakadang, el Santuario de la Primavera Eterna y Baiyang siguen cerrados. La Ruta 8 a Tianxiang abre cinco veces al día a horas fijas y está cerrada de 18:30 a 6:30, así que consulta el aviso de carreteras y senderos del parque antes de salir.
 faq:
-  - q: ¿Cuánto tiempo debería dedicar al Desfiladero de Taroko?
+  - q: ¿Cuánto tiempo debería dedicar a la Garganta de Taroko?
     a: 'Medio día basta para la parte exterior: el centro de visitantes, el sendero de la terraza de Taroko (40-50 minutos) y los miradores de Chongde. Para Tianxiang reserva un día entero, porque la ida y la vuelta dependen de las horas de apertura de la carretera. Con coche te da tiempo a ver el templo Xiangde (unos 50 minutos), el sendero Tabido (unos 50 minutos) y Lushui (unos 30 minutos).'
   - q: ¿Cuál es la mejor manera de moverse dentro del parque?
     a: Con coche, organiza el día según las cinco franjas en que abre la Ruta 8. Sin coche, toma el autobús 1141, el único que recorre el desfiladero. Sale dos veces al día de la estación de autobuses de Hualien (花蓮轉運站), pasa por el centro de visitantes y Lushui y llega a Tianxiang; tiene 20 asientos y se reserva en línea. Si solo vas al centro de visitantes, toma el 310 o el 1129 desde la estación de tren de Hualien, o el 310 o el 302 desde la de Xincheng.
@@ -30,7 +30,7 @@ En marzo de 2026, la dirección del parque dijo que el Santuario de la Primavera
 
 La Ruta 8 entre la entrada de Taroko y Tianxiang abre cinco veces al día: de 6:30 a 8:00, de 10:00 a 10:05, de 12:00 a 13:00, de 15:00 a 15:05 y de 17:00 a 18:00. De 18:00 a 18:30 solo se puede salir, y después queda cerrada hasta las 6:30. El horario se fija mes a mes y el mal tiempo puede retrasar o anular una apertura, así que consulta la página de carreteras y senderos del parque el mismo día.
 
-## Por qué el Desfiladero de Taroko atrae a tanta gente
+## Por qué la Garganta de Taroko atrae a tanta gente
 
 La carretera se adentra en una hendidura de mármol blanco y gris, mientras, muy abajo, el río Liwu baja revuelto entre verde y blanco. Los acantilados se elevan tan verticales que la luz del sol solo llega al fondo del cañón al mediodía. Este es el paisaje más espectacular de Taiwán, protegido como parque nacional desde 1986, y abarca 920 kilómetros cuadrados de montañas, desfiladeros y costa.
 

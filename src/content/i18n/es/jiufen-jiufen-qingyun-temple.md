@@ -48,4 +48,4 @@ Hay que tratarlo como un templo activo, no como un simple decorado para fotos.
 - No hay que pagar entrada; suele haber una pequeña caja de donativos para quien desee colaborar.
 - Conviene aprovechar la propia subida como parte de la visita: las escaleras y callejuelas que llevan a Qingyun ofrecen algunas de las mejores vistas de Jiufen, sin el tráfico peatonal de Shuqi Road.
 
-Conviene reservar entre 20 y 30 minutos para el templo y la vista, más tiempo si se quiere sentar a observar cómo cambia la luz sobre la costa. Es recomendable calzar zapatos con buen agarre, ya que los escalones de piedra se vuelven resbaladizos tras la lluvia, algo frecuente en esta zona de Nueva Taipéi (New Taipei City).
+Conviene reservar entre 20 y 30 minutos para el templo y la vista, más tiempo si se quiere sentar a observar cómo cambia la luz sobre la costa. Es recomendable calzar zapatos con buen agarre, ya que los escalones de piedra se vuelven resbaladizos tras la lluvia, algo frecuente en esta zona de Nuevo Taipéi (New Taipei City).

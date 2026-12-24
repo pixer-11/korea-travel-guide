@@ -1,53 +1,60 @@
 ---
 lang: es
 slug: busan-haeundae
-srcHash: '1240274bb3a1'
+srcHash: '78ddda73727d'
 title: Haeundae en Busan
-description: Haeundae Beach se encuentra al final de la Línea 2 del metro de Busan (Estación Haeundae, Salida 3 o 5, y luego una caminata de 10 a 15 minutos por Guemgangno o Haeundaehaebyeon-ro), con la franja de arena de 1,5 km, el paseo costero de la Isla Dongbaek y el Sea Life Busan Aquarium a solo 20 minutos a pie entre sí.
-quickAnswer: Haeundae Beach se encuentra al final de la Línea 2 del metro de Busan (Estación Haeundae, Salida 3 o 5, y luego una caminata de 10 a 15 minutos por Guemgangno o Haeundaehaebyeon-ro), con la franja de arena de 1,5 km, el paseo costero de la Isla Dongbaek y el Sea Life Busan Aquarium a solo 20 minutos a pie entre sí. Planifica medio día para la playa y el paseo marítimo, suma un par de horas más si te extiendes hacia el este hasta Cheongsapo o Dalmaji-gil, y ve al amanecer o después de las 5 p. m. en verano para evitar el peor calor y las multitudes.
+description: 'Haeundae es la playa más conocida de Busan: 1,5 km de arena entre el promontorio de pinos de Dongbaekseom, al oeste, y Mipo, de donde sale el tren costero, al este. Desde la estación de Haeundae (línea 2, salidas 3 y 5) se tarda entre cinco y diez minutos a pie.'
+quickAnswer: Tome la línea 2 del metro de Busan hasta Haeundae y use la salida 3 o 5. Siga recto por la avenida Gunam-ro y llegará a la playa en cinco o diez minutos. La playa mide 1,5 km; en el extremo oeste está el sendero costero de Dongbaekseom y en el este, Mipo, de donde sale el tren de playa del Blueline Park hacia Cheongsapo y Songjeong. Medio día basta para la playa, el promontorio y una comida en el mercado; añada dos o tres horas para el tren. En verano, vaya al amanecer o después de las 17:00 para evitar lo peor del calor y del gentío.
 faq:
-  - q: ¿Cuál es la estación de metro más cercana a Haeundae Beach?
-    a: La Estación Haeundae, en la Línea 2 del metro de Busan. Toma la Salida 3 o la Salida 5 y camina unos 10–15 minutos en línea recta hacia la costa.
-  - q: ¿Cuánto tiempo debería pasar en Haeundae?
-    a: Medio día alcanza para la playa, el paseo marítimo y la vuelta a la Isla Dongbaek. Suma 2–3 horas si quieres extenderte hacia el este hasta Cheongsapo o recorrer la carretera costera de Dalmaji-gil.
-  - q: ¿Cuál es la mejor época para visitar Haeundae Beach?
-    a: Entre fines de mayo y junio, y de septiembre a octubre, el clima es templado y hay menos multitudes. El verano (julio–agosto) es temporada alta, con una zona de baño delimitada pero muchísima gente; el invierno es tranquilo y bueno para caminar, especialmente en torno al amanecer de Año Nuevo.
-  - q: ¿Es Haeundae una buena excursión de un día desde Nampo-dong o Seomyeon?
-    a: 'Sí: es un trayecto sencillo en metro por la Línea 2 de aproximadamente 30–50 minutos desde el centro de Busan, lo que la convierte en un fácil complemento de medio día o un día completo dentro de un itinerario por Busan.'
-  - q: ¿Por qué comida es conocida Haeundae?
-    a: Por mariscos frescos (pescado a la parrilla, bandejas de hoe o pescado crudo) en restaurantes justo a espaldas de la playa, además de bocadillos callejeros como el ssiat hotteok (panqueques dulces rellenos de semillas) que se venden en carritos cerca de la entrada de la playa.
+  - q: ¿Cuál es la estación de metro más cercana a la playa de Haeundae?
+    a: La estación de Haeundae, en la línea 2 del metro de Busan. Use la salida 3 o 5 y siga recto por Gunam-ro. Tardará entre cinco y diez minutos en llegar a la playa. Si quiere empezar por Dongbaekseom y viene desde Seomyeon, baje una parada antes, en Dongbaek.
+  - q: ¿Cuánto tiempo conviene dedicar a Haeundae?
+    a: Medio día alcanza para la playa, la vuelta a Dongbaekseom y una comida. Sume dos o tres horas si toma el tren de playa hasta Cheongsapo o regresa en parte a pie.
+  - q: ¿Cuál es la mejor época para visitar la playa de Haeundae?
+    a: A finales de mayo y durante los meses de junio, septiembre y octubre, las temperaturas son suaves y hay menos gente. En 2026 la temporada oficial de baño, con socorristas, fue del 26 de junio a mediados de septiembre. Julio y agosto son los meses de mayor afluencia. En invierno suele haber poca gente y el cielo está a menudo despejado. Las noches del Festival de Luces y el amanecer del 1 de enero atraen a muchos visitantes.
+  - q: ¿Se puede ir a Haeundae en el día desde Nampo-dong o Seomyeon?
+    a: Sí. Desde Seomyeon, la línea 2 llega sin transbordo en poco más de media hora. Desde Nampo-dong, tome la línea 1 hasta Seomyeon y cambie; calcule alrededor de una hora.
+  - q: ¿Qué se come en Haeundae?
+    a: Pescado crudo (hoe) y a la parrilla cerca de la arena, y los puestos del Mercado Tradicional de Haeundae, un callejón que sale de Gunam-ro, con tteokbokki, pastel de pescado y gomjangeo (mixino) a la parrilla. El ssiat hotteok, una tortita dulce rellena de semillas, es el bocado de Busan que conviene probar.
 ---
 
 ## Por qué Haeundae es la playa emblemática de Busan
 
-Haeundae es la playa urbana más famosa de Corea, una amplia media luna de arena pálida respaldada por una densa muralla de hoteles de gran altura y torres de apartamentos, entre ellos la LCT Landmark Tower, uno de los edificios residenciales más altos del país. El nombre proviene de Choi Chi-won, un erudito de la dinastía Silla cuyo seudónimo "Haeun" se dice que está grabado en las rocas cerca de Dongbaekseom.
+Haeundae es la playa urbana más famosa de Corea: una amplia media luna de arena clara con hoteles y torres de apartamentos justo detrás. La más alta, la LCT Landmark Tower, en el extremo de Mipo, tiene un mirador, Busan X the Sky, en las plantas 98 a 100. El nombre viene de Choi Chi-won, un erudito de la dinastía Silla cuyo seudónimo era Haeun. Según la tradición, fue él quien grabó las letras de «Haeundae» en una roca de Dongbaekseom.
 
-A diferencia de las playas más tranquilas de Busan, Haeundae funciona como un barrio completo: un distrito de la ciudad en plena actividad con una playa a sus puertas, razón por la cual atrae tanto a bañistas como a viajeros que solo buscan una base costera transitable a pie, rodeada de restaurantes, cafés y vida nocturna.
+Justo detrás de la playa se extiende uno de los barrios más animados de Busan. Se puede nadar, comer, ir de compras y salir de noche sin usar transporte, y por eso es la base más cómoda de la costa de Busan.
 
 ## Cómo llegar
 
-Toma la Línea 2 del metro de Busan hasta la Estación Haeundae. La Salida 3 o la Salida 5 dan a Guemgangno, un tramo recto hacia la arena que toma unos 10–15 minutos a pie, pasando por tiendas de conveniencia, moteles y carritos de comida callejera en el camino. Si llegas desde Seomyeon o Nampo-dong, el trayecto en la Línea 2 dura aproximadamente 40–50 minutos según los transbordos, así que calcula el tiempo de viaje en consecuencia.
+Tome la línea 2 del metro de Busan hasta la estación de Haeundae y salga por la 3 o la 5. Gunam-ro, una avenida ancha con un paseo peatonal en el centro, lleva directamente a la playa en cinco a diez minutos, entre cafés, tiendas de conveniencia y puestos de comida.
 
-Los taxis desde la Estación de Busan o Nampo-dong tardan entre 25 y 35 minutos sin tráfico, más tiempo los fines de semana de verano, cuando las carreteras costeras se congestionan. Para quienes llegan desde el Aeropuerto Internacional de Gimhae, el autobús Limusina del Aeropuerto hacia Haeundae suele ser más cómodo que hacer transbordos de metro con equipaje.
+- **Desde Seomyeon:** línea 2, sin transbordo, poco más de media hora.
+- **Desde la estación de Busan o Nampo-dong:** línea 1 hasta Seomyeon y luego línea 2. Calcule alrededor de una hora. Un taxi desde la estación de Busan tarda de 25 a 35 minutos sin tráfico, y más los fines de semana de verano.
+- **Desde el aeropuerto de Gimhae:** el metro ligero hasta Sasang y después la línea 2, sin más cambios. Calcule una hora y cuarto.
 
 ## Qué ver y hacer
 
-La playa en sí es el gran atractivo: aproximadamente 1,5 km de arena, popular para nadar de junio a agosto, cuando se delimita una zona de baño vigilada por socorristas con boyas. Justo al este de la playa principal, Dongbaekseom (Isla Dongbaek) es un pequeño promontorio cubierto de pinos con un sendero costero pavimentado que lo rodea (un circuito de unos 30–40 minutos) que lleva hasta el Nurimaru APEC House, un salón con cúpula de vidrio construido para la cumbre APEC de 2005.
+**La playa.** Unos 1,5 km de arena. En 2026 la temporada oficial de baño fue del 26 de junio a mediados de septiembre, con socorristas y una zona delimitada de 9:00 a 18:00. Fuera de temporada se viene a pasear, no a nadar.
 
-Hacia el oeste a lo largo de la costa, el Haeundae SeaWalk es una plataforma elevada que se extiende sobre el agua hacia la Isla Dongbaek, ideal para fotos al amanecer o al atardecer.
+**Dongbaekseom (isla Dongbaek).** Es el promontorio cubierto de pinos del extremo oeste, a la derecha si se mira al mar. Un camino pavimentado y una pasarela de madera lo rodean en una media hora. Pasan junto a la Nurimaru APEC House, el edificio circular de cristal construido para la cumbre de la APEC de 2005, con el puente de Gwangan al fondo. La visita es gratuita, la última entrada es a las 17:00 y cierra el primer lunes de cada mes.
 
-Para las familias, el Sea Life Busan Aquarium se encuentra justo en el frente de playa, cerca del extremo occidental, una parada fácil antes o después de un baño. En cuanto a comida, las calles a una cuadra de la arena están repletas de restaurantes de mariscos que sirven caballa a la parrilla y hoe (bandejas de pescado crudo), junto con especialidades de Busan como el ssiat hotteok (panqueques dulces rellenos de semillas) que se venden en carritos cerca de la entrada de la playa.
+**Mipo y el Blueline Park.** En el otro extremo, a la izquierda, la antigua vía costera se ha convertido en el Haeundae Blueline Park. Un tren de playa recorre 4,8 km desde Mipo hasta Songjeong, pasando por Cheongsapo. Unas pequeñas cápsulas para un máximo de cuatro personas avanzan despacio por un raíl elevado hasta Cheongsapo, una media hora por trayecto. Reserve con antelación, sobre todo para los fines de semana y las horas previas a la puesta de sol, porque las plazas se agotan pronto. En invierno ambos terminan a primera hora de la noche.
 
-Cerca, Mipo, justo pasando Dongbaekseom, marca el inicio de la carretera costera de Dalmaji-gil, una ruta en la ladera bordeada de cafés con vista al mar, ideal para un paseo más pausado y con menos gente que la franja principal de la playa.
+**SEA LIFE Busan Aquarium.** Está frente a la playa, cerca del final de Gunam-ro, y es una buena opción para pasar una hora con los niños cuando hace calor o llueve.
+
+**Dalmaji-gil.** Esta carretera sube por la colina desde Mipo, entre cerezos y cafés sobre el mar. Es un paseo más pausado que el de la playa, y luce más a finales de marzo y principios de abril, cuando florecen los cerezos.
+
+## Dónde comer
+
+Las calles que quedan detrás de la primera línea están llenas de restaurantes de pescado a la parrilla y hoe (pescado crudo en láminas). Para algo más rápido, el Mercado Tradicional de Haeundae es un callejón que sale de Gunam-ro, con tteokbokki, pastel de pescado y gomjangeo a la parrilla, y sigue animado hasta la noche. Busque también el ssiat hotteok, la versión de Busan de la tortita dulce, rellena de semillas y frutos secos.
 
 ## Cuándo ir
 
-A finales de la primavera (mayo) y principios de otoño (septiembre–octubre) el clima es templado y hay menos multitudes que en el pico del verano, cuando la playa se llena muchísimo de visitantes y el Busan Sea Festival suma conciertos y fuegos artificiales a finales de julio o en agosto. El invierno es realmente tranquilo: la arena es transitable y fotogénica, y el Haeundae Sunrise Festival anual atrae multitudes a la playa el 1 de enero para el primer amanecer del año.
-
-La mañana temprano, antes de las 8 a. m., es la mejor ventana durante todo el año para un paseo tranquilo antes de que lleguen los grupos turísticos y los bañistas.
+El final de la primavera y el principio del otoño son lo más cómodo: días suaves y espacio en la arena. Julio y agosto son lo contrario; si va entonces, llegue antes de las 9:00 o después de las 17:00. El invierno es tranquilo y a menudo despejado, con dos excepciones. El Festival de Luces de Haeundae ilumina Gunam-ro y la playa desde finales de otoño hasta enero, y el 1 de enero la playa se llena antes del alba para ver el primer amanecer del año.
 
 ## Alrededores y consejos prácticos
 
-Haeundae conecta fácilmente con otros puntos costeros: Gwangalli Beach, con su vista al Puente Gwangan, está a unos 20 minutos en taxi, y el pueblo pesquero de Cheongsapo, con su faro rojo y blanco y sus puestos de marisco crudo, está a un corto trayecto en autobús o taxi más al este por la costa. Songjeong Beach, más tranquila y popular entre surfistas, se encuentra justo después de Cheongsapo.
-
-Suele haber casilleros y duchas públicas cerca de la entrada principal de la playa durante la temporada de verano, algo útil ya que muchos visitantes combinan un baño con una excursión el mismo día a otro punto de la ciudad. Confirma localmente las fechas vigentes de la zona de baño y cualquier calendario de festivales, ya que varían de un año a otro.
+- **Playa de Gwangalli:** tome la línea 2 y baje en Gwangan, seis paradas después de Haeundae. Desde la playa podrá ver el puente de Gwangan iluminado por la noche.
+- **Cheongsapo:** un pueblo pesquero con dos faros gemelos, uno rojo y otro blanco, y restaurantes de marisco a la parrilla. El tren de playa para allí.
+- **Playa de Songjeong:** el final del tren de playa, más tranquila y popular entre surfistas.
+- **Taquillas y duchas:** abren cerca de la entrada principal durante la temporada de baño, útiles si ese mismo día sigue hacia otro lugar.

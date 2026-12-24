@@ -2,12 +2,12 @@
 lang: zh
 slug: taguig-rocky-fake-it-concert-manila
 srcHash: '1466572951b5'
-title: ROCKY“Fake It”马尼拉演唱会：日期、门票与场地（达义）
-description: ROCKY“Fake It”马尼拉演唱会的举办日期为2026年12月20日，地点为达义市博尼法西奥环球城SM Aura商场内的三星厅（Samsung Hall）。
-quickAnswer: ROCKY“Fake It”马尼拉演唱会的举办日期为2026年12月20日，地点为达义市博尼法西奥环球城（Bonifacio Global City）SM Aura商场内的三星厅（Samsung Hall）。这是韩国说唱歌手ROCKY的一场粉丝演唱会。由于没有轨道交通线路在商场停靠，大多数粉丝选择乘坐Grab或BGC巴士前往。
+title: ROCKY“Fake It”马尼拉演唱会：日期、门票与场地（塔吉格）
+description: ROCKY“Fake It”马尼拉演唱会的举办日期为2026年12月20日，地点为塔吉格博尼法西奥环球城SM Aura商场内的三星厅（Samsung Hall）。
+quickAnswer: ROCKY“Fake It”马尼拉演唱会的举办日期为2026年12月20日，地点为塔吉格博尼法西奥环球城（Bonifacio Global City）SM Aura商场内的三星厅（Samsung Hall）。这是韩国说唱歌手ROCKY的一场粉丝演唱会。由于没有轨道交通线路在商场停靠，大多数粉丝选择乘坐Grab或BGC巴士前往。
 faq:
   - q: ROCKY“Fake It”马尼拉演唱会的时间和地点是？
-    a: 举办日期为2026年12月20日（星期日），地点为达义市博尼法西奥环球城SM Aura商场内的三星厅。
+    a: 举办日期为2026年12月20日（星期日），地点为塔吉格博尼法西奥环球城SM Aura商场内的三星厅。
   - q: 怎样前往SM Aura的三星厅？
     a: 商场附近没有火车站。大多数粉丝会打Grab或出租车，也有人从马卡蒂的阿亚拉（Ayala）一带搭乘BGC巴士。另一条路线是在MRT-3 Guadalupe站附近乘吉普尼或面包车，到马路对面的Market! Market!总站下车。
   - q: 票档和座位由谁来定？
@@ -20,7 +20,7 @@ faq:
 
 ## 圣诞前的星期日，与ROCKY相聚
 
-2026年12月20日是星期日，ROCKY的“Fake It”粉丝演唱会在这一天重返马尼拉。演出地点为达义市博尼法西奥环球城东缘SM Aura商场内的三星厅（Samsung Hall）。
+2026年12月20日是星期日，ROCKY的“Fake It”粉丝演唱会在这一天重返马尼拉。演出地点为塔吉格博尼法西奥环球城东缘SM Aura商场内的三星厅（Samsung Hall）。
 
 ROCKY本名朴玟革，不少粉丝最早是通过ASTRO认识他的，他曾是组合里的主舞兼说唱担当。2023年退团后，他一直以个人歌手身份活动。比起体育馆巡演，粉丝演唱会的形式更随性。K-pop粉丝演唱会通常既有现场演唱，又有访谈环节和观众互动。这份近距离的亲密感，正是值得到场的理由。
 

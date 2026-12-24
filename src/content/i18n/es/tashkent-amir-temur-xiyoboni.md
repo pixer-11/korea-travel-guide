@@ -2,12 +2,12 @@
 lang: es
 slug: tashkent-amir-temur-xiyoboni
 srcHash: '1fad0ddd4a23'
-title: 'Amir Temur Xiyoboni: guía de viaje de Tashkent (4,6★)'
-description: 'Amir Temur Xiyoboni (plaza Amir Timur) se encuentra en el centro de Tashkent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. 4,6★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Tashkent, donde confluyen las calles Sailgoh, Sharaf Rashidov y Amir Temur, se halla Amir Temur Xiyoboni (plaza Amir Timur), a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. Se trata de una plaza pequeña y frondosa construida alrededor de una estatua ecuestre de Amir Timur, ideal para visitar temprano por la mañana o al atardecer, cuando cede el calor y funcionan las fuentes. Basta con veinte o treinta minutos, salvo que se combine con el Museo de Amir Timur o el Hotel Uzbekistan, situado justo enfrente.
+title: 'Amir Temur Xiyoboni: guía de viaje de Taskent (4,6★)'
+description: 'Amir Temur Xiyoboni (plaza Amir Timur) se encuentra en el centro de Taskent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. 4,6★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno centro de Taskent, donde confluyen las calles Sailgoh, Sharaf Rashidov y Amir Temur, se halla Amir Temur Xiyoboni (plaza Amir Timur), a poca distancia a pie de la estación de metro Amir Temur Xiyoboni. Se trata de una plaza pequeña y frondosa construida alrededor de una estatua ecuestre de Amir Timur, ideal para visitar temprano por la mañana o al atardecer, cuando cede el calor y funcionan las fuentes. Basta con veinte o treinta minutos, salvo que se combine con el Museo de Amir Timur o el Hotel Uzbekistan, situado justo enfrente.
 faq:
   - q: ¿Dónde se encuentra exactamente Amir Temur Xiyoboni?
-    a: Está en el centro de Tashkent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, justo junto a la estación de metro Amir Temur Xiyoboni, en la línea Chilonzor.
+    a: Está en el centro de Taskent, en el cruce de las calles Sailgoh, Sharaf Rashidov y Amir Temur, justo junto a la estación de metro Amir Temur Xiyoboni, en la línea Chilonzor.
   - q: ¿Hay que pagar entrada?
     a: No, la plaza es un parque público y gratuito, de acceso abierto en todo momento; no hay taquilla ni verja de control.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -26,7 +26,7 @@ La estatua actual sustituyó a un monumento anterior de la era soviética, y en 
 
 El parque es lo bastante pequeño como para recorrerlo entero de un vistazo. Los senderos pavimentados parten de la estatua en forma de rueda, flanqueados por bancos y setos recortados.
 
-En el perímetro se distinguen algunos de los edificios más reconocibles de Tashkent:
+En el perímetro se distinguen algunos de los edificios más reconocibles de Taskent:
 
 - El **Hotel Uzbekistan**, la torre de bloque macizo de época soviética, en el lado este
 - El **Museo Estatal de los Timúridas**, un edificio con cúpula a poca distancia hacia el noreste
@@ -54,7 +54,7 @@ Los uzbekos tratan la plaza como un parque público más que como un santuario, 
 
 - Conviene mantenerse en los senderos pavimentados, ya que el césped es decorativo y no está pensado para sentarse
 - Si los vecinos ya ocupan un banco a la sombra, especialmente personas mayores, es preferible buscar otro en vez de amontonarse
-- La fotografía es libre y gratuita: aquí nadie pedirá pagar por un permiso, a diferencia de lo que ocurre en algunos museos de Tashkent
+- La fotografía es libre y gratuita: aquí nadie pedirá pagar por un permiso, a diferencia de lo que ocurre en algunos museos de Taskent
 
 Por la mañana temprano, antes de que apriete el calor, la plaza se siente más como un parque de barrio que como una parada turística. Las fuentes suelen funcionar durante el día y se apagan por la noche, así que una visita nocturna las encontrará detenidas.
 
@@ -62,4 +62,4 @@ Por la mañana temprano, antes de que apriete el calor, la plaza se siente más 
 
 Amir Temur Xiyoboni no da para llenar toda una tarde por sí sola, y tampoco tiene por qué hacerlo. Conviene tratarla como un punto de paso entre la Plaza de la Independencia, a quince minutos caminando hacia el oeste, y el Museo de Artes Aplicadas, algo más al este.
 
-El distrito central de Tashkent se disfruta mejor con este tipo de paseo libre a pie que con un itinerario rígido. La plaza ofrece un banco a la sombra donde detenerse, consultar el mapa y decidir el siguiente destino.
+El distrito central de Taskent se disfruta mejor con este tipo de paseo libre a pie que con un itinerario rígido. La plaza ofrece un banco a la sombra donde detenerse, consultar el mapa y decidir el siguiente destino.

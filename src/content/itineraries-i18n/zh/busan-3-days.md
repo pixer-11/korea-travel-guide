@@ -2,7 +2,7 @@
 lang: zh
 slug: busan-3-days
 sourceHash: e80d25e44719feb98e661173eee40cbe842dae40
-sourceText: 2da61493271b35346e11a833bd98c089e8545695
+sourceText: 6373858ea078f8ff3aa0ebe4d59efb7a274aec2e
 title: 釜山3日游行程:市场、海岸线与山城村落
 description: 俯瞰釜山港，逛国际市场，再沿甘川文化村的小巷上坡。沿海岸去海云台，最后一天游览悬崖上的寺庙、青沙浦渔港和海云台传统市场。
 quickAnswer: 第一天上午游览釜山塔和龙头山公园，下午逛国际市场和甘川文化村。第二天先在五六岛天空步道上漫步海面，再到MUSEUM 1欣赏当代艺术，傍晚去海云台海滩。第三天参观海东龙宫寺，下午游览青沙浦，晚上到海云台传统市场吃晚饭。
@@ -33,7 +33,7 @@ whys:
   busan-museum-1: 下午到Centum City看看当代艺术和设计藏品。比起周末下午，工作日的展厅里人少些。
   busan-haeundae: 沿着绵延1.5公里的沙滩散步，再去走走东柏岛的海岸步道。夏天傍晚来，能避开白天的酷热和人潮。
   busan-haedong-yonggungsa-temple: 站在机张郡火山岩峭壁上的寺院里，往下看看海浪拍打岩石的情景。周末尤其容易挤，建议一早就来。
-  busan-cheongsapo: 下午留出两个半小时，找找条纹灯塔，看看港边的活鱼池，再走上Daritdol天空步道，从海面上方眺望。逛完回海云台吃晚饭。
+  busan-cheongsapo: 下午留出两个半小时，看看港口入口处一红一白的两座灯塔和港边的活鱼池，再走上踏石观景台，从海面上方眺望。逛完回海云台吃晚饭。
   busan-haeundae-traditional-market: 晚饭留着肚子到海云台海滩后面的市场吃，沿着有顶棚的小巷边走边尝，逛上一小时。记得带些现金方便在小摊买东西，周末晚饭时人会比较多。
 rainWhys: {}
 ---

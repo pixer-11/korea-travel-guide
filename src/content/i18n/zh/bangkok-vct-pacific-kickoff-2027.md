@@ -56,6 +56,6 @@ faq:
 
 - **盖颂购物中心（Gaysorn Village）**和**尚泰奇隆店（Central Chidlom）**：两家高端商场，都在空中步道沿线。
 - **水门市场（Pratunam Market）**和**水门白金时尚商场（Platinum Fashion Mall）**：往北过运河即到，平价服装很多。
-- 去**暹罗广场（Siam Square）**，从奇隆站乘素坤逸线坐一站到暹罗站，去**MBK中心（MBK Center）**则在暹罗站换乘是隆线到国家体育场站。
+- 去**暹罗广场**（Siam Square），从奇隆站乘素坤逸线坐一站到暹罗站，去**MBK中心**（MBK Center）则在暹罗站换乘是隆线到国家体育场站。
 
 外地观众大多住在拉差帕颂、暹罗或素坤逸（Sukhumvit）一带，从酒店乘BTS就能到奇隆站。住在水门附近的话，步行即可到达商场。

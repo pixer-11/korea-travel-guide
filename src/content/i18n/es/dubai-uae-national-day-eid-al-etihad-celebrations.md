@@ -26,7 +26,7 @@ La ciudad entera se engalana para la ocasión. Las banderas recorren pasos eleva
 
 ## Qué se conmemora realmente el 2 de diciembre
 
-Todo gira en torno a esa fecha. El 2 de diciembre de 1971, seis emiratos se unieron para formar los Emiratos Árabes Unidos: Abu Dabi, Dubái, Sharjah, Ajmán, Umm al Qaywayn (Umm Al Quwain) y Fuyaira (Fujairah). A principios de 1972 se incorporó Ras al Jaima, y así llegaron a ser siete.
+Todo gira en torno a esa fecha. El 2 de diciembre de 1971, seis emiratos se unieron para formar los Emiratos Árabes Unidos: Abu Dabi, Dubái, Sharjah, Ajmán, Umm al Qaywayn (Umm Al Quwain) y Fujairah. A principios de 1972 se incorporó Ras al Jaima, y así llegaron a ser siete.
 
 Dentro del periodo de celebraciones hay otras dos jornadas señaladas:
 

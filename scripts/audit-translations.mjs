@@ -25,6 +25,7 @@ import { koBrokenSyllables } from './lib/ko-syllables.mjs';
 // Paragraph-level wrong-language rules live in lib/ so they can be tested
 // without running the whole corpus audit (2026-08-15).
 import { scriptLeakFlags } from './lib/translation-leak.mjs';
+import { translatorTalk } from './lib/translator-talk.mjs';
 import { requireExamined } from './lib/examined.mjs';
 
 const ROOTS = [
@@ -94,6 +95,7 @@ async function auditFrontmatter(root, lang, file, fm, body = '', includeDrafts =
   // 즌 잘린 요약문 3건이 그 증상으로 매일 아침 경고로 나왔다(2026-09-21).
   if (!/^srcHash:/m.test(fm)) flags.push(['MISSING-SRCHASH', 'srcHash']);
   if (SPILL.test(fm)) flags.push(['TOOL-SPILL', fm.match(SPILL)[0]]);
+  for (const t of translatorTalk(fm, lang).slice(0, 2)) flags.push(['translator-chatter', t]);
   // quickAnswer, description and FAQ answers are rendered as plain text, so a
   // `**` in them is not bold — it is two asterisks on the page. zh/visa carried
   // 国籍**和**目的地 in an FAQ answer while the body check passed (2026-09-02).
@@ -149,6 +151,7 @@ function auditBody(lang, body, source = '') {
   const flags = [];
   const firstPara = (body.trim().split(/\n{2,}/)[0] || '').slice(0, 300);
   if (CHATTER.test(firstPara)) flags.push(['translator-chatter', firstPara]);
+  for (const t of translatorTalk(body, lang).slice(0, 2)) flags.push(['translator-chatter', t]);
   const brokenBold = brokenBoldLine(body);
   if (brokenBold !== null) flags.push(['broken-bold', brokenBold]);
   if (lang === 'ko') {

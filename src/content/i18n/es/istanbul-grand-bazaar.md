@@ -2,14 +2,14 @@
 lang: es
 slug: istanbul-grand-bazaar
 srcHash: 'c37b464e0270'
-title: 'Gran Bazar: Guía de viaje de Istanbul'
+title: 'Gran Bazar: Guía de viaje de Estambul'
 description: El Gran Bazar abre de 8:30 a 19:00 todos los días excepto el domingo, cuando permanece cerrado por completo.
-quickAnswer: El Gran Bazar abre de 8:30 a 19:00 todos los días excepto el domingo, cuando permanece cerrado por completo. Con más de 4.000 tiendas bajo sus techos abovedados y pintados, es uno de los sitios más visitados de Istanbul, así que ve justo a la apertura en un día de semana para disfrutar de un paseo tranquilo antes de que lleguen los grupos turísticos a media mañana. Entra por la Puerta de Nuruosmaniye (Nuruosmaniye Gate) para una primera impresión más imponente, y reserva al menos dos horas — más si piensas negociar precios en serio.
+quickAnswer: El Gran Bazar abre de 8:30 a 19:00 todos los días excepto el domingo, cuando permanece cerrado por completo. Con más de 4.000 tiendas bajo sus techos abovedados y pintados, es uno de los sitios más visitados de Estambul, así que ve justo a la apertura en un día de semana para disfrutar de un paseo tranquilo antes de que lleguen los grupos turísticos a media mañana. Entra por la Puerta de Nuruosmaniye (Nuruosmaniye Gate) para una primera impresión más imponente, y reserva al menos dos horas — más si piensas negociar precios en serio.
 faq:
   - q: ¿Cuál es el horario del Gran Bazar?
-    a: De 8:30 a 19:00 de lunes a sábado. Está cerrado todo el día domingo, así que evita planear tu única visita al mercado de Istanbul para ese día.
+    a: De 8:30 a 19:00 de lunes a sábado. Está cerrado todo el día domingo, así que evita planear tu única visita al mercado de Estambul para ese día.
   - q: ¿Cuál es el mejor momento del día para evitar las multitudes?
-    a: Llega lo más cerca posible de la apertura a las 8:30 en un día de semana. Al ser uno de los sitios más visitados de Istanbul, se va llenando de manera constante hasta bien entrada la mañana y sigue concurrido por la tarde, especialmente los fines de semana.
+    a: Llega lo más cerca posible de la apertura a las 8:30 en un día de semana. Al ser uno de los sitios más visitados de Estambul, se va llenando de manera constante hasta bien entrada la mañana y sigue concurrido por la tarde, especialmente los fines de semana.
   - q: ¿Cómo llego al Gran Bazar en transporte público?
     a: Toma el tranvía T1 hasta la estación Beyazıt-Kapalıçarşı, que te deja cerca de la Puerta de Beyazıt (Beyazıt Gate), o bájate una parada antes en Çemberlitaş y camina hasta la entrada por la Puerta de Nuruosmaniye (Nuruosmaniye Gate).
   - q: ¿Cuánto tiempo debería quedarme allí?
@@ -30,7 +30,7 @@ Aunque no compres nada, recorrer estas calles cubiertas es una parte de la histo
 
 ## Cómo llegar
 
-El bazar se encuentra en Beyazıt, en el distrito de Fatih, encajado entre la Universidad de Istanbul y la Mezquita de Nuruosmaniye. La forma más sencilla de llegar es el tranvía T1 hasta la estación Beyazıt-Kapalıçarşı, que te deja casi en la Puerta de Beyazıt (Beyazıt Gate). Otra opción es seguir con el T1 una parada más hasta Çemberlitaş y subir a pie hasta la Puerta de Nuruosmaniye (Nuruosmaniye Gate), posiblemente la entrada con más ambiente, pasando primero por el patio de la mezquita.
+El bazar se encuentra en Beyazıt, en el distrito de Fatih, encajado entre la Universidad de Estambul y la Mezquita de Nuruosmaniye. La forma más sencilla de llegar es el tranvía T1 hasta la estación Beyazıt-Kapalıçarşı, que te deja casi en la Puerta de Beyazıt (Beyazıt Gate). Otra opción es seguir con el T1 una parada más hasta Çemberlitaş y subir a pie hasta la Puerta de Nuruosmaniye (Nuruosmaniye Gate), posiblemente la entrada con más ambiente, pasando primero por el patio de la mezquita.
 
 Cualquiera de las dos rutas toma menos de 20 minutos a pie desde Sultanahmet, así que muchos visitantes simplemente combinan el bazar con la Mezquita Azul y Hagia Sophia en un mismo recorrido por la ciudad vieja.
 
@@ -42,7 +42,7 @@ La joyería de oro y plata domina la calle Kalpakçılar Caddesi, la arteria má
 
 ## Cuándo ir
 
-El bazar funciona en horario diurno estándar durante toda la semana y cierra un día a la semana; ten esto en cuenta si es el único día libre que tienes en Istanbul. Dado lo concurrido que es, la verdadera pregunta no es qué día ir, sino a qué hora: llegar cerca de la apertura, antes de que lleguen los grupos de cruceros y autobuses turísticos desde media mañana, te da una experiencia realmente distinta: los comerciantes todavía montando sus escaparates, pasillos anchos desde los que realmente se puede ver el techo. Ya avanzada la tarde de un sábado, algunas de las calles principales pueden estar abarrotadas hombro con hombro.
+El bazar funciona en horario diurno estándar durante toda la semana y cierra un día a la semana; ten esto en cuenta si es el único día libre que tienes en Estambul. Dado lo concurrido que es, la verdadera pregunta no es qué día ir, sino a qué hora: llegar cerca de la apertura, antes de que lleguen los grupos de cruceros y autobuses turísticos desde media mañana, te da una experiencia realmente distinta: los comerciantes todavía montando sus escaparates, pasillos anchos desde los que realmente se puede ver el techo. Ya avanzada la tarde de un sábado, algunas de las calles principales pueden estar abarrotadas hombro con hombro.
 
 ## Cómo visitarlo como un local
 

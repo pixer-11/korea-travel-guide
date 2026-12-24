@@ -2,12 +2,12 @@
 lang: zh
 slug: washington-maison-bar-a-vins
 srcHash: '14730b7d6327'
-title: Maison Bar à Vins华盛顿旅行指南
-description: Maison Bar à Vins是一家欧式风格的葡萄酒吧，坐落在华盛顿哥伦比亚特区（Washington, D.C.）的阿当斯摩根（Adams Morgan）街区，藏身于一栋三层历史褐石建筑（brownstone）中，位置正好在这片住宅区的边缘。
-quickAnswer: Maison Bar à Vins是一家欧式风格的葡萄酒吧，坐落在华盛顿哥伦比亚特区（Washington, D.C.）的阿当斯摩根（Adams Morgan）街区，藏身于一栋三层历史褐石建筑（brownstone）中，位置正好在这片住宅区的边缘。主厨马特·康罗伊（Matt Conroy）与The Popal Group联手打造了这个项目，酒单上收录了超过1000款有机及自然酒（organic and natural wines），并入围了2026年詹姆斯·比尔德奖（James Beard Award）最佳新餐厅（Best New Restaurant）决赛名单。如果条件允许，最好提前预订：刚获得比尔德奖提名的热度，很容易让位子瞬间订满。
+title: Maison Bar à Vins华盛顿特区旅行指南
+description: Maison Bar à Vins是一家欧式风格的葡萄酒吧，坐落在华盛顿特区（Washington, D.C.）的阿当斯摩根（Adams Morgan）街区，藏身于一栋三层历史褐石建筑（brownstone）中，位置正好在这片住宅区的边缘。
+quickAnswer: Maison Bar à Vins是一家欧式风格的葡萄酒吧，坐落在华盛顿特区（Washington, D.C.）的阿当斯摩根（Adams Morgan）街区，藏身于一栋三层历史褐石建筑（brownstone）中，位置正好在这片住宅区的边缘。主厨马特·康罗伊（Matt Conroy）与The Popal Group联手打造了这个项目，酒单上收录了超过1000款有机及自然酒（organic and natural wines），并入围了2026年詹姆斯·比尔德奖（James Beard Award）最佳新餐厅（Best New Restaurant）决赛名单。如果条件允许，最好提前预订：刚获得比尔德奖提名的热度，很容易让位子瞬间订满。
 faq:
   - q: Maison Bar à Vins具体位于哪里？
-    a: 它位于华盛顿哥伦比亚特区的阿当斯摩根，坐落在一栋三层历史褐石建筑内。这片街区适合步行，周边密集分布着其他酒吧和餐厅，很方便把这里融入更丰富的夜间行程当中。
+    a: 它位于华盛顿特区的阿当斯摩根，坐落在一栋三层历史褐石建筑内。这片街区适合步行，周边密集分布着其他酒吧和餐厅，很方便把这里融入更丰富的夜间行程当中。
   - q: 需要提前预订吗？
     a: 目前并没有正式确认这家酒吧只接受预订，但考虑到它已入围2026年詹姆斯·比尔德奖最佳新餐厅决赛，出发前提前预订或查询空位情况，会是比较聪明的做法。
   - q: 这里的酒单跟一般的葡萄酒吧比，有什么不同？

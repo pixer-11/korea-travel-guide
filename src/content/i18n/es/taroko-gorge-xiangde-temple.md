@@ -2,9 +2,9 @@
 lang: es
 slug: taroko-gorge-xiangde-temple
 srcHash: 'f7fcf727ac1d'
-title: 'Templo Xiangde: Guía de viaje del Desfiladero de Taroko (4,5★)'
-description: 'El Templo Xiangde se alza sobre la aldea de Tianxiang, en el Desfiladero de Taroko, y se llega tras una empinada subida de 15 a 20 minutos desde el puente colgante cercano al albergue católico. 4,5★ (1.310 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: El Templo Xiangde se alza sobre la aldea de Tianxiang, en el Desfiladero de Taroko, y se puede visitar, pero la carretera que lleva hasta allí solo abre a horas fijas. En diciembre de 2026, la carretera 8 hasta Tianxiang abre cinco veces al día y permanece cerrada de 18:30 a 6:30, así que consulte el aviso de carreteras del parque nacional el mismo día de la visita. Desde el puente colgante rojo hay una empinada subida de 15 a 20 minutos. El templo abre todos los días de 8:00 a 16:00; calcule entre 45 minutos y una hora para la ida y vuelta.
+title: 'Templo Xiangde: Guía de viaje de la Garganta de Taroko (4,5★)'
+description: 'El Templo Xiangde se alza sobre la aldea de Tianxiang, en la Garganta de Taroko, y se llega tras una empinada subida de 15 a 20 minutos desde el puente colgante cercano al albergue católico. 4,5★ (1.310 reseñas): qué opinan los visitantes, horarios y consejos.'
+quickAnswer: El Templo Xiangde se alza sobre la aldea de Tianxiang, en la Garganta de Taroko, y se puede visitar, pero la carretera que lleva hasta allí solo abre a horas fijas. En diciembre de 2026, la carretera 8 hasta Tianxiang abre cinco veces al día y permanece cerrada de 18:30 a 6:30, así que consulte el aviso de carreteras del parque nacional el mismo día de la visita. Desde el puente colgante rojo hay una empinada subida de 15 a 20 minutos. El templo abre todos los días de 8:00 a 16:00; calcule entre 45 minutos y una hora para la ida y vuelta.
 faq:
   - q: ¿Cómo se llega al Templo Xiangde?
     a: Primero hay que llegar a Tianxiang. La carretera 8 desde la entrada de Taroko abre cinco veces al día (de 6:30 a 8:00, de 10:00 a 10:05, de 12:00 a 13:00, de 15:00 a 15:05 y de 17:00 a 18:00), y el autobús 1141 hace dos viajes diarios de ida y vuelta desde la estación de autobuses de Hualien, con reserva en línea. Desde la aldea, cruce el puente colgante rojo cercano al albergue católico y la parada de autobús, y luego suba la escalinata de piedra durante 15 a 20 minutos. No hay acceso en vehículo hasta el propio templo.
@@ -22,7 +22,7 @@ El Templo Xiangde se puede visitar, pero desde el terremoto del 3 de abril de 20
 
 De 18:00 a 18:30 solo se puede salir, y después la carretera queda cerrada hasta las 6:30. El horario se fija mes a mes y puede cambiar por el mal tiempo, así que conviene leer la página de carreteras y senderos del parque nacional antes de salir.
 
-El templo cuelga de una ladera sobre Tianxiang, la pequeña aldea que marca el extremo occidental de la mayoría de las rutas de un día por el Desfiladero de Taroko. No es una parada junto a la carretera: para llegar hay que cruzar un puente colgante rojo sobre el río Liwu y luego subir una escalinata de piedra tallada en la pendiente durante unos 15 a 20 minutos.
+El templo cuelga de una ladera sobre Tianxiang, la pequeña aldea que marca el extremo occidental de la mayoría de las rutas de un día por la Garganta de Taroko. No es una parada junto a la carretera: para llegar hay que cruzar un puente colgante rojo sobre el río Liwu y luego subir una escalinata de piedra tallada en la pendiente durante unos 15 a 20 minutos.
 
 La recompensa está en el mirador, no solo en el santuario. Desde la terraza del templo se ve el desfiladero en toda su profundidad, con acantilados de mármol a ambos lados y el río convertido en un hilo verde pálido allá abajo. Junto al salón principal se alza una pagoda blanca de varios pisos, visible desde el fondo del valle y usada a menudo por los excursionistas como punto de referencia hacia el que dirigirse.
 

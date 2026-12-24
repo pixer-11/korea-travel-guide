@@ -2,9 +2,9 @@
 lang: zh
 slug: pasay-city-lalala-fest-manila-2026
 srcHash: '75ef3ff7a5ab'
-title: LaLaLa Fest Manila 2026全攻略（帕塞市）
-description: LaLaLa Fest Manila 2026原定于2026年8月21日在帕塞市（Pasay City）的马尼拉世贸中心（World Trade Center Manila）举行，压轴阵容为Steve Lacy与Two Door Cinema Club。
-quickAnswer: LaLaLa Fest Manila 2026原定于2026年8月21日在帕塞市的马尼拉世贸中心举行，由Steve Lacy和Two Door Cinema Club担纲压轴。这是一场单日举办的会展中心音乐节，地点位于帕塞——马尼拉市区与机场之间的区域。最近的轻轨站是LRT-1线的Edsa站和MRT-3线的Taft Avenue站，从这两站搭车或打车到场馆都不用太久。
+title: LaLaLa Fest Manila 2026全攻略（帕赛市）
+description: LaLaLa Fest Manila 2026原定于2026年8月21日在帕赛市（Pasay City）的马尼拉世贸中心（World Trade Center Manila）举行，压轴阵容为Steve Lacy与Two Door Cinema Club。
+quickAnswer: LaLaLa Fest Manila 2026原定于2026年8月21日在帕赛市的马尼拉世贸中心举行，由Steve Lacy和Two Door Cinema Club担纲压轴。这是一场单日举办的会展中心音乐节，地点位于帕赛——马尼拉市区与机场之间的区域。最近的轻轨站是LRT-1线的Edsa站和MRT-3线的Taft Avenue站，从这两站搭车或打车到场馆都不用太久。
 faq:
   - q: 2026年8月21日LaLaLa Fest Manila的举办日期确定吗？
     a: 2026年8月21日是马尼拉站公布的日期，音乐节被安排为在马尼拉世贸中心举行的单日活动。
@@ -24,7 +24,7 @@ LaLaLa Fest在亚洲一直以融合全球独立音乐与另类流行（alt-pop�
 
 ## 交通方式
 
-场地设在马尼拉世贸中心，这是一座历史悠久的会展与活动综合体，位于帕塞市（Pasay City）的罗克萨斯大道（Roxas Boulevard）上——同一片区域还坐落着亚洲购物中心（Mall of Asia）、SMX会展中心，以及马尼拉的使领馆云集地带。帕塞恰好位于马尼拉历史城区与机场之间，这个位置带来了实际的便利：从尼诺伊·阿基诺国际机场（NAIA）出发，视航站楼与路况不同，车程大约在15到20分钟左右，这使得该场馆成为市内少数几个紧邻机场的大型演出地点之一。
+场地设在马尼拉世贸中心，这是一座历史悠久的会展与活动综合体，位于帕赛市（Pasay City）的罗克萨斯大道（Roxas Boulevard）上——同一片区域还坐落着亚洲购物中心（Mall of Asia）、SMX会展中心，以及马尼拉的使领馆云集地带。帕赛恰好位于马尼拉历史城区与机场之间，这个位置带来了实际的便利：从尼诺伊·阿基诺国际机场（NAIA）出发，视航站楼与路况不同，车程大约在15到20分钟左右，这使得该场馆成为市内少数几个紧邻机场的大型演出地点之一。
 
 若搭乘公共交通，最近的轨道交通站点是LRT-1线的Edsa站或Libertad站，以及MRT-3线的Taft Avenue站。不过由于世贸中心本身并不直接坐落在轻轨或地铁沿线上，从这些车站出发，还需要再搭一小段三轮摩托车（tricycle）、吉普尼（jeepney）或网约车（Grab）才能抵达场馆。
 
@@ -38,4 +38,4 @@ LaLaLa Fest在亚洲一直以融合全球独立音乐与另类流行（alt-pop�
 
 ## 周边与实用提示
 
-帕塞的SM亚洲购物中心（SM Mall of Asia）综合体距世贸中心车程仅五到十分钟，是演出前用餐、取现、采买零星用品的便利落脚点，这里汇聚了种类丰富的菲律宾本地及国际餐饮选择。罗克萨斯大道沿线以及附近的湾区/娱乐城地带（Entertainment City，涵盖Okada、Solaire、City of Dreams等）的酒店，距场馆也仅需短程车程，演出结束后若想续场，这一带同样是不错的备选去处。
+帕赛的SM亚洲购物中心（SM Mall of Asia）综合体距世贸中心车程仅五到十分钟，是演出前用餐、取现、采买零星用品的便利落脚点，这里汇聚了种类丰富的菲律宾本地及国际餐饮选择。罗克萨斯大道沿线以及附近的湾区/娱乐城地带（Entertainment City，涵盖Okada、Solaire、City of Dreams等）的酒店，距场馆也仅需短程车程，演出结束后若想续场，这一带同样是不错的备选去处。

@@ -2,31 +2,31 @@
 lang: zh
 slug: kaiwaka-northern-bass-festival
 srcHash: 'e2a84e0753b1'
-title: Northern Bass音乐节：日期、门票与场地（Kaiwaka）
-description: 2026年Northern Bass音乐节日程为12月30日至31日，地点为北地大区Kaiwaka的Worsfold Farm，从奥克兰沿1号国道向北驾车约一个半小时可达。
-quickAnswer: 2026年Northern Bass音乐节日程为12月30日至31日，地点为北地大区Kaiwaka的Worsfold Farm，从奥克兰沿1号国道（State Highway 1）向北驾车约一个半小时即到。这是一场跨年电子舞曲音乐节，本届恰逢其创办15周年。门票、场地信息和演出阵容均由主办方在Northern Bass官网发布。
+title: Northern Bass音乐节：日期、门票与场地（凯瓦卡）
+description: 2026年Northern Bass音乐节日程为12月30日至31日，地点为北地大区凯瓦卡（Kaiwaka）的Worsfold Farm，从奥克兰沿1号国道向北驾车约一个半小时可达。
+quickAnswer: 2026年Northern Bass音乐节日程为12月30日至31日，地点为北地大区凯瓦卡（Kaiwaka）的Worsfold Farm，从奥克兰沿1号国道（State Highway 1）向北驾车约一个半小时即到。这是一场跨年电子舞曲音乐节，本届恰逢其创办15周年。门票、场地信息和演出阵容均由主办方在Northern Bass官网发布。
 faq:
   - q: 2026年Northern Bass音乐节的时间和地点？
-    a: 2026年Northern Bass日程为12月30日至31日，地点为新西兰北地大区Kaiwaka的Worsfold Farm。这是一场跨年电子舞曲音乐节，本届是其创办15周年。
-  - q: 从奥克兰怎么去Kaiwaka？
-    a: Kaiwaka位于1号国道上，路况顺畅时从奥克兰向北驾车约一个半小时。新年期间这条路假期车流很大，沃克沃斯（Warkworth）和威尔斯福德（Wellsford）一带尤甚，因此乐迷通常会多预留一些路上的时间。
+    a: 2026年Northern Bass日程为12月30日至31日，地点为新西兰北地大区凯瓦卡的Worsfold Farm。这是一场跨年电子舞曲音乐节，本届是其创办15周年。
+  - q: 从奥克兰怎么去凯瓦卡？
+    a: 凯瓦卡位于1号国道上，路况顺畅时从奥克兰向北驾车约一个半小时。新年期间这条路假期车流很大，沃克沃斯（Warkworth）和威尔斯福德（Wellsford）一带尤甚，因此乐迷通常会多预留一些路上的时间。
   - q: 在哪里可以找到门票和演出阵容？
     a: 门票类型、演出阵容、演出时间表和场地信息均由主办方在Northern Bass官网发布。
   - q: Northern Bass主打什么音乐？
     a: Northern Bass以鼓打贝斯（drum and bass）及相关的重低音电子音乐闻名，两天里都在大型音响系统上演出。最后一晚一路推向午夜的跨年倒计时。
-  - q: 音乐节结束后，Kaiwaka附近有什么可玩的？
+  - q: 音乐节结束后，凯瓦卡附近有什么可玩的？
     a: 向东开一小段路就是Mangawhai Heads，那里有救生员值守的冲浪海滩和河口，很多人新年第一天会去那里。西边是凯帕拉港（Kaipara Harbour），北边是Waipu海岸。1月1日和1月2日都是公共假日，部分小镇商店会缩短营业时间。
 ---
 
 ## 一片牧场，一套音响，一场倒计时
 
-Northern Bass是一场在农场上举办的跨年电子舞曲音乐节。2026年这一届日程为12月30日至31日，地点为北地大区Kaiwaka的Worsfold Farm。连续两天，厚重的低音一路推向午夜，新年就在田野中央降临。
+Northern Bass是一场在农场上举办的跨年电子舞曲音乐节。2026年这一届日程为12月30日至31日，地点为北地大区凯瓦卡（Kaiwaka）的Worsfold Farm。连续两天，厚重的低音一路推向午夜，新年就在田野中央降临。
 
 本届是音乐节创办15周年，也就是说，它已经在北地陪人们跨过了十五个新年夜。新西兰是全世界最早迎来午夜的国家之一，当这里的人群齐声倒数时，地球上大部分地方还停留在31日的下午。
 
-## Kaiwaka在哪里
+## 凯瓦卡在哪里
 
-Kaiwaka是个小地方，位于1号国道上，南邻威尔斯福德（Wellsford），北接Brynderwyn Hills，大多数司机都是一脚油门直接穿过。整个镇子不过是路边的一排小店和一座加油站，两侧便是连绵起伏的奶牛牧场。
+凯瓦卡是个小地方，位于1号国道上，南邻威尔斯福德（Wellsford），北接Brynderwyn Hills，大多数司机都是一脚油门直接穿过。整个镇子不过是路边的一排小店和一座加油站，两侧便是连绵起伏的奶牛牧场。
 
 凭借这样的地理位置，它很适合作为参加音乐节的落脚点：
 

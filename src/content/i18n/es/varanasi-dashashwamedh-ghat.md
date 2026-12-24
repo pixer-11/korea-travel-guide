@@ -2,9 +2,9 @@
 lang: es
 slug: varanasi-dashashwamedh-ghat
 srcHash: '418551db95b8'
-title: 'Dashashwamedh Ghat: guía de viaje de Benarés (4.6★)'
-description: 'El Dashashwamedh Ghat, el ghat principal de Benarés, se encuentra al final de Dashashwamedh Ghat Road, cerca de Godowlia. Abre las 24 horas y la entrada es gratuita. 4.6★ (72.575 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Dashashwamedh Ghat, el ghat principal de Benarés, se encuentra al final de Dashashwamedh Ghat Road, cerca de Godowlia. Abre las 24 horas y la entrada es gratuita. Conviene ir al amanecer para los paseos en barca y los rituales de baño, o al anochecer para la ceremonia del fuego conocida como Ganga Aarti; si no le gustan las aglomeraciones, evite el horario de 16:00 a 22:00 los fines de semana. Calcule entre 1 y 2 horas, más si añade un paseo en barca al amanecer.
+title: 'Dashashwamedh Ghat: guía de viaje de Varanasi (4.6★)'
+description: 'El Dashashwamedh Ghat, el ghat principal de Varanasi (Benarés), se encuentra al final de Dashashwamedh Ghat Road, cerca de Godowlia. Abre las 24 horas y la entrada es gratuita. 4.6★ (72.575 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Dashashwamedh Ghat, el ghat principal de Varanasi (Benarés), se encuentra al final de Dashashwamedh Ghat Road, cerca de Godowlia. Abre las 24 horas y la entrada es gratuita. Conviene ir al amanecer para los paseos en barca y los rituales de baño, o al anochecer para la ceremonia del fuego conocida como Ganga Aarti; si no le gustan las aglomeraciones, evite el horario de 16:00 a 22:00 los fines de semana. Calcule entre 1 y 2 horas, más si añade un paseo en barca al amanecer.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Dashashwamedh Ghat?
     a: No, el ghat en sí es gratuito y permanece abierto las 24 horas. Solo se paga por extras como un paseo en barca, una puja guiada o un lugar en la plataforma para ver la Ganga Aarti.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente este ghat
 
-El Dashashwamedh Ghat se encuentra al final de Dashashwamedh Ghat Road, junto al río, a cinco minutos a pie del cruce de Godowlia. Según la tradición hindú, aquí fue donde Brahma sacrificó diez caballos, de donde procede el nombre del ghat: "dasha" (diez), "ashwa" (caballo), "medh" (sacrificio). Es el más ancho y concurrido de los aproximadamente 88 ghats de Benarés, una amplia escalinata de piedra que desciende hasta el Ganges.
+El Dashashwamedh Ghat se encuentra al final de Dashashwamedh Ghat Road, junto al río, a cinco minutos a pie del cruce de Godowlia. Según la tradición hindú, aquí fue donde Brahma sacrificó diez caballos, de donde procede el nombre del ghat: "dasha" (diez), "ashwa" (caballo), "medh" (sacrificio). Es el más ancho y concurrido de los aproximadamente 88 ghats de Varanasi, una amplia escalinata de piedra que desciende hasta el Ganges.
 
 Sacerdotes, barqueros, vendedores de flores y peregrinos lo ocupan desde antes del amanecer hasta bien pasada la medianoche, todos los días del año.
 
@@ -36,7 +36,7 @@ Al caer la noche, el protagonismo pasa a la Ganga Aarti. Siete jóvenes sacerdot
 
 ## Cómo evitar la aglomeración del atardecer
 
-Este es uno de los lugares más visitados de Benarés, no un rincón tranquilo, y las tardes de fin de semana entre las 16:00 y las 22:00 son el momento de mayor afluencia. Si busca algo de tranquilidad, mejor acudir a los rituales matutinos, cuando hay menos gente y, además, la luz es mejor para fotografiar.
+Este es uno de los lugares más visitados de Varanasi, no un rincón tranquilo, y las tardes de fin de semana entre las 16:00 y las 22:00 son el momento de mayor afluencia. Si busca algo de tranquilidad, mejor acudir a los rituales matutinos, cuando hay menos gente y, además, la luz es mejor para fotografiar.
 
 Para la Aarti propiamente dicha, llegar temprano es el único truco realmente eficaz: los asientos de la plataforma y los escalones delanteros se llenan enseguida, y quienes llegan tarde terminan viendo la ceremonia por encima de los hombros de los demás. Otra opción es alquilar una barca una hora antes de que empiece la ceremonia y presenciarla desde el agua, lo que además permite salir con facilidad antes de que se disperse la multitud.
 
@@ -44,6 +44,6 @@ Los sacerdotes suelen ofrecerse a oficiar una puja o atar un hilo a cambio de un
 
 ## Cómo orientarse y adónde ir después
 
-Godowlia es el punto de referencia más cercano y el lugar donde dejan a los pasajeros los rickshaws; desde allí, hay que caminar por un callejón estrecho flanqueado de tiendas hasta llegar al ghat, ya que los vehículos no pueden acercarse más. El ghat conecta, a lo largo del paseo junto al río, con el Manikarnika Ghat —el principal ghat de cremación de Benarés—, a entre 10 y 15 minutos a pie hacia el norte siguiendo los escalones, y con el Kedar Ghat hacia el sur.
+Godowlia es el punto de referencia más cercano y el lugar donde dejan a los pasajeros los rickshaws; desde allí, hay que caminar por un callejón estrecho flanqueado de tiendas hasta llegar al ghat, ya que los vehículos no pueden acercarse más. El ghat conecta, a lo largo del paseo junto al río, con el Manikarnika Ghat —el principal ghat de cremación de Varanasi—, a entre 10 y 15 minutos a pie hacia el norte siguiendo los escalones, y con el Kedar Ghat hacia el sur.
 
 Conviene llevar a mano el calzado y dinero en efectivo: los escalones se mojan y los vendedores del callejón rara vez aceptan tarjeta. Al mediodía es recomendable usar protector solar o un pañuelo, ya que la piedra refleja el calor y la mayor parte de la escalinata carece de sombra.
