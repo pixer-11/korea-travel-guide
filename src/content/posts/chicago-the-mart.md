@@ -54,10 +54,10 @@ place:
 tags:
   - "chicago"
   - "local market"
-quickAnswer: 'THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building on the north bank of the Chicago River. Visitors come for the 1930s lobby and its murals, the food hall, and ART on THE MART, the free light show on the river front. Go inside on a weekday: the shops and food hall open 9am to 6pm, Monday to Friday, and close on Sunday. Check before a Saturday trip. The light show runs Thursday to Sunday evenings from April to late December.'
+quickAnswer: 'THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building on the north bank of the Chicago River. Visitors come for the 1930s lobby and its murals, the food hall, and ART on THE MART, the free light show on the river front. Go inside on a weekday: the shops and food hall open 9am to 6pm, Monday to Friday, and close on Saturday and Sunday. Check before a Saturday trip. The light show runs Thursday to Sunday evenings from April to late December.'
 faq:
   - q: What are THE MART's hours?
-    a: The shops and food hall are open from 9am to 6pm, Monday to Friday, and closed on Sunday. THE MART's website gives two answers for Saturday, 10am to 3pm on the home page and closed on the visitor page, so check before you go. Showrooms set their own hours.
+    a: The shops and food hall are open from 9am to 6pm, Monday to Friday, and closed on Saturday and Sunday. THE MART is closed on Saturday, so plan your visit for a weekday instead. Showrooms set their own hours.
   - q: How do I get to THE MART by public transit?
     a: Take the CTA Brown Line to Merchandise Mart. Purple Line Express trains stop there too, at weekday rush hours only. The station is on the Wells Street side and connects straight to the building's second floor. On weekdays, bus 37 stops on Orleans Street, at the other end.
   - q: Can the public actually go inside and browse the showrooms?
@@ -88,13 +88,13 @@ There are more than 250 design showrooms, and each one sets its own rules on vis
 
 ## When to go in
 
-The shops and food hall open from 9am to 6pm, Monday to Friday, and close on Sunday. Saturday is unclear: THE MART's own website says 10am to 3pm on one page and closed on another. A weekday is the safe choice. If Saturday is your only day, check before you make the trip.
+The shops and food hall open from 9am to 6pm, Monday to Friday, and close on Saturday and Sunday. Saturday is simple: THE MART is closed that day, so plan your visit for a weekday. A weekday is the safe choice. If Saturday is your only day, check before you make the trip.
 
 In June a big trade fair, NeoCon, fills the building. It's a lively time to see the lobby, and a poor one if you came for the architecture.
 
 ## After dark: films on the river front
 
-From April to late December, ART on THE MART projects films across the whole river side of the building. It's free, and it runs for half an hour a night, Thursday to Sunday. In 2026 it started at 8:30pm in April and May, at 9pm from June to early September, and at 7:30pm after that. Watch from the Riverwalk on the opposite bank, between Wells and Franklin streets, where speakers carry the sound.
+From April to late December, ART on THE MART projects films across the whole river side of the building. It's free, and it runs for half an hour a night, Thursday to Sunday. In 2026 it started in the evening, earlier after the clocks changed back in the autumn. Watch from the Riverwalk on the opposite bank, between Wells and Franklin streets, where speakers carry the sound.
 
 ## Getting there
 

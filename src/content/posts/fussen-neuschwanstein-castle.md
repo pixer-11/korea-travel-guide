@@ -1,6 +1,9 @@
 ---
 title: 'Neuschwanstein Castle: Füssen Travel Guide (4.6★)'
-description: Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in Schwangau, about 10 minutes by bus from Füssen. 4.6★ (117,305 reviews). What visitors say, hours, and tips.
+description: >-
+  Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in
+  Schwangau, about 10 minutes by bus from Füssen. 4.6★ (119,271 reviews). What
+  visitors say, hours, and tips.
 country: Germany
 region: Füssen
 category: hidden-gem
@@ -15,16 +18,19 @@ heroImage:
     x: 40
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/14299411_yepU6_BBLiMF_4wupqSVa0udDj0WzoUUSkB78WZgI9s.jpg"
-    credit: "Photo: Foursquare user content (Neuschwanstein Castle (Schloss Neuschwanstein))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4bc1ce31abf49521b076c193"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/14299411_yepU6_BBLiMF_4wupqSVa0udDj0WzoUUSkB78WZgI9s.jpg
+    credit: >-
+      Photo: Foursquare user content (Neuschwanstein Castle (Schloss
+      Neuschwanstein))
+    license: foursquare
+    source: 'https://foursquare.com/v/4bc1ce31abf49521b076c193'
 place:
   id: ChIJXaNOxMr3nEcRo7ud02uGpsg
   name: Neuschwanstein Castle
   address: 'Neuschwansteinstraße 20, 87645 Schwangau, Germany'
   rating: 4.6
-  userRatingsTotal: 117305
+  userRatingsTotal: 119271
   googleMapsUrl: >-
     https://maps.google.com/?cid=14458391451389508515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -32,14 +38,25 @@ place:
   lng: 10.7498004
   phone: +49 8362 9398877
   openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
+    - 'Monday: 10:00 AM – 4:00 PM'
+    - 'Tuesday: 10:00 AM – 4:00 PM'
+    - 'Wednesday: 10:00 AM – 4:00 PM'
+    - 'Thursday: 10:00 AM – 4:00 PM'
+    - 'Friday: 10:00 AM – 4:00 PM'
+    - 'Saturday: 10:00 AM – 4:00 PM'
+    - 'Sunday: 10:00 AM – 4:00 PM'
   busyness:
+    updated: 2026-10-03T00:00:00.000Z
+    weekdayQuiet:
+      - 10
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_677370477532306475376f5263456e33724d784f4e61584a496843
+  busynessAll:
     updated: 2026-10-03T00:00:00.000Z
     weekdayQuiet:
       - 9
@@ -58,41 +75,21 @@ place:
 tags:
   - füssen
   - hidden gem
-quickAnswer: >-
-  Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in
-  Schwangau, about 10 minutes by bus from Füssen. Book a timed tour online in
-  advance and plan about half a day, including the uphill walk and Marienbrücke.
-  It's quietest on weekdays across its 9am–6pm opening hours; on weekends, try
-  not to visit between 11am and 4pm.
+quickAnswer: Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in Schwangau, about 10 minutes by bus from Füssen. Book a timed tour online in advance and plan about half a day, including the uphill walk and Marienbrücke. It's quietest on weekdays across its 10am–4pm opening hours; on weekends, try not to visit between 11am and 4pm.
 faq:
   - q: When is the quietest time to visit Neuschwanstein Castle?
-    a: >-
-      Weekdays are calmest across the full opening window of 9am–6pm. On
-      weekends it's busiest between 11am and 4pm, so try to avoid that stretch.
+    a: Weekdays are calmest across the full opening window of 10am–4pm. On weekends it's busiest between 11am and 4pm, so try to avoid that stretch.
   - q: How do I get to Neuschwanstein from Füssen?
-    a: >-
-      Take bus 73 or 78 from Füssen station to Hohenschwangau, which takes about
-      10 minutes. From there, walk uphill for 30 to 40 minutes, take a horse
-      carriage, or ride the shuttle bus to near Marienbrücke.
+    a: Take bus 73 or 78 from Füssen station to Hohenschwangau, which takes about 10 minutes. From there, walk uphill for 30 to 40 minutes, take a horse carriage, or ride the shuttle bus to near Marienbrücke.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, especially in summer and on weekends. Tickets are timed to a guided
-      tour slot. Book through the Bavarian Palace Administration's official
-      site, which also posts current prices, and collect them at the ticket
-      centre in Hohenschwangau.
+    a: Yes, especially in summer and on weekends. Tickets are timed to a guided tour slot. Book through the Bavarian Palace Administration's official site, which also posts current prices, and collect them at the ticket centre in Hohenschwangau.
   - q: How long should I plan for a visit?
-    a: >-
-      Allow about four hours from Hohenschwangau and back. That covers the
-      climb, the roughly 30-minute tour and Marienbrücke. Add Hohenschwangau
-      Castle and the Alpsee and you have a full day.
+    a: Allow about four hours from Hohenschwangau and back. That covers the climb, the roughly 30-minute tour and Marienbrücke. Add Hohenschwangau Castle and the Alpsee and you have a full day.
   - q: Can I take photos inside?
-    a: >-
-      No, photography isn't allowed inside the castle. You can take photos
-      freely outside, and the best-known view is from Marienbrücke above the
-      Pöllat Gorge.
+    a: No, photography isn't allowed inside the castle. You can take photos freely outside, and the best-known view is from Marienbrücke above the Pöllat Gorge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2026-12-24'
 ---
 
 ## A castle built for one man
@@ -131,9 +128,9 @@ Tickets are timed and tied to a tour slot, and summer days sell out. Book online
 
 Timing matters more here than almost anywhere in Bavaria:
 
-- **Weekdays** are calmest across the full opening window, 9am–6pm.
+- **Weekdays** are calmest across the full opening window, 10am–4pm.
 - **Weekends** get crowded from 11am–4pm. Try not to start your climb in that window, or you'll queue at the shuttle stops and on the bridge.
-- **Opening hours** are listed daily from 9am to 6pm. Hours often shorten in winter, so check the official site before an off-season trip.
+- **Opening hours** are listed daily from 10am to 4pm. Hours often shorten in winter, so check the official site before an off-season trip.
 
 At your entry time, a turnstile at the gate scans your ticket. If you're late, you miss the tour. Germans tend to arrive early and wait patiently, and doing the same saves you a lot of stress.
 

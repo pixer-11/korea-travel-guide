@@ -61,14 +61,14 @@ place:
 tags:
   - taroko gorge
   - historic site
-quickAnswer: Xiangde Temple stands above Tianxiang in Taroko Gorge and can be visited, but the road there runs on a timetable. As of December 2026, Highway 8 up to Tianxiang opens only at five set times a day and is closed from 6:30pm to 6:30am, so check the national park's road notice on the day you go. From the red suspension bridge it's a steep 15-20 minute climb. The temple is open daily 8am-4pm; allow 45 minutes to an hour for the round trip.
+quickAnswer: Xiangde Temple stands above Tianxiang in Taroko Gorge and can be visited, but the road there runs on a timetable. From the red suspension bridge it's a steep 15-20 minute climb. The temple is open daily 8am-4pm; allow 45 minutes to an hour for the round trip.
 faq:
   - q: How do I get to Xiangde Temple?
     a: Get to Tianxiang first. Highway 8 from the Taroko entrance opens five times a day (6:30-8am, 10:00-10:05am, 12-1pm, 3:00-3:05pm and 5-6pm), and bus 1141 makes two round trips a day from Hualien Bus Station, booked online. From the village, cross the red suspension bridge near the Catholic hostel and bus stop, then climb the stone staircase for 15-20 minutes. There's no vehicle access to the temple itself.
   - q: What are the opening hours?
-    a: Xiangde Temple is open daily, 8am to 4pm, with no listed closing day. Aim to finish your visit well before 4pm to allow time for the descent.
+    a: Xiangde Temple is open daily, 8am to 4pm. Aim to finish your visit well before 4pm to allow time for the descent.
   - q: When is it quietest?
-    a: The whole 8am-4pm window tends to be calm on both weekdays and weekends. The one exception is Saturday and Sunday between 10am and 2pm, the busiest hours of the week.
+    a: The whole 8am-4pm window tends to be calm on both weekdays and weekends, aside from the busiest hours below. The one exception is Saturday and Sunday between 10am and 2pm, the busiest hours of the week.
   - q: How long does the visit take?
     a: Plan on 45 minutes to an hour round trip from the Tianxiang bridge, including the climb, a look around the shrine and pagoda, and the walk back down. Bus 1141 waits about 75 minutes at Tianxiang, so it fits.
   - q: Is there anything nearby?
@@ -80,7 +80,7 @@ updatedDate: '2026-12-24'
 
 You can visit Xiangde Temple, but since the earthquake of April 3, 2024 the gorge road runs on a timetable. As of December 2026, Highway 8 between the Taroko entrance and Tianxiang opens at 6:30-8am, 10:00-10:05am, 12-1pm, 3:00-3:05pm and 5-6pm.
 
-From 6 to 6:30pm cars may only leave, and after that the road is shut until 6:30am. The times are set month by month and can change with the weather, so read the national park's Roads and Trails page before you set out.
+The times are set month by month and can change with the weather, so read the national park's Roads and Trails page before you set out.
 
 The temple hangs on a hillside above Tianxiang, the small village that marks the western end of most Taroko Gorge day routes. It's not a roadside stop. You reach it by crossing a red suspension bridge over the Liwu River, then climbing a stone staircase cut into the slope for about 15-20 minutes.
 
@@ -105,9 +105,9 @@ Rated 4.5 from over a thousand reviews, it's one of the more consistently praise
 
 ## Timing the visit
 
-Opening hours run 8am to 4pm every day, no closing day listed, so plan your climb to finish well before 4pm since the descent still takes time. Weekends get busiest between 10am and 2pm.
+Opening hours run 8am to 4pm every day, so plan your climb to finish well before 4pm since the descent still takes time. Weekends get busiest between 10am and 2pm.
 
-Both weekday and weekend mornings right at 8am stay calm by comparison; the crowd data marks the whole 8am-4pm stretch as generally quiet outside that weekend midday peak. If you're staying overnight in Tianxiang, an early climb before breakfast crowds arrive is the easiest way to get the terrace to yourself.
+If you're staying overnight in Tianxiang, an early climb before breakfast crowds arrive is the easiest way to get the terrace to yourself.
 
 For a day trip, plan backward from the road. Drive up in the 6:30-8am window and you have the whole morning at Tianxiang, then leave when the road opens at noon. Bus 1141 leaves Hualien Bus Station at 6:25am and 11:50am, reaches Tianxiang at about 8:33am and 1:15pm, and waits about 75 minutes. The temple and pagoda together take about an hour.
 

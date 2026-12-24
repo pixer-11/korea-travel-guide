@@ -1,6 +1,9 @@
 ---
-title: 'Imperial Castle of Nuremberg: Travel Guide (4.6★)'
-description: The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at the northern edge of Nuremberg's Altstadt, at Burg 17. 4.6★ (44,175 reviews). What visitors say, hours, and tips.
+title: 'Imperial Castle of Nuremberg: Travel Guide (4.7★)'
+description: >-
+  The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at
+  the northern edge of Nuremberg's Altstadt, at Burg 17. 4.7★ (44,719 reviews).
+  What visitors say, hours, and tips.
 country: Germany
 region: Nuremberg
 category: attraction
@@ -27,8 +30,8 @@ place:
   id: ChIJB5JKSLBXn0cRm5zy7D3jUgo
   name: Imperial Castle of Nuremberg
   address: 'Burg 17, 90403 Nürnberg, Germany'
-  rating: 4.6
-  userRatingsTotal: 44175
+  rating: 4.7
+  userRatingsTotal: 44719
   googleMapsUrl: >-
     https://maps.google.com/?cid=743906743577386139&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -36,14 +39,25 @@ place:
   lng: 11.075651599999999
   phone: +49 911 2446590
   openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Monday: 10:00 AM – 4:00 PM'
+    - 'Tuesday: 10:00 AM – 4:00 PM'
+    - 'Wednesday: 10:00 AM – 4:00 PM'
     - 'Thursday: 10:00 AM – 4:00 PM'
     - 'Friday: 10:00 AM – 4:00 PM'
     - 'Saturday: 10:00 AM – 4:00 PM'
     - 'Sunday: 10:00 AM – 4:00 PM'
   busyness:
+    updated: 2026-10-02T00:00:00.000Z
+    weekdayQuiet:
+      - 10
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_6f67556a334437797a356d5263306e58424c534b4a35424a496843
+  busynessAll:
     updated: 2026-10-02T00:00:00.000Z
     weekdayQuiet:
       - 9
@@ -58,39 +72,21 @@ place:
 tags:
   - nuremberg
   - top attraction
-quickAnswer: >-
-  The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at
-  the northern edge of Nuremberg's Altstadt, at Burg 17. It is quietest between
-  9am and 11am on weekdays, and Monday to Wednesday, when it opens at 9am, is
-  your best chance at that window. Avoid weekends between 11am and 4pm, which
-  covers every hour after the first one.
+quickAnswer: The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at the northern edge of Nuremberg's Altstadt, at Burg 17. It is quietest between 10am and 11am on weekdays, and any weekday is your best chance at that window. Avoid weekends between 11am and 4pm, which covers every hour after the first one.
 faq:
   - q: When is the quietest time to visit the Imperial Castle of Nuremberg?
-    a: >-
-      Weekdays between 9am and 11am. On Monday to Wednesday the castle opens at
-      9am, so you get that whole window. On Thursday and Friday it opens at
-      10am. Avoid weekends from 11am to 4pm, the busiest stretch.
+    a: Weekdays between 10am and 11am. On Monday to Wednesday the castle opens at 10am, so you get that whole window. On Thursday and Friday it also opens at 10am. Avoid weekends from 11am to 4pm, the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      Monday to Wednesday 9am to 6pm, and Thursday to Sunday 10am to 4pm. Late
-      in the week, the 4pm close means an afternoon arrival leaves little time.
+    a: Monday to Sunday, 10am to 4pm. Late in the week, the 4pm close means an afternoon arrival leaves little time.
   - q: How long should I spend at the castle?
-    a: >-
-      Two to three hours covers the palace, Double Chapel, museum, Deep Well
-      demonstration and Sinwell Tower. A walk through the free courtyards and
-      the Freiung viewpoint takes under an hour.
+    a: Two to three hours covers the palace, Double Chapel, museum, Deep Well demonstration and Sinwell Tower. A walk through the free courtyards and the Freiung viewpoint takes under an hour.
   - q: How do I get to the castle?
-    a: >-
-      Walk. It is at Burg 17, at the northern top of the Altstadt, about ten
-      minutes uphill on cobbled lanes from the Hauptmarkt along Burgstraße.
+    a: Walk. It is at Burg 17, at the northern top of the Altstadt, about ten minutes uphill on cobbled lanes from the Hauptmarkt along Burgstraße.
   - q: What is nearby?
-    a: >-
-      The Tiergärtnertor square and the Albrecht Dürer House are just below the
-      western walls. St Sebaldus Church, the Hauptmarkt with the Schöner Brunnen
-      and, in Advent, the Christkindlesmarkt are a short walk downhill.
+    a: The Tiergärtnertor square and the Albrecht Dürer House are just below the western walls. St Sebaldus Church, the Hauptmarkt with the Schöner Brunnen and, in Advent, the Christkindlesmarkt are a short walk downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-24'
 ---
 
 Every street in Nuremberg's old town seems to tilt toward it. Walk north from the Hauptmarkt and the cobbles start climbing. The half-timbered houses close in, and then a wall of reddish sandstone fills the top of the hill. That is the Imperial Castle, the Kaiserburg: one of the most important fortified palaces of the Holy Roman Empire, and still the shape the whole skyline is built around.
@@ -124,10 +120,9 @@ The Sinwell Tower (Sinwellturm) is the round keep rising above the inner courtya
 
 The hours change halfway through the week, and that shapes your whole visit:
 
-- **Monday to Wednesday:** 9am to 6pm
-- **Thursday to Sunday:** 10am to 4pm
+- **Monday to Sunday:** 10am to 4pm
 
-Our foot-traffic data puts the calmest weekday window at 9am to 11am. On Monday, Tuesday or Wednesday you get that full two hours, because the gates open at 9am. On Thursday and Friday the doors open at 10am, so only one quiet hour is left.
+The calmest weekday window is between 10am and 11am. On Monday, Tuesday or Wednesday you get that full hour, because the gates open at 10am. On Thursday and Friday the doors also open at 10am, so one quiet hour is left.
 
 Weekends are the hard part. From 11am to 4pm is the busiest stretch, and that is everything except the first hour of opening. If Saturday or Sunday is your only option, be at the gate at 10am and head straight for the Sinwell Tower before the stairs clog. On a late-week day, closing at 4pm means an afternoon visit runs out quickly. Don't come after lunch expecting to see everything.
 
@@ -153,4 +148,4 @@ On the way down, the square at the Tiergärtnertor sits right below the castle's
 
 If you have half a day in Nuremberg, start at the castle and walk downhill. Since you'll be coming down the slope, the old town goes in order: Kaiserburg, Tiergärtnertor, Dürer House, St Sebaldus, Hauptmarkt, then over the Pegnitz toward St Lorenz.
 
-Choose Monday to Wednesday if you can. You get the 9am opening, the longest quiet window and a 6pm close, so nothing is rushed.
+Choose Monday to Wednesday if you can. You get the 10am opening, the longest quiet window and a 4pm close, so nothing is rushed.

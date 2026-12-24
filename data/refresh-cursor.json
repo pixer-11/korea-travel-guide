@@ -1193,7 +1193,7 @@
     "dresden-german-hygiene-museum.md": "2026-10-03",
     "dresden-pulverturm.md": "2026-10-03",
     "frankfurt-kaffeehaus-goldene-waage.md": "2026-10-03",
-    "fussen-neuschwanstein-castle.md": "2026-10-03",
+    "fussen-neuschwanstein-castle.md": "2026-12-24",
     "fussen-restaurant-madame-plusch.md": "2026-10-03",
     "gold-coast-burleigh-head-national-park.md": "2026-10-03",
     "heidelberg-heidelberg-castle.md": "2026-10-03",
@@ -1378,7 +1378,7 @@
     "munich-deutsches-museum.md": "2026-10-12",
     "munich-dianatempel.md": "2026-10-12",
     "munich-english-garden.md": "2026-10-12",
-    "munich-nymphenburg-palace.md": "2026-10-12",
+    "munich-nymphenburg-palace.md": "2026-12-24",
     "munich-wiener-platz.md": "2026-10-12",
     "nagoya-nagoya-castle.md": "2026-10-12",
     "naoshima-benesse-house-museum.md": "2026-10-12",
@@ -1401,7 +1401,7 @@
     "nape-templo-de-kun-iam.md": "2026-10-13",
     "nara-gango-ji-gokurakubo.md": "2026-10-13",
     "new-delhi-purana-qila.md": "2026-10-13",
-    "nuremberg-imperial-castle-of-nuremberg.md": "2026-10-13",
+    "nuremberg-imperial-castle-of-nuremberg.md": "2026-12-24",
     "nuremberg-memorium-nuremberg-trials.md": "2026-10-13",
     "nusa-penida-diamond-beach.md": "2026-10-13",
     "oaxaca-el-llano.md": "2026-10-13",
@@ -2411,5 +2411,12 @@
     "udaipur-gulab-bagh.md": "2026-12-23",
     "venice-giardini-papadopoli.md": "2026-12-23",
     "xi-an-xingqinggong-park.md": "2026-12-23"
-  }
+  },
+  "hours": {
+    "fussen-neuschwanstein-castle.md": "2026-12-24",
+    "nuremberg-imperial-castle-of-nuremberg.md": "2026-12-24",
+    "munich-nymphenburg-palace.md": "2026-12-24"
+  },
+  "hoursTried": {},
+  "moved": {}
 }

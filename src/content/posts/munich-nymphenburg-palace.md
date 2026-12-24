@@ -1,6 +1,9 @@
 ---
 title: 'Nymphenburg Palace: Munich Travel Guide (4.6★)'
-description: Nymphenburg Palace sits in Munich's Neuhausen-Nymphenburg district, about 20 minutes west of the centre on Tram 17. 4.6★ (40,690 reviews). What visitors say, hours, and tips.
+description: >-
+  Nymphenburg Palace sits in Munich's Neuhausen-Nymphenburg district, about 20
+  minutes west of the centre on Tram 17. 4.6★ (41,324 reviews). What visitors
+  say, hours, and tips.
 country: Germany
 region: Munich
 category: attraction
@@ -28,7 +31,7 @@ place:
   name: Nymphenburg Palace
   address: 'Neuhausen-Nymphenburg, 80638 Munich, Germany'
   rating: 4.6
-  userRatingsTotal: 40690
+  userRatingsTotal: 41324
   googleMapsUrl: >-
     https://maps.google.com/?cid=2831732920968703334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -36,14 +39,23 @@ place:
   lng: 11.5033143
   phone: +49 89 179080
   openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
+    - 'Monday: 10:00 AM – 4:00 PM'
+    - 'Tuesday: 10:00 AM – 4:00 PM'
+    - 'Wednesday: 10:00 AM – 4:00 PM'
+    - 'Thursday: 10:00 AM – 4:00 PM'
+    - 'Friday: 10:00 AM – 4:00 PM'
+    - 'Saturday: 10:00 AM – 4:00 PM'
+    - 'Sunday: 10:00 AM – 4:00 PM'
   busyness:
+    updated: 2026-10-02T00:00:00.000Z
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_634354575a527065306d5a52636b6e337838666969574c4a496843
+  busynessAll:
     updated: 2026-10-02T00:00:00.000Z
     weekdayQuiet:
       - 9
@@ -61,39 +73,21 @@ place:
 tags:
   - munich
   - top attraction
-quickAnswer: >-
-  Nymphenburg Palace sits in Munich's Neuhausen-Nymphenburg district, about 20
-  minutes west of the centre on Tram 17. It's open 9am–6pm daily, and the palace
-  rooms, carriage museum and gardens together take 3–4 hours. Weekdays are calm
-  all day, but on weekends go at 9am–10am and avoid 11am–5pm, when crowds are
-  heaviest.
+quickAnswer: Nymphenburg Palace sits in Munich's Neuhausen-Nymphenburg district, about 20 minutes west of the centre on Tram 17. It's open 10am–4pm daily, and the palace rooms, carriage museum and gardens together take 3–4 hours. Weekdays are calm all day, but on weekends go right at opening and avoid 11am–4pm, when crowds are heaviest.
 faq:
   - q: How do I get to Nymphenburg Palace from central Munich?
-    a: >-
-      Take Tram 17 from Hauptbahnhof or Karlsplatz (Stachus) to the Schloss
-      Nymphenburg stop. The ride takes about 20 minutes, then you walk a few
-      minutes along the canal to the entrance.
+    a: Take Tram 17 from Hauptbahnhof or Karlsplatz (Stachus) to the Schloss Nymphenburg stop. The ride takes about 20 minutes, then you walk a few minutes along the canal to the entrance.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays, crowds stay low throughout opening hours, 9am to 6pm. On
-      weekends, the quiet window is 9am to 10am. Avoid 11am to 5pm on Saturdays
-      and Sundays, which is the busiest stretch.
+    a: On weekdays, crowds stay low throughout opening hours, 10am to 4pm. On weekends, the quiet window is right at opening. Avoid 11am to 4pm on Saturdays and Sundays, which is the busiest stretch.
   - q: How long should I spend there?
-    a: >-
-      Plan on 3 to 4 hours for the palace rooms, Marstallmuseum and a walk to
-      the Amalienburg. If you only see the main palace, allow about 90 minutes.
+    a: Plan on 3 to 4 hours for the palace rooms, Marstallmuseum and a walk to the Amalienburg. If you only see the main palace, allow about 90 minutes.
   - q: Are the park pavilions always open?
-    a: >-
-      No. The Amalienburg, Badenburg, Pagodenburg and Magdalenenklause usually
-      open only during the summer season. Check the Bavarian Palace
-      Administration website before you plan around them.
+    a: No. The Amalienburg, Badenburg, Pagodenburg and Magdalenenklause usually open only during the summer season. Check the Bavarian Palace Administration website before you plan around them.
   - q: What else is nearby?
-    a: >-
-      The Botanical Garden borders the palace park to the north. The
-      Hirschgarten beer garden is a short walk south.
+    a: The Botanical Garden borders the palace park to the north. The Hirschgarten beer garden is a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-24'
 ---
 
 ## A summer house that kept growing
@@ -121,7 +115,7 @@ The pavilions usually open only during the summer season, so check before you wa
 
 ## Timing the queue at the cashier
 
-The listed hours are 9am to 6pm every day. On weekdays, crowds are low across that whole window, so a Tuesday or Wednesday gives you the most freedom. On weekends, the quiet window is just 9am to 10am. Don't arrive between 11am and 5pm on a Saturday or Sunday, when tour groups pile up in the Stone Hall and the ticket line spills outside.
+The palace is open from 10am to 4pm every day. On weekdays, crowds are low across that whole window, so a Tuesday or Wednesday gives you the most freedom. On weekends, the quiet window is just right at opening. Don't arrive between 11am and 4pm on a Saturday or Sunday, when tour groups pile up in the Stone Hall and the ticket line spills outside.
 
 A few habits will help:
 

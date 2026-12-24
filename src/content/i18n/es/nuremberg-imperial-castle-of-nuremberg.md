@@ -1,8 +1,8 @@
 ---
 lang: es
 slug: nuremberg-imperial-castle-of-nuremberg
-srcHash: '7ae0ed77e124'
-title: 'Castillo Imperial de Núremberg: guía de viaje (4.6★)'
+srcHash: '208e7f610f7d'
+title: 'Castillo Imperial de Núremberg: guía de viaje (4.7★)'
 description: En Burg 17, sobre la cresta de arenisca que cierra por el norte el casco antiguo (Altstadt), se alza el Castillo Imperial de Núremberg (Kaiserburg). Con 4.6★ y 44,072 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En Burg 17, sobre la cresta de arenisca que cierra por el norte el casco antiguo (Altstadt), se alza el Castillo Imperial de Núremberg (Kaiserburg). La franja más tranquila es la de 9am a 11am entre semana. De lunes a miércoles abre a las 9am, así que esos días tendrá más posibilidades de aprovecharla. Conviene evitar los fines de semana de 11am a 4pm, es decir, todo el horario salvo la primera hora.
 faq:
