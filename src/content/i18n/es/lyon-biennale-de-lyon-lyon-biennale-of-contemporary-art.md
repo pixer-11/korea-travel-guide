@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lyon-biennale-de-lyon-lyon-biennale-of-contemporary-art
-srcHash: 'b319bec7950c'
+srcHash: 'f926ca8a2dd4'
 title: 'Bienal de Lyon (Biennale de Lyon): fechas, entradas y sedes'
-description: La Bienal de Arte Contemporáneo de Lyon (Biennale de Lyon) reparte sus exposiciones por varias sedes de la ciudad francesa, y esta edición permanece abierta hasta el 13 de diciembre de 2026.
-quickAnswer: La Bienal de Arte Contemporáneo de Lyon (Biennale de Lyon) reparte sus exposiciones por varias sedes de la ciudad francesa, y esta edición permanece abierta hasta el 13 de diciembre de 2026. En su web oficial, la organización publica las sedes, los horarios y los enlaces para comprar entradas. La mayoría de los visitantes le dedica como mínimo un día entero. Si el viaje cae al final de la temporada, puede coincidir con la Fête des Lumières de Lyon.
+description: Las fechas de la Bienal de Arte Contemporáneo de Lyon (Biennale de Lyon) de 2026 van del 19 de septiembre al 13 de diciembre, con 120 artistas repartidos por 11 sedes de la ciudad.
+quickAnswer: Las fechas de la Bienal de Arte Contemporáneo de Lyon (Biennale de Lyon) de 2026 van del 19 de septiembre al 13 de diciembre, con 120 artistas repartidos por 11 sedes de la ciudad, entre ellas los antiguos talleres ferroviarios de Les Grandes Locos y el museo macLYON. En su web oficial, la organización publica los horarios y los enlaces para comprar entradas. La mayoría de los visitantes le dedica como mínimo un día entero. Si el viaje cae al final de la temporada, puede coincidir con la Fête des Lumières de Lyon.
 faq:
   - q: ¿Cuáles son las fechas de la Bienal de Lyon de 2026?
-    a: Esta edición permanece abierta hasta el 13 de diciembre de 2026. En su web oficial, la organización publica el calendario completo y los horarios de cada sede.
+    a: Del 19 de septiembre al 13 de diciembre de 2026. En su web oficial, la organización publica los horarios de cada sede.
   - q: ¿Dónde tiene lugar la Bienal de Lyon?
-    a: Se reparte entre varias sedes de Lyon y sus alrededores, que cambian de una edición a otra. En ediciones anteriores se utilizaron La Sucrière, en Confluence; macLYON, en la Cité Internationale; la antigua fábrica Fagor-Brandt, en Gerland, y Les Grandes Locos, en La Mulatière. La web oficial de la organización recoge las sedes de cada edición.
+    a: Se reparte entre varias sedes de Lyon y sus alrededores, que cambian de una edición a otra. La de 2026 tiene 11, entre ellas Les Grandes Locos, en La Mulatière; macLYON, en la Cité Internationale; el Musée des Tissus et des Arts décoratifs; el Musée des Confluences, y las traboules (pasajes cubiertos) de las laderas de la Croix-Rousse.
   - q: ¿Cuánto tiempo hace falta para verla?
     a: La mayoría de los visitantes le dedica como mínimo un día entero, y muchos la reparten en dos jornadas. Una gran sede principal y macLYON llenan un día sin agobios, sobre todo si se ven los vídeos completos.
   - q: ¿Cómo se va de una sede a otra?
@@ -26,22 +26,22 @@ Desde su nacimiento en 1991, la Bienal de Lyon se ha consolidado como una de las
 
 Lo habitual son las grandes instalaciones, los vídeos proyectados en salas a oscuras, las piezas sonoras y las esculturas, todo ello en espacios concebidos para usos completamente distintos. La pintura colgada en paredes blancas ocupa aquí un lugar minoritario. La escala es precisamente lo que importa: en ediciones anteriores se llenaron antiguas plantas fabriles en las que una sola obra podía ocupar una nave entera.
 
-## El cierre del 13 de diciembre
+## Del 19 de septiembre al 13 de diciembre
 
-Esta edición permanece abierta hasta el 13 de diciembre de 2026. La fecha de inauguración, la lista de sedes y los horarios semanales figuran en la web oficial de la organización, que es la referencia para cualquier detalle práctico.
+Las fechas de la 18.ª edición van del 19 de septiembre al 13 de diciembre de 2026. Su título es *Pasar de un sueño a otro* (*Passer d'un rêve à l'autre*) y su comisaria, Catherine Nichols. Los horarios semanales de cada sede figuran en la web oficial de la organización.
 
 Una bienal otoñal impone sus propias condiciones. A medida que se acerca diciembre, los días se acortan y el frío aprieta, y varias de las sedes se encuentran junto al Saona o al Ródano. Por eso los desplazamientos entre ellas son más cosa de abrigo y tranvía que de largos paseos por la ribera. Los espacios industriales también pueden resultar frescos por dentro, así que los visitantes suelen quedarse con una prenda de abrigo puesta.
 
 ## Dónde suele instalarse el arte
 
-Como las sedes cambian de una edición a otra, nada de lo que sigue es una garantía para 2026. Sirve más bien para hacerse una idea de los lugares que ha ocupado la Bienal en el pasado y de las zonas de Lyon que suele elegir.
+Las sedes cambian de una edición a otra. En 2026 son 11, entre ellas Les Grandes Locos, macLYON, el Musée des Tissus et des Arts décoratifs, el Musée des Confluences, el Institut d'art contemporain, la Fondation Bullukian, las traboules (pasajes cubiertos) de las laderas de la Croix-Rousse e incluso un aparcamiento y una estación de metro. Estas cuatro muestran por dónde ha pasado la Bienal a lo largo de los años:
 
 - **La Sucrière**, antiguo almacén de azúcar de los años treinta situado en los muelles del Saona, en el barrio de Confluence, ha sido sede principal en muchas ediciones.
 - **macLYON** (Musée d'Art Contemporain de Lyon), en la Cité Internationale y junto al Parc de la Tête d'Or, es el museo donde nació la Bienal.
 - **La antigua fábrica Fagor-Brandt**, en Gerland, acogió la exposición principal en 2019 y en 2022.
-- **Les Grandes Locos**, antiguos talleres ferroviarios de La Mulatière, fueron la sede estrella en 2024.
+- **Les Grandes Locos**, antiguos talleres ferroviarios de La Mulatière, fueron la sede estrella en 2024 y vuelven a estar en la lista de 2026.
 
-Todos estos edificios tienen en común sus enormes dimensiones y un pasado industrial. Se construyeron para el azúcar, los electrodomésticos y las locomotoras, y ahora es el arte el que se adueña de ellos.
+Tres de las cuatro tienen un pasado industrial: se construyeron para el azúcar, los electrodomésticos y las locomotoras, y la Bienal las llenó de arte.
 
 ## Cómo moverse entre las sedes
 

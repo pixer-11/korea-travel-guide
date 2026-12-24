@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: manila-metro-manila-film-festival-2026
-srcHash: 'b0e262e0d8b2'
+srcHash: '0f4938641a3b'
 title: 'Festival de Cine de Metro Manila 2026: fechas, entradas y sedes (Manila)'
 description: El 25 de diciembre de 2026 arranca en los cines de Manila la 52.ª edición del Festival de Cine de Metro Manila, que se prolonga hasta principios de enero de 2027 con una cartelera formada exclusivamente por películas filipinas.
-quickAnswer: El 25 de diciembre de 2026 arranca en los cines de Manila la 52.ª edición del Festival de Cine de Metro Manila (Metro Manila Film Festival), que se prolonga hasta principios de enero de 2027 y solo proyecta películas filipinas. Las entradas se venden por sesión, tanto en las taquillas como en los canales de venta propios de las cadenas de cines de los centros comerciales. El 18 de diciembre de 2026, el Desfile de Estrellas (Parade of Stars) recorre las calles de San Juan y Mandaluyong.
+quickAnswer: El 25 de diciembre de 2026 arranca en los cines de Manila la 52.ª edición del Festival de Cine de Metro Manila (Metro Manila Film Festival), que se prolonga hasta principios de enero de 2027 y solo proyecta películas filipinas. Las entradas se venden por sesión, tanto en las taquillas como en los canales de venta propios de las cadenas de cines de los centros comerciales. El Desfile de Estrellas (Parade of Stars), por las calles de Mandaluyong y San Juan, es el 19 de diciembre de 2026.
 faq:
   - q: ¿Cuándo es el Festival de Cine de Metro Manila 2026?
-    a: Comienza el 25 de diciembre de 2026 y se prolonga hasta principios de enero de 2027. El Desfile de Estrellas es el 18 de diciembre de 2026.
+    a: Comienza el 25 de diciembre de 2026 y se prolonga hasta principios de enero de 2027. El Desfile de Estrellas es el 19 de diciembre de 2026.
   - q: ¿Por dónde pasa el Desfile de Estrellas de 2026?
     a: Este año recorre San Juan y Mandaluyong, dos ciudades vecinas del este de Metro Manila. Cada película de la selección oficial desfila en su propia carroza.
   - q: ¿Dónde se compran las entradas del MMFF?
@@ -24,9 +24,9 @@ De un día para otro, el 25 de diciembre, la cartelera de Manila se transforma. 
 
 La de 2026 es la 52.ª edición. Comienza el día de Navidad y se prolonga hasta principios de enero de 2027. El festival, cuyos orígenes se remontan a mediados de los años setenta, está organizado por la Autoridad de Desarrollo de Metro Manila (Metro Manila Development Authority, MMDA). En la programación suelen convivir comedias familiares, cine de terror, dramas y, de vez en cuando, alguna ambiciosa película de época. La pugna entre todas ellas en taquilla es noticia a diario mientras dura el festival.
 
-## Desfile de Estrellas: 18 de diciembre
+## Desfile de Estrellas: 19 de diciembre
 
-Una semana antes de la inauguración, el festival ya toma la calle. El Desfile de Estrellas (Parade of Stars) es el 18 de diciembre de 2026 y este año su recorrido pasa por San Juan y Mandaluyong. Cada película de la selección oficial tiene su propia carroza, decorada con motivos del filme, desde la que el reparto saluda al público agolpado a ambos lados de la calzada.
+Seis días antes de la inauguración, el festival ya toma la calle. El Desfile de Estrellas (Parade of Stars) es el 19 de diciembre de 2026. Su recorrido, de 11,2 kilómetros, va de San Francisco Street, en Mandaluyong, al santuario conmemorativo de Pinaglabanan (Pinaglabanan Memorial Shrine), en San Juan. Cada película de la selección oficial tiene su propia carroza, decorada con motivos del filme, desde la que el reparto saluda al público agolpado a ambos lados de la calzada.
 
 - **Dónde:** San Juan y Mandaluyong, dos ciudades vecinas situadas en el este de Metro Manila
 - **Qué esperar:** carrozas temáticas, actores saludando desde lo alto y cortes de tráfico a lo largo del recorrido

@@ -1,12 +1,12 @@
 ---
 title: 'Morrissey UK Tour: Dates, Tickets & Venue (Leeds)'
-description: The Morrissey UK Tour plays Leeds in December 2026, one of five UK arena dates alongside Brighton, Cardiff, Liverpool and Glasgow.
+description: The Leeds date of the Morrissey UK Tour is December 19, 2026, at the First Direct Bank Arena, one of five UK arena shows alongside Brighton, Cardiff, Liverpool and Glasgow.
 country: United Kingdom
 region: Leeds
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2026-12-01'
-eventEndDate: '2026-12-31'
+eventStartDate: '2026-12-19'
+eventEndDate: '2026-12-19'
 eventRecurring: false
 eventPerformer:
   name: Morrissey
@@ -30,22 +30,22 @@ gallery:
 tags:
   - leeds
   - event
-quickAnswer: The Morrissey UK Tour plays Leeds in December 2026, one of five UK arena dates alongside Brighton, Cardiff, Liverpool and Glasgow. The exact Leeds date, venue name and tickets sit with the tour's official ticket listings. Leeds has one purpose-built arena, the First Direct Arena on the north edge of the city centre, about a 15–20 minute walk from Leeds railway station.
+quickAnswer: The Leeds date of the Morrissey UK Tour is December 19, 2026, at the First Direct Bank Arena, one of five UK arena shows alongside Brighton, Cardiff, Liverpool and Glasgow. The arena, called First Direct Arena until 2025, stands on the north edge of the city centre, about a 15–20 minute walk from Leeds railway station.
 faq:
   - q: When does the Morrissey UK Tour come to Leeds?
-    a: The Leeds show is in December 2026. The tour's official ticket listings carry the exact date and timings.
+    a: The Leeds date is Saturday, December 19, 2026, at the First Direct Bank Arena.
   - q: Which other cities are on the tour?
     a: The December 2026 arena tour also visits Brighton, Cardiff, Liverpool and Glasgow. Leeds is the only Yorkshire date.
   - q: How do I get to the arena from Leeds railway station?
-    a: Leeds's purpose-built arena, the First Direct Arena on Claypit Lane, is about 15–20 minutes north of the station on foot, past the Merrion Centre. City buses stop around the Merrion Centre and the Headrow.
+    a: The First Direct Bank Arena, on Claypit Lane, is about 15–20 minutes north of the station on foot, past the Merrion Centre. City buses stop around the Merrion Centre and the Headrow.
   - q: Will he play Smiths songs?
-    a: Nobody can say for sure. His setlists change between tours and sometimes between nights. In recent decades his solo staples have included songs like "Everyday Is Like Sunday" and "First of the Gang to Die".
+    a: 'The Leeds set had four, according to setlist.fm: "There Is a Light That Never Goes Out", "How Soon Is Now?", "A Rush and a Push and the Land Is Ours" and "Shoplifters of the World Unite". The other 16 songs were from his solo years. His setlists change between tours and sometimes between nights.'
   - q: Is there food inside the venue?
     a: Arena bars and food stands sell drinks and snacks. Morrissey has asked venues in the past to stop selling meat during his shows, so many fans eat in the city centre beforehand.
 aiGenerated: true
-draft: true
-heldReason: past-event
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
+eventVenue: First Direct Bank Arena
+updatedDate: '2026-12-24'
 ---
 
 ## Five arenas, one December run
@@ -58,9 +58,9 @@ Leeds is the only Yorkshire stop on the list. Fans from Sheffield, York, Hull an
 
 ## The Leeds date and where tickets live
 
-The tour's official ticket listings carry the exact Leeds date, the venue name and the seating plan. They are the reference point for anything that changes, including timings and entry rules.
+The Leeds date is Saturday, December 19, 2026, the last of the five. The tour's official ticket listings carry the timings, the seating plan and the entry rules.
 
-Leeds has one purpose-built arena: the First Direct Arena on Claypit Lane, at the northern edge of the city centre. Its floor is a flat standing pit. Above it, tiered seating curves around the room in a horseshoe, so every seat faces the stage.
+The venue is the First Direct Bank Arena on Claypit Lane, at the northern edge of the city centre. Until 2025 it was called First Direct Arena. Its floor is a flat standing pit. Above it, tiered seating curves around the room in a horseshoe, so every seat faces the stage.
 
 Prices aren't covered here. They appear on the ticket listing itself.
 
@@ -78,7 +78,7 @@ In December you walk back after dark through a cold city centre. Fans typically 
 
 His setlists change from tour to tour and sometimes from night to night. Nobody can promise you a particular song.
 
-Over the years his solo sets have tended to lean on songs like "Everyday Is Like Sunday", "Suedehead", "First of the Gang to Die" and "Irish Blood, English Heart". Smiths songs turn up in some years and not in others. That uncertainty is part of the ritual, and fans compare setlists online after every show.
+Over the years his solo sets have tended to lean on songs like "Everyday Is Like Sunday", "Suedehead", "First of the Gang to Die" and "Irish Blood, English Heart". Smiths songs turn up in some years and not in others; the 20-song Leeds set had four, according to setlist.fm. That uncertainty is part of the ritual, and fans compare setlists online after every show.
 
 Expect a band in matching outfits, a stage backdrop with projected images, and very little chat between songs. When he does talk, it can be pointed. He's an unpredictable performer, and long-time fans know it.
 

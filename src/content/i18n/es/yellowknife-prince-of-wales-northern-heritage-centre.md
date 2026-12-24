@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yellowknife-prince-of-wales-northern-heritage-centre
-srcHash: '6b86ed850f8d'
+srcHash: 'fa43b7031ee7'
 title: 'Prince of Wales Northern Heritage Centre: guía de viaje de Yellowknife'
 description: El Prince of Wales Northern Heritage Centre es el museo territorial de los Territorios del Noroeste. Con una valoración de 4.7★ (911 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Prince of Wales Northern Heritage Centre es el museo territorial de los Territorios del Noroeste. Se encuentra en 4750 48 St, a orillas del lago Frame, junto a la Asamblea Legislativa y a poca distancia a pie del centro de Yellowknife. Calcule entre 1.5 y 2 horas para recorrerlo. Cierra los lunes, y los jueves permanece abierto hasta las 8:30pm, por lo que ese día resulta el más cómodo para combinar la visita con una salida nocturna en busca de la aurora boreal.
@@ -57,7 +57,7 @@ En invierno casi todo el mundo llega con varias capas de ropa gruesa. Antes de e
 
 Preste atención a los carteles sobre fotografía. Algunos materiales culturales, sobre todo los procedentes de comunidades indígenas, tienen restricciones, y el personal de sala le indicará dónde se permite fotografiar. Las cartelas suelen incluir topónimos y términos en lenguas indígenas junto al inglés. Merece la pena leerlos, ya que forman parte de la manera en que el territorio se describe a sí mismo.
 
-Durante el curso escolar, los grupos de estudiantes acuden entre semana. Por eso las tardes de los días laborables suelen resultar más tranquilas que la media mañana, aunque se trata de una suposición basada en los horarios escolares y no de un dato medido.
+Durante el curso escolar, los grupos de estudiantes acuden entre semana. Por eso las tardes de los días laborables suelen resultar más tranquilas que la media mañana.
 
 ## Otras visitas cercanas
 

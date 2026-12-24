@@ -42,6 +42,7 @@ faq:
     a: "It's one of the quieter scenic stops around Rishikesh and gets far fewer visitors than Laxman Jhula or the ghats. Most traffic on the road is heading to the waterfall."
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A pause on the Neergarh road
@@ -70,7 +71,7 @@ The season matters more than the hour. From October to March the air is usually 
 
 From July to September the monsoon turns the slopes green and swells the waterfalls below. It also brings landslides and slippery surfaces to Uttarakhand's hill roads. In those months, check road conditions in Rishikesh before you head up.
 
-Light is softer early and late in the day. That's reasoning about the sun, not a promise about crowds. No opening hours are published for this spot, so treat it as open-air and check locally if you plan to arrive near dark.
+Light is softer early and late in the day. No opening hours are published for this spot, so treat it as open-air and check locally if you plan to arrive near dark.
 
 ## Making a half-day of it
 

@@ -7,7 +7,7 @@
 //
 //   node scripts/validate-content.test.mjs
 import { readFileSync } from 'node:fs';
-import { postProblems, parsePost, photoVerificationProblems, stubBodyProblems, STUB_BODY_FLOOR, parseFailures, translationDisclosureProblems } from './validate-content.mjs';
+import { postProblems, parsePost, photoVerificationProblems, stubBodyProblems, STUB_BODY_FLOOR, parseFailures, translationDisclosureProblems, translationEveProblems } from './validate-content.mjs';
 
 // 아무 규칙에도 걸리지 않는 건강한 글. 모든 케이스는 여기서 한 필드만 바꾼다 —
 // 그래야 실패했을 때 원인이 그 필드 하나로 좁혀진다.
@@ -439,6 +439,18 @@ cases.push(['본문의 마크다운 링크·대괄호는 메모가 아니다', (
   const body = 'See the [official festival site](https://example.com) and the [2026 lineup]. The paragraph below removed my doubts.';
   const out = postProblems(base({ body }), { today: TODAY });
   return out.some((i) => /EDITOR-NOTE/.test(i)) ? `오탐: ${out.join(' | ')}` : null;
+}]);
+
+// 12-24: 12월 31일을 음력 섣달그믐(除夕)으로 적은 번역이 중국어 7편·한국어 11편 있었다.
+cases.push(['12월 31일을 음력 섣달그믐으로 적은 번역만 잡는다', () => {
+  const english = { 'bell.md': "New Year's Eve, December 31", 'fair.md': 'The Lunar New Year fair' };
+  const out = translationEveProblems([
+    { f: 'i18n/zh/bell.md', raw: '除夕夜敲钟' }, { f: 'i18n/ko/bell.md', raw: '섣달그믐 밤 타종' },
+    { f: 'i18n/zh/fair.md', raw: '除夕夜花市' }, { f: 'i18n/ko/fair.md', raw: '섣달그믐 꽃시장' },
+    { f: 'i18n/ja/bell.md', raw: '大晦日の夜' }, { f: 'i18n/zh/fixed.md', raw: '跨年夜敲钟' },
+  ], (name) => english[name] ?? '');
+  const got = out.map((s) => s.split(' ')[1]).join(',');
+  return got === 'i18n/zh/bell.md,i18n/ko/bell.md' ? null : `다르게 잡았다: ${got || '(없음)'}`;
 }]);
 
 let fail = 0;

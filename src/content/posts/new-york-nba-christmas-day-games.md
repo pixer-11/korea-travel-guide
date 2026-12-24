@@ -38,7 +38,7 @@ heroImage:
   focus:
     x: 55
     'y': 40
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A Finals rematch to open the day

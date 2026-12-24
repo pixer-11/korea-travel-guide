@@ -1,11 +1,11 @@
 ---
 title: 'Biennale de Lyon (Lyon Biennale of Contemporary Art): Dates, Tickets & Venue (Lyon)'
-description: The Biennale de Lyon (Lyon Biennale of Contemporary Art) runs in Lyon, France through December 13, 2026, with its exhibitions spread across several venues in the city.
+description: The 2026 dates of the Biennale de Lyon (Lyon Biennale of Contemporary Art) are September 19 to December 13, with 120 artists shown at 11 venues across the city.
 country: France
 region: Lyon
 category: event
 pubDate: '2026-11-02'
-eventStartDate: '2026-11-01'
+eventStartDate: '2026-09-19'
 eventEndDate: '2026-12-13'
 eventRecurring: true
 eventFactsAsked: true
@@ -21,12 +21,12 @@ gallery: []
 tags:
   - lyon
   - event
-quickAnswer: The Biennale de Lyon (Lyon Biennale of Contemporary Art) runs in Lyon, France through December 13, 2026, with its exhibitions spread across several venues in the city. The organiser publishes the venues, opening hours and ticket links on its official site. Most visitors give it at least a full day, and a late-season visit can share the trip with Lyon's Fête des Lumières.
+quickAnswer: The 2026 dates of the Biennale de Lyon (Lyon Biennale of Contemporary Art) are September 19 to December 13, with 120 artists shown at 11 venues across the city, among them the old railway workshops of Les Grandes Locos and the museum macLYON. The organiser publishes opening hours and ticket links on its official site. Most visitors give it at least a full day, and a late-season visit can share the trip with Lyon's Fête des Lumières.
 faq:
   - q: When does the 2026 Biennale de Lyon run?
-    a: This edition runs through December 13, 2026. The organiser publishes the full run dates and venue opening hours on its official site.
+    a: The dates are September 19 to December 13, 2026. The organiser publishes each venue's opening hours on its official site.
   - q: Where is the Lyon Biennale held?
-    a: It's spread across several venues in and around Lyon, and these change from edition to edition. Past editions have used La Sucrière in Confluence, macLYON at the Cité Internationale, the former Fagor-Brandt factory in Gerland and Les Grandes Locos in La Mulatière. The organiser's official site lists the venues for each edition.
+    a: It's spread across venues in and around Lyon, and these change from edition to edition. The 2026 edition has 11, among them Les Grandes Locos in La Mulatière, macLYON at the Cité Internationale, the Musée des Tissus et des Arts décoratifs, the Musée des Confluences and the traboules (covered passages) of the Croix-Rousse slopes.
   - q: How much time do I need?
     a: Most visitors spend at least a full day, and many split it over two days. A large main venue plus macLYON is a comfortable day, especially if you sit through the video works.
   - q: How do I get between venues?
@@ -34,9 +34,8 @@ faq:
   - q: Does the Biennale overlap with the Fête des Lumières?
     a: It can. The Fête des Lumières is traditionally held around December 8, and this Biennale edition runs until December 13. You can combine the two, but hotels fill up and the city centre gets very crowded at night during the festival.
 aiGenerated: true
-draft: true
-heldReason: past-event
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 Lyon doesn't put its contemporary art biennale in one convention hall. It spreads the work across the city: old industrial sheds, a riverside warehouse, a contemporary art museum near a park, plus smaller sites further out. Seeing it means crossing Lyon, and that crossing is half of what the event is.
@@ -47,22 +46,22 @@ The Biennale de Lyon started in 1991 and has become one of Europe's major recurr
 
 Expect large installations, video in darkened rooms, sound pieces and sculpture in spaces that were built for something else entirely. Painting on white walls is the minority here. The scale is the point: past editions have filled former factory floors where a single work can take up a hall.
 
-## The December 13 finish
+## September 19 to December 13
 
-This edition runs through December 13, 2026. The organiser publishes the opening date, the venue list and the weekly hours on its official site, and that page is the reference for every practical detail.
+The dates of the 18th edition are September 19 to December 13, 2026. Its title is *To pass from one dream to another* (*Passer d'un rêve à l'autre*), and its curator is Catherine Nichols. The organiser publishes each venue's weekly hours on its official site.
 
 An autumn biennale brings a particular set of conditions. Days get shorter and colder as December comes round, and several venues sit beside the Saône or the Rhône. That makes moving between sites a matter of coats and trams, not long riverside walks. Indoor industrial spaces can feel cool too, so visitors usually keep a layer on.
 
 ## Where the art usually lands
 
-The venues change from edition to edition, so nothing below is a promise for 2026. It is a picture of where the Biennale has lived before, and of the parts of Lyon it tends to use.
+The venues change from edition to edition. There are 11 in 2026. Among them are Les Grandes Locos and macLYON, the Musée des Tissus et des Arts décoratifs, the Musée des Confluences, the Institut d'art contemporain, the Fondation Bullukian, the traboules (covered passages) of the Croix-Rousse slopes, and even a car park and a metro station. These four show where the Biennale has lived over the years:
 
 - **La Sucrière**, a 1930s sugar warehouse on the Saône docks in the Confluence district, has been a core venue across many editions.
 - **macLYON** (Musée d'Art Contemporain de Lyon), in the Cité Internationale beside the Parc de la Tête d'Or, is the museum where the Biennale began.
 - **The former Fagor-Brandt factory** in Gerland held the main exhibition in 2019 and 2022.
-- **Les Grandes Locos**, former railway workshops in La Mulatière, were the headline venue in 2024.
+- **Les Grandes Locos**, former railway workshops in La Mulatière, were the headline venue in 2024 and are on the 2026 list again.
 
-What they share is size and a working past. These buildings were made for sugar, appliances and locomotives, and the art takes them over.
+Three of the four have a working past. They were built for sugar, appliances and locomotives, and the Biennale filled them with art.
 
 ## Crossing Lyon between venues
 

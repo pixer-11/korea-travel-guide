@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-macao-winter-flower-exhibition-2026
-srcHash: 'e87cbdb4d51b'
+srcHash: '98c0092ae000'
 title: 'Exposición de Flores de Invierno de Macao 2026: fechas, entradas y ubicación (Macao)'
 description: Las fechas de la Exposición de Flores de Invierno de Macao 2026, titulada «Armonía floral, coexistencia natural – Exposición de Flores de Invierno», son del 19 de diciembre de 2026 al 12 de febrero de 2027. Las flores ocupan la Avenida da Praia de Taipa, junto a las Casas de Taipa.
 quickAnswer: Las fechas de la Exposición de Flores de Invierno de Macao 2026, titulada «Armonía floral, coexistencia natural – Exposición de Flores de Invierno», son del 19 de diciembre de 2026 al 12 de febrero de 2027. Las flores se reparten por la Avenida da Praia de Taipa, junto a las Casas de Taipa. Unas 30.000 macetas bordean el paseo. Entre ellas destacan los motivos de loto dorado, las estructuras de bambú trenzado y varios diseños dedicados al 27.º aniversario del retorno de Macao a China. Como la muestra ocupa una calle pública frente al agua, la visita encaja sin dificultad en una tarde por el casco antiguo de Taipa.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo lleva la visita?
     a: Recorrer las flores lleva entre 30 y 60 minutos. Si se suman las Casas de Taipa, la Iglesia de Nuestra Señora del Carmen y algo de picar en la Rua do Cunha, sale una media jornada tranquila.
   - q: ¿Cuándo hay menos gente?
-    a: Las tardes de fin de semana y los días festivos suelen ser los de mayor afluencia. Las mañanas entre semana acostumbran a ser más tranquilas, aunque esto responde a la experiencia general y no a una previsión de público.
+    a: Las tardes de fin de semana y los días festivos suelen ser los de mayor afluencia. Las mañanas entre semana acostumbran a ser más tranquilas.
 ---
 
 ## Treinta mil macetas en un paseo junto al agua
@@ -48,7 +48,7 @@ Los caminos del paseo son llanos y están pavimentados, de modo que resultan pra
 
 ## Pasear entre las flores al estilo de Macao
 
-En Macao, las exposiciones florales son una salida en familia y un decorado para las fotos. Las tardes de fin de semana y los festivos concentran la mayor afluencia, porque a las familias locales se suman los excursionistas de Hong Kong y de la China continental. Las mañanas entre semana suelen ser mucho más tranquilas; es una deducción a partir del ritmo de los autocares turísticos, no un recuento real.
+En Macao, las exposiciones florales son una salida en familia y un decorado para las fotos. Las tardes de fin de semana y los festivos concentran la mayor afluencia, porque a las familias locales se suman los excursionistas de Hong Kong y de la China continental. Las mañanas entre semana suelen ser mucho más tranquilas.
 
 Algunas costumbres locales que conviene imitar:
 

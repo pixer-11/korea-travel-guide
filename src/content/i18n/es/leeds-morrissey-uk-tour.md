@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: leeds-morrissey-uk-tour
-srcHash: '0fa7b1d23cee'
+srcHash: '6c1a0902384e'
 title: 'Gira de Morrissey por el Reino Unido: fechas, entradas y recinto (Leeds)'
-description: En diciembre de 2026, la gira de Morrissey por el Reino Unido pasa por Leeds. Es una de sus cinco fechas en pabellones británicos, junto con Brighton, Cardiff, Liverpool y Glasgow.
-quickAnswer: 'En diciembre de 2026, la gira de Morrissey por el Reino Unido pasa por Leeds. Es una de sus cinco fechas en pabellones británicos, junto con Brighton, Cardiff, Liverpool y Glasgow. La fecha exacta del concierto de Leeds, el nombre del recinto y las entradas figuran en la venta oficial de la gira. Leeds cuenta con un único pabellón construido para grandes espectáculos: el First Direct Arena, situado en el borde norte del centro y a unos 15–20 minutos a pie de la estación de tren de Leeds.'
+description: La fecha de Leeds en la gira de Morrissey por el Reino Unido es el 19 de diciembre de 2026, en el First Direct Bank Arena. Es uno de sus cinco conciertos en pabellones británicos, junto con Brighton, Cardiff, Liverpool y Glasgow.
+quickAnswer: La fecha de Leeds en la gira de Morrissey por el Reino Unido es el 19 de diciembre de 2026, en el First Direct Bank Arena. Es uno de sus cinco conciertos en pabellones británicos, junto con Brighton, Cardiff, Liverpool y Glasgow. El recinto, llamado First Direct Arena hasta 2025, está en el borde norte del centro, a unos 15–20 minutos a pie de la estación de tren de Leeds.
 faq:
   - q: ¿Cuándo pasa por Leeds la gira de Morrissey por el Reino Unido?
-    a: El concierto de Leeds es en diciembre de 2026. La fecha exacta y los horarios figuran en la venta oficial de entradas de la gira.
+    a: La fecha de Leeds es el sábado 19 de diciembre de 2026, en el First Direct Bank Arena.
   - q: ¿Qué otras ciudades incluye la gira?
     a: Además de Leeds, la gira de pabellones de diciembre de 2026 pasa por Brighton, Cardiff, Liverpool y Glasgow. Leeds es la única fecha en Yorkshire.
   - q: ¿Cómo se llega al pabellón desde la estación de tren de Leeds?
-    a: El único pabellón de Leeds construido para grandes espectáculos es el First Direct Arena, en Claypit Lane. Está a unos 15–20 minutos a pie al norte de la estación, pasado el Merrion Centre. Los autobuses urbanos tienen parada junto al Merrion Centre y en el Headrow.
+    a: El concierto es en el First Direct Bank Arena, en Claypit Lane. Está a unos 15–20 minutos a pie al norte de la estación, pasado el Merrion Centre. Los autobuses urbanos tienen parada junto al Merrion Centre y en el Headrow.
   - q: ¿Tocará canciones de los Smiths?
-    a: Nadie puede saberlo con certeza. Su repertorio cambia de una gira a otra y, a veces, de una noche a otra. En las últimas décadas, entre sus fijos en solitario han figurado temas como «Everyday Is Like Sunday» y «First of the Gang to Die».
+    a: 'Según setlist.fm, cuatro de las 20 canciones de Leeds son de los Smiths: «There Is a Light That Never Goes Out», «How Soon Is Now?», «A Rush and a Push and the Land Is Ours» y «Shoplifters of the World Unite». Las otras 16 son de su etapa en solitario. Su repertorio cambia de una gira a otra y, a veces, de una noche a otra.'
   - q: ¿Se puede comer dentro del recinto?
     a: Las barras y los puestos de comida del pabellón venden bebidas y algo para picar. En el pasado, Morrissey ha pedido a los recintos que dejen de vender carne durante sus conciertos, por lo que muchos seguidores cenan antes en el centro de la ciudad.
 ---
@@ -28,9 +28,9 @@ De todas las fechas, la de Leeds es la única en Yorkshire. Por eso, el público
 
 ## La fecha de Leeds y dónde están las entradas
 
-En la venta oficial de entradas de la gira figuran la fecha exacta del concierto de Leeds, el nombre del recinto y el plano de asientos. Ahí se recoge también cualquier cambio, horarios y normas de acceso incluidos.
+La fecha de Leeds es el sábado 19 de diciembre de 2026, la última de las cinco. Los horarios, el plano de asientos y las normas de acceso figuran en la venta oficial de entradas de la gira.
 
-El único pabellón de Leeds construido para grandes espectáculos es el First Direct Arena, en Claypit Lane, en el borde norte del centro. La pista es una explanada llana para el público de pie. Por encima, las gradas forman una herradura alrededor de la sala, de modo que todos los asientos miran al escenario.
+El recinto es el First Direct Bank Arena, en Claypit Lane, en el borde norte del centro. Hasta 2025 se llamaba First Direct Arena. La pista es una explanada llana para el público de pie. Por encima, las gradas forman una herradura alrededor de la sala, de modo que todos los asientos miran al escenario.
 
 Esta guía no recoge los precios, que aparecen en la propia venta de entradas.
 
@@ -48,7 +48,7 @@ En diciembre, la vuelta se hace ya de noche y con frío por el centro. Lo normal
 
 Su repertorio cambia de una gira a otra y, a veces, de una noche a otra. Nadie puede garantizar que suene una canción concreta.
 
-Con los años, sus conciertos en solitario se han apoyado sobre todo en temas como «Everyday Is Like Sunday», «Suedehead», «First of the Gang to Die» e «Irish Blood, English Heart». Algunos años incluye canciones de los Smiths y otros no. Esa incertidumbre forma parte del ritual, y tras cada concierto los seguidores comparan en internet la lista de temas.
+Con los años, sus conciertos en solitario se han apoyado sobre todo en temas como «Everyday Is Like Sunday», «Suedehead», «First of the Gang to Die» e «Irish Blood, English Heart». Algunos años incluye canciones de los Smiths y otros no; en Leeds, según setlist.fm, son cuatro de 20. Esa incertidumbre forma parte del ritual, y tras cada concierto los seguidores comparan en internet la lista de temas.
 
 Lo esperable es una banda vestida a juego, imágenes proyectadas al fondo del escenario y muy poca charla entre canción y canción. Cuando habla, sus palabras pueden ser incisivas. Es un artista imprevisible, y quienes lo siguen desde hace tiempo lo saben.
 
@@ -67,7 +67,7 @@ Algunos aspectos prácticos:
 
 ## Antes y después, en el Leeds de diciembre
 
-En los alrededores del pabellón no faltan sitios para comer y beber, de modo que la mayoría convierte el concierto en una salida de toda la tarde.
+En los alrededores del pabellón no faltan sitios para comer y beber, de modo que la mayoría convierte el concierto en un plan para toda la noche.
 
 - **Merrion Street y la franja del Northern Quarter** reúnen bares y pubs que cierran tarde, a pocos minutos a pie.
 - **Millennium Square**, justo al sur del pabellón y junto al Civic Hall, suele acoger actividades navideñas en diciembre.

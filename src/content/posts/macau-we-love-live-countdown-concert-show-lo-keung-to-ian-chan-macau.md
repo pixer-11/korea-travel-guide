@@ -7,11 +7,11 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2026-12-31'
 eventEndDate: '2027-01-01'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-24'
 eventRecurring: false
 eventVenue: Studio City Event Centre Macau
 eventOffers:
-  url: https://www.studiocity-macau.com/en/events
+  url: https://www.studiocity-macau.com/en/events/we-love-live
 eventPerformer:
   name: Show Lo, Keung To, Ian Chan, ROVER, Jacky Fan
   kind: group
@@ -31,7 +31,7 @@ tags:
 quickAnswer: The WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) Macau dates are December 31, 2026 and January 1, 2027, and the venue is Studio City Event Centre in Cotai, Macau. Show Lo and Keung To headline, with Ian Chan, ROVER and Jacky Fan also on the bill. Tickets and the event schedule are published on studiocity-macau.com.
 faq:
   - q: When and where is the WE LOVE LIVE Countdown Concert in Macau?
-    a: The dates are December 31, 2026 and January 1, 2027. The venue for both nights is Studio City Event Centre Macau, inside the Studio City resort on the Cotai Strip.
+    a: The countdown show is on December 31, 2026 at 21:30, and the New Year's show on January 1, 2027 at 19:00. Both are at Studio City Event Centre Macau, inside the Studio City resort on the Cotai Strip, and last about two and a half hours.
   - q: Who performs at the concert?
     a: Show Lo and Keung To headline. Ian Chan, ROVER and Jacky Fan are also on the line-up. The running order is part of the event information published on studiocity-macau.com.
   - q: Where are tickets sold?
@@ -42,11 +42,12 @@ faq:
     a: Yes. Just after midnight on New Year's Eve, crowds from every Cotai resort pour out together, so taxi and shuttle queues are long. Many fans stay overnight on Cotai or walk to a neighbouring resort's taxi rank.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Two nights, one indoor arena and a bill that bridges Taipei and Hong Kong pop. The WE LOVE LIVE Countdown Concert puts Show Lo, the Taiwanese singer long billed as Asia's dance king, on the same stage as Keung To and Ian Chan, two of the best-known faces from Hong Kong boy group MIRROR. ROVER and Jacky Fan complete the line-up.
 
-The dates are December 31, 2026 and January 1, 2027. The venue for both nights is Studio City Event Centre Macau, inside the Studio City resort on the Cotai Strip.
+The countdown show starts at 21:30 on December 31, 2026, and the New Year's show at 19:00 on January 1, 2027. Each lasts about two and a half hours. The venue for both nights is Studio City Event Centre Macau, inside the Studio City resort on the Cotai Strip.
 
 ## Who is on the bill
 

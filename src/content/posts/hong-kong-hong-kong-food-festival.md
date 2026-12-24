@@ -1,6 +1,6 @@
 ---
 title: 'Hong Kong Food Festival: Dates, Tickets & Venue (Hong Kong)'
-description: The Hong Kong Food Festival 2026 runs from December 24 to 28 in Wan Chai, on Hong Kong Island, and the organiser's official site carries the tickets, exact hall and opening times.
+description: The Hong Kong Food Festival 2026 runs from December 24 to 28 in Hall 3 of the Hong Kong Convention and Exhibition Centre in Wan Chai, open from 10:00 to 20:00 and until 19:00 on the last day.
 country: Hong Kong
 region: Hong Kong
 category: event
@@ -8,7 +8,7 @@ pubDate: '2026-11-02'
 eventStartDate: '2026-12-24'
 eventEndDate: '2026-12-28'
 eventRecurring: true
-eventVenue: Wan Chai
+eventVenue: Hong Kong Convention and Exhibition Centre, Hall 3
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/7/7e/HKA_Hong_Kong-Asia_Exhibition_10th_Food_Festival_booth_special_price_signs_visitors_Dec-2012.jpg
@@ -26,28 +26,33 @@ gallery:
 tags:
   - hong kong
   - event
-quickAnswer: The Hong Kong Food Festival 2026 runs from December 24 to 28 in Wan Chai, on Hong Kong Island, and the organiser's official site carries the tickets, exact hall and opening times. The five days cover Christmas Eve, Christmas Day and a full weekend. Expect the holiday dates to be the busiest.
+quickAnswer: The Hong Kong Food Festival 2026 runs from December 24 to 28 in Hall 3 of the Hong Kong Convention and Exhibition Centre in Wan Chai, open from 10:00 to 20:00 and until 19:00 on the last day. The five days cover Christmas Eve, Christmas Day and a full weekend. Expect the holiday dates to be the busiest.
 faq:
   - q: When is the Hong Kong Food Festival 2026?
     a: It runs from Thursday, December 24 to Monday, December 28, 2026. That covers Christmas Eve, Christmas Day and the weekend after.
   - q: Where is the Hong Kong Food Festival held?
-    a: It is held in Wan Chai on Hong Kong Island. The organiser's official site gives the exact hall. Wan Chai Station (Island Line, Exit A5) and Exhibition Centre Station (East Rail Line) are the nearest MTR stops.
-  - q: Where are tickets and opening times listed?
-    a: The organiser publishes the ticket links, admission details and daily opening hours on its official site.
+    a: In Hall 3 of the Hong Kong Convention and Exhibition Centre in Wan Chai, on Hong Kong Island. Wan Chai Station (Island Line, Exit A5) and Exhibition Centre Station (East Rail Line) are the nearest MTR stops.
+  - q: What are the opening hours, and where are tickets sold?
+    a: It opens from 10:00 to 20:00 on December 24–27 and from 10:00 to 19:00 on the 28th, with last entry 15 minutes before closing. The organiser's official site links to the online ticket platforms, AlipayHK, KKday and Klook among them. Children aged 3 or under get in free.
   - q: How do people usually pay at the stalls?
     a: Octopus card, contactless bank cards, cash and mobile wallets such as PayMe, Alipay HK and WeChat Pay HK are all common in Hong Kong. Smaller stalls tend to prefer Octopus or cash.
   - q: What is there to do nearby?
     a: Golden Bauhinia Square and the harbour promenade are on the waterfront. Tai Yuen Street market, the Blue House on Stone Nullah Lane and the Lockhart Road restaurants are a short walk south.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
+eventOffers:
+  url: https://food-expo.com.hk/mobile/hong-kong-food-festival.html
+updatedDate: '2026-12-24'
 ---
 
 ## Five days of eating over Christmas
 
 The festival covers Christmas week. It runs from Thursday, December 24 to Monday, December 28, 2026. That takes in Christmas Eve, Christmas Day and the Saturday and Sunday after, so most of the city is off work for at least part of it.
 
-The setting is Wan Chai, the harbourfront district between Central and Causeway Bay where Hong Kong holds most of its big consumer fairs. The organiser publishes the dates, ticket links and exact venue on its official site. Opening hours and admission prices are posted there too, and this guide does not repeat them.
+The setting is Hall 3 of the Hong Kong Convention and Exhibition Centre in Wan Chai, the harbourfront district between Central and Causeway Bay where Hong Kong holds most of its big consumer fairs. Doors are open from 10:00 to 20:00, and until 19:00 on the last day. Last entry is 15 minutes before closing.
+
+The floor is split into zones: snacks from Japan, Korea, Taiwan and Hong Kong, South-East Asian food, wine with coffee and desserts, vegetarian and health food, and dried seafood with Lunar New Year groceries.
 
 ## Reaching Wan Chai by MTR
 

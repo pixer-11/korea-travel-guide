@@ -38,10 +38,13 @@ faq:
     a: Mumbai electronic events are usually 21+ with photo ID checked at the gate, and bars check again. International visitors usually bring their passport.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
 eventOrganizer:
   name: Sunburn
   url: https://sunburn.in/
+eventOffers:
+  url: https://www.livefiesta.com/events/francis-mercier-india-tour/mumbai-2026
+eventVenue: Infinity Ballroom, Fairmont Hotel Mumbai
 ---
 
 ## Christmas Eve, Afro house, Mumbai

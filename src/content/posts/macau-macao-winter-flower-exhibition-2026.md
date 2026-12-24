@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-16'
 eventStartDate: '2026-12-19'
 eventEndDate: '2027-02-12'
-eventVerifiedOn: '2026-12-16'
+eventVerifiedOn: '2026-12-24'
 eventRecurring: true
 eventVenue: Avenida da Praia, Taipa (near Taipa Houses)
 eventOffers:
@@ -37,7 +37,7 @@ faq:
   - q: How long does a visit take?
     a: The flowers take 30–60 minutes. Adding the Taipa Houses, Our Lady of Carmel Church and a snack on Rua do Cunha makes it a comfortable half-day.
   - q: When is it least crowded?
-    a: Weekend afternoons and public holidays usually bring the most people. Weekday mornings tend to be calmer, though that is general experience rather than a crowd forecast.
+    a: Weekend afternoons and public holidays usually bring the most people. Weekday mornings tend to be calmer.
 aiGenerated: true
 draft: false
 ---
@@ -72,7 +72,7 @@ Paths along the promenade are flat and paved, which makes them manageable with a
 
 ## Walking the flowers the way Macao does
 
-Macao treats its flower shows as a family outing and a photo backdrop. Weekend afternoons and public holidays bring the heaviest foot traffic, when Hong Kong and mainland day-trippers add to local families. Weekday mornings are usually far calmer, which is reasoning from the tour-bus rhythm rather than a measured count.
+Macao treats its flower shows as a family outing and a photo backdrop. Weekend afternoons and public holidays bring the heaviest foot traffic, when Hong Kong and mainland day-trippers add to local families. Weekday mornings are usually far calmer.
 
 A few habits worth copying:
 

@@ -54,6 +54,7 @@ faq:
     a: "The Legislative Assembly is next door and runs public tours. City Hall sits across Frame Lake on the trail, and Old Town with the Bush Pilot's Monument is a short drive north."
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A museum on the edge of Frame Lake
@@ -95,7 +96,7 @@ In winter nearly everyone arrives in heavy layers. Ask at the front desk where t
 
 Look out for photography signs. Some cultural material, especially from Indigenous communities, comes with restrictions, and gallery staff will tell you where photos are allowed. Labels often give place names and terms in Indigenous languages alongside English. Read them, since they're part of how the territory describes itself.
 
-School groups come through on weekdays during term. Weekday afternoons often feel calmer than mid-morning as a result, though that's a guess based on school timetables rather than anything measured.
+School groups come through on weekdays during term. Weekday afternoons often feel calmer than mid-morning as a result.
 
 ## Pairing it with nearby stops
 

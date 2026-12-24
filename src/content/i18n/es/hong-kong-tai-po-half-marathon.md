@@ -1,43 +1,45 @@
 ---
 lang: es
 slug: hong-kong-tai-po-half-marathon
-srcHash: '34c4f3b7a200'
+srcHash: '40851d11a93a'
 title: 'Media Maratón de Tai Po: fechas, inscripciones y sede (Hong Kong)'
-description: La Media Maratón de Tai Po es el 27 de diciembre de 2026 en Tai Po, un distrito portuario de los Nuevos Territorios de Hong Kong. Ofrece distancias de 1 km, 3 km, 10 km y media maratón.
-quickAnswer: 'La Media Maratón de Tai Po es el 27 de diciembre de 2026 en Tai Po, un distrito portuario de los Nuevos Territorios de Hong Kong. Hay cuatro distancias: 1 km, 3 km, 10 km y media maratón. Para participar hay que inscribirse en la carrera. La organización publica en su web oficial la sede, los horarios de salida y los enlaces de inscripción. La mayoría de los corredores llega a Tai Po en la línea East Rail del MTR y se baja en la estación de Tai Po Market o en la de Tai Wo.'
+description: La Media Maratón de Tai Po es el 27 de diciembre de 2026, con salida y meta en el Parque Científico de Hong Kong, a orillas del puerto de Tolo. Hay media maratón, 10 km, una carrera infantil de 3 km y una familiar de 1 km.
+quickAnswer: La Media Maratón de Tai Po es el 27 de diciembre de 2026, con salida y meta en el Parque Científico de Hong Kong, a orillas del puerto de Tolo. Hay media maratón, 10 km, una carrera infantil de 3 km y una familiar de 1 km. Todas las categorías están completas, así que, sin plaza, queda ir a animar o prepararse para la próxima. La estación más cercana es University, en la línea East Rail del MTR; desde allí se llega en el autobús 272K o en unos 20 minutos a pie.
 faq:
   - q: ¿Cuándo es la Media Maratón de Tai Po?
-    a: La Media Maratón de Tai Po es el 27 de diciembre de 2026 en Tai Po, en los Nuevos Territorios de Hong Kong. En su web oficial, la organización publica el horario de salida de cada distancia.
+    a: El domingo 27 de diciembre de 2026, en el Parque Científico de Hong Kong. Los horarios de salida provisionales son las 7:30 para la media maratón, las 7:50 para los 10 km, las 8:00 para los 3 km infantiles y las 9:30 para la carrera familiar de 1 km.
   - q: ¿Qué distancias se ofrecen?
-    a: 'Son cuatro: 1 km, 3 km, 10 km y la media maratón (21,1 km). Las de 1 y 3 km son adecuadas para niños, familias y debutantes. Los 10 km y la media maratón están pensados para corredores habituales.'
-  - q: ¿Cómo se llega a Tai Po en transporte público?
-    a: En la línea East Rail del MTR, hasta la estación de Tai Po Market o la de Tai Wo. Desde Admiralty se tarda unos 40 minutos en llegar a Tai Po Market, y desde Kowloon Tong, unos 20. En los tornos se puede pagar con la tarjeta Octopus o con una tarjeta bancaria sin contacto.
+    a: 'Son cuatro. La media maratón (21,1 km) y los 10 km son para nacidos en 2010 o antes. Los 3 km son una carrera infantil, para nacidos entre 2011 y 2018. El kilómetro se corre en pareja: un padre, madre o tutor con un niño nacido entre 2019 y 2022. Las cuatro están completas.'
+  - q: ¿Cómo se llega a la salida en transporte público?
+    a: En la línea East Rail del MTR hasta la estación University y, desde allí, en el autobús 272K hasta el Parque Científico de Hong Kong, o a pie en unos 20 minutos. El parque no tiene estación de MTR propia. En los tornos se puede pagar con la tarjeta Octopus o con una tarjeta bancaria sin contacto.
   - q: ¿Qué tiempo hace en Hong Kong para una carrera a finales de diciembre?
     a: A finales de diciembre Hong Kong está en plena estación seca. Lo habitual es que haga más fresco que el resto del año y que la humedad sea mucho menor. A primera hora, en los Nuevos Territorios puede hacer frío, y muchos corredores esperan la salida con una prenda de abrigo que luego desechan.
   - q: ¿Qué se puede hacer en Tai Po después de la carrera?
-    a: A poca distancia a pie de la estación de Tai Po Market se encuentran el Museo del Ferrocarril de Hong Kong, instalado en el edificio de la antigua estación de 1913; el templo Man Mo, en la calle Fu Shin; el centro de comidas del mercado Tai Po Hui, y el parque Tai Po Waterfront, a orillas del puerto de Tolo.
+    a: La estación de Tai Po Market está una parada al norte de University. A poca distancia a pie de ella se encuentran el Museo del Ferrocarril de Hong Kong, instalado en el edificio de la antigua estación de 1913; el templo Man Mo, en la calle Fu Shin; el centro de comidas del mercado Tai Po Hui, y el parque Tai Po Waterfront, a orillas del puerto de Tolo.
 ---
 
 ## Una carrera a orillas del puerto de Tolo
 
 Tai Po muestra otra cara de Hong Kong. El distrito ocupa el fondo del puerto de Tolo (Tolo Harbour), en los Nuevos Territorios, allí donde la ciudad se disuelve entre colinas bajas, desembocaduras de ríos y largos carriles bici junto al agua. Es una localidad residencial con un antiguo núcleo de mercado, de modo que sus torres guardan más distancia entre sí que las de Kowloon.
 
-Aquí es donde se corre la Media Maratón de Tai Po, el 27 de diciembre de 2026. La prueba ofrece cuatro distancias: 1 km, 3 km, 10 km y la media maratón (21,1 km). Gracias a esta variedad, el pelotón resulta de lo más heterogéneo: desde niños que recorren un solo kilómetro hasta corredores de club que compiten en los 21,1 completos.
+La Media Maratón de Tai Po es el domingo 27 de diciembre de 2026. La salida y la meta están en el Parque Científico de Hong Kong (Hong Kong Science Park), junto al puerto, entre Sha Tin y el centro de Tai Po. Son cuatro carreras, desde un solo kilómetro para padres con niños pequeños hasta los 21,1 de la media maratón.
 
 ## Cuatro distancias en una sola mañana
 
-Con cuatro distancias, el perfil de los participantes cambia por completo. Las pruebas de 1 y 3 km son lo bastante cortas para niños, familiares mayores y debutantes, y sus salidas suelen parecer más una excursión familiar que una competición.
+La edad decide en qué carrera se puede participar. Las dos cortas son para niños, y las dos largas, para nacidos en 2010 o antes.
 
 Para los corredores noveles, los 10 km suponen dar el salto a una distancia mayor. Los habituales, en cambio, los aprovechan como un entrenamiento rápido a ritmo. La prueba reina es la media maratón.
 
-¿Qué distancia le conviene?
+Las cuatro carreras, con los horarios de salida provisionales de la organización:
 
-- **1 km:** niños y familias, o cualquiera que nunca se haya puesto un dorsal
-- **3 km:** corredores ocasionales y caminantes que buscan cruzar una meta sin haber entrenado
-- **10 km:** corredores habituales y quienes se preparan para distancias más largas
-- **Media maratón:** corredores entrenados que buscan una buena marca a final de temporada
+- **Media maratón, 7:30:** nacidos en 2010 o antes, con un límite de tres horas
+- **10 km, 7:50:** nacidos en 2010 o antes, con un límite de 90 minutos
+- **3 km, 8:00:** niños nacidos entre 2011 y 2018, con un límite de 30 minutos
+- **1 km familiar, 9:30:** un padre, madre o tutor con un niño nacido entre 2019 y 2022, con un límite de 10 minutos
 
-El recorrido, la zona de salida y los horarios de cada tanda los fija la organización, que los publica en su web oficial. Esta guía no hace conjeturas sobre el trazado.
+Todas las categorías están completas. Quienes tienen plaza reciben una camiseta, una medalla al terminar y, alrededor de un mes después, un certificado electrónico. En el recinto hay guardarropa, y las instrucciones para recoger la bolsa del corredor llegan por correo electrónico.
+
+Con mal tiempo, la prueba se cancela. Ocurre si se iza la señal de tifón n.º 8 o una superior en cualquier momento desde las 8:00 del día anterior, o si hay aviso rojo o negro de lluvias después de las 4:00 de la madrugada de la carrera.
 
 ## El clima para correr a finales de diciembre
 
@@ -47,18 +49,19 @@ Son condiciones ideales para las carreras de fondo. Quienes solo conocen Hong Ko
 
 La fecha encaja además con el calendario de carreras local. La gran prueba de asfalto de Hong Kong, la Standard Chartered Hong Kong Marathon, suele disputarse en los primeros meses del año, así que una media maratón en diciembre es la puesta a punto natural para quienes la tienen como objetivo.
 
-## Cómo llegar a Tai Po el día de la carrera
+## Cómo llegar a la salida el día de la carrera
 
-La forma más sencilla de llegar es el MTR. Tai Po está en la **línea East Rail**, que sale de Admiralty, en la isla de Hong Kong, y avanza hacia el norte por Hung Hom, Kowloon Tong y Sha Tin hasta la frontera, en Lo Wu y Lok Ma Chau.
+El MTR cubre casi todo el trayecto. La **línea East Rail** sale de Admiralty, en la isla de Hong Kong, y avanza hacia el norte por Hung Hom, Kowloon Tong y Sha Tin. Hay que bajarse en **University**, la parada anterior a Tai Po Market.
 
-Dos estaciones dan servicio a la localidad:
+Desde la estación University:
 
-- **Estación de Tai Po Market:** el principal nudo de transporte, con una terminal de autobuses al lado
-- **Estación de Tai Wo:** una parada más al norte, más cerca de las urbanizaciones septentrionales
+- **Autobús 272K:** va de la estación al Parque Científico de Hong Kong
+- **A pie:** unos 20 minutos
+- **Taxi:** un trayecto corto desde University o Sha Tin, práctico para la salida temprana de la media maratón
 
-El trayecto de Admiralty a Tai Po Market dura unos 40 minutos; desde Kowloon Tong, unos 20. Como en Tai Po hay pocos hoteles, los visitantes suelen alojarse en Kowloon o en Sha Tin y subir en tren en lugar de pernoctar allí.
+No hay que seguir hasta Tai Po Market por costumbre: el centro de Tai Po queda una parada más allá de la carrera. Como en Tai Po hay pocos hoteles, los visitantes suelen alojarse en Kowloon o en Sha Tin y subir desde allí.
 
-La zona de salida la determina la organización. Las mañanas de carrera muchos participantes viajan a la vez, por lo que los trenes en dirección a Tai Po suelen llenarse de gente que ya lleva la ropa de correr puesta.
+Las mañanas de carrera muchos participantes viajan a la vez, por lo que los trenes en dirección a Tai Po suelen llenarse de gente que ya lleva la ropa de correr puesta.
 
 ## Costumbres de carrera en Hong Kong
 
@@ -76,7 +79,7 @@ En chino, el topónimo se escribe 大埔 y en cantonés se pronuncia aproximadam
 
 ## Después de la meta: el Tai Po antiguo
 
-La historia del distrito se concentra en las calles que rodean la estación de Tai Po Market. Recorrerlas a pie es una forma cómoda de soltar las piernas cansadas.
+La historia del distrito se concentra en las calles que rodean la estación de Tai Po Market, una parada al norte de University. Recorrerlas a pie es una forma cómoda de soltar las piernas cansadas.
 
 - **Museo del Ferrocarril de Hong Kong (Hong Kong Railway Museum):** ocupa el edificio de 1913 de la antigua estación de Tai Po Market, con tejado de estilo chino y vagones antiguos sobre las vías del exterior
 - **Templo Man Mo, en la calle Fu Shin (Fu Shin Street):** un templo de finales del siglo XIX situado al fondo de una estrecha calle de mercado, flanqueada por tiendas de productos secos, fruta y hierbas medicinales
@@ -87,7 +90,7 @@ Los horarios del museo y del parque varían, y los vigentes figuran en sus pági
 
 ## Una jornada por los Nuevos Territorios
 
-Tai Po sirve de base para explorar el resto del nordeste. A poca distancia en autobús hacia el oeste se encuentran los árboles de los deseos de Lam Tsuen (Lam Tsuen Wishing Trees), en cuyas ramas la gente lanza ofrendas de papel durante el Año Nuevo Lunar.
+Tai Po sirve de base para explorar el resto del nordeste. A poca distancia en autobús hacia el oeste se encuentran los árboles de los deseos de Lam Tsuen (Lam Tsuen Wishing Trees). En el Año Nuevo Lunar, para no dañar los de verdad, la gente cuelga sus deseos de papel en unos paneles o los lanza a un árbol artificial.
 
 Hacia el este, un carril bici bordea la costa en dirección a Tai Mei Tuk y al embalse de Plover Cove (Plover Cove Reservoir). Las tiendas de alquiler de bicicletas se agrupan cerca de la estación de Tai Wo y en Tai Mei Tuk. Al día siguiente de la carrera, muchos corredores recorren un circuito llano y tranquilo para desentumecer las piernas.
 

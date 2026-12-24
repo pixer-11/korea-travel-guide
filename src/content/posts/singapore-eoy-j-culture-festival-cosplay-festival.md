@@ -38,10 +38,12 @@ faq:
     a: The Fountain of Wealth sits inside Suntec City. Marina Square and Raffles City are connected underground, and Esplanade – Theatres on the Bay and the Marina Bay waterfront are a short walk away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
 eventOrganizer:
   name: Events of the Year Pte Ltd
   url: https://www.theeoy.com
+eventOffers:
+  url: https://theeoy.carrd.co/
 ---
 
 Christmas morning in Singapore, and the Circle Line carriage has a few passengers carrying wig boxes and foam swords. That's what the EOY J-Culture Festival does to the end of the year. Over two days, Suntec Singapore Convention and Exhibition Centre fills up with anime, cosplay and the arts that grow around them.

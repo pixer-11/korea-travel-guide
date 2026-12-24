@@ -1,12 +1,12 @@
 ---
 title: 'Toronto Raptors NBA Games (Scotiabank Arena): Dates, Tickets & Venue (Toronto)'
-description: Toronto Raptors NBA Games (Scotiabank Arena) take place through the winter 2026-27 season at the arena on Bay Street in downtown Toronto, steps from Union Station.
+description: Toronto Raptors NBA Games (Scotiabank Arena) run from October 21, 2026 to April 7, 2027 at the arena on Bay Street in downtown Toronto, steps from Union Station.
 country: Canada
 region: Toronto
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2026-11-25'
-eventEndDate: '2027-02-17'
+eventStartDate: '2026-10-21'
+eventEndDate: '2027-04-07'
 eventRecurring: true
 eventVenue: Scotiabank Arena
 eventOrganizer:
@@ -25,12 +25,12 @@ gallery: []
 tags:
   - toronto
   - event
-quickAnswer: Toronto Raptors NBA Games (Scotiabank Arena) take place through the winter 2026-27 season at the arena on Bay Street in downtown Toronto, steps from Union Station. The Raptors publish the home schedule and ticket links on the team's official site. Most fans arrive by TTC Line 1 or GO Transit and walk in underground via the PATH.
+quickAnswer: Toronto Raptors NBA Games (Scotiabank Arena) run from October 21, 2026 to April 7, 2027 at the arena on Bay Street in downtown Toronto, steps from Union Station. The Raptors publish the home schedule and ticket links on the team's official site. Most fans arrive by TTC Line 1 or GO Transit and walk in underground via the PATH.
 faq:
   - q: Where are Raptors home games played?
     a: At Scotiabank Arena on Bay Street in downtown Toronto. The arena is connected to Union Station and the PATH underground walkway.
   - q: When is the 2026-27 Raptors season?
-    a: Home games run through the winter 2026-27 NBA regular season, which spans autumn into spring. The team's official site carries the full home schedule and ticket links.
+    a: Home games run from October 21, 2026, against the Chicago Bulls, to April 7, 2027, against the Brooklyn Nets. January has the most, with 12. The team's official site carries the full home schedule and ticket links.
   - q: What is the easiest way to get to Scotiabank Arena?
     a: Take TTC Line 1 or any GO Transit train to Union Station, then walk south through the indoor connection. From Pearson Airport, the UP Express runs straight to Union.
   - q: How long does an NBA game last?
@@ -39,6 +39,10 @@ faq:
     a: Maple Leaf Square is right outside, with bars and restaurants. The CN Tower, Ripley's Aquarium of Canada and the Hockey Hall of Fame are all a short walk away.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.nba.com/raptors/schedule
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Inside the Raptors' home bowl
@@ -49,9 +53,17 @@ The arena is shared with the NHL's Maple Leafs, so the floor converts between ic
 
 ## Dates and tickets for 2026-27
 
-The NBA regular season runs from autumn into spring. The Raptors' home games are spread across that stretch, mostly on weekday and weekend evenings. The team publishes the full home schedule and ticket links on its official site, which is also where seating maps and arena policies live.
+The home season opens on October 21, 2026 against the Chicago Bulls and closes on April 7, 2027 against the Brooklyn Nets. Most games are in the evening, on weekdays as well as weekends. The team's official site has the full list with tip-off times and ticket links, along with seating maps and arena policies.
 
-Prices vary by opponent, night and seat, and no figure appears here. Marquee opponents and weekend dates typically draw the fullest houses. Midweek games against less fashionable teams tend to have the widest choice of seats.
+January is the busiest month, with 12 home games:
+
+- **January 1 and 3:** the LA Clippers, then the Los Angeles Lakers
+- **January 7–15:** six in a row, against Minnesota (7), Utah (8), Philadelphia (10), Detroit (12), Phoenix (13) and Miami (15)
+- **January 19–31:** Chicago (19), Dallas (27), Cleveland (29) and Boston (31)
+
+February has four: Milwaukee on the 6th, Charlotte on the 7th, Cleveland on the 12th and Atlanta on the 26th.
+
+Prices vary by opponent, night and seat. Marquee opponents and weekend dates typically draw the fullest houses. Midweek games against less fashionable teams tend to have the widest choice of seats.
 
 ## Getting to Bay Street
 

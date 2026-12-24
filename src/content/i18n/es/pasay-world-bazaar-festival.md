@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-world-bazaar-festival
-srcHash: '645cbf14db90'
+srcHash: '6884015496d0'
 title: 'World Bazaar Festival: fechas, entradas y recinto (Pasay)'
 description: Las fechas del World Bazaar Festival 2026 son del 11 al 20 de diciembre, en el World Trade Center Metro Manila de Pasay. El recinto está en el extremo de la avenida Gil Puyat que da a la bahía, cerca de SM Mall of Asia.
 quickAnswer: Las fechas del World Bazaar Festival 2026 son del 11 al 20 de diciembre, en el World Trade Center Metro Manila de Pasay. El recinto está en el extremo de la avenida Gil Puyat que da a la bahía, cerca de SM Mall of Asia. Se presenta como el mayor bazar benéfico navideño anual del país, con más de 600 expositores y espectáculos de temporada. Los organizadores publican la información sobre entradas y acceso en sus canales oficiales.
@@ -44,7 +44,7 @@ Así suelen repartirse los diez días:
 - **Entre semana (14–17 dic.):** los oficinistas acuden al salir del trabajo, y en torno al día 15 llegan quienes acaban de cobrar
 - **Último fin de semana (18–20 dic.):** es el momento de los regalos de última hora, y el sábado y el domingo abundan las familias
 
-En las ferias navideñas de Manila, los días laborables suelen permitir moverse con más holgura que los fines de semana. Se trata de una observación general sobre este tipo de ferias, no de datos de afluencia de esta en concreto.
+En las ferias navideñas de Manila, los días laborables suelen permitir moverse con más holgura que los fines de semana.
 
 ## El World Trade Center Metro Manila
 

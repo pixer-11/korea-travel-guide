@@ -23,6 +23,13 @@ const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const isIso = (s) => ISO.test(String(s ?? '')) && !Number.isNaN(Date.parse(`${s}T00:00:00Z`));
 const fold = (s) => String(s ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
+// Any script: `fold` empties "東京ドーム", so a guide without a hall never got it.
+// Accents come off Latin letters only: カーデン and ガーデン are two words.
+const foldAny = (s) => String(s ?? '').normalize('NFKD').replace(/(?<=\p{Script=Latin})\p{M}+/gu, '').normalize('NFKC')
+  .toLowerCase().replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ').trim();
+/** Two spellings of one hall. */
+export const sameVenue = (a, b) => foldAny(a) === foldAny(b);
+
 export function verifyPrompt(item, country) {
   const claim = {
     name: item.name, city: item.city, country,
@@ -96,7 +103,7 @@ export function applyVerdict(item, verdict, country) {
     out.startDate = start; out.endDate = end; out.date = humanDate(start, end);
   }
   const venue = typeof verdict.venue === 'string' ? verdict.venue.trim() : '';
-  if (venue && fold(venue) !== fold(out.venue)) { changed.push(`venue "${out.venue || '—'}" → "${venue}"`); out.venue = venue; }
+  if (venue && !sameVenue(venue, out.venue)) { changed.push(`venue "${out.venue || '—'}" → "${venue}"`); out.venue = venue; }
   // The search's own summary carried the wrong dates in every case above; once
   // anything changed, the source's summary replaces it.
   if (changed.length && typeof verdict.summary === 'string' && verdict.summary.trim().length > 20) out.summary = verdict.summary.trim();

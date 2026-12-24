@@ -15,10 +15,10 @@ eventFactsAsked: true
 tags:
   - manila
   - event
-quickAnswer: The Metro Manila Film Festival 2026, the 52nd edition, opens on December 25, 2026 in cinemas across Manila and runs into early January 2027, with only Filipino films on screen. Tickets are sold per screening at cinema box offices and through the mall cinema chains' own booking channels, and the Parade of Stars rolls through San Juan and Mandaluyong on December 18, 2026.
+quickAnswer: The Metro Manila Film Festival 2026, the 52nd edition, opens on December 25, 2026 in cinemas across Manila and runs into early January 2027, with only Filipino films on screen. Tickets are sold per screening at cinema box offices and through the mall cinema chains' own booking channels, and the date of the Parade of Stars through Mandaluyong and San Juan is December 19, 2026.
 faq:
   - q: When is the Metro Manila Film Festival 2026?
-    a: It opens on December 25, 2026 and runs into early January 2027. The Parade of Stars takes place on December 18, 2026.
+    a: It opens on December 25, 2026 and runs into early January 2027. The date of the Parade of Stars is December 19, 2026.
   - q: Where is the 2026 Parade of Stars held?
     a: This year it goes through San Juan and Mandaluyong, two neighbouring cities in eastern Metro Manila. Each official entry rides on its own float.
   - q: Where do you buy MMFF tickets?
@@ -37,7 +37,8 @@ heroImage:
   focus:
     x: 32
     'y': 30
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Christmas Day, Filipino films only
@@ -46,9 +47,9 @@ On December 25, Manila's cinema schedules change overnight. For the length of th
 
 The 2026 edition is the 52nd. It begins on Christmas Day and runs into early January 2027. The Metro Manila Development Authority (MMDA) runs the festival, which dates back to the mid-1970s. Releases are usually a mix of family comedies, horror, drama and the odd prestige period film, and the box-office race between them makes the news every day of the festival.
 
-## Parade of Stars: December 18
+## Parade of Stars: December 19
 
-The festival starts a week before opening day, out on the street. The Parade of Stars takes place on December 18, 2026, and this year its route runs through San Juan and Mandaluyong. Each official entry gets a float decorated around its film, carrying the cast past crowds along the roadside.
+The festivities start six days before opening day, out on the street. The date of the Parade of Stars is December 19, 2026. Its 11.2-kilometre route runs from San Francisco Street in Mandaluyong to the Pinaglabanan Memorial Shrine in San Juan. Each official entry gets a float decorated around its film, carrying the cast past crowds along the roadside.
 
 - **Where:** San Juan and Mandaluyong, two neighbouring cities on the east side of Metro Manila
 - **What to expect:** themed floats, actors waving from the decks, and road closures along the route

@@ -40,7 +40,7 @@ faq:
     a: Yes. The food areas are one of the main draws, with Italian regional producers and international exhibitors serving hot dishes and selling products to take home. Shared seating near the food areas is busiest around midday.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-02'
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Nine days, one very long glass roof
@@ -85,7 +85,7 @@ The calendar makes this fair unusual. December 7 is the feast of **Sant'Ambrogio
 
 That turns the first stretch of the fair into a four-day holiday for most of Milan. Families, out-of-town visitors and coach groups all arrive on the same days. The second weekend, December 12–13, sees the last-minute Christmas crowd.
 
-Wednesday to Friday, December 9–11, are ordinary working days with no holiday attached. Visitors who can pick their day usually find more room in the aisles midweek. That's reasoning from the calendar, not a measured count.
+Wednesday to Friday, December 9–11, are ordinary working days with no holiday attached. Visitors who can pick their day usually find more room in the aisles midweek.
 
 ## Working the halls without losing the day
 

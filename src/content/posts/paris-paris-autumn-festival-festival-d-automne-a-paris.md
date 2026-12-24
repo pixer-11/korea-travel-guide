@@ -1,12 +1,12 @@
 ---
 title: 'Paris Autumn Festival (Festival d''Automne à Paris): Dates, Tickets & Venue (Paris)'
-description: The Paris Autumn Festival (Festival d'Automne à Paris) runs from September to December 2026 at many venues across Paris and its suburbs, with roughly 50 avant-garde productions in theatre, dance, music and visual art.
+description: The 2026 dates of the Paris Autumn Festival (Festival d'Automne à Paris) are September 11 to December 19, with 75 projects in theatre, dance, music and visual art at nearly 60 venues across Paris and its suburbs.
 country: France
 region: Paris
 category: event
 pubDate: '2026-11-02'
-eventStartDate: '2026-09-01'
-eventEndDate: '2026-12-31'
+eventStartDate: '2026-09-11'
+eventEndDate: '2026-12-19'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
@@ -21,10 +21,10 @@ gallery: []
 tags:
   - paris
   - event
-quickAnswer: 'The Paris Autumn Festival (Festival d''Automne à Paris) runs from September to December 2026 at many venues across Paris and its suburbs, with roughly 50 avant-garde productions in theatre, dance, music and visual art. There is no single festival site: each show has its own venue and ticket, and the organiser publishes the dates, venues and ticket links on its official site, festival-automne.com.'
+quickAnswer: 'The 2026 dates of the Paris Autumn Festival (Festival d''Automne à Paris) are September 11 to December 19, with 75 projects in theatre, dance, music and visual art at nearly 60 venues across Paris and its suburbs. There is no single festival site: each show has its own venue and ticket, and the organiser publishes the dates, venues and ticket links on its official site, festival-automne.com.'
 faq:
   - q: When is the Paris Autumn Festival 2026?
-    a: The 2026 Festival d'Automne à Paris runs from September to December 2026. Productions are spread over the whole season, and each show has its own dates, so the timing depends on which works you choose.
+    a: 'The dates are September 11 to December 19, 2026. Productions are spread over the whole season, and each show has its own dates, so the timing depends on which works you choose. One exhibition has later dates: Lubaina Himid''s "A Fashionable Marriage" at the Musée d''Art Moderne, October 16, 2026 to January 10, 2027.'
   - q: Where does the festival take place?
     a: There is no single festival site. Shows are staged at partner venues across Paris and the Île-de-France suburbs. In past editions these have included the Théâtre de la Ville and Théâtre du Châtelet (Châtelet station), MC93 in Bobigny (Metro Line 5) and Nanterre-Amandiers (RER A, Nanterre-Préfecture).
   - q: How do tickets work?
@@ -32,21 +32,20 @@ faq:
   - q: Do I need to speak French?
     a: Not always. Some works are dance, music or visual pieces with little or no spoken text. Theatre productions in other languages are often surtitled in French only, and the programme note for each show lists the language.
   - q: What kind of shows are on the programme?
-    a: Around 50 avant-garde productions in theatre, dance, music, visual art and film, many of them new commissions or French premieres. The festival often builds part of its season around a Portrait, a series of works by one artist.
+    a: 75 projects in theatre, dance, music, visual art and film, many of them new commissions or French premieres. Part of the season is built around Portraits, each a series of works by one artist or company. The 2026 Portraits are Back to Back Theatre, Bouchra Ouizguen and Cassandra Miller.
 aiGenerated: true
-draft: true
 eventOrganizer:
   name: Festival d'Automne à Paris
   url: https://www.festival-automne.com
-heldReason: past-event
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## A season instead of a weekend
 
-This festival has no main stage. It runs for four months, scattered across the city's theatres, concert halls and suburban arts centres. One week you might see a choreographer's premiere near the Seine. The next might bring a five-hour piece of experimental theatre at the far end of a metro line.
+This festival has no main stage. It lasts more than three months, scattered across the city's theatres, concert halls and suburban arts centres. One week you might see a choreographer's premiere near the Seine. The next might bring a five-hour piece of experimental theatre at the far end of a metro line.
 
-The 2026 edition runs from September to December. It brings around 50 productions and draws roughly 150,000 attendees over the season. The festival was founded in 1972 and still sticks to its original idea: commission and present new, demanding work, often from artists who have never been staged in France before.
+The dates of the 2026 edition, the 55th, are September 11 to December 19. Its programme has 75 projects and 450 performances by artists from 40 countries. One exhibition has later dates: Lubaina Himid's *A Fashionable Marriage* at the Musée d'Art Moderne, from October 16 to January 10, 2027. The festival was founded in 1972 and still sticks to its original idea: commission and present new, demanding work, often from artists who have never been staged in France before.
 
 ## What "avant-garde" means on this programme
 
@@ -61,7 +60,7 @@ Several shows a year are long or unusual in form, and some are performed in lang
 
 ## The Portrait: the festival's signature thread
 
-The festival often builds part of its season around a **Portrait**: several works by one artist, spread over the autumn. Following a Portrait means seeing an artist's early pieces beside new ones, often in different venues across the city. If you only have a few nights in Paris, one Portrait show is a good way to see what the festival stands for.
+The festival often builds part of its season around a **Portrait**: several works by one artist, spread over the autumn. The 2026 edition has three Portraits: the Australian company Back to Back Theatre, the Moroccan choreographer Bouchra Ouizguen and the Canadian composer Cassandra Miller. Following a Portrait means seeing an artist's early pieces beside new ones, often in different venues across the city. If you only have a few nights in Paris, one Portrait show is a good way to see what the festival stands for.
 
 Portrait artists come from every discipline: choreographers, theatre directors, composers. Regulars sometimes plan their whole autumn around one, and these shows are where the festival's international reputation was made.
 

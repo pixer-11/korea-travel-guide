@@ -39,7 +39,7 @@ faq:
     a: SM Mall of Asia and its Manila Bay promenade are a few minutes away. The Cultural Center of the Philippines complex is just to the north, with Malate, Rizal Park and Intramuros further up Roxas Boulevard.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Six hundred stalls under one roof
@@ -68,7 +68,7 @@ How the ten days usually play out:
 - **Midweek (Dec 14–17):** office workers come after their shifts, and payday shoppers come around the 15th
 - **Closing weekend (Dec 18–20):** last-minute gift buying, and families coming on Saturday and Sunday
 
-Weekdays are usually easier to move around in than weekends at Manila holiday fairs. That is general reasoning about how these fairs work, not crowd data for this one.
+Weekdays are usually easier to move around in than weekends at Manila holiday fairs.
 
 ## The World Trade Center Metro Manila
 

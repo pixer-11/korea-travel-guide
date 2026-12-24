@@ -55,6 +55,7 @@ faq:
     a: "Atkinson Clock Tower and the Signal Hill Observatory Platform are close by. Jesselton Point, where boats leave for Tunku Abdul Rahman Park, is a short walk away, so the market fits well before an island trip."
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A street that changes shape three times a week
@@ -77,7 +78,7 @@ If you are only in town midweek, you haven't missed a hidden trick. There is sim
 
 Sunday is an early-riser's market, and the 5am start is real. Vendors set up in the half-dark. The first people browsing are shoppers with baskets, buying greens, fruit and plants for the week before the sun gets hot.
 
-Getting there early is simple reasoning, not a secret. Kota Kinabalu is close to the equator, so by late morning the heat is heavy. Tour groups and late breakfasters also build up as the hours pass. Aim for the first few hours, eat breakfast from the stalls, and you can be finished before the heat sets in.
+Get there early. Kota Kinabalu is close to the equator, so by late morning the heat is heavy. Tour groups and late breakfasters also build up as the hours pass. Aim for the first few hours, eat breakfast from the stalls, and you can be finished before the heat sets in.
 
 Things to look out for on a Sunday:
 

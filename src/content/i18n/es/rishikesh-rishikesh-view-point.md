@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rishikesh-rishikesh-view-point
-srcHash: '8d42740efa97'
+srcHash: 'd27741dc741a'
 title: 'Rishikesh View Point: guía de viaje'
 description: En la carretera de la cascada de Neergarh, cerca de Kyarki, se encuentra Rishikesh View Point, un pequeño mirador junto al camino. Ocupa las colinas que dominan la zona de Laxman Jhula y Tapovan, en Rishikesh.
 quickAnswer: Rishikesh View Point es un pequeño mirador situado al borde de la carretera de la cascada de Neergarh (Neergarh Waterfall Road), cerca de Kyarki, en las colinas que se alzan sobre la zona de Laxman Jhula y Tapovan, en Rishikesh. Conviene combinarlo con la cascada de Neer Garh, que queda en la misma carretera, y reservar entre 20 y 45 minutos para el mirador. Las vistas más despejadas suelen darse de octubre a marzo. Al tratarse de un lugar al aire libre y poco concurrido, es recomendable informarse del estado de la carretera antes de subir, sobre todo durante el monzón.
@@ -44,7 +44,7 @@ La estación del año importa más que la hora. De octubre a marzo el aire suele
 
 Entre julio y septiembre, el monzón tiñe de verde las laderas y hace crecer las cascadas de abajo. También provoca desprendimientos y vuelve resbaladizo el firme de las carreteras de montaña de Uttarakhand. Durante esos meses, infórmese en Rishikesh del estado de la carretera antes de subir.
 
-A primera y a última hora del día la luz es más suave. Esto obedece a la posición del sol y no garantiza que haya menos gente. Como no se publica ningún horario, considérelo un lugar al aire libre y pregunte en la zona si piensa llegar cerca del anochecer.
+A primera y a última hora del día la luz es más suave. Como no se publica ningún horario, considérelo un lugar al aire libre y pregunte en la zona si piensa llegar cerca del anochecer.
 
 ## Una excursión de media jornada
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: macau-we-love-live-countdown-concert-show-lo-keung-to-ian-chan-macau
-srcHash: '01f18afb5e0b'
+srcHash: '7f8308e5512b'
 title: 'WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) en Macao: fechas, entradas y recinto'
 description: Las fechas del WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) en Macao son el 31 de diciembre de 2026 y el 1 de enero de 2027. El recinto es el Studio City Event Centre, en Cotai (Macao).
 quickAnswer: Las fechas del WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) en Macao son el 31 de diciembre de 2026 y el 1 de enero de 2027. El recinto es el Studio City Event Centre, en Cotai (Macao). Show Lo y Keung To encabezan el cartel, que completan Ian Chan, ROVER y Jacky Fan. Las entradas y el programa del evento están publicados en studiocity-macau.com.
 faq:
   - q: ¿Cuándo y dónde es el WE LOVE LIVE Countdown Concert en Macao?
-    a: Las fechas son el 31 de diciembre de 2026 y el 1 de enero de 2027. Ambas noches tienen como escenario el Studio City Event Centre Macau, situado dentro del complejo Studio City, en el Cotai Strip.
+    a: El concierto de la cuenta atrás es el 31 de diciembre de 2026 a las 21:30, y el de Año Nuevo, el 1 de enero de 2027 a las 19:00. Los dos son en el Studio City Event Centre Macau, dentro del complejo Studio City, en el Cotai Strip, y duran unas dos horas y media.
   - q: ¿Quién actúa en el concierto?
     a: Show Lo y Keung To son las grandes figuras del cartel, junto a Ian Chan, ROVER y Jacky Fan. El orden de las actuaciones forma parte de la información del evento publicada en studiocity-macau.com.
   - q: ¿Dónde se venden las entradas?
@@ -20,7 +20,7 @@ faq:
 
 Dos noches, un único recinto cubierto y un cartel que une el pop de Taipéi con el de Hong Kong. El WE LOVE LIVE Countdown Concert reúne sobre el mismo escenario al taiwanés Show Lo, presentado desde hace años como el rey del baile de Asia, y a Keung To e Ian Chan, dos de los rostros más conocidos de MIRROR, la popular banda masculina de Hong Kong. Completan el cartel ROVER y Jacky Fan.
 
-Las fechas son el 31 de diciembre de 2026 y el 1 de enero de 2027. Ambas noches tienen como escenario el Studio City Event Centre Macau, situado dentro del complejo Studio City, en el Cotai Strip.
+El concierto de la cuenta atrás empieza a las 21:30 del 31 de diciembre de 2026, y el de Año Nuevo, a las 19:00 del 1 de enero de 2027. Cada uno dura unas dos horas y media. Ambas noches tienen como escenario el Studio City Event Centre Macau, situado dentro del complejo Studio City, en el Cotai Strip.
 
 ## Quién forma parte del cartel
 

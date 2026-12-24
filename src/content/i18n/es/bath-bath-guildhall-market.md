@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bath-bath-guildhall-market
-srcHash: 'd9293aa2b306'
+srcHash: '76be3e611c30'
 title: 'Bath Guildhall Market: guía de viaje (4.4★)'
 description: 'En pleno centro de Bath, sobre High Street y a unos pasos de la abadía y del puente Pulteney, el Bath Guildhall Market es un mercado cubierto de piedra de Bath con puestos de charcutería, dulces, libros y artículos para mascotas, además de un café. Valoración de 4.4★ (1,317 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Bath, sobre High Street y a unos pasos de la abadía y del puente Pulteney, se encuentra el Bath Guildhall Market. Este mercado cubierto de piedra de Bath reúne puestos de charcutería, dulces, libros y artículos para mascotas, además de un café. Actualmente abre de lunes a sábado, de 9am–5pm, y cierra los domingos. La visita lleva entre 30–45 minutos, o algo más si decide sentarse en el café.
@@ -58,7 +58,7 @@ Aquí se viene a disfrutar con calma, no a tachar visitas de una lista. Algunas 
 - **No deje propina en los mostradores.** Lo habitual es simplemente comprar. En el café, dejar unas monedas es un detalle amable, pero nadie lo espera.
 - **Deje libres los pasillos.** Son estrechos, de modo que para mirar con calma es mejor entrar en el espacio del puesto que detenerse en mitad del paso con la bolsa.
 
-Elegir el momento es más cuestión de sentido común que de cálculo. A partir de media mañana Bath se llena de excursionistas, por lo que llegar poco después de la apertura de las 9am suele garantizar pasillos más tranquilos. Los sábados el centro atrae a numerosos compradores, así que los días laborables resultan más cómodos.
+A partir de media mañana Bath se llena de excursionistas, por lo que llegar poco después de la apertura de las 9am suele garantizar pasillos más tranquilos. Los sábados el centro atrae a numerosos compradores, así que los días laborables resultan más cómodos.
 
 ## Organizar la visita según el horario
 

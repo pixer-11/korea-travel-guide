@@ -98,5 +98,16 @@ export function isMonthOnlyEvent(start, end, body) {
   return !namesFirstOfMonth(String(body ?? ''), s);
 }
 
+// "Shown as a month" is not "only the month is known": a fair held from December 1
+// to 31 fills the month too, and its text says so. A placeholder is stored as the 1st
+// alone or as whole months, and never names the 1st: "four nights ending January 4",
+// stored as January 1-4, knows its days (review, 2026-12-24).
+export function isMonthPlaceholder(start, end, text) {
+  const s = new Date(start ?? NaN), e = new Date(end || start || NaN);
+  if (Number.isNaN(s.getTime()) || s.getUTCDate() !== 1) return false;
+  const firstAlone = !(e > s), wholeMonths = new Date(e.getTime() + 86_400_000).getUTCDate() === 1;
+  return (firstAlone || wholeMonths) && !namesFirstOfMonth(String(text ?? ''), s);
+}
+
 /** The same question of a post, English body and all. @param {any} p */
 export const monthOnly = (p) => isMonthOnlyEvent(p?.data?.eventStartDate, p?.data?.eventEndDate, p?.body);

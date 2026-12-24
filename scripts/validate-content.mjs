@@ -35,6 +35,7 @@ import { upcomingPastTense } from './lib/invented-outcomes.mjs';
 import { weekdayMismatches } from './lib/weekday-date.mjs';
 import { ratingClaimProblems } from './lib/prose-rating-sync.mjs';
 import { hasBodyDisclosure } from './lib/body-disclosure.mjs';
+import { isWrongEve } from './lib/new-years-eve.mjs';
 import { spellingTwins } from './lib/region-spelling.mjs';
 import { rotationDays, ROTATION_WARN_DAYS } from './lib/refresh-order.mjs';
 import { SHARES as PLACES_SHARES } from './lib/places-budget.mjs';
@@ -690,6 +691,14 @@ export function translationDisclosureProblems(files) {
   return issues;
 }
 
+/** 31 December written as the last night of the lunar year (除夕, 섣달그믐): see
+ *  lib/new-years-eve. `englishOf`: slug → the English file, or '' when there is none. */
+export function translationEveProblems(files, englishOf) {
+  return files
+    .filter(({ f, raw }) => isWrongEve(raw, f.split('/')[1], englishOf(f.split('/').pop())))
+    .map(({ f }) => `LUNAR-EVE: ${f} — 除夕/섣달그믐 is the lunar eve, and the English guide means 31 December (跨年夜, 12월 31일)`);
+}
+
 /**
  * Cross-checks the posts against the vision audit's verdict store.
  *
@@ -750,8 +759,10 @@ async function main() {
   // invisible here until the day a patrol released it and made it a live
   // duplicate. Kept aside now, read from the same pass, no extra I/O.
   const drafts = [];
+  const english = new Map();
   for (const f of files) {
     const raw = await readFile(join(DIR, f), 'utf8');
+    english.set(f, raw);
     const p = parsePost(f, raw);
     if (p) { posts.push(p); continue; }
     let fm = null;
@@ -779,7 +790,7 @@ async function main() {
   for (const p of posts) issues.push(...postProblems(p, { verdicts, endedGraceDays }));
   issues.push(...stubBodyProblems(posts));
 
-  // Translations: one rule only (see translationDisclosureProblems above).
+  // Translations: two rules only (see translationDisclosureProblems above).
   let i18nChecked = 0;
   {
     const files = [];
@@ -790,14 +801,15 @@ async function main() {
       // Read a language directory concurrently — 1,511 sequential awaits per
       // language (6,044 total) is what pushed a 5s run to 8s; reading each
       // directory's files in parallel is what brought it back down.
-      const read = await Promise.all(names.map(async (name) => ({
-        f: `i18n/${lang}/${name}`,
-        body: bodyAfterFrontmatter(await readFile(join(dir, name), 'utf8')),
-      })));
+      const read = await Promise.all(names.map(async (name) => {
+        const raw = await readFile(join(dir, name), 'utf8');
+        return { f: `i18n/${lang}/${name}`, raw, body: bodyAfterFrontmatter(raw) };
+      }));
       files.push(...read);
     }
     i18nChecked = files.length;
     issues.push(...translationDisclosureProblems(files));
+    issues.push(...translationEveProblems(files, (name) => english.get(name) ?? ''));
   }
 
   // Two posts about the same event on the same date in the same city = duplicate

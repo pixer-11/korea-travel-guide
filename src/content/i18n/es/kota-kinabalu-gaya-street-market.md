@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kota-kinabalu-gaya-street-market
-srcHash: 'b65378ce9d33'
+srcHash: '6d90c0709375'
 title: 'Mercado de Gaya Street: guía de viaje de Kota Kinabalu (4,4★)'
 description: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, solo tres días: viernes y sábado por la tarde-noche, de 17:00 a 24:00, y domingo de 5:00 a 12:45. 4,4★ (8.991 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, solo tres días: viernes y sábado por la tarde-noche, de 17:00 a 24:00, y domingo de 5:00 a 12:45. Para vivir el mercado dominical clásico de productos frescos, plantas, artesanía y desayunos callejeros, conviene llegar poco después del amanecer, antes del calor y de las multitudes más densas. De lunes a jueves no hay mercado en absoluto.'
@@ -38,7 +38,7 @@ Si solo estás en la ciudad entre semana, no te has perdido ningún truco oculto
 
 El domingo es un mercado para madrugadores, y el inicio a las 5:00 va en serio. Los vendedores montan sus puestos todavía a media luz. Los primeros en curiosear son compradores con cestas, que buscan verduras, fruta y plantas para la semana antes de que apriete el sol.
 
-Llegar temprano no responde a ningún secreto, sino a pura lógica: Kota Kinabalu está muy cerca del ecuador, y a media mañana el calor ya pesa de verdad. Además, a medida que avanzan las horas se suman los grupos turísticos y quienes desayunan tarde. Si acudes en las primeras horas y desayunas en los puestos, puedes terminar tu visita antes de que arrecie el calor.
+Conviene llegar temprano: Kota Kinabalu está muy cerca del ecuador, y a media mañana el calor ya pesa de verdad. Además, a medida que avanzan las horas se suman los grupos turísticos y quienes desayunan tarde. Si acudes en las primeras horas y desayunas en los puestos, puedes terminar tu visita antes de que arrecie el calor.
 
 Algunas cosas que conviene buscar un domingo:
 

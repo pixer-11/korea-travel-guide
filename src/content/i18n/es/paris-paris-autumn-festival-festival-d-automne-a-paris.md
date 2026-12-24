@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: paris-paris-autumn-festival-festival-d-automne-a-paris
-srcHash: '0596eea45f69'
+srcHash: 'c4a9bd6eb225'
 title: 'Festival de Otoño de París (Festival d''Automne à Paris): fechas, entradas y sedes (París)'
-description: De septiembre a diciembre de 2026, el Festival de Otoño de París (Festival d'Automne à Paris) reparte unas 50 producciones de vanguardia de teatro, danza, música y artes visuales entre numerosos escenarios de París y su periferia.
-quickAnswer: 'De septiembre a diciembre de 2026, el Festival de Otoño de París (Festival d''Automne à Paris) reparte unas 50 producciones de vanguardia de teatro, danza, música y artes visuales entre numerosos escenarios de París y su periferia. El festival carece de un recinto único: cada espectáculo tiene su propia sede y su propia entrada. En su web oficial, festival-automne.com, el organizador publica las fechas, las sedes y los enlaces de venta.'
+description: Las fechas de 2026 del Festival de Otoño de París (Festival d'Automne à Paris) van del 11 de septiembre al 19 de diciembre, con 75 proyectos de teatro, danza, música y artes visuales en casi 60 espacios de París y su periferia.
+quickAnswer: 'Las fechas de 2026 del Festival de Otoño de París (Festival d''Automne à Paris) van del 11 de septiembre al 19 de diciembre, con 75 proyectos de teatro, danza, música y artes visuales en casi 60 espacios de París y su periferia. El festival carece de un recinto único: cada espectáculo tiene su propia sede y su propia entrada. En su web oficial, festival-automne.com, el organizador publica las fechas, las sedes y los enlaces de venta.'
 faq:
   - q: ¿Cuándo es el Festival de Otoño de París 2026?
-    a: Las fechas de la edición de 2026 del Festival d'Automne à Paris van de septiembre a diciembre de 2026. Como las producciones se reparten a lo largo de toda la temporada y cada espectáculo tiene su propio calendario, el momento dependerá de las obras que usted elija.
+    a: 'Las fechas van del 11 de septiembre al 19 de diciembre de 2026. Como las producciones se reparten a lo largo de toda la temporada y cada espectáculo tiene su propio calendario, el momento dependerá de las obras que usted elija. Hay una exposición que sigue abierta después de la clausura del festival: «A Fashionable Marriage», de Lubaina Himid, en el Musée d''Art Moderne, del 16 de octubre de 2026 al 10 de enero de 2027.'
   - q: ¿Dónde tiene lugar el festival?
     a: No existe un recinto único. Los espectáculos se presentan en teatros asociados de París y de la periferia de Île-de-France. Entre ellos han figurado, en ediciones anteriores, el Théâtre de la Ville y el Théâtre du Châtelet (estación Châtelet), la MC93 de Bobigny (línea 5 del metro) y el Nanterre-Amandiers (RER A, Nanterre-Préfecture).
   - q: ¿Cómo funcionan las entradas?
@@ -15,14 +15,14 @@ faq:
   - q: ¿Hace falta hablar francés?
     a: No siempre. Algunas obras son de danza, de música o de carácter visual, con poco o ningún texto hablado. Las producciones teatrales en otros idiomas suelen llevar sobretítulos solo en francés, y la nota de programa de cada espectáculo indica la lengua.
   - q: ¿Qué tipo de espectáculos ofrece la programación?
-    a: Unas 50 producciones de vanguardia de teatro, danza, música, artes visuales y cine, muchas de ellas encargos nuevos o estrenos en Francia. Con frecuencia, el festival articula parte de su temporada en torno a un Retrato, es decir, una serie de obras de un mismo artista.
+    a: 75 proyectos de teatro, danza, música, artes visuales y cine, muchos de ellos encargos nuevos o estrenos en Francia. Parte de la temporada se articula en torno a los Retratos, series de obras de un mismo artista o compañía. Los de 2026 son Back to Back Theatre, Bouchra Ouizguen y Cassandra Miller.
 ---
 
 ## Una temporada, no un fin de semana
 
-Este festival no tiene escenario principal. Durante cuatro meses, su programación se dispersa por los teatros, las salas de conciertos y los centros de arte de la periferia. Quizá una semana asista usted al estreno de un coreógrafo a orillas del Sena y, a la siguiente, a cinco horas de teatro experimental al final de una línea de metro.
+Este festival no tiene escenario principal. Durante más de tres meses, su programación se dispersa por los teatros, las salas de conciertos y los centros de arte de la periferia. Quizá una semana asista usted al estreno de un coreógrafo a orillas del Sena y, a la siguiente, a cinco horas de teatro experimental al final de una línea de metro.
 
-Las fechas de la edición de 2026 van de septiembre a diciembre. A lo largo de la temporada se presentan unas 50 producciones, que atraen a cerca de 150.000 espectadores. Desde su fundación en 1972, el festival se mantiene fiel a su idea original: encargar y presentar obras nuevas y exigentes, a menudo de artistas que nunca antes habían subido a un escenario francés.
+Las fechas de la edición de 2026, la número 55, van del 11 de septiembre al 19 de diciembre. El programa reúne 75 proyectos y 450 funciones de artistas de 40 países. Hay una exposición que sigue abierta después de la clausura del festival: *A Fashionable Marriage*, de Lubaina Himid, en el Musée d'Art Moderne, del 16 de octubre al 10 de enero de 2027. Desde su fundación en 1972, el festival se mantiene fiel a su idea original: encargar y presentar obras nuevas y exigentes, a menudo de artistas que nunca antes habían subido a un escenario francés.
 
 ## Qué significa «vanguardia» en esta programación
 
@@ -37,7 +37,7 @@ Cada año, varios espectáculos son largos o de formato insólito, y algunos se 
 
 ## El Retrato, seña de identidad del festival
 
-Con frecuencia, el festival articula parte de su temporada en torno a un **Retrato**: varias obras de un mismo artista repartidas a lo largo del otoño. Seguir un Retrato permite ver las primeras piezas de un creador junto a las más recientes, a menudo en distintos teatros de la ciudad. Para quien solo dispone de unas pocas noches en París, un espectáculo del Retrato es una buena forma de descubrir lo que representa el festival.
+Con frecuencia, el festival articula parte de su temporada en torno a un **Retrato**: varias obras de un mismo artista repartidas a lo largo del otoño. La edición de 2026 tiene tres Retratos: el de la compañía australiana Back to Back Theatre, el de la coreógrafa marroquí Bouchra Ouizguen y el de la compositora canadiense Cassandra Miller. Seguir un Retrato permite ver las primeras piezas de un creador junto a las más recientes, a menudo en distintos teatros de la ciudad. Para quien solo dispone de unas pocas noches en París, un espectáculo del Retrato es una buena forma de descubrir lo que representa el festival.
 
 Los artistas retratados proceden de todas las disciplinas, ya sean coreógrafos, directores de escena o compositores. Hay asiduos que organizan todo su otoño en torno a uno de ellos, y fue con estos espectáculos como el festival forjó su prestigio internacional.
 

@@ -67,7 +67,7 @@ It's a hotel venue, so it works like one. Some local habits will make the evenin
 - **Read the bill before you tip.** Many Tashkent restaurants add a service charge automatically. If one is already on the bill, you don't need to add a big tip.
 - **Have a card ready.** International hotels generally take Visa and Mastercard, though many smaller places in town only take local Uzcard or Humo cards, or cash in som. It's worth carrying both for the rest of the night.
 
-Arriving before sunset usually gets you better seats than turning up once the terrace has filled for the view. That's reasoning, not measurement, but it holds at most rooftop bars.
+Arriving before sunset usually gets you better seats than turning up once the terrace has filled for the view. The same holds at most rooftop bars.
 
 ## Making a night of it
 

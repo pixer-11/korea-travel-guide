@@ -55,6 +55,7 @@ faq:
     a: "Yes, it is listed as open on Mondays this week. Chichu Art Museum and Lee Ufan Museum usually close on Mondays, so Monday suits a visit centred on Benesse House and the outdoor works."
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Concrete, glass and the Inland Sea
@@ -88,7 +89,7 @@ Waves can wash the pier in rough weather, and the pumpkin has been removed for r
 
 This museum keeps long hours. At the moment Google lists it open 8am–9pm every day of the week. That is far later than most museums in Japan, and it changes how you can plan a Naoshima day.
 
-The usual pattern for day-trippers is to cram museums in around midday and leave on an afternoon ferry. So the hours near opening, and the evening once the day-trip crowd heads back to port, tend to feel calmer. That is reasoning from ferry logic, not a measurement. Seeing the neon and Ando's concrete after dark is a different experience from a bright afternoon.
+The usual pattern for day-trippers is to cram museums in around midday and leave on an afternoon ferry. So the hours near opening, and the evening once the day-trip crowd heads back to port, tend to feel calmer. Seeing the neon and Ando's concrete after dark is a different experience from a bright afternoon.
 
 The museum is open every day of the year, 8am–9pm, with last entry at 8pm. The official Benesse Art Site site posts any change.
 

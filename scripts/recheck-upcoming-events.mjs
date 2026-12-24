@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 // Re-check live, upcoming event guides against the web and act on what is
 // reliable (lib/event-recheck): hold a cancelled, misplaced or already-held
-// event, rewrite one whose date moved, stamp one that is confirmed. Runs inside
+// event, rewrite one whose dates are wrong, stamp one that is confirmed; an event
+// already running that nobody ever asked about is asked about once. Runs inside
 // discover-events.yml, before translation, so a rewritten guide is translated
 // in the same run.
 //
 //   node scripts/recheck-upcoming-events.mjs                  # act (CI)
 //   REPORT_ONLY=1 node scripts/recheck-upcoming-events.mjs out.json   # look only
-// Env: FROM / TO (default today+3 .. today+45), RECHECK_MAX (default 80),
-// RECHECK_ALL=1 ignores the 21-day stamp, BATCH_WAIT_MIN (default 40).
+// Env: FROM / TO (default today .. today+45), RECHECK_MAX (default 80),
+// RECHECK_SECOND_MAX (default 15), RECHECK_ALL=1 ignores the 21-day stamp,
+// BATCH_WAIT_MIN (default 40).
 //
 // The first pass (12-01, by hand from the same verdicts): 445 guides, 21 held,
 // 19 rewritten. Requests go through the Message Batches API at half price;
@@ -22,8 +24,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFrontmatter, editFrontmatter, splitFrontmatter, DELETE } from './lib/frontmatter-edit.mjs';
 import { bracketsBalanced, endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
-import { verifyPrompt, parseVerdict, applyVerdict, humanDate } from './lib/event-verify.mjs';
-import { recheckAction, isDue, needsSecondLook, secondLook, ticketToStore } from './lib/event-recheck.mjs';
+import { verifyPrompt, parseVerdict, humanDate } from './lib/event-verify.mjs';
+import { recheck, recheckCandidate, ticketToStore, venueToStore } from './lib/event-recheck.mjs';
 import { checkLink } from './lib/official-link.mjs';
 import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
 import { nextEditionTitle } from './lib/event-refresh.mjs';
@@ -32,7 +34,6 @@ import { writeArticle } from './lib/writer.mjs';
 import { clip } from './lib/serp.mjs';
 import { eventSchemaName } from '../src/lib/eventName.mjs';
 import { isRecurringEvent } from '../src/lib/eventRecurrence.mjs';
-import { isMonthOnlyEvent } from '../src/lib/eventDates.mjs';
 
 const REPORT_ONLY = process.env.REPORT_ONLY === '1';
 const OUT = process.argv[2] || null;
@@ -40,9 +41,15 @@ const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const iso = (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : String(v ?? '').slice(0, 10));
 const addDays = (d, n) => new Date(Date.parse(`${d}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
 const today = new Date().toISOString().slice(0, 10);
-const FROM = process.env.FROM || addDays(today, 3);
+// From today, not three days on: a guide due for its check and starting tomorrow
+// was past the window by the next run, and nobody asked (11 such on 2026-12-24).
+const FROM = process.env.FROM || today;
 const TO = process.env.TO || addDays(today, 45);
-const MAX = Number(process.env.RECHECK_MAX || 80);
+// A number that cannot be read would lift the bound (`left <= 0` is false for NaN).
+const count = (v, otherwise) => (/^\d+$/.test(String(v ?? '').trim()) ? Number(v) : otherwise);
+const MAX = count(process.env.RECHECK_MAX, 80);
+// A second look is one direct request (about $0.10): bounded, soonest event first.
+const SECOND_MAX = count(process.env.RECHECK_SECOND_MAX, 15);
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
 
 /** The claim a live guide makes, in the shape lib/event-verify asks about. */
@@ -57,23 +64,10 @@ const claimOf = (data) => ({
 
 const guides = [];
 for (const f of readdirSync(POSTS).filter((f) => f.endsWith('.md')).sort()) {
-  let data, raw;
-  try { raw = splitFrontmatter(readFileSync(join(POSTS, f), 'utf8')).body; data = readFrontmatter(readFileSync(join(POSTS, f), 'utf8')); } catch { continue; }
-  if (data.category !== 'event' || data.draft === true) continue;
-  const start = iso(data.eventStartDate);
-  if (!start || start > TO) continue;
-  // "Sometime in December" is stored as Dec 1..31, so from the 28th of November
-  // its start was already behind FROM and nobody ever asked again: Osaka's
-  // marathon was published as run in November (it is in February) and Istanbul
-  // sent readers to a stage held in Bangkok (2026-12-22, 18 such guides). A
-  // month-only guide stays in the queue until the month is over.
-  // Some are stored as the 1st alone, so the month is over on ITS last day.
-  const end = iso(data.eventEndDate) || start;
-  const monthEnd = new Date(Date.UTC(Number(end.slice(0, 4)), Number(end.slice(5, 7)), 0)).toISOString().slice(0, 10);
-  const monthOnly = start < FROM && monthEnd >= today && isMonthOnlyEvent(data.eventStartDate, data.eventEndDate, raw);
-  if (start < FROM && !monthOnly) continue;
-  if (!REPORT_ONLY && process.env.RECHECK_ALL !== '1' && !isDue(data.eventVerifiedOn, today, data.eventCheckedOn)) continue;
-  guides.push({ slug: f.replace(/\.md$/, ''), data, claim: claimOf(data), recurring: isRecurringEvent(data) });
+  let data, body;
+  try { const raw = readFileSync(join(POSTS, f), 'utf8'); body = splitFrontmatter(raw).body; data = readFrontmatter(raw); } catch { continue; }
+  const due = recheckCandidate({ data, body, today, from: FROM, to: TO, all: REPORT_ONLY || process.env.RECHECK_ALL === '1' });
+  if (due) guides.push({ slug: f.replace(/\.md$/, ''), data, claim: { ...claimOf(data), startDate: due.start, endDate: due.end }, recurring: isRecurringEvent(data), placeholder: due.placeholder });
 }
 // Soonest first: a wrong date matters most to the guide people read this week.
 guides.sort((a, b) => a.claim.startDate.localeCompare(b.claim.startDate));
@@ -83,44 +77,42 @@ if (!asked.length) process.exit(0);
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
 const CAN_DISABLE_THINKING = !/opus-5-5|fable-5|mythos-5/.test(MODEL);
-const params = (g) => ({
+const params = (claim, country) => ({
   model: MODEL, max_tokens: 3000,
   ...(CAN_DISABLE_THINKING ? { thinking: { type: 'disabled' } } : {}),
   tools: [{ type: 'web_search_20250305', name: 'web_search', max_uses: 3 }],
-  messages: [{ role: 'user', content: verifyPrompt(g.claim, g.data.country) }],
+  messages: [{ role: 'user', content: verifyPrompt(claim, country) }],
 });
 let got = new Map();
-try { got = await runBatch(client, asked.map((g) => ({ id: g.slug, params: params(g) })), { waitMin: Number(process.env.BATCH_WAIT_MIN || 40) }); }
+try { got = await runBatch(client, asked.map((g) => ({ id: g.slug, params: params(g.claim, g.data.country) })), { waitMin: Number(process.env.BATCH_WAIT_MIN || 40) }); }
 catch (e) { console.log(`  ⚠️ batch failed (${String(e.message).slice(0, 120)}) — asking directly`); }
 const textOf = (m) => (m?.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('');
 
-const results = new Array(asked.length);
-let next = 0;
-await Promise.all(Array.from({ length: 6 }, async () => {
-  for (let i = next++; i < asked.length; i = next++) {
-    const g = asked[i];
-    let v = parseVerdict(textOf(got.get(g.slug)));
-    if (!v) { try { v = parseVerdict(textOf(await client.messages.create(params(g)))); } catch { v = null; } }
-    const applied = v ? applyVerdict({ ...g.claim }, v, g.data.country) : { ok: false, why: 'no readable verdict' };
-    let act = recheckAction({ claim: g.claim, country: g.data.country, recurring: g.recurring, verdict: v, applied, today });
-    if (needsSecondLook({ claim: g.claim, recurring: g.recurring, verdict: v, applied, act })) {
-      // Without the dates and without the summary that repeats them.
-      const blind = { ...g, claim: { ...g.claim, startDate: null, endDate: null, summary: null } };
-      let v2 = null;
-      try { v2 = parseVerdict(textOf(await client.messages.create(params(blind)))); } catch { /* one reply only: the guide stays as it is */ }
-      act = secondLook({ claim: g.claim, applied, second: v2 ? applyVerdict({ ...blind.claim }, v2, g.data.country) : null, secondVerdict: v2 });
-      console.log(`  🔎  ${g.slug} — asked again: ${act.action === 'rewrite' ? 'both say' : 'not agreed on'} ${applied.item.startDate}..${applied.item.endDate}`);
-    }
-    results[i] = { g, verdict: v, applied, act };
-  }
-}));
+const askNow = async (g, claim) => { try { return parseVerdict(textOf(await client.messages.create(params(claim, g.data.country)))); } catch { return null; } };
+/** Six at a time, taken in the order of the list. */
+const each = async (work) => {
+  let next = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => { for (let i = next++; i < asked.length; i = next++) await work(asked[i], i); }));
+};
+// Every first reply before any second question: mixed, a later guide could use up
+// the bound while an earlier one was still waiting for its first.
+const replies = new Array(asked.length), results = new Array(asked.length);
+await each(async (g, i) => { replies[i] = parseVerdict(textOf(got.get(g.slug))) ?? await askNow(g, g.claim); });
+const budget = { left: SECOND_MAX };
+await each(async (g, i) => {
+  const r = await recheck({ claim: g.claim, country: g.data.country, recurring: g.recurring, placeholder: g.placeholder, today, verdict: replies[i], ask: (blind) => askNow(g, blind), budget });
+  if (r.act.told) console.log(`  🔎  ${g.slug} — asked again, both say ${r.act.told}`);
+  results[i] = { g, ...r };
+});
 
 const file = (slug) => join(POSTS, `${slug}.md`);
 // The ticket page a reply named, unless nothing is there any more.
 const standing = async (url) => (url && await checkLink(url) !== 'dead' ? url : null);
-async function rewrite({ g, verdict, act, applied }) {
+async function rewrite({ g, act, applied }) {
   const raw = readFileSync(file(g.slug), 'utf8');
-  const title = nextEditionTitle(g.data.title, g.claim.startDate, act.startDate);
+  // 1 January told as 31 December is a day's correction, not the year before.
+  const { same } = act;
+  const title = same ? g.data.title : nextEditionTitle(g.data.title, g.claim.startDate, act.startDate);
   const date = humanDate(act.startDate, act.endDate);
   // The source may be a news report (lib/event-verify trusts reputable news), so
   // it is NOT handed over as officialSite — the guidance would name its domain
@@ -129,8 +121,8 @@ async function rewrite({ g, verdict, act, applied }) {
   const facts = {
     name: g.claim.name, city: g.data.region, country: g.data.country, date,
     ...(act.venue ? { venue: String(act.venue).slice(0, 120) } : {}),
-    // Two replies that disagreed on the hall: the first one's summary names its own.
-    ...(act.venue && verdict.venue && act.venue !== verdict.venue ? {} : { summary: verdict.summary || g.claim.summary }),
+    // The guide's own summary repeats the days that are being replaced: never that one.
+    ...(act.summary ? { summary: act.summary } : {}),
     guidance: EVENT_GUIDANCE,
   };
   const { body, quickAnswer, faq } = await writeArticle({ title, region: g.data.region, country: g.data.country, category: 'event', facts, dates: { start: act.startDate, end: act.endDate } });
@@ -144,7 +136,7 @@ async function rewrite({ g, verdict, act, applied }) {
   if (act.venue) changes.eventVenue = String(act.venue).slice(0, 120);
   // A move into another year is another edition: last year's ticket page,
   // organiser link and performer do not carry over (as in lib/event-refresh).
-  const newEdition = title !== g.data.title || act.startDate.slice(0, 4) !== g.claim.startDate.slice(0, 4);
+  const newEdition = !same && (title !== g.data.title || act.startDate.slice(0, 4) !== g.claim.startDate.slice(0, 4));
   if (newEdition) {
     Object.assign(changes, { eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE });
   }
@@ -170,8 +162,9 @@ for (const r of results) {
   if (act.action === 'report') {
     tally.report++; console.log(`  ·  ${g.slug} — ${act.why}`);
     // Asked and answered, though not acted on: noted, so the same question is
-    // not sent again on every run. An unreadable reply is not an answer.
-    if (!REPORT_ONLY && r.verdict) {
+    // not sent again on every run. An unreadable reply is not an answer, nor is
+    // a difference the second question never got to.
+    if (!REPORT_ONLY && !act.again) {
       try { writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { eventCheckedOn: today })); } catch { /* left as it was */ }
     }
     continue;
@@ -184,12 +177,15 @@ for (const r of results) {
       // A reply about other dates may link that other night's sale: only a
       // ticket page for the dates the guide keeps is stored.
       const ticketUrl = await standing(ticketToStore({ applied: r.applied, startDate: g.claim.startDate, endDate: g.claim.endDate, has: !!g.data.eventOffers?.url }));
+      const venue = venueToStore({ applied: r.applied, claim: g.claim });
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), {
         eventVerifiedOn: today,
         // Added only where the guide has none; one it already carries is kept.
         ...(ticketUrl && { eventOffers: { ...g.data.eventOffers, url: ticketUrl } }),
+        ...(venue && { eventVenue: venue }),
       }));
       if (ticketUrl) { tickets++; console.log(`  🎫  ${g.slug} — ${ticketUrl}`); }
+      if (venue) console.log(`  📍  ${g.slug} — ${venue}`);
     } else if (act.action === 'hold') {
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), { draft: true, heldReason: act.reason, eventVerifiedOn: today }));
       console.log(`  ⏸  ${g.slug} — held (${act.reason}): ${String(r.verdict?.note ?? '').slice(0, 140)}`);

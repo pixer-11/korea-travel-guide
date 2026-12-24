@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: toronto-toronto-raptors-nba-games-scotiabank-arena
-srcHash: 'c09eba5493bb'
+srcHash: 'dd2a25e2e9ec'
 title: 'Partidos de la NBA de los Toronto Raptors (Scotiabank Arena): fechas, entradas y recinto (Toronto)'
-description: Los partidos como local de los Toronto Raptors en la temporada de invierno 2026-27 son en el Scotiabank Arena, un pabellón de Bay Street en pleno centro de Toronto, a pocos pasos de Union Station.
-quickAnswer: Los partidos como local de los Toronto Raptors en la temporada de invierno 2026-27 son en el Scotiabank Arena, el pabellón de Bay Street en pleno centro de Toronto, a pocos pasos de Union Station. Los Raptors publican en la web oficial del equipo el calendario de partidos en casa y los enlaces para comprar entradas. La mayoría de los aficionados llega en la Línea 1 del TTC o en los trenes de GO Transit y accede al pabellón a pie por los pasadizos subterráneos del PATH.
+description: Los partidos como local de los Toronto Raptors de la temporada 2026-27 van del 21 de octubre de 2026 al 7 de abril de 2027 y son en el Scotiabank Arena, en Bay Street, en pleno centro de Toronto y a pocos pasos de Union Station.
+quickAnswer: Los partidos como local de los Toronto Raptors de la temporada 2026-27 van del 21 de octubre de 2026 al 7 de abril de 2027 y son en el Scotiabank Arena, el pabellón de Bay Street en pleno centro de Toronto, a pocos pasos de Union Station. Los Raptors publican en la web oficial del equipo el calendario de partidos en casa y los enlaces para comprar entradas. La mayoría de los aficionados llega en la Línea 1 del TTC o en los trenes de GO Transit y accede al pabellón a pie por los pasadizos subterráneos del PATH.
 faq:
   - q: ¿Dónde juegan los Raptors sus partidos como local?
     a: En el Scotiabank Arena, situado en Bay Street, en el centro de Toronto. El pabellón está comunicado con Union Station y con el PATH, la red de pasadizos peatonales subterráneos.
   - q: ¿Cuándo es la temporada 2026-27 de los Raptors?
-    a: Los partidos en casa se reparten a lo largo de la temporada regular de invierno 2026-27 de la NBA, que va del otoño a la primavera. En la web oficial del equipo figuran el calendario completo de partidos como local y los enlaces para comprar entradas.
+    a: 'Los partidos en casa van del 21 de octubre de 2026, contra los Chicago Bulls, al 7 de abril de 2027, contra los Brooklyn Nets. Enero es el mes con más partidos: 12. En la web oficial del equipo figuran el calendario completo como local y los enlaces para comprar entradas.'
   - q: ¿Cuál es la forma más sencilla de llegar al Scotiabank Arena?
     a: Lo más cómodo es tomar la Línea 1 del TTC o cualquier tren de GO Transit hasta Union Station y, desde allí, caminar hacia el sur por la conexión cubierta. Desde el aeropuerto Pearson, el UP Express llega directamente a Union Station.
   - q: ¿Cuánto dura un partido de la NBA?
@@ -26,9 +26,17 @@ El recinto lo comparten los Raptors con los Maple Leafs de la NHL, de modo que a
 
 ## Fechas y entradas de la temporada 2026-27
 
-La temporada regular de la NBA va del otoño a la primavera. Durante ese periodo se reparten los partidos en casa de los Raptors, casi siempre por la noche, tanto entre semana como en fin de semana. El equipo publica en su web oficial el calendario completo de partidos como local y los enlaces de venta de entradas; allí se encuentran también los planos de asientos y las normas del pabellón.
+El calendario en casa empieza el 21 de octubre de 2026 contra los Chicago Bulls y termina el 7 de abril de 2027 contra los Brooklyn Nets. Casi todos los partidos son por la noche, tanto entre semana como en fin de semana. En la web oficial del equipo están la lista completa, con horarios y enlaces de venta, los planos de asientos y las normas del pabellón.
 
-Los precios dependen del rival, del día y de la ubicación, por lo que aquí no se indica ninguna cifra. Los rivales de más renombre y las fechas de fin de semana suelen llenar el pabellón. En cambio, los partidos de mitad de semana contra equipos menos mediáticos acostumbran a ofrecer más opciones a la hora de elegir asiento.
+Enero es el mes con más partidos en casa, 12 en total:
+
+- **1 y 3 de enero:** LA Clippers y, después, Los Angeles Lakers
+- **Del 7 al 15 de enero:** seis seguidos, contra Minnesota (7), Utah (8), Filadelfia (10), Detroit (12), Phoenix (13) y Miami (15)
+- **Del 19 al 31 de enero:** Chicago (19), Dallas (27), Cleveland (29) y Boston (31)
+
+En febrero hay cuatro: Milwaukee el día 6, Charlotte el 7, Cleveland el 12 y Atlanta el 26.
+
+Los precios dependen del rival, del día y de la ubicación. Los rivales de más renombre y las fechas de fin de semana suelen llenar el pabellón. En cambio, los partidos de mitad de semana contra equipos menos mediáticos acostumbran a ofrecer más opciones a la hora de elegir asiento.
 
 ## Cómo llegar a Bay Street
 

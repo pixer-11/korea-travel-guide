@@ -31,6 +31,7 @@ import yaml from 'js-yaml';
 import { fixCjkBold, brokenBoldLine, literalBoldCount } from './lib/cjk-bold.mjs';
 import { dashBody, dashFields } from './lib/dash-prose.mjs';
 import { unstarFields } from './lib/stray-asterisks.mjs';
+import { solarEveFields } from './lib/new-years-eve.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
 import { reflow } from '../src/lib/paragraphs.mjs';
@@ -756,6 +757,8 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
   // languages are written (lib/dash-prose).
   Object.assign(out, dashFields(out, langCode));
   out.body = dashBody(out.body, langCode);
+  // 31 December under the name of the lunar eve (lib/new-years-eve).
+  Object.assign(out, solarEveFields(out, langCode, [data.title, data.description, data.quickAnswer, JSON.stringify(data.faq ?? []), data.body].join('\n')));
   const fm = {
     lang: langCode,
     slug: srcId,
