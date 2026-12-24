@@ -1,32 +1,32 @@
 Places 예산: backfill 몫 25회 (오늘 사용 0/100)
 Priority: 407 itinerary stop(s) queued first
-  – christchurch-new-zealand-world-peace-bell.md: nothing new (resting 60d)
-  – los-angeles-hollywood-walk-of-fame.md: nothing new (resting 60d)
-  – bangkok-chinatown-night-market.md: nothing new (resting 60d)
-  – altyn-emel-aktau-mountains.md: nothing new (resting 60d)
-  – banff-bow-falls.md: nothing new (resting 60d)
+  – paris-shwi.md: nothing new (resting 60d)
+  – seattle-pike-place-market.md: nothing new (resting 60d)
+  – seoul-ikseon-dong.md: nothing new (resting 60d)
+  – singapore-changi-village-hawker-centre.md: nothing new (resting 60d)
+  – agra-agra-fort.md: nothing new (resting 60d)
+  – altyn-emel-the-singing-dune.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – cusco-mercado-central-de-san-pedro.md: nothing new (resting 60d)
-  – cusco-plaza-san-blas.md: nothing new (resting 60d)
-  – nazca-acueductos-de-cantalloc.md: nothing new (resting 60d)
-  – taraz-karakhan-mausoleum.md: nothing new (resting 60d)
-  – almaty-almaty-museum-of-arts.md: nothing new (resting 60d)
-  – charyn-charyn-canyon.md: nothing new (resting 60d)
-  – cusco-orellana-pumaqchupan-park.md: nothing new (resting 60d)
-  – cusco-saqsaywaman.md: nothing new (resting 60d)
-  – cusco-vinicunca-rainbow-mountain.md: nothing new (resting 60d)
-  – dumaguete-balinsasayao-twin-lakes-natural-park.md: nothing new (resting 60d)
-  – huaraz-mirador-de-rataquenua.md: nothing new (resting 60d)
+  – cusco-calle-loreto.md: nothing new (resting 60d)
+  – tashkent-amir-temur-xiyoboni.md: nothing new (resting 60d)
+  – vinicunca-red-valley.md: nothing new (resting 60d)
+  – almaty-ascension-cathedral.md: nothing new (resting 60d)
+  – astana-zhetisu-park.md: nothing new (resting 60d)
+  – calgary-heritage-park.md: nothing new (resting 60d)
+  – giza-the-great-pyramid-of-giza.md: nothing new (resting 60d)
+  – gyeongju-cheomseongdae-observatory.md: nothing new (resting 60d)
   🚫 kharkhorin-shankh-monastery.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – lake-louise-moraine-lake.md: nothing new (resting 60d)
-  – lake-tekapo-lake-tekapo.md: nothing new (resting 60d)
-  – nazca-nazca-lines.md: nothing new (resting 60d)
-  – ottawa-parliament-hill.md: nothing new (resting 60d)
-  – pavlodar-mashkhur-zhusup-mosque.md: nothing new (resting 60d)
+  – lima-huaca-huallamarca.md: nothing new (resting 60d)
+  – mangystau-sherkala.md: nothing new (resting 60d)
+  – medan-taman-cadika-pramuka.md: nothing new (resting 60d)
+  – niagara-falls-clifton-hill.md: nothing new (resting 60d)
+  – ottawa-confederation-building.md: nothing new (resting 60d)
+  – ottawa-rideau-canal.md: nothing new (resting 60d)
   ⚠ Places Details 404 — NOT a quota problem: {
   "error": {
     "code": 404,
     "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – saty-black-canyon.md: nothing new (resting 60d)
+  – saty-kaindy.md: nothing new (resting 60d)
+  – seoul-bukchon-yukgyeong-photo-spot.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1626, no-new-data 859, no-place 1629, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 25, remaining-askable 22 (APPLIED).
+BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1644, no-new-data 870, no-place 1685, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 25, remaining-askable 24 (APPLIED).
