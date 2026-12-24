@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: aguas-calientes-manco-capac-square
-srcHash: 'c2fce057244a'
+srcHash: '1937c4b1b6fd'
 title: 'Plaza Manco Cápac: guía de viaje de Aguas Calientes (4.6★)'
-description: La Plaza Manco Cápac (Manco Capac Square) es la plaza principal de Aguas Calientes, cuyo nombre oficial es Machu Picchu Pueblo. Se encuentra en la Calle Collasuyo, a pocos minutos a pie de la estación de tren y de la parada de buses a Machu Picchu. Tiene una valoración de 4.6★ (4,725 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la Calle Collasuyo se encuentra la Plaza Manco Cápac, plaza principal de Aguas Calientes (cuyo nombre oficial es Machu Picchu Pueblo). Desde la estación de tren y desde la parada de buses a Machu Picchu se llega caminando en pocos minutos. Según Google, el horario actual es de 7am–5pm. Bastan 20–30 minutos para ver la estatua y la iglesia y contemplar las montañas, aunque también puede servirle como punto de encuentro antes de subir a las ruinas.
+description: La Plaza Manco Cápac (Manco Capac Square) es la plaza principal de Aguas Calientes, cuyo nombre oficial es Machu Picchu Pueblo. Se encuentra en la Calle Collasuyo, a pocos minutos a pie de la estación de tren y de la parada de buses a Machu Picchu. Tiene una valoración de 4.6★ (4,725 reseñas). Qué hay alrededor y cómo incluirla en la visita a Machu Picchu.
+quickAnswer: En la Calle Collasuyo se encuentra la Plaza Manco Cápac, plaza principal de Aguas Calientes (cuyo nombre oficial es Machu Picchu Pueblo). Desde la estación de tren y desde la parada de buses a Machu Picchu se llega caminando en pocos minutos. Es una plaza abierta, así que puede pasar a cualquier hora. Bastan 20–30 minutos para ver la estatua y la iglesia y contemplar las montañas, aunque también puede servirle como punto de encuentro antes de subir a las ruinas.
 faq:
   - q: ¿Dónde se encuentra la Plaza Manco Cápac en Aguas Calientes?
     a: Es la plaza principal del pueblo y está en la Calle Collasuyo. Desde la estación de tren hay que cruzar el mercado artesanal y subir unas pocas cuadras cortas.
   - q: ¿Cuánto tiempo conviene dedicar a la plaza?
     a: Con unos 20–30 minutos basta para ver la estatua de Pachacútec y la iglesia y fotografiar las montañas. Muchos visitantes la usan además como punto de encuentro antes o después de visitar Machu Picchu.
   - q: ¿Cuál es el horario?
-    a: Según Google, la plaza abre actualmente todos los días de 7am–5pm. Como el horario puede variar, compruébelo antes de organizarse en torno a una hora concreta.
+    a: Es la plaza abierta del pueblo, sin rejas ni puertas, de modo que puede cruzarla a cualquier hora del día.
   - q: ¿Por qué hay una estatua de Pachacútec en la Plaza Manco Cápac?
     a: La estatua de bronce representa a Pachacútec, el gobernante inca al que más se vincula con Machu Picchu. La plaza, en cambio, lleva el nombre de Manco Cápac, el legendario fundador de la dinastía inca.
   - q: ¿Qué hay cerca de la plaza?
@@ -39,7 +39,7 @@ Puntos de referencia útiles a poca distancia:
 
 ## Cómo incluirla en un viaje a Machu Picchu
 
-La mayoría de los viajeros pasa por aquí dos veces: al llegar y, de nuevo, mientras espera el tren de regreso. Según Google, la plaza abre actualmente todos los días de 7am–5pm. Ese horario permite detenerse por la mañana antes de tomar el bus de subida, o descansar a media tarde tras bajar de las ruinas.
+La mayoría de los viajeros pasa por aquí dos veces: al llegar y, de nuevo, mientras espera el tren de regreso. Como no tiene hora de cierre, sirve tanto para detenerse por la mañana antes de tomar el bus de subida como para descansar tras bajar de las ruinas.
 
 Es habitual que los grupos de visitas guiadas se citen junto a la estatua de Pachacútec, por lo que no hay lugar más sencillo en el pueblo para encontrar a su guía o reunirse de nuevo con sus acompañantes. Con veinte o treinta minutos tendrá tiempo de ver la estatua, echar un vistazo al interior de la iglesia y fotografiar las cumbres que la rodean.
 

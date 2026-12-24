@@ -20,7 +20,7 @@ import { unsplashNum } from './lib/images.mjs';
 import { imageIdentity } from './lib/hero-url.mjs';
 import { offTopicToken } from './lib/offtopic.mjs';
 import { topicKey, FILLER } from './lib/topic-key.mjs';
-import { liveTwinOf, noteLive } from './lib/live-twin.mjs';
+import { liveTwinOf, noteLive, twinDecided } from './lib/live-twin.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 import { CONNECTOR_HEAD } from './lib/titles.mjs';
 import { CURRENCY_WORDS_AFTER_ADJECTIVE, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES, CODED_AMOUNT_PATTERN, AMOUNT_DIGITS, SYMBOL_AFTER_DIGITS } from './lib/money-claim.mjs';
@@ -938,7 +938,7 @@ async function main() {
     for (const d of drafts) {
       const slug = d.f.replace(/[.]md$/, '');
       const twin = liveTwinOf(slug, d.fm, live);
-      if (twin) issues.push(`QUARANTINED TWIN: ${d.f} — ${twin}.md is live and covers the same venue`);
+      if (twin && !twinDecided(d.fm, twin)) issues.push(`QUARANTINED TWIN: ${d.f} — ${twin}.md is live and covers the same venue`);
     }
   }
 

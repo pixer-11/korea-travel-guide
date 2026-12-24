@@ -54,7 +54,9 @@ faq:
   - q: "What's nearby?"
     a: "Wategos Beach and Little Wategos sit just below the headland. Tallow Beach runs south, and The Pass and Clarkes Beach are at the town end of the walking track."
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the same lighthouse as byron-bay-byron-bay-lighthouse, which carries this text and the Google listing now and receives this address. Decided 2026-12-24.
 ---
 
 ## White tower, end of the continent

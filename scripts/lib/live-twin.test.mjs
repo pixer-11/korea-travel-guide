@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { liveTwinIndex, liveTwinOf, noteLive } from './live-twin.mjs';
+import { liveTwinIndex, liveTwinOf, noteLive, twinDecided } from './live-twin.mjs';
 import { readFrontmatter } from './frontmatter-edit.mjs';
 
 /** Write one post file into a scratch posts dir. */
@@ -80,6 +80,18 @@ test('a post released this run becomes a twin for the next one', () => {
     noteLive(index, 'tokyo-a', fmA); // tokyo-a goes live
     assert.equal(liveTwinOf('tokyo-b', fmB, index), 'tokyo-a');
   });
+});
+
+// 2026-12-24: two lighthouses under two Google ids, and the losing guide was held
+// with a note naming the winner. The nightly check kept asking which to keep.
+test('a hold that names the live twin is a decision, anything less is not', () => {
+  const held = (over) => ({ draft: true, heldReason: 'duplicate', heldFinal: 'the same lighthouse as byron-bay-byron-bay-lighthouse, which is live. Decided 2026-12-24.', ...over });
+  assert.equal(twinDecided(held(), 'byron-bay-byron-bay-lighthouse'), true);
+  assert.equal(twinDecided(held(), 'byron-bay-byron-bay'), false, 'a longer slug must not vouch for a shorter one');
+  assert.equal(twinDecided(held(), 'byron-bay-cape-byron'), false, 'the note names another post');
+  assert.equal(twinDecided(held({ heldFinal: undefined }), 'byron-bay-byron-bay-lighthouse'), false, 'no decision written down');
+  assert.equal(twinDecided(held({ heldReason: 'photo' }), 'byron-bay-byron-bay-lighthouse'), false, 'held for something else');
+  assert.equal(twinDecided(held(), null), false);
 });
 
 // A post never matches itself — the live index contains it once it is released,

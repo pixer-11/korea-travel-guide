@@ -1,6 +1,6 @@
 ---
-title: 'Byron Bay Lighthouse: Travel Guide (4.8★)'
-description: Byron Bay Lighthouse stands on Cape Byron at 59 Brownell Dr, about 3 km from the Byron Bay town centre. 4.8★ (485 reviews). What visitors say, hours, and tips.
+title: 'Byron Bay Lighthouse: Travel Guide (4.7★)'
+description: Byron Bay Lighthouse stands on Cape Byron, the most easterly point of mainland Australia, about 3 km from town. 4.7★ (9,601 reviews). The walk up, the one-hour parking limit, museum hours and whale season.
 country: Australia
 region: Byron Bay
 category: attraction
@@ -24,96 +24,70 @@ gallery:
     source: >-
       https://commons.wikimedia.org/wiki/File:Sunrise_at_Byron_Bay_lighthouse_NSW_-_panoramio.jpg
 place:
-  id: ChIJKZfLCQBjkGsRZwz1S0nyP-0
-  name: Byron Bay Lighthouse
-  address: '59 Brownell Dr, Byron Bay NSW 2481, Australia'
-  rating: 4.8
-  userRatingsTotal: 485
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17095649107142577255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  id: ChIJD5SVBNFjkGsRKDWDW1Fahz0
+  name: Cape Byron Lighthouse
+  address: Lighthouse Rd, Byron Bay NSW 2481, Australia
+  rating: 4.7
+  userRatingsTotal: 9601
+  googleMapsUrl: https://maps.google.com/?cid=4433611663643718952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
-  lat: -28.6385386
-  lng: 153.6362357
+  lat: -28.638465000000004
+  lng: 153.6362461
+  phone: +61 2 6639 8300
+  hoursOmitted: Google files the maritime museum (10am-4pm); the headland is open at all hours and the lawn from 8am to sunset
 tags:
   - byron bay
   - historic site
-quickAnswer: >-
-  Byron Bay Lighthouse stands on Cape Byron at 59 Brownell Dr, about 3 km from
-  the Byron Bay town centre. Parking at the top is paid and fills fast, so most
-  people walk up on the Cape Byron Walking Track or park lower down. The best
-  time to go is sunrise, or June to November when humpback whales pass close to
-  the headland.
+quickAnswer: Byron Bay Lighthouse, officially Cape Byron Lighthouse, sits at the end of Lighthouse Rd, about 3 km from the town centre, on the most easterly point of mainland Australia. The best way up is the Cape Byron Walking Track loop from Clarkes Beach or The Pass. Allow two to three hours for the loop plus the lighthouse, and aim for sunrise or the June to November whale migration.
 faq:
-  - q: How do I get to Byron Bay Lighthouse without driving?
-    a: >-
-      Walk from town along Lighthouse Road to The Pass, then follow the Cape
-      Byron Walking Track uphill. The full loop is about 3.7 km and takes 1.5–2
-      hours.
-  - q: Is there parking at Byron Bay Lighthouse?
-    a: >-
-      Yes, a small paid car park sits next to the lighthouse, but it fills
-      quickly at busy times. You can also park lower down at Captain Cook
-      Lookout or Palm Valley and walk up. Current charges are shown on the
-      machines and the NSW National Parks website.
-  - q: When can I see whales from the lighthouse?
-    a: >-
-      Humpback whales migrate past Cape Byron roughly June to November. You can
-      often spot them from the lawn around the lighthouse without a boat.
-  - q: Can I go inside the lighthouse tower?
-    a: >-
-      Guided tower tours run on some days. Check the NSW National Parks and
-      Wildlife Service website for current tour times and bookings.
-  - q: What else is nearby?
-    a: >-
-      Wategos Beach, The Pass, the Most Easterly Point marker below the
-      lighthouse, Tallow Beach and Byron Bay town centre are all within walking
-      distance on the cape loop.
+  - q: How do I get to Byron Bay Lighthouse from town?
+    a: Walk the Cape Byron Walking Track loop from Clarkes Beach or The Pass. It is about 3.7 km in total, with the lighthouse roughly halfway. You can also drive Lighthouse Rd to the small paid car park at the top.
+  - q: How long should I allow?
+    a: Two to three hours covers the full walking loop, the Most Easterly Point detour, the museum and time at the lookout. If you drive up and only visit the lighthouse, allow about an hour.
+  - q: When is the best time to see whales?
+    a: Humpback whales migrate past the cape from June to November. Watch for spouts from the lighthouse lawn and the clifftop sections of the track.
+  - q: Can I go inside the lighthouse?
+    a: Yes, but only on a guided tour. Tours run at scheduled times, so check the NSW National Parks website before you visit.
+  - q: What's nearby?
+    a: Wategos Beach and Little Wategos sit just below the headland. Tallow Beach runs south, and The Pass and Clarkes Beach are at the town end of the walking track.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-20'
+updatedDate: '2026-12-24'
 ---
 
-The headland narrows to a grassy spine, and at the end a white tower rises out of the scrub. Below it the Pacific breaks against black rock on three sides. This is Cape Byron, the most easterly point of mainland Australia, and the lighthouse has marked it since 1901.
+## White tower, end of the continent
 
-## A white tower at the continent's edge
+The tower is bright white and squat, and you can see it from most of the town beaches. It was completed in 1901 from precast concrete blocks, and it is still a working light guiding ships along the New South Wales coast. It sits on Cape Byron, the most easterly point of mainland Australia. The Arakwal people, traditional owners of this country, call the headland Walgun.
 
-The tower is about 22 metres tall and built from precast concrete blocks. That was an unusual method when it went up, and it is the reason the structure has survived more than a century of salt wind. The original glass lens inside the lantern room is still among the most powerful lights ever installed on the Australian coast.
+Below the tower, the Pacific breaks on rock on three sides. Wategos Beach curves away to the north and Tallow Beach runs south. It is one of the most-reviewed attractions on the north coast, and on a clear day you can see why from the railing. The whole headland is protected as the Walgun Cape Byron State Conservation Area.
 
-The keepers' cottages sit beside the tower, low and white with red roofs. Today they house a small maritime display and holiday accommodation run by the state parks service. Around them the ground falls away fast. On one side you look down to Wategos Beach, and on the other the long curve of Tallow Beach runs south.
+## Walking up from the beach
 
-## Getting up the hill
+Driving to the top is possible, but walking is the better way to arrive. The Cape Byron Walking Track is a loop of roughly 3.7 km, mostly boardwalk and staircase, and it passes through rainforest pockets and open clifftop.
 
-You have three options, and the walk is the best of them.
+- **Start points:** Clarkes Beach, The Pass or Captain Cook Lookout, all an easy walk from town.
+- **Direction:** Clockwise from The Pass, by Wategos Beach, gets the steep stairs done before the lighthouse, which is about halfway round.
+- **Detours:** A short spur drops to the Most Easterly Point marker below the tower.
+- **Return:** From the lighthouse, follow the Tallow Ridge track down through the rainforest to Captain Cook Lookout, then the beach path to town.
 
-- **On foot from town:** follow Lighthouse Road past Clarkes Beach and The Pass, then pick up the Cape Byron Walking Track. The full loop is about 3.7 km and takes 1.5–2 hours with stops.
-- **By car to the top:** a small paid car park sits beside the lighthouse. It fills quickly in summer and on weekends.
-- **By car to Captain Cook Lookout or Palm Valley:** park lower down and walk the last stretch uphill.
+Bring water and a hat, because most of the upper track has no shade. The stairs are steep, so allow extra time if you have knee trouble.
 
-Expect steep sections and plenty of stairs, especially on the climb from Wategos. The track is shaded in patches of rainforest and fully exposed on the cliffs, so carry water and a hat.
+## What's at the top
 
-## Whales, dolphins and the easterly point
+The tower grounds hold the old keepers' buildings. A maritime museum inside tells the story of the light, the coast and the ships it has guarded. Guided tours climb inside the tower itself. Check the NSW National Parks website for tour times before you go, because they are scheduled and not continuous.
 
-The headland juts far enough out that migrating humpbacks pass unusually close. From roughly June to November you can watch them breach and slap their tails from the lighthouse lawn, no boat needed. Bottlenose dolphins work the surf off The Pass for most of the year.
+From June to November, humpback whales pass close to the cape on their migration. Their spouts are visible from the lighthouse lawn, and binoculars help. Dolphins are often seen in the surf off The Pass and Wategos all year. The restored keepers' cottages beside the tower are rented out as holiday accommodation.
 
-A signposted path drops below the lighthouse to the Most Easterly Point marker. From there the next stop east is open ocean as far as South America. Look for sea turtles surfacing in the clear water off the rocks.
+## Timing the climb and the car park
 
-## Choosing your hour
+Sunrise draws the biggest crowd. The headland is one of the first spots on the mainland to catch the morning sun, so walkers are on the track before dawn. Bring a torch for the stairs if you go at that hour.
 
-Sunrise is the reason many people make the climb. Cape Byron is one of the first places on the Australian mainland to catch the morning light. Walking up in the dark with a head torch, then watching the sky turn from the lawn, is a Byron ritual.
+- **Parking:** The car park at the top is small and paid by machine or app. It opens from 8am to sunset, with a limit of one hour a day per vehicle, and fills fast on weekends and school holidays. Current fees are posted at the entry and on the NSW National Parks site.
+- **Cheaper option:** Park near Clarkes Beach or in town and walk up.
+- **Hours:** The headland is open day and night, and the lighthouse lawn from 8am to sunset. The maritime museum opens from 10am to 4pm. The café has been closed since the end of May 2026, so bring your own water and breakfast.
+- **Etiquette:** Stay on the boardwalk and fenced paths. The cliff edges are unstable and the vegetation is under protection.
 
-Late afternoon works too. The light falls warm across the bay toward Mount Warning in the hinterland. Car park hours, tower tour times and cottage access change through the year, so check the NSW National Parks and Wildlife Service website before you set out.
-
-## Doing the cape loop properly
-
-The regulars have a few habits worth borrowing.
-
-- **Walk the loop clockwise from The Pass.** You do the hard stair climb early, then descend gently through the rainforest of Palm Valley.
-- **Skip the top car park at peak times.** Circling for a space wastes more time than the walk saves.
-- **Check for tower tours.** Guided visits inside the lighthouse run on some days; times and bookings are on the parks service website.
-- **Stay on the marked track.** The cliffs are crumbly and fenced for a reason, and the scrub shelters nesting birds.
-- **Bring binoculars in whale season.** A spout far out often turns into a breach a few minutes later.
-
-Card payment is normal in Australia, including at the car park machines and the small café near the cottages. Tipping is not expected.
+A weekday morning after the sunrise walkers have left usually means a quieter lawn and an empty space in the car park.
 
 ## Making a morning of it
 

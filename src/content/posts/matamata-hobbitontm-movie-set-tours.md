@@ -70,8 +70,10 @@ faq:
       built at different scales for forced-perspective filming. Your guide will
       tell you which doors you can open for photos.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-10-20'
+heldReason: duplicate
+heldFinal: the same film set as matamata-hobbiton-movie-set, which carries this Google listing now and receives this address. Decided 2026-12-24.
 ---
 
 ## A village dug into a sheep farm

@@ -1,67 +1,59 @@
 ---
 lang: es
 slug: byron-bay-byron-bay-lighthouse
-srcHash: '4f343d2ca21e'
-title: 'Faro de Byron Bay: guía de viaje (4.8★)'
-description: En lo alto del cabo Byron, en el 59 de Brownell Dr y a unos 3 km del centro de Byron Bay, se alza el faro de Byron Bay. Con una valoración de 4.8★ (485 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El faro de Byron Bay se encuentra en el cabo Byron (Cape Byron), en el 59 de Brownell Dr, a unos 3 km del centro de Byron Bay. Como el aparcamiento de la cima es de pago y se llena enseguida, la mayoría de los visitantes sube a pie por el sendero Cape Byron Walking Track o deja el coche más abajo. Conviene ir al amanecer o entre junio y noviembre, cuando las ballenas jorobadas pasan muy cerca del promontorio.
+srcHash: '251b04e02b69'
+title: 'Faro de Byron Bay: guía de viaje (4.7★)'
+description: El faro de Byron Bay corona el cabo Byron, el punto más oriental de la Australia continental, a unos 3 km del centro del pueblo. 4.7★ (9,601 reseñas). Cómo subir a pie, el límite de aparcamiento, el horario del museo y la temporada de ballenas.
+quickAnswer: El faro de Byron Bay, cuyo nombre oficial es Cape Byron Lighthouse, se alza al final de Lighthouse Rd, a unos 3 km del centro, sobre el promontorio que constituye el punto más oriental de la Australia continental. Para subir, lo mejor es recorrer el circuito del Cape Byron Walking Track desde Clarkes Beach o The Pass. Calcule entre dos y tres horas para completar el sendero y visitar el faro, e intente llegar al amanecer o durante la migración de ballenas, de junio a noviembre.
 faq:
-  - q: ¿Cómo se llega al faro de Byron Bay sin coche?
-    a: Desde el pueblo, camine por Lighthouse Road hasta The Pass y continúe cuesta arriba por el sendero Cape Byron Walking Track. El circuito completo tiene unos 3.7 km y se recorre en 1.5–2 horas.
-  - q: ¿Hay aparcamiento en el faro de Byron Bay?
-    a: Sí. Junto al faro hay un pequeño aparcamiento de pago, aunque en los momentos de mayor afluencia se llena rápidamente. También puede aparcar más abajo, en Captain Cook Lookout o en Palm Valley, y subir a pie. Las tarifas vigentes se indican en las máquinas y en la web de Parques Nacionales de Nueva Gales del Sur (NSW National Parks).
-  - q: ¿Cuándo se pueden ver ballenas desde el faro?
-    a: Las ballenas jorobadas pasan frente al cabo Byron durante su migración, aproximadamente de junio a noviembre. Muchas veces se divisan desde el césped que rodea el faro, sin necesidad de embarcarse.
-  - q: ¿Se puede entrar en la torre del faro?
-    a: Algunos días se organizan visitas guiadas a la torre. Consulte los horarios y las reservas en la web del Servicio de Parques Nacionales y Vida Silvestre de Nueva Gales del Sur (NSW National Parks and Wildlife Service).
-  - q: ¿Qué más hay cerca?
-    a: Siguiendo el circuito del cabo se llega a pie a la playa de Wategos, a The Pass, al hito del punto más oriental (Most Easterly Point) situado bajo el faro, a la playa de Tallow y al centro de Byron Bay.
+  - q: ¿Cómo se llega al faro desde el pueblo de Byron Bay?
+    a: Lo ideal es recorrer a pie el circuito del Cape Byron Walking Track desde Clarkes Beach o The Pass. Tiene unos 3.7 km en total y el faro queda aproximadamente a mitad de camino. También puede subir en coche por Lighthouse Rd hasta el pequeño aparcamiento de pago de la cima.
+  - q: ¿Cuánto tiempo hay que reservar?
+    a: Con dos o tres horas le dará tiempo a completar el circuito entero, desviarse hasta el Most Easterly Point, visitar el museo y disfrutar del mirador. Si sube en coche y solo visita el faro, calcule alrededor de una hora.
+  - q: ¿Cuál es la mejor época para ver ballenas?
+    a: Las ballenas jorobadas pasan frente al cabo durante su migración, de junio a noviembre. Busque sus soplidos desde el césped del faro y desde los tramos del sendero que bordean los acantilados.
+  - q: ¿Se puede entrar en el faro?
+    a: Sí, pero únicamente con visita guiada. Las visitas se realizan en horarios fijos, así que consulte la web de NSW National Parks antes de ir.
+  - q: ¿Qué hay en los alrededores?
+    a: Justo debajo del promontorio se encuentran Wategos Beach y Little Wategos. Hacia el sur se extiende Tallow Beach, mientras que The Pass y Clarkes Beach quedan en el extremo del sendero más próximo al pueblo.
 ---
 
-Al final del promontorio, donde la tierra se estrecha hasta quedar reducida a una loma cubierta de hierba, una torre blanca emerge entre el matorral. A sus pies, el Pacífico rompe por tres lados contra las rocas negras. Es el cabo Byron, el punto más oriental de la Australia continental, y desde 1901 el faro señala su presencia.
+## Una torre blanca en el confín del continente
 
-## Una torre blanca en el borde del continente
+Blanquísima y achaparrada, la torre se divisa desde casi todas las playas del pueblo. Se terminó en 1901 con bloques de hormigón prefabricado y aún hoy sigue en funcionamiento como guía de los barcos que navegan frente a la costa de Nueva Gales del Sur. Se levanta sobre el Cabo Byron, el punto más oriental de la Australia continental. Para el pueblo arakwal, custodio tradicional de estas tierras, el promontorio se llama Walgun.
 
-Mide unos 22 metros de altura y se levantó con bloques de hormigón prefabricado. En su época se trataba de una técnica poco habitual, y a ella debe la estructura haber resistido más de un siglo de viento salino. En la sala de la linterna se conserva aún la lente de cristal original, que sigue figurando entre las luces más potentes que se han instalado nunca en la costa australiana.
+A los pies del faro, el Pacífico rompe contra las rocas por tres de sus lados. Hacia el norte se abre la curva de Wategos Beach y hacia el sur se extiende Tallow Beach. Figura entre los atractivos con más reseñas de la costa norte, y en un día despejado basta asomarse a la barandilla para entender el motivo. Todo el promontorio goza de protección como área de conservación estatal (Walgun Cape Byron State Conservation Area).
 
-Junto a la torre se alinean las casas de los antiguos fareros, bajas, blancas y con tejados rojos. Hoy el servicio estatal de parques las gestiona como alojamiento vacacional, y en ellas se ha habilitado además una pequeña exposición marítima. A su alrededor el terreno cae bruscamente. Hacia un lado se divisa abajo la playa de Wategos (Wategos Beach); hacia el otro, la larga curva de la playa de Tallow (Tallow Beach) se extiende en dirección sur.
+## A pie desde la playa
 
-## Cómo subir la colina
+Aunque se puede subir en coche, llegar caminando resulta mucho más gratificante. El Cape Byron Walking Track es un circuito de unos 3.7 km que discurre casi siempre por pasarelas de madera y escaleras, entre rincones de selva tropical y tramos abiertos sobre los acantilados.
 
-Hay tres maneras de llegar, y la mejor de ellas es a pie.
+- **Puntos de partida:** Clarkes Beach, The Pass o el mirador Captain Cook Lookout, todos ellos a poca distancia a pie del pueblo.
+- **Sentido:** Vaya en el sentido de las agujas del reloj, de The Pass a Wategos Beach: las escaleras más empinadas quedan atrás antes de llegar al faro, que está hacia la mitad del circuito.
+- **Desvíos:** Bajo la torre, un breve ramal desciende hasta el hito del Most Easterly Point, el punto más oriental.
+- **Regreso:** Desde el faro, baje por el sendero de Tallow Ridge entre la selva hasta Captain Cook Lookout y vuelva al pueblo por el paseo de la playa.
 
-- **A pie desde el pueblo:** siga Lighthouse Road dejando atrás Clarkes Beach y The Pass, y tome después el sendero Cape Byron Walking Track. El circuito completo tiene unos 3.7 km y, con paradas, se recorre en 1.5–2 horas.
-- **En coche hasta la cima:** junto al faro hay un pequeño aparcamiento de pago que se llena rápidamente en verano y los fines de semana.
-- **En coche hasta Captain Cook Lookout o Palm Valley:** deje el vehículo más abajo y suba a pie el último tramo.
+Como la mayor parte del tramo superior carece de sombra, conviene llevar agua y sombrero. Las escaleras son empinadas; si tiene problemas de rodilla, reserve más tiempo.
 
-Cuente con pendientes pronunciadas y numerosas escaleras, sobre todo en la subida desde Wategos. El sendero discurre a la sombra en los tramos de selva tropical, pero en los acantilados no hay ninguna protección, así que lleve agua y sombrero.
+## Qué encontrará arriba
 
-## Ballenas, delfines y el punto más oriental
+En el recinto de la torre se conservan los antiguos edificios de los fareros. Dentro, un museo marítimo repasa la historia del faro, de la costa y de los barcos que ha protegido. Al interior de la torre solo se sube con visita guiada. Las visitas tienen horarios fijos y no se realizan de forma continua, así que consulte los horarios en la web de NSW National Parks antes de ir.
 
-El promontorio se adentra tanto en el mar que las ballenas jorobadas pasan en su migración a una distancia inusualmente corta. Aproximadamente de junio a noviembre puede verlas saltar y golpear el agua con la cola desde el césped del faro, sin necesidad de embarcarse. Durante buena parte del año, los delfines mulares se mueven entre las olas frente a The Pass.
+De junio a noviembre, las ballenas jorobadas pasan muy cerca del cabo durante su migración. Sus soplidos se distinguen desde el césped del faro, sobre todo con prismáticos. Durante todo el año es habitual ver delfines entre las olas frente a The Pass y Wategos. Junto a la torre, las casas restauradas de los fareros se alquilan como alojamiento vacacional.
 
-Por debajo del faro, un camino señalizado desciende hasta el hito del punto más oriental (Most Easterly Point). Desde allí, rumbo al este, no hay más que océano abierto hasta Sudamérica. Fíjese en las aguas transparentes junto a las rocas: no es raro ver tortugas marinas asomando a la superficie.
+## Cuándo subir y dónde aparcar
 
-## La mejor hora
+El amanecer es el momento que más gente atrae. Como el promontorio es uno de los primeros lugares del continente que reciben el sol de la mañana, los caminantes ya recorren el sendero antes del alba. Si sube a esa hora, lleve una linterna para las escaleras.
 
-Muchos emprenden la subida para ver el amanecer, pues el cabo Byron es uno de los primeros lugares de la Australia continental en recibir la luz de la mañana. Subir a oscuras con una linterna frontal y contemplar desde el césped cómo cambia el color del cielo es todo un ritual en Byron.
+- **Aparcamiento:** El aparcamiento de la cima es pequeño y de pago, mediante máquina o aplicación. Abre de 8:00 a la puesta de sol y solo permite una hora al día por vehículo. Los fines de semana y en vacaciones escolares se llena enseguida. Las tarifas vigentes figuran en la entrada y en la web de NSW National Parks.
+- **Alternativa más económica:** Aparque cerca de Clarkes Beach o en el pueblo y suba andando.
+- **Horarios:** El promontorio está abierto día y noche, y el césped del faro, de 8:00 a la puesta de sol. El museo marítimo abre de 10:00 a 16:00. La cafetería está cerrada desde finales de mayo de 2026, así que lleve agua y desayuno.
+- **Normas de conducta:** No abandone las pasarelas ni los caminos vallados. Los bordes de los acantilados son inestables y la vegetación está protegida.
 
-Tampoco decepciona el final de la tarde, cuando una luz cálida se derrama sobre la bahía en dirección al monte Warning (Mount Warning), en el interior. Los horarios del aparcamiento, de las visitas a la torre y del acceso a las casas de los fareros varían a lo largo del año, por lo que conviene consultar la web del Servicio de Parques Nacionales y Vida Silvestre de Nueva Gales del Sur (NSW National Parks and Wildlife Service) antes de salir.
-
-## Cómo recorrer bien el circuito del cabo
-
-Los habituales tienen algunas costumbres que merece la pena imitar.
-
-- **Haga el circuito en el sentido de las agujas del reloj desde The Pass.** Así afrontará al principio la dura subida de escaleras y después bajará suavemente por la selva de Palm Valley.
-- **Evite el aparcamiento de la cima en las horas punta.** Dar vueltas buscando sitio hace perder más tiempo del que se ahorra sin caminar.
-- **Infórmese sobre las visitas a la torre.** Algunos días se organizan visitas guiadas al interior del faro; los horarios y las reservas figuran en la web del servicio de parques.
-- **No se salga del sendero señalizado.** Los acantilados se desmoronan con facilidad y por algo están vallados; además, en el matorral anidan aves.
-- **Lleve prismáticos en temporada de ballenas.** Un chorro lejano suele convertirse pocos minutos después en un salto.
-
-En Australia es habitual pagar con tarjeta, también en las máquinas del aparcamiento y en la pequeña cafetería situada cerca de las casas de los fareros. No se espera propina.
+Entre semana, a media mañana, cuando ya se han marchado quienes subieron al amanecer, lo normal es encontrar el césped más tranquilo y alguna plaza libre en el aparcamiento.
 
 ## Una mañana completa
 
-Combine la visita al faro con un baño. Al pie de la cara norte del promontorio se encuentra la playa de Wategos, lo bastante resguardada como para bañarse casi todos los días. Al comienzo del circuito, The Pass es una de las rompientes más conocidas del pueblo entre los aficionados al longboard.
+Combine la visita al faro con un baño. Al pie de la cara norte del promontorio se encuentra Wategos Beach, lo bastante resguardada como para bañarse casi todos los días. Al comienzo del circuito, The Pass es una de las rompientes más conocidas del pueblo entre los aficionados al longboard.
 
 Ya de vuelta en el pueblo, Jonson Street y Lawson Street quedan a un corto paseo de Main Beach, ideales para desayunar tras la subida al amanecer. Si va a pie desde el pueblo y añade una parada en la playa, calcule en total media jornada. Llegar en coche y limitarse a recorrer la cima lleva alrededor de una hora.

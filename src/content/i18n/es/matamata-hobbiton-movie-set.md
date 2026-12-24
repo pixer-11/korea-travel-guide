@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: matamata-hobbiton-movie-set
-srcHash: '210d63c921e7'
-title: 'Hobbiton Movie Set: guía de viaje de Matamata (4.7★)'
-description: En una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato, se encuentra el Hobbiton Movie Set. Con una valoración de 4.7★ (284 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: El Hobbiton Movie Set ocupa una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato. Solo puede visitarse con visita guiada, y todas comienzan con un trayecto en autocar lanzadera hasta el plató. Conviene reservar por internet antes de ir y calcular unas dos horas y media en total, autocar incluido. Los horarios de salida de cada semana figuran en la web oficial.
+srcHash: 'c7bf2634f407'
+title: 'Hobbiton Movie Set: guía de viaje de Matamata (4.8★)'
+description: En una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato, se encuentra el Hobbiton Movie Set. 4.8★ (27,632 reseñas). Qué se ve en la visita, de dónde sale y con cuánta antelación reservar.
+quickAnswer: El Hobbiton Movie Set ocupa una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato. Solo puede recorrerse con visita guiada. Dura unas dos horas y media desde el centro de recepción, e incluye la entrada a un agujero hobbit y una consumición en la posada del Dragón Verde. Reserve por internet con bastante antelación, sobre todo si va entre noviembre y abril.
 faq:
   - q: ¿Se puede visitar el Hobbiton Movie Set sin hacer una visita guiada?
-    a: No. El plató solo se visita con guía, y el acceso a la granja se hace en el autocar que sale de The Shire's Rest, en Buckland Road, o del Matamata i-SITE. La reserva se realiza por internet en la web oficial de Hobbiton Tours.
+    a: No. El plató solo se visita con guía. La mayoría de los grupos sale de The Shire's Rest, en Buckland Road, y una vez al día hay también una salida desde el Matamata Information Centre, en el pueblo. La reserva se realiza por internet en la web oficial de Hobbiton Tours.
   - q: ¿Cuánto dura la visita a Hobbiton?
-    a: El recorrido guiado estándar dura unas dos horas, incluida la consumición en la posada del Dragón Verde (Green Dragon Inn). Si se suman el registro y el trayecto en autocar de ida y vuelta, lo razonable es prever entre dos horas y media y tres horas en el lugar.
+    a: Unas dos horas y media desde The Shire's Rest, con diez minutos de autocar por trayecto y una consumición en la posada del Dragón Verde (Green Dragon Inn). Regístrese al menos 20 minutos antes de la salida. La visita que sale del Matamata Information Centre dura unas cuatro horas.
   - q: ¿Cómo se llega a Hobbiton desde Auckland?
     a: 'En coche se tarda unas 2 horas: hay que ir hacia el sur por la State Highway 1 y la SH27 hasta Buckland Road, cerca de Matamata. También puede reservarse una excursión de un día en autocar. Ninguna línea regular de autobús llega hasta el plató, pero The Shire''s Rest dispone de aparcamiento.'
   - q: ¿Cuál es la mejor época del año para visitar Hobbiton?
@@ -35,7 +35,7 @@ Las paradas que la mayoría viene a ver:
 - **El lago**, con el puente de doble arco y el molino
 - **Agujeros hobbit construidos a distintas escalas**, un truco con el que los actores parecían más grandes o más pequeños ante la cámara y cuyo funcionamiento explica el guía
 
-Casi todos los agujeros son fachadas con un espacio poco profundo tras la puerta. Los guías amenizan el paseo con anécdotas del rodaje y se detienen para que pueda hacer fotos desde los encuadres clásicos.
+Casi todos los agujeros del recorrido son fachadas con un espacio poco profundo tras la puerta. La excepción es Bagshot Row: ahora todas las visitas entran en una de sus dos casas hobbit amuebladas, con tiempo para ver las habitaciones. Los guías amenizan el paseo con anécdotas del rodaje y se detienen para que pueda hacer fotos desde los encuadres clásicos.
 
 ## Una consumición en el Dragón Verde
 
@@ -54,15 +54,15 @@ Tiempos aproximados en coche:
 - **Rotorua**: alrededor de una hora
 - **Tauranga**: alrededor de una hora
 
-Muchos viajeros lo incluyen en la jornada que separa Auckland de Rotorua. El aparcamiento está en el centro de recepción, The Shire's Rest. Algunas visitas salen también del Matamata i-SITE, en la calle Broadway del pueblo; este centro de información turística imita una casa de guarda de las películas. Compruebe, por tanto, desde qué punto sale su entrada.
+Muchos viajeros lo incluyen en la jornada que separa Auckland de Rotorua. El aparcamiento está en el centro de recepción, The Shire's Rest. Una vez al día hay también una salida desde el Matamata Information Centre, en el 45 de Broadway, en el centro del pueblo, un edificio que imita una casa de guarda de las películas. Compruebe desde qué punto sale la visita que ha reservado.
 
 ## Reserva de la visita y trayecto en lanzadera
 
-Reserve con antelación. Los turnos se agotan, sobre todo durante el verano neozelandés y las vacaciones escolares, y nunca se garantiza plaza a quien se presenta sin reserva. La compra se hace por internet en la web oficial de Hobbiton Tours, donde figuran los precios y la lista completa de modalidades; consúltela allí en lugar de fiarse de cifras antiguas.
+Reserve con antelación. Los turnos se agotan, sobre todo de noviembre a abril y en las vacaciones escolares, y nunca se garantiza plaza a quien se presenta sin reserva. La compra se hace por internet en la web oficial de Hobbiton Tours, donde figuran los precios y la lista completa de modalidades; consúltela allí en lugar de fiarse de cifras antiguas.
 
 Así se organiza la jornada:
 
-- **Llegue con tiempo** a su turno. Tras registrarse en The Shire's Rest o en el i-SITE, subirá al autocar a la hora indicada en su entrada.
+- **Llegue al menos 20 minutos antes.** Regístrese en The Shire's Rest o en el centro de información, recoja el billete del autocar y suba a la hora indicada.
 - **No se separe del grupo.** El plató solo se visita con guía, y no está permitido salirse del sendero ni abrir puertas por cuenta propia.
 - **Se acepta tarjeta** en la cafetería y en la tienda de recuerdos. En Nueva Zelanda la propina no es costumbre, así que basta con dar las gracias al guía.
 - **Haga preguntas.** Los guías conocen a fondo los detalles del rodaje, y preguntando se descubren las mejores historias.
@@ -77,7 +77,7 @@ El mal tiempo rara vez obliga a cancelar una visita a pie, aunque sí cambia el 
 
 ## Quedarse por Matamata
 
-Matamata es un pequeño pueblo lechero cuya calle principal está flanqueada de cafeterías y cuyo edificio más emblemático es el i-SITE. Resulta una parada cómoda para comer antes o después de la visita.
+Matamata es un pequeño pueblo lechero cuya calle principal está flanqueada de cafeterías y cuyo edificio más emblemático es el centro de información, con aspecto de casa de guarda. Resulta una parada cómoda para comer antes o después de la visita.
 
 Si dispone de media jornada libre:
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: matsuyama-matsuyama-general-park
-srcHash: '3e8fcbb336bd'
+srcHash: 'fbc46ec2b8c1'
 title: 'Parque General de Matsuyama: guía de viaje (4.2★)'
 description: 'En el barrio de Asahigaoka, al oeste de Matsuyama (Ehime), se extiende sobre una colina el amplio Parque General de Matsuyama. Valoración de 4.2★ (1,121 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Asahigaoka, al oeste de Matsuyama (Ehime), se extiende sobre una colina el amplio Parque General de Matsuyama. Cuenta con una torre mirador desde la que se domina la ciudad, una gran zona de juegos infantiles y una arboleda de cerezos. Abre todos los días de 9:00 AM a 5:00 PM. Entre semana reina la calma durante toda la jornada; si busca tranquilidad, evite los fines de semana entre las 10am y las 4pm.
+quickAnswer: En el barrio de Asahigaoka, al oeste de Matsuyama (Ehime), se extiende sobre una colina el amplio Parque General de Matsuyama. Cuenta con una torre mirador desde la que se domina la ciudad, una gran zona de juegos infantiles y una arboleda de cerezos. El parque no cierra ningún día y la torre abre de 9am a 5pm, o hasta las 7:30pm en julio y agosto. Entre semana reina la calma durante toda la jornada; si busca tranquilidad, evite los fines de semana entre las 10am y las 4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque General de Matsuyama?
-    a: Entre semana hay calma durante todo el horario de apertura, de 9am a 5pm. Los fines de semana la mayor afluencia se concentra entre las 10am y las 4pm; si solo puede ir en fin de semana, llegue a la apertura de las 9am.
+    a: Entre semana hay calma todo el día. Los fines de semana la mayor afluencia se concentra entre las 10am y las 4pm; si solo puede ir en fin de semana, llegue hacia las 9am, cuando abre la torre.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días, de lunes a domingo, de 9:00 AM a 5:00 PM. Al cerrar a las 5pm, no es posible ver el atardecer ni las vistas nocturnas.
+    a: El parque en sí no cierra ningún día. La torre mirador abre de 9am a 5pm, y hasta las 7:30pm en julio y agosto. El aparcamiento principal permanece abierto hasta las 8pm, o hasta las 9pm de julio a septiembre.
   - q: ¿Cómo se llega desde el centro de Matsuyama?
     a: El parque se encuentra en Asahigaoka, sobre una colina en la parte occidental de la ciudad. Lo más cómodo para subir es el taxi o el coche, y quienes conduzcan disponen de aparcamiento. Si va en autobús, consulte las líneas actuales de Iyotetsu hacia Asahigaoka y cuente con una caminata cuesta arriba.
   - q: ¿Cuándo florecen los cerezos en el parque?
@@ -42,9 +42,9 @@ Fuera de esas semanas, los cerezos siguen dando sombra a los senderos. A princip
 
 ## Cuándo subir
 
-La torre mirador y la oficina del parque abren de 9:00 AM a 5:00 PM durante todo el año. En 2022, la explanada mirador de la cima obtuvo el reconocimiento de Patrimonio de Vistas Nocturnas de Japón. Sin embargo, debido a la hora de cierre diaria del parque, ni el atardecer ni la ciudad iluminada que motivaron esa distinción pueden contemplarse en horario de visita.
+La torre mirador abre de 9am a 5pm, y hasta las 7:30pm en julio y agosto. En 2022, la explanada mirador de la cima obtuvo el reconocimiento de Patrimonio de Vistas Nocturnas de Japón, y se puede subir a pie hasta ella incluso cuando la torre ya ha cerrado. El aparcamiento principal está abierto hasta las 8pm, o hasta las 9pm de julio a septiembre, así que quien vaya en coche tiene tiempo de ver la ciudad iluminada. Desde el aparcamiento hay unos 15 minutos cuesta arriba. Si sube de noche, lleve una linterna.
 
-- **Entre semana:** tranquilidad durante todo el horario de apertura, de 9am a 5pm. Cualquier franja es buena.
+- **Entre semana:** tranquilidad todo el día. Cualquier franja es buena.
 - **Fines de semana:** la mayor afluencia se da entre las 10am y las 4pm. Procure no llegar en plena franja, que es cuando las familias llenan la zona de juegos y los senderos.
 - **Alternativa para el fin de semana:** llegue justo a las 9am y disfrutará de una hora aproximadamente antes de que se forme el gentío.
 
@@ -56,7 +56,7 @@ La dirección es 1-chōme Asahigaoka, Matsuyama, Ehime. El parque queda fuera de
 
 Si prefiere el transporte público, consulte antes de salir las líneas de autobús de Iyotetsu que van hacia Asahigaoka. Cuente con una caminata cuesta arriba desde la parada. Quienes vayan en coche encontrarán aparcamiento en el propio parque.
 
-Combinado con el castillo de Matsuyama, constituye una buena excursión de media jornada. Por la mañana, visite el castillo desde abajo; por la tarde, vuelva a contemplarlo desde la torre. Como la torre cierra todos los días a las 5pm, organice la tarde en función de ese horario.
+Combinado con el castillo de Matsuyama, constituye una buena excursión de media jornada. Por la mañana, visite el castillo desde abajo; por la tarde, vuelva a contemplarlo desde la torre. Como la torre cierra a las 5pm salvo en julio y agosto, organice la tarde en función de ese horario.
 
 ## Normas de cortesía para el pícnic en la ladera
 

@@ -1,6 +1,6 @@
 ---
 title: "Manco Capac Square: Aguas Calientes Travel Guide (4.6★)"
-description: Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. 4.6★ (4,725 reviews). What visitors say, hours, and tips.
+description: Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. 4.6★ (4,725 reviews). What's around it and how to fit it into a Machu Picchu day.
 country: "Peru"
 region: "Aguas Calientes"
 category: "attraction"
@@ -21,41 +21,35 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/516af55be4b0ac78bc19e59f"
 place:
-  id: "ChIJt61HnIOabZERP2J8d1FVX7E"
-  name: "Manco Capac Square"
-  address: "Ca. Collasuyo s/n, Aguas Calientes 08681, Peru"
+  id: ChIJt61HnIOabZERP2J8d1FVX7E
+  name: Manco Capac Square
+  address: Ca. Collasuyo s/n, Aguas Calientes 08681, Peru
   rating: 4.6
   userRatingsTotal: 4725
-  googleMapsUrl: "https://maps.google.com/?cid=12781028075886109247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12781028075886109247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -13.1542882
   lng: -72.5256101
-  phone: "+51 998 093 478"
-  openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
+  phone: +51 998 093 478
+  hoursOmitted: an open town square without gates
 tags:
   - "aguas calientes"
   - "night view"
-quickAnswer: "Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. Google currently lists it as open 7am–5pm. Plan on 20–30 minutes for the statue, the church and the mountain views, or use it as your meeting point before heading up to the ruins."
+quickAnswer: Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. It's an open square, so you can stop by at any hour. Plan on 20–30 minutes for the statue, the church and the mountain views, or use it as your meeting point before heading up to the ruins.
 faq:
-  - q: "Where is Manco Capac Square in Aguas Calientes?"
-    a: "It's on Calle Collasuyo, the main plaza of the town. From the train station, walk through the artisan market and up a few short blocks."
-  - q: "How long should I spend at the square?"
-    a: "About 20–30 minutes is enough to see the Pachacútec statue and the church and take photos of the mountains. Many visitors also use it as a meeting point before or after visiting Machu Picchu."
-  - q: "What are the opening hours?"
-    a: "Google currently lists the square as open 7am–5pm every day. Hours can change, so check before planning around a specific time."
-  - q: "Why is there a statue of Pachacútec in Manco Capac Square?"
-    a: "The bronze statue shows Pachacútec, the Inca ruler most associated with Machu Picchu. The square itself is named after Manco Cápac, the legendary founder of the Inca dynasty."
-  - q: "What's near the square?"
-    a: "The Machu Picchu bus stop on Avenida Hermanos Ayar, the Ministry of Culture ticket office, the artisan market and the hot springs at the top of Avenida Pachacútec are all within walking distance."
+  - q: Where is Manco Capac Square in Aguas Calientes?
+    a: It's on Calle Collasuyo, the main plaza of the town. From the train station, walk through the artisan market and up a few short blocks.
+  - q: How long should I spend at the square?
+    a: About 20–30 minutes is enough to see the Pachacútec statue and the church and take photos of the mountains. Many visitors also use it as a meeting point before or after visiting Machu Picchu.
+  - q: What are the opening hours?
+    a: It's the town's open square, with no gates, so you can walk through at any time of day.
+  - q: Why is there a statue of Pachacútec in Manco Capac Square?
+    a: The bronze statue shows Pachacútec, the Inca ruler most associated with Machu Picchu. The square itself is named after Manco Cápac, the legendary founder of the Inca dynasty.
+  - q: What's near the square?
+    a: The Machu Picchu bus stop on Avenida Hermanos Ayar, the Ministry of Culture ticket office, the artisan market and the hot springs at the top of Avenida Pachacútec are all within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## A plaza boxed in by cloud forest
 
@@ -78,7 +72,7 @@ Useful landmarks within a short walk:
 
 ## Fitting it into a Machu Picchu trip
 
-Most people pass through twice: once on arrival and again while waiting for a return train. Google currently lists the square's hours as 7am–5pm daily. That suits a morning stop before the bus up, or a mid-afternoon rest after you come back down from the ruins.
+Most people pass through twice: once on arrival and again while waiting for a return train. It never closes, so it works for a stop before the bus up in the morning or a rest after you come back down from the ruins.
 
 Guided tour groups commonly use the Pachacútec statue as their meeting point. That makes it the easiest place in town to find your guide or regroup with friends. Twenty to thirty minutes covers the statue, a look inside the church and photos of the surrounding peaks.
 

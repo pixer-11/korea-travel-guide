@@ -1,48 +1,59 @@
 ---
 lang: es
 slug: sokcho-seoraksan-national-park
-srcHash: '54020f723592'
+srcHash: 'de110887026e'
 title: 'Parque Nacional de Seoraksan: Guía de Viaje de Sokcho (4,5★)'
-description: 'El Parque Nacional de Seoraksan, en Sokcho, es la tercera cadena montañosa más alta de Corea, célebre por sus picos de granito, sus cascadas y su follaje otoñal, que alcanza su esplendor a mediados y finales de octubre. 4,5★ (1.295 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parque Nacional de Seoraksan, en Sokcho, es la tercera cadena montañosa más alta de Corea, célebre por sus picos de granito, sus cascadas y su follaje otoñal, que alcanza su esplendor a mediados y finales de octubre. Las puertas abren de 9:00 a 18:00 todos los días; el teleférico hasta la Fortaleza de Gwongeumseong es la forma más sencilla de contemplar los riscos de granito sin hacer una caminata completa. Conviene llegar un día de semana por la mañana si se quiere disfrutar de los senderos sin las multitudes de los autobuses turísticos.
+description: 'El Parque Nacional de Seoraksan se alza justo detrás de Sokcho: torres de granito, un paseo fácil por el valle, un teleférico y la tercera montaña más alta de Corea del Sur. Cuánto se tarda en cada sendero, a qué hora se puede empezar y cuáles cierran en primavera y a finales de otoño. 4,5★ (1.295 reseñas).'
+quickAnswer: El Parque Nacional de Seoraksan es un macizo de granito situado detrás de Sokcho, en la costa este. La entrada es gratuita. Los senderos cortos que parten de la entrada principal, Sogongwon, abren dos horas antes de la salida del sol y cierran al ponerse el sol. Para subir a la cumbre, la hora límite de acceso es anterior. Para ver el paisaje sin subir a pie, tome el teleférico de Gwongeumseong; para un paseo fácil, siga el arroyo hasta Biseondae, a 3 km por trayecto. Los bosques de los valles se tiñen de rojo y amarillo entre mediados y finales de octubre. La mayor afluencia se concentra en los fines de semana.
 faq:
   - q: ¿Cómo se llega al Parque Nacional de Seoraksan desde Sokcho?
-    a: Hay autobuses locales que salen de la Terminal de Autobuses Interurbanos de Sokcho hacia la entrada de Seoraksan; el trayecto dura entre 20 y 40 minutos aproximadamente, según el tráfico y la ruta.
+    a: Tome el autobús urbano 7 o 7-1 hasta Sogongwon, la entrada principal del parque. El trayecto dura entre 20 y 40 minutos, según el tráfico, y la entrada está a unos tres minutos a pie de la parada.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque funciona de 9:00 a 18:00 todos los días de la semana; conviene planificar la caminata para terminarla bastante antes del cierre.
+    a: No hay una única hora de cierre. Los senderos cortos que salen de Sogongwon (Biseondae, Ulsanbawi, las cascadas) están abiertos desde dos horas antes del amanecer hasta la puesta de sol. En las rutas de alta montaña hay una hora límite de acceso. Si sube a la cumbre desde Osaek, salga antes de las 12:00 de abril a octubre y antes de las 11:00 de noviembre a marzo.
   - q: ¿Cuándo es la mejor época para ver el follaje otoñal?
-    a: El color alcanza su punto máximo generalmente a mediados y finales de octubre, que es también el tramo más concurrido y con más multitudes del año.
+    a: En los valles, entre mediados y finales de octubre. Las hojas empiezan a cambiar de color en la cumbre a finales de septiembre y, poco a poco, el cambio se extiende ladera abajo. Vaya entre semana si puede, porque los fines de semana de octubre son los días con más gente del año.
   - q: ¿Es necesario subir hasta la cumbre para disfrutar de las vistas?
-    a: No. El teleférico de Gwongeumseong llega en pocos minutos a una cresta de granito cerca de un antiguo emplazamiento de fortaleza, y el sendero llano de Biseondae alcanza una cascada en menos de una hora.
+    a: No. El teleférico sube en unos cinco minutos hasta los 699 metros, y desde allí se tarda entre 10 y 20 minutos a pie en llegar a la roca desnuda de Gwongeumseong, con los acantilados a un lado y el mar al otro.
   - q: ¿Cómo se pueden evitar las multitudes?
-    a: Conviene llegar justo cuando abren las puertas, a las 9 de la mañana; así se evitan tanto los autobuses turísticos procedentes de Seúl como los grupos de excursionistas locales que se acumulan a media mañana, especialmente los fines de semana de otoño.
+    a: Empiece temprano. Se puede caminar antes de que salga el sol, mucho antes de que lleguen los autobuses turísticos. Los fines de semana y festivos de otoño con más tráfico, el ayuntamiento puede desviar los coches a los aparcamientos gratuitos B y C y ofrecer un servicio gratuito de autobús hasta Sogongwon. En 2026, el dispositivo estuvo en vigor del 3 de octubre al 8 de noviembre.
 ---
 
-Los picos de granito se alzan verticales sobre el bosque durante el trayecto hacia la aldea de Seorak-dong, y ese primer vistazo resume todo el atractivo de Seoraksan. Se trata de la tercera cadena montañosa más alta de Corea, parte de las montañas Taebaek, y el parque nacional envuelve una enorme porción de la provincia de Gangwon-do.
+Cuando el autobús entra en Seorak-dong, las torres de granito se levantan rectas por encima del bosque. Detrás, la sierra sube hasta el Daecheongbong, que con 1.708 metros es la tercera montaña más alta de Corea del Sur. El mar queda a menos de media hora por carretera, y por eso casi todo el mundo duerme en Sokcho y sube a pasar el día.
 
-La ciudad de Sokcho se encuentra justo en la puerta oriental del parque, por lo que la mayoría de los visitantes se alojan allí en lugar de hacerlo dentro del propio parque. Los autobuses que salen de la Terminal de Autobuses Interurbanos de Sokcho llegan a la entrada de Seoraksan en unos 20 a 40 minutos. Las puertas permanecen abiertas de 9:00 a 18:00 todos los días de la semana, sin excepciones, así que conviene planificar la caminata para terminarla antes del cierre.
+## Elija su sendero
 
-## El teleférico frente a la caminata
+Casi todo empieza en Sogongwon, la entrada principal del lado de Sokcho. Las distancias y los tiempos son los que da el propio parque, solo de ida.
 
-La mayoría de los visitantes prescinde de la cumbre y prefiere subir en el teleférico de Gwongeumseong. Este los eleva hasta una cresta cercana a la Fortaleza de Gwongeumseong, una antigua fortificación de tierra de la era Silla, desde donde se disfrutan vistas sobre los acantilados de granito y, en días claros, sobre el Mar del Este.
+- **Biseondae:** 3 km, alrededor de 1 hora y 20 minutos. Es la ruta más sencilla. El sendero bordea el arroyo hasta llegar a una amplia roca lisa al pie de los acantilados.
+- **Mirador de las cascadas de Towangseong:** 2,8 km, 1 hora y 30 minutos. De camino se pasa por dos cascadas más pequeñas, Yukdam y Biryong. Los últimos 400 metros son escalones empinados.
+- **Ulsanbawi:** 3,8 km, 2 horas. Durante la primera hora, la pendiente es suave hasta llegar a Heundeulbawi, un peñasco que se balancea al empujarlo. Después queda una hora de subida por escaleras hasta lo alto de una pared de granito, desde donde se divisan Sokcho y el mar.
+- **Daecheongbong, la cumbre:** reserve el día entero. La ruta más corta parte de Osaek, al sur del parque. La subida, de 5 km, lleva unas 4 horas por un sendero con largos tramos de empinados escalones de piedra. Regrese por el mismo camino. Desde Sogongwon, la subida a la cima es de 11 km y lleva unas 6 horas y 40 minutos. La ruta de dos días que recomienda el parque termina en Osaek y suma 16 km. Reserve plaza en un refugio con antelación y planifique el regreso desde Osaek.
 
-La ruta completa hasta el Pico Daecheongbong (1.708 m) es un desafío muy distinto: entre 7 y 8 horas de ida y vuelta desde Sogongwon, con un tramo final empinado, recomendable solo si se sale temprano y se ha consultado antes el pronóstico del tiempo. La Roca Ulsanbawi ofrece una opción intermedia: una exigente pero gratificante subida por escalones de piedra de unas 3 a 4 horas de ida y vuelta, que culmina con una vista de la pared rocosa.
+## A qué hora se puede empezar
 
-Biseondae, por su parte, es la opción sencilla: un paseo llano y pavimentado de 30 a 40 minutos hasta una cascada y unas formaciones rocosas, que puede hacerse incluso con sandalias.
+Los senderos de Sogongwon a Biseondae, Ulsanbawi y las cascadas abren dos horas antes de la salida del sol y cierran al ponerse el sol. A Gwongeumseong solo se puede acceder mientras funciona el teleférico.
 
-## Cuándo ir en realidad
+En las rutas de alta montaña se limita el horario de acceso para que los excursionistas puedan regresar antes de que anochezca. Desde Osaek se puede iniciar la subida a la cumbre de 3:00 a 12:00 de abril a octubre y de 4:00 a 11:00 de noviembre a marzo. Para continuar por el valle de Cheonbuldong hacia el refugio de Yangpok, pase por Biseondae antes de las 14:00 de abril a octubre y antes de las 12:00 de noviembre a marzo.
 
-El color otoñal suele alcanzar su punto máximo a mediados y finales de octubre, que es también cuando el parque registra más afluencia y cuando se añaden servicios extra de autobuses desde Seúl. En primavera florecen las azaleas en las laderas bajas; el verano es verde pero húmedo, con tormentas frecuentes por la tarde en la montaña. El invierno cierra algunos senderos de las zonas altas tras las nevadas, así que conviene comprobar las condiciones antes de intentar subir al Daecheongbong fuera de los meses más templados.
+En las épocas más secas, las rutas de alta montaña permanecen cerradas varias semanas por riesgo de incendio. En 2026, los cierres se prolongaron del 4 de marzo al 15 de mayo y del 15 de noviembre al 15 de diciembre. Las restricciones por riesgo de incendio no afectaron a los senderos de Biseondae, Ulsanbawi ni las cascadas. Las tormentas y la nieve pueden cerrar cualquier sendero de un momento a otro, así que consulte los avisos del parque la noche anterior.
 
-El parque es muy conocido a nivel nacional, no un secreto tranquilo, pero aun así es posible evitar lo peor de las multitudes. Llegar justo cuando abren las puertas, a las 9 de la mañana, suele permitir adelantarse tanto a los autobuses turísticos procedentes de Seúl como a los grupos de excursionistas locales que se acumulan a media mañana.
+## El teleférico de Gwongeumseong
 
-## Orientarse a la llegada
+El teleférico sale de Sogongwon y sube a 699 metros en unos cinco minutos. Como no hay sendero para subir ni bajar a pie, solo se venden billetes de ida y vuelta. Desde la estación superior se camina entre 10 y 20 minutos hasta una amplia cúpula de roca desnuda. Apenas quedan restos de la muralla de la fortaleza de piedra construida en la época de Goryeo.
 
-El Templo de Sinheungsa se encuentra a poca distancia a pie de la entrada principal por el lado de Sokcho, y allí se alza una gran estatua de Buda de bronce que la mayoría de los visitantes fotografía antes de continuar. Es también el punto donde la señalización de los senderos se divide hacia Biseondae, Ulsanbawi y la estación del teleférico, por lo que resulta una parada natural para orientarse al inicio.
+Los billetes se venden en la estación el mismo día y no se pueden reservar. Los fines de semana de otoño la espera puede ser de horas, así que compre primero el billete y visite el templo mientras tanto. Con viento fuerte no funciona. El horario de cada día se publica en la web del teleférico.
 
-- Conviene comprar los boletos del teleférico en la estación base, ya que pueden agotarse los fines de semana de otoño; lo mejor es llegar temprano o comprobar la disponibilidad del mismo día antes de definir el plan.
-- Para Ulsanbawi o Daecheongbong es recomendable usar calzado adecuado de senderismo, ya que los escalones de piedra se vuelven resbaladizos después de la lluvia.
-- Conviene llevar efectivo en billetes pequeños para los puestos de comida junto al sendero cerca de Biseondae, que no siempre aceptan tarjetas.
-- Si se intenta llegar a Daecheongbong, es aconsejable llevar una linterna frontal, ya que un grupo lento puede fácilmente terminar el descenso después del atardecer.
+## El gran Buda y Sinheungsa
 
-Las tarifas de entrada son modestas y suelen pagarse en la puerta; conviene confirmar el precio actual en el lugar, ya que las tarifas del parque cambian de tiempo en tiempo. La mayoría de los visitantes que llegan desde Sokcho para el día dedican entre 3 y 4 horas a la combinación de teleférico y Biseondae, o bien una jornada completa si incluyen Ulsanbawi o la cumbre.
+A pocos minutos a pie de la entrada se alza una estatua de bronce de Buda sentado, de más de 14 metros de altura. Un poco más adelante está el templo de Sinheungsa. En la bifurcación junto al puente de Sinheung, tome el camino de la derecha hacia el templo para llegar a Ulsanbawi. Para Biseondae, tome el de la izquierda, junto al arroyo.
+
+## Estación por estación
+
+Cuando los árboles de Sogongwon empiezan a cambiar de color, el mejor momento para ver el follaje otoñal en la cumbre ya ha pasado. En primavera florecen las azaleas en las laderas bajas, mientras las rutas de alta montaña siguen cerradas. En verano, el bosque se llena de verdor, la humedad es alta y suele haber tormentas por la tarde. En invierno nieva y hay pocos visitantes. Los senderos de menor altitud suelen permanecer abiertos, salvo en caso de mal tiempo.
+
+## Antes de ir
+
+- **Entrada:** gratuita. El parque nacional dejó de cobrar en 2007 y el templo, en 2023. Se pagan el aparcamiento y el teleférico.
+- **Calzado:** para Biseondae bastan unas zapatillas. Para Ulsanbawi y todo lo que esté más arriba, lleve botas, porque los escalones de piedra resbalan después de la lluvia. En invierno, lleve también unos microcrampones que se ajusten al calzado.
+- **Linterna frontal:** imprescindible para la cumbre. Se sale de noche, y los grupos lentos también bajan de noche.
+- **Tiempo:** el teleférico y Biseondae ocupan juntos medio día. Ulsanbawi, unas cuatro horas entre ida y vuelta.

@@ -19,52 +19,46 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Main_Beach_and_Cape_Byron,_Byron_Bay,_New_South_Wales,_Australia_(Ank_Kumar,_Infosys_Limited)_01.jpg"
 place:
-  id: "ChIJV2zTv9djkGsRuvAUKopZvtQ"
-  name: "Cape Byron"
-  address: "Byron Bay NSW 2481, Australia"
+  id: ChIJV2zTv9djkGsRuvAUKopZvtQ
+  name: Cape Byron
+  address: Byron Bay NSW 2481, Australia
   rating: 4.8
   userRatingsTotal: 187
-  googleMapsUrl: "https://maps.google.com/?cid=15329788631562121402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15329788631562121402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -28.6383938
   lng: 153.6361451
-  phone: "+61 1300 072 757"
-  openingHours:
-    - "Monday: 9:30 AM – 4:30 PM"
-    - "Tuesday: 9:30 AM – 4:30 PM"
-    - "Wednesday: 9:30 AM – 4:30 PM"
-    - "Thursday: 9:30 AM – 4:30 PM"
-    - "Friday: 9:30 AM – 4:30 PM"
-    - "Saturday: 9:30 AM – 4:30 PM"
-    - "Sunday: 9:30 AM – 4:30 PM"
+  phone: +61 1300 072 757
+  hoursOmitted: The headland is open at all hours; Google files the information centre (9:30am-4:30pm) under it
 tags:
   - "byron bay"
   - "old quarter"
-quickAnswer: "Cape Byron in Byron Bay is the easternmost point of mainland Australia: a forested headland with a white 1901 lighthouse and a loop walking track about 3 km from the town centre. Its listed hours are 9:30am to 4:30pm every day. The best time to go is June to November, when humpback whales pass close to the cliffs, and walking in from town saves you the hunt for limited lighthouse parking."
+quickAnswer: 'Cape Byron in Byron Bay is the easternmost point of mainland Australia: a forested headland with a white 1901 lighthouse and a loop walking track about 3 km from the town centre. It never closes, so you can be up there for sunrise. The best time to go is June to November, when humpback whales pass close to the cliffs, and walking in from town saves you the hunt for limited lighthouse parking.'
 faq:
-  - q: "How long does the Cape Byron walk take?"
-    a: "The loop is roughly 3.7 km and takes about two hours with stops at the lookouts, Wategos Beach and the lighthouse. There are many steps, some of them steep."
-  - q: "When is the best time to see whales at Cape Byron?"
-    a: "Humpback whales migrate past between June and November. Fishermans Lookout and the Most Easterly Point are good places to watch. Dolphins are often seen off the Pass all year."
-  - q: "Where do I park for Cape Byron Lighthouse?"
-    a: "There is a small paid car park near the lighthouse at the top of Lighthouse Road, and paid parking at the Captain Cook Lookout. Rates are posted at the machines. Spaces are limited, so walking in from town along Clarkes Beach is often easier."
-  - q: "What are Cape Byron's opening hours?"
-    a: "The listed hours are 9:30am to 4:30pm, seven days a week. Plan to finish your walk within that window."
-  - q: "What else is nearby?"
-    a: "Wategos Beach and the Pass are on the loop itself. Julian Rocks marine reserve lies offshore, and Main Beach and the Byron Bay town centre are about 3 km away along the beachfront."
+  - q: How long does the Cape Byron walk take?
+    a: The loop is roughly 3.7 km and takes about two hours with stops at the lookouts, Wategos Beach and the lighthouse. There are many steps, some of them steep.
+  - q: When is the best time to see whales at Cape Byron?
+    a: Humpback whales migrate past between June and November. Fishermans Lookout and the Most Easterly Point are good places to watch. Dolphins are often seen off the Pass all year.
+  - q: Where do I park for Cape Byron Lighthouse?
+    a: The small paid car park at the lighthouse is open from 8am to sunset, with a limit of one hour a day per vehicle. That is too short for the loop. To walk all of it, park lower down at Captain Cook Lookout or the Pass, or come on foot from town along Clarkes Beach.
+  - q: What are Cape Byron's opening hours?
+    a: The headland and the track are open day and night, though the park can close them in bad weather or when the fire danger is high. The lighthouse lawn is open from 8am to sunset, the maritime museum from 10am to 4pm, and the information centre from 9:30am to 4:30pm (closed on Christmas Day).
+  - q: What else is nearby?
+    a: Wategos Beach and the Pass are on the loop itself. Julian Rocks marine reserve lies offshore, and Main Beach and the Byron Bay town centre are about 3 km away along the beachfront.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Where the continent runs out
 
 Cape Byron is where mainland Australia stops. A short timber boardwalk leads you down to a marker at the Most Easterly Point. Past it there is nothing but the Pacific.
 
-The headland is protected as a nature reserve. Coastal rainforest and wind-cut heath cover the slopes, and the white Victorian lighthouse sits on top. Below you, the swell breaks against dark rock. On a clear day you can look inland to the jagged outline of Wollumbin (Mount Warning).
+The headland is protected as the Walgun Cape Byron State Conservation Area. Coastal rainforest and wind-cut heath cover the slopes, and the white Victorian lighthouse sits on top. Below you, the swell breaks against dark rock. On a clear day you can look inland to the jagged outline of Wollumbin (Mount Warning).
 
 ## The lighthouse on the summit
 
-Cape Byron Lighthouse was finished in 1901. It is a squat white tower built from concrete blocks, and it is often described as the most powerful lighthouse in Australia. The old keepers' cottages sit around it, and the head keeper's cottage now holds a small maritime display and visitor information.
+Cape Byron Lighthouse was finished in 1901. It is a squat white tower built from concrete blocks, and it is often described as the most powerful lighthouse in Australia. The old keepers' cottages sit around it, and the keeper's office at the foot of the tower is now a small maritime museum.
 
 You can't miss it. It is the fixed point every other view on the headland is measured against. You'll see it from Wategos Beach, from the Pass, and from the top of the stairs.
 
@@ -92,18 +86,18 @@ Offshore, the rocky outcrop of Julian Rocks is a marine reserve and a well-known
 
 Walk in if you can. From the Byron Bay town centre, follow the beach path along Main Beach and Clarkes Beach to the Captain Cook Lookout. You'll join the loop without ever moving the car.
 
-If you drive, Lighthouse Road winds up to a small paid car park near the summit. It has only a limited number of spaces. The machines at the car park show the current rates. There is also paid parking near the Captain Cook Lookout.
+If you drive, Lighthouse Road winds up to a small paid car park near the summit. It has few spaces, opens from 8am to sunset, and lets you stay for one hour a day. That's enough for the lighthouse but not for the loop. The machines show the current rates. There is also paid parking near the Captain Cook Lookout.
 
-Plan your visit around the listed hours of 9:30am to 4:30pm, which are the same every day. Give yourself enough of that window to finish the loop without hurrying the stairs.
+The headland itself never closes, so come for sunrise if you can. This is one of the first places on the Australian mainland to get the morning sun. Bring a torch, because the track isn't lit. The maritime museum opens at 10am and the information centre at 9:30am.
 
 ## Reading the headland like a regular
 
 People who walk this loop often have a few habits worth copying:
 
-- **Go anticlockwise from Clarkes Beach.** The climb comes early and the downhill run to Tallow and back is easier on your legs.
+- **Go by the Pass and Wategos first.** The hard climb is over by the time you reach the lighthouse, and the way back is a gentle walk down through the forest on the Tallow Ridge track.
 - **Stop at Fishermans Lookout and wait.** Whale spotting is patient work. Scan the water for ten minutes rather than glancing and moving on.
 - **Keep to the formed path.** The cliff edges are unstable, and the heath is protected habitat.
 - **Pack binoculars in whale season.** They turn a distant spout into a visible animal.
-- **Swim at Wategos and check the conditions first.** Swim only where the beach is patrolled and conditions are calm. The water around the Pass has strong currents.
+- **Look for the flags before you swim.** Wategos and the Pass have lifeguards only in the December to January and Easter holidays. Main Beach in town has them all year. The water around the Pass has strong currents.
 
 Leave the headland as you found it. It is a conservation area, and dogs are not allowed on the track.

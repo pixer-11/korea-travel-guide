@@ -74,6 +74,21 @@ export function noteLive(index, slug, fm) {
 }
 
 /**
+ * Has someone already chosen which of the two stays? A hold whose `heldFinal`
+ * names the live post is that decision, written down: every release path reads
+ * heldFinal and refuses, so the pair is no longer an open question and
+ * reporting it every night only buries the pairs that are. A note that names
+ * some other post decides nothing about this one.
+ * @param {any} fm the held post's frontmatter
+ * @param {string | null} twin slug of the live post
+ */
+export function twinDecided(fm, twin) {
+  if (!twin || fm?.heldReason !== 'duplicate') return false;
+  const slugs = String(fm.heldFinal ?? '').match(/[a-z0-9]+(?:-[a-z0-9]+)+/g) ?? [];
+  return slugs.includes(twin);
+}
+
+/**
  * Slug of a live post covering the same venue as this one, or null.
  *
  * Same two keys the publish gate uses, in the same order: Google's place.id

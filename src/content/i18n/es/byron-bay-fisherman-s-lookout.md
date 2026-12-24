@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: byron-bay-fisherman-s-lookout
-srcHash: '856a9db16416'
+srcHash: 'ad0a11e851e4'
 title: 'Fisherman''s Lookout: guía de viaje de Byron Bay (4.7★)'
 description: 'En Byron Bay, el Fisherman''s Lookout es un pequeño mirador en el promontorio que domina The Pass, sobre el sendero Cape Byron Walking Track, con vistas a las playas Clarkes y Main y, al fondo, el pueblo. Valoración de 4.7★ (257 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Byron Bay, el Fisherman's Lookout es un pequeño mirador en el promontorio que domina The Pass, sobre el sendero Cape Byron Walking Track. Desde allí, la vista recorre las playas Clarkes y Main hasta el pueblo. Merece la pena por los surfistas que cabalgan la ola de punta, los delfines en las aguas poco profundas y, en temporada de migración, las ballenas jorobadas. Los fines de semana, entre las 9am y las 5pm, suele haber más gente, así que conviene evitar esa franja; los momentos más tranquilos acostumbran a ser las noches entre semana, de 10pm a 11pm.
+quickAnswer: En Byron Bay, el Fisherman's Lookout es un pequeño mirador en el promontorio que domina The Pass, sobre el sendero Cape Byron Walking Track. Desde allí, la vista recorre las playas Clarkes y Main hasta el pueblo. Merece la pena por los surfistas que cabalgan la ola de punta, los delfines en las aguas poco profundas y, en temporada de migración, las ballenas jorobadas. Los fines de semana, entre las 9am y las 5pm, suele haber más gente, así que conviene evitar esa franja y, si puede, ir entre semana a primera hora.
 faq:
   - q: ¿Dónde se encuentra exactamente el Fisherman's Lookout?
     a: Está en el promontorio, justo encima de The Pass, al comienzo del Cape Byron Walking Track, entre el aparcamiento de The Pass y la playa de Wategos. Mira hacia el oeste, sobre las playas Clarkes y Main, en dirección al pueblo de Byron Bay.
   - q: ¿Cuál es el mejor momento para encontrarlo tranquilo?
-    a: Lo más habitual es que haya menos gente las noches entre semana, entre las 10pm y las 11pm. Los fines de semana, en cambio, la mayor afluencia se concentra de 9am a 5pm, por lo que es preferible evitar ese horario. Si quiere ir con luz de día, las primeras horas de la mañana entre semana son un buen término medio.
+    a: Las primeras horas de la mañana entre semana. Los fines de semana, la mayor afluencia se concentra de 9am a 5pm; si solo puede ir entonces, llegue antes de las 9am.
   - q: ¿Cómo se llega sin coche?
     a: Desde Main Beach, camine por la arena hacia el este, dejando atrás Clarkes Beach, hasta llegar a The Pass; desde el centro se tarda unos 30 minutos. Después basta con subir el sendero durante unos minutos hasta el mirador.
   - q: ¿En qué época se ven ballenas desde el mirador?
@@ -48,7 +48,7 @@ Si decide continuar, el camino cruza el promontorio hasta la playa de Wategos y 
 
 Más que la subida, lo que cuenta es elegir bien la hora. Los fines de semana, entre las 9am y las 5pm, el sendero y el aparcamiento suelen estar en su momento de máxima afluencia, de modo que esa es la franja que conviene evitar.
 
-Por lo general, la mayor tranquilidad se encuentra las noches entre semana, entre las 10pm y las 11pm. Según Google, el mirador está abierto las 24 horas, pero el sendero carece de iluminación. Si sube de noche para ver las estrellas sobre la bahía y el haz del faro barriendo el promontorio, lleve una linterna.
+Al mirador se puede subir a cualquier hora, pero el sendero carece de iluminación. Si sube de noche para ver las estrellas sobre la bahía y el haz del faro barriendo el promontorio, lleve una linterna.
 
 Para ir de día y con menos gente, lo más sensato es elegir las primeras horas de la mañana entre semana. El sol sale a su espalda, sobre el cabo, e ilumina las playas de abajo. Esta plataforma es una parada más tranquila que el faro de lo alto del cabo, así que basta con esperar unos minutos para conseguir sitio junto a la barandilla.
 

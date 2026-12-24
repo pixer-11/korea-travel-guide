@@ -59,20 +59,21 @@ place:
 tags:
   - "byron bay"
   - "night view"
-quickAnswer: "Fisherman's Lookout in Byron Bay is a small headland viewpoint above The Pass on the Cape Byron Walking Track, looking back along Clarkes and Main beaches toward town. Come for surfers on the point break, dolphins in the shallows and humpback whales in migration season. Avoid weekends between 9am and 5pm, when it's typically busiest; weekday evenings from 10pm to 11pm are usually the quietest."
+quickAnswer: Fisherman's Lookout in Byron Bay is a small headland viewpoint above The Pass on the Cape Byron Walking Track, looking back along Clarkes and Main beaches toward town. Come for surfers on the point break, dolphins in the shallows and humpback whales in migration season. Avoid weekends between 9am and 5pm, when it's typically busiest, and come early on a weekday morning if you can.
 faq:
-  - q: "Where exactly is Fisherman's Lookout?"
-    a: "It's on the headland directly above The Pass, at the start of the Cape Byron Walking Track between The Pass car park and Wategos Beach. It looks west across Clarkes and Main beaches toward Byron Bay town."
-  - q: "When is the quietest time to visit?"
-    a: "It's usually quietest on weekday evenings between 10pm and 11pm. Weekends are typically busiest from 9am to 5pm, so avoid that window. Early weekday mornings are a good daylight compromise."
-  - q: "How do I get there without a car?"
-    a: "Walk east along the sand from Main Beach past Clarkes Beach to The Pass, about 30 minutes from the town centre. Then follow the track uphill for a few minutes to the lookout."
-  - q: "When can I see whales from the lookout?"
-    a: "Humpback whales pass Cape Byron on their migration roughly from June to November. Bring binoculars and look for spouts beyond the surf break. Dolphins can turn up at any time of year."
-  - q: "What's nearby?"
-    a: "The walking track continues to Wategos Beach and Cape Byron Lighthouse, then loops back past Captain Cook Lookout. Allow two to three hours for the full circuit."
+  - q: Where exactly is Fisherman's Lookout?
+    a: It's on the headland directly above The Pass, at the start of the Cape Byron Walking Track between The Pass car park and Wategos Beach. It looks west across Clarkes and Main beaches toward Byron Bay town.
+  - q: When is the quietest time to visit?
+    a: Early on a weekday morning. Weekends are typically busiest from 9am to 5pm, so come before 9am if a weekend is your only option.
+  - q: How do I get there without a car?
+    a: Walk east along the sand from Main Beach past Clarkes Beach to The Pass, about 30 minutes from the town centre. Then follow the track uphill for a few minutes to the lookout.
+  - q: When can I see whales from the lookout?
+    a: Humpback whales pass Cape Byron on their migration roughly from June to November. Bring binoculars and look for spouts beyond the surf break. Dolphins can turn up at any time of year.
+  - q: What's nearby?
+    a: The walking track continues to Wategos Beach and Cape Byron Lighthouse, then loops back past Captain Cook Lookout. Allow two to three hours for the full circuit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Above The Pass, facing back toward town
@@ -105,7 +106,7 @@ If you keep going, the track continues over the headland to Wategos Beach and th
 
 Timing matters more than the climb. Weekends are typically busiest between 9am and 5pm, when the track and car park are at their fullest. On a weekend, that's the window to avoid.
 
-It usually gets quietest on weekday evenings between 10pm and 11pm. Google lists the lookout as open 24 hours, but the track is unlit. Bring a torch if you come up after dark for the stars over the bay and the lighthouse beam sweeping the headland.
+You can walk up at any hour, but the track is unlit. Bring a torch if you come up after dark for the stars over the bay and the lighthouse beam sweeping the headland.
 
 For daylight with fewer people, early weekday mornings are the sensible choice. The sun rises behind you on the cape and lights the beaches below. Compared with the lighthouse at the top of the cape, this platform stays a quieter stop, so a few minutes' wait usually gets you a spot at the rail.
 

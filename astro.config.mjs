@@ -595,6 +595,12 @@ export function regionRedirects() {
     // The concert was moved from 28 November 2026 to 2 April 2027; the first guide
     // still told it as a night that had happened.
     ['giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza', 'giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza'],
+    // One place under two Google listings, so it was written twice (found 24 Dec by
+    // comparing coordinates). Lighthouse: Bing has 65 views and a click for the kept
+    // address and none for the other, so the kept page took over the corrected text.
+    ['byron-bay-cape-byron-lighthouse', 'byron-bay-byron-bay-lighthouse'],
+    // No record for either in Google or Bing: the plain address stays.
+    ['matamata-hobbitontm-movie-set-tours', 'matamata-hobbiton-movie-set'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule
