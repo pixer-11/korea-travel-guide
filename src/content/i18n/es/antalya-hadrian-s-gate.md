@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-hadrian-s-gate
-srcHash: 'f3efc392ba3d'
+srcHash: '0dc5fae18b22'
 title: 'Puerta de Adriano: guía de viaje de Antalya'
 description: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano.'
 quickAnswer: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano. Es gratuita, al aire libre, y basta con 15-20 minutos para verla con calma, aunque merece la pena combinarla con un paseo por las callejuelas de Kaleiçi. Ve a primera hora de la mañana o después del atardecer para evitar los grupos turísticos y el calor del mediodía que llenan la puerta a media mañana.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego desde el centro de Antalya?
     a: Toma el tranvía Antray hasta la parada Kalekapısı, que te deja justo en los arcos, o camina por Atatürk Caddesi desde el puerto deportivo o la zona de Konyaaltı.
   - q: ¿Qué más hay cerca?
-    a: El antiguo puerto de Kaleiçi, la Torre de Hıdırlık, la torre del reloj (Saat Kulesi) y el Museo Arqueológico de Antalya están todos a poca distancia a pie o a un corto trayecto en tranvía.
+    a: El antiguo puerto de Kaleiçi, la Torre de Hıdırlık y la torre del reloj (Saat Kulesi) están todos a poca distancia a pie. El Museo Arqueológico de Antalya está cerrado hasta que abra su nuevo edificio, previsto para 2027.
 ---
 
 ## Por qué ir
@@ -56,4 +56,4 @@ Los cafés justo dentro de las murallas son un buen sitio para sentarte con un t
 
 ## Qué visitar cerca
 
-Más allá de las callejuelas de Kaleiçi, el Museo Arqueológico de Antalya está a un breve trayecto en tranvía o taxi y ofrece un contexto muy útil sobre lo que acabas de ver; muchas de las estatuas y frisos que en su día adornaron monumentos como la Puerta de Adriano terminaron allí. El antiguo puerto, a cinco o diez minutos a pie cuesta abajo a través del casco antiguo, es un lugar ideal para terminar la visita con vistas al mar.
+El Museo Arqueológico de Antalya, donde se exponían las estatuas romanas de la región, está cerrado. El edificio antiguo se demolió en 2025 y el nuevo está previsto para 2027. El antiguo puerto, a cinco o diez minutos a pie cuesta abajo a través del casco antiguo, es un lugar ideal para terminar la visita con vistas al mar.

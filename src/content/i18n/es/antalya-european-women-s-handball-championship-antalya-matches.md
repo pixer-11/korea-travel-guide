@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-european-women-s-handball-championship-antalya-matches
-srcHash: '4e62f64840c3'
+srcHash: 'dc37e37f2b8e'
 title: 'Campeonato de Europa Femenino de Balonmano (partidos en Antalya): fechas, entradas y sede (Antalya)'
 description: Antalya (Turquía) acoge partidos de la fase de grupos del Campeonato de Europa Femenino de Balonmano de 2026, un torneo repartido entre varios países anfitriones cuyas fechas son del 3 al 20 de diciembre.
 quickAnswer: Antalya (Turquía) acoge partidos de la fase de grupos del Campeonato de Europa Femenino de Balonmano de 2026, un torneo repartido entre varios países anfitriones cuyas fechas son del 3 al 20 de diciembre. La organización corre a cargo de la Federación Europea de Balonmano (EHF), que publica en su web oficial del EHF EURO el calendario de partidos, la sede de Antalya y los enlaces para comprar entradas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Antalya en diciembre?
     a: 'Las temperaturas son suaves, pero llueve a menudo: diciembre es uno de los meses más lluviosos del año en la ciudad. La mayoría de los visitantes lleva en la maleta una prenda impermeable ligera en lugar de ropa de playa.'
   - q: ¿Qué se puede ver en Antalya entre partido y partido?
-    a: En una mañana o una tarde libre caben sin problema el casco antiguo de Kaleiçi con la Puerta de Adriano, el Museo Arqueológico de Antalya, las cascadas de Düden o los yacimientos antiguos de Perge y Aspendos, al este de la ciudad.
+    a: En una mañana o una tarde libre caben sin problema el casco antiguo de Kaleiçi con la Puerta de Adriano, las cascadas de Düden o los yacimientos antiguos de Perge y Aspendos, al este de la ciudad.
 ---
 
 ## Balonmano en la Riviera turca en pleno diciembre
@@ -73,7 +73,6 @@ El calendario deja mañanas libres, y Antalya ofrece de sobra con qué llenarlas
 
 Para media jornada, cerca de la ciudad:
 
-- **El Museo Arqueológico de Antalya**, con estatuas procedentes de Perge
 - **Las cascadas de Düden**, donde el río se precipita desde los acantilados directamente al mar
 - **Perge y Aspendos**, al este del centro: la primera, una ciudad antigua; la segunda, famosa por su teatro romano en excelente estado
 - **El paseo marítimo de Konyaaltı**, un largo recorrido llano con las montañas al frente

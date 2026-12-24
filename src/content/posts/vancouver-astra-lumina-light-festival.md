@@ -39,6 +39,7 @@ draft: false
 eventOrganizer:
   name: Moment Factory
   url: https://astralumina.com/vancouver/
+eventVerifiedOn: '2026-12-24'
 ---
 
 Under the cedars and Douglas firs of Stanley Park, the dark comes early from late October. Astra Lumina uses that dark. It is a touring night walk built from light, sound and projection, and in 2026 it takes over a stretch of Vancouver's best-known park from October 22 to December 31.

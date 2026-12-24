@@ -37,9 +37,10 @@ faq:
   - q: What is the weather like in Antalya in December?
     a: It is mild but often rainy, since December is one of the city's wettest months. Most visitors pack a light waterproof layer instead of beach gear.
   - q: What can I see in Antalya between matches?
-    a: Kaleiçi old town and Hadrian's Gate, the Antalya Archaeological Museum, Düden Waterfalls, and the ancient sites of Perge and Aspendos east of the city all fit into a free morning or afternoon.
+    a: Kaleiçi old town and Hadrian's Gate, Düden Waterfalls, and the ancient sites of Perge and Aspendos east of the city all fit into a free morning or afternoon.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Handball on the Turkish Riviera in December
@@ -97,9 +98,8 @@ The schedule leaves free mornings, and Antalya fills them easily. Hadrian's Gate
 
 Nearby options for a half day:
 
-- **Antalya Archaeological Museum**, with statues from Perge
 - **Düden Waterfalls**, where the river drops off the cliffs straight into the sea
 - **Perge and Aspendos**, the ancient city and the well-preserved Roman theatre, east of the centre
 - **Konyaaltı's beach path**, a long, flat walk with the mountains ahead
 
-Matches end into the evening, and Kaleiçi's meyhanes and kebab grills stay open after the final whistle. That makes the old town the usual place for fans to go over the day's results.
+Matches run into the evening, and Kaleiçi's meyhanes and kebab grills stay open after the final whistle. That makes the old town the usual place for fans to go over the day's results.

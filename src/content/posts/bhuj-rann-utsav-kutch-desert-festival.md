@@ -43,6 +43,7 @@ faq:
     a: One to two nights at the tent city is typical. Many travellers add two or three days for Kala Dungar, the craft villages of Nirona, Hodka and Bhujodi, and Bhuj's palaces.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Four months on a salt flat

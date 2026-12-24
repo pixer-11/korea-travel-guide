@@ -39,6 +39,7 @@ faq:
     a: The portraits are small and reward close looking, so visitors usually spend about an hour in the exhibition. Many add another hour in the free collection to see the Arnolfini Portrait and other early Netherlandish paintings.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 Nine faces, each smaller than a sheet of office paper, look back at you from across six centuries. Every one of them is painted with such tight control that you lean in without meaning to.

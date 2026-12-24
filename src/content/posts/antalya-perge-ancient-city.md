@@ -59,7 +59,7 @@ faq:
     a: Yes, Aspendos and its Roman theater are about 40 minutes further east and commonly paired with Perge on Antalya day tours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-24'
 ---
 
 ## Why Perge earns the detour
@@ -82,7 +82,7 @@ There's a parking lot right at the entrance, and the ticket booth is well signed
 
 You enter through the horseshoe-shaped Hellenistic towers, some of the oldest visible structures on site, dating back to the 3rd century BCE. From there the Roman city unfolds in layers.
 
-The colonnaded main street is the centerpiece, broken columns, carved capitals, and shop fronts line both sides, with the old water channel still running down the middle like a spine. Look for the bath complex near the entrance, its brick arches and marble floor slabs still legible as separate hot, warm, and cold rooms.
+The colonnaded main street is the centerpiece. Broken columns, carved capitals, and shop fronts line both sides, with the old water channel still running down the middle like a spine. Look for the bath complex near the entrance, its brick arches and marble floor slabs still legible as separate hot, warm, and cold rooms.
 
 Climb the low hill above the theater area (the theater itself is often fenced for restoration, so check on arrival) for a view over the agora and out toward the acropolis mound, the original settlement site. The stadium, just outside the main ticketed area, is worth the extra walk. You can still make out the vaulted shops that once ran beneath the seating.
 
@@ -106,8 +106,8 @@ Perge is firmly on the tour-bus circuit, so timing your visit matters more than 
 - **Wear closed shoes with grip**, not sandals. The ancient marble paving is uneven and genuinely slippery, especially near the bath complex.
 - **Skip the audio guide app** in favor of the small information panels scattered through the site, which give solid context in English and Turkish without extra cost.
 
-The mistake most first-timers make is treating Perge as a quick photo stop on the way to Aspendos. It rewards a slower pace, sit for a few minutes on the stadium's stone tiers, or trace the water channel's full length down the colonnaded street, and the scale of the place actually lands.
+The mistake most first-timers make is treating Perge as a quick photo stop on the way to Aspendos. It rewards a slower pace. Sit for a few minutes on the stadium's stone tiers, or trace the water channel's full length down the colonnaded street, and the scale of the place actually lands.
 
 ## Nearby, if you have the day
 
-Aspendos, with its famously intact Roman theater, is about 40 minutes further east and pairs naturally with Perge on a single day trip. The Antalya Archaeological Museum, back in the city, holds many of the statues excavated from Perge's agora and baths, which makes a good bookend if you want to see where the finds actually ended up.
+Aspendos, with its famously intact Roman theater, is about 40 minutes further east and pairs naturally with Perge on a single day trip. The statues excavated from Perge's agora and baths belong to the Antalya Archaeological Museum, back in the city, but it is closed until its new building opens, which is planned for 2027.

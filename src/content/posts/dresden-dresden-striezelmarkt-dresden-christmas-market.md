@@ -46,6 +46,7 @@ draft: false
 eventOrganizer:
   name: Landeshauptstadt Dresden
   url: https://striezelmarkt.dresden.de/de/
+eventVerifiedOn: '2026-12-24'
 ---
 ## Six centuries on one square
 

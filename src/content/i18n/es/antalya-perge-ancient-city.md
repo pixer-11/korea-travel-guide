@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-perge-ancient-city
-srcHash: 'e9aa18e88714'
+srcHash: '7b7a0a77a393'
 title: 'Ciudad antigua de Perge: guía de viaje de Antalya (4.7★)'
 description: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días de 8:00 a 20:00, y merece fácilmente dos o tres horas de visita. 4.7★ (8.653 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
 quickAnswer: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días de 8:00 a 20:00, y merece fácilmente dos o tres horas de visita. Conviene ir justo a la apertura o después de las 17:00 para esquivar los autobuses turísticos y el peor calor, ya que el yacimiento apenas tiene sombra. Lleve calzado adecuado: las losas de mármol de la calle porticada son irregulares y se vuelven resbaladizas cuando llueve.'
@@ -66,4 +66,4 @@ El error más habitual entre quienes visitan Perge por primera vez es tratarlo c
 
 ## Cerca, si dispone de todo el día
 
-Aspendos, famoso por su teatro romano prácticamente intacto, se encuentra unos 40 minutos más al este y combina de forma natural con Perge en una excursión de un solo día. El Museo Arqueológico de Antalya, ya en la ciudad, conserva muchas de las estatuas halladas en el ágora y las termas de Perge, lo que lo convierte en un buen cierre para quienes quieran ver adónde fueron a parar realmente los hallazgos.
+Aspendos, famoso por su teatro romano prácticamente intacto, se encuentra unos 40 minutos más al este y combina de forma natural con Perge en una excursión de un solo día. Las estatuas halladas en el ágora y las termas de Perge pertenecen al Museo Arqueológico de Antalya, en la ciudad, pero está cerrado hasta que abra su nuevo edificio, previsto para 2027.

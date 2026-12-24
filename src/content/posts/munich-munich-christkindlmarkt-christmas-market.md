@@ -41,6 +41,7 @@ heroImage:
 eventOrganizer:
   name: Department of Labor and Economic Development (Referat für Arbeit und Wirtschaft, RAW) of the City of Munich
   url: https://www.christkindlmarkt-muenchen.de
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Under the Rathaus tower

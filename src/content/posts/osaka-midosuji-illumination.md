@@ -42,6 +42,7 @@ faq:
     a: Nakanoshima, next to Yodoyabashi Station, often has its own December light displays. The Shinsaibashi-suji arcade runs parallel to the boulevard, and Dotonbori sits just off the Namba end.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A boulevard wrapped in light

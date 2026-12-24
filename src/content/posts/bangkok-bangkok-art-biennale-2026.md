@@ -38,6 +38,7 @@ draft: false
 eventOrganizer:
   name: Bangkok Art Biennale Foundation
   url: https://bkkartbiennale.com
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Five months of art, all over the city

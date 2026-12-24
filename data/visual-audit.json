@@ -469,6 +469,12 @@
   "reason": "patrol reject: Satellite map image, not event or venue photo",
   "at": "2026-08-28T03:39:45.839Z"
  },
+ "abu-dhabi-motn-festival-abu-dhabi\u0001https://upload.wikimedia.org/wikipedia/commons/f/f9/Mother_of_The_Nation_Festival_2017.jpg": {
+  "slug": "abu-dhabi-motn-festival-abu-dhabi",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the festival itself instead of an airport — Shows festival venue with teepee tents and string lights at dusk",
+  "at": "2026-12-24T02:57:02.488Z"
+ },
  "abu-dhabi-mubadala-abu-dhabi-open-wta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/International_Tennis_Centre_%28Mubadala_Abu_Dhabi_Open%29.jpg/3840px-International_Tennis_Centre_%28Mubadala_Abu_Dhabi_Open%29.jpg": {
   "slug": "abu-dhabi-mubadala-abu-dhabi-open-wta",
   "verdict": "MATCH",
@@ -46368,6 +46374,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Yurt camp, unrelated to Orkhon Waterfall Ice Festival",
   "at": "2026-11-12T04:55:55.755Z"
+ },
+ "vadodara-wtt-youth-contender-vadodara\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Laxmi_Vilas_Palace_-_Vadodara.jpg/3840px-Laxmi_Vilas_Palace_-_Vadodara.jpg": {
+  "slug": "vadodara-wtt-youth-contender-vadodara",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the city's best-known landmark instead of an airport — Lukshmi Vilas Palace, Vadodara's iconic landmark, clearly shown",
+  "at": "2026-12-24T02:56:51.050Z"
  },
  "val-d-isere-val-d-isere-alpine-ski-world-cup-criterium-de-la-premiere-neige\u0001https://upload.wikimedia.org/wikipedia/commons/5/51/Face_de_Bellevarde_2014.JPG": {
   "slug": "val-d-isere-val-d-isere-alpine-ski-world-cup-criterium-de-la-premiere-neige",

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-m25-w35-antalya-tennis-series-itf-antalya
-srcHash: '41db0186b3f9'
+srcHash: '11a990c19bea'
 title: 'M25/W35 Antalya Tennis Series (ITF Antalya): fechas, entradas y sede (Antalya)'
 description: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida.
 quickAnswer: Las fechas del M25/W35 Antalya Tennis Series (ITF Antalya) son del 11 al 17 de enero de 2027, en Antalya (Turquía). Es una semana de tenis profesional masculino y femenino sobre tierra batida. En esta categoría del ITF World Tennis Tour, la entrada suele ser gratuita. En las páginas del torneo en itftennis.com, la ITF publica la sede, los cuadros, el orden de juego y los resultados.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Quién juega en un torneo M25/W35?
     a: 'Son profesionales en busca de puntos para los rankings ATP y WTA: jóvenes promesas recién salidas de la categoría júnior, jugadores que van ascendiendo desde categorías inferiores y profesionales veteranos que regresan tras una lesión. Las listas de inscritos y los cuadros están en itftennis.com.'
   - q: ¿Qué más se puede hacer en Antalya en enero?
-    a: En el casco antiguo, Kaleiçi, se encuentran la Puerta de Adriano y el antiguo puerto, mientras que la playa de Konyaaltı invita a pasear en invierno. Tanto las cascadas de Düden como el Museo de Antalya se visitan cómodamente en media jornada.
+    a: En el casco antiguo, Kaleiçi, se encuentran la Puerta de Adriano y el antiguo puerto, mientras que la playa de Konyaaltı invita a pasear en invierno. Tanto las cascadas de Düden como las ruinas de Perge se visitan cómodamente en media jornada.
 ---
 
 ## Una semana invernal de tenis sobre tierra batida
@@ -66,4 +66,4 @@ Al principio de la semana, los partidos de la fase previa y de primera ronda lle
 
 Para salir por la noche, la opción evidente es el casco antiguo, Kaleiçi. Dentro de sus viejas murallas hay callejuelas de época otomana; a los pies de los acantilados, un pequeño puerto romano, y en uno de sus extremos, la Puerta de Adriano. Al oeste del centro, la larga playa de guijarros de Konyaaltı está tranquila en invierno y se presta a un paseo junto al mar.
 
-Dos buenas excursiones de un día son las cascadas de Düden, donde el río se precipita directamente al mar, y el Museo de Antalya, que expone hallazgos de Perge y de otros yacimientos antiguos de los alrededores. Los aficionados que se queden más de una semana suelen encontrar, justo después de este, otro torneo del Antalya Series de la misma categoría o de una parecida.
+Dos buenas excursiones de un día son las cascadas de Düden, donde el río se precipita directamente al mar, y la antigua ciudad de Perge, con su estadio romano y su calle de columnas. Los aficionados que se queden más de una semana suelen encontrar, justo después de este, otro torneo del Antalya Series de la misma categoría o de una parecida.

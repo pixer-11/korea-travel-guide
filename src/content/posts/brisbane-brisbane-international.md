@@ -1,17 +1,17 @@
 ---
 title: 'Brisbane International: Dates, Tickets & Venue (Brisbane)'
-description: The Brisbane International 2027 takes place from January 3 to 11 at the Queensland Tennis Centre in Tennyson, a riverside suburb southwest of Brisbane's CBD.
+description: The Brisbane International 2027 takes place from January 3 to 10 at the Queensland Tennis Centre in Tennyson, a riverside suburb southwest of Brisbane's CBD.
 country: Australia
 region: Brisbane
 category: event
 pubDate: '2026-10-25'
 eventStartDate: '2027-01-03'
-eventEndDate: '2027-01-11'
+eventEndDate: '2027-01-10'
 eventRecurring: true
 eventVenue: Queensland Tennis Centre
 eventOrganizer:
   name: Tennis Australia
-  url: https://www.tennis.com.au/
+  url: https://www.tennis.com.au/brisbane-international
 eventFactsAsked: true
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Inside_of_Pat_Rafter_Arena.JPG/3840px-Inside_of_Pat_Rafter_Arena.JPG
@@ -25,27 +25,30 @@ gallery: []
 tags:
   - brisbane
   - event
-quickAnswer: The Brisbane International 2027 takes place from January 3 to 11 at the Queensland Tennis Centre in Tennyson, a riverside suburb southwest of Brisbane's CBD. It is the ATP and WTA hardcourt event that opens the Australian summer of tennis ahead of the Australian Open. The organiser publishes tickets and the order of play on the tournament's official site, and Yeerongpilly train station is the closest rail stop to the gates.
+quickAnswer: The Brisbane International 2027 takes place from January 3 to 10 at the Queensland Tennis Centre in Tennyson, a riverside suburb southwest of Brisbane's CBD. It is the ATP and WTA hardcourt event that opens the Australian summer of tennis ahead of the Australian Open. Public transport is free with a match ticket, but track work disrupts trains to Yeerongpilly, the nearest station, during the event. A free shuttle bus runs from Corinda station.
 faq:
   - q: When is the Brisbane International 2027?
-    a: The 2027 tournament runs from January 3 to 11 at the Queensland Tennis Centre in Tennyson, Brisbane. It is part of the lead-up to the Australian Open.
+    a: The 2027 tournament runs from January 3 to 10 at the Queensland Tennis Centre in Tennyson, Brisbane. Qualifying is on January 1 and 2, with free entry. The event is part of the lead-up to the Australian Open.
   - q: How do I get to the Queensland Tennis Centre?
-    a: Take the train to Yeerongpilly station on the Beenleigh and Gold Coast lines, about 15 minutes from Central or Roma Street, then walk a short way to the gates. Parking on site is limited during the tournament, so most visitors use the train.
+    a: Yeerongpilly is the nearest station, but track closures affect the T5 Varsity Lakes and T6 Beenleigh lines during the 2027 event. A free shuttle bus runs between Corinda station and the venue from January 3 to 10, and routes 104, 105 and 127 go past it. Public transport is free with a match ticket, except the CityCat ferries. There is no public parking at the venue.
   - q: What's the difference between a ground pass and an arena seat?
-    a: A ground pass lets you move between the outside courts and practice courts, where seating is mostly unreserved. A reserved seat in Pat Rafter Arena is for the feature matches. Many attendees spend the day outside and the evening in the arena. The official tournament site lists the ticket types.
+    a: A ground pass covers the outside courts, Show Courts 1 and 2, the practice courts and the fan area, where seating is mostly unreserved. Pat Rafter Arena is not included. For the feature matches there you need a reserved seat for a day or night session. Many attendees spend the day outside and the evening in the arena.
   - q: What happens if it rains?
-    a: Afternoon thunderstorms are common in Brisbane in January and can pause play on the outside courts. Pat Rafter Arena has a retractable roof, so feature matches usually carry on.
+    a: Afternoon thunderstorms are common in Brisbane in January and can pause play on the outside courts. The court in Pat Rafter Arena is under a fixed roof, so feature matches usually carry on.
   - q: How long should I spend at the tournament?
-    a: One full day session covers a good spread of outside-court matches and practice sessions. Fans who want to watch players move through the draw often come back for a few days across the nine-day event, with the final weekend the most sought-after.
+    a: One full day session covers a good spread of outside-court matches and practice sessions. Fans who want to watch players move through the draw often come back for a few days across the eight-day event, with the final weekend the most sought-after.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
+eventOffers:
+  url: https://www.ticketmaster.com.au/brisbaneinternational
+updatedDate: '2026-12-24'
 ---
-## Nine days on the Tennyson hardcourts
+## Eight days on the Tennyson hardcourts
 
-Brisbane starts the tennis year. For nine days, from January 3 to 11, 2027, the Brisbane International fills the Queensland Tennis Centre with players working their way into form before the Australian Open in Melbourne.
+Brisbane starts the tennis year. For eight days, from January 3 to 10, 2027, the Brisbane International fills the Queensland Tennis Centre with players working their way into form before the Australian Open in Melbourne.
 
-The tournament carries both ATP and WTA draws, so men's and women's matches share the same grounds and the same schedule. Courts are blue outdoor hardcourts, similar to the surface used at Melbourne Park. Many players treat this week as their real rehearsal for the first Grand Slam of the season.
+The tournament pairs a men's ATP 250 with a women's WTA 500, so both draws share the same grounds and the same schedule. Daniil Medvedev and Aryna Sabalenka are the defending champions. Courts are blue outdoor hardcourts, similar to the surface used at Melbourne Park. Many players treat this week as their real rehearsal for the first Grand Slam of the season.
 
 ## The Queensland Tennis Centre and Pat Rafter Arena
 
@@ -54,14 +57,16 @@ The venue sits on the Brisbane River in Tennyson, a leafy suburb roughly 8km sou
 Around the main stadium you will find a group of outside show courts and practice courts. This is where the tournament feels most open. You stand at a fence a few metres from a player drilling serves, or you grab a bench seat for a first-round match between two players you may never have heard of.
 
 - **Pat Rafter Arena:** the feature matches, with reserved seating
-- **Outside courts:** earlier rounds, doubles and qualifying, usually open seating
+- **Outside courts:** earlier rounds and doubles, usually open seating, plus free-entry qualifying on January 1 and 2
 - **Practice courts:** warm-ups and hitting sessions, often the closest look you get at top players
 
 ## Getting to Tennyson
 
-Rail is the simplest way in. Yeerongpilly station, on the Beenleigh and Gold Coast lines, is the nearest stop. From there the walk to the gates is short. Trains from Central and Roma Street stations take around 15 minutes, and Brisbane's public transport runs on the Translink network.
+Leave the car behind: there is no public parking at the venue, and public transport is free with a match ticket, apart from the CityCat ferries. Yeerongpilly is the nearest station, a short walk from the gates. For the 2027 event, though, track closures affect the T5 Varsity Lakes and T6 Beenleigh lines, so look up your trip in the Translink journey planner first.
 
-Driving is possible, but on-site parking is limited during the tournament week. Most visitors coming from the CBD, South Bank or Fortitude Valley take the train. If you are staying near the river, rideshare drop-offs along Fairfield Road are another common option.
+A free shuttle bus fills the gap. It runs between Corinda station and the Queensland Tennis Centre from January 3 to 10, starting an hour before the gates open. Rail replacement buses also link Banoon and Yeerongpilly stations, and city bus routes 104, 105 and 127 go past the venue. Taxis and rideshares drop off on King Arthur Terrace, reached from Fairfield Road.
+
+Gates open at 9:30am for ground passes and day sessions, and at 4:30pm for the night sessions of January 4 to 9. On finals day, Sunday January 10, they open at 12:30pm.
 
 ## Courtside etiquette between the changeovers
 
@@ -78,7 +83,7 @@ A ground pass is the flexible choice: it lets you wander between outside courts.
 
 This section is about weather, not tennis. The tournament falls in the hottest and most humid part of Brisbane's year, and the subtropical sun is strong even under light cloud. Daytime temperatures in the low 30s are normal, and the outside courts give you little shade.
 
-Summer also brings sudden afternoon thunderstorms to southeast Queensland. They can roll in fast and stop play on the outside courts for a while. Pat Rafter Arena has a retractable roof, so feature matches often keep going in a downpour while the outer courts are covered.
+Summer also brings sudden afternoon thunderstorms to southeast Queensland. They can roll in fast and stop play on the outside courts for a while. The court in Pat Rafter Arena sits under a fixed roof, so feature matches often keep going in a downpour while the outer courts are covered.
 
 Seasoned attendees dress for both kinds of weather:
 

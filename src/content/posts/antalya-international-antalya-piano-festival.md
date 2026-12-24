@@ -32,9 +32,10 @@ faq:
   - q: What is the weather like in Antalya during the festival?
     a: Late November and early December are usually mild by day and cooler in the evening. It is also the start of the rainy season, so a warm layer and an umbrella are useful for walking to and from concerts.
   - q: What else can I see in Antalya between concerts?
-    a: Kaleiçi, Hadrian's Gate and the Old Harbour are all within walking distance of each other. The Antalya Museum, the Lower Düden Waterfalls near Lara, and the Roman sites of Perge and Aspendos on a day trip round out the list.
+    a: Kaleiçi, Hadrian's Gate and the Old Harbour are all within walking distance of each other. The Lower Düden Waterfalls near Lara and, on a day trip, the Roman sites of Perge and Aspendos round out the list.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## A piano season after the beach season
 
@@ -76,7 +77,6 @@ Late autumn suits sightseeing in Antalya. The summer heat has gone, and the arch
 
 - **Hadrian's Gate** (Üç Kapılar): the triple-arched Roman gateway at the edge of Kaleiçi, built for the emperor's visit in the 2nd century.
 - **Kaleiçi lanes and the Old Harbour**: Ottoman-era houses with wooden bay windows, the fluted **Yivli Minare** and the marina below the walls.
-- **Antalya Museum**: one of Turkey's major archaeological collections, with sculpture from nearby **Perge**.
 - **Düden Waterfalls**: the lower falls drop straight off a cliff into the sea near Lara.
 - **Perge and Aspendos**: day trips east of the city. Aspendos has one of the best-preserved Roman theatres anywhere.
 

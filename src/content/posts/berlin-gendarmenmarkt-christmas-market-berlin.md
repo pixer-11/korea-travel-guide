@@ -38,6 +38,7 @@ heroImage:
 eventOrganizer:
   name: WeihnachtsZauber Gendarmenmarkt GmbH
   url: https://www.weihnachtsmarkt-berlin.de
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Two domes and a concert hall

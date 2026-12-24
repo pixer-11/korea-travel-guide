@@ -11,6 +11,18 @@
   "why": "Yas Bay, where Etihad Arena stands",
   "at": "2026-10-09T12:46:32.908Z"
  },
+ "abu-dhabi-motn-festival-abu-dhabi": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Mother_of_The_Nation_Festival_2017.jpg",
+  "credit": "Photo: Kyle Joy P. Canete / Wikimedia Commons (CC BY-SA 4.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Mother_of_The_Nation_Festival_2017.jpg",
+  "focus": {
+   "x": 55,
+   "y": 45
+  },
+  "why": "the festival itself instead of an airport",
+  "at": "2026-12-24T02:57:02.469Z"
+ },
  "alba-alba-international-white-truffle-fair": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Black_Truffles_-_Fiera_del_Tartufo_-_Alba_-_Province_of_Cuneo%2C_Italy_-_21_Nov._2010.jpg",
   "credit": "Photo: Irene Grassi from Italy / Wikimedia Commons (CC BY-SA 2.0)",
@@ -674,5 +686,17 @@
   },
   "why": "Anhor canal at Urda, the route",
   "at": "2026-10-09T12:46:32.911Z"
+ },
+ "vadodara-wtt-youth-contender-vadodara": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Laxmi_Vilas_Palace_-_Vadodara.jpg/3840px-Laxmi_Vilas_Palace_-_Vadodara.jpg",
+  "credit": "Photo: Emmanuel DYAN / Wikimedia Commons (CC BY 2.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Laxmi_Vilas_Palace_-_Vadodara.jpg",
+  "focus": {
+   "x": 50,
+   "y": 40
+  },
+  "why": "the city's best-known landmark instead of an airport",
+  "at": "2026-12-24T02:56:51.026Z"
  }
 }

@@ -42,6 +42,7 @@ draft: false
 eventOrganizer:
   name: 2A Organisation
   url: https://xmasparisladefense.com
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A Christmas village under glass towers

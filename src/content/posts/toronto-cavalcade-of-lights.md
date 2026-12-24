@@ -46,6 +46,7 @@ faq:
     a: Old City Hall is across Bay Street and Osgoode Hall is just to the west. The Eaton Centre starts at Queen and Yonge, and the Art Gallery of Ontario is about a ten-minute walk northwest.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Two curved towers and a lit tree

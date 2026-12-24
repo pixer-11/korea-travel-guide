@@ -1,12 +1,12 @@
 ---
 title: 'Bengaluru Open ATP 125: Dates, Tickets & Venue (Bengaluru)'
-description: The Bengaluru Open ATP 125 runs from January 5 to 10, 2027 in Bengaluru, and its long-time home is the KSLTA Stadium inside Cubbon Park, a short walk from Cubbon Park metro station on the Purple Line.
+description: The Bengaluru Open ATP 125 runs from January 4 to 9, 2027 at the S.M. Krishna Tennis Stadium of the KSLTA inside Cubbon Park, a short walk from Cubbon Park metro station on the Purple Line.
 country: India
 region: Bengaluru
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2027-01-05'
-eventEndDate: '2027-01-10'
+eventStartDate: '2027-01-04'
+eventEndDate: '2027-01-09'
 eventRecurring: true
 eventOrganizer:
   name: Association of Tennis Professionals
@@ -23,12 +23,12 @@ heroImage:
 tags:
   - bengaluru
   - event
-quickAnswer: The Bengaluru Open ATP 125 runs from January 5 to 10, 2027 in Bengaluru, and its long-time home is the KSLTA Stadium inside Cubbon Park, a short walk from Cubbon Park metro station on the Purple Line. It is an ATP Challenger 125 hard-court event, so the week moves from qualifying and early rounds to a weekend final. Ticket and entry information sits with KSLTA, the state tennis association that runs it.
+quickAnswer: The Bengaluru Open ATP 125 runs from January 4 to 9, 2027 at the S.M. Krishna Tennis Stadium of the KSLTA inside Cubbon Park, a short walk from Cubbon Park metro station on the Purple Line. It is an ATP Challenger 125 hard-court event, so the week moves from qualifying and early rounds to a final on Saturday, January 9. Ticket and entry information sits with KSLTA, the state tennis association that runs it.
 faq:
   - q: When is the Bengaluru Open ATP 125 in 2027?
-    a: It runs from January 5 to 10, 2027. The final falls on Sunday, January 10, and the 2026 edition was held on the same dates.
+    a: It runs from Monday, January 4 to Saturday, January 9, 2027, with the final on the last day.
   - q: Where is the Bengaluru Open played?
-    a: Its long-time venue is the KSLTA Stadium in Cubbon Park, home of the Karnataka State Lawn Tennis Association. The stadium sits across the road from M. Chinnaswamy Stadium.
+    a: At the S.M. Krishna Tennis Stadium in Cubbon Park, home of the Karnataka State Lawn Tennis Association. Most people call it the KSLTA Stadium. The stadium sits across the road from M. Chinnaswamy Stadium.
   - q: What is the nearest metro station?
     a: Cubbon Park station on the Purple Line is the closest, a short walk from the courts. Vidhana Soudha station on the same line is another option.
   - q: Who handles tickets and entry?
@@ -37,17 +37,19 @@ faq:
     a: Early January is dry and mild in Bengaluru. Mornings are cool and afternoons are sunny, and the open stands get direct sun from midday.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
+eventVenue: S.M. Krishna Tennis Stadium (KSLTA), Cubbon Park
+updatedDate: '2026-12-24'
 ---
 ## Six days of Challenger tennis in January
 
-The 2027 edition runs from January 5 to 10. That puts it in the first full week of the tennis season, while the tour's top tier plays warm-ups for the Australian Open. At Challenger 125 level, the second-highest rung of the men's professional ladder, the draw mixes ranked players chasing points with Indian hopefuls on home courts.
+The 2027 edition runs from Monday, January 4 to Saturday, January 9. That puts it in the first full week of the tennis season, while the tour's top tier plays warm-ups for the Australian Open. At Challenger 125 level, the second-highest rung of the men's professional ladder, the draw mixes ranked players chasing points with Indian hopefuls on home courts.
 
-Indian players have won here before, and Indian doubles pairs regularly go deep in the draw. Early-week days usually mean several courts running at once. The finals weekend narrows everything down to the centre court.
+Indian players have won here before, Sumit Nagal in 2017 and Prajnesh Gunneswaran in 2018, and Indian doubles pairs regularly go deep in the draw. Early-week days usually mean several courts running at once. By Friday and Saturday everything narrows down to the centre court.
 
 ## KSLTA Stadium, Cubbon Park
 
-The tournament has been held at the KSLTA Stadium, home of the Karnataka State Lawn Tennis Association. The stadium sits inside Cubbon Park, the large green park at the centre of the city's old cantonment. The courts are outdoor hardcourts. The main show court has banked concrete stands, and the outside courts have smaller seating areas where you sit almost at the baseline.
+The tournament is played at the S.M. Krishna Tennis Stadium, home of the Karnataka State Lawn Tennis Association and better known as the KSLTA Stadium. It sits inside Cubbon Park, the large green park at the centre of the city's old cantonment. The courts are outdoor hardcourts. The main show court has banked concrete stands, and the outside courts have smaller seating areas where you sit almost at the baseline.
 
 January is Bengaluru's dry season. Mornings are cool and the afternoons are sunny and mild, so the open stands get direct sun by midday. Spectators usually come with a cap and sunscreen.
 
@@ -69,6 +71,6 @@ Food stalls on site and in the surrounding streets mostly take UPI. Visitors wit
 
 ## Building a day around the matches
 
-The early rounds suit court-hopping. You can watch a set on one court, catch a tiebreak on another and see a doubles match without a reserved seat. Weekend crowds fill the main court, and that's where the semi-finals and the January 10 final are played.
+The early rounds suit court-hopping. You can watch a set on one court, catch a tiebreak on another and see a doubles match without a reserved seat. The crowds grow toward the end of the week, when the semi-finals and the January 9 final are played on the main court. If you miss it, the same stadium hosts an ITF women's W100 tournament from February 14 to 21.
 
 Between sessions, many spectators walk out into Cubbon Park's bamboo groves and avenues of old rain trees, or head to Church Street for filter coffee and dosa. A full day at the venue fits easily alongside an evening on MG Road. The park and the stadium are close enough together that the two blend into one outing.

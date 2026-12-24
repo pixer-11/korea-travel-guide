@@ -40,6 +40,7 @@ eventOffers:
 eventOrganizer:
   name: Museum of Architecture
   url: https://tickets.museumofarchitecture.org/events/museumofarchitecturelondon/2458598
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## A city you could eat

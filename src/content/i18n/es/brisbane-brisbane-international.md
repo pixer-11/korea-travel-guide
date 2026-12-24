@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: brisbane-brisbane-international
-srcHash: '8790339065c0'
+srcHash: 'f65d4687bcb9'
 title: 'Brisbane International: fechas, entradas y sede (Brisbane)'
-description: Del 3 al 11 de enero de 2027, el Brisbane International se celebra en el Queensland Tennis Centre de Tennyson, un barrio ribereño situado al suroeste del centro de Brisbane.
-quickAnswer: Del 3 al 11 de enero de 2027, el Brisbane International se celebra en el Queensland Tennis Centre de Tennyson, un barrio ribereño situado al suroeste del centro de Brisbane. Este torneo ATP y WTA sobre pista dura abre el verano tenístico australiano antes del Abierto de Australia. En su web oficial, la organización publica las entradas y el orden de juego. La estación de tren más cercana a los accesos es Yeerongpilly.
+description: Del 3 al 10 de enero de 2027, el Brisbane International se celebra en el Queensland Tennis Centre de Tennyson, un barrio ribereño situado al suroeste del centro de Brisbane.
+quickAnswer: Del 3 al 10 de enero de 2027, el Brisbane International se celebra en el Queensland Tennis Centre de Tennyson, un barrio ribereño situado al suroeste del centro de Brisbane. Este torneo ATP y WTA sobre pista dura abre el verano tenístico australiano antes del Abierto de Australia. Con la entrada del torneo, el transporte público es gratuito, pero durante esos días hay obras en las vías que afectan a los trenes a Yeerongpilly, la estación más cercana. Desde la estación de Corinda sale un autobús lanzadera gratuito.
 faq:
   - q: ¿Cuándo se celebra el Brisbane International 2027?
-    a: La edición de 2027 se disputa del 3 al 11 de enero en el Queensland Tennis Centre de Tennyson, en Brisbane, como parte de la preparación para el Abierto de Australia.
+    a: La edición de 2027 se disputa del 3 al 10 de enero en el Queensland Tennis Centre de Tennyson, en Brisbane. La fase previa se juega el 1 y el 2 de enero, con entrada libre. El torneo forma parte de la preparación para el Abierto de Australia.
   - q: ¿Cómo se llega al Queensland Tennis Centre?
-    a: Tome el tren hasta la estación de Yeerongpilly, en las líneas Beenleigh y Gold Coast, a unos 15 minutos de Central o Roma Street. Desde allí, los accesos quedan a un corto paseo. Durante el torneo el aparcamiento del recinto es limitado, por lo que la mayoría del público va en tren.
+    a: La estación más cercana es Yeerongpilly, pero durante el torneo de 2027 las obras en las vías afectan a las líneas T5 Varsity Lakes y T6 Beenleigh. Del 3 al 10 de enero circula un autobús lanzadera gratuito entre la estación de Corinda y el recinto, y las líneas 104, 105 y 127 pasan por delante. Con la entrada, el transporte público es gratuito, salvo los ferris CityCat. El recinto no tiene aparcamiento para el público.
   - q: ¿Qué diferencia hay entre el pase general y una localidad en el estadio?
-    a: Con el pase general puede moverse entre las pistas exteriores y las de entrenamiento, donde los asientos suelen ser libres. La localidad numerada en la Pat Rafter Arena da acceso a los partidos estelares. Muchos asistentes pasan el día en el exterior y la noche en el estadio. Los distintos tipos de entrada figuran en la web oficial del torneo.
+    a: El pase general incluye las pistas exteriores, las Show Courts 1 y 2, las pistas de entrenamiento y la zona de aficionados, donde los asientos suelen ser libres. No da acceso a la Pat Rafter Arena. Para ver allí los partidos estelares hace falta una localidad numerada de la sesión de día o de noche. Muchos asistentes pasan el día en el exterior y la noche en el estadio.
   - q: ¿Qué ocurre si llueve?
-    a: En enero son frecuentes las tormentas de tarde en Brisbane, y pueden interrumpir el juego en las pistas exteriores. Como la Pat Rafter Arena tiene techo retráctil, los partidos estelares suelen continuar.
+    a: En enero son frecuentes las tormentas de tarde en Brisbane, y pueden interrumpir el juego en las pistas exteriores. Como la pista de la Pat Rafter Arena está bajo una cubierta fija, los partidos estelares suelen continuar.
   - q: ¿Cuánto tiempo conviene dedicar al torneo?
-    a: Con una sesión de día completa podrá ver una buena variedad de partidos en las pistas exteriores y de sesiones de entrenamiento. Los aficionados que quieren seguir el avance de los jugadores por el cuadro suelen volver varios días a lo largo de los nueve que dura el torneo. El fin de semana final es el más solicitado.
+    a: Con una sesión de día completa podrá ver una buena variedad de partidos en las pistas exteriores y de sesiones de entrenamiento. Los aficionados que quieren seguir el avance de los jugadores por el cuadro suelen volver varios días a lo largo de los ocho que dura el torneo. El fin de semana final es el más solicitado.
 ---
 
-## Nueve días en las pistas duras de Tennyson
+## Ocho días en las pistas duras de Tennyson
 
-El año tenístico arranca en Brisbane. Del 3 al 11 de enero de 2027, durante nueve días, el Brisbane International llena el Queensland Tennis Centre de jugadores que buscan su mejor forma antes del Abierto de Australia de Melbourne.
+El año tenístico arranca en Brisbane. Del 3 al 10 de enero de 2027, durante ocho días, el Brisbane International llena el Queensland Tennis Centre de jugadores que buscan su mejor forma antes del Abierto de Australia de Melbourne.
 
-El torneo reúne un cuadro ATP y otro WTA, de modo que los partidos masculinos y femeninos comparten recinto y calendario. Se juega al aire libre sobre pistas duras de color azul, parecidas a las de Melbourne Park. Para muchos jugadores, esta semana es el auténtico ensayo general del primer Grand Slam de la temporada.
+El torneo reúne un ATP 250 masculino y un WTA 500 femenino, que comparten recinto y calendario. Los vigentes campeones son Daniil Medvedev y Aryna Sabalenka. Se juega al aire libre sobre pistas duras de color azul, parecidas a las de Melbourne Park. Para muchos jugadores, esta semana es el auténtico ensayo general del primer Grand Slam de la temporada.
 
 ## El Queensland Tennis Centre y la Pat Rafter Arena
 
@@ -31,14 +31,16 @@ El recinto se encuentra a orillas del río Brisbane, en Tennyson, un barrio arbo
 Alrededor del estadio principal se agrupan varias pistas exteriores de exhibición y de entrenamiento. Es aquí donde el torneo resulta más accesible. Puede quedarse junto a una valla, a pocos metros de un jugador que repite saques, o sentarse en un banco para seguir un partido de primera ronda entre dos tenistas quizá desconocidos para usted.
 
 - **Pat Rafter Arena:** partidos estelares, con asientos numerados
-- **Pistas exteriores:** primeras rondas, dobles y fase previa, normalmente sin asiento asignado
+- **Pistas exteriores:** primeras rondas y dobles, normalmente sin asiento asignado; la fase previa, el 1 y el 2 de enero, es de entrada libre
 - **Pistas de entrenamiento:** calentamientos y sesiones de peloteo, a menudo la ocasión de ver más de cerca a las grandes figuras
 
 ## Cómo llegar a Tennyson
 
-El tren es la opción más sencilla. La parada más cercana es la estación de Yeerongpilly, en las líneas Beenleigh y Gold Coast, desde la que se llega a pie a los accesos en poco tiempo. El trayecto desde las estaciones de Central y Roma Street dura unos 15 minutos. El transporte público de Brisbane depende de la red Translink.
+Es mejor dejar el coche: el recinto no tiene aparcamiento para el público y, con la entrada, el transporte público es gratuito, salvo los ferris CityCat. La estación más cercana es Yeerongpilly, a un corto paseo de los accesos. Eso sí, durante el torneo de 2027 las obras en las vías afectan a las líneas T5 Varsity Lakes y T6 Beenleigh, así que consulte antes su trayecto en el planificador de Translink.
 
-También se puede ir en coche, aunque durante la semana del torneo el aparcamiento del recinto es limitado. Por eso, la mayoría de quienes vienen del centro, de South Bank o de Fortitude Valley prefieren el tren. Si se aloja cerca del río, otra alternativa habitual es pedir un vehículo con conductor que le deje en Fairfield Road.
+La alternativa es un autobús lanzadera gratuito. Circula del 3 al 10 de enero entre la estación de Corinda y el Queensland Tennis Centre, desde una hora antes de la apertura de puertas. También hay autobuses de sustitución entre las estaciones de Banoon y Yeerongpilly, y las líneas urbanas 104, 105 y 127 pasan por delante del recinto. Los taxis y los vehículos con conductor paran en King Arthur Terrace, a la que se llega por Fairfield Road.
+
+Las puertas abren a las 9:30 para el pase general y las sesiones de día, y a las 16:30 para las sesiones nocturnas del 4 al 9 de enero. El domingo 10 de enero, día de las finales, abren a las 12:30.
 
 ## Normas de cortesía en la grada entre cambios de lado
 
@@ -55,7 +57,7 @@ El pase general es la opción más flexible, ya que permite recorrer libremente 
 
 Esta sección no trata de tenis, sino del tiempo. El torneo coincide con la época más calurosa y húmeda del año en Brisbane, y el sol subtropical pega fuerte incluso con nubes ligeras. Lo normal son temperaturas diurnas de poco más de 30 grados, y en las pistas exteriores apenas hay sombra.
 
-El verano trae además repentinas tormentas de tarde al sureste de Queensland. Llegan con rapidez y pueden detener el juego en las pistas exteriores durante un rato. Gracias a su techo retráctil, la Pat Rafter Arena suele seguir con los partidos estelares bajo el aguacero mientras se cubren las pistas exteriores.
+El verano trae además repentinas tormentas de tarde al sureste de Queensland. Llegan con rapidez y pueden detener el juego en las pistas exteriores durante un rato. Gracias a su cubierta fija, la Pat Rafter Arena suele seguir con los partidos estelares bajo el aguacero mientras se cubren las pistas exteriores.
 
 Los asistentes veteranos se preparan para ambos escenarios:
 

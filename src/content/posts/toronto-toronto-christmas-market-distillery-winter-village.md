@@ -43,6 +43,7 @@ draft: false
 eventOrganizer:
   name: The Distillery Restaurants Corp
   url: https://thedistillerywintervillage.com/
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Brick, Cobbles and a Very Tall Tree

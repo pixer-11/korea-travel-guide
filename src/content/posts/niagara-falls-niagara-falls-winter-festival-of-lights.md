@@ -46,6 +46,7 @@ draft: false
 eventOrganizer:
   name: Niagara Falls Tourism
   url: https://www.niagarafallstourism.com
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Three million bulbs along the river

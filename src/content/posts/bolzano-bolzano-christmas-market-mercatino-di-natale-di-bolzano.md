@@ -46,6 +46,7 @@ draft: false
 eventOrganizer:
   name: Azienda di Soggiorno e Turismo di Bolzano (Verkehrsamt der Stadt Bozen) / Tourist Board Bolzano-Bozen
   url: https://www.bolzano-bozen.it
+eventVerifiedOn: '2026-12-24'
 ---
 
 ## Wooden huts under a Gothic spire

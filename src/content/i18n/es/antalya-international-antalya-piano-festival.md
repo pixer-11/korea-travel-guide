@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: antalya-international-antalya-piano-festival
-srcHash: '178785c6c360'
+srcHash: 'be40cdfdf495'
 title: 'Festival Internacional de Piano de Antalya: fechas, entradas y sede (Antalya)'
-description: 'Del 26 de noviembre al 12 de diciembre de 2026 eran las fechas fijadas para el Festival Internacional de Piano de Antalya, en Turquía: 17 días de conciertos de piano clásico.'
+description: 'El Festival Internacional de Piano de Antalya, en Turquía, se programó del 26 de noviembre al 12 de diciembre de 2026: 17 días de conciertos de piano clásico.'
 quickAnswer: 'Las fechas anunciadas para el Festival Internacional de Piano de Antalya, en Turquía, eran del 26 de noviembre al 12 de diciembre de 2026. Así, la ciudad tendría algo más de dos semanas de conciertos de piano clásico. Ese periodo coincide con la temporada baja de Antalya: el bullicio de las playas ya ha desaparecido y las noches son frescas. El programa giraba en torno a recitales de piano clásico en la ciudad.'
 faq:
   - q: ¿Cuándo era el Festival Internacional de Piano de Antalya 2026?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Antalya durante el festival?
     a: A finales de noviembre y principios de diciembre los días suelen ser templados y las noches, más frescas. Además, en esas semanas empieza la temporada de lluvias, de modo que una prenda de abrigo y un paraguas resultan útiles para ir y volver a pie de los conciertos.
   - q: ¿Qué más había para ver en Antalya entre concierto y concierto?
-    a: Kaleiçi, la Puerta de Adriano y el Puerto Viejo están a un paseo unos de otros. Completaban la lista el Museo de Antalya, las cascadas bajas de Düden, cerca de Lara, y, en una excursión de un día, los yacimientos romanos de Perge y Aspendos.
+    a: Kaleiçi, la Puerta de Adriano y el Puerto Viejo están a un paseo unos de otros. Completaban la lista las cascadas bajas de Düden, cerca de Lara, y, en una excursión de un día, los yacimientos romanos de Perge y Aspendos.
 ---
 
 ## Una temporada de piano después de la temporada de playa
@@ -58,7 +58,6 @@ El final del otoño es una buena época para recorrer Antalya. El calor del vera
 
 - **Puerta de Adriano** (Üç Kapılar): esta puerta romana de tres arcos, situada en el límite de Kaleiçi, se levantó en el siglo II con motivo de la visita del emperador.
 - **Callejuelas de Kaleiçi y Puerto Viejo**: casas de época otomana con miradores de madera, el alminar estriado **Yivli Minare** y, al pie de las murallas, el puerto deportivo.
-- **Museo de Antalya**: alberga una de las principales colecciones arqueológicas de Turquía, con esculturas procedentes de la cercana **Perge**.
 - **Cascadas de Düden**: cerca de Lara, las cascadas bajas se precipitan desde un acantilado directamente al mar.
 - **Perge y Aspendos**: excursiones de un día al este de la ciudad. En Aspendos se conserva uno de los teatros romanos en mejor estado del mundo.
 

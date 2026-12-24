@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-duden-waterfalls
-srcHash: '8e0ed0afa8ae'
+srcHash: '66c40c3d60e6'
 title: 'Cascadas de Duden: Guía de Viaje de Antalya'
 description: Las Cascadas de Duden (Düden Şelalesi), en Kepez, Antalya, se disfrutan mejor en el Parque de Duden Alto (Düden Şelalesi Parkı), donde las caídas de agua se despliegan frente a una gran cueva a la que se puede entrar para ver la cascada desde atrás.
 quickAnswer: Las Cascadas de Duden (Düden Şelalesi), en Kepez, Antalya, se disfrutan mejor en el Parque de Duden Alto (Düden Şelalesi Parkı), donde las caídas de agua se despliegan frente a una gran cueva a la que se puede entrar para ver la cascada desde atrás. Ve temprano por la mañana o en un día de semana para evitar las multitudes de los autobuses turísticos, calcula entre 1 y 1,5 horas, y combínalo con las Cascadas de Duden Bajo, cerca de la costa, si dispones de coche o taxi para todo el día.
@@ -52,6 +52,6 @@ El error más común entre los visitantes es confundir esta zona de Duden Alto c
 
 ## Combinaciones cercanas
 
-Como las Cascadas de Duden se encuentran tierra adentro, en Kepez, se integran de forma natural en un itinerario de medio día en lugar de ser una visita independiente. Muchos visitantes combinan las cascadas con el casco antiguo de Antalya (Kaleiçi), el Museo Arqueológico de Antalya o un paseo en barco por la costa de Lara/Konyaaltı, todos ellos accesibles en 20–40 minutos en coche.
+Como las Cascadas de Duden se encuentran tierra adentro, en Kepez, se integran de forma natural en un itinerario de medio día en lugar de ser una visita independiente. Muchos visitantes combinan las cascadas con el casco antiguo de Antalya (Kaleiçi) o con un paseo en barco por la costa de Lara/Konyaaltı, ambos a 20–40 minutos en coche.
 
 Si vas con poco tiempo, pide a tu conductor o guía que, en el camino de regreso al centro de la ciudad, pase por el mirador de las Cascadas de Duden Bajo, cerca de Lara, para una parada rápida de fotos sin necesidad de hacer una segunda visita completa.

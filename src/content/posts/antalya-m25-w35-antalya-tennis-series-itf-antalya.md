@@ -36,9 +36,10 @@ faq:
   - q: Who plays at an M25/W35 event?
     a: 'You''ll see professionals chasing ATP and WTA ranking points: rising juniors, players working their way up from lower tiers and experienced pros coming back from injury. The entry lists and draws are on itftennis.com.'
   - q: What else is there to do in Antalya in January?
-    a: The old town, Kaleiçi, has Hadrian's Gate and the old harbour, and Konyaaltı beach is good for a winter walk. The Düden Waterfalls and the Antalya Museum are both easy half-day trips.
+    a: The old town, Kaleiçi, has Hadrian's Gate and the old harbour, and Konyaaltı beach is good for a winter walk. The Düden Waterfalls and the ruins of Perge are both easy half-day trips.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A winter week of clay-court tennis
@@ -87,4 +88,4 @@ Early in the week, qualifying and first-round matches fill every court at once. 
 
 The old town, Kaleiçi, is the obvious evening out. It has Ottoman-era lanes inside the old walls, a small Roman harbour below the cliffs, and Hadrian's Gate at the edge of it. West of the centre, the long pebble beach at Konyaaltı is quiet in winter and good for a walk along the sea.
 
-Two good day trips are the Düden Waterfalls, where the river drops straight into the sea, and the Antalya Museum, which has finds from Perge and other ancient sites nearby. Tennis fans who stay for more than one week can usually find another Antalya Series event straight after this one, at the same level or close to it.
+Two good day trips are the Düden Waterfalls, where the river drops straight into the sea, and the ancient city of Perge, with its Roman stadium and colonnaded street. Tennis fans who stay for more than one week can usually find another Antalya Series event straight after this one, at the same level or close to it.

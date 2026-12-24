@@ -54,38 +54,25 @@ tags:
 quickAnswer: The National Museum of Singapore, at 93 Stamford Rd, is open daily 10am–7pm. It's calmest on weekdays, while weekends between 11am and 6pm draw the heaviest crowds. Aim for a weekday morning and set aside two to three hours. It's an easy walk from Bras Basah or Dhoby Ghaut MRT.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The National Museum of Singapore is open every day, including weekends,
-      from 10:00 AM to 7:00 PM.
+    a: The National Museum of Singapore is open every day, including weekends, from 10:00 AM to 7:00 PM.
   - q: How do I get there by MRT?
-    a: >-
-      Bras Basah MRT (Circle Line) is about a 5-minute walk, and Dhoby Ghaut MRT
-      (North-South, North-East, Circle lines) is about 10 minutes on foot
-      through the Fort Canning Park area.
+    a: Bras Basah MRT (Circle Line) is about a 5-minute walk, and Dhoby Ghaut MRT (North-South, North-East, Circle lines) is about 10 minutes on foot through the Fort Canning Park area.
   - q: When is it quietest?
-    a: >-
-      Weekdays are consistently calmer across the full 10am–7pm window. Weekends
-      get busy between 11am and 6pm, so aim for right at opening or later
-      afternoon if you're visiting on a Saturday or Sunday.
+    a: Weekdays are consistently calmer across the full 10am–7pm window. Weekends get busy between 11am and 6pm, so aim for right at opening or later afternoon if you're visiting on a Saturday or Sunday.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours is realistic if you want to properly cover the
-      Singapore History Gallery plus one or two other galleries or exhibitions.
+    a: Two to three hours is realistic for Singapore Odyssea, the Singapore History Gallery and one special exhibition. The Life in Singapore galleries on Level 2 are closed until early 2027.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      Fort Canning Park, the Peranakan Museum, and the Singapore Art Museum are
-      all within a short walk, along with cafes and bookshops in the Bras Basah
-      arts precinct.
+    a: Fort Canning Park and the Peranakan Museum are both within a short walk, along with cafes and bookshops in the Bras Basah arts precinct.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
 
 You come here for the building as much as the collection. The glass-and-stone rotunda glows at dusk, a dome grafted onto a 19th-century Neoclassical shell, and the contrast between old colonial facade and glass extension tells its own story before you've read a single label.
 
-Singapore's national story lives inside: the Singapore History Gallery walks you from a 14th-century trading port through occupation and independence, using artifacts, film, and first-person audio rather than static text panels. It's the kind of museum where you slow down without meaning to.
+Singapore's national story lives inside. The Singapore History Gallery reopened on October 10, 2026 after its first revamp in 20 years, and its seven zones run from the 14th-century port through occupation and independence to today's city. Look for the Singapore Stone, a restored lift from a public housing block, and the piano on which Zubir Said wrote the national anthem, "Majulah Singapura."
 
 ## Getting there
 
@@ -95,20 +82,20 @@ Bras Basah MRT (Circle Line) is closer still, roughly 5 minutes on foot. Buses r
 
 ## What to see
 
-Give yourself two to three hours minimum. This is a large museum and rushing it defeats the point. Start with the Singapore History Gallery on the lower level, which is the backbone of the whole visit.
+Give yourself two to three hours minimum. This is a large museum and rushing it defeats the point. Start on Level 2 with Singapore Odyssea, an immersive show about the island's past inside the Glass Rotunda. It leads straight into the Singapore History Gallery, which is the backbone of the whole visit.
 
-Upstairs, the Life in Singapore galleries cover food, fashion, film, and photography through the 20th century, lighter, more personal, and good for a breather after the history wing. Don't skip the Glass Rotunda and the Stamford Gallery, where changing exhibitions rotate through contemporary Singaporean and regional art.
+The Life in Singapore galleries, about everyday life over the past hundred years, are closed for their own revamp and due to reopen in early 2027. Until then, leave some time for the building itself and for whichever special exhibition is on.
 
-- Singapore History Gallery, the essential, chronological core
-- Life in Singapore galleries, social history, pop culture, everyday objects
-- Stamford Gallery, rotating special exhibitions
-- The Rotunda Dome and colonial facade, worth pausing for even if you're short on time
+- Singapore Odyssea: the immersive opener, inside the Glass Rotunda
+- Singapore History Gallery: the essential, chronological core, redone in 2026
+- Special exhibitions: check the museum's site for what's on
+- The rotunda dome and colonial facade: worth pausing for even if you're short on time
 
 ## When to go
 
-The museum opens daily at 10am and closes at 7pm, with no day off during the week. Crowd patterns are consistent: weekdays stay quieter across the full 10am–7pm window.
+The museum opens daily at 10am and closes at 7pm, with no day off during the week. Ticket sales end at 6pm, the last entry to Singapore Odyssea is at 6:15pm, and the other galleries admit visitors until 6:30pm. Crowd patterns are consistent: weekdays stay quieter across the full 10am–7pm window.
 
-Weekends are busiest between 11am and 6pm, so if you're visiting on a Saturday or Sunday, try to arrive right at 10am or drift in closer to closing. Late afternoon on a weekday, after the school-trip groups clear out, tends to be the calmest stretch of all.
+Weekends are busiest between 11am and 6pm, so if you're visiting on a Saturday or Sunday, try to arrive right at 10am. Late afternoon on a weekday, after the school-trip groups clear out, tends to be the calmest stretch of all.
 
 ## How to visit like a local
 
@@ -116,7 +103,7 @@ This is one of the most-visited museums in the country, so the smart move is tim
 
 Tickets are sold at counters and via self-service kiosks inside, and most visitors now pay by card or mobile wallet rather than cash. Booking ahead online is worth doing for special ticketed exhibitions, though standard gallery entry rarely needs advance booking outside peak weekend hours.
 
-Wear comfortable shoes for the marble and stone floors, and note that the Singapore History Gallery is dense, reading every panel can eat your whole visit. Locals who bring visiting relatives tend to prioritise the History Gallery and one rotating exhibition, then finish at the museum's cafe or gift shop rather than trying to see everything.
+Wear comfortable shoes for the marble and stone floors, and note that the Singapore History Gallery is dense: reading every panel can eat your whole visit. Locals who bring visiting relatives tend to prioritise the History Gallery and one rotating exhibition, then finish at the museum's cafe or gift shop rather than trying to see everything.
 
 The most common mistake is treating this as a quick one-hour stop between other Stamford Road sights. The scale genuinely rewards a longer, slower visit, and the air-conditioned galleries are a legitimately good midday retreat from Singapore's heat and humidity.
 
@@ -124,4 +111,4 @@ The most common mistake is treating this as a quick one-hour stop between other 
 
 The museum sits within easy reach of several other stops on a museum-district day. Fort Canning Park is right next door for a green, shaded walk afterward.
 
-The Peranakan Museum and Singapore Art Museum are both a short walk away, and Bras Basah's cafes and bookshops make a natural place to end the afternoon.
+The Peranakan Museum is a short walk away, and Bras Basah's cafes and bookshops make a natural place to end the afternoon. The Singapore Art Museum is no longer in this neighbourhood: it will not return to its old building on Bras Basah Road, and its exhibitions are now at Tanjong Pagar Distripark.
