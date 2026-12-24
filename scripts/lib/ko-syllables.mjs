@@ -55,7 +55,11 @@ export const KO_EXTENDED_OK = new Set([...'웻똠쩻뻄뻭녓얙뻉뜽냣셱췩�
 // 됭케르크 (Dunkerque — the standard 외래어 표기, same 됭 as 베르됭). The fixer
 // deleted the Cappelle-la-Grande chess translation for it on 12-13 and 12-14
 // and each retranslation wrote it again (evening sweep 2026-12-14).
-export const KO_WORDS_OK = ['베르됭', '푈클링겐', '쿠르슌루', '알마슌', '됭케르크'];
+// 굴럄 (Gafur Gulyam — the Uzbek poet; Gafur Gulyam Park in Tashkent). The
+// fixer would delete the Tashkent New Year post's Korean translation for it and
+// the retranslation would write it again (evening sweep 2026-12-24). A word,
+// not the syllable: 럄 alone is one jamo off 럼 and 렴.
+export const KO_WORDS_OK = ['베르됭', '푈클링겐', '쿠르슌루', '알마슌', '됭케르크', '굴럄'];
 const okWords = new RegExp(KO_WORDS_OK.join('|'), 'g');
 
 // Every broken syllable in `text`, each with a little context so a human can see
