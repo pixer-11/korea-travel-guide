@@ -96,7 +96,7 @@ A second, quieter southern entrance connects to Yoyogi Park, useful if you're co
 
 The main draw is the Honden (main hall), reached after passing under a second massive torii, one of Japan's largest, rebuilt from Taiwanese cypress. Visitors approach the inner shrine through the O-torii gate and courtyard, where you can watch traditional Shinto weddings on weekends, purchase an ema (wooden wish plaque) or omamori (amulet), or write a wish on a small wooden token displayed near a wall stacked with sake barrels donated by breweries nationwide.
 
-Just north of the main complex is the Meiji Jingu Inner Garden (Gyoen), a separate paid area home to the seasonal iris garden mentioned in most reviews (roughly 1,500 iris plants bloom here in June, and the garden also holds Kiyomasa's Well, a natural spring said to have been dug by a 17th-century general. In autumn the maples along the inner paths turn color, and in early January the shrine draws several million visitors for hatsumode, the first shrine visit of the New Year) worth witnessing from a distance but not for anyone hoping for solitude.
+Just north of the main complex is the Meiji Jingu Inner Garden (Gyoen), a separate paid area home to the seasonal iris garden mentioned in most reviews. Roughly 1,500 iris plants bloom here in June, and the garden also holds Kiyomasa's Well, a natural spring said to have been dug by a 17th-century general. In autumn the maples along the inner paths turn color, and in early January the shrine draws several million visitors for hatsumode, the first shrine visit of the New Year, worth witnessing from a distance but not for anyone hoping for solitude.
 
 ## When to go
 

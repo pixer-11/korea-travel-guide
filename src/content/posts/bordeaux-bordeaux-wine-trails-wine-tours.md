@@ -85,7 +85,7 @@ With a 5.0 rating across 748 reviews, it's one of the more consistently well-reg
 
 The meeting point sits in central Bordeaux, an easy walk or tram ride from Place de la Bourse and the Saint-Pierre district, so most visitors staying anywhere near the historic center can walk to the pickup. Tours typically depart mid-morning and run a full day, so treat this as your single main activity rather than something you slot in after breakfast and before dinner.
 
-Book online in advance (small-group tours mean limited seats per departure, and given the volume of positive reviews this operator attracts, weekday dates during the September–October harvest season can sell out weeks ahead. If you have a specific appellation in mind) Saint-Émilion's medieval hilltop town versus Médoc's grand cru châteaux versus sweet Sauternes, check which itinerary covers it, since operators typically rotate a few fixed routes rather than customizing daily.
+Book online in advance. Small-group tours mean limited seats per departure, and given the volume of positive reviews this operator attracts, weekday dates during the September–October harvest season can sell out weeks ahead. If you have a specific appellation in mind (Saint-Émilion's medieval hilltop town versus Médoc's grand cru châteaux versus sweet Sauternes), check which itinerary covers it, since operators typically rotate a few fixed routes rather than customizing daily.
 
 ## What the day actually looks like
 
@@ -95,7 +95,7 @@ Many itineraries build in lunch, either at a bistro in a wine village or a picni
 
 ## Tips for making the most of it
 
-Spit or sip sparingly early in the day (the tastings add up faster than it seems. Wear shoes that can handle gravel paths and cellar floors, not city sandals. Bring a light jacket even in summer, since cellars are kept cool year-round for the barrels. If you want to bring bottles home, ask at each château about shipping to your home country versus carrying bags yourself) French customs allow generous personal wine allowances within the EU but international flights have their own restrictions.
+Spit or sip sparingly early in the day. The tastings add up faster than it seems. Wear shoes that can handle gravel paths and cellar floors, not city sandals. Bring a light jacket even in summer, since cellars are kept cool year-round for the barrels. If you want to bring bottles home, ask at each château about shipping to your home country versus carrying bags yourself. French customs allow generous personal wine allowances within the EU but international flights have their own restrictions.
 
 Cash or card for direct château purchases is worth carrying separately from what you've paid the tour operator, since on-site sales are usually a separate transaction.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-2027-world-men-s-handball-championship-opening-match
-srcHash: '7e7d40839d28'
+srcHash: '3fb43b6b2c1f'
 title: 'Campeonato Mundial de Balonmano Masculino 2027 (partido inaugural): fechas, entradas y sede en Múnich'
 description: En Múnich, el partido inaugural del Campeonato Mundial de Balonmano Masculino 2027 enfrenta a la anfitriona, Alemania, con Túnez el 13 de enero de 2027 en el SAP Garden del Parque Olímpico (Olympiapark).
 quickAnswer: En Múnich, el partido inaugural del Campeonato Mundial de Balonmano Masculino 2027 enfrenta a la anfitriona, Alemania, con Túnez el 13 de enero de 2027 en el SAP Garden del Parque Olímpico (Olympiapark). Las fechas del campeonato completo son del 13 al 31 de enero de 2027. En ihf.info, la Federación Internacional de Balonmano publica el calendario y los horarios de los partidos, además de los enlaces para comprar entradas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto dura un partido de balonmano?
     a: Un partido consta de dos tiempos de 30 minutos con un descanso entre ambos. Como el reloj se detiene durante los tiempos muertos, lo habitual es pasar en el pabellón bastante más de una hora y media.
   - q: ¿Qué se puede hacer cerca del pabellón?
-    a: Junto a la estación de Olympiazentrum se encuentran el BMW Welt y el Museo BMW. En el mismo recinto del Parque Olímpico están la Torre Olímpica (Olympiaturm) y los paseos que rodean el lago. Las cervecerías del casco antiguo (Altstadt) quedan a un solo trayecto en la U3.
+    a: Junto a la estación de Olympiazentrum se encuentran el BMW Welt y el Museo BMW. En el mismo recinto del Parque Olímpico están la colina Olympiaberg y los paseos que rodean el lago. Las cervecerías del casco antiguo (Altstadt) quedan a un solo trayecto en la U3.
 ---
 
 ## Alemania contra Túnez en la noche inaugural
@@ -47,7 +47,7 @@ En enero, Múnich suele ser una ciudad fría, y al caer la noche las temperatura
 Desde la parada de Olympiazentrum hay mucho que ver a pie, y gracias a la U3 la velada resulta cómoda.
 
 - **BMW Welt y Museo BMW:** se encuentran junto a la estación de Olympiazentrum, al otro lado de la calle que los separa del parque. Muchos aficionados pasan aquí las horas previas al partido.
-- **Torre Olímpica:** desde su mirador se contemplan el pabellón y, en los días despejados, los Alpes. El horario varía según la temporada.
+- **Olympiaberg:** a esta colina del parque, de 60 metros, se puede subir a cualquier hora. Desde arriba se contemplan el Parque Olímpico, la ciudad y, en los días despejados, los Alpes. La Torre Olímpica está cerrada por renovación desde el 1 de junio de 2024, y la gestora del parque prevé que reabra a partir de octubre de 2027.
 - **Olympiasee:** el paseo que bordea el lago del parque une la zona del pabellón con la del estadio.
 - **Cervecerías del casco antiguo (Altstadt):** el Hofbräuhaus y las cervecerías que rodean Marienplatz quedan a un solo trayecto en la U3, de vuelta hacia el sur.
 

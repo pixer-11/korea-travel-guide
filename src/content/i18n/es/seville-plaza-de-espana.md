@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-plaza-de-espana
-srcHash: 'd5c5cd9949dc'
+srcHash: 'db290b5bc632'
 title: 'Plaza de España: Guía de viaje de Sevilla'
 description: La Plaza de España se encuentra dentro del Parque de María Luisa, a 15-20 minutos a pie de la catedral o a un breve trayecto en autobús C1/C2 o en tranvía hasta Prado de San Sebastián.
 quickAnswer: La Plaza de España se encuentra dentro del Parque de María Luisa, a 15-20 minutos a pie de la catedral o a un breve trayecto en autobús C1/C2 o en tranvía hasta Prado de San Sebastián. La entrada es gratuita y está abierta todo el día, pero conviene ir justo a la apertura (alrededor de las 8-9am) o en la última hora antes del atardecer para ver los azulejos y el canal sin la avalancha de grupos turísticos. Calcula entre 45 y 90 minutos, más si te animas a remar en el canal o te detienes en cada una de las alcobas cerámicas de las provincias.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme allí?
     a: Calcula entre 45 y 90 minutos para recorrer por completo las alcobas y los puentes; añade 20-30 minutos si quieres alquilar una barca de remos en el canal.
   - q: ¿Qué más hay cerca que valga la pena combinar con la visita?
-    a: El Parque de María Luisa rodea la plaza con fuentes y jardines, el Museo de Artes y Costumbres Populares y el Museo Arqueológico están a poca distancia en la Plaza de América, y el barrio de tapas de Santa Cruz queda a un cómodo paseo de regreso hacia el centro.
+    a: El Parque de María Luisa rodea la plaza con fuentes y jardines, el Museo de Artes y Costumbres Populares está a poca distancia en la Plaza de América, y el barrio de tapas de Santa Cruz queda a un cómodo paseo de regreso hacia el centro. El Museo Arqueológico, también en la Plaza de América, está cerrado desde 2020 y no tiene fecha de reapertura.
 ---
 
 ## Por qué ir
@@ -44,7 +44,9 @@ El mediodía en verano también implica calor de verdad, con apenas sombra sobre
 
 ## Cerca de aquí
 
-El Parque de María Luisa se extiende detrás de la plaza y merece un paseo por sus fuentes de azulejos, sus palomas y los carruajes de caballos que lo recorren. Otros dos edificios de la Exposición de 1929 —el Museo de Artes y Costumbres Populares y el Museo Arqueológico— se encuentran a poca distancia, en la Plaza de América. Desde la plaza es un paseo fácil volver hacia Santa Cruz, el antiguo barrio judío, para tomar tapas después.
+El Parque de María Luisa se extiende detrás de la plaza y merece un paseo por sus fuentes de azulejos, sus palomas y los carruajes de caballos que lo recorren. El Museo de Artes y Costumbres Populares ocupa otro edificio de la Exposición de 1929 a poca distancia, en la Plaza de América, y abre de martes a domingo desde las 9:00.
+
+El Museo Arqueológico, en esa misma plaza, está cerrado desde 2020 y no tiene fecha de reapertura, así que solo se puede ver por fuera. Desde la Plaza de España es un paseo fácil volver hacia Santa Cruz, el antiguo barrio judío, para tomar tapas después.
 
 ## Cómo visitarla como un local
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-castle-clinton-national-monument
-srcHash: 'dc9f44c28f24'
+srcHash: 'd5116d54cf38'
 title: 'Castle Clinton National Monument: guía de viaje de Nueva York'
 description: Castle Clinton National Monument se encuentra en la punta sur de Battery Park, en Manhattan, justo junto al agua. 4.4★ (21,632 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: 'Castle Clinton National Monument se encuentra en la punta sur de Battery Park, en Manhattan, justo junto al agua. La entrada es gratuita y merece 20-30 minutos por tu cuenta: la mayoría de la gente pasa por aquí simplemente para comprar los billetes del ferry a la Estatua de la Libertad/Ellis Island, así que llega a primera hora de la mañana, antes de que se formen las colas del ferry, si realmente quieres recorrer el fuerte con calma.'

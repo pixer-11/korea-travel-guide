@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: Semmel Concerts Entertainment GmbH
   url: https://www.semmel.de
+updatedDate: '2026-12-24'
 ---
 
 ## Two Nights, One Last Bus
@@ -98,8 +99,8 @@ Munich in January is usually cold, and evenings in the park are dark and often i
 
 Fans who reach the park in daylight often fit in a little Olympiapark too:
 
-- **Olympiaturm**: the tower's observation platform looks over the city and, on clear winter days, to the Alps. Its hours shift through the year and are listed on the Olympiapark website.
-- **Olympiaberg**: the grassy hill built from wartime rubble. In winter it is a short, often slippery climb with a view straight across the roof.
+- **Olympiaturm**: the tower and its observation platform have been closed for renovation since 1 June 2024. The park's operator expects them to reopen from October 2027.
+- **Olympiaberg**: the grassy hill built from wartime rubble. In winter it is a short, often slippery climb with a view straight across the roof, over the city and, on clear days, to the Alps.
 - **BMW Welt**: the glass-and-steel showroom across Lerchenauer Straße, free to walk through during its opening hours.
 
 After the show the crowd mostly scatters back toward Schwabing and the centre on the U3. Münchner Freiheit, a few stops south, is where many fans get off for a late beer or a bite on the way home.

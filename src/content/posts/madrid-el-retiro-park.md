@@ -26,22 +26,13 @@ gallery:
 place:
   id: ChIJe4IR9Z8oQg0RrqMktRYnbJ4
   name: El Retiro Park
-  address: 'Retiro, 28009 Madrid, Spain'
+  address: Retiro, 28009 Madrid, Spain
   rating: 4.8
   userRatingsTotal: 218871
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11415542133959205806&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11415542133959205806&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.415258
   lng: -3.6834656999999997
-  openingHours:
-    - 'Monday: 6:00 AM – 12:00 AM'
-    - 'Tuesday: 6:00 AM – 12:00 AM'
-    - 'Wednesday: 6:00 AM – 12:00 AM'
-    - 'Thursday: 6:00 AM – 12:00 AM'
-    - 'Friday: 6:00 AM – 12:00 AM'
-    - 'Saturday: 6:00 AM – 12:00 AM'
-    - 'Sunday: 6:00 AM – 12:00 AM'
   busyness:
     updated: 2026-09-18T00:00:00.000Z
     weekdayQuiet:
@@ -70,41 +61,25 @@ place:
       - 20
       - 21
     venueId: ven_344a626e5952746b4d7172523067516f385a39524934654a496843
+  hoursOmitted: Closes at midnight from April to September but at 10pm from October to March; Google files the summer hours all year
 tags:
   - madrid
   - park
-quickAnswer: >-
-  El Retiro Park sits in Madrid's Retiro district, a 15-minute walk east of Sol
-  and steps from the Prado. It's open daily from 6am to midnight and free to
-  enter, with the calmest hours running 7am–10am (and again 10pm–11pm) on
-  weekdays and weekends alike, before the 12pm–10pm weekend crush of families,
-  rollerbladers and street musicians sets in. Give it at least two hours, longer
-  if you want to row a boat on the lake.
+quickAnswer: El Retiro Park sits in Madrid's Retiro district, a 15-minute walk east of Sol and steps from the Prado. It's free to enter and opens daily at 6am, closing at midnight from April to September and at 10pm from October to March. The calmest hours run 7am–10am, before the 12pm–10pm weekend crush of families, rollerbladers and street musicians sets in. The Crystal Palace is closed for restoration, with the works due to end in 2027, but the Palacio de Velázquez nearby is open and free. Give the park at least two hours, longer if you want to row a boat on the lake.
 faq:
   - q: What are El Retiro Park's opening hours?
-    a: >-
-      It's open every day from 6am to midnight, all week, with no variation by
-      day.
+    a: It opens at 6am every day. From April to September it closes at midnight, from October to March at 10pm. The city can also shut it in severe weather.
   - q: When is the quietest time to visit El Retiro?
-    a: >-
-      Both weekdays and weekends stay calm from 7am to 10am and 10pm to 11pm;
-      the real crowd surge comes on weekends between 12pm and 10pm, and on
-      weekdays between 5pm and 8pm.
+    a: Both weekdays and weekends stay calm from 7am to 10am, and from April to September also from 10pm to 11pm; the real crowd surge comes on weekends between 12pm and 10pm, and on weekdays between 5pm and 8pm.
   - q: How do I get to El Retiro Park by metro?
-    a: >-
-      Take Line 2 to Retiro station or Line 9 to Ibiza, both of which put you
-      right at the park's edge. It's also a 15-minute walk from Puerta del Sol.
+    a: Take Line 2 to Retiro station or Line 9 to Ibiza, both of which put you right at the park's edge. It's also a 15-minute walk from Puerta del Sol.
   - q: How long should I spend at El Retiro?
-    a: >-
-      Plan on at least two hours to see the lake, Crystal Palace and Rose
-      Garden; add extra time if you want to rent a rowboat.
+    a: Plan on at least two hours to see the lake, the Rose Garden and the exhibition in the Palacio de Velázquez; add extra time if you want to rent a rowboat. The Crystal Palace is closed for restoration, with the works due to end in 2027.
   - q: Is El Retiro Park free to enter?
-    a: >-
-      Yes, the park itself is free. Only extras like rowboat rentals and
-      occasional ticketed exhibitions at the Palacio de Velázquez carry a cost.
+    a: Yes, the park itself is free, and so are the exhibitions in the Palacio de Velázquez. Only extras like rowboat rentals carry a cost.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-24'
 ---
 
 Madrid's biggest park doesn't hide from you. It runs for 350 acres along the eastern edge of the old city, bordered by the Prado Museum on one side and a grid of 19th-century apartment blocks on the other, and on any given afternoon it looks like half the city has walked over to sit in it.
@@ -117,11 +92,11 @@ Start at the Estanque Grande, the rectangular lake near the park's eastern side.
 
 Renting a boat costs a modest per-30-minutes fee and the queue moves fast outside peak weekend hours. From the lake, the Rose Garden (La Rosaleda) is a ten-minute walk southwest, at its best in late May when hundreds of varieties are in bloom.
 
-## The Crystal Palace and its neighbours
+## One pavilion closed, one open
 
-Walk south from the lake and you reach the Palacio de Cristal, a glass-and-iron pavilion built in 1887 to house plants from the Philippines for a colonial exhibition. It now hosts contemporary art shows run by the Reina Sofía museum, usually free to enter.
+Walk south from the lake and you reach the Palacio de Cristal, a glass-and-iron pavilion built in 1887 to house plants from the Philippines for a colonial exhibition. It has been closed for restoration since autumn 2024, with the works due to end in 2027. In 2026 the scaffolding has carried *Fardo*, a printed canvas by the artist Andrea Canepa.
 
-A smaller sibling, the Palacio de Velázquez, sits a short walk north and also shows rotating exhibitions. Both buildings front their own ponds, and both are shaded enough to be worth a stop even if you skip whatever's on display inside.
+The Palacio de Velázquez, a short walk north, is open and free. Until 8 March 2027 the Reina Sofía museum shows *La Perla Peregrina* there, by the artist Fernando Sánchez Castillo. It opens daily at 10am and closes at 6pm from October to March, at 9pm from April to September. It is shut on 1 and 6 January, 1 May, 25 December and between exhibitions.
 
 ## Sunday at the Ángel Caído
 
@@ -131,17 +106,17 @@ Nearby, the park's southern paths open onto Sundays that feel different from the
 
 ## When the park fills up and when it doesn't
 
-El Retiro is open every day from 6am to midnight, and it's consistently one of the most visited attractions in Madrid, so timing matters more than in a quieter park. The calm windows run from 7am to 10am and 10pm to 11pm on both weekdays and weekends, and the rest of the day is manageable if you avoid the specific crunch.
+El Retiro opens at 6am every day and closes at midnight from April to September, at 10pm from October to March. It's one of the most visited attractions in Madrid, so timing matters. The calm windows run from 7am to 10am, and in summer again from 10pm to 11pm, on weekdays and weekends alike. The rest of the day is manageable if you avoid the crunch.
 
 That crunch lands on weekends between 12pm and 10pm, and on weekdays between 5pm and 8pm, when families, joggers, cyclists and tour groups all converge on the same central paths and the lakeside area in particular gets loud and slow-moving. If you want the wide avenues to yourself, an early weekday morning is your best bet.
 
-- Quietest overall: 7am–10am and 10pm–11pm, any day
+- Quietest overall: 7am–10am any day, and 10pm–11pm from April to September
 - Busiest stretch to avoid: weekends, 12pm–10pm
 - Early morning (before 9am) is when locals come to run or walk dogs before work
 
 ## Finding a bench that isn't taken
 
-The park is arranged in loose zones, and knowing them helps you dodge the crowds rather than fight through them. The area around the lake and Crystal Palace draws the most foot traffic; the quieter northern and western sections, nearer Puerta de Alcalá and the Retiro metro stop, thin out fast once you're a few minutes past the entrance.
+The park is arranged in loose zones, and knowing them helps you dodge the crowds rather than fight through them. The area around the lake draws the most foot traffic; the quieter northern and western sections, nearer Puerta de Alcalá and the Retiro metro stop, thin out fast once you're a few minutes past the entrance.
 
 - **Metro:** Retiro (Line 2) or Ibiza (Line 9) put you at the park's western or southern edges
 - **On foot:** it's a 15-minute walk from Sol, or five minutes from the Prado's Atocha entrance
@@ -154,4 +129,4 @@ Locals treat the park's lawns as an extension of the living room on weekends, sp
 
 Vendor carts selling ice cream, water and snacks are scattered along the main paths, priced a little above street level but not steeply so. Tipping isn't expected at these carts. For boat rental and any staffed kiosk, a simple "buenos días" and pointing at the price list is all you need, English is widely understood near the main entrances.
 
-Given how well-reviewed and heavily visited El Retiro is, don't expect solitude at the obvious landmarks, the lake and Crystal Palace draw crowds by design. The trade-off is a park generous enough that walking ten minutes off the main axis usually solves it.
+Given how well-reviewed and heavily visited El Retiro is, don't expect solitude by the lake, which draws crowds by design. The trade-off is a park generous enough that walking ten minutes off the main axis usually solves it.

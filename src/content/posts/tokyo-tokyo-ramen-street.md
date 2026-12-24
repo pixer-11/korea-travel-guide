@@ -102,6 +102,6 @@ Lines form fast at standard Japanese meal times, 12:00–1:30pm and 6:30–8:30p
 
 ## Nearby & tips
 
-Budget 20-30 minutes for eating once seated (ramen counters move quickly and lingering isn't the culture here. Cash and IC cards (Suica/Pasmo) are widely accepted at the ticket machines, but it's worth having some cash as backup since individual shop machines vary. If one shop's line looks unreasonable, it's easy to pivot to a neighbor since they're all within a few steps of each other) this flexibility is the real advantage of the "street" format over hunting down a single famous shop across town.
+Budget 20-30 minutes for eating once seated. Ramen counters move quickly and lingering isn't the culture here. Cash and IC cards (Suica/Pasmo) are widely accepted at the ticket machines, but it's worth having some cash as backup since individual shop machines vary. If one shop's line looks unreasonable, it's easy to pivot to a neighbor since they're all within a few steps of each other. This flexibility is the real advantage of the "street" format over hunting down a single famous shop across town.
 
 Combine the visit with the adjacent Tokyo Character Street for souvenir shopping or Tokyo Okashi Land for snacks, both in the same Ichibangai underground complex, to make a full detour without ever leaving the station. Because Tokyo Station connects directly to the Marunouchi business district and is steps from Nihonbashi, it's an efficient stop before or after sightseeing rather than a destination requiring its own trip.

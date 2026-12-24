@@ -111,7 +111,7 @@ Spring and early autumn mornings are pleasant for lingering afterward in the Bre
 
 ## How to visit like a local
 
-Buy your ticket online in advance if you can (it avoids the ticket-desk line and, on a slow morning, gets you inside within minutes. Cash and card are both accepted at the desk, but tapping a card is now the norm for nearly everyone. There's no tipping expected anywhere in an Italian state museum. Italians and regular visitors tend to move through with a guidebook or the museum's own free floor plan rather than a guided tour, pausing longest in the Mantegna and Hayez rooms) follow that instinct rather than rushing every gallery equally.
+Buy your ticket online in advance if you can. It avoids the ticket-desk line and, on a slow morning, gets you inside within minutes. Cash and card are both accepted at the desk, but tapping a card is now the norm for nearly everyone. There's no tipping expected anywhere in an Italian state museum. Italians and regular visitors tend to move through with a guidebook or the museum's own free floor plan rather than a guided tour, pausing longest in the Mantegna and Hayez rooms. Follow that instinct rather than rushing every gallery equally.
 
 The most common visitor mistake is treating Brera as a quick stop bolted onto a Duomo day and rushing it in twenty minutes; the collection rewards slowing down precisely because it's small enough to actually look, not just walk past. Note that the building also houses the Accademia di Belle Arti, Milan's fine arts academy, so don't be surprised to see students sketching in the courtyard. It's a working academy as much as a museum.
 

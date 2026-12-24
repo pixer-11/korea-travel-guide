@@ -81,7 +81,7 @@ Guides typically explain each elephant's backstory and the visible signs of old 
 
 ## Getting there
 
-The sanctuary sits inland from Bang Tao and Layan beaches in Cherngtalay, Thalang (Phuket's northwest resort belt, close to the Boat Avenue and Porto de Phuket shopping areas. There's no meaningful public bus network to the site, so practical options are: a Grab/taxi from your hotel (most west-coast resorts from Surin to Layan are a 10–20 minute drive), a rental scooter or car if you're comfortable with Thai traffic, or the shared hotel-pickup transfer that many sanctuaries include when you book directly through their website) check at booking time, since pickup zones are usually limited to nearby beach areas rather than the whole island.
+The sanctuary sits inland from Bang Tao and Layan beaches in Cherngtalay, Thalang, Phuket's northwest resort belt, close to the Boat Avenue and Porto de Phuket shopping areas. There's no meaningful public bus network to the site, so practical options are: a Grab/taxi from your hotel (most west-coast resorts from Surin to Layan are a 10–20 minute drive), a rental scooter or car if you're comfortable with Thai traffic, or the shared hotel-pickup transfer that many sanctuaries include when you book directly through their website. Check at booking time, since pickup zones are usually limited to nearby beach areas rather than the whole island.
 
 From Phuket International Airport it's roughly 25–35 minutes by car, making it an easy stop on an arrival or departure day if timing allows.
 

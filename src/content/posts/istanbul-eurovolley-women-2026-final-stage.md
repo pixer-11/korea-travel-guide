@@ -43,7 +43,7 @@ eventFactsAsked: true
 ---
 ## Why go
 
-Volleyball in Turkey is not a niche sport (it's a national obsession, and the Turkish women's national team fills arenas the way football clubs fill stadiums elsewhere. Istanbul was set to host a slice of EuroVolley Women 2026, including the final itself on September 6, a rare combination of top-level continental volleyball and a crowd that treats every point like a cup final. Even when Turkey isn't playing, the atmosphere inside the Sinan Erdem Dome) flags, drums, chanting sections, tends to be a spectacle in itself.
+Volleyball in Turkey is not a niche sport. It's a national obsession, and the Turkish women's national team fills arenas the way football clubs fill stadiums elsewhere. Istanbul was set to host a slice of EuroVolley Women 2026, including the final itself on September 6, a rare combination of top-level continental volleyball and a crowd that treats every point like a cup final. Even when Turkey isn't playing, the atmosphere inside the Sinan Erdem Dome (flags, drums, chanting sections) tends to be a spectacle in itself.
 
 ## Getting there
 

@@ -79,7 +79,7 @@ Taxis and ride-hailing apps know it as "大唐芙蓉园" (Dà Táng Fúróng Yu�
 
 Inside, the layout rewards slow wandering rather than a checklist. The Purple Cloud Pavilion (紫云楼) anchors the lake's northern edge and is the tallest structure in the park, climb it for a full view over the water and rooftops. Elsewhere you'll find a Tang-style opera house, a poetry-themed garden dedicated to Tang literary figures, and recreated imperial bathing quarters referencing Emperor Xuanzong and Yang Guifei, whose romance is one of the era's best-known stories.
 
-Costumed performers stage short cultural shows throughout the day (look for schedules posted near the main pavilions rather than assuming a fixed time. After dark, the water screen and light show at the lake becomes the park's centerpiece, projecting onto a curtain of falling water with the illuminated pavilions as backdrop) this is the reason many visitors deliberately time their visit for dusk rather than midday.
+Costumed performers stage short cultural shows throughout the day. Look for schedules posted near the main pavilions rather than assuming a fixed time. After dark, the water screen and light show at the lake becomes the park's centerpiece, projecting onto a curtain of falling water with the illuminated pavilions as backdrop. This is the reason many visitors deliberately time their visit for dusk rather than midday.
 
 ## When to go
 

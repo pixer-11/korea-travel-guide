@@ -41,18 +41,19 @@ tags:
   - "Bridge of Peace"
 quickAnswer: "The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. Google currently lists it as open 24 hours, and there is no ticket. Go at dusk, when the LED lighting comes on, and plan on 20–30 minutes, or longer if you add the Narikala cable car from the Rike Park end."
 faq:
-  - q: "Is the Bridge of Peace open at night?"
-    a: "Google currently lists the Bridge of Peace as open 24 hours every day. It's a public footbridge with no gate and no ticket. Evening is when most people come, because that's when the LED lighting runs."
-  - q: "What is the nearest metro station to the Bridge of Peace?"
-    a: "Avlabari (Line 1) is about a 10-minute walk downhill through Rike Park to the eastern end. Liberty Square (Line 1) is about 10–15 minutes on foot to the Old Town end, via Pushkin Street and Erekle II Street."
-  - q: "What is the best time to see the Bridge of Peace?"
-    a: "Dusk. You catch the steel-and-glass canopy in the last daylight and then see the LEDs come on. Sunset times vary a lot through the year, so check them locally. Early morning is better if you want the deck empty for photos."
-  - q: "How long do I need at the Bridge of Peace?"
-    a: "Crossing and taking photos takes 20–30 minutes. Allow two to three hours if you add the Narikala cable car from Rike Park, the fortress, and a walk back through the Old Town to Abanotubani."
-  - q: "What can I see near the Bridge of Peace?"
-    a: "Next to the bridge you'll find Rike Park, the Rike Park Concert Hall, and the Narikala cable car up to Narikala Fortress and the Mother of Georgia statue. Metekhi Church and the Abanotubani sulphur baths are a short walk away. The Presidential Palace and Sameba Cathedral are visible on the hills above Avlabari."
+  - q: Is the Bridge of Peace open at night?
+    a: Google currently lists the Bridge of Peace as open 24 hours every day. It's a public footbridge with no gate and no ticket. Evening is when most people come, because that's when the LED lighting runs.
+  - q: What is the nearest metro station to the Bridge of Peace?
+    a: Avlabari (Line 1) is about a 10-minute walk downhill through Rike Park to the eastern end. Liberty Square (Line 1) is about 10–15 minutes on foot to the Old Town end, via Pushkin Street and Erekle II Street.
+  - q: What is the best time to see the Bridge of Peace?
+    a: Dusk. You catch the steel-and-glass canopy in the last daylight and then see the LEDs come on. Sunset times vary a lot through the year, so check them locally. Early morning is better if you want the deck empty for photos.
+  - q: How long do I need at the Bridge of Peace?
+    a: Crossing and taking photos takes 20–30 minutes. Allow two to three hours if you add the Narikala cable car from Rike Park, the ridge path to the Mother of Georgia statue, and a walk back through the Old Town to Abanotubani.
+  - q: What can I see near the Bridge of Peace?
+    a: Next to the bridge you'll find Rike Park, the Rike Park Concert Hall, and the Narikala cable car up to the ridge with the Mother of Georgia statue. Narikala Fortress, beside the top station, is closed for restoration. Metekhi Church and the Abanotubani sulphur baths are a short walk away. The Presidential Palace and Sameba Cathedral are visible on the hills above Avlabari.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A glass canopy over the Mtkvari
@@ -80,7 +81,7 @@ You can reach the bridge from two sides, and the choice affects what you see nex
 The bridge makes a good hinge for a half-day loop. From the Rike Park end you can see:
 
 - **Rike Park Concert Hall:** the two huge metal tubes that dominate the riverbank, a short walk east.
-- **Narikala cable car:** the lower station is in Rike Park. Gondolas climb over the river to Narikala Fortress and the Kartlis Deda (Mother of Georgia) statue.
+- **Narikala cable car:** the lower station is in Rike Park. Gondolas climb over the river to the ridge with the Kartlis Deda (Mother of Georgia) statue. Narikala Fortress, beside the top station, is closed for restoration, with no reopening date announced as of December 2026.
 - **Presidential Palace:** the glass dome on the hill above Avlabari, best viewed from the middle of the bridge.
 - **Sameba (Holy Trinity) Cathedral:** a steeper walk uphill past Avlabari, its gold dome visible from the deck.
 
@@ -98,6 +99,6 @@ This is one of the most visited spots in Tbilisi, and the deck is narrow. At sun
 
 ## Making the most of an hour
 
-Begin on the Old Town side in late afternoon and walk across slowly. Then take the cable car up to Narikala before the light goes. From the fortress walls you look straight down on the bridge. When the LEDs come on, you can see its full shape against the river.
+Begin on the Old Town side in late afternoon and walk across slowly. Then take the cable car up to the Narikala ridge before the light goes. The platform by the top station looks out over the Old Town. When the LEDs come on, ride back down to Rike Park and see the bridge's full shape against the river from the riverside path.
 
 Walk back down through the old lanes toward Abanotubani and Meidan Square. Then cross the bridge again in the dark. The second crossing usually beats the first: the canopy glows over your head and the hillside churches are floodlit behind it.

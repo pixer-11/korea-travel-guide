@@ -75,7 +75,7 @@ Early morning, right after opening, is the calmest window, the incense hasn't ye
 
 ## How to visit like a local
 
-Buy your ticket at the booth or via the official WeChat mini-program rather than from touts near the parking area (pricing structures here have changed over the years (entry to the Feilai Feng grounds and the temple itself are sometimes ticketed separately), so confirm current admission at the gate rather than relying on what a blog told you. Bring your own incense sticks or buy the plain, unbundled ones sold near the entrance) the oversized decorative bundles pushed on tourists are overpriced and unnecessary, since three thin sticks are traditionally enough for a respectful offering.
+Buy your ticket at the booth or via the official WeChat mini-program rather than from touts near the parking area. Pricing structures here have changed over the years (entry to the Feilai Feng grounds and the temple itself are sometimes ticketed separately), so confirm current admission at the gate rather than relying on what a blog told you. Bring your own incense sticks or buy the plain, unbundled ones sold near the entrance. The oversized decorative bundles pushed on tourists are overpriced and unnecessary, since three thin sticks are traditionally enough for a respectful offering.
 
 Photography is fine outdoors but is typically restricted inside the main halls, so watch for posted signs rather than assuming. Because this is still a working monastery, keep voices low near the halls and step aside for worshippers who are actually here to pray, not sightsee. The temple stays refreshingly under-visited relative to how significant it is, so there's no need to rush. The calm is part of what makes it worth the trip out from the lake.
 

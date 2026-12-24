@@ -36,20 +36,21 @@ place:
 tags:
   - "tbilisi"
   - "hidden gem"
-quickAnswer: "Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. It's a short footbridge over the stream running through the Leghvtakhevi gorge. Google currently lists it as open 24 hours, and 15–20 minutes covers it. The best plan is to pair it with the baths, the gorge waterfall and the walk up to Narikala Fortress."
+quickAnswer: Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. It's a short footbridge over the stream running through the Leghvtakhevi gorge. Google currently lists it as open 24 hours, and 15–20 minutes covers it. The best plan is to pair it with the baths, the gorge waterfall and the walk up to the Mother of Georgia statue on the ridge. Narikala Fortress itself is closed for restoration.
 faq:
-  - q: "Where exactly is Bridge Of Love in Tbilisi?"
-    a: "It's at 31 Abano St in Abanotubani, Tbilisi's sulphur-bath district. The bridge crosses the stream that flows out of the Leghvtakhevi gorge, close to Chreli Abano (Orbeliani Baths) and a few minutes' walk from Meidan."
-  - q: "Which metro station is closest?"
-    a: "Avlabari (Line 1) is about 15 minutes away on foot, across Metekhi Bridge. Liberty Square (Line 1) is roughly 20 minutes' walk downhill through Old Town."
-  - q: "Is it open at night?"
-    a: "Yes. It's a public footbridge, and Google currently lists it as open 24 hours. The lit bath domes make a late-evening visit worthwhile."
-  - q: "How long should I spend there?"
-    a: "The bridge takes about 10 minutes. Add the waterfall, Juma Mosque and the climb to Narikala Fortress and you'll need two to three hours."
-  - q: "Can I buy a padlock at the bridge?"
-    a: "Don't count on it. Pick one up at a hardware stall or souvenir shop elsewhere in Old Town before you walk down. Keep the key or bin it rather than throwing it in the stream."
+  - q: Where exactly is Bridge Of Love in Tbilisi?
+    a: It's at 31 Abano St in Abanotubani, Tbilisi's sulphur-bath district. The bridge crosses the stream that flows out of the Leghvtakhevi gorge, close to Chreli Abano (Orbeliani Baths) and a few minutes' walk from Meidan.
+  - q: Which metro station is closest?
+    a: Avlabari (Line 1) is about 15 minutes away on foot, across Metekhi Bridge. Liberty Square (Line 1) is roughly 20 minutes' walk downhill through Old Town.
+  - q: Is it open at night?
+    a: Yes. It's a public footbridge, and Google currently lists it as open 24 hours. The lit bath domes make a late-evening visit worthwhile.
+  - q: How long should I spend there?
+    a: The bridge takes about 10 minutes. Add the waterfall, Juma Mosque and the climb to the Mother of Georgia statue and you'll need two to three hours.
+  - q: Can I buy a padlock at the bridge?
+    a: Don't count on it. Pick one up at a hardware stall or souvenir shop elsewhere in Old Town before you walk down. Keep the key or bin it rather than throwing it in the stream.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A footbridge over the bath-house stream
@@ -88,7 +89,7 @@ The bridge works best as one stop on a loop through the district.
 - **Chreli Abano (Orbeliani Baths):** the blue-tiled façade with twin minarets, which looks like a mosque. It's the most photographed building in the quarter, a few steps away. Book private rooms ahead and check prices at the door or online.
 - **Leghvtakhevi Waterfall:** follow the boardwalk upstream through the gorge for a few minutes. It ends at a cascade between cliff walls.
 - **Juma Mosque:** on Botanikuri Street just above the baths. It's a mosque where Sunni and Shia Muslims have long prayed together. Dress modestly and remove shoes.
-- **Narikala Fortress:** the stepped climb starts nearby. Or take the cable car from Rike Park across the river.
+- **Mother of Georgia statue:** the stepped climb to its ridge starts nearby. Or take the cable car from Rike Park across the river and walk about five minutes along the ridge. Narikala Fortress, on the same ridge, is closed for restoration, with no reopening date announced as of December 2026.
 - **National Botanical Garden:** sits behind the fortress ridge. Its hours change through the year, so check the official site.
 
 Allow two to three hours for the whole circuit, and longer if you're soaking in a bath.

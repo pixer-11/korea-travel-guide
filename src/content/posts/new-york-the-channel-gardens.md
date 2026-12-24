@@ -89,7 +89,7 @@ It's a tiny space by New York standards, maybe 200 feet long, but it's one of th
 
 ## What you'll see
 
-The planting rotates roughly six times a year (tulips and daffodils in spring, tropical foliage and hibiscus in summer, chrysanthemums and gourds for fall, and around the holidays, illuminated angels blowing trumpets down the length of the pools, timed to the giant Rockefeller Center Christmas tree at the far end. The water features themselves are shallow art deco basins, and if you look at the stonework and the bronze details on the flanking buildings you're getting a fairly pure dose of 1930s Rockefeller Center design) the same era and aesthetic as the Prometheus statue and the skating rink you'll walk straight into at the bottom of the gardens.
+The planting rotates roughly six times a year: tulips and daffodils in spring, tropical foliage and hibiscus in summer, chrysanthemums and gourds for fall, and around the holidays, illuminated angels blowing trumpets down the length of the pools, timed to the giant Rockefeller Center Christmas tree at the far end. The water features themselves are shallow art deco basins, and if you look at the stonework and the bronze details on the flanking buildings you're getting a fairly pure dose of 1930s Rockefeller Center design, the same era and aesthetic as the Prometheus statue and the skating rink you'll walk straight into at the bottom of the gardens.
 
 Plan on ten minutes to walk it slowly, more if you're there in December when everyone else has stopped to photograph the tree.
 

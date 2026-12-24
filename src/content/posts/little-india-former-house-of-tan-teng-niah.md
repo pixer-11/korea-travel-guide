@@ -103,7 +103,7 @@ Early morning (before 9am) or late afternoon light works best for photography, s
 
 ## How to visit like a local
 
-This is a well-known stop on the Little India photography circuit, so don't expect to have it to yourself (the way to "beat the crowd" is timing, not secrecy. Aim for a weekday before 10am, when the street is used mainly by residents and delivery traffic rather than tour groups. There's no fee, no queue system, and nothing to book) just walk up, take your photos from the opposite pavement to get the full facade in frame, and move on within the road's narrow footpath without blocking it, since Kerbau Road is a functioning street with local shops and offices.
+This is a well-known stop on the Little India photography circuit, so don't expect to have it to yourself. The way to "beat the crowd" is timing, not secrecy. Aim for a weekday before 10am, when the street is used mainly by residents and delivery traffic rather than tour groups. There's no fee, no queue system, and nothing to book. Just walk up, take your photos from the opposite pavement to get the full facade in frame, and move on within the road's narrow footpath without blocking it, since Kerbau Road is a functioning street with local shops and offices.
 
 A common tourist mistake is trying to enter the building or photograph through the windows; it's private commercial space, so keep to street-level exterior shots. If you want the shot without other visitors in frame, be patient rather than rushing, most people only stop for a few minutes before moving toward Tekka Centre or Mustafa Centre, so gaps open up quickly.
 

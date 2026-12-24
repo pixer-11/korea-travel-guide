@@ -98,7 +98,7 @@ Toyosu is a reclaimed island neighborhood, so expect wide streets, modern office
 
 ## What to expect inside
 
-teamLab Planets is split into a handful of large-scale installations, most famously the water areas (visitors walk barefoot through shallow, warm water while koi-like light projections swim around their legs, and through a Botanical Garden section filled with hanging orchids intermixed with light spheres. There's also a mirror labyrinth ball room where suspended spheres drift and change color, and a "floating flower garden" of real orchids suspended overhead that seems to descend as you move slower and rise as you move faster) deliberately designed to reward lingering.
+teamLab Planets is split into a handful of large-scale installations, most famously the water areas. Visitors walk barefoot through shallow, warm water while koi-like light projections swim around their legs, and through a Botanical Garden section filled with hanging orchids intermixed with light spheres. There's also a mirror labyrinth ball room where suspended spheres drift and change color, and a "floating flower garden" of real orchids suspended overhead that seems to descend as you move slower and rise as you move faster, deliberately designed to reward lingering.
 
 Because of the water sections, the museum requires bare feet for parts of the route; lockers are provided for shoes and bags, and it's worth wearing clothes you can roll up past the knee. Skirts and dresses are discouraged for practical reasons. Expect to spend 90 minutes to two hours moving through at a relaxed pace, rushing defeats the purpose.
 

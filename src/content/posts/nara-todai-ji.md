@@ -72,37 +72,18 @@ quickAnswer: >-
   stations.
 faq:
   - q: How do I get to Tōdai-ji from Nara's train stations?
-    a: >-
-      It's about a 20-minute walk from Kintetsu Nara Station or 25–30 minutes
-      from JR Nara Station, both through Nara Park. Frequent Nara Kotsu buses
-      also run to the Daibutsuden-mae stop in about 10 minutes if you'd rather
-      skip the walk.
+    a: It's about a 20-minute walk from Kintetsu Nara Station or 25–30 minutes from JR Nara Station, both through Nara Park. Frequent Nara Kotsu buses also run to the Daibutsuden-mae stop in about 10 minutes if you'd rather skip the walk.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan for 1.5–2 hours to see the Nandaimon gate, the Daibutsuden with the
-      Great Buddha, and wander the grounds. Add 30–45 minutes if you want to
-      also visit the nearby sub-temples Nigatsudō and Sangatsudō.
+    a: Plan for 1.5–2 hours to see the Nandaimon gate, the Daibutsuden with the Great Buddha, and wander the grounds. Add 30–45 minutes if you want to also visit the nearby sub-temples Nigatsudō and Sangatsudō.
   - q: What is the best time of day or year to visit?
-    a: >-
-      Early morning right at opening or late afternoon are quietest. Spring
-      cherry blossom season and autumn foliage (roughly November) are the most
-      beautiful but also the busiest; a weekday in early winter tends to be
-      calm.
-  - q: 'Is admission free, and do I need tickets in advance?'
-    a: >-
-      Entering the Daibutsuden and some sub-halls requires a paid ticket, while
-      the temple grounds and gate are free to walk through. Fees are modest but
-      change periodically, so check current pricing and hours locally or online
-      before you go.
+    a: Early morning right at opening or late afternoon are quietest. Spring cherry blossom season and autumn foliage (roughly November) are the most beautiful but also the busiest; a weekday in early winter tends to be calm.
+  - q: Is admission free, and do I need tickets in advance?
+    a: Entering the Daibutsuden and some sub-halls requires a paid ticket, while the temple grounds and gate are free to walk through. Fees are modest but change periodically, so check current pricing and hours locally or online before you go.
   - q: What else is nearby worth combining with Tōdai-ji?
-    a: >-
-      Kasuga Taisha shrine is a 15–20 minute walk east, and Kōfuku-ji's
-      five-story pagoda is on the way back toward Kintetsu Nara Station. Nara
-      Park's deer are everywhere along these routes, so it's easy to combine all
-      three in a half-day loop.
+    a: Kasuga Taisha shrine is a 15–20 minute walk east, and Kōfuku-ji is on the way back toward Kintetsu Nara Station, though its five-story pagoda is covered for repairs until about March 2034. Nara Park's deer are everywhere along these routes, so it's easy to combine all three in a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-24'
 ---
 
 ## Why Tōdai-ji matters
@@ -131,6 +112,8 @@ Early morning (right at opening) or late afternoon are best for avoiding both cr
 
 ## Nearby & practical tips
 
-Nara Park's free-roaming deer, considered sacred messengers in Shinto tradition, wander right up to Tōdai-ji's approach, vendors sell shika senbei (deer crackers) nearby, but keep food out of sight until you're ready to feed them, or you may get mobbed. Kasuga Taisha, another UNESCO-listed shrine famous for its bronze lanterns, is a pleasant 15–20 minute walk east. Kōfuku-ji, with its iconic five-story pagoda, is closer still, on the walk back toward Kintetsu Nara Station.
+Nara Park's free-roaming deer, considered sacred messengers in Shinto tradition, wander right up to Tōdai-ji's approach, vendors sell shika senbei (deer crackers) nearby, but keep food out of sight until you're ready to feed them, or you may get mobbed. Kasuga Taisha, another UNESCO-listed shrine famous for its bronze lanterns, is a pleasant 15–20 minute walk east.
+
+Kōfuku-ji is closer still, on the walk back toward Kintetsu Nara Station. Its five-story pagoda is hidden inside a covering structure for repairs until about March 2034, but the National Treasure Hall and the Central and Eastern Golden Halls are open.
 
 Wear good walking shoes: between the station, temple grounds, and side halls, expect several kilometers of walking over the course of a visit.

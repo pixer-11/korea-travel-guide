@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-parque-de-maria-luisa
-srcHash: 'b2a8339b6ced'
+srcHash: 'd4ca733e3894'
 title: 'Parque de María Luisa: Guía de viaje de Sevilla (4,8★)'
 description: 'El Parque de María Luisa es el gran parque sevillano del siglo XIX situado justo al sur del centro de la ciudad, ideal para recorrer a pie o en bicicleta alquilada a primera hora de la mañana. 4,8★ (42.947 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque de María Luisa es el gran parque sevillano del siglo XIX situado justo al sur del centro de la ciudad, ideal para recorrer a pie o en bicicleta alquilada a primera hora de la mañana. Con más de 42.000 reseñas y una valoración de 4,8, no es ningún secreto: está firmemente en la ruta turística, así que conviene llegar a la hora de apertura. Entre semana, las 8 de la mañana es el momento más tranquilo; los fines de semana, la franja antes de las 10am es mejor que el tramo de 11am a 6pm, cuando se llena de gente. Calcula entre dos y tres horas para recorrer la Plaza de España, la Plaza de América y las avenidas sombreadas que las conectan.'
@@ -26,7 +26,9 @@ Esto no es un jardín municipal cuidado al detalle, sino un extenso pulmón verd
 
 El parque se creó a partir de los antiguos jardines del Palacio de San Telmo y fue rediseñado para la Exposición Iberoamericana de 1929, motivo por el cual parece menos un parque y más un museo al aire libre de las ambiciones de aquella época. Entre higueras de Bengala cuyas raíces ondulan sobre los caminos como sacadas de un cuento de hadas, se esconden bancos de azulejos de Hivas de Triana, pabellones de ladrillo y caprichos de estilo neomudéjar.
 
-En el extremo norte, el parque desemboca en la célebre Plaza de España, con su columnata curva de ladrillo y sus alcobas de azulejos que representan a cada provincia española: un auténtico escenario arquitectónico, no un simple telón de fondo para fotos. En el extremo opuesto, la Plaza de América alberga tres edificios de la época de la exposición que hoy albergan los museos de Arqueología y de Artes y Costumbres Populares de Sevilla, rodeados de céspedes por donde deambulan libremente pavos reales y palomas blancas.
+En el extremo norte, el parque desemboca en la célebre Plaza de España, con su columnata curva de ladrillo y sus alcobas de azulejos que representan a cada provincia española: un auténtico escenario arquitectónico, no un simple telón de fondo para fotos.
+
+En el extremo opuesto, la Plaza de América reúne tres edificios de la época de la exposición, rodeados de céspedes por donde deambulan libremente pavos reales y palomas blancas. Uno alberga el Museo de Artes y Costumbres Populares, abierto de martes a domingo desde las 9:00. El Museo Arqueológico, en otro de ellos, está cerrado desde 2020 y no tiene fecha de reapertura: solo se ve por fuera.
 
 ## Cómo llegar
 

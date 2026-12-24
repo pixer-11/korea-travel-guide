@@ -86,7 +86,7 @@ Because it's a state historic park rather than a Strip attraction, it never gets
 
 ## How to visit like a local
 
-Locals treat this less as a headline attraction and more as a quick, worthwhile detour (the kind of place you fold into a downtown morning rather than plan a whole day around. Go early, before the heat builds and before any school groups arrive later in the morning. Admission is inexpensive by Vegas standards (small fee, often with a discount for Nevada residents and children under a certain age free) check current rates at the gate or online), and payment is straightforward by card or cash at the visitor center desk.
+Locals treat this less as a headline attraction and more as a quick, worthwhile detour, the kind of place you fold into a downtown morning rather than plan a whole day around. Go early, before the heat builds and before any school groups arrive later in the morning. Admission is inexpensive by Vegas standards (small fee, often with a discount for Nevada residents and children under a certain age free). Check current rates at the gate or online. Payment is straightforward by card or cash at the visitor center desk.
 
 There's no ticket line to worry about and no reservation system, you just walk up. Read the exhibits before you walk the outdoor loop; the context makes the plain adobe wall far more meaningful than it looks at first glance. The mistake most visitors make is treating it as a five-minute photo stop and rushing through, slow down at the courtyard panels, since that's where the Southern Paiute and Old Spanish Trail history (the parts most people skip past) actually gets explained.
 

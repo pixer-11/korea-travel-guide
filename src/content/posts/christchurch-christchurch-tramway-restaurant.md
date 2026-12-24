@@ -56,6 +56,7 @@ faq:
     a: "No. Tipping is not customary in New Zealand. Contactless card payment is the norm, and a tip for excellent service is optional."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Dinner on the Move
@@ -106,4 +107,4 @@ Hours can shift, so confirm your departure time when you book.
 
 Arrive in the city early and walk. **New Regent Street** suits a drink before boarding, and **Riverside Market** on Oxford Terrace is close by for a coffee or snack. Watch your appetite, though; the tram is the main event.
 
-By day, the **Botanic Gardens**, **Canterbury Museum** and the **Arts Centre** are all on or near the tram loop. Ride the regular heritage tram one afternoon, then come back for dinner to see the same route after dark. Punting on the **Avon River** near the Antigua Boatsheds rounds out a full central-city day.
+By day, the **Botanic Gardens** and the **Arts Centre** are on or near the tram loop. So is **Canterbury Museum's pop-up** at 66 Gloucester Street, free and open daily while the main building is redeveloped. Ride the regular heritage tram one afternoon, then come back for dinner to see the same route after dark. Punting on the **Avon River** near the Antigua Boatsheds rounds out a full central-city day.

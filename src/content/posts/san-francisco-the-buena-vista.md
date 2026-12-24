@@ -106,7 +106,7 @@ Weekday mornings, any time from opening at 9am, are noticeably calmer, and weeke
 
 ## How to visit like a local
 
-Skip the idea of a reservation (walk in, and if the tables are full, claim a stool at the bar, where service is often quicker anyway. Order it simply as "an Irish coffee" and don't ask for it decaf or iced; it's a specific, traditional build and bartenders make it the same way every time. The rookie mistake is stirring the cream into the coffee) it's meant to be sipped through, cold cream against hot coffee, not blended.
+Skip the idea of a reservation. Walk in, and if the tables are full, claim a stool at the bar, where service is often quicker anyway. Order it simply as "an Irish coffee" and don't ask for it decaf or iced; it's a specific, traditional build and bartenders make it the same way every time. The rookie mistake is stirring the cream into the coffee. It's meant to be sipped through, cold cream against hot coffee, not blended.
 
 Given this is a well-known, very popular stop on the wharf circuit rather than an undiscovered corner bar, the real local trick is timing: come at 9am on a weekday or right at the 8am weekend opening, before the tour buses unload. Tip in cash if you can, the standard 18-20% norm for American bars, and don't linger over a single drink at the bar during peak hours, turnover is part of the unspoken deal here.
 

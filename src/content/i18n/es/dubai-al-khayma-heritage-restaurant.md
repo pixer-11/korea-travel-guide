@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dubai-al-khayma-heritage-restaurant
-srcHash: '13564711f234'
+srcHash: 'c7f0b0598dc1'
 title: 'Restaurante Al Khayma Heritage: dónde comer en Dubái'
 description: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina.
-quickAnswer: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina. Es un lugar muy popular y bien valorado (4,9 de nota, con cerca de 18.000 reseñas) y de precio medio, así que conviene llegar temprano o reservar con antelación, sobre todo para la cena. Calcula entre 60 y 90 minutos y combina la visita con un paseo por los callejones de Al Fahidi o por el Museo de Dubái, en el Fuerte Al Fahidi, muy cerca de allí.
+quickAnswer: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina. Es un lugar muy popular y bien valorado (4,9 de nota, con cerca de 18.000 reseñas) y de precio medio, así que conviene llegar temprano o reservar con antelación, sobre todo para la cena. Calcula entre 60 y 90 minutos y combina la visita con un paseo por los callejones de Al Fahidi o con el cercano Museo del Fuerte Al Fahidi (Al Fahidi Fort Museum), que reabrió en noviembre de 2026.
 faq:
   - q: ¿Cómo llego al restaurante Al Khayma Heritage sin coche?
     a: Toma la Línea Verde del Metro de Dubái hasta la estación Al Fahidi y desde allí camina unos 10-15 minutos por el Barrio Histórico de Al Fahidi; también puedes cruzar en abra (ferry tradicional) desde Deira hasta un muelle cercano en Bur Dubái.
@@ -20,7 +20,9 @@ faq:
 
 ## Por qué ir
 
-El restaurante Al Khayma Heritage es uno de los lugares más comentados de Dubái para probar la cocina tradicional emiratí en un entorno a la altura: un patio inspirado en la "khayma" beduina (la jaima tradicional), con asientos bajos, textiles tejidos a mano y luz de farolillos. Se encuentra dentro del Barrio Histórico de Al Fahidi, el distrito de las torres de viento que también alberga el Museo de Dubái y el Centro Sheikh Mohammed para la Comprensión Cultural, por lo que funciona tanto como parada para comer como punto de referencia cultural durante un paseo por el viejo Bur Dubái.
+El restaurante Al Khayma Heritage es uno de los lugares más comentados de Dubái para probar la cocina tradicional emiratí en un entorno a la altura: un patio inspirado en la "khayma" beduina (la jaima tradicional), con asientos bajos, textiles tejidos a mano y luz de farolillos.
+
+Se encuentra dentro del Barrio Histórico de Al Fahidi, el distrito de las torres de viento que también alberga el Centro Sheikh Mohammed para la Comprensión Cultural, con el Museo del Fuerte Al Fahidi muy cerca, por lo que funciona tanto como parada para comer como punto de referencia cultural durante un paseo por el viejo Bur Dubái.
 
 Con una nota de 4,9 sobre unas 17.700 reseñas, no se trata de un descubrimiento discreto: se ha convertido en un destino en sí mismo, y las multitudes que recibe lo confirman.
 
@@ -54,4 +56,6 @@ Para vivir la experiencia completa, es buena idea preguntar al personal por la d
 
 ## Qué combinar cerca
 
-Se puede combinar la comida con una visita al Museo de Dubái, en el Fuerte Al Fahidi, al Centro Sheikh Mohammed para la Comprensión Cultural (que organiza comidas culturales y sesiones de preguntas y respuestas), a las galerías de arte y cafeterías escondidas en los callejones de Al Fahidi, y con un cruce en abra hasta los zocos del Oro y de las Especias en Deira, para completar un cómodo recorrido de medio día por el Dubái antiguo.
+Se puede combinar la comida con una visita al Museo del Fuerte Al Fahidi, al Centro Sheikh Mohammed para la Comprensión Cultural (que organiza comidas culturales y sesiones de preguntas y respuestas), a las galerías de arte y cafeterías escondidas en los callejones de Al Fahidi, y con un cruce en abra hasta los zocos del Oro y de las Especias en Deira, para completar un cómodo recorrido de medio día por el Dubái antiguo.
+
+El Fuerte Al Fahidi es el antiguo Museo de Dubái. Tras varios años de restauración reabrió el 26 de noviembre de 2026 con seis galerías, y abre todos los días de 10:00 a 20:00, con última entrada a las 19:00.

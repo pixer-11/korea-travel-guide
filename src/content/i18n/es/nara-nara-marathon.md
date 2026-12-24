@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-nara-marathon
-srcHash: '236818deddf5'
+srcHash: '2da02de11f2a'
 title: 'Maratón de Nara: fechas, inscripciones y sede (Nara)'
 description: La edición de 2026 de la Maratón de Nara es el 13 de diciembre de 2026, en la ciudad japonesa de Nara, con un recorrido por el antiguo barrio de los templos.
 quickAnswer: La edición de 2026 de la Maratón de Nara es el 13 de diciembre de 2026, en la ciudad japonesa de Nara, con un recorrido por el antiguo barrio de los templos. En la web oficial de la Maratón de Nara, la organización publica la sede, las condiciones de inscripción y el mapa del recorrido. La mayoría de los corredores y espectadores se alojan en los alrededores de la estación Kintetsu Nara (Kintetsu Nara Station).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es la Maratón de Nara un recorrido rápido?
     a: No. Tiene fama de carrera con muchas cuestas, porque el trazado asciende para salir de la cuenca de Nara. La mayoría de los corredores la plantean como una prueba de diciembre para disfrutar del paisaje, no como una ocasión para batir su marca personal.
   - q: ¿Qué se puede visitar cerca después de la carrera?
-    a: Desde el centro de la ciudad se llega a pie al parque de Nara con sus ciervos, a la Sala del Gran Buda del Todai-ji, a la pagoda del Kofuku-ji y a Nara-machi, el antiguo barrio de los comerciantes.
+    a: Desde el centro de la ciudad se llega a pie al parque de Nara con sus ciervos, a la Sala del Gran Buda del Todai-ji, al Kofuku-ji y a Nara-machi, el antiguo barrio de los comerciantes. La pagoda del Kofuku-ji está oculta bajo una estructura que la cubre por obras de restauración hasta marzo de 2034, aproximadamente, pero los pabellones del templo siguen abiertos.
 ---
 
 ## Una carrera de diciembre junto a las puertas de los templos

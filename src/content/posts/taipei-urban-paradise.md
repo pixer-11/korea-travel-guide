@@ -43,7 +43,7 @@ Grab an exit that puts you on the Songgao Road or Songzhi Road side of the stati
 
 ## What to expect inside
 
-Walk in and the first impression isn't a buffet line at all (it's greenery. Plantings, warm wood tones and low lighting are used to break up the room into smaller zones rather than one long cafeteria stretch, which is very much the "urban oasis" concept the restaurant is going for. Instead of a single sprawling steam-table setup, expect distinct stations) the kind of layout that lets a seafood counter, a grill, and a dessert bar each feel like their own small scene rather than one continuous trough.
+Walk in and the first impression isn't a buffet line at all. It's greenery. Plantings, warm wood tones and low lighting are used to break up the room into smaller zones rather than one long cafeteria stretch, which is very much the "urban oasis" concept the restaurant is going for. Instead of a single sprawling steam-table setup, expect distinct stations, the kind of layout that lets a seafood counter, a grill, and a dessert bar each feel like their own small scene rather than one continuous trough.
 
 It's built for grazing at a relaxed pace with a drink in hand, closer to how you'd move through a gastropub's shared plates than how you'd attack a traditional buffet. Because the menu and exact station lineup can shift seasonally, and because pricing for boutique buffets in Xinyi tends to sit on the pricier side of the market, it's worth checking Breeze's official channels or the restaurant's own listing shortly before you visit rather than relying on secondhand menu details.
 
@@ -57,7 +57,7 @@ Xinyi's mall foot traffic in general builds steadily from mid-afternoon into the
 
 Book ahead. Boutique buffets with a design concept like this one tend to run on reservations rather than walk-in queues, especially in the months right after opening, call Breeze or check their reservation platform rather than showing up cold. Payment across Breeze properties is overwhelmingly cashless: mobile pay and cards are the norm, so don't plan around needing cash on hand.
 
-Dress a notch smarter than you would for a casual food-court meal (the lounge-like design draws a dressier Xinyi crowd, closer to what you'd wear to a rooftop bar than a hawker stall. Pace yourself the way locals do at a buffet like this: treat it as a multi-hour graze with drinks rather than a fast in-and-out meal, and don't overload your first plate) smaller, repeated visits to each station is both the etiquette and the better strategy for trying everything on offer.
+Dress a notch smarter than you would for a casual food-court meal. The lounge-like design draws a dressier Xinyi crowd, closer to what you'd wear to a rooftop bar than a hawker stall. Pace yourself the way locals do at a buffet like this: treat it as a multi-hour graze with drinks rather than a fast in-and-out meal, and don't overload your first plate. Smaller, repeated visits to each station is both the etiquette and the better strategy for trying everything on offer.
 
 Above all, confirm current opening hours, seating times and any deposit or reservation policy directly with Breeze Song Gao before you set out, since details for a newly opened venue like this can still be settling.
 

@@ -98,7 +98,7 @@ Driving is the most flexible option, there's a parking area near the entrance, a
 
 Enter through one of the restored gates and climb onto the fortress wall, it circles the village for roughly 1.4 km and offers elevated views over the thatched roofs and surrounding rice paddies. Inside, wander the packed-earth lanes past private homes (many still occupied, so be respectful of doorways and yards), the old government office building, a village well, and preserved trees said to be centuries old.
 
-Look for the small workshops where locals demonstrate traditional crafts like straw weaving, pottery, or natural dyeing (these are usually seasonal, so availability varies. Traditional performances, including pansori or folk music, are sometimes staged in an open courtyard area, particularly on weekends and around Korean holidays. Food stalls and small restaurants within or near the village serve regional Jeollanam-do fare) expect dishes built around local rice, wild greens (namul), and makgeolli rice wine.
+Look for the small workshops where locals demonstrate traditional crafts like straw weaving, pottery, or natural dyeing. These are usually seasonal, so availability varies. Traditional performances, including pansori or folk music, are sometimes staged in an open courtyard area, particularly on weekends and around Korean holidays. Food stalls and small restaurants within or near the village serve regional Jeollanam-do fare. Expect dishes built around local rice, wild greens (namul), and makgeolli rice wine.
 
 Give yourself at least 90 minutes to see the fortress wall and main lanes, and up to half a day if you want to linger, try a craft activity, or catch a scheduled performance.
 

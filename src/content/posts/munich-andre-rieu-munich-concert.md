@@ -39,12 +39,13 @@ faq:
   - q: How long does an André Rieu concert last?
     a: His concerts usually run well past two hours, with an interval and a long run of encores. The exact running order for Munich is not public in advance.
   - q: What else is near the Olympiahalle?
-    a: The Olympiaturm observation tower stands beside the hall, and BMW Welt and the BMW Museum are just across Lerchenauer Straße. Schwabing's restaurants are a few U3 stops south.
+    a: BMW Welt and the BMW Museum are just across Lerchenauer Straße, and the park's Olympiaberg hill has a view over the city. The Olympiaturm tower beside the hall is closed for renovation. Schwabing's restaurants are a few U3 stops south.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: André Rieu Productions BV
   url: https://www.andrerieu.com/
+updatedDate: '2026-12-24'
 ---
 
 ## A waltz night in an Olympic arena
@@ -104,7 +105,7 @@ A few local habits worth knowing:
 
 ## Before and after around the Olympiapark
 
-The park is worth more than the walk to the doors. The **Olympiaturm**, the television tower beside the hall, has an observation platform with views across Munich and, on clear days, to the Alps. Its hours shift through the year and are posted on the Olympiapark's site.
+The park is worth more than the walk to the doors. The **Olympiaberg**, a 60-metre hill you can climb at any time, looks across Munich and, on clear days, to the Alps. The **Olympiaturm**, the television tower beside the hall, has been closed for renovation since 1 June 2024. The park's operator expects it to reopen from October 2027.
 
 Across Lerchenauer Straße stand **BMW Welt**, the brand's glass-and-steel showroom, and the bowl-shaped **BMW Museum** next to the company's four-cylinder headquarters tower. Both make a natural afternoon stop before an evening concert.
 

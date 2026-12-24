@@ -73,7 +73,7 @@ If you're coming from the Dago or Riau shopping districts, it's an easy 5–10 m
 
 ## What to eat
 
-The menu bridges two worlds deliberately. For Indonesian classics, look for nasi goreng, rendang, and soto (dishes that anchor the "comfort food" reputation. On the Western side, expect pasta, sandwiches, and burgers aimed at brunch-and-lunch crowds. The crepes (both sweet and savory) are a signature item worth ordering alongside one of the fresh fruit juices or espresso drinks) the combination of café-style drinks with a full restaurant menu is part of what makes this a popular all-day spot rather than just a breakfast stop.
+The menu bridges two worlds deliberately. For Indonesian classics, look for nasi goreng, rendang, and soto, dishes that anchor the "comfort food" reputation. On the Western side, expect pasta, sandwiches, and burgers aimed at brunch-and-lunch crowds. The crepes (both sweet and savory) are a signature item worth ordering alongside one of the fresh fruit juices or espresso drinks. The combination of café-style drinks with a full restaurant menu is part of what makes this a popular all-day spot rather than just a breakfast stop.
 
 Portions and pricing sit comfortably in the mid-range, so expect a casual-restaurant tab rather than street-food prices, but nothing approaching fine dining.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: miami-joe-s-stone-crab
-srcHash: '417cdb249eff'
+srcHash: 'f9bd209fd470'
 title: 'Joe''s Stone Crab: dónde comer en Miami (4.5★)'
 description: Joe's Stone Crab, en 11 Washington Ave, en el barrio de South of Fifth de Miami Beach, es la institución centenaria donde la temporada de cangrejo (aproximadamente de mediados de octubre a mediados de mayo) provoca filas hasta la puerta. 4.5★ (11,892 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Joe's Stone Crab, en 11 Washington Ave, en el barrio de South of Fifth de Miami Beach, es la institución centenaria donde la temporada de cangrejo (aproximadamente de mediados de octubre a mediados de mayo) provoca filas hasta la puerta. Cierra los lunes y martes, y la cocina solo abre de 5 a 10pm los miércoles y jueves, sumando servicio de almuerzo (11:30am–2:30pm) de viernes a domingo. Espera que todo el fin de semana, desde el mediodía hasta el cierre, esté concurrido, así que prepárate para esperar sin importar a qué hora vayas.

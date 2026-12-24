@@ -85,7 +85,7 @@ Bodrum's coastal sun is unforgiving, and this site is essentially an open pit wi
 
 ## How to visit like a local
 
-Treat this as a quick, focused stop rather than a half-day excursion (thirty to forty-five minutes is enough to read the panels, walk the perimeter, and look down into the vaulted chamber. Buy or check tickets at the entrance rather than through a tour desk; it's a straightforward walk-up site with no need to pre-book. Wear a hat and bring water) there's minimal shelter and few facilities right at the ruin itself.
+Treat this as a quick, focused stop rather than a half-day excursion. Thirty to forty-five minutes is enough to read the panels, walk the perimeter, and look down into the vaulted chamber. Buy or check tickets at the entrance rather than through a tour desk; it's a straightforward walk-up site with no need to pre-book. Wear a hat and bring water. There's minimal shelter and few facilities right at the ruin itself.
 
 Pair the visit with Bodrum Castle first, since seeing the recycled Mausoleum blocks and sculptural fragments built into the castle's walls will make far more sense of what you're looking at once you get to the excavation site itself. The single biggest mistake visitors make is arriving expecting a reconstructed monument on the scale of the Parthenon, come instead with the British Museum fragments or a reconstruction drawing in mind, and the empty foundation stones start to feel less like a letdown and more like a genuine archaeological puzzle.
 

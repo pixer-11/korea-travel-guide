@@ -36,9 +36,10 @@ faq:
   - q: Will rain or a typhoon affect the concert?
     a: Taipei Dome has a fixed roof, so rain does not stop a show. Typhoons can disrupt transport in Taipei or force schedule changes, and October falls in the late typhoon season.
   - q: What else is near the Taipei Dome?
-    a: Songshan Cultural and Creative Park is next door, Sun Yat-sen Memorial Hall is a short walk south, and Taipei 101 is about 20 minutes on foot. Raohe Street Night Market is a short taxi ride away for a late meal.
+    a: Songshan Cultural and Creative Park is next door, the park around Sun Yat-sen Memorial Hall is a short walk south (the hall itself is closed for renovation), and Taipei 101 is about 20 minutes on foot. Raohe Street Night Market is a short taxi ride away for a late meal.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Two nights under Taipei's new roof
 
@@ -89,8 +90,8 @@ Taiwan takes ticket and transit rules seriously, and concert days follow a few c
 The dome sits in one of Taipei's easiest neighbourhoods for a spare afternoon.
 
 - **Songshan Cultural and Creative Park:** next door, in a former 1930s tobacco factory. It has design shops, exhibitions, and the Eslite Spectrum bookshop and store.
-- **Sun Yat-sen Memorial Hall:** a short walk south, with a hilltop-style hall and open plaza. The changing of the guard happens here.
-- **Taipei 101:** about 20 minutes on foot, or two stops on the Red Line from Taipei City Hall area via Xiangshan.
+- **Sun Yat-sen Memorial Hall:** a short walk south. The hall has been closed for renovation since February 26, 2024, and the changing of the guard stopped then. Work is planned to continue in 2027 and no reopening date has been announced. The park around the hall stays open.
+- **Taipei 101:** about 20 minutes on foot.
 - **Raohe Street Night Market:** a quick taxi or bus ride northeast, open late and good for a post-show meal of pepper buns and grilled sausages.
 
 October weather in Taipei is usually warm and humid, and late-season typhoons are possible. Shows at the dome are indoors, but the MRT lines and merch queues are not. The Central Weather Administration issues forecasts and typhoon warnings for the city.

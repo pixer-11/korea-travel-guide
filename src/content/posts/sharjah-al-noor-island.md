@@ -96,7 +96,7 @@ Al Noor Island is a well-known, well-reviewed attraction (4.4 stars across thous
 
 Entry is typically ticketed at a booth by the bridge, and while cash is accepted, card and mobile payment are increasingly common across Sharjah attractions, carry a backup in cash regardless, since card readers can be inconsistent at smaller kiosks. There's no real "local secret" entrance or trick here; the practical move is simply timing your visit around the crowd patterns rather than seeking an alternate route.
 
-Keep noise levels down inside the butterfly house (sudden movement and flash photography can disturb the butterflies, and staff will ask you to dim your flash. Modest dress is appropriate, as it is at most public attractions in Sharjah, which has a more conservative cultural tone than neighboring Dubai. The most common visitor mistake is treating it as a quick 20-minute photo stop and rushing through) the island rewards a slower pace, particularly around the book pavilion and lagoon-facing benches where the city views are best appreciated sitting down rather than walking past.
+Keep noise levels down inside the butterfly house. Sudden movement and flash photography can disturb the butterflies, and staff will ask you to dim your flash. Modest dress is appropriate, as it is at most public attractions in Sharjah, which has a more conservative cultural tone than neighboring Dubai. The most common visitor mistake is treating it as a quick 20-minute photo stop and rushing through. The island rewards a slower pace, particularly around the book pavilion and lagoon-facing benches where the city views are best appreciated sitting down rather than walking past.
 
 ## Nearby to pair with your visit
 

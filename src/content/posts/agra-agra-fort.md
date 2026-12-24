@@ -63,7 +63,7 @@ There's a single public entrance, the Amar Singh Gate on the south side, and sec
 
 ## What to see inside
 
-Once through the gate, the ramp climbs past double ramparts nearly 70 feet high (this was a working fortress as much as a palace. Inside, head for Jahangir's Palace, a red sandstone courtyard building blending Hindu and Central Asian motifs, then the Khas Mahal, a white marble pavilion with a curved Bengali-style roof overlooking manicured gardens. Don't skip the Sheesh Mahal (Mirror Palace), where tiny convex mirror fragments once turned candlelight into a starfield) peer through the grated windows even if the interior is roped off.
+Once through the gate, the ramp climbs past double ramparts nearly 70 feet high. This was a working fortress as much as a palace. Inside, head for Jahangir's Palace, a red sandstone courtyard building blending Hindu and Central Asian motifs, then the Khas Mahal, a white marble pavilion with a curved Bengali-style roof overlooking manicured gardens. Don't skip the Sheesh Mahal (Mirror Palace), where tiny convex mirror fragments once turned candlelight into a starfield. Peer through the grated windows even if the interior is roped off.
 
 The Diwan-i-Khas (Hall of Private Audience) and Diwan-i-Am (Hall of Public Audience) show the shift from martial red sandstone to the refined white marble Shah Jahan preferred, and from the Musamman Burj tower you get that famous long-distance view of the Taj through the haze. Give yourself a solid two hours minimum, rushing it means missing the quieter side courtyards where the crowds thin out.
 
@@ -75,7 +75,7 @@ Agra's heat builds fast after 10am for most of the year, and the fort has little
 
 This is one of Agra's most heavily visited monuments, so the real skill is timing, not secrecy. Arrive as close to opening as you can, tour groups from Delhi typically roll in mid-morning, and by early afternoon the courtyards near Jahangir's Palace and the Khas Mahal get genuinely congested. A late-afternoon visit, an hour or two before closing, is the other good window, when the light turns the sandstone a deeper red and coach groups have mostly left.
 
-Buy your ticket at the counter or, faster, online in advance (foreign visitors pay a separate, higher entry fee than Indian nationals, and having a printed or digital ticket ready avoids the line at the gate. Hiring one of the licensed guides stationed near the entrance is worth it here: the architecture rewards context, and a good guide will point out details) Persian calligraphy, water channels, the exact spot of Shah Jahan's imprisonment, that are easy to walk past otherwise.
+Buy your ticket at the counter or, faster, online in advance. Foreign visitors pay a separate, higher entry fee than Indian nationals, and having a printed or digital ticket ready avoids the line at the gate. Hiring one of the licensed guides stationed near the entrance is worth it here: the architecture rewards context, and a good guide will point out details (Persian calligraphy, water channels, the exact spot of Shah Jahan's imprisonment) that are easy to walk past otherwise.
 
 Cash and card are both generally accepted at the ticket counter, but carry some small notes for water or postcards from vendors outside the gate. The most common visitor mistake is treating this as a quick add-on before or after the Taj Mahal. Budget real time, wear shoes you can walk in on uneven stone ramps, and keep water on hand since shaded rest spots are limited.
 

@@ -78,7 +78,7 @@ The hanok you see aren't museum reconstructions. Most were built in the 1920s–
 
 ## What you're actually looking at
 
-There's no single entrance or ticket booth (Bukchon is a live residential district, and the "sights" are the streetscape itself. The name almost every visitor is chasing is Bukchon-ro 11-gil, a steep, camera-ready lane where the rooflines stack up in tiers against the skyline) it's the image on every Seoul postcard. Nearby, the Bukchon Traditional Culture Center occupies a restored hanok and gives context on how these houses were actually laid out, with their heated ondol floors and inward-facing courtyards.
+There's no single entrance or ticket booth. Bukchon is a live residential district, and the "sights" are the streetscape itself. The name almost every visitor is chasing is Bukchon-ro 11-gil, a steep, camera-ready lane where the rooflines stack up in tiers against the skyline. It's the image on every Seoul postcard. Nearby, the Bukchon Traditional Culture Center occupies a restored hanok and gives context on how these houses were actually laid out, with their heated ondol floors and inward-facing courtyards.
 
 A short walk away, small workshops let you try on hanbok, and a scattering of tea houses and ceramics studios operate out of converted homes. Look for hand-painted signs rather than neon.
 
@@ -96,7 +96,7 @@ Spring (cherry blossoms) and autumn (foliage against the tiled roofs) are the vi
 
 ## How to visit like a local
 
-Come at opening. The 10–11am window isn't just quieter for you (it's quieter for the residents, who've asked visitors repeatedly to keep noise down before 10am and after sunset, since this is still someone's front door. Speak softly in the residential lanes; loud group photo sessions right outside a gate are the single biggest source of local complaints. Skip the idea of "must-see stops" and instead pick two or three connecting alleys and walk them slowly) Bukchon rewards wandering more than checklist-ticking.
+Come at opening. The 10–11am window isn't just quieter for you. It's quieter for the residents, who've asked visitors repeatedly to keep noise down before 10am and after sunset, since this is still someone's front door. Speak softly in the residential lanes; loud group photo sessions right outside a gate are the single biggest source of local complaints. Skip the idea of "must-see stops" and instead pick two or three connecting alleys and walk them slowly. Bukchon rewards wandering more than checklist-ticking.
 
 If you want the hanbok photos, rent from a shop near Anguk Station rather than hauling a bulky outfit uphill. There's no admission fee and nothing to book, so budget-wise this is essentially free beyond whatever tea, hanbok rental, or workshop you choose to pay for, all cash- or card-friendly like the rest of Seoul. Because this is a very-visited landmark rather than an undiscovered corner, the real "local" move isn't finding a secret street.
 

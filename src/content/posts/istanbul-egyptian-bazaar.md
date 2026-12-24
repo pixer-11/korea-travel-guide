@@ -104,7 +104,7 @@ The market keeps to a consistent daily schedule, so there's no early or late-clo
 
 ## How to visit like a local
 
-Go right at opening on a weekday if you can (the vendors are setting up, the smell of fresh coffee grinding drifts from the roasters, and you'll have the arched hall nearly to yourself for the first hour. Cash (Turkish lira) is still preferred at most stalls and gives you real room to negotiate; card machines exist but vendors quote friendlier prices for cash, and haggling here is expected, not rude) a polite counter-offer at 60–70% of the asking price is normal practice, not an insult.
+Go right at opening on a weekday if you can. The vendors are setting up, the smell of fresh coffee grinding drifts from the roasters, and you'll have the arched hall nearly to yourself for the first hour. Cash (Turkish lira) is still preferred at most stalls and gives you real room to negotiate; card machines exist but vendors quote friendlier prices for cash, and haggling here is expected, not rude. A polite counter-offer at 60–70% of the asking price is normal practice, not an insult.
 
 Nobody tips in a market stall; a firm handshake and a "teşekkürler" (thank you) closes the deal. The tourist mistake is buying the first vibrant display of saffron or "Turkish Viagra" spice mix you see near the entrance, those front-row stalls charge a premium for foot traffic. Walk deeper in, compare a few counters, and taste before you buy; most vendors will offer a sample of lokum or tea without any pressure to purchase.
 

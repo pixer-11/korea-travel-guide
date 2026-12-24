@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-griffith-observatory
-srcHash: '0b5af296a0e8'
+srcHash: 'a4befedcc560'
 title: 'Observatorio Griffith: guía de viaje de Los Ángeles'
 description: El Observatorio Griffith, situado en la ladera sur del monte Hollywood dentro de Griffith Park, tiene entrada gratuita y abre por las tardes hasta el anochecer de martes a domingo (cierra los lunes); lo único que se paga son la función del planetario y el aparcamiento.
 quickAnswer: El Observatorio Griffith, situado en la ladera sur del monte Hollywood dentro de Griffith Park, tiene entrada gratuita y abre por las tardes hasta el anochecer de martes a domingo (cierra los lunes); lo único que se paga son la función del planetario y el aparcamiento. Conviene ir cerca del atardecer para disfrutar de la mejor combinación de vistas del horizonte de la ciudad, el letrero de Hollywood y observación con telescopio ya de noche, y hay que reservar entre 2 y 3 horas contando la caminata de subida y la espera para aparcar.

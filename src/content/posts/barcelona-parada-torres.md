@@ -54,7 +54,7 @@ Because this is a newly opened concept, treat any specific dish names or prices 
 
 ## When to go
 
-Market hours govern this place more than restaurant hours do, so your visit will naturally cluster around when Mercat de Santa Caterina itself is buzzing (late morning through lunch is when a market-bar like this tends to come alive, with stallholders and shoppers mixing with the lunch crowd. Given the buzz around a Torres-brothers opening, expect early enthusiasm from both locals curious about the concept and visitors who've read about it), so building in some flexibility on timing is wise rather than assuming you can walk straight to a seat.
+Market hours govern this place more than restaurant hours do, so your visit will naturally cluster around when Mercat de Santa Caterina itself is buzzing. Late morning through lunch is when a market-bar like this tends to come alive, with stallholders and shoppers mixing with the lunch crowd. Given the buzz around a Torres-brothers opening, expect early enthusiasm from both locals curious about the concept and visitors who've read about it, and build in some flexibility on timing rather than assuming you can walk straight to a seat.
 
 ## How to visit like a local
 

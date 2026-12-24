@@ -118,7 +118,7 @@ There's no BTS or MRT system in Chiang Mai, so the practical options are a Grab 
 
 Inside, the layout is built around tiered seating and a central bar area, so the coffee counter itself is part of the visual show, baristas working espresso machines framed by walls of greenery. The menu leans Thai-fusion and all-day brunch: expect plates that mix Thai flavors with Western presentation, alongside pastas, rice bowls, and Thai classics reworked with a modern plating style.
 
-Coffee is a genuine focus here, not an afterthought (the "Baristro" name signals that espresso-based drinks and specialty brews get the same attention as the food. Pricing sits toward the upper-middle of the Chiang Mai café scene, so expect to pay more than at a typical street-side café, but the portions and presentation generally justify it. Save room to walk the property) much of the appeal is simply moving through the different plant-filled zones and finding a corner to sit.
+Coffee is a genuine focus here, not an afterthought. The "Baristro" name signals that espresso-based drinks and specialty brews get the same attention as the food. Pricing sits toward the upper-middle of the Chiang Mai café scene, so expect to pay more than at a typical street-side café, but the portions and presentation generally justify it. Save room to walk the property. Much of the appeal is simply moving through the different plant-filled zones and finding a corner to sit.
 
 ## When to go
 

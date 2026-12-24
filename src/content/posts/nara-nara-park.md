@@ -95,7 +95,7 @@ faq:
     a: Early morning for fewer crowds; November for autumn foliage around Todai-ji and Kasuga Taisha; late March-early April for cherry blossoms.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -114,7 +114,7 @@ Budget a half day minimum, a full day if you want to see the temples properly ra
 
 - **Todai-ji**: The park's anchor, home to the Daibutsuden (Great Buddha Hall), one of the world's largest wooden buildings, housing a 15-meter bronze Buddha statue cast in the 8th century. Allow 45-60 minutes.
 - **Kasuga Taisha**: A vermillion Shinto shrine famous for its thousands of bronze and stone lanterns lining the approach path through cedar forest; lanterns are lit twice a year during the Mantoro festivals (early February and mid-August).
-- **Kofuku-ji**: Recognizable by its five-story pagoda, the second-tallest in Japan, and a national treasure hall with historic Buddhist statuary.
+- **Kofuku-ji**: Go for the National Treasure Hall and its historic Buddhist statuary, and for the Central and Eastern Golden Halls. The five-story pagoda, the second-tallest in Japan, is hidden inside a covering structure for repairs until about March 2034.
 - **Nara National Museum**: Focused on Buddhist art, with a strong collection of statues and ritual objects; a good rainy-day option.
 - **Deer feeding**: Shika senbei (rice-bran crackers) are sold from carts throughout the park, typically for a couple hundred yen a stack. Deer will bow if you make them wait a beat before feeding, a learned behavior, not politeness.
 

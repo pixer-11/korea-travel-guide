@@ -50,7 +50,7 @@ ITZY is one of JYP Entertainment's flagship girl groups, known for high-energy p
 
 ## Getting there
 
-Taipei Arena (台北小巨蛋) sits directly above Taipei MRT's Nanjing Fuxing area (more precisely, it's served by Taipei Arena Station on the Brown Line (Wenhu Line), and the Green Line (Songshan-Xindian Line). Exit 1 leads almost directly into the arena's plaza, making it the most convenient exit for concertgoers. From the airport, the Taoyuan Airport MRT runs to Taipei Main Station, where the Green Line continues a handful of stops to Taipei Arena Station) the whole journey typically takes 45–60 minutes depending on which airport terminal you start from.
+Taipei Arena (台北小巨蛋) sits directly above Taipei MRT's Nanjing Fuxing area. More precisely, it's served by Taipei Arena Station on the Brown Line (Wenhu Line), and the Green Line (Songshan-Xindian Line). Exit 1 leads almost directly into the arena's plaza, making it the most convenient exit for concertgoers. From the airport, the Taoyuan Airport MRT runs to Taipei Main Station, where the Green Line continues a handful of stops to Taipei Arena Station. The whole journey typically takes 45–60 minutes depending on which airport terminal you start from.
 
 Taxis are also straightforward, and drop-off zones near the arena get busy on event nights, so car and ride-hailing journeys take longer than the map suggests.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: little-india-super-deluxe-kitchen
-srcHash: 'b954f409c5c9'
+srcHash: 'd0ffcbf37b7d'
 title: Super Deluxe Kitchen：小印度美食指南
 description: Super Deluxe Kitchen（29 Upper Weld Rd, Singapore 207386）是一家口碑颇佳的印度餐厅，藏身于小印度的僻静小巷中，从加冷峇鲁（Jalan Besar）和花拉公园（Farrer Park）地铁站步行即可抵达。
 quickAnswer: Super Deluxe Kitchen（29 Upper Weld Rd, Singapore 207386）是一家口碑颇佳的印度餐厅，藏身于小印度的僻静小巷中，从加冷峇鲁（Jalan Besar）和花拉公园（Farrer Park）地铁站步行不远即可抵达。这里主打北印度与南印度经典菜式——比亚尼饭（biryani）、各式咖喱，还有炭炉现烤的印度面饼，用餐时段常常座无虚席。想不排队就有位子，建议避开高峰时段前往（可选午市刚开、或晚上8:30以后）。

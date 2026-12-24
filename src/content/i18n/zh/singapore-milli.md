@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-milli
-srcHash: '8c8678b3c017'
+srcHash: '0c355cd384c8'
 title: Milli：新加坡旅行指南
 description: Milli是一家坐落于新加坡国家美术馆（National Gallery Singapore）楼顶的双层餐厅、酒吧兼休闲厅，地处政府大厦历史区（Civic District），凭高远眺，涟耙草场（Padang）、滨海湾（Marina Bay）与殖民时代的天际线尽收眼底。
 quickAnswer: Milli是一家坐落于新加坡国家美术馆（National Gallery Singapore）楼顶的双层餐厅、酒吧兼休闲厅，地处政府大厦历史区（Civic District），凭高远眺，涟耙草场（Padang）、滨海湾（Marina Bay）与殖民时代的天际线尽收眼底。它于2026年5月末开业，如今已是全城最炙手可热的订位之一，因此前往之前务必提前预订，并确认最新营业时间。这里的客人普遍着装讲究，饮品以鸡尾酒为主打，若想捕捉天际线最美的光影，不妨挑黄昏时分抵达。

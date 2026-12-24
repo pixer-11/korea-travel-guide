@@ -19,29 +19,28 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx_of_Giza_with_the_Great_Pyramid_in_the_background.jpg"
 place:
-  id: "ChIJGymPrIdFWBQRJCSloj8vDIE"
-  name: "The Great Pyramid of Giza"
-  address: "Al Haram, Nazlet El-Semman, Al Haram, Giza Governorate 3512201, Egypt"
+  id: ChIJGymPrIdFWBQRJCSloj8vDIE
+  name: The Great Pyramid of Giza
+  address: Al Haram, Nazlet El-Semman, Al Haram, Giza Governorate 3512201, Egypt
   rating: 4.7
   userRatingsTotal: 31809
-  googleMapsUrl: "https://maps.google.com/?cid=9298859280971408420&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9298859280971408420&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 29.979236800000002
   lng: 31.1342008
   openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
+    - 'Monday: 7:00 AM – 4:00 PM'
+    - 'Tuesday: 7:00 AM – 4:00 PM'
+    - 'Wednesday: 7:00 AM – 4:00 PM'
+    - 'Thursday: 7:00 AM – 4:00 PM'
+    - 'Friday: 7:00 AM – 4:00 PM'
+    - 'Saturday: 7:00 AM – 4:00 PM'
+    - 'Sunday: 7:00 AM – 4:00 PM'
   busyness:
-    updated: 2026-11-09
+    updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 15
-      - 16
     weekdayBusy:
       - 9
       - 10
@@ -49,30 +48,31 @@ place:
     weekendQuiet:
       - 7
       - 15
-      - 16
     weekendBusy:
       - 9
       - 10
       - 11
       - 12
-    venueId: "ven_45494476386a6f6c53434a5251425746644972506d79474a496843"
+    venueId: ven_45494476386a6f6c53434a5251425746644972506d79474a496843
+  hoursSource: https://egymonuments.com/details/Pyramids
 tags:
   - "giza"
   - "Great Pyramid of Giza"
-quickAnswer: "The Great Pyramid of Giza stands on the Giza Plateau in Al Haram, beside the village of Nazlet El-Semman on Cairo's western edge, and the best time to visit is right at the 7am opening or after 3pm. Those are usually the quietest hours (7am–8am and 3pm–5pm), while weekend mornings from 9am–1pm are the busiest. Allow 2–4 hours for the pyramid, the Sphinx and the rest of the plateau."
+quickAnswer: The Great Pyramid of Giza stands on the Giza Plateau in Al Haram, beside the village of Nazlet El-Semman on Cairo's western edge, and the best time to visit is right at the 7am opening or after 3pm. Those are usually the quietest hours, while weekend mornings from 9am–1pm are the busiest. Last entry is at 4pm. Allow 2–4 hours for the pyramid, the Sphinx and the rest of the plateau. The main entrance is now the visitor centre on the Fayoum Highway.
 faq:
-  - q: "When is the quietest time to visit the Great Pyramid of Giza?"
-    a: "Usually 7am–8am and 3pm–5pm, on both weekdays and weekends. Avoid weekends between 9am and 1pm, which are typically the busiest hours."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 7am–5pm every day of the week. Hours change with the season, so check the official Egyptian antiquities ticketing site for the current month."
-  - q: "Can you go inside or climb the Great Pyramid?"
-    a: "You can go inside on a separate ticket. You climb a low, steep passage to the Grand Gallery and King's Chamber. Climbing the outside is prohibited."
-  - q: "How long should I spend there?"
-    a: "Plan 2–4 hours to cover the Great Pyramid, its interior, Khafre's and Menkaure's pyramids, the panorama point and the Sphinx."
-  - q: "How do I get there from central Cairo?"
-    a: "Uber or Careem along Al-Haram Street is easiest. Alternatively, take Metro Line 2 to Giza station and a taxi from there. Confirm which plateau entrance you're heading to."
+  - q: When is the quietest time to visit the Great Pyramid of Giza?
+    a: Usually 7am–8am and after 3pm, on both weekdays and weekends. Avoid weekends between 9am and 1pm, which are typically the busiest hours. Last entry is at 4pm, so don't leave an afternoon visit too late.
+  - q: What are the opening hours?
+    a: It opens at 7am every day, and last entry is at 4pm, summer and winter alike. During Ramadan it opens at 8am and last entry is at 3:30pm. Check the official ticket site (egymonuments.com) before you go.
+  - q: Can you go inside or climb the Great Pyramid?
+    a: You can go inside on a separate ticket. You climb a low, steep passage to the Grand Gallery and King's Chamber. Climbing the outside is prohibited.
+  - q: How long should I spend there?
+    a: Plan 2–4 hours to cover the Great Pyramid, its interior, Khafre's and Menkaure's pyramids, the panorama point and the Sphinx.
+  - q: How do I get there from central Cairo?
+    a: Uber or Careem to the visitor centre on the Fayoum Highway is easiest, because that's the main entrance now. Alternatively, take Metro Line 2 to Giza station and a taxi from there. You can also go in by the gate beside the Sphinx in Nazlet El-Semman.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Stone at the scale of a hillside
@@ -98,15 +98,19 @@ There is nothing painted or carved to read inside. The point is the engineering 
 
 ## Reaching the plateau from Cairo
 
-Most people come by car. Uber and Careem both work across Cairo and drop at the plateau gates. The trip from downtown follows Al-Haram Street (Pyramids Road), and traffic decides whether it takes 30 minutes or well over an hour.
+Most people come by car. Uber and Careem both work across Cairo and drop at the plateau gates. From downtown, traffic decides whether the trip takes 30 minutes or well over an hour.
 
-On the metro, ride Line 2 to Giza station, then take a taxi or ride-hail the rest of the way. The plateau has more than one entrance, including one by the Sphinx in Nazlet El-Semman. Check which gate your driver is heading for, because they are a long walk apart.
+On the metro, ride Line 2 to Giza station, then take a taxi or ride-hail the rest of the way.
+
+There are two ways in. Since April 2025 the main one has been the visitor centre on the Fayoum Highway, south of the pyramids, and the old gate beside the Mena House hotel no longer sells tickets. The other is the smaller gate by the Sphinx in Nazlet El-Semman. Tell your driver which one you want, because they are a long walk apart.
+
+Private cars and tour buses stay outside the plateau. Free electric shuttles link the visitor centre, the panorama point, the pyramids and a stop near the Sphinx. Your ticket is good for a single entry, so you can't step out for lunch and come back in.
 
 ## Timing the 7am gate
 
-At the moment the site opens 7am–5pm. Hours shift through the year, so confirm on the official Egyptian antiquities ticketing site before you go.
+The site opens at 7am every day, and last entry is at 4pm. During Ramadan it opens at 8am and last entry is at 3:30pm.
 
-The calmest stretches are usually 7am–8am and 3pm–5pm, on weekdays and weekends alike. Try not to arrive between 9am and 1pm on weekends. That is when tour coaches fill the car parks and the queue for the interior lengthens. An early start also beats the heat, which on an open desert plateau with almost no shade matters for most of the year.
+The calmest stretches are usually 7am–8am and after 3pm, on weekdays and weekends alike. If you choose the afternoon, be through the gate by 4pm. Try not to arrive between 9am and 1pm on weekends. That is when tour coaches fill the car parks and the queue for the interior lengthens. An early start also beats the heat, which on an open desert plateau with almost no shade matters for most of the year.
 
 Late afternoon brings a lower sun that throws shadows across the stone courses. It is the better light for photos.
 
@@ -116,8 +120,8 @@ The plateau is crowded with men offering camel rides, horse carts, "guides" and 
 
 A few habits help:
 
-- Ignore anyone outside the gate who says the site is closed or that you need a different entrance
-- Buy tickets only at the official ticket office or online, and carry a bank card
+- Ignore anyone outside the visitor centre or the Sphinx gate who says the site is closed or offers to show you another entrance
+- Buy tickets only at the official ticket office or online, and carry a Visa or Mastercard, because the windows don't take cash
 - Keep small Egyptian pound notes for toilets and baksheesh, the small tips that are routine here
 - If someone hands you a scarf or headdress "for a photo", hand it back unless you mean to pay
 
@@ -133,4 +137,4 @@ The Great Pyramid is the largest monument on a plateau full of them. Nearby you 
 - **The Great Sphinx** and Khafre's Valley Temple, built of huge granite-faced blocks
 - **The panorama point** in the desert to the southwest, where all nine pyramids line up in one frame
 
-The Grand Egyptian Museum sits a short drive away along the plateau's edge. Many visitors pair the two in one long day.
+The Grand Egyptian Museum sits a short drive away along the plateau's edge. Many visitors pair the two in one long day. Book the museum's timed ticket online before you go.

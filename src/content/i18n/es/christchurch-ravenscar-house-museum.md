@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-ravenscar-house-museum
-srcHash: 'fbfe62960951'
+srcHash: '9f699626a377'
 title: 'Ravenscar House Museum: guía de viaje de Christchurch (4.6★)'
 description: El Ravenscar House Museum se encuentra en 52 Rolleston Avenue, en el centro de Christchurch, frente a los Jardines Botánicos. Tiene una valoración de 4.6★ (113 reseñas). Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
 quickAnswer: Frente a los Jardines Botánicos, en 52 Rolleston Avenue, dentro del centro de Christchurch (Christchurch Central City), se encuentra el Ravenscar House Museum. Esta colección privada reúne arte, diseño y antigüedades de Nueva Zelanda, y cada sala está dispuesta como una estancia de una casa habitada. El horario actual es de 10am–5pm. Entre semana, los momentos más tranquilos suelen ser primera hora de la mañana (10am–11am), el mediodía (12pm–1pm) y la última hora (4pm–5pm).
@@ -11,11 +11,11 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Actualmente abre de lunes a domingo, de 10am–5pm. Como los horarios de los museos pueden variar según la época del año y en días festivos, conviene consultar la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: A la mayoría de los visitantes les basta con entre 45 minutos y una hora y media. Es un museo pequeño, con dimensiones de vivienda, de modo que se combina sin dificultad con el Canterbury Museum o los Jardines Botánicos en un mismo día.
+    a: A la mayoría de los visitantes les basta con entre 45 minutos y una hora y media. Es un museo pequeño, con dimensiones de vivienda, de modo que se combina sin dificultad con el Arts Centre o los Jardines Botánicos en un mismo día.
   - q: ¿Cómo se llega desde el centro de la ciudad?
     a: Desde la plaza de la Catedral (Cathedral Square), camine hacia el oeste por Worcester Boulevard hasta llegar a Rolleston Avenue. El museo está en el número 52. El tranvía histórico también tiene paradas cercanas, junto al Arts Centre y al Canterbury Museum.
   - q: ¿Qué otros lugares de interés hay cerca?
-    a: El Canterbury Museum, el Arts Centre y los Jardines Botánicos de Christchurch están en la propia Rolleston Avenue o justo al otro lado de la calle. La Christchurch Art Gallery queda a pocos minutos a pie en dirección este.
+    a: El Arts Centre y los Jardines Botánicos de Christchurch están en la propia Rolleston Avenue o justo al otro lado de la calle. El edificio del Canterbury Museum, en la misma avenida, está cerrado por obras, con una sede temporal gratuita en 66 Gloucester Street. La Christchurch Art Gallery queda a pocos minutos a pie en dirección este.
 ---
 
 Si recorre Rolleston Avenue con los Jardines Botánicos a un lado, llegará a un edificio que no tiene aspecto de museo. Es bajo y macizo, sin escalinatas imponentes ni pancartas. Dentro, lo que aguarda es una casa con su sala de estar, su comedor, su dormitorio y su biblioteca. Los cuadros cuelgan justo donde los habría colgado una familia.
@@ -72,7 +72,7 @@ Si va en coche, en el centro de Christchurch hay aparcamientos de pago en edific
 
 Ravenscar está en una de las calles con mayor concentración cultural de la Isla Sur, y combina muy bien con sus vecinos. Media jornada sin prisas podría organizarse así:
 
-- **Canterbury Museum**, la institución que custodia la colección de Ravenscar, queda muy cerca, en la propia Rolleston Avenue
+- **Canterbury Museum**, la institución que custodia la colección de Ravenscar, tiene una sede temporal gratuita en 66 Gloucester Street mientras se reforma su edificio de Rolleston Avenue
 - **El Arts Centre**, conjunto de estilo neogótico que en su día fue el Canterbury College, está al otro lado de la calle y cuenta con patios, tiendas y cafeterías
 - **Los Jardines Botánicos de Christchurch (Christchurch Botanic Gardens)** están justo enfrente, atravesados por la curva del río Avon
 - **La Christchurch Art Gallery Te Puna o Waiwhetū** se encuentra a pocos minutos a pie hacia el este, en Montreal Street
@@ -83,4 +83,4 @@ Un buen orden sería empezar por Ravenscar a partir de las 10am, cuando hay poca
 
 Merece la pena si le gusta contemplar el arte de cerca, sin aglomeraciones, en estancias pensadas para vivir. Es una opción excelente para cualquiera con interés por la pintura y el diseño neozelandeses. También resulta ideal en un día gris en Canterbury, cuando los jardines de enfrente apetecen menos.
 
-Si viaja con niños pequeños que necesitan espacio para moverse, probablemente les convenga más el cercano y más amplio Canterbury Museum. Ravenscar premia la mirada pausada. Dedíquele una hora sin prisas una mañana entre semana y lo habrá visto en su mejor momento.
+Si viaja con niños pequeños que necesitan espacio para moverse, probablemente les convengan más los Jardines Botánicos, al otro lado de la calle. Ravenscar premia la mirada pausada. Dedíquele una hora sin prisas una mañana entre semana y lo habrá visto en su mejor momento.

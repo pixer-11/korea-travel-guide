@@ -36,9 +36,10 @@ faq:
   - q: What is the weather like in Tbilisi in January?
     a: It's cold and often grey, and nights are frequently around freezing. Snow falls some years but rarely stays long in the city centre, so visitors usually bring a warm coat for time outdoors.
   - q: What is there to do nearby between sessions?
-    a: The Old Town is the main draw. You can soak in the Abanotubani sulphur baths, take the cable car from Rike Park up to Narikala Fortress, or walk Rustaveli Avenue. Christmas decorations are usually still up, since Orthodox Christmas falls on January 7.
+    a: The Old Town is the main draw. You can soak in the Abanotubani sulphur baths, take the cable car from Rike Park up to the ridge with the Mother of Georgia statue, or walk Rustaveli Avenue. Narikala Fortress is closed for restoration. Christmas decorations are usually still up, since Orthodox Christmas falls on January 7.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three days on the tatami
@@ -85,7 +86,7 @@ Winter here is cold and grey, and nights often drop around freezing. Snow comes 
 Between sessions, these sights are close together in the old centre:
 
 - **Abanotubani:** the brick-domed sulphur bathhouses below Narikala Fortress, where a hot soak makes sense in January
-- **Narikala:** reached on foot or by the cable car from Rike Park
+- **Narikala ridge:** reached on foot or by the cable car from Rike Park, with a path to the Mother of Georgia statue. The fortress is closed for restoration, with no reopening date announced as of December 2026
 - **Rustaveli Avenue:** the Parliament building, the opera house and long cafés
 
 ## Getting around and eating

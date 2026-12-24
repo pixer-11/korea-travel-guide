@@ -121,4 +121,4 @@ Aim for early morning (soon after opening) or late afternoon to avoid both the m
 
 ## Nearby & tips
 
-Cover shoulders and knees (sarongs are sometimes available to borrow near the entrance, but it's easier to dress appropriately beforehand. Bring small cash bills for the entry fee, since card payment isn't standard practice at temple gates. Budget 45 minutes to an hour for a relaxed visit, longer if you linger for Monk Chat. Afterward, it's a short walk to Wat Phra Singh, the Three Kings Monument, and the Old City's many café and noodle-shop strips) a natural way to spend a half-day exploring on foot.
+Cover shoulders and knees. Sarongs are sometimes available to borrow near the entrance, but it's easier to dress appropriately beforehand. Bring small cash bills for the entry fee, since card payment isn't standard practice at temple gates. Budget 45 minutes to an hour for a relaxed visit, longer if you linger for Monk Chat. Afterward, it's a short walk to Wat Phra Singh, the Three Kings Monument, and the Old City's many café and noodle-shop strips, a natural way to spend a half-day exploring on foot.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-vienna-strauss-philharmonic-orchestra-tbilisi
-srcHash: '995b51257967'
+srcHash: '58b460abf343'
 title: 'Orquesta Filarmónica Strauss de Viena en Tiflis: fechas, entradas y recinto'
 description: La Orquesta Filarmónica Strauss de Viena ofrece su concierto en Tiflis el sábado 5 de diciembre de 2026. El escenario es el Centro de Música y Cultura Jansug Kakhidze, sede de la Orquesta Sinfónica de Tiflis.
 quickAnswer: La Orquesta Filarmónica Strauss de Viena (Vienna Strauss Philharmonic Orchestra) ofrece su concierto en Tiflis el sábado 5 de diciembre de 2026. El escenario es el Centro de Música y Cultura Jansug Kakhidze de Tiflis (Jansug Kakhidze Tbilisi Music & Cultural Center), sede de la Orquesta Sinfónica de Tiflis. Se trata de una velada clásica dedicada a la tradición del vals vienés. Las entradas se venden a través del organizador y de los canales habituales de venta de conciertos en Georgia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo conviene vestirse y qué se hace con el abrigo?
     a: 'Lo habitual es un estilo cuidado pero informal: una americana o un buen jersey son adecuados, y no se espera ropa de etiqueta. El público georgiano suele dejar los abrigos gruesos en el guardarropa (garderob) del vestíbulo y ocupar su asiento sin ellos.'
   - q: ¿Qué se puede hacer cerca antes o después del concierto?
-    a: En Georgia se cena tarde, así que es normal ir a cenar después del espectáculo. La gente suele dirigirse al casco antiguo, a Sololaki o a la avenida Rustaveli para tomar khinkali, khachapuri y vino de qvevri. Al día siguiente, la fortaleza de Narikala, los baños de azufre de Abanotubani y el teleférico sobre el río Mtkvari quedan muy cerca unos de otros.
+    a: En Georgia se cena tarde, así que es normal ir a cenar después del espectáculo. La gente suele dirigirse al casco antiguo, a Sololaki o a la avenida Rustaveli para tomar khinkali, khachapuri y vino de qvevri. Al día siguiente, los baños de azufre de Abanotubani, el teleférico sobre el río Mtkvari y la cresta con la estatua de la Madre de Georgia quedan muy cerca unos de otros. La fortaleza de Narikala está cerrada por restauración.
 ---
 
 ## Tiempo de vals un sábado de diciembre
@@ -68,7 +68,9 @@ Lo que se suele pedir:
 - **Khachapuri:** pan relleno de queso. La versión adjariana tiene forma de barca y lleva un huevo encima.
 - **Vino georgiano:** los vinos ámbar de *qvevri*, fermentados en vasijas de barro, son la seña de identidad del país, y en las vinotecas de Tiflis abundan.
 
-Si tiene libre el día siguiente, la luz de diciembre le sienta bien a la ciudad vieja. La fortaleza de Narikala, los baños de azufre de Abanotubani y el teleférico que cruza el río Mtkvari quedan muy cerca unos de otros y se combinan con facilidad en un fin de semana de concierto.
+Si tiene libre el día siguiente, la luz de diciembre le sienta bien a la ciudad vieja. Los baños de azufre de Abanotubani, el teleférico que cruza el río Mtkvari y la cresta con la estatua de la Madre de Georgia quedan muy cerca unos de otros y se combinan con facilidad en un fin de semana de concierto.
+
+La fortaleza de Narikala, en la misma cresta, está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026.
 
 ## A quién va dirigida esta velada
 

@@ -80,7 +80,7 @@ Sugiton, closer to Marseille and popular with university students from Luminy ca
 
 ## When to go
 
-Late spring (May-June), and September are the sweet spot (warm enough to swim, cooler underfoot than midsummer, and before the peak crowds. July and August bring intense heat, and the park often restricts access to certain trailheads (Sugiton, Sormiou, Marseilleveyre) on high-fire-risk days, with free permits required in advance) check the park's official site before you go, since rules shift year to year. Winter and early spring bring rough seas that can cancel boat trips but also empty out the trails almost entirely.
+Late spring (May-June), and September are the sweet spot: warm enough to swim, cooler underfoot than midsummer, and before the peak crowds. July and August bring intense heat, and the park often restricts access to certain trailheads (Sugiton, Sormiou, Marseilleveyre) on high-fire-risk days, with free permits required in advance. Check the park's official site before you go, since rules shift year to year. Winter and early spring bring rough seas that can cancel boat trips but also empty out the trails almost entirely.
 
 ## How to visit like a local
 

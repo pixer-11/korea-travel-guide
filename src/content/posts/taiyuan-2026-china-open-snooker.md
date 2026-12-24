@@ -65,7 +65,7 @@ As with most WST ranking events, tickets are usually sold by session (single day
 
 Earlier afternoon sessions are the calmer venue experience; evening sessions and weekend dates, especially the final, draw denser crowds and are the ones that sell out first. Payment in China is overwhelmingly mobile: Alipay and WeChat Pay are standard for concessions, merchandise, and even taxis, and foreign cards aren't universally accepted at smaller vendors, so cash is a useful backup.
 
-Snooker crowds observe a distinct etiquette carried over from the sport's British roots (spectators stay quiet and still during a player's shot, applaud after a break or a good safety exchange, and avoid flash photography; this holds even at Chinese venues with a livelier atmosphere between frames. Tipping isn't expected anywhere in China, including at the venue. A common visitor mistake is assuming session times mirror UK tournaments' start times) Taiyuan schedules run on Beijing Time, not on a memory of Sheffield or London event hours.
+Snooker crowds observe a distinct etiquette carried over from the sport's British roots. Spectators stay quiet and still during a player's shot, applaud after a break or a good safety exchange, and avoid flash photography; this holds even at Chinese venues with a livelier atmosphere between frames. Tipping isn't expected anywhere in China, including at the venue. A common visitor mistake is assuming session times mirror UK tournaments' start times. Taiyuan schedules run on Beijing Time, not on a memory of Sheffield or London event hours.
 
 ## Beyond the baize
 

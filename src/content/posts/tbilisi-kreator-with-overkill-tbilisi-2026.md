@@ -40,11 +40,12 @@ faq:
   - q: How do people usually get to and from the venue?
     a: Most attendees use the Bolt ride-hailing app, which shows the fare before the ride. The metro doesn't run late at night, so taxis are the usual way home after a headline set.
   - q: What is there to do in Tbilisi around the concert?
-    a: 'Visitors often spend the day in the old town: the Abanotubani sulphur baths, the cable car from Rike Park up to Narikala fortress, and an evening drink in the Fabrika courtyard in Chugureti.'
+    a: 'Visitors often spend the day in the old town: the Abanotubani sulphur baths, the cable car from Rike Park up to the ridge with the Mother of Georgia statue, and an evening drink in the Fabrika courtyard in Chugureti. Narikala fortress is closed for restoration.'
   - q: What is the weather like in Tbilisi in late November?
     a: Evenings are cold, so fans usually wear a jacket and then hold it or use the cloakroom once they're inside a hot concert hall.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Two thrash lineages, one stage
 
@@ -91,5 +92,7 @@ Georgians tend to be warm with visiting fans. A merch shirt from an earlier tour
 ## Before and after the noise
 
 Many visiting fans build a short city break around a gig. The old town around Abanotubani has the sulphur bathhouses under their brick domes. The Narikala fortress walls sit on the ridge above, and the cable car runs up from Rike Park.
+
+The fortress is closed for restoration, with no reopening date announced as of December 2026, but you can walk along the ridge to the Mother of Georgia statue.
 
 For a meal before a show, Georgian staples hold you over well: khinkali dumplings, khachapuri cheese bread and a glass of Saperavi. Fabrika, the converted Soviet sewing factory in the Chugureti district, is a popular place for a drink, with a courtyard of bars. People from out of town usually stay in the Old Tbilisi or Sololaki neighbourhoods, which keeps most taxi rides short.

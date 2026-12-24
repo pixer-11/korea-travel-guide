@@ -32,7 +32,7 @@ faq:
   - q: When and where is the Stray Kids RUN IT concert in Taipei?
     a: Saturday, December 12, 2026, at Taipei Dome in the Xinyi District of Taipei.
   - q: What is the closest MRT station to Taipei Dome?
-    a: Sun Yat-sen Memorial Hall Station (BL16) on the Bannan (Blue) Line. Exit 5 leads almost straight to the dome. Zhongxiao Dunhua (BL15) is one stop west and is a common alternative after the show.
+    a: Sun Yat-sen Memorial Hall Station (BL17) on the Bannan (Blue) Line. Exit 5 leads almost straight to the dome. Zhongxiao Dunhua (BL16) is one stop west and is a common alternative after the show.
   - q: Where are ticket and entry rules published?
     a: The tour organiser posts seating plans, ticket channels, prices and entry rules on its official site and social accounts. Tickets from unofficial resellers carry a real risk of being duplicates or fakes.
   - q: Is Taipei Dome indoors?
@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## One night under the Taipei Dome roof
@@ -60,7 +61,7 @@ For big K-pop dates in Taiwan, sales usually go through one authorised online ti
 
 ## Getting to Taipei Dome by MRT
 
-The MRT is how nearly everyone gets there. The nearest station is **Sun Yat-sen Memorial Hall (BL16)** on the Bannan (Blue) Line. Exit 5 leads almost straight to the dome along Zhongxiao East Road.
+The MRT is how nearly everyone gets there. The nearest station is **Sun Yat-sen Memorial Hall (BL17)** on the Bannan (Blue) Line. Exit 5 leads almost straight to the dome along Zhongxiao East Road.
 
 - **Zhongxiao Dunhua (BL15):** one stop west, a 10–15 minute walk, and a useful escape after the show
 - **Taipei City Hall (BL18):** two stops east, near Taipei 101 and the Xinyi hotels

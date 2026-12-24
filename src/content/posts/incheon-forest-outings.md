@@ -96,9 +96,9 @@ Taxis from central Incheon or from Incheon National Airport are a reliable backu
 
 ## What to See and Eat
 
-The main draw is the space itself: expect multiple themed rooms or zones, with lush plantings, greenhouse-style structures, and design details meant for slow wandering and photos as much as for dining. Menus at venues like this typically lean toward brunch plates, pasta, and Korean-style café fusion dishes alongside a serious dessert and drinks program (think specialty coffee, fruit teas, and elaborate cakes or bingsu depending on season.
+The main draw is the space itself: expect multiple themed rooms or zones, with lush plantings, greenhouse-style structures, and design details meant for slow wandering and photos as much as for dining. Menus at venues like this typically lean toward brunch plates, pasta, and Korean-style café fusion dishes alongside a serious dessert and drinks program: think specialty coffee, fruit teas, and elaborate cakes or bingsu depending on season.
 
-With a price level in the mid-to-upper bracket (₩₩₩ on standard scales), it's positioned as a destination outing rather than a quick coffee stop, so plan to sit down for a proper meal rather than just a drink if you want to justify the trip. Because the space is a major part of the appeal, walk through the different plant zones before or after eating) most of these complexes are laid out so guests can explore even sections they didn't order from.
+With a price level in the mid-to-upper bracket (₩₩₩ on standard scales), it's positioned as a destination outing rather than a quick coffee stop, so plan to sit down for a proper meal rather than just a drink if you want to justify the trip. Because the space is a major part of the appeal, walk through the different plant zones before or after eating. Most of these complexes are laid out so guests can explore even sections they didn't order from.
 
 ## When to Go
 

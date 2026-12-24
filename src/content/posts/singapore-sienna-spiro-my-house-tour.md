@@ -51,6 +51,7 @@ draft: false
 eventOrganizer:
   name: Lushington Entertainments
   url: https://lushington.com
+updatedDate: '2026-12-24'
 ---
 
 ## One Monday night on Stamford Road
@@ -83,7 +84,7 @@ Capitol Theatre is in the Civic District, where the colonial-era city meets the 
 
 - **City Hall MRT** (North-South and East-West lines) is the nearest big interchange, a few minutes' walk away
 - **Esplanade MRT** (Circle Line) is a short walk east, under cover for part of the way
-- **Bras Basah MRT** (Circle Line) comes up close to the Singapore Art Museum end of Bras Basah Road
+- **Bras Basah MRT** (Circle Line) comes up beside Singapore Management University on Bras Basah Road
 
 Contactless bank cards work at MRT gates, so most visitors never buy a separate travel card. After the show, the taxi and Grab queues on Stamford Road build quickly. Many concertgoers walk to City Hall or Raffles City and book a ride from there.
 

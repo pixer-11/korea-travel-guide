@@ -42,18 +42,19 @@ tags:
   - "local market"
 quickAnswer: "Wiener Platz is a small market square in Munich's Haidhausen district, east of the Isar. It's known for its market stalls that trade all year, its fountain and the summer beer garden next door. Take tram 15 or 25 to the Wiener Platz stop, or walk a few minutes from Max-Weber-Platz U-Bahn (U4/U5). Allow about an hour, or longer on a warm evening."
 faq:
-  - q: "How do I get to Wiener Platz in Munich?"
-    a: "Trams 15 and 25 stop at Wiener Platz, directly on the square. Max-Weber-Platz U-Bahn station (U4/U5) is a few minutes' walk west. From Marienplatz it's about a 25-minute walk across the Maximiliansbrücke."
-  - q: "Are the market stalls at Wiener Platz open every day?"
-    a: "The square itself is open 24 hours, and the stalls trade all year. Each stall sets its own hours, though, so check before you go if you want to buy something specific."
-  - q: "Can I bring my own food to the beer garden at Wiener Platz?"
-    a: "Bavarian custom says you can bring food to the bare self-service tables, but not to tables laid with cloths for service. Drinks must be bought from the beer garden."
-  - q: "How long should I spend at Wiener Platz?"
-    a: "Allow about an hour to browse the stalls and see the maypole and fountain. Stay longer on a summer evening in the beer garden, or add a walk down to the Isar and the Müllersches Volksbad."
-  - q: "What else is near Wiener Platz?"
-    a: "Nearby are the Maximilianeum, the Gasteig, the Müllersches Volksbad, the Isar riverbanks and Johannisplatz with the church of St. Johann Baptist. All of them are within walking distance in Haidhausen."
+  - q: How do I get to Wiener Platz in Munich?
+    a: Trams 15 and 25 stop at Wiener Platz, directly on the square. Max-Weber-Platz U-Bahn station (U4/U5) is a few minutes' walk west. From Marienplatz it's about a 25-minute walk across the Maximiliansbrücke.
+  - q: Are the market stalls at Wiener Platz open every day?
+    a: The square itself is open 24 hours, and the stalls trade all year. Each stall sets its own hours, though, so check before you go if you want to buy something specific.
+  - q: Can I bring my own food to the beer garden at Wiener Platz?
+    a: Bavarian custom says you can bring food to the bare self-service tables, but not to tables laid with cloths for service. Drinks must be bought from the beer garden.
+  - q: How long should I spend at Wiener Platz?
+    a: Allow about an hour to browse the stalls and see the maypole and fountain. Stay longer on a summer evening in the beer garden, or add a walk down to the Isar and the Müllersches Volksbad.
+  - q: What else is near Wiener Platz?
+    a: Nearby are the Maximilianeum, the Müllersches Volksbad, the Isar riverbanks and Johannisplatz with the church of St. Johann Baptist. All of them are within walking distance in Haidhausen. The Gasteig cultural centre is closed for renovation.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A market square on the Haidhausen side
@@ -86,7 +87,7 @@ At the market stalls you can put together the classic beer-garden picnic:
 From the square it's easy to walk to more of Haidhausen:
 
 - **Müllersches Volksbad**, the Art Nouveau swimming hall, down by the river
-- **The Gasteig cultural centre**
+- **The Gasteig cultural centre**, closed for renovation, with the reopening planned for 2034. Most of its concerts now take place at Gasteig HP8 in Sendling
 - **The Isar meadows**, a good place to carry the rest of your picnic
 - **Johannisplatz and the church of St. Johann Baptist**, a few streets east
 

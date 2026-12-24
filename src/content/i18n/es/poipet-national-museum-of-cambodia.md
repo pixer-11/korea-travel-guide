@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: poipet-national-museum-of-cambodia
-srcHash: '8754d4b67dec'
+srcHash: 'a76ce17e0013'
 title: 'Museo Nacional de Camboya: guía de viaje de Phnom Penh (4,2★)'
 description: 'El Museo Nacional de Camboya se encuentra en la calle Preah Ang Eng, en Phnom Penh, junto al Palacio Real: un edificio de estilo jemer construido en la década de 1920 que alberga esculturas de piedra angkorianas, bronces y barcazas reales. 4,2★ (7.068 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Camboya está en la calle Preah Ang Eng, en Phnom Penh, junto al Palacio Real, y abre todos los días de 8:00 a 17:00. El momento de menor afluencia es justo a la apertura, a las 8:00. Conviene reservar entre 1 y 1,5 horas para la visita, y hay que contar con que la afluencia aumenta de forma constante entre las 10:00 y las 16:00 los fines de semana.
@@ -34,7 +34,7 @@ En su interior, la colección tiene una gran profundidad: esculturas de piedra d
 
 El museo se sitúa en el borde ribereño del casco antiguo, a apenas cinco minutos a pie del Palacio Real y la Pagoda de Plata, por lo que conviene combinar la visita con estos dos lugares. Desde la mayoría de los hoteles del centro se llega en un breve trayecto en tuk-tuk o con una aplicación de transporte; desde el aeropuerto hay que calcular entre 45 y 60 minutos en taxi.
 
-Para quienes llegan por tierra desde Poipet, el trayecto en autobús dura aproximadamente entre 7 y 8 horas, y muchos viajeros dividen el viaje haciendo una parada en Siem Reap.
+Desde Siem Reap, el autobús tarda unas 6 horas. Quien venga de Tailandia tiene que volar: todos los pasos terrestres entre los dos países, incluido el de Poipet, están cerrados a los viajeros desde 2025 y en diciembre de 2026 seguían sin abrir.
 
 ## Qué ver en el interior
 

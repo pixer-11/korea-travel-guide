@@ -87,7 +87,7 @@ There's no single "table" experience here, you build your own meal by walking th
 
 ## What to actually eat
 
-The move that most people make first is the sushi and sashimi counter, where chefs slice tuna to order from whole loins racked up behind the glass (you can watch your otoro get cut. Trays of nigiri and chirashi bowls go fast, so don't dawdle if you spot a good-looking piece. The self-grill section (烤鮮) lets you pick live or fresh shellfish, scallops, and fish from the case and have it grilled on the spot, char and all) this is where the place smells like a Japanese izakaya crossed with a fish market, salt and smoke drifting over the ice bins.
+The move that most people make first is the sushi and sashimi counter, where chefs slice tuna to order from whole loins racked up behind the glass. You can watch your otoro get cut. Trays of nigiri and chirashi bowls go fast, so don't dawdle if you spot a good-looking piece. The self-grill section (烤鮮) lets you pick live or fresh shellfish, scallops, and fish from the case and have it grilled on the spot, char and all. This is where the place smells like a Japanese izakaya crossed with a fish market, salt and smoke drifting over the ice bins.
 
 There's also a dedicated oyster bar for slurping them raw with lemon, and a hot-food counter serving seafood congee, chowders, and grilled fish set meals if you want to sit and eat properly rather than graze standing up. Don't skip the salmon roe and uni, both usually cheaper here than at standalone sushi restaurants in the city.
 

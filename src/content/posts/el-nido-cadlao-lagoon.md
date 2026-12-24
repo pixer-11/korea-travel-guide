@@ -126,7 +126,7 @@ Limestone karst rises straight out of the water, streaked grey and rust-colored,
 
 Bring:
 
-- Reef-safe sunscreen (apply before you leave shore. There's no shade once you're in the water)
+- Reef-safe sunscreen (apply before you leave shore; there's no shade once you're in the water)
 - Water shoes if you plan to scramble onto any rocky ledges
 - A dry bag for your phone, since there's nowhere to leave belongings
 

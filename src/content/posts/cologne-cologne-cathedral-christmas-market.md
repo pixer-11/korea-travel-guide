@@ -42,6 +42,7 @@ draft: false
 eventOrganizer:
   name: KW Kölner Weihnachtsgesellschaft mbH
   url: https://www.koelnerweihnachtsmarkt.com/
+updatedDate: '2026-12-24'
 ---
 The cathedral's twin spires stand 157 metres high, directly above the stall roofs. Every year this is the first major Christmas market in Germany to open. In 2026 it runs from **November 16 to December 23** on Roncalliplatz, the paved square on the cathedral's south side.
 
@@ -62,7 +63,7 @@ Above the lanes hangs a canopy of small lights, so the whole square glows once d
 - Roasted almonds, gingerbread and bratwurst
 - Handmade decorations, candles and woodwork
 
-The cathedral is a few steps away, and the nave is free to enter outside services. Many visitors pair the two, going inside first and then out to the stalls once the lights are on.
+The cathedral is a few steps away. Looking around it takes a ticket, while services and prayer are free. Many visitors pair the two, going inside first and then out to the stalls once the lights are on.
 
 ## Mugs, deposits and the crowd
 

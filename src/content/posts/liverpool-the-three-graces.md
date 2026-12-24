@@ -46,6 +46,7 @@ faq:
     a: "Allow 30–45 minutes to walk the frontage and see the memorials. Add a ferry crossing, the Museum of Liverpool and the Royal Albert Dock next door and it can fill most of a day."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three buildings, one skyline
@@ -107,6 +108,6 @@ The Graces sit at one end of a waterfront you can walk in an afternoon. A few th
 
 - **The Beatles statue** at Pier Head: four bronze figures mid-stride, with the Liver Building behind them. It's the photo almost everyone takes.
 - **Museum of Liverpool**: the white, angular building just south of the Graces. It covers the city's story, docks included.
-- **Royal Albert Dock**: a few minutes further south. It has the brick warehouses, Tate Liverpool and the Merseyside Maritime Museum, which fills in the shipping history behind these offices.
+- **Royal Albert Dock**: a few minutes further south. Go for the brick warehouses around the water. Two museums there are closed for renovation: Tate Liverpool is due to reopen in autumn 2027, the Merseyside Maritime Museum in 2029. Until then, go to the Museum of Liverpool for the history of the docks.
 
 Allow 30–45 minutes for the Graces on their own. Add a ferry crossing and the neighbouring museums, and it easily fills a day.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-etihad-museum
-srcHash: '5365b5a919ab'
+srcHash: 'a41ebe8cc5b5'
 title: 'Museo Etihad: guía de viaje de Dubái (4,6★)'
 description: 'El Museo Etihad se alza en la calle Jumeira, en el mismo lugar donde los padres fundadores de los Emiratos firmaron el acuerdo de unión de 1971, y su fachada blanca en forma de manuscrito ondulante merece verse incluso antes de entrar. 4,6★ (3.382 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Etihad se alza en la calle Jumeira, en el mismo lugar donde los padres fundadores de los Emiratos firmaron el acuerdo de unión de 1971, y su fachada blanca en forma de manuscrito ondulante merece verse incluso antes de entrar. Reserva entre 60 y 90 minutos para las salas interactivas y luego recorre el pabellón exterior con los documentos originales conservados. Los fines de semana, el momento más tranquilo es entre las 10:00 y las 11:00, justo a la apertura.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega sin coche?
     a: No hay una estación de metro directa, así que la opción más sencilla desde el centro de Dubái es tomar un taxi o pedir un coche por aplicación. Se encuentra en Al Mina, Jumeira First, cerca de la Mezquita de Jumeirah.
   - q: ¿Merece la pena combinarlo con otros lugares?
-    a: 'Sí: la Mezquita de Jumeirah y la playa de Jumeirah junto con La Mer están muy cerca, lo que facilita organizar media jornada en torno a esta zona de Jumeira.'
+    a: 'Sí: la Mezquita de Jumeirah y la playa de Jumeirah están muy cerca, lo que facilita organizar media jornada en torno a esta zona de Jumeira. También queda cerca J1 Beach, una hilera de restaurantes y clubes de playa en parte del antiguo paseo marítimo de La Mer.'
 ---
 
 Lo primero que llama la atención es la silueta del tejado. Siete pilares blancos y curvos se elevan del suelo como páginas atrapadas a medio pasar, cada uno en representación de uno de los siete emiratos que firmaron la unión en 1971. Ese gesto arquitectónico no es un simple adorno: es la razón de ser del edificio y marca el tono de todo lo que hay dentro.
@@ -59,4 +59,6 @@ Como se trata de una parada muy conocida en la mayoría de los itinerarios por D
 
 ## Qué visitar cerca
 
-La Mezquita de Jumeirah está a cinco minutos en coche y ofrece sus propias visitas guiadas para quienes sientan curiosidad por la arquitectura islámica. La playa de Jumeirah y el paseo marítimo de La Mer quedan lo bastante cerca como para combinarlos con una tarde en el museo, lo que convierte a este tramo de Jumeira First en un recorrido perfecto para media jornada, en lugar de una parada aislada.
+La Mezquita de Jumeirah está a cinco minutos en coche y ofrece sus propias visitas guiadas para quienes sientan curiosidad por la arquitectura islámica. La playa de Jumeirah queda lo bastante cerca como para combinarla con una tarde en el museo, lo que convierte a este tramo de Jumeira First en un recorrido perfecto para media jornada, en lugar de una parada aislada.
+
+El paseo marítimo de La Mer cerró a finales de 2022. Su parte sur es ahora J1 Beach, una hilera de restaurantes y clubes de playa.

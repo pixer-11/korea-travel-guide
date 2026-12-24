@@ -111,7 +111,7 @@ RER C also stops at Champ de Mars–Tour Eiffel, useful if you're coming from Ve
 
 There are three levels open to visitors: the 1st floor (57m), 2nd floor (115m), and the summit (276m). The 1st and 2nd floors have glass floor sections, exhibits on the tower's history and Eiffel's engineering, and a champagne bar at the top. Visitors can either take a lift straight up or, for a cheaper and often faster route, climb the stairs to the 2nd floor (around 300-400 steps) before switching to the elevator for the summit, which is lift-only.
 
-Gustave Eiffel's restored office, complete with wax figures of Eiffel and Thomas Edison, is on the 3rd floor and worth a quick look. For a sit-down meal with a view, the tower houses Madame Brasserie on the 1st floor and the Michelin-starred Le Jules Verne on the 2nd floor (both require separate reservations well ahead of a visit. At night, the tower sparkles for five minutes on the hour, in recent seasons until midnight (times can shift) check the official site), an added light display distinct from its steady gold illumination.
+Gustave Eiffel's restored office, complete with wax figures of Eiffel and Thomas Edison, is on the 3rd floor and worth a quick look. For a sit-down meal with a view, the tower houses Madame Brasserie on the 1st floor and the Michelin-starred Le Jules Verne on the 2nd floor. Both require separate reservations well ahead of a visit. At night, the tower sparkles for five minutes on the hour, an added light display distinct from its steady gold illumination. In recent seasons it has run until midnight, but times can shift, so check the official site.
 
 ## When to go
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cologne-shrine-of-the-three-kings
-srcHash: '0ce98f63a14a'
+srcHash: 'b793436ea587'
 title: 'Relicario de los Reyes Magos: guía de viaje de Colonia (4.8★)'
-description: Tras el altar mayor de la catedral de Colonia, a pocos pasos de la estación Köln Hauptbahnhof, se encuentra el Relicario de los Reyes Magos, que puede contemplarse sin entrada desde la girola. Con una valoración de 4.8★ (392 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El Relicario de los Reyes Magos se halla detrás del altar mayor de la catedral de Colonia, a poca distancia a pie de la estación Köln Hauptbahnhof. Puede verse desde la girola sin necesidad de entrada. Según el horario publicado, abre de lunes a sábado de 10 a. m. a 7 p. m., y los domingos de 11 a. m. a 7 p. m. Reserve entre 20 y 30 minutos para el relicario, y algo más si también quiere ver la Cruz de Gero y el retablo de Lochner, que están muy cerca.
+description: Tras el altar mayor de la catedral de Colonia, a pocos pasos de la estación Köln Hauptbahnhof, se encuentra el Relicario de los Reyes Magos, que puede contemplarse desde la girola con la entrada de la catedral. Con una valoración de 4.8★ (392 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: El Relicario de los Reyes Magos se halla detrás del altar mayor de la catedral de Colonia, a poca distancia a pie de la estación Köln Hauptbahnhof. Desde el 1 de julio de 2026 hace falta una entrada para visitar la catedral, relicario incluido. La visita turística va de lunes a sábado de 10 a. m. a 5:45 p. m., y los domingos y festivos religiosos de 1:30 p. m. a 4:30 p. m., con el último acceso 15 minutos antes del final. Reserve entre 20 y 30 minutos para el relicario, y algo más si también quiere ver la Cruz de Gero y el retablo de Lochner, que están muy cerca.
 faq:
   - q: ¿Dónde se encuentra exactamente el Relicario de los Reyes Magos?
     a: En el interior de la catedral de Colonia (Domkloster 4), detrás del altar mayor, en el extremo oriental del coro. Recorra la nave de punta a punta y contémplelo desde la girola.
   - q: ¿Cuál es el horario de visita?
-    a: De lunes a sábado, de 10 a. m. a 7 p. m.; los domingos, de 11 a. m. a 7 p. m. Como los oficios religiosos pueden obligar a cerrar algunas zonas de la catedral, conviene tener cierta flexibilidad.
+    a: La visita turística es de lunes a sábado de 10 a. m. a 5:45 p. m. (último acceso, 5:30 p. m.), y los domingos y festivos religiosos de 1:30 p. m. a 4:30 p. m. (último acceso, 4:15 p. m.). Como los oficios religiosos pueden obligar a cerrar algunas zonas de la catedral, conviene tener cierta flexibilidad.
   - q: ¿Cómo se llega en transporte público?
     a: En tren hasta Köln Hauptbahnhof o en tranvía hasta la estación de metro Dom/Hbf. Ambas están junto a la plaza de la catedral.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -41,7 +41,7 @@ Según la tradición, el panel frontal se abre en torno a la fiesta de la Epifan
 
 El templo se encuentra en Domkloster 4, justo al lado de la estación Köln Hauptbahnhof. Bajo la plaza de la catedral está la estación de metro Dom/Hbf, de modo que en pocos minutos después de bajar del tren ya puede estar frente al relicario.
 
-El acceso a la nave es gratuito. El tesoro y la subida a la torre requieren entradas aparte, cuyos precios figuran en sus respectivos accesos. Ya que estará en la cabecera, merece la pena ver otras dos grandes obras que quedan muy cerca:
+Desde el 1 de julio de 2026 hace falta una entrada para visitar la catedral. Se compra en su web o en la taquilla de Roncalliplatz 2, y se entra por la puerta principal. El acceso gratuito del lado de la estación es para quienes van a rezar o a encender una vela. El tesoro y la subida a la torre requieren entradas aparte. Ya que estará en la cabecera, merece la pena ver otras dos grandes obras que quedan muy cerca:
 
 - **La Cruz de Gero** (hacia 970), uno de los grandes crucifijos monumentales más antiguos al norte de los Alpes, que ocupa su propia capilla junto al coro
 - **El retablo de los Patronos de la Ciudad, de Stefan Lochner**, en la capilla de la Virgen, donde vuelven a aparecer los Magos
@@ -56,4 +56,4 @@ No es un museo, sino una iglesia en pleno uso. Durante la misa se cierran a los 
 - Hable en voz baja, ya que el sonido se propaga bajo las bóvedas
 - No lleve bolsas grandes; el personal puede revisar lo que introduzca
 
-Los domingos se abre más tarde, a las 11 a. m., debido a los oficios matinales. Entre semana, si llega poco después de la apertura de las 10 a. m., lo normal es que se adelante a los grupos organizados antes de que alcancen la cabecera. Quienes deseen observarlo más de cerca suelen apuntarse a una visita guiada por la catedral, que a veces permite acceder a zonas del coro vedadas a los visitantes por su cuenta. Encontrará la información en la web oficial de la catedral.
+Los domingos la visita turística no empieza hasta la 1:30 p. m., debido a los oficios matinales. Entre semana, si llega poco después de las 10 a. m., cuando empieza la visita, lo normal es que se adelante a los grupos organizados antes de que alcancen la cabecera. Quienes deseen observarlo más de cerca suelen apuntarse a una visita guiada por la catedral, que a veces permite acceder a zonas del coro vedadas a los visitantes por su cuenta. Encontrará la información en la web oficial de la catedral. Desde el 1 de enero de 2027, la visita guiada incluye el acceso a la catedral, así que no hace falta comprar otra entrada.

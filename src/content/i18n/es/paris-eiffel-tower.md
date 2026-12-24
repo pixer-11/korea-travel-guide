@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-eiffel-tower
-srcHash: '2c5764d0d939'
+srcHash: '039e9d198309'
 title: 'Torre Eiffel: guía de viaje de París'
 description: Compra las entradas con hora asignada por internet con antelación (la reserva se abre entre 60 y 90 días antes) y visita la torre a la apertura (9:00) o después del atardecer para ver el espectáculo de luces.
 quickAnswer: Compra las entradas con hora asignada por internet con antelación (la reserva se abre entre 60 y 90 días antes) y visita la torre a la apertura (9:00) o después del atardecer para ver el espectáculo de luces. Reserva entre 2 y 3 horas, incluidas las colas de seguridad, y si buscas una opción más económica, rápida y activa que la cola del ascensor, elige subir por las escaleras hasta el segundo piso. Las estaciones de metro más cercanas son Bir-Hakeim (línea 6) y Trocadéro (línea 9), ambas a poca distancia a pie y con vistas clásicas para fotografiar.

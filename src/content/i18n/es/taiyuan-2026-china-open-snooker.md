@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiyuan-2026-china-open-snooker
-srcHash: '4b02ea30f19e'
+srcHash: '60ebf1c22775'
 title: 'Abierto de China de snooker 2026 en Taiyuan: lo esencial'
 description: Las fechas anunciadas del Abierto de China (China Open) de snooker 2026 eran del 8 al 16 de agosto de 2026, en el Riverside Sports Centre de Taiyuan, en la provincia de Shanxi. Entre los profesionales mejor clasificados del cuadro figuraba el vigente campeón, Neil Robertson.
 quickAnswer: Las fechas anunciadas del Abierto de China (China Open) de snooker 2026 eran del 8 al 16 de agosto de 2026, en el Riverside Sports Centre de Taiyuan, en la provincia de Shanxi. Entre los profesionales mejor clasificados del cuadro figuraba el vigente campeón, Neil Robertson. Las entradas no se vendían como abono único para todo el torneo, sino por sesiones, a través de los canales oficiales del World Snooker Tour.

@@ -98,7 +98,7 @@ faq:
       at the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-24'
 ---
 
 From the forecourt you can see the Pyramids of Giza over the museum's roofline. That view explains the whole project. The Grand Egyptian Museum was built on the edge of the desert plateau so the collection could sit within sight of the monuments it came from. The building is a huge wedge of glass and pale stone, and it angles itself toward Khufu's pyramid.
@@ -144,7 +144,7 @@ The museum's timing quirk is worth planning around. At the moment it opens 9am�
 
 Those late nights are when the place breathes. BestTime's forecast shows Saturday evening, 6pm–9pm, as one of the quietest stretches of the week. On Wednesdays, 6pm–7pm is calm as well.
 
-On the other days the doors close at 6pm, so a late-afternoon arrival leaves you very little time.
+On the other days the galleries close at 6pm, and last entry is an hour before that. A late-afternoon arrival leaves you very little time.
 
 ## Beating the crowds through the doors
 
@@ -154,7 +154,7 @@ Timing matters more here than at almost any other museum in Cairo. Follow the fo
 - **Avoid weekend afternoons.** 1pm–5pm is the busiest stretch, when tour coaches overlap and the Tutankhamun rooms fill up.
 - **Go straight to what matters most.** If the gold mask is your priority, head there first while the rooms are thin, then work back to the staircase.
 
-Buy tickets in advance through the museum's official website. Current prices are posted there and at the ticket booth. Foreign visitors pay a separate, higher rate than Egyptian residents, so check which category applies to you. Some areas may be ticketed separately, and the official site lists what is included.
+Buy tickets in advance on the museum's official ticket site, tickets.gem.eg, where current prices are posted. You pick a date and an entry time, and each ticket is good for a single entry. Foreign visitors pay a separate, higher rate than Egyptian residents, so check which category applies to you. Some areas may be ticketed separately, and the official site lists what is included.
 
 Photography rules and fees can change, so check the current policy at the entrance before you start shooting. Cards are widely accepted inside. Small cash in Egyptian pounds helps with taxis and tips outside.
 

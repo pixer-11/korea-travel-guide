@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-new-zealand-world-peace-bell
-srcHash: '4c8d5a7d4afa'
+srcHash: 'c629bb0c4f08'
 title: 'Campana de la Paz Mundial de Nueva Zelanda: guía de viaje de Christchurch'
 description: En el borde occidental del centro de Christchurch (Christchurch Central City), dentro del Jardín Botánico, se encuentra la Campana de la Paz Mundial de Nueva Zelanda, a pocos pasos de Rolleston Avenue y del Arts Centre.
 quickAnswer: En el borde occidental del centro de Christchurch (Christchurch Central City), dentro del Jardín Botánico de Christchurch (Christchurch Botanic Gardens), se encuentra la Campana de la Paz Mundial de Nueva Zelanda (New Zealand World Peace Bell), a pocos pasos de Rolleston Avenue y del Arts Centre. Los fines de semana, las horas más tranquilas van de 7am a 9am y de 3pm a 5pm. La campana en sí requiere entre 15 y 20 minutos; después, lo ideal es incluirla en un recorrido más largo por los jardines y Hagley Park.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se puede visitar de noche?
     a: Según Google, la campana está abierta las 24 horas, pero las puertas del Jardín Botánico siguen un horario estacional. Consulte el horario vigente en la página de los jardines del Ayuntamiento de Christchurch.
   - q: ¿Qué hay cerca?
-    a: A poca distancia a pie se encuentran la Fuente del Pavo Real, los invernaderos del jardín, Hagley Park, el Arts Centre y el Museo de Canterbury; también se puede dar un paseo en barca por el Avon desde los Antigua Boat Sheds.
+    a: A poca distancia a pie se encuentran la Fuente del Pavo Real, los invernaderos del jardín, Hagley Park y el Arts Centre; también se puede dar un paseo en barca por el Avon desde los Antigua Boat Sheds. El edificio del Museo de Canterbury está cerrado por obras, pero su sede temporal gratuita, en 66 Gloucester Street, también queda cerca.
 ---
 
 ## Una campana fundida con monedas de todo el mundo

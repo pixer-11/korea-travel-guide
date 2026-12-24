@@ -70,13 +70,7 @@ place:
 tags:
   - dubai
   - local restaurant
-quickAnswer: >-
-  Al Khayma Heritage Restaurant sits in the Al Fahidi Historical Neighbourhood
-  near Al Souq Al Kabeer, serving Emirati classics like machboos, harees, and
-  luqaimat in a Bedouin-tent-style courtyard. It's a very-popular, well-reviewed
-  spot (4.9 rating, nearly 18,000 reviews) at mid-range prices, so arrive early
-  or book ahead, especially at dinner. Budget 60-90 minutes and pair it with a
-  walk through the Al Fahidi lanes or the Dubai Museum at Al Fahidi Fort nearby.
+quickAnswer: Al Khayma Heritage Restaurant sits in the Al Fahidi Historical Neighbourhood near Al Souq Al Kabeer, serving Emirati classics like machboos, harees, and luqaimat in a Bedouin-tent-style courtyard. It's a very-popular, well-reviewed spot (4.9 rating, nearly 18,000 reviews) at mid-range prices, so arrive early or book ahead, especially at dinner. Budget 60-90 minutes and pair it with a walk through the Al Fahidi lanes or a visit to the nearby Al Fahidi Fort Museum, which reopened in November 2026.
 faq:
   - q: How do I get to Al Khayma Heritage Restaurant without a car?
     a: >-
@@ -103,12 +97,14 @@ faq:
       hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
 
-Al Khayma Heritage Restaurant is one of the most talked-about places in Dubai to eat traditional Emirati food in a setting built to match, a courtyard styled after a Bedouin "khayma" (tent), with low seating, woven textiles, and lantern light. It sits inside the Al Fahidi Historical Neighbourhood, the wind-tower district that's also home to the Dubai Museum and the Sheikh Mohammed Centre for Cultural Understanding, so it works as both a meal stop and a cultural anchor for a walk through old Bur Dubai.
+Al Khayma Heritage Restaurant is one of the most talked-about places in Dubai to eat traditional Emirati food in a setting built to match, a courtyard styled after a Bedouin "khayma" (tent), with low seating, woven textiles, and lantern light.
+
+The restaurant sits inside the Al Fahidi Historical Neighbourhood, the wind-tower district that's also home to the Sheikh Mohammed Centre for Cultural Understanding, with the Al Fahidi Fort Museum close by, so it works as both a meal stop and a cultural anchor for a walk through old Bur Dubai.
 
 With a 4.9 rating across roughly 17,700 reviews, it's not a quiet find. It's become a genuine destination in its own right, and the crowds reflect that.
 
@@ -130,10 +126,12 @@ Late afternoon through early evening is the most comfortable window, especially 
 
 ## How to visit like a local
 
-Given the volume of reviews and its "very popular" status, this is not an under-the-radar spot (treat it like a sought-after restaurant and plan accordingly. Book ahead where possible, or arrive right at opening for lunch to avoid the midday and evening rush. Payment is typically by card or cash, and as with most restaurants in the UAE, a service charge may already be added to the bill) check before adding a separate tip, though rounding up in cash for good service is common practice locally.
+Given the volume of reviews and its "very popular" status, this is not an under-the-radar spot. Treat it like a sought-after restaurant and plan accordingly. Book ahead where possible, or arrive right at opening for lunch to avoid the midday and evening rush. Payment is typically by card or cash, and as with most restaurants in the UAE, a service charge may already be added to the bill. Check before adding a separate tip, though rounding up in cash for good service is common practice locally.
 
 Dress a little more modestly than beach-casual, since you're in a historical, culturally significant quarter, not a mall food court. The most common visitor mistake is treating this as a rushed stop between photos in the Al Fahidi lanes, the courtyard setting rewards lingering, so build in time rather than squeezing it between two other attractions. If you want the full experience, ask staff about the day's harees or balaleet availability, since some traditional dishes are seasonal or time-of-day specific rather than on the menu around the clock.
 
 ## Nearby to combine
 
-Pair the meal with the Dubai Museum at Al Fahidi Fort, the Sheikh Mohammed Centre for Cultural Understanding (which runs cultural meals and Q&A sessions), the art galleries and coffee shops tucked into the Al Fahidi lanes, and the abra crossing to the Gold and Spice Souks in Deira for an easy half-day loop through old Dubai.
+Pair the meal with the Al Fahidi Fort Museum, the Sheikh Mohammed Centre for Cultural Understanding (which runs cultural meals and Q&A sessions), the art galleries and coffee shops tucked into the Al Fahidi lanes, and the abra crossing to the Gold and Spice Souks in Deira for an easy half-day loop through old Dubai.
+
+Al Fahidi Fort is the former Dubai Museum. After several years of restoration it reopened on November 26, 2026 with six galleries, and it is open daily from 10am to 8pm, with last entry at 7pm.

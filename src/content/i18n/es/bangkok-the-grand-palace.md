@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-the-grand-palace
-srcHash: '0fc5e54e70a0'
+srcHash: '195c35b53911'
 title: 'El Gran Palacio: guía de viaje de Bangkok'
 description: Reserve medio día para la visita, llegue a las 8:30, hora de apertura, cuando el calor y las multitudes son menores, y vista ropa que cubra por completo hombros y rodillas (en la entrada se alquilan o prestan prendas, pero traer las suyas le ahorrará tiempo).
 quickAnswer: Reserve medio día para la visita, llegue a las 8:30, hora de apertura, cuando el calor y las multitudes son menores, y vista ropa que cubra por completo hombros y rodillas (en la entrada se alquilan o prestan prendas, pero traer las suyas le ahorrará tiempo). El Gran Palacio y su gran atractivo, Wat Phra Kaew (el Templo del Buda Esmeralda), se encuentran juntos en el casco antiguo de Bangkok, cerca del río Chao Phraya, y la entrada suele incluir también el acceso a varios museos reales cercanos.

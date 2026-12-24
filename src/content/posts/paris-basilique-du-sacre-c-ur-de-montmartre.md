@@ -126,7 +126,7 @@ You'll get the steps and the terrace nearly to yourself, plus softer morning lig
 
 This is a functioning church, well down from "hidden", it's one of the most-visited religious sites in the country, so the goal isn't discovery, it's timing and manners. Dress with shoulders and knees covered, keep your voice down and your phone silenced once inside, and skip photography during Mass (Masses run several times daily, and the schedule is posted at the entrance).
 
-There's no entry fee for the church itself, so don't let anyone outside try to sell you a "ticket" for the basilica (only the dome and crypt require payment, and those lines are typically to the side of the main entrance. Cash and card are both accepted for the paid areas. If you want the view without the crush, come at opening on a weekend or any time on a weekday, then walk the residential streets just west of the basilica) Rue Cortot, Rue de l'Abreuvoir, where the crowds thin out within a couple of blocks.
+There's no entry fee for the church itself, so don't let anyone outside try to sell you a "ticket" for the basilica. Only the dome and crypt require payment, and those lines are typically to the side of the main entrance. Cash and card are both accepted for the paid areas. If you want the view without the crush, come at opening on a weekend or any time on a weekday, then walk the residential streets just west of the basilica (Rue Cortot, Rue de l'Abreuvoir), where the crowds thin out within a couple of blocks.
 
 The mistake most first-timers make is treating the front steps as the only viewpoint; a short walk to the small terrace at the western side of the dome gives a similar panorama with far fewer people jostling for space.
 

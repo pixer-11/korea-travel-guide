@@ -90,7 +90,7 @@ You smell the place before you see the sign, charred tortilla and lime cutting t
 
 ## Why go
 
-This isn't a sit-down, menu-and-waiter restaurant (it's cafeteria-style, meaning you order at the counter, grab a tray, and find a seat among the surf-shack decor: hanging surfboards, string lights, painted tile, picnic-style tables. The food leans classic taqueria) tacos, burritos, quesadillas, chips loaded with salsa, plus a full bar pouring margaritas, which is part of why it's become a late-night fixture as much as a lunch spot.
+This isn't a sit-down, menu-and-waiter restaurant. It's cafeteria-style, meaning you order at the counter, grab a tray, and find a seat among the surf-shack decor: hanging surfboards, string lights, painted tile, picnic-style tables. The food leans classic taqueria: tacos, burritos, quesadillas, chips loaded with salsa, plus a full bar pouring margaritas, which is part of why it's become a late-night fixture as much as a lunch spot.
 
 Prices sit at the budget end, so it's an easy in-and-out meal or a low-stakes stop before or after a night out.
 

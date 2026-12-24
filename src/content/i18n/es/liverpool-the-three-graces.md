@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: liverpool-the-three-graces
-srcHash: '4c1974f8282f'
+srcHash: 'fc67e8ddec93'
 title: 'Las Tres Gracias: guía de viaje de Liverpool (4.8★)'
 description: 'En Pier Head, en pleno frente fluvial de Liverpool y a pocos minutos a pie de la estación de James Street (Merseyrail), se alzan juntos el Royal Liver Building, el Cunard Building y el Port of Liverpool Building: las Tres Gracias. Con una valoración de 4.8★ (108 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.'
 quickAnswer: 'Las Tres Gracias son tres edificios contiguos que se levantan en Pier Head, junto al río, en el frente fluvial de Liverpool: el Royal Liver Building, el Cunard Building y el Port of Liverpool Building. Desde la estación de James Street (Merseyrail) se llega en un breve paseo. Recorrer la fachada no cuesta nada y puede hacerse a cualquier hora. Reserve entre 30 y 45 minutos para verlas a pie y suba después a un ferri del Mersey: desde el agua se obtiene la mejor vista de las tres.'
@@ -77,6 +77,6 @@ Las Gracias ocupan uno de los extremos de un frente fluvial que se puede recorre
 
 - **La estatua de los Beatles**, en Pier Head: cuatro figuras de bronce sorprendidas en plena zancada, con el Liver Building al fondo. Es la foto que se hace prácticamente todo el mundo.
 - **El Museo de Liverpool (Museum of Liverpool)**: el edificio blanco y anguloso situado justo al sur de las Gracias. Repasa la historia de la ciudad, incluida la de sus muelles.
-- **El Royal Albert Dock**: unos minutos más al sur. Aquí se encuentran los almacenes de ladrillo, la Tate Liverpool y el Museo Marítimo de Merseyside (Merseyside Maritime Museum), que completa la historia naval que hay detrás de estas oficinas.
+- **El Royal Albert Dock**: unos minutos más al sur. Vaya por los almacenes de ladrillo que rodean la dársena. La Tate Liverpool y el Museo Marítimo de Merseyside (Merseyside Maritime Museum), situados allí, están cerrados por renovación, con la reapertura prevista para otoño de 2027 y para 2029, respectivamente. Hasta entonces, la historia de los muelles se conoce en el Museo de Liverpool.
 
 Las Gracias por sí solas requieren entre 30 y 45 minutos. Si suma una travesía en ferri y los museos vecinos, tendrá fácilmente el día completo.

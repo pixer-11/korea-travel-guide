@@ -60,7 +60,7 @@ Because exact opening hours haven't stabilized publicly yet, treat any hours you
 
 Reserve ahead, a rooftop this newly opened, in this location, on top of a national museum, is not the kind of place you turn up to on spec and expect a table with a view. If you can, book for the golden-hour slot rather than peak dinner rush; you'll get better light and a calmer room before the after-work crowd arrives.
 
-Payment across Singapore's bar and restaurant scene is almost universally cashless (tap-to-pay cards and mobile wallets are standard, and a service charge plus GST is typically already built into the bill, so additional tipping isn't expected the way it is in the US. The mistake newcomers make at Civic District rooftops is confusing the museum's opening hours with the rooftop venue's) Milli operates as an independent restaurant/bar business, so its hours, entrance, and lift access run separately from National Gallery ticketing.
+Payment across Singapore's bar and restaurant scene is almost universally cashless. Tap-to-pay cards and mobile wallets are standard, and a service charge plus GST is typically already built into the bill, so additional tipping isn't expected the way it is in the US. The mistake newcomers make at Civic District rooftops is confusing the museum's opening hours with the rooftop venue's. Milli operates as an independent restaurant/bar business, so its hours, entrance, and lift access run separately from National Gallery ticketing.
 
 Confirm the correct entrance when you arrive rather than joining a gallery queue by mistake, and if you want a rail-side table for photos, mention it when booking rather than hoping for it on arrival.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-orizuru-tower
-srcHash: '6f21237b327d'
+srcHash: 'b7c57f7af63d'
 title: 'Torre Orizuru de Hiroshima: guía de viaje (4.0★)'
 description: 'Junto a la Cúpula de la Bomba Atómica, en la avenida Aioi-dori del barrio de Ōtemachi (distrito de Naka), se alza la Torre Orizuru de Hiroshima, cuya azotea al aire libre se asoma directamente sobre la Cúpula y el Parque Conmemorativo de la Paz. 4.0★ (4,638 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Junto a la Cúpula de la Bomba Atómica, en la avenida Aioi-dori del barrio de Ōtemachi (distrito de Naka), se alza la Torre Orizuru de Hiroshima (Hiroshima Orizuru Tower). Desde su azotea al aire libre se contemplan a vista de pájaro la Cúpula y el Parque Conmemorativo de la Paz. Tanto entre semana como en fin de semana, la franja más tranquila es la de 10am a 11am. Los sábados y domingos conviene evitar el intervalo de 1pm–5pm.
@@ -46,7 +46,7 @@ Todo lo que hay en las inmediaciones puede recorrerse a pie:
 - **Parque Conmemorativo de la Paz y Monumento a la Paz de los Niños:** al otro lado del puente Aioi
 - **Museo Conmemorativo de la Paz:** a unos 10 minutos a pie hacia el sur
 - **Galería comercial Hondōri:** a unos 5 minutos hacia el este
-- **Castillo de Hiroshima:** a unos 15 minutos hacia el norte
+- **Castillo de Hiroshima:** a unos 15 minutos hacia el norte; se visitan el foso y el recinto, porque la torre principal cerró al público en marzo de 2026
 
 ## Cómo esquivar las aglomeraciones en el mirador
 

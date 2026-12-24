@@ -1,6 +1,6 @@
 ---
 title: 'Las Vegas Strip: Travel Guide'
-description: The Las Vegas Strip is the 4.2-mile stretch of Las Vegas Boulevard South between Mandalay Bay and the Sahara/Stratosphere area, packed with the city's biggest casino-resorts, shows, and free sights like the Bellagio Fountains and the Bellagio Conservatory's seasonal flower displays.
+description: The Las Vegas Strip is the 4.2-mile stretch of Las Vegas Boulevard South between Mandalay Bay and the Sahara/STRAT area, packed with the city's biggest casino-resorts, shows, and free sights like the Bellagio Fountains and the Bellagio Conservatory's seasonal flower displays.
 country: United States
 region: Las Vegas
 category: attraction
@@ -25,7 +25,7 @@ place:
 tags:
   - las vegas
   - The Las Vegas Strip
-quickAnswer: The Las Vegas Strip is the 4.2-mile stretch of Las Vegas Boulevard South between Mandalay Bay and the Sahara/Stratosphere area, packed with the city's biggest casino-resorts, shows, and free sights like the Bellagio Fountains and the Bellagio Conservatory's seasonal flower displays. Walk it in sections rather than end-to-end, use the monorail or rideshare between distant points, and plan for evening visits when the lights and crowds peak. Two to four days lets you cover the main resorts, a show, and a couple of the free attractions without rushing.
+quickAnswer: The Las Vegas Strip is the 4.2-mile stretch of Las Vegas Boulevard South between Mandalay Bay and the Sahara/STRAT area, packed with the city's biggest casino-resorts, shows, and free sights like the Bellagio Fountains and the Bellagio Conservatory's seasonal flower displays. Walk it in sections rather than end-to-end, use the monorail or rideshare between distant points, and plan for evening visits when the lights and crowds peak. Two to four days lets you cover the main resorts, a show, and a couple of the free attractions without rushing.
 faq:
   - q: How long should I spend on the Las Vegas Strip?
     a: 'A first visit benefits from at least 2-3 days: one evening for the central zone (Bellagio, Caesars, Venetian, Paris), another for the south or north end, plus time for a show or attraction like the High Roller or a casino pool.'
@@ -50,7 +50,7 @@ The Strip is less a single street than a concentrated skyline of themed mega-res
 
 Las Vegas Boulevard South is the Strip's official name and spine. If flying in, Harry Reid International Airport (LAS, formerly McCarran) is about 10-15 minutes by car or rideshare from the southern end near Mandalay Bay. Within the Strip, the Las Vegas Monorail runs behind the east side of the boulevard connecting resorts like MGM Grand, Bally's/Horseshoe, Flamingo, Harrah's, and the Las Vegas Convention Center, useful for skipping long walks in summer heat.
 
-The free Bellagio-CityCenter tram links Bellagio, Crystals, and Aria. Distances look shorter on a casino map than they are in person: it can take 20-30 minutes to walk between resorts that appear "next door," so budget time accordingly, and consider rideshare or the Deuce double-decker bus for longer hops, especially toward the Stratosphere/Sahara end.
+The free Bellagio-CityCenter tram links Bellagio, Crystals, and Aria. Distances look shorter on a casino map than they are in person: it can take 20-30 minutes to walk between resorts that appear "next door," so budget time accordingly, and consider rideshare or the Deuce double-decker bus for longer hops, especially toward the STRAT/Sahara end.
 
 ## What to see and do
 
@@ -58,7 +58,7 @@ Break the Strip into three rough zones rather than trying to walk it all in one 
 
 - **South end**: Mandalay Bay, Luxor's pyramid and Sphinx, Excalibur, and New York-New York with its roller coaster and Statue of Liberty replica sit close together and are walkable as one loop.
 - **Center**: This is the densest stretch, with Bellagio's fountain show (set to music, usually every 15-30 minutes in the evening), Caesars Palace, The Venetian's indoor canals and gondola rides, and the observation deck on Paris Las Vegas's half-scale Eiffel Tower. The Cosmopolitan and Aria's CityCenter complex stand just south of Bellagio. The Mirage and its volcano closed in July 2024, and Hard Rock Las Vegas is going up on the site, due to open in late 2027.
-- **North end**: The Strip thins out toward the Sahara and the Stratosphere Tower, which has an observation deck and thrill rides at height.
+- **North end**: The Strip thins out toward the Sahara and The STRAT, whose tower (the former Stratosphere) has an observation deck and thrill rides at height.
 
 For food, the resorts themselves are the destination: most have a food hall or celebrity-chef restaurant (Gordon Ramsay, Julian Serrano, Guy Fieri among the recognizable names attached to various properties over the years), and buffets remain a Strip institution even as prices have climbed. For shows, expect everything from Cirque du Soleil residencies to headliner concert residencies at venues like The Colosseum at Caesars Palace.
 

@@ -86,7 +86,7 @@ Scattered through the park are simple restaurants and teahouses, several housed 
 
 Arrive close to opening time. Because Xixi is still under-the-radar compared with West Lake, mornings here are genuinely calm (mist over the ponds, boatmen setting out, almost no one on the boardwalks), and that quiet is really the whole appeal of the place. Buy your boat ticket at the gate rather than trying to arrange one deeper inside the park, and pay by mobile (WeChat Pay or Alipay) as most vendors and ticket counters have gone cashless.
 
-Don't rush the boat ride (the boatmen pole at an unhurried pace on purpose, and trying to "see everything" in two hours is the most common visitor mistake; pick one or two zones (the museum and Qiushui'an, say) rather than sprinting the whole map. Wear shoes you don't mind getting a little damp, since some boardwalks sit right at water level, and keep voices down near the reed banks) this is a working ecological reserve as much as a park, and the birdlife is part of the draw.
+Don't rush the boat ride. The boatmen pole at an unhurried pace on purpose, and trying to "see everything" in two hours is the most common visitor mistake; pick one or two zones (the museum and Qiushui'an, say) rather than sprinting the whole map. Wear shoes you don't mind getting a little damp, since some boardwalks sit right at water level, and keep voices down near the reed banks. This is a working ecological reserve as much as a park, and the birdlife is part of the draw.
 
 ## When to go
 

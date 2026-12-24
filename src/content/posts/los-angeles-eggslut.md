@@ -123,6 +123,6 @@ Angels Flight, the world's shortest funicular railway, is a block away and conne
 
 ## How to visit like a local
 
-Order at the counter and pay by card or tap (cash isn't really the norm here anymore, and there's no table service to tip on beyond the standard counter jar. There's no reservation system: you queue, you order, you find your own seat at the market's shared communal tables, which fill up fast during the 10am–2pm weekend rush. The single biggest mistake visitors make is showing up at noon on a Saturday expecting a quick bite) that's peak crowd time, and the line can eat 30+ minutes on its own.
+Order at the counter and pay by card or tap. Cash isn't really the norm here anymore, and there's no table service to tip on beyond the standard counter jar. There's no reservation system: you queue, you order, you find your own seat at the market's shared communal tables, which fill up fast during the 10am–2pm weekend rush. The single biggest mistake visitors make is showing up at noon on a Saturday expecting a quick bite. That's peak crowd time, and the line can eat 30+ minutes on its own.
 
 Instead, treat it like breakfast, not brunch: arrive within the first hour or two of opening, order the Fairfax if you want speed and the Slut if you have a few extra minutes to eat it properly with a spoon, and use the rest of your market visit to explore the other stalls while you wait for the crowd to thin.

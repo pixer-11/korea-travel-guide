@@ -80,7 +80,7 @@ Most visitors combine it on foot with Leifeng Pagoda (10–15 minutes' walk) or 
 
 ## What to see
 
-Inside, the museum is organized around big, light-filled halls that rotate through temporary shows rather than a single fixed permanent collection on constant display (so what you see depends on timing. Expect ink landscapes and calligraphy scrolls hung with generous space around them, sometimes paired with contemporary prints, sculpture, or photography that riff on classical Chinese forms. The building itself, with its dark stone cladding and deliberately austere lines, is worth studying as you walk between rooms) it's a piece of understated regional architecture rather than a flashy showpiece, and it plays well against the greenery of the surrounding hillside. Labels are typically bilingual (Chinese/English), so even without a guide you can follow the arc of a show.
+Inside, the museum is organized around big, light-filled halls that rotate through temporary shows rather than a single fixed permanent collection on constant display, so what you see depends on timing. Expect ink landscapes and calligraphy scrolls hung with generous space around them, sometimes paired with contemporary prints, sculpture, or photography that riff on classical Chinese forms. The building itself, with its dark stone cladding and deliberately austere lines, is worth studying as you walk between rooms. It's a piece of understated regional architecture rather than a flashy showpiece, and it plays well against the greenery of the surrounding hillside. Labels are typically bilingual (Chinese/English), so even without a guide you can follow the arc of a show.
 
 ## When to go
 
@@ -90,7 +90,7 @@ Plan on 45 minutes for a quick pass through one or two galleries, or up to 90 mi
 
 ## How to visit like a local
 
-Go on a weekday morning, right after opening if you can manage it (locals treat this stretch of Nanshan Road as an early lap around the lake before the tour groups arrive, and the museum benefits from the same lull. Bring a passport or ID, since Chinese museums typically require it for entry even when admission is free, and don't assume you can just walk in with a bag) larger bags often need to go through a checkpoint or storage.
+Go on a weekday morning, right after opening if you can manage it. Locals treat this stretch of Nanshan Road as an early lap around the lake before the tour groups arrive, and the museum benefits from the same lull. Bring a passport or ID, since Chinese museums typically require it for entry even when admission is free, and don't assume you can just walk in with a bag. Larger bags often need to go through a checkpoint or storage.
 
 Payment for any café or shop on site will be almost entirely mobile (WeChat Pay/Alipay) rather than cash, so have a Chinese payment app set up beforehand if you plan to buy anything. Dress and behave as you would in any quiet gallery: voices low, no flash photography near works on paper, and no touching scrolls or frames. The mistake first-time visitors make is treating this as a five-minute photo-op between West Lake sights.
 

@@ -16,6 +16,8 @@ The fee picture has genuinely changed in the past two years, and sources disagre
 
 A separate, newer requirement applies on top of the visa: the free Cambodia e-Arrival Card. All international air travellers are required to complete the Cambodia e-Arrival Card before departure, and the requirement applies whether you enter with an eVisa, obtain a visa on arrival, or qualify for visa-free entry. At the moment, the Cambodia e-Arrival Card is only mandatory at the country's three international airports, located in Phnom Penh, Siem Reap, and Sihanoukville, so overland crossings do not currently require it. Submit it on arrival.gov.kh or in the official GDI app within 7 days before or on arrival, and it is free. Avoid any site that charges for it.
 
+**Land border with Thailand:** every crossing has been closed to travellers since 2025, and all of them were still closed in December 2026. Fly between the two countries instead, for example from Bangkok to Siem Reap.
+
 Basic entry conditions still apply across the board: a passport valid for at least six months from arrival, undamaged, with a blank page, plus proof of onward or return travel. **Confirm before you fly:** visa fees and e-Arrival rules have shifted more than once recently, so re-check the official e-Visa portal, the e-Arrival site, and the General Department of Immigration, and verify your specific nationality's exemption status with your nearest Cambodian embassy.
 
 ## Getting around

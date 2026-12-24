@@ -80,7 +80,7 @@ Add in luminous 12th- and 13th-century stained glass, a room of Rhineland Gothic
 
 ## The building itself
 
-Part of the experience is architectural. The museum occupies a row of connected medieval and Renaissance townhouses (the actual historic "Œuvre Notre-Dame," the foundation that has managed the cathedral's fabric and finances since the 1200s and still exists today. You move through low-ceilinged rooms, a Gothic courtyard, creaking wooden staircases, and small mullioned windows that throw slanted light across the stone carvings. It doesn't feel like a purpose-built museum, and that's the point) you're inside a working piece of the cathedral's own history.
+Part of the experience is architectural. The museum occupies a row of connected medieval and Renaissance townhouses, the actual historic "Œuvre Notre-Dame," the foundation that has managed the cathedral's fabric and finances since the 1200s and still exists today. You move through low-ceilinged rooms, a Gothic courtyard, creaking wooden staircases, and small mullioned windows that throw slanted light across the stone carvings. It doesn't feel like a purpose-built museum, and that's the point. You're inside a working piece of the cathedral's own history.
 
 ## What to see
 

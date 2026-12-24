@@ -86,7 +86,7 @@ You walk in expecting a regional museum and leave having absorbed a genuinely gr
 
 ## Getting there
 
-The museum sits at 626-35 Namgang-ro, inside Jinjuseong Fortress on the north bank of the Namgang River, in central Jinju. There's no KTX or subway line into Jinju itself (you'll arrive by intercity bus or train into Jinju Station, then take a short taxi ride (about 10–15 minutes) or a local city bus toward Jinjuseong/Chokseongnu. If you're coming from Jinju's downtown hotel strip near the Jungang Market, it's an easy 20-minute walk along the riverside path, which is a pleasant approach in itself) you get your first view of the fortress walls and the pavilion roofline before you even reach the entrance gate.
+The museum sits at 626-35 Namgang-ro, inside Jinjuseong Fortress on the north bank of the Namgang River, in central Jinju. There's no KTX or subway line into Jinju itself. You'll arrive by intercity bus or train into Jinju Station, then take a short taxi ride (about 10–15 minutes) or a local city bus toward Jinjuseong/Chokseongnu. If you're coming from Jinju's downtown hotel strip near the Jungang Market, it's an easy 20-minute walk along the riverside path, which is a pleasant approach in itself. You get your first view of the fortress walls and the pavilion roofline before you even reach the entrance gate.
 
 ## What you'll actually see inside
 
@@ -106,6 +106,6 @@ In spring, the fortress grounds fill with cherry blossoms; in autumn, the same p
 
 Go on a weekday morning if you can, Jinjuseong and the museum draw school groups and weekend crowds from Busan and Changwon, so mornings before 11am are noticeably calmer. Admission to the museum has typically been free or very low-cost as a national museum, but confirm current hours and any fees before you go, since these do shift. There's no need to book ahead; entry is walk-in.
 
-Most Koreans visiting simply pay respects quietly at the Imjin War exhibits rather than rushing through, so slow your pace to match (this isn't a checklist attraction. Cash isn't really a factor here since entry is minimal, but bring a card or mobile pay for the fortress-area cafés and snack stalls outside. The mistake first-time visitors make is treating the museum as a quick add-on before the fortress views) flip that: come for the museum first, since the historical context it gives makes the fortress walls and Chokseongnu Pavilion far more meaningful once you're standing on them.
+Most Koreans visiting simply pay respects quietly at the Imjin War exhibits rather than rushing through, so slow your pace to match. This isn't a checklist attraction. Cash isn't really a factor here since entry is minimal, but bring a card or mobile pay for the fortress-area cafés and snack stalls outside. The mistake first-time visitors make is treating the museum as a quick add-on before the fortress views. Flip that: come for the museum first, since the historical context it gives makes the fortress walls and Chokseongnu Pavilion far more meaningful once you're standing on them.
 
 Wear shoes good for uneven stone paths, since the fortress grounds are as much a part of the visit as the galleries themselves.

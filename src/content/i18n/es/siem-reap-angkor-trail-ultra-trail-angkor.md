@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-angkor-trail-ultra-trail-angkor
-srcHash: '0666dbea7c10'
+srcHash: '5ebd0f962cb1'
 title: 'Angkor Trail (Ultra-Trail Angkor): fechas, entradas y sede (Siem Reap)'
 description: La edición de 2027 del Angkor Trail (Ultra-Trail Angkor) es el 23 de enero de 2027 y recorre el Parque Arqueológico de Angkor, situado justo al norte de Siem Reap (Camboya).
 quickAnswer: La edición de 2027 del Angkor Trail (Ultra-Trail Angkor) es el 23 de enero de 2027 y recorre el Parque Arqueológico de Angkor, situado justo al norte de Siem Reap (Camboya). Se trata de una carrera por senderos entre templos que atrae a corredores de todo el mundo. En este caso, las inscripciones hacen las veces de entradas y el organizador las vende en su web oficial. Tanto los corredores como el público se alojan en la ciudad de Siem Reap.
@@ -89,6 +89,8 @@ Recuperarse en Siem Reap resulta fácil. Las calles céntricas están llenas de 
 
 Siem Reap cuenta con aeropuerto internacional, con vuelos desde grandes centros regionales como Bangkok, Singapur y Kuala Lumpur. Muchos corredores extranjeros hacen escala en alguna de esas ciudades.
 
-Por tierra, hay autobuses que unen Siem Reap con la capital, Phnom Penh, y con la frontera tailandesa de Poipet. Como el viaje por carretera desde Phnom Penh ocupa casi todo el día, los corredores que llegan por esa vía suelen reservarse una noche extra.
+Por tierra, hay autobuses que unen Siem Reap con la capital, Phnom Penh. Como el viaje por carretera desde Phnom Penh ocupa casi todo el día, los corredores que llegan por esa vía suelen reservarse una noche extra.
+
+La frontera terrestre con Tailandia, incluido el paso de Poipet, está cerrada a los viajeros desde 2025 y en diciembre de 2026 seguía sin abrir. Los corredores que vengan de Bangkok tienen que volar.
 
 Dentro de la ciudad, el medio de transporte por excelencia es el tuk-tuk. En Siem Reap también funcionan aplicaciones de transporte con conductor, que evitan el regateo, algo muy de agradecer cuando uno está cansado y carga con la bolsa de la carrera.

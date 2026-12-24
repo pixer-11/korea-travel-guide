@@ -82,7 +82,7 @@ Driving isn't worth the hassle here; the centro storico is largely pedestrianise
 
 ## What to see
 
-Give yourself two to three hours minimum (this collection rewards slow looking rather than a dash-through. The ground floor's Statuary Gallery is the showstopper: a darkened, almost theatrical hall of black granite and diorite statues of pharaohs and deities, lit so each carved face seems to emerge from shadow. Upstairs, don't rush past the Tomb of Kha and Merit, a virtually intact burial assemblage from Deir el-Medina complete with furniture, clothing, food offerings, and cosmetic jars) it's one of the few places in the world where you get a sense of ordinary domestic life rather than just royal grandeur.
+Give yourself two to three hours minimum. This collection rewards slow looking rather than a dash-through. The ground floor's Statuary Gallery is the showstopper: a darkened, almost theatrical hall of black granite and diorite statues of pharaohs and deities, lit so each carved face seems to emerge from shadow. Upstairs, don't rush past the Tomb of Kha and Merit, a virtually intact burial assemblage from Deir el-Medina complete with furniture, clothing, food offerings, and cosmetic jars. It's one of the few places in the world where you get a sense of ordinary domestic life rather than just royal grandeur.
 
 The papyrus collection includes fragments of the famous "Turin King List" and early erotic satirical papyri, and the mummy and sarcophagus rooms are genuinely well-curated rather than macabre for shock value, with explanatory panels on mummification techniques and funerary belief systems.
 
@@ -92,7 +92,7 @@ With a 4.7 rating built on tens of thousands of reviews, this is one of Turin's 
 
 ## How to visit like a local
 
-Book your ticket online in advance with a timed entry slot (this is standard practice for Turin's major museums now, and it lets you skip the walk-up ticket line entirely. Payment inside is by card as much as cash, and there's no tipping expectation in an Italian state or civic museum context. Note the museum is open every day of the week, including Mondays) though Monday hours differ from the rest of the week, so if you want the full experience, plan your visit for Tuesday through Sunday, and always double-check current opening days and hours on the official site before you go, since these do shift seasonally.
+Book your ticket online in advance with a timed entry slot. This is standard practice for Turin's major museums now, and it lets you skip the walk-up ticket line entirely. Payment inside is by card as much as cash, and there's no tipping expectation in an Italian state or civic museum context. Note the museum is open every day of the week, including Mondays, though Monday hours differ from the rest of the week, so if you want the full experience, plan your visit for Tuesday through Sunday, and always double-check current opening days and hours on the official site before you go, since these do shift seasonally.
 
 The mistake most first-time visitors make is treating this like a quick photo-stop between the Egyptian obelisk outside and Piazza Castello nearby; the collection is dense enough that rushing it means missing the Tomb of Kha, which is easy to overlook if you're moving fast. Wear a layer you can take off. The galleries are climate-controlled and can run cool.
 

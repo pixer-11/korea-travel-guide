@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-devonian-gardens
-srcHash: '79ceb0b14651'
+srcHash: 'e6f8ff269ff9'
 title: 'Devonian Gardens: guía de viaje de Calgary (4.6★)'
 description: En la cuarta planta del centro comercial CORE, en pleno centro de Calgary (317 7 Ave SW), Devonian Gardens es un jardín tropical cubierto donde palmeras, estanques con peces y una zona de juegos infantil se reúnen bajo un techo de cristal. Con una valoración de 4.6★ (4,049 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la cuarta planta del centro comercial CORE (CORE Shopping Centre), en pleno centro de Calgary (317 7 Ave SW), se encuentra Devonian Gardens, un jardín tropical cubierto donde palmeras, estanques con peces y una zona de juegos infantil conviven bajo un techo de cristal. Actualmente abre de lunes a sábado de 10am–6pm y los domingos de 12–5pm. La visita lleva entre 30 y 60 minutos, y conviene reservarla para un día frío o gris, cuando caminar por las calles del centro se hace cuesta arriba.
@@ -78,8 +78,8 @@ La visita a los jardines es breve, así que conviene pensar qué hacer después.
 
 - **Stephen Avenue Walk:** restaurantes y edificios de arenisca en 8 Avenue SW, justo al lado de CORE.
 - **Calgary Tower:** a poca distancia a pie hacia el sureste, con un mirador sobre la ciudad.
-- **Glenbow:** el principal museo de arte de la ciudad, unas manzanas al este por Stephen Avenue.
-- **Olympic Plaza y el Ayuntamiento (City Hall):** algo más al este, siguiendo el mismo eje.
+- **Glenbow:** el principal museo de arte de la ciudad, unas manzanas al este por Stephen Avenue. Está cerrado por reforma y prevé reabrir en otoño de 2027.
+- **El Ayuntamiento (City Hall):** algo más al este, siguiendo el mismo eje. La plaza que tiene delante, Olympic Plaza, está cerrada por obras hasta 2028.
 - **Prince's Island Park:** un paseo hacia el norte, en dirección al río Bow, para cuando mejore el tiempo.
 
 Para empezar con calma una jornada en el centro, visite Devonian Gardens antes de ir de tiendas. También puede dejarlo para el final de la tarde, siempre antes del cierre de las 6pm de lunes a sábado.

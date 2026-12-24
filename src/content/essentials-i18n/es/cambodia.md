@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambodia
-srcHash: '4419242766e0'
+srcHash: '5f8724e0a2fb'
 title: 'Lo esencial para viajar a Camboya: visado, transporte y más'
 description: 'Lo que debes saber antes de ir a Camboya: visado y requisitos de entrada vigentes, cómo moverte, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -15,6 +15,8 @@ La mayoría de los visitantes a Camboya deben obtener un visado, ya sea una visa
 El panorama de tarifas ha cambiado de verdad en los últimos dos años, y las fuentes no coinciden en la cifra exacta actual. Varios rastreadores informan que, desde el 1 de enero de 2025, el e-visa turístico (Tipo T) cuesta $30 USD y el e-visa de negocios (Tipo E) cuesta $35 USD, reducidos desde $36 y $42 respectivamente, sin tarifa de procesamiento aparte al solicitarlo en evisa.gov.kh. Otras guías recientes siguen citando un total de $36 ($30 de visa + $6 de procesamiento). Debido a esta inconsistencia, toma los $30 como la tarifa oficial probable actual, pero **confirma el monto exacto en evisa.gov.kh antes de pagar**; nunca uses un sitio de terceros que cobre más. La visa a la llegada, disponible en los aeropuertos internacionales y en los principales cruces terrestres, se paga en efectivo en USD, cuesta alrededor de US $30 y se emite en el mostrador.
 
 Existe un requisito aparte y más reciente que se suma al visado: la Tarjeta de Llegada electrónica (e-Arrival Card) de Camboya, que es gratuita. Todos los viajeros internacionales que lleguen por vía aérea deben completar la e-Arrival Card de Camboya antes de la salida, y el requisito aplica sin importar si entras con un eVisa, obtienes una visa a la llegada o calificas para entrada sin visado. Por el momento, la e-Arrival Card de Camboya solo es obligatoria en los tres aeropuertos internacionales del país, ubicados en Phnom Penh, Siem Reap y Sihanoukville, por lo que los cruces terrestres actualmente no la requieren. Preséntala en arrival.gov.kh o en la app oficial GDI dentro de los 7 días previos a la llegada o el mismo día de la llegada, y es gratuita. Evita cualquier sitio que cobre por ella.
+
+**Frontera terrestre con Tailandia:** todos los pasos están cerrados a los viajeros desde 2025 y seguían cerrados en diciembre de 2026. Para ir de un país a otro hay que volar, por ejemplo de Bangkok a Siem Reap.
 
 Las condiciones básicas de entrada siguen aplicando en todos los casos: un pasaporte válido por al menos seis meses desde la llegada, sin daños, con una página en blanco, además de comprobante de viaje de continuación o de regreso. **Confírmalo antes de volar:** las tarifas de visado y las normas de e-Arrival han cambiado más de una vez recientemente, así que vuelve a revisar el portal oficial de e-Visa, el sitio de e-Arrival y el Departamento General de Inmigración (General Department of Immigration), y verifica el estatus de exención de tu nacionalidad específica con la embajada de Camboya más cercana.
 

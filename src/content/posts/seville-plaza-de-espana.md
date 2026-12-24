@@ -52,33 +52,18 @@ quickAnswer: >-
   linger over each province's ceramic alcove.
 faq:
   - q: Is Plaza de España free to visit?
-    a: >-
-      Yes, the square and its walkways are free and open to the public with no
-      ticket required. The only paid extras are canal boat rentals and
-      horse-drawn carriage rides.
+    a: Yes, the square and its walkways are free and open to the public with no ticket required. The only paid extras are canal boat rentals and horse-drawn carriage rides.
   - q: How do I get to Plaza de España from central Seville?
-    a: >-
-      It's a 15-20 minute walk south from the Cathedral through María Luisa
-      Park, or you can take bus C1, C2, C3, or C4, or walk five minutes from the
-      Prado de San Sebastián transport hub. There's no direct metro stop.
+    a: It's a 15-20 minute walk south from the Cathedral through María Luisa Park, or you can take bus C1, C2, C3, or C4, or walk five minutes from the Prado de San Sebastián transport hub. There's no direct metro stop.
   - q: When is the best time to go to avoid crowds?
-    a: >-
-      Aim for right at opening in the early morning or the last hour before
-      sunset. Mid-morning through mid-afternoon draws heavy tour-group and
-      cruise-excursion traffic.
+    a: Aim for right at opening in the early morning or the last hour before sunset. Mid-morning through mid-afternoon draws heavy tour-group and cruise-excursion traffic.
   - q: How long should I spend there?
-    a: >-
-      Plan on 45-90 minutes for a full walk around the alcoves and bridges; add
-      20-30 minutes if you want to rent a rowboat on the canal.
+    a: Plan on 45-90 minutes for a full walk around the alcoves and bridges; add 20-30 minutes if you want to rent a rowboat on the canal.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      María Luisa Park surrounds the plaza with fountains and gardens, the
-      Museum of Arts and Traditions and Archaeological Museum sit a short walk
-      away in Plaza de América, and the Santa Cruz tapas district is an easy
-      walk back toward the center.
+    a: María Luisa Park surrounds the plaza with fountains and gardens, the Museum of Arts and Traditions is a short walk away in Plaza de América, and the Santa Cruz tapas district is an easy walk back toward the center. The Archaeological Museum, also in Plaza de América, has been closed since 2020 and has no reopening date.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -107,7 +92,9 @@ Midday in summer also means real heat with almost no shade over the water, so an
 
 ## Nearby
 
-María Luisa Park spreads out behind the plaza, worth a wander for its tiled fountains, doves, and the horse-drawn carriages that loop through it. Two other 1929 Exposition buildings, the Museum of Arts and Traditions and the Archaeological Museum, sit a short walk away in Plaza de América. From the plaza it's an easy walk back into Santa Cruz, the old Jewish quarter, for tapas afterward.
+María Luisa Park spreads out behind the plaza, worth a wander for its tiled fountains, doves, and the horse-drawn carriages that loop through it. The Museum of Arts and Traditions, in another 1929 Exposition building, is a short walk away in Plaza de América and opens Tuesday to Sunday from 9am.
+
+The Archaeological Museum on the same square has been closed since 2020 and has no reopening date, so you can only see it from outside. From Plaza de España it's an easy walk back into Santa Cruz, the old Jewish quarter, for tapas afterward.
 
 ## How to visit like a local
 

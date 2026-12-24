@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-muse-concert-madrid
-srcHash: '13fbafb82982'
+srcHash: '77be93741b36'
 title: 'Concierto de Muse en Madrid: fechas, entradas y recinto'
 description: Las fechas del concierto de Muse en Madrid son el 19 y el 20 de enero de 2027, en el Movistar Arena del distrito de Salamanca. Son dos noches de la gira ampliada The Wow! Signal Europa Tour.
 quickAnswer: Las fechas del concierto de Muse en Madrid son el 19 y el 20 de enero de 2027. El escenario es el Movistar Arena, en el distrito de Salamanca, y las dos noches forman parte de la gira ampliada The Wow! Signal Europa Tour. En esmadrid.com figuran las fechas, la información del recinto y los enlaces para comprar entradas. La mayoría del público llega en metro hasta Goya (líneas 2 y 4) o hasta O'Donnell (línea 6). Desde cualquiera de las dos estaciones, el pabellón queda a un breve paseo.
@@ -82,6 +82,8 @@ Unas cuantas palabras en español resultan útiles:
 
 El enero madrileño es seco, luminoso y frío. Las noches despejadas rozan a menudo los cero grados, y es entonces cuando la espera en la calle empieza a hacerse larga. Los asistentes suelen vestirse por capas que puedan llevar en la mano dentro, porque un pabellón lleno acaba caldeándose.
 
-La zona ofrece de sobra para ocupar la tarde previa al concierto. A un corto paseo hacia el oeste por la calle de O'Donnell o la de Alcalá empieza el Parque del Retiro, donde se encuentran el Palacio de Cristal y el estanque de las barcas. Más al este, también por Alcalá, la plaza de toros de Las Ventas merece una visita aunque solo sea por su fachada neomudéjar de ladrillo.
+La zona ofrece de sobra para ocupar la tarde previa al concierto. A un corto paseo hacia el oeste por la calle de O'Donnell o la de Alcalá empieza el Parque del Retiro, donde está el estanque de las barcas. El Palacio de Cristal, en el mismo parque, está cerrado por restauración.
+
+Más al este, también por Alcalá, la plaza de toros de Las Ventas merece una visita aunque solo sea por su fachada neomudéjar de ladrillo.
 
 La calle de Serrano y su entorno forman el principal eje comercial del barrio de Salamanca. En la cuadrícula de calles que se extiende entre Goya y Velázquez abundan los bares, cafeterías y restaurantes con ambiente hasta bien pasada la medianoche. Tras un concierto de Muse, buena parte del público termina la noche allí.

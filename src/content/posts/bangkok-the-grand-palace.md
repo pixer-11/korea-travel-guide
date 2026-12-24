@@ -97,6 +97,6 @@ Arrive right at opening, generally 8:30am, to beat both the midday heat and the 
 
 ## Nearby & practical tips
 
-Dress code is strictly enforced: shoulders, knees, and midriffs must be covered, and shoes should be closed-toe or at least secure sandals (flip-flops can draw scrutiny. If you show up underdressed, staff near the entrance loan sarongs and shirts, usually against a small deposit, but the queue for this eats into your visit time. Ignore anyone outside the walls claiming the palace is "closed for a Buddhist holiday" and offering to take you elsewhere by tuk-tuk) this is a long-running scam.
+Dress code is strictly enforced: shoulders, knees, and midriffs must be covered, and shoes should be closed-toe or at least secure sandals. Flip-flops can draw scrutiny. If you show up underdressed, staff near the entrance loan sarongs and shirts, usually against a small deposit, but the queue for this eats into your visit time. Ignore anyone outside the walls claiming the palace is "closed for a Buddhist holiday" and offering to take you elsewhere by tuk-tuk. This is a long-running scam.
 
 Once inside, combine your visit with two short walks nearby: Wat Pho (Temple of the Reclining Buddha) is about 10 minutes on foot to the south, and Wat Arun (Temple of Dawn) is a quick cross-river ferry ride from Tha Tien Pier, making a natural three-temple loop for one morning or afternoon.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-puerta-de-alcala
-srcHash: 'ea0d60112060'
+srcHash: '9f92cacc1341'
 title: 马德里阿尔卡拉门（Puerta de Alcalá）旅行指南（4.7★）
 description: 阿尔卡拉门是一座新古典主义凯旋门，矗立在马德里丽池区独立广场（Plaza de la Independencia）环岛中央，紧邻丽池公园正门。评分4.7★（63,841条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 阿尔卡拉门是一座新古典主义凯旋门，矗立在马德里丽池区独立广场环岛中央，紧挨着丽池公园（Parque del Buen Retiro）正门。这里全天开放，无需门票。想避开人潮拍照，工作日请在早上7点至9点前往，周末则在早上7点至10点；周末13点至23点人最多，最好避开。
@@ -66,6 +66,6 @@ faq:
 
 ## 接下来去哪儿走走
 
-这座城门恰好是连接几个街区的枢纽。穿过广场，经**独立门（Puerta de la Independencia）**便进入**丽池公园（Parque del Buen Retiro）**，可以先去大池塘（Estanque Grande）划船，再往前走就是水晶宫。
+这座城门恰好是连接几个街区的枢纽。穿过广场，经**独立门（Puerta de la Independencia）**便进入**丽池公园（Parque del Buen Retiro）**，可以先去大池塘（Estanque Grande）划船，再去贝拉斯克斯宫（Palacio de Velázquez）看免费展览。附近的水晶宫正在闭馆修复，工程预计2027年结束。
 
 往西下坡，**西贝莱斯广场**（Plaza de Cibeles）和广场上的喷泉就在马德里市政厅所在的西贝莱斯宫前。再往前，普拉多大道（Paseo del Prado）经过普拉多博物馆。往北，**塞拉诺街**（Calle de Serrano）从广场起步，一路通往萨拉曼卡区的购物街。

@@ -37,6 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 Red dust, sandstone and still water. Those are the three surfaces that define a run through Angkor. The park's dirt tracks are packed laterite, the colour of rust, and they cut through forest and rice paddies. Wide moats sit around twelfth-century temple walls.
@@ -110,6 +111,8 @@ For recovery, Siem Reap is easy. Foot and body massage shops line the central st
 
 Siem Reap is served by its international airport, with flights from regional hubs including Bangkok, Singapore and Kuala Lumpur. Many international runners connect through one of those cities.
 
-Overland, buses link Siem Reap with Phnom Penh, the capital, and with the Thai border at Poipet. The road from Phnom Penh takes most of a day, so racers coming that way usually build in an extra night.
+Overland, buses link Siem Reap with Phnom Penh, the capital. The road from Phnom Penh takes most of a day, so racers coming that way usually build in an extra night.
+
+The land border with Thailand, including the crossing at Poipet, has been closed to travellers since 2025 and was still closed in December 2026. Runners coming from Bangkok need to fly.
 
 Inside town, tuk-tuks are the default transport. Ride-hailing apps also operate in Siem Reap and remove the haggling, which helps when you are tired and carrying a race bag.

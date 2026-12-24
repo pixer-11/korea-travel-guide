@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: las-vegas-las-vegas-strip
-srcHash: 'cfd2cbc56f92'
+srcHash: '3fa2ed34e981'
 title: 拉斯维加斯大道：旅行指南
-description: 拉斯维加斯大道（Las Vegas Strip）是拉斯维加斯大道南段（Las Vegas Boulevard South）中长4.2英里的一段，位于曼德勒海湾（Mandalay Bay）与撒哈拉/云霄塔（Sahara/Stratosphere）区域之间，汇集了这座城市最大的赌场度假村、演出，以及百乐宫喷泉（Bellagio Fountains）、随季节更换花艺布景的百乐宫温室花园（Bellagio Conservatory）等免费景点。
-quickAnswer: 拉斯维加斯大道（Las Vegas Strip）是拉斯维加斯大道南段（Las Vegas Boulevard South）中长4.2英里的一段，位于曼德勒海湾（Mandalay Bay）与撒哈拉/云霄塔（Sahara/Stratosphere）区域之间，汇集了这座城市最大的赌场度假村、演出，以及百乐宫喷泉（Bellagio Fountains）、随季节更换花艺布景的百乐宫温室花园（Bellagio Conservatory）等免费景点。建议分段步行，而不是从头走到尾，长距离移动可以搭乘单轨列车或网约车，并尽量安排在傍晚出行，此时灯光和人潮都达到高峰。安排两到四天时间，就足以游览主要度假村、看一场演出，再体验几个免费景点，不必太赶。
+description: 拉斯维加斯大道（Las Vegas Strip）是拉斯维加斯大道南段（Las Vegas Boulevard South）中长4.2英里的一段，位于曼德勒海湾（Mandalay Bay）与撒哈拉/云霄塔（Sahara/STRAT）区域之间，汇集了这座城市最大的赌场度假村、演出，以及百乐宫喷泉（Bellagio Fountains）、随季节更换花艺布景的百乐宫温室花园（Bellagio Conservatory）等免费景点。
+quickAnswer: 拉斯维加斯大道（Las Vegas Strip）是拉斯维加斯大道南段（Las Vegas Boulevard South）中长4.2英里的一段，位于曼德勒海湾（Mandalay Bay）与撒哈拉/云霄塔（Sahara/STRAT）区域之间，汇集了这座城市最大的赌场度假村、演出，以及百乐宫喷泉（Bellagio Fountains）、随季节更换花艺布景的百乐宫温室花园（Bellagio Conservatory）等免费景点。建议分段步行，而不是从头走到尾，长距离移动可以搭乘单轨列车或网约车，并尽量安排在傍晚出行，此时灯光和人潮都达到高峰。安排两到四天时间，就足以游览主要度假村、看一场演出，再体验几个免费景点，不必太赶。
 faq:
   - q: 在拉斯维加斯大道应该安排多长时间？
     a: 首次到访建议至少安排2-3天：一个晚上游览中心区域（百乐宫、凯撒宫、威尼斯人、巴黎），另一个晚上游览南端或北端，再留出时间看一场演出或体验类似高滚轮观景摩天轮（High Roller）或赌场泳池这样的景点。
@@ -26,7 +26,7 @@ faq:
 
 拉斯维加斯大道南段（Las Vegas Boulevard South）是大道的正式名称，也是整片区域的主轴线。若乘飞机抵达，麦卡伦/哈里·里德国际机场（McCarran/Harry Reid International Airport，LAS）距离曼德勒海湾（Mandalay Bay）附近的南端约10-15分钟车程或网约车车程。在大道内部，拉斯维加斯单轨列车（Las Vegas Monorail）沿大道东侧后方运行，连接米高梅大酒店（MGM Grand）、巴利/马蹄铁（Bally's/Horseshoe）、火烈鸟（Flamingo）、哈拉斯（Harrah's）以及拉斯维加斯会展中心（Las Vegas Convention Center）等地——在夏季酷热天气下，是省去长距离步行的好选择。
 
-免费的百乐宫-城市中心（Bellagio-CityCenter）观光电车则连接百乐宫（Bellagio）、水晶（Crystals）与阿丽雅（Aria）。赌场地图上看似很近的距离，实际走起来往往更远：即便两处度假村在地图上看似"近在咫尺"，实际步行也可能需要20-30分钟，因此规划行程时要留出充足时间，长距离移动不妨考虑网约车或双层观光巴士"Deuce"，尤其是前往云霄塔（Stratosphere）/撒哈拉（SAHARA）一端时。
+免费的百乐宫-城市中心（Bellagio-CityCenter）观光电车则连接百乐宫（Bellagio）、水晶（Crystals）与阿丽雅（Aria）。赌场地图上看似很近的距离，实际走起来往往更远：即便两处度假村在地图上看似"近在咫尺"，实际步行也可能需要20-30分钟，因此规划行程时要留出充足时间，长距离移动不妨考虑网约车或双层观光巴士"Deuce"，尤其是前往云霄塔（The STRAT）/撒哈拉（Sahara）一端时。
 
 ## 看什么、玩什么
 
@@ -34,7 +34,7 @@ faq:
 
 - **南端**：曼德勒海湾（Mandalay Bay）、卢克索（Luxor）的金字塔和狮身人面像、神秘城堡（Excalibur），以及拥有过山车和自由女神像复制品的纽约纽约（New York-New York）彼此相邻，可以串联成一条步行路线。
 - **中段**：这是最密集的一段——百乐宫（Bellagio）的喷泉表演（配合音乐编排，傍晚时每15-30分钟上演一次）、凯撒宫（Caesars Palace）、威尼斯人（The Venetian）的室内运河与贡多拉游船，以及巴黎拉斯维加斯（Paris Las Vegas）的半比例埃菲尔铁塔（设有观景台）。百乐宫南边紧邻大都会（Cosmopolitan）和以阿丽雅（Aria）为中心的城市中心（CityCenter）综合体。海市蜃楼酒店（The Mirage）连同火山表演已于2024年7月停业，原址正在兴建拉斯维加斯硬石酒店（Hard Rock Las Vegas），计划2027年底开业。
-- **北端**：越往撒哈拉（Sahara）和云霄塔（Stratosphere Tower）方向，大道逐渐变得稀疏，云霄塔上设有观景台和高空刺激游乐设施。
+- **北端**：越往撒哈拉（Sahara）和云霄塔（The STRAT）方向走，沿途的度假村就越稀疏。云霄塔上设有观景台和高空刺激游乐设施。
 
 说到美食，度假村本身就是目的地：大部分都设有美食广场或名厨餐厅（戈登·拉姆齐/Gordon Ramsay、朱利安·塞拉诺/Julian Serrano、盖伊·菲耶里/Guy Fieri都是多年来与各处物业挂钩的知名名字），而尽管价格已水涨船高，自助餐依然是大道的一大传统。至于演出，从太阳马戏团（Cirque du Soleil）的常驻演出，到凯撒宫斗兽场（The Colosseum at Caesars Palace）等场馆的驻场明星演唱会，应有尽有。
 

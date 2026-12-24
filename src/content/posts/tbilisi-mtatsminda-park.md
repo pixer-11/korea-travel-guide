@@ -42,18 +42,19 @@ tags:
   - "Mtatsminda Park"
 quickAnswer: "Mtatsminda Park in Tbilisi sits on the summit of Mount Mtatsminda, above the Sololaki and Old Tbilisi districts, and the classic way up is the funicular from Daniel Chonkadze Street. At the moment the park is open 11:30am–11pm every day of this week. Hours shift through the year, so check the official site before you go, and plan on 2–3 hours for the ride up, the rides and the view."
 faq:
-  - q: "How do I get to Mtatsminda Park?"
-    a: "Take the funicular from the lower station at the top of Daniel Chonkadze Street in Sololaki, a short walk or taxi from Liberty Square. You can also take a Bolt taxi straight up the hill road to the park."
-  - q: "What are the opening hours?"
-    a: "At the moment the park is listed as open 11:30am–11pm every day. Hours change through the year, so check the official site for this month's schedule and the last funicular down."
-  - q: "Is it worth going at night?"
-    a: "Yes. Evening is when the lit-up Old Town, Narikala Fortress and the bridges look best from the summit. Bring a layer, as the hilltop is usually cooler and windier than the city below."
-  - q: "How long should I spend there?"
-    a: "Allow 2–3 hours for the funicular, a few rides, a meal and the view. An hour is enough if you just want the ride up, the Pantheon stop and the panorama."
-  - q: "What is nearby?"
-    a: "The Mtatsminda Pantheon at the funicular's middle station, the Sololaki district at the bottom, Rustaveli Avenue, and Narikala Fortress across the old town by cable car."
+  - q: How do I get to Mtatsminda Park?
+    a: Take the funicular from the lower station at the top of Daniel Chonkadze Street in Sololaki, a short walk or taxi from Liberty Square. You can also take a Bolt taxi straight up the hill road to the park.
+  - q: What are the opening hours?
+    a: At the moment the park is listed as open 11:30am–11pm every day. Hours change through the year, so check the official site for this month's schedule and the last funicular down.
+  - q: Is it worth going at night?
+    a: Yes. Evening is when the lit-up Old Town, Narikala Fortress and the bridges look best from the summit. Bring a layer, as the hilltop is usually cooler and windier than the city below.
+  - q: How long should I spend there?
+    a: Allow 2–3 hours for the funicular, a few rides, a meal and the view. An hour is enough if you just want the ride up, the Pantheon stop and the panorama.
+  - q: What is nearby?
+    a: The Mtatsminda Pantheon at the funicular's middle station, the Sololaki district at the bottom, Rustaveli Avenue, and the ridge with the Mother of Georgia statue across the old town by cable car. Narikala Fortress, on the same ridge, is closed for restoration.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 The city's TV tower is the landmark here. Its red-and-white lattice stands over Tbilisi from almost every street in the old town, and the amusement park spreads out along the ridge just below it. Opened in the 1930s, Mtatsminda Park is part fairground and part viewing platform. The whole valley of the Mtkvari River lies below you.
@@ -103,6 +104,6 @@ Mtatsminda fits neatly into a day in central Tbilisi. Before or after, consider:
 
 - **Sololaki's streets** around the lower station, with their carved wooden balconies and painted entrance halls
 - **Rustaveli Avenue**, a short walk away, for the Georgian National Museum and the Opera
-- **Narikala Fortress**, reached by the cable car from Rike Park, for a second hilltop view facing back toward Mtatsminda
+- **The Narikala ridge**, reached by the cable car from Rike Park, for a second hilltop view facing back toward Mtatsminda and a walk to the Mother of Georgia statue. The fortress is closed for restoration, with no reopening date announced as of December 2026
 
 Allow 2–3 hours on the hill if you ride a few attractions and eat. Allow an hour or so if you simply want the funicular, the Pantheon and the view.

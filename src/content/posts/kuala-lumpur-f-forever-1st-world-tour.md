@@ -65,4 +65,4 @@ Bukit Jalil itself is mostly residential and sporting-complex land, so touring f
 
 ## How to visit like a local
 
-Malaysian concertgoers tend to arrive early and treat the pre-show hours as part of the event (grabbing food at nearby malls, taking photos with tour banners, and queuing for official merchandise well before doors open. Payment inside the arena and at most KL malls is overwhelmingly cashless) cards and e-wallets (Touch 'n Go, GrabPay) are standard, though it's still common to carry a little cash for street-food stalls near Bukit Jalil.
+Malaysian concertgoers tend to arrive early and treat the pre-show hours as part of the event: grabbing food at nearby malls, taking photos with tour banners, and queuing for official merchandise well before doors open. Payment inside the arena and at most KL malls is overwhelmingly cashless. Cards and e-wallets (Touch 'n Go, GrabPay) are standard, though it's still common to carry a little cash for street-food stalls near Bukit Jalil.

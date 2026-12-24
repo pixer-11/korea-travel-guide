@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-jolin-tsai-pleasure-world-tour-taipei
-srcHash: '021ae2e91205'
+srcHash: '87b9054dbcfd'
 title: 'Jolin Tsai en Taipéi con la gira mundial PLEASURE: fechas, entradas y recinto'
 description: La gira mundial PLEASURE de Jolin Tsai llega a Taipéi del 22 al 31 de enero de 2027. Son seis conciertos en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi, y las entradas de 2027 corresponden a las seis fechas.
 quickAnswer: La gira mundial PLEASURE de Jolin Tsai tiene en Taipéi seis conciertos, del 22 al 31 de enero de 2027, y las entradas de 2027 corresponden a las seis fechas. Todos son en el Domo de Taipéi (Taipei Dome), en el distrito de Xinyi. La parada de metro más próxima es la estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall), en la línea azul del MRT. Desde su salida 5, el estadio queda a pocos minutos a pie.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Dónde suelen alojarse los fans que vienen de fuera?
     a: Tanto el distrito de Xinyi como la zona de Zhongxiao Dunhua quedan a poca distancia a pie del Domo. Quienes siguen viaje en tren de alta velocidad tienden a alojarse cerca de la estación central de Taipéi, comunicada directamente con el Domo por la línea azul.
   - q: ¿Qué se puede hacer cerca del Domo de Taipéi antes de un concierto?
-    a: Justo al lado está el Parque Cultural y Creativo de Songshan. A un corto paseo hacia el sur se encuentra el Salón Conmemorativo de Sun Yat-sen, y las callejuelas gastronómicas de Zhongxiao Dunhua quedan muy cerca. El Taipei 101 está a unos 20 minutos a pie.
+    a: Justo al lado está el Parque Cultural y Creativo de Songshan. A un corto paseo hacia el sur se encuentra el parque del Salón Conmemorativo de Sun Yat-sen (el edificio está cerrado por reforma), y las callejuelas gastronómicas de Zhongxiao Dunhua quedan muy cerca. El Taipei 101 está a unos 20 minutos a pie.
 ---
 
 ## Seis noches en su ciudad natal
@@ -48,7 +48,7 @@ Tras el bis, la estación Salón Conmemorativo de Sun Yat-sen se llena y el pers
 En torno al Domo hay muchos lugares donde pasar las horas previas y posteriores al concierto:
 
 - **Parque Cultural y Creativo de Songshan (Songshan Cultural and Creative Park):** se encuentra justo al lado, en una antigua fábrica de tabaco de la época japonesa, y reúne tiendas de diseño, exposiciones y un patio junto a un estanque.
-- **Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall):** queda a un corto paseo hacia el sur, y en sus amplias explanadas se reúnen los fans.
+- **Parque del Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall):** queda a un corto paseo hacia el sur. El edificio está cerrado por reforma desde febrero de 2024, pero el parque que lo rodea sigue abierto.
 - **Callejuelas de Zhongxiao Dunhua:** las calles que salen de la avenida Dunhua Sur (Dunhua South Road) están repletas de locales de fideos, cafeterías y establecimientos de postres que cierran tarde.
 - **Taipei 101 y los centros comerciales de Xinyi:** están a unos 20 minutos a pie en dirección sureste.
 

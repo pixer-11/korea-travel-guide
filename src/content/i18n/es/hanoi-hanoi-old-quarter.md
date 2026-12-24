@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-hanoi-old-quarter
-srcHash: '1de00866b90c'
+srcHash: '0e67e4c9b72d'
 title: 'Casco Antiguo de Hanói: Guía de viaje'
 description: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem. Ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana.
 quickAnswer: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem. Ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana. Aloja tu base cerca de Hang Bac o Ma May, reserva desde medio día hasta una noche completa, y ve entre viernes y domingo por la noche para vivir el mercado peatonal en pleno apogeo.

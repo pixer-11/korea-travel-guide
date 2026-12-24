@@ -73,6 +73,7 @@ faq:
     a: "Yes. It's a city park with open space, and it's much easier for young children than the steep cobbled lanes of the Old Town. Weekend afternoons and evenings get crowded with families, so mornings are calmer."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A park below the traffic
@@ -126,4 +127,4 @@ A good half-day loop: go down Rustaveli Avenue in the morning, cut up Kostava to
 
 Families travelling with young children will get the most out of it. The park gives them space to run that the Old Town's steep cobbled lanes don't. Runners staying in the Vake or Saburtalo direction can fit an early loop in during the quiet morning window.
 
-If you only have a day in Tbilisi, put the Old Town, Narikala Fortress and the sulphur baths first. On a longer stay, Vere Park is where you see the residential side of the city outdoors, away from the tour routes.
+If you only have a day in Tbilisi, put the Old Town, the sulphur baths and the cable car up to the Narikala ridge first. The fortress there is closed for restoration (December 2026). On a longer stay, Vere Park is where you see the residential side of the city outdoors, away from the tour routes.

@@ -1,6 +1,6 @@
 ---
 title: 'Preah Vihear Temple: Poipet Travel Guide (4.6★)'
-description: Preah Vihear Temple sits on a cliff edge in the Dangrek Mountains, roughly a full day's drive from Poipet in northwestern Cambodia, and is open daily from 8:30am to 4:30pm. 4.6★ (1,661 reviews). What visitors say, hours, and tips.
+description: Preah Vihear Temple, on a cliff at the Thai border in northern Cambodia, has been closed to visitors since the fighting of 2025. There is no reopening date, and the border zone is not safe to travel in. 4.6★ (1,661 reviews). What changed, and which temples to see instead.
 country: Cambodia
 region: Poipet
 category: attraction
@@ -18,117 +18,89 @@ gallery: []
 place:
   id: ChIJe_zOlBJIETERcEWi89oquyY
   name: Preah Vihear Temple
-  address: '9MRJ+746 On top of Preah Vihear mountain Dangrek mountain range, Cambodia'
+  address: 9MRJ+746 On top of Preah Vihear mountain Dangrek mountain range, Cambodia
   rating: 4.6
   userRatingsTotal: 1661
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2790871513964889456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2790871513964889456&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 14.390494299999999
   lng: 104.6801886
-  openingHours:
-    - 'Monday: 8:30 AM – 4:30 PM'
-    - 'Tuesday: 8:30 AM – 4:30 PM'
-    - 'Wednesday: 8:30 AM – 4:30 PM'
-    - 'Thursday: 8:30 AM – 4:30 PM'
-    - 'Friday: 8:30 AM – 4:30 PM'
-    - 'Saturday: 8:30 AM – 4:30 PM'
-    - 'Sunday: 8:30 AM – 4:30 PM'
+  hoursOmitted: closed to visitors since 2025 (border fighting)
 tags:
   - poipet
   - historic site
-quickAnswer: >-
-  Preah Vihear Temple sits on a cliff edge in the Dangrek Mountains, roughly a
-  full day's drive from Poipet in northwestern Cambodia, and is open daily from
-  8:30am to 4:30pm. It's not a quick stop: budget a full day trip or an
-  overnight near the base to make the journey worthwhile. Go in the dry season
-  (November to April) when the mountain access road is passable and the views
-  over the Cambodian plain aren't lost in monsoon haze.
+quickAnswer: 'Preah Vihear Temple is closed to visitors. Fighting between Cambodia and Thailand in July and December 2025 left it badly damaged, with unexploded munitions still to be cleared, and as of December 2026 there is no reopening date. Stay away from the border: the US, Canada, Australia and South Korea warn against travel within 50 km of it, Japan within 30 km and the UK within 20 km. For a Khmer temple trip, go from Siem Reap to Koh Ker or Beng Mealea, which are open and lie outside that zone.'
 faq:
-  - q: How do you get to Preah Vihear Temple from Poipet?
-    a: >-
-      It's a full day's drive east across Cambodia, typically routed through
-      Siem Reap or Anlong Veng, then north to Sra Em town at the base of the
-      mountain before a final transfer up the escarpment.
-  - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 8:30am to 4:30pm. Arrive as early as
-      possible to beat the afternoon heat on the exposed causeway.
+  - q: Can you visit Preah Vihear Temple now?
+    a: No. The temple has been closed to visitors since fighting broke out on the border on July 24, 2025, and it was hit again that December. The walls are unstable and unexploded munitions remain in the area.
+  - q: When will Preah Vihear reopen?
+    a: No date has been announced as of December 2026. The explosives have to be cleared before the walls can be stabilized and the fallen stones collected. Cambodian officials count 562 damaged places on the temple.
   - q: Is Preah Vihear accessible from Thailand?
-    a: >-
-      No. Due to the ongoing border arrangement, access is exclusively from the
-      Cambodian side. Check current conditions before traveling, as the site has
-      periodically closed during border tensions.
-  - q: How long does a visit take?
-    a: >-
-      Plan for at least half a day once you reach the base near Sra Em,
-      factoring in the truck transfer up the mountain, walking the roughly
-      800-meter causeway, and the descent.
-  - q: When is the best time to visit?
-    a: >-
-      The dry season, November through April, offers the clearest views and a
-      passable access road. The rainy season can make the mountain road
-      difficult and often obscures the cliff-edge views.
+    a: No. The temple, known in Thailand as Khao Phra Wihan, is closed, and so is every land crossing between the two countries. On December 12, 2026, Thailand's prime minister said the checkpoints would not reopen yet.
+  - q: Is it safe to travel near the temple or the Thai border?
+    a: No. The US, Canada and Australia say not to travel within 50 km of Cambodia's border with Thailand, and South Korea tells its citizens to cancel or postpone trips there. Japan says not to travel within 30 km, and the UK advises against all but essential travel within 20 km. A ceasefire was signed on December 27, 2025, but the situation is still tense. Poipet lies on the border too, inside all of these zones.
+  - q: Which Khmer temples can I visit instead?
+    a: Koh Ker and Beng Mealea, both reached by road from Siem Reap. Koh Ker, about 120 km to the northeast, is a 10th-century capital with a stepped pyramid about 36 meters high. Beng Mealea, 77 km away, is a large temple in the style of Angkor Wat, most of it in ruins.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2026-12-24'
 ---
 
-Preah Vihear doesn't sit near anything. That's the point. This 11th-century Hindu temple to Shiva was built along a natural ridge of the Dangrek Mountains, right on the border with Thailand, and the whole complex climbs nearly 800 meters up the escarpment before ending at a sanctuary that looks straight down a sheer cliff onto the Cambodian lowlands.
+Preah Vihear Temple is closed to visitors, and the border zone around it is not a place to travel. Fighting between Cambodia and Thailand in July and December 2025 damaged the temple in hundreds of places. As of December 2026 there is no reopening date.
 
-Poipet, where this guide is anchored, is actually a long way from the temple itself, sitting at the Thai border far to the west. There's no shortcut here: reaching Preah Vihear from Poipet means a full day's drive east across Cambodia, usually routed through Siem Reap or Anlong Veng, before turning north to the mountain.
+It is still one of the great works of Khmer building: an 11th-century temple to Shiva that climbs a ridge of the Dangrek Mountains and ends above a cliff more than 500 meters high. Two other Khmer sites, Koh Ker and Beng Mealea, are open and can be reached from Siem Reap.
 
-## Getting up the mountain
+## Stay out of the border zone
 
-The temple itself sits at the top of a long, narrow spine of rock, and there is no way to see it without climbing that spine.
+The US, Canada and Australia say not to travel within 50 km of Cambodia's border with Thailand. South Korea keeps the same strip under a level 3 alert, which tells people to cancel or postpone. Japan has a level 3 warning, do not travel, for the first 30 km and advises against non-essential trips up to 50 km. The UK advises against all but essential travel within 20 km.
 
-Visitors typically drive to a base area near Sra Em town, then transfer to local motodops or pickup trucks for the final steep ascent, since the road up is not always suitable for standard rental cars. It's a slow, winding climb with switchbacks cut into the cliff face.
+The temple stands right on that border. So does the town of Poipet, far to the west.
 
-Give yourself at least half a day once you're at the base: between the transfer, the walk through the complex, and the drive back down, this isn't a stop you can rush.
+Every land crossing between the two countries is closed to travelers, Poipet included. On December 12, 2026, Thailand's prime minister said the checkpoints would not reopen yet. Nonstop flights link Bangkok and Siem Reap every day.
 
-## Walking the causeway of the gods
+Landmines and unexploded munitions are a danger of their own in rural Cambodia. The UK advice is to keep to main routes, around temple complexes too, and never to pick up metal objects.
 
-Unlike temples built on a single flat plan, Preah Vihear unfolds along an axis nearly 800 meters long, rising through a sequence of gopuras (gateway towers) and courtyards.
+## What the fighting did to the temple
 
-You enter at the lowest point and climb steadily north to south, passing through five main gopura structures before reaching the central sanctuary at the summit.
+The first round began on July 24, 2025, and the temple has been shut ever since. It was hit in 142 places that time, and a second round in December added 420 more. The two countries signed a ceasefire on December 27, 2025, but the situation is still tense.
 
-- **Naga staircase**: the entrance stairway flanked by seven-headed serpent balustrades, a hallmark of Khmer temple design
-- **Gopura III and IV**: carry some of the best-preserved lintel carvings, including scenes from Hindu mythology like the Churning of the Sea of Milk
-- **Central sanctuary**: the final courtyard, perched directly on the cliff edge with views over the Cambodian plain hundreds of meters below
+In January 2026 Cambodia's culture ministry reported damage to all five gopuras, the gateway towers along the ridge. Three of them were damaged almost beyond recognition. The northern staircase, which had been restored with American funding, was badly hit too.
 
-The carvings here rank among the finest surviving Angkorian-era stone work, partly because the site's remoteness spared it from the heavier tourist wear seen at Angkor.
+## Why there is no reopening date
 
-## The border question nobody skips
+Clearing explosives comes first. In July 2026 the area was still contaminated with unexploded ordnance and cluster munitions. After that, teams have to stabilize the walls, collect the scattered blocks and sculptures, record the temple in 3D and restore its ancient water system.
 
-This is the detail every visitor needs to know before showing up. Preah Vihear sits directly on the Cambodia-Thailand border, and the temple has been the subject of an international boundary dispute for decades, including a 1962 World Court ruling and a further 2013 clarification that confirmed Cambodian sovereignty over the site.
+Nobody has announced when visitors may return. If a map listing still shows daily opening hours, do not rely on it.
 
-Access is exclusively from the Cambodian side; there is no functioning crossing from Thailand into the temple grounds for tourists. Border tensions have periodically closed the site altogether in past years, so confirming current access conditions before you set out isn't optional, it's essential.
+## A temple that climbs a ridge
 
-Check with a local tour operator or the Cambodian ministry of tourism for the latest status, especially if you're planning a trip with a tight schedule.
+Most Khmer temples face east and are laid out around a center. Preah Vihear runs from north to south, along an axis about 800 meters long, with courtyards, staircases and halls leading through five gopuras to a sanctuary at the edge of the cliff. This is what visitors met on the way up before 2025:
 
-## Reading the cliff-edge view
+- **Stairway and nagas**: 163 steps from the northern end, and balustrades in the shape of seven-headed serpents, a hallmark of Khmer temple design
+- **Gopura IV**: a southern pediment carved with the Churning of the Sea of Milk, a scene from Hindu mythology
+- **Gopura III**: the largest of the five, with a hall on each side and a lintel showing Shiva fighting Arjuna
+- **Central sanctuary**: the last courtyard, on the edge of the cliff, with the Cambodian plain hundreds of meters below
 
-The reward for the climb is the view from the final courtyard, where the mountain simply stops and the land drops away toward the Cambodian plain.
+UNESCO put the temple on the World Heritage List in 2008 and singled out the quality of its carved stone. The carvings were among the best preserved of the Angkor period, partly because so few travelers came this far.
 
-On a clear dry-season day, you can see for many kilometers across flat farmland stretching toward Preah Vihear province and beyond. This vantage point is exactly why the site was chosen for a temple in the first place: it was meant to feel like standing at the edge of the world, a threshold between earth and the divine realm the temple was built to honor.
+## More than three centuries of building
 
-Bring water and a hat. There's little shade along the exposed causeway sections, and the sun at this elevation is intense even in cooler months.
+A first temple stood on the mountain in the early 9th century. The oldest parts that survive date from the early 10th, the time of Koh Ker. Most of the temple was built under two kings: Suryavarman I in the first half of the 11th century and Suryavarman II in the first half of the 12th.
 
-## When to time your climb
+At the last courtyard the mountain stops and the land drops away to the plain. On clear days in the dry season the view ran for many kilometers over flat farmland. People also came here to pray: until the closure, Cambodian pilgrims visited the central shrine alongside foreign travelers.
 
-The temple keeps consistent hours daily, from 8:30am to 4:30pm, which shapes how you should plan the day.
+## A dispute older than the fighting
 
-Arriving as close to opening as your travel schedule allows is the smart move here, both for cooler temperatures on the exposed stone causeway and for softer morning light on the carved lintels. By afternoon the climb back down can feel long if you've lingered at the summit past the early hours.
+Cambodia and Thailand have argued over this ridge for decades. In 1962 the International Court of Justice ruled by nine votes to three that the temple belongs to Cambodia. In November 2013 it confirmed that the promontory the temple stands on is Cambodian as well.
 
-The dry season, from November through April, is the only realistic window for most travelers. The access road up the escarpment can become difficult or impassable during the rainy months, and low season haze often erases the cliff-edge view that makes the climb worth it.
+The temple had been a front line before. Several hundred Khmer Rouge soldiers, the last large unit, surrendered here in December 1998. Troops of the two countries clashed nearby in 2008, the year of the World Heritage listing, and again in 2011.
 
-## Respecting a living sacred site
+## Khmer temples you can visit now
 
-Preah Vihear is still an active place of Buddhist and Hindu-influenced reverence, not simply a ruin, so dress and behavior matter here the way they would at any working temple in Cambodia.
+**Koh Ker** was the Khmer capital in the 10th century, under Jayavarman IV, and has been a World Heritage Site since September 2023. At its center stands Prasat Thom, a stepped pyramid of seven tiers, about 36 meters high. It lies about 120 km northeast of Siem Reap, two and a half hours by car, and some 60 km from the Thai border.
 
-- Cover shoulders and knees; this is enforced more strictly here than at some Angkor sites given the sanctuary's active religious use
-- Remove shoes before entering any roofed sanctuary chamber
-- Keep voices low near the central shrine, where local visitors often come to pray
-- Expect a mix of Cambodian pilgrims and international visitors, since this remains a well-known landmark rather than an undiscovered spot
+**Beng Mealea** is closer, 77 km from Siem Reap on an old Khmer royal road, and almost 100 km from the border. It was built in the style of Angkor Wat. Most of it is in ruins, and much of the site has been left uncleared.
 
-Because it draws steady visitor numbers and sits inside an active border zone, patience with checkpoints, permit checks, and the occasional queue for the pickup trucks at the base is part of the experience, not an inconvenience to route around.
+Both are open daily until 6:30pm. No public transport runs to Koh Ker, so hire a car with a driver in Siem Reap. Keep to the marked paths there, because mines have been cleared only around the main temples and along the road. At Beng Mealea the ticket office recommends a guide.
+
+The temples of Angkor, on the edge of Siem Reap, are about 100 km from the border.

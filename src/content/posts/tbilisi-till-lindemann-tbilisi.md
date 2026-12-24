@@ -44,10 +44,11 @@ faq:
   - q: How do people get home from the Sports Palace?
     a: Most take ride-hailing apps such as Bolt or a taxi. Prices surge right after the show, so many walk a few blocks from the arena and request a pickup from there.
   - q: How long do visitors usually stay in Tbilisi for the concert?
-    a: Two or three days is typical. That leaves time for the Old Town, the Abanotubani sulphur baths, Narikala Fortress and Rustaveli Avenue.
+    a: Two or three days is typical. That leaves time for the Old Town, the Abanotubani sulphur baths, the ridge with the Mother of Georgia statue and Rustaveli Avenue. Narikala Fortress is closed for restoration.
 aiGenerated: true
 draft: true
 heldReason: past-event
+updatedDate: '2026-12-24'
 ---
 
 ## One night in January
@@ -83,7 +84,9 @@ Cards are widely accepted in Tbilisi and the local currency is the Georgian lari
 
 ## Making a trip of it
 
-Most international fans give the concert two or three days in the city. The Old Town is the usual base. Its sulphur bathhouses in Abanotubani stay open in winter and suit a cold day well. Narikala Fortress looks down over them, and the cable car from Rike Park runs up to it.
+Most international fans give the concert two or three days in the city. The Old Town is the usual base. Its sulphur bathhouses in Abanotubani stay open in winter and suit a cold day well. Narikala Fortress looks down over them.
+
+The fortress is closed for restoration, with no reopening date announced as of December 2026, but the cable car from Rike Park still runs up to the ridge with the Mother of Georgia statue.
 
 Rustaveli Avenue is the main boulevard. It has the Opera and Ballet Theatre and the Georgian National Museum. For food in January, people go for khinkali (soup dumplings eaten by hand, holding the twisted top) and khachapuri. A glass of Georgian amber wine from the qvevri tradition goes with both.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-mizuya-chaya
-srcHash: '88bf732312f8'
+srcHash: '1ea8b94bb61e'
 title: 'Mizuya Chaya: dónde comer en Nara'
 description: Mizuya Chaya es una casa de té rústica escondida en el bosque, sobre el camino de acceso al Kasuga Taisha en el Parque de Nara, célebre por su warabimochi y por sus sencillos menús de udon o somen servidos bajo un tejado tradicional de paja.
 quickAnswer: Mizuya Chaya es una casa de té rústica escondida en el bosque, sobre el camino de acceso al Kasuga Taisha en el Parque de Nara, célebre por su warabimochi y por sus sencillos menús de udon o somen servidos bajo un tejado tradicional de paja. Se llega a pie desde el acceso principal del Kasuga Taisha; en las horas punta del mediodía puede haber una pequeña espera, así que conviene reservar entre 30 y 45 minutos para la comida o la pausa de té entre los ciervos que deambulan por el parque.

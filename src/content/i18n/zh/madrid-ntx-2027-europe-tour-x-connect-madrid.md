@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-ntx-2027-europe-tour-x-connect-madrid
-srcHash: '3dd3f93ae7ea'
+srcHash: '18fec6d51fdc'
 title: NTX 2027 Europe Tour X:CONNECT 马德里站：日期、门票与场馆
 description: NTX 2027 Europe Tour X:CONNECT 马德里站只演一场，日程为2027年1月31日（星期日），场馆为马德里的Revi Live。
 quickAnswer: NTX 2027 Europe Tour X:CONNECT 马德里站只演一场，日程为2027年1月31日（星期日），场馆为马德里的Revi Live。这支韩国男团的欧洲巡演共走访七个国家，马德里是其中一站，主办方为Victory Company。
@@ -68,7 +68,7 @@ NTX是一支韩国男团，经纪公司为Victory Company。X:CONNECT是他们�
 
 - **普拉多博物馆（Museo del Prado）：** 委拉斯开兹的《宫娥》和戈雅的"黑色绘画"系列。
 - **索菲亚王后艺术中心（Museo Reina Sofía）：** 毕加索的《格尔尼卡》。
-- **丽池公园（Parque del Retiro）：** 可以划船的湖和水晶宫（Palacio de Cristal）。
+- **丽池公园（Parque del Retiro）：** 可以划船的湖，还有免费看展的贝拉斯克斯宫（Palacio de Velázquez）。水晶宫（Palacio de Cristal）正在闭馆修复。
 - **马约尔广场（Plaza Mayor）和圣米格尔市场（Mercado de San Miguel）：** 傍晚散散步，沿途吃点小吃（tapas）。
 - **拉斯特罗跳蚤市场（El Rastro）：** 每逢周日上午在拉丁区（La Latina）开市，逛完正好赶周日晚上的演出。
 

@@ -50,7 +50,7 @@ updatedDate: '2026-09-23'
 
 ## Why go
 
-Yangmingshan is the closest thing Taipei has to a volcano in its backyard (literally. The park sits atop Taiwan's largest dormant volcanic group, and you feel it the moment you step off the bus: the air smells faintly of rotten eggs near the vents, the ground steams in patches, and the hillsides are stained yellow-white with sulfur deposits. It's a strange, slightly otherworldly landscape only 40 minutes from the skyscrapers of Xinyi District, and that contrast) dense city one moment, hissing fumaroles the next, is the whole draw.
+Yangmingshan is the closest thing Taipei has to a volcano in its backyard, literally. The park sits atop Taiwan's largest dormant volcanic group, and you feel it the moment you step off the bus: the air smells faintly of rotten eggs near the vents, the ground steams in patches, and the hillsides are stained yellow-white with sulfur deposits. It's a strange, slightly otherworldly landscape only 40 minutes from the skyscrapers of Xinyi District, and that contrast (dense city one moment, hissing fumaroles the next) is the whole draw.
 
 ## Getting there
 
@@ -66,7 +66,7 @@ Lower down, Erziping is a gentler wetland loop through marshy grassland, good fo
 
 ## When to go
 
-Spring (March–April) is the classic season for cherry blossoms and calla lilies, but it's also the single busiest stretch of the year (expect full shuttle buses and crowded platforms at Xiaoyoukeng. Autumn brings silvergrass turning the hillsides silver-gold, with noticeably thinner crowds. Winter is cool and often foggy, which actually suits the volcanic scenery) the mist drifting through sulfur steam feels appropriately eerie.
+Spring (March–April) is the classic season for cherry blossoms and calla lilies, but it's also the single busiest stretch of the year. Expect full shuttle buses and crowded platforms at Xiaoyoukeng. Autumn brings silvergrass turning the hillsides silver-gold, with noticeably thinner crowds. Winter is cool and often foggy, which actually suits the volcanic scenery. The mist drifting through sulfur steam feels appropriately eerie.
 
 Whatever the season, arrive early: this is a well-visited park, not a hidden find, and the difference between a 9am and a 1pm arrival is stark, especially at the main viewpoints.
 

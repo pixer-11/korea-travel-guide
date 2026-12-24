@@ -55,6 +55,7 @@ faq:
     a: "Weekday mornings close to the 7am opening usually come before the tour groups. Sunday mornings and major feast days are the busiest because of services."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A gold cross above the left bank
@@ -107,4 +108,6 @@ At the moment the gates close at 10pm on weekdays and 9pm at weekends, so an eve
 
 Sameba fits easily into a half-day on the left bank. Walk down to **Metekhi Church** and the equestrian statue of King Vakhtang Gorgasali, then take in the view over the river.
 
-From there, drop into **Rike Park**, cross the **Bridge of Peace**, and you're back in the Old Town. Head on to the sulphur baths of **Abanotubani** or take the cable car up to **Narikala**. Looking back from the fortress walls, you'll see the cathedral's gold cross on the hill you just came down.
+From there, drop into **Rike Park**, cross the **Bridge of Peace**, and you're back in the Old Town. Head on to the sulphur baths of **Abanotubani** or take the cable car up to the **Narikala** ridge.
+
+The fortress there is closed for restoration, with no reopening date announced as of December 2026, but you can walk along the ridge to the Mother of Georgia statue. Look back and you'll see the cathedral's gold cross on the hill you just came down.

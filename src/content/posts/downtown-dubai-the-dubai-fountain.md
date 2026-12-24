@@ -33,12 +33,12 @@ place:
 tags:
   - downtown dubai
   - hidden gem
-quickAnswer: The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa, with jets shooting up to 140 meters in time with music and colored lights. Shows run in the evening every 30 minutes, and it's free to watch from the promenade. Arrive at least 20 minutes early for a spot at the rail. This is one of Downtown Dubai's busiest attractions, so plan around the crowds rather than expect solitude.
+quickAnswer: The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa, with jets shooting up to 140 meters in time with music and colored lights. Evening shows run every 30 minutes from 6pm to 11pm, with two more in the early afternoon, and it's free to watch from the promenade. Arrive at least 20 minutes early for a spot at the rail. This is one of Downtown Dubai's busiest attractions, so plan around the crowds rather than expect solitude.
 faq:
   - q: How much does it cost to watch The Dubai Fountain?
     a: Watching from the promenade is free. Paid options exist if you want guaranteed seating, like a waterfront restaurant table or a fountain boat ride, but no ticket is needed to simply stand at the rail.
   - q: What time do the shows start?
-    a: Performances run in the evening, roughly every 30 minutes once the sun sets. There isn't a daytime show, so plan your visit for after dark.
+    a: 'Evening shows run daily from 6pm to 11pm, every 30 minutes. There are also two afternoon shows: 1pm and 1:30pm from Saturday to Thursday, 2pm and 2:30pm on Fridays. The colored lights only show after dark. The timetable can change around New Year and during Ramadan, when in past years there were no daytime shows and the evening run began after 7:30pm. Ramadan 2027 is expected to start around February 8, so check Emaar''s timetable if you come then.'
   - q: How long should I spend at the fountain?
     a: Most visitors budget 30–45 minutes — enough to watch one or two full performances and find a good vantage point beforehand.
   - q: How do I get to The Dubai Fountain by metro?
@@ -47,7 +47,7 @@ faq:
     a: Yes, it's one of the most visited attractions in Downtown Dubai. Weekday evenings are calmer than weekends, and arriving 20 minutes before showtime helps you get a decent spot at the rail.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -68,16 +68,16 @@ The main draw is the choreography itself, water arcs, spins, and shoots skyward 
 
 A few things worth knowing before you watch:
 
-- Shows typically run every 30 minutes in the evening, continuing into the night
+- Evening shows run every 30 minutes from 6pm to 11pm; the two afternoon shows are at 1pm and 1:30pm, or 2pm and 2:30pm on Fridays
 - Each performance lasts several minutes, so you can catch two or three songs if you linger
 - The best sightlines are from the lakeside promenade directly in front of Burj Khalifa, or from a table at one of the waterfront restaurants
-- A boardwalk lets you walk almost the full perimeter of the lake for different angles
+- Walk along the free promenade for different angles, or buy a ticket for the Dubai Fountain Boardwalk, a floating walkway that comes within 9 meters of the fountain
 
 Beyond the show itself, the surrounding plaza is worth a slow walk, Burj Khalifa rises directly behind the lake, and the Dubai Mall waterfall and souk entrances are steps away.
 
 ## When to go
 
-Evenings are when the fountain performs, so plan your visit for after sunset. The desert heat also makes evening the more comfortable option most of the year, especially between spring and autumn.
+Come after sunset if you can. That is when the colored lights show, and the desert heat makes evening the more comfortable option most of the year, especially between spring and autumn. If you are only at Dubai Mall in the middle of the day, you can catch one of the two afternoon shows instead.
 
 Because this is one of the most visited spots in the city, the promenade fills up fast in the thirty minutes before showtime. Weekend evenings and public holidays draw the thickest crowds, so a weekday visit gives you more breathing room at the rail.
 

@@ -42,18 +42,19 @@ tags:
   - "top attraction"
 quickAnswer: "Christchurch Botanic Gardens sit on Rolleston Avenue in Christchurch Central City, inside Hagley Park, with the Avon River curving around three sides. Entry to the grounds is free. Allow two to three hours for the rose garden, the native section and the Cuningham House glasshouse. Gates currently open at 7am, but the hours shift with the season, so check the city council's site for this month's closing time."
 faq:
-  - q: "Where is the entrance to Christchurch Botanic Gardens?"
-    a: "The main entrance is on Rolleston Avenue in Christchurch Central City, right beside Canterbury Museum. From Cathedral Square it's about a 10–15 minute walk west along Worcester Boulevard, and the heritage tram stops nearby."
-  - q: "How long should I spend at the gardens?"
-    a: "Give it two to three hours for a loop taking in the Peacock Fountain, the Central Rose Garden, Cuningham House, the native section and the riverbank. Add more time for a picnic or a punt on the Avon."
-  - q: "What are the opening hours?"
-    a: "This week the grounds open from 7am to 8:30pm, but closing times change with the seasons. The glasshouses keep shorter hours than the grounds, so check the Christchurch City Council Botanic Gardens page before you go."
-  - q: "When is the best season to visit?"
-    a: "Come in spring (September–November) for blossom and daffodils, in summer (December–February) for the roses at their peak, or in autumn (March–May) for colour along the river. In winter, the warm Cuningham House glasshouse is the main draw."
-  - q: "What else is nearby?"
-    a: "Canterbury Museum and the Arts Centre are right next to the Rolleston Avenue gates. Punts leave from the Antigua Boat Sheds on the gardens' southern edge, and the rest of Hagley Park surrounds the gardens."
+  - q: Where is the entrance to Christchurch Botanic Gardens?
+    a: The main entrance is on Rolleston Avenue in Christchurch Central City, right beside Canterbury Museum. From Cathedral Square it's about a 10–15 minute walk west along Worcester Boulevard, and the heritage tram stops nearby.
+  - q: How long should I spend at the gardens?
+    a: Give it two to three hours for a loop taking in the Peacock Fountain, the Central Rose Garden, Cuningham House, the native section and the riverbank. Add more time for a picnic or a punt on the Avon.
+  - q: What are the opening hours?
+    a: This week the grounds open from 7am to 8:30pm, but closing times change with the seasons. The glasshouses keep shorter hours than the grounds, so check the Christchurch City Council Botanic Gardens page before you go.
+  - q: When is the best season to visit?
+    a: Come in spring (September–November) for blossom and daffodils, in summer (December–February) for the roses at their peak, or in autumn (March–May) for colour along the river. In winter, the warm Cuningham House glasshouse is the main draw.
+  - q: What else is nearby?
+    a: The Arts Centre is right by the Rolleston Avenue gates. Canterbury Museum beside them is closed for redevelopment, with a free pop-up museum at 66 Gloucester Street. Punts leave from the Antigua Boat Sheds on the gardens' southern edge, and the rest of Hagley Park surrounds the gardens.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Inside the river's bend
 
@@ -111,6 +112,6 @@ Punting on the Avon leaves from the Antigua Boat Sheds on the southern edge of t
 
 ## Beyond the gates
 
-The gardens make an easy centre for a half-day on foot. Next door, Canterbury Museum and the Gothic Revival stone buildings of the Arts Centre, Te Matatiki Toi Ora, line Rolleston Avenue and Worcester Boulevard. The Christchurch Art Gallery, Te Puna o Waiwhetū, is a few blocks further east.
+The gardens make an easy centre for a half-day on foot. Next door, the Gothic Revival stone buildings of the Arts Centre, Te Matatiki Toi Ora, line Worcester Boulevard. Canterbury Museum, beside the gates, is closed for redevelopment; its free pop-up museum at 66 Gloucester Street, a few minutes' walk away, is open daily. The Christchurch Art Gallery, Te Puna o Waiwhetū, is a few blocks further east.
 
 Behind you, Hagley Park opens out into wide playing fields and tree-lined walking and cycling tracks. Mona Vale and Riccarton Bush, the city's other heritage gardens, are short drives west if one garden isn't enough.

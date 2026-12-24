@@ -91,7 +91,7 @@ faq:
       the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-24'
 ---
 
 ## A round building in a city park
@@ -142,4 +142,4 @@ Japanese museums run on hushed courtesy, and this one is no exception. People ta
 - **Photos**: photography is generally not allowed in the galleries. Look for signs that mark any exceptions, especially in special exhibitions.
 - **Pens**: if you want to sketch or take notes, use a pencil. Ink is commonly banned near the artworks.
 
-For an easy half day, pair the museum with Hiroshima Castle, about 10 minutes north through the park. Or go the other way and walk south along the river to the Peace Memorial Park and finish there.
+For an easy half day, pair the museum with Hiroshima Castle, about 10 minutes north through the park. The castle keep closed to visitors in March 2026, but the moat and grounds are open. Or go the other way and walk south along the river to the Peace Memorial Park and finish there.

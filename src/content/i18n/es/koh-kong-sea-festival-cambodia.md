@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-kong-sea-festival-cambodia
-srcHash: 'cca2e46a311e'
+srcHash: '2d6399078f7e'
 title: 'Festival del Mar (Camboya): fechas, entradas y sede (Koh Kong)'
 description: Las fechas del Festival del Mar de Camboya en su edición de 2026 son del 2 al 14 de diciembre, y la sede es Koh Kong, la provincia del suroeste que linda con Tailandia.
 quickAnswer: Las fechas del Festival del Mar de Camboya en su edición de 2026 son del 2 al 14 de diciembre, y la sede es Koh Kong, la provincia del suroeste que linda con Tailandia. Cada año el festival cambia de provincia costera, y Kep y Kampot figuran entre sus anfitrionas, de modo que esta vez le corresponde a Koh Kong. La mayoría de los visitantes aprovecha para conocer también los manglares de Peam Krasop, las islas cercanas a la costa o las estribaciones de los Cardamomos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el Festival del Mar de Camboya de 2026?
     a: Las fechas de la edición de 2026 son del 2 al 14 de diciembre, y su centro es la provincia de Koh Kong, en el extremo suroeste de Camboya, junto a la frontera tailandesa. De un año a otro, el festival va cambiando de provincia costera, y Kep y Kampot se cuentan entre sus sedes.
   - q: ¿Cómo se llega a Koh Kong para el festival?
-    a: Desde Phnom Penh y Sihanoukville salen autobuses y minibuses. Quien viene de Tailandia puede cruzar por el paso fronterizo de Cham Yeam, frente a Hat Lek, en la provincia de Trat; desde allí, la ciudad de Koh Kong queda a un corto trayecto. Para moverse por la ciudad están los remorks y los mototaxis.
+    a: Desde Phnom Penh y Sihanoukville salen autobuses y minibuses. El cercano paso fronterizo de Cham Yeam, frente a Hat Lek, en la provincia tailandesa de Trat, está cerrado a los viajeros desde 2025 y seguía cerrado en diciembre de 2026. Para moverse por la ciudad están los remorks y los mototaxis.
   - q: ¿Qué tiempo hace en Koh Kong en diciembre?
     a: Diciembre corresponde a la estación seca en Camboya. Por lo general, las lluvias ya han quedado atrás, las carreteras se recorren con más facilidad y el mar está más tranquilo para las salidas en barco. Al mediodía sigue haciendo calor y luce el sol; por eso la vida al aire libre suele animarse a última hora de la tarde y por la noche.
   - q: ¿Cuántos días conviene quedarse?
@@ -48,7 +48,7 @@ A Koh Kong se llega desde tres direcciones, y las tres son rutas muy transitadas
 
 - **Desde Phnom Penh:** los autobuses y minibuses toman la carretera hacia el suroeste y enlazan con la Carretera Nacional 48, que atraviesa las estribaciones de los Cardamomos. El viaje ocupa buena parte de una jornada.
 - **Desde Sihanoukville:** el trayecto, más corto, discurre hacia el norte por la costa y también lo cubren autobuses y minibuses.
-- **Desde Tailandia:** el paso fronterizo de Cham Yeam, frente a Hat Lek, en la provincia de Trat, queda a un corto trayecto de la ciudad. Por aquí entran muchos viajeros procedentes de Trat o de Koh Chang.
+- **Desde Tailandia:** el paso fronterizo de Cham Yeam, frente a Hat Lek, en la provincia de Trat, queda a un corto trayecto de la ciudad, pero está cerrado a los viajeros desde 2025 y seguía cerrado en diciembre de 2026. Hasta que reabra, hay que volar a Camboya y seguir por carretera.
 
 Dentro de la ciudad, los trayectos cortos se hacen en remork (el tuk-tuk camboyano) o en mototaxi. El largo puente sobre el estuario del Kah Bpow une la ciudad con la carretera que lleva a la frontera.
 

@@ -87,7 +87,7 @@ faq:
       combine both into one morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2026-12-24'
 ---
 ## A capital landmark
 
@@ -103,7 +103,9 @@ Inside, the collection runs deep, Angkorian-era stone sculpture, bronze Buddhas,
 
 ## Getting there
 
-The museum sits on the riverside edge of the old city, a five-minute walk from the Royal Palace and Silver Pagoda, so pair the visit with those. From most central hotels it is a short tuk-tuk or ride-hail trip; from the airport allow 45-60 minutes by taxi. If you are arriving overland from Poipet, the bus takes roughly 7-8 hours and many travellers break the journey in Siem Reap.
+The museum sits on the riverside edge of the old city, a five-minute walk from the Royal Palace and Silver Pagoda, so pair the visit with those. From most central hotels it is a short tuk-tuk or ride-hail trip; from the airport allow 45-60 minutes by taxi. From Siem Reap, the bus takes roughly 6 hours.
+
+If you are coming from Thailand, fly: every land crossing between the two countries, Poipet included, has been closed to travellers since 2025 and was still closed in December 2026.
 
 ## What to see inside
 

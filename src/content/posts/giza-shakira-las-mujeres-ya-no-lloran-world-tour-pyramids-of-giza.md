@@ -44,7 +44,9 @@ faq:
   - q: What else is there to see nearby?
     a: The Great Pyramid, the Sphinx and the Valley Temple of Khafre are all on the plateau. The Grand Egyptian Museum is right beside it, and Saqqara and Dahshur are a short drive south.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the same show as giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza, which carries the new date (2 April 2027) and now receives this address. Decided 2026-12-24.
 ---
 ## A stage below 4,500 years of limestone
 

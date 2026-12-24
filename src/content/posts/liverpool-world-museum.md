@@ -80,7 +80,7 @@ faq:
       road, and the Royal Albert Dock is about a 20-minute walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-24'
 ---
 
 ## A Victorian Facade on Liverpool's Museum Row
@@ -135,7 +135,9 @@ At the moment the doors open at 10am Tuesday to Sunday, and the museum is closed
 
 There's no need to travel far afterwards. The **Walker Art Gallery** is next door and is also free, with Pre-Raphaelite paintings and old masters. Between the two is the **Central Library**, where you can look into the domed Picton Reading Room, a round Victorian space lined with books.
 
-Across the road, **St George's Hall** has guided tours of its great hall and law courts. **St John's Gardens** sits behind it if you want a bench and some grass. The waterfront at the **Royal Albert Dock**, with the Merseyside Maritime Museum and Tate Liverpool, is about a 20-minute walk downhill or a short bus ride.
+Across the road, **St George's Hall** has guided tours of its great hall and law courts. **St John's Gardens** sits behind it if you want a bench and some grass.
+
+The waterfront at the **Royal Albert Dock** is about a 20-minute walk downhill or a short bus ride. Go for its brick warehouses and for the Museum of Liverpool at nearby Pier Head, which is free to enter. Two museums at the dock are closed for renovation: Tate Liverpool is due to reopen in autumn 2027, the Merseyside Maritime Museum in 2029.
 
 A sensible full day: the museum in the morning, lunch around Lime Street, the Walker in the afternoon. That's two major collections, both free, without crossing a single main road more than once.
 

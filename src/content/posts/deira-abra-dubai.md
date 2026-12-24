@@ -81,7 +81,7 @@ faq:
       board the next one loading at the dock.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 
@@ -111,7 +111,7 @@ The crossing itself takes five to ten minutes, landing you at either Al Sabkha, 
 
 The real sight here isn't a monument. It's the creek itself. Wooden dhows three and four deep line both banks, still loaded by hand with everything from air conditioners to instant noodles bound for Iran and East Africa.
 
-Looking back toward Deira you'll see the Gold Souk's low skyline and minarets; ahead, Bur Dubai's Al Fahidi district and the Dubai Museum's fort walls come into view. At night, strings of bulb lights along the dhows reflect in the water, and the call to prayer from creek-side mosques carries clean across the surface.
+Looking back toward Deira you'll see the Gold Souk's low skyline and minarets; ahead, Bur Dubai's Al Fahidi district and the walls of Al Fahidi Fort come into view. At night, strings of bulb lights along the dhows reflect in the water, and the call to prayer from creek-side mosques carries clean across the surface.
 
 Pair the ride with a walk through the Spice Souk on the Deira side beforehand, or the Textile Souk in Bur Dubai after you land. Both are a two-minute walk from their respective docks.
 

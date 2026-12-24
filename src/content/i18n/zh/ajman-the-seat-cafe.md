@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ajman-the-seat-cafe
-srcHash: '498f4d14b400'
+srcHash: '916831539e81'
 title: The Seat Cafe：阿治曼旅行指南
 description: The Seat Cafe 是阿治曼阿赫利奥（Al Heliow）地区一家低调却颇受追捧的时尚咖啡馆，873条评价中收获了4.7分的高分。
 quickAnswer: The Seat Cafe 是阿治曼阿赫利奥（Al Heliow）地区一家低调却颇受追捧的时尚咖啡馆，873条评价中收获了4.7分的高分。工作日上午或晚上8点以后前往最为理想，那时座位宽松、精品咖啡出品稳定，室内景致也很适合拍照。建议预留45到90分钟，现金或银行卡均可（阿治曼两者都很通行），逛完还可以顺路去附近的阿治曼海滨长廊（Ajman Corniche）散散步。

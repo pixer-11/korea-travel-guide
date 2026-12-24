@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-ramen-street
-srcHash: '413d0ae1d781'
+srcHash: '522da3d82538'
 title: 'Tokyo Ramen Street: dónde comer'
 description: Tokyo Ramen Street es una hilera de unas ocho reputadas tiendas de ramen en el nivel B1 del centro comercial subterráneo Ichibangai de la estación de Tokio, en Marunouchi, distrito de Chiyoda.
 quickAnswer: Tokyo Ramen Street es una hilera de unas ocho reputadas tiendas de ramen en el nivel B1 del centro comercial subterráneo Ichibangai de la estación de Tokio, en Marunouchi, distrito de Chiyoda. Hay que contar con hacer cola (entre 15 y 40 minutos en las horas punta de comida y cena), pagar en una máquina expendedora de tickets y comer en unos 20-30 minutos en total. Conviene ir justo antes de la apertura (sobre las 10:30-11:00) o a media tarde (14:00-16:00) para evitar las peores colas.

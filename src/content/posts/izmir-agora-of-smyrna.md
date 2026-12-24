@@ -65,7 +65,7 @@ You come down off the busy Anafartalar Caddesi traffic, cut through a gap betwee
 
 ## Why it's worth the detour
 
-What survives isn't a reconstruction guess (it's the actual commercial and civic heart of the city, rebuilt by Emperor Marcus Aurelius after an earthquake flattened the earlier agora in 178 AD. You walk the north portico, where rows of stone arches once fronted shops, and duck into the vaulted basement galleries that supported the upper courtyard) cool, dim brick-vaulted corridors that feel more like a cistern than a marketplace, with water channels still visible in the floor.
+What survives isn't a reconstruction guess. It's the actual commercial and civic heart of the city, rebuilt by Emperor Marcus Aurelius after an earthquake flattened the earlier agora in 178 AD. You walk the north portico, where rows of stone arches once fronted shops, and duck into the vaulted basement galleries that supported the upper courtyard: cool, dim brick-vaulted corridors that feel more like a cistern than a marketplace, with water channels still visible in the floor.
 
 Above ground, a triple-arched basilica facade is the single most photographed feature: three tall stone arches framing nothing but sky, with Roman inscriptions still legible on scattered fragments and column drums lying where they fell.
 

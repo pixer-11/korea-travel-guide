@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-christchurch-tramway-restaurant
-srcHash: '8141970c0a63'
+srcHash: '298c9257a6e9'
 title: 'Christchurch Tramway Restaurant: dónde comer (4.7★)'
 description: El Christchurch Tramway Restaurant es un tranvía histórico que ofrece cenas de alta cocina mientras recorre en circuito el centro de Christchurch. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Con una valoración de 4.7★ (177 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el Christchurch Tramway Restaurant se cena de noche a bordo de un tranvía histórico. Mientras el vehículo recorre en circuito el centro de la ciudad, se sirve un menú de alta cocina. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Actualmente funciona todas las noches de la semana, de 7:30–10:00 PM, y figura entre las opciones más caras de Christchurch. Conviene reservar con antelación, ya que todas las mesas caben en un único vagón.
@@ -66,4 +66,4 @@ Como el horario puede variar, confirme la hora de salida al hacer la reserva.
 
 Le recomendamos llegar al centro con tiempo para pasear. **New Regent Street** es ideal para tomar una copa antes de subir, y muy cerca, en Oxford Terrace, el **Riverside Market** ofrece café y algo para picar. Eso sí, no se llene demasiado: el plato fuerte de la noche es el tranvía.
 
-Los **Botanic Gardens**, el **Canterbury Museum** y el **Arts Centre** se encuentran en el recorrido del tranvía o muy cerca de él, y pueden visitarse de día. Una buena idea es subir una tarde al tranvía histórico convencional y volver luego para cenar y ver el mismo trayecto de noche. Para completar una jornada en el centro, nada mejor que un paseo en batea por el **río Avon**, cerca de los Antigua Boatsheds.
+Los **Botanic Gardens** y el **Arts Centre** se encuentran en el recorrido del tranvía o muy cerca de él, y pueden visitarse de día. También queda cerca la sede temporal del **Canterbury Museum**, en 66 Gloucester Street, gratuita y abierta a diario mientras se reforma el edificio principal. Una buena idea es subir una tarde al tranvía histórico convencional y volver luego para cenar y ver el mismo trayecto de noche. Para completar una jornada en el centro, nada mejor que un paseo en batea por el **río Avon**, cerca de los Antigua Boatsheds.

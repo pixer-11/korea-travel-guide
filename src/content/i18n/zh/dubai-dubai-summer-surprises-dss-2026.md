@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-dubai-summer-surprises-dss-2026
-srcHash: '63add569c76f'
+srcHash: 'f31acedd81c8'
 title: 2026迪拜夏日惊喜节（DSS）要点一览（迪拜）
 description: 2026迪拜夏日惊喜节的日程为2026年7月3日至8月30日，覆盖迪拜全城，内容包括各大购物中心的零售促销、抽奖和亲子娱乐活动。
 quickAnswer: 2026迪拜夏日惊喜节（Dubai Summer Surprises，简称DSS）的日程为2026年7月3日至8月30日，覆盖迪拜全城，内容包括各大购物中心的零售促销、抽奖和亲子娱乐活动。主办方是迪拜节庆与零售管理局（Dubai Festivals and Retail Establishment）。活动不设单一场地，公布的活动安排遍及各大购物中心和亲子景点，也没有统一售票的主会场。各景点的活动日期和票价都是单独设定的。

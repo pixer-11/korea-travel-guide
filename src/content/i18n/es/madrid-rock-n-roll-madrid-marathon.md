@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-rock-n-roll-madrid-marathon
-srcHash: '02f78d879da1'
+srcHash: 'e7a9643fa7bc'
 title: 'Maratón Rock ''n'' Roll de Madrid: fechas, inscripciones y recorrido (Madrid)'
 description: La edición 2026 del Maratón Rock 'n' Roll de Madrid figura en el calendario para finales de 2026.
 quickAnswer: La edición 2026 del Maratón Rock 'n' Roll de Madrid figura en el calendario para finales de 2026. En la web oficial de la Rock 'n' Roll Running Series se publican la fecha exacta, las inscripciones (lo que para los corredores equivale a la «entrada») y el mapa del recorrido. Tradicionalmente, la carrera atraviesa el centro de Madrid y termina junto al parque de El Retiro. Verla desde la acera no cuesta nada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es duro el recorrido de Madrid?
     a: Tiene más desniveles que muchos maratones de grandes ciudades. Madrid está a unos 650 metros de altitud y, en los últimos kilómetros, el trazado suele obligar a subir desde el río Manzanares hacia El Retiro.
   - q: ¿Qué se puede hacer cerca de la meta?
-    a: Dentro del parque de El Retiro se encuentran el estanque, con sus barcas, y el Palacio de Cristal. En una de sus esquinas se alza la Puerta de Alcalá, y el Museo del Prado queda a pocos minutos a pie hacia el oeste.
+    a: Dentro del parque de El Retiro se encuentran el estanque, con sus barcas, y el Palacio de Velázquez, con exposiciones gratuitas. El Palacio de Cristal está cerrado por restauración. En una de sus esquinas se alza la Puerta de Alcalá, y el Museo del Prado queda a pocos minutos a pie hacia el oeste.
 ---
 
 ## Música en directo en la Castellana
@@ -73,7 +73,7 @@ La zona de meta está junto al Parque del Buen Retiro, antiguo parque real del s
 A pocos minutos a pie de la meta se encuentran:
 
 - **El Estanque Grande**, donde se alquilan barcas, con el monumento a Alfonso XII y su columnata en una de sus orillas
-- **El Palacio de Cristal**, un pabellón de hierro y cristal de 1887 situado junto a un pequeño estanque
+- **El Palacio de Velázquez**, sala de exposiciones del Museo Reina Sofía con entrada gratuita. El cercano Palacio de Cristal, de hierro y cristal, está cerrado por restauración, con el fin de las obras previsto para 2027
 - **La Puerta de Alcalá**, la puerta de granito del siglo XVIII que se alza en la esquina noroeste del parque
 - **El Museo del Prado**, justo al oeste del parque, bajando por el Paseo del Prado
 

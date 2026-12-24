@@ -77,7 +77,7 @@ faq:
       around Gyeonghoeru and Hyangwonjeong, while April brings cherry blossoms
       along the palace walls. Early mornings year-round are quieter than midday.
 aiGenerated: true
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -104,6 +104,6 @@ The palace is closed on Tuesdays year-round, a rule that also applies to several
 
 ## Nearby & tips
 
-Bukchon Hanok Village, a preserved hillside neighborhood of traditional houses, sits just east of the palace and pairs naturally with a visit. Insadong, known for tea houses, galleries, and antique shops, is a short walk further east. Directly north, Cheong Wa Dae (the former presidential residence, now open to the public) is an easy add-on if time allows. For food, the streets around Gyeongbokgung Station and Tongin Market (a few minutes northwest) offer inexpensive Korean lunches, including the market's well-known dosirak (lunch box) stalls using brass coin currency.
+Bukchon Hanok Village, a preserved hillside neighborhood of traditional houses, sits just east of the palace and pairs naturally with a visit. Insadong, known for tea houses, galleries, and antique shops, is a short walk further east. Directly north is Cheong Wa Dae (the Blue House), which is the president's office again. Public tours stopped in August 2025, and no reopening date has been announced. For food, the streets around Gyeongbokgung Station and Tongin Market (a few minutes northwest) offer inexpensive Korean lunches, including the market's well-known dosirak (lunch box) stalls using brass coin currency.
 
 Budget 2-3 hours for the palace alone, more if combining it with the folk museum or a hanbok rental session, which typically adds photo time in front of Gyeonghoeru.

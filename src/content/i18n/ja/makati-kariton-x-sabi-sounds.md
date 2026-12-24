@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: makati-kariton-x-sabi-sounds
-srcHash: '3c57770c5cfb'
+srcHash: '71ac38dc285c'
 title: カリトン x サビ・サウンズ:マカティ旅行ガイド
 description: Kariton x Sabi Sounds(カリトン x サビ・サウンズ)は、マカティのサルセド・ビレッジ(Salcedo Village)にオープンした新しいオールデイ・カフェ件ジェラテリア件リスニングバー。
 quickAnswer: Kariton x Sabi Sounds(カリトン x サビ・サウンズ)は、マカティのサルセド・ビレッジ(Salcedo Village)にオープンした新しいオールデイ・カフェ件ジェラテリア件リスニングバー。Erwan Heussaff(アーワン・ウサフ)氏によるジェラート「Kariton」と、メルボルン発でレコードとカクテルを組み合わせたコンセプトの「Sabi Sounds」がタッグを組んでいます。朝のコーヒータイムから夜遅くのレコードタイムまで営業しているので、静かにエスプレッソとジェラートを楽しみたいなら早めの時間に、ターンテーブルと小皿料理が主役になる時間帯を味わいたいなら日が暮れてから訪れるのがおすすめ。オープンしたばかりのスポットなので、営業時間や予約の要否は訪問前に最新情報を確認しておきましょう。

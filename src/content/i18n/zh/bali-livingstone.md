@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bali-livingstone
-srcHash: '43ce7630797a'
+srcHash: 'd15772c8b6bc'
 title: Livingstone：巴厘岛旅行指南
 description: Livingstone是位于库塔乌塔（Kerobokan）Jl. Petitenget路上的一家绿植环绕的大型咖啡餐厅，是水明漾（Seminyak）到芝安路（Canggu）沿线全天候人气最旺的去处之一（评分4.8分，评价超过14,000条）。
 quickAnswer: Livingstone是位于库塔乌塔（Kerobokan）Jl. Petitenget路上的一家绿植环绕的大型咖啡餐厅，是水明漾（Seminyak）到芝安路（Canggu）沿线全天候人气最旺的去处之一（评分4.8分，评价超过14,000条）。想不排队就有位子，最好选平日上午前往；价格属于中等水平；晚餐或周末则建议提前订位。

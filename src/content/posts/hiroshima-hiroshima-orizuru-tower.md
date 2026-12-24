@@ -87,7 +87,7 @@ faq:
       foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-24'
 galleryAddedOn: '2026-11-14'
 ---
 
@@ -119,7 +119,7 @@ Everything nearby is walkable:
 - **Peace Memorial Park and Children's Peace Monument:** across the Aioi Bridge
 - **Peace Memorial Museum:** about 10 minutes south on foot
 - **Hondōri shopping arcade:** about 5 minutes east
-- **Hiroshima Castle:** about 15 minutes north
+- **Hiroshima Castle:** about 15 minutes north, for the moat and grounds; the keep closed to visitors in March 2026
 
 ## Timing the deck around the crowds
 

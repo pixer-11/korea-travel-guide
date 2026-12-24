@@ -1,59 +1,60 @@
 ---
 lang: es
 slug: shanghai-shanghai-museum
-srcHash: '0ff1cc9581c5'
+srcHash: 'f0b34412e165'
 title: 'Museo de Shanghái: Guía de viaje (4.3★)'
-description: El Museo de Shanghái (Shanghai Museum), en el lado sur de la Plaza del Pueblo (People's Square), es una colección gratuita de talla mundial de bronces, cerámica, jade, pintura y caligrafía chinos, que fácilmente merece 2-3 horas. 4.3★ (1,344 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: El Museo de Shanghái (Shanghai Museum), en el lado sur de la Plaza del Pueblo (People's Square), es una colección gratuita de talla mundial de bronces, cerámica, jade, pintura y caligrafía chinos, que fácilmente merece 2-3 horas. Ve un día de semana por la mañana justo a la apertura para adelantarte a los grupos turísticos, y reserva tu entrada gratuita en línea con antelación, ya que quienes llegan sin reserva pueden enfrentar largas colas los fines de semana y días festivos.
+description: El Museo de Shanghái (Shanghai Museum) ocupa ahora dos edificios. Las salas gratuitas de bronces, cerámica y jade están en Shanghai Museum East, en Pudong; el edificio emblemático de la Plaza del Pueblo solo muestra, hasta el 14 de noviembre de 2027, una exposición de pago sobre la América antigua. 4.3★ (1,344 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: 'El Museo de Shanghái (Shanghai Museum) ocupa ahora dos edificios. Las salas permanentes, gratuitas, con bronces, cerámica, jade y monedas, están en Shanghai Museum East, en el 1952 de Century Avenue, en Pudong. Si vas por tu cuenta no hace falta reservar: lleva el pasaporte y evita los martes, día de cierre. El edificio en forma de tambor de la Plaza del Pueblo (People''s Square) es de pago y, hasta el 14 de noviembre de 2027, solo muestra una exposición sobre la América antigua. Calcula de dos a tres horas para cualquiera de los dos.'
 faq:
   - q: ¿De verdad la entrada al Museo de Shanghái es gratuita?
-    a: Sí, la entrada general es gratuita, pero normalmente hay que reservar un horario en línea con antelación a través del sitio web oficial del museo o su cuenta de WeChat, especialmente para fines de semana y festivos.
+    a: 'Las salas permanentes de Shanghai Museum East, en Pudong, son gratuitas, y quien va por su cuenta entra sin reserva mostrando el pasaporte o documento de identidad original. El edificio de la Plaza del Pueblo, en cambio, ahora es de pago: hasta el 14 de noviembre de 2027 acoge una exposición sobre las civilizaciones antiguas de América y necesitas una entrada a tu nombre.'
   - q: ¿Cómo llego al Museo de Shanghái en metro?
-    a: Toma la Línea 1, 2 u 8 del metro hasta la estación People's Square y sigue las señales hacia la salida del Shanghai Museum; son un par de minutos caminando a través de la plaza.
+    a: Para Shanghai Museum East, toma la Línea 2 hasta Shanghai Science and Technology Museum (salida 8), la Línea 4 hasta Xiangcheng Road (salida 2) o la Línea 6 hasta Pudian Road (salida 1). Para el edificio de la Plaza del Pueblo, toma la Línea 1, 2 u 8 hasta People's Square (salida 1) o la Línea 14 hasta Dashijie (salida 4).
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: La mayoría de los visitantes pasa entre dos y tres horas; si quieres ver a fondo las galerías de pintura, caligrafía, bronces, cerámica, jade y mobiliario, calcula casi medio día.
+    a: En Shanghai Museum East, de dos a tres horas bastan para ver dos o tres salas con calma. Si quieres recorrer a fondo bronces, cerámica, jade, monedas y escultura, reserva medio día. En la Plaza del Pueblo, los días normales la última entrada es a las 15:00 y el edificio cierra a las 17:00, así que conviene llegar como muy tarde a primera hora de la tarde.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Las mañanas de días de semana, poco después de la apertura, son el momento más tranquilo. Evita festivos nacionales chinos como la semana del Día Nacional en octubre y el Día del Trabajo, cuando las colas y las aglomeraciones en las galerías alcanzan su punto máximo.
+    a: 'Las mañanas entre semana, justo después de la apertura, son lo más tranquilo: a las 10:00 en Shanghai Museum East y a las 9:00 en la Plaza del Pueblo. Shanghai Museum East cierra los martes y el edificio de la Plaza del Pueblo, los lunes, salvo festivos nacionales. Evita la semana del Día Nacional en octubre y el Día del Trabajo, cuando las colas y las aglomeraciones alcanzan su punto máximo.'
   - q: ¿Qué hay cerca si quiero aprovechar más el día?
-    a: El museo se encuentra en el borde de la Plaza del Pueblo (People's Square), a poca distancia a pie del Gran Teatro de Shanghái (Shanghai Grand Theatre), el Centro de Exposiciones de Planificación Urbana de Shanghái (Shanghai Urban Planning Exhibition Center) y la calle comercial peatonal de Nanjing Road.
+    a: Desde el edificio de la Plaza del Pueblo puedes ir a pie al Gran Teatro de Shanghái (Shanghai Grand Theatre), al Centro de Exposiciones de Planificación Urbana de Shanghái (Shanghai Urban Planning Exhibition Center) y a la calle comercial peatonal de Nanjing Road. Shanghai Museum East está al otro lado del río, en Pudong, y la Línea 2 del metro une ambos edificios sin transbordo.
 ---
 
 ## Por qué ir
 
-Mucho antes de llegar a la entrada, el propio edificio ya anuncia lo que hay dentro: un tambor circular y achaparrado, coronado por un asa arqueada, diseñado deliberadamente para evocar un antiguo recipiente de bronce ding. Es una pieza poco habitual de la arquitectura shanghainesa de los años noventa, que no persigue la altura, y frente a las torres que rodean la Plaza del Pueblo (People's Square) se percibe casi como un monumento caído de otra época.
+El Museo de Shanghái posee una de las grandes colecciones de arte chino y hoy se reparte entre dos edificios, uno a cada lado del río Huangpu. El famoso está en la Plaza del Pueblo (People's Square): un tambor circular y achaparrado, coronado por asas arqueadas, diseñado deliberadamente para evocar un antiguo recipiente de bronce ding. Es una pieza poco habitual de la arquitectura shanghainesa de los años noventa, que no persigue la altura, y frente a las torres que la rodean se percibe casi como un monumento caído de otra época.
 
-En el interior, el fresco vestíbulo de mármol y el silencio de las salas suponen un verdadero alivio frente al tráfico y las multitudes de fuera: es una de las mejores actividades gratuitas que hacer en Shanghái, y uno de los pocos lugares de la ciudad donde se puede pasar toda una tarde sin gastar un yuan.
+La colección, sin embargo, ha cruzado el río. Las salas permanentes están ahora en Shanghai Museum East, un edificio mucho más grande en Century Avenue, en Pudong. La entrada es gratuita, así que es una de las mejores cosas que puedes hacer en Shanghái sin gastar un yuan. Solo hay que acertar con el edificio.
 
 ## Lo que realmente verás
 
-La galería de bronces del museo es, por sí sola, motivo suficiente para que muchos especialistas hagan el viaje: vasijas rituales para vino y calderos de cocina que se remontan a las dinastías Shang y Zhou, con superficies cubiertas de máscaras taotie y dragones enroscados, iluminadas de forma que la pátina verde-negra parece brillar desde dentro. En el piso de arriba, la galería de cerámica te lleva cronológicamente desde la tosca alfarería neolítica hasta los pálidos esmaltes celadón de la dinastía Song y la porcelana blanca y azul cobalto que hizo famosas a las exportaciones chinas en todo el mundo.
+**En Shanghai Museum East**, los bronces son, por sí solos, motivo suficiente para que muchos especialistas hagan el viaje: vasijas rituales para vino y calderos de cocina de las dinastías Shang y Zhou, con superficies cubiertas de máscaras taotie y dragones enroscados. Comparten el nivel 1 con la sala de escultura. La cerámica está en el nivel 3 y va de la tosca alfarería neolítica a los pálidos esmaltes celadón de la dinastía Song y la porcelana blanca y azul cobalto que hizo famosas las exportaciones chinas en todo el mundo.
 
-No pases de largo por las salas de jade y sellos grabados: son más pequeñas y tranquilas, y la minuciosidad del tallado recompensa una mirada pausada. Las galerías de caligrafía y pintura, mantenidas deliberadamente en penumbra para proteger la tinta y la seda, conservan rollos que se remontan a más de mil años; dale un minuto a tus ojos para adaptarse y las pinceladas empezarán a revelarse.
+No pases de largo por las salas de jade y de sellos, en el nivel 2: las piezas son pequeñas y la minuciosidad del tallado recompensa una mirada pausada. Las salas de caligrafía y pintura están en el mismo nivel, pero cerraron a finales de septiembre de 2026 para renovar las obras expuestas y la fecha de reapertura está por anunciar. Las salas cierran por turnos, así que consulta los avisos del museo si una de ellas es tu motivo principal para venir.
 
-También hay una notable colección de mobiliario de las dinastías Ming y Qing: sillas y armarios de madera huanghuali expuestos casi como esculturas.
+**En la Plaza del Pueblo**, las salas de los niveles 1 a 3 están dedicadas por completo, hasta el 14 de noviembre de 2027, a la exposición "On Top of the World Tree: Ancient Civilizations of the Americas". Reúne casi 3.000 piezas de museos de México, Perú y China. Mientras dure, allí no se puede ver la colección permanente.
 
 ## Cómo llegar
 
-El museo se encuentra en el número 201 de Ren Min Da Dao, justo en el borde sur de la Plaza del Pueblo (People's Square), en el distrito de Huangpu, el corazón histórico de Shanghái. La parada más cercana es la estación People's Square, servida por las Líneas 1, 2 y 8 del metro; toma la salida señalizada hacia el Shanghai Museum / Shanghai Art Museum y verás el edificio con forma de tambor al otro lado de la plaza, a un par de minutos a pie.
+**Shanghai Museum East** está en el 1952 de Century Avenue, en Pudong. Lo más sencillo es tomar la Línea 2 del metro hasta Shanghai Science and Technology Museum, salida 8. También sirven la Línea 4 hasta Xiangcheng Road (salida 2) y la Línea 6 hasta Pudian Road (salida 1). Los visitantes individuales entran por la puerta este, en el nivel B1, cerca de Dingxiang Road.
 
-También está a un corto paseo de la calle peatonal de Nanjing Road y del Gran Teatro de Shanghái (Shanghai Grand Theatre), por lo que combina bien con una mañana o tarde en esa zona del centro.
+**El edificio de la Plaza del Pueblo** está en el 201 de Renmin Avenue (Ren Min Da Dao), en el borde sur de la plaza, en el distrito de Huangpu. Toma la Línea 1, 2 u 8 hasta People's Square, salida 1, o la Línea 14 hasta Dashijie, salida 4. Se entra por la puerta sur, en el lado de Wusheng Road.
+
+La Línea 2 une los dos sin transbordo. Si quieres ver ambos en un día, empieza por la Plaza del Pueblo, donde la última entrada es a las 15:00, y termina en Pudong, donde las salas abren hasta las 18:00.
 
 ## Cuándo ir
 
-Como la entrada es gratuita, la demanda es alta, y el museo la gestiona mediante reservas en línea con horario asignado en lugar de una simple cola de acceso directo: consulta el sitio web oficial del museo o su cuenta de WeChat unos días antes, ya que los horarios de fines de semana y festivos pueden agotarse. Las mañanas de días de semana, especialmente justo después de la apertura, son sistemáticamente el momento más tranquilo para recorrer las galerías sin tener que abrirse paso entre grupos turísticos.
+- **Shanghai Museum East:** de 10:00 a 18:00, última entrada a las 17:00; cierra los martes. Del 23 de diciembre de 2026 al 3 de enero de 2027 abre hasta las 21:00, con última entrada a las 20:00.
+- **Plaza del Pueblo:** de 9:00 a 17:00, última entrada a las 15:00; cierra los lunes. Los días de apertura nocturna que anuncia el museo, abre hasta las 21:00, con última entrada a las 19:00.
 
-Los festivos nacionales chinos (el Día del Trabajo, la semana del Día Nacional en octubre) y los periodos de vacaciones escolares traen las mayores multitudes; si puedes, evita esas fechas por completo. Calcula entre dos y tres horas para una visita adecuada, más si quieres detenerte en las salas de pintura y caligrafía.
+Ambos abren en su día de cierre si coincide con un festivo nacional. Las mañanas entre semana, sobre todo justo después de la apertura, son el momento más tranquilo para recorrer las salas sin abrirse paso entre grupos turísticos. El Día del Trabajo, la semana del Día Nacional en octubre y las vacaciones escolares traen las mayores multitudes. Calcula entre dos y tres horas para una visita adecuada.
 
 ## Cómo visitarlo como un local
 
-Reserva tu entrada gratuita en línea con antelación en lugar de presentarte sin más y confiar en tu suerte: la mayoría de los residentes de Shanghái planifican así en lugar de arriesgarse a que les nieguen la entrada. Lleva tu pasaporte (o documento de identidad), ya que se verifica contra la reserva en la puerta. Las bolsas pasan por un control de seguridad similar al de los aeropuertos, así que llega unos minutos antes para pasarlo sin prisas.
+Lleva el pasaporte original, no una foto. En Shanghai Museum East no hace falta reservar si vas por tu cuenta, pero escanean el documento tras el control de seguridad. Solo la sala digital y el espacio interactivo sobre las civilizaciones antiguas requieren reserva, que se hace a través del propio museo. El museo avisa de que no ha autorizado a ninguna plataforma externa a gestionar reservas allí, así que ignora a quien te ofrezca una plaza.
 
-Fotografiar sin flash suele estar permitido en la mayoría de las salas, pero el flash y los trípodes normalmente están restringidos para proteger las pinturas y los textiles; sigue las indicaciones del personal de la galería en lugar de dar nada por hecho. Los locales suelen tratar el museo como un destino al que volver por partes: eligen dos o tres galerías —bronces y cerámica, por ejemplo— en vez de intentar abarcar todo el edificio de una sola vez, y regresan en otra visita para ver pintura o mobiliario.
+Las entradas para la exposición de la Plaza del Pueblo se venden en el miniprograma de WeChat del museo, en la aplicación Ctrip (desde el extranjero, en su versión internacional) y en la taquilla de la plaza. Son nominativas, una por persona, así que lleva el documento de identidad con el que compraste la entrada.
 
-Si quieres hacer una pausa, la tienda del museo y la cafetería en la planta baja son lugares tranquilos y agradables para sentarse, no paradas atestadas de gente. Ten en cuenta que el museo deja de admitir nuevos visitantes un poco antes de la hora de cierre indicada, así que no planees entrar durante la última media hora.
+Fotografiar sin flash suele estar permitido, pero no se admiten flash, trípodes ni palos selfi. En lugar de intentar abarcar todo Shanghai Museum East de una vez, elige dos o tres salas, por ejemplo bronces y cerámica. Para descansar, hay cafeterías en los niveles 1 a 4 y un salón de té en el 3.
 
 ## Lugares cercanos para combinar con tu visita
 
-Al salir de nuevo a la Plaza del Pueblo (People's Square), estarás a poca distancia a pie del Centro de Exposiciones de Planificación Urbana de Shanghái (Shanghai Urban Planning Exhibition Center), del Gran Teatro de Shanghái (Shanghai Grand Theatre) y de los verdes prados de la propia plaza, un buen lugar para sentarse unos minutos antes de volver a sumergirte en la ciudad.
-
-La calle comercial peatonal de Nanjing Road está a unos diez o quince minutos a pie, lo que convierte esto en un eficiente recorrido de medio día que combina cultura, arquitectura y vida urbana sin necesidad de tomar otro trayecto en metro.
+Al salir a la Plaza del Pueblo, tienes a poca distancia a pie el Centro de Exposiciones de Planificación Urbana de Shanghái (Shanghai Urban Planning Exhibition Center), el Gran Teatro de Shanghái (Shanghai Grand Theatre) y los verdes prados de la propia plaza. La calle comercial peatonal de Nanjing Road queda a unos diez o quince minutos andando, así que puedes juntar cultura, arquitectura y vida urbana en medio día sin volver a tomar el metro.

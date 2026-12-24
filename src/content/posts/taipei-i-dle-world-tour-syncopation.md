@@ -41,9 +41,10 @@ faq:
   - q: Why is this show special for Taiwanese fans?
     a: Member Shuhua was born in Taiwan, which made the Taipei date a homecoming for her. Local fans usually add Mandarin cheers for her alongside the Korean fan chants.
   - q: What is near Taipei Dome before or after the concert?
-    a: Sun Yat-sen Memorial Hall is next door, and Songshan Cultural and Creative Park is a short walk north. Taipei 101 and the Xinyi malls are a walk south-east, and Raohe Street Night Market is a short taxi ride away.
+    a: The park around Sun Yat-sen Memorial Hall is next door (the hall itself is closed for renovation), and Songshan Cultural and Creative Park is a short walk north. Taipei 101 and the Xinyi malls are a walk south-east, and Raohe Street Night Market is a short taxi ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## A first for the dome
 
@@ -78,7 +79,7 @@ The tour organiser handled the date, ticketing and seat maps for Taipei. The gro
 
 The neighbourhood fills a day around a show:
 
-- **Sun Yat-sen Memorial Hall:** next door. Its changing of the guard and wide lawn draw fans in tour merch on concert days.
+- **Sun Yat-sen Memorial Hall:** next door. The hall has been closed for renovation since February 26, 2024, so there is no changing of the guard. Work is planned to continue in 2027 and no reopening date has been announced. The park stays open, and its wide lawn draws fans in tour merch on concert days.
 - **Songshan Cultural and Creative Park:** a former tobacco factory a short walk north, with design shops and cafés.
 - **Taipei 101 and Xinyi's malls:** a direct walk south-east, with late dining after the encore.
 - **Raohe Street Night Market:** a short taxi ride north-east, for pepper buns and grilled skewers.

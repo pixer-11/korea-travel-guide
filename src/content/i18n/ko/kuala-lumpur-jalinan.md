@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-jalinan
-srcHash: '4593885ba46a'
+srcHash: 'a8caaf477f70'
 title: '잘리난(Jalinan): 쿠알라룸푸르 여행 가이드'
 description: 잘리난(Jalinan)은 2026년 쿠알라룸푸르 타만 툰 닥터 이스마일(Taman Tun Dr Ismail, TTDI)에 문을 여는 곳으로, 피프티 테일즈(Fifty Tales)를 만든 팀이 나시 울람(nasi ulam)과 락사(laksa) 같은 말레이시아 대표 요리를 손으로 만든 달걀면으로 재해석하고, 바나나잎을 우린 럼과 커리잎 소다를 넣은 칵테일을 선보이는 곳입니다.
 quickAnswer: 잘리난(Jalinan)은 2026년 쿠알라룸푸르 타만 툰 닥터 이스마일(Taman Tun Dr Ismail, TTDI)에 문을 여는 곳으로, 피프티 테일즈(Fifty Tales)를 만든 팀이 나시 울람(nasi ulam)과 락사(laksa) 같은 말레이시아 대표 요리를 손으로 만든 달걀면으로 재해석하고, 바나나잎을 우린 럼과 커리잎 소다를 넣은 칵테일을 선보이는 곳입니다. 저녁 식사와 술 한잔을 함께 즐기기 좋은 곳으로, 소규모 인원이 저녁 시간에 방문하기에 적합합니다. 오픈 초기라 세부 사항과 운영 시간이 아직 정착 중이니 미리 예약하고, 방문 전에 현재 영업시간과 예약 정책을 직접 확인하는 것이 좋습니다.

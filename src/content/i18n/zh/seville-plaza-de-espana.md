@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seville-plaza-de-espana
-srcHash: 'd5c5cd9949dc'
+srcHash: 'db290b5bc632'
 title: 西班牙广场：塞维利亚旅行指南
 description: 西班牙广场坐落在玛丽亚·路易莎公园（María Luisa Park）内，从大教堂步行前往约需15-20分钟，也可乘坐C1/C2路公交车或有轨电车到圣塞巴斯蒂安草坪站（Prado de San Sebastián）短途即达。
 quickAnswer: 西班牙广场坐落在玛丽亚·路易莎公园（María Luisa Park）内，从大教堂步行前往约需15-20分钟，也可乘坐C1/C2路公交车或有轨电车到圣塞巴斯蒂安草坪站（Prado de San Sebastián）短途即达。这里免费入场，全天开放，但建议在开门后不久（大约早上8-9点）或日落前一小时前往，这样可以避开旅行团人潮，静静欣赏瓷砖装饰和运河景色。建议预留45-90分钟游览时间，如果打算在运河上划船，或想在每个省份的陶瓷壁龛前多做停留，则需要更长时间。
@@ -15,7 +15,7 @@ faq:
   - q: 应该在这里停留多长时间？
     a: 如果想完整走一圈壁龛和桥梁，建议安排45-90分钟；如果还想在运河上租船划船，再额外增加20-30分钟。
   - q: 附近还有哪些值得一起游览的地方？
-    a: 玛丽亚·路易莎公园环绕着广场，园内有喷泉和花园；艺术与民俗博物馆（Museum of Arts and Traditions）和考古博物馆（Archaeological Museum）就在不远处的美洲广场（Plaza de América）；从广场步行回市中心，还能轻松抵达以塔帕斯闻名的圣克鲁斯区（Santa Cruz）。
+    a: 玛丽亚·路易莎公园环绕着广场，园内有喷泉和花园；艺术与民俗博物馆（Museum of Arts and Traditions）就在不远处的美洲广场（Plaza de América）；从广场步行回市中心，还能轻松抵达以塔帕斯闻名的圣克鲁斯区（Santa Cruz）。同在美洲广场的考古博物馆（Archaeological Museum）自2020年起闭馆，重新开放的日期尚未确定。
 ---
 
 ## 为什么值得一去
@@ -42,7 +42,9 @@ faq:
 
 ## 周边景点
 
-玛丽亚·路易莎公园（María Luisa Park）在广场后方延展开来，园内的瓷砖喷泉、鸽群和穿行其间的马车都值得一逛。另外两座1929年博览会建筑——艺术与民俗博物馆（Museum of Arts and Traditions）和考古博物馆（Archaeological Museum）——就在不远处的美洲广场（Plaza de América）。从广场出发，步行即可轻松抵达老犹太区圣克鲁斯（Santa Cruz），之后正好去那里吃点塔帕斯。
+玛丽亚·路易莎公园（María Luisa Park）在广场后方延展开来，园内的瓷砖喷泉、鸽群和穿行其间的马车都值得一逛。不远处的美洲广场（Plaza de América）有艺术与民俗博物馆（Museum of Arts and Traditions），馆舍同样是1929年博览会的建筑，周二至周日上午9点起开放。
+
+同一广场上的考古博物馆（Archaeological Museum）自2020年起闭馆，重新开放的日期尚未确定，只能从外面看看建筑。从西班牙广场出发，步行即可轻松抵达老犹太区圣克鲁斯（Santa Cruz），之后正好去那里吃点塔帕斯。
 
 ## 像当地人一样游览
 

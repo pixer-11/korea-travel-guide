@@ -90,9 +90,9 @@ If you're coming from Hanoi's train station (Ga Hà Nội), it's about a 20–25
 
 ## What to eat
 
-The draw here is the sheer range of the menu (this isn't a one-sandwich stall. Expect options built around Vietnamese cold cuts (cha lua), grilled or roasted pork, pate, fried egg, and the usual banh mi architecture: a light, thin-crusted baguette split and packed with pickled daikon and carrot, cucumber, fresh herbs (usually cilantro), a smear of pate or mayonnaise, and a few dashes of soy or chili sauce.
+The draw here is the sheer range of the menu. This isn't a one-sandwich stall. Expect options built around Vietnamese cold cuts (cha lua), grilled or roasted pork, pate, fried egg, and the usual banh mi architecture: a light, thin-crusted baguette split and packed with pickled daikon and carrot, cucumber, fresh herbs (usually cilantro), a smear of pate or mayonnaise, and a few dashes of soy or chili sauce.
 
-Ask for it "cay" if you want it spicy. Portions are generous for the price, and this is very much a low-cost stop) priced at the cheap end even by Hanoi street food standards, typically just a small number of dollars per sandwich. Bring small denomination Vietnamese dong, since stalls like this move fast and don't linger over card payments or big bills.
+Ask for it "cay" if you want it spicy. Portions are generous for the price, and this is very much a low-cost stop, priced at the cheap end even by Hanoi street food standards, typically just a small number of dollars per sandwich. Bring small denomination Vietnamese dong, since stalls like this move fast and don't linger over card payments or big bills.
 
 ## Where to sit
 

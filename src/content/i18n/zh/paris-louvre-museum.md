@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paris-louvre-museum
-srcHash: '6b7566bfb1f2'
+srcHash: 'a28570dd0566'
 title: 卢浮宫博物馆：巴黎旅行指南
 description: 选在周三或周五刚开馆（早上9点）时前往，这两天博物馆会一直开放到晚上9点，中午12点到下午5点的高峰过后人流会明显减少。
 quickAnswer: 选在周三或周五刚开馆（早上9点）时前往，这两天博物馆会一直开放到晚上9点，中午12点到下午5点的高峰过后人流会明显减少。从金字塔入口进馆，或者更好的选择是走卢浮宫地下商城（Carrousel du Louvre）入口（地铁1号线Palais-Royal–Musée du Louvre站），可以避开地面排队。想好好看完精华展品，安排半天时间就够；若想悠闲逛逛，就留一整天。

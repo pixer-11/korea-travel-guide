@@ -87,7 +87,7 @@ Locals come here to sweat, tourists come here for the views, and on a clear morn
 
 ## Getting there
 
-Dakeng sits inland from central Taichung, roughly a 30–40 minute taxi or scooter ride, and there's no MRT line out here (this is very much a drive-or-bus destination. Local buses run from Taichung's downtown area toward Dakeng, but schedules are infrequent and confirming the current route number before you go will save you a wasted wait. Most visitors rent a scooter or grab a taxi, both of which drop you at the trailhead cluster near Lane 383, Section 1, Dongshan Road) this lane is the spine of the whole scenic area, lined with small parking lots, fruit stands, and the shops that rent hiking poles and gloves.
+Dakeng sits inland from central Taichung, roughly a 30–40 minute taxi or scooter ride, and there's no MRT line out here. This is very much a drive-or-bus destination. Local buses run from Taichung's downtown area toward Dakeng, but schedules are infrequent and confirming the current route number before you go will save you a wasted wait. Most visitors rent a scooter or grab a taxi, both of which drop you at the trailhead cluster near Lane 383, Section 1, Dongshan Road. This lane is the spine of the whole scenic area, lined with small parking lots, fruit stands, and the shops that rent hiking poles and gloves.
 
 ## What to see and do
 
@@ -97,11 +97,11 @@ If you want something gentler, Trails 9 and 10 offer more forested, shaded walki
 
 ## When to go
 
-Early morning is the move here, both for temperature and for light (the hills are steep enough that by mid-afternoon you're hiking in full sun with little breeze. Weekends get busy, so if your schedule allows a weekday, take it; you'll have more room on the ladders and ropes and won't be queuing behind a slow-moving group at the tight spots on Trail 4. Rainy days turn the wooden sections genuinely slippery, so check the forecast) this isn't a place to push through a downpour for the sake of it.
+Early morning is the move here, both for temperature and for light. The hills are steep enough that by mid-afternoon you're hiking in full sun with little breeze. Weekends get busy, so if your schedule allows a weekday, take it; you'll have more room on the ladders and ropes and won't be queuing behind a slow-moving group at the tight spots on Trail 4. Rainy days turn the wooden sections genuinely slippery, so check the forecast. This isn't a place to push through a downpour for the sake of it.
 
 ## How to visit like a local
 
-Wear proper hiking shoes with grip, not sneakers (the rope-and-ladder sections on Trail 4 punish anything with a smooth sole, and gloves (sold cheaply at the trailhead stalls) save your palms on the rope climbs. Bring more water than you think you need; there's minimal shade and the humidity makes the climbs feel harder than the distance suggests. Cash is still king at the roadside fruit and drink stands along Lane 383) don't count on card machines out here.
+Wear proper hiking shoes with grip, not sneakers. The rope-and-ladder sections on Trail 4 punish anything with a smooth sole, and gloves (sold cheaply at the trailhead stalls) save your palms on the rope climbs. Bring more water than you think you need; there's minimal shade and the humidity makes the climbs feel harder than the distance suggests. Cash is still king at the roadside fruit and drink stands along Lane 383. Don't count on card machines out here.
 
 Since this is a genuinely popular attraction rather than a quiet local secret, the real strategy is timing: arrive as close to opening light as you can manage, especially on weekends, and you'll beat both the heat and the trailhead traffic. The mistake first-timers make is picking Trail 4 without realizing how physical it is, read the trail markers at the entrance, which indicate difficulty, and match it honestly to your fitness level rather than following whichever group looks most photogenic. Pack out your trash; there are few bins once you're past the entrance area.
 

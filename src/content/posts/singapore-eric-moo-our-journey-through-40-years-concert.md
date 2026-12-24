@@ -42,6 +42,7 @@ draft: false
 eventOrganizer:
   name: Biz Trends
   url: https://www.biztmgp.com/
+updatedDate: '2026-12-24'
 ---
 
 ## One night, one ballroom, four decades
@@ -107,6 +108,6 @@ The audience skews toward fans who grew up with these songs in the 1990s, and ma
 
 Resorts World Sentosa has plenty around it for an early dinner. Restaurants line the resort's indoor walkways near the convention centre. VivoCity, at the other end of the monorail, has a food court and casual chains for anyone eating on the way in.
 
-Universal Studios Singapore and S.E.A. Aquarium are a short walk from the convention centre. Fans who make a day of it on Sentosa often combine one of them with the show. Their hours change through the year and are published on the Resorts World Sentosa site.
+Universal Studios Singapore and the Singapore Oceanarium (formerly S.E.A. Aquarium) are a short walk from the convention centre. Fans who make a day of it on Sentosa often combine one of them with the show. Their hours change through the year and are published on the Resorts World Sentosa site.
 
 Visitors from outside Singapore often stay at one of the resort's own hotels. Staying on the island avoids the late Sunday trip back to the mainland entirely. HarbourFront and the city centre are the other usual bases, a short MRT ride from VivoCity.

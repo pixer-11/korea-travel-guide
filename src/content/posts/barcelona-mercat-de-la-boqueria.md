@@ -107,7 +107,7 @@ After that, especially on Saturdays, the crowd builds steadily and stays heavy f
 
 ## How to visit like a local
 
-Because this is one of Barcelona's most visited food markets, don't expect a quiet secret (expect crowds, and plan to beat them rather than avoid them. Arrive at opening, 8am, on a weekday if you can; that's genuinely the calmest window all week. Order the way regulars do: point, ask "¿cuánto?" if the price isn't marked, and pay in cash for small items) many fruit and snack stalls still prefer it, though bigger stalls and the tapas bars generally take cards.
+Because this is one of Barcelona's most visited food markets, don't expect a quiet secret. Expect crowds, and plan to beat them rather than avoid them. Arrive at opening, 8am, on a weekday if you can; that's genuinely the calmest window all week. Order the way regulars do: point, ask "¿cuánto?" if the price isn't marked, and pay in cash for small items. Many fruit and snack stalls still prefer it, though bigger stalls and the tapas bars generally take cards.
 
 There's no tipping expected at the counters. The single biggest mistake visitors make is treating the front third of the market, the juice stands nearest La Rambla, as the whole experience; those stalls are geared toward foot traffic and priced accordingly. Walk deeper toward the Boqueria metro-side exit and the central and rear aisles, where the fishmongers, butchers, and the two well-known tapas bars operate at prices and quality aimed at people who actually cook, or eat, here regularly.
 

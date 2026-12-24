@@ -92,7 +92,7 @@ Walk down Rue Ferrandière on a weekday morning and Café Joyeux announces itsel
 
 You don't come here out of pity or obligation. You come because the croissants are good, the coffee is properly pulled, and the room has a warmth that's hard to fake.
 
-Inside, it's compact (a counter, a handful of tables, big windows that catch the morning light off the pedestrian street. Pastries sit under glass: almond croissants, pains au chocolat, seasonal tarts, alongside sandwiches and salads for a light lunch. Staff wear yellow aprons and take your order with a handwritten pad system designed to make communication easy on both sides. It's unhurried without being slow) the kind of place where the person behind the counter remembers your order style by the second visit.
+Inside, it's compact: a counter, a handful of tables, big windows that catch the morning light off the pedestrian street. Pastries sit under glass: almond croissants, pains au chocolat, seasonal tarts, alongside sandwiches and salads for a light lunch. Staff wear yellow aprons and take your order with a handwritten pad system designed to make communication easy on both sides. It's unhurried without being slow, the kind of place where the person behind the counter remembers your order style by the second visit.
 
 ## Getting there
 

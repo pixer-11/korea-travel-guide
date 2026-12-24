@@ -1,78 +1,78 @@
 ---
 lang: es
 slug: poipet-preah-vihear-temple
-srcHash: '6f3de39dc849'
-title: 'Templo de Preah Vihear: Guía de Viaje desde Poipet (4.6★)'
-description: 'El templo de Preah Vihear se alza sobre un acantilado en las montañas Dangrek, a más o menos un día entero de viaje desde Poipet, en el noroeste de Camboya, y abre todos los días de 8:30 a 16:30. 4.6★ (1.661 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El templo de Preah Vihear se alza sobre un acantilado en las montañas Dangrek, a más o menos un día entero de viaje desde Poipet, en el noroeste de Camboya, y abre todos los días de 8:30 a 16:30. No es una parada rápida: conviene reservar un día completo o pasar la noche cerca de la base de la montaña para que el trayecto merezca la pena. Lo ideal es ir en temporada seca (de noviembre a abril), cuando el camino de acceso a la montaña está transitable y las vistas sobre la llanura camboyana no quedan ocultas por la bruma del monzón.'
+srcHash: 'fc7867f7b64c'
+title: 'Templo de Preah Vihear: Guía de Viaje de Poipet (4.6★)'
+description: 'El templo de Preah Vihear, en un acantilado del norte de Camboya junto a la frontera con Tailandia, está cerrado a las visitas desde los combates de 2025. No hay fecha de reapertura y la zona fronteriza no es segura para viajar. 4.6★ (1.661 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El templo de Preah Vihear está cerrado a las visitas. Los combates entre Camboya y Tailandia de julio y diciembre de 2025 lo dejaron muy dañado, aún quedan municiones sin explotar y, en diciembre de 2026, no hay fecha de reapertura. Hay que mantenerse lejos de la frontera: Estados Unidos, Canadá, Australia y Corea del Sur desaconsejan viajar a menos de 50 km de ella; Japón, a menos de 30 km, y el Reino Unido, a menos de 20 km. Para ver templos khmer se puede ir desde Siem Reap a Koh Ker o a Beng Mealea, que están abiertos y quedan fuera de esa zona.'
 faq:
-  - q: ¿Cómo se llega al templo de Preah Vihear desde Poipet?
-    a: Se trata de un día entero de viaje hacia el este, cruzando Camboya, generalmente pasando por Siem Reap o Anlong Veng, para luego dirigirse al norte hasta la localidad de Sra Em, situada al pie de la montaña, desde donde se hace el traslado final hasta lo alto del escarpado.
-  - q: ¿Cuál es el horario de apertura?
-    a: El templo abre todos los días de 8:30 a 16:30. Conviene llegar lo antes posible para evitar el calor de la tarde en la explanada, que carece de sombra.
+  - q: ¿Se puede visitar ahora el templo de Preah Vihear?
+    a: No. Está cerrado a las visitas desde que empezaron los combates en la frontera, el 24 de julio de 2025, y en diciembre de ese año volvió a sufrir daños. Los muros son inestables y en la zona quedan municiones sin explotar.
+  - q: ¿Cuándo reabrirá Preah Vihear?
+    a: En diciembre de 2026 no se ha anunciado ninguna fecha. Antes de estabilizar los muros y recoger las piedras caídas hay que retirar los explosivos. Las autoridades camboyanas cuentan 562 puntos dañados en el templo.
   - q: ¿Se puede acceder a Preah Vihear desde Tailandia?
-    a: No. Debido al acuerdo fronterizo vigente, el acceso es exclusivamente por el lado camboyano. Antes de viajar hay que verificar las condiciones actuales, ya que el sitio ha cerrado en varias ocasiones a causa de tensiones fronterizas.
-  - q: ¿Cuánto dura la visita?
-    a: Conviene reservar al menos media jornada una vez se llega a la base, cerca de Sra Em, teniendo en cuenta el traslado en camioneta hasta la cima, la caminata por la explanada de unos 800 metros y el descenso.
-  - q: ¿Cuál es la mejor época para visitarlo?
-    a: La temporada seca, de noviembre a abril, ofrece las vistas más despejadas y un camino de acceso transitable. En temporada de lluvias el camino de montaña puede volverse complicado y, además, suele haber neblina que oculta las vistas desde el acantilado.
+    a: No. El templo, que en Tailandia se conoce como Khao Phra Wihan, está cerrado, y también lo están todos los pasos terrestres entre los dos países. El 12 de diciembre de 2026, el primer ministro tailandés dijo que los puestos fronterizos no reabrirán todavía.
+  - q: ¿Es seguro viajar cerca del templo o de la frontera con Tailandia?
+    a: No. Estados Unidos, Canadá y Australia piden no viajar a menos de 50 km de la frontera entre Camboya y Tailandia, y Corea del Sur pide a sus ciudadanos que cancelen o aplacen los viajes a esa franja. Japón pide no viajar a menos de 30 km, y el Reino Unido desaconseja todo viaje que no sea imprescindible a menos de 20 km. El 27 de diciembre de 2025 se firmó un alto el fuego, pero la situación sigue tensa. Poipet también está en la frontera, dentro de todas esas franjas.
+  - q: ¿Qué templos khmer se pueden visitar en su lugar?
+    a: Koh Ker y Beng Mealea, a los que se llega por carretera desde Siem Reap. Koh Ker, a unos 120 km al noreste, fue capital en el siglo X y tiene una pirámide escalonada de unos 36 metros de altura. Beng Mealea, a 77 km, es un gran templo del estilo de Angkor Wat, en su mayor parte en ruinas.
 ---
 
-Preah Vihear no está cerca de nada. Y esa es precisamente la gracia del lugar. Este templo hinduista del siglo XI, dedicado a Shiva, se construyó a lo largo de una cresta natural de las montañas Dangrek, justo en la frontera con Tailandia, y todo el complejo asciende casi 800 metros por el escarpado hasta culminar en un santuario que se asoma, en vertical, sobre las tierras bajas de Camboya.
+El templo de Preah Vihear está cerrado a las visitas, y la zona fronteriza que lo rodea no es lugar para viajar. Los combates entre Camboya y Tailandia de julio y diciembre de 2025 dañaron el templo en cientos de puntos. En diciembre de 2026 no hay fecha de reapertura.
 
-Poipet, el punto de referencia de esta guía, en realidad queda bastante lejos del templo, ya que se encuentra junto a la frontera con Tailandia, muy al oeste. Aquí no hay atajos: llegar a Preah Vihear desde Poipet implica un día entero de viaje hacia el este, cruzando Camboya, normalmente pasando por Siem Reap o Anlong Veng, antes de girar hacia el norte en dirección a la montaña.
+Sigue siendo una de las grandes obras de la arquitectura khmer: un templo del siglo XI dedicado a Shiva que sube por una cresta de las montañas Dangrek y termina sobre un acantilado de más de 500 metros. Otros dos conjuntos khmer, Koh Ker y Beng Mealea, están abiertos y se visitan desde Siem Reap.
 
-## La subida a la montaña
+## No hay que entrar en la zona fronteriza
 
-El templo se encuentra en la cima de una cresta rocosa larga y angosta, y no hay forma de verlo sin ascender por ella.
+Estados Unidos, Canadá y Australia piden no viajar a menos de 50 km de la frontera entre Camboya y Tailandia. Corea del Sur mantiene esa misma franja en alerta de nivel 3, que pide cancelar o aplazar el viaje. Japón tiene un aviso de nivel 3, no viajar, para los primeros 30 km y desaconseja los viajes no esenciales hasta los 50 km. El Reino Unido desaconseja todo viaje que no sea imprescindible a menos de 20 km.
 
-Lo habitual es conducir hasta una zona base cerca de la localidad de Sra Em y, desde allí, cambiar a mototaxis (motodops) o camionetas locales para afrontar el tramo final, mucho más empinado, ya que el camino no siempre es apto para los coches de alquiler estándar. Es una subida lenta y sinuosa, con curvas talladas en la propia pared del acantilado.
+El templo está justo en esa frontera. También lo está la localidad de Poipet, muy al oeste.
 
-Conviene reservar al menos media jornada una vez en la base: entre el traslado, el recorrido por el complejo y la bajada, no es una visita que se pueda apresurar.
+Todos los pasos terrestres entre los dos países están cerrados a los viajeros, incluido el de Poipet. El 12 de diciembre de 2026, el primer ministro tailandés dijo que los puestos fronterizos no reabrirán todavía. Hay vuelos directos diarios entre Bangkok y Siem Reap.
 
-## Recorriendo la calzada de los dioses
+En las zonas rurales de Camboya, las minas y las municiones sin explotar son un peligro añadido. El Reino Unido aconseja no salir de las rutas principales, tampoco alrededor de los templos, y no recoger nunca objetos metálicos.
 
-A diferencia de otros templos construidos sobre una planta única y horizontal, Preah Vihear se despliega a lo largo de un eje de casi 800 metros, ascendiendo a través de una sucesión de gopuras (torres-puerta) y patios.
+## Los daños de los combates
 
-La entrada se hace por el punto más bajo, y desde ahí se sube de forma constante de norte a sur, atravesando cinco gopuras principales antes de llegar al santuario central, en la cima.
+Los primeros combates empezaron el 24 de julio de 2025, y el templo está cerrado desde entonces. En aquella ocasión sufrió daños en 142 puntos, y los combates de diciembre sumaron otros 420. Los dos países firmaron un alto el fuego el 27 de diciembre de 2025, pero la situación sigue tensa.
 
-- **Escalinata de las nagas**: la escalera de entrada, flanqueada por balaustradas con serpientes de siete cabezas, un rasgo distintivo de la arquitectura khmer
-- **Gopuras III y IV**: conservan algunos de los relieves de dintel mejor preservados, entre ellos escenas de la mitología hindú como el Batido del Océano de Leche
-- **Santuario central**: el patio final, situado justo al borde del acantilado, con vistas sobre la llanura camboyana cientos de metros más abajo
+En enero de 2026, el Ministerio de Cultura de Camboya informó de daños en las cinco gopuras, las torres-puerta que se suceden a lo largo de la cresta. Tres de ellas quedaron casi irreconocibles. La escalinata norte, restaurada en su día con fondos estadounidenses, también sufrió daños graves.
 
-Los relieves de este templo se cuentan entre los mejor conservados de la época angkoriana, en parte porque el aislamiento del lugar lo protegió del desgaste turístico más intenso que ha sufrido Angkor.
+## Por qué no hay fecha de reapertura
 
-## La cuestión fronteriza que nadie puede pasar por alto
+Lo primero es retirar los explosivos. En julio de 2026 la zona seguía contaminada con municiones sin explotar y bombas de racimo. Después habrá que estabilizar los muros, recoger los bloques y las esculturas dispersos, documentar el templo en 3D y restaurar su antiguo sistema de agua.
 
-Este es el dato que todo visitante debe conocer antes de emprender el viaje. Preah Vihear se ubica exactamente sobre la frontera entre Camboya y Tailandia, y el templo ha sido objeto de una disputa territorial internacional durante décadas, que incluye un fallo de la Corte Internacional de Justicia en 1962 y una aclaración posterior, en 2013, que confirmó la soberanía camboyana sobre el sitio.
+Nadie ha anunciado cuándo podrán volver los visitantes. Si una ficha de mapas todavía muestra un horario diario, no hay que fiarse de ella.
 
-El acceso es exclusivamente por el lado camboyano; no existe ningún paso habilitado desde Tailandia hacia el recinto del templo para turistas. Las tensiones fronterizas han cerrado el sitio por completo en varias ocasiones en años pasados, así que confirmar las condiciones de acceso vigentes antes de salir no es opcional, es imprescindible.
+## Un templo que sube por la cresta
 
-Conviene consultar con un operador turístico local o con el Ministerio de Turismo de Camboya para conocer el estado más reciente, sobre todo si el viaje tiene un calendario ajustado.
+La mayoría de los templos khmer miran al este y se organizan alrededor de un centro. Preah Vihear se extiende de norte a sur, a lo largo de un eje de unos 800 metros en el que patios, escaleras y salas conducen, a través de cinco gopuras, hasta un santuario al borde del acantilado. Esto es lo que encontraba el visitante al subir antes de 2025:
 
-## Contemplando la vista desde el acantilado
+- **Escalinata y nagas**: 163 escalones desde el extremo norte y balaustradas en forma de serpientes de siete cabezas, un rasgo distintivo de la arquitectura khmer
+- **Gopura IV**: un frontón sur esculpido con el Batido del Océano de Leche, una escena de la mitología hindú
+- **Gopura III**: la mayor de las cinco, con una sala a cada lado y un dintel que muestra a Shiva luchando contra Arjuna
+- **Santuario central**: el último patio, al borde del acantilado, con la llanura camboyana cientos de metros más abajo
 
-La recompensa tras la subida es la vista desde el patio final, donde la montaña simplemente se detiene y el terreno cae hacia la llanura camboyana.
+La UNESCO inscribió el templo en la Lista del Patrimonio Mundial en 2008 y destacó la calidad de su piedra esculpida. Los relieves estaban entre los mejor conservados de la época angkoriana, en parte porque muy pocos viajeros llegaban hasta aquí.
 
-En un día despejado de temporada seca se puede ver, a lo largo de muchos kilómetros, tierras de cultivo llanas que se extienden hacia la provincia de Preah Vihear y más allá. Este mirador es, precisamente, la razón por la que se eligió este lugar para levantar un templo: la idea era que se sintiera como estar al borde del mundo, un umbral entre la tierra y el reino divino al que el templo estaba dedicado.
+## Más de tres siglos de obras
 
-Conviene llevar agua y sombrero. Hay poca sombra en los tramos abiertos de la calzada, y el sol, a esta altitud, resulta intenso incluso en los meses más frescos.
+Un primer templo se levantó en la montaña a principios del siglo IX. Las partes más antiguas que se conservan son de principios del X, la época de Koh Ker. La mayor parte del templo se construyó bajo dos reyes: Suryavarman I, en la primera mitad del siglo XI, y Suryavarman II, en la primera mitad del XII.
 
-## Cuándo programar la subida
+En el último patio la montaña se acaba y el terreno cae hacia la llanura. En los días despejados de la temporada seca, la vista alcanzaba muchos kilómetros de tierras de cultivo llanas. También se venía a rezar: hasta el cierre, los peregrinos camboyanos visitaban el santuario central junto a los viajeros extranjeros.
 
-El templo mantiene un horario fijo todos los días, de 8:30 a 16:30, algo que conviene tener en cuenta al planificar la jornada.
+## Una disputa anterior a los combates
 
-Lo más recomendable es llegar lo más cerca posible de la hora de apertura, tanto por las temperaturas más suaves en la explanada de piedra, que carece de sombra, como por la luz matinal, más favorable para apreciar los relieves tallados en los dinteles. Por la tarde, el descenso puede sentirse largo si uno se ha entretenido en la cima más de lo previsto.
+Camboya y Tailandia llevan décadas disputándose esta cresta. En 1962, la Corte Internacional de Justicia dictaminó, por nueve votos contra tres, que el templo pertenece a Camboya. En noviembre de 2013 confirmó que también es camboyano el promontorio sobre el que se levanta.
 
-La temporada seca, de noviembre a abril, es la única ventana realista para la mayoría de los viajeros. Durante los meses de lluvia, el camino de acceso al escarpado puede volverse difícil o incluso intransitable, y la neblina propia de la temporada baja suele borrar esa vista desde el acantilado que hace que la subida valga la pena.
+El templo ya había sido primera línea antes. En diciembre de 1998 se rindieron aquí varios cientos de soldados de los Jemeres Rojos, su última gran unidad. Tropas de los dos países se enfrentaron en los alrededores en 2008, el año de la inscripción en el Patrimonio Mundial, y de nuevo en 2011.
 
-## El respeto debido a un sitio sagrado en activo
+## Templos khmer que se pueden visitar ahora
 
-Preah Vihear sigue siendo un lugar de culto activo, con influencias budistas e hinduistas, y no una simple ruina, por lo que la vestimenta y el comportamiento importan aquí tanto como en cualquier templo en funcionamiento en Camboya.
+**Koh Ker** fue la capital khmer en el siglo X, bajo Jayavarman IV, y es Patrimonio Mundial desde septiembre de 2023. En su centro se alza Prasat Thom, una pirámide escalonada de siete niveles y unos 36 metros de altura. Está a unos 120 km al noreste de Siem Reap, a dos horas y media en coche, y a unos 60 km de la frontera tailandesa.
 
-- Cubrir hombros y rodillas; esta norma se aplica con más rigor aquí que en algunos sitios de Angkor, dado el uso religioso activo del santuario
-- Quitarse el calzado antes de entrar en cualquier cámara del santuario que tenga techo
-- Mantener un tono de voz bajo cerca del altar central, donde suelen acudir a rezar visitantes locales
-- Conviene esperar encontrarse tanto con peregrinos camboyanos como con visitantes internacionales, ya que se trata de un lugar bien conocido y no de un rincón por descubrir
+**Beng Mealea** queda más cerca, a 77 km de Siem Reap por una antigua calzada real khmer, y a casi 100 km de la frontera. Se construyó en el estilo de Angkor Wat. La mayor parte está en ruinas, y buena parte del recinto sigue sin despejar.
 
-Dado que recibe un flujo constante de visitantes y se encuentra dentro de una zona fronteriza activa, tener paciencia con los controles, la revisión de permisos y las esperas ocasionales para subir a las camionetas en la base forma parte de la experiencia, no un contratiempo que haya que evitar.
+Los dos abren todos los días hasta las 18:30. A Koh Ker no llega el transporte público, así que conviene contratar en Siem Reap un coche con conductor. Allí no hay que salir de los senderos señalizados, porque solo se han retirado las minas en torno a los templos principales y la carretera. En Beng Mealea, la oficina de entradas recomienda ir con guía.
+
+Los templos de Angkor, junto a Siem Reap, están a unos 100 km de la frontera.

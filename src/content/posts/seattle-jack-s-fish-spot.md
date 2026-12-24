@@ -105,7 +105,7 @@ If you want to actually see the fish being cut rather than just the backs of oth
 
 This is a well-known market stop, not a hidden find, plenty of regulars and market workers eat here, but so does most of Pike Place's daily foot traffic, so don't expect to have the counter to yourself. The trick locals use is timing: come at opening, before the tour groups arrive, order quickly, and eat standing at the market's outdoor rail rather than waiting for a seat that doesn't really exist.
 
-Payment is straightforward (cash or card both work, and there's no real tipping ritual beyond dropping change in the jar if the counter has one, since this is takeout-style service, not a table with a server. Ordering is simple: look at the chalkboard, know roughly what you want before you reach the counter (the line moves fast and staff appreciate a quick decision), and don't be shy about asking what's freshest that day) the answer changes with the tide and the boats.
+Payment is straightforward. Cash or card both work, and there's no real tipping ritual beyond dropping change in the jar if the counter has one, since this is takeout-style service, not a table with a server. Ordering is simple: look at the chalkboard, know roughly what you want before you reach the counter (the line moves fast and staff appreciate a quick decision), and don't be shy about asking what's freshest that day. The answer changes with the tide and the boats.
 
 The most common tourist mistake is treating it like a sit-down restaurant and lingering at the counter after ordering; grab your paper boat and free up space for the next person, then find a rail or bench nearby to actually enjoy the food.
 

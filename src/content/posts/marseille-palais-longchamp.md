@@ -110,6 +110,6 @@ Crowds here move differently on weekdays than weekends, but the pattern is worth
 
 ## How to visit like a local
 
-Treat Palais Longchamp as a park you pass through, not a ticketed sight you queue for (that's how Marseillais use it, cutting across the plaza on a walk or sitting on the fountain steps with a coffee. There's no booking system and no line to speak of; you simply walk up. If you do want a museum, pay at the door in cash or card) prices are modest and change occasionally, so don't rely on a fixed number, just budget a few euros.
+Treat Palais Longchamp as a park you pass through, not a ticketed sight you queue for. That's how Marseillais use it, cutting across the plaza on a walk or sitting on the fountain steps with a coffee. There's no booking system and no line to speak of; you simply walk up. If you do want a museum, pay at the door in cash or card. Prices are modest and change occasionally, so don't rely on a fixed number, just budget a few euros.
 
 The biggest mistake visitors make is treating it as a quick five-minute photo stop and missing the park behind it, where the shade and benches are genuinely more pleasant than the sun-baked front plaza in summer. Come at golden hour if you can't manage the early morning slot; the stone catches warm light beautifully and the crowds have usually thinned by then too.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-eurovolley-women-2026-final-stage
-srcHash: 'fc86e98d9e8b'
+srcHash: '80fa269ec5eb'
 title: 2026年欧洲女排锦标赛伊斯坦布尔赛区：日期、门票与场馆
 description: 2026年欧洲女排锦标赛的部分小组赛和总决赛落户伊斯坦布尔锡南·埃尔德姆体育馆（Sinan Erdem Dome），赛事日程为2026年8月21日至9月6日。
 quickAnswer: 2026年欧洲女排锦标赛的部分小组赛和总决赛放在伊斯坦布尔的锡南·埃尔德姆体育馆（Sinan Erdem Dome），赛事日程为2026年8月21日至9月6日。新科冠军在9月6日闭幕之夜产生。门票通过CEV EuroVolley 2026官方渠道和土耳其排球协会渠道发售。具体开赛时间以及哪些小组落户伊斯坦布尔，都是在赛前一段时间才敲定的。体育馆紧邻海岸，看球之前正好可以在卡巴塔什（Kabataş）、贝西克塔什（Beşiktaş）一带逛上一天。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taitung-taiwan-international-balloon-festival-2026
-srcHash: 'ce03d9707619'
+srcHash: 'f998fa2bd05c'
 title: 'Festival Internacional de Globos de Taiwán 2026 en Taitung: lo que hay que saber'
 description: El Festival Internacional de Globos de Taiwán 2026 estaba programado del 4 de julio al 20 de agosto en la meseta de Luye (鹿野高台), en Taitung.
 quickAnswer: El Festival Internacional de Globos de Taiwán 2026 estaba programado del 4 de julio al 20 de agosto en la meseta de Luye (鹿野高台), en Taitung. Su programa combinaba despegues masivos de globos al amanecer con el Resplandor Nocturno (Night Glow), un espectáculo de iluminación que se ofrecía algunas noches. La visita ocupa aproximadamente media jornada. Las mañanas entre semana atraen menos público que los fines de semana o los días de ceremonia. Los horarios de despegue, la venta de entradas y las fechas de los globos de Chiikawa figuraban en el programa diario del festival.

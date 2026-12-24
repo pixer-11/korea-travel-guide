@@ -1,53 +1,57 @@
 ---
 lang: es
 slug: yokohama-yokohama-marine-tower
-srcHash: 'e92a2cee41c4'
+srcHash: 'd878772e9d48'
 title: 'Torre Marina de Yokohama (Yokohama Marine Tower): Guía de viaje'
-description: La Torre Marina de Yokohama (Yokohama Marine Tower) se alza en el límite del Parque Yamashita, en el distrito de Naka, una antigua torre-faro de 106,2 metros construida en 1961 con un mirador interior/exterior sobre el puerto.
-quickAnswer: La Torre Marina de Yokohama (Yokohama Marine Tower) se alza en el límite del Parque Yamashita, en el distrito de Naka, una antigua torre-faro de 106,2 metros construida en 1961 con un mirador interior/exterior sobre el puerto. Calcula entre 45 y 60 minutos, ve al final de la tarde hasta el anochecer para ver el cambio de luz sobre la bahía, y combínalo con un paseo por el Parque Yamashita o una visita al Hikawa Maru, atracado justo frente a la costa.
+description: 'La Torre Marina de Yokohama (Yokohama Marine Tower) se alza junto al Parque Yamashita, en el distrito de Naka: una antigua torre-faro de 106,2 metros construida en 1961, con dos plantas de mirador acristaladas sobre el puerto.'
+quickAnswer: La Torre Marina de Yokohama (Yokohama Marine Tower) se alza junto al Parque Yamashita, en el distrito de Naka, a un minuto a pie de la salida 4 de la estación Motomachi-Chukagai. Es una antigua torre-faro de 106,2 metros construida en 1961, con dos plantas de mirador acristaladas sobre el puerto, y abre todos los días de 10am a 10pm (última entrada a las 9:30pm). Calcula entre 45 y 60 minutos y ve al final de la tarde para ver cómo cambia la luz sobre la bahía. La entrada de día vale hasta las 6pm (hasta las 6:55pm de junio a agosto); después hace falta la de noche.
 faq:
   - q: ¿Cómo llego a la Torre Marina de Yokohama en tren?
-    a: Toma la línea Minatomirai hasta la estación Motomachi-Chukagai (unos 8 minutos a pie) o la estación Nihon-Odori (entre 10 y 12 minutos a pie); ambas te dejan en el límite del Parque Yamashita.
+    a: 'Toma la línea Minatomirai hasta la estación Motomachi-Chukagai y sal por la salida 4: la torre queda a un minuto a pie. Desde Nihon-Odori, una parada antes, son entre 10 y 12 minutos.'
   - q: ¿Cuánto tiempo debería dedicarle?
-    a: 'Calcula entre 45 y 60 minutos: unos 20-30 minutos en los pisos del mirador, más tiempo para las pequeñas exposiciones y la cafetería de abajo.'
+    a: 'Calcula entre 45 y 60 minutos: unos 20-30 minutos en las plantas del mirador y el resto para la cafetería, la tienda o el salón de las plantas bajas.'
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Al final de la tarde hasta el anochecer se obtienen vistas del puerto con luz diurna y luego las luces de la ciudad encendiéndose, todo en una sola visita; las mañanas entre semana son las más tranquilas si quieres evitar las colas.
+    a: 'Al final de la tarde hasta el anochecer: ves el puerto con luz de día y luego cómo se encienden las luces de la ciudad. Fíjate en la entrada, porque la de día termina a las 6pm (6:55pm de junio a agosto). Si quieres evitar colas, las mañanas entre semana son lo más tranquilo.'
   - q: ¿Qué más puedo ver cerca?
-    a: El Parque Yamashita rodea la torre, el histórico transatlántico Hikawa Maru está atracado un poco más adelante en el paseo marítimo, y el Barrio Chino de Yokohama (Yokohama Chinatown) y el Muelle Osanbashi (Osanbashi Pier) están ambos a unos 10 minutos a pie.
+    a: El Parque Yamashita está justo al otro lado de la calle, y en su paseo marítimo está atracado el histórico transatlántico Hikawa Maru. El Barrio Chino de Yokohama (Yokohama Chinatown) y el Muelle Osanbashi (Osanbashi Pier) quedan ambos a unos 10 minutos a pie.
   - q: ¿Vale la pena si está nublado?
     a: 'Las vistas del puerto y del parque siguen valiendo la pena, pero si puedes, resérvala para un día más despejado: el principal atractivo es la vista sobre el perfil urbano de Minato Mirai y la bahía, que necesita buena visibilidad para lucir.'
 ---
 
-Divisas la torre mucho antes de llegar a ella: un esbelto mástil de celosía blanco y rojo que asoma sobre los plátanos de sombra del Parque Yamashita, con un aire de postal salida de los años 60. Y no vas muy desencaminado: la Marine Tower se construyó en 1961 para conmemorar el centenario de la apertura del puerto de Yokohama, y durante años ostentó el título de la estructura de faro más alta del mundo.
+Divisas la torre mucho antes de llegar a ella: un esbelto mástil de celosía plateado que asoma sobre los árboles del entorno del Parque Yamashita. La Torre Marina de Yokohama se construyó en 1961 para conmemorar el centenario de la apertura del puerto de Yokohama, y durante años ostentó el título de faro más alto del mundo.
 
-Desde entonces ha dejado de operar como faro activo, pero la estructura de acero y la estética retro de la sala de control en la base son originales, y esa historia forma parte de su encanto: no es un rascacielos moderno y pulido, sino un hito portuario de mediados del siglo XX que ha envejecido convirtiéndose en una especie de mascota de la ciudad.
+El faro se apagó en 2008. El rojo y el blanco de las postales antiguas desaparecieron un año después, cuando la torre se renovó y se pintó de plateado, y en septiembre de 2022 reabrió tras una segunda reforma. Sigue siendo un hito portuario de los años 60 y no un rascacielos moderno, y ahí está buena parte de su encanto.
 
 ## Cómo llegar
 
-La torre se encuentra en 14-1 Yamashitacho, distrito de Naka, justo en la entrada del Parque Yamashita. La estación más cercana es Nihon-Odori (línea Minatomirai), a unos 10-12 minutos a pie, o Motomachi-Chukagai (también en la línea Minatomirai), a unos 8 minutos a pie bordeando el Barrio Chino. Si vienes desde la estación de Yokohama, es un trayecto sencillo por la línea Minatomirai sin transbordos.
+La torre se encuentra en 14-1 Yamashitacho, distrito de Naka, al otro lado de la calle del Parque Yamashita. La estación más cercana es Motomachi-Chukagai, la última de la línea Minatomirai. Por la salida 4 queda a un minuto a pie. Desde la estación de Yokohama basta con seguir en el mismo tren hasta el final. Muchos trenes de la línea Tokyu Toyoko que salen de Shibuya también llegan hasta aquí, así que puedes venir directo desde Tokio.
 
-Los autobuses desde Sakuragicho también paran cerca, a lo largo de la avenida del paseo marítimo. No hay aparcamiento propio para visitantes, así que llegar en tren es la opción más sencilla.
+Desde Nihon-Odori, una parada antes, son entre 10 y 12 minutos a pie. El autobús turístico Akai Kutsu, que sale de Sakuragicho, para cerca, en el Barrio Chino. La torre no tiene aparcamiento propio, así que el tren es lo más sencillo.
 
 ## Qué verás dentro
 
-La subida en ascensor es rápida, y al salir te encuentras en un mirador acristalado con el puerto extendiéndose abajo: los céspedes y los rosales del Parque Yamashita justo debajo, el retirado transatlántico Hikawa Maru atracado frente a la costa, y en un día despejado el perfil urbano de Minato Mirai, con la Landmark Tower y la noria Cosmo Clock 21 visibles al otro lado del agua.
+El ascensor te deja en las plantas 29 y 30, dos niveles acristalados con vistas en todas direcciones. Abajo se extiende el puerto, con los céspedes y los rosales del Parque Yamashita justo a tus pies y el transatlántico retirado Hikawa Maru atracado al borde del parque. En un día despejado se distingue el perfil urbano de Minato Mirai, con la Landmark Tower y la noria Cosmo Clock 21.
 
-Un piso más arriba hay también una terraza al aire libre, donde el viento de la bahía y las gaviotas que sobrevuelan hacen que la experiencia se sienta menos como un observatorio cerrado y más como estar en el puente de mando de un barco. Los pisos inferiores albergan una pequeña cafetería, una tienda de regalos y exposiciones sobre la historia del faro de la torre y el patrimonio portuario de Yokohama, algo que merece diez minutos con calma si te gusta ese tipo de curiosidades marítimas.
+Al anochecer cambia la planta de arriba. Desde las 6pm, o las 7pm de junio a agosto, la planta 30 se convierte en una galería de arte digital con las luces de la ciudad de fondo. También hay una audioguía oficial en ocho idiomas. Se escucha en el propio móvil con códigos QR, sin instalar ninguna aplicación, y se puede comprar junto con la entrada.
+
+En las plantas bajas hay una cafetería en la 1F, una tienda y un salón con libros de viaje en la 2F, y un restaurante en la 4F.
 
 ## Cuándo ir
 
-El final de la tarde es el momento ideal: obtienes vistas diurnas del tráfico portuario y las grúas contenedoras al otro lado de la bahía, y luego ves cómo cambia la luz y se encienden las luces de la ciudad, todo sin necesidad de organizar dos visitas por separado. Las mañanas entre semana suelen ser el momento más tranquilo si prefieres tener la terraza para ti solo y evitar colas en la taquilla.
+El final de la tarde es el mejor momento. Ves con luz de día el tráfico del puerto y las grúas de contenedores, y después cómo se encienden las luces de la ciudad.
 
-La temporada de los cerezos en flor (finales de marzo-principios de abril) trae más multitudes al Parque Yamashita, lo que también puede traducirse en más afluencia dentro de la torre. Con una valoración de 4,2 sobre más de 4.200 reseñas, es una parada claramente conocida dentro del circuito del paseo marítimo de Yokohama, más que un descubrimiento poco conocido, así que espera encontrarte con una mezcla de familias, parejas y grupos turísticos en lugar de tener el lugar solo para ti.
+Comprueba qué entrada cubre esa hora. La de día vale hasta las 6pm, o hasta las 6:55pm de junio a agosto, y a partir de ahí empieza la de noche. En diciembre y enero el sol se pone entre las 4:30pm y las 5pm, así que con la entrada de día ves la puesta de sol y las primeras luces. En junio y julio se pone hacia las 7pm, justo en el cambio. El pase de un día, con el que puedes entrar y salir cuando quieras, lo resuelve.
+
+Las mañanas entre semana son lo más tranquilo si prefieres tener los ventanales para ti. La temporada de los cerezos en flor (de finales de marzo a principios de abril) atrae a más gente al Parque Yamashita, y parte de ella sube también a la torre. Con una valoración de 4,2 sobre más de 4.200 reseñas, es una parada muy conocida del paseo marítimo, así que espera familias, parejas y grupos.
 
 ## Cerca de allí, para organizar media jornada
 
-El propio Parque Yamashita merece que te detengas: un largo césped junto al puerto, construido en 1930 con los escombros del terremoto, hoy bordeado de rosaledas y bancos frente al agua. El Hikawa Maru, un transatlántico de la NYK de 1930 convertido en museo flotante, está atracado a un corto paseo hacia el norte y combina de forma natural con la visita a la torre.
+El propio Parque Yamashita merece que te detengas. Es un largo césped junto al puerto, abierto en 1930 sobre terreno ganado al mar con los escombros del gran terremoto de Kantō, hoy bordeado de rosaledas y bancos frente al agua. Allí está atracado el Hikawa Maru, un transatlántico de la NYK de 1930 convertido en museo, que combina muy bien con la torre. El barco abre de 10am a 5pm (última entrada a las 4:30pm) y cierra los lunes, o el siguiente día laborable si el lunes es festivo, así que visítalo antes de subir.
 
-El Barrio Chino de Yokohama (Yokohama Chinatown), uno de los más grandes de Asia, está a unos 10 minutos a pie tierra adentro, y el Muelle Osanbashi (Osanbashi Pier), con su diseño ondulado de tarima de madera, queda a una distancia similar en la otra dirección a lo largo del paseo marítimo.
+El Barrio Chino de Yokohama (Yokohama Chinatown), uno de los más grandes de Asia, está a unos 10 minutos a pie tierra adentro. El Muelle Osanbashi (Osanbashi Pier), con su cubierta ondulada de madera, queda a una distancia similar por el paseo marítimo.
 
-## Cómo visitarla como un local
+## Entradas y consejos prácticos
 
-Compra tu entrada en la taquilla al llegar, sin esperar un gran sistema de reservas; no es una atracción solo con reserva previa, aunque es lo bastante popular como para que se forme una pequeña espera las tardes de fin de semana y alrededor del atardecer, así que procura ir entre semana o a primera hora de la tarde si quieres evitar el momento de más afluencia.
+No hace falta reservar. Puedes comprar la entrada en la taquilla, pero la misma entrada cuesta menos en la web de la torre, así que conviene sacarla con el móvil antes de entrar. Los fines de semana por la tarde y hacia la puesta de sol puede haber una pequeña espera.
 
-El pago se acepta en efectivo y, cada vez más, con tarjeta IC de transporte o tarjeta de crédito en la taquilla, pero conviene llevar algo de efectivo como respaldo, ya que las taquillas de atracciones más pequeñas en Japón pueden tardar más en actualizarse. No se espera propina en ningún sitio de Japón, y aquí tampoco. El error habitual de los visitantes es tratarla como una foto rápida y bajar corriendo antes de diez minutos; lo mejor es programar la visita para la hora previa a la puesta de sol, subir una sola vez y quedarte durante todo el cambio de luz, en lugar de intentar encajarla entre otras paradas.
+En Japón no se deja propina, y aquí tampoco. Muchos visitantes hacen unas fotos y bajan antes de diez minutos. Si quieres ver la puesta de sol, reserva más tiempo: sube una hora antes y quédate hasta que se enciendan las luces de la ciudad.

@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: cologne-cologne-cathedral
-srcHash: '66089a97f449'
+srcHash: 'd132809ec011'
 title: 'Catedral de Colonia: guía de viaje (4.7★)'
-description: Junto a la estación central (Köln Hauptbahnhof), en la Domplatte del casco antiguo de Colonia, se alza la catedral, que abre todos los días de 6am a 8pm. Con una valoración de 4.7★ (5,422 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Junto a la estación central (Köln Hauptbahnhof), en la Domplatte del casco antiguo (Altstadt), se alza la catedral de Colonia, que abre todos los días de 6am a 8pm. Tanto entre semana como en fin de semana, el momento más tranquilo es de 7am a 10am. Los sábados y domingos conviene no llegar entre las 11am y las 7pm, que es cuando la nave está más llena.
+description: Junto a la estación central (Köln Hauptbahnhof), en la Domplatte del casco antiguo de Colonia, se alza la catedral. La visita turística requiere entrada y empieza a las 10am, o a la 1:30pm los domingos y festivos religiosos. Con una valoración de 4.7★ (5,422 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: Junto a la estación central (Köln Hauptbahnhof), en la Domplatte del casco antiguo (Altstadt), se alza la catedral de Colonia. Abre todos los días de 6am a 8pm, pero la visita turística va de 10am a 5:45pm, los domingos y festivos religiosos de 1:30pm a 4:30pm, y desde el 1 de julio de 2026 requiere entrada. Las misas y la oración son gratuitas. Conviene llegar a las 10am entre semana. Los sábados y domingos, la nave está más llena entre las 11am y las 7pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la catedral de Colonia?
-    a: De 7am a 10am, tanto entre semana como en fin de semana. Los sábados y domingos es mejor no acudir entre las 11am y las 7pm, que es la franja de mayor afluencia.
+    a: A las 10am entre semana, cuando empieza la visita turística. De 7am a 10am hay aún menos gente, pero a esas horas solo se abre para las misas y la oración. Los sábados y domingos, la mayor afluencia se da entre las 11am y las 7pm.
   - q: ¿Cómo se llega a la catedral de Colonia?
     a: Basta con tomar cualquier tren hasta la estación central (Köln Hauptbahnhof). Nada más cruzar la salida principal, tras subir unos pocos escalones, se encuentra la Domplatte, donde se levanta la catedral.
   - q: ¿Cuál es el horario de la catedral de Colonia?
-    a: La catedral abre todos los días de 6am a 8pm. Durante la misa, las visitas turísticas están restringidas. La torre y el Tesoro tienen horarios propios, así que conviene consultar la web oficial de la catedral antes de ir.
+    a: La catedral abre todos los días de 6am a 8pm. La visita turística suele ser posible de 10am a 5:45pm, y los domingos y festivos religiosos de 1:30pm a 4:30pm, con el último acceso 15 minutos antes del final. La torre y el Tesoro tienen horarios propios, así que conviene consultar la web oficial de la catedral antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar a la catedral de Colonia?
     a: La iglesia principal requiere alrededor de una hora. Si le interesan la subida de 533 escalones a la torre sur, el Tesoro o una visita guiada, tendrá que sumar más tiempo.
   - q: ¿Qué se puede ver cerca de la catedral de Colonia?
-    a: Pegados a ella están el Museo Ludwig y el Museo Romano-Germánico. Por el puente Hohenzollern se cruza el Rin hasta la orilla de Deutz, desde donde se contempla la catedral en toda su extensión. A pocos minutos a pie hay cervecerías tradicionales de Kölsch, como Früh am Dom.
+    a: Pegado a ella está el Museo Ludwig. El edificio contiguo, el del Museo Romano-Germánico, está cerrado por renovación hasta 2030, y los hallazgos importantes de su colección se exponen en la Belgisches Haus, cerca de Neumarkt. Por el puente Hohenzollern se cruza el Rin hasta la orilla de Deutz, desde donde se contempla la catedral en toda su extensión. A pocos minutos a pie hay cervecerías tradicionales de Kölsch, como Früh am Dom.
 ---
 
 ## Una catedral a la salida del tren
@@ -51,13 +51,15 @@ Desde arriba se domina a vista de pájaro el Rin, el puente Hohenzollern y los t
 
 Ante todo, se trata de una catedral en pleno uso. Cada día se celebran varias misas y, mientras duran, las visitas a la nave están restringidas para dar prioridad a quienes acuden a rezar. Organice su recorrido teniendo en cuenta los horarios de culto, expuestos en las entradas y en la web oficial.
 
-- **Cuándo ir:** las puertas abren todos los días a las 6am y cierran a las 8pm. La nave está más tranquila de 7am a 10am, sea martes o domingo.
+- **Cuándo ir:** las puertas abren todos los días a las 6am y cierran a las 8pm, pero la visita turística solo es posible de 10am a 5:45pm, y los domingos y festivos religiosos de 1:30pm a 4:30pm. Llegue a las 10am entre semana, antes de que se llene.
 - **Qué evitar:** los fines de semana entre las 11am y las 7pm, cuando los grupos organizados y los excursionistas llenan las naves y la Domplatte.
 - **Cómo comportarse:** hable en voz baja, absténgase de comer o beber dentro y, si es usted hombre, descúbrase la cabeza. Procure llevar los hombros razonablemente cubiertos.
 - **Bolsos:** el personal de seguridad puede revisar el equipaje en las puertas, así que con una mochila pequeña entrará más rápido.
 - **Visitas guiadas:** las visitas oficiales se ofrecen en varios idiomas y muestran zonas del edificio que de otro modo pasarían inadvertidas. Se reservan en la web de la catedral.
 
-La entrada a la iglesia principal es gratuita. Lo que pague por encender una vela o deje en un cepillo se destina a las continuas obras de restauración.
+Desde el 1 de julio de 2026 hace falta una entrada para visitar la iglesia principal. Se compra en la web de la catedral o en su taquilla.
+
+No se necesita para asistir a misa, rezar o encender una vela; si va a rezar, entre por el lado norte, el que da a la estación. Lo que pague por encender una vela o deje en un cepillo se destina a las continuas obras de restauración.
 
 ## Al otro lado del Rin, la fachada completa
 
@@ -74,6 +76,6 @@ Los camareros, conocidos como Köbes, irán sustituyendo los vasos vacíos por o
 Si antes prefiere ver más arte, hay dos museos pegados a la catedral:
 
 - **El Museo Ludwig**, dedicado al arte del siglo XX, con una amplia colección de arte pop.
-- **El Museo Romano-Germánico**, centrado en la Colonia romana. Se levanta sobre el mosaico de Dioniso, descubierto en ese mismo lugar.
+- **El Museo Romano-Germánico**, centrado en la Colonia romana. Su edificio junto a la catedral, levantado sobre el mosaico de Dioniso, está cerrado por una renovación que debe terminar en el tercer trimestre de 2030, así que no se puede entrar a ver el mosaico. Los hallazgos importantes se exponen en la Belgisches Haus, Cäcilienstraße 46, cerca de Neumarkt, de miércoles a lunes de 10:00 a 18:00.
 
 Desde cualquiera de ellos se vuelve a la estación central en unos dos minutos a pie, por lo que la catedral es una parada cómoda incluso durante una escala breve.

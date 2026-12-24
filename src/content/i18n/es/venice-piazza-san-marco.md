@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: venice-piazza-san-marco
-srcHash: 'e415e2ba7e23'
+srcHash: '1ce2f1f75f1b'
 title: 'Plaza de San Marcos: guía de viaje de Venecia'
 description: La plaza de San Marcos es el gran centro neurálgico de Venecia, flanqueada por la Basílica de San Marcos, el campanario y el Palacio Ducal.
 quickAnswer: La plaza de San Marcos es el gran centro neurálgico de Venecia, flanqueada por la Basílica de San Marcos, el campanario y el Palacio Ducal. Conviene ir temprano (antes de las 9:00) o después de cenar para verla sin aglomeraciones, y reservar medio día para recorrer la plaza, visitar la basílica y subir al campanario. Es llana, de entrada gratuita y se puede llegar a pie desde cualquier punto del centro histórico o en vaporetto hasta las paradas de San Marco.

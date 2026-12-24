@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-christchurch-botanic-gardens
-srcHash: 'f9d4343c40fa'
+srcHash: '00f6711a0dac'
 title: 'Jardines Botánicos de Christchurch: guía de viaje (4.7★)'
 description: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. Con una valoración de 4.7★ (15,030 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. No se paga entrada. Para recorrer la rosaleda, la sección de flora autóctona y el invernadero de Cuningham House conviene reservar entre dos y tres horas. Las puertas abren ahora a las 7am, aunque el horario varía según la estación; consulte la web del ayuntamiento para saber a qué hora cierran este mes.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarlos?
     a: La primavera (septiembre–noviembre) trae la floración de los árboles y los narcisos; el verano (diciembre–febrero), las rosas en todo su esplendor; y el otoño (marzo–mayo), los colores de los árboles junto al río. En invierno, el gran atractivo es el cálido invernadero de Cuningham House.
   - q: ¿Qué más hay cerca?
-    a: Junto a las puertas de Rolleston Avenue se encuentran el Museo de Canterbury y el Arts Centre. Los paseos en batea salen de los Antigua Boat Sheds, en el extremo sur de los jardines, y a su alrededor se extiende el resto de Hagley Park.
+    a: Junto a las puertas de Rolleston Avenue se encuentra el Arts Centre. El Museo de Canterbury, al lado, está cerrado por obras, con una sede temporal gratuita en 66 Gloucester Street. Los paseos en batea salen de los Antigua Boat Sheds, en el extremo sur de los jardines, y a su alrededor se extiende el resto de Hagley Park.
 ---
 
 ## En el meandro del río
@@ -74,6 +74,6 @@ Los paseos en batea por el Avon salen de los Antigua Boat Sheds, en el extremo s
 
 ## Más allá de las puertas
 
-Los jardines son un buen punto de partida para pasar media jornada a pie. Al lado mismo, el Museo de Canterbury y los edificios de piedra neogóticos del Arts Centre, Te Matatiki Toi Ora, flanquean Rolleston Avenue y Worcester Boulevard. Unas manzanas más al este se encuentra la Galería de Arte de Christchurch (Christchurch Art Gallery), Te Puna o Waiwhetū.
+Los jardines son un buen punto de partida para pasar media jornada a pie. Al lado mismo, los edificios de piedra neogóticos del Arts Centre, Te Matatiki Toi Ora, flanquean Worcester Boulevard. El Museo de Canterbury, junto a las puertas, está cerrado por obras; su sede temporal gratuita, en 66 Gloucester Street, a pocos minutos a pie, abre todos los días. Unas manzanas más al este se encuentra la Galería de Arte de Christchurch (Christchurch Art Gallery), Te Puna o Waiwhetū.
 
 A sus espaldas, Hagley Park se abre en amplios campos de deporte y caminos arbolados para pasear o ir en bicicleta. Y si un solo jardín le sabe a poco, Mona Vale y Riccarton Bush, los otros jardines históricos de la ciudad, quedan a pocos minutos en coche hacia el oeste.

@@ -1,9 +1,6 @@
 ---
 title: 'Promenade du Paillon: Nice Travel Guide'
-description: >-
-  The Promenade du Paillon is a 12-hectare ribbon of parkland that cuts through
-  the heart of Nice, linking Place Masséna to the Museum of Modern and
-  Contemporary Art (MAMAC) and the Nice Acropolis.
+description: The Promenade du Paillon is a 20-hectare ribbon of parkland through the heart of Nice, running from the seafront past Place Masséna and the Museum of Modern and Contemporary Art (MAMAC) to the Palais des Expositions.
 country: France
 region: Nice
 category: attraction
@@ -39,28 +36,21 @@ place:
 tags:
   - nice
   - top attraction
-quickAnswer: >-
-  The Promenade du Paillon is a 12-hectare ribbon of parkland that cuts through
-  the heart of Nice, linking Place Masséna to the Museum of Modern and
-  Contemporary Art (MAMAC) and the Nice Acropolis. Come in the morning or early
-  evening to avoid the after-school and weekend crush around the mirror pool and
-  playgrounds, and budget an hour to walk it end to end, longer if you have kids
-  in tow. It's free, always open, and best paired with a coffee on Place Masséna
-  or a wander into the Old Town, just steps away.
+quickAnswer: The Promenade du Paillon is a 20-hectare ribbon of parkland through the heart of Nice, running from the seafront past Place Masséna and the Museum of Modern and Contemporary Art (MAMAC) to the Palais des Expositions. Come in the morning or early evening to avoid the after-school and weekend crush around the mirror pool and playgrounds, and budget an hour for the stretch between the sea and MAMAC, longer if you have kids in tow. It's free and opens daily at 7am, closing at 9pm from October to March and at 11pm from April to September. Pair it with a coffee on Place Masséna or a wander into the Old Town, just steps away.
 faq:
   - q: How do I get to the Promenade du Paillon?
     a: Take Tram 1 to the Masséna stop, right at the park's southern entrance, or walk about 15 minutes downhill from Gare de Nice-Ville train station.
   - q: Is there an entrance fee?
-    a: No, it's a free public park with no set hours. You can walk through at any time.
+    a: No, it's a free public park. It opens daily at 7am and closes at 9pm from October to March and at 11pm from April to September.
   - q: How long should I spend there?
-    a: Walking the full length takes 20-25 minutes; allow an hour if you want to sit by the mirror pool or let kids use the play area.
+    a: Walking from the sea to MAMAC takes 20-25 minutes; allow an hour if you want to sit by the mirror pool or let kids use the play area. Add time if you go on through the newer section to the Palais des Expositions.
   - q: When is it least crowded?
     a: Early morning is calmest. Weekend afternoons and after school hours (roughly mid-afternoon onward) see the heaviest crowds around the mirror pool and playgrounds.
   - q: What else is nearby?
-    a: The Old Town (Vieux Nice) and Cours Saleya market are a few minutes' walk east, MAMAC modern art museum sits at the park's northern end, and Place Masséna anchors the southern entrance.
+    a: The Old Town (Vieux Nice) and Cours Saleya market are a few minutes' walk east, and Place Masséna anchors the southern entrance. To the north, the park passes the MAMAC modern art museum, which reopened on 22 December 2026.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 
@@ -70,13 +60,19 @@ It's not a wilderness escape (it's civic space, built to be used), but the varie
 
 ## Getting there
 
-The park's southern end starts right at Place Masséna, a two-minute walk from Nice's main tram line (Massena stop, Tram 1), and from there it's flat, shaded walking all the way north toward the Nice Acropolis and Palais des Congrès. If you're coming from the train station, Gare de Nice-Ville, it's about a 15-minute walk downhill, or one tram stop. The Old Town (Vieux Nice) sits just to the east, so most visitors fold the Promenade into a loop with the Cours Saleya market and the Colline du Château.
+The park crosses Place Masséna near its southern end, a two-minute walk from Nice's main tram line (Masséna stop, Tram 1), and from there it's flat, shaded walking north past MAMAC to the Palais des Expositions.
+
+If you're coming from the train station, Gare de Nice-Ville, it's about a 15-minute walk downhill, or two stops on Tram 1. The Old Town (Vieux Nice) sits just to the east, so most visitors fold the Promenade into a loop with the Cours Saleya market and the Colline du Château.
 
 ## What to see
 
 Break the walk into its sections rather than trying to see it all at once. Nearest the sea, the Jardin Albert 1er and the fountains near Place Masséna give way to the reflecting pool and play area, the most photographed stretch, especially at dusk when the water catches the light from the surrounding buildings. Further north, past Rue de la Préfecture, the park turns leafier and quieter, with a dedicated children's playground, a skate spot, and stretches of lawn where locals actually sit and eat lunch rather than just pass through.
 
-At the northern end, the Promenade opens onto MAMAC, Nice's modern art museum housed in a striking cube of white marble and glass, and the Nice Acropolis convention centre. The whole walk end to end takes about 20-25 minutes without stopping; give yourself an hour if you want to actually sit, watch the fountains, or let kids loose in the play area.
+The older part of the park ends at MAMAC, Nice's modern art museum in white marble and glass. It reopened on 22 December 2026 after nearly three years, with its collection on two floors and the entrance on the park side. One floor and the roof terrace are still closed, and the museum is shut on Mondays.
+
+Beyond MAMAC, the park now carries on to the Palais des Expositions. The Acropolis convention centre that stood here is gone. In its place, an 8-hectare extension opened on 18 October 2025, with thousands of new trees, forest-style playgrounds, a fitness course and pétanque courts.
+
+The walk from the sea to MAMAC takes about 20-25 minutes without stopping; give yourself an hour if you want to actually sit, watch the fountains, or let kids loose in the play area.
 
 ## When to go
 
@@ -88,6 +84,8 @@ Spring and early autumn are the most comfortable seasons; summer midday can be b
 
 Treat the Promenade as a through-route, not a destination in itself. That's how locals use it, cutting between the Old Town, Place Masséna, and the museum quarter rather than lingering at any one spot. If you do want to sit, head for the shaded lawns north of Rue de la Préfecture rather than the open pool area, which is where the crowds concentrate.
 
-There's nothing to buy or book, it's simply an open public park, so the only real etiquette is keeping to the edges of the mirror pool if you're not one of the kids splashing through it, and giving space to the joggers and cyclists who use the paths as a genuine commuting route morning and evening. The most common visitor mistake is rushing the whole length in ten minutes for photos and missing that the park changes character block by block, the calm, tree-heavy northern end near MAMAC feels almost nothing like the busy fountain plaza by Place Masséna.
+There's nothing to buy or book, it's simply an open public park, so the only real etiquette is keeping to the edges of the mirror pool if you're not one of the kids splashing through it, and giving space to the joggers and cyclists who use the paths as a genuine commuting route morning and evening.
+
+The most common visitor mistake is rushing through just to take photos and missing that the park changes character block by block. The calm, tree-heavy stretch near MAMAC feels almost nothing like the busy fountain plaza by Place Masséna.
 
 If you're travelling with children, the play area and fountain jets are the draw, but go earlier in the day if you want them to yourselves.

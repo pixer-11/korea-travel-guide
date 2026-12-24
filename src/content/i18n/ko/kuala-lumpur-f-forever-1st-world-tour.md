@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-f-forever-1st-world-tour
-srcHash: 'ded36acd9cd1'
+srcHash: '5923199f8c6a'
 title: F✦FOREVER 첫 월드 투어 쿠알라룸푸르 공연 안내
 description: F4 출신 언승욱·오건호·주유민이 메이데이(오월천)의 아신과 함께 결성한 슈퍼그룹 F✦FOREVER는 첫 월드 투어 쿠알라룸푸르 공연 일정을 2026년 8월 7일, 장소를 부킷 잘릴의 악시아타 아레나로 잡았습니다.
 quickAnswer: F4 출신 언승욱·오건호·주유민이 메이데이(오월천)의 아신과 함께 결성한 슈퍼그룹 F✦FOREVER는 첫 월드 투어 쿠알라룸푸르 공연 일정을 2026년 8월 7일로 잡았습니다. 장소는 부킷 잘릴(Bukit Jalil)의 악시아타 아레나(Axiata Arena)였습니다. 티켓 판매는 공식 프로모터와 공인 예매처를 통해 이루어졌습니다.

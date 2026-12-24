@@ -43,7 +43,7 @@ Robb Report already named it among the 10 Best New Restaurants in America for 20
 
 Walk in and you're not handed a sprawling menu of options. You're handed four courses, decided by the kitchen, built around whatever produce is hitting its peak that week. That's the whole idea: no filler, no extended à la carte detour, just a compact arc from opening course to dessert that's meant to be eaten in one sitting rather than picked apart.
 
-Because the menu turns over with the seasons, what you eat in early spring won't be what a friend eats in late summer (which is part of the draw for regulars who treat it as a recurring reservation rather than a one-time destination. Given how new the restaurant is and how often the menu shifts, this isn't a place where a guide can responsibly promise specific dishes or prices) treat any description you read elsewhere as a snapshot, and expect the kitchen to have moved on by the time you sit down.
+Because the menu turns over with the seasons, what you eat in early spring won't be what a friend eats in late summer, which is part of the draw for regulars who treat it as a recurring reservation rather than a one-time destination. Given how new the restaurant is and how often the menu shifts, this isn't a place where a guide can responsibly promise specific dishes or prices. Treat any description you read elsewhere as a snapshot, and expect the kitchen to have moved on by the time you sit down.
 
 ## Getting a table
 
@@ -59,6 +59,6 @@ A four-course, chef-directed format like this tends to run long by design. Expec
 
 Angelenos who chase new openings like this one tend to do a few things differently than out-of-town visitors. First, they book the moment a table opens rather than waiting to see reviews trickle in, by the time a place is written up in a national "best new restaurants" list, the good weekend slots are already gone, so a Tuesday or Wednesday reservation is your realistic best shot in the near term.
 
-Second, they dress for the room, not for a special occasion blowout (LA fine-dining tends to skew smart-casual rather than formal, even at this level. Third, payment and tipping follow standard American restaurant convention here: card is the default, and a gratuity in the usual range is added or expected as with any full-service tasting menu) ask when you book if service is already included, since some tasting-format restaurants build it into the price.
+Second, they dress for the room, not for a special occasion blowout. LA fine-dining tends to skew smart-casual rather than formal, even at this level. Third, payment and tipping follow standard American restaurant convention here: card is the default, and a gratuity in the usual range is added or expected as with any full-service tasting menu. Ask when you book if service is already included, since some tasting-format restaurants build it into the price.
 
 The single most common mistake newcomers make with any hot, just-opened restaurant like this is assuming they can decide last-minute; with Lielle's early buzz and awards recognition, spontaneity is the one thing the reservation book won't reward right now.

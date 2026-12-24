@@ -137,6 +137,9 @@ const posts = defineCollection({
         // the human-readable reason; while present, every hours writer
         // (backfill-place-details, refresh) must leave openingHours alone.
         hoursOmitted: z.string().optional(),
+        // openingHours typed in from this official page because Google's are wrong
+        // (scripts/lib/hours-owner.mjs); the weekly refresh leaves them alone.
+        hoursSource: z.string().url().optional(),
         // Real foot-traffic (BestTime.app) — honest quiet/busy hours, 24h clock.
         // Never model-invented; absent when BestTime has no forecast for a venue.
         busyness: z

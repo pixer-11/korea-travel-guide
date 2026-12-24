@@ -86,7 +86,7 @@ Late afternoon, an hour or two before closing, is the other good window, when th
 
 This is one of Delhi's most-visited monuments, not a quiet secret, so plan around that rather than expecting solitude. Buy your ticket online in advance where possible, it saves time at the counter and lets you walk straight to security. Arrive right at opening if you can; by mid-morning on weekends and holidays the plinth and main chamber fill with tour groups and school trips, and the reflecting-pool view gets crowded with people angling for photos.
 
-Carry a bottle of water and a hat (there's little shade once you're past the garden treeline. Modest dress is appreciated, as it's a mausoleum complex adjoining an active dargah, though there's no formal dress code enforced at the tomb itself. Payment at the ticket counter is generally by card or UPI as well as cash. Once inside, resist the urge to just photograph the main dome and leave) the quieter corners, like the Isa Khan enclosure just past the entrance, are where you get the building almost to yourself even at busy times.
+Carry a bottle of water and a hat. There's little shade once you're past the garden treeline. Modest dress is appreciated, as it's a mausoleum complex adjoining an active dargah, though there's no formal dress code enforced at the tomb itself. Payment at the ticket counter is generally by card or UPI as well as cash. Once inside, resist the urge to just photograph the main dome and leave. The quieter corners, like the Isa Khan enclosure just past the entrance, are where you get the building almost to yourself even at busy times.
 
 Guides cluster near the entrance and can be hired on the spot; agreeing on a price before you start is standard practice.
 

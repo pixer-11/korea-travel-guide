@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-sienna-spiro-my-house-tour
-srcHash: '3f5a9fefb5f4'
+srcHash: 'a846e80ab3b9'
 title: Sienna Spiro「My House」巡演新加坡站：日期、门票与场馆
 description: Sienna Spiro「My House」巡演新加坡站仅演一晚，日期为2027年1月11日，地点在史丹福路（Stamford Road）的首都戏院（Capitol Theatre）。
 quickAnswer: Sienna Spiro「My House」巡演新加坡站仅演一晚，日期为2027年1月11日，地点在史丹福路（Stamford Road）的首都戏院（Capitol Theatre）。门票与演出详情均发布在新加坡Ticketmaster（ticketmaster.sg）上，前往场馆通常搭乘地铁至政府大厦站（City Hall）。
@@ -48,7 +48,7 @@ faq:
 
 - **政府大厦地铁站**（City Hall，南北线与东西线）：距离最近的大型换乘站，步行几分钟即到
 - **滨海艺术中心地铁站**（Esplanade，环线）：向东步行不远，部分路段有遮蔽
-- **百胜地铁站**（Bras Basah，环线）：出站处靠近百胜路（Bras Basah Road）新加坡美术馆一端
+- **百胜地铁站**（Bras Basah，环线）：出站处位于百胜路（Bras Basah Road），紧邻新加坡管理大学（SMU）
 
 地铁闸机支持非接触式银行卡，所以大多数游客无需另购交通卡。散场后，史丹福路上等出租车和Grab的队伍很快就会排长。不少观众会先步行到政府大厦或来福士城（Raffles City），再从那里叫车。
 

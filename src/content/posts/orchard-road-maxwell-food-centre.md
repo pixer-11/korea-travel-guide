@@ -80,11 +80,11 @@ updatedDate: '2026-10-16'
 
 ## Why this guide exists
 
-Search "where to eat near Orchard Road" and Maxwell Food Centre often comes up (but it's worth being upfront: this hawker centre sits in Chinatown, not Orchard Road proper. It's a fixture of Singapore's food scene and a genuinely worthwhile detour from an Orchard-based stay, roughly 15-20 minutes away by train. Think of this as the honest version of "near Orchard Road") close enough for a half-day food trip, not a walkable lunch stop.
+Search "where to eat near Orchard Road" and Maxwell Food Centre often comes up, but it's worth being upfront: this hawker centre sits in Chinatown, not Orchard Road proper. It's a fixture of Singapore's food scene and a genuinely worthwhile detour from an Orchard-based stay, roughly 15-20 minutes away by train. Think of this as the honest version of "near Orchard Road": close enough for a half-day food trip, not a walkable lunch stop.
 
 ## Getting there from Orchard Road
 
-From Orchard MRT (North-South Line, red), ride four stops to Chinatown MRT (Downtown Line/North-East Line interchange) (no transfers needed if you catch the right service, or one change at Dhoby Ghaut. Exit A or E puts you within a five-minute walk of the hawker centre at 1 Kadayanallur Street, on the edge of the Tanjong Pagar/Chinatown conservation district. A taxi or ride-hail from Orchard Road takes about 10-15 minutes depending on traffic and costs a modest flat fare) reasonable for a group but the MRT is cheaper and often faster at peak hours.
+From Orchard MRT (North-South Line, red), ride four stops to Chinatown MRT (Downtown Line/North-East Line interchange), no transfers needed if you catch the right service, or one change at Dhoby Ghaut. Exit A or E puts you within a five-minute walk of the hawker centre at 1 Kadayanallur Street, on the edge of the Tanjong Pagar/Chinatown conservation district. A taxi or ride-hail from Orchard Road takes about 10-15 minutes depending on traffic and costs a modest flat fare, reasonable for a group but the MRT is cheaper and often faster at peak hours.
 
 ## What to eat
 
@@ -104,5 +104,5 @@ Lunch (roughly 11:30am-1:30pm) and dinner (6:30pm-8pm) are the peak crush, with 
 
 Maxwell is thoroughly discovered, it draws tour groups, guidebooks, and long queues daily, so there's no point pretending it's a secret. The way regulars handle it is by timing visits outside the two lunch/dinner peaks and by scouting a stall's queue length before deciding whether to wait or pivot to a shorter one nearby; the food quality across many stalls is high enough that skipping the single most famous line rarely means a worse meal.
 
-Order by pointing at the dish name on the signboard or simply saying the dish name (e.g., "chicken rice, small") (stall assistants are used to quick, no-frills ordering and appreciate visitors who've decided before reaching the counter. Carry small bills and coins for cash-only stalls, and treat the centre as a stop on a longer Chinatown walk) Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are all within a short stroll, making it easy to combine the detour from Orchard Road into a fuller afternoon.
+Order by pointing at the dish name on the signboard or simply saying the dish name (e.g., "chicken rice, small"). Stall assistants are used to quick, no-frills ordering and appreciate visitors who've decided before reaching the counter. Carry small bills and coins for cash-only stalls, and treat the centre as a stop on a longer Chinatown walk. Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are all within a short stroll, making it easy to combine the detour from Orchard Road into a fuller afternoon.
 

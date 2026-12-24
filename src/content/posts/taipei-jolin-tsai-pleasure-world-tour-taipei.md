@@ -43,9 +43,10 @@ faq:
   - q: Where do visiting fans usually stay?
     a: Xinyi District and the Zhongxiao Dunhua area are both within walking distance of the Dome. Fans travelling on by high-speed rail tend to stay near Taipei Main Station, a direct Blue Line ride away.
   - q: What is there to do near Taipei Dome before a show?
-    a: Songshan Cultural and Creative Park is next door. Sun Yat-sen Memorial Hall is a short walk south, the food lanes around Zhongxiao Dunhua are close by, and Taipei 101 is about 20 minutes away on foot.
+    a: Songshan Cultural and Creative Park is next door. The park around Sun Yat-sen Memorial Hall is a short walk south (the hall itself is closed for renovation), the food lanes around Zhongxiao Dunhua are close by, and Taipei 101 is about 20 minutes away on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Six nights in her home city
@@ -78,7 +79,7 @@ After the encore, Sun Yat-sen Memorial Hall Station fills up and staff hold peop
 The Dome is surrounded by places to fill the hours around a show:
 
 - **Songshan Cultural and Creative Park:** next door, in a Japanese-era tobacco factory, with design shops, exhibitions and a pond-side courtyard.
-- **Sun Yat-sen Memorial Hall:** a short walk south, with open plazas where fans gather.
+- **Sun Yat-sen Memorial Hall park:** a short walk south. The hall itself has been closed for renovation since February 2024, but the park around it stays open.
 - **Zhongxiao Dunhua lanes:** the side streets off Dunhua South Road are packed with noodle shops, cafés and late-opening dessert spots.
 - **Taipei 101 and Xinyi's malls:** about a 20-minute walk southeast.
 

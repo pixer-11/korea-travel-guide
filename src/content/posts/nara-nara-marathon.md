@@ -34,10 +34,11 @@ faq:
   - q: Is the Nara Marathon a fast course?
     a: No. It is known as a hilly race because the course climbs out of the Nara basin. Most runners treat it as a scenic December race rather than a personal-best attempt.
   - q: What is there to see nearby after the race?
-    a: Nara Park and its deer, Todai-ji's Great Buddha Hall, Kofuku-ji's pagoda and the old merchant quarter of Nara-machi are all within walking distance of the city centre.
+    a: Nara Park and its deer, Todai-ji's Great Buddha Hall, Kofuku-ji and the old merchant quarter of Nara-machi are all within walking distance of the city centre. Kofuku-ji's pagoda is hidden inside a covering structure for repairs until about March 2034, but the temple's halls are open.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## A December race past temple gates

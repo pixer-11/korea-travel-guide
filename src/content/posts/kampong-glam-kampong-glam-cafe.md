@@ -81,7 +81,7 @@ With a 4.2 rating across more than 3,100 reviews and a wallet-friendly price lev
 
 ## Getting there
 
-The nearest MRT station is Bugis, served by the East-West Line and Downtown Line (take Exit C and walk roughly 8-10 minutes north along Victoria Street, then turn into Bussorah Street. Alternatively, Nicoll Highway on the Circle Line is a similar walking distance from the east. Bussorah Street itself is pedestrianized, so once you're on it, there's no traffic to dodge) just souvenir shops, perfume boutiques, and cafes lining both sides up to the mosque steps.
+The nearest MRT station is Bugis, served by the East-West Line and Downtown Line. Take Exit C and walk roughly 8-10 minutes north along Victoria Street, then turn into Bussorah Street. Alternatively, Nicoll Highway on the Circle Line is a similar walking distance from the east. Bussorah Street itself is pedestrianized, so once you're on it, there's no traffic to dodge, just souvenir shops, perfume boutiques, and cafes lining both sides up to the mosque steps.
 
 If you're coming from Little India or the Arab Street shopping stretch, it's a flat 10-minute walk either way, making it an easy add-on rather than a special trip.
 
@@ -103,5 +103,5 @@ This is a well-known, well-trafficked spot rather than an undiscovered find, so 
 
 There's typically no reservation system for casual cafes like this. It's walk-in, and if seating's full, a short wait outside is normal.
 
-The etiquette mistake visitors most often make is treating Bussorah Street purely as a food strip and rushing through (slow down and look up at the shophouse detailing, and remember Sultan Mosque is an active place of worship, so keep voices down and dress modestly if you plan to step inside, especially outside of prayer times. Ordering is simple and English-friendly, so there's no language barrier to navigate) just point at the menu board or counter display, which is standard practice at casual eateries throughout the district.
+The etiquette mistake visitors most often make is treating Bussorah Street purely as a food strip and rushing through. Slow down and look up at the shophouse detailing, and remember Sultan Mosque is an active place of worship, so keep voices down and dress modestly if you plan to step inside, especially outside of prayer times. Ordering is simple and English-friendly, so there's no language barrier to navigate. Just point at the menu board or counter display, which is standard practice at casual eateries throughout the district.
 

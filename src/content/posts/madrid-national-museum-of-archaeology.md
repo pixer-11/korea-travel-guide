@@ -92,7 +92,7 @@ The museum sits at Calle de Serrano, 13, in Salamanca, directly beside the Bibli
 
 ## What to see
 
-Start on the lower floor with prehistory and the Iberian pieces (the Dama de Elche and Dama de Baza are here, two of the most-recognized sculptures in Spanish archaeology, both worth slowing down for. The Roman galleries hold mosaics pulled from villas around the country, along with bronzes and glasswork that show how thoroughly Romanized Hispania became. Don't skip the reproduction of the Altamira cave paintings in the basement) the original cave in Cantabria is closed to casual visitors, so this scaled replica, with its bison rendered in ochre and charcoal, is as close as most people will get.
+Start on the lower floor with prehistory and the Iberian pieces. The Dama de Elche and Dama de Baza are here, two of the most-recognized sculptures in Spanish archaeology, both worth slowing down for. The Roman galleries hold mosaics pulled from villas around the country, along with bronzes and glasswork that show how thoroughly Romanized Hispania became. Don't skip the reproduction of the Altamira cave paintings in the basement. The original cave in Cantabria is closed to casual visitors, so this scaled replica, with its bison rendered in ochre and charcoal, is as close as most people will get.
 
 The Islamic and medieval rooms upstairs are quieter but shouldn't be rushed: the ataifor bowls and carved ivories from Al-Andalus are some of the finest Islamic-era pieces on public display in Spain.
 
@@ -108,6 +108,6 @@ Retiro park is a five-to-ten-minute walk south, good for decompressing afterward
 
 ## How to visit like a local
 
-Locals treat this as an evening museum rather than a morning one (the collection rewards a slower, later visit when the school groups and tour clusters from earlier in the day have cleared out. Buy tickets online in advance if you can; it saves time at the entrance, though walk-up admission is usually fine outside peak weekend hours. Cash isn't really necessary) card and contactless are standard for tickets and the small museum shop.
+Locals treat this as an evening museum rather than a morning one. The collection rewards a slower, later visit when the school groups and tour clusters from earlier in the day have cleared out. Buy tickets online in advance if you can; it saves time at the entrance, though walk-up admission is usually fine outside peak weekend hours. Cash isn't really necessary. Card and contactless are standard for tickets and the small museum shop.
 
 There's no strict dress code or photography ban in most galleries, but flash is typically restricted around the more fragile pieces, so check signage as you go. The mistake most first-time visitors make is treating this like a quick one-hour stop before rushing to the Prado. The collection is deep enough that rushing means missing entire wings, particularly the Islamic and medieval galleries upstairs, which get skipped far more than they should.

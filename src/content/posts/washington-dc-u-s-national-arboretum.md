@@ -98,7 +98,7 @@ This is a very popular stop on DC itineraries, and it shows: weekend afternoons,
 
 ## How to visit like a local
 
-Treat it as a driving-and-walking loop rather than a single stroll (get a paper map at the Administration Building or check the posted map at the entrance, then drive between the Capitol Columns, the bonsai museum, and Mount Hamilton, parking at each and walking the short trails around them. Entry is free and there's no ticket line or booking system, so there's nothing to reserve in advance) just show up.
+Treat it as a driving-and-walking loop rather than a single stroll. Get a paper map at the Administration Building or check the posted map at the entrance, then drive between the Capitol Columns, the bonsai museum, and Mount Hamilton, parking at each and walking the short trails around them. Entry is free and there's no ticket line or booking system, so there's nothing to reserve in advance. Just show up.
 
 Because it's a working federal facility, it closes earlier than most parks (confirm current hours before you go, as they shift seasonally) and closes entirely on Christmas Day. The single biggest mistake visitors make is underestimating the distances between collections and trying to see everything on foot in an afternoon; pick two or three highlights rather than attempting the whole 446 acres.
 

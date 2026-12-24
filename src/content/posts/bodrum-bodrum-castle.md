@@ -70,7 +70,7 @@ updatedDate: '2026-11-28'
 
 ## Why go
 
-Bodrum Castle doesn't announce itself with a grand approach road or a ticket plaza visible from miles away (you round the curve of the harbor promenade, past the fishing boats and gulet charters, and it's simply there: a fortress of grey-gold stone rising straight out of the Aegean, its towers named for the nations that built them. The Knights Hospitaller of St. John raised it in the early 1400s using stones scavenged from the nearby Mausoleum at Halicarnassus, one of the Seven Wonders of the Ancient World), so the walls themselves are a kind of ancient recycling project, and you can still spot carved fragments and coats of arms embedded in the masonry as you walk the ramparts.
+Bodrum Castle doesn't announce itself with a grand approach road or a ticket plaza visible from miles away. You round the curve of the harbor promenade, past the fishing boats and gulet charters, and it's simply there: a fortress of grey-gold stone rising straight out of the Aegean, its towers named for the nations that built them. The Knights Hospitaller of St. John raised it in the early 1400s using stones scavenged from the nearby Mausoleum at Halicarnassus, one of the Seven Wonders of the Ancient World, so the walls themselves are a kind of ancient recycling project, and you can still spot carved fragments and coats of arms embedded in the masonry as you walk the ramparts.
 
 The castle splits the town's two bays, so almost every angle inside gives you a different postcard: yachts on one side, the old Turkish quarter on the other.
 
@@ -94,7 +94,7 @@ This is a very popular stop for both independent travelers and cruise-ship group
 
 Buy or check tickets online in advance where possible to skip the queue at the gate, with this many annual visitors, the ticket line is the single biggest time-waster. Wear proper shoes: the ramparts and tower staircases are uneven worn stone, not flat museum flooring, and flip-flops make the steeper sections genuinely awkward. Most visitors pay by card these days, though carrying some cash is sensible for small purchases at nearby stalls.
 
-There's no bargaining or special etiquette required inside the museum itself, but do be quiet and respectful in the shipwreck halls (they're dimly lit and designed for slow viewing, not photo rushes. The mistake most first-timers make is treating this as a quick 30-minute photo stop; the underwater archaeology collection is genuinely one of the best of its kind in the world, and rushing it means missing the Uluburun exhibit entirely. Since this isn't an undiscovered spot, don't expect solitude) the reward here is the site itself, not exclusivity.
+There's no bargaining or special etiquette required inside the museum itself, but do be quiet and respectful in the shipwreck halls. They're dimly lit and designed for slow viewing, not photo rushes. The mistake most first-timers make is treating this as a quick 30-minute photo stop; the underwater archaeology collection is genuinely one of the best of its kind in the world, and rushing it means missing the Uluburun exhibit entirely. Since this isn't an undiscovered spot, don't expect solitude. The reward here is the site itself, not exclusivity.
 
 ## Nearby
 

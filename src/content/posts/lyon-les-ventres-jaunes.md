@@ -84,7 +84,7 @@ It's the kind of interior that doesn't perform "rustic", it simply is, worn in b
 
 ## What's on the plate
 
-This is homestyle Lyonnais cooking, the kind built for appetite rather than plating contests. Expect the city's signature dishes done properly: quenelle de brochet drowned in a rich crayfish (nantua) sauce, andouillette grilled and sauced with mustard, saucisson lyonnais with warm potatoes, and gratins that arrive bubbling and too hot to touch for the first five minutes. Portions lean generous, and the pricing sits in the mid-range bracket (not cheap, but fair for the quality and quantity you get, and firmly in line with what you'd expect from a traditional bouchon rather than a tourist trap charging for atmosphere alone. Save room, or don't order a starter) the mains alone can be a full meal.
+This is homestyle Lyonnais cooking, the kind built for appetite rather than plating contests. Expect the city's signature dishes done properly: quenelle de brochet drowned in a rich crayfish (nantua) sauce, andouillette grilled and sauced with mustard, saucisson lyonnais with warm potatoes, and gratins that arrive bubbling and too hot to touch for the first five minutes. Portions lean generous, and the pricing sits in the mid-range bracket, not cheap, but fair for the quality and quantity you get, and firmly in line with what you'd expect from a traditional bouchon rather than a tourist trap charging for atmosphere alone. Save room, or don't order a starter. The mains alone can be a full meal.
 
 ## Getting there
 
@@ -102,7 +102,7 @@ If you're hoping for a table without a wait, aim for a weekday lunch right at 11
 
 This is a well-known address, not a hidden one, it draws a loyal, mixed crowd of regulars and visitors, and word has clearly gotten around, so don't expect to slip in on a whim during peak hours. Reserve ahead, especially for Friday and Saturday dinner, since walk-ins can mean a long wait in the doorway. If you didn't book, your best shot is showing up the moment service opens at 11:30am or 6:30pm.
 
-Order the way regulars do: skip anything resembling a shortcut menu and go straight for the quenelle nantua or the andouillette, share a gratin dauphinois on the side, and pace yourself (Lyonnais meals here are built in courses, not rushed. Payment is by card or cash as usual in French restaurants; a service charge is already included in French dining by law, so tipping is a small optional rounding-up rather than an expectation. Dress is casual) this is a place for eating well, not for dressing up.
+Order the way regulars do: skip anything resembling a shortcut menu and go straight for the quenelle nantua or the andouillette, share a gratin dauphinois on the side, and pace yourself. Lyonnais meals here are built in courses, not rushed. Payment is by card or cash as usual in French restaurants; a service charge is already included in French dining by law, so tipping is a small optional rounding-up rather than an expectation. Dress is casual. This is a place for eating well, not for dressing up.
 
 ## Nearby to pair with your visit
 

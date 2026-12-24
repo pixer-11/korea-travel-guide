@@ -117,7 +117,7 @@ If you can, aim for a weekday morning, ideally before 10am: stalls are already o
 
 ## How to visit like a local
 
-Come with small bills and coins (most stalls are cash-first, though card acceptance has grown at the larger shops; don't assume every vendor takes cards. There's no tipping at any stall, ever. Point-and-order is completely normal if your Korean is limited) vendors are used to gesturing customers, and saying "juseyo" ("please give me [this]") after pointing gets you a long way.
+Come with small bills and coins. Most stalls are cash-first, though card acceptance has grown at the larger shops; don't assume every vendor takes cards. There's no tipping at any stall, ever. Point-and-order is completely normal if your Korean is limited. Vendors are used to gesturing customers, and saying "juseyo" ("please give me [this]") after pointing gets you a long way.
 
 Skip the urge to photograph vendors up close without asking; a quick nod or "gwaenchanayo?" (is it okay?) before snapping a shot goes over far better. The mistake most visitors make is treating this like a sightseeing stop and rushing through in ten minutes, locals treat it as a browsing, grazing experience, buying a little from several stalls rather than a lot from one.
 

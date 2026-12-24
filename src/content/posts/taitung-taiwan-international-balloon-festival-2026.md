@@ -58,7 +58,7 @@ Shuttle routes, times, and any shuttle fees are adjusted year to year.
 
 The core ritual is the mass balloon launch, usually staged at first light when the air is coolest and stillest, winds tend to pick up later in the morning, which is why organizers favor a dawn window. The fabric spreads out across the field, fans and burners inflate the envelopes, and the sky slowly fills with tethered and free-flying balloons in a wide range of shapes, from classic teardrops to the festival's oversized character balloons.
 
-Some mornings offer tethered balloon rides that lift a basket a short distance off the ground for photos over the highland (a separate ticketed activity from the free-flight launches, and one that depends on wind conditions. Evenings bring the Night Glow, when grounded balloons are lit from within in sequence with music and, on select nights, drone shows choreographed over the field) a different, more atmospheric experience than the morning launch.
+Some mornings offer tethered balloon rides that lift a basket a short distance off the ground for photos over the highland, a separate ticketed activity from the free-flight launches, and one that depends on wind conditions. Evenings bring the Night Glow, when grounded balloons are lit from within in sequence with music and, on select nights, drone shows choreographed over the field, a different, more atmospheric experience than the morning launch.
 
 The closing ceremony on August 20 is typically the festival's biggest single day, with an elevated lineup of balloons and evening programming, and it is also the most crowded date by far.
 

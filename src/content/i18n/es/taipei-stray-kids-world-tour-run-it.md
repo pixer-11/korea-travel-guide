@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-stray-kids-world-tour-run-it
-srcHash: 'f8a049cb989e'
+srcHash: '4c380a328644'
 title: 'Stray Kids World Tour RUN IT en Taipéi: fecha, entradas y recinto'
 description: El 12 de diciembre de 2026, la gira mundial RUN IT de Stray Kids llega al Taipei Dome, situado en el distrito de Xinyi de Taipéi.
 quickAnswer: El 12 de diciembre de 2026, la gira mundial RUN IT de Stray Kids hará parada en el Taipei Dome, en el distrito de Xinyi de Taipéi. Junto al estadio se encuentra la estación de MRT Sun Yat-sen Memorial Hall, en la línea Bannan (azul). Los canales oficiales del organizador publican toda la información sobre entradas y condiciones de acceso.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde se celebra el concierto RUN IT de Stray Kids en Taipéi?
     a: El sábado 12 de diciembre de 2026, en el Taipei Dome, en el distrito de Xinyi de Taipéi.
   - q: ¿Cuál es la estación de MRT más cercana al Taipei Dome?
-    a: La estación Sun Yat-sen Memorial Hall (BL16), en la línea Bannan (azul). Desde la salida 5 se llega casi en línea recta al estadio. Una parada al oeste se encuentra Zhongxiao Dunhua (BL15), una alternativa muy habitual al terminar el concierto.
+    a: La estación Sun Yat-sen Memorial Hall (BL17), en la línea Bannan (azul). Desde la salida 5 se llega casi en línea recta al estadio. Una parada al oeste se encuentra Zhongxiao Dunhua (BL16), una alternativa muy habitual al terminar el concierto.
   - q: ¿Dónde se publican las normas sobre entradas y acceso?
     a: El organizador de la gira da a conocer en su web oficial y en sus redes sociales los planos de asientos, los canales de venta, los precios y las normas de acceso. Si compra a revendedores no oficiales, corre un riesgo real de recibir entradas duplicadas o falsas.
   - q: ¿El Taipei Dome es un recinto cubierto?
@@ -34,7 +34,7 @@ En Taiwán, las entradas para los grandes conciertos de K-pop suelen venderse a 
 
 ## Cómo llegar al Taipei Dome en MRT
 
-Casi todo el público llega en MRT. La estación más próxima es **Sun Yat-sen Memorial Hall (BL16)**, en la línea Bannan (azul). Desde la salida 5, la avenida Zhongxiao Este (Zhongxiao East Road) lleva casi en línea recta hasta el estadio.
+Casi todo el público llega en MRT. La estación más próxima es **Sun Yat-sen Memorial Hall (BL17)**, en la línea Bannan (azul). Desde la salida 5, la avenida Zhongxiao Este (Zhongxiao East Road) lleva casi en línea recta hasta el estadio.
 
 - **Zhongxiao Dunhua (BL15):** a una parada hacia el oeste y a entre 10–15 minutos a pie; muy práctica para escapar de la multitud al acabar el concierto
 - **Taipei City Hall (BL18):** a dos paradas hacia el este, cerca de Taipei 101 y de los hoteles de Xinyi

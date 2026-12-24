@@ -105,7 +105,7 @@ Winter mornings (November through February) are the most comfortable time weathe
 
 ## How to visit like a local
 
-Buy your ticket at the counter near the entrance (cash and card are both generally accepted, but carry some cash as a backup since card machines at heritage sites can be unreliable. Photography passes for cameras (not phones) usually cost extra, so decide before you queue whether you're bringing a proper camera in. Because this is a heavily trafficked stop on every Hyderabad itinerary, the single biggest mistake visitors make is treating it as a quick 20-minute add-on to Charminar) rushing the Khilwat Mubarak means missing the textile gallery and the car courtyard entirely, both of which reward slower viewing.
+Buy your ticket at the counter near the entrance. Cash and card are both generally accepted, but carry some cash as a backup since card machines at heritage sites can be unreliable. Photography passes for cameras (not phones) usually cost extra, so decide before you queue whether you're bringing a proper camera in. Because this is a heavily trafficked stop on every Hyderabad itinerary, the single biggest mistake visitors make is treating it as a quick 20-minute add-on to Charminar. Rushing the Khilwat Mubarak means missing the textile gallery and the car courtyard entirely, both of which reward slower viewing.
 
 Wear something that covers shoulders and knees comfortably; it's not strictly enforced everywhere, but the palace still functions as a heritage and event space and dressing modestly fits the setting. Give yourself a full two hours, go early, and save Laad Bazaar's bangle shopping for after. You'll want the energy for both.
 

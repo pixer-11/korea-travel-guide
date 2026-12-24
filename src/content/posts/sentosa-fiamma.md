@@ -84,7 +84,7 @@ A taxi or private-hire car directly from HarbourFront or the airport is the simp
 
 ## What to eat
 
-Fiamma leans into contemporary Italian cooking rather than a fixed regional cuisine (think handmade pasta, seafood crudo, wood-fired or grilled mains, and a wine list built for pairing across courses. Portions and plating are designed for a multi-course dinner rather than a quick bite, so come hungry and prepared to linger over antipasti, a pasta course, and a main. The restaurant's setting inside Capella also means the experience leans toward romantic or celebratory dinners) anniversaries, proposals, milestone birthdays, rather than a casual lunch stop between Sentosa attractions.
+Fiamma leans into contemporary Italian cooking rather than a fixed regional cuisine: think handmade pasta, seafood crudo, wood-fired or grilled mains, and a wine list built for pairing across courses. Portions and plating are designed for a multi-course dinner rather than a quick bite, so come hungry and prepared to linger over antipasti, a pasta course, and a main. The restaurant's setting inside Capella also means the experience leans toward romantic or celebratory dinners (anniversaries, proposals, milestone birthdays) rather than a casual lunch stop between Sentosa attractions.
 
 ## When to go
 

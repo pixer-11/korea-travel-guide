@@ -104,7 +104,7 @@ Souryana has become one of Ajman's most-reviewed restaurants, and the numbers ba
 
 ## What to eat
 
-Expect the backbone of Levantine grill cooking (shish tawook, kafta, lamb chops, and mixed grill platters served with garlic sauce (toum), pickles, and grilled tomatoes and peppers. Mezze plates like hummus, moutabal (smoky eggplant dip), tabbouleh, and fattoush are worth ordering to start, especially if you're sharing across a table. Souryana's bread) often baked fresh and served warm, is a highlight in its own right, frequently called out in reviews as a reason to return.
+Expect the backbone of Levantine grill cooking: shish tawook, kafta, lamb chops, and mixed grill platters served with garlic sauce (toum), pickles, and grilled tomatoes and peppers. Mezze plates like hummus, moutabal (smoky eggplant dip), tabbouleh, and fattoush are worth ordering to start, especially if you're sharing across a table. Souryana's bread, often baked fresh and served warm, is a highlight in its own right, frequently called out in reviews as a reason to return.
 
 Shawarma wraps and platters are also a strong pick for a faster, lighter meal if you're not in the mood for a full grill spread. Pair the meal with fresh juice or Arabic coffee to round it out the way locals typically do.
 

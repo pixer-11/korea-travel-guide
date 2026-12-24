@@ -55,6 +55,7 @@ faq:
     a: "Yes. There's a dedicated children's play area, the fishponds hold young visitors' attention, and the indoor, elevator-served layout works well with strollers."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Palms above the shop floors
@@ -117,8 +118,8 @@ The gardens fill a short stop, so plan what comes after. Downtown Calgary is com
 
 - **Stephen Avenue Walk:** restaurants and sandstone buildings on 8 Avenue SW, directly beside CORE.
 - **Calgary Tower:** a short walk south-east, with its observation deck over the city.
-- **Glenbow:** the city's major art museum, a few blocks east on Stephen Avenue.
-- **Olympic Plaza and City Hall:** further east along the same corridor.
+- **Glenbow:** the city's major art museum, a few blocks east on Stephen Avenue. It's closed for renovation and due to reopen in fall 2027.
+- **City Hall:** further east along the same corridor. Olympic Plaza in front of it is closed for rebuilding until 2028.
 - **Prince's Island Park:** a walk north toward the Bow River, for when the weather turns.
 
 Visit Devonian Gardens first, before the shops, for a calm start to a downtown day. Or end there in the late afternoon, before the 6pm close on weekdays and Saturdays.

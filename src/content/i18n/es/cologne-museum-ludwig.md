@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-museum-ludwig
-srcHash: '89f850ee7578'
+srcHash: '2fafaa61a6e9'
 title: 'Museo Ludwig: guía de viaje de Colonia (4.5★)'
 description: El Museo Ludwig se alza en la Heinrich-Böll-Platz, en pleno centro de Colonia, a dos minutos a pie de la catedral y de la estación central (Köln Hauptbahnhof). Con una valoración de 4.5★ (9,626 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: En la Heinrich-Böll-Platz, en pleno centro de Colonia, se encuentra el Museo Ludwig, a solo dos minutos a pie de la catedral y de la estación central (Köln Hauptbahnhof). Alberga la que fuera colección privada de Peter Ludwig, con arte pop, vanguardia rusa y uno de los mayores fondos de Picasso de Europa. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana hay mucha gente durante toda la jornada, de 10:00 a 18:00, conviene ir entre semana siempre que sea posible.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: Para la colección permanente, con Picasso, el arte pop, la vanguardia rusa y el expresionismo alemán, calcule entre dos y tres horas. Si hay en curso una gran exposición temporal, necesitará algo más.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: A pocos minutos a pie se encuentran la catedral de Colonia, el Museo Romano-Germánico (Römisch-Germanisches Museum), el puente Hohenzollern y el Rheingarten, el paseo que discurre junto al río.
+    a: A pocos minutos a pie se encuentran la catedral de Colonia, el puente Hohenzollern y el Rheingarten, el paseo que discurre junto al río. El Museo Romano-Germánico (Römisch-Germanisches Museum), justo al lado, está cerrado por renovación hasta 2030, y los hallazgos importantes de su colección se exponen en la Belgisches Haus, cerca de Neumarkt.
 ---
 
 ## Entre la catedral y el río
@@ -58,12 +58,12 @@ Llegar en tren es lo más cómodo. Salga de la Köln Hauptbahnhof por la salida 
 
 Si va en metro (U-Bahn) o tranvía, bájese en Dom/Hbf, la parada situada bajo la estación. No compensa entrar en coche en el casco antiguo: las calles que rodean la catedral son en su mayoría peatonales y la estación de tren tiene conexión con casi cualquier punto de la región.
 
-## Antes y después: el Dom, el Museo Romano-Germánico y el Rin
+## Antes y después: el Dom, el puente Hohenzollern y el Rin
 
 Las siguientes paradas quedan todas a pocos minutos a pie:
 
 - **Catedral de Colonia:** se ve desde la misma puerta del museo. Suba a la torre sur para contemplar desde arriba el tejado en dientes de sierra del Ludwig.
-- **Museo Romano-Germánico (Römisch-Germanisches Museum):** el museo de historia romana de Colonia, justo al lado, en la Roncalliplatz. Su mosaico de Dioniso apareció en este mismo lugar.
+- **Museo Romano-Germánico (Römisch-Germanisches Museum):** el museo de historia romana de Colonia. Su edificio, justo al lado, en la Roncalliplatz, guarda el mosaico de Dioniso y está cerrado por una renovación que debe terminar en el tercer trimestre de 2030. Los hallazgos importantes se exponen en la Belgisches Haus, Cäcilienstraße 46, cerca de Neumarkt, de miércoles a lunes de 10:00 a 18:00.
 - **Puente Hohenzollern:** el puente ferroviario cubierto de candados del amor, al que se accede por la escalera situada detrás del museo. Crúcelo hasta Deutz para disfrutar de la clásica vista de la catedral sobre el perfil de la ciudad.
 - **Rheingarten:** el paseo junto al río, a los pies del museo, ideal para sentarse un rato después de pasar tanto tiempo de pie en las salas.
 

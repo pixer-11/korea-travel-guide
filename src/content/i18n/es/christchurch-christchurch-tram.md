@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-christchurch-tram
-srcHash: '8d0155b1cbb5'
+srcHash: 'eeb1599360e4'
 title: 'Tranvía de Christchurch: guía de viaje (4.6★)'
 description: El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Con una valoración de 4.6★ (2,318 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Actualmente funciona de 8:30am–6:30pm. La franja más tranquila es de 5pm–6pm, tanto entre semana como el fin de semana. Si quiere asegurarse un asiento junto a la ventanilla, evite los fines de semana de 10am–5pm.
@@ -68,7 +68,8 @@ En Nueva Zelanda no se acostumbra a dejar propina; lo normal es dar las gracias 
 
 Desde cada parada, un breve paseo lleva a algún lugar que merece al menos una hora de visita. Estos son algunos buenos sitios para hacer un alto:
 
-- **El Museo de Canterbury y el Jardín Botánico**, uno junto al otro en Rolleston Avenue
+- **El Jardín Botánico**, con entrada por Rolleston Avenue
+- **La sede temporal del Museo de Canterbury (Canterbury Museum Pop-Up)**, gratuita, en 66 Gloucester Street mientras se reforma el edificio de Rolleston Avenue
 - **El Arts Centre**, un conjunto de edificios neogóticos de piedra restaurados, con patios, tiendas y galerías
 - **Cathedral Square**, para ver la restauración de la catedral y Tūranga, la biblioteca central de la ciudad
 - **El río Avon (Ōtākaro)**, por cuya orilla se puede pasear o navegar en batea desde las inmediaciones de los Antigua Boatsheds

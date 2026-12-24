@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-gloria-osteria
-srcHash: 'ed8f21b6b64f'
+srcHash: '6edadc32a6de'
 title: 巴塞罗那Gloria Osteria餐厅
 description: Gloria Osteria是Big Mamma集团在巴塞罗那开出的首店，这家法意餐饮集团擅长把传统意式小馆变成一场设计感十足、活力四射的用餐体验。
 quickAnswer: Gloria Osteria是Big Mamma集团在巴塞罗那开出的首店，这家法意餐饮集团擅长把传统意式小馆变成一场设计感十足、活力四射的用餐体验。开业不到一周便被订满，如今一座难求，建议尽早在线预订，或是选择开门营业的第一时间前去碰运气，看能否等到临时空出的位子。这里不是那种安静的老派意式小馆，迎接你的将是一间充满活力、极具拍照感的餐厅，主打的是让人放松惬意的意式家常美味。

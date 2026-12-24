@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-todai-ji
-srcHash: '0a3559a15fee'
+srcHash: '50aa5e23f7dc'
 title: 'Tōdai-ji: Guía de viaje de Nara'
 description: Tōdai-ji es el templo imprescindible de Nara, hogar del Daibutsu (Gran Buda), una de las estatuas de bronce más grandes de Japón, albergada en el Daibutsuden, uno de los edificios de madera más grandes del mundo.
 quickAnswer: Tōdai-ji es el templo imprescindible de Nara, hogar del Daibutsu (Gran Buda), una de las estatuas de bronce más grandes de Japón, albergada en el Daibutsuden, uno de los edificios de madera más grandes del mundo. Reserva entre 1,5 y 2 horas, llega temprano para evitar a los grupos turísticos y a los ciervos, y combina la visita con un paseo por el Parque de Nara (Nara Park). Se llega fácilmente caminando entre 20 y 25 minutos, o en un corto trayecto en autobús, desde las estaciones de JR Nara o Kintetsu Nara.
@@ -15,7 +15,7 @@ faq:
   - q: ¿La entrada es gratuita y necesito comprar boletos con anticipación?
     a: Entrar al Daibutsuden y a algunos salones secundarios requiere un boleto pagado, mientras que los terrenos y la puerta del templo son de acceso libre. Las tarifas son modestas pero cambian periódicamente, así que conviene consultar los precios y horarios vigentes localmente o en línea antes de ir.
   - q: ¿Qué más hay cerca que valga la pena combinar con Tōdai-ji?
-    a: El santuario Kasuga Taisha está a 15–20 minutos a pie hacia el este, y la pagoda de cinco pisos de Kōfuku-ji queda de camino de regreso hacia la estación de Kintetsu Nara. Los ciervos del Parque de Nara están por todas partes a lo largo de estas rutas, así que es fácil combinar los tres lugares en un recorrido de medio día.
+    a: El santuario Kasuga Taisha está a 15–20 minutos a pie hacia el este, y Kōfuku-ji queda de camino de regreso hacia la estación de Kintetsu Nara, aunque su pagoda de cinco pisos está cubierta por obras de restauración hasta marzo de 2034, aproximadamente. Los ciervos del Parque de Nara están por todas partes a lo largo de estas rutas, así que es fácil combinar los tres lugares en un recorrido de medio día.
 ---
 
 ## Por qué Tōdai-ji es importante
@@ -48,4 +48,6 @@ Los horarios y las tarifas de entrada al Daibutsuden cambian ocasionalmente, as�
 
 Los ciervos que deambulan libremente por el Parque de Nara, considerados mensajeros sagrados en la tradición sintoísta, se acercan hasta la misma entrada de Tōdai-ji; cerca de allí hay vendedores de shika senbei (galletas para ciervos), pero mantén la comida fuera de la vista hasta que estés listo para dárselas, o podrías verte rodeado por ellos. Kasuga Taisha, otro santuario declarado Patrimonio de la UNESCO, famoso por sus faroles de bronce, está a un agradable paseo de 15–20 minutos hacia el este.
 
-Kōfuku-ji, con su emblemática pagoda de cinco pisos, queda aún más cerca, de camino de regreso hacia la estación de Kintetsu Nara. Usa calzado cómodo para caminar: entre la estación, el recinto del templo y los salones secundarios, se puede esperar recorrer varios kilómetros a pie durante la visita.
+Kōfuku-ji queda aún más cerca, de camino de regreso hacia la estación de Kintetsu Nara. Su pagoda de cinco pisos está oculta bajo una estructura que la cubre por obras de restauración hasta marzo de 2034, aproximadamente, pero el Salón de los Tesoros Nacionales y los pabellones dorados Central y Oriental siguen abiertos.
+
+Usa calzado cómodo para caminar: entre la estación, el recinto del templo y los salones secundarios, se puede esperar recorrer varios kilómetros a pie durante la visita.

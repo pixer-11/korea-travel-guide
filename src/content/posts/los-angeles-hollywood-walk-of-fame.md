@@ -119,7 +119,7 @@ Anchor your walk around the TCL Chinese Theatre, with its forecourt of cement ha
 
 ## When to go
 
-The sidewalk itself never closes (it's open all day, every day, since it's simply a public street. That's the good news and the trap: foot traffic builds fast once the day gets going, and weekends tend to be the most crowded time to visit. If you want the stars to yourself, or at least mostly to yourself, come early in the morning) the street vendors and costumed characters aren't fully set up yet, the light is softer for photos, and you can actually read the inscriptions without stepping around a tour group.
+The sidewalk itself never closes. It's open all day, every day, since it's simply a public street. That's the good news and the trap: foot traffic builds fast once the day gets going, and weekends tend to be the most crowded time to visit. If you want the stars to yourself, or at least mostly to yourself, come early in the morning. The street vendors and costumed characters aren't fully set up yet, the light is softer for photos, and you can actually read the inscriptions without stepping around a tour group.
 
 ## How to visit like a local
 

@@ -90,7 +90,7 @@ The Red Panda Garden, a separate and often less crowded loop, lets you get close
 
 ## When to go
 
-Early morning is non-negotiable if you want to see pandas doing more than sleeping (arrive at or just after opening to beat both the heat and the tour-bus crowds that build steadily through mid-morning. Spring (March–May), and autumn (September–November) bring milder weather and generally more active pandas than the humid Chengdu summer. Weekdays are noticeably quieter than weekends and Chinese public holidays, when domestic tourist numbers spike sharply) avoid visiting during Golden Week (early October) or Chinese New Year if possible.
+Early morning is non-negotiable if you want to see pandas doing more than sleeping. Arrive at or just after opening to beat both the heat and the tour-bus crowds that build steadily through mid-morning. Spring (March–May), and autumn (September–November) bring milder weather and generally more active pandas than the humid Chengdu summer. Weekdays are noticeably quieter than weekends and Chinese public holidays, when domestic tourist numbers spike sharply. Avoid visiting during Golden Week (early October) or Chinese New Year if possible.
 
 ## Nearby & tips
 

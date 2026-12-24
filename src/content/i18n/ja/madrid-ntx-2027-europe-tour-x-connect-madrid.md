@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: madrid-ntx-2027-europe-tour-x-connect-madrid
-srcHash: '3dd3f93ae7ea'
+srcHash: '18fec6d51fdc'
 title: NTX 2027 Europe Tour X:CONNECT - マドリード公演：日程・チケット・会場ガイド（マドリード）
 description: NTX 2027 Europe Tour X:CONNECT のマドリード公演は2027年1月31日（日）の1日のみで、会場はマドリードのRevi Liveです。
 quickAnswer: NTX 2027 Europe Tour X:CONNECT のマドリード公演は2027年1月31日（日）の1日のみで、会場はマドリードのRevi Liveです。韓国のボーイズグループNTXによる今回のヨーロッパツアーは7か国を巡り、マドリード公演はその中のひとつです。主催はVictory Company（ヴィクトリーカンパニー）です。
@@ -68,7 +68,7 @@ NTXは、Victory Company（ヴィクトリーカンパニー）に所属する�
 
 - **プラド美術館（Museo del Prado）：** ベラスケスの『ラス・メニーナス』やゴヤの「黒い絵」が見られます。
 - **ソフィア王妃芸術センター（Museo Reina Sofía）：** ピカソの『ゲルニカ』を所蔵しています。
-- **レティーロ公園（Parque del Retiro）：** ボートが浮かぶ池やクリスタル宮殿があります。
+- **レティーロ公園（Parque del Retiro）：** ボートが浮かぶ池や、無料の展覧会が開かれるベラスケス宮殿（Palacio de Velázquez）があります。クリスタル宮殿は修復工事のため閉館しています。
 - **マヨール広場とサン・ミゲル市場（Plaza Mayor / Mercado de San Miguel）：** 夕方前に散策しながら、途中でタパスをつまむのがおすすめです。
 - **エル・ラストロ（El Rastro）：** 日曜日の朝にラ・ラティーナ（La Latina）地区で開かれる蚤の市です。日曜日の夜の公演前に寄るのにちょうどよい時間帯です。
 

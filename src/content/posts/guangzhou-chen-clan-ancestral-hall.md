@@ -72,7 +72,7 @@ At ground level the craftsmanship keeps going: wood-carved screens so deep-cut t
 
 ## Getting there and timing your visit
 
-Take Metro Line 1 to Chen Clan Academy Station (陈家祠站) (the entrance is essentially at street level from the station exit, a couple of minutes' walk. The full address is on Zhongshan Qi/Ba Road in Liwan District, and staff or ticket-counter signage will confirm current hours and admission on the day, since these can shift seasonally) worth a quick check before you go rather than assuming.
+Take Metro Line 1 to Chen Clan Academy Station (陈家祠站). The entrance is essentially at street level from the station exit, a couple of minutes' walk. The full address is on Zhongshan Qi/Ba Road in Liwan District, and staff or ticket-counter signage will confirm current hours and admission on the day, since these can shift seasonally. It's worth a quick check before you go.
 
 Plan on 90 minutes to two hours if you want to actually read the exhibit labels in the side halls rather than just photograph the roofline.
 
@@ -84,5 +84,5 @@ Liwan is one of Guangzhou's older, lower-rise districts, and the streets around 
 
 Go early on a weekday. This is a well-known stop on the Guangzhou circuit, popular with both domestic tour groups and school trips, so the courtyards fill up fast by mid-morning and stay busy through the afternoon, especially on weekends. Arriving close to opening buys you a window of relative calm before the group tours arrive, and the light in the main courtyard is better for photographing the roof carvings before the sun gets high and flat.
 
-Buy your ticket at the counter or via the venue's official channel rather than from touts near the entrance (there's no need for a middleman here. Most locals treat this as a half-morning outing rather than an all-day museum crawl, then move on to lunch in one of the noodle or congee shops nearby rather than eating on-site. Etiquette is simple: keep voices down in the exhibit halls, don't touch the carved screens or lattice work no matter how tempting the texture looks, and expect to remove hats for photos in front of the main hall if a docent asks) a small courtesy that keeps the sightlines clear for everyone else.
+Buy your ticket at the counter or via the venue's official channel rather than from touts near the entrance. There's no need for a middleman here. Most locals treat this as a half-morning outing rather than an all-day museum crawl, then move on to lunch in one of the noodle or congee shops nearby rather than eating on-site. Etiquette is simple: keep voices down in the exhibit halls, don't touch the carved screens or lattice work no matter how tempting the texture looks, and expect to remove hats for photos in front of the main hall if a docent asks, a small courtesy that keeps the sightlines clear for everyone else.
 

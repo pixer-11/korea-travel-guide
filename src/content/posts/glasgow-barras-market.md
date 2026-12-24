@@ -43,40 +43,21 @@ place:
 tags:
   - glasgow
   - local market
-quickAnswer: >-
-  Barras Market is Glasgow's long-running weekend market on the Gallowgate in
-  the East End, selling bric-a-brac, vintage goods and antiques. It currently
-  trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to
-  Friday, so plan a weekend visit and check before you go. Give it one to two
-  hours, then walk on to Glasgow Green or the People's Palace.
+quickAnswer: Barras Market is Glasgow's long-running weekend market on the Gallowgate in the East End, selling bric-a-brac, vintage goods and antiques. It currently trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to Friday, so plan a weekend visit and check before you go. Give it one to two hours, then walk on to Glasgow Green. The People's Palace museum there is closed, with reopening planned for December 2029.
 faq:
   - q: When is Barras Market open?
-    a: >-
-      Currently it trades on Saturdays and Sundays from 10am to 4pm and is
-      closed Monday to Friday. Hours can change around holidays, so check before
-      you go.
+    a: Currently it trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to Friday. Hours can change around holidays, so check before you go.
   - q: How do I get to Barras Market?
-    a: >-
-      It is at 244 Gallowgate, a short walk east of Glasgow Cross. High Street
-      and Argyle Street train stations are both walkable, and several buses run
-      along the Gallowgate. Parking nearby is limited on market days.
+    a: It is at 244 Gallowgate, a short walk east of Glasgow Cross. High Street and Argyle Street train stations are both walkable, and several buses run along the Gallowgate. Parking nearby is limited on market days.
   - q: Can I pay by card at the Barras?
-    a: >-
-      Some stalls take cards, but many traders prefer cash. Bring small notes
-      and coins to be safe.
+    a: Some stalls take cards, but many traders prefer cash. Bring small notes and coins to be safe.
   - q: How long should I spend at Barras Market?
-    a: >-
-      Allow one to two hours to browse properly. Arrive near the 10am opening
-      for the best pick of the stock.
+    a: Allow one to two hours to browse properly. Arrive near the 10am opening for the best pick of the stock.
   - q: What is there to see near Barras Market?
-    a: >-
-      The Barrowland Ballroom sits on the same street. Glasgow Green, the
-      People's Palace and Winter Gardens, the Doulton Fountain and the Templeton
-      Building are a short walk south, and the Merchant City is a few minutes
-      west.
+    a: The Barrowland Ballroom sits on the same street. Glasgow Green, the Doulton Fountain and the Templeton Building are a short walk south, and the Merchant City is a few minutes west. The People's Palace and Winter Gardens on the Green are closed, with reopening planned for December 2029.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-24'
 ---
 
 Start at the arched gateway on the Gallowgate with "The Barras" painted across it, and the city changes register. Behind it are stalls and covered sheds of secondhand stock: old crockery, records, tools, frames, furniture and boxes of unsorted odds and ends. This is a working market for rummaging, not a curated vintage boutique, and a fair share of the value lies in the digging.
@@ -132,12 +113,11 @@ The market rarely takes more than two hours, and the surrounding streets fill th
 
 Nearby stops:
 
-- **People's Palace and Winter Gardens:** a social history museum of Glasgow life, with a glasshouse attached, on Glasgow Green
-- **Doulton Fountain:** a huge terracotta fountain in front of the People's Palace
+- **Doulton Fountain:** a huge terracotta fountain on Glasgow Green, in front of the People's Palace
 - **Templeton Building:** the former carpet factory with a façade modelled on the Doge's Palace in Venice, on the edge of the Green
 - **Glasgow Cross and the Merchant City:** cafés, bars and the Tolbooth Steeple, a few minutes west
 
-Museum hours vary through the year, so check the People's Palace's official listings before you plan around it.
+The People's Palace and Winter Gardens, the museum of Glasgow life on the Green, has been closed for refurbishment since April 2024. Reopening is planned for December 2029.
 
 ## Is it for you?
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-wiener-platz
-srcHash: '53847da893e0'
+srcHash: '462696786a5a'
 title: 'Wiener Platz: guía de viaje de Múnich (4.6★)'
 description: En el barrio de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado de Múnich. Con una valoración de 4.6★ (2,771 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el barrio muniqués de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado. Debe su fama a los puestos que abren durante todo el año, a su fuente y a la cervecería al aire libre que ocupa la esquina en verano. Para llegar, tome el tranvía 15 o 25 hasta la parada Wiener Platz; también puede caminar unos minutos desde la estación de metro (U-Bahn) Max-Weber-Platz (U4/U5). Calcule alrededor de una hora, o algo más si la tarde es cálida.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Wiener Platz?
     a: Para recorrer los puestos y ver el mayo y la fuente basta con una hora aproximadamente. En una tarde de verano merece la pena quedarse más en la cervecería al aire libre o bajar dando un paseo hasta el Isar y el Müllersches Volksbad.
   - q: ¿Qué más hay cerca de Wiener Platz?
-    a: En los alrededores se encuentran el Maximilianeum, el Gasteig, el Müllersches Volksbad, las orillas del Isar y Johannisplatz, con la iglesia de San Juan Bautista (St. Johann Baptist). Todos ellos están en Haidhausen y se puede ir a pie.
+    a: En los alrededores se encuentran el Maximilianeum, el Müllersches Volksbad, las orillas del Isar y Johannisplatz, con la iglesia de San Juan Bautista (St. Johann Baptist). Todos ellos están en Haidhausen y se puede ir a pie. El centro cultural Gasteig está cerrado por renovación.
 ---
 
 ## Una plaza de mercado en la orilla de Haidhausen
@@ -48,7 +48,7 @@ En los puestos del mercado puede reunir lo necesario para el clásico pícnic de
 Desde la plaza se llega fácilmente a pie a otros rincones de Haidhausen:
 
 - **Müllersches Volksbad**, la piscina cubierta modernista, junto al río
-- **El centro cultural Gasteig**
+- **El centro cultural Gasteig**, cerrado por renovación, con la reapertura prevista para 2034. La mayoría de sus conciertos se celebran ahora en el Gasteig HP8, en Sendling
 - **Las praderas del Isar**, un buen sitio para terminar lo que quede del pícnic
 - **Johannisplatz y la iglesia de San Juan Bautista (St. Johann Baptist)**, a unas pocas calles hacia el este
 

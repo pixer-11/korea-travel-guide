@@ -77,11 +77,11 @@ updatedDate: '2026-12-20'
 
 ## Why go
 
-Pompeii isn't a ruin in the usual sense (it's an entire Roman city frozen mid-day, sealed under volcanic ash and pumice when Vesuvius erupted in 79 AD. Streets, bakeries, brothels, temples, gladiator barracks, and private villas with intact frescoes and mosaics all survive because the eruption smothered rather than destroyed them. With a 4.7 rating across more than 85,000 reviews, it's one of the most consistently praised sites in Italy, and it remains the best place on earth to see how an ordinary Roman city actually functioned) down to the wheel ruts worn into the stone streets and the fast-food counters (thermopolia) still lining them.
+Pompeii isn't a ruin in the usual sense. It's an entire Roman city frozen mid-day, sealed under volcanic ash and pumice when Vesuvius erupted in 79 AD. Streets, bakeries, brothels, temples, gladiator barracks, and private villas with intact frescoes and mosaics all survive because the eruption smothered rather than destroyed them. With a 4.7 rating across more than 85,000 reviews, it's one of the most consistently praised sites in Italy, and it remains the best place on earth to see how an ordinary Roman city actually functioned, down to the wheel ruts worn into the stone streets and the fast-food counters (thermopolia) still lining them.
 
 ## Getting there from Naples
 
-The easiest route is the Circumvesuviana train from Napoli Centrale (or Napoli Porta Nolana) toward Sorrento (get off at the "Pompei Scavi – Villa dei Misteri" stop, which sits right at the park's main entrance. The ride takes roughly 30-40 minutes and runs frequently through the day. This is different from the regular "Pompei" stop on the Naples–Salerno regional line, which drops you in the modern town center, a longer walk from the site) Circumvesuviana is the one you want.
+The easiest route is the Circumvesuviana train from Napoli Centrale (or Napoli Porta Nolana) toward Sorrento. Get off at the "Pompei Scavi – Villa dei Misteri" stop, which sits right at the park's main entrance. The ride takes roughly 30-40 minutes and runs frequently through the day. This is different from the regular "Pompei" stop on the Naples–Salerno regional line, which drops you in the modern town center, a longer walk from the site. Circumvesuviana is the one you want.
 
 Drivers can use the Pompei Ovest exit off the A3 motorway; there are paid car parks near the Porta Marina and Piazza Anfiteatro entrances.
 

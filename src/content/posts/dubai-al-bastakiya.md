@@ -46,6 +46,7 @@ faq:
     a: "The Bur Dubai Textile Souq, Al Fahidi Fort, the Al Seef waterfront and Bur Dubai Abra Station are all within walking distance. The abras cross the Creek to the Deira Old Souq and the Spice and Gold Souqs."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Lanes cut for shade
@@ -61,7 +62,7 @@ Most visitors come for the whole maze, not one building. These are the places to
 - **Sheikh Mohammed Centre for Cultural Understanding**: runs heritage walks, cultural meals and open Q&A sessions on Emirati life. Book ahead.
 - **XVA Gallery**: contemporary art from the region, set around a courtyard.
 - **Coffee Museum**: roasting tools, pots and the Arabic coffee ritual.
-- **Al Fahidi Fort**: Dubai's oldest standing building, on the district's edge. It housed the Dubai Museum, so check its current status before you plan around it.
+- **Al Fahidi Fort**: Dubai's oldest standing building, on the district's edge. The former Dubai Museum inside reopened in November 2026 as a museum about the fort and the city's early years. It's open daily from 10am to 8pm, with last entry at 7pm.
 
 Every March the Sikka Art and Design Festival turns the houses and courtyards into temporary exhibition spaces. Opening hours differ from house to house and none are posted here, so check each venue before you set off.
 

@@ -88,6 +88,6 @@ Bangkok's restaurant addresses can shift or be tucked into sois (side streets) t
 
 ## Nearby & tips
 
-Given the name's nod to Khao San Road, it's worth checking whether the restaurant sits near that backpacker district or elsewhere in the city (the two experiences (backpacker street food chaos versus a chef-driven tasting concept) are entirely different, so don't assume proximity. If you're already exploring Bangkok's old city) Wat Pho, the Grand Palace, or the Democracy Monument area, a meal here could bookend a day of temple-hopping with something more considered.
+Given the name's nod to Khao San Road, it's worth checking whether the restaurant sits near that backpacker district or elsewhere in the city. The two experiences (backpacker street food chaos versus a chef-driven tasting concept) are entirely different, so don't assume proximity. If you're already exploring Bangkok's old city (Wat Pho, the Grand Palace, or the Democracy Monument area), a meal here could bookend a day of temple-hopping with something more considered.
 
 Bring an appetite for concentrated, intensely flavored small plates rather than large individual portions, since ingredient-focused tasting menus tend to favor volume of dishes over size of each one.

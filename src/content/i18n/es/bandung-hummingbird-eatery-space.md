@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bandung-hummingbird-eatery-space
-srcHash: 'cf71951e51e3'
+srcHash: '663ee39b1959'
 title: 'Hummingbird Eatery & Space: dónde comer en Bandung'
 description: En la calle Jl. Progo, en el barrio de Citarum (Bandung), Hummingbird Eatery & Space es un café abierto todo el día, rodeado de vegetación y con varias terrazas. Su carta reúne clásicos indonesios, platos occidentales, crepes y jugos naturales.
 quickAnswer: En la calle Jl. Progo, en el barrio de Citarum (Bandung), Hummingbird Eatery & Space es un café abierto todo el día, rodeado de vegetación y con varias terrazas. Su carta reúne clásicos indonesios, platos occidentales, crepes y jugos naturales. Su valoración de 4.7, con casi 13,000 reseñas, confirma que es un local muy concurrido y de verdadero éxito. Para no coincidir con las aglomeraciones del fin de semana, conviene ir un día laborable por la mañana o a media tarde. Sus precios son moderados para la ciudad (nivel de precio 2).

@@ -22,124 +22,93 @@ gallery:
 place:
   id: ChIJ7-fCX4SCaDQRMaqw4IX92d0
   name: Taroko National Park
-  address: 'Xiulin Township, Hualien County, Taiwan 972'
+  address: Xiulin Township, Hualien County, Taiwan 972
   rating: 4.6
   userRatingsTotal: 24797
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15986087103770438193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15986087103770438193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.1939246
   lng: 121.4906668
   phone: +886 3 862 1100
-  busyness:
-    updated: 2026-08-11T00:00:00.000Z
-    weekdayQuiet:
-      - 19
-      - 20
-      - 21
-      - 22
-    weekdayBusy:
-      - 9
-      - 10
-      - 11
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-    weekendQuiet:
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
-    weekendBusy:
-      - 9
-      - 10
-      - 11
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-    venueId: ven_306432395849347771614d525144614353345843662d374a496843
 tags:
   - taroko gorge
   - top attraction
-quickAnswer: Taroko Gorge, in Taroko National Park on Taiwan's east coast near Hualien, is a marble canyon carved by the Liwu River with trails, temples and swinging bridges. Give it a full day, base yourself in Hualien City, and aim for early morning or evening. Weekends get packed between 9am and 5pm, while 6pm–11pm stays calm. Rent a scooter or join a shuttle tour, since public transport inside the gorge is limited.
+quickAnswer: Taroko Gorge is a marble canyon carved by the Liwu River in Taroko National Park, near Hualien on Taiwan's east coast. The earthquake of April 3, 2024 closed much of it. As of December 2026 you can visit the Taroko Terrace Trail, the Chongde platforms above the Qingshui Cliffs, and Tianxiang with Xiangde Temple and the Tabido Trail. Swallow Grotto, Shakadang, the Eternal Spring Shrine and Baiyang are still closed. Highway 8 to Tianxiang opens at five set times a day and is shut from 6:30pm to 6:30am, so check the park's road and trail notice before you set out.
 faq:
   - q: How long should I spend at Taroko Gorge?
-    a: >-
-      A full day gives you time for four or five highlights like Shakadang
-      Trail, Swallow Grotto, Eternal Spring Shrine and Tianxiang. A rushed
-      half-day can cover two or three stops if you have your own transport.
+    a: 'Half a day covers the outer side: the visitor center, the Taroko Terrace Trail (40-50 minutes) and the Chongde viewing platforms. Allow a full day for Tianxiang, because the trip up and back depends on the release times. With a car, you can fit in Xiangde Temple (about 50 minutes), the Tabido Trail (about 50 minutes) and Lushui (about 30 minutes).'
   - q: What's the best way to get around inside the park?
-    a: >-
-      Renting a scooter or car in Hualien, or booking a half/full-day shuttle
-      tour, gives the most flexibility. Public buses (routes 302 and 1126) run
-      but are infrequent and can fill up.
+    a: With a car, plan around the five release times on Highway 8. Without one, take bus 1141, the only bus that goes through the gorge. It runs twice a day from Hualien Bus Station by way of the visitor center and Lushui to Tianxiang, has 20 seats and is booked online. For the visitor center alone, take bus 310 or 1129 from Hualien Station, or 310 or 302 from Xincheng Station.
   - q: When is the park least crowded?
-    a: >-
-      Evenings are calmest — 7pm–11pm on weekdays and 6pm–11pm on weekends.
-      Avoid weekends between 9am and 5pm, when tour buses and day-trippers pack
-      the main viewpoints.
+    a: 'On weekdays. Weekends between 9am and 5pm are the busiest hours of the week. Don''t plan on the evening: the road through the gorge is shut from 6:30pm to 6:30am. The first window for driving up is 6:30-8am.'
   - q: Do I need a permit to hike here?
-    a: >-
-      Some restricted trails require a free permit arranged in advance or at the
-      visitor center, especially routes with rockfall risk. Main sightseeing
-      spots like Swallow Grotto and Shakadang don't require one.
+    a: Not for the trails that are open now. The Taroko Terrace, Dekalun, Dali-Datong, Lushui and Lushui-Wenshan trails need no permit. Zhuilu Old Road and Mt. Qingshui require a Park Access Permit, but both are closed. High peaks such as Mt. Qilai and Mt. Nanhu need permits too.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Hualien City, the usual base for the gorge, has a night market and coastal
-      scenery of its own, and is a short train ride from Taipei on the east
-      coast rail line.
+    a: Hualien City, the usual base for the gorge, has a night market and coastal scenery of its own, and is a short train ride from Taipei on the east coast rail line.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-24'
 ---
+
+## What is open (December 2026)
+
+The earthquake of April 3, 2024 blocked the gorge road in 13 places and closed most of the park's trails. Some have reopened since. This is how the park listed them on December 23, 2026:
+
+- **Open:** the visitor center, the Dekalun Trail, and Xiangde Temple and the Tabido Trail at Tianxiang
+- **Partly open:** the Taroko Terrace Trail, the Lushui Trail, the Lushui-Wenshan Trail, the rest of the Tianxiang area, and two viewing platforms at Chongde
+- **Closed:** Swallow Grotto (Yanzikou), the Shakadang Trail, the Eternal Spring Shrine, the Tunnel of Nine Turns and the Baiyang Waterfall Trail
+
+In March 2026 the park director said the Eternal Spring Shrine would reopen in 2029 at the earliest, and Shakadang, Swallow Grotto and Baiyang not before 2031.
+
+Highway 8 between the Taroko entrance and Tianxiang opens at five set times a day: 6:30-8am, 10:00-10:05am, 12-1pm, 3:00-3:05pm and 5-6pm. From 6 to 6:30pm cars may only leave, and then it is shut until 6:30am. The timetable is set month by month, and bad weather can delay or cancel a release, so read the park's Roads and Trails page on the day you go.
 
 ## Why Taroko Gorge pulls people in
 
 The road drops into a slot of white and grey marble, and the Liwu River churns green-white far below. Cliffs rise so sheer that sunlight only reaches the canyon floor at midday. This is Taiwan's most dramatic landscape, and it's been protected as a national park since 1986, covering 920 square kilometers of mountains, gorges and coastline.
 
-You don't need to be a hardcore hiker to feel it. Short boardwalks hug the cliff face just feet from the water, and even a half-day loop leaves you with the sense you've seen something genuinely rare.
+You don't need to be a hardcore hiker to feel it. The ride up to Tianxiang runs the length of the canyon, and from the village a suspension bridge crosses the Liwu River to a temple and a pagoda you can climb.
 
 ## Getting there and getting around
 
-Most visitors base themselves in Hualien City, about 20–40 minutes from the gorge entrance depending on traffic. From Hualien Station, Taroko-bound buses (Hualien Bus routes 302 and 1126) run to key stops like Swallow Grotto and Tianxiang, but schedules are infrequent and seats fill fast.
+Most visitors base themselves in Hualien City, about 20–40 minutes from the gorge entrance depending on traffic. Buses 310 and 1129 from Hualien Station, and 310 and 302 from Xincheng Station, stop at the Taroko Visitor Center. It lies outside the controlled stretch of road, so the release times don't affect you there.
 
-Renting a scooter in Hualien gives you far more flexibility to stop where you like. Many travelers instead book a half-day or full-day shuttle/taxi tour, which bundles the main viewpoints with a driver who waits at each stop.
+Bus 1141 is the only bus that goes through the gorge. It has run again since December 4, 2026, leaving Hualien Bus Station at 6:25am and 11:50am and going by way of the visitor center and Lushui to Tianxiang. You have about 75 minutes there before it heads back. There are 20 seats, sold online.
 
-A rental car works too, but note that some trail sections require a free permit obtained in advance or at the visitor center, particularly for routes affected by rockfall closures.
+By car, be at the control point before a window opens, follow the line of vehicles and don't stop in the gorge. The last window for driving up is 5-6pm. Coming over the mountains from the west, the stretch between Guanyuan and Tianxiang is open 6:30am-4:30pm, with hourly releases at Xinbaiyang.
 
 ## What to see inside the park
 
-Start at the Taroko Gorge Visitor Center for trail maps and current closure updates, landslides periodically shut sections after typhoons or earthquakes.
+Start at the Taroko Visitor Center for trail maps and the latest closures. Three places lie outside the controlled stretch:
 
-- **Shakadang Trail**, a flat, easy path along a turquoise tributary, good for families
-- **Swallow Grotto (Yanzikou)**, a narrow, pothole-riddled cliff walk, one of the park's signature views
-- **Eternal Spring Shrine**, a temple built into the cliff beside a waterfall, memorializing road workers who died building the highway
-- **Tianxiang**, the gorge's inner hub, with a pagoda, suspension bridge and food stalls
-- **Baiyang Waterfall Trail**, includes a tunnel walk ending at a curtain waterfall
+- **Taroko Terrace Trail**, a 1 km walk beside the visitor center, 40-50 minutes
+- **Dekalun Trail**, a steep climb up stairs near the visitor center, 1.3 km, 1.5-2 hours there and back
+- **Chongde**, two platforms looking onto the Qingshui Cliffs, by Highway 9 at the north end of the Chongde Tunnel
 
-Most of these sit along the Central Cross-Island Highway, so a day trip can string together four or five stops without much backtracking.
+Three more depend on the release times on Highway 8:
+
+- **Tianxiang**, the gorge's inner hub, with a suspension bridge to Xiangde Temple, a pagoda, and a visitor center with indoor displays and space to sit and eat
+- **Tabido Trail**, 750 meters from Tianxiang Christian Church, with a steep rock section and views down over the village, about 50 minutes
+- **Lushui Trail**, an old cliff road above the river; its first 250 meters are open, about 30 minutes there and back
+
+With a car you can do all three in a day. The park suggests Xiangde Temple first, then Tabido, then Lushui on the way down.
 
 ## When to go
 
-Weekends between 9am and 5pm are the park's busiest stretch, tour buses converge on the main viewpoints and parking fills up fast. If you can, visit on a weekday.
+Weekends between 9am and 5pm are the park's busiest stretch, so go on a weekday if you can. The park's advice for Tianxiang is to go up early and come down early.
 
-Evenings are noticeably calmer: the quietest window runs 7pm–11pm on weekdays and 6pm–11pm on weekends, though note some trails and shuttle services wind down after dark, so evening visits suit driving the highway and viewpoints rather than hiking.
+Don't plan an evening in the gorge unless you sleep there, because the road is shut from 6:30pm to 6:30am. The hotel Silks Place Taroko at Tianxiang has been taking guests again since January 2025.
 
-For daytime visits, arriving right when gates open gives you an hour or two before the tour groups roll in. Spring and autumn bring milder temperatures than the humid summer months, and typhoon season (roughly July–October) can trigger sudden closures.
+Spring and autumn bring milder temperatures than the humid summer months, and typhoon season (roughly July–October) can trigger sudden closures.
 
 ## How to visit like a local
 
-Because this is one of Taiwan's most visited natural sites, the smart move isn't finding a quiet corner. It's timing your visit around the crowds.
+The road decides the day here, so choose your way up and your way down before you choose what to see. If you drive up at noon, the ways back are 3:00-3:05pm and 5-6pm, and cars are still let out until 6:30pm.
 
-- Arrive at opening time on a weekday, or explore in the evening hours (6–11pm) when the roads are emptiest
-- Wear a hard hat where provided at rockfall-prone sections like Swallow Grotto. This isn't tourist theater, it's a real hazard zone
-- Check the visitor center's trail-status board first thing, since sections close without much notice after heavy rain
-- Pay for shuttle tours and permits in cash or by mobile payment (Line Pay is common among local operators); don't assume card machines everywhere
-- Bring your own water and snacks, options thin out fast between Tianxiang and the outer gorge
+- Look at the park's Roads and Trails page the evening before and again in the morning, since sections close without much notice after heavy rain
+- Queue early for the 10am and 3pm releases; the road opens for only five minutes
+- Don't stop between the entrance and Lushui, not even for a photo
+- Turn back at the barriers. The quake loosened the rock above the closed trails, and the rockfall risk is real
+- Carry some cash; don't assume card machines everywhere
+- Bring your own water and snacks. Options thin out fast between Tianxiang and the outer gorge
 
-The most common visitor mistake is trying to see the whole park on foot from a single base. Distances between trailheads are long, and without a vehicle or tour you'll burn most of your day just getting between stops. Plan your route around three or four highlights rather than everything at once, and you'll leave with time to actually stand at the railings and look up.
+Keep the plan small. The stops are far apart and every transfer waits for a release time, so three places at the Tianxiang end are enough for one day.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taiyuan-2026-china-open-snooker
-srcHash: '4b02ea30f19e'
+srcHash: '60ebf1c22775'
 title: 2026年斯诺克中国公开赛（太原）观赛须知
 description: 2026年斯诺克中国公开赛的日程为2026年8月8日至16日，比赛地点在山西省太原市滨河体育中心（Riverside Sports Centre）。卫冕冠军尼尔·罗伯逊和多位排名靠前的职业球员都在参赛名单上。
 quickAnswer: 2026年斯诺克中国公开赛的日程为2026年8月8日至16日，比赛地点在山西省太原市滨河体育中心（Riverside Sports Centre）。卫冕冠军尼尔·罗伯逊和多位排名靠前的职业球员都在参赛名单上。门票通过世界斯诺克巡回赛（WST）官方渠道按场次发售，没有推出全程通票。

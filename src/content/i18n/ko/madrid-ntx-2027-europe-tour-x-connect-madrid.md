@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: madrid-ntx-2027-europe-tour-x-connect-madrid
-srcHash: '3dd3f93ae7ea'
+srcHash: '18fec6d51fdc'
 title: 'NTX 2027 유럽 투어 X:CONNECT 마드리드 공연: 일정, 티켓, 공연장 총정리 (마드리드)'
 description: NTX 2027 유럽 투어 X:CONNECT 마드리드 공연의 일정은 2027년 1월 31일(일) 하루이며, 공연장은 마드리드의 레비 라이브(Revi Live)입니다.
 quickAnswer: NTX 2027 유럽 투어 X:CONNECT 마드리드 공연의 일정은 2027년 1월 31일(일) 하루이며, 공연장은 마드리드의 레비 라이브(Revi Live)입니다. 한국 보이그룹 NTX가 유럽 7개국을 도는 투어 가운데 한 곳이 마드리드이고, 주최사는 빅토리컴퍼니(Victory Company)입니다.
@@ -68,7 +68,7 @@ NTX는 빅토리컴퍼니(Victory Company) 소속의 한국 보이그룹입니�
 
 - **프라도 미술관(Museo del Prado):** 벨라스케스의 *시녀들*과 고야의 '검은 그림' 연작이 있습니다.
 - **레이나 소피아 미술관(Museo Reina Sofía):** 피카소의 *게르니카*를 볼 수 있습니다.
-- **레티로 공원(Parque del Retiro):** 보트를 타는 호수와 수정궁(Palacio de Cristal)이 있습니다.
+- **레티로 공원(Parque del Retiro):** 보트를 타는 호수와 무료 전시가 열리는 벨라스케스 궁전(Palacio de Velázquez)이 있습니다. 수정궁(Palacio de Cristal)은 복원 공사로 문을 닫았습니다.
 - **마요르 광장(Plaza Mayor)과 산 미겔 시장(Mercado de San Miguel):** 늦은 오후에 걸으며 타파스를 맛보기 좋습니다.
 - **엘 라스트로(El Rastro):** 일요일 오전마다 라 라티나(La Latina) 지구에 서는 벼룩시장으로, 일요일 저녁 공연 전에 들르기 딱 알맞습니다.
 

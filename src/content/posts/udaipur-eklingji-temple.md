@@ -69,7 +69,7 @@ updatedDate: '2026-11-23'
 
 ## Why Eklingji Temple matters
 
-This isn't a ruin or a photo backdrop (it's a living temple the Mewar royal family has worshipped at for over a thousand years. Eklingji, a four-faced black marble form of Shiva, is considered the ruling deity of Udaipur. Even today, the Maharana of Udaipur traditionally visits every Monday, and locals still call him a "diwan") a mere custodian ruling on the god's behalf.
+This isn't a ruin or a photo backdrop. It's a living temple the Mewar royal family has worshipped at for over a thousand years. Eklingji, a four-faced black marble form of Shiva, is considered the ruling deity of Udaipur. Even today, the Maharana of Udaipur traditionally visits every Monday, and locals still call him a "diwan," a mere custodian ruling on the god's behalf.
 
 That history gives the place a weight you don't get at typical tourist sites. The complex holds over 100 temples within its walled courtyard, some dating to the 8th century, though most of what stands now was rebuilt in the 15th century under Maharana Kumbha.
 

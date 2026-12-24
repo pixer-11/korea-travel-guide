@@ -43,7 +43,7 @@ If you'd rather not walk, the closest metro stop is San Babila on the M1 (red) l
 
 ## What to expect inside
 
-Because the opening is so recent, treat any menu or pricing details you read elsewhere as provisional (the honest move is to check the restaurant's own channels or a trusted booking platform immediately before you visit. What's confirmed is the shape of the place: three distinct floors under one roof, culminating in a rooftop terrace that gives you an elevated vantage over the rooftops and church spires of central Milan, plus a dedicated cocktail bar) a first for the Langosteria name.
+Because the opening is so recent, treat any menu or pricing details you read elsewhere as provisional. The honest move is to check the restaurant's own channels or a trusted booking platform immediately before you visit. What's confirmed is the shape of the place: three distinct floors under one roof, culminating in a rooftop terrace that gives you an elevated vantage over the rooftops and church spires of central Milan, plus a dedicated cocktail bar, a first for the Langosteria name.
 
 Expect the same raw-bar and seafood sensibility that built the group's reputation in Tortona, now translated into a setting dressed by one of fashion's most storied houses.
 

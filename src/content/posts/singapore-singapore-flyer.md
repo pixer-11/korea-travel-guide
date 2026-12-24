@@ -93,7 +93,7 @@ Opened in 2008, it was built to give Singapore what it didn't quite have: a sing
 
 Boarding happens on a moving platform, so the wheel barely pauses, you step into a capsule that seats up to 28 people, though most rotations feel spacious rather than crowded. As the capsule lifts off, the terminal building shrinks first, then the Padang and the colonial district, then Marina Bay Sands' three towers with their surfboard-shaped SkyPark come into view at eye level and, eventually, below you.
 
-The full rotation takes around 30 minutes (long enough that the light changes noticeably if you catch it near dusk, the glass towers flipping from glare to glow. On a clear day you can pick out Indonesia's Riau islands on the horizon; on a hazier one, the show is entirely the city itself) the Singapore River threading past Boat Quay, the green canopy of the Botanic Gardens in the distance, cargo ships stacked at anchor offshore.
+The full rotation takes around 30 minutes, long enough that the light changes noticeably if you catch it near dusk, the glass towers flipping from glare to glow. On a clear day you can pick out Indonesia's Riau islands on the horizon; on a hazier one, the show is entirely the city itself: the Singapore River threading past Boat Quay, the green canopy of the Botanic Gardens in the distance, cargo ships stacked at anchor offshore.
 
 ## Getting there
 
@@ -109,7 +109,7 @@ Beyond the standard rotation, the Flyer runs a butler-serviced private capsule o
 
 This is one of Singapore's most visited attractions, with tens of thousands of reviews, so treat it like a busy landmark rather than a quiet find. The goal is beating the crowds, not avoiding them entirely. Buy tickets online in advance for a specific time slot rather than queuing at the counter; walk-up lines build fast in the late afternoon and early evening, when tour groups and sunset-chasers converge.
 
-A weekday morning slot, shortly after opening, tends to be calmest, with short waits at the boarding platform and capsules that aren't packed. If you want the skyline lit up, go for one of the last rotations before closing instead of the crowded sunset window (you'll get the blue-hour transition into night lights without the peak crush. Payment is standard card or mobile pay at the ticket counters and online, and there's no tipping expected for the regular ride (butler-service packages may include service in the price) check when booking).
+A weekday morning slot, shortly after opening, tends to be calmest, with short waits at the boarding platform and capsules that aren't packed. If you want the skyline lit up, go for one of the last rotations before closing instead of the crowded sunset window. You'll get the blue-hour transition into night lights without the peak crush. Payment is standard card or mobile pay at the ticket counters and online. There's no tipping expected for the regular ride; butler-service packages may include service in the price, so check when booking.
 
 Dress for a strong air-conditioning contrast against Singapore's humidity, and skip trying to time your visit around fireworks or events at Marina Bay Sands unless you've checked the schedule. The wheel's own crowds don't need the extra competition. The most common mistake visitors make is arriving without a booked slot and assuming they'll walk straight on; build in at least a 30–45 minute buffer if you're ticketing on the day.
 

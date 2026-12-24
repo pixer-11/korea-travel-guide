@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-china-moses-tbilisi-concert
-srcHash: '193fa326dbdb'
+srcHash: '6d8e246920f5'
 title: 'Concierto de China Moses en Tiflis: fechas, entradas y sala (Tiflis)'
 description: 'El concierto de China Moses en Tiflis tenía como fecha anunciada el 27 de noviembre de 2026, en el Tatuza Jazz Club de la capital georgiana: un club íntimo y no un gran auditorio.'
 quickAnswer: La fecha anunciada para el concierto de China Moses en Tiflis (Tbilisi), Georgia, era el 27 de noviembre de 2026. La cantante de jazz y soul iba a actuar en el Tatuza Jazz Club, una sala de club y no un gran auditorio. Tanto la venta de entradas como el horario de apertura de puertas corrían a cargo del propio club, que ejercía de anfitrión.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega a la sala y cómo se vuelve?
     a: La mayoría de los visitantes recurre a Bolt, la aplicación de vehículos con conductor, sobre todo para regresar después de una actuación que termina tarde. Durante el día, el metro de Tiflis, con sus dos líneas, resulta práctico para moverse por el centro. El aeropuerto se encuentra a unos 17 km al este de la ciudad.
   - q: ¿Qué más se puede hacer en los alrededores antes o después del concierto?
-    a: Para el día, el casco antiguo, los baños de azufre de Abanotubani y el teleférico que sube a la fortaleza de Narikala son buenas opciones. Para tomar algo después de un concierto, Fabrika, en el barrio de Chughureti, es un lugar animado hasta altas horas.
+    a: Para el día, el casco antiguo, los baños de azufre de Abanotubani y el teleférico que sube a la cresta con la estatua de la Madre de Georgia son buenas opciones. La fortaleza de Narikala está cerrada por restauración. Para tomar algo después de un concierto, Fabrika, en el barrio de Chughureti, es un lugar animado hasta altas horas.
 ---
 
 ## Una noche de club, no un concierto de estadio
@@ -83,7 +83,9 @@ En conciertos de club como este, los habituales suelen llegar mucho antes que la
 
 ## Antes y después del concierto
 
-El concierto estaba pensado como el plato fuerte de la noche; la ciudad se encarga de llenar el resto del día. El casco antiguo de Tiflis es el punto de partida evidente. Al pie de las murallas de la fortaleza de Narikala se encuentran los baños de azufre de Abanotubani, con sus cúpulas de ladrillo, y desde el parque Rike un teleférico sube hasta la fortaleza.
+El concierto estaba pensado como el plato fuerte de la noche; la ciudad se encarga de llenar el resto del día. El casco antiguo de Tiflis es el punto de partida evidente. Al pie de las murallas de la fortaleza de Narikala se encuentran los baños de azufre de Abanotubani, con sus cúpulas de ladrillo, y desde el parque Rike un teleférico sube hasta la cresta contigua.
+
+La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026, pero se puede caminar por la cresta hasta la estatua de la Madre de Georgia.
 
 Para cenar antes del concierto, la cocina georgiana está concebida para compartir. Algunos platos para poner en el centro de la mesa:
 

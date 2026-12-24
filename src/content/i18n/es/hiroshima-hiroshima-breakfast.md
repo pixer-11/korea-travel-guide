@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-breakfast
-srcHash: '7a3dc5833fd4'
+srcHash: '94d5968d49e3'
 title: 'Hiroshima Breakfast: Guía de viaje'
 description: Hiroshima Breakfast es una pequeña cafetería matutina muy bien valorada en Dohashicho, en el centro del distrito de Naka, a poca distancia a pie de la galería comercial Hondori y del Parque Memorial de la Paz.
 quickAnswer: Hiroshima Breakfast es una pequeña cafetería matutina muy bien valorada en Dohashicho, en el centro del distrito de Naka, a poca distancia a pie de la galería comercial Hondori y del Parque Memorial de la Paz. Lo mejor es visitarla a pie entre las 8 y las 10 de la mañana, aproximadamente, en un día de semana, para evitar colas, ya que el local es minúsculo y normalmente no se aceptan reservas. Reserva entre 45 y 60 minutos, y combina la visita con un paseo por Hondori o una mañana en el Parque Memorial de la Paz antes de que lleguen las multitudes del día.
@@ -48,4 +48,4 @@ Los veranos en Hiroshima son calurosos y húmedos ya a media mañana, una razón
 
 Combina la visita con un paseo por la galería Hondori, una calle comercial cubierta ideal para tomar un café para llevar después del desayuno o para ir de tiendas antes de que abran los museos. El Parque Memorial de la Paz y la Cúpula de la Bomba Atómica están aproximadamente a 15 minutos a pie hacia el suroeste, lo que convierte un desayuno temprano aquí en una primera parada práctica antes de dedicar la mañana al museo del parque.
 
-El Jardín Shukkeien y el Castillo de Hiroshima se encuentran hacia el norte y merece la pena combinarlos en un recorrido de media jornada. Como ocurre con cualquier cafetería pequeña y muy solicitada, los horarios pueden variar según la temporada o la disponibilidad de personal, así que conviene confirmar la hora de apertura del día antes de salir, especialmente en días festivos.
+El Jardín Shukkeien y el recinto del Castillo de Hiroshima se encuentran hacia el norte y merece la pena combinarlos en un recorrido de media jornada. La torre principal del castillo cerró al público en marzo de 2026. Como ocurre con cualquier cafetería pequeña y muy solicitada, los horarios pueden variar según la temporada o la disponibilidad de personal, así que conviene confirmar la hora de apertura del día antes de salir, especialmente en días festivos.

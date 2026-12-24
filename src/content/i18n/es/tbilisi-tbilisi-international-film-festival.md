@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-international-film-festival
-srcHash: '928aef2d8243'
+srcHash: 'e66daf117896'
 title: 'Festival Internacional de Cine de Tiflis: fechas, entradas y sede (Tiflis)'
 description: El Festival Internacional de Cine de Tiflis 2026 estaba programado del 1 al 7 de diciembre en el cine Amirani, en el centro de la ciudad. El organizador del festival publicaba las entradas y el calendario de proyecciones.
 quickAnswer: Las fechas anunciadas para el Festival Internacional de Cine de Tiflis (Tbilisi) 2026 eran del 1 al 7 de diciembre. La sede era el cine Amirani (Amirani Cinema), en el centro de la ciudad, y el organizador del festival publicaba las entradas y el calendario de proyecciones. Se trata de uno de los acontecimientos culturales más veteranos de Tiflis, con una programación que combinaba títulos internacionales y nuevo cine georgiano. La mayoría de los visitantes le dedicaba dos o tres noches y pasaba las horas de luz en el casco antiguo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Se proyectaban las películas con subtítulos en inglés?
     a: Dependía de cada película. En el programa oficial, cada ficha indicaba el idioma y los subtítulos, y los visitantes de habla inglesa solían elegir las sesiones en función de ese dato.
   - q: ¿Cuántos días convenía dedicar al festival?
-    a: La mayoría de los visitantes le reservaba dos o tres noches y dedicaba las horas de día a recorrer el casco antiguo de Tiflis, los baños de azufre y la fortaleza de Narikala. Los cinéfilos más entregados se quedaban a veces los siete días completos.
+    a: La mayoría de los visitantes le reservaba dos o tres noches y dedicaba las horas de día a recorrer el casco antiguo de Tiflis, los baños de azufre y la cresta de Narikala. Los cinéfilos más entregados se quedaban a veces los siete días completos.
   - q: ¿Qué tiempo hace en Tiflis a principios de diciembre?
     a: Hace frío, y por la noche las temperaturas suelen rondar los cero grados. Con un buen abrigo y un calzado adecuado, el trayecto a pie de ida y vuelta a las sesiones nocturnas resulta mucho más llevadero.
 ---
@@ -63,6 +63,8 @@ Para trayectos más largos, el metro es barato y rápido, aunque los cinéfilos 
 
 ## Las horas entre película y película
 
-El día pertenecía a la ciudad. Entre el casco antiguo de Tiflis, los baños de azufre de Abanotubani y la fortaleza de Narikala, que se alza sobre ellos, se llena media jornada completa. Desde el parque Rike, el teleférico que sube hasta Narikala ofrece una vista panorámica sobre el río Mtkvari.
+El día pertenecía a la ciudad. Entre el casco antiguo de Tiflis, los baños de azufre de Abanotubani y la cresta de Narikala, que se alza sobre ellos, hay de sobra para media jornada. Desde el parque Rike, el teleférico que sube hasta la cresta ofrece una vista panorámica sobre el río Mtkvari, y arriba un camino lleva a la estatua de la Madre de Georgia.
+
+La fortaleza de Narikala está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026.
 
 Para cenar, lo natural era elegir cocina georgiana: khinkali (empanadillas rellenas de caldo), jachapuri (pan de queso) y una copa de vino elaborado en qvevri. Alargar la cena después de la última película resultaba de lo más natural, porque en Georgia las comidas rara vez se hacen con prisa. El invierno, además, es buena época para los baños, y darse un baño caliente entre sesiones era una forma clásica de entrar en calor.

@@ -89,6 +89,6 @@ Jiufen has no shade and no flat ground, so midsummer midday visits are genuinely
 
 ## How to visit like a local
 
-Skip Saturday and Sunday afternoons entirely if you can (that's when tour buses from Taipei arrive in waves and Jishan Street becomes a single-file crawl. A weekday visit, or a weekend visit before 10am, is dramatically calmer. Most stalls and small shops deal in cash, though larger tea houses increasingly accept cards or mobile payment) carry some New Taiwan dollars in small bills regardless.
+Skip Saturday and Sunday afternoons entirely if you can. That's when tour buses from Taipei arrive in waves and Jishan Street becomes a single-file crawl. A weekday visit, or a weekend visit before 10am, is dramatically calmer. Most stalls and small shops deal in cash, though larger tea houses increasingly accept cards or mobile payment. Carry some New Taiwan dollars in small bills regardless.
 
 There's no real queueing system on the main street, just patient shuffling with the flow of foot traffic; trying to push against the current is the fastest way to get frustrated. The most common mistake visitors make is trying to see Jiufen as a quick 30-minute photo stop between other sights. The steps and crowds mean it takes longer than it looks, so budget at least two hours, more if you want to sit down for tea with a sea view.

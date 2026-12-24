@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-f-forever-1st-world-tour
-srcHash: 'ded36acd9cd1'
+srcHash: '5923199f8c6a'
 title: F✦FOREVER首次世界巡演吉隆坡站：观演须知
 description: 由F4成员言承旭、吴建豪、周渝民与五月天主唱阿信联手组成的超级组合F✦FOREVER，其首次世界巡演吉隆坡站的日程为2026年8月7日，地点为吉隆坡武吉加里尔（Bukit Jalil）的Axiata体育馆（Axiata Arena）。
 quickAnswer: F✦FOREVER是由F4成员言承旭、吴建豪、周渝民与五月天主唱阿信联手组成的超级组合。其首次世界巡演吉隆坡站的日程为2026年8月7日，地点为吉隆坡武吉加里尔（Bukit Jalil）的Axiata体育馆（Axiata Arena）。门票通过官方主办方及其授权票务合作伙伴发售。

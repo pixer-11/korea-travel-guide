@@ -97,7 +97,7 @@ Weekday mornings (roughly 9–11am) land before the lunch crowd and well before 
 
 ## How to visit like a local
 
-Arrive either mid-morning on a weekday or later in the evening, after 8pm (both windows tend to be quieter than the Thursday-to-Saturday evening rush, which is when Ajman's café scene fills up fastest (the UAE's weekend runs Friday–Saturday, with Thursday evening functioning as the unofficial start). Payment across UAE cafés is overwhelmingly cashless) tap-to-pay with a card or phone is standard, and you won't be expected to tip in cash, though rounding up or leaving a small tip via the card terminal is appreciated rather than obligatory.
+Arrive either mid-morning on a weekday or later in the evening, after 8pm. Both windows tend to be quieter than the Thursday-to-Saturday evening rush, which is when Ajman's café scene fills up fastest (the UAE's weekend runs Friday–Saturday, with Thursday evening functioning as the unofficial start). Payment across UAE cafés is overwhelmingly cashless. Tap-to-pay with a card or phone is standard, and you won't be expected to tip in cash, though rounding up or leaving a small tip via the card terminal is appreciated rather than obligatory.
 
 There's typically no formal booking system for a casual coffee shop like this one; it operates on a walk-in basis, so if you see a queue, it moves quickly since turnover at counter-service cafés is fast. The most common visitor mistake is treating it as a full sit-down restaurant destination and arriving hungry for a big meal. Go in with coffee as the main event and food as a side note, and you'll match the venue's actual strength.
 

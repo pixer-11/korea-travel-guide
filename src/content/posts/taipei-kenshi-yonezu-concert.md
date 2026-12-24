@@ -27,7 +27,7 @@ faq:
   - q: Is this a historic show for the venue?
     a: Yes. He is the first Japanese solo artist to headline Taipei Dome.
   - q: What is there to do near Taipei Dome before or after the show?
-    a: Songshan Cultural and Creative Park is next door, and Sun Yat-sen Memorial Hall is a short walk away. Taipei 101 is one MRT stop east. For late food, Raohe Street Night Market is at Songshan Station on the Green Line.
+    a: Songshan Cultural and Creative Park is next door, and the park around Sun Yat-sen Memorial Hall is a short walk away (the hall itself is closed for renovation). Taipei 101 is one MRT stop east. For late food, Raohe Street Night Market is at Songshan Station on the Green Line.
 aiGenerated: true
 draft: false
 heroImage:
@@ -42,7 +42,7 @@ eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: BIG ART (大鴻藝術)
   url: https://yk2026.abigart.com/
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-24'
 eventOffers:
   url: https://ticketplus.com.tw/
 ---
@@ -80,7 +80,7 @@ Late December evenings in Taipei are usually cool and damp, around the mid-teens
 The Dome sits inside a larger complex with a shopping mall. The streets toward Zhongxiao East Road are lined with noodle shops and convenience stores that stay open late.
 
 - **Songshan Cultural and Creative Park:** a former tobacco factory next door, with design shops and cafés in its brick buildings.
-- **Sun Yat-sen Memorial Hall:** a short walk south, and its square gives a clear view of Taipei 101.
+- **Sun Yat-sen Memorial Hall park:** a short walk south, with a clear view of Taipei 101. The hall itself has been closed for renovation since February 2024, but the park stays open.
 - **Raohe Street Night Market:** take the Green Line to Songshan Station. Known for its pepper buns at the gate, it stays busy well into the night.
 - **Taipei 101 and Xinyi's malls:** one MRT stop east, about 15 minutes on foot.
 

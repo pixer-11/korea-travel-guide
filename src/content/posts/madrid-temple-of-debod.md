@@ -56,15 +56,10 @@ place:
 tags:
   - madrid
   - hidden gem
-quickAnswer: >-
-  The Temple of Debod is a genuine 2,200-year-old Egyptian temple, gifted to
-  Spain in 1968 and rebuilt on a hill in Parque del Oeste, near Príncipe Pío and
-  Plaza de España. It's open Tuesday–Sunday, 10am–8pm (closed Mondays), free to
-  walk around outside, and best visited around an hour before sunset — just try
-  to arrive before the 3pm–8pm weekend crush sets in.
+quickAnswer: The Temple of Debod is a genuine 2,200-year-old Egyptian temple, gifted to Spain in 1968 and rebuilt on a hill in Parque del Oeste, near Príncipe Pío and Plaza de España. The interior is free and opens Tuesday–Sunday, 10am–8pm, or until 7pm from 15 June to 15 September (closed Mondays). Outside you can walk around for free at any hour. It's best visited around an hour before sunset, but try to arrive before the 3pm–8pm weekend crush sets in.
 faq:
   - q: Is the Temple of Debod free to visit?
-    a: Yes, the surrounding gardens, pools, and terrace are open and free to walk around at any time. There's a small interior museum area that follows the official Tuesday–Sunday, 10am–8pm hours; check current admission details before you go since these can change.
+    a: Yes, both inside and out. The gardens, pools and terrace are open at any time. The interior opens Tuesday to Sunday and on public holidays from 10am to 8pm, or until 7pm from 15 June to 15 September. It takes 30 people at a time for up to 30 minutes, and the city recommends booking ahead. It is closed on Mondays, 1 and 6 January, 1 May and 24, 25 and 31 December.
   - q: What's the best time of day to see it?
     a: Sunset is the classic time, when the sandstone glows and you get panoramic views over the Manzanares valley. For fewer crowds, go right at opening, 10am, especially on a weekday.
   - q: When should I avoid visiting?
@@ -75,7 +70,7 @@ faq:
     a: About 20–30 minutes to see the temple and terrace, plus another 20 minutes if you go into the small on-site museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 
@@ -105,4 +100,6 @@ This is one of Madrid's most visited monuments, not a secret, so treat the crowd
 
 If you want the postcard shot without a hundred heads in it, arrive right at 10am instead. There's no ticket booth to queue at for the exterior, so budget your time for wandering the pools and terrace, 20 to 30 minutes is enough unless you're doing the small museum inside, which adds another 20. Bring water in summer; there's little shade on the exposed terrace at midday.
 
-Combine the visit with a stroll down through Parque del Oeste toward the Rosaleda (rose garden) or across to the Teleférico cable car if you want to stretch the afternoon, since both are an easy extension of the same walk. And don't skip checking the official city or Madrid tourism site before you go, museum hours around holidays sometimes shift from the standard schedule.
+Combine the visit with a stroll down through Parque del Oeste to the Rosaleda (rose garden) if you want to stretch the afternoon. The Teleférico cable car nearby has been closed for a complete rebuild since January 2026, and the city plans to reopen it in the first quarter of 2027.
+
+Check the official city or Madrid tourism site before you go, because museum hours around holidays sometimes shift from the standard schedule.

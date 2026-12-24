@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-al-bastakiya
-srcHash: '5040e967c327'
+srcHash: 'eb24514f1144'
 title: 'Al Bastakiya: guía de viaje de Dubái (4.6★)'
 description: 'A pocos minutos a pie de la estación de metro Al Fahidi, en la Línea Verde, se encuentra Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, en Bur Dubái. 4.6★ (260 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, se halla en Bur Dubái, a pocos minutos a pie de la estación de metro Al Fahidi, en la Línea Verde. Conviene reservarle entre una y dos horas. La mejor época va de noviembre a marzo; en verano, es preferible ir a primera hora de la mañana o al final de la tarde. Después, lo ideal es cruzar la Ría de Dubái (Dubai Creek) en abra hasta los zocos de Deira.
@@ -31,7 +31,7 @@ Lo que atrae a la mayoría de los visitantes es el laberinto en su conjunto, má
 - **Centro Sheikh Mohammed para el Entendimiento Cultural (Sheikh Mohammed Centre for Cultural Understanding)**: organiza paseos por el patrimonio, comidas tradicionales y sesiones abiertas de preguntas sobre la vida emiratí. Es necesario reservar con antelación.
 - **XVA Gallery**: en torno a un patio, reúne arte contemporáneo de la región.
 - **Museo del Café (Coffee Museum)**: dedicado a los utensilios de tueste, las cafeteras y el ritual del café árabe.
-- **Fuerte Al Fahidi**: el edificio más antiguo que se conserva en Dubái se levanta en el límite del barrio. Como albergaba el Museo de Dubái, conviene comprobar su situación actual antes de incluirlo en los planes.
+- **Fuerte Al Fahidi**: el edificio más antiguo que se conserva en Dubái se levanta en el límite del barrio. El antiguo Museo de Dubái que alberga reabrió en noviembre de 2026, ahora dedicado al fuerte y a los primeros tiempos de la ciudad. Abre todos los días de 10:00 a 20:00, con última entrada a las 19:00.
 
 Cada mes de marzo, durante el Festival de Arte y Diseño Sikka, las casas y los patios se convierten en salas de exposición temporales. Los horarios varían de una casa a otra y no se indican aquí, por lo que es recomendable consultar cada espacio antes de ponerse en camino.
 

@@ -67,31 +67,18 @@ quickAnswer: >-
   weekday if you can.
 faq:
   - q: When is the quietest time to visit Museum Ludwig?
-    a: >-
-      Avoid weekends. Our crowd data shows Saturdays and Sundays are busy for
-      the whole 10am–6pm opening day. Weekdays weren't measured, but Tuesday to
-      Friday is the obvious alternative. The museum is closed on Mondays.
+    a: Avoid weekends. Our crowd data shows Saturdays and Sundays are busy for the whole 10am–6pm opening day. Weekdays weren't measured, but Tuesday to Friday is the obvious alternative. The museum is closed on Mondays.
   - q: What are Museum Ludwig's opening hours?
-    a: 'Tuesday to Sunday, 10am to 6pm. It''s closed every Monday.'
+    a: Tuesday to Sunday, 10am to 6pm. It's closed every Monday.
   - q: How do I get to Museum Ludwig from Cologne's main station?
-    a: >-
-      Walk. Leave Köln Hauptbahnhof on the cathedral side, cross the Dom
-      forecourt and go around the cathedral's south side. The museum is on
-      Heinrich-Böll-Platz, about five minutes away. The U-Bahn and tram stop is
-      Dom/Hbf.
+    a: Walk. Leave Köln Hauptbahnhof on the cathedral side, cross the Dom forecourt and go around the cathedral's south side. The museum is on Heinrich-Böll-Platz, about five minutes away. The U-Bahn and tram stop is Dom/Hbf.
   - q: How long should I spend inside?
-    a: >-
-      Allow two to three hours for the permanent collection: Picasso, Pop Art,
-      the Russian avant-garde and German Expressionism. Add more time if a large
-      temporary exhibition is on.
+    a: 'Allow two to three hours for the permanent collection: Picasso, Pop Art, the Russian avant-garde and German Expressionism. Add more time if a large temporary exhibition is on.'
   - q: What else is nearby?
-    a: >-
-      Cologne Cathedral, the Römisch-Germanisches Museum, the Hohenzollern
-      Bridge and the Rheingarten riverside promenade are all within a few
-      minutes' walk.
+    a: Cologne Cathedral, the Hohenzollern Bridge and the Rheingarten riverside promenade are all within a few minutes' walk. The Römisch-Germanisches Museum next door is closed for renovation until 2030, and important finds from its collection are on show in the Belgisches Haus near Neumarkt.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-24'
 ---
 
 ## Between the cathedral and the river
@@ -134,12 +121,12 @@ Arriving by train is the easy way. Leave Köln Hauptbahnhof by the main cathedra
 
 By U-Bahn or tram, get off at Dom/Hbf, the stop under the station. Driving into the old centre isn't worth the trouble. The streets around the cathedral are mostly pedestrianised, and the train station connects to almost everywhere in the region.
 
-## Before and after: Dom, Römisch-Germanisches Museum, the Rhine
+## Before and after: Dom, Hohenzollern Bridge, the Rhine
 
 Your next stops are all within a few minutes' walk:
 
 - **Cologne Cathedral:** you can see it from the museum door. Climb the south tower for the view back over the Ludwig's saw-tooth roof.
-- **Römisch-Germanisches Museum:** Cologne's Roman history museum, next door on Roncalliplatz. Its Dionysus mosaic was found on this site.
+- **Römisch-Germanisches Museum:** Cologne's Roman history museum. Its building next door on Roncalliplatz, home of the Dionysus mosaic, is closed for a renovation due to finish in the third quarter of 2030. Important finds are on show in the Belgisches Haus, Cäcilienstraße 46, near Neumarkt, Wednesday to Monday from 10am to 6pm.
 - **Hohenzollern Bridge:** the railway bridge covered in love locks, reached by the steps behind the museum. Cross it to Deutz for the classic skyline view of the cathedral.
 - **Rheingarten:** the riverside promenade below the museum, good for a sit-down after a long time on your feet in the galleries.
 

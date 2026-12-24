@@ -39,7 +39,7 @@ faq:
   - q: How long does a handball match last?
     a: A match is two 30-minute halves with a break between them. Timeouts stop the clock, so a match usually fills well over an hour and a half in the arena.
   - q: What is there to do near the arena?
-    a: BMW Welt and the BMW Museum are right by Olympiazentrum station. The Olympic Tower and the lake paths of the Olympiapark are on the same grounds, and the Altstadt beer halls are one U3 ride away.
+    a: BMW Welt and the BMW Museum are right by Olympiazentrum station. The Olympiaberg hill and the lake paths of the Olympiapark are on the same grounds, and the Altstadt beer halls are one U3 ride away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -74,7 +74,7 @@ January in Munich is usually cold, often below freezing after dark. The walk fro
 The Olympiazentrum stop puts plenty within walking distance, and the U3 makes for an easy evening.
 
 - **BMW Welt and BMW Museum:** right by Olympiazentrum station, just across the road from the park. Many fans fill the hours before the match here.
-- **Olympic Tower:** its observation platform looks down on the arena and the Alps on clear days. Hours change through the season.
+- **Olympiaberg:** you can climb the park's 60-metre hill at any time. It looks over the Olympiapark, the city and, on clear days, the Alps. The Olympic Tower has been closed for renovation since 1 June 2024, and the park's operator expects it to reopen from October 2027.
 - **Olympiasee:** the park's lake path joins the arena area to the stadium side.
 - **Beer halls in the Altstadt:** the Hofbräuhaus and the halls around Marienplatz are one direct U3 ride back south.
 

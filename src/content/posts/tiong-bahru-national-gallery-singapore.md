@@ -50,52 +50,54 @@ place:
 tags:
   - civic district
   - museum
-quickAnswer: National Gallery Singapore, the twin restored former City Hall and Supreme Court buildings in the Civic District, opens daily 10am–7pm. Go right at opening (the museum is quietest 10am–11am on both weekdays and weekends) and avoid the noon–6pm weekend crush. Budget two to three hours to see the highlights of its Southeast Asian art collection without rushing.
+quickAnswer: National Gallery Singapore, the twin restored former City Hall and Supreme Court buildings in the Civic District, opens daily 10am–7pm. Go right at opening (the museum is quietest 10am–11am on both weekdays and weekends) and avoid the noon–6pm weekend crush. Budget two to three hours for the Singapore art galleries and the two historic buildings. The main Southeast Asia Gallery is closed until late 2027; in the meantime, part of the collection is on show on Level 4.
 faq:
   - q: What are the opening hours?
-    a: 10am to 7pm, every day of the week, with no variation by day.
+    a: 10am to 7pm, every day of the week. Last admission is at 6:30pm.
   - q: When is the quietest time to visit?
     a: Between 10am and 11am, on both weekdays and weekends. Arrive right at opening for the shortest lines.
   - q: How do I get there by MRT?
-    a: Take City Hall MRT station (East-West Line or North-South Line) and use Exit B, which brings you out right by the entrance.
+    a: Take the East-West Line or North-South Line to City Hall MRT station, leave by Exit B and walk for about seven minutes.
   - q: How long should I plan to spend inside?
     a: Two to three hours is realistic given the two connected historic buildings and multiple floors of permanent collections.
   - q: What's nearby if I want to extend the visit?
     a: The Padang, Esplanade, and Merlion Park are all within a 10-15 minute walk, making a Civic District half-day easy to plan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
 
 You come here for scale as much as art. National Gallery Singapore occupies two former colonial civic buildings, the old City Hall and the old Supreme Court, joined by a soaring glass-and-steel canopy that floods the atrium with light.
 
-Under Japanese occupation, Japan's surrender was signed in the City Hall chambers. Now the same rooms hold the world's largest public collection of Singapore and Southeast Asian modern art.
+On 12 September 1945, Japanese commanders signed the surrender of their forces in Southeast Asia here, in what was then the Municipal Building and later became City Hall. Today the two buildings hold the world's largest public collection of Singapore and Southeast Asian modern art.
 
 That mix of layered history and serious curatorial weight is why it holds one of the highest ratings of any museum in the city, drawing tens of thousands of visitor reviews.
 
 ## Getting there
 
-The Gallery sits in the Civic District, on St Andrew's Road beside the Padang. City Hall MRT station (East-West and North-South lines) sits right beneath it. Take Exit B and you surface almost at the entrance.
+The Gallery sits in the Civic District, on St Andrew's Road beside the Padang. The nearest station is City Hall MRT (East-West and North-South lines). Take Exit B and follow the Art Connector, a walkway that brings you to the Gallery in about seven minutes.
 
 Padang, Esplanade, and the Merlion waterfront are all within a ten-minute walk, so it's easy to fold into a half-day loop through the district.
 
 ## What to see
 
-Start with the permanent galleries: the sweeping **Siapa Nama Kamu?** survey of Singapore art from the 1800s onward anchor the old Supreme Court wing.
+Start with **Singapore Stories: Pathways and Detours in Art** in the DBS Singapore Gallery, on Level 2 of the City Hall Wing. This long-term show follows Singapore's art from the 19th century to today, with work by Georgette Chen, Liu Kang and Chen Wen Hsi.
 
-Don't skip the building itself, the former Supreme Court's courtroom domes and the City Hall's colonnaded facade, dating to 1929, are as much the exhibit as the paintings.
+The main Southeast Asia Gallery is closed for renovation until late 2027. In the meantime, **Let's Imagine the World Together: Art in Southeast Asia** on Level 4 shows work by Raden Saleh, Juan Luna and Basoeki Abdullah. It runs until 26 September 2027 and is included in the general admission ticket.
 
-- Rooftop terrace and bar for skyline views over the Padang
-- Basement Keppel Centre for Art Education, good with kids
+Don't skip the buildings themselves. The former Supreme Court's dome and courtrooms, and City Hall's colonnaded facade from 1929, are as much the exhibit as the paintings.
+
+- Rooftop decks on Level 6 for skyline views over the Padang, no ticket needed
+- Keppel Centre for Art Education on Level 1, free and good with kids; it closes for cleaning from 12:30pm to 1pm and from 3:30pm to 4pm
 - Padang Atrium light well, a striking photo spot on sunny afternoons
 
 Give yourself two to three hours minimum; the collection spans multiple floors and two connected buildings, so it's easy to lose track of time.
 
 ## When to go
 
-The museum runs the same hours every day of the week: 10am to 7pm, no early or late exceptions.
+The museum runs the same hours every day of the week, 10am to 7pm, with last admission at 6:30pm.
 
 Crowd patterns are consistent too. Both weekdays and weekends are calmest between 10am and 11am, right after doors open.
 
@@ -107,9 +109,10 @@ This is one of Singapore's most-visited museums, so plan around the crowds rathe
 
 - Arrive at 10am sharp. The 10–11am window is measurably quieter on every day of the week
 - If you can only manage a weekend visit, come before noon and leave the noon–6pm stretch to everyone else
-- Book timed-entry tickets online in advance; walk-up queues form fast once doors open
+- Buying online doesn't tie you to a day: the ticket is valid for 180 days from purchase, and you redeem it at a self-service kiosk when you arrive
 - Payment is cashless-friendly, tap cards or mobile wallets work at ticketing and the café
-- Check for free admission windows for Singapore residents and confirm current visitor rates online, since museum pricing shifts periodically
+- General admission is free for Singapore citizens and permanent residents, and for children aged 6 and under. Confirm current visitor rates online, since museum pricing shifts periodically
+- If the time suits you, join the free Building Highlights tour: in English from Thursday to Sunday at 10:30am, in Mandarin on Saturday and Sunday at 11:30am. No ticket is needed
 - Wear a light layer. The atrium's air-conditioning is strong against Singapore's outdoor heat
 
 The mistake most first-timers make is treating this as a quick stop between the Marina Bay sights. The two buildings are genuinely large, and rushing means missing the courtroom architecture entirely. That's often the part people remember most.

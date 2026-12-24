@@ -109,7 +109,7 @@ If you want more, the Secret Itineraries tour (book separately, in advance) take
 
 ## When to go
 
-Mornings right at opening tend to be calmest (arrive as close to 9am as you can on a weekday. According to visitor traffic patterns, weekdays stay relatively manageable across the day, while weekends get busy specifically between 11am and 5pm) that's the window to avoid if you're visiting on a Saturday or Sunday. If you can only go on a weekend, the palace is open until 7pm, so an after-5pm visit in the late afternoon lets you see the state rooms with noticeably thinner crowds. Confirm the current day's opening hours before you go, since they can shift seasonally.
+Mornings right at opening tend to be calmest. Arrive as close to 9am as you can on a weekday. According to visitor traffic patterns, weekdays stay relatively manageable across the day, while weekends get busy specifically between 11am and 5pm. That's the window to avoid if you're visiting on a Saturday or Sunday. If you can only go on a weekend, the palace is open until 7pm, so an after-5pm visit in the late afternoon lets you see the state rooms with noticeably thinner crowds. Confirm the current day's opening hours before you go, since they can shift seasonally.
 
 ## How to visit like a local
 

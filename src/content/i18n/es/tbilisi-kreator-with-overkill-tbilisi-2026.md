@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-kreator-with-overkill-tbilisi-2026
-srcHash: '80a793ab3387'
+srcHash: '048a3103e14b'
 title: 'Kreator (con Overkill) en Tiflis 2026: fecha, entradas y recinto'
 description: El concierto de Kreator con Overkill en Tiflis estaba fijado para el viernes 20 de noviembre de 2026 en el Space Hall. Kreator encabezaba el cartel y Overkill actuaba como telonero.
 quickAnswer: La cita de Kreator (con Overkill) en Tiflis (Tbilisi) estaba fijada para el viernes 20 de noviembre de 2026 en el Space Hall. Los veteranos alemanes del thrash Kreator encabezaban el cartel, y la banda de Nueva Jersey Overkill se encargaba de abrir la noche. Los precios, las categorías de entrada y el horario de apertura de puertas corrían a cargo de la promotora y figuraban impresos en la propia entrada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo solía desplazarse el público hasta el recinto y de vuelta?
     a: La mayoría de los asistentes recurría a Bolt, una aplicación de transporte con conductor que muestra la tarifa antes del trayecto. Como el metro no funciona a altas horas de la noche, el taxi era la forma habitual de volver tras la actuación principal.
   - q: ¿Qué ofrecía Tiflis en torno al concierto?
-    a: 'Muchos visitantes pasaban el día en el casco antiguo: los baños de azufre de Abanotubani, el teleférico que sube desde el parque Rike hasta la fortaleza de Narikala y, ya por la tarde, una copa en el patio de Fabrika, en el barrio de Chugureti.'
+    a: 'Muchos visitantes pasan el día en el casco antiguo: los baños de azufre de Abanotubani, el teleférico que sube desde el parque Rike hasta la cresta con la estatua de la Madre de Georgia y, ya por la noche, una copa en el patio de Fabrika, en el barrio de Chugureti. La fortaleza de Narikala está cerrada por restauración.'
   - q: ¿Qué tiempo hace en Tiflis a finales de noviembre?
     a: Las noches son frías, de modo que el público solía llevar chaqueta y, una vez dentro de la caldeada sala de conciertos, la llevaba en la mano o la dejaba en el guardarropa.
 ---
@@ -62,6 +62,8 @@ Los georgianos suelen recibir con calidez a los aficionados de fuera. Una camise
 
 ## Antes y después del ruido
 
-Muchos aficionados que llegan de fuera aprovechan el concierto para hacer una pequeña escapada urbana. En el casco antiguo, en torno a Abanotubani, se encuentran los baños de azufre bajo sus cúpulas de ladrillo. Sobre la colina se alzan las murallas de la fortaleza de Narikala, a las que sube el teleférico desde el parque Rike.
+Muchos aficionados que llegan de fuera aprovechan el concierto para hacer una pequeña escapada urbana. En el casco antiguo, en torno a Abanotubani, se encuentran los baños de azufre bajo sus cúpulas de ladrillo. Sobre la colina se alzan las murallas de la fortaleza de Narikala, y el teleférico sube hasta allí desde el parque Rike.
+
+La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026, pero se puede caminar por la cresta hasta la estatua de la Madre de Georgia.
 
 Para cenar antes del concierto, nada como los clásicos georgianos, que sacian de sobra: los dumplings llamados khinkali, el pan de queso khachapuri y una copa de Saperavi. Para tomar algo, un lugar muy concurrido es Fabrika, antigua fábrica soviética de costura del barrio de Chugureti reconvertida en un patio rodeado de bares. Quienes vienen de fuera suelen alojarse en los barrios de Tiflis Vieja o Sololaki, lo que mantiene cortos casi todos los trayectos en taxi.

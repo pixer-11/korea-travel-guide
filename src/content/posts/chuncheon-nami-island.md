@@ -94,7 +94,7 @@ The island itself has no bridge for pedestrians, you arrive either by a five-min
 
 ## What to see and do
 
-Once inside, the island unfolds as a loop you can walk in under two hours, though most people take longer. The Metasequoia Lane and the Ginkgo Tree Road are the postcard shots, especially with morning side-light filtering through the leaves (golden in late October and November, bare and frost-rimmed in deep winter, fresh green in May. Scattered through the grounds are small galleries, an outdoor sculpture garden, a UNICEF handprint pond, and stages that host seasonal festivals) a fire-and-light show in winter, craft markets in warmer months.
+Once inside, the island unfolds as a loop you can walk in under two hours, though most people take longer. The Metasequoia Lane and the Ginkgo Tree Road are the postcard shots, especially with morning side-light filtering through the leaves: golden in late October and November, bare and frost-rimmed in deep winter, fresh green in May. Scattered through the grounds are small galleries, an outdoor sculpture garden, a UNICEF handprint pond, and stages that host seasonal festivals: a fire-and-light show in winter, craft markets in warmer months.
 
 Ostriches, squirrels, and peacocks wander semi-freely near the central lawns, which surprises first-time visitors who expect a purely manicured park. Bike rentals let you cover the perimeter faster, and there are enough cafés and a bakery for a slow lunch by the water. Give yourself three to four hours minimum; a full day is easy if you linger for photos.
 

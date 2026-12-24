@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-ntx-2027-europe-tour-x-connect-madrid
-srcHash: '3dd3f93ae7ea'
+srcHash: '18fec6d51fdc'
 title: 'NTX 2027 Europe Tour X:CONNECT - Madrid: fechas, entradas y recinto (Madrid)'
 description: NTX 2027 Europe Tour X:CONNECT - Madrid tiene una única fecha, el domingo 31 de enero de 2027, y el recinto es Revi Live, en Madrid.
 quickAnswer: NTX 2027 Europe Tour X:CONNECT - Madrid tiene una única fecha, el domingo 31 de enero de 2027, y el recinto es Revi Live, en Madrid. El concierto madrileño de este grupo masculino surcoreano forma parte de una gira europea por siete países, organizada por Victory Company.
@@ -68,7 +68,7 @@ Muchos fans llegan el sábado, con lo que el día anterior al concierto queda li
 
 - **Museo del Prado:** *Las meninas* de Velázquez y las pinturas negras de Goya.
 - **Museo Reina Sofía:** el *Guernica* de Picasso.
-- **Parque del Retiro:** el estanque con barcas de remo y el Palacio de Cristal.
+- **Parque del Retiro:** el estanque con barcas de remo y las exposiciones gratuitas del Palacio de Velázquez. El Palacio de Cristal está cerrado por restauración.
 - **Plaza Mayor y Mercado de San Miguel:** un paseo a última hora de la tarde, con tapas por el camino.
 - **El Rastro:** el mercadillo que se instala los domingos por la mañana en La Latina, perfecto para encajar antes de un concierto de domingo por la tarde.
 

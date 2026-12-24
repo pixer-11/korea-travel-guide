@@ -119,7 +119,7 @@ A better bet for busy days is the seasonal DASH Observatory shuttle (weekends an
 
 ## What to see and do
 
-Inside, the Samuel Oschin Planetarium runs multiple shows daily on a giant dome screen (narrated astronomy programs that are the one paid ticket at the observatory (purchase in person; they do sell out on weekends, so grab a timed ticket soon after arriving). The main level's Hall of the Eye and Cosmic Connection exhibits explain how telescopes work and put the solar system in scale, while the basement-level Edge of Space exhibit) wrapped around the Foucault pendulum, covers rocketry and the Space Age with real hardware on display.
+Inside, the Samuel Oschin Planetarium runs multiple shows daily on a giant dome screen, narrated astronomy programs that are the one paid ticket at the observatory (purchase in person; they do sell out on weekends, so grab a timed ticket soon after arriving). The main level's Hall of the Eye and Cosmic Connection exhibits explain how telescopes work and put the solar system in scale, while the basement-level Edge of Space exhibit, wrapped around the Foucault pendulum, covers rocketry and the Space Age with real hardware on display.
 
 The real draw for many is the free public telescope viewing on the roof and front lawn after dark, staffed by volunteer astronomers most clear nights the building is open. The 12-inch Zeiss refracting telescope in the east dome is the original 1935 instrument and is said to have been looked through by more people than any telescope in history.
 

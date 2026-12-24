@@ -74,7 +74,7 @@ Walking in, you feel the split personality immediately. The Palais Vieux is seve
 
 ## What to see inside
 
-The self-guided route (audio guide included with most tickets) takes you through 25 rooms. The Grand Chapel and the Grand Audience Hall are the showstoppers (soaring rib vaults, and in the audience hall a ceiling painted deep blue and gold that still catches afternoon light through the lancet windows. Look for the surviving fragments of fresco by Matteo Giovannetti in the Chapel of Saint-Jean and the Chapel of Saint-Martial) most of the palace was stripped bare during the Revolution when it served as a barracks and prison, so these painted rooms feel almost startling amid so much bare stone.
+The self-guided route (audio guide included with most tickets) takes you through 25 rooms. The Grand Chapel and the Grand Audience Hall are the showstoppers: soaring rib vaults, and in the audience hall a ceiling painted deep blue and gold that still catches afternoon light through the lancet windows. Look for the surviving fragments of fresco by Matteo Giovannetti in the Chapel of Saint-Jean and the Chapel of Saint-Martial. Most of the palace was stripped bare during the Revolution when it served as a barracks and prison, so these painted rooms feel almost startling amid so much bare stone.
 
 The Stag Room, with its hunting-scene murals, is the one chamber that still gives a sense of how the popes actually lived day to day, rather than how they governed. Give yourself a genuine 90 minutes minimum; two hours if you're doing the audio guide properly.
 

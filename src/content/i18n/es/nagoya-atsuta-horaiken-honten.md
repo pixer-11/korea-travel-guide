@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-atsuta-horaiken-honten
-srcHash: '2b1a27030d65'
+srcHash: 'e98dd686b58f'
 title: 'Atsuta Hōraiken Honten: dónde comer en Nagoya'
 description: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas.
 quickAnswer: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas. Cuente con hacer cola, porque el local principal no admite reservas para el almuerzo. La cuenta será algo elevada para lo habitual en la ciudad, y la comida completa dura entre 45 y 60 minutos. Lo ideal es llegar con apetito y temprano, y completar la visita con un paseo por el Atsuta Jingu.

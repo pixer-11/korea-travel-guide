@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sokcho-manseok-dakgangjeong-deep-fried-and-braised-chicken
-srcHash: '111ae02daec1'
+srcHash: 'f9cec7a3b0fe'
 title: 'Manseok Dakgangjeong (pollo frito y braseado): dónde comer en Sokcho'
 description: Cerca del lago Cheongchoho, Manseok Dakgangjeong es toda una institución en Sokcho. Allí se sirve el dakgangjeong, unos bocados de pollo frito envueltos en un glaseado dulce, picante y con mucho ajo.
 quickAnswer: Cerca del lago Cheongchoho, Manseok Dakgangjeong es toda una institución en Sokcho. Allí se sirve el dakgangjeong, unos bocados de pollo frito envueltos en un glaseado dulce, picante y con mucho ajo. Es un local informal de precio moderado (nivel 2) y tiene una valoración de alrededor de 4.0 en más de 2,300 reseñas, así que en las horas punta de las comidas es probable que tenga que esperar. Lo mejor es pedir una ración entera para compartir. Si no se decide, pídala «mitad picante, mitad original». Puede acompañarla con arroz o tomarla como anju (tapa para beber) con una cerveza bien fría.

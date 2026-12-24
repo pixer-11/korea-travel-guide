@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: taipei-itzy-tunnel-vision-world-tour-taipei
-srcHash: '44e7e8bdbd31'
+srcHash: '9e988cc6060b'
 title: ITZY「TUNNEL VISION」ワールドツアー台北公演の基本情報(台北)
 description: ITZYの「TUNNEL VISION」ワールドツアー台北公演は、2026年9月5日に台北アリーナ(台北小巨蛋)で行われる予定でした。2026年のEP『Motto』の収録曲と、これまでのヒット曲を中心にしたステージとして告知されていました。
 quickAnswer: ITZYの「TUNNEL VISION」ワールドツアー台北公演は、2026年9月5日、台北アリーナ(台北小巨蛋)で行われる予定でした。告知によると、セットリストは2026年のEP『Motto』の収録曲とこれまでのヒット曲が中心でした。台北アリーナで開かれる大物K-POPアーティストの公演はチケットが完売することが多く、最寄りのMRT駅周辺も大勢のファンで混み合うのが通例です。

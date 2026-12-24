@@ -61,7 +61,7 @@ The axis ends at Shenwu Gate on the north wall. Most visitors walk south to nort
 
 ## What to actually look at
 
-Don't just photograph the big halls and move on. Duck into the side courtyards (the Hall of Clocks and Watches and the Treasure Gallery in the eastern sections hold some of the finest decorative arts anywhere in China, and they're usually far less crowded than the central axis. The Imperial Garden just before Shenwu Gate is small but dense with twisted cypress trees, rockeries, and pavilions) a good place to sit for ten minutes before you're spat back out into modern Beijing.
+Don't just photograph the big halls and move on. Duck into the side courtyards. The Hall of Clocks and Watches and the Treasure Gallery in the eastern sections hold some of the finest decorative arts anywhere in China, and they're usually far less crowded than the central axis. The Imperial Garden just before Shenwu Gate is small but dense with twisted cypress trees, rockeries, and pavilions, a good place to sit for ten minutes before you're spat back out into modern Beijing.
 
 Look down as much as up: the drainage carvings, the bronze vats once filled with water for firefighting, the worn stone dragons on the terraces all reward slow attention.
 

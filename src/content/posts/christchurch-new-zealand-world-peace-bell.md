@@ -54,18 +54,19 @@ tags:
   - "historic site"
 quickAnswer: "The New Zealand World Peace Bell sits in the Christchurch Botanic Gardens on the western edge of Christchurch Central City, a short walk from Rolleston Avenue and the Arts Centre. On weekends it's quietest from 7am–9am and 3pm–5pm. Allow 15–20 minutes for the bell itself, then fold it into a longer loop of the gardens and Hagley Park."
 faq:
-  - q: "Where exactly is the New Zealand World Peace Bell?"
-    a: "Inside the Christchurch Botanic Gardens on the western edge of the Central City, entered from Rolleston Avenue near the Arts Centre. The free garden maps at the entrances mark the pavilion."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's quietest from 7am–9am and 3pm–5pm. Avoid 12pm–2pm and 6pm–7pm, when weekend visits peak."
-  - q: "How long should I spend there?"
-    a: "15–20 minutes covers the bell and its plaques. Most people make it one stop on a one- to two-hour walk through the gardens."
-  - q: "Can I visit at night?"
-    a: "Google currently lists the bell as open 24 hours, but the Botanic Gardens' gates follow seasonal hours. Check the Christchurch City Council gardens page for current times."
-  - q: "What's nearby?"
-    a: "The Peacock Fountain, the garden glasshouses, Hagley Park, the Arts Centre, Canterbury Museum and punting on the Avon from the Antigua Boat Sheds are all within easy walking distance."
+  - q: Where exactly is the New Zealand World Peace Bell?
+    a: Inside the Christchurch Botanic Gardens on the western edge of the Central City, entered from Rolleston Avenue near the Arts Centre. The free garden maps at the entrances mark the pavilion.
+  - q: When is the quietest time to visit?
+    a: On weekends it's quietest from 7am–9am and 3pm–5pm. Avoid 12pm–2pm and 6pm–7pm, when weekend visits peak.
+  - q: How long should I spend there?
+    a: 15–20 minutes covers the bell and its plaques. Most people make it one stop on a one- to two-hour walk through the gardens.
+  - q: Can I visit at night?
+    a: Google currently lists the bell as open 24 hours, but the Botanic Gardens' gates follow seasonal hours. Check the Christchurch City Council gardens page for current times.
+  - q: What's nearby?
+    a: The Peacock Fountain, the garden glasshouses, Hagley Park, the Arts Centre and punting on the Avon from the Antigua Boat Sheds are all within easy walking distance. Canterbury Museum's own building is closed for redevelopment, but its free pop-up museum at 66 Gloucester Street is a short walk too.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A bell cast from the world's coins

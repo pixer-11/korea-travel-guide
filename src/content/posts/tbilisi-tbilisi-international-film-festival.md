@@ -31,11 +31,12 @@ faq:
   - q: Are films shown with English subtitles?
     a: It depends on the film. Each listing in the official programme gives the language and subtitle details, and English-speaking visitors usually choose screenings based on that.
   - q: How many days should I spend at the festival?
-    a: Most visitors give it two or three evenings and spend the daytime exploring Old Tbilisi, the sulphur baths and Narikala Fortress. Dedicated film fans sometimes stay for the full seven days.
+    a: Most visitors give it two or three evenings and spend the daytime exploring Old Tbilisi, the sulphur baths and the Narikala ridge. Dedicated film fans sometimes stay for the full seven days.
   - q: What is the weather like in Tbilisi in early December?
     a: It is cold, and evenings are often near freezing. A warm coat and proper shoes make the walk to and from late screenings much more comfortable.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A week of cinema at the start of winter
@@ -83,6 +84,6 @@ The metro is cheap and quick for longer hops, but late-night film-goers lean on 
 
 ## Filling the hours between films
 
-The daytime belongs to the city. Old Tbilisi, the Abanotubani sulphur baths and the Narikala Fortress above them make a full half-day. The cable car up to Narikala from Rike Park gives you the view across the Mtkvari River.
+The daytime belongs to the city. Old Tbilisi, the Abanotubani sulphur baths and the Narikala ridge above them make a full half-day. The cable car up to the ridge from Rike Park gives you the view across the Mtkvari River, and a path leads on to the Mother of Georgia statue. Narikala Fortress is closed for restoration, with no reopening date announced as of December 2026.
 
 For dinner, the obvious move is Georgian: khinkali (soup dumplings), khachapuri (cheese bread) and a glass of qvevri-made wine. A long supper after the last film feels natural here, because Georgian meals rarely hurry. Winter also suits the baths, and a soak between screenings is a classic way to warm up.

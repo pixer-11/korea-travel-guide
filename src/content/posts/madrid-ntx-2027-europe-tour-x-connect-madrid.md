@@ -44,6 +44,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://bipbipticket.com/home/nxt
+updatedDate: '2026-12-24'
 ---
 
 ## One Sunday night for NTX in Madrid
@@ -96,7 +97,7 @@ Plenty of fans arrive on Saturday. That leaves the day before the show free for 
 
 - **Museo del Prado:** Velázquez's *Las Meninas* and Goya's black paintings.
 - **Museo Reina Sofía:** Picasso's *Guernica*.
-- **Parque del Retiro:** the rowing lake and the Palacio de Cristal.
+- **Parque del Retiro:** the rowing lake and the free exhibitions in the Palacio de Velázquez. The Palacio de Cristal is closed for restoration.
 - **Plaza Mayor and Mercado de San Miguel:** a late-afternoon walk with tapas along the way.
 - **El Rastro:** the flea market, held on Sunday mornings in La Latina. It fits neatly before a Sunday-evening show.
 

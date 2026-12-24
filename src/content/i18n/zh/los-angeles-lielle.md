@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-lielle
-srcHash: '22fe0c4bb5e4'
+srcHash: 'daa65d28d626'
 title: Lielle：洛杉矶新晋餐厅探店指南
 description: Lielle 是主厨马库斯·耶恩马克（Marcus Jernmark）在美国开设的第一家餐厅，主打四道菜的季节性品鉴套餐，他将这种风格称为“加州小酒馆美食”（California bistronomy）——比起他在斯德哥尔摩 Frantzén 担任行政总厨时打造的品鉴菜单，这里的风格更轻盈、更强调食材本身。
 quickAnswer: Lielle 是主厨马库斯·耶恩马克（Marcus Jernmark）在美国开设的第一家餐厅，主打四道菜的季节性品鉴套餐，他将这种风格称为“加州小酒馆美食”（California bistronomy）——比起他在斯德哥尔摩 Frantzén 担任行政总厨时打造的品鉴菜单，这里的风格更轻盈、更强调食材本身。餐厅刚开业不久，已入选《罗布报告》（Robb Report）“2026年美国十大新餐厅”榜单，因此建议提前预订，出发前务必确认营业时间，因为随着热度攀升，这两项都可能随时调整。

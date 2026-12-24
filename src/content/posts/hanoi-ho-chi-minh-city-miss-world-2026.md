@@ -41,7 +41,7 @@ heroImage:
 ---
 ## Why this matters for travelers
 
-Vietnam has never hosted Miss World in the contest's 73-plus year history, so the 2026 edition was billed as a genuine first for the country (and it fell during the pageant's 75th anniversary, which organizers planned to treat as a milestone with extra ceremony, media coverage, and side events. The programme was built as a monthlong international event across two of Vietnam's biggest cities) Hanoi in the north and Ho Chi Minh City (Saigon) in the south, with contestants and press from well over 100 countries on the schedule.
+Vietnam has never hosted Miss World in the contest's 73-plus year history, so the 2026 edition was billed as a genuine first for the country, and it fell during the pageant's 75th anniversary, which organizers planned to treat as a milestone with extra ceremony, media coverage, and side events. The programme was built as a monthlong international event across two of Vietnam's biggest cities: Hanoi in the north and Ho Chi Minh City (Saigon) in the south, with contestants and press from well over 100 countries on the schedule.
 
 ## The timeline: what's confirmed
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-die-fantastischen-vier-munich-shows
-srcHash: '2080b383dba8'
+srcHash: '088d9c4f85b1'
 title: 'Die Fantastischen Vier en Múnich: fechas, entradas y recinto (Múnich)'
 description: Die Fantastischen Vier se despiden de Múnich con dos noches agotadas en el Olympiahalle München, dentro del Olympiapark, los días 17 y 18 de enero de 2027. Ambas forman parte de su gira de despedida, «Der letzte Bus».
 quickAnswer: Die Fantastischen Vier se despiden de Múnich con dos noches agotadas en el Olympiahalle München, dentro del Olympiapark, los días 17 y 18 de enero de 2027. Ambas forman parte de su gira de despedida, «Der letzte Bus». Ya no quedan entradas. La mayoría de quienes tienen una llega en la línea U3 del metro (U-Bahn) hasta Olympiazentrum y cruza el parque a pie hasta el pabellón, un paseo de unos diez minutos.
@@ -69,8 +69,8 @@ Enero suele ser frío en Múnich, y en el parque las tardes son oscuras y a menu
 
 Quienes llegan al parque con luz de día suelen aprovechar para conocer un poco el Olympiapark:
 
-- **Olympiaturm**: desde el mirador de la torre se domina la ciudad y, en los días despejados de invierno, se alcanzan a ver los Alpes. Su horario varía a lo largo del año y aparece en la web del Olympiapark.
-- **Olympiaberg**: la colina cubierta de hierba que se levantó con los escombros de la guerra. En invierno, la subida es corta pero a menudo resbaladiza, y desde arriba se ve el tejado de frente.
+- **Olympiaturm**: la torre y su mirador están cerrados por renovación desde el 1 de junio de 2024. La gestora del parque prevé que reabran a partir de octubre de 2027.
+- **Olympiaberg**: la colina cubierta de hierba que se levantó con los escombros de la guerra. En invierno, la subida es corta pero a menudo resbaladiza, y desde arriba se ven el tejado de frente, la ciudad y, en los días despejados, los Alpes.
 - **BMW Welt**: la sala de exposiciones de vidrio y acero situada al otro lado de la Lerchenauer Straße, que puede recorrerse gratis en su horario de apertura.
 
 Al terminar, la mayor parte del público se dispersa en la U3 de vuelta hacia Schwabing y el centro. Muchos se bajan unas paradas más al sur, en Münchner Freiheit, para tomar una última cerveza o picar algo antes de volver a casa.

@@ -64,7 +64,7 @@ faq:
       Shukkeien Garden, and Hiroshima Castle are all within a 15-20 minute walk,
       making it easy to build a morning-to-afternoon downtown loop.
 aiGenerated: true
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-24'
 photoless: true
 heroImage:
   url: 'https://live.staticflickr.com/5013/5581034860_9283a555eb_b.jpg'
@@ -104,6 +104,6 @@ Hiroshima's summers are hot and humid by mid-morning, which is one more reason a
 
 ## Nearby & tips
 
-Pair the visit with a loop through Hondori arcade, a covered shopping street good for a post-breakfast coffee-to-go or browsing before museums open. Peace Memorial Park and the Atomic Bomb Dome are roughly a 15-minute walk southwest, making an early breakfast here a practical first stop before a morning at the park's museum. Shukkeien Garden and Hiroshima Castle sit to the north and are worth combining into a half-day loop.
+Pair the visit with a loop through Hondori arcade, a covered shopping street good for a post-breakfast coffee-to-go or browsing before museums open. Peace Memorial Park and the Atomic Bomb Dome are roughly a 15-minute walk southwest, making an early breakfast here a practical first stop before a morning at the park's museum. Shukkeien Garden and the Hiroshima Castle grounds sit to the north and are worth combining into a half-day loop. The castle keep itself closed to visitors in March 2026.
 
 As with any small, high-demand café, hours can shift seasonally or with staffing, so it's worth confirming the day's opening time before setting out, especially on public holidays.

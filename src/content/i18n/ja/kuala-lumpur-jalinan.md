@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kuala-lumpur-jalinan
-srcHash: '4593885ba46a'
+srcHash: 'a8caaf477f70'
 title: Jalinan：クアラルンプール旅行ガイド
 description: Jalinanは、クアラルンプールのタマン・トゥン・ドクター・イスマイル(Taman Tun Dr Ismail、TTDI)に2026年オープン予定の新店で、Fifty Talesを手がけたチームによるもの。
 quickAnswer: Jalinanは、クアラルンプールのタマン・トゥン・ドクター・イスマイル(Taman Tun Dr Ismail、TTDI)に2026年オープン予定の新店で、Fifty Talesを手がけたチームによるもの。ナシ・ウラム(nasi ulam)やラクサ(laksa)といったマレーシアの定番料理を、手打ちの卵麺を使ってアレンジし、バナナリーフを効かせたラム酒やカレーリーフソーダを使ったカクテルと共に提供します。ディナー&ドリンクを楽しむ店で、少人数のグループでの夜の訪問に向いています。開店したばかりで詳細や営業時間はまだ流動的なため、事前予約をおすすめするとともに、訪問前に最新の営業時間と予約方針を直接確認してください。

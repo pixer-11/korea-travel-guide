@@ -592,6 +592,9 @@ export function regionRedirects() {
     ['hong-kong-hong-kong-tennis-open', 'hong-kong-atp-hong-kong-tennis-open'],
     // One night (Jan 4) of an eleven-night run, and the run (Dec 22 – Jan 9).
     ['milan-max-pezzali-unipol-dome-milan', 'milan-max-pezzali-concert'],
+    // The concert was moved from 28 November 2026 to 2 April 2027; the first guide
+    // still told it as a night that had happened.
+    ['giza-shakira-las-mujeres-ya-no-lloran-world-tour-pyramids-of-giza', 'giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

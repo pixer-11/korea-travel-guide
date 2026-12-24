@@ -81,7 +81,7 @@ faq:
       all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-24'
 ---
 
 ## A palace built for the dead
@@ -108,7 +108,7 @@ It opens every day of the week from 9am to 6pm, including Mondays. The calmest w
 
 Nearby stops pair well with the tomb:
 
-- **Shuri Castle**, still being rebuilt after the 2019 fire. The rebuilding work is itself on view.
+- **Shuri Castle**, whose main hall reopened on 23 November 2026 after the 2019 fire. You need a reservation for a date and time to go inside, and other buildings there are still being rebuilt.
 - **Shuri Kinjo-cho Stone-Paved Road**, a steep lane of old cobbles running downhill south of the castle.
 - **Shureimon Gate**, the painted gate that appears on Japan's 2,000-yen note.
 

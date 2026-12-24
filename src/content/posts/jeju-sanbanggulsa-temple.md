@@ -65,7 +65,7 @@ From the cave's ledge, the view opens out over the fields below toward the sea, 
 Just downhill, Yongmeori Coast is worth folding into the same visit:
 
 - A wave-battered shoreline of layered volcanic tuff, exposed by tidal erosion
-- A walking path along the rocks (sometimes closed at high tide or after storms. Check conditions locally)
+- A walking path along the rocks (sometimes closed at high tide or after storms; check conditions locally)
 - A full-scale replica of Hendrick Hamel's shipwrecked Dutch vessel, marking the 17th-century castaway's landing here
 
 ## When to go

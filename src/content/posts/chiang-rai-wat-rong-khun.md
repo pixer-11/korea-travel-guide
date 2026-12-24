@@ -97,7 +97,7 @@ Wat Rong Khun is located in Pa O Don Chai subdistrict, Mueang Chiang Rai Distric
 
 ## What to see and do
 
-Start at the entrance bridge flanked by hundreds of outstretched hands rising from the ground (the installation is called "The Cycle of Rebirth," and crossing it symbolically means leaving the cycle of desire behind before reaching enlightenment. Beyond it, a small bridge guarded by two mythical Kala/Rahu figures leads to the main **Ubosot** (ordination hall), the temple's centerpiece, decorated inside with murals that blend traditional Buddhist iconography with startling modern imagery) jet engines, superheroes, and apocalyptic scenes are woven alongside the Buddha's teachings. Photography is generally not allowed inside this hall.
+Start at the entrance bridge flanked by hundreds of outstretched hands rising from the ground. The installation is called "The Cycle of Rebirth," and crossing it symbolically means leaving the cycle of desire behind before reaching enlightenment. Beyond it, a small bridge guarded by two mythical Kala/Rahu figures leads to the main **Ubosot** (ordination hall), the temple's centerpiece, decorated inside with murals that blend traditional Buddhist iconography with startling modern imagery: jet engines, superheroes, and apocalyptic scenes are woven alongside the Buddha's teachings. Photography is generally not allowed inside this hall.
 
 Don't skip the rest of the grounds: the striking gold-colored building near the entrance is not a shrine but the restrooms, deliberately gilded to represent the body (contrasted with the white temple representing the mind). There's also a gallery/gift shop selling Chalermchai's prints and postcards, and a large ceremonial bell that visitors can ring once for good luck. Set aside 60–90 minutes to walk the grounds at an easy pace without rushing the bridge photo queue.
 
@@ -107,4 +107,4 @@ Arrive at opening time, generally around 8am, to beat both the heat and the tour
 
 ## Practical tips
 
-Modest dress is enforced: cover shoulders and knees, and avoid see-through fabrics (sarongs are sometimes available to borrow near the entrance if needed. Wear shoes that slip off easily, since some areas require removing footwear. Combine the visit with Chiang Rai's other modern landmarks) the Blue Temple and Baan Dam (Black House), for a full day exploring the city's contemporary art-temple scene, distinct from the older Lanna-style temples found elsewhere in northern Thailand.
+Modest dress is enforced: cover shoulders and knees, and avoid see-through fabrics. Sarongs are sometimes available to borrow near the entrance if needed. Wear shoes that slip off easily, since some areas require removing footwear. Combine the visit with Chiang Rai's other modern landmarks, the Blue Temple and Baan Dam (Black House), for a full day exploring the city's contemporary art-temple scene, distinct from the older Lanna-style temples found elsewhere in northern Thailand.

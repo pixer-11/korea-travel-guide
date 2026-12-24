@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-singapore-fringe-festival
-srcHash: 'a57122312d20'
+srcHash: 'f40a9f4a08bc'
 title: 'Singapore Fringe Festival: fechas, entradas y sede (Singapur)'
 description: Las fechas del Singapore Fringe Festival 2027 son del 13 al 24 de enero de 2027. Las funciones tienen lugar en Esplanade – Theatres on the Bay y en otros espacios de Singapur, entre ellos el corredor artístico de Waterloo Street, en Bras Basah.
 quickAnswer: Las fechas del Singapore Fringe Festival 2027 son del 13 al 24 de enero de 2027. Esplanade – Theatres on the Bay acoge buena parte de las funciones, y el resto se reparte por otros espacios de Singapur, entre ellos el corredor artístico de Waterloo Street, en Bras Basah. El festival lo presentan The Necessary Stage y Esplanade, y en su web oficial figuran el programa completo y los enlaces para la compra de entradas.
@@ -39,7 +39,7 @@ Por Bras Basah Road, entre una zona y otra hay unos 15 minutos a pie. En las noc
 
 La propia Waterloo Street forma parte de la experiencia. En ella se encuentran Centre 42 y el Stamford Arts Centre. Algo más arriba, el templo Kwan Im Thong Hood Cho recibe un flujo constante de fieles. En la acera de enfrente se suceden los puestos de flores y de varillas de incienso, y al pasar se oye el repiqueteo de los palillos de la fortuna.
 
-Para los ratos libres entre función y función quedan muy cerca el mercado de Bugis Street y la zona del Singapore Art Museum. Desde el paseo marítimo de Esplanade se contempla, al otro lado del agua, el Marina Bay Sands. Enero coincide con el monzón del nordeste y los fuertes chaparrones por la tarde son frecuentes, aunque en ambas zonas los pasos cubiertos permiten resguardarse.
+Para los ratos libres entre función y función quedan cerca el mercado de Bugis Street y el National Museum of Singapore. Desde el paseo marítimo de Esplanade se contempla, al otro lado del agua, el Marina Bay Sands. Enero coincide con el monzón del nordeste y los fuertes chaparrones por la tarde son frecuentes, aunque en ambas zonas los pasos cubiertos permiten resguardarse.
 
 ## Normas de cortesía en el Fringe de Singapur
 

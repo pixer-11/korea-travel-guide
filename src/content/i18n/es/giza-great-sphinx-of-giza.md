@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-great-sphinx-of-giza
-srcHash: '9d76e7c7e127'
+srcHash: 'e7fb09e8ac9a'
 title: 'Gran Esfinge de Guiza: guía de viaje (4.7★)'
 description: 'Al pie oriental de la meseta de Guiza, en Al Haram, y bajo la pirámide de Kefrén se alza la Gran Esfinge. 4.7★ (26,054 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Gran Esfinge de Guiza se encuentra al pie oriental de la meseta de Guiza, en Al Haram, justo debajo de la pirámide de Kefrén. Lo ideal es visitarla entre las 7am y las 9am, la franja que suele ser más tranquila tanto entre semana como en fin de semana. En fin de semana conviene no llegar entre las 9am y las 2pm, cuando se concentra la mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Actualmente abre todos los días de 7:00am a 4:00pm. Los horarios de Guiza cambian según la temporada y en los días festivos, así que consulte la web oficial de venta de entradas de los monumentos egipcios antes de ir.
   - q: ¿Qué entrada queda más cerca de la Esfinge?
-    a: La puerta de la Esfinge, situada al pie de la meseta junto a Nazlet el-Samman, conduce casi directamente al Templo del Valle de Kefrén. La puerta principal, cerca del Mena House, está en lo alto de la colina, junto a las pirámides.
+    a: La puerta de la Esfinge, situada al pie de la meseta junto a Nazlet el-Samman, conduce casi directamente al Templo del Valle de Kefrén. La entrada principal está ahora en el centro de visitantes de la autopista de Fayum (Fayoum Highway), en el lado sur de la meseta.
   - q: ¿Cuánto tiempo hay que dedicar a la Esfinge?
     a: Cuente con entre 45 minutos y una hora para el Templo del Valle y la terraza mirador. Si suma las pirámides y el mirador Panorama, lo realista es reservar medio día.
   - q: ¿Se puede uno acercar a la Esfinge o tocarla?
@@ -36,9 +36,11 @@ Actualmente el recinto abre todos los días de la semana de 7:00am a 4:00pm. Aun
 
 ## Cómo llegar a la puerta de la Esfinge
 
-La meseta cuenta con dos accesos principales. La puerta principal queda en lo alto de la colina, del lado de la avenida de las Pirámides y cerca del hotel Mena House. La puerta de la Esfinge, en cambio, está abajo, junto al barrio de Nazlet el-Samman, y lo deja prácticamente ante el Templo del Valle.
+La meseta cuenta con dos accesos, y el principal ha cambiado de sitio. Ahora es el centro de visitantes de la autopista de Fayum (Fayoum Highway), en el lado sur; en la antigua puerta, junto al hotel Mena House, ya no se venden entradas. La puerta de la Esfinge está abajo, junto al barrio de Nazlet el-Samman. Tiene una pequeña taquilla propia y lo deja prácticamente ante el Templo del Valle.
 
-Casi todos los visitantes llegan desde el centro de El Cairo en taxi o con alguna aplicación de transporte. Sin tráfico, el trayecto dura menos de una hora, aunque en hora punta puede alargarse bastante más. Escriba "Sphinx entrance" en la aplicación para no acabar en la puerta de arriba.
+Casi todos los visitantes llegan desde el centro de El Cairo en taxi o con alguna aplicación de transporte. Sin tráfico, el trayecto dura menos de una hora, aunque en hora punta puede alargarse bastante más. Para esta puerta, escriba "Sphinx entrance" en la aplicación; si prefiere empezar por las pirámides, ponga como destino el centro de visitantes de la autopista de Fayum.
+
+Los coches particulares y los autocares ya no pueden entrar en la meseta. En su lugar, unos autobuses eléctricos gratuitos recorren el centro de visitantes, el mirador Panorama, las pirámides y una parada cercana a la Esfinge.
 
 ## Del Templo del Valle a la terraza
 
@@ -52,8 +54,8 @@ Justo delante de las patas se encuentran los restos, en su mayoría en ruinas, d
 
 El acoso empieza antes de llegar a la puerta. Es posible que algunos hombres le hagan señas para decirle que la entrada está cerrada o que necesita un guía para pasar. Ninguna de las dos cosas es cierta, así que siga su camino hasta la taquilla oficial.
 
-- **Entradas:** cómprelas en la taquilla oficial o por internet en la web gubernamental de monumentos de Egipto, donde figura el precio vigente. La entrada general a la meseta incluye la zona de la Esfinge.
-- **Pago:** hoy en día muchos monumentos egipcios aceptan tarjeta en taquilla. Lleve una, además de algo de efectivo en billetes pequeños para propinas y aseos.
+- **Entradas:** cómprelas en la taquilla oficial o por internet en la web gubernamental de monumentos de Egipto, donde figura el precio vigente. La entrada general a la meseta incluye la zona de la Esfinge. Solo vale para un acceso: si sale a comer, no podrá volver a entrar con ella.
+- **Pago:** en las taquillas solo se paga con tarjeta; no aceptan efectivo. Lleve una Visa o una Mastercard, además de billetes pequeños para las propinas.
 - **Paseos en camello y a caballo:** antes de montar, pacte el precio total, la moneda y el recorrido. Bajarse suele salir más caro que subirse.
 - **Fotos con "ayudantes":** quien se ofrezca a hacerle una foto o le ponga un pañuelo en la cabeza esperará después una propina.
 - **Cómo decir que no:** un "la, shukran" (no, gracias) dicho con firmeza y sin dejar de caminar funciona mejor que cualquier explicación.
@@ -64,4 +66,4 @@ A diferencia de lo que ocurre en las mezquitas, aquí no es obligatorio cubrirse
 
 Lo mejor es dejar la Esfinge para el final. La pirámide de Kefrén queda justo cuesta arriba. La Gran Pirámide de Keops y la más pequeña de Micerino completan el conjunto principal, y desde el mirador Panorama, en pleno desierto al suroeste, se ven las tres alineadas.
 
-Para medio día bien aprovechado, entre por la puerta de arriba para ver las pirámides y vaya bajando hasta terminar en la puerta de la Esfinge. Así se ahorrará volver a subir con el calor del mediodía. El Gran Museo Egipcio queda a poca distancia en coche, y en sus salas se exhiben muchos de los objetos hallados en esta meseta.
+Para medio día bien aprovechado, entre por el centro de visitantes, recorra las pirámides en autobús o a pie y vaya bajando hasta terminar en la puerta de la Esfinge. Así se ahorrará volver a subir con el calor del mediodía. El Gran Museo Egipcio queda a poca distancia en coche, y en sus salas se exhiben muchos de los objetos hallados en esta meseta.

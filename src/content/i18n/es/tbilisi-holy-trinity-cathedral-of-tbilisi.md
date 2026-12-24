@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-holy-trinity-cathedral-of-tbilisi
-srcHash: 'fa7b33382b81'
+srcHash: 'e91e11631035'
 title: 'Catedral de la Santísima Trinidad de Tiflis: guía de viaje (4.8★)'
 description: Conocida en la ciudad como Sameba, la Catedral de la Santísima Trinidad de Tiflis se alza sobre la colina de Elías, en el barrio de Avlabari, a unos 10 minutos cuesta arriba de la estación de metro Avlabari (Línea 1). Con 4.8★ (17,022 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Sameba, como llaman en Tiflis a la Catedral de la Santísima Trinidad, ocupa lo alto de la colina de Elías (Elia), en el barrio de Avlabari. Desde la estación de metro Avlabari (Línea 1) se llega en unos 10 minutos de subida a pie. Actualmente abre de lunes a viernes de 7am–10pm y los fines de semana de 7am–9pm. Calcule entre 45–90 minutos para la visita y no olvide cubrirse hombros y rodillas antes de entrar.
@@ -68,4 +68,6 @@ Actualmente las puertas cierran a las 10pm entre semana y a las 9pm los fines de
 
 Sameba encaja sin dificultad en una media jornada por la orilla izquierda. Baje caminando hasta la **iglesia de Metekhi** y la estatua ecuestre del rey Vajtang Gorgasali, y disfrute allí de la panorámica sobre el río.
 
-Desde ese punto, descienda al **parque Rike** y cruce el **Puente de la Paz** para volver al casco antiguo. Puede continuar hasta los baños de azufre de **Abanotubani** o subir en teleférico a **Narikala**. Desde las murallas de la fortaleza, al volver la vista atrás, distinguirá la cruz dorada de la catedral en lo alto de la colina de la que acaba de bajar.
+Desde ese punto, descienda al **parque Rike** y cruce el **Puente de la Paz** para volver al casco antiguo. Puede continuar hasta los baños de azufre de **Abanotubani** o subir en teleférico a la cresta de **Narikala**.
+
+La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026, pero se puede caminar por la cresta hasta la estatua de la Madre de Georgia. Desde allí, al volver la vista atrás, distinguirá la cruz dorada de la catedral en lo alto de la colina de la que acaba de bajar.

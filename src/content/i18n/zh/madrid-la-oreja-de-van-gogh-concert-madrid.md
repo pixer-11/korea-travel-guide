@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-la-oreja-de-van-gogh-concert-madrid
-srcHash: 'f45a4e6e0c46'
+srcHash: '271380878043'
 title: 梵高的耳朵乐队（La Oreja de Van Gogh）马德里演唱会：日期、门票与场馆
 description: 梵高的耳朵乐队（La Oreja de Van Gogh）马德里演唱会的日期为2026年12月30日，地点是Movistar Arena。这座室内体育馆位于马德里萨拉曼卡区的费利佩二世大道（Avenida Felipe II）。这是乐队第六次在该场馆开唱。
 quickAnswer: 梵高的耳朵乐队（La Oreja de Van Gogh）马德里演唱会的日期为2026年12月30日，地点是萨拉曼卡区费利佩二世大道（Avenida Felipe II）上的室内体育馆Movistar Arena。这也是乐队第六次登上这座场馆的舞台。本场属于“Tantas cosas que contar Tour 2026”巡演的一站，门票和演出信息均发布在movistararena.es上。地铁戈雅站（Goya，2号线、4号线）就在场馆旁边。
@@ -77,6 +77,6 @@ Movistar Arena官网movistararena.es设有本场演出的新闻页面和购票�
 
 场馆周围是马德里的高档住宅区，一栋栋带铁艺阳台的高层公寓之间散布着街坊酒吧和咖啡馆。**戈雅街**（Calle de Goya）笔直通向场馆，沿街尽是商店和小吃酒吧。演出当天，傍晚时分这些酒吧里就已坐满了身穿巡演T恤的歌迷。
 
-往南走不远就是**丽池公园**（Parque del Retiro）。冬季公园傍晚闭园，适合白天前往，看看水晶宫和划船湖。开放时间随季节调整，市政府官网上列有当前时间。
+往南走不远就是**丽池公园**（Parque del Retiro）。冬季公园晚上10点关门，划船湖和贝拉斯克斯宫（Palacio de Velázquez）的免费展览最好在演出前去看。水晶宫正在闭馆修复。公园开放时间随季节调整，最新时间可在市政府官网查询。
 
 场馆东北方向的**文塔斯斗牛场**（Las Ventas）和小巧的**Parque de la Fuente del Berro**公园都在步行范围内。演出结束后，阿尔卡拉大街和Manuel Becerra一带的酒吧会营业到很晚——在这座城市，午夜还算早的。

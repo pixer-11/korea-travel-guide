@@ -29,7 +29,7 @@ faq:
   - q: When and where is the 2026 Sea Festival in Cambodia?
     a: The 2026 Sea Festival runs from December 2 to 14 and is centred in Koh Kong province, in Cambodia's far southwest by the Thai border. The festival rotates among coastal provinces, including Kep and Kampot, from year to year.
   - q: How do I get to Koh Kong for the festival?
-    a: Buses and minivans run from Phnom Penh and Sihanoukville. From Thailand, the Cham Yeam border crossing, opposite Hat Lek in Trat province, is a short ride from Koh Kong town. Remorks and motorbike taxis cover trips around town.
+    a: Buses and minivans run from Phnom Penh and Sihanoukville. The nearby border crossing with Thailand at Cham Yeam, opposite Hat Lek in Trat province, has been closed to travellers since 2025 and was still closed in December 2026. Remorks and motorbike taxis cover trips around town.
   - q: What is the weather like in Koh Kong in December?
     a: December falls in Cambodia's dry season, so rain is generally behind you, the roads are easier and the sea is calmer for boat trips. Middays are still hot and sunny, which is why outdoor life tends to pick up in the late afternoon and evening.
   - q: How many days should I spend there?
@@ -38,6 +38,7 @@ faq:
     a: Cambodian riel and US dollars are both in everyday use, and Thai baht is widely accepted in Koh Kong because the border is so close. Small notes make market stalls and remork rides easier.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A festival that moves along the coast
@@ -70,7 +71,7 @@ Koh Kong is reachable from three directions, and all three are well-trodden rout
 
 - **From Phnom Penh:** buses and minivans run the road southwest, joining National Road 48 through the Cardamom foothills. The trip takes most of a day's travel window.
 - **From Sihanoukville:** a shorter coastal run north, also served by buses and minivans.
-- **From Thailand:** the Cham Yeam border crossing, opposite Hat Lek in Trat province, is a short ride from town. Many travellers arrive this way from Trat or Koh Chang.
+- **From Thailand:** the Cham Yeam border crossing, opposite Hat Lek in Trat province, is a short ride from town, but it has been closed to travellers since 2025 and was still closed in December 2026. Until it reopens, fly into Cambodia and continue by road.
 
 Within town, remorks (Cambodian tuk-tuks) and motorbike taxis handle short hops. The long bridge over the Kah Bpow estuary links the town side with the road toward the border.
 

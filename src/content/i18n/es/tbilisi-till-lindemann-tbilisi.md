@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-till-lindemann-tbilisi
-srcHash: '27f630913692'
+srcHash: 'fc33088e5b7f'
 title: 'Till Lindemann en Tiflis: fechas, entradas y recinto (Tiflis)'
 description: Till Lindemann en Tiflis es el concierto en solitario del cantante de Rammstein, con fecha del 11 de enero de 2027 en el Palacio de los Deportes de Tiflis.
 quickAnswer: Till Lindemann en Tiflis es el concierto en solitario del cantante de Rammstein, con fecha del 11 de enero de 2027 en el Palacio de los Deportes de Tiflis. La ciudad forma parte de una gira regional cuyas otras paradas son Almaty, Taskent y Bangkok. Como el concierto coincide con pleno invierno georgiano, la mayoría de los seguidores se abriga para el frío de la calle y vuelve a casa en taxi.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo vuelve la gente a casa desde el Palacio de los Deportes?
     a: La mayoría recurre a un taxi o a aplicaciones de transporte como Bolt. Justo al terminar el concierto las tarifas se disparan, así que muchos se alejan unas cuantas calles del pabellón y piden el coche desde allí.
   - q: ¿Cuánto tiempo suelen quedarse los visitantes en Tiflis por el concierto?
-    a: Lo habitual son dos o tres días. Así queda tiempo para recorrer la Ciudad Vieja, los baños de azufre de Abanotubani, la Fortaleza de Narikala y la avenida Rustaveli.
+    a: Lo habitual son dos o tres días. Así queda tiempo para recorrer la Ciudad Vieja, los baños de azufre de Abanotubani, la cresta con la estatua de la Madre de Georgia y la avenida Rustaveli. La Fortaleza de Narikala está cerrada por restauración.
 ---
 
 ## Una noche de enero
@@ -51,7 +51,9 @@ En Tiflis se acepta el pago con tarjeta casi en todas partes, y la moneda local 
 
 ## Aprovechar el viaje
 
-La mayoría de los seguidores que llegan del extranjero dedican dos o tres días a la ciudad con motivo del concierto. Lo habitual es alojarse en la Ciudad Vieja. En el barrio de Abanotubani, los baños de azufre siguen abiertos en invierno y resultan ideales para un día frío. Sobre ellos se alza la Fortaleza de Narikala, a la que sube el teleférico que sale del parque Rike.
+La mayoría de los seguidores que llegan del extranjero dedican dos o tres días a la ciudad con motivo del concierto. Lo habitual es alojarse en la Ciudad Vieja. En el barrio de Abanotubani, los baños de azufre siguen abiertos en invierno y resultan ideales para un día frío. Sobre ellos se alza la Fortaleza de Narikala.
+
+Está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026, pero el teleférico que sale del parque Rike sigue subiendo hasta la cresta de la estatua de la Madre de Georgia.
 
 La avenida Rustaveli es el gran bulevar de la ciudad, donde se encuentran el Teatro de Ópera y Ballet y el Museo Nacional de Georgia. Para comer en enero, la gente se decanta por el khinkali, una empanadilla rellena de caldo que se come con la mano sujetándola por el nudo superior, y por el khachapuri. Ambos platos se acompañan bien con una copa de vino ámbar georgiano, elaborado según la tradición del qvevri.
 

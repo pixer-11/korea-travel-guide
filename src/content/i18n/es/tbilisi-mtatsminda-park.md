@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-mtatsminda-park
-srcHash: 'f851351b62ac'
+srcHash: '3cdba7db3aab'
 title: 'Parque Mtatsminda: guía de viaje de Tiflis (4.6★)'
 description: En lo alto del monte Mtatsminda, por encima de los barrios de Sololaki y del casco antiguo de Tiflis, se encuentra el parque Mtatsminda, al que tradicionalmente se sube en el funicular que parte de la calle Daniel Chonkadze. Con una valoración de 4.6★ (26,740 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos útiles.
 quickAnswer: El parque Mtatsminda ocupa la cumbre del monte del mismo nombre, por encima de Sololaki y del casco antiguo de Tiflis, y la forma clásica de subir es el funicular que sale de la calle Daniel Chonkadze. Esta semana abre todos los días de 11:30am a 11pm. Como el horario varía a lo largo del año, conviene consultar la web oficial antes de ir. Cuente con 2–3 horas para subir, montar en algunas atracciones y disfrutar de las vistas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Reserve 2–3 horas si quiere subir en funicular, probar algunas atracciones, comer y contemplar el paisaje. Si solo le interesan el trayecto, la parada del Panteón y la panorámica, con una hora basta.
   - q: ¿Qué hay cerca?
-    a: En la estación intermedia del funicular se encuentra el Panteón de Mtatsminda, y al pie de la colina, el barrio de Sololaki. Muy cerca quedan también la avenida Rustaveli y, al otro lado del casco antiguo, la fortaleza de Narikala, a la que se sube en teleférico.
+    a: En la estación intermedia del funicular se encuentra el Panteón de Mtatsminda, y al pie de la colina, el barrio de Sololaki. Muy cerca quedan también la avenida Rustaveli y, al otro lado del casco antiguo, la cresta con la estatua de la Madre de Georgia, a la que se sube en teleférico. La fortaleza de Narikala, en la misma cresta, está cerrada por restauración.
 ---
 
 El gran punto de referencia es la torre de televisión de la ciudad. Su estructura de celosía roja y blanca domina Tiflis y se divisa desde casi cualquier calle del casco antiguo. Justo debajo, a lo largo de la cresta, se extiende el parque de atracciones. Inaugurado en la década de 1930, el parque Mtatsminda es a la vez feria y mirador, con todo el valle del río Kurá (Mtkvari) a sus pies.
@@ -65,6 +65,6 @@ Mtatsminda encaja a la perfección en una jornada por el centro de Tiflis. Antes
 
 - **Las calles de Sololaki**, en los alrededores de la estación inferior, con sus balcones de madera tallada y sus portales pintados
 - **La avenida Rustaveli**, a poca distancia a pie, donde se encuentran el Museo Nacional de Georgia y la Ópera
-- **La fortaleza de Narikala**, a la que se sube en el teleférico que sale del parque Rike, para disfrutar de otra vista en altura, esta vez con Mtatsminda enfrente
+- **La cresta de Narikala**, a la que se sube en el teleférico que sale del parque Rike, para disfrutar de otra vista en altura, esta vez con Mtatsminda enfrente, y caminar hasta la estatua de la Madre de Georgia. La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026
 
 Si piensa montar en varias atracciones y comer, reserve 2–3 horas para la colina. Si solo le interesan el funicular, el Panteón y las vistas, le bastará con una hora aproximadamente.

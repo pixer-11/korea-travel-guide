@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hue-vietnamese-food-hue-local-food-fastfood-22-restaurant-hue
-srcHash: '0c0ecc87147e'
+srcHash: '071b78290259'
 title: 越南美食——顺化本地小吃快餐22号餐厅（顺化）：吃货指南
 description: 前往富春坊（Phú Xuân）陈辉燎街22号（22 Trần Huy Liệu），从顺化皇城步行几分钟即到，这里的越南菜和顺化本地风味物美价廉、分量十足（评分4.9，评价数超过2,000条）。
 quickAnswer: 前往富春坊（Phú Xuân）陈辉燎街22号（22 Trần Huy Liệu），从顺化皇城步行几分钟即到，这里的越南菜和顺化本地风味物美价廉、分量十足（评分4.9，评价数超过2,000条）。想吃一顿地道的顺化风味大餐——比如顺化牛肉米线（bún bò Huế）、顺化煎饼（bánh khoái）或蚬子饭（cơm hến），来这里绝对实惠。建议午餐或傍晚早些时候前往，翻台快、食材新鲜。

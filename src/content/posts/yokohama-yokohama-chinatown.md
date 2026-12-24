@@ -74,7 +74,7 @@ Either way, you'll pass under one of the district's decorative gates before you'
 
 The whole district is really one long grazing route. Look for the towering red-and-gold Zenrinmon Gate on the western edge and the Chosoyo (Kanteibyo) Temple, dedicated to Guan Yu, tucked mid-district with incense smoke curling up past its carved eaves. It's worth ten quiet minutes even amid the bustle outside. Street food is the main event: buta-man and other steamed buns sold straight from bamboo baskets stacked shoulder-high, fist-sized xiaolongbao, sesame balls, and stalls doing brisk business in fried takoyaki-style snacks alongside more distinctly Cantonese and Shanghainese fare.
 
-Sit-down restaurants range from no-frills noodle counters to multi-floor banquet halls with lazy Susans built for groups (portions and formality vary wildly street to street, so it pays to peek at a few menus posted outside before committing. Many kitchens specialize by region) Sichuan, Cantonese, Shanghainese, Taiwanese, so if you know what you're craving, look at the signage rather than just following the crowd.
+Sit-down restaurants range from no-frills noodle counters to multi-floor banquet halls with lazy Susans built for groups. Portions and formality vary wildly street to street, so it pays to peek at a few menus posted outside before committing. Many kitchens specialize by region (Sichuan, Cantonese, Shanghainese, Taiwanese), so if you know what you're craving, look at the signage rather than just following the crowd.
 
 ## When to go
 
@@ -84,7 +84,7 @@ If you're combining Chinatown with Yamashita Park or the Minato Mirai waterfront
 
 ## How to visit like a local
 
-Skip the impulse to eat the first bun you see at the gate (prices and quality vary block to block, and the stalls immediately at the entrances see the heaviest footfall and priciest snacks. Walk one loop of the main streets first, then double back to whichever stall actually had a line of regulars rather than tour groups. Most food stalls and casual counters expect cash, though larger restaurants increasingly take cards and IC transit cards (Suica/Pasmo) for payment) don't assume every stall does.
+Skip the impulse to eat the first bun you see at the gate. Prices and quality vary block to block, and the stalls immediately at the entrances see the heaviest footfall and priciest snacks. Walk one loop of the main streets first, then double back to whichever stall actually had a line of regulars rather than tour groups. Most food stalls and casual counters expect cash, though larger restaurants increasingly take cards and IC transit cards (Suica/Pasmo) for payment. Don't assume every stall does.
 
 Tipping isn't expected anywhere in Japan, Chinatown included. If you want a sit-down meal without a wait, arrive right at opening rather than during the busiest lunch hours. The single biggest mistake visitors make is trying to see it all in one rushed pass, better to pick two or three specific dishes you actually want, and let the alleys off the main strip surprise you rather than sticking only to the widest, busiest street.
 

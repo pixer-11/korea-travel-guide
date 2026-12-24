@@ -35,27 +35,21 @@ place:
 tags:
   - nice
   - Promenade des Anglais
-quickAnswer: >-
-  The Promenade des Anglais is Nice's iconic 7-km palm-lined seafront walkway
-  stretching from the airport area to the Old Town, best experienced on foot or
-  by rental bike in the early morning or at sunset. It's free, open 24/7, and
-  easiest to reach via the T2 tram (Jean Médecin or Masséna stops) or a short
-  walk from the Old Town. Plan for 1-2 hours to walk a scenic central stretch,
-  or half a day if you rent a bike and ride the whole length.
+quickAnswer: The Promenade des Anglais is Nice's iconic 7-km palm-lined seafront walkway stretching from the airport area to the Old Town, best experienced on foot or by rental bike in the early morning or at sunset. It's free, open 24/7, and easiest to reach via the T1 tram (Masséna stop) or a short walk from the Old Town. Plan for 1-2 hours to walk a scenic central stretch, or half a day if you rent a bike and ride the whole length.
 faq:
   - q: How long does it take to walk the whole Promenade des Anglais?
     a: The full 7 km takes about 1.5–2 hours walking at a steady pace one-way; most visitors instead walk a central 2-3 km stretch between the Old Town and the Negresco (about 30-40 minutes) and use a bike or bus for the rest.
   - q: Is the Promenade des Anglais free to visit?
     a: Yes, the walkway itself is free and open 24/7. You only pay if you rent a bike, use a beach club's loungers, or eat at seafront cafés. Public beach access along it is also free.
   - q: What's the nearest public transport stop?
-    a: The T2 tram stop at Masséna sits about a 5-minute walk from the promenade, and the same line connects directly to Nice-Ville train station and the airport.
+    a: The Masséna stop on tram line T1 is about a 5-minute walk from the promenade, and the same line stops at Gare Thiers, near Nice-Ville train station. From the airport, take line T2 to Jean Médecin, then walk about 5 minutes down the avenue to Place Masséna or change to T1.
   - q: Can you cycle the Promenade des Anglais?
-    a: Yes, a separated bike/skate lane runs its full length, and Vélo Bleu bike-share docking stations are spaced along the route, making one-way rides between the Old Town and the airport area easy.
+    a: Yes, a separated bike/skate lane runs its full length, and you can rent a shared bike from Lime or Pony through their apps, which makes a one-way ride between the Old Town and the airport area easy.
   - q: What should I combine with a visit?
     a: Pair it with Vieux Nice and the Cours Saleya market at the eastern end, or walk inland via the Promenade du Paillon gardens toward the Musée Matisse in Cimiez.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -66,15 +60,19 @@ Today it's equal parts postcard backdrop, cycling artery, and open-air living ro
 
 ## Getting there
 
-The most convenient anchor point is the Jardin Albert 1er / Place Masséna area, where the promenade meets the Old Town, reachable via Nice's T2 tram line at the Masséna stop, a five-minute walk inland. If arriving by train, Nice-Ville station is about a 20-minute walk or a quick tram/bus ride down to the coast. Coming from Nice Côte d'Azur Airport, the promenade actually starts near the airport's eastern edge, so travelers staying near the terminals can walk onto it directly; otherwise the airport tram line (T2) runs straight into the city and drops you within walking distance of the seafront.
+The most convenient anchor point is the Jardin Albert 1er / Place Masséna area, where the promenade meets the Old Town, reachable via Nice's T1 tram line at the Masséna stop, a five-minute walk inland. If arriving by train, Nice-Ville station is about a 20-minute walk or a quick tram/bus ride down to the coast.
 
-Driving is possible but street parking along the promenade is scarce and metered, the Palais des Congrès Acropolis or Masséna underground car parks are more reliable options.
+Coming from Nice Côte d'Azur Airport, the promenade actually starts near the airport's eastern edge, so travelers staying near the terminals can walk onto it directly; otherwise the airport tram line (T2) runs straight into the city and drops you within walking distance of the seafront.
+
+Driving is possible but street parking along the promenade is scarce and metered. The Acropolis-Jean Bouin or Masséna car parks are more reliable options.
 
 ## What to see and do
 
 Start at the eastern end near the Old Town and the Colline du Château, where the promenade meets Quai des États-Unis, this stretch offers the classic view back toward the red-domed roofs of Vieux Nice and the hillside castle ruins. Walking or cycling west, you'll pass the Hôtel Negresco with its pink Belle Époque dome (a protected historic monument), the Masséna Museum in its Italian-villa setting, and the wide pebble public beaches that line the water side, each with seasonal beach clubs offering loungers and umbrellas for a daily fee.
 
-The famous blue chairs positioned every few meters are free to sit in and reserved for exactly this, watching the Mediterranean. A dedicated bike and skate lane runs the length of the promenade, separated from pedestrians; Vélo Bleu, Nice's bike-share network, has docking stations at regular intervals, making a one-way ride to Cap de Nice or back to the airport easy without a return trip on foot.
+The famous blue chairs positioned every few meters are free to sit in and reserved for exactly this, watching the Mediterranean.
+
+A dedicated bike and skate lane runs the length of the promenade, separated from pedestrians. Shared bikes from Lime and Pony, which you find and unlock with their apps, make a one-way ride to Cap de Nice or back to the airport easy without a return trip on foot.
 
 Photographers should aim for the Jardin Albert 1er end at golden hour, when the light hits the Baie des Anges and the hotel facades simultaneously.
 

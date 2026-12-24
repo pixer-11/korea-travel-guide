@@ -72,13 +72,13 @@ The wrought-iron streetlamps and the double-globe railings along the barandilla 
 
 Walking east to west, you start near the Old Town and Alderdi Eder gardens, pass the grand facade of the Hotel María Cristina's neighborhood, and continue along a wide tiled walkway separating the road from the beach. Beach clubs (balnearios) built into the retaining wall once let Belle Époque bathers change without crossing the promenade; some of those arched structures still stand as cafés and lifeguard posts.
 
-Midway you'll hit the ornate Puente María Cristina area and views straight across to Santa Clara island (rent a small boat in summer or just watch the ferries that occasionally run out to it. Keep going and the promenade narrows toward Ondarreta beach, backed by pine-covered slopes and the Peine del Viento (Wind Comb) sculptures by Eduardo Chillida further along the rocks) worth the extra 15 minutes if you have them.
+Midway you'll hit the ornate Puente María Cristina area and views straight across to Santa Clara island. Rent a small boat in summer or just watch the ferries that occasionally run out to it. Keep going and the promenade narrows toward Ondarreta beach, backed by pine-covered slopes and the Peine del Viento (Wind Comb) sculptures by Eduardo Chillida further along the rocks, worth the extra 15 minutes if you have them.
 
 Along the whole route, function benches, a dedicated cycling/skating lane, and low walls perfect for sitting with an ice cream make it as much a local artery as a sight.
 
 ## Getting there
 
-The promenade runs along the city's edge, so there's no single entrance (you join it wherever suits your route. From the Old Town or Boulevard, it's a 5-10 minute walk down toward Alderdi Eder and the town hall gardens. From the bus station or Renfe/Amara train station, it's roughly a 20-minute walk or a short taxi ride. If you're staying near Ondarreta or Antiguo, you'll likely start from the western end near the funicular up Monte Igueldo instead. There's no admission and no gate) it's a public seafront path open 24 hours.
+The promenade runs along the city's edge, so there's no single entrance. You join it wherever suits your route. From the Old Town or Boulevard, it's a 5-10 minute walk down toward Alderdi Eder and the town hall gardens. From the bus station or Renfe/Amara train station, it's roughly a 20-minute walk or a short taxi ride. If you're staying near Ondarreta or Antiguo, you'll likely start from the western end near the funicular up Monte Igueldo instead. There's no admission and no gate. It's a public seafront path open 24 hours.
 
 ## Best time to walk it
 

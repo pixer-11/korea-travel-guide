@@ -76,7 +76,7 @@ faq:
       in under an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -99,10 +99,10 @@ The adjacent **National Peace Memorial Hall for the Atomic Bomb Victims** offers
 
 ## When to go
 
-The park is open year-round and outdoor areas have no admission fee (museum entry has a separate, modest ticket price. Check current hours and fees on the museum's official site before visiting, since these are periodically revised). Early morning, right after opening, and late afternoon before sunset tend to be quieter than midday, when tour buses arrive. August 6th itself draws large crowds for the annual Peace Memorial Ceremony, moving but crowded; if you prefer solitude, avoid that date.
+The park is open year-round and outdoor areas have no admission fee. Museum entry has a separate, modest ticket price. Check current hours and fees on the museum's official site before visiting, since these are periodically revised. Early morning, right after opening, and late afternoon before sunset tend to be quieter than midday, when tour buses arrive. August 6th itself draws large crowds for the annual Peace Memorial Ceremony, moving but crowded; if you prefer solitude, avoid that date.
 
 Spring cherry blossoms along the river paths and the museum's air-conditioned interior in summer are both good reasons to visit outside the ceremony period. Winter is cold but crowd-free.
 
 ## Nearby & tips
 
-Hiroshima's famous okonomiyaki (layered with noodles, unlike the Osaka version) is easy to find in the Nagata-ya or Okonomimura food alleys a short tram ride away. Shukkeien Garden, a landscaped Edo-period garden, and Hiroshima Castle are both within a 20-minute walk or short tram/bus ride, making a natural half-day combination with the park. Miyajima Island and its floating torii gate are a popular add-on, reachable via tram-and-ferry combo or a direct JR ferry from Hiroshima Station in under an hour.
+Hiroshima's famous okonomiyaki (layered with noodles, unlike the Osaka version) is easy to find in the Nagata-ya or Okonomimura food alleys a short tram ride away. Shukkeien Garden, a landscaped Edo-period garden, and Hiroshima Castle are both within a 20-minute walk or short tram/bus ride, making a natural half-day combination with the park. The castle keep closed to visitors in March 2026; the moat and grounds are still open. Miyajima Island and its floating torii gate are a popular add-on, reachable via tram-and-ferry combo or a direct JR ferry from Hiroshima Station in under an hour.

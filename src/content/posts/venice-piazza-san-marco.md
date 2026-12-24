@@ -70,7 +70,7 @@ The square sits at the southern tip of the historic center, in the sestiere of S
 
 ## What to see
 
-Start with **St. Mark's Basilica**, free to enter but with a "skip the line" reserved-entry option worth booking online in high season (the standard queue can run over an hour. Inside, the ceiling is covered in gold-ground mosaics dating from the 11th to 13th centuries. Climb the **Campanile** (the freestanding bell tower, rebuilt after it collapsed in 1902) for the best rooftop view over the lagoon and red-tiled rooftops) it has an elevator, so no stair climb required.
+Start with **St. Mark's Basilica**, free to enter but with a "skip the line" reserved-entry option worth booking online in high season. The standard queue can run over an hour. Inside, the ceiling is covered in gold-ground mosaics dating from the 11th to 13th centuries. Climb the **Campanile** (the freestanding bell tower, rebuilt after it collapsed in 1902) for the best rooftop view over the lagoon and red-tiled rooftops. It has an elevator, so no stair climb required.
 
 On the piazza's south side, the **Doge's Palace** (Palazzo Ducale) was the seat of Venetian government for centuries and connects via the enclosed **Bridge of Sighs** to the old prisons. The **Torre dell'Orologio**, the astronomical clock tower on the square's north side, can only be visited by pre-booked guided tour. For a slower pace, the arcaded **Procuratie Vecchie** and **Nuove** house historic cafés, Caffè Florian (open since 1720) and Caffè Quadri are the famous, pricier options, worth a coffee just for the orchestras and belle-époque interiors, even if a sit-down cappuccino here costs several times the counter price elsewhere.
 

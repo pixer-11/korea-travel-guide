@@ -112,7 +112,7 @@ Dry season, roughly April through October, is the most reliable window: trails a
 
 This is a well-known, well-visited site rather than a hidden find, so the real local skill is timing: arrive at or just after opening, before tour buses and day-trip groups from Senggigi and the Gilis land mid-morning. Weekends and Indonesian public holidays bring the heaviest crowds; a weekday visit thins the queue at both the ticket booth and the narrow stone stairway.
 
-Entry and parking fees are collected in cash at the gate (bring small-denomination rupiah, as change and card facilities are unreliable this far from the coast. Guides are optional for Sendang Gile alone but genuinely useful for the Tiu Kelep river crossings, especially after rain; agree on a fee before setting out. Wear sandals with grip (like reef sandals) rather than street sneakers) the rock is slick, and hiking barefoot or in flip-flops is the most common tourist misstep.
+Entry and parking fees are collected in cash at the gate. Bring small-denomination rupiah, as change and card facilities are unreliable this far from the coast. Guides are optional for Sendang Gile alone but genuinely useful for the Tiu Kelep river crossings, especially after rain; agree on a fee before setting out. Wear sandals with grip (like reef sandals) rather than street sneakers. The rock is slick, and hiking barefoot or in flip-flops is the most common tourist misstep.
 
 Pack a dry bag or plastic sleeve for your phone if you plan to swim, and carry out any rubbish, since bins are limited past the entrance. A small tip for a local guide is appreciated but not obligatory; it's typically handed over in cash at the end of the walk rather than negotiated upfront.
 

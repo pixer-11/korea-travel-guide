@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-puerta-de-alcala
-srcHash: 'ea0d60112060'
+srcHash: '9f92cacc1341'
 title: 'Puerta de Alcalá: guía de viaje de Madrid (4.7★)'
 description: En pleno distrito de Retiro, junto a la entrada principal del parque del Buen Retiro, se alza el arco de triunfo neoclásico de la Puerta de Alcalá, en el centro de la glorieta de la plaza de la Independencia. Con 4.7★ (63,841 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el centro de la glorieta de la plaza de la Independencia, dentro del distrito madrileño de Retiro y a un paso de la entrada principal del parque del Buen Retiro, se levanta la Puerta de Alcalá, un arco de triunfo neoclásico. Puede verse a cualquier hora y sin entrada. Si quiere fotografiarla sin aglomeraciones, acérquese entre semana de 7 a 9 de la mañana, o de 7 a 10 los fines de semana. Conviene evitar las tardes y noches del fin de semana, de la 1 de la tarde a las 11 de la noche.
@@ -66,6 +66,6 @@ No necesitará dinero ni reserva, puesto que no hay acceso ni nada que pagar. Co
 
 ## Hacia dónde seguir
 
-La puerta funciona como bisagra entre barrios. Al otro lado de la plaza, la **Puerta de la Independencia** da acceso al **parque del Buen Retiro**, donde puede dirigirse al lago de barcas del Estanque Grande y, más allá, al Palacio de Cristal.
+La puerta funciona como bisagra entre barrios. Al otro lado de la plaza, la **Puerta de la Independencia** da acceso al **parque del Buen Retiro**, donde puede dirigirse al lago de barcas del Estanque Grande y, después, a las exposiciones gratuitas del Palacio de Velázquez. El cercano Palacio de Cristal está cerrado por restauración, con el fin de las obras previsto para 2027.
 
 Cuesta abajo, hacia el oeste, la **plaza de Cibeles** y su fuente se extienden ante el Palacio de Cibeles, sede del Ayuntamiento de Madrid. Más adelante, el paseo del Prado discurre junto al Museo del Prado. Hacia el norte, la **calle de Serrano** arranca en la misma plaza y conduce a las calles comerciales del barrio de Salamanca.

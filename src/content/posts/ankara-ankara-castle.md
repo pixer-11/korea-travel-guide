@@ -76,7 +76,7 @@ The climb starts before you notice it's begun. From Ulus, the streets tilt upwar
 
 ## Why go
 
-Ankara Castle isn't a single monument you buy a ticket for and walk through in fifteen minutes (it's a hilltop citadel that's still a living neighborhood, with the fortress walls wrapping around houses, tea gardens, and workshops that have occupied this ground for centuries. The site's exact origins are debated, with construction and rebuilding attributed variously to Galatians, Romans, and Byzantines, and later reinforced under the Seljuks) the mismatched masonry in the outer walls, including reused column drums and carved blocks, tells that layered story better than any plaque could.
+Ankara Castle isn't a single monument you buy a ticket for and walk through in fifteen minutes. It's a hilltop citadel that's still a living neighborhood, with the fortress walls wrapping around houses, tea gardens, and workshops that have occupied this ground for centuries. The site's exact origins are debated, with construction and rebuilding attributed variously to Galatians, Romans, and Byzantines, and later reinforced under the Seljuks. The mismatched masonry in the outer walls, including reused column drums and carved blocks, tells that layered story better than any plaque could.
 
 What draws almost 23,000 reviewers a year isn't a single artifact but the experience of standing on the inner citadel walls at golden hour, watching the whole basin of Ankara (the domes of old mosques, the sprawl of apartment blocks, the haze toward the horizon) spread out in every direction.
 

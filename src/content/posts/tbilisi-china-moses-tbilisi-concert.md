@@ -42,9 +42,10 @@ faq:
   - q: How do people get to and from the venue?
     a: Most visitors use the Bolt ride-hailing app, especially for the trip home after a late set. The two-line Tbilisi Metro is useful for daytime trips around the centre, and the airport is roughly 17 km east of the city.
   - q: What else is there to do nearby before or after the show?
-    a: The Old Town, the Abanotubani sulphur baths and the cable car up to Narikala Fortress work well for the daytime. Fabrika in Chughureti is a late-night spot for drinks after a gig.
+    a: The Old Town, the Abanotubani sulphur baths and the cable car up to the ridge with the Mother of Georgia statue work well for the daytime. Narikala Fortress is closed for restoration. Fabrika in Chughureti is a late-night spot for drinks after a gig.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## A club night, not a stadium show
 
@@ -111,7 +112,9 @@ At club gigs like this, regulars tend to come in well before the band to get a d
 
 ## Before and after the set
 
-The concert was planned as an evening anchor; the city fills the rest of the day. Tbilisi's Old Town is the obvious start. The domed brick sulphur baths of Abanotubani sit below the walls of Narikala Fortress, and the cable car climbs to the fortress from Rike Park.
+The concert was planned as an evening anchor; the city fills the rest of the day. Tbilisi's Old Town is the obvious start. The domed brick sulphur baths of Abanotubani sit below the walls of Narikala Fortress, and the cable car climbs from Rike Park to the ridge beside it.
+
+The fortress is closed for restoration, with no reopening date announced as of December 2026, but you can walk along the ridge to the Mother of Georgia statue.
 
 For dinner before a show, Georgian food is built for sharing. A few dishes for the table:
 

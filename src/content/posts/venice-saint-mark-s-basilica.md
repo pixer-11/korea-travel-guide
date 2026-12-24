@@ -84,7 +84,7 @@ updatedDate: '2026-11-20'
 
 ## Why go
 
-You come around the corner from the Piazzetta and the facade just stops you (a wall of looted Byzantine columns, porphyry panels, and gilded mosaic lunettes stacked five domes high, the whole thing looking less like a church than a treasure chest turned inside out. That's not an accident: for centuries this was the private chapel of the Doge, built to declare that Venice, a city with no ancient pedigree of its own, had simply taken one) stone by stone, from Constantinople, Alexandria, and everywhere its ships called.
+You come around the corner from the Piazzetta and the facade just stops you: a wall of looted Byzantine columns, porphyry panels, and gilded mosaic lunettes stacked five domes high, the whole thing looking less like a church than a treasure chest turned inside out. That's not an accident: for centuries this was the private chapel of the Doge, built to declare that Venice, a city with no ancient pedigree of its own, had simply taken one, stone by stone, from Constantinople, Alexandria, and everywhere its ships called.
 
 Step inside and the light does something strange. Over 8,000 square meters of gold-ground mosaic swallow the daylight from the windows and throw it back in a low, shifting glow, so the whole basilica seems to breathe.
 
@@ -102,7 +102,7 @@ Third, the Treasury, holding Byzantine reliquaries and silver that Venetian crus
 
 ## When to go
 
-The basilica opens the church to sightseers only after morning Mass, and closes earlier than you'd expect for a major landmark, so treat any visit as a mid-morning-to-late-afternoon plan rather than a first or last stop of the day (check the current hours on the basilica's own site before you go, since they shift with the liturgical calendar. Typical foot-traffic shows the calmest window runs 4pm to 5pm on weekdays and Saturdays, and on Sundays too) in other words, late afternoon is your best bet, and the stretch to actively avoid is 12pm–3pm on weekdays and Saturdays (2pm–3pm on Sundays), when tour groups converge on the square between lunch and mid-afternoon.
+The basilica opens the church to sightseers only after morning Mass, and closes earlier than you'd expect for a major landmark, so treat any visit as a mid-morning-to-late-afternoon plan rather than a first or last stop of the day. Check the current hours on the basilica's own site before you go, since they shift with the liturgical calendar. Typical foot-traffic shows the calmest window runs 4pm to 5pm on weekdays and Saturdays, and on Sundays too. In other words, late afternoon is your best bet, and the stretch to actively avoid is 12pm–3pm on weekdays and Saturdays (2pm–3pm on Sundays), when tour groups converge on the square between lunch and mid-afternoon.
 
 Aim for the first hour after opening (Monday to Saturday) if you want the mosaics without a wall of shoulders in front of you.
 

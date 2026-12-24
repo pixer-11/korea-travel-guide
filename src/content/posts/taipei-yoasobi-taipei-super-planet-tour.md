@@ -37,11 +37,12 @@ faq:
   - q: Where are ticket prices and seat maps?
     a: Price tiers, seat maps and set times sit on the promoter's ticketing page. No figures are given in this guide.
   - q: What is near Taipei Dome before the show?
-    a: Songshan Cultural and Creative Park shares the same block, Sun Yat-sen Memorial Hall is a short walk west, and the Xinyi malls around Taipei 101 are a ten-minute walk south-east.
+    a: Songshan Cultural and Creative Park shares the same block, the park around Sun Yat-sen Memorial Hall is a short walk south (the hall itself is closed for renovation), and the Xinyi malls around Taipei 101 are a ten-minute walk south-east.
   - q: What is Taipei's weather like in January?
     a: It is cool and often damp, typically around the mid-teens Celsius. The dome is roofed, so a light jacket for the outdoor queue is usually all attendees need.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights at Taipei Dome

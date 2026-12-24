@@ -24,11 +24,10 @@ gallery:
 place:
   id: ChIJeamuo2JPWBQRqb1mQKbw08k
   name: Great Sphinx of Giza
-  address: 'Al Haram, Giza Governorate 3512201, Egypt'
+  address: Al Haram, Giza Governorate 3512201, Egypt
   rating: 4.7
   userRatingsTotal: 26054
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14543232218545175977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14543232218545175977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 29.9752687
   lng: 31.1375674
@@ -59,6 +58,7 @@ place:
       - 12
       - 13
     venueId: ven_6b383077624b516d31627152514257504a326f756d61654a496843
+  hoursSource: https://egymonuments.com/details/Pyramids
 tags:
   - giza
   - Great Sphinx of Giza
@@ -69,31 +69,18 @@ quickAnswer: >-
   and 2pm on weekends, when crowds peak.
 faq:
   - q: When is the quietest time to visit the Great Sphinx?
-    a: >-
-      Usually 7am–9am, on weekdays and weekends alike. On weekends, avoid
-      9am–2pm, which is typically the busiest stretch.
+    a: Usually 7am–9am, on weekdays and weekends alike. On weekends, avoid 9am–2pm, which is typically the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 7:00am–4:00pm daily. Giza's hours change with the
-      season and on holidays, so check the official Egyptian monuments ticketing
-      site before you go.
+    a: At the moment it opens 7:00am–4:00pm daily. Giza's hours change with the season and on holidays, so check the official Egyptian monuments ticketing site before you go.
   - q: Which entrance is closest to the Sphinx?
-    a: >-
-      The Sphinx gate beside Nazlet el-Samman, at the bottom of the plateau,
-      leads almost straight into the Valley Temple of Khafre. The main gate near
-      Mena House is up the hill by the pyramids.
+    a: The Sphinx gate beside Nazlet el-Samman, at the bottom of the plateau, leads almost straight into the Valley Temple of Khafre. The main entrance is now the visitor centre on the Fayoum Highway, on the south side of the plateau.
   - q: How long should I spend at the Sphinx?
-    a: >-
-      Allow 45 minutes to an hour for the Valley Temple and the viewing terrace.
-      Combined with the pyramids and the Panorama viewpoint, a half day is
-      realistic.
+    a: Allow 45 minutes to an hour for the Valley Temple and the viewing terrace. Combined with the pyramids and the Panorama viewpoint, a half day is realistic.
   - q: Can I get close to or touch the Sphinx?
-    a: >-
-      No. Visitors look down on it from a terrace at the edge of its sunken
-      enclosure, and barriers keep you away from the paws and body.
+    a: No. Visitors look down on it from a terrace at the edge of its sunken enclosure, and barriers keep you away from the paws and body.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-24'
 ---
 
 ## Carved from the plateau itself
@@ -114,9 +101,11 @@ At the moment the site opens 7:00am–4:00pm every day of the week. Giza's hours
 
 ## Reaching the Sphinx gate
 
-The plateau has two main entrances. The main gate is up the hill on the Pyramids Road side, near the Mena House hotel. The Sphinx gate is down at the bottom, beside the Nazlet el-Samman neighbourhood, and it drops you almost directly at the Valley Temple.
+The plateau has two entrances, and the main one has moved. It is now the visitor centre on the Fayoum Highway, on the southern side. The old gate beside the Mena House hotel no longer sells tickets. The Sphinx gate is down at the bottom, beside the Nazlet el-Samman neighbourhood. It has a small ticket office of its own, and it drops you almost directly at the Valley Temple.
 
-Most visitors come by ride-hailing app or taxi from central Cairo. Without traffic the drive is under an hour, but at rush hour it can stretch much longer. Type "Sphinx entrance" into the app so you don't end up at the top gate.
+Most visitors come by ride-hailing app or taxi from central Cairo. Without traffic the drive is under an hour, but at rush hour it can stretch much longer. Type "Sphinx entrance" into the app for this gate, or set the Fayoum Highway visitor centre as your destination if you're starting with the pyramids.
+
+Private cars and tour buses stay outside the plateau now. Free electric shuttles loop between the visitor centre, the Panorama viewpoint, the pyramids and a stop near the Sphinx.
 
 ## Through the Valley Temple to the terrace
 
@@ -130,8 +119,8 @@ Right in front of the paws is the Sphinx Temple, mostly in ruins. Between them s
 
 The pressure starts before the gate. Men may wave you over, saying the entrance is closed or that you need a guide to get in. Neither is true. Walk on to the official ticket office.
 
-- **Tickets:** buy at the official window or online through Egypt's government monuments site. The current price is posted there, and the general plateau ticket covers the Sphinx area.
-- **Payment:** many Egyptian sites now take cards at the ticket window. Bring a card, plus small cash for tips and toilets.
+- **Tickets:** buy at the official window or online through Egypt's government monuments site. The current price is posted there, and the general plateau ticket covers the Sphinx area. It's good for a single entry, so don't step outside for lunch and expect to walk back in.
+- **Payment:** the ticket windows take cards only, not cash. Bring a Visa or Mastercard, plus small notes for tips.
 - **Camel and horse rides:** agree the full price, the currency and the route before you climb on. Getting down tends to cost more than getting up.
 - **Photos with "helpers":** anyone who offers to take your picture, or hands you a headscarf, will expect a tip afterwards.
 - **Saying no:** a firm "la, shukran" (no, thank you) while you keep walking works better than any long reply.
@@ -142,4 +131,4 @@ Shoulders and knees don't have to be covered here the way they do in mosques, bu
 
 The Sphinx is best as the final stop. The Pyramid of Khafre is directly uphill. The Great Pyramid of Khufu and the smaller Pyramid of Menkaure complete the main group, and the Panorama viewpoint out in the desert to the southwest lines up all three.
 
-A sensible half day starts at the top gate for the pyramids, then works downhill to finish at the Sphinx gate. That way you never climb back up in the midday heat. The Grand Egyptian Museum is a short drive away, and its galleries hold many of the objects that came from this plateau.
+A sensible half day starts at the visitor centre, takes in the pyramids by shuttle or on foot, then works downhill to finish at the Sphinx gate. That way you never climb back up in the midday heat. The Grand Egyptian Museum is a short drive away, and its galleries hold many of the objects that came from this plateau.

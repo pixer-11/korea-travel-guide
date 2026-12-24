@@ -93,7 +93,7 @@ On weekends, the quiet stretch runs from 4pm opening onward, but that calm doesn
 
 ## How to visit like a local
 
-Book ahead (a room this well-reviewed and this central fills its prime-time slots (7–8:30pm especially) days in advance on weekends, and walk-ins then usually mean bar seating only. Regulars treat the bar and lounge as a legitimate meal option, not just a waiting area: full menu, a bit less formal, and often faster. Payment is standard US restaurant style) card is the default, and gratuity is customary here as at any upscale New York restaurant, and a jacket isn't required but the room skews business-casual to dressed-up, so shorts and sneakers will feel out of place.
+Book ahead. A room this well-reviewed and this central fills its prime-time slots (7–8:30pm especially) days in advance on weekends, and walk-ins then usually mean bar seating only. Regulars treat the bar and lounge as a legitimate meal option, not just a waiting area: full menu, a bit less formal, and often faster. Payment is standard US restaurant style: card is the default, and gratuity is customary here as at any upscale New York restaurant, and a jacket isn't required but the room skews business-casual to dressed-up, so shorts and sneakers will feel out of place.
 
 The mistake first-timers make is walking in around 6 or 7pm on a Friday or Saturday without a reservation and assuming a table will materialize. It won't. Come at lunch, or come right at a weekend opening, and you get the same kitchen and the same room with none of the hold.
 

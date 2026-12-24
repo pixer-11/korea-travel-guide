@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jeju-hyeopjae-beach
-srcHash: '700efd547817'
+srcHash: '9f4b8a3c10e1'
 title: 济州挟才海水浴场旅行指南
 description: 挟才海水浴场（Hyeopjae Beach）位于济州岛西北海岸的翰林邑。这里海湾水浅、海水碧绿，身后是白沙滩和松林，近海的飞扬岛清晰可见。
 quickAnswer: 挟才海水浴场（Hyeopjae Beach）位于济州岛西北海岸的翰林邑。这里海湾水浅、海水碧绿，身后是白沙滩和松林，近海的飞扬岛（Biyangdo）清晰可见。想下海游泳，6月至9月初最合适；若只为看风景，一年四季的日落时分都值得一去。游览海滩本身需1.5–3小时；如果顺道去隔壁的翰林公园，或者乘船去飞扬岛，就要多留些时间。

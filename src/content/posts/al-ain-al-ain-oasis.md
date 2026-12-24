@@ -126,7 +126,7 @@ Al Ain's summers are punishing, with daytime temperatures regularly exceeding 40
 
 ## How to visit like a local
 
-This is one of Al Ain's most-visited sites, so the way to have a good visit is less about finding a secret spot and more about timing and pace. Come early morning on a weekday if possible (weekends and late afternoons draw the heaviest foot traffic, especially near the main Eco-Centre entrance. Entry to the oasis itself has generally been free (worth confirming locally, as policies can change), and it's a look-don't-touch working farm, so stay on the marked paths rather than wandering into private palm plots) the land is still actively farmed and leased to individual growers.
+This is one of Al Ain's most-visited sites, so the way to have a good visit is less about finding a secret spot and more about timing and pace. Come early morning on a weekday if possible. Weekends and late afternoons draw the heaviest foot traffic, especially near the main Eco-Centre entrance. Entry to the oasis itself has generally been free (worth confirming locally, as policies can change), and it's a look-don't-touch working farm, so stay on the marked paths rather than wandering into private palm plots. The land is still actively farmed and leased to individual growers.
 
 Dress modestly, as this is a public cultural site rather than a resort attraction: shoulders and knees covered is a safe default. Bring water even in cooler months, since long stretches of the trail network are shaded but not air-conditioned, and there are limited refreshment points inside. The most common visitor mistake is treating the oasis as a quick photo stop at the entrance and leaving after ten minutes.
 

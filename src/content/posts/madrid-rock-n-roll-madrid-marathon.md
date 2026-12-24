@@ -23,7 +23,7 @@ faq:
   - q: Is the Madrid course hard?
     a: It's hillier than many big-city marathons. Madrid sits at about 650 metres, and the route usually climbs back from the Manzanares river toward Retiro in the later kilometres.
   - q: What is there to do near the finish?
-    a: El Retiro's boating lake and the Palacio de Cristal are inside the park. The Puerta de Alcalá is at its corner and the Museo del Prado is a short walk west.
+    a: El Retiro's boating lake and the free exhibitions in the Palacio de Velázquez are inside the park. The Palacio de Cristal is closed for restoration. The Puerta de Alcalá is at its corner and the Museo del Prado is a short walk west.
 aiGenerated: true
 draft: false
 heroImage:
@@ -34,6 +34,7 @@ heroImage:
   focus:
     x: 20
     'y': 55
+updatedDate: '2026-12-24'
 ---
 
 ## Live music on the Castellana
@@ -91,7 +92,7 @@ The finish area sits beside the Parque del Buen Retiro. It is the 19th-century f
 Places within a short walk of the finish:
 
 - **The Estanque Grande**, the large boating lake, with the colonnaded Alfonso XII monument on its edge
-- **The Palacio de Cristal**, a glass-and-iron pavilion from 1887 beside a small pond
+- **The Palacio de Velázquez**, an exhibition hall of the Reina Sofía museum with free entry. The glass-and-iron Palacio de Cristal nearby is closed for restoration, with the works due to end in 2027
 - **The Puerta de Alcalá**, the 18th-century granite gate at the park's northwest corner
 - **The Museo del Prado**, just west of the park down the Paseo del Prado
 

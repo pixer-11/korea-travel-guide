@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ajman-the-seat-cafe
-srcHash: '498f4d14b400'
+srcHash: '916831539e81'
 title: 'The Seat Cafe: guía de viaje de Ayman'
 description: The Seat Cafe es una cafetería moderna y poco conocida en la zona de Al Heliow, en Ayman, que mantiene una sólida valoración de 4.7 sobre 873 reseñas.
 quickAnswer: The Seat Cafe es una cafetería moderna y poco conocida en la zona de Al Heliow, en Ayman, que mantiene una sólida valoración de 4.7 sobre 873 reseñas. Conviene visitarla un día laborable por la mañana o al final de la tarde (después de las 20:00) para conseguir un sitio tranquilo, disfrutar de buen café de especialidad y aprovechar sus fotogénicos interiores. Calcule entre 45 y 90 minutos, lleve efectivo o tarjeta (ambos se aceptan ampliamente en Ayman) y combine la visita con un paseo por el cercano Corniche de Ayman.

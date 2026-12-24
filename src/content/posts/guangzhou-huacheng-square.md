@@ -65,7 +65,7 @@ updatedDate: '2026-12-04'
 
 ## Why go
 
-Huacheng Square doesn't announce itself the way a temple or a museum does (there's no ticket booth, no single "must-see" object. What you get instead is scale: a stretch of granite paving and clipped lawns big enough to swallow the crowds of Tianhe's office towers at lunchtime and still feel uncrowded. Walk to its edges and you find yourself flanked by some of Guangzhou's most photographed modern architecture) Zaha Hadid's curved, dune-like Guangzhou Opera House on one side, the boxy glass Guangdong Museum and Guangzhou Library on another, with the Canton Tower's latticed silhouette rising across the Pearl River.
+Huacheng Square doesn't announce itself the way a temple or a museum does. There's no ticket booth, no single "must-see" object. What you get instead is scale: a stretch of granite paving and clipped lawns big enough to swallow the crowds of Tianhe's office towers at lunchtime and still feel uncrowded. Walk to its edges and you find yourself flanked by some of Guangzhou's most photographed modern architecture: Zaha Hadid's curved, dune-like Guangzhou Opera House on one side, the boxy glass Guangdong Museum and Guangzhou Library on another, with the Canton Tower's latticed silhouette rising across the Pearl River.
 
 The square is the connective tissue between all of them, and that's exactly why it's worth pausing in rather than just cutting through.
 

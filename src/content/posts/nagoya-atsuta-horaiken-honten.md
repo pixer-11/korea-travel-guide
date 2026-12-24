@@ -107,7 +107,7 @@ With a 4.5 rating across roughly 7,650 reviews, it's one of the most consistentl
 
 ## Getting there
 
-The honten sits at 503 Gōdochō, Atsuta Ward, Nagoya (a few minutes' walk from Atsuta Jingu, one of Japan's most important Shinto shrines, dedicated to the imperial regalia sword Kusanagi. The easiest approach is via Jingu-mae Station on the Meitetsu Nagoya Main Line, or Jingu Nishi Station on the Nagoya Municipal Subway Meijo Line) both put you within a short walk of the shrine's southern approach, with the restaurant just beyond.
+The honten sits at 503 Gōdochō, Atsuta Ward, Nagoya, a few minutes' walk from Atsuta Jingu, one of Japan's most important Shinto shrines, dedicated to the imperial regalia sword Kusanagi. The easiest approach is via Jingu-mae Station on the Meitetsu Nagoya Main Line, or Jingu Nishi Station on the Nagoya Municipal Subway Meijo Line. Both put you within a short walk of the shrine's southern approach, with the restaurant just beyond.
 
 If arriving from Nagoya Station, the Meitetsu line is the more direct route (around 10–15 minutes), avoiding a subway transfer. Because the honten is tucked into a quiet, low-rise streetscape rather than a shopping arcade, it's worth confirming the exact walking route on a map app before setting out, since the building itself is unassuming from the street.
 

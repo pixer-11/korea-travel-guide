@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-andre-rieu-munich-concert
-srcHash: '0ae541cea6eb'
+srcHash: 'f898ffa90df5'
 title: 'Concierto de André Rieu en Múnich: fecha, entradas y recinto'
 description: El concierto de André Rieu en Múnich tiene fecha el viernes 15 de enero de 2027 en el Olympiahalle München, situado en el Olympiapark, al norte del centro de la ciudad.
 quickAnswer: El concierto de André Rieu en Múnich tiene fecha el viernes 15 de enero de 2027 en el Olympiahalle München, situado en el Olympiapark, al norte del centro de la ciudad. En press.andrerieu.com, el organizador publica las fechas de la gira y los enlaces de venta de entradas. Desde la estación de metro (U-Bahn) Olympiazentrum, en la línea U3, hasta el pabellón hay un breve paseo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto dura un concierto de André Rieu?
     a: Sus conciertos suelen superar con holgura las dos horas, con un descanso y una larga tanda de bises. El orden exacto del programa de Múnich no se da a conocer de antemano.
   - q: ¿Qué más hay cerca del Olympiahalle?
-    a: Junto al pabellón se alza el Olympiaturm, una torre con mirador, y al otro lado de la Lerchenauer Straße están BMW Welt y el Museo BMW. A pocas paradas al sur por la U3 se encuentran los restaurantes de Schwabing.
+    a: Al otro lado de la Lerchenauer Straße están BMW Welt y el Museo BMW, y desde la colina Olympiaberg, dentro del parque, se contempla la ciudad. La torre Olympiaturm, junto al pabellón, está cerrada por renovación. A pocas paradas al sur por la U3 se encuentran los restaurantes de Schwabing.
 ---
 
 ## Una noche de valses en un pabellón olímpico
@@ -75,7 +75,9 @@ Conviene conocer algunas costumbres locales:
 
 ## Antes y después, en los alrededores del Olympiapark
 
-El parque merece algo más que el paseo hasta las puertas. El **Olympiaturm**, la torre de televisión contigua al pabellón, cuenta con un mirador desde el que se contempla todo Múnich y, en los días despejados, los Alpes. Su horario varía a lo largo del año y figura en la web del Olympiapark.
+El parque merece algo más que el paseo hasta las puertas. Desde el **Olympiaberg**, una colina de 60 metros a la que se puede subir a cualquier hora, se ven todo Múnich y, en los días despejados, los Alpes.
+
+El **Olympiaturm**, la torre de televisión contigua al pabellón, está cerrado por renovación desde el 1 de junio de 2024. La gestora del parque prevé que reabra a partir de octubre de 2027.
 
 Al otro lado de la Lerchenauer Straße se encuentran **BMW Welt**, la sala de exposición de la marca, de vidrio y acero, y el **Museo BMW**, con su forma de cuenco, junto a la torre de cuatro cilindros que alberga la sede de la empresa. Ambos son una parada natural por la tarde, antes del concierto.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-al-fahidi-historical-neighbourhood
-srcHash: '2565771f753d'
+srcHash: '932515cc5e90'
 title: 'Barrio Histórico de Al Fahidi: Guía de Viaje de Dubái'
 description: El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Al Fahidi (línea verde), es el casco antiguo mejor conservado de Dubái.
 quickAnswer: 'El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Al Fahidi (línea verde), es el casco antiguo mejor conservado de Dubái: un laberinto de casas de coral y yeso con torres de viento, hoy repleto de museos, galerías y cafés. Reserva entre 2 y 3 horas, ve en las horas más frescas de la mañana o después del atardecer, y combínalo con un paseo hasta el Zoco Textil y un paseo en abra cruzando el Creek.'
@@ -34,7 +34,7 @@ Si vienes de Deira, al otro lado del Creek, un **abra** (ferry tradicional de ma
 
 Reserva **2-3 horas** para recorrerlo con calma. Los puntos de referencia incluyen:
 
-- El **Museo de Dubái**, ubicado en el Fuerte Al Fahidi (el edificio más antiguo que se conserva en la ciudad, del año 1787); ha permanecido cerrado por renovación en los últimos años, así que conviene confirmar su estado actual antes de planear en torno a él.
+- El **Fuerte Al Fahidi**, el edificio más antiguo que se conserva en la ciudad, del año 1787. El antiguo Museo de Dubái que alberga reabrió en noviembre de 2026 tras una larga renovación; abre todos los días de 10:00 a 20:00, con última entrada a las 19:00.
 - El **Museo del Café**, una parada pequeña y muy bien curada que recorre la cultura del café desde Etiopía hasta Arabia.
 - El **Museo de Monedas** y el **Centro Sheij Mohammed para el Entendimiento Cultural (SMCCU)**, que organiza desayunos culturales, tours de patrimonio y las sesiones "Open Doors, Open Minds", donde los visitantes pueden hacer preguntas directas a anfitriones emiratíes sobre la vida local y el Islam.
 - La **Galería XVA**, un espacio de arte contemporáneo y hotel boutique instalado en una casa-patio restaurada; vale la pena verla aunque no pienses comprar nada.

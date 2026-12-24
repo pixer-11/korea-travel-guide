@@ -87,7 +87,7 @@ faq:
       minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-24'
 ---
 You feel the temperature drop before you even reach the gates. Seville's streets radiate heat off pale stone, but step under the plane trees and palms of Parque de María Luisa and the air thickens with the smell of damp earth, orange blossom, and the mineral tang of fountain spray. Cicadas buzz in the branches. Somewhere a horse-drawn carriage clops past on gravel.
 
@@ -97,7 +97,9 @@ This is not a tidy municipal garden. It's a sprawling, semi-wild green lung on t
 
 The park was carved out of the former gardens of the Palacio de San Telmo and redesigned for the 1929 Ibero-American Exposition, which is why it feels less like a park and more like an open-air museum of that era's ambition. Ceramic-tiled benches by Hivas de Triana, brick pavilions, and Moorish-revival follies sit half-hidden among banyan trees with roots that ripple across the paths like something out of a fairy tale.
 
-At the northern edge, the park spills into the famous Plaza de España, with its curved brick colonnade and tiled alcoves representing each Spanish province, a genuine architectural set piece, not just a photo backdrop. At the opposite end, Plaza de América has three exposition-era buildings that now house Seville's archaeology and popular arts museums, framed by lawns where peacocks and white doves wander freely.
+At the northern edge, the park spills into the famous Plaza de España, with its curved brick colonnade and tiled alcoves representing each Spanish province, a genuine architectural set piece, not just a photo backdrop.
+
+At the opposite end, Plaza de América has three exposition-era buildings, framed by lawns where peacocks and white doves wander freely. One houses the popular arts museum, open Tuesday to Sunday from 9am. The archaeology museum in another has been closed since 2020 and has no reopening date, so you can only see it from outside.
 
 ## Getting there
 

@@ -81,12 +81,12 @@ On a clear day you can pick out the Bund's colonial-era waterfront directly acro
 
 ## When to go
 
-The tower is open daily, so there's no early-morning or late-night workaround to squeeze in extra time (check current hours before you go. If you want the deck close to yourself, arrive right at opening, when the crowds are typically thinner. Avoid showing up between 7pm and 9pm on weekends, when the deck fills up fastest as visitors chase the lit-up night skyline) a genuinely good view, but one you'll be sharing with a crowd.
+The tower is open daily, so there's no early-morning or late-night workaround to squeeze in extra time. Check current hours before you go. If you want the deck close to yourself, arrive right at opening, when the crowds are typically thinner. Avoid showing up between 7pm and 9pm on weekends, when the deck fills up fastest as visitors chase the lit-up night skyline, a genuinely good view, but one you'll be sharing with a crowd.
 
 A late-afternoon visit timed to watch the transition from daylight to the city's evening lights is a reasonable middle ground if you can't make the early slot.
 
 ## How to visit like a local
 
-Buy timed-entry tickets online ahead of your visit rather than queuing at the counter (this is standard practice here and cuts your wait significantly, since walk-up lines can stretch long during peak hours. Payment inside is almost entirely mobile (Alipay/WeChat Pay) or card; carrying cash isn't necessary. There's no tipping expected anywhere in the building. The single biggest mistake visitors make is treating this like a quick photo stop and rushing straight to the elevator) build in time to walk the lower atrium and check out the damper viewing area, which most rushed visitors skip entirely.
+Buy timed-entry tickets online ahead of your visit rather than queuing at the counter. This is standard practice here and cuts your wait significantly, since walk-up lines can stretch long during peak hours. Payment inside is almost entirely mobile (Alipay/WeChat Pay) or card; carrying cash isn't necessary. There's no tipping expected anywhere in the building. The single biggest mistake visitors make is treating this like a quick photo stop and rushing straight to the elevator. Build in time to walk the lower atrium and check out the damper viewing area, which most rushed visitors skip entirely.
 
 Security screening (similar to airport-style checks) adds a real chunk of time, so don't cut your arrival close to a sunset slot if you want a seat by the glass. Since this is one of Shanghai's most visited landmarks rather than a quiet local spot, the practical local wisdom is simply about timing your entry to dodge the crowd rather than expecting to have the place to yourself.

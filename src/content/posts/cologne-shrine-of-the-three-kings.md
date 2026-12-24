@@ -1,6 +1,6 @@
 ---
 title: 'Shrine of the Three Kings: Cologne Travel Guide (4.8★)'
-description: The Shrine of the Three Kings sits behind the high altar of Cologne Cathedral, a short walk from Köln Hauptbahnhof, and you can view it from the ambulatory without a ticket. 4.8★ (392 reviews). What visitors say, hours, and tips.
+description: The Shrine of the Three Kings sits behind the high altar of Cologne Cathedral, a short walk from Köln Hauptbahnhof, and you can view it from the ambulatory with a cathedral ticket. 4.8★ (392 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Cologne
 category: hidden-gem
@@ -25,22 +25,23 @@ place:
   lng: 6.958764599999999
   phone: +49 221 17940300
   openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 11:00 AM – 7:00 PM'
+    - 'Monday: 10:00 AM – 5:45 PM'
+    - 'Tuesday: 10:00 AM – 5:45 PM'
+    - 'Wednesday: 10:00 AM – 5:45 PM'
+    - 'Thursday: 10:00 AM – 5:45 PM'
+    - 'Friday: 10:00 AM – 5:45 PM'
+    - 'Saturday: 10:00 AM – 5:45 PM'
+    - 'Sunday: 1:30 PM – 4:30 PM'
+  hoursSource: https://www.koelner-dom.de/besuchen/oeffnungszeiten
 tags:
   - cologne
   - hidden gem
-quickAnswer: The Shrine of the Three Kings sits behind the high altar of Cologne Cathedral, a short walk from Köln Hauptbahnhof, and you can view it from the ambulatory without a ticket. Listed hours are 10am to 7pm Monday to Saturday and 11am to 7pm on Sunday. Plan 20 to 30 minutes for the shrine, and allow longer if you also want the Gero Cross and the Lochner altarpiece nearby.
+quickAnswer: The Shrine of the Three Kings sits behind the high altar of Cologne Cathedral, a short walk from Köln Hauptbahnhof. Since 1 July 2026 you have needed a ticket to look around the cathedral, shrine included. Sightseeing runs from 10am to 5:45pm Monday to Saturday and from 1:30pm to 4:30pm on Sundays and church holidays, with last entry 15 minutes before the end. Plan 20 to 30 minutes for the shrine, and allow longer if you also want the Gero Cross and the Lochner altarpiece nearby.
 faq:
   - q: Where exactly is the Shrine of the Three Kings?
     a: It is inside Cologne Cathedral (Domkloster 4), behind the high altar at the east end of the choir. Walk the full length of the nave and view it from the ambulatory.
   - q: What are the visiting hours?
-    a: 10am to 7pm Monday to Saturday, and 11am to 7pm on Sunday. Services can close parts of the cathedral, so allow some flexibility.
+    a: Sightseeing runs from 10am to 5:45pm Monday to Saturday (last entry 5:30pm), and from 1:30pm to 4:30pm on Sundays and church holidays (last entry 4:15pm). Services can close parts of the cathedral, so allow some flexibility.
   - q: How do I get there by public transport?
     a: Take a train to Köln Hauptbahnhof or a tram to Dom/Hbf U-Bahn station. Both are directly beside the cathedral square.
   - q: How long should I allow?
@@ -49,6 +50,7 @@ faq:
     a: Usually not. Traditionally the front panel is opened around the Feast of the Epiphany (6 January), when the crowned skulls can be seen.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Behind the altar, past the crowds
@@ -74,7 +76,7 @@ Traditionally, the front panel is opened around the Feast of the Epiphany on 6 J
 
 The building stands at Domkloster 4, immediately beside Köln Hauptbahnhof. The Dom/Hbf U-Bahn station is right below the cathedral square, so you can reach the shrine within minutes of stepping off a train.
 
-You can get into the nave without paying. The treasury and the tower climb are ticketed separately, and prices are posted at their entrances. While you're at the east end, two more major works are close by:
+Since 1 July 2026 you have needed a ticket to look around the cathedral. Buy it on the cathedral's website or at the ticket office at Roncalliplatz 2, then go in through the main portal. The free entrance on the station side is for people who come to pray or light a candle. The treasury and the tower climb have tickets of their own. While you're at the east end, two more major works are close by:
 
 - **The Gero Cross** (around 970), one of the oldest large monumental crucifixes north of the Alps, in its own chapel off the choir
 - **Stefan Lochner's Altar of the City Patrons** in the Lady Chapel, which shows the Magi again
@@ -89,4 +91,4 @@ This is a working church, not a museum. During Mass, parts of the building close
 - Keep your voice low; sound carries under the vaults
 - Leave large bags behind; stewards may check what you bring in
 
-Sunday opens later, at 11am, because of morning services. Arriving soon after the 10am opening on a weekday usually puts you there before the tour groups reach the east end. People who want a closer view join a guided cathedral tour. These sometimes take you into areas of the choir you can't enter alone, and details are on the cathedral's official site.
+On Sundays sightseeing doesn't start until 1:30pm, because of the morning services. Arriving soon after 10am on a weekday, when it begins, usually puts you there before the tour groups reach the east end. People who want a closer view join a guided cathedral tour. These sometimes take you into areas of the choir you can't enter alone, and details are on the cathedral's official site. From 1 January 2027 a guided tour includes entry to the cathedral, so you don't need a separate ticket.

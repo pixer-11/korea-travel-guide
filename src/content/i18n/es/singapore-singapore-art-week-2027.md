@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-singapore-art-week-2027
-srcHash: 'c5e38ea2f390'
+srcHash: '06096244d2d0'
 title: 'Singapore Art Week 2027: fechas, entradas y sede (Singapur)'
 description: Las fechas de la Singapore Art Week 2027 son del 21 al 31 de enero de 2027. Su programa reúne más de 100 exposiciones, instalaciones y ferias de arte, entre ellas ART SG, repartidas por el Distrito Cívico (Civic District), Bras Basah, Gillman Barracks y Marina Bay Sands.
 quickAnswer: Las fechas de la Singapore Art Week 2027 son del 21 al 31 de enero de 2027. Su programa reúne más de 100 exposiciones, instalaciones y ferias de arte, entre ellas ART SG, repartidas por el Distrito Cívico (Civic District), Bras Basah, Gillman Barracks y Marina Bay Sands. La organización corre a cargo del Consejo Nacional de las Artes (National Arts Council), que publica el programa y los enlaces de venta de entradas en artweek.sg. La mayoría de los visitantes organiza sus recorridos en torno a la línea Circle (Circle Line) del MRT, que llega a las cuatro zonas.
@@ -93,4 +93,4 @@ En los puestos de comida se suele pagar en efectivo, aunque cada vez más acepta
 
 Pocos visitantes llegan a verlo todo, y el programa tampoco está pensado para ello. En una visita de tres días, lo habitual es dedicar una jornada a Marina Bay y las ferias, otra al Distrito Cívico junto con Bras Basah y una tercera a Gillman Barracks.
 
-El festival coincide además con el calendario habitual de los museos de Singapur. Las salas permanentes de arte del Sudeste Asiático de la National Gallery Singapore ofrecen un contexto muy útil antes o después de recorrer los estands de la feria. Quienes se quedan más tiempo suelen repartir los días: dedican cada mañana a una zona y reservan las tardes, que es cuando aprietan el calor y la lluvia.
+El festival coincide además con el calendario habitual de los museos de Singapur. La sala de arte del Sudeste Asiático de la National Gallery Singapore está cerrada por reformas hasta finales de 2027, pero la exposición Let's Imagine the World Together: Art in Southeast Asia, en el nivel 4, ofrece un contexto muy útil antes o después de recorrer los estands de la feria. Quienes se quedan más tiempo suelen repartir los días: dedican cada mañana a una zona y reservan las tardes, que es cuando aprietan el calor y la lluvia.

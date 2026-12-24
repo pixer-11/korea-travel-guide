@@ -93,7 +93,7 @@ faq:
       Museum are all within walking distance in the Minatomirai district.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -130,4 +130,4 @@ If Japanese isn't your first language, English wall text and audio guides are ty
 
 ## Nearby
 
-Once you step back outside, Minatomirai rewards a longer stay: Yokohama Landmark Tower and its observation deck, the Cosmo World amusement park with its harbor-facing ferris wheel, and the Cup Noodles Museum are all within easy walking distance, making this a natural half-day or full-day cluster rather than a single-stop errand.
+Once you step back outside, Minatomirai rewards a longer stay: Yokohama Landmark Tower (its observation deck is closed for repairs, with reopening planned for 2028 or later), the Cosmo World amusement park with its harbor-facing ferris wheel, and the Cup Noodles Museum are all within easy walking distance, making this a natural half-day or full-day cluster rather than a single-stop errand.

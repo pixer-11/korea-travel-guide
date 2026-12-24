@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-i-dle-world-tour-syncopation
-srcHash: '1f6d4808a4b3'
+srcHash: '56f497c8d9f0'
 title: 'i-dle World Tour Syncopation en Taipéi: fechas, entradas y recinto'
 description: El Domo de Taipéi (Taipei Dome), en el distrito de Xinyi, tenía programado el concierto del i-dle World Tour Syncopation para el sábado 7 de marzo de 2026. Solo se podía acceder con entrada de asiento asignado.
 quickAnswer: El concierto del i-dle World Tour Syncopation en Taipéi estaba programado para el sábado 7 de marzo de 2026 en el Domo de Taipéi (Taipei Dome), situado en el distrito de Xinyi. Solo se podía acceder con entrada de asiento asignado. Según el anuncio, era la primera vez que un grupo femenino de K-pop encabezaba un espectáculo en este recinto. La parada de metro más cercana es la estación Sun Yat-sen Memorial Hall, en la línea Bannan (azul).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Por qué era tan especial este concierto para el público taiwanés?
     a: Shuhua, integrante del grupo, nació en Taiwán, así que el concierto de Taipéi suponía para ella una vuelta a casa. Además de los cánticos coreanos, los fans locales suelen dedicarle vítores en mandarín.
   - q: ¿Qué hay cerca del Domo de Taipéi para antes o después del concierto?
-    a: Justo al lado se alza el Salón Conmemorativo de Sun Yat-sen, y el Parque Cultural y Creativo de Songshan queda a un corto paseo hacia el norte. Hacia el sureste se puede llegar a pie a Taipei 101 y a los centros comerciales de Xinyi. El mercado nocturno de la calle Raohe está a un breve trayecto en taxi.
+    a: Justo al lado está el parque que rodea el Salón Conmemorativo de Sun Yat-sen (el edificio está cerrado por reforma), y el Parque Cultural y Creativo de Songshan queda a un corto paseo hacia el norte. Hacia el sureste se puede llegar a pie a Taipei 101 y a los centros comerciales de Xinyi. El mercado nocturno de la calle Raohe está a un breve trayecto en taxi.
 ---
 
 ## Un estreno para el domo
@@ -51,7 +51,7 @@ Del calendario, la venta de entradas y los planos de asientos de Taipéi se enca
 
 El barrio da para llenar todo el día del concierto:
 
-- **Salón Conmemorativo de Sun Yat-sen:** justo al lado. Los días de concierto, su cambio de guardia y su amplia explanada de césped atraen a fans vestidos con artículos de la gira.
+- **Salón Conmemorativo de Sun Yat-sen:** justo al lado. El edificio está cerrado por reforma desde el 26 de febrero de 2024, así que no hay cambio de guardia. Está previsto que las obras sigan en 2027 y no se ha anunciado fecha de reapertura. El parque permanece abierto y, los días de concierto, su amplia explanada de césped atrae a fans vestidos con artículos de la gira.
 - **Parque Cultural y Creativo de Songshan:** esta antigua fábrica de tabaco, a un corto paseo hacia el norte, alberga tiendas de diseño y cafeterías.
 - **Taipei 101 y los centros comerciales de Xinyi:** se llega caminando en línea recta hacia el sureste, y allí se puede cenar tarde después del bis.
 - **Mercado nocturno de la calle Raohe:** a un breve trayecto en taxi hacia el noreste, es el sitio para probar los bollos de pimienta y las brochetas a la parrilla.

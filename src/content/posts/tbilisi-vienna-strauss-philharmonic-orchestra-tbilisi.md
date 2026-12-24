@@ -38,10 +38,11 @@ faq:
   - q: What should I wear, and what happens with my coat?
     a: 'Smart-casual is normal: a jacket or a good jumper fits in, and formal wear isn''t expected. Georgian audiences usually leave heavy coats at the cloakroom (garderob) in the foyer and take their seats without them.'
   - q: What is there to do nearby before or after the concert?
-    a: Locals eat late, so a Georgian supper after the show is normal. People head to the Old Town, Sololaki or Rustaveli Avenue for khinkali, khachapuri and qvevri wine. The next day, Narikala Fortress, the Abanotubani sulphur baths and the cable car over the Mtkvari River are all close together.
+    a: Locals eat late, so a Georgian supper after the show is normal. People head to the Old Town, Sololaki or Rustaveli Avenue for khinkali, khachapuri and qvevri wine. The next day, the Abanotubani sulphur baths, the cable car over the Mtkvari River and the ridge with the Mother of Georgia statue are all close together. Narikala Fortress is closed for restoration.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 
 ## Waltz time on a December Saturday
@@ -94,7 +95,7 @@ What people usually order:
 - **Khachapuri:** cheese bread. The Adjarian version comes boat-shaped with an egg on top.
 - **Georgian wine:** amber *qvevri* wines, fermented in clay vessels, are what the country is known for, and Tbilisi's wine bars pour plenty of them.
 
-If you have the next day free, December light suits the old city. Narikala Fortress, the sulphur bathhouses of Abanotubani and the cable car across the Mtkvari River are all in a compact area. They pair easily with a concert weekend.
+If you have the next day free, December light suits the old city. The sulphur bathhouses of Abanotubani, the cable car across the Mtkvari River and the ridge with the Mother of Georgia statue are all in a compact area. They pair easily with a concert weekend. Narikala Fortress, on the same ridge, is closed for restoration, with no reopening date announced as of December 2026.
 
 ## Who this evening suits
 

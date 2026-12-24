@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-nara-park
-srcHash: '4e5d39bbbeee'
+srcHash: 'b2b5bf22ea7c'
 title: 'Parque de Nara: Guía de viaje'
 description: 'El Parque de Nara es un extenso parque público en el centro de Nara, célebre por sus más de 1.000 ciervos sika que hacen reverencias en libertad y por los templos que lo rodean: Todai-ji, Kasuga Taisha y Kofuku-ji.'
 quickAnswer: 'El Parque de Nara es un extenso parque público en el centro de Nara, célebre por sus más de 1.000 ciervos sika que hacen reverencias en libertad y por los templos que lo rodean: Todai-ji, Kasuga Taisha y Kofuku-ji. Conviene reservar entre media jornada y un día completo para recorrerlo a pie, comprar varios shika senbei (galletas para ciervos), que son muy económicas, e ir a primera hora de la mañana para evitar las aglomeraciones de autobuses turísticos. Se llega en 5 minutos a pie desde la estación de Kintetsu Nara o en unos 20 minutos desde la estación de JR Nara.'
@@ -38,7 +38,7 @@ Conviene reservar como mínimo media jornada, o un día completo si se quiere vi
 
 - **Todai-ji**: El gran eje del parque. Aquí se encuentra el Daibutsuden (Salón del Gran Buda), uno de los edificios de madera más grandes del mundo, que alberga una estatua de bronce de Buda de 15 metros fundida en el siglo VIII. Hay que reservar entre 45 y 60 minutos para la visita.
 - **Kasuga Taisha**: Un santuario sintoísta de color bermellón, famoso por los miles de faroles de bronce y piedra que flanquean el sendero de acceso a través de un bosque de cedros. Los faroles se encienden dos veces al año durante los festivales Mantoro (a principios de febrero y a mediados de agosto).
-- **Kofuku-ji**: Fácilmente reconocible por su pagoda de cinco pisos, la segunda más alta de Japón, y por un salón de tesoros nacionales con esculturas budistas de gran valor histórico.
+- **Kofuku-ji**: Merece la visita por el salón de tesoros nacionales, con esculturas budistas de gran valor histórico, y por los pabellones dorados Central y Oriental. La pagoda de cinco pisos, la segunda más alta de Japón, está oculta bajo una estructura que la cubre por obras de restauración hasta marzo de 2034, aproximadamente.
 - **Museo Nacional de Nara**: Centrado en el arte budista, cuenta con una notable colección de estatuas y objetos rituales; es una buena opción para los días de lluvia.
 - **Dar de comer a los ciervos**: Por todo el parque hay carritos que venden shika senbei (galletas de salvado de arroz), normalmente por unos pocos cientos de yenes el paquete. Los ciervos hacen una reverencia si se les hace esperar un instante antes de darles de comer, un gesto aprendido y no un signo de cortesía.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-yoasobi-taipei-super-planet-tour
-srcHash: '3db4d3b46338'
+srcHash: '6ba74822f86d'
 title: 'YOASOBI en Taipéi (Super Planet Tour): fechas, entradas y recinto'
 description: 'Las entradas de YOASOBI en Taipéi (Super Planet Tour) corresponden a dos noches de 2027: las fechas son el 9 y el 10 de enero de 2027, y ambas tienen como escenario el Taipei Dome, en el distrito de Xinyi.'
 quickAnswer: 'Las entradas de YOASOBI en Taipéi (Super Planet Tour) corresponden a dos noches de 2027: las fechas son el 9 y el 10 de enero de 2027, y el recinto de ambas es el Taipei Dome, en el distrito de Xinyi. La parada de metro más próxima es la estación Salón Conmemorativo de Sun Yat-sen (Sun Yat-sen Memorial Hall), en la línea azul (Bannan); una parada más al este se encuentra la estación Ayuntamiento de Taipéi (Taipei City Hall).'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se consultan los precios de las entradas y los planos de asientos?
     a: Las categorías de precios, los planos de asientos y los horarios figuran en la página de venta del promotor. Esta guía no recoge ninguna cifra.
   - q: ¿Qué hay cerca del Taipei Dome para visitar antes del concierto?
-    a: El Parque Cultural y Creativo de Songshan está en la misma manzana; el Salón Conmemorativo de Sun Yat-sen queda a un corto paseo hacia el oeste, y los centros comerciales de Xinyi, en torno al Taipei 101, están a diez minutos a pie en dirección sudeste.
+    a: El Parque Cultural y Creativo de Songshan está en la misma manzana; el parque del Salón Conmemorativo de Sun Yat-sen queda a un corto paseo hacia el sur (el edificio está cerrado por reforma), y los centros comerciales de Xinyi, en torno al Taipei 101, están a diez minutos a pie en dirección sudeste.
   - q: ¿Qué tiempo hace en Taipéi en enero?
     a: Es un mes fresco y a menudo húmedo, con temperaturas que suelen rondar los 15 °C. Como el estadio está cubierto, a los asistentes normalmente les basta con una chaqueta ligera para la cola exterior.
 ---

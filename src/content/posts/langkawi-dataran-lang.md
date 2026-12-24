@@ -97,7 +97,7 @@ Midday sun here is harsh and the concrete plaza offers little shade, so if you'r
 
 Because this is a well-known, heavily visited landmark rather than a quiet corner of the island, the smart move is timing, not secrecy. Arrive right as it opens or in the last light of the day to get the plaza closer to empty, mid-morning to early afternoon is when tour buses cycle through in waves. There's no admission fee to walk the square, so there's nothing to book in advance; just show up.
 
-If you want a coconut or snack from the roadside vendors, small cash in ringgit is the easiest way to pay (card machines are inconsistent at these stalls. Dress is casual; this is an outdoor public plaza, not a temple, so there's no cover-up requirement, though sun protection matters more than modesty here. The mistake most visitors make is treating it as a 5-minute drive-by photo stop and missing the wider Kuah waterfront) walk the extra few minutes to the jetty promenade and you get a longer, better view back at the eagle from across the water, plus a chance to watch the ferries come in.
+If you want a coconut or snack from the roadside vendors, small cash in ringgit is the easiest way to pay. Card machines are inconsistent at these stalls. Dress is casual; this is an outdoor public plaza, not a temple, so there's no cover-up requirement, though sun protection matters more than modesty here. The mistake most visitors make is treating it as a 5-minute drive-by photo stop and missing the wider Kuah waterfront. Walk the extra few minutes to the jetty promenade and you get a longer, better view back at the eagle from across the water, plus a chance to watch the ferries come in.
 
 ## Nearby stops worth combining
 

@@ -86,7 +86,7 @@ faq:
       Ancient Nara World Heritage Site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-24'
 ---
 
 ## Roof tiles older than Nara itself
@@ -125,7 +125,7 @@ From Kintetsu Nara Station, walk south past Sarusawa Pond into the narrow lanes 
 
 Nearby, all on foot:
 - **Naramachi Koshi-no-Ie:** a restored townhouse you can walk through, a few minutes away.
-- **Sarusawa Pond:** on your route back, with the pagoda of Kofuku-ji reflected in it.
+- **Sarusawa Pond:** on your route back. The Kofuku-ji pagoda, which used to show in the water, is hidden inside a covering structure for repairs until about March 2034.
 - **Kofuku-ji:** about 10 minutes north, and a natural next stop before Nara Park.
 
 A morning plan that works well: arrive at Gango-ji for 9am, then wander Naramachi before lunch. After that, head north to Kofuku-ji and the park as the day crowds build there.

@@ -1,9 +1,6 @@
 ---
 title: 'Yokohama Marine Tower: Travel Guide'
-description: >-
-  Yokohama Marine Tower sits at the edge of Yamashita Park in Naka Ward, a
-  106.2-metre former lighthouse tower built in 1961 with an indoor/outdoor
-  observation deck over the harbor.
+description: Yokohama Marine Tower stands beside Yamashita Park in Naka Ward, a 106.2-metre former lighthouse tower built in 1961 with two glassed-in observation floors over the harbor.
 country: Japan
 region: Yokohama
 category: attraction
@@ -43,54 +40,57 @@ place:
 tags:
   - yokohama
   - top attraction
-quickAnswer: >-
-  Yokohama Marine Tower sits at the edge of Yamashita Park in Naka Ward, a
-  106.2-metre former lighthouse tower built in 1961 with an indoor/outdoor
-  observation deck over the harbor. Plan on 45–60 minutes, go late afternoon
-  into dusk for the light change over the bay, and combine it with a stroll
-  through Yamashita Park or a visit to the Hikawa Maru moored just offshore.
+quickAnswer: Yokohama Marine Tower stands beside Yamashita Park in Naka Ward, about a minute on foot from exit 4 of Motomachi-Chukagai Station. It's a 106.2-metre former lighthouse tower built in 1961, with two glassed-in observation floors over the harbor, open daily from 10am to 10pm (last entry 9:30pm). Plan on 45–60 minutes and go in the late afternoon to watch the light change over the bay. Day tickets run until 6pm, or 6:55pm from June to August, and after that you need a night ticket.
 faq:
   - q: How do I get to Yokohama Marine Tower by train?
-    a: Take the Minatomirai Line to Motomachi-Chukagai Station (about 8 minutes on foot) or Nihon-Odori Station (about 10–12 minutes on foot); both put you at the edge of Yamashita Park.
+    a: Take the Minatomirai Line to Motomachi-Chukagai Station and leave by exit 4. The tower is about a minute away on foot. Nihon-Odori Station, one stop earlier, is about 10–12 minutes away.
   - q: How long should I spend there?
-    a: 'Budget 45–60 minutes: about 20–30 minutes on the observation floors, plus time for the small exhibits and café downstairs.'
+    a: 'Budget 45–60 minutes: about 20–30 minutes on the observation floors, plus time for the café, the shop or the lounge downstairs.'
   - q: What's the best time of day to visit?
-    a: Late afternoon into dusk gives you daylight harbor views and then the city lights coming on, all in one visit; weekday mornings are calmest if you want to avoid queues.
+    a: Late afternoon into dusk, when you get the harbor in daylight and then the city lights coming on. Check your ticket, because day tickets end at 6pm (6:55pm from June to August). Weekday mornings are calmest if you want to avoid queues.
   - q: What else can I see nearby?
-    a: Yamashita Park surrounds the tower, the historic ocean liner Hikawa Maru is moored just up the waterfront, and Yokohama Chinatown and Osanbashi Pier are both roughly a 10-minute walk away.
+    a: Yamashita Park is just across the road, and the historic ocean liner Hikawa Maru is moored along its waterfront. Yokohama Chinatown and Osanbashi Pier are both roughly a 10-minute walk away.
   - q: Is it worth it if the weather is cloudy?
     a: The harbor and park views are still worthwhile, but save it for a clearer day if you can. The main draw is the sightline across Minato Mirai's skyline and the bay, which needs decent visibility to pay off.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-24'
 ---
 
-You spot the tower long before you reach it, a slim white-and-red lattice mast poking up over the plane trees of Yamashita Park, looking like something that wandered in from a 1960s postcard. That's not far off: Marine Tower went up in 1961 to mark the centennial of Yokohama's port opening, and for years it held the title of tallest lighthouse structure in the world.
+You spot the tower long before you reach it, a slim silver lattice mast rising above the trees around Yamashita Park. Marine Tower went up in 1961 to mark the centennial of Yokohama's port opening, and for years it held the title of tallest lighthouse in the world.
 
-It's since been decommissioned as an active lighthouse, but the steel bones and the retro control-room aesthetic in the base are original, and that history is part of the charm. This isn't a slick modern skyscraper, it's a mid-century harbor landmark that's aged into a kind of civic mascot.
+The light was switched off in 2008. The red and white of the old postcards went a year later, when the tower was renovated and painted silver, and it reopened after a second renovation in September 2022. It's still a harbor landmark from the 1960s rather than a modern skyscraper, and that's much of its charm.
 
 ## Getting there
 
-The tower stands at 14-1 Yamashitacho, Naka Ward, right at the entrance to Yamashita Park. The closest station is Nihon-Odori Station (Minatomirai Line), about a 10–12 minute walk, or Motomachi-Chukagai Station (also Minatomirai Line), roughly 8 minutes on foot through the edge of Chinatown. If you're coming from Yokohama Station, it's an easy hop on the Minatomirai Line with no transfers. Buses from Sakuragicho also stop nearby along the waterfront road. There's no dedicated parking lot for visitors, so arriving by train is the simpler option.
+The tower stands at 14-1 Yamashitacho, Naka Ward, across the road from Yamashita Park. The closest station is Motomachi-Chukagai, the last stop on the Minatomirai Line. Take exit 4 and it's about a minute's walk. From Yokohama Station you stay on the same train to the end of the line. Many Tokyu Toyoko Line trains from Shibuya also run through to this stop, so you can come straight from Tokyo.
+
+Nihon-Odori Station, one stop earlier, is about 10–12 minutes away on foot. The Akai Kutsu sightseeing bus from Sakuragicho stops nearby at Chinatown. The tower has no parking of its own, so the train is the simpler option.
 
 ## What you'll see inside
 
-The elevator ride up is quick, and you step out into a glassed-in observation floor with the harbor spread out below, Yamashita Park's lawns and rose beds directly beneath you, the retired ocean liner Hikawa Maru moored just offshore, and on a clear day the Minato Mirai skyline with the Landmark Tower and the Cosmo Clock 21 Ferris wheel visible across the water.
+The elevator takes you to the 29th and 30th floors, two glassed-in levels with a view all the way round. The harbor is spread out below, with Yamashita Park's lawns and rose beds directly beneath you and the retired ocean liner Hikawa Maru moored at the edge of the park. On a clear day you can pick out the Minato Mirai skyline, with the Landmark Tower and the Cosmo Clock 21 Ferris wheel.
 
-There's an open-air deck a level up too, where the wind off the bay and the gulls circling below make it feel less like a sealed-box observatory and more like standing on a ship's bridge. Lower floors hold a small café, gift shop, and displays touching on the tower's lighthouse history and Yokohama's port heritage, worth a slow ten minutes if you like that kind of maritime trivia.
+After dark the upper level changes. From 6pm, or 7pm from June to August, the 30th floor becomes a media art gallery, with digital art set against the lights outside. There's also an official audio guide in eight languages. It runs on your own phone through QR codes, with no app to install, and you can buy it together with your entry ticket.
+
+Lower down there's a café on 1F, a shop and a lounge with travel books on 2F, and a restaurant on 4F.
 
 ## When to go
 
-Late afternoon is the sweet spot: you get daylight views of the harbor traffic and container cranes across the bay, then watch the light shift and the city lights start switching on without having to time two separate visits. Weekday mornings tend to be the calmest stretch if you'd rather have the deck to yourself and skip any queue at the ticket counter.
+Late afternoon is the sweet spot. You get the harbor traffic and the container cranes in daylight, and then you watch the city lights come on.
 
-Cherry blossom season (late March–early April) brings extra crowds to Yamashita Park below, which can mean more foot traffic through the tower too. Rated 4.2 from over 4,200 reviews, it's a firmly well-known stop on the Yokohama waterfront circuit rather than an under-the-radar find, so expect a mix of families, couples, and tour groups rather than having the place to yourself.
+Check which ticket covers that hour. Day tickets run until 6pm, or 6:55pm from June to August, and night tickets take over from there. In December and January the sun sets around 4:30–5pm, so a day ticket covers the sunset and the first lights. In June and July it sets around 7pm, right at the changeover. A one-day pass, which lets you go in and out all day, solves that.
+
+Weekday mornings are the calmest stretch if you'd rather have the windows to yourself. Cherry blossom season (late March to early April) brings extra people to Yamashita Park, and some of them come up the tower too. With 4.2 stars from over 4,200 reviews it's a well-known stop on the waterfront, so expect families, couples and tour groups.
 
 ## Nearby, so you can build a half-day around it
 
-Yamashita Park itself is worth lingering in, a long harborside lawn built in 1930 from earthquake rubble, now lined with rose gardens and benches facing the water. The Hikawa Maru, a 1930 NYK ocean liner turned floating museum, is moored a short walk north and pairs naturally with the tower visit. Yokohama Chinatown, one of the largest in Asia, is about 10 minutes on foot inland, and Osanbashi Pier, with its undulating wooden-deck design, is a similar distance the other way along the waterfront.
+Yamashita Park itself is worth lingering in. It's a long harborside lawn, opened in 1930 on land made with rubble from the Great Kantō Earthquake, now lined with rose gardens and benches facing the water. The Hikawa Maru, a 1930 NYK ocean liner turned museum ship, is moored there and pairs naturally with the tower. The ship opens from 10am to 5pm (last entry 4:30pm) and closes on Mondays, or on the next weekday when Monday is a holiday, so see it before you go up.
 
-## How to visit like a local
+Yokohama Chinatown, one of the largest in Asia, is about 10 minutes on foot inland. Osanbashi Pier, with its undulating wooden deck, is a similar distance along the waterfront.
 
-Buy your ticket at the counter on arrival rather than expecting a big queue system. This isn't a reservation-only attraction, though it is popular enough that a short wait can build on weekend afternoons and around sunset, so aim for a weekday or an early-afternoon slot if you want to beat the rush. Payment is accepted by cash and increasingly by IC transit card or credit card at the ticket counter, but it's still sensible to carry some cash as backup, since smaller attraction counters in Japan can be slower to update.
+## Tickets and practical notes
 
-There's no tipping expected anywhere in Japan, including here. The mistake visitors often make is treating this as a quick photo-op and rushing back down within ten minutes. The better move is to time your visit for the hour before sunset, ride up once, and just stay through the light change rather than trying to squeeze it between other stops.
+You don't need a reservation. You can buy your ticket at the counter, but the same ticket costs less on the tower's website, so it's worth getting it on your phone before you go in. A short wait can build up on weekend afternoons and around sunset.
+
+There's no tipping in Japan, and that includes here. Many visitors take a few photos and are back down within ten minutes. For the sunset, allow more time: go up about an hour before and stay until the city lights come on.

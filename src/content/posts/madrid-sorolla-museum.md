@@ -1,6 +1,6 @@
 ---
 title: 'Sorolla Museum: Madrid Travel Guide (4.7★)'
-description: The Sorolla Museum is the former home and studio of painter Joaquín Sorolla at Calle de Zurbano 68 in Madrid's Chamberí neighbourhood, a short walk from Rubén Darío (Line 5) and Iglesia (Line 1) metro stations. 4.7★ (21,521 reviews). What visitors say, hours, and tips.
+description: 'The Sorolla Museum in Madrid''s Chamberí is partly open: the new building at Calle de Zurbano 68 can be visited free of charge, while the painter''s house, studio and garden stay closed for restoration. 4.7★ (21,521 reviews). What visitors say, hours, and tips.'
 country: Spain
 region: Madrid
 category: attraction
@@ -37,93 +37,63 @@ place:
 tags:
   - madrid
   - art gallery
-quickAnswer: >-
-  The Sorolla Museum is the former home and studio of painter Joaquín Sorolla at
-  Calle de Zurbano 68 in Madrid's Chamberí neighbourhood, a short walk from
-  Rubén Darío (Line 5) and Iglesia (Line 1) metro stations. Plan on 60–90
-  minutes for the garden, the studio and the painted beach scenes. It is
-  currently closed on Mondays and shuts at 3pm on Sundays, so a weekday morning
-  near the 9:30am opening is the easiest visit.
+quickAnswer: Only the new building of the Sorolla Museum is open. Joaquín Sorolla's house, studio and garden closed in October 2024 for restoration, and in October 2026 the work was expected to take about two more years. The extension at Calle de Zurbano 68, in Madrid's Chamberí neighbourhood, opened on 15 October 2026 and shows temporary exhibitions. Entry is free, and you get your ticket at the desk on the day. It opens Tuesday to Saturday from 9:30am to 8pm and Sunday from 10am to 3pm, and it's closed on Mondays. Rubén Darío (Line 5) and Iglesia (Line 1) metro stations are a short walk away.
 faq:
   - q: Which metro station is closest to the Sorolla Museum?
-    a: >-
-      Rubén Darío (Line 5) and Iglesia (Line 1) are both a short walk from Calle
-      de Zurbano 68. Gregorio Marañón (Lines 7 and 10) is also close by.
+    a: Rubén Darío (Line 5) and Iglesia (Line 1) are both a short walk from Calle de Zurbano 68. Gregorio Marañón (Lines 7 and 10) is also close by.
   - q: How long should I spend at the Sorolla Museum?
-    a: >-
-      Most visitors need 60–90 minutes for the garden, the ground-floor studio
-      and the upstairs galleries. Add time if you want to sit in the garden
-      afterwards.
+    a: About an hour is enough for the new building. The house, the studio and the garden can't be visited until the restoration is finished.
   - q: Is the Sorolla Museum open on Mondays?
-    a: >-
-      No. Under the current schedule it is closed on Monday, open 9:30am–8pm
-      Tuesday to Saturday, and open 10am–3pm on Sunday. Hours can change
-      seasonally and on holidays, so check the official site before you go.
+    a: No. Under the current schedule it is closed on Monday, open 9:30am–8pm Tuesday to Saturday, and open 10am–3pm on Sunday. Hours can change seasonally and on holidays, so check the official site before you go.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Booking ahead is wise because the house is small and popular, and weekends
-      draw queues. Tickets and current prices are on the museum's official
-      website.
+    a: No. Entry is free, and you pick up your ticket at the desk on the day. Online tickets aren't available at the moment.
   - q: What else is nearby?
-    a: >-
-      The Museo Lázaro Galdiano on Calle de Serrano is walkable, Plaza de
-      Olavide has café terraces, and Paseo de la Castellana leads south toward
-      the Prado.
+    a: The Museo Lázaro Galdiano on Calle de Serrano is walkable, Plaza de Olavide has café terraces, and Paseo de la Castellana leads south toward the Prado.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-24'
 ---
 
-## A house built around the light
+## What's open and what isn't
 
-Sorolla designed this place for painting. He had the house on Calle de Zurbano built in the early 1910s, and it holds his studio, his family rooms and the garden he laid out himself. His widow, Clotilde, left the house and its contents to the Spanish state. It opened as a museum in 1932.
+The house where Joaquín Sorolla lived and painted is shut. It closed for restoration in October 2024, and when the museum partly reopened in October 2026 the work was expected to take about two more years. Until it's finished you can't see the garden, the studio or the family rooms.
 
-Behind a brick façade on a quiet Chamberí street, you get a rare thing in Madrid: a painter's work hung where he made it. The canvases are mostly Valencian beaches, children in the surf, white linen against blue water. Hanging on domestic walls, they feel much closer than they would in a gallery.
+What you can visit is the new building beside it, at Calle de Zurbano 68. It opened on 15 October 2026 and holds temporary exhibitions. If the painter's own rooms were the reason for your visit, it's better to know before you cross town. If you like Sorolla and have a free hour, it's still an easy stop, because entry costs nothing.
 
-## Through the gate and into the garden
+## Inside the new building
 
-You enter through the garden, and that order is deliberate. Sorolla modelled it on the Andalusian gardens he admired in Seville and at the Alhambra in Granada. Expect these features:
+The extension was designed by the architects Nieto Sobejano. It has a patio that recalls an Andalusian courtyard, galleries lit by skylights and step-free access.
 
-- Tiled benches and glazed ceramic pots
-- Narrow channels of water and small fountains
-- Trees and climbing plants that shade the paths
-- Marble and bronze sculpture set among the greenery
+The first exhibition runs from 15 October 2026 to 10 January 2027. *Tras la casa del artista* (Behind the artist's house) follows the building itself from 1905 to 2026 through paintings, drawings, sculptures, photographs, plans and letters. Once it ends the programme changes, so check the museum's website for what's on during your dates.
 
-He painted this garden repeatedly, so you will meet it again inside on canvas. Take a slow loop before you go in. It also works as a calm place to sit once the rooms have filled up.
+- **Tickets:** free. You get yours at the desk on the day, and there are no online tickets at the moment.
+- **Audio guides:** free, in English and Spanish.
+- **Guided visits:** volunteers lead a free visit in Spanish at 5pm from Tuesday to Friday, except on public and school holidays. Ask at the desk between 4:30pm and 5pm, because groups stop at 15 people.
 
-## The studio, the canvases, the brushes
+## The house you'll have to wait for
 
-The ground-floor rooms keep much of the family's furniture and decoration. The biggest of them is the main studio, a tall, high-ceilinged room where large canvases hang. His working tools are displayed around it: palettes, brushes and paint boxes, set out as if he had just put them down.
+Sorolla had the house built between 1909 and 1911, with a studio designed for painting and a garden he laid out himself after the ones he admired in Seville and at the Alhambra in Granada. His widow, Clotilde, left the house and its contents to the Spanish state, and it opened as a museum in 1932.
 
-Look for *Paseo a orillas del mar* (Walk on the Beach), painted in 1909. It shows his wife and daughter in white dresses, their veils lifted by the wind. *La siesta* is another highlight, a loose, sun-flattened study of figures dozing in grass.
+Before the closure you came in through the garden, past tiled benches and small fountains, to a tall studio where his brushes and palettes were still laid out. The best known of the big canvases there is *Paseo a orillas del mar* (Walk on the Beach, 1909), with his wife and daughter in white on a windy shore.
 
-Upstairs, where the family once slept, the rooms are now galleries. They show smaller oil sketches, portraits and work from his travels. The quick beach sketches on small boards are worth a close look. They show how fast he worked outdoors to catch the light before it changed.
+Two things help in the meantime. The museum's digital platform, museosorolladigital.es, has virtual visits to the permanent collection. And the Prado has his *Chicos en la playa* (Boys on the Beach, 1909) on show, in Room 60A as of December 2026. It's three boys lying in wet sand, in the light you'd have come here for.
 
-## Getting to Calle de Zurbano
+## Finding Calle de Zurbano
 
-The museum sits in residential Chamberí, north of the city centre. Three metro stations are within walking distance:
+The museum is in residential Chamberí, north of the city centre. The way in is now at Calle de Zurbano 68, not through the old garden gate on Paseo del General Martínez Campos. Three metro stations are within walking distance:
 
-- **Rubén Darío** (Line 5), probably the closest
-- **Iglesia** (Line 1), a short walk west along Paseo del General Martínez Campos
+- **Rubén Darío** (Line 5)
+- **Iglesia** (Line 1), a short walk along Paseo del General Martínez Campos
 - **Gregorio Marañón** (Lines 7 and 10), just to the north
 
-Paseo de la Castellana runs a block east, and its buses connect you to the Prado and Recoletos areas. The address is a townhouse rather than a grand public building, so look for the garden gate on Zurbano rather than a big sign.
+Paseo de la Castellana runs a block east, and its buses connect you to the Prado and Recoletos areas.
 
-## Beating the rush to a small house
+## When to go
 
-This is a very popular museum in a building that was never meant for crowds. The rooms are domestic in size and fill quickly, so timing matters more here than at the Prado.
+The museum opens at 9:30am from Tuesday to Saturday and closes at 8pm. On Sunday it's open from 10am to 3pm, and on Monday it's closed. A weekday right at opening is usually the easiest time. Hours can change on public holidays, so check the official website before you go. Allow about an hour.
 
-- **Mind the schedule.** At the moment it opens 9:30am–8pm Tuesday to Saturday and 10am–3pm on Sunday, and it is closed on Monday. Museum hours shift through the year and on holidays, so check the official site for this month's times.
-- **Go early on a weekday.** Arriving at the 9:30am opening usually puts you ahead of school groups and the weekend crowd.
-- **Expect weekend queues.** Saturdays and the short Sunday session draw the most visitors, and a line can form along the garden wall.
-- **Book ahead.** Tickets are sold online through the museum's official website, which also posts current prices and any reduced-rate or free-entry times.
-- **Bags.** Larger bags and backpacks usually have to go in the cloakroom, so travel light.
-- **Phones.** Photo rules can vary by room and by exhibition. Watch for signs and the attendants rather than assuming.
+## The rest of the neighbourhood
 
-Speak quietly in the upstairs rooms. They are small, and voices carry.
+Chamberí is a good area to linger in afterwards. The streets around Zurbano are lined with 19th and early 20th-century apartment blocks, and the cafés here serve office workers more than tour groups.
 
-## Pairing it with the rest of the neighbourhood
-
-Chamberí is a good area to linger in once you leave. The streets around Zurbano are lined with 19th and early 20th-century apartment blocks, and the cafés here serve office workers more than tour groups.
-
-The **Museo Lázaro Galdiano** on Calle de Serrano is a walk away across the Castellana. It is another private collection displayed in a former mansion, which makes it a natural second stop. If you would rather sit outside, head west toward **Plaza de Olavide** with its ring of terraces. For something larger, the **Prado** is a straight run south down the Paseo.
+The **Museo Lázaro Galdiano** on Calle de Serrano is a walk away across the Castellana. It's a private collection shown in the collector's former mansion, which makes it the natural second stop while Sorolla's own house is closed. It opens Tuesday to Friday from 9:30am to 3pm and 4:30pm to 7:30pm, and at weekends from 9:30am to 3pm. It's closed on Mondays and on 24, 25 and 31 December. If you would rather sit outside, head west toward **Plaza de Olavide** with its ring of terraces. For something larger, the **Prado** is a straight run south down the Paseo.

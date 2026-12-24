@@ -93,7 +93,7 @@ Follow the signed path toward Kasuga Taisha, Mizuya Chaya appears on the left al
 
 ## What to eat
 
-The signature order here is warabimochi (bracken-starch mochi dusted in roasted soybean powder (kinako), and often served with kuromitsu (black sugar syrup). It's a classic Nara-Kyoto regional sweet, and Mizuya Chaya's version, eaten on a wooden bench overlooking the forest, is the reason many visitors detour here. Beyond sweets, the menu runs to simple noodle dishes) chilled somen in summer, warm udon in cooler months, and set meals that pair noodles with small side dishes, the kind of unfussy food meant to refuel walkers rather than headline a food itinerary.
+The signature order here is warabimochi, bracken-starch mochi dusted in roasted soybean powder (kinako), and often served with kuromitsu (black sugar syrup). It's a classic Nara-Kyoto regional sweet, and Mizuya Chaya's version, eaten on a wooden bench overlooking the forest, is the reason many visitors detour here. Beyond sweets, the menu runs to simple noodle dishes: chilled somen in summer, warm udon in cooler months, and set meals that pair noodles with small side dishes, the kind of unfussy food meant to refuel walkers rather than headline a food itinerary.
 
 Price level is moderate, consistent with a casual teahouse rather than a formal restaurant. Seating is mostly outdoor or semi-outdoor on wooden platforms, so it's weather-dependent, lovely in spring and autumn, muggy in peak summer.
 

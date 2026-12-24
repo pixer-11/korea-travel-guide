@@ -108,6 +108,6 @@ The garden keeps regular opening hours, and is closed all day Monday, so don't p
 
 ## How to visit like a local
 
-Visiting is simple (you just walk down the steps and in, so there's nothing to plan beyond timing your visit outside the Saturday–Sunday afternoon rush. Locals tend to treat it less as a destination and more as a shortcut or a quiet breather between the Vieux-Port and the shopping streets around Rue de la République, so don't expect a crowd of history buffs) you'll often have long stretches of the path alone.
+Visiting is simple. You just walk down the steps and in, so there's nothing to plan beyond timing your visit outside the Saturday–Sunday afternoon rush. Locals tend to treat it less as a destination and more as a shortcut or a quiet breather between the Vieux-Port and the shopping streets around Rue de la République, so don't expect a crowd of history buffs. You'll often have long stretches of the path alone.
 
 The etiquette is simple: stay on the marked walkways, don't climb the stonework, and keep voices low since it functions as a genuine park as much as a ruin. The mistake most first-timers make is glancing over the railing from street level, deciding it's "just some rocks," and moving on. Go down the steps and actually walk the loop; the perspective changes completely once you're standing beside the wall instead of looking down on it.

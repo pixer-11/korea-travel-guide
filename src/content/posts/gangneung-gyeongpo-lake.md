@@ -89,7 +89,7 @@ If you're coming from Gyeongpo Beach, the lake is a 5–10 minute walk inland. M
 
 ## What to see and do
 
-The full lakeside loop is about 4.3km on a paved, mostly flat path (walkable in under 1.5 hours, or faster by rental bike (bike-share racks are scattered around the shoreline). The main landmark is Gyeongpodae Pavilion, a Joseon-era structure on a low hill on the north side of the lake, built for viewing the moon's reflection) locally it's said you can see the moon five times here: in the sky, the sea, the lake, your wine cup, and your companion's eyes.
+The full lakeside loop is about 4.3km on a paved, mostly flat path, walkable in under 1.5 hours, or faster by rental bike (bike-share racks are scattered around the shoreline). The main landmark is Gyeongpodae Pavilion, a Joseon-era structure on a low hill on the north side of the lake, built for viewing the moon's reflection. Locally it's said you can see the moon five times here: in the sky, the sea, the lake, your wine cup, and your companion's eyes.
 
 Nearby, Heojun and Heo Nanseolheon memorial sites and small gardens commemorate Gangneung's literary history. On the water, look for grebes, mandarin ducks, and other migratory birds, particularly in autumn and winter. Spring brings a cherry blossom corridor along parts of the path, drawing crowds for a couple of weeks in early April. A pedestrian/cycling bridge and several photo-friendly platforms jut into the lake for closer views.
 

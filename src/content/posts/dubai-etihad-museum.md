@@ -66,10 +66,10 @@ faq:
   - q: How do I get there without a car?
     a: There's no direct metro station, so a taxi or ride-hail app from central Dubai is the most straightforward option. It's in Al Mina, Jumeira First, near the Jumeirah Mosque.
   - q: Is it worth combining with other sights?
-    a: Yes, the Jumeirah Mosque and Jumeirah Beach/La Mer are both close by, making it easy to build a half-day around this part of Jumeira.
+    a: Yes, the Jumeirah Mosque and Jumeirah Beach are both close by, making it easy to build a half-day around this part of Jumeira. J1 Beach, a row of restaurants and beach clubs on part of the old La Mer waterfront, is also nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 
 You spot the roofline before anything else. Seven curved white pillars rise out of the ground like pages caught mid-turn, each representing one of the seven emirates that signed the union in 1971. That structural gesture isn't decoration. It's the whole point of the building, and it sets the tone for what's inside.
@@ -113,4 +113,6 @@ Since it's a well-known stop on most Dubai itineraries rather than a quiet local
 
 ## Nearby to pair with it
 
-The Jumeirah Mosque is a five-minute drive and offers guided tours of its own for visitors curious about Islamic architecture. Jumeirah Beach and the La Mer waterfront are close enough to combine with an afternoon at the museum, making this stretch of Jumeira First an easy half-day loop rather than an isolated stop.
+The Jumeirah Mosque is a five-minute drive and offers guided tours of its own for visitors curious about Islamic architecture. Jumeirah Beach is close enough to combine with an afternoon at the museum, making this stretch of Jumeira First an easy half-day loop rather than an isolated stop.
+
+The La Mer waterfront closed at the end of 2022. Its southern part is now J1 Beach, a row of restaurants and beach clubs.

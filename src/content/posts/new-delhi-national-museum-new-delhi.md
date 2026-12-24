@@ -123,7 +123,7 @@ Buy your ticket at the counter or check for an official online booking option be
 
 Carry a small day-bag only; larger bags usually need to go into a cloakroom near the entrance. Cash and card are both commonly accepted at the ticket counter, but keep some small cash for the cloakroom or an audio guide deposit.
 
-The mistake most first-time visitors make is treating this like a quick 45-minute stop between India Gate and lunch. The collection is dense and spread across multiple floors (rushing means missing the Central Asian manuscripts entirely, since that gallery sits slightly apart from the main tourist flow. Because this is a heavily visited, well-known institution rather than an insider spot, the real local trick isn't finding it) it's timing it, coming on a Tuesday or Wednesday morning to have the bronze gallery nearly to yourself.
+The mistake most first-time visitors make is treating this like a quick 45-minute stop between India Gate and lunch. The collection is dense and spread across multiple floors. Rushing means missing the Central Asian manuscripts entirely, since that gallery sits slightly apart from the main tourist flow. Because this is a heavily visited, well-known institution rather than an insider spot, the real local trick is timing it: come on a Tuesday or Wednesday morning to have the bronze gallery nearly to yourself.
 
 Wear comfortable shoes; the layout involves a fair amount of walking between wings, and the building itself, a stately example of post-independence institutional architecture, rewards slow exploration rather than a sprint through the highlights.
 

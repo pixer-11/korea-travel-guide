@@ -98,7 +98,7 @@ Dim sum lunch is generally a lighter, faster meal than the dinner banquets, so i
 
 ## How to visit like a local
 
-Book a table ahead if you're coming for dinner or on a weekend (this is a well-known destination restaurant, not a walk-in noodle shop, and word-of-mouth plus its Chinatown location mean tables fill fast. Because it's genuinely popular with visitors as well as regulars, don't expect an undiscovered or quiet corner of Chinatown; the way to "beat" the crowd here is timing, not secrecy) go for an early lunch sitting rather than peak dinner hours.
+Book a table ahead if you're coming for dinner or on a weekend. This is a well-known destination restaurant, not a walk-in noodle shop, and word-of-mouth plus its Chinatown location mean tables fill fast. Because it's genuinely popular with visitors as well as regulars, don't expect an undiscovered or quiet corner of Chinatown; the way to "beat" the crowd here is timing, not secrecy. Go for an early lunch sitting rather than peak dinner hours.
 
 Dress a notch above Chinatown-casual; the surroundings are formal enough that streetwear feels out of place. Payment by card is standard at this level of restaurant, though it's still wise to carry some cash as a backup, as smaller Chinatown businesses nearby often prefer it. If you're unsure what to order, ask staff to recommend a set course. It's the way the menu is designed to be eaten, and it takes the guesswork out of pairing dishes for a shared table.
 

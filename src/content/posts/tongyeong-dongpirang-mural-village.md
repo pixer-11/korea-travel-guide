@@ -92,7 +92,7 @@ Because the lanes are steep stone stairs, wear shoes with grip, and expect some 
 
 ## When to go
 
-Weekday mornings (before 10 a.m.) or late afternoons after 4 p.m. are quietest (Dongpirang is popular with domestic tour groups and school trips, and the narrow lanes get congested midday on weekends and holidays. Spring (April–May), and autumn (October–November) bring the most comfortable climbing weather; summer is humid and the uphill stretches feel steeper in the heat. The murals themselves are viewable, and the hilltop view is at its best, on clear days) Tongyeong's harbor haze on overcast days dulls the island views considerably.
+Weekday mornings (before 10 a.m.) or late afternoons after 4 p.m. are quietest. Dongpirang is popular with domestic tour groups and school trips, and the narrow lanes get congested midday on weekends and holidays. Spring (April–May), and autumn (October–November) bring the most comfortable climbing weather; summer is humid and the uphill stretches feel steeper in the heat. The murals themselves are viewable, and the hilltop view is at its best, on clear days. Tongyeong's harbor haze on overcast days dulls the island views considerably.
 
 ## Nearby & tips
 

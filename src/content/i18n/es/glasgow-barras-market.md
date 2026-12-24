@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: glasgow-barras-market
-srcHash: '42dd9cfde9a1'
+srcHash: '9436b186e32a'
 title: 'Barras Market: guía de viaje de Glasgow (4.0★)'
 description: 'En el East End de Glasgow, sobre la Gallowgate, el Barras Market lleva décadas abriendo los fines de semana con su oferta de cachivaches, artículos vintage y antigüedades. 4.0★ (3,424 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el East End de Glasgow, sobre la Gallowgate, el Barras Market lleva décadas abriendo los fines de semana con su oferta de cachivaches, artículos vintage y antigüedades. En la actualidad funciona sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes, así que conviene organizar la visita en fin de semana y confirmar el horario antes de ir. Con una o dos horas basta; después puede seguir a pie hasta Glasgow Green o el People's Palace.
+quickAnswer: En el East End de Glasgow, sobre la Gallowgate, el Barras Market lleva décadas abriendo los fines de semana con su oferta de cachivaches, artículos vintage y antigüedades. En la actualidad funciona sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes, así que conviene organizar la visita en fin de semana y confirmar el horario antes de ir. Con una o dos horas basta; después puede seguir a pie hasta Glasgow Green. El museo People's Palace, en el parque, está cerrado, con la reapertura prevista para diciembre de 2029.
 faq:
   - q: ¿Cuándo abre el Barras Market?
     a: En la actualidad abre los sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes. Como el horario puede cambiar en torno a los festivos, conviene confirmarlo antes de ir.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar al Barras Market?
     a: Para recorrerlo con calma, calcule entre una y dos horas. Si llega cerca de la apertura de las 10 a. m., encontrará la mejor selección de género.
   - q: ¿Qué se puede visitar cerca del Barras Market?
-    a: En la misma calle está el Barrowland Ballroom. A poca distancia a pie hacia el sur se encuentran Glasgow Green, el People's Palace and Winter Gardens, la Doulton Fountain y el Templeton Building, y la Merchant City queda a unos minutos hacia el oeste.
+    a: En la misma calle está el Barrowland Ballroom. A poca distancia a pie hacia el sur se encuentran Glasgow Green, la Doulton Fountain y el Templeton Building, y la Merchant City queda a unos minutos hacia el oeste. El People's Palace and Winter Gardens, en Glasgow Green, está cerrado, con la reapertura prevista para diciembre de 2029.
 ---
 
 La ciudad cambia de tono en cuanto se cruza el portal en arco de la Gallowgate que lleva pintado el rótulo «The Barras». Al otro lado esperan puestos y naves cubiertas repletos de género de segunda mano: vajilla antigua, discos, herramientas, marcos, muebles y cajas de objetos variados sin clasificar. No se trata de una boutique vintage cuidadosamente seleccionada, sino de un mercado vivo donde hay que rebuscar, y buena parte de su encanto está precisamente en escarbar.
@@ -71,12 +71,11 @@ Rara vez el mercado ocupa más de dos horas, y las calles de alrededor dan para 
 
 Paradas cercanas:
 
-- **People's Palace and Winter Gardens:** en Glasgow Green, un museo de historia social dedicado a la vida en Glasgow, con un invernadero anexo
-- **Doulton Fountain:** una enorme fuente de terracota situada frente al People's Palace
+- **Doulton Fountain:** una enorme fuente de terracota en Glasgow Green, frente al People's Palace
 - **Templeton Building:** en el límite del parque, esta antigua fábrica de alfombras luce una fachada inspirada en el Palacio Ducal de Venecia
 - **Glasgow Cross y la Merchant City:** a pocos minutos hacia el oeste, con cafeterías, bares y el Tolbooth Steeple
 
-El horario de los museos cambia a lo largo del año, de modo que conviene consultar la información oficial del People's Palace antes de incluirlo en el plan.
+El People's Palace and Winter Gardens, el museo de Glasgow Green dedicado a la vida en la ciudad, está cerrado por reforma desde abril de 2024. Su reapertura está prevista para diciembre de 2029.
 
 ## ¿Es para usted?
 

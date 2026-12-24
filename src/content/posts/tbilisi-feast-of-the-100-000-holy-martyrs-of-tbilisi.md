@@ -39,6 +39,7 @@ faq:
     a: Women usually wear a headscarf and a skirt below the knee. Men take off hats and wear long trousers, and everyone keeps their shoulders covered. Many churches keep wraps at the door.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Why the river matters
@@ -70,6 +71,6 @@ Most people keep their phones in their pockets during the liturgy. Flash photogr
 
 ## Making a day of the left bank
 
-The feast fits easily into a walk along the river. Below Metekhi, Rike Park and the glass Bridge of Peace connect to the Old Town. Across the water are the sulphur bathhouses of Abanotubani and Narikala Fortress, which a cable car reaches from Rike Park.
+The feast fits easily into a walk along the river. Below Metekhi, Rike Park and the glass Bridge of Peace connect to the Old Town. Across the water are the sulphur bathhouses of Abanotubani and Narikala Fortress. The fortress is closed for restoration, with no reopening date announced as of December 2026, but a cable car from Rike Park takes you up to the ridge beside it.
 
 Mid-November in Tbilisi tends to be cool, with short afternoons. The stone floors of the churches hold the cold, which is why many people wear warm layers to a long standing service. Most visitors give the feast a morning for the liturgy and the afternoon to the river walk.

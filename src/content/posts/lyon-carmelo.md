@@ -104,7 +104,7 @@ There isn't a hidden quiet hour to slip into here. The honest advice is to eat r
 
 ## How to visit like a local
 
-Book ahead if you can, especially for dinner or any weekend slot (with a restaurant this consistently full, walk-ins should have a backup plan or be ready to wait at the bar area for a table to turn over. Payment is standard French restaurant practice: card is accepted everywhere, and a service charge is already built into French bills by law, so tipping is a small rounding-up gesture rather than an expectation) a euro or two, or nothing at all, is normal.
+Book ahead if you can, especially for dinner or any weekend slot. With a restaurant this consistently full, walk-ins should have a backup plan or be ready to wait at the bar area for a table to turn over. Payment is standard French restaurant practice: card is accepted everywhere, and a service charge is already built into French bills by law, so tipping is a small rounding-up gesture rather than an expectation. A euro or two, or nothing at all, is normal.
 
 If you're eating solo or as a pair, going right at opening (11:45am for lunch) is your best shot at a table without booking. The most common misstep visitors make is treating this like a quick bite between Vieux Lyon and the Presqu'île's shops, the multi-room layout and the volume of food mean it rewards a proper sit-down of an hour or more, not a rushed 20-minute stop.
 

@@ -61,7 +61,7 @@ Behind him, a sheer limestone cliff riddled with caves that have drawn Tamil Hin
 
 ## Getting there
 
-From KL Sentral, hop the KTM Komuter train on the Port Klang or Batu Caves line (it's a straight 30ish-minute ride and the station literally lets you off at the foot of the steps, no taxi negotiation required. It's also one of the cheapest ways to do a major KL sight: a few ringgit each way. If you'd rather use a ride-hail app, Grab from central KL usually takes 25–40 minutes depending on traffic on the Middle Ring Road, longer during rush hour. There's no need to book anything in advance) this is an open-air public shrine, not a ticketed attraction.
+From KL Sentral, hop the KTM Komuter train on the Port Klang or Batu Caves line. It's a straight 30ish-minute ride and the station literally lets you off at the foot of the steps, no taxi negotiation required. It's also one of the cheapest ways to do a major KL sight: a few ringgit each way. If you'd rather use a ride-hail app, Grab from central KL usually takes 25–40 minutes depending on traffic on the Middle Ring Road, longer during rush hour. There's no need to book anything in advance. This is an open-air public shrine, not a ticketed attraction.
 
 ## What to see
 

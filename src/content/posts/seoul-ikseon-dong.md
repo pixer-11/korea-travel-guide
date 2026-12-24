@@ -50,7 +50,7 @@ Ikseon-dong is one of the last surviving hanok clusters this close to downtown S
 
 ## Getting there
 
-The neighborhood sits just north of Jongno, sandwiched between Insadong and Dongdaemun. The most direct approach is Jongno 3-ga Station, served by Line 1, Line 3, and Line 5 (a rare triple-transfer point. Take exit 6 (or exit 4, another common entry) the station's exit maps will point you right), and walk north about 3–5 minutes; the alleys begin almost as soon as the main road noise fades.
+The neighborhood sits just north of Jongno, sandwiched between Insadong and Dongdaemun. The most direct approach is Jongno 3-ga Station, served by Line 1, Line 3, and Line 5, a rare triple-transfer point. Take exit 6 (or exit 4, another common entry), following the station's exit maps, and walk north about 3–5 minutes; the alleys begin almost as soon as the main road noise fades.
 
 Anguk Station (Line 3), one stop from Jongno 3-ga, is also within a 10-minute walk if you're combining Ikseon-dong with Bukchon or Insadong in the same outing. There's no dedicated parking area to speak of, so subway or taxi is the practical choice.
 

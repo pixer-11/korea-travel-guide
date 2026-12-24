@@ -40,10 +40,11 @@ faq:
   - q: What should I bring to a Taemin concert?
     a: Fans usually bring the official SHINee lightstick, a warm layer for the December queue outside, and a phone loaded with the fan chants. Cards are widely accepted in Tbilisi.
   - q: What is there to do near the concert in Tbilisi?
-    a: Visiting fans often spend extra days in Old Town, ride the cable car up to Narikala Fortress, visit the Abanotubani sulphur baths, and spend evenings at Fabrika.
+    a: Visiting fans often spend extra days in Old Town, ride the cable car up to the ridge with the Mother of Georgia statue, visit the Abanotubani sulphur baths, and spend evenings at Fabrika. Narikala Fortress is closed for restoration.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 
 ## A December night at the Sports Palace
@@ -88,7 +89,7 @@ Card payment is common across Tbilisi, and the local currency is the Georgian la
 
 ## Making a weekend of it in Tbilisi
 
-Many fans flying in for one concert stay several days, and the city rewards it. Old Town is compact and walkable. From there a cable car rises to Narikala Fortress, which looks down over the river and the rooftops.
+Many fans flying in for one concert stay several days, and the city rewards it. Old Town is compact and walkable. From Rike Park, just across the river, a cable car rises to the Narikala ridge, which looks down over the river and the rooftops. The fortress on it is closed for restoration, with no reopening date announced as of December 2026.
 
 Below the fortress, the domed brick sulphur baths of Abanotubani are a good way to warm up on a December day. Rustaveli Avenue has the Opera House and the National Museum. Fabrika, a Soviet sewing factory turned hostel and courtyard of bars, is where many younger visitors spend their evenings.
 

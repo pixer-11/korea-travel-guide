@@ -101,7 +101,7 @@ faq:
       along the Avon River from several stops.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-24'
 ---
 ## Wood, brass and a driver with a microphone
 
@@ -153,7 +153,8 @@ Tipping isn't expected in New Zealand. A thank-you to the driver as you get off 
 
 Each stop puts you within a short walk of somewhere worth an hour or more. Good places to break the ride:
 
-- **Canterbury Museum and the Botanic Gardens**, side by side on Rolleston Avenue
+- **The Botanic Gardens**, off Rolleston Avenue
+- **Canterbury Museum Pop-Up**, the museum's free temporary home at 66 Gloucester Street while its Rolleston Avenue building is redeveloped
 - **The Arts Centre**, a precinct of restored Gothic Revival stone buildings with courtyards, shops and galleries
 - **Cathedral Square**, for the cathedral restoration and the city's central library, Tūranga
 - **The Avon River (Ōtākaro)**, which you can walk beside, or punt on from near the Antigua Boatsheds

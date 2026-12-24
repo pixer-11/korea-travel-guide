@@ -63,7 +63,7 @@ updatedDate: '2026-12-08'
 
 You've seen the photo a hundred times (the salmon-pink lattice wall rising five stories above a pink city street, punctured by 953 tiny windows), but nothing quite prepares you for standing beneath it at street level. The scale is bigger than it looks in pictures, and the detail is finer: each *jharokha* window is edged in white trim, and the whole facade curves gently, built in the shape of Krishna's crown.
 
-It was constructed in 1799 by Maharaja Sawai Pratap Singh, not as a palace to live in but as a screen (the *purdah*-observing royal women could watch processions, festivals, and the ordinary chaos of the bazaar below without ever being seen from the street. That single, specific purpose is what makes the building worth understanding before you go, because the "palace" itself is startlingly thin) really just a wall, one room deep in most places.
+It was constructed in 1799 by Maharaja Sawai Pratap Singh, not as a palace to live in but as a screen: the *purdah*-observing royal women could watch processions, festivals, and the ordinary chaos of the bazaar below without ever being seen from the street. That single, specific purpose is what makes the building worth understanding before you go, because the "palace" itself is startlingly thin, really just a wall, one room deep in most places.
 
 ## Getting there
 
@@ -85,7 +85,7 @@ Late afternoon, closer to closing time, is the other realistic window of relativ
 
 ## How to visit like a local
 
-Buy your ticket at the counter near the entrance on Tripolia Bazaar Road rather than wasting time circling the main facade looking for a door (there isn't one there. Payment is typically cash or card at the counter, and small change helps if you're also tipping a guide. Because this is one of Jaipur's busiest sights, don't expect a quiet, contemplative wander) treat it as you would any major landmark: go early, move at your own pace through the ramps, and don't linger too long at the first few windows since the best views open up higher.
+Buy your ticket at the counter near the entrance on Tripolia Bazaar Road rather than wasting time circling the main facade looking for a door. There isn't one there. Payment is typically cash or card at the counter, and small change helps if you're also tipping a guide. Because this is one of Jaipur's busiest sights, don't expect a quiet, contemplative wander. Treat it as you would any major landmark: go early, move at your own pace through the ramps, and don't linger too long at the first few windows since the best views open up higher.
 
 Many visitors make the mistake of only photographing the facade from the street and skipping the interior entirely, going inside is worth it precisely because it flips the experience, letting you look outward the way the building was designed to be used. Combine your visit with City Palace and Jantar Mantar, both a short walk away, so you're not making a separate trip back into this part of the Old City later in the day.
 

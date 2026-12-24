@@ -118,7 +118,7 @@ Crowd patterns here are genuinely predictable. Both weekdays and weekends run ca
 
 ## How to visit like a local
 
-Buy your ticket online in advance if you can (it saves the front-desk queue that forms once tour buses arrive, and Aix residents who visit regularly tend to do exactly this rather than risk a line. Dress and behave as you would in any converted religious building: this was a priory, and the bones of that history) vaulted ceilings, a chapel-like hush in the older wings, are still part of the experience, so keep voices down even where no sign asks you to.
+Buy your ticket online in advance if you can. It saves the front-desk queue that forms once tour buses arrive, and Aix residents who visit regularly tend to do exactly this rather than risk a line. Dress and behave as you would in any converted religious building: this was a priory, and the bones of that history (vaulted ceilings, a chapel-like hush in the older wings) are still part of the experience, so keep voices down even where no sign asks you to.
 
 Payment is standard European card-and-contactless; you won't need cash inside. Photography without flash is generally fine in the permanent collection but check signage in any temporary exhibition, where loaned works often carry stricter rules. The mistake most first-time visitors make is treating this as a quick Cézanne stop between lunch and the next sight, the temporary exhibition wing (housed separately in the old chapel building attached to the museum) is frequently worth its own half hour, and skipping it means missing some of the best-curated shows in Aix.
 

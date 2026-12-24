@@ -105,7 +105,7 @@ Come hungry for the classics: the mutton or chicken cutlets, the club sandwich, 
 
 ## When to go
 
-Leopold opens at 7:30am and stays open until 12:30am, every day of the week (that long window is part of its charm, working equally as a breakfast counter, a lunch stop, and a late-night bar. If you want to actually get a seat without hovering near the door, aim for the 7:30am–12pm stretch, on a weekday or weekend) that's the quiet patch before the crowds build.
+Leopold opens at 7:30am and stays open until 12:30am, every day of the week. That long window is part of its charm, working equally as a breakfast counter, a lunch stop, and a late-night bar. If you want to actually get a seat without hovering near the door, aim for the 7:30am–12pm stretch, on a weekday or weekend. That's the quiet patch before the crowds build.
 
 Weekends turn heavy from 3pm through 11pm, when tour groups, date-night couples, and the after-dinner bar crowd all stack up at once; if you're set on an evening visit, arrive right at the start of that window or expect a wait.
 

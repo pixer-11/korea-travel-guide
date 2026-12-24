@@ -45,7 +45,7 @@ faq:
     a: It is the night of the 'preuvas', when crowds gather at Puerta del Sol at midnight to rehearse New Year's Eve by eating twelve grapes or sweets to the clock chimes. Sol is a direct ride on Line 2 from Goya.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Get In Producciones
@@ -113,6 +113,6 @@ A few habits worth knowing:
 
 The streets around the arena are well-off residential Madrid: tall apartment blocks with iron balconies, neighbourhood bars and cafés. **Calle de Goya** runs straight to the venue and is lined with shops and tapas bars. On a show night those bars fill with fans in tour T-shirts by early evening.
 
-To the south, **Parque del Retiro** is a short walk away. In winter it closes in the evening, so it works as a daytime stop with the Crystal Palace and the boating lake. Its hours shift through the year, and the city council's site lists the current ones.
+To the south, **Parque del Retiro** is a short walk away. In winter it closes at 10pm, so see the boating lake and the free exhibitions in the Palacio de Velázquez before the show. The Crystal Palace is closed for restoration. The park's hours shift through the year, and the city council's site lists the current ones.
 
 North-east of the arena, **Las Ventas** bullring and the small **Parque de la Fuente del Berro** are both walkable. After the show, the bars on Calle de Alcalá and around Manuel Becerra stay open late, which suits a city where midnight counts as early.

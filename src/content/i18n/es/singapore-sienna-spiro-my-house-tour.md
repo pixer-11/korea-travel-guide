@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-sienna-spiro-my-house-tour
-srcHash: '3f5a9fefb5f4'
+srcHash: 'a846e80ab3b9'
 title: 'Sienna Spiro en Singapur con el My House Tour: fecha, entradas y recinto'
 description: 'El My House Tour de Sienna Spiro tiene en Singapur una única noche: un concierto en el Capitol Theatre, en Stamford Road, con fecha del 11 de enero de 2027.'
 quickAnswer: 'El My House Tour de Sienna Spiro tiene en Singapur una única noche: un concierto en el Capitol Theatre, en Stamford Road, con fecha del 11 de enero de 2027. Las entradas y la información del evento figuran en Ticketmaster Singapur (ticketmaster.sg), y lo habitual es llegar en metro hasta la estación City Hall MRT.'
@@ -48,7 +48,7 @@ El Capitol Theatre se encuentra en el Distrito Cívico (Civic District), donde l
 
 - **City Hall MRT** (líneas Norte-Sur y Este-Oeste): el gran intercambiador más cercano, a pocos minutos a pie
 - **Esplanade MRT** (línea Circular, Circle Line): a un corto paseo hacia el este, con parte del trayecto a cubierto
-- **Bras Basah MRT** (línea Circular, Circle Line): sale a la superficie cerca del Museo de Arte de Singapur, en el extremo de Bras Basah Road
+- **Bras Basah MRT** (línea Circular, Circle Line): sale a la superficie junto a la Singapore Management University, en Bras Basah Road
 
 Los torniquetes del MRT aceptan tarjetas bancarias sin contacto, así que la mayoría de los visitantes nunca compra una tarjeta de transporte aparte. A la salida del concierto, las colas de taxis y de Grab en Stamford Road crecen rápidamente, por lo que muchos asistentes caminan hasta City Hall o Raffles City y piden allí el vehículo.
 

@@ -64,7 +64,7 @@ That's exactly the appeal. With a 4.6-star rating built from a modest but consis
 
 ## What you'll find
 
-The market stretches along the Quai des Célestins, right where the Saône curves past the Presqu'île, and it runs long (several hundred metres of stalls set up under fixed metal awnings that give it a slightly industrial, permanent feel compared to a pop-up street market. Expect the full spectrum of a French provisions market: cheese vendors with wheels of Saint-Marcellin and local Rigotte de Condrieu, butchers with Bresse chicken and rows of saucisson, fishmongers laying out ice-packed Mediterranean catch, and fruit-and-veg stalls piled high depending on season) cherries and asparagus in spring, mirabelle plums and ceps in autumn.
+The market stretches along the Quai des Célestins, right where the Saône curves past the Presqu'île, and it runs long: several hundred metres of stalls set up under fixed metal awnings that give it a slightly industrial, permanent feel compared to a pop-up street market. Expect the full spectrum of a French provisions market: cheese vendors with wheels of Saint-Marcellin and local Rigotte de Condrieu, butchers with Bresse chicken and rows of saucisson, fishmongers laying out ice-packed Mediterranean catch, and fruit-and-veg stalls piled high depending on season: cherries and asparagus in spring, mirabelle plums and ceps in autumn.
 
 Scattered among them are a few hot-food stands where you can pick up a crepe, a wedge of quiche, or a paper cone of frites to eat standing at the railing overlooking the river. This isn't a sit-down café scene; it's a grab-it-and-graze market, and the Saône itself, just a few steps away, makes a good spot to perch with your haul.
 

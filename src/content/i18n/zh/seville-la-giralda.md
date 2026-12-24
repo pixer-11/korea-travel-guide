@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seville-la-giralda
-srcHash: '189798724b21'
+srcHash: '4c5db3f0f037'
 title: 希拉尔达塔：塞维利亚旅行指南
 description: 希拉尔达塔（La Giralda）是塞维利亚大教堂的钟楼，矗立在旧城区（Casco Antiguo）的宪法大道（Av. de la Constitución, s/n）之上。
 quickAnswer: 希拉尔达塔是塞维利亚大教堂的钟楼，矗立在旧城区（Casco Antiguo）宪法大道（Av. de la Constitución, s/n）之上。登塔已包含在大教堂门票之内，建议开门时段（通常上午10:30左右开门，有些日子会更早）或闭馆前最后一小时前往，可以避开正午时分挤满坡道的旅行团人潮。登塔加赏景大约需要45到60分钟，如果打算把整座大教堂都逛完，时间还要更长。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-yokohama-museum-of-art
-srcHash: 'fb99c1a165c3'
+srcHash: '393b418a30a1'
 title: 'Museo de Arte de Yokohama: guía de viaje (4.2★)'
 description: 'A pocos minutos a pie de las estaciones de Minatomirai y Sakuragicho, el Museo de Arte de Yokohama ocupa un llamativo edificio de Kenzo Tange en el barrio de Minatomirai y reúne una colección que va de Matisse y Picasso al arte japonés contemporáneo. 4.2★ (3,277 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos minutos a pie de las estaciones de Minatomirai y Sakuragicho, en pleno barrio de Minatomirai, el Museo de Arte de Yokohama combina un llamativo edificio de Kenzo Tange con una colección que abarca desde Matisse y Picasso hasta el arte japonés contemporáneo. La mayor afluencia se concentra los fines de semana entre las 11am y las 5pm. Si su agenda lo permite, vaya en la última hora antes del cierre, la franja más tranquila (5pm–6pm), para recorrerlo con calma. Reserve entre 1.5 y 2 horas para la visita. Antes de ir, compruebe el horario vigente y el precio de las entradas a las exposiciones temporales, ya que ambos cambian con cada muestra.
@@ -56,4 +56,4 @@ Si no habla japonés, sepa que la colección permanente suele contar con cartela
 
 ## Alrededores
 
-Al salir, Minatomirai invita a quedarse más tiempo. A poca distancia a pie se encuentran la Yokohama Landmark Tower con su mirador, el parque de atracciones Cosmo World con su noria frente al puerto y el Museo del Cup Noodles (Cup Noodles Museum). Todo ello permite dedicar a la zona media jornada o el día entero en lugar de hacer una visita aislada.
+Al salir, Minatomirai invita a quedarse más tiempo. A poca distancia a pie se encuentran la Yokohama Landmark Tower (su mirador está cerrado por obras y la reapertura está prevista para 2028 o más adelante), el parque de atracciones Cosmo World con su noria frente al puerto y el Museo del Cup Noodles (Cup Noodles Museum). Todo ello permite dedicar a la zona media jornada o el día entero en lugar de hacer una visita aislada.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-karate-1-series-a-tbilisi
-srcHash: 'b1018b3eb506'
+srcHash: '50e1a7f0825d'
 title: 'Serie A de Karate 1 en Tiflis: fechas, entradas y sede'
 description: Las fechas de la Serie A de Karate 1 en Tiflis son del 8 al 10 de enero de 2027, con sede en el Nuevo Palacio de los Deportes de la capital georgiana.
 quickAnswer: Las fechas de la Serie A de Karate 1 en Tiflis (Karate 1 Series A Tbilisi) son del 8 al 10 de enero de 2027, y la sede es el Nuevo Palacio de los Deportes de Tiflis (New Sports Palace Tbilisi), en la capital de Georgia. La organiza la Federación Mundial de Karate (World Karate Federation), que publica en su web oficial el calendario de la competición y la información sobre las entradas. Como las rondas eliminatorias suelen ocupar las primeras jornadas y los combates por las medallas suelen cerrar el programa, la mayoría del público prefiere el último día.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Tiflis en enero?
     a: Hace frío, el cielo suele estar gris y por la noche las temperaturas rondan con frecuencia los cero grados. Algunos años nieva, aunque la nieve rara vez se mantiene mucho tiempo en el centro, por lo que los visitantes suelen llevar un abrigo grueso para estar al aire libre.
   - q: ¿Qué se puede hacer cerca entre sesiones?
-    a: El casco antiguo es el principal atractivo. Puede darse un baño en las aguas sulfurosas de Abanotubani, subir en teleférico desde el parque Rike hasta la fortaleza de Narikala o pasear por la avenida Rustaveli. Los adornos navideños suelen seguir puestos, ya que la Navidad ortodoxa cae el 7 de enero.
+    a: El casco antiguo es el principal atractivo. Puede darse un baño en las aguas sulfurosas de Abanotubani, subir en teleférico desde el parque Rike hasta la cresta de Narikala, donde está la estatua de la Madre de Georgia, o pasear por la avenida Rustaveli. La fortaleza de Narikala está cerrada por restauración. Los adornos navideños suelen seguir puestos, ya que la Navidad ortodoxa cae el 7 de enero.
 ---
 
 ## Tres días sobre el tatami
@@ -62,7 +62,7 @@ El invierno aquí es frío y gris, y por la noche las temperaturas rondan a menu
 En el centro histórico, a poca distancia unos de otros, hay varios lugares que visitar entre sesiones:
 
 - **Abanotubani:** los baños sulfurosos con cúpulas de ladrillo situados a los pies de la fortaleza de Narikala, donde un baño caliente resulta muy apetecible en enero
-- **Narikala:** se sube a pie o en el teleférico que parte del parque Rike
+- **Cresta de Narikala:** se sube a pie o en el teleférico que parte del parque Rike, y un camino lleva hasta la estatua de la Madre de Georgia. La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026
 - **Avenida Rustaveli:** con el edificio del Parlamento, el teatro de la ópera y largas hileras de cafés
 
 ## Desplazamientos y gastronomía

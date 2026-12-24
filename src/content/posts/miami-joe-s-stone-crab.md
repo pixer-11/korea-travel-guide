@@ -91,7 +91,7 @@ Save room for the Key lime pie: tart, dense, with a graham crust, and consistent
 
 ## When to go
 
-Stone crab is seasonal (the traditional season runs mid-October through mid-May, and that's the only real window when the claws on your plate are truly fresh rather than frozen from storage. Inside that window, note the hours carefully: Joe's is closed Monday and Tuesday entirely. Wednesday and Thursday it only opens for dinner, while Friday through Sunday it adds a lunch seating before reopening for dinner) it's worth confirming the exact times before you go, since they can shift by season.
+Stone crab is seasonal. The traditional season runs mid-October through mid-May, and that's the only real window when the claws on your plate are truly fresh rather than frozen from storage. Inside that window, note the hours carefully: Joe's is closed Monday and Tuesday entirely. Wednesday and Thursday it only opens for dinner, while Friday through Sunday it adds a lunch seating before reopening for dinner. It's worth confirming the exact times before you go, since they can shift by season.
 
 Weekends are busy the entire stretch from noon to close, so there isn't really a quiet pocket to aim for on a Saturday or Sunday. Go in expecting a wait no matter the hour.
 

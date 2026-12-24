@@ -113,7 +113,7 @@ A 4.8 rating across more than 8,000 reviews reflects how consistently visitors r
 
 ## Getting there
 
-The temple sits at 2 Thanon Sanam Chai, in the Phra Nakhon district, on Rattanakosin Island (Bangkok's old royal quarter. The easiest current transit option is the MRT Blue Line to Sanam Chai station, which was built specifically to serve this cluster of sights; take Exit 1 and walk about 10 minutes north along Thanon Sanam Chai. If you're coming by river, take the Chao Phraya Express Boat to Tha Tien pier, then walk two minutes inland) this route also sets up a natural add-on, since a cross-river ferry from Tha Tien lands directly at Wat Arun.
+The temple sits at 2 Thanon Sanam Chai, in the Phra Nakhon district, on Rattanakosin Island, Bangkok's old royal quarter. The easiest current transit option is the MRT Blue Line to Sanam Chai station, which was built specifically to serve this cluster of sights; take Exit 1 and walk about 10 minutes north along Thanon Sanam Chai. If you're coming by river, take the Chao Phraya Express Boat to Tha Tien pier, then walk two minutes inland. This route also sets up a natural add-on, since a cross-river ferry from Tha Tien lands directly at Wat Arun.
 
 Taxis and tuk-tuks can get stuck in the dense one-way streets around the Grand Palace, so transit or the boat is usually faster and cheaper than it looks on a map. The complex is directly adjacent to the Grand Palace and Wat Phra Kaew, about a 10-minute walk north, making it easy to combine both in one morning.
 

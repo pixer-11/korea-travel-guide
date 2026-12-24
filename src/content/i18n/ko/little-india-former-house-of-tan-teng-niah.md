@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: little-india-former-house-of-tan-teng-niah
-srcHash: 'a4f4eb6beb8a'
+srcHash: '158e468f0c74'
 title: '탄텡니아 옛 저택: 리틀 인디아 여행 가이드'
 description: 커바우 로드 37번지에 있는 탄텡니아 옛 저택(Former House of Tan Teng Niah)은 리틀 인디아에 하나 남은 중국식 저택입니다. 1900년에 지은 2층 건물로, 지금은 선명한 파스텔색으로 칠해져 있습니다.
 quickAnswer: 탄텡니아 옛 저택(Former House of Tan Teng Niah)은 커바우 로드(Kerbau Road) 37번지에 있습니다. 1900년에 지은 2층짜리 대저택으로, 리틀 인디아에 하나 남은 중국식 저택이며 지금은 선명한 파스텔색으로 칠해져 있습니다. 박물관이 아니라 개인 소유의 상업용 건물이어서 길에서 무료로 외관만 볼 수 있습니다. 둘러보는 데는 15-20분이면 충분합니다. 커바우 로드를 따라 테카 센터나 세랑군 로드 쪽으로 걸어가는 산책 코스에 넣으면 좋습니다.

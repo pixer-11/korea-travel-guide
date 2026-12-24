@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore-david-byrne-who-is-the-sky-tour
-srcHash: 'f0bf9f73efde'
+srcHash: '8cc85561d660'
 title: 데이비드 번 '후 이즈 더 스카이?' 투어 싱가포르 공연 안내
 description: 데이비드 번의 '후 이즈 더 스카이?(Who Is The Sky?)' 투어 싱가포르 공연은 2026년 8월 7일 일정이었습니다. 무대는 센토사 게이트웨이(Sentosa Gateway)에 있는 더 스타 공연예술센터의 더 스타 시어터였고, 연주자와 가수, 댄서로 꾸려진 13인조 밴드가 함께할 예정이었습니다.
 quickAnswer: 데이비드 번의 '후 이즈 더 스카이?(Who Is The Sky?)' 투어 싱가포르 공연은 2026년 8월 7일 일정이었습니다. 무대는 센토사 게이트웨이(Sentosa Gateway)에 있는 더 스타 공연예술센터(The Star Performing Arts Centre)의 더 스타 시어터(The Star Theatre)였고, 연주자와 가수, 댄서로 꾸려진 13인조 밴드가 함께할 예정이었습니다. 티켓 판매는 공연에 앞서 시작되었습니다. 공연장은 비보시티(VivoCity) 쇼핑몰과 붙어 있어서 주변에서 오후 한나절을 보내기에도 충분합니다.

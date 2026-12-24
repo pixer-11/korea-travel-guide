@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-deutsches-museum
-srcHash: '920220657385'
+srcHash: '22680dffc5d4'
 title: 'Deutsches Museum: guía de viaje de Múnich (4.5★)'
 description: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Con 4.5★ y 44,070 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Abre todos los días de 9am a 5pm. Entre semana conviene llegar de 9am a 11am, y los fines de semana, de 9am a 10am. Evite los sábados y domingos de 11am a 5pm y reserve como mínimo media jornada para la visita.
@@ -80,7 +80,7 @@ Al salir se encontrará junto al río, y merece la pena aprovecharlo. Las orilla
 Muy cerca encontrará:
 
 - **Müller'sches Volksbad:** unos baños públicos modernistas, en la orilla este, nada más cruzar el puente Ludwigsbrücke.
-- **Gasteig:** el centro cultural que se alza en la ladera, por encima de los baños.
+- **Gasteig:** el centro cultural que se alza en la ladera, por encima de los baños, está cerrado por renovación, con la reapertura prevista para 2034. La mayoría de sus conciertos se celebran ahora en el Gasteig HP8, en Sendling.
 - **Viktualienmarkt:** el mercado de alimentación de la ciudad, de regreso hacia el casco antiguo pasada la puerta de Isartor.
 - **Gärtnerplatz:** una plaza circular con su teatro y rodeada de cafeterías, a poca distancia al oeste del puente Corneliusbrücke.
 

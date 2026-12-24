@@ -37,7 +37,7 @@ faq:
     a: Typical Georgian New Year foods include gozinaki (walnuts set in honey), churchkhela (nuts coated in grape juice) and mulled wine sold as glintvein. A chichilaki, the shaved-wood New Year tree, makes a light souvenir.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-06'
 eventVenue: First Republic Square
 eventOrganizer:
@@ -90,7 +90,7 @@ The village works best as one stop in an evening, not the whole evening. Plenty 
 
 - **Dry Bridge market:** Tbilisi's flea market of Soviet badges, old cameras and paintings, a walk east toward the Mtkvari River.
 - **Abanotubani:** the brick-domed sulphur baths in the Old Town. A private room is a popular way to warm up on a cold night.
-- **Narikala Fortress:** reached by cable car from Rike Park. The city lights look their best on a clear winter evening.
+- **Narikala ridge:** reached by cable car from Rike Park. The city lights look their best on a clear winter evening, and a path leads to the Mother of Georgia statue. The fortress is closed for restoration, with no reopening date announced as of December 2026.
 - **Sololaki:** a district of 19th-century houses with carved wooden balconies, just above Freedom Square.
 
 Visitors who stay in Sololaki or the Old Town usually walk up Rustaveli to the square and take the metro or a Bolt back.

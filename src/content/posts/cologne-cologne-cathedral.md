@@ -1,6 +1,6 @@
 ---
 title: 'Cologne Cathedral: Travel Guide (4.7★)'
-description: Cologne Cathedral stands on the Domplatte in Cologne's Altstadt, directly beside Köln Hauptbahnhof, and it's open daily from 6am to 8pm. 4.7★ (5,422 reviews). What visitors say, hours, and tips.
+description: Cologne Cathedral stands on the Domplatte in Cologne's Altstadt, directly beside Köln Hauptbahnhof. Sightseeing needs a ticket and starts at 10am, or at 1:30pm on Sundays and church holidays. 4.7★ (5,422 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Cologne
 category: attraction
@@ -64,39 +64,21 @@ place:
 tags:
   - cologne
   - top attraction
-quickAnswer: >-
-  Cologne Cathedral stands on the Domplatte in Cologne's Altstadt, directly
-  beside Köln Hauptbahnhof, and it's open daily from 6am to 8pm. It's quietest
-  between 7am and 10am, on weekdays and weekends alike. On weekends, try not to
-  arrive between 11am and 7pm, when the nave is at its fullest.
+quickAnswer: Cologne Cathedral stands on the Domplatte in Cologne's Altstadt, directly beside Köln Hauptbahnhof. The doors open daily from 6am to 8pm, but sightseeing runs from 10am to 5:45pm, on Sundays and church holidays from 1:30pm to 4:30pm, and has needed a ticket since 1 July 2026. Services and prayer are free. Be there at 10am on a weekday. On weekends the nave is at its fullest between 11am and 7pm.
 faq:
   - q: When is the quietest time to visit Cologne Cathedral?
-    a: >-
-      Between 7am and 10am, on both weekdays and weekends. On weekends, try not
-      to come between 11am and 7pm. That's when it's busiest.
+    a: At 10am on a weekday, when sightseeing starts. The nave is calmer still between 7am and 10am, but then it's open only for services and prayer. On weekends it's busiest between 11am and 7pm.
   - q: How do I get to Cologne Cathedral?
-    a: >-
-      Take any train to Köln Hauptbahnhof. The cathedral stands on the Domplatte
-      right outside the station's main exit, at the top of a short flight of
-      steps.
+    a: Take any train to Köln Hauptbahnhof. The cathedral stands on the Domplatte right outside the station's main exit, at the top of a short flight of steps.
   - q: What are Cologne Cathedral's opening hours?
-    a: >-
-      The cathedral is open daily from 6am to 8pm. Sightseeing is restricted
-      during Mass. The tower and the Treasury keep their own hours, so check the
-      official cathedral website before you go.
+    a: The cathedral is open daily from 6am to 8pm. Sightseeing is usually possible from 10am to 5:45pm, and on Sundays and church holidays from 1:30pm to 4:30pm, with last entry 15 minutes before the end. The tower and the Treasury keep their own hours, so check the official cathedral website before you go.
   - q: How long should I spend at Cologne Cathedral?
-    a: >-
-      Allow about an hour for the main church. Add time for the 533-step south
-      tower climb, the Treasury, or a guided tour if you want them.
+    a: Allow about an hour for the main church. Add time for the 533-step south tower climb, the Treasury, or a guided tour if you want them.
   - q: What is there to see near Cologne Cathedral?
-    a: >-
-      Museum Ludwig and the Romano-Germanic Museum are right beside it. The
-      Hohenzollern Bridge leads across the Rhine to the Deutz bank, where you
-      get the full view of the cathedral. Traditional Kölsch brewhouses such as
-      Früh am Dom are a short walk away.
+    a: Museum Ludwig is right beside it. The Romano-Germanic Museum's building next door is closed for renovation until 2030, and important finds from its collection are on show in the Belgisches Haus near Neumarkt. The Hohenzollern Bridge leads across the Rhine to the Deutz bank, where you get the full view of the cathedral. Traditional Kölsch brewhouses such as Früh am Dom are a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2026-12-24'
 ---
 
 ## A cathedral at the station door
@@ -132,13 +114,15 @@ From the top you look straight down on the Rhine, the Hohenzollern Bridge and th
 
 This is a working cathedral first. Several Masses are said every day, and during services sightseeing in the nave is restricted, so people who've come to pray get priority. Plan your wander around the service times posted at the entrances and on the official website.
 
-- **When to come:** the doors open at 6am every day and close at 8pm. Between 7am and 10am the nave is calmest, whether it's a Tuesday or a Sunday.
+- **When to come:** the doors open at 6am every day and close at 8pm, but sightseeing only runs from 10am to 5:45pm, and on Sundays and church holidays from 1:30pm to 4:30pm. Arrive at 10am on a weekday, before the crowds build.
 - **What to avoid:** weekends between 11am and 7pm, when tour groups and day-trippers fill the aisles and the Domplatte outside.
 - **How to behave:** speak quietly, men should take off their hats, and don't eat or drink inside. Keep your shoulders reasonably covered.
 - **Bags:** security staff may check bags at the doors, so a small daypack makes getting in quicker.
 - **Guided tours:** official tours run in several languages and cover parts of the building you'd otherwise walk past. Book through the cathedral's website.
 
-Entry to the main church is free. If you light a candle or drop something into a collection box, the money goes towards the constant repairs.
+Since 1 July 2026 you have needed a ticket to look around the main church. Buy it on the cathedral's website or at its ticket office.
+
+You don't need one to attend a service, pray or light a candle; for prayer, use the entrance on the north side, facing the station. If you light a candle or drop something into a collection box, the money goes towards the constant repairs.
 
 ## Across the Rhine for the full facade
 
@@ -155,6 +139,6 @@ The waiters, known as Köbes, keep replacing empty glasses until you put a beer 
 If you'd rather see more art first, two museums sit right beside the cathedral:
 
 - **Museum Ludwig**, for 20th-century art, with a large Pop Art collection.
-- **The Romano-Germanic Museum**, for Roman Cologne. It's built over the Dionysus Mosaic, which was found on the spot.
+- **The Romano-Germanic Museum**, for Roman Cologne. Its building beside the cathedral, over the Dionysus Mosaic, is closed for a renovation due to finish in the third quarter of 2030, so you can't go in to see the mosaic. Important finds are on show in the Belgisches Haus, Cäcilienstraße 46, near Neumarkt, Wednesday to Monday from 10am to 6pm.
 
 From any of these, the walk back to the Hauptbahnhof takes about two minutes. That makes the cathedral an easy stop even on a short layover.

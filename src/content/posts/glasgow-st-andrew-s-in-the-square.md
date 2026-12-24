@@ -43,18 +43,19 @@ tags:
   - "old quarter"
 quickAnswer: "St Andrew's in the Square is a restored 18th-century church a few minutes' walk from Glasgow Cross in the Merchant City. It is now a cultural centre that hosts concerts, ceilidhs and weddings. At the moment it opens 10am–4pm Monday to Friday and is closed at weekends, so plan a weekday daytime look inside and book a ticketed event if you want to hear the hall in use."
 faq:
-  - q: "When can I go inside St Andrew's in the Square?"
-    a: "At the moment it opens 10am–4pm Monday to Friday and is closed on Saturday and Sunday. Concerts and ceilidhs run on their own schedule, and private hires can close the hall, so check the venue's listings before a special trip."
-  - q: "How do I get there by public transport?"
-    a: "Argyle Street station (low level) is about ten minutes' walk away via Argyle Street and the Trongate. St Enoch subway station and High Street station are also within walking distance. The square is just east of the Saltmarket, south of Glasgow Cross."
-  - q: "How long should I spend there?"
-    a: "Allow 20–40 minutes to walk round the square and see the galleried interior and plaster ceiling. An evening event will obviously take longer."
-  - q: "Do I need to know how to dance to go to a ceilidh?"
-    a: "No. A caller explains each dance before the band starts, so first-timers can follow along. Wear flat shoes, because the dances involve a lot of spinning."
-  - q: "What else is nearby?"
-    a: "The Tolbooth Steeple at Glasgow Cross is a few minutes' walk away. Glasgow Green and the People's Palace and Winter Gardens are just to the south, and the Merchant City lies to the west along the Trongate."
+  - q: When can I go inside St Andrew's in the Square?
+    a: At the moment it opens 10am–4pm Monday to Friday and is closed on Saturday and Sunday. Concerts and ceilidhs run on their own schedule, and private hires can close the hall, so check the venue's listings before a special trip.
+  - q: How do I get there by public transport?
+    a: Argyle Street station (low level) is about ten minutes' walk away via Argyle Street and the Trongate. St Enoch subway station and High Street station are also within walking distance. The square is just east of the Saltmarket, south of Glasgow Cross.
+  - q: How long should I spend there?
+    a: Allow 20–40 minutes to walk round the square and see the galleried interior and plaster ceiling. An evening event will obviously take longer.
+  - q: Do I need to know how to dance to go to a ceilidh?
+    a: No. A caller explains each dance before the band starts, so first-timers can follow along. Wear flat shoes, because the dances involve a lot of spinning.
+  - q: What else is nearby?
+    a: The Tolbooth Steeple at Glasgow Cross is a few minutes' walk away. Glasgow Green is just to the south, and the Merchant City lies to the west along the Trongate. The People's Palace museum on the Green is closed, with reopening planned for December 2029.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 A portico of tall Corinthian columns holds up a pediment, and a stone steeple rises above it. Then you notice where you are standing: a quiet square of flats a few streets back from the Saltmarket, nowhere near the grand avenues you'd expect for a church like this. St Andrew's in the Square went up between 1739 and 1756. It is one of the finest Georgian churches in Scotland, and plenty of Glaswegians have never been inside.
@@ -111,7 +112,9 @@ Because the building is under the radar, you'll often have the square nearly to 
 
 St Andrew's is a good anchor for a walk through the oldest part of the city. The Tolbooth Steeple at Glasgow Cross is a few minutes away. It's a 17th-century tower that marks the old heart of the burgh. From there the Trongate leads west into the Merchant City, with its grid of streets named after the same trading families who built this church.
 
-Go south from the square and you reach **Glasgow Green**, the city's oldest park. It is home to the **People's Palace and Winter Gardens**, a museum of everyday Glasgow life with a glasshouse attached. Head east instead and you're close to **the Barras**, the long-running market in the Calton. The Barras is at its liveliest at weekends, when this church is closed, so it works best as a separate trip.
+Go south from the square and you reach **Glasgow Green**, the city's oldest park. The **People's Palace and Winter Gardens** there, a museum of everyday Glasgow life with a glasshouse attached, has been closed for refurbishment since April 2024. Reopening is planned for December 2029.
+
+Head east instead and you're close to **the Barras**, the long-running market in the Calton. The Barras is at its liveliest at weekends, when this church is closed, so it works best as a separate trip.
 
 ## Fitting it into a Glasgow day
 

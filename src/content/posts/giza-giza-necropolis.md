@@ -29,13 +29,13 @@ place:
   lat: 29.977296199999998
   lng: 31.132495499999997
   openingHours:
-    - "Monday: 8:00 AM – 4:00 PM"
-    - "Tuesday: 8:00 AM – 4:00 PM"
-    - "Wednesday: 8:00 AM – 4:00 PM"
-    - "Thursday: 8:00 AM – 4:00 PM"
-    - "Friday: 8:00 AM – 4:00 PM"
-    - "Saturday: 8:00 AM – 4:00 PM"
-    - "Sunday: 8:00 AM – 4:00 PM"
+    - 'Monday: 7:00 AM – 4:00 PM'
+    - 'Tuesday: 7:00 AM – 4:00 PM'
+    - 'Wednesday: 7:00 AM – 4:00 PM'
+    - 'Thursday: 7:00 AM – 4:00 PM'
+    - 'Friday: 7:00 AM – 4:00 PM'
+    - 'Saturday: 7:00 AM – 4:00 PM'
+    - 'Sunday: 7:00 AM – 4:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
@@ -52,23 +52,25 @@ place:
       - 12
       - 13
     venueId: ven_6f4d6430566a57755a7a695251425750316e343573627a4a496843
+  hoursSource: https://egymonuments.com/details/Pyramids
 tags:
   - giza
   - top attraction
-quickAnswer: Giza Necropolis is on the desert plateau above Al Haram, the Giza district at the far end of Pyramids Road, roughly 15–20 km southwest of central Cairo. It currently opens 8am–4pm. It is calmest 8am–9am on weekdays and 8am–10am at weekends. At weekends, try not to arrive between 10am and 2pm, when crowds peak.
+quickAnswer: Giza Necropolis is on the desert plateau above Al Haram, the Giza district at the far end of Pyramids Road, roughly 15–20 km southwest of central Cairo. It opens at 7am every day, with last entry at 4pm. The first hours are the calmest, until about 9am on weekdays and 10am at weekends. At weekends, try not to arrive between 10am and 2pm, when crowds peak. The main entrance is now the visitor centre on the Fayoum Highway, not the old gate by the Mena House.
 faq:
   - q: When is the quietest time to visit Giza Necropolis?
-    a: Crowd forecasts show 8am–9am is quietest on weekdays and 8am–10am at weekends. Try not to arrive between 10am and 2pm at the weekend, when it usually peaks.
+    a: The first hours after the 7am opening. It usually stays calm until about 9am on weekdays and 10am at weekends. Try not to arrive between 10am and 2pm at the weekend, when it usually peaks.
   - q: What are the opening hours?
-    a: At the moment it opens 8am–4pm every day. Hours at Egyptian antiquities sites change with the season, so check the official site for this month's times.
+    a: It opens at 7am every day, and last entry is at 4pm, summer and winter alike. During Ramadan it opens at 8am and last entry is at 3:30pm. Check the official ticket site (egymonuments.com) before you go.
   - q: How long should I spend at the pyramids?
     a: Allow at least half a day. That covers the three pyramids, the Sphinx and the Valley Temple, plus the panoramic viewpoint. Add time if you want to go inside a pyramid or explore the mastaba cemeteries.
   - q: Can I go inside the Great Pyramid?
     a: Yes, with a separate ticket from site entry. Expect a steep, low passage you climb bent over, then the Grand Gallery and the granite King's Chamber. Check at the ticket office which interiors are open.
   - q: How do I get to Giza Necropolis from central Cairo?
-    a: "The simplest way is a taxi or ride-hailing car along Pyramids Road to Al Haram. The metro doesn't reach the site: Line 2 to Giza station still leaves you a car ride from the gates."
+    a: 'The simplest way is a taxi or ride-hailing car to the visitor centre on the Fayoum Highway, the main entrance since April 2025, or to the smaller gate by the Sphinx in Nazlet el-Samman. The metro doesn''t reach the site: Line 2 to Giza station still leaves you a car ride from the gates.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Where the city stops and the plateau starts
 
@@ -106,9 +108,9 @@ The terrace gets crowded quickly, and most people take the same head-on photo. W
 
 ## Beating the 10am wave
 
-Arriving early matters more here than almost anywhere in Cairo. The site currently opens at 8am every day and closes at 4pm. Hours at Egyptian antiquities sites shift through the year, so check the official site for this month's times.
+Arriving early matters more here than almost anywhere in Cairo. The site opens at 7am every day, and last entry is at 4pm, summer and winter alike. During Ramadan it opens at 8am and last entry is at 3:30pm.
 
-Crowd forecasts show the quietest time is 8am–9am on weekdays. At weekends the calm lasts a little longer, from 8am to 10am. Try to avoid arriving between 10am and 2pm at weekends. That is when tour coaches fill the car parks and the Sphinx terrace gets packed.
+On weekdays the site stays quiet until about 9am. At weekends the calm lasts a little longer, until about 10am. Try to avoid arriving between 10am and 2pm at weekends. That is when tour coaches fill the car parks and the Sphinx terrace gets packed.
 
 Early mornings bring other advantages too:
 
@@ -123,17 +125,21 @@ Around the gates and the viewpoints, men offer camel rides, horse-and-cart trips
 - **Agree everything up front.** Settle the full price, the route and how long it lasts before you get on any animal. Then confirm it again.
 - **A firm "la, shukran"** (no, thank you) while you keep walking works better than a debate.
 - **Carry small Egyptian pound notes** for tips (baksheesh) to toilet attendants or anyone who really helps you.
-- **Bring a card as well as cash.** Ticket offices at major Egyptian sites have moved towards card payment.
+- **Bring a Visa or Mastercard.** The ticket windows take cards only, not cash.
 - **Don't climb the pyramids.** It is forbidden and guards enforce it.
 
 Hiring a licensed Egyptologist through a reputable agency or your hotel removes most of the hassle. They can also explain the mastabas that most visitors pass without knowing what they are.
 
-The panoramic viewpoint on the desert ridge southwest of the pyramids is where you can photograph all three in a row. It is a long, exposed walk there, so many people go by car or carriage. Bring water and a hat whichever way you go.
+The panoramic viewpoint on the desert ridge southwest of the pyramids is where you can photograph all three in a row. It is a long, exposed walk there, so take the free electric shuttle, which stops at the viewpoint. Bring water and a hat whichever way you go.
 
 ## Getting to Al Haram
 
 The site is at the western edge of Greater Cairo, at the end of Pyramids Road. The Cairo Metro doesn't reach it. You can ride Line 2 to Giza station, but you will still need a taxi or ride-hail car for the last stretch.
 
-For most visitors, the simplest option is a ride-hailing app from central Cairo or Zamalek. Traffic decides how long it takes, and leaving early enough to arrive right at the 8am opening makes sense. The plateau has more than one entrance, so check which gate your driver is heading to.
+For most visitors, the simplest option is a ride-hailing app from central Cairo or Zamalek. Traffic decides how long it takes, and leaving early enough to arrive right at the 7am opening makes sense.
+
+The main entrance has moved. Since April 2025 it has been the visitor centre on the Fayoum Highway, on the southern side of the plateau, and the old gate beside the Mena House hotel no longer sells tickets. There is also a smaller gate by the Sphinx, in Nazlet el-Samman, with a small ticket office of its own. Tell your driver which of the two you want, because they are a long walk apart.
+
+Private cars and tour buses stay outside the plateau. Free electric shuttles link the visitor centre, the panoramic viewpoint, the pyramids and a stop near the Sphinx. Your ticket is good for a single entry, so you can't step out for lunch and come back in.
 
 In the evenings, there is a long-running sound and light show beside the Sphinx. It has its own schedule and tickets, so check them before you go.

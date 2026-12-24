@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-old-las-vegas-mormon-fort-state-historic-park
-srcHash: '08449be26ac8'
+srcHash: '9af81f17c79f'
 title: 'Old Las Vegas Mormon Fort State Historic Park: guía de viaje'
 description: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. 4,6★ (850 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. Calcula entre 45 minutos y una hora, ve un día de semana por la mañana antes de que apriete el calor del desierto, y combínalo con un paseo por el cercano Springs Preserve o por Fremont Street en el centro. Es un complemento sencillo y de bajo perfil para un viaje a Las Vegas, no un destino para pasar el día entero.'

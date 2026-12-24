@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: jakarta-li-lian
-srcHash: '3c6913eaffd9'
+srcHash: '87f5294c9a72'
 title: '리리안(Li Lian): 자카르타 맛집 가이드'
 description: 리리안(Li Lian)은 파크 하얏트 자카르타(Park Hyatt Jakarta)의 첫 중식 레스토랑으로, 센트럴 자카르타의 탐린(Thamrin)/멘텡(Menteng) 지역에 위치한 호텔 19층에서 스카이라인 전망과 함께 현대적인 중식 요리와 세련된 딤섬을 선보입니다.
 quickAnswer: 리리안(Li Lian)은 파크 하얏트 자카르타(Park Hyatt Jakarta)의 첫 중식 레스토랑으로, 센트럴 자카르타의 탐린(Thamrin)/멘텡(Menteng) 지역에 위치한 호텔 19층에서 스카이라인 전망과 함께 현대적인 중식 요리와 세련된 딤섬을 선보입니다. 최근 문을 연 화제의 신흥 명소이니 미리 예약하고 방문 전 호텔에 직접 현재 운영 시간을 확인하는 것이 좋습니다. 이곳은 즉흥적으로 들르는 국수집이 아니라, 갖춰 입고 테이블을 예약해야 하는 곳입니다.

@@ -91,7 +91,7 @@ Lunch here, roughly 11:30am to 2pm on weekdays, is the peak crush, office worker
 
 ## How to visit like a local
 
-Scope your stall before you queue (walk the full loop once, note the handwritten specials and the length of each line, then commit. Order and pay at the stall itself (most take cash, and a growing number take PayNow or card via QR code, but don't assume every stall does), then grab any open seat in the shared communal seating) table-hunting here is first-come, first-served, not stall-specific.
+Scope your stall before you queue. Walk the full loop once, note the handwritten specials and the length of each line, then commit. Order and pay at the stall itself (most take cash, and a growing number take PayNow or card via QR code, but don't assume every stall does), then grab any open seat in the shared communal seating. Table-hunting here is first-come, first-served, not stall-specific.
 
 Tissue packets or umbrellas left on a table mean it's taken; that's the local method of reserving a seat while you queue elsewhere. Given how popular and well-reviewed this place already is, don't expect a quiet, undiscovered corner. The smarter move is timing your visit around the lunch rush rather than hoping to dodge it by luck. At Satay Street, portions are typically sold by the stick, so ask the price per skewer before ordering a stack, and expect servers to tally your bill by counting the skewers left on your table at the end.
 

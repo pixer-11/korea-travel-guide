@@ -107,7 +107,7 @@ Weekday mornings have the same calm window and tend to be the easiest of all, wi
 
 Skip the urge to eat a sit-down meal at one spot. The pleasure here is stacking small bites from three or four counters as you walk, standing or perching at the shared communal tables near the center of the corridor rather than hunting for a table of your own. Nearly every stall takes card or tap-to-pay now, though a few of the smaller specialty stands still prefer cash, so keep a little on hand.
 
-Tipping follows standard counter-service norms (a dollar or two in the jar, not restaurant-scale percentages. Lines move fast at the taco and lobster counters even when they look long, so don't be scared off by a queue; it's usually a five-minute wait, not fifteen. The mistake most first-timers make is treating this as a quick photo stop on the way to the High Line) budget real time, because the building runs deeper and longer than the entrance suggests, with side alcoves of shops easy to miss if you only walk the main aisle once.
+Tipping follows standard counter-service norms: a dollar or two in the jar, not restaurant-scale percentages. Lines move fast at the taco and lobster counters even when they look long, so don't be scared off by a queue; it's usually a five-minute wait, not fifteen. The mistake most first-timers make is treating this as a quick photo stop on the way to the High Line. Budget real time, because the building runs deeper and longer than the entrance suggests, with side alcoves of shops easy to miss if you only walk the main aisle once.
 
 ## Nearby to pair it with
 

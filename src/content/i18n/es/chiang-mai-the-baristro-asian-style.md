@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-the-baristro-asian-style
-srcHash: '55fd55950068'
+srcHash: '78715cf42df6'
 title: 'The Baristro Asian Style: guía de viaje de Chiang Mai'
 description: En plena zona universitaria de Chiang Mai, sobre Suthep Road, The Baristro Asian Style es un café-restaurante muy fotogénico. Su fama se debe al comedor repleto de plantas que recuerda a una selva, a sus platos de fusión tailandesa y a un café de especialidad con mucho cuerpo.
 quickAnswer: En plena zona universitaria de Chiang Mai, sobre Suthep Road, The Baristro Asian Style es un café-restaurante muy fotogénico. Su fama se debe al comedor repleto de plantas que recuerda a una selva, a sus platos de fusión tailandesa y a un café de especialidad con mucho cuerpo. Los fines de semana se llena, así que conviene ir entre semana por la mañana o a media tarde. La cuenta es de gama media, razonable para el entorno y la calidad de la comida. Encaja muy bien en un recorrido por la zona de Suthep que incluya Wat Umong y la carretera que sube a Doi Suthep.

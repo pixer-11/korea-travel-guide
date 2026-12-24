@@ -93,7 +93,7 @@ Then there's the terrace out back: tables strung with lights, looking straight d
 
 ## What to eat
 
-The menu leans classic Italian-American (house-made pastas and other classic dishes that regulars order on repeat. Portions are generous, the wine list is deep and mostly Italian, and prices sit in the mid-to-upper range for Seattle dining, which tracks with the theater and the view you're paying for as much as the food itself. This isn't a place for a quiet, efficient dinner) it's a place for a long one, with a second glass of wine while the show winds through its set.
+The menu leans classic Italian-American: house-made pastas and other classic dishes that regulars order on repeat. Portions are generous, the wine list is deep and mostly Italian, and prices sit in the mid-to-upper range for Seattle dining, which tracks with the theater and the view you're paying for as much as the food itself. This isn't a place for a quiet, efficient dinner. It's a place for a long one, with a second glass of wine while the show winds through its set.
 
 ## Getting there
 

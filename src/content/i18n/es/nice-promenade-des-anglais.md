@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: nice-promenade-des-anglais
-srcHash: '830fac21977e'
+srcHash: '90a260bfa9d4'
 title: 'Promenade des Anglais: Guía de viaje de Niza'
 description: La Promenade des Anglais es el icónico paseo marítimo de Niza, bordeado de palmeras a lo largo de 7 km, que se extiende desde la zona del aeropuerto hasta el Casco Antiguo (Old Town).
-quickAnswer: La Promenade des Anglais es el icónico paseo marítimo de Niza, bordeado de palmeras a lo largo de 7 km, que se extiende desde la zona del aeropuerto hasta el Casco Antiguo (Old Town). Se disfruta mejor a pie o en bicicleta de alquiler, temprano por la mañana o al atardecer. Es gratuito, está abierto las 24 horas y se llega fácilmente en el tranvía T2 (paradas de Jean Médecin o Masséna) o caminando un poco desde el Casco Antiguo. Calcula entre 1 y 2 horas para recorrer a pie un tramo central con buenas vistas, o medio día si alquilas una bicicleta y recorres todo su trayecto.
+quickAnswer: La Promenade des Anglais es el icónico paseo marítimo de Niza, bordeado de palmeras a lo largo de 7 km, que se extiende desde la zona del aeropuerto hasta el Casco Antiguo (Old Town). Se disfruta mejor a pie o en bicicleta de alquiler, temprano por la mañana o al atardecer. Es gratuito, está abierto las 24 horas y se llega fácilmente en el tranvía T1 (parada de Masséna) o caminando un poco desde el Casco Antiguo. Calcula entre 1 y 2 horas para recorrer a pie un tramo central con buenas vistas, o medio día si alquilas una bicicleta y recorres todo su trayecto.
 faq:
   - q: ¿Cuánto se tarda en recorrer a pie toda la Promenade des Anglais?
     a: Los 7 km completos toman alrededor de 1,5-2 horas caminando a paso constante en un solo sentido; la mayoría de los visitantes prefiere recorrer a pie un tramo central de 2-3 km entre el Casco Antiguo y el Negresco (unos 30-40 minutos) y usar bicicleta o autobús para el resto.
   - q: ¿Es gratis visitar la Promenade des Anglais?
     a: Sí, el paseo en sí es gratuito y está abierto las 24 horas. Solo se paga si alquilas una bicicleta, usas las tumbonas de un club de playa o comes en las cafeterías frente al mar; el acceso a la playa pública a lo largo del paseo también es gratuito.
   - q: ¿Cuál es la parada de transporte público más cercana?
-    a: La parada del tranvía T2 en Masséna se encuentra a unos 5 minutos a pie de la promenade, y esa misma línea conecta directamente con la estación de tren Nice-Ville y con el aeropuerto.
+    a: La parada de Masséna, en la línea T1 del tranvía, está a unos 5 minutos a pie de la promenade, y esa misma línea para en Gare Thiers, cerca de la estación de tren Nice-Ville. Desde el aeropuerto, toma la línea T2 hasta Jean Médecin y camina unos 5 minutos por la avenida hasta la Place Masséna, o haz transbordo a la T1.
   - q: ¿Se puede recorrer la Promenade des Anglais en bicicleta?
-    a: Sí, hay un carril separado para bicicletas y patines que recorre todo su trayecto, y las estaciones de bicicletas compartidas Vélo Bleu están distribuidas a lo largo de la ruta, lo que facilita hacer un trayecto de ida entre el Casco Antiguo y la zona del aeropuerto.
+    a: Sí, hay un carril separado para bicicletas y patines que recorre todo su trayecto, y con las aplicaciones de Lime o Pony se alquilan bicicletas compartidas, lo que facilita hacer un trayecto de ida entre el Casco Antiguo y la zona del aeropuerto.
   - q: ¿Qué se puede combinar con una visita?
     a: Combínala con Vieux Nice (el Casco Antiguo) y el mercado de Cours Saleya en el extremo este, o camina tierra adentro por los jardines de la Promenade du Paillon hacia el Musée Matisse en Cimiez.
 ---
@@ -28,15 +28,21 @@ Con una calificación de 4.7 estrellas y más de 2,500 reseñas, se mantiene con
 
 ## Cómo llegar
 
-El punto de referencia más práctico es la zona de Jardin Albert 1er / Place Masséna, donde el paseo se une al Casco Antiguo, accesible mediante la línea de tranvía T2 de Niza en la parada de Masséna, a cinco minutos a pie tierra adentro. Si llegas en tren, la estación de Nice-Ville queda a unos 20 minutos a pie o a un corto trayecto en tranvía o autobús hasta la costa.
+El punto de referencia más práctico es la zona de Jardin Albert 1er / Place Masséna, donde el paseo se une al Casco Antiguo, accesible mediante la línea de tranvía T1 de Niza en la parada de Masséna, a cinco minutos a pie tierra adentro.
 
-Si vienes desde el aeropuerto Nice Côte d'Azur, el paseo en realidad comienza cerca del extremo este del aeropuerto, así que los viajeros alojados cerca de las terminales pueden acceder directamente a pie; de lo contrario, la línea de tranvía del aeropuerto (T2) va directo a la ciudad y te deja a poca distancia a pie del paseo marítimo. Ir en coche es posible, pero el estacionamiento en la calle a lo largo del paseo es escaso y de pago por horas; los aparcamientos subterráneos del Palais des Congrès Acropolis o de Masséna son opciones más fiables.
+Si llegas en tren, la estación de Nice-Ville queda a unos 20 minutos a pie o a un corto trayecto en tranvía o autobús hasta la costa.
+
+Si vienes desde el aeropuerto Nice Côte d'Azur, el paseo en realidad comienza cerca del extremo este del aeropuerto, así que los viajeros alojados cerca de las terminales pueden acceder directamente a pie; de lo contrario, la línea de tranvía del aeropuerto (T2) va directo a la ciudad y te deja a poca distancia a pie del paseo marítimo.
+
+Ir en coche es posible, pero el estacionamiento en la calle a lo largo del paseo es escaso y de pago por horas; los aparcamientos Acropolis-Jean Bouin y Masséna son opciones más fiables.
 
 ## Qué ver y hacer
 
 Comienza en el extremo este, cerca del Casco Antiguo y la Colline du Château, donde el paseo se encuentra con el Quai des États-Unis; este tramo ofrece la vista clásica hacia los tejados de cúpulas rojas de Vieux Nice y las ruinas del castillo en la colina. Caminando o pedaleando hacia el oeste, pasarás por el Hôtel Negresco con su cúpula rosa de estilo Belle Époque (monumento histórico protegido), el Museo Masséna, instalado en una villa de estilo italiano, y las amplias playas públicas de arena y guijarros que bordean el mar, cada una con clubes de playa de temporada que ofrecen tumbonas y sombrillas mediante una tarifa diaria.
 
-Las famosas sillas azules, colocadas cada pocos metros, son gratuitas y están reservadas precisamente para eso: contemplar el Mediterráneo. Un carril exclusivo para bicicletas y patines recorre todo el paseo, separado de los peatones; Vélo Bleu, el sistema de bicicletas compartidas de Niza, cuenta con estaciones de anclaje a intervalos regulares, lo que facilita hacer un trayecto de ida hacia Cap de Nice o de vuelta al aeropuerto sin tener que regresar caminando.
+Las famosas sillas azules, colocadas cada pocos metros, son gratuitas y están reservadas precisamente para eso: contemplar el Mediterráneo.
+
+Un carril exclusivo para bicicletas y patines recorre todo el paseo, separado de los peatones. Las bicicletas compartidas de Lime y Pony se localizan y desbloquean con sus aplicaciones, lo que facilita hacer un trayecto de ida hacia Cap de Nice o de vuelta al aeropuerto sin tener que regresar caminando.
 
 Los fotógrafos deberían apuntar al extremo del Jardin Albert 1er a la hora dorada, cuando la luz incide a la vez sobre la Baie des Anges y las fachadas de los hoteles.
 

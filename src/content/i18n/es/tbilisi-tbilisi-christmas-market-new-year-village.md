@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-christmas-market-new-year-village
-srcHash: '01ff378eeb41'
+srcHash: 'c19679def923'
 title: 'Mercado navideño de Tiflis / Aldea de Año Nuevo: fechas, entradas y ubicación (Tiflis)'
 description: Las fechas de la edición 2026/27 del Mercado navideño / Aldea de Año Nuevo de Tiflis son del 10 de diciembre de 2026 al 14 de enero de 2027. El recinto es la plaza de la Primera República, en pleno centro de Tiflis, en el extremo superior de la avenida Rustaveli.
 quickAnswer: 'Las fechas de la edición 2026/27 del Mercado navideño / Aldea de Año Nuevo de Tiflis (Tbilisi) son del 10 de diciembre de 2026 al 14 de enero de 2027. El recinto es la plaza de la Primera República, en el centro de la ciudad, en el extremo superior de la avenida Rustaveli. En esas cinco semanas caben tres fechas clave del calendario georgiano: el Año Nuevo del 1 de enero, la Navidad ortodoxa del 7 de enero y el Año Nuevo Viejo del 14 de enero. La parada de metro más cercana es la estación Rustaveli, de la Línea 1.'
@@ -63,7 +63,7 @@ La aldea luce más como una parada dentro de la velada que como plan único, y b
 
 - **Mercado del Puente Seco (Dry Bridge):** el rastro de Tiflis, con insignias soviéticas, cámaras antiguas y cuadros, a un paseo hacia el este, en dirección al río Kurá (Mtkvari).
 - **Abanotubani:** los baños de azufre del casco antiguo, coronados por cúpulas de ladrillo. Reservar una sala privada es una forma muy apreciada de entrar en calor en una noche fría.
-- **Fortaleza de Narikala:** se sube en teleférico desde el parque Rike. Las luces de la ciudad se ven en todo su esplendor en una noche despejada de invierno.
+- **Cresta de Narikala:** se sube en teleférico desde el parque Rike. Las luces de la ciudad se ven en todo su esplendor en una noche despejada de invierno, y un camino lleva hasta la estatua de la Madre de Georgia. La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026.
 - **Sololaki:** barrio de casas decimonónicas con balcones de madera tallada, justo por encima de la plaza de la Libertad.
 
 Quienes se alojan en Sololaki o en el casco antiguo suelen subir a pie por la avenida Rustaveli hasta la plaza y regresar en metro o en Bolt.

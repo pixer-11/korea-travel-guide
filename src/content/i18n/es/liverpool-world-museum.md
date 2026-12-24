@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: liverpool-world-museum
-srcHash: '1755109858a0'
+srcHash: '8b142ecaffd1'
 title: 'World Museum de Liverpool: guía de viaje (4.6★)'
 description: En pleno centro de Liverpool, sobre William Brown Street y a pocos minutos a pie de la estación de Lime Street, el World Museum reúne en cinco plantas historia natural, ciencia y culturas del mundo, además de un planetario. Con una valoración de 4.6★ (16,312 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En pleno centro de Liverpool, sobre William Brown Street y a pocos minutos a pie de la estación de Lime Street, el World Museum ocupa cinco plantas dedicadas a la historia natural, la ciencia y las culturas del mundo, y cuenta además con un planetario. La entrada general es gratuita. Actualmente abre de martes a domingo de 10am–5pm y cierra los lunes. Calcule entre dos y tres horas de visita y consulte en la web oficial tanto el horario del mes como las entradas para el planetario.
@@ -70,7 +70,11 @@ Actualmente el museo abre a las 10am de martes a domingo y cierra los lunes. El 
 
 Después no hace falta ir muy lejos. Justo al lado está la **Walker Art Gallery**, también gratuita, con pintura prerrafaelita y obras de grandes maestros antiguos. Entre ambos edificios se encuentra la **Biblioteca Central**, donde merece la pena asomarse a la sala de lectura Picton, un espacio victoriano circular, rematado por una cúpula y forrado de libros.
 
-Al otro lado de la calle, **St George's Hall** ofrece visitas guiadas a su gran salón y a sus antiguos tribunales. Detrás se extienden los jardines de **St John's Gardens**, ideales para sentarse en un banco junto al césped. El paseo marítimo del **Royal Albert Dock**, donde se encuentran el Merseyside Maritime Museum y la Tate Liverpool, queda a unos 20 minutos a pie cuesta abajo o a un breve trayecto en autobús.
+Al otro lado de la calle, **St George's Hall** ofrece visitas guiadas a su gran salón y a sus antiguos tribunales. Detrás se extienden los jardines de **St John's Gardens**, ideales para sentarse en un banco junto al césped.
+
+El paseo marítimo del **Royal Albert Dock** queda a unos 20 minutos a pie cuesta abajo o a un breve trayecto en autobús. Vaya por sus almacenes de ladrillo y por el Museo de Liverpool (Museum of Liverpool), gratuito, en el cercano Pier Head.
+
+En la dársena, la Tate Liverpool y el Merseyside Maritime Museum están cerrados por renovación, con la reapertura prevista para otoño de 2027 y para 2029, respectivamente.
 
 Una propuesta sensata para todo el día: el museo por la mañana, el almuerzo por la zona de Lime Street y la Walker por la tarde. Así verá dos grandes colecciones, ambas gratuitas, sin cruzar más de una vez ninguna avenida principal.
 

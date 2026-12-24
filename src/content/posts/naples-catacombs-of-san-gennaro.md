@@ -94,6 +94,6 @@ Mornings on weekdays tend to be calmer before tour groups arriving from cruise e
 
 ## How to visit like a local
 
-Book your tour slot online in advance rather than turning up hoping to join the next group (tours have capacity limits and sell out on weekends and holidays. Tickets are typically paid by card at the entrance or already settled at online booking; carrying a bit of cash is still sensible in Naples generally, though not essential here. Dress modestly, as this remains consecrated ground and the tomb of a saint) shoulders and knees covered is the safe default.
+Book your tour slot online in advance rather than turning up hoping to join the next group. Tours have capacity limits and sell out on weekends and holidays. Tickets are typically paid by card at the entrance or already settled at online booking; carrying a bit of cash is still sensible in Naples generally, though not essential here. Dress modestly, as this remains consecrated ground and the tomb of a saint. Shoulders and knees covered is the safe default.
 
 Wear shoes with grip, since some stone floors and steps are uneven and worn smooth by centuries of feet. The most common visitor mistake is treating this as a quick add-on and rushing the walk up from Capodimonte metro stops in the heat, instead, combine it deliberately with the Capodimonte Museum and its royal park for a full, unhurried half-day on the hill, and confirm current tour times and prices on the official site before you go, since schedules are adjusted seasonally.

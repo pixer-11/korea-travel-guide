@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-founding-farmers-dc
-srcHash: 'b97cd45fa5dd'
+srcHash: 'cc0f8ebaa79d'
 title: 'Founding Farmers DC: dónde comer en Washington DC'
 description: 'Founding Farmers DC, en 1924 Pennsylvania Ave NW cerca de Foggy Bottom/George Washington University, es un local americano de la granja a la mesa conocido por sus bizcochos de buttermilk, el chicken and waffles y su brunch de todo el día — cuenta con esperar, ya que es uno de los restaurantes con más reseñas de la ciudad (más de 23,000 reseñas, 4.5 estrellas).'
 quickAnswer: Founding Farmers DC, en 1924 Pennsylvania Ave NW cerca de Foggy Bottom/George Washington University, es un local americano de la granja a la mesa conocido por sus bizcochos de buttermilk, el chicken and waffles y su brunch de todo el día — cuenta con esperar, ya que es uno de los restaurantes con más reseñas de la ciudad (más de 23,000 reseñas, 4.5 estrellas). Ve entre semana antes del mediodía o después de las 2pm para evitar lo peor de las multitudes, y reserva con anticipación para el brunch de fin de semana.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto cuesta?
     a: Es de precio medio para DC. Los platos principales tienen un precio moderado más que económico, y un brunch o cena completos con una bebida suelen caer en el rango de precio medio, más que en el económico o el de lujo.
   - q: ¿Qué hay cerca si tengo que esperar mesa?
-    a: La terraza junto al río del Kennedy Center y el complejo Watergate están ambos a poca distancia caminando, lo que permite dar un paseo tranquilo mientras esperas el mensaje de que tu mesa está lista.
+    a: La Casa Blanca queda a unos diez minutos a pie hacia el este por Pennsylvania Avenue, y el complejo Watergate, en dirección contraria, junto al Potomac; cualquiera de los dos permite dar un paseo tranquilo mientras esperas el mensaje de que tu mesa está lista. El Kennedy Center, al lado del Watergate, está cerrado desde septiembre de 2026 por una reforma prevista de dos años, así que no cuentes con su terraza junto al río.
 ---
 
 Lo hueles antes de ver el menú: mantequilla tibia, café tostándose, algo dulce y con aroma a levadura que se escapa de la cocina abierta. Founding Farmers está en la base de una torre de oficinas en Pennsylvania Avenue NW, a pocas cuadras del World Bank y de George Washington University, y el contraste es parte del encanto — afuera, el DC de vidrio y acero; adentro, madera reciclada de granero, herramientas agrícolas vintage sin combinar y vigas de madera rústica.
@@ -26,7 +26,7 @@ El comedor es grande, ruidoso y en constante movimiento, con meseros que serpent
 
 Este no es un hallazgo tranquilo y secreto. Es uno de los restaurantes con más reseñas de Washington, con más de 23,000 reseñas y un promedio de 4.5 estrellas, y se gana ese volumen siendo constantemente bueno más que llamativo. El concepto, respaldado por una cooperativa de granjeros familiares estadounidenses, se inclina hacia una identidad de la granja a la mesa sin pretensiones: la comida es cocina americana reconfortante — bizcochos, mac and cheese, pot roast, cócteles de brunch fuertes — hecha con ingredientes mejores que el promedio y una consistencia genuina.
 
-Es una opción sólida de precio medio, ni barata ni de lujo, y funciona igual de bien para un desayuno de negocios, un brunch de fin de semana en grupo o una cena tardía después del Kennedy Center.
+Es una opción sólida de precio medio, ni barata ni de lujo, y funciona igual de bien para un desayuno de negocios, un brunch de fin de semana en grupo o una cena tardía después de un día en el National Mall.
 
 ## Cómo llegar
 
@@ -48,7 +48,7 @@ Dada su ubicación cerca de GWU y de varios edificios de oficinas importantes, e
 
 ## Cómo visitarlo como un local
 
-Reserva con anticipación para el brunch, especialmente de viernes a domingo. El restaurante acepta reservas y las mesas sin reserva llenan la lista de espera rápido dado lo conocido que es. Si no consigues un horario, anota tu nombre y da un paseo por el cercano complejo Watergate o por la terraza junto al río del Kennedy Center mientras esperas; te avisarán por mensaje de texto cuando tu mesa esté lista.
+Reserva con anticipación para el brunch, especialmente de viernes a domingo. El restaurante acepta reservas y las mesas sin reserva llenan la lista de espera rápido dado lo conocido que es. Si no consigues un horario, anota tu nombre y acércate a la Casa Blanca o al complejo Watergate mientras esperas; te avisarán por mensaje de texto cuando tu mesa esté lista.
 
 Pide la canasta de pan de inmediato, antes de que llegue tu plato principal, ya que se hornea al momento y es mejor caliente. El pago sigue el estilo estándar de los restaurantes estadounidenses. Se aceptan tarjetas y pagos móviles, la propina es del 18-20% sobre el total antes de impuestos, y la cuenta llega como un solo recibo a menos que pidas que la dividan.
 

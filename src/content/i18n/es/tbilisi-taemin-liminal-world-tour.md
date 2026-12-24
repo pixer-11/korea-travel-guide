@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-taemin-liminal-world-tour
-srcHash: 'e7eb813c8a0f'
+srcHash: '0d0b971b17d8'
 title: 'Taemin LiMiNal World Tour: fechas, entradas y recinto (Tiflis)'
 description: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis, el pabellón cubierto de la época soviética.
 quickAnswer: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis (Tbilisi Sports Palace), el pabellón cubierto que la ciudad heredó de la época soviética. Las entradas, el plano de asientos y el horario de apertura de puertas figuran en los canales oficiales del organizador de la gira y en el vendedor autorizado. Esta guía no incluye precios ni horarios de actuación.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué conviene llevar a un concierto de Taemin?
     a: Los seguidores suelen llevar el bastón luminoso oficial de SHINee, una prenda de abrigo para la cola de diciembre en el exterior y un móvil con los cánticos ya preparados. En Tiflis se acepta el pago con tarjeta en casi todas partes.
   - q: ¿Qué se puede hacer cerca del concierto en Tiflis?
-    a: Muchos seguidores que vienen de fuera se quedan unos días más para recorrer el casco antiguo, subir en teleférico hasta la fortaleza de Narikala, visitar los baños sulfurosos de Abanotubani y pasar las noches en Fabrika.
+    a: Muchos seguidores que vienen de fuera se quedan unos días más para recorrer el casco antiguo, subir en teleférico hasta la cresta de Narikala, visitar los baños sulfurosos de Abanotubani y pasar las noches en Fabrika. La fortaleza de Narikala está cerrada por restauración.
 ---
 
 ## Una noche de diciembre en el Palacio de los Deportes
@@ -60,7 +60,9 @@ En Tiflis el pago con tarjeta está muy extendido, y la moneda local es el lari 
 
 ## Un fin de semana en Tiflis
 
-Muchos seguidores que vuelan hasta aquí por un solo concierto se quedan varios días, y la ciudad lo merece. El casco antiguo es pequeño y se recorre bien a pie. Desde allí, un teleférico sube hasta la fortaleza de Narikala, que domina el río y los tejados.
+Muchos seguidores que vuelan hasta aquí por un solo concierto se quedan varios días, y la ciudad lo merece. El casco antiguo es pequeño y se recorre bien a pie.
+
+Desde el parque Rike, justo al otro lado del río, un teleférico sube hasta la cresta de Narikala, que domina el río y los tejados. La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026.
 
 A los pies de la fortaleza, los baños sulfurosos de Abanotubani, con sus cúpulas de ladrillo, son una buena manera de entrar en calor en un día de diciembre. En la avenida Rustaveli se encuentran la Ópera y el Museo Nacional. Por las noches, muchos visitantes jóvenes se reúnen en Fabrika, una antigua fábrica textil soviética reconvertida en albergue, con un patio lleno de bares.
 

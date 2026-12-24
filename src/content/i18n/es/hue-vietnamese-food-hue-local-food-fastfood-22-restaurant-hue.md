@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hue-vietnamese-food-hue-local-food-fastfood-22-restaurant-hue
-srcHash: '0c0ecc87147e'
+srcHash: '071b78290259'
 title: 'Comida Vietnamita - Restaurante Hue Local Food & FastFood 22 (Huế): Dónde comer'
 description: Dirígete al número 22 de la calle Trần Huy Liệu, en el barrio de Phú Xuân, a pocos minutos a pie de la Ciudadela de Huế, para probar comida vietnamita y local de estilo Huế, barata y de gran volumen (calificación de 4.9 sobre más de 2,000 reseñas).
 quickAnswer: Dirígete al número 22 de la calle Trần Huy Liệu, en el barrio de Phú Xuân, a pocos minutos a pie de la Ciudadela de Huế, para probar comida vietnamita y local de estilo Huế, barata y de gran volumen (calificación de 4.9 sobre más de 2,000 reseñas). Es un lugar económico ideal para disfrutar de una comida completa con especialidades de Huế como el bún bò Huế, el bánh khoái o el com hen; conviene ir a la hora del almuerzo o a primera hora de la noche, cuando la alta rotación mantiene todo fresco.

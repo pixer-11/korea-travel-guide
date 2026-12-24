@@ -108,7 +108,7 @@ faq:
       weekend crowds, which last until 11pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-24'
 ---
 
 ## Granite, limestone and a roundabout
@@ -159,6 +159,6 @@ You won't need cash or a booking, because there is no entry point and nothing to
 
 ## Where to walk next
 
-The gate works best as a hinge between neighbourhoods. Across the square, the **Puerta de la Independencia** leads into **Parque del Buen Retiro**. Head for the boating lake at the Estanque Grande and the Crystal Palace beyond it.
+The gate works best as a hinge between neighbourhoods. Across the square, the **Puerta de la Independencia** leads into **Parque del Buen Retiro**. Head for the boating lake at the Estanque Grande, then for the free exhibitions in the Palacio de Velázquez. The Crystal Palace near it is closed for restoration, with the works due to end in 2027.
 
 Downhill to the west, the **Plaza de Cibeles** and its fountain sit in front of the Palacio de Cibeles, Madrid's city hall. Beyond that, the Paseo del Prado runs past the Prado museum. To the north, **Calle de Serrano** begins at the plaza and leads into the shopping streets of the Salamanca district.

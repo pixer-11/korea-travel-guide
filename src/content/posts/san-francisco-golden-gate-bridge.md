@@ -81,7 +81,7 @@ The Golden Gate Bridge Welcome Center itself has exhibits on the bridge's constr
 
 ## When to go
 
-Fog is the defining variable here (the bridge is famous for disappearing into it, especially in summer afternoons when marine fog rolls through the Golden Gate strait. For the clearest views, aim for early morning (before 10am) or the hour before sunset, and consider September and October, when San Francisco often sees its warmest, clearest weather of the year. Regardless of season, dress in layers and expect wind on the bridge deck) it's consistently colder and breezier out there than in the city just a mile away.
+Fog is the defining variable here. The bridge is famous for disappearing into it, especially in summer afternoons when marine fog rolls through the Golden Gate strait. For the clearest views, aim for early morning (before 10am) or the hour before sunset, and consider September and October, when San Francisco often sees its warmest, clearest weather of the year. Regardless of season, dress in layers and expect wind on the bridge deck. It's consistently colder and breezier out there than in the city just a mile away.
 
 ## Nearby & tips
 

@@ -90,7 +90,7 @@ updatedDate: '2026-12-06'
 
 ## Why go
 
-Ho Chi Minh City's coffee scene has two tracks: the ubiquitous roadside cà phê sữa đá stalls, and a newer wave of specialty roasters treating Vietnamese beans the way Ethiopia or Colombia treats theirs (with single-origin sourcing, manual brew methods, and tasting notes on the menu. Tonkin Specialty Coffee sits firmly in the second camp. With a 4.8 rating across more than 4,500 reviews, it's one of the most consistently praised specialty spots in District 1, and it's built its reputation on doing one thing) Vietnamese-grown specialty coffee, carefully rather than chasing a sprawling menu.
+Ho Chi Minh City's coffee scene has two tracks: the ubiquitous roadside cà phê sữa đá stalls, and a newer wave of specialty roasters treating Vietnamese beans the way Ethiopia or Colombia treats theirs, with single-origin sourcing, manual brew methods, and tasting notes on the menu. Tonkin Specialty Coffee sits firmly in the second camp. With a 4.8 rating across more than 4,500 reviews, it's one of the most consistently praised specialty spots in District 1, and it's built its reputation on doing one thing carefully (Vietnamese-grown specialty coffee) rather than chasing a sprawling menu.
 
 The name nods to Tonkin, the old term for northern Vietnam, but the beans on offer typically span the country's coffee highlands, including Arabica and fine Robusta from regions like Da Lat and Cau Dat. That's the real draw: tasting Vietnamese coffee as a specialty product, brewed via pour-over, AeroPress, or cold drip, alongside the classic phin filter.
 

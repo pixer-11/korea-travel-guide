@@ -77,7 +77,7 @@ If you're coming from Yongkang Street's food stalls or the Shida night market ar
 
 ## What to see and eat
 
-The draw here is the format as much as any single item: all-day brunch plates, good espresso-based drinks, and a menu that leans into hearty, photogenic comfort food (think thick toast, egg dishes, and pasta alongside the coffee list. Portions are generous enough that a single dish plus a drink is a real meal, not a snack. The second-floor seating is the real reason people come back) light pours in through the windows in the late morning, plants are stacked on shelves and windowsills, and the mix of wooden tables and soft seating gives it the feel of someone's well-curated living room rather than a formula cafe.
+The draw here is the format as much as any single item: all-day brunch plates, good espresso-based drinks, and a menu that leans into hearty, photogenic comfort food: think thick toast, egg dishes, and pasta alongside the coffee list. Portions are generous enough that a single dish plus a drink is a real meal, not a snack. The second-floor seating is the real reason people come back. Light pours in through the windows in the late morning, plants are stacked on shelves and windowsills, and the mix of wooden tables and soft seating gives it the feel of someone's well-curated living room rather than a formula cafe.
 
 It's a place built for sitting with a laptop or a book for an hour, not for a rushed coffee to go.
 
@@ -91,7 +91,7 @@ Because it's a walk-up second-floor space rather than a huge venue, seating fill
 
 Treat it as a sit-down stop, not a grab-and-go, the narrow stairwell entrance and small footprint mean this isn't a place to squeeze in five minutes before a train. Go on a weekday between opening and late morning if you want a window seat without waiting; if weekend is your only option, arrive right at opening rather than rolling in at brunch peak.
 
-Payment is straightforward (cards are widely accepted across Taipei cafes now, though carrying some cash (NT$) is still a sensible habit generally, since not every small business processes foreign cards smoothly. Tipping isn't expected in Taiwan, cafes included, so don't feel obligated to add anything beyond the bill. The most common misstep visitors make is judging the place by its street-level entrance and walking on) look for the stairwell and the small sign rather than expecting a storefront window.
+Payment is straightforward. Cards are widely accepted across Taipei cafes now, though carrying some cash (NT$) is still a sensible habit generally, since not every small business processes foreign cards smoothly. Tipping isn't expected in Taiwan, cafes included, so don't feel obligated to add anything beyond the bill. The most common misstep visitors make is judging the place by its street-level entrance and walking on. Look for the stairwell and the small sign rather than expecting a storefront window.
 
 Since it's genuinely well-known rather than an undiscovered spot, don't expect to have the room to yourself, but a quiet weekday morning here still feels unhurried, plant-filled, and worth the climb up the stairs.
 

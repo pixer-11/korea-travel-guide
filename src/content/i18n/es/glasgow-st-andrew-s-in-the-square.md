@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-st-andrew-s-in-the-square
-srcHash: '2b0722f36e9e'
+srcHash: '4a732b63e7ea'
 title: 'St Andrew''s in the Square: guía de viaje de Glasgow (4.6★)'
 description: 'A pocos minutos a pie de Glasgow Cross, en la Merchant City, se alza St Andrew''s in the Square, una iglesia restaurada del siglo XVIII. 4.6★ (266 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos minutos a pie de Glasgow Cross, en plena Merchant City, se encuentra St Andrew's in the Square, una iglesia del siglo XVIII ya restaurada. Hoy funciona como centro cultural y acoge conciertos, ceilidhs y bodas. Actualmente abre de lunes a viernes de 10am–4pm y cierra los fines de semana. Lo más sensato, por tanto, es visitar el interior un día laborable durante el día y, si quiere oír la sala en acción, reservar entrada para alguno de sus eventos.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hace falta saber bailar para ir a un ceilidh?
     a: No. Antes de que la banda empiece a tocar, un animador explica cada baile, así que quienes asisten por primera vez pueden seguirlo sin problema. Lleve calzado plano, porque los bailes incluyen muchos giros.
   - q: ¿Qué más hay cerca?
-    a: La torre del Tolbooth, en Glasgow Cross, está a pocos minutos a pie. Justo al sur se encuentran Glasgow Green y el People's Palace and Winter Gardens, y hacia el oeste, siguiendo el Trongate, se extiende la Merchant City.
+    a: La torre del Tolbooth, en Glasgow Cross, está a pocos minutos a pie. Justo al sur se encuentra Glasgow Green, y hacia el oeste, siguiendo el Trongate, se extiende la Merchant City. El museo People's Palace, en Glasgow Green, está cerrado, con la reapertura prevista para diciembre de 2029.
 ---
 
 Sobre un pórtico de altas columnas corintias descansa un frontón, y por encima de él se eleva un campanario de piedra. Solo después repara uno en el lugar donde se encuentra: una plaza tranquila rodeada de viviendas, a unas pocas calles del Saltmarket y muy lejos de las grandes avenidas que cabría esperar para una iglesia de este porte. St Andrew's in the Square se construyó entre 1739 y 1756.
@@ -74,7 +74,9 @@ Como el edificio pasa bastante desapercibido, no es raro tener la plaza casi par
 
 St Andrew's es un excelente punto de partida para recorrer la parte más antigua de la ciudad. A pocos minutos se halla la torre del Tolbooth, en Glasgow Cross, una construcción del siglo XVII que señala el antiguo corazón del burgo. Desde allí, el Trongate conduce hacia el oeste hasta la Merchant City, cuya retícula de calles lleva los nombres de las mismas familias de comerciantes que levantaron esta iglesia.
 
-Al sur de la plaza se extiende **Glasgow Green**, el parque más antiguo de la ciudad. En él se encuentran el **People's Palace and Winter Gardens**, un museo dedicado a la vida cotidiana de Glasgow que cuenta con un invernadero anexo. Si se dirige en cambio hacia el este, llegará enseguida a **the Barras**, el veterano mercado del barrio de Calton. Como su momento de mayor animación son los fines de semana, cuando la iglesia está cerrada, conviene dedicarle una salida aparte.
+Al sur de la plaza se extiende **Glasgow Green**, el parque más antiguo de la ciudad. El **People's Palace and Winter Gardens**, el museo del parque dedicado a la vida cotidiana de Glasgow, con un invernadero anexo, está cerrado por reforma desde abril de 2024. Su reapertura está prevista para diciembre de 2029.
+
+Si se dirige en cambio hacia el este, llegará enseguida a **the Barras**, el veterano mercado del barrio de Calton. Como su momento de mayor animación son los fines de semana, cuando la iglesia está cerrada, conviene dedicarle una salida aparte.
 
 ## Cómo encajarla en un día por Glasgow
 

@@ -84,13 +84,13 @@ updatedDate: '2026-12-05'
 
 ## Why go
 
-The pagoda you photograph from the West Lake shoreline isn't the original (it's a 2002 rebuild standing over the excavated bones of the real thing, and that layering of legend, ruin, and reconstruction is exactly what makes a visit worthwhile. The first Leifeng Pagoda went up in 975 AD, commissioned by a local king to mark the birth of his son, and stood for nearly a thousand years before collapsing in 1924) partly because superstitious locals kept chipping bricks from its base, believing pagoda dust warded off illness.
+The pagoda you photograph from the West Lake shoreline isn't the original. It's a 2002 rebuild standing over the excavated bones of the real thing, and that layering of legend, ruin, and reconstruction is exactly what makes a visit worthwhile. The first Leifeng Pagoda went up in 975 AD, commissioned by a local king to mark the birth of his son, and stood for nearly a thousand years before collapsing in 1924, partly because superstitious locals kept chipping bricks from its base, believing pagoda dust warded off illness.
 
 That collapse became folded into the legend of the White Snake, one of China's great folk tales, in which the pagoda traps a shape-shifting snake spirit beneath it forever. Today's structure, clad in copper and glass, was built directly over the excavated foundation, so your visit moves through actual archaeology before it moves through architecture.
 
 ## What to see
 
-You enter at ground level into a dim, climate-controlled chamber built around the crumbled brick core of the 10th-century tower (worn, uneven, roped off but lit well enough to make out individual bricks laid a millennium ago. Glass panels let you look straight down into the foundation pit. From there, escalators carry you up through the new structure's eight modern floors (the copper exterior mimics the original five-story silhouette but the interior is subdivided further), each level lined with carved reliefs and painted panels retelling the White Snake legend in sequence) worth slowing down for even if you can't read the captions.
+You enter at ground level into a dim, climate-controlled chamber built around the crumbled brick core of the 10th-century tower: worn, uneven, roped off but lit well enough to make out individual bricks laid a millennium ago. Glass panels let you look straight down into the foundation pit. From there, escalators carry you up through the new structure's eight modern floors (the copper exterior mimics the original five-story silhouette but the interior is subdivided further), each level lined with carved reliefs and painted panels retelling the White Snake legend in sequence, worth slowing down for even if you can't read the captions.
 
 The payoff is the top-floor viewing deck, where the railings frame a wide, uninterrupted view over West Lake, the humped shape of Su Causeway cutting across the water, and on clear days, the hills of Hangzhou rolling out behind you.
 

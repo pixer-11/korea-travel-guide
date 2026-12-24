@@ -100,7 +100,7 @@ Sunset is genuinely worth timing for: the light rakes low across the rooftops an
 
 ## How to visit like a local
 
-Skip the surface crossing entirely (always use the underpass from Charles de Gaulle–Étoile station, both for safety and because it's simply the route everyone uses. Book timed-entry tickets online in advance where possible; it doesn't eliminate the line but it moves you past the ticket window faster. Given this is one of the most visited monuments in the city, don't expect a quiet, undiscovered corner of Paris) the crowd is the reality, so work with the quieter hours instead of against them: aim for opening time or the last hour or two before closing.
+Skip the surface crossing entirely. Always use the underpass from Charles de Gaulle–Étoile station, both for safety and because it's simply the route everyone uses. Book timed-entry tickets online in advance where possible; it doesn't eliminate the line but it moves you past the ticket window faster. Given this is one of the most visited monuments in the city, don't expect a quiet, undiscovered corner of Paris. The crowd is the reality, so work with the quieter hours instead of against them: aim for opening time or the last hour or two before closing.
 
 Payment at the ticket counter is by card as much as cash these days, though carrying some cash is never a bad habit in France. The mistake most first-timers make is treating this as a five-minute photo stop from street level and skipping the climb. The ground-level arch is impressive, but the view from the roof is the actual point of coming.
 

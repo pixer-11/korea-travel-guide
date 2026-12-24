@@ -57,7 +57,7 @@ If you're after the record-listening side of the concept, evening is the obvious
 
 ## How to visit like a local
 
-Treat it as a walk-in during the day (a solo espresso or gelato run doesn't need planning. For an evening visit, especially on a weekend, it's worth calling ahead or checking if the venue takes reservations, since new listening bars in Manila tend to fill up fast once word spreads on social media. Order at the counter the way you would at any Makati café) cash and cards are both standard across Salcedo Village, though it's worth having a card ready as most newer concept spots here lean cashless.
+Treat it as a walk-in during the day. A solo espresso or gelato run doesn't need planning. For an evening visit, especially on a weekend, it's worth calling ahead or checking if the venue takes reservations, since new listening bars in Manila tend to fill up fast once word spreads on social media. Order at the counter the way you would at any Makati café. Cash and cards are both standard across Salcedo Village, though it's worth having a card ready as most newer concept spots here lean cashless.
 
 Dress is casual-smart rather than club wear; this is a sit-and-listen bar, not a dance floor, so the etiquette is closer to a jazz café. Keep conversation at a level that doesn't compete with the speakers. The mistake newcomers make is showing up expecting a full club sound system or loud DJ set: the whole point of the Sabi Sounds format is records played at a level meant for talking, not shouting.
 

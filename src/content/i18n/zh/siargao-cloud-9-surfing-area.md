@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: siargao-cloud-9-surfing-area
-srcHash: 'e4df90f05add'
+srcHash: '7b544e1d9270'
 title: Cloud 9冲浪区：锡亚高（Siargao）旅行指南
 description: Cloud 9是锡亚高最具代表性的礁石浪点，就在小卢纳（General Luna）城外不远，以空心筒浪和伸入太平洋的标志性木栈道闻名。
 quickAnswer: Cloud 9是锡亚高最具代表性的礁石浪点，就在小卢纳（General Luna）城外不远，以空心筒浪和伸入太平洋的标志性木栈道闻名。不冲浪的游客也会来这里，登上观景塔看日出日落；而不论水平高低的冲浪者，都可以直接在海滩上租板或预约教练。这里人气很高、常常拥挤，最好赶在清晨（8点前）或傍晚时分前往，才能看到它最美的一面。

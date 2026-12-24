@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-09'
+updatedDate: '2026-12-24'
 ---
 
 Singapore Art Week has no front gate. It runs on a museum lawn, a gallery block on a former barracks hill and an expo hall under a hotel. For eleven days the city's visual arts calendar becomes one long programme. The 15th edition runs from **January 21 to 31, 2027**. It brings together more than 100 exhibitions, installations and art fairs, with Southeast Asian art at the centre.
@@ -117,4 +118,4 @@ Hawker stalls usually take cash and an increasing number of local QR payments. A
 
 Few visitors catch everything, and the programme isn't designed for that. A common shape for a three-day visit is one day each for Marina Bay and the fairs, the Civic District with Bras Basah, and Gillman Barracks.
 
-The festival also overlaps with Singapore's regular museum calendar. National Gallery Singapore's permanent galleries of Southeast Asian art give useful background before or after the fair booths. Visitors staying longer often spread their days out, taking a cluster each morning and leaving afternoons free for the heat and the rain.
+The festival also overlaps with Singapore's regular museum calendar. National Gallery Singapore's Southeast Asia Gallery is closed for renovation until late 2027, but its Level 4 exhibition Let's Imagine the World Together: Art in Southeast Asia gives useful background before or after the fair booths. Visitors staying longer often spread their days out, taking a cluster each morning and leaving afternoons free for the heat and the rain.

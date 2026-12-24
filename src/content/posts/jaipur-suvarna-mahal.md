@@ -60,7 +60,7 @@ The ceilings are high and gilded, the chairs are upholstered like a durbar hall,
 
 ## Why go
 
-This isn't just another North Indian restaurant with good reviews (and it has plenty (a 4.7 rating across more than 3,600 reviews). The point of Suvarna Mahal is the setting as much as the food: crystal chandeliers, gold leaf detailing, portraits of Jaipur's rulers, and table settings that make you sit up straighter. The menu leans into "royal cuisine") dishes with roots in the kitchens of Rajasthani and Mughal courts, richer and more layered than typical roadside thalis.
+This isn't just another North Indian restaurant with good reviews, though it has plenty of those (a 4.7 rating across more than 3,600 reviews). The point of Suvarna Mahal is the setting as much as the food: crystal chandeliers, gold leaf detailing, portraits of Jaipur's rulers, and table settings that make you sit up straighter. The menu leans into "royal cuisine," dishes with roots in the kitchens of Rajasthani and Mughal courts, richer and more layered than typical roadside thalis.
 
 If you want one dinner in Jaipur that feels like stepping into the city's princely past rather than just reading about it, this is it.
 

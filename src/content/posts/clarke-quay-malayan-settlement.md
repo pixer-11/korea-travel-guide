@@ -105,7 +105,7 @@ Weeknight dinners, especially Tuesday through Thursday, tend to be calmer than t
 
 Book ahead for weekend dinners, a restaurant with this review volume in a high-footfall precinct like Clarke Quay fills its evening slots fast, and walk-ins on Friday or Saturday night should expect a wait. If you'd rather skip the queue, an early weekday dinner is the move: arrive before 7pm and you'll likely be seated immediately. Payment is by card or mobile pay as with almost all Singapore restaurants of this caliber; tipping isn't customary since a service charge is typically added to the bill, so there's no need to tip extra on top.
 
-Dress is smart-casual (Clarke Quay's club-district reputation doesn't extend to this restaurant's dining room. The mistake most first-time visitors make is treating it like a quick pre-clubbing bite; the fusion dishes reward a slower, full-course visit, and rushing through means missing the more considered dessert and sauce work that reviewers consistently single out. Because it sits a block back from the river-facing strip, it's easy to walk past) worth deliberately seeking out Block B rather than assuming it's on the main promenade row.
+Dress is smart-casual. Clarke Quay's club-district reputation doesn't extend to this restaurant's dining room. The mistake most first-time visitors make is treating it like a quick pre-clubbing bite; the fusion dishes reward a slower, full-course visit, and rushing through means missing the more considered dessert and sauce work that reviewers consistently single out. Because it sits a block back from the river-facing strip, it's easy to walk past, so look for Block B deliberately rather than assuming it's on the main promenade row.
 
 ## Nearby to pair with your visit
 

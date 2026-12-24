@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: giza-giza-necropolis
-srcHash: '3972fd77c474'
+srcHash: 'a5fbeef6dba9'
 title: 'Necrópolis de Guiza: guía de viaje (4.6★)'
 description: La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Con 4.6★ (112,984 reseñas), recogemos las opiniones de los visitantes, el horario y varios consejos prácticos.
-quickAnswer: La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Su horario actual es de 8am–4pm. Entre semana, la franja más tranquila va de 8am–9am; los fines de semana, de 8am–10am. El sábado y el domingo conviene no llegar entre las 10am y las 2pm, cuando se concentra el mayor número de visitantes.
+quickAnswer: 'La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Abre todos los días a las 7am y la última entrada es a las 4pm. Las primeras horas son las más tranquilas: hasta las 9am, más o menos, entre semana y hasta las 10am los fines de semana. El sábado y el domingo conviene no llegar entre las 10am y las 2pm, cuando se concentra el mayor número de visitantes. La entrada principal ya no es la antigua puerta junto al Mena House, sino el centro de visitantes de la autopista de Fayum (Fayoum Highway).'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Necrópolis de Guiza?
-    a: Según las previsiones de afluencia, la franja más tranquila es de 8am–9am entre semana y de 8am–10am los fines de semana. El fin de semana conviene no llegar entre las 10am y las 2pm, que es cuando suele haber más gente.
+    a: Las primeras horas tras la apertura, a las 7am. Suele haber poca gente hasta las 9am, más o menos, entre semana y hasta las 10am los fines de semana. El fin de semana conviene no llegar entre las 10am y las 2pm, que es cuando suele haber más gente.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8am–4pm. Como el horario de los yacimientos arqueológicos egipcios cambia según la temporada, le recomendamos consultar en la web oficial el de este mes.
+    a: Abre todos los días a las 7am y la última entrada es a las 4pm, tanto en verano como en invierno. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm. Antes de ir, consulte la web oficial de entradas (egymonuments.com).
   - q: ¿Cuánto tiempo hay que dedicar a las pirámides?
     a: Cuente con medio día como mínimo, lo justo para recorrer las tres pirámides, la Esfinge, el Templo del Valle y el mirador panorámico. Si desea entrar en alguna pirámide o explorar los cementerios de mastabas, necesitará más tiempo.
   - q: ¿Se puede entrar en la Gran Pirámide?
     a: Sí, aunque hace falta una entrada distinta de la general. Primero se sube encorvado por un pasadizo bajo y empinado; después se atraviesan la Gran Galería y la Cámara del Rey, revestida de granito. Pregunte en la taquilla qué interiores están abiertos.
   - q: ¿Cómo se llega a la Necrópolis de Guiza desde el centro de El Cairo?
-    a: 'Lo más sencillo es tomar un taxi o un vehículo de una aplicación de transporte por la calle de las Pirámides hasta Al Haram. El metro no llega hasta el recinto: aunque la Línea 2 tiene parada en la estación de Guiza (Giza), desde allí aún queda un trayecto en coche hasta las puertas.'
+    a: 'Lo más sencillo es ir en taxi o con una aplicación de transporte hasta el centro de visitantes de la autopista de Fayum (Fayoum Highway), la entrada principal desde abril de 2025, o hasta la puerta pequeña que hay junto a la Esfinge, en Nazlet el-Samman. El metro no llega hasta el recinto: aunque la Línea 2 tiene parada en la estación de Guiza (Giza), desde allí aún queda un trayecto en coche hasta las puertas.'
 ---
 
 ## Donde termina la ciudad y empieza la meseta
@@ -54,9 +54,9 @@ La terraza se llena enseguida y casi todo el mundo hace la misma foto de frente.
 
 ## Cómo adelantarse a la avalancha de las 10am
 
-En pocos lugares de El Cairo importa tanto madrugar como aquí. Actualmente el recinto abre a las 8am todos los días y cierra a las 4pm. El horario de los yacimientos egipcios varía a lo largo del año, así que conviene comprobar en la web oficial el de este mes.
+En pocos lugares de El Cairo importa tanto madrugar como aquí. El recinto abre a las 7am todos los días y la última entrada es a las 4pm, tanto en verano como en invierno. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm.
 
-Según las previsiones de afluencia, entre semana la franja más tranquila va de 8am–9am. Los fines de semana la calma se prolonga un poco más, de 8am a 10am. El fin de semana procure no llegar entre las 10am y las 2pm: a esas horas los autocares de los circuitos organizados llenan los aparcamientos y la terraza de la Esfinge está abarrotada.
+Entre semana hay poca gente hasta las 9am, más o menos. Los fines de semana la calma se prolonga un poco más, hasta las 10am. El fin de semana procure no llegar entre las 10am y las 2pm: a esas horas los autocares de los circuitos organizados llenan los aparcamientos y la terraza de la Esfinge está abarrotada.
 
 Las primeras horas del día tienen además otras ventajas:
 
@@ -71,17 +71,21 @@ Junto a las puertas y los miradores, no faltarán hombres que le ofrezcan paseos
 - **Acuérdelo todo de antemano.** Antes de subirse a cualquier animal, fije el precio total, el recorrido y la duración, y vuelva a confirmarlos.
 - **Un «la, shukran» firme** («no, gracias» en árabe) sin dejar de caminar funciona mejor que ponerse a discutir.
 - **Lleve billetes pequeños de libra egipcia** para las propinas (bakshish) de los encargados de los aseos o de quien le ayude de verdad.
-- **Además de efectivo, lleve tarjeta.** Las taquillas de los principales yacimientos egipcios han ido adoptando el pago con tarjeta.
+- **Lleve una Visa o una Mastercard.** En las taquillas solo se paga con tarjeta; no aceptan efectivo.
 - **No escale las pirámides.** Está prohibido y los vigilantes lo hacen cumplir.
 
 Contratar a un egiptólogo con licencia a través de una agencia de confianza o de su hotel le ahorrará la mayoría de estas molestias. Además, podrá explicarle qué son esas mastabas junto a las que pasan casi todos los visitantes sin saberlo.
 
-Para fotografiar las tres pirámides en fila, el lugar indicado es el mirador panorámico de la cresta desértica situada al suroeste. El camino a pie es largo y sin ninguna protección del sol, por lo que muchos optan por ir en coche o en calesa. Vaya como vaya, no olvide agua y sombrero.
+Para fotografiar las tres pirámides en fila, el lugar indicado es el mirador panorámico de la cresta desértica situada al suroeste. El camino a pie es largo y sin ninguna protección del sol, así que tome el autobús eléctrico gratuito, que para en el mirador. Vaya como vaya, no olvide agua y sombrero.
 
 ## Cómo llegar a Al Haram
 
 El recinto se encuentra en el extremo occidental del Gran Cairo, al final de la calle de las Pirámides. El metro de El Cairo no llega hasta allí: puede tomar la Línea 2 hasta la estación de Guiza (Giza), pero el último tramo tendrá que hacerlo en taxi o con una aplicación de transporte.
 
-Para la mayoría de los visitantes, lo más cómodo es pedir un coche por aplicación desde el centro de El Cairo o desde Zamalek. La duración del trayecto depende del tráfico, así que es sensato salir con margen para llegar justo a la apertura de las 8am. Como la meseta tiene más de una entrada, compruebe a qué puerta se dirige el conductor.
+Para la mayoría de los visitantes, lo más cómodo es pedir un coche por aplicación desde el centro de El Cairo o desde Zamalek. La duración del trayecto depende del tráfico, así que es sensato salir con margen para llegar justo a la apertura de las 7am.
+
+La entrada principal ha cambiado de sitio. Desde abril de 2025 es el centro de visitantes de la autopista de Fayum (Fayoum Highway), en el lado sur de la meseta; en la antigua puerta, junto al hotel Mena House, ya no se venden entradas. Hay otra puerta más pequeña junto a la Esfinge, en Nazlet el-Samman, con su propia taquilla. Diga al conductor a cuál de las dos quiere ir, porque están muy alejadas entre sí.
+
+Los coches particulares y los autocares no pueden entrar en la meseta. Unos autobuses eléctricos gratuitos enlazan el centro de visitantes, el mirador panorámico, las pirámides y una parada cercana a la Esfinge. La entrada solo vale para un acceso: si sale a comer, no podrá volver a entrar con ella.
 
 Por la noche se celebra junto a la Esfinge un espectáculo de luz y sonido que lleva muchos años en cartel. Tiene su propio horario y sus propias entradas, de modo que conviene consultarlos antes de ir.

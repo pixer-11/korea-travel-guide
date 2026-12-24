@@ -55,7 +55,7 @@ updatedDate: '2026-11-19'
 
 ## Why go
 
-You see it long before you reach it (a honey-colored tower rising above the rooftops of the Casco Antiguo, its silhouette instantly readable as Seville. La Giralda began life in the 12th century as the minaret of the city's Almohad mosque, built from the same brick and stone that gives it that warm, weathered glow at sunset. When Seville's Gothic cathedral swallowed the mosque in the 15th century, the tower survived, and in the 1560s the Spanish topped it with a Renaissance belfry and a bronze weathervane statue of Faith) the "Giraldillo" that gives the tower its name, from *girar*, to turn.
+You see it long before you reach it: a honey-colored tower rising above the rooftops of the Casco Antiguo, its silhouette instantly readable as Seville. La Giralda began life in the 12th century as the minaret of the city's Almohad mosque, built from the same brick and stone that gives it that warm, weathered glow at sunset. When Seville's Gothic cathedral swallowed the mosque in the 15th century, the tower survived, and in the 1560s the Spanish topped it with a Renaissance belfry and a bronze weathervane statue of Faith, the "Giraldillo" that gives the tower its name, from *girar*, to turn.
 
 Few structures in Spain compress that much layered history into one silhouette: Islamic geometry at the base, Christian triumph at the top.
 
@@ -77,7 +77,7 @@ Spring and autumn afternoons bring the clearest visibility from the top; summer 
 
 ## How to visit like a local
 
-This is not a place to expect a quiet, undiscovered corner (it's one of the most visited sights in Andalusia, so plan around the crowds rather than hoping to avoid them. Book your cathedral ticket online in advance; walk-up lines at the ticket office can eat an hour you'd rather spend inside. Once through security, head straight for the tower entrance before wandering the cathedral's naves) most visitors do it in the opposite order and end up hitting the ramps at peak congestion.
+This is not a place to expect a quiet, undiscovered corner. It's one of the most visited sights in Andalusia, so plan around the crowds rather than hoping to avoid them. Book your cathedral ticket online in advance; walk-up lines at the ticket office can eat an hour you'd rather spend inside. Once through security, head straight for the tower entrance before wandering the cathedral's naves. Most visitors do it in the opposite order and end up hitting the ramps at peak congestion.
 
 Wear real shoes with grip; the ramps are smooth stone and can get slick with foot traffic. Photography is fine throughout, but keep voices down. This is still a working church, and mass times restrict access on Sunday mornings. Payment for tickets is by card as much as cash, and tipping isn't expected for a self-guided visit like this.
 

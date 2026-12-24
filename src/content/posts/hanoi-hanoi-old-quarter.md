@@ -101,7 +101,7 @@ If you're staying in the French Quarter or near Hanoi Opera House, it's a 15-20 
 
 ## What to see and eat
 
-Start at the northern end of Hoan Kiem Lake and head into Hang Dao, which becomes Hang Ngang (the address anchoring this whole district. Weave through Hang Bac (silver), Hang Ma (colorful paper lanterns and decorations, especially vivid before Mid-Autumn Festival and Tet), and Ma May, home to the well-preserved Ancient House at 87 Ma May, a restored 19th-century merchant tube house open for a small entry fee that illustrates the narrow "tube house" architecture the district is known for) long, slender buildings built to minimize street-frontage tax.
+Start at the northern end of Hoan Kiem Lake and head into Hang Dao, which becomes Hang Ngang, the address anchoring this whole district. Weave through Hang Bac (silver), Hang Ma (colorful paper lanterns and decorations, especially vivid before Mid-Autumn Festival and Tet), and Ma May, home to the well-preserved Ancient House at 87 Ma May, a restored 19th-century merchant tube house open for a small entry fee that illustrates the narrow "tube house" architecture the district is known for: long, slender buildings built to minimize street-frontage tax.
 
 For food, hunt down bun cha (grilled pork with noodles) around Hang Manh, banh mi and egg coffee at small stools tucked into alleys, and the sprawling hawker stalls on Hang Buom and Ta Hien after dark. Ta Hien's "Beer Corner" (Bia Hoi Corner), at the junction with Luong Ngoc Quyen, is the default spot for cheap draft beer on tiny plastic stools. Arrive by early evening for a seat.
 

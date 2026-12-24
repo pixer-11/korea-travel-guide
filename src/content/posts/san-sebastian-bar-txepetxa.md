@@ -83,6 +83,6 @@ Arrive close to opening for lunch or dinner to snag bar space before the crush; 
 
 ## Nearby & tips
 
-The bar's tight footprint means it gets loud and crowded fast, so this isn't the spot for a lingering, quiet meal (come for the anchovies, eat quickly, move on. Note that opening days and hours can shift seasonally (many Old Town bars close one day midweek), so confirm current hours before making it your only stop. Because it specializes narrowly, don't expect a full pintxos spread here the way you would at bigger bars) Txepetxa is a precision strike, not an all-rounder.
+The bar's tight footprint means it gets loud and crowded fast, so this isn't the spot for a lingering, quiet meal. Come for the anchovies, eat quickly, move on. Note that opening days and hours can shift seasonally (many Old Town bars close one day midweek), so confirm current hours before making it your only stop. Because it specializes narrowly, don't expect a full pintxos spread here the way you would at bigger bars. Txepetxa is a precision strike, not an all-rounder.
 
 Combine it with a walk along nearby La Concha beach afterward, or a coffee in Plaza de la Constitución, to round out a Parte Vieja afternoon.

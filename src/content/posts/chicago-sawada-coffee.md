@@ -96,7 +96,7 @@ Weekends get busier later in the morning, as the West Loop brunch crowd spills o
 
 ## How to visit like a local
 
-Skip the late-morning weekend rush entirely if you can (8am to 10am is the trick, any day of the week, and it's not a secret so much as simple math: this is a well-known stop on most West Loop coffee itineraries, so the crowds build predictably as the morning goes on. Order at the counter, pay by card or tap-to-pay (standard for Chicago coffee shops now), and tip through the prompt on the register if you're happy with your drink) a dollar or two is the norm for a counter-service pour.
+Skip the late-morning weekend rush entirely if you can. 8am to 10am is the trick, any day of the week, and it's not a secret so much as simple math: this is a well-known stop on most West Loop coffee itineraries, so the crowds build predictably as the morning goes on. Order at the counter, pay by card or tap-to-pay (standard for Chicago coffee shops now), and tip through the prompt on the register if you're happy with your drink. A dollar or two is the norm for a counter-service pour.
 
 Don't expect food beyond pastries or a full breakfast menu; if you want a proper meal, plenty of Fulton Market restaurants are a short walk away and open later in the day. If the Ping-Pong table is free and you're not in a rush, it's genuinely fair game to ask for a game. That's part of the room's culture, not just furniture.
 

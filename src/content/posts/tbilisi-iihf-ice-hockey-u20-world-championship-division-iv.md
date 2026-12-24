@@ -36,9 +36,10 @@ faq:
   - q: Is anything else happening in Tbilisi that week?
     a: Yes. Georgia's Old New Year (Dzveli Akhali Tseli) falls on the night of January 13-14, mid-tournament. Families gather for festive meals and there are fireworks across residential districts.
   - q: What should I see between games?
-    a: The domed sulphur baths in Abanotubani, Narikala Fortress (by foot or by the cable car from Rike Park), Rustaveli Avenue's museums and the Dry Bridge flea market are all close together in the centre.
+    a: The domed sulphur baths in Abanotubani, the ridge with the Mother of Georgia statue (by foot or by the cable car from Rike Park), Rustaveli Avenue's museums and the Dry Bridge flea market are all close together in the centre. Narikala Fortress is closed for restoration.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A week of junior hockey in the Caucasus
@@ -75,7 +76,7 @@ The whole holiday stretch shapes the city. Some smaller shops and offices keep r
 
 January in Tbilisi is cold, usually hovering around freezing, and snow sometimes dusts the hills. That cold makes the city's oldest pleasure more appealing. The domed brick sulphur baths of Abanotubani sit at the foot of the Old Town, fed by the hot springs that gave Tbilisi its name.
 
-From Abanotubani you can walk up to Narikala Fortress. The other way up is the cable car from Rike Park, which crosses the Mtkvari river. Up top, the Kartlis Deda statue looks over the terracotta roofs and the carved wooden balconies below.
+From Abanotubani you can walk up to the ridge beside Narikala Fortress, which is closed for restoration, with no reopening date announced as of December 2026. The other way up is the cable car from Rike Park, which crosses the Mtkvari river. Up top, the Kartlis Deda statue looks over the terracotta roofs and the carved wooden balconies below.
 
 For a short afternoon between games:
 

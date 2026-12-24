@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: munich-die-fantastischen-vier-munich-shows
-srcHash: '2080b383dba8'
+srcHash: '088d9c4f85b1'
 title: 神奇四人组慕尼黑演唱会：日期、门票与场馆（慕尼黑）
 description: 神奇四人组（Die Fantastischen Vier）告别巡演“末班车”（Der letzte Bus）慕尼黑站共两场，日程为2027年1月17日和18日，地点为奥林匹克公园内的慕尼黑奥林匹克体育馆（Olympiahalle München），两场门票均已售罄。
 quickAnswer: 神奇四人组（Die Fantastischen Vier）告别巡演“末班车”（Der letzte Bus）慕尼黑站共两场，日程为2027年1月17日和18日，地点为慕尼黑奥林匹克公园（Olympiapark）内的慕尼黑奥林匹克体育馆（Olympiahalle München），两场门票均已售罄。手握门票的乐迷大多乘地铁U3线到奥林匹克中心站（Olympiazentrum），再穿过公园步行约十分钟即可抵达场馆。
@@ -69,8 +69,8 @@ faq:
 
 白天就到公园的乐迷，常会顺便逛逛奥林匹克公园：
 
-- **奥林匹克塔（Olympiaturm）**：塔上观景台可俯瞰全城，冬日天气晴朗时还能远眺阿尔卑斯山。开放时间随季节调整，详见奥林匹克公园官网。
-- **奥林匹克山（Olympiaberg）**：由战时瓦砾堆成的绿草山丘。冬季登顶路程不长，但路面常常湿滑，山顶可将屋顶尽收眼底。
+- **奥林匹克塔（Olympiaturm）**：塔和观景台自2024年6月1日起关闭翻修，公园运营方预计2027年10月起重新开放。
+- **奥林匹克山（Olympiaberg）**：由战时瓦砾堆成的绿草山丘。冬季登顶路程不长，但路面常常湿滑，山顶可将屋顶和市区尽收眼底，天气晴朗时还能远眺阿尔卑斯山。
 - **宝马世界（BMW Welt）**：位于Lerchenauer Straße对面的玻璃钢结构展厅，开放时间内可免费入内参观。
 
 散场后，人潮大多乘U3线分散回施瓦宾（Schwabing）和市中心。往南几站的Münchner Freiheit，是许多乐迷回家路上下车喝杯啤酒、吃点夜宵的去处。

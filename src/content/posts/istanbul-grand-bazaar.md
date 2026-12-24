@@ -83,12 +83,12 @@ Gold and silver jewelry dominates Kalpakçılar Caddesi, the bazaar's widest and
 
 ## When to go
 
-The bazaar operates during standard daytime business hours through the week, and closes one day a week (plan around that if it's the only day you have free in Istanbul. Given how heavily visited it is, the real question isn't which day but which hour: arriving close to opening, before the cruise-ship and tour-bus crowds filter in from around mid-morning onward, gives you a genuinely different experience) shopkeepers still setting out displays, wide lanes you can actually see the ceiling from. By early afternoon on a Saturday, some of the main thoroughfares can be shoulder to shoulder.
+The bazaar operates during standard daytime business hours through the week, and closes one day a week. Plan around that if it's the only day you have free in Istanbul. Given how heavily visited it is, the real question isn't which day but which hour: arriving close to opening, before the cruise-ship and tour-bus crowds filter in from around mid-morning onward, gives you a genuinely different experience: shopkeepers still setting out displays, wide lanes you can actually see the ceiling from. By early afternoon on a Saturday, some of the main thoroughfares can be shoulder to shoulder.
 
 ## How to visit like a local
 
 Nobody who shops here regularly treats the first price as the price, haggling is expected, not rude, and a good rule of thumb is to counter at roughly half the initial quote and negotiate from there, especially on leather, jewelry, and textiles. Cash (Turkish lira) still gets you better deals in many stalls than card, though card machines are common now.
 
-Don't accept the first invitation to "just look, no pressure" tea from a carpet seller unless you're genuinely willing to browse (it's a sales technique, not simple hospitality, though a fairly enjoyable one. The single biggest mistake visitors make is trying to see the whole bazaar in one pass; locals treat it more like a neighborhood than an attraction, popping in for one specific errand) a repair, a gift, a specific stone, rather than touring it wall to wall.
+Don't accept the first invitation to "just look, no pressure" tea from a carpet seller unless you're genuinely willing to browse. It's a sales technique, not simple hospitality, though a fairly enjoyable one. The single biggest mistake visitors make is trying to see the whole bazaar in one pass; locals treat it more like a neighborhood than an attraction, popping in for one specific errand (a repair, a gift, a specific stone) rather than touring it wall to wall.
 
 Exit toward Çadırcılar Caddesi outside the Beyazıt Gate for cheaper, non-touristic household goods stalls that spill into the open street, a good gauge of what locals actually buy here.

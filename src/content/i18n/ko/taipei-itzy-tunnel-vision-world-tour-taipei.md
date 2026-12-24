@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: taipei-itzy-tunnel-vision-world-tour-taipei
-srcHash: '44e7e8bdbd31'
+srcHash: '9e988cc6060b'
 title: ITZY TUNNEL VISION 월드 투어 타이베이 공연 정보 (타이베이)
 description: ITZY TUNNEL VISION 월드 투어의 타이베이 공연 일정은 2026년 9월 5일, 장소는 타이베이 아레나(台北小巨蛋)였습니다. 2026년 EP 'Motto' 수록곡과 그동안의 히트곡을 함께 선보이는 공연으로 소개되었습니다.
 quickAnswer: ITZY TUNNEL VISION 월드 투어의 타이베이 공연 일정은 2026년 9월 5일, 장소는 타이베이 아레나(台北小巨蛋)였습니다. 2026년 EP 'Motto' 수록곡과 그동안의 히트곡을 중심으로 꾸미는 공연이라고 알려졌습니다. 타이베이 아레나에서 열리는 대형 K팝 공연은 매진되는 경우가 많고, 공연 날에는 인근 MRT역 주변이 많은 관객으로 붐빕니다.

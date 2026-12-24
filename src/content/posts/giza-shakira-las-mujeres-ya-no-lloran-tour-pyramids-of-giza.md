@@ -19,15 +19,13 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/5/55/Macri_at_the_Global_Citizen_stage_02.jpg
-  credit: 'Photo: Casa Rosada / Wikimedia Commons (CC BY 2.5 ar)'
+  url: https://upload.wikimedia.org/wikipedia/commons/0/01/Las_Mujeres_Ya_No_Lloran_World_Tour_-_Rio_de_Janeiro_%2811%29.jpg
+  credit: 'Photo: Priscila Bruder / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Macri_at_the_Global_Citizen_stage_02.jpg
+  source: https://commons.wikimedia.org/wiki/File:Las_Mujeres_Ya_No_Lloran_World_Tour_-_Rio_de_Janeiro_(11).jpg
   focus:
-    x: 22
-    'y': 27
-    top: 22
-    bottom: 32
+    x: 59
+    'y': 40
 gallery: []
 tags:
   - giza

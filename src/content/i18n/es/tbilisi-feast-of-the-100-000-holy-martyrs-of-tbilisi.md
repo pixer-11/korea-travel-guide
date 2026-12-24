@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-feast-of-the-100-000-holy-martyrs-of-tbilisi
-srcHash: 'ef775b07409a'
+srcHash: '388b19c2c209'
 title: 'Fiesta de los 100,000 Santos Mártires de Tiflis: fechas, entradas y lugar (Tiflis)'
 description: En 2026, la Fiesta de los 100,000 Santos Mártires de Tiflis corresponde al viernes 13 de noviembre.
 quickAnswer: 'En 2026, la Fiesta de los 100,000 Santos Mártires de Tiflis corresponde al viernes 13 de noviembre. No hay entradas: se trata de una festividad religiosa que se conmemora en las iglesias ortodoxas de toda Tiflis, y a los oficios puede asistir cualquier persona vestida de forma adecuada para un templo. El lugar más vinculado a esta historia es la iglesia de Metekhi, que se alza sobre el acantilado del río Kurá (Mtkvari), cerca de la estación de metro de Avlabari.'
@@ -47,6 +47,8 @@ Durante la liturgia, casi todo el mundo guarda el teléfono en el bolsillo. Hace
 
 ## Un día en la orilla izquierda
 
-La fiesta se combina sin dificultad con un paseo junto al río. A los pies de Metekhi, el parque Rike y el puente de la Paz, todo de cristal, enlazan con la Ciudad Vieja. En la otra orilla quedan los baños de azufre de Abanotubani y la fortaleza de Narikala, a la que sube un teleférico desde el parque Rike.
+La fiesta se combina sin dificultad con un paseo junto al río. A los pies de Metekhi, el parque Rike y el puente de la Paz, todo de cristal, enlazan con la Ciudad Vieja. En la otra orilla quedan los baños de azufre de Abanotubani y la fortaleza de Narikala.
+
+La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026, pero un teleférico sube desde el parque Rike hasta la cresta contigua.
 
 A mediados de noviembre, Tiflis suele ser fresca y las tardes son cortas. Los suelos de piedra de las iglesias conservan el frío, y por eso muchos acuden abrigados con varias capas a un oficio largo que se sigue de pie. La mayoría de los visitantes dedica la mañana a la liturgia y la tarde al paseo por el río.

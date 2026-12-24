@@ -53,18 +53,19 @@ tags:
   - "art gallery"
 quickAnswer: "Ravenscar House Museum sits at 52 Rolleston Avenue in Christchurch Central City, across from the Botanic Gardens. It shows a private collection of New Zealand art, design and antiquities, arranged room by room like a lived-in home. It currently opens 10am–5pm, and weekday mornings from 10am–11am, lunchtime from 12pm–1pm and the last hour from 4pm–5pm are usually the calmest."
 faq:
-  - q: "When is the quietest time to visit Ravenscar House Museum?"
-    a: "On weekdays, 10am–11am, 12pm–1pm and 4pm–5pm are usually the calmest. Weekends tend to stay busy all day, from 10am to 5pm."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–5pm, Monday to Sunday. Museum hours can change through the year and on public holidays, so check the official site before you go."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 45 minutes to an hour and a half. It's a small, house-scale museum, so it fits easily alongside Canterbury Museum or the Botanic Gardens in the same day."
-  - q: "How do I get there from the city centre?"
-    a: "Walk west from Cathedral Square along Worcester Boulevard to Rolleston Avenue. The museum is at number 52. The heritage tram also stops nearby at the Arts Centre and Canterbury Museum."
-  - q: "What else is nearby?"
-    a: "Canterbury Museum, the Arts Centre and Christchurch Botanic Gardens are all on Rolleston Avenue or just across it. Christchurch Art Gallery is a few minutes' walk east."
+  - q: When is the quietest time to visit Ravenscar House Museum?
+    a: On weekdays, 10am–11am, 12pm–1pm and 4pm–5pm are usually the calmest. Weekends tend to stay busy all day, from 10am to 5pm.
+  - q: What are the opening hours?
+    a: At the moment it opens 10am–5pm, Monday to Sunday. Museum hours can change through the year and on public holidays, so check the official site before you go.
+  - q: How long should I spend there?
+    a: Most visitors need 45 minutes to an hour and a half. It's a small, house-scale museum, so it fits easily alongside the Arts Centre or the Botanic Gardens in the same day.
+  - q: How do I get there from the city centre?
+    a: Walk west from Cathedral Square along Worcester Boulevard to Rolleston Avenue. The museum is at number 52. The heritage tram also stops nearby at the Arts Centre and Canterbury Museum.
+  - q: What else is nearby?
+    a: The Arts Centre and Christchurch Botanic Gardens are on Rolleston Avenue or just across it. Canterbury Museum's building there is closed for redevelopment, with a free pop-up museum at 66 Gloucester Street. Christchurch Art Gallery is a few minutes' walk east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Walk down Rolleston Avenue with the Botanic Gardens on one side and you reach a building that doesn't look like a museum. It's low and solid, with no grand stairs or banners. Inside you'll find a house: a living room, a dining room, a bedroom and a library. Paintings hang where a family would have hung them.
@@ -121,7 +122,7 @@ If you're driving, central Christchurch has paid parking buildings and metered s
 
 Ravenscar sits on one of the densest cultural streets in the South Island, and it pairs well with its neighbours. A comfortable half-day might look like this:
 
-- **Canterbury Museum**, the institution that cares for the Ravenscar collection, is close by on Rolleston Avenue
+- **Canterbury Museum**, the institution that cares for the Ravenscar collection, has a free pop-up at 66 Gloucester Street while its Rolleston Avenue building is redeveloped
 - **The Arts Centre**, the Gothic Revival complex that was once Canterbury College, sits across the road with courtyards, shops and cafés
 - **Christchurch Botanic Gardens** are just over the road, with the Avon River curving through
 - **Christchurch Art Gallery Te Puna o Waiwhetū** is a few minutes' walk east on Montreal Street
@@ -132,4 +133,4 @@ A good order: Ravenscar from 10am when it's quiet, lunch at the Arts Centre, the
 
 Come here if you like seeing art up close, without a crowd, in rooms built for living. It's a strong choice for anyone curious about New Zealand painting and design. It also works on a grey Canterbury day, when the gardens over the road are less appealing.
 
-If you're travelling with young children who need room to roam, the larger Canterbury Museum nearby will likely suit them better. Ravenscar rewards slow looking. Give it an unhurried hour on a weekday morning and you'll have seen it at its best.
+If you're travelling with young children who need room to roam, the Botanic Gardens across the road will likely suit them better. Ravenscar rewards slow looking. Give it an unhurried hour on a weekday morning and you'll have seen it at its best.

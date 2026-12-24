@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-bridge-of-peace
-srcHash: 'a7ece4adf85a'
+srcHash: '0140cc74b00a'
 title: 'Puente de la Paz: guía de viaje de Tiflis (4.7★)'
 description: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio que cruza el río Mtkvari (Kurá) y une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Con una valoración de 4.7★ (18,834 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio sobre el río Mtkvari (Kurá) que une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Según Google, permanece abierto las 24 horas y no hace falta entrada. Lo ideal es ir al atardecer, cuando se enciende la iluminación LED. Reserve entre 20 y 30 minutos, o algo más si desde el extremo del parque Rike piensa subir en el teleférico de Narikala.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el mejor momento para ver el Puente de la Paz?
     a: El atardecer. Así verá la cubierta de acero y vidrio con la última luz del día y, a continuación, el encendido de los LED. La hora de la puesta de sol cambia mucho según la época del año, por lo que conviene consultarla allí mismo. Si prefiere fotografiar la pasarela vacía, es mejor ir a primera hora de la mañana.
   - q: ¿Cuánto tiempo hace falta para visitar el Puente de la Paz?
-    a: Para cruzarlo y hacer fotos bastan 20–30 minutos. Si añade el teleférico de Narikala desde el parque Rike, la visita a la fortaleza y el regreso a pie por el casco antiguo hasta Abanotubani, calcule entre dos y tres horas.
+    a: Para cruzarlo y hacer fotos bastan 20–30 minutos. Si añade el teleférico de Narikala desde el parque Rike, el paseo por la cresta hasta la estatua de la Madre de Georgia y el regreso a pie por el casco antiguo hasta Abanotubani, calcule entre dos y tres horas.
   - q: ¿Qué se puede ver cerca del Puente de la Paz?
-    a: Junto al puente se encuentran el parque Rike, su sala de conciertos y el teleférico que sube a la fortaleza de Narikala y a la estatua de la Madre de Georgia. La iglesia de Metekhi y los baños de azufre de Abanotubani quedan a un corto paseo. En las colinas que dominan Avlabari se distinguen el Palacio Presidencial y la catedral de Sameba.
+    a: Junto al puente se encuentran el parque Rike, su sala de conciertos y el teleférico que sube a la cresta de Narikala, donde está la estatua de la Madre de Georgia. La fortaleza, junto a la estación superior, está cerrada por restauración. La iglesia de Metekhi y los baños de azufre de Abanotubani quedan a un corto paseo. En las colinas que dominan Avlabari se distinguen el Palacio Presidencial y la catedral de Sameba.
 ---
 
 ## Una cubierta de vidrio sobre el Mtkvari
@@ -43,7 +43,7 @@ Al puente se accede por dos lados, y de la elección depende lo que verá a cont
 El puente sirve de eje perfecto para un recorrido circular de media jornada. Desde el extremo del parque Rike se puede ver lo siguiente:
 
 - **Sala de conciertos del parque Rike:** a poca distancia hacia el este, sus dos enormes tubos metálicos dominan la ribera.
-- **Teleférico de Narikala:** su estación inferior está en el parque Rike, y las cabinas sobrevuelan el río hasta la fortaleza de Narikala y la estatua de Kartlis Deda (Madre de Georgia).
+- **Teleférico de Narikala:** su estación inferior está en el parque Rike, y las cabinas sobrevuelan el río hasta la cresta donde se alza la estatua de Kartlis Deda (Madre de Georgia). La fortaleza de Narikala, junto a la estación superior, está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026.
 - **Palacio Presidencial:** la mejor vista de su cúpula de vidrio, que corona la colina sobre Avlabari, se obtiene desde el centro del puente.
 - **Catedral de Sameba (Santísima Trinidad):** se llega tras una subida más empinada pasado Avlabari, y su cúpula dorada se distingue desde la pasarela.
 
@@ -61,6 +61,6 @@ Es uno de los rincones más visitados de Tiflis y la pasarela es estrecha. Al at
 
 ## Cómo aprovechar una hora
 
-Empiece a última hora de la tarde en el lado del casco antiguo y cruce sin prisa. Suba después en teleférico a Narikala antes de que se vaya la luz. Desde las murallas de la fortaleza verá el puente justo a sus pies y, cuando se enciendan los LED, contemplará su silueta completa recortada sobre el río.
+Empiece a última hora de la tarde en el lado del casco antiguo y cruce sin prisa. Suba después en teleférico a la cresta de Narikala antes de que se vaya la luz. La plataforma junto a la estación superior se asoma al casco antiguo. Cuando se enciendan los LED, baje al parque Rike y contemple desde el paseo fluvial la silueta completa del puente recortada sobre el río.
 
 Regrese a pie por las callejuelas antiguas hacia Abanotubani y la plaza Meidan, y vuelva a cruzar el puente ya de noche. Este segundo paseo suele superar al primero: la cubierta resplandece sobre su cabeza y, al fondo, las iglesias de la ladera aparecen iluminadas por los focos.

@@ -93,7 +93,7 @@ Winter (November to March) is the most pleasant season overall for this part of 
 
 Dhayah Fort is well-known enough to draw a steady stream of visitors and tour groups, but it's not overwhelmed the way some Gulf heritage sites are, arriving on a weekday morning or that late-afternoon window keeps it quiet even in peak season. There's typically no ticket booth or barrier at the base, so there's nothing to book in advance and no queue to navigate; just park, walk up, and come back down at your own pace.
 
-Wear closed shoes with grip (sandals are a common mistake on the uneven stone steps, and the climb is more athletic than it looks in photos. There's rarely shade or a place to sit at the top, so most people spend 15-20 minutes at the summit taking in the view before heading back down. Since this is an open historical site rather than a commercial attraction, there's no tipping expected and no vendors at the top) bring your own water rather than expecting to buy any on site. Treat the fort itself gently: it's an unrestored, weathered structure, so avoid climbing on crumbling wall sections for photos.
+Wear closed shoes with grip. Sandals are a common mistake on the uneven stone steps, and the climb is more athletic than it looks in photos. There's rarely shade or a place to sit at the top, so most people spend 15-20 minutes at the summit taking in the view before heading back down. Since this is an open historical site rather than a commercial attraction, there's no tipping expected and no vendors at the top. Bring your own water rather than expecting to buy any on site. Treat the fort itself gently: it's an unrestored, weathered structure, so avoid climbing on crumbling wall sections for photos.
 
 ## Nearby stops
 

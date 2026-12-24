@@ -95,6 +95,6 @@ Because Lafayette hasn't been swept up into the city's mainstream dining circuit
 
 ## How to visit like a local
 
-Book ahead if the restaurant takes reservations, especially for Friday or Saturday dinner (a place with this review profile doesn't stay empty by accident, even if it's under the radar. If you can, aim for an early weeknight seating; you'll get more attention from the kitchen and a calmer room. Dress like you're going to a proper neighborhood dinner, not a beach bar) casual but put-together fits the Roads' residential, slightly upscale feel.
+Book ahead if the restaurant takes reservations, especially for Friday or Saturday dinner. A place with this review profile doesn't stay empty by accident, even if it's under the radar. If you can, aim for an early weeknight seating; you'll get more attention from the kitchen and a calmer room. Dress like you're going to a proper neighborhood dinner, not a beach bar. Casual but put-together fits the Roads' residential, slightly upscale feel.
 
 Expect to pay by card, and tip in the standard US range of 18–20% for full table service. The most common mistake visitors make is treating this like a quick pre-drinks stop before heading into Brickell; give it the full sit-down-dinner treatment instead, and don't rush the pacing between courses.

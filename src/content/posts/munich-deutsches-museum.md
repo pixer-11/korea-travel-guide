@@ -90,7 +90,7 @@ faq:
       so check it before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-24'
 ---
 
 ## An island given over to machines
@@ -155,7 +155,7 @@ When you leave, you're beside the river, and that's worth using. The Isar's grav
 Things within easy reach:
 
 - **Müller'sches Volksbad:** an Art Nouveau public swimming baths just across Ludwigsbrücke on the east bank.
-- **Gasteig:** the cultural centre on the slope above the baths.
+- **Gasteig:** the cultural centre on the slope above the baths is closed for renovation, with the reopening planned for 2034. Most of its concerts now take place at Gasteig HP8 in Sendling.
 - **Viktualienmarkt:** the city's food market, back towards the old town past the Isartor.
 - **Gärtnerplatz:** the round square with its theatre, a short walk west of Corneliusbrücke, lined with cafés.
 

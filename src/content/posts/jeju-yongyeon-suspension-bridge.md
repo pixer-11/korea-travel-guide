@@ -79,7 +79,7 @@ Spring and early autumn evenings are especially comfortable temperature-wise; su
 
 ## How to visit like a local
 
-Skip the midday rush of tour buses stopping en route to Yongduam and come instead in the hour after sunset (this is when the site is most photogenic and least congested, and it costs nothing extra to time it this way, since the bridge and grounds are free and open-air with no ticket gate. There's no entrance fee to worry about paying, so there's nothing to queue for beyond finding a clear photo spot on the bridge itself, which can briefly bottleneck at blue hour) be patient and let people take their turn rather than crowding the railing.
+Skip the midday rush of tour buses stopping en route to Yongduam and come instead in the hour after sunset. This is when the site is most photogenic and least congested, and it costs nothing extra to time it this way, since the bridge and grounds are free and open-air with no ticket gate. There's no entrance fee to worry about paying, so there's nothing to queue for beyond finding a clear photo spot on the bridge itself, which can briefly bottleneck at blue hour. Be patient and let people take their turn rather than crowding the railing.
 
 Wear shoes with grip, since the stone platforms near the water can be slick with sea spray. The bridge sways slightly underfoot, which surprises first-time visitors, but it's a normal, stable design feature, not a safety concern. The most common visitor mistake is treating this as a long outing. It's a quick, focused stop, best enjoyed by lingering over the view rather than rushing across and leaving; combine it with Yongduam Rock and a coastal café rather than budgeting a whole afternoon here alone.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampong-glam-kampong-glam-cafe
-srcHash: '4ba63b739540'
+srcHash: '794d3ad941a2'
 title: 'Kampong Glam Cafe: Guía de viaje'
 description: Kampong Glam Cafe está en la peatonal Bussorah Street, a dos minutos a pie de la Mezquita Sultán (Sultan Mosque), y es ideal para disfrutar de un plato económico de pollo frito, fideos o arroz mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur.
 quickAnswer: 'Kampong Glam Cafe está en la peatonal Bussorah Street, a dos minutos a pie de la Mezquita Sultán (Sultan Mosque), y es ideal para disfrutar de un plato económico de pollo frito, fideos o arroz mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur. Ve un día entre semana, entre las 16:00 y las 18:00, para conseguir mesa en el exterior antes de la avalancha de la cena; se acepta efectivo y tarjeta, no hace falta reserva, y una comida aquí es rápida: entre 45 minutos y una hora es más que suficiente.'

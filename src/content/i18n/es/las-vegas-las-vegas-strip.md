@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: las-vegas-las-vegas-strip
-srcHash: 'cfd2cbc56f92'
+srcHash: '3fa2ed34e981'
 title: 'Las Vegas Strip: Guía de viaje'
-description: El Las Vegas Strip es el tramo de 4,2 millas de Las Vegas Boulevard South entre Mandalay Bay y la zona de Sahara/Stratosphere, repleto de los casino-resorts más grandes de la ciudad, espectáculos y atracciones gratuitas como las Fuentes del Bellagio y los montajes florales de temporada del Bellagio Conservatory.
-quickAnswer: El Las Vegas Strip es el tramo de 4,2 millas de Las Vegas Boulevard South entre Mandalay Bay y la zona de Sahara/Stratosphere, repleto de los casino-resorts más grandes de la ciudad, espectáculos y atracciones gratuitas como las Fuentes del Bellagio y los montajes florales de temporada del Bellagio Conservatory. Recórrelo por tramos y no de punta a punta, usa el monorraíl o un servicio de transporte privado (rideshare) entre puntos distantes, y planea las visitas para la noche, cuando las luces y las multitudes alcanzan su punto máximo. De dos a cuatro días son suficientes para recorrer los principales resorts, ver un espectáculo y disfrutar de un par de atracciones gratuitas sin apuros.
+description: El Las Vegas Strip es el tramo de 4,2 millas de Las Vegas Boulevard South entre Mandalay Bay y la zona de Sahara/STRAT, repleto de los casino-resorts más grandes de la ciudad, espectáculos y atracciones gratuitas como las Fuentes del Bellagio y los montajes florales de temporada del Bellagio Conservatory.
+quickAnswer: El Las Vegas Strip es el tramo de 4,2 millas de Las Vegas Boulevard South entre Mandalay Bay y la zona de Sahara/STRAT, repleto de los casino-resorts más grandes de la ciudad, espectáculos y atracciones gratuitas como las Fuentes del Bellagio y los montajes florales de temporada del Bellagio Conservatory. Recórrelo por tramos y no de punta a punta, usa el monorraíl o un servicio de transporte privado (rideshare) entre puntos distantes, y planea las visitas para la noche, cuando las luces y las multitudes alcanzan su punto máximo. De dos a cuatro días son suficientes para recorrer los principales resorts, ver un espectáculo y disfrutar de un par de atracciones gratuitas sin apuros.
 faq:
   - q: ¿Cuánto tiempo debería dedicarle al Las Vegas Strip?
     a: 'En una primera visita conviene reservar al menos 2-3 días: una noche para la zona central (Bellagio, Caesars, Venetian, Paris), otra para el extremo sur o norte, además de tiempo para un espectáculo o una atracción como el High Roller o la piscina de algún casino.'
@@ -26,7 +26,7 @@ El Strip es menos una calle única que un skyline concentrado de mega-resorts te
 
 Las Vegas Boulevard South es el nombre oficial del Strip y su eje central. Si llegas en avión, el Aeropuerto Internacional McCarran/Harry Reid (LAS) está a unos 10-15 minutos en coche o servicio de transporte privado (rideshare) del extremo sur, cerca de Mandalay Bay. Dentro del Strip, el Las Vegas Monorail circula por el lado este del bulevar, conectando resorts como MGM Grand, Bally's/Horseshoe, Flamingo, Harrah's y el Las Vegas Convention Center, útil para evitar largas caminatas con el calor del verano.
 
-El tranvía gratuito Bellagio-CityCenter conecta Bellagio, Crystals y Aria. Las distancias parecen más cortas en un mapa de casinos de lo que realmente son: caminar entre resorts que parecen estar "uno al lado del otro" puede llevar de 20 a 30 minutos, así que calcula el tiempo con margen, y considera el rideshare o el autobús de dos pisos Deuce para trayectos más largos, especialmente hacia el extremo del Stratosphere/Sahara.
+El tranvía gratuito Bellagio-CityCenter conecta Bellagio, Crystals y Aria. Las distancias parecen más cortas en un mapa de casinos de lo que realmente son: caminar entre resorts que parecen estar "uno al lado del otro" puede llevar de 20 a 30 minutos, así que calcula el tiempo con margen, y considera el rideshare o el autobús de dos pisos Deuce para trayectos más largos, especialmente hacia el extremo del STRAT/Sahara.
 
 ## Qué ver y hacer
 
@@ -34,7 +34,7 @@ Conviene dividir el Strip en tres zonas aproximadas en lugar de intentar recorre
 
 - **Extremo sur**: Mandalay Bay, la pirámide y la Esfinge del Luxor, Excalibur y New York-New York, con su montaña rusa y su réplica de la Estatua de la Libertad, están muy cerca entre sí y se pueden recorrer a pie en un solo circuito.
 - **Zona central**: Este es el tramo más denso: el espectáculo de las fuentes del Bellagio (coreografiado con música, que se presenta cada 15-30 minutos durante la noche), Caesars Palace, los canales interiores de The Venetian con paseos en góndola y la Torre Eiffel a media escala de Paris Las Vegas (con mirador). Justo al sur del Bellagio están el Cosmopolitan y el complejo CityCenter, con el Aria. El Mirage cerró en julio de 2024 junto con su volcán, y en su lugar se construye el Hard Rock Las Vegas, cuya apertura está prevista para finales de 2027.
-- **Extremo norte**: El Strip se va despejando hacia el Sahara y la Stratosphere Tower, que cuenta con un mirador y juegos de emociones fuertes en altura.
+- **Extremo norte**: El Strip se va despejando hacia el Sahara y The STRAT, cuya torre (la antigua Stratosphere) cuenta con un mirador y atracciones de vértigo en altura.
 
 En cuanto a comida, los propios resorts son el destino: la mayoría tiene un food hall o un restaurante de chef reconocido (Gordon Ramsay, Julian Serrano y Guy Fieri figuran entre los nombres conocidos vinculados a distintas propiedades a lo largo de los años), y los buffets siguen siendo toda una institución del Strip, aunque los precios han subido. En cuanto a espectáculos, hay de todo, desde residencias de Cirque du Soleil hasta residencias de conciertos de grandes artistas en recintos como The Colosseum at Caesars Palace.
 

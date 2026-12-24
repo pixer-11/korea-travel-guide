@@ -82,7 +82,7 @@ faq:
       natural half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -101,7 +101,7 @@ The crossing costs a token fare and is itself one of the city's most atmospheric
 
 Budget **2-3 hours** to wander properly. Anchor points include:
 
-- **Dubai Museum**, housed in Al Fahidi Fort (the city's oldest existing building, dating to 1787), closed for renovation in recent years, so confirm current status before planning around it.
+- **Al Fahidi Fort**, the city's oldest existing building, dating to 1787. The former Dubai Museum inside reopened in November 2026 after a long renovation and is open daily from 10am to 8pm, with last entry at 7pm.
 - **Coffee Museum**, a small, well-curated stop tracing coffee culture from Ethiopia to Arabia.
 - **Coin Museum** and **Sheikh Mohammed Centre for Cultural Understanding (SMCCU)**, which runs cultural breakfasts, heritage tours, and the "Open Doors, Open Minds" sessions where visitors can ask Emirati hosts direct questions about local life and Islam.
 - **XVA Gallery**, a contemporary art space and boutique hotel tucked into a restored courtyard house, worth a look even if you're not buying.

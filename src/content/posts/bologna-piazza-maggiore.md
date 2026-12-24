@@ -76,7 +76,7 @@ Turn around and the medieval Palazzo d'Accursio (also called Palazzo Comunale) d
 
 ## Getting there
 
-The piazza sits dead-center in Bologna's historic core, a 15–20 minute walk from Bologna Centrale station straight down via dell'Indipendenza (an easy, mostly porticoed walk that's pleasant even in rain. If you'd rather not walk, city buses (lines including 11, 13, 14, 19, Metrobus routes) stop within a couple of minutes of the square; ask for "Piazza Maggiore" or "via Rizzoli." There's no parking here) this is pedestrian-only historic center, and that's part of what makes it work as a square.
+The piazza sits dead-center in Bologna's historic core, a 15–20 minute walk from Bologna Centrale station straight down via dell'Indipendenza, an easy, mostly porticoed walk that's pleasant even in rain. If you'd rather not walk, city buses (lines including 11, 13, 14, 19, Metrobus routes) stop within a couple of minutes of the square; ask for "Piazza Maggiore" or "via Rizzoli." There's no parking here. This is pedestrian-only historic center, and that's part of what makes it work as a square.
 
 ## When to go
 
@@ -86,7 +86,7 @@ Midday through early evening is when tour groups, street performers, and lunch c
 
 ## How to visit like a local
 
-Nobody "discovers" this square (it's the busiest address in Bologna, so plan around the crowds rather than expecting to dodge them. Sit on the basilica's broad stone steps rather than paying for a café seat if you just want to watch the square; it's what everyone does, tourists and Bolognesi alike. If you do want a coffee or spritz at one of the perimeter bars, know that table service at a prime piazza-facing seat costs noticeably more than standing at the bar) order "al banco" (at the counter) the way locals do for a quick, cheap espresso, and reserve the table seats for when you actually want to linger.
+Nobody "discovers" this square. It's the busiest address in Bologna, so plan around the crowds rather than expecting to dodge them. Sit on the basilica's broad stone steps rather than paying for a café seat if you just want to watch the square; it's what everyone does, tourists and Bolognesi alike. If you do want a coffee or spritz at one of the perimeter bars, know that table service at a prime piazza-facing seat costs noticeably more than standing at the bar. Order "al banco" (at the counter) the way locals do for a quick, cheap espresso, and reserve the table seats for when you actually want to linger.
 
 Cash and card are both fine everywhere. Skip the pushy street vendors selling selfie sticks and roses; a polite "no, grazie" and continuing to walk works fine. And don't skip Piazza del Nettuno through the passage by Palazzo del Podestà, most people only see the main square and miss the fountain a few steps away.
 

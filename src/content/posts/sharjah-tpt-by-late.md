@@ -83,7 +83,7 @@ The "trendy" tag fits: expect considered interiors, a photogenic plating style, 
 
 ## Getting there
 
-TPT by Late is located within Misk, Muwaileh Commercial, Sharjah (inland from the city's historic core and closer to the University City and Sharjah Airport side of town. There's no metro system in Sharjah, so the practical way in is by car or taxi/ride-hailing app (Careem and Uber both operate widely across Sharjah and Dubai). If coming from Dubai, the drive typically runs via Sheikh Mohammed Bin Zayed Road, exiting toward Muwaileh) allow extra time during rush hour, since this corridor connecting the two emirates gets congested morning and evening on weekdays.
+TPT by Late is located within Misk, Muwaileh Commercial, Sharjah, inland from the city's historic core and closer to the University City and Sharjah Airport side of town. There's no metro system in Sharjah, so the practical way in is by car or taxi/ride-hailing app (Careem and Uber both operate widely across Sharjah and Dubai). If coming from Dubai, the drive typically runs via Sheikh Mohammed Bin Zayed Road, exiting toward Muwaileh. Allow extra time during rush hour, since this corridor connecting the two emirates gets congested morning and evening on weekdays.
 
 Muwaileh Commercial developments are generally low-rise and spread out, so plug the exact address into your map app rather than navigating by landmark alone, and expect on-site or street parking typical of Sharjah's newer commercial pockets.
 

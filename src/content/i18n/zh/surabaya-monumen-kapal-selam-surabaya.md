@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: surabaya-monumen-kapal-selam-surabaya
-srcHash: 'ae38ead7ffa6'
+srcHash: 'bc9e5d9ff16c'
 title: 潜艇纪念馆：泗水旅行指南
 description: 潜艇纪念馆（Monkasel）是一艘真正退役的苏联制潜艇“帕索帕蒂号”（KRI Pasopati 410），如今搁浅在泗水市中心的普穆达路（Jl. Pemuda）上，被改造成一座可供参观的博物馆。
 quickAnswer: 潜艇纪念馆（Monkasel）是一艘真正退役的苏联制潜艇“帕索帕蒂号”（KRI Pasopati 410），搁浅停放在泗水市中心的普穆达路（Jl. Pemuda）上，被改造成一座可供步行参观的博物馆。穿行狭窄的艇身大约需要45到60分钟，之后可以到旁边沿河的公园里的咖啡馆放松一下。由于这里与通迦安广场（Tunjungan Plaza）和青年会堂（Balai Pemuda）同处市中心一带，顺路一起游览十分方便。

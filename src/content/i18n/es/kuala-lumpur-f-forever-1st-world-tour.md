@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-f-forever-1st-world-tour
-srcHash: 'ded36acd9cd1'
+srcHash: '5923199f8c6a'
 title: 'F✦FOREVER en Kuala Lumpur: lo esencial de su primera gira mundial'
 description: El supergrupo F✦FOREVER, que reunió a Jerry Yan, Van Ness Wu y Vic Chou (célebres por F4) con Ashin, de Mayday, tenía previsto llevar su primera gira mundial al Axiata Arena de Bukit Jalil, en Kuala Lumpur, el 7 de agosto de 2026.
 quickAnswer: El supergrupo F✦FOREVER, que reunió a Jerry Yan, Van Ness Wu y Vic Chou (célebres por F4) con Ashin, de Mayday, tenía previsto llevar su primera gira mundial al Axiata Arena de Bukit Jalil, en Kuala Lumpur, el 7 de agosto de 2026. Las entradas se vendieron a través del promotor oficial y de sus distribuidores autorizados.

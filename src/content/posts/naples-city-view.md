@@ -82,6 +82,6 @@ Because it's tucked into the upper reaches of Vomero, you're a short walk from P
 
 ## How to visit like a local
 
-There's no ticket, no gate, and no set hours (it's a public roadside viewpoint, so you simply walk up and look. Because it sees so little foot traffic compared to the paid terraces nearby, there's no queue etiquette to worry about: you won't be jostling for space at a railing. The mistake visitors make is treating Vomero as a box to tick between funicular rides) locals treat it as a neighborhood to slow down in, stopping for a coffee standing at a bar counter (a euro or two, paid at the register first) before or after the walk.
+There's no ticket, no gate, and no set hours. It's a public roadside viewpoint, so you simply walk up and look. Because it sees so little foot traffic compared to the paid terraces nearby, there's no queue etiquette to worry about: you won't be jostling for space at a railing. The mistake visitors make is treating Vomero as a box to tick between funicular rides. Locals treat it as a neighborhood to slow down in, stopping for a coffee standing at a bar counter (a euro or two, paid at the register first) before or after the walk.
 
 Wear shoes that can handle uneven pavement and a real gradient; this is a hill neighborhood, not a flat old-town stroll. If you want the photo without a single stranger in frame, this is the spot the crowds haven't found yet. Go before that changes.

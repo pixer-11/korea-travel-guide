@@ -49,7 +49,7 @@ John Steinbeck's 1953 essay for Harper's Bazaar, written after a stay here, help
 
 ## Getting there
 
-There's no train station in Positano (the nearest railway stops are Naples or Salerno, from which most visitors continue by road or sea. The classic approach is the SITA Sud bus along the SS163 Amalfitana coastal road, connecting Positano with Sorrento, Amalfi, and Salerno; buy tickets before boarding at a tabacchi or bar, since they aren't sold onboard. Between roughly April and October, ferries and hydrofoils run from Sorrento, Amalfi, Salerno, Naples, and Capri directly into Positano's small harbor) often faster and far more scenic than the bus, though seas can cancel sailings in bad weather.
+There's no train station in Positano. The nearest railway stops are Naples or Salerno, from which most visitors continue by road or sea. The classic approach is the SITA Sud bus along the SS163 Amalfitana coastal road, connecting Positano with Sorrento, Amalfi, and Salerno; buy tickets before boarding at a tabacchi or bar, since they aren't sold onboard. Between roughly April and October, ferries and hydrofoils run from Sorrento, Amalfi, Salerno, Naples, and Capri directly into Positano's small harbor, often faster and far more scenic than the bus, though seas can cancel sailings in bad weather.
 
 Driving is possible but discouraged: parking is scarce and expensive, and the coastal road is narrow with switchbacks and heavy summer traffic. If you do drive, expect to leave the car in a paid garage near the top of town and walk down.
 

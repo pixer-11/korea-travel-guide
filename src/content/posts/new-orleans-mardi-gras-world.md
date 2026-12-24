@@ -77,7 +77,7 @@ Step through the doors and the scale hits you first: 400,000 square feet of work
 
 ## Getting there
 
-The address is 1380 Port of New Orleans Place, tucked behind the Ernest N. Morial Convention Center on the Mississippi's edge (an easy 10 to 15-minute walk from the Warehouse District or a short ride from the French Quarter. Most visitors either walk along the riverfront path from the Convention Center (following the levee, you'll see the building's signage before you reach it) or take the free shuttle that Mardi Gras World runs from a pickup point near Riverwalk and the Spanish Plaza) check with your hotel concierge or the venue for the current shuttle schedule, since these details shift.
+The address is 1380 Port of New Orleans Place, tucked behind the Ernest N. Morial Convention Center on the Mississippi's edge, an easy 10 to 15-minute walk from the Warehouse District or a short ride from the French Quarter. Most visitors either walk along the riverfront path from the Convention Center (following the levee, you'll see the building's signage before you reach it) or take the free shuttle that Mardi Gras World runs from a pickup point near Riverwalk and the Spanish Plaza. Check with your hotel concierge or the venue for the current shuttle schedule, since these details shift.
 
 If you'd rather not walk, a short rideshare from the Quarter or the Garden District runs only a few minutes given the light traffic along the riverfront.
 

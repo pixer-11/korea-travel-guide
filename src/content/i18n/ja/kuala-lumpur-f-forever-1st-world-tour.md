@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kuala-lumpur-f-forever-1st-world-tour
-srcHash: 'ded36acd9cd1'
+srcHash: '5923199f8c6a'
 title: F✦FOREVER 1st World Tour クアラルンプール公演の基本情報
 description: F4のジェリー・イェン、ヴァネス・ウー、ヴィック・チョウの3人がMayday（五月天）のアシンと組んだスーパーグループ、F✦FOREVER。その1st World Tourのクアラルンプール公演は、2026年8月7日にブキ・ジャリルのアシアタ・アリーナ（Axiata Arena）で予定されていました。
 quickAnswer: F✦FOREVERは、F4で知られるジェリー・イェン、ヴァネス・ウー、ヴィック・チョウの3人と、Mayday（五月天）のアシンによるスーパーグループです。1st World Tourのクアラルンプール公演は、2026年8月7日にブキ・ジャリルのアシアタ・アリーナ（Axiata Arena）で予定されていました。チケットは公式プロモーターと、その正規チケット販売パートナーが販売していました。

@@ -37,6 +37,7 @@ faq:
     a: Not always. Fringe work is often contemporary and confrontational, and some performances carry age advisories under Singapore's classification rules. The advisory for each show appears in the programme listing and is enforced at entry.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Twelve days of contemporary work
@@ -60,7 +61,7 @@ The two areas are roughly a 15-minute walk apart along Bras Basah Road. Many fes
 
 Waterloo Street itself is part of the experience. Centre 42 and Stamford Arts Centre stand on the street. Further up, Kwan Im Thong Hood Cho Temple draws a steady stream of worshippers. Flower and joss-stick sellers line the pavement outside, and you'll hear fortune sticks rattling as you pass.
 
-Bugis Street market and the Singapore Art Museum's area are close by for the gap between shows. At Esplanade, the waterfront promenade faces Marina Bay Sands across the water. January falls in the northeast monsoon season, so heavy afternoon showers are common. The covered walkways around both areas help.
+Bugis Street market and the National Museum of Singapore are close by for the gap between shows. At Esplanade, the waterfront promenade faces Marina Bay Sands across the water. January falls in the northeast monsoon season, so heavy afternoon showers are common. The covered walkways around both areas help.
 
 ## Fringe-night etiquette in Singapore
 

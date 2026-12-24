@@ -113,7 +113,7 @@ Asok BTS/MRT interchange is also within reach if you're coming from the Sukhumvi
 
 ## What to see and eat
 
-Inside, the multi-tiered layout means every visit can feel different depending on where you're seated (ground-floor tables sit closer to the greenery walls, while upper platforms lean into the "treehouse" framing with wooden beams and rope details overhead. Expect a menu that spans café standards (specialty coffee, fruit-forward drinks, desserts) through to more substantial Thai and Western dinner plates and a cocktail list once the sun goes down, which is why the "Cafe & Bar" name fits) it functions as a laid-back daytime coffee stop and shifts into a bar-lounge atmosphere by night.
+Inside, the multi-tiered layout means every visit can feel different depending on where you're seated. Ground-floor tables sit closer to the greenery walls, while upper platforms lean into the "treehouse" framing with wooden beams and rope details overhead. Expect a menu that spans café standards (specialty coffee, fruit-forward drinks, desserts) through to more substantial Thai and Western dinner plates and a cocktail list once the sun goes down, which is why the "Cafe & Bar" name fits. It functions as a laid-back daytime coffee stop and shifts into a bar-lounge atmosphere by night.
 
 Portions and presentation tend to be styled for the aesthetic as much as the palate, so come as much for the ambience as for a specific dish. Because exact menu items and prices shift seasonally, treat any online menu as a rough guide and confirm current offerings and prices on arrival.
 

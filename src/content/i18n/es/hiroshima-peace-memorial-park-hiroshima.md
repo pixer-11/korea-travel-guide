@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-peace-memorial-park-hiroshima
-srcHash: 'd6e8205fd0a6'
+srcHash: '8f98a696fbd4'
 title: 'Parque Memorial de la Paz: Guía de viaje de Hiroshima'
 description: El Parque Memorial de la Paz se encuentra en un delta triangular en el centro de Hiroshima, a 15 minutos en tranvía desde la estación de Hiroshima.
 quickAnswer: El Parque Memorial de la Paz se encuentra en un delta triangular en el centro de Hiroshima, a 15 minutos en tranvía desde la estación de Hiroshima. Reserva entre 2 y 3 horas para recorrer los terrenos, ver la Cúpula de la Bomba Atómica al otro lado del río y visitar el Museo Memorial de la Paz; ve a primera hora de la mañana o a última de la tarde para evitar las aglomeraciones de grupos turísticos y el calor del verano. La entrada al parque en sí es gratuita y está abierto todo el año.
@@ -46,6 +46,6 @@ El propio 6 de agosto atrae grandes multitudes por la Ceremonia Conmemorativa de
 
 ## Alrededores y consejos
 
-El famoso okonomiyaki de Hiroshima —con capas de fideos, a diferencia de la versión de Osaka— se encuentra fácilmente en los callejones gastronómicos de Nagata-ya u Okonomimura, a poca distancia en tranvía. El Jardín Shukkeien, un jardín paisajístico de la era Edo, y el Castillo de Hiroshima están a unos 20 minutos a pie o a un corto trayecto en tranvía o autobús, lo que los convierte en una combinación natural de medio día con el parque.
+El famoso okonomiyaki de Hiroshima —con capas de fideos, a diferencia de la versión de Osaka— se encuentra fácilmente en los callejones gastronómicos de Nagata-ya u Okonomimura, a poca distancia en tranvía. El Jardín Shukkeien, un jardín paisajístico de la era Edo, y el Castillo de Hiroshima están a unos 20 minutos a pie o a un corto trayecto en tranvía o autobús, lo que los convierte en una combinación natural de medio día con el parque. La torre principal del castillo cerró al público en marzo de 2026; el foso y el recinto siguen abiertos.
 
 La isla de Miyajima y su famoso torii flotante son un complemento popular, alcanzable mediante una combinación de tranvía y ferry o en ferry directo de JR desde la estación de Hiroshima en menos de una hora.

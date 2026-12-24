@@ -39,7 +39,7 @@ faq:
     a: The Parque del Retiro is a short walk west, and the Las Ventas bullring is a little further east along Calle de Alcalá. The bars and restaurants around Calle de Goya are where most fans have a drink and tapas before the show.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-01'
 ---
 
@@ -107,6 +107,6 @@ A few words of Spanish help:
 
 January in Madrid is dry, bright and cold. Clear nights often drop close to freezing. That's when queuing outside starts to feel long. Concertgoers usually wear layers they can carry inside, because a full arena gets warm.
 
-The area has plenty to fill an afternoon before the show. The Parque del Retiro begins a short walk west along Calle de O'Donnell or Calle de Alcalá, and the Crystal Palace and the boating lake are both inside it. Further east along Alcalá, the Las Ventas bullring is worth seeing for its neo-Mudéjar brick facade alone.
+The area has plenty to fill an afternoon before the show. The Parque del Retiro begins a short walk west along Calle de O'Donnell or Calle de Alcalá, and the boating lake is inside it. The Crystal Palace, in the same park, is closed for restoration. Further east along Alcalá, the Las Ventas bullring is worth seeing for its neo-Mudéjar brick facade alone.
 
 Calle de Serrano and the streets around it are Salamanca's main shopping strip. The grid of side streets between Goya and Velázquez is full of bars, cafés and restaurants that stay busy well past midnight. After a Muse show, that's where much of the crowd ends up.

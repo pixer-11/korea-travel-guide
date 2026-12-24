@@ -83,6 +83,6 @@ Old Phuket Town gets genuinely hot by midday, and the streets around the museum 
 
 ## How to visit like a local
 
-Treat this as an unhurried browse rather than a box to tick (45 to 75 minutes is realistic if you actually read the panels. Admission is inexpensive by international museum standards, and payment is typically cash or card at the entrance desk; bring some small bills just in case. There's no need to book ahead) this isn't a timed-entry attraction, and lines rarely form.
+Treat this as an unhurried browse rather than a box to tick. 45 to 75 minutes is realistic if you actually read the panels. Admission is inexpensive by international museum standards, and payment is typically cash or card at the entrance desk; bring some small bills just in case. There's no need to book ahead. This isn't a timed-entry attraction, and lines rarely form.
 
 Dress is casual, though as with most Thai cultural sites, avoid overly skimpy clothing out of respect for the building's heritage status. The most common visitor mistake is treating it as a quick five-minute photo stop and rushing through. The real value here is slowing down in the courtyard café and letting the architecture and family stories sink in before you continue exploring the rest of Old Town on foot.

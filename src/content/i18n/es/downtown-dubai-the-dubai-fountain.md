@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: downtown-dubai-the-dubai-fountain
-srcHash: '6fdf36aa65b1'
+srcHash: '69b9211f605c'
 title: 'La Fuente de Dubái: Guía de viaje de Downtown Dubái (4,8★)'
 description: La Fuente de Dubái (The Dubai Fountain) actúa en el lago artificial a los pies del Burj Khalifa, con chorros que alcanzan hasta 140 metros al ritmo de la música y las luces de colores. 4,8★ (139.098 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: 'La Fuente de Dubái actúa en el lago artificial a los pies del Burj Khalifa, con chorros que alcanzan hasta 140 metros al ritmo de la música y las luces de colores. Los espectáculos se realizan por la noche cada 30 minutos, y verlos desde el paseo marítimo es gratis: llega al menos 20 minutos antes para conseguir un buen sitio junto a la barandilla. Es una de las atracciones más concurridas de Downtown Dubái, así que conviene planificar la visita teniendo en cuenta las multitudes en lugar de esperar tranquilidad.'
+quickAnswer: 'La Fuente de Dubái actúa en el lago artificial a los pies del Burj Khalifa, con chorros que alcanzan hasta 140 metros al ritmo de la música y las luces de colores. Los espectáculos nocturnos son cada 30 minutos, de 18:00 a 23:00, hay otros dos a primera hora de la tarde y verlos desde el paseo marítimo es gratis: llega al menos 20 minutos antes para conseguir un buen sitio junto a la barandilla. Es una de las atracciones más concurridas de Downtown Dubái, así que conviene planificar la visita teniendo en cuenta las multitudes en lugar de esperar tranquilidad.'
 faq:
   - q: ¿Cuánto cuesta ver La Fuente de Dubái?
     a: Verla desde el paseo marítimo es gratis. Existen opciones de pago si quieres asiento garantizado, como una mesa en un restaurante frente al agua o un paseo en barco por la fuente, pero no se necesita entrada para simplemente colocarte junto a la barandilla.
   - q: ¿A qué hora empiezan los espectáculos?
-    a: Las actuaciones se realizan por la noche, aproximadamente cada 30 minutos una vez que se pone el sol. No hay espectáculo diurno, así que planifica tu visita para después del anochecer.
+    a: 'Los espectáculos nocturnos son todos los días de 18:00 a 23:00, cada 30 minutos. También hay dos a primera hora de la tarde: a las 13:00 y a las 13:30 de sábado a jueves, y a las 14:00 y a las 14:30 los viernes. Las luces de colores solo se ven cuando ya ha oscurecido. El horario puede cambiar en torno a Año Nuevo y durante el Ramadán: en años anteriores no hubo espectáculos diurnos en ese mes y los nocturnos empezaban pasadas las 19:30. Se espera que el Ramadán de 2027 comience hacia el 8 de febrero, así que consulta el horario de Emaar si vas en esas fechas.'
   - q: ¿Cuánto tiempo debería dedicarle a la fuente?
     a: La mayoría de los visitantes calcula entre 30 y 45 minutos, suficiente para ver una o dos actuaciones completas y encontrar antes un buen punto de observación.
   - q: ¿Cómo llego a La Fuente de Dubái en metro?
@@ -36,16 +36,16 @@ El principal atractivo es la coreografía en sí: el agua traza arcos, gira y se
 
 Algunas cosas que conviene saber antes de ver el espectáculo:
 
-- Los shows suelen realizarse cada 30 minutos por la noche, y continúan hasta bien entrada la noche
+- Los shows nocturnos son cada 30 minutos, de 18:00 a 23:00; los dos de la tarde son a las 13:00 y a las 13:30, o a las 14:00 y a las 14:30 los viernes
 - Cada actuación dura varios minutos, así que si te quedas puedes disfrutar de dos o tres canciones
 - Las mejores vistas se obtienen desde el paseo junto al lago, justo frente al Burj Khalifa, o desde una mesa en alguno de los restaurantes frente al agua
-- Un paseo entablado permite recorrer casi todo el perímetro del lago para verlo desde distintos ángulos
+- Camina por el paseo, que es gratuito, para verla desde distintos ángulos, o compra una entrada para el Dubai Fountain Boardwalk, una pasarela flotante que llega a 9 metros de la fuente
 
 Más allá del espectáculo, vale la pena pasear con calma por la plaza que lo rodea: el Burj Khalifa se alza justo detrás del lago, y las entradas a la cascada y al souk del Dubai Mall están a solo unos pasos.
 
 ## Cuándo ir
 
-La fuente actúa por la noche, así que planifica tu visita para después de la puesta de sol. El calor del desierto también hace que la noche sea la opción más cómoda durante la mayor parte del año, especialmente entre primavera y otoño.
+Si puedes, ve después de la puesta de sol. Es cuando se ven las luces de colores, y el calor del desierto hace que la noche sea la opción más cómoda durante la mayor parte del año, especialmente entre primavera y otoño. Si solo vas a estar en el Dubai Mall en pleno día, puedes ver en su lugar uno de los dos shows de la tarde.
 
 Al ser uno de los lugares más visitados de la ciudad, el paseo marítimo se llena rápidamente en los treinta minutos previos al espectáculo. Las noches de fin de semana y los días festivos atraen a las multitudes más grandes, así que una visita entre semana te dará más espacio junto a la barandilla.
 

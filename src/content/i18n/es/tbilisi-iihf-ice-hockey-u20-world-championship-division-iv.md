@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-iihf-ice-hockey-u20-world-championship-division-iv
-srcHash: '649fe99a9a98'
+srcHash: '1e4bf8f3b570'
 title: 'Campeonato Mundial Sub-20 de Hockey sobre Hielo de la IIHF, División IV: fechas, entradas y sede (Tiflis)'
 description: Las fechas del Campeonato Mundial Sub-20 de Hockey sobre Hielo de la IIHF, División IV, son del 10 al 16 de enero de 2027, en Tiflis (Georgia).
 quickAnswer: Las fechas del Campeonato Mundial Sub-20 de Hockey sobre Hielo de la IIHF, División IV, son del 10 al 16 de enero de 2027, en Tiflis (Tbilisi), Georgia. El torneo corre a cargo de la Federación Internacional de Hockey sobre Hielo, que publica en iihf.com el calendario de partidos, los datos de la sede y la información sobre las entradas. Esa misma semana incluye el Año Nuevo Viejo georgiano, en la noche del 13 al 14 de enero, de modo que las veladas en Tiflis justifican el viaje tanto como el hockey.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay algún otro acontecimiento en Tiflis esa semana?
     a: Sí. El Año Nuevo Viejo georgiano (Dzveli Akhali Tseli) corresponde a la noche del 13 al 14 de enero, en plena semana del torneo. Las familias se reúnen en torno a comidas festivas y en los barrios residenciales se lanzan fuegos artificiales.
   - q: ¿Qué ver entre partido y partido?
-    a: Los baños sulfurosos con cúpulas de Abanotubani, la fortaleza de Narikala (a pie o en el teleférico que sale del parque Rike), los museos de la avenida Rustaveli y el mercadillo del Puente Seco (Dry Bridge) quedan todos muy cerca unos de otros, en el centro.
+    a: Los baños sulfurosos con cúpulas de Abanotubani, la cresta con la estatua de la Madre de Georgia (a pie o en el teleférico que sale del parque Rike), los museos de la avenida Rustaveli y el mercadillo del Puente Seco (Dry Bridge) quedan todos muy cerca unos de otros, en el centro. La fortaleza de Narikala está cerrada por restauración.
 ---
 
 ## Una semana de hockey juvenil en el Cáucaso
@@ -52,7 +52,7 @@ Todo este periodo de fiestas marca el ritmo de la ciudad. A principios de enero,
 
 En enero hace frío en Tiflis: las temperaturas suelen rondar los cero grados y a veces la nieve espolvorea las colinas. Precisamente ese frío hace aún más apetecible el placer más antiguo de la ciudad. Al pie del casco antiguo se encuentran los baños sulfurosos de Abanotubani, con sus cúpulas de ladrillo, alimentados por las aguas termales que dieron nombre a Tiflis.
 
-Desde Abanotubani se puede subir a pie hasta la fortaleza de Narikala. La otra opción es el teleférico que parte del parque Rike y cruza el río Kurá (Mtkvari). Arriba, la estatua de la Madre de Georgia (Kartlis Deda) contempla los tejados de terracota y los balcones de madera tallada.
+Desde Abanotubani se puede subir a pie hasta la cresta contigua a la fortaleza de Narikala, que está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026. La otra opción es el teleférico que parte del parque Rike y cruza el río Kurá (Mtkvari). Arriba, la estatua de la Madre de Georgia (Kartlis Deda) contempla los tejados de terracota y los balcones de madera tallada.
 
 Para una tarde corta entre partidos:
 

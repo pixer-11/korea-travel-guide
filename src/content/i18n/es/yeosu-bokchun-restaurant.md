@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yeosu-bokchun-restaurant
-srcHash: 'fb700525bae9'
+srcHash: '2084c06c4a37'
 title: 'Restaurante Bokchun: dónde comer en Yeosu'
 description: En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan.
 quickAnswer: 'En el casco antiguo de Yeosu, en la zona de Gyodong, el Restaurante Bokchun lleva años sirviendo una contundente cocina casera al estilo de Jeolla del Sur (Jeollanam-do). Su fama se debe sobre todo a sus guisos de pescado y a sus abundantes surtidos de banchan. Tiene una puntuación de 4.2 sobre 941 reseñas y precios moderados. Conviene ir a almorzar un día laborable: así se evita la aglomeración de la cena y los banchan se sirven en su punto más fresco. Calcule entre 45 y 60 minutos y aproveche para pasear después por las calles de mercado cercanas de Jongpo o de Gyodong.'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: deira-abra-dubai
-srcHash: 'a446d707a613'
+srcHash: 'c9d6bbe5c5f3'
 title: 'Abra de Dubái: guía de viaje de Deira (4.7★)'
 description: 'La abra de Deira cruza la ría de Dubái (Dubai Creek) las 24 horas por una tarifa muy económica y, en unos cinco a diez minutos, le deja en Al Seef o Al Fahidi, en la orilla de Bur Dubai. 4.7★ (613 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La abra de Deira funciona las 24 horas y cruza la ría de Dubái (Dubai Creek) por una tarifa muy económica. En unos cinco a diez minutos llega a Al Seef o Al Fahidi, en la orilla de Bur Dubai. Si va un fin de semana entre las 8am y las 10am, encontrará la barca casi vacía y una luz matinal muy suave. Conviene evitar la franja de 6pm–11pm, cuando a todo el mundo se le ocurre lo mismo y se forman aglomeraciones.
@@ -46,7 +46,7 @@ La travesía dura entre cinco y diez minutos y, según la línea que tome, termi
 
 Aquí el gran atractivo no es ningún monumento, sino la propia ría. En ambas orillas se amarran dhows de madera en filas de tres y cuatro, que todavía se cargan a mano con toda clase de mercancías con destino a Irán y África Oriental, desde aparatos de aire acondicionado hasta fideos instantáneos.
 
-Si mira hacia Deira, verá los minaretes y los tejados bajos del zoco del oro. Delante van apareciendo el barrio de Al Fahidi, en Bur Dubai, y las murallas del fuerte que alberga el Museo de Dubái. De noche, las guirnaldas de bombillas de los dhows se reflejan en el agua y la llamada a la oración de las mezquitas ribereñas se propaga nítida sobre la superficie.
+Si mira hacia Deira, verá los minaretes y los tejados bajos del zoco del oro. Delante van apareciendo el barrio de Al Fahidi, en Bur Dubai, y las murallas del Fuerte Al Fahidi. De noche, las guirnaldas de bombillas de los dhows se reflejan en el agua y la llamada a la oración de las mezquitas ribereñas se propaga nítida sobre la superficie.
 
 Antes de embarcar puede dar un paseo por el zoco de las especias, en la orilla de Deira, o, al desembarcar, recorrer el zoco de los tejidos (Textile Souk) de Bur Dubai. Cada uno queda a dos minutos a pie de su muelle.
 

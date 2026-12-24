@@ -102,7 +102,7 @@ Driving in, expect to pay for parking in the pier's own lots or the beach lots j
 
 ## What to see and do
 
-Start at the arch (the pier's illuminated sign is the classic photo, best taken looking east with the mountains behind it. Walk the length of the pier toward the water, where anglers cast lines off the end rail without a fishing license required (California state law exempts public piers). Pacific Park's rides run on separate ticket pricing from general pier admission, which is free) you only pay if you ride or go into the aquarium.
+Start at the arch. The pier's illuminated sign is the classic photo, best taken looking east with the mountains behind it. Walk the length of the pier toward the water, where anglers cast lines off the end rail without a fishing license required (California state law exempts public piers). Pacific Park's rides run on separate ticket pricing from general pier admission, which is free. You only pay if you ride or go into the aquarium.
 
 Budget an hour just to wander, longer if kids want rides or you want to sit with fish tacos or ice cream and watch the surfers below. The aquarium is small, easily done in 30–45 minutes, and a good option if the midday sun gets intense.
 

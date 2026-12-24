@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yeosu-bokchun-restaurant
-srcHash: 'fb700525bae9'
+srcHash: '2084c06c4a37'
 title: 福春食堂：丽水吃什么
 description: 福春食堂（Bokchun Restaurant）位于丽水老城区校洞一带，是一家开了多年的本地老店。店里做的是实在的全罗南道家常菜，尤以鱼类炖汤和满桌小菜出名。
 quickAnswer: 福春食堂（Bokchun Restaurant）位于丽水老城区校洞一带，是一家开了多年的本地老店。店里做的是实在的全罗南道家常菜，尤以鱼类炖汤和满桌小菜出名。店铺在941条评价中拿到4.2分，价位中等。最好挑工作日中午去，既能避开晚餐高峰，小菜也最新鲜。用餐预留45–60分钟即可，饭后可以顺路逛逛附近的钟浦和校洞市场街。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-la-oreja-de-van-gogh-concert-madrid
-srcHash: 'f45a4e6e0c46'
+srcHash: '271380878043'
 title: 'Concierto de La Oreja de Van Gogh en Madrid: fechas, entradas y recinto'
 description: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Será la sexta vez que el grupo actúa en este recinto.
 quickAnswer: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Es la sexta actuación del grupo en este recinto y forma parte del «Tantas cosas que contar Tour 2026». Las entradas y la información del evento se publican en movistararena.es. Justo al lado del pabellón está la estación de metro de Goya (líneas 2 y 4).
@@ -77,6 +77,6 @@ Algunas costumbres que conviene conocer:
 
 El entorno del pabellón es un barrio residencial acomodado de Madrid, con altos edificios de viviendas de balcones de hierro, bares de barrio y cafeterías. La **calle de Goya**, flanqueada por tiendas y bares de tapas, lleva directamente hasta el recinto. Las noches de concierto, esos bares se llenan de seguidores con camisetas de la gira desde primera hora de la tarde.
 
-Al sur, a poca distancia a pie, está el **parque del Retiro**. En invierno cierra al anochecer, así que es mejor visitarlo de día para ver el Palacio de Cristal y el estanque. Su horario varía a lo largo del año, y la web del Ayuntamiento publica el vigente.
+Al sur, a poca distancia a pie, está el **parque del Retiro**. En invierno cierra a las 22:00, así que es mejor ver el estanque y las exposiciones gratuitas del Palacio de Velázquez antes del concierto. El Palacio de Cristal está cerrado por restauración. El horario del parque varía a lo largo del año, y la web del Ayuntamiento publica el vigente.
 
 Al nordeste del pabellón se puede llegar caminando a la plaza de toros de **Las Ventas** y al pequeño **parque de la Fuente del Berro**. Después del concierto, los bares de la calle de Alcalá y de la zona de Manuel Becerra cierran tarde, como corresponde a una ciudad en la que la medianoche se considera temprano.

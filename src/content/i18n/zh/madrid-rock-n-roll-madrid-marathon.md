@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-rock-n-roll-madrid-marathon
-srcHash: '02f78d879da1'
+srcHash: 'e7a9643fa7bc'
 title: 马德里摇滚马拉松：比赛日期、报名与场地（马德里）
 description: 2026年马德里摇滚马拉松预计于2026年下半年举行。
 quickAnswer: 2026年马德里摇滚马拉松（Rock 'n' Roll Madrid Marathon）预计于2026年下半年举行。比赛的具体日期、报名通道（也就是跑者的“门票”）和赛道图，都以摇滚马拉松系列赛（Rock 'n' Roll Running Series）官网公布的信息为准。按照惯例，赛道会穿过马德里市中心，终点设在丽池公园（El Retiro）旁边。在路边观赛不收费。
@@ -15,7 +15,7 @@ faq:
   - q: 马德里的赛道难跑吗？
     a: 和许多大城市马拉松相比，这里的坡要多一些。马德里海拔约650米，而且到了比赛后半程，赛道通常要从曼萨纳雷斯河一带一路爬坡，回到丽池公园。
   - q: 终点附近有什么好去处？
-    a: 丽池公园里有可以划船的大池塘，还有水晶宫（Palacio de Cristal）。公园一角就是阿尔卡拉门（Puerta de Alcalá），往西走一小段就到普拉多博物馆（Museo del Prado）。
+    a: 丽池公园里有可以划船的大池塘，还有免费看展的贝拉斯克斯宫（Palacio de Velázquez）。水晶宫（Palacio de Cristal）正在闭馆修复。公园一角就是阿尔卡拉门（Puerta de Alcalá），往西走一小段就到普拉多博物馆（Museo del Prado）。
 ---
 
 ## 卡斯蒂利亚纳大街上的现场音乐
@@ -73,7 +73,7 @@ faq:
 终点附近步行可达的地方有：
 
 - **大池塘（Estanque Grande）**，可以划船的大湖，岸边有带柱廊的阿方索十二世纪念碑
-- **水晶宫（Palacio de Cristal）**，建于1887年的玻璃铁架展馆，旁边有一方小池塘
+- **贝拉斯克斯宫（Palacio de Velázquez）**，索菲亚王后艺术中心的展馆，免费参观。附近的玻璃铁架建筑水晶宫（Palacio de Cristal）正在闭馆修复，工程预计2027年结束
 - **阿尔卡拉门（Puerta de Alcalá）**，18世纪的花岗岩城门，位于公园西北角
 - **普拉多博物馆（Museo del Prado）**，在公园西边，沿普拉多大道（Paseo del Prado）走过去就到
 

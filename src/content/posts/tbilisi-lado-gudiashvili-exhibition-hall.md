@@ -52,6 +52,7 @@ faq:
     a: "It is a small, quiet gallery that many visitors to Tbilisi walk past, so crowds are rarely a problem. The more common mistake is arriving on a Monday, when it is closed."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Lado Gudiashvili Street drops away from Freedom Square into older Tbilisi: carved wooden balconies, uneven paving, plaster in a dozen shades of ochre. Number 11 is easy to miss. Behind the door is an exhibition hall named for one of Georgia's most distinctive twentieth-century painters, and it is the sort of place you can still have nearly to yourself.
@@ -115,4 +116,4 @@ Because this is a quiet hall that most visitors to Tbilisi walk past, you rarely
 
 After the gallery, stay a while in the streets around it. Gudiashvili Square and the lanes nearby are one of the most photographed corners of old Tbilisi. Look for wooden balconies and the occasional courtyard glimpsed through an open gate. Keep courtyards in mind as private homes, and don't wander into them uninvited.
 
-From here, Sololaki's grand nineteenth-century merchant houses are a few blocks away, many with painted entrance halls. Downhill, Kote Afkhazi (Leselidze) Street leads towards the sulphur baths of Abanotubani and the cable car up to Narikala Fortress. The gallery works best as a quiet first stop before those busier sights.
+From here, Sololaki's grand nineteenth-century merchant houses are a few blocks away, many with painted entrance halls. Downhill, Kote Afkhazi (Leselidze) Street leads towards the sulphur baths of Abanotubani and the cable car up to the Narikala ridge. The fortress there is closed for restoration, with no reopening date announced as of December 2026. The gallery works best as a quiet first stop before those busier sights.

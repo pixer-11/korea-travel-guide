@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-bigbang-taipei-dome
-srcHash: '6244297d31db'
+srcHash: '23a8cd55bb31'
 title: 'BIGBANG en el Taipei Dome: fechas, entradas y recinto (Taipéi)'
 description: BIGBANG anunció dos conciertos en el Taipei Dome, situado en el distrito de Xinyi de Taipéi, para el 10 y el 11 de octubre de 2026.
 quickAnswer: Las fechas anunciadas para los dos conciertos de BIGBANG en el Taipei Dome, en el distrito de Xinyi de Taipéi, eran el 10 y el 11 de octubre de 2026. La forma más sencilla de llegar es la línea azul del metro (MRT) hasta la estación Sun Yat-sen Memorial Hall, cuya salida 5 comunica directamente con el estadio. El 10 de octubre coincide, además, con la fiesta nacional de Taiwán.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Podían afectar la lluvia o un tifón al concierto?
     a: El Taipei Dome tiene techo fijo, de modo que la lluvia no interrumpe ningún espectáculo. Los tifones, en cambio, pueden alterar el transporte en Taipéi u obligar a cambiar el calendario, y octubre forma parte del tramo final de la temporada de tifones.
   - q: ¿Qué hay cerca del Taipei Dome?
-    a: Justo al lado se encuentra el Parque Cultural y Creativo de Songshan; el Memorial de Sun Yat-sen queda a poca distancia a pie hacia el sur, y el Taipei 101, a unos 20 minutos caminando. Para cenar tarde, el mercado nocturno de la calle Raohe está a un corto trayecto en taxi.
+    a: Justo al lado se encuentra el Parque Cultural y Creativo de Songshan; el parque que rodea el Memorial de Sun Yat-sen queda a poca distancia a pie hacia el sur (el edificio está cerrado por reforma), y el Taipei 101, a unos 20 minutos caminando. Para cenar tarde, el mercado nocturno de la calle Raohe está a un corto trayecto en taxi.
 ---
 
 ## Dos noches bajo el nuevo techo de Taipéi
@@ -67,8 +67,8 @@ En Taiwán las normas sobre entradas y transporte se toman muy en serio, y los d
 El estadio se encuentra en uno de los barrios de Taipéi más agradables para aprovechar una tarde libre.
 
 - **Parque Cultural y Creativo de Songshan (Songshan Cultural and Creative Park):** justo al lado, en una antigua fábrica de tabaco de la década de 1930. Alberga tiendas de diseño, exposiciones y la librería y tienda Eslite Spectrum.
-- **Memorial de Sun Yat-sen (Sun Yat-sen Memorial Hall):** a un corto paseo hacia el sur, con un gran pabellón de aire monumental y una amplia explanada. Allí tiene lugar el cambio de guardia.
-- **Taipei 101:** a unos 20 minutos a pie o, desde la zona de Taipei City Hall, a dos paradas por la línea roja hasta Xiangshan.
+- **Memorial de Sun Yat-sen (Sun Yat-sen Memorial Hall):** a un corto paseo hacia el sur. El edificio está cerrado por reforma desde el 26 de febrero de 2024 y el cambio de guardia se suspendió entonces. Está previsto que las obras sigan en 2027 y no se ha anunciado fecha de reapertura. El parque que lo rodea permanece abierto.
+- **Taipei 101:** a unos 20 minutos a pie.
 - **Mercado nocturno de la calle Raohe (Raohe Street Night Market):** a un breve trayecto en taxi o autobús hacia el noreste. Abre hasta tarde y es ideal para cenar después del concierto bollos de pimienta y salchichas a la parrilla.
 
 En octubre, el tiempo en Taipéi suele ser cálido y húmedo, y no se descartan los tifones de final de temporada. Los conciertos del estadio son a cubierto, pero las colas del metro y las del merchandising no. La Administración Central de Meteorología publica las previsiones y los avisos de tifón para la ciudad.

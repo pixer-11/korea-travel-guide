@@ -26,6 +26,7 @@
 //  Runs unattended. Without keys it reports what it would do and exits.
 // ─────────────────────────────────────────────────────────────
 import { isAlwaysVisitable } from './lib/always-visitable.mjs';
+import { hoursAreOurs } from './lib/hours-owner.mjs';
 import { sortRefreshCandidates } from './lib/refresh-order.mjs';
 import './lib/env.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
@@ -127,8 +128,10 @@ async function main() {
     // a different entity's schedule under the attraction (Bromo, 2026-08-14 —
     // the park office's weekday desk hours on a pre-dawn sunrise site), so a
     // refresh would faithfully restore data that is wrong about the place.
+    // hoursSource is the same promise with hours: we typed them in from the
+    // official page because Google's are wrong (Giza, 2026-12-24).
     if (Array.isArray(fresh.openingHours) && fresh.openingHours.length
-        && !place.hoursOmitted
+        && !hoursAreOurs(place)
         && JSON.stringify(fresh.openingHours) !== JSON.stringify(place.openingHours)) {
       place.openingHours = fresh.openingHours;
       changed = true;

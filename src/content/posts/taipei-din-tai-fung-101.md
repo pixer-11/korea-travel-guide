@@ -105,7 +105,7 @@ Portions come in small steamer baskets, so ordering two or three dumpling variet
 
 ## Getting there
 
-The restaurant is inside a building at 45 City Hall Rd, Xinyi District (the basement level (B1). It's an easy walk from Taipei 101/World Trade Center Station on the Bannan (Blue) Line, and also reachable from Taipei City Hall Station a few blocks away. Given how central Xinyi is, most people arrive on foot from elsewhere in the district) after the observation deck, a movie at the Xinyi multiplexes, or a loop through the neighboring malls, rather than making it a dedicated trip.
+The restaurant is inside a building at 45 City Hall Rd, Xinyi District, on the basement level (B1). It's an easy walk from Taipei 101/World Trade Center Station on the Bannan (Blue) Line, and also reachable from Taipei City Hall Station a few blocks away. Given how central Xinyi is, most people arrive on foot from elsewhere in the district, after the observation deck, a movie at the Xinyi multiplexes, or a loop through the neighboring malls, rather than making it a dedicated trip.
 
 ## When to go
 
@@ -121,6 +121,6 @@ There's no meaningful way to book ahead for walk-in service at peak hours, so bu
 
 ## How to visit like a local
 
-Order efficiently: pick your steamer dumplings first, then one soup, one vegetable, maybe a rice dish, and let the table turn over quickly (this isn't a linger-over-tea kind of restaurant, and moving briskly through your meal is normal here, not rude. Payment is by card or cash, and tipping isn't expected in Taiwanese restaurants, including this one. The dumpling-folding is genuinely worth watching if there's a viewing window near the kitchen) it's not a gimmick, it's how the kitchen actually works.
+Order efficiently: pick your steamer dumplings first, then one soup, one vegetable, maybe a rice dish, and let the table turn over quickly. This isn't a linger-over-tea kind of restaurant, and moving briskly through your meal is normal here, not rude. Payment is by card or cash, and tipping isn't expected in Taiwanese restaurants, including this one. The dumpling-folding is genuinely worth watching if there's a viewing window near the kitchen. It's not a gimmick, it's how the kitchen actually works.
 
 The mistake most first-timers make is showing up at 1 or 2pm on a Saturday expecting a five-minute wait; instead, aim for the 10:45am opening or the last hour before the 8:30pm close, when the crowd has usually thinned. And note the broth inside each dumpling is genuinely hot, let it cool a beat on the spoon before you bite in.

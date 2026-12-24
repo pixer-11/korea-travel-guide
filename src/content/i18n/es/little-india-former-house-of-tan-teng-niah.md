@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: little-india-former-house-of-tan-teng-niah
-srcHash: 'a4f4eb6beb8a'
+srcHash: '158e468f0c74'
 title: 'Antigua Casa de Tan Teng Niah: guía de viaje por Little India'
 description: 'En el número 37 de Kerbau Road se alza la Antigua Casa de Tan Teng Niah, la última villa china que se conserva en Little India: una mansión de dos plantas construida en 1900 y pintada hoy en vivos tonos pastel.'
 quickAnswer: En el número 37 de Kerbau Road se alza la Antigua Casa de Tan Teng Niah (Former House of Tan Teng Niah), la última villa china que se conserva en Little India. Esta mansión de dos plantas, construida en 1900, luce hoy unos vivos tonos pastel. Puede contemplarse gratis desde la calle, ya que no es un museo, sino un edificio comercial privado. Basta con dedicarle entre 15-20 minutos, y la visita se completa muy bien con un paseo por Kerbau Road en dirección a Tekka Centre o a Serangoon Road.
